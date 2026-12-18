@@ -60,11 +60,11 @@ Executive Mansion
 
 围在那急促示警的战鼓旁——
 
-说：“来，
+说：「来，
 
 自由人，来！
 
-趁你们的祖业还未糟蹋殆尽，”急促示警的战鼓说道。
+趁你们的祖业还未糟蹋殆尽，」急促示警的战鼓说道。
 
 ===Original===
 > “Let me of my heart take counsel:
@@ -82,19 +82,19 @@ Executive Mansion
  Death shall reap the braver harvest,” said the solemn-sounding drum.
 
 ===Chinese===
-> “且容我问问自己的内心：
+> 「且容我问问自己的内心：
 
 战争并非人生的全部；
 
 待到秋日来临，
 
-谁来留下收割庄稼？”
+谁来留下收割庄稼？」
 
 但战鼓
 
-回响道：“来！
+回响道：「来！
 
-死神将收割更英勇的庄稼，”肃穆深沉的战鼓说道。
+死神将收割更英勇的庄稼，」肃穆深沉的战鼓说道。
 
 ===Original===
 > “But when won the coming battle,
@@ -112,19 +112,19 @@ Executive Mansion
  You must do the sum to prove it,” said the Yankee-answering drum.
 
 ===Chinese===
-> “可若打赢了眼前的这一仗，
+> 「可若打赢了眼前的这一仗，
 
 又能从中生出什么好处？
 
 倘若征服与奴役，
 
-乃至更大的灾祸接踵而至呢？”
+乃至更大的灾祸接踵而至呢？」
 
 但战鼓
 
-答道：“来！
+答道：「来！
 
-这笔账你们得亲手算过才作数，”那扬基腔作答的战鼓说道。
+这笔账你们得亲手算过才作数，」那扬基腔作答的战鼓说道。
 
 ===Original===
 > — Bret Harte
@@ -350,7 +350,7 @@ One old friend of mine had come from far northern Idaho to join the regiment at 
 The temptation is great to go on enumerating man after man who stood preeminent, whether as a killer of game, a tamer of horses, or a queller of disorder among his people, or who, mayhap, stood out with a more evil prominence as himself a dangerous man﻿—one given to the taking of life on small provocation, or one who was ready to earn his living outside the law if the occasion demanded it. There was tall Proffit, the sharpshooter, from North Carolina﻿—sinewy, saturnine, fearless; Smith, the bear-hunter from Wyoming, and McCann, the Arizona bookkeeper, who had begun life as a buffalo-hunter. There was Crockett, the Georgian, who had been an Internal Revenue officer, and had waged perilous war on the rifle-bearing “moonshiners.” There were Darnell and Wood, of New Mexico, who could literally ride any horses alive. There were Goodwin, and Buck Taylor, and Armstrong the ranger, crack shots with rifle or revolver. There was many a skilled packer who had led and guarded his trains of laden mules through the Indian-haunted country surrounding some outpost of civilization. There were men who had won fame as Rocky Mountain stage-drivers, or who had spent endless days in guiding the slow wagon-trains across the grassy plains. There were miners who knew every camp from the Yukon to Leadville, and cowpunchers in whose memories were stored the brands carried by the herds from Chihuahua to Assiniboia. There were men who had roped wild steers in the mesquite brush of the Nueces, and who, year in and year out, had driven the trail herds northward over desolate wastes and across the fords of shrunken rivers to the fattening grounds of the Powder and the Yellowstone. They were hardened to the scorching heat and bitter cold of the dry plains and pine-clad mountains. They were accustomed to sleep in the open, while the picketed horses grazed beside them near some shallow, reedy pool. They had wandered hither and thither across the vast desolation of the wilderness, alone or with comrades. They had cowered in the shelter of cut banks from the icy blast of the norther, and far out on the midsummer prairies they had known the luxury of lying in the shade of the wagon during the noonday rest. They had lived in brush lean-tos for weeks at a time, or with only the wagon-sheet as an occasional house. They had fared hard when exploring the unknown; they had fared well on the roundup; and they had known the plenty of the log ranch-houses, where the tables were spread with smoked venison and calf-ribs and milk and bread, and vegetables from the garden-patch.
 
 ===Chinese===
-我很想一个一个数下去，数那些出类拔萃的人——无论是猎兽的圣手、驯马的能人，还是平定一方纷乱的豪杰；或是以另一种恶劣方式出名的危险人物——动辄为点小事便取人性命的角色，或是一有机会就打算在法律之外谋生的人。这里有北卡罗来纳来的神枪手高个子普罗菲特（Proffit）——筋骨健硕，性情阴沉，胆大包天；有怀俄明的猎熊人史密斯，有亚利桑那的簿记员麦卡恩——他是猎野牛出身；有佐治亚人克罗基特（Crockett），当过国内收入局的税官，同那些持枪的「月光酒」私酒贩子打过险仗；有新墨西哥的达内尔和伍德，天底下活着的马没有他们骑不了的；有古德温、巴克·泰勒，还有骑警阿姆斯特朗——步枪也好左轮也好，都是百步穿杨的神枪；有多少熟练的骡夫，赶着满载的骡队穿过印第安人出没的地界，护卫着某一处文明前哨的补给；有多少人以落基山驿站马车夫的身份名动一方，或曾日复一日地引着缓缓蠕行的篷车队越过茫茫草原；有多少矿工，从育空到莱德维尔每一处矿营都了如指掌；有多少牧牛人，从奇瓦瓦到阿西尼博亚每一群牲畜身上的烙印都烂熟于心；有多少人在纽埃塞斯河岸的牧豆树丛里套过野牛，年复一年赶着长途牛群北去，越过荒凉的旷野、蹚过枯水季节的浅滩，直赶到波德河与黄石河边的育肥场。干燥平原与松林覆盖的山岭上灼人的酷热和刺骨的严寒，他们全都扛惯了。他们惯于露天而眠，拴住的马就在身旁，在某个浅浅的、长满芦苇的水泡子边吃草。他们或孤身或结伴，在那片浩瀚荒凉的旷野中东游西荡。他们曾缩在河岸陡坎的遮蔽下，躲避北方寒风冰锥似的抽打，也曾在仲夏草原深处，体味过正午歇晌时躺在车影里的奢侈。他们能一连几个星期栖身于树枝搭的窝棚，或仅拿一块篷布权作偶尔的居所。探险未知之地时，他们吃过苦；赶拢牛群时，他们吃得不错；原木牧场小屋里的丰足，他们也见识过——餐桌上摆满熏鹿肉、牛肋排、牛奶、面包，还有园子里摘来的时蔬。
+我很想一个一个数下去，数那些出类拔萃的人——无论是猎兽的圣手、驯马的能人，还是平定一方纷乱的豪杰；或是以另一种恶劣方式出名的危险人物——动辄为点小事便取人性命的角色，或是一有机会就打算在法律之外谋生的人。这里有北卡罗来纳来的神枪手高个子普罗菲特（Proffit）——筋骨健硕，性情阴沉，胆大包天；有怀俄明的猎熊人史密斯，有亚利桑那的簿记员麦卡恩——他是猎野牛出身；有佐治亚人克罗克特（Crockett），当过国内收入局的税官，同那些持枪的「月光酒」私酒贩子打过险仗；有新墨西哥的达内尔和伍德，天底下活着的马没有他们骑不了的；有古德温、巴克·泰勒，还有骑警阿姆斯特朗——步枪也好左轮也好，都是百步穿杨的神枪；有多少熟练的骡夫，赶着满载的骡队穿过印第安人出没的地界，护卫着某一处文明前哨的补给；有多少人以落基山驿站马车夫的身份名动一方，或曾日复一日地引着缓缓蠕行的篷车队越过茫茫草原；有多少矿工，从育空到莱德维尔每一处矿营都了如指掌；有多少牧牛人，从奇瓦瓦到阿西尼博亚每一群牲畜身上的烙印都烂熟于心；有多少人在纽埃塞斯河岸的牧豆树丛里套过野牛，年复一年赶着长途牛群北去，越过荒凉的旷野、蹚过枯水季节的浅滩，直赶到波德河与黄石河边的育肥场。干燥平原与松林覆盖的山岭上灼人的酷热和刺骨的严寒，他们全都扛惯了。他们惯于露天而眠，拴住的马就在身旁，在某个浅浅的、长满芦苇的水泡子边吃草。他们或孤身或结伴，在那片浩瀚荒凉的旷野中东游西荡。他们曾缩在河岸陡坎的遮蔽下，躲避北方寒风冰锥似的抽打，也曾在仲夏草原深处，体味过正午歇晌时躺在车影里的奢侈。他们能一连几个星期栖身于树枝搭的窝棚，或仅拿一块篷布权作偶尔的居所。探险未知之地时，他们吃过苦；赶拢牛群时，他们吃得不错；原木牧场小屋里的丰足，他们也见识过——餐桌上摆满熏鹿肉、牛肋排、牛奶、面包，还有园子里摘来的时蔬。
 
 ===Original===
 Such were the men we had as recruits: soldiers ready made, as far as concerned their capacity as individual fighters. What was necessary was to teach them to act together, and to obey orders. Our special task was to make them ready for action in the shortest possible time. We were bound to see fighting, and therefore to be with the first expedition that left the United States; for we could not tell how long the war would last.
@@ -456,11 +456,11 @@ The men worked hard and faithfully. As a rule, in spite of the number of rough c
 The men speedily gave one another nicknames, largely conferred in a spirit of derision, their basis lying in contrast. A brave but fastidious member of a well-known Eastern club, who was serving in the ranks, was christened “Tough Ike”; and his bunkie, the man who shared his shelter-tent, who was a decidedly rough cowpuncher, gradually acquired the name of “The Dude.” One unlucky and simple-minded cowpuncher, who had never been east of the great plains in his life, unwarily boasted that he had an aunt in New York, and ever afterward went by the name of “Metropolitan Bill.” A huge redheaded Irishman was named “Sheeny Solomon.” A young Jew who developed into one of the best fighters in the regiment accepted, with entire equanimity, the name of “Pork-chop.” We had quite a number of professional gamblers, who, I am bound to say, usually made good soldiers. One, who was almost abnormally quiet and gentle, was called “Hell Roarer”; while another, who in point of language and deportment was his exact antithesis, was christened “Prayerful James.”
 
 ===Chinese===
-我们最出色的士兵当中，有一个人的真名与化名，出于显而易见的理由，我都予以隐去。他通常用一个诨名行世，这里姑且称之为「田纳西〉（Tennessee）。他是个瘦高个子，眼神安静却分明透着凶悍，职责履行得极为出色，临阵时尤其如此；他又是个赌术精深的人，总能设法在发饷日之后大获丰收。团队解散时，他请我在他的退伍证明书上附一份简短的服役备忘，我欣然照办。他对此十分感激，进而解释道：「您瞧，上校，我的真名不叫史密斯（Smith），叫扬西（Yancy）。我不得不改了名，因为三四年前我同一位绅士起了点争执，后来——呃——这个，说实在的，我不得不杀了他；那位地区检察官存心跟我过不去，我就索性出了国；如今万一这件事又被翻出来，我倒乐意拿出您写的这份品格证明来！〉边地的司法有时走的正是这样出人意料的曲折之径；所以我心下的疑虑没有说出口——倘若他因三四年前犯下的一桩命案受审，我出具的这份「他曾是个好兵〉的证明，究竟于他能有多少助益。
+我们最出色的士兵当中，有一个人的真名与化名，出于显而易见的理由，我都予以隐去。他通常用一个诨名行世，这里姑且称之为「田纳西」（Tennessee）。他是个瘦高个子，眼神安静却分明透着凶悍，职责履行得极为出色，临阵时尤其如此；他又是个赌术精深的人，总能设法在发饷日之后大获丰收。团队解散时，他请我在他的退伍证明书上附一份简短的服役备忘，我欣然照办。他对此十分感激，进而解释道：「您瞧，上校，我的真名不叫史密斯（Smith），叫扬西（Yancy）。我不得不改了名，因为三四年前我同一位绅士起了点争执，后来——呃——这个，说实在的，我不得不杀了他；那位地区检察官存心跟我过不去，我就索性出了国；如今万一这件事又被翻出来，我倒乐意拿出您写的这份品格证明来！」边地的司法有时走的正是这样出人意料的曲折之径；所以我心下的疑虑没有说出口——倘若他因三四年前犯下的一桩命案受审，我出具的这份「他曾是个好兵」的证明，究竟于他能有多少助益。
 
-士兵们干活勤勉而尽忠。尽管其中不乏粗野之辈，他们照例表现得很好。一天夜里，有几个人出去纵酒，着手「把圣安东尼奥闹个底朝天〉。其中一个被市政当局捉住，我们只好把他撇在牢里。其余的人由我们自行处置，处置的方式让这类事再没有重演过。
+士兵们干活勤勉而尽忠。尽管其中不乏粗野之辈，他们照例表现得很好。一天夜里，有几个人出去纵酒，着手「把圣安东尼奥闹个底朝天」。其中一个被市政当局捉住，我们只好把他撇在牢里。其余的人由我们自行处置，处置的方式让这类事再没有重演过。
 
-士兵们很快彼此起了诨名，多半出于揶揄，立意全在反差。一位勇敢而讲究的东部名门俱乐部成员正在队列中服役，受洗得了「凶汉艾克〉（Tough Ike）之名；与他合住一顶行军帐篷的铺伴——一个十足粗豪的牧牛工——却渐渐挣得「花花公子〉（The Dude）的雅号。一个倒霉而心眼实诚的牧牛工，生平从未到过大平原以东，却不留神夸口说自己在纽约有位姑妈，从此便顶着「大都会比尔〉（Metropolitan Bill）的名号走动。一个大块头红头发的爱尔兰人被唤作「犹太佬所罗门〉（Sheeny Solomon）。一个后来成长为团里最优秀战士之一的犹太青年，则怀着全然的平静领受了「猪排〉（Pork-chop）这个名字。我们还有相当一批职业赌徒，我必须说，他们通常都成了好兵。其中一个安静温和得近乎反常的，被唤作「地狱咆哮者〉（Hell Roarer）；另一个在言语做派上与他恰成对照的，则得了「祷告者詹姆斯〉（Prayerful James）的诨名。
+士兵们很快彼此起了诨名，多半出于揶揄，立意全在反差。一位勇敢而讲究的东部名门俱乐部成员正在队列中服役，受洗得了「凶汉艾克」（Tough Ike）之名；与他合住一顶行军帐篷的铺伴——一个十足粗豪的牧牛工——却渐渐挣得「花花公子」（The Dude）的雅号。一个倒霉而心眼实诚的牧牛工，生平从未到过大平原以东，却不留神夸口说自己在纽约有位姑妈，从此便顶着「大都会比尔」（Metropolitan Bill）的名号走动。一个大块头红头发的爱尔兰人被唤作「犹太佬所罗门」（Sheeny Solomon）。一个后来成长为团里最优秀战士之一的犹太青年，则怀着全然的平静领受了「猪排」（Pork-chop）这个名字。我们还有相当一批职业赌徒，我必须说，他们通常都成了好兵。其中一个安静温和得近乎反常的，被唤作「地狱咆哮者」（Hell Roarer）；另一个在言语做派上与他恰成对照的，则得了「祷告者詹姆斯」（Prayerful James）的诨名。
 
 ===Original===
 While the officers and men were learning their duties, and learning to know one another, Colonel Wood was straining every nerve to get our equipments﻿—an effort which was complicated by the tendency of the Ordnance Bureau to send whatever we really needed by freight instead of express. Finally, just as the last rifles, revolvers, and saddles came, we were ordered by wire at once to proceed by train to Tampa.
@@ -474,7 +474,7 @@ Of course, our train was split up into sections, seven, all told; Colonel Wood c
 
 霎时间，全军上下欢腾雀跃。我们在圣安东尼奥（San Antonio）过得很痛快，也为我们团是在这座城里组建而高兴——阿拉莫（Alamo）正在此地纪念着克罗克特、鲍伊和他们那队著名边地英雄的拼死血战。人人埋头苦干，无暇想家，也无暇沮丧；但我们乐于离开那酷热的营地——那里每天大风把尘土筛进每一样东西——开赴即将入侵古巴的大军的集结之地。我们的马匹和人员正渐入佳境。装备虽不完善，出征已足，而人人满心忧惧的只有一件事：怕被排除在战斗之外。我们有一支 150 头骡子的驮队，因此总共有将近 1,200 头牲口要装载。
 
-当然，我们的军列拆成了分段，总共七段；伍德上校指挥前三段，我指挥后四段。从圣安东尼奥到坦帕的铁路行程整整走了四天，我怀疑车上的人有谁会很快忘掉这趟旅行。为打发寥寥无几的闲暇，我在读德莫兰先生的《盎格鲁-撒克逊人的优越性》（Supériorité des Anglo-Saxons）。德莫兰在阐述英语民族为何优于欧洲大陆各民族时，着力强调「军国主义〉如何扼杀个人首创精神：士兵被训练得完全压制个人意志，又因为仅仅是一台庞大而秩序井然的机器上的一个齿轮，各项才具也随之萎缩。我可以请这位优秀的法国政论家放心，至少志愿兵式的美国「军国主义〉，与欧洲大陆的军国主义大异其趣。一个新组建美国团的营级指挥官，在一场美国人民以轻快舒畅、不拘细节的态度投入的战争里奋力争取率部上阵时，展示「个人首创精神〉的机会简直没有止境，也绝无半点危险——既不愁个人意志受到病态的压制，也不怕自己的自立才具因变成一台巨大而运转圆滑的机器上的齿轮而麻痹。这样的营长若想得到什么、去往何处，就必须使出他拥有的每一分机智、巧思和胆量。外界给他的帮助、指点和督察，必定是最泛泛的，甚至不妨说是皮相的。倘若他是骑兵军官，他就得连催带赶地置办马匹，在文牍的罗网里钻进钻出，尽力周旋。他得为他的步枪、帐篷和被服去争去抢。他得主要凭天赋的清明来保全士兵的健康。当他要送全团登船时，他得为铁路车皮而奋斗，恰如渡海之时要为自己的运输船而奋斗；旅途中他的士兵有饭没饭、他的马匹有水有草没水没草、各次列车接得上接不上轨，全都与他本人使一切保持正常运转的干劲和成效严丝合缝地对应着。
+当然，我们的军列拆成了分段，总共七段；伍德上校指挥前三段，我指挥后四段。从圣安东尼奥到坦帕的铁路行程整整走了四天，我怀疑车上的人有谁会很快忘掉这趟旅行。为打发寥寥无几的闲暇，我在读德莫兰先生的《盎格鲁-撒克逊人的优越性》（Supériorité des Anglo-Saxons）。德莫兰在阐述英语民族为何优于欧洲大陆各民族时，着力强调「军国主义」如何扼杀个人首创精神：士兵被训练得完全压制个人意志，又因为仅仅是一台庞大而秩序井然的机器上的一个齿轮，各项才具也随之萎缩。我可以请这位优秀的法国政论家放心，至少志愿兵式的美国「军国主义」，与欧洲大陆的军国主义大异其趣。一个新组建美国团的营级指挥官，在一场美国人民以轻快舒畅、不拘细节的态度投入的战争里奋力争取率部上阵时，展示「个人首创精神」的机会简直没有止境，也绝无半点危险——既不愁个人意志受到病态的压制，也不怕自己的自立才具因变成一台巨大而运转圆滑的机器上的齿轮而麻痹。这样的营长若想得到什么、去往何处，就必须使出他拥有的每一分机智、巧思和胆量。外界给他的帮助、指点和督察，必定是最泛泛的，甚至不妨说是皮相的。倘若他是骑兵军官，他就得连催带赶地置办马匹，在文牍的罗网里钻进钻出，尽力周旋。他得为他的步枪、帐篷和被服去争去抢。他得主要凭天赋的清明来保全士兵的健康。当他要送全团登船时，他得为铁路车皮而奋斗，恰如渡海之时要为自己的运输船而奋斗；旅途中他的士兵有饭没饭、他的马匹有水有草没水没草、各次列车接得上接不上轨，全都与他本人使一切保持正常运转的干劲和成效严丝合缝地对应着。
 
 ===Original===
 It was on Sunday, May 29th, that we marched out of our hot, windy, dusty camp to take the cars for Tampa. Colonel Wood went first, with the three sections under his special care. I followed with the other four. The railway had promised us a forty-eight hours’ trip, but our experience in loading was enough to show that the promise would not be made good. There were no proper facilities for getting the horses on or off the cars, or for feeding or watering them; and there was endless confusion and delay among the railway officials. I marched my four sections over in the afternoon, the first three having taken the entire day to get off. We occupied the night. As far as the regiment itself was concerned, we worked an excellent system, Wood instructing me exactly how to proceed so as to avoid confusion. Being a veteran campaigner, he had all along insisted that for such work as we had before us we must travel with the minimum possible luggage. The men had merely what they could carry on their own backs, and the officers very little more. My own roll of clothes and bedding could be put on my spare horse. The mule-train was to be used simply for food, forage, and spare ammunition. As it turned out, we were not allowed to take either it or the horses.
@@ -516,7 +516,7 @@ Once on the ground, we speedily got order out of confusion. Under Wood’s eye t
 
 过了四天，我们才在一片大混乱中下了车。坦帕卧在单轨铁路尽头的松林沙地上，凡与军务和铁路相关的事务都几乎纠成一团死结。没有人来接我们，没有人告诉我们该到哪里扎营，最初二十四小时也没有人给我们发放口粮；铁路上的人把我们随意卸在什么地方，不如说卸在各类列车拥堵得恰好容得下的地方。我们只好自己掏钱给士兵买吃的，还得截下大车，把多余的行李运往那块我们最后才查明已分配给我们的营地。
 
-一到驻地，我们很快便从混乱中理出秩序。在伍德的督导下，帐篷搭成一条条长街，各连的拴马线沿街侧伸展。军官的住处在街道上端，连队厨房和污水坑在另一端。营地严格整肃，操练随即开始。头三十六小时我们让马匹休养，先行徒步操练，随后恢复乘马操练。日后与我们并肩作战的各团就驻在近旁，小镇的沙土街道上熙熙攘攘全是士兵，几乎清一色是正规军；因为除我们之外，义勇部队只有一两个团。正规军穿的是山姆大叔正统的深蓝制服。我们自己的士兵则一身蒙尘的棕色军上衣，裤子和绑腿同色，宽檐软帽是深灰的；每当各连以四路纵队沿本连营街驱马小跑、按中队（squadron）或营的建制集合时，骑兵们稳坐鞍上，勒着训练未半驯的马匹随队旗移动，看上去十分精干。
+一到驻地，我们很快便从混乱中理出秩序。在伍德的督导下，帐篷搭成一条条长街，各连的拴马线沿街侧伸展。军官的住处在街道上端，连队厨房和污水坑在另一端。营地严格整肃，操练随即开始。头三十六小时我们让马匹休养，先行徒步操练，随后恢复乘马操练。日后与我们并肩作战的各团就驻在近旁，小镇的沙土街道上熙熙攘攘全是士兵，几乎清一色是正规军；因为除我们之外，义勇部队只有一两个团。正规军穿的是山姆大叔正统的深蓝制服。我们自己的士兵则一身蒙尘的棕色军上衣，裤子和绑腿同色，宽檐软帽是深灰的；每当各连以四路纵队沿本连营街驱马小跑、按中队（squadron）或营的建制集合时，骑兵们稳坐鞍上，勒着半驯的马匹随队旗移动，看上去十分精干。
 
 ===Original===
 Over in Tampa town the huge winter hotel was gay with general officers and their staffs, with women in pretty dresses, with newspaper correspondents by the score, with military attaches of foreign powers, and with onlookers of all sorts; but we spent very little time there.
@@ -554,11 +554,11 @@ The officers’ horses were on another boat, my own being accompanied by my colo
 By the time that night fell, and our transport pulled off and anchored in midstream, we felt we had spent thirty-six tolerably active hours. The transport was overloaded, the men being packed like sardines, not only below but upon the decks; so that at night it was only possible to walk about by continually stepping over the bodies of the sleepers. The travel rations which had been issued to the men for the voyage were not sufficient, because the meat was very bad indeed; and when a ration consists of only four or five items, which taken together just meet the requirements of a strong and healthy man, the loss of one item is a serious thing. If we had been given canned corned beef we would have been all right, but instead of this the soldiers were issued horrible stuff called “canned fresh beef.” There was no salt in it. At the best it was stringy and tasteless; at the worst it was nauseating. Not one-fourth of it was ever eaten at all, even when the men became very hungry. There were no facilities for the men to cook anything. There was no ice for them; the water was not good; and they had no fresh meat or fresh vegetables.
 
 ===Chinese===
-然而，经过一个多钟头在这人堆蚁穴里的勤谨疾走、四处搜寻，我和分头行动的伍德几乎同时找到了汉弗莱上校，分得一条运输船——「尤卡坦〉号（Yucatan）。她泊在河心，伍德便截住一条游荡的汽艇登了船。与此同时，我碰巧查明，这条船先前已经分给另外两个团——第二常备步兵团（Second Regular Infantry）和第七十一纽约义勇团（Seventy-first New York Volunteers），光后一个团的人数便超过她所能装载。于是我撒腿全速奔回我们的列车；给行李留下重兵看守，率全团其余人一路跑步冲向船边，赶在她靠岸的一刻登了船，随即又顶住第二常备团和第七十一团，把船守住——他们迟来了一步，在「个人首创精神〉一节上比我们略逊一筹。抗议之声着实不少，但船在我们手里；既然这条船根本装不下奉命登船者的一半，第七十一团只好离去，第二团也只留下四个连。这四个连我们收上了船。与此同时，某位将军却叫人把我们的列车卸在离船最远的码头那一头；饥饿疲惫的士兵们费了大半天的工夫，才把他们的行李和粮食弹药搬运下来。
+然而，经过一个多钟头在这人堆蚁穴里的勤谨疾走、四处搜寻，我和分头行动的伍德几乎同时找到了汉弗莱上校，分得一条运输船——「尤卡坦」号（Yucatan）。她泊在河心，伍德便截住一条游荡的汽艇登了船。与此同时，我碰巧查明，这条船先前已经分给另外两个团——第二常备步兵团（Second Regular Infantry）和第七十一纽约义勇团（Seventy-first New York Volunteers），光后一个团的人数便超过她所能装载。于是我撒腿全速奔回我们的列车；给行李留下重兵看守，率全团其余人一路跑步冲向船边，赶在她靠岸的一刻登了船，随即又顶住第二常备团和第七十一团，把船守住——他们迟来了一步，在「个人首创精神」一节上比我们略逊一筹。抗议之声着实不少，但船在我们手里；既然这条船根本装不下奉命登船者的一半，第七十一团只好离去，第二团也只留下四个连。这四个连我们收上了船。与此同时，某位将军却叫人把我们的列车卸在离船最远的码头那一头；饥饿疲惫的士兵们费了大半天的工夫，才把他们的行李和粮食弹药搬运下来。
 
-军官们的马匹上了另一条船，我自己的两匹由我的黑人贴身勤务兵马歇尔（Marshall）陪同——他是最忠贞守信的人，本人就是第九骑兵团（Ninth Cavalry）的一名老兵。马歇尔经历过历次印第安战争，他给我的高头大马命名为「雨中脸〉（Rain-in-the-Face），另一匹小马则唤作「得克萨斯〉（Texas）。
+军官们的马匹上了另一条船，我自己的两匹由我的黑人贴身勤务兵马歇尔（Marshall）陪同——他是最忠贞守信的人，本人就是第九骑兵团（Ninth Cavalry）的一名老兵。马歇尔经历过历次印第安战争，他给我的高头大马命名为「雨中脸」（Rain-in-the-Face），另一匹小马则唤作「得克萨斯」（Texas）。
 
-到夜幕四合、我们的运输船起锚驶回河心泊定时，我们自觉这三十六个钟头过得着实「充实〉。运输船超载了，士兵们挤得像沙丁鱼，不但在舱底，连甲板上也一样；夜里想挪动一步，都得不断地从睡着的人身上跨过去。发给士兵作航程之用的旅行口粮并不充足，因为肉食实在恶劣；一份口粮若只由四五种物品构成、合在一起才勉强够一个壮健之人的所需，那么短缺其中一项便是严重的事。倘若发的是罐装咸牛肉，我们本可安然无事；可发给士兵的却是名为「罐装鲜牛肉〉的可怕东西。里面没有盐。好的时候又韧又寡味；坏的时候令人作呕。即使士兵们饿到极处，这种东西也从来吃不到四分之一。士兵们没有任何煮食的设备。没有冰给他们；水质恶劣；也没有鲜肉鲜菜。
+到夜幕四合、我们的运输船起锚驶回河心泊定时，我们自觉这三十六个钟头过得着实「充实」。运输船超载了，士兵们挤得像沙丁鱼，不但在舱底，连甲板上也一样；夜里想挪动一步，都得不断地从睡着的人身上跨过去。发给士兵作航程之用的旅行口粮并不充足，因为肉食实在恶劣；一份口粮若只由四五种物品构成、合在一起才勉强够一个壮健之人的所需，那么短缺其中一项便是严重的事。倘若发的是罐装咸牛肉，我们本可安然无事；可发给士兵的却是名为「罐装鲜牛肉」的可怕东西。里面没有盐。好的时候又韧又寡味；坏的时候令人作呕。即使士兵们饿到极处，这种东西也从来吃不到四分之一。士兵们没有任何煮食的设备。没有冰给他们；水质恶劣；也没有鲜肉鲜菜。
 
 ===Original===
 However, all these things seemed of small importance compared with the fact that we were really embarked, and were with the first expedition to leave our shores. But by next morning came the news that the order to sail had been countermanded, and that we were to stay where we were for the time being. What this meant none of us could understand. It turned out later to be due to the blunder of a naval officer who mistook some of our vessels for Spaniards, and by his report caused consternation in Washington, until by vigorous scouting on the part of our other ships the illusion was dispelled.
@@ -572,7 +572,7 @@ The heat, the steaming discomfort, and the confinement, together with the forced
 
 与此同时，满载活人、挤得密不透风的运兵船，在坦帕港灼热的暑气中煎熬。士兵们无所事事，空间过于狭窄，既容不下消遣，也容不下操枪操典之外的多余操练。操枪这项我们练得孜孜不倦，军官与军士的学校也照常开办。各连连长对本连的军士负全责，伍德或我只是偶尔到场督察，一如督察操枪那样。军官学校由卡普伦上尉担任专任教官，而且是一位再好不过的教官。
 
-暑热、蒸腾的窒闷、幽闭，加上被迫的无所事事，实在恼人；但人人都善处其境，连士兵们也几乎全无怨言。自上而下，人人都在各自有限的条件下力求精进。团里每一本战术书从早到晚都有人捧读，军官和军士们无时不在钻研学校里出的课题。差不多唯一的消遣是从船舷边下海洗澡，早晚各纵情一回。许多来自西部边陲的士兵从未见过大海。其中一个会水的，对发现海水竟不能下咽大感兴趣。另一个生平所见过的最大水面不过是格兰德河源头的家伙，在航程后期遭遇了一场意外：船到大洋中央，他的帽子被风刮走，我听见他如此向一位朋友解说这桩意外：「噢——噢——吉姆！俺的帽子刮到小河沟里去啦！〉就这样，我们一连泊了近一个星期，船身在锚链上转来转去，港湾的热水在船周往复流淌，烈日在头顶炙烤。
+暑热、蒸腾的窒闷、幽闭，加上被迫的无所事事，实在恼人；但人人都善处其境，连士兵们也几乎全无怨言。自上而下，人人都在各自有限的条件下力求精进。团里每一本战术书从早到晚都有人捧读，军官和军士们无时不在钻研学校里出的课题。差不多唯一的消遣是从船舷边下海洗澡，早晚各纵情一回。许多来自西部边陲的士兵从未见过大海。其中一个会水的，对发现海水竟不能下咽大感兴趣。另一个生平所见过的最大水面不过是格兰德河源头的家伙，在航程后期遭遇了一场意外：船到大洋中央，他的帽子被风刮走，我听见他如此向一位朋友解说这桩意外：「噢——噢——吉姆！俺的帽子刮到小河沟里去啦！」就这样，我们一连泊了近一个星期，船身在锚链上转来转去，港湾的热水在船周往复流淌，烈日在头顶炙烤。
 
 ===Original===
 At last, on the evening of June 13th, we received the welcome order to start. Ship after ship weighed anchor and went slowly ahead under half-steam for the distant mouth of the harbor, the bands playing, the flags flying, the rigging black with the clustered soldiers, cheering and shouting to those left behind on the quay and to their fellows on the other ships. The channel was very tortuous; and we anchored before we had gone far down it, after coming within an ace of a bad collision with another transport. The next morning we were all again under way, and in the afternoon the great fleet steamed southeast until Tampa Light sank in the distance.
@@ -598,9 +598,9 @@ Most of the men had simple souls. They could relate facts, but they said very li
 ===Chinese===
 船上的士兵们年轻力壮，渴望直面埋伏在前方的种种，渴望冒险——在那里，风险是收益的代价。有时他们谈论日后或能有何作为，揣度我们将进攻圣地亚哥（Santiago）还是波多黎各。另一些时候，他们三五成群地闲卧着，讲述各自的往昔——矿区营地与牧牛场的故事，猎熊猎鹿的故事，讨伐印第安人的征战之路，无法无天的暴行与为暴行复仇的合法暴力，酒馆里的斗殴，牛羊买卖的精明交易，探寻贵金属的得手往事——还有粗野的冤屈与粗野的贪欲的故事，凄恻的情史，以及对无名英雄的追忆——他们是驾驭众人的好手，驯服烈马的大师。
 
-军官们也有许多奇遇可讲；但即便卢埃伦（Llewellen）或奥尼尔，也没有经历过比卡普伦更值得讲述的事，更没有人能讲得比他更好。他在阿帕奇人——最蛮野、最凶悍的部族——中间度过多年，一次又一次凭自己的冷静判断和超凡的个人胆勇保住性命。他通晓印第安手语，那是山地和平原的印第安人共同使用的一种；说来奇巧，他因与东南部诸部族交往而熟识的那些表示各种动物、水、睡眠与死亡的手势，竟与我在北方随苏族（Sioux）和曼丹人（Mandans）打猎、做买卖时偶尔学到的一模一样。他是了不起的步枪射手和猎狼人，忠勇猎犬的事迹和名马的壮举，他有许多可讲。他曾在极度凶险的处境中统带他的印第安侦察兵，也对付过「野马〉印第安人——那些叛离部族的亡命之徒；因为他见过阴郁乖戾的阿帕奇人骤然间被豺狼般的嗜血狂性攫住、在癫狂中意欲杀死近旁的任何人。就白人所能达到的限度而言，他洞悉他们的思维方式，也懂得当某种危险的暴动濒临爆发之际，如何顺着他们、如何岔开他们的心神。卡普伦所受的磨砺与他的脾性，都宜于在战争中成就大业；他以急切的自信展望未来，因为他确信，未来于他非凯旋即死亡。死亡，就是他抽中的签。
+军官们也有许多奇遇可讲；但即便卢埃伦（Llewellen）或奥尼尔，也没有经历过比卡普伦更值得讲述的事，更没有人能讲得比他更好。他在阿帕奇人——最蛮野、最凶悍的部族——中间度过多年，一次又一次凭自己的冷静判断和超凡的个人胆勇保住性命。他通晓印第安手语，那是山地和平原的印第安人共同使用的一种；说来奇巧，他因与东南部诸部族交往而熟识的那些表示各种动物、水、睡眠与死亡的手势，竟与我在北方随苏族（Sioux）和曼丹人（Mandans）打猎、做买卖时偶尔学到的一模一样。他是了不起的步枪射手和猎狼人，忠勇猎犬的事迹和名马的壮举，他有许多可讲。他曾在极度凶险的处境中统带他的印第安侦察兵，也对付过「野马」印第安人——那些叛离部族的亡命之徒；因为他见过阴郁乖戾的阿帕奇人骤然间被豺狼般的嗜血狂性攫住、在癫狂中意欲杀死近旁的任何人。就白人所能达到的限度而言，他洞悉他们的思维方式，也懂得当某种危险的暴动濒临爆发之际，如何顺着他们、如何岔开他们的心神。卡普伦所受的磨砺与他的脾性，都宜于在战争中成就大业；他以急切的自信展望未来，因为他确信，未来于他非凯旋即死亡。死亡，就是他抽中的签。
 
-士兵们大多灵魂质朴。他们能陈述事实，却很少言说自己隐约感到的东西。然而巴基·奥尼尔——那个来自亚利桑那、胆如铁铸、志如铁打的斗士，那个其名号令一切为非作歹之徒（无论白人还是印第安人）闻风丧胆的县治安官，那个能够面不改色地把身家尽数押上赌桌又输尽的赌徒——在众战友中独树一帜：他是位梦想家，一位善于言表的感情中人。他于此极为低敛，认不准听者便绝口不提；但在夜里，当我们凭栏眺望南十字座时，他不常讲自己多舛动荡的过往，而更爱谈隐在勇气、恐惧与爱背后的奥秘，谈隐在兽性的仇恨、兽性的对有形之乐的贪欲背后的奥秘。他深切地享受过人生，能如寥寥数人那样搏击人生的湍流；他是个实干家，懂得在造钱的人、从政的人和亡命的人中间，从逆势之力中为自己夺取成功；然而在心底深处，似乎最令他心驰神往的，是人生本身的哲学，是我们对人生的理解，以及这理解的限度。但他又绝非一个耽于空想的梦人。作为忠贞而慷慨的朋友，他同时又怀着极强的个人抱负。倘若豁出性命——无论风险多大——便能挣得崇高的军功，他志在必得。他曾在死亡押上赌注时屡屡掷骰，以致觉得这回天数渐渐于己不利了；但他说：「为了将星，谁不肯拿命一搏？〉他若不死，战争若继续下去，即便摘不下将星，他也必定能赢得鹰徽。
+士兵们大多灵魂质朴。他们能陈述事实，却很少言说自己隐约感到的东西。然而巴基·奥尼尔——那个来自亚利桑那、胆如铁铸、志如铁打的斗士，那个其名号令一切为非作歹之徒（无论白人还是印第安人）闻风丧胆的县治安官，那个能够面不改色地把身家尽数押上赌桌又输尽的赌徒——在众战友中独树一帜：他是位梦想家，一位善于言表的感情中人。他于此极为低敛，认不准听者便绝口不提；但在夜里，当我们凭栏眺望南十字座时，他不常讲自己多舛动荡的过往，而更爱谈隐在勇气、恐惧与爱背后的奥秘，谈隐在兽性的仇恨、兽性的对有形之乐的贪欲背后的奥秘。他深切地享受过人生，能如寥寥数人那样搏击人生的湍流；他是个实干家，懂得在造钱的人、从政的人和亡命的人中间，从逆势之力中为自己夺取成功；然而在心底深处，似乎最令他心驰神往的，是人生本身的哲学，是我们对人生的理解，以及这理解的限度。但他又绝非一个耽于空想的梦人。作为忠贞而慷慨的朋友，他同时又怀着极强的个人抱负。倘若豁出性命——无论风险多大——便能挣得崇高的军功，他志在必得。他曾在死亡押上赌注时屡屡掷骰，以致觉得这回天数渐渐于己不利了；但他说：「为了将星，谁不肯拿命一搏？」他若不死，战争若继续下去，即便摘不下将星，他也必定能赢得鹰徽。
 
 ===Original===
 We had a good deal of trouble with the transports, chiefly because they were not under the control of the navy. One of them was towing a schooner, and another a scow; both, of course, kept lagging behind. Finally, when we had gone nearly the length of Cuba, the transport with the schooner sagged very far behind, and then our wretched transport was directed by General Shafter to fall out of line and keep her company. Of course, we executed the order, greatly to the wrath of Captain Clover, who, in the gunboat *Bancroft*, had charge of the rear of the column﻿—for we could be of no earthly use to the other transport, and by our presence simply added just so much to Captain Clover’s anxiety, as he had two transports to protect instead of one. Next morning the rest of the convoy were out of sight, but we reached them just as they finally turned.
@@ -610,7 +610,7 @@ Until this we had steamed with the trade-wind blowing steadily in our faces; but
 All next day we rolled and wallowed in the seaway, waiting until a decision was reached as to where we should land. On the morning of June 22nd the welcome order for landing came.
 
 ===Chinese===
-运输船给我们添了许多麻烦，主要因为它们不归海军节制。其中一条拖着一条双桅纵帆船，另一条拖着一条平底驳船；这两条船当然老是落在大队后面。末了，在我们差不多驶过古巴全岛之长以后，拖帆船的那条运输船远远落到了后面，沙夫特将军（General Shafter）便命令我们这条倒霉的运输船驶出行列，去与她作伴。我们当然执行了命令，这可惹恼了卡洛弗上尉（Captain Clover）——他乘炮舰「班克罗夫特〉号（Bancroft）负责护卫队列的后路——因为我们于那条运输船实在没有丝毫用处，我们的在场只是白白给卡洛弗上尉平添一重挂虑：他要保护的运输船从一条变成了两条。次日清晨，船队其余各船已杳无踪影，但正当他们最后转向的时刻，我们赶上了他们。
+运输船给我们添了许多麻烦，主要因为它们不归海军节制。其中一条拖着一条双桅纵帆船，另一条拖着一条平底驳船；这两条船当然老是落在大队后面。末了，在我们差不多驶过古巴全岛之长以后，拖帆船的那条运输船远远落到了后面，沙夫特将军（General Shafter）便命令我们这条倒霉的运输船驶出行列，去与她作伴。我们当然执行了命令，这可惹恼了卡洛弗上尉（Captain Clover）——他乘炮舰「班克罗夫特」号（Bancroft）负责护卫队列的后路——因为我们于那条运输船实在没有丝毫用处，我们的在场只是白白给卡洛弗上尉平添一重挂虑：他要保护的运输船从一条变成了两条。次日清晨，船队其余各船已杳无踪影，但正当他们最后转向的时刻，我们赶上了他们。
 
 在此之前，信风一直稳定地迎面吹来；而一旦驶到古巴以东，我们便转舵西南，风落在船尾侧翼，人人心里都明白：目的地是圣地亚哥。20 日晨，我们已逼近古巴海岸。高山几乎自水际拔地而起，隔着大海望去，显得巍峨而荒瘠。我们疾驶而过关塔那摩湾（Guantanamo Bay），望见舰队的小小警戒船；午后，我们眺见圣地亚哥港，巨舰在港口外游弋往来，战漆灰暗，气象阴沉。
 
@@ -624,9 +624,9 @@ There was plenty of excitement to the landing. In the first place, the smaller w
 However, by the late afternoon we had all our men, with what ammunition and provisions they could themselves carry, landed, and were ready for anything that might turn up.
 
 ===Chinese===
-这次登陆，与我们做过的其他一切一样——乱糟糟一场混战，各部队长自谋出路。我们登陆的港口名叫代基里（Daiquiri），一个破败的小村，那里曾有一段铁路和一座炼铁厂。没有任何登陆设施，舰队为登陆所备的艇只也不及应有数目的四分之一。我们只有让运输船尽可能贴近海岸，然后用自己寥寥的几条小艇和军舰的艇只划桨上岸。好运眷顾了我们团。我任海军助理部长时的海军副官夏普中尉（Lieutenant Sharp），此时正指挥「维克森〉号（Vixen）——一条改装游艇；既然一切都本着「各听尊便〉的原则行事，他便把船开到我们近旁，主动提出送我们上岸。我们当然求之不得。伍德和我登上「维克森〉号，在那里请到了夏普中尉的黑人古巴引水员，他说他能把我们的运输船一直领到离岸不过几百码的地方。于是我们请他上船；他把船领了进来，这一手至少多赚了一英里半。其余运输船跟着进来；但我们的泊位已经占定，万事无虞。
+这次登陆，与我们做过的其他一切一样——乱糟糟一场混战，各部队长自谋出路。我们登陆的港口名叫代基里（Daiquiri），一个破败的小村，那里曾有一段铁路和一座炼铁厂。没有任何登陆设施，舰队为登陆所备的艇只也不及应有数目的四分之一。我们只有让运输船尽可能贴近海岸，然后用自己寥寥的几条小艇和军舰的艇只划桨上岸。好运眷顾了我们团。我任海军助理部长时的海军副官夏普中尉（Lieutenant Sharp），此时正指挥「维克森」号（Vixen）——一条改装游艇；既然一切都本着「各听尊便」的原则行事，他便把船开到我们近旁，主动提出送我们上岸。我们当然求之不得。伍德和我登上「维克森」号，在那里请到了夏普中尉的黑人古巴引水员，他说他能把我们的运输船一直领到离岸不过几百码的地方。于是我们请他上船；他把船领了进来，这一手至少多赚了一英里半。其余运输船跟着进来；但我们的泊位已经占定，万事无虞。
 
-登陆自有诸多刺激。首先，较小的军舰炮击了代基里，以便轰走可能潜伏左近的西班牙人，还炮击了沿海其他几处，使敌人对我们的意图如坠五里雾中。再者，拍岸浪高，登陆维艰；把人员、弹药和粮秣送上岸的差事殊非轻松。每人随身携带三日份野战口粮和一百发弹药。我们团攒下了两门柯尔特速射自动炮，是纽约方面的史蒂文斯（Stevens）、凯恩（Kane）、蒂法尼（Tiffany）等一两位先生所赠的礼物；还有一门甘油炸药炮，由博罗中士（Sergeant Borrowe）亲自掌管。要把这些——尤其是最后一门——弄上岸，费了不少力气，也冒了不小的风险。与此同时，我们的马匹正从另一条运输船上卸下，与骡子一道，用的是最直截的办法：把它们扔进海里，让它们自己游上岸——游得动的话。伍德的两匹都安然渡过。我的一匹淹死了。另一匹，小「得克萨斯〉，顺顺当当上了岸。当我与巴基·奥尼尔在残破的码头上督理卸载时，一艇黑人步兵士兵翻了船，两个人沉了底；巴基·奥尼尔穿着整身军装跳进水里救人，却未能救起。
+登陆自有诸多刺激。首先，较小的军舰炮击了代基里，以便轰走可能潜伏左近的西班牙人，还炮击了沿海其他几处，使敌人对我们的意图如坠五里雾中。再者，拍岸浪高，登陆维艰；把人员、弹药和粮秣送上岸的差事殊非轻松。每人随身携带三日份野战口粮和一百发弹药。我们团攒下了两门柯尔特速射自动炮，是纽约方面的史蒂文斯（Stevens）、凯恩（Kane）、蒂法尼（Tiffany）等一两位先生所赠的礼物；还有一门甘油炸药炮，由博罗中士（Sergeant Borrowe）亲自掌管。要把这些——尤其是最后一门——弄上岸，费了不少力气，也冒了不小的风险。与此同时，我们的马匹正从另一条运输船上卸下，与骡子一道，用的是最直截的办法：把它们扔进海里，让它们自己游上岸——游得动的话。伍德的两匹都安然渡过。我的一匹淹死了。另一匹，小「得克萨斯」，顺顺当当上了岸。当我与巴基·奥尼尔在残破的码头上督理卸载时，一艇黑人步兵士兵翻了船，两个人沉了底；巴基·奥尼尔穿着整身军装跳进水里救人，却未能救起。
 
 不过，到傍晚时分，我们所有的人员都已带着各自背得动的弹药和粮秣登了岸，随时准备应付可能发生的一切。
 
@@ -672,7 +672,7 @@ I had succeeded in finding Texas, my surviving horse, much the worse for his for
 
 下午，开拔的命令传来。惠勒将军活像一只好斗的公鸡，跟劳顿一样巴望抢先见血，铁了心要让骑兵师尽快顶到最前面。劳顿的前卫已与西班牙人接触，后者曾同一股古巴人打了一场小仗，古巴人被击退了。惠勒将军亲自实施侦察，摸清了敌军位置，随即指示扬将军率我们的旅向前推进，以便次日凌晨对敌实施打击。他有权这样做——沙夫特将军（General Shafter）尚在舰上时，岸上的指挥权归他。
 
-我找到了我那匹幸存的战马“得克萨斯”。它在运输舰上熬了两个星期，又经受了下船时的那番折腾，已经大伤元气，但还驮得动我。
+我找到了我那匹幸存的战马「得克萨斯」。它在运输舰上熬了两个星期，又经受了下船时的那番折腾，已经大伤元气，但还驮得动我。
 
 ===Original===
 It was mid-afternoon and the tropic sun was beating fiercely down when Colonel Wood started our regiment﻿—the First and Tenth Cavalry and some of the infantry regiments having already marched. Colonel Wood himself rode in advance, while I led my squadron, and Major Brodie followed with his. It was a hard march, the hilly jungle trail being so narrow that often we had to go in single file. We marched fast, for Wood was bound to get us ahead of the other regiments, so as to be sure of our place in the body that struck the enemy next morning. If it had not been for his energy in pushing forward, we should certainly have missed the fight. As it was, we did not halt until we were at the extreme front.
@@ -756,7 +756,7 @@ We could hear the faint reports of the Hotchkiss guns and the reply of two Spani
 
 这当口，我已同卢埃伦、格林韦、凯恩和他们的士兵前出到一处山肩上；它探临一道深涧，把我们与右方一道大山岭分隔开来。西班牙人的一部分堑壕就设在那道山岭上，而山谷大路正通到山岭的那一侧，正规军此刻正沿着它发起攻击；不过我们当时对此一无所知。无烟火药的效果实在触目惊心。空气中似乎满是毛瑟子弹掠过的嗖嗖声，因为西班牙人摸清了我们推进的小径，正朝我们的位置猛烈开火。况且我们推进时自然暴露在外，他们看得见我们，尽可以从容瞄准。可他们自己却全然不见踪影。丛林遮蔽了一切，四面八方连一丝最淡的硝烟也看不见，无从判断子弹究竟从何而来。过了好一阵子士兵们才开枪；卢埃伦、凯恩和我焦灼地端详地形，想找出对手的位置，却全然无从捉摸。
 
-我们听得见霍奇基斯炮低沉的炮声和两门西班牙火炮的还击；毛瑟子弹从头顶的树梢间穿行而过，嗡嗡作响，像电话线的鸣响；可它们究竟从何处射来，我们说不上来。西班牙人打得偏高，多数时候用齐射，枪法并不很高明——这或许不足为奇，他们隔得远呢。然而渐渐地他们摸到了距离，偶尔我们这边便有人中弹瘫倒。无论哪一次，中弹的人都不哼一声，仿佛把中弹看作理所当然；充其量来一句：“好嘛，这回我挨了一下。”几乎无人有半分畏缩。我说“几乎”，是因为虽然我本人未曾亲见一例，虽然前沿的士兵个个表现卓越，但确有极少数人落在后面，慢慢蹭回了我们一路走来的那条小径。这场战斗的性质恰恰助长了这种行为，对新兵更是一场极其严峻的考验；因为丛林太密，我们疏开队形推进时，每个人都不时落到几乎孤身一人、脱离军官视线的境地。溜号而不被察觉的机会无穷无尽，而承受一个看不见的敌人的射击、眼见身边的人接连栽倒、自己却一时无法还击、而且对战场其余地段的动静一概懵然无知——这滋味尤其难熬。
+我们听得见霍奇基斯炮低沉的炮声和两门西班牙火炮的还击；毛瑟子弹从头顶的树梢间穿行而过，嗡嗡作响，像电话线的鸣响；可它们究竟从何处射来，我们说不上来。西班牙人打得偏高，多数时候用齐射，枪法并不很高明——这或许不足为奇，他们隔得远呢。然而渐渐地他们摸到了距离，偶尔我们这边便有人中弹瘫倒。无论哪一次，中弹的人都不哼一声，仿佛把中弹看作理所当然；充其量来一句：「好嘛，这回我挨了一下。」几乎无人有半分畏缩。我说「几乎」，是因为虽然我本人未曾亲见一例，虽然前沿的士兵个个表现卓越，但确有极少数人落在后面，慢慢蹭回了我们一路走来的那条小径。这场战斗的性质恰恰助长了这种行为，对新兵更是一场极其严峻的考验；因为丛林太密，我们疏开队形推进时，每个人都不时落到几乎孤身一人、脱离军官视线的境地。溜号而不被察觉的机会无穷无尽，而承受一个看不见的敌人的射击、眼见身边的人接连栽倒、自己却一时无法还击、而且对战场其余地段的动静一概懵然无知——这滋味尤其难熬。
 
 ===Original===
 It was Richard Harding Davis who gave us our first opportunity to shoot back with effect. He was behaving precisely like my officers, being on the extreme front of the line, and taking every opportunity to study with his glasses the ground where we thought the Spaniards were. I had tried some volley firing at points where I rather doubtfully believed the Spaniards to be, but had stopped firing and was myself studying the jungle-covered mountain ahead with my glasses, when Davis suddenly said: “There they are, Colonel; look over there; I can see their hats near that glade,” pointing across the valley to our right. In a minute I, too, made out the hats, and then pointed them out to three or four of our best shots, giving them my estimate of the range. For a minute or two no result followed, and I kept raising the range, at the same time getting more men on the firing-line. Then, evidently, the shots told, for the Spaniards suddenly sprang out of the cover through which we had seen their hats, and ran to another spot; and we could now make out a large number of them.
@@ -766,7 +766,7 @@ I accordingly got all of my men up in line and began quick firing. In a very few
 At every halt we took advantage of the cover, sinking down behind any mound, bush, or tree trunk in the neighborhood. The trees, of course, furnished no protection from the Mauser bullets. Once I was standing behind a large palm with my head out to one side, very fortunately; for a bullet passed through the palm, filling my left eye and ear with the dust and splinters.
 
 ===Chinese===
-正是理查德·哈丁·戴维斯，给了我们第一次有效还击的机会。他的做派与我的军官们毫无二致：身处全线的最前端，一有机会便用望远镜研究我们认为藏有西班牙人的地段。我曾在几个自己将信将疑的地点试过几轮齐射，之后便停了火，正亲自用望远镜观察前方丛林覆盖的山地，戴维斯忽然开口：“上校，他们在那儿；往那边看；我看得见那片林间空地附近有他们的帽子，”他指着山谷对面我们的右翼。一分钟后，我也辨认出了那些帽子，随即指给我方三四名最好的射手，并报出我对距离的估测。有一两分钟毫无战果，我便不断上调距离，同时把更多士兵派上火线。随后，枪弹显然奏了效：西班牙人突然从我们望见帽子的那片掩蔽中蹿出，奔向另一处地点；这下我们能看清他们为数众多的一大群了。
+正是理查德·哈丁·戴维斯，给了我们第一次有效还击的机会。他的做派与我的军官们毫无二致：身处全线的最前端，一有机会便用望远镜研究我们认为藏有西班牙人的地段。我曾在几个自己将信将疑的地点试过几轮齐射，之后便停了火，正亲自用望远镜观察前方丛林覆盖的山地，戴维斯忽然开口：「上校，他们在那儿；往那边看；我看得见那片林间空地附近有他们的帽子，」他指着山谷对面我们的右翼。一分钟后，我也辨认出了那些帽子，随即指给我方三四名最好的射手，并报出我对距离的估测。有一两分钟毫无战果，我便不断上调距离，同时把更多士兵派上火线。随后，枪弹显然奏了效：西班牙人突然从我们望见帽子的那片掩蔽中蹿出，奔向另一处地点；这下我们能看清他们为数众多的一大群了。
 
 于是我把手下全部拉上战线，开始急速射击。没几分钟，我们的子弹便开始奏效，西班牙人向左退入丛林，从我们视野中消失了。就在同一时刻，一大队人马顺着那片林间空地进入视野，跟在我们刚刚逐出堑壕的那批人后面撤退——后来才弄清，他们是西班牙人。我们原以为扬将军身边带有大批古巴人，并不知道这些古巴人根本没有露面；由于无从分辨古巴人和西班牙人，又断不定这些人是追击溃敌的古巴人，还是尾随第一批之后撤退的另一队西班牙兵（实情正是后者），我们没敢开火，转瞬之间他们已越过空地，消失得无影无踪。
 
@@ -794,9 +794,9 @@ Here, at the very outset of our active service, we suffered the loss of two as g
 Among the men who showed marked courage and coolness was the tall color-sergeant, Wright; the colors were shot through three times.
 
 ===Chinese===
-战斗刚打响伍德匆匆向前赶去之后，我就再没见到过他。开火时，有些士兵开始咒骂。“别骂娘——开枪！”伍德牵着马、大步走在小径上低喝道，众人大笑，随即又冷静下来。西班牙人的前哨离我们的前卫很近，接下来是几分钟最炽烈的对射，他们才被击退，穿过丛林溜向后方的主体防线。
+战斗刚打响伍德匆匆向前赶去之后，我就再没见到过他。开火时，有些士兵开始咒骂。「别骂娘——开枪！」伍德牵着马、大步走在小径上低喝道，众人大笑，随即又冷静下来。西班牙人的前哨离我们的前卫很近，接下来是几分钟最炽烈的对射，他们才被击退，穿过丛林溜向后方的主体防线。
 
-就在我们实战生涯的开端，我们便痛失穿军装的人中最英勇的两位。汉密尔顿·菲什中士在全线的最前端，一面督率尖兵组坚守职责、朝西班牙前卫的潜伏处回击，一面中弹，当场阵亡；与他同组的三名士兵也相继中弹。卡普伦上尉亲自率领前卫，在指挥上展现出同样的胆识与沉着，也身负重伤，几分钟后捐躯。连队的指挥权遂落到中尉小托马斯（Thomas）肩上。与卡普伦一样，托马斯也是父子相承在美国军队中服役的第五代，只是他这一支是在义勇军而非正规军；前面四代分别在独立战争、1812 年战争、美墨战争和南北战争中出过军人。几分钟后，托马斯腿部被射穿，指挥权又移交至少尉戴（Day）——他是“阿尔伯马尔”库欣（"Albemarle" Cushing）的侄子，就是那位击沉邦联巨型铁甲冲角舰的库欣。戴后来证明是我们最能干的军官之一，他继续把部队调度得滴水不漏，稳稳带向前进。L 连来自印第安领地（Indian Territory），连里的白人、印第安人和混血儿作战同样勇敢。麦克林托克上尉（Captain McClintock）奉命率他那一连亚利桑那人赶来接应。几分钟后他也腿部中弹，其职由他的中尉威尔科克斯（Wilcox）接替，后者带兵的老练干练与戴如出一辙。
+就在我们实战生涯的开端，我们便痛失穿军装的人中最英勇的两位。汉密尔顿·菲什中士在全线的最前端，一面督率尖兵组坚守职责、朝西班牙前卫的潜伏处回击，一面中弹，当场阵亡；与他同组的三名士兵也相继中弹。卡普伦上尉亲自率领前卫，在指挥上展现出同样的胆识与沉着，也身负重伤，几分钟后捐躯。连队的指挥权遂落到中尉小托马斯（Thomas）肩上。与卡普伦一样，托马斯也是父子相承在美国军队中服役的第五代，只是他这一支是在义勇军而非正规军；前面四代分别在独立战争、1812 年战争、美墨战争和南北战争中出过军人。几分钟后，托马斯腿部被射穿，指挥权又移交至少尉戴（Day）——他是「阿尔伯马尔」库欣（"Albemarle" Cushing）的侄子，就是那位击沉邦联巨型铁甲冲角舰的库欣。戴后来证明是我们最能干的军官之一，他继续把部队调度得滴水不漏，稳稳带向前进。L 连来自印第安领地（Indian Territory），连里的白人、印第安人和混血儿作战同样勇敢。麦克林托克上尉（Captain McClintock）奉命率他那一连亚利桑那人赶来接应。几分钟后他也腿部中弹，其职由他的中尉威尔科克斯（Wilcox）接替，后者带兵的老练干练与戴如出一辙。
 
 表现出过人胆识与沉着的人当中，有高个子掌旗中士赖特（Wright）；军旗被子弹三次射穿。
 
@@ -812,7 +812,7 @@ I now had under me Captains Luna, Muller, and Houston, and I began to take them 
 
 我抵达前沿后不久，布罗迪便中弹了，子弹打碎了他的一条手臂，打得他站在原地打了个旋。他自始至终顶在最前端，以自身的身影和表率把部下稳得纹丝不动；起初他拒绝去后方，但伤口痛得厉害，人又虚弱到站立不住，只得被送了下去。于是，伍德命我接替布罗迪执掌左翼并率之前进；我便过去了。
 
-这时我手下有卢纳（Luna）、穆勒（Muller）和休斯敦（Houston）三位上尉，我开始让他们疏开队形，穿过一片相当疏朗的林间高草地向前推进。我注意到休斯敦连里的古德里奇（Goodrich）跟在自己士兵身后跋涉，一门心思督促他们彼此保持适当间隔、放慢射速、仔细瞄准。待我走近该连的边缘，他瞥见我，把我错当成自己手下一名挤得过近的散兵，扬声喊道：“保持间隔，长官；保持间隔，往前推进。”
+这时我手下有卢纳（Luna）、马勒（Muller）和休斯敦（Houston）三位上尉，我开始让他们疏开队形，穿过一片相当疏朗的林间高草地向前推进。我注意到休斯敦连里的古德里奇（Goodrich）跟在自己士兵身后跋涉，一门心思督促他们彼此保持适当间隔、放慢射速、仔细瞄准。待我走近该连的边缘，他瞥见我，把我错当成自己手下一名挤得过近的散兵，扬声喊道：「保持间隔，长官；保持间隔，往前推进。」
 
 ===Original===
 A perfect hail of bullets was sweeping over us as we advanced. Once I got a glimpse of some Spaniards, apparently retreating, far in the front, and to our right, and we fired a couple of rounds after them. Then I became convinced, after much anxious study, that we were being fired at from some large red-tiled buildings, part of a ranch on our front. Smokeless powder, and the thick cover in our front, continued to puzzle us, and I more than once consulted anxiously the officers as to the exact whereabouts of our opponents. I took a rifle from a wounded man and began to try shots with it myself. It was very hot and the men were getting exhausted, though at this particular time we were not suffering heavily from bullets, the Spanish fire going high. As we advanced, the cover became a little thicker and I lost touch of the main body under Wood; so I halted and we fired industriously at the ranch buildings ahead of us, some five hundred yards off. Then we heard cheering on the right, and I supposed that this meant a charge on the part of Wood’s men, so I sprang up and ordered the men to rush the buildings ahead of us. They came forward with a will. There was a moment’s heavy firing from the Spaniards, which all went over our heads, and then it ceased entirely. When we arrived at the buildings, panting and out of breath, they contained nothing but heaps of empty cartridge-shells and two dead Spaniards, shot through the head.
@@ -836,7 +836,7 @@ General Rubin also reports that he lost but seven men killed. This is certainly 
 That afternoon we made camp and dined, subsisting chiefly on a load of beans which we found on one of the Spanish mules which had been shot. We also looked after the wounded. Dr. Church had himself gone out to the firing-line during the fight, and carried to the rear some of the worst wounded on his back or in his arms. Those who could walk had walked in to where the little field-hospital of the regiment was established on the trail. We found all our dead and all the badly wounded. Around one of the latter the big, hideous land-crabs had gathered in a gruesome ring, waiting for life to be extinct. One of our own men and most of the Spanish dead had been found by the vultures before we got to them; and their bodies were mangled, the eyes and wounds being torn.
 
 ===Chinese===
-鲁宾将军报告说他击退了美军的进攻；特赫伊罗中尉（Lieutenant Tejeiro）也在其书中声称，鲁宾将军迫使美国人后退，并把进攻兵力开列为三个正规步兵团，外加马萨诸塞第二团和第七十一纽约义勇团（这几支部队一枪未发，也根本不在战场附近），再加上十六个下马作战的骑兵连。换句话说，由于这五个步兵团每团辖十二个连，他把进攻兵力恰好夸大了五倍。至于那场“击退”，我方战线在任何地点都从未后退十码，推进实际上始终稳步向前；战斗开始一个半小时后，我们已完全占领西班牙人的全部阵地，他们的部队正成群结队地沿大路溃逃，只是我们的士兵精疲力竭，无力追击。
+鲁宾将军报告说他击退了美军的进攻；特赫伊罗中尉（Lieutenant Tejeiro）也在其书中声称，鲁宾将军迫使美国人后退，并把进攻兵力开列为三个正规步兵团，外加马萨诸塞第二团和第七十一纽约义勇团（这几支部队一枪未发，也根本不在战场附近），再加上十六个下马作战的骑兵连。换句话说，由于这五个步兵团每团辖十二个连，他把进攻兵力恰好夸大了五倍。至于那场「击退」，我方战线在任何地点都从未后退十码，推进实际上始终稳步向前；战斗开始一个半小时后，我们已完全占领西班牙人的全部阵地，他们的部队正成群结队地沿大路溃逃，只是我们的士兵精疲力竭，无力追击。
 
 鲁宾将军还报告说，己方仅阵亡七人。这肯定不确，因为奥尼尔上尉和我极其仔细地踏勘了战场，数出十一具西班牙人的尸体，全部由我们的掩埋队实际掩埋。可能还有两三个我们漏数的，但我认为我方官方报告所称发现四十二具西班牙人尸体也不准确——其所依据的战报里，恐怕有些西军死者被数了两三遍。说实话，我甚至怀疑他们的损失是否真比我们的重：他们躲在掩体后面，而我们常常在开阔地上推进；他们的主体防线早在我们逼近之前许久就已遁走。这是一片极其难攻的地形，一队精兵若指挥坚决，以一敌二敌三都可轻松扼守这道隘口。而实际上，我们以半正规军、半义勇军的兵力，把据守坚固阵地、数量占优的西班牙正规军逐了出去，自身损失并不为重。西班牙人的火力虽猛，依我看准头欠佳；我们只是远远站着朝他们射击时，他们打得很起劲，可一旦我们推进，他们总是在我们尚无机会与之接触之前许久便退走了。我们的士兵表现得的确非常出色——白人正规军、黑人正规军和莽骑兵同样优异。依我看，报界未能充分公正地对待白人正规军，原因很简单：谁都知道他们能打，而莽骑兵这支义勇部队、第十骑兵团这支黑人部队表现如何，此前颇多疑问；于是便有了以贬低第一正规骑兵团为代价来拔高我们战功的倾向——后者的勇气与良好表现被视作了理所当然。这场战斗的严酷远超伤亡数字所示，因为让新兵对抗看不见的敌人、在战友纷纷倒下之际仍稳步前进、只是偶尔才逮到还击的机会，实在是一种煎熬。伍德当年与阿帕奇人作战的经验，此刻大有用场。换一个全然的新手处在他那个位置上，像他这样实际上独立指挥一场战斗，处境会极其为难。这一仗扫清了通往圣地亚哥的道路，此后我们再未遭遇抵抗。
 
@@ -850,9 +850,9 @@ One of the men who fired first, and who displayed conspicuous gallantry was a Ch
 Thomas Isbell, a half-breed Cherokee in the squad under Hamilton Fish, was among the first to shoot and be shot at. He was wounded no less than seven times. The first wound was received by him two minutes after he had fired his first shot, the bullet going through his neck. The second hit him in the left thumb. The third struck near his right hip, passing entirely through the body. The fourth bullet (which was apparently from a Remington and not from a Mauser) went into his neck and lodged against the bone, being afterward cut out. The fifth bullet again hit his left hand. The sixth scraped his head and the seventh his neck. He did not receive all of the wounds at the same time, over half an hour elapsing between the first and the last. Up to receiving the last wound he had declined to leave the firing-line, but by that time he had lost so much blood that he had to be sent to the rear. The man’s wiry toughness was as notable as his courage.
 
 ===Chinese===
-遭此残害的那名莽骑兵在巴基·奥尼尔的连里；我们望着遗体时，奥尼尔转头问我：“上校，说起秃鹫，那不是惠特曼的诗句吗——‘它们啄去王公的眼睛，撕下国王的血肉’？”我回答说，这话出自何处我记不真切了。仅仅一个星期之后，我们便在为他的遗体遮挡猛禽了。
+遭此残害的那名莽骑兵在巴基·奥尼尔的连里；我们望着遗体时，奥尼尔转头问我：「上校，说起秃鹫，那不是惠特曼的诗句吗——『它们啄去王公的眼睛，撕下国王的血肉』？」我回答说，这话出自何处我记不真切了。仅仅一个星期之后，我们便在为他的遗体遮挡猛禽了。
 
-最早开枪、表现尤为英勇的士兵之一，是个切罗基混血儿，身上七处中弹，自然只得回美国本土去了。他在蒙托克角（Montauk Point）归队之前，还经历过一场小小的私人战争：他回去时发现一个牛仔拐跑了他的心上人，随后爆发的争斗中，他一枪打翻了情敌。L 连另一个同样表现卓著的，是埃利奥特·考丁。这些平原与山地的汉子，一生的习惯早已把他们磨炼得用铁一般的冷峻看待生死。我从两个瘦高个的俄克拉何马赶牛人身边走过时，听见一个说：“唉，有几个小伙子把命丢了！”另一个用南方平原那句冷峻的谚语回答：“好马也难免一死。”
+最早开枪、表现尤为英勇的士兵之一，是个切罗基混血儿，身上七处中弹，自然只得回美国本土去了。他在蒙托克角（Montauk Point）归队之前，还经历过一场小小的私人战争：他回去时发现一个牛仔拐跑了他的心上人，随后爆发的争斗中，他一枪打翻了情敌。L 连另一个同样表现卓著的，是埃利奥特·考丁。这些平原与山地的汉子，一生的习惯早已把他们磨炼得用铁一般的冷峻看待生死。我从两个瘦高个的俄克拉何马赶牛人身边走过时，听见一个说：「唉，有几个小伙子把命丢了！」另一个用南方平原那句冷峻的谚语回答：「好马也难免一死。」
 
 汉密尔顿·菲什班里的切罗基混血儿托马斯·伊斯贝尔（Thomas Isbell），是最早开枪、也最早挨枪的人之一。他负伤多达七处。第一处伤是在他打出第一枪两分钟后中的，子弹穿透颈部。第二处打中左手拇指。第三处打在右髋附近，贯穿全身。第四颗子弹（显然出自雷明顿而非毛瑟）射入颈部，抵在骨头上，后来被剜了出来。第五颗再度打中他的左手。第六颗擦过头部，第七颗擦过颈侧。这些伤并非一时所致，第一处与最后一处之间隔了半个多小时。直到最后一处负伤之前，他一直拒绝离开火线，但到那时他失血太多，只得被送往后方。这人钢筋铁骨般的坚韧，与他的勇气同样罕见。
 
@@ -998,7 +998,7 @@ Captain Mills was with me; gallant Ship had already been killed. Mills was an in
 ===Chinese===
 我的传令兵是个勇敢的哈佛小伙子，桑德斯（Sanders），来自马萨诸塞那座古色古香的老城塞勒姆（Salem）。在毒日头下、在闷热缠结的丛林里徒步当传令兵，差事极为苦重，暑热终于把他击倒了。他倒了下去，从此再没有完全恢复，后来死于热病。我另叫了一名士兵顶替，连他叫什么我都不知道。没过多久，我坐在路坎边，派他回去向碰见的任何一位将军请示：我部伤亡惨重，能否前进。他站起身来敬礼，随即一头栽倒在我的膝上——一颗子弹穿过了他的喉咙，割断了颈动脉。
 
-奥尼尔阵亡后，他那个连的士兵对他忠心耿耿，一时竟不知该跟谁走。他们当中一个叫亨利·巴德沙尔（Henry Bardshar）的亚利桑太大个子矿工，立即自任我的传令兵；从那一刻起，无论是这场战斗还是此后整个战役期间，他都比任何人更贴近我——连掌旗中士赖特（Wright）也不例外。
+奥尼尔阵亡后，他那个连的士兵对他忠心耿耿，一时竟不知该跟谁走。他们当中一个叫亨利·巴德沙尔（Henry Bardshar）的亚利桑那大个子矿工，立即自任我的传令兵；从那一刻起，无论是这场战斗还是此后整个战役期间，他都比任何人更贴近我——连掌旗中士赖特（Wright）也不例外。
 
 米尔斯上尉仍在我身边；英勇的希普已经阵亡。米尔斯是个无可替代的帮手，绝对冷静，绝对不为任何风浪所动。
 
@@ -1110,7 +1110,7 @@ Our artillery made one or two efforts to come into action on the firing-line of 
 ===Chinese===
 此刻，处于最前沿的六个骑兵团的所有残部悉归我节制——我是留在那里的最高军官——从下午直到当夜，我一直直接指挥着他们。第九团在右方，第十三步兵团随后开到它旁边。肯特步兵的其余部队在我们左方。第十团的安德森中尉（Lieutenant Anderson）、马勒中尉（Lieutenant Muller）和弗莱明中尉（Lieutenant Fleming）向我报到；安德森略带轻伤，却全不理会。他们三位同其他每一位军官一样，麾下都有各团的士兵；在密林中反复冲锋，这种混杂在所难免；这场仗实质上是连长们的仗，甚至几乎是班长们的仗。据守战壕和山岭的西班牙人已退向其后续部队，我们承受着步枪与重炮的双重猛击。我们所处的那一点，覆草的山顶浑圆平缓，遮蔽甚差，我便让士兵们伏在朝向我方的缓坡上。
 
-在最左端，第十团的贝克上尉（Captain Beck）带着自己的连和其他团的小股人马，行施着近乎独立的指挥权，西班牙人一有进攻的苗头就把他们顶回去。他那份不惜一切代价守住战线的命令，得自萨姆纳将军的另一位副官安德鲁斯中尉（Lieutenant Andrews），正如我的命令得自豪兹上尉。最后，一些步兵来接替了他，他这才归建到第十团其余部队那里；第十团恶战至天黑，温特少校（Major Wint）名列重伤员之中。W·N·史密斯中尉（Lieutenant W. N. Smith）阵亡。比奇洛上尉（Captain Bigelow）三处负伤。
+在最左端，第十团的贝克上尉（Captain Beck）带着自己的连和其他团的小股人马，行使着近乎独立的指挥权，西班牙人一有进攻的苗头就把他们顶回去。他那份不惜一切代价守住战线的命令，得自萨姆纳将军的另一位副官安德鲁斯中尉（Lieutenant Andrews），正如我的命令得自豪兹上尉。最后，一些步兵来接替了他，他这才归建到第十团其余部队那里；第十团恶战至天黑，温特少校（Major Wint）名列重伤员之中。W·N·史密斯中尉（Lieutenant W. N. Smith）阵亡。比奇洛上尉（Captain Bigelow）三处负伤。
 
 我们的炮兵也曾一两次设法开上步兵的射击线投入战斗，但黑火药使每次尝试都归于徒劳。西班牙人的火炮用无烟火药，位置很难判定。在这方面，他们同他们自己的步兵、同我们的正规步兵和下马骑兵不相上下；但我们仅有的两支义勇步兵团——第二马萨诸塞团（Second Massachusetts）和第七十一纽约义勇团——还有我们的炮兵，用的都是黑火药。这就使那两支装备着老式斯普林菲尔德步枪（Springfield）的义勇团队在战斗中几乎无所作为，对炮兵来说，只要在步枪射程之内摆开阵势，效果也差不多。炮一响，一股浓烟喷出来，悬在那块地方上空，成了绝好的靶标；不出半分钟，射程以内的每一门西班牙火炮和每一支步枪便都对准了这块暴露无遗的位置；结果，或长或短支撑一阵之后，炮必然被打哑或赶走。7 月 1 日，我们的火炮没有帮上什么忙。士兵们很快就看出了我方炮兵的这些毛病，但他们全然以哲人的态度处之，对它的失灵毫不介怀。相反，每听见我们的炮开火，他们就彼此咧嘴一笑，说道：「炮又开腔了；瞧多快又得哑。」而哑掉是笃定的。第十骑兵团 J·B·休斯中尉（Lieutenant J. B. Hughes）指挥的霍奇基斯一磅炮（Hotchkiss one-pounder）轻炮队，使用得极为英勇出色。
 
@@ -1174,7 +1174,7 @@ Crockett, the ex-Revenue officer from Georgia, was a slight man, not physically 
 So many acts of gallantry were performed during the day that it is quite impossible to notice them all, and it seems unjust to single out any; yet I shall mention a few, which it must always be remembered are to stand, not as exceptions, but as instances of what very many men did. It happened that I saw these myself. There were innumerable others, which either were not seen at all, or were seen only by officers who happened not to mention them; and, of course, I know chiefly those that happened in my own regiment.
 
 ===Chinese===
-克罗基特，那位佐治亚来的前国内收入局税官，是个瘦小的人，体格算不上强壮。他来对我说，挖壕他派不上多大用场，但他发现了一大批西班牙咖啡，只要我点头，他愿意把时间花给弟兄们煮咖啡。我万分爽快地批准了，于是克罗基特便掌勺当起了厨师，一干三四个钟头，直到堑壕挖成；他煮的咖啡，我们人人称道。
+克罗克特，那位佐治亚来的前国内收入局税官，是个瘦小的人，体格算不上强壮。他来对我说，挖壕他派不上多大用场，但他发现了一大批西班牙咖啡，只要我点头，他愿意把时间花给弟兄们煮咖啡。我万分爽快地批准了，于是克罗克特便掌勺当起了厨师，一干三四个钟头，直到堑壕挖成；他煮的咖啡，我们人人称道。
 
 这一天英勇事迹之多，根本无法一一表彰；单挑出任何几件来细说，似乎都有失公允；但我仍要提到几件——请永远记住，它们之立于此，不是作为例外，而是作为许许多多人所行所为的例证。这几件恰是我亲眼所见。此外还有无数件，或者根本无人看见，或者看见的军官碰巧没有说起；当然，我了解得最清楚的，主要还是我自己团里发生的事。
 
@@ -1182,7 +1182,7 @@ So many acts of gallantry were performed during the day that it is quite impossi
 Captain Llewellen was a large, heavy man, who had a grown-up son in the ranks. On the march he had frequently carried the load of some man who weakened, and he was not feeling well on the morning of the fight. Nevertheless, he kept at the head of his troop all day. In the charging and rushing, he not only became very much exhausted, but finally fell, wrenching himself terribly, and though he remained with us all night, he was so sick by morning that we had to take him behind the hill into an improvised hospital. Lieutenant Day, after handling his troop with equal gallantry and efficiency, was shot, on the summit of Kettle Hill. He was hit in the arm and was forced to go to the rear, but he would not return to the States, and rejoined us at the front long before his wound was healed. Lieutenant Leahy was also wounded, not far from him. Thirteen of the men were wounded and yet kept on fighting until the end of the day, and in some cases never went to the rear at all, even to have their wounds dressed. They were Corporals Waller and Fortescue and Trooper McKinley of Troop E; Corporal Roades of Troop D; Troopers Albertson, Winter, McGregor, and Ray Clark of Troop F; Troopers Bugbee, Jackson, and Waller of Troop A; Trumpeter McDonald of Troop L; Sergeant Hughes of Troop B; and Trooper Gievers of Troop G. One of the Wallers was a cowpuncher from New Mexico, the other the champion Yale high-jumper. The first was shot through the left arm so as to paralyze the fingers, but he continued in battle, pointing his rifle over the wounded arm as though it had been a rest. The other Waller, and Bugbee, were hit in the head, the bullets merely inflicting scalp wounds. Neither of them paid any heed to the wounds except that after nightfall each had his head done up in a bandage. Fortescue I was at times using as an extra orderly. I noticed he limped, but supposed that his foot was skinned. It proved, however, that he had been struck in the foot, though not very seriously, by a bullet, and I never knew what was the matter until the next day I saw him making wry faces as he drew off his bloody boot, which was stuck fast to the foot. Trooper Rowland again distinguished himself by his fearlessness.
 
 ===Chinese===
-卢埃伦上尉身材魁伟，是个大块头，行伍中还有他一个成年的儿子。行军时，他常替体力不支的士兵背枪扛包；开战那天早晨，他正不舒服。尽管如此，他全天都走在自己连队的前头。冲杀奔袭之中，他不仅精疲力竭，最后还重重摔倒，扭伤了筋骨；他虽然同我们一起熬了一整夜，到早晨已经病得不轻，我们只得把他抬到山后一座临时医院里。戴中尉（Lieutenant Day）以同样的英勇干练指挥完他的连之后，在水壶山顶中了弹。他手臂被打穿，被迫退往后方，却不肯回美国，伤还没好利索就早早赶回前线归队。利希中尉（Lieutenant Leahy）也在离他不远处负了伤。有十三名士兵带伤一直打到当天收兵，有的甚至根本没去过后方，连伤口都没有包扎。他们是 E 连的下士沃勒（Waller）、下士福蒂斯丘（Fortescue）和士兵麦金利（McKinley）；D 连的下士罗兹（Roades）；F 连的士兵阿尔伯森（Albertson）、温特（Winter）、麦格雷戈（McGregor）和雷·克拉克（Ray Clark）；A 连的士兵巴格比（Bugbee）、杰克逊（Jackson）和沃勒；L 连的号手麦克唐纳（McDonald）；B 连的军士休斯（Hughes）；还有 G 连的士兵吉弗斯（Gievers）。两个沃勒，一个是新墨西哥的牧牛郎，另一个是耶鲁的跳高冠军。前者的左臂被打穿，手指因此麻痹，但他继续作战，把步枪架在伤臂上射击，那条胳膊就好像是个枪架。另一个沃勒和巴格比都头部中弹，子弹只擦破了头皮。两人都没把伤当回事，只是入夜之后，各自用绷带把头缠上了。福蒂斯丘，我不时拉来当额外的传令兵使唤。我注意到他走路瘸，还以为他擦破了脚。后来才知道他是脚上中了子弹，虽不算太重；而我一直蒙在鼓里，直到第二天看见他龇牙咧嘴地脱那只血靴——靴子已经死死粘在脚上了。士兵罗兰（Rowland）又以他的无畏大放异彩。
+卢埃伦上尉身材魁伟，是个大块头，行伍中还有他一个成年的儿子。行军时，他常替体力不支的士兵背枪扛包；开战那天早晨，他正不舒服。尽管如此，他全天都走在自己连队的前头。冲杀奔袭之中，他不仅精疲力竭，最后还重重摔倒，扭伤了筋骨；他虽然同我们一起熬了一整夜，到早晨已经病得不轻，我们只得把他抬到山后一座临时医院里。戴中尉（Lieutenant Day）以同样的英勇干练指挥完他的连之后，在水壶山顶中了弹。他手臂被打穿，被迫退往后方，却不肯回美国，伤还没好利索就早早赶回前线归队。利希中尉（Lieutenant Leahy）也在离他不远处负了伤。有十三名士兵带伤一直打到当天收兵，有的甚至根本没去过后方，连伤口都没有包扎。他们是 E 连的下士沃勒（Waller）、下士福蒂斯丘（Fortescue）和士兵麦金利（McKinley）；D 连的下士罗兹（Roades）；F 连的士兵阿尔伯森（Albertson）、温特（Winter）、麦格雷戈（McGregor）和雷·克拉克（Ray Clark）；A 连的士兵巴格比（Bugbee）、杰克逊（Jackson）和沃勒；L 连的号手麦克唐纳（McDonald）；B 连的军士休斯（Hughes）；还有 G 连的士兵基弗斯（Gievers）。两个沃勒，一个是新墨西哥的牧牛郎，另一个是耶鲁的跳高冠军。前者的左臂被打穿，手指因此麻痹，但他继续作战，把步枪架在伤臂上射击，那条胳膊就好像是个枪架。另一个沃勒和巴格比都头部中弹，子弹只擦破了头皮。两人都没把伤当回事，只是入夜之后，各自用绷带把头缠上了。福蒂斯丘，我不时拉来当额外的传令兵使唤。我注意到他走路瘸，还以为他擦破了脚。后来才知道他是脚上中了子弹，虽不算太重；而我一直蒙在鼓里，直到第二天看见他龇牙咧嘴地脱那只血靴——靴子已经死死粘在脚上了。士兵罗兰（Rowland）又以他的无畏大放异彩。
 
 ===Original===
 For gallantry on the field of action Sergeants Dame, Ferguson, Tiffany, Greenwald, and, later on, McIlhenny, were promoted to second lieutenancies, as Sergeant Hayes had already been. Lieutenant Carr, who commanded his troop, and behaved with great gallantry throughout the day, was shot and severely wounded at nightfall. He was the son of a Confederate officer; his was the fifth generation which, from father to son, had fought in every war of the United States. Among the men whom I noticed as leading in the charges and always being nearest the enemy, were the Pawnee, Pollock, Simpson of Texas, and Dudley Dean. Jenkins was made major, Woodbury Kane, Day, and Frantz captains, and Greenway and Goodrich first lieutenants, for gallantry in action, and for the efficiency with which the first had handled his squadron, and the other five their troops﻿—for each of them, owing to some accident to his superior, found himself in command of his troop.
@@ -1190,7 +1190,7 @@ For gallantry on the field of action Sergeants Dame, Ferguson, Tiffany, Greenwal
 Dr. Church had worked quite as hard as any man at the front in caring for the wounded; as had Chaplain Brown. Lieutenant Keyes, who acted as adjutant, did so well that he was given the position permanently. Lieutenant Coleman similarly won the position of quartermaster.
 
 ===Chinese===
-因战场上的英勇表现，戴姆军士（Sergeant Dame）、弗格森军士（Sergeant Ferguson）、蒂芙尼军士（Sergeant Tiffany）、格林沃尔德军士（Sergeant Greenwald），加上稍晚的麦克尔亨尼军士（Sergeant McIlhenny），都被晋升为少尉——此前海斯军士（Sergeant Hayes）已经先行晋升。卡尔中尉指挥着自己的连，全天表现极为英勇，暮色降临时中弹重伤。他是一位南方邦联军官的儿子；从父到子，他那一族已是连续第五代人，参加了合众国的每一场战争。在我注意到的冲锋在前、始终最贴近敌人的士兵中，有波尼人波洛克（Pollock）、得克萨斯的辛普森（Simpson），还有达德利·迪安。詹金斯晋升少校，伍德伯里·凯恩、戴和弗兰茨（Frantz）晋升上尉，格林韦和古德里奇晋升中尉，表彰他们的战功，也表彰前者统带中队、后五人各带其连的干练——因为他们每个人都因上官偶遭不测，而临危受命执掌起自己的连。
+因战场上的英勇表现，戴姆军士（Sergeant Dame）、弗格森军士（Sergeant Ferguson）、蒂法尼军士（Sergeant Tiffany）、格林沃尔德军士（Sergeant Greenwald），加上稍晚的麦克尔亨尼军士（Sergeant McIlhenny），都被晋升为少尉——此前海斯军士（Sergeant Hayes）已经先行晋升。卡尔中尉指挥着自己的连，全天表现极为英勇，暮色降临时中弹重伤。他是一位南方邦联军官的儿子；从父到子，他那一族已是连续第五代人，参加了合众国的每一场战争。在我注意到的冲锋在前、始终最贴近敌人的士兵中，有波尼人波洛克（Pollock）、得克萨斯的辛普森（Simpson），还有达德利·迪安。詹金斯晋升少校，伍德伯里·凯恩、戴和弗兰茨（Frantz）晋升上尉，格林韦和古德里奇晋升中尉，表彰他们的战功，也表彰前者统带中队、后五人各带其连的干练——因为他们每个人都因上官偶遭不测，而临危受命执掌起自己的连。
 
 丘奇医生（Dr. Church）救护伤员之辛劳，不亚于前线的任何人；随军牧师布朗（Chaplain Brown）也是如此。代理副官的基斯中尉（Lieutenant Keyes）干得极为出色，这一职务后来正式授予了他。科尔曼中尉（Lieutenant Coleman）同样赢得了军需官的职位。
 
@@ -1577,9 +1577,9 @@ Most of them looked upon the bronze with the critical eyes of professionals. I d
 
 Darnell, McGinty, Wood, Smoky Moore, and a score of others took part in these exhibitions, which included not merely feats in mastering vicious horses, but also feats of broken horses which the riders had trained to lie down at command, and upon which they could mount while at full speed.
 ===Chinese===
-一位老朋友、德国大使馆的冯·斯特恩伯格男爵（Baron von Sternberg）来营中同我共度了一周。他年仅十七岁时便以骠骑兵的身份参加过普法战争，是有名的神枪手——正是阿奇博尔德·福布斯（Archibald Forbes）那篇纪实故事《猪犬》（“The Pig-dog”）里的主人公「小男爵」。多年来，他和我一直在畅谈组建一支恰如我指挥的这种团队的种种可能，他对它怀有浓厚的兴趣。说真的，我曾请求德国大使准许他随团去圣地亚哥，只是没有获准。
+一位老朋友、德国大使馆的冯·斯特恩伯格男爵（Baron von Sternberg）来营中同我共度了一周。他年仅十七岁时便以骠骑兵的身份参加过普法战争，是有名的神枪手——正是阿奇博尔德·福布斯（Archibald Forbes）那篇纪实故事《猪犬》（"The Pig-dog"）里的主人公「小男爵」。多年来，他和我一直在畅谈组建一支恰如我指挥的这种团队的种种可能，他对它怀有浓厚的兴趣。说真的，我曾请求德国大使准许他随团去圣地亚哥，只是没有获准。
 
-解散前的一个礼拜天，我在布朗随军牧师对士兵们的讲道之后，补了一小段劝勉性的布道。我对他们说，我多么为他们骄傲，但告诫他们别以为从此便可回去躺在功劳簿上；我叮嘱他们记住：虽然有那么十天八天，世人愿意把他们当英雄看待，可过了那阵子，他们就会发现，自己必须像所有人一样埋头苦干，除非甘愿被看作一无所用的废物。他们对这篇布道欣然领受，我希望其中一些人真的受益。无论如何，他们以一种实在得多的方式回报了我的感情。一天下午，布罗迪中校把我从帐篷里请了出去（这位勇武的老伙计已归队来同我们团聚），我到外面一看，全团已列成空心方阵，军官和掌旗中士站在当中。我走进阵中，一名士兵走上前来，代表全团把雷明顿那尊精美的青铜雕塑《驯烈马师》（“The Broncobuster”）赠给了我。从这样一个团送出的礼物，再没有比这更贴切的了；我不仅喜欢它，更为促使他们合力相赠的那份情谊深深感动。随后他们鱼贯而过，我一一握手道别。
+解散前的一个礼拜天，我在布朗随军牧师对士兵们的讲道之后，补了一小段劝勉性的布道。我对他们说，我多么为他们骄傲，但告诫他们别以为从此便可回去躺在功劳簿上；我叮嘱他们记住：虽然有那么十天八天，世人愿意把他们当英雄看待，可过了那阵子，他们就会发现，自己必须像所有人一样埋头苦干，除非甘愿被看作一无所用的废物。他们对这篇布道欣然领受，我希望其中一些人真的受益。无论如何，他们以一种实在得多的方式回报了我的感情。一天下午，布罗迪中校把我从帐篷里请了出去（这位勇武的老伙计已归队来同我们团聚），我到外面一看，全团已列成空心方阵，军官和掌旗中士站在当中。我走进阵中，一名士兵走上前来，代表全团把雷明顿那尊精美的青铜雕塑《驯烈马师》（"The Broncobuster"）赠给了我。从这样一个团送出的礼物，再没有比这更贴切的了；我不仅喜欢它，更为促使他们合力相赠的那份情谊深深感动。随后他们鱼贯而过，我一一握手道别。
 
 他们大多数人是以行家的挑剔眼光来看这尊铜像的。世上是否还有第二个团，拥有这么多能骑最狂野、最危险之马的骑手，我很怀疑。在蒙托克角的时候，有一天，第三骑兵团的几名士兵正准备乘马操练，他们的一匹马摔下骑手，跑脱了。这引起了我们一些人的注意，他们踱过去看那骑兵重新上马。他立刻又被摔了下来——那马是一匹红栗色的大个子烈马，是我平生所见最会尥蹶子的家伙之一——他的同伴们没有一个愿意骑这畜生。我们的人自然冷嘲热讽，对方便激他们自己来骑。挑战当场就被接下，唯一的问题是：队伍里那一打出名的驯烈马师该由谁出手。他们最后选中了一个叫达内尔（Darnell）的人。大家商定第二天马匹精力充沛时进行试验，于是第二天，两个团的大多数人都聚到我帐篷前的一大片开阔平地上——那里是旅部所在。结果，在一场谁见了都要叫好的野骑好戏之后——那场较量里，人们简直不知该更惊叹这匹马罕见的凶悍与矫健的蛮力，还是骑手的骑术与胆量——达内尔大获全胜，鞍座自始至终纹丝未动。此后几乎每天都有驯烈马的表演，团里所有的顶尖骑手各显神通，不仅骑遍我们自己的劣马，别的团里哪匹马被认为性情恶劣，也照骑不误。
 
@@ -1593,8 +1593,6 @@ Next morning Sergeant Wright took down the colors, and Sergeant Guitilias the st
 临近结束的时候，我们还搞过两三次乘马操练；总统莅临营地那天，我们同其余骑兵一样骑马列队迎候。遣散前的最后一夜，是在喧闹却全然无害的狂欢中度过的，我索性听之任之。队伍里各式各样的庆祝都有：科罗拉多一位曾以人民党（Populist）候选人身份竞选过司法部长的人，发表了一通鼓吹自由铸造银币的热烈演说；几个大学生出身的小伙子唱了歌；但大多数人是以即兴的舞蹈来抒发情怀。舞蹈由印第安人领头，纯血统与混血一视同仁，牛仔和矿工们也欢欢喜喜地加入，围成一圈圈呼啸哼吼的舞阵，绕着他们燃起的一大堆篝火蹦跳旋转。
 
 第二天早晨，赖特中士最后一次降下国旗，吉蒂利亚斯中士（Sergeant Guitilias）收起团旗；马匹、步枪和团里其余的公产都已上缴归库；军官与士兵们握手道别，随后便各奔南北的家门——少数人回东部的大城市去，多数人则重新转向西部和奇异的西南部的平原、群山与荒漠。这一天是 9 月 15 日，为时四个月的团队生活就此落幕——这个团里的战士，是穿上合众国军装的人当中最英勇的一批。
-
----
 
 ===Original===
 The regiment was a wholly exceptional volunteer organization, and its career cannot be taken as in any way a justification for the belief that the average volunteer regiment approaches the average regular regiment in point of efficiency until it has had many months of active service. In the first place, though the regular regiments may differ markedly among themselves, yet the range of variation among them is nothing like so wide as that among volunteer regiments, where at first there is no common standard at all; the very best being, perhaps, up to the level of the regulars (as has recently been shown at Manila), while the very worst are no better than mobs, and the great bulk come in between.7 The average regular regiment is superior to the average volunteer regiment in the physique of the enlisted men, who have been very carefully selected, who have been trained to life in the open, and who know how to cook and take care of themselves generally.
@@ -1945,8 +1943,6 @@ Lieutenants W. E. Shipp and W. H. Smith were killed, not far from each other, wh
 
 希普中尉（W. E. Shipp）与史密斯中尉（W. H. Smith）在水壶山山坡上英勇率领各自的连队冲锋时阵亡，两人倒下之处相距不远。他们身后都撇下了遗孀和年幼的孩子。
 
----
-
 ===Original===
 Captain (now Colonel) A. L. Mills, the Brigade Adjutant-General, has written me some comments on my account of the fight on July 1st. It was he himself who first brought me word to advance. I then met Colonel Dorst﻿—who bore the same message﻿—as I was getting the regiment forward. Captain Mills was one of the officers I had sent back to get orders that would permit me to advance; he met General Sumner, who gave him the orders, and he then returned to me. In a letter to me Colonel Mills says in part:
 
@@ -1957,7 +1953,7 @@ Captain (now Colonel) A. L. Mills, the Brigade Adjutant-General, has written me 
 > I reached the head of the regiment as you came out of the lane and gave you the orders to enter the action. These were that you were to move, with your right resting along the wire fence of the lane, to the support of the regular cavalry then attacking the hill we were facing. “The red-roofed house yonder is your objective,” I said to you. You moved out at once and quickly forged to the front of your regiment. I rode in rear, keeping the soldiers and troops closed and in line as well as the circumstances and conditions permitted. We had covered, I judge, from one-half to two-thirds the distance to Kettle Hill when Lieutenant-Colonel Garlington, from our left flank called to me that troops were needed in the meadow across the lane. I put one troop (not three, as stated in your account8) across the lane and went with it. Advancing with the troop, I began immediately to pick up troopers of the Ninth Cavalry who had drifted from their commands, and soon had so many they demanded nearly all my attention. With a line thus made up, the colored troopers on the left and yours on the right, the portion of Kettle Hill on the right of the red-roofed house was first carried. I very shortly thereafter had a strong firing-line established on the crest nearest the enemy, from the corner of the fence around the house to the low ground on the right of the hill, which fired into the strong line of conical straw hats, whose brims showed just above the edge of the Spanish trench directly west of that part of the hill.9 These hats made a fine target! I had placed a young officer of your regiment in charge of the portion of the line on top of the hill, and was about to go to the left to keep the connection of the brigade﻿—Captain McBlain, Ninth Cavalry, just then came up on the hill from the left and rear﻿—when the shot struck that put me out of the fight.
 
 ===Chinese===
-> 您从洼路中出来时，我赶到了团的最前头，向您下达了投入战斗的命令。命令是：您部右翼沿洼路的铁丝栅栏行进，去支援正在攻打我们当面那座山的正规骑兵。「那边那座红屋顶的房子就是您的目标，」我对您说。您立刻出动，很快便冲到了自己全团的最前面。我骑行在后面，在情况与条件允许的范围内，尽量使士兵和各连保持密集、保持战线齐整。据我判断，我们已走完到水壶山全程的二分之一至三分之二，这时，加林顿中校（Lieutenant-Colonel Garlington）从我们的左翼向我喊话，说洼路对面的草场上需要部队。我把一个连（不是您记述8里所说的三个连）派过洼路，并随它同行。同这个连一道推进时，我立刻着手收拢那些同本队走散的第九骑兵团士兵，不多时便收了那么多，几乎占去我的全部注意力。用这样凑成的一条散兵线——左侧是有色人种士兵，右侧是您的士兵——红屋顶房子右侧的那段水壶山率先被攻取。此后不久，我便在离敌人最近的山脊上建起一条坚固的散兵线，从房子四周栅栏的拐角起，一直延展到山右侧的低地；这条线朝那密密一排锥形草帽开火，草帽的帽檐恰好露在那段山头正西面的西班牙战壕壕沿之上9。这些草帽可是绝佳的靶子！我已指派您团里的一名年轻军官掌管山顶那一段战线，正要到左翼去维系全旅的衔接——第九骑兵团的麦克布莱恩上尉（Captain McBlain）恰于此时从左后方向上了山——就在这时，一发子弹击中了我，把我打出了战斗。
+> 您从洼路中出来时，我赶到了团的最前头，向您下达了投入战斗的命令。命令是：您部右翼沿洼路的铁丝栅栏行进，去支援正在攻打我们当面那座山的正规骑兵。「那边那座红屋顶的房子就是您的目标，」我对您说。您立刻出动，很快便冲到了自己全团的最前面。我骑行在后面，在情况与条件允许的范围内，尽量使士兵和各连保持密集、保持战线齐整。据我判断，我们已走完到水壶山全程的二分之一至三分之二，这时，加林顿中校（Lieutenant-Colonel Garlington）从我们的左翼向我喊话，说洼路对面的草场上需要部队。我把一个连（不是您记述8里所说的三个连）派过洼路，并随它同行。同这个连一道推进时，我立刻着手收拢那些同本队走散的第九骑兵团士兵，不多时便收了那么多，几乎占去我的全部注意力。用这样凑成的一条散兵线——左侧是有色人种士兵，右侧是您的士兵——红屋顶房子右侧的那段水壶山率先被攻取。此后不久，我便在离敌人最近的山脊上建起一条坚固的散兵线，从房子四周栅栏的拐角起，一直延展到山右侧的低地；这条线朝那密密一排锥形草帽开火，草帽的帽檐恰好露在那段山头正西面的西班牙战壕壕沿之上9。这些草帽可是绝佳的靶子！我已指派您团里的一名年轻军官掌管山顶那一段战线，正要到左翼去维系全旅的衔接——第九骑兵团的麦克布莱恩上尉（Captain McBlain）恰于此时从左后方登上了山——就在这时，一发子弹击中了我，把我打出了战斗。
 
 ===Original===
 There were many wholly erroneous accounts of the Guasimas fight published at the time, for the most part written by newspapermen who were in the rear and utterly ignorant of what really occurred. Most of these accounts possess a value so purely ephemeral as to need no notice. Mr. Stephen Bonsal, however, in his book, *The Fight for Santiago*, has cast one of them in a more permanent form; and I shall discuss one or two of his statements.
@@ -1969,7 +1965,7 @@ On page 90 Mr. Bonsal says that in making the “precipitate advance” there 
 ===Chinese===
 当时发表的关于瓜西马斯（Guasimas）之战的记述，许多全然错误，其中大部分出自身在后方、对实际经过一无所知的报记者之手。这些记述大多价值昙花一现，无须理会。不过，斯蒂芬·邦萨尔（Stephen Bonsal）先生在他的《为圣地亚哥而战》（*The Fight for Santiago*）一书里，把其中一则铸成了较为持久的形态；我将讨论他的一两个论断。
 
-邦萨尔先生并未亲历那场战斗；而且，据我所知，他从不曾与骑兵一同临阵。他在书里附了一张他想像中的散兵战场地图；但这份图与实际战场之间的相似，不过是众所周知的「蒙茅斯之于马其顿」（莎士比亚《亨利五世》中的著名类比）罢了。战场上有一条小溪，邦萨尔先生的地图上也有一条。真正的小溪自山间流下，横过谷中大路，在大路与山径之间向下流去，离山径远远的。邦萨尔小溪的流向却与真实小溪成直角，而且两条路都横穿——也就是说，它是往山上流的。很难相信，这张邦萨尔地图会出自身于莽骑兵所走的那条山径、又知道战斗发生在何处的人之手。邦萨尔地图上西班牙战线的位置，与实际情况恰成正相反。
+邦萨尔先生并未亲历那场战斗；而且，据我所知，他从不曾与骑兵一同临阵。他在书里附了一张他想像中的散兵战场地图；但这份图与实际战场之间的相似，不过是众所周知的「蒙茅斯之于马其顿」（莎士比亚《亨利五世》中的著名类比）罢了。战场上有一条小溪，邦萨尔先生的地图上也有一条。真正的小溪自山间流下，横过谷中大路，在大路与山径之间向下流去，离山径远远的。邦萨尔小溪的流向却与真实小溪成直角，而且两条路都横穿——也就是说，它是往山上流的。很难相信，这张邦萨尔地图会出自走过莽骑兵所行那条山径、又知道战斗发生在何处的人之手。邦萨尔地图上西班牙战线的位置，与实际情况恰成正相反。
 
 第 90 页，邦萨尔先生说，「鲁莽急进」之际，正规军与莽骑兵之间存在着一种争先的较量，结果双方都不顾死活地抢着往前赶，要比谁先打到西班牙人。事实恰恰相反。官方报告表明，扬将军的纵队到达西班牙人阵地后曾等候了一阵，好让莽骑兵（他们走的是更难走的路）赶上来。伍德上校让他的纵队保持快步行进，无非是为了开打时正规军不至于无人支援；而事实上，战斗在两翼几乎同时打响。
 
@@ -2014,8 +2010,6 @@ General Wheeler remained throughout steadfast against any retreat from before Sa
 邦萨尔先生声称有色正规团之于白人正规团效率更优，此说不值一论。他断言，惠勒将军抗命挑起了瓜西马斯之战。米利中尉（Lieutenant Miley）在其《随沙夫特在古巴》（*In Cuba with Shafter*）一书第 83 页表明，惠勒将军是在接到那道据称被他违抗的命令之前打的那一仗。惠勒将军当时在岸上主持指挥；他奉命与敌接触，而他又是生就一身「求战锋芒」（fighting edge）的人，这就意味着他必定要打。任何够格的将领在此情形下都断无不打之理；唯一的问题只在这一仗该怎么打。战争就是要战斗；军人的头号大罪是怯懦。
 
 惠勒将军自始至终坚决反对从圣地亚哥城下撤兵。但是，使大军在圣地亚哥城下坚守不撤、直至城陷的功劳，应归于华盛顿的当局——在战局这至为关键的阶段，他们毅然否决了前线最高将领们局部后撤或放弃夺城之议，显示出高明一筹。
-
----
 
 ===Original===
 The following note, written by Sergeant E. G. Norton, of B Troop, refers to the death of his brother, Oliver B. Norton, one of the most gallant and soldierly men in the regiment:
@@ -2103,8 +2097,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
 晋授荣誉准将。
 第一义勇骑兵团中校西奥多·罗斯福，因 1898 年 7 月 1 日古巴圣地亚哥战斗中的英勇表现。（已获提名荣誉上校，衔阶自 1898 年 6 月 24 日起算。）
 
----
-
 ===Original===
 > **Sir**: I have the honor to invite attention to the following list of officers and enlisted men who specially distinguished themselves in the action at Las Guasimas, Cuba, June 24, 1898.
 > These officers and men have been recommended for favorable consideration by their immediate commanding officers in their respective reports, and I would respectfully urge that favorable action be taken.
@@ -2129,8 +2121,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
 
  *美国义勇军少将，指挥官*。
 
----
-
 ===Original===
 > **Sir**: By direction of the major-general commanding the Cavalry Division, I have the honor to submit the following report of the engagement of a part of this brigade with the enemy at Guasimas, Cuba, on June 24th, accompanied by detailed reports from the regimental and other commanders engaged, and a list of the killed and wounded:
 > ⋮
@@ -2151,8 +2141,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
 
  *美国义勇军准将，指挥官*。
 
----
-
 ===Original===
 > **Sir**: I have the honor to recommend Hon. Theodore Roosevelt, late Colonel First United States Volunteer Cavalry, for a medal of honor, as a reward for conspicuous gallantry at the battle of San Juan, Cuba, on July 1, 1898.
 > Colonel Roosevelt by his example and fearlessness inspired his men, and both at Kettle Hill and the ridge known as San Juan he led his command in person. I was an eye witness of Colonel Roosevelt’s action.
@@ -2171,8 +2159,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
 
  *美国义勇军少将*。
 
----
-
 ===Original===
 > **My dear Colonel**: I saw you lead the line up the first hill﻿—you were certainly the first officer to reach the top﻿—and through your efforts, and your personally jumping to the front, a line, more or less thin, but strong enough to take it, was led by you to the San Juan or first hill. In this your life was placed in extreme jeopardy, as you may recall, and as it proved by the number of dead left in that vicinity. Captain Stevens, then of the Ninth Cavalry, now of the Second Cavalry, was with you, and I am sure he recalls your gallant conduct. After the line started on the advance from the first hill, I did not see you until our line was halted, under a most galling fire, at the extreme front, where you afterwards entrenched. I spoke to you there and gave instructions from General Sumner that the position was to be held and that there would be no further advance till further orders. You were the senior officer there, took charge of the line, scolded me for having my horse so high upon the ridge; at the same time you were exposing yourself most conspicuously, while adjusting the line, for the example was necessary, as was proved when several colored soldiers﻿—about eight or ten, Twenty-fourth Infantry, I think﻿—started at a run to the rear to assist a wounded colored soldier, and you drew your revolver and put a short and effective stop to such apparent stampede﻿—it quieted them. That position was hot, and now I marvel at your escaping there﻿ ﻿…
 > Very sincerely yours,
@@ -2182,8 +2168,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
 > **亲爱的上校**：我亲眼看见您率领战线冲上第一座山——您无疑是第一个登上山顶的军官——凭借您的努力，凭借您亲身一跃居前，一条多少有些单薄、却足以夺山的战线，由您引领着冲向了圣胡安山、也就是第一座山。在此过程中，您的性命处于极度的险境，这您自己想必记得，遗留在那一带的尸体也足资证明。史蒂文斯上尉当时与您同在，他原属第九骑兵团，如今在第二骑兵团，我确信他也记得您的英勇行止。战线自第一座山向前推进之后，直到我方战线在最炽烈的压制炮火下于最前沿停止前进——也就是您随后构筑工事之处——我才再见到您。我在那里同您说过话，并传达萨姆纳将军的指示：该阵地必须坚守，未奉后续命令不得再进。您是那里军衔最高的军官，接管了整条战线，还训了我一顿，怪我把马带到了山脊上那么高的地方；与此同时，您却在调整战线时暴露得无比显眼——这个榜样是必需的，下述一事可为佐证：几名有色士兵——约八到十人，我记得是第二十四步兵团的——跑步奔向后方，去救护一名负伤的有色士兵，您拔出左轮手枪，简短而有效地制止了这场眼见要成的溃逃——他们随即安静下来。那个阵地炮火炙热，如今您竟能从那里全身而退，我回想起来仍觉称奇……
 > 谨致真挚的问候，
 > 罗伯特·L·豪兹。
-
----
 
 ===Original===
 > I hereby certify that on July 1, 1898, Colonel (then Lieutenant-Colonel) Theodore Roosevelt, First Volunteer Cavalry, distinguished himself through the action, and on two occasions during the battle when I was an eyewitness, his conduct was most conspicuous and clearly distinguished above other men, as follows:
@@ -2200,8 +2184,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
  *美国义勇军助理副官长（A.A.G.）上尉*
 
  *（美国第六骑兵团中尉）*
-
----
 
 ===Original===
 > **Sir**: In compliance with the request, contained in your letter of April 30th, of the Board convened to consider the awarding of brevets, medals of honor, etc., for the Santiago Campaign, that I state any facts, within my knowledge as Adjutant-General of the Brigade in which Colonel Theodore Roosevelt served, to aid the Board in determining, in connection with Colonel Roosevelt’s application for a medal of honor, whether his conduct at Santiago was such as to distinguish him above others, I have the honor to submit the following:
@@ -2220,8 +2202,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
 > A·L·米尔斯，
 
  *美国陆军上校，总监*。
-
----
 
 ===Original===
 > **Sir**: I have the honor to make the following statement relative to the conduct of Colonel Theodore Roosevelt, late First United States Volunteer Cavalry, during the assault upon San Juan Hill, July 1, 1898.
@@ -2244,8 +2224,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
  *美国义勇军少将*。
 
  *指挥古巴圣地亚哥军区*。
-
----
 
 ===Original===
 > **Sir**: I have the honor to recommend that a “Congressional Medal of Honor” be given to Theodore Roosevelt (late Colonel First Volunteer Cavalry), for distinguished conduct and conspicuous bravery in command of his regiment in the charge on San Juan Hill, Cuba, July 1, 1898.
@@ -2281,8 +2259,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
 
  *（原第九骑兵团中尉）*
 
----
-
 ===Original===
 > **Sir**: Believing that information relating to superior conduct on the part of any of the higher officers who participated in the Spanish-American War (and which information may not have been given) would be appreciated by the Department over which you preside, I have the honor to call your attention to the part borne by Colonel Theodore Roosevelt, of the late First United States Volunteer Cavalry, in the battle of July 1st last. I do this not only because I think you ought to know, but hecause his regiment as a whole were very proud of his splendid actions that day and believe they call for that most coveted distinction of the American officer, the Medal of Honor. Held in support, he brought his regiment, at exactly the right time, not only up to the line of regulars, but went through them and headed, on horseback, the charge on Kettle Hill; this being done on his own initiative, the regulars as well as his own men following. He then headed the charge on the next hill, both regulars and the First United States Volunteer Cavalry following. He was so near the intrenchments on the second hill, that he shot and killed with a revolver one of the enemy before they broke completely. He then led the cavalry on the chain of hills overlooking Santiago, where he remained in charge of all the cavalry that was at the extreme front for the rest of that day and night. His unhesitating gallantry in taking the initiative against intrenchments lined by men armed with rapid fire guns certainly won him the highest consideration and admiration of all who witnessed his conduct throughout that day.
 > What I here write I can bear witness to from personally having seen.
@@ -2299,8 +2275,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
 
  *美国第一义勇骑兵团前少校*。
 
----
-
 ===Original===
 > I was Colonel Roosevelt’s orderly at the battle of San Juan Hill, and from that time on until our return to Montauk Point. I was with him all through the fighting, and believe I was the only man who was always with him, though during part of the time Lieutenants Ferguson and Greenwald were also close to him. He led our regiment forward on horseback until he came to the men of the Ninth Cavalry lying down. He led us through these and they got up and joined us. He gave the order to charge on Kettle Hill, and led us on horseback up the hill, both Rough Riders and the Ninth Cavalry. He was the first on the hill, I being very nearly alongside of him. Some Spanish riflemen were coming out of the intrenchments and he killed one with his revolver. He took the men on to the crest of the hill and bade them begin firing on the blockhouse on the hill to our left, the one the infantry were attacking. When we took it, he gave the order to charge, and led the troops on Kettle Hill forward against the blockhouse on our front. He then had charge of all the cavalry on the hills overlooking Santiago, where we afterwards dug our trenches. He had command that afternoon and night, and for the rest of the time commanded our regiment at this point.
 > Yours very truly,
@@ -2310,8 +2284,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
 > 圣胡安山之战时，我是罗斯福上校的勤务兵，此后一直做到我们返回蒙托克角为止。整个战斗期间我都在他身边，而且我相信，始终不离他左右的唯有我一人——尽管有一段时间，弗格森中尉与格林沃尔德中尉也曾紧随其侧。他策马率领我团前进，直到遇见卧倒在地的第九骑兵团士兵。他带领我们从他们中间穿过，他们便起身加入了我们。他下达了冲锋水壶山的命令，策马率我们冲上山去，莽骑兵与第九骑兵团并肩同冲。他第一个登上山头，我几乎与他并辔而行。几名西班牙步枪手正从战壕里爬出来，他用左轮手枪击毙了其中一人。他把士兵们带向山顶，命令他们开始射击我们左面山上的碉堡，就是步兵正在攻打的那一座。拿下它之后，他下令冲锋，率领水壶山上的部队扑向我们正面的碉堡。随后，他统辖俯瞰圣地亚哥各山上的全部骑兵，我们后来便在那里掘壕据守。那天下午和夜里均由他执掌指挥，此后一段时间，我团在该处亦归他节制。
 > 谨此，
 > H·P·巴德沙尔
-
----
 
 ===Original===
 > **Dear Sir**: At your request, I send you the following extracts from my diary, and from notes taken on the day of the assault on San Juan. I kept in my pocket a small pad on which incidents were noted daily from the landing until the surrender. On the day of the fight notes were taken just before Grimes fired his first gun, just after the third reply from the enemy﻿—when we were massed in the road about seventy paces from Grimes’ guns, and when I was beginning to get scared and to think I would be killed﻿—at the halt just before you advanced, and under the shelter of the hills in the evening. Each time that notes were taken, the page was put in an envelope addressed to my wife. At the first chance they were mailed to her, and on my arrival in the United States the story of the fight, taken from these notes, was entered in the diary I keep in a book. I make this lengthy explanation that you may see that everything put down was fresh in my memory.
@@ -2490,9 +2462,9 @@ I would have been deeply touched if the officers had given me this testimonial, 
  Lieutenant Tejeiro, while rightly claiming credit for the courage shown by the Spaniards, also praises the courage and resolution of the Americans, saying that they fought, “*con un arrojo y una decision verdaderamente admirables*.” He dwells repeatedly upon the determination with which our troops kept charging though themselves unprotected by cover. As for the Spanish troops, all who fought them that day will most freely admit the courage they showed. At El Caney, where they were nearly hemmed in, they made a most desperate defence; at San Juan the way to retreat was open, and so, though they were seven times as numerous, they fought with less desperation, but still very gallantly. ↩︎
 
 ===Chinese===
-4. 利纳雷斯将军（General Linares）麾下驻圣地亚哥的西班牙军队总计 6,000 人：正规军 4,000 人，义勇军 1,000 人，另有来自各舰的海军陆战队和水兵 1,000 人。（录自英国领事弗雷德里克·W·拉姆斯登〔Frederick W. Ramsden〕日记，7 月 1 日条。）次日又有 4,000 名援军开入。这 6,000 人中，约有 600 人在埃尔卡内，900 人在港湾入口处的炮台里。特赫伊罗中尉称，埃尔卡内有 520 人，港湾入口炮台有 970 人，防线之内有 3,000 人，且不计留作预备队的骑兵和治安警卫队。他无疑大大低报了西军兵力：比如他对第 135 页提到的工兵处处未作交代；照他的数字算来，西班牙炮兵总共不过 32 人。他把骑兵、治安警卫队和原先驻扎斗牛场（Plaza del Toros）的海军陆战队一概排除在外，可他后来又提到，这些陆战队被调了上来，其指挥官布斯塔门特（Bustamente）身负重伤；他写道，骑兵曾前出掩护步兵撤退，而西班牙人那天傍晚试图向前推进时，我亲眼看见他们的骑兵开了上来——大多是下了马的——我们还打死了他们的许多马匹；再后来，我又见到并同当时一并负伤的治安警卫队军官和士兵谈过话﻿——那是在他们的妻小逃出城后，我把这些妻小送还给他们时的事。工兵虽被排除在外，特赫伊罗中尉却又提到，工兵上校同炮兵上校一样负了伤。四千五百这个数字，对抵抗惠勒所部进攻的西军兵力而言，无疑仍是少报。特赫伊罗中尉的数字漫不经心：他在一处说圣胡安阵地由两个连共 250 名士兵据守，随后又改称由三个连据守，兵力记作 300﻿——这么一来每连平均 100 人，而非 125 人。接着他又提到另一梯队的两个连，位置恰与其他各连构成交叉火力。毫无疑问，圣胡安堡本堡的碉堡与堑壕仅由三四百人据守；它们是霍金斯（Hawkins）亲率第六和第十六步兵团攻取的；而且它们不过是西班牙人所据守的那条由丘陵、堑壕、牧场屋舍与碉堡构成的防线上的一个点，我们把西军从整条防线上逐了出去。后来城池投降时，交出的未负伤部队逾 8,000 人，步枪和卡宾枪逾 16,000 支；到那时，海军陆战队和水兵当然早已撤走，义勇军也已解散。
+4. 利纳雷斯将军（General Linares）麾下驻圣地亚哥的西班牙军队总计 6,000 人：正规军 4,000 人，义勇军 1,000 人，另有来自各舰的海军陆战队和水兵 1,000 人。（录自英国领事弗雷德里克·W·拉姆斯登〔Frederick W. Ramsden〕日记，7 月 1 日条。）次日又有 4,000 名援军开入。这 6,000 人中，约有 600 人在埃尔卡内，900 人在港湾入口处的炮台里。特赫伊罗中尉称，埃尔卡内有 520 人，港湾入口炮台有 970 人，防线之内有 3,000 人，且不计留作预备队的骑兵和治安警卫队。他无疑大大低报了西军兵力：比如他对第 135 页提到的工兵全未交代；照他的数字算来，西班牙炮兵总共不过 32 人。他把骑兵、治安警卫队和原先驻扎斗牛场（Plaza del Toros）的海军陆战队一概排除在外，可他后来又提到，这些陆战队被调了上来，其指挥官布斯塔门特（Bustamente）身负重伤；他写道，骑兵曾前出掩护步兵撤退，而西班牙人那天傍晚试图向前推进时，我亲眼看见他们的骑兵开了上来——大多是下了马的——我们还打死了他们的许多马匹；再后来，我又见到并同当时一并负伤的治安警卫队军官和士兵谈过话——那是在他们的妻小逃出城后，我把这些妻小送还给他们时的事。工兵虽被排除在外，特赫伊罗中尉却又提到，工兵上校同炮兵上校一样负了伤。四千五百这个数字，对抵抗惠勒所部进攻的西军兵力而言，无疑仍是少报。特赫伊罗中尉的数字漫不经心：他在一处说圣胡安阵地由两个连共 250 名士兵据守，随后又改称由三个连据守，兵力记作 300——这么一来每连平均 100 人，而非 125 人。接着他又提到另一梯队的两个连，位置恰与其他各连构成交叉火力。毫无疑问，圣胡安堡本堡的碉堡与堑壕仅由三四百人据守；它们是霍金斯（Hawkins）亲率第六和第十六步兵团攻取的；而且它们不过是西班牙人所据守的那条由丘陵、堑壕、牧场屋舍与碉堡构成的防线上的一个点，我们把西军从整条防线上逐了出去。后来城池投降时，交出的未负伤部队逾 8,000 人，步枪和卡宾枪逾 16,000 支；到那时，海军陆战队和水兵当然早已撤走，义勇军也已解散。
 以上这些数字，我一概取自西班牙一方的说法。我倾向于认为，实际数目远大于此处所列。怀利中尉（Lieutenant Wiley）在其著作《随沙夫特在古巴》（*In Cuba with Shafter*）——此书实际上近乎一份官方陈述——中说，投降的西班牙军队将近 11,000 人；被俘士兵致沙夫特将军的那封引人瞩目的信里，西班牙人自己给出的也是这个数字，怀利将该信全文引录。特赫伊罗中尉在其书第十四章解释说，义勇军在战事结束前业已解散，海军陆战队和水兵当然早已撤走，另有近千人阵亡、被俘或死于创伤与疾病，如此算来，西军总数当不少于 14,000 人。扣除 2 日开到的援军，这意味着 1 日当天在场的西班牙人约有 10,000 名；果真如此，肯特和惠勒当面之敌至少与他们兵力相当。
-在西班牙人的伤亡数字上，特赫伊罗中尉自相矛盾。他把西军当日总损失记作 593 人，包括阵亡 94 人、失踪 121 人、被俘 2 人﻿——合计 217 人。可他又说，埃尔卡内的 520 人中仅有 80 人生还，其余 440 人或死或俘，或下落不明。我们攻陷城池后，在各医院里发现重伤和患病的西班牙人逾 2,000 名；一经查问，我发现其中超过三分之一是伤员。由这些事实看来，我认为把西班牙人的战斗总损失记作至少 1,200 人是稳妥的，其中死伤合计逾千。
+在西班牙人的伤亡数字上，特赫伊罗中尉自相矛盾。他把西军当日总损失记作 593 人，包括阵亡 94 人、失踪 121 人、被俘 2 人——合计 217 人。可他又说，埃尔卡内的 520 人中仅有 80 人生还，其余 440 人或死或俘，或下落不明。我们攻陷城池后，在各医院里发现重伤和患病的西班牙人逾 2,000 名；一经查问，我发现其中超过三分之一是伤员。由这些事实看来，我认为把西班牙人的战斗总损失记作至少 1,200 人是稳妥的，其中死伤合计逾千。
 特赫伊罗中尉在为西班牙人的勇烈正当争誉之余，也称许美国人的胆气与果决，说他们以「一种真正令人叹服的勇猛与决绝」（*con un arrojo y una decision verdaderamente admirables*）作战。他反复致意于我军自身毫无掩体护身、却仍冲锋不辍的那股决绝。至于西班牙军队，凡当天与之交手的人，无不乐于承认他们展现的勇气。在埃尔卡内，他们几乎被团团围住，作了极为殊死的抵抗；在圣胡安，退路敞开，因此尽管他们人多七倍，作战便少了那股拼死之劲，但仍十分英勇。 ↩︎
 
 ===Original===

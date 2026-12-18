@@ -41,9 +41,6 @@ Smoky had watched the whole proceedings with a lot of interest, the many horses,
 
 ===Chinese===
 烟儿兴致勃勃地看完了全程：这么多的马、这么多的人，逼得他把眼睛耳朵都使唤到了极限；他时不时转过身来，冲这一切打出几声低低的响鼻，那意思明白得跟说话一样：论热闹，眼前这一场，准把他从前见识过的一切全比了个稀碎。
-
----
-
 ===Original===
 “Come and get it, you Rannies!” It was the cook’s holler for the riders to come and eat. About then Smoky seen Clint headed towards him and where he’d been left picketed. A little rub back of the ear and Smoky was led to the rope corral, unsaddled, and turned in with the remuda.
 
@@ -120,13 +117,13 @@ But Clint knowed what was the matter, he could hear the thump thump of Smoky’s
 Smoky watched the cowboy leave him to go to where his saddle was laying on the ground out a ways. He watched him put the saddle on the strange horse, and when Clint came back leading the horse and finished saddling by Smoky, that pony nipped at the cowboy’s chap’ leg the same as to say “Stick around a spell.”
 
 ===Chinese===
-烟儿望着牛仔离开他，走到不远处鞍子撂在地上的地方。他望着他把鞍子放上那匹生马的背。等克林特牵着马回来、在烟儿旁边把鞍备齐整时，小马轻轻咬了咬牛仔的皮套裤腿，那意思像是说：「再陪俺待一阵嘛。」
+烟儿望着牛仔离开他，走到不远处鞍子撂在地上的地方。他望着他把鞍子放上那匹生马的背。等克林特牵着马回来、在烟儿旁边把鞍备齐整时，小马轻轻咬了咬牛仔的皮套裤腿，那意思像是说：「再陪我待一阵嘛。」
 
 ===Original===
 Clint did stick around for a spell. He wasted a lot of good company time fooling with the latigos and seeing that his rope was coiled up neat, and even though he knowed that as a good cowboy he should been helping tearing down camp, he stuck by the corral and Smoky till the last rider had caught, saddled, and rode his horse away. The remuda was let out then, the wrangler circled the bunch and started grazing ’em till the wagons started again for that night’s grounds.
 
 ===Chinese===
-克林特还真多待了一阵。他摆弄摆弄拉蒂戈革条，再把绳圈盘得整整齐齐，把大好的相处的工夫全「浪费」在这些上头；他也明明知道，照一个好牛仔的本分，这会儿该去搭手拆营才对，可他就是在畜栏边、在烟儿身边待着不走，直到最后一名骑手抓完马、备好鞍、骑马走人。之后雷穆达被放了出来，马倌（wrangler）兜着马群转圈，领它们啃草，直等到大车重新上路，奔当晚的营地去。
+克林特还真多待了一阵。他摆弄摆弄拉蒂戈革条，再把绳圈盘得整整齐齐，把大好的牧场工时全「浪费」在这些上头；他也明明知道，照一个好牛仔的本分，这会儿该去搭手拆营才对，可他就是在畜栏边、在烟儿身边待着不走，直到最后一名骑手抓完马、备好鞍、骑马走人。之后雷穆达被放了出来，马倌（wrangler）兜着马群转圈，领它们啃草，直等到大车重新上路，奔当晚的营地去。
 
 ===Original===
 Smoky was hazed along and lost in the big horse herd, Clint watched him and when he couldn’t see him no more started coiling up the big cable, which was the rope corral used on open range, and with the help of another rider put it in one of the wagons where it’d be easy reached again.
@@ -198,7 +195,7 @@ He kept one eye on the ponies as he worked and if any restless bronc showed indi
 But Smoky and Pecos, which was his brother, had give no such a excuse to the wrangler. They both seemed mighty satisfied, and after they’d had a good drink in the cool stream, and a good roll afterwards, put their time in getting away with all the blue joint grass they could. Every once in a while Smoky would raise his head, and chewing on a mouthful of the tall feed, would look up at the ridges around him, then towards the camp and wonder at the noise the cook was making with his pots and pans. All had him interested, it was all new, and with the nicker he’d often hear from one side of the scattered remuda and then the other, the steady ring of the horse bells and all. The little horse wasn’t hankering for anything only just what he was in the thick of.
 
 ===Chinese===
-倒是烟儿和佩科斯——就是他那位兄弟——没给马倌任何这样的口实。他俩看上去都知足得很：在清凉的溪水里灌了个饱，跟着又美美打了个滚，之后便把光阴全用在能骗到嘴多少蓝茎草（blue joint）上头。烟儿时不时抬起头，嚼着满满一口高草，望望四周的山梁，再望望营地方向，纳闷厨子把锅碗瓢盆敲出了什么名堂。样样都叫他上心，样样都新鲜：散开的雷穆达这一头、那一头不时传来低嘶，马铃铛的脆响连绵不绝，还有这一切的一切。这匹小马什么都不馋，只馋他正泡在里头的这份日子。
+倒是烟儿和佩科斯——就是他那位兄弟——没给马倌任何这样的口实。他俩看上去都知足得很：在清凉的溪水里灌了个饱，跟着又美美打了个滚，之后便把光阴全用在能吃到嘴多少蓝茎草（blue joint）上头。烟儿时不时抬起头，嚼着满满一口高草，望望四周的山梁，再望望营地方向，纳闷厨子把锅碗瓢盆敲出了什么名堂。样样都叫他上心，样样都新鲜：散开的雷穆达这一头、那一头不时传来低嘶，马铃铛的脆响连绵不绝，还有这一切的一切。这匹小马什么都不馋，只馋他正泡在里头的这份日子。
 
 ===Original===
 He’d been grazing for a good long time, and the sun was hitting towards the ridges to the west, when to the south a ways he noticed a big dust a soaring up the sky and a mile high. There was a steady rumbling noise as the dust came closer and pretty soon he could make out the bellering of the critter. A big herd it was, the “combings” of the first “circle,” and a thousand head or more of white-faced, brockle-faced, speckled, red, black, and all colors and sizes of range cattle topped a ridge and on a high lope was swung towards the “cutting grounds.”
@@ -313,9 +310,6 @@ He watched it long into the night till all was quiet and the fire had dwindled d
 
 ===Chinese===
 他望着那火光，望到深夜，直到万籁俱寂、火苗萎成了一堆红炭；头一茬值夜快到换班的时候了，烟儿还望着。佩科斯在不远处已经迷迷糊糊，不多时烟儿也犯起了困，便跟着他打起盹来。
-
----
-
 ===Original===
 A new day was no more than hinted by the paling sky to the east when the “nighthawk” begin bunching the ponies and hazing ’em towards camp. It was still faint daylight when the catch ropes was a hissing over the ponies heads once again and loops settled around slick necks. Broncs was drug out, and a fighting against the saddle while the sun was still back of the ridges, but the day’s work had started at the roundup camp.
 

@@ -210,10 +210,6 @@ But Smoky, eyes half closed and not seeing, head near touching the ground, and t
 ===Chinese===
 可烟儿两眼半阖着，什么也看不见，脑袋几乎贴到地上，剩下的那副身子还在拼命撑着不倒——他像是压根儿没听见。
 
----
-
-			
-
 ===Original===
 Many months had passed and many things happened since Smoky had been hazed away from his home range on the Rocking R. There’d been long nights of traveling when many miles was covered and very little feed was got on the way. Then long, weary miles of travel had accumulated till near a thousand of ’em separated him from the country where he’d been born and raised.
 
@@ -398,7 +394,7 @@ The cowboy up on top of the corral had laughed and enjoyed the performance all t
 The breed layed in a heap, never moving; and then the cowboy, finally getting serious, was for getting him out of there before the horse spotted him, and reduced him into thin air. Somehow, he wasn’t caring to see a human get tore apart and right before his eyes that way even if that human did deserve killing; but Smoky’s interest was all for shedding the saddle right then and all that carried the breed’s smell; finally it begin to slip;﻿—higher and higher on his withers it went till the high point was reached, and then it started going down. When it reached the ground the hackamore had come off with it, and before Smoky, slick and clean, straightened up again, the breed had picked himself up, and without the help of the cowboy, sneaked out of the corral.
 
 ===Chinese===
-混血儿堆作一团，一动不动；牛仔这才正经起来，琢磨着趁马还没瞧见他，先把他弄出去，免得他被撕扯成一阵青烟。说不好为什么，人叫活活撕开、还当着自己的面这么撕——这景象他就是不想看，哪怕那人真该杀；可烟儿那会儿的心思全在甩掉鞍子上，甩掉一切沾着混血儿气味的东西；鞍子终于开始滑了；——在耆甲上越蹭越高，蹭过了高点，又往下走。等鞍子落到地上，笼头也跟着一齐脱落；还没等浑身精光、利利索索的烟儿重新站直，混血儿已经自己爬了起来，不用牛仔搭手，溜出了畜栏。
+混血儿堆作一团，一动不动；牛仔这才正经起来，琢磨着趁马还没瞧见他，先把他弄出去，免得他被撕扯成一阵青烟。说不好为什么，人叫活活撕开、还当着自己的面这么撕——这景象他就是不想看，哪怕那人真该杀；可烟儿那会儿的心思全在甩掉鞍子上，甩掉一切沾着混血儿气味的东西；鞍子终于开始滑了；——在鬐甲上越蹭越高，蹭过了高点，又往下走。等鞍子落到地上，笼头也跟着一齐脱落；还没等浑身精光、利利索索的烟儿重新站直，混血儿已经自己爬了起来，不用牛仔搭手，溜出了畜栏。
 
 ===Original===
 The next few minutes was used by that cowboy in telling the breed to get another horse saddled and hit the trail while the hitting was good, and helping him getting his horses together, boosted him out of camp.﻿—But the breed wasn’t thru with Smoky, he was going to “tend to him” again some other time.
@@ -434,11 +430,7 @@ But the breed hadn’t been for quitting﻿—he couldn’t stand to have anythi
 And, that’s how come, when he started out after Smoky again in the fall he knowed just where to place a relay string of ponies. At the other end was a trap corral and well hid. Then the breed spotted the horse late one afternoon, and fell in behind him and the other wild ones he was with. It had been a long chase; the wild ones had dropped out of the run one by one and branched to one side, but Smoky and the rest of the strongest had kept on right along on the trail where the breed had stationed his fresh relay horses. Finally, and as the breed kept a coming in on ’em with fresh horses, the strongest of the mustangs kept a branching out; but Smoky had kept on straight ahead, till, leg weary and staggering, he’d found himself in the wings of the trap corral, and then inside, past being able to see the grinning halfbreed who’d closed the gate on him.
 
 ===Chinese===
-于是，等到那年秋天他再出动去追烟儿，换乘班的马该摆在哪儿，他早已门儿清。另一头，是一座藏得严严实实的陷阱畜栏（trap corral）。一天后半晌，混血儿远远盯上了那匹马，缀上了他和他一起的野马。那是一场长追；野马一匹接一匹退出了狂奔，拐向一旁，可烟儿和几匹最壮实的，一直顺着那条道跑下去——道上正是混血儿摆好的新换乘马。到后来，混血儿骑着新换乘的马步步逼近，最强健的那几匹野马也一匹匹散了拐开；唯独烟儿照直往前，跑到最后，两腿又乏又晃，一抬头已经站在陷阱畜栏的两翼里，跟着就进了栏——人已经木然，连那关上栏门、咧嘴而笑的混血儿都顾不上看了。
-
----
-
-			
+于是，等到那年秋天他再出动去追烟儿，换乘班的马该摆在哪儿，他早已门儿清。另一头，是一座藏得严严实实的陷阱畜栏（trap corral）。一天后半晌，混血儿远远盯上了那匹马，缀上了他和他一起的野马。那是一场长追；野马一匹接一匹退出了狂奔，拐向一旁，可烟儿和几匹最壮实的，一直顺着那条道跑下去——道上正是混血儿摆好的新换乘马。到后来，混血儿骑着新换乘的马步步逼近，最强健的那几匹野马也一匹匹散了拐开；唯独烟儿照直往前，跑到最后，四腿又乏又晃，一抬头已经站在陷阱畜栏的两翼里，跟着就进了栏——他已经木然，连那关上栏门、咧嘴而笑的混血儿都顾不上看了。
 
 ===Original===
 A few days went by when Smoky seemed in a trance. He remembered some of being led and jerked all the way back to the breed’s hangout, of being saddled the next day and jerked around some more, and then rode out, and with spur and quirt, made to trot around. He didn’t realize the breed had set on him or he didn’t seem to care. The little hay that was throwed out to him wasn’t noticed, and hardly did he drink﻿—only if by chance he happened to mope around the corral and find himself standing in the stream that was running in one side of it.

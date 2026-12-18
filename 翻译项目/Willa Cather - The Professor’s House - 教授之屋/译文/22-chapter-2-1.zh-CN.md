@@ -12,7 +12,8 @@ One cold, clear night in the fall I started out to hunt up a freight crew that w
 I happened along when a jackpot was running. Two of the fellows I’d come for were in it, and they naturally wanted to finish the hand. I stood by the door with my watch, keeping time for them. Among the players I saw two sheep men who always liked a lively game, and one of the bystanders told me you had to buy a hundred dollars’ worth of chips to get in that night. The crowd was fussing about one fellow, Rodney Blake, who had come in from his engine without cleaning up. That wasn’t customary; the minute a man got in from his run, he took a bath, put on citizen’s clothes, and went to a barber. This Blake was a new fireman on our division. He’d come up town in his greasy overalls and sweaty blue shirt, with his face streaked up with smoke. He’d been drinking; he smelled of it, and his eyes were out of focus. All the other men were clean and freshly shaved, and they were sore at Blake—said his hands were so greasy they marked the cards. Some of them wanted to put him out of the game, but he was a big, heavy-built fellow, and nobody wanted to be the man to do it. It didn’t please them any better when he took the jackpot.
 
 ===Chinese===
-我赶过去的时候，正赶上一个大彩池。我要找的两个人中有两个正在局里，自然想把这一手打完。我拿着表站在门边，替他们掐着点。牌桌当中，我认出了两个养羊的伙计，他们一向爱玩大的；旁边一个看客告诉我，那晚要上桌，非得买一百美元的筹码不可。那一屋子人正为一个家伙闹得不痛快——罗德尼·布雷克（Rodney Blake），他是刚从机车上下来的，连脸都没洗一把。这可不合规矩；一个人一跑完车，头一件事就是洗澡、换上便装、上理发店。这个布雷克是我们这一段新来的司炉工。他穿着一身油乎乎的工装裤、一件汗透的蓝衬衫就上了街，脸上还带着一道道烟灰的痕迹。他喝了酒；一身酒气，眼神也散了焦。在场的别人都干干净净、刚刮过脸，都对布雷克一肚子火——说他那双手油得在牌上留印子。有几个想把他赶出局，可他是个膀大腰圆的壮汉，谁也不想当那个出头的人。等他一把赢走了大彩池，大伙儿心里就更不痛快了。
+
+我赶过去的时候，正赶上一个大彩池。我要找的班组里有两个人正在局里，自然想把这一手打完。我拿着表站在门边，替他们掐着点。牌桌当中，我认出了两个养羊的伙计，他们一向爱玩大的；旁边一个看客告诉我，那晚要上桌，非得买一百美元的筹码不可。那一屋子人正为一个家伙闹得不痛快——罗德尼·布雷克（Rodney Blake），他是刚从机车上下来的，连脸都没洗一把。这可不合规矩；一个人一跑完车，头一件事就是洗澡、换上便装、上理发店。这个布雷克是我们这一段新来的司炉工。他穿着一身油乎乎的工装裤、一件汗透的蓝衬衫就上了街，脸上还带着一道道烟灰的痕迹。他喝了酒；一身酒气，眼神也散了焦。在场的别人都干干净净、刚刮过脸，都对布雷克一肚子火——说他那双手油得在牌上留印子。有几个想把他赶出局，可他是个膀大腰圆的壮汉，谁也不想当那个出头的人。等他一把赢走了大彩池，大伙儿心里就更不痛快了。
 
 ===Original===
 I got my two men and hurried them out, and two others from the row along the wall took their places. One of the chaps who left with me asked me to go up to his house and get his grip with his work clothes. He’d lost every cent of his pay cheque and didn’t want to face his wife. I asked him who was winning.
@@ -45,7 +46,8 @@ I thought I’d better follow him home. I knew he lodged with an old Mexican wom
 I struck a match and lit a candle. The bed took up half the room; on the dresser was a grip with his clean clothes in it, just as he’d brought it in from his run. I took out the clothes and began picking up the money; got the bills out of his hat, emptied his pockets, and collected the coins that lay in the hollow of the bed about his hips, and put it all into the grip. Then I blew out the light and sat down to listen. I trusted all the boys who were at the Ruby Light that night, except Barney Shea. He might try to pull something off on a stranger, down in Mexican town. We had a quiet night, however, and a cold one. I found Blake’s winter overcoat hanging on the wall and wrapped up in it. I wasn’t a bit sorry when the roosters began to crow and the dogs began barking all over Mexican town. At last the sun came up and turned the desert and the ’dobe town red in a minute. I began to shake the man on the bed. Waking men who didn’t want to get up was part of my job, and I didn’t let up on him until I had him on his feet.
 
 ===Chinese===
-我想我还是跟着他回家为好。我知道他寄住在一个老墨西哥女人家里，在机车库后面那个黄皮肤区。他那间屋的门朝着街，漆成天蓝色。他进了屋，既没点灯，也没动手脱衣，就那么原样一头栽倒在床上睡着了。他的帽子卡在床头的铁栏杆中间，金币从口袋里滚出来，在黑暗里满光地板地乱滚。
+
+我想我还是跟着他回家为好。我知道他寄住在一个老墨西哥女人家里，在机车库后面那个土黄街区。他那间屋的门朝着街，漆成天蓝色。他进了屋，既没点灯，也没动手脱衣，就那么原样一头栽倒在床上睡着了。他的帽子卡在床头的铁栏杆中间，金币从口袋里滚出来，在黑暗里满光地板地乱滚。
 我划了一根火柴，点上一支蜡烛。那张床占了半间屋子；梳妆台上放着一只旅行袋，里头是他那身干净衣裳，还是他跑车回来时拎进来的样子。我把衣裳掏出来，开始捡钱；从帽子里把钞票取出来，掏空他的口袋，把在他腰边床褥凹处散落的硬币都收拢，全装进那只旅行袋里。然后我吹灭了灯，坐下来听动静。那夜在「红宝石之光」的人我都信得过，只除了巴尼·谢。在墨西哥人镇那边，他对一个外乡人说不定会动手脚。然而那一夜很太平，也很冷。我找到布雷克挂在墙上的冬大衣，把自己裹了进去。等到公鸡开始打鸣、满墨西哥人镇的狗都叫起来，我可一点儿也不觉得难受。太阳终于升起来，一眨眼就把那片沙漠和那座土坯小镇染成了红色。我开始摇床上那个人。把不想起床的人叫醒，本就是我分内的事，我不依不饶，直到把他从床上弄起来站直了为止。
 
 ===Original===
@@ -60,8 +62,9 @@ I told him I didn’t want anything off him but breakfast, and I wanted that pre
 “It’s worse than wet. You oughtn’t to go up town without changing. You’re a stranger here, and it makes a bad impression.”
 
 ===Chinese===
+
 「嗨，小子，来叫我班的？」
-我跟他说，我来叫他，是请他去哈维之家（Harvey House）吃一顿早饭。「你欠我个人情。昨儿夜里是我把你弄回来的。」
+我跟他说，我来叫他，是请他去哈维旅馆（Harvey House）吃一顿早饭。「你欠我个人情。昨儿夜里是我把你弄回来的。」
 「行啊，有伴儿我乐意。等我稍微洗一把。」他拿着肥皂、毛巾和梳子走进院子——那是个齐齐整整、铺着沙子的小方院，四周围满花和藤蔓——在水泵下面的石槽边洗起来。接着他喊我过去给他往头上抽水。他在那股凉水里淋了几秒钟，便直起腰来，牙齿捉对儿打架。
 「这下子谁脑袋里的威士忌都该冲干净了，是不是？真痛快，汤姆。」过了一会儿他开始摸自己两侧的口袋。「我是做了个什么梦呢，还是昨儿夜里我连着赢了一串大彩池？」
 「钱在你旅行袋里，」我告诉他。「这钱你不配得，你醉成那样根本顾不上它。我只好跟着你，从泥地里把它捡起来。」

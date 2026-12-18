@@ -84,7 +84,7 @@ The morning of our days are bright,
  眼看狂风粗暴地袭来，
  
 
- 将它们的美丽摧折：——
+ 将它们的美丽摧折——
 这就是我们的人生。何等多变！
  
 
@@ -104,7 +104,7 @@ The morning of our days are bright,
  在我们眼前一一凋零，
  
 
- 又默默离去；——
+ 又默默离去——
 这就是我们的人生——谁能说清
  
 

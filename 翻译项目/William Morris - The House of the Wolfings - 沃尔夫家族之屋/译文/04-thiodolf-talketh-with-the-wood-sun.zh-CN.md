@@ -21,11 +21,11 @@ Therewith he laughed out amid the wildwood, and his speech became song, and he s
 外面，月光如一川洪流漫铺在草地上，夜露正降于通宵最寒的时辰，泥土吐着芬芳：整座居所此刻都已入眠，再辨认不出任何生灵的声息，唯有远处草场传来一头失犊母牛的低鸣，又有一只白鸮绕着大屋顶（the Roof）的檐际翻飞，发出野性的啼声，恍若对业已沉寂的欢愉的嘲弄。
 西奥多夫转向树林，稳步穿过疏疏落落的榛树，由此走入山毛榉林的深处；那榉树的树干生得光滑银灰，高耸而密匝：他一路向前，如行熟径，其实并无路径，直到全部月光都被榉叶密织的顶盖吞没；然而纵使一片幽暗，人到了那里，仍不能不觉得头顶的翠盖是绿的。他不顾黑暗，继续前行，终见前方微光一现，愈近愈亮，直到他踏进一小片林中草地；草皮在那里重新生长，只是草质稀薄，因四周高树围得紧密，少有日光透到草上。此刻草地之上的天穹里已有一线光亮，却不全是月光；只是难以断言那光究竟是昨日的余忆，还是明日的先许，因为除天穹之冠顶外，从这里几乎望不见多少天空，皆因四周高树的树梢遮蔽。
 西奥多夫从山毛榉林铺满果壳的地面上跨出、踏上草地稀薄的草时，上方的天穹也好，四近的树木也罢，一概不看，双眼只直直望向草地正中的那个所在：这也无足为奇；因为那里的一方石椅上坐着一位绝色女子，衣饰晶光璀璨，她的长发铺在灰石之上，在月光下颜色淡得恰似八月的夜、镰刀未入垄之前的麦亩。她坐在那里，仿佛正等候着某个人；他也不驻足，不迟疑，径直走到她跟前，将她拥入怀中，吻她的唇、她的眼，她也回吻他；随后他在她身旁坐下。她眼中含着温存的眷顾，开口说道：
-“西奥多夫啊，你好生悍勇，竟全无惧色地拥我入怀、与我亲吻，仿佛你在草场上遇着的是一位埃尔克族（Elkings）的少女：而我，却是你亲族诸神（the Gods）之女，是一位择亡者（Chooser of the Slain）！是啊，而且是在大战前夜、你开赴喋血之阵的黎明将临之际！”
-“林阳（Wood-Sun）啊，”他说，“你是我年少时寻得的生命珍宝，是我如今须髯渐灰之际仍拥在怀中的生命之爱。我几时惧怕过你，林阳？我初见你那时可曾惧怕？那时我们立于榛树环绕的战场之上，我们两个活人立于死者之间。而我的剑染着仇敌之血，我的衣裳染着我自己的血；我因一日鏖战而困乏，因屡受重击而昏沉，自觉正缓缓晕入死亡。而你就立在我面前，生机充盈，唇边眼底俱带笑意；你的衣裳洁净鲜明，你的双手却沾着血污：于是你握住我那只血污疲惫的手，吻了我已呈灰白的唇，说道：‘随我来。’我挣扎着要随你去，却不能够；我的创伤太多太重。然而在那病痛与疲惫之间，我竟是欢欣的；因为我对自己说：这便是战士之死，它甜美无比。这作何解？人们曾这样议论我：他太年轻，不堪迎战仇敌；可难道我竟太年轻，不配一死么？”
+「西奥多夫啊，你好生悍勇，竟全无惧色地拥我入怀、与我亲吻，仿佛你在草场上遇着的是一位埃尔克族（Elkings）的少女：而我，却是你亲族诸神（the Gods）之女，是一位择亡者（Chooser of the Slain）！是啊，而且是在大战前夜、你开赴喋血之阵的黎明将临之际！」
+「林阳（Wood-Sun）啊，」他说，「你是我年少时寻得的生命珍宝，是我如今须髯渐灰之际仍拥在怀中的生命之爱。我几时惧怕过你，林阳？我初见你那时可曾惧怕？那时我们立于榛树环绕的战场之上，我们两个活人立于死者之间。而我的剑染着仇敌之血，我的衣裳染着我自己的血；我因一日鏖战而困乏，因屡受重击而昏沉，自觉正缓缓晕入死亡。而你就立在我面前，生机充盈，唇边眼底俱带笑意；你的衣裳洁净鲜明，你的双手却沾着血污：于是你握住我那只血污疲惫的手，吻了我已呈灰白的唇，说道：『随我来。』我挣扎着要随你去，却不能够；我的创伤太多太重。然而在那病痛与疲惫之间，我竟是欢欣的；因为我对自己说：这便是战士之死，它甜美无比。这作何解？人们曾这样议论我：他太年轻，不堪迎战仇敌；可难道我竟太年轻，不配一死么？」
 说罢，他在荒林之间放声大笑，言语化作歌吟，唱道：
 
-> “我们在榛树的环阵中戮力，饮尽了战阵之酒：
+> 「我们在榛树的环阵中戮力，饮尽了战阵之酒：
  
 
  自日轮高悬的时辰，直到她沉落的时刻：
@@ -82,7 +82,7 @@ Therewith he laughed out amid the wildwood, and his speech became song, and he s
  
 
  整个大地被雷霆惊骇，雷声正滚在我们交鸣的刀剑上方。
-> “这时一位王在我面前倒下，其余两人继续猛扑，
+> 「这时一位王在我面前倒下，其余两人继续猛扑，
  
 
 ===Original===
@@ -104,7 +104,7 @@ Therewith he laughed out amid the wildwood, and his speech became song, and he s
  
 
  血水与雨水交融，泥土因而芬芳。
-> “我在那战阵的束带间久久回旋腾挪，
+> 「我在那战阵的束带间久久回旋腾挪，
  
 
  当着那些熊罴般突进之敌：此时从灰暗的世界里奔涌而出
@@ -155,7 +155,7 @@ Therewith he laughed out amid the wildwood, and his speech became song, and he s
 
 ===Chinese===
  各自拄着剑柄，彼此对望。
-> “后来雨势渐收，云幕掀起一角，
+> 「后来雨势渐收，云幕掀起一角，
  
 
  正如锦绣的衾被间雪白的香肩微露，
@@ -192,7 +192,7 @@ Therewith he laughed out amid the wildwood, and his speech became song, and he s
  
 
  那日光在白昼将尽之前，短暂地重返人间。
-> “那匈奴人便在那里倾尽全心，把这出戏演到终场，
+> 「那匈奴人便在那里倾尽全心，把这出戏演到终场，
  
 
 ===Original===
@@ -217,7 +217,7 @@ Therewith he laughed out amid the wildwood, and his speech became song, and he s
  而你在那里。那是怎样的光景，择亡者啊，
  
 
- 我可曾死在你怀中，其后又被你的唇吻唤醒？”
+ 我可曾死在你怀中，其后又被你的唇吻唤醒？」
 
 ===Original===
 Ere the last sound of his voice was done she turned and kissed him; and then she said; “Never hadst thou a fear and thine heart is full of hardihood.”
@@ -230,10 +230,10 @@ Then he said:
  
 
 ===Chinese===
-他话音未绝，她已转身吻了他；随后说道：“你从不曾有过畏惧，你的心中满是悍勇。”
+他话音未绝，她已转身吻了他；随后说道：「你从不曾有过畏惧，你的心中满是悍勇。」
 于是他说道：
 
-> “正是这悍勇的心，爱人啊，使我存活至今，
+> 「正是这悍勇的心，爱人啊，使我存活至今，
  
 
  一如园中的韭葱，得雨水与日光而滋荣，
@@ -287,7 +287,7 @@ Then he said:
  当我想到众人的赞颂；而这一切欢愉，我得之于
  
 
- 我心中所号令的功业，与那功业中蕴藏的希望。”
+ 我心中所号令的功业，与那功业中蕴藏的希望。」
 
 ===Original===
 “Yea,” she said, “but day runneth ever on the heels of day, and there are many and many days; and betwixt them do they carry eld.”
@@ -304,11 +304,11 @@ But she said:
  
 
 ===Chinese===
-“是啊，”她说，“然而日子永远紧跟在日子脚后，日子多而又多；它们彼此相递的，却是衰老。”
-“可你并不比往昔岁月更见苍老，”他说。“莫非当真如此，诸神之女啊——你从未被生下，而是先于群山的铸就、先于万物的开端便已存在？”
+「是啊，」她说，「然而日子永远紧跟在日子脚后，日子多而又多；它们彼此相递的，却是衰老。」
+「可你并不比往昔岁月更见苍老，」他说。「莫非当真如此，诸神之女啊——你从未被生下，而是先于群山的铸就、先于万物的开端便已存在？」
 但她说道：
 
-> “不，不；我有开端，我曾降生；尽管或许
+> 「不，不；我有开端，我曾降生；尽管或许
  
 
  我并非在尘世的丘峦之上，自神裔的种子萌发而出。
@@ -362,7 +362,7 @@ But he laughed and said:
 
 他却笑着说道：
 
-> “她栖身于哪一方土地？她是在近旁还是在远方？
+> 「她栖身于哪一方土地？她是在近旁还是在远方？
  
 
 ===Original===
@@ -383,7 +383,7 @@ But sadly she sang in answer:
  那时我若不能在沙场武士群中将她斩中，
  
 
- 用我列祖传下的苍白之刃，她可担得起我盾牌的一撞？”
+ 用我列祖传下的苍白之刃，她可担得起我盾牌的一撞？」
 
 她却哀然作歌回答：
 
@@ -401,7 +401,7 @@ But sadly she sang in answer:
  
 
 ===Chinese===
-> “命运栖身于诸多处所，昼不得眠，夜不得眠：
+> 「命运栖身于诸多处所，昼不得眠，夜不得眠：
  
 
  她亲吻杯盏的边沿，她擎着入洞房的烛光，
@@ -487,7 +487,7 @@ But sadly she sang in answer:
  再不然——你于今生可觉幸福，还是渴慕一死，
  
 
- 在你盛年之花中，当你的荣光与渴念正开向高处？”
+ 在你盛年之花中，当你的荣光与渴念正开向高处？」
 
 ===Original===
 But Thiodolf answered her:
@@ -504,7 +504,7 @@ But Thiodolf answered her:
 ===Chinese===
 西奥多夫回答她说：
 
-> “我一直这样想，且久已这样想：这是我的第二次生命，
+> 「我一直这样想，且久已这样想：这是我的第二次生命，
  
 
  我的头一次生命，早已随我受创而凋尽，就在你来到争战之环的那日。
@@ -661,7 +661,7 @@ But she answered, and her face grew darker withal:
  你我两个并肩坐在这里，皆身披神辉，
  
 
- 我们两个同属沃尔夫族血胤，彼此相悦。”
+ 我们两个同属沃尔夫族血胤，彼此相悦。」
 
 她回答时，面容也随之黯沉了下来：
 
@@ -679,7 +679,7 @@ But she answered, and her face grew darker withal:
  
 
 ===Chinese===
-> “威武而欢愉的人啊，你当真出于沃尔夫族血脉？
+> 「威武而欢愉的人啊，你当真出于沃尔夫族血脉？
  
 
  我们俩的结合并非恶行，其中也不藏祸殃。
@@ -704,7 +704,7 @@ But she answered, and her face grew darker withal:
  Thou shalt die one day. So hearken, to help me at my need.”
 
 ===Chinese===
- 你这为神裔增色的人，你的名声将历久不磨：
+ 你这为神族增色的人，你的名声将历久不磨：
  
 
  然而你那令人生畏的名字，恰似梦中一幅画像。
@@ -713,7 +713,7 @@ But she answered, and her face grew darker withal:
  你自异族而来，只为使我们两个真正合而为一。
  
 
- 你终有一死。所以听着吧，来解我的困厄。”
+ 你终有一死。所以听着吧，来解我的困厄。」
 
 ===Original===
 His face grew troubled and he said: “What is this word that I am no chief of the Wolfings?”
@@ -730,14 +730,14 @@ Then she spake, and again her words fell into rhyme:
  
 
 ===Chinese===
-他面现忧色，说道：“这是什么话，说我不是沃尔夫族的首领？”
-“并非如此，”她说，“而是比他们更尊贵。你且看看我们的女儿堂阳的容貌，你我的女儿：她可有半分像我？”
-他笑了：“有，她那般美貌像你，但也仅止于此。说我寄居在异族之中，而这族竟不自知——这话实在难解。你从前为何不曾告诉我？”
-她说：“先前不必告诉你，因为你的日头正在升腾；如今它却西斜了。我再一次要你细听，依我的话行事，哪怕它于你艰难。”
-他答道：“我必尽力依你；你也当如此看待此事：我热爱生命，却不畏死亡。”
+他面现忧色，说道：「这是什么话，说我不是沃尔夫族的首领？」
+「并非如此，」她说，「而是比他们更尊贵。你且看看我们的女儿堂阳的容貌，你我的女儿：她可有半分像我？」
+他笑了：「有，她那般美貌像你，但也仅止于此。说我寄居在异族之中，而这族竟不自知——这话实在难解。你从前为何不曾告诉我？」
+她说：「先前不必告诉你，因为你的日头正在升腾；如今它却西斜了。我再一次要你细听，依我的话行事，哪怕它于你艰难。」
+他答道：「我必尽力依你；你也当如此看待此事：我热爱生命，却不畏死亡。」
 于是她开口，话语又落成了韵：
 
-> “四十场战阵你已身经，败绩却不过四场；
+> 「四十场战阵你已身经，败绩却不过四场；
  
 
  我在旁观战，满心欢喜；而岁月愈深，
@@ -765,7 +765,7 @@ Then she spake, and again her words fell into rhyme:
  去迎一个你们不识的族类，一个奇观，一个旷世之敌，
  
 
- 我恐怕你的荣光凋损，我看见你僵卧于地。”
+ 我恐怕你的荣光凋损，我看见你僵卧于地。」
 
 ===Original===
 Then he brake in: “Herein is little shame to be worsted by the might of the mightiest: if this so mighty folk sheareth a limb off the tree of my fame, yet shall it wax again.”
@@ -778,10 +778,10 @@ But she sang:
  
 
 ===Chinese===
-他插话道：“败于至强者的伟力，算不得多少耻辱：这族类纵然如此强横，即便从我名声之树上折下一枝，那树也终会重新繁茂。”
+他插话道：「败于至强者的伟力，算不得多少耻辱：这族类纵然如此强横，即便从我名声之树上折下一枝，那树也终会重新繁茂。」
 但她唱道：
 
-> “四十场战阵你已身经，而除我之外，还有谁
+> 「四十场战阵你已身经，而除我之外，还有谁
  
 
  在你身旁看过风中翻卷的旌旗，见过白杨杆的长矛纷飞？
@@ -939,7 +939,7 @@ But she sang:
  我为沃尔夫族的战事哀恸，我从中被生生剥离，
  
 
- 还有那深谙兵机者无果之死，与悍勇之心的命数！”
+ 还有那深谙兵机者无果之死，与悍勇之心的命数！」
 
 ===Original===
 Then he answered, and his eyes grew kind as he looked on her:
@@ -958,7 +958,7 @@ Then he answered, and his eyes grew kind as he looked on her:
 ===Chinese===
 于是他作答，他望着她，眼中透出温存：
 
-> “为你美好的爱，我感谢你，也为你忠信的话语，朋友啊！
+> 「为你美好的爱，我感谢你，也为你忠信的话语，朋友啊！
  
 
  可这事又怎会有别的结局——你我这双方，终究要在尽头相遇，
@@ -967,7 +967,7 @@ Then he answered, and his eyes grew kind as he looked on her:
  这强大族类之神，与马克人（the Markmen）及其亲族？
  
 
- 看哪，这便是尘世的劫数，我们于此还能何为？”
+ 看哪，这便是尘世的劫数，我们于此还能何为？」
 
 ===Original===
 Then mirth came into her face again as she said:
@@ -986,9 +986,9 @@ Then mirth came into her face again as she said:
 
 ===Chinese===
 这时她脸上又有了欢色，说道：
-“劫数未应验之前，谁能识得劫数、知她究竟是什么？爱你，并尽我所能为你经营功业，久已是我的劫数；如今我也不会弃之而去。”她唱道：
+「劫数未应验之前，谁能识得劫数、知她究竟是什么？爱你，并尽我所能为你经营功业，久已是我的劫数；如今我也不会弃之而去。」她唱道：
 
-> “城邦的剑锋利至极，他们的矛狠辣无情，
+> 「城邦的剑锋利至极，他们的矛狠辣无情，
  
 
  但你临阵的胸膛，爱人啊，自有锻炉所出之器为壁。
@@ -997,7 +997,7 @@ Then mirth came into her face again as she said:
  如今短兵相接之时，你惯常如何处置头盔与锁子铠（hauberk）？
  
 
- 你要像奴隶与田舍汉那般轻装赴阵，还是身裹君王的战袍？”
+ 你要像奴隶与田舍汉那般轻装赴阵，还是身裹君王的战袍？」
 
 ===Original===
 He started, and his face reddened as he answered:
@@ -1017,7 +1017,7 @@ He started, and his face reddened as he answered:
 ===Chinese===
 他蓦地一震，答话时面红了：
 
-> “林阳啊，你深知我们的战事，与我们行事的路数：
+> 「林阳啊，你深知我们的战事，与我们行事的路数：
  
 
  开战之初，我们常戴上头盔、披上锁子铠；
@@ -1051,7 +1051,7 @@ He started, and his face reddened as he answered:
  倒不如凭他的创痕，把他从田舍汉与奴隶中认出：
  
 
- 因为人所能做的都已做尽，那便是男儿倒下的时辰。”
+ 因为人所能做的都已做尽，那便是男儿倒下的时辰。」
 
 ===Original===
 She yet smiled as she said in answer:
@@ -1068,7 +1068,7 @@ She yet smiled as she said in answer:
 ===Chinese===
 她仍带着笑，作答道：
 
-> “族之狼（Folk-wolf）啊，留意听着；你的生命何时方会耗尽，
+> 「族之狼（Folk-wolf）啊，留意听着；你的生命何时方会耗尽，
  
 
  你所栖身的族众，又何时才会对你的死甘心满意？
@@ -1121,7 +1121,7 @@ And she kissed him in very deed, and made much of him, and fawned on him, and la
  愿你从南方的战地，完好无伤地归来，
  
 
- 与我同坐在山毛榉林中，吻我的眼，吻我的唇。”
+ 与我同坐在山毛榉林中，吻我的眼，吻我的唇。」
 
 她果真吻了他，百般爱抚，偎依温存，把手贴上他的胸膛；他对她也柔婉欢洽，但末了他笑着说道：
 
@@ -1139,7 +1139,7 @@ And she kissed him in very deed, and made much of him, and fawned on him, and la
  
 
 ===Chinese===
-> “神之女啊，你已活得长久，见过万般世事，
+> 「神之女啊，你已活得长久，见过万般世事，
  
 
  也常见人们为那本可成而未成之功而悲叹；
@@ -1192,11 +1192,11 @@ Then she laughed in her turn, and loudly; but so sweetly that the sound of her v
  铁锤敲打之余、在烈火奴役中留存的那点伟力，
  
 
- 又怎能将那倾覆众族之物，从命数已定的武士身边引开？”
+ 又怎能将那倾覆众族之物，从命数已定的武士身边引开？」
 
 这一回轮到她朗声而笑；她笑得那样甜美，那声音竟与一只新醒的林鸫最初的啼啭交融在一处——那鸟儿栖在林中草地边上的一枝花楸梢头。她说道：
 
-> “是啊，我这神之女，一丝一毫也说不出
+> 「是啊，我这神之女，一丝一毫也说不出
  
 
 ===Original===
@@ -1224,10 +1224,10 @@ Then she laughed in her turn, and loudly; but so sweetly that the sound of her v
  但其中有一事我告诉你：它守得坚牢，
  
 
- 护住它包裹的身躯之命，只要它是神裔的馈赠。
+ 护住它包裹的身躯之命，只要它是神族的馈赠。
  
 
- 看哪，这便是命运的孪侣，是我给你的赠礼。”
+ 看哪，这便是命运的孪侣，是我给你的赠礼。」
 
 ===Original===
 Then she leaned down from the stone whereon they sat, and her hand was in the dewy grass for a little, and then it lifted up a dark grey rippling coat of rings; and she straightened herself in the seat again, and laid that hauberk on the knees of Thiodolf, and he put his hand to it, and turned it about, while he pondered long: then at last he said:
@@ -1246,7 +1246,7 @@ Then she leaned down from the stone whereon they sat, and her hand was in the de
 ===Chinese===
 于是她从两人共坐的石头上俯下身去，手在带露的草间停留了片刻，随即提起一件深灰色的、波纹漾动的锁子铠；她在座上重新坐直，把那锁子铠放在西奥多夫的膝上。他伸手按住它，翻来覆去，久久沉吟：终于他说道：
 
-> “这件争战的守卫者身上，栖着什么凶物，
+> 「这件争战的守卫者身上，栖着什么凶物，
  
 
  这座屯守我生命的堡砦，这藏我性命的宝库？
@@ -1255,7 +1255,7 @@ Then she leaned down from the stone whereon they sat, and her hand was in the de
  因为这是矮人（dwarfs）的手笔，他们绝非尘世的良善亲族；
  
 
- 我们全都畏惧矮人一族，畏惧他们的怒与哀，也畏惧他们的欢。”
+ 我们全都畏惧矮人一族，畏惧他们的怒与哀，也畏惧他们的欢。」
 
 ===Original===
 She cast her arms about him and fondled him, and her voice grew sweeter than the voice of any mortal thing as she answered:
@@ -1272,7 +1272,7 @@ She cast her arms about him and fondled him, and her voice grew sweeter than the
 ===Chinese===
 她张开双臂拥住他，爱抚他；她回答时，声音变得比世间凡有血肉之物的声音都更甜美：
 
-> “锁子铠之中并无凶险，于你无伤，于我也无伤，爱人啊；
+> 「锁子铠之中并无凶险，于你无伤，于我也无伤，爱人啊；
  
 
  里面没有离散的悲恸，没有孤寂的苦楚。
@@ -1304,7 +1304,7 @@ She cast her arms about him and fondled him, and her voice grew sweeter than the
  荒林的猎人便不会在夜色交替之际，
  
 
- 望见我立在你坟上的形影，清晨也寻不见我的泪，
+ 望见我立在你坟上的形影，也寻不见我清晨的泪，
  
 
 ===Original===
@@ -1321,7 +1321,7 @@ She cast her arms about him and fondled him, and her voice grew sweeter than the
  
 
 ===Chinese===
- 不与晨露交融；我的身躯也不会随晚风，
+ 与晨露交融在一处；我的身躯也不会随晚风，
  
 
  掠过那在草场上彷徨的牧人，
@@ -1366,7 +1366,7 @@ And still she clung about him, while he spake no word of yea or nay: but at the 
 So they abode together in that wood-lawn till the twilight was long gone, and the sun arisen for some while. And when Thiodolf stepped out of the beechwood into the broad sunshine dappled with the shadow of the leaves of the hazels moving gently in the fresh morning air, he was covered from the neck to the knee by a hauberk of rings dark and grey and gleaming, fashioned by the dwarfs of ancient days.
 
 ===Chinese===
- 压上沃尔夫族古老的家族，免得我的死遮蔽它的天光。”
+ 压上沃尔夫族古老的家族，免得我的死遮蔽它的天光。」
 
 她仍这样偎抱缠绵，而他一言不发，不肯置可否：但到最后，他任由自己整个滑入她的怀抱，那件矮人锻成的锁子铠从他膝上滑落，躺在草地上。
 他们就这样在那片林中草地里相守，直到暮色散尽已久、日头升起多时。当西奥多夫步出山毛榉林、踏入宽阔的阳光——榛树的叶影在清新的晨风里轻轻摇曳，把阳光点染得斑驳陆离——他的身躯自颈至膝，已覆着一副深灰而幽光闪烁的锁子铠，那是太古之日的矮人所锻。

@@ -90,7 +90,7 @@ Thiodolf lingered not; for a moment it was to him as if all that past time had n
 
 于是堂阳在营地的岑寂之中柔声说道：
 
-“我说过，今夜的分分刻刻都甚珍贵，而它们正飞快流逝；也许在天明大军惊动之前，你还有许多话要说、许多事要做。所以随我走一小段路，好教你听闻新的讯报，思量身处其中当以何为上。”
+「我说过，今夜的分分刻刻都甚珍贵，而它们正飞快流逝；也许在天明大军惊动之前，你还有许多话要说、许多事要做。所以随我走一小段路，好教你听闻新的讯报，思量身处其中当以何为上。」
 
 她不再多言，牵起他的手引他前行；他任她引着走，一言不发。两人出了营地走入林中，无人阻拦，走了长长一段路；山毛榉叶之下只剩月光的一线微明，不久，西奥多夫的双足便仿佛自行迈动了；因为他们踏上了一条他熟得不能再熟的小径。
 
@@ -98,7 +98,7 @@ Thiodolf lingered not; for a moment it was to him as if all that past time had n
 
 西奥多夫没有迟疑；有一瞬间，在他看来，仿佛往昔那段时光从未有过，其中的战斗与匆促、希望与忧惧不过是些幻景，是一场梦里未及出口的言语。他径直走到她跟前，在她身旁坐下，伸手揽住她的双肩，想握过她的手来抚爱；她却几乎不动，仿佛全不理会他。堂阳立在他们面前，对他们凝望了片刻，随即开口说话；可她的声音初响时，林阳似乎颤动了一下，却仍旧掩着面。堂阳说道：
 
-> “两重忧伤现在我眼前，各在长成的伟岸心中；
+> 「两重忧伤现在我眼前，各在长成的伟岸心中；
 >
 >  要将它们尽数化作欢欣，已越出命运的权能。
 >
@@ -168,7 +168,7 @@ Thiodolf lingered not; for a moment it was to him as if all that past time had n
 >
 >  我将命我威武的父亲加以抉择：是生中之死，
 >
->  还是死中之生的凯旋，与那加冕的争战之终。”
+>  还是死中之生的凯旋，与那加冕的争战之终。」
 
 ===Original===
 Ere she had ended, the Wood-Sun let her hands fall down, and showed her face, which for all its unpaled beauty looked wearied and anxious; and she took Thiodolf’s hand in hers, while she looked with eyes of love upon the Hall-Sun, and Thiodolf laid his cheek to her cheek, and though he smiled not, yet he seemed as one who is happy. At last the Wood-Sun spoke and said:
@@ -208,7 +208,7 @@ Ere she had ended, the Wood-Sun let her hands fall down, and showed her face, wh
 ===Chinese===
 她话音未落，林阳便垂下双手，露出了面容；那张脸美色丝毫不减，却显得疲惫而忧惶。她把西奥多夫的手握在自己手中，一面以满怀爱意的眼睛望着堂阳；西奥多夫把自己的脸颊贴上她的脸颊，虽然没有笑，神情却像一个幸福的人。终于，林阳开口说道：
 
-> “女儿，你说的是实情：我并非威力之神，
+> 「女儿，你说的是实情：我并非威力之神，
 >
 >  然而我出于他们的族类，以他们的思想思考，以他们的目光观看，
 >
@@ -238,7 +238,7 @@ Ere she had ended, the Wood-Sun let her hands fall down, and showed her face, wh
 >
 >  然而你还会再见到他一次，尽管我不会再见，
 >
->  他焕发着那份怀着希望、且不徒然消逝的欢欣。”
+>  他焕发着那份怀着希望、且不徒然消逝的欢欣。」
 
 ===Original===
 Then came the Hall-Sun close to her, and knelt down by her, and laid her head upon her knees and wept for love of her mother, who kissed her oft and caressed her; and Thiodolf’s hand strayed, as it were, on to his daughter’s head, and he looked kindly on her, though scarce now as if he knew her. Then she arose when she had kissed her mother once more, and went her ways from that wood-lawn into the woods again, and so to the Folk-mote of her people.
@@ -258,17 +258,17 @@ He said, “I must now say, I wot not; though time was I had said, It shall abid
 ===Chinese===
 于是堂阳走近她，跪在她身旁，把头伏在她膝上，因对母亲的爱而哭泣；母亲频频吻她、抚爱她；西奥多夫的手仿佛不由自主地移到女儿头上，他温存地望着她，虽然此刻他已几乎像不认得她似的。她又吻了母亲一次，便起身离开那片林中草地，重又走入林中，往她族人的族民大会去了。
 
-待那两人重又独自相对时，林阳开口道：“西奥多夫，你能听见我并领会我么？”
+待那两人重又独自相对时，林阳开口道：「西奥多夫，你能听见我并领会我么？」
 
-“能，”他说，“当你说起某些事情的时候，比如我们两人的相爱，比如由这爱而生的我们的女儿。”
+「能，」他说，「当你说起某些事情的时候，比如我们两人的相爱，比如由这爱而生的我们的女儿。」
 
-“西奥多夫，”她说，“我们的爱将存续多久？”
+「西奥多夫，」她说，「我们的爱将存续多久？」
 
-“同我们的生命一样久，”他说。
+「同我们的生命一样久，」他说。
 
-“倘若你今日死去，我们的爱又将在哪里？”林阳说。
+「倘若你今日死去，我们的爱又将在哪里？」林阳说。
 
-他说：“如今我只能说，我不知道；虽然从前我会说：它将与沃尔夫族亲族之魂同在。”
+他说：「如今我只能说，我不知道；虽然从前我会说：它将与沃尔夫族亲族之魂同在。」
 
 ===Original===
 She said: “And when that soul dieth, and the kindred is no more?”
@@ -288,21 +288,21 @@ She said: “And when that soul dieth, and the kindred is no more?”
 He said; “Didst thou not say that I was not of them? Yet were they my friends, and needed me, and I loved them: but by this evening they will need me no more, or but little; for they will be victorious over their foes: so hath the Hall-Sun foretold. What then! shall I take all from thee to give little to them?”
 
 ===Chinese===
-她说：“而当那魂魄死去，亲族不复存在之时呢？”
+她说：「而当那魂魄死去，亲族不复存在之时呢？」
 
-“往日，”他道，“我会说：它将与大地诸亲族同在；可如今我再说：我不知道。”
+「往日，」他道，「我会说：它将与大地诸亲族同在；可如今我再说：我不知道。」
 
-“大地会将它掩藏么，”她说，“当你死去、被人抬上坟冢之时？”
+「大地会将它掩藏么，」她说，「当你死去、被人抬上坟冢之时？」
 
-“那晚我们相聚交谈时，你说的正是这话，”他说；“如今我再说不出一句与你相左的话。”
+「那晚我们相聚交谈时，你说的正是这话，」他说：「如今我再说不出一句与你相左的话。」
 
-“你幸福么，族之狼？”她说。
+「你幸福么，族之狼？」她说。
 
-“你为何问我？”他说；“我不知道；我们曾相分离，我渴念你；如今你在这里；这就够了。”
+「你为何问我？」他说：「我不知道；我们曾相分离，我渴念你；如今你在这里；这就够了。」
 
-“那你亲族的族人呢？”她说，“你不渴念他们么？”
+「那你亲族的族人呢？」她说，「你不渴念他们么？」
 
-他说；“你不是说过，我并不属于他们么？然而他们是我的朋友，需要我，我也爱他们：可到今夜傍晚，他们就不再需要我了，或者说只需我些许；因为他们将战胜仇敌：堂阳已经这样预言了。那又如何！难道我该从你那里夺去一切，只为给他们那一点微薄之物？”
+他说：「你不是说过，我并不属于他们么？然而他们是我的朋友，需要我，我也爱他们：可到今夜傍晚，他们就不再需要我了，或者说只需我些许；因为他们将战胜仇敌：堂阳已经这样预言了。那又如何！难道我该从你那里夺去一切，只为给他们那一点微薄之物？」
 
 ===Original===
 “Thou art wise,” she said; “Wilt thou go to battle today?”
@@ -322,21 +322,21 @@ She said: “How then if I lied that night?”
 Said he; “It is the wont of the Gods to lie, and be unashamed, and menfolk must bear with it.”
 
 ===Chinese===
-“你是明智的，”她说；“你今日要去出战么？”
+「你是明智的，」她说；「你今日要去出战么？」
 
-“看来如此，”他说。
+「看来如此，」他说。
 
-她说：“那你要穿上那件矮人锻成的锁子铠么？你若穿上，便能活；若不穿，便要死。”
+她说：「那你要穿上那件矮人锻成的锁子铠么？你若穿上，便能活；若不穿，便要死。」
 
-“我要穿它，”他说，“好让我活着爱你。”
+「我要穿它，」他说，「好让我活着爱你。」
 
-“你以为它带着什么邪祟么？”她说。
+「你以为它带着什么邪祟么？」她说。
 
-他答话时，昔日的悍勇在脸上一闪：“昨天我头一遭穿着它作战时，确实这样想；我在草场上未经一击便倒下，蒙受了耻辱，若不是为了你，我早已自裁了。然而它其实并不带着什么邪祟；因为前夜你自己说过，其中并无凶恶的劫数。”
+他答话时，昔日的悍勇在脸上一闪：「昨天我头一遭穿着它作战时，确实这样想；我在草场上未经一击便倒下，蒙受了耻辱，若不是为了你，我早已自裁了。然而它其实并不带着什么邪祟；因为前夜你自己说过，其中并无凶恶的劫数。」
 
-她说：“倘若那晚我说的正是谎话呢？”
+她说：「倘若那晚我说的正是谎话呢？」
 
-他说；“说谎本是诸神的习性，且不以为耻，世人只得容忍。”
+他说：「说谎本是诸神的习性，且不以为耻，世人只得容忍。」
 
 ===Original===
 “Ah! how wise thou art!” she said; and was silent for a while, and drew away from him a little, and clasped her hands together and wrung them for grief and anger. Then she grew calm again, and said:
@@ -354,17 +354,17 @@ She was silent once more for a longer while still, and at last she said in a col
 He looked at her wondering, not at her words, but at the voice wherewith she spake them; but he arose from the stone nevertheless, and stood stark in the moonlight; he set his hand to the collar of the war-coat, and undid its clasps, which were of gold and blue stones, and presently he did the coat from off him and let it slide to the ground where it lay in a little grey heap that looked but a handful. Then he sat down on the stone again, and took her hand and kissed her and caressed her fondly, and she him again, and they spake no word for a while: but at the last he spake in measure and rhyme in a low voice, but so sweet and clear that it might have been heard far in the hush of the last hour of the night:
 
 ===Chinese===
-“啊！你多么明智！”她说；随即沉默片刻，从他身边稍稍退开，双手交握，因悲伤与愤懑而绞扭。然后她又平静下来，说道：
+「啊！你多么明智！」她说；随即沉默片刻，从他身边稍稍退开，双手交握，因悲伤与愤懑而绞扭。然后她又平静下来，说道：
 
-“你可愿听我一言而去赴死？”
+「你可愿听我一言而去赴死？」
 
-“愿，”他说，“不是因为你是诸神之一，而是因为于我而言你已成了一个女子，而我爱你。”
+「愿，」他说，「不是因为你是诸神之一，而是因为于我而言你已成了一个女子，而我爱你。」
 
-于是她又沉默了一阵，终于说道：“西奥多夫，倘若我吩咐你，你可肯脱下锁子铠？”
+于是她又沉默了一阵，终于说道：「西奥多夫，倘若我吩咐你，你可肯脱下锁子铠？」
 
-“肯，肯，”他说，“让我们离开沃尔夫族，离开他们的争战吧，因为他们不需要我们。”
+「肯，肯，」他说，「让我们离开沃尔夫族，离开他们的争战吧，因为他们不需要我们。」
 
-她再一次沉默，这次更久，终于用冷冷的声音说道：“西奥多夫，我命你站起来，把锁子铠从你身上脱下。”
+她再一次沉默，这次更久，终于用冷冷的声音说道：「西奥多夫，我命你站起来，把锁子铠从你身上脱下。」
 
 他望着她，心中诧异，不是为她的言语，而是为她说话时的嗓音；但他还是从石座上站起身来，挺立在月光之中；他把手伸向战衣的领口，解开了搭扣——那搭扣以黄金和蓝色宝石制成——随即他把战衣从身上褪下，任它滑落在地，堆成小小一摞灰色，看去不过一把之量。然后他重又在石座上坐下，握住她的手，吻她，深情地抚爱她，她也回爱他；有一阵子两人不发一言：最后他低声依着节律与韵脚唱起话来，那声音甜美而清朗，在夜末时辰的岑寂里，远处也能听见：
 
@@ -394,7 +394,7 @@ He looked at her wondering, not at her words, but at the voice wherewith she spa
 >  Yet strong is the joy within me for this hour that crowns the tale."
 
 ===Chinese===
-> “此刻黎明昏暗交界的时分何其珍贵，一如残光的末刻，
+> 「此刻黎明昏暗交界的时分何其珍贵，一如残光的末刻，
 >
 >  那时仇敌的阵列正在动摇，胜利还惧怕黑夜；
 >
@@ -416,7 +416,7 @@ He looked at her wondering, not at her words, but at the voice wherewith she spa
 >
 >  也真奇怪！分分秒秒将尽，我的言语也随之枯竭，
 >
->  然而我心中的欢欣何其强烈，为这给故事加冕的时辰。”
+>  然而我心中的欢欣何其强烈，为这给故事加冕的时辰。」
 
 ===Original===
 Therewith he clipped her and caressed her, and she spake nothing for a while; and he said; “Thy face is fair and bright; art thou not joyous of these minutes?”
@@ -436,19 +436,19 @@ Bitter grief was in her face as she heard him. But she spake and said: “Lo her
 He knit his brows somewhat, and said:
 
 ===Chinese===
-说罢他搂住她、抚爱她，她有一阵子默然无语；他说；“你的面容明媚光亮；你不为这些时刻欢欣么？”
+说罢他搂住她、抚爱她，她有一阵子默然无语；他说：「你的面容明媚光亮；你不为这些时刻欢欣么？」
 
-她说：“你的话是甜的；却像一把利刃刺穿我的心；因为它们向我诉说你的死，和我们爱的终结。”
+她说：「你的话是甜的；却像一把利刃刺穿我的心；因为它们向我诉说你的死，和我们爱的终结。」
 
-他说；“爱人，我告诉你的没有一样是你不曾知晓的：我们在这里重逢一回，不正是为了这个么？”
+他说：「爱人，我告诉你的没有一样是你不曾知晓的：我们在这里重逢一回，不正是为了这个么？」
 
-过了片刻她答道；“是，是；然而你本可以活下去。”
+过了片刻她答道：「是，是；然而你本可以活下去。」
 
 他笑了，却不含讥诮，也不含苦涩，说道：
 
-“从前我也这样想：可是听着，爱人；倘若我今日倒下，在那重击落到我身上之后，难道不会再有那么一分钟，让我知道这一日已经打赢，看见仇敌溃逃，并在其中再一次自认我永远不会死——无论此后遭逢什么，纵然剑刃深陷于我的胸膛？而那时我难道不会看见、不会知道，我们的爱没有尽头？”
+「从前我也这样想：可是听着，爱人；倘若我今日倒下，在那重击落到我身上之后，难道不会再有那么一分钟，让我知道这一日已经打赢，看见仇敌溃逃，并在其中再一次自认我永远不会死——无论此后遭逢什么，纵然剑刃深陷于我的胸膛？而那时我难道不会看见、不会知道，我们的爱没有尽头？」
 
-听他说话时，她脸上满是悲苦。但她开口道：“看哪，这便是你从身上脱下的锁子铠，你脱下它，好让你的胸膛离我更近！为了我，你不肯穿上它出战么？”
+听他说话时，她脸上满是悲苦。但她开口道：「看哪，这便是你从身上脱下的锁子铠，你脱下它，好让你的胸膛离我更近！为了我，你不肯穿上它出战么？」
 
 他微微蹙起眉头，说道：
 
@@ -456,7 +456,7 @@ He knit his brows somewhat, and said:
 “Nay, it may not be: true it is that thou saidest that no evil weird went with it, but hearken! Yesterday I bore it in the fight, and ere I mingled with the foe, before I might give the token of onset, a cloud came before my eyes and thick darkness wrapped me around, and I fell to the earth unsmitten; and so was I borne out of the fight, and evil dreams beset me of evil things, and the dwarfs that hate mankind. Then I came to myself, and the Hauberk was off me, and I rose up and beheld the battle, that the kindreds were pressing on the foe, and I thought not then of any past time, but of the minutes that were passing; and I ran into the fight straightway: but one followed me with that Hauberk, and I did it on, thinking of nought but the battle. Fierce then was the fray, yet I faltered in it; till the fresh men of the Romans came in upon us and broke up our array. Then my heart almost broke within me, and I faltered no more, but rushed on as of old, and smote great strokes all round about: no hurt I got, but once more came that ugly mist over my eyes, and again I fell unsmitten, and they bore me out of battle: then the men of our folk gave back and were overcome; and when I awoke from my evil dreams, we had gotten away from the fight and the Wolfing dwellings, and were on the mounds above the ford cowering down like beaten men. There then I sat shamed among the men who had chosen me for their best man at the Holy Thing, and lo I was their worst! Then befell that which never till then had befallen me, that life seemed empty and worthless and I longed to die and be done with it, and but for the thought of thy love I had slain myself then and there.
 
 ===Chinese===
-“不，那不可能：你说过其中并无凶恶的劫数，这话不假，可是听着！昨天我穿着它上阵，还未与仇敌交锋，还没来得及发出进攻的号令，一片云雾便涌上我的双眼，浓密的黑暗把我包裹，我未经一击便倒在地上；就这样我被抬出了战阵，邪祟的梦魇缠住了我，满是邪恶之物，满是憎恨人类的矮人。随后我苏醒过来，锁子铠已不在我身上；我站起身，观望战局，见诸亲族正压迫仇敌；那时我已不去想任何过往，只想着正在流逝的分分秒秒；我立刻奔入战阵：有人抱着那件锁子铠跟在我身后，我便穿上了它，心中只念着战事。其时战况何其激烈，我却在其中畏缩迟疑；直到罗马人的生力军扑向我们，击破了我的阵形。那时我的心几乎在胸中碎裂，我不再迟疑，如往昔一般猛冲上前，向四面八方挥出重重一击：我未受一处伤，那丑陋的迷雾却又漫上我的双眼，我再次未经一击便倒下，他们把我抬出了战场：我们的族人随即败退，被敌压倒；待我从邪梦中醒来，我们已远离战事与沃尔夫族的居所，伏在渡口上方的坟冢之间，像一群被打垮的人。我就在那里，坐在羞辱之中，坐在那些曾在圣廷推我为他们之中最出色者的人中间，而看哪，我竟成了他们中间最不堪的一个！于是发生了一件前所未有的事：生命显得空洞而无价值，我渴望一死、一了百了；若不是想到你的爱，我早已当场自裁了。
+「不，那不可能：你说过其中并无凶恶的劫数，这话不假，可是听着！昨天我穿着它上阵，还未与仇敌交锋，还没来得及发出进攻的号令，一片云雾便涌上我的双眼，浓密的黑暗把我包裹，我未经一击便倒在地上；就这样我被抬出了战阵，邪祟的梦魇缠住了我，满是邪恶之物，满是憎恨人类的矮人。随后我苏醒过来，锁子铠已不在我身上；我站起身，观望战局，见诸亲族正压迫仇敌；那时我已不去想任何过往，只想着正在流逝的分分秒秒；我立刻奔入战阵：有人抱着那件锁子铠跟在我身后，我便穿上了它，心中只念着战事。其时战况何其激烈，我却在其中畏缩迟疑；直到罗马人的生力军扑向我们，击破了我们的阵形。那时我的心几乎在胸中碎裂，我不再迟疑，如往昔一般猛冲上前，向四面八方挥出重重一击：我未受一处伤，那丑陋的迷雾却又漫上我的双眼，我再次未经一击便倒下，他们把我抬出了战场：我们的族人随即败退，被敌压倒；待我从邪梦中醒来，我们已远离战事与沃尔夫族的居所，伏在渡口上方的坟冢之间，像一群被打垮的人。我就在那里，坐在羞辱之中，坐在那些曾在圣廷推我为他们之中最出色者的人中间，而看哪，我竟成了他们中间最不堪的一个！于是发生了一件前所未有的事：生命显得空洞而无价值，我渴望一死、一了百了；若不是想到你的爱，我早已当场自裁了。
 
 ===Original===
 “Thereafter I went with the host to the assembly of the stay-at-homes and fleers, and sat before the Hall-Sun our daughter, and said the words which were put into my mouth. But now must I tell thee a hard and evil thing; that I loved them not, and was not of them, and outside myself there was nothing: within me was the world and nought without me. Nay, as for thee, I was not sundered from thee, but thou wert a part of me; whereas for the others, yea, even for our daughter, thine and mine, they were but images and shows of men, and I longed to depart from them, and to see thy body and to feel thine heart beating. And by then so evil was I grown that my very shame had fallen from me, and my will to die: nay, I longed to live, thou and I, and death seemed hateful to me, and the deeds before death vain and foolish.
@@ -466,11 +466,11 @@ He knit his brows somewhat, and said:
 “But now all is changed once more; I loved thee never so well as now, and great is my grief that we must sunder, and the pain of farewell wrings my heart. Yet since I am once more Thiodolf the Mighty, in my heart there is room for joy also. Look at me, O Wood-Sun, look at me, O beloved! tell me, am I not fair with the fairness of the warrior and the helper of the folk? Is not my voice kind, do not my lips smile, and mine eyes shine? See how steady is mine hand, the friend of the folk! For mine eyes are cleared again, and I can see the kindreds as they are, and their desire of life and scorn of death, and this is what they have made me myself. Now therefore shall they and I together earn the merry days to come, the winter hunting and the spring sowing, the summer haysel, the ingathering of harvest, the happy rest of midwinter, and Yuletide with the memory of the Fathers, wedded to the hope of the days to be. Well may they bid me help them who have holpen me! Well may they bid me die who have made me live!
 
 ===Chinese===
-“此后我随大军去到留守者与溃逃者的集会，坐在我们的女儿堂阳面前，说出了别人授我于口的话。可如今我必须告诉你一件严酷而邪恶的事：我并不爱他们，我不属于他们，在我自身之外空无一物：世界在我之内，我之外什么也没有。不，至于你，我并未与你分离，你本是我的一部分；而至于旁人——是啊，甚至我们的女儿，你我的孩子——他们不过是人的影像与幻相，我渴望离开他们，渴望见到你的身体，感到你的心在跳动。到那时我已堕落得连羞耻也丢掉了，求死之心也丢掉了：不，我渴望活下去，你和我一起；死亡在我看来可憎，死前的功业看来虚荣而愚蠢。
+「此后我随大军去到留守者与溃逃者的集会，坐在我们的女儿堂阳面前，说出了别人授我于口的话。可如今我必须告诉你一件严酷而邪恶的事：我并不爱他们，我不属于他们，在我自身之外空无一物：世界在我之内，我之外什么也没有。不，至于你，我并未与你分离，你本是我的一部分；而至于旁人——是啊，甚至我们的女儿，你我的孩子——他们不过是人的影像与幻相，我渴望离开他们，渴望见到你的身体，感到你的心在跳动。到那时我已堕落得连羞耻也丢掉了，求死之心也丢掉了：不，我渴望活下去，你和我一起；死亡在我看来可憎，死前的功业看来虚荣而愚蠢。
 
-“那么，我的荣光在哪里？我幸福的生活在哪里？那日日新生、虽则永不死去的日子的希望又在哪里？生命在哪里？那个曾经活过的西奥多夫又在哪里？
+「那么，我的荣光在哪里？我幸福的生活在哪里？那日日新生、虽则永不死去的日子的希望又在哪里？生命在哪里？那个曾经活过的西奥多夫又在哪里？
 
-“可如今一切都又变了；我从未像此刻这样深爱着你，我们必须分离，这使我悲恸至深，诀别的痛苦绞拧着我的心。然而，既然我重新成了大勇者西奥多夫，我心中便也容得下欢欣。看着我，林阳，看着我，我的爱人！告诉我，我难道不曾带着战士与族人之救助者的英伟之美么？我的声音难道不温厚，我的唇难道不在微笑，我的眼难道不闪亮？看我这只手何其安稳，这族人之友的手！因为我的双眼又澄澈了，我能照诸亲族的本相看见他们，看见他们对生命的渴望与对死亡的蔑视，而正是他们，把我造就成了如今的我自己。所以，他们与我必将一同挣得那将至的欢乐岁月：冬日的狩猎，春天的播种，夏日的割草季，收获的入仓，仲冬的安憩，还有尤尔节——怀着对列祖的追念，与对来日的希望结为一体。他们助过我，如今请我相助，正是应当！他们使我得活，如今要我赴死，正是应当！
+「可如今一切都又变了；我从未像此刻这样深爱着你，我们必须分离，这使我悲恸至深，诀别的痛苦绞拧着我的心。然而，既然我重新成了大勇者西奥多夫，我心中便也容得下欢欣。看着我，林阳，看着我，我的爱人！告诉我，我难道不曾带着战士与族人之救助者的英伟之美么？我的声音难道不温厚，我的唇难道不在微笑，我的眼难道不闪亮？看我这只手何其安稳，这族人之友的手！因为我的双眼又澄澈了，我能照诸亲族的本相看见他们，看见他们对生命的渴望与对死亡的蔑视，而正是他们，把我造就成了如今的我自己。所以，他们与我必将一同挣得那将至的欢乐岁月：冬日的狩猎，春天的播种，夏日的割草季，收获的入仓，仲冬的安憩，还有尤尔节——怀着对列祖的追念，与对来日的希望结为一体。他们助过我，如今请我相助，正是应当！他们使我得活，如今要我赴死，正是应当！
 
 ===Original===
 “For whereas thou sayest that I am not of their blood, nor of their adoption, once more I heed it not. For I have lived with them, and eaten and drunken with them, and toiled with them, and led them in battle and the place of wounds and slaughter; they are mine and I am theirs; and through them am I of the whole earth, and all the kindreds of it; yea, even of the foemen, whom this day the edges in mine hand shall smite.
@@ -480,11 +480,11 @@ He knit his brows somewhat, and said:
 “Lo thou, is not this the Thiodolf whom thou hast loved? no changeling of the Gods, but the man in whom men have trusted, the friend of Earth, the giver of life, the vanquisher of death?”
 
 ===Chinese===
-“至于你说我不出于他们的血统，也不曾为他们收养，我再一次不以为意。因为我与他们同起居，同饮食，同劳作，在战阵中、在创痛与杀戮之地引领他们；他们属于我，我也属于他们；而借由他们，我属于整个大地，属于大地上的一切亲族；是啊，甚至也属于仇敌——今日我手中的剑刃所要劈杀的仇敌。
+「至于你说我不出于他们的血统，也不曾为他们收养，我再一次不以为意。因为我与他们同起居，同饮食，同劳作，在战阵中、在创痛与杀戮之地引领他们；他们属于我，我也属于他们；而借由他们，我属于整个大地，属于大地上的一切亲族；是啊，甚至也属于仇敌——今日我手中的剑刃所要劈杀的仇敌。
 
-“因此我再不会穿锁子铠上阵；而这具身躯，多半也只剩这一战：如此我便是活过了，死亡再不能将我勾销。
+「因此我再不会穿锁子铠上阵；而这具身躯，多半也只剩这一战：如此我便是活过了，死亡再不能将我勾销。
 
-“你看，这难道不正是你所爱的那个西奥多夫么？不是诸神偷换留下的幻婴，而是人们曾托付信任的那个男子，大地的朋友，生命的给予者，死亡的征服者？”
+「你看，这难道不正是你所爱的那个西奥多夫么？不是诸神偷换留下的幻婴，而是人们曾托付信任的那个男子，大地的朋友，生命的给予者，死亡的征服者？」
 
 ===Original===
 And he cast himself upon her, and strained her to his bosom and kissed her, and caressed her, and awoke the bittersweet joy within her, as he cried out:
@@ -504,15 +504,15 @@ She said:
 ===Chinese===
 他扑向她，把她紧拥在胸前，吻她，抚爱她，唤醒了她心中苦涩而甜美的欢欣，一面高声喊道：
 
-“啊，记住这一切，这一切，当我终于离你而去的时候！”
+「啊，记住这一切，这一切，当我终于离你而去的时候！」
 
-待两人分开时，她满面光亮，泪珠却挂在脸上；她说：“西奥多夫啊，倘若你亏负了我，你倒是会欢喜，好让我来宽恕你；如今你可肯宽恕我对你的亏负？”
+待两人分开时，她满面光亮，泪珠却挂在脸上；她说：「西奥多夫啊，倘若你亏负了我，你倒是会欢喜，好让我来宽恕你；如今你可肯宽恕我对你的亏负？」
 
-“肯，”他说。“即便我们两个都活着，我也会如此，何况今日若正是我们分离之日的黎明！你做了什么？”
+「肯，」他说。「即便我们两个都活着，我也会如此，何况今日若正是我们分离之日的黎明！你做了什么？」
 
-她说：“关于锁子铠，我对你撒了谎——那时我说其中并无凶恶的劫数：我这样做，是为了救你的性命。”
+她说：「关于锁子铠，我对你撒了谎——那时我说其中并无凶恶的劫数：我这样做，是为了救你的性命。」
 
-他把手温存地放在她头上，含笑说道：“神族的习性本是如此，因为他们不懂得人的心。如今终于把全部真相告诉我吧。”
+他把手温存地放在她头上，含笑说道：「神族的习性本是如此，因为他们不懂得人的心。如今终于把全部真相告诉我吧。」
 
 她说：
 
@@ -622,7 +622,7 @@ She said:
 >  Ah, wherefore were there others in the world than thou and I?”
 
 ===Chinese===
-> “那就听锁子铠的故事，听其中当说的真情：
+> 「那就听锁子铠的故事，听其中当说的真情：
 >
 >  神族中曾有一位少女，她深爱着一个男子，
 >
@@ -652,7 +652,7 @@ She said:
 >
 >  他如此炽烈地渴求她的身体；便在她面前大笑，呼喊道：
 >
->  ‘狄丝诸女神的女君啊，你正四方漫游，
+>  『狄丝诸女神的女君啊，你正四方漫游，
 >
 >  为你至爱的人、为那长矛的族民大会哀恸，
 >
@@ -660,15 +660,15 @@ She said:
 >
 >  他必笑对仇敌的锋刃，回到你百合般的胸前，
 >
->  而在他一生的岁月里，将来的年景便是至好的。’
+>  而在他一生的岁月里，将来的年景便是至好的。』
 >
 >  于是她俯屈下自己的神性，苦苦哀求那件锁子铠；
 >
 >  而他贪婪的双眼吞噬着她，他立在门口说道：
 >
->  ‘来躺进我的臂弯！到这儿来，你我两人共守此夜！
+>  『来躺进我的臂弯！到这儿来，你我两人共守此夜！
 >
->  然后作为清晨的赠礼，你便可取走那锁子铠。’
+>  然后作为清晨的赠礼，你便可取走那锁子铠。』
 >
 >  于是她在他面前卑屈自己，走进了那洞穴，
 >
@@ -686,7 +686,7 @@ She said:
 >
 >  可身后那喑哑的言语追随着她，空穴的声音说道：
 >
->  ‘你把我缚在苦痛里，自己却遂了心中的欲念；
+>  『你把我缚在苦痛里，自己却遂了心中的欲念；
 >
 >  我但愿那带露的夜草，于你的双足如同烈火，
 >
@@ -708,9 +708,9 @@ She said:
 >
 >  他将在摧折与败亡中苟活，永远落于下风，
 >
->  拖垮他的亲族，背负族人的诅咒。’
+>  拖垮他的亲族，背负族人的诅咒。』
 >
-> “看哪，这便是锁子铠的故事，我早知它是真情：
+> 「看哪，这便是锁子铠的故事，我早知它是真情：
 >
 >  那时我很少把诸亲族放在心上；他们的时日我毫无怜惜；
 >
@@ -724,7 +724,7 @@ She said:
 >
 >  我爱过，便必须哀伤；你活过，便必须死去；
 >
->  啊，这世间为何要有你我之外的旁人？”
+>  啊，这世间为何要有你我之外的旁人？」
 
 ===Original===
 He turned round to her and clasped her strongly in his arms again, and kissed her many times and said:
@@ -748,7 +748,7 @@ He turned round to her and clasped her strongly in his arms again, and kissed he
 ===Chinese===
 他转过身来，再次将她紧紧拥在怀中，吻了她许多次，说道：
 
-> “看哪，你在此得赦免；我也在此道别！
+> 「看哪，你在此得赦免；我也在此道别！
 >
 >  这便是我惊叹的信证，我的言语永远无法言说；
 >
@@ -762,7 +762,7 @@ He turned round to her and clasped her strongly in his arms again, and kissed he
 >
 >  夜将残了，天穹正梳妆，迎候太阳与大地的亲吻；
 >
->  抬起眼来，最后再看我一眼，在这诸亲族欢欣的清晨！”
+>  抬起眼来，最后再看我一眼，在这诸亲族欢欣的清晨！」
 
 ===Original===
 Therewith he arose and lingered no minute longer, but departed, going as straight towards the Thing-stead and the Folk-mote of his kindred as the swallow goes to her nest in the hall-porch. He looked not once behind him, though a bitter wailing rang through the woods and filled his heart with the bitterness of her woe and the anguish of the hour of sundering.

@@ -1,4 +1,4 @@
-## II Peasant Homes and Hearts / 二 农家的身与心
+## II Peasant Homes and Hearts / 第二章 农家的身与心
 ===Original===
 
 Several days passed, and my second pair of boots had been twice resoled before Doña Isidora’s schemes for advancing my fortunes began to take form. Perhaps she was beginning to think us a burden on her somewhat niggardly establishment; anyway, hearing that my preference was for a country life, she gave me a letter containing half a dozen lines of commendation addressed to the Mayordomo of a distant cattle-breeding establishment, asking him to serve the writer by giving her “nephew”﻿—as she called me﻿—employment of some kind on the estancia. Probably she knew that this letter would really lead to nothing, and gave it merely to get me away into the interior of the country, so as to keep Paquíta for an indefinite time to herself, for she had become extremely attached to her beautiful niece. The estancia was on the borders of the Paysandù department, and not less than two hundred miles from Montevideo. It was a long journey, and I was advised not to attempt it without a *tropilla*, or troop of horses. But when a native tells you that you cannot travel two hundred miles without a dozen horses, he only means that you cannot do the distance in two days; for it is hard for him to believe that one may be satisfied with less than one hundred miles a day. *I* travelled on one horse, and it therefore took me several days to accomplish my journey. Before I reached my destination, called Estancia de la Virgin de los Desamparados, I met with some adventures worth relating, and began to feel as much at home with the *Orientales* as I had long been with the *Argentinos*.
@@ -43,8 +43,17 @@ What an inhuman old murderer! I thought. Then I asked him whether he had ever in
 “Yes,” he answered; “when I was a very young man, and had never before dipped weapon in human blood; that was when the siege began. I was sent with half a dozen men in pursuit of a clever spy, who had passed the lines with letters from the besieged. We came to a house where, our officer had been informed, he had been lying concealed. The master of the house was a young man about twenty-two years old. He would confess nothing. Finding him so stubborn, our officer became enraged, and bade him step out, and then ordered us to lance him. We galloped forty yards off, then wheeled back.
 
 ===Chinese===
+“我们的军官怀疑他是奸细，便下令处决他；割断他的喉咙之后，我们把他的尸首丢在空旷的野地里，离一条小溪大约两百五十码远。他身边跟着一条狗，我们策马离去时唤它跟着走，它却一步也不肯离开死去的主人身旁。
 
-“我们的军官怀疑他是奸细，便下令处决他。割断他的喉咙之后，我们把他丢在路旁，继续行军。直到两周后我们循原路折返，那匹马仍在路边吃草，而那条狗——一条瘦骨嶙峋的猎犬——正守在主人残缺不全的遗骸旁。那畜生饿得走不动路，却在看见我们时挣扎着站起来，冲着我们发出虚弱的狂吠。那条忠犬本可以像附近的兀鹰一样靠吃尸肉苟活，或是跑进荒野去捕猎鸟雀填饱肚子，可它宁可饿死，也绝不肯弃主人而去。是的，先生，高乔牧人（gaucho）的狗是顶忠诚的畜生。可人有时候还不如狗呢。我也曾亲手杀过不少人——在战乱年代，谁又能不杀人呢？可我心里从未觉得亏欠。那是长官的命令，是命运使然，人在刀口下求生，由不得自己。有一回，我随队去抓捕一个从大营逃跑的白党（Blanco）逃兵，听说那人潜伏进了一户农舍。屋主是个二十二岁左右的小伙子。他一口咬定自己什么也不知道。见他如此骨鲠嘴硬，我们的军官勃然大怒，喝令他走出门外，命令我们用长矛将他刺死。我们拍马疾驰出四十码远，接着拨转马头狂冲回来。”
+“三天后我们折返原地，只见尸首依然躺在当初丢弃的地方。狐狸和飞鸟都不曾碰过它，因为那条狗仍在那里寸步不离地守卫着。附近聚集着许多兀鹰，伺机等着大快朵颐。我们下马到溪边喝水歇息，随后在那里伫立了半个钟头观察那条狗。它似乎渴得半死，朝小溪走来想喝水；可才走到半路，兀鹰便三三两两地围拢过去，它见状立刻飞奔回去，狂吠着将它们驱散。在尸首旁喘息几分钟后，它又朝小溪走来，直到看见饥饿的恶鸟再次逼近，又一次发狂般扑回去，口吐白沫地怒吠不止。我们眼看着这一幕反复上演了好多次；最后临走时，我们再次试图诱哄那条狗随我们去，它仍旧不为所动。又过了两天，我们因事再度路过那片地方，只见那条狗已经死在了它死去的主人身旁。”
+
+“天哪！”我失声惊呼，“目睹如此惨景，您和您的同伴们心里该是何等毛骨悚然！”
+
+“不，先生，一点儿也不，”老人答道，“先生，当年正是我亲手把刀子捅进那汉子喉咙的。因为在这世上，一个人若不习惯流血，活着反倒成了累赘。”
+
+多么惨无人道的老杀人犯！我暗想。于是我问他，这一生中是否曾为流人鲜血感到过半点悔恨。
+
+“有过，”他答道，“那是在我极年轻的时候，此前从未让兵器沾过人血；那时围城战才刚刚打响。我奉命带着五六个人去追捕一名机灵的奸细，他揣着被围城里送出的密信越过了封锁线。我们来到一户人家，军官得到线报说他正藏身于此。屋主是个约莫二十二岁的小伙子。他什么也不肯招供。见他如此顽固，我们的军官勃然大怒，喝令他走出来，随即下令我们用长矛将他刺死。我们拍马疾驰出四十码远，接着拨转马头狂冲回来。”
 
 ===Original===
 

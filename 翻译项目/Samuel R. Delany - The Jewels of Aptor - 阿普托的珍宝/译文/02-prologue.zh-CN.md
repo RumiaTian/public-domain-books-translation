@@ -26,7 +26,7 @@ She turned away, looked toward the water, and hunched her shoulders a little. �
 
 “那是几年前的情形了，离这儿几百英里。”
 
-“可它到底发生过；你们用窄波束窥探他们，影像一传到显像屏上，你们就把它录成了影片，还有——可你为什么偏偏放给我看？”
+“可它到底发生过；你们用窄波束窥探他们，影像一传到幻象屏（vision screen）上，你们就把它录成了影片，还有——可你为什么偏偏放给我看？”
 
 “我们一直在教你的是什么？”
 
@@ -109,7 +109,7 @@ She looked at him and wondered how he had gotten from one to the other. But he w
 
 “那谁还费劲去记它？”她咧嘴一笑。她是存心惹恼他，可他并没有看她，已经说起了别的。
 
-“还有那位画家，”他正说着，“他是切利尼的朋友，你记得的，在佛罗伦萨（Florence）。他当时在画一幅《拉·乔孔达》（*La Gioconda*）。说起来，他是从那幅那时便已开始剥落的《最后的晚餐》（*The Last Supper*）——被钉上橡木十字架的那个人画的——里匀出时间来画她的。他在她脸上添了一抹微笑，几个世纪以来，人们一直问：‘她笑得这么奇异，缘由是什么？’是的，缘由，你明白吗？只管看看四周。”
+“还有那位画家，”他正说着，“他是切利尼的朋友，你记得的，在佛罗伦萨（Florence）。他当时在画一幅《拉·乔孔达》（*La Gioconda*）。说起来，他是从那幅描摹被钉上橡木十字架之人的、那时便已开始剥落的《最后的晚餐》（*The Last Supper*）里匀出时间来画她的。他在她脸上添了一抹微笑，几个世纪以来，人们一直问：‘她笑得这么奇异，缘由是什么？’是的，缘由，你明白吗？只管看看四周。”
 
 ===Original===
 “What about the Great Fire?” she asked. “When they dropped flames from the skies and the harbors boiled, that was reasonless. That was like what they did to that boy.”

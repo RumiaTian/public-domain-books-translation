@@ -9,7 +9,7 @@ Mr. Easterly sat in Mrs. Vanderpool’s apartments in the New Willard, Washingto
 ===Chinese===
 伊斯特利先生坐在华盛顿新威拉德饭店范德普尔太太的寓所里喝茶。女主人正相当漫不经心地说：
 「你信不信，范德普尔先生居然对当驻法国大使这个念头，生出了一种说不清的喜爱？」
-「哎呀呀！」伊斯特利先生温温和和地叫了一声，毫不客气地大拿糕点。「我真盼望这事能成，不过——」
+「哎呀呀！」伊斯特利先生温温和和地叫了一声，毫不客气地大把地拿糕点。「我真盼望这事能成，不过——」
 「难处在哪里？」范德普尔太太打断他。
 
 ===Original===
@@ -90,7 +90,7 @@ The man went out, and the Senator turned to his desk, then paused and smiled. On
 
 ===Chinese===
 「我要你去摸一摸黑人的政治动向，」参议员吩咐，「把你所能弄到的资料都给我拿来。说实在的，我是一头雾水。我完全不懂今天的黑人；他叫我困惑；他对不上我任何一个框框，而我疑心，我也对不上他的。你看看能打听到什么。」
-那人出去了，参议员转向书桌，又顿住，笑了笑。前不久的一天，他曾遇见一个有色人种，恰恰集中体现了他对黑人的那种困惑；她是位淑女，可她是黑人——准确说，是棕色皮肤；她受过教育，甚至颇有教养，可她教的是黑人；她沉静、精明、机敏、有手腕——总之，具备『黑人』据说不该有的一切特质；然而她却是个『黑人』。她曾给他提供过宝贵的情报，那情报是他旁处怎么也打听不到的，而事后证明千真万确。这一回，倘若他请卡罗琳·怀恩来帮忙呢？肯定不会坏事，说不定还能选出一个共和党总统。他亲笔写了一封短信，发出去。
+那人出去了，参议员转向书桌，又顿住，笑了笑。前不久的一天，他曾遇见一个有色人种，恰恰集中体现了他对黑人的那种困惑；她是位淑女，可她是黑人——准确说，是棕色皮肤；她受过教育，甚至颇有教养，可她教的是黑人；她沉静、精明、机敏、有手腕——总之，具备「黑人」据说不该有的一切特质；然而她却是个「黑人」。她曾给他提供过宝贵的情报，那情报是他旁处怎么也打听不到的，而事后证明千真万确。这一回，倘若他请卡罗琳·怀恩来帮忙呢？肯定不会坏事，说不定还能选出一个共和党总统。他亲笔写了一封短信，发出去。
 
 ===Original===
 Miss Wynn read the letter after Alwyn’s departure with a distinct thrill which was something of a luxury for her. Evidently she was coming to her kingdom. The Republican boss was turning to her for confidential information.
@@ -100,9 +100,9 @@ She curled up on the ottoman and considered. The first part of the query did not
 
 ===Chinese===
 阿尔文走后，怀恩小姐读了这封信，心头掠过一阵明显的激动——这对她算是一种难得的享受。看来，她正走向她的王国。共和党的头号人物，正转而向她求取机密情报。
-『有色人种想要什么，这次竞选中谁最能影响他们？』
+「有色人种想要什么，这次竞选中谁最能影响他们？」
 她蜷在矮榻上琢磨起来。这问题的前半截难不倒她。
-『他们想要什么，都不会得到，』她断然说。
+「他们想要什么，都不会得到，」她断然说。
 
 ===Original===
 But as to the man or men who could influence them to believe that they were getting, or about to get, what they wanted﻿—there was a question. One by one she considered the men she knew, and, by a process of elimination, finally arrived at Bles Alwyn.
@@ -182,7 +182,7 @@ They summoned the young man. The chairman produced cigars.
 「我怕是不成，先生；我不是演说家。说实在的，那是我头一回公开演讲。」
 「那更好。你愿意试试吗？」
 「这个，愿意，先生；可我总不能丢了差事。」
-「我们会安排你停薪留职。」
+「我们会安排你请假。」
 
 ===Original===
 “Then I’ll try, sir.”
@@ -242,7 +242,7 @@ Large and larger crowds greeted him until he was the central figure in a half do
 Zora murmured an indistinct response. As already something of the beauty of the world had found question and answer in her soul, and as she began to realize how the world had waxed old in thought and stature, so now in their last days a sense of the power of men, as set over against the immensity and force of their surroundings, became real to her. She had begun to read of the lives and doing of those called great, and in her mind a plan was forming. She saw herself standing dim within the shadows, directing the growing power of a man: a man who would be great as the world counted greatness, rich, high in position, powerful﻿—wonderful because his face was black. He would never see her; never know how she worked and planned, save perhaps at last, in that supreme moment as she passed, her soul would cry to his, “Redeemed!” And he would understand.
 
 ===Chinese===
-佐拉含混地应了一声。正如这世界的一些美，早已在她灵魂里找到过疑问与回响，正如她开始领会这世界在思想和身量上是何等苍老，如今在这些苍老岁月的末了，一种『人的权能』之感——对着那浩瀚而有力的周遭——在她心里变得真切起来。她开始读那些所谓伟人的生平和行止，一个计划在她脑中成形。她看见自己朦胧地立在阴影里，指引着一个男人日益增长的权势：一个按世俗标准衡量堪称伟大的人，富有、位高、有权——而奇妙之处在于，他的脸是黑的。他永不会看见她；永不会知道她怎样操劳、怎样谋划，也许唯有最后，在她悄然离去的那至高一刻，她的灵魂会向他的灵魂呼喊一声：『救赎了！』而他便会懂。
+佐拉含混地应了一声。正如这世界的一些美，早已在她灵魂里找到过疑问与回响，正如她开始领会这世界在思想和身量上是何等苍老，如今在这些苍老岁月的末了，一种「人的权能」之感——对着那浩瀚而有力的周遭——在她心里变得真切起来。她开始读那些所谓伟人的生平和行止，一个计划在她脑中成形。她看见自己朦胧地立在阴影里，指引着一个男人日益增长的权势：一个按世俗标准衡量堪称伟大的人，富有、位高、有权——而奇妙之处在于，他的脸是黑的。他永不会看见她；永不会知道她怎样操劳、怎样谋划，也许唯有最后，在她悄然离去的那至高一刻，她的灵魂会向他的灵魂呼喊一声：「救赎了！」而他便会懂。
 
 ===Original===
 All this she was thinking and weaving; not clearly and definitely, but in great blurred clouds of thought of things as she said slowly:
@@ -252,9 +252,9 @@ Zora considered. “Negroes,” she said, “have been Registers of the Treasury
 
 ===Chinese===
 这一切她都在想、都在编织；不是清清楚楚、确确切切地，而是在一团团模糊巨大的思绪云雾里——她慢慢地说：
-『他该为此得一个了不得的位子。』
-『那当然，』范德普尔太太附和，随即好奇道：『什么位子？』
-佐拉想了想。『黑人嘛，』她说，『做过财政部注册司长，做过华盛顿的契约登记官，道格拉斯也做过联邦执法官；可我希望布莱斯——』她顿了顿，又重新开口。『这些对阿尔文先生而言都不够大；他该得一个重要到让黑人再也不会动叛党念头的职位。』
+「他该为此得一个了不得的位子。」
+「那当然，」范德普尔太太附和，随即好奇道：「什么位子？」
+佐拉想了想。「黑人嘛，」她说，「做过财政部注册司长，做过华盛顿的契约登记官，道格拉斯也做过联邦执法官；可我希望布莱斯——」她顿了顿，又重新开口。「这些对阿尔文先生而言都不够大；他该得一个重要到让黑人再也不会动叛党念头的职位。」
 
 ===Original===
 Mrs. Vanderpool took pains to repeat Zora’s words to Mr. Easterly. He considered the matter.
@@ -263,8 +263,8 @@ Mrs. Vanderpool smiled and leaned back in her carriage. She noted with considera
 
 ===Chinese===
 范德普尔太太特意把佐拉这番话转述给伊斯特利先生。他思量了一番。
-『在某种意义上，这是条好建议，』他承认；『不过还得顾及南方。我考虑考虑，去跟总统说一声。哦对了；我打算同时把法国那事提一提。』
-范德普尔太太笑了笑，在马车里向后一靠。她颇为有趣地注意到，人行道上有个年轻的有色人种女子正盯着她看：一个棕色皮肤、仪态得体、异常沉着的年轻女子。卡罗琳·怀恩之所以打量范德普尔太太，是因为方才她正与伊斯特利先生交谈，而伊斯特利先生是政界要人。就在那天早上，怀恩小姐给布莱斯·阿尔文发了电报。阿尔文抵达华盛顿时，晨报正宣扬着共和党大获全胜。他四处碰见的，都是新的恭敬和新的朋友；陌生人在街上熟络地跟他打招呼；萨姆·斯蒂林斯成了他的影子；等他去报到上班时，他的上司和同僚文书对他都格外热切。
+「在某种意义上，这是条好建议，」他承认；「不过还得顾及南方。我考虑考虑，去跟总统说一声。哦对了；我打算同时把法国那事提一提。」
+范德普尔太太笑了笑，在马车里向后一靠。她颇为有趣地注意到，人行道上有个年轻的有色人种女子正盯着她看：一个棕色皮肤、仪态得体、异常沉着的年轻女子。卡罗琳·怀恩之所以打量范德普尔太太，是因为方才她正与伊斯特利先生交谈，而伊斯特利先生是政界要人。就在那天早上，怀恩小姐给布莱斯·阿尔文发了电报。阿尔文抵达华盛顿时，晨报正宣扬着共和党大获全胜。他四处碰见的，都是新的恭敬和新的朋友；陌生人在街上熟络地跟他打招呼；山姆·斯蒂林斯成了他的影子；等他去报到上班时，他的上司和同僚文书对他都格外热切。
 
 ===Original===
 “Have you seen Senator Smith yet?” Miss Wynn asked after a few words of congratulation.
@@ -273,9 +273,9 @@ Mrs. Vanderpool smiled and leaned back in her carriage. She noted with considera
 It seemed to Bles an exceedingly silly thing to do﻿—calling on a busy man with no errand; but he went. He decided that he would just thank the Senator for his interest, and get out; or, if the Senator was busy, he would merely send in his card. Evidently the Senator was busy, for his waiting-room was full. Bles handed the card to the secretary with a word of apology, but the secretary detained him.
 
 ===Chinese===
-『你见过史密斯参议员了吗？』寒暄了几句祝贺之后，怀恩小姐问。
-『没有。见他做什么？』
-『做什么？』她答。『今天就去见他；别耽搁。我今晚八点在家。』
+「你见过史密斯参议员了吗？」寒暄了几句祝贺之后，怀恩小姐问。
+「没有。见他做什么？」
+「做什么？」她答。「今天就去见他；别耽搁。我今晚八点在家。」
 布莱斯觉得这事蠢透了——无缘无故去打扰一个忙人；可他还是去了。他打定主意，只谢谢参议员的关照就走；要是参议员忙，就只递张名片。参议员显然忙，因为候见室坐满了人。布莱斯把名片递给秘书，道了一声扰，秘书却留住了他。
 
 ===Original===
@@ -286,11 +286,11 @@ Senator Smith thoughtfully looked him over and drew out the letters.
 “Your friends, Mr. Alwyn,” he said, adjusting his glasses, “have a rather high opinion of you. Here now is Stillings, who helped on the campaign. He suggests an eighteen-hundred-dollar clerkship for you.” The Senator glanced up keenly and omitted to state what Stillings suggested for himself. Alwyn was visibly grateful as well as surprised.
 
 ===Chinese===
-『啊，阿尔文先生，』他和气地说；『见到你很高兴。参议员一定愿意见你，我知道。稍等片刻。』很快，布莱斯便握上了史密斯参议员的手。
-『好啦，阿尔文先生，』参议员热忱地说，『你交了货。』
-『谢谢您，先生。我尽力了。』
+「啊，阿尔文先生，」他和气地说；「见到你很高兴。参议员一定愿意见你，我知道。稍等片刻。」很快，布莱斯便握上了史密斯参议员的手。
+「好啦，阿尔文先生，」参议员热忱地说，「你交了货。」
+「谢谢您，先生。我尽力了。」
 史密斯参议员若有所思地打量他，抽出那几封信。
-『你的朋友们，阿尔文先生，』他正了正眼镜说，『对你的评价相当高。这儿是斯蒂林斯，竞选里也出过力。他建议给你一个一千八百元的文书职位。』参议员锐利地抬眼一瞥，没提斯蒂林斯为自己建议了什么。阿尔文既感激又惊讶，溢于言表。
+「你的朋友们，阿尔文先生，」他正了正眼镜说，「对你的评价相当高。这儿是斯蒂林斯，竞选里也出过力。他建议给你一个一千八百元的文书职位。」参议员锐利地抬眼一瞥，没提斯蒂林斯为自己建议了什么。阿尔文既感激又惊讶，溢于言表。
 
 ===Original===
 “I﻿—I hoped,” he began hesitatingly, “that perhaps I might get a promotion, but I had not thought of a first-class clerkship.”
@@ -299,18 +299,18 @@ Senator Smith thoughtfully looked him over and drew out the letters.
 “Of course, Senator,” Bles read, “we expect Mr. Alwyn to be the next Register of the Treasury.”
 
 ===Chinese===
-『我——我曾盼着，』他踌躇着开口，『也许能升一升，可没想过会是一等文书。』
-『嗯。』史密斯参议员往后一靠，扳着手指头，盯着阿尔文，直盯得热血涌上年轻人的脸颊。于是布莱斯坐直了身子，礼貌而坚定地回望。参议员移开目光，伸手去拿第二张便笺。
-『那么，你的朋友，怀恩小姐——』阿尔文一惊——『更有野心。』他把她的信递给年轻人，点出那几行字。
-『当然，参议员，』布莱斯读到，『我们期望阿尔文先生出任下一任财政部注册司长。』
+「我——我曾盼着，」他踌躇着开口，「也许能升一升，可没想过会是一等文书。」
+「嗯。」史密斯参议员往后一靠，搓着拇指，盯着阿尔文，直盯得热血涌上年轻人的脸颊。于是布莱斯坐直了身子，礼貌而坚定地回望。参议员移开目光，伸手去拿第二张便笺。
+「那么，你的朋友，怀恩小姐——」阿尔文一惊——「更有野心。」他把她的信递给年轻人，点出那几行字。
+「当然，参议员，」布莱斯读到，「我们期望阿尔文先生出任下一任财政部注册司长。」
 
 ===Original===
 Bles looked up in amazement, but the Senator reached for a third letter. The room was very still. At last he found it. “This,” he announced quietly, “is from a man of great power and influence, who has the ear of the new President.” He smoothed out the letter, paused briefly, then read aloud:
 “‘It has been suggested to me by’﻿”—the Senator did not read the name; if he had “Mrs. Vanderpool” would have meant little to Alwyn—“‘It has been suggested to me by blank that the future allegiance of the Negro vote to the Republican Party might be insured by giving to some prominent Negro a high political position﻿—for instance, Treasurer of the United States’﻿—salary, six thousand dollars,” interpolated Senator Smith—“‘and that Alwyn would be a popular and safe appointment for that position.’”
 
 ===Chinese===
-布莱斯惊愕地抬头，参议员却已伸手去拿第三封信。屋里很静。他终于找到了。『这封，』他平静地宣布，『出自一位权势煊赫、能对新总统说上话的人物。』他把信抚平，略一顿，朗声道：
-『「有人向我建议——」』参议员没念那名字；即使念了，『范德普尔太太』对阿尔文也意义不大——『「有人向我建议，若要保证日后黑人选票对共和党的忠诚，可授予某位杰出黑人一个高位——譬如，合众国财务长」——年薪六千元，』史密斯参议员插了一句——『「而阿尔文出任此职，将是一个得人心又稳妥的任命。」』
+布莱斯惊愕地抬头，参议员却已伸手去拿第三封信。屋里很静。他终于找到了。「这封，」他平静地宣布，「出自一位权势煊赫、能对新总统说上话的人物。」他把信抚平，略一顿，朗声道：
+「『有人向我建议——』」参议员没念那名字；即使念了，「范德普尔太太」对阿尔文也意义不大——「『有人向我建议，若要保证日后黑人选票对共和党的忠诚，可授予某位杰出黑人一个高位——譬如，合众国财务长』——年薪六千元，」史密斯参议员插了一句——「『而阿尔文出任此职，将是一个得人心又稳妥的任命。』」
 
 ===Original===
 The Senator did not read the concluding sentence, which ran: “Think this over; we can’t touch political conditions in the South; perhaps this sop will do.”
@@ -318,9 +318,9 @@ For a long time Alwyn sat motionless, while the Senator said nothing. Then the y
 “I don’t think I quite grasp all this,” he said as he shook hands. “I’ll think it over,” and he went out.
 
 ===Chinese===
-参议员没念最后一句，那一句写的是：『斟酌一下；南方的政治状况我们动不得；也许这块骨头能应付过去。』
+参议员没念最后一句，那一句写的是：「斟酌一下；南方的政治状况我们动不得；也许这块骨头能应付过去。」
 阿尔文一动不动地坐了很久，参议员也没作声。随后年轻人晃晃悠悠地站起来。
-『我想，我还没完全消化这一切，』他一边握手一边说。『我考虑考虑，』便出去了。
+「我想，我还没完全消化这一切，」他一边握手一边说。「我考虑考虑，」便出去了。
 
 ===Original===
 When Caroline Wynn heard of that extraordinary conversation her amazement knew no bounds. Yet Alwyn ventured to voice doubts:
@@ -330,9 +330,9 @@ Miss Wynn’s eyes widened.
 
 ===Chinese===
 卡罗琳·怀恩听说了那场离奇的对话，惊愕得无以复加。可阿尔文竟敢说出自己的疑虑：
-『这两个高位我哪个也担不起；还有许多人更有资格，而且我总觉得，让人看着好像我在竞选中卖力，纯粹是为钱为利，这不太……你瞧，我演讲时恰恰反对的就是这个。』
+「这两个高位我哪个也担不起；还有许多人更有资格，而且我总觉得，让人看着好像我在竞选中卖力，纯粹是为钱为利，这不太……你瞧，我演讲时恰恰反对的就是这个。」
 怀恩小姐睁大了眼。
-『那又怎——』她开了口，又转了话锋。『阿尔文先生，美德与愚蠢的界线是模糊而游移的，我可不愿眼看你迷失在那片泥泞的边境上。凭着一道异乎寻常的运气，你已得到了美国黑人的政治领袖地位。这正是你引领本族人的良机，你倒站在这儿眨巴着眼、犹豫不决。拿出点男子气来！』
+「那又怎——」她开了口，又转了话锋。「阿尔文先生，美德与愚蠢的界线是模糊而游移的，我可不愿眼看你迷失在那片泥泞的边境上。凭着一道异乎寻常的运气，你已得到了美国黑人的政治领袖地位。这正是你引领本族人的良机，你倒站在这儿眨巴着眼、犹豫不决。拿出点男子气来！」
 
 ===Original===
 Alwyn straightened up and felt his doubts going. The evening passed very pleasantly.
@@ -343,10 +343,10 @@ Alwyn straightened up and felt his doubts going. The evening passed very pleasan
 
 ===Chinese===
 阿尔文挺直了身，觉得自己的疑虑正在消散。这个傍晚过得十分愉快。
-『我要为你办一次小小的晚宴，』怀恩小姐最后说，阿尔文高兴得发烫。他忽然转向她，说：
-『可我……挺——黑的。』她毫无惊讶之色，只若有所思地说：
-『你*确实*黑。』
-『而且我听说，怀恩小姐和她那个圈子多少——嗯，更偏爱肤色浅些的有色人。』
+「我要为你办一次小小的晚宴，」怀恩小姐最后说，阿尔文高兴得发烫。他忽然转向她，说：
+「可我……挺——黑的。」她毫无惊讶之色，只若有所思地说：
+「你*确实*黑。」
+「而且我听说，怀恩小姐和她那个圈子多少——嗯，更偏爱肤色浅些的有色人。」
 
 ===Original===
 Miss Wynn laughed lightly.
@@ -356,9 +356,9 @@ Miss Wynn laughed lightly.
 
 ===Chinese===
 怀恩小姐轻轻一笑。
-『我父母是那样，』她简简单单地说。『深色皮肤的男人从不进他们家的门；他们不过是在学白人世界的样。如今我呢，单论审美之美，我宁愿要你这种天鹅绒般的棕色，胜过病恹恹的黄，甚至不确定的奶油色；可这世界不这样。』
-『这世界？』
-『对，这世界；尤其是美国。在这一国，一个人可以是华人、西班牙人、甚至印第安人——任何白的、或脏白的人——都可以要求体面的对待；可一旦是黑人、或无可置疑地向着黑人变深，就意味着永恒的劣势与磨难。』
+「我父母是那样，」她简简单单地说。「深色皮肤的男人从不进他们家的门；他们不过是在学白人世界的样。如今我呢，单论审美之美，我宁愿要你这种天鹅绒般的棕色，胜过病恹恹的黄，甚至不确定的奶油色；可这世界不这样。」
+「这世界？」
+「对，这世界；尤其是美国。在这一国，一个人可以是华人、西班牙人、甚至印第安人——任何白的、或脏白的人——都可以要求体面的对待；可一旦是黑人、或无可置疑地向着黑人变深，就意味着永恒的劣势与磨难。」
 
 ===Original===
 “Why not, then, admit that you draw the color-line?”
@@ -368,11 +368,11 @@ She laughed at his earnestness.
 “You are refreshing,” she said. “Well, we’ll dine next Tuesday, and we’ll have the cream of our world to meet you.”
 
 ===Chinese===
-『那么，何不承认你也在划肤色界线呢？』
-『因为我没有；可这世界有。我不像我父母那样存偏见，但我有远见。说真的，这是一道深刻的伦理难题，不是吗——在这片自由之土、勇者之家里，一个人到底有多大的权利，把黑色的孩子带到这世上来。这对孩子——公道吗？』
-『公道的！』他激烈地喊。『多一个投身这场战斗的人，胜利就更有把握。』
+「那么，何不承认你也在划肤色界线呢？」
+「因为我没有；可这世界有。我不像我父母那样存偏见，但我有远见。说真的，这是一道深刻的伦理难题，不是吗——在这片自由之土、勇者之家里，一个人到底有多大的权利，把黑色的孩子带到这世上来。这对孩子——公道吗？」
+「公道的！」他激烈地喊。「多一个投身这场战斗的人，胜利就更有把握。」
 她笑他的认真。
-『你真叫人耳目一新，』她说。『好，下星期二我们吃饭，我把我们这个圈子里最拔尖的人请来见你。』
+「你真叫人耳目一新，」她说。「好，下星期二我们吃饭，我把我们这个圈子里最拔尖的人请来见你。」
 
 ===Original===
 He knew that this was a great triumph. It flattered his vanity. After all, he was entering this higher dark world whose existence had piqued and puzzled him so long. He glanced at Miss Wynn beside him there in the dimly lighted parlor: she looked so aloof and unapproachable, so handsome and so elegant. He thought how she would complete a house﻿—such a home as his prospective four or six thousand dollars a year could easily purchase. She saw him surveying her, and she smiled at him.
@@ -380,7 +380,7 @@ He knew that this was a great triumph. It flattered his vanity. After all, he wa
 
 ===Chinese===
 他知道这是一场了不起的胜利。它满足了他的虚荣。毕竟，他正在进入这个更高层的黑色世界——这个世界存在了这么久，一直撩拨他、困惑他。他瞥了一眼昏暗客厅里身旁的怀恩小姐：她看上去那样超然、不可亲近，那样标致、那样优雅。他想，她会怎样圆满一个家——这样一户人家，凭他那可预期的四千或六千块年薪，轻而易举便能置办得起。她察觉他在打量自己，便朝他一笑。
-『我在你身上只挑出一个毛病，』她说。
+「我在你身上只挑出一个毛病，」她说。
 
 ===Original===
 He stammered for a pretty speech, but did not find it before she continued:
@@ -391,10 +391,10 @@ He stammered for a pretty speech, but did not find it before she continued:
 
 ===Chinese===
 他结结巴巴想凑一句漂亮话，可还没凑出来，她又接着说：
-『是啊——你这份质朴真叫人欢喜；你偏不肯按这世界本来的样子用它，非要照着它『应当是』的样子行事。』
-『我不太明白。』
-『这样吧，就拿我那位法官的太太来说：在我的世界里，她是个事实；在你的世界里，她是一道有待陈述、理清、解答的题目。倘若她来找你——就像昨天她来找我那样——带着她那套理论，说南方黑人需要的无非是学会做好仆役、学会砌砖——』
-『我就会让她瞧瞧——』布莱斯想插话。
+「是啊——你这份质朴真叫人欢喜；你偏不肯按这世界本来的样子用它，非要照着它『应当是』的样子行事。」
+「我不太明白。」
+「这样吧，就拿我那位法官的太太来说：在我的世界里，她是个事实；在你的世界里，她是一道有待陈述、理清、解答的题目。倘若她来找你——就像昨天她来找我那样——带着她那套理论，说南方黑人需要的无非是学会做好仆役、学会砌砖——」
+「我就会让她瞧瞧——」布莱斯想插话。
 
 ===Original===
 “Nothing of the sort. You would have tried to show her and would have failed miserably. She hasn’t learned anything in twenty years.”
@@ -404,11 +404,11 @@ He stammered for a pretty speech, but did not find it before she continued:
 “Ah! but I did not listen like a log, but positively and eloquently; with a nod, a half-formed word, a comment begun, which she finished.”
 
 ===Chinese===
-『才不会。你会想让她瞧瞧，然后败得一塌糊涂。她二十年里什么也没学会。』
-『可你总不会附和她，主张让一千万人都去当家奴吧？』
-『哦，不；我只是听着。』
-『那倒没什么坏处；有时候我也信奉沉默。』
-『啊！可我不是像根木头那样听，我是积极地、雄辩地听；一点头，半个字，一句起了头的议论，由她来接完。』
+「才不会。你会想让她瞧瞧，然后败得一塌糊涂。她二十年里什么也没学会。」
+「可你总不会附和她，主张让一千万人都去当家奴吧？」
+「哦，不；我只是听着。」
+「那倒没什么坏处；有时候我也信奉沉默。」
+「啊！可我不是像根木头那样听，我是积极地、雄辩地听；一点头，半个字，一句起了头的议论，由她来接完。」
 
 ===Original===
 Bles frowned.
@@ -418,9 +418,9 @@ Bles frowned.
 
 ===Chinese===
 布莱斯皱起眉。
-『结果呢，』怀恩小姐接着说，『我得到了一张五百块的支票，用来办完我们的烹饪学校，再给礼堂买一尊密涅瓦的石膏像。不止如此，我还多了一个阔朋友。她觉得我是个格外聪明的人，凭着一番与她颇为相似的心思，得出了与她十分相近的结论。』
-『可是——可是，』布莱斯反驳，『要是把哄骗傻子所花的时间，拿去说服那些诚实正直的人，想想我们能赢得多少。』
-『微乎其微。诚实正直的人是可悲的少数。这些白人里头大多数——信我吧，孩子，』她爱抚地说——『都是蠢货和恶棍：他们不要真理，不要进步；他们只想把黑鬼踩在脚下。』
+「结果呢，」怀恩小姐接着说，「我得到了一张五百块的支票，用来办完我们的烹饪学校，再给礼堂买一尊密涅瓦的石膏像。不止如此，我还多了一个阔朋友。她觉得我是个格外聪明的人，凭着一番与她颇为相似的心思，得出了与她十分相近的结论。」
+「可是——可是，」布莱斯反驳，「要是把哄骗傻子所花的时间，拿去说服那些诚实正直的人，想想我们能赢得多少。」
+「微乎其微。诚实正直的人是可悲的少数。这些白人里头大多数——信我吧，孩子，」她爱抚地说——「都是蠢货和恶棍：他们不要真理，不要进步；他们只想把黑鬼踩在脚下。」
 
 ===Original===
 “I don’t believe it; there are scores, thousands, perhaps millions such, I admit; but the average American loves justice and right, and he is the one to whom I appeal with frankness and truth. Great heavens! don’t you love to be frank and open?”
@@ -431,12 +431,12 @@ She chuckled and put her head to one side.
 “At first I did; but, do you know, now I believe I prefer it.”
 
 ===Chinese===
-『我不信；这种人几十个、几千个、也许几百万个，我承认；可普通的美国人是热爱正义与公道的，而正是对他们，我才以坦诚和真话相求。老天！难道你就不喜欢坦坦荡荡、敞敞亮亮吗？』
+「我不信；这种人几十个、几千个、也许几百万个，我承认；可普通的美国人是热爱正义与公道的，而正是对他们，我才以坦诚和真话相求。老天！难道你就不喜欢坦坦荡荡、敞敞亮亮吗？」
 她眯起眼。
-『喜欢，有时候喜欢；从前我也是这样的；可这是一种享受，我们黑人里没几个消受得起。再者，我偏要说，把他们都蒙在鼓里，怪有意思的。』
-『你不讨厌这种欺骗吗？』
+「喜欢，有时候喜欢；从前我也是这样的；可这是一种享受，我们黑人里没几个消受得起。再者，我偏要说，把他们都蒙在鼓里，怪有意思的。」
+「你不讨厌这种欺骗吗？」
 她咯咯一笑，歪了歪头。
-『起初讨厌；可你知道吗，如今我倒宁愿这样。』
+「起初讨厌；可你知道吗，如今我倒宁愿这样。」
 
 ===Original===
 He looked so horrified that she burst out laughing. He laughed too. She was a puzzle to him. He kept thinking what a mistress of a mansion she would make.
@@ -449,12 +449,12 @@ He looked so horrified that she burst out laughing. He laughed too. She was a pu
 
 ===Chinese===
 他一副惊骇相，惹得她放声大笑。他也笑了。对他而言，她是个谜。他老在想，她会是一位多么出色的宅邸女主人。
-『你为什么说这些？』他忽然问。
-『因为我要你在华盛顿过得好。』
-『泛爱众生？』
-『不，是特殊的。』她眼里闪着意味。
-『那么，你在乎——我？』
-『是的。』
+「你为什么说这些？」他忽然问。
+「因为我要你在华盛顿过得好。」
+「泛爱众生？」
+「不，是特殊的。」她眼里闪着意味。
+「那么，你在乎——我？」
+「是的。」
 
 ===Original===
 He bent forward and cast the die.
@@ -465,7 +465,7 @@ He leaned toward her. And then between him and her lips a dark and shadowy face;
 
 ===Chinese===
 他倾过身，掷下了骰子。
-『那么，愿意嫁给我吗？』
+「那么，愿意嫁给我吗？」
 她极其平静、极其笃定地答：
-『愿意。』
+「愿意。」
 他向她倾身过去。就在这时，横在他和她的双唇之间的，是一张黝黑而幽暗的脸；一双饱经风雨的大眼睛，从一个无尽痛苦的世界里，望进了他的眼。他迟疑地、羞愧地垂下头，吻了她的手。怀恩小姐只觉得他这副腼腆相，可爱极了。

@@ -79,11 +79,12 @@ The upper end of the valley, where it first began to open out from the pass, was
 Now the valley was some ten miles of our measure from that place of the rocks and the stone-ridges, to where the faces of the hills drew somewhat anigh to the river again at the west, and then fell aback along the edge of the great plain; like as when ye fare a-sailing past two nesses of a river-mouth, and the main-sea lieth open before you.
 
 ===Chinese===
-昔在一片丰饶之地，群山逶迤、丘陵起伏、飞瀑流泉之间，某座山谷之中有一城邑，或者说一处处屯。此屯四面几为峭壁绝崖所环绕；东望大山，群崖逼凑，几欲相合，唯于一道乱石潺湲之溪两旁各留一径狭路，那溪水訇然作响，奔下谷中：至于临河那一头，山势虽稍低伏，崖端仍是绝壁；自此往上，尤以北岸为甚，山势鼓作一处一处宽厚之山肩，继而稍伏，复又高起，化为苍松覆被之崇山峻岭，间有深壑幽谷处处劈裂：再往上，山愈高愈险，愈险愈高，直至钻出林表，黝黑裸露，直与高山之雪原冰河相接。然此去河口入谷之隘道已远；且所说之河，并非雪原所泻、含冰磨碾而白浊稠厚之水，其流出自光秃石原间之泉眼，清泠澄澈。
+
+昔在一片丰饶之地，群山逶迤、丘陵起伏、飞瀑流泉之间，某座山谷之中有一城邑，或者说一处屯子。此屯四面几为峭壁绝崖所环绕；东望大山，群崖逼凑，几欲相合，唯于一道乱石潺湲之溪两旁各留一径狭路，那溪水訇然作响，奔下谷中：至于临河那一头，山势虽稍低伏，崖端仍是绝壁；自此往上，尤以北岸为甚，山势鼓作一处一处宽厚之山肩，继而稍伏，复又高起，化为苍松覆被之崇山峻岭，间有深壑幽谷处处劈裂：再往上，山愈高愈险，愈险愈高，直至钻出林表，黝黑裸露，直与高山之雪原冰河相接。然此去河口入谷之隘道已远；且所说之河，并非雪原所泻、含冰磨碾而白浊稠厚之水，其流出自光秃石原间之泉眼，清泠澄澈。
 
 谷之最上端，初自隘口展拓而出之处，崎岖嶙峋，乱石与水冲砾脊交相横斜；然行不多远，便渐趋平缓，化为略有起伏之青草冈阜，终乃舒为一方肥美沃野，宛如一道绿浪，拥向四面围合之石墙——唯东端隘口处河水汩汩涌出、西端谷水倾泻而下去往低地与大河之原处，方有缺豁。
 
-按我们的度量，自乱石砾脊之地至西面山颜复又逼临河岸、复沿大平原之缘向后低伏之处，此谷约长十里；犹如尔等扬帆驶过河口之两岬，便见汪洋大海豁然于前。
+按我们的度量，自乱石砾脊之地至西面山颜复又逼临河岸、复沿大平原之缘向后低伏之处，此谷约长十英里；犹如尔等扬帆驶过河口之两岬，便见汪洋大海豁然于前。
 
 ===Original===
 Besides the river aforementioned, which men called the Weltering Water, there were other waters in the Dale. Near the eastern pass, entangled in the rocky ground was a deep tarn full of cold springs and about two acres in measure, and therefrom ran a stream which fell into the Weltering Water amidst the grassy knolls. Black seemed the waters of that tarn which on one side washed the rocks-wall of the Dale; ugly and aweful it seemed to men, and none knew what lay beneath its waters save black misshapen trouts that few cared to bring to net or angle: and it was called the Death-Tarn.
@@ -107,11 +108,12 @@ The men thereof had widened and deepened the Weltering Water about them, and had
 So long as the Weltering Water ran straight along by the northern cliffs after it had left Burgstead, betwixt the water and the cliffs was a wide flat way fashioned by man’s hand. Thus was the water again a good defence to the Thorp, for it ran slow and deep there, and there was no other ground betwixt it and the cliffs save that road, which was easy to bar across so that no foemen might pass without battle, and this road was called the Portway. For a long mile the river ran under the northern cliffs, and then turned into the midst of the Dale, and went its way westward a broad stream winding in gentle laps and folds here and there down to the outgate of the Dale. But the Portway held on still underneath the rock-wall, till the sheer-rocks grew somewhat broken, and were cumbered with certain screes, and at last the wayfarer came upon the break in them, and the ghyll through which ran the Wildlake with Wildlake’s Way beside it, but the Portway still went on all down the Dale and away to the Plain-country.
 
 ===Chinese===
+
 且说翻滚河自隘口附近乱石丛中涌出之后，为地势所导，径直荡向南岸绝壁之下；继而折回，缓缓北转，末了竟自身回环相叠，方才再转西流；故当其二度折叠、已自徐徐西行于北岸绝壁之下时，便已绕前述草阜土阜稍下之处一方地土，围上整整三分之二道束带；就在翻滚河两道折痕之间那片丰美之地，立着本篇故事所要讲的那个屯子。
 
 屯中之民已将环抱他们的一段翻滚河拓宽挖深，又架桥以通平原之草甸；并于水所留出的那片咽喉之地，筑起一道坚固之城墙，墙虽不高，当中开一门，门之两翼各立一塔。此外，于距城门一箭之遥的崖面之上，又凿级架梯，以便攀援；并于崖畔一处土阜之上，造了一座高大的石筑望楼，以防山外有兵祸来袭。此楼年代久远，屯子与整片山谷之名皆由它而来；是名堡谷之堡镇（Burgstead in Burgdale）。
 
-翻滚河离堡镇之后，沿北岸绝壁笔直流淌之处，水与崖之间，有一条宽阔平夷、人工铺就之路。如此一来，河水又成了堡镇的天然屏障：其处水深流缓，水崖之间别无他地，唯有此路，极易横断设障，来敌非经血战不能通过；此路名曰港路（the Portway）。大河沿北岸绝壁约行一长里，乃折入谷之中枢，化作一条宽阔之流，左回右旋、舒缓蜿蜒，直至谷之西门。港路则依旧沿石墙之下延展，直至绝壁渐破、碎石壅塞之处，行人乃见崖间一豁，野湖溪所流之深壑即在是处，野湖径亦随之并行；而港路仍自沿谷而下，远通平原之野。
+翻滚河离堡镇之后，沿北岸绝壁笔直流淌之处，水与崖之间，有一条宽阔平夷、人工铺就之路。如此一来，河水又成了堡镇的天然屏障：其处水深流缓，水崖之间别无他地，唯有此路，极易横断设障，来敌非经血战不能通过；此路名曰港路（the Portway）。大河沿北岸绝壁约行一长英里，乃折入谷之中枢，化作一条宽阔之流，左回右旋、舒缓蜿蜒，直至谷之西门。港路则依旧沿石墙之下延展，直至绝壁渐破、碎石壅塞之处，行人乃见崖间一豁，野湖溪所流之深壑即在是处，野湖径亦随之并行；而港路仍自沿谷而下，远通平原之野。
 
 ===Original===
 That road in the ghyll, which was neither wide nor smooth, the wayfarer into the wood must follow, till it lifted itself out of the ghyll, and left the Wildlake coming rattling down by many steps from the east; and now the way went straight north through the woodland, ever mounting higher, (because the whole set of the land was toward the high fells,) but not in any cleft or ghyll. The wood itself thereabout was thick, a blended growth of diverse kinds of trees, but most of oak and ash; light and air enough came through their boughs to suffer the holly and bramble and eglantine and other small wood to grow together into thickets, which no man could pass without hewing a way. But before it is told whereto Wildlake’s Way led, it must be said that on the east side of the ghyll, where it first began just over the Portway, the hill’s brow was clear of wood for a certain space, and there, overlooking all the Dale, was the Motestead of the Dalesmen, marked out by a great ring of stones, amidst of which was the mound for the Judges and the Altar of the Gods before it. And this was the holy place of the men of the Dale and of other folk whereof the tale shall now tell.
@@ -119,9 +121,10 @@ That road in the ghyll, which was neither wide nor smooth, the wayfarer into the
 For when Wildlake’s Way had gone some three miles from the Motestead, the trees began to thin, and presently afterwards was a clearing and the dwellings of men, built of timber as may well be thought. These houses were neither rich nor great, nor was the folk a mighty folk, because they were but a few, albeit body by body they were stout carles enough. They had not affinity with the Dalesmen, and did not wed with them, yet it is to be deemed that they were somewhat akin to them. To be short, though they were freemen, yet as regards the Dalesmen were they well-nigh their servants; for they were but poor in goods, and had to lean upon them somewhat. No tillage they had among those high trees; and of beasts nought save some flocks of goats and a few asses. Hunters they were, and charcoal-burners, and therein the deftest of men, and they could shoot well in the bow withal: so they trucked their charcoal and their smoked venison and their peltries with the Dalesmen for wheat and wine and weapons and weed; and the Dalesmen gave them main good pennyworths, as men who had abundance wherewith to uphold their kinsmen, though they were but faraway kin. Stout hands had these Woodlanders and true hearts as any; but they were few-spoken and to those that needed them not somewhat surly of speech and grim of visage: brown-skinned they were, but light-haired; well-eyed, with but little red in their cheeks: their women were not very fair, for they toiled like the men, or more. They were thought to be wiser than most men in foreseeing things to come. They were much given to spells, and songs of wizardry, and were very mindful of the old story-lays, wherein they were far more wordy than in their daily speech. Much skill had they in runes, and were exceeding deft in scoring them on treen bowls, and on staves, and doorposts and roof-beams and standing-beds and suchlike things. Many a day when the snow was drifting over their roofs, and hanging heavy on the tree-boughs, and the wind was roaring through the trees aloft and rattling about the close thicket, when the boughs were clattering in the wind, and crashing down beneath the weight of the gathering freezing snow, when all beasts and men lay close in their lairs, would they sit long hours about the house-fire with the knife or the gouge in hand, with the timber twixt their knees and the whetstone beside them, hearkening to some tale of old times and the days when their banner was abroad in the world; and they the while wheedling into growth out of the tough wood knots and blossoms and leaves and the images of beasts and warriors and women.
 
 ===Chinese===
+
 深壑中那一条既不宽亦不平之路，入林行人必由之而行，直至其路自壑中拔出，舍野湖溪于东边逐级訇然下泻之处不顾；自此路乃直北穿过林莽，节节升高（盖此地之全势皆倾向崇山也），然不在任何沟裂深壑之中。林中树木至为稠密，杂木并生，而以柞、梣为多；枝间透光透气，足以容冬青、荆棘、野蔷薇及其他矮木丛生纠结，合为灌丛，人不挥斧开路则无以通行。然在未述野湖径所通何处之前，尚有一事须叙：深壑东岸，初起于港路之上处，山颜有一片无林之空地，就在那里，俯瞰全谷，是谷民之议事坪（the Motestead），以一圈大石为记，圈中设判官之土台，台前立诸神之祭坛。此地乃谷民及下文将述之他族之圣地。
 
-盖野湖径自议事坪行约三里，林木渐疏，旋即有一片空地，其中有人家居所，可想而知，皆木所筑。这些屋宇并不富丽、亦不宏大，此族亦非强族，因人丁寡少之故；纵然如此，逐一而论，个个都是壮健汉子。他们与谷民并无姻亲之谊，不相婚娶，然可推想彼此血脉略有相通。长话短说：他们虽是自由之民，对谷民而言却几近仆从；因其家底寒酸，不得不稍借其势以为倚靠。那些参天巨木之下，他们不事耕耘；牲畜则无，唯有山羊几群、驴子数头而已。他们是猎户，又是烧炭之徒，而且皆是此中圣手，弓箭又射得极准：于是以炭、熏鹿肉、皮毛与谷民交换麦、酒、兵器、布帛；谷民所与之物甚是丰厚，因其物产充盈，足以抚恤远亲故旧。这些林中之民双手壮健、心肠忠义，不逊于人；然寡言少语，对于不求他们之人，言语粗率、面色冷峻：肤色棕褐，头发却浅；双目炯炯，双颊少血色；其妇人不算美貌，因其劳作与男子相当，甚或过之。世人以为他们比多数人更善于未卜先知。他们酷好符咒与巫歌，于古老之英雄歌谣记诵极熟，每诵此类，滔滔不绝，远非日常言语之可比。其人精通卢恩文字（runes），极擅以之刻于木碗、杖、门柱、梁栋、固定木榻之类物件之上。多少个冬日，大雪飘过屋脊、压满枝头，长风穿林怒号、撼撼灌丛，枝柯风中哗啦作响、积雪成冰、不堪其重而訇然坠地之时，百兽与人皆蜷伏于巢穴之中，他们却长时围坐炉火之畔，一手执刀或圆凿，膝间夹木、旁侧置磨石，聆一段古老传说、先祖旌旗扬于天下之往事；手底却同时自坚韧之木节中，雕琢催生出花结、繁花、绿叶，以及百兽、武士、妇人之像。
+盖野湖径自议事坪行约三英里，林木渐疏，旋即有一片空地，其中有人家居所，可想而知，皆木所筑。这些屋宇并不富丽、亦不宏大，此族亦非强族，因人丁寡少之故；纵然如此，逐一而论，个个都是壮健汉子。他们与谷民并无姻亲之谊，不相婚娶，然可推想彼此血脉略有相通。长话短说：他们虽是自由之民，对谷民而言却几近仆从；因其家底寒酸，不得不稍借其势以为倚靠。那些参天巨木之下，他们不事耕耘；牲畜则无，唯有山羊几群、驴子数头而已。他们是猎户，又是烧炭之徒，而且皆是此中圣手，弓箭又射得极准：于是以炭、熏鹿肉、皮毛与谷民交换麦、酒、兵器、布帛；谷民所与之物甚是丰厚，因其物产充盈，足以抚恤远亲故旧。这些林中汉子双手壮健、心肠忠义，不逊于人；然寡言少语，对于不求他们之人，言语粗率、面色冷峻：肤色棕褐，头发却浅；双目炯炯，双颊少血色；其妇人不算美貌，因其劳作与男子相当，甚或过之。世人以为他们比多数人更善于未卜先知。他们酷好符咒与巫歌，于古老之英雄歌谣记诵极熟，每诵此类，滔滔不绝，远非日常言语之可比。其人精通卢恩文字（runes），极擅以之刻于木碗、杖、门柱、梁栋、固定木榻之类物件之上。多少个冬日，大雪飘过屋脊、压满枝头，长风穿林怒号、撼撼灌丛，枝柯风中哗啦作响、积雪成冰、不堪其重而訇然坠地之时，百兽与人皆蜷伏于巢穴之中，他们却长时围坐炉火之畔，一手执刀或圆凿，膝间夹木、旁侧置磨石，聆一段古老传说、先祖旌旗扬于天下之往事；手底却同时自坚韧之木节中，雕琢催生出花结、繁花、绿叶，以及百兽、武士、妇人之像。
 
 ===Original===
 They were called nought save the Woodland-Carles in that day, though time had been when they had borne a nobler name: and their abode was called Carlstead. Shortly, for all they had and all they had not, for all they were and all they were not, they were well-beloved by their friends and feared by their foes.
@@ -129,15 +132,17 @@ They were called nought save the Woodland-Carles in that day, though time had be
 Now when Wildlake’s Way was gotten to Carlstead, there was an end of it toward the north; though beyond it in a right line the wood was thinner, because of the hewing of the Carles. But the road itself turned west at once and went on through the wood, till some four miles further it first thinned and then ceased altogether, the ground going downhill all the way: for this was the lower flank of the first great upheaval toward the high mountains. But presently, after the wood was ended, the land broke into swelling downs and winding dales of no great height or depth, with a few scattered trees about the hillsides, mostly thorns or scrubby oaks, gnarled and bent and kept down by the western wind: here and there also were yew-trees, and whiles the hillsides would be grown over with boxwood, but none very great; and often juniper grew abundantly. This then was the country of the Shepherds, who were friends both of the Dalesmen and the Woodlanders. They dwelt not in any fenced town or thorp, but their homesteads were scattered about as was handy for water and shelter. Nevertheless they had their own stronghold; for amidmost of their country, on the highest of a certain down above a bottom where a willowy stream winded, was a great earthwork: the walls thereof were high and clean and overlapping at the entering in, and amidst of it was a deep well of water, so that it was a very defensible place: and thereto would they drive their flocks and herds when war was in the land, for nought but a very great host might win it; and this stronghold they called Greenbury.
 
 ===Chinese===
+
 当世之人只唤他们作林中汉子（the Woodland-Carles），虽则昔日他们曾有一更高贵之名：其所居之处名曰汉子镇（Carlstead）。简而言之，凡其所有所无、所是所非，皆因其友爱之族亲之、仇敌之族畏之。
 
-野湖径既抵汉子镇，其北向之路即尽；然循直线越过镇去，林木渐稀，那是汉子们斫伐所致。但道路本身却当即折而向西，穿过林莽继续延展，约四里之后，林木先疏、继而绝尽，一路地势下行：盖因此处乃是趋向高山的第一道大隆起之较低山麓。林尽之后不久，地势断为一起一伏之丘陵与蜿蜒浅谷，高深皆不甚厉害，山坡之上散生几株树，多是荆棘或矮柞，为西风所扭曲压伏；处处又可见紫杉，有时整面山坡为黄杨所覆，然皆不甚高大；杜松则往往丛生极茂。这便是牧羊之民（the Shepherds）之地——他们与谷民、林中之民皆为友。他们并不居于任何有围墙之城镇屯子之中，其农舍散处各处，唯就水草便易、避风藏风之处而安。然而他们自有其堡垒：其地之正中，某一土阜之最高处，下临一道柳荫溪流蜿蜒之谷底，有一座大土垒：其墙高峻光洁，入口处层层叠套，垒中有一深井，故为一极可坚守之地：一遇兵祸，他们便驱赶牛羊群入此；若无大军，绝难攻取；此堡垒他们唤作绿堡（Greenbury）。
+野湖径既抵汉子镇，其北向之路即尽；然循直线越过镇去，林木渐稀，那是汉子们斫伐所致。但道路本身却当即折而向西，穿过林莽继续延展，约四英里之后，林木先疏、继而绝尽，一路地势下行：盖因此处乃是趋向高山的第一道大隆起之较低山麓。林尽之后不久，地势断为一起一伏之丘陵与蜿蜒浅谷，高深皆不甚厉害，山坡之上散生几株树，多是荆棘或矮柞，为西风所扭曲压伏；处处又可见紫杉，有时整面山坡为黄杨所覆，然皆不甚高大；杜松则往往丛生极茂。这便是牧羊之民（the Shepherds）之地——他们与谷民、林中汉子皆为友。他们并不居于任何有围墙之城镇屯子之中，其农舍散处各处，唯就水草便易、避风藏风之处而安。然而他们自有其堡垒：其地之正中，某一土阜之最高处，下临一道柳荫溪流蜿蜒之谷底，有一座大土垒：其墙高峻光洁，入口处层层叠套，垒中有一深井，故为一极可坚守之地：一遇兵祸，他们便驱赶牛羊群入此；若无大军，绝难攻取；此堡垒他们唤作绿堡（Greenbury）。
 
 ===Original===
 These Shepherd-Folk were strong and tall like the Woodlanders, for they were partly of the same blood, but burnt they were both ruddy and brown: they were of more words than the Woodlanders but yet not many-worded. They knew well all those old story-lays, (and this partly by the minstrelsy of the Woodlanders,) but they had scant skill in wizardry, and would send for the Woodlanders, both men and women, to do whatso they needed therein. They were very hale and long-lived, whereas they dwelt in clear bright air, and they mostly went light-clad even in the winter, so strong and merry were they. They wedded with the Woodlanders and the Dalesmen both; at least certain houses of them did so. They grew no corn; nought but a few potherbs, but had their meal of the Dalesmen; and in the summer they drave some of their milch-kine into the Dale for the abundance of grass there; whereas their own hills and bents and winding valleys were not plenteously watered, except here and there as in the bottom under Greenbury. No swine they had, and but few horses, but of sheep very many, and of the best both for their flesh and their wool. Yet were they nought so deft craftsmen at the loom as were the Dalesmen, and their women were not very eager at the weaving, though they loathed not the spindle and rock. Shortly, they were merry folk well-beloved of the Dalesmen, quick to wrath, though it abode not long with them; not very curious in their houses and halls, which were but little, and were decked mostly with the handiwork of the Woodland-Carles their guests; who when they were abiding with them, would oft stand long hours nose to beam, scoring and nicking and hammering, answering no word spoken to them but with aye or no, desiring nought save the endurance of the daylight. Moreover, this shepherd-folk heeded not gay raiment overmuch, but commonly went clad in white woollen or sheep-brown weed.
 
 ===Chinese===
-这些牧羊之民与林中之民一般强壮高大，因其本有一半相同血脉，只是肤色赤褐相杂：他们比林中之民话多些，却也并非多言之辈。那些古老英雄歌谣他们皆熟知（此半赖林中之民之弹唱），但巫术一道，他们所知甚少，凡有需用之处，便去请林中之民，无论男女，来代为施为。他们极为康健而高寿，因其居于清明朗澈之气中；纵然隆冬，亦多衣衫单薄，其体魄之壮、心性之乐如此。他们与林中之民、谷民皆有婚娶；至少其中几个氏族是如此。他们不种谷物；只种几样菜蔬，口粮全赖谷民供给；夏日则驱一部分乳牛入谷，因谷中牧草丰美；而他们自家之山阜冈岭、蜿蜒谷地，水脉并不充盈，唯处处如绿堡下方之谷底那般为例外。他们不养猪，马也少，但羊极多，无论肉味、羊毛皆是上上之选。然其织造之巧，远不及谷民；其妇人于织布一事也不甚热心，虽则并不厌弃纺锤与卷线杆。简而言之，他们是个乐天之人，深得谷民喜爱，性急易怒，然怒气难久；于居室厅堂并不甚讲究，其屋皆小，所饰大多是座上客林中汉子之手笔；那些汉子作客之时，往往鼻尖贴着梁木，立上良久，或刻或凿或敲，旁人问话只以"是""否"二字作答，所求唯天光不歇而已。再者，此牧羊之民不甚以华服为意，平素多穿白色羊毛或羊褐之布。
+
+这些牧羊之民与林中汉子一般强壮高大，因其本有一半相同血脉，只是肤色赤褐相杂：他们比林中汉子话多些，却也并非多言之辈。那些古老英雄歌谣他们皆熟知（此半赖林中汉子之弹唱），但巫术一道，他们所知甚少，凡有需用之处，便去请林中汉子，无论男女，来代为施为。他们极为康健而高寿，因其居于清明朗澈之气中；纵然隆冬，亦多衣衫单薄，其体魄之壮、心性之乐如此。他们与林中汉子、谷民皆有婚娶；至少其中几个氏族是如此。他们不种谷物；只种几样菜蔬，口粮全赖谷民供给；夏日则驱一部分乳牛入谷，因谷中牧草丰美；而他们自家之山阜冈岭、蜿蜒谷地，水脉并不充盈，唯处处如绿堡下方之谷底那般为例外。他们不养猪，马也少，但羊极多，无论肉味、羊毛皆是上上之选。然其织造之巧，远不及谷民；其妇人于织布一事也不甚热心，虽则并不厌弃纺锤与卷线杆。简而言之，他们是个乐天之人，深得谷民喜爱，性急易怒，然怒气难久；于居室厅堂并不甚讲究，其屋皆小，所饰大多是座上客林中汉子之手笔；那些汉子作客之时，往往鼻尖贴着梁木，立上良久，或刻或凿或敲，旁人问话只以「是」「否」二字作答，所求唯天光不歇而已。再者，此牧羊之民不甚以华服为意，平素多穿白色羊毛或羊褐之布。
 
 ===Original===
 But beyond this shepherd-folk were more downs and more, scantily peopled, and that after a while by folk with whom they had no kinship or affinity, and who were at whiles their foes. Yet was there no enduring enmity between them; and ever after war and battle came peace; and all blood-wites were duly paid and no long feud followed: nor were the Dalesmen and the Woodlanders always in these wars, though at whiles they were. Thus then it fared with these people.
@@ -145,7 +150,8 @@ But beyond this shepherd-folk were more downs and more, scantily peopled, and th
 But now that we have told of the folks with whom the Dalesmen had kinship, affinity, and friendship, tell we of their chief abode, Burgstead to wit, and of its fashion. As hath been told, it lay upon the land made nigh into an isle by the folds of the Weltering Water towards the uppermost end of the Dale; and it was warded by the deep water, and by the wall aforesaid with its towers. Now the Dale at its widest, to wit where Wildlake fell into it, was but nine furlongs over, but at Burgstead it was far narrower; so that betwixt the wall and the wandering stream there was but a space of fifty acres, and therein lay Burgstead in a space of the shape of a sword-pommel: and the houses of the kinships lay about it, amidst of gardens and orchards, but little ordered into streets and lanes, save that a way went clean through everything from the tower-warded gate to the bridge over the Water, which was warded by two other towers on its hither side.
 
 ===Chinese===
-然而牧羊之民再往外，又是一重接一重的丘陵，人烟稀少；再走一段，所居之民与彼等并无血缘姻亲，时且为仇敌。然彼此之间并无宿怨；每经战伐厮杀之后，旋即复归和好；所有血金皆如期偿付，不生长久仇雠：而此类战事之中，谷民与林中之民亦非每次参与，虽则偶尔也会卷入。这些人之间，便是这般相处的。
+
+然而牧羊之民再往外，又是一重接一重的丘陵，人烟稀少；再走一段，所居之民与彼等并无血缘姻亲，时且为仇敌。然彼此之间并无宿怨；每经战伐厮杀之后，旋即复归和好；所有血金皆如期偿付，不生长久仇雠：而此类战事之中，谷民与林中汉子亦非每次参与，虽则偶尔也会卷入。这些人之间，便是这般相处的。
 
 既已将谷民有血缘、姻亲、友盟之诸族一一叙过，今且讲其主居之地，即堡镇，并其形制。如前所述，其地位于翻滚河两道折痕所围、几成孤岛之地，处谷之最上端；其地有深水为障，又有所述之墙及墙上之塔为卫。谷之最宽处，即野湖溪汇入之处，亦不过九浪之遥；至堡镇处，则远为狭窄；故墙与曲折之河之间，仅余五十亩之地，堡镇即卧于其间，其形如剑首：诸氏族之屋宇环绕其周，错落于花园果园之间，然街巷并不甚规整，唯有一条大道自塔卫之门笔直穿过一切，直至河上之桥；桥之此岸又另立两塔以为守卫。
 
@@ -155,9 +161,10 @@ As to the houses, they were some bigger, some smaller, as the housemates needed.
 Near to the gate of Burgstead in that street aforesaid and facing east was the biggest house of the Thorp; it was one of the two abovesaid which were older than any other. Its doorposts and the lintel of the door were carved with knots and twining stems fairer than other houses of that stead; and on the wall beside the door carved over many stones was an image wrought in the likeness of a man with a wide face, which was terrible to behold, although it smiled: he bore a bent bow in his hand with an arrow fitted to its string, and about the head of him was a ring of rays like the beams of the sun, and at his feet was a dragon, which had crept, as it were, from amidst of the blossomed knots of the doorpost wherewith the tail of him was yet entwined. And this head with the ring of rays about it was wrought into the adornment of that house, both within and without, in many other places, but on never another house of the Dale; and it was called the House of the Face. Thereof hath the tale much to tell hereafter, but as now it goeth on to tell of the ways of life of the Dalesmen.
 
 ===Chinese===
-至于那些屋宇，有大有小，全看同居之人所需。其中有些是旧屋，然并不十分古老，唯有两座除外；有些则是新近所造，但这般新的并不算多：皆以石与灰浆垒砌而成，颇为考究，门四周多有精美的花结、走兽、人物的雕饰；有时整道屋前脸都横着一道诸如此类的雕带。盖因林中之民以刀、圆凿施于橡梁之上，其巧如此；谷民以木槌、凿子施于斫石之面，其巧亦然；而这正是全屯之人的一大消遣。屋内不过一厅一堂（厅在明、堂在阁），自厅之一侧或两侧辟出封闭之木榻卧间，外配厨房、酒室、别院之类，凡日常便用者一应俱备。每屋所居之人甚多，或为同族，或为附于宗族之人。
 
-前述那条街上，近堡镇城门、面东而立者，是全屯最大之屋；此屋即前文所说两座最古之屋之一。其门柱与门楣所雕花结缠枝，比镇上他屋都更精美；门侧之墙上，镌于数方大石之上，有一尊人像，作阔面男子之形，虽含笑而威严可畏：他一手持弯弓，弦上搭一矢，头部绕一圈光芒，状如日轮辐条；其足下盘一龙，仿佛刚从门柱繁花结纹之间爬出，龙尾尚与花结缠结未解。这绕以光芒之阔面首级，里里外外镌于该屋多处装饰之上，而全谷他屋再无一处用之；此屋名为面神之宅（the House of the Face）。此事后文尚有许多话讲，眼下且接着讲谷民之日常起居。
+至于那些屋宇，有大有小，全看同居之人所需。其中有些是旧屋，然并不十分古老，唯有两座除外；有些则是新近所造，但这般新的并不算多：皆以石与灰浆垒砌而成，颇为考究，门四周多有精美的花结、走兽、人物的雕饰；有时整道屋前脸都横着一道诸如此类的雕带。盖因林中汉子以刀、圆凿施于橡梁之上，其巧如此；谷民以木槌、凿子施于斫石之面，其巧亦然；而这正是全屯之人的一大消遣。屋内不过一厅一堂（厅在明、堂在阁），自厅之一侧或两侧辟出封闭之木榻卧间，外配厨房、酒室、别院之类，凡日常便用者一应俱备。每屋所居之人甚多，或为同族，或为附于宗族之人。
+
+前述那条街上，近堡镇城门、面东而立者，是全屯最大之屋；此屋即前文所说两座最古之屋之一。其门柱与门楣所雕花结缠枝，比镇上他屋都更精美；门侧之墙上，镌于数方大石之上，有一尊人像，作阔面男子之形，虽含笑而威严可畏：他一手持弯弓，弦上搭一矢，头部绕一圈光芒，状如日轮辐条；其足下盘一龙，仿佛刚从门柱繁花结纹之间爬出，龙尾尚与花结缠结未解。这绕以光芒之阔面头颅，里里外外镌于该屋多处装饰之上，而全谷他屋再无一处用之；此屋名为面神之宅（the House of the Face）。此事后文尚有许多话讲，眼下且接着讲谷民之日常起居。
 
 ===Original===
 In Burgstead was no Mote-hall or Town-house or Church, such as we wot of in these days; and their marketplace was wheresoever any might choose to pitch a booth: but for the most part this was done in the wide street betwixt the gate and the bridge. As to a meeting-place, were there any small matters between man and man, these would the Alderman or one of the Wardens deal with, sitting in Court with the neighbours on the wide space just outside the Gate: but if it were to do with greater matters, such as great manslayings and blood-wites, or the making of war or ending of it, or the choosing of the Alderman and the Wardens, such matters must be put off to the Folk-mote, which could but be held in the place aforesaid where was the Doom-ring and the Altar of the Gods; and at that Folk-mote both the Shepherd-Folk and the Woodland-Carles foregathered with the Dalesmen, and duly said their say. There also they held their great casts and made offerings to the Gods for the Fruitfulness of the Year, the ingathering of the increase, and in Memory of their Forefathers. Natheless at Yuletide also they feasted from house to house to be glad with the rest of Midwinter, and many a cup drank at those feasts to the memory of the fathers, and the days when the world was wider to them, and their banners fared far afield.
@@ -225,11 +232,11 @@ Quoth another voice: “Kettel hath had out that share of his dream already beli
 
 他自露天之中径直踏入的那间厅堂，长而稍狭，并不甚高；此时厅内已近乎昏暗，但他知道该往何处看，凭炉火余烬不时跃起之一缕光焰——那炉火正在厅堂中央烟罩（luffer）之下——便可看出其中不过三人，多半正是他要找的那几位；而那几位也在等他前来，一听脚步便知是他。
 
-他将鹿肉往地上一放，朗声笑道："喂，凯特尔（Kettel）！人都到屋外睡觉去了么，冬至在即，厅里竟黑得像个洞穴？过来！莫非你也在打瞌睡？"
+他将鹿肉往地上一放，朗声笑道：「喂，凯特尔（Kettel）！人都到屋外睡觉去了么，冬至在即，厅里竟黑得像个洞穴？过来！莫非你也在打瞌睡？」
 
-炉火那一头传来一个声音："是，少爷，我是在睡觉，已经睡了一阵，还在做梦呢；梦里我正围着肉锅和糕饼案板打转，您马上便能瞧见我这梦应验，叫您占些便宜。"
+炉火那一头传来一个声音：「是，少爷，我是在睡觉，已经睡了一阵，还在做梦呢；梦里我正围着肉锅和糕饼案板打转，您马上便能瞧见我这梦应验，叫您占些便宜。」
 
-另一个声音道："若是那句说厨子的俗话不假，凯特尔这梦里他该得的那份怕是已经到手了。你们一个个都出门去了，他多半就像雷夫（Rafe）那条狗——雷夫撇下那头死鹿跑了，狗便——"
+另一个声音道：「若是那句说厨子的俗话不假，凯特尔这梦里他该得的那份怕是已经到手了。你们一个个都出门去了，他多半就像雷夫（Rafe）那条狗——雷夫撇下那头死鹿跑了，狗便——」
 
 ===Original===
 He laughed therewith, and Kettel with him, and a third voice joined the laughter. The young man also laughed and said: “Here I bring the venison which my kinsman desired; but as ye see I have brought it over-late: but take it, Kettel. When cometh my father from the stithy?”
@@ -243,13 +250,13 @@ Said the young man: “Where are there lords in the dale, Kettel, or hast thou m
 The young man sat down, and Kettel took up the venison and went his ways toward the door at the lower end of the hall; but ere he reached it it opened, and a noisy crowd entered of men, women, boys, and dogs, some bearing great wax candles, some bowls and cups and dishes and trenchers, and some the boards for the meal.
 
 ===Chinese===
-他话未说完便笑了起来，凯特尔跟着笑，第三个声音也加入了笑。那年轻人也笑，说道："我把我那位亲戚想要的鹿肉带来了；可你们瞧，我送来得太迟了些：不过你拿去吧，凯特尔。我父亲何时从铁砧回来？"
+他话未说完便笑了起来，凯特尔跟着笑，第三个声音也加入了笑。那年轻人也笑，说道：「我把我那位亲戚想要的鹿肉带来了；可你们瞧，我送来得太迟了些：不过你拿去吧，凯特尔。我父亲何时从铁砧回来？」
 
-凯特尔道："老爷正埋头打那柄冬至节（Yuletide）的剑呢，这种活计他向来不肯轻易撒手，您是知道的；不过他马上就到，已经传话下来叫我们即刻备晚膳。"
+凯特尔道：「老爷正埋头打那柄冬至节（Yuletide）的剑呢，这种活计他向来不肯轻易撒手，您是知道的；不过他马上就到，已经传话下来叫我们即刻备晚膳。」
 
-年轻人道："凯特尔，这谷里哪儿来的'老爷'？还是你自己封了几个，非得成天拿来堵我的嘴？"
+年轻人道：「凯特尔，这谷里哪儿来的'老爷'？还是你自己封了几个，非得成天拿来堵我的嘴？」
 
-凯特尔道："长老（the Alderman）之子啊，您叫我凯特尔，这本不是我的名字；那我为何不能叫您'少爷'，这本也不是您的尊号呢？无非是叫惯了，顺口罢了。不过，我这掌锅的伙计来了，婆子和小厮们也来了。您且在炉旁坐下，离他们忙乱的处所远些，我去给您取洗手水来。"
+凯特尔道：「长老（the Alderman）之子啊，您叫我凯特尔，这本不是我的名字；那我为何不能叫您'少爷'，这本也不是您的尊号呢？无非是叫惯了，顺口罢了。不过，我这掌锅的伙计来了，婆子和小厮们也来了。您且在炉旁坐下，离他们忙乱的处所远些，我去给您取洗手水来。」
 
 年轻人坐下，凯特尔扛起鹿肉，径往厅堂下端那道门走去；尚未到门下，门已开了，一伙男女老少、连着几条狗，闹哄哄涌将进来，有的擎着粗大蜡烛，有的捧着碗、杯、碟、木盘，有的扛着搭饭桌用的板子。
 
@@ -285,7 +292,7 @@ Now as to the names which the menfolk of the Face bore, and they an ancient kind
 ===Chinese===
 至于那由铁面携进来的年轻女子，她便是面神的未婚妻，名唤新娘（the Bride）。她在厅堂之中一见他，便以那样的爱慕之眼望着他，仿佛平生只见过他一次、昨日才爱上他一般；虽说事实上他们自幼一同长大，一年之中大多数日子都要相见。她出自一个宗族——面神一族的首领和显贵人物大多与之通婚——彼此血缘其实相去甚远。她是个美貌而强健的女子：身处危难之中不轻易气馁，胆大、手巧、步轻；泅水不输任何人，弓箭又射得准，刀枪也使得来：然而她性情仁慈、富于怜悯，举止极为谦和有礼，连狗和牛都信赖她、喜爱她。她的头发是暗赤色，又长又细又丰密；眼睛大而棕褐；额头宽阔而极美；嘴唇纤秀而红润：双颊虽不红，却也绝无病黄之色，而是清亮明净；她身材高挑，体态极佳，然而骨骼匀称、筋骨结实，而非柳枝一般纤弱摇摆。她声音甜美柔和，言语不多，却令听者格外珍重。简而言之，她生来便是要作她族人的赎价之人。
 
-至于面神一族的男子所取之名——他们是一个古老的宗族，一个首领之族——据说从前他们所奉的地神（the God of the Earth）造像，那木雕面容之上覆有一片锤金打造的面具，形状与造像相合；又说每当一族之长老——即那位侍奉此神、臂上戴着联结族人与祭坛之金环的人——去世之时，这片面具，亦即"神之面"，便要覆在某种意义上曾为其祭司的那人面上，随他一同入冢；而新任长老兼祭司则受命为神另制一片新面；因为这一大宗族长久以来皆为族人之首领，所以他们历来、至今仍皆以"面"字入名，使"面"（Face）永为其名号之一部分。
+至于面神一族的男子所取之名——他们是一个古老的宗族，一个首领之族——据说从前他们所奉的地神（the God of the Earth）造像，那木雕面容之上覆有一片锤金打造的面具，形状与造像相合；又说每当一族之长老——即那位侍奉此神、臂上戴着联结族人与祭坛之金环的人——去世之时，这片面具，亦即「神之面」，便要覆在某种意义上曾为其祭司的那人面上，随他一同入冢；而新任长老兼祭司则受命为神另制一片新面；因为这一大宗族长久以来皆为族人之首领，所以他们历来、至今仍皆以「面」字入名，使「面」（Face）永为其名号之一部分。
 
 ## III They Talk of Divers Matters in the Hall / 三 众人于厅中谈论诸事
 
@@ -319,7 +326,8 @@ Face-of-god took up the Bride's hand in his and kissed it and laid it to his che
 "Well, son," quoth Iron-face, for he was merry, "a roebuck is but a little deer for such big men as are thou and I. But I rede thee take the Bride along with thee the next time; and she shall seek whilest thou sleepest, and hit when thou missest."
 
 ===Chinese===
-铁面笑道：「你莫不是去了林中汉子（the Woodland-Carles）那里？他们的女子比咱们的表姐妹更美么？」
+
+铁面笑道：「你莫不是去了林中汉子（the Woodland-Carles）那里？他们的女子比我们的表姐妹更美么？」
 
 面神将新娘的手握在自己掌中，吻了一下，贴在脸颊上；然后转向父亲说道：「不曾，父亲，我没见那些林中汉子，也没去他们的住处；我也从不贪慕他们的女子。况且，我还带了一只最肥的獐子回来；只是回来时已误了下锅的时辰，等我到家，案上肉食早已备妥了。」
 
@@ -349,7 +357,8 @@ And he half rose up from his place.
 But his father bent his brow on him and said: "Kinsman, thou hast a long tongue for a half-trained whelp: nor see I whitherward thy mind is wandering, but if it be on the road of a lad's desire to go further and fare worse. Hearken then, I will offer thee somewhat! Soon shall the West-country merchants be here with their winter truck. How sayest thou? hast thou a mind to fare back with them, and look on the Plain and its Cities, and take and give with the strangers? To whom indeed thou shalt be nothing save a purse with a few lumps of gold in it, or maybe a spear in the stranger's band on the stricken field, or a bow on the wall of an alien city. This is a craft which thou mayst well learn, since thou shalt be a chieftain; a craft good to learn, however grievous it be in the learning. And I myself have been there; for in my youth I desired sore to look on the world beyond the mountains; so I went, and I filled my belly with the fruit of my own desires, and a bitter meat was that; but now that it has passed through me, and I yet alive, belike I am more of a grown man for having endured its grip. Even so may it well be with thee, son; so go if thou wilt; and thou shalt go with my blessing, and with gold and wares and wain and spearmen."
 
 ===Chinese===
-但他父亲对他沉下脸来，说道：「族亲啊，你不过是只半调教的幼犬，舌头倒长得长了：我也看不出你的心思跑到哪里去了，除非是顺着少年人'走得越远、日子越糟'的那条老路去了。那么听着，我来给你出个主意！西地的商人们很快就要带着他们过冬的货色到了。你觉得如何？你可愿意跟他们回去，去看看那平原（the Plain）和它的诸城，和陌生人做些买卖交涉？在他们眼里，你不过是一只装了几块金子的钱袋，或者是在战场上异邦队列里的一杆长矛，又或者是异邦城墙上一张挂着的弓罢了。这是一门你该学的手艺，因为你将来要做首领；这门手艺虽然学起来辛苦，却值得一学。我自己也去过；年轻时我极其渴望去看看山外的世界；于是我便去了，把自己欲望的果实饱餐了一顿，那是一块苦涩的肉；可如今它既已从我身上过去了，而我尚且活着，也许正因为忍受了它的钳制，我反倒更像一个成年的汉子了。你也未尝不能如此，儿子；所以你若要去，便去罢；你可以带着我的祝福去，带着金子、货物、车马和枪兵一同去。」
+
+但他父亲对他沉下脸来，说道：「族亲啊，你不过是只半调教的幼犬，舌头倒长得长了：我也看不出你的心思跑到哪里去了，除非是顺着少年人'走得越远、日子越糟'的那条老路去了。那么听着，我来给你出个主意！西乡的商人们很快就要带着他们过冬的货色到了。你觉得如何？你可愿意跟他们回去，去看看那平原（the Plain）和它的诸城，和陌生人做些买卖交涉？在他们眼里，你不过是一只装了几块金子的钱袋，或者是在战场上异邦队列里的一杆长矛，又或者是异邦城墙上一张挂着的弓罢了。这是一门你该学的手艺，因为你将来要做首领；这门手艺虽然学起来辛苦，却值得一学。我自己也去过；年轻时我极其渴望去看看山外的世界；于是我便去了，把自己欲望的果实饱餐了一顿，那是一块苦涩的肉；可如今它既已从我身上过去了，而我尚且活着，也许正因为忍受了它的钳制，我反倒更像一个成年的汉子了。你也未尝不能如此，儿子；所以你若要去，便去罢；你可以带着我的祝福去，带着金子、货物、车马和枪兵一同去。」
 
 ===Original===
 "Nay," said Face-of-god, "I thank thee, for it is well offered; but I will not go, for I have no lust for the Plain and its Cities; I love the Dale well, and all that is round about it; therein will I live and die."
@@ -423,11 +432,12 @@ But up and down the hall men talked with one another about things long ago betid
 Then at last the Alderman called for the cup of good night, and men drank thereof and went their ways to bed.
 
 ===Chinese===
+
 歌声唱起之时，面神握住新娘的手，轻轻抚弄，对她温柔体贴；她红了脸，欢喜得颤抖起来，想起从前参加过的婚宴，想起在那些婚宴上见过的美丽新娘，便忘了方才的忧惧，心中重归安宁。
 
 铁面不时满怀欣慰地看着这两人，面带微笑，却不与他们说话。
 
-厅堂上下众人彼此谈论着古时候发生的事：因为人心气高，渴望着壮举；但在那条美丽的山谷中，年年岁岁如此幸福安宁，竟没有多少事情可讲。夜越来越深，金鬃和新娘仍在甜蜜地低语，偶尔也与旁人和善地攀谈几句；看他的样子，似乎已把那片林子和它的奇景忘得一干二净了。
+厅堂上下众人彼此谈论着古时候发生的事：因为人心气高，渴望着壮举；但在那条美丽的山谷中，年年岁岁如此幸福安宁，竟没有多少事情可讲。夜越来越深、渐至阑珊，金鬃和新娘仍在甜蜜地低语，偶尔也与旁人和善地攀谈几句；看他的样子，似乎已把那片林子和它的奇景忘得一干二净了。
 
 最后，长老终于吩咐斟上晚安酒，众人饮罢，便各自回房安寝去了。
 
@@ -451,9 +461,10 @@ Now was it nigh sunrise, and he began to meet folk on the way, though not many; 
 Then came the sound of the rattle of wheels, and, as he doubled an angle of the rock-wall, he came upon a wain drawn by four dun kine, wherein lay a young woman all muffled up against the cold with furs and cloths; beside the yoke-beasts went her man, a well-knit trim-faced Dalesman clad bravely in holiday raiment, girt with a goodly sword, bearing a bright steel helm on his head, in his hand a long spear with a gay red and white shaft done about with copper bands. He looked merry and proud of his wain-load, and the woman was smiling kindly on him from out of her scarlet and fur; but now she turned a weary happy face on Gold-mane, for they knew him, as did all men of the Dale.
 
 ===Chinese===
-待他走到夏日里举行少女仪（the Maiden Ward）的那处地方时，天已大明，万物各还其本色，在无影的晨光中清晰可见。那是个晴朗的早晨，东风习习，驱散薄雾，吹干草甸——否则草甸上本该凝着一层白霜；因为天气很冷。金鬃在那地方稍作徘徊，目光落到路上——果然仍如雷德斯曼（Redesman）歌中所唱的那般尘土飞扬；原来这个秋天干旱得很，路边外侧那一道绿草带也已被踏得斑驳、积满尘土。路缘之上，半在尘土之路、半在践踏之草间，缠绕着一长缕牛尾菜，红果黑叶；路正中则横着两大枝阔叶壮实的截头柞枝，好像是昨日妇孺嬉戏时随手抛在那里的；厚厚的白尘上还留着脚印，有的赤足、有的穿履，处处交错。面神一路走过，不禁微微含笑，犹如心中生出一个愉快的念头；原来他心里浮现出一幅图景：新娘明年夏天领着少女仪的队伍、在众歌者之中领唱的模样；他看得清清楚楚，就像他平日里常真切见到她那样——她双手的姿态、全身的体段、右腕上那颗小痣、衣袖遮日因而格外白皙的那段小臂（这景致久已令他心悦）、下巴上那个小酒窝、额前在风中飘动的那缕赤褐色发丝，在阳光下亮得如同长老手艺最精的金丝之作。那图景温柔而甜蜜，他几乎仿佛听得她甜美的声音在唤他；对她的渴慕如此攫住这少年，催着他大步流星越走越快，身后天色也越走越亮。
 
-其时将近日出，他开始在路上遇见行人，虽则不多；因为大多数人的路在田间，并不朝向山堡。第一个遇见的是个林中之民，瘦高个儿，大步走在一头驴旁，驴两边驮篮里满满装着炭。那汉子的女儿，一个七岁的小丫头，骑在驴背上、夹在两只驮篮之间，在清冷的早晨自顾自地呀呀呢喃；她见了东边那一片清明天光、那一平如砥的广阔草甸，满心欢喜——她是个不常远离林中那些沉重树影、远离环绕他们居所空地那道黑墙的孩子。面神走过他们父女俩身边时，快快活活地向二人道了日安；那面色黝黑、神色凝重的汉子朝他点了点头，却不出声；那孩子倒停了喃喃，看着他走过去。
+待他走到夏日里举行少女守（the Maiden Ward）的那处地方时，天已大明，万物各还其本色，在无影的晨光中清晰可见。那是个晴朗的早晨，东风习习，驱散薄雾，吹干草甸——否则草甸上本该凝着一层白霜；因为天气很冷。金鬃在那地方稍作徘徊，目光落到路上——果然仍如雷德斯曼（Redesman）歌中所唱的那般尘土飞扬；原来这个秋天干旱得很，路边外侧那一道绿草带也已被踏得斑驳、积满尘土。路缘之上，半在尘土之路、半在践踏之草间，缠绕着一长缕牛尾菜，红果黑叶；路正中则横着两大枝阔叶壮实的截头柞枝，好像是昨日妇孺嬉戏时随手抛在那里的；厚厚的白尘上还留着脚印，有的赤足、有的穿履，处处交错。面神一路走过，不禁微微含笑，犹如心中生出一个愉快的念头；原来他心里浮现出一幅图景：新娘明年夏天领着少女守的队伍、在众歌者之中领唱的模样；他看得清清楚楚，就像他平日里常真切见到她那样——她双手的姿态、全身的体段、右腕上那颗小痣、衣袖遮日因而格外白皙的那段小臂（这景致久已令他心悦）、下巴上那个小酒窝、额前在风中飘动的那缕赤褐色发丝，在阳光下亮得如同长老手艺最精的金丝之作。那图景温柔而甜蜜，他几乎仿佛听得她甜美的声音在唤他；对她的渴慕如此攫住这少年，催着他大步流星越走越快，身后天色也越走越亮。
+
+其时将近日出，他开始在路上遇见行人，虽则不多；因为大多数人的路在田间，并不朝向山堡。第一个遇见的是个林中汉子，瘦高个儿，大步走在一头驴旁，驴两边驮篮里满满装着炭。那汉子的女儿，一个七岁的小丫头，骑在驴背上、夹在两只驮篮之间，在清冷的早晨自顾自地呀呀呢喃；她见了东边那一片清明天光、那一平如砥的广阔草甸，满心欢喜——她是个不常远离林中那些沉重树影、远离环绕他们居所空地那道黑墙的孩子。面神走过他们父女俩身边时，快快活活地向二人道了日安；那面色黝黑、神色凝重的汉子朝他点了点头，却不出声；那孩子倒停了喃喃，看着他走过去。
 
 接着传来车轮辚辚之声，他绕过石墙一角，便撞见一辆由四头灰褐之牛拉的大车，车中躺着一位少妇，为御寒用裘皮和布帛将自头到脚裹得严严实实；驾辕的牛旁走着她的汉子，一个体格结实、眉目清秀的谷民，一身节日盛装，打扮得颇为神气，腰间佩一口好剑，头戴亮钢盔，手执一杆长枪，枪杆红白相间、甚是鲜亮，外箍铜箍。他满脸喜气、以车中人为傲，那妇人从一身猩红裘皮之中含笑温颜望着他；这时她却把一张疲惫而幸福的脸转向金鬃——他们认得他，全谷之人都认得他。
 
@@ -465,11 +476,11 @@ Then smiled Warcliff all across his face, and the goodwife hung her head and red
 “Nay,” said Face-of-god, “though I were fain of it: my own matters carry me away.”
 
 ===Chinese===
-于是相遇之时他便停下，那汉子早已勒住迟缓的牛，那妇人也在软垫上略略欠身招呼他——只是缓缓欠了欠，因为腹中已是沉重，临盆之日不远。这事金鬃心里明白得很：他知道正有什么事要发生，知道那汉子为何穿戴齐整，知道车为何用橡枝装饰、驾辕的牛为何挂上最好的镀金铃铛、套上铜饰辔头。原来许多氏族都有这么个习俗：妇人头胎将养，要回娘家去坐蓐；归宁之日，家中便大排筵席。于是面神扬声道："战崖（Warcliff），你好啊！今晨风头凌厉，你这般悉心护着她，做得对——你这片果园，这座花园，这棵佳美的苹果树！你去的是一座好厅堂，今夕那增衍酒（the Wine of Increase）在那儿定是甘美的。"
+于是相遇之时他便停下，那汉子早已勒住迟缓的牛，那妇人也在软垫上略略欠身招呼他——只是缓缓欠了欠，因为腹中已是沉重，临盆之日不远。这事金鬃心里明白得很：他知道正有什么事要发生，知道那汉子为何穿戴齐整，知道车为何用橡枝装饰、驾辕的牛为何挂上最好的镀金铃铛、套上铜饰辔头。原来许多氏族都有这么个习俗：妇人头胎将养，要回娘家去坐蓐；归宁之日，家中便大排筵席。于是面神扬声道：「战崖（Warcliff），你好啊！今晨风头凌厉，你这般悉心护着她，做得对——你这片果园，这座花园，这棵佳美的苹果树！你去的是一座好厅堂，今夕那增衍酒（the Wine of Increase）在那儿定是甘美的。」
 
-战崖听了，满脸绽出笑容，那妇人则垂首红了脸。那汉子道："长老之子，你父定然会来，你难道不来么？"
+战崖听了，满脸绽出笑容，那妇人则垂首红了脸。那汉子道：「长老之子，你父定然会来，你难道不来么？」
 
-"不去，"面神道，"虽则我很想赴席：我自家的事将我带往他处。"
+「不去，」面神道，「虽则我很想赴席：我自家的事将我带往他处。」
 
 ===Original===
 “What matters?” said Warcliff; “perchance thou art for the cities this autumn?”
@@ -481,13 +492,13 @@ Face-of-god answered somewhat stiffly: “Nay, I am not;” and then more kindly
 “The way of my will,” he answered.
 
 ===Chinese===
-"什么事？"战崖问，"莫非今秋你要往诸城去？"
+「什么事？」战崖问，「莫非今秋你要往诸城去？」
 
-面神答得有几分生硬："并不。"继而语气缓和下来，含笑道，"朋友，条条大路并不尽通平原。"
+面神答得有几分生硬：「并不。」继而语气缓和下来，含笑道，「朋友，条条大路并不尽通平原。」
 
-"那你走哪条路离我们而去呢？"那妇人问。
+「那你走哪条路离我们而去呢？」那妇人问。
 
-"随我心意之路。"他答。
+「随我心意之路。」他答。
 
 ===Original===
 “And what way is that?” said she; “take heed, lest I get a longing to know. For then must thou needs tell me, or deal with the carle there beside thee.”
@@ -497,9 +508,9 @@ Face-of-god answered somewhat stiffly: “Nay, I am not;” and then more kindly
 Therewith he went close up to the wain, and reached out his hand to her, and she gave him hers and he kissed it, and so went his ways smiling kindly on them. Then the carle cried to his kine, and they bent down their heads to the yoke; and presently, as he walked on, he heard the rumble of the wain mingling with the tinkling of their bells, which in a little while became measured and musical, and sounded above the creaking of the axles and the rattle of the gear and the roll of the great wheels over the road: and so it grew thinner and thinner till it all died away behind him.
 
 ===Chinese===
-"那是什么路？"她道，"当心些，莫惹得我非要打听不可。到那时你不告诉我也不成，否则就要与身边那汉子理论一番。"
+「那是什么路？」她道，「当心些，莫惹得我非要打听不可。到那时你不告诉我也不成，否则就要与身边那汉子理论一番。」
 
-"不至于此，大嫂，"面神道，"你且莫生那心思；那一桩事上，我所知并不比你多。愿你一路顺遂，也祝那位将至的小客人平安！"
+「不至于此，大嫂，」面神道，「你且莫生那心思；那一桩事上，我所知并不比你多。愿你一路顺遂，也祝那位将至的小客人平安！」
 
 说罢便走到大车跟前，伸手向她；她也将手伸来，他低头一吻，便含笑向二人告辞而去。那汉子一声吆喝，几头牛便低头承辕；面神一路前行，不多时便听见大车的辚辚声与铃铛的叮当声混作一处，渐渐变得齐整而有韵律，盖过了车轴的吱呀、挽具的碰撞、大轮在路上的滚动之声：那声响越来越细，终于在他身后渐渐消隐。
 
@@ -513,7 +524,7 @@ He went up to her, and took her hands and kissed them, as was the custom of the 
 ===Chinese===
 这时他已走到大河折离绝壁之处；此处绝壁不若他处那般高峻，原来古时崖下本有一道道长长的碎石坡，日久天长，草木滋生、泥土冲积其上，遂连成一片，化作一道平缓的山坡或低丘，向河一方倾下。路便自此高出草甸之面，离崖壁不远不近，另一侧的路岸却处处高低崎岖、颇为陡峭。面神走到一处这般崩缺之地时，太阳正从东隘升起，长长光线将草甸染成金黄。他停下脚步，以手遮阳回头一望，正这当口，便听得身下坡上传来妇人说笑之声，旋即一个少妇手脚并用地自崩岸攀爬上来，笑着喘着，扑倒在路边的草皮上。她身长肢长、体态轻盈，面色黝黑、头发乌黑：笑声之中她抬头一见金鬃——金鬃早已看见她、当即站住——她便向他伸出双手，轻佻地说，脸上却同时飞起红晕：
 
-"你过来，帮帮后头那几个爬上岸来；她们赛跑输了，如今须得听我吩咐行事——这便是赌注。"
+「你过来，帮帮后头那几个爬上岸来；她们赛跑输了，如今须得听我吩咐行事——这便是赌注。」
 
 他走到她跟前，握住她的双手一吻——这是堡谷的礼俗——说道：
 
@@ -527,13 +538,13 @@ As she spake came another woman half up the bank, to whom went Face-of-god, and,
 Said Face-of-god, looking on the three: “How comes it, maidens, that ye are but in your kirtles this sharp autumn morning? or where have ye left your gowns or your cloaks?”
 
 ===Chinese===
-"你好啊，长衣（Long-coat）！她们是谁？一大清早要往哪里去？"
+「你好啊，长衣（Long-coat）！她们是谁？一大清早要往哪里去？」
 
-她定定地看着他，眼神中似有几分情意，缓缓答道："她们是我家的两个丫头，你都认得；我们三人此去堡镇，为的是今夕那增衍酒宴。"
+她定定地看着他，眼神中似有几分情意，缓缓答道：「她们是我家的两个丫头，你都认得；我们三人此去堡镇，为的是今夕那增衍酒宴。」
 
 她说话间，又一个妇人已爬到半坡；面神走过去，握住她的双手将她拉上来，那妇人当着他的面笑得欢畅：他与她见礼如前，随即笑着转身等候第三人；那人果然也来了，只是稍迟片刻，因为她听见人声便有意在后面磨蹭。金鬃也把她拉上来，吻了她的手，她便在草地上、长衣身旁躺下；而方才第二个爬上来的少女则站在少年身旁。这少女肤白如雪、金发灿灿，是个极美的姑娘；而后到的那位不过清秀而已——堡谷的妇人本就几乎个个都是这般清秀。
 
-面神看着三人道："姑娘们，这么冷的秋天早晨，你们怎么只穿贴身长裙？你们的外袍斗篷都丢到哪里去了？"
+面神看着三人道：「姑娘们，这么冷的秋天早晨，你们怎么只穿贴身长裙？你们的外袍斗篷都丢到哪里去了？」
 
 ===Original===
 For indeed they were clad but in close-fitting blue kirtles of fine wool, embroidered about the hems with gold and coloured threads.
@@ -545,9 +556,9 @@ But he laughed merrily and outright, and said: “That will I not, for there be 
 ===Chinese===
 原来她们身上只穿着紧身的蓝色细呢长裙，裙边用金线彩线绣着花纹。
 
-那后到之人笑道："金鬃，你是怎么了，这般操心我们，活像我们的娘或奶娘？不过你既然非要打听——我们的外袍就挂在下面那丛荆棘上；我们方才赛跑赌东道，约好谁最后上到大路，谁就要再下去把三人的袍子都拿上来；如今这便是我今日的活计了：不过既然你这位长老之子在此，就替我下去拿上来吧。"
+那后到之人笑道：「金鬃，你是怎么了，这般操心我们，活像我们的娘或奶娘？不过你既然非要打听——我们的外袍就挂在下面那丛荆棘上；我们方才赛跑赌东道，约好谁最后上到大路，谁就要再下去把三人的袍子都拿上来；如今这便是我今日的活计了：不过既然你这位长老之子在此，就替我下去拿上来吧。」
 
-他却是哈哈一笑，说道："我才不干。一天不过十二个时辰，吃喝之外还要陪美貌姑娘说话，每个时辰我都忙得很。你们妇人家真是糟蹋人力，你们的东道也定得蠢。如今我以长老之子之名下一道判语：你们当中须有一人亲自下去拿袍子，而此人便是长衣；因为她脚程最快、最为能干。你们服不服我的判决？再晚我可也聪明不起来了。"
+他却是哈哈一笑，说道：「我才不干。一天不过十二个时辰，吃喝之外还要陪美貌姑娘说话，每个时辰我都忙得很。你们妇人家真是糟蹋人力，你们的东道也定得蠢。如今我以长老之子之名下一道判语：你们当中须有一人亲自下去拿袍子，而此人便是长衣；因为她脚程最快、最为能干。你们服不服我的判决？再晚我可也聪明不起来了。」
 
 ===Original===
 “Yea,” said the fair woman, “not because thou art the Alderman’s son, but because thou art the fairest man of the Dale, and mayst bid us poor souls what thou wilt.”
@@ -557,7 +568,7 @@ Face-of-god reddened at her words, and the speaker and the last-comer laughed; b
 Thereat he drew aback and turned away shyly, scarce looking at the other twain, who smiled on him with somewhat jeering looks; but he bade them farewell and departed speedily; and if they spoke, it was but softly, for he heard their voices no more.
 
 ===Chinese===
-"服，"那美貌姑娘道，"不是因为你是长老之子，而是因为你是全堡谷最俊的男子，尽可随意支使我们这些可怜人。"
+「服，」那美貌姑娘道，「不是因为你是长老之子，而是因为你是全堡谷最俊的男子，尽可随意支使我们这些可怜人。」
 
 面神闻言脸上一红，那发话之人以及后到之人都笑起来；长衣却不出声：她极凝重地看了他一眼，随即轻盈地奔下山坡；他走到坡缘，看着她去——她那轻捷苗条的身段赏心悦目：他留意到，当她走到挂着鲜亮绣袍的荆棘丛旁、自以为无人瞧见之时，她将双手都贴上唇去，吻了他方才吻过的那处。
 
@@ -573,7 +584,7 @@ His way was easy at first, because the wood for a little space was all of beech,
 ===Chinese===
 他继续前行，阳光此刻正把崖壁上突出的石块镀上一层金；他心里仍念着新娘；方才遇见那位尚未分娩的母亲、又遇见那三位清新明媚的姑娘，反倒愈发将他的心思牵到她身上——因为她是众妇之中将属于他的那一位，她又比她们中任何一个都美得多；他将与她同历种种人生、共行种种事业，比任何旁人都更深知她的美与好：他恍惚能看见一幅幅图景，她与他同在那些事业与道路之间。
 
-此时他走得极快；因为心头火热，虽则不知为了什么，眼里落到的种种他几乎都不甚在意。在到野湖径之前，他再没遇见别的行人，虽然下边草甸上人影绰绰；不多时他便已置身于头一片树木之间，一刻不停，便面朝东偏北而去——也就是说，朝那通向大山的一道道山坡而去。他穿行林间，自言自语道："奇哉！昨夜我满心想这林子，打定主意不去；今早我把它丢在脑后，人却在它的树木之中，向它最深处走去。"
+此时他走得极快；因为心头火热，虽则不知为了什么，眼里落到的种种他几乎都不甚在意。在到野湖径之前，他再没遇见别的行人，虽然下边草甸上人影绰绰；不多时他便已置身于头一片树木之间，一刻不停，便面朝东偏北而去——也就是说，朝那通向大山的一道道山坡而去。他穿行林间，自言自语道：「奇哉！昨夜我满心想这林子，打定主意不去；今早我把它丢在脑后，人却在它的树木之中，向它最深处走去。」
 
 起初路倒好走，因为林中有一小段尽是山毛榉，并无灌丛，他便在那些高大灰白光滑的树干之间轻快穿行；只是他的心在林中远不如在谷中阳光之下那般畅快。行不多时，山毛榉林渐渐稀疏，终于绝尽，他来到一片崎岖坎坷之地，其间只零零落落生着几株矮柞和几丛荆棘。此刻日已高悬，朗朗照在这片荒地上，虽则头顶高处尚有几片白云。野兔在他面前的草里东奔西窜；他时时绕开某块盘着一条蝮蛇晒太阳的石头；不时又有公鹿母鹿自他跟前跃开，或是一群野猪哼哼唧唧奔向更密的隐蔽处。但所见所闻，无非林中寻常景物声响而已；他也不指望别的，因为这片林地他原不算生疏。
 
@@ -585,11 +596,12 @@ At last the track led him skirting about an exceeding close thicket into a small
 So Face-of-god made stay in that place, casting himself down beside the rill to rest him and eat and drink somewhat. Whatever thoughts had been with him through the wood (and they been many) concerning his House and his name, and his father, and the journey he might make to the cities of the Westland, and what was to befall him when he was wedded, and what war or trouble should be on his hands﻿—all this was now mingled together and confused by this rest amidst his weariness. He laid down his scrip, and drew his meat from it and ate what he would, and dipping his gilded beaker into the brook, drank water smacking of the damp musty savour of the woodland; and then his head sank back on a little mound in the short turf, and he fell asleep at once. A long dream he had in short space; and therein were blent his thoughts of the morning with the deeds of yesterday; and other matters long forgotten in his waking hours came back to his slumber in unordered confusion: all which made up for him pictures clear, but of little meaning, save that, as oft befalls in dreams, whatever he was a-doing he felt himself belated.
 
 ===Chinese===
-他在这一片无树的荒地上又走了一个时辰有余，地势方始渐缓，重又见到树木，只是疏疏落落，柞、梣、鹅耳枥都不甚高大，树与树之间杂生着冬青与黑刺李的灌丛。地势仍一路缓缓向东、向东北抬升，他便循势而行，犹如走在一条胸有成竹的路上。到得后来，只见面前仿佛升起一道林木灌丛之墙；待走近一看，嗬！某一处竟有一个豁口，一条小径蜿蜒其间，似乎常有人借此穿行林莽纠缠之处；然而自他深入山毛榉林腹地以来，并不曾见到人的足印，也不曾见到半点人迹。他便上了这条小径，一路循径而行，仿佛不得不然。这条路其实近乎湮没难辨，但他是个精于林事的汉子，借它绕过一道又一道本来会挡住去路的浓密灌丛。他继续前行，头顶枝柯虽密、阳光仅成斑驳漏下，他仍判断时辰将近正午，自己也分明疲倦起来。因为徒步已久，且大半时候走的是崎岖之路，或是在攀越有时颇为陡峭的山坡。
+
+他在这一片无树的荒地上又走了一个小时有余，地势方始渐缓，重又见到树木，只是疏疏落落，柞、梣、鹅耳枥都不甚高大，树与树之间杂生着冬青与黑刺李的灌丛。地势仍一路缓缓向东、向东北抬升，他便循势而行，犹如走在一条胸有成竹的路上。到得后来，只见面前仿佛升起一道林木灌丛之墙；待走近一看，嗬！某一处竟有一个豁口，一条小径蜿蜒其间，似乎常有人借此穿行林莽纠缠之处；然而自他深入山毛榉林腹地以来，并不曾见到人的足印，也不曾见到半点人迹。他便上了这条小径，一路循径而行，仿佛不得不然。这条路其实近乎湮没难辨，但他是个精于林事的汉子，借它绕过一道又一道本来会挡住去路的浓密灌丛。他继续前行，头顶枝柯虽密、阳光仅成斑驳漏下，他仍判断时辰将近正午，自己也分明疲倦起来。因为徒步已久，且大半时候走的是崎岖之路，或是在攀越有时颇为陡峭的山坡。
 
 终于，小径引着他绕过一道极密之灌丛，来到一小片空地，一道林间细流穿行于灯心草与败叶之间：这片林中草地的东侧有一座低矮的土阜，似乎曾有人居于此处，除此之外再无人迹。
 
-于是面神就在此处歇下，倒在细流旁休息，吃点东西、喝口水。方才穿林而来时那些念头（实在不少）——关于他的宗族与名号、关于他父亲、关于他或可西行诸城之旅、关于他成亲之后将有何事降临、关于他肩上或将担起何种战事或纷扰——凡此种种，此刻在这倦极之歇中，全都混作一团、糊里糊涂。他放下皮囊，取出肉食，随心吃了一些，又拿那只镀金小杯舀了溪水喝下——水味里带着林间那种潮湿霉旧的气息；随即他的头一歪，枕在短草地上一个小土阜上，立时沉沉睡去。片刻之间他做了一个长长的梦；梦中晨间的心绪与昨日的种种事迹交织一处；另有清醒时早已忘却的诸般往事，也零乱无序地回到他这眠中：这一切为他拼出一幅幅清晰却意义寥寥的图景——唯有这一点，正如梦中常有之事：无论他正在做什么，他总觉得自己来得太迟。
+于是面神就在此处歇下，倒在细流旁休息，吃点东西、喝口水。方才穿林而来时那些念头（实在不少）——关于他的宗族与名号、关于他父亲、关于他或可西土诸城之旅、关于他成亲之后将有何事降临、关于他肩上或将担起何种战事或纷扰——凡此种种，此刻在这倦极之歇中，全都混作一团、糊里糊涂。他放下皮囊，取出肉食，随心吃了一些，又拿那只镀金小杯舀了溪水喝下——水味里带着林间那种潮湿霉旧的气息；随即他的头一歪，枕在短草地上一个小土阜上，立时沉沉睡去。片刻之间他做了一个长长的梦；梦中晨间的心绪与昨日的种种事迹交织一处；另有清醒时早已忘却的诸般往事，也零乱无序地回到他这眠中：这一切为他拼出一幅幅清晰却意义寥寥的图景——唯有这一点，正如梦中常有之事：无论他正在做什么，他总觉得自己来得太迟。
 
 ===Original===
 When he awoke, smiling at something strange in his gone-by dream, he looked up to the heavens, thinking to see signs of the even at hand, for he seemed to have been dreaming so long. The sky was thinly overcast by now, but by his wonted woodcraft he knew the whereabouts of the sun, and that it was scant an hour after noon. He sat there till he was wholly awake, and then drank once more of the woodland water; and he said to himself, but out loud, for he was fain of the sound of a man’s voice, though it were but his own:
@@ -601,11 +613,12 @@ Yet though he said the words he failed to think the thought, or it left him in a
 Then he ordered his gear again, and took the path onward and upward toward the Great Mountains; and the track was even fainter than before for a while, so that he had to seek his way diligently.
 
 ===Chinese===
-待他醒来，因方才那怪梦而含着笑，抬头望天，以为必是黄昏将至的景象了——他仿佛睡了那么久。此刻天上薄薄地覆着一层云，但凭他素来的林事经验，他晓得太阳大约在何处，时辰不过刚过正午不到一个时辰。他坐在那里直坐到完全清醒，又喝了一口林中溪水；便自言自语起来——只是出声说的，因为他爱听人声，纵然只是自己的声音：
 
-"我到此地来所为何事？我要往何处去？我明日将做成何事、是至今未曾做的？又或者，我将变成怎样一个与今日不同之人？"
+待他醒来，因方才那怪梦而含着笑，抬头望天，以为必是黄昏将至的景象了——他仿佛睡了那么久。此刻天上薄薄地覆着一层云，但凭他素来的林事经验，他晓得太阳大约在何处，时辰不过刚过正午不到一个小时。他坐在那里直坐到完全清醒，又喝了一口林中溪水；便自言自语起来——只是出声说的，因为他爱听人声，纵然只是自己的声音：
 
-然而话虽出口，那念头却未跟上，或者才起即灭，他心里所想的不过是新娘、是她的好处。然而这也不过停了一瞬，他又看见自己与大路边的两个妇人、看见长衣在坡下流连、将他吻过之处贴到唇上；他为她如此过度地思慕自己而觉得抱歉，因为她原是个美貌而和善的妇人。但这一切也立时自他心中流走，他脑中只剩一念：他自己也在渴求一样他所欠缺之物。这念头成了他的重负，他皱眉起身，自语道："难道我已成了梦的玩物，无分睡与醒？我往后退也好——往前去也好，总之不再想了。"
+「我到此地来所为何事？我要往何处去？我明日将做成何事、是至今未曾做的？又或者，我将变成怎样一个与今日不同之人？」
+
+然而话虽出口，那念头却未跟上，或者才起即灭，他心里所想的不过是新娘、是她的好处。然而这也不过停了一瞬，他又看见自己与大路边的两个妇人、看见长衣在坡下流连、将他吻过之处贴到唇上；他为她如此过度地思慕自己而觉得抱歉，因为她原是个美貌而和善的妇人。但这一切也立时自他心中流走，他脑中只剩一念：他自己也在渴求一样他所欠缺之物。这念头成了他的重负，他皱眉起身，自语道：「难道我已成了梦的玩物，无分睡与醒？我往后退也好——往前去也好，总之不再想了。」
 
 于是他重新收拾行装，循小径继续向大山、向上行去；那条径有一段比先前更难辨认，他不得不一路用心寻路。
 
@@ -623,7 +636,7 @@ He stayed a little while and turned his head to look at the way whereby he had c
 
 继而林木尽绝，坡势愈陡，满覆石楠与帚石楠；他抬头望去，只见眼前——在这清明的夕照之中看去似已极近（实则尚远）——那雪峰为西沉之日映得绯红，衬着寒意料峭的深灰东方天穹；雪峰之下是乌黑的岩山，岩山之下——这才是真正离他不远的——则是苍松覆被之山峦，望去宛如一道墙，挡在他所踏的这片石楠荒原之前。
 
-他驻足片刻，回头望去，看来时之路；然而那一头，一道柞林的隆起将林以外一切尽数遮蔽，在他身后成了一道墙，恰如松林在他身前亦成一道墙。于是石面昨夜那番不祥之言忽地锐然涌上心头，他只觉自己如今当真已落入陷阱之中。但他随即笑道："我是个痴人：这都是孤身处于幽暗之林、凄清之野所致——盖因谷中那一张张欢颜，早将我前日、昨日的种种胡思乱想一扫而空，如今离群独行，旧念复萌。看哪！我立于此处，乃面族之汉子，腰悬剑、胯挂斧；死若来寻，不过一死而已；我既不畏死，更有何物能令我惧？诸神并不恨我，亦不害我；它们并不丑陋，乃是华美的。"
+他驻足片刻，回头望去，看来时之路；然而那一头，一道柞林的隆起将林以外一切尽数遮蔽，在他身后成了一道墙，恰如松林在他身前亦成一道墙。于是石面昨夜那番不祥之言忽地锐然涌上心头，他只觉自己如今当真已落入陷阱之中。但他随即笑道：「我是个痴人：这都是孤身处于幽暗之林、凄清之野所致——盖因谷中那一张张欢颜，早将我前日、昨日的种种胡思乱想一扫而空，如今离群独行，旧念复萌。看哪！我立于此处，乃面族之汉子，腰悬剑、胯挂斧；死若来寻，不过一死而已；我既不畏死，更有何物能令我惧？诸神并不恨我，亦不害我；它们并不丑陋，乃是华美的。」
 
 ===Original===
 Therewith he strode on again, and soon came to a place where the ground sank into a shallow valley and the ling gave place to grass for a while, and there were tall old pines scattered about, and betwixt them grey rocks; this he passed through, climbing a steep bent out of it, and the pines were all about him now, though growing wide apart, till at last he came to where they thickened into a wood, not very close, wherethrough he went merrily, singing to himself and swinging his spear. He was soon through this wood, and came on to a wide well-grassed wood-lawn, hedged by the wood aforesaid on three sides, but sloping up slowly toward the black wall of the thicker pinewood on the fourth side, and about half a furlong overthwart and endlong. The sun had set while he was in the last wood, but it was still broad daylight on the wood-lawn, and as he stood there he was ware of a house under the pinewood on the other side, built long and low, much like the houses of the Woodland-Carles, but rougher fashioned and of unhewn trees. He gazed on it, and said aloud to himself as his wont was:
@@ -633,7 +646,7 @@ Therewith he strode on again, and soon came to a place where the ground sank int
 ===Chinese===
 说罢他大步又向前，不久便行至一处——地势陷作一道浅谷，帚石楠暂让位给青草，散生着几株高大古松，松间杂以灰色岩石；他穿行而过，攀上一道陡坡走出浅谷，此时四周皆是松树，虽株距颇宽，渐渐却愈聚愈密，终成一片林子，林并不甚密，他快活地穿行其中，边走边自哼小曲，手中挥弄着长矛。不多时他便穿过此林，来到一片宽阔、青草丰美之林间草甸，三面为前述之林所围，第四面则缓缓上斜，直抵一片更密松林所成之黑墙，其纵横各约半浪。他穿过最后那片林子时太阳已经落山，然而林间草甸上仍是一片大白昼光；他立于其间，便瞧见对面松林之下有一座屋，长而低矮，形制颇似林中汉子之居屋，只是造得更为粗糙，所用乃是未加斧凿之原木。他凝视片刻，依其惯习，朗声自语道：
 
-"奇哉！此地距堡镇不及一日之程，竟有人居；我却从未听闻：或许是林中汉子中有人在此造屋，为上山猎取皮张之事，又或在岩间寻觅铜与锡。也罢，且过去看看所居者是何等之人，今夜可愿留一客人；盖因我甚盼得一榻于屋檐之下，得一案而有丰美酒肉。"
+「奇哉！此地距堡镇不及一日之程，竟有人居；我却从未听闻：或许是林中汉子中有人在此造屋，为上山猎取皮张之事，又或在岩间寻觅铜与锡。也罢，且过去看看所居者是何等之人，今夜可愿留一客人；盖因我甚盼得一榻于屋檐之下，得一案而有丰美酒肉。」
 
 ===Original===
 Therewith he set forward, not heeding much that the wood he had passed through was hard on his left hand; but he had gone but twenty paces when he saw a red thing at the edge of the wood, and then a glitter, and a spear came whistling forth, and smote his own spear so hard close to the steel that it flew out of his hand; then came a great shout, and a man clad in a scarlet kirtle ran forth on him. Face-of-god had his axe in his hand in a twinkling, and ran at once to meet his foe; but the man had the hill on his side as he rushed on with a short-sword in his hand. Axe and sword clashed together for a moment of time, and then both the men rolled over on the grass together, and Face-of-god as he fell deemed that he heard the shrill cry of a woman. Now Face-of-god found that he was the nethermost, for if he was strong, yet was his foe stronger; the axe had flown out of his hand also, while the strange man still kept a hold of his short-sword; and presently, though he still struggled all he could, he saw the man draw back his hand to smite with the said sword; and at that nick of time the foeman’s knee was on his breast, his left hand was doubled back behind him, and his right wrist was gripped hard in the stranger’s left hand. Even therewith his ears, sharpened by the coming death, heard the sound of footsteps and fluttering raiment drawing near; something dark came between him and the sky; there was the sound of a great stroke, and the big man loosened his grip and fell off him to one side.
@@ -655,13 +668,13 @@ She laughed and said: “Thou art openhanded in thy proffers: he might have aske
 “That is sooth,” she said, “but since thou hast asked me, I will tell thee that if thou slay him it will be my harm as well as his; and in my country a man that taketh a gift is not wont to break the giver’s head with it straightway. The man is my brother, O stranger, and presently, if thou wilt, thou mayst be eating at the same board with him. Or if thou wilt, thou mayst go thy ways unhurt into the wood. But I had liefer of the twain that thou wert in our house tonight; for thou hast a wrong against us.”
 
 ===Chinese===
-"姑娘，这是怎么了？这汉子是你仇人么？他可欺凌于你？要我杀了他么？"
+「姑娘，这是怎么了？这汉子是你仇人么？他可欺凌于你？要我杀了他么？」
 
-她笑道："你这般出言便慷慨相许：换作片刻之前，他倒也可以就你问出同一番话来。"
+她笑道：「你这般出言便慷慨相许：换作片刻之前，他倒也可以就你问出同一番话来。」
 
-"是极，是极，"金鬃也笑道，"但他并未曾就你问出这话。"
+「是极，是极，」金鬃也笑道，「但他并未曾就你问出这话。」
 
-"这倒是实话，"她说，"然你既问了我，我便告诉你：你若杀了他，于他固有大损，于我亦复有损；在我乡里，凡受人之物者，并不曾循例立即以所受之物砸破赠者之头。这汉子是我兄长，外乡客，少顷你若愿意，便可与他同案而食。你若不愿，亦可安然无恙地自去林中。但二者之间，我宁愿你今夜宿于我家；因我们有亏于你。"
+「这倒是实话，」她说，「然你既问了我，我便告诉你：你若杀了他，于他固有大损，于我亦复有损；在我乡里，凡受人之物者，并不曾循例立即以所受之物砸破赠者之头。这汉子是我兄长，外乡客，少顷你若愿意，便可与他同案而食。你若不愿，亦可安然无恙地自去林中。但二者之间，我宁愿你今夜宿于我家；因我们有亏于你。」
 
 ===Original===
 Her voice was sweet and clear, and she spake the last words kindly, and drew somewhat nigher to Gold-mane. Therewithal the smitten man sat up, and put his hand to his head, and quoth he:
@@ -675,11 +688,11 @@ The man rose to his feet and said: “Well, sister, least said, soonest mended. 
 ===Chinese===
 她声音清甜明亮，末了几句话说得很是和善，并向金鬃略略走近了些。就在此时，那挨了打的汉子坐起身来，伸手摸了摸头，说道：
 
-"我这妹子好生气恼！她摇撼胡桃树的时候，出门在外还是戴头盔为妙。"
+「我这妹子好生气恼！她摇撼胡桃树的时候，出门在外还是戴头盔为妙。」
 
-"住口，"她说，"算你运气好没戴头盔，否则我非得打在你脸上不可。你这粗坯，我们何时有了把刀子捅进客人身体里的规矩？何况他是名门望族出身，心性温文、容貌俊朗之汉子！过来，为你这场胡乱偷袭，将自断之权（self-doom）交予他！"
+「住口，」她说，「算你运气好没戴头盔，否则我非得打在你脸上不可。你这粗坯，我们何时有了把刀子捅进客人身体里的规矩？何况他是名门望族出身，心性温文、容貌俊朗之汉子！过来，为你这场胡乱偷袭，将自断之权（self-doom）交予他！」
 
-那汉子站起身来，说道："罢了，妹子，话越少越好，事好得最快。头上挨一下，可比挨妇人一顿骂还难受；既然你已经给了我前者，那后者便可以免了。"
+那汉子站起身来，说道：「罢了，妹子，话越少越好，事好得最快。头上挨一下，可比挨妇人一顿骂还难受；既然你已经给了我前者，那后者便可以免了。」
 
 ===Original===
 Therewith he drew near to them. He was a very big-made man, most stalwarth, with dark red hair and a thin pointed beard; his nose was straight and fine, his eyes grey and well-opened, but somewhat fierce withal. Yet was he in nowise evil-looking; he seemed some thirty summers old. He was clad in a short scarlet kirtle, a goodly garment, with a hood of like web pulled off his head on to his shoulders: he bore a great gold ring on his left arm, and a collar of gold came down on to his breast from under his hood.
@@ -693,7 +706,7 @@ Now the man came up to Face-of-god, and took his hand and said: “I deemed thee
 
 至于那妇人，则内着一袭白色长身亚麻衬衣，外罩一件深蓝毛料短袍，足下一双皮履。
 
-那汉子走到面神跟前，握住他的手，说道："我原当你是个仇敌，而活着的仇敌，我不能任其太多：但看来你将成为一位朋友，这便好，且更好；故而我于此番偷袭之事，将自断之权交予你。"
+那汉子走到面神跟前，握住他的手，说道：「我原当你是个仇敌，而活着的仇敌，我不能任其太多：但看来你将成为一位朋友，这便好，且更好；故而我于此番偷袭之事，将自断之权交予你。」
 
 ===Original===
 Then Face-of-god laughed and said: “The doom is soon given forth; against the tumble on the grass I set the clout on the head; there is nought left over to pay to any man’s son.”
@@ -703,11 +716,11 @@ Said the scarlet-clad man: “Belike by thine eyes thou art a true man, and wilt
 She shook her head and said soberly: “Nay, thou art too fair for a woman to kiss.”
 
 ===Chinese===
-面神笑道："裁断立时可下：拿你头上挨的那一下，抵我二人一同滚倒在草上那一跤；此外再无半文该赔给任何人之子。"
+面神笑道：「裁断立时可下：拿你头上挨的那一下，抵我二人一同滚倒在草上那一跤；此外再无半文该赔给任何人之子。」
 
-那身着猩红袍之汉子道："凭你一双眼睛，想必你是个诚实之人，不会出卖我。此地如今再无仇敌，倒可能是一位朋友，今时、日后皆是。"说罢他便张开双臂，抱住面神，与他亲吻。面神却转身向那妇人道："和好算是全然达成了么？"
+那身着猩红袍之汉子道：「凭你一双眼睛，想必你是个诚实之人，不会出卖我。此地如今再无仇敌，倒可能是一位朋友，今时、日后皆是。」说罢他便张开双臂，抱住面神，与他亲吻。面神却转身向那妇人道：「和好算是全然达成了么？」
 
-她摇了摇头，正色道："不然，你生得这般俊美，妇人若吻你一下，所求岂止于此。"
+她摇了摇头，正色道：「不然，你生得这般俊美，妇人若吻你一下，所求岂止于此。」
 
 ===Original===
 He flushed red, as his wont was when a woman praised him; yet was his heart full of pleasure and well-liking. But she laid her hand on his shoulder and said: “Now is it for thee to choose betwixt the wildwood and the hall, and whether thou wilt be a guest or a wayfarer this night.”
@@ -717,11 +730,11 @@ As she touched him there took hold of him a sweetness of pleasure he had never f
 “Come then,” she said, and took his hand in hers, so that he scarce felt the earth under his feet, as they went all three together toward the house in the gathering dusk, while eastward where the peaks of the great mountains dipped was a light that told of the rising of the moon.
 
 ===Chinese===
-他顿时涨红了脸，凡有妇人夸他，他向来如此；然他心下却满是欢喜与惬意。她却把手按在他肩上，说道："如今任你抉择：是野林，还是厅堂；今夜你是做客人，还是过路客。"
+他顿时涨红了脸，凡有妇人夸他，他向来如此；然他心下却满是欢喜与惬意。她却把手按在他肩上，说道：「如今任你抉择：是野林，还是厅堂；今夜你是做客人，还是过路客。」
 
-她这一触，一种前所未有的甜美欢愉便攫住了他，他答道："我愿做你的客人，不作你的生客。"
+她这一触，一种前所未有的甜美欢愉便攫住了他，他答道：「我愿做你的客人，不作你的生客。」
 
-"那便来吧，"她说，便握住他的手，三人一同向那屋子走去；暮色四合之间，他几乎不觉足下之土。东面那大山群峰低伏之处，一抹微光正预告着月亮将升。
+「那便来吧，」她说，便握住他的手，三人一同向那屋子走去；暮色四合之间，他几乎不觉足下之土。东面那大山群峰低伏之处，一抹微光正预告着月亮将升。
 
 ## VI Of Face-of-God and Those Mountain-Dwellers / 六 面神与那些山中居民
 
@@ -735,13 +748,14 @@ The man laughed outright and said: "The young chieftain thinks that this house a
 His sister gazed at him solemnly as he spoke, and Face-of-god beholding her the while, deemed that her beauty grew and grew till she seemed as aweful as a Goddess; and into his mind it came that this over-strong man and over-lovely woman were nought mortal, and they withal dealing with him as father and mother deal with a wayward child: then for a moment his heart failed him, and he longed for the peace of Burgdale, and even the lonely wood. But therewith she turned to him and let her hand come into his again, and looked kindly on him and said: "And as for me, call me the Friend; the name is good and will serve for many things."
 
 ===Chinese===
+
 离门槛一两步远的地方，金鬃迟疑了片刻，心中纠缠着一种人将行未行新事时常有的不安——事在将做未做之间，尚未深陷其中；他的新朋友留意到了，因他们各以各的方式笑了笑，那妇人也将手自他手中抽回。面神仍伸着手，似乎想再握她的，随即面色一变，开口说话，仿佛方才停下只为问那一问：
 
-"高大的汉子，告诉我你的名字；美貌娘子，你也告诉我你的；不然我们怎能在一起说话？"
+「高大的汉子，告诉我你的名字；美貌娘子，你也告诉我你的；不然我们怎能在一起说话？」
 
-那男子放声大笑，说道："年轻的头人以为这屋子也该归他所有！不，年轻人，我知道你心里想什么，不必以心存戒备为耻；放心吧！我们伤你，不会重过你已被伤过的。至于我的名字：我生下来就有的名字已经没了；人家给我起的名字也被人夺去了；如今我多半得给自己起一个，就叫荒服者（Wild-wearer）；不过也许有朝一日你亲口会给我另起一个，唤我作客。"
+那男子放声大笑，说道：「年轻的头人以为这屋子也该归他所有！不，年轻人，我知道你心里想什么，不必以心存戒备为耻；放心吧！我们伤你，不会重过你已被伤过的。至于我的名字：我生下来就有的名字已经没了；人家给我起的名字也被人夺去了；如今我多半得给自己起一个，就叫荒服者（Wild-wearer）；不过也许有朝一日你亲口会给我另起一个，唤我作客。」
 
-他说话之时，他妹妹庄严地注视着他，面神一面端详她，只觉她的美貌越生越盛，直至她看来威严如一位女神；他心中忽生一念：这过于强壮的男子与过于娇美的妇人，绝非尘世凡人，他们待他，正如父母对待任性的孩童一般：一时间他心生怯意，渴望起堡谷的安宁，甚至那寂寞的树林。但她随即转向他，又将手放入他手中，目光和悦地望着他，说道："至于我，叫我友人（the Friend）便是；这名字不错，许多场合都凑合用得着。"
+他说话之时，他妹妹庄严地注视着他，面神一面端详她，只觉她的美貌越生越盛，直至她看来威严如一位女神；他心中忽生一念：这过于强壮的男子与过于娇美的妇人，绝非尘世凡人，他们待他，正如父母对待任性的孩童一般：一时间他心生怯意，渴望起堡谷的安宁，甚至那寂寞的树林。但她随即转向他，又将手放入他手中，目光和悦地望着他，说道：「至于我，叫我朋友（the Friend）便是；这名字不错，许多场合都凑合用得着。」
 
 ===Original===
 He looked down from her face and his eyes lighted on her hand, and when he noted even amid the evening dusk how fair and lovely it was fashioned, and yet as though it were deft in the crafts that the daughters of menfolk use, his fear departed, and the pleasure of his longing filled his heart, and he drew her hand to him to kiss it; but she held it back. Then he said: "It is the custom of the Dale to all women."
@@ -756,14 +770,14 @@ So she let him kiss her hand, heeding the kiss nothing, and said soberly:
 Therewith she led him gently over the threshold into the hall, and it seemed to him as if she were the fairest and the noblest of all the Queens of ancient story.
 
 ===Chinese===
-他的目光自她脸上移下，落在她手上；纵在暮色苍茫之中，他也看出那只手生得何等纤美可爱，却又像是熟谙人间女子那些手工的巧手，他的惧意顿时消散，渴望之乐充满胸怀，便将她的手拉过来想吻；她却缩了回去。他说道："在我们谷里，对所有妇人都是这等礼数。"
+他的目光自她脸上移下，落在她手上；纵在暮色苍茫之中，他也看出那只手生得何等纤美可爱，却又像是熟谙人间女子那些手工的巧手，他的惧意顿时消散，渴望之乐充满胸怀，便将她的手拉过来想吻；她却缩了回去。他说道：「在我们谷里，对所有妇人都是这等礼数。」
 
 于是她任他吻了她的手，对这一吻浑不在意，郑重说道：
-"那么你是堡谷之人了；若容许我猜的话，我要说你的名字是面神，面神之宅的面神。"
+「那么你是堡谷之人了；若容许我猜的话，我要说你的名字是面神，面神之宅的面神。」
 
-"正是如此，"他说，"不过在谷里，爱我的人多半叫我金鬃。"
+「正是如此，」他说，「不过在谷里，爱我的人多半叫我金鬃。」
 
-"这名字起得好，"她说，"你将很少被人用别的名字称呼，因你必为人所深爱。且进来吧，金鬃，夜已将至，我们这里备下了一个又饥又疲之人所能将就的饮食和歇处；虽则我们是个破落之人，荒野中的流寓者。"
+「这名字起得好，」她说，「你将很少被人用别的名字称呼，因你必为人所深爱。且进来吧，金鬃，夜已将至，我们这里备下了一个又饥又疲之人所能将就的饮食和歇处；虽则我们是个破落之人，荒野中的流寓者。」
 
 说罢她引他轻轻跨过门槛，进入厅堂；在他觉来，她仿佛就是古老传说里所有王后之中最美最高贵的那一位。
 
@@ -779,7 +793,8 @@ But the woman, even the Friend, bestirred herself for the service of the guest, 
 After a while the outer door opened, and there came in a woman of some five-and-twenty winters, trimly and strongly built; short-skirted she was and clad as a hunter, with a bow in her hand and a quiver at her back: she unslung a pouch, which she emptied at Wild-wearer's feet of a leash of hares and two brace of mountain grouse; of Face-of-god she took but little heed.
 
 ===Chinese===
-那妇人——即友人——却忙起来侍候客人，端来供他洗手洗足的水，给他洗过之后，又奉上迎客之酒，向他祝饮，请他同喝；他这一程里满心局促；因在他觉来，仿佛是天宫（the Heavenly Burg）的贵妇们在亲自侍候他。随后她从厅下首的一扇门出去了，荒服者过来坐在金鬃身边，与他攀谈起来，问起谷民的生计、他们的院落、牧场和出产；又问那些汉子们性情如何：谁是好人，谁是坏人，谁受人爱戴，谁被人轻看；活脱脱像是一个邻近山谷的当家汉子。金鬃凡自己所知的都告诉了他，因他看不出其中有什么坏处。
+
+那妇人——即朋友——却忙起来侍候客人，端来供他洗手洗足的水，给他洗过之后，又奉上迎客之酒，向他祝饮，请他同喝；他这一程里满心局促；因在他觉来，仿佛是天宫（the Heavenly Burg）的贵妇们在亲自侍候他。随后她从厅下首的一扇门出去了，荒服者过来坐在金鬃身边，与他攀谈起来，问起谷民的生计、他们的院落、牧场和出产；又问那些汉子们性情如何：谁是好人，谁是坏人，谁受人爱戴，谁被人轻看；活脱脱像是一个邻近山谷的当家汉子。金鬃凡自己所知的都告诉了他，因他看不出其中有什么坏处。
 
 过了一会儿，外门开了，走进一个二十五六岁年纪的妇人，身材匀称结实；她着短裙，一身猎人装束，手中持弓，背上挎箭囊：她解下一只口袋，在荒服者脚边倒空，里头是一串野兔和两对山鹑；对面神她几乎不曾留意。
 
@@ -802,20 +817,21 @@ Then Gold-mane smiled, for he called to mind his homecoming of yesterday. But th
 She turned away with one keen look at Face-of-god, and departed through the door at the lower end of the hall.
 
 ===Chinese===
-荒服者说："这是明日的饭菜，不是今日的；今日的肉快要上桌了。"
+
+荒服者说：「这是明日的饭菜，不是今日的；今日的肉快要上桌了。」
 
 金鬃笑了，因他想起自己昨日归家的情景。那妇人却说：
-"这不是我的过错；她告诉我有客要来，不过才三个时辰之前的事。"
+「这不是我的过错；她告诉我有客要来，不过才三个小时之前的事。」
 
-"哦？"荒服者说，"那么她那时就已盼着有客来了？"
+「哦？」荒服者说，「那么她那时就已盼着有客来了？」
 
-"是啊，当然，"那妇人说，"否则我今日下午何必出门，尽管昨日已累成那样？"
+「是啊，当然，」那妇人说，「否则我今日下午何必出门，尽管昨日已累成那样？」
 
-"好了，好了，"荒服者说，"做你该做的活去，要么去玩耍；饭食之事我不掺和！至于你，一切玩笑都当作正经话说。"
+「好了，好了，」荒服者说，「做你该做的活去，要么去玩耍；饭食之事我不掺和！至于你，一切玩笑都当作正经话说。」
 
-"头领，"她说，"你也是一般不差；想必我是照着你的样子造出来的。"
+「头领，」她说，「你也是一般不差；想必我是照着你的样子造出来的。」
 
-"朋友，你的舌头倒更长些，"他说，"你愿意留下就留下吧，只要晚饭的差事用不着你。"
+「朋友，你的舌头倒更长些，」他说，「你愿意留下就留下吧，只要晚饭的差事用不着你。」
 
 她向面神投来一道锐利的目光，转身自厅下首的门出去了。
 
@@ -839,21 +855,22 @@ Then spake the old woman: "Son Wood-wicked, hold thy peace, and forget the steel
 Therewith she set the last matters on the board, while the three swains sat and eyed Gold-mane somewhat fiercely, now that words had stirred them, and he had sat there saying nothing, as one who was better than they, and contemned them; but now spake Wild-wearer:
 
 ===Chinese===
+
 此时厅中已昏暗，因这里不点蜡烛，炉火只剩一缕余烬。荒服者静坐着沉思，面神也不开口，因他正沉浸于狂乱而欢愉的梦境之中。终于下首的门开了，那美貌妇人双手各擎一支火把走入厅中，她身后跟着那女猎手——此刻已换上一袭深蓝长裙——还有一个老妇，身子骨仍挺直硬朗；这两人端进了饭菜和桌上的器具。于是三人动手摆桌，等一切就绪，金鬃与荒服者已入座，与她们同坐的还有那美貌妇人和女猎手，老妇便向炉中添上一大把新柴，使光照亮厅中每个角落；正在此时，外门开了，又进来四个男子，其中一个年迈，却身材魁梧健壮，另外三个年轻：他们都粗粗地穿着羊褐之衣，头上却戴着盔，手中持着矛，腰间佩着大剑；看样子都是骁勇之士，蓄势待战。一个年轻人把一只大角野山羊的尸首丢在门边，随后他们都鱼贯进入下首门边的偏院，不多时换了像样的衣裳出来，兵器也卸下了。荒服者和颜悦色地向他们点点头，他们便在桌边坐下，对面神只是点头致意，并不多加理会。
 
-于是老妇对他们说："怎么样，小伙子们，你们是干活了还是睡觉了？"
+于是老妇对他们说：「怎么样，小伙子们，你们是干活了还是睡觉了？」
 
-"睡觉了，母亲，"一个年轻人说，"昨晚既然那样，明天又要那样，本就该睡嘛。"
+「睡觉了，母亲，」一个年轻人说，「昨晚既然那样，明天又要那样，本就该睡嘛。」
 
-女猎手说："住嘴，林慧（Wood-wise），让你的舌头帮着牙齿去对付饭菜吧；现在不是说话的时候。"
+女猎手说：「住嘴，林智（Wood-wise），让你的舌头帮着牙齿去对付饭菜吧；现在不是说话的时候。」
 
-"不然，弓女（Bow-may），"另一个小伙子说，"既然这里有位新人，现在正是与他说话的时候。"
+「不然，弓娥（Bow-may），」另一个小伙子说，「既然这里有位新人，现在正是与他说话的时候。」
 
-女猎手说："最会说话的是你的双手，林习（Wood-wont）；给你招来羞辱的不会是它们。"
+女猎手说：「最会说话的是你的双手，林习（Wood-wont）；给你招来羞辱的不会是它们。」
 
-第三个开口道："在这里，我们与羞辱有何相干？这里远离裁断与裁断者，远离长老、守事，也没有设防的城堡。那新人若想说话，就让他说；想打架，就让他打；永远是人对人。"
+第三个开口道：「在这里，我们与羞辱有何相干？这里远离裁断与裁断者，远离长老、守事，也没有设防的城堡。那新人若想说话，就让他说；想打架，就让他打；永远是人对人。」
 
-老妇说道："林顽（Wood-wicked）我儿，住嘴，忘了那总是怂恿你拔出来的刀子吧。"
+老妇说道：「林恶（Wood-wicked）我儿，住嘴，忘了那总是怂恿你拔出来的刀子吧。」
 
 她一边把最后几样饭菜端上桌，那三个小伙子坐着，目光相当凌厉地打量金鬃——方才几句话已把他们撩拨起来，而他坐在那里一言不发，仿佛比他们都强、瞧不起他们似的；此时荒服者开口了：
 
@@ -867,13 +884,14 @@ Face-of-god laughed and said: "There be but few mirrors in Burgdale, and I have 
 Spake the huntress: "This is my father's brother, and his name is Wood-father; or ye shall call him so: and I am called Bow-may because I shoot well in the bow: and this old carline is my eme's wife, and now belike my mother, if I need one. But thou, fair-faced Dalesman, little dost thou need a mirror in the Dale so long as women abide there; for their faces shall be instead of mirrors to tell thee whether thou be fair and lovely."
 
 ===Chinese===
-"谁饿了就吃！谁想睡就去睡。但谁要寻衅，非得跟我较量不可。这里有一位谷中之民，为寻安宁而入林，遇到了我们。他出手在即，心怀坦荡：你们若怕他，就逃到林子里去，等他走了再回来；但我坐在这里时，谁也不许嘲弄他：来吧，小伙子们，与客人一同欢畅。"
 
-年轻人便向金鬃见礼，那老者说："你是堡镇人？那你必是面神之宅的人，你的名字必是面神；因那人被称作全谷最美之男子，而你将是无人能比的美男子。"
+「谁饿了就吃！谁想睡就去睡。但谁要寻衅，非得跟我较量不可。这里有一位谷中之民，为寻安宁而入林，遇到了我们。他出手在即，心怀坦荡：你们若怕他，就逃到林子里去，等他走了再回来；但我坐在这里时，谁也不许嘲弄他：来吧，小伙子们，与客人一同欢畅。」
 
-面神笑道："堡谷里镜子本就少，我也无心远行西去诸城，看看自己是个什么样的人：那可是不善持家。不过如今我已听到这三个小伙子的名字，老人家，告诉我你的名字吧！"
+年轻人便向金鬃见礼，那老者说：「你是堡镇人？那你必是面神之宅的人，你的名字必是面神；因那人被称作全谷最美之男子，而你将是无人能比的美男子。」
 
-女猎手说："这是我父亲的兄弟，他的名字是林父（Wood-father）；或者说你们可以这么叫他：我因为弓射得准，唤作弓女：这位老妪是我舅母，如今若是需要，也算我的母亲了。至于你，面容俊美的谷民，只要谷中还有妇人在，你就几乎用不着镜子；因她们的脸便是镜子，足以告诉你，你是不是俊美可爱。"
+面神笑道：「堡谷里镜子本就少，我也无心远行西去诸城，看看自己是个什么样的人：那可是不善持家。不过如今我已听到这三个小伙子的名字，老人家，告诉我你的名字吧！」
+
+女猎手说：「这是我父亲的兄弟，他的名字是林父（Wood-father）；或者说你们可以这么叫他：我因为弓射得准，唤作弓娥：这位老妪是我舅母，如今若是需要，也算我的母亲了。至于你，面容俊美的谷民，只要谷中还有妇人在，你就几乎用不着镜子；因她们的脸便是镜子，足以告诉你，你是不是俊美可爱。」
 
 ===Original===
 Thereat they all laughed and fell to their victual, which was abundant, of wood-venison and mountain-fowl, but of bread was no great plenty; wine lacked not, and that of the best; and Gold-mane noted that the cups and the apparel of the horns and mazers were not of gold nor gilded copper, but of silver; and he marvelled thereat, for in the Dale silver was rare.
@@ -887,15 +905,16 @@ At last Wild-wearer cried out: "Now, lads, the night weareth and the guest is we
 Then arose Wood-wont and went to his shut-bed and groped therein, and took from out of it a fiddle in its case; and he opened the case and drew from it a very goodly fiddle, and he stood on the floor amidst of the hall and Bow-may his cousin with him; and he laid his bow on the fiddle and woke up song in it, and when it was well awake she fell a-singing, and he to answering her song, and at the last all they of the house sang together; and this is the meaning of the words which they sang:
 
 ===Chinese===
+
 众人都笑了，便大快朵颐。食物丰盛，有林中野味和山禽，只是面包不多；酒不缺，且都是上等好酒；金鬃留意到，那些杯盏和角杯、木碗的配饰，不是金的，也不是镀金的铜，而是银的；他暗暗称奇，因在谷中，银是稀有之物。
 
-于是他们吃着喝着，金鬃目光不离友人，与她说个不停，只觉她确是友善；她说得最高兴的时候，正是他谈吐最精彩之时，便引着他多讲。荒服者话不多，说话时语调略显生硬；却像个极力要做到有礼而和悦的人；至于其他人里，数弓女话最多。
+于是他们吃着喝着，金鬃目光不离朋友，与她说个不停，只觉她确是友善；她说得最高兴的时候，正是他谈吐最精彩之时，便引着他多讲。荒服者话不多，说话时语调略显生硬；却像个极力要做到有礼而和悦的人；至于其他人里，数弓娥话最多。
 
-荒服者举杯祝饮，先祝太阳、月亮和天上的万宿；祝诸地神；祝林中精怪（the Wood-wights）；并祝客人。他还祝了别的酒，那些名目金鬃听不出含义：即狼之颚、银臂、红手、金斛、缺锋剑。他问友人这些名字作何解，她只是摇头，并不作答。
+荒服者举杯祝饮，先祝太阳、月亮和天上的万宿；祝诸地神；祝林中精怪（the Wood-wights）；并祝客人。他还祝了别的酒，那些名目金鬃听不出含义：即狼之颚、银臂、赤手、金斗、残锋剑。他问朋友这些名字作何解，她只是摇头，并不作答。
 
-终于荒服者高声道："好了，小伙子们，夜渐深，客人也倦了：因此你们当中肚里有点音律的，这就拿出来吧，再迟就来不及了。"
+终于荒服者高声道：「好了，小伙子们，夜渐深，客人也倦了：因此你们当中肚里有点音律的，这就拿出来吧，再迟就来不及了。」
 
-于是林习起身，走到他的封闭式木床边，在里面摸索了一阵，从里头取出一把装在匣中的提琴；他打开匣子，从里头抽出一把极好的提琴，便站在厅堂中央的地板上，他的表妹弓女也与他同立；他把弓搭在琴上，唤醒了琴中之歌，待琴彻底醒转，她便唱了起来，他则以琴音相和，到后来满屋子的人都齐声同唱；他们所唱的歌词，其意如下：
+于是林习起身，走到他的封闭式木床边，在里面摸索了一阵，从里头取出一把装在匣中的提琴；他打开匣子，从里头抽出一把极好的提琴，便站在厅堂中央的地板上，他的表妹弓娥也与他同立；他把弓搭在琴上，唤醒了琴中之歌，待琴彻底醒转，她便唱了起来，他则以琴音相和，到后来满屋子的人都齐声同唱；他们所唱的歌词，其意如下：
 
 ===Original===
 Face-of-god thought the song goodly, but to the others it was well known. Then said Wood-father:
@@ -906,10 +925,11 @@ Said Gold-mane: "Father, it is ill to set the words of a lonely man afar from hi
 Therewith he sang in a sweet and clear voice: and this is the meaning of his words:
 
 ===Chinese===
-面神觉得那歌甚美，其他人却都很熟悉。林父说道：
-"义儿啊，你的义兄以一个住林子的人而论，唱得已算不错；但我们要说，他的歌喉与你这位新来的客人相比，不过是椋鸟比鸫鸟罢了。所以，谷民，给我们唱一支谷里的歌吧；你若愿意，不妨唱那花园与悦目的石头宅子，唱其中的美貌少女，以及陪伴她们的小伙子——他们不像荒野中的人那样，为微薄的生计过度劳苦，那些人的头颅，在圣地之中是见不到的。"
 
-金鬃说："老伯，把一个远离亲族的孤身人之歌，去和高门大第发自内心的歌相比，本是不妥；然而我不能驳你，就把我能记起的唱给你听吧，这首歌叫做《渡口之歌》（the Song of the Ford）。"
+面神觉得那歌甚美，其他人却都很熟悉。林父说道：
+「养儿啊，你的养兄以一个住林子的人而论，唱得已算不错；但我们要说，他的歌喉与你这位新来的客人相比，不过是椋鸟比鸫鸟罢了。所以，谷民，给我们唱一支谷里的歌吧；你若愿意，不妨唱那花园与悦目的石头宅子，唱其中的美貌少女，以及陪伴她们的小伙子——他们不像荒野中的人那样，为微薄的生计过度劳苦，那些人的头颅，在圣地之中是见不到的。」
+
+金鬃说：「老伯，把一个远离亲族的孤身人之歌，去和高门大第发自内心的歌相比，本是不妥；然而我不能驳你，就把我能记起的唱给你听吧，这首歌叫做《渡口之歌》（the Song of the Ford）。」
 
 于是他以清亮悦耳的嗓音唱起来；他所唱的歌词，其意如下：
 
@@ -1055,13 +1075,14 @@ Face-of-god smiled, but he heeded little what they said, for as he sang he had n
 Therewith she held out her hand to him, and he took it and kissed it; and she went to her chamber-aloft at the lower end of the hall. And when she was gone, once more he had a deeming of her that she was of the kindred of the Gods. At her departure him-seemed that the hall grew dull and small and smoky, and the night seemed long to him and doubtful the coming of the day.
 
 ===Chinese===
-他唱完之后，众人都说他唱得好，歌也动听。荒服者却微微一笑；弓女直说道："这歌软绵绵的，是小伙子和吟游诗人所作，而非战士所作。"
 
-"不然，侄女，"林父说，"你可真难讨好；客人厚道，把我所要的给了我，我向他致以全心的感谢。"
+他唱完之后，众人都说他唱得好，歌也动听。荒服者却微微一笑；弓娥直说道：「这歌软绵绵的，是小伙子和吟游诗人所作，而非战士所作。」
 
-面神笑了笑，对他们的话并不甚在意，因他唱歌时已留意到友人慈和地望着他；他仿佛看见她有一两次伸出手来想碰碰他，每次又都缩了回去。过了一会儿她说道：
-"此时此地，一道歌之溪流在山与谷之间流淌，正如同一条河；这正宜横亘在我们对往昔与来日的种种梦想之间。"她转向金鬃，对他说出几句话，声音微弱得并非人人都能听见：
-"谷民啊，我在此向你道晚安；我还有一句话给你：夜里无论发生何事，都不要在意，只管尽力安睡，因任何事都不会伤你。明日你醒来之时，若我们仍在此处，那很好；若我们不在了，你不必久等，吃些你将在桌上找到的饭菜，便动身回家去吧。然而你大可盼望，在你死之前，还会再见到我们。"
+「不然，侄女，」林父说，「你可真难讨好；客人厚道，把我所要的给了我，我向他致以全心的感谢。」
+
+面神笑了笑，对他们的话并不甚在意，因他唱歌时已留意到朋友慈和地望着他；他仿佛看见她有一两次伸出手来想碰碰他，每次又都缩了回去。过了一会儿她说道：
+「此时此地，一道歌之溪流在山与谷之间流淌，正如同一条河；这正宜横亘在我们对往昔与来日的种种梦想之间。」她转向金鬃，对他说出几句话，声音微弱得并非人人都能听见：
+「谷民啊，我在此向你道晚安；我还有一句话给你：夜里无论发生何事，都不要在意，只管尽力安睡，因任何事都不会伤你。明日你醒来之时，若我们仍在此处，那很好；若我们不在了，你不必久等，吃些你将在桌上找到的饭菜，便动身回家去吧。然而你大可盼望，在你死之前，还会再见到我们。」
 
 说完她向他伸出手，他接过来吻了一下；她便走向厅下首的阁楼寝间。她走之后，他再次觉得她必是神祇一族。她一离开，他只觉这厅堂变得昏暗、狭小、烟雾缭绕；夜在他觉来格外漫长，而天明之至又甚可疑。
 
@@ -1073,7 +1094,8 @@ So now went all men to bed; and Face-to-god’s shut-bed was over against the ou
 Therewith he fell asleep again, and dreamed no more. But when he awoke the sun was shining broad upon the hall-floor, and he sat up and listened, but could hear no sound save the moaning of the wind in the pine-boughs and the chatter of the starlings about the gables of the house; and the place seemed so exceeding lonely to him that he was in a manner feared by that loneliness.
 
 ===Chinese===
-于是众人都去就寝。面神的封闭式木榻正对着外门，靠近厅堂的下首，榻周围的壁板上挂着众人的兵器与盾牌。那间屋子宽敞漂亮，面神虽心绪激荡，身体却甚是疲惫，头一挨枕便睡着了。但没过多久（他估摸约在午夜过后两个时辰），他便被兵器撞击壁板的哐啷声、与众人之手取下兵器的声响所惊醒；待他完全清醒，又听见有人屋里屋外来回走动，似乎在办些什么事。但他记起那位朋友对他说过的话，便连身子也不朝厅堂那一边转；因为他暗想："这些人多半是亡命之徒、圣地之狼（Wolves of the Holy Places），然而看样子都是好汉，并不粗野无礼，我也没有与他们结仇的由头。我且等到天明罢。只是我觉得，是她把我引到这里来的：究竟为着什么呢？"
+
+于是众人都去就寝。面神的封闭式木榻正对着外门，靠近厅堂的下首，榻周围的壁板上挂着众人的兵器与盾牌。那间屋子宽敞漂亮，面神虽心绪激荡，身体却甚是疲惫，头一挨枕便睡着了。但没过多久（他估摸约在午夜过后两个小时），他便被兵器撞击壁板的哐啷声、与众人之手取下兵器的声响所惊醒；待他完全清醒，又听见有人屋里屋外来回走动，似乎在办些什么事。但他记起那位朋友对他说过的话，便连身子也不朝厅堂那一边转；因为他暗想：「这些人多半是亡命之徒、圣地之狼（Wolves of the Holy Places），然而看样子都是好汉，并不粗野无礼，我也没有与他们结仇的由头。我且等到天明罢。只是我觉得，是她把我引到这里来的：究竟为着什么呢？」
 
 想罢他又睡了过去，不再做梦。待他再次醒来，阳光已满满地照在厅堂的地上。他坐起身侧耳倾听，除了松枝间风的呜咽声、与屋脊四周椋鸟的啁啾声外，什么也听不见；这地方在他感觉中如此荒寂，那种孤独竟使他生出几分惧意来。
 
@@ -1093,7 +1115,7 @@ Grey-eyed she was like her brother; but her hair the colour of red wheat: her li
 She was clad in a white smock, whose hems were broidered with gold wire and precious gems of the Mountains, and over that a gown woven of gold and silver: scarce hath the world such another. On her head was a fillet of gold and gems, and there were wondrous gold rings on her arms: her feet lay bare on the dark grey wolf-skin that was stretched before her.
 
 ===Chinese===
-她同她兄弟一样生着一双灰色的眼睛，头发却是红麦的颜色：嘴唇丰润朱红，下巴圆润，鼻梁秀挺。她的双手与全身都生得极其甜美精巧；然而并非那种"只要工匠巧到极致、便能照样复制出第二件完美造像"的模样，而是如此：凡有幸亲眼目睹她真容的人，便知世上再无与她相仿者；即便有能工巧匠可雕琢出一具毫无瑕疵的身躯，也永远造不出第二个她来。
+她同她兄弟一样生着一双灰色的眼睛，头发却是红麦的颜色：嘴唇丰润朱红，下巴圆润，鼻梁秀挺。她的双手与全身都生得极其甜美精巧；然而并非那种「只要工匠巧到极致、便能照样复制出第二件完美造像」的模样，而是如此：凡有幸亲眼目睹她真容的人，便知世上再无与她相仿者；即便有能工巧匠可雕琢出一具毫无瑕疵的身躯，也永远造不出第二个她来。
 
 她身穿一件白色罩衫，衣边以金线与山中宝石绣成，外罩一件金银织就的长袍：普天之下怕是再找不出第二件。头上束一条嵌宝金发带，臂上戴着奇巧的金钏；那双赤足搁在面前铺着的一张深灰色狼皮上。
 
@@ -1101,7 +1123,7 @@ She was clad in a white smock, whose hems were broidered with gold wire and prec
 She smiled kindly upon his solemn and troubled face, and her voice sounded strangely familiar to him coming from all that loveliness, as she said: “Hail, Face-of-god! here am I left alone, although I deemed last night that I should be gone with the others. Therefore am I fain to show myself to thee in fairer array than yesternight; for though we dwell in the wildwood, from the solace of folk, yet are we not of thralls’ blood. But come now, I bid thee break thy fast and talk with me a little while; and then shalt thou depart in peace.”
 
 ===Chinese===
-她对着他那张凝重而惶惑的脸和蔼地微笑着。在那样一位绝代佳人身上听见她的声音，他竟有一种奇异的熟悉之感。她说道："面神，你好。他们全都走了，只留下我一个人在此，虽然昨夜我还以为我会随众人一同离去。所以我乐意以比昨夜更齐整的装束来见你；因为我们虽然居住在荒林之中、远避人境，却并非奴婢之种。来罢，我请你用些早餐，与我略谈片刻；然后你便可安然离去。"
+她对着他那张凝重而惶惑的脸和蔼地微笑着。在那样一位绝代佳人身上听见她的声音，他竟有一种奇异的熟悉之感。她说道：「面神，你好。他们全都走了，只留下我一个人在此，虽然昨夜我还以为我会随众人一同离去。所以我乐意以比昨夜更齐整的装束来见你；因为我们虽然居住在荒林之中、远避人境，却并非奴婢之种。来罢，我请你用些早餐，与我略谈片刻；然后你便可安然离去。」
 
 ===Original===
 Spake Face-of-god, and his voice trembled as he spake: “What art thou? Last night I deemed at whiles once and again that thou wert of the Gods; and now that I behold thee thus, and it is broad daylight, and of those others is no more to be seen than if they had never lived, I cannot but deem that it is even so, and that thou comest from the City that shall never perish. Now if thou be a goddess, I have nought to pray thee, save to slay me speedily if thou hast a mind for my death. But if thou art a woman—”
@@ -1109,15 +1131,16 @@ Spake Face-of-god, and his voice trembled as he spake: “What art thou? Last ni
 She broke in: “Gold-mane, stay thy prayer and hold thy peace for this time, lest thou repent when repentance availeth not. And this I say because I am none of the Gods nor akin to them, save far off through the generations, as art thou also, and all men of goodly kindred. Now I bid thee eat thy meat, since ’tis ill talking betwixt a full man and a fasting; and I have dight it myself with mine own hands; for Bow-may and the Wood-mother went away with the rest three hours before dawn. Come sit and eat as thou hast a hardy heart; as forsooth thou shouldest do if I were a very goddess. Take heed, friend, lest I take thee for some damsel of the lower Dale arrayed in Earl’s garments.”
 
 ===Chinese===
-面神开口了，说话时声音发颤："你究竟是什么人？昨夜我曾一而再、再而三地觉得你是神祇之属；如今我这样看着你，又分明是大白天，那些旁人则消失得一干二净，仿佛从未存在过一般，我不能不认定事情正是如此——你乃是从那座永不倾覆之城来的。你若真是女神，我别无所求，只求你若要取我性命，便快快杀了我。但你若是一个女子——"
 
-她打断他道："金鬃，且住，收回你的祷告，这一回先别作声，免得日后追悔却已不及。我这般说，是因为我并非诸神之一，也非神族近亲，不过是隔着无数世代、才与神有那一点远的渊源罢了——你也一样，一切出身高贵的良家男子都是如此。我劝你吃你的饭罢，一人空腹、一人饱腹地说话，总是不妥；这饭菜是我亲手为你备下的，因为弓娘（Bow-may）与林母（the Wood-mother）已于黎明前三个时辰随众人一同离去。来，坐下吃罢，要拿出一条硬汉的心肠来；便是我真是一位女神，你也理当如此。当心啊，朋友，免得我把你当作下谷来的哪位小娘子，穿戴着伯爵的衣裳。"
+面神开口了，说话时声音发颤：「你究竟是什么人？昨夜我曾一而再、再而三地觉得你是神祇之属；如今我这样看着你，又分明是大白天，那些旁人则消失得一干二净，仿佛从未存在过一般，我不能不认定事情正是如此——你乃是从那座永不倾覆之城来的。你若真是女神，我别无所求，只求你若要取我性命，便快快杀了我。但你若是一个女子——」
+
+她打断他道：「金鬃，且住，收回你的祷告，这一回先别作声，免得日后追悔却已不及。我这般说，是因为我并非诸神之一，也非神族近亲，不过是隔着无数世代、才与神有那一点远的渊源罢了——你也一样，一切出身高贵的良家男子都是如此。我劝你吃你的饭罢，一人空腹、一人饱腹地说话，总是不妥；这饭菜是我亲手为你备下的，因为弓娥（Bow-may）与林母（the Wood-mother）已于黎明前三个小时随众人一同离去。来，坐下吃罢，要拿出一条硬汉的心肠来；便是我真是一位女神，你也理当如此。当心啊，朋友，免得我把你当作下谷来的哪位小娘子，穿戴着伯爵的衣裳。」
 
 ===Original===
 She laughed therewith, and leaned toward him and put forth her hand to him, and he took it and caressed it; and the exceeding beauty of her body and of the raiment which was as it were a part of her and her loveliness, made her laughter and her friendly words strange to him, as if one did not belong to the other; as in a dream it might be. Nevertheless he did as she bade him, and sat at the board and ate, while she leaned forward on the arm of her chair and spake to him in friendly wise. And he wondered as she spake that she knew so much of him and his: and he kept saying to himself: “She drew me hither; wherefore did she so?”
 
 ===Chinese===
-她说着笑了起来，向他探过身去，伸出手给他。他接过她的手轻轻抚弄。她身上那种惊人之美，连同那仿佛与她本人及她的可爱融为一体的衣裳，使她的笑语与亲切的话语在他听来都显得奇异，仿佛一头与另一头并不相称；如同梦中光景一般。然而他还是照她的吩咐做了，在桌前坐下进食，她则俯身在椅臂上，以友善之态同他说话。她说话时他很惊讶，她对他和他的家人竟知道得这么多；他不停地在心里念叨："是她把我引到这儿来的；她为什么要这样呢？"
+她说着笑了起来，向他探过身去，伸出手给他。他接过她的手轻轻抚弄。她身上那种惊人之美，连同那仿佛与她本人及她的可爱融为一体的衣裳，使她的笑语与亲切的话语在他听来都显得奇异，仿佛一头与另一头并不相称；如同梦中光景一般。然而他还是照她的吩咐做了，在桌前坐下进食，她则俯身在椅臂上，以友善之态同他说话。她说话时他很惊讶，她对他和他的家人竟知道得这么多；他不停地在心里念叨：「是她把我引到这儿来的；她为什么要这样呢？」
 
 ===Original===
 But she said: “Gold-mane, how fareth thy father the Alderman? is he as good a wright as ever?”
@@ -1133,17 +1156,17 @@ She said: “Thou wert wise to naysay that offer; thou shalt have enough to do i
 “Art thou foresighted?” said he.
 
 ===Chinese===
-她却问："金鬃，你父亲长老可好？他还是像从前那样，是一位好匠人么？"
+她却问：「金鬃，你父亲长老可好？他还是像从前那样，是一位好匠人么？」
 
 他告诉她：是的，他的铁锤总在铁上、铜上、金上敲个不停，堡谷里再没有哪个匠人比他更巧了。
 
-她道："他没劝你去各处城邦走走，见识见识外面的世界么？"
+她道：「他没劝你去各处城邦走走，见识见识外面的世界么？」
 
-"劝过。"他说。
+「劝过。」他说。
 
-她道："你回绝了，倒也明智；不出十二个月，你在堡谷之内、堡谷四周，便有的是事要做。"
+她道：「你回绝了，倒也明智；不出十二个月，你在堡谷之内、堡谷四周，便有的是事要做。」
 
-"你能未卜先知？"他问。
+「你能未卜先知？」他问。
 
 ===Original===
 “Folk have called me so,” she said, “but I wot not. But thy brother Hall-face, how fareth he?”
@@ -1155,13 +1178,13 @@ She said: “Thou wert wise to naysay that offer; thou shalt have enough to do i
 “Nay,” he said, “I know not that, but I know that he loveth as, and above all me and my father.”
 
 ===Chinese===
-"世人有这般说过，"她答道，"可我自己也不甚了然。但你兄弟厅面可好？"
+「世人有这般说过，」她答道，「可我自己也不甚了然。但你兄弟厅面可好？」
 
-"很好，"他说，"依我看，若时世相须，他必是我家的宝剑、堡谷的勇士。"
+「很好，」他说，「依我看，若时世相须，他必是我家的宝剑、堡谷的勇士。」
 
-"那石面呢，那位严峻的古稀老人，"她道，"他可仍只爱谷中之民，而仇视一切他族么？"
+「那石面呢，那位严峻的古稀老人，」她道，「他可仍只爱谷中之民，而仇视一切他族么？」
 
-"不然，"他说，"这我可不清楚；我只知他爱谷民之心一如既往，而其中最爱的，便是我和我父亲。"
+「不然，」他说，「这我可不清楚；我只知他爱谷民之心一如既往，而其中最爱的，便是我和我父亲。」
 
 ===Original===
 Again she spake: “How fareth the Bride, the fair maid to whom thou art affianced?”
@@ -1173,11 +1196,11 @@ As she spake, it was to him as if his heart was stricken cold; but he put a forc
 The Friend looked at him steadily and spake no word, but a red flush mounted to her cheeks and brow and changed her face; and he marvelled thereat; for still he misdoubted that she was a Goddess. But it passed away in a moment, and she smiled and said:
 
 ===Chinese===
-她又问："那新娘呢——你那位已许聘的美丽未婚妻，她可好？"
+她又问：「那新娘呢——你那位已许聘的美丽未婚妻，她可好？」
 
 她说话之时，他只觉心口像被冰水击中；但他强自按捺，既不脸红，也不脸白，神色丝毫不变，于是答道：
 
-"前天傍晚她还很好。"随即他想起她是谁，想起她的美貌与才德，便强逼着自己说："她一日比一日更美；天底下没有一个男子、一个女子不爱她；便是田野里、栏圈里的牲畜，也都爱她。"
+「前天傍晚她还很好。」随即他想起她是谁，想起她的美貌与才德，便强逼着自己说：「她一日比一日更美；天底下没有一个男子、一个女子不爱她；便是田野里、栏圈里的牲畜，也都爱她。」
 
 那位朋友定定地看着他，一言不发，一抹红晕却涌上她的双颊与额头，变了她的脸色。他对此深感诧异，因为他心中仍怀疑她是一位女神。但这红晕一闪即逝，她微笑道：
 
@@ -1185,7 +1208,7 @@ The Friend looked at him steadily and spake no word, but a red flush mounted to 
 “Guest, thou seemest to wonder that I know concerning thee and the Dale and thy kindred. But now shalt thou wot that I have been in the Dale once and again, and my brother oftener still; and that I have seen thee before yesterday.”
 
 ===Chinese===
-"客人，你似乎奇怪我怎会知道你、知道堡谷、知道你的亲族。但如今你该知道，我不止一次到过堡谷，我兄弟去的次数更多；而且早在昨天以前，我便见过你了。"
+「客人，你似乎奇怪我怎会知道你、知道堡谷、知道你的亲族。但如今你该知道，我不止一次到过堡谷，我兄弟去的次数更多；而且早在昨天以前，我便见过你了。」
 
 ===Original===
 “That is marvellous,” quoth he, “for sure am I that I have not seen thee.”
@@ -1197,13 +1220,13 @@ The Friend looked at him steadily and spake no word, but a red flush mounted to 
 “Yea, in a fashion,” she said. “Hearken! dost thou perchance remember a day of last summer when there was a market holden in Burgstead; and there stood in the way over against the House of the Face a tall old carle who was trucking deer-skins for diverse gear; and with him was a queen, tall and dark-skinned, somewhat well-liking, her hair bound up in a white coif so that none of it could be seen; by the token that she had a large stone of mountain blue set in silver stuck in the said coif?”
 
 ===Chinese===
-"这就奇了，"他说，"因为我敢肯定，我从未见过你。"
+「这就奇了，」他说，「因为我敢肯定，我从未见过你。」
 
-"可是你确实见过我，"她道，"只是不像我现在这般模样罢了。"说着又对他亲切地笑了笑。
+「可是你确实见过我，」她道，「只是不像我现在这般模样罢了。」说着又对他亲切地笑了笑。
 
-"这是怎么回事？"他问，"你是换形者么？"
+「这是怎么回事？」他问，「你是换形者么？」
 
-"可算是罢，不过是其中一种而已。"她道，"你听着！你可还记得去年夏天堡镇逢集的那一日？面神之宅对面的路上，站着一个高大的老汉，正拿鹿皮换各样物件；他身边有一位贵妇模样的妇人，身材高挑、肤色黝黑，略略丰腴，头发包在一条白头巾里，一根也露不出来——凭一个记号便可认出她来：那条头巾上，别着一颗大颗的镶银山蓝宝石。"
+「可算是罢，不过是其中一种而已。」她道，「你听着！你可还记得去年夏天堡镇逢集的那一日？面神之宅对面的路上，站着一个高大的老汉，正拿鹿皮换各样物件；他身边有一位贵妇模样的妇人，身材高挑、肤色黝黑，略略丰腴，头发包在一条白头巾里，一根也露不出来——凭一个记号便可认出她来：那条头巾上，别着一颗大颗的镶银山蓝宝石。」
 
 ===Original===
 As she spoke she set her hand to her bosom and drew something from it, and held forth her hand to Gold-mane, and lo amidst the palm the great blue stone set in silver.
@@ -1213,13 +1236,13 @@ As she spoke she set her hand to her bosom and drew something from it, and held 
 ===Chinese===
 她一边说，一边伸手入怀，从怀中取出一件物事，朝金鬃伸出手来——只见她掌心之中，正是那颗大颗镶银的山蓝宝石。
 
-"这事简直如梦一般，"面神道，"这两个人我记得清清楚楚，后来所发生的事，我也记得。"
+「这事简直如梦一般，」面神道，「这两个人我记得清清楚楚，后来所发生的事，我也记得。」
 
 ===Original===
 She said: “I will tell thee that. There came a man of the Shepherd-Folk, drunk or foolish, or both, who began to chaffer with the big carle; but ever on the queen were his eyes set, and presently he put forth his hand to her to clip her, whereon the big carle hove up his fist and smote him, so that he fell to earth noseling. Then ran the folk together to hale off the stranger and help the shepherd, and it was like that the stranger should be mishandled. Then there thrust through the press a young man with yellow hair and grey eyes, who cried out, ‘Fellows, let be! The stranger had the right of it; this is no matter to make a quarrel or a court case of. Let the market go on! This man and maid are true folk.’ So when the folk heard the young man and his bidding, they forebore and let the carle and the queen be, and the shepherd went his ways little hurt. Now then, who was this young man?”
 
 ===Chinese===
-她道："我这就告诉你。来了一个牧羊之民的男人，醉了也罢、蠢了也罢，或者二者兼有，开始同那大汉讨价还价；可他一双眼睛一刻不离地盯着那贵妇，不久便伸出手去要搂抱她。那大汉便抡起拳头一拳打去，打得他嘴啃泥一般摔倒在地。于是众人围拢上来，要拖走那外乡人、扶起那牧人，看样子那外乡人免不了要挨一顿好打。这时一个黄头发灰眼睛的年轻人挤过人群，高声喊道：'伙计们，住手！外乡人理直气壮；这点事，犯不着打架，也犯不着闹到堂上去。让集市照常进行罢！这一男一女，都是正经人。'众人听了那年轻人的话与他这一番劝导，便住了手，不再为难那大汉与贵妇；那牧人也只受了点轻伤，自去了。那么请问，这个年轻人是谁？"
+她道：「我这就告诉你。来了一个牧羊之民的男人，醉了也罢、蠢了也罢，或者二者兼有，开始同那大汉讨价还价；可他一双眼睛一刻不离地盯着那贵妇，不久便伸出手去要搂抱她。那大汉便抡起拳头一拳打去，打得他嘴啃泥一般摔倒在地。于是众人围拢上来，要拖走那外乡人、扶起那牧人，看样子那外乡人免不了要挨一顿好打。这时一个黄头发灰眼睛的年轻人挤过人群，高声喊道：'伙计们，住手！外乡人理直气壮；这点事，犯不着打架，也犯不着闹到堂上去。让集市照常进行罢！这一男一女，都是正经人。'众人听了那年轻人的话与他这一番劝导，便住了手，不再为难那大汉与贵妇；那牧人也只受了点轻伤，自去了。那么请问，这个年轻人是谁？」
 
 ===Original===
 Quoth Gold-mane: “It was even I, and meseemeth it was no great deed to do.”
@@ -1227,9 +1250,9 @@ Quoth Gold-mane: “It was even I, and meseemeth it was no great deed to do.”
 “Yea,” she said, “and the big carle was my brother, and the tall queen, it was myself.”
 
 ===Chinese===
-金鬃道："正是我。我看这也不是什么了不起的事。"
+金鬃道：「正是我。我看这也不是什么了不起的事。」
 
-"是了，"她道，"那大汉便是我兄弟，那位高挑的贵妇，就是我自己。"
+「是了，」她道，「那大汉便是我兄弟，那位高挑的贵妇，就是我自己。」
 
 ===Original===
 “How then,” said he, “for she was as dark-skinned as a dwarf, and thou so bright and fair?”
@@ -1237,9 +1260,9 @@ Quoth Gold-mane: “It was even I, and meseemeth it was no great deed to do.”
 She said: “Well, if the woods are good for nothing else, yet are they good for the growing of herbs, and I know the craft of simpling; and with one of these herbs had I stained my skin and my brother’s also. And it showed the darker beneath the white coif.”
 
 ===Chinese===
-"那怎么可能，"他说，"她肤色黑得像个矮人，你却如此明艳白皙？"
+「那怎么可能，」他说，「她肤色黑得像个矮人，你却如此明艳白皙？」
 
-她道："这个嘛，林子就算别的好处没有，倒长得出好草药来，我懂得采药的本领；我便用其中一种草药，把自己的皮肤染了色，连我兄弟的也一并染了。那肤色衬在白头巾之下，便显得更黑了。"
+她道：「这个嘛，林子就算别的好处没有，倒长得出好草药来，我懂得采药的本领；我便用其中一种草药，把自己的皮肤染了色，连我兄弟的也一并染了。那肤色衬在白头巾之下，便显得更黑了。」
 
 ===Original===
 “Yea,” said he, “but why must ye needs fare in feigned shapes? Ye would have been welcome guests in the Dale howsoever ye had come.”
@@ -1247,9 +1270,9 @@ She said: “Well, if the woods are good for nothing else, yet are they good for
 “I may not tell thee hereof as now,” said she.
 
 ===Chinese===
-"是了，"他说，"可你们又何必乔装打扮前来呢？无论以何种模样，你们在堡谷都会是受欢迎的客人。"
+「是了，」他说，「可你们又何必乔装打扮前来呢？无论以何种模样，你们在堡谷都会是受欢迎的客人。」
 
-"此事我此刻还不能告诉你。"她道。
+「此事我此刻还不能告诉你。」她道。
 
 ===Original===
 Said Gold-mane: “Yet thou mayst belike tell me wherefore was that thy brother desired to slay me yesterday, if he knew me, who I was.”
@@ -1257,9 +1280,9 @@ Said Gold-mane: “Yet thou mayst belike tell me wherefore was that thy brother 
 “Gold-mane,” she said, “thou art not slain, so little story need be made of that: for the rest, belike he knew thee not at that moment. So it falls with us, that we look to see foes rather than friends in the wildwoods. Many uncouth things are therein. Moreover, I must tell thee of my brother that whiles he is as the stalled bull late let loose, and nothing is good to him save battle and onset; and then is he blind and knows not friend from foe.”
 
 ===Chinese===
-金鬃道："不过你或许可以告诉我，令兄昨日既要杀我，他若认得我是谁，却又所为何来？"
+金鬃道：「不过你或许可以告诉我，令兄昨日既要杀我，他若认得我是谁，却又所为何来？」
 
-"金鬃，"她道，"你并未被杀，这点事便不必多提了；至于其余，他当时多半没认出你来。我们在荒林中谋生，便是如此——宁可把人当作仇敌，也不敢把人当作朋友。林中怪事多得很。此外，我还须替我兄弟说一句：他有时就像一头久关栏中、刚被放出来的牡牛，唯有厮杀冲杀才合他的意；那时他便瞎了眼，认不清敌友了。"
+「金鬃，」她道，「你并未被杀，这点事便不必多提了；至于其余，他当时多半没认出你来。我们在荒林中谋生，便是如此——宁可把人当作仇敌，也不敢把人当作朋友。林中怪事多得很。此外，我还须替我兄弟说一句：他有时就像一头久关栏中、刚被放出来的牡牛，唯有厮杀冲杀才合他的意；那时他便瞎了眼，认不清敌友了。」
 
 ===Original===
 Said Face-of-god: “Thou hast asked of me and mine; wilt thou not tell me of thee and thine?”
@@ -1269,11 +1292,11 @@ Said Face-of-god: “Thou hast asked of me and mine; wilt thou not tell me of th
 He said: “I know not; I was seeking something, but I knew not what—meseemeth that now I have found it.”
 
 ===Chinese===
-面神道："你问了我、问了我家中之人；你可愿把你自己、你家中之人，也说与我听听？"
+面神道：「你问了我、问了我家中之人；你可愿把你自己、你家中之人，也说与我听听？」
 
-"不，"她道，"此刻不能；你须得上路了。你撞见我们之前，是要往何处去？"
+「不，」她道，「此刻不能；你须得上路了。你撞见我们之前，是要往何处去？」
 
-他说："我不知道；我在找寻一样东西，却不知是什么——如今看来，我已找到了。"
+他说：「我不知道；我在找寻一样东西，却不知是什么——如今看来，我已找到了。」
 
 ===Original===
 “Art thou for the great mountains seeking gems?” she said. “Yet go not thither today: for who knoweth what thou shalt meet there that shall be thy foe?”
@@ -1283,9 +1306,9 @@ He said: “Nay, nay; I have nought to do but to abide here as long as I may, lo
 Her eyes were upon his, but yet she did not seem to see him, and for a while she answered not; and still he wondered that mere words should come from so fair a thing; for whether she moved foot, or hand, or knee, or turned this way or that, each time she stirred it was a caress to his very heart.
 
 ===Chinese===
-"你是要上大山里去找宝石么？"她问。"只是今日别往那里去：谁知你会碰上什么东西，竟会是你对头的？"
+「你是要上大山里去找宝石么？」她问。「只是今日别往那里去：谁知你会碰上什么东西，竟会是你对头的？」
 
-他说："不，不；我别无他事，只想尽可能久地留在这里，看着你，听你的声音。"
+他说：「不，不；我别无他事，只想尽可能久地留在这里，看着你，听你的声音。」
 
 她的双眼望着他的双眼，却又仿佛没看见他，有一会儿她没有作答；他始终惊奇，如此美丽的一件造物，竟会吐出寻常的话语来；因为她无论动一动脚、动一动手、动一动膝盖，或转向这一边、那一边，每一次动作，都仿佛是对他心底的抚慰。
 
@@ -1295,9 +1318,9 @@ He spake again: “May I not abide here a while? What scathe may be in that?”
 “It is not so,” she said; “thou must depart, and that straightway: lo, there lieth thy spear which the Wood-mother hath brought in from the waste. Take thy gear to thee and wend thy ways. Have patience! I will lead thee to the place where we first met and there give thee farewell.”
 
 ===Chinese===
-他又道："我不能在此再盘桓片刻么？这能有什么妨害？"
+他又道：「我不能在此再盘桓片刻么？这能有什么妨害？」
 
-"不行，"她道，"你必须离去，而且要立刻就走：瞧，那儿放着你的那杆长矛，是林母从荒野里替你带回来的。收拾好你的物件上路罢。耐着性子！我会带你到我们初次相遇之处，在那里与你作别。"
+「不行，」她道，「你必须离去，而且要立刻就走：瞧，那儿放着你的那杆长矛，是林母从荒野里替你带回来的。收拾好你的物件上路罢。耐着性子！我会带你到我们初次相遇之处，在那里与你作别。」
 
 ===Original===
 Therewith she arose and he also perforce, and when they came to the doorway she stepped across the threshold and then turned back and gave him her hand and so led him forth, the sun flashing back from her golden raiment. Together they went over the short grey grass of that hillside till they came to the place where he had arisen from that wrestle with her brother. There she stayed him and said:
@@ -1313,17 +1336,17 @@ But his heart failed him and he faltered in his speech as he said:
 “When shall I see thee again? Wilt thou slay me if I seek to thee hither once more?”
 
 ===Chinese===
-"就是此地了；我们须在此分别。"
+「就是此地了；我们须在此分别。」
 
 他却壮不起胆气，说话也发起结来：
 
-"我何时才能再见到你？若我再寻到这里来找你，你会杀了我么？"
+「我何时才能再见到你？若我再寻到这里来找你，你会杀了我么？」
 
 ===Original===
 “Hearken,” she said, “autumn is now a-dying into winter: let winter and its snows go past: nor seek to me hither; for me thou should’st not find, but thy death thou mightest well fall in with; and I would not that thou shouldest die. When winter is gone, and spring is on the land, if thou hast not forgotten us thou shalt meet us again. Yet shalt thou go further than this Woodland Hall. In Shadowy Vale shalt thou seek to me then, and there will I talk with thee.”
 
 ===Chinese===
-"你听着，"她道，"如今秋将尽、冬将至：你且让冬日与其冰雪自行过去：莫要到这里来寻我；你来寻我也寻我不着，倒很可能撞上你自己的死期；我可不愿你死。待冬天过去、春天来到大地之上，你若没有忘了我们，自会与我们再见。只是那时你要走得比这处林中之堂更远。到时你当往幽谷（Shadowy Vale）来寻我，我会在那里与你说话。"
+「你听着，」她道，「如今秋将尽、冬将至：你且让冬日与其冰雪自行过去：莫要到这里来寻我；你来寻我也寻我不着，倒很可能撞上你自己的死期；我可不愿你死。待冬天过去、春天来到大地之上，你若没有忘了我们，自会与我们再见。只是那时你要走得比这处林中之堂更远。到时你当往幽谷（Shadowy Vale）来寻我，我会在那里与你说话。」
 
 ===Original===
 “And where,” said he, “is Shadowy Vale? for thereof have I never heard tell.”
@@ -1337,15 +1360,15 @@ She said: “If thou listest to babble concerning what hath befallen thee on the
 “Why should I say any word thereof?” said he. “Dost thou not know the sweetness of such a tale untold?”
 
 ===Chinese===
-"可是，"他说，"幽谷在何处？我从未听人说起过。"
+「可是，」他说，「幽谷在何处？我从未听人说起过。」
 
-她道："那信物到了你手中，自会告诉你幽谷之所在、与通往之路。金鬃，你是个多嘴的人么？"
+她道：「那信物到了你手中，自会告诉你幽谷之所在、与通往之路。金鬃，你是个多嘴的人么？」
 
-他说："我至今未曾因多嘴得过什么奖赏。"
+他说：「我至今未曾因多嘴得过什么奖赏。」
 
-她道："你若爱把山上这番遭遇拿去说嘴，只管去说，但只许后悔一次——也就是说，懊悔一辈子。"
+她道：「你若爱把山上这番遭遇拿去说嘴，只管去说，但只许后悔一次——也就是说，懊悔一辈子。」
 
-"我为何要对人提起半个字？"他说，"你难道不知，这样一段事，不说出来，才最有甘味么？"
+「我为何要对人提起半个字？」他说，「你难道不知，这样一段事，不说出来，才最有甘味么？」
 
 ===Original===
 He spake as one who is somewhat wrathful, and she answered humbly and kindly:
@@ -1355,7 +1378,7 @@ He spake as one who is somewhat wrathful, and she answered humbly and kindly:
 ===Chinese===
 他说这话时带着几分恼意。她却谦和而亲切地回答：
 
-"这样便好。你且等那引你去幽谷的信物罢。就此别过了。"
+「这样便好。你且等那引你去幽谷的信物罢。就此别过了。」
 
 ===Original===
 She drew her hand from his, and turned and went her ways swiftly to the house: he could not choose but gaze on her as she went glittering-bright and fair in that grey place of the mountains, till the dark doorway swallowed up her beauty. Then he turned away and took the path through the pinewoods, muttering to himself as he went:
@@ -1365,7 +1388,7 @@ She drew her hand from his, and turned and went her ways swiftly to the house: h
 ===Chinese===
 她从他的掌中抽回手，转身快步朝屋子走去。在这灰蒙蒙的山间之地，她浑身光彩夺目、明艳动人，他不由自主地目送她，直到那幽暗的门口将她那一份美丽吞没。然后他转过身，踏上穿过松林的小径，一边走一边自言自语：
 
-"我如今做了什么事，是以前不曾做过的？今日的我，与昨日的我，究竟有何不同？"
+「我如今做了什么事，是以前不曾做过的？今日的我，与昨日的我，究竟有何不同？」
 
 ## VIII Face-of-God Cometh Home Again to Burgstead / 八 面神重归堡镇
 
@@ -1391,15 +1414,16 @@ Said Face-of-god: "Foster-father, sooth it is that I have been to the wood, but 
 Said Gold-mane: "I worship nought save the Gods and the Fathers. Nor saw I in the wood any such as thou sayest."
 
 ===Chinese===
+
 石面留心到金鬃这一身华服——他平日并不穿这等衣裳，唯有节庆大日理当穿着之时方才一著。于是老人含笑说道：
 
-"自林中归来，欢迎欢迎！可这是怎么一回事？你在那边成了亲么，还是有谁封你作了伯爵与国王？"
+「自林中归来，欢迎欢迎！可这是怎么一回事？你在那边成了亲么，还是有谁封你作了伯爵与国王？」
 
-面神道："义父，我确是去了林中，但在那边并未遇见什么比我更险恶之人。至于这身衣裳嘛，总须拿出来晾一晾，免为蠹虫所蛀。况且我亦疲倦，这件长袍于我轻便舒适。再者，我盼着新娘今夜再来此间，愿以一身华服博她一欢。"
+面神道：「养父，我确是去了林中，但在那边并未遇见什么比我更险恶之人。至于这身衣裳嘛，总须拿出来晾一晾，免为蠹虫所蛀。况且我亦疲倦，这件长袍于我轻便舒适。再者，我盼着新娘今夜再来此间，愿以一身华服博她一欢。」
 
-"不然，"石面道，"你莫非在林中遇见了什么女子，衣饰如同神像一般？她岂不是命你今夜如此供奉她么？盖因我深知林中确有这等精怪，而此乃其惯技。"
+「不然，」石面道，「你莫非在林中遇见了什么女子，衣饰如同神像一般？她岂不是命你今夜如此供奉她么？盖因我深知林中确有这等精怪，而此乃其惯技。」
 
-金鬃道："我所崇奉者，唯诸神与列祖而已。林中亦未见你所言那等人物。"
+金鬃道：「我所崇奉者，唯诸神与列祖而已。林中亦未见你所言那等人物。」
 
 ===Original===
 Therewith Stone-face shook his head; but after a while he said:
@@ -1415,17 +1439,18 @@ Therewith Stone-face shook his head; but after a while he said:
 Then Stone-face shook his head again, and looked on him long, and muttered: "To the wood wilt thou go tomorrow or next day; or some day when doomed is thine undoing."
 
 ===Chinese===
+
 说罢石面摇了摇头；过一会儿又道：
 
-"你明日还要去林中么？"
+「你明日还要去林中么？」
 
-"不去，"金鬃怒道，双眉紧皱。
+「不去，」金鬃怒道，双眉紧皱。
 
-"明日之后那一日，"石面道，"便是我们盼望西土商人（Westland merchants）到来之日：说到底，待他们初雪降前启程归去之时，你难道不与他们一同离此而去么？"
+「明日之后那一日，」石面道，「便是我们盼望西土商人（Westland merchants）到来之日：说到底，待他们初雪降前启程归去之时，你难道不与他们一同离此而去么？」
 
-"不，"他道，"我无意于此，义父；休要再怂恿我。"
+「不，」他道，「我无意于此，养父；休要再怂恿我。」
 
-于是石面又摇了摇头，久久凝视着他，喃喃道："明日也好，后日也好，你总要再去林中；要不然，便是你劫数已到的那一日。"
+于是石面又摇了摇头，久久凝视着他，喃喃道：「明日也好，后日也好，你总要再去林中；要不然，便是你劫数已到的那一日。」
 
 ===Original===
 Therewith entered the service and torches, and presently after came the Alderman with Hall-face; and Iron-face greeted his son and said to him: "Thou hast not hit the time to do on thy gay raiment, for the Bride will not be here tonight; she bideth still at the Feast at the Apple-tree House: or wilt thou be there, son?"
@@ -1439,13 +1464,13 @@ But Face-of-god answered without any haste or heat: "Nay, father, it may not be:
 And in good sooth, though he was a young man and loved mirth and the ways of his own will, he was a stalwarth workman, and few could mow a match with him in the hay-month and win it; or fell trees as certainly and swiftly, or drive as straight and clean a furrow through the stiff land of the lower Dale; and in other matters also was he deft and sturdy.
 
 ===Chinese===
-正说间，仆役执火炬鱼贯而入，俄顷长老偕厅面亦至；铁面问候其子，对他说道："你这身华服穿得不是时候，新娘今夜不来此间；她尚在苹果树之宅（the Apple-tree House）的宴席上未散：儿啊，你莫非也要去那边么？"
+正说间，仆役执火炬鱼贯而入，俄顷长老偕厅面亦至；铁面问候其子，对他说道：「你这身华服穿得不是时候，新娘今夜不来此间；她尚在苹果树之宅（the Apple-tree House）的宴席上未散：儿啊，你莫非也要去那边么？」
 
-"不去，"面神道，"我太过疲倦。至于我这身衣裳，倒也无妨；这是为你的体面，也是为家族名声的体面。"
+「不去，」面神道，「我太过疲倦。至于我这身衣裳，倒也无妨；这是为你的体面，也是为家族名声的体面。」
 
-于是众人入席。铁面又问其子近来行止，问他是否当真下定决心不下平原、不入诸城："盖因，"他说，"明日之后那一日商人便到此地，若长老之子肯做他们归程的同路人，于他们实乃天大的喜讯。"
+于是众人入席。铁面又问其子近来行止，问他是否当真下定决心不下平原、不入诸城：「盖因，」他说，「明日之后那一日商人便到此地，若长老之子肯做他们归程的同路人，于他们实乃天大的喜讯。」
 
-面神却不慌不忙、不愠不怒地答道："父亲，不可如此：你放心，你将看到我有心于堡谷之中劳作、安居。"
+面神却不慌不忙、不愠不怒地答道：「父亲，不可如此：你放心，你将看到我有心于堡谷之中劳作、安居。」
 
 且说句实在话，他虽年少之人、性好游乐任性，却是一把干活的好手：割草之月能与他比试镰刀而取胜者寥寥无几；伐木亦少有人能如他那般稳当利落；在堡谷下端那片硬土上犁田，也少有人能如他那般犁出又直又净的沟垄；至于旁的活计，他亦无一不巧、无一不强健。
 
@@ -1457,7 +1482,7 @@ Next morning Face-of-god dight himself for work, and took his axe; for his broth
 
 ===Chinese===
 次晨，面神（Face-of-god）整束衣装、预备作务，手提一斧；盖其弟厅面（Hall-face）已邀他同下紫杉林中砍伐材木，因众人之中唯他最谙何处可径直寻得最易剖作弓背之材段；而那林中伐木之权，本属长老（the Alderman）所有。于是兄弟二人自面神之宅（the House of the Face）出门而行，然方至城门，却见新娘（the Bride）已在那里相候，并已为一头驴子备好驮鞍，专为装载紫杉材段。盖因厅面对她言及，自己与金鬃（Gold-mane）或将入林伐木，她便觉当与此行同往，一如往昔常有之事。两人相见，新娘依平素之礼迎面神而吻之；面神凝目视她，见她何其姝丽，那双望着他的眼眸何其温存恳切，唇分之际，整张脸庞皆盈满对他的切切之情。他心下便自颓然——盖已知自己已不复如她爱己一般爱她——遂暗自思忖：
-"但愿她是我们至亲骨肉！但愿我曾有一妹，而此妹即是她！"
+「但愿她是我们至亲骨肉！但愿我曾有一妹，而此妹即是她！」
 
 ===Original===
 So the three went along the highway down the Dale, and Hall-face and the Bride talked merrily together and laughed, for she was happy, since she knew that Gold-mane had been to the wood and was back safe and much as he had been before. So indeed it seemed of him; for though at first he was moody and of few words, yet presently he cursed himself for a mar-sport, and so fell into the talk, and enforced himself to be merry; and soon he was so indeed; for he thought: "She drew me thither: she hath a deed for me to do. I shall do the deed and have my reward. Soon will the spring-tide be here, and I shall be a young man yet when it comes."
@@ -1465,9 +1490,10 @@ So the three went along the highway down the Dale, and Hall-face and the Bride t
 So came they to the place where he had met the three maidens yesterday; there they also turned from the highway; and as they went down the bent, Gold-mane could not but turn his eyes on the beauty of the Bride and the lovely ways of her body: but presently he remembered all that had betid, and turned away again as one who is noting what it behoves him not to note. And he said to himself: "Where art thou, Gold-mane? Whose art thou? Yea, even if that had been but a dream that I have dreamed, yet would that this fair woman were my sister!"
 
 ===Chinese===
-三人便沿大路下行入谷，厅面与新娘一路笑语欢谈；她心下甚乐，因知金鬃曾入林中、今已安然归来，状貌仍与从前无甚异样。他看起来也确是如此；盖虽初时闷闷不乐、寡言少语，然旋即自骂败兴，遂加入谈笑，勉力作欢；不一时，竟也真个欢畅起来；因他心想："是她将我引至彼处：她有一桩功业要我去做。我当为此功业、得其酬报。春汛将至，待它来时，我仍是一少年郎。"
 
-于是他们来到他昨日遇见那三位少女之处；三人亦于此离了大路；下坡之时，金鬃忍不住将目光投向新娘之美貌，及她身姿举止之可爱处：然旋即忆起所发生的一切，便又移开目光，一如那留意了不该留意之物之人。他暗自道："金鬃，你在何处？你又是何人之人？是了，纵然我所历者不过是一场梦，我仍愿这位佳丽是我的姊妹！"
+三人便沿大路下行入谷，厅面与新娘一路笑语欢谈；她心下甚乐，因知金鬃曾入林中、今已安然归来，状貌仍与从前无甚异样。他看起来也确是如此；盖虽初时闷闷不乐、寡言少语，然旋即自骂败兴，遂加入谈笑，勉力作欢；不一时，竟也真个欢畅起来；因他心想：「是她将我引至彼处：她有一桩功业要我去做。我当为此功业、得其酬报。春时将至，待它来时，我仍是一少年郎。」
+
+于是他们来到他昨日遇见那三位少女之处；三人亦于此离了大路；下坡之时，金鬃忍不住将目光投向新娘之美貌，及她身姿举止之可爱处：然旋即忆起所发生的一切，便又移开目光，一如那留意了不该留意之物之人。他暗自道：「金鬃，你在何处？你又是何人之人？是了，纵然我所历者不过是一场梦，我仍愿这位佳丽是我的姊妹！」
 
 ===Original===
 So came they to the Yew-wood, and the brethren fell to work, and the Bride with them, for she was deft with the axe and strong withal. But at midday they rested on the green slope without the Yew-wood; and they ate bread and flesh and onions and apples, and drank red wine of the Dale. And while they were resting after their meat, the Bride sang to them, and her song was a lay of time past; and here ye have somewhat of it:
@@ -1572,6 +1598,7 @@ So came they to the Yew-wood, and the brethren fell to work, and the Bride with 
  For wise are we, though the world be wide.
 
 ===Chinese===
+
 于是他们来到紫杉林，兄弟二人便动手做工，新娘亦与他们同作，盖她用斧精熟、气力又壮。至正午，三人在紫杉林外青草坡上歇息；吃的是面包、肉食、葱头与苹果，饮的是谷中所酿之红酒。饭毕歇息之际，新娘为他们唱歌，所唱乃一曲往古之歌；此处姑录其略：
 
 > 越彼山阿越彼谷，
@@ -1581,43 +1608,43 @@ So came they to the Yew-wood, and the brethren fell to work, and the Bride with 
 
 > 前行先遇甲士群，
 > 铁衣自顶覆至踵：
-> "为我言说新祸殃，
-> 山根之下聚何军？"
+> 「为我言说新祸殃，
+> 山根之下聚何军？「
 
-> "诸公，吾避凶徒遁，
+> 「诸公，吾避凶徒遁，
 > 凶徒形若山中怪；
 > 人数几多无人知，
-> 大军之声如霆雷。"
+> 大军之声如霆雷。「
 
 > 日暮彼辈皆疲倦，
 > 然策马行不稍留。
-> "商贾诸君向何往？
-> 戴盔佩剑欲何求？"
+> 「商贾诸君向何往？
+> 戴盔佩剑欲何求？「
 
-> "吾辈当为命财战，
+> 「吾辈当为命财战，
 > 马疲车止不克行；
 > 山人之军日渐近，
-> 天下闻之皆震惊。"
+> 天下闻之皆震惊。「
 
 > 彼辈弃商于山头，
 > 穿暮穿夜不息驱；
 > 欲得真讯频探侦，
 > 破晓之时尚在途。
 
-> "佳人兮，尔何所为，
+> 「佳人兮，尔何所为，
 > 迟迟淹留此路旁？
 > 不畏山中豪强辈，
-> 劫掠杀人之众狂？"
+> 劫掠杀人之众狂？「
 
-> "倦旅骑士路途劳，
+> 「倦旅骑士路途劳，
 > 来此草地饮且食！
 > 安置尔躯于佳所，
-> 待至日午高且极。"
+> 待至日午高且极。「
 
-> "届时吾辈自当归，
+> 「届时吾辈自当归，
 > 引尔前赴山中军；
 > 观其虚实辨其形，
-> 真讯即时可得闻。"
+> 真讯即时可得闻。「
 
 > 越彼山阿越彼谷，
 > 山中飞骑去匆匆；
@@ -1634,15 +1661,15 @@ So came they to the Yew-wood, and the brethren fell to work, and the Bride with 
 > 彼乃言：待栗落时，
 > 重来此地酒车临。
 
-> 彼等言："频来重至莫辞数，
+> 彼等言：「频来重至莫辞数，
 > 尔自漫游吾自驻；
-> 为应天下居此庄——
-> 吾曹有智，天下纵广。"
+> 任凭天下居此庄——
+> 吾曹有智，天下纵广。「
 
-> 彼等复言："执兵而来亦无妨，
+> 彼等复言：「执兵而来亦无妨，
 > 尔纵大众吾不避；
 > 死生于此小庄中——
-> 吾曹有智，天下纵广。"
+> 吾曹有智，天下纵广。「
 
 ===Original===
 So she made an end and looked at the fairness of the dale spreading wide before her, and a robin came nigh from out of a thorn-bush and sung his song also, the sweet herald of coming winter; and the lapwings wheeled about, black and white, above the meadow by the river, sending forth their wheedling pipe as they hung above the soft turf.
@@ -1652,11 +1679,12 @@ She felt the brothers near her, and knew their friendliness from of old, and she
 So in a while they arose from their rest and did what was left them of their work, and so went back to Burgstead through the fair afternoon; by seeming all three in all content. But yet Gold-mane, as from time to time he looked upon the Bride, kept saying to himself: "O if she had been but my sister! sweet had the kinship been!"
 
 ===Chinese===
+
 歌罢，她纵目望去，只见谷之秀美铺展眼前；一只知更鸟自荆棘丛中飞近，也唱起它的歌来——那是将至之冬的甜美信使；田凫黑白相间，在河畔草地上空盘旋，悬于柔软草皮之上，发出婉转诱人的啼声。
 
-她感到兄弟二人就在身畔，深知他们素来的情谊，心下甚乐；纵使她细看金鬃，也未必能察觉他有丝毫异样；盖因肉食与美酒、明媚晴暖之时、新娘甜润的嗓音，以及那支古歌，一面软化了她的心，一面又滋养了他心中的欲念。
+她感到兄弟二人就在身畔，深知他们素来的情谊，心下甚乐；纵使她细看金鬃，也未必能察觉他有丝毫异样；盖因肉食与美酒、明媚晴暖之时、新娘甜润的嗓音，以及那支古歌，一面软化了他的心，一面又滋养了他心中的欲念。
 
-歇息片刻，三人起身，把余下的活计做完，便在晴美的午后返回堡镇（Burgstead）；看去三人皆满心怡然。然金鬃每望新娘一眼，便暗自反复道："啊，她若做我的妹妹该多好！那份亲情该是何等甘美！"
+歇息片刻，三人起身，把余下的活计做完，便在晴美的午后返回堡镇（Burgstead）；看去三人皆满心怡然。然金鬃每望新娘一眼，便暗自反复道：「啊，她若做我的妹妹该多好！那份亲情该是何等甘美！」
 
 ## X New Tidings in the Dale / 十 谷中新消息
 
@@ -1666,7 +1694,8 @@ It was three days thereafter that Gold-mane, leading an ass, went along the high
 For he was long, stooping, gaunt and spindle-shanked, his hands big and crippled with gout: his cheeks were red after an old man’s fashion, covered with a crimson network like a pippin; his lips thin and not well hiding his few teeth; his nose long like a snipe’s neb. In short, a shame and a laughingstock to the Folk, and a man whom the kindreds had in small esteem, and that for good reasons.
 
 ===Chinese===
-此后第三日，金鬃（Gold-mane）牵着一头驴，沿着大路去野湖溪（Wildlake）以西不远的一处农舍取些家中需用的羊毛；然而走出尚不足半里，便撞见一伙人正往堡镇（Burgstead）去。那伙人正是牧羊之民（the Shepherds）；他们带着兵器，其中有几个还穿着护身的甲衣。他们一路上大声喧哗，盖因人人都在同时与旁人说话，似乎正因为某事激愤难平、急不可耐。他们看见金鬃走近，便停了下来，人群自行分开，仿佛要请他到最中间去；于是他混入他们之间，他们将他围成一圈，圈中除他之外，还有一位老者，其貌之陋，远过于谷民（the Dalesmen）惯常所见。
+
+此后第三日，金鬃（Gold-mane）牵着一头驴，沿着大路去野湖溪（Wildlake）以西不远的一处农舍取些家中需用的羊毛；然而走出尚不足半英里，便撞见一伙人正往堡镇（Burgstead）去。那伙人正是牧羊之民（the Shepherds）；他们带着兵器，其中有几个还穿着护身的甲衣。他们一路上大声喧哗，盖因人人都在同时与旁人说话，似乎正因为某事激愤难平、急不可耐。他们看见金鬃走近，便停了下来，人群自行分开，仿佛要请他到最中间去；于是他混入他们之间，他们将他围成一圈，圈中除他之外，还有一位老者，其貌之陋，远过于谷民（the Dalesmen）惯常所见。
 
 盖此人身量瘦长、佝偻、干瘪，两腿细如纺锤，一双大手又为痛风所扭曲残废：双颊照老人之例泛红，上布殷红血丝，恰如一只斑纹苹果；嘴唇薄削，遮不住口中寥寥几颗牙；鼻子长得像鹬鸟的喙。简而言之，此人是全族之耻、众人的笑柄，各氏族都瞧他不起——而且瞧他不起，也是有道理的。
 
@@ -1690,17 +1719,18 @@ Said the carle: “Thou knowest Penny-thumb’s abode?”
 “Nay,” said Gold-mane.
 
 ===Chinese===
-面神（Face-of-god）一见便认得：此人乃是牧羊之民中出了名的吝啬鬼、叫所有人都跟着挨饿的抠门汉；其名如今已被人唤作瘦子拇指钱（Penny-thumb the Lean），至于原本叫什么，已无人知晓。
 
-于是面神与众人互道寒暄，开口说道：「诸位邻人，这是怎么了？你们的兵器虽都出了鞘，我却看不出上面染有血迹。究竟出了何事，当家人拇指钱？」
+面神（Face-of-god）一见便认得：此人乃是牧羊之民中出了名的吝啬鬼、叫所有人都跟着挨饿的抠门汉；其名如今已被人唤作瘦子便士拇（Penny-thumb the Lean），至于原本叫什么，已无人知晓。
 
-拇指钱只长叹一声，权作回答；旁边一位宽脸堆笑的壮健汉子却代他答道：
+于是面神与众人互道寒暄，开口说道：「诸位邻人，这是怎么了？你们的兵器虽都出了鞘，我却看不出上面染有血迹。究竟出了何事，当家人便士拇？」
+
+便士拇只长叹一声，权作回答；旁边一位宽脸堆笑的壮健汉子却代他答道：
 
 「面神，外面正传着恶讯；林中的悍贼又出来活动了；甚至有人以为那些林精（wood-wights）也在帮他们的忙。」
 
 「是么，他们干了什么事？」金鬃道。
 
-那汉子道：「你可知拇指钱的住处？」
+那汉子道：「你可知便士拇的住处？」
 
 「自然知道，」面神道，「那屋子四周的水草甸子甚是丰美；那里头能得不少好奶酪。」
 
@@ -1726,7 +1756,8 @@ The carle laughed: “Sooth is that,” said he, “that there is little gear th
 Thereat all men laughed, for this seemed to them good game, and another man said: “Well, neighbour Penny-thumb, if it was so little, thou hast done unneighbourly in giving us such a heap of trouble about it.”
 
 ===Chinese===
-这时拇指钱开口道：「屋里本就没多少家当：我们替别人攒，任别人散；我们做肉，入的是别人的口。」
+
+这时便士拇开口道：「屋里本就没多少家当：我们替别人攒，任别人散；我们做肉，入的是别人的口。」
 
 那汉子大笑：「这话倒是不假，」他道，「如今屋里确实没多少家当了；因为那帮悍贼已把厅堂、闺阁、牛棚扫得一干二净。」
 
@@ -1734,13 +1765,13 @@ Thereat all men laughed, for this seemed to them good game, and another man said
 
 「前夜，」那汉子道，「有人敲门，无人应答，门便被砸开了。」
 
-「是啊，」拇指钱道，「进来的是一支人马，人人持械。」
+「是啊，」便士拇道，「进来的是一支人马，人人持械。」
 
-「屋里可没什么人马，」那汉子道，「只有拇指钱、他妹妹、他妹妹的儿子，还有三个给他做工的汉子；其中一个——锈子（Rusty），是山地一带最坏的恶棍。这位当家人所说的人马，便把这些人一一捆了，却没伤他们一根毫毛；他们把屋子搜刮一遍，掠走了不少家当；不过也留下了一些。」
+「屋里可没什么人马，」那汉子道，「只有便士拇、他妹妹、他妹妹的儿子，还有三个给他做工的汉子；其中一个——锈皮（Rusty），是山地一带最坏的恶棍。这位当家人所说的人马，便把这些人一一捆了，却没伤他们一根毫毛；他们把屋子搜刮一遍，掠走了不少家当；不过也留下了一些。」
 
-「你胡说，」拇指钱道，「他们拿走的少，留下的更是一件也没有。」
+「你胡说，」便士拇道，「他们拿走的少，留下的更是一件也没有。」
 
-众人闻言皆笑，觉得这话颇有乐子；另有一人接道：「好吧，邻人拇指钱，既然只是这么点东西，你却因此给我们添出这一大堆麻烦来，未免太不够邻里情分了。」
+众人闻言皆笑，觉得这话颇有乐子；另有一人接道：「好吧，邻人便士拇，既然只是这么点东西，你却因此给我们添出这一大堆麻烦来，未免太不够邻里情分了。」
 
 ===Original===
 And they laughed again, but the first carle said: “True it is, goodman, that thou wert exceeding eager to raise the hue and cry after that little when we happed upon thee and thy housemates bound in your chairs yesterday morning. Well, Alderman’s son, short is the tale to tell: we could not fail to follow the gear, and the slot led us into the wood, and ill is the going there for us shepherds, who are used to the bare downs, save Rusty, who was a good woodsman and lifted the slot for us; so he outwent us all, and ran out of sight of us, so presently we came upon him dead-slain, with the manslayer’s spear in his breast. What then could we do but turn back again, for now was the wood blind now Rusty was dead, and we knew not whither to follow the fray; and the man himself was but little loss: so back we turned, and told goodman Penny-thumb of all this, for we had left him alone in his hall lamenting his gear; so we bided today’s morn, and have come out now, with our neighbour and the spear, and the dead corpse of Rusty. Stand aside, neighbours, and let the Alderman’s son see it.”
@@ -1750,11 +1781,12 @@ They did so, and there was the corpse of a thin-faced tall wiry man, somewhat fo
 “Yea, Face-of-god,” said the carle, “he is not good to see now he is dead, yet alive was he worser: but, look you, though the man was no good man, yet was he of our people, and the feud is with us; so we would see the Alderman, and do him to wit of the tidings, that he may call the neighbours together to seek a blood-wite for Rusty and atonement for the ransacking. Or what sayest thou?”
 
 ===Chinese===
-众人又大笑；那第一个汉子却接着道：「当家人，这话倒是真的，昨日清早我们撞见你和你的同屋之人被绑在椅子上，那时你可是急得直跳脚、非要大呼捉贼不可。唉，长老之子，长话短说：我们不能不追那些被掠的家当，踪迹一路引我们进了林子，那里头对我们这些惯于光秃丘陵的牧羊人来说，举步维艰；唯独锈子是个好林客，由他替我们寻踪认路；于是他一马当先超出我们众人，跑出了我们的视线；不多时我们便撞见他已一命呜呼，胸口插着杀人者的矛。事已至此，我们还能怎样，只得掉头回去——锈子一死，林子对我们便成了瞎眼一般，我们不知该循哪条路去追那帮人；况且那家伙本身也死不足惜：于是我们掉头而回，将这一切告知当家人拇指钱，因为我们先前将他一个人留在他那厅堂里哀号他的家当；我们挨到今日清晨，方才一同出来，带着这位邻人，带着那杆矛，还有锈子的尸首。邻人们，让一让，让长老之子瞧一瞧。」
+
+众人又大笑；那第一个汉子却接着道：「当家人，这话倒是真的，昨日清早我们撞见你和你的同屋之人被绑在椅子上，那时你可是急得直跳脚、非要大呼捉贼不可。唉，长老之子，长话短说：我们不能不追那些被掠的家当，踪迹一路引我们进了林子，那里头对我们这些惯于光秃丘陵的牧羊人来说，举步维艰；唯独锈皮是个好林客，由他替我们寻踪认路；于是他一马当先超出我们众人，跑出了我们的视线；不多时我们便撞见他已一命呜呼，胸口插着杀人者的矛。事已至此，我们还能怎样，只得掉头回去——锈皮一死，林子对我们便成了瞎眼一般，我们不知该循哪条路去追那帮人；况且那恶徒本身也死不足惜：于是我们掉头而回，将这一切告知当家人便士拇，因为我们先前将他一个人留在他那厅堂里哀号他的家当；我们挨到今日清晨，方才一同出来，带着这位邻人，带着那杆矛，还有锈皮的尸首。邻人们，让一让，让长老之子瞧一瞧。」
 
 众人依言让开，便见一具瘦面高个子、筋骨如铁的男尸，形容带几分狐色，躺在一副覆着黑布的手抬尸架上。
 
-「是啊，面神，」那汉子道，「他死了这副模样固然不好看，活着的时候还更难看；可是你瞧，这人虽不是什么好人，到底是我们的人，这桩仇得由我们来报；所以我们想见一见长老（the Alderman），把这消息报与他知晓，好让他召集邻里，为锈子讨一笔血金（blood-wite），并为那场洗劫索个赔偿。你以为如何？」
+「是啊，面神，」那汉子道，「他死了这副模样固然不好看，活着的时候还更难看；可是你瞧，这人虽不是什么好人，到底是我们的人，这桩仇得由我们来报；所以我们想见一见长老（the Alderman），把这消息报与他知晓，好让他召集邻里，为锈皮讨一笔血金（blood-wite），并为那场洗劫索个赔偿。你以为如何？」
 
 ===Original===
 “Have ye the spear that ye found in Rusty?” quoth Gold-mane.
@@ -1768,15 +1800,16 @@ So the spear came into his hand, and he looked at it and said:
 They all said that this seemed like to be; but that if the man who had slain Rusty were one of the ransackers they might have a blood-wite of him, if they could find him. Gold-mane said that so it was, and therewithal he gave the shepherds good-speed and went on his way.
 
 ===Chinese===
-「你们可有从锈子身上找到的那杆矛？」金鬃道。
+
+「你们可有从锈皮身上找到的那杆矛？」金鬃道。
 
 「自然有，」那汉子道。「拿过来，邻人们；把它交给长老之子。」
 
 于是那杆矛便到了他手中，他细细端详，说道：
 
-「这不是堡谷（Burgdale）铁匠的手艺，我父亲自会告诉你们。我们这里打造矛头并不甚讲究，只要淬火得当、装在矛杆上吃得住便罢；可是这一枚矛头，打造得极是精巧，那血槽干净利落，竟仿佛一柄伯爵的宝剑。你们再看钢上嵌的这道卢恩文字（runes）？那不是用锡或铜嵌的，而是用十足的银子；矛杆上这几道箍也是银的。这是一件佳兵，其主人失了它，比之杀锈子所得，损失更大；他之所以把它留在伤口里，是想日后被人认出来，想让人说他不是谋杀了锈子，而是光明正大地杀了他。你们以为如何？」
+「这不是堡谷（Burgdale）铁匠的手艺，我父亲自会告诉你们。我们这里打造矛头并不甚讲究，只要淬火得当、装在矛杆上吃得住便罢；可是这一枚矛头，打造得极是精巧，那血槽干净利落，竟仿佛一柄伯爵的宝剑。你们再看钢上嵌的这道卢恩文字（runes）？那不是用锡或铜嵌的，而是用十足的银子；矛杆上这几道箍也是银的。这是一件佳兵，其主人失了它，比之杀锈皮所得，损失更大；他之所以把它留在伤口里，是想日后被人认出来，想让人说他不是谋杀了锈皮，而是光明正大地杀了他。你们以为如何？」
 
-众人都说此言似乎有理；不过，倘若杀锈子的那人正是洗劫者之一，他们或许能向他讨一笔血金——只要找得到他。金鬃道正是如此，随即祝愿牧羊人诸事顺遂，自上路去了。
+众人都说此言似乎有理；不过，倘若杀锈皮的那人正是洗劫者之一，他们或许能向他讨一笔血金——只要找得到他。金鬃道正是如此，随即祝愿牧羊人诸事顺遂，自上路去了。
 
 ===Original===
 But they came to Burgstead and found the Alderman, and in due time was a Court held, and a finding uttered, and outlawry given forth for the manslaying and the ransacking against certain men unknown. As for the spear, it was laid up in the House of the Face.
@@ -1802,7 +1835,8 @@ So wore the autumn into early winter; and the Westland merchants came in due tim
 But the first winter-snow came on with a great storm of wind from the northeast, so that no man stirred abroad who was not compelled thereto, and those who went abroad risked life and limb thereby. Next morning all was calm again, and the snow was deep, but it did not endure long, for the wind shifted to the southwest and the thaw came, and three days after, when folk could fare easily again up and down the Dale, came tidings to Burgstead and the Alderman from the Lower Dale, how a house called Greentofts had been ransacked there, and none knew by whom. Now the goodman of Greentofts was little loved of the neighbours: he was grasping and overbearing, and had often cowed others out of their due: he was very cross-grained, both at home and abroad: his wife had fled from his hand, neither did his sons find it good to abide with him: therewithal he was wealthy of goods, a strong man and a deft man-at-arms. When his sons and his wife departed from him, and none other of the Dalesmen cared to abide with him, he went down into the Plain, and got thence men to be with him for hire, men who were not well seen to in their own land. These to the number of twelve abode with him, and did his bidding whenso it pleased them. Two more had he had who had been slain by good men of the Dale for their masterful ways; and no blood-wite had been paid for them, because of their ill-doings, though they had not been made outlaws. This man of Greentofts was called Harts-bane after his father, who was a great hunter.
 
 ===Chinese===
-然而第一场冬雪却伴着一场自东北方刮来的狂风骤然而至，凡非万不得已，无人出门，凡出门之人皆冒了身家性命、伤筋断骨之险。次日清晨，一切重归平静，积雪甚深，但并不持久——风转向西南，冰雪消融；三日后，待人们又能往来谷中通行无碍之时，堡镇与长老忽然从下谷（the Lower Dale）得到消息，说那里有一户名叫绿丘（Greentofts）的农舍被人洗劫，无人知是何人所为。这绿丘的当家人素不为邻里所喜：他贪得无厌、性情专横，常以势欺人、夺人应得之物；其人处处与人顶牛，无论在家在外都是这般：他的妻子受不了他的巴掌，逃了出去，几个儿子也不愿与他同住：然而他家产殷实，又是个身强体壮、精通武艺之人。儿子和妻子都离他而去，谷中再无别人愿意与他同住，他便下到平原（the Plain）上去，在那里雇了一批人来做伴——这些人都是其本乡名声不佳、查有案底之辈。这些人共计十二名，留在他那里，高兴时才听他差遣。他原本还有两个，因在谷中横行霸道，被谷中正派之人所杀；因这两人本身作恶在先，虽未被判放逐，那两条命却也没人偿付血金。这绿丘的当家人名叫鹿煞（Harts-bane），袭的是他父亲之名——他父亲当年是一位了不起的猎户。
+
+然而第一场冬雪却伴着一场自东北方刮来的狂风骤然而至，凡非万不得已，无人出门，凡出门之人皆冒了身家性命、伤筋断骨之险。次日清晨，一切重归平静，积雪甚深，但并不持久——风转向西南，冰雪消融；三日后，待人们又能往来谷中通行无碍之时，堡镇与长老忽然从下谷（the Lower Dale）得到消息，说那里有一户名叫绿冢（Greentofts）的农舍被人洗劫，无人知是何人所为。这绿冢的当家人素不为邻里所喜：他贪得无厌、性情专横，常以势欺人、夺人应得之物；其人处处与人顶牛，无论在家在外都是这般：他的妻子受不了他的巴掌，逃了出去，几个儿子也不愿与他同住：然而他家产殷实，又是个身强体壮、精通武艺之人。儿子和妻子都离他而去，谷中再无别人愿意与他同住，他便下到平原（the Plain）上去，在那里雇了一批人来做伴——这些人都是其本乡名声不佳、查有案底之辈。这些人共计十二名，留在他那里，高兴时才听他差遣。他原本还有两个，因在谷中横行霸道，被谷中正派之人所杀；因这两人本身作恶在先，虽未被判放逐，那两条命却也没人偿付血金。这绿冢的当家人名叫鹿厄（Harts-bane），袭的是他父亲之名——他父亲当年是一位了不起的猎户。
 
 ===Original===
 Now the full tidings of the ransacking were these: The storm began two hours before sunset, and an hour thereafter, when it was quite dark, for without none could see because the wind was at its height and the drift of the snow was hard and full, the hall-door flew open; and at first men thought it had been the wind, until they saw in the dimness (for all lights but the fire on the hearth had been quenched) certain things tumbling in which at first they deemed were wolves; but when they took swords and staves against them, lo they were met by swords and axes, and they saw that the seeming wolves were men with wolf-skins drawn over them. So the newcomers cowed them that they threw down their weapons, and were bound in their places; but when they were bound, and had had time to note who the ransackers were, they saw that there were but six of them all told, who had cowed and bound Harts-bane and his twelve masterful men; and this they deemed a great shaming to them, as might well be.
@@ -1812,7 +1846,8 @@ So then the stead was ransacked, and those wolves took away what they would, and
 No doubt had Gold-mane but that these ransackers were his friends of the Mountain; but he held his peace, abiding till the winter should be over.
 
 ===Chinese===
-至于那场洗劫的详细经过，则是这样：风暴始于日落前两个时辰，又过一个时辰，天便全黑了——外面因风势正烈、雪片又密又猛，什么也看不见——厅堂的大门忽然被推开；起初众人还以为是风吹的，直至他们在昏暗中（因为除炉火之外，所有灯烛皆已被扑灭）看见有东西连滚带爬地翻进来，初看以为是狼；可他们拔剑抡棍迎上去时，迎面却撞上刀斧，这才看清那些貌似野狼的东西，原来是身上披着狼皮的人。来人将他们震慑住，逼得他们抛下兵器、就地被捆；待到被捆之后，才得空看清这些洗劫者究竟是何方神圣——他们统共不过六人，竟将鹿煞和他的十二个悍仆一一镇住、捆翻在地；他们自是引以为奇耻大辱，这也是人之常情。
+
+至于那场洗劫的详细经过，则是这样：风暴始于日落前两个小时，又过一个小时，天便全黑了——外面因风势正烈、雪片又密又猛，什么也看不见——厅堂的大门忽然被推开；起初众人还以为是风吹的，直至他们在昏暗中（因为除炉火之外，所有灯烛皆已被扑灭）看见有东西连滚带爬地翻进来，初看以为是狼；可他们拔剑抡棍迎上去时，迎面却撞上刀斧，这才看清那些貌似野狼的东西，原来是身上披着狼皮的人。来人将他们震慑住，逼得他们抛下兵器、就地被捆；待到被捆之后，才得空看清这些洗劫者究竟是何方神圣——他们统共不过六人，竟将鹿厄和他的十二个悍仆一一镇住、捆翻在地；他们自是引以为奇耻大辱，这也是人之常情。
 
 于是这农舍便遭了洗劫，那些「狼」要什么便拿什么，随后便钻入狂风骤雪之中扬长而去，谁也说不准他们究竟活没活下来；但至少那些人和他们所掠之物再未被人见到；他们也未留下半点踪迹，因为次日清晨，大雪已将一切都厚厚覆盖。
 
@@ -1835,7 +1870,7 @@ Face-of-god reddened as one who lies unused to it, and said:
 
 ===Chinese===
 面神（Face-of-god）坐于其父与石面之间；他上下打量几案、环顾厅堂，竟不见新娘（the Bride），心中便老大不安，不知她究竟出了何事，又疑她莫非因愁成疾。
-铁面（Iron-face）却看在眼里，见他四处张望，不禁大笑；原来他今夜兴致极高，举止全如少年人一般。遂对其子道：“儿啊，你在寻谁？可是少了什么人？”
+铁面（Iron-face）却看在眼里，见他四处张望，不禁大笑；原来他今夜兴致极高，举止全如少年人一般。遂对其子道：「儿啊，你在寻谁？可是少了什么人？」
 面神登时面红过耳，一如不惯撒谎之人被当场说破，道：
 
 ===Original===
@@ -1845,10 +1880,10 @@ Face-of-god reddened as one who lies unused to it, and said:
 Said Iron-face: “Have patience, son, thou shalt see her anon, and that in such guise as shall please thee.”
 
 ===Chinese===
-“正是，父亲，我方才确在寻我的族妹新娘。”
-“不然，”铁面道，“莫叫她族妹：此中颇有晦气，恐显得你欲娶血脉过近之女。只唤她‘新娘’便好——此名于你于我皆相宜。罢了，儿啊，你可想见她想得紧？”
-“正是，正是，自然想的，”面神道；然而他两目仍不住扫视全厅，恍如心神早已离此地去、离了自家宅院。
-铁面道：“且忍耐片刻，儿啊，你即刻便可见她，且是以令你赏心悦目之姿相见。”
+「正是，父亲，我方才确在寻我的族妹新娘。」
+「不然，」铁面道，「莫叫她族妹：此中颇有晦气，恐显得你欲娶血脉过近之女。只唤她『新娘』便好——此名于你于我皆相宜。罢了，儿啊，你可想见她想得紧？」
+「正是，正是，自然想的，」面神道；然而他两目仍不住扫视全厅，恍如心神早已离此地去、离了自家宅院。
+铁面道：「且忍耐片刻，儿啊，你即刻便可见她，且是以令你赏心悦目之姿相见。」
 
 ===Original===
 Therewithal came the maidens with the ewers of wine, and they filled all horns and beakers, and then stood by the endlong tables on either side laughing and talking with the carles and the older women; and the hall was a fair sight to see, for the many candles burned bright and the fire on the hearth flared up, and those maids were clad in fair raiment, and there was none of them but was comely, and some were fair, and some very fair: the walls also were hung with goodly pictured cloths, and the image of the God of the Face looked down smiling terribly from the gable-end above the high-seat.
@@ -1863,7 +1898,7 @@ Thus as they sat they heard the sound of a horn winded close outside the hall do
 Thereat some who knew what was toward laughed; but Gold-mane, who had been away from Burgstead some days past, marvelled and knit his brows, and let his right hand fall on his sword-hilt. For this folk, who were of merry ways, were wont to deal diversely with the Yuletide customs in the manner of shows; and he knew not that this was one of them.
 
 ===Chinese===
-“请进罢，任凭是友是敌：纵是仇敌，亦须守这岁末冬至节之圣安，除非尔等乃天下万族万邦之公敌——若果如此，我们便要取尔等性命。”
+「请进罢，任凭是友是敌：纵是仇敌，亦须守这岁末冬至节之圣安，除非尔等乃天下万族万邦之公敌——若果如此，我们便要取尔等性命。」
 在座有些知情之人听了皆笑；独有金鬃（Gold-mane）——他前几日不在堡镇——闻言一头雾水，皱紧眉头，右手已按上剑柄。盖因此族生性乐天，每于岁末冬至节之风俗，好作种种戏耍变通；他不知眼前这一桩便是其中之一。
 
 ===Original===
@@ -1883,8 +1918,9 @@ Then waxed Face-of-god as red as blood for shame, and he sat him down in his pla
 But Stone-face from the other side looked keenly on him.
 
 ===Chinese===
-面神从座上一跃而起，瞪目直视，宛如方从一场异梦中惊醒：原来一刹那间，他竟以为眼前之人正是那位山中女子（the Woman of the Mountain），穿着与他末次相见时一般无二；他不由得高声呼道：“友伴！友伴（the Friend）！”
-其父闻言放声大笑，在子肩上一拍，道：“正是，正是，孩子，你唤她友伴倒也恰切；因为这位正是你那旧日玩伴——你方才正满厅寻她——今夜如此盛装，正配得上她的容颜与身份。哈，这确确实实是位友伴呢！”
+
+面神从座上一跃而起，瞪目直视，宛如方从一场异梦中惊醒：原来一刹那间，他竟以为眼前之人正是那位山中女子（the Woman of the Mountain），穿着与他末次相见时一般无二；他不由得高声呼道：「朋友！朋友（the Friend）！」
+其父闻言放声大笑，在子肩上一拍，道：「正是，正是，孩子，你唤她朋友倒也恰切；因为这位正是你那旧日玩伴——你方才正满厅寻她——今夜如此盛装，正配得上她的容颜与身份。哈，这确确实实是位朋友呢！」
 面神顿时羞得面红过耳、宛如血染，复又颓然坐下归于本座：原来他这才明白是怎么回事，看清眼前这位绝色女子正是新娘。
 石面在另一侧，却目光锐利地打量着他。
 
@@ -1902,9 +1938,9 @@ Therewith he sat down, and there strode a man up the hall, strong-built and stur
 “I am Bristler, son of Brightling, a man of the Shepherds. Here by the Holy Boar I swear to follow up the ransackers of Penny-thumb and the slayers of Rusty. And I take this feud upon me, although they be no good men, because I am of the kin and it falleth to me, since others forbear; and when the Court was hallowed hereon I was away out of the Dale and the Downs. So help me the Warrior, and the God of the Earth.”
 
 ===Chinese===
-“尔等勇者之裔，凡心存欲为之事者，上前来，将手按在此剑之上，剑尖指向这头圣兽，把压在你们心头的誓言说出来罢。”
+「尔等勇者之裔，凡心存欲为之事者，上前来，将手按在此剑之上，剑尖指向这头圣兽，把压在你们心头的誓言说出来罢。」
 言罢坐下。只见一人大步穿过厅堂走上前来，骨健筋强、甚是壮实，却生得矮小；黑发、红须、面膛赤红：他立于高台之上，抄起那剑，将剑尖搭在圣猪之上，说道：
-“我乃鬃汉（Bristler），亮生（Brightling）之子，牧羊之民（the Shepherds）中的一员。今在此圣猪之前我立誓：定要追剿劫掠便士拇（Penny-thumb）之贼，与杀害锈皮（Rusty）之仇人。我虽知他们并非什么了得之人，仍将此仇揽于己身，因为我与他们同族、此仇当落于我身，而旁人皆袖手不管；况且昔日判决庭就此事行圣仪之时，我正离谷出丘、不在其地。愿武神（the Warrior）佑我，愿地神（the God of the Earth）佑我。”
+「我乃鬃汉（Bristler），亮生（Brightling）之子，牧羊之民（the Shepherds）中的一员。今在此圣猪之前我立誓：定要追剿劫掠便士拇（Penny-thumb）之贼，与杀害锈皮（Rusty）之仇人。我虽知他们并非什么了得之人，仍将此仇揽于己身，因为我与他们同族、此仇当落于我身，而旁人皆袖手不管；况且昔日判决庭就此事行圣仪之时，我正离谷出丘、不在其地。愿武神（the Warrior）佑我，愿地神（the God of the Earth）佑我。」
 
 ===Original===
 Then the Alderman nodded his head to him kindly, and reached him out a cup of wine, and as he drank there went up a rumour of praise from the hall; and men said that his oath was manly and that he was like to keep it; for he was a good man-at-arms and a stout heart.
@@ -1923,7 +1959,7 @@ At last uprose the Alderman, and said: “Kinsmen, and good fellows, good days a
 Therewith he sat down, and all men shouted for joy of him, and said that it was most like that he would keep his oath.
 
 ===Chinese===
-末了，长老起身道：“诸位族人，诸位好兄弟，目下谷中正是太平好光阴；这般日子并无多少事迹可述，也犯不着起什么惊世骇俗之誓：然而我仍借此圣兽立下三事：其一，凡有人有所求，只要我力所能及，绝不推辞；其二，将公道置于律法之上，将仁慈置于成规之上；其三，若时局有变、战祸临头——无论敌来或我往——冲锋之际，我必不落人后，至多在最先那人之后三丈之内。愿武神佑我，愿面之神与神圣大地佑我！”
+末了，长老起身道：「诸位族人，诸位好兄弟，目下谷中正是太平好光阴；这般日子并无多少事迹可述，也犯不着起什么惊世骇俗之誓：然而我仍借此圣兽立下三事：其一，凡有人有所求，只要我力所能及，绝不推辞；其二，将公道置于律法之上，将仁慈置于成规之上；其三，若时局有变、战祸临头——无论敌来或我往——冲锋之际，我必不落人后，至多在最先那人之后三丈之内。愿武神佑我，愿面之神与神圣大地佑我！」
 言罢归座，满堂皆为之欢呼，众人皆道他必能践行此誓。
 
 ===Original===
@@ -1933,7 +1969,7 @@ Therewith he sat down; and once more men shouted for the love of him and of the 
 
 ===Chinese===
 最后，面神起身，抄起那剑端详；只见剑身明如秋水，竟映出新娘身上所佩金饰之影，乃至她容颜之一斑亦隐约可见。他握住剑柄，将剑尖搭在圣猪之上，朗声道：
-“我在此立誓：此年未尽之前，必娶大地之上最美之女子为妻；任凭谷民反对，任凭谷外之人反对，我必行此事。愿武神佑我，愿面之神与神圣大地佑我！”
+「我在此立誓：此年未尽之前，必娶大地之上最美之女子为妻；任凭谷民反对，任凭谷外之人反对，我必行此事。愿武神佑我，愿面之神与神圣大地佑我！」
 言罢归座；众人因疼爱他与新娘之故，再度齐声欢呼，皆道他此誓立得好，大有首领之风。
 
 ===Original===
@@ -1943,7 +1979,7 @@ So came the swearing to an end, and they fell to on their meat and feasted on th
 
 ===Chinese===
 新娘却注意到：他立誓之时，目光与声音皆异于平日，因为她对他知之甚深；她因此心生不安，因为此刻他身上任何异样，在她看来皆预示来日之凶险。
-石面也注意到他——除了新娘之外，石面比谁都更了解这个年轻人——同时又看出新娘心中不悦，遂暗自盘算：“明日若能寻他独处，我须与我这养子谈一谈。”
+石面也注意到他——除了新娘之外，石面比谁都更了解这个年轻人——同时又看出新娘心中不悦，遂暗自盘算：「明日若能寻他独处，我须与我这养子谈一谈。」
 立誓既毕，众人遂就席大啖，先依礼将诸神应得之分献上，然后享用那赎罪之猪（the Boar of Atonement）；酒在厅中流转，众人尽欢，直至饮过散席之杯，方才就寝——或睡于封闭木榻之中，或厅内宅中凡可容身之处皆已卧满，因为今夜在此之人实在太多。
 
 ## XII Stone-Face Telleth Concerning the Wood-Wights / 十二 石面述林精之事
@@ -1952,7 +1988,8 @@ So came the swearing to an end, and they fell to on their meat and feasted on th
 Early on the morrow Gold-mane arose and clad himself and went out-a-doors and over the trodden snow on to the bridge over the Weltering Water, and there betook himself into one of the coins of safety built over the upstream piles; there he leaned against the wall and turned his face to the Thorp, and fell to pondering on his case. And first he thought about his oath, and how that he had sworn to wed the Mountain Woman, although his kindred and her kindred should gainsay him, yea and herself also. Great seemed that oath to him, yet at that moment he wished he had made it greater, and made all the kindred, yea and the Bride herself, sure of the meaning of the words of it: and he deemed himself a dastard that he had not done so. Then he looked round him and beheld the winter, and he fell into mere longing that the spring were come and the token from the Mountain. Things seemed too hard for him to deal with, and he between a mighty folk and two wayward women; and he went nigh to wish that he had taken his father’s offer and gone down to the Cities; and even had he met his bane: well were that! And, as young folk will, he set to work making a picture of his deeds there, had he been there. He showed himself the stricken fight in the plain, and the press, and the struggle, and the breaking of the serried band, and himself amidst the ring of foemen doing most valiantly, and falling there at last, his shield o’er-heavy with the weight of foemen’s spears for a man to uphold it. Then the victory of his folk and the lamentation and praise over the slain man of the Mountain Dales, and the burial of the valiant warrior, the praising weeping folk meeting him at the City-gate, laid stark and cold in his arms on the gold-hung garlanded bier.
 
 ===Chinese===
-次日清晨，金鬃（Gold-mane）起身披衣，出门踏过踩实之积雪，行至翻滚河（the Weltering Water）之桥上，闪入一处建于上游桥桩上方之避险龛中；他倚墙而立，面朝屯子，开始思忖自身之事。他先想到自己所立之誓——他曾立誓要娶那山女（the Mountain Woman），纵然自己亲族与她的亲族都来反对，甚至她自己亦反对。此誓在他看来已是极其重大，然此刻他却恨未能立得更加重大，恨未能使所有亲族、乃至新娘（the Bride）本人，都确确明了其中之言意：他深以自己未曾如此为怯懦。继而环顾四周，凝望这隆冬之景，他不由得一味盼望春日早至、山中之信物早至。诸事于他似乎太难应对——他夹在一个强盛之族与两个任性之女之间；他几乎要后悔未曾依父亲之议下山去诸城（the Cities）；纵然在彼处遭了死劫：那也很好！于是，如少年人常做的那样，他开始描绘起自己倘若真去了彼处、当有的种种功业。他眼前浮起平原之上那一场血战，那混战、那厮搏、那密集阵线之崩溃，而他自己置身于仇敌之围中奋战至极，终竟力竭倒地，盾上所中敌矛之重，已非人力所能支。继而，族人凯旋，对那位来自山地诸谷（the Mountain Dales）的阵亡者哀悼颂扬，那英勇武士之葬礼，哭泣颂赞之众人迎至城门（the City-gate）之前——他僵冷地躺于自己臂中，卧于悬金缀花环之灵柩之上。
+
+次日清晨，金鬃（Gold-mane）起身披衣，出门踏过踩实之积雪，行至翻滚河（the Weltering Water）之桥上，闪入一处建于上游桥桩上方之避险龛中；他倚墙而立，面朝屯子，开始思忖自身之事。他先想到自己所立之誓——他曾立誓要娶那山女（the Mountain Woman），纵然自己亲族与她的亲族都来反对，甚至她自己亦反对。此誓在他看来已是极其重大，然此刻他却恨未能立得更加重大，恨未能使所有亲族、乃至新娘（the Bride）本人，都确确明了其中之言意：他深以自己未曾如此为怯懦。继而环顾四周，凝望这隆冬之景，他不由得一味盼望春日早至、山中之信物早至。诸事于他似乎太难应对——他夹在一个强盛之族与两个任性之女之间；他几乎要后悔未曾依父亲之议下山去诸城（the Cities）；纵然在彼处遭了死劫：那也很好！于是，如少年人常做的那样，他开始描绘起自己倘若真去了彼处、当有的种种功业。他眼前浮起平原之上那一场血战，那混战、那厮搏、那密集阵线之崩溃，而他自己置身于仇敌之围中奋战至极，终竟力竭倒地，盾上所中敌矛之重，已非人力所能支。继而，族人凯旋，对那位来自山地诸谷（the Mountain Dales）的阵亡者哀悼颂扬，那英勇武士之葬礼，哭泣颂赞之众人迎至城门（the City-gate）之前——他身披甲胄僵冷地卧于悬金缀花环之灵柩之上。
 
 ===Original===
 There ended his dream, and he laughed aloud and said: “I am a fool! All this were good and sweet if I should see it myself; and forsooth that is how I am thinking of it, as if I still alive should see myself dead and famous!”
@@ -1960,7 +1997,7 @@ There ended his dream, and he laughed aloud and said: “I am a fool! All this w
 Then he turned a little and looked at the houses of the Thorp lying dark about the snowy ways under the starlit heavens of the winter morning: dark they were indeed and grey, save where here and there the half-burned Yule-fire reddened the windows of a hall, or where, as in one place, the candle of some early waker shone white in a chamber window. There was scarce a man astir, he deemed, and no sound reached him save the crowing of the cocks muffled by their houses, and a faint sound of beasts in the byres.
 
 ===Chinese===
-幻梦至此而止，他朗声大笑，说道：“我真是个痴人！这一切，若我能亲眼目睹，自然又美又甜；殊不知我心里正是这般在想——仿佛我自己尚活着，却要来看自己死后成名的那般光景！”
+幻梦至此而止，他朗声大笑，说道：「我真是个痴人！这一切，若我能亲眼目睹，自然又美又甜；殊不知我心里正是这般在想——仿佛我自己尚活着，却要来看自己死后成名的那般光景！」
 
 他随即略略转身，望向屯中屋舍：在冬日清晨那满天星斗之下，屋舍黑黝黝地散落于雪径之旁。其色诚然乌暗灰沉，唯此处彼处，半烬的岁末冬至节（Yuletide）炉火将某座厅堂之窗映得微红；又或如某处那般，某个早醒之人所燃之烛，在卧室窗内泛出一点白光。他心想，此时怕是少有人起；耳中所闻，唯有被鸡舍所蒙闷的鸡啼，以及厩中牲畜微微之声。
 
@@ -1982,21 +2019,22 @@ Thus he stood a while, his thoughts wandering now, till presently he heard foots
 “Maybe, father,” said Gold-mane; “Hall-face and some of the swains are talking of elks up the fells which may be trapped in the drifts, and if they go a-hunting them, I may go in their company.”
 
 ===Chinese===
-他这般立了一会儿，心思已渐渐游离，忽听得一阵脚步声沿街而来，他转身相迎，来者竟是老者石面（Stone-face）。石面见金鬃出门，便也起身随后，欲与他说几句私语。金鬃亲切地与他见礼，然实话实说，见他来心中并不甚痛快；因为他猜疑——而且所猜亦确——义父必会絮絮叨叨，劝他切勿入林，此话于他甚是逆耳；然他仍开口道：
 
-“父亲，我看东边天色，似已向晓。”
+他这般立了一会儿，心思已渐渐游离，忽听得一阵脚步声沿街而来，他转身相迎，来者竟是老者石面（Stone-face）。石面见金鬃出门，便也起身随后，欲与他说几句私语。金鬃亲切地与他见礼，然实话实说，见他来心中并不甚痛快；因为他猜疑——而且所猜亦确——养父必会絮絮叨叨，劝他切勿入林，此话于他甚是逆耳；然他仍开口道：
 
-“正是。”石面道。
+「父亲，我看东边天色，似已向晓。」
 
-“再过一个时辰便要天亮了。”面神（Face-of-god）道。
+「正是。」石面道。
 
-“诚然如此。”石面道。
+「再过一个小时便要天亮了。」面神（Face-of-god）道。
 
-“冬至次日，当是个好天。”那少年道。
+「诚然如此。」石面道。
 
-“是啊，”石面道，“这么好的天，你有何打算？可要入林去？”
+「冬至次日，当是个好天。」那少年道。
 
-“或许罢，父亲，”金鬃道，“厅面（Hall-face）和几个少年正说山上雪堆里困住了几头麋鹿，倘若他们入山猎鹿，我或可与之同行。”
+「是啊，」石面道，「这么好的天，你有何打算？可要入林去？」
+
+「或许罢，父亲，」金鬃道，「厅面（Hall-face）和几个少年正说山上雪堆里困住了几头麋鹿，倘若他们入山猎鹿，我或可与之同行。」
 
 ===Original===
 “Ah, son,” quoth Stone-face, “thou wilt look to see other kind of beasts than elks. Things may ye fall in with there who may not be impounded in the snow like to elks, but can go light-foot on the top of the soft drift from one place to another.”
@@ -2004,9 +2042,9 @@ Thus he stood a while, his thoughts wandering now, till presently he heard foots
 Said Gold-mane: “Father, fear me not; I shall either refrain me from the wood, or if I go, I shall go to hunt the wood-deer with other hunters. But since thou hast come to me, tell me more about the wood, for thy tales thereof are fair.”
 
 ===Chinese===
-“唉，儿啊，”石面道，“你将看到的，怕不只是麋鹿之类的兽。林中或有那种生灵，并不像麋鹿一般被困雪中，却能以轻足踏在软雪堆之巅，自一处飘忽至另一处。”
+「唉，儿啊，」石面道，「你将看到的，怕不只是麋鹿之类的兽。林中或有那种生灵，并不像麋鹿一般被困雪中，却能以轻足踏在软雪堆之巅，自一处飘忽至另一处。」
 
-金鬃道：“父亲，勿为我忧；我要么自禁不入林，要么即便入林，也只与其他猎户一同猎那林鹿。但你既已来此，便再多与我讲讲那林中之事罢，你那些故事着实动人。”
+金鬃道：「父亲，勿为我忧；我要么自禁不入林，要么即便入林，也只与其他猎户一同猎那林鹿。但你既已来此，便再多与我讲讲那林中之事罢，你那些故事着实动人。」
 
 ===Original===
 “Yea,” said Stone-face, “fair tales of foul things, as oft it befalleth in the world. Hearken now! if thou deemest that what thou seekest shall come readier to thine hand because of the winter and the snow, thou errest. For the wights that waylay the bodies and souls of the mighty in the wildwood heed such matters nothing; yea and at Yuletide are they most abroad, and most armed for the fray. Even such an one have I seen time agone, when the snow was deep and the wind was rough; and it was in the likeness of a woman clad in such raiment as the Bride bore last night, and she trod the snow light-foot in thin raiment where it would scarce bear the skids of a deft snow-runner. Even so she stood before me; the icy wind blew her raiment round about her, and drifted the hair from her garlanded head toward me, and she as fair and fresh as in the midsummer days. Up the fell she fared, sweetest of all things to look on, and beckoned on me to follow; on me, the Warrior, the Stout-heart; and I followed, and between us grief was born; but I it was that fostered that child and not she. Always when she would be, was she merry and lovely; and even so is she now, for she is of those that be long-lived. And I wot that thou hast seen even such an one!”
@@ -2014,9 +2052,10 @@ Said Gold-mane: “Father, fear me not; I shall either refrain me from the wood,
 “Tell me more of thy tales, foster-father,” said Gold-mane, “and fear not for me!”
 
 ===Chinese===
-“是啊，”石面道，“美哉斯言，所述却乃是恶物——世间之事，往往如此。你且听好！你若以为因时值隆冬、大雪封山，你所求之物便会更易到手，那你便错了。盖因那些在莽林之中、专伺天下豪杰之身与魂的精怪，并不把这些放在心上；不仅如此，每逢岁末冬至节，它们反而最为出没，最为严阵以待。昔年大雪方深、寒风正烈之时，我亦曾亲眼见过这样一个：她作女子之形，衣裳恰如新娘昨夜所穿；她衣衫单薄，却以轻足踏雪，行于连善行雪之能人的雪板都几乎承不住的软雪之上。她便那样立于我前；寒风将她衣袂吹得团团旋转，自她戴花环的首上，将发丝朝着我的方向飘送；她容颜之美、气色之鲜，恰如仲夏之日。她向山上行去，乃天地之间至美之物，招手令我相随；令的乃是我——武士、壮心；我便随了，于是乎悲伤在我们之间诞生；然而抚育此子的，乃是我，并不是她。她想欢愉之时，无不娇美可爱；时至今日依然如此，盖因其乃长生之属。我知你所见者，亦是这般一个！”
 
-“义父，再讲几个你的故事罢，”金鬃道，“不必为我担忧！”
+「是啊，」石面道，「美哉斯言，所述却乃是恶物——世间之事，往往如此。你且听好！你若以为因时值隆冬、大雪封山，你所求之物便会更易到手，那你便错了。盖因那些在莽林之中、专伺天下豪杰之身与魂的精怪，并不把这些放在心上；不仅如此，每逢岁末冬至节，它们反而最为出没，最为严阵以待。昔年大雪方深、寒风正烈之时，我亦曾亲眼见过这样一个：她作女子之形，衣裳恰如新娘昨夜所穿；她衣衫单薄，却以轻足踏雪，行于连善行雪之能人的雪板都几乎承不住的软雪之上。她便那样立于我前；寒风将她衣袂吹得团团旋转，自她戴花环的首上，将发丝朝着我的方向飘送；她容颜之美、气色之鲜，恰如仲夏之日。她向山上行去，乃天地之间至美之物，招手令我相随；令的乃是我——武士、壮心；我便随了，于是乎悲伤在我们之间诞生；然而抚育此子的，乃是我，并不是她。她想欢愉之时，无不娇美可爱；时至今日依然如此，盖因其乃长生之属。我知你所见者，亦是这般一个！」
+
+「养父，再讲几个你的故事罢，」金鬃道，「不必为我担忧！」
 
 ===Original===
 “Ah, son,” he said, “mayst thou have no such tales to tell to those that shall be young when thou art old. Yet hearken! We sat in the hall together and there was no third; and methought that the birds sang and the flowers bloomed, and sweet was their savour, though it was midwinter. A rose-wreath was on her head; grapes were on the board, and fair unwrinkled summer apples on the day that we feasted together. When was the feast? sayst thou. Long ago. What was the hall, thou sayest, wherein ye feasted? I know not if it were on the earth or under it, or if we rode the clouds that even. But on the morrow what was there but the stark wood and the drift of the snow, and the iron wind howling through the branches, and a lonely man, a wanderer rising from the ground. A wanderer through the wood and up the fell, and up the high mountain, and up and up to the edges of the ice-river and the green caves of the ice-hills. A wanderer in spring, in summer, autumn and winter, with an empty heart and a burning never-satisfied desire; who hath seen in the uncouth places many an evil unmanly shape, many a foul hag and changing ugly semblance; who hath suffered hunger and thirst and wounding and fever, and hath seen many things, but hath never again seen that fair woman, or that lovely feast-hall.
@@ -2024,9 +2063,10 @@ Said Gold-mane: “Father, fear me not; I shall either refrain me from the wood,
 “All praise and honour to the House of the Face, and the bounteous valiant men thereof! and the like praise and honour to the fair women whom they wed of the valiant and goodly House of the Steer!”
 
 ===Chinese===
-“唉，儿啊，”他说，“愿到你年迈之时，对那些那时正当年轻之人，你并无此类故事可讲。然你且听好！我们曾同坐于一座厅堂之内，并无第三人；我恍惚闻得鸟啼鸣、花盛开，其味馨香，虽其时乃是仲冬。她首戴玫瑰花环，案上陈着葡萄，还有光洁无皱的夏日苹果——那是我们一同设宴之日。你问那是何时？我说：很久以前。你又问，那设宴之厅堂是何处？我不知其究竟在地上、还是在地下，抑或我们那夜是骑在云上。然到了次日，眼前还剩下什么呢？不过荒寒之林、堆积之雪、铁一般的寒风穿啸于枝柯之间，以及一个孤独之人，一个自地上爬起来的流浪者。这流浪者穿过林莽、攀上那荒山、再攀上那高山，再往上、再往上，直攀到冰河之涯、冰山的翠洞之前。这流浪者，春也如是，夏也如是，秋也如是，冬也如是，怀着一颗空空之心，一团永难餍足的欲火；他在幽僻不毛之地，曾见无数邪恶非人之形、无数丑陋妖妪与变幻之恶相；他曾历饥渴、创伤、寒热，曾见过诸多事物，却再未曾见过那美貌之女，亦未曾再见那可爱之宴厅。
 
-“愿一切赞颂与荣耀归于面神之宅（the House of the Face），归于其中慷慨英勇的男儿！亦愿同样的赞颂与荣耀归于他们所婚娶的、那英勇美好的牡牛之族（the House of the Steer）中的美貌女子！”
+「唉，儿啊，」他说，「愿到你年迈之时，对那些那时正当年轻之人，你并无此类故事可讲。然你且听好！我们曾同坐于一座厅堂之内，并无第三人；我恍惚闻得鸟啼鸣、花盛开，其味馨香，虽其时乃是仲冬。她首戴玫瑰花环，案上陈着葡萄，还有光洁无皱的夏日苹果——那是我们一同设宴之日。你问那是何时？我说：很久以前。你又问，那设宴之厅堂是何处？我不知其究竟在地上、还是在地下，抑或我们那夜是骑在云上。然到了次日，眼前还剩下什么呢？不过荒寒之林、堆积之雪、铁一般的寒风穿啸于枝柯之间，以及一个孤独之人，一个自地上爬起来的流浪者。这流浪者穿过林莽、攀上那荒山、再攀上那高山，再往上、再往上，直攀到冰河之涯、冰山的翠洞之前。这流浪者，春也如是，夏也如是，秋也如是，冬也如是，怀着一颗空空之心，一团永难餍足的欲火；他在幽僻不毛之地，曾见无数邪恶非人之形、无数丑陋妖妪与变幻之恶相；他曾历饥渴、创伤、寒热，曾见过诸多事物，却再未曾见过那美貌之女，亦未曾再见那可爱之宴厅。
+
+「愿一切赞颂与荣耀归于面神之宅（the House of the Face），归于其中慷慨英勇的男儿！亦愿同样的赞颂与荣耀归于他们所婚娶的、那英勇美好的犍牛族（the House of the Steer）中的美貌女子！」
 
 ===Original===
 “Even so say I,” quoth Gold-mane calmly; “but now wend we aback to the House, for it is morning indeed, and folk will be stirring there.”
@@ -2034,9 +2074,10 @@ Said Gold-mane: “Father, fear me not; I shall either refrain me from the wood,
 So they turned from the bridge together; and Stone-face was kind and fatherly, and was telling his foster-son many wise things concerning the life of a chieftain, and the giving-out of dooms and the gathering for battle; to all which talk Face-of-god seemed to hearken gladly, but indeed hearkened not at all; for verily his eyes were beholding that snowy waste, and the fair woman upon it; even such an one as Stone-face had told of.
 
 ===Chinese===
-“我亦如是说，”金鬃从容道，“但我们这便回宅中去罢，毕竟天已大亮，宅里的人都要起身了。”
 
-二人便一同离了桥；石面慈和关切，犹如慈父，一路上对义子讲了许多智者之言，论及首领之生涯、判决之颁下、征伐之点兵；对这一切话语，面神似乎欣然倾听，实则一句也未入耳；因为他的双目所凝望的，实是那一片雪荒之野，以及立于其上的那美貌之女——恰如石面所讲述的那一种。
+「我亦如是说，」金鬃从容道，「但我们这便回宅中去罢，毕竟天已大亮，宅里的人都要起身了。」
+
+二人便一同离了桥；石面慈和关切，犹如慈父，一路上对养子讲了许多智者之言，论及首领之生涯、判决之颁下、征伐之点兵；对这一切话语，面神似乎欣然倾听，实则一句也未入耳；因为他的双目所凝望的，实是那一片雪荒之野，以及立于其上的那美貌之女——恰如石面所讲述的那一种。
 
 ## XIII They Fare to the Hunting of the Elk / 十三 众人出猎麋鹿
 
@@ -2066,7 +2107,7 @@ Then perforce they made stay, and gathered together under a bent which by good l
 
 然而他们方才上路不多时，前述之东南风便越刮越大，终至狂风大作，又夹着一阵细雪飞旋；众人仍勉力前行，却走得甚慢，到后来飞雪浓密，相隔五步之遥竟彼此不能相辨。
 
-无奈之下众人只得停下，幸而撞见一处背风土坡，便聚于其下，得以避开飞雪最猛之处。他们便在那里暂避，不到一个钟头，飞雪渐止，风亦息；再过一会儿便豁然晴朗，日头明晃晃地照着，初生渐盈之月皓白高悬于天；霜寒反倒比前更重。
+无奈之下众人只得停下，幸而撞见一处背风土坡，便聚于其下，得以避开飞雪最猛之处。他们便在那里暂避，不到一个小时，飞雪渐止，风亦息；再过一会儿便豁然晴朗，日头明晃晃地照着，初生渐盈之月皓白高悬于天；霜寒反倒比前更重。
 
 ===Original===
 This seemed good to them; but now that they could see each other's faces they fell to telling over their company, and there was none missing save Face-of-god. They were somewhat dismayed thereat, but knew not what to do, and they deemed he might not be far off, either a little behind or a little ahead; and Hall-face said:
@@ -2090,7 +2131,7 @@ Then was there some jeering at him that he was come back empty-handed from the h
 Face-of-god laughed and answered but little, and they all betook them to the House of the Face and held high feast therein, for as late as the night was, in honour of this Hunting of the Elk.
 
 ===Chinese===
-且说众人到达堡镇之时，已是深夜，所携死兽甚是沉重；但他们并不以夜行为意，盖因月色明亮，几乎如同白昼。然而当他们来到屯门之时，堡中的户长与少年们已执火炬、捧美酒齐集相迎。金鬃也先他们而归——已回来足足两个钟头了；只见他身着节庆华服，对他们微笑而立。
+且说众人到达堡镇之时，已是深夜，所携死兽甚是沉重；但他们并不以夜行为意，盖因月色明亮，几乎如同白昼。然而当他们来到屯门之时，堡中的户长与少年们已执火炬、捧美酒齐集相迎。金鬃也先他们而归——已回来足足两个小时了；只见他身着节庆华服，对他们微笑而立。
 
 于是有人取笑他空手而归、说他经不起风雪、半途而废；他却一笑置之，盖因这一切不过是戏耍玩笑，因众人素知他是个厉害的猎手、硬朗的林中汉子；又素来当他是个宝——倘若他真如某些人所担心的那样葬身雪海，必是莫大损失：他的兄弟厅面则搂住他亲了一口，对他说道：「下次你再去林中，我必与你并肩同行、寸步不离，到那时，你遭逢的故事我自然就知道了，料想必不是一桩乏味之事。」
 
@@ -2118,9 +2159,10 @@ But it must be told of Gold-mane that what had befallen him was in this wise. Hi
 Thitherward he made, as a man might, seeing nothing else to note before him; but he had not made many strides when forth from behind the crag by the pine-trees came a man; and at first Face-of-god thought it might be one of his hunting-fellows gone astray, and he hailed him in a loud voice, but as he looked he saw the sun flash back from a bright helm on the newcomer’s head; albeit he kept on his way till there was but a space of two hundred yards between them; when lo! the helm-bearer notched a shaft to his bent bow and loosed at Face-of-god, and the arrow came whistling and passed six inches by his right ear. Then Face-of-god stopped perplexed with his case; for he was on the deep snow in his skids, with his bow unbent, and he knew not how to bend it speedily. He was loth to turn his back and flee, and indeed he scarce deemed that it would help him. Meanwhile of his tarrying the archer loosed again at him, and this time the shaft flew close to his left ear. Then Face-of-god thought to cast himself down into the snow, but he was ashamed; till there came a third shaft which flew over his head amidmost and close to it. “Good shooting on the Mountain!” muttered he; “the next shaft will be amidst my breast, and who knows whether the Alderman’s handiwork will keep it out.”
 
 ===Chinese===
-至于金鬃（Gold-mane），其所遭之事，原是这般。他那雪板的绑带确乎断了，他便停下来修理；待修好该修之处，抬头一看，四下并无人影——一则风雪迷眼，二则众人已前行了一段路；于是他立起身来，不再耽搁，并不照原定方向继续往猎鹿之地去，反而转身向北偏东，急急朝那一处方位奔去，因为他想那条路或许能引他到他曾作过客的山厅（Mountain-hall）。他不等风雪放晴，便径自冲入风雪最浓处；好在风势略在背后，倒使他走得更快。及至飞雪最为狂暴之时，他在一处洼地里、一丛他撞见的荆棘背后，稍稍躲避片刻。雪势一减，他便重新上路；末了，待风雪全消、阳光普照，他发觉自己已在一道长长的山岭斜坡之上，满覆深厚而光滑的白雪；坡之高处，一方巨崖自雪中拔起，足有五十尺光秃秃高出雪面；近处还有些乱石，但都不甚大，他料想（因雪深之故）崖之这一侧乃是一片崎岖破碎之地；而那一侧，立着三株大松，俱被积雪压得弯折、纠缠作一处。
 
-他朝那边走去，也是势所必然——眼前别无可注意之物；然而他没走几步，便见从松树旁那方巨崖背后走出一个人来；面神起初以为是同行猎手中走失的一员，便高声呼喝；但定睛一看，却见阳光从来人头上的一顶明亮头盔上闪回；虽然如此，他仍继续前行，直至两人之间只剩二百步之距；忽然！那戴盔之人将一支箭搭上弯弓，朝面神便射，箭矢呼啸而至，擦着他右耳六寸飞过。面神当下站住，进退两难：他脚踏雪板、立于深雪之上，弓未上弦，又不知如何能迅速上弦。他不愿转身逃走，而且也几乎觉得逃亦无益。就在他迟疑之际，那弓手又朝他射来一箭，这一回箭矢紧贴他左耳飞过。面神心想索性扑倒在雪中，却又觉羞惭；直到第三箭飞来，正从他头顶中央、贴着头皮掠过。"山上好箭法！"他低声咕哝，"下一箭可要射进我胸口了，谁知道长老的手艺挡不挡得住。"
+至于金鬃（Gold-mane），其所遭之事，原是这般。他那雪板的绑带确乎断了，他便停下来修理；待修好该修之处，抬头一看，四下并无人影——一则风雪迷眼，二则众人已前行了一段路；于是他立起身来，不再耽搁，并不照原定方向继续往猎麋之地去，反而转身向北偏东，急急朝那一处方位奔去，因为他想那条路或许能引他到他曾作过客的山厅（Mountain-hall）。他不等风雪放晴，便径自冲入风雪最浓处；好在风势略在背后，倒使他走得更快。及至飞雪最为狂暴之时，他在一处洼地里、一丛他撞见的荆棘背后，稍稍躲避片刻。雪势一减，他便重新上路；末了，待风雪全消、阳光普照，他发觉自己已在一道长长的山岭斜坡之上，满覆深厚而光滑的白雪；坡之高处，一方巨崖自雪中拔起，足有五十尺光秃秃高出雪面；近处还有些乱石，但都不甚大，他料想（因雪深之故）崖之这一侧乃是一片崎岖破碎之地；而那一侧，立着三株大松，俱被积雪压得弯折、纠缠作一处。
+
+他朝那边走去，也是势所必然——眼前别无可注意之物；然而他没走几步，便见从松树旁那方巨崖背后走出一个人来；面神起初以为是同行猎手中走失的一员，便高声呼喝；但定睛一看，却见阳光从来人头上的一顶明亮头盔上闪回；虽然如此，他仍继续前行，直至两人之间只剩二百步之距；忽然！那戴盔之人将一支箭搭上弯弓，朝面神便射，箭矢呼啸而至，擦着他右耳六寸飞过。面神当下站住，进退两难：他脚踏雪板、立于深雪之上，弓未上弦，又不知如何能迅速上弦。他不愿转身逃走，而且也几乎觉得逃亦无益。就在他迟疑之际，那弓手又朝他射来一箭，这一回箭矢紧贴他左耳飞过。面神心想索性扑倒在雪中，却又觉羞惭；直到第三箭飞来，正从他头顶中央、贴着头皮掠过。「山上好箭法！」他低声咕哝，「下一箭可要射进我胸口了，谁知道长老的手艺挡不挡得住。」
 
 ===Original===
 So he cried aloud: “Thou shootest well, brother; but art thou a foe? If thou art, I have a sword by my side, and so hast thou; come hither to me, and let us fight it out friendly if we must needs fight.”
@@ -2132,11 +2174,12 @@ As they drew nearer he beheld the face of the newcomer, and deemed that he had s
 She laughed out loud again, as she stopped herself within three feet of him, and said:
 
 ===Chinese===
-于是他高声喊道："兄弟，你箭法不错；可你是敌人么？若是敌人，我腰间有剑，你也有；请到我跟前来，倘若非打不可，咱们就痛痛快快地较量一番。"
+
+于是他高声喊道：「兄弟，你箭法不错；可你是敌人么？若是敌人，我腰间有剑，你也有；请到我跟前来，倘若非打不可，我们便痛痛快快地较量一番。」
 
 一阵笑声顺风传来，清亮而略带尖细；那弓手踏着雪板飞速朝他而来，手中除了弓之外再无别样兵器；面神因此并未拔剑，只站在那里纳罕。
 
-两人渐近，他端详来人的脸，觉得似曾相识；不多时，纵然那张脸被御寒的兜帽严严裹住，他已辨出那是弓女（Bow-may）的面孔，红润而含笑。
+两人渐近，他端详来人的脸，觉得似曾相识；不多时，纵然那张脸被御寒的兜帽严严裹住，他已辨出那是弓娥（Bow-may）的面孔，红润而含笑。
 
 她又放声大笑，在距他三尺之内收住脚步，说道：
 
@@ -2150,11 +2193,12 @@ Said Gold-mane: “Hail to thee, Bow-may! and glad am I to see thee. But thou li
 And she caught his hand in hers, and they went speedily down the slopes toward the great oak-wood, the wind whistling past their ears.
 
 ===Chinese===
-"是啊，黄发（Yellow-hair）朋友，我们听说了那些鹿的事，料定你会在这一带；我从崖后走出来、看见你一脸茫然站在那里，便立刻认出了你。"
 
-金鬃道："弓女，向你问好！见到你我很欢喜。可你说认得我，这话却是假的；不然你为何朝我连射三箭？你对所有的朋友未必都这般手快吧：你们山中之民（the Mountain-folk）的见面礼，可真够锋利的。"
+「是啊，黄发（Yellow-hair）朋友，我们听说了那些麋鹿的事，料定你会在这一带；我从崖后走出来、看见你一脸茫然站在那里，便立刻认出了你。」
 
-"你这嘴甜的小子，"她说，"我喜欢见你、喜欢听你说话，可眼下我得催你动身了；咱们别在这里站着了。且下到林子里去，在那里脱下雪板、坐下，到时我再把消息告诉你。来吧！"
+金鬃道：「弓娥，向你问好！见到你我很欢喜。可你说认得我，这话却是假的；不然你为何朝我连射三箭？你对所有的朋友未必都这般手快吧：你们山中之民（the Mountain-folk）的见面礼，可真够锋利的。」
+
+「你这嘴甜的小子，」她说，「我喜欢见你、喜欢听你说话，可眼下我得催你动身了；我们别在这里站着了。且下到林子里去，在那里脱下雪板、坐下，到时我再把消息告诉你。来吧！」
 
 她便一把握住他的手，两人一同飞快地顺坡而下，朝那片大柞林奔去，风从他们耳畔呼啸而过。
 
@@ -2168,13 +2212,14 @@ So Face-of-god held his peace, and they went on swiftly side by side. But it was
 “Thou art good so do as I bid thee; but see thou, sweet playmate, for all thou art a chieftain’s son, thou wert but featherbrained to ask me why I shot at thee. I shoot at thee! that were a fine tale to tell her this even! Or dost thou think that I could shoot at a big man on the snow at two hundred paces and miss him three times? Unless I aimed to miss.”
 
 ===Chinese===
-"我们去哪里？"他问。
 
-她答道："我要给你指一条回家的路，这漫天大雪之中你自己定然认不得。来，别多话！不到林子里，我决不把话告诉你：所以咱们越早到那里，你便越早称心。"
+「我们去哪里？」他问。
 
-面神便不再言语，两人并肩疾行。然弓女素来不是久默之人，不多时她便开口道：
+她答道：「我要给你指一条回家的路，这漫天大雪之中你自己定然认不得。来，别多话！不到林子里，我决不把话告诉你：所以我们越早到那里，你便越早称心。」
 
-"你这般听话、由我差遣，很好；可是你瞧，好性儿的玩伴，你虽是首领之子，却来问我为何朝你射箭，未免太过轻率了。我朝你射箭！这事今儿晚上要是讲给她听，倒是一桩好故事！难不成你以为，我能在大雪之上、二百步外朝一条大汉连射三箭都射不中？除非我本就存心射偏。"
+面神便不再言语，两人并肩疾行。然弓娥素来不是久默之人，不多时她便开口道：
+
+「你这般听话、由我差遣，很好；可是你瞧，好性儿的玩伴，你虽是首领之子，却来问我为何朝你射箭，未免太过轻率了。我朝你射箭！这事今儿晚上要是讲给她听，倒是一桩好故事！难不成你以为，我能在大雪之上、二百步外朝一条大汉连射三箭都射不中？除非我本就存心射偏。」
 
 ===Original===
 “Yea, Bow-may,” said he, “art thou so deft a Bow-may? Thou shalt be in my company whenso I fare to battle.”
@@ -2186,11 +2231,12 @@ He laughed somewhat lightly; but she looked on him soberly and said: “Laugh in
 So on they sped very swiftly, for their way was mostly down hill, so that they were soon amongst the outskirting trees of the wood, and presently after reached the edge of the thicket, beyond which the ground was but thinly covered with snow.
 
 ===Chinese===
-"好一个弓女，"他说，"你箭术竟如此了得？今后我但凡上阵杀敌，你须得与我同行。"
 
-"可不是么，"她说，"你这话说得半点不差：我别处不去，定在你身旁；我的弓在你手下，决不亚于一面好盾。"
+「好一个弓娥，」他说，「你箭术竟如此了得？今后我但凡上阵杀敌，你须得与我同行。」
 
-他略略轻笑；她却正色看着他，说道："到了上阵那日，你若还这般笑法，我们便很满意你了！"
+「可不是么，」她说，「你这话说得半点不差：我别处不去，定在你身旁；我的弓在你手下，决不亚于一面好盾。」
+
+他略略轻笑；她却正色看着他，说道：「到了上阵那日，你若还这般笑法，我们便很满意你了！」
 
 于是他们飞快前行，因一路大半是下坡，不多时便到了林子外缘的树间，又过片刻便到了丛林边上，自那以远，地上的积雪便已很薄。
 
@@ -2206,15 +2252,16 @@ And she sighed therewith. But he said: “Hold up thine heart, Bow-may! On the w
 > “Seek not to me again till thou hast the token; else assuredly wilt thou be slain, and I shall be sorry for many a day. Thereof as now I may not tell thee more. Now as to the token: When March is worn two weeks fail not to go to and fro on the place of the Maiden Ward for an hour before sunrise every day till thou hear tidings.”
 
 ===Chinese===
-他们便在那里脱下雪板，走入密林，在一株鹅耳枥树下坐定；金鬃还没来得及张口说话，弓女便抢先说道：
 
-"幸亏我撞见了你，谷民，不然这会儿怕要闹出人命来；凡事她都安排得妥妥帖帖，唯独你这样去找她，却是行事莽撞。听着！你以为把我和我的消息一同讨到手里，便是做了件聪明事么？哼，你或去忙着猎鹿、或安安稳稳坐在家里，照样会听到我的消息，再过一两日你便会在堡镇见到我，由我告诉你信物（the token）易手之事。只可惜我错过了那一幕，因为我本极想亲眼看一看面神之宅，看一看你端坐于诸位首领亲族之间、一派尊严的模样。"
+他们便在那里脱下雪板，走入密林，在一株鹅耳枥树下坐定；金鬃还没来得及张口说话，弓娥便抢先说道：
 
-她说着便叹了口气。他却说："弓女，且提起精神来！凭一个真汉子的话，那一日定会到来的。来吧，伙伴，把你的话讲给我听！"
+「幸亏我撞见了你，谷民，不然这会儿怕要闹出人命来；凡事她都安排得妥妥帖帖，唯独你这样去找她，却是行事莽撞。听着！你以为把我和我的消息一同讨到手里，便是做了件聪明事么？哼，你或去忙着猎麋、或安安稳稳坐在家里，照样会听到我的消息，再过一两日你便会在堡镇见到我，由我告诉你信物（the token）易手之事。只可惜我错过了那一幕，因为我本极想亲眼看一看面神之宅，看一看你端坐于诸位首领亲族之间、一派尊严的模样。」
 
-"好，"她说，"我如今只得在这荒林之中，把本该在厅堂里告诉你的话告诉你了。仔细听着，这便是那口信："
+她说着便叹了口气。他却说：「弓娥，且提起精神来！凭一个真汉子的话，那一日定会到来的。来吧，伙伴，把你的话讲给我听！」
 
-> "在你取得信物之前，切勿再来寻我；否则你定会被杀，而我也将为此伤心多日。此事眼下我不便多讲。至于信物：待三月已过两周，你务必每日在日出之前一个时辰，到少女岗（the Maiden Ward）那地方来回行走，直到听见消息为止。"
+「好，」她说，「我如今只得在这荒林之中，把本该在厅堂里告诉你的话告诉你了。仔细听着，这便是那口信：」
+
+> 「在你取得信物之前，切勿再来寻我；否则你定会被杀，而我也将为此伤心多日。此事眼下我不便多讲。至于信物：待三月已过两周，你务必每日在日出之前一个小时，到少女守（the Maiden Ward）那地方来回行走，直到听见消息为止。」
 
 ===Original===
 “Now,” quoth Bow-may, “hast thou hearkened and understood?”
@@ -2228,15 +2275,16 @@ She said: “Then tell me the words of my message concerning the token.” And h
 Therewith she turned about to him and took his head between her hands, and kissed him well favouredly both cheeks and mouth; and she laughed, albeit the tears stood in her eyes as she said: “Now smelleth the wood sweeter, and summer will come back again. And even thus will I do once more when we stand side by side in battle array.”
 
 ===Chinese===
-"好了，"弓女说，"你可听明白了？"
 
-"听明白了。"他说。
+「好了，」弓娥说，「你可听明白了？」
 
-她说："那你把信物之事的那几句口信复述给我听。"他便一字不差地复述了一遍。她又说：
+「听明白了。」他说。
 
-"很好，别无他话了。眼下我须领你走到你认得路之处；然后你便可再上光滑的雪面，欢欢喜喜回家了。不过，你这灰眼睛的家伙，在做这最后一桩事之前，我得先向你讨些酬劳。"
+她说：「那你把信物之事的那几句口信复述给我听。」他便一字不差地复述了一遍。她又说：
 
-说着她便转过身来面对他，双手捧住他的头，大大方方地亲了他两颊和嘴；她笑了起来，尽管眼中含着泪，说道："如今这林子闻起来更香了，夏日也终会再回来。待到有一日我们并肩列于战阵之上，我还要这般再做一次。"
+「很好，别无他话了。眼下我须领你走到你认得路之处；然后你便可再上光滑的雪面，欢欢喜喜回家了。不过，你这灰眼睛的汉子，在做这最后一桩事之前，我得先向你讨些酬劳。」
+
+说着她便转过身来面对他，双手捧住他的头，大大方方地亲了他两颊和嘴；她笑了起来，尽管眼中含着泪，说道：「如今这林子闻起来更香了，夏日也终会再回来。待到有一日我们并肩列于战阵之上，我还要这般再做一次。」
 
 ===Original===
 He smiled kindly on her and nodded as they both rose up from the earth: she had taken off her foul-weather gloves while they spake, and he kissed her hand, which was shapely of fashion albeit somewhat brown, and hard of palm, and he said in friendly wise:
@@ -2248,13 +2296,14 @@ He laughed therewith; she laughed not, but seemed glad, and said soberly:
 “Yea, I may well be thy sister; for belike I also am of the people of the Gods, who have come into these Dales by many far ways. I am of the House of the Ragged Sword of the Kindred of the Wolf. Come, brother, let us toward Wildlake’s Way.”
 
 ===Chinese===
+
 他和颜悦色地朝她笑了笑，点点头，两人一齐从地上起身：方才说话间她已脱下御寒的手套，他便吻了她的手——那手模样姣好，虽则肤色微褐、掌心粗硬——他亲热地说：
 
-"弓女，你是个快活的同行伴侣，多半还会是个忠实的战友。来，你便做我的妹妹，我做你的哥哥，那雪地上的三箭，就此一笔勾销。"
+「弓娥，你是个快活的同行伴侣，多半还会是个忠实的战友。来，你便做我的妹妹，我做你的哥哥，那雪地上的三箭，就此一笔勾销。」
 
 他说着便笑了起来；她却没有笑，但似乎很是欢喜，正色说道：
 
-"是啊，我确可做你的妹妹；因为多半我也是诸神之族的血脉，他们由许多遥远之路来到这些谷中。我出身于狼族（the Kindred of the Wolf）的残剑之宅（the House of the Ragged Sword）。来吧，哥哥，咱们往野湖径去吧。"
+「是啊，我确可做你的妹妹；因为多半我也是诸神之族的血脉，他们由许多遥远之路来到这些谷中。我出身于狼之宗族（the Kindred of the Wolf）的残锋剑之宅（the House of the Ragged Sword）。来吧，哥哥，我们往野湖径去吧。」
 
 ===Original===
 Therewith she went before him and led through the thicket as by an assured and wonted path, and he followed hard at heel; but his thought went from her for a while; for those words of brother and sister that he had spoken called to his mind the Bride, and their kindness of little children, and the days when they seemed to have nought to do but to make the sun brighter, and the flowers fairer, and the grass greener, and the birds happier each for the other; and a hard and evil thing it seemed to him that now he should be making all these things nought and dreary to her, now when he had become a man and deeds lay before him. Yet again was he solaced by what Bow-may had said concerning battle to come; for he deemed that she must have had this from the Friend’s foreseeing; and he longed sore for deeds to do, wherein all these things might be cleared up and washen clean as it were.
@@ -2262,7 +2311,8 @@ Therewith she went before him and led through the thicket as by an assured and w
 So passed they through the wood a long way, and it was getting dark therein, and Gold-mane said:
 
 ===Chinese===
-说罢她便走在他前头，领他穿过丛林，仿佛走在一条熟稳常走之路，他紧随其后；但他的心思有一阵子从她身上飘开了；因为他方才所说的"哥哥""妹妹"那几句话，唤起了他对新娘的回忆——他们自幼小时的情谊，那些仿佛除了彼此便无事可做、只为使太阳更明、花朵更艳、青草更绿、鸟儿更欢的日子；而眼下他已成了男子汉、面前已有当作之事，却要把这一切都化作她的乌有与凄凉，他只觉这是一桩残酷而不美的事。然而弓女方才所讲将来之战事，又使他心生宽慰；因为他想这话必是出于那位友人（the Friend）的先见之明；他渴望着有事功可为，好让这一切纠葛，仿佛在水中洗净一般、一一涤清。
+
+说罢她便走在他前头，领他穿过丛林，仿佛走在一条熟稳常走之路，他紧随其后；但他的心思有一阵子从她身上飘开了；因为他方才所说的「哥哥」「妹妹」那几句话，唤起了他对新娘的回忆——他们自幼小时的情谊，那些仿佛除了彼此便无事可做、只为使太阳更明、花朵更艳、青草更绿、鸟儿更欢的日子；而眼下他已成了男子汉、面前已有当作之事，却要把这一切都化作她的乌有与凄凉，他只觉这是一桩残酷而不美的事。然而弓娥方才所讲将来之战事，又使他心生宽慰；因为他想这话必是出于那位朋友（the Friend）的先见之明；他渴望着有事功可为，好让这一切纠葛，仿佛在水中洗净一般、一一涤清。
 
 他们就这样穿过林子走了好一大段，林中渐渐暗了下来，金鬃说道：
 
@@ -2276,9 +2326,10 @@ Therewith she turned and went her ways and was soon out of sight, and he went li
 Thus was he at Burgstead and the House of the Face betimes, and before the hunters were gotten back.
 
 ===Chinese===
-"且停下吧，弓女，到这里我认得路了。"
 
-她四下里看了看，说道："是啊，正是如此：方才我正想着许多事。再会吧，好好活着，等到三月来、信物到！"
+「且停下吧，弓娥，到这里我认得路了。」
+
+她四下里看了看，说道：「是啊，正是如此：方才我正想着许多事。再会吧，好好活着，等到三月来、信物到！」
 
 说罢她转身自去，转眼便不见身影；他便轻快地穿过林子，又踏上雪板、沿着谷沿在坚硬的雪面上滑行，直到望楼下，其时月已高悬、清辉满天。
 
@@ -2312,9 +2363,10 @@ These men, said they who told the tidings, were outlanders, and no man had seen 
 Now the Woodland Carle gave them of such things as he had, and was kind and blithe to them: there were in his house besides himself five men of his sons and kindred, and his wife and three daughters and two other maids. So they feasted after the Woodlanders’ fashion, and went to bed a little before midnight. Two hours after, the carle awoke and heard a little stir, and he looked and saw the guests on their feet amidst the hall clad in all their war-gear; and they had betwixt them his two youngest daughters, maids of fifteen and twelve winters, and had bound their hands and done clouts over their mouths, so that they might not cry out; and they were just at point to carry them off. Thereat the goodman, naked as he was, caught up his sword and made at these murder-carles, and or ever they were ware of him he had hewn down one and turned to face the other, who smote at him with his steel axe and gave him a great wound on the shoulder, and therewithal fled out at the open door and forth into the wood.
 
 ===Chinese===
-据报消息之人言道，这两人乃是外乡人，从未有人见过这等模样：他们带着兵器，佩角制短弓、圆盾，身覆角鳞编缀之甲衣；腰间系着弯刀，还有一体锻成之钢斧，皆是上好利器。他们身着大红衣裳，衣上、兵器之上缀银甚多，臂上更套着粗大的银环；而这些银饰看来皆是崭新锃亮。
 
-那林中汉子将自己所有之物尽数款待他们，态度亲切欢愉：他家中除自己外，尚有五个儿子及族中男子、妻子、三个女儿，另有两个使女。于是众人依林中之俗设宴畅饮，将近半夜时便就寝了。过了两个时辰，汉子醒来，听得些许动静，定睛一看，只见那两位客人已披挂齐全、立于厅堂之中；他们二人各挟着他两个最小的女儿——一个十五岁、一个十二岁——已将她们双手反绑、口中塞了布团，使之不能呼救；正要携之遁走。好主人见状，顾不得赤身裸体，抄起佩剑便向这两个杀人恶徒扑去，趁他们尚未察觉，已劈倒一个，转身来迎另一个；那人挥起钢斧向他砍来，在他肩头重重劈了一记，随即夺门而出，窜入林中。
+据报消息之人言道，这两人乃是外乡人，从未有人见过这等模样：他们带着兵器，佩角制短弓、圆盾，身覆角鳞编缀之甲衣；腰间系着弯剑，还有一体锻成之钢斧，皆是上好利器。他们身着大红衣裳，衣上、兵器之上缀银甚多，臂上更套着粗大的银环；而这些银饰看来皆是崭新锃亮。
+
+那林中汉子将自己所有之物尽数款待他们，态度亲切欢愉：他家中除自己外，尚有五个儿子及族中男子、妻子、三个女儿，另有两个使女。于是众人依林中之俗设宴畅饮，将近半夜时便就寝了。过了两个小时，汉子醒来，听得些许动静，定睛一看，只见那两位客人已披挂齐全、立于厅堂之中；他们二人各挟着他两个最小的女儿——一个十五岁、一个十二岁——已将她们双手反绑、口中塞了布团，使之不能呼救；正要携之遁走。好主人见状，顾不得赤身裸体，抄起佩剑便向这两个杀人恶徒扑去，趁他们尚未察觉，已劈倒一个，转身来迎另一个；那人挥起钢斧向他砍来，在他肩头重重劈了一记，随即夺门而出，窜入林中。
 
 ===Original===
 The Woodlander made no stay to raise the cry (there was no need, for the hall was astir now from end to end, and men getting to their weapons), but ran out after the felon even as he was; and, in spite of his grievous hurt, overran him no long way from the house before he had gotten into the thicket. But the man was nimble and strong, and the goodman unsteady from his wound, and by then the others of the household came up with the hue and cry he had gotten two more sore wounds and was just making an end of throttling the felon with his bare hands. So he fell into their arms fainting from weakness, and for all they could do he died in two hours’ time from that axe-wound in his shoulder, and another on the side of his head, and a knife-thrust in his side; and he was a man of sixty winters.
@@ -2322,7 +2374,8 @@ The Woodlander made no stay to raise the cry (there was no need, for the hall wa
 But the stranger he had slain outright; and the one whom he had smitten in the hall died before the dawn, thrusting all help aside, and making no sound of speech.
 
 ===Chinese===
-那林中汉子顾不得呼喊示警（也无需呼喊，因整座大厅此刻已从头到尾骚动起来，众人纷纷抄起兵器），便这般赤身追了出去；虽伤势沉重，仍在那恶徒尚未钻入密林之前不远追上了他。然那人身手矫健、力气甚大，而好主人因伤脚步不稳，待到家中众人闻声呼喝赶来时，他身上又添了两处重伤，正赤手空拳将那恶徒扼至将死。于是他力竭晕厥，倒在众人臂中；众人竭力施救，到底无济于事——两个时辰后他便断了气：肩头那一斧、头侧那一击、胁下那一刀，终送了性命；他已是花甲之年的人了。
+
+那林中汉子顾不得呼喊示警（也无需呼喊，因整座大厅此刻已从头到尾骚动起来，众人纷纷抄起兵器），便这般赤身追了出去；虽伤势沉重，仍在那恶徒尚未钻入密林之前不远追上了他。然那人身手矫健、力气甚大，而好主人因伤脚步不稳，待到家中众人闻声呼喝赶来时，他身上又添了两处重伤，正赤手空拳将那恶徒扼至将死。于是他力竭晕厥，倒在众人臂中；众人竭力施救，到底无济于事——两个小时后他便断了气：肩头那一斧、头侧那一击、胁下那一刀，终送了性命；他已是花甲之年的人了。
 
 至于他赤手扼毙的那名陌生人，早已气绝；而他在厅中劈倒的另一个，则在天亮前也死了——推拒一切救护，不发一言。
 
@@ -2330,7 +2383,8 @@ But the stranger he had slain outright; and the one whom he had smitten in the h
 When these tidings came to Burgstead they seemed great to men, and to Gold-mane more than all. So he and many others took their weapons and fared up to Wildlake’s Way, and so came to the Woodland Carles. But the Woodlanders had borne out the carcasses of those felons and laid them on the green before Wood-grey’s door (for that was the name of the dead goodman), and they were saying that they would not bury such accursed folk, but would bear them a little way so that they should not be vexed with the stink of them, and cast them into the thicket for the wolf and the wildcat and the stoat to deal with; and they should lie there, weapons and silver and all; and they deemed it base to strip such wretches, for who would wear their raiment or bear their weapons after them.
 
 ===Chinese===
-此消息传至堡镇，众人皆以为大事，金鬃尤甚。于是他与许多人一同带上兵器，取道野湖径而上，来到林中汉子之中。林中之民已将那两个恶徒的尸首抬出，陈于林灰（Wood-grey）——这便是那位死去的男主人之名——门前草地上，并说他们不愿埋葬这种可诅咒之人，只想抬到稍远之处、免得受尸臭之扰，然后丢进密林之中，任狼、野猫、白鼬去处置；尸首连同兵器银饰一并扔在那里；他们以为剥此等恶人之物是卑劣行径，因为谁会去穿他们的衣裳、用他们的兵器呢。
+
+此消息传至堡镇，众人皆以为大事，金鬃尤甚。于是他与许多人一同带上兵器，取道野湖径而上，来到林中汉子之中。林中汉子已将那两个恶徒的尸首抬出，陈于林灰（Wood-grey）——这便是那位死去的男主人之名——门前草地上，并说他们不愿埋葬这种可诅咒之人，只想抬到稍远之处、免得受尸臭之扰，然后丢进密林之中，任狼、野猫、白鼬去处置；尸首连同兵器银饰一并扔在那里；他们以为剥此等恶人之物是卑劣行径，因为谁会去穿他们的衣裳、用他们的兵器呢。
 
 ===Original===
 There was a great ring of folk round about them when they of Burgstead drew near, and they shouted for joy to see their neighbours, and made way before them. Then the Dalesmen cursed these murderers who had slain so good a man, and they all praised his manliness, whereas he ran out into the night naked and wounded after his foe, and had fallen like his folk of old time.
@@ -2342,13 +2396,14 @@ It was a bright spring afternoon in that clearing of the Wood, and they looked a
 And some of the older folk of the Woodlanders who stood by hearkened what he said, and deemed his words wise, for they remembered their ancient lore and many a tale of old time.
 
 ===Chinese===
+
 堡镇之人走近时，只见围着一大圈人；众人看见邻人到来，齐声欢呼，为他们让出路来。谷民痛骂这些杀人恶贼——竟害死如此好人；人人称赞那条汉子的壮勇——赤身负伤、连夜追出门外追杀仇敌，正如他先祖当年一般壮烈捐躯。
 
-其时林中空地之上正是一个明媚的春日下午，众人细看那两具尸首；金鬃此前一直沉默寡言、面色郁郁，此时却谈笑风生起来；因为他细看那两人，见其面目全然陌生：身量矮短、罗圈腿、长臂，体型虽小气力却大；蓝眼细小、塌鼻梁、阔口薄唇、肤色黝黑，容貌丑陋至极。他与众人皆纳罕此二人究竟何人、来自何处，因从未见过这等模样的人；林中之民常接待各部各族迷路的外乡人，也说从未见过此等人。但站在金鬃身旁的石面摇头道：
+其时林中空地之上正是一个明媚的春日下午，众人细看那两具尸首；金鬃此前一直沉默寡言、面色郁郁，此时却谈笑风生起来；因为他细看那两人，见其面目全然陌生：身量矮短、罗圈腿、长臂，体型虽小气力却大；蓝眼细小、塌鼻梁、阔口薄唇、肤色黝黑，容貌丑陋至极。他与众人皆纳罕此二人究竟何人、来自何处，因从未见过这等模样的人；林中汉子常接待各部各族迷路的外乡人，也说从未见过此等人。但站在金鬃身旁的石面摇头道：
 
-“野林（the Wildwood）之中藏有许多怪事，这便是其中之一：邪恶精怪之种在其中孕育滋生，有时又如雪一般消融殆尽；这两具尸首，恐怕也是如此。”
+「野林（the Wildwood）之中藏有许多怪事，这便是其中之一：邪恶精怪之种在其中孕育滋生，有时又如雪一般消融殆尽；这两具尸首，恐怕也是如此。」
 
-旁立的几位年长的林中之民闻言，皆觉此言有理——因他们记得古老传说与诸多旧日故事。
+旁立的几位年长的林中汉子闻言，皆觉此言有理——因他们记得古老传说与诸多旧日故事。
 
 ===Original===
 Thereafter they of Burgstead went into Wood-grey’s hall, or as many of them as might, for it was but a poor place and not right great. There they saw the goodman laid on the dais in all his war-gear, under the last tie-beam of his hall, whereon was carved amidst much goodly work of knots and flowers and twining stems the image of the Wolf of the Waste, his jaws open and gaping: the wife and daughters of the goodman and other women of the folk stood about the bier singing some old song in a low voice, and some sobbing therewithal, for the man was much beloved: and much people of the Woodlanders was in the hall, and it was somewhat dusk within.
@@ -2358,7 +2413,8 @@ So the Burgstead men greeted that folk kindly and humbly, and again they fell to
 And this is some of what they sang:
 
 ===Chinese===
-随后堡镇之人走入林灰的厅堂——或者说是尽可能进去的人，因那屋子简陋、并不甚大。只见好主人全身甲胄停于台上，正在厅堂最后一根脊梁之下；梁上于花结、繁花、缠枝诸般精美雕饰之中，刻着一尊荒原之狼的像，狼口大张、獠牙毕露：好主人之妻女及族中其他妇人环绕灵床，低声唱着某首古老歌谣，其间有人呜咽啜泣——因这汉子深得众人爱戴；厅堂之中林中之民甚多，室内颇为昏暗。
+
+随后堡镇之人走入林灰的厅堂——或者说是尽可能进去的人，因那屋子简陋、并不甚大。只见好主人全身甲胄停于台上，正在厅堂最后一根脊梁之下；梁上于花结、繁花、缠枝诸般精美雕饰之中，刻着一尊荒原之狼的像，狼口大张、獠牙毕露：好主人之妻女及族中其他妇人环绕灵床，低声唱着某首古老歌谣，其间有人呜咽啜泣——因这汉子深得众人爱戴；厅堂之中林中汉子甚多，室内颇为昏暗。
 
 堡镇之人谦和地向他们致以慰问，又再称赞那死者，说他的壮举必将在谷中及远近长久传颂；称他无畏之人、大义之士。妇人们闻言，停下低吟与啜泣，骄傲地站起身来、昂首抬眸、双目灼灼；待堡镇之人话音落下，十人一排立于那简陋厅堂的台上，面朝山墙与那饰狼之脊梁，齐声高歌、嘹亮清澈，全然不顾身前身后有何物事。
 
@@ -2492,11 +2548,12 @@ As for Gold-mane he knew not what to think, except that his friends of the Mount
 So wore the days awhile.
 
 ===Chinese===
+
 她们如此唱着：众人闻歌无不激荡，人人忆起先祖之旧日、旌旗远扬于天下的那些岁月。
 
-林中之民竭尽所有款待堡镇之人，随后谷民各自归家；然后日他们又再前来，林灰便在族人云集之中入土安葬。
+林中汉子竭尽所有款待堡镇之人，随后谷民各自归家；然后日他们又再前来，林灰便在族人云集之中入土安葬。
 
-许多人说，那两个恶徒毫无疑问便是洗劫铜拇指（Penny-thumb）与鹿祸（Harts-bane）宅院的那伙人；布赖特林（Brightling）之子布里斯勒（Bristler）起初也是这般想：然过了一阵，待他细想之后，却改了主意；他说此等人若要动手，必先杀人、后行劫掠：还有些人，既不爱铜拇指、也不爱鹿祸，便说道，那伙人何苦偏偏挑中谷中两个最不堪的人来打劫——此二人之死，于旁人而言并无损失，唯其自家方觉损失罢了。
+许多人说，那两个恶徒毫无疑问便是洗劫便士拇（Penny-thumb）与鹿厄（Harts-bane）宅院的那伙人；亮生（Brightling）之子鬃汉（Bristler）起初也是这般想：然过了一阵，待他细想之后，却改了主意；他说此等人若要动手，必先杀人、后行劫掠：还有些人，既不爱便士拇、也不爱鹿厄，便说道，那伙人何苦偏偏挑中谷中两个最不堪的人来打劫——此二人之死，于旁人而言并无损失，唯其自家方觉损失罢了。
 
 至于金鬃，他不知该作何想，只知他山中那些朋友与此事无干。
 
@@ -2512,9 +2569,10 @@ There sat Face-of-god on the bank resting after his toil, and happy was his mood
 As he thought of all this, and how often there he had praised to himself her beauty, which he scarce dared praise to her, he frowned and slowly rose to his feet, and turned toward the chestnut-grove, as though he would go thence that way; but or ever he stepped down from the dyke he turned about again, and even therewith, like the very image and ghost of his thought, lo! the Bride herself coming up from out the brook and wending toward him, her wet naked feet gleaming in the sun as they trod down the tender meadow-saffron and brushed past the tufts of daffodils. He stood staring at her discomforted, for on that day he had much to think of that seemed happy to him, and he deemed that she would now question him, and his mind pondered divers ways of answering her, and none seemed good to him. She drew near and let her skirts fall over her feet, and came to him, her gown hem dragging over the flowers: then she stood straight up before him and greeted him, but reached not forth her hand to him nor touched him. Her face was paler that its wont, and her voice trembled as she spake to him and said:
 
 ===Chinese===
-二月已没入三月，三月又过了十二日；是日晴好明媚，正午前一小时。面神身在堡镇下游不足一里处的一片草地上。他方才正将一头公牛赶入近旁一户人家的牛栏，既费了力气，又耗了耐性，才把那畜生从田间弄进栏里——盖因春日初临、新草初生，那畜生燥热难当。如今他心情甚是畅快，在一处极其宜人之地歇息；那是一片小草地，一侧乃是大片的果园，或可谓甜栗之林，一直延展到南崖脚下：一道清溪横穿草地，流向翻滚河（the Weltering Water），水中无大石，有几处筑了坝，用以漫灌那片低深的牧草草地，溪岸上的青草直长到水边。栗林外缘有一道低堤，仿佛有人在这些树幼时曾为它们筑过一道土围，历经岁月、人畜往来践踏，如今已低矮平缓、四下铺展。此时堤上报春花密密盛开，沿堤各处还可见矮矮的黑刺李，花团锦簇；自草地中央直到溪岸，青草几乎被秋水仙之花尽数遮没，其间又散落点缀着黄水仙；树丛灌木之中，众鸟齐啼，尤以乌鸫为最，歌声最为嘹亮。
 
-面神就坐在堤上，劳顿之后小歇，心绪甚欢；盖因再过两日，他便要踱步于少女之守望（Maiden Ward），等候那将引他往幽谷（Shadowy Vale）而去的信物。于是他坐着，将那位朋友（the Friend）自上次相见后的模样细细唤回心头，竭力要使她的身形立在他面前那繁花之草上；如此一来，没有她，这草地的诸般美景于他便似空荡寂寥。继而又想起，此处原是他与新娘昔日两情相悦的幽会之地；幼时二人常来林中拾栗，事后便坐在那条旧堤上絮絮叨叨；或逢春日和暖，便赤足踏入溪中，去寻溪中的宝贝——小鳟鱼、花朵、以及被水洗得干干净净的玛瑙卵石。是啊，便是不久之前，他们还曾在此相会、如恋人般对谈，就坐在那道堤上，彼时日子美好无瑕，他和她都深爱此地——爱其繁花如锦、深草如毯、佳木葱茏、清流潺潺。
+二月已没入三月，三月又过了十二日；是日晴好明媚，正午前一小时。面神身在堡镇下游不足一英里处的一片草地上。他方才正将一头公牛赶入近旁一户人家的牛栏，既费了力气，又耗了耐性，才把那畜生从田间弄进栏里——盖因春日初临、新草初生，那畜生燥热难当。如今他心情甚是畅快，在一处极其宜人之地歇息；那是一片小草地，一侧乃是大片的果园，或可谓甜栗之林，一直延展到南崖脚下：一道清溪横穿草地，流向翻滚河（the Weltering Water），水中无大石，有几处筑了坝，用以漫灌那片低深的牧草草地，溪岸上的青草直长到水边。栗林外缘有一道低堤，仿佛有人在这些树幼时曾为它们筑过一道土围，历经岁月、人畜往来践踏，如今已低矮平缓、四下铺展。此时堤上报春花密密盛开，沿堤各处还可见矮矮的黑刺李，花团锦簇；自草地中央直到溪岸，青草几乎被秋水仙之花尽数遮没，其间又散落点缀着黄水仙；树丛灌木之中，众鸟齐啼，尤以乌鸫为最，歌声最为嘹亮。
+
+面神就坐在堤上，劳顿之后小歇，心绪甚欢；盖因再过两日，他便要踱步于少女守（the Maiden Ward），等候那将引他往幽谷（Shadowy Vale）而去的信物。于是他坐着，将那位朋友（the Friend）自上次相见后的模样细细唤回心头，竭力要使她的身形立在他面前那繁花之草上；如此一来，没有她，这草地的诸般美景于他便似空荡寂寥。继而又想起，此处原是他与新娘昔日两情相悦的幽会之地；幼时二人常来林中拾栗，事后便坐在那条旧堤上絮絮叨叨；或逢春日和暖，便赤足踏入溪中，去寻溪中的宝贝——小鳟鱼、花朵、以及被水洗得干干净净的玛瑙卵石。是啊，便是不久之前，他们还曾在此相会、如恋人般对谈，就坐在那道堤上，彼时日子美好无瑕，他和她都深爱此地——爱其繁花如锦、深草如毯、佳木葱茏、清流潺潺。
 
 他正想着这一切，又想起自己曾在此多少回暗自赞叹她的美貌——那美貌他几乎不敢当面称扬——想到此处，他皱起眉，缓缓起身，转身朝栗林那边走去，似欲由那一路离去；然而还不等他迈下堤来，却又回过身去；恰在此时，宛如他心思的真身与幻影一般——你看！新娘本人正自溪中上来，朝他走来，赤足湿漉漉的，踏倒娇嫩的秋水仙、拂过一簇簇黄水仙，在日头下闪闪发亮。他怔怔地盯着她，心头大窘；盖因那日他有许多念想，桩桩似都令他欢喜，他只怕她此刻要盘问，心中暗暗盘算了种种答法，却没一条合他的意。她走到近前，任裙裾垂落盖住双足，朝他走来，衣摆拖过满地繁花；随即在他面前笔直站定，向他见礼，却并未向他伸手，也不曾触碰他。她的面色比平日苍白，开口对他说话时声音发颤：
 
@@ -2530,15 +2588,15 @@ She said: “If I be alive when the time comes this gift thou mayst well give me
 She said: “Ah, kinsman, kinsman! Woe on the day that maketh kinship accursed to me because thou desirest it!”
 
 ===Chinese===
-"面神，我要向你求一件礼物。"
+「面神，我要向你求一件礼物。」
 
-"凡你所能求、我所能给的礼物，"他说，"尽都摆在你面前。"
+「凡你所能求、我所能给的礼物，」他说，「尽都摆在你面前。」
 
-她说："若到时候我尚在人世，这件礼物你原是可以给我的。"
+她说：「若到时候我尚在人世，这件礼物你原是可以给我的。」
 
-"好表妹，"他说，"告诉我，你要我给你什么。"他等着她的回答，心中好不自在。
+「好表妹，」他说，「告诉我，你要我给你什么。」他等着她的回答，心中好不自在。
 
-她说："唉，表哥，表哥！可恨这日子，你贪恋着这层亲缘，这亲缘于我却成了咒诅！"
+她说：「唉，表哥，表哥！可恨这日子，你贪恋着这层亲缘，这亲缘于我却成了咒诅！」
 
 ===Original===
 He held his peace and was exceeding sorry; and she said:
@@ -2550,9 +2608,9 @@ He said: “This shalt thou have, and would that I might give thee much more. Wo
 ===Chinese===
 他默然不语，心中极为难过；她说：
 
-"我所求你的礼物便是：将来你成婚之后，把你所生的第二个男孩给我。"
+「我所求你的礼物便是：将来你成婚之后，把你所生的第二个男孩给我。」
 
-他说："这个你必能得到，恨不得我能给你的还多得多。但愿我们还能再做回从前那样的小儿女，就像往日我们在这里玩耍之时。"
+他说：「这个你必能得到，恨不得我能给你的还多得多。但愿我们还能再做回从前那样的小儿女，就像往日我们在这里玩耍之时。」
 
 ===Original===
 She said: “I would have a token of thee that thou shalt show to the God, and swear on it to give me the gift. For the times change.”
@@ -2564,11 +2622,11 @@ She said: “When next thou farest to the Wood, thou shalt bring me back, it may
 She spoke slowly, hanging her head adown, but she lifted it presently and looked into his face and said:
 
 ===Chinese===
-她说："我要你给我一件信物，你好拿到地神（the God）面前，对着它起誓，许我这礼物。因为时日会变。"
+她说：「我要你给我一件信物，你好拿到地神（the God）面前，对着它起誓，许我这礼物。因为时日会变。」
 
-"你要什么样的信物？"他说。
+「你要什么样的信物？」他说。
 
-她说："下次你去林中之时，须给我带一样东西回来——许是你们所坐堤岸上的一朵花，许是你们设宴厅中高台上的一枚木屑，又或者是一只戒指，或那些陌生人惯常佩戴的什么物事。那便是信物了。"
+她说：「下次你去林中之时，须给我带一样东西回来——许是你们所坐堤岸上的一朵花，许是你们设宴厅中高台上的一枚木屑，又或者是一只戒指，或那些陌生人惯常佩戴的什么物事。那便是信物了。」
 
 她说话时低垂着头，语调缓慢；但随即抬起头来，直视他的脸，说道：
 
@@ -2584,15 +2642,16 @@ He said: “I know not surely, may happen in two days, may happen in ten. Why as
 “O friend!” she said, “is it a new thing that I should ask thee whither thou goest and whence thou comest, and the times of thy coming and going. Farewell today! Forget not the token. Woe’s me, that I may not kiss thy fair face!”
 
 ===Chinese===
-"苦啊我，苦啊我，金鬃（Gold-mane）！今日何其可恨——我哀叹自己，却不能连你一同哀叹！因为我知道你的心是欢喜的。整个冬天，我都把这事藏在心头，不敢对你说。可如今春潮涌动，逼得我不得不说。待到夏天来了，又有谁说得准呢？"
+
+「苦啊我，苦啊我，金鬃（Gold-mane）！今日何其可恨——我哀叹自己，却不能连你一同哀叹！因为我知道你的心是欢喜的。整个冬天，我都把这事藏在心头，不敢对你说。可如今春时已至，逼得我不得不说。待到夏天来了，又有谁说得准呢？」
 
 他心中悲痛之极，羞愧使他无言以对，一句话也说不出；她又说道：
 
-"告诉我，金鬃，你何时去那里？"
+「告诉我，金鬃，你何时去那里？」
 
-他说："我也说不准，也许两日之后，也许十日之后。你为何问起？"
+他说：「我也说不准，也许两日之后，也许十日之后。你为何问起？」
 
-"噢，朋友！"她说，"我问你去哪里、从哪里来，问你往来的时候，这难道是头一遭么？今日就此别过！那信物，你别忘了。苦啊我，竟不能亲一亲你这张俊脸！"
+「噢，朋友！」她说，「我问你去哪里、从哪里来，问你往来的时候，这难道是头一遭么？今日就此别过！那信物，你别忘了。苦啊我，竟不能亲一亲你这张俊脸！」
 
 ===Original===
 She spread her arms abroad and lifted up her face as one who waileth, but no sound came from her lips; then she turned about and went away as she had come.
@@ -2608,7 +2667,7 @@ But all that day he was slow to meet the eyes of men; and in the hall that eve h
 
 至于他呢，她走后，他仍怔怔地站在原地，神魂无主，仿佛整个人都散了：盖因他觉得自己作为男子汉的气性减损了——他竟这般深地伤了一位朋友，而此事又多半与他的本意相违。然而他又有些恼她，恼她这般突兀地扑到他跟前，又用这般凌厉的态度、这般寥寥几句话对他说话，叫他竟无从置答；恼她就这样毁了他那日的欢喜与盼望。于是他又在繁花之堤上坐下，心肠渐渐软了下来，又想起从前他们多少次在此地相会，想起他们小时候在这里一同玩过的把戏与游戏。他想起那些当时觉得漫长的日子，如今却觉得短暂，仿佛全合在一处，成了一个故事，一个甜蜜的故事。他胸膛因抽噎而起伏，眼泪涌上眼眶，灼热地刺痛着他；他为那甜蜜的故事哭了起来，哭得正如从前在这条旧堤上哭过一回——那回他们之间生了孩子气的口角，她便走掉，丢下了他。
 
-过了一会儿，他止住哭泣，四下里望了望，生怕有人走来；然后起身，在栗林中来回踱了许久，之后便离开了那片草地，自言自语道："还有明日的明日留给我，那才是守望信物的头一日。"
+过了一会儿，他止住哭泣，四下里望了望，生怕有人走来；然后起身，在栗林中来回踱了许久，之后便离开了那片草地，自言自语道：「还有明日的明日留给我，那才是守望信物的头一日。」
 
 那一整天，他都羞于与人的目光相对；是夜在厅中，他沉默寡言、郁郁寡欢；因为他不时觉得，自己男子汉的气性已有一份离他而去。
 
@@ -2622,17 +2681,19 @@ On the morrow he went thither again, and the morn was wild and stormy with drift
 "It is well: ten days she gave me, so that she might be able to send without fail on one of them; she will not fail me."
 
 ===Chinese===
-次日无消息度过；又过一日，面神一早便起，因这一日是他当值守望之首日，他在一个十分晴朗明媚的清晨，早于约定之时便到了少女岗（the Maiden Ward），在那处来来回回地走，却一无消息。于是他颇为沮丧地离去，心中暗自道："难道说到底，那不过是一句谎言、一场戏弄么？"
+
+次日无消息度过；又过一日，面神一早便起，因这一日是他当值守望之首日，他在一个十分晴朗明媚的清晨，早于约定之时便到了少女守（the Maiden Ward），在那处来来回回地走，却一无消息。于是他颇为沮丧地离去，心中暗自道：「难道说到底，那不过是一句谎言、一场戏弄么？」
 
 次日他又去那里，清晨狂风骤雨，雨沫飘飞，低云在地面之上匆匆掠过；虽然日出之时，云在东方稍稍掀起一角，太阳自诸隘口之间升起，穿过那殷红怒号的乱云。这一早同样没给他带来信物的消息，他心中恼怒烦躁：但近暮之时他道：
 
-"也好：她给了我十日之期，以便她必能于其中一日遣人送来；她不会误我的。"
+「也好：她给了我十日之期，以便她必能于其中一日遣人送来；她不会误我的。」
 
 ===Original===
 So again on the morrow he was there betimes, and the morn was windy as on the day before, but the clouds higher and of better promise for the day. Face-of-god walked to and fro on the Maiden Ward, and as he turned toward Burgstead for the tenth time, he heard, as he deemed, a bowstring twang afar off, and even therewith came a shaft flying heavily like a winged bird, which smote a great standing stone on the other side of the way, where of old some chieftain had been buried, and fell to earth at its foot. He went up to it and handled it, and saw that there was a piece of thin parchment wrapped about it, which indeed he was eager to unwrap at once, but forebore; because he was on the highway, and people were already astir, and even then passed by him a goodman of the Dale with a man of his going afield together, and they gave him the sele of the day. So he went along the highway a little till he came to a place where was a footbridge over into the meadow. He crossed thereby and went swiftly till he reached a rising ground grown over with hazel-trees; there he sat down among the rabbit-holes, the primrose and wild-garlic blooming about him, and three blackbirds answering one another from the edges of the coppice. Straightway when he had looked and seen none coming he broke the threads that were wound about the scroll and the arrow, and unrolled the parchment; and there was writing thereon in black ink of small letters, but very fair, and this is what he read therein:
 
 ===Chinese===
-于是次日他又早早到了那里，清晨风大，与昨日一般，但云层更高，预示此日天气较好。面神在少女岗上来回踱步，当他第十次转身朝堡镇方向望去时，他仿佛听见远处弓弦一响，紧接着一支箭沉重地飞来，犹如一只生翼之鸟，射中路对面一方大立石——那是古时某位酋长的埋骨之所——然后坠落于石脚下。他走上前去，拿起那支箭把弄，见箭上缠着一片薄羊皮纸，他确然急欲即刻展开，却强自忍住；因为他正站在大路之上，人已起来走动，正其时有一位谷中的良人带着他的一名雇工一同下地经过，与他互道了日安。于是他沿大路稍走一段，到了一处有便桥通入草地的地方。他从那里过桥，快步前行，直至抵达一处生满榛树的高地；他在兔穴之间坐下，四周报春花与野蒜盛开，三只乌鸫在矮林边缘彼此应答。他四下一望，见无人来，便立即扯断缠在卷轴与箭上的细线，将羊皮纸展开；其上以黑墨写着细字，却甚工美，他所读到的，是这样的：
+
+于是次日他又早早到了那里，清晨风大，与昨日一般，但云层更高，预示此日天气较好。面神在少女守上来回踱步，当他第十次转身朝堡镇方向望去时，他仿佛听见远处弓弦一响，紧接着一支箭沉重地飞来，犹如一只生翼之鸟，射中路对面一方大立石——那是古时某位酋长的埋骨之所——然后坠落于石脚下。他走上前去，拿起那支箭把弄，见箭上缠着一片薄羊皮纸，他确然急欲即刻展开，却强自忍住；因为他正站在大路之上，人已起来走动，正其时有一位谷中的良人带着他的一名雇工一同下地经过，与他互道了日安。于是他沿大路稍走一段，到了一处有便桥通入草地的地方。他从那里过桥，快步前行，直至抵达一处生满榛树的高地；他在兔穴之间坐下，四周报春花与野蒜盛开，三只乌鸫在矮林边缘彼此应答。他四下一望，见无人来，便立即扯断缠在卷轴与箭上的细线，将羊皮纸展开；其上以黑墨写着细字，却甚工美，他所读到的，是这样的：
 
 ===Original===
 > Come thou to the Mountain Hall by the path which thou knowest of, on the morrow of the day whereon thou readest this. Rise betimes and come armed, for there are other men than we in the wood; to whom thy death should be a gain. When thou art come to the Hall, thou shalt find no man therein; but a great hound only, tied to a bench nigh the dais. Call him by his name, Sure-foot to wit, and give him to eat from the meat upon the board, and give him water to drink. If the day is then far spent, as it is like to be, abide thou with the hound in the hall through the night, and eat of what thou shalt find there; but see that the hound fares not abroad till the morrow’s morn: then lead him out and bring him to the northeast corner of the Hall, and he shall lift the slot for thee that leadeth to the Shadowy Yale. Follow him and all good go with thee.
@@ -2648,7 +2709,8 @@ Then Gold-mane constrained himself to answer the old carle softly; and he thanke
 And now was Face-of-god become wary; and he would not draw men’s eyes and speech on him; so he went afield with Hall-face to deal with the lambs and the ewes, and did like other men. No less wary was he in the hall that even, and neither spake much nor little; and when his father spake to him concerning the Bride, and made game of him as a somewhat sluggish groom, he did not change countenance, but answered lightly what came to hand.
 
 ===Chinese===
-他读过此信，只觉四周大地诚然秀美，竟不知该转向何处、该做何事以尽其欢。他随即折返堡镇，进入面神之宅，其时宅中人皆已起身，天色也渐渐放晴。他将箭藏于外袍之下，因他不愿被人瞧见；于是他走到自己的封闭木榻卧间，将箭收入他贮藏最珍贵之物的箱箧之中；至于卷轴上的字条，则贴身藏在怀中。他欢欣而骄傲地走着，仿佛一个比周遭之人知晓更多更好消息的人。但石面看着他，说道："义子，你心里欢喜。可是春潮涌入你的血液，使你对万物都感到欢悦，还是你得了什么新消息？罢了，我不求你回答；但我有一句良言：下次你入林之时，有一位勇悍的老汉陪在你身边，于你不算坏事；一个爱你之人，事急之际愿为你舍命；一个能在你四下寻觅时为你守望之人。不然就多加小心！因为林中正有邪祟横行，何况还有那两个在汉子镇被杀之凶徒的同伙。"
+
+他读过此信，只觉四周大地诚然秀美，竟不知该转向何处、该做何事以尽其欢。他随即折返堡镇，进入面神之宅，其时宅中人皆已起身，天色也渐渐放晴。他将箭藏于外袍之下，因他不愿被人瞧见；于是他走到自己的封闭木榻卧间，将箭收入他贮藏最珍贵之物的箱箧之中；至于卷轴上的字条，则贴身藏在怀中。他欢欣而骄傲地走着，仿佛一个比周遭之人知晓更多更好消息的人。但石面看着他，说道：「养子，你心里欢喜。可是春时之气涌入你的血液，使你对万物都感到欢悦，还是你得了什么新消息？罢了，我不求你回答；但我有一句良言：下次你入林之时，有一位勇悍的老汉陪在你身边，于你不算坏事；一个爱你之人，事急之际愿为你舍命；一个能在你四下寻觅时为你守望之人。不然就多加小心！因为林中正有邪祟横行，何况还有那两个在汉子镇被杀之凶徒的同伙。」
 
 于是金鬃强自按捺，柔声答那老汉；他诚恳谢过他的好意，说不久之后必当如此。两人之间的话便落下了，石面颇为满意地离去。
 
@@ -2660,7 +2722,8 @@ On the morrow ere the earliest dawn he was afoot, and he clad himself and did on
 He went straight up to the house, his heart beating, and he scarce believing but that he should find the Friend abiding him there: but when he pushed the door it gave way before him at once, and he entered and found no man therein, and the walls stripped bare and no shield or weapon hanging on the panels. But the hound he saw tied to a bench nigh the dais, and the bristles on the beast’s neck arose, and he snarled on Face-of-god, and strained on his leathern leash. Then Face-of-god went up to him and called him by his name, Sure-foot, and gave him his hand to lick, and he brought him water, and fed him with flesh from the meat on the board; so the beast became friendly and wagged his tail and whined and slobbered his hand.
 
 ===Chinese===
-次日最早的天光未露之前，他便已起身，穿戴齐整，披上锁子甲——那是他父亲的手艺，打造精良、坚固护身，下垂及膝；锁子甲之外，又套上一件绣工精美的好看绿外袍：他将战剑佩于腰间，那剑乃是他祖父之作，是一柄极好的剑：其名曰谷卫（Dale-warden）。他头上戴好一顶好盔，背后斜挎一面圆盾，手中提两杆短矛，矛虽短，杆却粗壮，矛头淬钢精良。他如此装束停当，在黎明之前离了堡镇，到了野湖径，便进入林莽。他在路上一刻不停，只在一棵橡树旁站着吃了干粮，那树紧邻那条半隐半现的小径。当他来到那片林中小草地——古屋基址所在之处——他四面张望，因他觉得那是那些丑陋林妖埋伏袭击他的好去处；然而并无异事，他虽俯身小心翼翼地在林间小溪喝了水，却安然无恙。他继续前行；还有几处地方他也走得小心翼翼，因那些地方似有伏匪藏匿之状；不过说实话，整座林子处处都可作为伏匪之所。但他一路并未遇险，终于，距日落尚差一个时辰之际，他来到了那片林中小草地——上一回那个傍晚野披（Wild-wearer）就是在此发起袭击的。
+
+次日最早的天光未露之前，他便已起身，穿戴齐整，披上锁子甲——那是他父亲的手艺，打造精良、坚固护身，下垂及膝；锁子甲之外，又套上一件绣工精美的好看绿外袍：他将战剑佩于腰间，那剑乃是他祖父之作，是一柄极好的剑：其名曰谷卫（Dale-warden）。他头上戴好一顶好盔，背后斜挎一面圆盾，手中提两杆短矛，矛虽短，杆却粗壮，矛头淬钢精良。他如此装束停当，在黎明之前离了堡镇，到了野湖径，便进入林莽。他在路上一刻不停，只在一棵橡树旁站着吃了干粮，那树紧邻那条半隐半现的小径。当他来到那片林中小草地——古屋基址所在之处——他四面张望，因他觉得那是那些丑陋林妖埋伏袭击他的好去处；然而并无异事，他虽俯身小心翼翼地在林间小溪喝了水，却安然无恙。他继续前行；还有几处地方他也走得小心翼翼，因那些地方似有伏匪藏匿之状；不过说实话，整座林子处处都可作为伏匪之所。但他一路并未遇险，终于，距日落尚差一个小时之际，他来到了那片林中小草地——上一回那个傍晚荒服者（Wild-wearer）就是在此发起袭击的。
 
 他直走到屋前，心怦怦直跳，几乎相信自己会在那里看到那位朋友等着他：然而当他推门时，门应手而开，他走进去，发觉其中空无一人，墙壁已光秃秃地剥落，墙板上既无盾牌也无兵器悬挂。但他看见一条猎犬拴在高台近旁一条凳上，那畜生颈毛倒竖，冲着面神龇牙低吼，挣扯着皮索。于是面神走上前去，唤它的名字——稳足——伸手让它舔舐，又给它端水来，用案上之肉喂它；那畜生便友善起来，摇尾呜咽，涎水沾满他一手。
 
@@ -2686,9 +2749,10 @@ So at last after a six hours’ journey they came clean out of the pinewood, and
 Few living things they saw there; up on the neck a few sheep were grazing the scanty grass, but there was none to tend them; yet Face-of-god deemed the sight of them good, for there must be men anigh who owned them. For the rest, the whimbrel laughed across the mires; high up in heaven a great eagle was hanging; once and again a grey fox leapt up before them, and the heath-fowl whirred up from under Face-of-god’s feet. A raven who was sitting croaking on a rock in that first dale stirred uneasily on his perch as he saw them, and when they were passed flapped his wings and flew after them croaking still.
 
 ===Chinese===
-稳足径直领他深入松林之心，林中极为幽暗，好一阵子只有一线微弱的光，穿林之路也极长；但约两个时辰之后，林子略有断缺，他们便到了一个幽深水潭的岸边，潭水无风、绿沉沉的，日光已能全然照在其上。那犬沿着潭边走，毫不迟疑地继续前行，直到树木开始变得矮小、空气变得寒冷——尽管太阳已经升得更高了；因为他们一路上都是不断地向上、再向上。
 
-终于，走了足足六个时辰之后，他们完全走出了松林，眼前是一片光秃秃群山的黑色荒原，再过去——如今看上去近在咫尺——便是巨大的冰峰，那世界尽头的屏障。此时距正午只差一个时辰，高悬的太阳照在他们与那岩石荒原之间的一片泥泞沼泽之上。稳足毫不歇脚，在泥沼之间的条条路径中穿行；又过一个时辰，它将面神引入一道蜿蜒的峡谷，谷中为大石所遮蔽，处处乱石嶙峋、崎岖难行，中间有一线细流涓涓淌过。那犬沿谷而上，走到水流被一块巨石横搭成桥之处，越过此石，登上对岸一道陡坡，登上一道奇峻之极的山鞍——此处时而不过是黑沙上壅塞着散乱的岩石石头，时而则为滋生棉絮般沼草的泥潭所围；处处生着一点稀疏的青草；他处则唯有矮柳，死了又生、生了又死，与苔藓或开着红花的长生草交缠一处；一切都汇成一片荒凉。
+稳足径直领他深入松林之心，林中极为幽暗，好一阵子只有一线微弱的光，穿林之路也极长；但约两个小时之后，林子略有断缺，他们便到了一个幽深水潭的岸边，潭水无风、绿沉沉的，日光已能全然照在其上。那犬沿着潭边走，毫不迟疑地继续前行，直到树木开始变得矮小、空气变得寒冷——尽管太阳已经升得更高了；因为他们一路上都是不断地向上、再向上。
+
+终于，走了足足六个小时之后，他们完全走出了松林，眼前是一片光秃秃群山的黑色荒原，再过去——如今看上去近在咫尺——便是巨大的冰峰，那世界尽头的屏障。此时距正午只差一个小时，高悬的太阳照在他们与那岩石荒原之间的一片泥泞沼泽之上。稳足毫不歇脚，在泥沼之间的条条路径中穿行；又过一个小时，它将面神引入一道蜿蜒的峡谷，谷中为大石所遮蔽，处处乱石嶙峋、崎岖难行，中间有一线细流涓涓淌过。那犬沿谷而上，走到水流被一块巨石横搭成桥之处，越过此石，登上对岸一道陡坡，登上一道奇峻之极的山鞍——此处时而不过是黑沙上壅塞着散乱的岩石石头，时而则为滋生棉絮般沼草的泥潭所围；处处生着一点稀疏的青草；他处则唯有矮柳，死了又生、生了又死，与苔藓或开着红花的长生草交缠一处；一切都汇成一片荒凉。
 
 那里的活物不多；山鞍之上，有几只羊在啃那稀疏的青草，却无人看管；但面神觉得看见它们是件好事，因为附近必有人家拥有它们。除此之外，鹬鸟在泥潭之间啼笑；高天之上悬着一只大鹫；一只灰狐在他们面前一再跃起，松鸡从面神脚下扑棱棱飞起。先前那道峡谷里有一只渡鸦蹲在岩上呱呱直叫，见他们走来，在栖处不安地挪动；待他们过去之后，便扑棱翅膀，一路呱呱叫着追随他们飞来。
 
@@ -2700,7 +2764,8 @@ They made their way through the scattered rocks at the foot of these crags, till
 There lay below him a long narrow vale quite plain at the bottom, walled on the further side as on the hither by sheer rocks of black stone. The plain was grown over with grass, but he could see no tree therein: a deep river, dark and green, ran through the vale, sometimes through its midmost, sometimes lapping the further rock-wall: and he thought indeed that on many a day in the year the sun would never shine on that valley.
 
 ===Chinese===
-他们过那山鞍时略向东行，因地面如此崎岖破碎，行进极慢；又过一个时辰，稳足径直向东下坡，走到那石山鞍沉入另一片荒凉泥沼之处，那泥沼仍向东倾斜，但其尽头被一道峭壁横垣，峭壁之顶劈成种种奇形怪状，黑如煤炭，无草无苔。那犬径直朝那峭壁奔去，金鬃满怀好奇地紧随其后：走近了才看出那峭壁并不甚高，最高之峰距荒原之面也不到五十英尺。
+
+他们过那山鞍时略向东行，因地面如此崎岖破碎，行进极慢；又过一个小时，稳足径直向东下坡，走到那石山鞍沉入另一片荒凉泥沼之处，那泥沼仍向东倾斜，但其尽头被一道峭壁横垣，峭壁之顶劈成种种奇形怪状，黑如煤炭，无草无苔。那犬径直朝那峭壁奔去，金鬃满怀好奇地紧随其后：走近了才看出那峭壁并不甚高，最高之峰距荒原之面也不到五十英尺。
 
 他们在这些峭壁脚下穿行于散乱之石间，直到那石墙看起来最逼窄之处，石间之路转为一条斜穿而过的路径；如今这条路已是十分清晰，多半曾经过人手修整。面神沿着它随那犬下行，心想自己已来到幽谷的门户口，那路陡然急转直下。但他下了一阵之后，右手边的岩壁暂时低伏下去，他便可以从上面俯瞰，看清下面有什么。
 
@@ -2732,7 +2797,8 @@ It was now about two hours after noon, and a broad band of sunlight lay upon the
 She was clad like himself in a green kirtle gaily embroidered and fitting close to her body, and had no gown or cloak over it; she had a golden fillet on her head beset with blue mountain stones, and her hair hung loose behind her.
 
 ===Chinese===
-此时约莫午后两个时辰，一道宽阔的日光铺洒在金鬃脚下那片谷中草地上；他轻快地走下碎石坡，踏过平整的草地，向判决环（the Doom-ring）大步而行，头盔与甲胄在日下熠熠生辉。要到那大厅去，他必得穿过判决环；当他从最后一方大立石后步出之时，便瞧见一个女人立在大厅门口的门槛上——那门离他不过二十来步——他一眼便认出，她正是那位友人（the Friend）。
+
+此时约莫午后两个小时，一道宽阔的日光铺洒在金鬃脚下那片谷中草地上；他轻快地走下碎石坡，踏过平整的草地，向判决环（the Doom-ring）大步而行，头盔与甲胄在日下熠熠生辉。要到那大厅去，他必得穿过判决环；当他从最后一方大立石后步出之时，便瞧见一个女人立在大厅门口的门槛上——那门离他不过二十来步——他一眼便认出，她正是那位朋友（the Friend）。
 
 她与他一般，身着一袭绿色绣花长裙，紧贴合身，色彩鲜丽，外头并不曾罩袍、不披斗篷；她头上束一条金质额带，镶以蓝色山石，头发松松披散于脑后。
 
@@ -2748,7 +2814,7 @@ Her beauty was so exceeding, and so far beyond all memory of her that his mind h
 He lifted her hands to his lips and kissed them timorously, but said nought; and therewithal Sure-foot came running forth from the Hall, and fell to bounding round about them, barking noisily after the manner of dogs who have met their masters again; and still she held his hands and beheld him kindly. Then she called the hound to her, and patted him on the neck and quieted him, and then turned to Face-of-god and laughed happily and said:
 
 ===Chinese===
-“欢迎，金鬃；欢迎，面神！你是二重的欢迎、三重的欢迎。看哪！这便是你所求的那一日：你可觉得欢喜？”
+「欢迎，金鬃；欢迎，面神！你是二重的欢迎、三重的欢迎。看哪！这便是你所求的那一日：你可觉得欢喜？」
 
 他将她的手举至唇边，怯怯地吻了一下，却不曾言语；正此际，稳足（Sure-foot）自大厅中奔出，绕着二人蹦跳打转，汪汪乱吠——正如狗儿重见主人时的那般光景；她仍握着他的手，温柔地注视着他。随后她将那猎犬唤到跟前，拍了拍它的颈子，把它安抚下来，乃转向面神，欣然一笑，说道：
 
@@ -2764,33 +2830,36 @@ He lifted her hands to his lips and kissed them timorously, but said nought; and
 She said soberly, “Such as I might do, I did. But we may not wield everything, for our foes are many, and I feared for thee. But come thou into our house, which is ours, and far more ours than the booth before the pinewood.”
 
 ===Chinese===
-“我并未叫你噤声，你却一言不发。你可安好？”
+「我并未叫你噤声，你却一言不发。你可安好？」
 
-“好。”他说，“岂止是好。”
+「好。」他说，「岂止是好。」
 
-“你瞧来倒是一位英武的战士。”她说，“昨日或今晨，可曾撞见什么敌人？”
+「你瞧来倒是一位英武的战士。」她说，「昨日或今晨，可曾撞见什么敌人？」
 
-“不曾。”他说，“无人阻我；是你将一路都为我安排得顺遂了。”
+「不曾。」他说，「无人阻我；是你将一路都为我安排得顺遂了。」
 
-她肃然道：“力所能及的，我都做了。然而万事非我辈所能尽掌，因我们仇敌众多，我为你提心吊胆。不过，且随我入内，进我们的屋子去——那屋子是属我们的，比松林前那座棚屋，更属我们得多。”
+她肃然道：「力所能及的，我都做了。然而万事非我辈所能尽掌，因我们仇敌众多，我为你提心吊胆。不过，且随我入内，进我们的屋子去——那屋子是属我们的，比松林前那座棚屋，更属我们得多。」
 
 ===Original===
 She took his hand again and led him toward the door, but Face-of-god looked up, and above the lintel he saw carved on the dark stone that image of the Wolf, even as he had seen it carved on Wood-grey’s tie-beam; and therewith such thoughts came into his mind that he stopped to look, pressing the Friend’s hand hard as though bidding her note it. The stone wherein the image was carved was darker than the other building stones, and might be called black; the jaws of the wood-beast were open and gaping, and had been painted with cinnabar, but wind and weather had worn away the most of the colour.
 
 ===Chinese===
-她又拉起他的手，引他向门而去；面神却抬头望去，只见门楣之上，一方暗石之中雕着一尊狼像，正如他昔日在木灰（Wood-grey）家的承重横梁上所见的那尊一般；种种念头一时涌上心来，他便停步端详，用力握了握友人的手，似是要她也来留意。那刻像之石，比旁的砌屋之石都更深暗，简直可称漆黑；那林兽的巨口大张着，本来涂过朱砂，只是风吹日晒，大半颜色已然剥落。
+
+她又拉起他的手，引他向门而去；面神却抬头望去，只见门楣之上，一方暗石之中雕着一尊狼像，正如他昔日在林灰（Wood-grey）家的承重横梁上所见的那尊一般；种种念头一时涌上心来，他便停步端详，用力握了握朋友的手，似是要她也来留意。那刻像之石，比旁的砌屋之石都更深暗，简直可称漆黑；那林兽的巨口大张着，本来涂过朱砂，只是风吹日晒，大半颜色已然剥落。
 
 ===Original===
 Spake the Friend: “So it is: thou beholdest the token of the God and Father of out Fathers, that telleth the tale of so many days, that the days which now pass by us be to them but as the drop in the sea of waters. Thou beholdest the sign of our sorrow, the memory of our wrong; yet is it also the token of our hope. Maybe it shall lead thee far.”
 
 ===Chinese===
-友人开言道：“正是如此：你所见的，是我们先祖之神、我们先祖之父的徽记，它讲述那许多日子的故事——它告诉我们，今日从我们身旁流逝的光阴，比起那些旧日，不过是大海中的一滴水罢了。你看见的是我们哀愁的标记、是我们所受冤屈的记忆；然而它也是我们希望的凭证。或许，它要将你引到极远之处。”
+
+朋友开言道：「正是如此：你所见的，是我们先祖之神、我们先祖之父的徽记，它讲述那许多日子的故事——它告诉我们，今日从我们身旁流逝的光阴，比起那些旧日，不过是大海中的一滴水罢了。你看见的是我们哀愁的标记、是我们所受冤屈的记忆；然而它也是我们希望的凭证。或许，它要将你引到极远之处。」
 
 ===Original===
 “Whither?” said he. But she answered not a great while, and he looked at her as she stood a-gazing on the image, and saw how the tears stole out of her eyes and ran adown her cheeks. Then again came the thought to him of Wood-grey’s hall, and the women of the kindred standing before the Wolf and singing of him; and though there was little comeliness in them and she was so exceeding beauteous, he could not but deem that they were akin to her.
 
 ===Chinese===
-“引向何处？”他说。她却久久不答；他看着她怔怔凝望那石像，见泪水如何自她眼中悄悄渗出、沿双颊淌下。于是他又想起木灰的厅堂，想起那些族中妇人立于狼像之前、歌颂那狼的情景；虽说那些妇人容貌平平，而她又是这般绝美，他却不禁觉得，她们与她乃是同根一脉。
+
+「引向何处？」他说。她却久久不答；他看着她怔怔凝望那石像，见泪水如何自她眼中悄悄渗出、沿双颊淌下。于是他又想起林灰的厅堂，想起那些族中妇人立于狼像之前、歌颂那狼的情景；虽说那些妇人容貌平平，而她又是这般绝美，他却不禁觉得，她们与她乃是同根一脉。
 
 ===Original===
 But after a while she wiped the tears from her face and turned to him and said: “My friend, the Wolf shall lead thee no-whither but where I also shall be, whatsoever peril or grief may beset the road or lurk at the ending thereof. Thou shalt be no thrall, to labour while I look on.”
@@ -2798,7 +2867,7 @@ But after a while she wiped the tears from her face and turned to him and said: 
 His heart swelled within him as she spoke, and he was at point to beseech her love that moment; but now her face had grown gay and bright again, and she said while he was gathering words to speak withal:
 
 ===Chinese===
-过了一会儿，她抹去脸上的泪，转向他说道：“我的朋友，那狼要将你引去之处，不会有我不在的地方——无论路途之上有什么凶险哀愁相随，或那路的尽头潜伏着什么。你绝不至沦为奴仆，苦苦劳作，而我却在一旁观看。”
+过了一会儿，她抹去脸上的泪，转向他说道：「我的朋友，那狼要将你引去之处，不会有我不在的地方——无论路途之上有什么凶险哀愁相随，或那路的尽头潜伏着什么。你绝不至沦为奴仆，苦苦劳作，而我却在一旁观看。」
 
 她说话之际，他胸中激荡，几乎便要当场求她的爱；可这时她面色重又变得欢快明朗，正当他搜罗词句、欲待开口之时，她已说道：
 
@@ -2806,7 +2875,8 @@ His heart swelled within him as she spoke, and he was at point to beseech her lo
 “Come in, Gold-mane, come into our house; for I have many things to say to thee. And moreover thou art so hushed, and so fearsome in thy mail, that I think thou yet deemest me to be a Wight of the Waste, such as Stone-face thy Fosterer told thee tales of, and forewarned thee. So would I eat before thee, and sign the meat with the sign of the Earth-god’s Hammer, to show thee that he is in error concerning me, and that I am a very woman flesh and fell, as my kindred were before me.”
 
 ===Chinese===
-“进来罢，金鬃，进我们的屋子里来；我有许多话要对你说。况且你这般默然不语，又是这般甲胄森然，我瞧着，只怕你至今仍当我是荒野中的精怪（a Wight of the Waste）——就是你的抚育者（Fosterer）石面所讲给你听、叫你当心的那种。所以我愿当着你的面进食，并以地神之锤（the Earth-god’s Hammer）的圣号祝佑那肉食，好叫你知道：他关于我所说的话是错了；我实实在在是一个女人，有血有肉，正如我的先人一般。”
+
+「进来罢，金鬃，进我们的屋子里来；我有许多话要对你说。况且你这般默然不语，又是这般甲胄森然，我瞧着，只怕你至今仍当我是荒原之灵（a Wight of the Waste）——就是你的养父（Fosterer）石面所讲给你听、叫你当心的那种。所以我愿当着你的面进食，并以地神之锤（the Earth-god’s Hammer）的圣号祝佑那肉食，好叫你知道：他关于我所说的话是错了；我实实在在是一个女人，有血有肉，正如我的先人一般。」
 
 ===Original===
 He laughed and was exceeding glad, and said: “Tell me now, kind friend, dost thou deem that Stone-face’s tales are mere mockery of his dreams, and that he is beguiled by empty semblances or less? Or are there such Wights in the Waste.”
@@ -2816,11 +2886,11 @@ He laughed and was exceeding glad, and said: “Tell me now, kind friend, dost t
 He looked at her earnestly, and the wisdom of her heart seemed to enter into his; but she said: “It is of men we must talk, and of me and thee. Come with me, my friend.”
 
 ===Chinese===
-他笑了起来，欢喜至极，说道：“好心的朋友，如今告诉我：你可觉得石面那些故事，不过是他梦中的荒唐之言、他被空虚的幻影所欺？抑或那荒野之中，果真有这等精怪？”
+他笑了起来，欢喜至极，说道：「好心的朋友，如今告诉我：你可觉得石面那些故事，不过是他梦中的荒唐之言、他被空虚的幻影所欺？抑或那荒野之中，果真有这等精怪？」
 
-“不然，”她说，“那人是个诚实之人；这些事，古老传说中多有记载，我们不容置疑。然而实情是，我至今从未见过这等精怪，也未曾见过什么可怖之物——除了恶人之外：多半是因为我太过忙于对付愁苦与灾祸，无暇去留意它们：又或者，是它们惧怕我，惧怕我们族人那孕育怒火的哀痛。”
+「不然，」她说，「那人是个诚实之人；这些事，古老传说中多有记载，我们不容置疑。然而实情是，我至今从未见过这等精怪，也未曾见过什么可怖之物——除了恶人之外：多半是因为我太过忙于对付愁苦与灾祸，无暇去留意它们：又或者，是它们惧怕我，惧怕我们族人那孕育怒火的哀痛。」
 
-他恳切地注视她，她心中的智慧仿佛流注到他的心里；她却说道：“我们须得谈的，是人之事，是你我的事。随我来罢，我的朋友。”
+他恳切地注视她，她心中的智慧仿佛流注到他的心里；她却说道：「我们须得谈的，是人之事，是你我的事。随我来罢，我的朋友。」
 
 ===Original===
 And she stepped lightly over the threshold and drew him in. The Hall was stern and grim and somewhat dusky, for its windows were but small: it was all of stone, both walls and roof. There was no timber-work therein save the benches and chairs, a little about the doors at the lower end that led to the buttery and out-bowers; and this seemed to have been wrought of late years; yea, the chairs against the gable on the dais were of stone built into the wall, adorned with carving somewhat sparingly, the image of the Wolf being done over the midmost of them. He looked up and down the Hall, and deemed it some seventy feet over all from end to end; and he could see in the dimness those same goodly hangings on the wall which he had seen in the woodland booth.
@@ -2844,15 +2914,15 @@ She looked at him sweetly and said: “Canst thou show me the feat of spear-thro
 ===Chinese===
 她领他走上高台，倚着其中一张石椅的扶手，默然立了片刻；随即转身望着他，说道：
 
-“是啊，你瞧来是一位英武的战士；然而你不曾交战便到了此地，我心中甚喜。告诉我，金鬃，”她说着，从他手中取过一杆矛，“你可擅使长矛？”
+「是啊，你瞧来是一位英武的战士；然而你不曾交战便到了此地，我心中甚喜。告诉我，金鬃，」她说着，从他手中取过一杆矛，「你可擅使长矛？」
 
-“人都这么说我。”他道。
+「人都这么说我。」他道。
 
-她温柔地望着他，说道：“你可能在这厅中为我演练掷矛之技？还是我们这就到外头去，好让我瞧你投掷？”
+她温柔地望着他，说道：「你可能在这厅中为我演练掷矛之技？还是我们这就到外头去，好让我瞧你投掷？」
 
-“这厅中尽够了。”他说，“我可要将这矛头钉入那边酒室门的门楣？”
+「这厅中尽够了。」他说，「我可要将这矛头钉入那边酒室门的门楣？」
 
-“好罢，你若能办到。”她说。
+「好罢，你若能办到。」她说。
 
 ===Original===
 He smiled and took the spear from her, and poised it and shook it till it quivered again, then suddenly drew back his arm and cast, and the shaft sped whistling down the dim hall, and smote the aforesaid door-lintel and stuck there quivering: then he sprang down from the dais, and ran down the hall, and put forth his hand and pulled it forth from the wood, and was on the dais again in a trice, and cast again, and the second time set the spear in the same place, and then took his other spear from the board and cast it, and there stood the two staves in the wood side by side; then he went soberly down the hall and drew them both out of the wood and came back to her, while she stood watching him, her cheek flushed, her lips a little parted.
@@ -2872,13 +2942,13 @@ Gold-mane laughed: “Sooth is that,” said he, “or hardly were I here to tea
 She reddened, for she remembered her word to him on the mountain; and he put his hand on her shoulder and kissed her cheek, but timorously; nor did she withstand him or shrink aback, but said soberly:
 
 ===Chinese===
-她说：“好掷法，当真！远胜我们族中之人所及——我们并非善掷长矛之辈。”
+她说：「好掷法，当真！远胜我们族中之人所及——我们并非善掷长矛之辈。」
 
-金鬃笑道：“此言不虚。”他说，“不然，我岂会在此教你掷矛？”
+金鬃笑道：「此言不虚。」他说，「不然，我岂会在此教你掷矛？」
 
-“你那一下简单的攻势，难道*永远*不得报偿么？”她说。
+「你那一下简单的攻势，难道*永远*不得报偿么？」她说。
 
-“那么，我可曾得了报偿？”他道。
+「那么，我可曾得了报偿？」他道。
 
 她红了脸，因她记起自己在山上对他说过的话；他便将手搭上她肩头，吻了她的脸颊，却仍是怯怯的；她不曾推拒，也不曾退缩，只肃然说道：
 
@@ -2888,7 +2958,7 @@ She reddened, for she remembered her word to him on the mountain; and he put his
 He did as she bade him, and came back presently bearing in his hand both helm and hauberk, and he looked light-limbed and trim and lissome, an exceeding goodly man.
 
 ===Chinese===
-“你的掷矛之技，确实高明；我瞧着，我兄弟一旦见你在怒中挥上一两击，定会爱重于你。不过，英武的战士，此处并无敌人：所以你且到大厅下首去，那边的侧室里，你可寻见清净之水；你且将一身风尘洗去，摘下头盔、脱下锁子甲，快快回来与我同食罢；因为我饿了，你也饿了。”
+「你的掷矛之技，确实高明；我瞧着，我兄弟一旦见你在怒中挥上一两击，定会爱重于你。不过，英武的战士，此处并无敌人：所以你且到大厅下首去，那边的侧室里，你可寻见清净之水；你且将一身风尘洗去，摘下头盔、脱下锁子甲，快快回来与我同食罢；因为我饿了，你也饿了。」
 
 他依言而为，不多时便手提头盔与锁子甲而归；他瞧去步履轻捷、身姿利落、矫健灵活，端的是一位极其俊美之男子。
 
@@ -2902,9 +2972,9 @@ She laughed therewith, and he no less; and in sooth the meat was but simple, of 
 
 ===Chinese===
 他回到高台之旁时，见案上已摆了饭菜，那朋友便对他说道：
-"你如今果然是金鬃（Gold-mane）了：且来，坐在我身旁吃些东西罢，客官啊，林中妇（the Wood-woman）款待你的，不过是一顿寒酸的筵席；但这都是谷中带来的，我们如今离人烟已太远，案上摆不出精致之物，虽说今晚他们回来时，你的伙食便会好些。可即便到那时，你也尝不到石面（Stone-face）所设想的、那林中精怪（the Wood-wight）供奉你的佳馔。"
+「你如今果然是金鬃（Gold-mane）了：且来，坐在我身旁吃些东西罢，客官啊，林中妇（the Wood-woman）款待你的，不过是一顿寒酸的筵席；但这都是谷中带来的，我们如今离人烟已太远，案上摆不出精致之物，虽说今晚他们回来时，你的伙食便会好些。可即便到那时，你也尝不到石面（Stone-face）所设想的、那林中精怪（the Wood-wight）供奉你的佳馔。」
 
-她说着笑了起来，他也跟着笑了；说实在的，那饭菜确实简单，不过是凝乳和新做的奶酪，乃牧人之食。面神（Face-of-god）却欢快地说："在我吃来都是甘美的；朋友所赐之物，样样都是好的。"
+她说着笑了起来，他也跟着笑了；说实在的，那饭菜确实简单，不过是凝乳和新做的奶酪，乃牧人之食。面神（Face-of-god）却欢快地说：「在我吃来都是甘美的；朋友所赐之物，样样都是好的。」
 
 ===Original===
 Then she raised her hand and made the sign of the Hammer over the board, and looked up at him and said:
@@ -2925,20 +2995,20 @@ So she drank and held out the horn to him, and he took the horn and her hand bot
 
 ===Chinese===
 随后她举起手，在案上画了个锤符（the sign of the Hammer），抬头看着他，说道：
-"地神（the Earth-god）可曾把我的容颜，金鬃，变回我真正的模样？"
+「地神（the Earth-god）可曾把我的容颜，金鬃，变回我真正的模样？」
 
-他把脸凑近她的脸，凝视着她。在他看来，那容颜澄澈如高山湖中之水，每一处都精妙绝伦、巧夺天工，一如其父在铁砧前连日锤打、所制成的那一件巧夺天工的小器物。他不好意思再吻她，心中却暗道："这便是世间最美的女子，我今年已立誓要娶她为妻。"于是他出声说道：
-"我所见的，是朋友的面容，它在我眼中不会改变。"
+他把脸凑近她的脸，凝视着她。在他看来，那容颜澄澈如高山湖中之水，每一处都精妙绝伦、巧夺天工，一如其父在铁砧前连日锤打、所制成的那一件巧夺天工的小器物。他不好意思再吻她，心中却暗道：「这便是世间最美的女子，我今年已立誓要娶她为妻。」于是他出声说道：
+「我所见的，是朋友的面容，它在我眼中不会改变。」
 
 她又微微红了脸，脸上那欢悦的神情似乎愈发甜美，他被渴望与欢喜弄得心神恍惚。
 
 她却站起身来，走到墙边一个小橱前，取出一只古制的角杯，杯底杯口都镶着银子；她斟上酒，递了过来，说道：
-"谷中来的客人啊，我敬你一杯！等你回敬我之后，我们便谈些紧要之事。因为我手中所托的期望，实在重得不是凡间女子所能承受；而你是首领之子，尽可帮我一同承担。我们便如彼此信托之人一般，坦诚无欺地谈一谈罢。"
+「谷中来的客人啊，我敬你一杯！等你回敬我之后，我们便谈些紧要之事。因为我手中所托的期望，实在重得不是凡间女子所能承受；而你是首领之子，尽可帮我一同承担。我们便如彼此信托之人一般，坦诚无欺地谈一谈罢。」
 
 于是她饮了一口，将角杯递给他；他接杯之时，连她的手也一并握住，吻了吻她的手，说道：
-"在这厅堂之中，我敬狼之子（the Sons of the Wolf）一杯，不论他们究竟是谁。"说罢一饮而尽，又道："我定会坦诚无欺地与你交谈；因为我已厌倦了谎言，为了你，我不知说过多少谎。"
+「在这厅堂之中，我敬狼之子（the Sons of the Wolf）一杯，不论他们究竟是谁。」说罢一饮而尽，又道：「我定会坦诚无欺地与你交谈；因为我已厌倦了谎言，为了你，我不知说过多少谎。」
 
-"你再也用不着说谎了，"她说，"至于你方才所祝的康健，那是好的，必有益于你。我们且在这古座上坐下，说说话罢。"
+「你再也用不着说谎了，」她说，「至于你方才所祝的康健，那是好的，必有益于你。我们且在这古座上坐下，说说话罢。」
 
 ===Original===
 So they sat them down while the sun was westering in the March afternoon, and she said:
@@ -2958,21 +3028,22 @@ His face grew somewhat troubled as he said: "I swore to wed the fairest woman in
 "Yea," she said, "and there is no need to ask thee whom thou didst mean by thy 'fairest woman,' for I have seen that thou deemest me fair enough. My friend, maybe thy kindred will be against it, and the kindred of the Bride; and it might be that my kindred would have gainsaid it if things were not as they are. But though all men gainsay it, yet will not I. It is meet and right that we twain wed."
 
 ===Chinese===
+
 三月午后，日头偏西，两人就此坐下，她说道：
-"先告诉我，谷中可有什么消息。"
+「先告诉我，谷中可有什么消息。」
 
 他便把那些劫掠之事，以及在汉子镇（Carlstead）那桩凶杀，一一对她说了。
 
-她说："这些消息我们早已听说了，其中有些，我们比你们更清楚，你们是没法比我们更明白的；因为洗劫铜板拇指（Penny-thumb）和害鹿（Harts-bane）的，正是我们。此事我稍后再细讲。你还有什么别的消息要讲？去年岁末冬至节（Yuletide），在圣猪（the Boar）前起过什么誓？"
+她说：「这些消息我们早已听说了，其中有些，我们比你们更清楚，你们是没法比我们更明白的；因为洗劫便士拇（Penny-thumb）和鹿厄（Harts-bane）的，正是我们。此事我稍后再细讲。你还有什么别的消息要讲？去年岁末冬至节（Yuletide），在圣猪（the Boar）前起过什么誓？」
 
-他便把布莱特林之子布里斯勒（Bristler the son of Brightling）所立之誓，告诉了她。她微微一笑，说道："他必会履行誓言，却又不必使刀剑见血。"
+他便把亮生之子鬃汉（Bristler the son of Brightling）所立之誓，告诉了她。她微微一笑，说道：「他必会履行誓言，却又不必使刀剑见血。」
 
 接着他讲了父亲的誓言，她说：
-"这誓起得好；可即便不起誓，他也会这般做的。铁面（Iron-face）这人，人人都信得过。那么你呢，我的朋友，你起了什么誓？"
+「这誓起得好；可即便不起誓，他也会这般做的。铁面（Iron-face）这人，人人都信得过。那么你呢，我的朋友，你起了什么誓？」
 
-他面色微现不安，说道："我立誓要娶世间最美的女子为妻，哪怕谷民（the Dalesmen）反对，谷外之人也反对。"
+他面色微现不安，说道：「我立誓要娶世间最美的女子为妻，哪怕谷民（the Dalesmen）反对，谷外之人也反对。」
 
-"是了，"她说，"你那句'最美的女子'指的是谁，我也不必再问你，因为我已瞧出，你觉得我生得够美了。我的朋友，这事也许你的亲族会反对，新娘（the Bride）的亲族也会反对；若非事已至此，连我的亲族也许都会反对。可即便人人都反对，我也不反对。你我二人成婚，本是合宜正当之事。"
+「是了，」她说，「你那句'最美的女子'指的是谁，我也不必再问你，因为我已瞧出，你觉得我生得够美了。我的朋友，这事也许你的亲族会反对，新娘（the Bride）的亲族也会反对；若非事已至此，连我的亲族也许都会反对。可即便人人都反对，我也不反对。你我二人成婚，本是合宜正当之事。」
 
 ===Original===
 She spake very soberly and quietly, but when she had spoken there was nothing in his heart but joy and gladness: yet shame of her loveliness refrained him, and he cast down his eyes before hers. Then she said in a kind voice:
@@ -2992,19 +3063,19 @@ Said Face-of-god: "Is it against them that thou wouldst have us do battle along 
 
 ===Chinese===
 她说这话时，语调极为郑重沉静，可她说完之后，他心中便只剩下欢喜快乐：然而她那容颜之美令他生怯，不敢与之对视，遂在她面前垂下目光。接着她温声说道：
-"我知道，我这句话叫你心里多么欢喜，因为你用爱慕的眼光看我，把我看得比实际的我要好；虽说我并非坏女人，也不是骗人的人。但这并非我要对你说的全部，虽说这已不少；因为世上除了你我二人，还有别的人。我之所以先把这事告诉你，是为了让你在万事上都能信我。所以，我的朋友，你若能，且稍稍按捺住你的欢喜和渴望，听一听那些关乎你我、关乎你族人我族人之事。"
+「我知道，我这句话叫你心里多么欢喜，因为你用爱慕的眼光看我，把我看得比实际的我要好；虽说我并非坏女人，也不是骗人的人。但这并非我要对你说的全部，虽说这已不少；因为世上除了你我二人，还有别的人。我之所以先把这事告诉你，是为了让你在万事上都能信我。所以，我的朋友，你若能，且稍稍按捺住你的欢喜和渴望，听一听那些关乎你我、关乎你族人我族人之事。」
 
-"美丽的女子、甜蜜的朋友，"他说，"你知道有一种欢喜，若要人暂且搁置片刻，是何等难忍；又有一种渴望，若与另一种渴望相交织，便难以抑制——你不是知道的么？"
+「美丽的女子、甜蜜的朋友，」他说，「你知道有一种欢喜，若要人暂且搁置片刻，是何等难忍；又有一种渴望，若与另一种渴望相交织，便难以抑制——你不是知道的么？」
 
-"是，"她说，"我知道。"
+「是，」她说，「我知道。」
 
-"然而，"面神说，"我愿如你所嘱，暂且按捺。那么告诉我，在汉子镇被杀的那些恶徒，究竟是什么人？你可知道？"
+「然而，」面神说，「我愿如你所嘱，暂且按捺。那么告诉我，在汉子镇被杀的那些恶徒，究竟是什么人？你可知道？」
 
-"太清楚了，"她说，"他们多年来便是我们的仇敌；自去年秋天我们相遇以来，他们如今也成了你们谷民的仇敌。不久你们便会听到他们的消息；昨日我叫你备甲执兵，正是为了防他们。"
+「太清楚了，」她说，「他们多年来便是我们的仇敌；自去年秋天我们相遇以来，他们如今也成了你们谷民的仇敌。不久你们便会听到他们的消息；昨日我叫你备甲执兵，正是为了防他们。」
 
-面神问："你要我们与你的族人并肩对敌的，便是他们？"
+面神问：「你要我们与你的族人并肩对敌的，便是他们？」
 
-"正是，"她说，"我们没有别的仇敌。如今，金鬃，你已成了狼族（the Wolf）之友，不久还要与我家结亲；前些日你曾求我把我和我族人的来历讲给你听，如今我便依你所愿讲来。我这故事不会长；因为你也许很快就要在全族之人面前，再听人堂堂正正地讲一遍。
+「正是，」她说，「我们没有别的仇敌。如今，金鬃，你已成了狼族（the Wolf）之友，不久还要与我家结亲；前些日你曾求我把我和我族人的来历讲给你听，如今我便依你所愿讲来。我这故事不会长；因为你也许很快就要在全族之人面前，再听人堂堂正正地讲一遍。
 
 ===Original===
 "As thou wottest we be now outlaws and Wolves' Heads; and whiles we lift the gear of men, but ever if we may of ill men and not of good; there is no worthy goodman of the Dale from whom we would take one hoof, or a skin of wine, or a cake of wax.
@@ -3016,13 +3087,13 @@ Said Face-of-god: "Is it against them that thou wouldst have us do battle along 
 "But we who took the northern road, we happened on this Vale amidst the wilderness, and we were weary of fleeing from the overmastering foe; and the dale seemed enough, and a refuge, and a place to dwell in, and no man was there before us, and few were like to find it, and we were but a few. So we dwelt here in this Vale for as wild as it is, the place where the sun shineth never in the winter, and scant is the summer sunshine therein. Here we raised a Doom-ring and builded us a Hall, wherein thou now sittest beside me, O friend, and we dwelt here many seasons.
 
 ===Chinese===
-"你也晓得，我们如今是亡命之徒、狼头之徒（Wolves' Heads）；我们有时也劫取他人的财物，但总是尽量劫恶人，不劫善人；谷中但凡正经的当家人，我们不会从他那里拿走一只蹄子、一皮囊酒，或一块蜡饼。
+「你也晓得，我们如今是亡命之徒、狼头之徒（Wolves' Heads）；我们有时也劫取他人的财物，但总是尽量劫恶人，不劫善人；谷中但凡正经的当家人，我们不会从他那里拿走一只蹄子、一皮囊酒，或一块蜡饼。
 
-"我们为何沦为亡命之徒？因为我们被人从自己的家园里赶了出来，逃出来时只带走了性命和兵器，旁的几乎一无所有；至于土地么，你瞧这幽谷（Shadowy Vale）位于虎啸狼嚎的荒野之中，何其狭小、何其贫瘠，虽说从前它也曾是孕育勇士的摇篮。
+「我们为何沦为亡命之徒？因为我们被人从自己的家园里赶了出来，逃出来时只带走了性命和兵器，旁的几乎一无所有；至于土地么，你瞧这幽谷（Shadowy Vale）位于虎啸狼嚎的荒野之中，何其狭小、何其贫瘠，虽说从前它也曾是孕育勇士的摇篮。
 
-"听着！很久很久以前，狼族来到这世界之山（Mountains of the World）之中；他们正走在一条山道上，那道处于乱石迷宫般的高山、彻底的荒野之中，而追兵在身后，人数之多，根本无法抵挡。也是命中注定，那山道分了岔，全族面前便有了两条路；一部分人要走北边那条，另一部分人要走南边那条；一时定不下全族究竟该走哪条。于是分作两支，各走各路。至于走南边那条路的人，我们不知他们遭遇了什么，漫长岁月里，也再无他们的半点音讯。
+「听着！很久很久以前，狼族来到这世界之山（Mountains of the World）之中；他们正走在一条山道上，那道处于乱石迷宫般的高山、彻底的荒野之中，而追兵在身后，人数之多，根本无法抵挡。也是命中注定，那山道分了岔，全族面前便有了两条路；一部分人要走北边那条，另一部分人要走南边那条；一时定不下全族究竟该走哪条。于是分作两支，各走各路。至于走南边那条路的人，我们不知他们遭遇了什么，漫长岁月里，也再无他们的半点音讯。
 
-"可我们这一支走了北路的，在这荒野之中撞见了这条山谷；我们早已厌倦了被那势不可挡的仇敌追杀；这谷地看着倒也凑合，是个避难之所，可作安身之地；谷中先前并无他人，能找到这里的人也不多，而我们本就人数寥寥。于是我们便在这野性的山谷里安了家——这地方冬日里终年不见日光，夏日阳光也稀薄得很。我们在这里立起一座判决环（the Doom-ring），建起一座厅堂——朋友，你如今便坐在这厅堂里我的身旁——我们在此住了许多个寒暑。
+「可我们这一支走了北路的，在这荒野之中撞见了这条山谷；我们早已厌倦了被那势不可挡的仇敌追杀；这谷地看着倒也凑合，是个避难之所，可作安身之地；谷中先前并无他人，能找到这里的人也不多，而我们本就人数寥寥。于是我们便在这野性的山谷里安了家——这地方冬日里终年不见日光，夏日阳光也稀薄得很。我们在这里立起一座判决环（the Doom-ring），建起一座厅堂——朋友，你如今便坐在这厅堂里我的身旁——我们在此住了许多个寒暑。
 
 ===Original===
 "We had a few sheep in the wilderness, and a few neat fed down the grass of the Vale; and we found gems and copper in the rocks about us wherewith at whiles to chaffer with the aliens, and fish we drew from our river the Shivering Flood. Also it is not to be hidden that in those days we did not spare to lift the goods of men; yea, whiles would our warriors fare down unto the edges of the Plain and lie in wait there till the time served, and then drive the spoil from under the very walls of the Cities. Our men were not little-hearted, nor did our women lament the death of warriors overmuch, for they were there to bear more warriors to the Folk.
@@ -3034,13 +3105,13 @@ Said Face-of-god: "Is it against them that thou wouldst have us do battle along 
 "Yea," he said, and as he spoke the picture of that other day came back to him, and he called to mind all that he had said, and his happiness of that hour seemed the more and the sweeter for that memory.
 
 ===Chinese===
-"我们在荒野里有几只羊，谷中几头牛（neat）啃着青草；在周围岩石里我们又寻见宝石和铜，偶尔拿来与异族（the aliens）做交易；又从我们的河——战栗川（the Shivering Flood）——里捕鱼。也不必讳言，那阵子我们劫掠他人财物，从不手软；是的，我们的勇士有时会下到大平原（the Plain）边上，埋伏起来，等到时机成熟，便从那诸城（the Cities）的城墙之下，把掳获之物赶将回来。我们的男儿并不胆怯，我们的女子对勇士之死也不大哀恸过甚，因为她们还须为族人生养更多的勇士。
+「我们在荒野里有几只羊，谷中几头牛（neat）啃着青草；在周围岩石里我们又寻见宝石和铜，偶尔拿来与异族（the aliens）做交易；又从我们的河——战栗川（the Shivering Flood）——里捕鱼。也不必讳言，那阵子我们劫掠他人财物，从不手软；是的，我们的勇士有时会下到大平原（the Plain）边上，埋伏起来，等到时机成熟，便从那诸城（the Cities）的城墙之下，把掳获之物赶将回来。我们的男儿并不胆怯，我们的女子对勇士之死也不大哀恸过甚，因为她们还须为族人生养更多的勇士。
 
-"然而寒来暑往，族人在幽谷中生齿日繁，生计却眼看要养不活他们了，他们不得不去寻更宽广的土地。于是经由一些你总有一天会知晓的路，我们来到了幽谷西北方的一条山谷：那地方和你们的堡谷（Burgdale）相仿，或者更好；地方宽广，草木丰美，水源充足，凡人所欲之物一应俱全。
+「然而寒来暑往，族人在幽谷中生齿日繁，生计却眼看要养不活他们了，他们不得不去寻更宽广的土地。于是经由一些你总有一天会知晓的路，我们来到了幽谷西北方的一条山谷：那地方和你们的堡谷（Burgdale）相仿，或者更好；地方宽广，草木丰美，水源充足，凡人所欲之物一应俱全。
 
-"你要问：这谷中在我们之前可有人住？有的，但不多；他们战场上羸弱，心地也怯懦，身躯倒还壮实。这些人一见狼之子们手执兵刃，便自觉在我们面前渺小，心都凉了；于是带着礼物来见我们，提议与我们对分这条山谷，他们说谷中之地足敷两族共用。我们便接受了他们的提议，与之交好；我们有些宗族娶了这些外人的女儿为妻，也把自己的女子嫁给他们。在这事上他们做得不对；因为两族混血的后代，一代代传下来，性情比我们的血脉软弱了许多，其中许多人奸诈、贪婪、暴虐，淫乱之风也随之而来；正当我们自以为最强盛之时，其实离覆亡最近。可我所出的这一宗族，从不与这些西土之人（Westlanders）通婚；另有几个与我们关系亲近的宗族，也主要与我们狼族相互婚配，他们的先人当年是随我们的先人一同进入那条丰饶的山谷的；这些宗族名唤：赤手（the Red Hand）、银臂（the Silver Arm）、金斗（the Golden Bushel）、残锋剑（the Ragged Sword）。朋友，这些名字你从前听过一次吧？"
+「你要问：这谷中在我们之前可有人住？有的，但不多；他们战场上羸弱，心地也怯懦，身躯倒还壮实。这些人一见狼之子们手执兵刃，便自觉在我们面前渺小，心都凉了；于是带着礼物来见我们，提议与我们对分这条山谷，他们说谷中之地足敷两族共用。我们便接受了他们的提议，与之交好；我们有些宗族娶了这些外人的女儿为妻，也把自己的女子嫁给他们。在这事上他们做得不对；因为两族混血的后代，一代代传下来，性情比我们的血脉软弱了许多，其中许多人奸诈、贪婪、暴虐，淫乱之风也随之而来；正当我们自以为最强盛之时，其实离覆亡最近。可我所出的这一宗族，从不与这些西土之人（Westlanders）通婚；另有几个与我们关系亲近的宗族，也主要与我们狼族相互婚配，他们的先人当年是随我们的先人一同进入那条丰饶的山谷的；这些宗族名唤：赤手（the Red Hand）、银臂（the Silver Arm）、金斗（the Golden Bushel）、残锋剑（the Ragged Sword）。朋友，这些名字你从前听过一次吧？」
 
-"是的，"他说；说话之间，那一日的情景又浮上心头，他记起了自己当时说过的一切；因着那段回忆，此时此刻的喜悦愈发深切、愈发甜美。
+「是的，」他说；说话之间，那一日的情景又浮上心头，他记起了自己当时说过的一切；因着那段回忆，此时此刻的喜悦愈发深切、愈发甜美。
 
 ===Original===
 She went on: "Fair and goodly is that Dale as mine own eyes have seen, and plentiful of all things, and up in its mountains to the east are caves and pits whence silver is digged abundantly; therefore is the Dale called Silverdale. Hast thou heard thereof, my friend?"
@@ -3055,16 +3126,16 @@ He looked on her and marvelled, for now she seemed as if it were another woman: 
 She said: "It is the next dale to it, yet is it a far journey betwixt the two, for the ice-sea pusheth a horn in betwixt them; and even below the ice the mountain-neck is passable to none save a bold crag-climber, and to him only bearing his life in his hands. But, my friend, I am but lingering over my tale, because it grieveth me sore to have to tell it. Hearken then! In the days when I had seen but ten summers, and my brother was a very young man, but exceeding strong, and as beautiful as thou art now, war fell on us without rumour or warning; for there swarmed into Silverdale, though not by the ways whereby we had entered it, a host of aliens, short of stature, crooked of limb, foul of aspect, but fierce warriors and armed full well: they were men having no country to go back to, though they had no women or children with them, as we had when we were young in these lands, but used all women whom they took as their beastly lust bade them, making them their thralls if they slew them not. Soon we found that these foemen asked no more of us than all we had, and therewithal our lives to be cast away or used for their service as beasts of burden or pleasure. There then we gathered our fighting-men and withstood them; and if we had been all of the kindreds of the Wolf and the fruit of the wives of warriors, we should have driven back these felons and saved the Dale, though it maybe more than half ruined: but the most part of us were of that mingled blood, or of the generations of the Dalesmen whom we had conquered long ago, and stout as they were of body their hearts failed them, and they gave themselves up to the aliens to be as their oxen and asses.
 
 ===Chinese===
-她接着说："那山谷之美、之壮丽，是我亲眼所见，物产丰饶，一应俱全；东边高山之中，有洞穴矿坑，白银取之不竭；因此这谷名为银谷（Silverdale）。我的朋友，你可曾听说过？"
+她接着说：「那山谷之美、之壮丽，是我亲眼所见，物产丰饶，一应俱全；东边高山之中，有洞穴矿坑，白银取之不竭；因此这谷名为银谷（Silverdale）。我的朋友，你可曾听说过？」
 
-"没有，"面神说，"不过我倒一直纳闷，你们这么多白银是从哪里来的。"
+「没有，」面神说，「不过我倒一直纳闷，你们这么多白银是从哪里来的。」
 
 他看着她，心中称奇，因为她此刻仿佛换了一个女子：双目炯炯有神，双唇微启；两颊的颧骨上泛起一片鲜红的血色，她又开口道：
-"许多个寒冬酷暑之间，银谷之民生活得十分幸福：时令丰顺，无所匮乏；少有疾病，更少兵戈；一切看上去好得不能再好了。你们谷民竟没听过银谷之名，实在奇怪。"
+「许多个寒冬酷暑之间，银谷之民生活得十分幸福：时令丰顺，无所匮乏；少有疾病，更少兵戈；一切看上去好得不能再好了。你们谷民竟没听过银谷之名，实在奇怪。」
 
-"没，"他说，"我确实没听过；玫瑰谷（Rosedale）我倒听过，说是一个极远的地方；再往那个方向有什么，我们就一无所知了。银谷可在玫瑰谷附近么？"
+「没，」他说，「我确实没听过；玫瑰谷（Rosedale）我倒听过，说是一个极远的地方；再往那个方向有什么，我们就一无所知了。银谷可在玫瑰谷附近么？」
 
-她说："它与玫瑰谷是紧邻，可两谷之间路途遥远，因为一条冰川海的尖角插入了两者之间；即便是冰舌之下那道山颈，除了胆大包天的攀崖好手——而且还得把性命捏在手里的那种——谁也过不去。可是，我的朋友，我不过是在故事前头徘徊流连，因为接下来要讲的，叫我心痛万分。那么听着！在我才见过十个夏天的那些日子，我的哥哥已是个年轻汉子，极其强壮，相貌之美正如你如今这般；战事却毫无风声、毫无征兆地降临到我们头上：因为有一支异族大军蜂拥闯入银谷——虽不是我们当年进谷的那些路——那是一群异族人，身材矮短，四肢畸形，面目丑陋，却是凶猛的战士，甲兵齐整：这些人是没有故国可归的，虽说他们随军并未携带妻儿——不像我们初到这些地方时那样——但凡所掠之女，他们都任凭兽欲驱使，恣意蹂躏，若不杀掉，便收为奴婢。不久我们便发现，这些敌人向我们索求的，无非是我们所有的一切；除此之外，还要我们的性命——或被随手弃如敝屣，或被当作驮畜、玩物而供其驱使。于是我们召集战士，奋起抵抗；当年我们若全是狼族诸宗的血统、全是勇士之妻所出，我们本可击退这班恶徒，保住此谷，纵然谷地可能已毁去大半：可我们之中，大多数是那混血的后代，或是我们多年前所征服的谷民的后裔；他们身躯虽壮，心却先怯了，竟向异族投降，甘心作他们的牛马。
+她说：「它与玫瑰谷是紧邻，可两谷之间路途遥远，因为一条冰川海的尖角插入了两者之间；即便是冰舌之下那道山颈，除了胆大包天的攀崖好手——而且还得把性命捏在手里的那种——谁也过不去。可是，我的朋友，我不过是在故事前头徘徊流连，因为接下来要讲的，叫我心痛万分。那么听着！在我才见过十个夏天的那些日子，我的哥哥已是个年轻汉子，极其强壮，相貌之美正如你如今这般；战事却毫无风声、毫无征兆地降临到我们头上：因为有一支异族大军蜂拥闯入银谷——虽不是我们当年进谷的那些路——那是一群异族人，身材矮短，四肢畸形，面目丑陋，却是凶猛的战士，甲兵齐整：这些人是没有故国可归的，虽说他们随军并未携带妻儿——不像我们初到这些地方时那样——但凡所掠之女，他们都任凭兽欲驱使，恣意蹂躏，若不杀掉，便收为奴婢。不久我们便发现，这些敌人向我们索求的，无非是我们所有的一切；除此之外，还要我们的性命——或被随手弃如敝屣，或被当作驮畜、玩物而供其驱使。于是我们召集战士，奋起抵抗；当年我们若全是狼族诸宗的血统、全是勇士之妻所出，我们本可击退这班恶徒，保住此谷，纵然谷地可能已毁去大半：可我们之中，大多数是那混血的后代，或是我们多年前所征服的谷民的后裔；他们身躯虽壮，心却先怯了，竟向异族投降，甘心作他们的牛马。
 
 ===Original===
 "Why make a long tale of it? We who were left, and could brook death but not thraldom, fought it out together, women as well as men, till the sweetness of life and a happy chance for escape bid us flee, vanquished but free men. For at the end of three days' fight we had been driven up to the easternmost end of the Dale, and up anigh to the jaws of the pass whereby the Folk had first come into Silverdale, and we had those with us who knew every cranny of that way, while to strangers who knew it not it was utterly impassable; night was coming on also, and even those murder-carles were weary with slaying; and, moreover, on this last day, when they saw that they had won all, they were fighting to keep, and not to slay, and a few stubborn carles and queens, of what use would they be, or where was the gain of risking life to win them?
@@ -3076,13 +3147,14 @@ She said: "It is the next dale to it, yet is it a far journey betwixt the two, f
 "There sat we in yonder Doom-ring and took counsel, and to some it seemed good that we should all dwell together in Shadowy Vale, and beset the skirts of the foemen till the days should better; but others deemed that there was little avail therein; and there was a mighty man of the kindred, Stone-wolf by name, a man of middle-age, and he said, that late in life had he tasted of war, and though the banquet was made bitter with defeat, yet did the meat seem wholesome to him. 'Come down with me to the Cities of the Plain,' said he, 'all you who are stout warriors; and leave we here the old men and the swains and the women and children. Hateful are the folk there, and full of malice, but soft withal and dastardly. Let us go down thither and make ourselves strong amongst them, and sell our valour for their wealth till we come to rule them, and they make us their kings, and we establish the Folk of the Wolf amongst the aliens; then will we come back hither and bring away that which we have left.'
 
 ===Chinese===
-"何必把故事拖长呢？我们剩下这些人，宁死不愿为奴，男女一同死战到底；直到求生之甘与一个侥幸的脱身之机，催促我们出走——虽是败军，却是自由之人。因为三日鏖战下来，我们已被逼到山谷最东头，一直被赶到当年族人初次进入银谷所经那道山隘的口子上；我们身边有熟知道路每一处缝隙的人，而对不知路径的生人来说，那条道根本无从通行；加之夜幕将垂，连那班杀人如麻的恶汉也杀得手软了；再者，这最后一日，他们见胜局已定，便为生擒而战，不为杀戮而战——几个顽强的男女汉子，于他们又有何用？冒死夺之，又有何益？
 
-"于是他们暂且放过了我们，那一夜无月无光，漆黑一片；其时正是早春，白昼尚未变长；我们便趁着夜色云翳逃了出来，又回到了幽谷。
+「何必把故事拖长呢？我们剩下这些人，宁死不愿为奴，男女一同死战到底；直到求生之甘与一个侥幸的脱身之机，催促我们出走——虽是败军，却是自由之人。因为三日鏖战下来，我们已被逼到山谷最东头，一直被赶到当年族人初次进入银谷所经那道山隘的口子上；我们身边有熟知道路每一处缝隙的人，而对不知路径的生人来说，那条道根本无从通行；加之夜幕将垂，连那班杀人如麻的恶汉也杀得手软了；再者，这最后一日，他们见胜局已定，便为生擒而战，不为杀戮而战——几个顽强的男女汉子，于他们又有何用？冒死夺之，又有何益？
 
-"说实话，我们人数不多；因为待我们逃入此谷——这片荒野中的草与水之地——清点人数，男女老幼合计不过二百三十五人。其中各年龄的成年男子，共一百三十三人；成年女子七十五人；孩子一十七人，我便是其中之一；因为，你想必明白，手执兵刃的成年男子，要逃出那场屠杀，比女子和孩子容易得多。
+「于是他们暂且放过了我们，那一夜无月无光，漆黑一片；其时正是早春，白昼尚未变长；我们便趁着夜色云翳逃了出来，又回到了幽谷。
 
-"我们便坐在那边那座判决环里议事；有人主张全族同住幽谷，伺机骚扰敌族边鄙，以待时局好转；也有人认为此举用处不大。族中有一位壮士，名唤石狼（Stone-wolf），是个中年汉子，他说：他到岁数不小了才尝到战争的滋味，虽说这场筵席因败绩而发苦，但那肉吃来倒觉得受用。'你们这些壮士，随我下到大平原诸城（the Cities of the Plain）去吧，'他说，'老人、少年、女子、孩童，且留在这里。那边的人可恨，心地狠毒，却也软弱、怯懦。我们下到他们中间去，壮大自己的势力，把我们的勇武卖作他们的财富，直到我们统治他们，他们奉我们为王，把狼族（the Folk of the Wolf）在异族之中扎下根来；然后我们再回到这里，把留下的人接走。'
+「说实话，我们人数不多；因为待我们逃入此谷——这片荒野中的草与水之地——清点人数，男女老幼合计不过二百三十五人。其中各年龄的成年男子，共一百三十三人；成年女子七十五人；孩子二十七人，我便是其中之一；因为，你想必明白，手执兵刃的成年男子，要逃出那场屠杀，比女子和孩子容易得多。
+
+「我们便坐在那边那座判决环里议事；有人主张全族同住幽谷，伺机骚扰敌族边鄙，以待时局好转；也有人认为此举用处不大。族中有一位壮士，名唤石狼（Stone-wolf），是个中年汉子，他说：他到岁数不小了才尝到战争的滋味，虽说这场筵席因败绩而发苦，但那肉吃来倒觉得受用。'你们这些壮士，随我下到大平原诸城（the Cities of the Plain）去吧，'他说，'老人、少年、女子、孩童，且留在这里。那边的人可恨，心地狠毒，却也软弱、怯懦。我们下到他们中间去，壮大自己的势力，把我们的勇武卖作他们的财富，直到我们统治他们，他们奉我们为王，把狼族（the Folk of the Wolf）在异族之中扎下根来；然后我们再回到这里，把留下的人接走。'
 
 ===Original===
 "So he spake, and the more part of the warriors yea said his rede, and they went with him to the Westland, and amongst these was my brother Folk-might (for that is his name in the kindred). And I sorrowed at his departure, for he had borne me thither out of the flames and the clash of swords and the press of battle, and to me had he ever been kind and loving, albeit he hath had the Words of hard and froward used on him full oft.
@@ -3094,13 +3166,14 @@ She said: "It is the next dale to it, yet is it a far journey betwixt the two, f
 "Thus then grew up our young men; and our maids were little softer; e'en such as Bow-may is (and kind is she withal), and it seemed in very sooth as if the Spirit of the Wolf was with us, and the roughness of the Waste made us fierce; and law we had not and heeded not, though love was amongst us."
 
 ===Chinese===
-"他这番话一出，大半勇士都赞成他的主意，便随他去了西土（the Westland），我哥哥民强（Folk-might——这是他在族中的名字）也在其中。他这一走，我心里十分难过，因为当年是他把我从烈火、刀兵相交、战阵的挤压之中抱了出来，带到这里的；他对我向来慈爱有加，虽说他性子刚烈执拗，旁人对他说的话也不在少数。
 
-"于是我们剩下的人便在这幽谷住了下来，寒来暑往；老人死了几个，孩子也死了几个；但更多的孩子出生了，因为我们之中还有可相互婚配的男女。这残存的一小撮人里，尚留着几分旧日族人的元气；在此住下不久，年轻汉子——连老汉、乃至一些女子——都会悄悄穿过那些只有我们才知晓的山隘，寻机袭击银谷中的异族（the Aliens），掠取他们的财物，不论活物死物；这事在我们中间既成了一门手艺，也成了一种消遣。我也不必隐瞒，有时我们也到别处去劫掠；因为夏秋之际，我们会往西走一段，整个季节都住在树林里，在林中猎鹿；有时也从那些零散的人家——离你们牧羊之民（the Shepherd-Folk）不远的人家——那里赶些掳获之物回来；但与牧羊之民本身，与你们谷民，我们从不相扰。
+「他这番话一出，大半勇士都赞成他的主意，便随他去了西土（the Westland），我哥哥民强（Folk-might——这是他在族中的名字）也在其中。他这一走，我心里十分难过，因为当年是他把我从烈火、刀兵相交、战阵的挤压之中抱了出来，带到这里的；他对我向来慈爱有加，虽说他性子刚烈执拗，旁人对他说的话也不在少数。
 
-"那片小林间草地，里面有一座古屋的屋基，据弓娥（Bow-may）说你曾在那里歇过脚，那便是我们的夏日居所之一；后来我们又在你知道的那片松林下，建起了那座厅堂。
+「于是我们剩下的人便在这幽谷住了下来，寒来暑往；老人死了几个，孩子也死了几个；但更多的孩子出生了，因为我们之中还有可相互婚配的男女。这残存的一小撮人里，尚留着几分旧日族人的元气；在此住下不久，年轻汉子——连老汉、乃至一些女子——都会悄悄穿过那些只有我们才知晓的山隘，寻机袭击银谷中的异族（the Aliens），掠取他们的财物，不论活物死物；这事在我们中间既成了一门手艺，也成了一种消遣。我也不必隐瞒，有时我们也到别处去劫掠；因为夏秋之际，我们会往西走一段，整个季节都住在树林里，在林中猎鹿；有时也从那些零散的人家——离你们牧羊之民（the Shepherd-Folk）不远的人家——那里赶些掳获之物回来；但与牧羊之民本身，与你们谷民，我们从不相扰。
 
-"我们这里的年轻汉子便这么长大；我们的少女也不见得多娇柔；便如弓媚那般（为人心地倒也和善）；真的，仿佛狼之灵（the Spirit of the Wolf）就在我们中间，荒野的粗砺使我们性情凶悍；我们没有律法，也不在意律法，只是彼此之间，相爱相亲。"
+「那片小林间草地，里面有一座古屋的屋基，据弓娥（Bow-may）说你曾在那里歇过脚，那便是我们的夏日居所之一；后来我们又在你知道的那片松林下，建起了那座厅堂。
+
+「我们这里的年轻汉子便这么长大；我们的少女也不见得多娇柔；便如弓娥那般（为人心地倒也和善）；真的，仿佛狼之灵（the Spirit of the Wolf）就在我们中间，荒野的粗砺使我们性情凶悍；我们没有律法，也不在意律法，只是彼此之间，相爱相亲。」
 
 ===Original===
 She stopped awhile and fell a-musing, and her face softened, and she turned to him with that sweet happy look upon it and said:
@@ -3115,14 +3188,14 @@ He shook his head; but she smiled in his face and said:
 
 ===Chinese===
 她停了一会儿，陷入沉思，面容也柔和下来；转过脸来，带着那甜美的欢颜，对他说道：
-"朋友，你心里想必觉得，这条山谷荒凉冷寂；可在我而言，我爱这山谷，爱它墨绿色的河水；在我看来，仿佛族中的先祖常来此探访，与我们交谈；我便是在那里长大的——在我还小、还不知女子之身意味着什么的年岁——我与这片荒野有过奇异的交感。朋友，待我们成亲之后，你成了一位大首领——你必会成为那样的人——我会向你求一个恩典：许我偶尔来这里住一住，好让我记起年幼之时，记起族人之爱在我心里日渐生长的那些日子。"
+「朋友，你心里想必觉得，这条山谷荒凉冷寂；可在我而言，我爱这山谷，爱它墨绿色的河水；在我看来，仿佛族中的先祖常来此探访，与我们交谈；我便是在那里长大的——在我还小、还不知女子之身意味着什么的年岁——我与这片荒野有过奇异的交感。朋友，待我们成亲之后，你成了一位大首领——你必会成为那样的人——我会向你求一个恩典：许我偶尔来这里住一住，好让我记起年幼之时，记起族人之爱在我心里日渐生长的那些日子。」
 
-"这不过是件小事，"面神说，"我倒宁愿你向我要得更多些。"
+「这不过是件小事，」面神说，「我倒宁愿你向我要得更多些。」
 
-"别担心，"她说，"我会向你要许多、许多东西；其中有些，你也许会拒绝我。"
+「别担心，」她说，「我会向你要许多、许多东西；其中有些，你也许会拒绝我。」
 
 他摇摇头；她却笑着看他的脸，说道：
-"是了，朋友，便是如此；但听我说。寒暑易逝，六年过去，我已长成一个高挑纤细的少女，步履轻捷，足以胜任劳苦，虽说我从不佩戴兵器，至今依然如此。于是在一个美好的仲夏（midsummer）傍晚，我们大半的人都聚在这厅堂和判决环四周，我们看见一个高大汉子，身披鲜明甲胄，顺着你来时所走的那条路走入山谷；接着又是一个、又是一个，直到那边山碎石坡之下的草地上，立着四十七名战士；那时我们手里已经抄起了几件兵器，便站在一起，迎上前去；他们却既不拔剑，也不搭箭，只笑着、欢欢喜喜地朝我们走来——你瞧！竟是我哥哥民强和他的人马——他们所剩的那些人——从西土回来了。
+「是了，朋友，便是如此；但听我说。寒暑易逝，六年过去，我已长成一个高挑纤细的少女，步履轻捷，足以胜任劳苦，虽说我从不佩戴兵器，至今依然如此。于是在一个美好的仲夏（midsummer）傍晚，我们大半的人都聚在这厅堂和判决环四周，我们看见一个高大汉子，身披鲜明甲胄，顺着你来时所走的那条路走入山谷；接着又是一个、又是一个，直到那边山碎石坡之下的草地上，立着四十七名战士；那时我们手里已经抄起了几件兵器，便站在一起，迎上前去；他们却既不拔剑，也不搭箭，只笑着、欢欢喜喜地朝我们走来——你瞧！竟是我哥哥民强和他的人马——他们所剩的那些人——从西土回来了。
 
 ===Original===
 "Glad indeed was I to behold him; and for him when he had taken me in his arms and looked up and down the Dale, he cried out: 'In many fair places and many rich dwellings have I been; but this is the hour that I have looked for.'
@@ -3134,13 +3207,14 @@ He shook his head; but she smiled in his face and said:
 "So the days passed and the seasons, and we lived on as we might; but with Folk-might's return there began to grow up in all our hearts what had long been flourishing in mine, and that was the hope of one day winning back our own again, and dying amidst the dear groves of Silverdale. Within these years we had increased somewhat in number; for if we had lost those warriors in the Westland, and some old men who had died in the Dale, yet our children had grown up (I have now seen twenty and one summers) and more were growing up. Moreover, after the first year, from the time when we began to fall upon the Dusky Men of Silverdale, from time to time they who went on such adventures set free such thralls of our blood as they could fall in with and whom they could trust in, and they dwelt (and yet dwell) with us in the Dale: first and last we have taken in three score and twelve of such men, and a score of women-thralls withal.
 
 ===Chinese===
-"我见到他，自然欢喜万分；他呢，一把将我抱住，上下打量这条山谷，大声喊道：'我到过许多好地方，住过许多华美的宅院；可这一刻，才是我日思夜想的时刻。'
 
-"待我们问起石狼和其他那些下落不明的人（当初去西土的，足有一百条壮汉），他向西方一挥手，面色凝重地说：'他们就长眠在那里，青草已盖没了他们的白骨；我们这些回来的，和你们这些留下的，如今便是狼之裔（the children of the Wolf）了：这世上再没有别的了。'
+「我见到他，自然欢喜万分；他呢，一把将我抱住，上下打量这条山谷，大声喊道：'我到过许多好地方，住过许多华美的宅院；可这一刻，才是我日思夜想的时刻。'
 
-"罢了！那是个美好的傍晚，那一夜厅堂里的盛宴极为隆重，与归来的族人促膝交谈，其乐融融。我哥哥民强听说我们这些年一直在劫人财物——主要是银谷中异族的财物——心里很高兴；而他本人也已成了精通战阵之人，善能用兵。
+「待我们问起石狼和其他那些下落不明的人（当初去西土的，足有一百条壮汉），他向西方一挥手，面色凝重地说：'他们就长眠在那里，青草已盖没了他们的白骨；我们这些回来的，和你们这些留下的，如今便是狼之子民（the children of the Wolf）了：这世上再没有别的了。'
 
-"日子一天天、一季季过去，我们尽力过活；可民强归来之后，众人心里便开始萌生一种念头，那念头在我心里早已郁郁葱葱——那便是有朝一日夺回我们自己的家业，在银谷那可爱的林丛之中死去。这些年来，我们的人数略有增长；因为虽说我们在西土损失了那些战士，谷中也死了些老人，但我们的孩子已长大成人（我如今已见过二十一个夏天），还有更多的正在长大。再者，自我们开始袭击银谷的黝暗人（the Dusky Men）那一年的次年算起，出外行劫的人，凡能遇上我族血统、又信得过的奴婢，便把他们解救出来，他们便（至今仍）与我们同住在谷中：前前后后，我们一共收留了七十二名男子，还有二十名女奴。
+「罢了！那是个美好的傍晚，那一夜厅堂里的盛宴极为隆重，与归来的族人促膝交谈，其乐融融。我哥哥民强听说我们这些年一直在劫人财物——主要是银谷中异族的财物——心里很高兴；而他本人也已成了精通战阵之人，善能用兵。
+
+「日子一天天、一季季过去，我们尽力过活；可民强归来之后，众人心里便开始萌生一种念头，那念头在我心里早已郁郁葱葱——那便是有朝一日夺回我们自己的家业，在银谷那可爱的林丛之中死去。这些年来，我们的人数略有增长；因为虽说我们在西土损失了那些战士，谷中也死了些老人，但我们的孩子已长大成人（我如今已见过二十一个夏天），还有更多的正在长大。再者，自我们开始袭击银谷的黝暗人（the Dusky Men）那一年的次年算起，出外行劫的人，凡能遇上我族血统、又信得过的奴婢，便把他们解救出来，他们便（至今仍）与我们同住在谷中：前前后后，我们一共收留了七十二名男子，还有二十名女奴。
 
 ===Original===
 "Now during these seasons, and not very long ago, after I was a woman grown, the thought came to me, and to Folk-might also, that there were kindreds of the people dwelling anear us whom we might so deal with that they should become our friends and brothers in arms, and that through them we might win back Silverdale.
@@ -3154,15 +3228,16 @@ He shook his head; but she smiled in his face and said:
 "And last he came into Burgdale, and found there a merry and happy Folk, little wont to war, but stouthearted, and nowise puny either of body or soul; he went there often and learned much about them, and deemed that they would not be hard to win to fellowship. And he found that the House of the Face was the chiefest house there; and that the Alderman and his sons were well beloved of all the folk, and that they were the men to be won first, since through them should all others be won. I also went to Burgstead with him twice, as I told thee erst; and I saw thee, and I deemed that thou wouldest lightly become our friend; and it came into my mind that I myself might wed thee, and that the House of the Face thereby might have affinity thenceforth with the Children of the Wolf."
 
 ===Chinese===
-"这些年里——也不算太久之前，在我长大成人之后——我心里、民强心里，都生出一个念头：住在我们周围的，有一些别族人，我们若与之打交道，他们或许能成为我们的朋友、我们的战友；借着他们，我们也许能夺回银谷。
 
-"至于玫瑰谷，我们早已知道那里的人并非我们的血脉，战阵之上软弱无力，被黝暗人吓破了胆，最终成了他们的奴婢；所以那里没什么可图。民强却四处奔走，打探消息：有时我陪着他，有时是林父（Wood-father）的一个或几个孩子同去；他们与父母，还有弓媚，自大倾覆（the Great Undoing）以来，一直住在谷中。
+「这些年里——也不算太久之前，在我长大成人之后——我心里、民强心里，都生出一个念头：住在我们周围的，有一些别族人，我们若与之打交道，他们或许能成为我们的朋友、我们的战友；借着他们，我们也许能夺回银谷。
 
-"不久他就遇上了你们的人，最先碰到的是林中汉子（the Woodlanders），这让他十分欢喜；你道为何？他得知，这些人正是很久很久以前、在山隘之中与我们分道扬镳的那部分族人的后裔；他爱这些人，因为他看得出他们健壮可靠，骨子里便是战士。
+「至于玫瑰谷，我们早已知道那里的人并非我们的血脉，战阵之上软弱无力，被黝暗人吓破了胆，最终成了他们的奴婢；所以那里没什么可图。民强却四处奔走，打探消息：有时我陪着他，有时是林父（Wood-father）的一个或几个孩子同去；他们与父母，还有弓娥，自大倾覆（the Great Undoing）以来，一直住在谷中。
 
-"其后他又到牧羊之民中间走动，觉得他们是好人，性情易于激发，不久便能与之结交为友；他也知道，他们大多出自林中汉子诸族，因此也是同宗。
+「不久他就遇上了你们的人，最先碰到的是林中汉子（the Woodlanders），这让他十分欢喜；你道为何？他得知，这些人正是很久很久以前、在山隘之中与我们分道扬镳的那部分族人的后裔；他爱这些人，因为他看得出他们健壮可靠，骨子里便是战士。
 
-"最后他来到堡谷，见那里有一族人，欢乐、快活，不甚习战，却心志壮健，无论身心都不孱弱；他常去那里，对他们了解不少，觉得要与之结盟，并不难。他又发现，面神之宅（the House of the Face）是那里的首户；长老（the Alderman）及其诸子深为众人所爱，是最该先结交的人，因为通过他们，旁人都能争取过来。我也随他去过堡镇（Burgstead）两次，从前告诉过你的；我见到了你，觉得你很容易便会成为我们的朋友；我心里便动了念头：我或可嫁与你为妻，面神之宅由此便可与狼之裔（the Children of the Wolf）结为姻亲。"
+「其后他又到牧羊之民中间走动，觉得他们是好人，性情易于激发，不久便能与之结交为友；他也知道，他们大多出自林中汉子诸族，因此也是同宗。
+
+「最后他来到堡谷，见那里有一族人，欢乐、快活，不甚习战，却心志壮健，无论身心都不孱弱；他常去那里，对他们了解不少，觉得要与之结盟，并不难。他又发现，面神之宅（the House of the Face）是那里的首户；长老（the Alderman）及其诸子深为众人所爱，是最该先结交的人，因为通过他们，旁人都能争取过来。我也随他去过堡镇（Burgstead）两次，从前告诉过你的；我见到了你，觉得你很容易便会成为我们的朋友；我心里便动了念头：我或可嫁与你为妻，面神之宅由此便可与狼之子民（the Children of the Wolf）结为姻亲。」
 
 ===Original===
 He said: "Why didst thou deem thus of me, O friend?"
@@ -3182,21 +3257,21 @@ He laughed and said: "Thou didst not doubt but that if we met, thou mightest do 
 "So it is," she said, "that I doubted it little."
 
 ===Chinese===
-他说："朋友，你为何这样看我？"
+他说：「朋友，你为何这样看我？」
 
-她笑道："你明明知道我的心意，却还要听我亲口说出来？也罢。我见你又年轻又俊美；我又知道你父亲是个高贵、正直、毫无欺诈的男子，你母亲是个绝色的女子，既有大智慧，又能出好主意。我又看出你心地仁善、慷慨大方、心思单纯，像你父亲；又像你母亲，比你自己所知的还要聪慧；而且你既渴望建功立业，又钟情于女子。"
+她笑道：「你明明知道我的心意，却还要听我亲口说出来？也罢。我见你又年轻又俊美；我又知道你父亲是个高贵、正直、毫无欺诈的男子，你母亲是个绝色的女子，既有大智慧，又能出好主意。我又看出你心地仁善、慷慨大方、心思单纯，像你父亲；又像你母亲，比你自己所知的还要聪慧；而且你既渴望建功立业，又钟情于女子。」
 
-她沉默了一会，他也沉默；然后他说："是你把我引到林中、引到你身边的么？"
+她沉默了一会，他也沉默；然后他说：「是你把我引到林中、引到你身边的么？」
 
-她红了脸，说道："我并非巫婆：不过，林母（Wood-mother）确曾照你的模样做了一具蜡像，把我腰带扣上的针，刺进了蜡像的心口，每天早晨用一枝橡树枝拂拭它，那橡枝她已对着念过咒。可是，金鬃，你难道不记得：去年干草月（Hay-month），有一天傍晚凉爽之时，你们在草甸上歇息，来了一个弹唱的乐人，给你们拉起琴来，边拉边唱，唱得你们人人都心里酸软；那支歌唱的是野林之事，唱的是林中的渴望与凶险、欺瞒与死亡，以及那直抵死亡本身的爱？朋友，你可记得？"
+她红了脸，说道：「我并非巫婆：不过，林母（Wood-mother）确曾照你的模样做了一具蜡像，把我腰带扣上的针，刺进了蜡像的心口，每天早晨用一枝橡树枝拂拭它，那橡枝她已对着念过咒。可是，金鬃，你难道不记得：去年干草月（Hay-month），有一天傍晚凉爽之时，你们在草甸上歇息，来了一个弹唱的乐人，给你们拉起琴来，边拉边唱，唱得你们人人都心里酸软；那支歌唱的是野林之事，唱的是林中的渴望与凶险、欺瞒与死亡，以及那直抵死亡本身的爱？朋友，你可记得？」
 
-"记得，"他说，"我还记得那乐人一曲终了，石面便接着给我们讲了好些林中的故事，那乐人又一曲接一曲地唱，直唱到那些故事钻进了我的心底。"
+「记得，」他说，「我还记得那乐人一曲终了，石面便接着给我们讲了好些林中的故事，那乐人又一曲接一曲地唱，直唱到那些故事钻进了我的心底。」
 
-"是了，"她说，"那个乐人便是林习（Wood-wont）；是我派他去为你和你的人唱歌的，我心想，你若听进去了，便会寻到林子里来，便能撞见我们。"
+「是了，」她说，「那个乐人便是林习（Wood-wont）；是我派他去为你和你的人唱歌的，我心想，你若听进去了，便会寻到林子里来，便能撞见我们。」
 
-他笑了，说道："你毫不怀疑：只要我们相见，你便能随你的意摆布我？"
+他笑了，说道：「你毫不怀疑：只要我们相见，你便能随你的意摆布我？」
 
-"是这样，"她说，"我几乎没有怀疑过。"
+「是这样，」她说，「我几乎没有怀疑过。」
 
 ===Original===
 "Therein wert thou wise," said Face-of-god; "but now that we are talking without guile to each other, mightest thou tell me wherefore it was that Folk-might made that onslaught upon me? For certain it is that he was minded to slay me."
@@ -3210,15 +3285,15 @@ He said, with knit brow and gleaming eyes: "Would the man take her away from me 
 He said: "Thou hast spoken simply with me, and I will do no less with thee. It was but four days agone that she did me to wit that she knew of me how I sought my love on the Mountain; and she put me to sore shame, and afterwards I wept for her sorrow."
 
 ===Chinese===
-"这一点上你倒聪明，"面神说，"不过，如今我们彼此坦诚相告，你可否告诉我，民强为何要对我下那番毒手？因为毫无疑问，他是动了杀心的。"
+「这一点上你倒聪明，」面神说，「不过，如今我们彼此坦诚相告，你可否告诉我，民强为何要对我下那番毒手？因为毫无疑问，他是动了杀心的。」
 
-她说："我从前告诉你的，是真的：有时他战意一起，所佩的任何利刃都非得出鞘不可；但此事除此之外还有别的内情，我先前没法告诉你。你来之前两日，他乔装成一个老汉——就是你跟我在集市上见到的那个老汉模样——下到堡镇去了。他在你们厅里被款待留宿，又一次看见你和新娘在一起；他看见她望向你时那含情脉脉的目光（这些是他告诉我的），便觉得你把她的情意看得太轻。而他自己也用那样的爱慕看她（这一点他没告诉我），以致觉得世上没有配得上她的东西，巴不得你把自己整个献给她；因为我的朋友，我哥哥是个慷慨的人。所以，我们相见那一日早晨，我告诉他当晚可望见到你（因为我确有几分先见之明），他便说：'你听好，日光（Sun-beam），他若来了，我说不定一枪把他扎个对穿。'我说：'为什么？他死了还能为我们所用么？'他说：'我才不管那么多。我只为我自己。你问为什么？我告诉你，这小子哄骗世间最美的女子，害她受煎熬——这样一个女子，本该做首领之母，在勇士临危之日伴其左右。我见过她；我便是这样看见她的。'我便说：'你杀了他，可真让她高兴啊！'他答道：'我让自己高兴。有朝一日她要谢我——那时她握住我的手，与我一同走向新婚之榻。'就在这时，未来的时刻清清楚楚地在我眼前显现，我便对他说：'是了，民强，你掷枪拔剑都行，但你不能杀他：有朝一日，你会看见他与我们并肩，一同面对黝暗人的箭雨。'我这样说了；他却凶狠地瞪了我一眼，转身走了，那一整天都躲着我；还算侥幸，你走近我们住处时，我正好就在近旁。哎，金鬃，你拔剑做什么？你怎么脸涨得通红、这般恼怒？你要跟我哥哥动手，就因为他爱你的朋友、你幼时的玩伴、你的同族姐妹，怜惜她的哀伤？"
+她说：「我从前告诉你的，是真的：有时他战意一起，所佩的任何利刃都非得出鞘不可；但此事除此之外还有别的内情，我先前没法告诉你。你来之前两日，他乔装成一个老汉——就是你跟我在集市上见到的那个老汉模样——下到堡镇去了。他在你们厅里被款待留宿，又一次看见你和新娘在一起；他看见她望向你时那含情脉脉的目光（这些是他告诉我的），便觉得你把她的情意看得太轻。而他自己也用那样的爱慕看她（这一点他没告诉我），以致觉得世上没有配得上她的东西，巴不得你把自己整个献给她；因为我的朋友，我哥哥是个慷慨的人。所以，我们相见那一日早晨，我告诉他当晚可望见到你（因为我确有几分先见之明），他便说：'你听好，日光（Sun-beam），他若来了，我说不定一枪把他扎个对穿。'我说：'为什么？他死了还能为我们所用么？'他说：'我才不管那么多。我只为我自己。你问为什么？我告诉你，这小子哄骗世间最美的女子，害她受煎熬——这样一个女子，本该做首领之母，在勇士临危之日伴其左右。我见过她；我便是这样看见她的。'我便说：'你杀了他，可真让她高兴啊！'他答道：'我让自己高兴。有朝一日她要谢我——那时她握住我的手，与我一同走向新婚之榻。'就在这时，未来的时刻清清楚楚地在我眼前显现，我便对他说：'是了，民强，你掷枪拔剑都行，但你不能杀他：有朝一日，你会看见他与我们并肩，一同面对黝暗人的箭雨。'我这样说了；他却凶狠地瞪了我一眼，转身走了，那一整天都躲着我；还算侥幸，你走近我们住处时，我正好就在近旁。哎，金鬃，你拔剑做什么？你怎么脸涨得通红、这般恼怒？你要跟我哥哥动手，就因为他爱你的朋友、你幼时的玩伴、你的同族姐妹，怜惜她的哀伤？」
 
-他皱着眉、目光灼灼地说："那人要硬把她从我手里抢走么？"
+他皱着眉、目光灼灼地说：「那人要硬把她从我手里抢走么？」
 
-"我的朋友，"她说，"你还没聪明到不会偶尔犯傻的地步。难道不是她自己离开了你么——自从她知道你已把自己交给另一个女子？这一个冬天、一个春天，她难道没看出你什么？她对你的种种作为，可曾满意？"
+「我的朋友，」她说，「你还没聪明到不会偶尔犯傻的地步。难道不是她自己离开了你么——自从她知道你已把自己交给另一个女子？这一个冬天、一个春天，她难道没看出你什么？她对你的种种作为，可曾满意？」
 
-他说："你既坦诚待我，我也坦诚待你。不过四天之前，她让我知道，她已晓得我上山去寻我所爱；她叫我羞愧难当，过后我又为她的哀伤而落泪。"
+他说：「你既坦诚待我，我也坦诚待你。不过四天之前，她让我知道，她已晓得我上山去寻我所爱；她叫我羞愧难当，过后我又为她的哀伤而落泪。」
 
 ===Original===
 Therewith he told her all that the Bride had said to him, as he well might, for he had forgotten no word of it.
@@ -3231,10 +3306,10 @@ Therewith she took from her finger a ring wherein was set a very fair changeful 
 ===Chinese===
 于是他把新娘对他说的那番话，原原本本告诉了她——他原也做得到，因为那些话他一字未忘。
 
-那朋友便说："她所要的信物，她必会得到；而给她信物的人，便是我。"
+那朋友便说：「她所要的信物，她必会得到；而给她信物的人，便是我。」
 
 说着，她从指上取下一枚戒指，戒面上镶着一颗极美的、变幻着光彩的山中宝石，交给他，说道：
-"你把这个给她，告诉她你是从哪里得来的；再告诉她，我叫她记住：明日又是新的一天。"
+「你把这个给她，告诉她你是从哪里得来的；再告诉她，我叫她记住：明日又是新的一天。」
 
 ## XX Those Two Together Hold the Ring of the Earth-God / 二十 这二人共执地神之环
 
@@ -3244,7 +3319,7 @@ And now they fell silent both of them, and sat hearkening the sounds of the Dale
 
 ===Chinese===
 如今二人俱寂然无语，坐着倾听谷中诸般声响：自水畔鸻鸟的啼唤，直到下方草甸上孩童与少女在牛群四周远远的话语。末了，金鬃（Gold-mane）开口说道：
-"亲爱的朋友，请把你对我的所求，到尽头和盘告诉我。莫不是要我在谷民（the Dalesmen）的民众大会（the Folk-mote）上，与你和你族人并肩而立；在你们恳求我们出兵相助、共御你们仇敌之时，替你们进言；而后再要我在你我这双方列阵迎击黝暗人（the Dusky Men）之时，竭力死战？这事易办，而你所酬谢于我的，却又何其丰厚。"
+「亲爱的朋友，请把你对我的所求，到尽头和盘告诉我。莫不是要我在谷民（the Dalesmen）的民众大会（the Folk-mote）上，与你和你族人并肩而立；在你们恳求我们出兵相助、共御你们仇敌之时，替你们进言；而后再要我在你我这双方列阵迎击黝暗人（the Dusky Men）之时，竭力死战？这事易办，而你所酬谢于我的，却又何其丰厚。」
 
 ===Original===
 "I look for this service of thee," she said, "and none other."
@@ -3258,15 +3333,15 @@ Said he: "And if I were slain in the battle, would'st thou lament me?"
 "Thou shalt not be slain," she said.
 
 ===Chinese===
-她道："我所指望于你的，正是这一桩效力，再无别的。"
+她道：「我所指望于你的，正是这一桩效力，再无别的。」
 
-他道："那么我下阵赴战之时，你会因你我分离而难过么？"
+他道：「那么我下阵赴战之时，你会因你我分离而难过么？」
 
-她道："并无分离可言；我当与你同去。"
+她道：「并无分离可言；我当与你同去。」
 
-他道："倘若我战死沙场，你可会为我哀悼？"
+他道：「倘若我战死沙场，你可会为我哀悼？」
 
-她道："你不会死。"
+她道：「你不会死。」
 
 ===Original===
 Again was there silence betwixt them, till at last he said:
@@ -3278,17 +3353,17 @@ She said: "I am called the Sun-beam."
 
 ===Chinese===
 二人之间又是一阵沉默，末了他才说道：
-"那么，你当初在野林（the Wildwood）里把我引到你身边，便是为了此事？"
-"正是。"她道。
+「那么，你当初在野林（the Wildwood）里把我引到你身边，便是为了此事？」
+「正是。」她道。
 又是一时无人言语，面神（Face-of-god）只望着她，直望得她在他面前垂下眼帘。
-末了，他终于开口，说话之间脸上血色忽来忽去："请告诉我，你叫什么名字。"
-她道："人皆唤我日光（the Sun-beam）。"
+末了，他终于开口，说话之间脸上血色忽来忽去：「请告诉我，你叫什么名字。」
+她道：「人皆唤我日光（the Sun-beam）。」
 
 ===Original===
 Then he said, and his voice trembled therewith: "O Sun-beam, I have been seeking pleasant and cunning words, and can find none such. But tell me this if thou wilt: dost thou desire me as I desire thee? or is it that thou wilt suffer me to wed thee and bed thee at last as mere payment for the help that I shall give to thee and thine? Nay, doubt it not that I will take the payment, if this is what thou wilt give me and nought else. Yet tell me."
 
 ===Chinese===
-于是他说道，声音为之颤抖："日光啊，我一直在寻觅动听而巧妙的话语，却一句也寻不到。然而你若愿意，请告诉我这一桩：你是否如我渴望你这般渴望我？还是说，你不过是容忍我终有一日娶你、与你同床，当作我助你助你族人的酬报罢了？也罢，若这就是你肯给我的、此外别无他物，切勿疑心我会不收这份酬报。可你仍要告诉我。"
+于是他说道，声音为之颤抖：「日光啊，我一直在寻觅动听而巧妙的话语，却一句也寻不到。然而你若愿意，请告诉我这一桩：你是否如我渴望你这般渴望我？还是说，你不过是容忍我终有一日娶你、与你同床，当作我助你助你族人的酬报罢了？也罢，若这就是你肯给我的、此外别无他物，切勿疑心我会不收这份酬报。可你仍要告诉我。」
 
 ===Original===
 Her face grew troubled, and she said:
@@ -3297,10 +3372,11 @@ Her face grew troubled, and she said:
 "And, Gold-mane, I have seen hitherto but the outward show and image of thee, and though that be goodly, how would it be if thou didst shame me with little-heartedness and evil deeds? Let me see thee in the Folk-mote and the battle, and then may I answer thee."
 
 ===Chinese===
-她面露为难之色，说道：
-"金鬃，你这一问，怕是多问了一桩；因为这并非你我之间可拿来消遣的公平游戏。至于你么，我料想今日这世上在你眼中只有两个人，那便是你与我，这天地只为咱二人而设。然而我的朋友，我虽不过二十一岁，我心中却绝非如此；在我看来这世上的人有许多；首当其冲的便是狼之民（the Folk of the Wolf），我正是生长在他们心腹之中的。再者，我还能念及那位被我夺了位的女子——便是新娘（the Bride）；我认得她，知道她的日子将有一阵是何等苦涩空茫，知道我们为她所筹谋的一切打算，在她看来将何等可笑。是的，我知道她的悲苦，看得见它，也为之心痛：这些你却做不到，除非你当真看见她立在你面前，面带愁容，嗓音都变得生硬冷峻。好吧，你问的我便告诉你。当初我在山上将你引到我身边时，所想的不过是咱两族之间要结下的交情与兄弟之谊，丝毫没有存心要你一个少年男子的爱恋。可是那一日，当我在荒原之上、厅堂之中见到你，我便欣然想到：这样一个俊美而具首领气度的男子，有一日当卧于我身侧；后来我又见爱慕我之情已将你攫住，我便不愿你因我而忧愁，却愿你得欢喜。如今要我怎么说呢？——我不知道；我说不出来。然而我仍是那'朋友'，正如从前我自称的那般。"
 
-"还有，金鬃，至今我所见的，不过是你的外表与形影；这外表固然俊美，可你若以怯懦卑劣之行叫我蒙羞，又将如何？且让我在民众大会和沙场之上看见你，那时我才能答复你。"
+她面露为难之色，说道：
+「金鬃，你这一问，怕是多问了一桩；因为这并非你我之间可拿来消遣的公平游戏。至于你么，我料想今日这世上在你眼中只有两个人，那便是你与我，这天地只为我们二人而设。然而我的朋友，我虽不过二十一岁，我心中却绝非如此；在我看来这世上的人有许多；最先想到的便是狼之民（the Folk of the Wolf），我正是生长在他们心腹之中的。再者，我还能念及那位被我夺了位的女子——便是新娘（the Bride）；我认得她，知道她的日子将有一阵是何等苦涩空茫，知道我们为她所筹谋的一切打算，在她看来将何等可笑。是的，我知道她的悲苦，看得见它，也为之心痛：这些你却做不到，除非你当真看见她立在你面前，面带愁容，嗓音都变得生硬冷峻。好吧，你问的我便告诉你。当初我在山上将你引到我身边时，所想的不过是我们两族之间要结下的交情与兄弟之谊，丝毫没有存心要你一个少年男子的爱恋。可是那一日，当我在荒原之上、厅堂之中见到你，我便欣然想到：这样一个俊美而具首领气度的男子，有一日当卧于我身侧；后来我又见爱慕我之情已将你攫住，我便不愿你因我而忧愁，却愿你得欢喜。如今要我怎么说呢？——我不知道；我说不出来。然而我仍是那'朋友'，正如从前我自称的那般。」
+
+「还有，金鬃，至今我所见的，不过是你的外表与形影；这外表固然俊美，可你若以怯懦卑劣之行叫我蒙羞，又将如何？且让我在民众大会和沙场之上看见你，那时我才能答复你。」
 
 ===Original===
 Then she held her peace, and he answered nothing; and she turned her face from him and said:
@@ -3308,7 +3384,7 @@ Then she held her peace, and he answered nothing; and she turned her face from h
 
 ===Chinese===
 她于是默然，他也无言以对；她转过脸去，说道：
-"呸！莫非我把你骗了，连我自己也一并骗了？我方才所说的，不过是些空话。你若要逼出我心底的真话，这便是千真万确的实话：今日于我和于你一般欢喜，我苦苦盼望这一天已有好久了。哦，金鬃，哦，言友（speech-friend）啊，你今夜若是求我、命我卧于你怀中，我竟不知如何推拒。可我恳求你按捺住，免得你我的死都由此而起。我的朋友，我们为何要死呢？你我年纪尚轻，这世界在眼前如此美好，那幸福的日子已近在咫尺——到那日，狼之子民（the Children of the Wolf）与谷中诸族将要拯救我等之民，从此日日皆佳、岁岁皆好。"
+「呸！莫非我把你骗了，连我自己也一并骗了？我方才所说的，不过是些空话。你若要逼出我心底的真话，这便是千真万确的实话：今日于我和于你一般欢喜，我苦苦盼望这一天已有好久了。哦，金鬃，哦，言友（speech-friend）啊，你今夜若是求我、命我卧于你怀中，我竟不知如何推拒。可我恳求你按捺住，免得你我的死都由此而起。我的朋友，我们为何要死呢？你我年纪尚轻，这世界在眼前如此美好，那幸福的日子已近在咫尺——到那日，狼之子民（the Children of the Wolf）与谷中诸族将要拯救我等之民，从此日日皆佳、岁岁皆好。」
 
 ===Original===
 They had both risen up as she spake, and now he put forth his hands to her and took her in his arms, wondering the while, as he drew her to him, how much slenderer and smaller and weaker she seemed in his embrace than he had thought of her; and when their lips met, he felt that she kissed him as he her. Then he held her by the shoulders at arms' length from him, and beheld her face how her eyes were closed and her lips quivering. But before him, in a moment of time, passed a picture of the life to be in the fair Dale, and all she would give him there, and the days good and lovely from morn to eve and eve to morn; and though in that moment it was hard for him to speak, at last he spoke in a voice hoarse at first, and said:
@@ -3316,7 +3392,7 @@ They had both risen up as she spake, and now he put forth his hands to her and t
 
 ===Chinese===
 她说这话时，二人俱已起身；此时他向她伸出手去，将她拥入怀中，一面将她揽近，一面暗暗诧异：她在自己臂抱里竟比他平日所想的要纤细得多、娇小得多、柔弱得多；二人的嘴唇相触之时，他觉出她回吻他，正如他吻她一般。随后他握住她的双肩，将她推到一臂之远，端详她的脸——她的眼睛如何紧闭着，嘴唇如何微微颤动。然而就在一瞬间，眼前掠过一幅图景：日后在那佳美的山谷中将要过的日子，她将在那里给予他的一切，以及从早到晚、从晚到早那些美好可爱的时光；此刻虽难以启齿，他末了仍用起初有些沙哑的嗓音说道：
-"朋友，你说的是实在话；我们不死，要活；我不会把死亡强拽到你我二人头上，也不会把剑塞到民强（Folk-might）手里——他本就不喜我。"
+「朋友，你说的是实在话；我们不死，要活；我不会把死亡强拽到你我二人头上，也不会把剑塞到民强（Folk-might）手里——他本就不喜我。」
 
 ===Original===
 Then he kissed her on the brow and said: "Now shalt thou take me by the hand and lead me forth from the Hall. For the day is waxing old, and here meseemeth in this dim hall there are words crossing in the air about us—words spoken in days long ago, and tales of old time, that keep egging me on to do my will and die, because that is all that the world hath for a valiant man; and to such words I would not hearken, for in this hour I have no will to die, nor can I think of death."
@@ -3324,7 +3400,7 @@ Then he kissed her on the brow and said: "Now shalt thou take me by the hand and
 She took his hand and led him forth without more words, and they went hand in hand and paced slowly round the Doom-ring, the light air breathing upon them till their faces were as calm and quiet as their wont was, and hers especially as bright and happy as when he had first seen her that day.
 
 ===Chinese===
-随后他吻了吻她的额头，说道："现在你当携我之手，领我出这厅堂。因为天色已晏，在这昏暗的厅中，我似乎觉得有言语在我们四周凌空交错——那是很久以前说过的言语，是古时的故事，它们一个劲儿地撺掇我任性而行、赴死方休，仿佛一个勇士在这世间所能得的，也不过是这些罢了；这样的言语我不愿听，因为此时此刻我并无死志，也想不得死。"
+随后他吻了吻她的额头，说道：「现在你当携我之手，领我出这厅堂。因为天色已晏，在这昏暗的厅中，我似乎觉得有言语在我们四周凌空交错——那是很久以前说过的言语，是古时的故事，它们一个劲儿地撺掇我任性而行、赴死方休，仿佛一个勇士在这世间所能得的，也不过是这些罢了；这样的言语我不愿听，因为此时此刻我并无死志，也想不得死。」
 
 她拉起他的手，一言不发地领他出去；二人携手同行，缓步绕着判决环（the Doom-ring）踱着，轻风拂面，直到二人的脸色都如平素一般沉静安宁——尤其是她的脸，又如那一日他初次见她时那般明朗欢欣。
 
@@ -3336,11 +3412,11 @@ Now when they had made half the circuit of the Doom-ring, the Sun-beam stopped h
 So she said: "This is the altar of the God of Earth, and often hath it been reddened by mighty men; and thereon lieth the Ring of the Sons of the Wolf; and now it were well that we swore troth on that ring before my brother cometh; for now will he soon be here."
 
 ===Chinese===
-此时日头西沉，只从西面岩壁的一道裂缝里送进一道金光，落入谷中，然而头顶的天宇却澄澈明朗；草甸那边传来牛群的哞声与孩童嬉戏的笑语，金鬃却觉得那孩子与牛群都愈走愈近了，他心里隐隐不愿与这位"朋友"独处的时光就此被打断。
+此时日头西沉，只从西面岩壁的一道裂缝里送进一道金光，落入谷中，然而头顶的天宇却澄澈明朗；草甸那边传来牛群的哞声与孩童嬉戏的笑语，金鬃却觉得那孩子与牛群都愈走愈近了，他心里隐隐不愿与这位「朋友」独处的时光就此被打断。
 
 二人绕判决环走过半圈，日光将他止住，随后领他穿过那石环，走到石环中央的祭坛跟前；那祭坛是一块巨大的黑石，斫得光洁，正面雕着一头狼的造像；坛上放着一只金环，那是族中的祭司或首领在一切民众大会上，戴于臂上、以介于神与族人之间之物。
 
-于是她说道："这是地神（the God of the Earth）的祭坛，曾被许多壮士的鲜血染红；其上所陈的，便是狼之子之环（the Ring of the Sons of the Wolf）；如今我们最好在这环上起誓订盟，趁我兄长未到之前——因为他不久就要来了。"
+于是她说道：「这是地神（the God of the Earth）的祭坛，曾被许多壮士的鲜血染红；其上所陈的，便是狼之子之环（the Ring of the Sons of the Wolf）；如今我们最好在这环上起誓订盟，趁我兄长未到之前——因为他不久就要来了。」
 
 ===Original===
 Then Gold-mane took the Ring and thrust his right hand through it, and took her right hand in his; so that the Ring lay on both their hands, and therewith he spake aloud:
@@ -3350,15 +3426,16 @@ Then spake the Sun-beam: "I, the Sun-beam of the Children of the Wolf, pledge my
 
 ===Chinese===
 于是金鬃取过那环，将右手穿了进去，又握住她的右手；那金环便卧在二人的手背之上，他便朗声说道：
-"我是面神之宅（the House of the Face）的面神。地神啊，我在此告知于你：我向这位女子立誓订盟——她是狼之宗族（the Kindred of the Wolf）的日光，我要在她身上生养我的子嗣，与她同生，与她同死：愿地神、武神（the Warrior）与面之神（the God of the Face）助我！"
+「我是面神之宅（the House of the Face）的面神。地神啊，我在此告知于你：我向这位女子立誓订盟——她是狼之宗族（the Kindred of the Wolf）的日光，我要在她身上生养我的子嗣，与她同生，与她同死：愿地神、武神（the Warrior）与面之神（the God of the Face）助我！」
 
-随后日光说道："我，狼之子民的日光，向面神立誓订盟：我要卧于他榻上，生养他的子女、而非任何别人的子女，做他的言友直到我死之日：愿狼、武神与地神助我！"
+随后日光说道：「我，狼之子民的日光，向面神立誓订盟：我要卧于他榻上，生养他的子女、而非任何别人的子女，做他的言友直到我死之日：愿狼、武神与地神助我！」
 
 ===Original===
 Then they laid the Ring on the altar again, and they kissed each other long and sweetly, and then turned away from the altar and departed from the Doom-ring, going hand in hand together down the meadow, and as they went, the noise of the kine and the children grew nearer and nearer, and presently came the whole company of them round a ness of the rock-wall; there were some thirty little lads and lasses driving on the milch-kine, with half a score of older maids and grown women, one of whom was Bow-may, who was lightly and scantily clad, as one who heeds not the weather, or deems all months midsummer.
 
 ===Chinese===
-随后他们将金环重新安放于祭坛之上，彼此长久而甜蜜地一吻，这才转身离开祭坛，走出判决环，携手下了草甸；他们一路走去，牛群与孩童的喧声愈来愈近，不多时那一群人便从岩壁的一处岬角后转了出来：约有三十个小童男女驱赶着奶牛群，另有十来个年长些的少女和成年的妇人，其中一人正是弓娥（Bow-may），她衣衫轻薄单少，仿佛全不在意天时，又仿佛把一年十二月都当作仲夏。
+
+随后他们将金环重新安放于祭坛之上，彼此长久而甜蜜地一吻，这才转身离开祭坛，走出判决环，携手下了草甸；他们一路走去，牛群与孩童的喧声愈来愈近，不多时那一群人便从岩壁的一处岬角后转了出来：约有三十个小童男女驱赶着奶牛群，另有十个年长些的少女和成年的妇人，其中一人正是弓娥（Bow-may），她衣衫轻薄单少，仿佛全不在意天时，又仿佛把一年十二月都当作仲夏。
 
 ===Original===
 The children came running up merrily when they saw the Sun-beam, but stopped short shyly when they noted the tall fair stranger with her. They were all strong and sturdy children, and some very fair, but brown with the weather, if not with the sun. Bow-may came up to Gold-mane and took his hand and greeted him kindly and said:
@@ -3372,12 +3449,12 @@ They smiled on each other; and Bow-may looked on them and laughed outright; then
 
 ===Chinese===
 那些孩童一见日光，都欢欢喜喜地跑上前来，可一瞧见她身旁那个高大的俊美生人，又怯生生地收住脚步。这些孩童个个壮实健硕，有几个生得极俊美，只是即便不因日晒、也为风霜所染，肤色黝褐。弓娥走上前来，握住金鬃的手，亲热地与他见礼，说道：
-"你到底还是来了幽谷（Shadowy Vale）；我盼你对此心满意足，也盼你如我所愿的那般欢喜。也罢，这是头一回；待你第二回来时，这世道多半已比从前好些了。"
+「你到底还是来了幽谷（Shadowy Vale）；我盼你对此心满意足，也盼你如我所愿的那般欢喜。也罢，这是头一回；待你第二回来时，这世道多半已比从前好些了。」
 她手持手中那根纺杆（她方才正在纺线），擎得有如一柄长枪；她肢体美好匀称，踩着谷中厚厚的青草，步子带着一种警觉的沉稳，仿佛四下里或有仇敌埋伏。日光对她和蔼地一笑，说道：
-"那定然不会落空，弓娥：你们今日已得了一位新朋友。可你告诉我，你估量那些男子何时到此？昨日他们离去时，我正在水边呢。"
-"他们将于日落之后不久入谷。"弓娥道。
-"我在此等他们么，我的朋友？"金鬃转向日光道。
-"等。"她道，"否则你为何到此来？还是你这么急着要离开我们？上回我们相遇，你可不这么急着分手。"
+「那定然不会落空，弓娥：你们今日已得了一位新朋友。可你告诉我，你估量那些男子何时到此？昨日他们离去时，我正在水边呢。」
+「他们将于日落之后不久入谷。」弓娥道。
+「我在此等他们么，我的朋友？」金鬃转向日光道。
+「等。」她道，「否则你为何到此来？还是你这么急着要离开我们？上回我们相遇，你可不这么急着分手。」
 二人相视而笑；弓娥瞧着他们，竟放声大笑起来；随即双颊透过那日晒的黝色浮起一阵红晕，她便转向那些孩童和别的正忙着挤奶的妇人。
 
 ===Original===
@@ -3386,13 +3463,13 @@ But those two sat down together on a bank amidst the plain meadow, facing the ri
 
 ===Chinese===
 那二人却在一处草岸上并肩坐下，那草岸正在平坦的草甸之中，面朝河水与东面的岩壁，日光说道：
-"我乐得与你说话，也乐得看见你一面说话一面拿眼睛瞧着我；如今，我的朋友，有一桩你不曾问的事我也要告诉你，这事与你方才所问的有关；因为我要你完完全全信我，认得我本是个什么样的人。曾有一阵子，我为今日这订盟之日苦心筹算；可现在我告诉你：要促成你族人马与我们并肩作战，这事已不再必要了。就在昨日，他出去打猎之前——那猎事他自会讲给你听——民强还口头上反对此事；可他那种反对，活像一个人巴不得这事做成、只可惜自己不能与闻其事的模样。所以说句实在话，此刻这只卧于你掌中的手，乃是一个任性女子的手，她恋慕一个男子，要把他留作自己的言友。你这会儿正痴爱欢喜；可你须记住，还有事业待做，我们方才所订的盟誓是要付出代价来偿的。所以我劝你听着。你可愿意知道，为何我们对你再无须诱哄了？"
+「我乐得与你说话，也乐得看见你一面说话一面拿眼睛瞧着我；如今，我的朋友，有一桩你不曾问的事我也要告诉你，这事与你方才所问的有关；因为我要你完完全全信我，认得我本是个什么样的人。曾有一阵子，我为今日这订盟之日苦心筹算；可现在我告诉你：要促成你族人马与我们并肩作战，这事已不再必要了。就在昨日，他出去打猎之前——那猎事他自会讲给你听——民强还口头上反对此事；可他那种反对，活像一个人巴不得这事做成、只可惜自己不能与闻其事的模样。所以说句实在话，此刻这只卧于你掌中的手，乃是一个任性女子的手，她恋慕一个男子，要把他留作自己的言友。你这会儿正痴爱欢喜；可你须记住，还有事业待做，我们方才所订的盟誓是要付出代价来偿的。所以我劝你听着。你可愿意知道，为何我们对你再无须诱哄了？」
 
 ===Original===
 He said: "A little while ago I should have said, Yea, If thy lips say the words. But now, O friend, it seemeth as if thine heart were already become a part of mine, and I feel as if the chieftain were growing up in me and the longing for deeds: so I say, Tell me, for I were fain to hear what toucheth the welfare of thy Folk and their fellowship with my Folk; for on that also have I set my heart?"
 
 ===Chinese===
-他道："若是方才，我本会答：愿听，若你口中说出来。可如今，朋友，仿佛你的心已成为我心的一部分；我又觉得首领之气正在我心头滋长，对功业的渴望也油然而生：所以我说，告诉我吧，因为我乐闻一切关涉你族福祉、以及你族与我族结盟之事；这一层我也已倾心在意了。"
+他道：「若是方才，我本会答：愿听，若你口中说出来。可如今，朋友，仿佛你的心已成为我心的一部分；我又觉得首领之气正在我心头滋长，对功业的渴望也油然而生：所以我说，告诉我吧，因为我乐闻一切关涉你族福祉、以及你族与我族结盟之事；这一层我也已倾心在意了。」
 
 ===Original===
 She said gravely and with solemn eyes:
@@ -3400,7 +3477,7 @@ She said gravely and with solemn eyes:
 
 ===Chinese===
 她庄容说道，目光肃穆：
-"你说的极好：我满心欢喜，我所订盟的不是区区一个俊俏少年，而是一位首领、一名战士。那么听着！自入秋我初见你以来，出了这样的事：黝暗人于人数上、于骄横上都日见其盛，他们心存图谋，要吞下的不止银谷（Silverdale）一地；数年之前他们已侵攻玫瑰谷（Rosedale），将之征服——所凭的与其说是交战，不如说是屠戮——并把那里所有的人都贬作奴隶，因为那里的人丁软弱无力；切勿怀疑，他们不久便要觊觎堡谷（Burgdale）了。他们早已在林中出没，要不是畏惧狼族，他们在林子里还要更密、行迹还要更远；因为我们常出其不意地掩杀他们、诛戮甚众；他们既不知我们住在哪里，也不知我们是谁：所以他们不敢过分四散，不敢到生疏的地方窥探，生怕狼嚎落到他们头上。然而小心！他们一旦聚成我们难以匹敌的人数，便会蜂拥而入这山谷；你们若要继续过你们所钟爱的那种快活日子，此刻便非为之而战不可；那一战之中，你们势必要与我们合兵，彼此相援。这事由不得你们挑选，因为如今在你们，已不再是'要不要帮几个异乡客、借此为自己谋些好处'这种可商议之事，而是你们可有为自己而战的心肠，可有与那些高壮大汉、那些矢志不胜即死的壮士们结为同袍的智识。"
+「你说的极好：我满心欢喜，我所订盟的不是区区一个俊俏少年，而是一位首领、一名战士。那么听着！自入秋我初见你以来，出了这样的事：黝暗人于人数上、于骄横上都日见其盛，他们心存图谋，要吞下的不止银谷（Silverdale）一地；数年之前他们已侵攻玫瑰谷（Rosedale），将之征服——所凭的与其说是交战，不如说是屠戮——并把那里所有的人都贬作奴隶，因为那里的人丁软弱无力；切勿怀疑，他们不久便要觊觎堡谷（Burgdale）了。他们早已在林中出没，要不是畏惧狼族，他们在林子里还要更密、行迹还要更远；因为我们常出其不意地掩杀他们、诛戮甚众；他们既不知我们住在哪里，也不知我们是谁：所以他们不敢过分四散，不敢到生疏的地方窥探，生怕狼嚎落到他们头上。然而小心！他们一旦聚成我们难以匹敌的人数，便会蜂拥而入这山谷；你们若要继续过你们所钟爱的那种快活日子，此刻便非为之而战不可；那一战之中，你们势必要与我们合兵，彼此相援。这事由不得你们挑选，因为如今在你们，已不再是'要不要帮几个异乡客、借此为自己谋些好处'这种可商议之事，而是你们可有为自己而战的心肠，可有与那些高壮大汉、那些矢志不胜即死的壮士们结为同袍的智识。」
 
 ===Original===
 She was silent a little and then turned and looked fondly on Face-of-god and said:
@@ -3412,13 +3489,14 @@ For as she spoke there came a glad cry from the women and children, and those tw
 So they went thither, and there stood eighty and seven men on the grass below the scree and Folk-might their captain; and besides some valiant women, and a few carles who were on watch on the waste, and a half score who had been left in the Dale, these were all the warriors of the Wolf. They were clad in no holiday raiment, not even Folk-might, but were in sheep-brown gear of the coarsest, like to husbandmen late come from the plough, but armed well and goodly.
 
 ===Chinese===
+
 她沉默片刻，转过身来，深情地望着面神，说道：
-"所以，金鬃，我们不再需要你了；因为你势必要在我们的战事中出力。我再也不必用尽心思哄你来爱我。可你若肯爱我，我便是个欢欣的女子了。"
-他道："你明知你已尽得我的爱；沙场之上我也不会弃你于不顾。我并非怯懦之辈，纵然我本会不要半点酬报、将我自己交付于你。"
-"这就好。"日光道，"我所做的，并不曾弄糟什么事。再者，我们今日订了盟，原是好的。因为民强不久便会听闻此事，他不得不承认这既成之事实。听！他来了。"
+「所以，金鬃，我们不再需要你了；因为你势必要在我们的战事中出力。我再也不必用尽心思哄你来爱我。可你若肯爱我，我便是个欢欣的女子了。」
+他道：「你明知你已尽得我的爱；沙场之上我也不会弃你于不顾。我并非怯懦之辈，纵然我本会不要半点酬报、将我自己交付于你。」
+「这就好。」日光道，「我所做的，并不曾弄糟什么事。再者，我们今日订了盟，原是好的。因为民强不久便会听闻此事，他不得不承认这既成之事实。听！他来了。」
 原来她正说话之间，妇孺之中发出一阵欢呼；那二人起身向西一望，只见狼族的武士们正顺着金鬃当日来的那条路走入谷中。
-"来。"日光道，"你们的同袍在此，我们去迎接他们吧；他们见了你，定然欢喜。"
-于是二人走过去，只见碎石坡下方的青草地上立着八十七名汉子，为首的便是他们的首领民强；除开几名勇健的妇人、几名在荒原上值守的汉子、以及留在谷中的十来个人之外，这些便是狼族全部的武士了。他们身上并不着节庆之服，便连民强也不着；所穿的都是最粗的羊褐衣裳，仿佛方才扶犁下地的庄稼汉，然而兵甲精良、气宇堂堂。
+「来。」日光道，「你们的同袍在此，我们去迎接他们吧；他们见了你，定然欢喜。」
+于是二人走过去，只见碎石坡下方的青草地上立着八十七名汉子，为首的便是他们的首领民强；除开几名勇健的妇人、几名在荒原上值守的汉子、以及留在谷中的十个人之外，这些便是狼族全部的武士了。他们身上并不着节庆之服，便连民强也不着；所穿的都是最粗的羊褐衣裳，仿佛方才扶犁下地的庄稼汉，然而兵甲精良、气宇堂堂。
 
 ===Original===
 But when the twain drew near, the men clashed their spears on their shields, and cried out for joy of them, for they all knew what Face-of-god's presence there betokened of fellowship with the kindreds; but Folk-might came forward and took Face-of-god's hand and greeted him and said:
@@ -3434,15 +3512,15 @@ Then he turned about to his sister, and looked keenly into her eyes till she red
 
 ===Chinese===
 但当那二人走近，众汉子便将长枪往盾牌上敲得铮铮作响，为他们放声欢呼，因为他们都明白面神到此所预示的、与诸族结盟之意；民强却走上前来，握住面神的手，与他见礼，说道：
-"幸会，长老（the Alderman）之子！你来到这首领与武士的世居故地，料来也自有功业在此相候。"
+「幸会，长老（the Alderman）之子！你来到这首领与武士的世居故地，料来也自有功业在此相候。」
 他说这话时眉头紧锁，语速迟缓，像是极力克己的模样；但不久他的面色稍霁，又说道：
-"谷民兄弟，你们若要活命、要过好日子，你族人可该振作起来了。我妹妹可曾把眼下的情势告诉你了？你又有何话说？"
-面神道："幸会，狼之子！你妹妹已尽告我；纵使这些黝暗恶徒不是我族的仇敌，只要由得我做主，我们也定当全力相助，为你族人带回太平与好日子。"
+「谷民兄弟，你们若要活命、要过好日子，你族人可该振作起来了。我妹妹可曾把眼下的情势告诉你了？你又有何话说？」
+面神道：「幸会，狼之子！你妹妹已尽告我；纵使这些黝暗恶徒不是我族的仇敌，只要由得我做主，我们也定当全力相助，为你族人带回太平与好日子。」
 民强闻言，脸涨得通红，向着那些武士挥了挥手，又向山谷上下指了一圈，说道：
-"这些才是我族人，唯独这些；至于太平么，我们之中唯有那些上了年纪的人才见识过。不过也好；若你我两族合力，足以替银谷里那些被黝暗人所荼毒的软弱之人带回好日子，那就更好了。"
+「这些才是我族人，唯独这些；至于太平么，我们之中唯有那些上了年纪的人才见识过。不过也好；若你我两族合力，足以替银谷里那些被黝暗人所荼毒的软弱之人带回好日子，那就更好了。」
 说罢他转向妹妹，目光炯炯地直视她的眼睛，看得她双颊泛红，又拉起她的手，看着手腕，说道：
-"妹妹啊，我岂不见你腕上地神之环的印痕？自昨日以来，莫非有盟誓起了？"
-她道："正是。此人与我已在判决环的祭坛前彼此订了盟誓。"
+「妹妹啊，我岂不见你腕上地神之环的印痕？自昨日以来，莫非有盟誓起了？」
+她道：「正是。此人与我已在判决环的祭坛前彼此订了盟誓。」
 
 ===Original===
 Said Folk-might: "Thou wilt have thy will, and I may not amend it." Therewith he turned about to Face-of-god and said:
@@ -3454,13 +3532,13 @@ As he spake he half drew forth Dale-warden from his sheath, looking steadily int
 "Thy sword is good, and I deem that thine heart will not fail thee; but it is by my side and not in face of me that thou shalt redden the good blade: I see not the day when we twain shall hew at each other."
 
 ===Chinese===
-民强道："你向来要怎样便怎样，我也无可挽回。"说罢他转向面神，说道：
-"这一道誓，你可得用心守着，不管你从前失信过哪一道。"
-面神带几分怒意地答道："无论你叫我守也好、叫我毁也好，我都会守住它。"
-"这就好。"民强道，"如此一来，从前种种你也能算略作抵偿了，只要你临阵不惧。"
-面神道："沙场之上我断不做畏缩之辈；这是我们一族的风骨，无论对手是谁。便是你这狼族的盖世武士的刀锋，我也要竭力以丈夫之姿相迎。"
+民强道：「你向来要怎样便怎样，我也无可挽回。」说罢他转向面神，说道：
+「这一道誓，你可得用心守着，不管你从前失信过哪一道。」
+面神带几分怒意地答道：「无论你叫我守也好、叫我毁也好，我都会守住它。」
+「这就好。」民强道，「如此一来，从前种种你也能算略作抵偿了，只要你临阵不惧。」
+面神道：「沙场之上我断不做畏缩之辈；这是我们一族的风骨，无论对手是谁。便是你这狼族的盖世武士的刀锋，我也要竭力以丈夫之姿相迎。」
 他一面说，一面将谷卫（Dale-warden）从鞘中抽出一半，目不转睛地直视民强的眼睛；日光则欣然望着他。民强却大笑道：
-"你这把剑是好剑，我也料你这颗心不会教你丢脸；只是这把好剑要饮血，须在我身侧，而非当着我的面：我瞧不见你我二人有互砍的那一天。"
+「你这把剑是好剑，我也料你这颗心不会教你丢脸；只是这把好剑要饮血，须在我身侧，而非当着我的面：我瞧不见你我二人有互砍的那一天。」
 
 ===Original===
 Then in a while he spake again:
@@ -3472,11 +3550,11 @@ There came forward a tall man bearing an axe in his right hand, and carrying ove
 
 ===Chinese===
 过了一会儿，他又说道：
-"我们说话粗鲁，你须见谅；因为我们所处的都是粗莽之地，在那里话不得不说得短、不得不说得响，因为要做的事太多了。但如今你我二人要谈一谈将赴艰险之功的首领们所当议的事了。你们这些妇人，去把大厅收拾出来备晚宴吧，这晚宴便是为你二人办的订盟之宴。客人，这一遭我们确是欠你的；因为你要从我妹妹那里得的遗产，除了你那把剑自己赢来的之外，本来不多。"
-日光却问道："你今夜可有斩获？"
-"有。"他道，"枪神（Spear-god），是多少来着？"
-走上前来一名高大汉子，右手执一柄斧，左肩上扛着一捆银质臂环——正与金鬃当日在林灰（Wood-grey）屋前所见那些被诛恶徒身上的臂环一模一样。那汉子将臂环往地上一掷，跪下数了起来；数罢抬头道："昨日，在那交战正酣的林中，十二个；今晨，松林里那山潭边，七个；再就是这林子东缘附近，六个：共计二十五个。可是，民强，他们离幽谷越来越近了。"
-"这话不假。"民强道，"但自有办法应付。面神，你随我到一边来。"
+「我们说话粗鲁，你须见谅；因为我们所处的都是粗莽之地，在那里话不得不说得短、不得不说得响，因为要做的事太多了。但如今你我二人要谈一谈将赴艰险之功的首领们所当议的事了。你们这些妇人，去把大厅收拾出来备晚宴吧，这晚宴便是为你二人办的订盟之宴。客人，这一遭我们确是欠你的；因为你要从我妹妹那里得的遗产，除了你那把剑自己赢来的之外，本来不多。」
+日光却问道：「你今夜可有斩获？」
+「有。」他道，「枪神（Spear-god），是多少来着？」
+走上前来一名高大汉子，右手执一柄斧，左肩上扛着一捆银质臂环——正与金鬃当日在林灰（Wood-grey）屋前所见那些被诛恶徒身上的臂环一模一样。那汉子将臂环往地上一掷，跪下数了起来；数罢抬头道：「昨日，在那交战正酣的林中，十二个；今晨，松林里那山潭边，七个；再就是这林子东缘附近，六个：共计二十五个。可是，民强，他们离幽谷越来越近了。」
+「这话不假。」民强道，「但自有办法应付。面神，你随我到一边来。」
 
 ===Original===
 So the others went their ways toward the Hall, while Folk-might led the Burgdaler to a sheltered nook under the sheer rocks, and there they sat down to talk, and Folk-might asked Gold-mane closely of the muster of the Dalesmen and the Shepherds and the Woodland Caries, and he was well pleased when Face-of-god told him of how many could march to a stricken field, and of their archery, and of their weapons and their goodness.
@@ -3486,11 +3564,12 @@ All this took some time in the telling, and now night was coming on apace, and F
 "So it is," said Gold-mane.
 
 ===Chinese===
+
 旁人便各自往大厅去了，民强却领着这位堡谷人走到绝壁之下的一处背风角落，二人坐下来谈；民强细问谷民、牧羊之民（the Shepherds）和林中汉子（the Woodland-Carles）的人马点校情形，面神告诉他能开赴战阵的有多少、弓弩如何、兵器如何、利钝如何，民强听了甚是欢喜。
 这番话费了好些时候，此时夜色已急急上来，民强说道：
-"也该去大厅了；可你须牢记，这些黝暗人若不趁早料理，定要犯境肆虐。他们这种人，非得你先下手为强、把恐惧打进他们心里不可；若等他们来犯，他们便如冬日的狼群，源源不断地涌来，任你杀多少都杀不尽。而最能助你们一臂之力的，是这一点：我们能领你们到一处地方，出其不意地掩杀他们，像孩子们端马蜂窝那样把他们剿灭。只是慈母之子，也必有许多要喋血黄沙。
-"你们堡镇（Burgstead）的春节与集市，再过四周便要到了，其后便是民众大会，可不是么？"
-"正是。"金鬃道。
+「也该去大厅了；可你须牢记，这些黝暗人若不趁早料理，定要犯境肆虐。他们这种人，非得你先下手为强、把恐惧打进他们心里不可；若等他们来犯，他们便如冬日的狼群，源源不断地涌来，任你杀多少都杀不尽。而最能助你们一臂之力的，是这一点：我们能领你们到一处地方，出其不意地掩杀他们，像孩子们端马蜂窝那样把他们剿灭。只是慈母之子，也必有许多要喋血黄沙。
+「你们堡镇（Burgstead）的春祭与集市，再过四周便要到了，其后便是民众大会，可不是么？」
+「正是。」金鬃道。
 
 ===Original===
 "Thither shall I come then," said Folk-might, "and give myself out for the slayer of Rusty and the ransacker of Harts-bane and Penny-thumb; and therefor shall I offer good blood-wite and theft-wite; and thy father shall take that; for he is a just man. Then shall I tell my tale. Yet it may be thou shalt see us before if battle betide. And now fair befall this new year; for soon shall the scabbards be empty and the white swords be dancing in the air, and spears and axes shall be the growth of this spring-tide."
@@ -3498,9 +3577,10 @@ And he leaped up from his seat and walked to and fro before Gold-mane, and now w
 "Come, guest, the windows of the Hall are yellow; let us to the feast. Tomorrow shalt thou get thee to the beginning of this work. I hope of thee that thou art a good sword; else have I done a folly and my sister a worse one. But now forget that, and feast."
 
 ===Chinese===
-"到那时我便要去，"民强道，"自称是杀锈皮（Rusty）的凶手、又是劫夺害鹿（Harts-bane）与铜拇（Penny-thumb）之人；为此我要献上丰厚的血金（blood-wite）与盗金（theft-wite）；你父亲会收下的，因为他是个公正之人。那时我再细说原委。不过，若有战事，也许在那之前你便能见到我们。愿这新年行好运吧；因为不久刀鞘便要空了，雪白的刀剑要在空中飞舞，枪斧将是这一春时（spring-tide）的收成。"
+
+「到那时我便要去，」民强道，「自称是杀锈皮（Rusty）的凶手、又是劫夺鹿厄（Harts-bane）与便士拇（Penny-thumb）之人；为此我要献上丰厚的血金（blood-wite）与盗金（theft-wite）；你父亲会收下的，因为他是个公正之人。那时我再细说原委。不过，若有战事，也许在那之前你便能见到我们。愿这新年行好运吧；因为不久刀鞘便要空了，雪白的刀剑要在空中飞舞，枪斧将是这一春时（spring-tide）的收成。」
 他从座上一跃而起，在金鬃面前来回踱步，此时天色已全然黑了。民强这才转向面神，说道：
-"来吧，客人，大厅的窗子已映出黄光；我们去赴宴吧。明日你便要着手这桩事业的开头了。我盼你是一把好剑；否则我便做了一桩蠢事，我妹妹做的蠢事更甚于此。可此刻把这话忘了，只管宴饮。"
+「来吧，客人，大厅的窗子已映出黄光；我们去赴宴吧。明日你便要着手这桩事业的开头了。我盼你是一把好剑；否则我便做了一桩蠢事，我妹妹做的蠢事更甚于此。可此刻把这话忘了，只管宴饮。」
 
 ===Original===
 Gold-mane arose, not very well at ease, for the man seemed overbearing; yet how might he fall upon the Sun-beam's kindred, and the captain of these new brethren in arms? So he spake not. But Folk-might said to him:
@@ -3513,12 +3593,12 @@ Then they went on together toward the Hall, and Face-of-god was silent and somew
 
 ===Chinese===
 金鬃起身，心中不甚自在，因为这汉子气焰逼人；然而他怎能向日光的族人、向这些新结的同袍之首领动手呢？于是他一言不发。民强却对他说：
-"可有一样，我不愿叫你忘了我今日见你时动了怒；若不是大战在即，我早拔剑相向了。"
+「可有一样，我不愿叫你忘了我今日见你时动了怒；若不是大战在即，我早拔剑相向了。」
 面神的怒气被激起，说道：
-"那也还来得及！可你为何对我动怒？我且告诉你，你这般责难，实在没什么丈夫气概。我怎能与你相斗——你是我所订盟的言友之兄、又是这一战的统领？"
-"这话你说得对。"民强道，"可要瞧见你二人并肩而立，实在难忍；你又不能像我把妹妹许你那样，把新娘许我。因为我见过她，也见过她望着你时的神情；我知道她是断不肯依的。"
+「那也还来得及！可你为何对我动怒？我且告诉你，你这般责难，实在没什么丈夫气概。我怎能与你相斗——你是我所订盟的言友之兄、又是这一战的统领？」
+「这话你说得对。」民强道，「可要瞧见你二人并肩而立，实在难忍；你又不能像我把妹妹许你那样，把新娘许我。因为我见过她，也见过她望着你时的神情；我知道她是断不肯依的。」
 于是二人一同往大厅走去，面神默然，颇有几分烦乱；走近大厅时，民强又说道：
-"可时间也许能补救；若不然，还有战事，也许还有个了断。此刻且快活吧！"
+「可时间也许能补救；若不然，还有战事，也许还有个了断。此刻且快活吧！」
 
 ===Original===
 So they went into the Hall together, and there was the Sun-beam gloriously arrayed, as erst in the woodland bower, and Face-of-god sat on the dais beside her, and the uttermost sweetness of desire entered into his soul as he noted her eyes and her mouth, that were grown so kind to him, and her hand that strayed toward his.
@@ -3544,17 +3624,18 @@ So they talked, and Gold-mane was very happy; but ere the good night cup was dru
 "What beast is afield then?" said Gold-mane.
 
 ===Chinese===
+
 日光轻声对金鬃说话，告诉他这首歌是一位吟游诗人的手笔，所咏的是他们初居幽谷之时早年的一次劫掠；据说当真是一位少女领的头，做了那一队武士的首领：
-"从前，"她道，"这被人当作一桩奇事；可如今我们人少到这步田地，妇人们但凡能做什么便去做什么，也就不算奇事了。"
+「从前，」她道，「这被人当作一桩奇事；可如今我们人少到这步田地，妇人们但凡能做什么便去做什么，也就不算奇事了。」
 二人这般闲话，金鬃心中甚是欢畅；然而在饮临睡那一杯酒之前，民强对面神说道：
-"明日清早你们宜早起身：可你不要从来时那条路回去。林智（Wood-wise）和另一个人随你同去，领你走一条横穿山脊与荒原的路，论辛苦倒也够辛苦的，可性命要安稳得多；由此你便能寻到翻滚河（the Weltering Water）的那道涧，从而安然下到堡谷。如今你我既已是朋友和同伴，知道一条去幽谷的近路，于你并无妨害。你在堡谷如何说起我们，这说辞由你自己定夺；不过在春市之时我亲到堡镇之前，你大概不会把什么都抖搂出来。如今我得赶紧睡了；因为明日天亮之前，我必须带着咱们四十名好汉去追猎。"
-"追的是什么猎物？"金鬃道。
+「明日清早你们宜早起身：可你不要从来时那条路回去。林智（Wood-wise）和另一个人随你同去，领你走一条横穿山脊与荒原的路，论辛苦倒也够辛苦的，可性命要安稳得多；由此你便能寻到翻滚河（the Weltering Water）的那道涧，从而安然下到堡谷。如今你我既已是朋友和同伴，知道一条去幽谷的近路，于你并无妨害。你在堡谷如何说起我们，这说辞由你自己定夺；不过在春市之时我亲到堡镇之前，你大概不会把什么都抖搂出来。如今我得赶紧睡了；因为明日天亮之前，我必须带着我们四十名好汉去追猎。」
+「追的是什么猎物？」金鬃道。
 
 ===Original===
 Said Folk-might: "The beasts that beset our lives, the Dusky Men. In these days we have learned how to find companies of them; and forsooth every week they draw nigher to this Dale; and some day they should happen upon us if we were not to look to it, and then would there be a murder great and grim; therefore we scour the heaths round about, and the skirts of the woodland, and we fall upon these felons in divers guises, so that they may not know us for the same men; whiles are we clad in homespun, as today, and seem like to field-working carles; whiles in scarlet and gold, like knights of the Westland; whiles in wolf-skins; whiles in white glittering gear, like the Wights of the Waste: and in all guises these felons, for all their fierce hearts, fear us, and flee from us, and we follow and slay them, and so minish their numbers somewhat against the great day of battle."
 
 ===Chinese===
-民强道："是那些威胁我们性命的野兽——黝暗人。这些时日我们已摸到门道，能寻见他们的伙党；他们确乎每周都离这山谷更近一些；有朝一日我们要是不加提防，他们就会撞见我们，那时便要有一场惨绝的大屠杀；所以我们四出扫荡周围的荒原和林子边沿，以各种装扮掩杀这些恶徒，叫他们认不出我们是同一伙人；有时我们着土布粗衣，如今日这般，仿佛田里做工的庄稼汉；有时着绯衣金饰，仿佛西土（the Westland）的骑士；有时披狼皮；有时着一身白亮晃晃的装束，仿佛荒原之灵（the Wights of the Waste）：无论何种装扮，这些恶徒空有凶狠的心肠，却畏惧我们、逃避我们，我们则随后追杀，借以略略削减他们的人数，以待那决战之日。"
+民强道：「是那些威胁我们性命的野兽——黝暗人。这些时日我们已摸到门道，能寻见他们的伙党；他们确乎每周都离这山谷更近一些；有朝一日我们要是不加提防，他们就会撞见我们，那时便要有一场惨绝的大屠杀；所以我们四出扫荡周围的荒原和林子边沿，以各种装扮掩杀这些恶徒，叫他们认不出我们是同一伙人；有时我们着土布粗衣，如今日这般，仿佛田里做工的庄稼汉；有时着绯衣金饰，仿佛西土（the Westland）的骑士；有时披狼皮；有时着一身白亮晃晃的装束，仿佛荒原之灵（the Wights of the Waste）：无论何种装扮，这些恶徒空有凶狠的心肠，却畏惧我们、逃避我们，我们则随后追杀，借以略略削减他们的人数，以待那决战之日。」
 
 ===Original===
 "Tell me," said Gold-mane; "when we fall upon Silverdale shall their thralls, the old Dale-dwellers, fight for them or for us?"
@@ -3563,10 +3644,10 @@ Said Folk-might: "The Dusky Men will not dare to put weapons into the hands of t
 "But I," said Folk-might, "have seen a many down in the Cities. And there were thralls who were the tyrants of thralls, and held the whip over them; and of the others there were some who were not very hardly entreated. But with these it is otherwise, and they all bear grievous pains daily; for the Dusky Men are as hogs in a garden of lilies. Whatsoever is fair there have they defiled and deflowered, and they wallow in our fair halls as swine strayed from the dunghill. No delight in life, no sweet days do they have for themselves, and they begrudge the delight of others therein. Therefore their thralls know no rest or solace; their reward of toil is many stripes, and the healing of their stripes grievous toil. To many have they appointed to dig and mine in the silver-yielding cliffs, and of all the tasks is that the sorest, and there do stripes abound the most. Such thralls art thou happy not to behold till thou hast set them free; as we shall do."
 
 ===Chinese===
-金鬃道："告诉我，我们进攻银谷之时，他们的奴隶——那些旧日的谷中之民——会替他们作战，还是替我们作战？"
-民强道："黝暗人不敢把兵器放到奴隶手里。不，那些奴隶会帮我们；因为他们虽然并无多少作战的胃口，可一旦战罢，割起主子的喉咙来却绝不含糊。"
-"这些奴隶过的是什么日子？"金鬃道，"我从未见过奴隶。"
-"可我，"民强道，"在平原诸城（the Cities of the Plain）那边见过许多。那里的奴隶中有的是欺压奴隶的小主子，手持鞭子辖管同伴；其余的人里，也有几个所受的待遇并不算太苛。但银谷这些却不然，他们人人每日都受着痛楚；因为黝暗人之于百合花圃，就像闯进园子的野猪。凡是那里美好的东西，他们都已玷污、都已蹂躏；他们在我们美好的厅堂里打滚，如同一群从粪堆里跑出来的猪。他们自己既不享受生之欢悦、甜美岁月，也嫉妒别人享受这些。所以他们的奴隶不得休息、不得慰藉；他们劳作的报酬是无数鞭笞，而医这些鞭伤的，又是繁重的苦役。他们叫许多奴隶去银砂石崖上挖凿开采，诸般苦差之中以这一桩最为酷烈，鞭子也以那里下得最密。这样的奴隶，你没见着、直到把他们解放之日才见着，是你的福气；我们将要解放他们。"
+金鬃道：「告诉我，我们进攻银谷之时，他们的奴隶——那些旧日的谷中之民——会替他们作战，还是替我们作战？」
+民强道：「黝暗人不敢把兵器放到奴隶手里。不，那些奴隶会帮我们；因为他们虽然并无多少作战的胃口，可一旦战罢，割起主子的喉咙来却绝不含糊。」
+「这些奴隶过的是什么日子？」金鬃道，「我从未见过奴隶。」
+「可我，」民强道，「在平原诸城（the Cities of the Plain）那边见过许多。那里的奴隶中有的是欺压奴隶的小主子，手持鞭子辖管同伴；其余的人里，也有几个所受的待遇并不算太苛。但银谷这些却不然，他们人人每日都受着痛楚；因为黝暗人之于百合花圃，就像闯进园子的野猪。凡是那里美好的东西，他们都已玷污、都已蹂躏；他们在我们美好的厅堂里打滚，如同一群从粪堆里跑出来的猪。他们自己既不享受生之欢悦、甜美岁月，也嫉妒别人享受这些。所以他们的奴隶不得休息、不得慰藉；他们劳作的报酬是无数鞭笞，而医这些鞭伤的，又是繁重的苦役。他们叫许多奴隶去银砂石崖上挖凿开采，诸般苦差之中以这一桩最为酷烈，鞭子也以那里下得最密。这样的奴隶，你没见着、直到把他们解放之日才见着，是你的福气；我们将要解放他们。」
 
 ===Original===
 "Tell me again," said Face-of-god; "Is there no mixed folk between these Dusky Men and the Dalesmen, since they have no women of their own, but lie with the women of the Dale? Moreover, do not the poor folk of the Dale beget and bear children, so that there are thralls born of thralls?"
@@ -3575,17 +3656,18 @@ Therewith he called for the sleeping-cup, and it was drunk, and all men fared to
 "I shall arise betimes on the morrow; so I say not farewell tonight; yea, and after tomorrow it shall not be long ere we meet again."
 
 ===Chinese===
-面神又道："再告诉我一桩，黝暗人和谷民之间，可有什么混血的人么？既然他们自己没有妇人，专与谷中的女子同床？再者，谷中那些可怜人不也生儿育女么，岂不是有奴隶生奴隶？"
-"你问得在理。"民强道，"可这一层我告诉你：黝暗汉子与谷中女子交合，那女子所生的孩子，多半肖其父之族而不肖其母；不然便是痴傻，天生一个白痴。至于那些可怜奴隶所生的孩子；是啊，主子若有意便叫他们配种，孩子一生下来，主子或留或杀，全凭其意，犹如对待小狗小牛一般。长话短说，年复一年，这些恶徒愈凶残愈近兽性，他们的奴隶则愈无告、愈遭践踏；如今终于到了不做便死的关头，这一点你们堡谷的人不久便会明白。可此刻我非去睡不可了，否则明日日出之时，我便到不了我该到的地方。"
+
+面神又道：「再告诉我一桩，黝暗人和谷民之间，可有什么混血的人么？既然他们自己没有妇人，专与谷中的女子同床？再者，谷中那些可怜人不也生儿育女么，岂不是有奴隶生奴隶？」
+「你问得在理。」民强道，「可这一层我告诉你：黝暗汉子与谷中女子交合，那女子所生的孩子，多半肖其父之族而不肖其母；不然便是痴傻，天生一个白痴。至于那些可怜奴隶所生的孩子；是啊，主子若有意便叫他们配种，孩子一生下来，主子或留或杀，全凭其意，犹如对待小狗小牛一般。长话短说，年复一年，这些恶徒愈凶残愈近兽性，他们的奴隶则愈无告、愈遭践踏；如今终于到了不做便死的关头，这一点你们堡谷的人不久便会明白。可此刻我非去睡不可了，否则明日日出之时，我便到不了我该到的地方。」
 说罢他要了临睡的那一杯酒，众人饮罢，都去就寝。然而临别之际，日光握住金鬃的手，说道：
-"明日清早我会早起的；所以今夜我不与你道别；是啊，过了明日，你我再相见之日起也不远了。"
+「明日清早我会早起的；所以今夜我不与你道别；是啊，过了明日，你我再相见之期也就不远了。」
 
 ===Original===
 So Gold-mane lay down in that ancient hall, and it seemed to him ere he slept as if his own kindred were slipping away from him and he were becoming a child of the Wolf. "And yet," said he to himself, "I am become a man; for my Friend, now she no longer telleth me to do or forbear, and I tremble. Nay, rather she is fain to take the word from me; and this great warrior and ripe man, he talketh with me as if I were a chieftain meet for converse with chieftains. Even so it is and shall be."
 And soon thereafter he fell asleep in the Hall in Shadowy Vale.
 
 ===Chinese===
-于是金鬃在那古老的厅堂中躺下；将睡未睡之际，他仿佛觉得自己的族人正离他远去，而他自己正变成狼族的孩子。"然而，"他暗自想道，"我才真正长成了一个男子汉；因为我的"朋友"——她如今已不再吩咐我做或不做，叫我心中为之震颤。不，倒不如说，她倒乐得由我来拿主意；而这位盖世的武士、这位成熟的男人，他与我说话，竟仿佛我已是一位堪与首领们分庭抗礼的首领。事情正是如此，也将永远如此。"
+于是金鬃在那古老的厅堂中躺下；将睡未睡之际，他仿佛觉得自己的族人正离他远去，而他自己正变成狼族的孩子。「然而，」他暗自想道，「我才真正长成了一个男子汉；因为我的」朋友「——她如今已不再吩咐我做或不做，叫我心中为之震颤。不，倒不如说，她倒乐得由我来拿主意；而这位盖世的武士、这位成熟的男人，他与我说话，竟仿佛我已是一位堪与首领们分庭抗礼的首领。事情正是如此，也将永远如此。」
 不久，他便在幽谷这大厅中沉沉睡去。
 
 ## XXI Face-of-God Looketh on the Dusky Men / 二十一 面神目睹黝暗人
@@ -3604,17 +3686,18 @@ So Gold-mane stripped off his raiment and leapt into the ice-cold pool; and they
 "Drink, guest, for thou hast a long and thirsty road before thee."
 
 ===Chinese===
+
 他再度醒来时，见一人立在身旁，认出是林智：此人一身戎装，背上一壶箭，手中持着弓——因林父的儿女个个都是好弓手，虽不及弓娥那般百发百中。他对面神说道：
 
-"谷民，天已破晓；你尚来得及去战栗川的浴潭里洗去一身夜气，嘴上就一就奶碗；但旁的事却来不及了：因我与弓娥奉命与你同行上路，咱们最好早早回去。"
+「谷民，天已破晓；你尚来得及去战栗川的浴潭里洗去一身夜气，嘴上就一就奶碗；但旁的事却来不及了：因我与弓娥奉命与你同行上路，我们最好早早回去。」
 
 于是面神一跃而起，走出厅堂。林智领他到河中一处水潭，岩石岸边有石级凿下水中。
 
-"此乃汉子浴（the Carle's Bath）；"林智道，"王后浴（the Queen's Bath）则在更下游处，谷中段那道小瀑布之下，水面更宽、水更浅。"
+「此乃汉子浴（the Carle's Bath）；」林智道，「王后浴（the Queen's Bath）则在更下游处，谷中段那道小瀑布之下，水面更宽、水更浅。」
 
 金鬃遂脱去衣裳，跳入冰寒的水潭之中；他们已将他的兵器戎装一并带来，于是他出水之后，便穿戴披挂齐整，预备上路，随即便与林智转身朝出谷口而去；不多时便见两人从下游水边走来，看那方向眼见就要与他们同道相交。彼时天色不过将明未明，起初认不得来人是谁，待走近了才认出，竟是日光与弓娥。日光身上只穿着那件白麻衬衣和蓝袍——一如他初见她时的模样——头发沾了河水，湿淋淋地往下滴水，面容鲜嫩红润；她双手捧着一大碗奶，步履轻巧，生怕洒了出来。弓娥却是一身戎装，戴着盔、穿着锁子甲，背上一壶箭，手中持着一张上弦的弓。于是众人亲热地互道早安，日光将奶碗递给面神，说道：
 
-"喝罢，客人，你前面的路又长又渴。"
+「喝罢，客人，你前面的路又长又渴。」
 
 ===Original===
 So Face-of-god drank, and gave her the bowl back again, and she smiled on him and drank, and the others after her till the bowl was empty: then Bow-may put her hand on Wood-wise's shoulder, and they led on toward the outgate, while those twain followed them hand in hand. But the Sun-beam said:
@@ -3626,9 +3709,9 @@ He looked at her and longed for her, but said soberly: "Thou art kind, O friend,
 ===Chinese===
 于是面神喝了，将碗还她；她对他一笑，也喝了一口，其余众人依次而饮，直到碗空。然后弓娥把手搭在林智肩上，二人在前引路，朝出谷口而去，那两人则携手跟在后面。只听日光说道：
 
-"我曾说起的那个新日子，便是今日了；你看！它把我们分别的时刻也带来了；然而算到底不过一日之别，新的日子自会接踵而至。朋友啊，至迟在四月市集之前我便可见到你；你莫怀疑，届时我定要随民强同去，不管他情愿不情愿。再者，上次相会时是我领你出屋，今日也仍由我领你出谷；我还要陪你走过荒原的一程，所以我今晨穿了鞋，如你所见——因荒原上道路崎岖。如今趁我尚握着你的手，我嘱咐你要有勇气。过了这刻，我便不必再嘱咐你什么了；因你回到你族人之中后，自有无尽的事务要办，那时心中要多想战士，少想姑娘。"
+「我曾说起的那个新日子，便是今日了；你看！它把我们分别的时刻也带来了；然而算到底不过一日之别，新的日子自会接踵而至。朋友啊，至迟在四月市集之前我便可见到你；你莫怀疑，届时我定要随民强同去，不管他情愿不情愿。再者，上次相会时是我领你出屋，今日也仍由我领你出谷；我还要陪你走过荒原的一程，所以我今晨穿了鞋，如你所见——因荒原上道路崎岖。如今趁我尚握着你的手，我嘱咐你要有勇气。过了这刻，我便不必再嘱咐你什么了；因你回到你族人之中后，自有无尽的事务要办，那时心中要多想战士，少想姑娘。」
 
-他望着她，心中爱慕渴望，却正色道："朋友，你待我真好，总是处处为我着想。只是依我之见，你们近处仇敌如此之多，你却要陪我走过那么一大段荒原，再独自一人回来，恐怕不妥。"
+他望着她，心中爱慕渴望，却正色道：「朋友，你待我真好，总是处处为我着想。只是依我之见，你们近处仇敌如此之多，你却要陪我走过那么一大段荒原，再独自一人回来，恐怕不妥。」
 
 ===Original===
 "Nay," she said, "they be nought so near as that yet, and I wot that Folk-might hath gone forth toward the northwest, where he looketh to fall in with a company of the foemen. His battle shall be a guard unto us."
@@ -3646,19 +3729,19 @@ Therewith were they come to the scree, and talk fell down between them as they c
 "There is peace in my heart," said Gold-mane.
 
 ===Chinese===
-"不然，"她道，"他们离得还没那么近呢；况且我晓得民强已向西北去了，他指望在那里撞见一队敌人。他那一阵厮杀，便是我们的屏障。"
+「不然，」她道，「他们离得还没那么近呢；况且我晓得民强已向西北去了，他指望在那里撞见一队敌人。他那一阵厮杀，便是我们的屏障。」
 
-"我求你到了出谷口顶端便回头，莫要冒险，"他道，"你可知那瓦罐头一回去井边打水，是不会碎的，也许第二十回也不碎，可到底总有一回碎了，再也回不来。"
+「我求你到了出谷口顶端便回头，莫要冒险，」他道，「你可知那瓦罐头一回去井边打水，是不会碎的，也许第二十回也不碎，可到底总有一回碎了，再也回不来。」
 
-她道："纵然如此，此事我仍要依我自己。我也不过陪你走一小段路罢了。"
+她道：「纵然如此，此事我仍要依我自己。我也不过陪你走一小段路罢了。」
 
 说话间他们已到了碎石坡前，一边攀爬，话便少了下去；待到进入那岩石间阴暗的甬道，彼此几乎看不见时，面神问道：
 
-"那么谷中还有另一个出口么？是不是在上游？"
+「那么谷中还有另一个出口么？是不是在上游？」
 
-"正是，"她道，"再无别处了：谷之下端，岩石自水中直拔而起，稍下一些便是一道大瀑布，在两崖之间轰鸣；所以舟船木筏都出不了此谷。但上游那个出口，名叫战争之路（the Road of War），正如这里叫做和平之路（the Path of Peace）。可如今条条路都成了战争之路。"
+「正是，」她道，「再无别处了：谷之下端，岩石自水中直拔而起，稍下一些便是一道大瀑布，在两崖之间轰鸣；所以舟船木筏都出不了此谷。但上游那个出口，名叫战争之路（the Road of War），正如这里叫做和平之路（the Path of Peace）。可如今条条路都成了战争之路。」
 
-"我心中却是一片安宁，"金鬃道。
+「我心中却是一片安宁，」金鬃道。
 
 ===Original===
 She answered not for a while, but pressed his hand, and he felt her breath on his cheek; and even therewithal they came out of the dark, and Gold-mane saw that her cheek was flushed; and now she spake:
@@ -3670,15 +3753,15 @@ She answered not for a while, but pressed his hand, and he felt her breath on hi
 ===Chinese===
 她一时没有答话，只紧紧握了握他的手，他觉出她的气息拂在自己颊上；正在此时，他们已走出暗处，金鬃见她双颊绯红；她这才开口道：
 
-"朋友，有一句话我要对你说。你见过我在战士之间，在那些专事强暴的法外之徒之间；你听过我叫我兄弟去清点斩杀之数，而我并不退缩；你晓得（因我已告诉过你）我是如何处心积虑，图谋一场克敌制胜之战。然而我不愿你把我看作一名择亡之女（Chooser of the Slain），一名女武之士，或以为我别无所乐，唯独乐于驱使人前去厮杀。朋友啊，我在下面那片草地上度过的那些安宁时辰——我手执绕线杆和纺锤而坐，孩子们围在我膝前，听我讲一则记得烂熟的旧故事！又或夏日黄昏露水未干之时，去挤牛奶，万物俱寂，唯有水声淙淙、快乐孩子嬉笑喧闹之声；那时我周围尽是与我一同长大的、可爱而美丽的少女们——虽身处种种患难之中，却仍觉快乐，因为她们的生活是自由的，她们不知欺诈为何物。在那样的时候，我的心才是真正安宁的，我仿佛觉得我们已得到所需的一切；仿佛战乱与纷扰已告终结——在它们为我们这些小民换得安宁与好日子之后。
+「朋友，有一句话我要对你说。你见过我在战士之间，在那些专事强暴的法外之徒之间；你听过我叫我兄弟去清点斩杀之数，而我并不退缩；你晓得（因我已告诉过你）我是如何处心积虑，图谋一场克敌制胜之战。然而我不愿你把我看作一名择亡之女（Chooser of the Slain），一名女武之士，或以为我别无所乐，唯独乐于驱使人前去厮杀。朋友啊，我在下面那片草地上度过的那些安宁时辰——我手执绕线杆和纺锤而坐，孩子们围在我膝前，听我讲一则记得烂熟的旧故事！又或夏日黄昏露水未干之时，去挤牛奶，万物俱寂，唯有水声淙淙、快乐孩子嬉笑喧闹之声；那时我周围尽是与我一同长大的、可爱而美丽的少女们——虽身处种种患难之中，却仍觉快乐，因为她们的生活是自由的，她们不知欺诈为何物。在那样的时候，我的心才是真正安宁的，我仿佛觉得我们已得到所需的一切；仿佛战乱与纷扰已告终结——在它们为我们这些小民换得安宁与好日子之后。
 
-"至于眼下的日子，岂不像你所已经猜到的那样——像那条通往银谷的崎岖山道，满是凛冽寒风与湍急水声？其中并无好处，唯有一条可取：其中有生命的气息，且通向佳境，通向那条美丽山谷的安宁与富足。"
+「至于眼下的日子，岂不像你所已经猜到的那样——像那条通往银谷的崎岖山道，满是凛冽寒风与湍急水声？其中并无好处，唯有一条可取：其中有生命的气息，且通向佳境，通向那条美丽山谷的安宁与富足。」
 
 ===Original===
 "Sweet friend," he said, "what thou sayest is better than well: for time shall be, if we come alive out of this pass of battle and bitter strife, when I shall lead thee into Burgdale to dwell there. And thou wottest of our people that there is little strife and grudging amongst them, and that they are merry, and fair to look on, both men and women; and no man there lacketh what the earth may give us, and it is a saying amongst us that there may a man have that which he desireth save the sun and moon in his hands to play with: and of this gladness, which is made up of many little matters, what story may be told? Yet amongst it shall I live and thou with me; and ill indeed it were if it wearied thee and thou wert ever longing for some day of victorious strife, and to behold me coming back from battle high-raised on the shields of men and crowned with bay; if thine ears must ever be tickled with the talk of men and their songs concerning my warrior deeds. For thus it shall not be. When I drive the herds it shall be at the neighbours' bidding whereso they will; not necks of men shall I smite, but the stalks of the tall wheat, and the boles of the timber-trees which the woodreeve hath marked for felling; the stilts of the plough rather than the hilts of the sword shall harden my hands; my shafts shall be for the deer, and my spears for the wood-boar, till war and sorrow fall upon us, and I fight for the ceasing of war and trouble. And though I be called a chief and of the blood of chiefs, yet shall I not be masterful to the goodman of the Dale, but rather to my hound; for my chieftainship shall be that I shall be well beloved and trusted, and that no man shall grudge against me. Canst thou learn to love such a life, which to me seemeth lovely? And thou? of whom I say that thou art as if thou wert come down from the golden chairs of the Burg of the Gods."
 
 ===Chinese===
-"甜蜜的朋友，"他道，"你说的再好不过了：只要我们能活着走出这场血战苦争的险关，终有一日，我会带你进堡谷去定居。你也晓得我们族人之间，彼此少有争斗嫌隙，他们快乐，又都生得好看，男子女子皆然；那里无人缺少大地所能赐予之物，我们中间有句俗话——一个人在那儿凡他所愿皆可得，只除了把日月捧在手里玩耍——这种由无数小事织成的快乐，又能讲出什么故事来呢？然而我便要生活其中，你与我同住；倘若这日子叫你厌烦，叫你老是盼望某一日得一场胜利之战，盼望看我打仗归来被人高抬在盾牌之上、头戴桂冠；倘若你的耳朵非要时时被人谈论我武功战果的话语歌声搔痒——那可就太糟了。因为断不会如此。我赶牲畜时，是随邻人之意，要往何处便往何处；我所斫的，不是人的脖颈，而是高麦的秆子，是林吏（woodreeve）标了记号要伐的林木的树干；磨硬我这双手的，是犁柄，不是剑柄；我的箭要射向鹿，我的枪要刺向野猪——直到战祸降临，我为弭兵止乱而战。我虽被称为首领、流着首领之血，却不会对谷中良民作威作福，倒宁可对我的猎犬使性子；因为我的首领之位，不过是受人爱戴、受人信赖，无人对我怀恨。这样的人生，在我看来可爱至极，你可学得会去爱它？而你呢？我说你简直像是从诸神之堡（the Burg of the Gods）的金椅上降临凡间一般。"
+「甜蜜的朋友，」他道，「你说的再好不过了：只要我们能活着走出这场血战苦争的险关，终有一日，我会带你进堡谷去定居。你也晓得我们族人之间，彼此少有争斗嫌隙，他们快乐，又都生得好看，男子女子皆然；那里无人缺少大地所能赐予之物，我们中间有句俗话——一个人在那儿凡他所愿皆可得，只除了把日月捧在手里玩耍——这种由无数小事织成的快乐，又能讲出什么故事来呢？然而我便要生活其中，你与我同住；倘若这日子叫你厌烦，叫你老是盼望某一日得一场胜利之战，盼望看我打仗归来被人高抬在盾牌之上、头戴桂冠；倘若你的耳朵非要时时被人谈论我武功战果的话语歌声搔痒——那可就太糟了。因为断不会如此。我赶牲畜时，是随邻人之意，要往何处便往何处；我所斫的，不是人的脖颈，而是高麦的秆子，是林吏（woodreeve）标了记号要伐的林木的树干；磨硬我这双手的，是犁柄，不是剑柄；我的箭要射向鹿，我的枪要刺向野猪——直到战祸降临，我为弭兵止乱而战。我虽被称为首领、流着首领之血，却不会对谷中良民作威作福，倒宁可对我的猎犬使性子；因为我的首领之位，不过是受人爱戴、受人信赖，无人对我怀恨。这样的人生，在我看来可爱至极，你可学得会去爱它？而你呢？我说你简直像是从诸神之堡（the Burg of the Gods）的金椅上降临凡间一般。」
 
 ===Original===
 They were well-nigh out of the steep path by now, and the daylight was bright about them; there she stayed her feet a moment and turned to him and said:
@@ -3694,13 +3777,13 @@ And he laughed with joy and pride of life, and took her hand and led her on agai
 ===Chinese===
 此时二人已将近登上陡径的尽头，明亮的日光洒在他们周围；她在那里停了一步，转身向着他，说道：
 
-"这一切，若是我们族人的苦难得以痊愈，即便此刻我也爱；日后我还要从你这张我所深爱的脸上，学到更多。"
+「这一切，若是我们族人的苦难得以痊愈，即便此刻我也爱；日后我还要从你这张我所深爱的脸上，学到更多。」
 
-说着，她把脸贴上他的脸，深情地亲了他，又引他的手到自己腰侧，按在那里，说道："不久我们便要身心合一。"
+说着，她把脸贴上他的脸，深情地亲了他，又引他的手到自己腰侧，按在那里，说道：「不久我们便要身心合一。」
 
 他欢然大笑，满心生之骄傲，携起她的手又领她前行，说道：
 
-"朋友，你且摸摸我锁子甲上冰冷的环扣；看看碍着我手的长枪，再看看悬在我腰边的谷卫。你日后还要看见我，一如择亡之女看待她的言友那般；因为要在堡谷收获小麦，这之前还有许多事要做。"
+「朋友，你且摸摸我锁子甲上冰冷的环扣；看看碍着我手的长枪，再看看悬在我腰边的谷卫。你日后还要看见我，一如择亡之女看待她的言友那般；因为要在堡谷收获小麦，这之前还有许多事要做。」
 
 ===Original===
 Therewith they stepped together on to the level ground of the waste, and saw Bow-may sitting on a stone hard by, and Wood-wise standing beside her bending his bow. Bow-may smiled on Gold-mane and rose up, and they all went on together, turning so that they went nearly alongside the wall of the Vale, but westering a little; then the Sun-beam said:
@@ -3712,13 +3795,14 @@ Therewith they stepped together on to the level ground of the waste, and saw Bow
 "Yea," said the Sun-beam, "and all this place comes into the story of our House: lo! Gold-mane, two score paces before us a little on our right hand those five grey stones. They are called the Rocks of the Elders: for there in the first days of our abiding in Shadowy Vale the Elders were wont to come together to talk privily upon our matters."
 
 ===Chinese===
+
 于是二人一同踏上荒原的平地，见弓娥坐在近旁一块石头上，林智站在她身边弯弓上弦。弓娥对金鬃一笑，站起身来，众人便一同上路，转弯之后，走的路线几乎与山谷的岩壁平行，稍稍偏西；这时日光说道：
 
-"我常常在这片荒原上、顺着咱们的岩壁走；因若照我们此刻所向再往前走一程，便到了战栗川流出幽谷之处上方的峭壁。在那里稍一攀爬，你便可站在岩壁的边缘，俯瞰下方的急流在黑色岩石峡谷中回旋打转，不久便见瀑布升起水雾，听见水流倾泻而下的轰鸣：现在我们周围这一切，就好比是我们宅前的园子——可是如此，弓娥？"
+「我常常在这片荒原上、顺着我们的岩壁走；因若照我们此刻所向再往前走一程，便到了战栗川流出幽谷之处上方的峭壁。在那里稍一攀爬，你便可站在岩壁的边缘，俯瞰下方的急流在黑色岩石峡谷中回旋打转，不久便见瀑布升起水雾，听见水流倾泻而下的轰鸣：现在我们周围这一切，就好比是我们宅前的园子——可是如此，弓娥？」
 
-"正是，"她道，"这一带秋天还能采到不错的簇莓（cluster-berries）；日光和我常常用簇莓把嘴唇染得红红的。只是战事四起、正当炽烈之时，还是小心为上。"
+「正是，」她道，「这一带秋天还能采到不错的簇莓（cluster-berries）；日光和我常常用簇莓把嘴唇染得红红的。只是战事四起、正当炽烈之时，还是小心为上。」
 
-"是啊，"日光道，"而且这整个地方都牵涉到我们一族的旧事：你看！金鬃，在我们前面四十步、稍稍偏右的地方，那五块灰石头。它们叫做长老岩（the Rocks of the Elders）：因为当初我们刚定居幽谷之时，长老们便常常到那里聚会，密议我们的事务。"
+「是啊，」日光道，「而且这整个地方都牵涉到我们一族的旧事：你看！金鬃，在我们前面四十步、稍稍偏右的地方，那五块灰石头。它们叫做长老岩（the Rocks of the Elders）：因为当初我们刚定居幽谷之时，长老们便常常到那里聚会，密议我们的事务。」
 
 ===Original===
 Face-of-god looked thither as she spoke, but therewith saw Bow-may, who went on the left hand of the Sun-beam, as Face-of-god on her right hand, notch a shaft on her bent bow, and Wood-wise, who was on his right hand, saw it also and did the like, and therewithal Face-of-god got his target on to his arm, and even as he did so Bow-may cried out suddenly:
@@ -3730,7 +3814,7 @@ Scarce were the words out of her mouth ere three shafts came flying, and the bow
 ===Chinese===
 面神一边听她说，一边朝那边望去；却在这时看见弓娥——她走在日光左手边，正如面神走在日光右手边——在已弯的弓上扣上一支箭；林智在他右手边，也看见了，照样扣上箭；面神随即将圆盾套上手臂，正套之间，弓娥忽然大喊：
 
-"哎！哎！快伏到地上，日光！金鬃，盾与枪，盾与枪！我看见那边长老岩后面有钢铁闪光。"
+「哎！哎！快伏到地上，日光！金鬃，盾与枪，盾与枪！我看见那边长老岩后面有钢铁闪光。」
 
 话音未落，三支箭已飞来，弓弦嘣嘣作响。金鬃觉得一支箭击中他的头盔，又滑开了去。与此同时，他看见日光倒在地上，却不知她是照弓娥所吩咐自己扑倒的、还是中箭倒的。弓娥的弦立时一响，敌人中发出一声惨叫；林智却没有放箭，只把手拢在嘴边，发出一声又高又野的呼号——哈！哈！哈！哈！嗥——呜——呜——！——末了拖成长长一声极大的尖啸，像极了饿狼的嚎叫。金鬃心思转得飞快，一眨眼间——正如惯于临阵之人那般——便已断定：日光若是受了伤（她并未出声），仍以先扑向敌人、然后再回头照看她为上策，否则一切可能全完；于是他手提长枪、臂挽圆盾，冲上前去，绕过长老岩的侧翼一看，是六个人，其中一个背靠岩石、肩上插着弓娥那支箭，另两人正要对他放箭。他扑上去的一瞬间，一支箭从他身旁呼啸而过，另一支从他盾上弹开；他纵身向前，掷出一支枪，看见那枪正中一个射手赤裸的面门，鲜血喷涌而出，把他整张脸都变了样，那人翻倒在地；下一刹那，四个人已挥着短钢斧向他砍来。他把圆盾挡向他们，随即借着身体的重量压上另一支枪，一枪捅穿第二个射手的喉咙；正在此时，他头盔上挨了重重一击——长老的手艺虽未让他头盔碎裂，他却双膝跪倒，把圆盾举在头顶，拼命要拔出谷卫；就在这紧要关头，一支箭紧贴他耳边呼啸而过，待他重新站起，只见那个敌人正在地上翻来翻去，双手乱抓石楠。这时林智口中又一次发出那可怖的狼啸，他与弓娥各放一箭，因那两个敌人已经转身，飞快地逃跑。弓娥又是正中靶心，那个黝暗人当即毙命；林智那一箭却从那恶徒奔逃的肩头上飞过。说时迟那时快，金鬃已像刚被惊起的野兔一般，三跳两跳地追了上去；因他心里想到：这些恶徒既已瞧见他们从谷中上来，哪怕只这一个逃脱了，也会把他的一伙人引到山谷居民头上。
 
@@ -3748,9 +3832,9 @@ He found her sitting on a tussock of grass close by where she had fallen, her fa
 
 他见她坐在方才倒下处近旁一丛草墩上，面色苍白，目光急切而闪闪发亮；他走近时，她抬头看他，说道：
 
-"朋友，你受伤了么？"
+「朋友，你受伤了么？」
 
-"没有，"他道，"你呢？你脸色发白。"
+「没有，」他道，「你呢？你脸色发白。」
 
 ===Original===
 "I am not hurt," she said. Then she smiled and said again:
@@ -3770,21 +3854,21 @@ And she took the folds of the garments in her hands to show the rents therein; a
 "What were best to do now?" she said.
 
 ===Chinese===
-"我没有受伤，"她道。随即她又笑了笑，说道：
+「我没有受伤，」她道。随即她又笑了笑，说道：
 
-"我不是早就跟你说过，我并不像这边的弓娥那样是个女战士么？这种事，总叫姑娘们脸色发白。"
+「我不是早就跟你说过，我并不像这边的弓娥那样是个女战士么？这种事，总叫姑娘们脸色发白。」
 
-弓娥道："你们若要听实话，金鬃，她临阵之时可并非惯会脸白发青的。你看，她得着了一份新的欢喜，那份欢喜比她原先所想的还要甜蜜、还要温柔；如今她怕的就是这欢喜被人夺了去。"
+弓娥道：「你们若要听实话，金鬃，她临阵之时可并非惯会脸白发青的。你看，她得着了一份新的欢喜，那份欢喜比她原先所想的还要甜蜜、还要温柔；如今她怕的就是这欢喜被人夺了去。」
 
-日光坦然道："弓娥说的正是实话，她肯这么说，真是好心。弓娥，我看见你了，你射得真好，我因此爱你。"
+日光坦然道：「弓娥说的正是实话，她肯这么说，真是好心。弓娥，我看见你了，你射得真好，我因此爱你。」
 
-弓娥道："我从来不会射得不好。倒是黝暗人那帮废物射手，他们射向你的那几箭，落在哪里了？"
+弓娥道：「我从来不会射得不好。倒是黝暗人那帮废物射手，他们射向你的那几箭，落在哪里了？」
 
-日光道："一支恰恰擦起我左耳边的头发，这一箭倒不算太差；另一支射穿我右膝旁的衣裳，把我钉在地上，所以我一个趔趄倒了下去，我的外袍和衬衣都受了重伤，两件都坏了。"
+日光道：「一支恰恰擦起我左耳边的头发，这一箭倒不算太差；另一支射穿我右膝旁的衣裳，把我钉在地上，所以我一个趔趄倒了下去，我的外袍和衬衣都受了重伤，两件都坏了。」
 
 说着她双手拈起衣褶，指给她看那上面的破洞；她的血色已经回来，心中甚是欢喜。
 
-"如今最好怎么办呢？"她道。
+「如今最好怎么办呢？」她道。
 
 ===Original===
 Said Face-of-god: "Let us tarry a little; for some of thy carles shall surely come up from the Vale: because they will have heard Wood-wise's whoop, since the wind sets that way."
@@ -3802,15 +3886,15 @@ Therewith came up Wood-wise, and fell to talk with them; and his mind it was tha
 Amidst this talk came up men from the Vale, a score of them, well armed; and they ran to meet the wayfarers; and when they heard what had befallen, they rejoiced exceedingly, and were above all glad that Face-of-god had shown himself doughty and deft; and they deemed his rede wise, to set a watch thereabouts till Folk-might came home, and said that they would do even so.
 
 ===Chinese===
-面神道："我们且稍等一等；因你们有些汉子必然会上谷里来找：因风向那一边吹，他们定已听见林智的啸声。"
+面神道：「我们且稍等一等；因你们有些汉子必然会上谷里来找：因风向那一边吹，他们定已听见林智的啸声。」
 
-"正是，他们会来的，"日光道。
+「正是，他们会来的，」日光道。
 
-"那便好，"面神道，"因他们可以把这几个死掉的恶徒抬走，抛到不为人见之处，万一再有别的在这里走散。因他们倘若闻见尸臭，顺着味儿很可能会撞上通到谷里去的路。再者，我的朋友，你若吩咐谷里一部分汉子在这附近一带守望巡逻，免得还有敌人在荒原上乱窜，那便更好。"
+「那便好，」面神道，「因他们可以把这几个死掉的恶徒抬走，抛到不为人见之处，万一再有别的在这里走散。因他们倘若闻见尸臭，顺着味儿很可能会撞上通到谷里去的路。再者，我的朋友，你若吩咐谷里一部分汉子在这附近一带守望巡逻，免得还有敌人在荒原上乱窜，那便更好。」
 
-她道："金鬃，你于战阵之事颇有智谋；我必照你所吩咐的去做。只是黝暗人竟然已逼近到离谷如此之近，实在是一件危险的事。"
+她道：「金鬃，你于战阵之事颇有智谋；我必照你所吩咐的去做。只是黝暗人竟然已逼近到离谷如此之近，实在是一件危险的事。」
 
-面神道："民强回来之后自会料理此事；多半他会觉得，不如在离此较远之处扑过去打他们一场，好把他们从荒原上引开。再者，我回到堡谷之后，也要尽力把他们搅个不得安宁。"
+面神道：「民强回来之后自会料理此事；多半他会觉得，不如在离此较远之处扑过去打他们一场，好把他们从荒原上引开。再者，我回到堡谷之后，也要尽力把他们搅个不得安宁。」
 
 正说着，林智走上前来，和他们谈起来；依他之见，这几个敌人不过是一伙迷了路的人，原对幽谷之事毫无所知，直到他们从谷中小径上来时听见众人说话，这才有所察觉，于是在长老岩后设下埋伏，意图杀死男子、再把女子掳走。他又说，最好把这些尸首再往前抬一段，好从悬崖上抛进战栗川湍急的水流里去。
 
@@ -3836,17 +3920,17 @@ And indeed those folk stood all round about them gazing on them, but a little al
 ===Chinese===
 于是日光开口说道：
 
-"你们行路之人，如今该启程了；因道路崎岖，白昼也不算长。"
+「你们行路之人，如今该启程了；因道路崎岖，白昼也不算长。」
 
 然后她转向面神，把手按在他肩上，把脸凑近他的脸，低声对他说道：
 
-"这第二次分别，你可觉得有什么奇怪之处么？我如今对你已这般亲近——我，你当初还当作是一位女神呢？如今你已亲眼见我因你而脸红；又见我因你而惊得面色煞白；又领受了我按捺不住的温存；仿佛我全然就是那种姑娘——你们战士们围着她团团转，当作轰动九日的新奇，过后便一切了结，只剩下一颗隐隐作痛的心——你可也要这样对我么？告诉我，我在你面前岂不是自贬身份，仿佛求你轻视我一般？因情欲对少女、对男子，都是这般作弄的。"
+「这第二次分别，你可觉得有什么奇怪之处么？我如今对你已这般亲近——我，你当初还当作是一位女神呢？如今你已亲眼见我因你而脸红；又见我因你而惊得面色煞白；又领受了我按捺不住的温存；仿佛我全然就是那种姑娘——你们战士们围着她团团转，当作轰动九日的新奇，过后便一切了结，只剩下一颗隐隐作痛的心——你可也要这样对我么？告诉我，我在你面前岂不是自贬身份，仿佛求你轻视我一般？因情欲对少女、对男子，都是这般作弄的。」
 
-他道："这一切之中，我只有一句话可说：那就是我爱你；而且因你也爱我、与我同属一族、能与我共事并赞许我所为，我爱你的心非但不减，反而更深。如今我心满意足，唯有一件事压在心上；那就是我的亲戚新娘，对我们这段情分颇有怨怼。因世上我最不喜之事，便是有人对我怀恨。"
+他道：「这一切之中，我只有一句话可说：那就是我爱你；而且因你也爱我、与我同属一族、能与我共事并赞许我所为，我爱你的心非但不减，反而更深。如今我心满意足，唯有一件事压在心上；那就是我的亲戚新娘，对我们这段情分颇有怨怼。因世上我最不喜之事，便是有人对我怀恨。」
 
-她道："别忘了那信物，还有我托你带给她的口信。"
+她道：「别忘了那信物，还有我托你带给她的口信。」
 
-"我不会忘的，"他道，"如今我请你在所有这些看着我们的人面前，也亲我一亲；因这事并无损我们身份，因为我们已是订了亲的。"
+「我不会忘的，」他道，「如今我请你在所有这些看着我们的人面前，也亲我一亲；因这事并无损我们身份，因为我们已是订了亲的。」
 
 那些人果然围在四周凝视他们，却稍稍隔开一些，为的是倘若他们要说些私语，便听不见。因他们早就爱慕日光，而如今面神也已在他们心中生出爱戴。
 
@@ -3900,23 +3984,23 @@ Then was Face-of-god glad when he found that they deemed his wedding so settled 
 “Thou may’st look to hear it many a time,” said Wood-wise, “for it is the cry of the Wolf. Seldom indeed hath battle been joined where men of our blood are, but that cry is given forth. Come now, to the road!”
 
 ===Chinese===
-"我恨不得与你同行一路，金鬃（Gold-mane）；因为我太想让我这双眼睛，在你那一日将要居住的土地上歇息片刻了。"
+「我恨不得与你同行一路，金鬃（Gold-mane）；因为我太想让我这双眼睛，在你那一日将要居住的土地上歇息片刻了。」
 
-面神道："是了，你是有意要迁居到那里去么？那我们可高兴。"
+面神道：「是了，你是有意要迁居到那里去么？那我们可高兴。」
 
-她道："你的心思飞到哪里去了？不管我有意无意，我总归是要住在那里的。"
+她道：「你的心思飞到哪里去了？不管我有意无意，我总归是要住在那里的。」
 
 林智朝她点头称是。面神却道：
 
-"你们住过去，那是好事；可是为何非如此不可呢？"
+「你们住过去，那是好事；可是为何非如此不可呢？」
 
-林智便笑道："我用比她更少的话告诉你吧，眼下时候紧：林父（Wood-father）、林母（Wood-mother），还有我和我两个兄弟，以及这位女子，一向都在日光（Sun-beam）身前身后；我们觉得，战争和种种患难，已使我们与她比生来更近了一层——你唤它作兄弟之情也好，随你怎么说——生死我们都不与她分离。所以你随她往堡谷（Burgdale）去时，我们也要在那里。"
+林智便笑道：「我用比她更少的话告诉你吧，眼下时候紧：林父（Wood-father）、林母（Wood-mother），还有我和我两个兄弟，以及这位女子，一向都在日光（Sun-beam）身前身后；我们觉得，战争和种种患难，已使我们与她比生来更近了一层——你唤它作兄弟之情也好，随你怎么说——生死我们都不与她分离。所以你随她往堡谷（Burgdale）去时，我们也要在那里。」
 
 面神见他们竟把他这桩亲事看得如此笃定、如此十拿九稳，心里自是欢喜；林智却已着手打点行装。面神对他道：
 
-"你且告诉我一件事，林智；方才我们短兵相接之时，你高声喊出的那一声呼哨——是你自家的喊法呢，还是你们一族都这么喊？我日后还能再听见么？"
+「你且告诉我一件事，林智；方才我们短兵相接之时，你高声喊出的那一声呼哨——是你自家的喊法呢，还是你们一族都这么喊？我日后还能再听见么？」
 
-"你日后有的是听的，"林智道，"因为那是狼之呼号。但凡有我们血脉之人参与交锋，这一声几乎从未少过。来吧，上路！"
+「你日后有的是听的，」林智道，「因为那是狼之呼号。但凡有我们血脉之人参与交锋，这一声几乎从未少过。来吧，上路！」
 
 ===Original===
 So they went their ways and the road worsened upon them, and toilsome was the climbing up steep bents and the scaling of doubtful paths in the cliff-sides, so that the journey, though the distance of it were not so long to the fowl flying, was much eked out for them, and it was not till near nightfall that they came on the ghyll of the Weltering Water some six miles above Burgstead. Forsooth Wood-wise said that the way might be made less toilsome though far longer by turning back eastward a little past the vale where they had rested at midday; and that seemed good to Gold-mane, in case they should be wending hereafter in a great company between Burgdale and Shadowy Vale.
@@ -3932,9 +4016,9 @@ Said Bow-may: “Thou art kind, Gold-mane, and that is thy wont, I know; and fai
 
 如今那两人随面神沿崖壁间一条小径而下——面神仿佛觉得自己从前曾走过此路；三人下到涧底，在溪边一块石头上并肩坐下，面神好言相待——他觉得这二人乃是又好又靠得住的旅伴。
 
-"弓娥，"他道，"你方才说巴不得瞧一瞧堡谷；那地方果然秀美可人，你们只要愿意，少刻便到。我父之宅，你二人去作客再欢迎不过，我诚心邀你们过去。夜色已至，回路漫长艰险、祸患重重。弓娥妹子，你是知道的，你若有个三长两短，我心里要多难过有多难过，林智兄弟也是一样。白昼才是过荒原的好旅伴。"
+「弓娥，」他道，「你方才说巴不得瞧一瞧堡谷；那地方果然秀美可人，你们只要愿意，少刻便到。我父之宅，你二人去作客再欢迎不过，我诚心邀你们过去。夜色已至，回路漫长艰险、祸患重重。弓娥妹子，你是知道的，你若有个三长两短，我心里要多难过有多难过，林智兄弟也是一样。白昼才是过荒原的好旅伴。」
 
-弓娥道："你这人就是心善，金鬃，我知道你向来如此；今夜你厅上点起的烛光，我也很想凑一份。可我们不能再耽搁了；你晓得家里有多少事要忙；日光缺不得我，哪怕只为叫她放心：没有一个黝暗人（Dusky Man）正揪着你那头可爱鬈发提着你的脑袋跑呢。再者我们也不在漆黑夜里赶路；你瞧，那边的月亮。"
+弓娥道：「你这人就是心善，金鬃，我知道你向来如此；今夜你厅上点起的烛光，我也很想凑一份。可我们不能再耽搁了；你晓得家里有多少事要忙；日光缺不得我，哪怕只为叫她放心：没有一个黝暗人（Dusky Man）正揪着你那头可爱鬈发提着你的脑袋跑呢。再者我们也不在漆黑夜里赶路；你瞧，那边的月亮。」
 
 ===Original===
 “Well,” said Face-of-god, “parting is ill at the best, and I would I could give you twain a gift, and especially to thee, my sister Bow-may.”
@@ -3962,29 +4046,29 @@ So they rose all three, and Bow-may said:
 Then he put his hands on her shoulders and kissed both her cheeks; and he kissed Wood-wise, and turned and went his ways, threading the stony tangle about the Weltering Water, which was now at middle height, and running clear and strong; so turning once he beheld Wood-wise and Bow-may climbing the path up the side of the ghyll, and Bow-may turned to him also and waved her bow as token of farewell. Then he went upon his way, which was rough enough to follow by night, though the moon was shining brightly high aloft. Yet as he knew his road he made but little of it all, and in somewhat more than an hour and a half was come out of the pass into the broken ground at the head of the Dale, and began to make his way speedily under the bright moonlight toward the Gate, still going close by the water. But as he went he heard of a sudden cries and rumour not far from him, unwonted in that place, where none dwelt, and where the only folk he might look to see were those who cast an angle into the pools and eddies of the Water. Moreover, he saw about the place whence came the cries torches moving swiftly hither and thither; so that he looked to hear of new tidings, and stayed his feet and looked keenly about him on every side; and just then, between his rough path and the shimmer of the dancing moonlit water, he saw the moon smite on something gleaming; so, as quietly as he could, he got his target on his arm, and shortened his spear in his right hand, and then turned sharply toward that gleam. Even therewith up sprang a man on his right hand, and then another in front of him just betwixt him and the water; an axe gleamed bright in the moon, and he caught a great stroke on his target, and therewith drave his left shoulder straight forward, so that the man before him fell over into the water with a mighty splash; for they were at the very edge of the deepest eddy of the Water. Then he spun round on his heel, heeding not that another stroke had fallen on his right shoulder, yet ill-aimed, and not with the full edge, so that it ran down his byrny and rent it not. So he sent the thrust of his spear crashing through the face and skull of the smiter, and looked not to him as he fell, but stood still, brandishing his spear and crying out, “For the Burg and the Face! For the Burg and the Face!”
 
 ===Chinese===
-"也好，"面神道，"离别之事，再好也是难堪；我恨不得送你二人一件礼物，尤其是你，弓娥妹子。"
+「也好，」面神道，「离别之事，再好也是难堪；我恨不得送你二人一件礼物，尤其是你，弓娥妹子。」
 
-林智道："这你大可做得到；至少可以先把礼物许下；那与我们已拿在手里，原是一样。"
+林智道：「这你大可做得到；至少可以先把礼物许下；那与我们已拿在手里，原是一样。」
 
-"正是，"弓娥道，"林智和我怕是一条心；我正要向你讨一件礼物呢。"
+「正是，」弓娥道，「林智和我怕是一条心；我正要向你讨一件礼物呢。」
 
-"什么？"金鬃道。"只要你说出口，便是你的，哪怕只算你射得好箭的一份赏钱。"
+「什么？」金鬃道。「只要你说出口，便是你的，哪怕只算你射得好箭的一份赏钱。」
 
 她笑了起来，一面伸手摸了摸他锁子甲的下摆，道：
 
-"给我们瞧瞧你头盔上今早那柄钢斧砍出的凹痕。"
+「给我们瞧瞧你头盔上今早那柄钢斧砍出的凹痕。」
 
-"凹得并不怎样深，"他道，"这顶盔是我父亲打造的，他的活计比'好'还好。"
+「凹得并不怎样深，」他道，「这顶盔是我父亲打造的，他的活计比'好'还好。」
 
-"是啊，"弓娥道，"若是能得他亲手打造一副锁子甲和一顶盔给我，再给林智一口好剑，也是同一手艺，那我这女子可就快活了，这条汉子也欢喜了。"
+「是啊，」弓娥道，「若是能得他亲手打造一副锁子甲和一顶盔给我，再给林智一口好剑，也是同一手艺，那我这女子可就快活了，这条汉子也欢喜了。」
 
-金鬃道："你这一讨，我满心欢喜，铁面（Iron-face）听见你那射术也要欢喜；还要多亏你那一箭射得准，否则厅面（Hall-face）如今便是他仅存的独子了。可现在我得赶路了；我心底有个预感，我离堡镇的这些时日，镇上怕是出了什么消息。"
+金鬃道：「你这一讨，我满心欢喜，铁面（Iron-face）听见你那射术也要欢喜；还要多亏你那一箭射得准，否则厅面（Hall-face）如今便是他仅存的独子了。可现在我得赶路了；我心底有个预感，我离堡镇的这些时日，镇上怕是出了什么消息。」
 
 三人一齐起身，弓娥道：
 
-"你是个好兄长，我们不久便可再见；那是好事。"
+「你是个好兄长，我们不久便可再见；那是好事。」
 
-于是他两手按住她双肩，吻了她两颊；又吻了林智，转身而去，一路穿过翻滚河一带乱石丛生的纠缠之地——河水此时正值中水位，流得清而有力；他回头一望，只见林智与弓娥正攀上涧壁的小径，弓娥也回过头来，挥了挥手中的弓作别。他继续赶路，那路夜里走起来够崎岖的，虽说一轮明月高高悬于天上。然他既认得路，这些都不在话下，一个半小时多一点，便已穿过隘口，踏入谷首那片高低破碎的地面，在皎洁月色之下，紧贴河岸，疾向堡门而去。正走之间，忽然听见离自己不远传来叫喊与嘈杂之声，此地素无人居，殊不寻常——这地方平日所能指望见到的，不过是些在水潭漩涡边垂钓之人。况且他看见那叫喊之处，有火把四面飞快地来回移动；他便料定必有新的消息，于是收住脚步，机警地四下张望；就在此时，在他那条崎岖小径与波光粼粼的月下流水之间，他望见月光击在一样闪闪发亮的东西上；他便尽可能悄悄地将圆盾套上左臂，右手将长枪握短，随即猛地转向那道闪光之处。就在此时，他右手边跃起一人，前方水边又冒出一人，正拦在他与河水之间；一柄斧头在月光下亮得耀眼，他一盾挡住狠狠劈来的一斧，随即左肩直顶向前，面前那人扑通一声翻进水里——原来他们正站在全河最深那道漩涡的边沿上。他猛地旋身，不顾又一斧已落在自己右肩——那一斧却未砍准，又非以全刃落下，故而顺着锁子甲滑了下去，未曾砍破。他一枪刺出，正中那挥斧之人的面门与头骨，直贯而入，也不看那人倒下，只立定身躯，挥舞长枪，高声呼喊："为堡、为面！为堡、为面！"
+于是他两手按住她双肩，吻了她两颊；又吻了林智，转身而去，一路穿过翻滚河一带乱石丛生的纠缠之地——河水此时正值中水位，流得清而有力；他回头一望，只见林智与弓娥正攀上涧壁的小径，弓娥也回过头来，挥了挥手中的弓作别。他继续赶路，那路夜里走起来够崎岖的，虽说一轮明月高高悬于天上。然他既认得路，这些都不在话下，一个半小时多一点，便已穿过隘口，踏入谷首那片高低破碎的地面，在皎洁月色之下，紧贴河岸，疾向堡门而去。正走之间，忽然听见离自己不远传来叫喊与嘈杂之声，此地素无人居，殊不寻常——这地方平日所能指望见到的，不过是些在水潭漩涡边垂钓之人。况且他看见那叫喊之处，有火把四面飞快地来回移动；他便料定必有新的消息，于是收住脚步，机警地四下张望；就在此时，在他那条崎岖小径与波光粼粼的月下流水之间，他望见月光击在一样闪闪发亮的东西上；他便尽可能悄悄地将圆盾套上左臂，右手将长枪握短，随即猛地转向那道闪光之处。就在此时，他右手边跃起一人，前方水边又冒出一人，正拦在他与河水之间；一柄斧头在月光下亮得耀眼，他一盾挡住狠狠劈来的一斧，随即左肩直顶向前，面前那人扑通一声翻进水里——原来他们正站在全河最深那道漩涡的边沿上。他猛地旋身，不顾又一斧已落在自己右肩——那一斧却未砍准，又非以全刃落下，故而顺着锁子甲滑了下去，未曾砍破。他一枪刺出，正中那挥斧之人的面门与头骨，直贯而入，也不看那人倒下，只立定身躯，挥舞长枪，高声呼喊：「为堡、为面！为堡、为面！」
 
 ===Original===
 No other foe came against him, but like to the echo of his cry rose a clear shout not far aloof, “For the Face, for the Face! For the Burg and the Face!” He muttered, “So ends the day as it begun,” and shouted loud again, “For the Burg and the Face!” And in a minute more came breaking forth from the stone-heaps into the moonlit space before the water the tall shapes of the men of Burgstead, the red torchlight and the moonlight flashing back from their war-gear and weapons; for every man had his sword or spear in hand.
@@ -4000,15 +4084,15 @@ Hall-face was the first of them, and he threw his arms about his brother and sai
 Then arose a rumour of praise and victory, and they brought the torches nigh and looked at the fallen man, and found that he was stark dead; so they even let him lie there till the morrow, and all turned about toward the Thorp; and many looked on Face-of-god and wondered concerning him, whence he was and what had befallen him. Indeed, they would have asked him thereof, but could not get at him to ask; but whoso could, went as nigh to Hall-face and him as they might, to hearken to the talk between the brothers.
 
 ===Chinese===
-再无别个敌人上来，然而宛似呼应他那声呼喊一般，离此不远处又响起一声清亮的呐喊："为面！为面！为堡、为面！"他低声道："这一日如何起始，便如何收场。"随即又高呼："为堡、为面！"不到一分钟，堡镇众人高大的身影便从石堆中冲出，奔入水前那片月光之地，红色火光与皎洁月色自他们的甲胄兵器上交相辉映——人人手中都执剑或持枪。
+再无别个敌人上来，然而宛似呼应他那声呼喊一般，离此不远处又响起一声清亮的呐喊：「为面！为面！为堡、为面！」他低声道：「这一日如何起始，便如何收场。」随即又高呼：「为堡、为面！」不到一分钟，堡镇众人高大的身影便从石堆中冲出，奔入水前那片月光之地，红色火光与皎洁月色自他们的甲胄兵器上交相辉映——人人手中都执剑或持枪。
 
-厅面一马当先，张开双臂抱住兄长，道："幸会，金鬃，虽说你像山中的石拳（Stone-fist of the Mountain）那般冷不防插到我们中间来。你受伤没有？你和谁交了手？人在哪里？你从何处来？"
+厅面一马当先，张开双臂抱住兄长，道：「幸会，金鬃，虽说你像山中的石拳（Stone-fist of the Mountain）那般冷不防插到我们中间来。你受伤没有？你和谁交了手？人在哪里？你从何处来？」
 
-"没有，我未受伤。"面神道。"你且收住这一连串问话，先告诉我，你执剑持枪、举着火把，要找的是谁。"
+「没有，我未受伤。」面神道。「你且收住这一连串问话，先告诉我，你执剑持枪、举着火把，要找的是谁。」
 
-"是两名恶徒（felons），"厅面道，"就跟前几日你们在林灰（Wood-grey）家所见横尸在地的那两个一个模样。"
+「是两名恶徒（felons），」厅面道，「就跟前几日你们在林灰（Wood-grey）家所见横尸在地的那两个一个模样。」
 
-"那你们大可收剑回家了，"金鬃道，"因为一个已沉在漩涡底上，另一个——厅面，你的脚几乎就要踩到他身上了。"
+「那你们大可收剑回家了，」金鬃道，「因为一个已沉在漩涡底上，另一个——厅面，你的脚几乎就要踩到他身上了。」
 
 顿时响起一片赞叹与胜利之声，众人将火把移近，细看那倒地之人，见他早已气绝；便索性将他留在原处，待明日再理会，一齐转身朝村子（the Thorp）而去；许多人望着面神，心中纳罕：他从何处来，又遭了什么事。他们本想问他，却挤不拢他身前发问；但凡挤得过去的，都尽量靠近厅面与他两兄弟，好偷听兄弟俩的交谈。
 
@@ -4028,19 +4112,19 @@ Then said Hall-face: “Hast thou been amongst mere ghosts and marvels, brother,
 The men who hung about them drank in his words greedily. But Hall-face was silent a little while, and then he said: “Brother Gold-mane, these be great tidings. Time was when we might have deemed them but a minstrel’s tale; for Silverdale we know not, of which thou speakest so glibly, nor the Dusky Men, any more than the Shadowy Vale. Howbeit, things have befallen these two last days so strange and new, that putting them together with the murder at Wood-grey’s, and thy words which seem somewhat wild, it may well seem to us that tidings unlooked for are coming our way.”
 
 ===Chinese===
-于是路上厅面当真问起他从何处来："事情难道不是这样么？"他道，"前日一早，你为寻一场奇遇而入了林子？"
+于是路上厅面当真问起他从何处来：「事情难道不是这样么？」他道，「前日一早，你为寻一场奇遇而入了林子？」
 
-"正是如此，"面神道，"我到了幽谷，今早才从那里动身。"
+「正是如此，」面神道，「我到了幽谷，今早才从那里动身。」
 
-厅面道："我不知道什么幽谷，我们这里谁也不知道。这倒是头一回听见的词。诸位朋友，你们这里可有人晓得幽谷的？"
+厅面道：「我不知道什么幽谷，我们这里谁也不知道。这倒是头一回听见的词。诸位朋友，你们这里可有人晓得幽谷的？」
 
-众人皆道："不曾晓得。"
+众人皆道：「不曾晓得。」
 
-厅面又道："兄弟，莫非你与一班鬼魂异事打了一回交道，还是这故事出自你那吟游的口才？"
+厅面又道：「兄弟，莫非你与一班鬼魂异事打了一回交道，还是这故事出自你那吟游的口才？」
 
-"随你们怎么说，"金鬃道，"那谷我确确实实是去过了；长话短说吧（因为我更想听你们这边的事，正等着呢），我只告诉你：我在那里没见着什么妖异怪诞之物，倒遇见了一族勇武之人；人数虽少，胆气却大；和我们一样，是祖先与诸神（the Fathers and the Gods）所传的后人。再者，还有一句要说：他们正是你们方才追赶的那两个恶徒所从出那一族的仇敌。银谷（Silverdale）那帮黝暗人恨不得把他们斩尽杀绝；我们若不提防，转眼也要轮到我们头上——他们人多势众，毒如蝮蛇，猛如恶熊，脏如蠢豕。而那一族勇武之人，旗上绣着狼之造像，正该是我们同袍同仇的盟友，他们也极有此意；他们能领我们走隐僻小径直抵银谷，好叫我们趁那帮恶徒盘踞彼处、虐害当地可怜百姓之时，出其不意地杀将过去，犹如孩童之捣马蜂窝，把他们一并了结。否则，我们往后的日子就要难熬了。"
+「随你们怎么说，」金鬃道，「那谷我确确实实是去过了；长话短说吧（因为我更想听你们这边的事，正等着呢），我只告诉你：我在那里没见着什么妖异怪诞之物，倒遇见了一族勇武之人；人数虽少，胆气却大；和我们一样，是祖先与诸神（the Fathers and the Gods）所传的后人。再者，还有一句要说：他们正是你们方才追赶的那两个恶徒所从出那一族的仇敌。银谷（Silverdale）那帮黝暗人恨不得把他们斩尽杀绝；我们若不提防，转眼也要轮到我们头上——他们人多势众，毒如蝮蛇，猛如恶熊，脏如蠢豕。而那一族勇武之人，旗上绣着狼之造像，正该是我们同袍同仇的盟友，他们也极有此意；他们能领我们走隐僻小径直抵银谷，好叫我们趁那帮恶徒盘踞彼处、虐害当地可怜百姓之时，出其不意地杀将过去，犹如孩童之捣马蜂窝，把他们一并了结。否则，我们往后的日子就要难熬了。」
 
-围在他们身边的众人，贪婪地把这番话一字不漏地吞进耳中。厅面却沉默了片刻，才道："金鬃兄弟，这是了不起的大事。换作从前，我们大可把它当作吟游诗人的故事；你口中滔滔讲来的银谷也好、黝暗人也罢，我们一概不知，正如不知什么幽谷一样。然而这两日所发生之事，如此新奇离奇，再连同林灰家那桩命案，加上你这番听来有些骇人的话——我们简直不能不觉得，未曾料到的消息，正向我们这边涌来了。"
+围在他们身边的众人，贪婪地把这番话一字不漏地吞进耳中。厅面却沉默了片刻，才道：「金鬃兄弟，这是了不起的大事。换作从前，我们大可把它当作吟游诗人的故事；你口中滔滔讲来的银谷也好、黝暗人也罢，我们一概不知，正如不知什么幽谷一样。然而这两日所发生之事，如此新奇离奇，再连同林灰家那桩命案，加上你这番听来有些骇人的话——我们简直不能不觉得，未曾料到的消息，正向我们这边涌来了。」
 
 ===Original===
 “Come, then,” said Face-of-god, “give me what thou hast in thy scrip, and trust me, I shall not jeer at thy tale.”
@@ -4058,19 +4142,20 @@ Said Hall-face: “I also will be short with the tale; and that the more, as mes
 “That may be,” said Hall-face.
 
 ===Chinese===
-"那么，"面神道，"你把你袋里的东西拿出来给我吧，信我，我断不会笑话你那番话。"
 
-厅面道："我这故事也要长话短说；况且我看这事尚未了结，它的结局你自己也要有一份。那是在前日，也就是你为一桩奇遇入林的那一日——那一桩，你改日总要把详情细细告诉我，可好？"
+「那么，」面神道，「你把你袋里的东西拿出来给我吧，信我，我断不会笑话你那番话。」
 
-"好，待到方便之时。"面神道。
+厅面道：「我这故事也要长话短说；况且我看这事尚未了结，它的结局你自己也要有一份。那是在前日，也就是你为一桩奇遇入林的那一日——那一桩，你改日总要把详情细细告诉我，可好？」
 
-"也罢，"厅面道，"那一日我们入林，时在清晨，日已出而未高，一伙人足二十之数：我们原指望在某处寻一头公熊、一头带崽的母熊；因为林中汉子（Woodlanders）里一个好事的猎手，已将他探得的熊窝告诉了我们。我们还想着，若有可能，也猎几头一岁的小野猪。因此，我们虽未带盔、盾、护身的甲衣，箭矢却带得足足的，投掷的兵刃也颇不少，此外还有林中砍刀和一两柄斧头；我们之中有些人——我也是其中一个——按我们向来不论对手是兽是人都不肯离身的规矩，随身佩着战剑。
+「好，待到方便之时。」面神道。
 
-"我们这般武装，上野湖径（Wildlake's Way），到汉子镇（Carlstead），又有十名林中汉子加入我们，于是结成一队。我们沿汉子镇以上那些半开垦之地走了一英里，便转东入林，走了多远我不知道——林中汉子领我们走的都是些曲折小径——只在途中耗去了足两个时辰，才到他们要寻熊之处。那地方颇值得记认，因为与四周林地大不相同。有一片密密匝匝的灌木丛，方圆约莫两浪（furlong），尽是荆棘、野蔷薇，以及生得猥琐的白蜡树、橡树之类，多半是鸟雀种下的；这片灌木丛宛如一座小岛，立于一片开阔的林中草场之上，草场细草如茵，四周整整齐齐地长着一圈高大笔直的橡树，那排列竟似出自人手、有意栽种一般。是了，你可知道这地方？"
+「也罢，」厅面道，「那一日我们入林，时在清晨，日已出而未高，一伙人足二十之数：我们原指望在某处寻一头公熊、一头带崽的母熊；因为林中汉子（Woodlanders）里一个好事的猎手，已将他探得的熊窝告诉了我们。我们还想着，若有可能，也猎几头一岁的小野猪。因此，我们虽未带盔、盾、护身的甲衣，箭矢却带得足足的，投掷的兵刃也颇不少，此外还有林中砍刀和一两柄斧头；我们之中有些人——我也是其中一个——按我们向来不论对手是兽是人都不肯离身的规矩，随身佩着战剑。
 
-"我想我知道，"金鬃道，"我还好像听林中汉子给那地方起过名字，唤作野猪饵（Boars-bait）。"
+「我们这般武装，上野湖径（Wildlake's Way），到汉子镇（Carlstead），又有十名林中汉子加入我们，于是结成一队。我们沿汉子镇以上那些半开垦之地走了一英里，便转东入林，走了多远我不知道——林中汉子领我们走的都是些曲折小径——只在途中耗去了足两个小时，才到他们要寻熊之处。那地方颇值得记认，因为与四周林地大不相同。有一片密密匝匝的灌木丛，方圆约莫两浪（furlong），尽是荆棘、野蔷薇，以及生得猥琐的白蜡树、橡树之类，多半是鸟雀种下的；这片灌木丛宛如一座小岛，立于一片开阔的林中草场之上，草场细草如茵，四周整整齐齐地长着一圈高大笔直的橡树，那排列竟似出自人手、有意栽种一般。是了，你可知道这地方？」
 
-"也许正是。"厅面道。
+「我想我知道，」金鬃道，「我还好像听林中汉子给那地方起过名字，唤作野猪饵（Boars-bait）。」
+
+「也许正是。」厅面道。
 
 ===Original===
 “Well, there we were, the dogs and the men, and we drew nigh the thicket and beset it, and doubted not to find prey therein: but when we would set the dogs at the thicket to enter it, they were uneasy, and would not take up the slot, but growled and turned about this way and that, so that we deemed that they winded some fierce beast at our flanks or backs.
@@ -4088,19 +4173,19 @@ Said Hall-face: “I also will be short with the tale; and that the more, as mes
 “So they fell on us; but for all their fierceness and their numbers they might not break our array, and we slew four and hurt many by sword-hewing and spear-casting and push of spear; and five of us were hurt and one slain by their dart-casting. So they drew off from us a little, and strove to spread out and fall to shooting at us again; but this we would not suffer, but pushed on as they fell back, keeping as close together as we might for the trees. For we said that we would all die together if needs must; and verily the stour was hard.
 
 ===Chinese===
-"也罢，我们便在那里，人狗俱备，便逼近灌木丛，将其四面合围，深信其中必有猎物；可是当我们要放狗钻进灌木丛时，那些狗却焦躁不安，不肯循踪而进，只管低吼，东张西望地乱转，我们便以为它们在侧翼或身后嗅到了什么猛兽。
+「也罢，我们便在那里，人狗俱备，便逼近灌木丛，将其四面合围，深信其中必有猎物；可是当我们要放狗钻进灌木丛时，那些狗却焦躁不安，不肯循踪而进，只管低吼，东张西望地乱转，我们便以为它们在侧翼或身后嗅到了什么猛兽。
 
-"果然如此，那猛兽也够凶够毒；因为猛然间只听弓弦嘣的一响，箭矢飞来；上谷（the Upper Dale）的铁盾（Iron-shield）——他正紧挨着我——猛地腾空而起，又重重摔下，一箭穿透后背，当场毙命。电光石火之间，我心中已有计较，高呼：'敌人来犯！快借树身掩蔽，小心在意！为堡、为面！为堡、为面！'
+「果然如此，那猛兽也够凶够毒；因为猛然间只听弓弦嘣的一响，箭矢飞来；上谷（the Upper Dale）的铁盾（Iron-shield）——他正紧挨着我——猛地腾空而起，又重重摔下，一箭穿透后背，当场毙命。电光石火之间，我心中已有计较，高呼：'敌人来犯！快借树身掩蔽，小心在意！为堡、为面！为堡、为面！'
 
-"我们便四散开来，借橡树身掩蔽，只是除铁盾当场阵亡之外，还有两名壮丁重伤：一个是我们本宅的秃面（Bald-face），一个是下谷（the Lower Dale）的石渡（Stonyford）。
+「我们便四散开来，借橡树身掩蔽，只是除铁盾当场阵亡之外，还有两名壮丁重伤：一个是我们本宅的秃面（Bald-face），一个是下谷（the Lower Dale）的石渡（Stonyford）。
 
-"我藏身的那棵橡树极粗，自树身之后望去，只见远处林间空地上有身披鲜丽衣裳之人影移动；而离我较近处——离我藏身之地不足百码——我瞧见一条裹在猩红衣里的手臂自一棵树身后伸出来，我便放了一箭，未落空；那人当即自树后踉跄而出，正是黝黑丑陋的汉子，与林灰所杀的那一类人一模一样。我早又搭好一支箭，便再一箭，正中其喉，那人便倒了。
+「我藏身的那棵橡树极粗，自树身之后望去，只见远处林间空地上有身披鲜丽衣裳之人影移动；而离我较近处——离我藏身之地不足百码——我瞧见一条裹在猩红衣里的手臂自一棵树身后伸出来，我便放了一箭，未落空；那人当即自树后踉跄而出，正是黝黑丑陋的汉子，与林灰所杀的那一类人一模一样。我早又搭好一支箭，便再一箭，正中其喉，那人便倒了。
 
-"霎时间，四下里呼号惨叫，犹如烫了水的癞皮狗一般；橡林之中密密麻麻全是这帮恶徒，直扑上来；看来我所杀的那人是他们一头首领，至少我们从他那身讲究衣裳上如此推断。
+「霎时间，四下里呼号惨叫，犹如烫了水的癞皮狗一般；橡林之中密密麻麻全是这帮恶徒，直扑上来；看来我所杀的那人是他们一头首领，至少我们从他那身讲究衣裳上如此推断。
 
-"我心想，今日怕是我们最后一日了。除了乱箭放出一阵之后再合拢一处、以剑以枪硬抗，我们还能怎样？他们之中也有几个中箭倒下，但不多，因为他们扑得太快。
+「我心想，今日怕是我们最后一日了。除了乱箭放出一阵之后再合拢一处、以剑以枪硬抗，我们还能怎样？他们之中也有几个中箭倒下，但不多，因为他们扑得太快。
 
-"他们便扑上来；然而尽管凶猛、尽管人多，却冲不开我们的阵势；我们以剑砍、以枪掷、以枪刺，杀了他们四个，伤了许多；我们这边也有五人受伤、一人被他们的飞镖投杀。他们稍退一些，便试图散开，再来放箭；我们却不肯容他们如此，他们一退我们便压上，借着林木之便，尽量紧紧抱成一团。因为我们都拿定主意，若无可避免，便一同死在一处；这一场恶战实是惨烈。
+「他们便扑上来；然而尽管凶猛、尽管人多，却冲不开我们的阵势；我们以剑砍、以枪掷、以枪刺，杀了他们四个，伤了许多；我们这边也有五人受伤、一人被他们的飞镖投杀。他们稍退一些，便试图散开，再来放箭；我们却不肯容他们如此，他们一退我们便压上，借着林木之便，尽量紧紧抱成一团。因为我们都拿定主意，若无可避免，便一同死在一处；这一场恶战实是惨烈。
 
 ===Original===
 “Yet hearken! In that nick of time rose up a strange cry not far from us, Ha! ha! ha! ha! How-ow-ow! ending like the howl of a wolf, and then another and another and another, till the whole wood rang again.
@@ -4112,13 +4197,13 @@ Said Hall-face: “I also will be short with the tale; and that the more, as mes
 “So what with one thing, what with another, we turned back: but War-cliff’s brother, a tall man, had felled two of those felons with an oak sapling which he had torn from the thicket; but he had not slain them, and by now they were just awakening from their swoon, and were sitting up looking round them with fierce rolling eyes, expecting the stroke, for Raven of Longscree was standing over them with a naked war-sword in his hand. But now that our blood was cool, we were loth to slay them as they lay in our hands; so we bound them and brought them away with us; and our own dead we carried also on such biers as we might lightly make there, and with them three that were so grievously hurt that they might not go afoot, these we left at Carlstead: they were Tardy the Son of the Untamed, and Swan of Bull-meadow, both of the Lower Dale, and a Woodlander, Undoomed to wit. But the dead were Iron-shield aforesaid, and Wool-sark, and the Hewer, a Woodlander.
 
 ===Chinese===
-"且听！正在这紧要关头，离我们不远之处，忽然响起一种古怪的呼号：哈！哈！哈！哈！嗷——呜——，结尾如狼嗥一般；接着又是一声、又一声、又一声，最后整座林子都震响起来。
+「且听！正在这紧要关头，离我们不远之处，忽然响起一种古怪的呼号：哈！哈！哈！哈！嗷——呜——，结尾如狼嗥一般；接着又是一声、又一声、又一声，最后整座林子都震响起来。
 
-"起初我们以为又来了一拨生力之敌，心想这回是真完了；然而前方的敌人一听此声，便踟蹰退却，终于转身败逃，我们便在后面追，仍紧紧抱成一团：正因如此，这帮人倒有大半从我们手下逃脱了——他们被那带着此声之人追得四散乱窜；我们便知道已经有人代我们动手了；于是我们站定，只见一群身着羊褐衣裳的高大汉子穿过一道道林间空地，追赶那帮恶徒，将他们一一砍翻，直到逃的追的都从我们眼前消失，犹如梦中之人，又像卷起一幅画图收进箱子一般。
+「起初我们以为又来了一拨生力之敌，心想这回是真完了；然而前方的敌人一听此声，便踟蹰退却，终于转身败逃，我们便在后面追，仍紧紧抱成一团：正因如此，这帮人倒有大半从我们手下逃脱了——他们被那带着此声之人追得四散乱窜；我们便知道已经有人代我们动手了；于是我们站定，只见一群身着羊褐衣裳的高大汉子穿过一道道林间空地，追赶那帮恶徒，将他们一一砍翻，直到逃的追的都从我们眼前消失，犹如梦中之人，又像卷起一幅画图收进箱子一般。
 
-"然而在石面（Stone-face）看来，那些羊褐衣人乃是林之灵（the Wights of the Wood），与我等同一祖先血脉，是我们真正的朋友；我们之中有人还想上前去与他们相会、一同追击，石面却坚不答应，说我们刚刚逃过一劫，切莫又去自投第二道死路。再者说老实话，我们也有好几个伤员须得照看。
+「然而在石面（Stone-face）看来，那些羊褐衣人乃是林之灵（the Wights of the Wood），与我等同一祖先血脉，是我们真正的朋友；我们之中有人还想上前去与他们相会、一同追击，石面却坚不答应，说我们刚刚逃过一劫，切莫又去自投第二道死路。再者说老实话，我们也有好几个伤员须得照看。
 
-"这么一来二去，我们便折返了：只是战崖（War-cliff）的兄弟——一个高大汉子——已经从灌木丛里连根拔起一棵橡树幼树，抽倒了那两个恶徒；他并未取他们性命，此时他们刚刚从昏迷中醒转，坐起身来，凶眼乱转，四下张望，只等那一刀落下来——长崖的雷文（Raven of Longscree）正手执出鞘的战剑立于其上。可此刻我们血气既冷，便不忍将到手之人就地处决；于是把他们捆了，一并带走；自家的阵亡者也以当地所能草草做成的担架抬上，连同三名伤重不能步行的，一并安置：此三人留在汉子镇——他们是下谷的不驯者之子迟行（Tardy the Son of the Untamed）和公牛甸之天鹅（Swan of Bull-meadow），以及一名林中汉子，名唤未判者（Undoomed）。而死者则是前面说过的铁盾，还有羊衫（Wool-sark），以及一名林中汉子，名唤伐木者（the Hewer）。
+「这么一来二去，我们便折返了：只是战崖（War-cliff）的兄弟——一个高大汉子——已经从灌木丛里连根拔起一棵橡树幼树，抽倒了那两个恶徒；他并未取他们性命，此时他们刚刚从昏迷中醒转，坐起身来，凶眼乱转，四下张望，只等那一刀落下来——长崖的雷文（Raven of Longscree）正手执出鞘的战剑立于其上。可此刻我们血气既冷，便不忍将到手之人就地处决；于是把他们捆了，一并带走；自家的阵亡者也以当地所能草草做成的担架抬上，连同三名伤重不能步行的，一并安置：此三人留在汉子镇——他们是下谷的不驯者之子迟行（Tardy the Son of the Untamed）和公牛甸之天鹅（Swan of Bull-meadow），以及一名林中汉子，名唤未判者（Undoomed）。而死者则是前面说过的铁盾，还有羊衫（Wool-sark），以及一名林中汉子，名唤伐木者（the Hewer）。
 
 ===Original===
 “So came we sadly at eventide to Burgstead with the two dead Burgdalers, and the captive felons, and the wounded of us that might go afoot; and ye may judge that they of Burgdale and our father deemed these tidings great enough, and wotted not what next should befall. Stone-face would have had those two felons slain there and then; for no true tale could we get out of them, nor indeed any word at all. But the Alderman would not have it so; and he deemed they might serve our turn as hostages if any of our folk should be taken: for one and all we deemed, and still deem, that war is on us and that new folk have gathered on our skirts.
@@ -4132,17 +4217,17 @@ Said Hall-face: “I also will be short with the tale; and that the more, as mes
 “And that is well,” said Hall-face, “and no less do I look for of thee. But lo! here are we come to the Gate of the Burg that abideth battle.”
 
 ===Chinese===
-"于是我们一行在薄暮时分凄然回到堡镇，带着两名堡谷人的尸首、两名被擒的恶徒，还有我们之中尚能步行的伤者；你们可想而知，堡谷众人与我父都视此为天大的事，且不知下一步还会有什么变故。石面本想当下便把那两个恶徒就地正法；因为我们从他们口中问不出半句实话，甚至连一句话也问不出来。然而长老（the Alderman）不允；他以为，倘若我们的人被对方捉去，这两个倒可作人质派上用场：因为我们众人一致觉得——如今仍如此觉得——战事已临头，另有新人已聚到了我们边上。
+「于是我们一行在薄暮时分凄然回到堡镇，带着两名堡谷人的尸首、两名被擒的恶徒，还有我们之中尚能步行的伤者；你们可想而知，堡谷众人与我父都视此为天大的事，且不知下一步还会有什么变故。石面本想当下便把那两个恶徒就地正法；因为我们从他们口中问不出半句实话，甚至连一句话也问不出来。然而长老（the Alderman）不允；他以为，倘若我们的人被对方捉去，这两个倒可作人质派上用场：因为我们众人一致觉得——如今仍如此觉得——战事已临头，另有新人已聚到了我们边上。
 
-"于是那两个被擒之人被关在我们宅子的红色外厢里；我父原指望你回家之后，能告诉我们一些他们的来历。可是今日黄昏时分，消息传来，说他们已经破牢而出，夺了兵器，沿谷上游逃去了；果然如此。
+「于是那两个被擒之人被关在我们宅子的红色外厢里；我父原指望你回家之后，能告诉我们一些他们的来历。可是今日黄昏时分，消息传来，说他们已经破牢而出，夺了兵器，沿谷上游逃去了；果然如此。
 
-"但明日清晨要开一场门前议事（Gate-thing），大家都指望你在那里把你这些日子的行踪如实相告。因为众人以为——我更是如此以为——你关于这帮人，还能告诉我们一些尚未说出口的事。是不是？"
+「但明日清晨要开一场门前议事（Gate-thing），大家都指望你在那里把你这些日子的行踪如实相告。因为众人以为——我更是如此以为——你关于这帮人，还能告诉我们一些尚未说出口的事。是不是？」
 
-"是，自然，"金鬃道，"你们要我说多少话，我便能说多少话；只是说完之后，仍与我方才所讲大同小异。不过，倘若你们当真有意拔剑自卫，我倒可以告诉你们该怎样握住剑柄。"
+「是，自然，」金鬃道，「你们要我说多少话，我便能说多少话；只是说完之后，仍与我方才所讲大同小异。不过，倘若你们当真有意拔剑自卫，我倒可以告诉你们该怎样握住剑柄。」
 
-"那很好，"厅面道，"我对你所指望的，也正是这些。可瞧！我们已经到了候战之堡（the Burg that abideth battle）的堡门了。"
+「那很好，」厅面道，「我对你所指望的，也正是这些。可瞧！我们已经到了候战之堡（the Burg that abideth battle）的堡门了。」
 
-## XXIII Talk in the Hall of the House of the Face / 廿三 面神之宅厅中之言
+## XXIII Talk in the Hall of the House of the Face / 二十三 面神之宅厅中之言
 
 ===Original===
 In sooth they were come to the very Gate of Burgstead, and the great gates were shut, and only a wicket was open, and a half score of stout men in all their war-gear were holding ward thereby. They gave place to Hall-face and his company, albeit some of the warders followed them through the wicket that they might hear the story told.
@@ -4150,6 +4235,7 @@ In sooth they were come to the very Gate of Burgstead, and the great gates were 
 The street was full of folk, both men and women, talking together eagerly concerning all these tidings, and when they saw the men of the Hue-and-cry they came thronging about them, so that they might scarce get to the door of the House of the Face because of the press; so Hall-face (who was a very tall man) cried out:
 
 ===Chinese===
+
 诚然，他们已径直来到堡镇城门之前。大门紧闭，唯余一道边门洞开，十名全副戎装的壮汉在彼处把守。守卫们让路给厅面及其一行，虽有数名守卫亦随其穿过边门，欲听事情原委。
 
 街上人头攒动，男女皆有，正热烈议论此番种种消息。众人一见追缉队中人，便蜂拥围拢上来，挤挤挨挨，几乎到不了面神之宅门前；于是厅面（其人甚是高大）高声喊道：
@@ -4160,7 +4246,7 @@ The street was full of folk, both men and women, talking together eagerly concer
 Then the throng set up a shout, and made way a little, so that Hall-face and Gold-mane and the others could get to the door. And they entered into the Hall, and saw much folk therein; and men were sitting at table, for supper was not yet over. But when they saw the newcomers they mostly rose up from the board and stood silent to hear the tale, for they had been talking many together each to each, so that the Hall was full of confused noise.
 
 ===Chinese===
-“各位乡亲，一切无恙！逃犯已诛，面神亦随我们同归；且让一让，好教我们进自家门去。”
+「各位乡亲，一切无恙！逃犯已诛，面神亦随我们同归；且让一让，好教我们进自家门去。」
 
 众人闻言齐声欢呼，让开些许，于是厅面、金鬃及其余众人方能挤到门前。他们步入大厅，见其中人众甚多；众人正坐于桌旁，因晚饭尚未用毕。然一见这些新来之人，大多离席起身，默然而立，欲听事情原委——盖因方才他们三五成群、彼此议论，厅中一片嘈杂喧哗。
 
@@ -4170,7 +4256,7 @@ So Hall-face again cried out: “Men in this hall, good is the tidings. The runa
 Then they shouted for joy, and the brethren and Stone-face with them (for he had entered with them from the street) went up on to the dais, while the others of the Hue-and-cry gat them seats where they might at the endlong tables.
 
 ===Chinese===
-于是厅面又高声道：“厅中诸位，喜讯到了。逃犯已诛；乃是面神自荒野安然归来途中亲手诛之。”
+于是厅面又高声道：「厅中诸位，喜讯到了。逃犯已诛；乃是面神自荒野安然归来途中亲手诛之。」
 
 众人闻之欢声雷动。兄弟二人与石面（他亦随众人自街上入内）一同登上高座，追缉队其余之人则在长桌旁各自觅座坐下。
 
@@ -4189,10 +4275,10 @@ She looked at Iron-face, and the colour was come back to her face somewhat, and 
 And therewith she kissed Iron-face and sat down in her place, and strove to overmaster her grief, that her face might not be changed by it; for now were thoughts of battle, and valiant hopes arising in men’s hearts; and it seemed to her too grievous if she should mar that feast on the eve of battle.
 
 ===Chinese===
-“孩子，你面色苍白；在这战讯纷传之中，你为你的良人忧惧，至今仍为他担忧。但且振作精神；这男子虽生得一副俊俏面孔——那面孔你爱之，正合女子本分——却是一员善战之将，他那双手或还能保住项上人头。纵然他阵亡了，宗族之中尚有其他男儿，即使到那时，这世间于你也不至成为一片荒漠。”
+「孩子，你面色苍白；在这战讯纷传之中，你为你的良人忧惧，至今仍为他担忧。但且振作精神；这男子虽生得一副俊俏面孔——那面孔你爱之，正合女子本分——却是一员善战之将，他那双手或还能保住项上人头。纵然他阵亡了，宗族之中尚有其他男儿，即使到那时，这世间于你也不至成为一片荒漠。」
 
 她望着铁面，脸上略恢复了几分血色，说道：
-“是真的；我一直为他忧惧；因为他总是深入险地。至于你，你这般慈爱，我深为感激。”
+「是真的；我一直为他忧惧；因为他总是深入险地。至于你，你这般慈爱，我深为感激。」
 
 说罢，她吻了铁面，坐回自己位上，竭力压制悲伤，不教它形之于色；因为此时众人心中正涌起征战之念与豪壮之志；她觉得，若因自己败坏了这战前之夜的宴饮，未免太过不该。
 
@@ -4204,11 +4290,11 @@ But Iron-face kissed and embraced his son and said: “Art thou late come from t
 “It is well, son,” said Iron-face. “I see that thy tale is long; let it alone for tonight. Tomorrow shall we hold a Gate-thing, and then shall we hear all that thou hast to tell. Now eat thy meat and drink a bowl of wine, and comfort thy troth-plight maiden.”
 
 ===Chinese===
-铁面遂吻抱其子，说道：“你从荒野迟归？可曾见了什么新异之事？我们正指望听你讲一段了不得的故事；不过此地也有了消息，只怕我们眼下就要有新的差事上手了。”
+铁面遂吻抱其子，说道：「你从荒野迟归？可曾见了什么新异之事？我们正指望听你讲一段了不得的故事；不过此地也有了消息，只怕我们眼下就要有新的差事上手了。」
 
-“父亲，”面神道，“我料想，待你听完我的故事，便知其要紧不亚于此：有豪勇之民当助，有困苦之民当救，有邪恶之民当从这世间扫除净尽。”
+「父亲，」面神道，「我料想，待你听完我的故事，便知其要紧不亚于此：有豪勇之民当助，有困苦之民当救，有邪恶之民当从这世间扫除净尽。」
 
-“很好，儿啊，”铁面道，“我看你这故事短不了；今夜且先搁下。明日我们召开城门议事（Gate-thing），到时再细听你所要讲的一切。现在且吃你的饭，喝一碗酒，宽慰宽慰你那订了亲的未婚妻吧。”
+「很好，儿啊，」铁面道，「我看你这故事短不了；今夜且先搁下。明日我们召开城门议事（Gate-thing），到时再细听你所要讲的一切。现在且吃你的饭，喝一碗酒，宽慰宽慰你那订了亲的未婚妻吧。」
 
 ===Original===
 So Gold-mane sat down by the Bride, and ate and drank as he needs must; but he was ill at ease and he durst not speak to her. For, on the one hand, he thought concerning his love for the Sun-beam, and how sweet and good a thing it was that she should take him by the hand and lead him into noble deeds and great fame, caressing him so softly and sweetly the while; and, on the other hand, there sat the Bride beside him, sorrowful and angry, begrudging all that sweetness of love, as though it were something foul and unseemly; and heavy on him lay the weight of that grudge, for he was a man of a friendly heart.
@@ -4224,11 +4310,12 @@ Said Face-of-god: “In good time shalt thou know it all, foster-father; but it 
 Said Face-of-god: “Wise art thou now, foster-father, but thou shalt be wiser yet in this matter by then a month hath worn: and tomorrow shalt thou know enough to set thine hands a-work.”
 
 ===Chinese===
+
 石面坐在他外侧、新娘的另一边；他隔着新娘倾身向金鬃，说道：
-“明日你的故事定然精彩，若你把全部经历都讲与我们听的话。还是说，你打算有所保留、不全讲出来？”
-面神道：“义父，到时你自然会全都知道；但只怕待你听完之后，又会有许多别的事可讲，以致我的故事在你看来无足轻重——正所谓一钉挤出一钉。”
-“不错，”石面道，“但一个故事多半与其余的交织相扣，恰如织工布上一幅接一幅现出的花样——虽则这一幅并不造就那一幅，然这一幅却由那一幅而生。”
-面神道：“义父，你如今已甚明智，但待过完一个月，你在此事上将更见明智：到明日，你所知便足以使你着手行事了。”
+「明日你的故事定然精彩，若你把全部经历都讲与我们听的话。还是说，你打算有所保留、不全讲出来？」
+面神道：「养父，到时你自然会全都知道；但只怕待你听完之后，又会有许多别的事可讲，以致我的故事在你看来无足轻重——正所谓一钉挤出一钉。」
+「不错，」石面道，「但一个故事多半与其余的交织相扣，恰如织工布上一幅接一幅现出的花样——虽则这一幅并不造就那一幅，然这一幅却由那一幅而生。」
+面神道：「养父，你如今已甚明智，但待过完一个月，你在此事上将更见明智：到明日，你所知便足以使你着手行事了。」
 
 ===Original===
 So the talk fell between them; and the night wore, and the men of Burgdale feasted in their ancient hall with merry hearts, little weighed down by thought of the battle that might be and the trouble to come; for they were valorous and kindly folk.
@@ -4410,7 +4497,8 @@ But now must he hasten, for the Gate-thing was to be holden two hours before noo
 Face-of-god took his place silently amongst the neighbours, but men made way for him, so that he must needs stand in front, facing his father and the Wardens; and there went up a murmur of expectation round about him, both because the word had gone about that he had a tale of new tidings to tell, and also because men deemed him their best and handiest man, though he was yet so young.
 
 ===Chinese===
-然此刻他须得赶紧，因为门会（Gate-thing）定在午前两个时辰召开；于是他疾步回到大厅，取了盾牌，戴上一顶精良的头盔，将剑佩于腰间——凡赴民众大会（folk-mote），人人皆须携带兵器、披挂战甲，此乃定规。他便随众人一同出门往堡门而去；那前述之地——堡镇之门（the Gate of the Burg）与陡立绝壁之间的一段空地，绝壁表面凿有石阶，通向高处那座古望楼——此时已聚了不少人。长老（the Alderman）坐在门旁一块大石之上，那是他惯常的座位；他身旁的石凳上坐着六位堡镇守事（the Wardens of the Burg）；至于谷中六位守事，只到了三位，其余几位尚在下游谷中操持各自事务，要么未闻战事之报，要么尚未接到议事之召。
+
+然此刻他须得赶紧，因为门会（Gate-thing）定在午前两个小时召开；于是他疾步回到大厅，取了盾牌，戴上一顶精良的头盔，将剑佩于腰间——凡赴民众大会（folk-mote），人人皆须携带兵器、披挂战甲，此乃定规。他便随众人一同出门往堡门而去；那前述之地——堡镇之门（the Gate of the Burg）与陡立绝壁之间的一段空地，绝壁表面凿有石阶，通向高处那座古望楼——此时已聚了不少人。长老（the Alderman）坐在门旁一块大石之上，那是他惯常的座位；他身旁的石凳上坐着六位堡镇守事（the Wardens of the Burg）；至于谷中六位守事，只到了三位，其余几位尚在下游谷中操持各自事务，要么未闻战事之报，要么尚未接到议事之召。
 
 面神默然立于邻里之间，众人却纷纷为他让路，使他不得不站到前头，正对着父亲与众守事；他四周登时响起一片期待的低语声——一则因为风声早已传开，说他有一桩新消息要讲；二则因为众人虽知他年纪尚轻，却已视他为全族最出色、最能干的好汉。
 
@@ -4432,7 +4520,7 @@ But now the Alderman stood up and spake amidst the silence that followed the las
 ===Chinese===
 此时号角余音方歇，一片寂静之中，长老起身说道：
 
-"堡镇之民与谷中之民（Men of the Dale）此番门会，如今宣告圣开；众人将在此就近日发生、紧迫逼人之事共议对策。任何人不得破坏此神圣议事会（the Holy Thing）之安宁，违者必于一切圣地之中沦为见弃之人——自平原以至高山，自高山以至平原；此人不得受任何善人所顾惜，不得受饮食、刀兵、耕畜之助；天下无一檐之下可容其栖身，无一户之炉火可使其取暖：愿武神（the Warrior）、地神（the God of the Earth）、面之神（Him of the Face）及列祖列宗助我等！"
+「堡镇之民与谷中之民（Men of the Dale）此番门会，如今宣告圣开；众人将在此就近日发生、紧迫逼人之事共议对策。任何人不得破坏此神圣议事会（the Holy Thing）之安宁，违者必于一切圣地之中沦为见弃之人——自平原以至高山，自高山以至平原；此人不得受任何善人所顾惜，不得受饮食、刀兵、耕畜之助；天下无一檐之下可容其栖身，无一户之炉火可使其取暖：愿武神（the Warrior）、地神（the God of the Earth）、面之神（Him of the Face）及列祖列宗助我等！」
 
 ===Original===
 When he had spoken men clashed their weapons in token of assent; and he sat down again, and there was silence for a space. But presently came thrusting forward a goodman of the Dale, who seemed as if he had come hurriedly to the Thing; for his face was running down with sweat, his wide-rimmed iron cap sat awry over his brow, and he was girt with a rusty sword without a scabbard, and the girdle was ill-braced up about his loins. So he said:
@@ -4442,7 +4530,7 @@ When he had spoken men clashed their weapons in token of assent; and he sat down
 ===Chinese===
 他话音落下，众人以兵器相击，表示赞同；长老重新坐下，静默了一会儿。不多时，一名谷中之民挤上前来看，似乎是匆匆赶来议事场的；只见他满脸汗水淋漓，宽檐铁盔歪戴在额上，腰间胡乱系着一柄无鞘的锈剑，腰带也松松垮垮地勒在胯骨上。他说道：
 
-"我是下谷无水地（Waterless）的红衣（Red-coat）。今早我正要下地，路上遇见一个与我同宗的亲戚，便是上屯（Upton）之狐狸（Fox）——他对我说，众人正被召集开一场门会。我于是折回家中，随手抄起一件兵器便赶来了。长老啊，我来问你：是怎样的消息，逼得你赶在大民众大会跟前召开这场议事会？这些消息我竟一无所知。"
+「我是下谷无水地（Waterless）的红衣（Red-coat）。今早我正要下地，路上遇见一个与我同宗的亲戚，便是上屯（Upton）之狐狸（Fox）——他对我说，众人正被召集开一场门会。我于是折回家中，随手抄起一件兵器便赶来了。长老啊，我来问你：是怎样的消息，逼得你赶在大民众大会跟前召开这场议事会？这些消息我竟一无所知。」
 
 ===Original===
 Then stood up Iron-face the Alderman and said: “This is well asked, and soon shall ye be as wise as I am on this matter. Know ye, O men of Burgstead and the Dale, that we had not called this Gate-thing so hard on the Great Folk-mote had not great need been to look into troublous matters. Long have ye dwelt in peace, and it is years on years now since any foeman hath fallen on the Dale: but, as ye will bear in mind, last autumn were there ransackings in the Dale and amidst of the Shepherds after the manner of deeds of war; and it troubleth us that none can say who wrought these ill deeds. Next, but a little while agone, was Wood-grey, a valiant goodman of the Woodlanders, slain close to his own door by evil men. These men we took at first for mere gangrel felons and outcasts from their own folk: though there were some who spoke against that from the beginning.
@@ -4450,9 +4538,9 @@ Then stood up Iron-face the Alderman and said: “This is well asked, and soon s
 “But thirdly are new tidings again: for three days ago, while some of the folk were hunting peaceably in the Wildwood and thinking no evil, they were fallen upon of set purpose by a host of men-at-arms, and nought would serve but mere battle for dear life, so that many of our neighbours were hurt, and three slain outright; and now mark this, that those who there fell upon our folk were clad and armed even as the two felons that slew Wood-grey, and moreover were like them in aspect of body. Now stand forth Hall-face my son, and answer to my questions in a loud voice, so that all may hear thee.”
 
 ===Chinese===
-于是长老铁面（Iron-face）起身说道："这一问问得好；很快你们便要和我一样明白此事的来龙去脉了。堡镇与谷中的乡亲们，你们须知：若非为了稽查棘手之事、迫不得已，我们绝不会赶在大民众大会跟前召开这场门会。你们长久安居无事，自外敌入侵谷中以来，已不知过了多少岁月：然而你们定还记得，去秋堡谷与牧羊之民（the Shepherds）地面皆遭劫掠，所作所为一如战时行径；可恼的是，无人能说出这些恶事究为何人所为。其次，就在不久之前，林中汉子（the Woodlanders）里一名英勇的家主林灰（Wood-grey），竟在自家门前数步之处为恶人所杀。起初我们以为这些凶手不过是些流浪恶徒，是被本族逐出之人；虽说从一开始也有些人对此不以为然。
+于是长老铁面（Iron-face）起身说道：「这一问问得好；很快你们便要和我一样明白此事的来龙去脉了。堡镇与谷中的乡亲们，你们须知：若非为了稽查棘手之事、迫不得已，我们绝不会赶在大民众大会跟前召开这场门会。你们长久安居无事，自外敌入侵谷中以来，已不知过了多少岁月：然而你们定还记得，去秋堡谷与牧羊之民（the Shepherds）地面皆遭劫掠，所作所为一如战时行径；可恼的是，无人能说出这些恶事究为何人所为。其次，就在不久之前，林中汉子（the Woodlanders）里一名英勇的家主林灰（Wood-grey），竟在自家门前数步之处为恶人所杀。起初我们以为这些凶手不过是些流浪恶徒，是被本族逐出之人；虽说从一开始也有些人对此不以为然。
 
-"然而第三桩，又是新的消息：三日之前，有几位族人正在野林（the Wildwood）中安然围猎，并无歹意，却遭一伙武装之众蓄意袭击，除了舍命死战之外别无他法，结果许多邻里受伤，三人当场阵亡；你们且记着这一节——在那处袭击族人的家伙，其装束兵器与杀害林灰的两名恶徒如出一辙，而且体貌也和他们相似。我的儿子厅面，你站出来，大声回答我的问话，好叫众人都听得见。"
+「然而第三桩，又是新的消息：三日之前，有几位族人正在野林（the Wildwood）中安然围猎，并无歹意，却遭一伙武装之众蓄意袭击，除了舍命死战之外别无他法，结果许多邻里受伤，三人当场阵亡；你们且记着这一节——在那处袭击族人的恶徒，其装束兵器与杀害林灰的两名恶徒如出一辙，而且体貌也和他们相似。我的儿子厅面，你站出来，大声回答我的问话，好叫众人都听得见。」
 
 ===Original===
 So Hall-face stood forth, clad in gleaming war-gear, with an axe over his shoulder, and seemed a doughty warrior. And Iron-face said to him:
@@ -4476,31 +4564,32 @@ Hall-face said: “I deem that scarce one should have come back alive, had it no
 “Here then is the story, neighbours,” said the Alderman, “and ye may see thereby that if those slayers of Wood-grey were outcast, their band is a great one; but it seemeth rather that they were men of a folk whose craft it is to rob with the armed hand, and to slay the robbed; and that they are now gathering on our borders for war. Yet, moreover, they have foemen in the woods who should be fellows-in-arms of us. How sayest thou, Stone-face? Thou art old, and hast seen many wars in the Dale, and knowest the Wildwood to its innermost.”
 
 ===Chinese===
+
 于是厅面（Hall-face）应声而出，一身战甲锃亮，肩上扛着一柄斧头，看上去好一条英勇的汉子。铁面对他说道：
 
-"儿子，告诉我，你们在林中所遇、并擒回两个活口的那伙人，与在林灰家行凶的恶徒有多相像？"
+「儿子，告诉我，你们在林中所遇、并擒回两个活口的那伙人，与在林灰家行凶的恶徒有多相像？」
 
-厅面答道："就如同同一只豆荚里剥出来的豌豆一般相像；在我们眼中，林中所见那伙人，简直像是一个爹一个娘生出来的，彼此像得厉害。"
+厅面答道：「就如同同一只豆荚里剥出来的豌豆一般相像；在我们眼中，林中所见那伙人，简直像是一个爹一个娘生出来的，彼此像得厉害。」
 
-长老道："好。那么我再问你：据你估量，林中袭击你们的有多少人？"
+长老道：「好。那么我再问你：据你估量，林中袭击你们的有多少人？」
 
-厅面道："我们估摸着，纵然不到六十，也相差无几。"
+厅面道：「我们估摸着，纵然不到六十，也相差无几。」
 
-长老道："敌众我寡，悬殊甚大。你们又有多少人？"
+长老道：「敌众我寡，悬殊甚大。你们又有多少人？」
 
-厅面道："一十七人。"
+厅面道：「二十七人。」
 
-长老道："然而除却阵亡那三人之外，你们竟全都逃得了性命？"
+长老道：「然而除却阵亡那三人之外，你们竟全都逃得了性命？」
 
-厅面道："我想，若不是正当酣战之际传来一阵如狼嚎般的声响，怕是一个人也休想活着回来——那声响一起，敌人便转身逃窜；紧追在逃敌身后的，是几个身穿羊褐衣裳的高大汉子，他们追着逃敌一路砍杀，将他们砍倒在地。"
+厅面道：「我想，若不是正当酣战之际传来一阵如狼嚎般的声响，怕是一个人也休想活着回来——那声响一起，敌人便转身逃窜；紧追在逃敌身后的，是几个身穿羊褐衣裳的高大汉子，他们追着逃敌一路砍杀，将他们砍倒在地。」
 
-"诸位邻里，事情便是如此，"长老道，"由此可知，若是杀害林灰的凶手乃是被逐之徒，那么他们这一伙人数可不少；但看情形，他们更像是一个以持械劫掠为业、劫后害命的族类，如今正在我边境之上聚众图谋战事。再者，他们在林中尚有仇敌，那些人本该是我等的并肩战友。石面（Stone-face），你怎么看？你年事已高，谷中所历战事甚多，野林（the Wildwood）深处你也尽知根底。"
+「诸位邻里，事情便是如此，」长老道，「由此可知，若是杀害林灰的凶手乃是被逐之徒，那么他们这一伙人数可不少；但看情形，他们更像是一个以持械劫掠为业、劫后害命的族类，如今正在我边境之上聚众图谋战事。再者，他们在林中尚有仇敌，那些人本该是我等的并肩战友。石面（Stone-face），你怎么看？你年事已高，谷中所历战事甚多，野林（the Wildwood）深处你也尽知根底。」
 
 ===Original===
 “Alderman,” said Stone-face, “and ye neighbours of the Dale, maybe these foes whom ye have met are not of the race of man, but are trolls and wood-wights. Now if they be trolls it is ill, for then is the world growing worser, and the wood shall be right perilous for those who needs must fare therein. Yet if they be men it is a worse matter; for the trolls would not come out of the waste into the sunlight of the Dale. But these foes, if they be men, are lusting after our fair Dale to eat it up, and it is most like that they are gathering a huge host to fall upon us at home. Such things I have heard of when I was young, and the aspect of the evil men who overran the kindreds of old time, according to all tales and lays that I have heard, is even such as the aspect of those whom we have seen of late. As to those wolves who saved the neighbours and chased their foemen, there is one here who belike knoweth more of all this than we do, and that, O Alderman, is thy son whom I have fostered, Face-of-god to wit. Bid him answer to thy questioning, and tell us what he hath seen and heard of late; then shall we verily know the whole story as far as it can be known.”
 
 ===Chinese===
-石面道："长老，还有你们诸位谷中邻里：也许你们所遇的这些敌人，并非人类，而是山精巨怪（trolls）与林妖（wood-wights）。他们若是山精巨怪，那便不妙——因为这便意味着这世道愈来愈坏，那片林子对凡是不得不打那里经过的人都将凶险万分。然而他们若是人，事情就更糟；因为山精巨怪原不会走出荒原、闯入谷中这片阳光之地。但这些敌人若是人，便是觊觎我们这条美好的山谷、要将其吞噬干净，十之八九正在聚结一支大军，要打到我们家里来。我年少之时，便曾听闻此类事；据我所听过的所有传说与歌谣，古时那些倾覆各族宗族的恶人，其形貌正与我们近来所见之人一般无二。至于那群救下邻里、追杀敌人的'狼'，此地有一人，想必比我们谁都更知情——长老，那人便是你由我抚养长大的儿子，面神（Face-of-god）。你且叫他答你所问，把他近日的所见所闻讲与我们听；如此我们方能尽可知之限度，确知事情的全部本末。"
+石面道：「长老，还有你们诸位谷中邻里：也许你们所遇的这些敌人，并非人类，而是山精巨怪（trolls）与林妖（wood-wights）。他们若是山精巨怪，那便不妙——因为这便意味着这世道愈来愈坏，那片林子对凡是不得不打那里经过的人都将凶险万分。然而他们若是人，事情就更糟；因为山精巨怪原不会走出荒原、闯入谷中这片阳光之地。但这些敌人若是人，便是觊觎我们这条美好的山谷、要将其吞噬干净，十之八九正在聚结一支大军，要打到我们家里来。我年少之时，便曾听闻此类事；据我所听过的所有传说与歌谣，古时那些倾覆各族宗族的恶人，其形貌正与我们近来所见之人一般无二。至于那群救下邻里、追杀敌人的'狼'，此地有一人，想必比我们谁都更知情——长老，那人便是你由我抚养长大的儿子，面神（Face-of-god）。你且叫他答你所问，把他近日的所见所闻讲与我们听；如此我们方能尽可知之限度，确知事情的全部本末。」
 
 ===Original===
 Then men pressed round, and were eager to hear what Face-of-god would be saying. But or ever the Alderman could begin to question him, the throng was cloven by newcomers, and these were the men who had been sent to bring home the corpses of the Dusky Men: so they had cast loaded hooks into the Weltering Water, and had dragged up him whom Face-of-god had shoved into the eddy, and who had sunk like a stone just where he fell, and now they were bringing him on a bier along with him who had been slain a-land. They were set down in the place before the Alderman, and men who had not seen them before looked eagerly on them that they might behold the aspect of their foemen; and nought lovely were they to look on; for the drowned man was already bleached and swollen with the water, and the other, his face was all wryed and twisted with that spear-thrust in the mouth.
@@ -4524,21 +4613,21 @@ There was a murmur of joy at this word, since all men took these felons for dead
 ===Chinese===
 众人纷纷围拢上来，急欲听面神要说些什么。然而长老尚未及开口相问，人群便被新到之人从中劈开——来者正是受命去运回黝暗人（the Dusky Men）尸首的那几个汉子：他们将带坠的铁钩抛入翻滚河（the Weltering Water）之中，把被面神推入漩涡、就地如石般沉下去的那一个钩了上来，此时正用担架将他连同岸上被杀的另一个一同抬来。两具尸首被安放在长老面前那块空地上；未曾见过他们的众人争相围观，要看一看敌人的模样；那模样实在无可称善：那溺死之人已被水泡得浑身浮肿、面色惨白，另一个的脸则被嘴中那一矛戳得扭曲歪斜，不成样子。
 
-长老说道："我要问一问我的儿子面神。让他站出来！"
+长老说道：「我要问一问我的儿子面神。让他站出来！」
 
 说着，他冲面前的儿子愉快地笑了一笑——原来面神正站在他正前方；面神说道：
 
-"长老但问，我自当如实作答。"
+「长老但问，我自当如实作答。」
 
-铁面道："我儿，你且看看这两具尸首，告诉我——除却那两个在汉子镇（Carlstead）被杀的凶徒之外，你可曾见过此类人物？或者你可知道他们的族人是什么来历？"
+铁面道：「我儿，你且看看这两具尸首，告诉我——除却那两个在汉子镇（Carlstead）被杀的凶徒之外，你可曾见过此类人物？或者你可知道他们的族人是什么来历？」
 
-面神道："昨日我另见过六个与他们装束、体貌都相同之人，其中三个为我所杀——因为清晨时分我们与他们打了一场。"
+面神道：「昨日我另见过六个与他们装束、体貌都相同之人，其中三个为我所杀——因为清晨时分我们与他们打了一场。」
 
-此言一出，人群中发出一阵喜悦之声，因为众人都把这些恶徒当作死敌；铁面却问："你所说的'我们'，是指哪些人？"
+此言一出，人群中发出一阵喜悦之声，因为众人都把这些恶徒当作死敌；铁面却问：「你所说的'我们'，是指哪些人？」
 
-面神道："我，还有昨夜款留我过夜的那几位——另外那三个恶徒是他们杀的；或者不如说，是他们中的一名女子将那几个恶徒杀了的。"
+面神道：「我，还有昨夜款留我过夜的那几位——另外那三个恶徒是他们杀的；或者不如说，是他们中的一名女子将那几个恶徒杀了的。」
 
-长老道："好一位壮烈的女子！愿她那双手万事顺遂！可这些人究竟是什么人，又住在哪里？"
+长老道：「好一位壮烈的女子！愿她那双手万事顺遂！可这些人究竟是什么人，又住在哪里？」
 
 ===Original===
 Said Face-of-god: “As to what they are, they are of the kindred of the Gods and the Fathers, valiant men, and guest-cherishing: rich have they been, and now are poor: and their poverty cometh of these same felons, who mastered them by numbers not to be withstood. As to where they dwell: when I say the name of their dwelling-place men mock at me, as if I named some valley in the moon: yet came I to Burgdale thence in one day across the mountain-necks led by sure guides, and I tell thee that the name of their abode is Shadowy Vale.”
@@ -4552,15 +4641,15 @@ None answered for a while; but there was an old man who was sitting on the shaft
 “Yea,” said Iron-face, “thou art called the Fiddle, because of thy sweet speech and thy minstrelsy; whereof I mind me well in the time when I was young and thou no longer young.”
 
 ===Chinese===
-面神道："要说他们是什么人——他们乃是与众神、与列祖同宗的一族，皆为英勇之士，好客敬客：他们原本殷富，如今却贫困潦倒；其贫困之由，正出自这同一伙恶徒——那伙人凭着无可抵挡的人多势众，将他们征服。至于他们住在哪里：我说出他们所居之地的名字时，众人总要嗤笑于我，仿佛我说的是月亮上某条山谷似的；然而我确是被人引着、由可靠的向导带路，越过一道道山颈，一日之间便从彼处来到堡谷（Burgdale）的。我可以告诉你，他们所居之地，名唤幽谷（Shadowy Vale）。"
+面神道：「要说他们是什么人——他们乃是与众神、与列祖同宗的一族，皆为英勇之士，好客敬客：他们原本殷富，如今却贫困潦倒；其贫困之由，正出自这同一伙恶徒——那伙人凭着无可抵挡的人多势众，将他们征服。至于他们住在哪里：我说出他们所居之地的名字时，众人总要嗤笑于我，仿佛我说的是月亮上某条山谷似的；然而我确是被人引着、由可靠的向导带路，越过一道道山颈，一日之间便从彼处来到堡谷（Burgdale）的。我可以告诉你，他们所居之地，名唤幽谷（Shadowy Vale）。」
 
-铁面道："哦——在座可有人知道幽谷、知道它在何处？"
+铁面道：「哦——在座可有人知道幽谷、知道它在何处？」
 
 一时无人应答；唯有众人外围，有一老者正坐在一辆大车的车辕上，他听见这话，便问邻座长老方才说了什么，邻座照实相告。那老者便说道：
 
-"给我让个位子；对此我有一言要讲。"说着他便站起身来，挤到人群圈子前头，说道："长老，你认得我吧？"
+「给我让个位子；对此我有一言要讲。」说着他便站起身来，挤到人群圈子前头，说道：「长老，你认得我吧？」
 
-铁面道："认得，你被唤作提琴（the Fiddle），因你言辞温婉、又善于奏乐之故；这我还记得分明——那时我还年轻，你却已不年轻了。"
+铁面道：「认得，你被唤作提琴（the Fiddle），因你言辞温婉、又善于奏乐之故；这我还记得分明——那时我还年轻，你却已不年轻了。」
 
 ===Original===
 “So it is,” said the Fiddle. “Now hearken! When I was very young I heard of a vale lying far away across the mountain-necks; a vale where the sun shone never in winter and scantily in summer; for my sworn foster-brother, Fight-fain, a bold man and a great hunter, had happened upon it; and on a day in full midsummer he brought me thither; and even now I see the Vale before me as in a picture; a marvellous place, well grassed, treeless, narrow, betwixt great cliff-walls of black stone, with a green river running through it towards a yawning gap and a huge force. Amidst that Vale was a doom-ring of black stones, and nigh thereto a feast-hall well builded of the like stones, over whose door was carven the image of a wolf with red gaping jaws, and within it (for we entered into it) were stone benches on the dais. Thence we came away, and thither again we went in late autumn, and so dusk and cold it was at that season, that we knew not what to call it save the valley of deep shade. But its real name we never knew; for there was no man there to give us a name or tell us any tale thereof; but all was waste there; the wimbrel laughed across its water, the raven croaked from its crags, the eagle screamed over it, and the voices of its waters never ceased; and thus we left it. So the seasons passed, and we went thither no more: for Fight-fain died, and without him wandering over the waste was irksome to me; so never have I seen that valley again, or heard men tell thereof.
@@ -4568,9 +4657,10 @@ None answered for a while; but there was an old man who was sitting on the shaft
 “Now, neighbours, have I told you of a valley which seemeth to be Shadowy Vale; and this is true and no made-up story.”
 
 ===Chinese===
-提琴道："正是如此。你们且听着！我很小的时候，便听说过有一处山谷，远在重重山颈之外；那山谷冬天不见日光，夏天也光照稀少——因为我那立过誓的义兄弟战欢（Fight-fain），一个胆大包天、极其出色的猎人，曾偶然撞见此地；仲夏某日，他将我带到那里；时至今日，那条山谷仍如一幅画般展现在我眼前：那是一处奇境，牧草丰美、不生树木、地势狭长，夹在两道黑色巨石的崖壁之间，一条碧绿的河穿谷而过，朝一道豁开的山口与一挂巨大的瀑布（force）奔去。谷中正央有一圈以黑石砌成的判决环（the doom-ring），环旁有一座以同样的黑石筑成的宴厅，相当齐整；厅门之上刻着一头张开血红大口的狼像，厅内（我们曾走进去看过）高台之上设有石凳。我们离开那里，暮秋时节又再去了一趟——那时节谷中阴暗寒冷之极，我们除了把它叫做'深荫之谷'，再想不出别的名目。可它的真正名字，我们始终不得而知；因为那里杳无人迹，无人告诉我们它的名字，也无人讲它的故事；那里一切都是荒的；鹬鸟的笑声掠过水面上空，渡鸦在崖石间聒噪，苍鹰在头顶长啸，水流的声音无时或歇；我们便是如此离开那里的。岁月流转，我们再未去过：因为战欢死了，没有他相伴，独自跋涉荒原于我太觉劳顿——于是我从此再没见过那条山谷，也未曾听人谈起过它。
 
-"诸位邻里，我方才所讲这条山谷，想必便是幽谷了；句句实情，绝非编造。"
+提琴道：「正是如此。你们且听着！我很小的时候，便听说过有一处山谷，远在重重山颈之外；那山谷冬天不见日光，夏天也光照稀少——因为我那立过誓的养兄弟战欢（Fight-fain），一个胆大包天、极其出色的猎人，曾偶然撞见此地；仲夏某日，他将我带到那里；时至今日，那条山谷仍如一幅画般展现在我眼前：那是一处奇境，牧草丰美、不生树木、地势狭长，夹在两道黑色巨石的崖壁之间，一条碧绿的河穿谷而过，朝一道豁开的山口与一挂巨大的瀑布（force）奔去。谷中正央有一圈以黑石砌成的判决环（the doom-ring），环旁有一座以同样的黑石筑成的宴厅，相当齐整；厅门之上刻着一头张开血红大口的狼像，厅内（我们曾走进去看过）高台之上设有石凳。我们离开那里，暮秋时节又再去了一趟——那时节谷中阴暗寒冷之极，我们除了把它叫做'深荫之谷'，再想不出别的名目。可它的真正名字，我们始终不得而知；因为那里杳无人迹，无人告诉我们它的名字，也无人讲它的故事；那里一切都是荒的；鹬鸟的笑声掠过水面上空，渡鸦在崖石间聒噪，苍鹰在头顶长啸，水流的声音无时或歇；我们便是如此离开那里的。岁月流转，我们再未去过：因为战欢死了，没有他相伴，独自跋涉荒原于我太觉劳顿——于是我从此再没见过那条山谷，也未曾听人谈起过它。
+
+「诸位邻里，我方才所讲这条山谷，想必便是幽谷了；句句实情，绝非编造。」
 
 ===Original===
 The Alderman nodded kindly to him, and then said to Face-of-god: “Kinsman, is this word according with what thou knowest of Shadowy Vale?”
@@ -4582,13 +4672,13 @@ The Alderman nodded kindly to him, and then said to Face-of-god: “Kinsman, is 
 “Nay,” said Face-of-god, “they are not. How might they be many, dwelling in that narrow Vale amid the wastes? But they are valiant, both men and women, and strong and well-liking. Once they dwelt in a fair dale called Silverdale, the name whereof will be to you as a name in a lay; and there were they wealthy and happy. Then fell upon them this murderous Folk, whom they call the Dusky Men; and they fought and were overcome, and many of them were slain, and many enthralled, and the remnant of them escaped through the passes of the mountains and came back to dwell in Shadowy Vale, where their forefathers had dwelt long and long ago; and this overthrow befell them ten years agone. But now their old foemen have broken out from Silverdale and have taken to scouring the wood seeking prey; so they fall upon these Dusky Men as occasion serves, and slay them without pity, as if they were adders or evil dragons; and indeed they be worse. And these valiant men know for certain that their foemen are now of mind to fall upon this Dale and destroy it, as they have done with others nigher to them. And they will slay our men, and lie with our women against their will, and enthrall our children, and torment all those that lie under their hands till life shall be worse than death to them. Therefore, O Alderman and Wardens, and ye neighbours all, it behoveth you to take counsel what we shall do, and that speedily.”
 
 ===Chinese===
-长老对他和蔼地点了点头，转而向面神说道："我儿，他这话与你所知的幽谷，可相符否？"
+长老对他和蔼地点了点头，转而向面神说道：「我儿，他这话与你所知的幽谷，可相符否？」
 
-面神道："相符，处处相符；他给我画出了一幅幽谷之图。至于他说自己年少时那里原是一片荒芜，这一点也与我所知相合。因为那里曾有人烟，其后荒芜，如今又再有人烟。"
+面神道：「相符，处处相符；他给我画出了一幅幽谷之图。至于他说自己年少时那里原是一片荒芜，这一点也与我所知相合。因为那里曾有人烟，其后荒芜，如今又再有人烟。」
 
-长老道："那便再多讲讲那里的族人吧；他们人多吗？"
+长老道：「那便再多讲讲那里的族人吧；他们人多吗？」
 
-面神道："不多。住在那样一条夹于荒原之间的狭谷里，又怎会多呢？可他们不论男女，都英勇强壮、品貌端正。他们从前住在一处名叫银谷（Silverdale）的佳美山谷里——这名字在你们听来，将如歌谣中一个名字一般；他们在那里曾富足安乐。后来这一族嗜杀之民——他们唤作黝暗人——猝然降临；他们迎战了，却被击败，许多人为人所杀，许多人为人所奴，余下的人翻越山间诸隘口逃脱，回到幽谷居住下来——他们的远祖很久很久以前便曾居住于此；这一场倾覆，是在十年之前。如今他们昔日的大仇人自银谷破巢而出，四出林中搜寻猎物；他们便伺机袭杀这些黝暗人，毫不留情，如同屠戮蝮蛇、恶龙一般；其实这些人比蝮蛇恶龙更坏。这些壮士确知无疑：他们的大仇人如今正打定主意要来侵犯这条山谷、将其夷为平地，一如他们已在邻近各处所为。他们要杀尽我们的男丁，强污我们的妻女，奴役我们的孩童，折磨一切落入他们手中之人，直叫人觉得生不如死。因此，长老与众守事啊，还有诸位邻里，你们当赶紧计议我们日后所应为。"
+面神道：「不多。住在那样一条夹于荒原之间的狭谷里，又怎会多呢？可他们不论男女，都英勇强壮、品貌端正。他们从前住在一处名叫银谷（Silverdale）的佳美山谷里——这名字在你们听来，将如歌谣中一个名字一般；他们在那里曾富足安乐。后来这一族嗜杀之民——他们唤作黝暗人——猝然降临；他们迎战了，却被击败，许多人为人所杀，许多人为人所奴，余下的人翻越山间诸隘口逃脱，回到幽谷居住下来——他们的远祖很久很久以前便曾居住于此；这一场倾覆，是在十年之前。如今他们昔日的大仇人自银谷破巢而出，四出林中搜寻猎物；他们便伺机袭杀这些黝暗人，毫不留情，如同屠戮蝮蛇、恶龙一般；其实这些人比蝮蛇恶龙更坏。这些壮士确知无疑：他们的大仇人如今正打定主意要来侵犯这条山谷、将其夷为平地，一如他们已在邻近各处所为。他们要杀尽我们的男丁，强污我们的妻女，奴役我们的孩童，折磨一切落入他们手中之人，直叫人觉得生不如死。因此，长老与众守事啊，还有诸位邻里，你们当赶紧计议我们日后所应为。」
 
 ===Original===
 There was again a murmur, as of men nothing daunted, but intent on taking some way through the coming trouble. But no man said aught till the Alderman spake:
@@ -4604,13 +4694,13 @@ Said Iron-face: “Then mightest thou have told us of this tale before.”
 ===Chinese===
 人群中又起了一阵低语，像是众人并不畏惧，只一心要在将至的祸事中找出一条出路。却无人开口，直到长老说道：
 
-"儿子，你是何时初次撞见这壮士之族（Earl-folk）的？"
+「儿子，你是何时初次撞见这壮士之族（Earl-folk）的？」
 
-面神道："去年深秋。"
+面神道：「去年深秋。」
 
-铁面道："那么你本可以早些把此事告诉我们。"
+铁面道：「那么你本可以早些把此事告诉我们。」
 
-他儿子道："不错；可直到两天以前，这些事我还一无所知，或只略知一二。去年秋天我在林间游荡，在荒岭上一座松林边的棚屋里，偶然撞见这一族中的几个人；他们待我甚厚、热情留客，给我饮食与住处，邀我春日去幽谷一聚，到时我便可对他们知道更多。那正合我意；因为他们都是些明智而美好的人。但我当时对所见之人别无他想，只把他们当作因某些事被本族逐出之人——那些事或许不合法，却并非可耻——他们正等待时机重返家园，暂且随遇而安地过活。至于全族之事与其仇敌，我知道的并不比你们多，直到两天前我在幽谷与他们再度相遇。此外我想，不久你们便能在堡镇见到他们的首领，因为他有一言要带给我们。最后，依我之见，林中相助厅面及其同伙的那些羊褐衣人，无非就是这壮士之族（Earl-kin）中寻觅仇敌之人；因为他们确曾告诉我，他们在林中撞见一场战斗，并在战阵中斩杀了他们的仇敌。关于这些事，该让你们知道的，我都已讲完了。"
+他儿子道：「不错；可直到两天以前，这些事我还一无所知，或只略知一二。去年秋天我在林间游荡，在荒岭上一座松林边的棚屋里，偶然撞见这一族中的几个人；他们待我甚厚、热情留客，给我饮食与住处，邀我春日去幽谷一聚，到时我便可对他们知道更多。那正合我意；因为他们都是些明智而美好的人。但我当时对所见之人别无他想，只把他们当作因某些事被本族逐出之人——那些事或许不合法，却并非可耻——他们正等待时机重返家园，暂且随遇而安地过活。至于全族之事与其仇敌，我知道的并不比你们多，直到两天前我在幽谷与他们再度相遇。此外我想，不久你们便能在堡镇见到他们的首领，因为他有一言要带给我们。最后，依我之见，林中相助厅面及其同伙的那些羊褐衣人，无非就是这壮士之族（Earl-kin）中寻觅仇敌之人；因为他们确曾告诉我，他们在林中撞见一场战斗，并在战阵中斩杀了他们的仇敌。关于这些事，该让你们知道的，我都已讲完了。」
 
 ===Original===
 Again was there silence as Iron-face sat pondering a question for his son; then a goodman of the Upper Dale, Gritgarth to wit, spake and said:
@@ -4628,15 +4718,15 @@ Said Face-of-god: “Their fighting-men of full age may be five score; but besid
 ===Chinese===
 铁面坐着，暗暗盘算一个要问儿子的问题，众人又静下来；随后上谷一位家主——便是人称砾庭（Gritgarth）的那位——开口说道：
 
-"我的金鬃啊，你且说说这一族人有多少；我是说他们能上阵的壮丁。"
+「我的金鬃啊，你且说说这一族人有多少；我是说他们能上阵的壮丁。」
 
-铁面道："邻居问得好。"
+铁面道：「邻居问得好。」
 
-面神道："他们成年的壮丁，约莫一百之数；除此之外，还有大约四十至六十名女子愿意参战——任谁也拦不住；其中许多人在战场上比起男子毫不逊色，甚至不遑多让，因为她们弓箭射得极准。此外，还有足足二十名未满二十岁的少年，一旦有事，谁也拦不住他们上阵。"
+面神道：「他们成年的壮丁，约莫一百之数；除此之外，还有大约四十至六十名女子愿意参战——任谁也拦不住；其中许多人在战场上比起男子毫不逊色，甚至不遑多让，因为她们弓箭射得极准。此外，还有足足二十名未满二十岁的少年，一旦有事，谁也拦不住他们上阵。」
 
-长老道："这算不得一支大军；然而他们若是觉得战则损失无几、坐守则一无所获，便能在实现所愿之上走得甚远；尤其若是他们能将另一族人数更多、同样英勇之民拉入其事之中。不过，金鬃吾儿，他们既知你是何人，待你这么好，我并不奇怪。"
+长老道：「这算不得一支大军；然而他们若是觉得战则损失无几、坐守则一无所获，便能在实现所愿之上走得甚远；尤其若是他们能将另一族人数更多、同样英勇之民拉入其事之中。不过，金鬃吾儿，他们既知你是何人，待你这么好，我并不奇怪。」
 
-面神道："他们知道。"
+面神道：「他们知道。」
 
 ===Original===
 “Neighbours,” said the Alderman, “have ye any rede hereon, and aught to say to back your rede?”
@@ -4646,9 +4736,9 @@ Then spake the Fiddle: “As ye know and may see, I am now very old, and, as the
 When men heard his words they shouted for joy of them; for hatred of the Dusky Men who should so mar their happy life in the Dale was growing up in them, and the more that hatred waxed, the more waxed their love of those valiant ones.
 
 ===Chinese===
-长老道："诸位邻里，于此事你们可有良策？可有陈词以佐你们之策？"
+长老道：「诸位邻里，于此事你们可有良策？可有陈词以佐你们之策？」
 
-于是提琴说道："诸位所共见、所共知，我如今已十分老迈，俗话说的，不堪一战了：然而只要我能到得阵前——或是凭自家双腿，或是借某头四脚牲口的腿——我也要对这些世间大害挥上一击，哪怕只砍得一下也好。长老啊，依我之见，我们若不邀请幽谷这壮士之族与我们结盟并肩，共赴此役，那便是我们的失策。因为你想，他们无论多么人少，必定熟知我们敌人的路数、山间的诸隘口，以及越过荒原诸山颈与沼地最稳最近的道路；他们虽算不得一支大军，于我们却抵得上一支大军，是不是？"
+于是提琴说道：「诸位所共见、所共知，我如今已十分老迈，俗话说的，不堪一战了：然而只要我能到得阵前——或是凭自家双腿，或是借某头四脚牲口的腿——我也要对这些世间大害挥上一击，哪怕只砍得一下也好。长老啊，依我之见，我们若不邀请幽谷这壮士之族与我们结盟并肩，共赴此役，那便是我们的失策。因为你想，他们无论多么人少，必定熟知我们敌人的路数、山间的诸隘口，以及越过荒原诸山颈与沼地最稳最近的道路；他们虽算不得一支大军，于我们却抵得上一支大军，是不是？」
 
 众人闻言，欢呼称善；因为对那要将他们山谷中的安乐生活毁于一旦的黝暗人，众人心中正生出仇恨，而这仇恨愈盛，对那些壮士的爱戴也随之愈深。
 
@@ -4660,11 +4750,12 @@ Now Red-coat of Waterless spake again: he was a big man, both tall and broad, ru
 Men shouted again, and they said that Red-coat had spoken well. Then one after other the goodmen of the Dale came and gave their word for fellowship in arms with the Men of Shadowy Vale, if there were such as Face-of-god had said, which they doubted not; and amongst them that spake were Fox of Nethertown, and War-well, and Gritgarth, and Bearswain, and Warcliff, and Hart of Highcliff, and Worm of Willowholm, and Bullsbane, and Highneb of the Marsh: all these were stout men-at-arms and men of good counsel.
 
 ===Chinese===
+
 此时无水地之红衣又开口了：他身材魁梧，高大宽阔，脸膛红润、一头红发，约莫四十岁上下。他说道：
 
-"我们下谷这一带日子一向过得不错，丢了这样的日子，我们损失可不小。然而用奴役来换活命，这笔买卖可太亏了：我们从前日子过得太舒坦，可受不了那个。因此我说——开战吧！至于这些人，这些与面神交好之人，他们若是也有意与我们同仇敌忾，那我们若不把他们拉入伙，便是天大的蠢事——哪怕他们只有二十人，而非一百二十人。"
+「我们下谷这一带日子一向过得不错，丢了这样的日子，我们损失可不小。然而用奴役来换活命，这笔买卖可太亏了：我们从前日子过得太舒坦，可受不了那个。因此我说——开战吧！至于这些人，这些与面神交好之人，他们若是也有意与我们同仇敌忾，那我们若不把他们拉入伙，便是天大的蠢事——哪怕他们只有二十人，而非一百二十人。」
 
-众人再次欢呼，都说红衣说得好。于是谷中各位家主一个接一个上前，许下与幽谷之民并肩结盟的誓言——只消幽谷果有面神所言之人，而他们对此毫不怀疑；其中表态的，有下屯（Nethertown）之狐狸（Fox）、战泉（War-well）、砾庭（Gritgarth）、熊僮（Bearswain）、战崖（Warcliff）、高崖（Highcliff）之鹿（Hart）、柳洼（Willowholm）之蛟（Worm）、牛祸（Bullsbane）、沼地（the Marsh）之高喙（Highneb）：这些人个个都是剽悍的战兵，也是有识之士。
+众人再次欢呼，都说红衣说得好。于是谷中各位家主一个接一个上前，许下与幽谷之民并肩结盟的誓言——只消幽谷果有面神所言之人，而他们对此毫不怀疑；其中表态的，有下屯（Nethertown）之狐狸（Fox）、战井（War-well）、砾庭（Gritgarth）、熊僮（Bearswain）、战崖（Warcliff）、高崖（Highcliff）之鹿（Hart）、柳洼（Willowholm）之蛟（Worm）、牛祸（Bullsbane）、沼地（the Marsh）之高喙（Highneb）：这些人个个都是剽悍的战兵，也是有识之士。
 
 ===Original===
 Last of all the Alderman spake and said:
@@ -4684,17 +4775,17 @@ Short was their rede, for every man opened his mouth and cried out “Face-of-go
 ===Chinese===
 最后，长老开口说道：
 
-"至于这一战——倘若我们所闻句句属实，这一战我们非打不可；我对此并不怀疑。
+「至于这一战——倘若我们所闻句句属实，这一战我们非打不可；我对此并不怀疑。
 
-"既然如此，时机尚容得我们，我们便当如明智之人那样早作筹画。你们须知：谷民（the Dalesmen）征召起来，可领出兵甲齐备之壮丁八个长百（long hundreds），牧羊之民（the Shepherd-Folk）出四百，林中汉子（the Woodlanders）出两百——这可算得一支堂堂之师，只要调度得宜、统率有方。我如今是你们的长老、你们的裁断者（Doomster）；我也能和别人一样举剑挥砍，临阵之时我也自问不会退缩；但我自忖并非统兵列阵之才：因此你们若另举一位比我更通兵事的壮士作你们的战首（War-leader），乃是明智之举；待到大民众大会之上，各族各宗齐聚之时，众人若肯应承你们此番推举，便让他留任；若众人不允，便让他让位于另一个人。因为时日迫促。你们可愿这般推举？"
+「既然如此，时机尚容得我们，我们便当如明智之人那样早作筹画。你们须知：谷民（the Dalesmen）征召起来，可领出兵甲齐备之壮丁八个长百（long hundreds），牧羊之民（the Shepherd-Folk）出四百，林中汉子（the Woodlanders）出两百——这可算得一支堂堂之师，只要调度得宜、统率有方。我如今是你们的长老、你们的裁断者（Doomster）；我也能和别人一样举剑挥砍，临阵之时我也自问不会退缩；但我自忖并非统兵列阵之才：因此你们若另举一位比我更通兵事的壮士作你们的战首（War-leader），乃是明智之举；待到大民众大会之上，各族各宗齐聚之时，众人若肯应承你们此番推举，便让他留任；若众人不允，便让他让位于另一个人。因为时日迫促。你们可愿这般推举？」
 
-"愿意，愿意！"众人齐声呼道。
+「愿意，愿意！」众人齐声呼道。
 
-"好极了，邻里们，"长老道，"你们要推何人作战首？还须细细斟酌。"
+「好极了，邻里们，」长老道，「你们要推何人作战首？还须细细斟酌。」
 
-他们的计议短得很，因为人人张开嘴，同声高呼"面神！"长老于是说道：
+他们的计议短得很，因为人人张开嘴，同声高呼「面神！」长老于是说道：
 
-"此人年轻、未经考验；然而他虽与我如此亲近，我仍要说，你们选他乃是明智之举；因为他既手巧、又麻利；再者，此事之中，他所知道的胜过我们所有人加在一起。故此我现在宣布：在大民众大会召开之前，他是你们的战首。"
+「此人年轻、未经考验；然而他虽与我如此亲近，我仍要说，你们选他乃是明智之举；因为他既手巧、又麻利；再者，此事之中，他所知道的胜过我们所有人加在一起。故此我现在宣布：在大民众大会召开之前，他是你们的战首。」
 
 ===Original===
 Then all men shouted with great glee and clashed their weapons; but some few put their heads together and spake apart a little while, and then one of them, Red-coat of Waterless to wit, came forward and said: “Alderman, some of us deem it good that Stone-face, the old man wise in war and in the ways of the Wood, should be named as a counsellor to the War-leader; and Hall-face, a very brisk and strong young man, to be his right hand and sword-bearer.”
@@ -4710,17 +4801,18 @@ None spake save the Fiddle, who said: “Alderman and War-leader, one thing woul
 Then all shouted, “Yea, we will go, we will go!”
 
 ===Chinese===
-众人皆大欢喜，高声欢呼，兵器相击；但有少数几人交头接耳、在一旁私议了片刻，随后其中一人——便是无水地之红衣——上前说道："长老，我们几人以为：宜推举深谙战事与林中路数的老人石面，出任战首的参谋；再由极为利落强壮的年轻人厅面，作他的右臂与执剑官。"
 
-铁面道："很好。邻里们，你们意下如何？"众人也立即应承，长老便宣布石面与厅面为面神在此事中之辅佐。随后他说道：
+众人皆大欢喜，高声欢呼，兵器相击；但有少数几人交头接耳、在一旁私议了片刻，随后其中一人——便是无水地之红衣——上前说道：「长老，我们几人以为：宜推举深谙战事与林中路数的老人石面，出任战首的参谋；再由极为利落强壮的年轻人厅面，作他的右臂与执剑官。」
 
-"若有人对眼下立刻该做什么有话要说，最好现在当众说出来，免得日后窃窃私语、心怀怨怼。"
+铁面道：「很好。邻里们，你们意下如何？」众人也立即应承，长老便宣布石面与厅面为面神在此事中之辅佐。随后他说道：
 
-除提琴外无人开口。提琴说道："长老与战首先听我一言：假如这些敌人与我年少时传说中倾覆各族的那伙人有所瓜葛（因为我也和石面一样，清楚地记得那些关于他们的传说），那么坐守待敌便毫无益处。因为一旦他们聚成势头，冲将出来、淹没那些一向安乐的族人，那时便无可抵挡了——正如洪水漫过堤坝，以其浑浊的毁坏，将深绿的青草与春天的花蕾尽数淹没。因此我的主意是：尽早进入林中，四处搜寻这帮家伙，无论他们在何处游荡。面神，你以为如何？"
+「若有人对眼下立刻该做什么有话要说，最好现在当众说出来，免得日后窃窃私语、心怀怨怼。」
 
-面神道："我的主意和你一样；首先，我现在就号召一百名好汉，明晨天亮之时，全副武装到野湖径（Wildlake's Way）起点与我相会；我并委托我兄弟厅面，去召集其中最为合用之人。因为依我之见，目前我们每日都应扫荡林子，直至再得幽谷方面的消息——他们离敌人比我们更近。诸位邻里，你们可愿来赴约？"
+除提琴外无人开口。提琴说道：「长老与战首先听我一言：假如这些敌人与我年少时传说中倾覆各族的那伙人有所瓜葛（因为我也和石面一样，清楚地记得那些关于他们的传说），那么坐守待敌便毫无益处。因为一旦他们聚成势头，冲将出来、淹没那些一向安乐的族人，那时便无可抵挡了——正如洪水漫过堤坝，以其浑浊的毁坏，将深绿的青草与春天的花蕾尽数淹没。因此我的主意是：尽早进入林中，四处搜寻这伙人，无论他们在何处游荡。面神，你以为如何？」
 
-众人齐声呼道："愿意，我们去，我们去！"
+面神道：「我的主意和你一样；首先，我现在就号召一百名好汉，明晨天亮之时，全副武装到野湖径（Wildlake's Way）起点与我相会；我并委托我兄弟厅面，去召集其中最为合用之人。因为依我之见，目前我们每日都应扫荡林子，直至再得幽谷方面的消息——他们离敌人比我们更近。诸位邻里，你们可愿来赴约？」
+
+众人齐声呼道：「愿意，我们去，我们去！」
 
 ===Original===
 Said the Alderman: “Now have we made provision for the war in that which is nearest to our hands. Yet have we to deal with the matter of the fellowship with the Folk whom Face-of-god hath seen. This is a matter for thee, son, at least till the Great Folk-mote is holden. Tell me then, shall we send a messenger to Shadowy Vale to speak with this folk, or shall we abide the chieftain’s coming?”
@@ -4732,11 +4824,11 @@ Said the Alderman: “Now have we made provision for the war in that which is ne
 But no man came forward, and all men seemed well content and of good heart; and it was now well past noontide.
 
 ===Chinese===
-长老道："眼下手边最近的战事之备，我们已然安排妥当。然而与面神所见之族结盟一事，尚待料理。吾儿，此事至少在大民众大会召开之前，由你来主理。那么你且说，我们是该遣一名使者前往幽谷与此族接洽，还是在此等候他们的首领前来？"
+长老道：「眼下手边最近的战事之备，我们已然安排妥当。然而与面神所见之族结盟一事，尚待料理。吾儿，此事至少在大民众大会召开之前，由你来主理。那么你且说，我们是该遣一名使者前往幽谷与此族接洽，还是在此等候他们的首领前来？」
 
-面神道："依我之见，我们当等候他前来：一则，虽说我大可亲自领人前往那里，但我不信我能给旁人说清路径、叫他离了我便能寻到；二则，我既已成战首，家中多半也离不开我。再者，贵使到了幽谷，也很可能既见不着首领，也见不着他们最精锐的部下；因为他们追踪黝暗人，行踪无定，时在此处，时在彼处。"
+面神道：「依我之见，我们当等候他前来：一则，虽说我大可亲自领人前往那里，但我不信我能给旁人说清路径、叫他离了我便能寻到；二则，我既已成战首，家中多半也离不开我。再者，贵使到了幽谷，也很可能既见不着首领，也见不着他们最精锐的部下；因为他们追踪黝暗人，行踪无定，时在此处，时在彼处。」
 
-长老道："甚好，吾儿，便依你所言：此事日后确须拿到大民众大会之上再议。现在我再问一句：这场门会散会之前，可还有旁人有话要说、有策可献？"
+长老道：「甚好，吾儿，便依你所言：此事日后确须拿到大民众大会之上再议。现在我再问一句：这场门会散会之前，可还有旁人有话要说、有策可献？」
 
 却无一人上前；众人皆面露满意之色、心怀壮志；此时已过了正午许久。
 
@@ -4756,7 +4848,7 @@ Then she fell to speech in a voice which at first was somewhat hoarse and broken
 ===Chinese===
 随后她开口说话；起初声音有些嘶哑断续，说着说着便渐渐清朗，她说道：
 
-"堡谷的长老啊，你坐在那里！你的儿子面神可在近处，能不能听得见我说话？"
+「堡谷的长老啊，你坐在那里！你的儿子面神可在近处，能不能听得见我说话？」
 
 ===Original===
 But Iron-face wondered at her word, and said: “He is beside thee, as he should be.” For indeed Face-of-god was touching her, shoulder to shoulder. But she looked not to the right hand nor the left, but said:
@@ -4764,9 +4856,9 @@ But Iron-face wondered at her word, and said: “He is beside thee, as he should
 “Hearken, Iron-face! Chief of the House of the Face, Alderman of the Dale, and ye also, neighbours and goodmen of the Dale: I am a woman called the Bride, of the House of the Steer, and ye have heard that I have plighted my troth to Face-of-god to wed with him, to love him, and lie in his bed. But it is not so: we are not troth-plight; nor will I wed with him, nor any other, but will wend with you to the war, and play my part therein according to what might is in me; nor will I be worser than the wives of Shadowy Vale.”
 
 ===Chinese===
-铁面听了她这话甚是诧异，说道："他就在你身边，理当如此。"原来面神果真紧挨着她，肩并着肩。可她既不左顾、也不右盼，只是说道：
+铁面听了她这话甚是诧异，说道：「他就在你身边，理当如此。」原来面神果真紧挨着她，肩并着肩。可她既不左顾、也不右盼，只是说道：
 
-"铁面听好！面神之宅之长、本谷之长老，还有你们——谷中的诸位邻里、当家汉子们：我是一名女子，人称新娘，出于犍牛族；你们风闻我已将终身许给面神，要与他成婚、爱他、与他同床共枕。然而并非如此：我们并未互许婚约；我也不愿嫁他，更不愿嫁与任何他人——我只愿随你们一同出征，凭我胸中所有之力，在战阵中尽我一份职责；我绝不愿落于幽谷诸妇之后。"
+「铁面听好！面神之宅之长、本谷之长老，还有你们——谷中的诸位邻里、当家汉子们：我是一名女子，人称新娘，出于犍牛族；你们风闻我已将终身许给面神，要与他成婚、爱他、与他同床共枕。然而并非如此：我们并未互许婚约；我也不愿嫁他，更不愿嫁与任何他人——我只愿随你们一同出征，凭我胸中所有之力，在战阵中尽我一份职责；我绝不愿落于幽谷诸妇之后。」
 
 ===Original===
 Face-of-god heard her words with no change of countenance; but Iron-face reddened over all his face, and stared at her, and knit his brows and said:
@@ -4778,9 +4870,9 @@ Face-of-god heard her words with no change of countenance; but Iron-face reddene
 ===Chinese===
 面神听了她这番话，面不改色；铁面却涨红了整张脸，直瞪着她，皱起眉头，说道：
 
-"姑娘，这是说的什么话？我们做了什么对不起你的事？我待你岂不像父亲一般，疼爱你疼得不够么？我的儿子难道不英俊、不刚毅、不通武艺么？面神之宅与犍牛族通婚，难道不是历来就有的规矩么？这两族之中，还从未有过比你二人更出色的男子、更可爱的少女呢。那么我们到底做了什么？"
+「姑娘，这是说的什么话？我们做了什么对不起你的事？我待你岂不像父亲一般，疼爱你疼得不够么？我的儿子难道不英俊、不刚毅、不通武艺么？面神之宅与犍牛族通婚，难道不是历来就有的规矩么？这两族之中，还从未有过比你二人更出色的男子、更可爱的少女呢。那么我们到底做了什么？」
 
-"你们并未做过什么对不起我的事，"她说道，"你方才所说的句句属实；然而我仍不嫁给面神。"
+「你们并未做过什么对不起我的事，」她说道，「你方才所说的句句属实；然而我仍不嫁给面神。」
 
 ===Original===
 Yet fiercer waxed the face of the Alderman, and he said in a loud voice:
@@ -4792,9 +4884,9 @@ Yet fiercer waxed the face of the Alderman, and he said in a loud voice:
 ===Chinese===
 长老的面色却愈发严厉，他扬起声音说道：
 
-"倘若我告诉你，我要去同你犍牛族的亲族们说一声，那么无论你愿意不愿意，都须照我的吩咐去做——你又待如何？"
+「倘若我告诉你，我要去同你犍牛族的亲族们说一声，那么无论你愿意不愿意，都须照我的吩咐去做——你又待如何？」
 
-"你们又要怎样强迫我呢？"她说道，"谷中难道有锁人的奴隶么？还是你们要宣布我为逐徒？谁又会理睬？大不了我投奔幽谷去，做她们那号女战士便是。"
+「你们又要怎样强迫我呢？」她说道，「谷中难道有锁人的奴隶么？还是你们要宣布我为逐徒？谁又会理睬？大不了我投奔幽谷去，做她们那号女战士便是。」
 
 ===Original===
 Now was the Alderman’s face changing from red to white, and belike he forgat the Thing, and what he was doing there, and he cried out:
@@ -4808,11 +4900,11 @@ But never a word spake his son, but stood looking straight forward, cold and cal
 ===Chinese===
 此刻长老的面色由红转白，多半是把这场议事会、把自己身在何处都忘到脑后了，他叫喊道：
 
-"这是什么倒霉的日子啊，谁来帮帮我？面神你啊，你可有话说？你就让这女子一言不发地走掉么？你是中了什么邪？"
+「这是什么倒霉的日子啊，谁来帮帮我？面神你啊，你可有话说？你就让这女子一言不发地走掉么？你是中了什么邪？」
 
 可他的儿子半个字也不吐，只是直直地望向前方，神态冷淡平静。铁面便又转向新娘，放缓了声音说道：
 
-"姑娘啊，我曾唤作女儿的姑娘，到底出了什么事，你竟要离开我的儿子？你从前对他是何等温存多情——你的手总要去寻他的手，你的眼总在追随着他；他让你去哪儿你便去哪儿，他一唤你你便应声而到。究竟发生了什么，竟使你们将他抛开、从我们家中逃离？"
+「姑娘啊，我曾唤作女儿的姑娘，到底出了什么事，你竟要离开我的儿子？你从前对他是何等温存多情——你的手总要去寻他的手，你的眼总在追随着他；他让你去哪儿你便去哪儿，他一唤你你便应声而到。究竟发生了什么，竟使你们将他抛开、从我们家中逃离？」
 
 ===Original===
 She flushed red beneath her helm and said:
@@ -4820,9 +4912,10 @@ She flushed red beneath her helm and said:
 “There is war in the land, and I have seen it coming, and that things shall change around us. I have looked about me and seen men happy and women content, and children weary for mere mirth and joy. And I have thought, in a day, or two days or three, all this shall be changed, and the women shall be, some anxious and wearied with waiting, some casting all hope away; and the men, some shall come back to the garth no more, and some shall come back maimed and useless, and there shall be loss of friends and fellows, and mirth departed, and dull days and empty hours, and the children wandering about marvelling at the sorrow of the house. All this I saw before me, and grief and pain and wounding and death; and I said: Shall I be any better than the worst of the folk that loveth me? Nay, this shall never be; and since I have learned to be deft with mine hands in all the play of war, and that I am as strong as many a man, and as hardy-hearted as any, I will give myself to the Warrior and the God of the Face; and the battlefield shall be my home, and the after-grief of the fight my banquet and holiday, that I may bear the burden of my people, in the battle and out of it; and know every sorrow that the Dale hath; and cast aside as a grievous and ugly thing the bed of the warrior that the maiden desires, and the toying of lips and hands and soft words of desire, and all the joy that dwelleth in the Castle of Love and the Garden thereof; while the world outside is sick and sorry, and the fields lie waste and the harvest burneth. Even so have I sworn, even so will I do.”
 
 ===Chinese===
+
 她在头盔下红着脸说道：
 
-"这土地上要有战事了，我已看见它逼近，看见我们周遭的一切都将改变。我环顾四周，看见男人们欢欢喜喜、女人们心满意足，孩子们则一心只盼着点欢笑嬉闹。我又想：再过一日、两日、三日，这一切都要变样——女人们，有的要忧心如焚、为等候熬尽了气力，有的要把一切指望都抛个干净；男人们呢，有的再也回不到这庭院里来，有的虽回来了，却折手断脚、成了废人；失去的，是朋友、是伙伴；远去的，是欢笑；接踵而来的，是灰闷的日子、空荡荡的时辰；孩子们在屋里院外游荡着，睁大眼睛奇怪这家中为何如此愁惨。这一切都浮现在我眼前，还有哀伤、疼痛、创伤与死亡；我对自己说：难道我该比爱我那族中最不济的人还要不如么？不，绝不可如此；既然我已学会一双巧手娴于战阵的种种功夫，既然我的气力不亚于许多男子、胆气不输于任何人，我便要将自己献与武神与面之神；战场便是我的家，战后之哀痛便是我的宴席、我的节庆——好叫我能为我族人担起重任，在战阵之内如此，在战阵之外亦然；好叫我能尽知这条山谷所承受的每一种苦；好叫我能把少女心心念念的那张武士之榻，把唇齿、手指间的狎昵、那些甜软的爱欲之辞，把爱情之堡与其花园中所寄寓的一切欢愉，都当作可厌丑陋之物抛在一旁——而此时外面的世界正病苦不堪、田地荒废、庄稼焚毁。我已如此立誓，便当如此去做。"
+「这土地上要有战事了，我已看见它逼近，看见我们周遭的一切都将改变。我环顾四周，看见男人们欢欢喜喜、女人们心满意足，孩子们则一心只盼着点欢笑嬉闹。我又想：再过一日、两日、三日，这一切都要变样——女人们，有的要忧心如焚、为等候熬尽了气力，有的要把一切指望都抛个干净；男人们呢，有的再也回不到这庭院里来，有的虽回来了，却折手断脚、成了废人；失去的，是朋友、是伙伴；远去的，是欢笑；接踵而来的，是灰闷的日子、空荡荡的时光；孩子们在屋里院外游荡着，睁大眼睛奇怪这家中为何如此愁惨。这一切都浮现在我眼前，还有哀伤、疼痛、创伤与死亡；我对自己说：难道我该比爱我那族中最困苦的人过得更安逸么？不，绝不可如此；既然我已学会一双巧手娴于战阵的种种功夫，既然我的气力不亚于许多男子、胆气不输于任何人，我便要将自己献与武神与面之神；战场便是我的家，战后之哀痛便是我的宴席、我的节庆——好叫我能为我族人担起重任，在战阵之内如此，在战阵之外亦然；好叫我能尽知这条山谷所承受的每一种苦；好叫我能把少女心心念念的那张武士之榻，把唇齿、手指间的狎昵、那些甜软的爱欲之辞，把爱情之堡与其花园中所寄寓的一切欢愉，都当作可厌丑陋之物抛在一旁——而此时外面的世界正病苦不堪、田地荒废、庄稼焚毁。我已如此立誓，便当如此去做。」
 
 ===Original===
 Her eyes glittered and her cheek was flushed, and her voice was clear and ringing now; and when she ended there arose a murmur of praise from the men round about her. But Iron-face said coldly:
@@ -4836,11 +4929,11 @@ The light which the sweetness of speech had brought into her face had died out o
 ===Chinese===
 她双目炯炯、双颊飞红，嗓音此时也清越如铃；她话音刚落，周围众人便响起一阵称许的低语。铁面却冷冷地说道：
 
-"这话气魄不小；可我听不懂是什么意思。你若是要上阵、与那些汉子们一同厮杀（这事我倒不拦你，从前也常有此事，为人称道），那你为何不能与面神并肩同行、作为他许下婚约的未婚妻去呢？"
+「这话气魄不小；可我听不懂是什么意思。你若是要上阵、与那些汉子们一同厮杀（这事我倒不拦你，从前也常有此事，为人称道），那你为何不能与面神并肩同行、作为他许下婚约的未婚妻去呢？」
 
 那因言辞动人而浮上她面庞的光彩，此刻已经消逝；她面露疲色、神色无助，缓缓答道：
 
-"我不嫁面神，我只作为立誓于武神的战阵处女，出征沙场。"
+「我不嫁面神，我只作为立誓于武神的战阵处女，出征沙场。」
 
 ===Original===
 Then waxed Iron-face exceeding wroth, and he rose up before all men and cried loudly and fiercely:
@@ -4854,11 +4947,11 @@ And therewith he strode up to Face-of-god as though he had nought to do with the
 ===Chinese===
 铁面闻言勃然大怒，当着众人之面站起身来，厉声高叫：
 
-"此地必有什么谎言四下流传，如秋朝巷陌间的游丝一般缠绕着我们。"
+「此地必有什么谎言四下流传，如秋朝巷陌间的游丝一般缠绕着我们。」
 
 说着他便大步走到面神跟前，仿佛早已把议事会的事丢开不管；他立在儿子面前，冲他大吼——众人尽皆惊愕：
 
-"你！你做了什么，竟把这姑娘的心肠化作石头？是谁在和你一同设下诡计，要丢开这一门体面人家里的体面亲事——我们的儿郎历来都是与这族人通婚的！说，把事情讲出来！"
+「你！你做了什么，竟把这姑娘的心肠化作石头？是谁在和你一同设下诡计，要丢开这一门体面人家里的体面亲事——我们的儿郎历来都是与这族人通婚的！说，把事情讲出来！」
 
 ===Original===
 But Face-of-god held his peace and stood calm and proud before all men.
@@ -4872,7 +4965,7 @@ Then the blood mounted to Iron-face’s head, and he forgat folk and kindred and
 
 铁面此时气血上涌、直冲脑门，把宗族亲党、把将至的战事一概丢在脑后，厉声大吼，整个议事场都回荡着他怒气冲冲的字句：
 
-"你这个懦夫！我如今看清你了；做下这事的不是姑娘，正是你！如今你又逼她背上一副双重的重担，煽她出来替你说话，自己却站在一旁一声不吭，连她羞辱的一丝一毫也不肯替她担受！"
+「你这个懦夫！我如今看清你了；做下这事的不是姑娘，正是你！如今你又逼她背上一副双重的重担，煽她出来替你说话，自己却站在一旁一声不吭，连她羞辱的一丝一毫也不肯替她担受！」
 
 ===Original===
 But his son spake never a word, and Iron-face cried: “Out on thee! I know thee now, and why thou wouldest not to the Westland last winter. I am no fool; I know thee. Where hast thou hidden the stranger woman?”
@@ -4880,9 +4973,9 @@ But his son spake never a word, and Iron-face cried: “Out on thee! I know thee
 Therewith he drew forth his sword and hove it aloft as if to hew down Face-of-god, who spake not nor flinched nor raised a hand from his side. But the Bride threw herself in front of Gold-mane, while there arose an angry cry of “The Peace of the Holy Thing! Peace-breaking, peace-breaking!” and some cried, “For the War-leader, the War-leader!” and as men could for the press they drew forth their swords, and there was tumult and noise all over the Thingstead.
 
 ===Chinese===
-他的儿子仍一言不发，铁面叫道："不要脸的东西！我如今识得你了，也识得你去冬为何不肯往西土去。我不是傻子；我看穿你了。你把那个外乡女人藏在哪里了？"
+他的儿子仍一言不发，铁面叫道：「不要脸的东西！我如今识得你了，也识得你去冬为何不肯往西土去。我不是傻子；我看穿你了。你把那个外乡女人藏在哪里了？」
 
-说罢他拔剑出鞘，高高举过头顶，似要一剑劈下面神来；面神却既不说话、也不躲闪、更不动垂于身侧之手。新娘却一个箭步扑到金鬃身前护住他——这时人丛中响起一片怒喝："神圣议事会之安宁！破坏安宁！破坏安宁！"又有人喊："护战首！护战首！"众人挤作一团，能抽出剑的都抽了出来，整个议事场一片纷乱喧嚣。
+说罢他拔剑出鞘，高高举过头顶，似要一剑劈下面神来；面神却既不说话、也不躲闪、更不动垂于身侧之手。新娘却一个箭步扑到金鬃身前护住他——这时人丛中响起一片怒喝：「神圣议事会之安宁！破坏安宁！破坏安宁！」又有人喊：「护战首！护战首！」众人挤作一团，能抽出剑的都抽了出来，整个议事场一片纷乱喧嚣。
 
 ===Original===
 But Stone-face caught hold of the Alderman’s right arm and dragged down the sword, and the big carle, Red-coat of Waterless, came up behind him and cast his arms about his middle and drew him back; and presently he looked around him, and slowly sheathed his sword, and went back to his place and sat him down; and in a little while the noise abated and swords were sheathed, and men waxed quiet again, and the Alderman arose and said in a loud voice, but in the wonted way of the head man of the Thing:
@@ -4892,7 +4985,7 @@ But Stone-face caught hold of the Alderman’s right arm and dragged down the sw
 ===Chinese===
 石面抢上前一把抓住长老的右臂，将他持剑的手按了下去；那魁梧的汉子、无水地之红衣，又从背后上前来，双臂抱住他的腰，将他往后拽；过了一会儿，他环顾四周，缓缓收剑入鞘，回到自己位子上坐下；不多时，喧嚣渐息，宝剑尽皆归鞘，众人也复归安静。长老这才起身，以议事主持人惯有的口吻朗朗说道：
 
-"神圣议事会中刚才起了风波；一个暴性之人搅扰了它，并拔剑指向邻里；诸位邻里可愿将此事的裁断之权交与长老？"
+「神圣议事会中刚才起了风波；一个暴性之人搅扰了它，并拔剑指向邻里；诸位邻里可愿将此事的裁断之权交与长老？」
 
 ===Original===
 Now all knew Iron-face, and they cried out, “That will we.” So he spake again:
@@ -4902,9 +4995,9 @@ Now all knew Iron-face, and they cried out, “That will we.” So he spake agai
 Then the cry went up and men yeasaid his doom, and all said that it was well and fairly doomed; and Iron-face sat still.
 
 ===Chinese===
-众人皆认得铁面，便齐声呼道："我们愿意。"他便又说道：
+众人皆认得铁面，便齐声呼道：「我们愿意。」他便又说道：
 
-"我判此搅扰神圣议事会安宁之人缴纳罚金——具体而言，是族中成年自由民正规血金的双倍。"
+「我判此搅扰神圣议事会安宁之人缴纳罚金——具体而言，是族中成年自由民正规血金的双倍。」
 
 一阵呼喝响起，众人应承他的判决，都说此判判得公允得当；铁面依旧坐着不语。
 
@@ -4916,7 +5009,7 @@ But Stone-face stood forth and said:
 ===Chinese===
 这时石面站出来，说道：
 
-"方才空中有许多狂言妄语；梦境也竟成了形，闯入我们中间，对我们施了迷魂法，使得朋友亲党竟相争吵。依我之见，这都是那几个恶徒的妖术作祟——他们虽已死了，仍在对我等施咒。不如把这几个恶徒扔进死潭（the Death Tarn）里去，然后我们也好着手办正事；因为要做的事还多得很。"
+「方才空中有许多狂言妄语；梦境也竟成了形，闯入我们中间，对我们施了迷魂法，使得朋友亲党竟相争吵。依我之见，这都是那几个恶徒的妖术作祟——他们虽已死了，仍在对我等施咒。不如把这几个恶徒扔进死潭（the Death Tarn）里去，然后我们也好着手办正事；因为要做的事还多得很。」
 
 ===Original===
 All men yeasaid that; and Fork-beard of Lea went with those who had borne the corpses thither to cast them into the black pool.
@@ -4932,13 +5025,14 @@ But the Fiddle spake and said:
 ===Chinese===
 提琴却开口说道：
 
-"石面所言极是。长老啊，你已不再年轻；可我年纪更大，足够做你的父亲了；所以我来给你出一个主意，道这么一句话：你的儿子面神，绝非说谎之人、懦怯之徒、行骗之辈；他是个年轻人，仪表极为出众，谈吐可亲、心地温厚——因此世间少有女子见了他的容貌、听了他说话，而不盼他垂怜相待的；这样的男子，总会有些事落在他身上。况且他如今已成了我们的首领，双手娴于战阵，依我看，统兵之才也是稳健细密的；因此我们少不得他，少不得他的勇气与他的将略。故而莫要拿他像犯了不可饶恕之罪那样对他发作——无论他到底做下了什么，我们所不知的事情——他前头的日子还长着呢，多半我们往后还要为他日后的诸多功劳而谢他。至于那位姑娘，她又美又慧。她心中有一桩愁苦，我们自以为知道那是什么。然而她说自己要为族人的哀愁挑起担子时，并未说谎；她确会如此去做；而且由不得她愿与不愿，这事反倒能医治她自家的心病。因为明日又是崭新的一天。所以你若依我的主意，便莫要去干预这二人之间的事，只要记着我们手头要做的事还很多、战事已经压到我们头上便是。等那战事一了，我们回过身来彼此打量，便会发觉彼此都已不再是原先那副模样了；那时，原本难以宽恕之事，将随之淡忘；而仍记在心上的，也将易于宽恕了。"
+「石面所言极是。长老啊，你已不再年轻；可我年纪更大，足够做你的父亲了；所以我来给你出一个主意，道这么一句话：你的儿子面神，绝非说谎之人、懦怯之徒、行骗之辈；他是个年轻人，仪表极为出众，谈吐可亲、心地温厚——因此世间少有女子见了他的容貌、听了他说话，而不盼他垂怜相待的；这样的男子，总会有些事落在他身上。况且他如今已成了我们的首领，双手娴于战阵，依我看，统兵之才也是稳健细密的；因此我们少不得他，少不得他的勇气与他的将略。故而莫要拿他像犯了不可饶恕之罪那样对他发作——无论他到底做下了什么，我们所不知的事情——他前头的日子还长着呢，多半我们往后还要为他日后的诸多功劳而谢他。至于那位姑娘，她又美又慧。她心中有一桩愁苦，我们自以为知道那是什么。然而她说自己要为族人的哀愁挑起担子时，并未说谎；她确会如此去做；而且由不得她愿与不愿，这事反倒能医治她自家的心病。因为明日又是崭新的一天。所以你若依我的主意，便莫要去干预这二人之间的事，只要记着我们手头要做的事还很多、战事已经压到我们头上便是。等那战事一了，我们回过身来彼此打量，便会发觉彼此都已不再是原先那副模样了；那时，原本难以宽恕之事，将随之淡忘；而仍记在心上的，也将易于宽恕了。」
 
 ===Original===
 So he spake; and Iron-face sat still and put his left hand to his beard as one who pondereth; but the Bride looked in the face of the old man the Fiddle, and then she turned and looked at Gold-mane, and her face softened, and she stood before the Alderman, and bent down before him and held out both her hands to him the palms upward. Then she said: “Thou hast been wroth with me, and I marvel not; for thy hope, and the hope which we all had, hath deceived thee. But kind indeed hast thou been to me ere now: therefore I pray thee take it not amiss if I call to thy mind the oath which thou swearedst on the Holy Boar last Yule, that thou wouldst not gainsay the prayer of any man if thou couldest perform it; therefore I bid thee naysay not mine: and that is, that thou wilt ask me no more about this matter, but wilt suffer me to fare afield like any swain of the Dale, and to deal so with my folk that they shall not hinder me. Also I pray thee that thou wilt put no shame upon Face-of-god my playmate and my kinsman, nor show thine anger to him openly, even if for a little while thy love for him be abated. No more than this will I ask of thee.”
 
 ===Chinese===
-提琴说完；铁面依旧坐着，左手抚着胡须，似在沉思；新娘则望着提琴老人那张脸，又回过头去看了一眼金鬃，神色为之柔和；她走到长老面前，向他屈身行礼，双手手心向上向他伸出。然后说道："你方才为我动了怒，我也不觉奇怪；因为你那份指望——也是我们大家共同的指望——把你骗了。但你从前待我确实是好的：所以我求你不要见怪，容我把你去岁岁末冬至节对着圣猪所发的那一誓提醒你一句——你曾立誓，但凡能做到，决不驳回任何人的请求；故此我也求你不要驳回我这一求：只求你不再向我追问此事，容我如同谷中任何一个少年郎那样出征沙场，并容我把家中之事料理得让他们不来阻我。再求你一件事：不要使我的玩伴、我的亲人面神蒙羞，也不要把你的怒气公开向他发作——哪怕你对他的慈爱暂时减了一些，也请如此。我所求于你的，仅此而已。"
+
+提琴说完；铁面依旧坐着，左手抚着胡须，似在沉思；新娘则望着提琴老人那张脸，又回过头去看了一眼金鬃，神色为之柔和；她走到长老面前，向他屈身行礼，双手手心向上向他伸出。然后说道：「你方才为我动了怒，我也不觉奇怪；因为你那份指望——也是我们大家共同的指望——把你骗了。但你从前待我确实是好的：所以我求你不要见怪，容我把你去岁岁末冬至节对着圣猪所发的那一誓提醒你一句——你曾立誓，但凡能做到，决不驳回任何人的请求；故此我也求你不要驳回我这一求：只求你不再向我追问此事，容我如同谷中任何一个少年郎那样出征沙场，并请你出面与我族人周旋，叫他们莫要阻拦我。再求你一件事：不要使我的玩伴、我的亲人面神蒙羞，也不要把你的怒气公开向他发作——哪怕你对他的慈爱暂时减了一些，也请如此。我所求于你的，仅此而已。」
 
 ===Original===
 All men who heard her were moved to the heart by her kindness and the sweetness of her voice, which was like to the robin singing suddenly on a frosty morning of early winter. But as for Gold-mane, his heart was smitten sorely by it, and her sorrow and her friendliness grieved him out of measure.
@@ -4954,7 +5048,7 @@ But Iron-face answered after a little while, speaking slowly and hoarsely, and w
 ===Chinese===
 过了一会儿，铁面才回答；他说话又慢又哑，身上还黏着一种方才动了怒、又急急把怒气卸下之人所有的羞惭。他说道：
 
-"就这样吧，我的女儿。我不愿自食其誓；你所求我的，也不算过分。然而我诚愿今日仍是昨日，或者许多日子早已悄然流去。"
+「就这样吧，我的女儿。我不愿自食其誓；你所求我的，也不算过分。然而我诚愿今日仍是昨日，或者许多日子早已悄然流去。」
 
 ===Original===
 Then he stood up and cried in a loud voice over the throng:
@@ -4966,7 +5060,7 @@ Then all men shouted and clashed their weapons, and so sundered, and went about 
 ===Chinese===
 随后他站起身来，朝着众人高声呼道：
 
-"谁都别忘了点兵之期；各自整装待命，等候守事上门来传。所有人均须听从战首面神之命，不得迟疑、不得延误。至于那破会之人的罚金，将奉于大民众大会上神之祭坛之上。议事会就此散了。"
+「谁都别忘了点兵之期；各自整装待命，等候守事上门来传。所有人均须听从战首面神之命，不得迟疑、不得延误。至于那破会之人的罚金，将奉于大民众大会上神之祭坛之上。议事会就此散了。」
 
 众人便齐声欢呼，兵器相击，随即便各自散去，料理自家的事务。
 
@@ -4986,7 +5080,8 @@ So wore the day through afternoon to even and night.
 Next morning tryst was held faithfully, and an hundred and a half were gathered together on Wildlake’s Way; and Face-of-god ordered them into three companies. He made Hall-face leader over the first one, and bade him hold on his way northward, and then to make for Boars-bait and see if he should meet with anything thereabout where the battle had been. Red-coat of Waterless he made captain of the second band; and he had it in charge to wend eastward along the edge of the Dale, and not to go deep into the wood, but to go as far as he might within the time appointed, toward the Mountains. Furthermore, he bade both Hall-face and Red-coat to bring their bands back to Wildlake’s Way by the morrow at sunset, where other goodmen should be come to take the places of their men; and then if he and his company were back again, he would bid them further what to do; but if not, as seemed likely, then Hall-face’s band to go west toward the Shepherd country half a day’s journey, and so back, and Red-coat’s east along the Dale’s lip again for the like time, and then back, so that there might be a constant watch and ward of the Dale kept against the Felons.
 
 ===Chinese===
-次日清晨，众人依约准时赴会，共一百五十人齐聚于野湖径（Wildlake's Way）之上；面神（Face-of-god）将他们编作三队。他命厅面（Hall-face）统领第一队，嘱咐他一路北行，再转向野猪饵（Boars-bait），到前番交战之地附近查看有无动静。他又任无水地（Waterless）的红衣（Red-coat）为第二队之长，令其沿谷之边缘东行，不必深入林中，唯于限定之时辰内、朝群山方向尽可能探进。此外，面神又嘱咐厅面与红衣二人，须于次日日落之前率队返回野湖径，届时自有别家好汉前来接替其部下；若他与其本队已归，再行吩咐下一步行止；若未归——此事看来极有可能——则厅面之队往西朝牧羊之民之地行半日之程再折返，红衣之队则再沿谷之口缘东行同样时辰再折返，如此轮番往来，使谷中常有守望，以防恶徒（the Felons）来犯。
+
+次日清晨，众人依约准时赴会，共一百五十人齐聚于野湖径（Wildlake's Way）之上；面神（Face-of-god）将他们编作三队。他命厅面（Hall-face）统领第一队，嘱咐他一路北行，再转向野猪饵（Boars-bait），到前番交战之地附近查看有无动静。他又任无水地（Waterless）的红衣（Red-coat）为第二队之长，令其沿谷之边缘东行，不必深入林中，唯于限定之时日内、朝群山方向尽可能探进。此外，面神又嘱咐厅面与红衣二人，须于次日日落之前率队返回野湖径，届时自有别家好汉前来接替其部下；若他与其本队已归，再行吩咐下一步行止；若未归——此事看来极有可能——则厅面之队往西朝牧羊之民之地行半日之程再折返，红衣之队则再沿谷之口缘东行同样时日再折返，如此轮番往来，使谷中常有守望，以防恶徒（the Felons）来犯。
 
 ===Original===
 All being ordered Gold-mane led his own company northeast through the thick wood, thinking that he might so fare as to come nigh to Silverdale, or at least to hear tidings thereof. This intent he told to Stone-face, but the old man shook his head and said:
@@ -4996,11 +5091,12 @@ All being ordered Gold-mane led his own company northeast through the thick wood
 And the old carle was joyous and proud to be on this adventure, and said, that it was good indeed that his foster-son had with him a man well stricken in years, who had both seen many things, and learned many, and had good rede to give to valiant men.
 
 ===Chinese===
+
 一切部署既定，金鬃（Gold-mane，即面神）便率自家那一队穿过密林朝东北而去，心下盘算：如此行去，或可逼近银谷（Silverdale），至少也能探得些银谷的消息。他把此意告知石面（Stone-face），老汉却摇头说道：
 
-“这事若能办到，自然甚好；然而活人活着下黄泉，又全须全尾地回来讲说一番，却不是人人都能做得的。话虽如此，你往哪里带，我便往哪里跟，纵然必死之祸埋伏于前，也在所不辞。”
+「这事若能办到，自然甚好；然而活人活着下黄泉，又全须全尾地回来讲说一番，却不是人人都能做得的。话虽如此，你往哪里带，我便往哪里跟，纵然必死之祸埋伏于前，也在所不辞。」
 
-这老汉以此番历险为乐、为荣，说道：他的义孙身边带着一个年事已长之人，实在是一桩好事——这老人既见过许多世面，又学过许多本事，正可为勇士们进上一言良策。
+这老汉以此番历险为乐、为荣，说道：他的养子身边带着一个年事已长之人，实在是一桩好事——这老人既见过许多世面，又学过许多本事，正可为勇士们进上一言良策。
 
 ===Original===
 So they went on their ways, and fared very warily when they were gotten beyond those parts of the wood which they knew well. By this time they were strung out in a long line; and they noted their road carefully, blazing the trees on either side when there were trees, and piling up little stone-heaps where the trees failed them. For Stone-face said that oft it befell men amidst the thicket and the waste to be misled by wights that begrudged men their lives, so that they went round and round in a ring which they might not depart from till they died; and no man doubted his word herein.
@@ -5022,9 +5118,10 @@ On the morrow they arose betimes, and broke their fast and went their ways till 
 At last, about four hours after noon, when they were going less warily, because they had hitherto come across nothing to hinder them, rising over the brow of a somewhat steep ridge, they saw down in the valley below them a half score of men sitting by the brook-side eating and drinking, their weapons lying beside them, and along with them stood a woman with her hands tied behind her back.
 
 ===Chinese===
+
 次日众人早早起身，用过朝食便启程，直行到正午：此时林木已稍见稀疏，矮柞与梣树之间几乎再无下木矮丛——这两种树几乎是此地仅见之树：地面也起伏不平，处处乱石，他们穿进穿出一道道粗陋的小谷，这些小谷大多有一条溪水自其中向西、向西南流去；这时面神引部众略略偏向东方；此后好一段时辰，他们仍未遇见一人。
 
-末了，午后约莫四个钟点，因一路并无阻拦、众人戒备渐松之际，他们攀上一道稍陡山脊之巅，忽见下方谷中溪畔有十来个人坐着饮食，兵器都搁在身旁，其中还立着一个妇人，双手被反缚于后。
+末了，午后约莫四个小时，因一路并无阻拦、众人戒备渐松之际，他们攀上一道稍陡山脊之巅，忽见下方谷中溪畔有十来个人坐着饮食，兵器都搁在身旁，其中还立着一个妇人，双手被反缚于后。
 
 ===Original===
 They saw at once that these men were of the Felons, so they that had their bows bent, loosed at them without more ado, while the others ran in upon them with sword and spear. The felons leapt up and ran scattering down the dale, such of them as were not smitten by the shafts; but he who was nighest to the woman, ere he ran, turned and caught up a sword from the ground and thrust it through her, and the next moment fell across the brook with an arrow in his back.
@@ -5032,7 +5129,8 @@ They saw at once that these men were of the Felons, so they that had their bows 
 No one of the felons was nimble enough to escape from the fleet-foot hunters of Burgdale, and they were all slain there to the number of eleven.
 
 ===Chinese===
-众人一看便知这些人乃恶徒之流，于是弯弓在手者不及多想便放箭，余下的人挺剑举矛直扑上去。那些恶徒纵身跃起，未被箭中所中者四散奔逃下谷；然而离那妇人最近的一个，临逃之前，却回身从地上抄起一柄剑，一剑将那妇人刺穿，随即背上一箭，扑倒在溪对岸。
+
+众人一看便知这些人乃恶徒之流，于是弯弓在手者不及多想便放箭，余下的人挺剑举矛直扑上去。那些恶徒纵身跃起，未被箭所中者四散奔逃下谷；然而离那妇人最近的一个，临逃之前，却回身从地上抄起一柄剑，一剑将那妇人刺穿，随即背上一箭，扑倒在溪对岸。
 
 恶徒中无一矫捷得能逃脱堡谷（Burgdale）健步猎手之追击，尽被诛于此处，共计十一人。
 
@@ -5072,7 +5170,7 @@ The man put forth his hands towards him as if praying him to forbear casting, an
 Then Face-of-god looked on him with friendly eyes and said:
 
 ===Chinese===
-面神便开口对他道：“过来，林中人！我们不会加害于你，只是要与你攀谈几句：你要逃也是逃不掉的，我那边空谷里正埋伏着最上乘的弓手。”
+面神便开口对他道：「过来，林中人！我们不会加害于你，只是要与你攀谈几句：你要逃也是逃不掉的，我那边空谷里正埋伏着最上乘的弓手。」
 
 那人向他伸出双手，似在求他莫要投矛，又定定地打量他一番，这才浑身滴水地从水中走出来，似乎并不怎么害怕；只见他俯身拾起所捕的鳟鱼，把最后一条穿过鳃串到一根柔柳条上——其余几条已串在上头——朝面神走来：面神看出这是个三十来岁、相貌堂堂的汉子。
 
@@ -5088,13 +5186,13 @@ He answered in the speech of the kindreds with the hoarse voice of a much weathe
 “Yet may’st thou bewray us,” said Face-of-god. “What man art thou?”
 
 ===Chinese===
-“你是仇敌？还是肯助我们一臂之力？”
+「你是仇敌？还是肯助我们一臂之力？」
 
 那人用诸宗族之语答道，嗓音粗哑，是一副饱经风霜之人的嗓门：
 
-“大人请看，我赤身裸体，手无寸铁。”
+「大人请看，我赤身裸体，手无寸铁。」
 
-“那你也可能出卖我们，”面神道，“你是什么人？”
+「那你也可能出卖我们，」面神道，「你是什么人？」
 
 ===Original===
 Said the man: “I am the runaway thrall of evil men; I have fled from Rosedale and the Dusky Men. Hast thou the heart to hurt me?”
@@ -5106,13 +5204,13 @@ The man knit his brows and said: “Yea, if ye will give me your word not to suf
 Said Face-of-god: “We are of Burgdale; and I will swear to thee on the edge of the sword that thou shalt not fall alive into the hands of the Dusky Men.”
 
 ===Chinese===
-那人道：“我是恶人的逃奴，是从玫瑰谷（Rosedale）和黝暗人那里逃出来的。你忍心害我么？”
+那人道：「我是恶人的逃奴，是从玫瑰谷（Rosedale）和黝暗人那里逃出来的。你忍心害我么？」
 
-面神道：“我们正是黝暗人的仇敌；你可愿助我们对付他们？”
+面神道：「我们正是黝暗人的仇敌；你可愿助我们对付他们？」
 
-那人皱眉道：“愿意，只要你们肯立誓，不让我活着落入他们之手。不过你们是何处人，胆敢如此？”
+那人皱眉道：「愿意，只要你们肯立誓，不让我活着落入他们之手。不过你们是何处人，胆敢如此？」
 
-面神道：“我们是堡谷之人；我愿以剑刃向你立誓——你绝不会活着落入黝暗人之手。”
+面神道：「我们是堡谷之人；我愿以剑刃向你立誓——你绝不会活着落入黝暗人之手。」
 
 ===Original===
 “Of Burgdale have I heard,” said the man; “and in sooth thou seemest not such a man as would bewray a hapless man. But now had I best bring you to some lurking-place where ye shall not be easily found of these devils, who now ofttimes scour the woods hereabout.”
@@ -5124,13 +5222,13 @@ So the man went side by side with him towards their lair, and as they went Gold-
 Then the man turned on him and said somewhat fiercely: “Said I not that I had been a thrall of the Dusky Men? how then should I have escaped tormenting and scourging, if I had been with them for but three days?”
 
 ===Chinese===
-那人道：“堡谷之名我曾听闻；你瞧着也不像会出卖苦命人的那种人。不过眼下我最好领你们到一个藏身之处，叫这些魔鬼不易寻获——他们如今常常在这一带林中巡查。”
+那人道：「堡谷之名我曾听闻；你瞧着也不像会出卖苦命人的那种人。不过眼下我最好领你们到一个藏身之处，叫这些魔鬼不易寻获——他们如今常常在这一带林中巡查。」
 
-面神道：“且先去见见我的伙伴；你若以为我们确需藏匿，那也好。”
+面神道：「且先去见见我的伙伴；你若以为我们确需藏匿，那也好。」
 
-于是那人与他并肩朝众人藏身处走去。一路行去，金鬃留意到他腰背之上伤痕累累，便道：“可怜人，你被折磨得好苦！”
+于是那人与他并肩朝众人藏身处走去。一路行去，金鬃留意到他腰背之上伤痕累累，便道：「可怜人，你被折磨得好苦！」
 
-那人闻言转过身来，颇带几分狠色道：“我岂不曾说过，我曾是黝暗人的奴隶？纵然只与他们同处三日，又怎能免受酷刑鞭挞？”
+那人闻言转过身来，颇带几分狠色道：「我岂不曾说过，我曾是黝暗人的奴隶？纵然只与他们同处三日，又怎能免受酷刑鞭挞？」
 
 ===Original===
 As he spake they came about a thorn-bush, and there were the Burgdale men down in the hollow; and the man said: “Are these thy fellows? Call to mind that thou hast sworn by the edge of the sword not to hurt me.”
@@ -5142,11 +5240,11 @@ Then he cried aloud to his folk: “Here is now a good hap! this is a runaway th
 So the carles thronged about him and bestirred themselves to help him, and one gave him his surcoat for a kirtle, and another cast a cloak about him; and they brought him meat and drink, such as they had ready to hand: and the man looked as if he scarce believed in all this, but deemed himself to be in a dream.
 
 ===Chinese===
-正说话间，两人绕过一丛荆棘，堡谷之人尽在下方空谷之中；那人道：“这些便是你的伙伴？须记你曾以剑刃立誓不加害我。”
+正说话间，两人绕过一丛荆棘，堡谷之人尽在下方空谷之中；那人道：「这些便是你的伙伴？须记你曾以剑刃立誓不加害我。」
 
-面神道：“可怜的人！除非你出卖我们，否则他们都是你的朋友。”
+面神道：「可怜的人！除非你出卖我们，否则他们都是你的朋友。」
 
-便扬声对部下道：“天大的好运！这是黝暗人手下一名逃奴；我们要打听的消息正可问问他；大伙儿尽心待他。”
+便扬声对部下道：「天大的好运！这是黝暗人手下一名逃奴；我们要打听的消息正可问问他；大伙儿尽心待他。」
 
 众汉子便围上前来争相照料，有人解下自己的罩袍权作里衣给他穿上，有人把一件斗篷披在他肩头；又把手边现成的饮食端到他面前：那人神色之间竟似不敢置信，只当自己是在梦中。
 
@@ -5158,11 +5256,11 @@ But they bade him to meat, and he needed no second bidding but ate lustily, and 
 “If ye are from Burgdale ye shall be faring back again presently; and I pray you to take me with you.”
 
 ===Chinese===
-“如今我见你们人多械精，今夜倒不必钻进山洞藏身——虽说我知道几处好洞子：不过你们最好等月落之后再生火；火苗尚易遮掩，烟子却老远便能被人望见。”
+「如今我见你们人多械精，今夜倒不必钻进山洞藏身——虽说我知道几处好洞子：不过你们最好等月落之后再生火；火苗尚易遮掩，烟子却老远便能被人望见。」
 
 众人却先请他入席用饭，他也不用让第二回，便狼吞虎咽地吃起来；众人又给他酒，他痛饮一大口，欢喜得叹了一声。然后他才以颤巍巍的嗓音开口，似怕讨个没趣：
 
-“你们既从堡谷来，不日便要回去；我求你们带我一同走。”
+「你们既从堡谷来，不日便要回去；我求你们带我一同走。」
 
 ===Original===
 Said Face-of-god: “Yea surely, friend, that will we do, and rejoice in thee.”
@@ -5170,9 +5268,9 @@ Said Face-of-god: “Yea surely, friend, that will we do, and rejoice in thee.�
 Then he drank another cup which Warcliff held out to him, and spake again: “Yet if ye would abide here till about noon tomorrow, or mayhappen a little later, I would bring other runaways to see you; and them also might ye take with you: ye may think when ye see them that ye shall have small gain of their company; for poor wretched folk they be, like to myself. Yet since ye seek for tidings, herein might they do you more service than I; for amongst them are some who came out of the hapless Dale within this moon; and it is six months since I escaped. Moreover, though they may look spent and outworn now, yet if ye give them a little rest, and feed them well, they shall yet do many a day’s work for you: and I tell you that if ye take them for thralls, and put collars on their necks, and use them no worse than a goodman useth his oxen and his asses, beating them not save when they are idle or at fault, it shall be to them as if they were come to heaven out of hell, and to such goodhap as they have not thought of, save in dreams, for many and many a day. And thus I entreat you to do because ye seem to me to be happy and merciful men, who will not begrudge us this happiness.”
 
 ===Chinese===
-面神道：“自然，朋友，这事我们一定办，得了你这样的人，我们欢喜还来不及。”
+面神道：「自然，朋友，这事我们一定办，得了你这样的人，我们欢喜还来不及。」
 
-那人接过战崖（Warcliff）递来的一杯酒又饮了一杯，乃再开口道：“然而你们若愿在此耽到明日午时前后，或者再稍晚一些，我便去将别的逃奴引来见你们；他们几位，你们也可一并带走：你们见着他们时，或会以为留他们在身边没什么用处；因为他们都是和我一样的可怜苦命人。然你们既要打听消息，这一层上他们能帮的忙却比我更大；他们中间有几个人，是这个月才从那不幸之谷逃出来的；而我脱身已是六个月前的事了。再者，他们眼下虽然形容枯槁、精疲力竭，只要稍加歇息、好好将养，日后仍能为你们做许多日的活计：我且告诉你们，纵然把他们收作奴隶，给他们颈上套上项圈，只要待他们不比一个正经主人待自家牛驴更差——除了他们偷懒或出差错时才打——在他们便如同从地狱升入天堂，是这许多许多日子以来做梦才敢想的好运。我如此恳求你们，是因为我看你们是快乐而仁慈之人，必不至于舍不得这一点福分给我们。”
+那人接过战崖（Warcliff）递来的一杯酒又饮了一杯，乃再开口道：「然而你们若愿在此耽到明日午时前后，或者再稍晚一些，我便去将别的逃奴引来见你们；他们几位，你们也可一并带走：你们见着他们时，或会以为留他们在身边没什么用处；因为他们都是和我一样的可怜苦命人。然你们既要打听消息，这一层上他们能帮的忙却比我更大；他们中间有几个人，是这个月才从那不幸之谷逃出来的；而我脱身已是六个月前的事了。再者，他们眼下虽然形容枯槁、精疲力竭，只要稍加歇息、好好将养，日后仍能为你们做许多日的活计：我且告诉你们，纵然把他们收作奴隶，给他们颈上套上项圈，只要待他们不比一个正经主人待自家牛驴更差——除了他们偷懒或出差错时才打——在他们便如同从地狱升入天堂，是这许多许多日子以来做梦才敢想的好运。我如此恳求你们，是因为我看你们是快乐而仁慈之人，必不至于舍不得这一点福分给我们。」
 
 ===Original===
 The carles of Burgdale listened eagerly to what he said, and they looked at him with great eyes and marvelled; and their hearts were moved with pity towards him; and Stone-face said:
@@ -5184,9 +5282,9 @@ The carles of Burgdale listened eagerly to what he said, and they looked at him 
 ===Chinese===
 堡谷的汉子们屏息凝神听他说话，都睁大了眼睛望着他，啧啧称奇；心中都不禁生出怜悯；石面说道：
 
-“战首（War-leader），此事我何必再给你出主意，你自能看得明明白白：我们都以为，若不去等这些可怜人来、不把他们带回谷中好生抚养，便是丢了男儿气节，沦为辱没武神（the Warrior）的懦夫。”
+「战首（War-leader），此事我何必再给你出主意，你自能看得明明白白：我们都以为，若不去等这些可怜人来、不把他们带回谷中好生抚养，便是丢了男儿气节，沦为辱没武神（the Warrior）的懦夫。」
 
-白院（Whitegarth）的狼（Wolf）道：“正是，我们还须多谢此人相邀：因为我们若能像诸神那样，把穷苦之人从苦难中救拔出来，所得之大实在无可估量。我此刻不禁在想：他们到了堡镇（Burgstead），发觉在那儿安居竟如此快乐，不知要怎样惊奇呢。”
+白院（Whitegarth）的狼（Wolf）道：「正是，我们还须多谢此人相邀：因为我们若能像诸神那样，把穷苦之人从苦难中救拔出来，所得之大实在无可估量。我此刻不禁在想：他们到了堡镇（Burgstead），发觉在那儿安居竟如此快乐，不知要怎样惊奇呢。」
 
 ===Original===
 “Surely,” said Face-of-god, “thus shall we do, whatever cometh of it. But, friend of the wood, as to thralls, there be none such in the Dale, but therein are all men friends and neighbours, and even so shall ye be.”
@@ -5198,13 +5296,13 @@ But that man, when he beheld the happy faces of the Burgdalers, and hearkened to
 “Since ye are in arms, and seem to be seeking your foemen, I suppose ye wot that these tyrants and man-quellers will fall upon you in Burgdale ere the summer is well worn.”
 
 ===Chinese===
-面神道：“一定如此，不管日后如何，我们都照此办理。只是，林中之友，至于奴隶——谷中并无此物，谷中人人皆为朋友邻里，你们也将一样。”
+面神道：「一定如此，不管日后如何，我们都照此办理。只是，林中之友，至于奴隶——谷中并无此物，谷中人人皆为朋友邻里，你们也将一样。」
 
 说罢便堕入沉思，想起自己从前对忧患之味竟所知甚少。
 
 那人却不同，他望着堡谷众人欢快的脸、听着他们友善的声音、听明白他们的话，加之饮食下肚、气力渐复，竟低下头去，哭了许久；众人也不去搅他，直到他重新转向他们，说道：
 
-“你们既全副武装、似在寻觅仇敌，我想你们必已知晓：这些暴虐嗜杀之徒，在今年夏未过尽之前，便要发兵来犯堡谷。”
+「你们既全副武装、似在寻觅仇敌，我想你们必已知晓：这些暴虐嗜杀之徒，在今年夏未过尽之前，便要发兵来犯堡谷。」
 
 ===Original===
 “So much we deem indeed,” said Face-of-god, “but we were fain to hear the certainty of it, and how thou knowest thereof.”
@@ -5214,9 +5312,9 @@ Said the man: “It was six moons ago that I fled, as I have told you; and even 
 By then was night come, and though the moon was high in heaven, and lighted all that waste, the Burgdalers must needs light a fire for cooking their meat, whatsoever that woodsman might say; moreover, the night was cold and somewhat frosty. A little before they had come to that place they had shot a fat buck and some smaller deer, but of other meat they had no great store, though there was wine enough. So they lit their fire in the thickest of the thorn-bush to hide it all they might, and thereat they cooked their venison and the trouts which the runaway had taken, and they fell to, and ate and drank and were merry, making much of that poor man till him-seemed he was gotten into the company of the kindest of the Gods.
 
 ===Chinese===
-面神道：“我们也是这般猜测，只是愿听个确凿，并问问你是从何处得知。”
+面神道：「我们也是这般猜测，只是愿听个确凿，并问问你是从何处得知。」
 
-那人道：“我逃出来是六个月前的事了，方才已说过；彼时便是我们的主子之间也常常谈及：南边有几处丰饶山谷，他们要发兵去侵占。人与人之间彼此说道：我们在银谷人太多了，需要更多的奴隶，因为我们手头的奴隶越来越少，尤其是女奴；如今我们在玫瑰谷宽松了些，虽然也往银谷送过奴隶；但即便如此，我们再不能从那里往外抽人，来吃我们的存粮了：让他们南下到那些安乐之谷去，征服那些地方，我们随他们同去、助一臂之力便是，回不回玫瑰谷再说。这些话我当时是亲耳听见的：但明日我要引到你们面前的几个人，会更清楚眼下的情势，因为他们几天前才从玫瑰谷逃出来。再者，有一男一女是从银谷本身逃出来的，离开那里才一个月，一路奔波，只有不得不藏匿时才停下；这两人说，他们的主子已经探明了通往堡谷的路，打算在入冬之前下手，正如我方才所说；他们除了去堡谷的路径之外，旁的一概无心打听，因为他们全无畏惧之心。”
+那人道：「我逃出来是六个月前的事了，方才已说过；彼时便是我们的主子之间也常常谈及：南边有几处丰饶山谷，他们要发兵去侵占。人与人之间彼此说道：我们在银谷人太多了，需要更多的奴隶，因为我们手头的奴隶越来越少，尤其是女奴；如今我们在玫瑰谷宽松了些，虽然也往银谷送过奴隶；但即便如此，我们再不能从那里往外抽人，来吃我们的存粮了：让他们南下到那些安乐之谷去，征服那些地方，我们随他们同去、助一臂之力便是，回不回玫瑰谷再说。这些话我当时是亲耳听见的：但明日我要引到你们面前的几个人，会更清楚眼下的情势，因为他们几天前才从玫瑰谷逃出来。再者，有一男一女是从银谷本身逃出来的，离开那里才一个月，一路奔波，只有不得不藏匿时才停下；这两人说，他们的主子已经探明了通往堡谷的路，打算在入冬之前下手，正如我方才所说；他们除了去堡谷的路径之外，旁的一概无心打听，因为他们全无畏惧之心。」
 
 其时夜已降临，虽说明月高悬、照彻那片荒野，堡谷之人却不能不生火煮食，不管那林中猎人怎么说；况且夜里寒凉，颇有霜气。在他们到此之前不久，刚刚射获一头肥鹿和几只小鹿，然而除了鹿肉之外别无多少荤腥，酒倒充足。于是他们在那荆棘丛最密处生了火，尽可能遮掩，在火上烤起鹿肉和那逃奴所捕的鳟鱼，众人便大吃大喝、十分快活，对那可怜人百般照拂，直教他觉得自己仿佛落到了最仁慈的诸神之中。
 
@@ -5224,7 +5322,7 @@ By then was night come, and though the moon was high in heaven, and lighted all 
 But when they were full, Face-of-god spake to him, and asked him his name; and he named himself Dallach; but said he: “Lord, this is according to the naming of men in Rosedale before we were enthralled: but now what names have thralls? Also I am not altogether of the blood of them of Rosedale, but of better and more warrior-like kin.”
 
 ===Chinese===
-众人吃饱之后，面神开口问他姓名；他自报名为达拉赫（Dallach）；却又说道：“大人，这是玫瑰谷之人未被贬为奴之前的叫法：如今奴隶还有什么名字呢？况且我也并非全是玫瑰谷人的血脉，而是出自更高贵、更尚武的宗族。”
+众人吃饱之后，面神开口问他姓名；他自报名为达拉赫（Dallach）；却又说道：「大人，这是玫瑰谷之人未被贬为奴之前的叫法：如今奴隶还有什么名字呢？况且我也并非全是玫瑰谷人的血脉，而是出自更高贵、更尚武的宗族。」
 
 ===Original===
 Said Face-of-god: “Thou hast named Silverdale; knowest thou it?”
@@ -5238,15 +5336,15 @@ Dallach answered: “I have never seen it. It is far hence; in a week’s journe
 “Knowest thou aught of the affairs of Silverdale?” said Face-of-god.
 
 ===Chinese===
-面神道：“你提到了银谷；你可到过那里？”
+面神道：「你提到了银谷；你可到过那里？」
 
-达拉赫答道：“我从未见过。离这里很远；以全速赶路、又不必像那些逃奴那样躲躲藏藏来算，要走一个星期的路，方能抵达它那朝西的谷口，那里的石壁向平原低伏下去。”
+达拉赫答道：「我从未见过。离这里很远；以全速赶路、又不必像那些逃奴那样躲躲藏藏来算，要走一个星期的路，方能抵达它那朝西的谷口，那里的石壁向平原低伏下去。」
 
-面神道：“不过，难道没有别的路可入那谷吗？”
+面神道：「不过，难道没有别的路可入那谷吗？」
 
-达拉赫道：“没有，凡人所知的一条也无，除非是那种把性命攥在手里的胆大攀崖客。”
+达拉赫道：「没有，凡人所知的一条也无，除非是那种把性命攥在手里的胆大攀崖客。」
 
-面神道：“银谷的近况，你可晓得些什么？”
+面神道：「银谷的近况，你可晓得些什么？」
 
 ===Original===
 Said Dallach: “Somewhat I know: we wot that but a few years ago there was a valiant folk dwelling therein, who were lords of the whole dale, and that they were vanquished by the Dusky Men: but whether they were all slain and enthralled we wot not; but we deem it otherwise. As for me it is of their blood that I am partly come; for my father’s father came thence to settle in Rosedale, and wedded a woman of the Dale, who was my father’s mother.”
@@ -5258,13 +5356,13 @@ Said Dallach: “It was five years ago. They came into the Dale a great company,
 “Was there battle betwixt you?” said Face-of-god.
 
 ===Chinese===
-达拉赫道：“略知一二：我们晓得，不过几年之前，那里还住着一支英勇之民，为整座山谷之主，后来被黝暗人打败：但他们是尽被诛尽、贬为奴，我们不得而知；我们却以为不然。至于我，我身上便有一半他们的血脉；因为我祖父当年从那里出来，到玫瑰谷定居，娶了谷中一个女子，便是我的祖母。”
+达拉赫道：「略知一二：我们晓得，不过几年之前，那里还住着一支英勇之民，为整座山谷之主，后来被黝暗人打败：但他们是尽被诛尽、贬为奴，我们不得而知；我们却以为不然。至于我，我身上便有一半他们的血脉；因为我祖父当年从那里出来，到玫瑰谷定居，娶了谷中一个女子，便是我的祖母。」
 
-面神道：“你们是何时落入黝暗人之手的？”
+面神道：「你们是何时落入黝暗人之手的？」
 
-达拉赫道：“五年之前。他们全副武装、浩浩荡荡开进谷来。”
+达拉赫道：「五年之前。他们全副武装、浩浩荡荡开进谷来。」
 
-面神道：“你们可曾交战？”
+面神道：「你们可曾交战？」
 
 ===Original===
 “Alas! not so,” said Dallach. “We were a happy folk there; but soft and delicate: for the Dale is exceeding fertile, and beareth wealth in abundance, both corn and oil and wine and fruit, and of beasts for man’s service the best that may be. Would that there had been battle, and that I had died therein with those that had a heart to fight; and even so saith now every man, yea, every woman in the Dale. But it was not so when the elders met in our Council-House on the day when the Dusky Men bade us pay them tribute and give them houses to dwell in and lands to live by. Then had we weapons in our hands, but no hearts to use them.”
@@ -5274,11 +5372,11 @@ Said Dallach: “It was five years ago. They came into the Dale a great company,
 Said Dallach: “Look ye to it, lords, that it befall not in Burgdale! We gave them all they asked for, and deemed we had much left. What befell, sayst thou? We sat quiet; we went about our work in fear and trembling, for grim and hideous were they to look on. At first they meddled not much with us, save to take from our houses what they would of meat and drink, or raiment, or plenishing. And all this we deemed we might bear, and that we needed no more than to toil a little more each day so as to win somewhat more of wealth. But soon we found that it would not be so; for they had no mind to till the teeming earth or work in the acres we had given them, or to sit at the loom, or hammer in the stithy, or do any manlike work; it was we that must do all that for their behoof, and it was altogether for them that we laboured, and nought for ourselves; and our bodies were only so much our own as they were needful to be kept alive for labour. Herein were our tasks harder than the toil of any mules or asses, save for the younger and goodlier of the women, whom they would keep fair and delicate to be their bed-thralls.
 
 ===Chinese===
-“唉！并非如此，”达拉赫道，“我们在那里本是快乐之民；却娇生惯养、软弱不堪：那谷地极其肥沃，出产丰饶，麦、油、酒、果无不充盈，供人驱使的牲畜也是世间上上之选。只恨当初未曾一战，未让我与那些有心抵抗之人同死沙场；如今谷中男女老幼，人人都是这话。然而当初黝暗人勒令我们纳贡、腾出屋子给他们住、割出土地给他们过活之日，长老们聚在议事堂中之时，情形却并非如此。那时我们手中有兵器，胸中却无挥动兵器的胆气。”
+「唉！并非如此，」达拉赫道，「我们在那里本是快乐之民；却娇生惯养、软弱不堪：那谷地极其肥沃，出产丰饶，麦、油、酒、果无不充盈，供人驱使的牲畜也是世间上上之选。只恨当初未曾一战，未让我与那些有心抵抗之人同死沙场；如今谷中男女老幼，人人都是这话。然而当初黝暗人勒令我们纳贡、腾出屋子给他们住、割出土地给他们过活之日，长老们聚在议事堂中之时，情形却并非如此。那时我们手中有兵器，胸中却无挥动兵器的胆气。」
 
-白院之主问道：“后来如何？”
+白院之主问道：「后来如何？」
 
-达拉赫道：“列位大人，须要当心，切莫让这种事在堡谷重演！他们要什么我们便给什么，还自以为剩下的尚多。你说后来怎样？我们噤若寒蝉；战战兢兢地照旧做活，因为他们形容狞恶可憎。起初他们也并不大来搅扰我们，不过到我们家中随意取用饮食、衣物、陈设罢了。这一切我们都自忖还能忍，以为无非每日多辛劳一些、多挣些许财物而已。但不久便发觉情形不对：他们全无心思去耕种那肥沃的土地，不肯在我们让出的田亩上做工，不肯坐到织机前，不肯在铁匠铺里抡锤，什么正经活计一概不为；一切都要我们替他们做，我们全然是替他们卖命，毫无半分为自己；我们的身子之所以还算归我们自己，不过是因为要留着活命好接着做苦工罢了。此中之劳苦，比任何骡马驴子都更重；唯有年轻貌美的女子是例外，他们要把她们养得白嫩娇贵，充作侍寝之奴。
+达拉赫道：「列位大人，须要当心，切莫让这种事在堡谷重演！他们要什么我们便给什么，还自以为剩下的尚多。你说后来怎样？我们噤若寒蝉；战战兢兢地照旧做活，因为他们形容狞恶可憎。起初他们也并不大来搅扰我们，不过到我们家中随意取用饮食、衣物、陈设罢了。这一切我们都自忖还能忍，以为无非每日多辛劳一些、多挣些许财物而已。但不久便发觉情形不对：他们全无心思去耕种那肥沃的土地，不肯在我们让出的田亩上做工，不肯坐到织机前，不肯在铁匠铺里抡锤，什么正经活计一概不为；一切都要我们替他们做，我们全然是替他们卖命，毫无半分为自己；我们的身子之所以还算归我们自己，不过是因为要留着活命好接着做苦工罢了。此中之劳苦，比任何骡马驴子都更重；唯有年轻貌美的女子是例外，他们要把她们养得白嫩娇贵，充作侍寝之奴。
 
 ===Original===
 “Yet not even so were our bodies safe from their malice: for these men were not only tyrants, but fools and madmen. Let alone that there were few days without stripes and torments to satiate their fury or their pleasure, so that in all streets and nigh any house might you hear wailing and screaming and groaning; but moreover, though a wise man would not willingly slay his own thrall any more than his own horse or ox, yet did these men so wax in folly and malice, that they would often hew at man or woman as they met them in the way from mere grimness of soul; and if they slew them it was well. Thereof indeed came quarrels enough betwixt master and master, for they are much given to manslaying amongst themselves: but what profit to us thereof? Nay, if the dead man were a chieftain, then woe betide the thralls! for thereof must many an one be slain on his grave-mound to serve him on the hell-road. To be short: we have heard of men who be fierce, and men who be grim; but these we may scarce believe us to be men at all, but trolls rather; and ill will it be if their race waxeth in the world.”
@@ -5286,7 +5384,7 @@ Said Dallach: “Look ye to it, lords, that it befall not in Burgdale! We gave t
 The Burgdale men hearkened with all their ears, and wondered that such things could befall; and they rejoiced at the work that lay before them, and their hearts rose high at the thought of battle in that behalf, and the fame that should come of it. As for the runaway, they made so much of him that the man marvelled; for they dealt with him like a woman cherishing a son, and knew not how to be kind enough to him.
 
 ===Chinese===
-“然而即便如此，我们的身子也逃不脱他们的毒手：因为这伙人不仅是暴君，更是蠢物、是疯子。且不说几乎没有一日不动鞭挞酷刑以餍其暴怒或取乐，于是条条街巷、家家户户之旁，都能听见哀号、尖叫、呻吟；更有甚者——智者岂肯轻杀自家之奴，犹如不肯轻杀自家之马、自家之牛——这伙人却在愚昧凶残之中愈演愈烈，往往在路上撞见男女，便纯由心肠歹意挥刀砍杀；杀了便杀了。由此主子与主子之间固然纷争不断，他们彼此之间也好杀成性：可这于我们又有何益？唉，若是被杀的是个头目，那奴隶们便遭殃了！因为要在他的坟冢上再杀好些人陪葬，好叫他在黄泉路上有人侍候。长话短说：凶狠之人我们听说过，严酷之人我们也听说过；但这一伙，我们简直不敢相信他们是人，宁可说他们是巨魔（trolls）；倘若他们的族类在世上繁衍兴盛，那便是天下之大不幸。”
+「然而即便如此，我们的身子也逃不脱他们的毒手：因为这伙人不仅是暴君，更是蠢物、是疯子。且不说几乎没有一日不动鞭挞酷刑以餍其暴怒或取乐，于是条条街巷、家家户户之旁，都能听见哀号、尖叫、呻吟；更有甚者——智者岂肯轻杀自家之奴，犹如不肯轻杀自家之马、自家之牛——这伙人却在愚昧凶残之中愈演愈烈，往往在路上撞见男女，便纯由心肠歹意挥刀砍杀；杀了便杀了。由此主子与主子之间固然纷争不断，他们彼此之间也好杀成性：可这于我们又有何益？唉，若是被杀的是个头目，那奴隶们便遭殃了！因为要在他的坟冢上再杀好些人陪葬，好叫他在黄泉路上有人侍候。长话短说：凶狠之人我们听说过，严酷之人我们也听说过；但这一伙，我们简直不敢相信他们是人，宁可说他们是巨魔（trolls）；倘若他们的族类在世上繁衍兴盛，那便是天下之大不幸。」
 
 堡谷之人侧耳倾听，惊诧于世间竟有此等事；他们为眼前这桩事业欢喜，一想到为此而战、由此博得英名，无不意气风发。至于那逃奴，众人对他如此殷勤，反倒教他受宠若惊；他们待他如同妇人之抚育独子，只恨不知怎样才能再体贴几分。
 
@@ -5299,10 +5397,11 @@ Now ere the night was far spent, Dallach arose and said:
 They bade him sleep and rest him after so many toils and hardships, saying that they were not tied to an hour to be back in Burgdale; but he said: “Nay, the moon is high, and it is as good as daylight to me, who could find my way even by starlight; and your tarrying here is nowise safe. Moreover, if I could find those folk and bring them part of the way by night and cloud it were well; for if we were taken again, burning quick would be the best death by which we should die. As for me, now am I strong with meat and drink and hope; and when I come to Burgdale there will be time enough for resting and slumber.”
 
 ===Chinese===
-话说夜尚未深，达拉赫（Dallach）起身说道：
-"诸位好心人，你们马上就要安歇了；但我劝你们务要好好守望，若肯听我一言，明日切莫生火——晨间烟雾腾起，浓重直上，便如一座烽燧。至于我，我要把你们留在此处歇息，我自己则去办我的事。"
 
-众人劝他历经这许多劳苦艰辛，理当睡一觉歇一歇，说他们回堡谷（Burgdale）并不拘定甚么时辰；他却道："不然，月已高悬，于我如同白昼，便凭星光我也能寻得路；你们在此逗留，实在不稳当。况且，我若能趁着夜色云影寻见那些人，领他们走上一程，岂不是好？因为我们若是再被拿住，活活烧死怕已是最好的死法了。至于我，如今吃饱喝足、心怀盼望，气力正壮；待我到了堡谷，歇息睡觉的时辰多的是。"
+话说夜尚未深，达拉赫（Dallach）起身说道：
+「诸位好心人，你们马上就要安歇了；但我劝你们务要好好守望，若肯听我一言，明日切莫生火——晨间烟雾腾起，浓重直上，便如一座烽燧。至于我，我要把你们留在此处歇息，我自己则去办我的事。」
+
+众人劝他历经这许多劳苦艰辛，理当睡一觉歇一歇，说他们回堡谷（Burgdale）并不拘定甚么时间；他却道：「不然，月已高悬，于我如同白昼，便凭星光我也能寻得路；你们在此逗留，实在不稳当。况且，我若能趁着夜色云影寻见那些人，领他们走上一程，岂不是好？因为我们若是再被拿住，活活烧死怕已是最好的死法了。至于我，如今吃饱喝足、心怀盼望，气力正壮；待我到了堡谷，歇息睡觉的时候多的是。」
 
 ===Original===
 Said Face-of-god: “Shall I not wend with thee to see these people and the lairs wherein they hide?”
@@ -5312,9 +5411,9 @@ The man smiled: “Nay, earl,” said he, “that shall not be. For wot ye what?
 Therewith he cast off his raiment, and they gave him the weapons and wished him good speed, and he went his way twixt moonlight and shadow; but the Burgdalers went to sleep when they had set a watch.
 
 ===Chinese===
-面神道："我不同你一道去看看那些人，看看他们藏身的窝巢么？"
+面神道：「我不同你一道去看看那些人，看看他们藏身的窝巢么？」
 
-那人微微一笑，道："不，首领（earl），"他说，"这却使不得。你可知缘故？他们若是见我与一个顶盔贯甲之人同行，必当我是引来敌寇，或逃、或竟来攻杀我们。至于我，初见你时你离我甚近，故而我知你不是黝暗人（Dusky Man）；可他们老远便会望见你兵刃上的闪光，在他们的眼里，凡是持兵刃之人皆为仇敌。大人，你不晓得一个奴隶的心，不晓得那里头装的恐惧与疑虑。不，连我自己也须脱去你们给我的这些衣裳，赤身而去，免得他们疑心于我。只消你们肯给我一杆矛握在手中，再把一柄刀悬在颈间，我便知足；万一事急，我决不甘心被活捉。"
+那人微微一笑，道：「不，首领（earl），」他说，「这却使不得。你可知缘故？他们若是见我与一个顶盔贯甲之人同行，必当我是引来敌寇，或逃、或竟来攻杀我们。至于我，初见你时你离我甚近，故而我知你不是黝暗人（Dusky Man）；可他们老远便会望见你兵刃上的闪光，在他们的眼里，凡是持兵刃之人皆为仇敌。大人，你不晓得一个奴隶的心，不晓得那里头装的恐惧与疑虑。不，连我自己也须脱去你们给我的这些衣裳，赤身而去，免得他们疑心于我。只消你们肯给我一杆矛握在手中，再把一柄刀悬在颈间，我便知足；万一事急，我决不甘心被活捉。」
 
 说罢他便脱去衣裳，众人给了他那几件兵刃，祝他一路顺风；他便在月光与阴影之间上路去了。堡谷之人则派定了守望，也各自睡下。
 
@@ -5337,16 +5436,17 @@ Said Stone-face: “Maybe, foster-son; that hath been seen ere now, that when on
 “As for us, I know not,” said Stone-face; “but thy friends of Shadowy Vale have been vanquished. Moreover, concerning these felons whom now we are hunting, are we all so sure that they be men? Certain it is, that when I go into battle with them, I shall smite with no more pity than my sword, as if I were smiting things that may not feel the woes of man.”
 
 ===Chinese===
+
 他将那烟指给石面看，石面微微一笑，道：
-"这会儿他们该在玫瑰谷（Rosedale）生火做饭了：恨不得我身后能带上几百柄斧头、几百根棍棒，与他们同去！"
+「这会儿他们该在玫瑰谷（Rosedale）生火做饭了：恨不得我身后能带上几百柄斧头、几百根棍棒，与他们同去！」
 
-"是啊，"面神朝他脸上含笑说道，"可是我且问你，你说的那些精灵林怪都在哪里呢，怎么一个也碰不上？林子里固然有狰狞之物，也不乏秀美之属：只是我看，你年少时那些山魈精灵，怕早被吓跑了。"
+「是啊，」面神朝他脸上含笑说道，「可是我且问你，你说的那些精灵林怪都在哪里呢，怎么一个也碰不上？林子里固然有狰狞之物，也不乏秀美之属：只是我看，你年少时那些山魈精灵，怕早被吓跑了。」
 
-石面道："也许罢，义子（foster-son）；这种事从前也是有的：当一族之人征服另一族所居之地时，那些亲近败族的灵怪精灵便从此不见，或远远遁入人迹罕至的极荒之野去了。"
+石面道：「也许罢，养子（foster-son）；这种事从前也是有的：当一族之人征服另一族所居之地时，那些亲近败族的灵怪精灵便从此不见，或远远遁入人迹罕至的极荒之野去了。」
 
-面神道："是了，这倒也说得通。不过照这个征候看来，你以为我们也要被人征服么？"
+面神道：「是了，这倒也说得通。不过照这个征候看来，你以为我们也要被人征服么？」
 
-"至于我们，我不知晓，"石面道，"但你在幽谷（Shadowy Vale）的那些朋友，确是被征服过了。再者说，如今我们所追讨的这伙恶徒，我们岂能那么确信他们也是人？有一件事是确定的——待我上阵与他们交锋之时，我的剑落下绝不留情，便仿佛砍的是那些不能感知人之苦难的物件一般。"
+「至于我们，我不知晓，」石面道，「但你在幽谷（Shadowy Vale）的那些朋友，确是被征服过了。再者说，如今我们所追讨的这伙恶徒，我们岂能那么确信他们也是人？有一件事是确定的——待我上阵与他们交锋之时，我的剑落下绝不留情，便仿佛砍的是那些不能感知人之苦难的物件一般。」
 
 ===Original===
 Said Face-of-god: “Yea, even so shall it be with me. But what thinkest thou of these runaways? Shall we have tidings of them, or shall Dallach bring the foe upon us? It was for the sake of that question that I have clomb the burg: and that we might watch the land about us.”
@@ -5358,13 +5458,14 @@ Said Face-of-god: “And I somewhat dread to see them, and their rags and their 
 “Maybe,” said Stone-face, “and maybe not; for they have been thralls but for a little while: and I deem that in no long time shall ye see them much bettered by plenteous meat and rest. And after all is said, this Dallach bore him like a valiant man; also it was valiant of him to flee; and of the others may ye say the like. But look you! there are men going down yonder towards our lair: belike those shall be our guests, and there be no Dusky Men amongst them. Come, let us home!”
 
 ===Chinese===
-面神道："是了，我也是这般。只是你对这些逃亡者怎么看？我们能不能得到他们的消息，还是达拉赫反而会把敌寇引来？正是为了这一点，我才爬上这山堡：好把四周的土地看个分明。"
 
-石面道："不然。我见过的人多了，我看达拉赫是个实诚人。我想我们很快便会有他那些同伴的消息；他们说不定见过那些精灵林怪：我正想拿这话问问他们，巴不得早些见到他们呢。"
+面神道：「是了，我也是这般。只是你对这些逃亡者怎么看？我们能不能得到他们的消息，还是达拉赫反而会把敌寇引来？正是为了这一点，我才爬上这山堡：好把四周的土地看个分明。」
 
-面神道："我却有些怕见他们，怕见他们的破衣烂衫、他们的凄惨模样和他们身上一道道鞭痕。昨夜达拉赫头一回扑在食物上的时候，我看他心有余悸、饿得慌了，吃得像条狗似的，我心里就不好受。再者，待我们把人带到谷里，他们必然要在那儿成其男女之事——这事终究免不了——到那时又当如何？他们岂不会变成一帮粗鄙的、奴才似的坏人？"
+石面道：「不然。我见过的人多了，我看达拉赫是个实诚人。我想我们很快便会有他那些同伴的消息；他们说不定见过那些精灵林怪：我正想拿这话问问他们，巴不得早些见到他们呢。」
 
-石面道："或许如此，或许不然；因为他们做奴为时不久：我想用不了多久，丰足的饮食和休养便会使他们大见起色。说到底，这个达拉赫举止像个勇士；他那回出逃，也是一桩勇举；其余的人，你大可作如是观。你看！那边有人正朝我们的窝巢下去：多半就是我们那些客人了，里头没有黝暗人。走，我们回去罢！"
+面神道：「我却有些怕见他们，怕见他们的破衣烂衫、他们的凄惨模样和他们身上一道道鞭痕。昨夜达拉赫头一回扑在食物上的时候，我看他心有余悸、饿得慌了，吃得像条狗似的，我心里就不好受。再者，待我们把人带到谷里，他们必然要在那儿成其男女之事——这事终究免不了——到那时又当如何？他们岂不会为我们生出一批粗鄙、带有奴性的后代？」
+
+石面道：「或许如此，或许不然；因为他们做奴为时不久：我想用不了多久，丰足的饮食和休养便会使他们大见起色。说到底，这个达拉赫举止像个勇士；他那回出逃，也是一桩勇举；其余的人，你大可作如是观。你看！那边有人正朝我们的窝巢下去：多半就是我们那些客人了，里头没有黝暗人。走，我们回去罢！」
 
 ===Original===
 So Face-of-god looked and beheld from the height of the burg shapes of men grey and colourless creeping toward the lair from sunshine to shadow, like wild creatures shy and fearful of the hunter, or so he deemed of them.
@@ -5398,7 +5499,8 @@ Yet though these were clad and armed, yet in some wise were they the worst of al
 Such were the newcomers to the wood. But others had been, like Dallach, months therein; it may be said that there were eighteen of these, carles and queens together. Little raiment they had amongst them, and some were all but stark naked, so that on these might well be seen as on Dallach the marks of old stripes, and of these also were there men who had been shorn of some member or other, and they were all burnt and blackened by the weather of the woodland; yet for all their nakedness, they bore themselves bolder and more manlike than the later comers, nor did they altogether lack weapons taken from their foemen, and most of them had some edge-tool or another. Of these folk were four from Silverdale, though Dallach knew it not.
 
 ===Chinese===
-新入林的人便是这般模样。还有一些人，则与达拉赫一样，在林中已住了数月；这些人可以说有十八名，男女合计。他们衣衫极少，有的几乎赤身露体，于是和达拉赫一样，旧鞭痕在他们身上清晰可见；其中也有人被割去这样那样的肢体，一个个都被林地里的风雨晒得焦黑；然而尽管如此赤裸，他们的举止却比后来者更为胆壮、更有男子气概，手里也不全然没有从敌人手中夺来的兵器，多数人都有一两件带刃的家伙。这些人里有四个银谷人，只是达拉赫并不知晓。
+
+新入林的人便是这般模样。还有一些人，则与达拉赫一样，在林中已住了数月；这些人可以说有十八名，男女合计。他们衣衫极少，有的几乎赤身露体，于是和达拉赫一样，旧鞭痕在他们身上清晰可见；其中也有人被割去这样那样的肢体，一个个都被林地里的风雨晒得焦黑；然而尽管如此赤裸，他们的举止却比后来者更为胆壮、更有男子气概，手里也不全然没有从敌人手中夺来的兵器，多数人都有一两件带刃的器物。这些人里有四个银谷人，只是达拉赫并不知晓。
 
 ===Original===
 Besides these were a half score and one who had been years in the wood instead of months; weather-beaten indeed were these, shaggy and rough-skinned like wild men of kind. Some of them had made themselves skin breeches or clouts, some went stark naked; of weapons of the Dale had they few, but they bore bows of hazel or wych-elm strung with deer-gut, and shafts headed with flint stones; staves also of the same fashion, and great clubs of oak or holly: some of them also had made them targets of skin and willow-twigs, for these were the warriors of the Runaways: they had a few steel knives amongst them, but had mostly learned the craft of using sharp flints for knives: but four of these were women.
@@ -5406,9 +5508,10 @@ Besides these were a half score and one who had been years in the wood instead o
 Three of these men were of the kindreds of the Wolf from Silverdale, and had been in the wood for hard upon ten years, and wild as they were, and without hope of meeting their fellows again, they went proudly and boldly amongst the others, overtopping them by the head and more. For the greater part of these men were somewhat short of stature, though by nature strong and stout of body.
 
 ===Chinese===
+
 除此之外，还有十一个人在林中已住了好几年，而非区区数月；他们确实饱受风霜，毛发蓬乱、皮肤粗砺，天性一如野人。有人给自己做了皮裤或遮羞布，有人则赤身露体；谷里所产的兵器他们几乎没有，却带着榛木或山榆木做的弓，以鹿筋为弦，箭头是燧石磨成；又有同样制式的木棒，以及橡木、冬青的大棍：有些人还用兽皮和柳枝给自己做了盾——这些人便是逃亡者中的战士：他们中间共有几柄铁刀，但大多已学会用利燧石当刀使的功夫：他们之中有四个是女子。
 
-这些人里有三个男子，出身银谷的狼之氏族（the kindreds of the Wolf），在林中已住了将近十年；他们尽管粗野，也不存再会族人之望，走在众人当中却昂首阔步、气概不凡，比众人高出一头还多。因为这些人大多身材偏矮，虽说天生筋骨强健壮实。
+这些人里有三个男子，出身银谷的狼之宗族（the kindreds of the Wolf），在林中已住了将近十年；他们尽管粗野，也不存再会族人之望，走在众人当中却昂首阔步、气概不凡，比众人高出一头还多。因为这些人大多身材偏矮，虽说天生筋骨强健壮实。
 
 ===Original===
 It must be told that though Dallach had thus gotten all these many Runaways together, yet had they not been dwelling together as one folk; for they durst not, lest the Dusky Men should hear thereof and fall upon them, but they had kept themselves as best they could in caves and in brakes three together or two, or even faring alone as Dallach did: only as he was a strong and stouthearted man, he went to and fro and wandered about more than the others, so that he foregathered with most of them and knew them. He said also that he doubted not but that there were more Runaways in the wood, but these were all he could come at. Divers who had fled had died from time to time, and some had been caught and cruelly slain by their masters. They were none of them old; the oldest, said Dallach, scant of forty winters, though many from their aspect might have been old enough.
@@ -5428,9 +5531,10 @@ Albeit presently Dallach bestirred him and said to Face-of-god: “Lord of the E
 “Yea,” said Face-of-god, gazing still on that unhappy folk, as they sat or lay upon the grass at rest for a little while: but him-seemed as he gazed that some memories of past time stirred in some of them; for some, they hung their heads and the tears stole out of their eyes and rolled down their cheeks. But those older Runaways of Silverdale were not crouched down like most of the others, but strode up and down like beasts in a den; yet were the tears on the face of one of these. Then Face-of-god constrained himself, and spake to the folk, and said: “We are now over-nigh to our foes of Rosedale to lie here any longer, being too few to fall upon them. We will come hither again with a host when we have duly questioned these men who have sought refuge with us: and let us call yonder height the Burg of the Runaways, and it shall be a landmark for us when we are on the road to Rosedale.”
 
 ===Chinese===
-不多时，达拉赫又活动起来，对面神道："贵胄之民（Earl-folk）的首领，若容我进一言，最好不要再耽搁，立即掉头回堡谷去。因为我们离玫瑰谷太近，而人数又只有这些。待我们到了下一处歇脚之地，我便领您与银谷最后逃出的那些人对上话；因为在那边，人们说的还是各氏族的语言；我们玫瑰谷人大多说的是另一种话；只是在我家中，那族语是父传子、世代传下来的。"
 
-"好，"面神应道，眼睛仍望着那些不幸的人，看他们或坐或躺在草地上略作喘息：但他凝望之际，觉得他们有些人似乎被往事的记忆触动了；有些人低垂着头，泪水悄悄涌出眼眶，顺着脸颊滚落。银谷那些较早逃出的逃亡者，并不像大多数旁人那样蜷蹲着，却像笼中困兽一般大步走来走去；然而其中一个脸上也挂着泪。于是面神强自振作，对众人说道："我们此刻离玫瑰谷的仇敌太近，不能再在此停留了，我们人数太少，不足进攻他们。待我们把前来投奔的这些人好好问过一番，再来时便要带一支大军前来：我们就把那边那座高地叫作逃奴堡（the Burg of the Runaways）罢，日后我们往玫瑰谷进军的路上，它可作一个路标。"
+不多时，达拉赫又活动起来，对面神道：「壮士之族（Earl-folk）的首领，若容我进一言，最好不要再耽搁，立即掉头回堡谷去。因为我们离玫瑰谷太近，而人数又只有这些。待我们到了下一处歇脚之地，我便领您与银谷最后逃出的那些人对上话；因为在那边，人们说的还是各氏族的语言；我们玫瑰谷人大多说的是另一种话；只是在我家中，那族语是父传子、世代传下来的。」
+
+「好，」面神应道，眼睛仍望着那些不幸的人，看他们或坐或躺在草地上略作喘息：但他凝望之际，觉得他们有些人似乎被往事的记忆触动了；有些人低垂着头，泪水悄悄涌出眼眶，顺着脸颊滚落。银谷那些较早逃出的逃亡者，并不像大多数旁人那样蜷蹲着，却像笼中困兽一般大步走来走去；然而其中一个脸上也挂着泪。于是面神强自振作，对众人说道：「我们此刻离玫瑰谷的仇敌太近，不能再在此停留了，我们人数太少，不足进攻他们。待我们把前来投奔的这些人好好问过一番，再来时便要带一支大军前来：我们就把那边那座高地叫作逃奴堡（the Burg of the Runaways）罢，日后我们往玫瑰谷进军的路上，它可作一个路标。」
 
 ===Original===
 Then the Burgdalers bade the Runaways courteously and kindly to arise and take the road with them; and by that time were their men all come in; and four of them had venison with them, which was needful, if they were to eat that night or the morrow, as the guests had eaten them to the bone.
@@ -5440,9 +5544,10 @@ So they tarried no more, but set out on the homeward way; and Face-of-god bade D
 As to the number of the folk of Rosedale, its own folk, he said they would number some five thousand souls, one with another; of whom some thousand might be fit to bear arms if they had the heart thereto, as they had none. Yet being closely questioned, he deemed that they might fall on their masters from behind, if battle were joined.
 
 ===Chinese===
+
 于是堡谷人客客气气、和颜悦色地请逃亡者们起身，随他们上路；其时他们的人已全部归来；其中四人带回了鹿肉——这是必需的，如果他们今夜或明日还想吃东西的话，因为客人们已把他们先前的存粮啃到了骨头。
 
-于是他们不再耽搁，动身踏上归途；面神叫达拉赫走在他身旁，向他打听玫瑰谷及其黝暗人的种种情形。达拉赫告诉他，黝暗人之所以难对付，不在于人多，而在于横行霸道；他们总共不过八百来人，全是能战之兵。至于女子，他们本族并没有，只是随意霸占谷民（the Daleswomen）的女子，与之生养后代；这些孩子全部或大多数都随其生父之族。男孩他们大多养大，女婴则一落地便杀掉；因为他们并不看重自己血统的女子：但除了谷地的女子之外，他们还时常成群结伙到平原（the Plain）的边缘去诱骗过路的行人，把女子掳回去做床奴；其中也有一些，是用价钱从西地人（Westland men）手里买来的。
+于是他们不再耽搁，动身踏上归途；面神叫达拉赫走在他身旁，向他打听玫瑰谷及其黝暗人的种种情形。达拉赫告诉他，黝暗人之所以难对付，不在于人多，而在于横行霸道；他们总共不过八百来人，全是能战之兵。至于女子，他们本族并没有，只是随意霸占谷民（the Daleswomen）的女子，与之生养后代；这些孩子全部或大多数都随其生父之族。男孩他们大多养大，女婴则一落地便杀掉；因为他们并不看重自己血统的女子：但除了谷地的女子之外，他们还时常成群结伙到平原（the Plain）的边缘去诱骗过路的行人，把女子掳回去做床奴；其中也有一些，是用价钱从西土人（Westland men）手里买来的。
 
 至于玫瑰谷本族的人丁，他说男女老少算在一起，约有五千之众；其中约一千人若胆子够大，是可以拿起兵器的，可惜他们全无此胆。然而细细追问之下，他认为一旦两军交锋，他们也许可以从背后袭击其主人。
 
@@ -5474,13 +5579,14 @@ These men said that they had been in the wood more than nine years, so that they
 By then must they get on foot again, and so the talk fell between them; but when they made stay for the night, after they had done their meat, Face-of-god prayed Dallach bring to him some of the latest-come folk from Silverdale, and he brought to him the man and the woman who had been in the Dale within that moon. As to the man, if those of the Earl-folk had been few-spoken from fierceness and wildness, he was no less so from mere dullness and weariness of misery; but the woman’s tongue went glibly enough, and it seemed to pleasure her to talk about her past miseries. As aforesaid, she was better clad than most of those of Rosedale, and indeed might be called gaily clad, and where her raiment was befouled or rent, it was from the roughness of the wood and its weather, and not from the thralldom. She was a young and fair woman, black-haired and grey-eyed. She had washed herself that day in a woodland stream which they had crossed on the road, and had arrayed her garments as trimly as she might, and had plucked some fumitory, wherewith she had made a garland for her head. She sat down on the grass in front of Face-of-god, while the man her mate stood leaning against a tree and looked on her greedily. The Burgdale carles drew near to her to hearken her story, and looked kindly on the twain. She smiled on them, but especially on Face-of-god, and said:
 
 ===Chinese===
-这时他们又得起身上路，谈话就此中断；待到晚间歇下、吃完饭食之后，面神请达拉赫把银谷最晚逃出的几个人领几个来，达拉赫便把那个男子和那个女子领到他跟前——这两人是一个月之内才离开银谷的。至于那个男子，如果说贵胄之民那几个人是因为粗野孤傲而寡言，他则是纯粹因为苦难造成的麻木和厌倦而同样寡言；那女子的舌头却利落得很，谈起自己过往的苦楚，倒似颇为自得。如前所述，她的衣着比大多数玫瑰谷人都好，简直可称鲜丽，衣裳上凡是有污损之处，都是林中的粗砺和风雨所致，并非为奴的痕迹。她是个年轻貌美的女子，黑发灰眼。那天她已在路上所过的一条林间溪水里洗过身，又把衣裳尽可能穿戴整齐，还采了些延胡索，编成一只花环戴在头上。她在面神面前的草地上坐下，她那个汉子却倚着一棵树站着，贪婪地盯着她看。堡谷的汉子们凑近前来听她讲述，和颜悦色地看着这两人。她朝众人笑了笑，却格外朝着面神，说道：
+
+这时他们又得起身上路，谈话就此中断；待到晚间歇下、吃完饭食之后，面神请达拉赫把银谷最晚逃出的几个人领几个来，达拉赫便把那个男子和那个女子领到他跟前——这两人是一个月之内才离开银谷的。至于那个男子，如果说壮士之族那几个人是因为粗野孤傲而寡言，他则是纯粹因为苦难造成的麻木和厌倦而同样寡言；那女子的舌头却利落得很，谈起自己过往的苦楚，倒似颇为自得。如前所述，她的衣着比大多数玫瑰谷人都好，简直可称鲜丽，衣裳上凡是有污损之处，都是林中的粗砺和风雨所致，并非为奴的痕迹。她是个年轻貌美的女子，黑发灰眼。那天她已在路上所过的一条林间溪水里洗过身，又把衣裳尽可能穿戴整齐，还采了些延胡索，编成一只花环戴在头上。她在面神面前的草地上坐下，她那个汉子却倚着一棵树站着，贪婪地盯着她看。堡谷的汉子们凑近前来听她讲述，和颜悦色地看着这两人。她朝众人笑了笑，却格外朝着面神，说道：
 
 ===Original===
 “Thou hast sent for me, lord, and I wot well thou wouldst hear my tale shortly, for it would be long to tell if I were to tell it fully, and bring into it all that I have endured, which has been bitter enough, for all that ye see me smooth of skin and well-liking of body. I have been the bed-thrall of one of the chieftains of the Dusky Men, at whose house many of their great men would assemble, so that ye may ask me whatso ye will; as I have heard much talk and may call it to mind. Now if ye ask me whether I have fled because of the shame that I, a free woman come of free folk, should be a mere thrall in the bed of the foes of my kin, and with no price paid for me, I must needs say it is not so; since over long have we of the Dale been thralls to be ashamed of such a matter. And again, if ye deem that I have fled because I have been burdened with grievous toil and been driven thereto by the whip, ye may look on my hands and my body and ye will see that I have toiled little therewith: nor again did I flee because I could not endure a few stripes now and again; for such usage do thralls look for, even when they are delicately kept for the sake of the fairness of their bodies, and this they may well endure; yea also, and the mere fear of death by torment now and again. But before me lay death both assured and horrible; so I took mine own counsel, and told none for fear of bewrayal, save him who guarded me; and that was this man; who fled not from fear, but from love of me, and to him I have given all that I might give. So we got out of the house and down the Dale by night and cloud, and hid for one whole day in the Dale itself, where I trembled and feared, so that I deemed I should die of fear; but this man was well pleased with my company, and with the lack of toil and beating even for the day. And in the night again we fled and reached the wildwood before dawn, and well-nigh fell into the hands of those who were hunting us, and had outgone us the day before, as we lay hid. Well, what is to say? They saw us not, else had we not been here, but scattered piecemeal over the land. This carle knew the passes of the wood, because he had followed his master therein, who was a great hunter in the wastes, contrary to the wont of these men, and he had lain a night on the burg yonder; therefore he brought me thither, because he knew that thereabout was plenty of prey easy to take, and he had a bow with him; and there we fell in with others of our folk who had fled before, and with Dallach; who e’en now told us what was hard to believe, that there was a fair young man like one of the Gods leading a band of goodly warriors, and seeking for us to bring us into a peaceful and happy land; and this man would not have gone with him because he feared that he might fall into thralldom of other folk, who would take me away from him; but for me, I said I would go in any case, for I was weary of the wood and its roughness and toil, and that if I had a new master he would scarcely be worse than my old one was at his best, and him I could endure. So I went, and glad and glad I am, whatever ye will do with me. And now will I answer whatso ye may ask of me.”
 
 ===Chinese===
-"大人，您差人唤我前来，我深知您想略略听一听我的故事；若要原原本本细讲，把我所受的一切苦都讲进来，那可就长了——我所受的苦已经够苦的了，虽说您看我皮肤光洁、身段齐整。我原是黝暗人一名首领的床奴，他的住处是他们许多大人物聚会议事之所，所以你们要问甚么尽可问我；我在那里听了许多议论，都还记在心里。如今你们若问我：我出逃，是不是因为耻于身为自由人的后代、本是个自由女子，竟在仇敌的床上做个没有身价的小奴——我不得不说，并非如此；我们谷地之人做奴为时已久，这种事早已不以为耻了。再者，你们若以为我是被重活压垮、被鞭子赶着才逃的，你们只消看看我的手和身子，便知我没怎么干过粗活：我又不是受不住隔三差五的几下鞭子才逃的；因为这种待遇，奴隶们是料得到的，即便因为生得貌美被娇养着，也免不了，这些他们也忍得过去；就连时不时死于酷刑的那种恐惧，他们也忍得过去。可摆在我面前的，是一种铁定无疑、又惨不可言的死；于是我自拿主意，为防走漏风声，除了看守我的那个人，我一个也没告诉；那个人便是这一位；他不是因为惧怕才逃的，而是因为爱我，我已把我能给的一切都给了他。于是我们乘着黑夜出得宅去，趁着夜色与云影下了山谷，在谷里整整躲了一天；那一天我浑身战栗、心惊胆战，直以为自己要被活活吓死；这个汉子却因有我作伴、因那一日免了劳役与鞭打而满心欢喜。到了夜里我们又逃，天亮前赶到了野林，险些落进追捕我们的人手里——那些人前一天我们藏身时还走到了我们前头。唉，还说甚么呢？他们没看见我们，不然我们也不会到这里来了，早被零碎抛尸于野了。这个汉子熟悉林中的路径，因为他从前跟着主人进过林——他主人是个在荒地里打猎的好手，与这些人的惯例正相反，还在那边那座山堡上歇过一夜；所以他把我带到那里，因为他知道那一带猎物多、容易下手，而他身上还有一张弓；在那儿我们遇上了另一些先前逃出来的族人，也遇上了达拉赫；他当时对我们说了一件叫人难以置信的事：说有个俊美的年轻人，像天神一般，领着一队雄壮的战士，正寻我们、要把我们带到一个太平快乐的国度去；这一位汉子本不愿随他走，因为怕自己再落到别人为奴、人家又把我从他手里夺走；至于我，我说无论如何我都要去，因为我已厌倦了这林子、厌倦了它的粗砺和劳苦，而且就算我换个新主人，也断不会比我那旧主人最好之时更坏，他那种程度的，我忍得过去。于是我来了，我来了真叫千欢万喜，随你们将我怎样发落。如今，凡你们要问的，我都答。"
+「大人，您差人唤我前来，我深知您想略略听一听我的故事；若要原原本本细讲，把我所受的一切苦都讲进来，那可就长了——我所受的苦已经够苦的了，虽说您看我皮肤光洁、身段齐整。我原是黝暗人一名首领的床奴，他的住处是他们许多大人物聚会议事之所，所以你们要问甚么尽可问我；我在那里听了许多议论，都还记在心里。如今你们若问我：我出逃，是不是因为耻于身为自由人的后代、本是个自由女子，竟在仇敌的床上做个没有身价的小奴——我不得不说，并非如此；我们谷地之人做奴为时已久，这种事早已不以为耻了。再者，你们若以为我是被重活压垮、被鞭子赶着才逃的，你们只消看看我的手和身子，便知我没怎么干过粗活：我又不是受不住隔三差五的几下鞭子才逃的；因为这种待遇，奴隶们是料得到的，即便因为生得貌美被娇养着，也免不了，这些他们也忍得过去；就连时不时死于酷刑的那种恐惧，他们也忍得过去。可摆在我面前的，是一种铁定无疑、又惨不可言的死；于是我自拿主意，为防走漏风声，除了看守我的那个人，我一个也没告诉；那个人便是这一位；他不是因为惧怕才逃的，而是因为爱我，我已把我能给的一切都给了他。于是我们乘着黑夜出得宅去，趁着夜色与云影下了山谷，在谷里整整躲了一天；那一天我浑身战栗、心惊胆战，直以为自己要被活活吓死；这个汉子却因有我作伴、因那一日免了劳役与鞭打而满心欢喜。到了夜里我们又逃，天亮前赶到了野林，险些落进追捕我们的人手里——那些人前一天我们藏身时还走到了我们前头。唉，还说甚么呢？他们没看见我们，不然我们也不会到这里来了，早被零碎抛尸于野了。这个汉子熟悉林中的路径，因为他从前跟着主人进过林——他主人是个在荒地里打猎的好手，与这些人的惯例正相反，还在那边那座山堡上歇过一夜；所以他把我带到那里，因为他知道那一带猎物多、容易下手，而他身上还有一张弓；在那儿我们遇上了另一些先前逃出来的族人，也遇上了达拉赫；他当时对我们说了一件叫人难以置信的事：说有个俊美的年轻人，像天神一般，领着一队雄壮的战士，正寻我们、要把我们带到一个太平快乐的国度去；这一位汉子本不愿随他走，因为怕自己再落到别人为奴、人家又把我从他手里夺走；至于我，我说无论如何我都要去，因为我已厌倦了这林子、厌倦了它的粗砺和劳苦，而且就算我换个新主人，也断不会比我那旧主人最好之时更坏，他那种程度的，我忍得过去。于是我来了，我来了真叫千欢万喜，随你们将我怎样发落。如今，凡你们要问的，我都答。」
 
 ===Original===
 She laid her limbs together daintily and looked fondly on Face-of-god, and the carle scowled at her somewhat at first, but presently, as he watched her, his face smoothed itself out of its wrinkles.
@@ -5494,13 +5600,18 @@ Again spake Face-of-god after a while:
 “Tell me, sister, hast thou heard of any of the Dusky Men being slain in the wood?”
 
 ===Chinese===
+
 她娇娇巧巧地把四肢并拢，含情脉脉地望着面神，那汉子起先还朝她皱着眉头沉脸，可不一会儿，盯着她看着，那脸上的皱纹便自己舒展开了。
 
-面神沉吟片刻，便问那女子近日可曾听到甚么关于黝暗人及其图谋、值得记住的话语；他说："好妹妹，我求你据实而答，因为这件事关系不小。"
+面神沉吟片刻，便问那女子近日可曾听到甚么关于黝暗人及其图谋、值得记住的话语；他说：
 
-她道："俊美的主人，我对您怎敢不说真话？这事最后说的一番话，我记得清清楚楚：那一回我主人折腾了我，我疼过之后没给他好脸色，他便讥讽嘲弄我，说道：你们这些女人以为我们离了你们不行，可你们是蠢货，甚么也不懂；我们要去征服一片新地方，那里的女子多得是，比你们好看得多；我们就要把你们像别的奴隶一样赶到地里去干活，或是去挖银子；那是个甚么滋味，想必你们也明白。他又说，他们要把我们丢给他们一族新来的部众——那部众比他们还要凶蛮得多，他们估计过一个月光景便要进入谷地；所以他们不得不另寻他处。再者，这种话，凡是他们哪一个想起来要嘲弄我们这些床奴，我们都会听见。如今，我那甜蜜的主人，我说的句句是实。"
+「好妹妹，我求你据实而答，因为这件事关系不小。」
 
-过了一会儿，面神又说道："好妹妹，你告诉我，你可曾听说有黝暗人在林中被杀的事么？"
+她道：「俊美的主人，我对您怎敢不说真话？这事最后说的一番话，我记得清清楚楚：那一回我主人折腾了我，我疼过之后没给他好脸色，他便讥讽嘲弄我，说道：你们这些女人以为我们离了你们不行，可你们是蠢货，甚么也不懂；我们要去征服一片新地方，那里的女子多得是，比你们好看得多；我们就要把你们像别的奴隶一样赶到地里去干活，或是去挖银子；那是个甚么滋味，想必你们也明白。他又说，他们要把我们丢给他们一族新来的部众——那部众比他们还要凶蛮得多，他们估计过一个月光景便要进入谷地；所以他们不得不另寻他处。再者，这种话，凡是他们哪一个想起来要嘲弄我们这些床奴，我们都会听见。如今，我那甜蜜的主人，我说的句句是实。」
+
+过了一会儿，面神又说道：
+
+「好妹妹，你告诉我，你可曾听说有黝暗人在林中被杀的事么？」
 
 ===Original===
 “Yea,” she said, and turned pale therewith and caught her breath as one choking; but said in a little while:
@@ -5516,15 +5627,20 @@ And again was she weeping; but Face-of-god said kindly to her: “Weep no more, 
 “Nay,” she said, “never will I go back thither!” and she turned round to him and kissed his feet, and then arose and turned a little toward her mate; and the carle caught her by the hand and led her away, and seemed glad so to do.
 
 ===Chinese===
-"有的，"她说，当即脸色发白，倒抽一口气，像噎住了一般；过了一会儿才道：在我所受的这一切苦楚当中，唯独这一桩我难于向您启齿——这些苦楚我本可以给您讲许多故事，他日您若容许，我一定会讲；只是恐惧使我难以开口。因为实实在在，我出逃的缘由便是：我主人被人用箭射死在林中，被抬了回来；三日后他便要被送上柴堆焚化；我们三个床奴，连同三个最好的男奴，都要先受尽酷刑、再活活烧死在他的火葬堆上；所以我才逃了，又在怀里藏了一柄刀，免得被活捉；可是性命于我毕竟甘甜，多半我也不会真的对自己动手。
 
-她当着众人的面，为自己痛哭失声。面神却道："好妹妹，你可知那人是谁所杀？"
+「有的，」她说，当即脸色发白，倒抽一口气，像噎住了一般；过了一会儿才道：
 
-"不知道，"她仍在抽噎，"这事我一个字也没听见，以我当时那般惊恐，也留意不到。只是别人——在他之前被杀的那些人——的死，还有许多人莫名其妙地失踪，使他们对我们更加狠毒残忍。"
+「在我所受的这一切苦楚当中，唯独这一桩我难于向您启齿——这些苦楚我本可以给您讲许多故事，他日您若容许，我一定会讲；只是恐惧使我难以开口。因为实实在在，我出逃的缘由便是：我主人被人用箭射死在林中，被抬了回来；三日后他便要被送上柴堆焚化；我们三个床奴，连同三个最好的男奴，都要先受尽酷刑、再活活烧死在他的火葬堆上；所以我才逃了，又在怀里藏了一柄刀，免得被活捉；可是性命于我毕竟甘甜，多半我也不会真的对自己动手。」
 
-她又哭了起来；面神和颜悦色地对她说："好妹妹，莫再哭了，如今你这一切苦都要到头了；我心里觉得，我们必能胜过这些恶徒，将他们尽数除灭；那时，整个堡谷随你长住宽住，你自己的山谷也随你自在安居。"
+她当着众人的面，为自己痛哭失声。面神却道：
 
-她道："不，我再也不回那里去了！"她转过身来亲吻他的脚，然后起身，稍稍转向她的汉子；那汉子一把抓住她的手，把她领走了，似乎很高兴能这样。
+「好妹妹，你可知那人是谁所杀？」
+
+「不知道，」她仍在抽噎，「这事我一个字也没听见，以我当时那般惊恐，也留意不到。只是别人——在他之前被杀的那些人——的死，还有许多人莫名其妙地失踪，使他们对我们更加狠毒残忍。」
+
+她又哭了起来；面神和颜悦色地对她说：「好妹妹，莫再哭了，如今你这一切苦都要到头了；我心里觉得，我们必能胜过这些恶徒，将他们尽数除灭；那时，整个堡谷随你长住宽住，你自己的山谷也随你自在安居。」
+
+她道：「不，我再也不回那里去了！」她转过身来亲吻他的脚，然后起身，稍稍转向她的汉子；那汉子一把抓住她的手，把她领走了，似乎很高兴能这样。
 
 ===Original===
 So once again they fell asleep in the woods, and again the next morning fared on their way early that they might come into Burgdale before nightfall. When they stayed a while at noontide and ate, Face-of-god again had talk with the Runaways, and this time with those of Rosedale, and he heard much the same story from them that he had heard before, told in divers ways, till his heart was sick with the hearing of it.
@@ -5534,9 +5650,10 @@ On this last day Face-of-god led his men well athwart the wood, so that he hit W
 As for Red-coat’s company, they had fallen in with no foemen.
 
 ===Chinese===
+
 于是他们又在林中睡下，次日一早又上路，好赶在天黑前进入堡谷。正午歇脚吃饭之时，面神又与逃亡者们交谈，这一回是和那些玫瑰谷人谈；从他们口里，他听到的故事与先前所闻大同小异，只是说法各有不同，听得他心里作呕。
 
-最后这一日，面神领着众人斜穿过林子，恰到好处，未到汉子镇（Carlstead）便接上了野湖径（Wildlake's Way）；他在三月末一个晴朗的日子里、约莫午后四个钟头走下山谷。在山谷入口处，他遇见设下的哨兵，哨兵告诉他并无甚么大消息。厅面（Hall-face）那一队人马在野猪饵（Boars-bait）附近的橡林里，与一伙六十人的恶徒（the Felons）相遇，杀了一些，又把其余的赶跑了——因为那些人逃进纠缠的密丛里，实在难以一路追到老巢：这一仗堡谷人折了两人、伤了五人。
+最后这一日，面神领着众人斜穿过林子，恰到好处，未到汉子镇（Carlstead）便接上了野湖径（Wildlake's Way）；他在三月末一个晴朗的日子里、约莫午后四个小时走下山谷。在山谷入口处，他遇见设下的哨兵，哨兵告诉他并无甚么大消息。厅面（Hall-face）那一队人马在野猪饵（Boars-bait）附近的橡林里，与一伙六十人的恶徒（the Felons）相遇，杀了一些，又把其余的赶跑了——因为那些人逃进纠缠的密丛里，实在难以一路追到老巢：这一仗堡谷人折了两人、伤了五人。
 
 至于红衣（Red-coat）那一队，并未遇上任何敌寇。
 
@@ -5720,7 +5837,7 @@ Now she drew herself up and stood a little way before the Gate and looked forth 
 ===Chinese===
 众人就这样来到堡门之前，瞧啊！新娘（the Bride）正倚在一根扶壁旁，以并不迟钝的目光，注视着涌来的众人。她此刻又换回了女子装束，即一件浅色火焰色外袍，内衬绿色短袍；但她头上仍戴着一顶镀金盔，腰间仍佩着一口剑，以为她对神所立之誓的标记。在那最后一场战事中，她曾随厅面（Hall-face）一同出征，并在阵前立下男子般的功勋，奋勇厮杀，却未曾负伤，待到换防之时便回了堡镇。
 
-此时她挺身站定，在堡门前不远之处，望着那群人；待她目光看见那些逃奴杂在堡谷（Burgdale）的持械汉子之间，她脸上泛起红晕，眼中盈满泪水，站在那里，一半是惊奇，一半是在揣测这些人是谁。她等到石面（Stone-face）走到跟前，便扯住老人的衣袖，将他稍稍拉到一旁，对他说道："朋友，这等排场是何意？是谁给这些人穿戴上如此古怪的装扮？那三个赤身露体、身材高大、面相凶悍却又略带贵气的人，又是谁？"
+此时她挺身站定，在堡门前不远之处，望着那群人；待她目光看见那些逃奴杂在堡谷（Burgdale）的持械汉子之间，她脸上泛起红晕，眼中盈满泪水，站在那里，一半是惊奇，一半是在揣测这些人是谁。她等到石面（Stone-face）走到跟前，便扯住老人的衣袖，将他稍稍拉到一旁，对他说道：「朋友，这等排场是何意？是谁给这些人穿戴上如此古怪的装扮？那三个赤身露体、身材高大、面相凶悍却又略带贵气的人，又是谁？」
 
 ===Original===
 For indeed those three men of the kindreds, when they had gotten into the Dale, and had rested them, and drunk a cup of wine, and when they had seen the chaplets and wreaths of the spring-flowers wherewith they were bedecked, and had smelt the sweet savour of them, fell to walking proudly, heeding not their nakedness; for no rag had they upon them save breech-clouts of deerskin: they had changed weapons with the Burgdale carles; and one had gotten a great axe, which he bore over his shoulder, and the shaft thereof was all done about with copper; and another had shouldered a long heavy thrusting-spear, and the third, an exceeding tall man, bore a long broad-bladed war-sword. Thus they went, brown of skin beneath their flower-garlands, their long hair bleached by the sun falling about their shoulders; high they strode amongst the shuffling carles and tripping women of the later-come thralls. But when they heard the music, and saw that they were coming to the Gate in triumph, strange thoughts of old memories swelled up in their hearts, and they refrained them not from weeping, for they felt that the joy of life had come back to them.
@@ -5744,7 +5861,7 @@ Therewith she smiled on him, and he departed, and she stood a little while, as t
 There she stood as the wind dried the tears upon her cheeks, thinking of the sorrow which these folk had endured, and their stripes and mocking, their squalor and famine; and she wondered and looked on her own fair and shapely hands with the precious finger-rings thereon, and on the dainty cloth and trim broidery of her sleeve; and she touched her smooth cheek with the back of her hand, and smiled, and felt the spring sweet in her mouth, and its savour goodly in her nostrils; and therewith she called to mind the aspect of her lovely body, as whiles she had seen it imaged, all its full measure, in the clear pool at midsummer, or piecemeal, in the shining steel of the Westland mirror. She thought also with what joy she drew the breath of life, yea, even amidst of grief, and of how sweet and pure and well-nurtured she was, and how well beloved of many friends and the whole folk, and she set all this beside those woeful bodies and lowering faces, and felt shame of her sorrow of heart, and the pain it had brought to her; and ever amidst shame and pity of all that misery rose up before her the images of those tall fierce men, and it seemed to her as if she had seen something like to them in some dream or imagination of her mind.
 
 ===Chinese===
-"女儿啊，你问是谁给这些人穿上这等装束？正是苦难把他们打扮成这样；他们的模样，正是我们若贪恋苟活、轻弃美死，从而落入恶徒（the Felons）——即这些人昔日之主——之手后的写照。至于那三个赤身的高大汉子，他们与我们同宗同血，是面神新交的朋友的族人；他们是被征服者中最优秀的一批：早在昔日，他们便已逃离了奴役；正如我们将来或许也要这样做。如今，女儿啊，我劝你既勇毅，便也欢欣起来吧，如此则一切皆安。"
+「女儿啊，你问是谁给这些人穿上这等装束？正是苦难把他们打扮成这样；他们的模样，正是我们若贪恋苟活、轻弃美死，从而落入恶徒（the Felons）——即这些人昔日之主——之手后的写照。至于那三个赤身的高大汉子，他们与我们同宗同血，是面神新交的朋友的族人；他们是被征服者中最优秀的一批：早在昔日，他们便已逃离了奴役；正如我们将来或许也要这样做。如今，女儿啊，我劝你既勇毅，便也欢欣起来吧，如此则一切皆安。」
 
 她闻言对他一笑，他便离去了；她又站了一会儿，看那人群向前涌去，被堡门吞没，目送他们远去；她虽怜悯其余众人，心头所想的，却尽是那几个无所畏惧的高大汉子——他们正是与族人合法通婚的那一血脉之人。
 
@@ -5758,7 +5875,7 @@ So came the Burgdalers and their guests into the street of Burgstead amidst musi
 ===Chinese===
 于是堡谷人携他们的宾客，在乐声与歌声之中，走进了堡镇的街衢；那里人山人海。面神便命人在这些异乡人周围围成一圈，众人依言而行，圈中只有他与逃奴；他扬声说道：
 
-"谷中之民、堡中之民，你们在这里所见的这些穷愁潦倒之人，正是我们的死敌以折磨他们为乐的那一班；那么，让我们以抚恤他们为乐吧。如今，凡自以为衣食丰足有余的，都请站出来，好各自领这两三个朋友——那般愿意相聚一处的人——回自己家去。我既是战首（War-leader），便有此权，我要第一个挑选我愿领入面神之宅（the House of the Face）的人。瞧啊！我要这个人——"（他把手按在达拉赫（Dallach）身上）——"他是我最先遇见的那一个，也是他为我们找来了所有其余的人；其次，我要那边那三个高大汉子，因为我看出他们正是宜于随侍战首、在战场之上追随他的人。"
+「谷中之民、堡中之民，你们在这里所见的这些穷愁潦倒之人，正是我们的死敌以折磨他们为乐的那一班；那么，让我们以抚恤他们为乐吧。如今，凡自以为衣食丰足有余的，都请站出来，好各自领这两三个朋友——那般愿意相聚一处的人——回自己家去。我既是战首（War-leader），便有此权，我要第一个挑选我愿领入面神之宅（the House of the Face）的人。瞧啊！我要这个人——」（他把手按在达拉赫（Dallach）身上）——「他是我最先遇见的那一个，也是他为我们找来了所有其余的人；其次，我要那边那三个高大汉子，因为我看出他们正是宜于随侍战首、在战场之上追随他的人。」
 
 ===Original===
 Therewith he drew the three Men of the Wolf towards him, but Dallach already was standing beside him. And folk rejoiced in Face-of-god.
@@ -5768,11 +5885,12 @@ But the Bride came forward next, and spake to him meekly and simply:
 “War-leader, let me have of the women those who need me most, that I may bring them to the House of the Steer, and try if there be not some good days yet to be found for them, wherein they shall but remember the past grief as an ugly dream.”
 
 ===Chinese===
-说着，他便将那三个狼之子（the Men of the Wolf）拉到自己身边，而达拉赫早已立在他身旁了。众人皆因面神而欢喜。
+
+说着，他便将那三个狼之子民（the Men of the Wolf）拉到自己身边，而达拉赫早已立在他身旁了。众人皆因面神而欢喜。
 
 其后，新娘走上前来，谦和而率直地对他说道：
 
-"战首，让我领走那些女子中最需要我的人吧，好把她们带到犍牛族之宅（the House of the Steer）去，看看是否还能为她们寻得几个好日子，使她们把过去的悲苦只当作一场丑陋的梦来回忆。"
+「战首，让我领走那些女子中最需要我的人吧，好把她们带到犍牛族之宅（the House of the Steer）去，看看是否还能为她们寻得几个好日子，使她们把过去的悲苦只当作一场丑陋的梦来回忆。」
 
 ===Original===
 Then Face-of-god looked on her, and him-seemed he had never seen her so fair; and all the shame wherewith he had beheld her of late was gone from him, and his heart ran over with friendly love towards her as she looked into his face with kindly eyes; and he said:
@@ -5786,11 +5904,11 @@ Then came forward one after other of the worthy goodmen of the Dale, and especia
 ===Chinese===
 面神看着她，只觉自己从未见过她如此美丽；近来他看她时心中所有的那份羞愧，此刻已荡然无存，当她和善地望着他的脸时，他的心溢满了对她的友爱之情；他说道：
 
-"族姐，随你的善心所愿去挑吧，被你挑中的人，必是有福的。"
+「族姐，随你的善心所愿去挑吧，被你挑中的人，必是有福的。」
 
 她庄重地低下头，从宾客中挑了四个最为愁苦可怜的女子，她们的族中并无男子开口要随同前去；她便领着其中一人之手，径自回家去了；这一对一同穿行于日影与树阴之间，那可怜人与这最美的女子同行，倒是奇异的景象。
 
-其后，谷中那些体面的户主一个接一个走上前来，尤其是那些上了年纪的，他们或领走一人，或两人，或三人；常有男子愿随女子同去，或女子愿随男子同去，也不曾有人驳回。如此一来，所有宾客都被分派尽了，那些不得不空手而归的户主，心中大为不满；一人会对另一人说："某某啊，莫要沮丧；这个客人，若他愿意，便算我们两人共有的，在你我两家一月一轮地住；不过头一个月归我，因为是我先来的。"诸如此类，不一而足。
+其后，谷中那些体面的户主一个接一个走上前来，尤其是那些上了年纪的，他们或领走一人，或两人，或三人；常有男子愿随女子同去，或女子愿随男子同去，也不曾有人驳回。如此一来，所有宾客都被分派尽了，那些不得不空手而归的户主，心中大为不满；一人会对另一人说：「某某啊，莫要沮丧；这个客人，若他愿意，便算我们两人共有的，在你我两家一月一轮地住；不过头一个月归我，因为是我先来的。」诸如此类，不一而足。
 
 ===Original===
 Now to prevent the time to come, it may be said about the Runaways, that when they had been a little while amongst the Burgdalers, well fed and well clad and kindly cherished, it was marvellous how they were bettered in aspect of body, and it began to be seen of them that they were well-favoured people, and divers of the women exceeding goodly, black-haired and grey-eyed, and very clear-skinned and white-skinned; most of them were young, and the oldest had not seen above forty winters. They of Rosedale, and especially such as had first fled away to the wood, were very soon seen to be merry and kindly folk; but they who had been longest in captivity, and notably those from Silverdale who were not of the kindreds, were for a long time sullen and heavy, and it availed little to trust to them for the doing of work; albeit they would follow about their friends of Burgdale with the love of a dog; also they were, divers of them, somewhat thievish, and if they lacked anything would liefer take it by stealth than ask for it; which forsooth the Burgdale men took not amiss, but deemed of it as a jest rather.
@@ -5820,7 +5938,7 @@ And when the men in the Hall beheld such goodly warriors, and remembered their g
 
 厅中众人见到如此英武的战士，又想起他们方才所受的苦，全都站起身来，为他们欢呼。面神陪着他们走过厅堂，立于高台之前，说道：
 
-"堡谷的长老啊、面神之宅的首领啊，我在这里给你们带来的是我们敌人的敌人，是我在野林（the Wildwood）中所遇、邀至我家的客人；据我看，他们将成为我们的朋友，在征战之日与我们并肩而立。所以我说，要么连同这些客人一并收下我，要么把我们一同逐出门外；你若肯收留他们，便请给他们安排你认为相称的座位。"
+「堡谷的长老啊、面神之宅的首领啊，我在这里给你们带来的是我们敌人的敌人，是我在野林（the Wildwood）中所遇、邀至我家的客人；据我看，他们将成为我们的朋友，在征战之日与我们并肩而立。所以我说，要么连同这些客人一并收下我，要么把我们一同逐出门外；你若肯收留他们，便请给他们安排你认为相称的座位。」
 
 ===Original===
 Then stood up the Alderman and said:
@@ -5836,15 +5954,15 @@ Therewith he stood up and drank the health of the War-leader and the Guests: and
 ===Chinese===
 于是长老（the Alderman）站起身来，说道：
 
-"银谷与玫瑰谷的人们，我欢迎你们！做我们的朋友吧，只要你们觉得如意，便在这里与我们同住，与我们共享我们所有的一切。面神儿啊，引这些武士到高台上你身边的座位去，尽你所知尽力地款待他们吧。"
+「银谷与玫瑰谷的人们，我欢迎你们！做我们的朋友吧，只要你们觉得如意，便在这里与我们同住，与我们共享我们所有的一切。面神儿啊，引这些武士到高台上你身边的座位去，尽你所知尽力地款待他们吧。」
 
 面神便把他们引上高台，坐在他父亲的右手边，达拉赫坐在他的右手，再过去是狼石；其下坐着石面，以便有一个谷中之人陪他们说话、侍奉他们；石面右手边先坐枪拳，再坐神仆。众人坐定，肉肴已上桌，铁面（Iron-face）转向他的儿子面神，握住他的手，扬声说道，好让许多人都能听见：
 
-"面神儿啊，金鬃（Gold-mane）儿啊，你带来的既有厄运，也有好运。前些时你信步走入野林，从那梦之乡中寻觅连你自己也说不清的东西，给我们带回的不过是悲愁与耻辱；而如今你随邻里一同出去、寻你的仇敌而去，却满载着赐予我们的荣光与欢愉而归，我们为你的馈赠致谢，我说你是个有福气的人。族亲啊，我以此杯祝你，祝你的福气长存不衰。"
+「面神儿啊，金鬃（Gold-mane）儿啊，你带来的既有厄运，也有好运。前些时你信步走入野林，从那梦之乡中寻觅连你自己也说不清的东西，给我们带回的不过是悲愁与耻辱；而如今你随邻里一同出去、寻你的仇敌而去，却满载着赐予我们的荣光与欢愉而归，我们为你的馈赠致谢，我说你是个有福气的人。族亲啊，我以此杯祝你，祝你的福气长存不衰。」
 
 说着他便站起身来，为战首与众宾客祝饮：众人想起他在门会（the Gate-thing）上的那场怒火，此刻无不格外欣喜，一边饮那祝酒，一边欢呼雀跃，面神之宅中的盛宴变得极为热闹欢腾；至于那场将来之战，在他们看来，仿佛早已凯旋、尘埃落定一般。
 
-## XXX Hall-Face Goeth Toward Rosedale / XXX 厅面赴玫瑰谷
+## XXX Hall-Face Goeth Toward Rosedale / 三十 厅面赴玫瑰谷
 
 ===Original===
 On the morrow Face-of-god took counsel with Hall-face and Stone-face as to what were best to be done, and they sat on the dais in the Hall to talk it over.
@@ -5866,9 +5984,10 @@ It was yet twenty days till the Great Folk-mote should beholden, and to Hall-fac
 Now was Face-of-god of the same mind as Stone-face; and he said moreover: “When we go to Rosedale we must abide there a while unless we be overthrown. For if ye conquer it and come away at once, presently shall the tidings come to the ears of the Dusky Men in Silverdale, and they shall join themselves to those of Rosedale who have fled before you, and between them they shall destroy the unhappy people therein; for ye cannot take them all away with you: and that shall they do all the more now, when they look to have new thralls in Burgdale, both men and women. And this we may not suffer, but must abide till we have met all our foemen and have overcome them, so that the poor folk there shall be safe from them till they have learned how to defend their dale. Now my rede is, that we send out the War-arrow at once up and down the Dale, and to the Shepherds and Woodlanders, and appoint a day for the Muster and Weapon-show of all our Folk, and that day to be the day before the Spring Market, that is to say, four days before the Great Folk-mote, and meantime that we keep sure watch about the border of the wood, and now and again scour the wood, so as to clear the Dale of their wandering bands.”
 
 ===Chinese===
-石面道：“玫瑰谷之能战之丁，料来不下千人；纵我军突袭、初时出其不意，他们亦必顽抗到底；故我军所遣，不可较敌少了多少，如此则堡谷精壮尽出，一旦有变，我等留守之人唯有困守家中。”
 
-面神之意与石面相同；又道：“我等若赴玫瑰谷，除非兵败，否则必得在那驻扎一段时日。因为若攻下其地旋即撤回，则消息很快便会传入银谷黝暗人之耳，他们必将与玫瑰谷溃逃之敌合流，合力残害当地苦命之民——因汝等不能将他们尽数携走：而如今他们正盘算在堡谷再掳男女新奴，此种恶行必将更甚。此事实不可忍，我等必须留下，与众敌一一交锋并尽行击败，好让那里穷苦之民得免荼毒，直到他们学会如何守卫自家山谷。我的主意是：即刻向谷中上下、向牧羊之民与林中之民传发战箭，择定全族集结受阅之期——即春市前一日，亦即民众大会之前四日——同时于林缘严加巡逻，并不时扫荡林中，以肃清谷内游窜之敌队。”
+石面道：「玫瑰谷之能战之丁，料来不下千人；纵我军突袭、初时出其不意，他们亦必顽抗到底；故我军所遣，不可较敌少了多少，如此则堡谷精壮尽出，一旦有变，我等留守之人唯有困守家中。」
+
+面神之意与石面相同；又道：「我等若赴玫瑰谷，除非兵败，否则必得在那驻扎一段时日。因为若攻下其地旋即撤回，则消息很快便会传入银谷黝暗人之耳，他们必将与玫瑰谷溃逃之敌合流，合力残害当地苦命之民——因汝等不能将他们尽数携走：而如今他们正盘算在堡谷再掳男女新奴，此种恶行必将更甚。此事实不可忍，我等必须留下，与众敌一一交锋并尽行击败，好让那里穷苦之民得免荼毒，直到他们学会如何守卫自家山谷。我的主意是：即刻向谷中上下、向牧羊之民与林中汉子传发战箭，择定全族集结受阅之期——即春市前一日，亦即民众大会之前四日——同时于林缘严加巡逻，并不时扫荡林中，以肃清谷内游窜之敌队。」
 
 ===Original===
 “Yea,” said Hall-face; “and I pray thee, brother, let me have an hundred of men and thy Dallach, and let us go somewhat deep into the wood towards Rosedale, and see what we may come across; peradventure it might be something better than hart or wild-swine.”
@@ -5878,11 +5997,11 @@ Said Face-of-god: “I see no harm therein, if Dallach goeth with thee freely; f
 At this word Hall-face’s eyes gleamed with joy, and he went out from the Hall straightway and sought Dallach, and found him at the Gate. Iron-face had given him a new sword, a good one, and had bidden him call it Thicket-clearer, and he would not leave it any moment of the day or night, but would lay it under his pillow at night as a child does with a new toy; and now he was leaning against a buttress and drawing the said sword half out of the scabbard and poring over its blade, which was indeed fair enough, being wrought with dark grey waving lines like the eddies of the Weltering Water.
 
 ===Chinese===
-厅面道：“正是；并请吾兄允我领壮士一百、并借汝之达拉赫一用，让我等往玫瑰谷方向深入林中一行，看看有何机缘；说不定所遇比猎鹿、猎野猪更为可观。”
+厅面道：「正是；并请吾兄允我领壮士一百、并借汝之达拉赫一用，让我等往玫瑰谷方向深入林中一行，看看有何机缘；说不定所遇比猎鹿、猎野猪更为可观。」
 
-面神道：“此事无妨，但须达拉赫自愿随行；我定不加逼迫于他或其他逃亡者。然我想，汝能识得赴玫瑰谷之路，亦非坏事；因我心有所算——攻打银谷之时，当遣一队人马赴玫瑰谷，让那些嗜杀之徒在自家也忙上一阵。故汝且去寻达拉赫，速速点齐人马；动身越早越好。但有一言相嘱：此去勿过三日，以便及早归家。”
+面神道：「此事无妨，但须达拉赫自愿随行；我定不加逼迫于他或其他逃亡者。然我想，汝能识得赴玫瑰谷之路，亦非坏事；因我心有所算——攻打银谷之时，当遣一队人马赴玫瑰谷，让那些嗜杀之徒在自家也忙上一阵。故汝且去寻达拉赫，速速点齐人马；动身越早越好。但有一言相嘱：此去勿过三日，以便及早归家。」
 
-闻此言，厅面双目顿生光彩，立即辞出厅堂，去寻达拉赫，于城门处找到他。铁面曾赠他一柄新剑，剑甚精良，并嘱其名为“辟丛”；他日夜片刻不离此剑，夜间便置于枕下，犹如孩童得了新玩具一般；此刻他正倚在一处撑壁之上，将这柄剑自鞘中抽出一半，端详剑身——剑身确也精良，镌有暗灰色水波纹，正如翻滚河之回旋。
+闻此言，厅面双目顿生光彩，立即辞出厅堂，去寻达拉赫，于城门处找到他。铁面曾赠他一柄新剑，剑甚精良，并嘱其名为「辟丛」；他日夜片刻不离此剑，夜间便置于枕下，犹如孩童得了新玩具一般；此刻他正倚在一处撑壁之上，将这柄剑自鞘中抽出一半，端详剑身——剑身确也精良，镌有暗灰色水波纹，正如翻滚河之回旋。
 
 ===Original===
 So Hall-face greeted him, and smiled and said:
@@ -5893,10 +6012,10 @@ And therewith he drew Thicket-clearer right out of his sheath and waved him in t
 
 ===Chinese===
 厅面上前见礼，含笑说道：
-“客人，汝若愿意，不妨带着这柄汝所钟爱的、家父所制之新剑，去走一遭，也好让它开个欢心。”
-达拉赫道：“正是。我猜汝是欲步汝兄之后尘，以为我是能引汝上路之人，且要走得比他更远；虽或有人以为，我于玫瑰谷及其一带一时之间所见已够多了，然我仍愿随汝同去；因为如今我已重新是个男子汉了——身心皆是。”
+「客人，汝若愿意，不妨带着这柄汝所钟爱的、家父所制之新剑，去走一遭，也好让它开个欢心。」
+达拉赫道：「正是。我猜汝是欲步汝兄之后尘，以为我是能引汝上路之人，且要走得比他更远；虽或有人以为，我于玫瑰谷及其一带一时之间所见已够多了，然我仍愿随汝同去；因为如今我已重新是个男子汉了——身心皆是。」
 
-说罢，他将“辟丛”剑整个抽出鞘来，在空中一挥。厅面见他如此，心中欢喜，言道有他相助，甚为满意。于是二人同去点齐人马，次日厅面便启程，带着达拉赫与一百四十名壮士进入野林。
+说罢，他将「辟丛」剑整个抽出鞘来，在空中一挥。厅面见他如此，心中欢喜，言道有他相助，甚为满意。于是二人同去点齐人马，次日厅面便启程，带着达拉赫与一百四十名壮士进入野林。
 
 ===Original===
 But as for Face-of-god, he fared up and down the Dale following the War-arrow, and went into all houses, and talked with the folk, both young and old, men and women, and told them closely all that had betid and all that was like to betide; and he was well pleased with that which he saw and heard; for all took his words well, and were nought afeard or dismayed by the tidings; and he saw that they would not hang aback. Meantime the days wore, and Hall-face came not back till the seventh day, and he brought with him twelve more Runaways, of whom five were women. But he had lost four men, and had with him Dallach and five others of the Dalesmen borne upon litters sore hurt; and this was his story:
@@ -5906,11 +6025,12 @@ They got to the Burg of the Runaways on the forenoon of the third day, and there
 As for the other runaways, namely, five women and two more carles—they had gotten them close to the entrance into Silverdale, where by night and cloud they came on a campment of the Dusky Men, who were leading home these seven poor wretches, runaways whom they had caught, that they might slay them most evilly in Rosestead. So Hall-face fell on the Dusky Men, and delivered their captives, but slew not all the foe, and they that fled brought pursuers on them who came up with them the next day, so near was Rosedale, though they made all diligence homeward. The Burgdalers must needs turn and fight with those pursuers, and at last they drave them aback so that they might go on their ways home. They let not the grass grow beneath their feet thereafter, till they were assured by meeting a band of the Woodlanders, who had gone forth to help them, and with whom they rested a little. But neither so were they quite done with the foemen, who came upon them next day a very many: these however they and the Woodlanders, who were all fresh and unwounded and very valiant, speedily put to the worse; and so they came on to Burgstead, leaving those of them who were sorest hurt to be tended by the Woodlanders at Carlstead, who, as might be looked for, deal with them very lovingly.
 
 ===Chinese===
+
 至于面神，他则奔走于谷中上下，循战箭所传之处，挨门挨户登门，与男女老少一一相谈，将已发生之事、将发生之事，原原本本告诉他们；他于所见所闻颇为满意：众人皆能虚心听受其言，对消息既不畏惧，亦不气馁；他看得出众人不会退缩。期间时日推移，厅面直至第七日方归，又带回十二名逃亡者，其中五人为女子。但他折损了四名部下，随行的达拉赫与另外五名谷民则身受重伤，以担架抬回；他所禀报如下：
 
-第三日上午，他们抵达逃亡者之堡，在那里遇见五名逃亡之男子——这些人那一日错过了与达拉赫的会合，然已知事情经过；因其中一人当时染病，未能随行，他将始末告诉了其余人：故此刻他们在逃亡者之堡附近徘徊，仍盼着达拉赫或会再来；见到堡谷之人，欢欣莫名，并将河中所捕之鳟鱼献上。
+第三日上午，他们抵达逃奴堡，在那里遇见五名逃亡之男子——这些人那一日错过了与达拉赫的会合，然已知事情经过；因其中一人当时染病，未能随行，他将始末告诉了其余人：故此刻他们在逃奴堡附近徘徊，仍盼着达拉赫或会再来；见到堡谷之人，欢欣莫名，并将河中所捕之鳟鱼献上。
 
-至于其余逃亡者——即五名女子与另外两名男子——他们已逼近银谷入口，在那里，借夜色与阴云之掩护，他们撞见黝暗人的一队营帐，这些黝暗人正将这七个可怜人押回老家——这都是他们捕获的逃亡者，预备带到玫瑰镇极其残酷地处死。于是厅面率众突袭黝暗人，救出俘虏，但未能将敌兵尽数诛杀；逃脱之人引来追兵，次日便追上他们——玫瑰谷离此之近如此——虽然堡谷之人全力赶路回家，亦所不免。堡谷之人不得不回头迎战追兵，最终将追兵击退，方能继续赶路归家。此后他们片刻不敢耽搁，直到遇见一队出林接应的林中之民，方才放心，与他们略作歇息。但即便如此，敌人仍未罢休，次日又大举来攻，人数甚众：然堡谷之人与林中之民合力应战——林中之民气力正盛、一无伤损、勇悍异常——顷刻便将敌军击溃；他们这才回到堡镇，其中伤势最重者留在汉子镇由林中之民照看——果不其然，林中之民待他们极尽亲厚。
+至于其余逃亡者——即五名女子与另外两名男子——他们已逼近银谷入口，在那里，借夜色与阴云之掩护，他们撞见黝暗人的一队营帐，这些黝暗人正将这七个可怜人押回老家——这都是他们捕获的逃亡者，预备带到玫瑰镇极其残酷地处死。于是厅面率众突袭黝暗人，救出俘虏，但未能将敌兵尽数诛杀；逃脱之人引来追兵，次日便追上他们——玫瑰谷离此之近如此——虽然堡谷之人全力赶路回家，亦所不免。堡谷之人不得不回头迎战追兵，最终将追兵击退，方能继续赶路归家。此后他们片刻不敢耽搁，直到遇见一队出林接应的林中汉子，方才放心，与他们略作歇息。但即便如此，敌人仍未罢休，次日又大举来攻，人数甚众：然堡谷之人与林中汉子合力应战——林中汉子气力正盛、一无伤损、勇悍异常——顷刻便将敌军击溃；他们这才回到堡镇，其中伤势最重者留在汉子镇由林中汉子照看——果不其然，林中汉子待他们极尽亲厚。
 
 ===Original===
 It was in the first fight that they suffered that loss of slain and wounded; and therein the newly delivered thralls fought valiantly against their masters: as for Dallach, it was no marvel, said Hall-face, that he was hurt; but rather a marvel that he was not slain, so little he recked of point and edge, if he might but slay the foemen.
@@ -5924,7 +6044,7 @@ But Face-of-god himself went up amongst the Shepherds, and abode with a goodman 
 
 厅面所禀便是如此；面神自悔当时允他此行，实为不智——杀几个黝暗人，比之折损这许多堡谷之人，所得实在太轻；然他亦为那些逃亡者获救而喜，以为此亦确是收获。但此后他决意按兵不动，直到有民强的消息传来；于是除了自牧羊之民之地至东面隘口之上荒原一路守备山谷之外，别无他事。
 
-面神则亲自前往牧羊之民之间，投宿于一位名叫“绿堡下之猎犬”的家长家中；那人将四乡之人召集到他这里，众人登上绿堡，坐在青草地上，由他向众人讲说——如同对其他人讲的一样——已经做了什么、还须做什么。众人皆欣然倾听，他相信众人不会畏缩，因他们都同心同德，誓与堡谷之友人同生共死；他们表示，赴民众大会之时所要带的话，唯此一语，别无他言。
+面神则亲自前往牧羊之民之间，投宿于一位名叫「绿堡下之猎犬」的家长家中；那人将四乡之人召集到他这里，众人登上绿堡，坐在青草地上，由他向众人讲说——如同对其他人讲的一样——已经做了什么、还须做什么。众人皆欣然倾听，他相信众人不会畏缩，因他们都同心同德，誓与堡谷之友人同生共死；他们表示，赴民众大会之时所要带的话，唯此一语，别无他言。
 
 ===Original===
 So he went away well-pleased, and he fared on thence to the Woodlanders, and guested at the house of a valiant man hight War-grove, who on the morrow morn called the folk together to a green lawn of the Wildwood, so that there was scarce a soul of them that was not there. Then he laid the whole matter before them; and if the Dalesmen had been merry and ready, and the Shepherds stouthearted and friendly, yet were the Woodlanders more eager still, so that every hour seemed long to them till they stood in their war-gear; and they told him that now at last was the hour drawing nigh which they had dreamed of, but had scarce dared to hope for, when the lost way should be found, and the crooked made straight, and that which had been broken should be mended; that their meat and drink, and sleeping and waking, and all that they did were now become to them but the means of living till the day was come whereon the two remnants of the children of the Wolf should meet and become one Folk to live or die together.
@@ -5934,7 +6054,8 @@ Then went Face-of-god back to Burgstead again, and as he stood anigh the Thingst
 Thereafter till the day of the Weapon-show there is nought to tell of, save that Dallach and the other wounded men began to grow whole again; and all men sat at home, or went on the woodland ward, expecting great tidings after the holding of the Folk-mote.
 
 ===Chinese===
-于是他心满意足地离去，自此前往林中之民处，投宿于一位名叫“战林”的勇士家中；次日清晨，那人将众人召集到野林一片青草地上，几乎无人不到。他便将整件事的原委向众人陈述：若说谷民踊跃乐意、牧羊之民坚毅热诚，则林中之民尤有过之——盼着披甲执兵之时，每一刻都觉得漫长；他们告诉他，他们梦寐以求、却几乎不敢企盼的那一刻，终于临近了——迷失之路将被寻回，弯曲之物将被掰直，破碎之物将被修补；他们如今衣食起居、一切所行，皆不过是为了活到那一天——狼之子孙的两支遗民将相会合流，成为一个民族，同生共死。
+
+于是他心满意足地离去，自此前往林中汉子处，投宿于一位名叫「战林」的勇士家中；次日清晨，那人将众人召集到野林一片青草地上，几乎无人不到。他便将整件事的原委向众人陈述：若说谷民踊跃乐意、牧羊之民坚毅热诚，则林中汉子尤有过之——盼着披甲执兵之时，每一刻都觉得漫长；他们告诉他，他们梦寐以求、却几乎不敢企盼的那一刻，终于临近了——迷失之路将被寻回，弯曲之物将被掰直，破碎之物将被修补；他们如今衣食起居、一切所行，皆不过是为了活到那一天——狼之子民的两支遗民将相会合流，成为一个民族，同生共死。
 
 于是面神又回到堡镇，当他再次立于议事坪近旁，俯瞰这山谷——一如去年秋天他所见的那样——他想到，所有已经做成的、所有已经许下的承诺，都使大地的苦痛逐渐消散；如今他与山谷将赐予居者的安乐岁月之间，唯有集结大军于战场、最后通牒说尽、第一击挥下的那一日。于是他满怀欣慰地走下港路。
 
@@ -5948,7 +6069,8 @@ Now on the day appointed for the Weapon-show came the Folk flockmeal to the grea
 Then all men fell to pitching of tents and tilting over of wains; for the April sun was hot in the Dale, and when he arose the meads were gay with more than the spring flowers; for the tents and the tilts were stained and broidered with many colours, and there was none who had not furbished up his war-gear so that all shone and glittered. And many wore gay surcoats over their armour, and the women were clad in all their bravery, and the Houses mostly of a suit; for one bore blue and another corn-colour, and another green, and another brazil, and so forth, and all gleaming and glowing with broidery of gold and bright hues. But the women of the Shepherds were all clad in white, embroidered with green boughs and red blossoms, and the Woodland women wore dark red kirtles. Moreover, the women had set garlands of flowers on their heads and the helms of the men, and for the most part they were slim of body and tall and light-limbed, and as dainty to look upon as the willow-boughs that waved on the brook-side.
 
 ===Chinese===
-到了预定的武器大阅（Weapon-show）之日，众民如潮涌至那片广袤草甸——那草甸为野湖溪（Wildlake）所截分，溪水由此处汇入翻滚河（the Weltering Water）。清晨时分，日头尚未升起，载满妇孺的大车便已开始络绎而来。又有牧羊之乡的小马与驴子，每头牲口上坐着两三个少女或孩童，车旁或牲口边，便是家中的汉子们，披挂齐整、神采飞扬地大步而行。至于林中之民，男女老少、长者少年与年轻少女，从汉子镇（Carlstead）鱼贯而出林，唯愿这一日能在日出之前起始、日落之前结束。
+
+到了预定的武器大阅（Weapon-show）之日，众民如潮涌至那片广袤草甸——那草甸为野湖溪（Wildlake）所截分，溪水由此处汇入翻滚河（the Weltering Water）。清晨时分，日头尚未升起，载满妇孺的大车便已开始络绎而来。又有牧羊之乡的小马与驴子，每头牲口上坐着两三个少女或孩童，车旁或牲口边，便是家中的汉子们，披挂齐整、神采飞扬地大步而行。至于林中汉子，男女老少、长者少年与年轻少女，从汉子镇（Carlstead）鱼贯而出林，唯愿这一日能在日出之前起始、日落之前结束。
 
 于是众人纷纷动手搭帐篷、支起车篷；盖因谷中四月，日头已烈；待日头升起，草甸上比春花更绚烂的，是那染绣斑斓的帐篷与车篷：人人皆将自己甲胄兵刃打磨一新，处处闪亮夺目。许多人甲外更罩鲜艳罩袍（surcoat），妇人们皆盛装而出，各氏族多为一色装束：有蓝色，有谷穗色，有绿色，有苏木红，不一而足；金线与诸般鲜色绣出之花纹熠熠生辉。然牧羊人之妇皆衣白，绣以青枝红花；林中妇人身着暗红短袍（kirtle）。妇人们更将花环戴在头上、戴在男子的盔上；她们大多身段纤细、体态高挑、四肢轻盈，望之婀娜可爱，恰如溪边摇曳之柳枝。
 
@@ -5960,11 +6082,12 @@ Now by then the sun was fully up there was a great throng on the Portway, and th
 So when the Dale-wardens who were down in the meadow heard the music and beheld who were coming, they bade the companies of the Dale and the Shepherds and the Woodlanders who were down there to pitch their banners in a half circle about the ingle of the meadow which was made by the streams of Wildlake and the Weltering Water, and gather to them to be ordered there under their leaders of scores and half-hundreds and hundreds; and even so they did. But the banners of the Dale without the Burg were the Bridge, and the Bull, and the Vine, and the Sickle. And the Shepherds had three banners, to wit Greenbury, and the Fleece, and the Thorn.
 
 ===Chinese===
+
 那收留逃奴（the Runaways）的主人们，也将客人们带到了此处——这些客人如今已在新得的安乐日子里好转了许多；这班可怜人见了这番盛况，大为惊叹，几乎不知身在何处；而其中有人，则被勾起了奴役之前那些欢乐日子的回忆，想起所失的一切，心头一时沉重，直至看见各族武士鱼贯进入草甸，才想起他们为何身披铁甲。
 
 待到日头完全升起，港路（the Portway）之上已是人潮涌动——那是堡（the Burg）中之民，正前往阅兵草甸。甲士们走在人群当中，为首的便是战首（the War-leader），他前面是面族（the Face）的旗帜，旗上绘着那头部光芒环绕的神像。武士队伍的殿后，则是长老（the Alderman）与众堡卫（the Burg-wardens），他们前面打着堡旗，旗上绘着堡门与诸塔楼；而介于前后两面旗之间的，是犍牛族（the Steer）的旗号——绿底上一头白色牲口。
 
-草甸上的谷卫（the Dale-wardens）听见乐声、看见来者是谁，便下令谷中各队、牧羊之民、林中之民在野湖溪与翻滚河相汇所成的草甸角落处，列成半圆阵、竖起各自的旗帜，并在廿长（leaders of scores）、半百长（half-hundred-leaders）、百长（hundred-leaders）之下整队听令；众人依令而行。堡谷在堡以外的旗号，是桥族（the Bridge）、公牛族（the Bull）、葡藤族（the Vine）、镰族（the Sickle）。牧羊之民则有旗三面，即绿堡（Greenbury）、羊绒旗（the Fleece）、荆棘旗（the Thorn）。
+草甸上的谷卫（the Dale-wardens）听见乐声、看见来者是谁，便下令谷中各队、牧羊之民、林中汉子在野湖溪与翻滚河相汇所成的草甸角落处，列成半圆阵、竖起各自的旗帜，并在廿长（leaders of scores）、半百长（half-hundred-leaders）、百长（hundred-leaders）之下整队听令；众人依令而行。堡谷在堡以外的旗号，是桥族（the Bridge）、公牛族（the Bull）、葡藤族（the Vine）、镰族（the Sickle）。牧羊之民则有旗三面，即绿堡（Greenbury）、羊绒旗（the Fleece）、荆棘旗（the Thorn）。
 
 ===Original===
 As for the Woodlanders, they said that they were abiding their great banner, but it should come in good time; "and meantime," said they, "here are the war-tokens that we shall fight under; for they are good enough banners for us poor men, the remnant of the valiant of time past." Therewith they showed two great spears, and athwart the one was tied an arrow, its point dipped in blood, its feathers singed with fire; and they said, "This is the banner of the War-shaft."
@@ -5976,9 +6099,10 @@ Smiled the Dale-wardens, and said that these were good banners to fight under; a
 Now the Dale-wardens went to the entrance from the Portway to the meadow, and there met the Men of the Burg, and two of them went one on either side of the War-leader to show him to his seat, and the others abode till the Alderman and Burg-wardens came up, and then joined themselves to them, and the horns blew up both in the meadow and on the road, and the newcomers went their ways to their appointed places amidst the shouts of the Dalesmen; and the women and children and old men from the Burg followed after, till all the mead was covered with bright raiment and glittering gear, save within the ring of men at the further end.
 
 ===Chinese===
-至于林中之民，他们说在等他们的大旗，那旗自会按时而来；"与此同时，"他们道，"这便是我们要在其下作战的战记；对我们这些可怜人——往昔壮士之余裔——来说，这已是够好的旗帜了。"说着便亮出两杆长枪：其中一杆横绑着一支箭，箭头蘸过血，箭羽为火所燎焦；他们道："这便是战箭旗（the War-shaft）。"
 
-另一杆枪上空无一物；但枪头硕大修长，他们将钢头磨得锃亮，日头一照便射出一道光来，远远即可望见。他们道："这便是长枪之旗（the Spear）！下面那群乌鸦聚集之处，你们将要看见一面旗子飘在我们头顶。那里将有许多母亲之子倒下。"
+至于林中汉子，他们说在等他们的大旗，那旗自会按时而来；「与此同时，」他们道，「这便是我们要在其下作战的战记；对我们这些可怜人——往昔壮士之余裔——来说，这已是够好的旗帜了。」说着便亮出两杆长枪：其中一杆横绑着一支箭，箭头蘸过血，箭羽为火所燎焦；他们道：「这便是战箭旗（the War-shaft）。」
+
+另一杆枪上空无一物；但枪头硕大修长，他们将钢头磨得锃亮，日头一照便射出一道光来，远远即可望见。他们道：「这便是长枪之旗（the Spear）！下面那群乌鸦聚集之处，你们将要看见一面旗子飘在我们头顶。那里将有许多母亲之子倒下。」
 
 谷卫们微微一笑，说这都是作战的好旗帜；旁边的人则大声喝彩，称赞林中汉子（the Woodland Carles）的勇武。
 
@@ -5992,9 +6116,10 @@ On the left side of Face-of-god stood the men of the Face all glittering in thei
 There then stood the ring of men, each company under its banner; and beyond them stood the women and children and men unmeet for battle; and beyond them again the tilted wains and the tents.
 
 ===Chinese===
+
 战首便来到那设于前述角落处的草皮座位前；他立于座旁，等候长老与众卫事在身后一座比他更高的座位上落座；他下方那级台阶上，坐着书吏（the Scrivener），手执笔、墨角、羊皮卷，旁人已为他备好一面光滑盾牌，用以书写。
 
-面神左侧站着面族之众，甲胄鲜明、光彩夺目；其中便有狼石（Wolf-stone）及其两名同伴，只是达拉赫（Dallach）的伤尚未痊愈。其右侧是犍牛族之众：此族之首是一位白须老者，乃新娘之外祖，盖因其父已逝；而立在他身边的，不是别人，正是新娘自己，身着华美军装；多数人皆以为她望之恍若方自诸神之城（the City of the Gods）而来；然细看她的人则觉她眼睑沉重、面色憔悴，似是十分倦怠。纵然如此，凡她所过之处、凡目视她之人——而人人皆注视她——必兴起一阵赞美怜爱的低语；妇人们，尤其是年轻妇人，都说她此举何其壮美，又何其相称；其中有些便要披甲上阵，与汉子们同赴战场；这些人里有些庄重肃穆——其后事果然证实了——也有些不过信口一说；还有些便开始夸耀自己能跑、能爬、能泅水、能射箭，又捋起衣袖露出胳膊，以示自己气力如何了得：她们的胳膊虽白皙，倒也确实并非弱质。
+面神左侧站着面族之众，甲胄鲜明、光彩夺目；其中便有狼石（Wolf-stone）及其两名同伴，只是达拉赫（Dallach）的伤尚未痊愈。其右侧是犍牛族之众：此族之首是一位白须老者，乃新娘之祖父，盖因其父已逝；而立在他身边的，不是别人，正是新娘自己，身着华美军装；多数人皆以为她望之恍若方自诸神之城（the City of the Gods）而来；然细看她的人则觉她眼睑沉重、面色憔悴，似是十分倦怠。纵然如此，凡她所过之处、凡目视她之人——而人人皆注视她——必兴起一阵赞美怜爱的低语；妇人们，尤其是年轻妇人，都说她此举何其壮美，又何其相称；其中有些便要披甲上阵，与汉子们同赴战场；这些人里有些庄重肃穆——其后事果然证实了——也有些不过信口一说；还有些便开始夸耀自己能跑、能爬、能泅水、能射箭，又捋起衣袖露出胳膊，以示自己气力如何了得：她们的胳膊虽白皙，倒也确实并非弱质。
 
 武士之圈便如此立定，每一队各立于其旗下；他们之外，是不堪上阵之妇孺男子；再外一层，则是支篷之车与帐篷。
 
@@ -6008,13 +6133,14 @@ So he spake and sat him adown; and the horns blew again in token that the compan
 So he cried out his name, and the name of his House, and said, "An hundred and a half," and passed forth, his men following him in most goodly array. Each man was girt with a good sword and bore a long heavy spear over his shoulder, save a score who bare bows; and no man lacked a helm, a shield, and a coat of fence.
 
 ===Chinese===
+
 于是面神便在草皮座上坐下，头戴明盔，膝上横放出鞘之剑；号角高鸣，吹罢，谷卫中之长者高声喝令肃静。面神复又起身，说道：
 
-"谷中之民啊，牧羊之民的友人们啊，勇武的林中之民啊：我们今日并非聚于此处议事，因三日之后便要召开大民众大会（the Great Folk-mote），届时自有议不完的事。然我既已被任为你们的首领、你们的战首，直至民众大会对我这统帅之位或可或否为止，我便传你们前来，好叫我们彼此相看一面、清点兵马、检视兵刃，看看我们可堪一战、可堪抵御敌军大队。如今已不能再说我方才欲启战端，应当说是战火已临我境、我等已与之交缠；许多人已付出代价方才明白此理：有的已被杀，有的身负重伤。故此我今命你们：凡持兵刃者，皆从我面前鱼贯而过，好叫人清点你们之数。但先须令各位百长、半百长、廿长核清自己之数，禀报旗尉；旗尉再转报书吏，附上自己之名，以及所领之氏族与队号。"
+「谷中之民啊，牧羊之民的友人们啊，勇武的林中汉子啊：我们今日并非聚于此处议事，因三日之后便要召开大民众大会（the Great Folk-mote），届时自有议不完的事。然我既已被任为你们的首领、你们的战首，直至民众大会对我这统帅之位或可或否为止，我便传你们前来，好叫我们彼此相看一面、清点兵马、检视兵刃，看看我们可堪一战、可堪抵御敌军大队。如今已不能再说我方才欲启战端，应当说是战火已临我境、我等已与之交缠；许多人已付出代价方才明白此理：有的已被杀，有的身负重伤。故此我今命你们：凡持兵刃者，皆从我面前鱼贯而过，好叫人清点你们之数。但先须令各位百长、半百长、廿长核清自己之数，禀报旗尉；旗尉再转报书吏，附上自己之名，以及所领之氏族与队号。」
 
 他说罢坐下；号角再起，示意各队依次通过；最先过来的，是犍牛族的厅卫（Hall-ward）；而紧随他之后的第一人，便是新娘，行走之间仿若便是他的儿子。
 
-他高声报出自己之名、本族之名，道："一百五十。"便阔步而过，所部以极整齐之队列相随。每人都腰佩好剑，肩扛沉重长枪，唯其中二十人持弓；人人皆备盔、盾、与护身铠甲（coat of fence），无一或缺。
+他高声报出自己之名、本族之名，道：「一百五十。」便阔步而过，所部以极整齐之队列相随。每人都腰佩好剑，肩扛沉重长枪，唯其中二十人持弓；人人皆备盔、盾、与护身铠甲（coat of fence），无一或缺。
 
 ===Original===
 Then came a goodly man of thirty winters, and stayed before the Scrivener and cried out:
@@ -6032,7 +6158,7 @@ Next came a tall young man, yellow-haired, with a thin red beard, and gave himse
 ===Chinese===
 接着来了一位三十岁之英俊汉子，止步于书吏之前，高声喊道：
 
-"记下：上谷桥族（the Bridge of the Upper Dale），一百人，其首领为战井（War-well）。"
+「记下：上谷桥族（the Bridge of the Upper Dale），一百人，其首领为战井（War-well）。」
 
 他便大步前行，所部紧随，装束兵刃与犍牛族相仿，只是有些人腰间挂的是斧而非剑；多数人持投枪，而非长枪；其中十人为弓手。
 
@@ -6056,17 +6182,18 @@ Then came a man of middle age, broad-shouldered, yellow-haired, blue-eyed, of wi
 Therewith he passed on, and his men followed, stout, stark, and merry-faced, girt with swords, and bearing over their shoulders long-staved axes, and spears not so long as those which the Dalesmen bore; and they had but a half score of arrow-shot with them.
 
 ===Chinese===
+
 这些队伍报名报数之时，同伴与旁观者皆以高声喝彩相迎；然此刻升起更大一阵欢呼，因石面（Stone-face）身着辉煌灿烂之军装而出，说道：
 
-"我是面族之石面，随我而来者，是两百名携其最佳军装兵刃之士：记下，书吏！"
+「我是面族之石面，随我而来者，是两百名携其最佳军装兵刃之士：记下，书吏！」
 
 他如少年般大步追随前人而去；其后便是高大的厅面（Hall-face）及其部下，好不威风：四十名弓手皆佩剑，余人挥舞出鞘之剑高举过顶，左手各持两杆投枪。
 
 接着是一位中年汉子，肩宽、黄发、蓝眼、面庞阔而红润，身后随着一队精壮；又是一阵直冲云霄的欢呼；只听他说道：
 
-"书吏，记下：绿堡之下猎犬（Hound-under-Greenbury），出自羊群所牧之山岭居人之中，率绿堡旗下来之众，数为一百八十。"
+「书吏，记下：绿堡之下猎犬（Hound-under-Greenbury），出自羊群所牧之山岭居人之中，率绿堡旗下来之众，数为一百八十。」
 
-说罢而过，其部下相随，个个粗壮、结实、面带欢容，腰佩剑，肩扛长柄斧，又持枪，但枪不如谷民所用之枪那样长；他们随身的箭手不过五人而已。
+说罢而过，其部下相随，个个粗壮、结实、面带欢容，腰佩剑，肩扛长柄斧，又持枪，但枪不如谷民所用之枪那样长；他们随身的箭手不过十人而已。
 
 ===Original===
 Next came a young man, blue-eyed also, with hair the colour of flax on the distaff, broad-faced and short-nosed, low of stature, but very strong-built, who cried out in a loud, cheerful voice:
@@ -6082,15 +6209,16 @@ Now again uprose the cry, and there stood before the War-leader a very tall man 
 Then he passed on, and his men after him, tall, lean, and silent amidst the shouting. All these men bare bows, for they were keen hunters; each had at his girdle a little axe and a wood-knife, and some had long swords withal. They wore, everyone of the carles, short green surcoats over their coats of fence; but amongst them were three women who bore like weapons to the men, but were clad in red kirtles under their hauberks, which were of good ring-mail gleaming over them from throat to knee.
 
 ===Chinese===
+
 其后是一位少年，亦是蓝眼，发色如纺竿上之亚麻，面庞宽阔、鼻短，身量不高却极结实，以洪亮欢快之声高喊道：
 
-"我是牧羊之民之强臂（Strongitharm），这些壮士乃羊绒旗与荆棘旗两队合而为一，因他们自愿如此；其数为一百五十人。"
+「我是牧羊之民之强臂（Strongitharm），这些壮士乃羊绒旗与荆棘旗两队合而为一，因他们自愿如此；其数为一百五十人。」
 
 于是这些氏族之人欢呼欣然而过，装束兵刃与绿堡之人相仿，但带有二十名弓手。所有这些牧羊之民，皆在锁子甲（hauberk）外罩白毛料罩袍，上绣绿与红。
 
 呼声再起，战首面前站着一位五十岁极高之人，面庞黝黑、灰眼，说话缓慢而略带柔和，说道：
 
-"战首，此乃林中之民之红狼（Red-wolf），率战箭旗下之众而来，数为一百零二人。"
+「战首，此乃林中汉子之红狼（Red-wolf），率战箭旗下之众而来，数为一百零二人。」
 
 他便前行，其部下随之，在欢呼之中个个高挑、清瘦、默然无声。这些人皆持弓，盖因他们是好猎手；每人腰间挂着小斧与一把林刀，有些人还带有长剑。这些汉子每人都于护甲之外着短绿罩袍；但其中有三位女子，所持兵刃与男子相同，铠甲之内着红短袍，其铠乃精良环甲（ring-mail），自颈至膝闪闪覆于身上。
 
@@ -6104,9 +6232,10 @@ And he passed by at once, and his men followed him, clad and weaponed no otherwi
 Now went all those companies back to their banners, and stood there; and there arose among the bystanders much talk concerning the Weapon-show, and who were the best arrayed of the Houses. And of the old men, some spake of past weapon-shows which they had seen in their youth, and they set them beside this one, and praised and blamed. So it went on a little while till the horns blew again, and once more there was silence. Then arose Face-of-god and said:
 
 ===Chinese===
+
 最后是一位高挑汉子，却年轻，年方二十五，说道：
 
-"书吏，我是林中之民之熊厄（Bears-bane），随我而来者，行走于长枪之旗下，其数一百零七。"
+「书吏，我是林中汉子之熊厄（Bears-bane），随我而来者，行走于长枪之旗下，其数一百零七。」
 
 他便径自而过，部下相随，装束兵刃与战箭旗下之人无异，其中亦有两位女子。
 
@@ -6122,11 +6251,12 @@ Then the Scrivener stood up on the turf-bench beside Face-of-god, and spake in a
 Now in those days men reckoned by long hundreds, so that the whole tale of the host was one thousand, five hundred, and four score and one, telling the tale in short hundreds.
 
 ===Chinese===
-"堡谷之民啊，牧羊之民啊，林中之民啊：如今你们将知，此战我们能召集多少持兵之士。书吏，起来，照各队报于你之数，宣告总账。"
+
+「堡谷之民啊，牧羊之民啊，林中汉子啊：如今你们将知，此战我们能召集多少持兵之士。书吏，起来，照各队报于你之数，宣告总账。」
 
 于是书吏起身，立于面神身旁之草皮阶上，朗声读其卷上所记：
 
-"堡谷之民，过我前者，九百零六人；牧羊之民，三百一十八人；林中之民，二百零九人；合计共一千四百三十三人。"
+「堡谷之民，过我前者，九百零六人；牧羊之民，三百一十八人；林中汉子，二百零九人；合计共一千四百三十三人。」
 
 彼时之人以长百（long hundreds）计之，故全军总数折为短百计之，实为一千五百八十一人。
 
@@ -6140,11 +6270,12 @@ Therewith he came down from his seat with the Alderman and the Wardens, and they
 But a little after sunset they sundered, and some fared home; but many of them abode in the tents and tilted wains, because the morrow was the first day of the Spring Market: and already were some of the Westland chapmen come; yea, two of them were with the bystanders in the meadow; and more were looked for ere the night was far spent.
 
 ===Chinese===
+
 报数既出，众皆闻之，欢声复起；人皆喜己方之众如此之多，盖此数已超过长老于门会（the Gate-thing）所宣布之估算。然面神道：
 
-"邻里们，武器大阅已毕；但你们每个人要为真正的临阵集结（the Hosting）做好准备；因为不出七日，百长与廿长便会传令你们整装待发，以迎任何不测之命运。武器大阅到此解散。今日你们要心中如何欢喜，便如何欢喜地去吧。"
+「邻里们，武器大阅已毕；但你们每个人要为真正的临阵集结（the Hosting）做好准备；因为不出七日，百长与廿长便会传令你们整装待发，以迎任何不测之命运。武器大阅到此解散。今日你们要心中如何欢喜，便如何欢喜地去吧。」
 
-说罢，他与长老、众卫事一同下座，与谷中良民、牧羊之民、林中之民相混杂；其间言谈甚欢。其时距正午尚有一时；不多时众人便动手在那青草甸上设席痛饮，自一车至一车、自一帐至一帐地互相劝酒；其后在草甸上游玩戏耍，或射靶、或角力，比试诸般本领。然后众人一同跳起舞来，最后又在青草之上大设晚宴，尽欢而罢。从任何人之神色上，你都不会看出此谷有何祸患临头。不，他们如此欢悦、如此友善，你倒宁可相信这便是传说中所说之地：其民不死，长生不老，永保初到时之年貌；除非本生于此地，则长成壮美之人而永驻。说实在的，此地与此地之民，也确实够美，足以充当那地与那民。
+说罢，他与长老、众卫事一同下座，与谷中良民、牧羊之民、林中汉子相混杂；其间言谈甚欢。其时距正午尚有一小时；不多时众人便动手在那青草甸上设席痛饮，自一车至一车、自一帐至一帐地互相劝酒；其后在草甸上游玩戏耍，或射靶、或角力，比试诸般本领。然后众人一同跳起舞来，最后又在青草之上大设晚宴，尽欢而罢。从任何人之神色上，你都不会看出此谷有何祸患临头。不，他们如此欢悦、如此友善，你倒宁可相信这便是传说中所说之地：其民不死，长生不老，永保初到时之年貌；除非本生于此地，则长成壮美之人而永驻。说实在的，此地与此地之民，也确实够美，足以充当那地与那民。
 
 然日落未久，众人便散；有的归家，但许多人留在帐篷与支篷车中，因次日乃是春市（the Spring Market）之首日：西土（the Westland）客商已有几人先到；其中两人便在草甸旁观者之中；夜未深时，尚有更多客商可期而至。
 
@@ -6186,7 +6317,7 @@ Hall-face was gone on the woodland ward; while Face-of-god went among the folk i
 "But," quoth he, "I know you, bold tillers of the soil, valiant scourers of the Wildwood, that the worst that can befall you will be to die under shield, and that ye shall suffer no torment of the thrall. May the undying Gods bless the threshold of this Gate, and oft may I come hither to taste of your kindness! May your race, the uncorrupt, increase and multiply, till your valiant men and clean maidens make the bitter sweet and purify the earth!"
 
 ===Chinese===
-"然而，"他道，"我知道你们这些勇敢的耕夫、纵横野林（the Wildwood）的壮士，你们所能遭逢的最坏下场，也不过是执盾战死沙场，断不会受那为奴的苦楚。愿那不死的众神赐福这座城门的门槛！愿我常常能来此，领受你们的厚谊！愿你们这未曾腐化的种族繁衍兴旺，直到你们的壮士与贞洁的少女，将苦涩化为甘甜，涤净这大地！"
+「然而，」他道，「我知道你们这些勇敢的耕夫、纵横野林（the Wildwood）的壮士，你们所能遭逢的最坏下场，也不过是执盾战死沙场，断不会受那为奴的苦楚。愿那不死的众神赐福这座城门的门槛！愿我常常能来此，领受你们的厚谊！愿你们这未曾腐化的种族繁衍兴旺，直到你们的壮士与贞洁的少女，将苦涩化为甘甜，涤净这大地！」
 
 ===Original===
 He spake smooth-tongued and smiling, handling the while the folds of his fine scarlet gown, and belike he meant a full half of what he said; for he was a man very eloquent of speech, and had spoken with kings, uncowed and pleased with his speaking; and for that cause and his riches had he been made chief of the chapmen. As he spake the heart of Face-of-god swelled within him, and his cheek flushed; but Iron-face sat up straight and proud, and a light smile played about his face, as he said gravely:
@@ -6200,9 +6331,9 @@ The Outlander smiled as they spake, and bowed his head to Iron-face and Face-of-
 ===Chinese===
 他说得辞令圆融、面带微笑，一面抚弄着那件猩红细绒长袍的褶裥；他这番话，怕是有大半是真心。原是个极善言辞之人，曾与国王对语而不卑不亢、颇自得意；正因如此，加上他的财力，才被推为众客商之首。他说话之际，面神心潮激荡，双颊泛红；铁面（Iron-face）却挺身端坐，傲然不羁，嘴角浮起一丝淡笑，郑重说道：
 
-"西土的朋友，多谢你的祝福与善言。我们是什么样的人，便是什么样的人；我并不以为众神便能改变我们。他们若肯与我们为友，那是好事；因为我们除他们的情谊外，别无所求；他们若要与我为敌，我们也承受得起；他们不过是各为其生而行事，我们决不因此而咒骂他们。面神，我的儿，你以为如何？"
+「西土的朋友，多谢你的祝福与善言。我们是什么样的人，便是什么样的人；我并不以为众神便能改变我们。他们若肯与我们为友，那是好事；因为我们除他们的情谊外，别无所求；他们若要与我为敌，我们也承受得起；他们不过是各为其生而行事，我们决不因此而咒骂他们。面神，我的儿，你以为如何？」
 
-面神道："父亲，我以为，便是众神亲自将我杀了，也不能抹除我已经走过的一生。他们行事，我们也行事。"
+面神道：「父亲，我以为，便是众神亲自将我杀了，也不能抹除我已经走过的一生。他们行事，我们也行事。」
 
 那外乡人（the Outlander）听他们说话，含笑点头，向铁面与面神拱手，心中暗暗惊异他们的心高气傲，不禁揣想：倘若他们遇见诸城中的大人物，又会说出怎样的话来。
 
@@ -6222,7 +6353,7 @@ Then one of those messengers came up breathless, and stood before the chiefs, an
 
 随即一个信使气喘吁吁奔近前来，立在那几位首脑面前，说道：
 
-"长老，有新消息；有带兵器的陌生人入了山谷。"
+「长老，有新消息；有带兵器的陌生人入了山谷。」
 
 ===Original===
 The Alderman smiled on him and said: "Yea, son, and are they a great host of men?"
@@ -6236,15 +6367,15 @@ Said the man: "They are tall men gloriously attired, so that they seem like kins
 The Alderman laughed, and said: "If they be Gods they are welcome indeed; and they shall grow the wiser for their coming; for they shall learn how guest-fain the Burgdale men may be. But if, as I deem, they be like unto us, and but the children of the Gods, then are they as welcome, and it may be more so, and our greeting to them shall be as their greeting to us would be."
 
 ===Chinese===
-长老对他笑了笑，说道："好啦，孩子，他们是一支大军么？"
+长老对他笑了笑，说道：「好啦，孩子，他们是一支大军么？」
 
-那汉子道："不然，依我看不过二十来人，其中还有一个女子。"
+那汉子道：「不然，依我看不过二十来人，其中还有一个女子。」
 
-长老道："那我们就在此迎候他们罢，你这口气原可省下，由他们自己来报信；这般人数，总不至于带来战祸。须知无人自寻必死之途——这样一支小队今日与我们在战场上相见，所能赢的，不过是一场眼前必死之战罢了；凡是怀善意而来的，我们都欢迎。他们相貌如何？"
+长老道：「那我们就在此迎候他们罢，你这口气原可省下，由他们自己来报信；这般人数，总不至于带来战祸。须知无人自寻必死之途——这样一支小队今日与我们在战场上相见，所能赢的，不过是一场眼前必死之战罢了；凡是怀善意而来的，我们都欢迎。他们相貌如何？」
 
-那汉子道："都是些高大汉子，装束华美，看去宛如众神的亲族；他们手中都擎着花枝。"
+那汉子道：「都是些高大汉子，装束华美，看去宛如众神的亲族；他们手中都擎着花枝。」
 
-长老大笑，说道："若是神祇，那真是再欢迎不过；他们此来定要长些见识，因为他们将见识到堡谷之民是如何好客。然而若如我所料，他们与我们相类，不过是众神的子孙，那也一样欢迎，说不定更加欢迎；我们待他们的礼数，当与他们待我们的一样。"
+长老大笑，说道：「若是神祇，那真是再欢迎不过；他们此来定要长些见识，因为他们将见识到堡谷之民是如何好客。然而若如我所料，他们与我们相类，不过是众神的子孙，那也一样欢迎，说不定更加欢迎；我们待他们的礼数，当与他们待我们的一样。」
 
 ===Original===
 Even as he spake the horn was winded nearer yet, and more loudly, and folk came pouring out of the Gate to learn the tidings. Presently the strangers came from off the Portway into the space before the Gate; and their leader was a tall and goodly man of some thirty winters, in glorious array, helm on head and sword by side, his surcoat green and flowery like the spring meads. In his right hand he held a branch of the blossomed blackthorn (for some was yet in blossom), and his left had hold of the hand of an exceeding fair woman who went beside him: behind him was a score of weaponed men in goodly attire, some bearing bows, some long spears, but each bearing a flowering bough in hand.
@@ -6266,15 +6397,15 @@ But the Alderman stood up and spake: "And hail to thee, tall man! Fair greeting 
 ===Chinese===
 那新来之人走上前至长老跟前，说道：
 
-"城门及守门之人万福！众神之子的亲族万福！"
+「城门及守门之人万福！众神之子的亲族万福！」
 
-长老起身答道："高大的壮士，你也万福！你与你的同伴们受我敬礼！你是要自报姓名呢，还是要我只称你为客？你愿人如何称呼你，都一律欢迎。你与你的人尽可在此久住，随你们心意。"
+长老起身答道：「高大的壮士，你也万福！你与你的同伴们受我敬礼！你是要自报姓名呢，还是要我只称你为客？你愿人如何称呼你，都一律欢迎。你与你的人尽可在此久住，随你们心意。」
 
 ===Original===
 Said the newcomer: "Thanks have thou for thy greeting and for thy bidding! And that bidding shall we take, whatsoever may come of it; for we are minded to abide with thee for a while. But know thou, O Alderman of the Dalesmen, that I am not sackless toward thee and thine. My name is Folk-might of the Children of the Wolf, and this woman is the Sun-beam, my sister, and these behind me are of my kindred, and are well beloved and trusty. We are no evil men or wrongdoers; yet have we been driven into sore straits, wherein men must needs at whiles do deeds that make their friends few and their foes many. So it may be that I am thy foeman. Yet, if thou doubtest of me that I shall be a baneful guest, thou shalt have our weapons of us, and then mayest thou do thy will upon us without dread; and here first of all is my sword!"
 
 ===Chinese===
-那新来之人道："多谢你的礼遇与相邀！这相邀我们领下了，无论后果如何；因为我们正有意在你这里盘桓一时。然而，谷民的长老啊，你要知道，我对你与你族中人并非无罪在身。我的名字叫民强（Folk-might），出自狼之子民（the Children of the Wolf）；这女子是日光（the Sun-beam），我的妹妹；我身后这些人都是我的族人，都是我深爱而信赖之人。我们并非恶徒，亦非为非作歹之辈；然而我们被人逼入绝境，人在那种境地之中，有时不得不行些令朋友稀少、仇人增多的举动。所以我或许正是你的仇敌。然而，你若疑心我是个招祸之客，尽管取去我们的兵器，然后便可毫无顾忌地随意处置我们；这便是我的剑，先交与你！"
+那新来之人道：「多谢你的礼遇与相邀！这相邀我们领下了，无论后果如何；因为我们正有意在你这里盘桓一时。然而，谷民的长老啊，你要知道，我对你与你族中人并非无罪在身。我的名字叫民强（Folk-might），出自狼之子民（the Children of the Wolf）；这女子是日光（the Sun-beam），我的妹妹；我身后这些人都是我的族人，都是我深爱而信赖之人。我们并非恶徒，亦非为非作歹之辈；然而我们被人逼入绝境，人在那种境地之中，有时不得不行些令朋友稀少、仇人增多的举动。所以我或许正是你的仇敌。然而，你若疑心我是个招祸之客，尽管取去我们的兵器，然后便可毫无顾忌地随意处置我们；这便是我的剑，先交与你！」
 
 ===Original===
 Therewith he cast down the flowering branch he was bearing, and pulled his sword from out his sheath, and took it by the point, and held out the hilt to Iron-face.
@@ -6288,7 +6419,7 @@ But the Alderman smiled kindly on him and said:
 
 长老却和颜悦色对他一笑，说道：
 
-"这是一口好剑，我这懂锻剑手艺的人说这话是不假的；然而我并不需它，你瞧，我自己腰下也佩着剑。你们的兵器，一个个都留着罢；因为你们是来到众多之人中间，而且都不是软弱之辈：倘若你对我所负之罪果真重到我们非动手不可的地步，你们也用得着全副披挂。但此事不必现在谈论，等到三日之后的民众大会（the Folk-mote）之时再说；这事便搁到那时再议罢，我料我们还有许多别的话要说。民强，如今且坐在我身旁；日光，你这最美的女子，也请坐下。"
+「这是一口好剑，我这懂锻剑手艺的人说这话是不假的；然而我并不需它，你瞧，我自己腰下也佩着剑。你们的兵器，一个个都留着罢；因为你们是来到众多之人中间，而且都不是软弱之辈：倘若你对我所负之罪果真重到我们非动手不可的地步，你们也用得着全副披挂。但此事不必现在谈论，等到三日之后的民众大会（the Folk-mote）之时再说；这事便搁到那时再议罢，我料我们还有许多别的话要说。民强，如今且坐在我身旁；日光，你这最美的女子，也请坐下。」
 
 ===Original===
 Therewith he looked into her face and reddened, and said:
@@ -6302,11 +6433,11 @@ Then Face-of-god said: "Welcome, Guests, who erewhile guested me so well: now be
 ===Chinese===
 说着他凝视她的脸，面上一红，说道：
 
-"然而，你对我儿面神，怕是有一句问候的话罢——除非你们从前并未见过？"
+「然而，你对我儿面神，怕是有一句问候的话罢——除非你们从前并未见过？」
 
 于是面神上前，执民强之手与他亲吻为礼；又立在日光面前，执起她的手，亲吻她的双颊——这一刻，整个天地在他眼中都化作了奇境；她却面不改色，只眼中柔了几分，自心底的欢悦里，极尽温柔地凝望着他。
 
-面神于是说道："欢迎你们，往日盛情款待过我的客人：你们对堡谷之民行善的日子，今日方才起头；因此我们也要尽我们所能善待你们。"
+面神于是说道：「欢迎你们，往日盛情款待过我的客人：你们对堡谷之民行善的日子，今日方才起头；因此我们也要尽我们所能善待你们。」
 
 ===Original===
 Then Folk-might and the Sun-beam sat them down with the chieftains, one on either side of the Alderman, but Face-of-god passed forth to the others, and greeted them one by one: of them was Wood-father and his three sons, and Bow-may; and they rejoiced exceedingly to see him, and Bow-may said:
@@ -6316,7 +6447,7 @@ Then Folk-might and the Sun-beam sat them down with the chieftains, one on eithe
 ===Chinese===
 于是民强与日光与众首领同坐，分坐长老左右；面神则走到其他人那里，与他们一一见礼：其中有林父（Wood-father）与他的三个儿子，还有弓娥（Bow-may）；众人见了他都喜出望外，弓娥说道：
 
-"见你安然无恙、神采飞扬，我心下甚喜；又想起去年冬天那日，我在雪地里遇见你，将你从那条险途上劝回你那条寻欢之路——那时黝暗人正埋伏其上，你却一无所知。哈，那时节也颇有意思；然而今日更好。哎，朋友，"她道，"你纵然拼命想从后脑勺上张望，也是枉然；你只须知她在那里便够了。你如今成了一位大首领，她也毫不逊色；这是一场首领与会之礼，众人都望着，盼你们举止如众神一般；她可不是那草野小户人家、在草甸上与人私订终身的女儿，可以由人随便相待。好啦！且听我说一会儿话；至少听我把话说完：我看你如今昂首挺胸，比上次见你时气宇更轩昂了——虽说那也并没过多久。自那日以后，你可又上过战场么？"
+「见你安然无恙、神采飞扬，我心下甚喜；又想起去年冬天那日，我在雪地里遇见你，将你从那条险途上劝回你那条寻欢之路——那时黝暗人正埋伏其上，你却一无所知。哈，那时节也颇有意思；然而今日更好。哎，朋友，」她道，「你纵然拼命想从后脑勺上张望，也是枉然；你只须知她在那里便够了。你如今成了一位大首领，她也毫不逊色；这是一场首领与会之礼，众人都望着，盼你们举止如众神一般；她可不是那草野小户人家、在草甸上与人私订终身的女儿，可以由人随便相待。好啦！且听我说一会儿话；至少听我把话说完：我看你如今昂首挺胸，比上次见你时气宇更轩昂了——虽说那也并没过多久。自那日以后，你可又上过战场么？」
 
 ===Original===
 "Nay," he said, "I have stricken no stroke since I slew two felons within the same hour that we parted. And thou, sister, what hast thou done?"
@@ -6324,9 +6455,10 @@ Then Folk-might and the Sun-beam sat them down with the chieftains, one on eithe
 She said: "The grey goose hath been on the wing thrice since that, bearing on it the bane of evil things."
 
 ===Chinese===
-他道："不曾。自我们分手那一时辰之内我杀了两个恶徒（the Felons）之后，再未动过一剑一拳。你呢，姐姐，你又做过什么？"
 
-她道："自那以后，灰雁羽箭已三度离弦翱翔，箭上所负，尽是诛灭恶物的煞气。"
+他道：「不曾。自我们分手那一小时之内我杀了两个恶徒（the Felons）之后，再未动过一剑一拳。你呢，姐姐，你又做过什么？」
+
+她道：「自那以后，灰雁羽箭已三度离弦翱翔，箭上所负，尽是诛灭恶物的煞气。」
 
 ===Original===
 Then said Wood-wise: "Kinswoman, tell him of that battle, since thou art deft with thy tongue."
@@ -6338,13 +6470,13 @@ He said: "Did that or aught else come of our meeting with them that morning?"
 "Nay," she said, "nought came of it: those we slew were but a straying band. Nay, the four score and ten slain in the Pinewood belike knew not of Shadowy Vale, and had no intent for it: they were but scouring the wood seeking their warriors that had gone out from Silverdale and came not aback."
 
 ===Chinese===
-林智（Wood-wise）道："族姐，你既善辞令，便把那场战事讲给他听罢。"
+林智（Wood-wise）道：「族姐，你既善辞令，便把那场战事讲给他听罢。」
 
-她道："厌倦啊，这些打仗！不过是这样：十二日之前，狼族凡是能战之人，无论男女，都得离开幽谷（Shadowy Vale）；不能上阵的，我们藏到山谷尽头处的山洞里去：然而日光那一夜不肯独留，随我们同去，只是不持兵器。我们之所以不得不如此，是因为得知一大队黝暗人离我们山谷过近，我们非得突袭他们不可，免得他们窥探得太多、把风声传扬出去。嗯，民强调度有方，我们趁夜黑云密之际，在松林（the Pinewood）边缘攻其不备；我方仅折了一人，他们却无一脱逃；战罢点数，共得臂环九十枚。"
+她道：「厌倦啊，这些打仗！不过是这样：十二日之前，狼族凡是能战之人，无论男女，都得离开幽谷（Shadowy Vale）；不能上阵的，我们藏到山谷尽头处的山洞里去：然而日光那一夜不肯独留，随我们同去，只是不持兵器。我们之所以不得不如此，是因为得知一大队黝暗人离我们山谷过近，我们非得突袭他们不可，免得他们窥探得太多、把风声传扬出去。嗯，民强调度有方，我们趁夜黑云密之际，在松林（the Pinewood）边缘攻其不备；我方仅折了一人，他们却无一脱逃；战罢点数，共得臂环九十枚。」
 
-他道："那日早晨我们与他们相遇之后，可有什么后续，或别的事情发生？"
+他道：「那日早晨我们与他们相遇之后，可有什么后续，或别的事情发生？」
 
-她道："不曾，并无后续：我们所杀的，不过是一队迷了路的人。那松林中所杀的九十人，怕是根本不知有幽谷这地方，也无意前来：他们不过是在林中搜巡，找那些自银谷（Silverdale）派出而一去不归的战士罢了。"
+她道：「不曾，并无后续：我们所杀的，不过是一队迷了路的人。那松林中所杀的九十人，怕是根本不知有幽谷这地方，也无意前来：他们不过是在林中搜巡，找那些自银谷（Silverdale）派出而一去不归的战士罢了。」
 
 ===Original===
 "Thou art wise in war, Bow-may," said Face-of-god, and he smiled withal.
@@ -6356,19 +6488,19 @@ Said Face-of-god: "Nay, I deem no ill of it, but much good. For I suppose that t
 She knitted her brows, and all the merriment went out of her face at that word, and she answered: "Yea, thou hast it; for I have both seen their thralls and been in the Dale of thralldom; and how then can I do less than I do? But for thee, I perceive that thou hast been nigh unto our foes and hast fallen in with their thralls; and that is well; for whatso tales we had told thee thereof it is like thou wouldst not have trowed in, as now thou must do, since thou thyself hast seen these poor folk. But now I will tell thee, Gold-mane, that my soul is sick of these comings and goings for the slaughter of a few wretches; and I long for the Great Day of Battle, when it will be seen whether we shall live or die; and though I laugh and jest, yet doth the wearing of the days wear me."
 
 ===Chinese===
-"弓娥，你深谙战阵之道。"面神说着，微微一笑。
+「弓娥，你深谙战阵之道。」面神说着，微微一笑。
 
-弓娥脸一红，道："金鬃（Gold-mane）朋友，莫非你觉得我这份厮杀有什么不好？日光她是反对执持兵器的；然而兵器临到她跟前时，我看她也不怎么惧怕。"
+弓娥脸一红，道：「金鬃（Gold-mane）朋友，莫非你觉得我这份厮杀有什么不好？日光她是反对执持兵器的；然而兵器临到她跟前时，我看她也不怎么惧怕。」
 
-面神道："不，我不以为不好，反以为大有好处。我猜你对黝暗人的行径知道得太多，又见过他们的奴隶（thralls）罢？"
+面神道：「不，我不以为不好，反以为大有好处。我猜你对黝暗人的行径知道得太多，又见过他们的奴隶（thralls）罢？」
 
-她皱起眉头，满脸的欢快一时尽去，答道："正是，你说对了；我既见过他们的奴隶，也到过那奴役之谷；我怎能不如此行事？至于你，我瞧出来你也曾接近我们的仇敌，遇见过他们所奴役的人；那是好事；因为不论我们如何向你说这些事，你怕是都不肯轻信，如今却不得不信了，因为你自己亲眼见过那些可怜之人。然而金鬃，如今我要告诉你，这般来来去去、不过杀掉几个可怜虫的日子，我已厌倦透顶；我渴望那大战之日（the Great Day of Battle）——到了那日，便能见分晓，我们是生是死；我虽笑谑如常，然而光阴一日日的磨折，也真磨折着我。"
+她皱起眉头，满脸的欢快一时尽去，答道：「正是，你说对了；我既见过他们的奴隶，也到过那奴役之谷；我怎能不如此行事？至于你，我瞧出来你也曾接近我们的仇敌，遇见过他们所奴役的人；那是好事；因为不论我们如何向你说这些事，你怕是都不肯轻信，如今却不得不信了，因为你自己亲眼见过那些可怜之人。然而金鬃，如今我要告诉你，这般来来去去、不过杀掉几个可怜虫的日子，我已厌倦透顶；我渴望那大战之日（the Great Day of Battle）——到了那日，便能见分晓，我们是生是死；我虽笑谑如常，然而光阴一日日的磨折，也真磨折着我。」
 
 ===Original===
 He looked kindly on her and said: "I am War-leader of this Folk, and trust me that the waiting-tide shall not be long; wherefore now, sister, be merry today, for that is but meet and right; and cast aside thy care, for presently shalt thou behold many new friends. But now meseemeth overlong have ye been standing before our Gate, and it is time that ye should see the inside of our Burg and the inside of our House."
 
 ===Chinese===
-他温和地看着她，说道："我是此族之战首（War-leader），信我罢，等候之时不会太长；所以姐姐，今日只管欢饮，这才是应当的；把心事放下罢，因为不久你便要见到许多新朋友。然而我看，你们在我们城门前立得也太久了，是时候看看我们堡内、看看我们宅中的光景了。"
+他温和地看着她，说道：「我是此族之战首（War-leader），信我罢，等候之时不会太长；所以姐姐，今日只管欢饮，这才是应当的；把心事放下罢，因为不久你便要见到许多新朋友。然而我看，你们在我们城门前立得也太久了，是时候看看我们堡内、看看我们宅中的光景了。」
 
 ===Original===
 Indeed by this time so many men had come out of the street that the place before the Gate was all thronged, and from where he stood Face-of-god could scarce see his father, or Folk-might and the Sun-beam and the chieftains.
@@ -6382,7 +6514,7 @@ So he took Wood-father by the hand, and close behind him came Wood-wise and Bow-
 
 于是他执林父之手，林智与弓娥紧随其后；他高声呼喝开路，要与长老说话，众人让出一条路来；他引着那些新来之人直走到长老们的城门座前，他含笑、目光炯炯、满怀喜悦地分开人群之际，众人都目不转睛望着他；然而日光——她本是坐在铁面与那西土客商之间的——在此之前一直目不转睛却视而不见，旁人言语入耳也充耳不闻，心思飘忽到尚未成形之事上；待她忽然又见他近在眼前，猝不及防之间，她的眼睛便不由自主地爱抚起他来，她面红得像一朵玫瑰——因为她感到心中那股渴慕的甘甜尽数涌出，迎着他而去。他既觉察此情，因心中之喜，声音愈发清朗甘甜，说道：
 
-"长老，我看如今是时候把我们这些客人请进父祖之宅了；他们既已披甲而来，我们又已非太平之日，而我如今是此谷之战首，我以为这迎客之礼自当由我来操持。再者，等进了宅中，我要请你打开库房看看，从中寻出一些我们乐意赠给这些客人的好物。"
+「长老，我看如今是时候把我们这些客人请进父祖之宅了；他们既已披甲而来，我们又已非太平之日，而我如今是此谷之战首，我以为这迎客之礼自当由我来操持。再者，等进了宅中，我要请你打开库房看看，从中寻出一些我们乐意赠给这些客人的好物。」
 
 ===Original===
 Said Iron-face: "Thou sayest well, son, and since the day is now worn past noon, and these folk are but just come from the Waste, therefore such as we have of meat and drink abideth them. And surely there is within our house a coffer which belongeth to thee and me; and forsooth I know not why we keep the treasures hoarded therein, save that it be for this cause: that if we were to give to our friends that which we ourselves use and love, which would be of all things pleasant to us, if we gave them such goods, they would be worn and worsened by our use of them. For this reason, therefore, do we keep fair things which we use not, so that we may give them to our friends.
@@ -6390,9 +6522,9 @@ Said Iron-face: "Thou sayest well, son, and since the day is now worn past noon,
 "Now, Guests, both of the Waste and the Westland, since here is no Gate-thing or meeting of the Dale-wardens, and we sit here but for our pleasure, let us go take our pleasure within doors for a while, if it seem good to you."
 
 ===Chinese===
-铁面道："儿啊，你说得是；此时日已过午，这些人又刚从大荒原（the Great Waste）赶来，我们所有的一切饮食正可款待他们。况且我们宅中确有一只柜子，是属于你我的；老实说，我也不知为何要将那些珍宝积藏其中——除非是为着这个缘故：倘若我们把自家所用所爱之物赠给朋友——把那些我们用着最觉称心之物赠出去——那些东西被我们用得久了，必已磨损朽坏。正因如此，我们才另留着那些未曾动用的精美之物，好赠给朋友。
+铁面道：「儿啊，你说得是；此时日已过午，这些人又刚从大荒原（the Great Waste）赶来，我们所有的一切饮食正可款待他们。况且我们宅中确有一只柜子，是属于你我的；老实说，我也不知为何要将那些珍宝积藏其中——除非是为着这个缘故：倘若我们把自家所用所爱之物赠给朋友——把那些我们用着最觉称心之物赠出去——那些东西被我们用得久了，必已磨损朽坏。正因如此，我们才另留着那些未曾动用的精美之物，好赠给朋友。
 
-"众位客人，来自荒原的与来自西土的，此处既无城门议事（Gate-thing），又非众守事（the Dale-wardens）集会，我们坐在这里不过是为了消遣，那么便请随我们入内消遣一时，如何？"
+「众位客人，来自荒原的与来自西土的，此处既无城门议事（Gate-thing），又非众守事（the Dale-wardens）集会，我们坐在这里不过是为了消遣，那么便请随我们入内消遣一时，如何？」
 
 ===Original===
 Therewith he arose, and the folk made way for him and his Guests; and Folk-might went on the right hand of Iron-face, and beside him went the Chapman, who looked on him with a half-smile, as though he knew somewhat of him. But on the other side of Iron-face went the Sun-beam, whose hand he held, and after these came Face-of-god, leading in the rest of the Newcomers, who yet held the flowery branches in their hands.
@@ -6434,7 +6566,7 @@ Therewith he went in again and into the Hall, and bade show the Newcomers to the
 ===Chinese===
 待众宾客都进了面神之宅的门，长老转过身来，立在自家宅第门槛之上，对众人说道：
 
-"谷中之民，以及在座的外乡人，要知道今日是个吉日；因为有宾客来到我们这里，是众神亲族之裔，正是我儿面神向你们讲过的那些人。他们是我们朋友的朋友，是我们仇敌的仇敌。这些人如今在我宅中，这本是应当的；待他们出来时，我望你们以你们所知最好的礼数厚待他们，敬重他们，视他们为能助我们、也能为我们所助之人。"
+「谷中之民，以及在座的外乡人，要知道今日是个吉日；因为有宾客来到我们这里，是众神亲族之裔，正是我儿面神向你们讲过的那些人。他们是我们朋友的朋友，是我们仇敌的仇敌。这些人如今在我宅中，这本是应当的；待他们出来时，我望你们以你们所知最好的礼数厚待他们，敬重他们，视他们为能助我们、也能为我们所助之人。」
 
 说罢他又转身入内，进了厅堂，命人引新来之人到高台之上就座；送上最好的酒，及现成可得的肉食。他又吩咐众人尽力备下一席盛筵，以备傍晚之用；众人即刻依命去办。
 
@@ -6446,9 +6578,10 @@ In the Hall of the Face Folk-might sat on the dais at the right hand of the Alde
 But while they sat there Face-of-god went from man to man of the Guests, and made much of each, but especially of Wood-father and his sons and Bow-may, and they loved him, and praised him, and deemed him the best of hall-mates. Nor might the Sun-beam altogether refrain her from looking lovingly on him, and it could be seen of her that she deemed he was doing well, and like a wise leader and chieftain.
 
 ===Chinese===
+
 在面神之厅堂之上，民强坐于高台，居于长老右手，日光则在其左手。然铁面也已察觉新娘面色之变，知其缘故，为此既痛且怒、又复生惭：他又想到这个异乡女子所坐之处，正是新娘往日所坐之地，又想到自己素日待新娘之情，宛若亲生女儿一般；纵然如此，他仍强自克制，对民强与日光皆以礼相待、和颜悦色，这正是身为此宅之长、堡谷长老所当为。再者，日光之端庄明智、民强之丈夫气概（民强乃须眉之中最有大将之风者），亦令他颇为动容。
 
-然当他们坐于此时，面神却自一位客走到另一位客前，一一殷勤款待，尤以林父及其诸子、弓娘为甚；他们皆爱重他、称誉他，视之为厅上之最佳良伴。日光亦不能自已，每每含情凝望于他；众人可见她心中之意：深以他所为为是，视之如明智之领袖、运筹之首领。
+然当他们坐于此时，面神却自一位客走到另一位客前，一一殷勤款待，尤以林父及其诸子、弓娥为甚；他们皆爱重他、称誉他，视之为厅上之最佳良伴。日光亦不能自已，每每含情凝望于他；众人可见她心中之意：深以他所为为是，视之如明智之领袖、运筹之首领。
 
 ===Original===
 So wore away awhile, and men were fulfilled of meat and drink; so then the Alderman arose and spake, and said:
@@ -6474,9 +6607,10 @@ They all praised his bounty and thanked him for his goodwill: so he arose to go 
 "Kinsman, if thou hast anywhere a hauberk somewhat better than folk are wont to bear, such as thine own hand fashioneth, and a sword of the like stuff, I would have thee give them, the sword to my brother-in-arms Wood-wise here, and the war-coat to my sister Bow-may, who shooteth so well in the bow that none may shoot closer, and very few as close; and her shaft it was that delivered me when my skull was amongst the axes of the Dusky Men: else had I not been here."
 
 ===Chinese===
+
 众人皆称颂他的慷慨，谢他的好意：于是他起身欲往库房去，并吩咐几个从人同去搬取礼物。然他尚未行出三步，面神便赶前一步拦住他道：
 
-「族兄，你若何处有一件比寻常人所穿稍胜之锁子甲——便是你亲手所制那种——再加一柄同样质料之剑，便请你赐下：剑给我这位同袍兄弟林智，战袍则给我妹妹弓娘。她弓射得极准，无人能比她射得更密，能与之并驾者亦寥寥无几；当日我的头颅夹在黝暗人斧刃之间，正是她那一箭救了我的命：若非如此，我今日也不在此了。」
+「族亲，你若何处有一件比寻常人所穿稍胜之锁子甲——便是你亲手所制那种——再加一柄同样质料之剑，便请你赐下：剑给我这位同袍兄弟林智，战袍则给我妹妹弓娥。她弓射得极准，无人能比她射得更密，能与之并驾者亦寥寥无几；当日我的头颅夹在黝暗人斧刃之间，正是她那一箭救了我的命：若非如此，我今日也不在此了。」
 
 ===Original===
 Thereat Bow-may reddened and looked down, like a scholar who hath been overpraised for his learning and diligence; but the Alderman smiled on her and said:
@@ -6484,7 +6618,8 @@ Thereat Bow-may reddened and looked down, like a scholar who hath been overprais
 "I thank thee, son, that thou hast let me know what these our two friends may be fain of: and as for this damsel-at-arms, it is a little thing that thou askest for her, and we might have found her something more worthy of her goodliness; yet forsooth, since we are all bound for the place where shafts and staves shall be good cheap, a greater treasure might be of less avail to her."
 
 ===Chinese===
-弓娘闻言双颊泛红，垂下目光，恰似一个学童因勤学而被过度夸奖那般；长老却向她微笑道：
+
+弓娥闻言双颊泛红，垂下目光，恰似一个学童因勤学而被过度夸奖那般；长老却向她微笑道：
 
 「儿啊，多谢你让我知道这两位朋友所好。至于这位女战士，你所求之物于她不过是小事一桩；我们本可寻一件更配她之佳美的礼物相赠；然说实话，既然大家都要去那箭矢棍杖充盈易得之地，给她一件更大的宝贝，反倒未必有这般合用。」
 
@@ -6520,11 +6655,12 @@ But he said to her: "Fair damsel-at-arms, faithful is thy face, and the fashion 
 And Bow-may was exceeding glad, and scarce knew how to cease handling that marvel of ring-mail.
 
 ===Chinese===
-说罢他吻了她的手，便转向他人。他将一件亲手所制之环锁锁子甲赐予弓娘——此甲既为可靠之护身，又是一件妙绝之工艺品，其领圈以黄金宝石镶饰。
+
+说罢他吻了她的手，便转向他人。他将一件亲手所制之环锁锁子甲赐予弓娥——此甲既为可靠之护身，又是一件妙绝之工艺品，其领圈以黄金宝石镶饰。
 
 他又对她说道：「美丽的女战士，你的面容忠诚可信，你的仪态端庄佳美：如今你已成了我们最好的朋友之一，这点东西送你实在微薄；但我们诚心要为你的身躯挡住敌人之刀兵；所以请勿推辞，免得使我们伤心。」
 
-弓娘喜不自胜，爱不释手，几乎不知如何停下抚弄那件环锁宝甲。
+弓娥喜不自胜，爱不释手，几乎不知如何停下抚弄那件环锁宝甲。
 
 ===Original===
 Then to Wood-wise Iron-face gave a most goodly sword, the blade all marked with dark lines like the stream of an eddying river, the hilts of steel and gold marvellously wrought; and all the work of a smith who had dwelt in the house of his father's father, and was a great warrior.
@@ -6550,7 +6686,7 @@ Then the Alderman said: “My son, I said not to thee come back presently, becau
 ===Chinese===
 面神（Face-of-god）转身回到厅堂之内，看见铁面（Iron-face）坐在高台之上，与他同坐的有民强（Folk-might）、石面（Stone-face）、谷卫之长（the Elder of the Dale-wardens），还有日光（Sun-beam）也在其侧；他便稳步走上桌前，在石面旁边坐下，与民强和他的父亲相对，日光照旧坐在铁面身旁；民强神情凝重地注视着他，一副强干可信之人的模样，然而目光之中带几分酸涩。
 
-于是长老（the Alderman）开口道："我的儿，我未曾叫你即刻回来，因为我知道你定然会回来——明摆着我们有许多话要商量。因为，无论你这些朋友做了什么，无论你与他们一同做了什么令我们伤心之事，眼下都得暂且搁置不提，因为当务之急乃是保全此谷与谷中之民。你于此有何话说？因为，你纵然年轻，却已是我们的战首（War-leader），待到民众大会（the Folk-mote）开过之后，无疑仍将由你担任。"
+于是长老（the Alderman）开口道：「我的儿，我未曾叫你即刻回来，因为我知道你定然会回来——明摆着我们有许多话要商量。因为，无论你这些朋友做了什么，无论你与他们一同做了什么令我们伤心之事，眼下都得暂且搁置不提，因为当务之急乃是保全此谷与谷中之民。你于此有何话说？因为，你纵然年轻，却已是我们的战首（War-leader），待到民众大会（the Folk-mote）开过之后，无疑仍将由你担任。」
 
 ===Original===
 Face-of-god answered not hastily: indeed, as he sat thinking for a minute or two, the fair spring day seemed to darken about them or to glare into the light of flames amidst the night-tide; and the joyous clamour without doors seemed to grow hoarse and fearful as the sound of wailing and shrieking. But he spake firmly and simply in a clear voice, and said:
@@ -6570,17 +6706,17 @@ Again Folk-might nodded: but Iron-face said:
 ===Chinese===
 面神并不急着作答：他坐着寻思了一两分钟，那明媚的春日在他们周围仿佛骤然阴沉下来，又仿佛在半夜之时化作熊熊火光；门外的欢声喧闹也仿佛变得嘶哑可怖，如哀号尖叫之声一般。然而他坚定、质朴地以清朗之声开口说道：
 
-"我们所求之事，没有半点含糊的余地：这些黝暗人（the Dusky Men），我们非得斩尽杀绝不可，哪怕我们人数少于他们。"
+「我们所求之事，没有半点含糊的余地：这些黝暗人（the Dusky Men），我们非得斩尽杀绝不可，哪怕我们人数少于他们。」
 
 民强微微一笑，点了点头；其余众人却坐着直直地望向厅堂深处，或凝视着壁帷。
 
-于是民强说道："面神，去年秋天我朝你掷出长枪之时，还当你是个孩子，如今你已长成一个男子汉了。那么你告诉我，你以为要怎样才能将他们斩尽杀绝？"
+于是民强说道：「面神，去年秋天我朝你掷出长枪之时，还当你是个孩子，如今你已长成一个男子汉了。那么你告诉我，你以为要怎样才能将他们斩尽杀绝？」
 
-面神道："还是那句话，明摆着我们非得直捣他们在玫瑰谷（Rosedale）和银谷（Silverdale）的巢穴不可。"
+面神道：「还是那句话，明摆着我们非得直捣他们在玫瑰谷（Rosedale）和银谷（Silverdale）的巢穴不可。」
 
 民强又点了点头；铁面却说：
 
-"非如此不可么？难道我们不能守卫此谷，遣数队人马入林，相遇之时加以袭击么？而且这样做，我们这些客人已经杀了他们不少，正如这位壮士方才告诉我的。你们到头来岂不会杀得他们够多，叫他们学会怕我们，乖乖守在老家，与我们相安无事？"
+「非如此不可么？难道我们不能守卫此谷，遣数队人马入林，相遇之时加以袭击么？而且这样做，我们这些客人已经杀了他们不少，正如这位壮士方才告诉我的。你们到头来岂不会杀得他们够多，叫他们学会怕我们，乖乖守在老家，与我们相安无事？」
 
 ===Original===
 But Face-of-god said: “Meseemeth, father, that this is not thy rede, and that thou sayest this but to try me: and perchance ye have been talking about me when I was without in the street e’en now. Even if it might be that we should thus cow these felons into abiding at home and tormenting their own thralls at their ease, yet how then are our friends of the Wolf holpen to their own again? And I shall tell thee that I have promised to this man and this woman that I will give them no less than a man’s help in this matter. Moreover, I have spoken in every house of the Dale, and to the Shepherds and the Woodlanders, and there is no man amongst them but will follow me in the quarrel. Furthermore, they have heard of the thralldom that is done on men no great way from their own houses; yea, they have seen it; and they remember the old saw, ‘Grief in thy neighbour’s hall is grief in thy garth,’ and sure it is, father, that whether thou or I gainsay them, go they will to deliver the thralls of the Dusky Men, and will leave us alone in the Dale.”
@@ -6590,11 +6726,11 @@ But Face-of-god said: “Meseemeth, father, that this is not thy rede, and that 
 “But,” said Face-of-god, “of one thing ye may be sure, that these men will not abide our pleasure till we cut them all off in scattered bands, nor will they sit deedless at home. Nor indeed may they; for we have heard from their thralls that they look to have fresh tribes of them come to hand to eat their meat and waste their servants, and these and they must find new abodes and new thralls; and they are now warned by the overthrows and slayings that they have had at our hands that we are astir, and they will not delay long, but will fall upon us with all their host; it might even be today or tomorrow.”
 
 ===Chinese===
-面神道："父亲，依我看来，这并非您的本意，您这样说不过是试探我罢了：也许方才我在外面街上之时，你们正在议论我呢。就算我们当真能把这些恶徒（the Felons）吓得龟缩在家、安安逸逸地折磨自家的奴隶（thralls），可我们狼族（the Wolf）的朋友又怎能借此收复故土呢？而且我要告诉您，我已向这一男一女许下诺言：此事上给他们的帮助，决不少于一个男子汉所能给的。况且，我已经在谷中每一户人家都说过了，对牧羊之民（the Shepherds）和林中汉子（the Woodlanders）也都说过，他们之中没有一人不肯追随我投入这一场纷争。再者，他们已听说就在离自家不远之处，有人把人当作奴隶役使；不但是听说，简直亲眼见过；他们还记得那句老话：'邻家厅堂之祸，便是自家院中之祸。'父亲，这是千真万确的——无论您或我怎样反对，他们都要去解救黝暗人手下的奴隶，把我们独留在谷中。"
+面神道：「父亲，依我看来，这并非您的本意，您这样说不过是试探我罢了：也许方才我在外面街上之时，你们正在议论我呢。就算我们当真能把这些恶徒（the Felons）吓得龟缩在家、安安逸逸地折磨自家的奴隶（thralls），可我们狼族（the Wolf）的朋友又怎能借此收复故土呢？而且我要告诉您，我已向这一男一女许下诺言：此事上给他们的帮助，决不少于一个男子汉所能给的。况且，我已经在谷中每一户人家都说过了，对牧羊之民（the Shepherds）和林中汉子（the Woodlanders）也都说过，他们之中没有一人不肯追随我投入这一场纷争。再者，他们已听说就在离自家不远之处，有人把人当作奴隶役使；不但是听说，简直亲眼见过；他们还记得那句老话：'邻家厅堂之祸，便是自家院中之祸。'父亲，这是千真万确的——无论您或我怎样反对，他们都要去解救黝暗人手下的奴隶，把我们独留在谷中。」
 
-谷卫（the Dale-warden）道："此言丝毫不差。世人赴宴游赏，都未曾有过这般欢欣的，而我们众人前去打这一仗，也必这样欢欣前往。"
+谷卫（the Dale-warden）道：「此言丝毫不差。世人赴宴游赏，都未曾有过这般欢欣的，而我们众人前去打这一仗，也必这样欢欣前往。」
 
-面神道："然而有一件事你们尽可放心：这些人决不会安安分分地等我们把他们一支支零敲碎打地全歼掉，也不会坐在家里无所作为。其实他们也不能；因为我们从他们的奴隶口中听说，他们正盼望本族的新部落前来，分食他们的口粮、糟蹋他们的奴仆，这些新旧之人必须另觅新的住所和新的奴隶；而且他们既已在我们手下连吃败仗、死伤累累，晓得我们已经行动起来，必不会久久拖延，而要倾全军来攻；说不定就在今日或明日。"
+面神道：「然而有一件事你们尽可放心：这些人决不会安安分分地等我们把他们一支支零敲碎打地全歼掉，也不会坐在家里无所作为。其实他们也不能；因为我们从他们的奴隶口中听说，他们正盼望本族的新部落前来，分食他们的口粮、糟蹋他们的奴仆，这些新旧之人必须另觅新的住所和新的奴隶；而且他们既已在我们手下连吃败仗、死伤累累，晓得我们已经行动起来，必不会久久拖延，而要倾全军来攻；说不定就在今日或明日。」
 
 ===Original===
 Said Folk-might: “In all this thou sayest sooth, brother of the Dale; and to cut this matter short, I will tell you all, that yesterday we had with us a runaway from Silverdale (it is overlong to tell how we fell in with her; for it was a woman). But she told us that this very moon is a new tribe come into the Dale, six long hundreds in number, and twice as many more are looked for in two eights of days, and that ere this moon hath waned, that is, in twenty-four days, they will wend their ways straight for Burgdale, for they know the ways thereto. So I say that Face-of-god is right in all wise. But tell me, brother, hast thou thought of how we shall come upon these men?”
@@ -6610,17 +6746,17 @@ Folk-might reddened, and said: “A few, a few; maybe two-hundreds all told.”
 Said Face-of-god: “Good is that. Now have we held our Weapon-show in the Dale, and we find that we together with you be sixteen long hundreds of men; and the tale of the foemen that be now in Silverdale, newcomers and all, shall be three thousands or thereabout, and in Rosedale hard on a thousand.”
 
 ===Chinese===
-民强道："堡谷（the Dale）的兄弟，你所说的句句是实；长话短说，我告诉你们大家：昨日我们这里来了一个从银谷逃出的人（如何邂逅说来话长；因为是个女子）。可她告诉我们，本月之内便有一支新部落进入银谷，人数计六长百（long hundreds）之多，再过十六日，还有两倍于此之数可期；待本月之晦，也就是二十四日之内，他们便要径直开赴堡谷，因为他们认得通往那里的路。所以我只能说，面神所言桩桩都对。可是告诉我，兄弟，你可曾想过我们当如何袭击这些人？"
+民强道：「堡谷（the Dale）的兄弟，你所说的句句是实；长话短说，我告诉你们大家：昨日我们这里来了一个从银谷逃出的人（如何邂逅说来话长；因为是个女子）。可她告诉我们，本月之内便有一支新部落进入银谷，人数计六长百（long hundreds）之多，再过十六日，还有两倍于此之数可期；待本月之晦，也就是二十四日之内，他们便要径直开赴堡谷，因为他们认得通往那里的路。所以我只能说，面神所言桩桩都对。可是告诉我，兄弟，你可曾想过我们当如何袭击这些人？」
 
-面神道："你能带多少人参战？"
+面神道：「你能带多少人参战？」
 
-民强红了脸，说道："不多，不多；算尽了大约两百人。"
+民强红了脸，说道：「不多，不多；算尽了大约两百人。」
 
-面神道："不错，但你于我们必有一桩特别的用处。"
+面神道：「不错，但你于我们必有一桩特别的用处。」
 
-民强道："至少我是这样以为的。"
+民强道：「至少我是这样以为的。」
 
-面神道："那便好。如今我们已在谷中举行过武器大阅（Weapon-show），算来我们连同你们合计，共有十六长百之众；而银谷中眼下之敌，连新来者在内，约有三千之数，玫瑰谷中也将近一千。"
+面神道：「那便好。如今我们已在谷中举行过武器大阅（Weapon-show），算来我们连同你们合计，共有十六长百之众；而银谷中眼下之敌，连新来者在内，约有三千之数，玫瑰谷中也将近一千。」
 
 ===Original===
 “Scarce so many,” said Folk-might; “some of the felons have died; we told over our silver arm-rings yesterday, and the tale was three hundred and eighty and six. Besides, they were never so many as thou deemest.”
@@ -6630,11 +6766,11 @@ Said Face-of-god: “Good is that. Now have we held our Weapon-show in the Dale,
 “How come ye to that?” said Stone-face.
 
 ===Chinese===
-民强道："没那么多；那些恶徒已死了不少；我们昨日清点了银臂环，数目是三百八十六枚。况且他们向来没有你所估的那么多。"
+民强道：「没那么多；那些恶徒已死了不少；我们昨日清点了银臂环，数目是三百八十六枚。况且他们向来没有你所估的那么多。」
 
-面神道："也罢，但至少他们的人数要远远超过我们。大军既出，谷中不可不设防；因此我以为，进击银谷之兵，至多不过一千。"
+面神道：「也罢，但至少他们的人数要远远超过我们。大军既出，谷中不可不设防；因此我以为，进击银谷之兵，至多不过一千。」
 
-石面道："这怎么算出来的？"
+石面道：「这怎么算出来的？」
 
 ===Original===
 Said Face-of-god: “Abide a while, fosterer! Though the odds between us be great, it is not to be hidden that I wot how ye of the Wolf know of privy passes into Silverdale; yea, into the heart thereof; and this is the special gain ye have to give us. Therefore we, the thousand men, falling on the foe unawares, shall make a great slaughter of them; and if the murder be but grim enough, those thralls of theirs shall fear us and not them, as already they hate them and not us, so that we may look to them for rooting out these sorry weeds after the overthrow. And what with one thing, what with another, we may cherish a good hope of clearing Silverdale at one stroke with the said thousand men.
@@ -6642,9 +6778,9 @@ Said Face-of-god: “Abide a while, fosterer! Though the odds between us be grea
 “There remaineth Rosedale, which will be easier to deal with, because the Dusky Men therein are fewer and the thralls as many: that also would I fall on at the same time as we fall on Silverdale with the men that are left over from the Silverdale onslaught. Wherefore my rede is, that we gather all those unmeet for battle in the field into this Burg, with ten tens of men to strengthen them; which shall be enough for them, along with the old men, and lads, and sturdy women, to defend themselves till help comes, if aught of evil befall, or to flee into the mountains, or at the worst to die valiantly. Then let the other five hundreds fare up to Rosedale, and fall on the Dusky Men therein about the same time, but not before our onslaught on Silverdale: thus shall hand help foot, so that stumbling be not falling; and we may well hope that our rede shall thrive.”
 
 ===Chinese===
-面神道："且慢，养父（fosterer）！你我之间虽然众寡悬殊，但有一桩瞒不住的事：我知道你们狼族晓得潜入银谷的秘径，而且能直抵其腹心；这便是你们能给的特别用处。所以我们这一千人出其不意地扑向敌人，必能大肆屠戮；只要这一场杀戮够狠，那些奴隶便要怕我们、不怕他们——他们如今恨的本来就不是我们，而是那些恶徒——这样一来，败局既定之后，我们还可以指望他们去把这群恶草连根拔尽。这样那样加在一处，我们大可以怀抱一线希望：单凭这一千人之众，一鼓作气扫清银谷。
+面神道：「且慢，养父（fosterer）！你我之间虽然众寡悬殊，但有一桩瞒不住的事：我知道你们狼族晓得潜入银谷的秘径，而且能直抵其腹心；这便是你们能给的特别用处。所以我们这一千人出其不意地扑向敌人，必能大肆屠戮；只要这一场杀戮够狠，那些奴隶便要怕我们、不怕他们——他们如今恨的本来就不是我们，而是那些恶徒——这样一来，败局既定之后，我们还可以指望他们去把这群恶草连根拔尽。这样那样加在一处，我们大可以怀抱一线希望：单凭这一千人之众，一鼓作气扫清银谷。
 
-"剩下的便是玫瑰谷，处置起来倒要容易些：因为谷中的黝暗人较少，而奴隶之数与之相当。我也愿以进攻银谷之后剩下来的人马，在进击银谷的同一时间，扑向玫瑰谷。因此我的主意是：将所有不堪上阵野战之人悉数迁入此堡，另留百人加以护卫；有这一百人，加上老人、少年和健壮的妇人，足可自卫以待援军——万一有祸事临头；或退入山中；至不济，也能壮烈而死。然后让另外五百人开赴玫瑰谷，约在我们进击银谷的同一时间，却不略早于我们银谷之战，扑向那里的黝暗人：这样手足以相扶，跌一跤不至摔倒；我们的方略可望大获成功。"
+「剩下的便是玫瑰谷，处置起来倒要容易些：因为谷中的黝暗人较少，而奴隶之数与之相当。我也愿以进攻银谷之后剩下来的人马，在进击银谷的同一时间，扑向玫瑰谷。因此我的主意是：将所有不堪上阵野战之人悉数迁入此堡，另留百人加以护卫；有这一百人，加上老人、少年和健壮的妇人，足可自卫以待援军——万一有祸事临头；或退入山中；至不济，也能壮烈而死。然后让另外五百人开赴玫瑰谷，约在我们进击银谷的同一时间，却不略早于我们银谷之战，扑向那里的黝暗人：这样手足以相扶，跌一跤不至摔倒；我们的方略可望大获成功。」
 
 ===Original===
 Then was he silent, and the Sun-beam looked upon him with gleaming eyes and parted lips, waiting eagerly to hear what Folk-might would say. He held his peace a while, drumming on the board with his fingers, and none else spake a word. At last he said:
@@ -6666,23 +6802,24 @@ Then spake the Dale-warden: “Yet saving your wisdom, Alderman, the risk is the
 Iron-face smiled and said: “Thou art wise, damsel; and I marvel that so fair-fashioned a thing as thou can think so hardly of the meeting of the fallow blades. But hearken! will not the Dusky Men hear that we have stripped the Dale of fighting-men, and may they not then give our host the go-by and send folk to ruin us?”
 
 ===Chinese===
+
 他说完便不再言语。日光双目熠熠、微启朱唇，凝视着他，急切地盼望听民强怎样回答。民强沉默了一会儿，用手指敲着桌面，旁人也都一言不发。终于他开口道：
 
-"堡谷的战首，你方才所说的一字一句我都赞同，事情也理当如此办理；唯独分兵一部去攻玫瑰谷那一条，我不能依。我说不可；让我们把全部力量都集中在进攻银谷那一击上，那么若失败我们固然全盘皆输——可无论如何我们败了便是全盘皆输；但只要我们拿下银谷，玫瑰谷自然便敞开在我们面前了。"
+「堡谷的战首，你方才所说的一字一句我都赞同，事情也理当如此办理；唯独分兵一部去攻玫瑰谷那一条，我不能依。我说不可；让我们把全部力量都集中在进攻银谷那一击上，那么若失败我们固然全盘皆输——可无论如何我们败了便是全盘皆输；但只要我们拿下银谷，玫瑰谷自然便敞开在我们面前了。」
 
-面神道："兄弟，你是久经战阵之人，我不过是个后生：可你难道看不见这一层——无论我们怎样做，单凭一击都不可能将银谷的黝暗人尽数诛灭，那些在我们面前逃脱的，必将逃往玫瑰谷，把原委和盘托出，那时他们在杀了手下那些可怜人中所要杀的之后，谁能阻挡他们转而进犯堡谷呢（既然他们离此不远）？"
+面神道：「兄弟，你是久经战阵之人，我不过是个后生：可你难道看不见这一层——无论我们怎样做，单凭一击都不可能将银谷的黝暗人尽数诛灭，那些在我们面前逃脱的，必将逃往玫瑰谷，把原委和盘托出，那时他们在杀了手下那些可怜人中所要杀的之后，谁能阻挡他们转而进犯堡谷呢（既然他们离此不远）？」
 
-民强道："我不是说没有这个风险，但打仗就不能不冒这种风险，宁可尽付一掷，也不能叫我们攻银谷那一击落得轻飘。因为我们人少；倘若敌人有闲暇想起这一层，那我们便全都完了。"
+民强道：「我不是说没有这个风险，但打仗就不能不冒这种风险，宁可尽付一掷，也不能叫我们攻银谷那一击落得轻飘。因为我们人少；倘若敌人有闲暇想起这一层，那我们便全都完了。」
 
-石面道："依我看来，战首，暂且将玫瑰谷搁置不理，并无多少可怕之处；因为那些人若逃往玫瑰谷，我们大可紧紧追赶，到得也不比他们迟多久——赶在他们调动兵马之前；而且败局既定之后，我们尽可由幽谷（Shadowy Vale）这条路派兵回堡谷。我以为此事上民强所言有理。"
+石面道：「依我看来，战首，暂且将玫瑰谷搁置不理，并无多少可怕之处；因为那些人若逃往玫瑰谷，我们大可紧紧追赶，到得也不比他们迟多久——赶在他们调动兵马之前；而且败局既定之后，我们尽可由幽谷（Shadowy Vale）这条路派兵回堡谷。我以为此事上民强所言有理。」
 
-长老道："我亦如此说；况且，我们事后还可留下更多人马守卫山谷。所以，儿啊，你所言的风险，越琢磨便越小。"
+长老道：「我亦如此说；况且，我们事后还可留下更多人马守卫山谷。所以，儿啊，你所言的风险，越琢磨便越小。」
 
-谷卫道："长老，恕我直言，纵然您智虑过人，风险仍在。因为那些恶徒一旦进入谷中，纵然留下的人守住此堡、保住性命，却也无法阻挡敌人劫掠我们的家宅；于是我们凯旋之师归来，看见的便是满目疮痍，还要花上许多劳顿的日子去搜剿敌人，而其中不少人必将逃入野林（the Wildwood）。"
+谷卫道：「长老，恕我直言，纵然您智虑过人，风险仍在。因为那些恶徒一旦进入谷中，纵然留下的人守住此堡、保住性命，却也无法阻挡敌人劫掠我们的家宅；于是我们凯旋之师归来，看见的便是满目疮痍，还要花上许多劳顿的日子去搜剿敌人，而其中不少人必将逃入野林（the Wildwood）。」
 
-日光道："此言不虚；面神虑及此节及其他种种，很是明达。然而有一件事我们须铭记在心：我们在银谷那一日之事未必尽皆顺遂；所以我们手边必须留有可作退步的兵力，以防头一击失手。因此我说，我们一兵一卒也不派往玫瑰谷，堡中也莫留一个能战之兵，好叫我们身边聚集起所有能召集的刀剑。"
+日光道：「此言不虚；面神虑及此节及其他种种，很是明达。然而有一件事我们须铭记在心：我们在银谷那一日之事未必尽皆顺遂；所以我们手边必须留有可作退步的兵力，以防头一击失手。因此我说，我们一兵一卒也不派往玫瑰谷，堡中也莫留一个能战之兵，好叫我们身边聚集起所有能召集的刀剑。」
 
-铁面微笑道："姑娘，你真聪明；我奇怪像你这般标致的人儿，竟对刀剑相交之事这般不喜。且听我说！黝暗人若听说我们抽空了谷中的战兵，难道不会绕开我们的大军，派人前来糟蹋我们么？"
+铁面微笑道：「姑娘，你真聪明；我奇怪像你这般标致的人儿，论起刀剑相交之事竟能如此冷峻果决。且听我说！黝暗人若听说我们抽空了谷中的战兵，难道不会绕开我们的大军，派人前来糟蹋我们么？」
 
 ===Original===
 There was silence while Face-of-god looked down on the board; but presently he lifted up his face and said:
@@ -6692,7 +6829,7 @@ There was silence while Face-of-god looked down on the board; but presently he l
 ===Chinese===
 厅中一时沉寂，面神低头望着桌面；但不久他抬起头来，说道：
 
-"民强说得对，必须尽付一掷。我们先拿下银谷，再理会玫瑰谷。再者，我的父亲，你们切莫把这些恶徒看得与我们一般有智谋，能预断将来之事、细细权衡得失、理清纷乱之丝。他们的行止，倒像秋日的椋鸟、冬日的野雁，受着某种钻进他们心头的刺所驱使，一齐蜂拥向前。所以，他们若定下一个月份之期才来进攻，到那时才会动身，我们便有充裕的时间办该办之事。因此，我如今与诸位所见相同。我以为我们在此处所谈之事、将谈之事，不宜在外面张扬出去；不，在民众大会上，对进攻银谷的日期和路径，最好只字不提，免得敌人闻风戒备。不过说句实话，倘若我以为只要玫瑰谷之敌得知我们的图谋，便会与银谷之敌合兵一处、让我们将所有敌人一网打尽，那我倒巴不得这消息传到他们耳中。因为我心底里厌恶那种在林中四处搜剿的打法——此处杀一人，彼处杀两三人——又厌恶手执兵刃在山林间终日跋涉、把仇恨拖延日久、迟迟不能太平。"
+「民强说得对，必须尽付一掷。我们先拿下银谷，再理会玫瑰谷。再者，我的父亲，你们切莫把这些恶徒看得与我们一般有智谋，能预断将来之事、细细权衡得失、理清纷乱之丝。他们的行止，倒像秋日的椋鸟、冬日的野雁，受着某种钻进他们心头的刺所驱使，一齐蜂拥向前。所以，他们若定下一个月份之期才来进攻，到那时才会动身，我们便有充裕的时间办该办之事。因此，我如今与诸位所见相同。我以为我们在此处所谈之事、将谈之事，不宜在外面张扬出去；不，在民众大会上，对进攻银谷的日期和路径，最好只字不提，免得敌人闻风戒备。不过说句实话，倘若我以为只要玫瑰谷之敌得知我们的图谋，便会与银谷之敌合兵一处、让我们将所有敌人一网打尽，那我倒巴不得这消息传到他们耳中。因为我心底里厌恶那种在林中四处搜剿的打法——此处杀一人，彼处杀两三人——又厌恶手执兵刃在山林间终日跋涉、把仇恨拖延日久、迟迟不能太平。」
 
 ===Original===
 Then Iron-face reached his hand across the board and took his son’s hand, and said:
@@ -6710,19 +6847,20 @@ He set his teeth, and his colour came and went: for as constantly as the onslaug
 But he spake again: “Now therefore, War-leader, it is for thee to order the goings of thy folk. But I will tell thee that they shall not need to take aught with them save their weapons and victual for the way, that is, for thirty hours; because all is ready for them in Shadowy Vale, though it be but a poor place as to victual. Canst thou tell us, therefore, what thou wilt do?”
 
 ===Chinese===
+
 铁面伸手越过桌面，握住他儿子的手，说道：
 
-"儿啊，你这番话真该喝彩！你这几句话简直像是从我心底里说出来的，有这样的战首，我心里好生欢喜。"
+「儿啊，你这番话真该喝彩！你这几句话简直像是从我心底里说出来的，有这样的战首，我心里好生欢喜。」
 
 日光的眼波含情，禁不住望向面神，骄傲地打量着他。他却说：
 
-"我们几人该说的话都已说完；如今轮到民强来安排我们进兵约会之事了，约会之地定在幽谷。狼族之长，你以为如何？"
+「我们几人该说的话都已说完；如今轮到民强来安排我们进兵约会之事了，约会之地定在幽谷。狼族之长，你以为如何？」
 
-民强道："我无可多说；此事须由战首亲自逐一仔细督办。我正如大家一样以为：事不宜迟；然而最好莫要一齐开往幽谷，而要分作数队，在民众大会之后尽早启程，走我们将指给你们的那几条稳妥近便之路。待到我们在那里聚齐，方略十分简短：一切都已备妥，只等沿我们烂熟于胸的几处隘口进兵，由那些隘口走到银谷之头，不过两日路程，那里靠近银矿之洞，正是恶徒聚居最密之处。"
+民强道：「我无可多说；此事须由战首亲自逐一仔细督办。我正如大家一样以为：事不宜迟；然而最好莫要一齐开往幽谷，而要分作数队，在民众大会之后尽早启程，走我们将指给你们的那几条稳妥近便之路。待到我们在那里聚齐，方略十分简短：一切都已备妥，只等沿我们烂熟于胸的几处隘口进兵，由那些隘口走到银谷之头，不过两日路程，那里靠近银矿之洞，正是恶徒聚居最密之处。」
 
 他咬紧牙关，脸上血色忽红忽白：因为这场进攻虽然时刻萦绕在他心头，可每当他谈起那大战之日，希望、欢喜与愤怒便在他灵魂中掀起一阵翻腾；如今这事又近在眼前，他按捺不住心头的欢喜。
 
-他又说道："所以如今，战首，安排你本族人马的行止，全在于你。但我告诉你，他们除了兵器和路上的口粮——也就是三十个钟头的口粮——之外，什么都不必带；因为幽谷之中一切都已为他们备齐，虽然那地方粮食不算丰足。那么，你能告诉我们你打算怎样办么？"
+他又说道：「所以如今，战首，安排你本族人马的行止，全在于你。但我告诉你，他们除了兵器和路上的口粮——也就是三十个小时的口粮——之外，什么都不必带；因为幽谷之中一切都已为他们备齐，虽然那地方粮食不算丰足。那么，你能告诉我们你打算怎样办么？」
 
 ===Original===
 Face-of-god had knit his brows and become gloomy of countenance; but now his face cleared, and he set his hand to his pouch, and drew forth a written parchment, and said:
@@ -6730,9 +6868,10 @@ Face-of-god had knit his brows and become gloomy of countenance; but now his fac
 “This is the order whereof I have bethought me. Before the Folk-mote I and the Wardens shall speak to the leaders of hundreds, who be mostly here at the Fair, and give them the day and the hour whereon they shall, each hundred, take their weapons and wend to Shadowy Vale, and also the place where they shall meet the men of yours who shall lead them across the Waste. These hundred-leaders shall then go straightway and give the word to the captains of scores, and the captains of scores to the captains of tens; and if, as is scarce doubtful, the Folk-mote yea-says the onslaught and the fellowship with you of the Wolf, then shall those leaders of tens bring their men to the trysting-place, and so go their ways to Shadowy Vale. Now here I have the roll of our Weapon-show, and I will look to it that none shall be passed over; and if ye ask me in what order they had best get on the way, my rede is that a two hundred should depart on the very evening of the day of the Folk-mote, and these to be of our folk of the Upper Dale; and on the morning of the morrow of the Folk-mote another two hundreds from the Dale; and in the evening of the same day the folk of the Shepherds, three hundreds or more, and that will be easy to them; again on the next day two more bands of the Lower Dale, one in the morning, one in the evening. Lastly, in the earliest dawn of the third day from the Folk-mote shall the Woodlanders wend their ways. But one hundred of men let us leave behind for the warding of the Burg, even as we agreed before. As for the place of tryst for the faring over the Waste, let it be the end of the knolls just by the jaws of the pass yonder, where the Weltering Water comes into the Dale from the East. How say ye?”
 
 ===Chinese===
+
 面神一直皱着眉头，面色阴沉；这时他脸上云开雾散，伸手入囊，抽出一张写着字的羊皮纸来，说道：
 
-"这便是我想出的部署。在民众大会之前，我与守事们（the Wardens）要先对百长（leaders of hundreds）们传话——他们大多已在此市集（the Fair）上——把每个百人队各自启程、带上兵器、开赴幽谷的日期和时辰告知他们，并告知他们与你方接引之人相遇的地点，由那些人领他们过大荒原（the Waste）。这些百长随后便径直去通知廿长（captains of scores），廿长再通知十长（captains of tens）；如果——这一点几乎无可疑——民众大会通过进攻之举及与你们狼族结盟之事，那么那些十长便率领本队人马前往约会之地，由此上路去幽谷。如今我这儿有我们武器大阅的名册，我会逐一核对，不使一人遗漏；你们若问我他们以何顺序启程最为相宜，我的主意是：在民众大会正日的傍晚，便有两百人启程，这两百人出自我们上谷（the Upper Dale）之人；在民众大会之次日清晨，再有两百人自谷中出发；同日傍晚，牧羊之民出发，三百人乃至更多，这事于他们甚是便当；再下一日，下谷（the Lower Dale）又分两队启程，一队在清晨，一队在傍晚。最后，在民众大会之后第三日最早的黎明时分，林中汉子启程。但我们要留下百人守堡，正如我们先前所议。至于过大荒原的约会之地，就定在那边隘口之口、丘陵尽处，翻滚河自东流入谷的地方。你们以为如何？"
+「这便是我想出的部署。在民众大会之前，我与守事们（the Wardens）要先对百长（leaders of hundreds）们传话——他们大多已在此市集（the Fair）上——把每个百人队各自启程、带上兵器、开赴幽谷的日期和时刻告知他们，并告知他们与你方接引之人相遇的地点，由那些人领他们过大荒原（the Waste）。这些百长随后便径直去通知廿长（captains of scores），廿长再通知十长（captains of tens）；如果——这一点几乎无可疑——民众大会通过进攻之举及与你们狼族结盟之事，那么那些十长便率领本队人马前往约会之地，由此上路去幽谷。如今我这儿有我们武器大阅的名册，我会逐一核对，不使一人遗漏；你们若问我他们以何顺序启程最为相宜，我的主意是：在民众大会正日的傍晚，便有两百人启程，这两百人出自我们上谷（the Upper Dale）之人；在民众大会之次日清晨，再有两百人自谷中出发；同日傍晚，牧羊之民出发，三百人乃至更多，这事于他们甚是便当；再下一日，下谷（the Lower Dale）又分两队启程，一队在清晨，一队在傍晚。最后，在民众大会之后第三日最早的黎明时分，林中汉子启程。但我们要留下百人守堡，正如我们先前所议。至于过大荒原的约会之地，就定在那边隘口之口、丘陵尽处，翻滚河自东流入谷的地方。你们以为如何？」
 
 ===Original===
 They all said, and Folk-might especially, that it was right well devised, and that thus it should be done.
@@ -6746,13 +6885,14 @@ Therewith he arose and took the Elder of the Dale-wardens away with him, and the
 But amidst of the chaffer was now a great ring of men; and in the midst of the ring stood Redesman, fiddle and bow in hand, and with him were four damsels wondrously arrayed; for the first was clad in a smock so craftily wrought with threads of green and many colours, that it seemed like a piece of the green field beset with primroses and cowslips and harebells and windflowers, rather than a garment woven and sewn; and in her hand she bore a naked sword, with golden hilts and gleaming blade. But the second bore on her roses done in like manner, both blossoms and green leaves, wherewith her body was covered decently, which else had been naked. The third was clad as though she were wading the wheat-field to the waist, and above was wrapped in the leaves and bunches of the wine-tree. And the fourth was clad in a scarlet gown flecked with white wool to set forth the winter’s snow, and broidered over with the burning brands of the Holy Hearth; and she bore on her head a garland of mistletoe. And these four damsels were clearly seen to image the four seasons of the year—Spring, Summer, Autumn, and Winter. But amidst them stood a fountain or conduit of gilded work cunningly wrought, and full of the best wine of the Dale, and gilded cups and beakers hung about it.
 
 ===Chinese===
+
 众人都说——民强尤其如此——此计安排得十分妥当，便当照此办理。
 
 面神转向谷卫，说道：
 
-"兄弟，我们最好尽快见一见其余各位谷卫，把这部署告诉他们，让他们知道自己该做什么。"
+「兄弟，我们最好尽快见一见其余各位谷卫，把这部署告诉他们，让他们知道自己该做什么。」
 
-说罢他站起身来，带着谷卫之长一同离席而去，两人立刻着手办理此事。其余众人也未在厅中久留，纷纷出到堡中去看那些客商与他们的货物。长老在那里买下他所需要的铁、钢及其他物品；民强为日光讨价还价，买下一柄花纹精巧的匕首、一匹金银丝线的锦缎，这些货物他都付以新打的花样奇特的银臂环。
+说罢他站起身来，带着谷卫之长一同离席而去，两人立刻着手办理此事。其余众人也未在厅中久留，纷纷出到堡中去看那些客商与他们的货物。长老在那里买下他所需要的铁、钢及其他物品；民强为日光讨价还价，买下一柄花纹精巧的匕首、一匹金丝织就的锦缎，这些货物他都付以新打的花样奇特的银臂环。
 
 正在这买卖喧阗之际，众人围成了一个大圈；圈中站着雷德斯曼（Redesman），手持提琴与琴弓，与他同在一起的还有四位装束奇异的少女：第一个少女身上穿着一件以绿色及诸色丝线精巧织成的衫子，看似一片绿草地，上缀樱草、莲香花、风铃草与银莲花，倒不像是一件缝制出来的衣裳；她手中擎着一口出鞘之剑，剑柄镏金，剑刃生辉。第二个少女身上以同样手法缀满玫瑰——花朵与绿叶俱全——恰将其身躯遮掩得合乎体统，否则便要赤身露体了。第三个少女装束得仿佛正没入麦田及腰，腰以上则披裹着葡萄藤的叶与串。第四个少女则穿一件缀以白羊毛的猩红长袍，以喻冬日之雪，袍上又绣着圣灶（the Holy Hearth）熊熊燃烧的薪柴；她头上戴着一顶槲寄生编的花冠。这四位少女显然象征着一年四时——春、夏、秋、冬。她们中间立着一座精工镏金的喷泉，注满了谷中最好的美酒，四下悬着镏金的杯盏。
 
@@ -6856,7 +6996,7 @@ So simply and blithely did the Men of Burgdale disport them after the manner of 
 So wore the evening, and when night was come, men feasted throughout the Burg from house to house, and every hall was full. But the Guests from Shadowy Vale feasted in the Hall of the Face in all glee and goodwill; and with them were the chief of the chapmen and two others; but the rest of them had been laid hold of by goodmen of the Burg, and dragged into their feast-halls, for they were fain of those guests and their tales. One of the chapmen in the House of the Face knew Folk-might, and hailed him by the name he had borne in the Cities, Regulus to wit; indeed, the chief chapman knew him, and even somewhat over-well, for he had been held to ransom by Folk-might in those past days, and even yet feared him, because he, the chapman, had played somewhat of a dastard’s part to him. But the other was an openhearted and merry fellow, and no weakling; and Folk-might was fain of his talk concerning times bygone, and the fields they had foughten in, and other adventures that had befallen them, both good and evil.
 
 ===Chinese===
-暮色渐深，及至夜来，堡中家家户户皆设宴庆贺，座无虚席。而从幽谷来的客人们在面神之宅的厅堂里欢宴，情谊殷殷，和乐融融；与他们同席的有客商首领及另外两人；其余的客人早被堡中的好客主人拉去自家宴厅，因为那些主人都爱这些客人、爱听他们讲故事。面神之宅里有一位客商认得民强，以他当年在平原诸城（the Cities）所用之名"雷古拉斯（Regulus）"相呼；其实那位客商首领也认得他，而且认得太熟了——因为从前他曾被民强掳去勒索赎金，至今仍怕他，缘由是那客商当年曾对民强干过一件颇为怯懦的事。另一位却是个心胸豁达、性情开朗之人，也并非等闲之辈；民强很爱听他谈往事、谈从前他们厮杀过的战场，以及他们所经历的种种或吉或凶的奇遇。
+暮色渐深，及至夜来，堡中家家户户皆设宴庆贺，座无虚席。而从幽谷来的客人们在面神之宅的厅堂里欢宴，情谊殷殷，和乐融融；与他们同席的有客商首领及另外两人；其余的客人早被堡中的好客主人拉去自家宴厅，因为那些主人都爱这些客人、爱听他们讲故事。面神之宅里有一位客商认得民强，以他当年在平原诸城（the Cities）所用之名「雷古拉斯（Regulus）」相呼；其实那位客商首领也认得他，而且认得太熟了——因为从前他曾被民强掳去勒索赎金，至今仍怕他，缘由是那客商当年曾对民强干过一件颇为怯懦的事。另一位却是个心胸豁达、性情开朗之人，也并非等闲之辈；民强很爱听他谈往事、谈从前他们厮杀过的战场，以及他们所经历的种种或吉或凶的奇遇。
 
 ===Original===
 As for Face-of-god, he went about the Hall soberly, and spake no more than behoved him, so as not to seem a mar-feast; for the image of the slaughter to be yet abode with him, and his heart foreboded the after-grief of the battle. He had no speech with the Sun-beam till men were sundering after the feast, and then he came close to her amidst of the turmoil, and said:
@@ -6872,11 +7012,11 @@ And all men went to sleep throughout the Burg: howbeit they set a watch at the B
 ===Chinese===
 至于面神，他在厅中持重周旋，言语不过分寸所必需，免得扫人之兴；因为那场尚未到来的屠杀之象仍盘踞在他心头，他的心预感到战后将随之而来的哀痛。直到宴罢众人将散之时，他才与日光说上话——他在纷扰之中凑近她身边，说道：
 
-"这几日我俗务缠身；但你若愿意明日与我相语——如我之愿与你相语一般——你可在日出时分到堡桥（the Bridge of the Burg）上去，我会到那里，只我们两人。"
+「这几日我俗务缠身；但你若愿意明日与我相语——如我之愿与你相语一般——你可在日出时分到堡桥（the Bridge of the Burg）上去，我会到那里，只我们两人。」
 
 她那晚上本来神色有些黯然（因为她一直在留神看他的脸色），听了这话顿生光采，在众人涌上来围住他们之时，她握住他的手，说道：
 
-"好，朋友，我会去的，与你相见我心甚喜。"于是当夜二人就此作别。
+「好，朋友，我会去的，与你相见我心甚喜。」于是当夜二人就此作别。
 
 于是堡中人人安寝：不过他们在堡门（the Burg-Gate）设了岗哨；厅面（Hall-face）日落时分从林地哨岗回来时，在港路（the Portway）上遇见了无水地（Waterless）的红衣（Red-coat），带着八十人来接替他的防务。这一切全然不合堡谷人的旧习——他们平日里多半不设岗不放哨，连市集之时也不例外。
 
@@ -6900,9 +7040,10 @@ Presently they went on, and the feet of Face-of-god led him unwitting toward the
 So then he turned aside, and soon they came to a hawthorn brake out of which arose a great tall-stemmed oak, showing no green as yet save a little on its lower twigs; and anigh it, yet with room for its boughs to grow freely, was a great bird-cherry tree, all covered now with sweet-smelling white blossoms. There they sat down on the trunk of a tree felled last year, and she cast off her cloak, and took his face between her two hands and kissed him long and fondly, and for a while their joy had no word. But when speech came to them, it was she that spake first and said:
 
 ===Chinese===
-二人执手而行，彼此满怀欣悦；正行之间，太阳升起，金色长光穿过高树之巅，照在他们所踏的草地之上；北面起了一阵微风。面神驻足片刻，转身朝向太阳之容，向他祈祷；日光的那只手便从战帅（War-leader）手中抽离，悄然伸上去，落入他金色的发卷之间。
 
-不多时他们又往前走，面神的双脚不知不觉引着他，朝那旧堤边的栗林而去——就在不久之前，他还在那里与新娘相会。他猛然想起自己所往何处，顿时止步，脸上一红；日光看在眼里，却不开口；他便说道："此处附近倒有个好去处，正可容我们坐下闲谈，等白日的活计开始。"
+二人执手而行，彼此满怀欣悦；正行之间，太阳升起，金色长光穿过高树之巅，照在他们所踏的草地之上；北面起了一阵微风。面神驻足片刻，转身朝向太阳之容，向他祈祷；日光的那只手便从战首（War-leader）手中抽离，悄然伸上去，落入他金色的发卷之间。
+
+不多时他们又往前走，面神的双脚不知不觉引着他，朝那旧堤边的栗林而去——就在不久之前，他还在那里与新娘相会。他猛然想起自己所往何处，顿时止步，脸上一红；日光看在眼里，却不开口；他便说道：「此处附近倒有个好去处，正可容我们坐下闲谈，等白日的活计开始。」
 
 于是他转开去路，不多时他们便走到一片山楂丛前，丛中拔起一棵高大挺拔的橡树，枝头尚未吐绿，唯最下的几根细枝略有绿意；紧挨着它——又留出余地让它枝条自由舒展——是一棵大稠李，此时满树覆盖着芬芳的白花。二人便在去年所伐的一段树干上坐下；她褪下斗篷，双手捧住他的脸，长长而深情地亲他；一时之间，他们的喜悦无以言表。及至言语回到唇边，先开口的却是她：
 
@@ -6914,11 +7055,11 @@ Her face was exceeding bright and rippled with joyous smiles, and he looked at h
 “Yea, indeed, oft do I see that morning in the woodland hall and thee and me therein, as one looketh on a picture; yea verily, and I laugh, yet is it for very bliss; neither do I mock at all. Did I not deem thee a God then? and am I not most happy now when I can call it thus to mind? And as to thee, thou wert wise then, and yet art thou wise now. Yea, I thought thee a God; and if we are changed, is it not rather that thou hast lifted me up to thee, and not come down to me?”
 
 ===Chinese===
-"金鬃，我的爱人，我着实惊异于你和我——自去年秋日我初次见你那天起，我们变化何其之大。我有时不禁想：那一天你独处之时，岂不曾暗自好笑，私下里嘲弄我，说我竟非要摆出一副老成的智者模样，训诫着立在我面前宛如少年郎的你？如今你已成了一位大酋领、一位明智的武士，我却仍是向来那个样子——宗族中一名年轻少女；所不同者，唯如今我不再为我的爱而等候罢了——这一切，你岂不在心中一一追忆，引为乐事？"
+「金鬃，我的爱人，我着实惊异于你和我——自去年秋日我初次见你那天起，我们变化何其之大。我有时不禁想：那一天你独处之时，岂不曾暗自好笑，私下里嘲弄我，说我竟非要摆出一副老成的智者模样，训诫着立在我面前宛如少年郎的你？如今你已成了一位大酋领、一位明智的武士，我却仍是向来那个样子——宗族中一名年轻少女；所不同者，唯如今我不再为我的爱而等候罢了——这一切，你岂不在心中一一追忆，引为乐事？」
 
 她的脸庞明亮非常，涟漪般荡漾着欢快的笑意；他看着她，只觉她的心正溢出幸福。他着实惊异她竟能为他如此欣喜，便说道：
 
-"正是，正是——林中厅堂里那个清晨，还有其中的你和我，我常常恍若看一幅画般看见它；是啊，我真的会笑，但那是极度幸福的笑；我绝无半点嘲弄。当年我岂不曾视你为神？如今我能将此事如此唤回心头，岂非最为幸福？至于你，那时你是明智的，如今你也仍明智。是的，那时我以为你是神；若说我们之间有了变化，岂不是你反倒把我提升到你身边，而非你屈身就我？"
+「正是，正是——林中厅堂里那个清晨，还有其中的你和我，我常常恍若看一幅画般看见它；是啊，我真的会笑，但那是极度幸福的笑；我绝无半点嘲弄。当年我岂不曾视你为神？如今我能将此事如此唤回心头，岂非最为幸福？至于你，那时你是明智的，如今你也仍明智。是的，那时我以为你是神；若说我们之间有了变化，岂不是你反倒把我提升到你身边，而非你屈身就我？」
 
 ===Original===
 Yet therewithal he knit his brows somewhat and said:
@@ -6930,9 +7071,9 @@ Yet therewithal he knit his brows somewhat and said:
 ===Chinese===
 然而说到此处，他微微皱眉，又道：
 
-"然而你总不至于要对我说：你对族人全部的爱，以及你期盼他们复兴的那种渴慕之情，不过是一场画出来的假象。否则为何如今我成了酋领——因而也更配理解你的希望与哀愁——你便更加爱我了呢？我们站在幽谷之厅那尊狼像前之时，我岂不曾看着你么？你望着它时，眼中如何噙满泪水，你在我掌中的手又如何颤抖着紧攀着我，你整个人如何在那一刹那间都变了样？这一切，难道都不过是一场假相、一场欺蒙？"
+「然而你总不至于要对我说：你对族人全部的爱，以及你期盼他们复兴的那种渴慕之情，不过是一场画出来的假象。否则为何如今我成了酋领——因而也更配理解你的希望与哀愁——你便更加爱我了呢？我们站在幽谷之厅那尊狼像前之时，我岂不曾看着你么？你望着它时，眼中如何噙满泪水，你在我掌中的手又如何颤抖着紧攀着我，你整个人如何在那一刹那间都变了样？这一切，难道都不过是一场假相、一场欺蒙？」
 
-"年轻人啊，"她说，"你自己方才不是说了——我们紧挨着站在那里，我的手在你手中，欲求在我心中生发？你难道不知，这也使我族的故事、我们对生者的善意、对死者的追忆，都一并更加生动起来？他们既已活过、爱过，我们难道就要背弃爱与生？或者你告诉我：昨日厅堂之上，是什么使你如此酋领气度，使我们众人——尽管有几个人执拗不改——的意志都受你驾驭？岂不正是因你所钟爱的我，正注视着你、为你而欣悦？你爱的甜蜜岂不曾令你更加机敏？然则因这缘故，你那武士的明智、那先见之明，便成了空洞的虚饰么？你难道对谷中之民毫不在意？你竟要脱离先祖的子嗣，去与陌生人同居？"
+「年轻人啊，」她说，「你自己方才不是说了——我们紧挨着站在那里，我的手在你手中，欲求在我心中生发？你难道不知，这也使我族的故事、我们对生者的善意、对死者的追忆，都一并更加生动起来？他们既已活过、爱过，我们难道就要背弃爱与生？或者你告诉我：昨日厅堂之上，是什么使你如此酋领气度，使我们众人——尽管有几个人执拗不改——的意志都受你驾驭？岂不正是因你所钟爱的我，正注视着你、为你而欣悦？你爱的甜蜜岂不曾令你更加机敏？然则因这缘故，你那武士的明智、那先见之明，便成了空洞的虚饰么？你难道对谷中之民毫不在意？你竟要脱离先祖的子嗣，去与陌生人同居？」
 
 ===Original===
 He kissed her and smiled on her and said: “Did I not say of thee that thou wert wiser than the daughters of men? See how wise thou hast made me!”
@@ -6944,13 +7085,13 @@ He said: “Sweet friend, I deemed not that there was feigning in thee: I was bu
 She said: “O how glad, how glad! Yet was I nought hapless. In despite of all trouble I had no down-weighing grief, and I had the hope of my people before me. Good were my days; but I knew not till now how glad a child of man may be.”
 
 ===Chinese===
-他亲她，对她笑，说道："我岂不曾说过，你比人间的女儿都更明智？瞧你把我变得多明智！"
+他亲她，对她笑，说道：「我岂不曾说过，你比人间的女儿都更明智？瞧你把我变得多明智！」
 
-她又道："不，不，我对族人之爱绝无虚假。你怎么能这般想呢？这具你所爱的身躯，本就是先祖与宗族所造就的；你所觉得甜美的话语之中，本就有他们歌声的余响。"
+她又道：「不，不，我对族人之爱绝无虚假。你怎么能这般想呢？这具你所爱的身躯，本就是先祖与宗族所造就的；你所觉得甜美的话语之中，本就有他们歌声的余响。」
 
-他说："甜美的朋友，我并非以为你有虚假：我只是惊异自己是什么、又是如何被造就的，竟能令你如此欣喜，乃至一时忘却我们相遇之前那些日子里的希望。"
+他说：「甜美的朋友，我并非以为你有虚假：我只是惊异自己是什么、又是如何被造就的，竟能令你如此欣喜，乃至一时忘却我们相遇之前那些日子里的希望。」
 
-她说："啊，何等欣喜，何等欣喜！然而我也并非不幸。无论多少艰难，我从未有过压得我抬不起头的悲愁；我眼前还有我族人的希望。我的日子原是好的；只是直至此刻，我才知道生而为人竟能如此欣喜。"
+她说：「啊，何等欣喜，何等欣喜！然而我也并非不幸。无论多少艰难，我从未有过压得我抬不起头的悲愁；我眼前还有我族人的希望。我的日子原是好的；只是直至此刻，我才知道生而为人竟能如此欣喜。」
 
 ===Original===
 Their words were hushed for a while amidst their caresses. Then she said:
@@ -6966,11 +7107,11 @@ He wound his arms about her, and sweeter was their longing than mere joy; and th
 ===Chinese===
 一时之间，在彼此的温存里，他们的话音归于沉寂。然后她说道：
 
-"金鬃，我的朋友，我方才嘲弄过去的自己，并非以为那时我是个傻子，而是因为我如今才看清：我那点智慧所能做成的事，没有我的智慧也都会自然成就；而你呢——自以为算不上明智——却做成了我所渴求之事，也做成了你所渴求之事；并且智慧也与爱一道，将你拥入怀中。"
+「金鬃，我的朋友，我方才嘲弄过去的自己，并非以为那时我是个傻子，而是因为我如今才看清：我那点智慧所能做成的事，没有我的智慧也都会自然成就；而你呢——自以为算不上明智——却做成了我所渴求之事，也做成了你所渴求之事；并且智慧也与爱一道，将你拥入怀中。」
 
 说着，她伸出双臂抱住他，说道：
 
-"朋友啊，我之所以嘲弄自己，是为这一桩：从前你视我为神，敬畏我；如今在我眼中，你倒像是一位神，我便敬畏你。是啊，自幽谷（Shadowy Vale）那一日之后，我是何等苦苦地盼着与你相守；那些日子拖沓难熬，叫我备受折磨；然而此刻既与你相守，我却反过来感激那相思之苦；因为唯有这相思逼着我抛开对你的敬畏，去亲近你、抚慰你——因为我已尝到如此爱你是何等甜美。"
+「朋友啊，我之所以嘲弄自己，是为这一桩：从前你视我为神，敬畏我；如今在我眼中，你倒像是一位神，我便敬畏你。是啊，自幽谷（Shadowy Vale）那一日之后，我是何等苦苦地盼着与你相守；那些日子拖沓难熬，叫我备受折磨；然而此刻既与你相守，我却反过来感激那相思之苦；因为唯有这相思逼着我抛开对你的敬畏，去亲近你、抚慰你——因为我已尝到如此爱你是何等甜美。」
 
 他双臂环绕着她；他们的相思比寻常的喜悦更加甘美；他们的爱虽无可度量，却于万物无所亏欠，便是对这秀美的山谷、对这美好的春日，亦无所惭愧——他们在世人之子中，便是这般美好。
 
@@ -6986,15 +7127,16 @@ The smile died out of her face as she spoke, and she said:
 He looked very lovingly on her, and put his arm about her and kissed her and said: “What ails us to stand in the doom-ring and bear witness against ourselves before the kindred? Now I will say, that whatsoever the kindred may or can call upon me to do, that will I do, nor grudge the deed: I am sackless before them. But that is true which I spake to thee when we came together up out of Shadowy Vale, to wit, that I am no strifeful man, but a peaceful; and I look to it to win through this war, and find on the other side either death, or life amongst a happy folk; and I deem that this is mostly the mind of our people.”
 
 ===Chinese===
+
 过了一阵，他们起身往回走，越过空旷的草甸。其时仍早，草上露水仍与先前一般沉重，虽说这时已洒满阳光——湿漉漉的草叶反光闪烁，阳光穿透格子水仙钟形的花冠，那花便红得像一滴滴鲜血。
 
-"你看，"日光道——他们正沿着来时的路往回走——"在这大战前夜的清晨，你以为除了我们，便没有别的言谈之友也走出来私下相会么？我们所做的，原不算什么稀奇事，哪怕我们一时忘了众人的烦难，只顾念自己的喜悦。"
+「你看，」日光道——他们正沿着来时的路往回走——「在这大战前夜的清晨，你以为除了我们，便没有别的言友也走出来私下相会么？我们所做的，原不算什么稀奇事，哪怕我们一时忘了众人的烦难，只顾念自己的喜悦。」
 
 说话之间，她脸上的笑意褪去，又道：
 
-"朋友啊，这一句我能为自己诚诚实实地说：我确愿为宗族、为他们美好的日子而死，决不退缩；但若我当真要死，唯愿能死在你怀中！"
+「朋友啊，这一句我能为自己诚诚实实地说：我确愿为宗族、为他们美好的日子而死，决不退缩；但若我当真要死，唯愿能死在你怀中！」
 
-他满眼怜爱地看着她，伸手揽住她，亲她，说道："我们这是怎么了，竟仿佛站在判决环（the Doom-ring）中，在宗族面前为自己作证定罪？如今我要说的是：无论宗族能叫我做什么、有什么可叫我做的，我都会去做，绝无怨言：在他们面前我无可指摘。然而我们自幽谷一同上来时我对你说的话，也是真话——那就是：我本不是好斗之人，而是好和之人；我指望从这场战事中得胜而过，在那一头所遇见的，不是死，便是与一族快乐之民共生；我想我们族中多数人的心意，也是如此。"
+他满眼怜爱地看着她，伸手揽住她，亲她，说道：「我们这是怎么了，竟仿佛站在判决环（the Doom-ring）中，在宗族面前为自己作证定罪？如今我要说的是：无论宗族能叫我做什么、有什么可叫我做的，我都会去做，绝无怨言：在他们面前我无可指摘。然而我们自幽谷一同上来时我对你说的话，也是真话——那就是：我本不是好斗之人，而是好和之人；我指望从这场战事中得胜而过，在那一头所遇见的，不是死，便是与一族快乐之民共生；我想我们族中多数人的心意，也是如此。」
 
 ===Original===
 She said: “Thou shalt not die, thou shalt not die!”
@@ -7008,15 +7150,15 @@ After a while the Sun-beam turned to Face-of-god, and she was become somewhat pa
 “Nay, I have striven to see, and can see nought save the picture of hope and fear that I make for myself. So it oft befalleth foreseeing women, that the love of a man cloudeth their vision. Be content, dear friend; it is for life or death; but whichso it be, the same for me and thee together?”
 
 ===Chinese===
-她说："你不会死的，你不会死的！"
+她说：「你不会死的，你不会死的！」
 
-"也许不会，"他说，"然而昨日我忍不住去想那将至的厮杀，那景象于我十分可怖，把那一整日都罩上了阴霾；我冷得就像一个与死人同行的人。但你且告诉我：你说我不会死，是只因我已在你心中珍重，还是凭着你对将来之事的先见之明而说？"
+「也许不会，」他说，「然而昨日我忍不住去想那将至的厮杀，那景象于我十分可怖，把那一整日都罩上了阴霾；我冷得就像一个与死人同行的人。但你且告诉我：你说我不会死，是只因我已在你心中珍重，还是凭着你对将来之事的先见之明而说？」
 
 她停下脚步，默然向草甸那头、屯子的房屋望了一会儿：此时他们正站在一道浅溪边，那溪水向翻滚河（the Weltering Water）流去；溪边有一小片细沙的小滩，像海滩一般，沙粒挤得很紧，又全湿润——因为这条溪水往常被用来漫灌草甸以养青草；昨夜傍晚，挡水的闸板已被提起，大半水流退去，便留下了前述这片沙滩。
 
 过了一会儿，日光转过身来面向面神，脸色微微发白；她说道：
 
-"不，我曾竭力去看，可是什么也看不见——只看见我自己为自己描出的一幅希望与恐惧交织的图景。能预见的女子往往如此：一个男子的爱，遮蔽了她的目光。安心吧，亲爱的朋友；这便是生与死之事了；但无论生死，你与我同担，好么？"
+「不，我曾竭力去看，可是什么也看不见——只看见我自己为自己描出的一幅希望与恐惧交织的图景。能预见的女子往往如此：一个男子的爱，遮蔽了她的目光。安心吧，亲爱的朋友；这便是生与死之事了；但无论生死，你与我同担，好么？」
 
 ===Original===
 “Yea,” he said, “and well content I am; so now let each of us trust in the other to be both good and dear, even as I trusted in thee the first hour that I looked on thee.”
@@ -7028,13 +7170,14 @@ Once more her voice became sweet and wheedling, and the smile lit up her face ag
 “See thou! Here indeed have other lovers passed by across the brook. Shall we wish them good luck?”
 
 ===Chinese===
-"好，"他说，"我十分安心；那么就让我们彼此信赖对方是善良而可珍的——正如我初次见你那一时辰里，便信赖了你一样。"
 
-"这便好，"她说，"这便好。你是何等俊美；这清晨是何等美好；时令正佳，我们的山谷又是何等秀美——这一切，等战事完结，便都在那边等着我们。"
+「好，」他说，「我十分安心；那么就让我们彼此信赖对方是善良而可珍的——正如我初次见你那一刻里，便信赖了你一样。」
+
+「这便好，」她说，「这便好。你是何等俊美；这清晨是何等美好；时令正佳，我们的山谷又是何等秀美——这一切，等战事完结，便都在那边等着我们。」
 
 她的声音重又变得甜美婉转，笑意再次照亮了她的脸；她伸手指着下面的沙地，说道：
 
-"你瞧！果真有别的恋人，也从这溪上走过。我们可要祝他们好运？"
+「你瞧！果真有别的恋人，也从这溪上走过。我们可要祝他们好运？」
 
 ===Original===
 He laughed and looked down on the sand, and said:
@@ -7050,15 +7193,16 @@ He took her hand, and fondled it, and said: “By this hand of my speech-friend,
 He made as if to draw her away, but she hung aback to set the print of her foot beside the woman’s foot, and then they went on together, and soon crossed the Bridge, and came home to the House of the Face.
 
 ===Chinese===
+
 他笑了起来，低头看那沙地，说道：
 
-"你倒急着要编一个故事出来。我确能看出：先印下的这串脚印是个女子的，因为谷里没有哪个汉子的脚有这么小——我们都是大个子；旁边这些则是男子的脚印；倘若它们显示二人并肩同行，那你这个故事便寡淡无味了；然而并非如此。我不能断言这两双脚过溪前后相隔在五分钟之内；但可以肯定的是，他们绝非并肩而行。罢了，大约是一对拌了嘴的恋人，我们正好可以借此祝他们好运。明眼可见——亲爱的朋友——必是弓女（Bow-may）替你打猎的；否则你便要缺鹿肉吃了——你到底没有一双猎人的眼睛。"
+「你倒急着要编一个故事出来。我确能看出：先印下的这串脚印是个女子的，因为谷里没有哪个汉子的脚有这么小——我们都是大个子；旁边这些则是男子的脚印；倘若它们显示二人并肩同行，那你这个故事便寡淡无味了；然而并非如此。我不能断言这两双脚过溪前后相隔在五分钟之内；但可以肯定的是，他们绝非并肩而行。罢了，大约是一对拌了嘴的恋人，我们正好可以借此祝他们好运。明眼可见——亲爱的朋友——必是弓娥（Bow-may）替你打猎的；否则你便要缺鹿肉吃了——你到底没有一双猎人的眼睛。」
 
-"好罢，"她说，"可是祝他们好运，并把你的手放在我手上，就此一言为定。"
+「好罢，」她说，「可是祝他们好运，并把你的手放在我手上，就此一言为定。」
 
-他执住她的手，轻轻抚弄，说道："凭我言谈之友这只手，我祝这两人诸般顺遂——于恋爱、于闲暇、于行旅、于战阵、于播种、于收成、于获取、于施与。祝得可够周全？若已够了，那么来罢，亲爱的朋友——白日的活计到了。"
+他执住她的手，轻轻抚弄，说道：「凭我言友这只手，我祝这两人诸般顺遂——于恋爱、于闲暇、于行旅、于战阵、于播种、于收成、于获取、于施与。祝得可够周全？若已够了，那么来罢，亲爱的朋友——白日的活计到了。」
 
-"祝得好，"她说，"如今你听好：凭着战帅那只英勇的手，凭着那只将解我腰带的手，我愿这两人与我们一样幸福。"
+「祝得好，」她说，「如今你听好：凭着战首那只英勇的手，凭着那只将解我腰带的手，我愿这两人与我们一样幸福。」
 
 他作势要拉她走，她却落后一步，把自己的脚印踏在那女子的脚印旁，然后二人一同前行，不多时便过了桥，回到面神之宅（the House of the Face）。
 
@@ -7072,9 +7216,9 @@ The Sun-beam, who was anigh when that was spoken, heard it and smiled, and said:
 ===Chinese===
 二人用过早饭，面神便要立即着手料理战阵之事，意欲与民强商议；然宅中、街上皆寻他不见。一个人说道：
 
-"我见那位高个子客人清晨极早从宅中出来，朝桥那边去了。"
+「我见那位高个子客人清晨极早从宅中出来，朝桥那边去了。」
 
-日光当时就在旁边，闻言笑了起来，说道："金鬃，你以为我们方才所祝福的那一对里，可有一位是我哥哥？"
+日光当时就在旁边，闻言笑了起来，说道：「金鬃，你以为我们方才所祝福的那一对里，可有一位是我哥哥？」
 
 ===Original===
 “I wot not,” he said; “but I would he were here, for this gear must speedily be looked to.”
@@ -7090,17 +7234,18 @@ He looked as if he would have had Face-of-god ask of him what made him so fain, 
 So therewith they spake together a while, and then went their ways together toward Carlstead and the Woodlanders.
 
 ===Chinese===
-"我不知晓，"他说，"但我愿他在此，因这桩事须得赶紧料理。"
 
-然而几乎过了一个时辰，民强才回到宅中。他步履轻快欢欣地大步而入，一路走，头顶战盔上的盔缨随之晃动。他友好地看着面神，对他说：
+「我不知晓，」他说，「但我愿他在此，因这桩事须得赶紧料理。」
 
-"你一直在找我，战帅；但请勿见怪我让你久等。因为事情既已如此，得你相助，我比昨晚更加强了一倍；而你又是这般手脚利落、心思敏捷，凡事自会按时就绪。"
+然而几乎过了一个小时，民强才回到宅中。他步履轻快欢欣地大步而入，一路走，头顶战盔上的盔缨随之晃动。他友好地看着面神，对他说：
+
+「你一直在找我，战首；但请勿见怪我让你久等。因为事情既已如此，如今我助你之力，已比昨晚强出一倍；而你又是这般手脚利落、心思敏捷，凡事自会按时就绪。」
 
 他神色之间，似乎很想让面神追问一句是什么让他如此欣喜，然而面神只说道：
 
-"你的欢喜便是我的欢喜；不过如今我们再不可耽搁，因我今日要见的人不少，要着手的事也多。"
+「你的欢喜便是我的欢喜；不过如今我们再不可耽搁，因我今日要见的人不少，要着手的事也多。」
 
-于是他们又交谈了一会儿，便一同动身，朝汉子镇（Carlstead）与林中之民那边去了。
+于是他们又交谈了一会儿，便一同动身，朝汉子镇（Carlstead）与林中汉子那边去了。
 
 ## XXXVI Folk-Might Speaketh with the Bride / 三十六 民强与新娘相语
 
@@ -7122,7 +7267,7 @@ But he had scarce gone over it with his eyes, and was just about to draw nigher 
 ===Chinese===
 这是一座长而低矮之屋，屋顶极陡；但或许正厅是建在某处地窖之上，因为两侧都有许多级台阶通至门口；门道低矮，拱下横一道直楣。此屋如同面神之宅（the House of the Face）一般，显得古老而略带奇诡，民强不由得对它注目。屋之正面全是上好方石砌就，然而其上满布雕饰，并不顾及石缝之所在，浑然作一幅繁花草甸之图：图中有高树、有矮丛，有飞禽栖于枝头、穿行草间，有绵羊、母牛、阉牛、马匹散布草甸之上啃食；门之上、阶之顶，又雕有一头大公牛，比其余所有的牛（neat）都更大，牛首朝向日出之方，昂然而张其口，仿佛正高声哞叫。此屋在民强眼中是极美的，仿佛是某个显赫氏族之所居。
 
-然而他目光方将此屋一一览遍、正欲再近前去看，阶顶那扇门忽然开了，一名妇人自屋中走出，身穿一件绿色短袍，外罩一件深红长裙，腰间佩一口金柄宝剑。民强一眼便认出那是新娘，当即退到一棵椴树背后，免得被她看见——倘若她尚未看见他的话；看她模样，似乎并未看见，因为她不过在那阶顶停了片刻，向树列尽头望去，便走下台阶，沿着路端庄而行，从民强身畔经过，离得极近，使他能细细端详她那美貌的形貌，宛如审视某位至巧匠人的一件手笔一般。这时他忽然心生一念：要跟着她，看她往何处去。"至少，"他自语道，"纵然不能与她交谈，我也能近在她身畔，多少一睹她的容颜。"
+然而他目光方将此屋一一览遍、正欲再近前去看，阶顶那扇门忽然开了，一名妇人自屋中走出，身穿一件绿色短袍，外罩一件深红长裙，腰间佩一口金柄宝剑。民强一眼便认出那是新娘，当即退到一棵椴树背后，免得被她看见——倘若她尚未看见他的话；看她模样，似乎并未看见，因为她不过在那阶顶停了片刻，向树列尽头望去，便走下台阶，沿着路端庄而行，从民强身畔经过，离得极近，使他能细细端详她那美貌的形貌，宛如审视某位至巧匠人的一件手笔一般。这时他忽然心生一念：要跟着她，看她往何处去。「至少，」他自语道，「纵然不能与她交谈，我也能近在她身畔，多少一睹她的容颜。」
 
 ===Original===
 So he came out quietly from behind the tree, and followed her softly; and he was clad in no garment save his kirtle, and bare no weapons to clash and jingle, though he had his helm on his head for lack of a softer hat. He kept her well in sight, and she went straight onward and looked not back. She went by the way whereas he had come, till they were in the main street, wherein as yet was no one afoot; she made her way to the Bridge, and passed over it into the meadows; but when she had gone but a few steps, she stayed a little and looked on the ground, and as she did so turned a little toward Folk-might, who had drawn back into the last of the refuges over the upstream buttresses. He saw that there was a half-smile on her face, but he could not tell whether she were glad or sorry. A light wind was beginning to blow, that stirred her raiment and raised a lock of hair that had strayed from the golden fillet round about her head, and she looked most marvellous fair.
@@ -7156,7 +7301,7 @@ Folk-might was ashamed to have seen her weeping, and was half-minded to turn him
 ===Chinese===
 新娘停留的时间，几乎只够他将这一切看个分明；但他觉得她正在垂泪，虽则不能清楚看见她的脸；因为她的双肩起伏，把脸垂下，双手举到脸上。然而此刻她稍向上游走去，那里水更浅，便蹚过溪水，走上草甸——他揣度她仍在哭泣——穿过黑刺李丛之间，背靠栗树，在草堤之上坐了下来。
 
-民强因窥见她落泪而心下抱愧，几乎想立刻转身回去；然而情之所驱，使他不能自已，便自忖道："若错过此时此地，我何处再能私下与她相见？"于是他又稍候片刻，待他觉得她那一阵泪潮或已平伏，便自灌木后走出，下到水边、蹚过溪水，安安静静地横穿草甸，径直向她而去。但他尚未走到一半，她便自双手之间抬起脸来，看见来人。她既不惊跳，也不起身；只是在坐中挺直了身子，在民强走近时直直望入他的眼中——尽管她颊上的泪痕未干。
+民强因窥见她落泪而心下抱愧，几乎想立刻转身回去；然而情之所驱，使他不能自已，便自忖道：「若错过此时此地，我何处再能私下与她相见？」于是他又稍候片刻，待他觉得她那一阵泪潮或已平伏，便自灌木后走出，下到水边、蹚过溪水，安安静静地横穿草甸，径直向她而去。但他尚未走到一半，她便自双手之间抬起脸来，看见来人。她既不惊跳，也不起身；只是在坐中挺直了身子，在民强走近时直直望入他的眼中——尽管她颊上的泪痕未干。
 
 ===Original===
 Now he stood before her, and said: "Hail to the Daughter of a mighty House! Mayst thou live happy!"
@@ -7174,19 +7319,20 @@ She looked on him with her deep simple eyes, and neither reddened again, nor see
 "Speak what thou hast in thine heart, and I will hearken without anger whatsoever it may be; even if thou hast but to tell me of the passing folly of a mighty man, which in a month or two he will not remember for sorrow or for joy. Sit here beside me, and tell me thy thought."
 
 ===Chinese===
-此时他立于她面前，开口道："强族之女，向你问好！愿你一生安乐！"
 
-她答道："也向你问好，我族之客！你是在我等草甸上闲游，偶然撞见我的么？"
+此时他立于她面前，开口道：「强族之女，向你问好！愿你一生安乐！」
 
-"不然，"他说，"我见你自公牛之宅（the House of the Steer）出来，便一路随你来此。"
+她答道：「也向你问好，我族之客！你是在我等草甸上闲游，偶然撞见我的么？」
+
+「不然，」他说，「我见你自犍牛族之宅（the House of the Steer）出来，便一路随你来此。」
 
 她微微脸红，蹙起眉，说道：
-"你有话要对我讲？"
+「你有话要对我讲？」
 
-"我有许多话要对你讲，"他说，"纵然不能与你交谈，得见你一面也是甜美的。"
+「我有许多话要对你讲，」他说，「纵然不能与你交谈，得见你一面也是甜美的。」
 
 她用那深沉清澈的双目看着他，不再脸红，也不见恼怒；然后说道：
-"你心中有什么话，便说什么罢；无论是什么，我都会不带怒气地聆听；哪怕你不过是要告诉我一位壮士一时的痴愚——这事一两月后，不论悲喜，他自己都将不复记起。请在我身旁坐下，把你的心思讲来。"
+「你心中有什么话，便说什么罢；无论是什么，我都会不带怒气地聆听；哪怕你不过是要告诉我一位壮士一时的痴愚——这事一两月后，不论悲喜，他自己都将不复记起。请在我身旁坐下，把你的心思讲来。」
 
 ===Original===
 So he sat him adown and said: "Yea, I have much to say to thee, but it is hard to me to say it. But this I will say: today and yesterday make the third time I have seen thee. The first time thou wert happy and calm, and no shadow of trouble was on thee; the second time thine happy days were waning, though thou scarce knewest it; but today and yesterday thou art constrained by the bonds of grief, and wouldest loosen them if thou mightest."
@@ -7196,11 +7342,11 @@ She said: "What meanest thou? How knowest thou this? How may a stranger partake 
 He said: "As for yesterday, all the people might see thy grief and know it. But when I beheld thee the first time, I saw thee that thou wert more fair and lovely than all other women; and when I was away from thee, the thought of thee and thine image were with me, and I might not put them away; and oft at such and such a time I wondered and said to myself, what is she doing now? though god wot I was dealing with tangles and troubles and rough deeds enough. But the second time I beheld thee, when I had looked to have great joy in the sight of thee, my heart was smitten with a pang of grief; for I saw thee hanging on the words and the looks of another man, who was light-minded toward thee, and that thou wert troubled with the anguish of doubt and fear. And he knew it not, nor saw it, though I saw it."
 
 ===Chinese===
-于是他坐了下来，说道："是，我有许多话要对你讲，却难以启齿。但这一点我要说：今日与昨日，是我第三次见你。第一次你安乐恬静，身上没有一丝愁云；第二次你那些快乐的日子已开始凋零，你自己却几乎不曾察觉；而今日与昨日，你已被愁苦之索所缚，恨不得能挣脱它才好。"
+于是他坐了下来，说道：「是，我有许多话要对你讲，却难以启齿。但这一点我要说：今日与昨日，是我第三次见你。第一次你安乐恬静，身上没有一丝愁云；第二次你那些快乐的日子已开始凋零，你自己却几乎不曾察觉；而今日与昨日，你已被愁苦之索所缚，恨不得能挣脱它才好。」
 
-她说："你这话怎讲？你怎么知道这些？一个外人怎能与我的悲欢相与？"
+她说：「你这话怎讲？你怎么知道这些？一个外人怎能与我的悲欢相与？」
 
-他说："至于昨日，全体百姓都能看出你的愁苦，都晓得。然而我第一次见你之时，我看你比一切女子都更美、更可爱；当我离开你之后，对你的思念与你的影子始终伴我左右，挥之不去；我常常在某些时刻出神，自问道：她此刻在做什么？——虽然皇天在上，我手头所办之事已是纠葛、麻烦、粗豪之举够多的了。可是我第二次见你之时，本指望见你一面而大喜，我的心却被一记愁痛击中；因为我看见你正系恋于另一个男子的言语和眼色之上，而那男子对你却心思轻浮；又看见你被疑惧之苦所折磨。那人自己并不知道，也看不见，我却看得见。"
+他说：「至于昨日，全体百姓都能看出你的愁苦，都晓得。然而我第一次见你之时，我看你比一切女子都更美、更可爱；当我离开你之后，对你的思念与你的影子始终伴我左右，挥之不去；我常常在某些时刻出神，自问道：她此刻在做什么？——虽然皇天在上，我手头所办之事已是纠葛、麻烦、粗豪之举够多的了。可是我第二次见你之时，本指望见你一面而大喜，我的心却被一记愁痛击中；因为我看见你正系恋于另一个男子的言语和眼色之上，而那男子对你却心思轻浮；又看见你被疑惧之苦所折磨。那人自己并不知道，也看不见，我却看得见。」
 
 ===Original===
 Her face grew troubled, and the tearful passion stirred within her. But she held it aback, and said, as anyone might have said it:
@@ -7213,14 +7359,15 @@ He said: "I came hither hidden in other semblance than mine own. But meddle not 
 He went on: "But the face which thou bearedst yesterday against thy will, amidst all the people, that was because thou hadst seen my sister the Sun-beam for the first time, and Face-of-god with her, hand clinging to hand, lip longing for lip, desire unsatisfied, but glad with all hope."
 
 ===Chinese===
+
 她面色转忧，泪潮又在心中翻涌。但她强自按捺，平淡说道——平淡得几乎人人都能那般说：
-"壮士，你是怎么进到谷中来的？我们并未看见你。"
+「壮士，你是怎么进到谷中来的？我们并未看见你。」
 
-他说："我是改头换面、隐姓埋名而来。但此事不必深究；说了也无益。容我说这一桩，你且听好：昨日我在街上见你，你已如旧日欢乐的鬼魂；虽然你大约曾与愁苦抗争过；因为我看见你腰间佩着剑，又有人告诉我们说，你这最美的女子，已将自己许给了那位武士（the Warrior），做他的侍女。"
+他说：「我是改头换面、隐姓埋名而来。但此事不必深究；说了也无益。容我说这一桩，你且听好：昨日我在街上见你，你已如旧日欢乐的鬼魂；虽然你大约曾与愁苦抗争过；因为我看见你腰间佩着剑，又有人告诉我们说，你这最美的女子，已将自己许给了武神（the Warrior），做他的侍女。」
 
-"是啊，"她说，"那是真的。"
+「是啊，」她说，「那是真的。」
 
-他继续说道："然而你昨日当着众人之面所勉强摆出的那副脸色，却是因为你第一次见到了我妹妹日光，又见面神与她在一起——手恋着手，唇盼着唇，欲求未足，却满怀希望而欢喜。"
+他继续说道：「然而你昨日当着众人之面所勉强摆出的那副脸色，却是因为你第一次见到了我妹妹日光，又见面神与她在一起——手恋着手，唇盼着唇，欲求未足，却满怀希望而欢喜。」
 
 ===Original===
 She laid hand upon hand in the lap of her gown, and looked down, and her voice trembled as she said:
@@ -7233,12 +7380,12 @@ She turned to him with kind eyes and said:
 
 ===Chinese===
 她把双手交叠在裙裾之上，垂下眼，声音微颤地说道：
-"说这些可有用么？"
+「说这些可有用么？」
 
-他说："我不知道：也许有用；因为我心忧愁，你一日忧愁，我便一日不得宽解；遇有忧愁之事，我总要与之相争、直到把它化解，此乃我的性子。"
+他说：「我不知道：也许有用；因为我心忧愁，你一日忧愁，我便一日不得宽解；遇有忧愁之事，我总要与之相争、直到把它化解，此乃我的性子。」
 
 她转过身来，目光柔和地看着他，说道：
-"壮士啊，你能否解开那纠缠着一个被自己希望所辜负之女子灵魂的乱麻？你能否在她心里重新种出希望来？朋友，我告诉你：我若出嫁，必是为亲族而嫁，不指望其中有任何欢乐。是啊，纵或偶然间，男欢女爱之心又回到我心里来，我也要竭力与之相争、把它驱除；因为我会知道那不过是徒耗精神的痴愚，只会哄骗我、伤我，然后离去——留我空无欢乐、对生命再不在意。"
+「壮士啊，你能否解开那纠缠着一个被自己希望所辜负之女子灵魂的乱麻？你能否在她心里重新种出希望来？朋友，我告诉你：我若出嫁，必是为亲族而嫁，不指望其中有任何欢乐。是啊，纵或偶然间，男欢女爱之心又回到我心里来，我也要竭力与之相争、把它驱除；因为我会知道那不过是徒耗精神的痴愚，只会哄骗我、伤我，然后离去——留我空无欢乐、对生命再不在意。」
 
 ===Original===
 He shook his head and said: "Even so thou deemest now; but one day it shall be otherwise. Or dost thou love thy sorrow? I tell thee, as it wears thee and wears thee, thou shalt hate it, and strive to shake it off."
@@ -7248,11 +7395,12 @@ He shook his head and said: "Even so thou deemest now; but one day it shall be o
 "Good is that," said he. "I know how strong thine heart is. Now, wilt thou take mine hand, which is verily the hand of thy friend, and remember what I have told thee of my grief which cannot be sundered from thine? Shall we not talk more concerning this? For surely I shall soon see thee again, and often; since the Warrior, who loveth me belike, leadeth thee into fellowship with me. Yea, I tell thee, O friend, that in that fellowship shalt thou find both the seed of hope, and the sun of desire that shall quicken it."
 
 ===Chinese===
-他摇头说道："你此刻是这般想；但终有一日会不一样。莫非你爱你的忧愁不成？我告诉你，当它日复一日地消磨你，你终会恨它，竭力要把它甩脱。"
 
-"不，不，"她说，"我并不爱它；因为它不仅使我痛苦，更将我打倒、使我卑微。"
+他摇头说道：「你此刻是这般想；但终有一日会不一样。莫非你爱你的忧愁不成？我告诉你，当它日复一日地消磨你，你终会恨它，竭力要把它甩脱。」
 
-"那就好，"他说，"我知道你的心有多坚强。如今，你愿不愿意握我的手——这手确确实实是你朋友的手——并记着我对你所说的、那与你忧愁不可分离的我的忧愁？我们何不再多谈谈此事？因为我相信不久便又能见到你，而且会常常相见；因为那位武士——他大约是爱我的——正领着你与我结为同伴。是啊，朋友，我告诉你，正是在这同伴之谊中，你将寻到希望的种子，以及能催它发芽的欲求之阳光。"
+「不，不，」她说，「我并不爱它；因为它不仅使我痛苦，更将我打倒、使我卑微。」
+
+「那就好，」他说，「我知道你的心有多坚强。如今，你愿不愿意握我的手——这手确确实实是你朋友的手——并记着我对你所说的、那与你忧愁不可分离的我的忧愁？我们何不再多谈谈此事？因为我相信不久便又能见到你，而且会常常相见；因为武神——他大约是眷顾我的——正领着你与我结为同伴。是啊，朋友，我告诉你，正是在这同伴之谊中，你将寻到希望的种子，以及能催它发芽的欲求之阳光。」
 
 ===Original===
 Therewith he arose and stood before her, and held out to her his hand all hardened with the sword-hilt, and she took it, and stood up facing him, and said:
@@ -7265,12 +7413,13 @@ He said: "O Bride, I thank thee for hearkening to my tale; and one day shall I t
 Therewith he kissed her hand, and turned away, and went across the meadow and the stream, glad at heart and blithe with everyone; for kindness grew in him as gladness grew.
 
 ===Chinese===
+
 说罢他起身立在她面前，向她伸出手去——那手因久握剑柄而已满是硬茧——她接住，面对他站起身来，说道：
-"朋友，这一点我要告诉你：我这一时辰对你所说的话，原想不到会对任何男子说起；也想不到会与一个男子讲那消磨我的忧愁，更想不到会让一个男子看见我的眼泪；我觉得你真是奇妙——纵然有这等本事，竟能从我口中引出这些话来，又留下我既不恼怒也不羞惭——尽管有这些泪；你原本是我所不识之人，虽然你却识得我！
+「朋友，这一点我要告诉你：我这一刻对你所说的话，原想不到会对任何男子说起；也想不到会与一个男子讲那消磨我的忧愁，更想不到会让一个男子看见我的眼泪；我觉得你真是奇妙——纵然有这等本事，竟能从我口中引出这些话来，又留下我既不恼怒也不羞惭——尽管有这些泪；你原本是我所不识之人，虽然你却识得我！
 
-"但如今你最好离去，回面神之宅去罢——那里我曾出入频仍；因为我知道你事务繁多；而正如你所说，日后我见你，必是在战阵之中。现在我多谢你的话，多谢你对我的挂念，也多谢你为医治我的伤痛所费的苦心：我谢你，谢你——虽然把伤口给人看，纵然给朋友看，也一样地痛。"
+「但如今你最好离去，回面神之宅去罢——那里我曾出入频仍；因为我知道你事务繁多；而正如你所说，日后我见你，必是在战阵之中。现在我多谢你的话，多谢你对我的挂念，也多谢你为医治我的伤痛所费的苦心：我谢你，谢你——虽然把伤口给人看，纵然给朋友看，也一样地痛。」
 
-他说："新娘啊，多谢你听我这一番话；终有一日我会更加感激你。愿你在田野之间、在族人之中，一切顺遂！"
+他说：「新娘啊，多谢你听我这一番话；终有一日我会更加感激你。愿你在田野之间、在族人之中，一切顺遂！」
 
 说罢他吻了她的手，转身而去，横穿草甸与溪流，满心欢喜，待一切人都和悦；因为欢喜愈增，仁慈也随之愈增。
 
@@ -7282,9 +7431,10 @@ Now came the day of the Great Folk-mote, and there was much thronging from every
 The Folk-mote was to be hallowed-in three hours before noon, as all men knew; therefore an hour before that time were all men of the Dale and the Shepherds assembled that might be looked for, save the Alderman and the chieftains with the banner of the Burg, and these were not like to come many minutes before the Hallowing. Folk were gathered on the Field in such wise, that the men-at-arms made a great ring round about the Doom-ring, (albeit there were many old men there, girt with swords that they should never heave up again in battle), so that without that ring there was nought save women and children. But when all the other Houses were assembled, men looked around, and beheld the place of the Woodlanders that it was empty; and they marvelled that they were thus belated. For now all was ready, and a watcher had gone up to the Tower on the height, and had with him the great Horn of Warning, which could be heard past the Motestead and a great way down the Dale: and if he saw foes coming from the East he should blow one blast; if from the South, two; if from the West, three; if from the North, four.
 
 ===Chinese===
-盛大之民众大会（the Great Folk-mote）之期已至，自各处往议事坪（the Motestead）赴会者熙熙攘攘，而以堡镇（Burgstead）本处为最多——盖因赴过集市之谷民中，归家者寥寥。纵然如此，一些牧羊之民与堡谷最西端之谷民，仍带了轻便帐篷，于大会前夜在议事坪下方之草甸中安营过夜。自清晨起，港路（the Portway）之上便有一道人流迤逦西行；许多人来得这样早，乃为与亲友故交、善意的相熟之人相会寒暄；有些则是为在林中游赏取乐。众人此番并不结成整队而行——至少堡镇之民在兵器大阅（the Weapon-show）那日是结过队的——只是其中少数装束最华丽之士聚于诸旗之下，随之同赴议事坪；盖因所有旌旗务必齐聚于此。
 
-民众大会须于午前三小时行圣仪开典，此乃人人皆知之事；故开典前一小时，凡所当来之谷民与牧羊之民皆已到齐，唯长老（the Alderman）与众首领举堡镇之旌旗（the banner of the Burg）者不在其列——而此辈不到圣仪（the Hallowing）行将开始前数刻，断不轻至。众人聚于议事场（the Field）上，其列阵如此：持兵之士于判决环（the Doom-ring）四周围成一大圈（虽说其中多有老者，腰间佩剑，然此辈永不再于战阵之上举剑相迎了），是以此圈之外别无他人，唯有妇孺。然当其余诸氏族皆已到齐，众人四顾，只见林中之民（the Woodlanders）那一席空空如也；众人皆奇其何以如此迟来。盖此时一切已备，已有瞭望之人登上高处之望楼（the Tower），随身带着那支大警角（the Horn of Warning），角声可越过议事坪、传至谷中极远之处：若见东面有敌来，吹一声；南面来，吹两声；西面来，吹三声；北面来，吹四声。
+盛大之民众大会（the Great Folk-mote）之期已至，自各处往议事坪（the Motestead）赴会者熙熙攘攘，而以堡镇（Burgstead）本处为最多——盖因赴过集市之谷民中，归家者寥寥。纵然如此，一些牧羊之民与堡谷最西端之谷民，仍带了轻便帐篷，于大会前夜在议事坪下方之草甸中安营过夜。自清晨起，港路（the Portway）之上便有一道人流迤逦西行；许多人来得这样早，乃为与亲友故交、善意的相熟之人相会寒暄；有些则是为在林中游赏取乐。众人此番并不结成整队而行——至少堡镇之民在武器大阅（the Weapon-show）那日是结过队的——只是其中少数装束最华丽之士聚于诸旗之下，随之同赴议事坪；盖因所有旌旗务必齐聚于此。
+
+民众大会须于午前三小时行圣仪开典，此乃人人皆知之事；故开典前一小时，凡所当来之谷民与牧羊之民皆已到齐，唯长老（the Alderman）与众首领举堡镇之旌旗（the banner of the Burg）者不在其列——而此辈不到圣仪（the Hallowing）行将开始前数刻，断不轻至。众人聚于议事场（the Field）上，其列阵如此：持兵之士于判决环（the Doom-ring）四周围成一大圈（虽说其中多有老者，腰间佩剑，然此辈永不再于战阵之上举剑相迎了），是以此圈之外别无他人，唯有妇孺。然当其余诸氏族皆已到齐，众人四顾，只见林中汉子（the Woodlanders）那一席空空如也；众人皆奇其何以如此迟来。盖此时一切已备，已有瞭望之人登上高处之望楼（the Tower），随身带着那支大警角（the Horn of Warning），角声可越过议事坪、传至谷中极远之处：若见东面有敌来，吹一声；南面来，吹两声；西面来，吹三声；北面来，吹四声。
 
 ===Original===
 So half an hour from the appointed time of Hallowing rose the rumour that the Alderman was on the road, and presently they of the women who were on the outside of the throng, by drawing nigh to the edge of the sheer rock, could behold the Banner of the Burg on the Portway, and soon after could see the wain, done about with green boughs, wherein sat the chieftains in their glittering war-gear. Speedily they spread the tidings, and a confused shout went up into the air; and in a little while the wain stayed on Wildlake’s Way at the bottom of the steep slope that went up to the Motestead, and the banner of the Burg came on proudly up the hill. Soon all men beheld it, and saw that the tall Hall-face bore it in front of his brother Face-of-god, who came on gleaming in war-gear better than most men had seen; which was indeed of his father’s fashioning, and his father’s gift to him that morning.
@@ -7312,7 +7462,8 @@ So presently men beheld them marching toward their place, cleaving the throng of
 Stark and mighty men they looked; tall and lean, broad-shouldered, dark-faced. As they came amongst the throng the voice of their horn died out, and for a few moments they fared on with no sound save the tramp of their feet; then all at once the man who bare the hidden banner lifted up one hand, and straightway they fell to singing, and with that song they came to their place. And this is some of what they sang:
 
 ===Chinese===
-不一会儿，众人便见他们朝自己那一席行来，劈开妇孺之人群，浩浩荡荡一大群；盖因他们不仅比兵器大阅那日多带了四十名持兵之士，所有老幼妇孺、年迈力衰之长辈也都随行而来，有的步行，有的骑牛骑驴。其最前列走着战矛（the Battle-shaft）与战枪（the War-spear）两面旗号。更有甚者，最最前头还抬着一根大旗杆，旗布缠绕其上，以麻绳扎紧，不让人看见。
+
+不一会儿，众人便见他们朝自己那一席行来，劈开妇孺之人群，浩浩荡荡一大群；盖因他们不仅比武器大阅那日多带了四十名持兵之士，所有老幼妇孺、年迈力衰之长辈也都随行而来，有的步行，有的骑牛骑驴。其最前列走着战矛（the Battle-shaft）与战枪（the War-spear）两面旗号。更有甚者，最最前头还抬着一根大旗杆，旗布缠绕其上，以麻绳扎紧，不让人看见。
 
 他们看上去皆是壮健魁伟之汉子；身瘦而长，肩阔而面黝。待他们走入人群之中，号角之声渐息，片刻之间，他们只以跫跫足音前行，别无他响；忽然间，那擎着裹藏旌旗之人举起一只手，众人随即齐声高歌，便在这歌声之中来到了自己那一席。以下便是他们所唱之一部分：
 
@@ -7382,6 +7533,7 @@ And the Folk fares forth from the dead to the living,
 For the love of the Lief by the light of the Sword.
 
 ===Chinese===
+
 > 皎皎白日，几多惊心骇目之事，
 
 尔曾自天穹之城墙上俯览！
@@ -7426,7 +7578,7 @@ For the love of the Lief by the light of the Sword.
 
 尔曾见我们屈身于青庐之中，
 
-正当尔为我们一刻一刻缓慢杀敌，
+正当尔为我们消磨那漫漫时日，一刻复一刻，
 
 抹平那战争碾出之崎岖之路。
 
@@ -7452,7 +7604,8 @@ Then ceased the song, and the whole band of the Woodlanders came pouring tumultu
 But before the hedge of steel stood the two tall men who held in their hands the war-tokens of the Battle-shaft and the War-spear, and betwixt them stood one who was indeed the tallest man of the whole assembly, who held the great staff of the hidden banner. And now he reached up his hand, and plucked at the yarn that bound it, which of set purpose was but feeble, and tore it off, and then shook the staff aloft with both hands, and shouted, and lo! the Banner of the Wolf with the Sun-burst behind him, glittering-bright, new-woven by the women of the kindred, ran out in the fresh wind, and flapped and rippled before His warriors there assembled.
 
 ===Chinese===
-歌声既歇，林中之民整队如水泻过河堰一般，喧腾涌入了分给他们的一方之地，他们雪白的刀剑在晨光中高高挥舞；其中腾起粗犷奇异之呼号，伴着喜极而泣之抽噎。然而不久，他们那骚动的前列便退回复归整秩，明晃晃的刀刃直立手中、列于身前；众人望着他们这一队，只觉直是战阵上之凶神、冲锋破军之锐。他们装备甚是精良；虽说许多兵器已年代久远、略有磨损，然皆出自昔日良匠之手；况且他们当中但凡自有好甲胄不足者，长老与诸子皆已为之补齐。
+
+歌声既歇，林中汉子整队如水泻过河堰一般，喧腾涌入了分给他们的一方之地，他们雪白的刀剑在晨光中高高挥舞；其中腾起粗犷奇异之呼号，伴着喜极而泣之抽噎。然而不久，他们那骚动的前列便退回复归整秩，明晃晃的刀刃直立手中、列于身前；众人望着他们这一队，只觉直是战阵上之凶神、冲锋破军之锐。他们装备甚是精良；虽说许多兵器已年代久远、略有磨损，然皆出自昔日良匠之手；况且他们当中但凡自有好甲胄不足者，长老与诸子皆已为之补齐。
 
 然而在这刀丛之前，立着两个高大之汉子，手擎战矛、战枪两面战旗；他们之间则站着一人，此人实乃整个集会中最高大者，擎着那裹藏旌旗之大旗杆。但见他伸手扯住那绑扎之麻绳——那绳本是故意系得极不结实——一把扯断，然后双手将旗杆高高扬起，大喝一声；看哪！狼之旌旗（the Banner of the Wolf）赫然展开——苍狼之后衬着旭日（the Sun-burst），光华烁烁，乃族中妇人新近所织——在清风中舒展开来，于彼处所聚之狼之武士前猎猎飘扬。
 
@@ -7462,9 +7615,10 @@ Then from all over the Motestead arose an exceeding great shout, and all men wav
 As for that brother and sister: the Sun-beam flushed red all over her face, and pressed her hands to her bosom, and then the passion of tears overmastered her, and her breast heaved, and the tears gushed out of her eyes, and her body was shaken with weeping. But Folk-might sat still, looking straight before him, his eyes glittering, his teeth set, his right hand clutching hard at the hilts of his sword, which lay naked across his knees. And the Bride, who stood clad in her begemmed and glittering war-array in the forefront of the Men of the Steer, nigh unto the seats of the chieftains, beheld Folk-might, and her face flushed and brightened, and still she looked upon him. The Alderman’s face was as of one pleased and proud; yet was its joy shadowed as it were by a cloud of compassion. Face-of-god sat like the very image of the War-god, and stirred not, nor looked toward the Sun-beam; for still the thought of the after-grief of battle, and the death of friends and folk that loved him, lay heavy on his heart, for all that it beat wildly at the shouting of the men.
 
 ===Chinese===
-于是自整个议事坪升起一片极盛大之欢呼，众人皆将兵器高高挥舞；然而立于面神之族（the men of the Face）之间的幽谷（Shadowy Vale）之民却不知如何自处，其中有人奔入场中，喜极而跃，将刀剑掷向空中，待其落下时又握住剑柄接住：而在这一片喧腾之中，林中之民此刻却静立不动，如待冲锋号令之兵。
 
-至于那一对兄妹：日光满脸涨得通红，双手紧按胸口，继而一股热泪之情汹涌难抑，胸脯起伏，泪水夺眶而出，浑身因哭泣而颤抖。民强却端坐不动，直视前方，双目闪闪，紧咬牙关，右手紧紧攥住横陈膝上那柄出鞘之剑的剑柄。新娘（the Bride）则立于牛部之民（the Men of the Steer）前列，身着缀珠闪亮之战袍，离众首领之座不远；她凝视着民强，面色转红、神采焕发，定定地望着他。长老之面容，如一个既喜且骄之人；然其喜色之上，似为一片悲悯之云所笼。面神则如战神（the War-god）之塑像一般端坐，一动不动，亦不望向日光；因为战后的哀伤、那爱他的亲友族人之死，这些念头仍沉重地压在他心头——纵然众人的呐喊使他心跳如狂。
+于是自整个议事坪升起一片极盛大之欢呼，众人皆将兵器高高挥舞；然而立于面神之族（the men of the Face）之间的幽谷（Shadowy Vale）之民却不知如何自处，其中有人奔入场中，喜极而跃，将刀剑掷向空中，待其落下时又握住剑柄接住：而在这一片喧腾之中，林中汉子此刻却静立不动，如待冲锋号令之兵。
+
+至于那一对兄妹：日光满脸涨得通红，双手紧按胸口，继而一股热泪之情汹涌难抑，胸脯起伏，泪水夺眶而出，浑身因哭泣而颤抖。民强却端坐不动，直视前方，双目闪闪，紧咬牙关，右手紧紧攥住横陈膝上那柄出鞘之剑的剑柄。新娘（the Bride）则立于犍牛族之民（the Men of the Steer）前列，身着缀珠闪亮之战袍，离众首领之座不远；她凝视着民强，面色转红、神采焕发，定定地望着他。长老之面容，如一个既喜且骄之人；然其喜色之上，似为一片悲悯之云所笼。面神则如战神（the War-god）之塑像一般端坐，一动不动，亦不望向日光；因为战后的哀伤、那爱他的亲友族人之死，这些念头仍沉重地压在他心头——纵然众人的呐喊使他心跳如狂。
 
 ## XXXVIII Of the Great Folk-Mote: Atonements Given, and Men Made Sackless / 三十八 大民众大会：偿金既献，众人皆得清白
 
@@ -7476,7 +7630,7 @@ Amidst the clamour uprose the Alderman; for it was clear to all men that the Fol
 ===Chinese===
 喧嚣之中，长老起立；盖众人皆明白，民众大会须当即召开，战事、结盟、战首之选诸项，皆须从速议决。于是长老着手为此民众大会行圣化之礼：他登上诸神祭坛，取下其上之金环，戴于臂上；继而拔剑，朝四方挥舞，开口陈词；喧呼呐喊之声乃息，全场唯余其一人之声：
 
-"借此，我以武神（the Warrior）、地神（the Earth-god）及诸宗族先祖之名，圣化此堡谷、羊栏、林莽之民的民众大会。自今以后，大会之和平不可破坏。人不可起而攻人，不可持刃、动手，亦不可以棍棒、石块加于任何人。若有人破坏此神圣大会之和平，他便当受诅咒，于圣地之中视若野兽；逐出于家宅与炉火之外，床笫与餐桌之外，草地与田亩之外；不得以面包、肉食、酒醴助之；不得以麻、以毛、以任何布帛助之；不得以剑、以盾、以斧、以犁刃助之；不得以马、以牛、以驴助之；不得以任何坐骑、任何挽兽助之；不得以车、以舟、以指路助之；不得以火、以水助之；不得以世间任何财货助之。凡驱逐人者，亦当为人所驱逐。如今，堡谷、羊栏、林莽之民的民众大会，圣化已成。"
+「借此，我以武神（the Warrior）、地神（the Earth-god）及诸宗族先祖之名，圣化此堡谷、羊栏、林莽之民的民众大会。自今以后，大会之和平不可破坏。人不可起而攻人，不可持刃、动手，亦不可以棍棒、石块加于任何人。若有人破坏此神圣大会之和平，他便当受诅咒，于圣地之中视若野兽；逐出于家宅与炉火之外，床笫与餐桌之外，草地与田亩之外；不得以面包、肉食、酒醴助之；不得以麻、以毛、以任何布帛助之；不得以剑、以盾、以斧、以犁刃助之；不得以马、以牛、以驴助之；不得以任何坐骑、任何挽兽助之；不得以车、以舟、以指路助之；不得以火、以水助之；不得以世间任何财货助之。凡驱逐人者，亦当为人所驱逐。如今，堡谷、羊栏、林莽之民的民众大会，圣化已成。」
 
 ===Original===
 Therewith he waved his sword again toward the four airts, and went and sat down in his place. But presently he arose again, and said:
@@ -7486,7 +7640,7 @@ Therewith he waved his sword again toward the four airts, and went and sat down 
 ===Chinese===
 说罢，他又朝四方挥剑，归座于己位。然而不多时他又起立，说道：
 
-"如今，人与人之间若有何话要说，若向某人索取赔偿，或欲将罪责加于某人头上，便请他上前当众声明；届时将推举判官，此案于今日午后或明日审理。然有一事先须告知诸位：我，谷民之长老，曾判面神之宅的铁面（Iron-face）缴纳双倍罚金，缘由是他在堡镇城门议事会（the Gate-thing of Burgstead）之上拔剑，意图破坏其和平。绿袖（Green-sleeve），你将那破坏和平者所应缴之罚金取来，好让铁面将其献于祭坛之上。"
+「如今，人与人之间若有何话要说，若向某人索取赔偿，或欲将罪责加于某人头上，便请他上前当众声明；届时将推举判官，此案于今日午后或明日审理。然有一事先须告知诸位：我，谷民之长老，曾判面神之宅的铁面（Iron-face）缴纳双倍罚金，缘由是他在堡镇城门议事会（the Gate-thing of Burgstead）之上拔剑，意图破坏其和平。绿袖（Green-sleeve），你将那破坏和平者所应缴之罚金取来，好让铁面将其献于祭坛之上。」
 
 ===Original===
 Then came forth a man from the men of the Face bearing a bag, and he brought it to Iron-face, who went up to the Altar and poured forth weighed gold from the bag thereon, and said:
@@ -7498,9 +7652,9 @@ Then came forth a man from the men of the Face bearing a bag, and he brought it 
 ===Chinese===
 于是面族（the Face）之中走出一人，手捧一囊，送至铁面跟前；铁面登上祭坛，自囊中倾出已称好的金子于其上，说道：
 
-"堡谷的守事，你来称一称！"
+「堡谷的守事，你来称一称！」
 
-"不必，"那守事答道，"无须如此，在座并无一人疑你，长老铁面。"
+「不必，」那守事答道，「无须如此，在座并无一人疑你，长老铁面。」
 
 ===Original===
 A murmur of yea-say went up, and none had a word to say against the Alderman, but they praised him rather: also men were eager to hear of the war, and the fellowship, and to be done with these petty matters. Then the Alderman rose again and said:
@@ -7512,19 +7666,21 @@ None answered or stirred; so after he had waited a while, he said:
 "Is there any who hath any guilt to lay against a Stranger, an Outlander, being such a man as he deems we can come at?"
 
 ===Chinese===
+
 一片附和之声四起，无人对长老有一言非议，反倒纷纷称许：众人也急于听闻战事、结盟之事，只想早日了结这些琐碎纠葛。于是长老再次起立，说道：
 
-"堡谷诸宗族、牧羊之民、林中之民之中，可有人对他人心怀怨隙？"
+「堡谷诸宗族、牧羊之民、林中汉子之中，可有人对他人心怀怨隙？」
 
 无人应声，亦无人动；他等候片刻，又道：
 
-"可有人要将罪责加之于某个外乡人、异乡客身上——只要是诸位以为我等所能找得到之人？"
+「可有人要将罪责加之于某个外乡人、异乡客身上——只要是诸位以为我等所能找得到之人？」
 
 ===Original===
 Thereat was a stir amongst the Men of the Fleece of the Shepherds, and their ranks opened, and there came forth an ill-favoured lean old man, long-nebbed, blear-eyed, and bent, girt with a rusty old sword, but not otherwise armed. And all men knew Penny-thumb, who had been ransacked last autumn. As he came forth, it seemed as if his neighbours had been trying to hold him back; but a stout, broad-shouldered man, black-haired and red-bearded, made way for the old man, and led him out of the throng, and stood by him; and this man was well armed at all points, and looked a doughty carle. He stood side by side with Penny-thumb, right in front of the men of his house, and looked about him at first somewhat uneasily, as though he were ashamed of his fellow; but though many smiled, none laughed aloud; and they forbore, partly because they knew the man to be a good man, partly because of the solemn tide of the Folk-mote, and partly in sooth because they wished all this to be over, and were as men who had no time for empty mirth.
 
 ===Chinese===
-此言一出，牧羊之民中"羊皮族"（the Fleece）的队伍里一阵骚动，人列分作两开，走出一人：是个面目可憎、瘦骨嶙峋的老者，长鼻、浊眼、背弓，腰间悬一口生锈的旧剑，除此之外并无武装。众人都认得他——此人便是去秋曾遭洗劫的铜板拇（Penny-thumb）。他走出来时，似乎邻人们本欲将他拦住；却有一个壮硕、肩宽背阔、黑发红须的汉子，为这老者让开路，引他出了人群，立在旁侧；此人全副武装，一望便是个剽悍的好汉。他与铜板拇并肩而立，正对着自家氏族之人，起初四下张望，神色有几分不自在，仿佛以这同伴为耻；众人之中虽多有含笑者，却并无一人出声大笑；他们之所以隐忍不发，一来因知这汉子本是个好人，二来因民众大会之时庄严肃穆，三来其实也因众人但愿这些琐事早些了结，正如那无暇空作欢笑之人。
+
+此言一出，牧羊之民中「羊皮族」（the Fleece）的队伍里一阵骚动，人列分作两开，走出一人：是个面目可憎、瘦骨嶙峋的老者，长鼻、浊眼、背弓，腰间悬一口生锈的旧剑，除此之外并无武装。众人都认得他——此人便是去秋曾遭洗劫的便士拇（Penny-thumb）。他走出来时，似乎邻人们本欲将他拦住；却有一个壮硕、肩宽背阔、黑发红须的汉子，为这老者让开路，引他出了人群，立在旁侧；此人全副武装，一望便是个剽悍的好汉。他与便士拇并肩而立，正对着自家氏族之人，起初四下张望，神色有几分不自在，仿佛以这同伴为耻；众人之中虽多有含笑者，却并无一人出声大笑；他们之所以隐忍不发，一来因知这汉子本是个好人，二来因民众大会之时庄严肃穆，三来其实也因众人但愿这些琐事早些了结，正如那无暇空作欢笑之人。
 
 ===Original===
 Then said the Alderman: "What wouldest thou, Penny-thumb, and thou, Bristler, son of Brightling?"
@@ -7534,11 +7690,12 @@ Then Penny-thumb began to speak in a high squeaky voice: "Alderman, and Lord of 
 "I am the man who hath taken this quarrel upon me, and have sworn upon the Holy Boar to carry this feud through; and we deem, Alderman, that if they who slew Rusty and ransacked Penny-thumb be not known now, yet they soon may be."
 
 ===Chinese===
-于是长老道："铜板拇，你所求为何？还有你，鬃子（Bristler），亮林（Brightling）之子，你所求又为何？"
 
-铜板拇便以又高又尖的嗓音开口道："长老，万民之主啊——"话未说完，鬃子已将他一把拉住，说道：
+于是长老道：「便士拇，你所求为何？还有你，鬃汉（Bristler），亮生（Brightling）之子，你所求又为何？」
 
-"我才是承下这桩争执之人，我已对圣猪（the Holy Boar）起誓，定要将此仇追究到底；长老，我们以为，杀害锈子（Rusty）、洗劫铜板拇之人，纵然眼下尚未查明，不久也必可水落石出。"
+便士拇便以又高又尖的嗓音开口道：「长老，万民之主啊——」话未说完，鬃汉已将他一把拉住，说道：
+
+「我才是承下这桩争执之人，我已对圣猪（the Holy Boar）起誓，定要将此仇追究到底；长老，我们以为，杀害锈皮（Rusty）、洗劫便士拇之人，纵然眼下尚未查明，不久也必可水落石出。」
 
 ===Original===
 As he spake, came forth those three men of the Shepherds and the two Dalesmen who had sworn with him on the Holy Boar. Then up stood Folk-might, and came forth into the field, and said:
@@ -7550,7 +7707,8 @@ As he spake, came forth those three men of the Shepherds and the two Dalesmen wh
 "Bristler, son of Brightling, and ye other good men and true, it is but sooth that the ransackers and the slayer may soon be known; and here I declare them unto you: I it was and none other who slew Rusty; and I was the leader of those who ransacked Penny-thumb, and cowed Harts-bane of Greentofts. As for the slaying of Rusty, I slew him because he chased me, and would not forbear, so that I must either slay or be slain, as hath befallen me erewhile, and will befall again, methinks. As for the ransacking of Penny-thumb, I needed the goods that I took, and he needed them not, since he neither used them, nor gave them away, and, they being gone, he hath lived no worser than aforetime. Now I say, that if ye will take the outlawry off me, which, as I hear, ye laid upon me, not knowing me, then will I handsel self-doom to thee, Bristler, if thou wilt bear thy grief to purse, and I will pay thee what thou wilt out of hand; or if perchance thou wilt call me to Holm, thither will I go, if thou and I come unslain out of this war. As to the ransacking and cowing of Harts-bane, I say that I am sackless therein, because the man is but a ruffler and a man of violence, and hath cowed many men of the Dale; and if he gainsay me, then do I call him to the Holm after this war is over; either him or any man who will take his place before my sword."
 
 ===Chinese===
-"鬃子，亮林之子，以及诸位义士良民：那洗劫之徒与杀人凶手不久便可查明——此言不虚；我此刻便向你们和盘托出：杀锈子的人是我，并非我之外的任何人；率众洗劫铜板拇、威吓绿草丘（Greentofts）的鹿厄（Harts-bane）的，也是我。至于杀锈子一事，我之所以杀他，是因为他一路追逼于我、不肯罢休，致使我不杀他便必为他所杀——此等情形，我先前已曾遇上，想来日后还会再遇上。至于洗劫铜板拇一事，我所取之物乃我所需，他却不所需，因他既不用，也不施与，那些东西既已不存，他的日子也过得不比从前差。如今我说：你们若肯撤销对我的放逐之判——据我所闻，你们在不知我身份之时曾下此判——那么，鬃子，你若肯将此怨了之于钱财，我便授你以自定裁决之权（self-doom），你要多少，我当场偿付；倘若你要约我霍尔姆（Holm，决斗之岛）一决，只要你我皆能自此战中全身而归，我必赴约。至于洗劫、威吓鹿厄一事，我声明我于此无罪，因那人本是个横行生事之徒、暴戾之辈，曾威吓过谷中多人；他若不服，那么待此战事一了，我也约他霍尔姆决斗——无论他本人，还是任何敢代他立于我剑前之人。"
+
+「鬃汉，亮生之子，以及诸位义士良民：那洗劫之徒与杀人凶手不久便可查明——此言不虚；我此刻便向你们和盘托出：杀锈皮的人是我，并非我之外的任何人；率众洗劫便士拇、威吓绿冢（Greentofts）的鹿厄（Harts-bane）的，也是我。至于杀锈皮一事，我之所以杀他，是因为他一路追逼于我、不肯罢休，致使我不杀他便必为他所杀——此等情形，我先前已曾遇上，想来日后还会再遇上。至于洗劫便士拇一事，我所取之物乃我所需，他却不所需，因他既不用，也不施与，那些东西既已不存，他的日子也过得不比从前差。如今我说：你们若肯撤销对我的放逐之判——据我所闻，你们在不知我身份之时曾下此判——那么，鬃汉，你若肯将此怨了之于钱财，我便授你以自定裁决之权（self-doom），你要多少，我当场偿付；倘若你要约我霍尔姆（Holm，决斗之岛）一决，只要你我皆能自此战中全身而归，我必赴约。至于洗劫、威吓鹿厄一事，我声明我于此无罪，因那人本是个横行生事之徒、暴戾之辈，曾威吓过谷中多人；他若不服，那么待此战事一了，我也约他霍尔姆决斗——无论他本人，还是任何敢代他立于我剑前之人。」
 
 ===Original===
 Then he held his peace, and man spake to man, and a murmur arose, as they said for the more part that it was a fair and manly offer. But Bristler called his fellows and Penny-thumb to him, and they spake together; and sometimes Penny-thumb's shrill squeak was heard above the deep-voiced talk of the others; for he was a man that harboured malice. But at last Bristler spake out and said:
@@ -7560,17 +7718,19 @@ Then he held his peace, and man spake to man, and a murmur arose, as they said f
 "Yea, even so let it be," quoth Folk-might; and stepped forward and took Bristler by the hand, and handselled him self-doom. Then said Bristler:
 
 ===Chinese===
-他说完便默然不语；人与人之间交头接耳，一阵低语四起，多数人都道这是一番公道磊落的提议。鬃子却将自己的同伴与铜板拇召到身边，几人聚议；众人低沉的语声之中，时时冒出铜板拇那尖利的尖叫——他原是个心怀宿怨、耿耿于怀之人。末了鬃子扬声说道：
 
-"高汉子，我们知道你是一位首领，对谷民及其友盟心怀善意；也知道是窘迫驱你去洗劫、是不得已逼你去杀人；况且你所亏欠的，无论活人还是死者，都算不得什么好人；因此，你若肯授我自定裁决之权，我便将此事了之于钱财。"
+他说完便默然不语；人与人之间交头接耳，一阵低语四起，多数人都道这是一番公道磊落的提议。鬃汉却将自己的同伴与便士拇召到身边，几人聚议；众人低沉的语声之中，时时冒出便士拇那尖利的尖叫——他原是个心怀宿怨、耿耿于怀之人。末了鬃汉扬声说道：
 
-"好，便如此定下。"民强道。他上前一步，握住鬃子的手，授他以自定裁决之权。鬃子于是说道：
+「高汉子，我们知道你是一位首领，对谷民及其友盟心怀善意；也知道是窘迫驱你去洗劫、是不得已逼你去杀人；况且你所亏欠的，无论活人还是死者，都算不得什么好人；因此，你若肯授我自定裁决之权，我便将此事了之于钱财。」
+
+「好，便如此定下。」民强道。他上前一步，握住鬃汉的手，授他以自定裁决之权。鬃汉于是说道：
 
 ===Original===
 "Though Rusty was no good man, and though he followed thee to slay thee, yet was he in his right therein, since he was following up his goodman's gear; therefore shalt thou pay a full blood-wite for him, that is to say, the worth of three hundreds in weed-stuff in whatso goods thou wilt. As for the ransacking of Penny-thumb, he shall deem himself well paid if thou give him our hundreds in weed-stuff for that which thou didst borrow of him."
 
 ===Chinese===
-"锈子虽不是什么好人，他追你欲杀你，却也实在理之当然——因他不过是在追讨自家东家的财物；所以，你必须为他缴一份足额的血金（blood-wite），亦即值三长百布帛之物，任凭你以何种货物偿付。至于洗劫铜板拇一事，你所'借'去不还的那些东西，你若还他两长百布帛之物，他便该自认偿付丰厚了。"
+
+「锈皮虽不是什么好人，他追你欲杀你，却也实在理之当然——因他不过是在追讨自家东家的财物；所以，你必须为他缴一份足额的血金（blood-wite），亦即值三长百布帛之物，任凭你以何种货物偿付。至于洗劫便士拇一事，你所'借'去不还的那些东西，你若还他两长百布帛之物，他便该自认偿付丰厚了。」
 
 ===Original===
 Then Penny-thumb set up his squeak again, but no man hearkened to him, and each man said to his neighbour that it was well doomed of Bristler, and neither too much nor too little. But Folk-might bade Wood-wont to bring thither to him that which he had borne to the Mote; and he brought forth a big sack, and Folk-might emptied it on the earth, and lo! the silver rings of the slain felons, and they lay in a heap on the green field, and they were the best of silver. Then the Elder of the Dale-wardens weighed out from the heap the blood-wite for Rusty, according to the due measure of the hundred in weed-stuff, and delivered it unto Bristler. And Folk-might said:
@@ -7582,13 +7742,14 @@ But Penny-thumb was afraid, and abode where he was; and Bristler laughed, and sa
 And Folk-might stood by, smiling faintly: so Penny-thumb plucked up a heart, and drew nigh trembling, and took what he durst from that heap; and all that stood by said that he had gotten a full double of what had been awarded to him. But as for him, he went his ways straight from the Motestead, and made no stay till he had gotten him home, and laid the silver up in a strong coffer; and thereafter he bewailed him sorely that he had not taken the double of that which he took, since none would have said him nay.
 
 ===Chinese===
-铜板拇又叫嚷起来，却无人理睬他；人人皆与邻座称道鬃子裁得公允，不多不少，恰到好处。民强却命林习（Wood-wont）将他带来大会之物取至此处；林习取出一只大口袋，民强将其倾倒于地——看哪！皆是那些被杀恶徒身上的银环，堆作一堆，落在青草地上，乃是成色最上等的纯银。堡谷众守事之长便自那堆中，按每一长百布帛应折银两的恰当成数，称出锈子的血金，交付鬃子。民强说道：
 
-"铜板拇，你如今上前来吧，这堆东西我并不需要，你要什么便拿什么，往后可莫再怨我。"
+便士拇又叫嚷起来，却无人理睬他；人人皆与邻座称道鬃汉裁得公允，不多不少，恰到好处。民强却命林习（Wood-wont）将他带来大会之物取至此处；林习取出一只大口袋，民强将其倾倒于地——看哪！皆是那些被杀恶徒身上的银环，堆作一堆，落在青草地上，乃是成色最上等的纯银。堡谷众守事之长便自那堆中，按每一长百布帛应折银两的恰当成数，称出锈皮的血金，交付鬃汉。民强说道：
 
-铜板拇却害怕起来，立在原地不敢上前；鬃子大笑，说道："拿吧，老人家，拿吧；莫像吝惜自家东西那样，吝惜别人的东西呀。"
+「便士拇，你如今上前来吧，这堆东西我并不需要，你要什么便拿什么，往后可莫再怨我。」
 
-民强立在一旁，微微含笑：铜板拇这才壮起胆来，哆嗦着上前，从那堆中尽拣自己敢拿之物；旁观之人都说，他所取之物，已是所判给他之数的整整两倍。至于他自己，却径自从议事坪（the Motestead）离了场，一路不作停留，直奔到家，将银子锁进一口坚固的柜子里；此后他又痛悔不已——悔不曾将所拿之数再翻上一番，因为反正无人会拦他。
+便士拇却害怕起来，立在原地不敢上前；鬃汉大笑，说道：「拿吧，老人家，拿吧；莫像吝惜自家东西那样，吝惜别人的东西呀。」
+
+民强立在一旁，微微含笑：便士拇这才壮起胆来，哆嗦着上前，从那堆中尽拣自己敢拿之物；旁观之人都说，他所取之物，已是所判给他之数的整整两倍。至于他自己，却径自从议事坪（the Motestead）离了场，一路不作停留，直奔到家，将银子锁进一口坚固的柜子里；此后他又痛悔不已——悔不曾将所拿之数再翻上一番，因为反正无人会拦他。
 
 ===Original===
 When he was gone, the Alderman arose and said:
@@ -7598,9 +7759,10 @@ When he was gone, the Alderman arose and said:
 Then he called for other cases; but no man had aught more to bring forward against any man, either of the kindreds or the Strangers.
 
 ===Chinese===
+
 他既去，长老起立说道：
 
-"如今，罚金既已依照鬃子之裁决，如数而情愿地缴清，我们便撤销对民强及其同伴的放逐之判，在我等面前视其为清白无罪之人。"
+「如今，罚金既已依照鬃汉之裁决，如数而情愿地缴清，我们便撤销对民强及其同伴的放逐之判，在我等面前视其为清白无罪之人。」
 
 随后他又询问可有其他案子；然而无论诸宗族之人，还是外乡客人，再无人对任何人提出任何控告。
 
@@ -7634,9 +7796,10 @@ Then came forth together the three chiefs of the Shepherds, to wit Hound-under-G
 Therewith the three went back again to their places.
 
 ===Chinese===
+
 长老言罢坐下。不多时，犍牛族（the House of the Steer）年高的厅卫（Hall-ward）走上前来，立于长老跟前，说道：「长老啊，我等异口同声：战端既启，我等决不迁延，当乘时未晚，径迎我等之敌。尔所言那勇武之人，当为我等之同袍，纵彼等只有三人。战首之人，我等不知更有谁胜过面族之面神（Face-of-god of the House of the Face）。便请他率我等前行罢。」
 
-言罢自去。其次武泉（War-well）上前，说道：「桥族（the House of the Bridge）愿推面神为战首，愿以这些高大之人为同袍，愿取最近之路以迎敌。」说罢归位。
+言罢自去。其次战井（War-well）上前，说道：「桥族（the House of the Bridge）愿推面神为战首，愿以这些高大之人为同袍，愿取最近之路以迎敌。」说罢归位。
 
 其次上屯之狐（Fox of Upton）上前，说道：「时日紧迫，不然尽有多话可讲。公牛族（the House of the Bull）之意如此：当径迎敌寇，当以这些勇武的外来人为引路之导，当推面神为战首。」说罢亦归位。
 
@@ -7689,6 +7852,7 @@ A great shout followed on his words, and he sat down again. But Fox of Upton cam
 "O Alderman, we have yeasaid the fellowship of the valiant men who have come to us from out of the waste; but this we have done, not because we have known them, otherwise than by what our kinsman Face-of-god hath told us concerning them, but because we have seen clearly that they will be of much avail to us in our warfare. Now, therefore, if the tall chieftain who sitteth beside thee were to do us to wit what he is, and whence he and his are come, it were well, and fain were we thereof; but if he listeth not to tell us, that also shall be well."
 
 ===Chinese===
+
 然则长老再次起身，说道：
 
 「尔等如今已附议三事：推面族之面神为我等战首；即刻披甲兴兵，以讨彼欲谋杀我等之人；接纳勇武的狼之民（the Folk of the Wolf）为我等并肩之同袍。」
@@ -7697,11 +7861,11 @@ A great shout followed on his words, and he sat down again. But Fox of Upton cam
 
 他又道：「如今若还有人欲言，这里便是战首，这里便是新友之酋，可答尔等宗族中任何人欲问之事。」
 
-于是提琴手（the Fiddle）自镰族（the Men of the Sickle）中走出，稍近长老，说道：
+于是提琴（the Fiddle）自镰族（the Men of the Sickle）中走出，稍近长老，说道：
 
 「长老，我等欲问战首：他可已筹定我等集结之法、远征之路、起兵之日？此外我不愿再多问，因为我等知道，如此盛大之集会中，敌寇或有可能安插我等所不知之间谍；纵此可能性不大，或有人信口多言；故智者无论何时何地皆当持其为智。故我之议如下：再莫有人就此多问，任此事由战首决断，唯求他尽快引我等直至敌寇之前。」
 
-众人皆称此言善哉。然则面神起身说道：「谷中之民，尔等牧羊之民、林中汉子啊，提琴手所言甚智。我今答他：自堡镇（Burgstead）门议（Gate-thing）开过以来，我已将诸事调度妥当，使我等可以最短之路径直至敌寇之前。每一名应征之人皆当依时受召点阅，若有人失期不至，当视为其人永世之辱。」
+众人皆称此言善哉。然则面神起身说道：「谷中之民，尔等牧羊之民、林中汉子啊，提琴所言甚智。我今答他：自堡镇（Burgstead）门议（Gate-thing）开过以来，我已将诸事调度妥当，使我等可以最短之路径直至敌寇之前。每一名应征之人皆当依时受召点阅，若有人失期不至，当视为其人永世之辱。」
 
 言罢又起一阵欢呼，他坐下。然上屯之狐上前说道：
 
@@ -8181,7 +8345,7 @@ But as for the Woodlanders, who were at the Motestead with all their folk, women
 
 至于那些林中汉子——他们举族齐至议事坪（the Motestead），妇人、孩童、老人俱在其中——并不返回汉子镇；他们恳请中谷（the Middle Dale）之邻人容他们暂住些时，邻人欣然应允。于是林中汉子大半在议事坪下方之草甸上、沿野湖径（Wildlake's Way）两侧安营扎寨；然其族中老者，以及部分妇孺，邻人将其接入家中；余者则邻人供以粮食及一切所需，不取分文，视如真客。因为他们其实看得出来：这些人将永不返回汉子镇，一旦银谷被攻下，便要与狼之民同住于彼。此事他们认为理所应当，却也为之惋惜；因为林中汉子为一切谷民所深爱；如今众人既知他们乃出于如此高贵之宗族，便更爱之、更敬之。
 
-## XL Of the Hosting in Shadowy Vale / 论幽谷之聚兵
+## XL Of the Hosting in Shadowy Vale / 四十 论幽谷之聚兵
 
 ===Original===
 It was on the evening of the fourth day after the Folk-mote that there came through the Waste to the rocky edge of Shadowy Vale a band of some fifteen score of men-at-arms, and with them a multitude of women and children and old men, some afoot, some riding on asses and bullocks; and with them were sumpter asses and neat laden with household goods, and a few goats and kine. And this was the whole folk of the Woodlanders come to the Hosting in Shadowy Vale and the Home of the Children of the Wolf. Their leaders of the way were Wood-father and Wood-wont and two other carles of Shadowy Vale; and Red-wolf the tall, and Bears-bane and War-grove were the captains and chieftains of their company.
@@ -8219,9 +8383,9 @@ Then spake Red-wolf, and said: “Ye Sons of the Wolf, who parted from us of old
 Then all that multitude shouted with a loud voice; and when the shout had died away, Folk-might spake again:
 
 ===Chinese===
-于是民强大声喊道："我们向众位兄弟致以全心全意的欢迎！愿众位安好，啊，远古先祖之子（Sons of our Ancient Fathers）！今日你们于我们格外亲近，因为我们看见你们带来了一份馈赠，那便是你们的妻儿子女，以及不堪上阵的高年祖辈。我们由这一番心意，便知你们对我们是何等信赖，又知你们的心意，是再不与我们分离了。啊，愿你们安好；愿你们安好！"
+于是民强大声喊道：「我们向众位兄弟致以全心全意的欢迎！愿众位安好，啊，远古先祖之子（Sons of our Ancient Fathers）！今日你们于我们格外亲近，因为我们看见你们带来了一份馈赠，那便是你们的妻儿子女，以及不堪上阵的高年祖辈。我们由这一番心意，便知你们对我们是何等信赖，又知你们的心意，是再不与我们分离了。啊，愿你们安好；愿你们安好！」
 
-红狼遂开口说道："狼之子民啊，昔日你们在那道山峡之中与我们分袂，如今我们奉上给你们的，正是我们自身；这些人便是我们自身的一部分，我们岂能将他们撇在身后？堡谷与羊栏（the Sheepcotes）之人啊，请你们作证：我们已与幽谷之人合为一族，永不再分！"
+红狼遂开口说道：「狼之子民啊，昔日你们在那道山峡之中与我们分袂，如今我们奉上给你们的，正是我们自身；这些人便是我们自身的一部分，我们岂能将他们撇在身后？堡谷与羊栏（the Sheepcotes）之人啊，请你们作证：我们已与幽谷之人合为一族，永不再分！」
 
 那一片人海便齐声高呼；待呼喊之声平息，民强又说道：
 
@@ -8235,13 +8399,13 @@ Red-wolf smiled as he answered: “This ye say in jest, brother; for ye may see 
 Said Red-wolf: “Good is that, if we must needs abide till tomorrow; for verily we came not hither to eat and drink and rest our bodies; but it must be as ye will have it.”
 
 ===Chinese===
-"离散之勇士（Warriors of the Sundering）啊，你们的妻儿就留在此处，我们要去走一小段路，以那场硬碰硬的白刃厮杀（handplay）快意心头，取回我们所久缺之物：而这趟出征，已定在明早启程，除非你们被大荒原的路途磨得脚力不支。"
+「离散之勇士（Warriors of the Sundering）啊，你们的妻儿就留在此处，我们要去走一小段路，以那场硬碰硬的白刃厮杀（handplay）快意心头，取回我们所久缺之物：而这趟出征，已定在明早启程，除非你们被大荒原的路途磨得脚力不支。」
 
-红狼微笑着答道："兄弟，这话你是说笑的；你们看得见，我们今日这一程路，连我们这些老汉也算不得太苦，何况那些尚能执剑之人？我们已备好上路，正盼着那场白刃厮杀呢。"
+红狼微笑着答道：「兄弟，这话你是说笑的；你们看得见，我们今日这一程路，连我们这些老汉也算不得太苦，何况那些尚能执剑之人？我们已备好上路，正盼着那场白刃厮杀呢。」
 
-民强道："这便好，这也是意料中事。所以，兄弟，你与你的议事同伴们即刻随我到狼之厅（the Hall of the Wolf）去；在那里，你们吃饱饮足之后，我们便与堡谷和羊栏的众兄弟一同商议，好把出战之事一一安排妥当！"
+民强道：「这便好，这也是意料中事。所以，兄弟，你与你的议事同伴们即刻随我到狼之厅（the Hall of the Wolf）去；在那里，你们吃饱饮足之后，我们便与堡谷和羊栏的众兄弟一同商议，好把出战之事一一安排妥当！」
 
-红狼道："这话甚好，倘若非得等到明日不可的话；因为说实在的，我们可不是为着吃喝、为着歇息身子才到此地来的；不过，就照你们的安排罢了。"
+红狼道：「这话甚好，倘若非得等到明日不可的话；因为说实在的，我们可不是为着吃喝、为着歇息身子才到此地来的；不过，就照你们的安排罢了。」
 
 ===Original===
 Then the Sun-beam left the hand of Face-of-god and came forward, and held out both her palms to the Woodland-folk, and spake in a voice that was heard afar, though it were a woman’s, so clear and sweet it was; and she said:
@@ -8251,9 +8415,10 @@ Then the Sun-beam left the hand of Face-of-god and came forward, and held out bo
 Therewith she stepped forward daintily and entered into their throng, and took an old man of the Woodlanders by the hand, and kissed his cheek and led him away, and the coming rest seemed sweet to him. And then came other women of the Vale, kind and fair and smiling, and led away, some an old mother of the Woodlanders, some a young wife, some a pair of lads; and not a few forsooth kissed and embraced the stark warriors, and went away with them toward the tents, which stood along the side of the Shivering Flood where it was at its quietest; for there was the grass the softest and most abundant. There on the green grass were tables arrayed, and lamps were hung above them on spears, to be litten when the daylight should fail. And the best of the victual which the Vale could give was spread on the boards, along with wine and dainties, bought in Silverdale, or on the edges of the Westland with sword-strokes and arrow-flight.
 
 ===Chinese===
-于是日光松开面神的手，走上前来，向林中之民摊开双掌，开口说话；她虽是女子，声音却清越甜美，传至远处亦清晰可闻；她说道：
 
-"离散之勇士啊，你们这些不必入厅议事的人，还有你们这些姐妹，带着你们的小孩和父辈，现在就随我们来，下到我们为你们备好的营帐里去；在那里，你们且把这一刻当作我们日思夜想、尚待夺回的家园，与我们一起欢喜，也叫我们欢喜。"
+于是日光松开面神的手，走上前来，向林中汉子摊开双掌，开口说话；她虽是女子，声音却清越甜美，传至远处亦清晰可闻；她说道：
+
+「离散之勇士啊，你们这些不必入厅议事的人，还有你们这些姐妹，带着你们的小孩和父辈，现在就随我们来，下到我们为你们备好的营帐里去；在那里，你们且把这一刻当作我们日思夜想、尚待夺回的家园，与我们一起欢喜，也叫我们欢喜。」
 
 她说完便轻盈地上前，走入他们的人群之中，牵起林中汉子中一位老人的手，吻了他的脸颊，将他领走；那老人觉得即将到来的歇息，甜美无比。随后谷中其他女子也来了，温柔、美丽、面带笑意，她们领走的，有的是林中汉子的一位老母，有的是一位年轻妻子，有的是一对少年；不消说，也有不少女子与那些壮健的武士亲吻拥抱，一同朝营帐而去；那些营帐就扎在战栗川水流最缓之处的沿岸，因为那里的草地最软、最丰。青草之上已摆开了桌案，长枪挑着灯笼挂在案上，只等天色一暗便点燃。谷中所能拿出的最好的饮食都已摆在案上，还有美酒与珍馐——这些有的是在银谷（Silverdale）买下的，有的则是以刀剑和箭矢，在西土（the Westland）的边沿换来的。
 
@@ -8303,17 +8468,17 @@ She said, no longer smiling: “Yea surely, even so may all men do who can be ca
 He took her hand and kissed it, and held it thereafter; nor did she draw it away. The moon shone brightly on them; but by its light he could not see if she reddened, but he deemed that her face was troubled. Then he said: “It were better for me if I might kiss thy face, and take thee in mine arms.”
 
 ===Chinese===
-"狼之首领，伟大的勇士，你有话要与我说；在战前之夜，在朋友或许此生再不能活着相见之时，朋友之间能聚谈一番，是件好事。"
+「狼之首领，伟大的勇士，你有话要与我说；在战前之夜，在朋友或许此生再不能活着相见之时，朋友之间能聚谈一番，是件好事。」
 
-他说道："我的话不会长；因为你我今夜都须安睡，明日还有事要做。既然，正如你所说，啊，最美的女子，我们也许再不能活着相见，那么我便趁此你我俱活、彼此相近之时，求你容我对你说一说我对你之爱、对你的渴慕。你乃是众神与众族所造万物之中最甜美者，想必不会拒绝我这番请求吧？"
+他说道：「我的话不会长；因为你我今夜都须安睡，明日还有事要做。既然，正如你所说，啊，最美的女子，我们也许再不能活着相见，那么我便趁此你我俱活、彼此相近之时，求你容我对你说一说我对你之爱、对你的渴慕。你乃是众神与众族所造万物之中最甜美者，想必不会拒绝我这番请求吧？」
 
-她甜甜地、却含笑说道："我骨肉之亲的兄弟啊，我怎能拒绝你这番话？不，你这岂不是已经说出口了么？你还能再添上什么，叫我耳中听来有新的意思呢？"
+她甜甜地、却含笑说道：「我骨肉之亲的兄弟啊，我怎能拒绝你这番话？不，你这岂不是已经说出口了么？你还能再添上什么，叫我耳中听来有新的意思呢？」
 
-他说："你说的是实话：那么，我可否一吻你的手？"
+他说：「你说的是实话：那么，我可否一吻你的手？」
 
-她不再含笑，说道："是，自然可以，凡称得上我朋友的人，皆可如此——而你，是我极亲近的朋友。"
+她不再含笑，说道：「是，自然可以，凡称得上我朋友的人，皆可如此——而你，是我极亲近的朋友。」
 
-他握住她的手吻了它，此后仍握着不放；她亦不曾抽回。明月照在他们身上；然而借着那月光，他看不出她是否红了脸，却觉得她面容似有不安。于是他说："若我能吻你的脸、将你拥入怀中，于我便是更好。"
+他握住她的手吻了它，此后仍握着不放；她亦不曾抽回。明月照在他们身上；然而借着那月光，他看不出她是否红了脸，却觉得她面容似有不安。于是他说：「若我能吻你的脸、将你拥入怀中，于我便是更好。」
 
 ===Original===
 Then said she: “This only shall a man do with me when I long to do the like with him. And since thou art so much my friend, I will tell thee that as for this longing, I have it not. Bethink thee what a little while it is since the lack of another man’s love grieved me sorely.”
@@ -8333,19 +8498,20 @@ She said: “True it is; and thou wert kind to me. Thou didst become a dear frie
 He answered nothing; and still he held her hand that strove not to be gone from his, and she cast down her eyes. Then he spake in a while:
 
 ===Chinese===
-她说道："唯独当我亦愿与那人如此时，那人才可对我如此。既然你是我如此亲近的朋友，我便告诉你：至于这一份心意，我并无之。你且想想，不久之前，因另一个人之爱的缺失，我是何等痛切地悲伤过。"
 
-民强道："若把时辰一一数算，这时间确实不长；然而就在这短短一段里，已有许多事发生。"
+她说道：「唯独当我亦愿与那人如此时，那人才可对我如此。既然你是我如此亲近的朋友，我便告诉你：至于这一份心意，我并无之。你且想想，不久之前，因另一个人之爱的缺失，我是何等痛切地悲伤过。」
 
-她说道："你可知，你能猜到么，我是怀着何等的羞愧走入我的族人之中？我心痛如绞，自觉所有人都能从我脸上看穿我的心，竟不敢正眼去看任何一个人。"
+民强道：「若把小时一一数算，这时间确实不长；然而就在这短短一段里，已有许多事发生。」
 
-他说："我深知此事；然而不久之前，你向我倾诉你的悲伤之时，你对我却不以为耻。"
+她说道：「你可知，你能猜到么，我是怀着何等的羞愧走入我的族人之中？我心痛如绞，自觉所有人都能从我脸上看穿我的心，竟不敢正眼去看任何一个人。」
 
-她说："此言不差；你待我很厚道。我觉得，你已成为我一位至交了。"
+他说：「我深知此事；然而不久之前，你向我倾诉你的悲伤之时，你对我却不以为耻。」
 
-他说："那么你忍心伤害一位至交么？"
+她说：「此言不差；你待我很厚道。我觉得，你已成为我一位至交了。」
 
-她说："啊，不，若我能不作此事。然而倘若我无从选择呢？到那时，难道就没有原谅我了么？"
+他说：「那么你忍心伤害一位至交么？」
+
+她说：「啊，不，若我能不作此事。然而倘若我无从选择呢？到那时，难道就没有原谅我了么？」
 
 他不答；却仍握着她的手，那只手并不挣扎着要离他的手而去；她垂下眼。过了一会，他说道：
 
@@ -8365,17 +8531,17 @@ Then he caught her in his arms and strained her to him, and then kissed her lips
 So he took her hand and led her on toward the tents of the Steer, and for a while he spake nought; for he doubted himself, what he should say; but at last he spake:
 
 ===Chinese===
-"我的朋友，我方才一直在想你、想我；如今你且听着：倘若你肯说出——当我说我极是渴慕你，如我现在所说；当我吻你的手，如我现在所吻；当我求你容我将双臂拥住你、吻你的脸，如我现在所求——当我说这些之时，你心中拥抱的，全无一丝甜蜜：倘若你肯如此说，我便立刻携你之手，领你回到犍牛族之宅的营帐，向你说一声珍重，待战事完结。你能从你心底的真实之中，说出这话么？"
+「我的朋友，我方才一直在想你、想我；如今你且听着：倘若你肯说出——当我说我极是渴慕你，如我现在所说；当我吻你的手，如我现在所吻；当我求你容我将双臂拥住你、吻你的脸，如我现在所求——当我说这些之时，你心中拥抱的，全无一丝甜蜜：倘若你肯如此说，我便立刻携你之手，领你回到犍牛族之宅的营帐，向你说一声珍重，待战事完结。你能从你心底的真实之中，说出这话么？」
 
-她说："那么，倘若我说不出这话呢？那又如何？"
+她说：「那么，倘若我说不出这话呢？那又如何？」
 
 他又不答；她静静坐了一会儿，随即起身立在他面前，直视他的双眼，说道：
 
-"我说不出。"
+「我说不出。」
 
 于是他将她拥入怀中，紧紧抱住，接着一遍又一遍地吻她的唇、她的脸，她也不与他挣扎。终于她说道：
 
-"然而这一切之后，你仍须立刻领我回到我的族人那里；待战事完结，你我若都还活着，那时我们再细论此事。"
+「然而这一切之后，你仍须立刻领我回到我的族人那里；待战事完结，你我若都还活着，那时我们再细论此事。」
 
 于是他牵着她的手，朝犍牛族之宅的营帐走去，有一程他不发一言；因为他对自己也拿不准，该说什么；终于他说道：
 
@@ -8391,13 +8557,14 @@ He said: “Yea, true is that; yet once again I say that so measured long and lo
 Now the night wore and the morning came; and Face-of-god was abroad very early in the morning, as his custom was; and he washed the night from off him in the Carles’ Bath of the Shivering Flood, and then went round through the encampment of the host, and saw none stirring save here and there the last watchmen of the night. He spake with one or two of these, and then went up to the head of the Vale, where was the pass that led to Silverdale; and there he saw the watch, and spake with them, and they told him that none had as yet come forth from the pass, and he bade them to blow the horn of warning to rouse up the Host as soon as the messengers came thence. For forerunners had been sent up the pass, and had been set to hold watch at divers places therein to pass on the word from place to place.
 
 ===Chinese===
-"如今于我而言，这已胜过此事不曾发生，无论我是死是活。然而你尚未说过你爱我、你渴慕我。"
 
-她说："你要逼迫我么？今夜我不能说这话。待我们一同凯旋立于银谷之时，我的双唇将说出什么话，谁能预料呢？从现在到那时，时日确然可能显得漫长。"
+「如今于我而言，这已胜过此事不曾发生，无论我是死是活。然而你尚未说过你爱我、你渴慕我。」
 
-他说："是啊，此言不差；然而我再说一遍，自那回你在堡谷初见我、尚不识我之时起，那段日子，我数来数去，竟觉其长而又长。不过如今我不与你拌嘴了，因为你尽可相信，我心中是欢喜的。你看！我们的脚已经把你族人的营帐带到了。愿一切美好与你同在！"
+她说：「你要逼迫我么？今夜我不能说这话。待我们一同凯旋立于银谷之时，我的双唇将说出什么话，谁能预料呢？从现在到那时，时日确然可能显得漫长。」
 
-她说："也与你同在，亲爱的朋友。"她便在原地流连片刻，把头转向营帐，随即又转过脸来向他，伸手搭上他的脖颈，将他的头引向自己，吻了他的脸颊，随即轻盈迅捷地离他而去。
+他说：「是啊，此言不差；然而我再说一遍，自那回我在堡谷初见你、你尚不识我之时起，那段日子，我数来数去，竟觉其长而又长。不过如今我不与你拌嘴了，因为你尽可相信，我心中是欢喜的。你看！我们的脚已经把你族人的营帐带到了。愿一切美好与你同在！」
+
+她说：「也与你同在，亲爱的朋友。」她便在原地流连片刻，把头转向营帐，随即又转过脸来向他，伸手搭上他的脖颈，将他的头引向自己，吻了他的脸颊，随即轻盈迅捷地离他而去。
 
 长夜渐尽，清晨来临；面神清早便出门了，这是他的习惯；他在战栗川的汉子浴（the Carles' Bath）里洗去一身夜色，随后走遍全军营盘，见无人在外走动，唯偶尔遇见几个夜里最后一班的守卒。他与其中一两个攀谈了几句，便上到谷地上端，那里是通往银谷的隘口；他见了守卒，与之交谈，守卒告诉他，隘口中尚无人出来，他便吩咐他们：一旦哨报自隘口而来，便立刻吹响警号，唤醒全军。因为此前已有前哨被派上隘口，分驻其中数处，好将消息一处一处接力传下。
 
@@ -8413,11 +8580,11 @@ She said: “The heart is light within me today. Deemest thou that this is stran
 ===Chinese===
 面神自那里折回，朝厅堂走去；离厅尚有一程之时，却见一个身形纤秀、闪闪发光的武士自厅门走出，立在门口四下一望，随即轻盈迅捷地朝他奔来；原来不是别人，正是日光！她短袍之外罩着一件长及膝下的锁子甲，头戴盔，足穿鳞甲鞋。她走到他跟前，伸手抚了抚他的脸颊、抚了抚他头上那金色的鬈发（因他未戴帽），含笑对他说道：
 
-"金鬃（Gold-mane）！你曾命我执兵，民强也力劝我如此。你看！"
+「金鬃（Gold-mane）！你曾命我执兵，民强也力劝我如此。你看！」
 
-面神道："那么民强是聪明的，一如我一样；说实在的，也一如你一样。因为你且想想，倘若那张随缘开射的弓，将一支瞎目之箭（eyeless shaft）射向你的胸膛，使我从此成了流浪于本族之外的人，那可如何是好！这条美丽的山谷，倘若再无望于其中见到你，我怎能忍心再看它呢？"
+面神道：「那么民强是聪明的，一如我一样；说实在的，也一如你一样。因为你且想想，倘若那张随缘开射的弓，将一支瞎目之箭（eyeless shaft）射向你的胸膛，使我从此成了流浪于本族之外的人，那可如何是好！这条美丽的山谷，倘若再无望于其中见到你，我怎能忍心再看它呢？」
 
-她说："今日我心头轻松。你以为这奇怪么？你可记得前几日你所说的话——在族人的判决环之中站出来、对我们自己作证，是徒劳无益的？我不愿如此。你在我身上所见到的，并非心思轻浮，而是先祖们置于我心中的勇毅。金鬃啊，不要以为、也不要怕，我们会在他们为我们铺设新婚之榻以前便死去。"
+她说：「今日我心头轻松。你以为这奇怪么？你可记得前几日你所说的话——在族人的判决环之中站出来、对我们自己作证，是徒劳无益的？我不愿如此。你在我身上所见到的，并非心思轻浮，而是先祖们置于我心中的勇毅。金鬃啊，不要以为、也不要怕，我们会在他们为我们铺设新婚之榻以前便死去。」
 
 ===Original===
 He would have kissed her mouth, but she put him away with her hand, and doffed her helm and laid it on the grass, and said:
@@ -8433,11 +8600,11 @@ And he led her by the hand into the Hall of the Wolf, and there they ate a morse
 ===Chinese===
 他原要吻她的嘴，她却抬手将他轻轻推开，摘下头盔放在草地上，说道：
 
-"金鬃，我的爱人，这并非你最后一次吻我；然而我盼望这一吻，却仿佛它就是最后一回一般，因为先祖们今晨已把我高高举到恐惧与悲伤之上。"
+「金鬃，我的爱人，这并非你最后一次吻我；然而我盼望这一吻，却仿佛它就是最后一回一般，因为先祖们今晨已把我高高举到恐惧与悲伤之上。」
 
 他未言语，只将她拉向自己；他惊奇得不能自已，竟细细端详她的脸许久，才去吻它；说实在的，他在那脸上找不出一丝瑕疵：那张脸仿佛才从众神的锻炉之中新铸出炉；一股极深的渴望攫住了他。然而正当他们两唇相接之时，谷地尽头传来了那柄大号角之声；下游各帐的守卒立刻应之以号；须臾之间，人们的呼喝声、兵器的碰撞声四起——众人正在披甲执兵，其间夹着笑声，因为大多数人都因将战而心喜；又有妇人尖锐清亮的喊声，她们在军队开拔之前忙着预备早膳，往来奔走。然而面神一面仍抚慰着日光，日光也抚慰着他，一面轻声说道：
 
-"那么我们便离开这阴影之谷吧，然而正如我们初见之时你所说过的，你与我再不相离，你要与我一同下到战场上去。"
+「那么我们便离开这阴影之谷吧，然而正如我们初见之时你所说过的，你与我再不相离，你要与我一同下到战场上去。」
 
 他牵着她的手走进狼之厅，二人在那里吃了一口东西；随后面神便不再耽搁，与民强及其他首领一同忙碌起来，整顿全军，准备开拔。
 
@@ -8447,7 +8614,8 @@ And he led her by the hand into the Hall of the Wolf, and there they ate a morse
 It was about three hours before noon that the Host began to enter into the pass out of Shadowy Vale by the riverside; and the women and children, and men unfightworthy, stood on the higher ground at the foot of the cliffs to see the Host wend on the way. Of these a many were of the Woodlanders, who were now one folk with them of Shadowy Vale. And all these had chosen to abide tidings in the Vale, deeming that there was little danger therein, since that last slaughter which Folk-might had made of the Dusky Men; albeit Face-of-god had offered to send them all to Burgstead with two score and ten men-at-arms to guard them by the way and to eke out the warders of the Burg.
 
 ===Chinese===
-约莫距正午尚差三个时辰之时，大军开始循河岸边进入出幽谷的隘道；妇女孩童以及不能上阵的男子，都站在崖脚的高处，目送大军启程上路。这些人当中有许多是林中汉子——他们如今已与幽谷之人合为一族。他们都选择留在谷中等候消息，认为自从民强上次对黝暗人那场屠杀之后，此地已无甚危险；虽然面神曾提议将他们悉数送往堡镇，并派五十名兵士沿途护送，兼以充实山堡（burg）的守卫。
+
+约莫距正午尚差三个小时之时，大军开始循河岸边进入出幽谷的隘道；妇女孩童以及不能上阵的男子，都站在崖脚的高处，目送大军启程上路。这些人当中有许多是林中汉子——他们如今已与幽谷之人合为一族。他们都选择留在谷中等候消息，认为自从民强上次对黝暗人那场屠杀之后，此地已无甚危险；虽然面神曾提议将他们悉数送往堡镇，并派五十名兵士沿途护送，兼以充实山堡（burg）的守卫。
 
 ===Original===
 Now the fighting-men of Shadowy Vale were two long hundreds lacking five; of whom two score and ten were women, and three score and ten lads under twenty winters; but the women, though you might scarce see fairer of face and body, were doughty in arms, all good shooters in the bow; and the swains were eager and light-foot, cragsmen of the best, wont to scaling the cliffs of the Vale in search of the nests of gerfalcons and suchlike fowl, and swimming the strong streams of the Shivering Flood; tough bodies and wiry, stronger than most grown men, and as fearless as the best.
@@ -8523,7 +8691,8 @@ Now when the men of the Host looked from the high place whereon they stood towar
 So the men of the vanward gat them down the hill, and made the best of their way toward the grassy plain through that rocky maze which had once been as a lake of molten glass; and as short as the way looked from above, it was two hours or ever they came out of it on to the smooth turf, and it was moonlight and night ere the House of the Face had gotten on to the greensward.
 
 ===Chinese===
-于是前队之人下了山，竭力穿过那片昔日曾宛如一湖熔融玻璃的乱石迷宫，朝青草地赶去；从上面望去那段路虽显得很短，他们却走了两个时辰才从其中出来踏上平整的草地；待到面神之宅之人踏上那片青草地时，已是月华皎洁的夜里了。
+
+于是前队之人下了山，竭力穿过那片昔日曾宛如一湖熔融玻璃的乱石迷宫，朝青草地赶去；从上面望去那段路虽显得很短，他们却走了两个小时才从其中出来踏上平整的草地；待到面神之宅之人踏上那片青草地时，已是月华皎洁的夜里了。
 
 ===Original===
 There then the Host abode for that night, and after they had eaten lay down on the green grass and slept as they might. Bow-may would have brought the Sun-beam into the booth with some others of the women, but she would not enter it, because she deemed that otherwise the Bride would abide without; and the Bride, when she came up, along with the House of the Steer, beheld the Sun-beam, that Wood-father’s children had made a lair for her without like a hare’s form; and forsooth many a time had she lain under the naked heaven in Shadowy Vale and the waste about it, even as the Bride had in the meadows of Burgdale. So when the Bride was bidden thereto, she went meekly into the booth, and lay there with others of the damsels-at-arms.
@@ -8545,7 +8714,8 @@ Forth then went the banners of the Wolf, and the men of the vanward fell to thre
 When they left the Dale under Shield-broad the way was easy and wide for a good way, the river flowing betwixt low banks, and the pass being more like a string of little valleys than a mere gap, as it had been on the other side of the Dale. But when one third of the day was past, the way began to narrow on them again, and to rise up little by little; and at last the rock-walls drew close to the river, and when men looked toward the north they saw no way, and nought but a wall. For the gap of the Shivering Flood turned now to the east, and the Flood came down from the east in many falls, as it were over a fearful stair, through a gap where there was no path between the cliffs and the water, nought but the boiling flood and its turmoil; so that they who knew not the road wondered what they should do.
 
 ===Chinese===
-于是狼之旌旗向前开拔，前队之人开始鱼贯穿过那片乱石迷阵向北进发，两个时辰之后，便已出了盾阔之下的山谷。一切行进次序皆照昨日之旧；只是这一日日光（the Sun-beam）非要亲身披挂锁子甲不可，腰间又悬了一柄剑，她意气高昂，谈笑风生。
+
+于是狼之旌旗向前开拔，前队之人开始鱼贯穿过那片乱石迷阵向北进发，两个小时之后，便已出了盾阔之下的山谷。一切行进次序皆照昨日之旧；只是这一日日光（the Sun-beam）非要亲身披挂锁子甲不可，腰间又悬了一柄剑，她意气高昂，谈笑风生。
 
 离了盾阔之下那座山谷之后，好长一段路都宽阔平易：河水在低矮的两岸之间流淌，这处隘道与其说是一道山豁，倒不如说像一串小山谷连缀而成，与山谷那一边的形势截然不同。然一日已过三分之一之时，道路又渐渐向他们逼窄起来，且一寸一寸往上攀升；末了石壁直逼到河岸，人朝北一望，再无路可寻，唯见一堵石墙。盖因战栗川（the Shivering Flood）的豁口至此折向东去，川水自东方层层跌落，仿佛沿一道可畏的阶梯倾泻而下，那道豁口之中，绝壁与水之间并无路径，唯有翻滚沸腾的洪流与其轰鸣；故不知此路之人，都不免犯愁，不知如何是好。
 
@@ -8565,9 +8735,10 @@ Thus they toiled till the afternoon was well worn, and so at last they came to w
 There then the noise and clatter of the vanward rose up on the face of the heath, and men were exceeding joyous that they had come so far without mishap. Therewith came weaponed men out from under House-stone, and they came toward the men of the vanward, and they were a half-score of the forerunners of the Wolf; therefore Folk-might and Face-of-god fell at once into speech with them, and had their tidings; and when they had heard them, they saw nought to hinder the host from going on their road to Silverdale forthright; and there were still three hours of daylight before them. So the vanward of the host tarried not, and the captains left word with the men from under House-stone that the rest of the Host should fare on after them speedily, and that they should give this word to each company, as men came up from out the gap. Then they fared speedily up the hillside, and in an hour’s wearing had come to the crest thereof, and to where the ground fell steadily toward the north, and hereabout the scattered stones ceased, and on the other side of the crest the heath began to be soft and boggy, and at last so soft, that if they had not been wisely led, they had been bemired oftentimes. At last they came to where the flows that trickled through the mires drew together into a stream, so that men could see it running; and thereon some of the Woodlanders cried out joyously that the waters were running north; and then all knew that they were drawing nigh to Silverdale.
 
 ===Chinese===
+
 他们这般劳顿，直至午后已深，终于来到一处：北面的石壁稍有坍塌，巨石横亘豁口之上，将水拦住，水从坝上自一石至一石稀稀落下，坠入坝底的一处深潭。于是他们就在这瀑布之下，自那豁口攀爬挣扎而上，因那条路实在崎岖难行；就这样，他们从豁口爬了上来，到了开阔的山坡之上——那是一片自北面斜斜而下的大荒原山肩，遍地散布着巨石，大概是远古某条冰河搬运到此的；其中有一块巨石格外惹眼，竟有殷实富户整座厅堂那么大，形状也像一座带斜脊山墙的厅堂，狼之民将这块石头唤作屋石（House-stone）。
 
-于是在那荒原坡面之上，前队的喧腾嘈杂之声扬起，众人因一路无灾无难地行到此地，都喜不自胜。正这时，有持械之人从屋石之下走出来，朝前队之人迎上前来——他们正是狼族十名打前站的先遣；于是民强与面神当即上前与他们交谈，听取他们的消息；听罢，二人觉出并无什么能阻挡大军径直向银谷进发；而此刻距天黑尚有三个时辰的天光。于是前队并不耽搁，首领们给屋石下之人留下话：大军其余各队须立即跟上，每有一队自豁口出来，便将此话传与那一队。然后他们便快步上了山坡，行了一个时辰光景，已到山脊之上，到了地势稳稳向北倾斜之处；这一带散乱的石头已尽，过了山脊另一面，荒原开始变得松软泥泞，末了竟软到这般地步：若非有人明智引路，他们早就要屡屡陷进泥潭之中了。终于他们来到一处，那从各处泥沼中渗出的涓流在此汇成一道溪水，可以看见水在流淌了；当下林中之民里有几人欢然高呼：水是向北流的！于是众人都知道，他们已经逼近银谷了。
+于是在那荒原坡面之上，前队的喧腾嘈杂之声扬起，众人因一路无灾无难地行到此地，都喜不自胜。正这时，有持械之人从屋石之下走出来，朝前队之人迎上前来——他们正是狼族十名打前站的先遣；于是民强与面神当即上前与他们交谈，听取他们的消息；听罢，二人觉出并无什么能阻挡大军径直向银谷进发；而此刻距天黑尚有三个小时的天光。于是前队并不耽搁，首领们给屋石下之人留下话：大军其余各队须立即跟上，每有一队自豁口出来，便将此话传与那一队。然后他们便快步上了山坡，行了一个小时光景，已到山脊之上，到了地势稳稳向北倾斜之处；这一带散乱的石头已尽，过了山脊另一面，荒原开始变得松软泥泞，末了竟软到这般地步：若非有人明智引路，他们早就要屡屡陷进泥潭之中了。终于他们来到一处，那从各处泥沼中渗出的涓流在此汇成一道溪水，可以看见水在流淌了；当下林中汉子里有几人欢然高呼：水是向北流的！于是众人都知道，他们已经逼近银谷了。
 
 ===Original===
 No man they met on the road, nor did they of Shadowy Vale look to meet any; because the Dusky Men were not great hunters for the more part, except it were of men, and especially of women; and, moreover, these hill-slopes of the mountain-necks led no-whither and were utterly waste and dreary, and there was nought to be seen there but snipes and bitterns and whimbrel and plover, and here and there a hill-fox, or the great erne hanging over the heath on his way to the mountain.
@@ -8587,9 +8758,9 @@ But the whole vanward as they came up stayed to behold the sight of the mountain
 ===Chinese===
 日落时分，他们正将那片泥泞之地抛在身后；他们在泥沼中央所遇的那道溪水，此时已变得更清、更大，在荒原上宽阔的石质两岸之间哗然奔泻；它一路劈开山颈坡面上隆起的一座座小阜，时而在此处冲出深槽。大军攀上其中一座小阜、来到它顶上时（此阜矮小，并未使溪水改道），面神举目望去，只见远方前方，深蓝色的群山拔地而起，比这些更远处、却偏在东边的，是世界之山的雪峰。他想起在逃奴堡（the Burg of the Runaways）之上所见之景，便拉住民强的手臂，朝那些远山指去。
 
-"是啊，"民强说，"正是如此，战首。银谷就在我们与那蓝色山脊之间，它离我们可比离那些山脊近多了。"
+「是啊，」民强说，「正是如此，战首。银谷就在我们与那蓝色山脊之间，它离我们可比离那些山脊近多了。」
 
-然而日光走到那二人近前，拉住面神的手，说："啊，金鬃，你看见了么？"他转过身来望着她，见她双颊绯红如火，双目闪闪生辉，便低声道："明日，非欢即寂，非生即死。"
+然而日光走到那二人近前，拉住面神的手，说：「啊，金鬃，你看见了么？」他转过身来望着她，见她双颊绯红如火，双目闪闪生辉，便低声道：「明日，非欢即寂，非生即死。」
 
 可是整个前队上来之时，都驻足观赏银谷那一边群山的景象，族人的旌旗就悬在他们头顶上方，在傍晚柔和的空气里微微飘动、几乎不动：他们便这样继续上路。
 
@@ -8597,7 +8768,7 @@ But the whole vanward as they came up stayed to behold the sight of the mountain
 The sun sank, and dusk came on them as they followed down the stream, and night came, and was clear and starlit, though the moon was not yet risen. Now was the ground firm and the grass sweet and flowery, and wind-worn bushes were scattered round about them, as they began to go down into the ghyll that cleft the wall of Silverdale, and the night-wind blew in their faces from the very Dale and place of the Battle to be. The path down was steep at first, but the ghyll was wide, and the sides of it no longer straight walls, as in the gaps of their earlier journey, but broken, sloping back, and (as they might see on the morrow) partly of big stones and shaly grit, partly grown over with bushes and rough grass, with here and there a little stream trickling down their sides. As they went, the ghyll widened out, till at last they were in a valley going down to the plain, in places steep, in places flat and smooth, the stream ever rattling down the midst of it, and they on the west side thereof. The vale was well grassed, and oak-trees and ash and holly and hazel grew here and there about it; and at last the Host had before it a wood which filled the vale from side to side, not much tangled with undergrowth, and quite clear of it nigh to the stream-side. Thereinto the vanward entered, but went no long way ere the leaders called a halt and bade pitch the banners, for that there should they abide the daylight. Thus it had been determined at the Council of the Hall of the Wolf; for Folk-might had said: “With an Host as great as ours, and mostly of men come into a land of which they know nought at all, an onslaught by night is perilous: yea, and our foes should be overmuch scattered, and we should have to wander about seeking them. Let us rather abide in the wood of Wood-dale till the morning, and then display our banners on the hillside above Silverdale, so that they may gather together to fall upon us: in no case shall they keep us out of the Dale.”
 
 ===Chinese===
-太阳落下，他们沿溪下行，暮色渐渐袭来；夜降临了，天宇澄澈，星光满天，虽然月亮尚未升起。此时地面已坚实，芳草甘美，遍生野花，四下散布着为风所摧的灌木丛——他们开始步入那道劈开银谷石墙的深壑了；夜风从那正要交战的谷地、从那将来的战场之地，迎面吹来。下行之路起初颇陡，但深壑宽阔，壑的两壁不再是先前一路那些豁口中的笔直石墙，而是破碎的、向后倾斜的（他们翌日便可看清）：一部分是巨石与页状砂砾，一部分为灌木和粗草所覆，间或一道细流沿壁淌下。他们一路前行，深壑愈展愈宽，终于他们已身处一条下通平原的山谷之中——谷地或陡或缓、或崎岖或平坦，那条溪水始终在谷中央哗然奔泻，而他们走在溪的西岸。谷中芳草丰美，柞、梣、冬青、榛树处处散生；末了，大军面前出现了一片树林，将山谷从这边到那边满满占满，林下灌丛并不甚纠缠，近溪一带更是全无杂木。前队便踏入林中，没走多远，几位首领便下令暂停，吩咐立起旌旗——就在此处等候天明。此乃狼之厅议事之时早已定下的；因为民强曾说过："以我们这样一支大军，又多是初入一无所知之地的人，夜间突袭实为凶险：况且我们的敌人未免过于分散，我们还得四处游荡去寻觅他们。不如在林谷的树林中歇到天明，然后在银谷上方的山坡上展开旌旗，好让他们聚拢来攻我们：无论如何，他们休想挡住我们进谷。"
+太阳落下，他们沿溪下行，暮色渐渐袭来；夜降临了，天宇澄澈，星光满天，虽然月亮尚未升起。此时地面已坚实，芳草甘美，遍生野花，四下散布着为风所摧的灌木丛——他们开始步入那道劈开银谷石墙的深壑了；夜风从那正要交战的谷地、从那将来的战场之地，迎面吹来。下行之路起初颇陡，但深壑宽阔，壑的两壁不再是先前一路那些豁口中的笔直石墙，而是破碎的、向后倾斜的（他们翌日便可看清）：一部分是巨石与页状砂砾，一部分为灌木和粗草所覆，间或一道细流沿壁淌下。他们一路前行，深壑愈展愈宽，终于他们已身处一条下通平原的山谷之中——谷地或陡或缓、或崎岖或平坦，那条溪水始终在谷中央哗然奔泻，而他们走在溪的西岸。谷中芳草丰美，柞、梣、冬青、榛树处处散生；末了，大军面前出现了一片树林，将山谷从这边到那边满满占满，林下灌丛并不甚纠缠，近溪一带更是全无杂木。前队便踏入林中，没走多远，几位首领便下令暂停，吩咐立起旌旗——就在此处等候天明。此乃狼之厅议事之时早已定下的；因为民强曾说过：「以我们这样一支大军，又多是初入一无所知之地的人，夜间突袭实为凶险：况且我们的敌人未免过于分散，我们还得四处游荡去寻觅他们。不如在林谷的树林中歇到天明，然后在银谷上方的山坡上展开旌旗，好让他们聚拢来攻我们：无论如何，他们休想挡住我们进谷。」
 
 ===Original===
 There then they stayed, and as each company came up to the wood, they were marshalled into their due places, so that they might set the battle in array on the edge of Silverdale.
@@ -8639,21 +8810,22 @@ Her voice was low, but it waked Bow-may, who sat up at once broad awake, after t
 "Nay," she said, "I will not tell thee now; but mayhap in the lighted winter feast-hall, when the kindred are so nigh us and about us that they seem to us as if they were all the world, I may tell it thee; or mayhap I never shall."
 
 ===Chinese===
+
 面神当即移开目光，快步走过，回到自己队中。日光见他归来，立即从酣睡的弓娥身旁起身站起，向他伸出双手；他握住她的手亲吻，又张开双臂将她搂入怀中，吻她的唇、她的脸，她也照样回吻；她道：
 
-"金鬃（Gold-mane）啊，但愿这已经是后日清晨了！然而一切终会顺遂；是不是呢？"
+「金鬃（Gold-mane）啊，但愿这已经是后日清晨了！然而一切终会顺遂；是不是呢？」
 
 她声音虽低，却惊醒了弓娥——她一骨碌坐起，毫无倦态，正如荒原猎人那般，时刻为下一桩变故预备妥当；况且这两日她心里一直惦记着日光，为她担忧，怕她被杀或致残。当下她朝日光笑了笑，说道：
 
-"怎么了？你心里莫不是有不祥的预感？大可不必。我告诉你，咱们这些执剑之人到了银谷（Silverdale），处境并不算坏。自大倾覆（the Overthrow）以来，我已到过那里三回，每回同伴不过十人不到，如今我不还是全须全尾地活着？"
+「怎么了？你心里莫不是有不祥的预感？大可不必。我告诉你，我们这些执剑之人到了银谷（Silverdale），处境并不算坏。自大倾覆（the Overthrow）以来，我已到过那里三回，每回同伴不过十人不到，如今我不还是全须全尾地活着？」
 
-"是啊，妹妹，"面神道，"可是从前你们总是干完一票便远遁；如今我们却是来此常驻的，今夜便是最后一次潜行了。"
+「是啊，妹妹，」面神道，「可是从前你们总是办完事便远遁；如今我们却是来此常驻的，今夜便是最后一次潜行了。」
 
-"唉，"她道，"离此处不远，我曾瞧见一些光景，教我们一行人虽少，也满心愿意多留几日——若不是怕被生擒活捉的话。"
+「唉，」她道，「离此处不远，我曾瞧见一些光景，教我们一行人虽少，也满心愿意多留几日——若不是怕被生擒活捉的话。」
 
-"什么光景？"面神问。
+「什么光景？」面神问。
 
-"罢了，"她道，"我现在不告诉你；也许到了点灯的冬至盛宴厅里，当宗族之人围聚在我们身畔、近得仿佛他们便是整个世界之时，我会告诉你；也许我永远也不说。"
+「罢了，」她道，「我现在不告诉你；也许到了点灯的冬至盛宴厅里，当宗族之人围聚在我们身畔、近得仿佛他们便是整个世界之时，我会告诉你；也许我永远也不说。」
 
 ===Original===
 Said the Sun-beam, smiling: "Thou wilt ever be talking, Bow-may. Now let the War-leader depart, for he will have much to do."
@@ -8671,15 +8843,16 @@ Therewith she stood up before him, and he tarried not, but kind and smiling took
 Now was the dawn fading into full daylight; and between dawn and sunrise were all men stirring; for the watch had waked the hundred-leaders, and they the leaders of scores and half-scores, and they the whole folk; and they sat quietly in the wood and made no noise.
 
 ===Chinese===
-日光含笑道："弓娥，你这张嘴总闲不住。且让战首（the War-leader）去吧，他还有许多事要办。"
+
+日光含笑道：「弓娥，你这张嘴总闲不住。且让战首（the War-leader）去吧，他还有许多事要办。」
 
 她又因得以再见面神一面而心中宽慰；他却道：
 
-"不然，事也不多；一切都已安排得差不多；再过一个时辰便大天亮，再过两个时辰，大旗便要在银谷边沿树起了。"
+「不然，事也不多；一切都已安排得差不多；再过一个小时便大天亮，再过两个小时，大旗便要在银谷边沿树起了。」
 
-日光双颊一红，旋即又转白，说道："是啊，我们将要站着，正如我们的祖辈当年站着一样——那天他们从荒原下来，望见此地，便知道它将归自己所有。唉！我多么盼望这个早晨啊。可是如今——你说，金鬃，你是不是觉得我怕了？我可是被你当作神的人啊。"
+日光双颊一红，旋即又转白，说道：「是啊，我们将要站着，正如我们的祖辈当年站着一样——那天他们从荒原下来，望见此地，便知道它将归自己所有。唉！我多么盼望这个早晨啊。可是如今——你说，金鬃，你是不是觉得我怕了？我可是被你当作神的人啊。」
 
-弓娥道："兄弟金鬃，只怕不到正午，你便要认她作两重的神了。可是来吧！生死恶战之时已近，我们笑不去它的；所以我要你记着，金鬃——你可曾答应过，在生死恶战的当口，要再吻我一次。"
+弓娥道：「兄弟金鬃，只怕不到正午，你便要认她作两重的神了。可是来吧！生死恶战之时已近，我们笑不去它的；所以我要你记着，金鬃——你可曾答应过，在生死恶战的当口，要再吻我一次。」
 
 说罢她便立在他面前；他也不迟疑，含笑而温柔地用双手捧住她的脸，吻她的唇；她也伸臂搂住他，与他亲吻；随后又颓然坐回草地上，转过身去，把脸埋入青草与蕨丛之间——他们看得见她在哭泣，身子被哽咽抽搐得直抖。日光便跪下身去，伸手轻抚她，柔声对她说些温存的话；而面神则动身去会民强。
 
@@ -8713,7 +8886,8 @@ To these men also they gave a good sword and a helm each, and bade them be brisk
 Now whereas things had thus betid, and that they knew thus much of their foemen, Face-of-god called all the chieftains together, and they sat on the green grass and held counsel amongst them, and to one and all it seemed good that they should suffer the Dusky Men to gather together before they meddled with them, and then fall upon them in such order and such time as should seem good to the captains watching how things went; and this would be easy, whereas they were all lying in the wood in the same order as they would stand in battle-array if they were all drawn up together on the brow of the hill. Albeit Face-of-god deemed it good, after he had heard all that they who had been in the Stead could tell him thereof, that the Shepherd-Folk, who were more than three long hundreds, and they of the Steer, the Bridge, and the Bull, four hundreds in all, should take their places eastward of the Woodlanders who had led the vanward.
 
 ===Chinese===
-事既如此，对敌情也已探知这许多，面神便召集众首领；他们坐在青草地上共同议事。众口一词皆以为：当任由黝暗人先行聚集，再行动手，然后由各位首领审时度势，择定队形与时机，出其不意地扑将上去；此事并不难办，因为他们此刻卧于林中的次序，正与全军列阵于山脊之上时相同。只不过面神在听取了曾到过镇上之人所能讲的一切之后，认为应当让牧羊之民——其数超过三个长百（long hundreds）——以及犍牛族、桥族（the Bridge）、公牛族（the Bull）——这三族合计四百之众——移至林居之民（the Woodlanders，原领前锋）的东面就位。
+
+事既如此，对敌情也已探知这许多，面神便召集众首领；他们坐在青草地上共同议事。众口一词皆以为：当任由黝暗人先行聚集，再行动手，然后由各位首领审时度势，择定队形与时机，出其不意地扑将上去；此事并不难办，因为他们此刻卧于林中的次序，正与全军列阵于山脊之上时相同。只不过面神在听取了曾到过镇上之人所能讲的一切之后，认为应当让牧羊之民——其数超过三个长百（long hundreds）——以及犍牛族、桥族（the Bridge）、公牛族（the Bull）——这三族合计四百之众——移至林中汉子（the Woodlanders，原领前锋）的东面就位。
 
 ===Original===
 Straightway the word was borne to these men, and the shift was made: so that presently the Woodlanders were amidmost of the Host, and had with them on their right hands the Men of the Steer, the Bridge, and the Bull, and beyond them the Shepherd-Folk. But on their left hand lay the Men of the Vine, then they of the Sickle, and lastly the Men of the Face, and these three kindreds were over five hundreds of warriors: as for the Men of the Wolf, they abode at first with those companies which they had led through the wastes, though this was changed afterwards.
@@ -8721,9 +8895,10 @@ Straightway the word was borne to these men, and the shift was made: so that pre
 All this being done, Face-of-god gave out that all men should break their fast in peace and leisure; and while men were at their meat, Folk-might spake to Face-of-god and said: "Come, brother, for I would show thee a goodly thing; and thou, Dallach, come with us."
 
 ===Chinese===
-命令立时传到这些人那里，调防即刻完成：不一会儿，林居之民便居于全军正中，右手边是犍牛族、桥族、公牛族之人，再往外围便是牧羊之民。左手边则是葡藤族（the Vine）之人，其次镰族之人，最后是面族之人——这三个宗族合起来超过五百武士：至于狼族（the Wolf）之人，起初仍随他们穿越荒原时所领的那几队，不过后来又有所变动。
 
-这一切安排妥当之后，面神便传令：全军从容安闲地用早饭。众人进食之际，民强对面神说道："来，兄弟，我有一桩美景要指给你看；达拉赫，你也来。"
+命令立时传到这些人那里，调防即刻完成：不一会儿，林中汉子便居于全军正中，右手边是犍牛族、桥族、公牛族之人，再往外围便是牧羊之民。左手边则是葡藤族（the Vine）之人，其次镰族之人，最后是面族之人——这三个宗族合起来超过五百武士：至于狼族（the Wolf）之人，起初仍随他们穿越荒原时所领的那几队，不过后来又有所变动。
+
+这一切安排妥当之后，面神便传令：全军从容安闲地用早饭。众人进食之际，民强对面神说道：「来，兄弟，我有一桩美景要指给你看；达拉赫，你也来。」
 
 ===Original===
 Then he brought them by paths in the wood till Face-of-god saw the sky shine white between the tree-boles, and in a little while they were come well-nigh out of the thicket, and then they went warily; for before them was nought but the slopes of Wood-dale, going down steeply into Silverdale, with nought to hinder the sight of it, save here and there bushes or scattered trees; and so fair and lovely it was that Face-of-god could scarce forbear to cry out. He saw that it was only at the upper or eastern end, where the mountains of the Waste went round about it, that the Dale was narrow; it soon widened out toward the west, and for the most part was encompassed by no such straight-sided a wall as was Burgdale, but by sloping hills and bents, mostly indeed somewhat higher and steeper than the pass wherein they were, but such as men could well climb if they had a mind to, and there were any end to their journey. The Dale went due west a good way, and then winded about to the southwest, and so was hidden from them thereaway by the bents that lay on their left hand. As it was wider, so it was not so plain a ground as was Burgdale, but rose in knolls and little hills here and there. A river greater than the Weltering Water wound about amongst the said mounds; and along the side of it out in the open dale were many goodly houses and homesteads of stone. The knolls were mostly covered over with vines, and there were goodly and great trees in groves and clumps, chiefly oak and sweet chestnut and linden; many were the orchards, now in blossom, about the homesteads; the pastures of the neat and horses spread out bright green up from the waterside, and deeper green showed the acres of the wheat on the lower slopes of the knolls, and in wide fields away from the river.
@@ -8761,27 +8936,28 @@ Said Face-of-god: "Will they make offerings to their god at the hallowing in of 
 "They shall not long be lacking," said Folk-might. "See you it is getting thronged about the altar and the Mote-house."
 
 ===Chinese===
-"战首，你眼力可好？"他道，"你在市集里能看见什么？"
 
-面神道："我的眼力胜过常人，我看见市集中有个穿猩红衣裳的人站在那旗旁——旗便竖在那大石厅前、靠近有白石的那座土台；我瞧着他手里似捧着一支大号角。"
+「战首，你眼力可好？」他道，「你在市集里能看见什么？」
 
-民强道："是了，那座石厅，从前我们为这谷之主时，便是我们的议事堂（Mote-house）；如今做了黝暗人奴隶的人，正是从那里向他们送去了归降的口信与信物。至于那块白石，便是他们神的祭坛；因为他们只有一位神，便是那一柄弯剑。我如今再细看，市集正中果然有一大堆柴薪，我深知那意味着什么。"
+面神道：「我的眼力胜过常人，我看见市集中有个穿猩红衣裳的人站在那旗旁——旗便竖在那大石厅前、靠近有白石的那座土台；我瞧着他手里似捧着一支大号角。」
 
-"你看！"面神道，"那持号角之人已登上祭坛土台，我瞧他正把号角的小头凑到嘴边。"
+民强道：「是了，那座石厅，从前我们为这谷之主时，便是我们的议事堂（Mote-house）；如今做了黝暗人奴隶的人，正是从那里向他们送去了归降的口信与信物。至于那块白石，便是他们神的祭坛；因为他们只有一位神，便是那一柄弯剑。我如今再细看，市集正中果然有一大堆柴薪，我深知那意味着什么。」
 
-"那就听着！"民强道。不一会儿，一阵粗嗄、不成调的号角声随风传至他们这里；民强道：
+「你看！」面神道，「那持号角之人已登上祭坛土台，我瞧他正把号角的小头凑到嘴边。」
 
-"我想我该懂得那一声号是什么意思；此刻正是大军向前、在这些树后列阵的时候了。战首若允准，我们便留在此处观望敌人的动静，派达拉赫回军中传令；再者，我想请你准我立刻召来五十名——咱们族和林居之民中最精锐的弓手——由林智（Wood-wise）率领，他对这附近的地势了如指掌，也知道该怎么做才妥当。"
+「那就听着！」民强道。不一会儿，一阵粗嗄、不成调的号角声随风传至他们这里；民强道：
 
-"很好，"面神道，"达拉赫，快去！"
+「我想我该懂得那一声号是什么意思；此刻正是大军向前、在这些树后列阵的时候了。战首若允准，我们便留在此处观望敌人的动静，派达拉赫回军中传令；再者，我想请你准我立刻召来五十名——我们族和林中汉子中最精锐的弓手——由林智（Wood-wise）率领，他对这附近的地势了如指掌，也知道该怎么做才妥当。」
+
+「很好，」面神道，「达拉赫，快去！」
 
 达拉赫便轻捷地跑去，两位首领则留在原处；银镇的号角又断断续续地响了一阵，便停了；民强道：
 
-"你看！他们正成群结队涌向议事坪；市集不一会儿就要挤满了。"
+「你看！他们正成群结队涌向议事坪；市集不一会儿就要挤满了。」
 
-面神道："他们这民众大会开坛之时，可要向他们的神献祭？那么祭牲在哪里？"
+面神道：「他们这民众大会开坛之时，可要向他们的神献祭？那么祭牲在哪里？」
 
-民强道："不久便有了。你看，祭坛和议事堂四周不是正挤起来么。"
+民强道：「不久便有了。你看，祭坛和议事堂四周不是正挤起来么。」
 
 ===Original===
 Now there were four ways into the Marketplace of Silverstead turned toward the four airts, and the midmost of the kindreds' battle looked right down the southern one, which went up to the wood, but stopped there in a mere woodland path, and the more part of the town lay north and west of this way, albeit there was a way from the east also. But the hillside just below the two captains lay two furlongs west of this southern way; and it went down softly till it was gotten quite near to the backs of the houses on the south side of the Marketplace, and was sprinkled scantly with bushes and trees as aforesaid; but at last were there more bushes, which well-nigh made a hedge across it, reaching from the side of the southern way; and a foot or two beyond these bushes the ground fell by a steep and broken bent down to the level of the Marketplace, and betwixt that fringe of bushes and the backs of the houses on the south side of the Place was less it maybe than a full furlong: but the southern road aforesaid went down softly into the Marketplace, since it had been fashioned so by men.
@@ -8801,9 +8977,10 @@ Now the two chiefs heard a loud blast of horns come up from the town, and lo! a 
 As he spake they heard the sound of men marching in the wood behind them, and they turned about and saw that there was come Wood-wise, and with him upwards of two score and ten of the bowmen of the Woodlanders and the Wolf—huntsmen, cragsmen, and scourers of the Waste; men who could shoot the chaffinch on the twig a hundred yards aloof; who could make a hiding-place of the bennets of the wayside grass, or the stem of the slender birch-tree. With these must needs be Bow-may, who was the closest shooter of all the kindreds.
 
 ===Chinese===
-"你看，兄弟！"民强道，"我不是说过，待宰的祭牲不会迟来么？那边那些赤身裸体之人正是了：你们尽可料到，他们便是黝暗人的奴隶；我看他们肤色之白，只怕还是其中最上等的。因为这帮恶徒，想必正指望着在堡谷掳得大批奴隶，因而对自己手头已有的便不那么看重，尽可随手挥霍。"
 
-他正说着，他们忽听得身后林中有行军之声，回头一看，却是林智到了，身后跟着五十余名弓手，皆是林居之民与狼族之人——荒原上的猎户、攀崖者、驰突者；这些人能在百步之外射中枝头上的雀鸟；能以路边草丛的草茎、或纤瘦桦树的树身为藏身之所。这些人里面，自然少不了弓娥——她是各族之中射得最准的人。
+「你看，兄弟！」民强道，「我不是说过，待宰的祭牲不会迟来么？那边那些赤身裸体之人正是了：你们尽可料到，他们便是黝暗人的奴隶；我看他们肤色之白，只怕还是其中最上等的。因为这帮恶徒，想必正指望着在堡谷掳得大批奴隶，因而对自己手头已有的便不那么看重，尽可随手挥霍。」
+
+他正说着，他们忽听得身后林中有行军之声，回头一看，却是林智到了，身后跟着五十余名弓手，皆是林中汉子与狼族之人——荒原上的猎户、攀崖者、驰突者；这些人能在百步之外射中枝头上的雀鸟；能以路边草丛的草茎、或纤瘦桦树的树身为藏身之所。这些人里面，自然少不了弓娥——她是各族之中射得最准的人。
 
 ===Original===
 So then Wood-wise told the War-leader that Dallach had given the word to the Host, and that all men were astir and would be there presently in their ordered companies; and Face-of-god spake to Folk-might, and said: "Chief of the Wolf, wilt thou not give command to these bowmen, and set them to the work; for thou wottest thereof."
@@ -8821,9 +8998,9 @@ There was clear space round about these poor slaughter-thralls, so that the bowm
 It was clear to be seen from thence that Folk-might was right when he said that these slaughter-thralls were of the best of the house-thralls and bed-mates of the Dusky Men, and that these felons were openhanded to their god, and would not cheat him, or withhold from him the best and most delicate of all they had.
 
 ===Chinese===
-于是林智禀报战首：达拉赫已向全军传了令，众人俱已起身，不一会儿便要各按队形开到这里。面神便对民强道："狼族之长，你何不向这些弓手发号施令、派他们去办事？此事你最在行。"
+于是林智禀报战首：达拉赫已向全军传了令，众人俱已起身，不一会儿便要各按队形开到这里。面神便对民强道：「狼族之长，你何不向这些弓手发号施令、派他们去办事？此事你最在行。」
 
-"好，我来，"民强道，随即转向林智，道："林智，你们下坡去，对这帮正要行凶的恶徒放箭——若有机会办得妥当便办。但无论如何，你们全都要回来；今日后面还用得着每一个人。他们若来追，你们便撤，我们就在此处可作你们退路。你们务必小心，切莫因你们的怠惰，招来狼族与面族的诅咒。"
+「好，我来，」民强道，随即转向林智，道：「林智，你们下坡去，对这帮正要行凶的恶徒放箭——若有机会办得妥当便办。但无论如何，你们全都要回来；今日后面还用得着每一个人。他们若来追，你们便撤，我们就在此处可作你们退路。你们务必小心，切莫因你们的怠惰，招来狼族与面族的诅咒。」
 
 林智只点了点头，向同伴们一抬手，众人便不再耽搁，随他下坡而去。他们走得极为谨慎，仿佛在围猎一见了人便会逃窜的猎物；他们在草间石缝里，从一丛灌木到另一丛灌木，像蛇一般匍匐潜行；黝暗人果然正忙于自家的事务，丝毫未曾察觉；他们便这般来到前述那道破碎坡地上方的灌木边，就此站定，他们身前、那些陡坡之下，便只剩下屋后那一小片空地。至于那些房屋，如前所述，并不如市集别处那般高；在一座低长厅堂的尽头，其山墙与邻屋之间有一道空隙，由此他们可将市集中神坛与旗帜四周一带、连同银谷大石厅及厅前通上门的那道双层石阶，尽收眼底。
 
@@ -8853,15 +9030,16 @@ There now standeth Bow-may farsighted and keen-eyed, her face as pale as a linen
 There was silence for a moment of time in the Market of Silverstead, as if the bolt of the Gods had fallen there; and then arose a huge wordless yell from those about the altar, and one of the priests who was left hove up his glaive two-handed to smite the naked slaughter-thralls; but or ever the stroke fell, Bow-may's second shaft was through his throat, and he rolled over amidst his dead fellows; and the other fifteen had loosed with her, and then even as they could Wood-wise and the others of their company; and all they notched and loosed without tarrying, and no shout, no word came from their lips, only the twanging strings spake for them; for they deemed the minutes that hurried by were worth much joy of their lives to be. And few indeed were the passing minutes ere the dead men lay in heaps about the Altar of the Crooked Sword, and the wounded men wallowed amidst them.
 
 ===Chinese===
-这时林智对身边之人道："民强必然是要我们给这些可怜奴隶一个机会的，我们非得向那帮要砍杀他们的恶徒放箭不可；若我们还要活着回来，便不能再靠近了。弓娥，你说如何？这距离够不够？能不能动手？"
 
-"够，够，"她道，"是够近了；可是让金环（Gold-ring）与我同去，再挑十个最顶尖的好手——不论是我们族的，还是林居之民的——那些绝不会失手、对着这样的靶子也射得中的人；我们放过后，众人便一齐放，箭不尽便不止。快，快！时辰紧迫；因为大军一旦在山脊上露头，这帮恶徒便要赶在他们回身对付敌人之前，先把他们的祭牲砍翻。让灰雁羽箭携纷乱与惊扰，飞入他们之中吧。"
+这时林智对身边之人道：「民强必然是要我们给这些可怜奴隶一个机会的，我们非得向那帮要砍杀他们的恶徒放箭不可；若我们还要活着回来，便不能再靠近了。弓娥，你说如何？这距离够不够？能不能动手？」
 
-她话尚未说完，林智已与林居之民低声商议停当；熊厄（Bears-bane）正在他们中间，当下便从本族中挑出八名顶尖好手——只要在市集里能看见的，便没有他们射不中的；他们便站定射位，随他们同列的，除弓娥之外，还有狼族的两名女子、四名男子，以及金环——金环是个五十岁的汉子，身形瘦长、筋骨如铁，若世间真有神射手，他便是。
+「够，够，」她道，「是够近了；可是让金环（Gold-ring）与我同去，再挑十个最顶尖的好手——不论是我们族的，还是林中汉子的——那些绝不会失手、对着这样的靶子也射得中的人；我们放过后，众人便一齐放，箭不尽便不止。快，快！时间紧迫；因为大军一旦在山脊上露头，这帮恶徒便要赶在他们回身对付敌人之前，先把他们的祭牲砍翻。让灰雁羽箭携纷乱与惊扰，飞入他们之中吧。」
+
+她话尚未说完，林智已与林中汉子低声商议停当；熊厄（Bears-bane）正在他们中间，当下便从本族中挑出八名顶尖好手——只要在市集里能看见的，便没有他们射不中的；他们便站定射位，随他们同列的，除弓娥之外，还有狼族的两名女子、四名男子，以及金环——金环是个五十岁的汉子，身形瘦长、筋骨如铁，若世间真有神射手，他便是。
 
 这一十六人便一齐将箭扣上弦、搭在紫杉弓上；每人的扣弦手最后两指之间，还夹着另一支备箭，身前地上又插着十余支。
 
-林智随即向这十六人逐一指明：各人当瞄准那帮持刀恶徒中的哪一个；又低声道："救兵自山上来；银谷之中不久便要接战了。"
+林智随即向这十六人逐一指明：各人当瞄准那帮持刀恶徒中的哪一个；又低声道：「救兵自山上来；银谷之中不久便要接战了。」
 
 他们便如此站着，注视弓娥与金环，等他们将箭扣到尽头；等待之间，那群持刀的恶徒开始对他们那位弯剑之神唱起一首粗厉难听的颂歌，市集之中已被黝暗人诸部族挤得水泄不通、纵横皆满。
 
@@ -8891,7 +9069,8 @@ It must be said of them that at first only those about the altar fell on toward 
 But now at last throughout all that throng of Felons in the Marketplace the tale began to spread of foemen come into the Dale and shooting from the Bents, and all they turned their faces to the hill, and the whole set of the throng was thitherward; though they fared but slowly, so evil was the order of them, each man hindering his neighbour as he went. And not only did the Dusky Men come flockmeal toward the Bent of the Bowmen, but also they jostled along toward the road that led southward. That beheld Wood-wise from the Bent, and he was minded to get him and his aback, now that they had made so great a slaughter of the foemen; and two or three of his fellows had been hurt by arrows, and Bow-may, she would have been slain thrice over but for the hammer-work of the Alderman. And no marvel was that; for now she stood on a little mound not half covered by a thin thorn-bush, and notched and loosed at whatever was most notable, as though she were shooting at the mark on a summer evening in Shadowy Vale. But as Wood-wise was at point to give the word to depart, from behind them rang out the merry sound of the Burgdale horns, and he turned to look at the woodside, and lo! thereunder was the hill bright and dark with men-at-arms, and over them floated the Banners of the Wolf, and the Banners of the Steer, the Bridge, and the Bull. Then gave forth the bowmen of the kindreds their first shout, and they made no stay in their shooting; but shot the eagerer, for they deemed that help would come without their turning about to draw it to them: and even so it was. For straightway down the bent came striding Face-of-god betwixt the two Banners of the Wolf, and beside him were Red-wolf the tall and War-grove, and therewithal Wood-wont and Wood-wicked, and many other men of the Wolf; for now that the men of the kindreds had been brought face to face with the foe, and there was less need of them for way-leaders, the more part of them were liefer to fight under their own banner along with the Woodlanders; so that the company of those who went under the Wolves was more than three long hundreds and a half; and the bowmen on the edge of the bent shouted again and merrily, when they felt that their brothers were amongst them, and presently was the arrow-storm at its fiercest, and the twanging of bowstrings and the whistle of the shafts was as the wind among the clefts of the mountains; for all the newcomers were bowmen of the best.
 
 ===Chinese===
-但此刻，集市坪中那群恶徒（the Felons）之间，终于开始传开一股消息：有敌人进了山谷，正自坡上放箭；于是所有人都把脸转向山坡，整个人潮都朝那边涌去；然而他们行进甚慢，因为队列混乱至极，人人都在路上碍着自己邻人。黝暗人不仅蜂拥朝弓手坡而去，也挤向通往南方的大路。林智从坡上望见此景，既已大杀敌人，便想带着自己的人退回后方；他的同伴中已有两三人中箭负伤，而弓娥，若非长老挥舞铁锤护持，她早已死过三回了。这也不足为奇：此刻她立在一个小土丘上，身后一丛稀疏荆棘连一半身子都遮不住，她搭箭、放弦，专朝最显眼的目标射去，仿佛仍是仲夏之夜在幽谷（Shadowy Vale）中对着靶子习射一般。正当林智将要下令撤退之际，他们身后忽然响起堡谷号角欢快的声响；他转身朝林坡望去，看哪！山坡之下，甲兵之众明暗交织；其上方飘扬着狼之诸旗（the Banners of the Wolf），以及犍牛族、桥族与公牛族之旗。诸族弓手随即发出第一声呐喊，毫不稍停；反而射得更急，因为他们知道援兵自会而来，不必他们回头去招引：事实也正是如此。只见面神夹在两面狼旗之间，大步从坡上走下；他身旁是高个红狼（Red-wolf）与战林（War-grove），又有林习与林狡（Wood-wicked），并狼族其余许多壮士；因为如今诸族之人既已与敌人正面相对，对引路之人的需求大减，他们大半情愿在自家旗下与林中汉子并肩作战；如此一来，随狼旗下出征的那一队人便超过了三个半长百（long hundreds）；坡沿上的弓手感到自家兄弟已在其间，再次欢然呐喊；顷刻之间箭雨最为猛烈，弓弦之鸣与箭矢之啸，如风穿群山之罅；因为新到之人，无一不是上等弓手。
+
+但此刻，集市坪中那群恶徒（the Felons）之间，终于开始传开一股消息：有敌人进了山谷，正自坡上放箭；于是所有人都把脸转向山坡，整个人潮都朝那边涌去；然而他们行进甚慢，因为队列混乱至极，人人都在路上碍着自己邻人。黝暗人不仅蜂拥朝弓手坡而去，也挤向通往南方的大路。林智从坡上望见此景，既已大杀敌人，便想带着自己的人退回后方；他的同伴中已有两三人中箭负伤，而弓娥，若非长老亲手锻造的锁子甲护身，她早已死过三回了。这也不足为奇：此刻她立在一个小土丘上，身后一丛稀疏荆棘连一半身子都遮不住，她搭箭、放弦，专朝最显眼的目标射去，仿佛仍是仲夏之夜在幽谷（Shadowy Vale）中对着靶子习射一般。正当林智将要下令撤退之际，他们身后忽然响起堡谷号角欢快的声响；他转身朝林坡望去，看哪！山坡之下，甲兵之众明暗交织；其上方飘扬着狼之诸旗（the Banners of the Wolf），以及犍牛族、桥族与公牛族之旗。诸族弓手随即发出第一声呐喊，毫不稍停；反而射得更急，因为他们知道援兵自会而来，不必他们回头去招引：事实也正是如此。只见面神夹在两面狼旗之间，大步从坡上走下；他身旁是高个红狼（Red-wolf）与战林（War-grove），又有林习与林恶（Wood-wicked），并狼族其余许多壮士；因为如今诸族之人既已与敌人正面相对，对引路之人的需求大减，他们大半情愿在自家旗下与林中汉子并肩作战；如此一来，随狼旗下出征的那一队人便超过了三个半长百（long hundreds）；坡沿上的弓手感到自家兄弟已在其间，再次欢然呐喊；顷刻之间箭雨最为猛烈，弓弦之鸣与箭矢之啸，如风穿群山之罅；因为新到之人，无一不是上等弓手。
 
 ===Original===
 But the kindreds of the Steer, the Bridge, and the Bull, they hung yet a while longer on the hills’ brow, their banners floating over them and their horns blowing; and the Dusky Felons in the Marketplace beheld them, and fear and rage at once filled their hearts, and a fierce and dreadful yell brake out from them, and joyously did the Men of Burgdale answer them, and song arose amongst them even such as this:
@@ -8913,13 +9092,13 @@ But when those big spearmen of the Dale had gone a little way the horns’ voice
 And now was there a space of ten strides or more betwixt the Dalesmen and their foes, over which the spears hung terribly, nor durst the Dusky Men adventure there; and thereon was nought but men dead or sorely hurt. Then suddenly a horn rang thrice shrilly over all the noise and clamour of the throng, and the ranks of the spearmen opened, and forth into that space strode two score of the swordsmen and axe-wielders of the Dale, their weapons raised in their hands, and he who led them was Iron-hand of the House of the Bull: tall he was, wide-shouldered, exceeding strong, but beardless and fair-faced. He bore aloft a two-edged sword, broad-bladed, exceeding heavy, so that few men could wield it in battle, but not right long; it was an ancient weapon, and his father before him had called it the Barley-scythe. With him were some of the best of the kindreds, as Wolf of Whitegarth, Long-hand of Oakholt, Hart of Highcliff, and War-well the captain of the Bridge. These made no tarrying on that space of the dead, but cried aloud their cries: “For the Burg and the Steer! for the Dale and the Bridge! for the Dale and the Bull!” and so fell at once on the Felons; who fled not, nor had room to flee; and also they feared not the edge-weapons so sorely as they feared those huge spears. So they turned fiercely on the swordsmen, and chiefly on Iron-hand, as he entered in amongst them the first of all, hewing to the right hand and the left, and many a man fell before the Barley-scythe; for they were but little before him. Yet as one fell another took his place, and hewed at him with the steel axe and the crooked sword; and with many strokes they clave his shield and brake his helm and rent his byrny, while he heeded little save smiting with the Barley-scythe, and the blood ran from his arm and his shoulder and his thigh.
 
 ===Chinese===
-此刻谷民与敌人之间已隔出十步开阔之地，长枪可怖地悬在其上，黝暗人再不敢贸然踏入；那地面上唯余死者与重伤之人。忽然一声号角凌越所有人丛的喧嚣，连鸣三声，长枪手阵列洞开，四十名谷中的剑手与斧手大步踏入那片空地，手中高举兵刃；率众者乃是公牛族之铁手（Iron-hand）：他身量高大、肩宽背阔、力大无穷，却无须髯，面容清俊。他高擎一柄双刃阔剑，剑身极重，寻常人于战阵中少有能挥舞者，却不甚长；此乃一柄古兵，其父在世时便称之为麦镰（the Barley-scythe）。与他同行的，皆是诸族中最精锐的壮士，如白院之狼（Wolf of Whitegarth）、橡林之长手（Long-hand of Oakholt）、高崖之鹿（Hart of Highcliff），以及桥族之长战井（War-well）。这些人并不在那片死地之上稍作逗留，只高呼战号："为堡镇与犍牛族！为堡谷与桥族！为堡谷与公牛族！"便径直扑向那些恶徒；恶徒们不曾逃，也无路可逃；况且他们也并不像怕那些巨枪那样畏惧刀斧之属。于是他们凶猛地转身迎战那些剑手，尤其围攻铁手——他第一个杀入敌丛之中，左右挥砍，麦镰之下倒下了一人又一人；因为他们与他不过咫尺之近。然而一人倒下，另一人便补上其位，以钢斧和弯剑斫他；一击又一击，他们劈碎了他的盾、砸裂了他的盔、撕开了他的锁子甲，而他几乎全然不顾，只顾挥舞麦镰砍杀，鲜血从他的手臂、肩头和大腿汩汩流下。
+此刻谷民与敌人之间已隔出十步开阔之地，长枪可怖地悬在其上，黝暗人再不敢贸然踏入；那地面上唯余死者与重伤之人。忽然一声号角凌越所有人丛的喧嚣，连鸣三声，长枪手阵列洞开，四十名谷中的剑手与斧手大步踏入那片空地，手中高举兵刃；率众者乃是公牛族之铁手（Iron-hand）：他身量高大、肩宽背阔、力大无穷，却无须髯，面容清俊。他高擎一柄双刃阔剑，剑身极重，寻常人于战阵中少有能挥舞者，却不甚长；此乃一柄古兵，其父在世时便称之为麦镰（the Barley-scythe）。与他同行的，皆是诸族中最精锐的壮士，如白院之狼（Wolf of Whitegarth）、橡林之长手（Long-hand of Oakholt）、高崖之鹿（Hart of Highcliff），以及桥族之长战井（War-well）。这些人并不在那片死地之上稍作逗留，只高呼战号：「为堡镇与犍牛族！为堡谷与桥族！为堡谷与公牛族！」便径直扑向那些恶徒；恶徒们不曾逃，也无路可逃；况且他们也并不像怕那些巨枪那样畏惧刀斧之属。于是他们凶猛地转身迎战那些剑手，尤其围攻铁手——他第一个杀入敌丛之中，左右挥砍，麦镰之下倒下了一人又一人；因为他们与他不过咫尺之近。然而一人倒下，另一人便补上其位，以钢斧和弯剑斫他；一击又一击，他们劈碎了他的盾、砸裂了他的盔、撕开了他的锁子甲，而他几乎全然不顾，只顾挥舞麦镰砍杀，鲜血从他的手臂、肩头和大腿汩汩流下。
 
 ===Original===
 But War-well had entered in among the foe on his left hand, and unshielded hove up a great broad-bladed axe, that clave the iron helms of the Dusky Men, and rent their horn-scaled byrnies. He was not very tall, but his shoulders were huge and his arms long, and nought could abide his stroke. He cleared a ring round Iron-hand, whose eyes were growing dim as the blood flowed from him, and hewed three strokes before him; then turned and drew the champion out of the throng, and gave him into the arms of his fellows to stanch the blood that drained away the might of his limbs; and then with a great wordless roar leaped back again on the Dusky Men as the lion leapeth on the herd of swine; and they shrank away before him; and all the swordsmen shouted, “For the Bridge, for the Bridge!” and pressed on the harder, smiting down all before them. On his left hand now was Hart of Highcliff wielding a good sword hight Chip-driver, wherewith he had slain and hurt a many, fighting wisely with sword and shield, and driving the point home through the joints of the armour. But even therewith, as he drave a great stroke at a lord of the Dusky Ones, a cast-spear came flying and smote him on the breast, so that he staggered, and the stroke fell flatlings on the shield-boss of his foe, and Chip-driver brake atwain nigh the hilts; but Hart closed with him, and smote him on the face with the pommel, and tore his axe from his hand and clave his skull therewith, and slew him with his own weapon, and fought on valiantly beside War-well.
 
 ===Chinese===
-而战井已杀入他左手边的敌丛之中，他不用盾牌，单手挥起一柄阔刃大斧，劈开黝暗人的铁盔，撕裂他们那角鳞编缀的锁子甲。他个子并不甚高，但肩膀宽阔异常、双臂修长，无人能挡他一击。他在铁手周围清出一圈空地——铁手双眼已渐模糊，鲜血正从他身上汩汩流下——向前连砍三斧；随即转身，将这位勇士从敌丛中拖出，交到同伴臂间，好止住那正抽走他肢体气力的鲜血；接着他发出一声无言的大吼，如雄狮扑入猪群般再度扑向黝暗人；他们在他面前纷纷退却；所有剑手齐声高呼："为桥族！为桥族！"更加奋勇地压上，将眼前一切砍倒。此刻在他左手边，是高崖之鹿，手中挥着一柄名为碎木（Chip-driver）的好剑；他持此剑已杀戮伤损甚众，以剑盾明智应战，专将剑尖刺入甲胄的接缝之处。然而就在此时，当他朝一位黝暗人首领挥出一记重击之际，一支飞掷之枪破空而来，正中他胸口，令他一个趔趄；那重重一击便平拍在敌人的盾首之上，碎木在近柄处断为两截；然而高崖之鹿与他贴身缠斗，以剑柄首猛击其面，夺下他手中的斧，反手劈开他的头颅，以他自家的兵刃取他性命，随即继续在战井身旁英勇奋战。
+而战井已杀入他左手边的敌丛之中，他不用盾牌，单手挥起一柄阔刃大斧，劈开黝暗人的铁盔，撕裂他们那角鳞编缀的锁子甲。他个子并不甚高，但肩膀宽阔异常、双臂修长，无人能挡他一击。他在铁手周围清出一圈空地——铁手双眼已渐模糊，鲜血正从他身上汩汩流下——向前连砍三斧；随即转身，将这位勇士从敌丛中拖出，交到同伴臂间，好止住那正抽走他肢体气力的鲜血；接着他发出一声无言的大吼，如雄狮扑入猪群般再度扑向黝暗人；他们在他面前纷纷退却；所有剑手齐声高呼：「为桥族！为桥族！」更加奋勇地压上，将眼前一切砍倒。此刻在他左手边，是高崖之鹿，手中挥着一柄名为碎木（Chip-driver）的好剑；他持此剑已杀戮伤损甚众，以剑盾明智应战，专将剑尖刺入甲胄的接缝之处。然而就在此时，当他朝一位黝暗人首领挥出一记重击之际，一支飞掷之枪破空而来，正中他胸口，令他一个趔趄；那重重一击便平拍在敌人的盾首之上，碎木在近柄处断为两截；然而高崖之鹿与他贴身缠斗，以剑柄首猛击其面，夺下他手中的斧，反手劈开他的头颅，以他自家的兵刃取他性命，随即继续在战井身旁英勇奋战。
 
 ===Original===
 Now War-well had fought so fiercely that he had rent his own hauberk with the might of his strokes, and as he raised his arm to smite a huge stroke, a deft man of the Felons thrust the spike of his war-axe up under his arm; and when War-well felt the smart of the steel, he turned on that man, and, letting his axe fall down to his wrist and hang there by its loop, he caught the foeman up by the neck and the breech, and drave him against the other Dusky Ones before him, so that their weapons pierced and rent their own friend and fellow. Then he put forth the might of his arms and the pith of his body, and hove up that felon and cast him on to the heads of his fellow murder-carles, so that he rent them and was rent by them. Then War-well fell on again with the axe, and all the champions of the Dale shouted and fell on with him, and the foe shrank away; and the Dalesmen cleared a space five fathoms’ length before them, and the spearmen drew onward and stood on the space whereon the first onslaught had been.
@@ -8933,7 +9112,8 @@ Then drew those hewers of the Dale together, and forth from the company came the
 But when all were well within the ranks, once again blew the horn, and all the spears sank to the rest, and the kindreds drave the spear-furrow, and a space was swept clear before them, and the cries and yells of the Dusky Men were so fierce and wild that the rough voices of the Dalesmen were drowned amidst them.
 
 ===Chinese===
-谷中那些刀斧手随即聚拢；举桥族之旗（the Banner of the Bridge）的那人从队列中步出，壮士们聚集到他周围；他们整顿队形，举旗行于前，在长枪手阵前那条大路上来回横走了三趟，随即在一片大喝声中退回枪篱之内。然而谷中的壮士已有五人当场阵亡于此，其余大半也都或多或少了负了伤。
+
+谷中那些刀斧手随即聚拢；举桥族之旗（the Banner of the Bridge）的那人从队列中步出，壮士们聚集到他周围；他们整顿队形，举旗行于前，在长枪手阵前那条大路上来回横走了三趟，随即在一片大喝声中退回枪篱之内。然而谷中的壮士已有五人当场阵亡于此，其余大半也都或多或少负了伤。
 
 待得众人尽数退回阵列之中，号角再度吹响，所有长枪一齐沉下成待发之势，诸族以枪阵如犁推进，前方又扫出一片空地；黝暗人的呐喊与嚎叫凶厉狂乱至极，竟将谷民粗犷的嗓音尽数淹没其中。
 
@@ -8963,7 +9143,8 @@ Now stood Face-of-god with the foremost; and from where he stood he could see so
 Yet was the heart of the War-leader troubled; for he wotted that it might not last forever, and there seemed no end to the throng of murder-carles; and the time would come when the arrow-shot would be spent, and they must needs come to handy strokes, and that with so many.
 
 ===Chinese===
-且说狼族之旌旗，于林中之民与狼之民头顶之上猎猎翻卷；众人竭力放箭，此时已不复顾掩蔽自身、以避黝暗人之矢。至于黝暗人，人数虽众，其箭却不足为患，盖因其阵大乱，一如前述；况且他们急于近身搏杀，怒不可遏，有些人索性抛下弓，去挥舞斧头或刀剑。纵然如此，族中仍有些人被其箭所伤、或被射杀。
+
+且说狼族之旌旗，于林中汉子与狼之民头顶之上猎猎翻卷；众人竭力放箭，此时已不复顾掩蔽自身、以避黝暗人之矢。至于黝暗人，人数虽众，其箭却不足为患，盖因其阵大乱，一如前述；况且他们急于近身搏杀，怒不可遏，有些人索性抛下弓，去挥舞斧头或刀剑。纵然如此，族中仍有些人被其箭所伤、或被射杀。
 
 面神立于最前列；从他所立之处，可隐约窥见谷民那一边的战况，他知其战况顺遂；于是他环顾身前与近旁，留意彼处情势。屋舍与山坡尽头之间那片空地，挤满了狂暴的黝暗人，他们高擎兵刃，彼此呼喝、向族众叫骂，间或朝他们放出一弦之箭；然其狂怒无论几何，终不能成群结队越过距山坡尽头十寻之内的一条界线；盖因三百名最精良之弓手正向他们不停放箭，黝暗人身上但凡有一寸皮肉暴露，便无安全可言；他们在这屠戮之圈栏中相互压叠、东倒西歪，任凭如何癫狂，亦无所成。
 
@@ -8981,11 +9162,11 @@ He turned and beheld Bow-may, and gazed on her face for a moment, and saw her ey
 ===Chinese===
 正他双眉紧锁、忧心忡忡，凝视那一片战阵纷乱之际，忽有一声音对他道：
 
-"你把日光弄到哪儿去了，她兄长又在哪里？我等战事如此吃紧，狼族之酋长莫非在藏拙躲懒？我看你上阵也太迟了些：这片草场，可不是懒汉割得的。"
+「你把日光弄到哪儿去了，她兄长又在哪里？我等战事如此吃紧，狼族之酋长莫非在藏拙躲懒？我看你上阵也太迟了些：这片草场，可不是懒汉割得的。」
 
 他转身，见是弓娥，端详其面容片刻，但见其双目炯炯生光，两颊颧骨赤红如火，唇干而发灰；然他未即作答，先环顾四周，看有何可记之事；他触了触弓娥的肩，指向下方——只见恶徒中有一人正从一座屋舍的院落里走出来：此人高出侪辈，装束极是华丽，通体覆着鎏金鳞甲，配上其黝黑之面庞与碧蓝之双目，望去犹如一条奇异之蛟龙。弓娥不语，只气得跺脚。然她心虽火急，手却稳如磐石；她搭上一箭，正当那黝暗酋长高举战斧、欲作挥舞之时，她一松弦，箭矢飞去，正中那恶徒腋下甲胄缺豁之处，那人应声倒地。然就在她放箭之际，面神亦高声呼喝：
 
-"众位战郎！箭要密、要齐发。莫停，莫停！我们只需再撑片刻，便到剑刃相交之时，其余各族的人马也已动手了！"
+「众位战郎！箭要密、要齐发。莫停，莫停！我们只需再撑片刻，便到剑刃相交之时，其余各族的人马也已动手了！」
 
 ===Original===
 But Bow-may turned round to him and said: “Wilt thou not answer me? Where is thy kindness gone?”
@@ -8997,11 +9178,11 @@ Then said Face-of-god: “Shoot on, sister Bow-may! The Sun-beam is gone with he
 He broke off here, for a man fell beside him hurt in the neck, and Face-of-god took his bow from his hands and shot a shaft, while one of the women who had been hurt also tended the newly-wounded man. Then Face-of-god went on speaking:
 
 ===Chinese===
-弓娥却回过头来道："你不答我么？你那点情谊都到哪里去了？"
+弓娥却回过头来道：「你不答我么？你那点情谊都到哪里去了？」
 
 她一边说话，一边已搭好一箭、又放出一箭，那神态就像人从织机或工案上忙活里转过身来说话一般。
 
-面神这才道："只管射罢，弓娥妹妹！日光已随她兄长去了，他和面神之族在一起。"
+面神这才道：「只管射罢，弓娥妹妹！日光已随她兄长去了，他和面神之族在一起。」
 
 他说到这里一顿，因身旁有一人颈中挂彩倒下，面神便从他手中取过弓，发了一箭，另有一名同样负伤的妇人则去照看那新伤者。随后面神接着道：
 
@@ -9013,11 +9194,12 @@ And again he loosed and Bow-may also, but a shaft rattled on his helm withal and
 “Folk-might skulketh not; nor the Men of the Vine, and the Sickle, and the Face, nor the Shepherd-Folk: soon shall they be making our work easy to us, if we can hold our own till then. They are on the other roads that lead into the square. Now suffer me, and shoot on!”
 
 ===Chinese===
-"她本不愿去，是民强与我强把她劝走的；因为我们知道，此处乃是整场战事最凶险之地——咦！弓娥你看，那三个恶徒！他们正朝这边瞄准呢。"
 
-他又放一箭，弓娥亦然，但一箭当啷击中其头盔，另一箭则射中他身旁一名林中之民——那人正转身俯身，要去取搁在地上的一捆新箭，箭便贯穿其小腿肚；然那汉子一把捏住箭尾与箭镞，将箭折断拔出，随即站起身来继续放箭。面神又道：
+「她本不愿去，是民强与我强把她劝走的；因为我们知道，此处乃是整场战事最凶险之地——咦！弓娥你看，那三个恶徒！他们正朝这边瞄准呢。」
 
-"民强并未藏拙；葡萄之族、镰刀之族、面神之族的人，以及牧羊之民，亦皆不然：只要我等能撑到那时，他们很快便会替我们把这一桩难活变得轻松。他们都在另外那几条通往广场的路上。且容我片刻，你只管射罢！"
+他又放一箭，弓娥亦然，但一箭当啷击中其头盔，另一箭则射中他身旁一名林中汉子——那人正转身俯身，要去取搁在地上的一捆新箭，箭便贯穿其小腿肚；然那汉子一把捏住箭尾与箭镞，将箭折断拔出，随即站起身来继续放箭。面神又道：
+
+「民强并未藏拙；葡藤族、镰族、面族的人，以及牧羊之民，亦皆不然：只要我等能撑到那时，他们很快便会替我们把这一桩难活变得轻松。他们都在另外那几条通往广场的路上。且容我片刻，你只管射罢！」
 
 ===Original===
 Therewith he looked round about him, and he saw on the left hand that all was quiet; and before him was the confused throng of the Dusky Men trampling their own dead and wounded, and not able as yet to cross that death-line of the arrow so near to them. But on his right hand he saw how they of the kindreds held them firm on the way. Then for a moment of time he considered and thought, till him-seemed he could see the whole battle yet to be foughten; and his face flushed, and he said sharply: “Bow-may, abide here and shoot, and show the others where to shoot, while the arrows hold out; but we will go further for a while, and ye shall follow when we have made the rent great enough.”
@@ -9027,11 +9209,11 @@ She turned to him and said: “Why art thou not more joyous? thou art like an ho
 “Nay,” said he, “heed not me, but my bidding!”
 
 ===Chinese===
-说罢他四面环顾，见左手一侧一切平静；身前则是乱作一团的黝暗人群，践踏着自家的死伤之躯，尚不能越过近在咫尺的那条箭雨死线。而右手一侧，他看见族众所把守的那条路上阵脚稳固。于是他凝神片刻，细作筹谋，直如能将尚未打响的整场战事尽收眼底；他面上一红，厉声道："弓娥，你留在此处放箭，并指给旁人该射向何处，只要箭未用尽便不停手；我等要往前去一阵，待我们把缺口撕得够大，你们再跟上来。"
+说罢他四面环顾，见左手一侧一切平静；身前则是乱作一团的黝暗人群，践踏着自家的死伤之躯，尚不能越过近在咫尺的那条箭雨死线。而右手一侧，他看见族众所把守的那条路上阵脚稳固。于是他凝神片刻，细作筹谋，直如能将尚未打响的整场战事尽收眼底；他面上一红，厉声道：「弓娥，你留在此处放箭，并指给旁人该射向何处，只要箭未用尽便不停手；我等要往前去一阵，待我们把缺口撕得够大，你们再跟上来。」
 
-她转身对他道："你为何这般不快活？你活像一支没有乐声、没有旗帜的人马。"
+她转身对他道：「你为何这般不快活？你活像一支没有乐声、没有旗帜的人马。」
 
-"不然，"他道，"别管我，听我号令便是！"
+「不然，」他道，「别管我，听我号令便是！」
 
 ===Original===
 She said hastily: “I think I shall die here; since for all we have shot we minish them nowise. Now kiss me this once amidst the battle, and say farewell.”
@@ -9043,11 +9225,11 @@ And he bent forward and kissed her face, and now the tears ran over it, and she 
 But while she was yet speaking he cried in a great voice:
 
 ===Chinese===
-她急道："我想我必死于此处了；因我们射了这许久，他们毫不见减少。且在这战阵之中吻我这一回，作个别罢。"
+她急道：「我想我必死于此处了；因我们射了这许久，他们毫不见减少。且在这战阵之中吻我这一回，作个别罢。」
 
-他道："不，不；事不至如此。且再忍片刻，你便可见这一团乱麻豁然洞开，一如秋日清晨，太阳劈开云层。然既然你执意如此——看罢！"
+他道：「不，不；事不至如此。且再忍片刻，你便可见这一团乱麻豁然洞开，一如秋日清晨，太阳劈开云层。然既然你执意如此——看罢！」
 
-他便俯身吻了她的脸，此时泪水正流过那张脸，她微微笑道："如今这一下，倒出乎我所望了，任它后事如何。"
+他便俯身吻了她的脸，此时泪水正流过那张脸，她微微笑道：「如今这一下，倒出乎我所望了，任它后事如何。」
 
 然她话犹未了，他已高声呼喝：
 
@@ -9059,11 +9241,11 @@ Therewith he leapt down the steep of the hill, bounding like the hart, with Dale
 But Face-of-god swept round the great sword and plunged into that sea of turmoil and noise and evil sights and savours, and even therewith he heard clearly a voice that said: “Gold-ring, I am hurt; take my bow a while!” and knew it for Bow-may’s; but it came to his ears like the song of a bird without meaning; for it was as if his life were changed at once; and in a minute or two he had cut thrice with the edge and thrust twice with the point, eager, but clear-eyed and deft; and he saw as in a picture the foe before him, and the grey roofs of Silverstead, and through the gap in them the tops of the blue ridges far aloof. And now had three fallen before him, and they feared him, and turned on him, and smote so many together that their strokes crossed each other, and one warded him from the other; and he laughed aloud and shielded himself, and drave the point of Dale-warden amidst the tangle of weapons through the open mouth of a captain of the Felons, and slashed a cheek with a backstroke, and swept round the edge to his right hand and smote off a blue-eyed snub-nosed head; and therewith a poleaxe smote him on the left side of his helm, so that he tottered; but he swung himself round, and stood stark and upright, and gave a short hack with the edge, keeping Dale-warden well in hand, and a gold-clad felon, a champion of them, and their tallest on the ground, fell aback, his throat gaping more than the mouth of him.
 
 ===Chinese===
-"箭已用尽或所剩无几的，持斧提刀，随我冲下去，把山坡与厅堂之间的地面扫荡干净！彼此相援，但莫相互拥挤。弓手们放箭要有章法，看好我等的后背，莫让敌人近身。冲，冲！为堡镇与面神，为堡镇与面神！"
+「箭已用尽或所剩无几的，持斧提刀，随我冲下去，把山坡与厅堂之间的地面扫荡干净！彼此相援，但莫相互拥挤。弓手们放箭要有章法，看好我等的后背，莫让敌人近身。冲，冲！为堡镇与面神，为堡镇与面神！」
 
 说罢他便纵身跃下山坡，如雄鹿般腾越，手中谷卫出鞘寒光凛凛；随他冲下者，共五十人；其弓手之箭如雨倾泻，越过他们头顶，直落黝暗人头上；他们一举劈倒最前之敌，余者尖叫着退缩，或狂乱绝望地转身反扑。
 
-面神将那柄大剑横扫一圈，纵身投入那一片喧嚣、恶象、恶声、恶味交煎的人海之中；就在此时，他清清楚楚听得一声音道："金环，我挂彩了，替我执弓片刻！"他辨出那是弓娥的声音；然那声音入耳，却如鸟啼一般空无意义；盖因他这一刻仿佛整个人脱胎换骨；一瞬之间，他便以刃三劈、以尖两刺，激昂而不失清明，身手矫捷；眼前之敌、银镇的灰色屋顶、以及自屋顶缺口处望见的远处青蓝山脊之巅，皆如画图般映现于目前。转瞬之间，已有三人倒于其前；敌人惧他，群起围攻，然挥击者太多，兵刃彼此交错，反互为遮挡；他大笑一声，举盾一格，将谷卫之尖锋自那一片兵刃丛中、直送入一名恶徒头目张开之口，又以回手剑划开一面颊，再横转剑锋向右一扫，斩下一颗蓝眼塌鼻的首级；便在此时，一柄长斧劈中他头盔左侧，他身形一晃；然他猛地一旋身，稳稳挺立如初，握紧谷卫，反手以刃短促一斫，一名身披金甲的恶徒——彼辈中之悍将、亦是此地最高大者——仰面便倒，其喉所绽之口，比他本来的嘴还大。
+面神将那柄大剑横扫一圈，纵身投入那一片喧嚣、恶象、恶声、恶味交煎的人海之中；就在此时，他清清楚楚听得一声音道：「金环，我挂彩了，替我执弓片刻！」他辨出那是弓娥的声音；然那声音入耳，却如鸟啼一般空无意义；盖因他这一刻仿佛整个人脱胎换骨；一瞬之间，他便以刃三劈、以尖两刺，激昂而不失清明，身手矫捷；眼前之敌、银镇的灰色屋顶、以及自屋顶缺口处望见的远处青蓝山脊之巅，皆如画图般映现于目前。转瞬之间，已有三人倒于其前；敌人惧他，群起围攻，然挥击者太多，兵刃彼此交错，反互为遮挡；他大笑一声，举盾一格，将谷卫之尖锋自那一片兵刃丛中、直送入一名恶徒头目张开之口，又以回手剑划开一面颊，再横转剑锋向右一扫，斩下一颗蓝眼塌鼻的首级；便在此时，一柄长斧劈中他头盔左侧，他身形一晃；然他猛地一旋身，稳稳挺立如初，握紧谷卫，反手以刃短促一斫，一名身披金甲的恶徒——彼辈中之悍将、亦是此地最高大者——仰面便倒，其喉所绽之口，比他本来的嘴还大。
 
 ===Original===
 Then Face-of-god shouted and waved Dale-warden aloft to the Banner of the Wolf that floated behind and above him, and he cried out: “As I have promised so have I done!” And he looked about, and beheld how valiantly his fellows had been doing; for before him now was a space of earth with no man standing on his feet thereon, like the swathe of the mowers of June; and beyond that was the crowd of the Dusky Men wavering like the tall grass abiding the scythe.
@@ -9073,11 +9255,12 @@ But a minute, and they fell to casting at Face-of-god and his fellows spears and
 Then for a little while was there such a stilling of the tumult about him there, that he heard great and glad cries from the Road of the South of “The Burg and the Steer! The Dale and the Bridge! The Dale and the Bull!” And thereafter a terrible great shrieking cry, and a huge voice that cried: “Death, death, death to the Dusky Men!” And thereafter again fierce cries and great tumult of the battle.
 
 ===Chinese===
-面神一声大喝，将谷卫向身后上方那面飘扬的狼族旗帜挥舞高举，高呼道："我所许之诺，今已践之！"他四下一看，只见同伴们战绩何等彪炳；盖因他面前此刻已是一整片地上空无一人伫立，犹如六月刈草人割后之草痕；再过去，便是那群黝暗人，进退踯躅，如高草之待刈。
+
+面神一声大喝，将谷卫向身后上方那面飘扬的狼族旗帜挥舞高举，高呼道：「我所许之诺，今已践之！」他四下一看，只见同伴们战绩何等彪炳；盖因他面前此刻已是一整片地上空无一人伫立，犹如六月刈草人割后之草痕；再过去，便是那群黝暗人，进退踯躅，如高草之待刈。
 
 不过一刻，敌人便朝面神及其同伙投掷起枪、刀、盾，以及一切可飞掷之物；一杆枪刺中其胸，却未刺入；一面凸心盾随之扣落其面，一枚弹弓铅丸又击中其头盔，他应声倒地；然他一跃复起，起身之际，听得近旁一声大喊、一声锐啸；看哪！其左手边是弓娥，手持利剑，手腕为箭矢擦伤，鲜血淋漓，颈间围着一块染血的白布；右手边则是林智擎着旗帜，口中高呼狼嚎；原来全队人马都已自山坡下来，立在他周围。
 
-其后片刻之间，他周遭那一片喧嚣竟平息下来，使他得以听见南路方向传来高亢欢腾的呼喊："堡镇与壮牛！堡谷与桥！堡谷与公牛！"紧接着是一声可怖的尖嘶，与一个宏亮的嗓音高喊："死，死，黝暗人皆死！"其后又是激烈的呐喊与一片大战的喧嚣。
+其后片刻之间，他周遭那一片喧嚣竟平息下来，使他得以听见南路方向传来高亢欢腾的呼喊：「堡镇与犍牛族！堡谷与桥族！堡谷与公牛族！」紧接着是一声可怖的尖嘶，与一个宏亮的嗓音高喊：「死，死，黝暗人皆死！」其后又是激烈的呐喊与一片大战的喧嚣。
 
 ===Original===
 Then Face-of-god shook Dale-warden in the air, and strode forward fiercely, but not speedily, and the whole company went foot for foot along with him; and as he went, would he or would he not, song came into his mouth, a song of the meadows of the Dale, even such as this:
@@ -9159,7 +9342,7 @@ Many saw that he was singing, but heard not the words of his mouth, for great wa
 
 ===Chinese===
 许多人见他唱歌，却听不清他口中之辞，盖因周遭喧嚣震耳。然他却听得见弓娥在他身畔大笑，高声呼道：
-"金鬃，心肝，你如今是真快活了；我也欢喜，虽说他们告诉我我已挂彩。——哎呀！当心，当心！"
+「金鬃，心肝，你如今是真快活了；我也欢喜，虽说他们告诉我我已挂彩。——哎呀！当心，当心！」
 
 ===Original===
 For indeed the Dusky Men, seeing the wall of steel rolling down on them, and cooped up by the houses, so that they scarce knew how to flee, turned in the face of death, the foremost of them, and rushed furiously on the array of the Woodlanders, and all those behind pressed on them like the big wave of the ebbing sea when the gust of the wind driveth it landward.
@@ -9169,9 +9352,10 @@ The Woodlanders met them, shouting out: “The Greenwood and the Wolf, the Green
 Now a felon leapt up and caught Gold-ring by the neck and drew him down, while another strove to smite his head off; but the stout carle drave a wood-knife into the side of the first felon, and drew it out speedily and smote the other, the smiter, in the face with the same knife, and therewith they all three rolled together on the earth amongst the feet of men. Even so did another felon by Bow-may, and dragged her down to the ground, and smote her with a long knife as she tumbled down; and this was a feat of theirs, for they were long-armed like apes.
 
 ===Chinese===
-盖因黝暗人见那钢铁之墙朝他们碾压而来，又被屋舍困住，几乎无路可逃，其最前之人遂在死地之前转身，狂怒地朝林中之民的阵列扑来，其后所有之人则如退潮时大风卷起、扑向岸上的大浪一般，层层压将上来。
 
-林中之民迎了上去，高呼："青林与狼！青林与狼！"然其阵虽寸步不退，阵亡者却不在少数；盖因黝暗人此时凶悍已极，砍也砍不动、刺也刺不透，除非将其立时斩杀或打得昏死；即便倒地，他们还要滚身扑向那些高大之敌，只要能杀一人、伤一人，死伤皆所不惜。是役，战林与林中之民十人、狼之民四人皆于此阵亡，然无一不是先已斩杀其敌而后倒下；每有一人倒下或身负重伤，便立有另一人补其位。
+盖因黝暗人见那钢铁之墙朝他们碾压而来，又被屋舍困住，几乎无路可逃，其最前之人遂在死地之前转身，狂怒地朝林中汉子的阵列扑来，其后所有之人则如退潮时大风卷起、扑向岸上的大浪一般，层层压将上来。
+
+林中汉子迎了上去，高呼：「青林与狼！青林与狼！」然其阵虽寸步不退，阵亡者却不在少数；盖因黝暗人此时凶悍已极，砍也砍不动、刺也刺不透，除非将其立时斩杀或打得昏死；即便倒地，他们还要滚身扑向那些高大之敌，只要能杀一人、伤一人，死伤皆所不惜。是役，战林与林中汉子十人、狼之民四人皆于此阵亡，然无一不是先已斩杀其敌而后倒下；每有一人倒下或身负重伤，便立有另一人补其位。
 
 忽有一恶徒跃起，一把扼住金环之颈、将他拽倒，另一人则挥刃欲斩其首；然那壮健的汉子将一柄猎刀捅入头一个恶徒之胁，迅速拔出，又以同一刀劈中那挥刀者——即第二人——之面，于是三人一齐滚作一团，倒在众人脚底之间。另有一恶徒亦对弓娥施此故技，将她拽倒在地，趁她跌倒之际以一柄长刀刺之；此乃彼辈所长之技，因其臂长如猿故也。
 
@@ -9179,19 +9363,22 @@ Now a felon leapt up and caught Gold-ring by the neck and drew him down, while a
 But as to this felon, Dale-warden’s edge split his skull, and Face-of-god gathered his might together and bestrode Bow-may, till he had hewed a space round about him with great two-handed strokes; and yet the blade brake not. Then he caught up Bow-may from the earth, and the felon’s knife had not pierced her hauberk, but she was astonied, and might not stand upon her feet; and Face-of-god turned aside a little with her, and half bore her, half thrust her through the throng to the rearward of his folk, and left her there with two carlines of the Wolf who followed the host for leechcraft’s sake, and then turned back shouting: “For the Face, for the Face!” and there followed him back to the battle, a band of those who were fresh as yet, and their blades unbloodied, the young men of the Woodlands.
 
 ===Chinese===
-至于这一恶徒，谷卫之锋已将其头颅劈作两半；面神攒足气力，跨立于弓娥之上，以大开大合的双手猛斫，在身周硬生生斫出一方空地；而剑刃竟不断折。他便将弓娥自地上抱起，那恶徒之刀并未刺透其锁子甲，然她已惊骇昏沉，双足不能自立；面神略略带她偏开几步，半搀半推穿过人群，将她送至本阵之后，托付于两名狼族老妇——此二妇随军专为施治医术——随即转身高呼："为面神！为面神！"又随他杀回战阵的，是一队尚未疲倦、刀上犹未见血的人马——林中之民中的少年郎。
+
+至于这一恶徒，谷卫之锋已将其头颅劈作两半；面神攒足气力，跨立于弓娥之上，以大开大合的双手猛斫，在身周硬生生斫出一方空地；而剑刃竟不断折。他便将弓娥自地上抱起，那恶徒之刀并未刺透其锁子甲，然她已惊骇昏沉，双足不能自立；面神略略带她偏开几步，半搀半推穿过人群，将她送至本阵之后，托付于两名狼族老妇——此二妇随军专为施治医术——随即转身高呼：「为面神！为面神！」又随他杀回战阵的，是一队尚未疲倦、刀上犹未见血的人马——林中汉子中的少年郎。
 
 ===Original===
 The wearier fighters made way for them as they came on shouting, and Face-of-god was ahead of them all, and leapt at the foemen as a man unwearied and striking his first stroke, so wondrous hale he was; and they drave a wedge amidst of the Dusky Men, and then turned about and stood back to back hewing at all that drifted on them. But as Face-of-god cleared a space about him, lo! almost within reach of his sword-point up rose a grim shape from the earth, tall, grey-haired, and bloody-faced, who uttered the Wolf-whoop from amidst the terror of his visage, and turned and swung round his head an axe of the Dusky Men, and fell to smiting them with their own weapon. The Dusky Men shrieked in answer to his whoop, and all shrunk from him and Face-of-god; but a cry of joy went up from the kindred, for they knew Gold-ring, whom they had deemed had been slain. So they all pressed on together, smiting down the foe before them, and the Dusky Men, some turned their backs and drave those behind them, till they too turned and were strained through the passages and courts of the houses, and some were overthrown and trodden down as they strove to hold face to the Woodlanders, and some were hewn down where they stood; but the whole throng of those that were on their feet drifted toward the Marketplace, the Woodlanders following them ever with point and edge, till betwixt the bent and the houses no foeman stood up against them.
 
 ===Chinese===
-疲乏的战卒让出一条路来，让这些呐喊而至的生力军通过；面神冲在最前，向敌人扑去，浑如一个毫不疲倦、正发第一击之人，其气力之盛，实属罕见；他们如一柄楔子直插入黝暗人之中，旋即回身，背靠背斫杀一切涌向他们之敌。正当面神在身周清出一方空地之际，看哪！几近其剑锋所及之处，一个狰狞的身形自地上立起——高大、苍发、满面血污——自其可怖的面容之中迸出一声狼嚎，随即转身，将一柄黝暗人之斧抡过头顶，以其人之兵刃反斫其人。黝暗人以尖啸回应其嚎，尽皆畏缩，不敢近他与面神；然族众之中却迸出一阵欢呼——盖因他们认出了金环，本已以为他阵亡。于是众人一齐压上，将身前之敌斫倒；黝暗人中，有的转身便逃，反撞上身后之人，逼得后者亦转，于是被挤压穿过屋舍之间的夹道与院落；有的为维持面向林中之民，被掀翻踏倒；有的则当场被斫倒；然凡双足尚立之人，整群皆向市集方向漂去，林中之民以枪尖刀锋一路追杀，直至山坡与屋舍之间再无一敌挺立相抗。
+
+疲乏的战卒让出一条路来，让这些呐喊而至的生力军通过；面神冲在最前，向敌人扑去，浑如一个毫不疲倦、正发第一击之人，其气力之盛，实属罕见；他们如一柄楔子直插入黝暗人之中，旋即回身，背靠背斫杀一切涌向他们之敌。正当面神在身周清出一方空地之际，看哪！几近其剑锋所及之处，一个狰狞的身形自地上立起——高大、苍发、满面血污——自其可怖的面容之中迸出一声狼嚎，随即转身，将一柄黝暗人之斧抡过头顶，以其人之兵刃反斫其人。黝暗人以尖啸回应其嚎，尽皆畏缩，不敢近他与面神；然族众之中却迸出一阵欢呼——盖因他们认出了金环，本已以为他阵亡。于是众人一齐压上，将身前之敌斫倒；黝暗人中，有的转身便逃，反撞上身后之人，逼得后者亦转，于是被挤压穿过屋舍之间的夹道与院落；有的为维持面向林中汉子，被掀翻踏倒；有的则当场被斫倒；然凡双足尚立之人，整群皆向市集方向漂去，林中汉子以枪尖刀锋一路追杀，直至山坡与屋舍之间再无一敌挺立相抗。
 
 ===Original===
 Then they stood together, and raised the whoop of victory, and blew their horns long and loud in token of their joy, and the Woodland men lifted up their voices and sang:
 
 ===Chinese===
-众人遂并肩而立，扬起胜利之嚎，将号角吹得又长又响，以示其喜；林中之民遂纵声而歌：
+
+众人遂并肩而立，扬起胜利之嚎，将号角吹得又长又响，以示其喜；林中汉子遂纵声而歌：
 
 ===Original===
 > Now far, far aloof
@@ -9295,7 +9482,8 @@ So he turned and looked on the road to the east of him, where had been the battl
 Then he cast his eyes on the road that entered the Marketstead from the north, and he saw thereon many men gathered; and he wotted not what they were; for though there were weapons amongst them, yet were they not all weaponed, as far as he could see.
 
 ===Chinese===
-众人如此唱罢；面神（Face-of-god）却陪着红狼（Red-wolf）——红狼伤得不轻，却未伤及要害——将他领回山坡断口正下方之处；在那里，他看见弓娥（Bow-may）正由几名妇人家照看着伤。他走近时，弓娥自一张苍白的脸上向他微笑，他也温颜看她一眼，却不能在那里逗留，因他脚下心急如焚。他将红狼交与妇人家照料，自个儿匆匆攀上山坡，待觉着已攀得够高，便四下眺望；自弓娥向黝暗人（the Dusky Men）射出第一箭以来，已过了小半个时辰。
+
+众人如此唱罢；面神（Face-of-god）却陪着红狼（Red-wolf）——红狼伤得不轻，却未伤及要害——将他领回山坡断口正下方之处；在那里，他看见弓娥（Bow-may）正由几名妇人家照看着伤。他走近时，弓娥自一张苍白的脸上向他微笑，他也温颜看她一眼，却不能在那里逗留，因他脚下心急如焚。他将红狼交与妇人家照料，自个儿匆匆攀上山坡，待觉着已攀得够高，便四下眺望；自弓娥向黝暗人（the Dusky Men）射出第一箭以来，已过了大半个小时。
 
 他俯瞰集市坪（the Marketstead），只见议事堂（the Mote-house）近旁，黝暗人正重整队形，略见齐整；他们已不再向南面山坡涌去，而是围着祭坛站立，像在等候什么；他看得分明，他们的弓箭较先前为多，多半都拿着弓。虽说南面山坡诸战中已毙敌甚众，然这集市坪之中仍可说是黑压压挤满了他们，盖因倒下之处又有旁人补上。
 
@@ -9315,13 +9503,13 @@ For as he spoke came a great noise of horns, and Bow-may said: “What horn is t
 He stayed not, but shouted aloud: “For the Face, for the Face! Now will we fall upon their backs!”
 
 ===Chinese===
-他正左顾右盼、自觉再不可耽搁，须进入眼前那些屋宇的庭院、由此杀入集市坪——忽然！议事堂近旁那一群黝暗武士骚然有变：祭坛四周原本齐整的队伍，齐齐向西路移去，喧嚷纷乱、怒声猛厉。面神不再迟疑，当即奔下山坡，至断口处迎面遇见弓娥挺身而立、手执长剑；他掠过之际，她便与他合为一处，问道：“金鬃（Gold-mane），如今又有何新消息？”
+他正左顾右盼、自觉再不可耽搁，须进入眼前那些屋宇的庭院、由此杀入集市坪——忽然！议事堂近旁那一群黝暗武士骚然有变：祭坛四周原本齐整的队伍，齐齐向西路移去，喧嚷纷乱、怒声猛厉。面神不再迟疑，当即奔下山坡，至断口处迎面遇见弓娥挺身而立、手执长剑；他掠过之际，她便与他合为一处，问道：「金鬃（Gold-mane），如今又有何新消息？」
 
-“战事之讯！”他呼道，“得胜之讯！民强已然杀到，黝暗人正急急迎上去。听啊，听啊！”
+「战事之讯！」他呼道，「得胜之讯！民强已然杀到，黝暗人正急急迎上去。听啊，听啊！」
 
-原来正说话间，传来一片号角之声，弓娥问道：“那是何处的号角在响？”
+原来正说话间，传来一片号角之声，弓娥问道：「那是何处的号角在响？」
 
-他并不停步，只高声呼喝：“为了面旗！为了面旗！我们如今要从他们背后掩杀！”
+他并不停步，只高声呼喝：「为了面旗！为了面旗！我们如今要从他们背后掩杀！」
 
 ===Original===
 Therewith was he come to his company, and he cried out to them: “Heard ye the horn, heard ye the horn? Now follow me into the Marketplace; much is yet to do!”
@@ -9331,9 +9519,10 @@ Even therewith came the sound of other horns, and all men were silent a moment, 
 But Face-of-god waved his sword aloft and set on at once, and they followed and gat them through the courts of the houses and their passages into the Marketplace. There they found more room than they looked to find; for the foemen had drawn away on the left hand toward the battle of Folk-might, and on the right hand toward the battle of the Steer; and great was the noise and cry that came thence.
 
 ===Chinese===
-说话间他已奔回自己那一队人马之中，向他们高呼：“你们可曾听见号角，可曾听见号角？如今随我杀入集市，尚有许多事要做！”
 
-正在此际，又传来旁的号角之声，众人一时默然，继而齐声欢呼——盖因林中之民（the Woodlanders）听出那是牧羊之民（the Shepherds）自东路杀到的号角。
+说话间他已奔回自己那一队人马之中，向他们高呼：「你们可曾听见号角，可曾听见号角？如今随我杀入集市，尚有许多事要做！」
+
+正在此际，又传来旁的号角之声，众人一时默然，继而齐声欢呼——盖因林中汉子（the Woodlanders）听出那是牧羊之民（the Shepherds）自东路杀到的号角。
 
 面神却已将剑高高挥起，当即杀出，众人紧随其后，穿过那些屋宇的庭院与夹道，杀入集市。到了那里，他们发觉比预想宽敞得多；因敌人已向左趋去应对民强那一路的战事，向右趋去应对犍牛族的战事；自那两处传来的喊杀之声甚是鼎沸。
 
@@ -9353,9 +9542,10 @@ Therefore, scant had he been pondering these things in his mind for a minute ere
 Therewith hung a star of sunlight on his sword as he raised it aloft, and the Wolf-whoop rang out terribly in the Marketplace, for now had the Woodlanders also learned it, and the hearts of the foemen sank as they heard the might and the mass thereof. Then the battle of the Woodlanders swept round and fell upon the flank of them who were besetting the kindreds, as an iron bar smiteth the soft fir-wood; and they of the kindreds heard their cry, but faintly and confusedly, so great was the turmoil of battle about them.
 
 ===Chinese===
-因此，他在心头将此事盘算了不到片刻，便高声呼喝：“吹起号角，吹起来！旗帜向前，众位勇士随我来！去援救犍牛族、桥族、公牛族；他们已深深杀入黝暗人丛中，想必正吃紧。听那围攻他们之人所发的喧声多盛！上啊，上啊！”
 
-他举剑过顶之际，剑上一簇日光犹如明星高悬；狼嗥（the Wolf-whoop）之声在集市中惊天动地地响起——盖因林中之民如今也已学会此声——敌人闻其浩大雄沉之声势，无不胆落。于是林中之民这一阵横扫而回，直扑围困诸族之敌的侧翼，一如铁杖横扫松软杉木；诸族人等虽听见了他们的呐喊，却听得不甚分明、隐隐约约，只因身遭战事正混乱得厉害。
+因此，他在心头将此事盘算了不到片刻，便高声呼喝：「吹起号角，吹起来！旗帜向前，众位勇士随我来！去援救犍牛族、桥族、公牛族；他们已深深杀入黝暗人丛中，想必正吃紧。听那围攻他们之人所发的喧声多盛！上啊，上啊！」
+
+他举剑过顶之际，剑上一簇日光犹如明星高悬；狼嗥（the Wolf-whoop）之声在集市中惊天动地地响起——盖因林中汉子如今也已学会此声——敌人闻其浩大雄沉之声势，无不胆落。于是林中汉子这一阵横扫而回，直扑围困诸族之敌的侧翼，一如铁杖横扫松软杉木；诸族人等虽听见了他们的呐喊，却听得不甚分明、隐隐约约，只因身遭战事正混乱得厉害。
 
 ===Original===
 Now once more was Bow-may by the side of Face-of-god; and if she had not the might of the mightiest, yet had she the deftness of the deftest. And now was she calm and cool, shielding herself with a copper-bossed target, and driving home the point of her sharp sword; white was her face, and her eyes glittered amidst it, and she seemed to men like to those on whose heads the Warrior hath laid the Holy Bread.
@@ -9375,7 +9565,8 @@ Face-of-god fought wisely and coldly now, and looked more to warding his friends
 Even so wisely fought the whole band of the Woodlanders and the Wolves, who got within smiting space of the foe; for they had no will to cast away their lives when assured victory was so nigh to them. Sooth to say, the handplay was not so hard to them as it had been betwixt the bent and the houses; for the Dusky Men were intent on dealing with the men of the kindreds from the southern road, who stood war-wearied before them; and they were hewing and casting at them, and baying and yelling like dogs; and though they turned about to meet the storm of the Woodlanders, yet their hearts failed them withal, and they strove to edge away from betwixt those two fearful scythes of war, fighting as men fleeing, not as men in onset. But still the Woodlanders and the Wolves came on, hewing and thrusting, smiting down the foemen in heaps, till the Dusky Throng grew thin, and the staves of the Dalesmen and their bright banners in the morning sun were clear to see, and at last their very faces, kindly and familiar, worn and strained with the stress of battle, or laughing wildly, or pale with the fury of the fight. Then rose up to the heavens the blended shout of the Woodlanders and the Dalesmen, and now there was nought of foemen betwixt them save the dead and the wounded.
 
 ===Chinese===
-凡进入杀得到敌人之距的林中之民与狼族众人，人人皆这般沉稳应战；因既见胜券近在眼前、确凿可握，谁也不肯白白送了性命。实话实说，这场肉搏远不似山坡与屋宇之间那般吃力；盖因黝暗人一心要对付自南路而来的诸族人马——那些立于他们面前、久战疲惫的战士；他们正朝其乱砍乱掷，如群犬般狂吠嗥叫；虽则他们转身应付林中之民这阵风暴，心中却已先自气馁，只图从那两扇可畏的战争之镰之间脱身，其战法有如逃命之卒，而非冲锋之师。然而林中之民与狼族众人仍步步推进，砍的砍、刺的刺，将敌人一堆堆砍倒，直杀得黝暗人丛渐渐稀薄，谷民（the Dalesmen）的枪杆和他们在朝阳下鲜明的旗帜渐渐看得清了，末了连他们的面庞也看得清了——那些和蔼熟稔的面庞，因战事紧张而疲惫紧绷，或狂笑不止，或因厮杀之怒而苍白。于是林中之民与谷民汇成一片呐喊，直冲云霄，此刻两者之间再无一个活着的敌人，唯余死者和伤者。
+
+凡进入杀得到敌人之距的林中汉子与狼族众人，人人皆这般沉稳应战；因既见胜券近在眼前、确凿可握，谁也不肯白白送了性命。实话实说，这场肉搏远不似山坡与屋宇之间那般吃力；盖因黝暗人一心要对付自南路而来的诸族人马——那些立于他们面前、久战疲惫的战士；他们正朝其乱砍乱掷，如群犬般狂吠嗥叫；虽则他们转身应付林中汉子这阵风暴，心中却已先自气馁，只图从那两扇可畏的战争之镰之间脱身，其战法有如逃命之卒，而非冲锋之师。然而林中汉子与狼族众人仍步步推进，砍的砍、刺的刺，将敌人一堆堆砍倒，直杀得黝暗人丛渐渐稀薄，谷民（the Dalesmen）的枪杆和他们在朝阳下鲜明的旗帜渐渐看得清了，末了连他们的面庞也看得清了——那些和蔼熟稔的面庞，因战事紧张而疲惫紧绷，或狂笑不止，或因厮杀之怒而苍白。于是林中汉子与谷民汇成一片呐喊，直冲云霄，此刻两者之间再无一个活着的敌人，唯余死者和伤者。
 
 ===Original===
 Then Face-of-god thrust his sword into its sheath all bloody as it was, and strode over the dead men to where Hall-ward stood under the banner of the Steer, and cast his arms about the old carle, and kissed him for joy of the victory. But Hall-ward thrust him aback and looked him in the face, and his cheeks were pale and his lips clenched, and his eyes haggard and staring, and he said in a harsh voice:
@@ -9387,15 +9578,15 @@ Then grew Face-of-god as pale as a linen sleeve, and all the newcomers groaned a
 ===Chinese===
 于是面神将那柄血迹未干的剑推回鞘中，大步踏过尸首，走到犍牛旗下厅卫（Hall-ward）所立之处，伸臂抱住这位老汉，为得胜之喜而吻他。厅卫却一把将他推开，直视他的脸——只见老汉双颊苍白、双唇紧咬，双目失神瞪视——以沙哑之声说道：
 
-“小哥啊，她没了！我亲眼看着她倒下的。新娘没了，你那誓约相许的未婚之人没了。死啊，黝暗人统统去死罢！”
+「小哥啊，她没了！我亲眼看着她倒下的。新娘没了，你那誓约相许的未婚之人没了。死啊，黝暗人统统去死罢！」
 
-面神登时白得如一只麻布袖子，新来众人也都一片哀号惊呼。却有一个在旁之人说道：“不，不，没到那般地步；她受了伤，且伤得不轻；可她还活着。”
+面神登时白得如一只麻布袖子，新来众人也都一片哀号惊呼。却有一个在旁之人说道：「不，不，没到那般地步；她受了伤，且伤得不轻；可她还活着。」
 
 ===Original===
 Face-of-god heard him not. He forgot Dale-warden lying in his sheath, and he saw that the last speaker had a great wood-axe broad and heavy in his hand, so he cried: “Man, man, thine axe!” and snatched it from him, and turned about to the foe again, and thrust through the ranks, suffering none to stay him till all his friends were behind and all his foes before him. And as he burst forth from the ranks waving his axe aloft, bareheaded now, his yellow hair flying abroad, his mouth crying out, “Death, death, death to the Dusky Men!” fear of him smote their hearts, and they howled and fled before him as they might; for they said that the Dalesmen had prayed their Gods into the battle. But not so fast could they flee but he was presently amidst them, smiting down all about him, and they so terror-stricken that scarce might they raise a hand against him. All that blended host followed him mad with wrath and victory, and as they pressed on, they heard behind them the horns and war-cries of the Shepherds falling on from the east. Nought they heeded that now, but drave on a fearful storm of war, and terrible was the slaughter of the Felons.
 
 ===Chinese===
-面神却没听见他这话。他全然忘了还卧在鞘中的谷卫（Dale-warden），只见方才说话之人手里有一柄又宽又重的伐木大斧，便叫道：“汉子，汉子，你的斧头！”一把夺了过来，复又转身朝向敌人，直透阵中，任谁也拦他不住，直至所有同伴都落到他身后、所有敌人都在他前头。当他挥斧高举、自阵中一跃而出之时——此刻已光着头，一头黄发四散飞扬，口中高呼“死罢，死罢，黝暗人统统去死罢！”——对他的恐惧直击敌心，他们嗥叫着，拼尽全力在他前头四散逃命；因他们都说，谷民已将他们的神祇祈入了战阵。然而他们逃得再快，也快不过他转眼杀入其中，前后左右一路砍倒，而敌人惊怖万分，几乎连一只手也举不起来还击。那一整支混成的大军随他而进，人人被愤怒与胜利激得如狂；他们向前压上之际，听见背后传来牧羊之民自东面杀到的号角与战吼。此刻他们全然顾不上这些了，只管推进一场可畏的战争风暴，恶徒们被屠戮之惨，直是骇人。
+面神却没听见他这话。他全然忘了还卧在鞘中的谷卫（Dale-warden），只见方才说话之人手里有一柄又宽又重的伐木大斧，便叫道：「汉子，汉子，你的斧头！」一把夺了过来，复又转身朝向敌人，直透阵中，任谁也拦他不住，直至所有同伴都落到他身后、所有敌人都在他前头。当他挥斧高举、自阵中一跃而出之时——此刻已光着头，一头黄发四散飞扬，口中高呼「死罢，死罢，黝暗人统统去死罢！」——对他的恐惧直击敌心，他们嗥叫着，拼尽全力在他前头四散逃命；因他们都说，谷民已将他们的神祇祈入了战阵。然而他们逃得再快，也快不过他转眼杀入其中，前后左右一路砍倒，而敌人惊怖万分，几乎连一只手也举不起来还击。那一整支混成的大军随他而进，人人被愤怒与胜利激得如狂；他们向前压上之际，听见背后传来牧羊之民自东面杀到的号角与战吼。此刻他们全然顾不上这些了，只管推进一场可畏的战争风暴，恶徒们被屠戮之惨，直是骇人。
 
 ===Original===
 It was but a few minutes ere they had driven them up against that great stack of faggots that had been dight for the burnt-offering of men, and many of the felons had mounted up on to it, and now in their anguish of fear were shooting arrows and casting spears on all about them, heeding little if they were friend or foe. Now were the men of the kindreds at point to climb this twiggen burg; but by this time the fury of Face-of-god had run clear, and he knew where he was and what he was doing; so he stayed his folk, and cried out to them: “Forbear, climb not! let the torch help the sword!” And therewith he looked about and saw the fire-pot which had been set down there for the kindling of the balefire, and the coals were yet red in it; so he snatched up a dry brand and lighted it thereat, and so did divers others, and they thrust them among the faggots, and the fire caught at once, and the tongues of flame began to leap from faggot to faggot till all was in a light low; for the wood had been laid for that very end, and smeared with grease and oil so that the burning to the god might be speedy.
@@ -9403,7 +9594,7 @@ It was but a few minutes ere they had driven them up against that great stack of
 But the fierceness of the kindreds heeded not the fire, nor overmuch the men who leapt down from the stack before it, but they left all behind them, faring straight toward the western outgate from the Marketstead; and Face-of-god still led them on; though by now he was wholly come to his right mind again, albeit the burden of sorrow yet lay heavy on his heart. He had broken his axe, and had once more drawn Dale-warden from his sheath, and many felt his point and edge.
 
 ===Chinese===
-不过几分钟，他们便将敌人逼到那一大堆原为焚烧活人祭品而备的柴堆跟前，许多恶徒已爬上柴堆，此刻在恐惧的痛楚里向四面八方乱箭齐发、乱枪齐掷，全然不顾是友是敌。诸族之人正欲攀爬这座枝条垒成的山堡（twiggen burg）；然此时面神的怒火已烧得清明，他清楚自己在何处、所为何事；于是他制止部下，向他们高呼：“住手，莫爬！让火把来助剑一臂之力！”随即四下张望，看见那边放着一个原为点燃祭火而设的火盆，盆中炭火尚红；他便抓起一根干柴就其引燃，旁人也有几个照做，他们一同将火把捅入柴堆，火势立时蔓延，火舌自一捆柴跳到另一捆柴，直至整堆化作一片低伏的光焰；盖因这些木柴本就是为此而堆，又涂满油脂膏油，好叫献给神的火燃得迅捷。
+不过几分钟，他们便将敌人逼到那一大堆原为焚烧活人祭品而备的柴堆跟前，许多恶徒已爬上柴堆，此刻在恐惧的痛楚里向四面八方乱箭齐发、乱枪齐掷，全然不顾是友是敌。诸族之人正欲攀爬这座枝条垒成的山堡（twiggen burg）；然此时面神的怒火已烧得清明，他清楚自己在何处、所为何事；于是他制止部下，向他们高呼：「住手，莫爬！让火把来助剑一臂之力！」随即四下张望，看见那边放着一个原为点燃祭火而设的火盆，盆中炭火尚红；他便抓起一根干柴就其引燃，旁人也有几个照做，他们一同将火把捅入柴堆，火势立时蔓延，火舌自一捆柴跳到另一捆柴，直至整堆化作一片低伏的光焰；盖因这些木柴本就是为此而堆，又涂满油脂膏油，好叫献给神的火燃得迅捷。
 
 然诸族的猛勇既不顾那火，也不甚理会那些趁火自柴堆跳下之人，他们把一切抛在身后，径直奔向集市坪的西出口；面神仍旧率众而进；虽则此刻他已完全恢复清明，只是悲哀的重担依旧沉沉压在心头。他那柄斧头已经折断，他便再度自鞘中拔出谷卫，许多人尝过它的锋尖与利刃。
 
@@ -9425,9 +9616,10 @@ But presently the space betwixt the Woodlanders and the men of the Face was clea
 There then stood these victorious men facing one another, and the banner-bearers on either side came through the throng, and brought the banners together between the two hosts; and the Wolf kissed the Face, and the Sickle and the Vine met the Steer and the Bridge and the Bull: but the Shepherds were yet chasing the fleers.
 
 ===Chinese===
-然而战首遣人传令与绿堡之犬（Hound-under-Greenbury），命他率领牧羊之民去追杀黝暗人——此刻黝暗人已尽数朝集市的北出口逃去。不过他记起众人尚未杀入集市坪之前、他在北面那条路上所见的那一群人，心想必经此路也照样有死亡等着敌人，纵使诸族之人饶过他们。
 
-然转眼之间，林中之民与面族之众之间的空地便空无一人——除了死者——友朋得以彼此相见；只见面族的武士们红光满面、含笑而喜，盖因这一仗对他们而言甚是轻易，阵亡者寥寥；因那些出集市坪来攻他们的黝暗人，身后本有退路可逃，在面族的掷矛与剑士的冲锋之前，早早便已转身败走了。
+然而战首遣人传令与绿堡下之猎犬（Hound-under-Greenbury），命他率领牧羊之民去追杀黝暗人——此刻黝暗人已尽数朝集市的北出口逃去。不过他记起众人尚未杀入集市坪之前、他在北面那条路上所见的那一群人，心想必经此路也照样有死亡等着敌人，纵使诸族之人饶过他们。
+
+然转眼之间，林中汉子与面族之众之间的空地便空无一人——除了死者——友朋得以彼此相见；只见面族的武士们红光满面、含笑而喜，盖因这一仗对他们而言甚是轻易，阵亡者寥寥；因那些出集市坪来攻他们的黝暗人，身后本有退路可逃，在面族的掷矛与剑士的冲锋之前，早早便已转身败走了。
 
 于是这些得胜之人相对而立，两边的掌旗手自人丛中走出，将旗帜聚于两军之间；狼旗吻过面旗，镰旗与葡藤旗与犍牛旗、桥旗、公牛旗相会：只是牧羊之民尚在追杀逃敌。
 
@@ -9447,7 +9639,7 @@ Then was it to him as when he met her first in Shadowy Vale, and he thought of l
 
 随后他又吻过兄弟与石面，又握住民强的手，正要和他说句什么——忽地面族的阵势一分，哎呀！日光披着她明亮的战甲，腰间佩着剑，安然无恙、纤尘不染。
 
-此刻于他便如初见她在幽谷（Shadowy Vale）之时，心中除她之外再无别念；她却轻盈地走到他跟前，在整支大军之前毫无愧色地吻在他唇上，他伸出披甲的双臂将她抱住，狂喜之中许多事都忘了，连下一步当做什么也忘了——虽说就在这一刻，自集市坪北出口又传来一阵尖嘶惨呼的鼎沸喧声：身后那座熊熊燃烧的柴堆，向空中腾起一道摇曳的大火，与那美好一日里明亮的太阳争辉——此刻已近正午。然而他还没从日光脸上把脸移开，记忆便涌上心头，一阵剧痛直刺入心——因他听见民强说道：“堡镇（Burgstead）的盾娥（Shield-may）在哪里？新娘在哪里？”
+此刻于他便如初见她在幽谷（Shadowy Vale）之时，心中除她之外再无别念；她却轻盈地走到他跟前，在整支大军之前毫无愧色地吻在他唇上，他伸出披甲的双臂将她抱住，狂喜之中许多事都忘了，连下一步当做什么也忘了——虽说就在这一刻，自集市坪北出口又传来一阵尖嘶惨呼的鼎沸喧声：身后那座熊熊燃烧的柴堆，向空中腾起一道摇曳的大火，与那美好一日里明亮的太阳争辉——此刻已近正午。然而他还没从日光脸上把脸移开，记忆便涌上心头，一阵剧痛直刺入心——因他听见民强说道：「堡镇（Burgstead）的盾娥（Shield-may）在哪里？新娘在哪里？」
 
 ===Original===
 And Face-of-god said under his breath: “She is dead, she is dead!” And then he stared out straight before him and waited till someone else should say it aloud. But Bow-may stepped forward and said: “Chief of the Wolf, be of good cheer; our kinswoman is hurt, but not deadly.”
@@ -9463,17 +9655,17 @@ Folk-might stared into the ranks of men before him, but said nothing. Said the A
 Then came a voice from Folk-might which said: “Now were it best to send good men and deft in arms, and who know Silverdale, from house to house, to search for foemen who may be lurking there.”
 
 ===Chinese===
-面神低声说道：“她没了，她没了！”随即他便直直瞪着前方，等旁人把它大声说出来。弓娥却上前一步道：“狼族之长，且放宽心；我们这位族姊受了伤，却不致命。”
+面神低声说道：「她没了，她没了！」随即他便直直瞪着前方，等旁人把它大声说出来。弓娥却上前一步道：「狼族之长，且放宽心；我们这位族姊受了伤，却不致命。」
 
-长老面色一变，说道：“你可曾亲眼见过她，弓娥？”
+长老面色一变，说道：「你可曾亲眼见过她，弓娥？」
 
-“不曾，”她道，“我怎能离开战阵？是见过她的人告诉我的。”
+「不曾，」她道，「我怎能离开战阵？是见过她的人告诉我的。」
 
-民强直瞪着面前的人阵，却一言不发。长老又问：“可有人好好照料她？”
+民强直瞪着面前的人阵，却一言不发。长老又问：「可有人好好照料她？」
 
-“正是，当然，”弓娥道，“因她如今在朋友中间，我们背后已无一个敌人。”
+「正是，当然，」弓娥道，「因她如今在朋友中间，我们背后已无一个敌人。」
 
-随后传来民强的声音，说道：“如今最好派些又善战又精通兵刃、又熟识银谷（Silverdale）的好手，挨家挨户去搜索可能潜伏其中的敌人。”
+随后传来民强的声音，说道：「如今最好派些又善战又精通兵刃、又熟识银谷（Silverdale）的好手，挨家挨户去搜索可能潜伏其中的敌人。」
 
 ===Original===
 The Alderman looked kindly and sadly on him and said:
@@ -9485,7 +9677,7 @@ They bade him go: so he sheathed his sword, and went through the press with two 
 ===Chinese===
 长老慈和而悲伤地望着他，说道：
 
-“石面兄弟，还有我的儿子厅面，战事的重头如今已过，我在你们中间不过是个寻常之人；故而若蒙见允，我要去看看我们这位可怜的同族女子，宽慰宽慰她。”
+「石面兄弟，还有我的儿子厅面，战事的重头如今已过，我在你们中间不过是个寻常之人；故而若蒙见允，我要去看看我们这位可怜的同族女子，宽慰宽慰她。」
 
 他们让他去：于是他将剑推入鞘中，带着两名犍牛族的人穿过人群，朝南路而去；盖因新娘已被抬进集市拐角附近的一所房子里。
 
@@ -9505,13 +9697,13 @@ Said Folk-might: “Let it be Wood-wise then.”
 But Bow-may said: “Wood-wise is even now hurt in the leg by a wounded felon, and may not go afoot.”
 
 ===Chinese===
-“我们必须逐屋搜索那些潜伏的恶徒，否则还要有许多人遭毒手。让林恶（Wood-wicked）即刻带领一队人，挨家挨户搜过去。”
+「我们必须逐屋搜索那些潜伏的恶徒，否则还要有许多人遭毒手。让林恶（Wood-wicked）即刻带领一队人，挨家挨户搜过去。」
 
-便有一个狼族的名叫硬握（Hardgrip）的汉子说道：“林恶已在山坡与屋宇之间阵亡了。”
+便有一个狼族的名叫硬握（Hardgrip）的汉子说道：「林恶已在山坡与屋宇之间阵亡了。」
 
-民强道：“那就让林智去罢。”
+民强道：「那就让林智去罢。」
 
-弓娥却道：“林智此刻恰好被一个受伤的恶徒伤了腿，走不得路了。”
+弓娥却道：「林智此刻恰好被一个受伤的恶徒伤了腿，走不得路了。」
 
 ===Original===
 Then said Folk-might: “Is Crow the Shaft-speeder anigh?”
@@ -9523,11 +9715,12 @@ Said Folk-might: “Kinsman Crow, do thou take two score and ten of doughty men 
 So Crow fell to getting his band together, and presently departed with them on his errand.
 
 ===Chinese===
-民强便道：“飞矢克劳（Crow the Shaft-speeder）可在近旁？”
 
-“在，我在这儿，”一个年约五十的高大汉子说道，自狼族众人所立的阵列中走出。
+民强便道：「疾箭者克劳（Crow the Shaft-speeder）可在近旁？」
 
-民强道：“克劳兄弟，你带五十个好汉——要那些不甚莽撞的——去搜遍集市周围的每一所房子；若遇上哪所房子据守得厉害，便差人去议事堂报信，我们即刻便在那里，会发兵来助你。你们撞见的恶徒，一律格杀；但若在屋中见有那些瑟缩惊恐的可怜百姓，当尽你们所能宽慰他们，告诉他们：如今得生了。”
+「在，我在这儿，」一个年约五十的高大汉子说道，自狼族众人所立的阵列中走出。
+
+民强道：「克劳兄弟，你带五十个好汉——要那些不甚莽撞的——去搜遍集市周围的每一所房子；若遇上哪所房子据守得厉害，便差人去议事堂报信，我们即刻便在那里，会发兵来助你。你们撞见的恶徒，一律格杀；但若在屋中见有那些瑟缩惊恐的可怜百姓，当尽你们所能宽慰他们，告诉他们：如今得生了。」
 
 于是克劳（Crow）着手收拢自己的人马，不多时便带他们去办事了。
 
@@ -9553,13 +9746,13 @@ And he lifted up his sword, and Face-of-god cried out in a loud voice: “Forwar
 ===Chinese===
 他于是扬起脸来，一手按在民强肩上，朗声说道：
 
-"诸位宗亲，若由我们这位兄弟传令诸旗进狼之议事堂，令全军于该堂前列阵待命，等候追击来敌之我众到此会合，便甚妥当；因我见那些追兵如今已成大群，反比我等此处宗族之人更多。"
+「诸位宗亲，若由我们这位兄弟传令诸旗进狼之议事堂，令全军于该堂前列阵待命，等候追击来敌之我众到此会合，便甚妥当；因我见那些追兵如今已成大群，反比我等此处宗族之人更多。」
 
 民强遂以亲切之目视之，说道：
 
-"兄弟说得是；便如此办吧！"
+「兄弟说得是；便如此办吧！」
 
-他举起剑来，面神朗声高呼："旗帜前行！号角齐鸣！我军奏凯而进！"
+他举起剑来，面神朗声高呼：「旗帜前行！号角齐鸣！我军奏凯而进！」
 
 ===Original===
 So the Host drew its ranks together in good order, and they all set forward, and old Stone-face took the Sun-beam by the hand and led on behind Folk-might and the War-leader. But when they came to the Hall, then saw they how the steps that led up to the door were high and double, going up from each side without any railing or fool-guard; and crowding the stairs and the platform thereof was a band of the Dusky Men, as many as could stand thereon, who shot arrows at the host of the kindreds, howling like dogs, and chattering like apes; and arrows and spears came from the windows of the Hall; yea, and on the very roof a score of these felons were riding the ridge and mocking like the trolls of old days.
@@ -9575,7 +9768,7 @@ Now when they saw this they stayed a while, and men shielded them against the sh
 ===Chinese===
 众既见此，停步不前，举起盾牌遮挡箭矢；众首领聚于大军之前，民强开言；其面极为苍白严厉；盖此时他已得暇思及新娘之遭际，一腔怒火与无助之悲充满其心。遂说道：
 
-"兄弟们，此事当由我来料理；我眼前所见，正是通向我族议事堂之阶，而今我欲坐于我父祖所坐之处——彼时谷中尚是太平，一如明日必将再归太平。故此我必登此阶，无人可挡；在我未入厅堂之前，军中任何人不得随我同上，除非我中途倒毙；尔等且伫立旁观。"
+「兄弟们，此事当由我来料理；我眼前所见，正是通向我族议事堂之阶，而今我欲坐于我父祖所坐之处——彼时谷中尚是太平，一如明日必将再归太平。故此我必登此阶，无人可挡；在我未入厅堂之前，军中任何人不得随我同上，除非我中途倒毙；尔等且伫立旁观。」
 
 ===Original===
 “Nay,” said Face-of-god, “this is partly the business of the War-leader. There are two stairs. Be content to take the southern one, and I will take the northern. We shall meet on the plain stone at the top.”
@@ -9589,15 +9782,15 @@ Said Hall-face: “I have done but little today, War-leader. I would stand by th
 Said Face-of-god: “The doom of the War-leader is that Folk-might shall fall on by the southern stair to slake his grief and increase his glory, and Face-of-god and Hall-face by the northern. Haste to the work, O brothers!”
 
 ===Chinese===
-"不然，"面神道，"此亦是战首之分内事。台阶有两道。你且取南面一道，我取北面一道。我们当在阶顶那方平石之上相会。"
+「不然，」面神道，「此亦是战首之分内事。台阶有两道。你且取南面一道，我取北面一道。我们当在阶顶那方平石之上相会。」
 
-厅面却说："战首，我可否进一言？"
+厅面却说：「战首，我可否进一言？」
 
-面神道："兄弟，但说无妨。"
+面神道：「兄弟，但说无妨。」
 
-厅面道："战首，我今日所建功业甚少。我愿随你立于北阶之上；如此则民强亦可遂其愿——他一人当两员不怯之将的活计。"
+厅面道：「战首，我今日所建功业甚少。我愿随你立于北阶之上；如此则民强亦可遂其愿——他一人当两员不怯之将的活计。」
 
-面神道："战首裁定如下：民强自南阶冲杀，以舒其悲而增其荣；面神与厅面自北阶冲杀。兄弟们，速速动手！"
+面神道：「战首裁定如下：民强自南阶冲杀，以舒其悲而增其荣；面神与厅面自北阶冲杀。兄弟们，速速动手！」
 
 ===Original===
 And he and Hall-face went to their places, while all looked on. But the Sun-beam, with her hand still in Stone-face’s, she turned white to the lips, and stared with wild eyes before her, not knowing where she was; for she had deemed that the battle was over, and Face-of-god saved from it.
@@ -9609,13 +9802,14 @@ And he and Hall-face went to their places, while all looked on. But the Sun-beam
 But Folk-might tossed up his head and laughed, and cried out, “At last, at last!” And his sword was in his hand, the Sleep-thorn to wit, a blade of ancient fame; so now he let it fall and hang to his wrist by the leash, while he clapped his hands together and uttered the Wolf-whoop mightily, and all the men of the Wolf that were in the host, and the Woodlanders withal, uttered it with him. Then he put his shield over his head and stood before the first of the steps, and the Dusky Men laughed to see one man come against them, though there was death in their hearts. But he laughed back at them in triumph, and set his foot on the step, and let Sleep-thorn’s point go into the throat of a Dusky lord, and thrust amongst them, hewing right and left, and tumbling men over the edge of the stair, which was to them as the narrow path along the cliff-side that hangeth over the unfathomed sea. They hewed and thrust at him in turn; but so close were they packed that their weapons crossed about him, and one shielded him from the other, and they swayed staggering on that fearful verge, while the Sleep-thorn crept here and there amongst them, lulling their hot fury. For, as desperate as they were, and fighting for death and not for life, they had a horror of him and of the sea of hatred below them, and feared where to set their feet, and he feared nought at all, but from feet to sword-point was but an engine of slaughter, while the heart within him throbbed with fury long held back as he thought upon the Bride and her wounding, and all the wrongs of his people since their Great Undoing.
 
 ===Chinese===
-民强却仰头大笑，高呼道："终有此时，终有此时！"他手中之剑——即睡刺（Sleep-thorn），一柄古来驰名之刃——此刻被他一松，凭系于腕间的剑绳垂下；他一面鼓掌，一面厉声发出狼吼（the Wolf-whoop），军中一切狼族之人、并林中之民，皆随之同吼。继而他将盾顶在头上，立于第一级阶前，众黝暗人见一人独来攻，皆大笑，虽然其心已存必死之志。他却以凯旋之笑回敬，一脚踏上石阶，让睡刺之尖刺入一名黝暗贵人之咽喉，闯入人群，左右劈砍，将人纷纷自阶沿翻落下去——那阶沿于他们，不啻悬于无底海上的崖畔狭径。他们回身劈砍刺击；但他们挤得太密，兵刃在他四周相互交错，一人反替他挡了另一人之击，在那可怖的阶沿上摇晃踉跄；而睡刺则在人群中四处游走，将其狂暴一一催入长眠。盖他们虽已绝望、虽为求死而战非为求生而战，却对这个人、对脚下那片仇恨之海心存恐惧，不知何处下脚；而他毫无所惧，自足至剑尖无非一具杀戮之器，其心搏动不已，满腔积压已久之怒火——一念及新娘与其所受之伤、一念及自大倾覆以来其族所受之种种冤屈。
+
+民强却仰头大笑，高呼道：「终有此时，终有此时！」他手中之剑——即睡刺（Sleep-thorn），一柄古来驰名之刃——此刻被他一松，凭系于腕间的剑绳垂下；他一面鼓掌，一面厉声发出狼吼（the Wolf-whoop），军中一切狼族之人、并林中汉子，皆随之同吼。继而他将盾顶在头上，立于第一级阶前，众黝暗人见一人独来攻，皆大笑，虽然其心已存必死之志。他却以凯旋之笑回敬，一脚踏上石阶，让睡刺之尖刺入一名黝暗贵人之咽喉，闯入人群，左右劈砍，将人纷纷自阶沿翻落下去——那阶沿于他们，不啻悬于无底海上的崖畔狭径。他们回身劈砍刺击；但他们挤得太密，兵刃在他四周相互交错，一人反替他挡了另一人之击，在那可怖的阶沿上摇晃踉跄；而睡刺则在人群中四处游走，将其狂暴一一催入长眠。盖他们虽已绝望、虽为求死而战非为求生而战，却对这个人、对脚下那片仇恨之海心存恐惧，不知何处下脚；而他毫无所惧，自足至剑尖无非一具杀戮之器，其心搏动不已，满腔积压已久之怒火——一念及新娘与其所受之伤、一念及自大倾覆以来其族所受之种种冤屈。
 
 ===Original===
 So he smote and thrust, till him-seemed the throng of foes thinned before him: with his sword-pommel he smote a lord of the Dusky Ones in the face, so that he fell over the edge amongst the spears of the kindred; then he thrust the point of Sleep-thorn towards the Hall-door through the breast of another, and then it seemed to him that he had but one before him; so he hove up the edges to cleave him down, but ere the stroke fell, close to his ears exceeding loud rang out the cry, “For the Burg and the Face! for the Face, for the Face!” and he drew aback a little, and his eyes cleared, and lo! it was Hall-face the tall, his long sword all reddened with battle; and beside him stood Face-of-god, silent and panting, his face pale with the fierce anger of the fight, and the weariness which was now at last gaining upon him. There stood those three with no other living man upon the plain of the stairs.
 
 ===Chinese===
-他一路劈砍刺杀，直杀到眼前敌锋渐稀：以剑首击中一名黝暗贵人之面，那人翻落阶沿，坠入宗族众矛之中；继而又将睡刺之尖透过另一人胸膛，直指向厅门；此时他只觉眼前仅剩一人；遂高举双刃欲将其劈倒，然那一击尚未落下，耳畔忽闻大声疾呼："为堡与面！为面、为面！"他略退半步，双目一清，看哪！却是高大的厅面，长剑之上尽染战血；其旁立着面神，默然喘息，面色苍白——一则因战斗之烈怒，二则因终于袭来之疲倦。三人立于那片阶顶平地之上，再无第四个活人。
+他一路劈砍刺杀，直杀到眼前敌锋渐稀：以剑首击中一名黝暗贵人之面，那人翻落阶沿，坠入宗族众矛之中；继而又将睡刺之尖透过另一人胸膛，直指向厅门；此时他只觉眼前仅剩一人；遂高举双刃欲将其劈倒，然那一击尚未落下，耳畔忽闻大声疾呼：「为堡与面！为面、为面！」他略退半步，双目一清，看哪！却是高大的厅面，长剑之上尽染战血；其旁立着面神，默然喘息，面色苍白——一则因战斗之烈怒，二则因终于袭来之疲倦。三人立于那片阶顶平地之上，再无第四个活人。
 
 ===Original===
 Then Face-of-god turned shouting to the Folk, and cried:
@@ -9625,11 +9819,12 @@ Then Face-of-god turned shouting to the Folk, and cried:
 Then poured the Folk up over the stairs and into the Hall of the Wolf, the banners flapping over their heads; and first went the War-leader and Folk-might and Hall-face, and then the three delivered thralls, Wolf-stone, God-swain, and Spear-fist, and Dallach with them, though both he and Wolf-stone had been hurt in the battle; and then came blended together the Men of the Face along with them of the Wolf who had entered the Marketstead with them, and with these were Stone-face and Wood-wont and Bow-may, leading the Sun-beam betwixt them; and now was she come to herself again, though her face was yet pale, and her eyes gleamed as she stepped across the threshold of the Hall.
 
 ===Chinese===
+
 面神遂转向众人高呼，喊道：
 
-"旗帜前行！狼已归家。诸神之宗族啊，杀入厅堂去！"
+「旗帜前行！狼已归家。诸神之宗族啊，杀入厅堂去！」
 
-众人遂如潮水般涌上台阶、涌入狼之厅堂，旗帜在众人头顶猎猎飘扬；当先者是战首与民强、厅面；其次是三名得释之奴——狼石（Wolf-stone）、神仆（God-swain）、矛拳（Spear-fist）——达拉赫也与之同在，虽他与狼石俱已在战中受伤；继之是面族之人与初入集市坪时同来的狼族人混作一处，其中尚有石面、林习、弓娥，三人搀扶着日光走在中间；此时她已神魂初定，面色犹白，双目却在迈过厅堂门槛之时闪闪生光。
+众人遂如潮水般涌上台阶、涌入狼之厅堂，旗帜在众人头顶猎猎飘扬；当先者是战首与民强、厅面；其次是三名得释之奴——狼石（Wolf-stone）、神仆（God-swain）、枪拳（Spear-fist）——达拉赫也与之同在，虽他与狼石俱已在战中受伤；继之是面族之人与初入集市坪时同来的狼族人混作一处，其中尚有石面、林习、弓娥，三人搀扶着日光走在中间；此时她已神魂初定，面色犹白，双目却在迈过厅堂门槛之时闪闪生光。
 
 ===Original===
 But when a many were gotten in, and the first-comers had had time to handle their weapons and look about them, a cry of the utmost wrath broke from Folk-might and those others who remembered the Hall from of old. For wretched and befouled was that well-builded house: the hangings rent away; the goodly painted walls daubed and smeared with wicked tokens of the Alien murderers: the floor, once bright with polished stones of the mountain, and strewn with sweet-smelling flowers, was now as foul as the den of the man-devouring troll of the heaths. From the fair-carven roof of oak and chestnut-beams hung ugly knots of rags and shapeless images of the sorcery of the Dusky Men. And furthermore, and above all, from the last tie-beam of the roof over the dais dangled four shapes of men-at-arms, whom the older men of the Wolf knew at once for the embalmed bodies of their four great chieftains, who had been slain on the day of the Great Undoing; and they cried out with horror and rage as they saw them hanging there in their weapons as they had lived.
@@ -9661,9 +9856,10 @@ Then strode the Warriors of the Wolf over the bodies of the slain on to the dais
 "Chieftain, the Alderman of Burgdale sendeth me hither to say a word to thee; even this, which I am to tell to thee and the War-leader both: It is most true that our kinswoman the Bride will not die, but live. So help me, the Warrior and the Face! This is the word of the Alderman."
 
 ===Chinese===
+
 于是狼族的武士们踏过阵亡者的尸身，大步走上自家厅堂的高台；民强牵着日光的手，此时他的剑已归鞘，面色也已平复，唯仍肃穆悲戚。然而他方踏上高台，便有一个狼族的瘦削少年侧身挤过人群，来到民强跟前，对他这样说道：
 
-"首领，堡谷的长老遣我前来向你传一句话；就是这一句，我须向你与战帅二人一同禀明：我们的族人新娘必不致死，必将存活。愿武士与面神助我！这便是长老的话。"
+「首领，堡谷的长老遣我前来向你传一句话；就是这一句，我须向你与战首二人一同禀明：我们的族人新娘必不致死，必将存活。愿武神与面神助我！这便是长老的话。」
 
 ===Original===
 When Folk-might heard this, his face changed and he hung his head; and Face-of-god, who was standing close by, beheld him and deemed that tears were falling from his eyes on to the hall-floor. As for him, he grew exceeding glad, and he turned to the Sun-beam and met her eyes, and saw that she could scarce refrain her longing for him; and he was abashed for the sweetness of his love. But she drew close up to him, and spake to him softly and said:
@@ -9677,11 +9873,11 @@ But she said: "O Gold-mane, I have no words. Is there no minstrelsy amongst us?"
 ===Chinese===
 民强闻言，面色一变，垂下头去；面神正立在近旁，看着他，只道是有泪自他眼中滴落到厅堂地上。至于面神，却欢喜非常，他转向日光，迎上她的目光，见她几乎按捺不住对他的渴慕；他为爱情之甘美所慑，竟有些忸怩。她却挨近他身，轻声对他说道：
 
-"今日便是弥补之日；然而我还期盼着另一日。当初在幽谷，我第一次见你向我走来，便觉得你是那样一位英武的武士，我的心几乎要跳出喉咙。而如今你更显得何等英武！因为战事已了，我们必将活下去。"
+「今日便是弥补之日；然而我还期盼着另一日。当初在幽谷，我第一次见你向我走来，便觉得你是那样一位英武的武士，我的心几乎要跳出喉咙。而如今你更显得何等英武！因为战事已了，我们必将活下去。」
 
-"是啊，"面神说，"再无人会妒忌我们的爱情了。你看你的哥哥，那铁石心肠的武士；他之所以落泪，是因为听说新娘将要活下来。那么放心吧，她一定不会拒绝他。啊，明日的世界该多么美好！"
+「是啊，」面神说，「再无人会妒忌我们的爱情了。你看你的哥哥，那铁石心肠的武士；他之所以落泪，是因为听说新娘将要活下来。那么放心吧，她一定不会拒绝他。啊，明日的世界该多么美好！」
 
-她却说："啊，金鬃，我已经说不出话来了。难道我们中间就没有一点弹唱之乐么？"
+她却说：「啊，金鬃，我已经说不出话来了。难道我们中间就没有一点弹唱之乐么？」
 
 ===Original===
 Now by this time were many of the men of the Wolf and the Woodlanders gathered on the dais of the Hall; and the Dalesmen noting this, and wotting that these men were now in their own Mote-house, withdrew them as they might for the press toward the nether end thereof. That the Sun-beam noted, and that all those about her save the War-leader were of the kindreds of the Wolf and the Woodland, and, still speaking softly, she said to Face-of-god:
@@ -9693,11 +9889,12 @@ He said: "Beloved, I am now become thy kindred and thine home, and it is meet fo
 She cast her eyes adown and answered not; and she fell a-pondering of how sorely she had desired that fair dale, and now she would leave it, and be content and more than content.
 
 ===Chinese===
-此时狼族与林中之民已有许多聚到厅堂的高台之上；谷民见此，又知这些人如今是在自家议事堂中，便尽力穿过拥挤的人群，向厅之下端退去。日光注意到这一点，也注意到身边除了战帅之外，都是狼族与林中氏族之人，便仍轻声对面神说道：
 
-"金鬃，我如今似乎站错了位置；因为此刻狼族正抬起头来，而我却要离开他了。我理应站在我的面神一族的人中间，反正我不久便要归到他们那里去了。"
+此时狼族与林中汉子已有许多聚到厅堂的高台之上；谷民见此，又知这些人如今是在自家议事堂中，便尽力穿过拥挤的人群，向厅之下端退去。日光注意到这一点，也注意到身边除了战首之外，都是狼族与林中氏族之人，便仍轻声对面神说道：
 
-他说："心爱的，我如今便是你的亲族、你的家了，你理应站在我的身边。"
+「金鬃，我如今似乎站错了位置；因为此刻狼族正抬起头来，而我却要离开他了。我理应站在我的面族之人中间，反正我不久便要归到他们那里去了。」
+
+他说：「心爱的，我如今便是你的亲族、你的家了，你理应站在我的身边。」
 
 她垂下目光，不作回答；心中却暗自思量：自己曾怎样苦苦渴慕那片丰美山谷，而如今竟要离它而去，却心甘情愿，且不止于心甘情愿。
 
@@ -9863,7 +10060,8 @@ Love them as ye love us that bore down our wrong!
 So they sang in the Hall; and there was many a man wept, as the song ended, for those that should never see the good days of the Dale, and all the joy that was to be; and men swore, by all that they loved, that they would never forget those that had fallen in the Winning of Silverdale; and that when each year the Cups of Memory went round, they should be no mere names to them, but the very men whom they had known and loved.
 
 ===Chinese===
-他们便在厅堂中如此歌吟；一曲既终，许多人落下泪来——为了那些再不能见到堡谷好时光、再不能见到一切将临之乐的人；众人凭着所爱之一切起誓，绝不忘却那些在夺取银谷之战中阵亡的人；并誓道：日后每年忆念之杯轮流传饮之时，他们于众人绝非徒具其名，而是众人曾相识、曾相爱的血肉之躯。
+
+他们便在厅堂中如此歌吟；一曲既终，许多人落下泪来——为了那些再不能见到此谷好时光、再不能见到一切将临之乐的人；众人凭着所爱之一切起誓，绝不忘却那些在夺取银谷之战中阵亡的人；并誓道：日后每年忆念之杯轮流传饮之时，他们于众人绝非徒具其名，而是众人曾相识、曾相爱的血肉之躯。
 
 ## XLIX Dallach Fareth to Rosedale: Crow Telleth of His Errand: The Kindreds Eat Their Meat in Silverdale / 四十九 达拉赫奔赴玫瑰谷：克劳禀报使命：诸族于银谷用肉食
 
@@ -9875,13 +10073,13 @@ But when Face-of-god beheld this he cried out: “Ho, Dallach! is it so that tho
 ===Chinese===
 先前离去了一阵的达拉赫（Dallach）此刻又回到厅堂里来；身后跟着十个汉子，扛着梯子：都是些壮硕之辈，衣衫褴褛短窄，腰间却佩着剑，凡未扛梯子的手里还提着斧头。众人好奇地打量他们，因为看得出这些都是奴隶中最粗豪的一类。他们面容阴沉、目光凶狠，手与裸臂之上还斑斑沾着血迹；一望便知他们方才一直在追杀逃敌，正要他们为昔日所受的种种酷刑偿命。
 
-面神见此情景，高声呼道："喂，达拉赫！莫非你已想起带人进来清扫这座厅堂、清除黝暗人所留的污秽？"
+面神见此情景，高声呼道：「喂，达拉赫！莫非你已想起带人进来清扫这座厅堂、清除黝暗人所留的污秽？」
 
 ===Original===
 “Even so, War-leader,” said Dallach; “also ye shall know that all battle is over in Silverstead; for the thralls fell in numbers not to be endured on the Dusky Men who had turned their backs to us, and hindered them from fleeing north. But though they have slain many, they have not slain all, and the remnant have fled by divers ways westaway, that they may gain the wood and the ways to Rosedale; and the stoutest of the thralls are at their heels, and ever as they go fresh men from the fields join in the chase with great joy. I have gathered together of the best of them two hundreds and a half well-armed; and if thou wilt give me leave, I will get to me yet more, and follow hard on the fleers, and so get me home to Rosedale; for thither will these runaways to meet whatso of their kind may be left there. Also I would fain be there to set some order amongst the poor folk of mine own people, whom this day’s work hath delivered from torment. And if thou wilt suffer a few men of the Dalesmen to come along with me, then shall all things be better done there.”
 
 ===Chinese===
-"正是如此，战首，"达拉赫说，"还有，你们当知道：银镇之内战事已全部了结；因为那些黝暗人背向我们、欲向北逃窜，奴隶们便成群结队扑将上去，其数之众、势不可挡，挡住了他们北逃之路。然而他们虽杀了大批，却未杀尽，余下的从各路向西逃去，意欲钻入林地、夺路奔往玫瑰谷；那些最强壮的奴隶正紧追其后，一路之上，田间的壮丁不断欢欢喜喜地加入追击。我已从其中精选了二百五十名装备齐整之人；你若允准，我还要再招揽些人，紧紧咬住那些逃敌，就此取道回家、直奔玫瑰谷；因为这些逃敌必往那里去，好与彼处可能尚存的同伙会合。再者，今日这一战已将我那些穷苦的族人从苦刑之中解救出来，我也很想赶回去为他们略作安排。你若肯让几位堡谷人随我同去，那边的事便能办得更为妥帖。"
+「正是如此，战首，」达拉赫说，「还有，你们当知道：银镇之内战事已全部了结；因为那些黝暗人背向我们、欲向北逃窜，奴隶们便成群结队扑将上去，其数之众、势不可挡，挡住了他们北逃之路。然而他们虽杀了大批，却未杀尽，余下的从各路向西逃去，意欲钻入林地、夺路奔往玫瑰谷；那些最强壮的奴隶正紧追其后，一路之上，田间的壮丁不断欢欢喜喜地加入追击。我已从其中精选了二百五十名装备齐整之人；你若允准，我还要再招揽些人，紧紧咬住那些逃敌，就此取道回家、直奔玫瑰谷；因为这些逃敌必往那里去，好与彼处可能尚存的同伙会合。再者，今日这一战已将我那些穷苦的族人从苦刑之中解救出来，我也很想赶回去为他们略作安排。你若肯让几位堡谷人随我同去，那边的事便能办得更为妥帖。」
 
 ===Original===
 “Luck go with thine hands!” said Face-of-god. “Take whomso thou wilt of the Burgdalers that have a mind to fare with thee to the number of five score; and send word of thy thriving to Folk-might, the chieftain of the Dale; as for us, meseemeth that we shall abide here no long while. How sayest thou, Folk-might, shall Dallach go?”
@@ -9889,7 +10087,7 @@ But when Face-of-god beheld this he cried out: “Ho, Dallach! is it so that tho
 Then Folk-might, who stood close beside him, looked up and reddened somewhat, as a man caught heedless when he should be heedful; but he looked kindly on Face-of-god, and said:
 
 ===Chinese===
-"愿好运伴你双手！"面神说，"堡谷人中凡愿随你去的，你尽可挑选，至多一百人；并将你的进展差人告知谷中首领民强；至于我们，我看我们在此地也待不了多久。民强，你以为如何？达拉赫可以去么？"
+「愿好运伴你双手！」面神说，「堡谷人中凡愿随你去的，你尽可挑选，至多一百人；并将你的进展差人告知谷中首领民强；至于我们，我看我们在此地也待不了多久。民强，你以为如何？达拉赫可以去么？」
 
 站在他身旁的民强闻言抬起头来，脸上微微一红，像是该用心时却走了神、被人撞见一般；但他和颜悦色地望着面神，说道：
 
@@ -9899,9 +10097,9 @@ Then Folk-might, who stood close beside him, looked up and reddened somewhat, as
 Then those about cried out: “Hail to Face-of-god! Hail to the Dalesmen! Hail to our friends!”
 
 ===Chinese===
-"战首，只要你还在诸族为我们夺回的这山谷之中，首领便只有你、不是别人；此事以及一切事务，我都请你随心处置；我在此传令全体族人——他们若爱我，便当无论何时何地都照你的意思去做；其实我也料定，你的意思必会成为他们的意思；因为唯有蠢人方认不出自己的善意之友。亲族们，你们意下如何？"
+「战首，只要你还在诸族为我们夺回的这山谷之中，首领便只有你、不是别人；此事以及一切事务，我都请你随心处置；我在此传令全体族人——他们若爱我，便当无论何时何地都照你的意思去做；其实我也料定，你的意思必会成为他们的意思；因为唯有蠢人方认不出自己的善意之友。亲族们，你们意下如何？」
 
-周围的人便齐声高呼："向面神致敬！向堡谷人致敬！向我们的朋友致敬！"
+周围的人便齐声高呼：「向面神致敬！向堡谷人致敬！向我们的朋友致敬！」
 
 ===Original===
 But Folk-might went up to Face-of-god, and threw his arms about him and kissed him, and he said therewithal, so that most men heard him:
@@ -9911,7 +10109,7 @@ But Folk-might went up to Face-of-god, and threw his arms about him and kissed h
 ===Chinese===
 民强随即走到面神跟前，张开双臂抱住他、亲吻他，同时说道——声音之高，使在场大多数人都听得见：
 
-"我此处所吻的，不止你这英武辉煌的勇士一人！这一吻、这一抱，乃是献给堡谷诸族与牧羊之民全体男儿的；因为我想，世上再未曾住过比他们更英勇的人。"
+「我此处所吻的，不止你这英武辉煌的勇士一人！这一吻、这一抱，乃是献给堡谷诸族与牧羊之民全体男儿的；因为我想，世上再未曾住过比他们更英勇的人。」
 
 ===Original===
 Therewith all men shouted for joy of him, and were exceeding glad; but Folk-might spake apart to Face-of-god and said:
@@ -9921,25 +10119,25 @@ Therewith all men shouted for joy of him, and were exceeding glad; but Folk-migh
 ===Chinese===
 众人为他欢呼雀跃，欢喜异常；民强却把面神拉到一旁，单独对他说：
 
-"兄弟，我想你会觉得留在这座厅堂里、或在它近旁才妥当；因为眼下大军的中枢就在这一带。至于我，想告假离开片刻；因为我有一桩差事，你大约是明白的。"
+「兄弟，我想你会觉得留在这座厅堂里、或在它近旁才妥当；因为眼下大军的中枢就在这一带。至于我，想告假离开片刻；因为我有一桩差事，你大约是明白的。」
 
 ===Original===
 Then Face-of-god smiled on him, and said: “Go, and all good go with thee; and tell my father that I would have tidings, since I may not be there.” So he spake; yet in his heart was he glad that he might not go to behold the Bride lying sick and sorry. But Folk-might departed without more words; and in the door of the Hall he met Crow the Shaft-speeder, who would have spoken to him, and given him the tidings; but Folk-might said to him: “Do thine errand to the War-leader, who is within the Hall.” And so went on his way.
 
 ===Chinese===
-面神便对他微笑，说道："去吧，愿一切善事与你同行；并告诉我父亲，说我想知道消息，因为我自己离不开。"他这样说；然而他心里却暗自庆幸，因为不必去探望那卧病忧伤的新娘。民强不多言语便离去了；在厅堂门口，他撞见疾箭者克劳（Crow the Shaft-speeder），克劳正要与他说话、向他禀报消息；民强却对他说："你的差事去禀报战首吧，他就在厅堂里头。"说罢径自去了。
+面神便对他微笑，说道：「去吧，愿一切善事与你同行；并告诉我父亲，说我想知道消息，因为我自己离不开。」他这样说；然而他心里却暗自庆幸，因为不必去探望那卧病忧伤的新娘。民强不多言语便离去了；在厅堂门口，他撞见疾箭者克劳（Crow the Shaft-speeder），克劳正要与他说话、向他禀报消息；民强却对他说：「你的差事去禀报战首吧，他就在厅堂里头。」说罢径自去了。
 
 ===Original===
 Then came Crow up the Hall, and stood before Face-of-god and said: “War-leader, we have done that which was to be done, and have cleared all the houses about the Marketstead. Moreover, by the rede of Dallach we have set certain men of the poor folk of the Dale, who are well looked to by the others, to the burying of the slain felons; and they be digging trenches in the fields on the north side of the Marketstead, and carry the carcasses thither as they may. But the slain whom they find of the kindreds do they array out yonder before this Hall. In all wise are these men tame and biddable, save that they rage against the Dusky Men, though they fear them yet. As for us, they deem us Gods come down from heaven to help them. So much for what is good: now have I an ill word to say; to wit, that in the houses whereas we have found many thralls alive, yet also have we found many dead; for amongst these murder-carles were some of an evil sort, who, when they saw that the battle would go against them, rushed into the houses hewing down all before them﻿—man, woman, and child; so that many of the halls and chambers we saw running blood like to shambles. To be short: of them whom they were going to hew to the Gods, we have found thirteen living and three dead, of which latter is one woman; and of the living, seven women; and all these, living and dead, with the leaden shackles yet on them wherein they should be burned. To all these and others whom we have found, we have done what of service we could in the way of victual and clothes, so that they scarce believe that they are on this lower earth. Moreover, I have with me two score of them, who are men of some wits, and who know of the stores of victual and other wares which the felons had, and these will fetch and carry for you as much as ye will. Is all done rightly, War-leader?”
 
 ===Chinese===
-克劳便走上厅堂，立在面神面前说道："战首，该办的事我们都已办妥，集市坪四周的房屋都已清扫一空。再者，依达拉赫之谋，我们已派了谷中穷苦之民里几名为众人所敬重者，去掩埋那些被杀恶徒的尸首；他们正在集市坪北边的田里挖沟，将尸首尽力搬运过去。至于所发现的诸族阵亡者，则陈列于那边、厅堂之前。这些人处处驯顺听命，唯独对黝暗人恨之入骨——尽管他们至今仍畏惧他们。至于我们，他们把我们当作从天而降、来救助他们的神灵。好消息便是这些；如今我还有一桩坏消息要禀报：即在我们寻见许多活奴隶的屋子里，同样也寻见许多死者；原来那些凶徒之中，有几个最为穷凶极恶之辈，一见战局将败，便冲进屋里见人就砍——无论男女老幼；以至许多厅堂、内室之中，血水横流、宛如屠场。简而言之：那些他们正要砍了献祭诸神的人，我们发现十三人尚活、三人已死，后者之中有一名女子；活着的里面有七个女子；这些无论死活，身上都还带着铅制的镣铐——他们原是要带着这些镣铐被活活烧死的。对所有这些人以及我们寻见的其他受难者，我们都在饮食、衣物质料上尽力周济，使他们简直不敢相信自己还在尘世之上。再者，我身边还有他们之中四十名颇有机灵之人，他们知道那些恶徒所屯的粮食及其他货物的下落，你们要多少、他们便能搬运多少。战首，这一切办得可妥当？"
+克劳便走上厅堂，立在面神面前说道：「战首，该办的事我们都已办妥，集市坪四周的房屋都已清扫一空。再者，依达拉赫之谋，我们已派了谷中穷苦之民里几名为众人所敬重者，去掩埋那些被杀恶徒的尸首；他们正在集市坪北边的田里挖沟，将尸首尽力搬运过去。至于所发现的诸族阵亡者，则陈列于那边、厅堂之前。这些人处处驯顺听命，唯独对黝暗人恨之入骨——尽管他们至今仍畏惧他们。至于我们，他们把我们当作从天而降、来救助他们的神灵。好消息便是这些；如今我还有一桩坏消息要禀报：即在我们寻见许多活奴隶的屋子里，同样也寻见许多死者；原来那些凶徒之中，有几个最为穷凶极恶之辈，一见战局将败，便冲进屋里见人就砍——无论男女老幼；以至许多厅堂、内室之中，血水横流、宛如屠场。简而言之：那些他们正要砍了献祭诸神的人，我们发现十三人尚活、三人已死，后者之中有一名女子；活着的里面有七个女子；这些无论死活，身上都还带着铅制的镣铐——他们原是要带着这些镣铐被活活烧死的。对所有这些人以及我们寻见的其他受难者，我们都在饮食、衣物质料上尽力周济，使他们简直不敢相信自己还在尘世之上。再者，我身边还有他们之中四十名颇有机灵之人，他们知道那些恶徒所屯的粮食及其他货物的下落，你们要多少、他们便能搬运多少。战首，这一切办得可妥当？」
 
 ===Original===
 “Right well,” said Face-of-god, “and we give thee our thanks therefor. And now it were well if these thy folk were to dight our dinner for us in some green field the nighest that may be, and thither shall all the Host be bidden by sound of horn. Meantime, let us void this Hall till it be cleansed of the filth of the Dusky Ones; but hereafter shall we come again to it, and light a fire on the Holy Hearth, and bid the Gods and the Fathers come back and behold their children sitting glad in the ancient Hall.”
 
 ===Chinese===
-"再妥当不过，"面神说，"我们为此向你致谢。如今，最好让你这些手下在最近的草地上为我们备好正餐，并吹响号角，邀全军都去入席。眼下且让我们撤出这座厅堂，待清除黝暗人所留的污秽之后再说；此后我们还要再回到这里，在圣灶之上燃起火，请诸神与列祖回来，看他们的儿女欢然端坐于这座古老的厅堂之中。"
+「再妥当不过，」面神说，「我们为此向你致谢。如今，最好让你这些手下在最近的草地上为我们备好正餐，并吹响号角，邀全军都去入席。眼下且让我们撤出这座厅堂，待清除黝暗人所留的污秽之后再说；此后我们还要再回到这里，在圣灶之上燃起火，请诸神与列祖回来，看他们的儿女欢然端坐于这座古老的厅堂之中。」
 
 ===Original===
 Then men shouted and were exceeding joyous; but Face-of-god said once more: “Bear ye a bench out into the Marketplace over against the door of this Hall: thereon will I sit with other chieftains of the kindreds, that whoso will may have recourse to us.”
@@ -9947,7 +10145,7 @@ Then men shouted and were exceeding joyous; but Face-of-god said once more: “B
 So therewith all the men of the kindreds made their ways out of the Hall and into the Marketstead, which was by this time much cleared of the slaughtered felons; and the bale for the burnt-offering was now but smouldering, and a thin column of blue smoke was going up wavering amidst the light airs of the afternoon. Men were somewhat silent now; for they were stiff and weary with the morning’s battle; and a many had been hurt withal; and on many there yet rested the after-grief of battle, and sorrow for the loss of friends and well-wishers.
 
 ===Chinese===
-众人欢呼，欢喜异常；面神又说道："你们抬一条长凳出去，放到集市之中、正对这厅堂门的地方：我要与诸族的其他首领同坐其上，好让凡有需要的，都能来找我们。"
+众人欢呼，欢喜异常；面神又说道：「你们抬一条长凳出去，放到集市之中、正对这厅堂门的地方：我要与诸族的其他首领同坐其上，好让凡有需要的，都能来找我们。」
 
 于是诸族之人纷纷走出厅堂、进入集市坪，此时坪中被杀的恶徒尸首已大半被清走；燔祭的柴堆此刻只剩余烬暗燃，一缕细细的青烟在午后微风中摇曳直上。众人此刻都有些沉默；因为晨间一战，他们浑身僵硬疲乏；许多人还带着伤；更多人心中仍压着战后的余哀，为失去朋友与善意之友而悲伤。
 
@@ -10051,9 +10249,10 @@ So Folk-might took the ring and thrust his hand through it, and took her hand, a
 "Ye Fathers, thou God of the Face, thou Earth-god, thou Warrior, bear witness that my life and my body are plighted to this woman, the Bride of the House of the Steer!"
 
 ===Chinese===
+
 于是民强接过那戒，将手穿过其中，又握住她的手，说道：
 
-「列位先祖！面之神！地神！武士（the Warrior）！请共鉴之：我之性命、我之身躯，已许此女——犍牛之宅（the House of the Steer）之新娘！」
+「列位先祖！面之神！地神！武神（the Warrior）！请共鉴之：我之性命、我之身躯，已许此女——犍牛之宅（the House of the Steer）之新娘！」
 
 ===Original===
 His face was flushed and bright as he spoke, but as his words ceased he noted how feebly her hand lay in his, and his face fell, and he gazed on her timidly. But she lay quiet, and said softly and slowly:
@@ -10061,9 +10260,10 @@ His face was flushed and bright as he spoke, but as his words ceased he noted ho
 "O Fathers of my kindred! O Warrior and God of the Earth! bear witness that I plight my troth to this man, to lie in his grave if I die, and in his bed if I live."
 
 ===Chinese===
+
 说话之时，他面色潮红、神采焕发；然言语既毕，他便察觉她的手何等无力地躺在自己掌中，脸色随之一黯，怯怯地望着她。她却静静地卧着，轻而缓地说道：
 
-「噫，我族之列位先祖！武士与地神啊！请共鉴之：我以此身许此人——死则同其坟茔，生则同其卧榻。」
+「噫，我族之列位先祖！武神与地神啊！请共鉴之：我以此身许此人——死则同其坟茔，生则同其卧榻。」
 
 ===Original===
 And she smiled on him again, and then closed her eyes; but opened them presently once more, and said:
@@ -10081,7 +10281,8 @@ Said Folk-might: "So well he did, that none might have done better. He fared in 
 She said: "Wilt thou give him this message from me, that in no wise he forget the oath which he swore upon the finger-ring as it lay on the sundial of the Garden of the Face? And say, moreover, that I am sorry that we shall part, and have between us such breadth of wildwood and mountain-neck."
 
 ===Chinese===
-民强答道：「他战得极好，无人能出其右。他在阵中厮杀，宛如我等之父、那位武士亲临：他诚然是位大首领。」
+
+民强答道：「他战得极好，无人能出其右。他在阵中厮杀，宛如我等之父、武神亲临：他诚然是位大首领。」
 
 她道：「尔可愿替我传一句话给他——千万莫要忘了他在面神之园（the Garden of the Face）日晷之上、对着那枚指环所立之誓？再告诉他，我甚憾我们将要分离，你我之间隔着如此辽阔之林莽山颈。」
 
@@ -10111,7 +10312,8 @@ But just over the threshold he met old Hall-ward of the House of the Steer, who 
 So men made place for Folk-might beside the War-leader, who looked upon his face, and saw that it was sober and unsmiling, but not heavy or moody with grief. So he deemed that all was as well as it might be with the Bride, and with a good heart fell to taking counsel with the others; and kindly and friendly were the redes which they held there, with no gainsaying of man by man, for the whole folk was glad at heart.
 
 ===Chinese===
-「正逢吉时，」民强道，「盖尔所言皆是真话。」说罢他便离了此屋，来到面神（Face-of-god）跟前——面神正坐于曲剑祭坛（the altar of the Crooked Sword）之前；此时众首领已用罢饭食回来，与他同坐；在座者尚有林父（Wood-father）与林习（Wood-wont）；然弓姝（Bow-may）却在日光（Sun-beam）之处——日光历经那一番惊扰之后，正于那片芳草地之上恬然歇息。
+
+「正逢吉时，」民强道，「盖尔所言皆是真话。」说罢他便离了此屋，来到面神（Face-of-god）跟前——面神正坐于弯剑祭坛（the altar of the Crooked Sword）之前；此时众首领已用罢饭食回来，与他同坐；在座者尚有林父（Wood-father）与林习（Wood-wont）；然弓娥（Bow-may）却在日光（Sun-beam）之处——日光历经那一番惊扰之后，正于那片芳草地之上恬然歇息。
 
 众人为民强在战首（the War-leader）身侧让出一席；战首观其面色，见其凝重不笑，却并未为悲愁所压、郁郁不乐。他遂以为新娘之事已是不幸中之大幸，便欣然与众计议；他们在那里所议之事，皆甚和气友善，无人彼此驳难，盖全族上下心怀欢欣。
 
@@ -10125,13 +10327,14 @@ Albeit, though they ate their meat with all joy of heart, and were merry in conv
 
 然则，他们虽满怀欢欣地用饭，彼此交谈甚乐，狼族（the Wolf）之人却无论如何不肯再于他们那厅中设宴，须得等那厅重新洒扫洁净、重新祝圣之后方可。
 
-## LI The Dead Borne to Bale: The Mote-House Re-Hallowed / 五十一 亡者舁至柴堆：议事厅重行圣化
+## LI The Dead Borne to Bale: The Mote-House Re-Hallowed / 五十一 亡者舁至柴堆：议事堂重行圣化
 
 ===Original===
 On the morrow they bore to bale their slain men, and there withal what was left of the bodies of the four chieftains of the Great Undoing. They brought them into a most fair meadow to the west of Silverstead, where they had piled up a very great bale for the burning. In that meadow was the Doom-ring and Thingstead of the Folk of the Wolf, and they had hallowed it when they had first conquered Silverdale, and it was deemed far holier than the Mote-house aforesaid, wherein the men of the kindred might hold no due court; but rather it was a Feast-hall, and a house where men had converse together, and wherein precious things and tokens of the Fathers were stored up.
 
 ===Chinese===
-次日，他们将其阵亡之人舁至柴堆，并将大覆灭（the Great Undoing）中四位酋长遗体所余之残骸，一并付诸焚化。他们将遗体舁至银镇（Silverstead）以西一片极美之草甸，在那里早已垛起一座极大之柴堆，以供焚化。此草甸之中有狼族（the Folk of the Wolf）之判决环（the Doom-ring）与议事场（Thingstead），乃他们初征服银谷（Silverdale）之时即已祝圣之地；世人视此地为远较前述议事厅（the Mote-house）更为神圣——盖宗族之人于彼厅之中不得举行正式之裁断；彼处实乃一宴厅（Feast-hall），为众人相聚交谈之所，亦为珍藏贵重之物及列祖遗物之处。
+
+次日，他们将其阵亡之人舁至柴堆，并将大倾覆（the Great Undoing）中四位酋长遗体所余之残骸，一并付诸焚化。他们将遗体舁至银镇（Silverstead）以西一片极美之草甸，在那里早已垛起一座极大之柴堆，以供焚化。此草甸之中有狼族（the Folk of the Wolf）之判决环（the Doom-ring）与议事场（Thingstead），乃他们初征服银谷（Silverdale）之时即已祝圣之地；世人视此地为远较前述议事堂（the Mote-house）更为神圣——盖宗族之人于彼厅之中不得举行正式之裁断；彼处实乃一宴厅（Feast-hall），为众人相聚交谈之所，亦为珍藏贵重之物及列祖遗物之处。
 
 ===Original===
 The Thingstead in the meadow was flowery and well-grassed, and a little stream winding about thereby nearly cast a ring around it; and beyond the stream was a full fair grove of oak-trees, very tall and ancient. There then they burned the dead of the Host, wrapped about in exceeding fair raiment. And when the ashes were gathered, the men of Burgdale and the Shepherds left those of their folk for the kindred to bury there in Silverdale; for they said that they had a right to claim such guesting for them that had helped to win back the Dale.
@@ -10221,7 +10424,8 @@ But when the Burning was done and the bale quenched, and the ashes gathered and 
  Till all days be dark and the world have end.
 
 ===Chinese===
-焚化既毕、柴堆熄灭，骨灰收聚安葬（此乃又次日之事），众人乃请出诸旗：狼之颚（the Jaws of the Wolf）、红手（the Red Hand）、银臂（the Silver Arm）、金斛（the Golden Bushel）、破锋剑（the Ragged Sword）、林中之狼（the Wolf of the Woodland）；他们满怀极大之喜悦与凯旋，将诸旗舁入议事厅，悬于高堂之上；又举一块明亮之玻璃圆盘对准太阳，于圣灶（the Holy Hearth）之上借日光以点燃火种；随后便在诸旗之前高歌。下面便是他们在诸旗之前所唱之歌的一部分：
+
+焚化既毕、柴堆熄灭，骨灰收聚安葬（此乃又次日之事），众人乃请出诸旗：狼之颚（the Jaws of the Wolf）、赤手（the Red Hand）、银臂（the Silver Arm）、金斗（the Golden Bushel）、残锋剑（the Ragged Sword）、林中之狼（the Wolf of the Woodland）；他们满怀极大之喜悦与凯旋，将诸旗舁入议事堂，悬于高堂之上；又举一块明亮之玻璃圆盘对准太阳，于圣灶（the Holy Hearth）之上借日光以点燃火种；随后便在诸旗之前高歌。下面便是他们在诸旗之前所唱之歌的一部分：
 
 > 尔等去向何方？自何处来，向何处去？
  
@@ -10323,7 +10527,7 @@ Thus all things throve in Silverdale, and the days wore on toward the summer, an
 
 于是银谷（Silverdale）万物兴旺；日子一天天推向盛夏，推向盛夏之后岁末冬至节（Yuletide）的休歇，推向夺取银谷之后的一年又一年，乃至久远的将来。
 
-## LIII Of the Word Which Hall-Ward of the Steer Had for Folk-Might / 五十三 牛族厅卫向民强所进之言
+## LIII Of the Word Which Hall-Ward of the Steer Had for Folk-Might / 五十三 犍牛族厅卫向民强所进之言
 
 ===Original===
 But of the time then passing, it is to be said that the whole host abode in Silverdale in great mirth and good liking, till they should hear tidings of Dallach and his company, who had followed hotfoot on the fleers of the Dusky Men. And on the tenth day after the battle, Iron-face and his two sons and Stone-face were sitting about sunset under a great oak-tree by that stream-side which ran through the Motestead; there also was Folk-might, somewhat distraught because of his love for the Bride, who was now mending of her hurts. As they sat there in all content they saw folk coming toward them, three in number, and as they drew nigher they saw that it was old Hall-ward of the Steer, and the Sun-beam and Bow-may following him hand in hand.
@@ -10331,7 +10535,8 @@ But of the time then passing, it is to be said that the whole host abode in Silv
 When they came to the brook Bow-may ran up to the elder to help him over the stepping-stones; which she did as one who loved him, as the old man was stark enough to have waded the water waist-deep. She was no longer in her war-gear, but was clad after her wont of Shadowy Vale, in nought but a white woollen kirtle. So she stood in the stream beside the stones, and let the swift water ripple up over her ankles, while the elder leaned on her shoulder and looked down upon her kindly. The Sun-beam followed after them, stepping daintily from stone to stone, so that she was a fair sight to see; her face was smiling and happy, and as she stepped forth on to the green grass the colour flushed up in it, but she cast her eyes adown as one somewhat shamefaced.
 
 ===Chinese===
-至于当时这段时日，须得交代一句：全军驻于银谷之中，极为欢畅满足，只待达拉赫及其部众的消息——他们一路火速穷追黝暗人的溃逃者而去。战后第十日，约莫日落时分，铁面与二子及石面坐于议事坪旁那条溪畔的一棵大橡树之下；民强亦在彼处，因心系正在养伤渐愈的新娘，神思略有不属。众人正安坐闲适之际，见有人向他们走来，共三名；及至行近，认出是牛族（the Steer）的老厅卫，日光与弓娥手牵着手随在其后。
+
+至于当时这段时日，须得交代一句：全军驻于银谷之中，极为欢畅满足，只待达拉赫及其部众的消息——他们一路火速穷追黝暗人的溃逃者而去。战后第十日，约莫日落时分，铁面与二子及石面坐于议事坪旁那条溪畔的一棵大橡树之下；民强亦在彼处，因心系正在养伤渐愈的新娘，神思略有不属。众人正安坐闲适之际，见有人向他们走来，共三名；及至行近，认出是犍牛族（the Steer）的老厅卫，日光与弓娥手牵着手随在其后。
 
 三人行至溪畔，弓娥抢步上前搀扶老者踏石而过；她此举全然出于爱敬——其实以老翁之硬朗，本可涉水没腰而渡。她已不披战甲，而是按幽谷的旧惯，只着一袭白羊毛裙衫。她便立于溪中踏石之旁，任湍急的水流漫过脚踝，老者则倚在她肩头，慈祥地俯视着她。日光随在他们身后，自一块踏石轻盈地挪向另一块，其姿之美，令人赏心悦目；她面带微笑、满心欢喜，待双足踏上青草之时，脸上泛起红晕，却如含羞一般垂下双目。
 
@@ -10345,7 +10550,8 @@ Then Folk-might bade him sit down by him, and all the men sat down again; but th
 Then said Hall-ward: “Folk-might, I have prayed thy kinswoman Bow-may to lead me to thee, that I might speak with thee; and it is good that I find my kinsmen of the Face in thy company; for I would say a word to thee that concerns them somewhat.”
 
 ===Chinese===
-众首领遂在牛族首领面前起身相迎，民强走上前去致意，握其手而吻其颊。厅卫说道：
+
+众首领遂在犍牛族首领面前起身相迎，民强走上前去致意，握其手而吻其颊。厅卫说道：
 
 「宗族的诸位首领，我在世间的挚友们，万安！」
 
@@ -10365,7 +10571,8 @@ Said Hall-ward: “Tell me, Folk-might, hast thou seen my daughter the Bride tod
 Said Folk-might: “Thou knowest thyself that the fever hath left her, and that she is mending.”
 
 ===Chinese===
-民强道：「客人，牛族的武士，你的话向来是好的；若此番你是来有所求于我，那么你的话便好上加好了。」
+
+民强道：「客人，犍牛族的武士，你的话向来是好的；若此番你是来有所求于我，那么你的话便好上加好了。」
 
 厅卫道：「民强，告诉我，你今日可曾见我女儿新娘？」
 
@@ -10407,7 +10614,8 @@ Folk-might was silent, and Hall-ward smiled on him and said:
 Then said Hall-ward stroking his beard: “There will be a seat missing in the Hall of the Steer, and a sore lack in the heart of many a man in Burgdale if the Bride come back to us no more. We looked not to lose the maiden by her wedding; for it is no long way betwixt the House of the Steer and the House of the Face. But now, when I arise in the morning and miss her, I shall take my staff and walk down the street of Burgstead; for I shall say, The Maiden hath gone to see Iron-face my friend; she is well in the House of the Face. And then shall I remember how that the wood and the wastes lie between us. How sayest thou, Alderman?”
 
 ===Chinese===
-厅卫捋着胡须说道：「新娘若不再回来，牛族厅堂里便要空出一个座位，堡谷许多人心中也要深以为缺。我们本不曾料到因她出嫁而失了这女子；因牛族之宅与面神之宅之间原非路途遥远。可如今，我早晨起来想她不见，便会拄着手杖沿堡镇的街道走去；因为我心中会想：这女郎是去看望我的朋友铁面了；她在面神之宅中安好。可随即便会想起，那漫漫林莽与荒原隔在你我之间。长老，你以为如何？」
+
+厅卫捋着胡须说道：「新娘若不再回来，犍牛族厅堂里便要空出一个座位，堡谷许多人心中也要深以为缺。我们本不曾料到因她出嫁而失了这女子；因犍牛族之宅与面神之宅之间原非路途遥远。可如今，我早晨起来想她不见，便会拄着手杖沿堡镇的街道走去；因为我心中会想：这女郎是去看望我的朋友铁面了；她在面神之宅中安好。可随即便会想起，那漫漫林莽与荒原隔在你我之间。长老，你以为如何？」
 
 ===Original===
 “A sore lack it will be,” said Iron-face; “but all good go with her! Though whiles shall I go hatless down Burgstead street, and say, Now will I go fetch my daughter the Bride from the House of the Steer; while many a day’s journey shall lie betwixt us.”
@@ -10417,11 +10625,12 @@ Said Hall-ward: “I will not beat about the bush, Folk-might; what gift wilt th
 Said Folk-might: “Whatever is mine shall be thine; and whatsoever of the Dale the kindred and the poor folk begrudge thee not, that shalt thou have; and deemest thou that they will begrudge thee aught? Is it enough?”
 
 ===Chinese===
-铁面道：「确实是深以为缺；可一切福祉都随她去吧！虽说我日后也会不戴帽子便走下堡镇的街道，口中念着：我如今要去牛族之宅接我女儿新娘回来了——殊不知你我之间已隔着多少日的路程。」
+
+铁面道：「确实是深以为缺；可一切福祉都随她去吧！虽说我日后也会不戴帽子便走下堡镇的街道，口中念着：我如今要去犍牛族之宅接我女儿新娘回来了——殊不知你我之间已隔着多少日的路程。」
 
 厅卫道：「民强，我不兜圈子了：你愿拿什么礼物来换这女子？」
 
-民强道：「凡我所有，皆归于你；凡堡谷之中宗族与贫苦之人不吝于给你的，你皆可取；你以为他们会吝惜什么么？这够不够？」
+民强道：「凡我所有，皆归于你；凡此谷之中宗族与贫苦之人不吝于给你的，你皆可取；你以为他们会吝惜什么么？这够不够？」
 
 ===Original===
 Hall-ward said: “I wot not, chieftain; see thou to it! Bow-may, my friend, bring hither that which I would have from Silverdale for the House of the Steer in payment for our maiden.”
@@ -10431,11 +10640,12 @@ Then Bow-may came forward speedily, and went up to the Sun-beam, and led her by 
 “Folk-might, chief of the Wolf, since thou wouldst take our maiden the Bride away from us, I ask thee to make good her place with this maiden; so that the House of the Steer may not lack, when they who are wont to wed therein come to us and pray us for a bedfellow for the best of their kindred.”
 
 ===Chinese===
+
 厅卫道：「我不晓得，首领；你自己瞧着办吧！我的朋友弓娥，去把我要从银谷带走、用以偿付我们这女子的东西，带到此处来。」
 
 弓娥随即快步上前，走到日光身旁，牵起她的手，将她领到民强、厅卫及诸位首领面前。民强一惊，从地上跃起；说实话，他方才满心想的都是新娘，全然未将其妹放在心上，全不曾料到厅卫意欲何为——旁人却早已猜到了，此刻见他瞠目结舌的模样，皆开怀欢笑。至于日光，立在那里，脸红得如同六月的玫瑰，却直直望着哥哥的脸；只听厅卫说道：
 
-「民强，狼族的首领，你既要将我们的新娘带走，我便要你以此女子来填补她的位子；好叫牛族之宅不至于有所短缺——日后族中惯来通婚之人前来恳求我们、为他们最出色的子弟求一位良配时，不至于落空。」
+「民强，狼族的首领，你既要将我们的新娘带走，我便要你以此女子来填补她的位子；好叫犍牛族之宅不至于有所短缺——日后族中惯来通婚之人前来恳求我们、为他们最出色的子弟求一位良配时，不至于落空。」
 
 ===Original===
 Then became Folk-might smiling and merry like unto the others, and he said: “Chief of the Steer, this gift is thine, together with aught else which thou mayst desire of us.”
@@ -10445,11 +10655,12 @@ Then he kissed the Sun-beam, and said: “Sister, we looked for this to befall i
 She said: “The memory of my people shall not fade from me; yet indeed I ask thee for a gift, to wit, Bow-may, and the two sons of Wood-father that are left since Wood-wicked was slain; and belike the elder and his wife will be fain to go with their sons, and ye will not hinder them.”
 
 ===Chinese===
-民强随即也如旁人一般含笑开怀，说道：「牛族首领，此女是你的了，此外凡你愿向我们索取的，一并随你。」
+
+民强随即也如旁人一般含笑开怀，说道：「犍牛族首领，此女是你的了，此外凡你愿向我们索取的，一并随你。」
 
 他随即吻了日光，说道：「妹妹，我们早料到此事终会以某种方式发生。只是原以为那个带你走的人会在我们这里住上一两个月。罢了，不提这些——你虽不再为银谷的宗族生儿育女，却仍要为他们的朋友和同伴传宗接代。如今你且挑一件愿意从我们这里带走的礼物，好时时记着我们。」
 
-她道：「我族之人，我永不会忘；然而我确实要向你讨一件礼物，那就是弓娥，以及自林邪（Wood-wicked）被杀之后林父所余的两个儿子；多半林父老两口也乐意随儿子同去，你们不会拦阻他们吧？」
+她道：「我族之人，我永不会忘；然而我确实要向你讨一件礼物，那就是弓娥，以及自林恶（Wood-wicked）被杀之后林父所余的两个儿子；多半林父老两口也乐意随儿子同去，你们不会拦阻他们吧？」
 
 ===Original===
 “Even so shall it be done,” said Folk-might, and he was silent a while, pondering; and then he said:
@@ -10475,13 +10686,14 @@ So Hall-ward stood forth and took the Sun-beam’s right hand in his, and said:
 “Now do I take this maiden, Sun-beam of the kindred of the Wolf, and lead her into the House of the Steer, to be in all ways one of the maidens of our House, and to wed in the blood wherein we have been wont to wed. Neither from henceforth let anyone say that this woman is not of the blood of the Steer; for we have given her our blood, and she is of us duly and truly.”
 
 ===Chinese===
+
 厅面道：「我那位兄弟倒并非不通林路之人——这一点诸位去年秋天是领教过的。」
 
-铁面微微一笑，却略带伤色；因他瞧着面神——面神此刻眼中再无旁人，唯有日光；这也不足为奇，因她从未如此美丽。说实话，这位战首心中并非全然畅快；因他想，日光既要去牛族做一介女郎，自己的婚事只怕又要延宕了；他心中暗自半想，若是他牵起她的手、带她穿过野林回家去，只有他与她二人，那该多好；而她羞怯地望着他，似乎猜到了他的心思。然而他深知这不可能——他身为众人推举的战首，岂能为了一己之私扰乱宗族的和局；因他明白这一切皆是为和平而为之。
+铁面微微一笑，却略带伤色；因他瞧着面神——面神此刻眼中再无旁人，唯有日光；这也不足为奇，因她从未如此美丽。说实话，这位战首心中并非全然畅快；因他想，日光既要去犍牛族做一介女郎，自己的婚事只怕又要延宕了；他心中暗自半想，若是他牵起她的手、带她穿过野林回家去，只有他与她二人，那该多好；而她羞怯地望着他，似乎猜到了他的心思。然而他深知这不可能——他身为众人推举的战首，岂能为了一己之私扰乱宗族的和局；因他明白这一切皆是为和平而为之。
 
 于是厅卫走上前来，握住日光的右手，说道：
 
-「我今日收下这女子——狼族宗族的日光——带她进入牛族之宅，从此在各方面做我族中一名女郎，并在我等惯于通婚的血胤之中婚配。自今以后，谁也不得说此女不是牛族的血脉；因我们已将我们的血脉给了她，她千真万确是我们中人。」
+「我今日收下这女子——狼族宗族的日光——带她进入犍牛族之宅，从此在各方面做我族中一名女郎，并在我等惯于通婚的血胤之中婚配。自今以后，谁也不得说此女不是犍牛族的血脉；因我们已将我们的血脉给了她，她千真万确是我们中人。」
 
 ===Original===
 Thereafter they talked together merrily for a little, and then turned toward the houses, for the sun was now down; and as they went Iron-face spake to his son, and said:
@@ -10531,9 +10743,10 @@ And now was a great Folk-mote holden in Silverdale, whereto the Burgdale men and
 Indeed, the most abode not even there a long while; for they loved the wood and its deeds. So they went forth into the wood, and cleared them space to dwell in, and builded them halls such as they loved, and fell to their old woodland crafts of charcoal-burning and hunting, wherein they throve well. And good for Silverdale was their abiding there, since they became a sure defence and stout outpost against all foemen. For the rest, wheresoever they dwelt, they were guest-cherishing and blithe, and were well beloved by all people; and they wedded with the other Houses of the Children of the Wolf.
 
 ===Chinese===
-此时银谷召开了一场盛大的民众大会（the Folk-mote），堡谷人与牧羊之民皆受邀赴会；会上战帅（War-leader）宣告：大军启程之日定在后日。银谷的诸般事务也在会上一一议定：狼之男儿（Men of the Wolf）本欲请林中之民（the Woodlanders）与他们同住于那营建华美之城，任其随意选取其中精美的石屋而居；然而林中之民婉言谢绝，宁可散居于各处，自行在田亩耕作之极界筑屋而处。
 
-说实在的，他们中大多数人连那里也没久住；因为他们钟爱的是林莽与林中营生。于是他们步入林莽，辟出栖身之地，筑起他们所钟爱的厅堂，重操烧炭与狩猎的旧业，很是兴旺。他们留驻于此，于银谷大有裨益，因为由此添了一道可靠的屏藩、一座抵御一切来敌的坚固前哨。至于其余，无论他们何处落脚，皆好客乐天，深受众人爱戴；他们并与狼之子弟（the Children of the Wolf）的其余诸氏通婚。
+此时银谷召开了一场盛大的民众大会（the Folk-mote），堡谷人与牧羊之民皆受邀赴会；会上战首（War-leader）宣告：大军启程之日定在后日。银谷的诸般事务也在会上一一议定：狼之男儿（Men of the Wolf）本欲请林中汉子（the Woodlanders）与他们同住于那营建华美之城，任其随意选取其中精美的石屋而居；然而林中汉子婉言谢绝，宁可散居于各处，自行在田亩耕作之极界筑屋而处。
+
+说实在的，他们中大多数人连那里也没久住；因为他们钟爱的是林莽与林中营生。于是他们步入林莽，辟出栖身之地，筑起他们所钟爱的厅堂，重操烧炭与狩猎的旧业，很是兴旺。他们留驻于此，于银谷大有裨益，因为由此添了一道可靠的屏藩、一座抵御一切来敌的坚固前哨。至于其余，无论他们何处落脚，皆好客乐天，深受众人爱戴；他们并与狼之子民（the Children of the Wolf）的其余诸氏通婚。
 
 ===Original===
 As to the other matters whereof they took rede at this Folk-mote, they had mostly to do with the warding of the Dale, and the learning of the delivered thralls to handle weapons duly. For men deemed it most like that they would have to meet other men of the kindred of the Felons; which indeed fell out as the years wore.
@@ -10553,7 +10766,7 @@ Lastly spake Folk-might and said:
 ===Chinese===
 末了，民强开口说道：
 
-“诸位贵客、并肩作战的弟兄们，我们这新宅——本是旧宅——我们已经四处查看过了，其中所藏货物甚丰，我们自己用之不尽，唯有你们也来用，方能尽其用。因此恳请诸位看在情分上，能带走的尽管带去。倘若你们嫌路途遥远——确实也遥远，因为你们打定主意要穿过林莽前往玫瑰谷，再赶赴堡谷（Burgdale）——我们也会为你们备下驮货的牲口，以及那些能在林间小路上通行的车辆。”
+「诸位贵客、并肩作战的弟兄们，我们这新宅——本是旧宅——我们已经四处查看过了，其中所藏货物甚丰，我们自己用之不尽，唯有你们也来用，方能尽其用。因此恳请诸位看在情分上，能带走的尽管带去。倘若你们嫌路途遥远——确实也遥远，因为你们打定主意要穿过林莽前往玫瑰谷，再赶赴堡谷（Burgdale）——我们也会为你们备下驮货的牲口，以及那些能在林间小路上通行的车辆。」
 
 ===Original===
 Then rose up Fox of Upton and said: “O Folk-might, and ye men of the Wolf, be it known unto you, that if we have done anything for your help in the winning of Silverdale, we have thus done that we might help ourselves also, so that we might live in peace henceforward, and that we might have your friendship and fellowship therewithal, so that here in Silverdale might wax a mighty folk who joined unto us should be strong enough to face the whole world. Such are the redes of wise men when they go a-warring. But we have no will to go back home again made rich with your wealth; this hath been far from our thought in this matter.”
@@ -10561,7 +10774,7 @@ Then rose up Fox of Upton and said: “O Folk-might, and ye men of the Wolf, be 
 And there went up a murmur from all the Burgdalers yea-saying his word.
 
 ===Chinese===
-于是上屯之狐（Fox of Upton）起身说道：“民强啊，还有你们狼之男儿，请听我一言：倘若我们在夺取银谷一事上于你们有所助力，我们之所以如此，也是为自助之计，好使今后得以安居乐业，并与你们结为友盟伙伴；如此一来，银谷这里便能孕育出一支强族，与我们联手，便足以直面整个天下。智者出兵征伐，所谋便是如此。但我们无意揣着你们的财富衣锦还乡；此事我们从未作此想。”
+于是上屯之狐（Fox of Upton）起身说道：「民强啊，还有你们狼之男儿，请听我一言：倘若我们在夺取银谷一事上于你们有所助力，我们之所以如此，也是为自助之计，好使今后得以安居乐业，并与你们结为友盟伙伴；如此一来，银谷这里便能孕育出一支强族，与我们联手，便足以直面整个天下。智者出兵征伐，所谋便是如此。但我们无意揣着你们的财富衣锦还乡；此事我们从未作此想。」
 
 全体堡谷人齐声附和，响起一片赞同之声。
 
@@ -10573,7 +10786,7 @@ But Folk-might took up the word again and spake:
 ===Chinese===
 民强又接过话头，说道：
 
-“堡谷与羊栏（the Sheepcotes）之民啊，你们这番话既见豪气，又见情谊；然而，我们盼望堡谷与银谷之间的林中之路能被开辟通畅，你们日后会常在宴厅与我们相聚，有时还会在战阵之中与我们并肩而立，因此我们不得不恳请诸位：莫要空手而去，使我们蒙羞；否则日后我们有何面目再见你们？石面，我的朋友，你年高德劭、识见深远；因此我请你在这件事上助我们一臂之力，替我们向你本族之人进言，莫让他们在这件事上回绝我们。”
+「堡谷与羊栏（the Sheepcotes）之民啊，你们这番话既见豪气，又见情谊；然而，我们盼望堡谷与银谷之间的林中之路能被开辟通畅，你们日后会常在宴厅与我们相聚，有时还会在战阵之中与我们并肩而立，因此我们不得不恳请诸位：莫要空手而去，使我们蒙羞；否则日后我们有何面目再见你们？石面，我的朋友，你年高德劭、识见深远；因此我请你在这件事上助我们一臂之力，替我们向你本族之人进言，莫让他们在这件事上回绝我们。」
 
 ===Original===
 Then stood up Stone-face and said: “Forsooth, friends, Folk-might is in the right herein; for he may look for anger from the wights that come and go betwixt his kindred and the Gods, if they see us faring back giftless through the woods. Moreover, now that ye have seen Silverdale, ye may wot how rich a land it is of all good things, and able to bring forth enough and to spare. And now meseemeth the Gods love this Folk that shall dwell here; and they shall become a mighty Folk, and a part of our very selves. Therefore let us take the gifts of our friends, and thank them blithely. For surely, as saith Folk-might, henceforth the wood shall become a road betwixt us, and the thicket a halting-place for friends bearing goodwill in their hands.”
@@ -10581,7 +10794,7 @@ Then stood up Stone-face and said: “Forsooth, friends, Folk-might is in the ri
 When he had spoken, men yeasaid his words and forbore the gifts no longer; and the Folk-mote sundered in all loving-kindness.
 
 ===Chinese===
-于是石面起身说道：“诸位朋友，实不相瞒，这件事上民强说得在理；因为倘若他本族与诸神之间那些来来往往的神灵，看见我们空手穿过林莽而归，他便要招致他们的怒火了。再者，你们既已见识了银谷，便可知这是一片何等丰饶的土地，所有美好之物无不具备，出产足以生生有余。如今在我看来，诸神是眷爱将居于此地的这一族人的；他们必将壮大为一支强族，成为我们血肉的一部分。因此，让我们收下朋友的馈赠，欣然道谢吧。因为诚如民强所言：从此往后，林莽将化作我们之间的大道，灌丛将化作手捧善意的友人歇脚之处。”
+于是石面起身说道：「诸位朋友，实不相瞒，这件事上民强说得在理；因为倘若他本族与诸神之间那些来来往往的神灵，看见我们空手穿过林莽而归，他便要招致他们的怒火了。再者，你们既已见识了银谷，便可知这是一片何等丰饶的土地，所有美好之物无不具备，出产足以生生有余。如今在我看来，诸神是眷爱将居于此地的这一族人的；他们必将壮大为一支强族，成为我们血肉的一部分。因此，让我们收下朋友的馈赠，欣然道谢吧。因为诚如民强所言：从此往后，林莽将化作我们之间的大道，灌丛将化作手捧善意的友人歇脚之处。」
 
 他话音既落，众人皆附和其言，不再推辞馈赠；民众大会遂在一片友爱之情中散去。
 
@@ -10605,7 +10818,7 @@ So now she became calm once more, and her face was clad again with the full meas
 
 她随即想道：如今她当治理堡谷人之生活，重又开始她身为族中首领与主事者的日子，重过那操劳女子之生活——而这生活，前些时因刀剑之锋、苦战之需，曾一度离她而去，使她如同孩童一般，任凭那些执刃壮士摆布。
 
-于是她又复归平静，面容重又披上那份美的威严之全体——这威严曾使面神在爱慕她之时不禁心生敬畏；众人望着她，惊异于她的美，说道："她离弃这先祖所居、母亲骨灰所埋的佳谷，心中必有难言之恸。"然而此时她的悲伤已甚微，而希望与对来日的预见却甚多；尽管整条山谷——是的，她足踪所及的每一片叶、每一根枝，那些美屋的每一块石头——对她而言都如同一幅画卷，从此可以永远凝望。
+于是她又复归平静，面容重又披上那份美的威严之全体——这威严曾使面神在爱慕她之时不禁心生敬畏；众人望着她，惊异于她的美，说道：「她离弃这先祖所居、母亲骨灰所埋的佳谷，心中必有难言之恸。」然而此时她的悲伤已甚微，而希望与对来日的预见却甚多；尽管整条山谷——是的，她足踪所及的每一片叶、每一根枝，那些美屋的每一块石头——对她而言都如同一幅画卷，从此可以永远凝望。
 
 ===Original===
 Of the Bride it is to be said that she was now much mended, and she caused men bear her on a litter out into the Marketplace, that she might look on the departure of her folk. She had seen Face-of-god once and again since the Day of Battle, and each time had been kind and blithe with him; and for Iron-face, she loved him so well that she was ever loth to let him depart from her, save when Folk-might was with her.
@@ -10615,7 +10828,7 @@ And now was the Alderman standing beside her, and she said to him: “Friend and
 ===Chinese===
 至于新娘，要说的是她如今伤势已大好，命人抬她坐轿椅出到集市之中，好目送她的族人启程。自决战之日（the Day of Battle）以来，她已与面神见过一两面，每次都待他亲切和悦；至于铁面，她爱他极深，总是舍不得让他离去——除非民强在旁陪伴。
 
-此刻长老正立在她身旁，她对他说："朋友兼亲人，今日便是离别之日；我虽不得不留在此地，也甘愿留下，然而这分离仍令我心痛；因为明日清晨醒来，再也不能差人去请你到我这里来了。我与我的族人之间，情谊确实深厚，从未有任何事从中作梗、损害这份情。亲人啊，我想见一见金鬃，我的表弟，好与他道别；因为谁能知道，此后我是否还能再见到他呢？"
+此刻长老正立在她身旁，她对他说：「朋友兼亲人，今日便是离别之日；我虽不得不留在此地，也甘愿留下，然而这分离仍令我心痛；因为明日清晨醒来，再也不能差人去请你到我这里来了。我与我的族人之间，情谊确实深厚，从未有任何事从中作梗、损害这份情。亲人啊，我想见一见金鬃，我的表弟，好与他道别；因为谁能知道，此后我是否还能再见到他呢？」
 
 ===Original===
 Then went Iron-face and found Face-of-god where he was speaking with Folk-might and the chieftains, and said to him:
@@ -10631,13 +10844,13 @@ She smiled on him, and reached out her hand and said:
 ===Chinese===
 于是铁面走去，在面神正与民强及诸首领说话之处找到了他，对他说道：
 
-"快来，你的表姐新娘要与你说话。"
+「快来，你的表姐新娘要与你说话。」
 
 面神先是一红，随即又转白，却默默随父亲而去；他走到轿椅之前站定，心跳不止——新娘便躺在那轿椅之上，通身白衣，靠在精美的红绸软垫之上。她看起来娇弱，形容憔悴而苍白；但他觉得她是极快乐的。
 
 她朝他微笑，伸出手来，说道：
 
-"欢迎再来，表弟！"他握住她的手吻了吻，几乎要落下泪来——太多关于他们二人幼时之日的回忆一齐涌上心头，将他重重围困；他想起她昔日那份情义，胜过大多数孩童，胜过大多数少女；又想起他一生之中，无一事她不曾有份——直到他在山上发现那座厅堂的那一日为止。
+「欢迎再来，表弟！」他握住她的手吻了吻，几乎要落下泪来——太多关于他们二人幼时之日的回忆一齐涌上心头，将他重重围困；他想起她昔日那份情义，胜过大多数孩童，胜过大多数少女；又想起他一生之中，无一事她不曾有份——直到他在山上发现那座厅堂的那一日为止。
 
 ===Original===
 So he said to her: “Kinswoman, is it well with thee?”
@@ -10667,29 +10880,29 @@ Said she: “O chieftain of the Folk, thou shalt have much to do in Burgdale, an
 He said no more, but stooped down and kissed her lips, and then turned from her, and took his ways to the head of the Host, and fell to asking and answering, and bidding and arraying; and in a little time was his heart dancing with joy to think of the days that lay before him, wherein now all seemed happy.
 
 ===Chinese===
-于是他对她说："表姐，你身子可好？"
+于是他对她说：「表姐，你身子可好？」
 
-"嗯，"她说，"我的伤如今已快痊愈了。"
+「嗯，」她说，「我的伤如今已快痊愈了。」
 
 他沉默了一阵，然后说道：
 
-"那你的心境呢，可还舒畅？"
+「那你的心境呢，可还舒畅？」
 
-"确实舒畅，"她说，"然而你不难想到，我与堡谷这番分离，心中是惆怅的。"
+「确实舒畅，」她说，「然而你不难想到，我与堡谷这番分离，心中是惆怅的。」
 
-他又沉默了，过了一阵说道："你以为这分离是我造成的么？"
+他又沉默了，过了一阵说道：「你以为这分离是我造成的么？」
 
-她和善地朝他微笑，说道："金鬃，我的玩伴，你已成了英勇的武士、伟大的首领；然而你还没伟大到那个地步。这分离背后有许多缘由，既非因你，也非因我。"
+她和善地朝他微笑，说道：「金鬃，我的玩伴，你已成了英勇的武士、伟大的首领；然而你还没伟大到那个地步。这分离背后有许多缘由，既非因你，也非因我。」
 
-"然而，"他说，"不过是多久以前的事，一切还显得那么笃定；我们——我们两人眼前的前景都是那般美满。"
+「然而，」他说，「不过是多久以前的事，一切还显得那么笃定；我们——我们两人眼前的前景都是那般美满。」
 
-"就让那美满仍存吧，"她说，"如今妒意既已消去。这分离之来，多半正因为我们太过笃定，对岁月的侵蚀全无防备；正如一个没有仇敌的部族一般。"
+「就让那美满仍存吧，」她说，「如今妒意既已消去。这分离之来，多半正因为我们太过笃定，对岁月的侵蚀全无防备；正如一个没有仇敌的部族一般。」
 
-他微笑道："正如不久前你族人所遭遇的那样，新娘。"
+他微笑道：「正如不久前你族人所遭遇的那样，新娘。」
 
-她红了脸，把手伸向他，他接过来握住，说道："岁月流转，我还能再见到你么？"
+她红了脸，把手伸向他，他接过来握住，说道：「岁月流转，我还能再见到你么？」
 
-她说："族人的首领啊，你在堡谷有许多事要做，路途又遥远。然而我愿你来见见我的孩子们。别忘了你手中所握的、我手上这信物。但如今你莫再多言，回到你族人那里去吧；因为玩伴啊，这分离毕竟令我伤怀，我不愿将它拖延。珍重！"
+她说：「族人的首领啊，你在堡谷有许多事要做，路途又遥远。然而我愿你来见见我的孩子们。别忘了你手中所握的、我手上这信物。但如今你莫再多言，回到你族人那里去吧；因为玩伴啊，这分离毕竟令我伤怀，我不愿将它拖延。珍重！」
 
 他不再多言，俯身吻了她的嘴唇，然后转身离去，径往大军（the Host）之前列走去，开始问询应答、发号施令、整顿队伍；不多时，他的心便因想到眼前的日子而欢跃起舞——在那日子里，如今一切似乎都美满了。
 
@@ -10703,7 +10916,8 @@ Along with her were Wood-father and Wood-mother, and Wood-wise, now whole of his
 Last of all went those people of the once thralls of the Dusky Men who had cast in their lot with the Burgdalers, and they were exceeding merry; and especially the women of them, they were chattering like the stares in the autumn evening, when they gather from the fields in the tall elm-trees before they go to roost.
 
 ===Chinese===
-于是一切整备停当，只待启程，其时距正午尚差三个时辰。正如民强所许诺的，有数辆由犍牛牵引的轻便辎车，等候大军出发；驮货的犍牛和马匹也不在少数；这些全载满了山谷所赠的精美礼物，如白银、衣物、兵器。其中有许多是苦难之世（the Sorrow）精心所制之物，此后再不必见什么忧愁了。此外，路上的粮草也丰足得很，既有米面酒浆，也有牛羊牲口；一切物什都尽可能精美，安排得妥妥当当。
+
+于是一切整备停当，只待启程，其时距正午尚差三个小时。正如民强所许诺的，有数辆由犍牛牵引的轻便辎车，等候大军出发；驮货的犍牛和马匹也不在少数；这些全载满了山谷所赠的精美礼物，如白银、衣物、兵器。其中有许多是苦难之世（the Sorrow）精心所制之物，此后再不必见什么忧愁了。此外，路上的粮草也丰足得很，既有米面酒浆，也有牛羊牲口；一切物什都尽可能精美，安排得妥妥当当。
 
 打头阵的是牧羊之民；其后是葡藤族与镰族之人；再后是犍牛族、桥族与公牛族之人；殿后的则是面神之宅，由年迈的石面率领。日光要随犍牛族同行——那一族已收她作本族血脉中的少女；虽说她极愿与面神之宅同行，却仍温顺地听从安排，正如一个已得到大恩之人，不愿为小事再起波澜。
 
@@ -10733,17 +10947,17 @@ But Folk-might answered: “Nay, chief of the Sickle, I am not altogether a chie
 
 那无水地（Waterless）的红衣——他先前受了伤，如今已痊愈——张开双臂抱住民强吻了他，说道：
 
-"从这儿一直到堡谷，我一路都要为你和你的族人撒下祝福，尤其为我的好友银臂族的神仆；我愿这些祝福化作咒语，吸引你的脚步转向我们这边；因为我们深爱着你。"
+「从这儿一直到堡谷，我一路都要为你和你的族人撒下祝福，尤其为我的好友银臂族的神仆；我愿这些祝福化作咒语，吸引你的脚步转向我们这边；因为我们深爱着你。」
 
 其余堡谷人也说了类似的话；民强对他们亲切和悦，说道：
 
-"朋友们，别忘了这条路：从你们到我们这里，并不比从我们到你们那里更远。这事的一半，是要由你们来操持的。"
+「朋友们，别忘了这条路：从你们到我们这里，并不比从我们到你们那里更远。这事的一半，是要由你们来操持的。」
 
-"这话不错，"丘冈（the Knolls）的红胡子（Red-beard）说，"但是你瞧，民强，我们不过是些老实庄稼人，不常离开我们的草场和田亩；即便此刻，我想到五月已至，心里已开始被割草之候（haysel）的念头牵动了。而你呢——"（说到这里他红了脸）"我猜想你除了首领的事务之外，几乎无事可做；而我们知道，这种事若搁着不做，也没人会怎么惦记。"
+「这话不错，」丘冈（the Knolls）的红胡子（Red-beard）说，「但是你瞧，民强，我们不过是些老实庄稼人，不常离开我们的草场和田亩；即便此刻，我想到五月已至，心里已开始被割草之候（haysel）的念头牵动了。而你呢——」（说到这里他红了脸）「我猜想你除了首领的事务之外，几乎无事可做；而我们知道，这种事若搁着不做，也没人会怎么惦记。」
 
 民强听了大笑；旁人见他笑了，便也跟着笑，否则出于礼貌本会忍住的。
 
-民强却答道："不然，镰族的首领啊，如今我们既已得享太平，我便不完全是个首领了，多少也要做个庄稼人。况且，你们不必怀疑，我必竭尽全力再来看看这美丽的山谷；因为唯有山与山不会相会。"
+民强却答道：「不然，镰族的首领啊，如今我们既已得享太平，我便不完全是个首领了，多少也要做个庄稼人。况且，你们不必怀疑，我必竭尽全力再来看看这美丽的山谷；因为唯有山与山不会相会。」
 
 ===Original===
 Now spake Face-of-god to Folk-might, smiling and somewhat softly, and said: “Is all forgiven now, since the day when we first felt each other’s arms?”
@@ -10755,9 +10969,9 @@ Then Face-of-god cast his arms about him and kissed him, and turned away toward 
 And now blew up the horns of the Shepherds, and they began to move on amidst the shouting of the men of Silverdale; yet were there amongst the Woodlanders those who wept when they saw their friends verily departing from them.
 
 ===Chinese===
-这时面神微笑着、语调柔和地对民强说道："自从我们初次交手那一日起，如今一切恩怨可都化解了？"
+这时面神微笑着、语调柔和地对民强说道：「自从我们初次交手那一日起，如今一切恩怨可都化解了？」
 
-"是的，全都化解了，"民强说，"我在幽谷曾对你预言过的事如今已经应验——你若肯留意，便能弥补一切已往之事。当日幽谷那个傍晚，你因我这番话恼了我；但是你瞧，那些日子里我比你年长，可以稍稍规劝你几句；而如今，虽不过寥寥数日从你头上过去，却有许多大事经了你的手，你已老成许多。怒气已离你而去，智慧已在心中滋长。至于我，如今可以说出这一句话：愿堡谷之民爱银谷之民，如同我爱你一般；如此则一切皆安。"
+「是的，全都化解了，」民强说，「我在幽谷曾对你预言过的事如今已经应验——你若肯留意，便能弥补一切已往之事。当日幽谷那个傍晚，你因我这番话恼了我；但是你瞧，那些日子里我比你年长，可以稍稍规劝你几句；而如今，虽不过寥寥数日从你头上过去，却有许多大事经了你的手，你已老成许多。怒气已离你而去，智慧已在心中滋长。至于我，如今可以说出这一句话：愿堡谷之民爱银谷之民，如同我爱你一般；如此则一切皆安。」
 
 面神张开双臂抱住他吻了他，然后转身走向石面和他的兄弟厅面——他们正站在面族阵列之首；正在此时，长老走了过来，面容颇有几分黯然凝重，他从战首身边粗鲁地挤了过去，不肯与他说话。
 
@@ -10941,7 +11155,8 @@ Thus then they departed from Silverdale, even as men who were a portion thereof,
 On the morrow morning when they were on their way again Face-of-god left his own folk to go with the House of the Steer a while; and amongst them he fell in with the Sun-beam going along with Bow-may. So they greeted him kindly, and Face-of-god fell into talk with the Sun-beam as they went side by side through a great oak-wood, where for a space was plain greensward bare of all underwood.
 
 ===Chinese===
-次日清晨，众人重新上路，面神暂别自家族人，去陪壮牛之族（the House of the Steer）走一段路；其间正遇见日光与弓女（Bow-may）结伴同行。二人殷勤见礼，面神便与日光并肩而行，一路攀谈。其时他们正穿过一片广阔的橡林，林间有一段平铺的绿草地，寸木不生。
+
+次日清晨，众人重新上路，面神暂别自家族人，去陪犍牛族之宅（the House of the Steer）走一段路；其间正遇见日光与弓娥（Bow-may）结伴同行。二人殷勤见礼，面神便与日光并肩而行，一路攀谈。其时他们正穿过一片广阔的橡林，林间有一段平铺的绿草地，寸木不生。
 
 ===Original===
 So in their talk he said to her: “What deemest thou, my speech-friend, concerning our coming back to guest in Silverdale one day?”
@@ -10959,19 +11174,20 @@ She smiled: “Even so I think thou deemest, Gold-mane. But many things shall hi
 Said he: “Yea, and what things?”
 
 ===Chinese===
-谈话之间，他对她说道："我的言谈之友，关于我们日后重来银谷作客一事，你怎么看？"
 
-她道："路途遥远啊。"
+谈话之间，他对她说道：「我的言友，关于我们日后重来银谷作客一事，你怎么看？」
 
-面神道："那或可阻我们一时，却挡不住我们。"
+她道：「路途遥远啊。」
 
-日光道："诚然如是。"
+面神道：「那或可阻我们一时，却挡不住我们。」
 
-面神道："那又有什么能挡得住我们？莫非你以为我们再也见不到银谷了？"
+日光道：「诚然如是。」
 
-她微微一笑："金鬃，我想你心中也作如是想。只是除却漫长的路途之外，还有许多事会阻我们一时。"
+面神道：「那又有什么能挡得住我们？莫非你以为我们再也见不到银谷了？」
 
-他道："是啊，还有什么事？"
+她微微一笑：「金鬃，我想你心中也作如是想。只是除却漫长的路途之外，还有许多事会阻我们一时。」
+
+他道：「是啊，还有什么事？」
 
 ===Original===
 “Thinkest thou,” said the Sun-beam, “that the winning of Silverstead is the last battle which thou shalt see?”
@@ -10991,27 +11207,28 @@ He laughed and said: “So it is. How many days have gone by since I wandered in
 “Then farewell, Silverdale!” said he, waving his hand toward the north. “War and trouble may bring me back to thee, but it maybe nought else shall. Farewell!”
 
 ===Chinese===
-日光道："你以为攻下银镇（Silverstead），便是你此生所见的最后一战么？"
+日光道：「你以为攻下银镇（Silverstead），便是你此生所见的最后一战么？」
 
-他道："非也，非也。"
+他道：「非也，非也。」
 
-"你那个谷——我们那个谷——从此便能在内里一切太平了么？莫非有一道墙将它团团围住，能永远挡住风雨、瘟疫、饥荒，以及它自家子民的乖张妄作？"
+「你那个谷——我们那个谷——从此便能在内里一切太平了么？莫非有一道墙将它团团围住，能永远挡住风雨、瘟疫、饥荒，以及它自家子民的乖张妄作？」
 
-面神道："你说的正是。迎击此等祸患而加以克服，又或与之搏斗而死——这便是人一生的一大部分。"
+面神道：「你说的正是。迎击此等祸患而加以克服，又或与之搏斗而死——这便是人一生的一大部分。」
 
-她道："是啊，再者，你可曾忘了你如今已是一员大首领，一年之中许多日子族人都须仰你出来任事？"
+她道：「是啊，再者，你可曾忘了你如今已是一员大首领，一年之中许多日子族人都须仰你出来任事？」
 
-他笑道："正是如此。自去秋我在林中流浪至今，才过了多少日子，天下竟已变了这么多！"
+他笑道：「正是如此。自去秋我在林中流浪至今，才过了多少日子，天下竟已变了这么多！」
 
-她道："你今后的日子里要做的事正多，每一件事都如同麦粒，能结出许多子粒来；而人在世上的日子，本就无多。"
+她道：「你今后的日子里要做的事正多，每一件事都如同麦粒，能结出许多子粒来；而人在世上的日子，本就无多。」
 
-他向北挥了挥手，道："那么，银谷，别了！战祸与患难或许还能将我带回你这里，但此外或许再没别的事能够了。别了！"
+他向北挥了挥手，道：「那么，银谷，别了！战祸与患难或许还能将我带回你这里，但此外或许再没别的事能够了。别了！」
 
 ===Original===
 She looked on him fondly but unsmiling, as he went beside her strong and warrior-like. Three paces from him went Bow-may, barefoot, in her white kirtle, but bearing her bow in her hand; a leash of arrows was in her girdle, her quiver hung at her back, and she was girt with a sword. On the other side went Wood-wont and Wood-wise, lightly clad but weaponed. Wood-mother was riding in an ox-wain just behind them, and Wood-father went beside her bearing an axe. Scattered all about them were the men of the Steer, gaily clad, bearing weapons, so that the oak-wood was bright with them, and the glades merry with their talk and singing and laughter, and before them down the glades went the banner of the Steer, and the White Beast led them the nearest way to Burgdale.
 
 ===Chinese===
-她含情脉脉地看着他，却不带笑意；他在她身侧大步而行，雄健矫捷，俨然一员武将。距他三步之遥走着弓女，赤着双足，一袭白色长裙，手中却提着弓；腰带上挂着一组箭，背后悬着箭囊，腰间又佩着一口剑。另一边走着林习（Wood-wont）与林智（Wood-wise），衣着轻简，却也带着兵器。林母（Wood-mother）乘坐于紧随其后的一辆牛车之上，林父（Wood-father）手执一斧，走在她身侧。壮牛之族的汉子三三两两散在他们四周，衣饰鲜丽，个个携着兵器；那片橡林因他们而光华焕发，林间空地因他们的谈话、歌唱与欢笑而喧阗热闹；在他们之前，沿着林间空地一路向前的，是壮牛之族的大旗；那白兽（the White Beast）则引他们抄最近的路，往堡谷而去。
+
+她含情脉脉地看着他，却不带笑意；他在她身侧大步而行，雄健矫捷，俨然一员武将。距他三步之遥走着弓娥，赤着双足，一袭白色长裙，手中却提着弓；腰带上挂着一组箭，背后悬着箭囊，腰间又佩着一口剑。另一边走着林习（Wood-wont）与林智（Wood-wise），衣着轻简，却也带着兵器。林母（Wood-mother）乘坐于紧随其后的一辆牛车之上，林父（Wood-father）手执一斧，走在她身侧。犍牛族的汉子三三两两散在他们四周，衣饰鲜丽，个个携着兵器；那片橡林因他们而光华焕发，林间空地因他们的谈话、歌唱与欢笑而喧阗热闹；在他们之前，沿着林间空地一路向前的，是犍牛族的大旗；那白兽（the White Beast）则引他们抄最近的路，往堡谷而去。
 
 ## LVII How the Host Came Home Again / 五十七 大军归乡
 
@@ -11043,7 +11260,8 @@ Said Face-of-god: “Name the gift, and thou shalt have it; for we deem thee our
 “I am no less,” said Dallach, “as in time to come I may perchance be able to show you. But now I am asking you to suffer a score or two of your men to abide here with me this summer, till I see how this folk newborn again is like to deal with me. For pleasure and a fair life have become so strange to them, that they scarce know what to do with them, or how to live; and unless all is to go awry, I must needs command and forbid; and though belike they love me, yet they fear me not; so that when my commandment pleaseth them, they do as I bid, and when it pleaseth them not, they do contrary to my bidding; for it hath got into their minds that I shall in no case lift a hand against them, which indeed is the very sooth. But your folk they fear as warriors of the world, who have slain the Dusky Men in the Marketplace of Silverstead; and they are of alien blood to them, men who will do as their friend biddeth (think our folk) against them who are neither friends or foes. With such help I shall be well holpen.”
 
 ===Chinese===
-达拉赫道：「我所求不亚于此，来日我或许能向尔等证之。然今我所求者，是请尔等容许二三十名部下于此留驻一夏，直至我看清这群重获新生之民将如何与我相处。因欢乐与美好的生活于他们已变得如此陌生，他们几乎不知如何消受，不知如何度日；除非任一切尽归败坏，我势必发号施令、有所禁断；然他们虽多半爱戴我，却不畏惧我；故我所发命令合其心意时，他们便照办，不合心意时，便反其道而行之；因他们心中已认定我绝不会向他们动手，而这确是实情。然尔等之人，他们则视作当世武士而畏惧之——这些人曾在银镇的市集上斩杀黝暗人；且与他们血统殊异，是些（我们的人如此想）会照朋友之命行事、去对付那些对他们而言既非友亦非敌之人。有此臂助，我便大有依靠了。」
+
+达拉赫道：「我所求不亚于此，来日我或许能向尔等证之。然今我所求者，是请尔等容许二十到四十名部下于此留驻一夏，直至我看清这群重获新生之民将如何与我相处。因欢乐与美好的生活于他们已变得如此陌生，他们几乎不知如何消受，不知如何度日；除非任一切尽归败坏，我势必发号施令、有所禁断；然他们虽多半爱戴我，却不畏惧我；故我所发命令合其心意时，他们便照办，不合心意时，便反其道而行之；因他们心中已认定我绝不会向他们动手，而这确是实情。然尔等之人，他们则视作当世武士而畏惧之——这些人曾在银镇的市集上斩杀黝暗人；且与他们血统殊异，是些（我们的人如此想）会照朋友之命行事、去对付那些对他们而言既非友亦非敌之人。有此臂助，我便大有依靠了。」
 
 ===Original===
 In such wise spake Dallach; and Face-of-god and the chiefs said that so it should be, if men could be found willing to abide in Rosedale for a while. And when the matter was put abroad, there was no lack of such men amongst the younger warriors, who had noted that the dale was fair amongst dales and its women fairer yet amongst women.
@@ -11079,13 +11297,15 @@ So early on the morrow was the Host astir; but ere they came to Wildlake’s Way
 So these went their ways with many kind words; and two hours afterwards all the rest of the Host stood on the level ground of the Portway; but presently were the ranks of war disordered and broken up by the joy of the women and children, as they fell to drawing goodman or brother or lover out of the throng to the way that led speediest to their homesteads and halls. For the War-leader would not hold the Host together any longer, but suffered each man to go to his home, deeming that the men of Burgstead, and chiefly they of the Face and the Steer, would suffice for a company if any need were, and they would be easily gathered to meet any hap.
 
 ===Chinese===
-这些人说着无数温言话语，各自上路；两个时辰之后，大军余众尽数立于港路之平地之上；然顷刻之间，战阵便被妇人孩童之喜乐冲散打乱——她们纷纷从人群里将自己的男人、或兄弟、或情郎拉出来，拽向通往自家农舍厅堂最快捷的那条路。因战首不愿再将大军拘作一处，任凭众人各自归家；他以为堡镇之人，尤其是面族与犍牛族之人，若遇何需用，足可成一队之用，且容易召集以应对任何变故。
+
+这些人说着无数温言话语，各自上路；两个小时之后，大军余众尽数立于港路之平地之上；然顷刻之间，战阵便被妇人孩童之喜乐冲散打乱——她们纷纷从人群里将自己的男人、或兄弟、或情郎拉出来，拽向通往自家农舍厅堂最快捷的那条路。因战首不愿再将大军拘作一处，任凭众人各自归家；他以为堡镇之人，尤其是面族与犍牛族之人，若遇何需用，足可成一队之用，且容易召集以应对任何变故。
 
 ===Original===
 So now the men of the Middle and Lower Dale made for their houses by the road and the lanes and the meadows, and the men of the Upper Dale and Burgstead went their ways along the Portway toward their halls, with the throng of women and children that had come out to meet them. And now men came home when it was yet early, and the long day lay before them; and it was, as it were, made giddy and cumbered with the exceeding joy of return, and the thought of the day when the fear of death and sundering had been ever in their hearts. For these new hours were full of the kissing and embracing of lovers, and the sweetness of renewed delight in beholding the fair bodies so sorely desired, and hearkening the soft wheedling of longed-for voices. There were the cups of friends beneath the chestnut trees, and the talk of the deeds of the fighting-men, and of the heavy days of the home-abiders; many a tale told oft and o’er again. There was the singing of old songs and of new, and the beholding the well-loved nook of the pleasant places, which death might well have made nought for them; and they were sweet with the fear of that which was past, and in their pleasantness was fresh promise for the days to come.
 
 ===Chinese===
-于是中谷与下谷之人沿大路、小径、草甸奔自家屋舍而去，上谷与堡镇之人则携着一群群出来迎接的妇人孩童，沿港路归向各自的厅堂。此时众人归家尚早，漫长一日仍铺展于前；这一日仿佛因归来之极度喜乐而令人目眩神摇、不胜负荷，又因忆起那段死亡离散之忧常驻心头的日子而百感交集。因这些崭新的时辰里满是情人们的亲吻与拥抱，满是重新得见那朝思暮想的美好身躯所涌起之甜蜜欢愉，满是聆听那梦萦魂牵之温柔嗓音所唤起之欣慰。栗树之下，故交举杯；谈说武士之功勋、居家者之艰难岁月；一段故事，反复传讲，不厌其烦。有旧曲新歌的吟唱，有重睹那些心爱角落、宜人之地——那些死亡本可轻易使之化为乌有之处；往昔之恐惧反使眼前愈发甘甜，而这甘美之中，又蕴着来日崭新的期许。
+
+于是中谷与下谷之人沿大路、小径、草甸奔自家屋舍而去，上谷与堡镇之人则携着一群群出来迎接的妇人孩童，沿港路归向各自的厅堂。此时众人归家尚早，漫长一日仍铺展于前；这一日仿佛因归来之极度喜乐而令人目眩神摇、不胜负荷，又因忆起那段死亡离散之忧常驻心头的日子而百感交集。因这些崭新的时光里满是情人们的亲吻与拥抱，满是重新得见那朝思暮想的美好身躯所涌起之甜蜜欢愉，满是聆听那梦萦魂牵之温柔嗓音所唤起之欣慰。栗树之下，故交举杯；谈说武士之功勋、居家者之艰难岁月；一段故事，反复传讲，不厌其烦。有旧曲新歌的吟唱，有重睹那些心爱角落、宜人之地——那些死亡本可轻易使之化为乌有之处；往昔之恐惧反使眼前愈发甘甜，而这甘美之中，又蕴着来日崭新的期许。
 
 ===Original===
 So amid their joyance came evening and nightfall; and though folk were weary with the fullness of delight, yet now for many their weariness led them to the chamber of love before the rest of deep night came to them to make them strong for the happy life to be begun again on the morrow.
@@ -11093,9 +11313,10 @@ So amid their joyance came evening and nightfall; and though folk were weary wit
 House by house they feasted, and few were the lovers that sat not together that even. But Face-of-god and the Sun-beam parted at the door of the House of the Face; for needs must she go with her new folk to the House of the Steer, and needs must Face-of-god be amongst his own folk in that hour of high-tide, and sit beside his father beneath the image of the God with the ray-begirt head.
 
 ===Chinese===
+
 于是在他们的欢庆之中，暮色降临，夜幕四合；众人虽因欢愉之满溢而疲惫，然此时对许多人而言，这份疲惫反将他们引向了爱之密室——待到深夜酣眠来临，使他们养足精神，好在明日重启那幸福的生活。
 
-他们挨家挨户地设宴欢庆，那一晚情人们鲜有不并肩而坐者。然面神与日光在面神之宅门前依依惜别；因她必须随她的新族人前往犍牛之宅，而面神也必须在这欢庆高潮之时刻与自家族人同在，坐在父亲身旁，在那尊首级环绕光芒的神像之下。
+他们挨家挨户地设宴欢庆，那一晚情人们鲜有不并肩而坐者。然面神与日光在面神之宅门前依依惜别；因她必须随她的新族人前往犍牛之宅，而面神也必须在这欢庆高潮之时刻与自家族人同在，坐在父亲身旁，在那尊头颅环绕光芒的神像之下。
 
 ## LVIII How the Maiden Ward Was Held in Burgdale / 五十八 堡谷中少女守如何举行
 
@@ -11121,7 +11342,8 @@ Indeed she seemed somewhat changed from what she had been of late; she was sober
 So wore the days toward Midsummer, when the wheat was getting past the blossoming, and the grass in the mown fields was growing deep green again after the shearing of the scythe; when the leaves were most and biggest; when the roses were beginning to fall; when the apples were reddening, and the skins of the grape-berries gathering bloom. High aloft floated the light clouds over the Dale; deep blue showed the distant fells below the ice-mountains; the waters dwindled; all things sought the shadow by daytime, and the twilight of even and the twilight of dawn were but sundered by three hours of half-dark night.
 
 ===Chinese===
-日子便如此向仲夏推移，彼时麦已过花期，割过的草场经镰刀一剪之后又生出深绿的新草；树叶最密最盛；玫瑰开始凋落；苹果渐渐转红，葡萄果皮上凝起一层霜粉。淡云高悬于谷之上空；冰山之下远处的峰峦显出深蓝；水势渐瘦；白昼间万物皆趋就阴凉，而黄昏之暮色与黎明之曙光之间，不过隔了三个时辰的半明之夜。
+
+日子便如此向仲夏推移，彼时麦已过花期，割过的草场经镰刀一剪之后又生出深绿的新草；树叶最密最盛；玫瑰开始凋落；苹果渐渐转红，葡萄果皮上凝起一层霜粉。淡云高悬于谷之上空；冰山之下远处的峰峦显出深蓝；水势渐瘦；白昼间万物皆趋就阴凉，而黄昏之暮色与黎明之曙光之间，不过隔了三个小时的半暗之夜。
 
 ===Original===
 So in the bright forenoon were seventeen brides assembled in the Gate of Burgstead (but of the rest of the Dale were twenty and three looked for), and with these was the Sun-beam, her face as calm as the mountain lake under a summer sunset, while of the others many were restless, and babbling like April throstles; and not a few talked to her eagerly, and in their restless love of her dragged her about hither and thither.
@@ -11147,7 +11369,8 @@ There then were they gathered under the cliff-wall of the Portway; and by the ro
 Forsooth they were a lovely sight to look on, for no fairer women might be seen in the world; and the eldest of them was scant of five and twenty winters. Every maiden was clad in as goodly raiment as she might compass; their sleeves and gown-hems and girdles, yea, their very shoes and sandals were embroidered so fairly and closely, that as they shifted in the sun they changed colour like the kingfisher shooting from shadow to sunshine. According to due custom every maiden bore some weapon. A few had bows in their hands and quivers at their backs; some had nought but a sword girt to their sides; some bore slender-shafted spears, so as not to overburden their shapely hands; but to some it seemed a merry game to carry long and heavy thrust-spears, or to bear great war-axes over their shoulders. Most had their flowing hair coifed with bright helms; some had burdened their arms with shields; some bore steel hauberks over their linen smocks: almost all had some piece of war-gear on their bodies; and one, to wit, Steed-linden of the Sickle, a tall and fair damsel, was so arrayed that no garment could be seen on her but bright steel war-gear.
 
 ===Chinese===
-她们诚然是一道赏心悦目的景象，世间再也见不到比她们更美的女子了；其中年最长者也不过堪堪二十五岁。每一位少女都尽力穿戴上她所能办到的最华美的衣裳；她们的衣袖、裙摆、腰带，乃至鞋子和凉履，都绣得极为精细华美，在阳光下移动时，色泽变幻如翠鸟自阴影中掠入阳光。按照习俗，每一位少女都带有某种兵器。少数人手持弓、背挎箭囊；有些人腰间只佩一把剑；有些人执杆身纤细的长矛，以免累赘她们秀美的双手；但有些人觉得手执又长又重的刺矛，或肩负大战斧，是一场欢乐的游戏。大多数人那飘垂的长发上都戴着明亮的头盔；有些人臂上挎着盾牌；有些人在亚麻罩衣外披着钢制锁子甲：几乎每个人身上都有某件战具；其中一位，即镰刀氏之驹楯（Steed-linden of the Sickle），一位高挑美貌的少女，装束如此：身上只见明亮的钢制战具，别无他衣。
+
+她们诚然是一道赏心悦目的景象，世间再也见不到比她们更美的女子了；其中年最长者也不过堪堪二十五岁。每一位少女都尽力穿戴上她所能办到的最华美的衣裳；她们的衣袖、裙摆、腰带，乃至鞋子和凉履，都绣得极为精细华美，在阳光下移动时，色泽变幻如翠鸟自阴影中掠入阳光。按照习俗，每一位少女都带有某种兵器。少数人手持弓、背挎箭囊；有些人腰间只佩一把剑；有些人执杆身纤细的长矛，以免累赘她们秀美的双手；但有些人觉得手执又长又重的刺矛，或肩负大战斧，是一场欢乐的游戏。大多数人那飘垂的长发上都戴着明亮的头盔；有些人臂上挎着盾牌；有些人在亚麻罩衣外披着钢制锁子甲：几乎每个人身上都有某件战具；其中一位，即镰族之驹楯（Steed-linden of the Sickle），一位高挑美貌的少女，装束如此：身上只见明亮的钢制战具，别无他衣。
 
 ===Original===
 As for the Sun-beam, she was clad in a white kirtle embroidered from throat to hem with work of green boughs and flowers of the goodliest fashion, and a garland of roses on her head. Dale-warden himself was girt to her side by a girdle fair-wrought of golden wire, and she bore no other weapon or war-gear; and she let him lie quiet in his scabbard, nor touched the hilts once; whereas some of the other damsels would be ever drawing their swords out and thrusting them back. But all noted that goodly weapon, the yoke-fellow of so many great deeds.
@@ -11252,6 +11475,7 @@ And so at last, when the maidens had been all alone a while, and it was now hard
  O heart! O the wonder whence longing has birth!
 
 ===Chinese===
+
 如此到了最后，少女们独处了一会儿，此时已近日落，她们聚拢成一圈，开始歌唱；桥宅之金娘（Gold-may of the House of the Bridge），一位歌喉最甜美的歌手，站在圈中领唱。以下是她们歌辞大意：
 
 > 太阳不肯留驻；光明正在变迁，
@@ -11277,7 +11501,7 @@ And so at last, when the maidens had been all alone a while, and it was now hard
 > 我们订盟之日所将赢得的、它所赐的馈赠，
  
 
- 便是此谷供我们安身，以及其中珍贵的时辰。
+ 便是此谷供我们安身，以及其中珍贵的时日。
 > 太阳啊，你今正西沉！然而回来吧，且看一看，
  
 
@@ -11355,9 +11579,9 @@ As for the Sun-beam, she had been very quiet the day long, speaking as little as
 “Nay, nay,” she said, “it may not be. Surely the Burgstead grooms look to thee to lead them to the gate; and surely in the House of the Face they look to see thee before any other. Nay, Gold-mane, my dear, we must needs go by the Portway.”
 
 ===Chinese===
-“那么来吧，我的朋友；你看！他们各自走各自的路，往自家的厅堂去；至于你，我已为你选了一条路——走过那边那座小木桥，再走过沾露的草甸，在这全年最好的傍晚里。”
+「那么来吧，我的朋友；你看！他们各自走各自的路，往自家的厅堂去；至于你，我已为你选了一条路——走过那边那座小木桥，再走过沾露的草甸，在这全年最好的傍晚里。」
 
-“不，不，”她说，“这怎么行。堡镇的新郎们一定指望你领他们到城门去；面神之宅（the House of the Face）里的人也一定等着你比谁都先到。不，金鬃（Gold-mane），我的亲爱，我们必须走港路。”
+「不，不，」她说，「这怎么行。堡镇的新郎们一定指望你领他们到城门去；面神之宅（the House of the Face）里的人也一定等着你比谁都先到。不，金鬃（Gold-mane），我的亲爱，我们必须走港路。」
 
 ===Original===
 He said: “We shall be home but a very little while after the first, for the way I tell of is as short as the Portway. But hearken, my sweet! When we are in the meadows we shall sit down for a minute on a bank under the chestnut trees, and thence watch the moon coming up over the southern cliffs. And I shall behold thee in the summer night, and deem that I see all thy beauty; which yet shall make me dumb with wonder when I see it indeed in the house amongst the candles.”
@@ -11365,9 +11589,9 @@ He said: “We shall be home but a very little while after the first, for the wa
 “O nay,” she said, “by the Portway shall we go; the torchbearers shall be abiding thee at the gate.”
 
 ===Chinese===
-他说：“我们只会比最先到的人晚一点点到家，因为我说的这条路和港路一样近。可是听我说，我的心肝！到了草甸之上，我们要在栗树下的一处土坡上坐一会儿，从那里看月亮从南边悬崖上升起。我将在夏夜中端详你，自以为已尽见你的美貌；然而这美貌将来在屋中烛光之下真个看见时，仍将使我惊奇得说不出话来。”
+他说：「我们只会比最先到的人晚一点点到家，因为我说的这条路和港路一样近。可是听我说，我的心肝！到了草甸之上，我们要在栗树下的一处土坡上坐一会儿，从那里看月亮从南边悬崖上升起。我将在夏夜中端详你，自以为已尽见你的美貌；然而这美貌将来在屋中烛光之下真个看见时，仍将使我惊奇得说不出话来。」
 
-“啊，不行，”她说，“我们走港路吧；擎火把的人一定在城门处等你了。”
+「啊，不行，」她说，「我们走港路吧；擎火把的人一定在城门处等你了。」
 
 ===Original===
 Spake Face-of-god: “Then shall we rise up and wend first through a wide treeless meadow, wherein amidst the night we shall behold the kine moving about like odorous shadows; and through the greyness of the moonlight thou shalt deem that thou seest the pink colour of the eglantine blossoms, so fragrant they are.”
@@ -11375,9 +11599,9 @@ Spake Face-of-god: “Then shall we rise up and wend first through a wide treele
 “O nay,” she said, “but it is meet that we go by the Portway.”
 
 ===Chinese===
-面神说：“然后我们便起身，先走过一片宽阔无树的草甸，夜里我们会在其中看见牛群走动，犹如散发气味的阴影；在苍白的月光中，你会以为自己看见了野蔷薇花朵的粉色，它们是如此芬芳。”
+面神说：「然后我们便起身，先走过一片宽阔无树的草甸，夜里我们会在其中看见牛群走动，犹如散发气味的阴影；在苍白的月光中，你会以为自己看见了野蔷薇花朵的粉色，它们是如此芬芳。」
 
-“啊，不行，”她说，“我们理当走港路才是。”
+「啊，不行，」她说，「我们理当走港路才是。」
 
 ===Original===
 But he said: “Then from the wide meadow come we into a close of corn, and then into an orchard-close beyond it. There in the ancient walnut-tree the owl sitteth breathing hard in the nighttime; but thou shalt not hear him for the joy of the nightingales singing from the apple-trees of the close. Then from out of the shadowed orchard shall we come into the open town-meadow, and over its daisies shall the moonlight be lying in a grey flood of brightness.
@@ -11389,13 +11613,14 @@ But he said: “Then from the wide meadow come we into a close of corn, and then
 “But lo! at last at the garden’s end is the yew-walk arched over for thee, and thou canst not see whereby to enter it; but I, I know it, and I lead thee into and along the dark tunnel through the moonlight, and thine hand is not weary of mine as we go. But at the end shall we come to a wicket, which shall bring us out by the gable-end of the Hall of the Face. Turn we about its corner then, and there are we blinking on the torches of the torchbearers, and the candles through the open door, and the hall ablaze with light and full of joyous clamour, like the balefire in the dark night kindled on a ness above the sea by fisher-folk remembering the Gods.”
 
 ===Chinese===
-但是他说：“然后从那片宽阔草甸出来，我们便走进一片麦田，再走进麦田那边的一片果园。那棵古老的核桃树上，夜里猫头鹰坐在那里喘着粗气；可是你不会听得见它，因为果园中苹果树上的夜莺唱得正欢。然后从那阴影笼罩的果园中出来，我们便走进开阔的镇上草甸，月光会如一道灰白的明亮洪流，铺洒在雏菊之上。
 
-“从那里穿过草甸到翻滚河（the Weltering Water）的岸边，路很短；河对面便是面神家那美丽的花园；我已在花园里为你备下一只小舟，把我们渡过夜色漆黑的水面——那水在月亮照射之处，会像摇曳的白色火焰；在阴影笼罩之处，则像万物皆空的虚无。然后我们便到了花园里，看见厅堂的窗子一片金黄，听见厅堂中的欢笑声越过花丛传来，与树上夜莺的歌声交融在一起。然后我们便沿着草径走去，径旁的石竹、康乃馨和薰衣草吐出芬芳，为我们提神——我们闻着那已开败的玫瑰之气、百合之蜜甜，已觉昏然欲醉了。
+但是他说：「然后从那片宽阔草甸出来，我们便走进一片麦田，再走进麦田那边的一片果园。那棵古老的核桃树上，夜里猫头鹰坐在那里喘着粗气；可是你不会听得见它，因为果园中苹果树上的夜莺唱得正欢。然后从那阴影笼罩的果园中出来，我们便走进开阔的镇上草甸，月光会如一道灰白的明亮洪流，铺洒在雏菊之上。
 
-“这一切都是为你准备的，今夜只为你一人而设；许多你尚不知晓的花朵，今夜若你的脚不从旁经过，它们将会悲伤；我所为你铺就的婚路，若在这爱之阁（the Chamber of Love）之夜少了你，便会落空。
+「从那里穿过草甸到翻滚河（the Weltering Water）的岸边，路很短；河对面便是面神家那美丽的花园；我已在河岸为你备下一只小舟，把我们渡过夜色漆黑的水面——那水在月亮照射之处，会像摇曳的白色火焰；在阴影笼罩之处，则像万物皆空的虚无。然后我们便到了花园里，看见厅堂的窗子一片金黄，听见厅堂中的欢笑声越过花丛传来，与树上夜莺的歌声交融在一起。然后我们便沿着草径走去，径旁的石竹、康乃馨和薰衣草吐出芬芳，为我们提神——我们闻着那已开败的玫瑰之气、百合之蜜甜，已觉昏然欲醉了。
 
-“看哪！终于在花园的尽头，是为你在紫杉夹道、拱覆成廊之处；你看不见从何处可以进去；可是我，我知道，我领着你走进这条穿过月光的暗黑隧道，走着走着，你的手也不曾厌倦我的手。但走到尽头，我们会来到一道小门，它会把我们带到面神之厅（the Hall of the Face）的山墙尽头。绕过它的墙角，我们便迎着擎火把者的火光眨眼，迎着敞开的门里透出的烛光眨眼——厅中灯火辉煌，充满了欢腾的喧闹，犹如渔人在夜里于海岬之上、为追念诸神而点燃的篝火。”
+「这一切都是为你准备的，今夜只为你一人而设；许多你尚不知晓的花朵，今夜若你的脚不从旁经过，它们将会悲伤；我所为你铺就的婚路，若在这爱之阁（the Chamber of Love）之夜少了你，便会落空。
+
+「看哪！终于在花园的尽头，是为你在紫杉夹道、拱覆成廊之处；你看不见从何处可以进去；可是我，我知道，我领着你走进这条穿过月光的暗黑隧道，走着走着，你的手也不曾厌倦我的手。但走到尽头，我们会来到一道小门，它会把我们带到面神之厅（the Hall of the Face）的山墙尽头。绕过它的墙角，我们便迎着擎火把者的火光眨眼，迎着敞开的门里透出的烛光眨眼——厅中灯火辉煌，充满了欢腾的喧闹，犹如渔人在夜里于海岬之上、为追念诸神而点燃的篝火。」
 
 ===Original===
 “O nay,” she said, “but by the Portway must we go; the straightest way to the Gate of Burgstead.”
@@ -11403,7 +11628,7 @@ But he said: “Then from the wide meadow come we into a close of corn, and then
 In vain she spake, and knew not what she said; for even as he was speaking he led her away, and her feet went as her will went, rather than her words; and even as she said that last word she set her foot on the first board of the footbridge; and she turned aback one moment, and saw the long line of the rock-wall yet glowing with the last of the sunset of midsummer, while as she turned again, lo! before her the moon just beginning to lift himself above the edge of the southern cliffs, and betwixt her and him all Burgdale, and Face-of-god moreover.
 
 ===Chinese===
-“啊，不行，”她说，“我们必须走港路；那才是去堡镇城门最直的路。”
+「啊，不行，」她说，「我们必须走港路；那才是去堡镇城门最直的路。」
 
 她说也徒然，自己也不知道说了什么；因为他说着话便已牵着她走开，她的脚是随她的心走的，而非随她的话；正当她说出最后一个字时，她的一只脚已踏上了小木桥的第一块板；她回头一望，只见那一道长长的石壁仍在仲夏夕阳的最后一抹余晖中发亮；再转回头时，看哪！她面前，月亮正从南边悬崖的边缘刚刚升起，而她与月亮之间，是整个堡谷，还有面神。
 
@@ -11413,7 +11638,8 @@ Thus then they crossed the bridge into the green meadows, and through the closes
 So at last those twain went up the sun-bright Hall hand in hand in all their loveliness, and up on to the dais, and stood together by the middle seat; and the tumult of the joy of the kindred was hushed for a while as they saw that there was speech in the mouth of the War-leader.
 
 ===Chinese===
-他们便如此过了桥，走进青青草甸，穿过一块块田亩，走进面神家之花园，直抵厅门；在他们之前已有了别的新娘新郎（因为有六位新郎把新娘领回了面神之宅）；但没有人觉得族民的战首（War-leader）以及引领着他的那份爱这样做有何不妥。老石面（Stone-face）说：“谷中花园里的蜂巢一排接一排，那么多，我们何至于吝惜一对任性恋人虚掷的一两个时辰烛光呢。”
+
+他们便如此过了桥，走进青青草甸，穿过一块块田亩，走进面神家之花园，直抵厅门；在他们之前已有了别的新娘新郎（因为有六位新郎把新娘领回了面神之宅）；但没有人觉得族民的战首（War-leader）以及引领着他的那份爱这样做有何不妥。老石面（Stone-face）说：「谷中花园里的蜂巢一排接一排，那么多，我们何至于吝惜一对任性恋人虚掷的一小时烛光呢。」
 
 于是这一对终于手牵手、带着他们的万种风华，走上阳光灿烂的厅堂，走上高台，并肩站在中间的座旁；亲族们欢乐的喧腾暂时安静下来，因为他们看见战首口中有话要说。
 
@@ -11425,11 +11651,11 @@ A mighty shout went rattling about the timbers of the roof in answer to his word
 But spake Iron-face unheard amidst the clamour of the Hall: “How fares it now with my darling and my daughter, who dwelleth amongst strangers in the land beyond the wildwood?”
 
 ===Chinese===
-他便在众人面前张开双手，高声喊道：“我既在圣猪（the Holy Boar）之前发誓娶世间最美的女子为妻，我这誓守得如何？”
+他便在众人面前张开双手，高声喊道：「我既在圣猪（the Holy Boar）之前发誓娶世间最美的女子为妻，我这誓守得如何？」
 
 一声震天的呐喊回荡在屋梁之间，作为对他这句话的回答；仰头望向厅堂山墙的人说，他们看见那位光芒环绕的神像，因喜悦而对济济一堂的族民露出了微笑。
 
-但铁面（Iron-face）在厅堂的喧腾中，说了一句谁也没听见的话：“我心爱的、我的女儿，如今在那野林之外的异乡、在陌生人之中，可过得好么？”
+但铁面（Iron-face）在厅堂的喧腾中，说了一句谁也没听见的话：「我心爱的、我的女儿，如今在那野林之外的异乡、在陌生人之中，可过得好么？」
 
 ## LIX The Behest of Face-of-God to the Bride Accomplished: A Motestead Appointed for the Three Folks, to Wit, the Men of Burgdale, the Shepherds, and the Children of the Wolf / 五十九 面神对新娘之托得偿：为三族之民——即堡谷之人、牧羊之民与狼之子民——约定一处议事坪
 
@@ -11475,11 +11701,11 @@ Said Bow-may: “It is well both with all those and with me; and my heart laughs
 But all men looked on the child in her arms and wondered what it was. But Bow-may took the babe, which was both fair and great, and set it on the knees of the Bride, and said:
 
 ===Chinese===
-于是民强起身说道："向我友善的朋友、我族之女，致以美好的问候与爱意！弓娥啊，所有友善女子之中最善者，你可安好？我的妹妹、面神我的兄弟可安好？我们在那佳美山谷中的朋友与帮手们又如何？"
+于是民强起身说道：「向我友善的朋友、我族之女，致以美好的问候与爱意！弓娥啊，所有友善女子之中最善者，你可安好？我的妹妹、面神我的兄弟可安好？我们在那佳美山谷中的朋友与帮手们又如何？」
 
-弓娥说："他们众人和我都好；我的心因见到你、民强，见到这些勇者的长老，以及我们可爱的妹妹新娘而欢笑。但我从面神那里带了一句话给你：你要不要我在此处传达？"
+弓娥说：「他们众人和我都好；我的心因见到你、民强，见到这些勇者的长老，以及我们可爱的妹妹新娘而欢笑。但我从面神那里带了一句话给你：你要不要我在此处传达？」
 
-"自然要的，"民强说着走上前来，握住她的手，吻了她的双颊和嘴唇。新娘也走上前来，张开双臂抱住她，吻了她；她二人在两旁引着她，走到高台上民强身旁的一个座位。
+「自然要的，」民强说着走上前来，握住她的手，吻了她的双颊和嘴唇。新娘也走上前来，张开双臂抱住她，吻了她；她二人在两旁引着她，走到高台上民强身旁的一个座位。
 
 众人都望着她怀中的孩子，不知是怎么回事。弓娥却抱起那婴孩——那孩子既俊美又壮健——将他放在新娘的膝上，说道：
 
@@ -11491,11 +11717,11 @@ Then the Bride kissed Bow-may again, and fell to fondling of the child, which wa
 But she spake again: “To thee also, Folk-might, I have a message from Face-of-god, who saith: ‘Mighty warrior, friend and fellow, all things thrive with us, and we are happy. Yet is there a hollow place in our hearts which grieveth us, and only thou and thine may amend it. Though whiles we hear tell of thee, yet we see thee not, and fain were we, might we see thee, and wot if the said tales be true. Wilt thou help us somewhat herein, or wilt thou leave us all the labour? For sure we be that thou wilt not say that thou rememberest us no more, and that thy love for us is departed.’ This is his message, Folk-might, and he would have an answer from thee.”
 
 ===Chinese===
-"面神这样说：『朋友兼亲人，深受爱重的玩伴，你从前在悲伤中所求于我的礼物，如今便在欢乐中收下吧；对你朋友之子，尽你所能施以一切美意。我从前在面神之宅的花园中给你的那枚戒指，请你交给我那忠实而深爱的弓娥，作为我履行所托的信物。』"
+「面神这样说：『朋友兼亲人，深受爱重的玩伴，你从前在悲伤中所求于我的礼物，如今便在欢乐中收下吧；对你朋友之子，尽你所能施以一切美意。我从前在面神之宅的花园中给你的那枚戒指，请你交给我那忠实而深爱的弓娥，作为我履行所托的信物。』」
 
 于是新娘又吻了弓娥，便开始抚弄那孩子——那孩子还舍不得离开弓娥。
 
-她又说道："民强，面神也有一句话给你，他说：『英勇的武士，朋友和同袍，我们这里百事兴旺，我们很快乐。然而我们心中有一处空缺令我们伤感，唯有你和你的族人才能弥补。虽然我们时或听人谈起你，却见不到你；我们多盼能见你一面，好知道那些传闻是否属实。你愿否在此事上略略助我们一臂之力，还是要把所有操劳都留给我们？因为我们确信，你绝不会说你已不再记挂我们，你对我们的情谊已经消逝。』民强，这就是他的话，他要你给一个答复。"
+她又说道：「民强，面神也有一句话给你，他说：『英勇的武士，朋友和同袍，我们这里百事兴旺，我们很快乐。然而我们心中有一处空缺令我们伤感，唯有你和你的族人才能弥补。虽然我们时或听人谈起你，却见不到你；我们多盼能见你一面，好知道那些传闻是否属实。你愿否在此事上略略助我们一臂之力，还是要把所有操劳都留给我们？因为我们确信，你绝不会说你已不再记挂我们，你对我们的情谊已经消逝。』民强，这就是他的话，他要你给一个答复。」
 
 ===Original===
 Then laughed Folk-might and said: “Sister Bow-may, seest thou these weaponed men hereby?”
@@ -11509,15 +11735,16 @@ Then Crow stood forth and greeted Bow-may friendly, and said: “Friend Bow-may,
 Then said Folk-might: “What say’st thou to the message, Bow-may?”
 
 ===Chinese===
-民强听了大笑，说道："弓娥妹妹，你可见到旁边这些执兵器的人？"
 
-"见到了，"她说。
+民强听了大笑，说道：「弓娥妹妹，你可见到旁边这些执兵器的人？」
 
-他说："这些人带给面神我兄弟一句话。疾箭者克劳（Crow the Shaft-speeder），站出来，把我教给你口传的话——一字不漏地——告诉你朋友弓娥。"
+「见到了，」她说。
 
-于是克劳站上前去，友善地向弓娥致意，说道："弓娥朋友，这是我们长老的话：『朋友和帮手啊，在你们赠予我们的这条山谷之中，百事兴旺；三年的光阴并未使我们衰老，我们的记忆也未尝减退。我们极其渴望见到你们，在银谷款待你们——这一日终将到来。与此同时，请知悉：我们狼族与林中之民，上念生养我等之土地、掘出我等之土坑，有意每过三年重返幽谷一行，在古老的狼族厅堂中举行盛会，坐进我们先祖的判决环之中。然而，既然你们在战场上与我们并肩，又无偿无酬地将这条山谷——我们的性命与财富——赐予我们，我们便视你们为真正的兄弟；你们若不与我们同坐其处，我们厅堂中的欢乐便微不足道，我们的判决环在我们看来也将空虚无趣。那么来吧，好让我们以睹面容、以闻声音而彼此欢悦；好让我们共议关乎福祉之事；使我们三族能合为一族。若此事在你们看来可行，须知我们将于半月之后身在幽谷。切勿令我们伤心而不来。』弓娥，这就是口信，我已背得烂熟，因为传这口信令我十分欢喜。"
+他说：「这些人带给面神我兄弟一句话。疾箭者克劳（Crow the Shaft-speeder），站出来，把我教给你口传的话——一字不漏地——告诉你朋友弓娥。」
 
-于是民强说："弓娥，你觉得这口信如何？"
+于是克劳站上前去，友善地向弓娥致意，说道：「弓娥朋友，这是我们长老的话：『朋友和帮手啊，在你们赠予我们的这条山谷之中，百事兴旺；三年的光阴并未使我们衰老，我们的记忆也未尝减退。我们极其渴望见到你们，在银谷款待你们——这一日终将到来。与此同时，请知悉：我们狼族与林中汉子，上念生养我等之土地、掘出我等之土坑，有意每过三年重返幽谷一行，在古老的狼族厅堂中举行盛会，坐进我们先祖的判决环之中。然而，既然你们在战场上与我们并肩，又无偿无酬地将这条山谷——我们的性命与财富——赐予我们，我们便视你们为真正的兄弟；你们若不与我们同坐其处，我们厅堂中的欢乐便微不足道，我们的判决环在我们看来也将空虚无趣。那么来吧，好让我们以睹面容、以闻声音而彼此欢悦；好让我们共议关乎福祉之事；使我们三族能合为一族。若此事在你们看来可行，须知我们将于半月之后身在幽谷。切勿令我们伤心而不来。』弓娥，这就是口信，我已背得烂熟，因为传这口信令我十分欢喜。」
+
+于是民强说：「弓娥，你觉得这口信如何？」
 
 ===Original===
 “It is good in all ways,” said she, “but is it timely? May our folk have the message and get to Shadowy Vale, so as to meet you there?”
@@ -11529,13 +11756,13 @@ Therewith he turned to those men again, and said: “Kinsman Crow, depart now, a
 So the messengers began to stir; but Bow-may cried out: “Ho! Folk-might, my friend, I perceive thou art little changed from the man I knew in Shadowy Vale, who would have his dinner before the fowl were plucked. For shall I not go back with these thy messengers, so that I also may get all ready to wend to the Mote-house of Shadowy Vale?”
 
 ===Chinese===
-"各方面都好，"她说，"但时间上来得及么？我们的人能否得到这口信、赶到幽谷，以便与你们在那里相会？"
+「各方面都好，」她说，「但时间上来得及么？我们的人能否得到这口信、赶到幽谷，以便与你们在那里相会？」
 
-"自然来得及，"民强说，"因为我们这些族人将取道幽谷而行，四日之后便可抵达堡谷，而你也知道，从堡谷到幽谷不过区区两日路程。"
+「自然来得及，」民强说，「因为我们这些族人将取道幽谷而行，四日之后便可抵达堡谷，而你也知道，从堡谷到幽谷不过区区两日路程。」
 
-说罢他又转向那些人，说道："族人克劳，现在出发吧，尽心尽力去传达你的口信。"
+说罢他又转向那些人，说道：「族人克劳，现在出发吧，尽心尽力去传达你的口信。」
 
-信使们便起身要行；弓娥却叫道："嘿！民强，我的朋友，我看你跟我在幽谷时所认识的那个人没什么两样——那时家禽还没拔毛，他便要吃晚饭了。因为我难道不该随你这些信使回去，好让我也把一切准备妥当、动身前往幽谷的议事堂么？"
+信使们便起身要行；弓娥却叫道：「嘿！民强，我的朋友，我看你跟我在幽谷时所认识的那个人没什么两样——那时家禽还没拔毛，他便要吃晚饭了。因为我难道不该随你这些信使回去，好让我也把一切准备妥当、动身前往幽谷的议事堂么？」
 
 ===Original===
 But the Bride looked kindly on her, and laughed and said: “Sister Bow-may, his meaning is that thou shouldest abide here in Silverdale till we depart for the Folk-thing, and then go thither with us; and this I also pray thee to do, that thou mayst rejoice the hearts of thine old friends; and also that thou mayst teach me all that I should know concerning this fair child of my brother and my sister.”
@@ -11545,11 +11772,11 @@ And she looked on her so kindly as she caressed the babe, that Bow-may’s heart
 “Would that I might never depart from the house wherein thou dwellest, O Bride of my Kinsman! And this that thou biddest me is easy and pleasant for me to do. But afterwards I must get me back to Burgdale; for I seem to have left much there that calleth for me.”
 
 ===Chinese===
-新娘却和善地望着她，笑道："弓娥妹妹，他的意思是：你应当在银谷住下，等到我们启程前往民众大会（the Folk-thing）之时再与我们同去；我也求你这样做，好让你旧日朋友的心欢喜；也让你可以教导我一切我应当知道的、关于我兄弟和我妹妹这可爱孩子的事。"
+新娘却和善地望着她，笑道：「弓娥妹妹，他的意思是：你应当在银谷住下，等到我们启程前往民众大会（the Folk-thing）之时再与我们同去；我也求你这样做，好让你旧日朋友的心欢喜；也让你可以教导我一切我应当知道的、关于我兄弟和我妹妹这可爱孩子的事。」
 
 她一边抚弄着婴孩，一边如此和善地望着她，弓娥的心都融化了，叫道：
 
-"但愿我永远不必离开你所居住的这所宅子，我族人的新娘啊！你所吩咐我的事，我做来既轻松又愉快。但之后我必须回到堡谷去；因为我似乎在那里留下了许多牵挂我的东西。"
+「但愿我永远不必离开你所居住的这所宅子，我族人的新娘啊！你所吩咐我的事，我做来既轻松又愉快。但之后我必须回到堡谷去；因为我似乎在那里留下了许多牵挂我的东西。」
 
 ===Original===
 “Yea,” said Folk-might, “and art thou wedded, Bow-may? Shalt thou never bend the yew in battle again?”
@@ -11563,15 +11790,16 @@ Said the Bride: “Thou sayest sooth, there is no better man in the Dale.”
 Said Bow-may: “Sun-beam bade me wed him when he pressed hard upon me.” She stayed awhile, and then said: “Face-of-god also deemed I should not naysay the man; and now my son by him is of like age to this little one.”
 
 ===Chinese===
-"哦，"民强说，"那么你可成了婚，弓娥？你难道再也不在战阵之上弯动紫杉之弓了么？"
 
-弓娥郑重地说："首领，谁能知道呢？是的，我成婚已两年了；当初我追随他二人穿过野林前往堡谷之时，对此也并不感到意外。"
+「哦，」民强说，「那么你可成了婚，弓娥？你难道再也不在战阵之上弯动紫杉之弓了么？」
 
-她说着叹了口气，说道："整条山谷之中，论手艺没有比我丈夫更好的男子，论相貌也没有比他更俊伟的；他便是那高崖之鹿（the Hart of Highcliff），新娘，你是熟知他的！"
+弓娥郑重地说：「首领，谁能知道呢？是的，我成婚已两年了；当初我追随他二人穿过野林前往堡谷之时，最不曾料到的便是此事。」
 
-新娘说："你说的是实情，这山谷中确实没有比他更好的男子了。"
+她说着叹了口气，说道：「整条山谷之中，论手艺没有比我丈夫更好的男子，论相貌也没有比他更俊伟的；他便是那高崖之鹿（the Hart of Highcliff），新娘，你是熟知他的！」
 
-弓娥说："他苦苦求我之时，是日光劝我嫁给他的。"她停了一阵，又说："面神也觉得我不该拒绝他；如今我跟他生的儿子，年纪与这小家伙相仿。"
+新娘说：「你说的是实情，这山谷中确实没有比他更好的男子了。」
+
+弓娥说：「他苦苦求我之时，是日光劝我嫁给他的。」她停了一阵，又说：「面神也觉得我不该拒绝他；如今我跟他生的儿子，年纪与这小儿相仿。」
 
 ===Original===
 “Good is thy story,” said Folk-might; “or deemest thou, Bow-may, that such strong and goodly women as thou, and women so kind and friendly, should forbear the wedding and the bringing forth of children? Yea, and we who may even yet have to gather to another field before we die, and fight for life and the goods of life.”
@@ -11581,9 +11809,9 @@ Said Bow-may: “Sun-beam bade me wed him when he pressed hard upon me.” She s
 Therewith she fell a-musing, and made as though she were hearkening to the soft voice of the Bride caressing the new-come baby; but in sooth neither heard nor saw what was going on about her, for her thoughts were in bygone days. Howbeit presently she came to herself again, and fell to asking many questions concerning Silverdale and the kindred, and those who had once been thralls of the Dusky Men; and they answered all duly, and told her the whole story of the Dale since the Day of the Victory.
 
 ===Chinese===
-"你的故事很好，"民强说，"——弓娥，难道你以为像你这般强壮美丽、这般和善亲切的女子，竟不该婚配、不该生儿育女么？况且我们这些人，到死之前或许还要在另一个战场上集结，为性命与性命所资而战呢。"
+「你的故事很好，」民强说，「——弓娥，难道你以为像你这般强壮美丽、这般和善亲切的女子，竟不该婚配、不该生儿育女么？况且我们这些人，到死之前或许还要在另一个战场上集结，为性命与性命所资而战呢。」
 
-"你说得对，"她说，"自从那日我在那边草坡之巅射出一箭以来，凡临到我身上的一切都是好的。"
+「你说得对，」她说，「自从那日我在那边草坡之巅射出一箭以来，凡临到我身上的一切都是好的。」
 
 说罢她便陷入沉思，装作在倾听新娘抚弄新来婴孩时的轻柔声音；实则周围发生的一切她既没听见也没看见，因为她的心思都飞到了往昔岁月之中。不过不久她又回过神来，开始询问许多关于银谷和族人、以及那些从前为黝暗人所奴之人的事；众人一一作答，把自胜利之日（the Day of the Victory）以来山谷中的全部故事都讲给她听。
 

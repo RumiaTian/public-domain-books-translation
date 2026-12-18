@@ -12,15 +12,15 @@ Peter looked up with a start to find the soft, beautiful eyes of Lightfoot the D
 ===Chinese===
 彼得兔正从绿森林深处海狸帕迪的池塘往回走。他刚刚看到鸭先生和鸭太太朝大河出发，去做一次短暂的拜访，然后就要踏上前往遥远南方的漫长艰难旅程了。告别总是让人伤感的，这次告别尤其让彼得心里堵得慌——一种说不出的、憋闷的感觉。
 
-"要是我能确定他们明年春天会回来，那还好些，"他嘀咕道，"都怪那些可怕的枪。我最知道躲避它们是什么滋味了。布朗农夫的男孩以前用枪追过我，不过现在不了。可就算他追我，那也远比不上鸭子们要经历的一切。只要我眼观六路、耳听八方，就能发现猎人来了，然后躲进洞里。我从来不用担心吃饭的问题。可鸭子们的情况要糟糕一千倍。他们在漫长的旅途中必须吃东西，而且只能在有合适食物的地方吃。拿着可怕枪支的猎人知道那些地方在哪里，就藏在那里等鸭子们来。鸭子们根本没法知道猎人是不是在等着他们。那根本不是打猎，那是——那是——"
+“要是我能确定他们明年春天会回来，那还好些，”他嘀咕道，“都怪那些可怕的枪。我最知道躲避它们是什么滋味了。布朗农夫的男孩以前用枪追过我，不过现在不了。可就算他追我，那也远比不上鸭子们要经历的一切。只要我眼观六路、耳听八方，就能发现猎人来了，然后躲进洞里。我从来不用担心吃饭的问题。可鸭子们的情况要糟糕一千倍。他们在漫长的旅途中必须吃东西，而且只能在有合适食物的地方吃。拿着可怕枪支的猎人知道那些地方在哪里，就藏在那里等鸭子们来。鸭子们根本没法知道猎人是不是在等着他们。那根本不是打猎，那是——那是——”
 
-"那是什么？你在自言自语些什么呢，彼得兔？"
+“那是什么？你在自言自语些什么呢，彼得兔？”
 
 彼得猛地抬起头，发现白尾鹿轻足温柔美丽的眼睛正从一棵小铁杉树顶上望着他。
 
-"太可怕了，"彼得说，"简直比不公平还要可怕。他们一点机会都没有。"
+“太可怕了，”彼得说，“简直比不公平还要可怕。他们一点机会都没有。”
 
-"你说是这样，那一定是这样了，"轻足回答道，"不过你能不能告诉我，这些可怕的事情到底是怎么回事？"
+“你说是这样，那一定是这样了，”轻足回答道，“不过你能不能告诉我，这些可怕的事情到底是怎么回事？”
 
 ===Original===
 Peter grinned. Then he began at the beginning and told Lightfoot all about Mr. and Mrs. Quack and the many dangers they must face on their long journey to the faraway Southland and back again in the spring, all because of the heartless hunters with terrible guns. Lightfoot listened and his great soft eyes were filled with pity for the Quack family.
@@ -33,17 +33,17 @@ Lightfoot chuckled. "Did you say I couldn't frighten anyone?" he demanded.
 ===Chinese===
 彼得咧嘴笑了。然后他从头讲起，把鸭先生和鸭太太的故事全都告诉了轻足——他们在前往遥远南方的漫长旅途中要面对多少危险，春天回来时也是如此，而这一切都是因为那些拿着可怕枪支的冷酷猎人。轻足静静地听着，他那双温柔的大眼睛里充满了对鸭子一家的同情。
 
-"我希望他们能平安到达，"他说，"我也希望他们春天能回来。一年中有一个时期被猎人追猎已经够糟糕了，没有人比我更清楚这一点。可是春天和秋天都要被追猎，那就糟糕两倍都不止了。人类真是奇怪的生物。我完全搞不懂他们。绿森林里的居民们谁都不会做出这样可怕的事。为了填饱肚子去猎杀别人，我觉得倒也情有可原——谢天谢地我从来没有这样做过——可是为了猎杀的乐趣去猎杀别人，这是我完全无法理解的。但人类看起来就是这么做的。我猜问题在于他们自己从来没有被猎杀过，不知道那是什么感觉。有时候我想，总有一天我要去追猎一个人，给他一个教训。你在笑什么，彼得？"
+“我希望他们能平安到达，”他说，“我也希望他们春天能回来。一年中有一个时期被猎人追猎已经够糟糕了，没有人比我更清楚这一点。可是春天和秋天都要被追猎，那就糟糕两倍都不止了。人类真是奇怪的生物。我完全搞不懂他们。绿森林里的居民们谁都不会做出这样可怕的事。为了填饱肚子去猎杀别人，我觉得倒也情有可原——谢天谢地我从来没有这样做过——可是为了猎杀的乐趣去猎杀别人，这是我完全无法理解的。但人类看起来就是这么做的。我猜问题在于他们自己从来没有被猎杀过，不知道那是什么感觉。有时候我想，总有一天我要去追猎一个人，给他一个教训。你在笑什么，彼得？”
 
-"笑你去追猎人这个想法，"彼得回答，"你的心肠是好的，轻足，可你太胆小温和了，吓不了任何人。就算你个头那么大，我也不怕你。"
+“笑你去追猎人这个想法，”彼得回答，“你的心肠是好的，轻足，可你太胆小温和了，吓不了任何人。就算你个头那么大，我也不怕你。”
 
-轻足猛地一下跳到彼得前面。他用力跺着尖尖的蹄子，低下漂亮的头，直到鹿角——人们管那叫"角"——的尖端直直地指向彼得，还竖起脖子后面的毛，做出要朝他冲去的动作。他的眼睛——彼得一直觉得那么温柔柔和的眼睛——似乎在冒火。
+轻足猛地一下跳到彼得前面。他用力跺着尖尖的蹄子，低下漂亮的头，直到鹿角——人们管那叫“角”——的尖端直直地指向彼得，还竖起脖子后面的毛，做出要朝他冲去的动作。他的眼睛——彼得一直觉得那么温柔柔和的眼睛——似乎在冒火。
 
-"哦！"彼得用虚弱的、带着恐惧的声音叫了一声，跳到一边，半天才反应过来轻足只是在假装。
+“哦！”彼得用虚弱的、带着恐惧的声音叫了一声，跳到一边，半天才反应过来轻足只是在假装。
 
-轻足轻声笑了。"你刚说我吓不了任何人？"他问道。
+轻足轻声笑了。“你刚说我吓不了任何人？”他问道。
 
-"我——我不知道你还能变得这么可怕，"彼得结结巴巴地说，"你那样用角指着人的时候，看起来真的很危险。那——那——那上面挂着的是什么？看起来像破旧的皮毛。轻足，你是不是撕了谁的外套？"彼得的眼睛瞪得大大的，又好奇又怀疑。
+“我——我不知道你还能变得这么可怕，”彼得结结巴巴地说，“你那样用角指着人的时候，看起来真的很危险。那——那——那上面挂着的是什么？看起来像破旧的皮毛。轻足，你是不是撕了谁的外套？”彼得的眼睛瞪得大大的，又好奇又怀疑。
 
 ## II Lightfoot's New Antlers / 轻足的新鹿角
 
@@ -58,19 +58,17 @@ Lightfoot rubbed his antlers against the trunk of a tree till some of the rags h
 Peter blinked very hard. He was trying to understand and he couldn't. Finally he said so.
 ===Chinese===
 
-## II Lightfoot's New Antlers / 轻足的新鹿角
+彼得兔满心困惑。他有点怀疑地盯着白尾鹿轻足。“你是不是撕了谁的外套？”他又问了一遍。他不想这样想轻足——他一直觉得轻足和自己一样温和、无害、胆小。可他还能怎么想呢？
 
-彼得兔满心困惑。他有点怀疑地盯着白尾鹿轻足。"你是不是撕了谁的外套？"他又问了一遍。他不想这样想轻足——他一直觉得轻足和自己一样温和、无害、胆小。可他还能怎么想呢？
+轻足慢慢摇了摇头。“没有，”他说，“我没有撕任何人的外套。”
 
-轻足慢慢摇了摇头。"没有，"他说，"我没有撕任何人的外套。"
+“那你鹿角上挂着的那些破布是什么？”彼得追问道。
 
-"那你鹿角上挂着的那些破布是什么？"彼得追问道。
+轻足轻声笑了。“那是我新鹿角外面那层保护罩的残留物，”他解释道。
 
-轻足轻声笑了。"那是我新鹿角外面那层保护罩的残留物，"他解释道。
+“什么？你说的新鹿角是什么意思？”彼得坐得直直的，眼睛一眨不眨地盯着轻足的鹿角，好像从来没有见过似的。
 
-"什么？你说的新鹿角是什么意思？"彼得坐得直直的，眼睛一眨不眨地盯着轻足的鹿角，好像从来没有见过似的。
-
-"就是我说的意思，"轻足回答，"你觉得它们怎么样？我觉得它们是我有过的最好的鹿角。等我把那些破布都弄掉了，它们就会是绿森林里长过的最漂亮的一对鹿角了。"
+“就是我说的意思，”轻足回答，“你觉得它们怎么样？我觉得它们是我有过的最好的鹿角。等我把那些破布都弄掉了，它们就会是绿森林里长过的最漂亮的一对鹿角了。”
 
 轻足把鹿角在树干上蹭来蹭去，直到上面挂着的一些破布掉了下来。
 
@@ -88,25 +86,25 @@ Lightfoot spoke as if he really meant every word he said, but still Peter couldn
 "But you haven't told me anything about those rags hanging to your antlers."
 "And you haven't believed what I have already told you," retorted Lightfoot. "I don't like telling things to people who won't believe me."
 ===Chinese===
-"你在编什么故事来糊弄我？"他气呼呼地说，"你是要告诉我这些不是你从我认识你以来就一直有的鹿角吗？像鹿角这么硬的东西怎么可能长出来呢？如果这些是新的，那旧的在哪儿？把旧的拿给我看看，也许我就会相信这些是新的了。居然想让我相信鹿角像植物一样长出来！我一整个夏天都见过奶牛波西，我知道她的角跟去年夏天一模一样。还说新鹿角呢！"
+“你在编什么故事来糊弄我？”他气呼呼地说，“你是要告诉我这些不是你从我认识你以来就一直有的鹿角吗？像鹿角这么硬的东西怎么可能长出来呢？如果这些是新的，那旧的在哪儿？把旧的拿给我看看，也许我就会相信这些是新的了。居然想让我相信鹿角像植物一样长出来！我一整个夏天都见过奶牛波西，我知道她的角跟去年夏天一模一样。还说新鹿角呢！”
 
-"你说得很对，彼得，关于奶牛波西你说得很对。她从来没有新角，但这并不意味着我就不能有新鹿角，对吧？"轻足耐心地回答，"她的角和我的鹿角完全不同。我每年换一对新的。整个夏天你都没有见过我，对吧，彼得？"
+“你说得很对，彼得，关于奶牛波西你说得很对。她从来没有新角，但这并不意味着我就不能有新鹿角，对吧？”轻足耐心地回答，“她的角和我的鹿角完全不同。我每年换一对新的。整个夏天你都没有见过我，对吧，彼得？”
 
-"没有，我想不起来见过你，"彼得回答，使劲回忆上次见到轻足是什么时候。
+“没有，我想不起来见过你，”彼得回答，使劲回忆上次见到轻足是什么时候。
 
-"我*知道*你没有见过我，"轻足回答说，"我知道，因为我一直躲在一个你从不去的地方。"
+“我*知道*你没有见过我，”轻足回答说，“我知道，因为我一直躲在一个你从不去的地方。”
 
-"你躲起来干什么？"彼得追问。
+“你躲起来干什么？”彼得追问。
 
-"让我的新鹿角长出来，"轻足回答，"新鹿角在长的时候，我想一个人待着。我不喜欢被人看到没有鹿角或者鹿角只长了一半的样子。而且，新鹿角在长的时候我非常不舒服，我想一个人待着。"
+“让我的新鹿角长出来，”轻足回答，“新鹿角在长的时候，我想一个人待着。我不喜欢被人看到没有鹿角或者鹿角只长了一半的样子。而且，新鹿角在长的时候我非常不舒服，我想一个人待着。”
 
-轻足说话的样子，好像他说的每个字都是认真的，可彼得就是不相信——他就是*不能*相信那些了不起的大鹿角是一个夏天里从轻足头上长出来的。"你把旧鹿角丢在哪儿了？什么时候掉的？"他问道，语气里满是怀疑。
+轻足说话的样子，好像他说的每个字都是认真的，可彼得就是不相信——他就是*不能*相信那些了不起的大鹿角是一个夏天里从轻足头上长出来的。“你把旧鹿角丢在哪儿了？什么时候掉的？”他问道，语气里满是怀疑。
 
-"去年春天掉的，不过我不记得具体在哪儿了，"轻足回答，"我太高兴摆脱它们了，根本没注意掉在哪里。你知道它们又松又不舒服，而且我已经不需要它们了，因为我知道新的会更大更好。今年的每只都比去年多了一个分叉。"轻足又开始在树上蹭他的鹿角，把那些奇怪的破布弄掉，把尖端磨得更亮。彼得静静地看了一会儿。然后他所有的怀疑又回来了，说道：
+“去年春天掉的，不过我不记得具体在哪儿了，”轻足回答，“我太高兴摆脱它们了，根本没注意掉在哪里。你知道它们又松又不舒服，而且我已经不需要它们了，因为我知道新的会更大更好。今年的每只都比去年多了一个分叉。”轻足又开始在树上蹭他的鹿角，把那些奇怪的破布弄掉，把尖端磨得更亮。彼得静静地看了一会儿。然后他所有的怀疑又回来了，说道：
 
-"你还没有告诉我鹿角上那些破布是怎么回事呢。"
+“你还没有告诉我鹿角上那些破布是怎么回事呢。”
 
-"可你也不相信我已经告诉你的那些，"轻足回答，"我不喜欢跟不相信我的人说话。"
+“可你也不相信我已经告诉你的那些，”轻足回答，“我不喜欢跟不相信我的人说话。”
 
 ## III Lightfoot Tells How His Antlers Grew / 轻足讲他的鹿角是怎么长出来的
 
@@ -120,21 +118,19 @@ Peter jumped and turned to find his big cousin, Jumper the Hare. Unseen and unhe
 "All right! I'll believe anything that Lightfoot tells me if you say it is true," declared Peter, who greatly admires his cousin, Jumper. "Now tell me about those rags, Lightfoot. Please do."
 ===Chinese===
 
-## III Lightfoot Tells How His Antlers Grew / 轻足讲他的鹿角是怎么长出来的
+相信看似不可能的事情是很难的。然而，在你看来不可能的事，在别人看来也许稀松平常。所以，不能仅仅因为你无法理解一件事是怎么发生的，就说它不可能。彼得兔想相信白尾鹿轻足刚才告诉他的话，可他就是做不到。如果他亲眼看着那些鹿角长出来，那就另当别论了。可是从冬末到现在他都没有见过轻足，而那时轻足戴着和现在一样漂亮的鹿角。所以，实在怪不得彼得无法相信旧鹿角掉了，在短短几个月的春天和夏天里就长出了新的。
 
-相信看似不可能的事情是很难的。然而，在你看来不可能的事，在别人看来也许稀松平常。所以，不能仅仅因为你无法理解一件事是怎么发生的，就说它不可能。彼得兔想相信白尾鹿轻足刚才告诉他的话，可他就是做不到。如果他亲眼看着那些鹿角长出来，那就另当别论了。可是从冬末到现在他都没有见过轻足，而那时轻足戴着和现在一样漂亮的鹿角。所以，彼得确实不能怪他无法相信旧鹿角掉了，在短短几个月的春天和夏天里就长出了新的。
+但彼得一点也不怪轻足，因为当彼得问他鹿角上那些破布是怎么回事时，轻足说过他不喜欢跟不相信他的人说话。“我在努力相信，”彼得很谦虚地说。
 
-但彼得一点也不怪轻足，因为当彼得问他鹿角上那些破布是怎么回事时，轻足说过他不喜欢跟不相信他的人说话。"我在努力相信，"彼得很谦虚地说。
-
-"这全都是真的，"另一个声音插了进来。
+“这全都是真的，”另一个声音插了进来。
 
 彼得吓了一跳，转过身来，发现是他的大表哥——野兔跳跳。他悄无声息地溜了过来，偷听到了彼得和轻足的对话。
 
-"你怎么知道是真的？"彼得有点生气地厉声问道，因为跳跳吓了他一跳。
+“你怎么知道是真的？”彼得有点生气地厉声问道，因为跳跳吓了他一跳。
 
-"因为我见过轻足掉下来的旧鹿角，而且新鹿角在长的时候我经常见到轻足，"跳跳回答。
+“因为我见过轻足掉下来的旧鹿角，而且新鹿角在长的时候我经常见到轻足，”跳跳回答。
 
-"好吧！只要你说是真的，轻足说什么我都信，"彼得宣布道，他非常崇拜他的表哥跳跳。"现在告诉我那些破布的事吧，轻足。求你了。"
+“好吧！只要你说是真的，轻足说什么我都信，”彼得宣布道，他非常崇拜他的表哥跳跳。“现在告诉我那些破布的事吧，轻足。求你了。”
 
 ===Original===
 Lightfoot couldn't resist that "please." "Those rags are what is left of a kind of covering which protected the antlers while they were growing, as I told you before," said he. "Very soon after my old ones dropped off the new ones began to grow. They were not hard, not at all like they are now. They were soft and very tender, and the blood ran through them just as it does through our bodies. They were covered with a sort of skin with hairs on it like thin fur. The ends were not sharply pointed as they now are, but were big and rounded, like knobs. They were not like antlers at all, and they made my head hot and were very uncomfortable. That is why I hid away. They grew very fast, so fast that every day I could see by looking at my reflection in water that they were a little longer. It seemed to me sometimes as if all my strength went into those new antlers. And I had to be very careful not to hit them against anything. In the first place it would have hurt, and in the second place it might have spoiled the shape of them."
@@ -142,13 +138,13 @@ Lightfoot couldn't resist that "please." "Those rags are what is left of a kind 
 Lightfoot tossed his head proudly and rattled his wonderful antlers against the nearest tree. "Isn't he handsome," whispered Peter to Jumper the Hare; "and did you ever hear of anything so wonderful as the growing of those new antlers in such a short time? It is hard to believe, but I suppose it must be true."
 "It is," replied Jumper, "and I tell you, Peter, I would hate to have Lightfoot try those antlers on me, even though I were big as a man. You've always thought of Lightfoot as timid and afraid, but you should see him when he is angry. Few people care to face him then."
 ===Chinese===
-轻足没法抗拒那句"求你了"。"那些破布是一种保护罩的残留物，我之前说过，它们在鹿角生长的时候保护着它们，"他说，"旧鹿角掉下来后不久，新的就开始长了。它们不硬，完全不像现在这样。它们是软的，很娇嫩，血液在里面流淌，就像在我们身体里流淌一样。它们外面覆盖着一层带毛的皮，像薄薄的绒毛。尖端不像现在这样锋利，而是又大又圆，像疙瘩。它们一点都不像鹿角，而且让我的头很热、很不舒服。所以我才躲起来。它们长得很快，快到我每天从水里的倒影都能看到它们又长了一点。有时候我觉得好像我所有的力气都跑到那些新鹿角里去了。我还得非常小心不让它们撞到任何东西。首先那样会很疼，其次可能会弄坏它们的形状。"
+轻足没法抗拒那句“求你了”。“那些破布是一种保护罩的残留物，我之前说过，它们在鹿角生长的时候保护着它们，”他说，“旧鹿角掉下来后不久，新的就开始长了。它们不硬，完全不像现在这样。它们是软的，很娇嫩，血液在里面流淌，就像在我们身体里流淌一样。它们外面覆盖着一层带毛的皮，像薄薄的绒毛。尖端不像现在这样锋利，而是又大又圆，像疙瘩。它们一点都不像鹿角，而且让我的头很热、很不舒服。所以我才躲起来。它们长得很快，快到我每天从水里的倒影都能看到它们又长了一点。有时候我觉得好像我所有的力气都跑到那些新鹿角里去了。我还得非常小心不让它们撞到任何东西。首先那样会很疼，其次可能会弄坏它们的形状。”
 
-"等它们长到你现在看到的长度，就开始收缩变硬了。尖端的疙瘩缩了回去，变成了尖头。它们一停止生长，血液就不再往上流了，等它们变硬了，就不再娇嫩了。覆盖着它们的那层皮变干裂开了，我就在树上和灌木丛上把它蹭掉了。你看到的那些小破布就是剩下的残留物，不过我很快就会把它们也弄掉的。到那时，我就能准备好在需要的时候去战斗了，除了人谁都不怕，而且只在他带着可怕枪支的时候才怕他。"
+“等它们长到你现在看到的长度，就开始收缩变硬了。尖端的疙瘩缩了回去，变成了尖头。它们一停止生长，血液就不再往上流了，等它们变硬了，就不再娇嫩了。覆盖着它们的那层皮变干裂开了，我就在树上和灌木丛上把它蹭掉了。你看到的那些小破布就是剩下的残留物，不过我很快就会把它们也弄掉的。到那时，我就能准备好在需要的时候去战斗了，除了人谁都不怕，而且只在他带着可怕枪支的时候才怕他。”
 
-轻足骄傲地扬了扬头，把那对了不起的鹿角在最近的树上撞得哗哗响。"他多英俊啊，"彼得对野兔跳跳悄悄说，"你听说过比这更了不起的事情吗——这么短的时间里就长出了这么棒的新鹿角？虽然难以相信，但我想这一定是真的。"
+轻足骄傲地扬了扬头，把那对了不起的鹿角在最近的树上撞得哗哗响。“他多英俊啊，”彼得对野兔跳跳悄悄说，“你听说过比这更了不起的事情吗——这么短的时间里就长出了这么棒的新鹿角？虽然难以相信，但我想这一定是真的。”
 
-"是真的，"跳跳回答，"我告诉你，彼得，我可不想让轻足拿那对鹿角冲我来，就算我像人那么大也不行。你一直觉得轻足胆小怕事，可你应该看看他生气的时候。那时候没几个人敢面对他。"
+“是真的，”跳跳回答，“我告诉你，彼得，我可不想让轻足拿那对鹿角冲我来，就算我像人那么大也不行。你一直觉得轻足胆小怕事，可你应该看看他生气的时候。那时候没几个人敢面对他。”
 
 ## IV The Spirit of Fear / 恐惧之灵
 
@@ -161,7 +157,7 @@ Lightfoot tossed his head proudly and rattled his wonderful antlers against the 
 It is sad but true. Autumn is often called the sad time of the year, and it *is* the sad time. But it shouldn't be. Old Mother Nature never intended that it should be. She meant it to be the *glad* time. It is the time when all the little people of the Green Forest and the Green Meadows have got over the cares and worries of bringing up families and teaching their children how to look out for themselves. It is the season when food is plentiful, and everyone is fat and is, or ought to be, care free. It is the season when Old Mother Nature intended all her little people to be happy, to have nothing to worry them for the little time before the coming of cold weather and the hard times which cold weather always brings.
 But instead of this, a grim, dark figure goes stalking over the Green Meadows and through the Green Forest, and it is called the Spirit of Fear. It peers into every hiding-place and wherever it finds one of the little people it sends little cold chills over him, little chills which jolly, round, bright Mr. Sun cannot chase away, though he shine his brightest. All night as well as all day the Spirit of Fear searches out the little people of the Green Meadows and the Green Forest. It will not let them sleep. It will not let them eat in peace. It drives them to seek new hiding-places and then drives them out of those. It keeps them ever ready to fly or run at the slightest sound.
 ===Chinese===
-> 当白日渐短，黑夜清朗，
+> 当白日渐冷，黑夜清朗，
 
 恐惧之灵四处游荡。
 > ——白尾鹿轻足
@@ -185,7 +181,7 @@ Far in the distance sounded a sudden bang. Peter jumped and shivered. He knew th
 
 远处突然传来一声枪响。彼得跳了起来，浑身发抖。他知道所有听到这声枪响的人都和他一样跳了起来、浑身发抖。这是猎人带着可怕枪支出没的季节。正是人类把这个可怕的恐惧之灵派来，在老自然妈妈把一切都装扮得如此美丽、本应让小家伙们最快乐最无忧无虑的时候，让他们心寒。正是人类把秋天变成了一个悲伤的季节，而不是快乐的季节，变成了老自然妈妈费尽心思把它装扮成最美丽的季节时，一年中最悲伤的季节。
 
-"我不明白这些人类，"彼得对小彼得太太说，他们恐惧地从亲爱的老荆棘丛里往外张望。"他们好像在追杀我们的过程中找到了乐趣，真的找到了乐趣。我完全搞不懂他们。他们没有心。这一定就是原因——他们没有心。"
+“我不明白这些人类，”彼得对小彼得太太说，他们恐惧地从亲爱的老荆棘丛里往外张望。“他们好像在追杀我们的过程中找到了乐趣，真的找到了乐趣。我完全搞不懂他们。他们没有心。这一定就是原因——他们没有心。”
 
 ## V Sammy Jay Brings Lightfoot Word / 松鸦萨米给轻足报信
 
@@ -195,24 +191,24 @@ So the minute Sammy gets his eyes open he makes his toilet, for Sammy is very ne
 Sammy stopped on the top of the nearest tree. "Now what is that man doing up as early as this?" muttered Sammy. Then he caught sight of something under the man's arm. He didn't have to look twice to know what it was. It was a gun! Yes, sir, it was a gun, a terrible gun.
 "Ha!" exclaimed Sammy, and quite forgot that his stomach was empty. "Now who can that fellow be after so early in the morning? I wonder if he is going to the dear Old Briar-patch to look for Peter Rabbit, or if he is going to the Old Pasture in search of Reddy Fox, or if it is Mr. and Mrs. Grouse he hopes to kill. I think I'll sit right here and watch."
 ===Chinese===
-松鸦萨米是相信那句老话"早睡早起"的人之一。萨米不需要闹钟来早起。天一亮他就醒了，不会浪费时间希望能多睡一会儿。就算他想多睡，他的肚子也不答应。萨米总是饿着醒来的。在这一点上，他和所有长羽毛的邻居们没什么不同。
+松鸦萨米是相信那句老话“早睡早起”的人之一。萨米不需要闹钟来早起。天一亮他就醒了，不会浪费时间希望能多睡一会儿。就算他想多睡，他的肚子也不答应。萨米总是饿着醒来的。在这一点上，他和所有长羽毛的邻居们没什么不同。
 
 所以萨米一睁开眼就开始梳洗打扮——萨米非常爱干净——然后就出去找早餐了。萨米很久以前就发现，在那些叫做人类的两腿动物的院子里转悠，一天中最安全的时候就是一大早。这天早上他原本计划飞去布朗农夫的院子，但在最后一刻改变了主意。相反，他飞去了另一个农场的院子。那天早上实在太早了，萨米不指望会有人活动，所以你可以想象他有多惊讶——就在他看到那个院子的时候，他看见房门打开了，一个人走了出来。
 
-萨米停在最近的一棵树顶上。"这么一大早，那个人在干什么？"萨米嘀咕道。然后他看到了那个人腋下的东西。他只看了一眼就知道那是什么。那是一把枪！没错，先生，那是一把枪，一把可怕的枪。
+萨米停在最近的一棵树顶上。“这么一大早，那个人在干什么？”萨米嘀咕道。然后他看到了那个人腋下的东西。他只看了一眼就知道那是什么。那是一把枪！没错，先生，那是一把枪，一把可怕的枪。
 
-"哈！"萨米叫了一声，完全忘了自己肚子空空的。"这么一大早，那家伙要找谁的麻烦？不知道他是要去亲爱的老荆棘丛找彼得兔，还是去老牧场找狐狸雷迪，还是想找松鸡先生和松鸡太太。我想我就坐在这里看着吧。"
+“哈！”萨米叫了一声，完全忘了自己肚子空空的。“这么一大早，那家伙要找谁的麻烦？不知道他是要去亲爱的老荆棘丛找彼得兔，还是去老牧场找狐狸雷迪，还是想找松鸡先生和松鸡太太。我想我就坐在这里看着吧。”
 
 ===Original===
 So Sammy sat in the top of the tree and watched the hunter with the terrible gun. He saw him head straight for the Green Forest. "It's Mr. and Mrs. Grouse after all, I guess," thought Sammy. "If I knew just where they were I'd go over and warn them." But Sammy didn't know just where they were and he knew that it might take him a long time to find them, so he once more began to think of breakfast and then, right then, another thought popped into his head. He thought of Lightfoot the Deer.
 Sammy watched the hunter enter the Green Forest, then he silently followed him. From the way the hunter moved, Sammy decided that he wasn't thinking of Mr. and Mrs. Grouse. "It's Lightfoot the Deer, sure as I live," muttered Sammy. "He ought to be warned. He certainly ought to be warned. I know right where he is. I believe I'll warn him myself."
 Sammy found Lightfoot right where he had expected to. "He's coming!" cried Sammy. "A hunter with a terrible gun is coming!"
 ===Chinese===
-于是萨米坐在树顶上，看着那个拿着可怕枪支的猎人。他看到猎人径直朝绿森林走去。"我猜到底还是冲松鸡先生和松鸡太太去的，"萨米想，"要是我知道他们的确切位置，我就去警告他们。"但萨米并不知道他们的确切位置，而且他知道找他们可能要花很长时间，于是他又开始想早餐的事。就在这时，另一个念头跳进了他的脑袋。他想到了白尾鹿轻足。
+于是萨米坐在树顶上，看着那个拿着可怕枪支的猎人。他看到猎人径直朝绿森林走去。“我猜到底还是冲松鸡先生和松鸡太太去的，”萨米想，“要是我知道他们的确切位置，我就去警告他们。”但萨米并不知道他们的确切位置，而且他知道找他们可能要花很长时间，于是他又开始想早餐的事。就在这时，另一个念头跳进了他的脑袋。他想到了白尾鹿轻足。
 
-萨米看着猎人走进绿森林，然后他悄悄地跟了上去。从猎人走路的样子，萨米断定他不是在想松鸡先生和松鸡太太。"是冲白尾鹿轻足去的，千真万确，"萨米嘀咕道，"他应该被警告。他当然应该被警告。我知道他在哪里。我想我自己去警告他。"
+萨米看着猎人走进绿森林，然后他悄悄地跟了上去。从猎人走路的样子，萨米断定他不是在想松鸡先生和松鸡太太。“是冲白尾鹿轻足去的，千真万确，”萨米嘀咕道，“他应该被警告。他当然应该被警告。我知道他在哪里。我想我自己去警告他。”
 
-萨米在预期的地方找到了轻足。"他来了！"萨米喊道，"一个拿着可怕枪支的猎人来了！"
+萨米在预期的地方找到了轻足。“他来了！”萨米喊道，“一个拿着可怕枪支的猎人来了！”
 
 ## VI A Game of Hide and Seek / 一场捉迷藏游戏
 
@@ -228,7 +224,7 @@ Presently over in the distance he heard Sammy Jay screaming, "Thief, thief, thie
 
 而且，拿着可怕枪支的猎人不需要靠近就能杀死猎物。轻足在等待松鸦萨米警告他的那个猎人到来时，知道这一切。他在去年的猎季里学到了很多教训，而且他记得每一个。他知道哪怕忘记一个都可能要了他的命。于是，他一动不动地站在一堆倒下的树木后面，仔细倾听、观察。
 
-不久，他听到远处松鸦萨米在尖叫："小偷！小偷！小偷！"轻足轻轻舒了一口气。他知道松鸦萨米的尖叫是在警告他猎人在哪里。知道猎人的确切位置让轻足更容易决定该怎么做。
+不久，他听到远处松鸦萨米在尖叫：“小偷！小偷！小偷！”轻足轻轻舒了一口气。他知道松鸦萨米的尖叫是在警告他猎人在哪里。知道猎人的确切位置让轻足更容易决定该怎么做。
 
 ===Original===
 A Merry Little Breeze came stealing through the Green Forest. It came from behind Lightfoot and danced on towards the hunter with the terrible gun. Instantly Lightfoot began to steal softly away through the Green Forest. He took the greatest care to make no sound. He went in a half-circle, stopping every few steps to listen and test the air with his wonderful nose. Can you guess what Lightfoot was trying to do? He was trying to get behind the hunter so that the Merry Little Breezes would bring to him the dreaded man-scent. So long as Lightfoot could get that scent, he would know where the hunter was, though he could neither see nor hear him. If he had remained where Sammy Jay had found him, the hunter might have come within shooting distance before Lightfoot could have located him.
@@ -248,7 +244,7 @@ When he reached the tangle of fallen trees behind which Lightfoot had been hidin
 "It was that confounded Jay," muttered the hunter. "Lightfoot heard him and knew what it meant. I know what he has done; he has circled round so as to get behind me and get my scent. It is a clever trick, a very clever trick, but two can play at that game. I'll just try that little trick myself."
 So the hunter in his turn made a wide circle back, and presently there was none of the dreaded man-smell among the scents which the Merry Little Breezes brought to Lightfoot. Lightfoot had lost track of the hunter.
 ===Chinese===
-如果你在猎季开放的那天早上看到了拿着可怕枪支的猎人和白尾鹿轻足，你也许会以为是轻足在猎人，而不是猎人在猎轻足。你看，轻足在猎人后面，而不是前面。他跟着猎人，以便掌握他的行踪。只要他知道猎人的确切位置，他就觉得相当安全。
+如果你在猎季开放的那天早上看到了拿着可怕枪支的猎人和白尾鹿轻足，你也许会以为是轻足在追猎猎人，而不是猎人在追猎轻足。你看，轻足在猎人后面，而不是前面。他跟着猎人，以便掌握他的行踪。只要他知道猎人的确切位置，他就觉得相当安全。
 
 快乐的小微风是轻足最好的朋友。他们总是在穿越绿森林的时候，把找到的各种气味带给他。轻足那灵敏的鼻子非常了不起，他能分辨出这些气味——即使它们非常微弱——并准确地知道是谁或什么东西留下的。所以，尽管他充分利用了他那双大耳朵和漂亮的眼睛，但他更信赖鼻子来警告他危险。因此，在猎季里他四处走动时，他总是朝着快乐的小微风吹来的方向移动。他知道他们会把可能潜伏在那个方向的危险警告带给他。
 
@@ -256,7 +252,7 @@ So the hunter in his turn made a wide circle back, and presently there was none 
 
 当他到达轻足藏身的那堆倒下的树木时，他非常缓慢、非常小心地绕着它走，随时准备在轻足跳出来时立刻使用他的可怕枪支。很快他在松软的地面上发现了轻足的脚印，仔细研究后他知道轻足已经知道他来了。
 
-"是那只该死的松鸦，"猎人嘀咕道，"轻足听到了他的叫声，知道那是什么意思。我知道他做了什么；他绕了一圈到我身后来闻我的气味。这是一个聪明的把戏，非常聪明的把戏，但两个人也能玩这个游戏。我也来试试这个小把戏。"
+“是那只该死的松鸦，”猎人嘀咕道，“轻足听到了他的叫声，知道那是什么意思。我知道他做了什么；他绕了一圈到我身后来闻我的气味。这是一个聪明的把戏，非常聪明的把戏，但两个人也能玩这个游戏。我也来试试这个小把戏。”
 
 于是猎人也绕了一个大圈回来，很快快乐的小微风带给轻足的气味中就不再有那可怕的人的气味了。轻足失去了猎人的踪迹。
 
@@ -273,11 +269,11 @@ So, swiftly but silently, the hunter cut across to his old trail, and in a few m
 
 当猎人找到轻足在松鸦萨米警告下离开的藏身之处时，他沿着轻足的足迹跟踪了一小段距离。这是一项缓慢的工作，只有那些眼睛经过训练、能注意到微小细节的人才能做到。你看，没有雪，只有偶尔当轻足踩到一小块松软地面时才会留下脚印。但还有其他猎人懂得辨认的痕迹——这里一片刚翻过来的叶子，那里一小块被轻轻压碎的苔藓。这些告诉了猎人轻足往哪个方向去了。
 
-猎人缓慢地、耐心地、警觉地跟踪着。过了一会儿，他带着满意的笑容停了下来。"果然如此，"他嘀咕道，"他听到了那只讨厌的松鸦的叫声，绕了一圈来闻我的气味。我只要抄近路回到我原来的路上去，除非我大错特错，我就会在那里发现他的脚印。"
+猎人缓慢地、耐心地、警觉地跟踪着。过了一会儿，他带着满意的笑容停了下来。“果然如此，”他嘀咕道，“他听到了那只讨厌的松鸦的叫声，绕了一圈来闻我的气味。我只要抄近路回到我原来的路上去，除非我大错特错，我就会在那里发现他的脚印。”
 
 于是猎人迅速而无声地抄近路回到了他原来的路上，不一会儿他就发现了他预期的东西——轻足的一个脚印。他又一次咧嘴笑了。
 
-"好了，老伙计，这次我比你聪明，"他自言自语道，"我在你后面，风从你那边吹向我这边，所以你闻不到我的气味。如果你回到你出发的地方——那棵倒下的老树后面，我一点也不会惊讶。"他立刻开始无声地、谨慎地向前移动，眼睛和耳朵警觉着，可怕的枪随时准备使用。
+“好了，老伙计，这次我比你聪明，”他自言自语道，“我在你后面，风从你那边吹向我这边，所以你闻不到我的气味。如果你回到你出发的地方——那棵倒下的老树后面，我一点也不会惊讶。”他立刻开始无声地、谨慎地向前移动，眼睛和耳朵警觉着，可怕的枪随时准备使用。
 
 ===Original===
 Now when Lightfoot, following behind the hunter, had lost the scent of the latter, he guessed right away that the latter had found his tracks and had started to follow them. Lightfoot stood still and listened with all his might for some little sound to tell him where the hunter was. But there was no sound and after a little Lightfoot began to move on. He didn't dare remain still, lest the hunter should creep up within shooting distance. There was only one direction in which it was safe for Lightfoot to move, and that was the direction from which the Merry Little Breezes were blowing. So long as they brought him none of the dreaded man-smell, he knew that he was safe. The hunter might be behind him — probably he was — but ahead of him, so long as the Merry Little Breezes were blowing in his face and brought no man-smell, was safety.
@@ -295,8 +291,6 @@ Every once in a while he would stop in a thicket of young trees or behind a tang
 "If only I could know if that hunter is still following, I would know better what to do," thought Lightfoot. "I've got to find out."
 ===Chinese===
 
-## IX Lightfoot Becomes Uncertain / 轻足变得犹豫不决
-
 白尾鹿轻足继续在绿森林里前行，径直朝着快乐的小微风吹来的方向走。每走几步，他就会抬起灵敏的鼻子，测试快乐的小微风带来的所有气味。只要他让快乐的小微风迎面吹来，他就能确定前方是否有危险。
 
 轻足用鼻子的方式，就像你我用眼睛一样。鼻子告诉他他想知道的事情。他知道狐狸雷迪在他前面走过，尽管他连雷迪红红的皮毛的影子都没看到。有一次他闻到了极其微弱的气味，让他立刻停下来比以往更仔细地测试空气。那是巴斯特熊的气味。但气味非常微弱，轻足知道巴斯特不在附近，于是他又继续前进，但比之前更加小心了。过了一会儿他完全闻不到巴斯特的气味了，于是他明白巴斯特只是路过这里，去了绿森林的其他地方。
@@ -307,7 +301,7 @@ Every once in a while he would stop in a thicket of young trees or behind a tang
 
 他时不时会在一片小树丛里或一堆被风连根拔起的倒树后面停下来。他站在那里，面朝来时的方向，观察和倾听是否有猎人仍在跟踪的迹象。但过几分钟后他就会变得不安起来，然后朝着快乐的小微风吹来的方向跳走，以确保不会撞上危险。
 
-"要是我能知道那个猎人是否还在跟踪我，我就能更好地决定该怎么办了，"轻足想，"我得弄清楚。"
+“要是我能知道那个猎人是否还在跟踪我，我就能更好地决定该怎么办了，”轻足想，“我得弄清楚。”
 
 ## X Lightfoot's Clever Trick / 轻足的聪明把戏
 
@@ -318,13 +312,11 @@ The certainty of danger is sometimes easier to bear than the uncertainty of not 
 Lightfoot bounded away swiftly and ran for some distance, then he turned and quickly, but very, very quietly, returned in the direction from which he had just come but a little to one side of his old trail. After a while he saw what he was looking for, a pile of branches which woodchoppers had left when they had trimmed the trees they had cut down. This was near the top of a little hill. Lightfoot went up the hill and stopped behind the pile of brush. For a few moments he stood there perfectly still, looking and listening. Then, with a little sigh of relief, he lay down, where, without being in any danger of being seen himself, he could watch his old trail through the hollow at the bottom of the hill. If the hunter were still following him, he would pass through that hollow in plain sight.
 ===Chinese===
 
-## X Lightfoot's Clever Trick / 轻足的聪明把戏
-
 白尾鹿轻足很聪明。是的，先生，白尾鹿轻足很聪明。他必须聪明，尤其是在猎季里，才能保住性命。如果他不聪明，他早就被杀了。他从不犯那种自以为别人不聪明的愚蠢错误。他知道那天一大早就开始跟踪他的猎人不是一个容易气馁或会被简单把戏愚弄的人。他对那个猎人的聪明才智非常尊敬。他知道他不能有一刻的疏忽。
 
 确定的危险有时候比不确定是否真的有危险更容易承受。轻足觉得，如果他能知道猎人的确切位置，他自己就能更好地决定该怎么办。猎人可能已经气馁放弃了跟踪。那样的话他就可以休息，不用再担心了。知道有人在跟踪比不知道要好。但他怎么才能弄清楚呢？轻足在穿过绿森林的时候，一遍又一遍地想着这个问题。然后一个主意冒了出来。
 
-"我知道该怎么做了。我知道该怎么做了，"轻足自言自语道，"我要弄清楚那个猎人是否还在跟踪我，然后我休息一下。天知道，我需要休息。"
+“我知道该怎么做了。我知道该怎么做了，”轻足自言自语道，“我要弄清楚那个猎人是否还在跟踪我，然后我休息一下。天知道，我需要休息。”
 
 轻足迅速跑开，跑了一段距离，然后他转过身来，很快但非常非常安静地回到了他刚才来的方向，但稍微偏离了他原来的路线。过了一会儿他看到了他要找的东西——一堆伐木工人修剪砍倒的树木时留下的树枝。这在一座小山丘的顶部附近。轻足上了山，停在那堆灌木后面。他在那里一动不动地站了一会儿，观察和倾听。然后，他轻轻舒了一口气，躺了下来。在这个位置，他自己不会被发现，却可以通过山丘底部的空地观察他原来的路线。如果猎人还在跟踪他，他就会穿过那片空地，一览无余。
 
@@ -343,15 +335,13 @@ Right along through the hollow at the foot of the little hill below Lightfoot th
 Lightfoot kept perfectly still and watched the hunter disappear among the trees. Then he silently got to his feet, shook himself lightly, and noiselessly stole away over the hilltop towards another part of the Green Forest. He felt sure that that hunter would not find him again that day.
 ===Chinese===
 
-## XI The Hunted Watches the Hunter / 被猎者观察猎人
-
 绿森林里那么安静祥和、那么可爱，白尾鹿轻足在小山丘顶上一堆灌木后面休息着，似乎不可能有什么突然死亡的事情会发生在附近。似乎根本不需要警觉。但轻足早就学会了，危险往往在最意想不到的时候离你最近。所以，尽管他非常想打个盹，轻足足够聪明，不会做这么傻的事。他那美丽、温柔的大眼睛一直盯着拿着可怕枪支的猎人可能来的方向——如果猎人还在跟踪的话。他那双大耳朵轻轻转动着，捕捉每一个细微的声音。
 
 轻足几乎已经认定猎人那天放弃了打猎，但他并没有因此而减少警惕。宁可过度警觉，也不能有一点点疏忽。终于，轻足敏锐的耳朵捕捉到了远处一根小树枝折断的声音。那声音非常微弱，你我根本听不到。但轻足听到了，他立刻加倍警觉起来，注视着那微弱声音传来的方向。过了仿佛很长很长的时间，他看到有什么东西在动，不一会儿一个人出现在视野里。是那个猎人，一只胳膊上挎着那把可怕的枪。
 
 轻足现在知道这个猎人有耐心和毅力，还没有放弃靠近到能射杀轻足的希望。他缓慢地向前移动，每一步都极其小心地放下，以免踩断树枝或弄响树叶。他锐利地注视着前方，准备在看到轻足进入射程时立刻开枪。
 
-猎人径直从轻足下方小山丘底部的空地走了过去。他不再研究地面寻找轻足的足迹，因为那里的地面又硬又干，轻足没有留下任何足迹。他只是朝着快乐的小微风吹来的方向搜索，因为他知道轻足往那个方向去了，而且他也知道如果轻足还在他前面，他的气味不可能被吹到轻足那里。他正在做所谓的"逆风追猎"。
+猎人径直从轻足下方小山丘底部的空地走了过去。他不再研究地面寻找轻足的足迹，因为那里的地面又硬又干，轻足没有留下任何足迹。他只是朝着快乐的小微风吹来的方向搜索，因为他知道轻足往那个方向去了，而且他也知道如果轻足还在他前面，他的气味不可能被吹到轻足那里。他正在做所谓的“逆风追猎”。
 
 轻足一动不动地看着猎人消失在树林中。然后他无声地站起来，轻轻抖了抖身子，悄无声息地翻过山顶，朝绿森林的另一个方向走去。他确信那个猎人那天不会再找到他了。
 
@@ -366,11 +356,9 @@ He had almost reached the edge of Paddy's pond when from the farther shore there
 So Lightfoot hurried forward eagerly, cautiously. When he reached the bank he looked across towards where the sound of that falling tree had come from; a branch of a tree was moving along in the water and half hidden by it was a brown head. It was Paddy the Beaver taking the branch to his food pile.
 ===Chinese===
 
-## XII Lightfoot Visits Paddy the Beaver / 轻足拜访海狸帕迪
-
 绿森林深处是海狸帕迪住的池塘。这是帕迪自己的池塘，因为他自己建造的。他在笑溪上筑了一道水坝造了这个池塘。
 
-当轻足在看着猎人从下方的空地走过之后，朝绿森林深处跳去时，他想起了帕迪的池塘。"我就去那里，"轻足想，"那是绿森林里一个偏僻的地方，我不相信那个猎人会去那里。我去拜访一下帕迪，跟他打个招呼。"
+当轻足在看着猎人从下方的空地走过之后，朝绿森林深处跳去时，他想起了帕迪的池塘。“我就去那里，”轻足想，“那是绿森林里一个偏僻的地方，我不相信那个猎人会去那里。我去拜访一下帕迪，跟他打个招呼。”
 
 于是轻足跳着走，越来越深入绿森林。不久，透过树木他看到了水面的闪光。那是帕迪的池塘。轻足谨慎地靠近。他确信已经甩掉了那天跟踪他那么远的猎人，但他知道绿森林里可能还有其他猎人。他知道他不能有一刻的疏忽。轻足活了这么久，知道绿森林和绿草地上发生的大多数悲伤和可怕的事情都是因为粗心大意。被追猎的家伙，无论大小，都不能有丝毫的粗心。
 
@@ -394,25 +382,23 @@ Paddy shook his Lead. "Not a single hunter," he replied. "I tell you what it is,
 "I'll do it," replied Lightfoot.
 ===Chinese===
 
-## XIII Lightfoot and Paddy Become Partners / 轻足和帕迪结成伙伴
-
 轻足一看到海狸帕迪，就知道至少暂时没有危险了。他知道帕迪是绿森林里最害羞的小家伙之一，如果在白天被发现他在干活，那就意味着他已经很久没有被打扰了；否则他只在夜间工作。
 
-帕迪几乎在轻足踏上岸的同时就看到了他。他继续拖着一根白杨树枝游到他的食物堆——你知道的，食物堆在水里——然后他把树枝按下去，让它被已经沉在池塘里的其他树枝压住。做完这些后，他游到轻足正在观看的地方。"你好，轻足！"他喊道，"你看起来比以前更英俊了。这些美好的秋日你感觉怎么样？"
+帕迪几乎在轻足踏上岸的同时就看到了他。他继续拖着一根白杨树枝游到他的食物堆——你知道的，食物堆在水里——然后他把树枝按下去，让它被已经沉在池塘里的其他树枝压住。做完这些后，他游到轻足正在观看的地方。“你好，轻足！”他喊道，“你看起来比以前更英俊了。这些美好的秋日你感觉怎么样？”
 
-"焦虑，"轻足回答，"我感到非常焦虑。你知道今天是什么日子吗？"
+“焦虑，”轻足回答，“我感到非常焦虑。你知道今天是什么日子吗？”
 
-"不知道，"帕迪回答，"我不知道今天是什么日子，我也不太在意。对我来说，只要知道这是我们很久以来最好的日子之一就够了。"
+“不知道，”帕迪回答，“我不知道今天是什么日子，我也不太在意。对我来说，只要知道这是我们很久以来最好的日子之一就够了。”
 
-"我希望我能那样想，"轻足渴望地说，"我希望我能那样想，帕迪，可我做不到。不，先生，我做不到。你看，今天是一年中对我来说最可怕的日子的开始。猎人们在太阳先生还没真正起床的时候就开始找我了。至少有一个猎人这么做了，我不怀疑还有其他人。我骗过了那一个，但从现在到猎季结束，白天的每一刻我都不会感到绝对安全。"
+“我希望我能那样想，”轻足渴望地说，“我希望我能那样想，帕迪，可我做不到。不，先生，我做不到。你看，今天是一年中对我来说最可怕的日子的开始。猎人们在太阳先生还没真正起床的时候就开始找我了。至少有一个猎人这么做了，我不怀疑还有其他人。我骗过了那一个，但从现在到猎季结束，白天的每一刻我都不会感到绝对安全。”
 
-帕迪爬到岸上，若有所思地嚼着一小根白杨树枝。帕迪说他总是在嚼东西的时候想事情想得更好。"这是个坏消息，轻足。听到这个我很遗憾。我真的很遗憾，"帕迪说，"我不明白为什么有人想追猎像你这样英俊的家伙。哎呀，你那对鹿角可真漂亮！"
+帕迪爬到岸上，若有所思地嚼着一小根白杨树枝。帕迪说他总是在嚼东西的时候想事情想得更好。“这是个坏消息，轻足。听到这个我很遗憾。我真的很遗憾，”帕迪说，“我不明白为什么有人想追猎像你这样英俊的家伙。哎呀，你那对鹿角可真漂亮！”
 
-"它们是我有过的最好的；但你知道吗，帕迪，我怀疑它们可能就是我被这么多人追猎的原因之一，"轻足有点悲伤地回答，"好看并不总是好事。你最近在附近看到过猎人吗？"
+“它们是我有过的最好的；但你知道吗，帕迪，我怀疑它们可能就是我被这么多人追猎的原因之一，”轻足有点悲伤地回答，“好看并不总是好事。你最近在附近看到过猎人吗？”
 
-帕迪摇了摇头。"一个猎人也没有，"他回答，"我跟你说，轻足，我们做一段时间的伙伴吧。你就待在我的池塘周围。如果我看到、听到或闻到任何可疑的东西，我就警告你。你也为我做同样的事。两双眼睛、两对耳朵、两个鼻子比一个好。你说呢，轻足？"
+帕迪摇了摇头。“一个猎人也没有，”他回答，“我跟你说，轻足，我们做一段时间的伙伴吧。你就待在我的池塘周围。如果我看到、听到或闻到任何可疑的东西，我就警告你。你也为我做同样的事。两双眼睛、两对耳朵、两个鼻子比一个好。你说呢，轻足？”
 
-"我同意，"轻足回答。
+“我同意，”轻足回答。
 
 ## XIV How Paddy Warned Lightfoot / 帕迪如何警告轻足
 
@@ -423,8 +409,6 @@ The next morning found Lightfoot back in the same place. But this morning he too
 But the hours slipped away, and little by little he grew less uneasy. He began to hope that that day would prove as peaceful as the previous day had been. Then suddenly there was a sharp report from the farther end of Paddy's pond. It was almost like a pistol shot. However, it wasn't a pistol shot. It wasn't a shot at all. It was the slap of Paddy's broad tail on the surface of the water. Instantly Lightfoot was on his feet. He knew just what that meant. He knew that Paddy had seen or heard or smelled a hunter.
 It was even so. Paddy had heard a dry stick snap. It was a very tiny snap, but it was enough to warn Paddy. With only his head above water he had watched in the direction from which that sound had come. Presently, stealing quietly along towards the pond, a hunter had come in view. Instantly Paddy had brought his broad tail down on the water with all his force. He knew that Lightfoot would know that that meant danger. Then Paddy had dived, and swimming under water, had sought the safety of his house. He had done his part, and there was nothing more he could do.
 ===Chinese===
-
-## XIV How Paddy Warned Lightfoot / 帕迪如何警告轻足
 
 轻足和帕迪之间的伙伴关系很奇特，但却是很好的伙伴关系。他们做了很长时间的好朋友了。帕迪一直很高兴轻足来拜访他的池塘。说实话，他挺喜欢英俊的轻足的。你知道帕迪自己一点也不英俊。在陆地上他看起来笨笨的，确实不好看。所以他非常羡慕轻足。这是他提议做伙伴的原因之一。
 
@@ -449,21 +433,19 @@ So the hunter went quite around the pond, looking into all likely hiding-places.
 So the hunter found an old log behind some small trees and there sat down. He could see all around Paddy's pond. He sat perfectly still. He was a clever hunter and he knew that so long as he did not move he was not likely to be noticed by any sharp eyes that might come that way. What he didn't know was that Lightfoot had been watching him all the time and was even then standing where he could see him. And another thing he didn't know was that Paddy the Beaver had come out of his house and, swimming under water, had reached a hiding-place on the opposite shore from which he too had seen the hunter sit down on the log. So the hunter watched for Lightfoot, and Lightfoot and Paddy watched the hunter.
 ===Chinese===
 
-## XV The Three Watchers / 三个观察者
-
 当海狸帕迪用他的宽尾巴拍打水面，发出像枪响一样的声音时，轻足明白这是在警告危险。他立刻站了起来，眼睛、耳朵和鼻子都在搜寻帕迪发出警告的原因。过了一会儿，他悄悄地溜到帕迪池塘后面一段距离的一座小山脊顶上，从那里可以看到整个池塘。他躲在一些密密生长的小铁杉树丛里。没过多久，他就看到一个拿着可怕枪支的猎人来到了池塘边。
 
 猎人当然听到了帕迪用宽尾巴拍打水面的声音。当然。如果他的耳朵没听到，那他的耳朵一定出了大问题。
 
-"该死的海狸！"猎人气呼呼地嘀咕道，"如果这池塘附近有任何鹿，他现在大概已经在逃跑了。我去看看有没有什么痕迹。"
+“该死的海狸！”猎人气呼呼地嘀咕道，“如果这池塘附近有任何鹿，他现在大概已经在逃跑了。我去看看有没有什么痕迹。”
 
 于是猎人走到帕迪池塘的边缘，开始绕着池塘走，一边走一边研究地面。很快他在轻足下去喝水的泥地里发现了轻足的脚印。
 
-"果然如此，"猎人嘀咕道，"这些脚印是昨晚留下的。那只鹿大概就躺在附近什么地方，要不是那只讨厌的海狸，我可能已经开了一枪了。我去看看周围的地形，然后我想我在这里等一会儿。如果那只鹿没有被吓得太厉害，他可能会回来。"
+“果然如此，”猎人嘀咕道，“这些脚印是昨晚留下的。那只鹿大概就躺在附近什么地方，要不是那只讨厌的海狸，我可能已经开了一枪了。我去看看周围的地形，然后我想我在这里等一会儿。如果那只鹿没有被吓得太厉害，他可能会回来。”
 
 于是猎人绕着池塘走了一圈，查看所有可能的藏身之处。他找到了轻足躺过的地方，他知道轻足很可能在帕迪发出危险信号时就躺在那里。
 
-"试图跟踪他是没用的，"猎人想，"太干了，我没法追踪他。也许他没有被吓得太厉害。我还是找个好地方等着吧。"
+“试图跟踪他是没用的，”猎人想，“太干了，我没法追踪他。也许他没有被吓得太厉害。我还是找个好地方等着吧。”
 
 于是猎人找到了一些小树后面的一根旧原木，坐在了那里。他可以看到帕迪池塘的四周。他一动不动地坐着。他是一个聪明的猎人，他知道只要他不动，即使有敏锐的眼睛朝这边看，也不太可能注意到他。他不知道的是，轻足一直在监视着他，而且就站在能看到他的地方。他不知道的另一件事是，海狸帕迪已经从他的房子里出来，游到了对岸的一个藏身处，从那里他也看到了猎人坐在原木上。于是猎人等着轻足，而轻足和帕迪看着猎人。
 
@@ -478,8 +460,6 @@ All this Lightfoot saw as he stood among the little hemlock-trees at the top of 
 Still the hunter sat without moving. Mr. and Mrs. Quack contentedly hunted for food in the mud at the bottom of Paddy's pond. Bobby Coon finished his meal, crossed the dam and disappeared in the Green Forest. He had gone off to take a nap somewhere. Time slipped away. The hunter continued to watch patiently for Lightfoot, and Lightfoot and Paddy the Beaver watched the hunter. Finally, another visitor appeared at the upper end of the pond — a visitor in a wonderful coat of red. It was Reddy Fox.
 ===Chinese===
 
-## XVI Visitors to Paddy's Pond / 帕迪池塘的访客
-
 那个猎人是个有耐心的人。而且他是一个了解绿森林和绿草地上小家伙们的人。他知道如果不想被发现，就不能动。所以他没有动。他一动不动，好像他就是他坐着的那根原木的一部分。
 
 有一段时间没有任何生物的迹象。然后，从大河方向的树梢上传来翅膀急速扇动的声音，鸭先生和鸭太太扑通一声落在了池塘里。他们在水面上坐了一会儿，一副警惕而多疑的样子。他们四处张望、倾听，确保没有危险。终于放心了，他们开始清理羽毛。显然他们觉得安全了。海狸帕迪很想警告他们他们没有想象的那么安全，但只要猎人不动，帕迪决定等着。
@@ -488,7 +468,7 @@ Still the hunter sat without moving. Mr. and Mrs. Quack contentedly hunted for f
 
 不久，猎人锐利的目光捕捉到了帕迪水坝一端的动静。不一会儿，博比·浣熊出现了。很明显博比完全没有起疑。他拿着什么东西，但猎人看不清是什么。他把它拿到水边仔细地洗了洗。然后他爬上帕迪的水坝开始吃起来。你知道博比·浣熊对食物很讲究。只要有水在附近，博比总是在吃之前把食物洗一遍。猎人又动了心，但没有屈服于诱惑，这对博比·浣熊来说是件大好事。
 
-这一切轻足都看在眼里，他站在猎人身后山脊顶上的小铁杉树丛中。他看到了，他也明白了。"他不射鸭先生和鸭太太或博比·浣熊，是因为他想杀我，"轻足有点苦涩地想，"我做了什么让他这么急切地想杀我？"
+这一切轻足都看在眼里，他站在猎人身后山脊顶上的小铁杉树丛中。他看到了，他也明白了。“他不射鸭先生和鸭太太或博比·浣熊，是因为他想杀我，”轻足有点苦涩地想，“我做了什么让他这么急切地想杀我？”
 
 猎人依然坐着不动。鸭先生和鸭太太在帕迪池塘底部的泥地里满足地觅食。博比·浣熊吃完了他的饭，穿过水坝消失在绿森林里。他去某个地方打盹了。时间悄悄过去。猎人继续耐心地等着轻足，而轻足和海狸帕迪看着猎人。终于，另一个访客出现在池塘的上端——一个穿着奇妙红色外套的访客。是狐狸雷迪。
 
@@ -503,8 +483,6 @@ Watching Reddy and the Ducks, the hunter almost forgot Lightfoot the Deer. Mr. a
 But the hunter did nothing of the kind. You see, just as he was getting ready to step out from his hiding-place, Sammy Jay arrived. He perched in a tree close to the end of Paddy's dam and at once he spied Reddy Fox. It didn't take him a second to discover what Reddy was hiding there for. "Thief, thief, thief!" screamed Sammy, and then looked down at Reddy with a mischievous look in his sharp eyes. There is nothing Sammy Jay delights in more than in upsetting the plans of Reddy Fox. At the sound of Sammy's voice, Mr. and Mrs. Quack swam hurriedly towards the middle of the pond. They knew exactly what that warning meant. Reddy Fox looked up at Sammy Jay and snarled angrily. Then, knowing it was useless to hide longer, he bounded away through the Green Forest to hunt elsewhere.
 ===Chinese===
 
-## XVII Sammy Jay Arrives / 松鸦萨米到来
-
 当狐狸雷迪到达海狸帕迪的池塘时，藏在那里的猎人立刻看到了他。轻足也看到了。但没有其他人看到。雷迪以他猎食时惯用的那种谨慎、小心翼翼的方式走近。他一到达能俯瞰帕迪池塘全境的地方，就突然停了下来，好像变成了石头一样。他停下来时一只脚正抬起准备迈步。他看到了鸭先生和鸭太太。
 
 你知道没有什么比鸭子更合狐狸雷迪的胃口了。他一看到鸭先生和鸭太太，眼中就闪过一丝渴望，嘴巴开始流口水。他一动不动地站着，直到鸭先生和鸭太太都把头埋在水里，在池塘底部的泥地里觅食。然后他像一道红色的闪光一样跳到了帕迪水坝后面，消失不见了。
@@ -513,9 +491,9 @@ But the hunter did nothing of the kind. You see, just as he was getting ready to
 
 看着雷迪和鸭子们，猎人几乎忘了白尾鹿轻足。鸭先生和鸭太太离雷迪等着他们的地方越来越近了。猎人很想站起来吓走那些鸭子。他不想让狐狸雷迪得到它们，因为他希望自己有一天能抓到它们。
 
-"我想，"他想，"我当时真傻，有机会的时候没有射它们。它们现在太远了，看起来那个红毛混蛋很可能会抓住其中一只。我想我应该吓走它们，破坏那个红毛骗子的计划。反正我相信那只鹿今天不会再回到这里了，我不如救下那些鸭子。"
+“我想，”他想，“我当时真傻，有机会的时候没有射它们。它们现在太远了，看起来那个红毛混蛋很可能会抓住其中一只。我想我应该吓走它们，破坏那个红毛骗子的计划。反正我相信那只鹿今天不会再回到这里了，我不如救下那些鸭子。”
 
-但猎人什么也没做。你看，就在他准备从藏身处走出来的时候，松鸦萨米到了。他停在帕迪水坝末端附近的一棵树上，立刻发现了狐狸雷迪。他只用了一秒钟就明白了雷迪藏在那里是为了什么。"小偷！小偷！小偷！"萨米尖叫着，然后低头看着雷迪，眼中闪烁着调皮的光芒。没有什么比破坏狐狸雷迪的计划更让松鸦萨米高兴的了。听到萨米的声音，鸭先生和鸭太太急忙朝池塘中央游去。他们完全明白那个警告的意思。狐狸雷迪抬头看着松鸦萨米，愤怒地咆哮着。然后，知道再躲也没有用了，他跳着穿过绿森林去别处觅食了。
+但猎人什么也没做。你看，就在他准备从藏身处走出来的时候，松鸦萨米到了。他停在帕迪水坝末端附近的一棵树上，立刻发现了狐狸雷迪。他只用了一秒钟就明白了雷迪藏在那里是为了什么。“小偷！小偷！小偷！”萨米尖叫着，然后低头看着雷迪，眼中闪烁着调皮的光芒。没有什么比破坏狐狸雷迪的计划更让松鸦萨米高兴的了。听到萨米的声音，鸭先生和鸭太太急忙朝池塘中央游去。他们完全明白那个警告的意思。狐狸雷迪抬头看着松鸦萨米，愤怒地咆哮着。然后，知道再躲也没有用了，他跳着穿过绿森林去别处觅食了。
 
 ## XVIII The Hunter Loses His Temper / 猎人发了脾气
 
@@ -527,17 +505,15 @@ So the hunter continued to sit in his hiding-place with very friendly feelings f
 For some time Sammy sat quietly in the top of the tree, but all the time his sharp eyes were very busy. By and by he spied the hunter sitting on the log. At first he couldn't make out just what it was he was looking at. It didn't move, but nevertheless Sammy was suspicious. Presently he flew over to a tree where he could see better. Right away he spied the terrible gun, and he knew just what that was. Once more he began to yell, "Thief! thief! thief!" at the top of his lungs. It was then that the hunter lost his temper. He knew that now he had been discovered by Sammy Jay, and it was useless to remain there longer. He was angry clear through.
 ===Chinese===
 
-## XVIII The Hunter Loses His Temper / 猎人发了脾气
+猎人藏在海狸帕迪的池塘附近，默默地笑了。也就是说，他笑了，却没有发出任何声音。猎人觉得松鸦萨米警告鸭先生和鸭太太是对雷迪的一个大玩笑。说实话，他非常高兴。你知道的，他自己也想要那些鸭子。他怀疑它们会在那个小池塘里待几天，他计划在射杀白尾鹿轻足之后再回来射它们。他想先抓到轻足，他知道朝其他东西开枪可能会毁掉他射杀轻足的机会。
 
-猎人藏在海狸帕迪的池塘附近，默默地笑了。也就是说，他笑出声来但没有发出任何声音。猎人觉得松鸦萨米警告鸭先生和鸭太太是对雷迪的一个大玩笑。说实话，他非常高兴。你知道的，他自己也想要那些鸭子。他怀疑它们会在那个小池塘里待几天，他计划在射杀白尾鹿轻足之后再回来射它们。他想先抓到轻足，他知道朝其他东西开枪可能会毁掉他射杀轻足的机会。
-
-"松鸦萨米帮了我一个忙，"猎人想，"虽然他自己不知道。要不是萨米恰好在那个时候出现，狐狸雷迪肯定会抓住其中一只鸭子。让那只狐狸抓住一只鸭子就太可惜了。我打算自己抓一只，最好两只都抓。"
+“松鸦萨米帮了我一个忙，”猎人想，“虽然他自己不知道。要不是萨米恰好在那个时候出现，狐狸雷迪肯定会抓住其中一只鸭子。让那只狐狸抓住一只鸭子就太可惜了。我打算自己抓一只，最好两只都抓。”
 
 现在你想想，猎人射杀鸭先生和鸭太太比狐狸雷迪这样做要更加令人遗憾。雷迪猎杀它们是因为他饿了。猎人射杀它们是为了运动。他不需要它们。他有充足的食物。狐狸雷迪不会仅仅为了杀戮的快感而杀戮。
 
 于是猎人继续坐在他的藏身处，对松鸦萨米怀有非常友好的感情。萨米看着狐狸雷迪消失，然后飞到了猎人所在的池塘那一边。鸭先生和鸭太太向萨米表达了感谢，萨米回答说他对他们做的不过是对任何人都会做的事，或者他们也会为他做的事。
 
-萨米在树顶上静静地坐了一段时间，但他那双锐利的眼睛一直在忙碌着。终于他发现了坐在原木上的猎人。起初他看不清他看到的是什么。那东西不动，但萨米还是起了疑心。他飞到一棵能看得更清楚的树上。他立刻发现了那把可怕的枪，他知道那是什么。他又开始扯着嗓子大叫："小偷！小偷！小偷！"就在那时猎人发了脾气。他知道自己已经被松鸦萨米发现了，再留在那里也没有用了。他气得七窍生烟。
+萨米在树顶上静静地坐了一段时间，但他那双锐利的眼睛一直在忙碌着。终于他发现了坐在原木上的猎人。起初他看不清他看到的是什么。那东西不动，但萨米还是起了疑心。他飞到一棵能看得更清楚的树上。他立刻发现了那把可怕的枪，他知道那是什么。他又开始扯着嗓子大叫：“小偷！小偷！小偷！”就在那时猎人发了脾气。他知道自己已经被松鸦萨米发现了，再留在那里也没有用了。他气得七窍生烟。
 
 ## XIX Sammy Jay Is Modest / 松鸦萨米很谦虚
 
@@ -553,25 +529,23 @@ Some time later Sammy Jay did come back. "Well," said he, as he smoothed his fea
 "Don't worry about me," replied Sammy. "I know just how far those terrible guns can shoot, and I don't take any chances. By the way, Lightfoot, the Green Forest is full of hunters looking for you. I've seen a lot of them, and I know they are looking for you because they do not shoot at anybody else even when they have a chance."
 ===Chinese===
 
-## XIX Sammy Jay Is Modest / 松鸦萨米很谦虚
+愤怒的猎人带着他的可怕枪支一消失在绿森林的树木中，轻足确信他已经走了，就从山脊顶上的藏身之处出来，走到海狸帕迪的池塘边喝水。他知道这样做很安全，因为松鸦萨米一直跟着猎人，不停地尖叫：“小偷！小偷！小偷！”所有能听到的人都能从萨米的声音判断猎人的位置。声音越来越小，轻足由此知道猎人越来越远了。
 
-愤怒的猎人带着他的可怕枪支一消失在绿森林的树木中，轻足确信他已经走了，就从山脊顶上的藏身之处出来，走到海狸帕迪的池塘边喝水。他知道这样做很安全，因为松鸦萨米一直跟着猎人，不停地尖叫："小偷！小偷！小偷！"所有能听到的人都能从萨米的声音判断猎人的位置。声音越来越小，轻足由此知道猎人越来越远了。
-
-海狸帕迪从他的藏身处游了出来，爬到轻足附近的岸上。他的眼中闪烁着光芒。"那个穿蓝外套的捣蛋鬼骨子里其实不算太坏，对吧？"他说。
+海狸帕迪从他的藏身处游了出来，爬到轻足附近的岸上。他的眼中闪烁着光芒。“那个穿蓝外套的捣蛋鬼骨子里其实不算太坏，对吧？”他说。
 
 轻足抬起他美丽的头，竖起耳朵去捕捉远处萨米的声音。
 
-"松鸦萨米也许是个捣蛋鬼，像有些人说的那样，"他说，"但你永远可以指望他在危险时刻证明自己是一个真正的朋友。那天早上是他给我带来了猎人要来的警告。你刚才也看到他救了鸭先生和鸭太太，然后他真的把那个猎人赶走了。我想松鸦萨米救过的命比我认识的任何人都多。我希望他能回来让我感谢他。"
+“松鸦萨米也许是个捣蛋鬼，像有些人说的那样，”他说，“但你永远可以指望他在危险时刻证明自己是一个真正的朋友。那天早上是他给我带来了猎人要来的警告。你刚才也看到他救了鸭先生和鸭太太，然后他真的把那个猎人赶走了。我想松鸦萨米救过的命比我认识的任何人都多。我希望他能回来让我感谢他。”
 
-过了一会儿松鸦萨米果然回来了。"嗯，"他一边整理羽毛一边说，"我把那家伙一直追到了绿森林的边缘，所以我想今天不用担心他了。我很高兴看到他还没有抓到你，轻足。我有点担心你。"
+过了一会儿松鸦萨米果然回来了。“嗯，”他一边整理羽毛一边说，“我把那家伙一直追到了绿森林的边缘，所以我想今天不用担心他了。我很高兴看到他还没有抓到你，轻足。我有点担心你。”
 
-"萨米，"轻足说，"你是我最好的朋友之一。我不知道该怎么感谢你为我做的一切。"
+“萨米，”轻足说，“你是我最好的朋友之一。我不知道该怎么感谢你为我做的一切。”
 
-"别客气，"萨米简短地回答，"我做的不过是任何人都会做的事。老自然妈妈给了我一双好眼睛和一个洪亮的声音。我只是尽量好好利用它们。光是看到一个拿着可怕枪支的猎人就让我气得七窍生烟。我宁可破坏他的打猎也不愿意吃东西。"
+“别客气，”萨米简短地回答，“我做的不过是任何人都会做的事。老自然妈妈给了我一双好眼睛和一个洪亮的声音。我只是尽量好好利用它们。光是看到一个拿着可怕枪支的猎人就让我气得七窍生烟。我宁可破坏他的打猎也不愿意吃东西。”
 
-"你要小心，萨米。总有一天猎人会发脾气，朝你开枪来报复你的，"海狸帕迪警告道。
+“你要小心，萨米。总有一天猎人会发脾气，朝你开枪来报复你的，”海狸帕迪警告道。
 
-"别担心我，"萨米回答，"我知道那些可怕枪支的射程有多远，我不会冒任何风险。对了，轻足，绿森林里到处都是在找你的猎人。我看到了很多，我知道他们在找你，因为即使有机会他们也不朝别人开枪。"
+“别担心我，”萨米回答，“我知道那些可怕枪支的射程有多远，我不会冒任何风险。对了，轻足，绿森林里到处都是在找你的猎人。我看到了很多，我知道他们在找你，因为即使有机会他们也不朝别人开枪。”
 
 ## XX Lightfoot Hears a Dreadful Sound / 轻足听到可怕的声音
 
@@ -584,11 +558,9 @@ Lightfoot bounded away with such leaps as only Lightfoot can make. In a little w
 So Lightfoot ran and ran, and behind him the voices of the hounds continued to ring through the Green Forest.
 ===Chinese===
 
-## XX Lightfoot Hears a Dreadful Sound / 轻足听到可怕的声音
-
 日复一日，白尾鹿轻足和那些想要杀死他的猎人玩着关乎性命的捉迷藏游戏。他多次看到他们，但他们没有一个人看到他。不止一次，猎人从轻足的藏身之处附近经过，却丝毫没有察觉。
 
-但可怜的轻足感受到了压力。他越来越瘦，而且他非常紧张，连一片枯叶从树上掉下来都会吓他一跳。没有什么比不断被追猎更可怕的了。渐渐地，轻足几乎期望每个树后面都会走出一个猎人。只有当黑影把绿森林笼罩在黑暗中时，他才能获得片刻的安宁。而那些安全的时光又充满了对第二天可能带来什么的恐惧。
+但可怜的轻足感受到了压力。他越来越瘦，而且他非常紧张，连一片枯叶从树上掉下来都会吓他一跳。没有什么比不断被追猎更可怕的了。渐渐地，轻足几乎总以为每棵树后面都会走出一个猎人。只有当黑影把绿森林笼罩在黑暗中时，他才能获得片刻的安宁。而那些安全的时光又充满了对第二天可能带来什么的恐惧。
 
 一天清晨，一声可怕的声音响彻绿森林，轻足被吓得跳了起来。那是猎犬追踪气味时的吠叫声。起初听起来并不那么可怕。轻足以前经常听到。他多次听过猎犬鲍泽追赶狐狸雷迪时的吠叫。那时听起来并不可怕，因为对轻足来说没有危险。
 
@@ -609,15 +581,13 @@ But he couldn't. They allowed him no rest. He was becoming very, very tired. He 
 It was then that he remembered the Big River. He turned towards it. It was his only chance and he knew it. Straight through the Green Forest, out across the Green Meadows to the bank of the Big River, Lightfoot ran. For just a second he paused to look behind. The hounds were almost at his heels. Lightfoot hesitated no longer but plunged into the Big River and began to swim. On the banks the hounds stopped and bayed their disappointment, for they did not dare follow Lightfoot out into the Big River.
 ===Chinese===
 
-## XXI How Lightfoot Got Rid of the Hounds / 轻足如何摆脱猎犬
-
 可怜的轻足！在他看来，似乎没有什么公平和公正可言。如果每次只面对一个猎人，和他斗智斗勇，那还不算太糟。但有很多拿着可怕枪支的猎人在找他，躲过一个，随时可能撞上另一个。这本身就已经很不公平了。而现在，在这之上又多了一层更大的不公平——被猎犬追踪。
 
-你惊讶轻足认为人类是完全冷酷无情的吗？你看，他不知道那些猎犬不是被放来追踪他的，而是自己跑出来打猎取乐的。他不知道用狗追他是违法的。但尽管那些找他的猎人没有一个有罪把猎犬放到他的踪迹上，他们每一个都愿意并且急切地利用猎犬正在追踪他的事实。他已经挨过一枪了，他知道如果被赶到一个猎人藏身的地方，他还会再挨一枪。
+你惊讶轻足认为人类是完全冷酷无情的吗？你看，他不知道那些猎犬不是被放来追踪他的，而是自己跑出来打猎取乐的。他不知道用狗追他是违法的。但尽管那些找他的猎人没有一个犯了放狗追猎的罪，他们每一个却都愿意并且急切地利用猎犬正在追踪他的机会。他已经挨过一枪了，他知道如果被赶到一个猎人藏身的地方，他还会再挨一枪。
 
 地面很潮湿，而气味在潮湿的地面上最容易留下。这使得猎犬用他们那了不起的鼻子追踪他变得很容易。轻足尝试了他能想到的每一个把戏来让那些猎犬失去气味。
 
-"要是我能让他们失去气味，哪怕只够我休息一会儿也好，"轻足停下来喘口气，听猎犬的吠叫声时想道。
+“要是我能让他们失去气味，哪怕只够我休息一会儿也好，”轻足停下来喘口气，听猎犬的吠叫声时想道。
 
 但他做不到。他们不给他任何休息的机会。他变得非常非常累了。他不能再像一开始那样轻松地跳过倒下的原木或灌木丛了。他喘着粗气，肺都疼了。他意识到即使他逃脱了猎人，除非他能摆脱那些猎犬，否则他会遇到更可怕的死亡。总会有不得不停下来的时刻。到那时那些猎犬就会追上他，把他撕成碎片。
 
@@ -633,8 +603,6 @@ Just as Lightfoot felt that he could not take another stroke and that the end wa
 So for a long time he remained right where he was. He was so tired that he trembled all over, and he was as frightened as he was tired. He knew that standing out there in the water he could be seen for a long distance, and that made him nervous and fearful. Supposing a hunter on the shore he was trying to reach should see him. Then he would have no chance at all, for the hunter would simply wait for him and shoot him as he came out of the water.
 But rest he must, and so he stood for a long time on the little sand bar in the Big River. And little by little he felt his strength returning.
 ===Chinese===
-
-## XXII Lightfoot's Long Swim / 轻足的漫长游泳
 
 大河非常宽阔。即使轻足精力充沛、状态最佳，游过去也是一段漫长的游泳。说来也许令人惊讶，尽管轻足的脚小而精致，他却是一个出色的游泳者。他喜欢游泳。
 
@@ -657,8 +625,6 @@ Slowly, oh so slowly, he drew nearer to the bank. What new dangers might be wait
 On Lightfoot struggled. At last he felt bottom beneath his feet. He staggered up through some bushes along the bank and then for an instant it seemed to him his heart stopped beating. Right in front of him stood a man. He had come out into the back yard of the home of that man. It is doubtful which was the more surprised, Lightfoot or the man. Right then and there Lightfoot gave up in despair. He couldn't run. It was all he could do to walk. The long chase by the hounds on the other side of the Big River and the long swim across the Big River had taken all his strength.
 Not a spark of hope remained to Lightfoot. He simply stood still and trembled, partly with fear and partly with weariness. Then a surprising thing happened. The man spoke softly. He advanced, not threateningly but slowly, and in a friendly way. He walked around back of Lightfoot and then straight towards him. Lightfoot walked on a few steps, and the man followed, still talking softly. Little by little he urged Lightfoot on, driving him towards an open shed in which was a pile of hay. Without understanding just how, Lightfoot knew that he had found a friend. So he entered the open shed and with a long sigh lay down in the soft hay.
 ===Chinese===
-
-## XXIII Lightfoot Finds a Friend / 轻足找到一个朋友
 
 当轻足在大河里的小沙洲上休息、试图恢复呼吸时，他那双温柔美丽的大眼睛一会儿望望这边的河岸，一会儿望望那边的河岸。在他离开的那边河岸上，他能看到两个黑白相间的小点在移动，水面上还传来狗叫声。那两个小点就是把他赶进大河的猎犬。他们现在在叫，而不是在吠。不一会儿，一个棕色的身影加入了那两个黑白相间的小点。是一个被狗叫声吸引来的猎人。他太远了，构不成危险，但光是看到他就让轻足再次充满了恐惧。他看着猎人沿着河岸走，消失在灌木丛中。
 
@@ -684,23 +650,21 @@ Lightfoot's friend shook his head. "No," said he, "I don't mean anything of the 
 Muttering angrily, the hunter got back into his boat and pushed off, but he didn't row back across the river.
 ===Chinese===
 
-## XXIV The Hunter Is Disappointed / 猎人失望了
-
 白尾鹿轻足怎么知道自己安全了，他自己也说不出来。他就是知道，仅此而已。他听不懂在他渡过大河爬上岸后所在的那个院子里的人说的话。但他不需要理解语言就知道他找到了一个朋友。于是他让那个人轻轻地把他赶到一个敞开的棚子里，那里有一堆柔软的干草，他在那里躺下来，累得好像再也走不动一步了。
 
 仅仅几分钟后，跟踪轻足渡过大河的猎人到达了岸边，从船上爬了上来。轻足的朋友就在岸顶上等着。猎人当然立刻看到了他。
 
-"你好，朋友！"猎人喊道，"你几分钟前有没有看到一只鹿从这里经过？他游过了大河，如果我了解情况的话，他现在太累了走不了多远。我追那个家伙好几天了，如果运气好的话，这次我应该能抓到他。"
+“你好，朋友！”猎人喊道，“你几分钟前有没有看到一只鹿从这里经过？他游过了大河，如果我了解情况的话，他现在太累了走不了多远。我追那个家伙好几天了，如果运气好的话，这次我应该能抓到他。”
 
-"恐怕你一点运气也不会有，"轻足的朋友说，"你看，我不允许在我的土地上打猎。"
+“恐怕你一点运气也不会有，”轻足的朋友说，“你看，我不允许在我的土地上打猎。”
 
-猎人看起来很惊讶，然后惊讶变成了愤怒。"你的意思是，"他说，"你自己打算抓住那只鹿。"
+猎人看起来很惊讶，然后惊讶变成了愤怒。“你的意思是，”他说，“你自己打算抓住那只鹿。”
 
-轻足的朋友摇了摇头。"不，"他说，"我不是那个意思。我的意思是，只要我能阻止，那只鹿就不会被杀死，而它在我的土地上，我想我能阻止。你最好做的事，朋友，就是回到你的船上，划回你来的地方。那边那些猎犬是你的吗？"
+轻足的朋友摇了摇头。“不，”他说，“我不是那个意思。我的意思是，只要我能阻止，那只鹿就不会被杀死，而它在我的土地上，我想我能阻止。你最好做的事，朋友，就是回到你的船上，划回你来的地方。那边那些猎犬是你的吗？”
 
-"不是，"猎人立刻回答，"我和你一样清楚法律，用狗追鹿是违法的。我甚至不知道那边那两只猎犬是谁的。"
+“不是，”猎人立刻回答，“我和你一样清楚法律，用狗追鹿是违法的。我甚至不知道那边那两只猎犬是谁的。”
 
-"那可能是真的，"轻足的朋友回答，"我不怀疑那是真的。但你愿意利用别人的狗违法的事实。你知道那些狗把那只鹿赶进了大河，你立刻利用这个事实试图在那只鹿渡河之前追上他。你不是为了打猎的乐趣而打猎，只是为了杀戮。你不懂什么是公正或公平。现在离开我的土地。回到你的船上，尽快离开我的土地。那只鹿离这里不远，而且累得走不动了。只要他待在这里，他就是安全的，我希望他能待到这个悲惨的猎季结束。现在走吧。"
+“那可能是真的，”轻足的朋友回答，“我不怀疑那是真的。但你愿意利用别人的狗违法的事实。你知道那些狗把那只鹿赶进了大河，你立刻利用这个事实试图在那只鹿渡河之前追上他。你不是为了打猎的乐趣而打猎，只是为了杀戮。你不懂什么是公正或公平。现在离开我的土地。回到你的船上，尽快离开我的土地。那只鹿离这里不远，而且累得走不动了。只要他待在这里，他就是安全的，我希望他能待到这个悲惨的猎季结束。现在走吧。”
 
 猎人愤怒地嘀咕着，回到了船上划走了，但他没有划回对岸。
 
@@ -716,19 +680,17 @@ Now Lightfoot's friend who had driven the hunter off had seen him row down the r
 He did not go too near Lightfoot, for he did not want to alarm him. He just kept within sight of Lightfoot, paying no attention to him but going about his work. You see, this man loved and understood the little people of the Green Forest and the Green Meadows, and he knew that there was no surer way of winning Lightfoot's confidence and trust than by appearing to take no notice of him. Lightfoot, watching him, understood. He knew that this man was a friend and would do him no harm. Little by little, the wonderful, blessed feeling of safety crept over Lightfoot. No hunter could harm him here.
 ===Chinese===
 
-## XXV The Hunter Lies in Wait / 猎人埋伏等待
-
 如果说有过愤怒的猎人的话，那就是那个跟踪白尾鹿轻足渡过大河的猎人。当他被赶下轻足上岸的那片土地时，他回到了船上，但他没有划回对岸。相反，他沿河划了下去，最终在同一侧上了岸，但在轻足朋友不拥有的土地上。
 
-"等那只鹿休息够了，他就会不安了，"猎人想，"他不会待在那个人的土地上。他会朝最近的树林走去。我去那里等着他。我要抓住那只鹿，就为了报复那个把我赶走的家伙。要不是他，我早就抓住那只鹿了。他太累了走不远。他有一对这么多年来我见过的最漂亮的鹿角。我可以用他的鹿头卖个好价钱。"
+“等那只鹿休息够了，他就会不安了，”猎人想，“他不会待在那个人的土地上。他会朝最近的树林走去。我去那里等着他。我要抓住那只鹿，就为了报复那个把我赶走的家伙。要不是他，我早就抓住那只鹿了。他太累了走不远。他有一对这么多年来我见过的最漂亮的鹿角。我可以用他的鹿头卖个好价钱。”
 
 于是猎人把船拴在树上，再次爬了上来。他爬上岸，研究地形。穿过一片宽阔的草地，他可以看到一片长满灌木的旧牧场，牧场后面是一些茂密的树林。他咧嘴笑了。
 
-"那只鹿一定会朝那里去，"他断定，"他没有别的地方可去。我要做的就是耐心等待。"
+“那只鹿一定会朝那里去，”他断定，“他没有别的地方可去。我要做的就是耐心等待。”
 
 于是猎人拿起他那把可怕的枪，穿过草地来到长满灌木的旧牧场。他藏在灌木丛中，可以偷偷观察轻足朋友的土地。他仍然因为被阻止射杀轻足而愤怒。同时他又暗自得意，因为他觉得自己很聪明。轻足不可能在不给他一个射击机会的情况下到达树林的庇护所，他毫不怀疑轻足一旦觉得能走动了就会朝树林走去。于是他安顿下来，准备在必要时等上一整天。
 
-那个赶走猎人的轻足的朋友看到他沿河划下去了，他猜到了那个猎人心里在想什么。"我们来骗骗他，"他一边朝可怜的轻足休息的棚子走去，一边暗自嘀咕道。
+那个赶走猎人的轻足的朋友看到他沿河划下去了，他猜到了那个猎人心里在想什么。“我们来骗骗他，”他一边朝可怜的轻足休息的棚子走去，一边暗自嘀咕道。
 
 他没有太靠近轻足，因为他不想惊动他。他只是保持在轻足能看到的范围内，不去打扰他，只是干自己的活。你看，这个人热爱并了解绿森林和绿草地上的小家伙们，他知道赢得轻足的信任没有比假装不去注意他更可靠的方法了。轻足观察着他，明白了。他知道这个人是朋友，不会伤害他。渐渐地，那种美妙的、幸福的安全感笼罩了轻足。在这里没有猎人能伤害他。
 
@@ -742,17 +704,15 @@ The reason that the hunter had been so disappointed was that Lightfoot was smart
 So all afternoon Lightfoot rested and did not so much as put his nose outside that open shed. That is why the hunter got no glimpse of him. When it became dark, so dark that he knew there was no longer danger, Lightfoot got up and stepped out under the stars. He was feeling quite himself again. His splendid strength had returned. He bounded lightly across the meadow and up into the brushy pasture where the hunter had been hidden. There and in the woods back of the pasture he browsed, but at the first hint of the coming of another day, Lightfoot turned back, and when his friend, the farmer, came out early in the morning to milk the cows, there was Lightfoot back in the open shed. The farmer smiled. "You are as wise as you are handsome, old fellow," said he.
 ===Chinese===
 
-## XXVI Lightfoot Does the Wise Thing / 轻足做了明智的事
-
 那天余下的时间里，拿着可怕枪支的猎人一直藏在牧场的灌木丛中，等着白尾鹿轻足离开他找到的安全之地。这需要很大的耐心，但猎人有足够的耐心。有时候猎人似乎比其他任何人都更有耐心。
 
 但这个猎人白等了。快乐、圆滚滚、红彤彤的太阳先生在西边沉到了紫山后面。黑影悄悄蔓延，越来越黑。星星一颗一颗地开始闪烁。猎人还在等，但仍然没有轻足的迹象。终于天黑得猎人再待下去也没用了。失望而又一次愤怒起来的他，踏上了回大河的路，爬上了船，划到了对岸。然后他走回家，心中满是苦涩。他知道要不是那个保护鹿的人，他本可以射杀轻足的。他甚至开始怀疑这个人自己杀了轻足，因为他确信轻足一旦休息够了就会朝树林走去，而轻足根本没有这样做。事实上，猎人连轻足的影子都没有再看到。
 
 猎人如此失望的原因是轻足很聪明。他聪明到明白那个从猎人手中救了他的人这样做是因为他是真正的朋友。整个下午轻足都在敞开的棚子里柔软的干草上休息，看着这个人干他的活，格外小心不做任何惊吓轻足的事。
 
-"他不仅不会让任何人伤害我，他自己也不会伤害我，"轻足想，"只要他在附近，我就是安全的。我就待在这里附近，直到猎季结束，然后我再游过大河回到我在亲爱的绿森林里的家。"
+“他不仅不会让任何人伤害我，他自己也不会伤害我，”轻足想，“只要他在附近，我就是安全的。我就待在这里附近，直到猎季结束，然后我再游过大河回到我在亲爱的绿森林里的家。”
 
-于是整个下午轻足都在休息，连鼻子都没有伸出那个敞开的棚子。这就是为什么猎人连他的影子都没有看到。天黑了，黑到他知道不再有危险时，轻足站起来走到星空下。他感觉完全恢复了。他那出色的力量回来了。他轻快地跳过草地，来到猎人藏身的长满灌木的旧牧场。在那里和牧场后面的树林里他吃草，但一有迹象表明新的一天即将来临，轻足就往回走，当他的朋友——那个农夫——一早出来挤奶时，轻足已经回到了敞开的棚子里。农夫笑了。"你和你一样英俊一样聪明，老伙计，"他说。
+于是整个下午轻足都在休息，连鼻子都没有伸出那个敞开的棚子。这就是为什么猎人连他的影子都没有看到。天黑了，黑到他知道不再有危险时，轻足站起来走到星空下。他感觉完全恢复了。他那出色的力量回来了。他轻快地跳过草地，来到猎人藏身的长满灌木的旧牧场。在那里和牧场后面的树林里他吃草，但一有迹象表明新的一天即将来临，轻足就往回走，当他的朋友——那个农夫——一早出来挤奶时，轻足已经回到了敞开的棚子里。农夫笑了。“你有多英俊就有多聪明，老伙计，”他说。
 
 ## XXVII Sammy Jay Worries / 松鸦萨米担心
 
@@ -764,8 +724,6 @@ Sammy felt badly. You see, he was very fond of Lightfoot. You remember it was Sa
 The more Sammy thought things over, the more he worried. "I am afraid those hounds drove him out where a hunter could get a shot and kill him, or else that they tired him out and killed him themselves," thought Sammy. "If he were alive, somebody certainly would have seen him and nobody has, since the day those hounds chased him. I declare, I have quite lost my appetite worrying about him. If Lightfoot is dead, and I am almost sure he is, the Green Forest will never seem the same."
 ===Chinese===
 
-## XXVII Sammy Jay Worries / 松鸦萨米担心
-
 松鸦萨米很少为除自己以外的任何人担心。说实话，他连自己都很少担心。你看，萨米很聪明，而且他知道他很聪明。在他那尖尖的帽子下面有着绿森林里最聪明的头脑。萨米很少为自己担心，因为他觉得自己完全能照顾好自己。
 
 但松鸦萨米现在正在担心。他在担心白尾鹿轻足。是的，先生，松鸦萨米在担心白尾鹿轻足。两天来他一直找不到轻足或轻足的任何踪迹。但他确实找到了很多拿着可怕枪支的猎人。在他看来，他们到处都是，在绿森林的每个角落。萨米开始怀疑他们中一定有人成功杀死了白尾鹿轻足。
@@ -774,7 +732,7 @@ The more Sammy thought things over, the more he worried. "I am afraid those houn
 
 萨米很难过。你看，他非常喜欢轻足。你还记得那个可怕的猎季开始的那天早上，正是萨米警告了轻足猎人要来。从猎季开放以来，萨米就一直尽力给猎人制造麻烦。每次他发现一个猎人，他就扯着嗓子尖叫，警告所有能听到的人猎人在哪里。有一次一个猎人生气了，朝萨米开枪，但萨米早就怀疑这种事情可能发生，他小心地保持在射程之外。萨米知道猎犬追赶轻足的全部经过。绿森林里的每个人都知道。你看，每个人都听到了那些猎犬的声音。有一次，轻足正好从萨米坐的树下经过，不一会儿两只猎犬鼻子贴着地面追踪轻足的气味经过了。那是萨米最后一次看到轻足。他能把轻足从猎人手中救出来，但他无法把他从猎犬手中救出来。
 
-萨米越想越担心。"我怕那些猎犬把他赶到了一个猎人能开枪射杀他的地方，或者把他累坏了自己杀死了他，"萨米想，"如果他还活着，肯定会有人看到他，但自从那些猎犬追赶他的那天起，没有人看到过他。我发誓，担心他我已经完全没有胃口了。如果轻足死了——我几乎可以肯定他死了——绿森林就再也不会像从前一样了。"
+萨米越想越担心。“我怕那些猎犬把他赶到了一个猎人能开枪射杀他的地方，或者把他累坏了自己杀死了他，”萨米想，“如果他还活着，肯定会有人看到他，但自从那些猎犬追赶他的那天起，没有人看到过他。我发誓，担心他我已经完全没有胃口了。如果轻足死了——我几乎可以肯定他死了——绿森林就再也不会像从前一样了。”
 
 ## XXVIII The Hunting Season Ends / 猎季结束了
 
@@ -787,19 +745,17 @@ Bobby Coon nodded. "That's true, Sammy," said he. "Without Lightfoot, the Green 
 Sammy nodded. "I've been up there twice," said he. "Old Man Coyote has been lying very low during the days, but nights he has done a lot of traveling. You know Old Man Coyote has a mighty good nose, but not once since the day those hounds chased Lightfoot has he found so much as a tiny whiff of Lightfoot's scent. I thought he might have found the place where Lightfoot was killed, but he hasn't, although he has looked for it. Well, the hunting season for Lightfoot is over, but I am afraid it has ended too late."
 ===Chinese===
 
-## XXVIII The Hunting Season Ends / 猎季结束了
-
 最糟糕的事情终究会结束。无论一件事多么糟糕，它都不会永远持续下去。白尾鹿轻足的猎季也是如此。终于有一天法律保护了所有的鹿——猎人不能再搜寻轻足了。
 
 通常当猎季结束，大家知道轻足在下一个猎季之前不会再有危险时，绿森林和绿草地上的小家伙们会非常高兴。但今年没有高兴。你看，没有人能找到轻足。最后一次看到他是他为了保命奔跑的时候，两只猎犬在他身后吠叫，绿森林里到处都是等着机会射杀他的猎人。
 
 松鸦萨米搜遍了绿森林的每个角落。乌鸦布莱基——他的眼睛和松鸦萨米一样锐利——也加入了搜索。他们没有找到轻足的任何踪迹。海狸帕迪说轻足三天没有来他的池塘喝水了。在笑溪上下游活动的水貂比利在河岸的松软泥土里寻找轻足的脚印，只找到了旧的。野兔跳跳在夜里去了轻足常去的觅食场所，但轻足不在任何一个地方。
 
-"我跟你说，"松鸦萨米对博比·浣熊说，"轻足出事了。要么那些猎犬抓住了他杀了他，要么他被哪个猎人射杀了。没有他，绿森林再也不会和从前一样了。我想我不会太想来这里了。绿森林里住着的所有其他居民，没有一个会像轻足那样让人想念。"
+“我跟你说，”松鸦萨米对博比·浣熊说，“轻足出事了。要么那些猎犬抓住了他杀了他，要么他被哪个猎人射杀了。没有他，绿森林再也不会和从前一样了。我想我不会太想来这里了。绿森林里住着的所有其他居民，没有一个会像轻足那样让人想念。”
 
-博比·浣熊点了点头。"没错，萨米，"他说，"没有轻足，绿森林再也不会和从前一样了。他从来没有伤害过任何人。那些猎人为什么这么急切地想杀死这么美丽的一个家伙，我搞不明白。其实，我搞不懂他们为什么想杀我们中的任何一个。如果他们真的需要我们当食物，那是另一回事，但他们不需要。你去过老牧场问老郊狼 有没有看到轻足吗？"
+博比·浣熊点了点头。“没错，萨米，”他说，“没有轻足，绿森林再也不会和从前一样了。他从来没有伤害过任何人。那些猎人为什么这么急切地想杀死这么美丽的一个家伙，我搞不明白。其实，我搞不懂他们为什么想杀我们中的任何一个。如果他们真的需要我们当食物，那是另一回事，但他们不需要。你去过老牧场问老郊狼有没有看到轻足吗？”
 
-萨米点了点头。"我去过两次，"他说，"老郊狼 白天一直躲着不出来，但夜里他走了很多路。你知道老郊狼 的鼻子很灵，但自从那些猎犬追赶轻足的那天起，他连轻足的一丝气味都没有找到。我以为他可能找到了轻足被杀的地方，但他没有找到，尽管他一直在找。唉，轻足的猎季结束了，但我怕结束得太迟了。"
+萨米点了点头。“我去过两次，”他说，“老郊狼白天一直躲着不出来，但夜里他走了很多路。你知道老郊狼的鼻子很灵，但自从那些猎犬追赶轻足的那天起，他连轻足的一丝气味都没有找到。我以为他可能找到了轻足被杀的地方，但他没有找到，尽管他一直在找。唉，轻足的猎季结束了，但我怕结束得太迟了。”
 
 ## XXIX Mr. and Mrs. Quack Are Startled / 鸭先生和鸭太太受惊了
 
@@ -811,8 +767,6 @@ Suddenly a little splash out in the Big River caught Mr. Quack's quick ear. As M
 With their necks stretched high, Mr. and Mrs. Quack watched. They were ready to take to their strong wings the instant they discovered danger. But they did not want to fly until they were sure that it *was* danger approaching. They were startled, very much startled.
 Presently they made out what looked like the branch of a tree moving over the water towards them. That was queer, very queer. Mr. Quack said so. Mrs. Quack said so. Both were growing more and more suspicious. They couldn't understand it at all, and it is always best to be suspicious of things you cannot understand. Mr. and Mrs. Quack half lifted their wings to fly.
 ===Chinese===
-
-## XXIX Mr. and Mrs. Quack Are Startled / 鸭先生和鸭太太受惊了
 
 那是白尾鹿轻足猎季结束后的第二天傍晚。快乐、圆滚滚、红彤彤的太阳先生已经到紫山后面睡觉去了，黑影已经蔓延到了大河上。鸭先生和鸭太太在大河岸边野生稻的褐色茎秆间觅食晚餐。他们轮流在泥地里寻找稻粒。当鸭太太倒立着、似乎头朝下站在泥地里找稻米时，鸭先生负责警戒可能的危险。然后鸭太太接班警戒，鸭先生则头朝下找稻米。
 
@@ -837,8 +791,6 @@ At last Mr. Quack felt that not even to gratify his curiosity would it be safe t
 So Mr. and Mrs. Quack waited and watched. In a few minutes the thing that looked like the branch of a tree came out of the Black Shadows into the moonlight, and then the mystery was solved. It was a mystery no longer. They saw that they had mistaken the antlers of Lightfoot the Deer for the branch of a tree. Lightfoot was swimming across the Big River on his way back to his home in the Green Forest. At once Mr. and Mrs. Quack swam out to meet him and to tell him how glad they were that he was alive and safe.
 ===Chinese===
 
-## XXX The Mystery Is Solved / 谜团解开了
-
 非常神秘。是的，先生，非常神秘。鸭先生这么认为。鸭太太也这么认为。在大河中央，黑影之中，有一个看起来像树枝的东西。但它没有像漂浮的树枝那样顺流而下，而是径直横穿大河，好像在游泳。但树枝怎么可能游泳呢？鸭先生搞不懂。鸭太太也搞不懂。
 
 于是他们一动不动地坐在大河岸边野生稻的褐色茎秆间，一秒钟也没有把目光从那个朝他们移动的奇怪东西上移开。一旦发现危险，他们随时准备弹射到空中，依靠他们快速的翅膀逃生。但他们不想在万不得已之前飞走。而且他们很好奇。他们确实非常好奇。他们想弄清楚那个在水里朝他们移动的神秘东西到底是什么。
@@ -847,7 +799,7 @@ So Mr. and Mrs. Quack waited and watched. In a few minutes the thing that looked
 
 终于鸭先生觉得即使为了满足好奇心也不能再等下去了。他准备弹射到空中，知道鸭太太会跟着他。就在这时，一个奇怪的小声音传到他耳中。那声音半是喷鼻息，半是咳嗽，好像有人把水吸进了鼻子里。这声音有点熟悉。鸭先生决定再等几分钟。
 
-"我等等，"鸭先生想，"等那个东西——不管它是什么——从那些黑影里出来到月光下。不知怎么的，我觉得我们没有危险。"
+“我等等，”鸭先生想，“等那个东西——不管它是什么——从那些黑影里出来到月光下。不知怎么的，我觉得我们没有危险。”
 
 于是鸭先生和鸭太太等着看着。不一会儿，那个看起来像树枝的东西从黑影中出来到了月光下，谜团就解开了。它不再是谜了。他们发现他们把白尾鹿轻足的鹿角误认为是一根树枝。轻足正在游过大河，回到他在绿森林里的家。鸭先生和鸭太太立刻游过去迎接他，告诉他他们多么高兴他还活着、平安无事。
 
@@ -860,8 +812,6 @@ For a long time Lightfoot stood staring at that footprint. In his great, soft ey
 Who could have made them? That is what Lightfoot wanted to know and what he meant to find out. It was clear to him that there was a stranger in the Green Forest, and somehow he didn't resent it in the least. In fact, he was glad. He couldn't have told why, but it was true.
 Lightfoot put his nose to the footprints and sniffed of them. Even had he not known by looking at those prints that they had been made by a stranger, his nose would have told him this. A great longing to find the maker of those footprints took possession of him. He lifted his handsome head and listened for some slight sound which might show that the stranger was near. With his delicate nostrils he tested the wandering little Night Breezes for a stray whiff of scent to tell him which way to go. But there was no sound and the wandering little Night Breezes told him nothing. Lightfoot followed the dainty footprints up the bank. There they disappeared, for the ground was hard. Lightfoot paused, undecided which way to go.
 ===Chinese===
-
-## XXXI A Surprising Discovery / 一个惊人的发现
 
 大概整个大世界上没有比白尾鹿轻足更快乐的感恩节了——可怕的猎季结束了，他又回到了心爱的绿森林，什么都不用怕了。所有的邻居都来看他，告诉他他们多么高兴他逃过了劫难，如果他没有回来绿森林会多么不一样。于是轻足无所畏惧地四处漫游，非常快乐。在他看来他不可能更快乐了。有充足的食物和那种什么都不用怕的幸福感觉。还能要求什么呢？他开始变得毛色光滑、胖乎乎的，比以前更英俊了。天气越来越冷，清新的空气让他感觉很好。
 
@@ -882,8 +832,6 @@ Then, one never-to-be-forgotten night, as he drank at the Laughing Brook, a stra
 With a mighty bound, Lightfoot cleared the Laughing Brook and rushed over to the thicket in which that beautiful head had disappeared. He plunged in, but there was no one there. Frantically he searched, but that thicket was empty. Then he stood still and listened. Not a sound reached him. It was as still as if there were no other living things in all the Green Forest. The beautiful stranger had slipped away as silently as a shadow.
 All the rest of that night Lightfoot searched through the Green Forest but his search was in vain. The longing to find that beautiful stranger had become so great that he fairly ached with it. It seemed to him that until he found her he could know no happiness.
 ===Chinese===
-
-## XXXII Lightfoot Sees the Stranger / 轻足看到了陌生人
 
 白尾鹿轻足不快乐了。那是一种奇怪的不快乐，一种他从未经历过的不快乐。你看，他发现绿森林里有一个陌生人，一个和他同类的陌生人，另一只鹿。他在笑溪边和帕迪池塘边的泥地里精致的脚印上知道了这一点。他在偶尔遇到的其他痕迹上也知道了这一点。但他怎么找也找不到那个新来者。他到处搜寻，但总是来迟一步。那个陌生人来了又走了。
 
@@ -906,9 +854,7 @@ Once Lightfoot almost ran smack into Buster Bear and was so provoked by his own 
 Then there were times when Lightfoot would sulk and would declare over and over to himself, "I don't care anything about that stranger. I won't spend another minute looking for her." And then within five minutes he would be watching, listening and seeking some sign that she was still in the Green Forest.
 ===Chinese===
 
-## XXXIII A Different Game of Hide and Seek / 一场不同的捉迷藏游戏
-
-白尾鹿轻足又在绿森林里玩捉迷藏了。但这和他不久前玩的那场非常不同。你还记得那一次他是为了生命在玩，而他是唯一躲藏的那一个。现在，他是"鬼"，而另一个人在躲藏。在那场游戏中充满了可怕的恐惧，而现在他充满了渴望——渴望找到并和那个美丽的陌生人交朋友，他只瞥见过她一眼，但每天都发现她的脚印。
+白尾鹿轻足又在绿森林里玩捉迷藏了。但这和他不久前玩的那场非常不同。你还记得那一次他是为了生命在玩，而他是唯一躲藏的那一个。现在，他是“鬼”，而另一个人在躲藏。在那场游戏中充满了可怕的恐惧，而现在他充满了渴望——渴望找到并和那个美丽的陌生人交朋友，他只瞥见过她一眼，但每天都发现她的脚印。
 
 有时候轻足会发脾气。是的，先生，轻足会发脾气。那是一件愚蠢的事，但他觉得自己就是忍不住。他会愤怒地跺脚，用他那对大大的展开的鹿角抽打灌木丛，好像它们是他正在搏斗的敌人。不止一次当他这样做时，一双温柔的大眼睛在注视着他，虽然他不知道。如果他能看到那些眼睛和里面钦佩的目光，他会比以往任何时候都更急切地找到那个美丽的陌生人。
 
@@ -918,7 +864,7 @@ Then there were times when Lightfoot would sulk and would declare over and over 
 
 有一次轻足差点撞上了巴斯特熊，他对自己粗心大意非常恼火，不但没有跳开，反而真的威胁要和巴斯特打架。但当巴斯特和善地对他咧嘴一笑时，轻足改变了主意，跳开去继续他的搜索了。
 
-还有些时候轻足会赌气，一遍又一遍地对自己说："我才不在乎那个陌生人呢。我一分钟也不会再花在找她上面了。"然后不到五分钟，他就会又在观察、倾听，寻找她还在绿森林里的迹象。
+还有些时候轻足会赌气，一遍又一遍地对自己说：“我才不在乎那个陌生人呢。我一分钟也不会再花在找她上面了。”然后不到五分钟，他就会又在观察、倾听，寻找她还在绿森林里的迹象。
 
 ## XXXIV A Startling New Footprint / 一个惊人的新脚印
 
@@ -930,13 +876,11 @@ Lightfoot stamped his feet and with his great antlers thrashed the bushes as if 
 After he had vented his spite for a few minutes on the harmless, helpless bushes, he threw his head high in the air and whistled angrily. Then he leaped over the Laughing Brook and once more began to search through the Green Forest. But this time it was not for the beautiful stranger with the dainty feet. He had no time to think of her now. He must first find this newcomer and he meant to waste no time in doing it.
 ===Chinese===
 
-## XXXIV A Startling New Footprint / 一个惊人的新脚印
-
 白尾鹿轻足和那个美丽的陌生人——她精致的脚印最初促使轻足开始寻找她——之间的捉迷藏游戏已经进行了好几天好几夜，这时轻足发现了一样东西，给了他一个震惊。他悄悄地溜到笑溪边，希望能吓到在那里喝水的美丽的陌生人。她不在那里。轻足想知道她是否来过，所以他在笑溪边的泥地里查看有没有那些精致脚印的新鲜印记。他几乎立刻发现了新的脚印。那不是他要找的脚印。不，先生，那不是他已经非常熟悉的精致脚印。那些脚印和他自己的大脚印差不多大小，而且是不久前留下的。
 
 发现这些脚印给了轻足一个可怕的震惊。他立刻明白了它们的含义。它们意味着第二个陌生人来到了绿森林，一个和他一样有鹿角的陌生人。嫉妒占据了白尾鹿轻足的心；嫉妒让他的心中充满了愤怒。
 
-"他是来找那个我一直在寻找的美丽的陌生人的，"轻足想，"他是来试图把她从我身边偷走的。他没有权利在我的绿森林里。他应该回到大山上去——他一定是从那里来的，因为他不可能从别的地方来。那个美丽的陌生人也一定是从那里来的。我想让她留下来，但我必须把这个家伙赶出去。我要和他打一架。我就这么做；我要和他打一架！我不怕他，但我会让他怕我。"
+“他是来找那个我一直在寻找的美丽的陌生人的，”轻足想，“他是来试图把她从我身边偷走的。他没有权利在我的绿森林里。他应该回到大山上去——他一定是从那里来的，因为他不可能从别的地方来。那个美丽的陌生人也一定是从那里来的。我想让她留下来，但我必须把这个家伙赶出去。我要和他打一架。我就这么做；我要和他打一架！我不怕他，但我会让他怕我。”
 
 轻足跺着脚，用他那对大鹿角抽打灌木丛，好像它们就是他寻找的敌人似的。如果你那时能看到他的大眼睛，你会发现里面没有任何温柔和美丽。它们几乎变成了红色，因为愤怒。轻足浑身因愤怒而颤抖。脖子后面的毛竖了起来。白尾鹿轻足看起来一点也不温和。
 
@@ -953,13 +897,11 @@ Sammy didn't forget to tell Paddy the Beaver, but it was no news to Paddy. Paddy
 Of course, Lightfoot knew nothing about all this. His one thought was to find that big stranger and drive him from the Green Forest, and so he continued his search tirelessly.
 ===Chinese===
 
-## XXXV Lightfoot Is Reckless / 轻足不顾一切
-
 在寻找那个来到绿森林的新陌生人的过程中，白尾鹿轻足完全不顾一切了。他不再像寻找那个脚印精致的美丽的陌生人时那样像灰色的影子一样悄悄地从一个灌木丛溜到另一个灌木丛。他跳跃着前进，不在乎制造了多大的声响。时不时地他会停下来嘶叫发出挑战，用他的角撞击树木，用脚跺地面。
 
 在这样发泄了愤怒之后，他会停下来倾听，希望能听到什么声音告诉他陌生人在哪里。他时不时会发现陌生人的脚印，从脚印上他知道这个陌生人正在做和他一样的事——寻找那个脚印精致的美丽的陌生人。每次他发现这些迹象，轻足的愤怒就会增加。
 
-松鸦萨米当然很快就发现了正在发生的事情。几乎没有什么能逃过萨米那双锐利的眼睛。你知道的，他很早就发现了轻足和那个从大山来到绿森林的美丽的年轻访客玩的捉迷藏游戏。然后，碰巧，萨米去了笑溪，恰好那个大陌生人也去那里喝水。萨米难得一次管住了自己的舌头。"等轻足发现这个家伙的时候，这里就有好戏看了，"萨米想，"如果他们相遇——我有预感他们会——那将是一场值得一看的战斗。我得把消息传出去。"
+松鸦萨米当然很快就发现了正在发生的事情。几乎没有什么能逃过萨米那双锐利的眼睛。你知道的，他很早就发现了轻足和那个从大山来到绿森林的美丽的年轻访客玩的捉迷藏游戏。然后，碰巧，萨米去了笑溪，恰好那个大陌生人也去那里喝水。萨米难得一次管住了自己的舌头。“等轻足发现这个家伙的时候，这里就有好戏看了，”萨米想，“如果他们相遇——我有预感他们会——那将是一场值得一看的战斗。我得把消息传出去。”
 
 于是松鸦萨米找到了他的表弟乌鸦布莱基，告诉他他发现的事情。然后他找到了博比·浣熊告诉了他。他看到比利·负鼠大叔坐在他的空心树门口，告诉了他。他发现野兔跳跳坐在一棵小铁杉树下，告诉了他。然后他飞到亲爱的老荆棘丛去告诉彼得兔。他当然也告诉了在老果园里的啄木鸟鼓手、山雀汤米·提特和旋木雀扬克·扬克，他们立刻赶往绿森林，因为他们不想错过轻足和大山来的那个大陌生人相遇这样激动人心的事。
 
@@ -977,15 +919,13 @@ All this Sammy Jay guessed, and after a while he grew tired of following Lightfo
 So Sammy stopped following Lightfoot and began to search through the Green Forest for the big stranger. It didn't take very long to find him. He was over near the pond of Paddy the Beaver. As soon as he saw him, Sammy began to scream at the top of his lungs. At once he heard the sound of snapping twigs at the top of a little ridge back of Paddy's pond and knew that Lightfoot had heard and understood.
 ===Chinese===
 
-## XXXVI Sammy Jay Takes a Hand / 松鸦萨米插手了
-
 松鸦萨米在绿森林里飞来飞去，跟着白尾鹿轻足，兴奋得不得了。他太兴奋了，想尖叫。但他没有。他管住了自己的舌头。你看，他不想让轻足知道他在跟踪他。在萨米那顶尖尖的帽子下面是敏捷的头脑。他很快就发现轻足正在寻找的那个大陌生人正尽力避开轻足，而且因为轻足寻找他时那种不顾一切的方式，他这样做一点也不困难。轻足制造了太大的声响，很容易就知道他在哪里，从而避开他的视线。
 
-"那个陌生人几乎和轻足一样大，但很明显他不想打架，"萨米想，"他一定是个胆小鬼。"
+“那个陌生人几乎和轻足一样大，但很明显他不想打架，”萨米想，“他一定是个胆小鬼。”
 
 事实是，那个陌生人不是胆小鬼。如果不得不打，他准备好也愿意打，但如果能避免打架，他打算避免。你看，他虽然很大，但没有轻足那么大，他知道这一点。他看到了轻足的大脚印，从脚印的大小他知道轻足一定比他更大更重。而且，他也知道他确实没有权利待在绿森林里。那是轻足的家，所以他是入侵者。他知道轻足会这么想，而这会让轻足打起来更凶。所以大陌生人想尽可能避免打架。但他更想找到那个轻足一直在寻找的脚印精致的美丽的年轻访客。他想找到她，就像轻足想找到她一样，而且他希望如果找到她，他能带她一起回到大山去。如果必须的话，他会为她而战，但在必须之前他会避开战斗。所以他躲避着轻足，同时也在寻找那个美丽的陌生人。
 
-松鸦萨米猜到了这一切，过了一会儿他厌倦了白白跟着轻足。"我得自己插手这件事了，"萨米嘀咕道，"照这个速度，轻足永远也找不到那个大陌生人！"
+松鸦萨米猜到了这一切，过了一会儿他厌倦了白白跟着轻足。“我得自己插手这件事了，”萨米嘀咕道，“照这个速度，轻足永远也找不到那个大陌生人！”
 
 于是萨米不再跟踪轻足，开始在绿森林里搜寻那个大陌生人。没花多长时间就找到了他。他在海狸帕迪的池塘附近。一看到他，萨米就开始扯着嗓子大叫。他立刻听到帕迪池塘后面一座小山脊顶上树枝折断的声音，知道轻足听到了并且明白了。
 
@@ -999,13 +939,11 @@ For what seemed like the longest time, but which was for only a minute, Lightfoo
 Sometimes they would rear up and strike with their sharp hoofs. Back and forth they plunged, and the ground was torn up by their feet. Both were getting out of breath, and from time to time they had to stop for a moment's rest. Then they would come together again more fiercely than ever. Never had such a fight been seen in the Green Forest.
 ===Chinese===
 
-## XXXVII The Great Fight / 大战
-
 白尾鹿轻足从帕迪池塘后面的山脊顶上冲了下来，眼中燃烧着愤怒。他明白了松鸦萨米的尖叫。他知道下面某个地方就是他一直在找的那个大陌生人。
 
-大陌生人也和轻足一样明白了萨米的尖叫。他知道现在逃跑就等于证明自己是个胆小鬼，会在美丽的陌生人——他一直在寻找的那个美丽的陌生人的名字叫轻足小姐——面前永远丢脸。他*必须*战斗。没有别的出路，他*必须*战斗。他脖子后面的毛因愤怒而竖了起来，就像轻足脖子后面的毛一样。他的眼睛也冒着火。他跳到帕迪池塘边的一片小空地上，在那里等着。
+大陌生人也和轻足一样明白了萨米的尖叫。他知道现在逃跑就等于证明自己是个胆小鬼，会在美丽的陌生人——他一直在寻找的那个美丽的陌生人的名字叫纤足小姐——面前永远丢脸。他*必须*战斗。没有别的出路，他*必须*战斗。他脖子后面的毛因愤怒而竖了起来，就像轻足脖子后面的毛一样。他的眼睛也冒着火。他跳到帕迪池塘边的一片小空地上，在那里等着。
 
-与此同时松鸦萨米兴奋得不得了，扯着嗓子大叫："打架了！打架了！打架了！"绿森林另一部分的乌鸦布莱基听到了，也跟着叫起来，立刻赶往帕迪的池塘。所有够得着的人都赶来了。博比·浣熊和比利·负鼠大叔爬上了既能看清又能安全的树。水貂比利赶到了帕迪水坝上的一个安全位置。帕迪自己爬到了池塘里他房子的屋顶上。彼得兔和野兔跳跳碰巧就在不远处，赶来躲在一些小铁杉树下偷看。巴斯特熊拖着脚步下了山，在池塘的另一边观看。狐狸雷迪和狐狸奶奶都在那里。
+与此同时松鸦萨米兴奋得不得了，扯着嗓子大叫：“打架了！打架了！打架了！”绿森林另一部分的乌鸦布莱基听到了，也跟着叫起来，立刻赶往帕迪的池塘。所有够得着的人都赶来了。博比·浣熊和比利·负鼠大叔爬上了既能看清又能安全的树。水貂比利赶到了帕迪水坝上的一个安全位置。帕迪自己爬到了池塘里他房子的屋顶上。彼得兔和野兔跳跳碰巧就在不远处，赶来躲在一些小铁杉树下偷看。巴斯特熊拖着脚步下了山，在池塘的另一边观看。狐狸雷迪和狐狸奶奶都在那里。
 
 在仿佛最漫长但实际上只有一分钟的时间里，轻足和大陌生人站着不动，怒视着对方。然后，愤怒地喷着鼻息，他们低下头，猛冲到一起。他们的鹿角碰撞发出响彻绿森林的声音，双方都跪倒在地。他们在那儿推搡、挣扎。然后他们分开后退，再次重复这一动作。这是一场可怕的战斗。所有人都这么说。如果他们以前不知道，现在所有人都知道那些大鹿角是干什么用的了。有一次大陌生人用一只鹿角的尖端刺到了轻足的右肩，在轻足灰色的皮毛上撕开了一道长长的口子。这只会让轻足打得更凶。
 
@@ -1021,17 +959,15 @@ That great fight lasted a long time. To pretty Miss Daintyfoot it seemed that it
 But now that he was beaten, fear took possession of the stranger. All desire to fight left him. His one thought was to get away, and fear gave him speed. Straight back towards the Great Mountain from which he had come the stranger headed. Lightfoot followed only a short distance. He knew that that stranger was going for good and would not come back. Then Lightfoot turned back to the open place where they had fought. There he threw up his beautiful head, crowned by its great antlers, and whistled a challenge to all the Green Forest. As she looked at him, Miss Daintyfoot knew that she had wanted him to win. She knew that there simply couldn't be anybody else so handsome and strong and brave in all the Great World.
 ===Chinese===
 
-## XXXVIII An Unseen Watcher / 一个看不见的观察者
+当白尾鹿轻足和大山来的大陌生人在帕迪池塘边的小空地上战斗时，双方都不知道也不在乎谁在看他们。双方都充满了愤怒，决心把对方赶出绿森林。双方都在为赢得纤足小姐的爱的权利而战。
 
-当白尾鹿轻足和大山来的大陌生人在帕迪池塘边的小空地上战斗时，双方都不知道也不在乎谁在看他们。双方都充满了愤怒，决心把对方赶出绿森林。双方都在为赢得轻足小姐的爱的权利而战。
+双方都不知道纤足小姐自己正在看着他们。但她确实在看。她听到了他们第一次冲到一起时鹿角碰撞的声音，她完全明白了那意味着什么。她怯怯地溜到一片灌木丛前，在那里安全地躲藏起来，观看着那场可怕的战斗。她知道他们在为她而战。当然。她知道，就像她知道双方都在寻找她一样。她好一阵子不知道的是她希望谁赢得那场战斗。
 
-双方都不知道轻足小姐自己正在看着他们。但她确实在看。她听到了他们第一次冲到一起时鹿角碰撞的声音，她完全明白了那意味着什么。她怯怯地溜到一片灌木丛前，在那里安全地躲藏起来，观看着那场可怕的战斗。她知道他们在为她而战。当然。她知道，就像她知道双方都在寻找她一样。她好一阵子不知道的是她希望谁赢得那场战斗。
+轻足和大陌生人都很英俊。是的，确实如此，他们非常英俊。轻足稍微大一点，在她看来也稍微英俊一点。她几乎希望轻足赢。然后，当她看到大陌生人打得多么勇敢，即使比轻足小一点也能稳稳招架时，她又几乎希望大陌生人赢。
 
-轻足和大陌生人都很英俊。是的，确实如此，他们非常英俊。轻足稍微大一点，在她看来也稍微英俊一点。她几乎希望他赢。然后，当她看到大陌生人打得多么勇敢，即使他比轻足小一点，他也能很好地守住自己时，她几乎希望他赢。
+那场大战持续了很长时间。对美丽的纤足小姐来说好像永远不会结束。但过了一会儿，轻足更大的体型和力量开始发挥优势。大陌生人一点一点地被逼退到空地的边缘。现在他会先被摔倒在地，而轻足不会。轻足看到这一点，似乎获得了新的力量。终于他用一种方式抓住了陌生人，把他掀翻了。当陌生人挣扎着想站起来时，轻足锋利的鹿角在他灰色的皮毛上撕开了长长的口子。陌生人被打败了，他知道这一点。他一成功站起来就转身朝绿森林的庇护所冲去。轻足胜利地喷了一声鼻息，追了上去。
 
-那场大战持续了很长时间。对美丽的轻足小姐来说好像永远不会结束。但过了一会儿，轻足更大的体型和力量开始发挥优势。大陌生人一点一点地被逼退到空地的边缘。现在他会先被摔倒在地，而轻足不会。轻足看到这一点，似乎获得了新的力量。终于他用一种方式抓住了陌生人，把他掀翻了。当陌生人挣扎着想站起来时，轻足锋利的鹿角在他灰色的皮毛上撕开了长长的口子。陌生人被打败了，他知道这一点。他一成功站起来就转身朝绿森林的庇护所冲去。轻足胜利地喷了一声鼻息，追了上去。
-
-但被打败后，恐惧占据了陌生人的心。所有战斗的欲望都离开了他。他一心想着逃跑，恐惧给了他速度。他径直朝来时的大山方向跑去。轻足只追了一小段距离。他知道那个陌生人是永远走了，不会再回来了。然后轻足回到了他们战斗过的空地。在那里他扬起他美丽的头——被那对大鹿角加冕的头——向整个绿森林嘶叫发出挑战。轻足小姐看着他，知道她一直希望他赢。她知道在整个大世界中不可能有任何人比他更英俊、更强壮、更勇敢了。
+但被打败后，恐惧占据了陌生人的心。所有战斗的欲望都离开了他。他一心想着逃跑，恐惧给了他速度。他径直朝来时的大山方向跑去。轻足只追了一小段距离。他知道那个陌生人是永远走了，不会再回来了。然后轻足回到了他们战斗过的空地。在那里他扬起他美丽的头——被那对大鹿角加冕的头——向整个绿森林嘶叫发出挑战。纤足小姐看着他，知道她一直希望他赢。她知道在整个大世界中不可能有任何人比他更英俊、更强壮、更勇敢了。
 
 ## XXXIX Lightfoot Discovers Love / 轻足发现了爱情
 
@@ -1043,17 +979,15 @@ When he turned he faced the thicket in which Miss Daintyfoot was hiding. His kee
 He took a step or two forward. The beautiful head was withdrawn. Lightfoot's heart sank. Then he bounded forward into that thicket. He more than half expected to find no one there, but when he entered that thicket he received the most wonderful surprise in all his life. There stood Miss Daintyfoot, timid, bashful, but with a look in her eyes which Lightfoot could not mistake. In that instant Light-foot understood the meaning of that longing which had kept him hunting for her and of the rage which had filled him when he had discovered the presence of the big stranger from the Great Mountain. It was love. Lightfoot knew that he loved Miss Daintyfoot and, looking into her soft, gentle eyes, he knew that Miss Daintyfoot loved him.
 ===Chinese===
 
-## XXXIX Lightfoot Discovers Love / 轻足发现了爱情
+白尾鹿轻足站在帕迪池塘边的小空地上，英俊得令人惊叹，他的头骄傲地扬起，接受绿森林邻居们的祝贺——他们看到了他赢得和大山来的大陌生人的那场大战。对从藏身的灌木丛中偷看那场大战的美丽的纤足小姐来说，轻足是整个大世界中最了不起的人。她爱慕他，这意味着她尽可能地爱着他。
 
-白尾鹿轻足站在帕迪池塘边的小空地上，英俊得令人惊叹，他的头骄傲地扬起，接受绿森林邻居们的祝贺——他们看到了他赢得和大山来的大陌生人的那场大战。对从藏身的灌木丛中偷看那场大战的美丽的轻足小姐来说，轻足是整个大世界中最了不起的人。她爱慕他，这意味着她尽可能地爱着他。
+但轻足不知道这一点。事实上，他不知道纤足小姐在那里。他一心想着把大山来的大陌生人赶出绿森林。他曾经嫉妒过那个大陌生人，虽然他当时并不知道自己在嫉妒。他愤怒和渴望战斗的真正原因是他害怕大陌生人会找到纤足小姐并把她带走。当然这不过是嫉妒。
 
-但轻足不知道这一点。事实上，他不知道轻足小姐在那里。他一心想着把大山来的大陌生人赶出绿森林。他曾经嫉妒过那个大陌生人，虽然他当时并不知道自己在嫉妒。他愤怒和渴望战斗的真正原因是他害怕大陌生人会找到轻足小姐并把她带走。当然这不过是嫉妒。
+现在大战结束了，他知道大陌生人正匆忙赶回大山，轻足所有的愤怒都烟消云散了。取而代之的是找到纤足小姐的强烈渴望。他的大眼睛再次变得温柔美丽。眼中带着一种渴望的神情。轻足走到水边喝水，因为他非常非常渴。然后他转过身来，打算重新开始寻找美丽的纤足小姐。
 
-现在大战结束了，他知道大陌生人正匆忙赶回大山，轻足所有的愤怒都烟消云散了。取而代之的是找到轻足小姐的强烈渴望。他的大眼睛再次变得温柔美丽。眼中带着一种渴望的神情。轻足走到水边喝水，因为他非常非常渴。然后他转过身来，打算重新开始寻找美丽的轻足小姐。
+当他转过身时，他面对着纤足小姐藏身的那片灌木丛。他锐利的眼睛捕捉到了树枝的一丝轻微晃动。一个美丽的脑袋慢慢伸了出来，轻足再次凝视着一双温柔的眼睛，他确信那是整个大世界中最美丽的眼睛。他想知道她是否会像上次那样消失跑开。
 
-当他转过身时，他面对着轻足小姐藏身的那片灌木丛。他锐利的眼睛捕捉到了树枝的一丝轻微晃动。一个美丽的脑袋慢慢伸了出来，轻足再次凝视着一双温柔的眼睛，他确信那是整个大世界中最美丽的眼睛。他想知道她是否会像上次那样消失跑开。
-
-他向前走了一两步。那个美丽的脑袋缩了回去。轻足的心沉了下去。然后他跳着冲进了那片灌木丛。他几乎以为那里没有人，但当他进入那片灌木丛时，他得到了一生中最了不起的惊喜。轻足小姐站在那里，害羞、忸怩，但她眼中的神情轻足不会误解。那一刻轻足明白了那种一直驱使他寻找她的渴望的含义，也明白了当他发现大山来的大陌生人时充满心中的愤怒的含义。那是爱情。轻足知道他爱轻足小姐，看着她温柔柔和的眼睛，他知道轻足小姐也爱他。
+他向前走了一两步。那个美丽的脑袋缩了回去。轻足的心沉了下去。然后他跳着冲进了那片灌木丛。他几乎以为那里没有人，但当他进入那片灌木丛时，他得到了一生中最了不起的惊喜。纤足小姐站在那里，害羞、忸怩，但她眼中的神情轻足不会误解。那一刻轻足明白了那种一直驱使他寻找她的渴望的含义，也明白了当他发现大山来的大陌生人时充满心中的愤怒的含义。那是爱情。轻足知道他爱纤足小姐，看着她温柔柔和的眼睛，他知道纤足小姐也爱他。
 
 ## XL Happy Days in the Green Forest / 绿森林里的快乐日子
 
@@ -1069,9 +1003,7 @@ There was a puzzled look on Lightfoot's face. "What for?" he demanded. "I can't 
 Blacky the Crow is one of Lightfoot's friends, but sometimes even friends are envious. It is so with Blacky. He insists that he is quite as important in the Green Forest as is Lightfoot and that his doings are quite as interesting. Therefore just to please him the next book is to be Blacky the Crow.
 ===Chinese===
 
-## XL Happy Days in the Green Forest / 绿森林里的快乐日子
-
-那是绿森林里的快乐日子。至少，对白尾鹿轻足来说是快乐的。那是他有过的最快乐的日子。你看，他赢得了美丽的、苗条的、年轻的轻足小姐，现在她不再是轻足小姐而是轻足太太了。轻足确信没有任何地方有比她更美丽的了，而轻足太太知道没有任何地方有比他更英俊、更勇敢的了。
+那是绿森林里的快乐日子。至少，对白尾鹿轻足来说是快乐的。那是他有过的最快乐的日子。你看，他赢得了美丽的、苗条的、年轻的纤足小姐，现在她不再是纤足小姐而是轻足太太了。轻足确信世上再也没有比她更美丽的了，而轻足太太知道世上再也没有比他更英俊、更勇敢的了。
 
 轻足去哪里，轻足太太就跟到哪里。他带她看了他所有最爱的藏身之处。他带她去了他最爱的觅食地点。她没有告诉他她对每一个地方都已经很熟悉了，她对绿森林的了解和他一样多。如果他停下来想想，在他寻找她的那些日子里，她如何每天设法避开他的视线，他就会意识到他几乎没有什么能带给她看而她还不知道的。但他没有停下来想，而是骄傲地带她从一个地方到另一个地方。轻足太太明智地对她看到的一切都表示了高兴，好像一切都是新的。
 
@@ -1079,12 +1011,12 @@ Blacky the Crow is one of Lightfoot's friends, but sometimes even friends are en
 
 轻足告诉了轻足太太猎季里那些可怕的日子，以及他多么高兴她当时不在绿森林里。他告诉她拿着可怕枪支的猎人如何不让他休息，以及他如何不得不游过大河来摆脱猎犬。
 
-"我知道，"轻足太太柔声回答，"我全都知道。你看，大山上也有猎人。事实上，这就是我来到绿森林的原因。他们在那里追猎我，我不敢待在那里，就来到这里，想着这里猎人可能少一些。我以前绝不会相信我会对猎人有任何感激，但我确实感激他们，真的。"
+“我知道，”轻足太太柔声回答，“我全都知道。你看，大山上也有猎人。事实上，这就是我来到绿森林的原因。他们在那里追猎我，我不敢待在那里，就来到这里，想着这里猎人可能少一些。我以前绝不会相信我会对猎人有任何感激，但我确实感激他们，真的。”
 
-轻足脸上露出困惑的表情。"感激什么？"他问道，"我想象不出有人会对猎人有任何感激。"
+轻足脸上露出困惑的表情。“感激什么？”他问道，“我想象不出有人会对猎人有任何感激。”
 
-"哦，你这个傻瓜，"轻足太太喊道，"你看不出来吗？如果我没有被从大山上赶下来，我就永远不会找到*你*？"
+“哦，你这个傻瓜，”轻足太太喊道，“你看不出来吗？如果我没有被从大山上赶下来，我就永远不会找到*你*？”
 
-"你的意思是，我永远不会找到*你*，"轻足反驳道，"我想我欠这些猎人比你更多。我欠他们我所知道的最大幸福，但我自己永远不会想到这一点。看起来最糟糕的事情有时竟然变成了最好的事情，这是不是很奇怪？"
+“你的意思是，我永远不会找到*你*，”轻足反驳道，“我想我欠这些猎人比你更多。我欠他们我所知道的最大幸福，但我自己永远不会想到这一点。看起来最糟糕的事情有时竟然变成了最好的事情，这是不是很奇怪？”
 
 乌鸦布莱基是轻足的朋友之一，但有时候即使朋友也会嫉妒。布莱基就是这样。他坚持认为他在绿森林里和轻足一样重要，他的事迹也一样有趣。因此，为了让他高兴，下一本书就是乌鸦布莱基。

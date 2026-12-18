@@ -22,15 +22,16 @@ Said Face-of-god: "Foster-father, sooth it is that I have been to the wood, but 
 Said Gold-mane: "I worship nought save the Gods and the Fathers. Nor saw I in the wood any such as thou sayest."
 
 ===Chinese===
+
 石面留心到金鬃这一身华服——他平日并不穿这等衣裳，唯有节庆大日理当穿着之时方才一著。于是老人含笑说道：
 
-"自林中归来，欢迎欢迎！可这是怎么一回事？你在那边成了亲么，还是有谁封你作了伯爵与国王？"
+「自林中归来，欢迎欢迎！可这是怎么一回事？你在那边成了亲么，还是有谁封你作了伯爵与国王？」
 
-面神道："义父，我确是去了林中，但在那边并未遇见什么比我更险恶之人。至于这身衣裳嘛，总须拿出来晾一晾，免为蠹虫所蛀。况且我亦疲倦，这件长袍于我轻便舒适。再者，我盼着新娘今夜再来此间，愿以一身华服博她一欢。"
+面神道：「养父，我确是去了林中，但在那边并未遇见什么比我更险恶之人。至于这身衣裳嘛，总须拿出来晾一晾，免为蠹虫所蛀。况且我亦疲倦，这件长袍于我轻便舒适。再者，我盼着新娘今夜再来此间，愿以一身华服博她一欢。」
 
-"不然，"石面道，"你莫非在林中遇见了什么女子，衣饰如同神像一般？她岂不是命你今夜如此供奉她么？盖因我深知林中确有这等精怪，而此乃其惯技。"
+「不然，」石面道，「你莫非在林中遇见了什么女子，衣饰如同神像一般？她岂不是命你今夜如此供奉她么？盖因我深知林中确有这等精怪，而此乃其惯技。」
 
-金鬃道："我所崇奉者，唯诸神与列祖而已。林中亦未见你所言那等人物。"
+金鬃道：「我所崇奉者，唯诸神与列祖而已。林中亦未见你所言那等人物。」
 
 ===Original===
 Therewith Stone-face shook his head; but after a while he said:
@@ -46,17 +47,18 @@ Therewith Stone-face shook his head; but after a while he said:
 Then Stone-face shook his head again, and looked on him long, and muttered: "To the wood wilt thou go tomorrow or next day; or some day when doomed is thine undoing."
 
 ===Chinese===
+
 说罢石面摇了摇头；过一会儿又道：
 
-"你明日还要去林中么？"
+「你明日还要去林中么？」
 
-"不去，"金鬃怒道，双眉紧皱。
+「不去，」金鬃怒道，双眉紧皱。
 
-"明日之后那一日，"石面道，"便是我们盼望西土商人（Westland merchants）到来之日：说到底，待他们初雪降前启程归去之时，你难道不与他们一同离此而去么？"
+「明日之后那一日，」石面道，「便是我们盼望西土商人（Westland merchants）到来之日：说到底，待他们初雪降前启程归去之时，你难道不与他们一同离此而去么？」
 
-"不，"他道，"我无意于此，义父；休要再怂恿我。"
+「不，」他道，「我无意于此，养父；休要再怂恿我。」
 
-于是石面又摇了摇头，久久凝视着他，喃喃道："明日也好，后日也好，你总要再去林中；要不然，便是你劫数已到的那一日。"
+于是石面又摇了摇头，久久凝视着他，喃喃道：「明日也好，后日也好，你总要再去林中；要不然，便是你劫数已到的那一日。」
 
 ===Original===
 Therewith entered the service and torches, and presently after came the Alderman with Hall-face; and Iron-face greeted his son and said to him: "Thou hast not hit the time to do on thy gay raiment, for the Bride will not be here tonight; she bideth still at the Feast at the Apple-tree House: or wilt thou be there, son?"
@@ -70,12 +72,12 @@ But Face-of-god answered without any haste or heat: "Nay, father, it may not be:
 And in good sooth, though he was a young man and loved mirth and the ways of his own will, he was a stalwarth workman, and few could mow a match with him in the hay-month and win it; or fell trees as certainly and swiftly, or drive as straight and clean a furrow through the stiff land of the lower Dale; and in other matters also was he deft and sturdy.
 
 ===Chinese===
-正说间，仆役执火炬鱼贯而入，俄顷长老偕厅面亦至；铁面问候其子，对他说道："你这身华服穿得不是时候，新娘今夜不来此间；她尚在苹果树之宅（the Apple-tree House）的宴席上未散：儿啊，你莫非也要去那边么？"
+正说间，仆役执火炬鱼贯而入，俄顷长老偕厅面亦至；铁面问候其子，对他说道：「你这身华服穿得不是时候，新娘今夜不来此间；她尚在苹果树之宅（the Apple-tree House）的宴席上未散：儿啊，你莫非也要去那边么？」
 
-"不去，"面神道，"我太过疲倦。至于我这身衣裳，倒也无妨；这是为你的体面，也是为家族名声的体面。"
+「不去，」面神道，「我太过疲倦。至于我这身衣裳，倒也无妨；这是为你的体面，也是为家族名声的体面。」
 
-于是众人入席。铁面又问其子近来行止，问他是否当真下定决心不下平原、不入诸城："盖因，"他说，"明日之后那一日商人便到此地，若长老之子肯做他们归程的同路人，于他们实乃天大的喜讯。"
+于是众人入席。铁面又问其子近来行止，问他是否当真下定决心不下平原、不入诸城：「盖因，」他说，「明日之后那一日商人便到此地，若长老之子肯做他们归程的同路人，于他们实乃天大的喜讯。」
 
-面神却不慌不忙、不愠不怒地答道："父亲，不可如此：你放心，你将看到我有心于堡谷之中劳作、安居。"
+面神却不慌不忙、不愠不怒地答道：「父亲，不可如此：你放心，你将看到我有心于堡谷之中劳作、安居。」
 
 且说句实在话，他虽年少之人、性好游乐任性，却是一把干活的好手：割草之月能与他比试镰刀而取胜者寥寥无几；伐木亦少有人能如他那般稳当利落；在堡谷下端那片硬土上犁田，也少有人能如他那般犁出又直又净的沟垄；至于旁的活计，他亦无一不巧、无一不强健。

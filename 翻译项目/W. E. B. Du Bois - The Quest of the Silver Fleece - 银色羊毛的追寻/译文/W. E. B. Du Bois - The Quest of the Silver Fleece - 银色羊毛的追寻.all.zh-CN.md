@@ -21,7 +21,7 @@ August 15, 1911.
 ===Chinese===
 欲讲述一个故事的人，须仰望三种境界：把它讲好，把它讲美，把它讲真。
 第一种是上帝的恩赐，第二种是天才的远见，而第三种，则是诚实的报偿。
-在*《银色羊毛的追寻》（The Quest of the Silver Fleece）*一书里，我承认，神圣与巧思均不多见；然而至少，我做到了诚实。无论是事实还是图景，凡是我所未曾亲见、未曾亲知者，我绝未曾有意写下与之相悖的半字；这部完成之作倘若有何不完备之处，那缺失或应归咎于讲故事的人，或应归咎于执笔的艺匠，却绝不该归咎于真理的传信者。
+在*《银色羊毛的追寻》（The Quest of the Silver Fleece）*一书里，依我之见，神圣与巧思均不多见；然而至少，我做到了诚实。无论是事实还是图景，凡是我未曾亲见、未曾亲知其对应物者，我绝未曾有意落笔写下半字；这部完成之作倘若有何不完备之处，那缺失或应归咎于讲故事的人，或应归咎于执笔的艺匠，却绝不该归咎于真理的传信者。
 **作者（The Author）**
 于纽约城
 一九一一年八月十五日
@@ -104,7 +104,7 @@ He looked at her in surprise, but she seemed matter-of-fact.
 ===Chinese===
 他昂起头。「哼，换了你一个人被丢在漆黑漆黑的夜里，我瞧你也得害怕。」
 「呸！」她嗤之以鼻，抱住自己的膝盖。「呸！我一个人在外面过过好多好多个夜晚呢。」
-他望着她，带着一种奇异敬畏。
+他望着她，带着一种奇异的敬畏。
 「我才不信。」他一口咬定；可她把头一甩，眼中满是轻蔑。
 「谁怕黑夜？我爱夜晚。」她的眼神柔和下来。
 他静静地看她，直到她从白日梦里回过神，冷不丁问道：
@@ -224,7 +224,7 @@ But ever and anon he glanced curiously back. Had he seen a haunt? Or was the elf
 “We’se known us all our lives.”
 
 ===Chinese===
-男孩带着将信将疑的好奇听着，一半想笑，一半想从那边陲暗沼泽黑红的光辉里悄悄挪开。他偷偷向后一瞥，心猛地一跳。
+男孩带着将信将疑的好奇听着，一半想笑，一半想从那边昏暗的沼泽那黑红的光辉里悄悄挪开。他偷偷向后一瞥，心猛地一跳。
 「还有些又小又扁又黑，它们嚎叫——」女孩吟唱着。就在她吟唱的当口，低沉、粗厉的嗓音穿过林子轰隆隆地传来：
 「*佐拉（Zo‑ra）！佐拉（Zo‑ra）！*哦——哦——佐拉！」
 他看见远远的身后、朝着沼泽阴影的方向，站着一个老妇人——又矮又宽，黑黑的，皱巴巴的，长着獠牙和耷拉的嘴唇，一双红红的、恶毒的眼睛。他心头一惊，猛地转向女孩，却只捉到她衣裳一道若有若无的闪光——林子静悄悄的，他又是孤身一人了。
@@ -463,7 +463,7 @@ His eyes lighted, for cotton was to him a very real and beautiful thing, and a l
 
 ===Chinese===
 「我准是想成大麻了。可你再多跟我讲讲棉花吧。」
-他的眼睛亮了起来，因为棉花于他，是极为真切而美好的东西，是相伴一生的伙伴，却不像别的伙伴那样被沉重的劳作磨粗了情谊、磨没了交情。他倚着锄头，半梦半醒地讲着——他是从哪儿学来这一套梦话的呢，学得这般好？
+他的眼睛亮了起来，因为棉花于他，是极为真切而美好的东西，是相伴一生的伙伴，却不像别的伙伴那样被沉重的劳作磨粗了情谊、磨没了交情。他倚着锄头，半梦半醒地讲着——他是从哪儿学来这一套梦幻般的谈吐的呢，学得这般好？
 「我们把地翻起来，圣诞节一过就播下种。没多久，黑土地上就泛起一层绿，它鼓胀着、生长着，还、还——颤动。接着一根根茎蹿起来，带着三四片叶子。这会儿正是这样，您瞧见没？之后我们把弱的茎剔掉，强壮的那些便长得又高又深，绿得发黑，我想那一定像海似的——一片碧绿、波涛起伏；然后这儿那儿冒出些小斑点，整片海里便开满了花——像小铃铛似的花，蓝的、紫的、白的。」
 
 ===Original===
@@ -646,7 +646,7 @@ Despite herself Miss Taylor caught the allegory and half whispered, “Lo! the K
 
 ===Chinese===
 「他们是——有钱人？」
-「钱嘛，他们在里头打滚；还是正经贵格人家。可不是那种暴发户，是生来就穿紫的，夫人，生来就穿紫的（注：born to purple，喻生而贵族）。老克雷斯韦尔将军在卡罗来纳那会儿，黑奴和地亩多得没数。他带了一部分到这儿来，他的儿子、也就是这位克雷斯韦尔上校（Colonel Cresswell）的爹，就生在这儿。那儿子——俺跟他熟得很——战前有一千个黑奴、一万亩地。」
+「钱嘛，他们在里头打滚；还是正经贵格人家。可不是那种暴发户，是生来就穿紫的，夫人，生来就穿紫的（注：born to purple，喻生而贵族）。老克雷斯韦尔将军在卡罗来纳那会儿，黑奴和地亩多得没数。他带了一部分到这儿来，他的儿子、也就是这位克雷斯韦尔上校（Colonel Cresswell）的爹，就生在这儿。那儿子——俺跟他熟得很——战前有一千个黑奴、一万英亩地。」
 「他们对奴隶好不好？」
 「哦，是哩，是哩，夫人，他们心疼自家的黑奴，不让监工多拿鞭子抽他们。」
 「那如今的克雷斯韦尔家呢？」
@@ -740,7 +740,7 @@ Miss Taylor wrote rapidly. “And cotton?” she asked.
 “Efficient!” snorted Mr. Caldwell; at last she had broached a phase of the problem upon which he could dilate with fervor. “They’re the lowest-down, ornriest﻿—begging your pardon﻿—good-for-nothing loafers you ever heard of. Why, we just have to carry them and care for them like children. Look yonder,” he pointed across the square to the courthouse.
 
 ===Chinese===
-「这个嘛，克雷斯韦尔上校自然是我们这儿最大的地主——一位老派的、有教养的绅士。他和他的儿子——这姓氏当之无愧的继承人——手里握着大约五万亩地。他们可以算是典型的代表人物。此外，麦克斯韦先生（Mr. Maxwell）有一万亩，托利弗先生（Mr. Tolliver）有一千亩。」
+「这个嘛，克雷斯韦尔上校自然是我们这儿最大的地主——一位老派的、有教养的绅士。他和他的儿子——这姓氏当之无愧的继承人——手里握着大约五万英亩地。他们可以算是典型的代表人物。此外，麦克斯韦先生（Mr. Maxwell）有一万英亩，托利弗先生（Mr. Tolliver）有一千英亩。」
 泰勒小姐飞快地记着。「棉花呢？」她问。
 「我们种了相当数量的棉花，可远远不到该有的产量；黑鬼（注：原文 nigger，系白人对黑人的蔑称，作者杜波依斯如实记录以揭露南方种族主义现实）的劳力太不值钱了。」
 「哦！那么黑人的效率不太高？」
@@ -754,7 +754,7 @@ The whole square seemed loafing and lolling﻿—the white world perched on stoo
 ===Chinese===
 那是一座四四方方的旧砖灰泥楼，阴沉、呆板、脏得很。从里头鱼贯走出一股人流——有的黑皮肤、戴着镣铐；有的白皮肤、大摇大摆、嘴里大方地喷着烟草汁；有的白皮肤、刮净脸、板着脸。「刚散庭，」考德威尔先生接着说，「刚把那帮黑鬼判去了苦役队——还是些年轻的后生呢；受了教育，可一点用没有。他们全是那副德行。」
 泰勒小姐抬起头，有点摸不着头脑，这才察觉到一排排的眼睛和耳朵。似乎人人都伸长了脖子在听，她忽然感到一阵窘迫，空气里有一股半遮半掩的敌意。她又敷衍着问了一两个问题，匆匆道了声谢，便逃到了外头。
-整个广场似乎都在游手好闲地晃荡——白人的世界栖在台阶和椅子上、门道和窗子里；黑人的世界则从门道里一点一点渗到人行道和马路牙子上。那炙热的、尘土飞扬的四方形广场，死气沉沉地朝镇上的「神庙」——法院——伸展过去，仿佛在向它顶礼。法院的台阶上走下来 sheriff，肩上扛着温彻斯特步枪，押着最后一个囚犯——一个卷头发的男孩，金黄色的脸，一双棕色的大眼睛里满是惊恐。
+整个广场似乎都在游手好闲地晃荡——白人的世界栖在台阶和椅子上、门道和窗子里；黑人的世界则从门道里一点一点渗到人行道和马路牙子上。那炙热的、尘土飞扬的四方形广场，死气沉沉地朝镇上的「神庙」——法院——伸展过去，仿佛在向它顶礼。法院的台阶上走下来县治安官（sheriff），肩上扛着温彻斯特步枪，押着最后一个囚犯——一个卷头发的男孩，金黄色的脸，一双棕色的大眼睛里满是惊恐。
 
 ===Original===
 “It’s one of Dunn’s boys,” said Bles. “He’s drunk again, and they say he’s been stealing. I expect he was hungry.” And they wheeled out of the square.
@@ -769,7 +769,7 @@ A great-voiced giant, brown and bearded, drove past them, roaring a hymn. He gre
 「是邓恩家一个孩子。」布莱斯说。「又喝醉了，人家说他偷了东西。我估摸他是饿坏了。」他们便驶出了广场。
 泰勒小姐累了，路过邮筒时随手投进去的那封匆匆涂就的信，措辞并不如她所愿的那般清楚。
 一个嗓门洪亮的巨人，棕皮肤、大胡子，赶车从他们身旁经过，扯着嗓子吼着一首赞美诗。他朝布莱斯一挥手，算是个周全的招呼。
-「我猜泰勒是领了工钱了。」布莱斯说，可泰勒小姐嫌恶得懒得搭腔。再往前，他们追上了一个高高的、皮肤发黄的年轻小伙子，尴尬地走在一个漂亮、面庞大胆的姑娘身旁。两个白人骑着马经过。其中一个对那姑娘淫邪地一笑，姑娘也笑着回敬，那黄皮肤的小伙子则闷头大步走在前头。那两个白人骑手走近马车时，其中一个对另一个说：
+「我猜泰洛（Tylor）是领了工钱了。」布莱斯说，可泰勒小姐嫌恶得懒得搭腔。再往前，他们追上了一个高高的、皮肤发黄的年轻小伙子，尴尬地走在一个漂亮、面庞大胆的姑娘身旁。两个白人骑着马经过。其中一个对那姑娘淫邪地一笑，姑娘也笑着回敬，那黄皮肤的小伙子则闷头大步走在前头。那两个白人骑手走近马车时，其中一个对另一个说：
 「那黑鬼跟谁在一块儿？」
 「是个教黑鬼的教书匠。」
 「哼，他们再敢这么到处乱跑，非叫他们好看不可。」两人缓缓策马而过。
@@ -829,7 +829,7 @@ The boy would sit and watch her wonderingly as she lay curled along the low bran
 ===Chinese===
 「嗯，沼泽那头后边是有恶魔的。」初次相遇之后，他一次又一次地爬回来，一半着迷、一半觉得好玩地跟她打招呼，她便悄声警告：「我见过它们，我听过它们，因为我娘是个女巫。」
 男孩会坐在那儿，惊奇地看她蜷在大橡树低矮的横枝上，用那弯弯的小手脚、飞舞的手指攀着。她被自己幻象的精灵附了体，便低声地、颤巍巍地、促狭地吟唱起来：
-「有一夜，一个恶魔乘着蓝火，从南边沼泽一朵大红红花里出来找我；他又高又大又结实，他一开口，树都打战，星星都往下掉。连我娘都怕了；要叫我娘害怕可不容易，因为她是个女巫，会使巫术。他说：『你死的时候我来——你死的时候我来，把你的巫术解掉。』然后他就乘着一团大火走了。」
+「有一夜，一个恶魔乘着蓝火，从南边沼泽一朵大红花里出来找我；他又高又大又结实，他一开口，树都打战，星星都往下掉。连我娘都怕了；要叫我娘害怕可不容易，因为她是个女巫，会使巫术。他说：『你死的时候我来——你死的时候我来，把你的巫术解掉。』然后他就乘着一团大火走了。」
 「去你的！」男孩嘴上这么说，想装出一脸鄙夷的不信，其实他心里又敬畏又犯嘀咕。他总是不由自主地回头朝身后的来路张望。这时她那低低的、鸟儿般的笑声便升起，在林间回荡。
 
 ===Original===
@@ -1149,7 +1149,7 @@ Thus it had happened that Miss Taylor came to Lake George for her vacation after
 ===Chinese===
 就这样，泰勒小姐在史密斯学校教完第一年之后，便来到乔治湖度假；她和史密斯小姐在她临行前心照不宣地达成默契——她还是不再回来的好。可下百老汇的神明们另有安排。倒不是说玛丽·泰勒不信史密斯小姐的事业——她为人太诚实，不会不信教育；可她确信那不是她的事业，而她脑子里也还没成形一套黑人在其中各得其所的世界观。因此，当自己被人当作这一问题的专家，她颇感意外。先是哥哥来攻她，不光攻棉花，还——这更出乎她意料——攻黑人教育；听完了她结结巴巴、含糊其辞的话之后，他给她提了几点，让她在格雷太太跟她谈话时最好照此相信。
 「她对黑鬼们（注：原文 darkies，系对黑人的轻慢称呼）挺上心的，你瞧，」他总结道，「指望你给她说道说道呢。她要下重注之前，你最好悠着点，劝她先按兵不动。」
-「可史密斯小姐需要钱啊——」新英格兰的良知提示道。约翰·泰利尖刻地打断：
+「可史密斯小姐需要钱啊——」新英格兰的良知提示道。约翰·泰勒尖刻地打断：
 「我们都需要钱，我知道有些人，眼下比史密斯小姐更需要格雷太太的钱。」
 
 ===Original===
@@ -1206,7 +1206,7 @@ The atmosphere of Mrs. Grey’s ornate cottage was different from that of the V
 
 ===Chinese===
 在玛丽·泰勒到来之前，范德普尔家与格雷太太的交情，主要不过是含笑颔首而已。泰勒小姐来了之后，便有了互访和泛泛的往来——格雷太太大喜过望，范德普尔太太则半是好笑、半是懊恼。格雷太太宣布，伊斯特利一家和约翰·泰勒周末就到。范德普尔太太想不出比这更不无聊的事，便答应赴宴。
-格雷太太那装潢华丽的别墅，气氛与范德普尔家不同。财富与奢华的炫耀，带着一丝蛮荒之气。玛丽·泰勒喜欢，尽管她觉得范德普尔家的氛围更微妙地令人满足。格雷家的红木与天鹅绒底下，有一种阴沉的力量，令人心惊又令人战栗。正是事物这一面吸引了她哥哥。对面那种朴素的雅致，他怕是看不出什么名堂；而在这里，他看见一只日本花瓶，少一毛都卖不了一千块。他下定决心，有朝一日也要有能力置办一只。他知道六十年前的格雷又穷、又不如他精明。
+格雷太太那装潢华丽的别墅，气氛与范德普尔家不同。财富与奢华的炫耀，带着一丝蛮荒之气。玛丽·泰勒喜欢，尽管她觉得范德普尔家的氛围更微妙地令人满足。格雷家的红木与天鹅绒底下，有一种阴沉的力量，令人心惊又令人战栗。正是事物这一面吸引了她哥哥。对面那种朴素的雅致，他怕是看不出什么名堂；而在这里，他看见一只日本花瓶，少一分钱都卖不了一千块。他下定决心，有朝一日也要有能力置办一只。他知道六十年前的格雷又穷、又不如他精明。
 
 ===Original===
 The dead millionaire had begun his fortune by buying and selling cotton﻿—travelling in the South in reconstruction times, and sending his agents. In this way he made his thousands. Then he took a step forward, and instead of following the prices induced the prices to follow him. Two or three small cotton corners brought him his tens of thousands. About this time Easterly joined him and pointed out a new road﻿—the buying and selling of stock in various cotton-mills and other industrial enterprises. Grey hesitated, but Easterly pushed him on and he made his hundreds of thousands. Then Easterly proposed buying controlling interests in certain large mills and gradually consolidating them. The plan grew and succeeded, and Grey made his millions.
@@ -1220,7 +1220,7 @@ Then Grey stopped; he had money enough, and he would venture no farther. He “w
 Easterly was disgusted. He, too, had made millions﻿—not as many as Grey, but a few. It was not, however, simply money that he wanted, but power. The lust of financial dominion had gripped his soul, and he had a vision of a vast trust of cotton manufacturing covering the land. He talked this incessantly into Grey, but Grey continued to shake his head; the thing was too big for his imagination. He was bent on retiring, and just as he had set the date a year hence he inadvertently died. On the whole, Mr. Easterly was glad of his partner’s definite withdrawal, since he left his capital behind him, until he found his vast plans about to be circumvented by Mrs. Grey withdrawing this capital from his control. “To give to the niggers and Chinamen,” he snorted to John Taylor, and strode up and down the veranda.
 
 ===Chinese===
-伊斯特利大失所望。他也赚了几百万——不及格雷多，但也算不少了。然而他想要的不仅仅是钱，更是权力。金融统治的欲念攫住了他的灵魂，他眼前浮现出一幅图景：一个庞大的棉纺托拉斯，覆盖整个国土。他不住地向格雷灌输这个想法，可格雷只是一个劲儿摇头；这东西对他而言大得难以想象。他铁了心要退休，正当他定下一年后的日子时，却一不留神死了。总的来说，伊斯特利先生对合伙人这番彻底退出倒也乐见——既然他把自己的资本留了下来；直到他发现自己宏大的计划眼看要被格雷太太从他的掌控下抽走这笔资本而功亏一篑。「拿去给黑鬼（注：原文 niggers，蔑称）和中国佬！」他冲约翰·泰利嗤了一声，在门廊里来回踱步。约翰·泰利脱了外套，点上一支黑雪茄，把脚翘了起来。太太们都在客厅里，那几位伊斯特利家的女眷正向范德普尔太太顶礼膜拜。
+伊斯特利大失所望。他也赚了几百万——不及格雷多，但也算不少了。然而他想要的不仅仅是钱，更是权力。金融统治的欲念攫住了他的灵魂，他眼前浮现出一幅图景：一个庞大的棉纺托拉斯，覆盖整个国土。他不住地向格雷灌输这个想法，可格雷只是一个劲儿摇头；这东西对他而言大得难以想象。他铁了心要退休，正当他定下一年后的日子时，却一不留神死了。总的来说，伊斯特利先生对合伙人这番彻底退出倒也乐见——既然他把自己的资本留了下来；直到他发现自己宏大的计划眼看要被格雷太太从他的掌控下抽走这笔资本而功亏一篑。「拿去给黑鬼（注：原文 niggers，蔑称）和中国佬！」他冲约翰·泰勒嗤了一声，在门廊里来回踱步。
 
 ===Original===
 John Taylor removed his coat, lighted a black cigar, and elevated his heels. The ladies were in the parlor, where the female Easterlys were prostrating themselves before Mrs. Vanderpool.
@@ -1232,11 +1232,12 @@ But John Taylor was dead in earnest. He did not smile.
 “First, there’s England﻿—and all Europe; why not bring them into the trust?”
 
 ===Chinese===
-「你的计划究竟是什么？」泰利问，一副毫不知情的样子。
+约翰·泰勒脱了外套，点上一支黑雪茄，把脚翘了起来。太太们都在客厅里，那几位伊斯特利家的女眷正向范德普尔太太顶礼膜拜。
+「你的计划究竟是什么？」泰勒问，一副毫不知情的样子。
 「哎呀，老兄，只要一亿股份过到手，我就能掌控全美国的棉纺厂。你想想！——仅次于钢铁托拉斯的第二大托拉斯。」
-「为何不搞得更大些？」泰利喷着烟，不动声色地问。伊斯特利先生打量着他。他一向视泰利为这桩生意里极有价值的一枚棋子——倚仗他对例行公事的熟稔、他的判断力和他的诚实；可今夜他从这位职员身上察觉出一种新的腔调，一种近乎颐指气使、胸有成竹的东西。他顿了顿，朝他一笑。
+「为何不搞得更大些？」泰勒喷着烟，不动声色地问。伊斯特利先生打量着他。他一向视泰勒为这桩生意里极有价值的一枚棋子——倚仗他对例行公事的熟稔、他的判断力和他的诚实；可今夜他从这位职员身上察觉出一种新的腔调，一种近乎颐指气使、胸有成竹的东西。他顿了顿，朝他一笑。
 「更大？」
-可约翰·泰利是认真的。他没有笑。
+可约翰·泰勒是认真的。他没有笑。
 「首先，还有英国——还有全欧洲；何不把他们一并纳入托拉斯？」
 
 ===Original===
@@ -1257,7 +1258,7 @@ But John Taylor was dead in earnest. He did not smile.
 「对。」
 「可你的原料呢？钢铁托拉斯可是拥有自己的铁矿的。」
 「当然——矿是可以被垄断、进而要挟托拉斯的；可我们的原料万无一失——农场越分越小、农场彼此隔绝、价格由我们定。这是板上钉钉的事。」
-「你确定？」泰利眯着眼端详他。
+「你确定？」泰勒眯着眼端详他。
 
 ===Original===
 “Certain.”
@@ -1270,7 +1271,7 @@ Mr. Easterly threw away his cigar and sat down. Taylor straightened up, switche
 ===Chinese===
 「确定。」
 「我不确定。我查了一些东西，有三点你最好研究研究：第一，棉花农场不是越分越小，而是正飞快地越变越大，眼看就要出现一个大的棉地垄断了。第二，南方的银行和批发商行只要联手，*是能*控制棉花产量的。第三，盯着南方大地主们的那个『农民同盟』（Farmers' League）。」
-伊斯特利先生把雪茄一扔，坐了下来。泰利直起身，开了门廊的灯，从外套口袋里掏出一沓文件。
+伊斯特利先生把雪茄一扔，坐了下来。泰勒直起身，开了门廊的灯，从外套口袋里掏出一沓文件。
 「这是人口普查数字，」他说，「商业报告和信件。」他们埋头研究了半个钟头。伊斯特利站起身来。
 「这里头有点名堂，」他承认，「可我们能做什么？你有何高见？」
 「既垄断棉花的制造，也垄断棉花的种植，并用后者把欧洲的制造商打到屈膝。」
@@ -1286,10 +1287,10 @@ A stir in the parlor indicated departure.
 ===Chinese===
 伊斯特利瞪着他。
 「老天爷！」他脱口而出，「你疯了！」
-可泰利慢慢、薄薄地一笑，把文件收了起来。伊斯特利继续盯着他的下属，带着一种着了魔的神情，带着人在天才出乎意料地从一向被视为平庸之辈身上显露时所感到的那种敬畏。末了他长长吐了口气，含含糊糊地说：
+可泰勒慢慢、薄薄地一笑，把文件收了起来。伊斯特利继续盯着他的下属，带着一种着了魔的神情，带着人在天才出乎意料地从一向被视为平庸之辈身上显露时所感到的那种敬畏。末了他长长吐了口气，含含糊糊地说：
 「我想想。」
 客厅里一阵动静，是要走的意思。
-「那好，你盯着农民同盟，留意它的成效和手法，」约翰·泰利劝道，语气和神态丝毫未变。「然后盘算盘算，它到了——比方说，朋友——的手里，能干出什么名堂。」
+「那好，你盯着农民同盟，留意它的成效和手法，」约翰·泰勒劝道，语气和神态丝毫未变。「然后盘算盘算，它到了——比方说，朋友——的手里，能干出什么名堂。」
 
 ===Original===
 “Who’s running it?”
@@ -1309,7 +1310,7 @@ Easterly appeared startled.
 「那还用说。」
 「这个，格雷太太分发她一部分慈善款时，好像在听他的主意。」
 伊斯特利似乎吃了一惊。
-「她是这样，是吗！」他嚷道。「可太太们来了。」他立刻迎了上去，约翰·泰利却退到后面。他留意到范德普尔太太，觉得她太瘦太白了。那位张扬年轻的伊斯特利小姐更合他的口味。他打算有朝一日娶一个那样的太太。
+「她是这样，是吗！」他嚷道。「可太太们来了。」他立刻迎了上去，约翰·泰勒却退到后面。他留意到范德普尔太太，觉得她太瘦太白了。那位张扬年轻的伊斯特利小姐更合他的口味。他打算有朝一日娶一个那样的太太。
 
 ===Original===
 “Mary,” said he to his sister as he finally rose to go, “tell me about the Cresswells.”
@@ -1779,7 +1780,7 @@ He was a man of thirty-five, smooth and white, slight, well-bred and masterful. 
 克雷斯韦尔父子正在用早餐。女儿则在楼上床上喝咖啡、吃小圆面包。
 「呸！我不喜欢这个！」哈里·克雷斯韦尔（Harry Cresswell）把信扔回给父亲，宣称，「我告诉你，这是北佬的鬼把戏。」
 他三十五岁，皮肤白净光滑，身形清瘦，教养良好，一副颐指气使的派头。他父亲圣约翰·克雷斯韦尔（St. John Cresswell）六十岁，头发花白，留着八字胡和山羊须；是个气度庄重、和蔼的老绅士，只是脾气不小，家族自尊心极强。
-「好了好了，」他说，神气一半在想心事、一半漫不经心，「我想也是——可是——」他把信又朗声读了一遍：「『鉴于您是阿拉巴马最有影响的地主之一，兹就一桩机密之事趋前商洽』——嗯——嗯——『一场此国前所未见的资本与权力之大联合』——『棉花制造商与棉花种植者。』……好了好了！当然，我估摸这里头没什么名堂。可是，哈里，我的孩子，这桩种棉花的营生是越来越紧巴了。除非有救兵从天而降——唉，我们只好洗手不干了。黑鬼越来越稀罕、越来越贵，我们实在压不下棉花的成本，压不到有钱赚的数目。我一年比一年把他们卡得紧。我花了二百五十块才从麦克斯韦手里把那个老黑奴和他几个儿子弄过来，一个小的已经跑了。」
+「好了好了，」他说，神气一半在想心事、一半漫不经心，「我想也是——可是——」他把信又朗声读了一遍：「『鉴于您是阿拉巴马最有影响的地主之一，兹就一桩机密之事趋前商洽』——嗯——嗯——『一场此国前所未见的资本与权力之大联合』——『棉花制造商与棉花种植者。』……好了好了！当然，我估摸这里头没什么名堂。可是，哈里，我的孩子，这桩种棉花的营生是越来越紧巴了。除非有救兵从天而降——唉，我们只好洗手不干了。黑鬼越来越稀罕、越来越贵，我们实在压不下棉花的成本，压不到有钱赚的数目。我一年比一年把他们卡得紧。我花了二百五十块才从麦克斯韦手里把那个老黑佬和他几个儿子弄过来，一个小的已经跑了。」
 
 ===Original===
 Harry lighted a cigarette.
@@ -1937,7 +1938,7 @@ Mary Taylor was not unappreciative of Miss Smith’s stern high-mindedness, but 
 「您是说，您打算在这所学校里留下一个不仅撒谎偷窃、而且根本——*不道德*的姑娘？」
 史密斯小姐笑了，丝毫不为所动。
 「不；但我的意思是，*我*在这儿，正是要从那些是非观与我不同的人身上去学习，去发现*为什么*他们不同，也让他们从我身上学点什么——就我配得上教他们的那一点而言。」
-玛丽·泰勒并非不赏识史密斯小姐那份严正的高洁，可面对这份在她看来用错了地方的熱忱，她的心却硬了起来。史密斯小姐像是旧时代精神的回响，在她看来，被偏见和地域之见的一副铠甲束缚得动弹不得。打开天窗说亮话是唯一的出路，而玛丽，尽管坦率之中也许掺了点自得，用意却是诚恳的。
+玛丽·泰勒并非不赏识史密斯小姐那份严正的高洁，可面对这份在她看来用错了地方的热忱，她的心却硬了起来。史密斯小姐像是旧时代精神的回响，在她看来，被偏见和地域之见的一副铠甲束缚得动弹不得。打开天窗说亮话是唯一的出路，而玛丽，尽管坦率之中也许掺了点自得，用意却是诚恳的。
 
 ===Original===
 “I think, Miss Smith, you are making a very grave mistake. I regard Zora as a very undesirable person from every point of view. I look upon Mr. Cresswell’s visit today as almost providential. He came offering an olive branch from the white aristocracy to this work; to bespeak his appreciation and safeguard the future. Moreover,” and Miss Taylor’s voice gathered firmness despite Miss Smith’s inscrutable eye, “moreover, I have reason to know that the disposition﻿—indeed, the plan﻿—in certain quarters to help this work materially depends very largely on your willingness to meet the advances of the Southern whites halfway.”
@@ -2031,7 +2032,7 @@ She had chosen her mule long before﻿—a big, black beast, snorting over his p
 
 ===Chinese===
 帮工和马夫们的声音在紫色的暮霭里越来越细、越来越远，直到最后一人也消失了。寂静降临，深沉而柔软；那是一个白日沉入睡眠的寂静。直到那时，佐拉才从藏身处溜了出来。
-她早就挑好了她的骡子——一头黑色的大牲口，正对着一堆玉米打响鼻——她滑到它跟前，把它的晚饭拢进裙裾，找了一根结实的笼头，少量少量地喂它，引它跟着自己走。她飞快地解开栅栏的铁丝，把牲口牵过去，又把铁丝接好；然后，以狐狸般的谨慎，引着她的战利品穿过沼泽迷宫般的曲径。四下里又黑又诡异，不时升起孤寂的夜啼。姑娘微微发抖，却毅然前行，直到半轮月亮那朦胧的银盘开始从树间闪现。这时她加快了脚步，喂得更省，直到最后，在黑色的潟湖边，月光倾泻在他们身上，佐拉试着把这牲口赶进静水里；可它大声抗议地打了个响鼻，死活不肯。她用巧妙的诱惑让它明白，黑水那头有的是好东西，随即灵巧地翻身上了它的背，沿着潟湖边骑上骑下，一边抚慰它，一边对它低语那头的种种好处。慢慢地，她的眼睛越睁越大；她仿佛骑着什么妖怪的坐骑，正从梦境里走出来。
+她早就挑好了她的骡子——一头黑色的大牲口，正对着一堆玉米打响鼻——她滑到它跟前，把它的晚饭拢进裙裾，找了一根结实的笼头，少量少量地喂它，引它跟着自己走。她飞快地解开栅栏的铁丝，把牲口牵过去，又把铁丝接好；然后，以狐狸般的谨慎，引着她的战利品穿过沼泽迷宫般的曲径。四下里又黑又诡异，不时升起孤寂的夜啼。姑娘微微发抖，却毅然前行，直到半轮月亮那朦胧的银盘开始从树间闪现。这时她加快了脚步，喂得更省，直到最后，在黑水湖边，月光倾泻在他们身上，佐拉试着把这牲口赶进静水里；可它大声抗议地打了个响鼻，死活不肯。她用巧妙的诱惑让它明白，黑水那头有的是好东西，随即灵巧地翻身上了它的背，沿着湖边骑上骑下，一边抚慰它，一边对它低语那头的种种好处。慢慢地，她的眼睛越睁越大；她仿佛骑着什么妖怪的坐骑，正从梦境里走出来。
 
 ===Original===
 Deeper and deeper they penetrated into the dark waters. Now they entered the slime; now they stumbled on hidden roots; but deeper and deeper they waded until at last, turning the animal’s head with a jerk, and giving him a sharp stroke of the whip, she headed straight for the island. A moment the beast snorted and plunged; higher and higher the black still waters rose round the girl. They crept up her little limbs, swirled round her breasts and gleamed green and slimy along her shoulders. A wild terror gripped her. Maybe she was riding the devil’s horse, and these were the yawning gates of hell, black and sombre beneath the cold, dead radiance of the moon. She saw again the gnarled and black and claw-like fingers of Elspeth gripping and dragging her down.
@@ -2066,7 +2067,7 @@ All day Saturday and part of Sunday they worked feverishly. The trees crashed an
 
 ===Chinese===
 而她欢喜得战栗起来。
-整个礼拜六和礼拜天的一部分，他们发狂似地干活。大树轰然倒下，树桩呻吟着一寸寸被拽出地面，荆棘丛熊熊燃烧、冒着烟；受惊的小动物四散奔逃；一大片黑色的肥沃壤土越拓越宽，直到除了背风的东面之外，每一面都与潟湖的黑水相接。礼拜天深夜，那骡子又一次游过黏糊糊的潟湖，朝克雷斯韦尔的田地方向消失了。然后布莱斯在佐拉身边坐下，面朝那片田，郑重地握住她的手。她以骤然屏息的恐惧看着他。
+整个礼拜六和礼拜天的一部分，他们发狂似地干活。大树轰然倒下，树桩呻吟着一寸寸被拽出地面，荆棘丛熊熊燃烧、冒着烟；受惊的小动物四散奔逃；一大片黑色的肥沃壤土越拓越宽，直到除了背风的东面之外，每一面都与黑水湖相接。礼拜天深夜，那骡子又一次游过黏糊糊的黑水湖，朝克雷斯韦尔的田地方向消失了。然后布莱斯在佐拉身边坐下，面朝那片田，郑重地握住她的手。她以骤然屏息的恐惧看着他。
 「佐拉，」他说，「你有时候撒谎，对不对？」
 
 ===Original===
@@ -2337,7 +2338,7 @@ Cresswell went out on the high-pillared porch until the trap appeared.
 哈里·克雷斯韦尔独自留下，摇铃叫管家。
 「还在想着走，是吗，山姆？」仆人来了，克雷斯韦尔漫不经心地问。他是个年轻的浅棕色皮肤的小伙子，态度卑躬屈膝。
 「哎呀，是，先生——要是您能放我走的话。」
-「放你走，你这个黑混球！你横竖是要走的。哼，你将来会后悔的；北方可不是黑人待的地方。听好，我一点钟要两个人的午饭。」接下来的吩咐十分明确，事无巨细，倒叫山姆纳闷起来。「把我的轻便马车备好。」他最后吩咐道。
+「放你走，你这个黑混球！你横竖是要走的。哼，你将来会后悔的；北方可不是黑鬼待的地方。听好，我一点钟要两个人的午饭。」接下来的吩咐十分明确，事无巨细，倒叫山姆纳闷起来。「把我的轻便马车备好。」他最后吩咐道。
 克雷斯韦尔走到高柱门廊上，等着马车出来。
 「哦，哈里！我想坐马车去——带上我？」妹妹撒娇。
 「对不住，妹妹，我走的是另一条路。」
@@ -2395,7 +2396,7 @@ Miss Taylor was perplexed, but eager. “You must correspond with my brother, Mr
 「那种植园主为何不采取点行动呢？」
 「跟黑人能有什么办法？」他的语气苦涩。「去冬我们在『农民同盟』里试着联合起来对付工厂老板。我父亲是主席。这场消遣花了他五万块。」
 泰勒小姐困惑，却很热切。「您一定要跟我哥哥通信，克雷斯韦尔先生，」她郑重地说，「我肯定他——」话还没说完，一个监工骑马过来。他突兀地开口说起话来，飞快地侧眼瞟了玛丽一下，那目光里她或许捕捉到了一丝惊讶的好奇。
-「底下那块地的老黑奴吉姆·赛克斯（Jim Sykes），先生，今早又没露面。」
+「底下那块地的老黑鬼吉姆·赛克斯（Jim Sykes），先生，今早又没露面。」
 
 ===Original===
 Cresswell nodded. “I’ll drive by and see,” he said carelessly.
@@ -2444,7 +2445,7 @@ But Mr. Cresswell came out just then, and with him a big, fat, and greasy black
 「你住哪儿，巴迪？」
 「我跟奶奶住，在上头那块地。」
 「好，我去找雷切尔大婶，请她送你上学。」
-「没用的——她问过了，克雷斯韦尔先生说，他不能再让他家的黑奴——」
+「没用的——她问过了，克雷斯韦尔先生说，他不能再让他家的黑鬼——」
 可克雷斯韦尔先生这会儿出来了，跟他一起的是一个又大又肥、油光水滑的黑人，小眼睛，软款款的哄人嗓音。他侧着身、稍稍落后地跟着克雷斯韦尔，手里拿着帽子，歪着头，恭恭敬敬地说着话。克雷斯韦尔大步随意地走着，以和善的宽容之态答着他。
 
 ===Original===
@@ -2571,7 +2572,7 @@ Colonel Cresswell started; this man evidently had inside information. Did he kno
 “Don’t be alarmed. I’m safe,” Taylor assured him. “Now, then, if we can get the banks, wholesale merchants, and biggest planters into line we can control the cotton crop.”
 
 ===Chinese===
-「再者，」约翰·泰勒接着说，「南方有一百万个棉花农场，一半由黑人经营，一半由白人经营。只要黑人还被剥夺选举权，就把他们先撇开不论。那五十万个白人农场，由五千名批发商和三千名大地主拥有或控制——克雷斯韦尔上校，您那五万亩地，使他们当中最大的之一。十家银行控制着这八千人——其中一家便是蒙哥马利的杰斐逊国民银行（Jefferson National），您是它的隐名董事。」
+「再者，」约翰·泰勒接着说，「南方有一百万个棉花农场，一半由黑人经营，一半由白人经营。只要黑人还被剥夺选举权，就把他们先撇开不论。那五十万个白人农场，由五千名批发商和三千名大地主拥有或控制——克雷斯韦尔上校，您那五万英亩地，在他们当中也是数一数二的。十家银行控制着这八千人——其中一家便是蒙哥马利的杰斐逊国民银行（Jefferson National），您是它的隐名董事。」
 克雷斯韦尔上校一惊；此人显然有内线消息。那笔抵押他知道吗？
 「别慌。我靠得住。」泰勒向他保证。「那么，只要我们能让银行、批发商和最大的种植园主站到一条线上，我们就能控制棉花产量。」
 
@@ -2635,7 +2636,7 @@ The next afternoon John Taylor was sitting beside Helen Cresswell on the porch w
 「不成啊——得赶下一班火车回去。」
 「可这事我们还得再谈。」上校坚持。「况且，还有令妹呢。」
 「哎哟！我把玛丽忘得一干二净。」约翰·泰勒有一搭没一搭地扯了几句，便随主人上楼去了。
-第二天下午，约翰·泰勒坐在能俯瞰露台的那道门廊上，挨着海伦·克雷斯韦尔，总的说来，他这几年来想到棉花的时候都没有今天这么少。当然，他嘴上是在谈棉花；可那只是机械地、出于长久习惯地谈着，他心里真正想的是：海伦·克雷斯韦尔这姑娘，多么迷人啊。她迷住了他。对他妹妹，泰勒怀有一种近乎轻蔑的优越感。女人竟想弄懂、竟想就男人们了然于胸的事情来争论！他欣赏那位张扬漂亮的伊斯特利小姐，可她叫他害怕，叫他恼怒得笨手笨脚。眼前这个姑娘却不同，她只是懒洋洋地歪着，带着觉得有趣儿的笑听着，要不就问些最孩子气的问题。她理直气壮地要他伺候她——给她摆弄靠垫，递糖给她，替她找丢了扇子。泰勒先生自母亲去世后便没伺候过谁——母亲生前也伺候得不多——却在这些小小的家常里，尝到一种说不清的快活。他好几回掏出表来皱眉；却还是乐呵呵地陪着她。
+第二天下午，约翰·泰勒坐在能俯瞰露台的那道门廊上，挨着海伦·克雷斯韦尔，总的说来，他这几年来想到棉花的时候都没有今天这么少。当然，他嘴上是在谈棉花；可那只是机械地、出于长久习惯地谈着，他心里真正想的是：海伦·克雷斯韦尔这姑娘，多么迷人啊。她迷住了他。对他妹妹，泰勒怀有一种近乎轻蔑的优越感。女人竟想弄懂、竟想就男人们了然于胸的事情来争论！他欣赏那位张扬漂亮的伊斯特利小姐，可她叫他害怕，叫他恼怒得笨手笨脚。眼前这个姑娘却不同，她只是懒洋洋地歪着，带着觉得有趣儿的笑听着，要不就问些最孩子气的问题。她理直气壮地要他伺候她——给她摆弄靠垫，递糖给她，替她找丢了的扇子。泰勒先生自母亲去世后便没伺候过谁——母亲生前也伺候得不多——却在这些小小的家常里，尝到一种说不清的快活。他好几回掏出表来皱眉；却还是乐呵呵地陪着她。
 
 ===Original===
 On her part Miss Cresswell was vastly amused. Her acquaintance with men was not wide, but it was thorough so far as her own class was concerned. They were all well-dressed and leisurely, fairly good looking, and they said the same words and did the same things in the same way. They paid her compliments which she did not believe, and they did not expect her to believe. They were charmingly deferential in the matter of dropped handkerchiefs, but tyrannical of opinion. They were thoughtful about candy and flowers, but thoughtless about feelings and income. Altogether they were delightful, but cloying. This man was startlingly different; ungainly and always in a desperate, unaccountable hurry. He knew no pretty speeches, he certainly did not measure up to her standard of breeding, and yet somehow he was a gentleman. All this was new to Helen Cresswell, and she liked it.
@@ -2643,6 +2644,7 @@ Meanwhile the men above-stairs lingered in the Colonel’s office﻿—the older
 
 ===Chinese===
 克雷斯韦尔小姐这边呢，则大大地觉着有趣。她认识的男子不多，可就她本阶级而言，认识得够透。他们个个衣着得体、从容不迫，长相还算周正，说的话一模一样，做事也如出一辙。他们恭维她，她不信，他们也不指望她信。手帕掉地这种事上，他们殷勤得迷人，可一论起观点，又专横得厉害。他们贴心地送糖送花，却对别人的感受和收入漫不经心。总而言之，他们可爱，却腻人。这个男人则截然不同地叫人吃惊；笨手笨脚，永远处于一种莫名其妙的、拼命的赶时间状态。他不会说漂亮话，他的教养显然够不上她的标准，可不知怎的，他是个绅士。这一切对海伦·克雷斯韦尔来说都是新鲜的，而她喜欢。
+与此同时，楼上的两个男人还在上校的书房里磨蹭——年长的那个心神不宁、嘟嘟囔囔，年轻的那个寸步不让、镇定自若。
 
 ===Original===
 “The fact is, father,” he was saying, “as you yourself have said, one bad crop of cotton would almost ruin us.”
@@ -2652,10 +2654,9 @@ Meanwhile the men above-stairs lingered in the Colonel’s office﻿—the older
 “Precisely,” said Harry Cresswell, calmly. “Now, our plan is to take no chances; I propose going North and looking into this matter thoroughly. If he represents money and has money, and if the trust has really got the grip he says it has, why, it’s a case of crush or get crushed, and we’ll have to join them on their own terms. If he’s bluffing, or the thing looks weak, we’ll wait.”
 
 ===Chinese===
-与此同时，楼上的两个男人还在上校的书房里磨蹭——年长的那个心神不宁、嘟嘟囔囔，年轻的那个寸步不让、镇定自若。
 「事实是，父亲，」他正说着，「您自己也说过，棉花只要一季歉收，就差不多能毁了咱们。」
 「可前景不错啊。」
-「三月里谈什么前景？不，父亲，情况是这样的——连着三季丰收，就能还清咱们的债，到时候咱们面对的，不过是低价和黑奴短缺罢了；可另一方面——」父亲不耐烦地打断。
+「三月里谈什么前景？不，父亲，情况是这样的——连着三季丰收，就能还清咱们的债，到时候咱们面对的，不过是低价和黑鬼短缺罢了；可另一方面——」父亲不耐烦地打断。
 「是啊，另一方面，要是我们更深地陷入债务、出卖朋友，我们要么变成百万富翁，要么——变成穷光蛋。」
 「一点不错。」哈里·克雷斯韦尔平静地说。「这样，咱们的计划是不冒任何风险；我提议北上，把这事彻查一番。要是他后面真有资本、真有钱，要是那个托拉斯真有他说的那么紧的把控，那么，这就是个要么挤人、要么被挤的局面，我们只能按他们的条件入伙。要是他在虚张声势，或者这事看着不牢靠，我们就等着。」
 
@@ -2685,7 +2686,7 @@ The Colonel snorted his amazement, and Harry Cresswell cut in:
 ===Chinese===
 「哎呀，克雷斯韦尔小姐，我——我——」约翰·泰勒顾不上社交客套，把自己拉回了正题。「好，」他简短地说，「现在谈正事——准备好了吗？」说完便把克雷斯韦尔小姐忘到了脑后，一头冲进客厅。
 「我们的决定是这样的，」哈里·克雷斯韦尔说。「我们欠了债，这您知道。」
-「四万九千七百四十二块一毛二，」泰勒应声而答；「分三张期票，十二、二十四、三十六个月到期，年息八厘，持票人是——」
+「四万九千七百四十二块十二分，」泰勒应声而答；「分三张期票，十二、二十四、三十六个月到期，年息八厘，持票人是——」
 上校惊讶得直哼了一声，哈里·克雷斯韦尔插进来：
 「是，」他平静地承认，「可只要三年丰收，我们就没事；哪怕两年丰收，我们的日子也还算过得去。」
 
@@ -2719,7 +2720,7 @@ His eyes strayed to the porch where his pretty sister sat languidly, and then to
 「那么，事情就是这样：要是您能向我们证明情况如您所说，我们就入伙。」
 「好！在纽约见我，时间嘛——我想想，今天是三月十号——好，五月三号。」
 小克雷斯韦尔脑筋飞转。此人毫无疑问后面有钱。他急于结盟。为什么？这一切是光明正大，还是整桩行动里藏着花招？
-他的目光溜向门廊——他那漂亮的妹妹正懒洋洋地坐在那儿——又转向那所学校，另一个妹妹住在那儿。约翰·泰勒也朝门廊望去。两人飞快地对视了一眼，各自揣测对方是否与自己所想相同。哈里·克雷斯韦尔没把心里话说出来，因为他并不完全乐见那个念头；可他还是忍不住以近乎交心的口吻说：
+他的目光溜向门廊——他那漂亮的妹妹正懒洋洋地坐在那儿——又转向泰勒的妹妹玛丽住的那所学校。约翰·泰勒也朝门廊望去。两人飞快地对视了一眼，各自揣测对方是否与自己所想相同。哈里·克雷斯韦尔没把心里话说出来，因为他并不完全乐见那个念头；可他还是忍不住以近乎交心的口吻说：
 「那么这桩买卖，您能向您自己的朋友推荐喽？」
 「向我自己的家人。」约翰·泰勒一口咬定，带着突如其来的兴味看着哈里·克雷斯韦尔。可克雷斯韦尔先生只是盯着自己雪茄的烟头。
 
@@ -2958,8 +2959,8 @@ The sharpness of Miss Smith’s joy did not let her dwell on the proposed “Boa
 She sat in her office looking out across the land. School had closed for the year and Bles with the carryall was just taking Miss Taylor to the train with her trunk and bags. Far up the road she could see dotted here and there the little dirty cabins of Cresswell’s tenants﻿—the Cresswell domain that lay like a mighty hand around the school, ready at a word to squeeze its life out. Only yonder, to the eastward, lay the way out; the five hundred acres of the Tolliver plantation, which the school needed so sadly for its farm and community. But the owner was a hard and ignorant white man, hating “niggers” only a shade more than he hated white aristocrats of the Cresswell type. He had sold the school its first land to pique the Cresswells; but he would not sell any more, she was sure, even now when the promise of wealth faced the school.
 
 ===Chinese===
-史密斯小姐欢喜得尖锐，顾不上去细想提议中的那个「托管董事会」；当然，那会是一个由学校的朋友们组成的董事会。
-她坐在办公处，望着窗外那片土地。本学年已经结课，布莱斯正驾着大马车，送泰勒小姐和她的箱包去火车站。沿着大路远远望去，她能看见克雷斯韦尔家佃户们那些脏兮兮的小屋，这儿一个那儿一个地散落着——克雷斯韦尔的领地，像一只巨手环抱着学校，一句话便能把它攥死。只有那边，朝东的方向，才有出路；那便是托利弗种植园的五百亩地，学校多么需要它来做农场、做社区。可那地主是个又硬又无知的白人，他恨「黑鬼」（注：原文 niggers，蔑称）只比他恨克雷斯韦尔那类白人望族轻那么一点点。当初他把头一块地卖给学校，是为了怄克雷斯韦尔家；可他不会再卖了，她有把握，哪怕如今学校眼看要有钱了。
+史密斯小姐欢喜之切，使她无暇细想提议中的那个「托管董事会」；当然，那会是一个由学校的朋友们组成的董事会。
+她坐在办公处，望着窗外那片土地。本学年已经结课，布莱斯正驾着大马车，送泰勒小姐和她的箱包去火车站。沿着大路远远望去，她能看见克雷斯韦尔家佃户们那些脏兮兮的小屋，这儿一个那儿一个地散落着——克雷斯韦尔的领地，像一只巨手环抱着学校，一句话便能把它攥死。只有那边，朝东的方向，才有出路；那便是托利弗种植园的五百英亩地，学校多么需要它来做农场、做社区。可那地主是个又硬又无知的白人，他恨「黑鬼」（注：原文 niggers，蔑称）只比他恨克雷斯韦尔那类白人望族轻那么一点点。当初他把头一块地卖给学校，是为了怄克雷斯韦尔家；可他不会再卖了，她有把握，哪怕如今学校眼看要有钱了。
 
 ===Original===
 She lay back and closed her eyes and fell lightly asleep. As she slept an old woman came toiling up the hill northward from the school, and out of the eastward spur of the Cresswell barony. She was fat and black, hooded and aproned, with great round head and massive bosom. Her face was dull and heavy and homely, her old eyes sorrowful. She moved swiftly, carrying a basket on her arm. Opposite her, to the southward, but too far for sight, an old man came out of the lower Cresswell place, skirting the swamp. He was tall, black, and gaunt, part bald with tufted hair, and a cowed and furtive look was in his eyes. One leg was crippled, and he hobbled painfully.
@@ -2990,7 +2991,7 @@ Miss Smith started up at the timid knocking, and rubbed her eyes. It was long si
 “Go ’long now﻿—hit ain’t a thing.”
 
 ===Chinese===
-「俺也是，可俺刚瞧见雷切尔大婶进去了。咱们还是等等吧。」
+「我也是，可我刚瞧见雷切尔大婶进去了。咱们还是等等吧。」
 史密斯小姐被怯生生的敲门声惊醒，揉了揉眼睛。她白日里睡觉已是多年前的事了，她为自己的这般惫懒着恼。她开了后门，把老妇人领进办公处。
 「嗳，您这篮子里是什么呀？」她盯着篮子问。
 「就给您的几只小鸡，还有几个鸡蛋。」
@@ -3109,7 +3110,7 @@ Miss Smith looked them over and sighed. It was the same old tale of blind receip
 史密斯小姐一份份看过去，叹了口气。又是那套老掉牙的故事——「预付」的糊涂收据，没有细目，没有结清。靠他的帮忙，她算出去年他在克雷斯韦尔铺子上的账，总共不过四十块上下。
 「去年账比平常大，是因为俺在轧花机那儿干活伤了腿，得吃药。」
 「怎么，依我看，赛克斯先生，这十年里您付给克雷斯韦尔的，差不多有一千块了。您那块地多大？」
-「差不多二十亩。」
+「差不多二十英亩。」
 「说好多少钱买的？」
 「四百。」
 
@@ -3145,7 +3146,7 @@ Robert looked embarrassed.
 「您好，史密斯小姐？」
 「怎么样，东西都收拾妥当，好明年一开学就入学了吗？」
 罗伯特面露尴尬。
-「我就是来跟您说这个的，史密斯小姐。克雷斯韦尔先生许了我四十亩好地。」
+「我就是来跟您说这个的，史密斯小姐。克雷斯韦尔先生许了我四十英亩好地。」
 
 ===Original===
 Miss Smith looked disheartened.
@@ -3217,7 +3218,7 @@ But she stood, a pathetic figure, faded, worn, yet with unmistakable traces of b
 “Miss Smith,” she said. “No﻿—don’t talk﻿—I’m bad﻿—but I’ve got a little girl, Miss Smith, ten years old, and﻿—and﻿—I’m afraid for her; I want you to take her.”
 
 ===Chinese===
-可她站着，一个可怜的身影，憔悴了、磨损了，却仍在她那张金黄色的脸和柔软的棕色头发里，留着不容置疑的美貌痕迹。史密斯小姐悲伤地端详她。这是她最叫她魂牵梦萦的一桩失败——这个姑娘，她头一回见她是十二年前，那时她少女的明艳令人惊叹。她曾为她挣扎过、战斗过，可魔鬼的力量占了上风。她时不时能瞥见她一眼，可今天，是她十年来头一回跟她说话。她看见那盈盈却不落下的泪；然后，那女人的手颤了。
+可她站着，一个可怜的身影，憔悴了、磨损了，却仍在她那张金黄色的脸和柔软的棕色头发里，留着不容置疑的美貌痕迹。史密斯小姐悲伤地端详她。这是最令她魂牵梦萦的一桩失败——这个姑娘，她头一回见她是十二年前，那时她少女的明艳令人惊叹。她曾为她挣扎过、战斗过，可魔鬼的力量占了上风。她时不时能瞥见她一眼，可今天，是她十年来头一回跟她说话。她看见那盈盈却不落下的泪；然后，那女人的手颤了。
 「伯蒂（Bertie）。」她断断续续地开口。姑娘一哆嗦，却冷冷地站着。
 「史密斯小姐，」她说，「不——别说了——我不好——可我有个小女儿，史密斯小姐，十岁了，还有——还有——我为她害怕；我要您收下她。」
 
@@ -3318,7 +3319,7 @@ The Colonel’s face involuntarily lighted up. He thought he saw the beginning o
 「是吗？」
 「一两年内我前景不错——」上校锐利地抬起头，却没作声——「所以我想到了抵押。」
 「钱挺紧的。」上校头一个反对。
-「您知道的，这地每亩至少值五十块。」
+「您知道的，这地每英亩至少值五十块。」
 「恐怕不超过二十五块。」
 
 ===Original===
@@ -3329,7 +3330,7 @@ But the Colonel arose. “You had better talk to the directors of the Jefferson 
 “Five thousand dollars,” Miss Smith replied. Then she hesitated. That would buy the land, to be sure; but money was needed to develop and run it; to install tenants; and then, too, for new teachers. But she said nothing more, and, nodding to his polite bow, departed. Colonel Cresswell had noticed her hesitation, and thought of it as he settled to his cigar again.
 
 ===Chinese===
-「怎么，去年您那块更差的地，还开七十五块一亩呢！我们有二百亩。」这位女士生在新英格兰，可不是白生的。
+「怎么，去年您那块更差的地，还开七十五块一英亩呢！我们有二百英亩。」这位女士生在新英格兰，可不是白生的。
 「我估它值不过五千块。」上校一口咬定。
 「还有一万块的改良呢。」
 可上校站起身来。「您最好去跟杰斐逊银行的董事们谈谈，」他客气地说，「他们也许能通融——您要多少？」
@@ -3395,7 +3396,7 @@ Miss Smith grew white; it was the sum she wanted. She tried to escape the tempta
 The Hon. Charles Smith, Miss Sarah’s brother, was walking swiftly uptown from Mr. Easterly’s Wall Street office and his face was pale. At last the Cotton Combine was to all appearances an assured fact and he was slated for the Senate. The price he had paid was high: he was to represent the interests of the new trust and sundry favorable measures were already drafted and reposing in the safe of the combine’s legal department. Among others was one relating to child labor, another that would effect certain changes in the tariff, and a proposed law providing for a cotton bale of a shape and dimensions different from the customary﻿—the last constituting a particularly clever artifice which, under the guise of convenience in handling, would necessitate the installation of entirely new gin and compress machinery, to be supplied, of course, by the trust.
 
 ===Chinese===
-可敬的查尔斯·史密斯（Charles Smith），萨拉小姐的哥哥，正从伊斯特利先生的华尔街办公室快步往城里走，脸色发白。棉花合并案总算万事俱备、只欠东风了，而他也内定了参议院的位置。他付的代价可不低：他要代表新托拉斯的利益，几桩有利的法案已经拟好，躺在托拉斯法律部的保险柜里了。其中包括一项关于童工的，另一项会对关税作若干改动，还有一项拟议中的法律，规定一种与惯例不同的形状和尺寸的棉包——最后这一项是个特别精巧的伎俩，名为便于搬运，实则必须安装全新的轧花和压包设备，而这些设备，当然，概由托拉斯供应。
+尊敬的查尔斯·史密斯（Charles Smith），萨拉小姐的哥哥，正从伊斯特利先生的华尔街办公室快步往城里走，脸色发白。棉花联合体总算万事俱备、只欠东风了，而他也内定了参议院的位置。他付的代价可不低：他要代表新托拉斯的利益，几桩有利的法案已经拟好，躺在棉花联合体法律部的保险柜里了。其中包括一项关于童工的，另一项会对关税作若干改动，还有一项拟议中的法律，规定一种与惯例不同的形状和尺寸的棉包——最后这一项是个特别精巧的伎俩，名为便于搬运，实则必须安装全新的轧花和压包设备，而这些设备，当然，概由托拉斯供应。
 
 ===Original===
 As Mr. Smith drew near Mrs. Grey’s Murray Hill residence his face had melted to a cynical smile. After all why should he care? He had tried independence and philanthropy and failed. Why should he not be as other men? He had seen many others that very day swallow the golden bait and promise everything. They were gentlemen. Why should he pose as better than his fellows? There was young Cresswell. Did his aristocratic air prevent his succumbing to the lure of millions and promising the influence of his father and the whole Farmer’s League to the new project? Mr. Smith snapped his fingers and rang the bell. The door opened softly. The dark woodwork of the old English wainscoting glowed with the crimson flaming of logs in the wide fireplace. There was just the touch of early autumn chill in the air without, that made both the fire and the table with its soft linen, gold and silver plate, and twinkling glasses a warming, satisfying sight.
@@ -3482,7 +3483,7 @@ Mrs. Grey wanted particulars. “What did you disagree about?” she asked blun
 “Well, I volunteered advice once in this case and I shan’t repeat the experiment soon,” said Cresswell laughing. Mrs. Grey wanted to hear the incident, but the young man was politely reluctant. Mary Taylor, however, related the tale of Zora to Mrs. Grey’s private ear later.
 
 ===Chinese===
-「可您是 说，您连给她出出主意都不行？」
+「可您是说，您连给她出出主意都不行？」
 「哦，不；我们能。可是——我们并不——呃——怎么受欢迎。事实上，」克雷斯韦尔郑重地说，「我对你们北方人办的那些黑人学校，最大的批评就是：它们不但不去争取*最好的*南方人的同情和帮助，反倒把人家拒之门外。」
 「这太不对了——太不对了。」英国人热烈地评论，格雷太太也赶忙附和。
 「当然，」克雷斯韦尔接着说，「我坦白说，我个人并不想染指什么慈善，也不想办什么学校；我手头别的事已经够多了。」
@@ -3535,14 +3536,14 @@ Then of a sudden, at midday, the sun shot out, hot and still; no breath of air s
 
 ===Chinese===
 孩子？他一向叫她孩子——可如今，在这些黑暗日子里内心的照亮之下，他认出她既非孩子，也非姐妹，也非朋友，而是那唯一的女人。他这份爱的启示，慢慢地亮起来、亮起来，终于像一轮日出在他头顶燃烧，把他留在灼热的惊奇里。他渴切地想知道，她是否也知道，或知道却不在乎，或在乎却不知道。她是这样一个奇异而有人情气的生灵。于她，凡事都有意义——没有一件事是漫无目的的，没有一件事只是偶然发生。这场雨是在把她对他的爱打下去、压回去，还是她从未爱过？他在房里走来走去，攥紧双手，透过雾蒙蒙的窗子朝沼泽张望——雨、雨、雨，除了雨什么也没有。这世界是水，裹在雾里。
-忽然，正午时分，太阳射了出来，灼热而沉静；没有一丝风；天空像蓝色的钢；大地蒸腾。布莱斯冲到沼泽边上，迟疑地站着。也许——要是水已经从棉花上排走了呢！——它那么壮、那么高！可是，呸！瞎想有什么用？一礼拜前，那潟湖的水就跟堤坝齐平了；现在呢？他几乎能看见那美丽的银羊毛，湿淋淋的、淹死了，在黑色的泥湖底下翻滚。他回去干活，可一大早这念头又把他引了来。他至少得去看看他和佐拉那份希望的坟，并从坟里唤起新的爱与力量。
+忽然，正午时分，太阳射了出来，灼热而沉静；没有一丝风；天空像蓝色的钢；大地蒸腾。布莱斯冲到沼泽边上，迟疑地站着。也许——要是水已经从棉花上排走了呢！——它那么壮、那么高！可是，呸！瞎想有什么用？一礼拜前，那黑水湖的水就跟堤坝齐平了；现在呢？他几乎能看见那美丽的银羊毛，湿淋淋的、淹死了，在黑色的泥湖底下翻滚。他回去干活，可一大早这念头又把他引了来。他至少得去看看他和佐拉那份希望的坟，并从坟里唤起新的爱与力量。
 
 ===Original===
 Perhaps she, too, might be there, waiting, weeping. He started at the thought. He hurried forth sadly. The raindrops were still dripping and gleaming from the trees, flashing back the heavy yellow sunlight. He splashed and stamped along, farther and farther onward until he neared the rampart of the clearing, and put foot upon the tree-bridge. Then he looked down. The lagoon was dry. He stood a moment bewildered, then turned and rushed upon the island. A great sheet of dazzling sunlight swept the place, and beneath lay a mighty mass of olive green, thick, tall, wet, and willowy. The squares of cotton, sharp-edged, heavy, were just about to burst to bolls! And underneath, the land lay carefully drained and black! For one long moment he paused, stupid, agape with utter amazement, then leaned dizzily against a tree.
 The swamp, the eternal swamp, had been drained in its deepest fastness; but, how?﻿—how? He gazed about, perplexed, astonished. What a field of cotton! what a marvellous field! But how had it been saved?
 
 ===Chinese===
-也许她也在那里，等着，哭着呢。这个念头叫他一惊。他哀伤地匆匆出来。雨滴仍从树上滴落、闪光，把浓重的金黄阳光反射回来。他一路蹚着、踩着水，越走越远，直走到那片开垦地的屏障跟前，把脚踏上了树桥。然后他朝下一望。潟湖干了。他怔怔地站了片刻，随即转身冲上岛去。一大片炫目的阳光扫过这地方，底下是一大片橄榄绿的庞然大物，又密、又高、又湿、如柳般柔韧。棉花的青铃，棱角分明、沉甸甸的，眼看就要胀裂成棉铃了！而底下，那地被仔细地排干了水，黑油油的！他愣愣地站了好一会儿，惊得合不拢嘴，然后晕眩地靠在一棵树上。
+也许她也在那里，等着，哭着呢。这个念头叫他一惊。他哀伤地匆匆出来。雨滴仍从树上滴落、闪光，把浓重的金黄阳光反射回来。他一路蹚着、踩着水，越走越远，直走到那片开垦地的屏障跟前，把脚踏上了树桥。然后他朝下一望。黑水湖干了。他怔怔地站了片刻，随即转身冲上岛去。一大片炫目的阳光扫过这地方，底下是一大片橄榄绿的庞然大物，又密、又高、又湿、如柳般柔韧。棉花的青铃，棱角分明、沉甸甸的，眼看就要胀裂成棉铃了！而底下，那地被仔细地排干了水，黑油油的！他愣愣地站了好一会儿，惊得合不拢嘴，然后晕眩地靠在一棵树上。
 那沼泽，那亘古的沼泽，竟在最深的腹地被排干了水；可是，怎么做到的？——怎么做到的？他困惑地、惊奇地四下张望。多好的一片棉花！多奇妙的一片棉花！可它是怎么得救的？
 
 ===Original===
@@ -3552,7 +3553,7 @@ In dumb despair he dropped beside her and gathered her in his arms. The earth st
 “Miss Smith﻿—!” he gasped, and then﻿—darkness.
 
 ===Chinese===
-他慢慢地绕岛而行，在佐拉的橡树附近停下。谜底就在这里：有人费了无穷的劳作与痛苦，从潟湖挖了一条渠，通到那条小溪，湖水便沿着一条又长又弯的路排了进去，从而直接泄干。那条渠笔直地穿过一百码倔强的泥土，此刻还渗着黏糊糊的水。
+他慢慢地绕岛而行，在佐拉的橡树附近停下。谜底就在这里：有人费了无穷的劳作与痛苦，从黑水湖挖了一条渠，通到那条小溪，湖水便沿着一条又长又弯的路排了进去，从而直接泄干。那条渠笔直地穿过一百码倔强的泥土，此刻还渗着黏糊糊的水。
 他虚弱地、茫然地坐下，一个念头占满了他的心——佐拉！伴随这念头而来的，是一声低低的、痛苦的呻吟。他猛地转身，朝那棵树上滴着水的窝扑过去。她躺在那里——湿透了、狼狈不堪、一动不动，黝黑紧绷的皮肤下透出灰白，她燃烧的眼睛不安地搜寻着什么丢失的东西，嘴唇呻吟着。
 他在绝望的沉默中俯身到她身边，把她抱进怀里。大地在他脚下摇晃，他踉跄前行；泥水四溅，阳光闪烁；他看见长长的蛇从路上滑过，受惊的野兽在他到来前四散奔逃。他不顾路径，径直朝学校奔去，迈着巨大的步子飞奔，却又小心翼翼，听着那一声声让他心死的呻吟。有一次他扑倒在地，可他用大力把她护住，没让她伤着，自己肋间那一阵钻痛也浑不在意。金黄的阳光在他四周、在他身上猛烈地炙烤，他跌跌撞撞地冲上大路，踉踉跄跄地越过泥泞的道路，气喘吁吁地爬上门廊。
 「史密斯小姐——！」他喘着气喊了一声，然后——眼前一黑。
@@ -3580,7 +3581,7 @@ Then suddenly a panic seized her. He must not find her here﻿—not here; there
 He heard that she was downstairs and ran to meet her with beating heart. The chair was empty; but he knew. There was but one place then for these two souls to meet. Yet it was far, and he feared, and ran with startled eyes.
 
 ===Chinese===
-忽然一阵慌乱攫住了她。他不能在这里找到她——不能在这儿；全天底下他们相会的地方只有一个，那就是那边的银羊毛里。她飞快地一瞥，站起身，把披肩裹紧，然后向前滑去，摇摇晃晃、颤颤巍巍地，溜过大路，钻进了沼泽。沼泽那幽暗的神秘笼罩了她；这地方是她的。她生在它的疆界之内；在它的疆界之内她生活、长大；在它的疆界之内她遇见了她的爱。她一路急赶，直到下到潟湖和岛边，瞧！棉花就在她眼前！一片巨大的白沫铺在它的褐与绿之上；整片田在阳光里波动、战栗。一声低低的欢喜的叫从她唇间迸出；她忘了自己的虚弱，挑着路过了桥，静静地立在齐肩的棉花丛中，用双手爱怜地把它揽住。
+忽然一阵慌乱攫住了她。他不能在这里找到她——不能在这儿；全天底下他们相会的地方只有一个，那就是那边的银羊毛里。她飞快地一瞥，站起身，把披肩裹紧，然后向前滑去，摇摇晃晃、颤颤巍巍地，溜过大路，钻进了沼泽。沼泽那幽暗的神秘笼罩了她；这地方是她的。她生在它的疆界之内；在它的疆界之内她生活、长大；在它的疆界之内她遇见了她的爱。她一路急赶，直到下到黑水湖和岛边，瞧！棉花就在她眼前！一片巨大的白沫铺在它的褐与绿之上；整片田在阳光里波动、战栗。一声低低的欢喜的叫从她唇间迸出；她忘了自己的虚弱，挑着路过了桥，静静地立在齐肩的棉花丛中，用双手爱怜地把它揽住。
 他听说她下楼了，便心跳如鼓地跑去见她。椅子是空的；可他知道。这两个灵魂相会的地方，此刻只有一个。然而那儿远，他害怕，瞪着受惊的眼奔去。
 
 ===Original===
@@ -3601,7 +3602,7 @@ Cresswell finally thrust his food away. He knew that Mrs. Grey helped Miss Smit
 ===Chinese===
 哈里·克雷斯韦尔正对着早餐皱眉。这并不是因为他在纽约那家旅馆的套房不满意，也不是早餐不可口；也许是在百老汇那场颇为令人晕头转向的一夜所产生的影响；可他认定，自己的坏脾气是早晨报纸上那段话引起的：
 「据可靠消息，已故亿万富翁约伯·格雷的遗孀，将宣布一项宏大而缜密的南方黑人教育计划，并将在南卡罗来纳、佐治亚、阿拉巴马、路易斯安那和得克萨斯各州慷慨资助学校。」
-克雷斯韦尔终于把食物推开。他知道格雷太太资助史密斯小姐的学校，料想她会继续资助；正是为此，他一直努力给她留下好印象，指望她日后能信赖自己的判断。可他万万没想到，她竟打算资助这所学校，还怀着整套黑人教育的宏大计划。这一消息让他起了疑。为什么玛丽和约翰·泰勒谁也没提起过这事？莫非棉花合并案的背后，到底有什么「疼黑鬼」的阴谋？他拿起帽子，朝城里走去。
+克雷斯韦尔终于把食物推开。他知道格雷太太资助史密斯小姐的学校，料想她会继续资助；正是为此，他一直努力给她留下好印象，指望她日后能信赖自己的判断。可他万万没想到，她竟打算资助这所学校，还怀着整套黑人教育的宏大计划。这一消息让他起了疑。为什么玛丽和约翰·泰勒谁也没提起过这事？莫非棉花联合体的背后，到底有什么「疼黑鬼」的阴谋？他拿起帽子，朝城里走去。
 
 ===Original===
 Once in John Taylor’s Broadway office, he opened the subject abruptly﻿—the more so perhaps because he felt a resentment against Taylor for certain unnamed or partially voiced assumptions. Here was a place, however, for speech, and he spoke almost roughly.
@@ -3630,7 +3631,7 @@ John Taylor’s interest quickened.
 「为什么？为什么？你以为没有了劳工，种植园体制还能维持吗？你以为，要是黑鬼不肯在眼下这种条件下干活，我们还有丝毫机会垄断棉花、买下黑土地带吗？你知不知道，有这么个人，正虎视眈眈地要把这个国家每一寸棉地都吞下去，而且开出的价钱，任何托拉斯都休想企及？」
 约翰·泰勒的兴趣提了起来。
 「这个嘛，不知道。」他锐利地回道，「是谁？」
-「黑人。那个满脑袋瓜都是往上爬念头的、毛茸茸脑袋的黑人。我们正拼了命地阻止这件事，可你们那些该死的北方慈善家倒好，跑来办学堂。哎呀，泰勒，这会把棉花托拉斯砸个稀巴烂的。」
+「黑人。那个满脑袋瓜都是往上爬念头的、毛茸茸脑袋的黑人。我们正拼了命地阻止这件事，可你们那些该死的北方慈善家倒好，跑来办学堂。哎呀，泰勒，这会把棉花联合体砸个稀巴烂的。」
 「别激动，」泰勒以法官的口吻说，「事情在我们手心里；要知道，我们背后撑腰的可是格雷的钱。」
 
 ===Original===
@@ -3688,8 +3689,8 @@ John Taylor looked at Cresswell. He thought he saw something more than general p
 
 ===Chinese===
 「这听着还公道。可史密斯学校怎么办？我父亲来信说，他们有迹象指望钱马上就到——是真的吗？要是真的，我要叫它停下来；那会把我们的农民同盟运动毁了的。」
-约翰·泰利打量着克雷斯韦尔。他觉得，在他这份激烈里，自己看到的不只是总体方针，也不只是种族偏见——还有某种个人的东西。史密斯学校显然是这个男人肉里的一根大刺。那就更该安抚他了。况且，他的论点也有几分道理。眼下就开始教育这些黑人、让他们心生不满，并不明智。无知的劳工不算理想，可对雇主而言，此时此刻失去它代价太大。受过教育的黑人劳工，或许对黑人自己更有价值，却对棉花托拉斯无益。「嗯——那么——」约翰·泰利陷入了沉思，克雷斯韦尔不耐烦地喷着烟。
-「有了。」泰利说。克雷斯韦尔坐直了。「首先，让伊斯特利先生把史密斯叫来。」伊斯特利转向电话。
+约翰·泰勒打量着克雷斯韦尔。他觉得，在他这份激烈里，自己看到的不只是总体方针，也不只是种族偏见——还有某种个人的东西。史密斯学校显然是这个男人肉里的一根大刺。那就更该安抚他了。况且，他的论点也有几分道理。眼下就开始教育这些黑人、让他们心生不满，并不明智。无知的劳工不算理想，可对雇主而言，此时此刻失去它代价太大。受过教育的黑人劳工，或许对黑人自己更有价值，却对棉花联合体无益。「嗯——那么——」约翰·泰勒陷入了沉思，克雷斯韦尔不耐烦地喷着烟。
+「有了。」泰勒说。克雷斯韦尔坐直了。「首先，让伊斯特利先生把史密斯叫来。」伊斯特利转向电话。
 
 ===Original===
 “Is that you, Smith?”
@@ -3703,8 +3704,8 @@ Mr. Cresswell smiled and left.
 ===Chinese===
 「是史密斯吗？」
 「我是伊斯特利。……是——格雷太太的教育计划怎么样了？……是……嗯——这个——你听我说，史密斯，这事儿我们得悠着点。……哦，不不——可这会儿要是大张旗鼓地宣扬一个黑人教育的大计划，会把克雷斯韦尔家、农民同盟、整个南方的实业界都推到我们死对头那一边去的。……是，一点不错；他们是赞成教育的，这没错，可他们眼下还不想培养律师和教授。……不，我不觉得她的学校是那样的。……那么，你听我说。她会通情达理的，对吧，会安抚一下克雷斯韦尔家吧？……不，我是说按他们的想法来办学校。……不不，是总体上沿着他们能赞同的方向。……好，我就知道……当然……再见。」
-「有点想找别扭？」泰利问。
-「有点冲——但还驯顺。那么，克雷斯韦尔先生，事情就交到您手里了。我们把泰利建议的这个委员会任命起来，派它到阿拉巴马去转一趟；其余的您来办——明白？」
+「有点想找别扭？」泰勒问。
+「有点冲——但还驯顺。那么，克雷斯韦尔先生，事情就交到您手里了。我们把泰勒建议的这个委员会任命起来，派它到阿拉巴马去转一趟；其余的您来办——明白？」
 「委员会都有谁？」克雷斯韦尔问。
 「您点名。」
 克雷斯韦尔先生笑了笑，走了。
@@ -3718,7 +3719,7 @@ Mr. Charles Smith and John Taylor were both too busy to go, but bronchial troub
 ===Chinese===
 那年冬天来势汹汹，感恩节一过，要坐满两节私家车厢的新任黑人教育委员会成员，是再容易不过了。克雷斯韦尔小心谨慎地操持。有舒舒服服、满面春风的格雷太太，有认为这是个好商机的伊斯特利先生和他一家。范德普尔太太喜欢南方，又觉得这趟旅行有趣，便拿打猎的故事把范德普尔先生也劝来了。
 「啊哈！」范德普尔先生说。
-查尔斯·史密斯先生和约翰·泰利都太忙，去不了，可一场支气管的小毛病，倒成全了圣信会那富裕堂区的博尔迪什牧师博士（Rev. Dr. Boldish）随行；最后一刻，社会学家坦普尔·博科姆（Temple Bocombe）也答应加入。
+查尔斯·史密斯先生和约翰·泰勒都太忙，去不了，可一场支气管的小毛病，倒成全了圣信会那富裕堂区的博尔迪什牧师博士（Rev. Dr. Boldish）随行；最后一刻，社会学家坦普尔·博科姆（Temple Bocombe）也答应加入。
 「忙得要命，」他说，「可自从您上礼拜跟我提起这事，克雷斯韦尔先生，我就一直在恶补黑人问题的资料，我想我已经彻底弄懂了。说不定能帮上点忙呢。」
 
 ===Original===
@@ -3731,8 +3732,8 @@ The necessary spice of young womanhood was added to the party by Miss Taylor and
 “It is uninteresting,” murmured her husband, preparing for a nap.
 
 ===Chinese===
-这一行人里，必不可少的年轻女性的一点调味，便由泰利小姐和克雷斯韦尔小姐、加上沉默寡言的博尔迪什小姐凑成。这是一支舒坦、有时还挺快活的队伍。博尔迪什博士一一指点车站上那些游手好闲的人，尤其是黑人；博科姆先生则数着他们，估算着按一毛钱一个钟头算，损失了多少工时。
-「他们能挣到那么多——一毛钱一个钟头？」泰利小姐问。
+这一行人里，必不可少的年轻女性的一点调味，便由泰勒小姐和克雷斯韦尔小姐、加上沉默寡言的博尔迪什小姐凑成。这是一支舒坦、有时还挺快活的队伍。博尔迪什博士一一指点车站上那些游手好闲的人，尤其是黑人；博科姆先生则数着他们，估算着按十分钱一个钟头算，损失了多少工时。
+「他们能挣到那么多——十分钱一个钟头？」泰勒小姐问。
 「哦，这我不知道，」博科姆先生答，「可假定他们挣得到吧。这算今天的平均工钱。」
 「他们看着挺懒的。」格雷太太说。
 「他们是懒。」克雷斯韦尔先生说。
@@ -3819,7 +3820,7 @@ Miss Taylor felt that her worst suspicions had been confirmed; but Mrs. Vanderp
 「把你那——你那调情留到林子里去，不然我让人抓你。」他慢慢地说，脸色煞白，嘴唇气得抽搐。「赶车，约翰。」
 泰勒小姐觉得自己最坏的怀疑得到了证实；可范德普尔太太却好奇克雷斯韦尔怒从何来。这怒气如此真切，倒需要解释一番了。
 「这儿接吻犯法吗？」马还没起步，她便问，一双眸子如炮火般全数射向他。可克雷斯韦尔已把自己稳住了。
-「不犯法，」他说，「可那姑娘——名声在外。」
+「不犯法，」他说，「可那姑娘——声名狼藉。」
 
 ===Original===
 On the lovers the words fell like a blow. Zora shivered, and a grayish horror mottled the dark burning of her face. Bles started in anger, then paused in shivering doubt. What had happened? They knew not; yet involuntarily their hands fell apart; they avoided each other’s eyes.
@@ -4129,7 +4130,7 @@ As the carriage drove off Mary turned to Miss Smith.
 
 ===Chinese===
 格雷太太巴不得脱身，博科姆先生也得了说话的机会。他掏出笔记本。
-「有趣极了，」他说，「有趣极了。这个嘛——呃——我想想——哦，对了。您注意到孩子们看起来多不健康吗？这个种族毫无疑问正在消亡；事实。没有希望。孱弱。也没有自发性——挺萎靡的，您注意到了吗？是，还有他们的头——又小又窄——没有脑容量。他们集中不了精神；注意到博尔迪什博士讲话时好些人睡着了吗？克雷斯韦尔先生说他们在这儿几乎不拥有土地；您想想？他说十年前这地一亩才值十块。黑人本来可以把全买了、发财致富的。太不上进了——还有那歌唱。这个嘛，我倒想知道他们这音乐是从哪儿来的？当然是模仿。」他就这样喋喋不休，全然没注意旁人都沉默着。
+「有趣极了，」他说，「有趣极了。这个嘛——呃——我想想——哦，对了。您注意到孩子们看起来多不健康吗？这个种族毫无疑问正在消亡；事实。没有希望。孱弱。也没有自发性——挺萎靡的，您注意到了吗？是，还有他们的头——又小又窄——没有脑容量。他们集中不了精神；注意到博尔迪什博士讲话时好些人睡着了吗？克雷斯韦尔先生说他们在这儿几乎不拥有土地；您想想？他说十年前这地一英亩才值十块。黑人本来可以把地全买了、发财致富的。太不上进了——还有那歌唱。这个嘛，我倒想知道他们这音乐是从哪儿来的？当然是模仿。」他就这样喋喋不休，全然没注意旁人都沉默着。
 马车驶走时，玛丽转向史密斯小姐。
 「好了，史密斯小姐，」她开口——可史密斯小姐看着她，严厉地说：「坐下。」
 
@@ -4224,7 +4225,7 @@ Excusing himself from his guests, Harry Cresswell came into the office.
 
 ===Chinese===
 「约翰逊（Johnson）怎么样？」首席伙计喊道。
-「嗯，他是个忠心的黑奴，该鼓励鼓励；他的账销了，再给他十块钱过圣诞。」克雷斯韦尔上校容光焕发，仿佛满怀节令的精神。
+「嗯，他是个忠心的黑鬼，该鼓励鼓励；他的账销了，再给他十块钱过圣诞。」克雷斯韦尔上校容光焕发，仿佛满怀节令的精神。
 「桑德斯（Sanders）呢？」
 「他的棉花怎么样？」
 「好，量也大。」
@@ -4232,7 +4233,7 @@ Excusing himself from his guests, Harry Cresswell came into the office.
 「雷切尔大婶？」
 「嗯，他们差得远了，对吧？给她两块——一分也不许多。」
 「吉姆·赛克斯？」
-「哎，哈里，那个黑奴赛克斯怎么办？」上校喊道。
+「哎，哈里，那个黑佬赛克斯怎么办？」上校喊道。
 哈里·克雷斯韦尔向客人告了个罪，进了办公处。
 
 ===Original===
@@ -4328,7 +4329,7 @@ They had stolen the Silver Fleece.
 
 ===Chinese===
 他从她身边经过走向办公桌，长久而稳稳地看了她一眼。他慢慢点上一支烟，翻开那本大账簿，把棉票与之核对。
-「三千磅，」他以漫不经心的口吻宣布。「对，这能出差不多两包皮棉。这是上等棉花——就算一毛五一磅——一百五十块——归你七十五块——嗯。」他从口袋里掏出一个笔记本，把帽子往后一推，停下来重新点烟。
+「三千磅，」他以漫不经心的口吻宣布。「对，这能出差不多两包皮棉。这是上等棉花——就算十五分一磅——一百五十块——归你七十五块——嗯。」他从口袋里掏出一个笔记本，把帽子往后一推，停下来重新点烟。
 「我看看——你的房租和口粮——」
 「埃尔斯贝思不交房租。」她慢慢说，可他似乎没听见。
 「你的房租和口粮，加上五年的旧欠，」——他匆匆算了算——「合计一百块。这样你还欠我们二十五块。这是你的收据。」
@@ -4427,7 +4428,7 @@ Mr. Caldwell seemed to be right, for cotton rose to ten cents a pound﻿—ten 
 银羊毛是金色的，因为它的价钱正在飞升。考德威尔先生告诉克雷斯韦尔上校，他笃定地盼着棉花能到十二分。
 「这一季的收成又好又少，不到一千万包，」他宣称，「价钱必涨无疑。」
 克雷斯韦尔上校迟疑，甚至怀疑；高价棉花的需求通常会迅速萎缩，况且他听说了纱厂减产的传言。于是他一边盼着高价，一边劝农民同盟要戒备。
-考德威尔先生似乎是对的，因为棉花涨到了一毛一磅——一毛零半分——一毛一——于是南方开始看见异象，做起梦来。
+考德威尔先生似乎是对的，因为棉花涨到了十分一磅——十分半——十一分——于是南方开始看见异象，做起梦来。
 
 ===Original===
 “Yes, my dear,” said Mr. Maxwell, whose lands lay next to the Cresswells’ on the northwest, “yes, if cotton goes to twelve or thirteen cents as seems probable, I think we can begin the New House”﻿—for Mrs. Maxwell’s cherished dream was a pillared mansion like the Cresswells’.
@@ -4438,10 +4439,10 @@ Two miles north of the school an old black woman was shouting and waving her arm
 
 ===Chinese===
 「是啊，亲爱的，」麦克斯韦先生说——他的地在克雷斯韦尔家西北边挨着——「是啊，要是棉花像看上去那样涨到十二三分，我看咱们就能盖那座新宅子了」——因为麦克斯韦太太心心念念的梦，就是一座像克雷斯韦尔家那样的柱廊大宅。
-托利弗先生看了看自己的房子和谷仓。「嗯，闺女，要是这一季棉花卖到一毛二，我就能翻身了，到底也不必把那块地卖给黑鬼学校了。一旦挣脱了克雷斯韦尔家的爪子——嗯，我看咱们能刷上一层漆。」他笑了起来，那是他十年来从未有过的笑。
+托利弗先生看了看自己的房子和谷仓。「嗯，闺女，要是这一季棉花卖到十二分，我就能翻身了，到底也不必把那块地卖给黑鬼学校了。一旦挣脱了克雷斯韦尔家的爪子——嗯，我看咱们能刷上一层漆。」他笑了起来，那是他十年来从未有过的笑。
 在沼泽西边的洼地里，一男一女正对着一面旧石板痛苦地算账。男的是浅棕色皮肤，女的是黄色皮肤。
-「亲爱的，」他哆嗦着说，「我相信咱们办得到——要是棉花涨到一毛二，咱们就能把抵押还清。」
-学校以北两英里处，一个黑人老太太正挥着胳膊喊：「要是棉花涨到一毛二，咱们就能赎身、自由啦！」她把围裙蒙在头上哭了，把孩子们搂进怀里。
+「亲爱的，」他哆嗦着说，「我相信咱们办得到——要是棉花涨到十二分，咱们就能把抵押还清。」
+学校以北两英里处，一个黑人老太太正挥着胳膊喊：「要是棉花涨到十二分，咱们就能赎身、自由啦！」她把围裙蒙在头上哭了，把孩子们搂进怀里。
 
 ===Original===
 But even as she cried a flash and tremor shook the South. Far away to the north a great spider sat weaving his web. The office looked down from the clouds on lower Broadway, and was soft with velvet and leather. Swift, silent messengers hurried in and out, and Mr. Easterly, deciding the time was ripe, called his henchman to him.
@@ -4472,7 +4473,7 @@ The next day nine and a half was the quotation, and men began to look at each ot
 “Paper says the crop is larger than the government estimate,” said Tolliver, and added, “There’ll be no painting this year.” He looked toward the Smith School and thought of the five thousand dollars waiting; but he hesitated. John Taylor had carefully mentioned seven thousand dollars as a price he was willing to pay and “perhaps more.” Was Cresswell back of Taylor? Tolliver was suspicious and moved to delay matters.
 
 ===Chinese===
-泰勒先生说他听说了，便匆匆前行。第二天早上，百老汇那张巨网上长长的、闪光的电线又颤了又闪，棉花跌到了一毛。
+泰勒先生说他听说了，便匆匆前行。第二天早上，百老汇那张巨网上长长的、闪光的电线又颤了又闪，棉花跌到了十分。
 「今年的新宅子怕是盖不成了。」麦克斯韦先生苦涩地说。
 第二天报价九分半，人们开始面面相觑，发出疑问。
 「报上说，收成比政府估计的大。」托利弗说，又补一句，「今年刷不成漆了。」他朝史密斯学校那边望了望，想起那等着他的五千块；可他犹豫了。约翰·泰勒曾煞费苦心地提过七千块——他愿意出的价，还「说不定更多」。克雷斯韦尔是不是在泰勒背后？托利弗起了疑心，决定拖延。
@@ -4512,7 +4513,7 @@ The Cotton Combine, then, appealed to him overpoweringly﻿—to his passion for
 Now that the web was weaving its last mesh in early January he haunted Montgomery, and on this day when it seemed that things must culminate or he would go mad, he hastened again down to the Planters’ Hotel and was quickly ushered to John Taylor’s room. The place was filled with tobacco smoke. An electric ticker was drumming away in one corner, a telephone ringing on the desk, and messenger boys hovered outside the door and raced to and fro.
 
 ===Chinese===
-于是，棉花合并案对他产生了压倒一切的吸引力——既合他对财富的激情，又合他好赌的激情。可一旦入了局，这游戏便驱他走向恐惧与狂乱：其一，这是一场漫长的游戏，而哈里·克雷斯韦尔没有受过等待的训练；其二，这是一场他不懂得其中关窍的游戏。他徒劳地想把这事琢磨透。他从北方订书，订了金融杂志，收了特别的电讯稿——只为了把它们一扔，骂一声贴身男仆，再叫一杯白兰地。说到底，他不住地对自己说，他有什么把握、有什么凭据，知道这不是一场「该死的北佬把戏」呢？
+于是，棉花联合体对他产生了压倒一切的吸引力——既合他对财富的激情，又合他好赌的激情。可一旦入了局，这游戏便驱他走向恐惧与狂乱：其一，这是一场漫长的游戏，而哈里·克雷斯韦尔没有受过等待的训练；其二，这是一场他不懂得其中关窍的游戏。他徒劳地想把这事琢磨透。他从北方订书，订了金融杂志，收了特别的电讯稿——只为了把它们一扔，骂一声贴身男仆，再叫一杯白兰地。说到底，他不住地对自己说，他有什么把握、有什么凭据，知道这不是一场「该死的北佬把戏」呢？
 一月初，那网已织到最后一格，他流连在蒙哥马利；这一天，事情似乎非到顶不可，否则他就要疯了，他便又赶下种植园饭店，很快被领进了约翰·泰勒的房间。屋里满是烟草味。一只电动行情机在一个角落里嗒嗒响着，电话在桌上响，送电报的小厮在门外徘徊，跑来跑去。
 
 ===Original===
@@ -4621,7 +4622,7 @@ Toward John Taylor he perceptibly warmed. His business methods were such as a Cr
 Below, Mary Taylor lingered on the porch in strange uncertainty. Harry Cresswell would soon be coming downstairs. Did she want him to find her? She liked him frankly, undisguisedly; but from the love she knew to be so near her heart she recoiled in perturbation. He wooed her﻿—whether consciously or not, she was always uncertain﻿—with every quiet attention and subtle deference, with a devotion seemingly quite too delicate for words; he not only fetched her flowers, but flowers that chimed with day and gown and season﻿—almost with mood. He had a woman’s premonitions in fulfilling her wishes. His hands, if they touched her, were soft and tender, and yet he gave a curious impression of strength and poise and will.
 
 ===Chinese===
-楼下，玛丽·泰勒在游廊上徘徊，心头是一种说不清的不安。哈里·克雷斯韦尔马上就要下楼来了。她想让他找到自己吗？她坦白地、不加掩饰地喜欢他；可对于那份她明知已贴近心口的爱，她却又惶乱地退缩。他向她献着殷勤——究竟是有意还是无意，她始终拿不准——用每一种沉静的体贴、每一种微妙的敬重，用一种似乎纤巧得难以言宣的倾注来向她求欢；他不但给她送花，而且送的花恰与天时、与衣裳、与节令相合——几乎与心境相合。在满足她的心愿上，他有着女人般的预感。他的手若触到她，是柔软而温存的，可他又给人一种奇异的印象——有力、稳健、有意志。
+楼下，玛丽·泰勒在游廊上徘徊，心头是一种说不清的不安。哈里·克雷斯韦尔马上就要下楼来了。她想让他找到自己吗？她坦白地、不加掩饰地喜欢他；可对于那份她明知已贴近心口的爱，她却又惶乱地退缩。他向她献着殷勤——究竟是有意还是无意，她始终拿不准——用每一种沉静的体贴、每一种微妙的敬重，用一种似乎纤巧得难以言宣的倾注来向她求爱；他不但给她送花，而且送的花恰与天时、与衣裳、与节令相合——几乎与心境相合。在满足她的心愿上，他有着女人般的预感。他的手若触到她，是柔软而温存的，可他又给人一种奇异的印象——有力、稳健、有意志。
 
 ===Original===
 Indeed, in all things he was in her eyes a gentleman in the fine old-fashioned aristocracy of the term; her own heart voiced all he did not say, and pleaded for him to her own confusion.
@@ -4849,7 +4850,7 @@ Cresswell walked thoughtfully to the window, swept back the curtain, and looked 
 
 ===Chinese===
 他的贴身仆役敲了敲门。
-「先生问您是不是忘了今晚是礼拜六晚上，老爷？」萨姆说。
+「先生问您是不是忘了今晚是礼拜六晚上，老爷？」山姆说。
 克雷斯韦尔若有所思地走到窗前，刷地拉开窗帘，朝那片黑暗和沼泽望去。沼泽阴沉地压着，一副威胁相；它背后，夜空染着一层血色。
 「不，」他说，「我不去。」于是他把那片光亮关在了窗外。
 
@@ -4903,7 +4904,7 @@ Was Elspeth now at peace? Was Death the Way﻿—the wide, dark Way? She had nev
 
 ===Chinese===
 埃尔斯贝思如今安宁了吗？死亡莫非就是那条路——那条宽阔、黑暗的路？她从前从没想过这个，想着想着，她向前爬了几步，怜悯地望进那张可怕的脸。
-「奶娘！」她悄声道——屏着气——「奶娘埃尔斯贝思！」夜的那一头，传来一声悄声的应答：「*埃尔斯贝思！埃尔斯贝思！*」
+「娘！」她悄声道——屏着气——「娘，埃尔斯贝思！」夜的那一头，传来一声悄声的应答：「*埃尔斯贝思！埃尔斯贝思！*」
 
 ===Original===
 Zora sprang to her feet, alert, fearful. With a swing of her arm, she pulled the great oaken door to and dropped the bar into its place. Over the dead she spread a clean white sheet. Into the fire she thrust pine-knots. They glared in vague red, and shadowy brilliance, waving and quivering and throwing up thin swirling columns of black smoke. Then standing beside the fireplace with the white, still corpse between her and the door, she took up her awful vigil.
@@ -4963,7 +4964,7 @@ The Silver Fleece, darkly cloaked and girded, lay in the cotton warehouse of the
 The world was going well with the Colonel. Freed from money cares, praised for his generalship in the cotton corner, able to entertain sumptuously, he was again a Southern gentleman of the older school, and so in his envied element. Yet today he frowned as he stood poking absently with his cane at the baled Fleece.
 
 ===Chinese===
-这阵子，世事对上校是顺遂的。卸下了银钱上的烦忧，又因棉花囤积一役的『将才』受人称赞，还能大手大脚地款待客人，他又成了一个老派的南方绅士，正得其所在、令人艳羡。然而今天他皱着眉，手杖漫不经心地戳着那打成包的羊毛。
+这阵子，世事对上校是顺遂的。卸下了银钱上的烦忧，又因棉花囤积一役的「将才」受人称赞，还能大手大脚地款待客人，他又成了一个老派的南方绅士，正得其所在、令人艳羡。然而今天他皱着眉，手杖漫不经心地戳着那打成包的羊毛。
 
 ===Original===
 This marriage﻿—or, rather, these marriages﻿—were not to his liking. It was a mésalliance of a sort that pricked him tenderly; it savored grossly of bargain and sale. His neighbors regarded it with disconcerting equanimity. They seemed to think an alliance with Northern millions an honor for Cresswell blood, and the Colonel thumped the nearer bale vigorously. His cane slipped along the iron bands suddenly, and the old man lurching forward, clutched in space to save himself and touched a human hand.
@@ -4996,14 +4997,14 @@ Awaiting no reply, the Colonel, already half ashamed of his vehemence, stormed o
 But Zora still stood silent in the shadow of the Silver Fleece, hearing and yet not hearing. She was searching for the Way, groping for the threads of life, seeking almost wildly to understand the foundations of understanding, piteously asking for answer to the puzzle of life. All the while the walls rose straight about her and narrow. To continue in school meant charity, yet she had nowhere to go and nothing to go with. To refuse to work for the Cresswells meant trouble for the school and perhaps arrest for herself. To work in the fields meant endless toil and a vista that opened upon death.
 
 ===Chinese===
-不等回答，上校——已对自己方才的声厉内荏有几分惭愧——气冲冲地走进了阳光里，跨上他那匹栗色母马。
-可佐拉仍旧默默站在银色羊毛的阴影里，听见了，又像没听见。她在寻找那条路，摸索着生命的线头，近乎狂乱地想要弄明白『明白』本身的根基，可怜巴巴地求一个人生之谜的答案。而四面墙壁始终笔直地、窄窄地围着她。继续上学意味着受施舍，可她无处可去，也没有任何可傍身之物。拒绝给克雷斯韦尔家干活，意味着给学校招祸，说不定自己也得坐牢。下地干活，则意味着无尽的苦役，和一条通向死亡的远景。
+不等回答，上校——已为自己方才的激烈有几分愧意——气冲冲地走进了阳光里，跨上他那匹栗色母马。
+可佐拉仍旧默默站在银色羊毛的阴影里，听见了，又像没听见。她在寻找那条路，摸索着生命的线头，近乎狂乱地想要弄明白「明白」本身的根基，可怜巴巴地求一个人生之谜的答案。而四面墙壁始终笔直地、窄窄地围着她。继续上学意味着受施舍，可她无处可去，也没有任何可傍身之物。拒绝给克雷斯韦尔家干活，意味着给学校招祸，说不定自己也得坐牢。下地干活，则意味着无尽的苦役，和一条通向死亡的远景。
 
 ===Original===
 Like a hunted thing the girl turned and twisted in thought and faced everywhere the blank Impossible. Cold and dreamlike without, her shut teeth held back seething fires within, and a spirit of revolt that gathered wildness as it grew. Above all flew the dream, the fantasy, the memory of the past, the vision of the future. Over and over she whispered to herself: “This is not the End; this can not be the End.”
 
 ===Chinese===
-姑娘像一头被猎逐的困兽，在思绪里转过来折过去，到头来面对的都是一片空白的『不可能』。外表冷冷的、如梦如幻，紧咬的牙关却压着心头翻腾的烈火，和一股越聚越烈、越聚越狂的反叛之念。在这一切之上，飞翔着梦、幻想、对往昔的追忆、对未来的憧憬。她一遍又一遍地对自己低语：「这不是终点；这不可能是终点。」
+姑娘像一头被猎逐的困兽，在思绪里转过来折过去，到头来面对的都是一片空白的「不可能」。外表冷冷的、如梦如幻，紧咬的牙关却压着心头翻腾的烈火，和一股越聚越烈、越聚越狂的反叛之念。在这一切之上，飞翔着梦、幻想、对往昔的追忆、对未来的憧憬。她一遍又一遍地对自己低语：「这不是终点；这不可能是终点。」
 
 ===Original===
 Somehow, somewhere, would come salvation. Yet what it would be and what she expected she did not know. She sought the Way, but what way and whither she did not know, she dared not dream.
@@ -5025,13 +5026,13 @@ To Zora’s mind, this beautiful baled fibre was hers; it typified happiness; it
 The Colonel﻿—Zora already forgotten﻿—rode up to the Cresswell Oaks, pondering darkly. It was bad enough to contemplate Helen’s marriage in distant prospect, but the sudden, almost peremptory desire for marrying at Eastertide, a little less than two months away, was absurd. There were “business reasons arising from the presidential campaign in the fall,” John Taylor had telegraphed; but there was already too much business in the arrangement to suit the Colonel. With Harry it was different. Indeed it was his own quiet suggestion that made John Taylor hurry matters.
 
 ===Chinese===
-上校——佐拉早已被忘到脑后——策马回到克雷斯韦尔橡树庄，一路闷闷地思量。远远地盘算海伦的婚事，已经够糟的了，可忽然之间，几乎是斩钉截铁地要求在复活节期间成婚——离现在不到两个月——这简直荒唐。「秋季总统大选带来些生意上的因由，」约翰·泰勒电报里说；可这套安排里生意气已经太重，不合上校的意。哈里那边却不同。其实，正是上校自己不动声色的提议，才让约翰·泰勒把这事催得这么紧。
+上校——佐拉早已被忘到脑后——策马回到克雷斯韦尔橡树庄，一路闷闷地思量。远远地盘算海伦的婚事，已经够糟的了，可忽然之间，几乎是斩钉截铁地要求在复活节期间成婚——离现在不到两个月——这简直荒唐。「秋季总统大选带来些生意上的因由，」约翰·泰勒电报里说；可这套安排里生意气已经太重，不合上校的意。哈里那边却不同。其实，正是哈里自己不动声色的提议，才让约翰·泰勒把这事催得这么紧。
 
 ===Original===
 Harry trusted to the novelty of his father’s new wealth to make the latter complacent; he himself felt an impatient longing for the haven of a home. He had been too long untethered. He distrusted himself. The devil within was too fond of taking the bit in his teeth. He would remember to his dying day one awful shriek in the night, as of a soul tormenting and tormented. He wanted the protection of a good woman, and sometimes against the clear whiteness of her letters so joyous and generous, even if a bit prim and didactic, he saw a vision of himself reflected as he was, and he feared.
 
 ===Chinese===
-哈里指望父亲新富的那股新鲜劲能让老人家顺从；他自己则感到一种急不可耐的、对一个家庭港湾的渴望。他太久了没有系绊。他不信任自己。他心里那魔鬼太喜欢脱缰撒野。他到死都不会忘记那一夜一声可怖的尖叫，像是一个折磨人、又被人折磨的灵魂发出的。他需要一个好女人的庇护，有时，对照着她那些信——欢快、大方，纵然有那么点一本正经、好为人师——那清清白白的底色，他会照见自己本来的面目，于是他怕了。
+哈里指望父亲新富的那股新鲜劲能让老人家顺从；他自己则感到一种急不可耐的、对一个家庭港湾的渴望。他放任不羁太久了。他不信任自己。他心里那魔鬼太喜欢脱缰撒野。他到死都不会忘记那一夜一声可怖的尖叫，像是一个折磨人、又被人折磨的灵魂发出的。他需要一个好女人的庇护，有时，对照着她那些信——欢快、大方，纵然有那么点一本正经、好为人师——那清清白白的底色，他会照见自己本来的面目，于是他怕了。
 
 ===Original===
 It was distinctively disconcerting to Colonel Cresswell to find Harry quite in favor of early nuptials, and to learn that the sole objection even in Helen’s mind was the improbability of getting a wedding-gown in time. Helen had all a child’s naive love for beautiful and dainty things, and a wedding-gown from Paris had been her life dream. On this point, therefore, there ensued spirited arguments and much correspondence, and both her brother and her lover evinced characteristic interest in the planning.
@@ -5088,7 +5089,7 @@ Mrs. Vanderpool was quite upset. Her French maid, on whom she had depended absol
 “No,” declared Harry decisively, but his sister suggested that she might ask Miss Smith at the colored school.
 
 ===Chinese===
-「我想，我想试试用一个有色人种女仆，」在乘车回家的路上，她笑着告诉克雷斯韦尔家的人。「她们嗓音甜，又脱不下那身制服。海伦摘了帽子围裙，常被人误认作一位淑女，我在新奥尔良的时候，一个法国糕点匠就在这种错觉下娶了她。那么，你们这一带有没有合适的姑娘？」
+「我想，我想试试用一个有色人种女仆，」在乘车回家的路上，她笑着告诉克雷斯韦尔家的人。「她们嗓音甜，又脱不下那身制服。埃莱娜摘了帽子围裙，常被人误认作一位淑女，我在新奥尔良的时候，一个法国糕点匠就在这种错觉下娶了她。那么，你们这一带有没有合适的姑娘？」
 「没有，」哈里断然说，可他妹妹提议，她可以去问问那所有色人种学校的史密斯小姐。
 
 ===Original===
@@ -5096,7 +5097,7 @@ Again Mrs. Vanderpool laughed, but after tea she wandered idly down the road. Th
 “Can’t I have the girl Zora?” Mrs. Vanderpool at last inquired.
 
 ===Chinese===
-范德普尔太太又笑了笑，可喝过茶后，她便无所事事地顺着大路溜达。沼泽那边的落日把整个世界染成一片绯红。范德普尔太太独自溜达到学校，见到了莎拉·史密斯。后者的招呼里毫无热络，可一听来访者的来意，她的注意立刻被攫住、被留住了。她那些受她照管之人的利益，在她心里始终是头等大事。
+范德普尔太太又笑了笑，可喝过茶后，她便无所事事地顺着大路溜达。沼泽那边的落日把整个世界染成一片绯红。范德普尔太太独自溜达到学校，见到了萨拉·史密斯。后者的招呼里毫无热络，可一听来访者的来意，她的注意立刻被攫住、被留住了。她那些受她照管之人的利益，在她心里始终是头等大事。
 「我不能要那个叫佐拉的姑娘吗？」范德普尔太太终于问。
 
 ===Original===
@@ -5113,7 +5114,7 @@ She gave Mrs. Vanderpool a searching look. Mrs. Vanderpool glanced involuntarily
 Mrs. Vanderpool looked up quickly. The half mocking answer that rose involuntarily to her lips was checked. Within, Mrs. Vanderpool was a little puzzled at herself. Why had she asked for this girl? She had felt a strange interest in her﻿—a peculiar human interest since she first saw her and as she saw her again this afternoon. But would she make a satisfactory maid? Was it not a rather dangerous experiment? Why had she asked for her? She certainly had not intended to when she entered the house.
 
 ===Chinese===
-范德普尔太太猛地抬起头。一句半带嘲弄、不由自主涌到唇边的答话，被咽了回去。范德普尔太太心里对自己也有几分纳罕。她为什么要这个姑娘？她对她生出了一种奇特的兴趣——一种特别的人之兴趣，从她第一次见她时起就有，今天下午再见到她时又涌起。可她做一个称职的女仆吗？这岂不是个相当危险的尝试？她为什么要她？她进门时可绝没打算要她的。
+范德普尔太太猛地抬起头。一句半带嘲弄、不由自主涌到唇边的答话，被咽了回去。范德普尔太太心里对自己也有几分纳罕。她为什么要这个姑娘？她对她生出了一种奇特的兴趣——一种特别的人之兴趣，从她第一次见她时起就有，今天下午再见到她时又涌起。可她能做一个称职的女仆吗？这岂不是个相当危险的尝试？她为什么要她？她进门时可绝没打算要她的。
 
 ===Original===
 In the silence Miss Smith continued: “Here is a child in whom the fountains of the great deep are suddenly broken up. With peace and care she would find herself, for she is strong. But here there is no peace. Slavery of soul and body awaits her and I am powerless to protect her. She must go away. That going away may make or ruin her. She knows nothing of working for wages and she has not the servant’s humility; but she has loyalty and pluck. For one she loves there is nothing she would not do; but she cannot be driven. Or rather, if she is driven, it may rouse in her the devil incarnate. She needs not exactly affection﻿—she would almost resent that﻿—but intelligent interest and care. In return for this she will gradually learn to serve and serve loyally. Frankly, Mrs. Vanderpool, I would not have chosen you for this task of human education. Indeed, you would have been my last thought﻿—you seem to me﻿—I speak plainly﻿—a worldly woman. Yet, perhaps﻿—who can tell?﻿—God has especially set you to this task. At any rate, I have little choice. I am at my wits’ end. Elspeth, the mother of this child, is not long dead; and here is the girl, beautiful, unprotected; and here am I, almost helpless. She is in debt to the Cresswells, and they are pressing the claim to her service. Take her if you can get her﻿—it is, I fear, her only chance. Mind you﻿—if you can persuade her; and that may be impossible.”
@@ -5193,7 +5194,7 @@ The older woman drew her down tenderly.
 年长的女人温柔地把她按躺下。
 「不，佐拉，」她说，「有一样东西你比要他更想要，而且是你能够得到的！」
 「什么？」姑娘惊奇地问。
-「他的敬重，」莎拉·史密斯说，「而我，知道那条路。」
+「他的敬重，」萨拉·史密斯说，「而我，知道那条路。」
 
 ## XXI The Marriage Morning / XXI 新婚之晨
 
@@ -5255,7 +5256,7 @@ Mrs. Vanderpool smiled. “Oh, I meant great active cities and buildings, myriad
 
 ===Chinese===
 「那见世面还有什么用？」
-「咦，人总得活嘛；那为什么不快快活活的呢？」范德普尔太太答道，觉得有趣、又觉无措，一时间反倒从她那长年的倦怠里被撅了起来。
+「咦，人总得活嘛；那为什么不快快活活的呢？」范德普尔太太答道，觉得有趣、又觉无措，一时间反倒从她那长年的倦怠里被激了起来。
 「你快活吗？」佐拉反诘，把她从头到脚细细打量了一番，从丝袜到园艺帽。范德普尔太太收起了那点小小的嘲弄，硬着头皮直面这个场面。
 「不，」她简单地答。她的眼神一下子老而倦了。
 
@@ -5299,7 +5300,7 @@ Next morning Zora came easily into Mrs. Vanderpool’s life. There was little sh
 With this verdict, the house agreed. The servants waited on “Miss Zora” gladly; the men scarcely saw her, and the ladies ran to her for help in all sorts. Harry Cresswell looked upon this transformation with an amused smile, but the Colonel saw in it simply evidence of dangerous obstinacy in a black girl who hitherto had refused to work.
 
 ===Chinese===
-全家都附和这个判语。仆人们乐意为『佐拉小姐』效劳；男人们几乎看不见她，太太小姐们却大事小事都跑去找她帮忙。哈里·克雷斯韦尔带着好笑的微笑看着这场转变，上校却只把它看作一个黑人姑娘危险而执拗的明证——这姑娘从前可是一直不肯干活的。
+全家都附和这个判语。仆人们乐意为「佐拉小姐」效劳；男人们几乎看不见她，太太小姐们却大事小事都跑去找她帮忙。哈里·克雷斯韦尔带着好笑的微笑看着这场转变，上校却只把它看作一个黑人姑娘危险而执拗的明证——这姑娘从前可是一直不肯干活的。
 
 ===Original===
 Zora had been in the house but a week when a large express package was received from John Taylor. Its unwrapping brought a cry of pleasure from the ladies. There lay a bolt of silken-like cambric of wondrous fineness and lustre, marked: “For the wedding-dress.” The explanation accompanied the package, that Mary Taylor had a similar piece in the North.
@@ -5312,7 +5313,8 @@ Helen and Harry said nothing of the cablegram to the Paris tailor, and Helen too
 “A Cresswell married in cotton!” Helen was almost in tears lest the Paris gown be delayed, and sure enough a cablegram came at last saying that there was little likelihood of the gown being ready by Easter. It would be shipped at the earliest convenience, but it could hardly catch the necessary boat. Helen had a good cry, and then came a wild rush to get John Taylor’s cloth ready. Still, Helen was querulous. She decided that silk embroidery must embellish the skirt. The dressmaker was in despair.
 
 ===Chinese===
-海伦和哈里对给巴黎裁缝打电报一事只字不提，海伦也迟迟不动手让人拿这细布做嫁衣，连婚礼请帖都发出去了也不做。『一个克雷斯韦尔家的人，竟穿着棉布成婚！』海伦差点急出眼泪，生怕巴黎那件嫁衣耽误了。果不其然，一封电报终于来了，说复活节前赶出嫁衣的希望渺茫。会尽早寄出，但怕是赶不上必要的船了。海伦好好哭了一场，于是又一阵风似的张罗起把约翰·泰勒那匹布赶制出来。可海伦还是满腹牢骚。她认定裙子上一定得加丝绣点缀。裁缝愁得要命。
+海伦和哈里对给巴黎裁缝打电报一事只字不提，海伦也迟迟不动手让人拿这细布做嫁衣，连婚礼请帖都发出去了也不做。
+「一个克雷斯韦尔家的人，竟穿着棉布成婚！」海伦差点急出眼泪，生怕巴黎那件嫁衣耽误了。果不其然，一封电报终于来了，说复活节前赶出嫁衣的希望渺茫。会尽早寄出，但怕是赶不上必要的船了。海伦好好哭了一场，于是又一阵风似的张罗起把约翰·泰勒那匹布赶制出来。可海伦还是满腹牢骚。她认定裙子上一定得加丝绣点缀。裁缝愁得要命。
 
 ===Original===
 “I haven’t a single spare worker,” she declared.
@@ -5350,7 +5352,7 @@ All this she soon forgot under the cadence of Harry Cresswell’s pleasant voice
 
 ===Chinese===
 玛丽回到这些旧地，心情复杂。尤其让她吃惊的是，看见佐拉竟成了这宅子的一员，而且显然颇受宠。这勾起了她几分旧日的不安与疑心。
-这一切，她很快就在哈里·克雷斯韦尔那悦耳的声调里、在他那爱抚般触着她的手臂间，忘了个干净。他似乎比从前更英俊了；他确实如此，因为睡眠、节制和一个女人的求欢，给他的大理石脸庞添了一丝血色，抚平了眼下的浮肿，也给了他更出众的气度和一只更稳的手。玛丽·泰勒很快活。她哥哥也快活，只是快活得不一样；他在赚钱；他在盘算着赚更多，而且他怀里有一样东西，他觉得格外金贵、格外值钱，正在那里抚弄。
+这一切，她很快就在哈里·克雷斯韦尔那悦耳的声调里、在他那爱抚般触着她的手臂间，忘了个干净。他似乎比从前更英俊了；他确实如此，因为睡眠、节制和向一位女子的求爱，给他的大理石脸庞添了一丝血色，抚平了眼下的浮肿，也给了他更出众的气度和一只更稳的手。玛丽·泰勒很快活。她哥哥也快活，只是快活得不一样；他在赚钱；他在盘算着赚更多，而且他怀里有一样东西，他觉得格外金贵、格外值钱，正在那里抚弄。
 
 ===Original===
 Taylor eagerly inquired after the cloth, and followed the ladies to Zora’s room, adjoining Mrs. Vanderpool’s, to see it. It lay uncut and shimmering, covered with dim silken tracery of a delicacy and beauty which brought an exclamation to all lips.
@@ -5548,13 +5550,13 @@ He turned and started. It was the lady next to him, and she was colored! Not ext
 Bles was glad to hear her say “us.”
 
 ===Chinese===
-「是——是的，女士，」他结结巴巴地说，猛然意识到这位女士这是第二次问他认不认识史密斯参议员了。「是这样的，女士，」——他干嘛要说『女士』，像个孩子或仆人似的？——「我认识他妹妹，还带着一封给他的信。」
+「是——是的，女士，」他结结巴巴地说，猛然意识到这位女士这是第二次问他认不认识史密斯参议员了。「是这样的，女士，」——他干嘛要说「女士」，像个孩子或仆人似的？——「我认识他妹妹，还带着一封给他的信。」
 「你住在华盛顿吗？」她问。
 「不——可我想住。我一直想谋个文书的差事，到现在还没成。这正是我要见史密斯参议员的事。」
 「你考过文官考试了吗？」
 「考了。财政部文书的考试我考了九十三分。」
 「还没被录用？我明白了——那边对我们不太待见。」
-布莱斯听她说『我们』，心里一喜。
+布莱斯听她说「我们」，心里一喜。
 
 ===Original===
 She continued after a pause:
@@ -5568,7 +5570,7 @@ The secretary hesitated a little when the two started in, but Miss Wynn’s air 
 停了停，她又接着说：
 「我能冒昧请你帮个忙吗？」
 「当然，」他应道。
-「我姓怀恩，」她稍稍压低了声音，向他倾了倾身。「我前面排着好多人，可我赶着回学校；然而我非见参议员不可——我能不能跟你一道进去？我想，在考试这件事上我也许能帮上忙，再者，说不定我也能为自己说上一句话的机会。」
+「我姓怀恩，」她稍稍压低了声音，向他倾了倾身。「我前面排着好多人，可我赶着回学校；然而我非见参议员不可——我能不能跟你一道进去？我想，在考试这件事上我也许能帮上忙，再者，说不定我也能顺带为自己说上一句话。」
 「你能来我很高兴，」布莱斯热诚地说。
 两人要一起进去时，秘书有些迟疑，可怀恩小姐的神态是那样从容笃定，他便让步了。
 
@@ -5736,8 +5738,8 @@ He tried to shake off this feeling but it clung, and at last in sheer desperatio
 “Well, of all things, Bles﻿—er﻿—ah﻿—Mr. Alwyn! Thought you were hoeing cotton.”
 
 ===Chinese===
-他设法甩掉这种感觉，可它粘着不走，末了他纯然出于绝望，答应某个晚上跟一个同僚文书出去走走——那人颇以自己认识的『人物』自夸。他很快就厌倦了这伙陌生人，正转身要回家，却在门口撞见一个新到的人。
-「哎呀，你好，萨姆！萨姆·斯蒂林斯！」他欢喜地叫起来，随即握住了一个大约三十岁、身材瘦削、衣着讲究的男人的手，那人一张黄皮肤的脸，鬈发，一双游移不定的眼睛。
+他设法甩掉这种感觉，可它粘着不走，末了他纯然出于绝望，答应某个晚上跟一个同僚文书出去走走——那人颇以自己认识的「人物」自夸。他很快就厌倦了这伙陌生人，正转身要回家，却在门口撞见一个新到的人。
+「哎呀，你好，山姆！山姆·斯蒂林斯！」他欢喜地叫起来，随即握住了一个大约三十岁、身材瘦削、衣着讲究的男人的手，那人一张黄皮肤的脸，鬈发，一双游移不定的眼睛。
 「嘿，真没想到，布莱斯——呃——啊——阿尔文先生！我还以为你在棉花地里锄草呢。」
 
 ===Original===
@@ -5757,7 +5759,7 @@ Abruptly Sam hooked his arm into Alwyn’s and pulled him with him down the stre
 “You’ll find the best people there,” he said; “the aristocracy. The Treble Clef gives a concert, and everybody that’s anybody will be there.”
 
 ===Chinese===
-萨姆猛地勾住阿尔文的胳膊，拉着他顺街走去。斯蒂林斯是某一种典型。从奴性与仆役的差使里往上爬，他正挣扎着攀向金钱和权力。他精明，为了赢肯屈尊做任何事。就连偏见带来的那些轻慢和屈辱，他也拿来为己所用。等他打听到阿尔文拜访史密斯参议事的种种细节，以及受到的殷勤接待，他便断定最好跟这个年轻人保持来往，于是当即邀请布莱斯明晚陪他去第十五街长老会教堂。
+山姆猛地勾住阿尔文的胳膊，拉着他顺街走去。斯蒂林斯是某一种典型。从奴性与仆役的差使里往上爬，他正挣扎着攀向金钱和权力。他精明，为了赢肯屈尊做任何事。就连偏见带来的那些轻慢和屈辱，他也拿来为己所用。等他打听到阿尔文拜访史密斯参议员的种种细节，以及受到的殷勤接待，他便断定最好跟这个年轻人保持来往，于是当即邀请布莱斯明晚陪他去第十五街长老会教堂。
 「你在那儿能见到最好的人家，」他说；「上流社会。高音谱号俱乐部办音乐会，有头有脸的人都会到。」
 
 ===Original===
@@ -5820,7 +5822,7 @@ Miss Wynn placed her hand lightly on Bles’s arm, and for a moment he paused. A
 “I did not know the world was so large,” remarked Zora as she and Mrs. Vanderpool flew east and northward on the New York-New Orleans limited. For a long time the girl had given herself up to the sheer delight of motion. Gazing from the window, she compared the lands she passed with the lands she knew: noting the formation of the cotton; the kind and growth of the trees; the state of the roads. Then the comparisons became infinite, endless; the world stretched on and on until it seemed mere distance, and she suddenly realized how vast a thing it was and spoke.
 
 ===Chinese===
-「我不知道这世界竟这么大，」佐拉说——她和范德普尔太太正坐在纽约—新奥尔兰快车上，向东、向北飞驰。有很长一段时间，姑娘都沉浸在运动本身纯粹的快乐里。她从车窗向外望，把她经过的那些土地与她熟悉的土地相比：留意棉花的种法、树木的种类和长势、道路的样子。后来这些比较变得无穷无尽、没完没了；世界一路伸展、一路伸展，直到它似乎只剩下距离本身，她这才猛然意识到这是何等浩大的一样东西，于是开了口。
+「我不知道这世界竟这么大，」佐拉说——她和范德普尔太太正坐在纽约—新奥尔良快车上，向东、向北飞驰。有很长一段时间，姑娘都沉浸在运动本身纯粹的快乐里。她从车窗向外望，把她经过的那些土地与她熟悉的土地相比：留意棉花的种法、树木的种类和长势、道路的样子。后来这些比较变得无穷无尽、没完没了；世界一路伸展、一路伸展，直到它似乎只剩下距离本身，她这才猛然意识到这是何等浩大的一样东西，于是开了口。
 
 ===Original===
 Mrs. Vanderpool was amused. “It’s much smaller than one would think,” she responded.
@@ -5828,7 +5830,7 @@ When they came to Atlanta Zora stared and wrinkled her brows. It was her first l
 
 ===Chinese===
 范德普尔太太觉得有趣。「它比人想象的要小得多，」她答道。
-到了亚特兰大，佐拉瞪大了眼，皱起了眉。这是她见过的头一座大城市。别的镇子不过是图姆斯维尔的翻版；多在数量上稀奇，不在种类上稀奇；可这一座不同，她闹不明白。它显得既无道理又不合理，可偏偏又是一种奇异的『无道理』，弄得她连该怎样发问都无从下手。车子一路前行，夜带着梦降下来，她一路都很肃穆。
+到了亚特兰大，佐拉瞪大了眼，皱起了眉。这是她见过的头一座大城市。别的镇子不过是图姆斯维尔的翻版；多在数量上稀奇，不在种类上稀奇；可这一座不同，她闹不明白。它显得既无道理又不合理，可偏偏又是一种奇异的「无道理」，弄得她连该怎样发问都无从下手。车子一路前行，夜带着梦降下来，她一路都很肃穆。
 
 ===Original===
 She awoke in Washington to new fairylands and wonders; the endless going and coming of men; great piles that challenged heaven, and homes crowded on homes till one could not believe that they were full of living things. They rolled by Baltimore and Philadelphia, and she talked of everyday matters: of the sky which alone stood steadfast amid whirling change; of bits of empty earth that shook themselves here and there loose from their burden of men, and lay naked in the cold shining sunlight.
@@ -5907,7 +5909,7 @@ Zora gathered up the clothes and things and shaded the windows, glancing the whi
 ===Chinese===
 佐拉收拾起衣物什物，放下窗帘遮光，一面低头瞥着下面的街。
 「人人都在走啊、走啊，」她低语。「也不知道去哪儿。他们就从来到不了吗？」
-「到的人很少，」范德普尔太太说。佐拉轻轻俯下身，用她凉爽柔软的手拂过自己的额头。
+「到的人很少，」范德普尔太太说。佐拉轻轻俯下身，用她凉爽柔软的手拂过太太的额头。
 「那他们为什么还要走？」
 「也许是寻找的乐趣吧。」
 「不，」佐拉一边悄无声息地走出房间、关上门，一边说；「不，他们是在找一样他们丢了的东西。说不定，他们也在找那条路呢，」想到这里，泪水模糊了她的眼睛。
@@ -5916,7 +5918,7 @@ Zora gathered up the clothes and things and shaded the windows, glancing the whi
 Mrs. Vanderpool lay in the quiet darkened room with a puzzled smile on her lips. A month ago she had not dreamed that human interest in anybody would take so strong a hold upon her as her liking for Zora had done. She was a woman of unusual personal charm, but her own interest and affections were seldom stirred. Had she been compelled to earn a living she would have made a successful teacher or manipulator of men. As it was, she viewed the human scene with detached and cynical interest. She had no children, few near relations, a husband who went his way and still was a gentleman.
 
 ===Chinese===
-范德普尔太太躺在安静的、拉上窗帘的昏暗房间里，唇边带着一丝困惑的笑。一个月前，她做梦也没想到，对什么人的『人之兴趣』竟能像她对佐拉的喜欢这样，牢牢地攫住她。她是个魅力出众的女人，可她自己的兴致和情意很少被触动。倘若她不得不自食其力，她本可以做一个成功的教师，或者一个善弄人心的高手。如今这般，她只用一种超然的、玩世不恭的兴趣打量着人世。她没有孩子，没什么近亲，一个丈夫走自己的路，倒仍是个绅士。
+范德普尔太太躺在安静的、拉上窗帘的昏暗房间里，唇边带着一丝困惑的笑。一个月前，她做梦也没想到，对什么人的「人之兴趣」竟能像她对佐拉的喜欢这样，牢牢地攫住她。她是个魅力出众的女人，可她自己的兴致和情意很少被触动。倘若她不得不自食其力，她本可以做一个成功的教师，或者一个善弄人心的高手。如今这般，她只用一种超然的、玩世不恭的兴趣打量着人世。她没有孩子，没什么近亲，一个丈夫走自己的路，倒仍是个绅士。
 
 ===Original===
 Essentially Mrs. Vanderpool was unmoral. She held the code of her social set with sportsmanlike honor; but even beyond this she stooped to no intrigue, because none interested her. She had all the elements of power save the motive for doing anything in particular. For the first time, perhaps, Zora gave her life a peculiar human interest. She did not love the girl, but she was intensely interested in her; some of the interest was selfish, for Zora was going to be a perfect maid. The girl’s language came to be more and more like Mrs. Vanderpool’s; her dress and taste in adornment had been Mrs. Vanderpool’s first care, and it led to a curious training in art and sense of beauty until the lady now and then found herself learner before the quick suggestiveness of Zora’s mind.
@@ -6042,7 +6044,7 @@ After he had gone she walked slowly to Zora’s room and opened the door. For a 
 Hour after hour, day after day, she lay buried, deaf and dumb to all else. Her heart cried, up on the World’s four corners of the Way, and to it came the Vision Splendid. She gossiped with old Herodotus across the earth to the black and blameless Ethiopians; she saw the sculptured glories of Phidias marbled amid the splendor of the swamp; she listened to Demosthenes and walked the Appian Way with Cornelia﻿—while all New York streamed beneath her window.
 
 ===Chinese===
-一时又一时，一日又一日，她埋首其中，对其他一切又聋又哑。她的心喊出了声，立在这世界之『路』的四角之上，于是那辉煌的异象便降临了。她与年迈的希罗多德隔着大地闲谈，一直谈到大地上那些黑色的、清白无辜的埃塞俄比亚人；她看见菲狄亚斯雕刻的荣光，如大理石般矗立在沼泽的辉煌之中；她聆听德摩斯梯尼，与科涅莉娅一同走过阿庇亚大道——而整个纽约，都在她窗下奔流。
+一时又一时，一日又一日，她埋首其中，对其他一切又聋又哑。她的心喊出了声，立在这世界之「路」的四角之上，于是那辉煌的异象便降临了。她与年迈的希罗多德隔着大地闲谈，一直谈到大地上那些黑色的、清白无辜的埃塞俄比亚人；她看见菲狄亚斯雕刻的荣光，如大理石般矗立在沼泽的辉煌之中；她聆听德摩斯梯尼，与科涅莉娅一同走过阿庇亚大道——而整个纽约，都在她窗下奔流。
 
 ===Original===
 She saw the drunken Goths reel upon Rome and heard the careless Negroes yodle as they galloped to Toomsville. Paris, she knew﻿—wonderful, haunting Paris: the Paris of Clovis, and St. Louis; of Louis the Great, and Napoleon III; of Balzac, and her own Dumas. She tasted the mud and comfort of thick old London, and the while wept with Jeremiah and sang with Deborah, Semiramis, and Atala. Mary of Scotland and Joan of Arc held her dark hands in theirs, and Kings lifted up their sceptres.
@@ -6066,7 +6068,7 @@ Mrs. Vanderpool watched her a while.
 Miss Caroline Wynn of Washington had little faith in the world and its people. Nor was this wholly her fault. The world had dealt cruelly with the young dreams and youthful ambitions of the girl; partly with its usual heartlessness, partly with that cynical and deadening reserve fund which it has today for its darker peoples. The girl had bitterly resented her experiences at first: she was brilliant and well-trained; she had a real talent for sculpture, and had studied considerably; she was sprung from at least three generations of respectable mulattoes, who had left a little competence which yielded her three or four hundred dollars a year. Furthermore, while not precisely pretty, she was good-looking and interesting, and she had acquired the marks and insignia of good breeding. Perhaps she wore her manners just a trifle consciously; perhaps she was a little morbid that she would fail of recognition as a lady. Nor was this unnatural: her brown skin invited a different assumption. Despite this almost unconscious mental aggressiveness, she was unusually presentable and always well-groomed and pleasant of speech. Yet she found nearly all careers closed to her. At first it seemed accidental, the luck of life. Then she attributed it to her sex; but at last she was sure that, beyond chance and womanhood, it was the color-line that was hemming her in. Once convinced of this, she let her imagination play and saw the line even where it did not exist.
 
 ===Chinese===
-华盛顿的卡罗琳·怀恩小姐，对这世界和世上的人没多少信心。这也不全是她的错。这世界对这姑娘年轻的梦和年少抱负下手够狠的；一半用的是它惯常的那副无情，一半用的是它今日为它那些肤色较深的子民备下的、那套愤世而麻木的储备金。姑娘起初对自己的遭遇愤愤不平：她聪颖，训练有素；她颇有雕塑的天分，下过不少功夫钻研；她出身于至少三代体面的穆拉托（mulatto，黑白混血）人家，留下一点薄产，每年能给她三四百元的进项。再者，她虽算不上标致，却好看、耐人寻味，并且已得了良好教养的种种印记和徽章。也许她穿戴上那份仪态时，自觉的意味稍重了那么一分；也许她有些病态地担心，自己不能被认作一位淑女。这也并非不近情理：她那棕色皮肤，招来的本是另一种假定。纵有这近乎无意识的心性上的咄咄逼人，她却出奇地拿得出手，永远仪容整洁、谈吐宜人。然而她发现，几乎所有的人生出路都对她关着门。起初像是偶然，是运气的作弄。后来她归咎于自己的性别；可到末了，她确信，在机缘和身为女人之外，是那条肤色界线把她围了起来。一旦信定了这一点，她便任由想象驰骋，哪怕那界线并不存在，她也能看得见。
+华盛顿的卡罗琳·怀恩小姐，对这世界和世上的人没多少信心。这也不全是她的错。这世界对这姑娘年轻的梦和年少抱负下手够狠的；一半用的是它惯常的那副无情，一半用的是它今日为它那些肤色较深的子民备下的、那套愤世而麻木的储备金。姑娘起初对自己的遭遇愤愤不平：她聪颖，训练有素；她颇有雕塑的天分，下过不少功夫钻研；她出身于至少三代体面的穆拉托（黑白混血）人家，留下一点薄产，每年能给她三四百元的进项。再者，她虽算不上标致，却好看、耐人寻味，并且已得了良好教养的种种印记和徽章。也许她穿戴上那份仪态时，自觉的意味稍重了那么一分；也许她有些病态地担心，自己不能被认作一位淑女。这也并非不近情理：她那棕色皮肤，招来的本是另一种假定。纵有这近乎无意识的心性上的咄咄逼人，她却出奇地拿得出手，永远仪容整洁、谈吐宜人。然而她发现，几乎所有的人生出路都对她关着门。起初像是偶然，是运气的作弄。后来她归咎于自己的性别；可到末了，她确信，在机缘和身为女人之外，是那条肤色界线把她围了起来。一旦信定了这一点，她便任由想象驰骋，哪怕那界线并不存在，她也能看得见。
 
 ===Original===
 With her bit of property and brilliant parts she had had many suitors but they had been refused one after another for reasons she could hardly have explained. For years now Tom Teerswell had been her escort. Whether or not Caroline Wynn would ever marry him was a perennial subject of speculation among their friends and it usually ended in the verdict that she could not afford it﻿—that it was financially impossible.
@@ -6088,7 +6090,7 @@ Teerswell was furious and began to plot vengeance; but Miss Wynn was attracted b
 Next morning Miss Wynn rather repented her hasty invitation, but of course nothing could be done now. Nothing? Well, there was one thing; and she went to the telephone. A suggestion to Bles that he might profitably extend his acquaintance sent him to a certain tailor shop kept by a friend of hers; a word to the tailor guarded against the least suspicion of intrigue entering Bles’s head.
 
 ===Chinese===
-第二天早上，怀恩小姐对自己那仓促的邀请颇有几分悔意，可如今自然也无可挽回。无可挽回？嗯，倒还有一件事；她走到电话机旁。她向布莱斯提了个建议，说他不妨把交际面再铺得宽些，把他引到一家她朋友开的裁缝铺去；又对那裁缝交代了一句话，好防着布莱斯心里生出哪怕一丝『被做了手脚』的疑心。
+第二天早上，怀恩小姐对自己那仓促的邀请颇有几分悔意，可如今自然也无可挽回。无可挽回？嗯，倒还有一件事；她走到电话机旁。她向布莱斯提了个建议，说他不妨把交际面再铺得宽些，把他引到一家她朋友开的裁缝铺去；又对那裁缝交代了一句话，好防着布莱斯心里生出哪怕一丝「被做了手脚」的疑心。
 
 ===Original===
 It turned out quite as Miss Wynn had designed; Mr. Grey, the tailor, gave Bles some points on dressing, and made him, Southern fashion, a frock-coat for dress wear that set off his fine figure. On the night of the gathering at Miss Wynn’s Bles dressed with care, hesitating long over a necktie, but at last choosing one which he had recently purchased and which pleased him particularly. He was prompt to the minute and was consequently the first guest; but Miss Wynn’s greeting was so quietly cordial that his embarrassment soon fled. She looked him over at leisure and sighed at his tie; otherwise he was thoroughly presentable according to the strictest Washington standard.
@@ -6128,13 +6130,13 @@ The well-balanced Miss Wynn for a moment lost her aplomb, but only for a moment.
 The company now began to gather, and soon the double parlor held an assemblage of twenty-five or thirty persons. They formed a picturesque group: conventional but graceful in dress; animated in movement; full of good-natured laughter, but quite un-American in the beautiful modulation of their speaking tones; chiefly noticeable, however, to a stranger, in the vast variety of color in skin, which imparted to the throng a piquant and unusual interest. Every color was here; from the dark brown of Alwyn, who was customarily accounted black, to the pale pink-white of Miss Jones, who could “pass for white” when she would, and found her greatest difficulties when she was trying to “pass” for black. Midway between these two extremes lay the sallow pastor of the church, the creamy Miss Williams, the golden yellow of Mr. Teerswell, the golden brown of Miss Johnson, and the velvet brown of Mr. Grey. The guest themselves did not notice this; they were used to asking one’s color as one asks of height and weight; it was simply an extra dimension in their world whereby to classify men.
 
 ===Chinese===
-客人们陆续到齐，很快那间双连客厅里就聚了二三十位。他们构成一幅如画的群像：衣着合乎规矩却不失优雅；举止灵动；满是善意的笑声，可说话声那优美的抑扬顿挫，却又很不美国；不过对陌生人而言，最显眼的还是肤色的千差万别，这给这一群人添了一种别致而不寻常的意趣。各色肤色都在此：从阿尔文那种习惯上被算作『黑人』的深棕，到琼斯小姐那种浅粉白——她愿意时能『冒充白人』，而她最大的难处，倒出在她想『冒充』黑人的时候。在这两个极端之间，是那位脸色蜡黄的教堂牧师、奶油色的威廉斯小姐、金黄的蒂尔斯韦尔先生、金棕色的约翰逊小姐，以及天鹅绒般棕色的格雷先生。客人们自己并不在意这一点；他们惯于像问人的身高体重一样问人的肤色；这不过是他们世界里额外的一个维度，用来把人分门别类而已。
+客人们陆续到齐，很快那间双连客厅里就聚了二三十位。他们构成一幅如画的群像：衣着合乎规矩却不失优雅；举止灵动；满是善意的笑声，可说话声那优美的抑扬顿挫，却又很不美国；不过对陌生人而言，最显眼的还是肤色的千差万别，这给这一群人添了一种别致而不寻常的意趣。各色肤色都在此：从阿尔文那种习惯上被算作「黑人」的深棕，到琼斯小姐那种浅粉白——她愿意时能「冒充白人」，而她最大的难处，倒出在她想「冒充」黑人的时候。在这两个极端之间，是那位脸色蜡黄的教堂牧师、奶油色的威廉斯小姐、金黄的蒂尔斯韦尔先生、金棕色的约翰逊小姐，以及天鹅绒般棕色的格雷先生。客人们自己并不在意这一点；他们惯于像问人的身高体重一样问人的肤色；这不过是他们世界里额外的一个维度，用来把人分门别类而已。
 
 ===Original===
 Beyond this and their hair, there was little to distinguish them from a modern group of men and women. The speech was a softened English, purely and, on the whole, correctly spoken﻿—so much so that it seemed at first almost unfamiliar to Bles, and he experienced again the uncomfortable feeling of being among strangers. Then, too, he missed the loud but hearty good-nature of what he had always called “his people.” To be sure, a more experienced observer might have noted a lively, excitable tropical temperament set and cast in a cold Northern mould, and yet flashing fire now and then in a sudden anomalous out-bursting. But Bles missed this; he seemed to have slipped and lost his bearings, and the characteristics of his simple world were rolling curiously about. Here stood a black man with a white man’s voice, and yonder a white woman with a Negro’s musical cadences; and yet again, a brown girl with exactly Miss Cresswell’s air, and yonder, Miss Williams, with Zora’s wistful willfulness.
 
 ===Chinese===
-除开这一点和他们的头发，几乎没什么能把他们和一群时新的男女区分开来。他们说的是一种柔和的英语，说得纯正，大体上也正确——以至于起初布莱斯竟觉得几乎陌生，又一次体会到那种身处陌生人之间的不自在。再者，他也想念他一向称作『自己人』的那份虽粗声大嗓却热乎乎的好脾气。诚然，一个更有阅历的观察者，也许能看出一种活泼易热的热带性子，被浇铸进一副冷峻的北方模子里，却又时不时地，在某个突兀的反常爆发里闪出火光。可布莱斯没看出这些；他像是脚下一滑，失了方向，他那简单世界里的种种特征，正在古怪地滚来滚去。这边站着一个黑人，却有一副白人的嗓音；那边一个白人女子，却带着黑人的乐感抑扬；再者，一个棕色皮肤的姑娘，举止活脱脱是克雷斯韦尔小姐的派头，而那边，威廉斯小姐，带着佐拉那种怅惘的任性。
+除开这一点和他们的头发，几乎没什么能把他们和一群时新的男女区分开来。他们说的是一种柔和的英语，说得纯正，大体上也正确——以至于起初布莱斯竟觉得几乎陌生，又一次体会到那种身处陌生人之间的不自在。再者，他也想念他一向称作「自己人」的那份虽粗声大嗓却热乎乎的好脾气。诚然，一个更有阅历的观察者，也许能看出一种活泼易热的热带性子，被浇铸进一副冷峻的北方模子里，却又时不时地，在某个突兀的反常爆发里闪出火光。可布莱斯没看出这些；他像是脚下一滑，失了方向，他那简单世界里的种种特征，正在古怪地滚来滚去。这边站着一个黑人，却有一副白人的嗓音；那边一个白人女子，却带着黑人的乐感抑扬；再者，一个棕色皮肤的姑娘，举止活脱脱是克雷斯韦尔小姐的派头，而那边，威廉斯小姐，带着佐拉那种怅惘的任性。
 
 ===Original===
 Bles was bewildered and silent, and his great undying sorrow sank on his heart with sickening hopeless weight. His hands got in the way and he found no natural nook in all those wide and tastefully furnished rooms. Once he discovered himself standing by a marble statue of a nude woman, and he edged away; then he stumbled over a rug and saved himself only to step on Miss Jones’s silken train. Miss Jones’s smile of pardon was wintry. When he did approach a group and listen, they seemed speaking of things foreign to him﻿—usually of people he did not know, their homes, their doings, their daughters and their fathers. They seemed to know people intimately who lived far away.
@@ -6159,7 +6161,7 @@ Apparently they were not discussing or caring about “the Problem.” He grew d
 
 ===Chinese===
 布莱斯走开了。他失望。他一肚子话要说，一肚子要紧事要议；他恨不得拦住这些人，喊：「喂！早晨的战况如何？黑人权利的那场大战打得怎么样了？我是大军的信使，来见你们这些守在山头上的。」
-显然他们既不议论，也不关心『那个问题』。他越来越反感，正朝门口蹭去，迎面撞见女主人。
+显然他们既不议论，也不关心「那个问题」。他越来越反感，正朝门口蹭去，迎面撞见女主人。
 「一切都还好吗，阿尔文先生？」她轻快地问。
 「不，我并不尽兴，」布莱斯实话实说。
 「妙极了！那是为什么？」
@@ -6174,7 +6176,7 @@ He looked incredulous.
 
 ===Chinese===
 他热切地望着她。
-「有那么多事可以谈，」他说；「正经的事；要紧的事。我——我想，当我们的人——」他犹豫了。我们的？——『我们的』说得对吗？可他还是接下去：「当我们的人聚在一起，我们该谈谈我们的处境，该做些什么，还有——」
+「有那么多事可以谈，」他说；「正经的事；要紧的事。我——我想，当我们的人——」他犹豫了。我们的？——「我们的」说得对吗？可他还是接下去：「当我们的人聚在一起，我们该谈谈我们的处境，该做些什么，还有——」
 怀恩小姐仍是微笑。
 「我们一直都在谈这个，」她说。
 他将信将疑。
@@ -6260,7 +6262,7 @@ The discussion thus begun at Miss Wynn’s did not end there. It was on the eve 
 “A debating club﻿—oldest in the city; the best people all attend.”
 
 ===Chinese===
-在怀恩小姐家这么起的这场议论，并没有就此打住。正值两大党的全国代表大会前夕，第二天晚上，萨姆·斯蒂林斯便来蹭这个核心圈子的一些余唾——阿尔文被那么莫名其妙地拽进了这圈子，而斯蒂林斯尽管使尽浑身解数，仍徘徊在圈外，似乎命定要徘徊下去。但斯蒂林斯在那副恭顺的外表下，是个耐心而坚决的人，他在布莱斯身上看到了一块垫脚石。于是他开始时不时到布莱斯住处串门，今晚则邀他去伯特利文学会。
+在怀恩小姐家这么起的这场议论，并没有就此打住。正值两大党的全国代表大会前夕，第二天晚上，山姆·斯蒂林斯便来蹭这个核心圈子的一些余唾——阿尔文被那么莫名其妙地拽进了这圈子，而斯蒂林斯尽管使尽浑身解数，仍徘徊在圈外，似乎命定要徘徊下去。但斯蒂林斯在那副恭顺的外表下，是个耐心而坚决的人，他在布莱斯身上看到了一块垫脚石。于是他开始时不时到布莱斯住处串门，今晚则邀他去伯特利文学会。
 「那是什么？」布莱斯问。
 「一个辩论俱乐部——城里最老的；最好的人家都去。」
 
@@ -6272,7 +6274,7 @@ When they arrived, the basement of the great church was filling with a throng of
 ===Chinese===
 布莱斯犹豫了。他原本已半打定主意，这会儿正是去拜访怀恩小姐的当口。他跟斯蒂林斯这么说了，也把那晚的聚会和那场讨论讲给他听。
 「嘿，那正是今晚的辩题，」斯蒂林斯断言，「怀恩小姐准到。你回头再访也不迟。说不定，你去拜访时，不介意带上我。」阿尔文伸手去拿帽子。
-他们到时，那大教堂的地下室正挤满了男男女女。不一会儿，会里的干事和今晚的主讲人到了。主席是个棕色皮肤的女人，说话从容得体，介绍了主讲人。那人又高又瘦，一张刀削脸，是个黑人，刮净了胡须，衣着讲究，本行是律师。他的讲题是『民主党与黑人』。他的论证冷静、推理缜密、颇有说服力。他显然在试探听众的同情，而听众虽不狂热，却渐渐被他暖热，他无疑正强烈地打动着他们。
+他们到时，那大教堂的地下室正挤满了男男女女。不一会儿，会里的干事和今晚的主讲人到了。主席是个棕色皮肤的女人，说话从容得体，介绍了主讲人。那人又高又瘦，一张刀削脸，是个黑人，刮净了胡须，衣着讲究，本行是律师。他的讲题是「民主党与黑人」。他的论证冷静、推理缜密、颇有说服力。他显然在试探听众的同情，而听众虽不狂热，却渐渐被他暖热，他无疑正强烈地打动着他们。
 
 ===Original===
 Bles was thinking. He sat in the back of the hall, tense, alert, nervous. As the speaker progressed a white man came in and sat down beside him. He was spectacled, with bushy eyebrows and a sleepy look. But he did not sleep. He was very observant.
@@ -6282,7 +6284,7 @@ Bles forgot the man. He was almost crouching for a spring, and no sooner had the
 ===Chinese===
 布莱斯在思索。他坐在大厅后排，绷紧、警觉、紧张。主讲人讲着讲着，一个白人走了进来，在他身边坐下。那人戴着眼镜，眉毛浓密，一副瞌睡相。可他并不睡。他眼观六路。
 「谁在讲？」他问布莱斯，布莱斯告诉了他。接着他又打听另外一两个人。布莱斯答不上来，斯蒂林斯却答得上来，也确实答了。斯蒂林斯似乎乐意在他身上花不少工夫。
-布莱斯把这人忘了。他几乎蜷起身子准备一跃，主讲人那段呼吁投票时的独立与理性的精彩感叹话音刚落、屁股刚沾椅，布莱斯便霍然起身，大步走上前去。他身形威严，嗓音深沉而悦耳，那份恳切一目了然得可怕。他几乎没等略带惊讶的主席出声示意，便径直开了口。
+布莱斯把这人忘了。他几乎蜷起身子准备一跃，主讲人那段呼吁投票时的独立与理性的精彩感叹话音刚落、刚一落座，布莱斯便霍然起身，大步走上前去。他身形威严，嗓音深沉而悦耳，那份恳切一目了然得可怕。他几乎没等略带惊讶的主席出声示意，便径直开了口。
 
 ===Original===
 “I am from Alabama,” he began earnestly, “and I know the Democratic Party.” Then he told of government and conditions in the Black Belt, of the lying, oppression, and helplessness of the sodden black masses; then, turning, he reminded them of the history of slavery. Finally, he pointed to Lincoln’s picture and to Sumner’s and mentioned other white friends.
@@ -6360,7 +6362,7 @@ Bles arose to his feet.
 「听着，」她略带尖锐地打断。「从前有个年轻的棕色皮肤姑娘，对白人有无限的信任，到一个法官的办公室去求一份她本该得到的任命。那里没有旁人。那位慈祥的老法官，一脸圣徒相、一头白发，提议她宽衣，把下午的时光打发在他那儿。」
 布莱斯站了起来。
 「你——你怎么做的？」他问。
-「坐下——乖。」我说：『「法官，两点钟有位朋友在等我，』那时才一点半，『我是不是最好先去打个电话？」』
+「坐下——乖。我说：『法官，两点钟有位朋友在等我，』那时才一点半，『我是不是最好先去打个电话？』」
 
 ===Original===
 “‘Step right into the booth,’ said the Judge, quite indulgently.” Miss Wynn leaned back, and Bles felt his heart sinking; but he said nothing. “And then,” she continued, “I telephoned the Judge’s wife that he was anxious to see her on a matter of urgent business; namely, my appointment.” She gazed reflectively out of the window. “You should have seen his face when I told him,” she concluded. “I was appointed.”
@@ -6407,7 +6409,7 @@ Mr. Easterly sat in Mrs. Vanderpool’s apartments in the New Willard, Washingto
 ===Chinese===
 伊斯特利先生坐在华盛顿新威拉德饭店范德普尔太太的寓所里喝茶。女主人正相当漫不经心地说：
 「你信不信，范德普尔先生居然对当驻法国大使这个念头，生出了一种说不清的喜爱？」
-「哎呀呀！」伊斯特利先生温温和和地叫了一声，毫不客气地大拿糕点。「我真盼望这事能成，不过——」
+「哎呀呀！」伊斯特利先生温温和和地叫了一声，毫不客气地大把地拿糕点。「我真盼望这事能成，不过——」
 「难处在哪里？」范德普尔太太打断他。
 
 ===Original===
@@ -6488,7 +6490,7 @@ The man went out, and the Senator turned to his desk, then paused and smiled. On
 
 ===Chinese===
 「我要你去摸一摸黑人的政治动向，」参议员吩咐，「把你所能弄到的资料都给我拿来。说实在的，我是一头雾水。我完全不懂今天的黑人；他叫我困惑；他对不上我任何一个框框，而我疑心，我也对不上他的。你看看能打听到什么。」
-那人出去了，参议员转向书桌，又顿住，笑了笑。前不久的一天，他曾遇见一个有色人种，恰恰集中体现了他对黑人的那种困惑；她是位淑女，可她是黑人——准确说，是棕色皮肤；她受过教育，甚至颇有教养，可她教的是黑人；她沉静、精明、机敏、有手腕——总之，具备『黑人』据说不该有的一切特质；然而她却是个『黑人』。她曾给他提供过宝贵的情报，那情报是他旁处怎么也打听不到的，而事后证明千真万确。这一回，倘若他请卡罗琳·怀恩来帮忙呢？肯定不会坏事，说不定还能选出一个共和党总统。他亲笔写了一封短信，发出去。
+那人出去了，参议员转向书桌，又顿住，笑了笑。前不久的一天，他曾遇见一个有色人种，恰恰集中体现了他对黑人的那种困惑；她是位淑女，可她是黑人——准确说，是棕色皮肤；她受过教育，甚至颇有教养，可她教的是黑人；她沉静、精明、机敏、有手腕——总之，具备「黑人」据说不该有的一切特质；然而她却是个「黑人」。她曾给他提供过宝贵的情报，那情报是他旁处怎么也打听不到的，而事后证明千真万确。这一回，倘若他请卡罗琳·怀恩来帮忙呢？肯定不会坏事，说不定还能选出一个共和党总统。他亲笔写了一封短信，发出去。
 
 ===Original===
 Miss Wynn read the letter after Alwyn’s departure with a distinct thrill which was something of a luxury for her. Evidently she was coming to her kingdom. The Republican boss was turning to her for confidential information.
@@ -6498,9 +6500,9 @@ She curled up on the ottoman and considered. The first part of the query did not
 
 ===Chinese===
 阿尔文走后，怀恩小姐读了这封信，心头掠过一阵明显的激动——这对她算是一种难得的享受。看来，她正走向她的王国。共和党的头号人物，正转而向她求取机密情报。
-『有色人种想要什么，这次竞选中谁最能影响他们？』
+「有色人种想要什么，这次竞选中谁最能影响他们？」
 她蜷在矮榻上琢磨起来。这问题的前半截难不倒她。
-『他们想要什么，都不会得到，』她断然说。
+「他们想要什么，都不会得到，」她断然说。
 
 ===Original===
 But as to the man or men who could influence them to believe that they were getting, or about to get, what they wanted﻿—there was a question. One by one she considered the men she knew, and, by a process of elimination, finally arrived at Bles Alwyn.
@@ -6580,7 +6582,7 @@ They summoned the young man. The chairman produced cigars.
 「我怕是不成，先生；我不是演说家。说实在的，那是我头一回公开演讲。」
 「那更好。你愿意试试吗？」
 「这个，愿意，先生；可我总不能丢了差事。」
-「我们会安排你停薪留职。」
+「我们会安排你请假。」
 
 ===Original===
 “Then I’ll try, sir.”
@@ -6640,7 +6642,7 @@ Large and larger crowds greeted him until he was the central figure in a half do
 Zora murmured an indistinct response. As already something of the beauty of the world had found question and answer in her soul, and as she began to realize how the world had waxed old in thought and stature, so now in their last days a sense of the power of men, as set over against the immensity and force of their surroundings, became real to her. She had begun to read of the lives and doing of those called great, and in her mind a plan was forming. She saw herself standing dim within the shadows, directing the growing power of a man: a man who would be great as the world counted greatness, rich, high in position, powerful﻿—wonderful because his face was black. He would never see her; never know how she worked and planned, save perhaps at last, in that supreme moment as she passed, her soul would cry to his, “Redeemed!” And he would understand.
 
 ===Chinese===
-佐拉含混地应了一声。正如这世界的一些美，早已在她灵魂里找到过疑问与回响，正如她开始领会这世界在思想和身量上是何等苍老，如今在这些苍老岁月的末了，一种『人的权能』之感——对着那浩瀚而有力的周遭——在她心里变得真切起来。她开始读那些所谓伟人的生平和行止，一个计划在她脑中成形。她看见自己朦胧地立在阴影里，指引着一个男人日益增长的权势：一个按世俗标准衡量堪称伟大的人，富有、位高、有权——而奇妙之处在于，他的脸是黑的。他永不会看见她；永不会知道她怎样操劳、怎样谋划，也许唯有最后，在她悄然离去的那至高一刻，她的灵魂会向他的灵魂呼喊一声：『救赎了！』而他便会懂。
+佐拉含混地应了一声。正如这世界的一些美，早已在她灵魂里找到过疑问与回响，正如她开始领会这世界在思想和身量上是何等苍老，如今在这些苍老岁月的末了，一种「人的权能」之感——对着那浩瀚而有力的周遭——在她心里变得真切起来。她开始读那些所谓伟人的生平和行止，一个计划在她脑中成形。她看见自己朦胧地立在阴影里，指引着一个男人日益增长的权势：一个按世俗标准衡量堪称伟大的人，富有、位高、有权——而奇妙之处在于，他的脸是黑的。他永不会看见她；永不会知道她怎样操劳、怎样谋划，也许唯有最后，在她悄然离去的那至高一刻，她的灵魂会向他的灵魂呼喊一声：「救赎了！」而他便会懂。
 
 ===Original===
 All this she was thinking and weaving; not clearly and definitely, but in great blurred clouds of thought of things as she said slowly:
@@ -6650,9 +6652,9 @@ Zora considered. “Negroes,” she said, “have been Registers of the Treasury
 
 ===Chinese===
 这一切她都在想、都在编织；不是清清楚楚、确确切切地，而是在一团团模糊巨大的思绪云雾里——她慢慢地说：
-『他该为此得一个了不得的位子。』
-『那当然，』范德普尔太太附和，随即好奇道：『什么位子？』
-佐拉想了想。『黑人嘛，』她说，『做过财政部注册司长，做过华盛顿的契约登记官，道格拉斯也做过联邦执法官；可我希望布莱斯——』她顿了顿，又重新开口。『这些对阿尔文先生而言都不够大；他该得一个重要到让黑人再也不会动叛党念头的职位。』
+「他该为此得一个了不得的位子。」
+「那当然，」范德普尔太太附和，随即好奇道：「什么位子？」
+佐拉想了想。「黑人嘛，」她说，「做过财政部注册司长，做过华盛顿的契约登记官，道格拉斯也做过联邦执法官；可我希望布莱斯——」她顿了顿，又重新开口。「这些对阿尔文先生而言都不够大；他该得一个重要到让黑人再也不会动叛党念头的职位。」
 
 ===Original===
 Mrs. Vanderpool took pains to repeat Zora’s words to Mr. Easterly. He considered the matter.
@@ -6661,8 +6663,8 @@ Mrs. Vanderpool smiled and leaned back in her carriage. She noted with considera
 
 ===Chinese===
 范德普尔太太特意把佐拉这番话转述给伊斯特利先生。他思量了一番。
-『在某种意义上，这是条好建议，』他承认；『不过还得顾及南方。我考虑考虑，去跟总统说一声。哦对了；我打算同时把法国那事提一提。』
-范德普尔太太笑了笑，在马车里向后一靠。她颇为有趣地注意到，人行道上有个年轻的有色人种女子正盯着她看：一个棕色皮肤、仪态得体、异常沉着的年轻女子。卡罗琳·怀恩之所以打量范德普尔太太，是因为方才她正与伊斯特利先生交谈，而伊斯特利先生是政界要人。就在那天早上，怀恩小姐给布莱斯·阿尔文发了电报。阿尔文抵达华盛顿时，晨报正宣扬着共和党大获全胜。他四处碰见的，都是新的恭敬和新的朋友；陌生人在街上熟络地跟他打招呼；萨姆·斯蒂林斯成了他的影子；等他去报到上班时，他的上司和同僚文书对他都格外热切。
+「在某种意义上，这是条好建议，」他承认；「不过还得顾及南方。我考虑考虑，去跟总统说一声。哦对了；我打算同时把法国那事提一提。」
+范德普尔太太笑了笑，在马车里向后一靠。她颇为有趣地注意到，人行道上有个年轻的有色人种女子正盯着她看：一个棕色皮肤、仪态得体、异常沉着的年轻女子。卡罗琳·怀恩之所以打量范德普尔太太，是因为方才她正与伊斯特利先生交谈，而伊斯特利先生是政界要人。就在那天早上，怀恩小姐给布莱斯·阿尔文发了电报。阿尔文抵达华盛顿时，晨报正宣扬着共和党大获全胜。他四处碰见的，都是新的恭敬和新的朋友；陌生人在街上熟络地跟他打招呼；山姆·斯蒂林斯成了他的影子；等他去报到上班时，他的上司和同僚文书对他都格外热切。
 
 ===Original===
 “Have you seen Senator Smith yet?” Miss Wynn asked after a few words of congratulation.
@@ -6671,9 +6673,9 @@ Mrs. Vanderpool smiled and leaned back in her carriage. She noted with considera
 It seemed to Bles an exceedingly silly thing to do﻿—calling on a busy man with no errand; but he went. He decided that he would just thank the Senator for his interest, and get out; or, if the Senator was busy, he would merely send in his card. Evidently the Senator was busy, for his waiting-room was full. Bles handed the card to the secretary with a word of apology, but the secretary detained him.
 
 ===Chinese===
-『你见过史密斯参议员了吗？』寒暄了几句祝贺之后，怀恩小姐问。
-『没有。见他做什么？』
-『做什么？』她答。『今天就去见他；别耽搁。我今晚八点在家。』
+「你见过史密斯参议员了吗？」寒暄了几句祝贺之后，怀恩小姐问。
+「没有。见他做什么？」
+「做什么？」她答。「今天就去见他；别耽搁。我今晚八点在家。」
 布莱斯觉得这事蠢透了——无缘无故去打扰一个忙人；可他还是去了。他打定主意，只谢谢参议员的关照就走；要是参议员忙，就只递张名片。参议员显然忙，因为候见室坐满了人。布莱斯把名片递给秘书，道了一声扰，秘书却留住了他。
 
 ===Original===
@@ -6684,11 +6686,11 @@ Senator Smith thoughtfully looked him over and drew out the letters.
 “Your friends, Mr. Alwyn,” he said, adjusting his glasses, “have a rather high opinion of you. Here now is Stillings, who helped on the campaign. He suggests an eighteen-hundred-dollar clerkship for you.” The Senator glanced up keenly and omitted to state what Stillings suggested for himself. Alwyn was visibly grateful as well as surprised.
 
 ===Chinese===
-『啊，阿尔文先生，』他和气地说；『见到你很高兴。参议员一定愿意见你，我知道。稍等片刻。』很快，布莱斯便握上了史密斯参议员的手。
-『好啦，阿尔文先生，』参议员热忱地说，『你交了货。』
-『谢谢您，先生。我尽力了。』
+「啊，阿尔文先生，」他和气地说；「见到你很高兴。参议员一定愿意见你，我知道。稍等片刻。」很快，布莱斯便握上了史密斯参议员的手。
+「好啦，阿尔文先生，」参议员热忱地说，「你交了货。」
+「谢谢您，先生。我尽力了。」
 史密斯参议员若有所思地打量他，抽出那几封信。
-『你的朋友们，阿尔文先生，』他正了正眼镜说，『对你的评价相当高。这儿是斯蒂林斯，竞选里也出过力。他建议给你一个一千八百元的文书职位。』参议员锐利地抬眼一瞥，没提斯蒂林斯为自己建议了什么。阿尔文既感激又惊讶，溢于言表。
+「你的朋友们，阿尔文先生，」他正了正眼镜说，「对你的评价相当高。这儿是斯蒂林斯，竞选里也出过力。他建议给你一个一千八百元的文书职位。」参议员锐利地抬眼一瞥，没提斯蒂林斯为自己建议了什么。阿尔文既感激又惊讶，溢于言表。
 
 ===Original===
 “I﻿—I hoped,” he began hesitatingly, “that perhaps I might get a promotion, but I had not thought of a first-class clerkship.”
@@ -6697,18 +6699,18 @@ Senator Smith thoughtfully looked him over and drew out the letters.
 “Of course, Senator,” Bles read, “we expect Mr. Alwyn to be the next Register of the Treasury.”
 
 ===Chinese===
-『我——我曾盼着，』他踌躇着开口，『也许能升一升，可没想过会是一等文书。』
-『嗯。』史密斯参议员往后一靠，扳着手指头，盯着阿尔文，直盯得热血涌上年轻人的脸颊。于是布莱斯坐直了身子，礼貌而坚定地回望。参议员移开目光，伸手去拿第二张便笺。
-『那么，你的朋友，怀恩小姐——』阿尔文一惊——『更有野心。』他把她的信递给年轻人，点出那几行字。
-『当然，参议员，』布莱斯读到，『我们期望阿尔文先生出任下一任财政部注册司长。』
+「我——我曾盼着，」他踌躇着开口，「也许能升一升，可没想过会是一等文书。」
+「嗯。」史密斯参议员往后一靠，搓着拇指，盯着阿尔文，直盯得热血涌上年轻人的脸颊。于是布莱斯坐直了身子，礼貌而坚定地回望。参议员移开目光，伸手去拿第二张便笺。
+「那么，你的朋友，怀恩小姐——」阿尔文一惊——「更有野心。」他把她的信递给年轻人，点出那几行字。
+「当然，参议员，」布莱斯读到，「我们期望阿尔文先生出任下一任财政部注册司长。」
 
 ===Original===
 Bles looked up in amazement, but the Senator reached for a third letter. The room was very still. At last he found it. “This,” he announced quietly, “is from a man of great power and influence, who has the ear of the new President.” He smoothed out the letter, paused briefly, then read aloud:
 “‘It has been suggested to me by’﻿”—the Senator did not read the name; if he had “Mrs. Vanderpool” would have meant little to Alwyn—“‘It has been suggested to me by blank that the future allegiance of the Negro vote to the Republican Party might be insured by giving to some prominent Negro a high political position﻿—for instance, Treasurer of the United States’﻿—salary, six thousand dollars,” interpolated Senator Smith—“‘and that Alwyn would be a popular and safe appointment for that position.’”
 
 ===Chinese===
-布莱斯惊愕地抬头，参议员却已伸手去拿第三封信。屋里很静。他终于找到了。『这封，』他平静地宣布，『出自一位权势煊赫、能对新总统说上话的人物。』他把信抚平，略一顿，朗声道：
-『「有人向我建议——」』参议员没念那名字；即使念了，『范德普尔太太』对阿尔文也意义不大——『「有人向我建议，若要保证日后黑人选票对共和党的忠诚，可授予某位杰出黑人一个高位——譬如，合众国财务长」——年薪六千元，』史密斯参议员插了一句——『「而阿尔文出任此职，将是一个得人心又稳妥的任命。」』
+布莱斯惊愕地抬头，参议员却已伸手去拿第三封信。屋里很静。他终于找到了。「这封，」他平静地宣布，「出自一位权势煊赫、能对新总统说上话的人物。」他把信抚平，略一顿，朗声道：
+「『有人向我建议——』」参议员没念那名字；即使念了，「范德普尔太太」对阿尔文也意义不大——「『有人向我建议，若要保证日后黑人选票对共和党的忠诚，可授予某位杰出黑人一个高位——譬如，合众国财务长』——年薪六千元，」史密斯参议员插了一句——「『而阿尔文出任此职，将是一个得人心又稳妥的任命。』」
 
 ===Original===
 The Senator did not read the concluding sentence, which ran: “Think this over; we can’t touch political conditions in the South; perhaps this sop will do.”
@@ -6716,9 +6718,9 @@ For a long time Alwyn sat motionless, while the Senator said nothing. Then the y
 “I don’t think I quite grasp all this,” he said as he shook hands. “I’ll think it over,” and he went out.
 
 ===Chinese===
-参议员没念最后一句，那一句写的是：『斟酌一下；南方的政治状况我们动不得；也许这块骨头能应付过去。』
+参议员没念最后一句，那一句写的是：「斟酌一下；南方的政治状况我们动不得；也许这块骨头能应付过去。」
 阿尔文一动不动地坐了很久，参议员也没作声。随后年轻人晃晃悠悠地站起来。
-『我想，我还没完全消化这一切，』他一边握手一边说。『我考虑考虑，』便出去了。
+「我想，我还没完全消化这一切，」他一边握手一边说。「我考虑考虑，」便出去了。
 
 ===Original===
 When Caroline Wynn heard of that extraordinary conversation her amazement knew no bounds. Yet Alwyn ventured to voice doubts:
@@ -6728,9 +6730,9 @@ Miss Wynn’s eyes widened.
 
 ===Chinese===
 卡罗琳·怀恩听说了那场离奇的对话，惊愕得无以复加。可阿尔文竟敢说出自己的疑虑：
-『这两个高位我哪个也担不起；还有许多人更有资格，而且我总觉得，让人看着好像我在竞选中卖力，纯粹是为钱为利，这不太……你瞧，我演讲时恰恰反对的就是这个。』
+「这两个高位我哪个也担不起；还有许多人更有资格，而且我总觉得，让人看着好像我在竞选中卖力，纯粹是为钱为利，这不太……你瞧，我演讲时恰恰反对的就是这个。」
 怀恩小姐睁大了眼。
-『那又怎——』她开了口，又转了话锋。『阿尔文先生，美德与愚蠢的界线是模糊而游移的，我可不愿眼看你迷失在那片泥泞的边境上。凭着一道异乎寻常的运气，你已得到了美国黑人的政治领袖地位。这正是你引领本族人的良机，你倒站在这儿眨巴着眼、犹豫不决。拿出点男子气来！』
+「那又怎——」她开了口，又转了话锋。「阿尔文先生，美德与愚蠢的界线是模糊而游移的，我可不愿眼看你迷失在那片泥泞的边境上。凭着一道异乎寻常的运气，你已得到了美国黑人的政治领袖地位。这正是你引领本族人的良机，你倒站在这儿眨巴着眼、犹豫不决。拿出点男子气来！」
 
 ===Original===
 Alwyn straightened up and felt his doubts going. The evening passed very pleasantly.
@@ -6741,10 +6743,10 @@ Alwyn straightened up and felt his doubts going. The evening passed very pleasan
 
 ===Chinese===
 阿尔文挺直了身，觉得自己的疑虑正在消散。这个傍晚过得十分愉快。
-『我要为你办一次小小的晚宴，』怀恩小姐最后说，阿尔文高兴得发烫。他忽然转向她，说：
-『可我……挺——黑的。』她毫无惊讶之色，只若有所思地说：
-『你*确实*黑。』
-『而且我听说，怀恩小姐和她那个圈子多少——嗯，更偏爱肤色浅些的有色人。』
+「我要为你办一次小小的晚宴，」怀恩小姐最后说，阿尔文高兴得发烫。他忽然转向她，说：
+「可我……挺——黑的。」她毫无惊讶之色，只若有所思地说：
+「你*确实*黑。」
+「而且我听说，怀恩小姐和她那个圈子多少——嗯，更偏爱肤色浅些的有色人。」
 
 ===Original===
 Miss Wynn laughed lightly.
@@ -6754,9 +6756,9 @@ Miss Wynn laughed lightly.
 
 ===Chinese===
 怀恩小姐轻轻一笑。
-『我父母是那样，』她简简单单地说。『深色皮肤的男人从不进他们家的门；他们不过是在学白人世界的样。如今我呢，单论审美之美，我宁愿要你这种天鹅绒般的棕色，胜过病恹恹的黄，甚至不确定的奶油色；可这世界不这样。』
-『这世界？』
-『对，这世界；尤其是美国。在这一国，一个人可以是华人、西班牙人、甚至印第安人——任何白的、或脏白的人——都可以要求体面的对待；可一旦是黑人、或无可置疑地向着黑人变深，就意味着永恒的劣势与磨难。』
+「我父母是那样，」她简简单单地说。「深色皮肤的男人从不进他们家的门；他们不过是在学白人世界的样。如今我呢，单论审美之美，我宁愿要你这种天鹅绒般的棕色，胜过病恹恹的黄，甚至不确定的奶油色；可这世界不这样。」
+「这世界？」
+「对，这世界；尤其是美国。在这一国，一个人可以是华人、西班牙人、甚至印第安人——任何白的、或脏白的人——都可以要求体面的对待；可一旦是黑人、或无可置疑地向着黑人变深，就意味着永恒的劣势与磨难。」
 
 ===Original===
 “Why not, then, admit that you draw the color-line?”
@@ -6766,11 +6768,11 @@ She laughed at his earnestness.
 “You are refreshing,” she said. “Well, we’ll dine next Tuesday, and we’ll have the cream of our world to meet you.”
 
 ===Chinese===
-『那么，何不承认你也在划肤色界线呢？』
-『因为我没有；可这世界有。我不像我父母那样存偏见，但我有远见。说真的，这是一道深刻的伦理难题，不是吗——在这片自由之土、勇者之家里，一个人到底有多大的权利，把黑色的孩子带到这世上来。这对孩子——公道吗？』
-『公道的！』他激烈地喊。『多一个投身这场战斗的人，胜利就更有把握。』
+「那么，何不承认你也在划肤色界线呢？」
+「因为我没有；可这世界有。我不像我父母那样存偏见，但我有远见。说真的，这是一道深刻的伦理难题，不是吗——在这片自由之土、勇者之家里，一个人到底有多大的权利，把黑色的孩子带到这世上来。这对孩子——公道吗？」
+「公道的！」他激烈地喊。「多一个投身这场战斗的人，胜利就更有把握。」
 她笑他的认真。
-『你真叫人耳目一新，』她说。『好，下星期二我们吃饭，我把我们这个圈子里最拔尖的人请来见你。』
+「你真叫人耳目一新，」她说。「好，下星期二我们吃饭，我把我们这个圈子里最拔尖的人请来见你。」
 
 ===Original===
 He knew that this was a great triumph. It flattered his vanity. After all, he was entering this higher dark world whose existence had piqued and puzzled him so long. He glanced at Miss Wynn beside him there in the dimly lighted parlor: she looked so aloof and unapproachable, so handsome and so elegant. He thought how she would complete a house﻿—such a home as his prospective four or six thousand dollars a year could easily purchase. She saw him surveying her, and she smiled at him.
@@ -6778,7 +6780,7 @@ He knew that this was a great triumph. It flattered his vanity. After all, he wa
 
 ===Chinese===
 他知道这是一场了不起的胜利。它满足了他的虚荣。毕竟，他正在进入这个更高层的黑色世界——这个世界存在了这么久，一直撩拨他、困惑他。他瞥了一眼昏暗客厅里身旁的怀恩小姐：她看上去那样超然、不可亲近，那样标致、那样优雅。他想，她会怎样圆满一个家——这样一户人家，凭他那可预期的四千或六千块年薪，轻而易举便能置办得起。她察觉他在打量自己，便朝他一笑。
-『我在你身上只挑出一个毛病，』她说。
+「我在你身上只挑出一个毛病，」她说。
 
 ===Original===
 He stammered for a pretty speech, but did not find it before she continued:
@@ -6789,10 +6791,10 @@ He stammered for a pretty speech, but did not find it before she continued:
 
 ===Chinese===
 他结结巴巴想凑一句漂亮话，可还没凑出来，她又接着说：
-『是啊——你这份质朴真叫人欢喜；你偏不肯按这世界本来的样子用它，非要照着它『应当是』的样子行事。』
-『我不太明白。』
-『这样吧，就拿我那位法官的太太来说：在我的世界里，她是个事实；在你的世界里，她是一道有待陈述、理清、解答的题目。倘若她来找你——就像昨天她来找我那样——带着她那套理论，说南方黑人需要的无非是学会做好仆役、学会砌砖——』
-『我就会让她瞧瞧——』布莱斯想插话。
+「是啊——你这份质朴真叫人欢喜；你偏不肯按这世界本来的样子用它，非要照着它『应当是』的样子行事。」
+「我不太明白。」
+「这样吧，就拿我那位法官的太太来说：在我的世界里，她是个事实；在你的世界里，她是一道有待陈述、理清、解答的题目。倘若她来找你——就像昨天她来找我那样——带着她那套理论，说南方黑人需要的无非是学会做好仆役、学会砌砖——」
+「我就会让她瞧瞧——」布莱斯想插话。
 
 ===Original===
 “Nothing of the sort. You would have tried to show her and would have failed miserably. She hasn’t learned anything in twenty years.”
@@ -6802,11 +6804,11 @@ He stammered for a pretty speech, but did not find it before she continued:
 “Ah! but I did not listen like a log, but positively and eloquently; with a nod, a half-formed word, a comment begun, which she finished.”
 
 ===Chinese===
-『才不会。你会想让她瞧瞧，然后败得一塌糊涂。她二十年里什么也没学会。』
-『可你总不会附和她，主张让一千万人都去当家奴吧？』
-『哦，不；我只是听着。』
-『那倒没什么坏处；有时候我也信奉沉默。』
-『啊！可我不是像根木头那样听，我是积极地、雄辩地听；一点头，半个字，一句起了头的议论，由她来接完。』
+「才不会。你会想让她瞧瞧，然后败得一塌糊涂。她二十年里什么也没学会。」
+「可你总不会附和她，主张让一千万人都去当家奴吧？」
+「哦，不；我只是听着。」
+「那倒没什么坏处；有时候我也信奉沉默。」
+「啊！可我不是像根木头那样听，我是积极地、雄辩地听；一点头，半个字，一句起了头的议论，由她来接完。」
 
 ===Original===
 Bles frowned.
@@ -6816,9 +6818,9 @@ Bles frowned.
 
 ===Chinese===
 布莱斯皱起眉。
-『结果呢，』怀恩小姐接着说，『我得到了一张五百块的支票，用来办完我们的烹饪学校，再给礼堂买一尊密涅瓦的石膏像。不止如此，我还多了一个阔朋友。她觉得我是个格外聪明的人，凭着一番与她颇为相似的心思，得出了与她十分相近的结论。』
-『可是——可是，』布莱斯反驳，『要是把哄骗傻子所花的时间，拿去说服那些诚实正直的人，想想我们能赢得多少。』
-『微乎其微。诚实正直的人是可悲的少数。这些白人里头大多数——信我吧，孩子，』她爱抚地说——『都是蠢货和恶棍：他们不要真理，不要进步；他们只想把黑鬼踩在脚下。』
+「结果呢，」怀恩小姐接着说，「我得到了一张五百块的支票，用来办完我们的烹饪学校，再给礼堂买一尊密涅瓦的石膏像。不止如此，我还多了一个阔朋友。她觉得我是个格外聪明的人，凭着一番与她颇为相似的心思，得出了与她十分相近的结论。」
+「可是——可是，」布莱斯反驳，「要是把哄骗傻子所花的时间，拿去说服那些诚实正直的人，想想我们能赢得多少。」
+「微乎其微。诚实正直的人是可悲的少数。这些白人里头大多数——信我吧，孩子，」她爱抚地说——「都是蠢货和恶棍：他们不要真理，不要进步；他们只想把黑鬼踩在脚下。」
 
 ===Original===
 “I don’t believe it; there are scores, thousands, perhaps millions such, I admit; but the average American loves justice and right, and he is the one to whom I appeal with frankness and truth. Great heavens! don’t you love to be frank and open?”
@@ -6829,12 +6831,12 @@ She chuckled and put her head to one side.
 “At first I did; but, do you know, now I believe I prefer it.”
 
 ===Chinese===
-『我不信；这种人几十个、几千个、也许几百万个，我承认；可普通的美国人是热爱正义与公道的，而正是对他们，我才以坦诚和真话相求。老天！难道你就不喜欢坦坦荡荡、敞敞亮亮吗？』
+「我不信；这种人几十个、几千个、也许几百万个，我承认；可普通的美国人是热爱正义与公道的，而正是对他们，我才以坦诚和真话相求。老天！难道你就不喜欢坦坦荡荡、敞敞亮亮吗？」
 她眯起眼。
-『喜欢，有时候喜欢；从前我也是这样的；可这是一种享受，我们黑人里没几个消受得起。再者，我偏要说，把他们都蒙在鼓里，怪有意思的。』
-『你不讨厌这种欺骗吗？』
+「喜欢，有时候喜欢；从前我也是这样的；可这是一种享受，我们黑人里没几个消受得起。再者，我偏要说，把他们都蒙在鼓里，怪有意思的。」
+「你不讨厌这种欺骗吗？」
 她咯咯一笑，歪了歪头。
-『起初讨厌；可你知道吗，如今我倒宁愿这样。』
+「起初讨厌；可你知道吗，如今我倒宁愿这样。」
 
 ===Original===
 He looked so horrified that she burst out laughing. He laughed too. She was a puzzle to him. He kept thinking what a mistress of a mansion she would make.
@@ -6847,12 +6849,12 @@ He looked so horrified that she burst out laughing. He laughed too. She was a pu
 
 ===Chinese===
 他一副惊骇相，惹得她放声大笑。他也笑了。对他而言，她是个谜。他老在想，她会是一位多么出色的宅邸女主人。
-『你为什么说这些？』他忽然问。
-『因为我要你在华盛顿过得好。』
-『泛爱众生？』
-『不，是特殊的。』她眼里闪着意味。
-『那么，你在乎——我？』
-『是的。』
+「你为什么说这些？」他忽然问。
+「因为我要你在华盛顿过得好。」
+「泛爱众生？」
+「不，是特殊的。」她眼里闪着意味。
+「那么，你在乎——我？」
+「是的。」
 
 ===Original===
 He bent forward and cast the die.
@@ -6863,9 +6865,9 @@ He leaned toward her. And then between him and her lips a dark and shadowy face;
 
 ===Chinese===
 他倾过身，掷下了骰子。
-『那么，愿意嫁给我吗？』
+「那么，愿意嫁给我吗？」
 她极其平静、极其笃定地答：
-『愿意。』
+「愿意。」
 他向她倾身过去。就在这时，横在他和她的双唇之间的，是一张黝黑而幽暗的脸；一双饱经风雨的大眼睛，从一个无尽痛苦的世界里，望进了他的眼。他迟疑地、羞愧地垂下头，吻了她的手。怀恩小姐只觉得他这副腼腆相，可爱极了。
 
 ## XXVI Congressman Cresswell / XXVI 克雷斯韦尔众议员
@@ -6879,10 +6881,10 @@ The Judge hesitated. “We’d half promised that to Caldwell,” he objected.
 
 ===Chinese===
 把哈里·克雷斯韦尔选进国会，是件再简单不过的事。上校和他儿子驱车进城，去找法官商议；他们一道叫来了警长和州议会那名本地议员。
-『我想，我们克雷斯韦尔家该来讨一块政治馅饼尝尝了，是时候了，』上校笑吟吟地开了场。
-『那么，你们想要什么？』法官问。
-『哈里想进国会。』
-法官犹豫了。『这事我们已经半个口风许给考德威尔了，』他反对。
+「我想，我们克雷斯韦尔家该来讨一块政治馅饼尝尝了，是时候了，」上校笑吟吟地开了场。
+「那么，你们想要什么？」法官问。
+「哈里想进国会。」
+法官犹豫了。「这事我们已经半个口风许给考德威尔了，」他反对。
 
 ===Original===
 “It will be a little costly this year, too,” suggested the sheriff, tentatively.
@@ -6891,9 +6893,9 @@ The Judge hesitated. “We’d half promised that to Caldwell,” he objected.
 The Colonel said nothing. He simply wrote a check and the matter was settled. In the Fall Harry Cresswell was declared elected. There were four hundred and seventy-two votes cast but the sheriff added a cipher. He said it would look better.
 
 ===Chinese===
-『今年怕是也要费一点钱，』警长试探着提了一句。
-『大约要多少？』上校问。
-『至少五千。』那位州议员说。
+「今年怕是也要费一点钱，」警长试探着提了一句。
+「大约要多少？」上校问。
+「至少五千。」那位州议员说。
 上校没再说什么。他干脆开了一张支票，事情便定了下来。到了秋天，哈里·克雷斯韦尔被宣布当选。实际投出的票是四百七十二张，可警长在后面添了个零。他说这样好看些。
 
 ===Original===
@@ -6915,7 +6917,7 @@ At first, in the dim glories of the honeymoon, this seemed but part of his delic
 But Harry apparently was as content as ever with doing nothing. He arose at ten, dined at seven, and went to bed between midnight and sunrise. There was some committee meetings and much mail, but Mary was admitted to knowledge of none of these. The obvious step, of course, would be to set him at work; but from this undertaking Mary unconsciously recoiled.
 
 ===Chinese===
-起初，在蜜月那种朦胧的光辉里，这似乎不过是他对她那份体贴周到的殷勤之一，纵然有违她节俭的新英格兰天性，她还是欢喜；可如今既已在华盛顿安顿下来，选举过了，国会也开议了，实在该是正经『工作与生活』开始的时候了，新英格兰的玛丽正做着宏大的梦、金色的未来。
+起初，在蜜月那种朦胧的光辉里，这似乎不过是他对她那份体贴周到的殷勤之一，纵然有违她节俭的新英格兰天性，她还是欢喜；可如今既已在华盛顿安顿下来，选举过了，国会也开议了，实在该是正经「工作与生活」开始的时候了，新英格兰的玛丽正做着宏大的梦、金色的未来。
 可哈里显然一如既往地满足于无所事事。他十点起床，七点吃饭，半夜到日出之间上床睡觉。有那么几个委员会会议，还有一大堆邮件，但这些玛丽一个也不得与闻。当然，显而易见的一步，便是催他去干活；可这事玛丽下意识地退避了。
 
 ===Original===
@@ -6928,7 +6930,7 @@ She had already recognized that while her tastes and her husband’s were mostly
 She turned impatiently from the window with a feeling of loneliness. But why lonely? She idly fingered a new book on the table and then put it down sharply. There had been several attempts at reading aloud between them some evenings ago, and this book reminded her of them. She had bought Jane Addams’ “Newer Ideals of Peace,” and he had yawned over it undisguisedly. Then he had brought this novel, and﻿—well, she had balked at the second chapter, and he had kissed her and called her his “little prude.”
 
 ===Chinese===
-她不耐烦地从窗前转过身，心里一阵孤寂。可为什么孤寂呢？她百无聊赖地摸了摸桌上一本新书，又一下子把它放下。几天前，他们之间有过几回试着朗读的尝试，这本书让她想起那些。她买了简·亚当斯的《和平的新理想》，他毫不掩饰地打着哈欠。后来他拿来了这本小说，于是——嗯，她读到第二章就读不下去了，他吻了她，叫她『小假正经』。
+她不耐烦地从窗前转过身，心里一阵孤寂。可为什么孤寂呢？她百无聊赖地摸了摸桌上一本新书，又一下子把它放下。几天前，他们之间有过几回试着朗读的尝试，这本书让她想起那些。她买了简·亚当斯的《和平的新理想》，他毫不掩饰地打着哈欠。后来他拿来了这本小说，于是——嗯，她读到第二章就读不下去了，他吻了她，叫她「小假正经」。
 
 ===Original===
 She did not want to be a prude; she hated to seem so, and had for some time prided herself on emancipation from narrow New England prejudices. For example, she had not objected to wine at dinner; it had seemed indeed rather fine, imparting, as it did, an old-fashioned flavor; but she did not like the whiskey, and Harry at times appeared to become just a bit too lively﻿—nothing excessive, of course, but his eyes and the smell and the color were a little too suggestive. And yet he was so kind and good, and when he came in at evening he bent so gallantly for his kiss, and laid fresh flowers before her: could anything have been more thoughtful and knightly?
@@ -6953,10 +6955,10 @@ But it was no caller. It was simply someone named Stillings to see Mr. Cresswell
 
 ===Chinese===
 可来者并非访客。不过是个叫斯蒂林斯的，要见克雷斯韦尔先生。她下楼去见他——说不定是个选民——见到的是一个满脸堆笑的棕色皮肤男人，一个劲儿赔不是。
-『您不认得我——是不，克雷斯韦尔太太？』斯蒂林斯说。他懂得什么时候该外交性地忘掉自己的语法、拾起自己的方言。
-『这个——不认得。』
-『您记不记得，我给哈里先生帮过工，有一回还伺候您几位吃过午饭。』
-『哦，对——对，对！我现在想起来了，想得很清楚。』
+「您不认得我——是不，克雷斯韦尔太太？」斯蒂林斯说。他懂得什么时候该外交性地忘掉自己的语法、拾起自己的方言。
+「这个——不认得。」
+「您记不记得，我给哈里先生帮过工，有一回还伺候您几位吃过午饭。」
+「哦，对——对，对！我现在想起来了，想得很清楚。」
 
 ===Original===
 “Well, I wants to see Mr. Harry very much; could I wait in the back hall?”
@@ -6967,12 +6969,12 @@ He laughed so hilariously that she felt uncomfortable, which he observed.
 “Oh, no,” he answered deftly; “not very.” And as they moved toward the dining-room Mary changed the subject.
 
 ===Chinese===
-『这个嘛，我想老想见哈里先生一面；我能在后厅等吗？』
+「这个嘛，我老想见哈里先生一面；我能在后厅等吗？」
 玛丽本想请他在前厅等，转念一想，还是让人把他领到后面去了。不出一个钟头，她丈夫回来了，她赶紧迎上去。他面色憔悴、发白、疲倦，却轻描淡写地笑着把她的关切挡了回去。
-『我今晚会早些回来，』他声言。
-『国会的事务很繁重吗？』
+「我今晚会早些回来，」他声言。
+「国会的事务很繁重吗？」
 他笑得那样放声，反倒让她不自在了，这一层他也看在眼里。
-『哦，不，』他圆滑地答；『不算太重。』他们走向饭厅时，玛丽转了话题。
+「哦，不，」他圆滑地答；「不算太重。」他们走向饭厅时，玛丽转了话题。
 
 ===Original===
 “Oh,” she exclaimed, suddenly remembering. “There is a man﻿—a colored man﻿—waiting to see you in the back hall, but I guess he can wait until after lunch.”
@@ -6981,10 +6983,10 @@ They ate leisurely.
 “I was going to hear an art lecture at the Club,” Mary returned, and grew thoughtful; for here walked her ghost again. Of course, the Club was an affair with more of gossip than of intellectual effort, but today, largely through her own suggestion, an art teacher of European reputation was going to lecture, and Mary preferred it to the company of the race track. And﻿—just as certainly﻿—her husband didn’t.
 
 ===Chinese===
-『哦，』她忽然想了起来，叫道。『有个人——一个有色人——在后厅等着见你，不过我想他可以等吃过午饭再说。』
+「哦，」她忽然想了起来，叫道。「有个人——一个有色人——在后厅等着见你，不过我想他可以等吃过午饭再说。」
 他们从容地吃着饭。
-『今晚公园那边有赛马，』哈里说。『想去吗？』
-『我正打算去俱乐部听一场艺术讲座，』玛丽回道，若有所思起来；因为她的老心结又在这儿冒头了。当然，俱乐部这种场合，闲话多过用脑，可今天，多半是靠她自己的提议，一位享誉欧洲的艺术教师要来讲课，玛丽宁愿去听这个，也不愿去赛马场的那一伙人里。而——同样地确定——她丈夫不愿。
+「今晚公园那边有赛马，」哈里说。「想去吗？」
+「我正打算去俱乐部听一场艺术讲座，」玛丽回道，若有所思起来；因为她的老心结又在这儿冒头了。当然，俱乐部这种场合，闲话多过用脑，可今天，多半是靠她自己的提议，一位享誉欧洲的艺术教师要来讲课，玛丽宁愿去听这个，也不愿去赛马场的那一伙人里。而——同样地确定——她丈夫不愿。
 
 ===Original===
 “Don’t forget the man, dear,” she reminded him; but he was buried in his paper, frowning.
@@ -6993,18 +6995,18 @@ They ate leisurely.
 “An impudent Negro,” he voiced his disgust. “If they must appoint darkies why can’t they get tractable ones like my nigger Stillings.”
 
 ===Chinese===
-『别忘了那个人，亲爱的，』她提醒他；可他正埋首报纸，皱着眉。
-『你瞧这个，』他终于说。她瞥了一眼标题——『杰出黑人政客获新政府提名角逐高位。亚拉巴马之 B. 阿尔文。』
-『哎呀，是布莱斯！』她说，她的脸亮了起来，他的脸却阴了下去。
-『一个放肆的黑人，』他把厌恶说出了口。『要是非得任命黑佬，为什么不能挑些听话的，像我那个黑鬼斯蒂林斯。』
+「别忘了那个人，亲爱的，」她提醒他；可他正埋首报纸，皱着眉。
+「你瞧这个，」他终于说。她瞥了一眼标题——「杰出黑人政客获新政府提名角逐高位。阿拉巴马之 B. 阿尔文。」
+「哎呀，是布莱斯！」她说，她的脸亮了起来，他的脸却阴了下去。
+「一个放肆的黑人，」他把厌恶说出了口。「要是非得任命黑佬，为什么不能挑些听话的，像我那个黑鬼斯蒂林斯。」
 
 ===Original===
 “Stillings?” she repeated. “Why, he’s the man that’s waiting.”
 “Sam, is it? Used to be one of our servants﻿—you remember? Wants to borrow more money, I presume.” He went downstairs, after first helping himself to a glass of whiskey, and then gallantly kissing his wife. Mrs. Cresswell was more unsatisfied than usual. She could not help feeling that Mr. Cresswell was treating her about as he treated his wine﻿—as an indulgence; a loved one, a regular one, but somehow not as the reality and prose of life, unless﻿—she started at the thought﻿—his life was all indulgence. Having nothing else to do, she went out and paraded the streets, watching the people who were happy enough to be busy.
 
 ===Chinese===
-『斯蒂林斯？』她重复。『咦，他就是等着的那个人呀。』
-『萨姆，是吗？从前是我们家的仆人——你记得吧？我猜是又来借钱的。』他给自己斟了一杯威士忌，又风度翩翩地吻了妻子，这才下楼去了。克雷斯韦尔太太比平日更不满足。她禁不住觉得，克雷斯韦尔先生待她，多少就像待他的酒一样——当作一种享受；一种钟爱的、定期的享受，可怎么说也不像是生命的真实与散文，除非——她被这个念头惊了一跳——他的生命全是享受。她无事可做，便出门上街闲逛，看着那些忙着、因而快活着的人们。
+「斯蒂林斯？」她重复。「咦，他就是等着的那个人呀。」
+「山姆，是吗？从前是我们家的仆人——你记得吧？我猜是又来借钱的。」他给自己斟了一杯威士忌，又风度翩翩地吻了妻子，这才下楼去了。克雷斯韦尔太太比平日更不满足。她禁不住觉得，克雷斯韦尔先生待她，多少就像待他的酒一样——当作一种享受；一种钟爱的、定期的享受，可怎么说也不像是生命的真实与散文，除非——她被这个念头惊了一跳——他的生命全是享受。她无事可做，便出门上街闲逛，看着那些忙着、因而快活着的人们。
 
 ===Original===
 Cresswell and Stillings had a long conference, and when Stillings hastened away he could not forbear cutting a discreet pigeon-wing as he rounded the corner. He had been promised the backing of the whole Southern delegation in his schemes.
@@ -7016,9 +7018,9 @@ That night Teerswell called on him in his modest lodgings, where over hot whiske
 ===Chinese===
 克雷斯韦尔和斯蒂林斯长谈了一番，斯蒂林斯告辞而去时，转过街角，忍不住谨慎地甩了一个小舞步。他已得到允诺，整个南方代表团将为他那盘算撑腰。
 当晚，蒂尔斯韦尔到他简陋的住处来访，两人就着热威士忌加水谈起来。
-『这个该死的南方暴发户，』蒂尔斯韦尔咆哮，忘了斯蒂林斯自己的出生地。『你是说，他真被内定那个位子了？』
-『十拿九稳了，除非出点什么变故。』
-『嘿，谁想得到呢？』蒂尔斯韦尔又兑了一杯浓烈的烈酒。
+「这个该死的南方暴发户，」蒂尔斯韦尔咆哮，忘了斯蒂林斯自己的出生地。「你是说，他真被内定那个位子了？」
+「十拿九稳了，除非出点什么变故。」
+「嘿，谁想得到呢？」蒂尔斯韦尔又兑了一杯浓烈的烈酒。
 
 ===Original===
 “And that isn’t all,” came Sam Stillings’ unctuous voice.
@@ -7028,11 +7030,11 @@ Teerswell glanced at him. “What else?” he asked, pausing with the steaming d
 “Well, see here,” said the astute Stillings, checking the details upon his fingers. “They visit Senator Smith’s together; he takes her home from the Treble Clef; they say he talked to nobody else at her party; she recommends him for the campaign﻿—”
 
 ===Chinese===
-『这还不是全部，』萨姆·斯蒂林斯那油滑的嗓音响起。
-蒂尔斯韦尔瞥他一眼。『还有什么？』他问，举着那杯冒着热气的酒，顿住了。
-『要是我没弄错，阿尔文打算娶怀恩小姐。』
-『你胡扯！』对方突然一声咒骂大吼，掀翻了酒杯，大步在地板上走来走去。『你以为她会看上那个黑——』
-『嘿，你听我说，』精明的斯蒂林斯说，扳着手指头一桩桩核对。『他俩一道去拜访史密斯参议员；高音谱号俱乐部的聚会他送她回家；据说在她那场聚会上他没跟旁人搭过话；她举荐他去竞选——』
+「这还不是全部，」山姆·斯蒂林斯那油滑的嗓音响起。
+蒂尔斯韦尔瞥他一眼。「还有什么？」他问，举着那杯冒着热气的酒，顿住了。
+「要是我没弄错，阿尔文打算娶怀恩小姐。」
+「你胡扯！」对方突然一声咒骂大吼，掀翻了酒杯，大步在地板上走来走去。「你以为她会看上那个黑——」
+「嘿，你听我说，」精明的斯蒂林斯说，扳着手指头一桩桩核对。「他俩一道去拜访史密斯参议员；高音谱号俱乐部的聚会他送她回家；据说在她那场聚会上他没跟旁人搭过话；她举荐他去竞选——」
 
 ===Original===
 “What!” Teerswell again exploded. But Stillings continued smoothly:
@@ -7044,13 +7046,13 @@ Teerswell sat down limply.
 “I think they are; but﻿—well, you know Carrie Wynn better than I do: suppose, now﻿—suppose he should lose the appointment?”
 
 ===Chinese===
-『什么！』蒂尔斯韦尔又炸了。可斯蒂林斯不慌不忙地接下去：
-『哦，我有我的法子打听事。竞选期间她跟他通信；她央史密斯让他当注册司长；他每晚上她那儿去。』
+「什么！」蒂尔斯韦尔又炸了。可斯蒂林斯不慌不忙地接下去：
+「哦，我有我的法子打听事。竞选期间她跟他通信；她央史密斯让他当注册司长；他每晚上她那儿去。」
 蒂尔斯韦尔软绵绵地坐下。
-『我明白了，』他呻吟。『全完了。她甩了我——而我——而我——』
-『我倒不觉得全完了，』斯蒂林斯试着安抚他。
-『可你不是说他们订了婚吗？』
-『我想是的；不过——嗯，你比我更了解卡丽·怀恩：假设，我说假设——他丢了那个任命呢？』
+「我明白了，」他呻吟。「全完了。她甩了我——而我——而我——」
+「我倒不觉得全完了，」斯蒂林斯试着安抚他。
+「可你不是说他们订了婚吗？」
+「我想是的；不过——嗯，你比我更了解卡丽·怀恩：假设，我说假设——他丢了那个任命呢？」
 
 ===Original===
 “But you say that’s sure.”
@@ -7061,18 +7063,18 @@ Teerswell sat down limply.
 Stillings arose and carefully opening the hall door peered out. Then he came back and, seating himself close to Teerswell, pushed aside the whiskey.
 
 ===Chinese===
-『可你不是说那是十拿九稳的。』
-『除非出点变故。』
-『可*能*出什么变故呢？』
-『我们可以制造一点。』
-『什么——什么——我告诉你老兄，我——我什么都肯干，只要能整垮那个黑鬼。我恨他。你若肯帮我，我什么都为你做。』
+「可你不是说那是十拿九稳的。」
+「除非出点变故。」
+「可*能*出什么变故呢？」
+「我们可以制造一点。」
+「什么——什么——我告诉你老兄，我——我什么都肯干，只要能整垮那个黑鬼。我恨他。你若肯帮我，我什么都为你做。」
 斯蒂林斯站起来，小心地拉开过道的门，往外探了探。然后他回来，紧挨着蒂尔斯韦尔坐下，把威士忌推到一边。
 
 ===Original===
 “Teerswell,” he whispered, “you know I was working to be Register of the Treasury. Well, now, when the scheme of making Alwyn Treasurer came up they determined to appoint a Southern white Republican and give me a place under Alwyn. Now, if Alwyn fails to land I’ve got no chance for the bigger place, but I’ve got a good chance to be Register according to the first plan. I helped in the campaign; I’ve got the Negro secret societies backing me and﻿—I don’t mind telling you﻿—the solid Southern Congressional delegation. I’m trying now ostensibly for a chief-clerkship under Bles, and I’m pretty sure of it: it pays twenty-five hundred. See here: if we can make Bles do some fool talking and get it into the papers, he’ll be ditched, and I’ll be Register.”
 
 ===Chinese===
-『蒂尔斯韦尔，』他悄声道，『你知道我一直在谋财政部注册司长那个位子。是这么着，等让阿尔文当财务长的方案一出来，他们便决定任命一个南方的白人共和党人，把我安插在阿尔文手底下。如今，倘若阿尔文落了空，那大位我就没指望了，可按头一个方案，我倒大有希望当上注册司长。我在竞选中出过力；我有黑人秘密社团给我撑腰，而且——我不妨告诉你——有南方国会代表团铁板一块的支持。我现在表面上在谋布莱斯手下一个主任文书，而且十拿九稳：年薪两千五。你听我说：要是我们能诱使布莱斯说些蠢话、见诸报端，他就被废了，而我便成了注册司长。』
+「蒂尔斯韦尔，」他悄声道，「你知道我一直在谋财政部注册司长那个位子。是这么着，等让阿尔文当财务长的方案一出来，他们便决定任命一个南方的白人共和党人，把我安插在阿尔文手底下。如今，倘若阿尔文落了空，那大位我就没指望了，可按头一个方案，我倒大有希望当上注册司长。我在竞选中出过力；我有黑人秘密社团给我撑腰，而且——我不妨告诉你——有南方国会代表团铁板一块的支持。我现在表面上在谋布莱斯手下一个主任文书，而且十拿九稳：年薪两千五。你听我说：要是我们能诱使布莱斯说些蠢话、见诸报端，他就被废了，而我便成了注册司长。」
 
 ===Original===
 “Great!” shouted Teerswell.
@@ -7082,11 +7084,11 @@ Stillings arose and carefully opening the hall door peered out. Then he came bac
 “I’ll do it﻿—shake!” And Stillings put his oily hand into Teerswell’s nervous grip.
 
 ===Chinese===
-『妙！』蒂尔斯韦尔大叫。
-『慢着——慢着。那么，我要是得了这差事，你愿不愿意做我的副手？』
-『愿意？嘿，老天爷！我就能娶卡丽了——可我怎么帮得上你？』
-『这样帮。我要在有影响力的黑人里更打开知名度。你引荐我，让我站稳脚跟。尤其是，我非挤进怀恩小姐那个圈子不可，这样我们俩就能盯着她和阿尔文，把她的朋友变成我们的朋友。』
-『一言为定——握手！』斯蒂林斯把那只油滑的手伸进了蒂尔斯韦尔紧张的掌心。
+「妙！」蒂尔斯韦尔大叫。
+「慢着——慢着。那么，我要是得了这差事，你愿不愿意做我的副手？」
+「愿意？嘿，老天爷！我就能娶卡丽了——可我怎么帮得上你？」
+「这样帮。我要在有影响力的黑人里更打开知名度。你引荐我，让我站稳脚跟。尤其是，我非挤进怀恩小姐那个圈子不可，这样我们俩就能盯着她和阿尔文，把她的朋友变成我们的朋友。」
+「一言为定——握手！」斯蒂林斯把那只油滑的手伸进了蒂尔斯韦尔紧张的掌心。
 
 ===Original===
 “Now, here,” Stillings went on, “you stow all that jealousy and heavy tragedy. Treat Alwyn well and call on Miss Wynn as usual﻿—see?”
@@ -7094,9 +7096,9 @@ Stillings arose and carefully opening the hall door peered out. Then he came bac
 “Leave the rest to me; I’m hand in glove with Alwyn. I’ll put stuff into him that’ll make him wave the bloody shirt at the next meeting of the Bethel Literary﻿—see? Then I’ll go to Cresswell and say, ‘Dangerous nigger﻿—, just as I told you.’ He’ll begin to move things. You see? Cresswell is in with Smith﻿—both directors in the big Cotton Combine﻿—and Smith will call Alwyn down. Then we’ll think further.”
 
 ===Chinese===
-『那么，这样，』斯蒂林斯接下去，『你把那份醋意和那些大悲大喜都收起来。对阿尔文客气些，照旧去拜访怀恩小姐——明白？』
-『这药丸不好咽——不过行。』
-『余下的交给我；我跟阿尔文打得火热。我会往他脑子里灌些东西，让他在下一回伯特利文学会上挥起那面血衣——明白？然后我去找克雷斯韦尔，说：『危险的黑鬼——，正像我跟你说的。』他就会开始活动了。你瞧？克雷斯韦尔跟史密斯是一伙的——俩人都是那大棉花联合体的董事——史密斯便会把阿尔文叫去训一顿。到时候我们再作计较。』
+「那么，这样，」斯蒂林斯接下去，「你把那份醋意和那些大悲大喜都收起来。对阿尔文客气些，照旧去拜访怀恩小姐——明白？」
+「这药丸不好咽——不过行。」
+「余下的交给我；我跟阿尔文打得火热。我会往他脑子里灌些东西，让他在下一回伯特利文学会上挥起那面血衣——明白？然后我去找克雷斯韦尔，说：『危险的黑鬼——正像我跟你说的。』他就会开始活动了。你瞧？克雷斯韦尔跟史密斯是一伙的——俩人都是那大棉花联合体的董事——史密斯便会把阿尔文叫去训一顿。到时候我们再作计较。」
 
 ===Original===
 “Stillings, you look like a fool, but you’re a genius.” And Teerswell fairly hugged him. A few more details settled, and some more whiskey consumed, and Teerswell went home at midnight in high spirits. Stillings looked into the glass and scowled.
@@ -7104,8 +7106,8 @@ Stillings arose and carefully opening the hall door peered out. Then he came bac
 Congressman Cresswell was stirred to his first political activity by the hint given him through Stillings. He not only had a strong personal dislike for Alwyn, but he regarded the promise to him of a high office as a menace to the South.
 
 ===Chinese===
-『斯蒂林斯，你看着像个傻子，可你是个天才。』蒂尔斯韦尔简直要拥抱他。又敲定了一些细节，又灌下些威士忌，蒂尔斯韦尔半夜兴冲冲地回了家。斯蒂林斯照着镜子，皱起眉。
-『看着像傻子，是吗？』他沉吟。『哼，我才不是！』
+「斯蒂林斯，你看着像个傻子，可你是个天才。」蒂尔斯韦尔简直要拥抱他。又敲定了一些细节，又灌下些威士忌，蒂尔斯韦尔半夜兴冲冲地回了家。斯蒂林斯照着镜子，皱起眉。
+「看着像傻子，是吗？」他沉吟。「哼，我才不是！」
 克雷斯韦尔众议员被经由斯蒂林斯递来的那句暗示，激起了他头一遭的政治活动。他不仅对阿尔文有强烈的个人厌恶，更把许给阿尔文一个高位这事，视为对南方的威胁。
 
 ===Original===
@@ -7114,7 +7116,7 @@ Caroline Wynn, seeing the rocks for which her political craft was headed, adroit
 
 ===Chinese===
 阿尔文在伯特利文学会做的第二场演说，正如斯蒂林斯所料，是对几家有色人种报纸尖刻批评的回击——那些批评是蒂尔斯韦尔一手策划的，说阿尔文是被一个六千元的官职收买了、才对共和党忠心耿耿。阿尔文被刺到了痛处，他的回应是直言不讳地为黑人权利辩护，呼吁共和党兑现它的诺言。
-卡罗琳·怀恩眼看她这条政治小船要撞上礁石，灵巧地把几篇新闻报道拨进了废纸篓，可斯蒂林斯却保证了一篇详尽的报道登上《有色美国人报》，并保证一份这份报纸送到了克雷斯韦尔众议员手里。克雷斯韦尔立即去找史密斯参议员，向他指出布莱斯·阿尔文是个危险的黑人：谋求社会平等、仇恨白人、图谋生事。他太年轻、太莽撞。给这样一个人官职和影响力，将是致命的；对南方的发展是致命的，对棉花联合体也是不利的。
+卡罗琳·怀恩眼看她这条政治小船要撞上礁石，灵巧地把几篇新闻报道拨进了废纸篓，可斯蒂林斯却保证了一篇详尽的报道登上《有色美国人报》，并保证一份这样的报纸送到了克雷斯韦尔众议员手里。克雷斯韦尔立即去找史密斯参议员，向他指出布莱斯·阿尔文是个危险的黑人：谋求社会平等、仇恨白人、图谋生事。他太年轻、太莽撞。给这样一个人官职和影响力，将是致命的；对南方的发展是致命的，对棉花联合体也是不利的。
 
 ===Original===
 Senator Smith was unconvinced. Alwyn struck him as a well-balanced fellow, and he thought he deserved the office. He would, however, warn him to make no further speeches like that of last night. Cresswell mentioned Stillings as a good, inoffensive Negro who knew his place and could be kept track of.
@@ -7124,9 +7126,9 @@ Cresswell found Mr. Easterly in Mrs. Vanderpool’s parlor, and that gentleman w
 
 ===Chinese===
 史密斯参议员不为所动。阿尔文给他的印象是个稳重的人，他觉得他配得上这个职位。不过，他会警告他不要再做昨晚那样的演说。克雷斯韦尔提到斯蒂林斯，说他是个好的、不惹事的黑人，懂自己的本分，也好管束。
-『斯蒂林斯是不错，』史密斯承认；『可阿尔文更好。不过，你说的我会记在心里。』
+「斯蒂林斯是不错，」史密斯承认；「可阿尔文更好。不过，你说的我会记在心里。」
 克雷斯韦尔在范德普尔太太的客厅里见到了伊斯特利先生，这位先生听到这消息颇为恼火。
-『我当初特地挑中这个阿尔文，就因为他是南方人、好拿捏，而且看着像有足够的脑子，懂得把我们想说的话好好说出来。』
+「我当初特地挑中这个阿尔文，就因为他是南方人、好拿捏，而且看着像有足够的脑子，懂得把我们想说的话好好说出来。」
 
 ===Original===
 “When, as a matter of fact,” drawled Mrs. Vanderpool, “he was simply honest.”
@@ -7135,10 +7137,10 @@ Cresswell found Mr. Easterly in Mrs. Vanderpool’s parlor, and that gentleman w
 “See here,” interrupted Mrs. Vanderpool. “I’m interested in Alwyn; in fact, an honest man in politics, even if he is black, piques my curiosity. Give him a chance and I’ll warrant he’ll develop all the desirable traits of a first class officeholder.”
 
 ===Chinese===
-『而事实上呢，』范德普尔太太拖长了声调，『他不过是诚实罢了。』
-『南方不会容忍的，』克雷斯韦尔断然声言。
-『这个嘛——』伊斯特利先生开口。
-『你听我说，』范德普尔太太打断。『我对阿尔文有兴趣；说真的，政界里有个诚实的人，哪怕他是黑人，也勾起我的好奇。给他一个机会，我保他会长出一等官吏该有的一切好品性。』
+「而事实上呢，」范德普尔太太拖长了声调，「他不过是诚实罢了。」
+「南方不会容忍的，」克雷斯韦尔断然声言。
+「这个嘛——」伊斯特利先生开口。
+「你听我说，」范德普尔太太打断。「我对阿尔文有兴趣；说真的，政界里有个诚实的人，哪怕他是黑人，也勾起我的好奇。给他一个机会，我保他会长出一等官吏该有的一切好品性。」
 
 ===Original===
 Easterly hesitated. “We must not offend the South, and we must placate the Negroes,” he said.
@@ -7148,10 +7150,10 @@ Cresswell arose. “I tell you, Mr. Easterly, I object﻿—it mustn’t go thro
 Mrs. Vanderpool did not readily give up her plea for Alwyn, and bade Zora get Mr. Smith on the telephone for discussion.
 
 ===Chinese===
-伊斯特利犹豫了。『我们不能触怒南方，又得安抚黑人，』他说。
-『一个合宜的黑人——像斯蒂林斯那样的——任命到一个过得去的职位上，便两全其美了，』克雷斯韦尔主张。
-『显然并没有，』范德普尔太太插话。
-克雷斯韦尔站起身。『我跟你说，伊斯特利先生，我反对——这事绝不能让它成。』他告辞了。
+伊斯特利犹豫了。「我们不能触怒南方，又得安抚黑人，」他说。
+「一个合宜的黑人——像斯蒂林斯那样的——任命到一个过得去的职位上，便两全其美了，」克雷斯韦尔主张。
+「显然并没有，」范德普尔太太插话。
+克雷斯韦尔站起身。「我跟你说，伊斯特利先生，我反对——这事绝不能让它成。」他告辞了。
 范德普尔太太不肯轻易放弃替阿尔文的游说，吩咐佐拉接通史密斯先生的电话好商议。
 
 ===Original===
@@ -7160,8 +7162,8 @@ Mrs. Vanderpool did not readily give up her plea for Alwyn, and bade Zora get Mr
 Zora quietly closed the door.
 
 ===Chinese===
-『嗯，』伊斯特利挂上听筒说，『我们也许能保住他。他好像跟华盛顿一位女教师订了婚，史密斯说她把他管得服服帖帖。她是个相当厉害的角色，也明白阿尔文现在唯一的指望就是闭紧嘴巴。我们也许能保住他，』他重复。
-『订婚了！』范德普尔太太倒吸一口气。
+「嗯，」伊斯特利挂上听筒说，「我们也许能保住他。他好像跟华盛顿一位女教师订了婚，史密斯说她把他管得服服帖帖。她是个相当厉害的角色，也明白阿尔文现在唯一的指望就是闭紧嘴巴。我们也许能保住他，」他重复。
+「订婚了！」范德普尔太太倒吸一口气。
 佐拉悄无声息地关上了门。
 
 ## XXVII The Vision of Zora / XXVII 佐拉的异象
@@ -7176,14 +7178,14 @@ How Zora found the little church she never knew; but somehow, in the long dark w
 She had dreamed that she would help﻿—unknown, unseen﻿—and perhaps she had helped a little through Mrs. Vanderpool. It was all right, and yet why so suddenly had the threads of life let go? Why was she drifting in vast waters; in uncharted wastes of sea? Why was the puzzle of life suddenly so intricate when but a little week ago she was reading it, and its beauty and wisdom and power were thrilling her delighted hands? Could it be possible that all unconsciously she had dared dream a forbidden dream? No, she had always rejected it. When no one else had the right; when no one thought; when no one cared, she had hovered over his soul as some dark guardian angel; but now, now somebody else was receiving his gratitude. It was all right, she supposed; but she, the outcast child of the swamp, what was there for her to do in the great world﻿—her, the burden of whose sin﻿—
 
 ===Chinese===
-她曾梦想自己会去帮他——不为人知、不被看见——也许她透过范德普尔太太，也已帮上了一点忙。这样很好，可为什么生命的线头忽然一下子都松开了？为什么她在浩瀚的水面上漂流；在没有海图的茫茫大海上？为什么人生的谜一下子变得这样错综，不过一个是期之前，她还在研读它，它的美、它的智慧、它的力量，还令她欢欣的双手颤栗？难道她竟在不知不觉间，敢做了一个被禁的梦吗？不，她一向都拒斥它的。当旁人都没有权利时；当没有人去想时；当没有人在意时，她像某个幽暗的守护天使，盘桓在他灵魂之上；可如今，如今承受他感激的，是另一个人。这样很好，她猜想；可她，沼泽边那个被放逐的孩子，在这大千世界里，还有什么可做的——她，她罪孽的重担——
+她曾梦想自己会去帮他——不为人知、不被看见——也许她透过范德普尔太太，也已帮上了一点忙。这样很好，可为什么生命的线头忽然一下子都松开了？为什么她在浩瀚的水面上漂流；在没有海图的茫茫大海上？为什么人生的谜一下子变得这样错综，不过一个星期之前，她还在研读它，它的美、它的智慧、它的力量，还令她欢欣的双手颤栗？难道她竟在不知不觉间，敢做了一个被禁的梦吗？不，她一向都拒斥它的。当旁人都没有权利时；当没有人去想时；当没有人在意时，她像某个幽暗的守护天使，盘桓在他灵魂之上；可如今，如今承受他感激的，是另一个人。这样很好，她猜想；可她，沼泽边那个被放逐的孩子，在这大千世界里，还有什么可做的——她，她罪孽的重担——
 
 ===Original===
 But then came the voice of the preacher: “*Behold the Lamb of God, that taketh away the sin of the world.*”
 She found herself all at once intently listening. She had been to church many times before, but under the sermons and ceremonies she had always sat coldly inert. In the South the cries, contortions, and religious frenzy left her mind untouched; she did not laugh or mock, she simply sat and watched and wondered. At the North, in the white churches, she enjoyed the beauty of wall, windows, and hymn, liked the voice and surplice of the preacher; but his words had no reference to anything in which she was interested. Here suddenly came an earnest voice addressed, by singular chance, to her of all the world.
 
 ===Chinese===
-可就在这时，传教士的声音响起：『*看哪，上帝的羔羊，除去世人罪孽的。*』
+可就在这时，传教士的声音响起：「*看哪，上帝的羔羊，除去世人罪孽的。*」
 她发现自己忽然全神贯注地听起来。从前她也去过许多次教堂，可在布道和仪式之下，她总是冷冷地、木然地坐着。在南方，那些呼喊、扭曲、宗教式的狂热，触不动她的心；她不笑也不嘲，只是坐着看、看着纳罕。在北方，在白人的教堂里，她欣赏墙壁、窗子和圣歌的美，喜欢牧师的嗓音和白法衣；可他的话跟她感兴趣的任何事都搭不上界。而这里，忽然有了一个恳切的声音，因着奇异的机缘，是对着全世界的她一个人说的。
 
 ===Original===
@@ -7191,8 +7193,8 @@ She listened, bending forward, her eyes glued to the speaker’s lips and lettin
 “Life is sin, and sin is sorrow. Sorrow is born of selfishness and self-seeking﻿—our own good, our own happiness, our own glory. As if any one of us were worth a life! No, never. A single self as an end is, and ought to be, disappointment; it is too low; it is nothing. Only in a whole world of selves, infinite, endless, eternal world on worlds of selves﻿—only in their vast good is true salvation. The good of others is our true good; work for others; not for your salvation, but the salvation of the world.”
 
 ===Chinese===
-她倾身听着，眼睛紧盯着说话人的嘴唇，一字不让落下。他有狂信者的身形和面貌：瘦得几近解脱；棕色皮肤；目光炯炯；他的话字字如鞭，带着神经质的精力甩出来，又带着可畏的恳切铮铮作响。
-『生命即是罪，罪即是忧愁。忧愁生于自私与自利——我们自己的好处，我们自己的幸福，我们自己的荣耀。仿佛我们哪一个人，值得上一条命似的！不，决不。把单一个自我当作目的，这是、也理当是失望；它太低；它什么也不是。唯有在一个由众自我构成的整个世界里——无穷无尽、永恒不绝、一重世界叠着一重世界的众自我里——唯有在他们广大的善里，才有真正的拯救。他人的善，才是我们真正的善；为他人而作工；不是为你自己的拯救，而是为世界的拯救。』
+她倾身听着，眼睛紧盯着说话人的嘴唇，一字不让落下。他有狂信者的身形和面貌：消瘦得几近脱形；棕色皮肤；目光炯炯；他的话字字如鞭，带着神经质的精力甩出来，又带着可畏的恳切铮铮作响。
+「生命即是罪，罪即是忧愁。忧愁生于自私与自利——我们自己的好处，我们自己的幸福，我们自己的荣耀。仿佛我们哪一个人，值得上一条命似的！不，决不。把单一个自我当作目的，这是、也理当是失望；它太低；它什么也不是。唯有在一个由众自我构成的整个世界里——无穷无尽、永恒不绝、一重世界叠着一重世界的众自我里——唯有在他们广大的善里，才有真正的拯救。他人的善，才是我们真正的善；为他人而作工；不是为你自己的拯救，而是为世界的拯救。」
 
 ===Original===
 The audience gave a low uneasy groan and the minister in whose pulpit the stranger preached stirred uneasily. But he went on tensely, with flying words:
@@ -7200,15 +7202,15 @@ The audience gave a low uneasy groan and the minister in whose pulpit the strang
 
 ===Chinese===
 听众发出一阵低低的、不安的呻吟，让出讲坛给这外乡人布道的本堂牧师也局促地挪动了一下。可他绷紧了身子，话语飞驰地接下去：
-『无私即是牺牲——耶稣便是至高的牺牲。』（『阿门，』一个声音尖叫。）『在你们黑暗的生命里，』他喊，『荣耀的王*是谁*？是牺牲。那么，众偏见与仇恨之门哪，抬起你们的头来，让荣耀的王进来。忘掉你们自己、忘掉你们那些鸡毛蒜皮的欲求，看看你们挨饿的族人。黑色千百万人的哀号席卷长空——东方西方，他们喊，救命！救命！你们哑了吗？你们瞎了吗？你们又舞又笑，却听不见、看不见吗？死亡的呼号就在空气里；他们谋杀、焚烧、残害我们！』（『哦——哦——』人们呻吟，在座位上摇晃。）『我们呼喊，他们嘲弄我们；他们毁了我们的女人，败坏我们的孩子——我们该怎么办？
+「无私即是牺牲——耶稣便是至高的牺牲。」（「阿门，」一个声音尖叫。）「在你们黑暗的生命里，」他喊，「荣耀的王*是谁*？是牺牲。那么，众偏见与仇恨之门哪，抬起你们的头来，让荣耀的王进来。忘掉你们自己、忘掉你们那些鸡毛蒜皮的欲求，看看你们挨饿的族人。黑色千百万人的哀号席卷长空——东方西方，他们喊，救命！救命！你们哑了吗？你们瞎了吗？你们又舞又笑，却听不见、看不见吗？死亡的呼号就在空气里；他们谋杀、焚烧、残害我们！」（「哦——哦——」人们呻吟，在座位上摇晃。）「我们呼喊，他们嘲弄我们；他们毁了我们的女人，败坏我们的孩子——我们该怎么办？
 
 ===Original===
 “Behold the Lamb of God that taketh away sin. Behold the Supreme Sacrifice that makes us clean. Give up your pleasures; give up your wants; give up all to the weak and wretched of our people. Go down to Pharaoh and smite him in God’s name. Go down to the South where we writhe. Strive﻿—work﻿—build﻿—hew﻿—lead﻿—inspire! God calls. Will you hear? Come to Jesus. The harvest is waiting. Who will cry: ‘Here am I, send me!’ ”
 Zora rose and walked up the aisle; she knelt before the altar and answered the call: “Here am I﻿—send me.”
 
 ===Chinese===
-『看哪，上帝的羔羊，除去世人罪孽的。看哪那至高的牺牲，使我们洁净。舍弃你们的享乐；舍弃你们的欲求；把一切都舍给本族里那些软弱可怜的人。下去见法老，奉上帝的名击打他。下到南方去，到我们受煎熬的地方去。奋斗——作工——建造——开劈——引领——鼓舞！上帝在呼召。你们可听见了？到耶稣这里来。庄稼等着收割。谁会喊：『我在这里，差遣我！』』
-佐拉站起来，沿着过道走上前去；她跪在祭坛前，应了那呼召：『我在这里——差遣我。』
+「看哪，上帝的羔羊，除去世人罪孽的。看哪那至高的牺牲，使我们洁净。舍弃你们的享乐；舍弃你们的欲求；把一切都舍给本族里那些软弱可怜的人。下去见法老，奉上帝的名击打他。下到南方去，到我们受煎熬的地方去。奋斗——作工——建造——开劈——引领——鼓舞！上帝在呼召。你们可听见了？到耶稣这里来。庄稼等着收割。谁会喊：『我在这里，差遣我！』」
+佐拉站起来，沿着过道走上前去；她跪在祭坛前，应了那呼召：「我在这里——差遣我。」
 
 ===Original===
 And then she walked out. Above her sailed the same great stars; around her hummed the same hoarse city; but within her soul sang some new song of peace.
@@ -7216,7 +7218,7 @@ And then she walked out. Above her sailed the same great stars; around her humme
 
 ===Chinese===
 然后她走了出来。头顶航行着同样浩大的星辰；身边嗡响着同样粗哑的城市；可她灵魂里，唱着一支新的、宁静的歌。
-『你怎么了，佐拉？』范德普尔太太问，因为她仿佛从姑娘的脸和仪态里，看出了一种微妙的变化；某种像是在说，做梦的人怎样从梦里迈进了事情的真实；追寻者怎样骤然看见了；漂泊者面前，那条路怎样豁然洞开。
+「你怎么了，佐拉？」范德普尔太太问，因为她仿佛从姑娘的脸和仪态里，看出了一种微妙的变化；某种像是在说，做梦的人怎样从梦里迈进了事情的真实；追寻者怎样骤然看见了；漂泊者面前，那条路怎样豁然洞开。
 
 ===Original===
 Just how she sensed this Mrs. Vanderpool could not have explained, nor could Zora. Was there a change, sudden, cataclysmic? No. There were to come in future days all the old doubts and shiverings, the old restless cry: “It is all right﻿—all right!” But more and more, above the doubt and beyond the unrest, rose the great end, the mighty ideal, that flickered and wavered, but ever grew and waxed strong, until it became possible, and through it all things else were possible. Thus from the grave of youth and love, amid the soft, low singing of dark and bowed worshippers, the Angel of the Resurrection rolled away the stone.
@@ -7225,10 +7227,10 @@ Zora looked up, almost happily﻿—standing poised on her feet as if to tell of
 “I have found the Way,” she cried joyously.
 
 ===Chinese===
-她究竟是怎么感觉到的，范德普尔太太说不清，佐拉也说不清。有没有一种变化，骤然的、翻天覆地的？没有。往后的日子里，那些旧日的疑虑和战栗还会来，那声不安的呼喊还会来：『这样很好——很好的！』可越来越多地，在疑虑之上、在不安之外，升起了一个宏大的目标，一个磅礴的理想，它明灭不定、摇摇摆摆，却始终在长、在变强，直到成为可能，而通过它，其余一切也都成为可能。就这样，在青春与爱情的坟茔之上，在那些皮肤黝黑、垂首礼拜者轻柔低沉的歌声里，复活的天使把石头滚开了。
-『你怎么了，佐拉？』范德普尔太太又说了一遍。
+她究竟是怎么感觉到的，范德普尔太太说不清，佐拉也说不清。有没有一种变化，骤然的、翻天覆地的？没有。往后的日子里，那些旧日的疑虑和战栗还会来，那声不安的呼喊还会来：「这样很好——很好的！」可越来越多地，在疑虑之上、在不安之外，升起了一个宏大的目标，一个磅礴的理想，它明灭不定、摇摇摆摆，却始终在长、在变强，直到成为可能，而通过它，其余一切也都成为可能。就这样，在青春与爱情的坟茔之上，在那些皮肤黝黑、垂首礼拜者轻柔低沉的歌声里，复活的天使把石头滚开了。
+「你怎么了，佐拉？」范德普尔太太又说了一遍。
 佐拉抬起头，几乎可以说是快乐地——她稳稳地站着，像是要昭告力量和目标。
-『我找到了那条路，』她欢欣地喊。
+「我找到了那条路，」她欢欣地喊。
 
 ===Original===
 Mrs. Vanderpool gave her a long searching look.
@@ -7239,10 +7241,10 @@ Mrs. Vanderpool gave her a long searching look.
 
 ===Chinese===
 范德普尔太太长长地、探究地看了她一眼。
-『你去哪儿了？』她问。『我一直等着。』
-『对不起——可我——我皈依了。』于是她讲了原委。
-『呸，佐拉！』范德普尔太太不耐烦地说。『他是个江湖骗子。』
-『也许吧，』佐拉安详而平静地说；『可他带来了那道话。』
+「你去哪儿了？」她问。「我一直等着。」
+「对不起——可我——我皈依了。」于是她讲了原委。
+「呸，佐拉！」范德普尔太太不耐烦地说。「他是个江湖骗子。」
+「也许吧，」佐拉安详而平静地说；「可他带来了那道话。」
 
 ===Original===
 “Zora, don’t talk cant; it isn’t worthy of your intelligence.”
@@ -7251,10 +7253,10 @@ Mrs. Vanderpool gave her a long searching look.
 But Zora merely smiled. “All you say may be true. But what does it matter? I know one thing, like the man in the Bible: ‘Whereas I was blind now I see.’ ”
 
 ===Chinese===
-『佐拉，别说那些套话；那配不上你的智力。』
-『那不止是智力的事——那是真的。』
-『佐拉——你听我说，孩子！你今晚是太激动了，神经紧张——发狂。你见到自己族人很高兴，他说一个字，你替他补了两个字。你归在他名下的，其实是你自己灵魂的声音。』
-可佐拉只是笑了笑。『你说的也许都对。可那又有什么要紧？我知道一件事，就像《圣经》里那个人说的：『我从前是瞎的，如今能看见了。』』
+「佐拉，别说那些套话；那配不上你的智力。」
+「那不止是智力的事——那是真的。」
+「佐拉——你听我说，孩子！你今晚是太激动了，神经紧张——发狂。你见到自己族人很高兴，他说一个字，你替他补了两个字。你归在他名下的，其实是你自己灵魂的声音。」
+可佐拉只是笑了笑。「你说的也许都对。可那又有什么要紧？我知道一件事，就像《圣经》里那个人说的：『我从前是瞎的，如今能看见了。』」
 
 ===Original===
 Mrs. Vanderpool gave a little helpless gesture. “And what shall you do?” she asked.
@@ -7264,11 +7266,11 @@ Zora came gently forward and slipped her arms lovingly about the other woman’s
 “Not right off,” she said gently; “not until I learn more. I hate to leave you, but﻿—it calls!”
 
 ===Chinese===
-范德普尔太太做了一个无奈的手势。『那你打算怎么办？』她问。
-『我要回南方去，为我族人做事。』
-『什么时候？』那种饱经忧患的神色，又悄悄爬上了范德普尔太太的脸。
+范德普尔太太做了一个无奈的手势。「那你打算怎么办？」她问。
+「我要回南方去，为我族人做事。」
+「什么时候？」那种饱经忧患的神色，又悄悄爬上了范德普尔太太的脸。
 佐拉温柔地走上前，把双臂亲昵地搂住对方的脖子。
-『不是马上，』她柔声说；『得等我再学得多些。我舍不得离开你，可是——它在召唤！』
+「不是马上，」她柔声说；「得等我再学得多些。我舍不得离开你，可是——它在召唤！」
 
 ===Original===
 Mrs. Vanderpool held the dark girl close and began craftily:
@@ -7279,10 +7281,10 @@ Mrs. Vanderpool held the dark girl close and began craftily:
 
 ===Chinese===
 范德普尔太太把这位黝黑的姑娘搂紧了，开始用心计：
-『你瞧，佐拉，你懂得越多，能做的就越多。』
-『是。』
-『你既然下了决心，我便管教你受到教育。你必须懂得社区服务工作和改革运动；不单在这儿，还要——』她迟疑了一下——『在英国——在法国。』
-『要很久吗？』佐拉问，抚着这位太太的头发。
+「你瞧，佐拉，你懂得越多，能做的就越多。」
+「是。」
+「你既然下了决心，我便管教你受到教育。你必须懂得社区服务工作和改革运动；不单在这儿，还要——」她迟疑了一下——「在英国——在法国。」
+「要很久吗？」佐拉问，抚着这位太太的头发。
 
 ===Original===
 Mrs. Vanderpool considered. “No﻿—five years is not long; it is all too short.”
@@ -7293,12 +7295,12 @@ Mrs. Vanderpool threw back her head.
 “There is Alwyn’s career,” and Mrs. Vanderpool looked into Zora’s eyes.
 
 ===Chinese===
-范德普尔太太想了想。『不——五年不算长；实在是太短了。』
-『五年：那很长啊；可要学的东西太多。我非得学五年吗？』
+范德普尔太太想了想。「不——五年不算长；实在是太短了。」
+「五年：那很长啊；可要学的东西太多。我非得学五年吗？」
 范德普尔太太把头一昂。
-『佐拉，我知道我自私，可五年实在不算长。再者，佐拉，这五年里我们有事要做。』
-『什么事？』
-『还有阿尔文的前程呢，』范德普尔太太说着，望进佐拉的眼睛。
+「佐拉，我知道我自私，可五年实在不算长。再者，佐拉，这五年里我们有事要做。」
+「什么事？」
+「还有阿尔文的前程呢，」范德普尔太太说着，望进佐拉的眼睛。
 
 ===Original===
 The girl did not shrink, but she paused.
@@ -7315,16 +7317,16 @@ The girl did not shrink, but she paused.
 
 ===Chinese===
 姑娘没有退缩，可她顿了一下。
-『是，』她慢慢地说，『我们得帮他。』
-『等他腾达之后——』
-『他会成婚。』
-『娶谁？』
-『他所爱的那个女子，』佐拉平静地回。
-『是啊——这样最好，』范德普尔太太叹道。『可我们怎么帮他呢？』
-『让他当上合众国财务长，而不牺牲他的人格、不出卖他的族人。』
-『这个，我能办到，』范德普尔太太慢慢地说。
-『这要付出代价的，』佐拉说。
-『我付，』这位太太坚定地担保。佐拉吻了她。
+「是，」她慢慢地说，「我们得帮他。」
+「等他腾达之后——」
+「他会成婚。」
+「娶谁？」
+「他所爱的那个女子，」佐拉平静地回。
+「是啊——这样最好，」范德普尔太太叹道。「可我们怎么帮他呢？」
+「让他当上合众国财务长，而不牺牲他的人格、不出卖他的族人。」
+「这个，我能办到，」范德普尔太太慢慢地说。
+「这要付出代价的，」佐拉说。
+「我付，」这位太太坚定地担保。佐拉吻了她。
 
 ===Original===
 The next afternoon Mrs. Cresswell went down to a white social settlement of which Congressman Todd had spoken, where a meeting of the Civic Club was to be held. She had come painfully to realize that if she was to have a career she must make it for herself. The plain, unwelcome truth was that her husband had no great interests in life in which she could find permanent pleasure. Companionship and love there was and, she told herself, always would be; but in some respects their lives must flow in two streams. Last night, for the second time, she had irritated him; he had spoken almost harshly to her, and she knew she must brood or work today. And so she hunted work, eagerly.
@@ -7346,11 +7348,11 @@ She felt the atmosphere the moment she entered. There were carelessly gowned wom
 “Very well; work with him; and when we can be of real service let us know. Meantime, this Child Labor bill is different. It’s bound to pass. Both parties are back of it, and public opinion is aroused. Now our work is to force amendments enough to make the bill effective.”
 
 ===Chinese===
-『可共和党人打算把它搁置起来；我有最可靠的消息。』有人说。
-『没错；可我们能不能逼他们通过呢？』
-『只有靠政治力量，而他们刚刚赢了一场竞选。』
-『他们赢，靠的是黑人的选票，而拉来那些选票的那个黑人，正巴望这个法案呢；他是个好人，老实人。』
-『很好；那就跟他合作；等我们真能派上用场时再吱声。眼下，这个童工法案不一样。它一定要通过。两党都在背后撑着，舆论也起来了。我们现在的活儿，是促成足够的修正案，让这法案真正管用。』
+「可共和党人打算把它搁置起来；我有最可靠的消息。」有人说。
+「没错；可我们能不能逼他们通过呢？」
+「只有靠政治力量，而他们刚刚赢了一场竞选。」
+「他们赢，靠的是黑人的选票，而拉来那些选票的那个黑人，正巴望这个法案呢；他是个好人，老实人。」
+「很好；那就跟他合作；等我们真能派上用场时再吱声。眼下，这个童工法案不一样。它一定要通过。两党都在背后撑着，舆论也起来了。我们现在的活儿，是促成足够的修正案，让这法案真正管用。」
 
 ===Original===
 Discussion followed; not flamboyant and declamatory, but tense, staccato, pointed. Mrs. Cresswell found herself taking part. Someone mentioned her name, and one or two glances of interest and even curiosity were thrown her way. Congressmen’s wives were rare at the Civic Club.
@@ -7365,12 +7367,12 @@ Mrs. Cresswell blushed.
 ===Chinese===
 随之是讨论；不张扬、不雄辩，却绷得紧紧的，一顿一挫、切中要害。克雷斯韦尔太太发觉自己也参与了进去。有人提到了她的名字，一两道带着兴趣、甚至好奇的目光投向她。众议员的太太，在公民俱乐部是稀罕的。
 讨论结束后，托德众议员力劝克雷斯韦尔太太留下，参加华盛顿各社区服务所干事和工作人员的一场会议。
-『你们有很多服务所吗？』她问。
-『一共三家——两家白人的，一家有色人的。』
-『都会派代表来吗？』
-『是的，当然，克雷斯韦尔太太。要是您不愿意跟有色人同场——』
+「你们有很多服务所吗？」她问。
+「一共三家——两家白人的，一家有色人的。」
+「都会派代表来吗？」
+「是的，当然，克雷斯韦尔太太。要是您不愿意跟有色人同场——」
 克雷斯韦尔太太脸红了。
-『哪里的话，』她答；『我从前就教过有色人。』
+「哪里的话，」她答；「我从前就教过有色人。」
 
 ===Original===
 She watched this new group gather: a business man, two fashionable ladies, three college girls, a gray-haired colored woman, and a young spectacled brown man, and then, to her surprise, Mrs. Vanderpool and Zora.
@@ -7392,7 +7394,7 @@ The meeting never got beyond a certain constraint. The Congressman made an excel
 
 ===Chinese===
 这场会议始终没能摆脱某种拘束。那位众议员做了一番精彩的发言；工作人员读了几组数字；怀恩小姐又用几个切中要害的提问和评论，添了一点辛辣。随后，散会了，克雷斯韦尔太太走上前要跟佐拉说话，范德普尔太太设法让自己凑到了怀恩小姐身边，被引见了。两人客客气气地交换了几句，小心地试探着对方的腕力和兴趣，像在击剑。她们谈了谈天气、谈了谈社区工作；可怀恩小姐并不打算让自己搁浅在黑人问题上。
-『我想，下一桩热闹事就是就职典礼了，』她对范德普尔太太说。
+「我想，下一桩热闹事就是就职典礼了，」她对范德普尔太太说。
 
 ===Original===
 “I understand it will be unusually elaborate,” returned Mrs. Vanderpool, a little surprised at the turn. Then she added pleasantly: “I think I shall see it through, from speech to ball.”
@@ -7402,11 +7404,11 @@ Mrs. Vanderpool was further surprised. Did colored people attend the ball?
 “I do not know,” smiled Miss Wynn.
 
 ===Chinese===
-『我听说这次会格外铺张，』范德普尔太太回道，对这转折有点意外。然后她愉快地补了一句：『我想我会从头看到尾，从演说到舞会。』
-『是的，我通常都参加，』怀恩小姐一边整理皮草一边声言。
+「我听说这次会格外铺张，」范德普尔太太回道，对这转折有点意外。然后她愉快地补了一句：「我想我会从头看到尾，从演说到舞会。」
+「是的，我通常都参加，」怀恩小姐一边整理皮草一边声言。
 范德普尔太太更意外了。有色人也参加舞会？
-『我们太缺一个像样的国家舞厅了，』她说。『人口普查大楼那地方，不是糟透了吗？』
-『我不知道，』怀恩小姐微笑。
+「我们太缺一个像样的国家舞厅了，」她说。「人口普查大楼那地方，不是糟透了吗？」
+「我不知道，」怀恩小姐微笑。
 
 ===Original===
 “Oh, I thought you said﻿—”
@@ -7416,11 +7418,11 @@ Mrs. Vanderpool was further surprised. Did colored people attend the ball?
 “Yes,” she acknowledged politely, “few of us can afford maids, and therefore we do not usually arrange for them; but I think we can have your protégée look on from the gallery. Good afternoon.”
 
 ===Chinese===
-『哦，我以为你说——』
-『我说的是*我们*的舞会。』
-『哦！』这回轮到范德普尔太太了。『哦！』她忽然有了个主意。当然，有色人自己有他们的舞会；她记得听人说起过。何不把佐拉送去？她一头扎了进去：
-『怀恩小姐，我有个女仆——那样聪明的一个姑娘；我真希望她能参加你们的舞会——』她见自己失言，顿住了。怀恩小姐正不慌不忙地扣手套。
-『是的，』她客气地应承，『我们当中没几个雇得起女仆，因此我们通常不为她们做安排；不过，我想我们可以让您的被保护人在楼座上看看。下午好。』
+「哦，我以为你说——」
+「我说的是*我们*的舞会。」
+「哦！」这回轮到范德普尔太太了。「哦！」她忽然有了个主意。当然，有色人自己有他们的舞会；她记得听人说起过。何不把佐拉送去？她一头扎了进去：
+「怀恩小姐，我有个女仆——那样聪明的一个姑娘；我真希望她能参加你们的舞会——」她见自己失言，顿住了。怀恩小姐正不慌不忙地扣手套。
+「是的，」她客气地应承，「我们当中没几个雇得起女仆，因此我们通常不为她们做安排；不过，我想我们可以让您的被保护人在楼座上看看。下午好。」
 
 ===Original===
 As Mrs. Vanderpool drove home she related the talk to Zora. Zora was silent at first. Then she said deliberately:
@@ -7432,11 +7434,11 @@ As Mrs. Vanderpool drove home she related the talk to Zora. Zora was silent at f
 
 ===Chinese===
 范德普尔太太坐车回家，一路上把那番对话讲给佐拉听。佐拉先是沉默。然后她一字一顿地说：
-『怀恩小姐是对的。』
-『哎呀，佐拉！』
-『四年前海伦参加舞会了吗？』
-『可是，佐拉，难道你们这些人连我们的荒唐事，也要跟着学，连同正经事一起？』
-『是你们逼我们这样的，』佐拉说。
+「怀恩小姐是对的。」
+「哎呀，佐拉！」
+「四年前埃莱娜参加舞会了吗？」
+「可是，佐拉，难道你们这些人连我们的荒唐事，也要跟着学，连同正经事一起？」
+「是你们逼我们这样的，」佐拉说。
 
 ## XXVIII The Annunciation / XXVIII 报喜
 
@@ -7454,9 +7456,9 @@ From a whirling eddy Mrs. Vanderpool waved at them, and they rescued her.
 
 ===Chinese===
 随后，那汪洋般的人群四散开来，东西流淌，张着嘴、笑着，一直闹到夜里——届时成千的人涌进那座红谷仓似的人口普查棚，走进里面那座人工的仙境。总统微笑着走过场；参议员们在拥挤中护着自己的朋友；哈里·克雷斯韦尔则把妻子领到一小片南方绅士淑女的绿洲里。
-『这就是民主，』他擦着额头说。
+「这就是民主，」他擦着额头说。
 在一团旋转的旋涡里，范德普尔太太冲他们挥手，他们把她救了出来。
-『我想我可以走了，』她喘着气说。『你可曾见过！』
+「我想我可以走了，」她喘着气说。「你可曾见过！」
 
 ===Original===
 “Come,” Cresswell invited. But just then the crowd pushed them apart and shot them along, and Mrs. Cresswell found herself clinging to her husband amid two great whirling variegated throngs of driving, white-faced people. The band crashed and blared; the people laughed and pushed; and with rhythmic sound and swing the mighty throng was dancing.
@@ -7464,9 +7466,9 @@ It took much effort, but at last the Cresswell party escaped and rolled off in t
 “It’s the other ball,” cried Mrs. Vanderpool, and amid laughter she added, “Let’s go!”
 
 ===Chinese===
-『来吧，』克雷斯韦尔相邀。可就在这时，人群把他们挤散，又一路推送着他们往前，克雷斯韦尔太太发觉自己紧贴着丈夫，夹在两股巨大的、旋转的、五光十色的人潮里——都是些行色匆匆、白面孔的人。乐队轰响、鼓噪；人们笑着、推着；合着有节奏的声响与摆荡，这巨大的人群简直在跳舞。
+「来吧，」克雷斯韦尔相邀。可就在这时，人群把他们挤散，又一路推送着他们往前，克雷斯韦尔太太发觉自己紧贴着丈夫，夹在两股巨大的、旋转的、五光十色的人潮里——都是些行色匆匆、白面孔的人。乐队轰响、鼓噪；人们笑着、推着；合着有节奏的声响与摆荡，这巨大的人群简直在跳舞。
 费了好大的劲，克雷斯韦尔一行总算脱身，乘着马车驶离。他们冲进大街又驶出来，再沿第十四街上行，在那儿为绕开一处街障一拐，便与一条横街上一大群马车擦肩而过。
-『是另一场舞会，』范德普尔太太叫道，笑着补了一句：『咱们去！』
+「是另一场舞会，」范德普尔太太叫道，笑着补了一句：「咱们去！」
 
 ===Original===
 It was﻿—the other ball. For Washington is itself, and something else besides. Along beside it ever runs that dark and haunting echo; that shadowy world-in-world with its accusing silence, its emphatic self-sufficiency. Mrs. Cresswell at first demurred. She thought of Elspeth’s cabin: the dirt, the smell, the squalor: of course, this would be different; but﻿—well, Mrs. Cresswell had little inclination for slumming. She was interested in the underworld, but intellectually, not by personal contact. She did not know that this was a side-world, not an underworld. Yet the imposing building did not look sordid.
@@ -7476,9 +7478,9 @@ It was﻿—the other ball. For Washington is itself, and something else besides
 
 ===Chinese===
 正是——另一场舞会。因为华盛顿既是它自己，又不止是它自己。它身畔始终并行着那道幽暗、缠绵的回声；那个影影绰绰的世界中世界，带着它那无声的控诉、它那斩钉截铁的自足。克雷斯韦尔太太起初犹豫。她想起埃尔斯贝思的小屋：那脏污、那气味、那穷酸：当然，这里会不一样；可是——嗯，克雷斯韦尔太太对贫民游历没多大兴致。她对下层社会有兴趣，但那是在智识上，而非亲身上阵。她不知道，这是一个并行的世界，而非下层世界。然而那气派的建筑，看着并不寒碜。
-『租的？』有人问。
-『不，自有的。』
-『当真！』
+「租的？」有人问。
+「不，自有的。」
+「当真！」
 
 ===Original===
 Then there was a hitch.
@@ -7490,10 +7492,10 @@ They entered the balcony and sat down. Mary Cresswell leaned forward. It was int
 
 ===Chinese===
 接着卡住了。
-『票呢？』
-『哪儿能买？』
-『不发售，』对方简短地答。
-『还真是只此一家！』克雷斯韦尔嗤笑，因为他想象不出谁会在一场黑人舞会上不受欢迎。随即他想起了萨姆·斯蒂林斯，派人去叫他。不几分钟，他手里便有了一沓赠票。
+「票呢？」
+「哪儿能买？」
+「不发售，」对方简短地答。
+「还真是只此一家！」克雷斯韦尔嗤笑，因为他想象不出谁会在一场黑人舞会上不受欢迎。随即他想起了山姆·斯蒂林斯，派人去叫他。不几分钟，他手里便有了一沓赠票。
 他们进了楼座，坐下。玛丽·克雷斯韦尔倾身向前。挺有意思。她脚下是一场寻常的漂亮舞会——鲜花、丝绸、缎带；旋转摇曳的人影、乐声、笑声，以及寻欢作乐、谈笑风生的人间一切乐趣。
 
 ===Original===
@@ -7511,7 +7513,7 @@ They trooped noisily downstairs, and Cresswell walked unceremoniously between a 
 
 ===Chinese===
 她看见万国万土的人型，在她脚下的人类情谊中旋转，一阵巨大的惊奇震动了她。他们显得那样快活。这定然不是什么下层世界；这是上层的大地，而且——她丈夫招手了；他一直笑个不住。他眼里只是一群长相古怪的人，在做些他们天生不该做的事，还显得荒谬地快活。这叫他无端地恼火。
-『瞧那个穿红的洗衣妇，』他悄声说。『看那只猴子。来，走吧。』
+「瞧那个穿红的洗衣妇，」他悄声说。「看那只猴子。来，走吧。」
 他们吵吵嚷嚷地一窝蜂下楼，克雷斯韦尔毫不客气地从一个黑人和他的舞伴中间穿过去。范德普尔太太认出了那个姑娘，跟她打招呼——是怀恩小姐。克雷斯韦尔太太没留意她，却在看见那男人时，一怔，认了出来。
 
 ===Original===
@@ -7519,15 +7521,15 @@ They trooped noisily downstairs, and Cresswell walked unceremoniously between a 
 “Mary﻿—Mary! for Heaven’s sake, come on; don’t shake hands with niggers.”
 
 ===Chinese===
-『哎呀，布莱斯！』她冲动地叫，伸出手要去握。见到他，她是真心欢喜。随即她想起了身份。她欠身一笑，带着兴趣和惊讶望着他。他衣着合乎礼数，白衬衫把他黑脸上的俊朗衬得触目地鲜明。他像个男子汉那样挺着身，庄重而尊严地鞠了一躬。她走过去，耳边传来丈夫暴躁的嗓音。
-『玛丽——玛丽！看在老天的份上，快走；别跟黑鬼握手。』
+「哎呀，布莱斯！」她冲动地叫，伸出手要去握。见到他，她是真心欢喜。随即她想起了身份。她欠身一笑，带着兴趣和惊讶望着他。他衣着合乎礼数，白衬衫把他黑脸上的俊朗衬得触目地鲜明。他像个男子汉那样挺着身，庄重而尊严地鞠了一躬。她走过去，耳边传来丈夫暴躁的嗓音。
+「玛丽——玛丽！看在老天的份上，快走；别跟黑鬼握手。」
 
 ===Original===
 It was recurring flashes of temper like this, together with evidences of dubious company and a growing fondness for liquor, that drove Mary Cresswell more and more to find solace in the work of Congressman Todd’s Civic Club. She collected statistics for several of the Committee, wrote letters, interviewed a few persons, and felt herself growing in usefulness and importance. She did not mention these things to her husband; she knew he would not object, but she shrank from his ridicule.
 The various causes advocated by the Civic Club felt the impetus of the aggressive work of the organization. This was especially the case with the National Education Bill and the amendment to the Child Labor Bill. The movement became strong enough to call Mr. Easterly down from New York. He and the inner circle went over matters carefully.
 
 ===Chinese===
-正是这一类反复发作的脾气发作，加上与可疑同伴来往的种种迹象，以及日益见长的嗜酒，把玛丽·克雷斯韦尔越推越深，去托德众议员那个公民俱乐部的工作里寻求慰藉。她替好几个委员会搜集统计资料、写信、访问若干人士，感到自己在用处和分量上都在长进。她没跟丈夫提这些事；她知道他不会反对，可她受不了他的嘲弄。
+正是这一类反复发作的脾气，加上与可疑同伴来往的种种迹象，以及日益见长的嗜酒，把玛丽·克雷斯韦尔越推越深，去托德众议员那个公民俱乐部的工作里寻求慰藉。她替好几个委员会搜集统计资料、写信、访问若干人士，感到自己在用处和分量上都在长进。她没跟丈夫提这些事；她知道他不会反对，可她受不了他的嘲弄。
 公民俱乐部所倡导的各项事业，都感受到了这个组织进取工作的推力。全国教育法案和童工法案修正案尤其如此。这场运动强到足以把伊斯特利先生从纽约请下来。他和核心圈子里的人仔细地把各事过了一遍。
 
 ===Original===
@@ -7535,16 +7537,16 @@ The various causes advocated by the Civic Club felt the impetus of the aggressiv
 “Now, on the other hand, we are offending the Southerners in three ways: Todd’s revived Blair Bill is too good a thing for niggers; the South is clamoring for a first classy embassy appointment; and the President’s nomination of Alwyn as Treasurer will raise a howl from Virginia to Texas.”
 
 ===Chinese===
-『我们需要南方的政治力量，』伊斯特利说；『不单是为了按我们的利益来制定国家立法，也是为了在各州法律上始终如此。尤其是，我们必须把他们拉拢过来，好抵消托德的蠢动。童工法案要么原封不动地通过，要么干脆毙掉。棉花检验法案——我们的主打法案——必须靠南方的票悄悄通过，而在关税那一团乱麻里，我们必须把棉花照应好。
-『另一方面，我们正在三个方面得罪南方人：托德复活的那项布莱尔法案，对黑鬼来说太便宜了；南方正嚷着要一个像样的一等大使馆职位；而总统提名阿尔文当财务长，将引来从弗吉尼亚到得克萨斯的一片哗然。』
+「我们需要南方的政治力量，」伊斯特利说；「不单是为了按我们的利益来制定国家立法，也是为了在各州法律上始终如此。尤其是，我们必须把他们拉拢过来，好抵消托德的蠢动。童工法案要么原封不动地通过，要么干脆毙掉。棉花检验法案——我们的主打法案——必须靠南方的票悄悄通过，而在关税那一团乱麻里，我们必须把棉花照应好。
+「另一方面，我们正在三个方面得罪南方人：托德复活的那项布莱尔法案，对黑鬼来说太便宜了；南方正嚷着要一个像样的一等大使馆职位；而总统提名阿尔文当财务长，将引来从弗吉尼亚到得克萨斯的一片哗然。」
 
 ===Original===
 “There is some strong influence back of Alwyn,” said Senator Smith; “not only are the Negroes enthused, but the President has daily letters from prominent whites.”
 “The strong influence is named Vanderpool,” Easterly drily remarked. “She’s playing a bigger political game than I laid out for her. That’s the devil with women: they can’t concentrate: they get too damned many side issues. Now, I offered her husband the French ambassadorship provided she’d keep the Southerners feeling good toward us. She’s hand in glove with the Southerners, all right; but she wants not only her husband’s appointment but this darkey’s too.”
 
 ===Chinese===
-『阿尔文背后有一股强力，』史密斯参议员说；『不光黑人们群情振奋，总统每天都收到知名白人的来信。』
-『这股强力的名字叫范德普尔，』伊斯特利干巴巴地说。『她玩的政治牌，比我替她摊的局大。女人就是这样叫人头疼：她们没法专心：扯进来太多该死的枝节。我当初许她丈夫法国大使，条件是她要让南方人对我们一直舒舒服服的。她跟南方人打得火热，这没错；可她不光要她丈夫的任命，还要这个黑佬的。』
+「阿尔文背后有一股强力，」史密斯参议员说；「不光黑人们群情振奋，总统每天都收到知名白人的来信。」
+「这股强力的名字叫范德普尔，」伊斯特利干巴巴地说。「她玩的政治牌，比我替她摊的局大。女人就是这样叫人头疼：她们没法专心：扯进来太多该死的枝节。我当初许她丈夫法国大使，条件是她要让南方人对我们一直舒舒服服的。她跟南方人打得火热，这没错；可她不光要她丈夫的任命，还要这个黑佬的。」
 
 ===Original===
 “But that’s been decided, hasn’t it?” put in Smith.
@@ -7552,9 +7554,9 @@ The various causes advocated by the Civic Club felt the impetus of the aggressiv
 The silent Jackson spoke up. “Congressman Cresswell’s wife has been very active, and Todd thinks they’ve got the South with them.”
 
 ===Chinese===
-『可那不是定了吗？』史密斯插话。
-『是啊，』伊斯特利嘟囔；『可已经把局面弄难了。无论如何，教育法案得立刻毙掉。不必再谈；不必再议——毙掉它，现在就毙。至于这个童工法案：托德的公民俱乐部在捣大乱。这是谁牵的头？』
-一直沉默的杰克逊开了口。『克雷斯韦尔众议员的太太一直很活跃，托德以为南方人是站在他们那边的。』
+「可那不是定了吗？」史密斯插话。
+「是啊，」伊斯特利嘟囔；「可已经把局面弄难了。无论如何，教育法案得立刻毙掉。不必再谈；不必再议——毙掉它，现在就毙。至于这个童工法案：托德的公民俱乐部在捣大乱。这是谁牵的头？」
+一直沉默的杰克逊开了口。「克雷斯韦尔众议员的太太一直很活跃，托德以为南方人是站在他们那边的。」
 
 ===Original===
 “Congressman Cresswell’s wife!” Easterly’s face was one great exclamation point. “Now what the devil does this mean?”
@@ -7562,9 +7564,9 @@ The silent Jackson spoke up. “Congressman Cresswell’s wife has been very act
 “But it’s treason!” Easterly shouted. “It will ruin the plans of the Combine to put this amended Child Labor Bill through. John Taylor has just written me that he’s starting mills at Toomsville, and that he depends on unrestricted labor conditions, as we must throughout the South. Doesn’t Cresswell know this?”
 
 ===Chinese===
-『克雷斯韦尔众议员的太太！』伊斯特利的脸成了一个巨大的惊叹号。『这究竟搞的什么名堂？』
-『我担心，』史密斯参议员说，『这也许是克雷斯韦尔的朋友想推他去谋法国大使。他是唯一有钱撑得起那个位子的南方人，据我所知，南方圈子里私下议得不少。』
-『可这是背叛！』伊斯特利大嚷。『它会毁了联合体促成修正童工法案通过的计划。约翰·泰勒刚写信给我，说他在图姆斯维尔开办纱厂，而他要仰仗不受限制的用工条件——这正如我们在整个南方所必须的那样。克雷斯韦尔难道不知道这些？』
+「克雷斯韦尔众议员的太太！」伊斯特利的脸成了一个巨大的惊叹号。「这究竟搞的什么名堂？」
+「我担心，」史密斯参议员说，「这也许是克雷斯韦尔的朋友想推他去谋法国大使。他是唯一有钱撑得起那个位子的南方人，据我所知，南方圈子里私下议得不少。」
+「可这是背叛！」伊斯特利大嚷。「让这个修正后的童工法案通过，会毁了联合体的计划。约翰·泰勒刚写信给我，说他在图姆斯维尔开办纱厂，而他要仰仗不受限制的用工条件——这正如我们在整个南方所必须的那样。克雷斯韦尔难道不知道这些？」
 
 ===Original===
 “Of course. I think it’s just a bluff. If he gets the appointment he’ll let the bill drop.”
@@ -7572,9 +7574,9 @@ The silent Jackson spoke up. “Congressman Cresswell’s wife has been very act
 Senator Smith presented the matter bluntly to Cresswell as soon as he saw him. “Which would the South prefer﻿—Todd’s Education Bill, or Alwyn’s appointment?”
 
 ===Chinese===
-『当然知道。我想这不过是虚张声势。他要是得了任命，就会让那法案自生自灭。』
-『我明白了——人人都在抬价，是吗？用不了多久，黑佬也要来敲我们竹杠了。行，去见克雷斯韦尔，把话跟他说重些。我得走了。给我发电报。』
-史密斯参议员一见到克雷斯韦尔，便直截了当地把这事摊开了。『南方更想要哪一个——是托德的教育法案，还是阿尔文的任命？』
+「当然知道。我想这不过是虚张声势。他要是得了任命，就会让那法案自生自灭。」
+「我明白了——人人都在抬价，是吗？用不了多久，黑佬也要来敲我们竹杠了。行，去见克雷斯韦尔，把话跟他说重些。我得走了。给我发电报。」
+史密斯参议员一见到克雷斯韦尔，便直截了当地把这事摊开了。「南方更想要哪一个——是托德的教育法案，还是阿尔文的任命？」
 
 ===Original===
 It was characteristic of Cresswell that the smaller matter of Stillings’ intrigue should interest him more than Todd’s measure, of which he knew nothing.
@@ -7585,10 +7587,10 @@ Smith, surprised, got out a copy and explained. Cresswell interrupted before he 
 
 ===Chinese===
 克雷斯韦尔的特点恰在于此：斯蒂林斯那桩小小的阴谋，比他一无所知的托德那个法案，更叫他上心。
-『托德的法案是什么？』哈里·克雷斯韦尔问，脸色阴了下来。
+「托德的法案是什么？」哈里·克雷斯韦尔问，脸色阴了下来。
 史密斯吃了一惊，找出一份副本解释起来。克雷斯韦尔还没等他说到一半就打断了他。
-『你看不出吗，』他怒道，『这会毁了咱们棉花联合体的盘算？』
-『我看得出，』史密斯答；『可它造成的即时危害，比不上修正后的童工法案。』
+「你看不出吗，」他怒道，「这会毁了咱们棉花联合体的盘算？」
+「我看得出，」史密斯答；「可它造成的即时危害，比不上修正后的童工法案。」
 
 ===Original===
 “What’s that?” demanded Cresswell, frowning again.
@@ -7599,12 +7601,12 @@ Senator Smith regarded him again: was Cresswell playing a shrewd game?
 “Nonsense!” he indignantly repudiated the measure. “That will never do; it’s as bad as the Education Bill.”
 
 ===Chinese===
-『什么危害？』克雷斯韦尔追问，又皱起眉。
+「什么危害？」克雷斯韦尔追问，又皱起眉。
 史密斯参议员又打量了他一回：克雷斯韦尔是在下一盘精明的棋吗？
-『这个，』他终于说，『不是你在推它吗？』
-『不是，』对方答。『从没听说过。』
-『可是——』史密斯参议员开了口，又顿住。他转身拿起一份公民俱乐部发的传单，上面仔细记述了他们修正并促成童工法案通过的努力。克雷斯韦尔读罢，把它丢到一边。
-『胡闹！』他愤愤地否决了这法案。『这绝不行；它跟教育法案一样糟。』
+「这个，」他终于说，「不是你在推它吗？」
+「不是，」对方答。「从没听说过。」
+「可是——」史密斯参议员开了口，又顿住。他转身拿起一份公民俱乐部发的传单，上面仔细记述了他们修正并促成童工法案通过的努力。克雷斯韦尔读罢，把它丢到一边。
+「胡闹！」他愤愤地否决了这法案。「这绝不行；它跟教育法案一样糟。」
 
 ===Original===
 “But your wife is encouraging it and we thought you were back of it.”
@@ -7615,11 +7617,11 @@ Cresswell bit his lip. “I shall speak to her; she does not realize what use th
 He hurried away, and Senator Smith felt a bit sorry for Mrs. Cresswell when he recalled the expression on her husband’s face.
 
 ===Chinese===
-『可你太太在推它，我们本以为你是背后的人。』
+「可你太太在推它，我们本以为你是背后的人。」
 克雷斯韦尔目瞪口呆地愣着。
-『我太太！』他倒吸一口气。随即他回过神。『是弄错了，』他补了一句；『克雷斯韦尔太太没授权他们签她的名字。』
-『她一直很活跃，』史密斯坚持，『我们自然都担心。』
-克雷斯韦尔咬了咬嘴唇。『我会跟她说；她没意识到他们在拿她一时的心血做什么文章。』
+「我太太！」他倒吸一口气。随即他回过神。「是弄错了，」他补了一句；「克雷斯韦尔太太没授权他们签她的名字。」
+「她一直很活跃，」史密斯坚持，「我们自然都担心。」
+克雷斯韦尔咬了咬嘴唇。「我会跟她说；她没意识到他们在拿她一时的心血做什么文章。」
 他匆匆走了，史密斯参议员回想起她丈夫脸上的神情，不禁对克雷斯韦尔太太生出一丝同情。
 
 ===Original===
@@ -7628,7 +7630,7 @@ Cresswell looked at her as she entered the library where he was waiting and smok
 
 ===Chinese===
 玛丽·克雷斯韦尔直到将近晚饭时分才回家；一进门，满身热忱的光彩。那天下午她的工作受到了特别的嘉许，她被邀请出任宣传委员会的主席。得知丈夫在家，她决心告诉他——做点有价值的事，感觉真好。说不定，还能让他也生出些兴趣。她想起托德夫妇，那个旧梦又隐隐地发了光。
-她走进书房——他正在那里等着、抽着烟——克雷斯韦尔打量着她。她衣衫凌乱、沾着泥，头发飞扬，脚上是厚厚的步行鞋，带着这一个月来渗进她血里的那股忙乱而有生气的神气。诚然，她双颊发光、双眼明亮，可他不以为然。在他心里，女人该是柔软而精致的，是丝绸、花边和莹莹的肌肤，他瞧不起女杰和『做生意』的女人。他冷冷地受了她的吻，玛丽的心一沉。她试着说两句欢快的招呼，可他打断了。
+她走进书房——他正在那里等着、抽着烟——克雷斯韦尔打量着她。她衣衫凌乱、沾着泥，头发飞扬，脚上是厚厚的步行鞋，带着这一个月来渗进她血里的那股忙乱而有生气的神气。诚然，她双颊发光、双眼明亮，可他不以为然。在他心里，女人该是柔软而精致的，是丝绸、花边和莹莹的肌肤，他瞧不起女杰和「做生意」的女人。他冷冷地受了她的吻，玛丽的心一沉。她试着说两句欢快的招呼，可他打断了。
 
 ===Original===
 “What’s this stuff about the Civic Club?” he began sharply.
@@ -7639,12 +7641,12 @@ Cresswell looked at her as she entered the library where he was waiting and smok
 “I did not think you were interested.”
 
 ===Chinese===
-『公民俱乐部那些事，是怎么回事？』他尖刻地开口。
-『怎么回事？』她茫然地反问。
-『我就是这么说的。』
-『我真不知道你说的是什么，』她生硬地答。『我是公民俱乐部的成员，一直在跟他们做事。』
-『你怎么不告诉我？』他说下去，怨气越发上来。
-『我以为你不感兴趣。』
+「公民俱乐部那些事，是怎么回事？」他尖刻地开口。
+「怎么回事？」她茫然地反问。
+「我就是这么说的。」
+「我真不知道你说的是什么，」她生硬地答。「我是公民俱乐部的成员，一直在跟他们做事。」
+「你怎么不告诉我？」他说下去，怨气越发上来。
+「我以为你不感兴趣。」
 
 ===Original===
 “Didn’t you know that this Child Labor business was opposed to my interests?”
@@ -7656,13 +7658,13 @@ The blood rushed to Cresswell’s face.
 “Why?”
 
 ===Chinese===
-『你不知道这童工的事跟我的利益相悖？』
-『亲爱的，我做梦也没想到。这固然是个共和党的法案；可你跟提出它的史密斯参议员看上去交情很好。我们不过是在设法改进它。』
-『倘若我们就不想让它改进呢？』
-『是有人这么说；可我不信有这样的——欺骗。』
+「你不知道这童工的事跟我的利益相悖？」
+「亲爱的，我做梦也没想到。这固然是个共和党的法案；可你跟提出它的史密斯参议员看上去交情很好。我们不过是在设法改进它。」
+「倘若我们就不想让它改进呢？」
+「是有人这么说；可我不信有这样的——欺骗。」
 血直冲上克雷斯韦尔的脸。
-『那么，从今往后，你把这个法案和公民俱乐部都丢开。』
-『为什么？』
+「那么，从今往后，你把这个法案和公民俱乐部都丢开。」
+「为什么？」
 
 ===Original===
 “Because I say so,” he retorted explosively, too angry to explain further.
@@ -7671,7 +7673,7 @@ Cresswell drooped a bit after eating, hesitated, and reflected. He had acted too
 He opened her boudoir door gently, and she stood before him radiant, clothed in silk and lace, her hair loosened. He paused, astonished. But she threw herself upon his neck, with a joyful, half hysterical cry.
 
 ===Chinese===
-『因为我说了算，』他爆发地反驳，气得不愿再多解释。
+「因为我说了算，」他爆发地反驳，气得不愿再多解释。
 她看着他——一道长长的、定定的、犀利的目光，这一眼所揭示的，比她以往所见的一切都多——随即转过身，缓缓上楼去了。她没下来吃晚饭，傍晚时分，医生被请了来。
 克雷斯韦尔饭后有些恹恹，犹豫着，思量着。他断定，自己在公民俱乐部这桩乱子里行事太轻慢了，可他也不愿退让。他要去看她，哄她一哄，但立场要硬。
 他轻轻推开她梳妆室的门，她站在他面前，光彩照人，一袭丝绸与花边，长发披散。他一怔，呆住了。可她扑到他颈上，发出一声欢喜的、近乎歇斯底里的叫喊。
@@ -7680,7 +7682,7 @@ He opened her boudoir door gently, and she stood before him radiant, clothed in 
 “I will give it all up﻿—everything! Willingly, willingly!” Her voice dropped abruptly to a tremulous whisper. “Oh, Harry! I﻿—I am to be the mother of a child!”
 
 ===Chinese===
-『我愿意把这一切都放下——什么都放下！心甘情愿，心甘情愿！』她的声音骤然落成颤抖的低语。『哦，哈里！我——我要做母亲了！』
+「我愿意把这一切都放下——什么都放下！心甘情愿，心甘情愿！」她的声音骤然落成颤抖的低语。「哦，哈里！我——我要做母亲了！」
 
 ## XXIX A Master of Fate / XXIX 命运的主宰
 
@@ -7694,13 +7696,13 @@ The vertical line in Caroline Wynn’s forehead became pronounced.
 “Is there anything in Washington that the South does not already own?”
 
 ===Chinese===
-『毫无疑问，怀恩小姐，』史密斯参议员正说着，『本区的学校将要改组。』
-『教育委员会也要废除？』她追问。
-『是的。权力将授予一位白人督学独揽。』
+「毫无疑问，怀恩小姐，」史密斯参议员正说着，「本区的学校将要改组。」
+「教育委员会也要废除？」她追问。
+「是的。权力将授予一位白人督学独揽。」
 卡罗琳·怀恩额头上那道竖纹变得分明起来。
-『这是谁的手笔，参议员？』她问。
-『这个嘛，这次变动背后自然有各方势力：在野的一派、改革派、集中责任的整体趋势，等等。但坦白说，决定性的因素，是南方的要求。』
-『华盛顿还有哪一样，是南方尚未据为己有的？』
+「这是谁的手笔，参议员？」她问。
+「这个嘛，这次变动背后自然有各方势力：在野的一派、改革派、集中责任的整体趋势，等等。但坦白说，决定性的因素，是南方的要求。」
+「华盛顿还有哪一样，是南方尚未据为己有的？」
 
 ===Original===
 Senator Smith smiled thinly.
@@ -7712,11 +7714,11 @@ Senator Smith smiled thinly.
 
 ===Chinese===
 史密斯参议员淡淡一笑。
-『不多了，』他干巴巴地说；『不过南方在我们手里。』
-『而代价的一部分，就是把本区的有色人种学校交到一个南方人手里，让我们在管理上彻底失语？』
-『一点不错，怀恩小姐。可你要是知道，正是黑人自己煽起了南方的这一要求，怕是要吃惊的。』
-『一点也不；您指的是那些有色人种报纸吧。』
-『正是，再加上蒂尔斯韦尔那些精明的文章；他的搭档斯蒂林斯又在克雷斯韦尔身上下功夫，大谈『放肆的黑人教师』，直到克雷斯韦尔发了疯似的要让南方接管学校。』
+「不多了，」他干巴巴地说；「不过南方在我们手里。」
+「而代价的一部分，就是把本区的有色人种学校交到一个南方人手里，让我们在管理上彻底失语？」
+「一点不错，怀恩小姐。可你要是知道，正是黑人自己煽起了南方的这一要求，怕是要吃惊的。」
+「一点也不；您指的是那些有色人种报纸吧。」
+「正是，再加上蒂尔斯韦尔那些精明的文章；他的搭档斯蒂林斯又在克雷斯韦尔身上下功夫，大谈『放肆的黑人教师』，直到克雷斯韦尔发了疯似的要让南方接管学校。」
 
 ===Original===
 “But what do Teerswell and Stillings want?”
@@ -7727,12 +7729,12 @@ Senator Smith smiled thinly.
 “I believe you can. Well, now, if Alwyn should act unwisely and offend the South, somebody else stands in line for the appointment.”
 
 ===Chinese===
-『可蒂尔斯韦尔和斯蒂林斯图的是什么？』
-『他们要布莱斯·阿尔文出丑。』
-『这话有点费解，』怀恩小姐沉吟。参议员加以阐明。
-『我们把华盛顿的学校交给南方，又毙掉教育法案，以换取他们对咱们一些法案的支持、以及对阿尔文任命的同意。你瞧，我说话坦白。』
-『我受得住，参议员。』
-『我相信你受得住。那么，倘若阿尔文行事失当、冒犯了南方，自然就有人排在他后面接这个任命。』
+「可蒂尔斯韦尔和斯蒂林斯图的是什么？」
+「他们要布莱斯·阿尔文出丑。」
+「这话有点费解，」怀恩小姐沉吟。参议员加以阐明。
+「我们把华盛顿的学校交给南方，又毙掉教育法案，以换取他们对咱们一些法案的支持、以及对阿尔文任命的同意。你瞧，我说话坦白。」
+「我受得住，参议员。」
+「我相信你受得住。那么，倘若阿尔文行事失当、冒犯了南方，自然就有人排在他后面接这个任命。」
 
 ===Original===
 “As Treasurer?” she asked in surprise.
@@ -7741,10 +7743,10 @@ Senator Smith smiled thinly.
 “Too easily, I fear﻿—unless *you* are very careful. Alwyn has been working like a beaver for the National Education Bill. He’s been in to see me several times, as you probably know. His heart is set on it. He regards its passage as a sort of vindication of his defence of the party.”
 
 ===Chinese===
-『接财务长？』她惊讶地问。
-『哦，不，他们没那么傻，不会提这个；那会触怒他们的靠山——或者我该说他们的工具，南方人。不，他们要的只是财政部注册司长和副司长。这是有色人多年担任过的职位，对他们而言已算雄心勃勃了；斯蒂林斯正是这样向克雷斯韦尔和他的朋友们保证的。』
-『我明白了，』怀恩小姐慢慢地承认。『可他们指望怎样让阿尔文先生栽跟头呢？』
-『太容易了，我怕——除非*你*格外小心。阿尔文为全国教育法案像只河狸似的卖力。他也来见过我好几回，你多半知道。他一颗心全扑在上面了。他把这法案的通过，视作他当初为党辩护的一种正名。』
+「接财务长？」她惊讶地问。
+「哦，不，他们没那么傻，不会提这个；那会触怒他们的靠山——或者我该说他们的工具，南方人。不，他们要的只是财政部注册司长和副司长。这是有色人多年担任过的职位，对他们而言已算雄心勃勃了；斯蒂林斯正是这样向克雷斯韦尔和他的朋友们保证的。」
+「我明白了，」怀恩小姐慢慢地承认。「可他们指望怎样让阿尔文先生栽跟头呢？」
+「太容易了，我怕——除非*你*格外小心。阿尔文为全国教育法案像只河狸似的卖力。他也来见过我好几回，你多半知道。他一颗心全扑在上面了。他把这法案的通过，视作他当初为党辩护的一种正名。」
 
 ===Original===
 “Yes.”
@@ -7757,14 +7759,14 @@ Senator Smith smiled thinly.
 “Shrewd Mr. Stillings,” the Senator corrected; “but perhaps too shrewd. Suppose Mr. Alwyn should take this occasion to make a thorough defence of the party?”
 
 ===Chinese===
-『是的。』
-『如今，党已经把这法案彻底丢开了，阿尔文不乐意。他要是掉过头来攻击党——』
-『他不会的，』怀恩小姐叫起来，这一惊泄了底，叫人看出她原也没把握。
-『你可知道，他将被邀请，给有色人种高中的毕业生做主旨演讲？』
-『可是，』她反对。『他们已经选定了约翰逊主教；我——』
-『我知道你选了，』参议员笑道，『可法官接到了上头的命令。』
-『精明的蒂尔斯韦尔先生，』怀恩小姐睿智地点评。
-『精明的斯蒂林斯先生，』参议员纠正；『不过也许太精明了。倘若阿尔文先生借这机会，替党做一番彻头彻尾的辩护呢？』
+「是的。」
+「如今，党已经把这法案彻底丢开了，阿尔文不乐意。他要是掉过头来攻击党——」
+「他不会的，」怀恩小姐叫起来，这一惊泄了底，叫人看出她原也没把握。
+「你可知道，他将被邀请，给有色人种高中的毕业生做主旨演讲？」
+「可是，」她反对。「他们已经选定了约翰逊主教；我——」
+「我知道你选了，」参议员笑道，「可法官接到了上头的命令。」
+「精明的蒂尔斯韦尔先生，」怀恩小姐睿智地点评。
+「精明的斯蒂林斯先生，」参议员纠正；「不过也许太精明了。倘若阿尔文先生借这机会，替党做一番彻头彻尾的辩护呢？」
 
 ===Original===
 “But﻿—will he?”
@@ -7773,10 +7775,10 @@ Miss Wynn walked slowly up Pennsylvania Avenue with a smile on her face.
 “I did not give him the credit,” she declared, repeating it; “I did not give him the credit. Here I was, playing an alluring game on the side, and my dear Tom transforms it into a struggle for bread and butter; for of course, if the Board of Education goes, I lose my place.” She lifted her head and stared along the avenue.
 
 ===Chinese===
-『可是——他会吗？』
-『这就轮到你出场了，』史密斯参议员起身指出，『也是这次面谈的真正缘由。我们全靠你，把党从一个难堪的坑里拽出来。』他和来客握了握手。
+「可是——他会吗？」
+「这就轮到你出场了，」史密斯参议员起身指出，「也是这次面谈的真正缘由。我们全靠你，把党从一个难堪的坑里拽出来。」他和来客握了握手。
 怀恩小姐沿宾夕法尼亚大道慢慢走着，脸上带着笑。
-『我倒没把他算到这份上，』她声明，又重复了一遍；『我倒没把他算到这份上。我本来还在一边玩着一局挺带劲的游戏，我亲爱的汤姆却把它变成了谋饭碗的搏斗；因为教育委员会要是没了，我自然也丢了位子。』她昂起头，沿着大道望去。
+「我倒没把他算到这份上，」她声明，又重复了一遍；「我倒没把他算到这份上。我本来还在一边玩着一局挺带劲的游戏，我亲爱的汤姆却把它变成了谋饭碗的搏斗；因为教育委员会要是没了，我自然也丢了位子。」她昂起头，沿着大道望去。
 
 ===Original===
 A bitterness dawned in her eyes. The whole street was a living insult to her. Here she was, an American girl by birth and breeding, a daughter of citizens who had fought and bled and worked for a dozen generations on this soil; yet if she stepped into this hotel to rest, even with full purse, she would be politely refused accommodation. Should she attempt to go into this picture show she would be denied entrance. She was thirsty with the walk; but at yonder fountain the clerk would roughly refuse to serve her. It was lunch time; there was no place within a mile where she was allowed to eat. The revolt deepened within her.
@@ -7790,7 +7792,7 @@ This was the thing poor blind Bles was trying to attack by “appeals” for “
 
 ===Chinese===
 这些已知的、明确的歧视之外，还有那未知的、阴魂不散的。在那边的店里，没什么能拦住伙计格外地放肆；在那边的电车上，售票员可能把他的礼貌全留给白人；这个警察的本分，就是把黑人和棕色皮肤的人摁在他们的位置上。这一切卡罗琳·怀恩都想到了，随即笑了笑。
-这就是可怜的、盲目的布莱斯，想靠『呼吁』『正义』去攻讦的东西。胡扯！人会向那头掐住自己脖子的红眼野兽『呼吁』吗？不会。他会稳住自己，直视死亡的眼睛，轻声细语，碰碰运气。于是怀恩小姐稳住了自己，朝一个路过的熟人欢快地挥挥手，又去一家百货店配了几条缎带。那伙计是新来的，急于卖货。
+这就是可怜的、盲目的布莱斯，想靠「呼吁」「正义」去攻讦的东西。胡扯！人会向那头掐住自己脖子的红眼野兽「呼吁」吗？不会。他会稳住自己，直视死亡的眼睛，轻声细语，碰碰运气。于是怀恩小姐稳住了自己，朝一个路过的熟人欢快地挥挥手，又去一家百货店配了几条缎带。那伙计是新来的，急于卖货。
 
 ===Original===
 Meantime her brain was busy. She had a hard task before her. Alwyn’s absurd conscience and quixotic ideas were difficult to cope with. After his last indiscreet talk she had ventured deftly to remonstrate, and she well remembered the conversation.
@@ -7803,12 +7805,12 @@ Meantime her brain was busy. She had a hard task before her. Alwyn’s absurd co
 
 ===Chinese===
 与此同时，她脑子没闲着。摆在她面前的是一桩难事。阿尔文那荒唐的良心和堂吉诃德式的念头，难对付得很。上回他说了些轻率的话之后，她曾婉转地劝过，那番对话她记得清楚。
-『我说的难道不是实情？』他曾问。
-『完全属实。这就是把它说出口的理由吗？』
-『事实总该让人知道。』
-『是，可该由你来揭穿吗？』
-『不是我，那由谁？』
-『某个在旁处没那么顶用、我又不那么喜欢的人。』
+「我说的难道不是实情？」他曾问。
+「完全属实。这就是把它说出口的理由吗？」
+「事实总该让人知道。」
+「是，可该由你来揭穿吗？」
+「不是我，那由谁？」
+「某个在旁处没那么顶用、我又不那么喜欢的人。」
 
 ===Original===
 “Carrie,” he had been intensely earnest. “I want to do the best thing, but I’m puzzled. I wonder if I’m selling my birthright for six thousand dollars?”
@@ -7819,11 +7821,11 @@ Meantime her brain was busy. She had a hard task before her. Alwyn’s absurd co
 Well, she must begin again. As she had hoped, he was waiting for her when she reached home. She welcomed him cordially, made a little music for him, and served tea.
 
 ===Chinese===
-『卡丽，』他曾极其热切。『我想做最对的事，可我犯难。我疑心自己是不是在用长子权换六千块钱？』
-『拿不准的时候，就换了罢。』
-『可这正是疑心所在：我也许能感化人；我也许能叫瞎子睁眼；我也许能掀起一场为黑人争权利的十字军。』
-『别信这个；没用的；我们在这国度里永远也争不到权利。』
-『你不信这个！』他惊骇地脱口而出。
+「卡丽，」他曾极其热切。「我想做最对的事，可我犯难。我疑心自己是不是在用长子权换六千块钱？」
+「拿不准的时候，就换了罢。」
+「可这正是疑心所在：我也许能感化人；我也许能叫瞎子睁眼；我也许能掀起一场为黑人争权利的十字军。」
+「别信这个；没用的；我们在这国度里永远也争不到权利。」
+「你不信这个！」他惊骇地脱口而出。
 那么，她得从头再来。如她所愿，她到家时他正等着。她热忱地迎他，为他弹了一曲，端上茶。
 
 ===Original===
@@ -7836,13 +7838,13 @@ Well, she must begin again. As she had hoped, he was waiting for her when she re
 “Yes, and probably your nomination will come before the speech and confirmation after.”
 
 ===Chinese===
-『布莱斯，』她说，『反对派给你布下了一个相当精明的陷阱。』
-『什么？』他心不在焉地问。
-『他们要让你当选高中毕业典礼的演讲人。』
-『我？胡扯！』
-『就是你——而且不是胡扯，『教育』会是你顺理成章的题目。说真的，他们运作得使党的头头们都指望着，你来替他们放弃教育法案一事辩护。』
-『什么！』
-『是的，而且你的提名多半会在演讲之前下来，确认在演讲之后。』
+「布莱斯，」她说，「反对派给你布下了一个相当精明的陷阱。」
+「什么？」他心不在焉地问。
+「他们要让你当选高中毕业典礼的演讲人。」
+「我？胡扯！」
+「就是你——而且不是胡扯，『教育』会是你顺理成章的题目。说真的，他们运作得使党的头头们都指望着，你来替他们放弃教育法案一事辩护。」
+「什么！」
+「是的，而且你的提名多半会在演讲之前下来，确认在演讲之后。」
 
 ===Original===
 Bles walked the floor excitedly for a while and then sat down and smiled.
@@ -7855,10 +7857,12 @@ Bles walked the floor excitedly for a while and then sat down and smiled.
 
 ===Chinese===
 布莱斯激动地在屋里来回走了几圈，然后坐下，笑了。
-『这一手很精明，』他说；『可我觉得我得谢谢他们。』
-『我可不谢。不过嘛——
+「这一手很精明，」他说；「可我觉得我得谢谢他们。」
+「我可不谢。不过嘛——
 
-> 「『眼见那工兵被自家的炮仗炸上天，倒是一桩乐事。』」』
+> 『眼见那工兵被自家的炮仗
+
+ 炸上天，倒是一桩乐事。』」
 
 ===Original===
 Bles mused and she watched him covertly. Suddenly she leaned over.
@@ -7868,7 +7872,7 @@ He did not discuss the matter, and she was equally reticent; but when he entered
 
 ===Chinese===
 布莱斯沉吟，她悄悄地观察他。忽然她倾过身来。
-『再者，』她说，『大约就在那个日子，我有可能丢掉教书的差事。』
+「再者，」她说，「大约就在那个日子，我有可能丢掉教书的差事。」
 他飞快地看她一眼，她便解释了学校管理上即将到来的那场变革。
 他没有讨论这事，她也同样缄默；可当他走进寓所大门、收起邮件、缓缓登上楼梯时，他这一生的战斗来了。
 
@@ -7892,13 +7896,13 @@ The cold sweat oozed on his face; throwing up the window, he drank in the Spring
 
 ===Chinese===
 他把报纸一摔，热血在耳畔轰鸣。那叫人作呕的念头是：这是真的。他若真做了那篇被要求的演讲，便像一条听主人号令的狗。
-冷汗渗上了他的脸；他推开窗，大口吸着春风，凝视这座他曾觉得那样迷人的城市。不知怎的，它看着像那片沼泽，只是不如沼泽美；他伸展双臂，唇间吐出一个名字——『佐拉！』
+冷汗渗上了他的脸；他推开窗，大口吸着春风，凝视这座他曾觉得那样迷人的城市。不知怎的，它看着像那片沼泽，只是不如沼泽美；他伸展双臂，唇间吐出一个名字——「佐拉！」
 
 ===Original===
 He turned hastily to his desk and looked at the other piece of mail﻿—a single sealed note carefully written on heavy paper. He did not recognize the handwriting. Then his mind flew off again. What would they say if he failed to get the office? How they would silently hoot and jeer at the upstart who suddenly climbed so high and fell. And Carrie Wynn﻿—poor Carrie, with her pride and position dragged down in his ruin: how would she take it? He writhed in soul. And yet, to be a man; to say calmly, “No”; to stand in that great audience and say, “My people first and last”; to take Carrie’s hand and together face the world and struggle again to newer finer triumphs﻿—all this would be very close to attainment of the ideal. He found himself staring at the little letter. Would she go? Would she, could she, lay aside her pride and cynicism, her dainty ways and little extravagances? An odd fancy came to him: perhaps the answer to the riddle lay sealed within the envelope he fingered.
 
 ===Chinese===
-他急忙转身回到书桌前，看另一件邮件——一封封了口的短信，工整地写在厚信纸上。他认不出这字迹。随即他的心思又飞远了。他若是丢了这官位，他们会怎么说？他们该怎样暗暗嗤笑、讥诮这个骤然爬得这么高又栽下来的人。而卡丽·怀恩——可怜的卡丽，她的骄傲和地位要随着他的倾覆一同被拖下水：她怎么受得了？他的灵魂在扭动。然而，做一个男子汉；平静地说一声『不』；站在那广大的听众面前说：『我的族人，从头到尾，是第一位的』；牵起卡丽的手，一同面对世界，重新奋斗，去争更崭新、更精微的胜利——这一切，都将近乎达成那个理想。他发觉自己正盯着那封小信。她会走吗？她肯不肯、能不能放下她的骄傲和愤世、她的精致做派和那些小小的奢靡？一个古怪的念头冒上来：也许这谜语的答案，就封在他指间的这只信封里。
+他急忙转身回到书桌前，看另一件邮件——一封封了口的短信，工整地写在厚信纸上。他认不出这字迹。随即他的心思又飞远了。他若是丢了这官位，他们会怎么说？他们该怎样暗暗嗤笑、讥诮这个骤然爬得这么高又栽下来的人。而卡丽·怀恩——可怜的卡丽，她的骄傲和地位要随着他的倾覆一同被拖下水：她怎么受得了？他的灵魂在扭动。然而，做一个男子汉；平静地说一声「不」；站在那广大的听众面前说：「我的族人，从头到尾，是第一位的」；牵起卡丽的手，一同面对世界，重新奋斗，去争更崭新、更精微的胜利——这一切，都将近乎达成那个理想。他发觉自己正盯着那封小信。她会走吗？她肯不肯、能不能放下她的骄傲和愤世、她的精致做派和那些小小的奢靡？一个古怪的念头冒上来：也许这谜语的答案，就封在他指间的这只信封里。
 
 ===Original===
 He opened it. Within lay four lines of writing﻿—no more﻿—no address, no signature; simply the words:
@@ -7913,10 +7917,10 @@ He stared at the lines. Eleven o’clock﻿—twelve﻿—one﻿—chimed the de
 ===Chinese===
 他拆开它。里面是四行字——再没有别的——没有地址，没有署名；只有这些话：
 
-> 「『任那门道如何狭窄，
+> 「任那门道如何狭窄，
  任那卷册如何载满刑谴；
  我是我命运的主宰，
- 我是我灵魂的统帅。』」
+ 我是我灵魂的统帅。」
 
 他凝视着这几行。十一点——十二点——一点——低沉嗓音的钟在外面敲响，阿尔文这才上床。
 
@@ -7938,13 +7942,13 @@ Mrs. Vanderpool heard Miss Wynn’s story next day with some inward dismay. Real
 “And if that strong influence were found?” said Mrs. Vanderpool thoughtfully.
 
 ===Chinese===
-『可我并不认识阿尔文先生。』
-『我还以为您认识；您极力举荐过他。』
-『在南方时我略有耳闻，在这里我也关注过他的前程。』
-『这样的前程此刻被毁，未免太可惜了。』
-『可有这个必要吗？倘若他维护教育法案呢？』
-『还要批评本党？』怀恩小姐问。『那要拉他过来，得费大力气。』
-『要是这大力气找得到呢？』范德普尔太太若有所思地说。
+「可我并不认识阿尔文先生。」
+「我还以为您认识；您极力举荐过他。」
+「在南方时我略有耳闻，在这里我也关注过他的前程。」
+「这样的前程此刻被毁，未免太可惜了。」
+「可有这个必要吗？倘若他维护教育法案呢？」
+「还要批评本党？」怀恩小姐问。「那要拉他过来，得费大力气。」
+「要是这大力气找得到呢？」范德普尔太太若有所思地说。
 
 ===Original===
 “It would surely involve some other important concession to the South.”
@@ -7953,9 +7957,9 @@ Mrs. Vanderpool looked up, and an interjection hovered on her lips. Was it possi
 Miss Wynn hesitated. She had not succeeded even in guessing the source of Mrs. Vanderpool’s interest in Alwyn, and without that her appeal was but blind groping. She stopped on her way to the door to admire a bronze statuette and find time to think.
 
 ===Chinese===
-『那势必牵连着，要对南方做出某些别的重要让步。』
+「那势必牵连着，要对南方做出某些别的重要让步。」
 范德普尔太太抬起头，一声惊叹悬在唇边。难道阿尔文男子气概的代价，会是她丈夫去巴黎的任命吗？倘若真是如此呢？
-『我尽力而为，』她和气地说；『可我怕也帮不上多少忙。』
+「我尽力而为，」她和气地说；「可我怕也帮不上多少忙。」
 怀恩小姐犹豫了。她连范德普尔太太为何对阿尔文上心都猜不透，少了这一层，她的请求不过是盲人摸象。她在走向门口的途中停下，赞赏一尊青铜小像，也好争取点时间想想。
 
 ===Original===
@@ -7966,11 +7970,11 @@ On the way up town she concluded that there was but one chance of success: she m
 “What will you say in your speech?” she asked him that night as he rose to go.
 
 ===Chinese===
-『您对青铜器有兴趣？』范德普尔太太问。
-『哦，不；我可穷多了。不过我在雕塑上略有些涉猎。』
-『当真？』范德普尔太太流露出一点兴趣，怀恩小姐却不得不带着不多的一点收获告辞了。
+「您对青铜器有兴趣？」范德普尔太太问。
+「哦，不；我可穷多了。不过我在雕塑上略有些涉猎。」
+「当真？」范德普尔太太流露出一点兴趣，怀恩小姐却不得不带着不多的一点收获告辞了。
 回城里的路上，她断定成功只有一线机会：她得替阿尔文写那篇演讲。她拿出当机立断的性子，立刻着手筹划。
-『你那篇演讲打算说什么？』那天晚上他起身要走时，她问。
+「你那篇演讲打算说什么？」那天晚上他起身要走时，她问。
 
 ===Original===
 He looked at her and she wavered slightly under his black eyes. The fight was becoming a little too desperate even for her steady nerves.
@@ -7980,8 +7984,8 @@ She asked herself why she had been so foolish; and yet, somehow, sitting there a
 
 ===Chinese===
 他看着她，在那双黑眼睛下她微微动摇了。这场较量即便对她那稳健的神经而言，也开始太凶险了些。
-『你总不至于要我不老实吧？』他问。
-『不至于，』她不由自主地答，话一出口便后悔了。他给了她一个少有的、甜美的微笑，随即起身，她还没领会他的意图，他已吻过她的手，走了。
+「你总不至于要我不老实吧？」他问。
+「不至于，」她不由自主地答，话一出口便后悔了。他给了她一个少有的、甜美的微笑，随即起身，她还没领会他的意图，他已吻过她的手，走了。
 她问自己怎么这般蠢；然而，不知怎的，独自坐在炉光里，她有生以来头一回为自己超越了阴谋诡计而高兴。继而她叹息、微笑，又开始重新盘算。后来蒂尔斯韦尔来了，还带来了他的朋友斯蒂林斯。他们见到的女主人快快活活、妙语如珠。
 
 ===Original===
@@ -8000,10 +8004,10 @@ Did he understand? She was not sure. She was sorry she had said it; but she mean
 
 ===Chinese===
 大日子到了。他有她的笔记、她的建议、她的暗示，可她也不知道他最终会说什么。
-『你来听吗？』他问。
-『不来，』她低声说。
-『这样最好，』他说，随即慢慢补了一句，『我不愿你有一天鄙视我。』
-她尖锐地回：『我就是要鄙视你！』
+「你来听吗？」他问。
+「不来，」她低声说。
+「这样最好，」他说，随即慢慢补了一句，「我不愿你有一天鄙视我。」
+她尖锐地回：「我就是要鄙视你！」
 他懂了吗？她拿不准。她后悔说了这话；可她说得狠狠地、是真心的。随后他离开她——已是下午四点，而他八点开讲。
 
 ===Original===
@@ -8011,7 +8015,7 @@ In the morning she came down early, despite some dawdling over her toilet. She b
 She laid the paper aside and slowly finished her coffee. A few minutes later she went to her desk and sat there so long that she started at hearing the clock strike nine.
 
 ===Chinese===
-早上她起了个大早，盥洗时虽有几分磨蹭。她把晨报带进餐厅，坐着边喝咖啡边看。她往后一靠，从容地浏览标题。头版上不过是一桩离婚、一场革命、一家新托拉斯。她又抿了一口咖啡，翻过一页。就在那儿：『有色人种高中落幕——黑人次演说家恶毒攻击共和党。』
+早上她起了个大早，盥洗时虽有几分磨蹭。她把晨报带进餐厅，坐着边喝咖啡边看。她往后一靠，从容地浏览标题。头版上不过是一桩离婚、一场革命、一家新托拉斯。她又抿了一口咖啡，翻过一页。就在那儿：「有色人种高中落幕——黑人演说家恶毒攻击共和党。」
 她把报纸搁在一边，慢慢喝完咖啡。几分钟后她走到书桌前坐下，坐得那样久，听见钟敲九点时猛地一惊。
 
 ===Original===
@@ -8022,7 +8026,7 @@ When she reached home Stillings was there, and they talked earnestly. The bell r
 ===Chinese===
 一天过去了。她放学回家时买了一份晚报。得知参议院否决了阿尔文的提名；萨缪尔·斯蒂林斯被提名并确认为财政部注册司长，而汤姆·蒂尔斯韦尔先生将任其副手；又，改组教育委员会的法案也已通过——她对这一切并不意外。她写了两张便条，出门散步时顺道寄了。
 她到家时斯蒂林斯在，两人谈得恳切。门铃猛烈地响起来。蒂尔斯韦尔冲了进来。
-『嘿，卡丽！』他急切地叫。
+「嘿，卡丽！」他急切地叫。
 
 ===Original===
 “Well, Tom,” she responded, giving him a languid hand. Stillings rose and departed. Teerswell nodded and said:
@@ -8034,13 +8038,13 @@ When she reached home Stillings was there, and they talked earnestly. The bell r
 “With his bargain?” quickly. “Yes.”
 
 ===Chinese===
-『嘿，汤姆，』她应，慵懒地递给他一只手。斯蒂林斯起身走了。蒂尔斯韦尔点点头，说：
-『那么，你觉得昨晚怎样？』
-『听说是篇了不起的演说。』
-『一篇蠢演说——我算下来，这篇演说让他损失了两万四到四万八千块。』
-『说不定他对这买卖很满意。』
-『说不定。你呢？』
-『对他的买卖？』她飞快地说。『满意。』
+「嘿，汤姆，」她应，慵懒地递给他一只手。斯蒂林斯起身走了。蒂尔斯韦尔点点头，说：
+「那么，你觉得昨晚怎样？」
+「听说是篇了不起的演说。」
+「一篇蠢演说——我算下来，这篇演说让他损失了两万四到四万八千块。」
+「说不定他对这买卖很满意。」
+「说不定。你呢？」
+「对他的买卖？」她飞快地说。「满意。」
 
 ===Original===
 “No,” he pressed her, “with your bargain?”
@@ -8052,13 +8056,13 @@ When she reached home Stillings was there, and they talked earnestly. The bell r
 “Come. See what I’ve bought. You know I have a salary now.” He produced a ring with a small diamond cluster.
 
 ===Chinese===
-『不，』他逼问，『对你自己的买卖呢？』
-『什么买卖？』她闪避。
-『嫁给他呀。』
-『哦，不；那告吹了。』
-『吹了？』蒂尔斯韦尔欢喜地叫。『好极了！从一开始就是犯傻——那个黑人乡下——』
-『轻点儿，』怀恩小姐制止他。『我这习惯还没戒掉。』
-『来。瞧我买了什么。你知道我现在有薪水了。』他拿出一枚镶着一小簇钻石的戒指。
+「不，」他逼问，「对你自己的买卖呢？」
+「什么买卖？」她闪避。
+「嫁给他呀。」
+「哦，不；那告吹了。」
+「吹了？」蒂尔斯韦尔欢喜地叫。「好极了！从一开始就是犯傻——那个黑人乡下——」
+「轻点儿，」怀恩小姐制止他。「我这习惯还没戒掉。」
+「来。瞧我买了什么。你知道我现在有薪水了。」他拿出一枚镶着一小簇钻石的戒指。
 
 ===Original===
 “How pretty!” she said, taking it and looking at it. Then she handed it back.
@@ -8069,12 +8073,12 @@ She looked at him queerly.
 “I have. This is still another.” And uncovering her hand she showed a ring with a large and beautiful diamond.
 
 ===Chinese===
-『真漂亮！』她说，接过来端详。然后又递还给他。
-他快活地笑。『它是你的了，卡丽。你要嫁给我。』
+「真漂亮！」她说，接过来端详。然后又递还给他。
+他快活地笑。「它是你的了，卡丽。你要嫁给我。」
 她怪怪地看着他。
-『是吗？可我已经另有一枚戒指了，』她说。
-『哦，把阿尔文那枚退回去就是。』
-『退过了。这又是另一枚。』她把手上的覆盖物一掀，露出一枚镶着一颗又大又美的钻石的戒指。
+「是吗？可我已经另有一枚戒指了，」她说。
+「哦，把阿尔文那枚退回去就是。」
+「退过了。这又是另一枚。」她把手上的覆盖物一掀，露出一枚镶着一颗又大又美的钻石的戒指。
 
 ===Original===
 He rose. “Whose is that?” he demanded apprehensively.
@@ -8087,14 +8091,14 @@ He stared at her helplessly. “I﻿—I﻿—don’t understand!” he stammere
 “No,” she coolly interrupted, “to the Register of the Treasury.”
 
 ===Chinese===
-他站起身。『这是谁的？』他不安地质问。
-『我的——』她的眼睛迎上他的。
-『可谁送给你的？』
-『斯蒂林斯先生，』是柔软的回答。
-他无助地瞪着她。『我——我——不明白！』他结巴。
-『这个嘛，长话短说，我跟斯蒂林斯先生订婚了。』
-『什么！跟那个扁头的——』
-『不，』她冷冷地打断，『是跟财政部注册司长。』
+他站起身。「这是谁的？」他不安地质问。
+「我的——」她的眼睛迎上他的。
+「可谁送给你的？」
+「斯蒂林斯先生，」是柔软的回答。
+他无助地瞪着她。「我——我——不明白！」他结巴。
+「这个嘛，长话短说，我跟斯蒂林斯先生订婚了。」
+「什么！跟那个扁头的——」
+「不，」她冷冷地打断，「是跟财政部注册司长。」
 
 ===Original===
 The man was too dumbfounded, too overwhelmed for coherent speech.
@@ -8104,9 +8108,9 @@ She motioned him to a chair. He obeyed like one in a trance.
 
 ===Chinese===
 这男人惊得目瞪口呆、五雷轰顶，话都说不囫囵了。
-『可——可——来吧；看在上帝的份上——你何苦把自己糟蹋在——在这样一个——你在开玩笑——你——』
+「可——可——来吧；看在上帝的份上——你何苦把自己糟蹋在——在这样一个——你在开玩笑——你——」
 她示意他坐下。他像梦游似的照做了。
-『好了，汤姆，冷静些。我还是奶娃娃的时候爱过你，可那早过去了。如今，汤姆，你是个叫人受不了的无赖，而我嘛——我也太像你了，一家子里容不下两个。』
+「好了，汤姆，冷静些。我还是奶娃娃的时候爱过你，可那早过去了。如今，汤姆，你是个叫人受不了的无赖，而我嘛——我也太像你了，一家子里容不下两个。」
 
 ===Original===
 “But, Stillings!” he burst forth, almost in tears. “The snake﻿—what is he?”
@@ -8116,11 +8120,11 @@ She laughed.
 “I think he is. But he’s such an exceptional rascal; he appeals to me. You know, Tom, we’re all more or less rascally﻿—except one.”
 
 ===Chinese===
-『可是，斯蒂林斯！』他几乎要落泪地爆发出来。『那条蛇——他算什么东西？』
-『几乎跟你一样坏，我承认；可他有四千块的年薪，又有攒得住钱的脑子。说真的，我需要它；因为，多亏了你的政治活动，我自己的位子没了。』
-『可他是个——该死的无赖！』受伤的自负这会儿占了上风。
+「可是，斯蒂林斯！」他几乎要落泪地爆发出来。「那条蛇——他算什么东西？」
+「几乎跟你一样坏，我承认；可他有四千块的年薪，又有攒得住钱的脑子。说真的，我需要它；因为，多亏了你的政治活动，我自己的位子没了。」
+「可他是个——该死的无赖！」受伤的自负这会儿占了上风。
 她笑起来。
-『我也这么想。可他是个出类拔萃的无赖；正对我的胃口。你知道的，汤姆，咱们多少都有点无赖——除了一个人。』
+「我也这么想。可他是个出类拔萃的无赖；正对我的胃口。你知道的，汤姆，咱们多少都有点无赖——除了一个人。」
 
 ===Original===
 “Except who?” he asked quickly.
@@ -8129,10 +8133,10 @@ She laughed.
 “Yes,” she slowly agreed. “Bles Alwyn, the Fool﻿—and the Man. But by grace of the Negro Problem, I cannot afford to marry a man﻿—Hark! Someone is on the steps. I’m sure it’s Bles. You’d better go now. Don’t attempt to fight with him; he’s very strong. Good night.”
 
 ===Chinese===
-『除了谁？』他急切地问。
-『布莱斯·阿尔文。』
-『那个傻子！』
-『是的，』她慢慢地点头。『布莱斯·阿尔文，那个傻子——也是那个男子汉。可承蒙黑人问题的恩典，我可嫁不起一个男子汉——听！台阶上有人。准是布莱斯。你最好这就走吧。别想跟他动手；他力气很大。晚安。』
+「除了谁？」他急切地问。
+「布莱斯·阿尔文。」
+「那个傻子！」
+「是的，」她慢慢地点头。「布莱斯·阿尔文，那个傻子——也是那个男子汉。可承蒙黑人问题的恩典，我可嫁不起一个男子汉——听！台阶上有人。准是布莱斯。你最好这就走吧。别想跟他动手；他力气很大。晚安。」
 
 ===Original===
 Alwyn entered. He didn’t notice Teerswell as he passed out. He went straight to Miss Wynn holding a crumpled note, and his voice faltered a little.
@@ -8144,11 +8148,11 @@ Alwyn entered. He didn’t notice Teerswell as he passed out. He went straight t
 
 ===Chinese===
 阿尔文进来。蒂尔斯韦尔出去时他都没留意。他径直走向怀恩小姐，手里捏着一张揉皱的便条，嗓音有点颤。
-『你是当真的？』
-『是的，布莱斯。』
-『为什么？』
-『因为我自私，而且——渺小。』
-『不，你不渺小。你想渺小；可算了罢，卡丽；这不值得。来，咱们本本分分地穷——而自由。』
+「你是当真的？」
+「是的，布莱斯。」
+「为什么？」
+「因为我自私，而且——渺小。」
+「不，你不渺小。你想渺小；可算了罢，卡丽；这不值得。来，咱们本本分分地穷——而自由。」
 
 ===Original===
 She regarded him a moment, searchingly, then a look half quizzical, half sorrowful came into her eyes. She put both her hands on his shoulders and said as she kissed his lips:
@@ -8156,7 +8160,7 @@ She regarded him a moment, searchingly, then a look half quizzical, half sorrowf
 
 ===Chinese===
 她探究地端详了他片刻，随即一种半是揶揄、半是哀伤的神情浮上她眼里。她把双手搭在他肩上，吻着他的唇说：
-『布莱斯，你几乎要说服我——去做个傻子了。去吧。』
+「布莱斯，你几乎要说服我——去做个傻子了。去吧。」
 
 ## XXX The Return of Zora / XXX 佐拉归来
 
@@ -8166,7 +8170,7 @@ The paper in Mrs. Vanderpool’s hands fell quickly to her lap, and she gazed ac
 As she gazed that odd mirage of other days haunted her again. She did not seem to see her maid, nor the white and satin morning-room. She saw, with some long inner sight, a vast hall with mighty pillars; a smooth, marbled floor and a great throng whose silent eyes looked curiously upon her. Strange carven beasts gazed on from a setting of rich, barbaric splendor and she herself﻿—the Liar﻿—lay in rags before the gold and ivory of that lofty throne whereon sat Zora.
 
 ===Chinese===
-『我从前一直没真正懂得，一句谎言意味着什么，』佐拉说。
+「我从前一直没真正懂得，一句谎言意味着什么，」佐拉说。
 范德普尔太太手里的报纸一下子落到膝头，她隔着梳妆台望过去。
 她望着望着，往昔那种奇异的蜃景又缠上了她。她似乎看不见她的女仆，也看不见那雪白、缎子似的晨间起居室。她用某种悠长的内在目光，看见一座巨柱林立的大殿；平滑的大理石地面，一大群人无声的眼睛好奇地望着她。陌生的雕兽从一种富丽、近乎蛮荒的辉煌里凝视过来，而她自己——那个说谎者——衣衫褴褛地匍匐在那金与象牙的高踞宝座之前，宝座上坐着的，是佐拉。
 
@@ -8178,9 +8182,9 @@ The first feeling of triumph thrilled faintly again until the low voice of Zora 
 
 ===Chinese===
 这荒唐的幻象随带来它的那一秒时光一同逝去，范德普尔太太的眼睛又垂回报纸上，垂到那几行字——
-『总统已向参议院送交下列提名……出任驻法国大使，约翰·范德普尔先生。』
+「总统已向参议院送交下列提名……出任驻法国大使，约翰·范德普尔先生。」
 头一缕凯旋之感又微微颤动起来，直到佐拉低低的嗓音把她惊了一跳。那声音那样低、那样平静，仿佛从极远的地方跋涉而来、带着旅途的疲倦。
-『我从前总以为，谎言是桩小事，是个方便；可如今我看见了。它是一个巨大的『不』，它会扼杀事物。你还记得伊斯特利先生来访那天吗？』
+「我从前总以为，谎言是桩小事，是个方便；可如今我看见了。它是一个巨大的『不』，它会扼杀事物。你还记得伊斯特利先生来访那天吗？」
 
 ===Original===
 “Yes,” replied Mrs. Vanderpool, faintly.
@@ -8188,9 +8192,9 @@ The first feeling of triumph thrilled faintly again until the low voice of Zora 
 “And I lied,” said Mrs. Vanderpool. “I told you that he should be appointed and remain a man. I meant to make him see that he could yield without great cost. But I let you think I was giving up the embassy when I never intended to.”
 
 ===Chinese===
-『记得，』范德普尔太太虚弱地答。
-『他说的话我都听见了。我没办法；我的气窗开着。再者，等他提到——阿尔文先生的名字，我就想听下去。我知道他的任命会叫你失去大使的位子——除非布莱斯被诱、跌了跤。所以我来见你，想说——想说你不能付这个代价。』
-『而我撒了谎，』范德普尔太太说。『我告诉你，他会被任命，而且仍是个男子汉。我本打算让他明白，他可以妥协而不付太大代价。可我让你以为，我正在放弃那个大使的位子，而我从未打算放弃。』
+「记得，」范德普尔太太虚弱地答。
+「他说的话我都听见了。我没办法；我的气窗开着。再者，等他提到——阿尔文先生的名字，我就想听下去。我知道他的任命会叫你失去大使的位子——除非布莱斯被诱、跌了跤。所以我来见你，想说——想说你不能付这个代价。」
+「而我撒了谎，」范德普尔太太说。「我告诉你，他会被任命，而且仍是个男子汉。我本打算让他明白，他可以妥协而不付太大代价。可我让你以为，我正在放弃那个大使的位子，而我从未打算放弃。」
 
 ===Original===
 She spoke coldly, yet Zora knew. She reached out and took the white, still hands in hers, and over the lady’s face again flitted that stricken look of age.
@@ -8200,9 +8204,9 @@ She spoke coldly, yet Zora knew. She reached out and took the white, still hands
 
 ===Chinese===
 她说得冷淡，可佐拉知道。她伸手把那双白皙、不动声色的手握在自己手里，太太脸上又一次掠过那种受击的苍老之色。
-『我不怪你，』佐拉温柔地说。『我怪这世界。』
-『我就是这世界，』范德普尔太太粗厉地说，随即又笑了。可佐拉接着说：
-『今早我一读到那消息，只觉茫然；这世界——一切——都像是错的。你瞧，我的盘算原是那样辉煌。就在我背过身、要回到我族人那里去的那一刻，我要把他推到最高的位子上。我太怕他会错过它、会以为正义在人生里没能取胜，于是我给他写信——』
+「我不怪你，」佐拉温柔地说。「我怪这世界。」
+「我就是这世界，」范德普尔太太粗厉地说，随即又笑了。可佐拉接着说：
+「今早我一读到那消息，只觉茫然；这世界——一切——都像是错的。你瞧，我的盘算原是那样辉煌。就在我背过身、要回到我族人那里去的那一刻，我要把他推到最高的位子上。我太怕他会错过它、会以为正义在人生里没能取胜，于是我给他写信——」
 
 ===Original===
 “You wrote him? So did I.”
@@ -8211,10 +8215,10 @@ Zora glanced at her quickly.
 “No; he did not know it was I. I was just a Voice from nowhere calling to him. I thought I was right. I wrote each day, sometimes twice, sending bits of verse, quotations, references, all saying the same thing: Right always triumphs. But it doesn’t, does it?”
 
 ===Chinese===
-『你给他写了信？我也写了。』
+「你给他写了信？我也写了。」
 佐拉飞快地瞥了她一眼。
-『是的，』范德普尔太太说。『我以为我了解他。他看上去不过是个寻常的、颇为自以为是、固执己见的乡下小子，我便写信说——哦，我说，世界就是世界；就照它本来的样子接受它吧。你写得不一样，他听了你的。』
-『不；他不知道是我。我只是个从虚无中向他呼唤的声音。我以为我是对的。我每天都写，有时一天两封，寄些诗句、引文、参考，说的都是同一件事：正义终会得胜。可它不会，是吗？』
+「是的，」范德普尔太太说。「我以为我了解他。他看上去不过是个寻常的、颇为自以为是、固执己见的乡下小子，我便写信说——哦，我说，世界就是世界；就照它本来的样子接受它吧。你写得不一样，他听了你的。」
+「不；他不知道是我。我只是个从虚无中向他呼唤的声音。我以为我是对的。我每天都写，有时一天两封，寄些诗句、引文、参考，说的都是同一件事：正义终会得胜。可它不会，是吗？」
 
 ===Original===
 “No. It never does save by accident.”
@@ -8222,9 +8226,9 @@ Zora glanced at her quickly.
 “It was so beautiful,” said Zora. “I expected a great thing of you﻿—a sacrifice. I do not blame you because you could not do it; and yet﻿—yet, after this﻿—don’t you see?﻿—I cannot stay here.”
 
 ===Chinese===
-『不会。它从不会，除非出于偶然。』
-『我不完全这么想，』佐拉出声地思忖，『我也有点困惑。我不属于这个是非搅得这样混的世界。在我们那边，也有错，可我们多半把它叫作错。哦，我也不知道；即便在那里，事也是混的。』她哀伤地望着范德普尔太太，而一直盘桓在女主人眼背后的那种恐惧，此刻显了形。
-『那原是那样美好，』佐拉说。『我曾期望你做一件了不起的事——一件牺牲。我不怪你做不到；可是——可是，在这件事之后——你明白吗？——我不能再待下去了。』
+「不会。它从不会，除非出于偶然。」
+「我不完全这么想，」佐拉出声地思忖，「我也有点困惑。我不属于这个是非搅得这样混的世界。在我们那边，也有错，可我们多半把它叫作错。哦，我也不知道；即便在那里，事也是混的。」她哀伤地望着范德普尔太太，而一直盘桓在女主人眼背后的那种恐惧，此刻显了形。
+「那原是那样美好，」佐拉说。「我曾期望你做一件了不起的事——一件牺牲。我不怪你做不到；可是——可是，在这件事之后——你明白吗？——我不能再待下去了。」
 
 ===Original===
 Mrs. Vanderpool arose and walked over to her. She stood above her, in her silken morning-gown, her brown and gray sprinkled hair rising above the pale, strong-lined face.
@@ -8235,10 +8239,10 @@ She sat down again on the lounge and her fingers crept along the cushions.
 
 ===Chinese===
 范德普尔太太起身走到她跟前。她穿着丝质晨袍，立在她上方，那棕与灰相间的头发，衬着一张苍白、线条刚强的脸。
-『佐拉，』她支吾，『你要离开我？』
-佐拉答：『是。』这是一声轻柔的『是』，一声充满怜悯与惋惜的『是』，可范德普尔太太在灵魂深处知道，这是定局的『是』。
+「佐拉，」她支吾，「你要离开我？」
+佐拉答：「是。」这是一声轻柔的「是」，一声充满怜悯与惋惜的「是」，可范德普尔太太在灵魂深处知道，这是定局的「是」。
 她重新在榻上坐下，手指沿着靠垫爬行。
-『大使的位子——来得值钱，』她说，嗓音一顿。停了停又道：『你什么时候走，佐拉？』
+「大使的位子——来得值钱，」她说，嗓音一顿。停了停又道：「你什么时候走，佐拉？」
 
 ===Original===
 “When you leave for the summer.”
@@ -8246,9 +8250,9 @@ Mrs. Vanderpool looked out upon the beautiful city. She was a little surprised a
 “You are right, Zora. I promised﻿—and﻿—I lied. Liars have no place in heaven and heaven is doubtless a beautiful place﻿—but oh, Zora! you haven’t seen Paris!”
 
 ===Chinese===
-『等你动身去避暑的时候。』
+「等你动身去避暑的时候。」
 范德普尔太太望着窗外那座美丽的城市。她对自己有点惊讶。她发觉自己曾愿意为佐拉牺牲几乎一切。世上没有任何一个活人，在她心里唤起过这样深的情意，可她如今知道，纵然代价巨大，她也愿意为巴黎而牺牲佐拉。说到底，还不算晚；这会儿快马加鞭一番，也许还能为阿尔文保住高位、让克雷斯韦尔当上大使。难，但并非不可能。可她一丝一毫去试的念头都没有，便半带嘲弄地出声道：
-『你说得对，佐拉。我许过诺——而——我撒了谎。说谎的人在天国没有位置，天国无疑是个美丽的地方——可哦，佐拉！你还没见过巴黎呢！』
+「你说得对，佐拉。我许过诺——而——我撒了谎。说谎的人在天国没有位置，天国无疑是个美丽的地方——可哦，佐拉！你还没见过巴黎呢！」
 
 ===Original===
 Two months later they parted simply, knowing well it was forever. Mrs. Vanderpool wrote a check.
@@ -8258,9 +8262,9 @@ Zora smiled and thanked her. As she put the sealed envelope in her trunk her han
 
 ===Chinese===
 两个月后，她们简单地分别了，心里都清楚这是永诀。范德普尔太太开了一张支票。
-『把这用到你的事业上，』她说。『史密斯小姐早就要过了。这是——我的竞选捐献。』
+「把这用到你的事业上，」她说。「史密斯小姐早就要过了。这是——我的竞选捐献。」
 佐拉笑了笑，道了谢。她把封好的信封放进箱子时，手碰到一个许久未动的包裹。佐拉默默地把它取出来，打开，它的美把屋子都照亮了。
-『这是银色羊毛，』佐拉说，范德普尔太太吻了她，走了。
+「这是银色羊毛，」佐拉说，范德普尔太太吻了她，走了。
 
 ===Original===
 Zora walked alone to the vaulted station. She did not try to buy a Pullman ticket, although the journey was thirty-six hours. She knew it would be difficult if not impossible and she preferred to share the lot of her people. Once on the foremost car, she leaned back and looked. The car seemed clean and comfortable but strangely short. Then she realized that half of it was cut off for the white smokers and as the door swung whiffs of the smoke came in. But she was content for she was almost alone.
@@ -8274,7 +8278,7 @@ It was eighteen little months ago that she had ridden up to the world with widen
 
 ===Chinese===
 不过十八个短短的月之前，她才睁大了眼，一路乘车走向这世界。这其间发生了什么？一切。她多清楚地记得自己初来时的情景——那边镀金圆顶的头一道反光，国会大厦的腾跃；她心头那无以言表的惊奇之感的胀满；那求知求解的渴望所带来的痛。如今她仍知之不多，可她学会了怎样去查明。她不能全懂，可有些事她——
-『票』——那语调粗厉而突兀。佐拉一惊。她一向留意到，售票员对她和范德普尔太太是多么彬彬有礼——难道仅仅因为范德普尔太太一看就是位显赫富有的太太？她举起票，那人一把夺过去，嘟囔着什么指示。
+「票」——那语调粗厉而突兀。佐拉一惊。她一向留意到，售票员对她和范德普尔太太是多么彬彬有礼——难道仅仅因为范德普尔太太一看就是位显赫富有的太太？她举起票，那人一把夺过去，嘟囔着什么指示。
 
 ===Original===
 “I beg your pardon?” she said.
@@ -8283,18 +8287,18 @@ It seemed to Zora that his discourtesy was almost forced: that he was afraid he 
 “Is smoking allowed in here?”
 
 ===Chinese===
-『你说什么？』她说。
-『夏洛特换车，』他没好气地丢下这句便走了。
+「你说什么？」她说。
+「夏洛特换车，」他没好气地丢下这句便走了。
 佐拉觉得，他的无礼几乎是刻意的：他怕自己一时不慎，对一个黑人女子流露出几分体恤。她并不生气，只是纳罕他在怕什么。越来越浓的烟草味呛得她咳起来。她回过头。果不其然。通向吸烟车厢的门不但敞着，还有一个白人乘客在她的车厢里，挨着售票员坐着，大口大口地喷烟。那黑人搬运工经过时，她轻声问：
-『这里允许抽烟吗？』
+「这里允许抽烟吗？」
 
 ===Original===
 “It ain’t non o’ my business,” he flung back at her and moved away. All day white men passed back and forward through the car as through a thoroughfare. They talked loudly and laughed and joked, and if they did not smoke they carried their lighted cigars. At her they stared and made comments, and one of them came and lounged almost over her seat, inquiring where she was going.
 She did not reply; she neither looked nor stirred, but kept whispering to herself with something like awe: “This is what they must endure﻿—my poor people!”
 
 ===Chinese===
-『不关我事，』他冲她甩回一句，走开了。一整天，白人男子们来来去去地穿过这节车厢，把它当成一条通道。他们大声谈笑、打趣，即便不抽烟，手里也夹着点着的雪茄。他们盯着她议论，其中一人干脆凑过来，几乎趴在她座位上方，问她去哪儿。
-她不答；她不看也不动，只是带着几分敬畏地反复对自己低语：『这就是他们必须忍受的——我可怜的族人！』
+「不关我事，」他冲她甩回一句，走开了。一整天，白人男子们来来去去地穿过这节车厢，把它当成一条通道。他们大声谈笑、打趣，即便不抽烟，手里也夹着点着的雪茄。他们盯着她议论，其中一人干脆凑过来，几乎趴在她座位上方，问她去哪儿。
+她不答；她不看也不动，只是带着几分敬畏地反复对自己低语：「这就是他们必须忍受的——我可怜的族人！」
 
 ===Original===
 At Lynchburg a newsboy boarded the train with his wares. The conductor had already appropriated two seats for himself, and the newsboy routed out two colored passengers, and usurped two other seats. Then he began to be especially annoying. He joked and wrestled with the porter, and on every occasion pushed his wares at Zora, insisting on her buying.
@@ -8303,8 +8307,8 @@ At Lynchburg a newsboy boarded the train with his wares. The conductor had alrea
 
 ===Chinese===
 到了林奇堡，一个卖报男孩带着货上了车。售票员已经为自己占了两个座位，卖报男孩又赶走了两名有色人乘客，强占了另两个座位。接着他开始格外地讨人嫌。他和搬运工打闹摔跤，又一有机会就把货往佐拉面前塞，非要她买不可。
-『你没带钱吗？』他问。『你去哪儿？』
-『嘿，』另一次他悄声说，『你想不想买这副金丝眼镜？我捡的，不敢明着卖，懂吗？值十块——一块钱给你。』
+「你没带钱吗？」他问。「你去哪儿？」
+「嘿，」另一次他悄声说，「你想不想买这副金丝眼镜？我捡的，不敢明着卖，懂吗？值十块——一块钱给你。」
 
 ===Original===
 Zora sat still, keeping her eyes on the window; but her hands worked nervously, and when he threw a book with a picture of a man and half-dressed woman directly under her eyes, she took it and dropped it out the window.
@@ -8323,8 +8327,8 @@ As the day wore on Zora found herself strangely weary. It was not simply the unp
 
 ===Chinese===
 随着白日推移，佐拉发觉自己出奇地疲倦。这不仅仅是因为那些不断发生的不快之事，更因为那种对未知可能性的持续忧惧。再者，她也开始意识到自己已经一整天没吃东西了。跟范德普尔太太出门，总有点精致的便餐，一唤便来。她不指望这个，可她问搬运工：
-『你知道我能在哪儿弄到点吃的吗？』
-『天晓得，』他答，懒洋洋地坐进一个座位。『从我晓得的看，这儿到丹维尔之间，没指望。』
+「你知道我能在哪儿弄到点吃的吗？」
+「天晓得，」他答，懒洋洋地坐进一个座位。「从我晓得的看，这儿到丹维尔之间，没指望。」
 
 ===Original===
 Zora viewed her plight with a certain dismay﻿—twelve hours without food! How foolish of her not to have thought of this. The hours passed. She turned desperately to the gruff conductor.
@@ -8334,9 +8338,9 @@ She made herself as comfortable as she could, and tried to put the matter from h
 
 ===Chinese===
 佐拉怀着几分沮丧地打量自己的处境——十二个钟头没进食！她怎会没想到这一点，真傻。时辰过去了。她绝望地转向那个粗鲁的售票员。
-『我能从餐车买份便餐吗？』她问。
-『不行，』是简短的回答。
-她尽可能让自己舒服些，想把这事抛到脑后。她想起，在早已遗忘的年月里，她常常一整天不吃东西，也不当回事。夜慢慢地来了，她开始做梦，直到那声喊起：『夏洛特！换车！』她手忙脚乱地下了车。站台没有踏板，她的包很沉，搬运工正忙着伺候白人下车。她看见一间脏兮兮的、标着『有色人』的小吃店，可她没时间过去，因为她的火车要开了。
+「我能从餐车买份便餐吗？」她问。
+「不行，」是简短的回答。
+她尽可能让自己舒服些，想把这事抛到脑后。她想起，在早已遗忘的年月里，她常常一整天不吃东西，也不当回事。夜慢慢地来了，她开始做梦，直到那声喊起：「夏洛特！换车！」她手忙脚乱地下了车。站台没有踏板，她的包很沉，搬运工正忙着伺候白人下车。她看见一间脏兮兮的、标着「有色人」的小吃店，可她没时间过去，因为她的火车要开了。
 
 ===Original===
 There was another colored porter on this, and he was very polite and affable.
@@ -8345,7 +8349,7 @@ The white smoker now had few occupants, but the white train crew proceeded to us
 
 ===Chinese===
 这趟车上另有一个有色人搬运工，他非常有礼貌、和气。
-『好的，小姐；我一定给您弄份便餐来——时间有的是。』他果然弄来了。那食物看着不大干净，可佐拉饿坏了。
+「好的，小姐；我一定给您弄份便餐来——时间有的是。」他果然弄来了。那食物看着不大干净，可佐拉饿坏了。
 白人吸烟车厢这会儿几乎没人了，可白人车务人员便把有色人车厢当作休息室和卧车使。除佐拉外没有别的乘客。他们脱了外衣，在座位上伸开身子，彼此打趣；可佐拉累得没怎么留意，正疲惫地打盹，忽然觉得手臂上被碰了一下，发现那搬运工坐在她旁边，一只胳膊熟络地搭在她身后椅背的顶端。她猛地站起，他也一惊跳起。
 
 ===Original===
@@ -8354,9 +8358,9 @@ Zora sat slowly down as he got up and left. She determined to sleep no more. Yet
 “Atlanta! All change!”
 
 ===Chinese===
-『对不住，』他咧嘴笑着说。
+「对不住，」他咧嘴笑着说。
 他起身走了，佐拉慢慢坐下。她决心不再睡了。然而一个宏大的幻象沉落到她疲惫的心神上——一团乌云的幻象，那云一落、一落地压在她身上，像铅一样伏在她绷紧的肩头。她必须把它举起，她知道，纵然它大如一个世界；她运足了力气去扛，呻吟出声——这时搬运工在鬼魅般的晨光里喊：
-『亚特兰大！都下车！』
+「亚特兰大！都下车！」
 
 ===Original===
 Away yonder at the school near Toomsville, Miss Smith sat waiting for the coming of Zora, absently attending the duties of the office. Dark little heads and hands bobbed by and soft voices called:
@@ -8366,9 +8370,9 @@ Away yonder at the school near Toomsville, Miss Smith sat waiting for the coming
 
 ===Chinese===
 远远的，在图姆斯维尔附近那所学校里，史密斯小姐坐着等佐拉的到来，心不在焉地应付着公事。黑黑的小脑袋和小手晃来晃去，软软的嗓音喊着：
-『史密斯小姐，我要一支一分钱的铅笔。』
-『史密斯小姐，您有十块钱的拼字本吗？』
-『史密斯小姐，妈说请让我这礼拜来上学，她礼拜六准给钱。』
+「史密斯小姐，我要一支一分钱的铅笔。」
+「史密斯小姐，您有十分钱的拼字本吗？」
+「史密斯小姐，妈说请让我这礼拜来上学，她礼拜六准给钱。」
 
 ===Original===
 Yet the little voices that summoned her back to earth were less clamorous than in other years, for the school was far from full, and Miss Smith observed the falling off with grave eyes. This condition was patently the result of the cotton corner and the subsequent manipulation. When cotton rose, the tenants had already sold their cotton; when cotton fell the landlords squeezed the rations and lowered the wages. When cotton rose again, up went the new Spring rent contracts. So it was that the bewildered black serf dawdled in listless inability to understand. The Cresswells in their new wealth, the Maxwells and Tollivers in the new pinch of poverty, stretched long arms to gather in the tenants and their children. Excuse after excuse came to the school.
@@ -8384,9 +8388,9 @@ And so Miss Smith contemplated many empty desks.
 Slowly a sort of fatal inaction seized her. The school went on; daily the dark little cloud of scholars rose up from hill and vale and settled in the white buildings; the hum of voices and the busy movements of industrious teachers filled the day; the office work went on methodically; but back of it all Miss Smith sat half hopeless.
 
 ===Chinese===
-『这学期我没法把娃儿送来了，史密斯小姐；他们得干活。』
-『克雷斯韦尔先生不准威尔这学期上学。』
-『托利弗先生把山姆下地了。』
+「这学期我没法把娃儿送来了，史密斯小姐；他们得干活。」
+「克雷斯韦尔先生不准威尔这学期上学。」
+「托利弗先生派山姆下地了。」
 于是史密斯小姐对着许多空空的课桌出神。
 渐渐地，一种听天由命的倦怠攫住了她。学校照常运转；每天，黑黑的小小一片学生云，从山冈和溪谷升起，落在那些白房子里；嗡嗡的读书声和勤恳的教师们忙碌的身影填满了白日；公事按部就班地进行着；可在这一切背后，史密斯小姐半怀着绝望坐着。
 
@@ -8396,14 +8400,14 @@ It cost five thousand a year to run the school, and this sum she raised with inc
 
 ===Chinese===
 维持这学校一年要五千块，这笔款子她筹措得越来越吃力。去年为凑抵押的八百块利息钱，她额外地、绞尽心力地才弄到手。明年这笔钱说不定要从正常收入里出，那就要砍掉两名教师。除此之外，再要筹一万块来还清那笔抵押，简直不可能，史密斯小姐便在听天由命里坐着，等候那日子到来。
-『这是主的事。我尽力了。我想，要是主愿意它办下去，他会想办法的。要是主不愿意——』她越过沼泽望去，沉默了。
+「这是主的事。我尽力了。我想，要是主愿意它办下去，他会想办法的。要是主不愿意——」她越过沼泽望去，沉默了。
 
 ===Original===
 Then came Zora’s letter, simple and brief, but breathing youth and strength of purpose. Miss Smith seized upon it as an omen of salvation. In vain her shrewd New England reason asked: “What can a half-taught black girl do in this wilderness?” Her heart answered back: “What is impossible to youth and resolution?” Let the shabbiness increase; let the debts pile up; let the boarders complain and the teachers gossip﻿—Zora was coming. And somehow she and Zora would find a way.
 And Zora came just as the sun threw its last crimson through the black swamp; came and gathered the frail and white-haired woman in her arms; and they wept together. Long and low they talked, far into the soft Southern night; sitting shaded beneath the stars, while nearby blinked the drowsy lights of the girls’ dormitory. At last Miss Smith said, rising stiffly:
 
 ===Chinese===
-就在这时，佐拉的信来了，简单、简短，却透着青春与决心的力量。史密斯小姐把它当作一个得救的吉兆抓住了。她那精明的新英格兰理性白问：『一个半通文墨的黑人姑娘，在这荒野里能做什么？』她的心却回嘴：『青春与决心，有什么办不到？』任凭屋子再寒酸；任凭债务再堆高；任凭寄宿生抱怨、教师们闲话——佐拉要回来了。她和佐拉，总能想出办法来的。
+就在这时，佐拉的信来了，简单、简短，却透着青春与决心的力量。史密斯小姐把它当作一个得救的吉兆抓住了。她那精明的新英格兰理性白问：「一个半通文墨的黑人姑娘，在这荒野里能做什么？」她的心却回嘴：「青春与决心，有什么办不到？」任凭屋子再寒酸；任凭债务再堆高；任凭寄宿生抱怨、教师们闲话——佐拉要回来了。她和佐拉，总能想出办法来的。
 佐拉回来了，正赶上夕阳把最后一缕绯红投过那黑色的沼泽；她回来，把那瘦弱、白发的女人搂进怀里；她们一同哭了。她们低低地、长长地谈着，直谈到柔软的南国深夜；坐在星光下的阴影里，近旁女生宿舍困倦的灯火一眨一眨。末了史密斯小姐说，僵硬地站起身：
 
 ===Original===
@@ -8416,7 +8420,7 @@ At this moment, Mrs. Vanderpool, rising from a gala dinner in the brilliant draw
 > Rumored Revenge for Machine’s Defeat of Child Labor Bill Amendment.
 
 ===Chinese===
-『我倒忘了问范德普尔太太。她好吗，在哪儿？』
+「我倒忘了问范德普尔太太。她好吗，在哪儿？」
 佐拉含含糊糊地答了几句；可等她走进自己那间白色的小屋上床时，她坐着忧伤地出神。那个可怜的、被宠坏了的女人在哪里？谁在伺候她上床、替她抚平枕头？谁在照料她，她又在做什么？佐拉透过夜色，竭力向北张望。
 就在这一刻，范德普尔太太正从乔治湖庄园那金碧辉煌的客厅里一场盛大晚宴上起身，读着丈夫塞到她手里的晚报。她吃惊地一眼瞟到那放肆的标题：
 
@@ -8432,9 +8436,9 @@ Carelessly Mrs. Vanderpool threw the paper to the floor and bit her lips as the 
 
 ===Chinese===
 报纸在她戴满珠宝的手里发抖。她顺着专栏往下扫了一眼。
-『托德质问：范德普尔到底算什么东西？他干过什么？他不过是个自私的百万富翁，比起人来，更看重马罢了。』
+「托德质问：范德普尔到底算什么东西？他干过什么？他不过是个自私的百万富翁，比起人来，更看重马罢了。」
 范德普尔太太漫不经心地把报纸扔到地上，咬住嘴唇，愤怒的血色染红了她的脸。
-『他们*一定要*确认他，』她悄声说，『哪怕我得抵押上我不朽的灵魂！』她拨通了长途电话。
+「他们*一定要*确认他，」她悄声说，「哪怕我得抵押上我不朽的灵魂！」她拨通了长途电话。
 
 ## XXXI A Parting of Ways / XXXI 分道扬镳
 
@@ -8444,8 +8448,8 @@ Carelessly Mrs. Vanderpool threw the paper to the floor and bit her lips as the 
 Somehow, somewhere, Mary Cresswell had heard these words; long, long, ago, down there in the great pain-swept shadows of utter agony, where Earth seemed slipping its moorings; and now, today, she lay repeating them mechanically, grasping vaguely at their meaning. Long she had wrestled with them as they twisted and turned and knotted themselves, and she worked and toiled so hard as she lay there to make the thing clear﻿—to understand.
 
 ===Chinese===
-『那孩子，是死产的吗？』
-『比死还糟！』
+「那孩子，是死产的吗？」
+「比死还糟！」
 不知怎的、不知在哪里，玛丽·克雷斯韦尔听见过这两句话；很久很久以前，在那被剧痛横扫的、彻底苦楚的阴影里，在那大地仿佛脱了锚的地方；而如今，今天，她躺着，机械地反复念叨着它们，含糊地去抓它们的意思。她跟它们搏斗了很久，它们扭来转去、打成结；她躺在那里那样费力地劳作、苦熬，要把事情弄清楚——要弄明白。
 
 ===Original===
@@ -8455,10 +8459,10 @@ Then faint and fainter whisperings: what could be worse than death? She had trie
 “There, now; you’ve been dreaming. You must rest quietly now.” And with a nod he passed into the other room to talk with her husband.
 
 ===Chinese===
-『那孩子，是死产的吗？』
-『比死还糟！』
+「那孩子，是死产的吗？」
+「比死还糟！」
 随后是越来越轻的低语：还有什么能比死更糟？她想问问那位灰白头发的老医生，可他每天都像哄孩子似的哄她，把她留在那里躺着。今天她强了些，头一回坐起来，百无聊赖地望着外面的世界——一个古怪的世界。他们为什么不让她看看那孩子——就看一眼它那死去的小脸？那至少也是一点什么。又一次，医生笑吟吟地转身要走，她想再问那老问题。他锐利地看了她一眼，打断她，和气地说：
-『好啦，好啦；你做梦了。现在你必须安静地歇着。』他点点头，进了另一间房，去跟她丈夫说话。
+「好啦，好啦；你做梦了。现在你必须安静地歇着。」他点点头，进了另一间房，去跟她丈夫说话。
 
 ===Original===
 She was not satisfied. She had not been dreaming. She would tell Harry to ask him﻿—she did not often see her husband, but she must ask him now and she arose unsteadily and swayed noiselessly across the floor. A moment she leaned against the door, then opened it slightly. From the other side the words came distinctly and clearly:
@@ -8469,10 +8473,10 @@ She was not satisfied. She had not been dreaming. She would tell Harry to ask hi
 
 ===Chinese===
 她不满足。她没做梦。她要叫哈里去问他——她不常见到丈夫，可她现在非问他不可，于是她摇摇晃晃地站起来，悄无声息地晃过地板。她在门边靠了一会儿，把门微微推开。从那一边，字字清晰地传来：
-『——还能有别的孩子吗，医生？』
-『你不能再有别的孩子了，克雷斯韦尔先生。』
-『为什么？』
-『因为父亲的罪，要追讨到子孙，三四代之久。』
+「——还能有别的孩子吗，医生？」
+「你不能再有别的孩子了，克雷斯韦尔先生。」
+「为什么？」
+「因为父亲的罪，要追讨到子孙，三四代之久。」
 
 ===Original===
 Slowly, softly, she crept away. Her mind seemed very clear. And she began a long journey to reach her window and chair﻿—a long, long journey; but at last she sank into the chair again and sat dry-eyed, wondering who had conceived this world and made it, and why.
@@ -8513,15 +8517,15 @@ There were no little flashes of anger now, no poutings nor sweet reconciliations
 
 ===Chinese===
 如今再没有那些小小的发火、赌气，也没有甜蜜的和好了。日子过得十分顺滑、十分客气；她不去试着重获那份情爱，转而努力去征服他的头脑。她替他任职的一个小组委员会——不直接、而是借他之手——提供数据、报告、书籍和文件，于是他屡屡受到特别的嘉许；这种夸奖既叫他高兴，又叫他不快，因为它暗含着一层惊讶：惊讶他竟做得到。
-『这帮该死的扬基佬！』他嗤笑。『他们以为全国的脑子都长在他们身上。』
-『何不就这个题目做一次演讲呢？』她提议。
+「这帮该死的扬基佬！」他嗤笑。「他们以为全国的脑子都长在他们身上。」
+「何不就这个题目做一次演讲呢？」她提议。
 
 ===Original===
 He laughed. The matter under discussion was the cotton-goods schedule of the new tariff bill, about which really he knew a little; his wife placed every temptation to knowledge before him, even inspiring Senator Smith to ask him to defend that schedule against the low-tariff advocate. Mary Cresswell worked with redoubled energy, and for nearly a week Harry stayed at home nights and studied. Thanks to his wife the speech was unusually informing and well put, and the fact that a prominent free-trader spoke the same afternoon gave it publicity, while Mr. Easterly saw to the press despatches.
 Cresswell subscribed to a clipping-bureau and tasted the sweets of dawning notoriety, and Mrs. Cresswell arranged a select dinner-party which included a cabinet officer, a foreign ambassador, two millionaires, and the leading Southern Congressmen. The talk came around to the failure of the Senate to confirm Mr. Vanderpool, and it was generally assumed that the President would not force the issue.
 
 ===Chinese===
-他笑了。讨论中的事是新关税法案里的棉织品税则，这一项他倒确实懂一点；他妻子把一切引人求知的东西摆到他面前，甚至怂恿史密斯参议员请他出来，替这一税则辩护、对抗那位低关税派。玛丽·克雷斯韦尔加倍卖力地工作，将近一个星期，哈里夜里都待在家里用功。多亏了他妻子，这篇演讲材料异常翔实、措辞精当，而同一天下午恰好有位知名自由贸易派发言，这便替它博得了 publicity，伊斯特利先生又关照了新闻电讯。
+他笑了。讨论中的事是新关税法案里的棉织品税则，这一项他倒确实懂一点；他妻子把一切引人求知的东西摆到他面前，甚至怂恿史密斯参议员请他出来，替这一税则辩护、对抗那位低关税派。玛丽·克雷斯韦尔加倍卖力地工作，将近一个星期，哈里夜里都待在家里用功。多亏了他妻子，这篇演讲材料异常翔实、措辞精当，而同一天下午恰好有位知名自由贸易派发言，这便替它博得了关注，伊斯特利先生又关照了新闻电讯。
 克雷斯韦尔订了剪报公司的服务，尝到了初露头角的甜头；克雷斯韦尔太太则安排了一场精选的晚宴，宾客中有一位内阁部长、一位外国大使、两位百万富翁，以及几位首要的南方众议员。话题转到了参议院拒绝确认范德普尔先生一事，众人普遍认为总统不会再强推此事。
 
 ===Original===
@@ -8536,7 +8540,7 @@ Mary Cresswell sped her departing guests with a distinct purpose in mind. She mu
 Quick reward and promotion were essential to Harry’s success. He was not one to keep up the strain of effort a long time. Unless, then, tangible results came and came quickly, he was liable to relapse into old habits. Therefore he must succeed and succeed at once. She would have preferred a less ornamental position than the ambassadorship, but there were no other openings. The Alabama senators were firmly seated for at least four years and the Governorship had been carefully arranged for. A term of four years abroad, however, might bring Harry Cresswell back in time for greater advancement. At any rate, it was the only tangible offering, and Mary Cresswell silently determined to work for it.
 
 ===Chinese===
-迅速的奖赏与升迁，对哈里的成功至关重要。他不是那种能长久地绷着劲儿努力的人。因此，若不见看得见的成果、且迅速地见，他便极可能故态复萌。所以他必须成功，而且立刻成功。她本宁愿要一个比大使更不张扬些的职位，可没有别的空缺。亚拉巴马的两名参议员至少四年内稳坐其位，州长一职也已安排妥帖。然而在国外待上四年，也许能让哈里·克雷斯韦尔赶回来谋取更大的高升。无论如何，这是唯一看得见摸得着的出路，玛丽·克雷斯韦尔便默默地决心为之努力。
+迅速的奖赏与升迁，对哈里的成功至关重要。他不是那种能长久地绷着劲儿努力的人。因此，若不见看得见的成果、且迅速地见，他便极可能故态复萌。所以他必须成功，而且立刻成功。她本宁愿要一个比大使更不张扬些的职位，可没有别的空缺。阿拉巴马的两名参议员至少四年内稳坐其位，州长一职也已安排妥帖。然而在国外待上四年，也许能让哈里·克雷斯韦尔赶回来谋取更大的高升。无论如何，这是唯一看得见摸得着的出路，玛丽·克雷斯韦尔便默默地决心为之努力。
 
 ===Original===
 Here it was that she made her mistake. It was one thing for her to be a tactful hostess, pleasing her husband and his guests; it was another for her to aim openly at social leadership and political influence. She had at first all the insignia of success. Her dinners became of real political significance and her husband figured more and more as a leading Southerner. The result was twofold. Cresswell, on the one hand, with his usual selfishness, took his rising popularity as a matter of course and as the fruits of his own work; he was rising, he was making valuable speeches, he was becoming a social power, and his only handicap was his plain and overambitious wife. But on the other hand Mrs. Cresswell forgot two pitfalls: the cleft between the old Southern aristocracy and the pushing new Southerners; and above all, her own Northern birth and presumably pro-Negro sympathies.
@@ -8573,17 +8577,17 @@ Mrs. Vanderpool was both ashamed and grateful. With money and leisure Mrs. Still
 “Send it,” she counseled with strangely contradictory feelings of enthusiasm, and added: “Enter it under the name of Wynn.”
 
 ===Chinese===
-『难道不值得为此斗一斗吗？』范德普尔太太提议，苍白的脸颊微微涨红了一点。
-『也许吧，』斯蒂林斯太太说着，拿出几件她的作品来。
+「难道不值得为此斗一斗吗？」范德普尔太太提议，苍白的脸颊微微涨红了一点。
+「也许吧，」斯蒂林斯太太说着，拿出几件她的作品来。
 范德普尔太太既惭愧又感激。凭着金钱和清闲，斯蒂林斯太太得以在纽约和波士顿受到她因肤色在华盛顿被拒绝的那种训练。她展出的那些东西确实有水准，其中一组奇特而独创的群像尤其打动了范德普尔太太。
-『送去吧，』她劝道，怀着一种奇怪的、自相矛盾的热忱，又补一句：『用「怀恩」这个名字参赛。』
+「送去吧，」她劝道，怀着一种奇怪的、自相矛盾的热忱，又补一句：「用『怀恩』这个名字参赛。」
 
 ===Original===
 In addition to the general invitations to the art exhibit numbers of special ones were issued to promising Southern amateurs who had never exhibited. For these a prize of a long-term scholarship and other smaller prizes were offered. When Mrs. Vanderpool suggested the name of “Miss Wynn” to Mrs. Cresswell among a dozen others, for special invitation, there was nothing in its sound to distinguish it from the rest of the names, and the invitation went duly. As a result there came to the exhibit a little group called “The Outcasts,” which was really a masterly thing and sent the director, Signor Alberni, into hysterical commendation.
 In the private view and award of prizes which preceded the larger social function the jury hesitated long between “The Outcasts” and a painting from Georgia. Mrs. Cresswell was enthusiastic and voluble for the bit of sculpture, and it finally won the vote for the first prize.
 
 ===Chinese===
-除了发给众人的普通请柬，还向一批大有前途、从未参展过的南方业余爱好者发了特别邀请。为此设了一份长期奖学金大奖和若干小奖。当范德普尔太太在十来个名字里，把『怀恩小姐』推荐给克雷斯韦尔太太作特别邀请时，这名字听着与其他名字并无二致，请柬便如期发出了。结果，展上送来了一组名为《被弃者》的小群像，那确是一件杰作，引得馆长阿尔贝尼先生歇斯底里地连声称赞。
+除了发给众人的普通请柬，还向一批大有前途、从未参展过的南方业余爱好者发了特别邀请。为此设了一份长期奖学金大奖和若干小奖。当范德普尔太太在十来个名字里，把「怀恩小姐」推荐给克雷斯韦尔太太作特别邀请时，这名字听着与其他名字并无二致，请柬便如期发出了。结果，展上送来了一组名为《被弃者》的小群像，那确是一件杰作，引得馆长阿尔贝尼先生歇斯底里地连声称赞。
 在大型社交活动之前的内部预展和评奖中，评委们在《被弃者》和一幅来自佐治亚的画之间犹豫了很久。克雷斯韦尔太太对这尊小雕塑热情洋溢、滔滔不绝，它终于赢得了头奖的票。
 
 ===Original===
@@ -8596,9 +8600,9 @@ Mary Cresswell paused a moment in triumph looking back at the darkened hall, whe
 ===Chinese===
 一切已为那个大日子准备停当。总统要来，大多数外交使团要来，陆军的要员要来，社交界的头面人物都要来。国会也会派出可观的代表，而克雷斯韦尔出任驻法国大使的造势，几乎已看得见地浮在空气里。
 玛丽·克雷斯韦尔带着胜利的姿态驻足回望那暗下来的大厅，这时一个小个子女人飘了过来，悄声道：
-『克雷斯韦尔太太，您听到那些闲话了吗？』
-『没有——什么闲话？』
-『他们都说那个姓怀恩的女人是个黑鬼。有人悄悄说，您是故意把她弄进来、好强行推动社会平等的。他们还说您从前教过黑佬。当然，他们那些话我并不全信，可我想您总该知道。』她又说了几句，便鬼鬼祟祟地飘走了。
+「克雷斯韦尔太太，您听到那些闲话了吗？」
+「没有——什么闲话？」
+「他们都说那个姓怀恩的女人是个黑鬼。有人悄悄说，您是故意把她弄进来、好强行推动社会平等的。他们还说您从前教过黑佬。当然，他们那些话我并不全信，可我想您总该知道。」她又说了几句，便鬼鬼祟祟地飘走了。
 
 ===Original===
 Mrs. Cresswell sat down limply. She saw ruin ahead﻿—to think of a black girl taking a prize at an all-Southern art exhibit! But there was still a chance, and she leaped to action. This colored woman was doubtless some poor deserving creature. She would call on her immediately, and by an offer of abundant help induce her to withdraw quietly.
@@ -8615,10 +8619,10 @@ The girl smiled and hesitated.
 “You wished to see﻿—Caroline Wynn?”
 
 ===Chinese===
-她按了门铃，问那个整洁的黑人女仆：『这屋里住着一位叫卡罗琳·怀恩的人吗？』
+她按了门铃，问那个整洁的黑人女仆：「这屋里住着一位叫卡罗琳·怀恩的人吗？」
 那姑娘笑了笑，犹豫了一下。
-『有的，太太，』她终于答。『您请进？』她被请进客厅，在那里坐下。这屋子很有意趣，陈设的趣味无可挑剔。墙上挂着几幅好画，克雷斯韦尔太太正端详其中一幅，忽然听见丝绸衣裙的窸窣声。一位金棕色面孔、直头发的女士站在她面前，带着和悦的微笑。克雷斯韦尔太太在哪里见过她？她努力回想，却想不起来。
-『您要见——卡罗琳·怀恩？』
+「有的，太太，」她终于答。「您请进？」她被请进客厅，在那里坐下。这屋子很有意趣，陈设的趣味无可挑剔。墙上挂着几幅好画，克雷斯韦尔太太正端详其中一幅，忽然听见丝绸衣裙的窸窣声。一位金棕色面孔、直头发的女士站在她面前，带着和悦的微笑。克雷斯韦尔太太在哪里见过她？她努力回想，却想不起来。
+「您要见——卡罗琳·怀恩？」
 
 ===Original===
 “Yes.”
@@ -8628,11 +8632,11 @@ Something had to be said.
 “I﻿—er﻿—came; that is, I believe you sent a group to the art exhibit?”
 
 ===Chinese===
-『是的。』
-『有什么我能为您效劳的吗？』
+「是的。」
+「有什么我能为您效劳的吗？」
 克雷斯韦尔太太摸索着恰当的开场白，可这位棕色皮肤女士只请她落座，便默默坐下。克雷斯韦尔太太更困惑了。她本打算居高临下、却又宽厚地降临到某个瑟缩的姑娘身上，可这个女人不但仿佛以平等自居，而且一看便真的是如此。匆匆一瞥，克雷斯韦尔太太看见一双黑丝袜、一截花边、一身定制的衣裙，以及一颗顶着两只盈盈黑眼的头，正平静而有礼地等待着。
 总得说点什么。
-『我——呃——来；也就是说，我想，您送了一组作品到艺术展上？』
+「我——呃——来；也就是说，我想，您送了一组作品到艺术展上？」
 
 ===Original===
 “Yes.”
@@ -8643,11 +8647,11 @@ Miss Wynn said nothing, but sat calmly looking at her visitor. Mrs. Cresswell fe
 Mrs. Cresswell was aghast. Who had rushed the news to this woman? She realized that there were depths to this matter that she did not understand and her irritation increased.
 
 ===Chinese===
-『是的。』
-『它很好——非常好。』
+「是的。」
+「它很好——非常好。」
 怀恩小姐什么也没说，只平静地坐着看她的来客。克雷斯韦尔太太感到一阵恼火。
-『当然，』她勉强接下去，『我们非常抱歉，我们不能接受它。』
-『当真？我听说它得了头奖。』
+「当然，」她勉强接下去，「我们非常抱歉，我们不能接受它。」
+「当真？我听说它得了头奖。」
 克雷斯韦尔太太大惊。谁急着把这消息告诉了这个女人？她意识到这件事别有深浅，是她所不懂的，恼火更甚了。
 
 ===Original===
@@ -8659,12 +8663,12 @@ Mrs. Cresswell was aghast. Who had rushed the news to this woman? She realized t
 “I was not aware that I had asked for anything.”
 
 ===Chinese===
-『您知道，我们不能把奖给一个——黑人。』
-『为什么不能？』
-『这无关紧要。社会平等是不能强求的。同时我也承认这不公道，我正是来跟您说，倘若您愿意撤回您的作品，就给您波士顿一所学校的奖学金。』
-『我不要。』
-『那么，您要什么？』
-『我并没觉察我讨要过什么。』
+「您知道，我们不能把奖给一个——黑人。」
+「为什么不能？」
+「这无关紧要。社会平等是不能强求的。同时我也承认这不公道，我正是来跟您说，倘若您愿意撤回您的作品，就给您波士顿一所学校的奖学金。」
+「我不要。」
+「那么，您要什么？」
+「我并没觉察我讨要过什么。」
 
 ===Original===
 Mrs. Cresswell felt herself getting angry.
@@ -8678,13 +8682,13 @@ Mrs. Cresswell was sure that this was a lie and was thoroughly incensed.
 
 ===Chinese===
 克雷斯韦尔太太觉得自己火了。
-『你明知人家不要，为什么还要送作品来？』
-『因为你们请我来的。』
-『我们请的不是有色人。』
-『你们请的是所有南方出生的人。我是个人，我也是南方出生的。再者，你们还给我发了一封亲笔邀请函。』
+「你明知人家不要，为什么还要送作品来？」
+「因为你们请我来的。」
+「我们请的不是有色人。」
+「你们请的是所有南方出生的人。我是个人，我也是南方出生的。再者，你们还给我发了一封亲笔邀请函。」
 克雷斯韦尔太太断定这是撒谎，彻底被激怒了。
-『你拿不到那个奖，』她几乎是抢白。『你要是撤展，我付你任何合理的数目。』
-『谢谢。我不要钱；我要的是公道。』
+「你拿不到那个奖，」她几乎是抢白。「你要是撤展，我付你任何合理的数目。」
+「谢谢。我不要钱；我要的是公道。」
 
 ===Original===
 Mrs. Cresswell arose and her face was white.
@@ -8695,10 +8699,10 @@ The girl tittered.
 
 ===Chinese===
 克雷斯韦尔太太站起身，脸都白了。
-『你们这些黑人毛病就在这里：你们总想爬到不该你们待的位置上去，硬挤进人家不要你们的地方。这没半点好处，只会惹麻烦、树敌。』克雷斯韦尔太太顿住了，因为那有色人女子已悄悄走出了房间，不一会儿女仆进来，侍立一旁。克雷斯韦尔太太慢慢走到门口，走出去。然后她转过身。
-『怀恩小姐靠什么谋生？』
+「你们这些黑人毛病就在这里：你们总想爬到不该你们待的位置上去，硬挤进人家不要你们的地方。这没半点好处，只会惹麻烦、树敌。」克雷斯韦尔太太顿住了，因为那有色人女子已悄悄走出了房间，不一会儿女仆进来，侍立一旁。克雷斯韦尔太太慢慢走到门口，走出去。然后她转过身。
+「怀恩小姐靠什么谋生？」
 那姑娘咯咯一笑。
-『她从前教书，如今什么也不做。她刚结了婚；她丈夫是斯蒂林斯先生，财政部注册司长。』
+「她从前教书，如今什么也不做。她刚结了婚；她丈夫是斯蒂林斯先生，财政部注册司长。」
 
 ===Original===
 Mrs. Cresswell saw light as she turned to go down the steps. There was but one resource﻿—she must keep the matter out of the newspapers, and see Stillings, whom she now remembered well.
@@ -8709,10 +8713,10 @@ Mrs. Cresswell turned in amazement. It was evidently a reporter, and the maid wa
 
 ===Chinese===
 克雷斯韦尔太太转身下台阶时，眼前一亮。如今只有一条路——她必须把这事压在报纸之外，并且去见斯蒂林斯，这人她现在想起来了。
-『请问，得了艺术展大奖的那位怀恩小姐，是住在这儿吗？』
+「请问，得了艺术展大奖的那位怀恩小姐，是住在这儿吗？」
 克雷斯韦尔太太惊讶地回过头。显然是个记者，女仆正放他进去。这消息会上报，明天就会闹得满城风雨。她慢慢地上了汽车，疲惫地靠回座垫上。
-『去哪儿，太太？』司机问。
-『我无所谓，』太太回；于是司机把她送回了家。
+「去哪儿，太太？」司机问。
+「我无所谓，」太太回；于是司机把她送回了家。
 
 ===Original===
 She walked slowly up the stairs. All her carefully laid plans seemed about to be thwarted and her castles were leaning toward ruin.
@@ -8737,18 +8741,18 @@ She heard her husband enter and come upstairs. Quickly finishing her toilet, she
 
 ===Chinese===
 她听见丈夫进门、上楼。她匆匆梳妆完毕，赶下去插花，因为那晚他们只有两个人。电话响了。她知道这电话会响在他楼上的房间里，可她通常替他接，因为他不爱接。她拿起听筒正要说话，才发觉自己闯进了一场对话的中段。
-『——委员会今晚不开会了，哈里。』
-『是吗？行。有什么安排？』
-『有——内尔那儿大乐一场。你去吗？』
-『那还用说；你了解我的！几点？』
-『九点在威拉德碰头。回头见。』
-『回头见。』
+「——委员会今晚不开会了，哈里。」
+「是吗？行。有什么安排？」
+「有——内尔那儿大乐一场。你去吗？」
+「那还用说；你了解我的！几点？」
+「九点在威拉德碰头。回头见。」
+「回头见。」
 
 ===Original===
 She slowly, half guiltily, replaced the receiver. She had not meant to listen, but now to her desperate longing to keep him home was added a new motive. Where was “Nell’s”? What was “Nell’s”? What was﻿—and there was fear in her heart. At dinner she tried all her powers on him. She had his favorite dishes; she mixed his salad and selected his wine; she talked interestingly, and listened sympathetically, to him. He looked at her with more attention. Her cheeks were more brilliant, for she had touched them with rouge. Her eyes flashed; but he glanced furtively at her short hair. She saw the act; but still she strove until he was content and laughing; then coming round back of his chair, she placed her arms about his neck.
 
 ===Chinese===
-她慢慢地、半带愧疚地放回听筒。她本无意偷听，可如今，在她拼命要留住他的渴望之上，又添了一个新动机。『内尔那儿』是哪儿？『内尔那儿』是什么？是什么——而她心里有恐惧。晚饭时她对他使出了浑身解数。她备了他爱吃的菜；她替他拌沙拉、挑酒；她说得有趣，又同情地听他说。他更留意地看她。她的双颊更艳了，因为她抹了胭脂。她的眼睛闪光；可他偷偷瞥了一眼她的短发。她看见了这一瞥；可她仍然努力，直到他心满意足、笑了起来；于是她绕到他椅背后，把双臂搂上他的脖子。
+她慢慢地、半带愧疚地放回听筒。她本无意偷听，可如今，在她拼命要留住他的渴望之上，又添了一个新动机。「内尔那儿」是哪儿？「内尔那儿」是什么？是什么——而她心里有恐惧。晚饭时她对他使出了浑身解数。她备了他爱吃的菜；她替他拌沙拉、挑酒；她说得有趣，又同情地听他说。他更留意地看她。她的双颊更艳了，因为她抹了胭脂。她的眼睛闪光；可他偷偷瞥了一眼她的短发。她看见了这一瞥；可她仍然努力，直到他心满意足、笑了起来；于是她绕到他椅背后，把双臂搂上他的脖子。
 
 ===Original===
 “Harry, will you do me a favor?”
@@ -8760,13 +8764,13 @@ Standing there, she saw the tableau in her own mind, and it looked strange. She 
 “But what is it you want?” asked her husband.
 
 ===Chinese===
-『哈里，你能帮我一个忙吗？』
-『这个，行啊——要是——』
-『这是一件我非常、非常想要的事。』
-『好，行，要是——』
-『哈里，我今晚觉得有点——歇斯底里，而且——你不会拒绝我的，对吗，哈里？』
+「哈里，你能帮我一个忙吗？」
+「这个，行啊——要是——」
+「这是一件我非常、非常想要的事。」
+「好，行，要是——」
+「哈里，我今晚觉得有点——歇斯底里，而且——你不会拒绝我的，对吗，哈里？」
 她站在那里，在脑海里看见了自己这一幕活画，看着怪异的。她怕自己。她知道，这一仗她若打不赢，便会做出蠢事来。她感到那压倒一切的狂热又回来了，在她体内狂躁不安地翻涌。她若不小心——
-『可你到底想要什么？』她丈夫问。
+「可你到底想要什么？」她丈夫问。
 
 ===Original===
 “I don’t want you to go out tonight.”
@@ -8780,15 +8784,15 @@ He disengaged himself, half impatiently, and rose, glancing at the clock. It was
 “Just this once﻿—Harry﻿—I﻿—” But the door banged to, and he was gone.
 
 ===Chinese===
-『我不要你今晚出去。』
+「我不要你今晚出去。」
 他尴尬地笑了。
-『胡说，丫头！棉纺品税则小组委员会今晚开会——很重要；不然的话——』
+「胡说，丫头！棉纺品税则小组委员会今晚开会——很重要；不然的话——」
 她为这圆滑的谎言发抖，把他搂得更紧，把脸颊贴上他的。
-『哈里，』她恳求，『就这一回——为了我。』
+「哈里，」她恳求，「就这一回——为了我。」
 他半不耐烦地挣脱开，站起身，看了一眼钟。快九点了。一种绝望之感涌上她心头。
-『哈里，』他套上外衣时她又问。
-『别犯傻，』他咕噜。
-『就这一回——哈里——我——』可门砰地关上了，他走了。
+「哈里，」他套上外衣时她又问。
+「别犯傻，」他咕噜。
+「就这一回——哈里——我——」可门砰地关上了，他走了。
 
 ===Original===
 She stood looking at the closed door a moment. Something in her head was ready to snap. She went to the rack and taking his long heavy overcoat slipped it on. It nearly touched the floor. She seized a soft broad-brimmed hat and umbrella and walked out. Just what she meant to do she did not know, but somehow she must save her husband and herself from evil. She hurried to the Willard Hotel and watched, walking up and down the opposite sidewalk. A woman brushed by her and looked her in the face.
@@ -8797,7 +8801,7 @@ Mrs. Cresswell looked down at herself involuntarily and smiled wanly. She did lo
 
 ===Chinese===
 她站着看了一会儿那扇关上的门。她脑袋里有什么东西快绷断了。她走到衣帽架前，取下他那件又长又沉的外套，披上身。它几乎拖到地上。她抓起一顶软软的宽檐帽和一把伞，走了出去。她究竟要做什么，自己也不知道，可她总得设法把丈夫和自己从邪恶里救出来。她赶到威拉德饭店，在对面的便道上来回走着、守着。一个女人擦过她身边，直盯着她的脸。
-『见鬼！我还当你是个男的，』那女人说。『这是什么新花招？』
+「见鬼！我还当你是个男的，」那女人说。「这是什么新花招？」
 克雷斯韦尔太太不由自主地低头看看自己，惨然一笑。她看着确实像个男人，戴着帽、披着外套、一头短发。那女人狐疑地打量她。克雷斯韦尔太太留意到，这是个年轻女人，也许从前挺漂亮，穿得稍微过头了一点。
 
 ===Original===
@@ -8809,12 +8813,12 @@ Mrs. Cresswell winced. “But where is it?” she asked.
 “We’ll walk by it if you want to.”
 
 ===Chinese===
-『你接客吗？』她问。
-『你什么意思？』克雷斯韦尔太太问，随即一下子明白了。她挽起那女人的胳膊，跟她一同走。忽然她停下来。
-『「内尔那儿」在哪儿？』
-那女人皱起眉。『哦，那可是个阔地方，』她说。『参议员和百万富翁去的。咱们够不上飞那么高。』
-克雷斯韦尔太太一缩。『可它在哪儿？』她问。
-『你想的话，咱们可以打它门口走过。』
+「你接客吗？」她问。
+「你什么意思？」克雷斯韦尔太太问，随即一下子明白了。她挽起那女人的胳膊，跟她一同走。忽然她停下来。
+「『内尔那儿』在哪儿？」
+那女人皱起眉。「哦，那可是个阔地方，」她说。「参议员和百万富翁去的。咱们够不上飞那么高。」
+克雷斯韦尔太太一缩。「可它在哪儿？」她问。
+「你想的话，咱们可以打它门口走过。」
 
 ===Original===
 And Mary Cresswell walked in another world. Up from the ground of the drowsy city rose pale gray forms; pale, flushed, and brilliant, in silken rags. Up and down they passed, to and fro, looking and gliding like sheeted ghosts; now dodging policemen, now accosting them familiarly.
@@ -8825,10 +8829,10 @@ And Mary Cresswell walked in another world. Up from the ground of the drowsy cit
 
 ===Chinese===
 于是玛丽·克雷斯韦尔走入了另一个世界。从那半睡的城市的地面上，升起一个个苍灰的人形；苍白、潮红、又光艳照人，却穿着丝绸的破衣。她们来来去去、走过来又踱过去，像裹着床单的鬼魂一样张望着、滑行着；时而躲着警察，时而熟络地跟他们搭讪。
-『嘿，伊莉丝，』一个大块头蓝衣警察咕噜。
-『嘿，杰克。』
-『这是谁？』他凑近打量克雷斯韦尔太太，她直往后缩。
-『我朋友。没事。』
+「嘿，伊莉丝，」一个大块头蓝衣警察咕噜。
+「嘿，杰克。」
+「这是谁？」他凑近打量克雷斯韦尔太太，她直往后缩。
+「我朋友。没事。」
 
 ===Original===
 A horror crept over Mary Cresswell: where had she lived that she had seen so little before? What was Washington, and what was this fine, tall, quiet residence? Was this﻿—“Nell’s”?
@@ -8839,12 +8843,12 @@ A horror crept over Mary Cresswell: where had she lived that she had seen so lit
 The girl stared. “Well, you’re a queer one! Thanks. Guess I’ll turn in.”
 
 ===Chinese===
-一种恐怖爬上玛丽·克雷斯韦尔的心头：她从前究竟活在何处，竟这样少见世面？华盛顿是什么，而这座气派、高耸、安静的宅邸又是什么？这就是——『内尔那儿』？
-『对，就是这儿——再会——我得——』
-『等等——你叫什么名字？』
-『我没名字，』那女人疑心地答。
-『好吧——失敬！这个给你！』她把一张钞票塞进那女人手里。
-那姑娘瞪着眼。『嘿，你这个人真怪！多谢。我该回去睡了。』
+一种恐怖爬上玛丽·克雷斯韦尔的心头：她从前究竟活在何处，竟这样少见世面？华盛顿是什么，而这座气派、高耸、安静的宅邸又是什么？这就是——「内尔那儿」？
+「对，就是这儿——再会——我得——」
+「等等——你叫什么名字？」
+「我没名字，」那女人疑心地答。
+「好吧——失敬！这个给你！」她把一张钞票塞进那女人手里。
+那姑娘瞪着眼。「嘿，你这个人真怪！多谢。我该回去睡了。」
 
 ===Original===
 Mary Cresswell turned to see her husband and his companions ascending the steps of the quiet mansion. She stood uncertainly and looked at the opening and closing door. Then a policeman came by and looked at her.
@@ -8855,10 +8859,10 @@ Mary Cresswell turned to see her husband and his companions ascending the steps 
 
 ===Chinese===
 玛丽·克雷斯韦尔转过身，看见她丈夫和他的同伴们正登上那座安静宅邸的台阶。她迟疑地站着，望着那扇开开合合的门。这时一个警察走过来，看了她一眼。
-『喂，往前走，』他粗暴地命令。她的犹豫顿时消散，毅然登上了台阶。她伸手要按铃，可门无声地飞开，一个男仆站在那里看她。
-『我有些朋友在里面，』她粗着嗓子说。
-『得有人引见才行，』那男人说。她犹豫了一下，转身要走。手插进口袋，却摸到了丈夫的名片夹。她递上一张名片。这使那仆人的态度霎时变了，这一变没逃过她的眼。
-『请进，』他邀她。
+「喂，往前走，」他粗暴地命令。她的犹豫顿时消散，毅然登上了台阶。她伸手要按铃，可门无声地飞开，一个男仆站在那里看她。
+「我有些朋友在里面，」她粗着嗓子说。
+「得有人引见才行，」那男人说。她犹豫了一下，转身要走。手插进口袋，却摸到了丈夫的名片夹。她递上一张名片。这使那仆人的态度霎时变了，这一变没逃过她的眼。
+「请进，」他邀她。
 
 ===Original===
 She did not stop at the outstretched arm of the cloakman, but glided quickly up the stairs toward a vision of handsome women and strains of music. Harry Cresswell was sitting opposite and bending over an impudent blue-and-blonde beauty. Mary slipped straight across to him and leaned across the table. The hat fell off, but she let it go.
@@ -8867,7 +8871,7 @@ Then the table swayed gently to and fro; the room bowed and whirled about; the v
 
 ===Chinese===
 她没在衣帽间伸出的手臂前停下，而是迅速滑上楼梯，朝着一群美貌女子和阵阵乐声的景象而去。哈里·克雷斯韦尔正坐在对面，俯身向着一位放肆的蓝眼金发美人。玛丽径直穿过走向他，隔着桌子倾过身。帽子掉了，她也任它去。
-『哈里！』他抬头时，她想这样喊。
+「哈里！」他抬头时，她想这样喊。
 随即桌子轻轻地来回摇晃起来；房间鞠躬、旋转；声音越来越轻、越来越轻——整个世界突然远远地退了开去。她慵懒地伸出双手，随即觉得那样彻底地疲倦，便垂下眼皮，睡了过去。
 
 ===Original===
@@ -8887,12 +8891,12 @@ All at once she hated him and hated his aristocratic repression; this cold calm 
 “You brute! You nasty brute!”
 
 ===Chinese===
-『当然，玛丽，在你的艺术展和昨晚那一幕之后，我们不可能再一起过下去了。』
+「当然，玛丽，在你的艺术展和昨晚那一幕之后，我们不可能再一起过下去了。」
 她瞪着他，彻底惊呆了——失了声、麻木了。
-『这危机我早就看见逼近了，那桩黑人的事把它定了局，』他接着说。『我现在已决定送你回我在亚拉巴马的家，去我父亲或你哥哥那里。我相信你在那里会更快乐。』
+「这危机我早就看见逼近了，那桩黑人的事把它定了局，」他接着说。「我现在已决定送你回我在阿拉巴马的家，去我父亲或你哥哥那里。我相信你在那里会更快乐。」
 他站起身。彬彬有礼地一鞠躬，冷冷地、静静地等着她走。
 她一下子恨透了他，恨透了他那贵族式的压抑；这副冷冰冰的镇定，底下藏着的是地狱和地狱的火。她睁大眼看着他，用一种因恐惧和厌恶而沙哑的嗓音说：
-『你是个畜生！你这个肮脏的畜生！』
+「你是个畜生！你这个肮脏的畜生！」
 
 ## XXXII Zora’s Way / XXXII 佐拉的路
 
@@ -8906,14 +8910,14 @@ Zora was looking on her world with the keener vision of one who, blind from very
 So she looked on the world about her with new eyes. These men and women of her childhood had hitherto walked by her like shadows; today they lived for her in flesh and blood. She saw hundreds and thousands of black men and women: crushed, half-spirited, and blind. She saw how high and clear a light Sarah Smith, for thirty years and more, had carried before them. She saw, too, how that the light had not simply shone in darkness, but had lighted answering beacons here and there in these dull souls.
 
 ===Chinese===
-于是她用新的眼睛打量着周遭的世界。这些她童年时的男女，从前只像影子一样从她身旁走过；如今在她眼里，他们是血肉之躯地活着。她看见成千上万的黑人男女：被压碎、半死不活、又瞎又盲。她看见莎拉·史密斯三十多年来，在他们前头举着多高、多亮的灯。她也看见，那灯不只是在黑暗里亮着，它还在这些沉滞的灵魂里，这里那里地点亮了应答的灯火。
+于是她用新的眼睛打量着周遭的世界。这些她童年时的男女，从前只像影子一样从她身旁走过；如今在她眼里，他们是血肉之躯地活着。她看见成千上万的黑人男女：被压碎、半死不活、又瞎又盲。她看见萨拉·史密斯三十多年来，在他们前头举着多高、多亮的灯。她也看见，那灯不只是在黑暗里亮着，它还在这些沉滞的灵魂里，这里那里地点亮了应答的灯火。
 
 ===Original===
 There were thoughts and vague stirrings of unrest in this mass of black folk. They talked long about their firesides, and here Zora began to sit and listen, often speaking a word herself. All through the countryside she flitted, till gradually the black folk came to know her and, in silent deference to some subtle difference, they gave her the title of white folk, calling her “Miss” Zora.
 Today, more than ever before, Zora sensed the vast unorganized power in this mass, and her mind was leaping here and there, scheming and testing, when voices arrested her.
 
 ===Chinese===
-这群黑人之中，是有念头、是有隐隐的不安的骚动的。他们在自家炉火边长谈，佐拉便开始坐下来听，时不时也说上一句。她穿行过整个乡野，渐渐地，黑人们都认得她了，出于对某种微妙差异的无声敬意，他们把白人才用的称谓给了她，叫她『佐拉小姐』。
+这群黑人之中，是有念头、是有隐隐的不安的骚动的。他们在自家炉火边长谈，佐拉便开始坐下来听，时不时也说上一句。她穿行过整个乡野，渐渐地，黑人们都认得她了，出于对某种微妙差异的无声敬意，他们把白人才用的称谓给了她，叫她「佐拉小姐」。
 今日，佐拉比从前任何时候都更强烈地感到这群人身上那股庞大而未加组织的伟力，她的心思东奔西突、筹谋试探——这时，一阵人声拦住了她。
 
 ===Original===
@@ -8922,7 +8926,7 @@ It was a desolate bit of the Cresswell manor, a tiny cabin, new-boarded and bare
 
 ===Chinese===
 那是克雷斯韦尔庄园里一处荒凉的地角，一间小屋，新钉的板壁、空空荡荡，屋前燃着一堆熊熊的篝火。一个白人正把各样家什往火里扔——一张羽毛床垫、一张床架、两把摇摇晃晃的椅子。一个年轻、还像男孩似的小伙子，金色的脸、鬈头发，攥紧拳头站着，一个泪眼汪汪的女人紧贴着他。那白人举起一只摇篮要砸进火里；女人哭起来，那黄皮肤男人威胁地扬起手臂。可佐拉的手已按上了他的肩。
-『怎么了，罗布？』她问。
+「怎么了，罗布？」她问。
 
 ===Original===
 “They’re selling us out,” he muttered savagely. “Millie’s been sick since the last baby died, and I had to neglect my crop to tend her and the other little ones﻿—I didn’t make much. They’ve took my mule, now they’re burning my things to make me sign a contract and be a slave. But by﻿—”
@@ -8931,9 +8935,9 @@ The mother sobbed, “The cradle﻿—was baby’s!”
 With an oath the white man dashed the cradle into the fire, and the red flame spurted aloft.
 
 ===Chinese===
-『他们在把我们卖了，』他野蛮地咕哝。『米莉自打上一个娃没了就一直病着，我只好丢下庄稼去照料她和其他几个小的——我收成不多。他们牵走了我的骡子，如今又烧我的东西，逼我签合同、去当奴隶。可我誓——』
-『好了，罗布，让米莉跟我来——我们去找史密斯小姐。我们得租到地，想个法子安顿。』
-那母亲哽咽：『那摇篮——是娃的！』
+「他们在把我们卖了，」他野蛮地咕哝。「米莉自打上一个娃没了就一直病着，我只好丢下庄稼去照料她和其他几个小的——我收成不多。他们牵走了我的骡子，如今又烧我的东西，逼我签合同、去当奴隶。可我誓——」
+「好了，罗布，让米莉跟我来——我们去找史密斯小姐。我们得租到地，想个法子安顿。」
+那母亲哽咽：「那摇篮——是娃的！」
 那白人一声咒骂，把摇篮砸进火里，红火苗腾地窜起。
 
 ===Original===
@@ -8944,9 +8948,9 @@ Zora’s eyelids drooped, her upper lip quivered.
 
 ===Chinese===
 佐拉从监工身边走过时，那殷红的火光闪在她眼里。
-『好啊，黑鬼，你打算怎么办？』他傲慢地咆哮。
+「好啊，黑鬼，你打算怎么办？」他傲慢地咆哮。
 佐拉的眼睑垂下来，上唇颤了颤。
-『不怎么办，』她轻轻地答。『可我希望你的灵魂在地狱里烧到永永远远。』
+「不怎么办，」她轻轻地答。「可我希望你的灵魂在地狱里烧到永永远远。」
 
 ===Original===
 They proceeded down the plantation road, but Zora could not speak. She pushed them slowly on, and turned aside to let the anger, the impotent, futile anger, rage itself out. Alone in the great broad spaces, she knew she could fight it down, and come back again, cool and in calm and deadly earnest, to lead these children to the light.
@@ -8964,9 +8968,9 @@ Zora stood rigid and gray.
 
 ===Chinese===
 她渴望歇一歇；可最后一片种植园还没走过去。远远地她听见一队队农奴的约德尔调。她犹豫着，寻一条绕开的路：她若从他们身边走过，一定会看见什么——她总看见什么——叫那红的血疯狂地打旋。
-『喂，你！——又偷懒了，妈的！』她看见黑色的鞭子在犁地小子的肩头扭动、卷曲。那小子缩着身子咆哮，鞭子又嘶又响地抽下来。
+「喂，你！——又偷懒了，妈的！」她看见黑色的鞭子在犁地小子的肩头扭动、卷曲。那小子缩着身子咆哮，鞭子又嘶又响地抽下来。
 佐拉僵立着，脸色灰白。
-『我的上帝！』她沉默的灵魂在体内尖叫，『那懦夫为什么不——』
+「我的上帝！」她沉默的灵魂在体内尖叫，「那懦夫为什么不——」
 
 ===Original===
 And then the “coward” did. The whip was whirring in the air again; but it never fell. A jagged stone in the boy’s hand struck true, and the overseer plunged with a grunt into the black furrow. In blank dismay, Zora came back to her senses.
@@ -8974,16 +8978,16 @@ And then the “coward” did. The whip was whirring in the air again; but it ne
 “Poor child!﻿—running to the penitentiary﻿—to shame and hunger and damnation!”
 
 ===Chinese===
-就在这时，那『懦夫』动了。鞭子又在空中呼啸；可它没有落下来。男孩手里一块参差的石头掷得又准又狠，监工一声闷哼，栽进了黑色的犁沟。佐拉在一阵惊愕里回过神来。
-『可怜的孩子！』她喘息着，看着那男孩在一片惊惶中没命地飞奔过田野，身后是一片追捕的喊叫。
-『可怜的孩子！——这一跑，是跑向监狱——跑向耻辱、饥饿和毁灭！』
+就在这时，那「懦夫」动了。鞭子又在空中呼啸；可它没有落下来。男孩手里一块参差的石头掷得又准又狠，监工一声闷哼，栽进了黑色的犁沟。佐拉在一阵惊愕里回过神来。
+「可怜的孩子！」她喘息着，看着那男孩在一片惊惶中没命地飞奔过田野，身后是一片追捕的喊叫。
+「可怜的孩子！——这一跑，是跑向监狱——跑向耻辱、饥饿和毁灭！」
 
 ===Original===
 She remembered the rector in Mrs. Vanderpool’s library, and his question that revealed unfathomable depths of ignorance: “Really, now, how do you account for the distressing increase in crime among your people?”
 She swung into the great road trembling with the woe of the world in her eyes. Cruelty, poverty, and crime she had looked in the face that morning, and the hurt of it held her heart pinched and quivering. A moment the mists in her eyes shut out the shadows of the swamp, and the roaring in her ears made a silence of the world.
 
 ===Chinese===
-她想起范德普尔太太书房里的那位牧师，和他那个暴露了深不见底的无知的问题：『说真的，你们族里犯罪数字那样叫人痛心地增加，你作何解释？』
+她想起范德普尔太太书房里的那位牧师，和他那个暴露了深不见底的无知的问题：「说真的，你们族里犯罪数字那样叫人痛心地增加，你作何解释？」
 她拐上大路，眼里载着这人世的悲苦，浑身发抖。那天早上，她直面了残忍、贫穷与犯罪，那创伤攥着她的心，又紧又颤。有一瞬，眼里的雾遮住了沼泽的影子，耳里的轰鸣把整个世界化作一片寂静。
 
 ===Original===
@@ -8993,7 +8997,7 @@ Zora looked. The girl was Emma, and beside her, smiling, stood a half-grown whit
 
 ===Chinese===
 她还没完全回过神，便隐隐看见一对男女在路上溜达，她几乎没留意他们白皮肤的脸，直到那女孩怯怯地提高嗓音招呼她。
-『你好，佐拉。』
+「你好，佐拉。」
 佐拉看过去。那女孩是埃玛，她身旁笑嘻嘻地站着一个半大的白人男子。那是埃玛，伯蒂的孩子；可又不完全是，因为在这昔日孩子的身上，佐拉头一次看见了一个正在苏醒的女人。
 
 ===Original===
@@ -9003,7 +9007,7 @@ Looking down into her soul, Zora discerned its innocence and the fright shining 
 
 ===Chinese===
 她也看见了那个白人男子。刹那间，沼泽的恐怖压上了她。她像一阵风似的扫到两人中间，攥住孩子的胳膊，攥得她脸发白、几乎要哭出来。
-『我——我只是替史密斯小姐跑个腿！』她叫。
+「我——我只是替史密斯小姐跑个腿！」她叫。
 俯视进她的灵魂，佐拉辨出了她的清白，和孩子眼里闪烁的惊恐。她自己的眼神软下来，那一攥成了爱抚，可她的心是硬的。
 
 ===Original===
@@ -9018,9 +9022,9 @@ She went straight to Miss Smith.
 “Miss Smith, how much money have you?” Miss Smith’s hand trembled a bit. Ah, that splendid strength of young womanhood﻿—if only she herself had it! But perhaps Zora was the chosen one. She reached up and took down a well-worn book.
 
 ===Chinese===
-她吻了吻那女孩让她走了，站着想了一会儿。送埃玛去上学的钱；买一块校办农场的钱；『买』些佃户住上去的钱；给他们垫口粮的钱；钱——
+她吻了吻那女孩让她走了，站着想了一会儿。送埃玛去上学的钱；买一块校办农场的钱；「买」些佃户住上去的钱；给他们垫口粮的钱；钱——
 她径直去找史密斯小姐。
-『史密斯小姐，您手上有多少钱？』史密斯小姐的手微微一颤。啊，年轻女子那璀璨的力气——要是她自己也有该多好！可也许，佐拉才是被选中的人。她伸手取下一本翻旧了的本子。
+「史密斯小姐，您手上有多少钱？」史密斯小姐的手微微一颤。啊，年轻女子那璀璨的力气——要是她自己也有该多好！可也许，佐拉才是被选中的人。她伸手取下一本翻旧了的本子。
 
 ===Original===
 “Zora,” she said slowly, “I’ve been going to tell you ever since you came, but I hadn’t the courage. Zora,” Miss Smith hesitated and gripped the book with thin white fingers, “I’m afraid﻿—I almost know that this school is doomed.”
@@ -9028,9 +9032,9 @@ There lay a silence in the room while the two women stared into each other’s s
 “When I thought the endowment sure, I mortgaged the school in order to buy Tolliver’s land. The endowment failed, as you know, because﻿—perhaps I was too stubborn.”
 
 ===Chinese===
-『佐拉，』她慢慢地说，『自打你回来，我就想跟你说，可我没那个勇气。佐拉，』史密斯小姐迟疑着，用苍白纤细的手指攥住那本子，『我怕——我几乎可以肯定，这所学校要完了。』
+「佐拉，」她慢慢地说，「自打你回来，我就想跟你说，可我没那个勇气。佐拉，」史密斯小姐迟疑着，用苍白纤细的手指攥住那本子，「我怕——我几乎可以肯定，这所学校要完了。」
 屋里一片静默，两个女人用惊惶的眼睛直视进彼此的灵魂。史密斯小姐使劲咽了口唾沫，开口说。
-『当初我以为那笔捐助十拿九稳，就把学校抵押了，好买下托利弗的地。那笔捐助落了空，你是知道的，因为——也许是我太倔了。』
+「当初我以为那笔捐助十拿九稳，就把学校抵押了，好买下托利弗的地。那笔捐助落了空，你是知道的，因为——也许是我太倔了。」
 
 ===Original===
 But Zora’s eyes snapped “No!” and Miss Smith continued:
@@ -9038,15 +9042,15 @@ But Zora’s eyes snapped “No!” and Miss Smith continued:
 “Well, there I was with ten thousand dollars idle on my hands, paying ten percent on it and getting less than three percent. I tried to get the bank to take the money back, but they refused. Then I was tempted﻿—and fell.” She paused, and Zora took both her hands in her own.
 
 ===Chinese===
-可佐拉的眼神一闪，射出一个『不！』，史密斯小姐便接着说：
-『我借了一万块钱。然后我想弄到那块地，可托利弗一直拖延我，到头来我才听说克雷斯韦尔上校把它买下了。好像是托利弗在棉花囤积里被套得死死的，而克雷斯韦尔通过约翰·泰勒，出价比他答应卖给我的高一倍，他就卖了。我估摸泰勒也不清楚自己在干什么；但愿他不清楚。
-『唉，我就那样手上闲着一万块钱，付着一分的息，拿到的却不到三分。我想让银行把钱收回去，他们不肯。后来我受了诱惑——就栽了。』她顿住，佐拉把她的双手握在自己手里。
+可佐拉的眼神一闪，射出一个「不！」，史密斯小姐便接着说：
+「我借了一万块钱。然后我想弄到那块地，可托利弗一直拖延我，到头来我才听说克雷斯韦尔上校把它买下了。好像是托利弗在棉花囤积里被套得死死的，而克雷斯韦尔通过约翰·泰勒，出价比他答应卖给我的高一倍，他就卖了。我估摸泰勒也不清楚自己在干什么；但愿他不清楚。
+「唉，我就那样手上闲着一万块钱，付着百分之十的利息，拿到的却不到百分之三。我想让银行把钱收回去，他们不肯。后来我受了诱惑——就栽了。」她顿住，佐拉把她的双手握在自己手里。
 
 ===Original===
 “You see,” continued Miss Smith, “just as soon as the announcement of the prospective endowment was sent broadcast by the press, the donations from the North fell off. Letter after letter came from old friends of the school full of congratulations, but no money. I ought to have cut down the teaching force to the barest minimum, and gone North begging﻿—but I couldn’t. I guess my courage was gone. I knew how I’d have to explain and plead, and I just could not. So I used the ten thousand dollars to pay its own interest and help run the school. Already it’s half gone, and when the rest goes then will come the end.”
 
 ===Chinese===
-『你瞧，』史密斯小姐接着说，『预期捐助的消息一经报纸宣扬出去，北方的捐款就锐减了。学校的老朋友一封接一封地来信，信里满是道贺，却没有钱。我本该把教员裁到最低限度，然后北上募捐——可我做不到。我想是没那股勇气了。我知道我得怎样解释、怎样恳求，而我就是做不到。于是我就用那一万块钱付它自己的利息、贴补学校开销。已经用掉一半了，等其余的也用完，那尽头就来了。』
+「你瞧，」史密斯小姐接着说，「预期捐助的消息一经报纸宣扬出去，北方的捐款就锐减了。学校的老朋友一封接一封地来信，信里满是道贺，却没有钱。我本该把教员裁到最低限度，然后北上募捐——可我做不到。我想是没那股勇气了。我知道我得怎样解释、怎样恳求，而我就是做不到。于是我就用那一万块钱付它自己的利息、贴补学校开销。已经用掉一半了，等其余的也用完，那尽头就来了。」
 
 ===Original===
 Without, the great red sun paused a moment over the edge of the swamp, and the long, low cry of night birds broke sadly on the twilight silence. Zora sat stroking the lined hands.
@@ -9055,8 +9059,8 @@ Without, the great red sun paused a moment over the edge of the swamp, and the l
 
 ===Chinese===
 窗外，巨大的红日在沼泽边上停了停，夜鸟悠长低回的啼鸣在暮色的寂静里凄然响起。佐拉坐着，抚着那双布满皱纹的手。
-『不是尽头，』她笃定地说。『不能就这样到头。我有范德普尔太太给我的一点钱，我们总得再弄到更多。说不定我可以北上——去募捐。』她打了个寒颤。随即她毅然坐直，转向那本子。
-『咱们把账仔细过一遍，』她提议。
+「不是尽头，」她笃定地说。「不能就这样到头。我有范德普尔太太给我的一点钱，我们总得再弄到更多。说不定我可以北上——去募捐。」她打了个寒颤。随即她毅然坐直，转向那本子。
+「咱们把账仔细过一遍，」她提议。
 
 ===Original===
 Together they counted and calculated.
@@ -9067,9 +9071,9 @@ Zora paused; she did not know. In her world there was little calculation of mone
 
 ===Chinese===
 两人一同算账、计算。
-『余额是四千七百九十八块，』史密斯小姐说。
-『是，另外还有范德普尔太太那张支票。』
-『多少？』
+「余额是四千七百九十八块，」史密斯小姐说。
+「是，另外还有范德普尔太太那张支票。」
+「多少？」
 佐拉顿住了；她不知道。在她的世界里，很少算钱。黑土地带流通的是信用，不是现钱。收到那张支票她挺高兴，可她没细看。
 
 ===Original===
@@ -9078,7 +9082,7 @@ She ran into the other room and plunged into her trunk; beneath the clothes, ben
 In her fingers fluttered a check for﻿—*ten thousand dollars!*
 
 ===Chinese===
-『我还真不知道，』过了一会儿她承认。『我猜是一千块；可我走得太匆忙，没仔细看，』一个狂野的念头涌上来：万一更多呢！
+「我还真不知道，」过了一会儿她承认。「我猜是一千块；可我走得太匆忙，没仔细看，」一个狂野的念头涌上来：万一更多呢！
 她跑进另一间屋，一头扎进她的箱子；掀开衣服，掀开银色羊毛的光华，直到手指抓到、撕开那只信封。一声带哽的叫喊从她喉咙里迸出，她的膝盖抖得她不得不坐下。
 她指间颤动着的，是一张——*一万块钱*的支票！
 
@@ -9090,17 +9094,17 @@ Zora shook her head. “It won’t do,” she objected. “I’d make a poor beg
 
 ===Chinese===
 直到第二天，两个女人才镇定下来，能理智地商量事情。
-『你的打算是什么？』佐拉问。
-『把钱存进北方一家储蓄银行，吃三分利；利息的差额，还有办学经费的亏空，从我们的余额里贴；再送你北上募捐。』
-佐拉摇头。『这不成，』她反对。『我是个蹩脚的募捐人；我不够懂人情，我也不能照有钱的白人指望我们说话的那种样子，去跟他们说话。』
+「你的打算是什么？」佐拉问。
+「把钱存进北方一家储蓄银行，吃百分之三的利息；利息的差额，还有办学经费的亏空，从我们的余额里贴；再送你北上募捐。」
+佐拉摇头。「这不成，」她反对。「我是个蹩脚的募捐人；我不够懂人情，我也不能照有钱的白人指望我们说话的那种样子，去跟他们说话。」
 
 ===Original===
 “It wouldn’t be hypocrisy, Zora; you would be serving in a great cause. If you don’t go, I﻿—”
 “Wait! You shan’t go. If anyone goes it must be me. But let’s think it out: we pay off the mortgage, we get enough to run the school as it has been run. Then what? There will still be slavery and oppression all around us. The children will be kept in the cotton fields; the men will be cheated, and the women﻿—” Zora paused and her eyes grew hard.
 
 ===Chinese===
-『那不算虚伪，佐拉；你是在为一桩大事业效力。你不去，那我——』
-『等等！你不能去。要有人去，那只能是我。可咱们把这事儿想透：我们还清了抵押，弄到够把钱学校照旧办下去。然后呢？我们四周照样还是奴役和压迫。孩子们还是会被摁在棉花地里；男人们还是会被欺骗，女人们还是——』佐拉顿住，眼神变硬。
+「那不算虚伪，佐拉；你是在为一桩大事业效力。你不去，那我——」
+「等等！你不能去。要有人去，那只能是我。可咱们把这事儿想透：我们还清了抵押，弄到够把学校照旧办下去的钱。然后呢？我们四周照样还是奴役和压迫。孩子们还是会被摁在棉花地里；男人们还是会被欺骗，女人们还是——」佐拉顿住，眼神变硬。
 
 ===Original===
 She began again rapidly: “We must have land﻿—our own farm with our own tenants﻿—to be the beginning of a free community.”
@@ -9110,11 +9114,11 @@ Zora sat hugging her knees and staring out the window toward the sombre ramparts
 “I’m thinking,” she murmured, “of buying the swamp.”
 
 ===Chinese===
-她又飞快地接下去：『我们必须有地——我们自己的农场、我们自己的佃户——作为一个自由社区的起点。』
+她又飞快地接下去：「我们必须有地——我们自己的农场、我们自己的佃户——作为一个自由社区的起点。」
 史密斯小姐不耐烦地一摊手。
-『可老天爷！在哪儿，佐拉？我们上哪儿弄到地？克雷斯韦尔每一寸地都占着，又铁了心要毁掉我们。』
+「可老天爷！在哪儿，佐拉？我们上哪儿弄到地？克雷斯韦尔每一寸地都占着，又铁了心要毁掉我们。」
 佐拉抱着膝盖坐着，望着窗外沼泽那阴沉的壁垒。她眼里沉睡着久远的狂气；她脑中跳跃着童年所有的梦与幻象。
-『我在想，』她低语，『把那片沼泽买下来。』
+「我在想，」她低语，「把那片沼泽买下来。」
 
 ## XXXIII The Buying of the Swamp / XXXIII 买下沼泽
 
@@ -9127,12 +9131,12 @@ The Colonel smoked placidly. “You can’t get it cleared,” he said.
 “Niggers won’t work. Now if we had Italians we might do it.”
 
 ===Chinese===
-『太可惜了，』约翰·泰勒断言，带了几分真切的感触。他这个星期日在岳父家过，两人饭后就着雪茄，都若有所思地望着那片沼泽。
-『什么可惜？』克雷斯韦尔上校问。
-『眼看着那么多木材和上好的棉田就这么荒着。你不记得几年前从那儿出来的那几包好棉花了吗？』
-上校平平静静地抽着烟。『你没法把它开出来，』他说。
-『可你难道不能雇些好手？』
-『黑鬼不肯干活。我们要是有意大利人，倒还做得成。』
+「太可惜了，」约翰·泰勒断言，带了几分真切的感触。他这个星期日在岳父家过，两人饭后就着雪茄，都若有所思地望着那片沼泽。
+「什么可惜？」克雷斯韦尔上校问。
+「眼看着那么多木材和上好的棉田就这么荒着。你不记得几年前从那儿出来的那几包好棉花了吗？」
+上校平平静静地抽着烟。「你没法把它开出来，」他说。
+「可你难道不能雇些好手？」
+「黑鬼不肯干活。我们要是有意大利人，倒还做得成。」
 
 ===Original===
 “Yes, and in a few years they’d own the country.”
@@ -9143,12 +9147,12 @@ The Colonel smoked placidly. “You can’t get it cleared,” he said.
 “That’s just it. You don’t understand. The only way to get decent work out of some niggers is to let them believe they’re buying land. In nine cases out of ten he works hard a while and then throws up the job. We get back our land and he makes good wages for his work.”
 
 ===Chinese===
-『是啊，过不了几年，这国家就是他们的了。』
-『一点不错；所以就这么回事。要开那片沼泽，只有一个法子。』
-『什么法子？』
-『卖给哪个傻黑佬。』
-『卖？那地太值钱，不能卖。』
-『问题就在这儿。你不懂。要从某些黑鬼身上榨出像样的活计，唯一的法子，就是让他们以为自己在买地。十回有九回，他卖力干上一阵，就撂挑子了。地又回到我们手里，而他挣的工钱也不算少。』
+「是啊，过不了几年，这国家就是他们的了。」
+「一点不错；所以就这么回事。要开那片沼泽，只有一个法子。」
+「什么法子？」
+「卖给哪个傻黑佬。」
+「卖？那地太值钱，不能卖。」
+「问题就在这儿。你不懂。要从某些黑鬼身上榨出像样的活计，唯一的法子，就是让他们以为自己在买地。十回有九回，他卖力干上一阵，就撂挑子了。地又回到我们手里，而他挣的工钱也不算少。」
 
 ===Original===
 “But in the tenth case﻿—suppose he should stick to it?”
@@ -9156,8 +9160,8 @@ The Colonel smoked placidly. “You can’t get it cleared,” he said.
 John Taylor frowned and looked a little puzzled. He was no moralist, but he had his code and he did not understand Colonel Cresswell. As a matter of fact, Colonel Cresswell was an honest man. In most matters of commerce between men he was punctilious to a degree almost annoying to Taylor. But there was one part of the world which his code of honor did not cover, and he saw no incongruity in the omission. The uninitiated cannot easily picture to himself the mental attitude of a former slaveholder toward property in the hands of a Negro. Such property belonged of right to the master, if the master needed it; and since ridiculous laws safeguarded the property, it was perfectly permissible to circumvent such laws. No Negro starved on the Cresswell place, neither did any accumulate property. Colonel Cresswell saw to both matters.
 
 ===Chinese===
-『可第十回呢——万一他真死磕下去呢？』
-『哦，』他轻描淡写地，『我们想要他走时，自然有法子叫他走。这里说了算的是白人。』
+「可第十回呢——万一他真死磕下去呢？」
+「哦，」他轻描淡写地，「我们想要他走时，自然有法子叫他走。这里说了算的是白人。」
 约翰·泰勒皱起眉，有点困惑。他不是个讲道德的人，可他有自己的准则，他弄不懂克雷斯韦尔上校。事实上，克雷斯韦尔上校是个诚实人。在大多数人与人之间的商业往来上，他讲求一丝不苟，几乎到了令泰勒厌烦的地步。但这世上有一块地方，他的荣誉准则是不覆盖的，而他看不见这遗漏有什么不妥。未经点化的人，很难想象一个昔日奴隶主，对黑人之手的财产，抱着怎样的心思。这样的财产，若是主子需要，便理当归主子所有；而既然是些荒唐的法律在保护这财产，那么绕开这些法律，便是完全许可的。克雷斯韦尔的地界上，没有黑人饿死，也没有哪个攒得起家业。这两件事，克雷斯韦尔上校都管到了。
 
 ===Original===
@@ -9168,9 +9172,9 @@ As the Colonel and John Taylor were thus conferring, Zora appeared, coming up th
 
 ===Chinese===
 正当上校和约翰·泰勒这样商议时，佐拉出现了，顺着小径走来。
-『那是谁？』上校举手遮眼问。
-『是佐拉——跟范德普尔太太北上的那个姑娘，』泰勒为他点破。
-『回来了，是吗？干活熬不住，一肚子北方的歪理，』上校咕噜。『连走路都是北方样——我方才还当她是个淑女呢。』
+「那是谁？」上校举手遮眼问。
+「是佐拉——跟范德普尔太太北上的那个姑娘，」泰勒为他点破。
+「回来了，是吗？干活熬不住，一肚子北方的歪理，」上校咕噜。「连走路都是北方样——我方才还当她是个淑女呢。」
 
 ===Original===
 Neither of the gentlemen ever dreamed how long, how hard, how heart-wringing was that walk from the gate up the winding way beneath their careless gaze. It was not the coming of the thoughtless, careless girl of five years ago who had marched a dozen times unthinking before the faces of white men. It was the approach of a woman who knew how the world treated women whom it respected; who knew that no such treatment would be thought of in her case: neither the bow, the lifted hat, nor even the conventional title of decency. Yet she must go on naturally and easily, boldly but circumspectly, and play a daring game with two powerful men.
@@ -9180,9 +9184,9 @@ The Colonel did not stir or remove his cigar; he even injected a little gruffnes
 
 ===Chinese===
 两位先生做梦也没想到，从大门开始、在他们漫不经心的目光下、沿着那条蜿蜒小径走上来的这一程，有多么漫长、多么艰难、多么揪心。走来的，不是五年前那个没心没肺、大大咧咧的姑娘——那姑娘曾在白人面前大大咧咧地走过十几回。走来的是一个女子，她深知这世界如何礼待它所尊重的女子；她也深知，轮到她头上，谁也不会想起那样的礼待：不会有一鞠躬、不会有一抬帽，甚至连一个体面的寻常称呼都不会有。然而她必须走得自然、从容，大胆而又审慎，与两个权势人物下一盘大胆的棋。
-『我能跟您说句话吗，上校？』她问。
+「我能跟您说句话吗，上校？」她问。
 上校动也没动，雪茄也没拿下来；他甚至往嗓音里掺了一分粗鲁。
-『什么事？』
+「什么事？」
 
 ===Original===
 Of course, she was not asked to sit, but she stood with her hands clasped loosely before her and her eyes half veiled.
@@ -9195,12 +9199,12 @@ The Colonel sat up.
 
 ===Chinese===
 她当然没被请坐，可她站着，双手松松地交握在身前，眼睛半垂。
-『上校，我有一千块钱。』她没提另外那九千。
+「上校，我有一千块钱。」她没提另外那九千。
 上校坐直了身子。
-『哪儿来的？』他问。
-『范德普尔太太给我的，让我用来帮有色人。』
-『你打算怎么用它？』
-『嗯，这正是我来找您的事。您瞧，我本可以把它捐给学校，可我一直在想，我想给一些佃户买块地。』
+「哪儿来的？」他问。
+「范德普尔太太给我的，让我用来帮有色人。」
+「你打算怎么用它？」
+「嗯，这正是我来找您的事。您瞧，我本可以把它捐给学校，可我一直在想，我想给一些佃户买块地。」
 
 ===Original===
 “I’ve got no land to sell,” said the Colonel.
@@ -9213,14 +9217,14 @@ Cresswell and Taylor glanced at each other and the Colonel re-lit his cigar.
 “But you’ve only got a thousand dollars.”
 
 ===Chinese===
-『我没地卖，』上校说。
-『我在想，您也许可以卖一块沼泽。』
+「我没地卖，」上校说。
+「我在想，您也许可以卖一块沼泽。」
 克雷斯韦尔和泰勒对视一眼，上校重新点了雪茄。
-『多少？』他终于问。
-『我也不知道；我想也许两百英亩。』
-『两百英亩？你指望五块钱一英亩买下那地？』
-『哦，不，先生。我想，也许得贵到二十五块。』
-『可你只有一千块。』
+「多少？」他终于问。
+「我也不知道；我想也许两百英亩。」
+「两百英亩？你指望五块钱一英亩买下那地？」
+「哦，不，先生。我想，也许得贵到二十五块。」
+「可你只有一千块。」
 
 ===Original===
 “Yes, sir; I thought I might pay that down and then pay the rest from the crops.”
@@ -9232,13 +9236,13 @@ Colonel Cresswell considered. There was absolutely no risk. The cost of the land
 “How’s the school getting on?” he asked suddenly.
 
 ===Chinese===
-『是的，先生；我想可以先付这笔定钱，然后从收成里付清余款。』
-『谁来这块地上干活？』
+「是的，先生；我想可以先付这笔定钱，然后从收成里付清余款。」
+「谁来这块地上干活？」
 佐拉报了几个她已说过话的、最稳当的佃户的名字。
-『他们欠我一大笔钱呢，』上校说。
-『我们也想办法还那笔。』
+「他们欠我一大笔钱呢，」上校说。
+「我们也想办法还那笔。」
 克雷斯韦尔上校盘算着。毫无风险。地的价、佃户的旧债——再好的收成也还不清。再者，还能几乎不花一文地把沼泽开出来。
-『学校怎么样了？』他忽然问。
+「学校怎么样了？」他忽然问。
 
 ===Original===
 “Very poorly,” answered Zora sadly. “You know it’s mortgaged, and Miss Smith has had to use the mortgage money for yearly expenses.”
@@ -9251,14 +9255,14 @@ Zora shook her head doubtfully.
 “Ten percent.”
 
 ===Chinese===
-『很不好，』佐拉难过地答。『您知道它抵押出去了，史密斯小姐不得不把抵押款拿来贴补每年的开支。』
+「很不好，」佐拉难过地答。「您知道它抵押出去了，史密斯小姐不得不把抵押款拿来贴补每年的开支。」
 上校冷酷地笑了笑。
-『五十块一英亩，』他终于说。佐拉面露失望，慢慢地算这笔账。
-『那就是先付一千、再付九千——』
-『还要算利息，』克雷斯韦尔说。
+「五十块一英亩，」他终于说。佐拉面露失望，慢慢地算这笔账。
+「那就是先付一千、再付九千——」
+「还要算利息，」克雷斯韦尔说。
 佐拉犹疑地摇摇头。
-『利息多少呢？』她问。
-『一分。』
+「利息多少呢？」她问。
+「百分之十。」
 
 ===Original===
 She stood silent a moment and Colonel Cresswell spoke up:
@@ -9270,11 +9274,11 @@ Colonel Cresswell reddened a little, and John Taylor looked away.
 
 ===Chinese===
 她站着静默了一会儿，克雷斯韦尔上校开口：
-『这是附近最好的地，也是你差不多唯一能买到的地——换别人我不卖。』
+「这是附近最好的地，也是你差不多唯一能买到的地——换别人我不卖。」
 她仍在犹豫。
-『难处在于，您瞧，克雷斯韦尔上校，价钱高、利息重。再说，我也未必能凑齐所需数目的佃户。不过，我想我会试一试的，要是——要是我能确定您会公道待我，要是我付了钱就能拿到地。』
+「难处在于，您瞧，克雷斯韦尔上校，价钱高、利息重。再说，我也未必能凑齐所需数目的佃户。不过，我想我会试一试的，要是——要是我能确定您会公道待我，要是我付了钱就能拿到地。」
 克雷斯韦尔上校微微红了脸，约翰·泰勒把目光移开。
-『好吧，你不愿意做，就算了。』
+「好吧，你不愿意做，就算了。」
 
 ===Original===
 Zora looked thoughtfully across the field﻿—
@@ -9286,11 +9290,11 @@ Zora looked thoughtfully across the field﻿—
 
 ===Chinese===
 佐拉若有所思地望过田野——
-『马克斯韦尔先生有一小块地，』她出神地开口。
-『地力耗尽了，五块钱一英亩都不值！』上校抢白。可他不打算把一千块拱手让给马克斯韦尔。『这样吧，我待你不比待任何人差，这个你是知道的。』
-『这个我相信，先生，』佐拉承认，那语调引得泰尔尔忽然投来一道锐利的目光；可她的脸是一副面具。『我想，这买卖我做了。』
-『好。把钱带来，咱们就把事办了。』
-『钱在这儿，』佐拉说着，从怀里掏出一只信封。
+「马克斯韦尔先生有一小块地，」她出神地开口。
+「地力耗尽了，五块钱一英亩都不值！」上校抢白。可他不打算把一千块拱手让给马克斯韦尔。「这样吧，我待你不比待任何人差，这个你是知道的。」
+「这个我相信，先生，」佐拉承认，那语调引得泰勒忽然投来一道锐利的目光；可她的脸是一副面具。「我想，这买卖我做了。」
+「好。把钱带来，咱们就把事办了。」
+「钱在这儿，」佐拉说着，从怀里掏出一只信封。
 
 ===Original===
 “Well, leave it here, and I’ll see to it.”
@@ -9301,18 +9305,18 @@ Cresswell laughed. “Well, write one,” he indulgently assented. And Zora wrot
 When Zora left Colonel Cresswell’s about noon that Sunday she knew her work had just begun, and she walked swiftly along the country roads, calling here and there. Would Uncle Isaac help her build a log home? Would the boys help her some time to clear some swamp land? Would Rob become a tenant when she asked? For this was the idle time of the year. Crops were laid by and planting had not yet begun.
 
 ===Chinese===
-『嗯，搁在这儿吧，我来办。』
-『可您瞧，先生，史密斯小姐做事顶讲究；她要些字据或收据的。』
-『这个嘛，今晚太晚了。』
-『也许您可以签个收据，回头再——』
-克雷斯韦尔笑了。『好吧，你写一个，』他宽容地应承。佐拉便写了起来。
+「嗯，搁在这儿吧，我来办。」
+「可您瞧，先生，史密斯小姐做事顶讲究；她要些字据或收据的。」
+「这个嘛，今晚太晚了。」
+「也许您可以签个收据，回头再——」
+克雷斯韦尔笑了。「好吧，你写一个，」他宽容地应承。佐拉便写了起来。
 那个星期日，佐拉大约中午离开克雷斯韦尔上校家时，她知道自己的活儿才刚开头，便沿着乡间小路快步走着，这里那里地敲门询问。艾萨克大叔肯帮她盖一间圆木屋吗？小伙子们肯抽空帮她开几块沼泽地吗？她开口相请时，罗布肯来做佃户吗？因为这是一年里最闲的时节。庄稼已搁置不管，下种还没开始。
 
 ===Original===
 This too was the time of big church meetings. She knew that in her part of the country on that day the black population, man, woman, and child, were gathered in great groups; all day they had been gathering, streaming in snakelike lines along the country roads, in well-brushed, brilliant attire, half fantastic, half crude. Down where the Toomsville-Montgomery highway dipped to the stream that fed the Cresswell swamp squatted a square barn that slept through day and weeks in dull indifference. But on the First Sunday it woke to sudden mighty life. The voices of men and children mingled with the snorting of animals and the cracking of whips. Then came the long drone and singsong of the preacher with its sharp wilder climaxes and the answering “amens” and screams of the worshippers. This was the shrine of the Baptists﻿—shrine and oracle, centre and source of inspiration﻿—and hither Zora hurried.
 
 ===Chinese===
-这也是大型聚会的时候。她知道，在她这一带，这一天，黑色的男女老少都聚成了庞大的人群；他们聚集了一整天，像蛇一般蜿蜒的队列，沿着乡间道路流动，衣着擦得干干净净、鲜艳夺目，一半奇幻，一半粗朴。在图姆斯维尔—蒙哥马利公路下坡、通往那道滋养克雷斯韦尔沼泽的小溪的地方，蹲伏着一座方方正正的大棚屋，平日里日复一日、周复一周地沉睡着，漠然无所事事。可每月第一个礼拜天，它会猛然惊醒，生出磅礴的生气。男女和孩子的声音，和牲口的喷鼻、鞭子的脆响混在一起。接着是牧师悠长的吟诵和念唱，夹杂着尖锐、更狂乱的高潮，和信徒们应答的『阿门』与尖叫。这是浸信会的圣殿——圣殿与神谕、中心与灵感之源——佐拉便朝这里赶来。
+这也是大型聚会的时候。她知道，在她这一带，这一天，黑色的男女老少都聚成了庞大的人群；他们聚集了一整天，像蛇一般蜿蜒的队列，沿着乡间道路流动，衣着擦得干干净净、鲜艳夺目，一半奇幻，一半粗朴。在图姆斯维尔—蒙哥马利公路下坡、通往那道滋养克雷斯韦尔沼泽的小溪的地方，蹲伏着一座方方正正的大棚屋，平日里日复一日、周复一周地沉睡着，漠然无所事事。可每月第一个礼拜天，它会猛然惊醒，生出磅礴的生气。男女和孩子的声音，和牲口的喷鼻、鞭子的脆响混在一起。接着是牧师悠长的吟诵和念唱，夹杂着尖锐、更狂乱的高潮，和信徒们应答的「阿门」与尖叫。这是浸信会的圣殿——圣殿与神谕、中心与灵感之源——佐拉便朝这里赶来。
 
 ===Original===
 The preacher was Jones, a big man, fat, black, and greasy, with little eyes, unctuous voice, and three manners: his white folks manner, soft, humble, wheedling; his black folks manner, voluble, important, condescending; and above all, his pulpit manner, loud, wild, and strong. He was about to don this latter cloak when Zora approached with a request briefly to address the congregation. Remembering some former snubs, his manner was lordly.
@@ -9320,7 +9324,7 @@ The preacher was Jones, a big man, fat, black, and greasy, with little eyes, unc
 
 ===Chinese===
 布道的是琼斯，个大块头，胖、黑、油光水滑，小眼睛，油滑的嗓音，有三种做派：他待白人的做派，软软的、谦卑的、哄骗的；他待黑人的做派，滔滔不绝、自以为是、居高临下；而最重要的是他讲坛上的做派，响亮、狂野、有力。他正要披上最后这件外衣时，佐拉走上前，请求简短地对会众讲几句话。想起从前几次被晾，他摆出一副老爷派头。
-『我倒看不出，』他一面擦额、一面若有所思地回，『我怎么好匀出时间给你呢；弟兄们都急得不行，要听我讲道呢。』他拉了拉袖口，狐疑地打量她。
+「我倒看不出，」他一面擦额、一面若有所思地回，「我怎么好匀出时间给你呢；弟兄们都急得不行，要听我讲道呢。」他拉了拉袖口，狐疑地打量她。
 
 ===Original===
 “I might speak after you’re through,” she suggested. But he objected that there was the regular collection and two or three other collections, a baptism, a meeting of the trustees; there was no time, in short; but﻿—he eyed her again.
@@ -9329,10 +9333,10 @@ The preacher was Jones, a big man, fat, black, and greasy, with little eyes, unc
 “You kin say just a word before the sermont,” he finally yielded; “but not long﻿—not long. They’se just a-dying to hear me.”
 
 ===Chinese===
-『我可以等您讲完再说，』她提议。可他反对，说还有例行募捐和另外两三次募捐、一次洗礼、一次理事会议；简而言之，没工夫；可是——他又拿眼瞟她。
-『你莫不是要——募一笔捐？』他疑心地问，因为他想不出几样别的说话理由。再者，他也不想太不通融，毕竟他手下的人都认得佐拉、都喜欢她。
-『哦，不，我一点都不募捐。我只想要他们出一点自愿的力气。』他一脸释然，皱着眉从门口望了望会众，又看看他那块亮金表。人还没到齐呢——说不定——
-『你可以在讲道前说几句话，』他终于让步；『可不能长——不能长。他们正急着要听我讲呢。』
+「我可以等您讲完再说，」她提议。可他反对，说还有例行募捐和另外两三次募捐、一次洗礼、一次理事会议；简而言之，没工夫；可是——他又拿眼瞟她。
+「你莫不是要——募一笔捐？」他疑心地问，因为他想不出几样别的说话理由。再者，他也不想太不通融，毕竟他手下的人都认得佐拉、都喜欢她。
+「哦，不，我一点都不募捐。我只想要他们出一点自愿的力气。」他一脸释然，皱着眉从门口望了望会众，又看看他那块亮金表。人还没到齐呢——说不定——
+「你可以在讲道前说几句话，」他终于让步；「可不能长——不能长。他们正急着要听我讲呢。」
 
 ===Original===
 So Zora spoke simply but clearly: of neglect and suffering, of the sins of others that bowed young shoulders, of the great hope of the children’s future. Then she told something of what she had seen and read of the world’s newer ways of helping men and women. She talked of cooperation and refuges and other efforts; she praised their way of adopting children into their own homes; and then finally she told them of the land she was buying for new tenants and the helping hands she needed. The preacher fidgeted and coughed but dared not actually interrupt, for the people were listening breathless to a kind of straightforward talk which they seldom heard and for which they were hungering.
@@ -9346,7 +9350,7 @@ And Zora forgot time and occasion. The moments flew; the crowd increased until t
 
 ===Chinese===
 而佐拉忘了时间，也忘了场合。光阴飞逝；人越聚越多，直到那些黝黑仰起的脸所构成的奇妙魔力，在她血里搏动起来。她感到帮助他们那股狂热的渴望，在她耳里擂鼓、在她眼里发盲。
-『哦，我的族人！』她几乎是在抽泣。『我自己的族人，我不是在求你们去帮别人；我是在恳求你们帮你们自己。救救你们自己的骨肉——解放你们自己——解放你们自己！』从那摇摆着、抽泣着的几百人里，迸出一声宏大的『阿门！』
+「哦，我的族人！」她几乎是在抽泣。「我自己的族人，我不是在求你们去帮别人；我是在恳求你们帮你们自己。救救你们自己的骨肉——解放你们自己——解放你们自己！」从那摇摆着、抽泣着的几百人里，迸出一声宏大的「阿门！」
 
 ===Original===
 The minister’s dusky face grew more and more sombre, and the angry sweat started on his brow. He felt himself hoaxed and cheated, and he meant to have his revenge. Two hundred men and women rose and pledged themselves to help Zora; and when she turned with overflowing heart to thank the preacher he had left the platform, and she found him in the yard whispering darkly with two deacons. She realized her mistake, and promised to retrieve it during the week; but the week was full of planning and journeying and talking.
@@ -9363,16 +9367,16 @@ She tried to think it out: what could have happened? Her people were slow, tardy
 
 ===Chinese===
 她试着想明白：能出什么事？她的人是慢、是拖沓，可不会这样没来由地忘了她、叫她失望，除非有重大的缘由。黄昏时她把姑娘们打发回家，自己凄凄地坐到那棵大橡树下；终于，一个半大的男孩匆匆跑过。
-『我是想来的，佐拉小姐，可我怕。琼斯牧师到处说您的坏话。他说您娘是个巫婆，说您不信上帝，执事们还议了，叫会友不许帮您。』
-『大家信这话吗？』她惊愕地问。
+「我是想来的，佐拉小姐，可我怕。琼斯牧师到处说您的坏话。他说您娘是个巫婆，说您不信上帝，执事们还议了，叫会友不许帮您。」
+「大家信这话吗？」她惊愕地问。
 
 ===Original===
 “They just don’t know what to say. They don’t ’zactly believe it, but they has to ’low that you didn’t say much ’bout religion when you talked. You ain’t been near Big Meetin’﻿—and﻿—and﻿—you ain’t saved.” He hurried on.
 Zora leaned her head back wearily, watching the laced black branches where the starlight flickered through﻿—as coldly still and immovable as she had watched them from those gnarled roots all her life﻿—and she murmured bitterly the world-old question of despair: “What’s the use?” It seemed to her that every breeze and branch was instinct with sympathy, and murmuring, “What’s the use?” She wondered vaguely why, and as she wondered, she knew.
 
 ===Chinese===
-『他们也说不清该怎么办。他们倒不全信，可又不得不承认，您讲话时没怎么提宗教。您又没来大聚会——而且——而且——您没得救。』他匆匆走了。
-佐拉疲惫地把头往后一靠，望着那交织的黑色枝桠，星光在枝缝里闪烁——她冷冷地、一动不动地望着它们，一如她这辈子都从那些虬结的树根上望着它们——她痛苦地喃喃出那句古老的、绝望的诘问：『有什么用？』她觉得每一阵风、每一根枝，都满怀同情，都低语着：『有什么用？』她恍惚地纳罕为什么，而她一纳罕，便知道了。
+「他们也说不清该怎么办。他们倒不全信，可又不得不承认，您讲话时没怎么提宗教。您又没来大聚会——而且——而且——您没得救。」他匆匆走了。
+佐拉疲惫地把头往后一靠，望着那交织的黑色枝桠，星光在枝缝里闪烁——她冷冷地、一动不动地望着它们，一如她这辈子都从那些虬结的树根上望着它们——她痛苦地喃喃出那句古老的、绝望的诘问：「有什么用？」她觉得每一阵风、每一根枝，都满怀同情，都低语着：「有什么用？」她恍惚地纳罕为什么，而她一纳罕，便知道了。
 
 ===Original===
 For yonder where the black earth of the swamp heaved in a formless mound she felt the black arms of Elspeth rising from the sod﻿—gigantic, mighty. They stole toward her with stealthy hands and claw-like talons. They clutched at her skirts. She froze and could not move. Down, down she slipped toward the black slime of the swamp, and the air about was horror﻿—down, down, till the chilly waters stung her knees; and then with one grip she seized the oak, while the great hand of Elspeth twisted and tore her soul. Faint, afar, nearer and nearer and ever mightier, rose a song of mystic melody. She heard its human voice and sought to cry aloud. She strove again and again with that gripping, twisting pain﻿—that awful hand﻿—until the shriek came and she awoke.
@@ -9406,9 +9410,9 @@ Humanity was near and real. She loved it. But if she talked again of mere men wo
 “Help him, Lord!” cried the multitude.
 
 ===Chinese===
-『这是谁呀，要替主做主自己的工？善书上怎么说？莫为明日忧虑。你干嘛非要改造这旧世界？我唾这世界！从它里头出来吧。寻求耶稣。天堂才是我的家！是你的吗？』『是，』众人呻吟。他一伸手臂，直直地指向佐拉。
-『当心那恶者！』他喊，众人哀鸣。『当心那些把恶叫作善的人。当心那些拜鬼的；那爬行的鬼；那忘了上帝的鬼。』
-『主啊，助他！』众人喊。
+「这是谁呀，要替主做主自己的工？善书上怎么说？莫为明日忧虑。你干嘛非要改造这旧世界？我唾这世界！从它里头出来吧。寻求耶稣。天堂才是我的家！是你的吗？」「是，」众人呻吟。他一伸手臂，直直地指向佐拉。
+「当心那恶者！」他喊，众人哀鸣。「当心那些把恶叫作善的人。当心那些拜鬼的；那爬行的鬼；那忘了上帝的鬼。」
+「主啊，助他！」众人喊。
 
 ===Original===
 Zora stepped into the circle of light. A hush fell on the throng; the preacher paused a moment, then started boldly forward with upraised hands. Then a curious thing happened. A sharp cry arose far off down toward the swamp and the sound of great footsteps coming, coming as from the end of the world; there swelled a rhythmical chanting, wilder and more primitive than song. On, on it came, until it swung into sight. An old man led the band﻿—tall, massive, with tufted gray hair and wrinkled leathery skin, and his eyes were the eyes of death. He reached the circle of light, and Zora started: once before she had seen that old man. The singing stopped but he came straight on till he reached Zora’s side and then he whirled and spoke.
@@ -9422,7 +9426,7 @@ The words leaped and flew from his lips as he lashed the throng with bitter fury
 
 ===Chinese===
 字句从他唇间迸跳飞舞，他用苦毒的狂怒抽打着人群。他说出了佐拉想说的话，但有两点大不同：第一，他说的是他们的宗教语言，说得带着绝对的自信和权威；第二，他似乎认识在场的每一个人、与他们相熟，所以他不是在对一团无定形的人群说话——他对他们一个个地说，他们敬畏而恐惧地听着。
-『上帝差我来了，』他以激烈的声调声言，『传他悦纳的禧年。没有行为的信是死的；你是谁，敢坐着干等主替你做工？』随即一阵暴怒，『你们这群毒蛇的种类——谁能救你们？』他俯身向前，长指一指。『对，』他喊，『祷告吧，萨姆·柯林斯，你这黑鬼；祷告吧，为你礼拜四偷的玉米。』那黑色的身影动了。『哀号吧，马克斯韦尔姊妹，为你今天背后咬人。尖叫吧，杰克·托利弗，你这鬼鬼祟祟的无赖，直叫主告诉比尔大叔，是谁毁了他女儿。哭吧，梅·海恩斯，为了那个娃——』
+「上帝差我来了，」他以激烈的声调声言，「传他悦纳的禧年。没有行为的信是死的；你是谁，敢坐着干等主替你做工？」随即一阵暴怒，「你们这群毒蛇的种类——谁能救你们？」他俯身向前，长指一指。「对，」他喊，「祷告吧，山姆·柯林斯，你这黑鬼；祷告吧，为你礼拜四偷的玉米。」那黑色的身影动了。「哀号吧，马克斯韦尔姊妹，为你今天背后咬人。尖叫吧，杰克·托利弗，你这鬼鬼祟祟的无赖，直叫主告诉比尔大叔，是谁毁了他女儿。哭吧，梅·海恩斯，为了那个娃——」
 
 ===Original===
 But the woman’s shriek drowned his words, and he whirled full on the preacher, stamping his feet and waving his hands. His anger choked him; the fat preacher cowered gray and trembling. The gaunt fanatic towered over him.
@@ -9432,9 +9436,9 @@ The gaunt speaker turned again to the people. He talked of little children; he p
 
 ===Chinese===
 可那女人的尖叫淹没了他的话，他猛地转身正对那牧师，跺着脚、挥着手。他的怒火噎住了他；那肥胖的牧师缩成一团，灰白着脸、发着抖。这瘦骨嶙峋的狂信者高高耸立在他头顶。
-『你——你——地狱里下贱的恶犬！上帝从不认识你，魔鬼才占有你的灵魂！』他唇间跃出一番控诉，那样火辣、那样具体、那样激昂，那牧师先是蹲下、弯腰，末了扑倒在地，呻吟起来。
-这瘦削的演说者又转向众人。他谈起小孩子；他描绘他们的罪与被疏忽。『上帝差我来，是要给你们众人救恩，』他喊，众人又哭又号；『不在祷告里，而在行为里。跟从我！』那时辰正当半夜与黎明之间，众人却如痴如狂地跳了起来。
-『跟从我！』他喊。
+「你——你——地狱里下贱的恶犬！上帝从不认识你，魔鬼才占有你的灵魂！」他唇间跃出一番控诉，那样火辣、那样具体、那样激昂，那牧师先是蹲下、弯腰，末了扑倒在地，呻吟起来。
+这瘦削的演说者又转向众人。他谈起小孩子；他描绘他们的罪与被疏忽。「上帝差我来，是要给你们众人救恩，」他喊，众人又哭又号；「不在祷告里，而在行为里。跟从我！」那时辰正当半夜与黎明之间，众人却如痴如狂地跳了起来。
+「跟从我！」他喊。
 
 ===Original===
 And, singing and chanting, the throng poured out upon the black highway, waving their torches. Zora knew his intention. With a half-dozen of younger onlookers she unhitched teams and rode across the land, calling at the cabins. Before sunrise, tools were in the swamp, axes and saws and hammers. The noise of prayer and singing filled the Sabbath dawn. The news of the great revival spread, and men and women came pouring in. Then of a sudden the uproar stopped, and the ringing of axes and grating of saws and tugging of mules was heard. The forest trembled as by some mighty magic, swaying and falling with crash on crash. Huge bonfires blazed and crackled, until at last a wide black scar appeared in the thick south side of the swamp, which widened and widened to full twenty acres.
@@ -9450,7 +9454,7 @@ Then she looked down to the new edge of the swamp, by the old lagoon, and saw Bl
 ===Chinese===
 太阳越升越高，直到正午烈烈地燃烧。工人们放下了工具。咖啡与烤肉的香气在幽暗清凉的树荫里升起。那些黝黑、半饥半饱的人群，饿虎扑食般扑向食物，随即在彻底的疲倦里伸展身子、睡去：像一尊尊古铜色的大地精灵似的，沿地面躺着、靠着树坐着、蜷在密灌丛里。
 而佐拉坐在他们上方，一摞散发着浓郁香气的高高圆木上。她的感官都睡了，只剩一双不眠的眼。在一片寂静里，她看见那片尚未被伐倒的小树丛中，埃尔斯贝思的小屋颤了颤、叹了口气、消失了，某一种邪灵也随之飞走了。
-然后她向下望向沼泽的新边缘，在那旧潟湖边，看见了布莱斯·阿尔文站在那里。这显得再自然不过；她闭上眼，睡了过去。
+然后她向下望向沼泽的新边缘，在那旧黑水湖边，看见了布莱斯·阿尔文站在那里。这显得再自然不过；她闭上眼，睡了过去。
 
 ## XXXIV The Return of Alwyn / XXXIV 阿尔文归来
 
@@ -9469,18 +9473,18 @@ Bles looked up quickly.
 Then the gate opened, the crowd surged through, sweeping them apart, and next moment he was alone.
 
 ===Chinese===
-『我想，学校的消息你总能听到吧？』停了停，他试探着问。
-『哦，是——不是直接听——可佐拉从前常说起。』
+「我想，学校的消息你总能听到吧？」停了停，他试探着问。
+「哦，是——不是直接听——可佐拉从前常说起。」
 布莱斯飞快地抬头。
-『佐拉？』
-『是。她在的时候，你没见到她吗？她已经回去了。』
+「佐拉？」
+「是。她在的时候，你没见到她吗？她已经回去了。」
 这时出口开了，人群涌过，把他们冲散，下一刻他便独自一人了。
 
 ===Original===
 Alwyn turned slowly away. He forgot the friend he was to meet. He forgot everything but the field of the Silver Fleece. It rose shadowy there in the pale concourse, swaying in ghostly breezes. The purple of its flowers mingled with the silver radiance of tendrils that trembled across the hurrying throng, like threads of mists along low hills. In its midst rose a dark, slim, and quivering form. She had been here﻿—here in Washington! Why had he not known? What was she doing? “She has gone back now”﻿—back to the Sun and the Swamp, back to the Burden.
 
 ===Chinese===
-阿尔文慢慢地转身。他忘了要接的朋友。他什么都忘了，只记得那片银色羊毛的田。它幽幽地浮现在那苍白的大厅里，在幽灵般的微风中摇曳。它花朵的紫色，糅合着藤蔓银色的光华，那些藤蔓颤动在匆匆人群之上，像低山间一缕缕的雾丝。在它中央，立着一个幽暗、纤细、颤动的身影。她来过这儿——就在华盛顿！他怎么不知道？她在做什么？『她已经回去了』——回到太阳与沼泽，回到那个重担。
+阿尔文慢慢地转身。他忘了要接的朋友。他什么都忘了，只记得那片银色羊毛的田。它幽幽地浮现在那苍白的大厅里，在幽灵般的微风中摇曳。它花朵的紫色，糅合着藤蔓银色的光华，那些藤蔓颤动在匆匆人群之上，像低山间一缕缕的雾丝。在它中央，立着一个幽暗、纤细、颤动的身影。她来过这儿——就在华盛顿！他怎么不知道？她在做什么？「她已经回去了」——回到太阳与沼泽，回到那个重担。
 
 ===Original===
 Why should not he go back, too? He walked on thinking. He had failed. His apparent success had been too sudden, too overwhelming, and when he had faced the crisis his hand had trembled. He had chosen the Right﻿—but the Right was ineffective, impotent, almost ludicrous. It left him shorn, powerless, and in moral revolt. The world had suddenly left him, as the vision of Carrie Wynn had left him, alone, a mere clerk, an insignificant cog in the great grinding wheel of humdrum drudgery. His chance to do and thereby to be had not come.
@@ -9510,7 +9514,7 @@ Miss Smith was not to be easily questioned on the subject. She took no hints and
 
 ===Chinese===
 也许，若不是像他这样曾熟知那孩子和那姑娘的人，是不会注意到这一切的；可他看见了，在一阵刺痛里意识到这番蜕变——有什么东西去了；那孩子的天真和惊奇，取而代之的，是某种他所不能理解、近乎幽秘的东西。
-史密斯小姐在这一桩上不容易被问出什么。她不受暗示，也不给消息，有一次他冒险问了几个直截了当的问题，她便猛地转向他，尖酸地说：『我要是你，就会少想些佐拉，多想想她的工作。』
+史密斯小姐在这一桩上不容易被问出什么。她不受暗示，也不给消息，有一次他冒险问了几个直截了当的问题，她便猛地转向他，尖酸地说：「我要是你，就会少想些佐拉，多想想她的工作。」
 
 ===Original===
 Gradually, in his spiritual perplexity, Alwyn turned to Mary Cresswell. She was staying with the Colonel at Cresswell Oaks. Her coming South was supposed to be solely for reasons of health, and her appearance made this excuse plausible. She was lonely and restless, and naturally drawn toward the school. Her intercourse with Miss Smith was only formal, but her interest in Zora’s work grew. Down in the swamp, at the edge of the cleared space, had risen a log cabin; long, low, spacious, overhung with oak and pine. It was Zora’s centre for her settlement-work. There she lived, and with her a half-dozen orphan girls and children too young for the boarding department of the school. Mrs. Cresswell easily fell into the habit of walking by here each day, coming down the avenue of oaks across the road and into the swamp. She saw little of Zora personally but she saw her girls and learned much of her plans.
@@ -9536,7 +9540,7 @@ Mrs. Cresswell had just had a bit of news which only he would fully appreciate.
 阿尔文想要克雷斯韦尔太太的判断和忠告。他越来越怀疑自己对女人的估量。显然，他的标准里有哪里不对；于是他便在她出现时，找机会和她说话，指望她主动提起佐拉。可她没有。她自己的烦忧和苦楚装得太满，她只太乐意有一双愿意听、有同情的耳朵，好把心事倾倒进去。史密斯小姐很快就开始不安地看待这些交谈。在南方，黑人和白人女子不能这样随随便便地交谈，她也不知道北方在阿尔文脑子里灌了多少念头。
 今天两人几乎是急切地见到了彼此。
 克雷斯韦尔太太刚得到一点消息，只有他才能充分领会。
-『你听说范德普尔家的事了吗？』她问。
+「你听说范德普尔家的事了吗？」她问。
 
 ===Original===
 “No﻿—except that he was appointed and confirmed at last.”
@@ -9544,8 +9548,8 @@ Mrs. Cresswell had just had a bit of news which only he would fully appreciate.
 But Alwyn, his own mind full, spoke first and rapidly. He, too, had turned to her as he saw her come from Zora’s home. He must know more about the girl. He could no longer endure this silence. Zora beneath her apparent frankness was impenetrable, and he felt that she carefully avoided him, although she did it so deftly that he felt rather than observed it.
 
 ===Chinese===
-『没有——只知道他到底被任命、也被确认了。』
-『唉，他们刚到法国，他就中风死了。我不知道，』克雷斯韦尔太太补了一句，『也许我想错了，而且——我希望自己不是在幸灾乐祸。』随即她脑里跳出一个假设性的问题，跟她自己那古怪的处境有关。她的特点便是这样沉思，然后不安地去找近处唯一知她故事的人商量，以求解脱。今天她又想把这事打开来讲。
+「没有——只知道他到底被任命、也被确认了。」
+「唉，他们刚到法国，他就中风死了。我不知道，」克雷斯韦尔太太补了一句，「也许我想错了，而且——我希望自己不是在幸灾乐祸。」随即她脑里跳出一个假设性的问题，跟她自己那古怪的处境有关。她的特点便是这样沉思，然后不安地去找近处唯一知她故事的人商量，以求解脱。今天她又想把这事打开来讲。
 可阿尔文自己满腹心事，抢先飞快地开了口。他看见她从佐拉家出来时，也转向了她。他非多知道这姑娘一些不可。他再也受不了这份沉默了。佐拉在表面的坦白之下是不可看透的，他觉得她在刻意避开他，尽管她避得那样巧妙，他与其说是观察到的，不如说是感觉到的。
 
 ===Original===
@@ -9555,8 +9559,8 @@ Miss Smith still systematically snubbed him when he broached the subject of Zora
 
 ===Chinese===
 每当他提起佐拉的话题，史密斯小姐还是照例地训他。对别人他也不说；这事太微妙、太神圣，而他总有一种可怕的恐惧，生怕什么时候、什么地方，会漏出一句致命的闲话，一口恶毒的流言，把一切都打碎。他本不愿把自己的烦恼硬塞给克雷斯韦尔太太——她的灵魂似乎已被撕扯得够受了。可今天他非说不可，纵然时间紧迫。
-『克雷斯韦尔太太，』他匆匆开口，『有一件事——一桩私事——我一直想跟您说——很久了——我——』午饭铃响了，他懊恼地停住。
-『今天下午到屋子里来吧，』她说；『克雷斯韦尔上校不在家——』随即她戛然顿住。一个古怪而惊人的念头闪过她脑际。阿尔文什么也没留意。他热忱地道了谢，匆匆朝饭厅走去，刚拐进学校门口，就迎面遇见骑在马上的克雷斯韦尔上校。
+「克雷斯韦尔太太，」他匆匆开口，「有一件事——一桩私事——我一直想跟您说——很久了——我——」午饭铃响了，他懊恼地停住。
+「今天下午到屋子里来吧，」她说；「克雷斯韦尔上校不在家——」随即她戛然顿住。一个古怪而惊人的念头闪过她脑际。阿尔文什么也没留意。他热忱地道了谢，匆匆朝饭厅走去，刚拐进学校门口，就迎面遇见骑在马上的克雷斯韦尔上校。
 
 ===Original===
 Mary Cresswell walked slowly on, flushing and paling by turns. Could it be that this Negro had dared to misunderstand her﻿—had presumed? She reviewed her conduct. Perhaps she had been indiscreet in thus making a confidant of him in her trouble. She had thought of him as a boy﻿—an old student, a sort of confidential servant; but what had he thought? She remembered Miss Smith’s warning of years before﻿—and he had been North since and acquired Northern notions of freedom and equality. She bit her lip cruelly.
@@ -9582,11 +9586,11 @@ She smiled bitterly; he noticed it, but went on:
 “You are a Cresswell, even if you have caught Harry up to some of his deviltry,”﻿—she started﻿—“and got miffed about it. It’ll all come out right. You’re a Cresswell, and you must hold yourself too high to ‘Mister’ a nigger or let him dream of any sort of equality.”
 
 ===Chinese===
-『玛丽，』他的嗓音突然换了个调子。『我不喜欢你跟那个阿尔文黑鬼说话的样子。』
+「玛丽，」他的嗓音突然换了个调子。「我不喜欢你跟那个阿尔文黑鬼说话的样子。」
 她沉默了。
-『当然，』他接着说，『你是北方生的，又在这学校当过老师，有些地方跟我们的感觉不一样；可你记住我的话，黑鬼只要有一点由头就会放肆起来，你必须让他们待在该待的地方。再者，你如今是克雷斯韦尔家的人了——』
+「当然，」他接着说，「你是北方生的，又在这学校当过老师，有些地方跟我们的感觉不一样；可你记住我的话，黑鬼只要有一点由头就会放肆起来，你必须让他们待在该待的地方。再者，你如今是克雷斯韦尔家的人了——」
 她苦笑了一下；他注意到了，可还是接下去：
-『你是克雷斯韦尔家的人，哪怕你抓住了哈里一些胡作非为的把柄，』——她一惊——『为这个生了气。都会过去的。你是克雷斯韦尔家的人，你得把自己的身份端得高高的，高到不去对一个黑鬼称『先生』，也不让他做起任何平等的梦。』
+「你是克雷斯韦尔家的人，哪怕你抓住了哈里一些胡作非为的把柄，」——她一惊——「为这个生了气。都会过去的。你是克雷斯韦尔家的人，你得把自己的身份端得高高的，高到不去对一个黑鬼称『先生』，也不让他做起任何平等的梦。」
 
 ===Original===
 He spoke pleasantly, but with a certain sharp insistence that struck a note of fear in Mary’s heart. For a moment she thought of writing Alwyn not to call. But, no; a note would be unwise. She and Colonel Cresswell lunched rather silently.
@@ -9595,7 +9599,7 @@ He had scarcely reached the highway and ridden a quarter of a mile or so when he
 
 ===Chinese===
 他说得和气，却带着一种尖锐的坚持，在玛丽心里敲出了一声恐惧。有一刻她想写信叫阿尔文别来了。可是，不行；一封信是不智的。她和克雷斯韦尔上校相当沉默地吃了午饭。
-『好了，我得进城去，』他终于宣布。『纱厂董事们今天开会。要是马克斯韦尔来谈那批木材的事，告诉他我在城里见他。』说完他就走了。
+「好了，我得进城去，」他终于宣布。「纱厂董事们今天开会。要是马克斯韦尔来谈那批木材的事，告诉他我在城里见他。」说完他就走了。
 他刚上了大路、骑出大约四分之一英里，便瞥见布莱斯·阿尔文正匆匆穿过田野，朝克雷斯韦尔橡树庄赶去。他皱起眉，继续骑。随即他勒住马，在树荫里停下，盯着阿尔文。
 
 ===Original===
@@ -9612,7 +9616,7 @@ She sped at last through the oaks, up the terraces, and slowing down to an unste
 ===Chinese===
 她是个强健的女人，柔韧而有力，长年住在户外、惯于步行。一走出听得见的范围，她便甩掉帽子，俯身穿过沼泽跑了起来。起初她跑得轻松而飞快。后来有一阵她发晕，仿佛自己是站着不动，而沼泽正以一种庄严的、嘲弄的壮丽，从她身旁列队而过。她把领口的衣扣松开，飞奔下去。
 她终于穿过橡树、登上阶地，放缓成跌跌撞撞的步子，踉跄着进了屋。谁也不会奇怪她在那里。她时不常来一趟，分拣亚麻衣物、给她的姑娘们装满篮子。她从一扇侧门进去，侧耳听。上校的嗓音在前厅里不耐烦地响着。
-『玛丽！玛丽？』
+「玛丽！玛丽？」
 
 ===Original===
 A pause, then an answer:
@@ -9623,9 +9627,9 @@ Bles Alwyn had hurried through his dinner duties and hastened to the Oaks. The q
 
 ===Chinese===
 一顿，然后一个回答：
-『在，爸！』
+「在，爸！」
 他开始从前楼梯上来，佐拉便匆匆从狭窄的后楼梯上去，差点撞翻一个仆人。
-『我是来拿衣服的，』她解释。她赶到后面楼梯口时，正好看见克雷斯韦尔上校的头从前楼梯升上来。她一个箭步，几乎跌进楼梯顶头第一间房。
+「我是来拿衣服的，」她解释。她赶到后面楼梯口时，正好看见克雷斯韦尔上校的头从前楼梯升上来。她一个箭步，几乎跌进楼梯顶头第一间房。
 布莱斯·阿尔文匆匆做完午饭的差事，便赶往橡树庄。他心里的那些疑问、那些犹疑、那些不确定，正喧腾着要冲出口。克雷斯韦尔太太到底知道佐拉多少？佐拉如今是怎样的一个女人？克雷斯韦尔太太见过她、跟她谈过话、观察过她。她怎么看？他一边走一边这样组织着自己的问题，半是胆怯，怕问出口，却又铁了心要知道。
 
 ===Original===
@@ -9634,7 +9638,7 @@ Mrs. Cresswell, waiting for him, was almost panic-stricken. Probably he would be
 
 ===Chinese===
 等着他的克雷斯韦尔太太，几乎是惊惶失措。多半他会拐弯抹角地找进一步的鼓励；可只要有一点苗头，她就必须无情地粉碎他，同时给他指明本分的路。他该娶个好姑娘——不是佐拉，而是某个人。不知怎的，佐拉于他显得太不寻常、太怪异——太不像人了，在玛丽·克雷斯韦尔判断人性的尺度里。她从楼上阳台的座位上、越过前廊望出去，看见阿尔文来了。她在哪儿接待他？在廊下，让马克斯韦尔先生骑马撞见？在客厅里，让仆人们目瞪口呆、窃窃私语？要是她把他带上楼自己的起居室，仆人们会以为他在做什么活儿、或替学校来取什么东西。她简短地招呼他，请他进来。
-『下午好，布莱斯』——她直呼他的名，好让他明白自己的位置，随即又为这一声熟稔在心里退缩了一下。她领他上楼进起居室，把门虚掩着，在屋子另一头坐下，等着。
+「下午好，布莱斯」——她直呼他的名，好让他明白自己的位置，随即又为这一声熟稔在心里退缩了一下。她领他上楼进起居室，把门虚掩着，在屋子另一头坐下，等着。
 
 ===Original===
 He fidgeted, then spoke rapidly.
@@ -9646,11 +9650,11 @@ Mrs. Cresswell got angrily to her feet.
 
 ===Chinese===
 他坐立不安，随即飞快地说起来。
-『克雷斯韦尔太太——这是一桩私事。』她恼怒地涨红了脸。『一桩情事』——她吓得发白——『而我——』她想说话，却说不出——『我想知道您怎么看佐拉？』
-『佐拉！』她虚弱地喘息。这骤然的反转、她激荡情绪的剧变，叫她喘不过气来。
-『关于佐拉。您知道，我小时候是那样爱她——爱到什么程度，我直到最近才开始明白：我一直在想，我是不是懂了——我是不是没有——』
+「克雷斯韦尔太太——这是一桩私事。」她恼怒地涨红了脸。「一桩情事」——她吓得发白——「而我——」她想说话，却说不出——「我想知道您怎么看佐拉？」
+「佐拉！」她虚弱地喘息。这骤然的反转、她激荡情绪的剧变，叫她喘不过气来。
+「关于佐拉。您知道，我小时候是那样爱她——爱到什么程度，我直到最近才开始明白：我一直在想，我是不是懂了——我是不是没有——」
 克雷斯韦尔太太气冲冲地站起来。
-『你到这儿来，就是要跟我说那个——那个——』她哽住，布莱斯以为自己最可怕的担忧成真了。
+「你到这儿来，就是要跟我说那个——那个——」她哽住，布莱斯以为自己最可怕的担忧成真了。
 
 ===Original===
 “Mary, Mary!” Colonel Cresswell’s voice broke suddenly in upon them. With a start of fear Mrs. Cresswell rushed out into the hall and closed the door.
@@ -9658,9 +9662,9 @@ Mrs. Cresswell got angrily to her feet.
 “Why, no!” she answered, lying instinctively before she quite realized what her lie meant. She hesitated. “That is, I haven’t seen him. I must have nodded over my book,”﻿—looking toward the little veranda at the front of the upper hall, where her easy chair stood with her book. Then with an awful flash of enlightenment she realized what her lie might mean, and her heart paused.
 
 ===Chinese===
-『玛丽，玛丽！』克雷斯韦尔上校的嗓音突然闯了进来。克雷斯韦尔太太惊恐地一跳，冲进走廊，关上门。
-『玛丽，那个阿尔文黑鬼今天下午来过吗？』克雷斯韦尔先生正一手提着马鞭上楼来。
-『咦，没有！』她答，还来不及完全意识到这句谎意味着什么，便本能地撒了谎。她迟疑了一下。『我是说，我没看见他。我准是看书看打盹了，』——她望向楼上走廊前头那个小阳台，她的安乐椅和书还摆在那里。随即一道可怕的灵光闪过，她意识到自己的谎可能意味着什么，她的心跳停了一拍。
+「玛丽，玛丽！」克雷斯韦尔上校的嗓音突然闯了进来。克雷斯韦尔太太惊恐地一跳，冲进走廊，关上门。
+「玛丽，那个阿尔文黑鬼今天下午来过吗？」克雷斯韦尔先生正一手提着马鞭上楼来。
+「咦，没有！」她答，还来不及完全意识到这句谎意味着什么，便本能地撒了谎。她迟疑了一下。「我是说，我没看见他。我准是看书看打盹了，」——她望向楼上走廊前头那个小阳台，她的安乐椅和书还摆在那里。随即一道可怕的灵光闪过，她意识到自己的谎可能意味着什么，她的心跳停了一拍。
 
 ===Original===
 Cresswell strode up.
@@ -9672,11 +9676,11 @@ Mary Cresswell stood frozen. The full horror of the thing burst upon her. Her ow
 
 ===Chinese===
 克雷斯韦尔大步走上来。
-『我看见他上来了——他一定进去了。他不在楼下，』他动摇着、皱着眉。『你在起居室里待过吗？』随即不等回答，他便大步走到门前。
-『可这该死的混账谅他也不敢！』
+「我看见他上来了——他一定进去了。他不在楼下，」他动摇着、皱着眉。「你在起居室里待过吗？」随即不等回答，他便大步走到门前。
+「可这该死的混账谅他也不敢！」
 他故意把手伸进右侧后裤兜，一把推开了门。
 玛丽·克雷斯韦尔冻住了。事情全部的恐怖向她扑来。她自己愚蠢的误解、阿尔文对佐拉的痴情、她那轻率的——不，报复性的——把他出卖到比死更糟的境地。她侧耳等着末日的崩裂。她听见远处沼泽里一只鸟在唱；她听见一扇窗子被轻轻推开、一扇门被关上。然后——老天在上！难道她要永远活在这煎熬里吗？——然后，她听见门砰地一声、和克雷斯韦尔先生粗哑的嗓音——
-『咦，他在哪儿？——他不在里头！』
+「咦，他在哪儿？——他不在里头！」
 
 ===Original===
 Mary Cresswell felt that something was giving way within. She swayed and would have crashed to the bottom of the staircase if just then she had not seen at the opposite end of the hall, near the back stairs, Zora and Alwyn emerge calmly from a room, carrying a basket full of clothes. Colonel Cresswell stared at them, and Zora instinctively put up her hand and fastened her dress at the throat. The Colonel scowled, for it was all clear to him now.
@@ -9684,7 +9688,7 @@ Mary Cresswell felt that something was giving way within. She swayed and would h
 
 ===Chinese===
 玛丽·克雷斯韦尔感到体内有什么东西正在崩塌。她摇晃着，眼看要栽到楼梯底下——就在这时，她看见走廊另一头、后楼梯边，佐拉和阿尔文正平静地从一间屋里走出来，抬着一篮满满的衣服。克雷斯韦尔上校瞪着他们，佐拉本能地抬手扣紧了喉头的衣扣。上校沉下脸，因为此刻他全明白了。
-『听着，』他冲他们怒气冲冲地开口，『你们这些黑鬼要幽会，就别进这屋子；以后我把衣服送下去。天哪，你们要谈情说爱，上沼泽里去！』他跺着脚下了楼，而一层灰白的惨色，悄悄爬上佐拉那张暗红古铜色的脸。
+「听着，」他冲他们怒气冲冲地开口，「你们这些黑鬼要幽会，就别进这屋子；以后我把衣服送下去。天哪，你们要谈情说爱，上沼泽里去！」他跺着脚下了楼，而一层灰白的惨色，悄悄爬上佐拉那张暗红古铜色的脸。
 
 ===Original===
 They walked silently down the road together﻿—the old familiar road. Alwyn was staring moodily ahead.
@@ -9695,10 +9699,10 @@ She looked at him calmly with infinite compassion. But her reply was uttered unh
 
 ===Chinese===
 他们默默地沿着大路一同走下去——那条旧的、熟稔的路。阿尔文阴郁地瞪着前方。
-『我们得结婚——圣诞节前，佐拉，』过了一会儿他声言，没看她。他感到那篮子一顿，便抬眼望去。她那双幽黑的眼正满含在他身上，他看见那眼底有什么东西，把他拉回了自己，让他意识到自己犯了多大的错。
-『佐拉！』他结巴，『原谅我！你愿意嫁给我吗？』
+「我们得结婚——圣诞节前，佐拉，」过了一会儿他声言，没看她。他感到那篮子一顿，便抬眼望去。她那双幽黑的眼正满含在他身上，他看见那眼底有什么东西，把他拉回了自己，让他意识到自己犯了多大的错。
+「佐拉！」他结巴，「原谅我！你愿意嫁给我吗？」
 她平静地看着他，带着无尽的怜悯。可她的回答毫不犹豫地说出口；清晰，直接。
-『不，布莱斯。』
+「不，布莱斯。」
 
 ## XXXV The Cotton Mill / XXXV 棉纺厂
 
@@ -9707,7 +9711,7 @@ The people of Toomsville started in their beds and listened. A new song was risi
 John Taylor’s head teemed with new schemes. The mill trust of the North was at last a fact. The small mills had not been able to buy cotton when it was low because Cresswell was cornering it in the name of the Farmers’ League; now that it was high they could not afford to, and many surrendered to the trust.
 
 ===Chinese===
-图姆斯维尔的居民在床上惊起，侧耳倾听。空中正升起一支新的歌：一种粗粝、低沉、嘤嘤嗡嗡的吟唱，震动了那围着一圈破旧店铺的老广场排列着的村镇。那不是欢乐之歌；也不是悲苦之歌；也许根本算不上是歌，而是一片混乱的呼啸与嘤嗡，像一千个走调的、忙碌的嗓子。听的人里有些纳罕；可镇上大多数人欢喜地喊：『是新棉纺厂！』
+图姆斯维尔的居民在床上惊起，侧耳倾听。空中正升起一支新的歌：一种粗粝、低沉、嘤嘤嗡嗡的吟唱，震动了那围着一圈破旧店铺的老广场排列着的村镇。那不是欢乐之歌；也不是悲苦之歌；也许根本算不上是歌，而是一片混乱的呼啸与嘤嗡，像一千个走调的、忙碌的嗓子。听的人里有些纳罕；可镇上大多数人欢喜地喊：「是新棉纺厂！」
 约翰·泰勒的脑瓜里塞满了新盘算。北方的纱厂托拉斯终于成了现实。那些小厂在棉花低价时买不起，因为克雷斯韦尔正以农民同盟的名义囤积；如今棉花涨了，它们更买不起，许多家便归顺了托拉斯。
 
 ===Original===
@@ -9716,8 +9720,8 @@ Easterly argued that the labor was too unskilled in the South and that to send N
 Colonel Cresswell was not so easily won over to the new scheme. In the first place he was angry because the school, which he had come to regard as on its last legs, somehow still continued to flourish. The ten-thousand-dollar mortgage had but three more years, and that would end all; but he had hoped for a crash even earlier.
 
 ===Chinese===
-『下一步，』泰勒写信给伊斯特利，『是降低生产成本。花在工资上的太多了。把纱厂逐步南迁。』
-伊斯特利争辩说，南方的劳动力太不熟练，把北方的纺工派下去，会扩散劳资纠纷。泰勒简短地回：『别怕；我们拿纱厂里要进黑鬼的幻影吓唬他们就行了！』
+「下一步，」泰勒写信给伊斯特利，「是降低生产成本。花在工资上的太多了。把纱厂逐步南迁。」
+伊斯特利争辩说，南方的劳动力太不熟练，把北方的纺工派下去，会扩散劳资纠纷。泰勒简短地回：「别怕；我们拿纱厂里要进黑鬼的幻影吓唬他们就行了！」
 克雷斯韦尔上校不那么容易被说服接受这个新方案。其一，他正恼火，因为他本以为那学校已奄奄一息，可它不知怎的还在兴旺。一万元的抵押只剩三年，到时候就一切了结；可他原本盼着它更早崩溃。
 
 ===Original===
@@ -9736,13 +9740,13 @@ Instead of this, Miss Smith was cheerfully expanding the work, hiring new teache
 “Now, see here,” argued Taylor, “you can’t have everything you want﻿—day’s gone by for aristocracy of old kind. You must have neighbors: choose, then, white or black. I say white.”
 
 ===Chinese===
-『嗯，我明白了，』他承认。『而且我知道出路。』
-『什么出路？』
-『在图姆斯维尔建一座棉纺厂。』
-『那跟这事有什么关系？』
-『把白人引进来。』
-『可我不要那些穷白人渣滓；我宁可要黑鬼。』
-『这样吧，』泰勒论证道，『你不可能什么都要——老派贵族的好日子过去了。你必须有邻居：那么，白人还是黑人，你挑。我说是白人。』
+「嗯，我明白了，」他承认。「而且我知道出路。」
+「什么出路？」
+「在图姆斯维尔建一座棉纺厂。」
+「那跟这事有什么关系？」
+「把白人引进来。」
+「可我不要那些穷白人渣滓；我宁可要黑鬼。」
+「这样吧，」泰勒论证道，「你不可能什么都要——老派贵族的好日子过去了。你必须有邻居：那么，白人还是黑人，你挑。我说是白人。」
 
 ===Original===
 “But they’ll rule us﻿—outvote us﻿—marry our daughters,” warmly objected the Colonel.
@@ -9752,11 +9756,11 @@ The Colonel looked thoughtful.
 “Not with brains and money to guide it. And at any rate, we’ve got to try it; it’s the next logical step, and we must take it.”
 
 ===Chinese===
-『可他们会统治我们——在选票上压过我们——娶我们的女儿，』上校激烈地反对。
-『也许有几个会——大多数不会。少数有脑子的，会帮我们用钱统治其余的人。我们把棉纺厂建在棉田边，用白人把黑鬼摁在他们该在的位置，再用对黑鬼的恐惧，把更穷的白人摁在他们的位置。』
+「可他们会统治我们——在选票上压过我们——娶我们的女儿，」上校激烈地反对。
+「也许有几个会——大多数不会。少数有脑子的，会帮我们用钱统治其余的人。我们把棉纺厂建在棉田边，用白人把黑鬼摁在他们该在的位置，再用对黑鬼的恐惧，把更穷的白人摁在他们的位置。」
 上校显出若有所思的样子。
-『这里头有点道理，』过了一会儿他承认；『可这是个大得不得了的实验，说不定会出岔子。』
-『有脑子和钱来掌舵，就不会。无论如何，我们总得试一试；这是顺理成章的下一步，我们必须走。』
+「这里头有点道理，」过了一会儿他承认；「可这是个大得不得了的实验，说不定会出岔子。」
+「有脑子和钱来掌舵，就不会。无论如何，我们总得试一试；这是顺理成章的下一步，我们必须走。」
 
 ===Original===
 “But in the meantime, I’m not going to give up good old methods; I’m going to set the sheriff behind these lazy niggers,” said the Colonel; “and I’m going to stop that school putting notions into their heads.”
@@ -9764,9 +9768,9 @@ In three short months the mill at Toomsville was open and its wheels whizzing to
 “Our enterprise, sir!” they said to the strangers on the strength of the five thousand dollars locally invested.
 
 ===Chinese===
-『可在那之前，我不会丢掉好的老法子；我要让警长去盯紧这些懒黑鬼，』上校说；『我还要叫那学校别再往他们脑子里灌歪理。』
+「可在那之前，我不会丢掉好的老法子；我要让警长去盯紧这些懒黑鬼，」上校说；「我还要叫那学校别再往他们脑子里灌歪理。」
 短短三个月，图姆斯维尔的纱厂便开了张，轮子呼呼地转，市民们自豪得无边无际。
-『我们的企业，先生！』他们凭着本地投资的那五千块钱，对陌生人们说。
+「我们的企业，先生！」他们凭着本地投资的那五千块钱，对陌生人们说。
 
 ===Original===
 Once it had vigor to sing, the song of the mill knew no resting; morning and evening, day and night it crooned its rhythmic tune; only during the daylight Sundays did its murmur die to a sibilant hiss. All the week its doors were filled with the coming and going of men and women and children: many men, more women, and greater and greater throngs of children. It seemed to devour children, sitting with its myriad eyes gleaming and its black maw open, drawing in the pale white mites, sucking their blood and spewing them out paler and ever paler. The face of the town began to change, showing a ragged tuberculous looking side with dingy homes in short and homely rows.
@@ -9781,8 +9785,8 @@ There came gradually a new consciousness to the town. Hitherto town and country 
 
 ===Chinese===
 镇上渐渐地生出了一种新的意识。从前，城乡都由几个大地主统治，可在头一次选举里，一个名不见经传的外乡人科尔顿，竟以压倒性多数击败了正规的警长候选人，大产业主们不敢把他的票做掉。然而，他们认真地找约翰·泰勒商议了一番。
-『正像我说的一样，』克雷斯韦尔上校咆哮，『你们不当心，咱们整个种植园体制就要毁了，咱们就要被山里来的这帮白人渣滓统治。』
-『只有一个法子，』商人考德威尔叹道；『咱们得拉黑鬼的票。』
+「正像我说的一样，」克雷斯韦尔上校咆哮，「你们不当心，咱们整个种植园体制就要毁了，咱们就要被山里来的这帮白人渣滓统治。」
+「只有一个法子，」商人考德威尔叹道；「咱们得拉黑鬼的票。」
 
 ===Original===
 John Taylor laughed. “Nonsense!” he spurned the suggestion. “You’re old-fashioned. Let the mill-hands have the offices. What good will it do?”
@@ -9793,20 +9797,20 @@ John Taylor laughed. “Nonsense!” he spurned the suggestion. “You’re old-
 “What!” ejaculated the landlords in chorus. Only Maxwell was silent. “And kill the plantation system?”
 
 ===Chinese===
-约翰·泰勒笑了。『胡扯！』他驳回这个提议。『你们老古板了。让厂里的工人去当官吧。那有什么好处？』
-『有什么好处！怎么没好处，他们要怎么摆布我们就怎么摆布。』
-『废话！厂子不是咱们的吗？咱们拿引进黑鬼劳工来威胁，还怕把工资压不在咱们想要的位置？』
-『不，长久不了，』马克斯韦尔反驳，『他们迟早会戳穿你的虚张声势。』
-『让他们戳去，』泰勒说，『咱们就把黑鬼塞进厂里。』
-『什么！』地主们齐声惊呼。只有马克斯韦尔沉默。『那不就毁了种植园体制？』
+约翰·泰勒笑了。「胡扯！」他驳回这个提议。「你们老古板了。让厂里的工人去当官吧。那有什么好处？」
+「有什么好处！怎么没好处，他们要怎么摆布我们就怎么摆布。」
+「废话！厂子不是咱们的吗？咱们拿引进黑鬼劳工来威胁，还怕把工资压不到咱们想要的位置？」
+「不，长久不了，」马克斯韦尔反驳，「他们迟早会戳穿你的虚张声势。」
+「让他们戳去，」泰勒说，「咱们就把黑鬼塞进厂里。」
+「什么！」地主们齐声惊呼。只有马克斯韦尔沉默。「那不就毁了种植园体制？」
 
 ===Original===
 “Oh, maybe some time, of course. But not for years; not until you’ve made your pile. You don’t really expect to keep the darkies down forever, do you?”
 “No, I don’t,” Maxwell slowly admitted. “This system can’t last always﻿—sometimes I think it can’t last long. It’s wrong, through and through. It’s built on ignorance, theft, and force, and I wish to God we had courage enough to overthrow it and take the consequences. I wish it was possible to be a Southerner and a Christian and an honest man, to treat niggers and dagoes and white trash like men, and be big enough to say, ‘To Hell with consequences!’ ”
 
 ===Chinese===
-『哦，当然，也许终归有那么一天。但不是这几年内；在你们赚够之前不会。你们不至于真指望把黑佬们永远踩下去吧？』
-『不，我不指望，』马克斯韦尔慢慢地承认。『这体制不可能永远撑下去——有时候我觉得它撑不了多久了。它彻头彻尾是错的。它建立在无知、偷盗和暴力之上，我但愿上帝给我们足够的勇气，推翻它、承担后果。我但愿做一个南方人、同时又做一个基督徒、一个诚实人是可能的，把黑鬼、外国佬和白人渣滓都当人对待，并且有足够的胸襟说一句：『让后果见鬼去吧！』』
+「哦，当然，也许终归有那么一天。但不是这几年内；在你们赚够之前不会。你们不至于真指望把黑佬们永远踩下去吧？」
+「不，我不指望，」马克斯韦尔慢慢地承认。「这体制不可能永远撑下去——有时候我觉得它撑不了多久了。它彻头彻尾是错的。它建立在无知、偷盗和暴力之上，我但愿上帝给我们足够的勇气，推翻它、承担后果。我但愿做一个南方人、同时又做一个基督徒、一个诚实人是可能的，把黑鬼、外国佬和白人渣滓都当人对待，并且有足够的胸襟说一句：『让后果见鬼去吧！』」
 
 ===Original===
 Colonel Cresswell stared at his neighbor, speechless with bewilderment and outraged traditions. Such unbelievable heresy from a Northerner or a Negro would have been natural; but from a Southerner whose father had owned five hundred slaves﻿—it was incredible! The other landlords scarcely listened; they were dogged and impatient and they could suggest no remedy. They could only blame the mill for their troubles.
@@ -9814,7 +9818,7 @@ John Taylor left the conference blithely. “No,” he said to the committee fro
 
 ===Chinese===
 克雷斯韦尔上校瞪着他的邻居，被这惊世骇俗之论和被冒犯的传统惊得说不出话。这种叫人难以置信的异端邪说，出自北方人或黑人之口尚属自然；可出自一个父亲曾拥有五百名奴隶的南方人之口——简直不可思议！其他地主几乎没在听；他们又顽固又焦躁，提不出任何补救。他们只能把自己的麻烦归咎于纱厂。
-约翰·泰勒轻快地离开了这场会议。『不行，』他对新成立的纱厂工会的委员会说。『涨不了工资，先生们，也减不了工时。厂子刚开工，还没收回成本。你们拿的工钱已比以往任何时候都多。不愿干，就别干。要你们位子的人，白人黑人，多得是。』
+约翰·泰勒轻快地离开了这场会议。「不行，」他对新成立的纱厂工会的委员会说。「涨不了工资，先生们，也减不了工时。厂子刚开工，还没收回成本。你们拿的工钱已比以往任何时候都多。不愿干，就别干。要你们位子的人，白人黑人，多得是。」
 
 ===Original===
 The mention of black people as competitors for wages was like a red rag to a bull. The laborers got together and at the next election they made a clean sweep, judge, sheriff, two members of the legislature, and the registrars of votes. Undoubtedly the following year they would capture Harry Cresswell’s seat in Congress.
@@ -9829,7 +9833,7 @@ The result was curious. From two sides, from landlord and white laborer, came re
 On the other hand, inspired by fright, the grip of the landlords on the black serfs closed with steadily increasing firmness. They saw one class rising from beneath them to power, and they tightened the chains on the other. Matters simmered on in this way, and the only party wholly satisfied with conditions was John Taylor and the few young Southerners who saw through his eyes. He was making money.
 
 ===Chinese===
-『我告诉你们，弟兄们，麻烦在哪儿：就在那些黑鬼。他们什么都不花也活得下去，什么样的待遇都受得了，他们把工资压得低低的。你们一罢工，他们的确会把你们的位子抢了去。咱们只好咬着牙忍一阵，但只要有机会，就报复那些黑佬。我一有机会，就把他们塞进苦役队。』
+「我告诉你们，弟兄们，麻烦在哪儿：就在那些黑鬼。他们什么都不花也活得下去，什么样的待遇都受得了，他们把工资压得低低的。你们一罢工，他们的确会把你们的位子抢了去。咱们只好咬着牙忍一阵，但只要有机会，就报复那些黑佬。我一有机会，就把他们塞进苦役队。」
 另一方面，地主管束黑奴的手，因恐惧而越攥越紧。他们看见一个阶级从他们脚下崛起掌权，便把另一个阶级身上的链子勒得更紧。事情就这样酝酿着，唯一对现状完全满意的，是约翰·泰勒，和那几个跟他一条心的年轻南方人。他在赚钱。
 
 ===Original===
@@ -9838,7 +9842,7 @@ At the same time the oppressed blacks and scowling mill-hands could not help rec
 
 ===Chinese===
 地主们则相反，正在丧失权势和威望，而他们的农工，尽管他们百般挽留，仍被镇上新出的零活和更高的工钱吸引，纷纷外流。厂里的工人则越来越劳累、越来越被克扣，并按他们领袖们的指引，为此恨上了黑人。
-与此同时，受压迫的黑人和怒目而视的厂工，都忍不住一遍又一遍地回到同一个说不出口的念头——谁也没胆子把它说出口。然而有一回，它径直说出来了。那是佐拉挤进镇上的法院，看她能不能帮蕾切尔大婶那个被告的男孩，发现自己旁边站着一个瘦削的、劳累过度的白人女子。那女人正吃力地抱着一个残疾的孩子，佐拉转过身，小心地替这位虚弱的母亲把孩子抱起来，那女人半怯生生地谢她。『那厂子差点把他弄死，』她说。
+与此同时，受压迫的黑人和怒目而视的厂工，都忍不住一遍又一遍地回到同一个说不出口的念头——谁也没胆子把它说出口。然而有一回，它径直说出来了。那是佐拉挤进镇上的法院，看她能不能帮蕾切尔大婶那个被告的男孩，发现自己旁边站着一个瘦削的、劳累过度的白人女子。那女人正吃力地抱着一个残疾的孩子，佐拉转过身，小心地替这位虚弱的母亲把孩子抱起来，那女人半怯生生地谢她。「那厂子差点把他弄死，」她说。
 
 ===Original===
 At this juncture the manacled boy was led into court, and the woman suddenly turned again to Zora.
@@ -9848,8 +9852,8 @@ Colonel Cresswell himself caught the conversation and it struck him with a certa
 
 ===Chinese===
 就在这时，那戴着手铐的男孩被押进法庭，那女人忽然又转向佐拉。
-『我倒真觉得，这些白奴和黑奴，就该联合起来，』她声言。
-『我也这么想，』佐拉附和。
+「我倒真觉得，这些白奴和黑奴，就该联合起来，」她声言。
+「我也这么想，」佐拉附和。
 克雷斯韦尔上校亲耳听到了这番话，心里掠过一阵沮丧。万一这种联合竟成真了呢？他挪到约翰·泰勒身边，跟他说了；可泰勒刚刚成功地拦下了一桩为那受伤男孩索赔的官司，只耸了耸肩。
 
 ===Original===
@@ -9863,14 +9867,14 @@ Colonel Cresswell paid his fine, and took him in charge.
 “Attempt to kill a white man.”
 
 ===Chinese===
-『这黑鬼犯了什么罪？』第一个黑男孩被带到法官面前时，法官问。
-『违反用工合同。』
-『有证人吗？』
-『合同在这儿，』警长宣布。『他拒绝干活。』
-『一年苦役，或一百块罚款。』
+「这黑鬼犯了什么罪？」第一个黑男孩被带到法官面前时，法官问。
+「违反用工合同。」
+「有证人吗？」
+「合同在这儿，」警长宣布。「他拒绝干活。」
+「一年苦役，或一百块罚款。」
 克雷斯韦尔上校替他交了罚款，把他收归自己手下。
-『这一桩是什么罪？』法官指着蕾切尔大婶的男孩说。
-『企图杀害白人。』
+「这一桩是什么罪？」法官指着蕾切尔大婶的男孩说。
+「企图杀害白人。」
 
 ===Original===
 “Any witnesses?”
@@ -9880,11 +9884,11 @@ Both the sheriff and Colonel Cresswell stared at her. Of course, she was simply 
 “Case postponed,” said the Court.
 
 ===Chinese===
-『有证人吗？』
-『除了受害者，没有。』
-『还有我，』佐拉说着，走上前来。
+「有证人吗？」
+「除了受害者，没有。」
+「还有我，」佐拉说着，走上前来。
 警长和克雷斯韦尔上校都瞪着她。当然，她不过是个黑人姑娘，可她是个受过教育的女子，她知道一些关于克雷斯韦尔种植园的事，那是没必要在法庭上抖出来的。新当选的法官尚未就职，克雷斯韦尔的话在庭上仍是法律。他向法官耳语。
-『本案延期，』法庭宣布。
+「本案延期，」法庭宣布。
 
 ===Original===
 The sheriff scowled.
@@ -9894,9 +9898,9 @@ The white bystanders, however, did not seem enthusiastic and one man﻿—he was
 
 ===Chinese===
 警长沉下脸。
-『等吉姆上了法官席再说吧，』他咕噜。
+「等吉姆上了法官席再说吧，」他咕噜。
 然而，围观的白人似乎并不起劲，其中一个——他是个北方的纺工——直截了当地说了出来。
-『当然，这不关我的事。我刚被解雇了，而且我他妈高兴得很。可你听好：要是你们这帮呆子以为，在人家骗黑鬼的那套把戏上能赢过这些大款，那你们是疯了。我这话你们记住：跟黑鬼联合起来，制住这一整帮资本家。你要不先把黑鬼拉过来，他们就会拿黑鬼当棍子，把你们打翻。听见没有，』说完他便动身去火车站了。
+「当然，这不关我的事。我刚被解雇了，而且我他妈高兴得很。可你听好：要是你们这帮呆子以为，在人家骗黑鬼的那套把戏上能赢过这些大款，那你们是疯了。我这话你们记住：跟黑鬼联合起来，制住这一整帮资本家。你要不先把黑鬼拉过来，他们就会拿黑鬼当棍子，把你们打翻。听见没有，」说完他便动身去火车站了。
 
 ===Original===
 Colton was suspicious. The sentiment of joining with the Negroes did not seem to arouse the bitter resentment he expected. There even came whispers to his ears that he had sold out to the landlords, and there was enough truth in the report to scare him. Thus to both parties came the uncomfortable spectre of the black men, and both sides went to work to lay the ghost.
@@ -9911,7 +9915,7 @@ Johnson was what Colonel Cresswell repeatedly called “a faithful nigger.” He
 To him Colonel Cresswell gave a few pregnant directions. Then he rode to town, and told Taylor again of his fears of a labor movement which would include whites and blacks. Taylor could not see any great danger.
 
 ===Chinese===
-约翰逊正是克雷斯韦尔上校反复称作『一个忠心的黑鬼』的那种人。他是那种天生怯懦的人，父辈的奴性在他身上沉得那样深，已成了第二本能。在他看来，白人是大天使，而克雷斯韦尔家——他父亲的主子——则代表上帝。他以狗一般的忠心侍奉他们，不求回报，而他从敬奉他们那里所收回的，是对同类的蔑视——『黑鬼！』他用这个蔑称时，比上校本人所能表达的还要鄙夷。在黑人眼里，他是『白人的黑鬼』，为人所鄙、也为人所惧。
+约翰逊正是克雷斯韦尔上校反复称作「一个忠心的黑鬼」的那种人。他是那种天生怯懦的人，父辈的奴性在他身上沉得那样深，已成了第二本能。在他看来，白人是大天使，而克雷斯韦尔家——他父亲的主子——则代表上帝。他以狗一般的忠心侍奉他们，不求回报，而他从敬奉他们那里所收回的，是对同类的蔑视——「黑鬼！」他用这个蔑称时，比上校本人所能表达的还要鄙夷。在黑人眼里，他是「白人的黑鬼」，为人所鄙、也为人所惧。
 克雷斯韦尔上校向他交代了几句意味深长的话。然后他骑马进城，又把自己对一场黑白联合的劳工运动的恐惧，告诉了泰勒。泰勒看不出有什么大危险。
 
 ===Original===
@@ -9923,20 +9927,20 @@ But Colonel Cresswell shook his head. “It’s precisely these leaders of the N
 “Hang it, no! We can deal with them; we’ve got whips, chain-gangs, and﻿—mobs, if need be﻿—no, it’s the Negro who wants to climb up that we’ve got to beat to his knees.”
 
 ===Chinese===
-『当然，』他让步，『他们终归会联合起来；他们的利益是一致的。我承认，尽量拖延这一刻，正是我们的戏。』
-『必须永远拖延下去，先生。』
-『做不到，』是简短的回答。『可就算他们真的结了盟，咱们的路也好走：把两个种族里的领袖、有才干的、爱钻营的，从他们的大众里分出来，通过他们用钱统治其余的人。』
-可克雷斯韦尔上校摇头。『恰恰是黑人的这些领袖，我们必须压碎，』他坚持。泰勒显出困惑。
-『我还以为你怕的是那些又懒、又没出息、又犯罪的黑人呢？』
-『见鬼，不是！那些人我们对付得了；我们有鞭子、苦役队，还有——必要时——暴民——不，我们要打趴下的，是那个想往上爬的黑人。』
+「当然，」他让步，「他们终归会联合起来；他们的利益是一致的。我承认，尽量拖延这一刻，正是我们的戏。」
+「必须永远拖延下去，先生。」
+「做不到，」是简短的回答。「可就算他们真的结了盟，咱们的路也好走：把两个种族里的领袖、有才干的、爱钻营的，从他们的大众里分出来，通过他们用钱统治其余的人。」
+可克雷斯韦尔上校摇头。「恰恰是黑人的这些领袖，我们必须压碎，」他坚持。泰勒显出困惑。
+「我还以为你怕的是那些又懒、又没出息、又犯罪的黑人呢？」
+「见鬼，不是！那些人我们对付得了；我们有鞭子、苦役队，还有——必要时——暴民——不，我们要打趴下的，是那个想往上爬的黑人。」
 
 ===Original===
 Taylor could not follow this reasoning. He believed in an aristocracy of talent alone, and secretly despised Colonel Cresswell’s pretensions of birth. If a man had ability and push Taylor was willing and anxious to open the way for him, even though he were black. The caste way of thinking in the South, both as applied to poor whites and to Negroes, he simply could not understand. The weak and the ignorant of all races he despised and had no patience with them. “But others﻿—a man’s a man, isn’t he?” he persisted. But Colonel Cresswell replied:
 “No, never, if he’s black, and not always when he’s white,” and he stalked away.
 
 ===Chinese===
-泰勒跟不上这套逻辑。他只信凭才干的贵族，私底下瞧不起克雷斯韦尔上校那套出身论。一个人只要有本事、有冲劲，哪怕他是黑人，泰勒也愿意、也急于为他开路。南方那套等级观念，无论用在穷白人还是黑人身上，他简直无法理解。所有种族里的弱者和无知者，他都鄙视，对他们没有耐心。『可别的人——人就是人，不是吗？』他坚持。可克雷斯韦尔上校回：
-『不，永远不是，要是他是黑人的话；也不总是，哪怕他是白人，』说完他大步走开了。
+泰勒跟不上这套逻辑。他只信凭才干的贵族，私底下瞧不起克雷斯韦尔上校那套出身论。一个人只要有本事、有冲劲，哪怕他是黑人，泰勒也愿意、也急于为他开路。南方那套等级观念，无论用在穷白人还是黑人身上，他简直无法理解。所有种族里的弱者和无知者，他都鄙视，对他们没有耐心。「可别的人——人就是人，不是吗？」他坚持。可克雷斯韦尔上校回：
+「不，永远不是，要是他是黑人的话；也不总是，哪怕他是白人，」说完他大步走开了。
 
 ===Original===
 Zora sensed fully the situation. She did not anticipate any immediate understanding with the laboring whites, but she knew that eventually it would be inevitable. Meantime the Negro must strengthen himself and bring to the alliance as much independent economic strength as possible. For the development of her plans she needed Bles Alwyn’s constant cooperation. He was business manager of the school and was doing well, but she wanted to point out to him the larger field. So long as she was uncertain of his attitude toward her, it was difficult to act; but now, since the flash of the imminent tragedy at Cresswell Oaks had cleared the air, with all its hurt a frank understanding had been made possible. The very next day Zora chose to show Bles over her new home and grounds, and to speak frankly to him. They looked at the land, examined the proposed farm sites, and viewed the living-room and dormitory in the house.
@@ -9951,9 +9955,9 @@ Zora sensed fully the situation. She did not anticipate any immediate understand
 He went into the large central house and into the living-room, then out on the porch, beyond which lay the kitchen. But to the left, and at the end of the porch, was a small building. It was ceiled in dark yellow pine, with figured denim on the walls. A straight desk of rough hewn wood stood in the corner by the white-curtained window, and a couch and two large easy-chairs faced a tall narrow fireplace of uneven stone. A thick green rag-carpet covered the floor; a few pictures were on the walls﻿—a Madonna, a scene of mad careering horses, and some sad baby faces.
 
 ===Chinese===
-『你还没见过我的小窝呢，』佐拉说。
-『没有。』
-『史密斯小姐这会儿在里面；她常躲到那儿去。来。』
+「你还没见过我的小窝呢，」佐拉说。
+「没有。」
+「史密斯小姐这会儿在里面；她常躲到那儿去。来。」
 他进了那座居中的大屋，进了起居室，又出到游廊上，游廊外头便是厨房。可在左边、游廊尽头，有一座小建筑。它的顶棚和四壁镶着深黄色的松木，墙上覆着印花粗斜棉布。一张粗凿的直腿书桌立在挂着白窗帘的窗边角落，一张躺椅和两把大安乐椅，面朝一座又高又窄、用参差石块砌成的壁炉。地上铺着厚厚的绿色碎布地毯；墙上有几幅画——一幅圣母像、一幅奔马狂驰的图景，还有几张忧伤的婴儿面孔。
 
 ===Original===
@@ -9962,14 +9966,14 @@ The room was a unity; things fitted together as if they belonged together. It wa
 
 ===Chinese===
 这间屋子是一个整体；物件与物件契合，仿佛本就该在一起。它宁静而美，从史密斯小姐坐着的那蓬欢快的松木炉火，一直到那方格窗——窗外透进渐浓的夜的绯红光线。屋子四面、只让壁炉断开处除外，排着一圈低低的、同样黄松木的书架，堆满了书和杂志。他好奇地扫过柏拉图的《理想国》、高尔基的《同志们》、一部《农业百科全书》、巴尔扎克的小说、斯宾塞的《第一原理》、丁尼生的诗集。
-『这是我的大学，』佐拉见他看得入神，笑着解释。他们又出来，溜达到旧潟湖边上。
+「这是我的大学，」佐拉见他看得入神，笑着解释。他们又出来，溜达到旧黑水湖边上。
 
 ===Original===
 “Now, Bles,” she began, “since we understand each other, can we not work together as good friends?” She spoke simply and frankly, without apparent effort, and talked on at length of her work and vision.
 Somehow he could not understand. His mental attitude toward Zora had always been one of guidance, guardianship, and instruction. He had been judging and weighing her from on high, looking down upon her with thoughts of uplift and development. Always he had been holding her dark little hands to lead her out of the swamp of life, and always, when in senseless anger he had half forgotten and deserted her, this vision of elder brotherhood had still remained.
 
 ===Chinese===
-『那么，布莱斯，』她开口，『既然我们彼此理解了，能不能像好朋友那样，一同做事呢？』她说得简单而坦白，不显一点刻意，又接着讲了许久她的工作和她的愿景。
+「那么，布莱斯，」她开口，「既然我们彼此理解了，能不能像好朋友那样，一同做事呢？」她说得简单而坦白，不显一点刻意，又接着讲了许久她的工作和她的愿景。
 他不知怎的，听不进去。他对佐拉的心智态度，一向是引导、监护、训导。他一直高高在上地评判她、权衡她，俯视着她，怀着提携和造就她的念头。他总以为自己是牵着那双黝黑的小手、领她走出人生的沼泽，而即使他在无谓的愤怒里把她半遗忘、半抛弃时，这份兄长般的情怀也始终留着。
 
 ===Original===
@@ -10000,7 +10004,7 @@ Yet the sacrifice, the readjustment was hard; he grew to it gradually, inwardly 
 Colonel Cresswell started all the more grimly to overthrow the new work at the school because somewhere down beneath his heart a pity and a wonder were stirring; pity at the perfectly useless struggle to raise the unraisable, a wonder at certain signs of rising. But it was impossible﻿—and unthinkable, even if possible. So he squared his jaw and cheated Zora deliberately in the matter of the cut timber. He placed every obstacle in the way of getting tenants for the school land. Here Johnson, the “faithful nigger,” was of incalculable assistance. He was among the first to hear the call for prospective tenants.
 
 ===Chinese===
-克雷斯韦尔上校越发铁了心要搞垮学校那摊新事业，因为在他心底深处，有一种怜悯和一种惊奇正翻涌着；怜悯那想把扶不起的人扶起来、纯属徒劳的努力，惊奇某些确在抬头的迹象。但这是不可能的——即便可能，也是不可想象的。于是他绷紧下巴，在那批砍下的木材上故意坑了佐拉。他为学校那块地招佃户一事设置重重障碍。在这里，那个『忠心的黑鬼』约翰逊，帮了大忙。他是头一批听见招佃风声的人之一。
+克雷斯韦尔上校越发铁了心要搞垮学校那摊新事业，因为在他心底深处，有一种怜悯和一种惊奇正翻涌着；怜悯那想把扶不起的人扶起来、纯属徒劳的努力，惊奇某些确在抬头的迹象。但这是不可能的——即便可能，也是不可想象的。于是他绷紧下巴，在那批砍下的木材上故意坑了佐拉。他为学校那块地招佃户一事设置重重障碍。在这里，那个「忠心的黑鬼」约翰逊，帮了大忙。他是头一批听见招佃风声的人之一。
 
 ===Original===
 The meeting was in the big room of Zora’s house, and Aunt Rachel came early with her cheery voice and smile which faded so quickly to lines of sorrow and despair, and then twinkled back again. After her hobbled old Sykes. Fully a half-hour later Rob hurried in.
@@ -10008,13 +10012,13 @@ The meeting was in the big room of Zora’s house, and Aunt Rachel came early wi
 
 ===Chinese===
 会开在佐拉家的大屋。蕾切尔大婶来得早，带着她那欢快的嗓音和笑，那笑那样快就褪成悲伤与绝望的纹路，随即又闪烁回来。她身后一瘸一拐地跟着老赛克斯。足足半小时后罗布才匆匆赶到。
-『约翰逊，』他告诉大家，『溜到克雷斯韦尔家去告发这次聚会了。我们该把这黑鬼揍一顿。』可佐拉问起他的新生儿，他便很快一头扎进了育儿经。希金斯和桑德斯一同来了——脏兮兮的、赔着笑脸、鬼鬼祟祟。然后约翰逊来了。
+「约翰逊，」他告诉大家，「溜到克雷斯韦尔家去告发这次聚会了。我们该把这黑鬼揍一顿。」可佐拉问起他的新生儿，他便很快一头扎进了育儿经。希金斯和桑德斯一同来了——脏兮兮的、赔着笑脸、鬼鬼祟祟。然后约翰逊来了。
 
 ===Original===
 “How do, Miss Zora﻿—Mr. Alwyn, I sure is glad to see you, sir. Well, if there ain’t Aunt Rachel! looking as young as ever. And Higgins, you scamp﻿—Ah, Mr. Sanders﻿—well, gentlemen and ladies, this sure is gwine to be a good cotton season. I remember﻿—” And he ran on endlessly, now to this one, now to that, now to all, his little eyes all the while dancing insinuatingly here and there. About nine o’clock a buggy drove up and Carter and Simpson came in﻿—Carter, a silent, strong-faced, brown laborer, who listened and looked, and Simpson, a worried nervous man, who sat still with difficulty and commenced many sentences but did not finish them.
 
 ===Chinese===
-『您好，佐拉小姐——阿尔文先生，能见到您我真高兴，先生。嘿，这不是蕾切尔大婶吗！看着还是那么年轻。还有希金斯，你小子——啊，桑德斯先生——好吧，先生们女士们，今年准是个棉花好年成。我记得——』他滔滔不绝地说下去，一会儿对这个、一会儿对那个、一会儿对所有人，他那双小眼睛始终在这里那里讨好地转个不停。约莫九点钟，一辆轻便马车驶来，卡特和辛普森进来——卡特是个沉默、脸庞坚毅的棕色皮肤劳工，只听只看；辛普森是个忧心忡忡、神经质的人，坐不住，开了许多个头却没一个说完。
+「您好，佐拉小姐——阿尔文先生，能见到您我真高兴，先生。嘿，这不是蕾切尔大婶吗！看着还是那么年轻。还有希金斯，你小子——啊，桑德斯先生——好吧，先生们女士们，今年准是个棉花好年成。我记得——」他滔滔不绝地说下去，一会儿对这个、一会儿对那个、一会儿对所有人，他那双小眼睛始终在这里那里讨好地转个不停。约莫九点钟，一辆轻便马车驶来，卡特和辛普森进来——卡特是个沉默、脸庞坚毅的棕色皮肤劳工，只听只看；辛普森是个忧心忡忡、神经质的人，坐不住，开了许多个头却没一个说完。
 
 ===Original===
 Alwyn looked at his watch and at Zora, but she gave no sign until they heard a rollicking song outside and Tylor burst into the room. He was nearly seven feet high and broad-shouldered, yellow, with curling hair and laughing brown eyes. He was chewing an enormous quid of tobacco, the juice of which he distributed generously, and had had just liquor enough to make him jolly. His entrance was a breeze and a roar.
@@ -10023,10 +10027,10 @@ Alwyn then undertook to explain the land scheme.
 “When it’s cl’ared,” interrupted Johnson, and Simpson looked alarmed.
 
 ===Chinese===
-阿尔文看看表，又看看佐拉，可她毫无表示，直到他们听见外头一阵喧闹的歌声，泰勒一头闯了进来。他足有七尺高、膀阔肩圆，黄皮肤、鬈头发、一双笑眯眯的棕眼睛。他嘴里嚼着好大一口烟叶，烟汁慷慨地四处乱吐，喝的酒恰到好处，正好叫他快活。他这一进来，就是一阵风、一声吼。
+阿尔文看看表，又看看佐拉，可她毫无表示，直到他们听见外头一阵喧闹的歌声，泰洛一头闯了进来。他足有七尺高、膀阔肩圆，黄皮肤、鬈头发、一双笑眯眯的棕眼睛。他嘴里嚼着好大一口烟叶，烟汁慷慨地四处乱吐，喝的酒恰到好处，正好叫他快活。他这一进来，就是一阵风、一声吼。
 随后阿尔文着手讲解土地方案。
-『这是全县最好的地——』
-『那是清出来之后，』约翰逊插嘴，辛普森面露惊慌。
+「这是全县最好的地——」
+「那是清出来之后，」约翰逊插嘴，辛普森面露惊慌。
 
 ===Original===
 “It is partially cleared,” continued Alwyn, “and our plan is to sell off small twenty-acre farms﻿—”
@@ -10035,10 +10039,10 @@ Alwyn then undertook to explain the land scheme.
 Alwyn started again: “We shall sell a few twenty-acre farms but keep one central plantation of one hundred acres for the school. Here Miss Zora will carry on her work and the school will run a model farm with your help. We want to centre here agencies to make life better. We want all sorts of industries; we want a little hospital with a resident physician and two or three nurses; we want a cooperative store for buying supplies; we want a cotton-gin and sawmill, and in the future other things. This land here, as I have said, is the richest around. We want to keep this hundred acres for the public good, and not sell it. We are going to deed it to a board of trustees, and those trustees are to be chosen from the ones who buy the small farms.”
 
 ===Chinese===
-『有一部分已经清出来了，』阿尔文接着说，『我们的方案是，分售二十英亩一块的小农场——』
-『二十英亩你能干出个啥——』约翰逊开口，可泰勒一只大手直接捂上了他的嘴，简短地说：
-『闭嘴！』
-阿尔文重新开始：『我们将分售几块二十英亩的农场，但保留一百英亩的中心种植园给学校。在这里，佐拉小姐将开展她的工作，学校将在你们的帮助下经营一个示范农场。我们要把改善生活的各种机构集中在这里。我们要各行各业；我们要一间小医院，配一位驻院医生和两三个护士；我们要一个买物资的合作商店；我们要一座轧花机和锯木厂，将来还要别的。这里的地，正如我方才所说，是附近最肥的。这一百英亩我们要留作公益，不卖。我们打算把它立契交给一个理事会，而那些理事，从购买小农场的人里选出。』
+「有一部分已经清出来了，」阿尔文接着说，「我们的方案是，分售二十英亩一块的小农场——」
+「二十英亩你能干出个啥——」约翰逊开口，可泰洛一只大手直接捂上了他的嘴，简短地说：
+「闭嘴！」
+阿尔文重新开始：「我们将分售几块二十英亩的农场，但保留一百英亩的中心种植园给学校。在这里，佐拉小姐将开展她的工作，学校将在你们的帮助下经营一个示范农场。我们要把改善生活的各种机构集中在这里。我们要各行各业；我们要一间小医院，配一位驻院医生和两三个护士；我们要一个买物资的合作商店；我们要一座轧花机和锯木厂，将来还要别的。这里的地，正如我方才所说，是附近最肥的。这一百英亩我们要留作公益，不卖。我们打算把它立契交给一个理事会，而那些理事，从购买小农场的人里选出。」
 
 ===Original===
 “Who’s going to get what’s made on this land?” asked Sanders.
@@ -10049,12 +10053,12 @@ Johnson snickered. “You mean youse gwine to git yo’ livin’ off it?”
 “Who’s going to tend this land?” asked the practical Carter.
 
 ===Chinese===
-『这块地上出产的东西，归谁？』桑德斯问。
-『归我们大家。它先用来付地价，再用来养家舍和学校，然后为各业提供本钱。』
-约翰逊窃笑。『你是说，你们打算靠它讨生活？』
-『是的，』阿尔文答；『不过我是要干活的。』
-『谁要——』辛普森开口，又无助地停住。
-『这块地谁来种？』务实的卡特问。
+「这块地上出产的东西，归谁？」桑德斯问。
+「归我们大家。它先用来付地价，再用来养家舍和学校，然后为各业提供本钱。」
+约翰逊窃笑。「你是说，你们打算靠它讨生活？」
+「是的，」阿尔文答；「不过我是要干活的。」
+「谁要——」辛普森开口，又无助地停住。
+「这块地谁来种？」务实的卡特问。
 
 ===Original===
 “All of us. Each man is going to promise us so many days’ work a year, and we’re going to ask others to help﻿—the women and girls and school children﻿—they will all help.”
@@ -10065,11 +10069,11 @@ Johnson snickered. “You mean youse gwine to git yo’ livin’ off it?”
 The discussion became general. Zora moved about among the men whispering and explaining; while Johnson moved, too, objecting and hinting. At last he arose.
 
 ===Chinese===
-『我们大家。每个人向我们保证一年干多少天的活，我们还会请别人帮忙——妇女、姑娘和学校里的孩子——他们都会来帮忙。』
-『这样的帮工，靠得住吗？』
-『等这个社区明白这是划算的，就靠得住了。』
-『这地是你们的吗？』约翰逊忽然问。
-『不是；我们正在买，已经付了一部分了。』
+「我们大家。每个人向我们保证一年干多少天的活，我们还会请别人帮忙——妇女、姑娘和学校里的孩子——他们都会来帮忙。」
+「这样的帮工，靠得住吗？」
+「等这个社区明白这是划算的，就靠得住了。」
+「这地是你们的吗？」约翰逊忽然问。
+「不是；我们正在买，已经付了一部分了。」
 讨论变得普遍起来。佐拉在众人中间走来走去，低声解释；约翰逊也在动，反对着、暗示着。终于他站了起来。
 
 ===Original===
@@ -10079,10 +10083,10 @@ The discussion became general. Zora moved about among the men whispering and exp
 Tylor was asleep and snoring and the others looked doubtfully at each other. It was a proposal a little too daring for them, a bit too far beyond their experience. One consideration alone kept them from shrinking away and that was Zora’s influence. Not a man was there whom she had not helped and encouraged nor who had not perfect faith in her; in her impetuous hope, her deep enthusiasm, and her strong will. Even her defects﻿—the hard-held temper, the deeply rooted dislikes﻿—caught their imagination.
 
 ===Chinese===
-『弟兄们，』他开口，『这计划说说是好的，可你们做不成；谁听说过这样的事？头一件，地不是你们的；第二件，你们弄不到人种；第三件，白人不准。谁听说过这样合伙种地的？』
-『你们天天替白人这么干，怎么不替自己干，』阿尔文指出。
-『因为我们不是白人，我们干不了那样的事。』
-泰勒已经睡着了打呼噜，其余的人面面相觑、半信半疑。这提议对他们来说太大胆了一点，离他们的经验太远了一点。只有一件事让他们没有退缩，那就是佐拉的影响力。在场的人，没有一个没受过她的帮助和鼓励，也没有一个不对她有十足的信心；信她那股冲劲勃勃的希望、她那深沉的热忱、她那坚强的意志。连她的缺点——那紧绷着的脾气、那根深蒂固的好恶——都激起了他们的想象。
+「弟兄们，」他开口，「这计划说说是好的，可你们做不成；谁听说过这样的事？头一件，地不是你们的；第二件，你们弄不到人种；第三件，白人不准。谁听说过这样合伙种地的？」
+「你们天天替白人这么干，怎么不替自己干，」阿尔文指出。
+「因为我们不是白人，我们干不了那样的事。」
+泰洛已经睡着了打呼噜，其余的人面面相觑、半信半疑。这提议对他们来说太大胆了一点，离他们的经验太远了一点。只有一件事让他们没有退缩，那就是佐拉的影响力。在场的人，没有一个没受过她的帮助和鼓励，也没有一个不对她有十足的信心；信她那股冲劲勃勃的希望、她那深沉的热忱、她那坚强的意志。连她的缺点——那紧绷着的脾气、那根深蒂固的好恶——都激起了他们的想象。
 
 ===Original===
 Finally, after several other meetings five men took courage﻿—three of the best and two of the weakest. During the Spring long negotiations were entered into by Miss Smith to “buy” the five men. Colonel Cresswell and Mr. Tolliver had them all charged with large sums of indebtedness and these sums had to be assumed by the school. As Colonel Cresswell counted over two thousand dollars of school notes and deposited them beside the mortgage he smiled grimly for he saw the end. Yet, even then his hand trembled and that curious doubt came creeping back. He put it aside angrily and glanced up.
@@ -10090,8 +10094,8 @@ Finally, after several other meetings five men took courage﻿—three of the be
 The Colonel sauntered out and found Bles Alwyn waiting.
 
 ===Chinese===
-最后，又开过几次会后，有五个人鼓起了勇气——三个最好的、两个最弱的。整个春天，史密斯小姐为『买下』这五人进行了漫长的谈判。克雷斯韦尔上校和托利弗先生给他们每个人都挂上了一大笔债务，而这些债都得由学校来承担。克雷斯韦尔上校点着两千多块钱的学校欠条、把它们放在抵押文件旁边时，冷酷地笑了，因为他看见了尽头。然而即便那时，他的手也在抖，那古怪的疑虑又悄悄爬了回来。他恼怒地把它甩开，抬起头。
-『有个黑鬼要见您，』他的伙计通报。
+最后，又开过几次会后，有五个人鼓起了勇气——三个最好的、两个最弱的。整个春天，史密斯小姐为「买下」这五人进行了漫长的谈判。克雷斯韦尔上校和托利弗先生给他们每个人都挂上了一大笔债务，而这些债都得由学校来承担。克雷斯韦尔上校点着两千多块钱的学校欠条、把它们放在抵押文件旁边时，冷酷地笑了，因为他看见了尽头。然而即便那时，他的手也在抖，那古怪的疑虑又悄悄爬了回来。他恼怒地把它甩开，抬起头。
+「有个黑鬼要见您，」他的伙计通报。
 上校踱出去，看见布莱斯·阿尔文在等。
 
 ===Original===
@@ -10105,14 +10109,14 @@ The Colonel sauntered out and found Bles Alwyn waiting.
 “Yes, sir.”
 
 ===Chinese===
-『克雷斯韦尔上校，』他说，『今年学校和佃户们的采购归我管，我自然想把事情办得尽量好。我想过来谈谈，在您铺子里进我们的货。』
-『没问题；你想要什么就拿什么，』克雷斯韦尔上校乐呵呵地说，因为在他看来，这是黑人有脑子的证据。布莱斯亮出他需要的物资清单——种子、肉、玉米面、咖啡、糖等等。上校漫不经心地扫了一眼，便走开了。
-『行。要什么尽管来拿——什么时候都行，』他回头喊。
-『可价钱呢，』阿尔文跟着他。
-『哦，价钱没问题。』
-『当然。可我想要的是，您最低的现钱价的估算。』
-『现钱？』
-『是的，先生。』
+「克雷斯韦尔上校，」他说，「今年学校和佃户们的采购归我管，我自然想把事情办得尽量好。我想过来谈谈，在您铺子里进我们的货。」
+「没问题；你想要什么就拿什么，」克雷斯韦尔上校乐呵呵地说，因为在他看来，这是黑人有脑子的证据。布莱斯亮出他需要的物资清单——种子、肉、玉米面、咖啡、糖等等。上校漫不经心地扫了一眼，便走开了。
+「行。要什么尽管来拿——什么时候都行，」他回头喊。
+「可价钱呢，」阿尔文跟着他。
+「哦，价钱没问题。」
+「当然。可我想要的是，您最低的现钱价的估算。」
+「现钱？」
+「是的，先生。」
 
 ===Original===
 Cresswell thought a while; such a businesslike proposition from Negroes surprised him.
@@ -10123,10 +10127,10 @@ It was nearly a week later before Alwyn approached him again.
 
 ===Chinese===
 克雷斯韦尔想了一会儿；黑人们竟提出这样一笔正经生意，叫他吃惊。
-『好吧，我回头告诉你，』他说。
+「好吧，我回头告诉你，」他说。
 将近一星期后，阿尔文才再找上他。
-『这样，』克雷斯韦尔上校说，『现钱价和赊账价其实没什么差别。我们的货是赊来的，你尽可以沾这个光。我已经算出这些东西大概要多少钱。你最好是存一笔押金在这儿，要用什么就拿。你若存得够多，我让一成，那也就是我全部的利了。』
-『谢谢，』阿尔文说，可他一过账，发现整笔账至少比他预想的大一倍。他不再多话，找个借口便动身进城，而克雷斯韦尔先生则走向了电话。
+「这样，」克雷斯韦尔上校说，「现钱价和赊账价其实没什么差别。我们的货是赊来的，你尽可以沾这个光。我已经算出这些东西大概要多少钱。你最好是存一笔押金在这儿，要用什么就拿。你若存得够多，我让一成，那也就是我全部的利了。」
+「谢谢，」阿尔文说，可他一过账，发现整笔账至少比他预想的大一倍。他不再多话，找个借口便动身进城，而克雷斯韦尔先生则走向了电话。
 
 ===Original===
 In town Alwyn went to all the chief merchants one after another and received to his great surprise practically the same estimate. He could not understand it. He had estimated the current market prices according to the Montgomery paper, yet the prices in Toomsville were fifty to a hundred and fifty percent higher. The merchant to whom he went last, laughed.
@@ -10135,8 +10139,8 @@ In town Alwyn went to all the chief merchants one after another and received to 
 
 ===Chinese===
 在镇上，阿尔文挨家挨户地走访所有大商家，大为惊讶地发现，每家给的报价几乎一模一样。他闹不明白。他本是按蒙哥马利报纸上的行情估的价，可图姆斯维尔的价高出五成到一倍半。他最后去的那家商人笑了。
-『你不知道吗？我们不会插手克雷斯韦尔上校的佃户。』他点破了商人们的立场，阿尔文恍然大悟。他回家告诉佐拉，她听着，并不惊讶。
-『言归正传，』她利落地说。『史密斯小姐，』她转向那位教师，『正如我跟您说的，镇上的人联手对付我们，我们必须去蒙哥马利进货。我料定会有这一天，可我想给克雷斯韦尔上校每一个机会。布莱斯这就动身去蒙哥马利——』
+「你不知道吗？我们不会插手克雷斯韦尔上校的佃户。」他点破了商人们的立场，阿尔文恍然大悟。他回家告诉佐拉，她听着，并不惊讶。
+「言归正传，」她利落地说。「史密斯小姐，」她转向那位教师，「正如我跟您说的，镇上的人联手对付我们，我们必须去蒙哥马利进货。我料定会有这一天，可我想给克雷斯韦尔上校每一个机会。布莱斯这就动身去蒙哥马利——」
 
 ===Original===
 Alwyn looked up. “Does he?” he asked, smiling.
@@ -10147,11 +10151,11 @@ Alwyn looked up. “Does he?” he asked, smiling.
 In less than a week the storehouse was full, and tenants were at work. The twenty acres of cleared swamp land, attended to by the voluntary labor of all the tenants, was soon bearing a magnificent crop. Colonel Cresswell inspected all the crops daily with a proprietary air that would have been natural had these folk been simply tenants, and as such he persisted in regarding them.
 
 ===Chinese===
-阿尔文抬起头。『是吗？』他笑着问。
-『是的，』佐拉也笑着说。『不能再耽搁了。』
-『可今晚图姆斯维尔没火车。』
-『可早上巴顿有一班，而巴顿只有二十英里远。』
-『那可是很长一段路。』阿尔文默默想了一会儿。然后他站起来。『我去了，』他说。『再见。』
+阿尔文抬起头。「是吗？」他笑着问。
+「是的，」佐拉也笑着说。「不能再耽搁了。」
+「可今晚图姆斯维尔没火车。」
+「可早上巴顿有一班，而巴顿只有二十英里远。」
+「那可是很长一段路。」阿尔文默默想了一会儿。然后他站起来。「我去了，」他说。「再见。」
 不到一星期，仓库满了，佃户们下了地。那二十英亩清出来的沼泽地，靠所有佃户的义务劳作照料，很快长起了喜人的庄稼。克雷斯韦尔上校每天以一种主人的派头巡视所有庄稼——倘若这些人只是寻常佃户，这派头倒也自然，而他也就执意把他们当作寻常佃户看待。
 
 ===Original===
@@ -10159,8 +10163,8 @@ The cotton now growing was perhaps not so uniformly fine as the first acre of Si
 “At least a bale to the acre,” Alwyn estimated, and the Colonel mentally determined to take two-thirds of the crop. After that he decided that he would evict Zora immediately; since sufficient land was cleared already for his purposes and moreover, he had seen with consternation a herd of cattle grazing in one field on some early green stuff, and heard a drove of hogs in the swamp. Such an example before the tenants of the Black Belt would be fatal. He must wait a few weeks for them to pick the cotton﻿—then, the end. He was fighting the battle of his color and caste.
 
 ===Chinese===
-眼下长着的棉花，也许不如头一亩银色羊毛那样齐整地好，却长得格外高、格外密。
-『至少一英亩一包，』阿尔文估。上校心里盘算着要拿走三分之二的收成。之后，他决定立刻把佐拉赶走；因为为他所需，开出来的地已经够了，再者，他骇然看见一群牛在一片地里啃早青，又听见沼泽里有一群猪。这样的榜样摆在黑土地带的佃户面前，将是致命的。他得等几个礼拜，等他们把棉花摘了——然后，就是尽头。他在为他这一肤色、这一等级而战。
+眼下长着的棉花，也许不如头一英亩银色羊毛那样齐整地好，却长得格外高、格外密。
+「至少一英亩一包，」阿尔文估。上校心里盘算着要拿走三分之二的收成。之后，他决定立刻把佐拉赶走；因为为他所需，开出来的地已经够了，再者，他骇然看见一群牛在一片地里啃早青，又听见沼泽里有一群猪。这样的榜样摆在黑土地带的佃户面前，将是致命的。他得等几个礼拜，等他们把棉花摘了——然后，就是尽头。他在为他这一肤色、这一等级而战。
 
 ===Original===
 The children sang merrily in the brown-white field. The wide baskets, poised aloft, foamed on the erect and swaying bodies of the dark carriers. The crop throughout the land was short that year, for prices had ruled low last season in accordance with the policy of the Combine. This year they started high again. Would they fall? Many thought so and hastened to sell.
@@ -10172,9 +10176,9 @@ Zora laughed at him frankly.
 ===Chinese===
 孩子们在棕白色的田里欢快地唱着歌。宽大的篓子高高顶在头上，在那些黑色搬运工笔挺摇曳的身子上泡沫般堆涌。那年全境收成都不好，因为上一季联合体压低价钱的策略。今年又开了高价。会跌吗？许多人这么想，急着脱手。
 佐拉和阿尔文收齐了佃户们的棉花，在克雷斯韦尔家的轧花机里轧了，运进镇上，存进了农民同盟的仓库。
-『现在，』阿尔文说，『趁价高，最好卖了。』
+「现在，」阿尔文说，「趁价高，最好卖了。」
 佐拉坦率地笑他。
-『不能卖，』她说。『你不知道吗？棉花一进仓库，克雷斯韦尔上校就会扣押它抵租？』
+「不能卖，」她说。「你不知道吗？棉花一进仓库，克雷斯韦尔上校就会扣押它抵租？」
 
 ===Original===
 “But it’s ours.”
@@ -10184,11 +10188,11 @@ Alwyn fumed.
 “Yes, but you must remember that no man like Colonel Cresswell regards a business bargain with a colored man as binding. No white man under ordinary circumstances will help enforce such a bargain against prevailing public opinion.”
 
 ===Chinese===
-『可它是我们的。』
-『没有什么是我们的。黑人通常没有白人债主同意，卖不了自己的庄稼。』
+「可它是我们的。」
+「没有什么是我们的。黑人通常没有白人债主同意，卖不了自己的庄稼。」
 阿尔文直冒火。
-『最好的办法，』他声言，『就是去蒙哥马利，请一个一流的律师，把这事打到底。地在法律上是我们的，他对我们的棉花没有权利。』
-『是的，可你得记住，像克雷斯韦尔上校这样的人，不认为跟有色人做的买卖有约束力。在通常情形下，没有哪个白人会帮着去执行这样一桩违背主流民意的买卖。』
+「最好的办法，」他声言，「就是去蒙哥马利，请一个一流的律师，把这事打到底。地在法律上是我们的，他对我们的棉花没有权利。」
+「是的，可你得记住，像克雷斯韦尔上校这样的人，不认为跟有色人做的买卖有约束力。在通常情形下，没有哪个白人会帮着去执行这样一桩违背主流民意的买卖。」
 
 ===Original===
 “But if we cannot trust to the justice of the case, and if you knew we couldn’t, why did you try?”
@@ -10201,14 +10205,14 @@ Alwyn fumed.
 “The sympathy of the court and the bystanders.”
 
 ===Chinese===
-『可要是我们不能指望这案子的公道，而你也知道不能，那你为什么还要试？』
-『因为我非试不可；再者，眼下的情形并不全然寻常：如今图姆斯维尔掌权的，不是本县的地主，而是穷白人。法官和警长都是厂工选上去的，他们恨克雷斯韦尔和泰勒。还有一个年轻的律师，想夺哈里·克雷斯韦尔的国会席位；他懂的法律恐怕不多，可这桩案子他不懂的地方，我想我懂。我去请教他，然后——我打算自己来主理这桩案子，』佐拉平静地下了结论。
-『没律师！』布莱斯·阿尔文瞪着眼，难掩惊讶。
-『庭上没律师。』
-『佐拉！那太蠢了！』
-『是吗？咱们想想。这一年来，我一直在研读这案子的法律，』她指着她的法律书；『我懂这些法律，也懂大多数判例。再者，作为一个黑人女子，与地主们打一场无望的官司，我会赢得一样目前还缺的东西。』
-『缺什么？』
-『法庭和旁听者的同情。』
+「可要是我们不能指望这案子的公道，而你也知道不能，那你为什么还要试？」
+「因为我非试不可；再者，眼下的情形并不全然寻常：如今图姆斯维尔掌权的，不是本县的地主，而是穷白人。法官和警长都是厂工选上去的，他们恨克雷斯韦尔和泰勒。还有一个年轻的律师，想夺哈里·克雷斯韦尔的国会席位；他懂的法律恐怕不多，可这桩案子他不懂的地方，我想我懂。我去请教他，然后——我打算自己来主理这桩案子，」佐拉平静地下了结论。
+「没律师！」布莱斯·阿尔文瞪着眼，难掩惊讶。
+「庭上没律师。」
+「佐拉！那太蠢了！」
+「是吗？咱们想想。这一年来，我一直在研读这案子的法律，」她指着她的法律书；「我懂这些法律，也懂大多数判例。再者，作为一个黑人女子，与地主们打一场无望的官司，我会赢得一样目前还缺的东西。」
+「缺什么？」
+「法庭和旁听者的同情。」
 
 ===Original===
 “Pshaw! From these Southerners?”
@@ -10220,13 +10224,13 @@ His eyes fell before the shadow of a deeper rebuke. He arose heavily.
 “Very well,” he acquiesced as he passed slowly out.
 
 ===Chinese===
-『呸！从这些南方人那里？』
-『是的，从他们那里。这些人非常有人情味，尤其是那些劳工。他们的偏见够残酷，可他们的盔甲也有缝隙。他们看惯了我们不是吓破了胆、就是瞎发火，那时候他们懂得怎么对付我们，可别的时候，他们除了以人情相待，也很难做到别的。』
-『可是，佐拉，你想想法庭上的接触、那份屈辱、那些粗话——』
+「呸！从这些南方人那里？」
+「是的，从他们那里。这些人非常有人情味，尤其是那些劳工。他们的偏见够残酷，可他们的盔甲也有缝隙。他们看惯了我们不是吓破了胆、就是瞎发火，那时候他们懂得怎么对付我们，可别的时候，他们除了以人情相待，也很难做到别的。」
+「可是，佐拉，你想想法庭上的接触、那份屈辱、那些粗话——」
 佐拉抬起手，轻轻触了触他的手臂。她望着他说：
-『泥巴伤不了人多少。这是我的本分。让我去做。』
+「泥巴伤不了人多少。这是我的本分。让我去做。」
 在一重更深责备的阴影前，他垂下了眼。他沉重地站起来。
-『好吧，』他慢慢走出去时，应承道。
+「好吧，」他慢慢走出去时，应承道。
 
 ===Original===
 The young lawyer started to refuse to touch the case until he saw﻿—or did Zora adroitly make him see?﻿—a chance for eventual political capital. They went over the matter carefully, and the lawyer acquired a respect for the young woman’s knowledge.
@@ -10245,18 +10249,18 @@ He inquired carefully into the case and examined the papers. Then he said:
 
 ===Chinese===
 那位年轻律师起初不肯接这案子，直到他看见——或者是佐拉巧妙地让他看见？——日后的一点政治资本。他们仔细地把事情过了一遍，律师对这年轻女子的学识生出几分敬意。
-『头一步，』他说，『对那批棉花申请一道禁令——然后上庭。』为确保万无一失，他悄悄去见了法官。
+「头一步，」他说，「对那批棉花申请一道禁令——然后上庭。」为确保万无一失，他悄悄去见了法官。
 第二天，克雷斯韦尔上校怒气冲冲地大步闯进他律师的办公室。
-『你瞧，』他雷鸣般地吼，把禁令通知递给律师。
-『去找法官，』律师开口，随即又想起来——这些天他常不得不想起——如今法官是谁。
+「你瞧，」他雷鸣般地吼，把禁令通知递给律师。
+「去找法官，」律师开口，随即又想起来——这些天他常不得不想起——如今法官是谁。
 他仔细问了案情、审查了文件。然后他说：
-『克雷斯韦尔上校，这份买卖合同是谁起草的？』
-『那个黑人丫头。』
-『不可能！』
-『确实是她——当着我的面写的。』
-『嗯，写得很漂亮。』
-『你是说它在法律上站得住？』
-『当然站得住。要推翻它只有一个法子，就是声称你方面存在误解。』
+「克雷斯韦尔上校，这份买卖合同是谁起草的？」
+「那个黑人丫头。」
+「不可能！」
+「确实是她——当着我的面写的。」
+「嗯，写得很漂亮。」
+「你是说它在法律上站得住？」
+「当然站得住。要推翻它只有一个法子，就是声称你方面存在误解。」
 
 ===Original===
 Cresswell winced. It was not pleasant to go into open court and acknowledge himself overreached by a Negro; but several thousand dollars in cotton and land were at stake.
@@ -10270,12 +10274,12 @@ Within a week the case was called, and they filed into the courtroom. Cresswell�
 
 ===Chinese===
 克雷斯韦尔缩了一下。在公开法庭上承认自己被一个黑人占了上风，并不愉快；但几千块钱的棉花和地都系于此。
-『去办吧，』他同意。
-『泰勒当然靠得住吧？』律师补了一句。
-『当然，』克雷斯韦尔答。『可为什么要拖？』
-『你瞧，她用禁令把你的棉花扣住了。』
-『我不懂她怎么做到的。』
-『容易得很：这位法官，就是你在上次初选里反对的那个穷白人。』
+「去办吧，」他同意。
+「泰勒当然靠得住吧？」律师补了一句。
+「当然，」克雷斯韦尔答。「可为什么要拖？」
+「你瞧，她用禁令把你的棉花扣住了。」
+「我不懂她怎么做到的。」
+「容易得很：这位法官，就是你在上次初选里反对的那个穷白人。」
 不出一星期，案子开庭，他们鱼贯走进法庭。克雷斯韦尔的律师只看见这个黑人女子——没有别的律师、也没有任何律师的影子出现来替她代理。法庭很快挤满了一群懒洋洋的、嚼着烟叶的白人男子。几个黑人在一个角落里低语。肮脏的炉子里松木烧得通红，法官坐在桌前。
 
 ===Original===
@@ -10287,11 +10291,11 @@ There came a silence in the court. Her voice was low, and the men leaned forward
 Cresswell’s lawyer smiled and leaned back. It was going to be easier than he supposed. Evidently the woman believed she had no case, and was weakening.
 
 ===Chinese===
-『你的律师呢？』他尖锐地问佐拉。
-『我没有律师，』佐拉起身答。
+「你的律师呢？」他尖锐地问佐拉。
+「我没有律师，」佐拉起身答。
 法庭里一片静默。她的嗓音低，人们都倾身去听。法官觉得自己非得格外粗声粗气不可。
-『请个律师，』他命令。
-『阁下，我的案子很简单，蒙阁下恩准，我想自己主理。我请不起律师，也觉得不必。』
+「请个律师，」他命令。
+「阁下，我的案子很简单，蒙阁下恩准，我想自己主理。我请不起律师，也觉得不必。」
 克雷斯韦尔的律师微微一笑，往后一靠。这比他想的还要容易。显然，这女人自知理亏，正在泄气。
 
 ===Original===
@@ -10304,17 +10308,17 @@ Just then John Taylor came into the court, and Cresswell beckoned to him.
 
 ===Chinese===
 审讯进行下去，佐拉陈述了她的主张。她讲了她母亲和祖母在克雷斯韦尔家服役了多少代，并出示了她交租的收据。
-『一位朋友寄给我一笔钱。我去找克雷斯韦尔先生，请他卖给我两百英亩地。他同意了，并当着他女婿的面签了这份合同。』
+「一位朋友寄给我一笔钱。我去找克雷斯韦尔先生，请他卖给我两百英亩地。他同意了，并当着他女婿的面签了这份合同。」
 就在这时，约翰·泰勒走进法庭，克雷斯韦尔朝他招手。
-『约翰，我要你帮我个忙。』
-『行，』泰勒悄声道。『我能做什么？』
-『发誓说克雷斯韦尔签字时不是那个意思，』律师飞快地说，一边起身准备向法庭陈述。
+「约翰，我要你帮我个忙。」
+「行，」泰勒悄声道。「我能做什么？」
+「发誓说克雷斯韦尔签字时不是那个意思，」律师飞快地说，一边起身准备向法庭陈述。
 
 ===Original===
 Taylor looked at the paper blankly and then at Cresswell and some inkling of the irreconcilable difference in the two natures leapt in both their hearts. Cresswell might gamble and drink and lie “like a gentleman,” but he would never willingly cheat or take advantage of a white man’s financial necessities. Taylor, on the other hand, had a horror of a lie, never drank nor played games of chance, but his whole life was speculation and in the business game he was utterly ruthless and respected no one. Such men could never thoroughly understand each other. To Cresswell a man who had cheated the whole South out of millions by a series of misrepresentations ought to regard this little falsehood as nothing.
 
 ===Chinese===
-泰勒茫然地看着那张纸，又看了看克雷斯韦尔，两人心里同时一闪，意识到彼此天性间那不可调和的鸿沟。克雷斯韦尔也许会『像个绅士那样』赌钱、喝酒、撒谎，但他绝不会蓄意欺骗、或趁白人手紧时占便宜。泰勒则相反，他对谎言深恶痛绝，从不喝酒、从不赌博，可他整个生命就是投机，而在生意这场游戏里他冷酷无情、谁也不放在眼里。这样的人永远无法彻底相互理解。在克雷斯韦尔看来，一个靠一连串欺诈骗走整个南方几百万的人，本该把这小小的谎话当作无物。
+泰勒茫然地看着那张纸，又看了看克雷斯韦尔，两人心里同时一闪，意识到彼此天性间那不可调和的鸿沟。克雷斯韦尔也许会「像个绅士那样」赌钱、喝酒、撒谎，但他绝不会蓄意欺骗、或趁白人手紧时占便宜。泰勒则相反，他对谎言深恶痛绝，从不喝酒、从不赌博，可他整个生命就是投机，而在生意这场游戏里他冷酷无情、谁也不放在眼里。这样的人永远无法彻底相互理解。在克雷斯韦尔看来，一个靠一连串欺诈骗走整个南方几百万的人，本该把这小小的谎话当作无物。
 
 ===Original===
 Meantime Colonel Cresswell’s lawyer was on his feet, and he adopted his most irritating and contemptuous manner.
@@ -10332,17 +10336,17 @@ Taylor hesitated.
 
 ===Chinese===
 与此同时，克雷斯韦尔上校的律师已站了起来，他拿出了最叫人窝火、最轻蔑的做派。
-『这个黑鬼丫头写了些鬼画符的东西，克雷斯韦尔上校为了打发她才签了字。我们不打算质疑这格式的合法性——那无关紧要。要点是，克雷斯韦尔先生从来没有这个意思——做梦也没想过——把家门前的地卖给这丫头。他是要租给她地、签一张预付租金的收据。我不想用一通长篇大论来劳烦阁下证明这一点，只传唤一位诸位熟知的证人——图姆斯维尔纱厂的约翰·泰勒先生。』
+「这个黑鬼丫头写了些鬼画符的东西，克雷斯韦尔上校为了打发她才签了字。我们不打算质疑这格式的合法性——那无关紧要。要点是，克雷斯韦尔先生从来没有这个意思——做梦也没想过——把家门前的地卖给这丫头。他是要租给她地、签一张预付租金的收据。我不想用一通长篇大论来劳烦阁下证明这一点，只传唤一位诸位熟知的证人——图姆斯维尔纱厂的约翰·泰勒先生。」
 泰勒望向门口，然后慢慢走上证人席。
-『泰勒先生，』律师漫不经心地说，『这笔交易在场吗？』
-『在。』
-『您看见克雷斯韦尔上校签这张纸了吗？』
-『看见了。』
-『那么，就您所知，他是有意签这样一张纸的吗？』
-『我不知道他的用意。』
-『他说过他有意签这样一份合同吗？』
+「泰勒先生，」律师漫不经心地说，「这笔交易在场吗？」
+「在。」
+「您看见克雷斯韦尔上校签这张纸了吗？」
+「看见了。」
+「那么，就您所知，他是有意签这样一张纸的吗？」
+「我不知道他的用意。」
+「他说过他有意签这样一份合同吗？」
 泰勒犹豫了。
-『说过，』他终于答。克雷斯韦尔上校惊讶地抬起头，律师的眼镜也掉了。
+「说过，」他终于答。克雷斯韦尔上校惊讶地抬起头，律师的眼镜也掉了。
 
 ===Original===
 “I﻿—I don’t think you perhaps understood me, Mr. Taylor,” he gasped. “I﻿—er﻿—meant to ask if Colonel Cresswell, in signing this paper, meant to sign a contract to sell this wench two hundred acres of land?”
@@ -10353,12 +10357,12 @@ The Judge rapped for order and fidgeted in his seat. There was some confusion an
 “The defendant is ordered to deliver this cotton to Zora Cresswell,” he directed.
 
 ===Chinese===
-『我——我想您也许没听懂我的意思，泰勒先生，』他倒吸一口气。『我——呃——是想问，克雷斯韦尔上校签这张纸时，是不是有意签一份把这丫头两百英亩地卖掉的合同？』
-『他说他是的，』泰勒重申。『虽然我应当补充一句，他当时并不认为这丫头付得起钱。要是他认为她付得起，我想他就不会签这张纸了。』
+「我——我想您也许没听懂我的意思，泰勒先生，」他倒吸一口气。「我——呃——是想问，克雷斯韦尔上校签这张纸时，是不是有意签一份把两百英亩地卖给这丫头的合同？」
+「他说他是的，」泰勒重申。「虽然我应当补充一句，他当时并不认为这丫头付得起钱。要是他认为她付得起，我想他就不会签这张纸了。」
 克雷斯韦尔上校先涨红了脸，又白了脸，当着整个法庭倾身向前，吼道：
-『你这该死的无赖！』
+「你这该死的无赖！」
 法官敲槌维持秩序，在座位上不安地动来动去。法庭里有些骚动和窃笑。终于法官鼓起勇气：
-『被告被令将这批棉花交付给佐拉·克雷斯韦尔，』他裁示。
+「被告被令将这批棉花交付给佐拉·克雷斯韦尔，」他裁示。
 
 ===Original===
 The raging of Colonel Cresswell’s anger now turned against John Taylor as well as the Negroes. Wind of the estrangement flew over town quickly. The poor whites saw a chance to win Taylor’s influence and the sheriff approached him cautiously. Taylor paid him slight courtesy. He was irritated with this devilish Negro problem; he was making money; his wife and babies were enjoying life, and here was this fool trial to upset matters. But the sheriff talked.
@@ -10371,12 +10375,12 @@ The raging of Colonel Cresswell’s anger now turned against John Taylor as well
 
 ===Chinese===
 克雷斯韦尔上校的怒火，如今既烧向黑人、也烧向约翰·泰勒。两人失和的风声很快传遍全镇。穷白人们看见了拉拢泰勒影响力的机会，警长小心翼翼地接近他。泰勒对他不怎么客气。他被这该死的黑人问题弄得心烦；他在赚钱；妻儿正享受生活，偏偏这场蠢官司来搅局。可警长还是说下去。
-『我怕的是，』他说，『克雷斯韦尔和他那一伙会拿黑鬼来对付我们。』
-『怎么讲？』
-『让他们投票。』
-『可他们得识字才行。』
-『那当然！』
-『那么，』泰勒说，『这也许是件好事。』
+「我怕的是，」他说，「克雷斯韦尔和他那一伙会拿黑鬼来对付我们。」
+「怎么讲？」
+「让他们投票。」
+「可他们得识字才行。」
+「那当然！」
+「那么，」泰勒说，「这也许是件好事。」
 
 ===Original===
 Colton eyed him suspiciously.
@@ -10388,10 +10392,10 @@ The sheriff was angry and mistrustful. He believed he had discovered a deep-laid
 
 ===Chinese===
 科尔顿狐疑地打量他。
-『你会让黑鬼投票？』
-『这个，会啊，只要他有脑子。』
-『没有哪个黑鬼有脑子。』
-『哦，去你的！』泰勒脱口而出，走开了。
+「你会让黑鬼投票？」
+「这个，会啊，只要他有脑子。」
+「没有哪个黑鬼有脑子。」
+「哦，去你的！」泰勒脱口而出，走开了。
 警长又气又疑。他相信自己识破了贵族们的一个深谋：先培植黑白友好，再用黑人选票压垮白人。在科尔顿看来，这样的做法危险、怪诞、不自然；必须不惜一切代价阻止。他开始在朋友间散布风声。开了一两次会，种族偏见的火焰被有意地扇动着。
 
 ===Original===
@@ -10403,8 +10407,8 @@ Colonel Cresswell made a sudden resolve. He sent for the sheriff and received hi
 ===Chinese===
 小镇和乡间的气氛迅速开始变化。从前那一点点友谊与谅解的萌芽，如今很快消散。镇上的星期六，不再属于一群快快活活、大大咧咧的黑人农民，黑人们发现自己被挤到了排水沟边，而丑陋的争吵此起彼伏，伴随着黑人迅速被捕。
 克雷斯韦尔上校做了一个突兀的决定。他派人去请警长，在橡树庄以最体面的排场接待他，用好菜填饱他、用好酒暖热他。
-『科尔顿，』他问，『你把你的白人孩子送进黑人学校了吗？』
-『什么！』科尔顿大叫。
+「科尔顿，」他问，「你把你的白人孩子送进黑人学校了吗？」
+「什么！」科尔顿大叫。
 
 ===Original===
 The Colonel laughed, frankly telling Colton John Taylor’s philosophy on the race problem﻿—his willingness to let Negroes vote; his threat to let blacks and whites work together; his contempt for the officials elected by the people.
@@ -10412,7 +10416,7 @@ The Colonel laughed, frankly telling Colton John Taylor’s philosophy on the ra
 
 ===Chinese===
 上校笑了，坦白地把约翰·泰勒那一套种族问题的哲学告诉科尔顿——他乐意让黑人投票；他威胁要让黑人和白人一起做工；他瞧不起人民选出来的官员。
-『坦白说，科尔顿，』他总结道，『我信贵族政治。我无法认为，用未经考验的新血液取代旧贵族是对头、是明智的。』随即一阵爆发——『可是，老天在上，先生！我是个白人，我把世间最低贱的白人，置于人们所能想到的最高贵的黑佬之上。这个扬基佬泰勒，是个黑鬼同情者。他在暗中怂恿他们、帮助他们。你亲眼看见他对我做了什么，我及时警告你。』
+「坦白说，科尔顿，」他总结道，「我信贵族政治。我无法认为，用未经考验的新血液取代旧贵族是对头、是明智的。」随即一阵爆发——「可是，老天在上，先生！我是个白人，我把世间最低贱的白人，置于人们所能想到的最高贵的黑佬之上。这个扬基佬泰勒，是个黑鬼同情者。他在暗中怂恿他们、帮助他们。你亲眼看见他对我做了什么，我及时警告你。」
 
 ===Original===
 Colton’s glass dropped.
@@ -10423,10 +10427,10 @@ Colton stretched out his massive hand. “Put it there, sir,” said he; “I mi
 
 ===Chinese===
 科尔顿的杯子掉了。
-『我还以为是你，在收拢黑鬼来对付我们呢，』他叫。
-上校红了脸。『我承认，我不把所有白人都算作与我平等，』他庄重地回，『可我分得清白人和黑鬼的区别。』
-科尔顿伸出他那只粗大的手。『握个手，先生，』他说；『我错看您了，克雷斯韦尔上校。我是个南方人，我敬重您所代表的老贵族。我要跟您联手，压垮这个扬基佬，让黑鬼们各归其位。他们在这附近越来越放肆了；他们需要个教训，老天！他们会得一个忘不了的教训。』
-『好了，听我说，科尔顿——别莽撞，』上校警告地嘱咐他。『别惹不必要的乱子；可是——嗯，事情总得变一变。』
+「我还以为是你，在收拢黑鬼来对付我们呢，」他叫。
+上校红了脸。「我承认，我不把所有白人都算作与我平等，」他庄重地回，「可我分得清白人和黑鬼的区别。」
+科尔顿伸出他那只粗大的手。「握个手，先生，」他说；「我错看您了，克雷斯韦尔上校。我是个南方人，我敬重您所代表的老贵族。我要跟您联手，压垮这个扬基佬，让黑鬼们各归其位。他们在这附近越来越放肆了；他们需要个教训，老天！他们会得一个忘不了的教训。」
+「好了，听我说，科尔顿——别莽撞，」上校警告地嘱咐他。「别惹不必要的乱子；可是——嗯，事情总得变一变。」
 
 ===Original===
 Colton rose and shook his head.
@@ -10434,7 +10438,7 @@ Colton rose and shook his head.
 
 ===Chinese===
 科尔顿站起身，摇了摇头。
-『黑鬼们需要个教训，』他嘟囔着，步履不稳地向主人告辞。克雷斯韦尔看着他骑马离去，心里很不自在，那种疑虑之感又一次在他心里翻动。他在对自家黑人——世世代代在他和他父辈身边生活了将近三百年的自家黑人——释放出怎样的新力量？他看见警长魁梧的身影，像一道邪灵，在路的高坡上隐现片刻，便沉入夜色。他慢慢转身，回到他那冷清的宅子，进门时，在那阴森的门廊里打了个寒颤。
+「黑鬼们需要个教训，」他嘟囔着，步履不稳地向主人告辞。克雷斯韦尔看着他骑马离去，心里很不自在，那种疑虑之感又一次在他心里翻动。他在对自家黑人——世世代代在他和他父辈身边生活了将近三百年的自家黑人——释放出怎样的新力量？他看见警长魁梧的身影，像一道邪灵，在路的高坡上隐现片刻，便沉入夜色。他慢慢转身，回到他那冷清的宅子，进门时，在那阴森的门廊里打了个寒颤。
 
 ## XXXVII The Mob / XXXVII 暴民
 
@@ -10471,7 +10475,7 @@ Zora was troubled when the child came. She knew the suspicious temper of the tow
 
 ===Chinese===
 他决心不让这种恶感闹得太过，因此当一个小女孩出了尤其凄惨的事故时，他表现出超过往常的关切，主动提出要照料她。那位年轻的新医生推荐了佐拉的小医院，说那是附近唯一能让这孩子有康复机会的地方。
-『把她送过去，』泰勒当即吩咐。
+「把她送过去，」泰勒当即吩咐。
 孩子送来时，佐拉心里不安。她深知镇上白人多疑的脾气。就在第二天，泰勒又送来了第二个病例，一个早先受了伤、却迟迟不见好的孩子。
 
 ===Original===
@@ -10488,7 +10492,7 @@ Zora came quickly to the school and asked for Alwyn. He was in the barn and she 
 ===Chinese===
 灾难来得突然。警长骑马经过，皱着眉、正搜捕哪个可怜的黑人逃奴，这时他看见黑人学校里有白人孩子，还有他认得是厂工的白人女子在旁观看。他气得脸发黑；一转身，纵马奔回镇上。几小时后，那位年轻医生匆匆乘马车赶来，把那几个女子和孩子接回镇上。他低声对佐拉说了句什么，皱着眉，驾车走了。
 佐拉快步赶到学校，找阿尔文。他在谷仓里，她急忙赶过去。
-『布莱斯，』她平静地说，『有消息说，图姆斯维尔的暴民今夜要来烧学校。』
+「布莱斯，」她平静地说，「有消息说，图姆斯维尔的暴民今夜要来烧学校。」
 
 ===Original===
 Bles stood motionless.
@@ -10501,12 +10505,12 @@ A moment they regarded each other. She saw the love in his eyes, and he saw risi
 
 ===Chinese===
 布莱斯一动不动地站着。
-『我一直担心这个。警长这些日子一直在煽动镇上最坏的那拨人，而今晚厂里发工钱。』
-『那么，』她平静地说，『我们得做准备。』
+「我一直担心这个。警长这些日子一直在煽动镇上最坏的那拨人，而今晚厂里发工钱。」
+「那么，」她平静地说，「我们得做准备。」
 他看着她，满脸敬佩的光彩。
-『你这奇女子！』他轻声叫。
+「你这奇女子！」他轻声叫。
 他们对视了片刻。她看见他眼里的爱，而他看见她眼里升起某种东西，令他的心猛跳了一下。但她很快转过身。
-『你得赶快，布莱斯；人命关天。』转眼间，他便策马冲出谷仓，骑的是那匹黑马母马。
+「你得赶快，布莱斯；人命关天。」转眼间，他便策马冲出谷仓，骑的是那匹黑母马。
 
 ===Original===
 Along the pike he flew and up the plantation roads. Across broad fields and back again, over to the Barton pike and along the swamp. At every cabin he whispered a word, and left behind him grey faces and whispering children.
@@ -10522,7 +10526,7 @@ He threw back his head and clenched his hands. His soul groaned within him. “H
 
 ===Chinese===
 阿尔文在外面站了一会儿，回头望去。世界一片宁静。他听得见鸟的啼鸣、微风在投下阴影的橡树间的呜咽。天空闪着一种暗淡的、发紫的蓝，暮色的寂静笼罩万物，仿佛上帝并不在乎。
-他仰起头，攥紧双拳。他的灵魂在体内呻吟。『天父，人可曾有过被置于这般境地的吗？』战斗？老天！要是能战斗就好了！要是能放开那些原始的激情就好了——它们正在那边那些被困的、绝望的黑人眼中跳跃、聚拢、燃烧。
+他仰起头，攥紧双拳。他的灵魂在体内呻吟。「天父，人可曾有过被置于这般境地的吗？」战斗？老天！要是能战斗就好了！要是能放开那些原始的激情就好了——它们正在那边那些被困的、绝望的黑人眼中跳跃、聚拢、燃烧。
 
 ===Original===
 But his hands were tied﻿—manacled. One desperate struggle, a whirl of blood, and the whole world would rise to crush him and his people. The white operator in yonder town had but to flash the news, “Negroes killing whites,” to bring all the country, all the State, all the nation, to red vengeance. It mattered not what the provocation, what the desperate cause.
@@ -10531,10 +10535,10 @@ The door suddenly opened behind him and he wheeled around.
 “Bles,” she answered softly, and they went silently in to their people.
 
 ===Chinese===
-可他的手是被缚住的——上了镣铐。一次拼死的挣扎、一片血的旋涡，整个世界便会起来碾碎他和他的人。镇上那个白人接线员，只需拍出一则电讯：『黑人在杀白人』，便能引来举国、全州、全国的血色复仇。无论挑衅是什么、无论那绝望的缘由是什么，都无关紧要。
+可他的手是被缚住的——上了镣铐。一次拼死的挣扎、一片血的旋涡，整个世界便会起来碾碎他和他的人。镇上那个白人接线员，只需拍出一则电讯：「黑人在杀白人」，便能引来举国、全州、全国的血色复仇。无论挑衅是什么、无论那绝望的缘由是什么，都无关紧要。
 他身后的门忽然开了，他猛地转身。
-『佐拉！』他低语。
-『布莱斯，』她轻声答，他们默默地走进去，回到他们的人中间。
+「佐拉！」他低语。
+「布莱斯，」她轻声答，他们默默地走进去，回到他们的人中间。
 
 ===Original===
 All at once, from floor to roof, the whole schoolhouse was lighted up, save a dark window here and there. Then someone slipped out into the darkness and soon watch-fire after watch-fire flickered and flamed in the night, and then burned vividly, sending up sparks and black smoke. Thus ringed with flaming silence, the school lay at the edge of the great, black swamp and waited. Owls hooted in the forest. Afar the shriek of the Montgomery train was heard across the night, mingling with the wail of a wakeful babe; and then redoubled silence.
@@ -10548,7 +10552,7 @@ The men became restless, and Johnson began to edge away toward the lower hall. A
 
 ===Chinese===
 男人们坐立不安，约翰逊开始朝下面的厅挪动，想溜。阿尔文正盯着他，这时一阵隐约的声响随东风传来——一阵低低的、隆隆的嘤嗡。它消逝了，又升起；接着一声远处的枪响，唤醒了回声。
-『他们来了！』他喊。他退到一扇前窗的阴影里，等着。那嘤嗡慢慢地、断断续续地高涨，直到能辨出是叫喊、咒骂和歌唱，夹杂着手枪的砰砰声。远处升起一道火焰，像是一间燃烧的小屋，一阵更狂、更响的嚎叫迎接了它。
+「他们来了！」他喊。他退到一扇前窗的阴影里，等着。那嘤嗡慢慢地、断断续续地高涨，直到能辨出是叫喊、咒骂和歌唱，夹杂着手枪的砰砰声。远处升起一道火焰，像是一间燃烧的小屋，一阵更狂、更响的嚎叫迎接了它。
 
 ===Original===
 Now the tramp of footsteps could be heard, and clearer and thicker the grating and booming of voices, until suddenly, far up the pike, a black moving mass, with glitter and shout, swept into view. They came headlong, guided by pine-torches, which threw their white and haggard faces into wild distortion. Then as bonfire after bonfire met their gaze, they moved slowly and more slowly, and at last sent a volley of bullets at the fires. One bullet flew high and sang through a lighted window. Without a word, Uncle Isaac sank upon the floor and lay still.
@@ -10571,14 +10575,14 @@ Strained whispers arose.
 ===Chinese===
 随之是沉默、又起的嘤嗡，和高声争执的嗓音。随即那团人群分成两翼，缓缓地包围了那道火篱；起初吵吵嚷嚷、信心十足，随后越走越慢、越走越静、越走越小心，因为那火焰的沉默，开始在他们发热的神经上起了作用。
 紧绷的低语升起。
-『当心！』
-『上啊，妈的！』
-『那堆火边上有人。』
-『不，没有。』
-『瞧那灌木丛在动。』
+「当心！」
+「上啊，妈的！」
+「那堆火边上有人。」
+「不，没有。」
+「瞧那灌木丛在动。」
 *砰！砰！砰！*
-『谁？』
-『是我。』
+「谁？」
+「是我。」
 
 ===Original===
 “Let’s rush through and fire the house.”
@@ -10590,12 +10594,12 @@ Strained whispers arose.
 Stealthy steps were approaching, a glint of steel flashed behind the fire lights. Each band mistook the other for the armed Negroes, and the leaders yelled in vain; human power can not stay the dashing torrent of fear-inspired human panic.
 
 ===Chinese===
-『咱们冲过去，把房子点了。』
-『把一帮黑鬼留在后头，把你们的灯都打灭？我才不干。』
-『你他妈打算怎么办？』
-『我还不知道。』
-『我恨不得看见个黑鬼。』
-『*听！*』
+「咱们冲过去，把房子点了。」
+「把一帮黑鬼留在后头，把你们的灯都打灭？我才不干。」
+「你他妈打算怎么办？」
+「我还不知道。」
+「我恨不得看见个黑鬼。」
+「*听！*」
 蹑手蹑脚的脚步正在逼近，一道钢铁的闪光在火光后一闪。每一伙人都把对方误作武装的黑人，头目们徒劳地喊叫；人力挡不住那股由恐惧激起的人潮洪流。
 
 ===Original===
@@ -10607,9 +10611,9 @@ But Rob tossed his head belligerently.
 
 ===Chinese===
 暴民转身逃跑，直到撞上大路，分成两团混乱汹涌的人潮。随即在一阵急促的狂乱中，枪弹横飞；三个人扬起手、软绵绵地栽进尘土里，而主力人群狼狈不堪地朝镇上逃去。
-天蒙蒙亮时，男人们从一夜守夜的紧张里松弛下来，阿尔文简短地劝他们：『把枪藏起来。』
-『凭什么？』罗布叫嚣。『我没权有杆枪吗？』
-『有，你有权，罗布；可别犯傻——藏起来。这事没完。』
+天蒙蒙亮时，男人们从一夜守夜的紧张里松弛下来，阿尔文简短地劝他们：「把枪藏起来。」
+「凭什么？」罗布叫嚣。「我没权有杆枪吗？」
+「有，你有权，罗布；可别犯傻——藏起来。这事没完。」
 可罗布好斗地把头一甩。
 
 ===Original===
@@ -10618,7 +10622,7 @@ In town, rumor spread like wildfire. A body of peaceful whites passing through t
 
 ===Chinese===
 在镇上，谣言像野火一样传开。一队和平的白人经过黑人定居点时，遭到埋伏开枪袭击，死了六个——不，死了三个——不，死了一个、重伤两个。
-『这事不能就这么算了，』警长科尔顿喊；『这些黑鬼得有个教训。』第二天早上九点前，昨夜那伙暴民里整整一半成年汉子，如今宣誓成了副警长，随他一同去搜查定居点。他们傲慢地踏过校园，却找不到半点证据，直到他们来到罗布的小屋，找到了他的枪。他们把他的手反绑在身后，押往镇上。
+「这事不能就这么算了，」警长科尔顿喊；「这些黑鬼得有个教训。」第二天早上九点前，昨夜那伙暴民里整整一半成年汉子，如今宣誓成了副警长，随他一同去搜查定居点。他们傲慢地踏过校园，却找不到半点证据，直到他们来到罗布的小屋，找到了他的枪。他们把他的手反绑在身后，押往镇上。
 
 ===Original===
 But before the mob arrived the night before, Johnson feeling that his safety lay in informing the white folks, had crawled with his gun into the swamp. In the morning he peered out as the cavalcade approached, and not knowing what had happened, he recognized Colton, the sheriff, and signalled to him cautiously. In a moment a dozen men were on him, and he appealed and explained in vain﻿—the gun was damning evidence. The voices of Rob’s wife and children could be heard behind the two men as they were hurried along at a dog trot.
@@ -10626,7 +10630,7 @@ The town poured out to greet them﻿—“The murderers! the murderers! Kill the
 
 ===Chinese===
 可就在昨夜暴民到达之前，约翰逊觉得自己的安全在于向白人告密，便带着枪爬进了沼泽。早上，他见那一行人马走近，便探出头来张望，不知出了什么事，认出了警长科尔顿，便小心地向他打了个暗号。转眼间，十几个人就扑到他身上，他百般求告、百般解释也无用——那杆枪就是铁证。两人被押着小跑赶路时，背后听得见罗布妻儿的哭喊声。
-全镇人都涌出来迎他们——『杀人犯！杀人犯！杀了这些黑鬼！』他们一拥而上。警长转身，消失在后头。腾起一大团尘土，一声喊叫，一阵疯狂的拉扯，男人和男孩们苍白愤怒的脸一闪一闪，随即消逝。
+全镇人都涌出来迎他们——「杀人犯！杀人犯！杀了这些黑鬼！」他们一拥而上。警长转身，消失在后头。腾起一大团尘土，一声喊叫，一阵疯狂的拉扯，男人和男孩们苍白愤怒的脸一闪一闪，随即消逝。
 
 ===Original===
 A hundred or more shots rang out; then slowly and silently, the mass of women and men were sucked into the streets of the town, leaving but black eddies on the corners to throw backward glances toward the bare, towering pine where swung two red and awful things. The pale boy-face of one, with soft brown eyes glared up sightless to the sun; the dead, leathered bronze of the other was carved in piteous terror.
@@ -10649,8 +10653,8 @@ Colonel Cresswell sat in his chair on the porch, alone. As far as he could see, 
 
 ===Chinese===
 克雷斯韦尔上校独自坐在游廊的椅子上。目之所及，没有一个人影。他两眼充血，双颊凹陷，呼吸痛苦地一阵阵喘。一种恐怖攫着他，直到他听见远处田里黑人唱歌的声音。他叹了口气，往后一靠，闭上眼，呼吸顺畅了些。他再睁开眼时，一个白色的身影正沿橡树荫道走来。他贪婪地盯着她。是玛丽·克雷斯韦尔，她看见他时，吃了一惊。
-『你更重了，爸？』她问。
-『更重，也更好，』他讥诮地笑着答。随即他忽然宣布：『我立了遗嘱。』
+「你更重了，爸？」她问。
+「更重，也更好，」他讥诮地笑着答。随即他忽然宣布：「我立了遗嘱。」
 
 ===Original===
 “Why﻿—why﻿—” she stammered.
@@ -10659,10 +10663,10 @@ She said nothing. He smiled and continued:
 “I’ve got it all fixed. Harry was in a tight place﻿—gambling as usual﻿—and I gave him a lump sum in lieu of all claims. Then I gave John Taylor﻿—you needn’t look. I sent for him. He’s a damned scoundrel; but he won’t lie, and I needed him. I willed his children all the rest except two or three legacies. One was one hundred thousand dollars for you﻿—”
 
 ===Chinese===
-『怎么——怎么——』她结巴。
-『怎么？』他尖锐地。『因为我要死了。』
+「怎么——怎么——」她结巴。
+「怎么？」他尖锐地。「因为我要死了。」
 她没作声。他笑了笑，接着说：
-『我都安排妥了。哈里手头紧——照旧赌钱——我给了他一笔整款，买断他一切的索取权。然后我给约翰·泰勒——你不必找了。我派人去叫了他。他是个该死的无赖；可他不撒谎，而我需要他。除了两三笔遗赠，其余的我全遗给了他的孩子。其中一笔是十万块，给你的——』
+「我都安排妥了。哈里手头紧——照旧赌钱——我给了他一笔整款，买断他一切的索取权。然后我给约翰·泰勒——你不必找了。我派人去叫了他。他是个该死的无赖；可他不撒谎，而我需要他。除了两三笔遗赠，其余的我全遗给了他的孩子。其中一笔是十万块，给你的——」
 
 ===Original===
 “Oh, father!” she cried. “I don’t deserve it.”
@@ -10671,10 +10675,10 @@ She said nothing. He smiled and continued:
 “Helen!” he raised his hand in threatening anger. “I might rot here for all she cares. No﻿—no﻿—but then﻿—I’ll not tell you﻿—I﻿—ah﻿—” A spasm of pain shot across his face, and he lay back white and still. Abruptly he sat up again and peered down the oaks. “Hush!” he gasped. “Who’s that?”
 
 ===Chinese===
-『哦，爸！』她叫。『我不配。』
-『我想，跟哈里过的那两年，大约就值这么多，』他冷酷地回。『另外还有一笔，二十万块，连同这宅子和种植园。你猜是给谁的？』
-『海伦？』
-『海伦！』他威胁而愤怒地举起手。『我烂在这儿她也不在乎。不——不——可是——我不告诉你——我——啊——』一阵痛苦的痉挛掠过他的脸，他往后一靠，苍白、一动不动。忽然他又坐起来，顺着橡树荫道向下望去。『嘘！』他喘息。『那是谁？』
+「哦，爸！」她叫。「我不配。」
+「我想，跟哈里过的那两年，大约就值这么多，」他冷酷地回。「另外还有一笔，二十万块，连同这宅子和种植园。你猜是给谁的？」
+「海伦？」
+「海伦！」他威胁而愤怒地举起手。「我烂在这儿她也不在乎。不——不——可是——我不告诉你——我——啊——」一阵痛苦的痉挛掠过他的脸，他往后一靠，苍白、一动不动。忽然他又坐起来，顺着橡树荫道向下望去。「嘘！」他喘息。「那是谁？」
 
 ===Original===
 “I don’t know﻿—it’s a girl﻿—I﻿—”
@@ -10684,11 +10688,11 @@ He gripped her till she winced.
 “Oh,” he said, “oh﻿—” He looked at the girl curiously. “Come here.” He peered into her white young face. “Do you know me?”
 
 ===Chinese===
-『我不知道——是个姑娘——我——』
+「我不知道——是个姑娘——我——」
 他攥住她，攥得她直皱眉。
-『我的上帝——她走路——像我的妻子——我跟你说——她就是这样昂着头的——那是谁？』他半站起身。
-『哦，爸，那不是别人，是埃玛——小埃玛——伯蒂的孩子——那个穆拉托姑娘。她如今是护士了，我请她来照料您。』
-『哦，』他说，『哦——』他好奇地打量那姑娘。『过来。』他凑近端详她那张白皙年轻的脸。『你认得我吗？』
+「我的上帝——她走路——像我的妻子——我跟你说——她就是这样昂着头的——那是谁？」他半站起身。
+「哦，爸，那不是别人，是埃玛——小埃玛——伯蒂的孩子——那个穆拉托姑娘。她如今是护士了，我请她来照料您。」
+「哦，」他说，「哦——」他好奇地打量那姑娘。「过来。」他凑近端详她那张白皙年轻的脸。「你认得我吗？」
 
 ===Original===
 The girl shrank away from him.
@@ -10701,20 +10705,20 @@ A flash of self-consciousness passed over the girl’s face; she looked at him w
 
 ===Chinese===
 那姑娘从他身边缩开。
-『认得，先生。』
-『你做什么事？』
-『我在学校里教书、当护士。』
-『好！嗯，我要给你一笔钱——你知道为什么吗？』
+「认得，先生。」
+「你做什么事？」
+「我在学校里教书、当护士。」
+「好！嗯，我要给你一笔钱——你知道为什么吗？」
 一抹自识的神色掠过姑娘的脸；她睁大那双蓝眼睛望着他。
-『知道，外公，』她迟疑地说。
+「知道，外公，」她迟疑地说。
 
 ===Original===
 Mrs. Cresswell rose to her feet; but the old man slowly dropped the girl’s hand and lay back in his chair, with lips half smiling. “Grandfather,” he repeated softly. He closed his eyes a space and then opened them. A tremor shivered in his limbs as he stared darkly at the swamp.
 “Hark!” he cried harshly. “Do you hear the bodies creaking on the limbs? It’s Rob and Johnson. I did it﻿—I﻿—”
 
 ===Chinese===
-克雷斯韦尔太太站了起来；可老人慢慢放开姑娘的手，靠回椅子里，嘴唇半带笑意。『外公，』他轻轻重复。他闭了一会儿眼，又睁开。他阴沉地盯着沼泽，四肢一阵颤抖。
-『听！』他粗厉地喊。『你听见那些尸体在树枝上嘎吱作响吗？那是罗布和约翰逊。是我干的——我——』
+克雷斯韦尔太太站了起来；可老人慢慢放开姑娘的手，靠回椅子里，嘴唇半带笑意。「外公，」他轻轻重复。他闭了一会儿眼，又睁开。他阴沉地盯着沼泽，四肢一阵颤抖。
+「听！」他粗厉地喊。「你听见那些尸体在树枝上嘎吱作响吗？那是罗布和约翰逊。是我干的——我——」
 
 ===Original===
 Suddenly he rose and stood erect and his wild eyes stricken with death stared full upon Emma. Slowly and thickly he spoke, working his trembling hands.
@@ -10722,7 +10726,7 @@ Suddenly he rose and stood erect and his wild eyes stricken with death stared fu
 
 ===Chinese===
 忽然他站起身，笔直地立着，那双被死亡击中的狂乱眼睛，直直地盯住埃玛。他缓慢而滞重地说着，颤抖的双手不停地动着。
-『内尔——内尔！是你吗，小妻子，回来控诉我吗？啊，内尔，别躲！我知道——我得罪了那光，你那可怜的黑人族人的血，红红地沾在这双老手上。不，别把你那干净的白手放在我身上，内尔，等我洗了我的。我会的，内尔；我会赎罪。我到底还是个克雷斯韦尔，内尔，一个克雷斯韦尔，一个绅——』他晃了晃。他徒劳地挣扎着想说那个字。死亡的战栗震颤了他的灵魂，他去了。
+「内尔——内尔！是你吗，小妻子，回来控诉我吗？啊，内尔，别躲！我知道——我得罪了那光，你那可怜的黑人族人的血，红红地沾在这双老手上。不，别把你那干净的白手放在我身上，内尔，等我洗了我的。我会的，内尔；我会赎罪。我到底还是个克雷斯韦尔，内尔，一个克雷斯韦尔，一个绅——」他晃了晃。他徒劳地挣扎着想说那个字。死亡的战栗震颤了他的灵魂，他去了。
 
 ===Original===
 A week after the funeral of Colonel Cresswell, John Taylor drove out to the school and was closeted with Miss Smith. His sister, installed once again for a few days in her old room at the school, understood that he was conferring about Emma’s legacy, and she was glad. She was more and more convinced that the marriage of Emma and Bles was the best possible solution of many difficulties. She had asked Emma once if she liked Bles, and Emma had replied in her innocent way,
@@ -10730,7 +10734,7 @@ A week after the funeral of Colonel Cresswell, John Taylor drove out to the scho
 
 ===Chinese===
 克雷斯韦尔上校葬礼后一星期，约翰·泰勒驱车来到学校，与史密斯小姐密谈。他的妹妹——这几天又住回学校她从前的房间——明白他是在商谈埃玛的那笔遗赠，她很高兴。她越来越相信，埃玛和布莱斯的婚事，是许多难题的最佳解法。她曾问过埃玛一次，喜不喜欢布莱斯，埃玛以她那无邪的样子答：
-『哦，很喜欢。』
+「哦，很喜欢。」
 
 ===Original===
 As for Bles, he was often saying what a dear child Emma was. Neither perhaps realized yet that this was love, but it needed, Mrs. Cresswell was sure, only the lightning-flash, and they would know. And who could furnish that illumination better than Zora, the calm, methodical Zora, who knew them so well?
@@ -10748,9 +10752,9 @@ Miss Smith pointed to a paper. Mrs. Cresswell picked it up curiously. It was an 
 
 ===Chinese===
 她哥哥从办公室出来，随意地点了点头——这些天他们很少来往——便骑马走了。她冲进去找史密斯小姐，见她坐在那里——挺直、端坐、处处从容，只除了泪水正顺着她的脸往下淌，而她一点也不去擦。
-『怎么——史密斯小姐！』她支吾。
+「怎么——史密斯小姐！」她支吾。
 史密斯小姐指着一纸文书。克雷斯韦尔太太好奇地拿起来。这是一份发给史密斯学校理事会的正式通知：一笔二十万元的遗赠，连同克雷斯韦尔宅邸和种植园。克雷斯韦尔太太张着嘴、惊得坐下。她两次想说话，可要说的话太多，她不知从何挑起。
-『去告诉佐拉，』史密斯小姐总算说出了口。
+「去告诉佐拉，」史密斯小姐总算说出了口。
 
 ===Original===
 Zora was dreaming again. Somehow, the old dream-life, with its glorious fantasies, had come silently back, richer and sweeter than ever. There was no tangible reason why, and yet today she had shut herself in her den. Searching down in the depths of her trunk, she drew forth that filmy cloud of white﻿—silk-bordered and half finished to a gown. Why were her eyes wet today and her mind on the Silver Fleece? It was an anniversary, and perhaps she still remembered that moment, that supreme moment before the mob. She half slipped on, half wound about her, the white cloud of cloth, standing with parted lips, looking into the long mirror and gleaming in the fading day like midnight gowned in mists and stars. Abruptly there came a peremptory knocking at the door.
@@ -10766,11 +10770,11 @@ Zora was dreaming again. Somehow, the old dream-life, with its glorious fantasie
 “Think of the servile black folk, the half awakened restless whites, the fat land waiting for the harvest, the masses panting to know﻿—why, the battle is scarcely even begun.”
 
 ===Chinese===
-『佐拉！佐拉！』是克雷斯韦尔太太的嗓音。她忘了自己这一身装束，怕出了什么事，开了门。克雷斯韦尔太太倾倒般地说出消息。佐拉那样一动不动、默然无语地接收了它，以至于玛丽诧异她怎么这样无动于衷。终于，她快活地对佐拉说：
-『好了，战斗结束了，不是吗？』
-『不，才刚刚开始。』
-『才刚刚开始？』玛丽惊愕地重复。
-『想想那些奴性的黑人，半醒的、不安的白人，等着丰收的沃土，喘息着渴望知晓的芸芸众生——嘿，这场战斗几乎还没开始呢。』
+「佐拉！佐拉！」是克雷斯韦尔太太的嗓音。她忘了自己这一身装束，怕出了什么事，开了门。克雷斯韦尔太太倾倒般地说出消息。佐拉那样一动不动、默然无语地接收了它，以至于玛丽诧异她怎么这样无动于衷。终于，她快活地对佐拉说：
+「好了，战斗结束了，不是吗？」
+「不，才刚刚开始。」
+「才刚刚开始？」玛丽惊愕地重复。
+「想想那些奴性的黑人，半醒的、不安的白人，等着丰收的沃土，喘息着渴望知晓的芸芸众生——嘿，这场战斗几乎还没开始呢。」
 
 ===Original===
 “Yes, I guess that’s so,” Mary began to comprehend. “We’ll thank God it has begun, though.”
@@ -10782,13 +10786,13 @@ As they stood together, the white woman deemed the moment opportune; she slipped
 “Zora, I’ve had something on my mind for a long time, and I shouldn’t wonder if you had thought of the same thing.”
 
 ===Chinese===
-『是的，我想是这样，』玛丽开始明白。『不过，我们要感谢上帝，它已经开始了。』
-『感谢上帝！』佐拉虔敬地重复。
-『来，咱们回去看可怜的、亲爱的史密斯小姐吧，』玛丽提议。
-『我这会儿还不能去——不过很快就来。』
-『为什么？哦，我明白了；你在试衣服——多漂亮、多衬你！好吧，快点。』
+「是的，我想是这样，」玛丽开始明白。「不过，我们要感谢上帝，它已经开始了。」
+「感谢上帝！」佐拉虔敬地重复。
+「来，咱们回去看可怜的、亲爱的史密斯小姐吧，」玛丽提议。
+「我这会儿还不能去——不过很快就来。」
+「为什么？哦，我明白了；你在试衣服——多漂亮、多衬你！好吧，快点。」
 两人并肩站着时，白人女子觉得时机正好；她悄悄地把胳膊搂上黑人女子的腰，开口道：
-『佐拉，我心里有一件事挂了很久，要是你也想过同一件事，我不会意外。』
+「佐拉，我心里有一件事挂了很久，要是你也想过同一件事，我不会意外。」
 
 ===Original===
 “What is it?”
@@ -10800,13 +10804,13 @@ Zora bent a moment and caught up the folds of the Fleece.
 “Well, you’re busy, you see. They’ve been very much together﻿—his taking her to her charges, bringing her back, and all that. I know they love each other; yet something holds them apart, afraid to show their love. Do you know﻿—I’ve wondered if﻿—quite unconciously, it is you? You know Bles used to imagine himself in love with you, just as he did afterward with Miss Wynn.”
 
 ===Chinese===
-『什么事？』
-『布莱斯和埃玛。』
-『他们怎么了？』
-『他们彼此喜欢。』
+「什么事？」
+「布莱斯和埃玛。」
+「他们怎么了？」
+「他们彼此喜欢。」
 佐拉弯下腰，拾起羊毛的褶裥。
-『我没留意到，』她低声说。
-『这个嘛，你看，你忙。他们常常在一起——他送她去她照看的人家、又接她回来，如此种种。我知道他们相爱；可有一样东西把他们隔开，不敢表露他们的爱。你知道吗——我一直在想，是不是——完全无意识地——是因为你？你知道的，布莱斯从前以为他爱的是你，就像他后来以为爱的是怀恩小姐一样。』
+「我没留意到，」她低声说。
+「这个嘛，你看，你忙。他们常常在一起——他送她去她照看的人家、又接她回来，如此种种。我知道他们相爱；可有一样东西把他们隔开，不敢表露他们的爱。你知道吗——我一直在想，是不是——完全无意识地——是因为你？你知道的，布莱斯从前以为他爱的是你，就像他后来以为爱的是怀恩小姐一样。」
 
 ===Original===
 “Miss﻿—Wynn?”
@@ -10816,11 +10820,11 @@ Zora looked long and searchingly.
 “Please run and tell them of the legacy,” she begged. “I﻿—I will come﻿—in a moment.” And Mrs. Cresswell hurried out.
 
 ===Chinese===
-『怀恩——小姐？』
-『是的，华盛顿那个姑娘。可他过了那一关，最后还是你把他理顺了。不过，埃玛多半以为你的优先权在先，当然，她对内情一无所知。而布莱斯知道她把他和你联在一起想，我深信，只要你一句话，他们就会相爱、成婚。』
+「怀恩——小姐？」
+「是的，华盛顿那个姑娘。可他过了那一关，最后还是你把他理顺了。不过，埃玛多半以为你的优先权在先，当然，她对内情一无所知。而布莱斯知道她把他和你联在一起想，我深信，只要你一句话，他们就会相爱、成婚。」
 佐拉默默地陪她走到门口，从那里望出去，她看见布莱斯和埃玛正从蕾切尔大婶家出来。他含笑送她下车，她那无邪的蓝眼睛定定地望着他。
 佐拉久久地、探究地望着。
-『麻烦你跑去把遗赠的事告诉他们，』她恳求。『我——我一会儿就来。』克雷斯韦尔太太匆匆出去了。
+「麻烦你跑去把遗赠的事告诉他们，」她恳求。「我——我一会儿就来。」克雷斯韦尔太太匆匆出去了。
 
 ===Original===
 Zora turned back steadily to her room, and locked herself in. After all, why shouldn’t it be? Why had it not occurred to her before in her blindness? If she had wanted him﻿—and ah, God! was not all her life simply the want of him?﻿—why had she not bound him to her when he had offered himself? Why had she not bound him to her? She knew as she asked﻿—because she had wanted all, not a part﻿—everything, love, respect and perfect faith﻿—not one thing could she spare then﻿—not one thing. And now, oh, God! she had dreamed that it was all hers, since that night of death and circling flame when they looked at each other soul to soul. But he had not meant anything. It was pity she had seen there, not love; and she rose and walked the room slowly, fast and faster.
@@ -10833,7 +10837,7 @@ With trembling hands she drew the Silver Fleece round her. Her head swam again a
 She held her burning head﻿—was not everything plain? Was not everything clear? This was Sacrifice! This was the Atonement for the unforgiven sin. Emma’s was the pure soul which she must offer up to God; for it was God, a cold and mighty God, who had given it to Bles﻿—her Bles. It was well; God willed it. But could she live? Must she live? Did God ask that, too?
 
 ===Chinese===
-她用颤抖的双手把银色羊毛裹在身上。她的头又晕眩起来，血在她眼里闪光。她听见沼泽里一声呼唤，埃尔斯贝思的阴影仿佛盘桓在她头顶，把她认作自己人，把她往下、往下拽。……她冲过沼泽。潟湖很快横在她面前，在黑暗中闪烁——又冷又静，里面游着一个可怖的形体。
+她用颤抖的双手把银色羊毛裹在身上。她的头又晕眩起来，血在她眼里闪光。她听见沼泽里一声呼唤，埃尔斯贝思的阴影仿佛盘桓在她头顶，把她认作自己人，把她往下、往下拽。……她冲过沼泽。黑水湖很快横在她面前，在黑暗中闪烁——又冷又静，里面游着一个可怖的形体。
 她捧住燃烧的头——一切还不明白吗？一切还不清楚吗？这就是牺牲！这就是那不可宽恕之罪的赎罪祭。埃玛那纯洁的灵魂，是她必须献给上帝的；因为是上帝——一个冷峻而大能的上帝——把她赐给了布莱斯——她的布莱斯。这是好的；上帝如此定意。可她能活下去吗？她必须活下去吗？这个，上帝也要吗？
 
 ===Original===
@@ -10844,9 +10848,9 @@ All at once she stood straight; her whole body grew tense, alert. She heard no s
 
 ===Chinese===
 忽然她挺直了身子；她整个身体绷紧、警觉。她没听见身后有声音，却知道他在那里，便稳住了自己。她必须真实。她必须公道。她必须付出最后一个铜板。
-『布莱斯，』她微弱地唤，却没回头。
-『佐拉！』
-『布莱斯，』她哽咽，但嗓音更有力了，『我知道——一切。埃玛是个好姑娘。我亲手帮着带大她的，为她尽了力，而她——她是纯洁的；娶她吧。』
+「布莱斯，」她微弱地唤，却没回头。
+「佐拉！」
+「布莱斯，」她哽咽，但嗓音更有力了，「我知道——一切。埃玛是个好姑娘。我亲手帮着带大她的，为她尽了力，而她——她是纯洁的；娶她吧。」
 
 ===Original===
 His voice came slow and firm:
@@ -10861,14 +10865,14 @@ Her heart bounded and again was still. It was that Washington girl then. She ans
 
 ===Chinese===
 他的嗓音缓慢而坚定地传来：
-『埃玛？可我不爱埃玛。我爱——另一个人。』
+「埃玛？可我不爱埃玛。我爱——另一个人。」
 她的心猛跳了一下，又静止了。原来还是华盛顿那个姑娘。她木然地答，摸索着字眼，因为她累了：
-『是谁？』
-『世上最好的女子，佐拉。』
-『那么她——』她疯狂地挣扎着那个字——『她是纯洁的吗？』
-『她比纯洁更甚。』
-『那么你必须娶她，布莱斯。』
-『我不配她，』他说着，在她面前低下了头。
+「是谁？」
+「世上最好的女子，佐拉。」
+「那么她——」她疯狂地挣扎着那个字——「她是纯洁的吗？」
+「她比纯洁更甚。」
+「那么你必须娶她，布莱斯。」
+「我不配她，」他说着，在她面前低下了头。
 
 ===Original===
 Then at last illumination dawned upon her blindness. She stood very still and lifted up her eyes. The swamp was living, vibrant, tremulous. There where the first long note of night lay shot with burning crimson, burst in sudden radiance the wide beauty of the moon. There pulsed a glory in the air. Her little hands groped and wandered over his close-curled hair, and she sobbed, deep voiced:
@@ -10876,7 +10880,7 @@ Then at last illumination dawned upon her blindness. She stood very still and li
 
 ===Chinese===
 于是，光明终于照进了她的盲目。她静静地站着，抬起眼。沼泽是活的、震颤的、悸动的。在夜的第一声长音被燃烧的绯红穿透之处，月亮的浩瀚之美骤然绽放出光芒。空气里搏动着一种荣耀。她那双小手在他那紧鬈的头发上摸索、游走，她用低沉的嗓音哽咽道：
-『你愿意——娶我吗，布莱斯？』
+「你愿意——娶我吗，布莱斯？」
 
 ===Original===
 L’Envoi

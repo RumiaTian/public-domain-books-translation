@@ -1,10 +1,10 @@
-## XI / XI
+## XI / 第十一章
 
 ===Original===
 Scythrop, attending one day the summons to dinner, found in the drawing-room his friend Mr. Cypress the poet, whom he had known at college, and who was a great favourite of Mr. Glowry. Mr. Cypress said, he was on the point of leaving England, but could not think of doing so without a farewell-look at Nightmare Abbey and his respected friends, the moody Mr. Glowry and the mysterious Mr. Scythrop, the sublime Mr. Flosky and the pathetic Mr. Listless; to all of whom, and the morbid hospitality of the melancholy dwelling in which they were then assembled, he assured them he should always look back with as much affection as his lacerated spirit could feel for anything. The sympathetic condolence of their respective replies was cut short by Raven's announcement of "dinner on table."
 
 ===Chinese===
-一日，斯克罗普应召赴膳，在客厅里见到他的大学旧友、诗人赛普里斯先生——此公也是格洛里先生极相得的客人。赛普里斯先生说他即将离开英国，但总想着不能不辞而别，定要对噩梦隐修院和他敬重的诸位友人——阴郁的格洛里先生与神秘的斯克罗普先生、崇高的弗洛斯基先生与哀婉的李斯特里斯先生——再看最后一眼；他还向诸位保证，对这几位、对众人当时聚首的这座忧郁宅邸的病态盛情，他此生回首，怀着他的破碎心灵对任何事物所能怀有的最大眷恋。众人各自致以同情的宽慰，正说之间，雷文来报「酒席上台」，就此打断。
+一日，斯克罗普应召赴膳，在客厅里见到他的大学旧友、诗人赛普里斯先生——此公也是格洛里先生极相得的客人。赛普里斯先生说他即将离开英国，但总想着不能不辞而别，定要对噩梦隐修院和他敬重的诸位友人——阴郁的格洛里先生与神秘的斯克罗普先生、崇高的弗洛斯基先生与哀婉的李斯特里斯先生——再看最后一眼；他还向诸位保证，对这几位、对众人当时聚首的这座忧郁宅邸的病态盛情，他此生回首，都将怀着他那颗破碎心灵对任何事物所能怀有的最大眷恋。众人各自致以同情的宽慰，正说之间，雷文来报「酒席上台」，就此打断。
 
 ===Original===
 The conversation that took place when the wine was in circulation, and the ladies were withdrawn, we shall report with our usual scrupulous fidelity.
@@ -62,13 +62,13 @@ The conversation that took place when the wine was in circulation, and the ladie
 **Scythrop.** It is, indeed, much the same as if a lover should dig up the buried form of his mistress, and gaze upon relics which are anything but herself, to wander among a few mouldy ruins, that are only imperfect indexes to lost volumes of glory, and meet at every step the more melancholy ruins of human nature—a degenerate race of stupid and shrivelled slaves, grovelling in the lowest depths of servility and superstition.
 
 ===Chinese===
-**格洛里先生.** 您会看到许多美好的古废墟，赛普里斯先生；崩碎的圆柱、生苔的墙垣——许多独腿的维纳斯、无头的密涅瓦——许多埋进沙里的尼普顿——许多四脚朝天的朱庇特——许多打穿了孔当水管用的巴克斯——许多古代世界的遗迹。但愿古代世界比现代世界更值得一活；至于我自己，对哪一个都不多爱一根草，随便哪一边能拿给我看的东西，我也不肯多走二十里路去看。
+**格洛里先生.** 您会看到许多美好的古废墟，赛普里斯先生；崩碎的圆柱、生苔的墙垣——许多独腿的维纳斯、无头的密涅瓦——许多埋进沙里的尼普顿——许多四脚朝天的朱庇特——许多打穿了孔当水管用的巴克斯——许多古代世界的遗迹。但愿古代世界比现代世界更值得一活；至于我自己，对哪一个都不多爱一根草，随便哪一边能拿给我看的东西，我也不肯多走二十英里路去看。
 
-**赛普里斯先生.** 那总归是可寻之物，格洛里先生。心灵是躁动不安的，必须坚持寻觅，尽管寻到了便是失望。您对苏格拉底与西塞罗的故国，竟无一动于衷？竟不想在那一去不返的伟大的庄严遗迹之间漫步一番？
+**赛普里斯先生.** 那总归是可寻之物，格洛里先生。心灵是躁动不安的，必须坚持寻觅，尽管寻到了便是失望。您对苏格拉底与西塞罗的故国，竟毫无向往之情？竟不想在那一去不返的伟大的庄严遗迹之间漫步一番？
 
 **格洛里先生.** 一星半点也没有。
 
-**斯克罗普.** 那实在同情人去掘出亡妻下葬的形骸、凝视那些全然不是她的遗物差不多：在几处发霉的废墟之间漫游——那不过是失传的光荣卷册的残缺索引——而且步步都要遇上人性更可悲的废墟——一族退化了的、愚蠢干瘜的奴隶，在奴性与迷信的最深泥淖里匍匐。
+**斯克罗普.** 那实在同情人去掘出已故意中人下葬的形骸、凝视那些全然不是她的遗物差不多：在几处发霉的废墟之间漫游——那不过是失传的光荣卷册的残缺索引——而且步步都要遇上人性更可悲的废墟——一族退化了的、愚蠢干瘪的奴隶，在奴性与迷信的最深泥淖里匍匐。
 
 ===Original===
 **The Honourable Mr. Listless.** It is the fashion to go abroad. I have thought of it myself, but am hardly equal to the exertion. To be sure, a little eccentricity and originality are allowable in some cases; and the most eccentric and original of all characters is an Englishman who stays at home.
@@ -130,7 +130,7 @@ The conversation that took place when the wine was in circulation, and the ladie
 
 **图巴德先生.** 「善良而真诚的人」是他们的口头禅，好比雅典人的*χαλος χάγαδος*（美而善者）。人类既不做善人、又不做真人的年头太久，究竟哪一个更陈旧——那事实，还是那说法——都成问题了。
 
-**赛普里斯先生.** 价值与美，只存在于心灵的观念里。爱种下的是风，收割的是风暴。9 谁哪怕只把一瞬间的依靠，放在那最脆的芦苇——一个凡人的情爱——之上，混乱，三重加料的混乱，便是他的份。10 我们社交命运的总和，不是伤人，便是受苦。10
+**赛普里斯先生.** 价值与美，只存在于心灵的观念里。爱种下的是风，收割的是风暴。9 谁哪怕只把一瞬间的依靠，放在那最脆的芦苇——一个凡人的情爱——之上，混乱，三重加料的混乱，便是他的份。我们社交命运的总和，不是伤人，便是受苦。10
 
 ===Original===
 **Mr. Hilary.** Rather to bear and forbear, Mr. Cypress—a maxim which you perhaps despise. Ideal beauty is not the mind's creation: it is real beauty, refined and purified in the mind's alembic, from the alloy which always more or less accompanies it in our mixed and imperfect nature. But still the gold exists in a very ample degree. To expect too much is a disease in the expectant, for which human nature is not responsible; and, in the common name of humanity, I protest against these false and mischievous ravings. To rail against humanity for not being abstract perfection, and against human love for not realising all the splendid visions of the poets of chivalry, is to rail at the summer for not being all sunshine, and at the rose for not being always in bloom.

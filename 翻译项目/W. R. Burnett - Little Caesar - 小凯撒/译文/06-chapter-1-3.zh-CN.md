@@ -23,14 +23,23 @@ Otero lay looking out the window at the electric sign across the Street.
  o
 > Dancing
 ===Chinese===
-> 俱乐部 
+> 俱
+
+ 乐
+
+ 部
 
  帕
 
  勒
 
  莫
-> 跳舞
+
+ ·
+
+ 跳
+
+> 舞
 
 ===Original===
 Snow was falling past the windows. Otero lay smoking a big twenty-five cent cigar and singing softly to himself. He always sang when he was with Seal Skin.
@@ -118,9 +127,9 @@ Seal Skin opened the window and flung her cigar down into the street. A gust of 
 「听着，」她说，「那是鬼话。里科跟别人没什么两样。你跟里科跟得够久，就会有一场风光的葬礼。你怎么不干私酒这行？那个安全。」
 「我跟里科走。」奥特罗说。「我在乎什么？我孤身一人。从前有个哥哥，可他们把他打死了。」
 「警察？」
-「不，是乡警（*rurales*）。他跟着维拉（Villa）干。」
-「维拉他妈的是谁？」
-「维拉是了不起的人物，跟里科一样。」
+「不，是乡警（*rurales*）。他跟着比利亚（Villa）干。」
+「比利亚他妈的是谁？」
+「比利亚是了不起的人物，跟里科一样。」
 
 ===Original===
 Seal Skin got up and took a drink from a bottle on the bureau. Then she said:

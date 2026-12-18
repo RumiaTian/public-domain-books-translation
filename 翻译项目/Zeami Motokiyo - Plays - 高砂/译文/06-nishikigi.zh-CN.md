@@ -183,7 +183,8 @@ Truly a shameful story,
 A tale to bring shame on the gods.
 
 ===Chinese===
-**地谣**：I
+
+**地谣**：一
 到头来他们忘了，忘了。
 木标不再献上，
 风俗已经衰歇。
@@ -208,7 +209,8 @@ We return, and return to our lodging.
 The evening sun leaves a shadow.
 
 ===Chinese===
-II
+
+二
 恋之名目，
 如今化作小小符咒，
 只作一缕微弱的护符，
@@ -280,16 +282,17 @@ Very well then don’t tell us,
 But be sure we will come to the cave.
 
 ===Chinese===
+
 **地谣**：我们耗尽了整日直到黄昏，
 拨开荒草，
 在 Kefu 荒芜的路上跋涉，
 却还未走到那洞窟。
 哦，那边山上割草的人啊，
-请把这事故在心上。
+请把这事挂在心上。
 「霜还结在路上，
 你倒要问露水在哪里。
 这会儿谁告诉你？」
-好，那就不劳告诉你，
+好，那就不劳你告诉我们，
 可我们定要走到那洞窟。
 
 ===Original===

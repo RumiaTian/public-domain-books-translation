@@ -169,8 +169,6 @@ Sinclair pricked up his ears. “I wonder,” he said.
 
 “是这样，长官，科林斯一直说，她没对我们讲出全部实情，她隐瞒着什么。”
 
-“这不就成了。”博伊斯说，“当然，若真到了庭审、生死攸关的地步，我们就该把那老太婆翻个底朝天，她多半就会招认；至于她为何要设法包庇他，我就琢磨不透了；反正无论如何，我们有办法撬开她的嘴。嗯，案情就是这样。你觉得如何？”
-
 ===Original===
 “There you are,” said Boyce. “Of course if it was a matter of a trial, and of life and death, we should turn the old woman inside out, and she would probably confess; though why she should try and screen him, is more than I can tell; we may have it out of her in any case. Well, that’s the case. What do you think of it?”
 
@@ -185,6 +183,8 @@ Sinclair pricked up his ears. “I wonder,” he said.
 Sinclair remained silent.
 
 ===Chinese===
+“这不就成了。”博伊斯说，“当然，若真到了庭审、生死攸关的地步，我们就该把那老太婆翻个底朝天，她多半就会招认；至于她为何要设法包庇他，我就琢磨不透了；反正无论如何，我们有办法撬开她的嘴。嗯，案情就是这样。你觉得如何？”
+
 “我看任何陪审团都不会定罪。”辛克莱固执地说。
 
 “真是的，辛克莱，你倔得很；我琢磨着，是因为抓这家伙你没出上力吧。”
@@ -194,8 +194,6 @@ Sinclair remained silent.
 “这没什么害处，对警方却有好处，”他说，“再说，反正我确信他们迟早也会抓到他。”末了这句，他说得底气不足。
 
 辛克莱不作声。
-
-博伊斯恼了。
 
 ===Original===
 Boyce was annoyed.
@@ -207,6 +205,8 @@ Boyce was annoyed.
 “Perhaps he thinks he will write to Sir James on it, who can say? He hangs about waiting for a chance, possibly only to speak to him. He had obtained a revolver, goodness knows where, and then the plan matures. With the cunning and vanity of insanity, he writes to the Central News﻿—which by the way no one but a madman would do, and calls you and Collins up for the same reason. Perhaps he was watching you all the time when you were at the house.
 
 ===Chinese===
+博伊斯恼了。
+
 “依我看，事情经过是这样的。”他颇为烦躁地说。
 
 “我们不妨这样假定：杰克逊从精神病院出来时已部分痊愈。他无所事事，旧日的疯狂便渐渐重新袭来。他对詹姆斯爵士的积怨越养越深，终成痼念。他为这事来找过你。接着他看见你桌上的公文纸，便怀着疯子的狡黠顺走了几张。

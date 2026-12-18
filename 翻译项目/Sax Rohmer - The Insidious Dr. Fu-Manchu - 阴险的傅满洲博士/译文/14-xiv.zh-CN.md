@@ -236,7 +236,7 @@ We had exactly fourteen minutes in which to catch the last train to Waterloo; an
 “I couldn't determine. But at any rate, it stands close to the riverside. It should be merely a question of time to identify it. I shall set Scotland Yard to work immediately; but I am hoping for nothing. Our escape will warn him.”
 
 ===Chinese===
-「十一点五十一分到滑铁卢，」史密斯喘着气说，「那就是说，我们有三十九分钟过河、赶到他的旅馆。」
+「十一点五十一分到滑铁卢车站，」史密斯喘着气说，「那就是说，我们有三十九分钟过河、赶到他的旅馆。」
 
 「天哪，那宅子到底坐落在哪里？我们方才是往上游去，还是往下游去？」
 

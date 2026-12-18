@@ -172,7 +172,7 @@ My feet sinking in the rich pile of the carpet, I came through the gloom of the 
 
 她竖起手指示意噤声；随即招手要我过去。
 
-双脚陷进地毯厚密的绒毛里，我穿过那大间居所的幽暗，走进那一方光亮，与卡拉曼娜并肩站定，低头端详那少年。正是阿齐兹，她的弟弟；以西方学问的判断力而论他已是死人，全凭那中国医生匪夷所思的力量，才在那死亡般的迷醉中维系着生机。
+双脚陷进地毯厚密的绒毛里，我穿过那大间居所的幽暗，走进那一方光亮，与卡拉曼娜并肩站定，低头端详那少年。正是阿齐兹，她的弟弟；以西方学问的判断力而论他已是死人，全凭那中国博士匪夷所思的力量，才在那死亡般的迷醉中维系着生机。
 
 ===Original===
 “Be quick,” she said; “be quick! Awaken him! I am afraid.”
@@ -238,7 +238,7 @@ Her thoughts were all for the boy; and her solicitude touched me. I again examin
 
 「你让他从我们指缝里溜掉了！」我急促地说。「你答应过帮我们擒他——给我们捎信——可你一拖再拖，拖到——」
 
-「不，」她说；「不！」又一把抓住我的手臂。「啊！他这不是正慢慢缓过来吗？您肯定没弄错？」
+「不，」她说；「不！」又一把抓住我的手臂。「啊！他缓过来得是不是太慢了？你肯定没弄错？」
 
 她的心思全在那少年身上；她这份牵挂令我动容。我再次检查阿齐兹——我忙碌的行医生涯中最异乎寻常的病人。
 
@@ -356,7 +356,7 @@ Nayland Smith jerked his thumb toward the curtain.
 At that, and before we could utter a word, Weymouth stepped to the draped door. He was a man who drove straight at his goal and saved reflections for subsequent leisure. I think, moreover, that the atmosphere of the place (stripped as it was it retained its heavy, voluptuous perfume) had begun to get a hold upon him. He was anxious to shake it off; to be up and doing.
 
 ===Chinese===
-「我已经把那少年送到车站赖曼的房间里去了，」他说。「分区警医会照看他，直到您赶到，佩特里医生。眼下一切就绪。汽艇就停在码头外，这地方的每一面都在监视之中。咱们要抓的人在哪儿？」
+「我已经把那少年送到警署赖曼的房间里去了，」他说。「分区警医会照看他，直到您赶到，佩特里医生。眼下一切就绪。汽艇就停在码头外，这地方的每一面都在监视之中。咱们要抓的人在哪儿？」
 
 他从口袋里掏出一副手铐，询问似的扬起眉毛。四下无声无息——他前来逮捕的那个鬼魅般的中国人没有半点动静——这让他满腹狐疑。
 

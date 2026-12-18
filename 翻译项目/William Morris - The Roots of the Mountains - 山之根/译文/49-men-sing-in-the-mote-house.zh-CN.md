@@ -6,9 +6,10 @@ Then strode the Warriors of the Wolf over the bodies of the slain on to the dais
 "Chieftain, the Alderman of Burgdale sendeth me hither to say a word to thee; even this, which I am to tell to thee and the War-leader both: It is most true that our kinswoman the Bride will not die, but live. So help me, the Warrior and the Face! This is the word of the Alderman."
 
 ===Chinese===
+
 于是狼族的武士们踏过阵亡者的尸身，大步走上自家厅堂的高台；民强牵着日光的手，此时他的剑已归鞘，面色也已平复，唯仍肃穆悲戚。然而他方踏上高台，便有一个狼族的瘦削少年侧身挤过人群，来到民强跟前，对他这样说道：
 
-"首领，堡谷的长老遣我前来向你传一句话；就是这一句，我须向你与战帅二人一同禀明：我们的族人新娘必不致死，必将存活。愿武士与面神助我！这便是长老的话。"
+「首领，堡谷的长老遣我前来向你传一句话；就是这一句，我须向你与战首二人一同禀明：我们的族人新娘必不致死，必将存活。愿武神与面神助我！这便是长老的话。」
 
 ===Original===
 When Folk-might heard this, his face changed and he hung his head; and Face-of-god, who was standing close by, beheld him and deemed that tears were falling from his eyes on to the hall-floor. As for him, he grew exceeding glad, and he turned to the Sun-beam and met her eyes, and saw that she could scarce refrain her longing for him; and he was abashed for the sweetness of his love. But she drew close up to him, and spake to him softly and said:
@@ -22,11 +23,11 @@ But she said: "O Gold-mane, I have no words. Is there no minstrelsy amongst us?"
 ===Chinese===
 民强闻言，面色一变，垂下头去；面神正立在近旁，看着他，只道是有泪自他眼中滴落到厅堂地上。至于面神，却欢喜非常，他转向日光，迎上她的目光，见她几乎按捺不住对他的渴慕；他为爱情之甘美所慑，竟有些忸怩。她却挨近他身，轻声对他说道：
 
-"今日便是弥补之日；然而我还期盼着另一日。当初在幽谷，我第一次见你向我走来，便觉得你是那样一位英武的武士，我的心几乎要跳出喉咙。而如今你更显得何等英武！因为战事已了，我们必将活下去。"
+「今日便是弥补之日；然而我还期盼着另一日。当初在幽谷，我第一次见你向我走来，便觉得你是那样一位英武的武士，我的心几乎要跳出喉咙。而如今你更显得何等英武！因为战事已了，我们必将活下去。」
 
-"是啊，"面神说，"再无人会妒忌我们的爱情了。你看你的哥哥，那铁石心肠的武士；他之所以落泪，是因为听说新娘将要活下来。那么放心吧，她一定不会拒绝他。啊，明日的世界该多么美好！"
+「是啊，」面神说，「再无人会妒忌我们的爱情了。你看你的哥哥，那铁石心肠的武士；他之所以落泪，是因为听说新娘将要活下来。那么放心吧，她一定不会拒绝他。啊，明日的世界该多么美好！」
 
-她却说："啊，金鬃，我已经说不出话来了。难道我们中间就没有一点弹唱之乐么？"
+她却说：「啊，金鬃，我已经说不出话来了。难道我们中间就没有一点弹唱之乐么？」
 
 ===Original===
 Now by this time were many of the men of the Wolf and the Woodlanders gathered on the dais of the Hall; and the Dalesmen noting this, and wotting that these men were now in their own Mote-house, withdrew them as they might for the press toward the nether end thereof. That the Sun-beam noted, and that all those about her save the War-leader were of the kindreds of the Wolf and the Woodland, and, still speaking softly, she said to Face-of-god:
@@ -38,11 +39,12 @@ He said: "Beloved, I am now become thy kindred and thine home, and it is meet fo
 She cast her eyes adown and answered not; and she fell a-pondering of how sorely she had desired that fair dale, and now she would leave it, and be content and more than content.
 
 ===Chinese===
-此时狼族与林中之民已有许多聚到厅堂的高台之上；谷民见此，又知这些人如今是在自家议事堂中，便尽力穿过拥挤的人群，向厅之下端退去。日光注意到这一点，也注意到身边除了战帅之外，都是狼族与林中氏族之人，便仍轻声对面神说道：
 
-"金鬃，我如今似乎站错了位置；因为此刻狼族正抬起头来，而我却要离开他了。我理应站在我的面神一族的人中间，反正我不久便要归到他们那里去了。"
+此时狼族与林中汉子已有许多聚到厅堂的高台之上；谷民见此，又知这些人如今是在自家议事堂中，便尽力穿过拥挤的人群，向厅之下端退去。日光注意到这一点，也注意到身边除了战首之外，都是狼族与林中氏族之人，便仍轻声对面神说道：
 
-他说："心爱的，我如今便是你的亲族、你的家了，你理应站在我的身边。"
+「金鬃，我如今似乎站错了位置；因为此刻狼族正抬起头来，而我却要离开他了。我理应站在我的面族之人中间，反正我不久便要归到他们那里去了。」
+
+他说：「心爱的，我如今便是你的亲族、你的家了，你理应站在我的身边。」
 
 她垂下目光，不作回答；心中却暗自思量：自己曾怎样苦苦渴慕那片丰美山谷，而如今竟要离它而去，却心甘情愿，且不止于心甘情愿。
 
@@ -208,4 +210,5 @@ Love them as ye love us that bore down our wrong!
 So they sang in the Hall; and there was many a man wept, as the song ended, for those that should never see the good days of the Dale, and all the joy that was to be; and men swore, by all that they loved, that they would never forget those that had fallen in the Winning of Silverdale; and that when each year the Cups of Memory went round, they should be no mere names to them, but the very men whom they had known and loved.
 
 ===Chinese===
-他们便在厅堂中如此歌吟；一曲既终，许多人落下泪来——为了那些再不能见到堡谷好时光、再不能见到一切将临之乐的人；众人凭着所爱之一切起誓，绝不忘却那些在夺取银谷之战中阵亡的人；并誓道：日后每年忆念之杯轮流传饮之时，他们于众人绝非徒具其名，而是众人曾相识、曾相爱的血肉之躯。
+
+他们便在厅堂中如此歌吟；一曲既终，许多人落下泪来——为了那些再不能见到此谷好时光、再不能见到一切将临之乐的人；众人凭着所爱之一切起誓，绝不忘却那些在夺取银谷之战中阵亡的人；并誓道：日后每年忆念之杯轮流传饮之时，他们于众人绝非徒具其名，而是众人曾相识、曾相爱的血肉之躯。

@@ -1,4 +1,4 @@
-## I Rambles in Modern Troy / 一 现代特洛伊漫游
+## I Rambles in Modern Troy / 第一章 现代特洛伊漫游
 ===Original===
 
 Three chapters in the story of my life﻿—three periods, distinct and well defined, yet consecutive﻿—beginning when I had not completed twenty-five years and finishing before thirty, will probably prove the most eventful of all. To the very end they will come back oftenest to memory and seem more vivid than all the other years of existence﻿—the four-and-twenty I had already lived, and the, say, forty or forty-five﻿—I hope it may be fifty or even sixty﻿—which are to follow. For what soul in this wonderful, various world would wish to depart before ninety! The dark as well as the light, its sweet and its bitter, make me love it.
@@ -30,8 +30,7 @@ I need not linger on the events which took us to the Banda﻿—our nocturnal fl
 This charming state of things came to an end at length in a somewhat curious manner. One night, before we had been a month in the hotel, I was lying wide awake in bed. It was late; I had already heard the mournful, long-drawn voice of the watchman under my window calling out, “Half-past one and cloudy.”
 
 ===Chinese===
-
-我毋庸细表引我们来到东岸区（Banda Orientál）的种种曲折——我们如何趁夜从帕基塔（Paquíta）位于彭巴草原（pampas）的避暑庄园逃走；如何在首都被窝藏并秘密成婚，随后向北潜逃至圣菲（省）（Santa Fe）；我们在那里度过的七八个月略带忧患却又甜蜜的幸福时光；以及最后为了寻找前往异国远方的客船而秘密潜回布宜诺斯艾利斯（Buenos Aires）的经过。在得知无法立刻扬帆前往英格兰后，我们便登上一艘小船渡海前往蒙得维的亚（Montevideo）。当时我们成婚约莫八个月，沉浸在非比寻常的幸福中，人们都说我们是横渡拉普拉塔河（the Plata）的最为般配的一对璧人。或许这不过是旁人委婉暗示我们既年少又懵懂罢了；无论如何，一抵达举目无亲的蒙得维的亚，我们便住进了一家昂贵的高级旅舍，过了两三周挥金如土的阔绰日子，仿佛我们随身携带的一点点金币是取之不尽的聚宝盆。并肩坐在宾客如云的餐厅小桌旁，在我自以为旁人都在投来艳羡赞叹的目光中，我们彼此低声互吐柔情蜜语，只觉得这便是极乐之境。我还记得，当某个邻座结识不过片刻的旅人执意搭讪、打断我们绵绵情话时，我们总会感到无端恼火。为了摆脱这些出于好意的不速之客，我们常漫步于海滩，有时在礁石丛中坐上数小时，看着潮水涌来，直至上涨的浪涛逼得我们不得不挪窝。能厮守在一起，能享有自由，能知晓在这浩荡宽广的大河对岸，便是那些因我们的所作所为而深感被冒犯的人，这一切在我们心中竟是如此美妙。
+我毋庸细表引我们来到东岸区（Banda Orientál）的种种曲折——我们如何趁夜从帕基塔（Paquíta）位于彭巴草原（pampas）的避暑庄园逃走；如何在首都藏匿并秘密成婚，随后向北潜逃至圣菲（省）（Santa Fe）；我们在那里度过的七八个月略带忧患却又甜蜜的幸福时光；以及最后为了寻找带我们离开这个国家的客船而秘密潜回布宜诺斯艾利斯（Buenos Aires）的经过。忧患的幸福！啊，是的，我最大的隐忧便在于凝望她——我终生的伴侣——在她显得最楚楚动人的时刻：她是那样娇小玲珑，深蓝如紫罗兰般的双眸、丝绸般柔滑的乌发，以及娇嫩粉润而微带橄榄色的肌肤，显得如此纤弱！而我竟将她夺走了——偷走了——从她天然的庇护者身边，从那个将她捧若神明的家宅中偷了出来；我既异族又异教，身无长物，更因拐带她而触犯了律法。但这些暂且不提。我的行记便从这里起笔：当我们安然置身于小船之上，布宜诺斯艾利斯的座座塔楼在西方迅速隐去，我们开始摆脱忧惧，全身心沉醉于对眼前乐事的憧憬之中。然而风浪很快便打断了我们的狂喜，帕基塔委实不善航海，因此有好几个钟头我们吃尽了苦头。次日，一阵和顺的西北风骤起，送着我们如飞鸟般掠过那些毫不讨喜的浑红波涛；傍晚时分，我们终于在避难之城蒙得维的亚（Montevideo）登岸。我们住进一家旅舍，一连数日过得快活无比，彼此厮守沉醉；每当我们漫步海滩，凝望落日以神秘的烈焰点燃天穹、河水以及赋予这座城市名号的那座巍峨山丘，并想起我们正遥望着布宜诺斯艾利斯的彼岸时，一想到世界上最宽阔的河流正横亘在我们与那些多半因我们的所作所为而倍感冒犯的人们之间，心中便不由得升起一阵惬意。
 
 这般迷人的光景，最终却以一种颇为奇特的方式戛然而止。在旅店住下尚未满月的一个深夜，我躺在床上毫无睡意。夜色已深，我已听见窗下更夫那凄婉悠长的报更声：“一点半，天阴。”
 
@@ -106,14 +105,9 @@ Notwithstanding the excessive heats we were just then having, many wild flowers 
 “Whichever way I turn,” I said, “I see before me one of the fairest habitations God has made for man: great plains smiling with everlasting spring; ancient woods; swift, beautiful rivers; ranges of blue hills stretching away to the dim horizon. And beyond those fair slopes, how many leagues of pleasant wilderness are sleeping in the sunshine, where the wild flowers waste their sweetness and no plough turns the fruitful soil, where deer and ostrich roam fearless of the hunter, while over all bends a blue sky without a cloud to stain its exquisite beauty? And the people dwelling in yon city﻿—the key to a continent﻿—they are the possessors of it all. It is theirs, since the world, out of which the old spirit is fast dying, has suffered them to keep it. What have they done with this their heritage? What are they doing even now? They are sitting dejected in their houses, or standing in their doorways with folded arms and anxious, expectant faces. For a change is coming: they are on the eve of a tempest. Not an atmospheric change; no blighting simoom will sweep over their fields, nor will any volcanic eruption darken their crystal heavens. The earthquakes that shake the Andean cities to their foundations they have never known and can never know. The expected change and tempest is a political one. The plot is ripe, the daggers sharpened, the contingent of assassins hired, the throne of human skulls, styled in their ghastly facetiousness a Presidential Chair, is about to be assaulted.
 
 ===Chinese===
+尽管当时酷热难当，山坡上却盛开着簇簇野花，使其恍若一座浑然天成的花园。当我登上冠于峰顶的那座古废垒时，我爬上一堵残墙，歇息了半个钟头，任由河面上吹来的清风拂面，尽情饱览眼前的胜景。我并未忘却自己造访这处制高点的严肃使命，只巴望我即将吐出口的诅咒能化作一块松脱的巨岩滚落山坡，一路轰隆跃下山麓，径直飞越海湾，狠狠砸穿对岸那座罪孽深重的城池，令其满目疮痍、惊骇欲绝。
 
-尽管当时酷热难当，山坡上却盛开着簇簇野花，恍若一座浑然天成的花园。当我登上冠于峰顶的那座古废垒时，我爬上一堵残墙，脱下帽子让凉风吹拂我的头发；接着，我转身面朝那座城池，将我满腔的愤懑与刻骨的义愤尽数倾注于如下一番演说之中：
-
-“显赫的蒙得维的亚城啊，”我开口道，“你因自身的美丽而矜夸，因扼守世界第一大河的入海咽喉而自满，因‘拉普拉塔女王’的封号而骄傲，更因在‘蒙得维的亚十年围城’中抗击暴君罗萨斯（Rosas）而名扬天下！美丽的城池啊，你的街巷却为你儿女的鲜血所玷污；你已被洗劫一空；在你满目疮痍的废墟上，你如同拉结痛哭自己的儿女，不肯受安慰，因为他们都不在了！然而你在暗地里却在窃喜；你在心底暗暗说道：‘我的儿女尽是反贼恶犬；他们嗜血成性，我便赐鲜血作他们的浆饮，教他们沉醉在自己的热血之中。’因此，你必将覆亡，大地上你存在的污痕必被荡涤一空！
-
-“还有你，东岸区，你头顶明媚的天空，脚踏微笑的碧绿原野，骑士纵马驰骋纵横全境，竟无一道篱笆或壕沟加以阻拦，愿同一道诅咒也降临在你头上！那是何等广袤而秀美的疆土，宽广得足以容纳无数繁华城邦与万千家园；丘陵、峡谷、林木与江河星罗棋布，产物丰饶，应有尽有，但凡你治下的子民有一小撮懂得克己安分、爱好和平、勤劳耕作，便足以与人间任何强邦并驾齐驱！然而你却成了党争、谋杀与劫掠的温床，你是革命之邦！你是一窝凶顽孽障的巢穴，他们蔑视一切良善，专事滋养毁灭与可憎的劣行。
-
-“而如今，他们却成了这片土地的主人。既是他们的，也是因为旧日的尚武精神在这个世界上正迅速消亡，世人才容忍他们继续霸占下去。面对这份祖产，他们都做了些什么？他们眼下又在干些什么？他们垂头丧气地蜷缩在自家屋里，或是抱臂伫立在门洞前，面带忧心忡忡、惊惶张望的神色。因为剧变将至，他们正处于风暴的前夕。这绝非天象的变幻；既无摧枯拉朽的热风横扫田野，亦无火山喷发遮蔽澄澈的天穹。安第斯山麓那些令城池地动山摇的大震，他们素来未曾遭遇，也注定无从知晓。万众屏息等待的剧变与风暴乃是政局的狂澜。阴谋业已成熟，短匕已然磨砺，行刺的凶手已受雇就位，而那张被他们阴森谑称为‘总统宝座’的白骨王座，转眼便要遭受狂攻强袭！”
+“无论我转向何方，”我开口道，“映入眼帘的皆是上帝为人类造就的最秀美居所之一：微笑着永恒春意的辽阔平原、古老的林莽、湍急秀丽的河流、一路绵延至朦胧天际的苍翠山峦。而在那些柔美的山坡之外，还有多少里格宜人的荒野正沉睡在阳光之中——野花在那里徒然挥洒芬芳，从未有犁铧翻动那片肥沃的泥土，野鹿与美洲鸵无惧猎人地悠然漫步，头顶则穹窿般覆着一碧如洗、纤云不染的绝美蓝天。然而，栖居在彼处那座大陆门户之城的人们——他们却拥有这一切。这片土地归他们所有，因为旧日精神正迅速消亡的这个世界，容忍他们继续据为己有。面对这份祖产，他们都做了些什么？他们眼下又在干些什么？他们垂头丧气地蜷缩在自家屋里，或是抱臂伫立在门洞前，面带忧心忡忡、惊惶张望的神色。因为剧变将至，他们正处于风暴的前夕。这绝非天象的变幻；既无摧枯拉朽的热风横扫田野，亦无火山喷发遮蔽澄澈的天穹。安第斯山麓那些令城池地动山摇的大震，他们素来未曾遭遇，也注定无从知晓。万众屏息等待的剧变与风暴乃是政局的狂澜。阴谋业已成熟，短匕已然磨砺，行刺的凶手已受雇就位，而那张被他们阴森谑称为‘总统宝座’的白骨王座，转眼便要遭受狂攻强袭。”
 
 ===Original===
 
@@ -123,11 +117,11 @@ It is long, weeks or even months, perhaps, since the last wave, crested with blo
 
 ===Chinese===
 
-“距离上一道泛着血色泡沫的巨浪将毁灭的洪流席卷全境，已经过去许久了，或许有几周，乃至数月；因此，人人正该打起精神，准备承受下一波巨浪的冲击。我们认定拔除荆棘蒺藜、排干瘴气沼泽、消灭鼠蛇蛇蝎乃理所应当；可倘若要把这群披着人皮的凶残之徒赶尽杀绝，大抵又会被斥为有违道德吧！正是这帮暴民，其罪行盖过古往今来一切恶徒，致使一整座大洲的名号沦为全球鄙夷与谴责的笑柄，在全人类的鼻息中散发着恶臭！
+“距离上一道泛着血色泡沫的巨浪将毁灭的洪流席卷全境，已经过去许久了，或许有几周，乃至数月；因此，人人正该打起精神，准备承受下一波巨浪的冲击。我们认定拔除荆棘蒺藜、排干瘴气沼泽、消灭鼠辈与毒蛇乃理所应当；可倘若要把这群披着人皮的凶残之徒赶尽杀绝，大抵又会被斥为有违道德吧！正是这帮暴民，其罪行盖过古往今来一切恶徒，致使一整座大洲的名号沦为全球鄙夷与谴责的笑柄，在全人类的鼻息中散发着恶臭！
 
 “我敢起誓，若在这片土地上再盘桓下去，我自己也会变成密谋造反的乱党。啊，倘若能有一千名来自德文郡和萨默塞特郡的热血男儿与我并肩于此，每个人脑中都燃烧着如我一般炽烈的狂念！那将为全人类立下何等辉煌的功勋！我们将为日渐消逝的旧日英格兰的荣耀发出何等惊天动地的欢呼！那街巷中涌流的鲜血将前所未有，或者说，唯有当年英国刺刀将其扫荡一空时方可比拟。而在那之后，和平必将降临，大地上的青草与花朵受此猩红骤雨的浇灌，也必将更加青翠明艳。
 
-“一想到就在五十年前，脚下这些穹顶与塔楼之上还曾飘扬着圣乔治的神圣十字旗，岂不令人痛如嚼蜡、苦甚苦胆！世间再没有比这更神圣的十字军东征，再没有比这更崇高的征服宏图了——那本是为了从无耻之徒手中夺取这片秀丽河山，使其永世归属于伟大的英格兰王国。假若今日尚在吾邦之手，这片明媚无冬的乐土，这座扼守世界至巨河流之门的要邑，又该是何等气象！更何况，这本是为英格兰堂堂正正赢来的，既非巧取豪夺，亦非金银收买，而是以古老撒克逊人的刚硬铁拳、踏着守军堆积如山的尸首攻克拿下的；然而在如此浴血告捷之后，它竟被这般丢失了——说来谁肯置信？——并非战败，而是被一伙根本不配冠以不列颠之名的懦夫不发一枪一弹拱手相让！此时此刻，独自端坐在这山巅之上，每每思及此节，我的脸颊便火辣辣地烧灼——这千载难逢的辉煌契机，竟就此万劫不复！”
+“一想到就在五十年前，脚下这些穹顶与塔楼之上还曾飘扬着圣乔治的神圣十字旗，岂不令人苦如茵陈与苦胆！世间再没有比这更神圣的十字军东征，再没有比这更崇高的征服宏图了——那本是为了从无耻之徒手中夺取这片秀丽河山，使其永世归属于伟大的英格兰王国。假若今日尚在吾邦之手，这片明媚无冬的乐土，这座扼守世界至巨河流之门的要邑，又该是何等气象！更何况，这本是为英格兰堂堂正正赢来的，既非巧取豪夺，亦非金银收买，而是以古老撒克逊人的刚硬铁拳、踏着守军堆积如山的尸首攻克拿下的；然而在如此浴血告捷之后，它竟被这般丢失了——说来谁肯置信？——并非战败，而是被一伙根本不配冠以不列颠之名的懦夫不发一枪一弹拱手相让！此时此刻，独自端坐在这山巅之上，每每思及此节，我的脸颊便火辣辣地烧灼——这千载难逢的辉煌契机，竟就此万劫不复！”
 
 ===Original===
 

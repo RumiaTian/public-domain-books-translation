@@ -110,7 +110,7 @@ Mrs. Tidger read it through hastily, and then snatching the baby from her lap, h
 
 「波莉，你不觉得这是个骗局吧？」她问道。
 
-「骗局？」她姐姐说，「当然不是。律师不开玩笑，他们的工夫金贵着呢。没错，你是女继承人了，安，我替你高兴。哪怕是我自个儿得了这笔钱，也不能比这更高兴。」
+「骗局？」她妹妹说，「当然不是。律师不开玩笑，他们的工夫金贵着呢。没错，你是女继承人了，安，我替你高兴。哪怕是我自个儿得了这笔钱，也不能比这更高兴。」
 
 ===Original===
 She kissed her again, and going to pat her back once more, discovered that she had sunk down sufficiently low in her chair to obtain the protection of its back.
@@ -208,7 +208,7 @@ Mr. Tidger gazed at her open-mouthed, and taking advantage of that fact, blew ou
 
 蒂杰尔太太咬着嘴唇，轻蔑地朝他直摇头。「说得再明白不过了，蒂杰尔，我能说得多白就多白，」她板着脸说，「——他们打的是安和她那点钱的主意。」
 
-蒂杰尔先生目瞪口呆地望着她，并趁着嘴还张着这一有利态势，一口气吹灭了蜡烛，好遮掩自己的狼狈。「什么！」他茫茫然地说，「在她这把年纪？」
+蒂杰尔先生目瞪口呆地望着她，并趁着嘴还张着这一有利态势，吹灭了蜡烛，好遮掩自己的狼狈。「什么！」他茫茫然地说，「在她这把年纪？」
 
 ===Original===
 “Watch ’em to-morrer,” said his wife.
@@ -472,7 +472,7 @@ Mr. Miller looked doubtful; then he put his great fingers to his lips by way of 
 “That’s easy enough,” said the dealer, and repeated the offense.
 
 ===Chinese===
-「有人天生就会下跳棋，」普伦太太谦虚地说，「跟弹个手指头一样容易。」
+「有人天生就会下跳棋，」普伦太太谦虚地说，「跟亲一下手指头一样容易。」
 
 米勒先生面露疑惑；随即把他的粗手指放到唇边试验了一番，再让它们确凿无疑地朝那位寡妇的方向落下去。普伦太太低下头，几乎红了脸。木匠夫妇悲愤交加地对视一眼。
 

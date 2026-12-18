@@ -1,4 +1,4 @@
-## XIII / XIII
+## XIII / 第十三章
 
 ===Original===
 Mr. Glowry was much surprised, on occasionally visiting Scythrop's tower, to find the door always locked, and to be kept sometimes waiting many minutes for admission: during which he invariably heard a heavy rolling sound like that of a ponderous mangle, or of a wagon on a weighing-bridge, or of theatrical thunder.
@@ -296,7 +296,7 @@ Marionetta opened her eyes and fixed them on Celinda; Celinda in return fixed he
 
 「怎么，先生！您挑的就是他？」
 
-「正是；他若也是你挑的，我们爷俩这可是生平头一回流想到一处去。」
+「正是；他若也是你挑的，我们爷俩这可是生平头一回想到一处去。」
 
 「他不是我挑的，先生。这位小姐有先来的名分：我弃了他。」
 

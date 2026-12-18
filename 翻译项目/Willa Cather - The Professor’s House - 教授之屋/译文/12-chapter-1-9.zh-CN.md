@@ -19,7 +19,8 @@ Augusta laughed. "You are a funny man, Doctor St. Peter. If anyone else said the
 "It doesn't matter. What they think today, they'll forget tomorrow." He was walking beside Augusta, with a slack, indifferent stride, very unlike the step he had when he was full of something. "That reminds me: I've been wanting to ask you a question. That passage in the service about the Mystical Rose, Lily of Zion, Tower of Ivory—is that the Magnificat?"
 
 ===Chinese===
-「您还去旧屋吗，教授？」她责备似的问道，脸从他硬挺的黑毛领和硬挺的黑帽子之间朝他笑着。
+
+「您还去旧屋吗，教授？」她责备似的问道，脸从她硬挺的黑毛领和硬挺的黑帽子之间朝他笑着。
 「哦，是的，奥古斯塔，可不一样了。我想念您呀。如今我的女士们到了傍晚再没有新衣裳穿了。您什么时候不进来给她们打扮打扮，给我个惊喜呢？我喜欢看她们打扮得漂漂亮亮的。」
 奥古斯塔笑了。「您这个人真逗，圣彼得博士（Doctor St. Peter）。换了别人在课堂上说您说的那些话，我非骇坏了不可。可我总对人说，您说的话有一半不是当真的。」
 「那请问，您怎么知道我在课堂上说了些什么？」
@@ -85,10 +86,11 @@ He took a bunch and handed her a five-franc note. She had no change. Her husband
 "*Deux francs cinquante*," she repeated with painful tension. The price agreed upon had probably been a franc or a franc fifty. The man counted out the change to the student and looked at his wife with admiration. St. Peter was so pleased with his flowers that it hadn't occurred to him to get more; but all his life he had regretted that he didn't buy two bunches, and push their fortunes a little further. He had never again found dahlias of such a beautiful colour, or so charmingly arranged with bright chestnut-leaves.
 
 ===Chinese===
+
 「两个半法郎，先生（Deux francs cinquante, Monsieur），」她说着，带着一种孤注一掷的勇气。
 他拿了一束，递给她一张五法郎的票子。她找不开。她的丈夫在面包店里望着，夹着一条面包便跑了过来。
 「两个半法郎（Deux francs cinquante），」他走近时她朝他喊。他把手伸进口袋里摸索。
-「两个半法郎（Deux francs cinquante），」她痛苦而紧张地重复道。他们原先讲定的价钱大概是一个法郎、或一个半法郎。那男人数出零钱递给学生，钦慕地望了他的妻子一眼。圣彼得对他的花十分满意，竟没想着再多买几束；可他这一辈子都在后悔当时没有买下两束，让他们母子的运气再往前推一点。此后他再也没见过那种美丽颜色的大丽花，再也没见过配着亮栗子叶如此讨人喜欢的扎法。
+「两个半法郎（Deux francs cinquante），」她痛苦而紧张地重复道。他们原先讲定的价钱大概是一个法郎、或一个半法郎。那男人数出零钱递给学生，钦慕地望了他的妻子一眼。圣彼得对他的花十分满意，竟没想着再多买几束；可他这一辈子都在后悔当时没有买下两束，让他们一家人的运气再往前推一点。此后他再也没见过那种美丽颜色的大丽花，再也没见过配着亮栗子叶如此讨人喜欢的扎法。
 
 ===Original===
 A moment later he was strolling down the hill, wondering to whom he could give his bouquet, when a pathetic procession filed past him through the rain. The girls of a charity school came walking two and two, in hideous dark uniforms and round felt hats without ribbon or bow, marshalled by four black-bonneted nuns. They were all looking down, all but one—the pretty one, naturally—and she was looking sidewise, directly at the student and his flowers. Their eyes met, she smiled, and just as he put out his hand with the bouquet, one of the sisters flapped up like a black crow and shut the girl's pretty face from him. She would have to pay for that smile, he was afraid. Godfrey spent his day in the Luxembourg Gardens and walked back to the Gare St. Lazare at evening with nothing but his return ticket in his pocket, very glad to get home to Versailles in time for the family dinner.
@@ -100,15 +102,15 @@ A moment later he was strolling down the hill, wondering to whom he could give h
 When he first went to live with the Thieraults, he had found Madame Thierault severe and exacting, stingy about his laundry and grudging about the cheese and fruit he ate for dinner. But in the end she was very kind to him; she never pampered him, but he could depend upon her. Her three sons had always been his dearest friends. Gaston, the one he loved best, was dead—killed in the Boxer uprising in China. But Pierre still lived at Versailles, and Charles had a business in Marseilles. When he was in France their homes were his. They were much closer to him than his own brothers. It was one summer when he was in France, with Lillian and the two little girls, that the idea of writing a work upon the early Spanish explorers first occurred to him, and he had turned at once to the Thieraults. After giving his wife enough money to finish the summer and get home, he took the little that was left and went down to Marseilles to talk over his project with Charles Thierault fils, whose mercantile house did a business with Spain in cork. Clearly St. Peter would have to be in Spain as much as possible for the next few years, and he would have to live there very cheaply. The Thieraults were always glad of a chance to help him. Not with money—they were too French and too logical for that. But they would go to any amount of trouble and no inconsiderable expense to save him a few thousand francs.
 
 ===Chinese===
-他刚去和蒂罗一家同住时，他觉得蒂罗太太（Madame Thierault）又严厉又苛刻，计较他的洗衣，舍不得他晚饭时吃的奶酪和水果。可到头来她对他非常好；她从不娇惯他，但他凡事可以倚仗她。她的三个儿子一向是他最亲爱的朋友。他最爱的那个，加斯东（Gaston），已经死了——在中国义和团（Boxer）事变中阵亡。但皮埃尔（Pierre）仍住在凡尔赛，夏尔（Charles）在马赛（Marseilles）经商。他到法国时，他们的家就是他的家。他们比他自己的亲兄弟还亲。某年夏天，他在法国，和莉莲以及两个小女儿在一起，那时他第一次萌生了写一部关于早期西班牙探险家的著作的念头，他立刻便去找了蒂罗一家。他给妻子留下够过完夏天并回国的钱之后，便带着剩下的那一点，南下马赛去和夏尔·蒂罗子（Charles Thierault fils）商谈他的计划——夏尔的商行做的是与西班牙的软木生意。显然，圣彼得今后几年得尽可能地待在西班牙，而且得过得很省。蒂罗一家总是乐于有机会帮他的忙。不是用钱——他们太法国人、太讲逻辑，不会这么做。但他们会不厌其烦地奔波，不惜一笔不小的开销，只为他省下几千法郎。
+
+他刚去和蒂罗一家同住时，他觉得蒂罗太太（Madame Thierault）又严厉又苛刻，计较他的洗衣，舍不得他晚饭时吃的奶酪和水果。可到头来她对他非常好；她从不娇惯他，但他凡事可以倚仗她。她的三个儿子一向是他最亲爱的朋友。他最爱的那个，加斯东（Gaston），已经死了——在中国义和团（Boxer）事变中阵亡。但皮埃尔（Pierre）仍住在凡尔赛，夏尔（Charles）在马赛（Marseilles）经商。他到法国时，他们的家就是他的家。他们比他自己的亲兄弟还亲。某年夏天，他在法国，和莉莲以及两个小女儿在一起，那时他第一次萌生了写一部关于早期西班牙探险家的著作的念头，他立刻便去找了蒂罗一家。他给妻子留下够过完夏天并回国的钱之后，便带着剩下的那一点，南下马赛去和小夏尔·蒂罗（Charles Thierault fils）商谈他的计划——夏尔的商行做的是与西班牙的软木生意。显然，圣彼得今后几年得尽可能地待在西班牙，而且得过得很省。蒂罗一家总是乐于有机会帮他的忙。不是用钱——他们太法国做派、太讲逻辑，不会这么做。但他们会不厌其烦地奔波，不惜一笔不小的开销，只为他省下几千法郎。
 
 ===Original===
 That summer Charles kept him for three weeks in his oleander-buried house in the Prado, until his little brig, *L'Espoir*, sailed out of the new port with a cargo for Algeciras. The captain was from the Hautes-Pyrénées, and his spare crew were all Provençals, seamen trained in that hard school of the Gulf of Lyons. On the voyage everything seemed to feed the plan of the work that was forming in St. Peter's mind; the skipper, the old Catalan second mate, the sea itself. One day stood out above the others. All day long they were skirting the south coast of Spain; from the rose of dawn to the gold of sunset the ranges of the Sierra Nevadas towered on their right, snow peak after snow peak, high beyond the flight of fancy, gleaming like crystal and topaz. St. Peter lay looking up at them from a little boat riding low in the purple water, and the design of his book unfolded in the air above him, just as definitely as the mountain ranges themselves. And the design was sound. He had accepted it as inevitable, had never meddled with it, and it had seen him through.
 
 ===Chinese===
-那年夏天，夏尔把他留在普拉多（Prado）那座掩映在夹竹桃中的房子里住了三个星期，直到他那艘小双桅纵帆船「希望号」（*L'Espoir*）载着运往阿尔赫西拉斯（Algeciras）的货物从新港启航。船长是上比利牛斯（Hautes-Pyrénées）人，他那人数不多的船员全是普罗旺斯（Provençals）人，是在里昂湾（Gulf of Lyons）那所严酷的学校里磨炼出来的水手。在航程中，一切似乎都在滋养着圣彼得心中正在成形的著作的构想；那位船长，那位加泰罗尼亚（Catalan）老二副，还有大海本身。其中有一天胜过其余各日。他们一整天都沿着西班牙的南岸航行；从黎明的玫瑰色到日落的金色，内华达山脉（Sierra Nevadas）的群峰在他们右边巍然耸立，一座雪峰接一座雪峰，高得超乎想象，闪烁着水晶与黄玉的光泽。圣彼得躺在小小的船上——船低低地吃在紫色的水里——仰望着那些雪峰，他那部书的全局便在他头顶的空中展开，一如那些山脉本身一样分明。而那个全局是站得住的。他把它当作天经地义地接受了，从未对它擅加干预，而它也助他度过了全程。
 
----
+那年夏天，夏尔把他留在普拉多（Prado）那座掩映在夹竹桃中的房子里住了三个星期，直到他那艘小双桅纵帆船「希望号」（*L'Espoir*）载着运往阿尔赫西拉斯（Algeciras）的货物从新港启航。船长是上比利牛斯（Hautes-Pyrénées）人，他那人数不多的船员全是普罗旺斯（Provençals）人，是在里昂湾（Gulf of Lyons）那所严酷的学校里磨炼出来的水手。在航程中，一切似乎都在滋养着圣彼得心中正在成形的著作的构想；那位船长，那位加泰罗尼亚（Catalan）老二副，还有大海本身。其中有一天胜过其余各日。他们一整天都沿着西班牙的南岸航行；从黎明的玫瑰色到日落的金色，内华达山脉（Sierra Nevadas）的群峰在他们右边巍然耸立，一座雪峰接一座雪峰，高得超乎想象，闪烁着水晶与黄玉的光泽。圣彼得躺在小小的船上——船低低地吃在紫色的水里——仰望着那些雪峰，他那部书的全局便在他头顶的空中展开，一如那些山脉本身一样分明。而那个全局是站得住的。他把它当作天经地义地接受了，从未对它擅加干预，而它也助他度过了全程。
 
 ===Original===
 It was late on Christmas afternoon when the Professor got back to the new house, but he was in such a happy frame of mind that he feared nothing, not even a family dinner. He quite looked forward to it, on the contrary. His wife heard him humming his favorite air from *Matrimonio Segreto* while he was dressing.
@@ -127,11 +129,12 @@ Louie walked up and down, admiring his wife. "She carries off things like that, 
 "I think so." There was a shade of displeasure in Rosamond's voice, and she turned back into the hall to look for something. "Where are the violets you brought for Mamma?"
 
 ===Chinese===
+
 「还有，凯蒂（Kitty），你还没看见我的宝贝呢！你看怎么样？快瞧瞧。」
 「我正在瞧呢。太可爱了！」
 「你看，这金子很古旧。我费了好大劲才寻到的！你知道，她不喜欢招摇的东西，也不在乎东西本身的值钱不值钱。首先，它得美。」
 「嗯，美是确实美。」
-路易来回踱着，欣赏他的妻子。「她戴这种东西就是镇得住，是不是？可你也知道，她穿简单的我也喜欢。」他陷入了沉思，仿佛独自一人，在自言自语。「我一直记得第一次见到她那晚她戴的一只小手镯。一块镶嵌在银里的绿松石（a turquoise set in silver），对不对？对，一块镶嵌在黯淡银子里的绿松石。你还留着吗，罗西（Rosie）？」
+路易来回踱着，欣赏他的妻子。「她戴这种东西就是镇得住，是不是？可你也知道，她穿简单的我也喜欢。」他陷入了沉思，仿佛独自一人，在自言自语。「我一直记得第一次见到她那晚她戴的一只小手镯。一块镶嵌在银子里的绿松石（a turquoise set in silver），对不对？对，一块镶嵌在暗银里的绿松石。你还留着吗，罗西（Rosie）？」
 「我想还留着吧。」罗莎蒙德的声音里有一丝不悦，她转身回到门厅里去找什么。「你给妈妈（Mamma）带来的紫罗兰在哪儿？」
 
 ===Original===
@@ -158,6 +161,7 @@ Mrs. St. Peter came in, followed by the maid and the cocktails. Scott began the 
 "And it's that way about lots of things," said Louie a little plaintively.
 
 ===Chinese===
+
 「我们就是要带你，还有爸爸（Papa）一起。我们就是这么打算的。我带上他是为了安全起见。要是我在欧洲大陆独自跟两位这样美貌的女士同行，那是不能容忍的。准会有人寻衅吵架，亮出匕首，然后就成了哪个寡妇了，」他又转身对妻子说。
 「过来，路易。」圣彼得太太朝他招手。「我有件事要坦白。今晚怕是没有你的晚饭了。」
 「没有我的晚饭？」
@@ -165,8 +169,6 @@ Mrs. St. Peter came in, followed by the maid and the cocktails. Scott began the 
 「可谁说我不喜欢奶油浓汤和冰冻布丁了？」路易摊开双手，表示自己的无辜。「而且还有奶油四季豆（haricots verts）对吧？我猜着就是！这个我也喜欢。实话说吧，亲爱的，」他站到她面前，用手指点点她的下巴，「实话说，斯科特那些晚饭我都喜欢，是他不喜欢我的！不讲宽容的是他呀。」
 「你说得对，路易，」教授笑道。
 「好多事情上都是这样，」路易略带委屈地说。
-
----
 
 ===Original===
 "Kitty," said Scott as they were driving home that night, Kathleen in the driver's seat beside him, "that silver bracelet Louie spoke of was one of Tom's trinkets, wasn't it? Do you suppose she has some feeling for him still, under all this pompuosity?"

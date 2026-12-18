@@ -127,7 +127,7 @@ Now that I have told the reader the last of the story of Joanetti and Rose, it o
 It would be useless to dwell on the dimensions of my new room. It resembles my former one so closely that, at first sight, it might be mistaken for it, if the architect had not carefully made the ceiling slope downwards on the side towards the road, and thus given that angle to the roof which hydraulics require in order to carry off the rain. It lets in the light by a single window, two feet and a half wide and four feet high, raised from six to seven feet above the floor, which one reaches by a little ladder. The elevation of my window above the floor is one of those happy circumstances which may be ascribed either to chance or to the genius of the architect. The almost perpendicular rays of light which shone through it gave an air of mystery to my chamber. The ancient temple of the Pantheon is lighted in nearly the same way. Besides, no outside object could distract my attention. Just as sailors lost in a vast ocean see only sky and sea, I also beheld only the sky and my room, and the nearest outside objects which could claim my attention were the moon and the morning star; and this placed me in close relation with the sky and gave my thoughts a lofty fight, which they would never have had if I had fixed my abode on the ground floor. The window which I have just described was raised above the roof and made the most admirable lookout. Its height was so great above the horizon, that when the first rays of the sun struck it, it was still dark in the street. Thus I enjoyed one of the most delightful views you can imagine. But the most beautiful view fatigues us when we see it too often, the eye accustoms itself to it and then beholds it with indifference. Now the situation of my window preserved me from such a disaster, since I could never see the magnificent spectacle of the plain of Turin without climbing four or five steps, and, my delights being doled out to me, retained their original freshness and attraction. When I was tired and wished to give myself a pleasant recreation I used to finish my day by climbing up to my window.
 
 ===Chinese===
-我这间新房间的尺寸，说也多余。它同原先那间像得出奇，乍一看简直会认错，若不是建筑师细心地让天花板朝临街一侧倾下去，给屋顶留出水力学要求的那个角度好泻雨水。它靠一扇窗采光：窗宽两英尺半、高四英尺，离地板六到七英尺，得踩一架小梯子才够得着。我的窗子离地这般高，正是可以归功于机缘、也可以归功于建筑师天才的那种幸运。近乎垂直的光线从窗里照进来，给我的房间平添一种神秘气氛。古老的万神殿（Pantheon）大抵也是这样采光的。再说，屋外再没有一件东西能分我的心。正如迷失在汪洋里的水手眼里只有天和海，我也只望得见天和我的房间；够得着引我注意的最近的身外之物，就是月亮和启明星了。这把我同上天连在贴近的关系里，让我的思想有了高翔的姿式——倘若我把住处安在底层，那是断断不会有的。方才描绘的这扇窗高出屋脊，是最妙的瞭望台。它凌空之高，以致最初的几缕阳光打在窗上时，街上还没亮。于是我享有的一幅景致，美得你难以想象。可再美的景致看滥了也叫人疲倦，眼睛习惯了，也就熟视无睹。而我窗子的位置恰恰使我免了这场灾难：不看都灵平原那壮丽的奇观则已，要看就得爬四五级踏步；我的快乐这样按份发放，便保住了它最初的鲜美和魅力。累了、想给自己找点愉快的消遣时，我就以爬上窗台来结束这一天。
+我这间新房间的尺寸，说也多余。它同原先那间像得出奇，乍一看简直会认错，若不是建筑师细心地让天花板朝临街一侧倾下去，给屋顶留出水力学要求的那个角度好泻雨水。它靠一扇窗采光：窗宽两英尺半、高四英尺，离地板六到七英尺，得踩一架小梯子才够得着。我的窗子离地这般高，正是可以归功于机缘、也可以归功于建筑师天才的那种幸运。近乎垂直的光线从窗里照进来，给我的房间平添一种神秘气氛。古老的万神殿（Pantheon）大抵也是这样采光的。再说，屋外再没有一件东西能分我的心。正如迷失在汪洋里的水手眼里只有天和海，我也只望得见天和我的房间；够得着引我注意的最近的身外之物，就是月亮和启明星了。这把我同上天连在贴近的关系里，让我的思想有了高翔的姿势——倘若我把住处安在底层，那是断断不会有的。方才描绘的这扇窗高出屋脊，是最妙的瞭望台。它凌空之高，以致最初的几缕阳光打在窗上时，街上还没亮。于是我享有的一幅景致，美得你难以想象。可再美的景致看滥了也叫人疲倦，眼睛习惯了，也就熟视无睹。而我窗子的位置恰恰使我免了这场灾难：不看都灵平原那壮丽的奇观则已，要看就得爬四五级踏步；我的快乐这样按份发放，便保住了它最初的鲜美和魅力。累了、想给自己找点愉快的消遣时，我就以爬上窗台来结束这一天。
 
 ===Original===
 On the first step, the sky was still all that I could see; but soon the colossal church of the Superga came in view. Then the hill of Turin, on which it rests rises little by little before me, covered with forests and fruitful vineyards, proudly displaying to the setting sun its broad expanse of gardens and palaces, while some simple and modest houses appeared half hidden in its valleys to afford a retreat for the philosopher and to aid his meditations.
@@ -176,7 +176,7 @@ I immediately interrupted him, and my speech reflected the loftiness of my thoug
 ===Chinese===
 我立刻截住他的话头，而我的言辞，正无愧于我思想的高超。
 
-「我美丽邻人的可敬使者呀，」我用游吟诗人的语言说道，「你的双眼为何在浓密的眉毛底下发亮，像克隆巴（Cromba）黑森林里的两颗流星？你可爱的伴侣是一道光，我宁可死上一千次，也不愿搅扰她的安息。可你的面容啊，可敬的使者！你的面容阴沉得像卡莫拉（Camora）岩洞里最深的石窟，当聚拢的雷云遮暗了夜的脸，沉沉压在摩尔温（Morven）寂静止的原野上。」
+「我美丽邻人的可敬使者呀，」我用游吟诗人的语言说道，「你的双眼为何在浓密的眉毛底下发亮，像克隆巴（Cromba）黑森林里的两颗流星？你可爱的伴侣是一道光，我宁可死上一千次，也不愿搅扰她的安息。可你的面容啊，可敬的使者！你的面容阴沉得像卡莫拉（Camora）岩洞里最深的石窟，当聚拢的雷云遮暗了夜的脸，沉沉压在摩尔温（Morven）寂静的原野上。」
 
 ===Original===
 My neighbour, who had probably never read the poems of Ossian, most unfortunately mistook the enthusiastic strain which animated me for a fit of madness and appeared much embarrassed. As it was not my intention to offend him, I offered him a chair and begged him to be seated, but I beheld him retiring, quietly crossing himself, and saying in a low voice, “Mad, by Bacchus, quite mad!”
@@ -260,7 +260,7 @@ Each time that I gaze at the starlit sky I experience new pleasures and fresh de
 A melancholy thought, however, diminished the pleasure I experienced in indulging in these meditations. “How few there are,” said I, “who enjoy with me this sublime spectacle which heaven spreads out in vain for a sleepy world;” but, without taking into consideration those who are asleep, it would cost a very slight effort to those who are out walking, or to those who crowd out of the theatre to look up for a moment and admire the brilliant constellations which everywhere are blazing over their heads? No, the attentive spectators of Scapin or Jocrisse deign not to raise their eyes; they go doggedly home or elsewhere without dreaming that there is a sky. How strange! because they can see it often and for nothing they do not care about it. If the firmament were always veiled from us, and if the sight depended on a showman, the first boxes on the roof would be priceless, and the ladies of Turin would scramble for my garret window.
 
 ===Chinese===
-然而一桩扫兴的念头，减损了我沉潜在这些冥想里的乐趣。「能够同我一起欣赏这崇高奇观的，何其少啊，」我说，「上天把它白白铺开，给一个昏睡的世界！」可是，且不算那些睡着了的，那些出来走动的、那些从戏院里拥出来的人，抬头看上一眼、赞叹一番头顶处处辉耀的灿烂星座，要费多大的力气呢？不；斯卡潘（Scapin）和若克里丝（Jocrisse）的专注看客们不屑抬一抬眼皮；他们闷头走回家去或走到别处，做梦也想不到世上还有一片天。怪哉！因为他们看得见它、看得勤、又分文不花，他们就不把它当一回事。倘若天幕永远向我们遮起、这景致须凭一个戏班班主任才看得到，那么屋顶上的前排包厢便要价值连城，都灵的太太们要抢破头争我阁楼上的这扇窗了。
+然而一桩扫兴的念头，减损了我沉潜在这些冥想里的乐趣。「能够同我一起欣赏这崇高奇观的，何其少啊，」我说，「上天把它白白铺开，给一个昏睡的世界！」可是，且不算那些睡着了的，那些出来走动的、那些从戏院里拥出来的人，抬头看上一眼、赞叹一番头顶处处辉耀的灿烂星座，要费多大的力气呢？不；斯卡潘（Scapin）和若克里丝（Jocrisse）的专注看客们不屑抬一抬眼皮；他们闷头走回家去或走到别处，做梦也想不到世上还有一片天。怪哉！因为他们看得见它、看得勤、又分文不花，他们就不把它当一回事。倘若天幕永远向我们遮起、这景致须凭一个戏班班主才看得到，那么屋顶上的前排包厢便要价值连城，都灵的太太们要抢破头争我阁楼上的这扇窗了。
 
 ===Original===
 “Oh! if I were a King,” said I, seized with just indignation, “every night I would have a bell sounded, and compel my subjects of every age, sex, and condition, to place themselves at their windows and look at the stars.” At this point, reason, which, in my kingdom, has only a disputed right of remonstrance, was more than usually successful in the representations that she made to me on the subject of the arbitrary edict, which I desired to proclaim to my subjects. “Sire,” said she, “will not your Majesty deign to make an exception in favour of rainy nights, for then the heavens being clouded over﻿—”
@@ -396,7 +396,7 @@ However, since, even in the most embarrassing situations of my life, I have alwa
 The preceding chapters will be sufficient defence to a charge of Mme. de Hautcastel, who ventured to complain of my first voyage, because there was no lovemaking in it. She will not be able to make a similar complaint against this new voyage; and although my adventure with my lovely neighbour had not been carried very far, I assure you that I derived more satisfaction from it than from many others which had made me feel extremely happy on account of there being no rival attraction.
 
 ===Chinese===
-前面这几章，足够答复奥特卡斯尔夫人的一项指控了——她竟敢抱怨我的第一次旅行，说里头没有爱情的章节。这一回她再作不出同样的抱怨了；虽然我同可爱的邻人这段奇遇没有走得很远，我敢向你担保：比起好些别叫我快活非常的艳遇来，我从这里头咂出的满足还要多些，因为这里头没有情敌分我的心。
+前面这几章，足够答复奥特卡斯尔夫人的一项指控了——她竟敢抱怨我的第一次旅行，说里头没有爱情的章节。这一回她再作不出同样的抱怨了；虽然我同可爱的邻人这段奇遇没有走得很远，我敢向你担保：比起好些别的叫我快活非常的艳遇来，我从这里头咂出的满足还要多些，因为这里头没有情敌分我的心。
 
 ===Original===
 Everyone enjoys life in his own way; but I should think myself wanting in what is due to the reader’s kindness, if I left him in ignorance of a discovery which, more than anything else, has contributed to my happiness. But it must be understood that this is in the strictest confidence, for it is nothing less than a new mode of making love, with greater advantages than the preceding one, and with none of its numerous drawbacks.
@@ -443,7 +443,7 @@ What sweet, yet melancholy pleasure would not a man of feeling experience in dra
 Beauty in distress has a particular claim on my heart, but the tribute of sympathy I owe to it, does not diminish the interest I take in those who are free from sorrow. This taste gives infinite variety to my pleasures, and enables me to pass, in turn, from the melancholy to the gay, and from sentimental meditation to hilarity.
 
 ===Chinese===
-患难中的美人，于我的心另有一重特别的债权；但我欠它的这份同情的贡赋，并不减我对那些无忧无愁的人们所怀的兴味。这口味使我的乐趣变化无穷，使我能从忧郁转到来喜、从感伤的冥想转到哄笑，轮流来去。
+患难中的美人，于我的心另有一重特别的债权；但我欠它的这份同情的贡赋，并不减我对那些无忧无愁的人们所怀的兴味。这口味使我的乐趣变化无穷，使我能从忧郁转到欢喜、从感伤的冥想转到哄笑，轮流来去。
 
 ===Original===
 And while reading ancient history I often fancy myself the hero of its amorous intrigues, and I thereby efface whole pages in those old chronicles of fate. Many a time have I stayed the murderous hand of Virginius, and saved the life of his unhappy daughter, a victim alike to extremes of crime and virtue. This event fills me with horror when I think of it; and I am not surprised that it was the cause of a revolution.
@@ -828,7 +828,7 @@ There is something in this that I cannot understand. How is it that men, disturb
 Thus ended the meditation which the clock of St. Philip’s had inspired. I should have pursued it further if I had not felt some scruples as to the correctness of the code of morality which I had set up; but being unwilling to search deeper into this doubtful question, I whistled the air of the “Follies of Spain,” which has the property of being able to change the current of my ideas when they take a gloomy turn. The effect was so instantaneous that, on the spot, I put an end to my ride on horseback.
 
 ===Chinese===
-圣菲利普教堂的钟引起的这场冥想，就这样收了场。本还可以想下去，只是我对自己立下的那部道德法典是否可靠起了几分疑虑；既不愿往这可疑的题目深处再探，我便吹起《西班牙的痴愚》（"Follies of Spain"）的调子——它有一宗好处：我的念头一旦转阴，便能叫它们改道。功效立竿见影，我当场便结束了骑在马上的这段旅程。
+圣菲利普教堂的钟引起的这场冥想，就这样收了场。本还可以想下去，只是我对自己立下的那部道德法典是否可靠起了几分疑虑；既不愿往这可疑的题目深处再探，我便吹起《西班牙的痴愚》（*Follies of Spain*）的调子——它有一宗好处：我的念头一旦转阴，便能叫它们改道。功效立竿见影，我当场便结束了骑在马上的这段旅程。
 
 ### XXXVIII / 三十八
 
@@ -860,7 +860,7 @@ Although usually I take no thought about the rapidity of its flight, there are c
 “Let us take advantage,” I exclaim, “of his rapid fight; let me not waste the moments I shall so shortly lose forever.” Wishing to make the most of this good resolve, at that instant I leaned forward so as to throw myself courageously into the breach, and I made that clacking noise, which has been used from time immemorial to urge on horses, but which it is quite impossible to describe in writing according to the rules of orthography.
 
 ===Chinese===
-「趁他飞得快，」我喊道，「我们也快些吧；莫要糟蹋这转瞬便要求远失去的时辰。」既存了这条好决心，我当时便把身子前倾，奋身往缺口里一扑，随后嘴里打出了那串自太古以来用来催马的咂舌声——只是那声音，任凭怎样的正字法规则，都没法落在纸面上。
+「趁他飞得快，」我喊道，「我们也快些吧；莫要糟蹋这转瞬便要永远失去的时辰。」既存了这条好决心，我当时便把身子前倾，奋身往缺口里一扑，随后嘴里打出了那串自太古以来用来催马的咂舌声——只是那声音，任凭怎样的正字法规则，都没法落在纸面上。
 
 ===Original===
 > gh! gh! gh!
@@ -902,4 +902,4 @@ How grand it is to be on a familiar footing with the night, the heavens, and the
 How often have I been duped by my trust in *them*? Here I was about to say something on this point, in a note which I have suppressed, because it was longer than all the text put together, and would have ruined the just proportions of my journey, whose brevity is its greatest merit.
 
 ===Chinese===
-我信不过*他们*的时候，何曾少过？本来我在这题目上还有几句要说，写在一则被我删去的按语里——因为它比正文全文加起来还长，会毁了我这趟旅行的匀称比例；而简短，正是它最大的美德。
+我因信任*他们*而上当的时候，何曾少过？本来我在这题目上还有几句要说，写在一则被我删去的按语里——因为它比正文全文加起来还长，会毁了我这趟旅行的匀称比例；而简短，正是它最大的美德。

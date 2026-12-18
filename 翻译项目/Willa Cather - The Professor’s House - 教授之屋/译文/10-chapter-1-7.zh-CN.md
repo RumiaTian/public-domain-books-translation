@@ -18,6 +18,7 @@ Early in November there was a picturesque snowstorm, and that day Kathleen telep
 "It's *taupe*."
 
 ===Chinese===
+
 「当然。我所有的东西都是他替我挑的，」罗莎蒙德骄傲地说。
 
 「嗯，他挑得不错。他知道什么适合你。」圣彼得继续满意地上下打量她。「凯瑟琳也要添几件新皮毛。你给她出主意了吗？」
@@ -26,7 +27,7 @@ Early in November there was a picturesque snowstorm, and that day Kathleen telep
 
 「没有吗？那你这件叫什么，是什么兽？」他天真地问，又用光着的手摸了摸那皮毛。
 
-「是 *taupe*（鼹鼠皮）。」
+「是鼹鼠皮（*taupe*）。」
 
 ===Original===
 "Oh, moleskin!" He drew back a little. "Couldn't be better for your complexion. And is it warm?"

@@ -862,7 +862,7 @@ Freder smiled. Then he began to laugh. He threw himself into a chair and laughed
 Joh Fredersen’s eyes were upon him.
 
 ===Chinese===
-“你说这儿没有一个魂灵……可我没看见你……在你搂着玛丽亚的时候……我是在做梦吧……我是疯了，对不对？……”
+“你说这儿没有一个魂灵……我并没有看见你……搂着玛丽亚……我是在做梦吧……我是疯了，对不对？……”
 
 “我向你担保，”约·弗雷德森说，“你进来找我的时候，这里既没有女人，也没有任何活着的魂灵……”
 

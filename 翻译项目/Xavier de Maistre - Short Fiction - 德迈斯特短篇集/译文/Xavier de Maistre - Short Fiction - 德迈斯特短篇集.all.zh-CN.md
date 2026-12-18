@@ -58,7 +58,7 @@ Can there be anything more natural or more just than to draw your sword upon a m
 Under such or like circumstances, you betake yourself to a meadow, and there, like Nicole and the “Bourgeois Gentilhomme,” you try to give the fourth cut while your adversary parries tierce; and, that vengeance may be fully satisfied, you present your naked breast to him, thus running the risk of being killed by your enemy, in order to be avenged.
 
 ===Chinese===
-在这类或类似的情形之下，你去到一片草地上，学妮科尔和《贵人迷》（“Bourgeois Gentilhomme”）的样，趁对手封第三势的当口，抢着补进第四剑；为了叫复仇心得到十足的满足，你还把赤裸的胸膛朝他迎上去——为了报仇，甘冒死在敌人手里的险。
+在这类或类似的情形之下，你去到一片草地上，学妮科尔和《贵人迷》（*Bourgeois Gentilhomme*）的样，趁对手封第三势的当口，抢着补进第四剑；为了叫复仇心得到十足的满足，你还把赤裸的胸膛朝他迎上去——为了报仇，甘冒死在敌人手里的险。
 
 ===Original===
 It is evident that such a custom is most reasonable. And yet, we sometimes meet with people who disapprove of so praiseworthy a course. But what is about of a piece with the rest of the business is, that the very persons who condemn the course we have described, and who would have it regarded as a grave error, would judge still more harshly anyone who refused to commit it. More than one unlucky wight has, by endeavoring to conform to their opinion, lost his reputation and his livelihood. So that, when people are so unfortunate as to have an affair of honor to settle, it would not be a bad plan to cast lots to see whether it shall be arranged according to law, or according to fashion. And as law and fashion are at variance, the judges might decide upon their sentence by the aid of dice﻿—and probably it is to some such decision as this that we should have to refer in order to explain how it came about that my journey lasted just two and forty days.
@@ -136,7 +136,7 @@ Ladies and gentlemen! Be as proud of your intellect as you please, but be very s
 I have experimented, I know not how oft, upon the union of these two heterogeneous creatures. I have, for instance, clearly ascertained that the soul can make herself obeyed by the animal, and that, by way of retaliation, the animal makes the soul act contrary to its own inclination. The one, as a rule, has the legislative, the other the executive power, but these two are often at variance. The great business of a man of genius is to train his animal well, in order that it may go alone, while the soul, delivered from this troublesome companion, can raise herself to the skies.
 
 ===Chinese===
-这两个异类造物的结合，我做过不知多少回实验。譬如说，我已清楚地查明：灵魂能够叫动物服从她；而动物也礼尚往来，叫灵魂去做违背自己心愿意愿的事。这一个照例握立法权，那一个握行政权，而两权时常顶牛。天才人物的大事业，就是把他的动物调教好，好让它独自走路，灵魂呢，脱开了这个累赘的伙伴，才能升上天去。
+这两个异类造物的结合，我做过不知多少回实验。譬如说，我已清楚地查明：灵魂能够叫动物服从她；而动物也礼尚往来，叫灵魂去做违背自己心愿的事。这一个照例握立法权，那一个握行政权，而两权时常顶牛。天才人物的大事业，就是把他的动物调教好，好让它独自走路，灵魂呢，脱开了这个累赘的伙伴，才能升上天去。
 
 ===Original===
 But this requires illustration. When, sir, you are reading a book, and an agreeable idea suddenly enters your imagination, your soul attaches herself to the new idea at once, and forgets the book, while your eyes follow mechanically the words and lines. You get through the page without understanding it, and without remembering what you have read. Now this is because your soul, having ordered her companion to read to her, gave no warning of the short absence she contemplated, so that the **other** went on reading what the soul no longer attended to.
@@ -168,7 +168,7 @@ How sublime, thought my soul, is the painter’s art! Happy is he who is touched
 While my soul was thus reflecting, the **other** went its way, Heaven knows whither! Instead of going to court, according to orders, it took such a turn to the left, that my soul just caught it up at Madame de Hautcastel’s door, full half a mile from the Palais Royal!
 
 ===Chinese===
-我的灵魂正这样想着，**另一个**只顾走它的路，天知道走到哪里去了！它不遵命令上宫廷，却朝左拐了那样一个大弯，我的灵魂好容易才在德·奥特卡斯尔夫人（Madame de Hautcastel）的门前追上它——那里离王宫足有半英里！
+我的灵魂正这样想着，**另一个**只顾走它的路，天知道走到哪里去了！它不遵命令上宫廷，却朝左拐了那样一个大弯，我的灵魂好容易才在奥特卡斯尔夫人（Madame de Hautcastel）的门前追上它——那里离王宫足有半英里！
 
 ===Original===
 Now I leave the reader to fancy what might have been the consequence had the truant visited so beautiful a lady alone.
@@ -216,7 +216,7 @@ Ah, why does he not leave to the **other** those carking cares and that tormenti
 But you must not let yourself think that instead of keeping my promise to describe my journey round my room, I am beating the bush to see how I can evade the difficulty. This would be a great mistake on your part. For our journey is really going on; and while my soul, falling back on her own resources, was in the last chapter threading the mazy paths of metaphysics, I had so placed myself in my armchair, that its front legs being raised about two inches from the floor, I was able, by balancing myself from left to right, to make way by degrees, and at last, almost without knowing it, to get close to the wall, for this is how I travel when not pressed for time. When there, my hand possessed itself by a mere mechanical effort, of the portrait of Madame de Hautcastel; and the **other** amused itself with removing the dust which covered it. This occupation produced a feeling of quiet pleasure, and the pleasure was conveyed to my soul, lost though it was in the vast plains of heaven. For it is well to observe that when the mind is thus travelling in space, it still keeps linked to the senses by a secret and subtle chain; so that, without being distracted from its occupations, it can participate in the peaceful joys of the **other**. But should this pleasure reach a certain pitch, or should the soul be struck by some unexpected vision, it forthwith descends swift as lightning, and resumes its place.
 
 ===Chinese===
-可你千万别以为我不去兑现描写绕室旅行的诺言，倒在这里敲草赶蛇、想法子绕开难点。你这样想就大错特错了。因为我们的旅行实实在在在进行着；上一章里，当我的灵魂靠着自己的资源、正在玄学的曲径里穿行时，我早把自己在扶手椅里安顿好了：椅子的两条前腿离地约有两英寸，我左右一摇一摆，便一点点向前挪，末了几乎不知不觉就挨到了墙边——时间不赶的时候，我就是这样旅行的。到了那里，我的手仅凭机械的一下就取到了德·奥特卡斯尔夫人的画像；**另一个**便自得其乐，擦起蒙在上面的灰来。这桩营生生出一种安静的愉快，愉快又传给了我那迷在天宇辽阔平原上的灵魂。因为须得留意：心智这样在太空遨游时，仍有一条隐秘而精微的链子同感官连着；所以它既不为手头的事分神，又能分享**另一个**的那些恬静的快乐。可这快乐一旦涨到某个高度，或灵魂被什么料想不到的景象击中，它便闪电般直坠下来，回到自己的位置上。
+可你千万别以为我不去兑现描写绕室旅行的诺言，倒在这里敲草赶蛇、想法子绕开难点。你这样想就大错特错了。因为我们的旅行实实在在在进行着；上一章里，当我的灵魂靠着自己的资源、正在玄学的曲径里穿行时，我早把自己在扶手椅里安顿好了：椅子的两条前腿离地约有两英寸，我左右一摇一摆，便一点点向前挪，末了几乎不知不觉就挨到了墙边——时间不赶的时候，我就是这样旅行的。到了那里，我的手仅凭机械的一下就取到了奥特卡斯尔夫人的画像；**另一个**便自得其乐，擦起蒙在上面的灰来。这桩营生生出一种安静的愉快，愉快又传给了我那迷在天宇辽阔平原上的灵魂。因为须得留意：心智这样在太空遨游时，仍有一条隐秘而精微的链子同感官连着；所以它既不为手头的事分神，又能分享**另一个**的那些恬静的快乐。可这快乐一旦涨到某个高度，或灵魂被什么料想不到的景象击中，它便闪电般直坠下来，回到自己的位置上。
 
 ===Original===
 And that is just what happened to me while dusting the picture. Whilst the cloth removed the dust, and brought to light those flaxen curls and the wreaths of roses that crowned them, my soul, from the sun, whither she had transported herself, felt a slight thrill of pleasure, and partook sympathetically of the joy of my heart. This joy became less indistinct and more lively, when, by a single sweep, the beautiful forehead of that charming face was revealed. My soul was on the point of leaving the skies in order to enjoy the spectacle. But had she been in the Elysian Fields, had she been engaged in a seraphic concert, she could not have stayed a single second longer when her companion, glowing with the work, seized a proffered sponge, and passed it at once over the eyebrows and the eyes, over the nose, over that mouth, ah heavens!﻿—my heart beats at the thought﻿—over the chin and neck! It was the work of an instant. The whole face seemed suddenly recalled into existence. My soul precipitated herself like a falling star from the sky. She found the **other** in a state of ecstasy, which she herself increased by sharing it. This strange and unexpected position caused all thought of time and space to vanish from my mind. I lived for a moment in the past, and, contrary to the order of nature, I grew young again. Yes, before me stands that adored one; ’tis she, her very self! She smiles on me, she will speak and own her love. That glance!﻿ ﻿… come, let me press thee to my heart, O, my loved one, my other self! Partake with me this intoxicating bliss! The moment was short, but ravishing. Cool reason soon reasserted her sway, and in the twinkling of an eye I had grown a whole year older. My heart grew icy cold, and I found myself on a level with the crowd of heedless ones who throng the earth.
@@ -230,7 +230,7 @@ And that is just what happened to me while dusting the picture. Whilst the cloth
 But we must not anticipate events. My hurry to communicate to the reader my system of the soul and animal caused me to abandon the description of my bed earlier than I ought to have done. When I have completed this description, I will continue my journey where I interrupted it in the last chapter. But let me pray you to bear in mind that we left one half of my ego four steps from my bureau, close to the wall, and holding the portrait of Madame de Hautcastel.
 
 ===Chinese===
-可我们不该预支后事。我急着向读者交代灵魂与动物的体系，竟把床的描写提前撂下了。等补完这段描写，我再从上一章打断的地方续起我的旅程。不过请你记住：我们把我的一半自我留在了离书桌四步、紧靠着墙的地方，手里还拿着德·奥特卡斯尔夫人的画像。
+可我们不该预支后事。我急着向读者交代灵魂与动物的体系，竟把床的描写提前撂下了。等补完这段描写，我再从上一章打断的地方续起我的旅程。不过请你记住：我们把我的一半自我留在了离书桌四步、紧靠着墙的地方，手里还拿着奥特卡斯尔夫人的画像。
 
 ===Original===
 In speaking of my bed, I forgot to recommend every man to have, if possible, a bed with rose and white furniture. There can be no doubt that colors so far affect us as to make us cheerful or sad, according to their hues. Now, rose and white are two colors that are consecrated to pleasure. Nature in bestowing them upon the rose has given her the crown of Flora’s realm. And when the sky would announce to the world a fine day, it paints the clouds at sunrise with this charming tint.
@@ -702,7 +702,7 @@ This is my grain of sand.
 “But what,” said Madame de Hautcastel to me one day﻿—“what if the music of Cherubini or Cimarosa differs from that of their predecessors? What care I if the music of the past make me laugh, so long as that of the present day touch me by its charms? Is it at all essential to my happiness that my pleasures should resemble those of my great-grandmother? Why talk to me of painting, an art which is only enjoyed by a very small class of persons, while music enchants every living creature?”
 
 ===Chinese===
-「可是，」一天德·奥特卡斯尔夫人对我说，「凯鲁比尼（Cherubini）、奇马罗萨（Cimarosa）的音乐同他们前辈的迥然不同，那又怎样？从前的音乐叫我发笑，只要今日的音乐以它的魅力打动我，与我何干？我的快乐须得同我曾祖母的一样，这对我的幸福顶要紧么？干吗同我谈绘画——一门只有很小一撮人享受得了的艺术，而音乐迷住的是一切活物？」
+「可是，」一天奥特卡斯尔夫人对我说，「凯鲁比尼（Cherubini）、奇马罗萨（Cimarosa）的音乐同他们前辈的迥然不同，那又怎样？从前的音乐叫我发笑，只要今日的音乐以它的魅力打动我，与我何干？我的快乐须得同我曾祖母的一样，这对我的幸福顶要紧么？干吗同我谈绘画——一门只有很小一撮人享受得了的艺术，而音乐迷住的是一切活物？」
 
 ===Original===
 I hardly know at this moment how one could reply to this observation, which I did not foresee when I began my chapter.
@@ -825,9 +825,9 @@ A thousand times have I seen ladies, aye, and gallants, too, forget at a ball th
 Who then can dispute the rank that I accord to it among the masterpieces of the art of Apelles?
 
 ===Chinese===
-女士们，她们的品味不会错，她们的裁决本该一锤定音——一进房间，第一瞥多半就落在这样画上。
+女士们，她们的品味不会错，她们的裁决本该一锤定音——一进房间，第一瞥多半就落在这幅画上。
 
-一千回我见过女士们、说实话还有情郎们，在舞会上忘了自己的情人和情人、忘了跳舞、忘了庆典的一切欢乐，只顾心满意足地端详这幅迷人的画，甚至在最热烈的四方舞当中，还不时赏它一瞥。
+一千回我见过女士们、说实话还有情郎们，在舞会上忘了自己的情郎和情人、忘了跳舞、忘了庆典的一切欢乐，只顾心满意足地端详这幅迷人的画，甚至在最热烈的四方舞当中，还不时赏它一瞥。
 
 那么，我把它排在阿佩莱斯（Apelles）艺术杰作之列的这个位次，还有谁能争呢？
 
@@ -923,7 +923,7 @@ Here, again, is a group of children, crouching together for protection from the 
 ===Chinese===
 因为，就在那些豪宅的门廊底下，躺着一大群苦命人，衣不蔽体，冻馁将死。这里是怎样一幕景象！但愿我书的这一页传遍宇宙！但愿人人都知道：在这座富庶的城里，多少可怜生灵在彻骨的寒夜里露天睡着，枕头不是街角的界石，就是宫殿的台阶。
 
-这边又是一群孩子，挤作一团躲避致命的寒冷；那边是一个抖索的妇人，连诉苦的声音都没有了。行人来来往往，对这幅司空见惯的景象无动于衷。车马的声浪、纵饮的喧呼、销魂的乐音，同这些不幸者的哀号搅在一处，不多不少，灌满人的耳朵，叫人只听见凄怆的不谐和。
+这边又是一群孩子，挤作一团躲避致命的寒冷；那边是一个抖索的妇人，连诉苦的声音都没有了。行人来来往往，对这幅司空见惯的景象无动于衷。车马的声浪、纵饮的喧呼、销魂的乐音，时常同这些不幸者的哀号搅在一处，灌满人的耳朵，叫人只听见凄怆的不谐和。
 
 ### XXX / 三十
 
@@ -1652,7 +1652,7 @@ Now that I have told the reader the last of the story of Joanetti and Rose, it o
 It would be useless to dwell on the dimensions of my new room. It resembles my former one so closely that, at first sight, it might be mistaken for it, if the architect had not carefully made the ceiling slope downwards on the side towards the road, and thus given that angle to the roof which hydraulics require in order to carry off the rain. It lets in the light by a single window, two feet and a half wide and four feet high, raised from six to seven feet above the floor, which one reaches by a little ladder. The elevation of my window above the floor is one of those happy circumstances which may be ascribed either to chance or to the genius of the architect. The almost perpendicular rays of light which shone through it gave an air of mystery to my chamber. The ancient temple of the Pantheon is lighted in nearly the same way. Besides, no outside object could distract my attention. Just as sailors lost in a vast ocean see only sky and sea, I also beheld only the sky and my room, and the nearest outside objects which could claim my attention were the moon and the morning star; and this placed me in close relation with the sky and gave my thoughts a lofty fight, which they would never have had if I had fixed my abode on the ground floor. The window which I have just described was raised above the roof and made the most admirable lookout. Its height was so great above the horizon, that when the first rays of the sun struck it, it was still dark in the street. Thus I enjoyed one of the most delightful views you can imagine. But the most beautiful view fatigues us when we see it too often, the eye accustoms itself to it and then beholds it with indifference. Now the situation of my window preserved me from such a disaster, since I could never see the magnificent spectacle of the plain of Turin without climbing four or five steps, and, my delights being doled out to me, retained their original freshness and attraction. When I was tired and wished to give myself a pleasant recreation I used to finish my day by climbing up to my window.
 
 ===Chinese===
-我这间新房间的尺寸，说也多余。它同原先那间像得出奇，乍一看简直会认错，若不是建筑师细心地让天花板朝临街一侧倾下去，给屋顶留出水力学要求的那个角度好泻雨水。它靠一扇窗采光：窗宽两英尺半、高四英尺，离地板六到七英尺，得踩一架小梯子才够得着。我的窗子离地这般高，正是可以归功于机缘、也可以归功于建筑师天才的那种幸运。近乎垂直的光线从窗里照进来，给我的房间平添一种神秘气氛。古老的万神殿（Pantheon）大抵也是这样采光的。再说，屋外再没有一件东西能分我的心。正如迷失在汪洋里的水手眼里只有天和海，我也只望得见天和我的房间；够得着引我注意的最近的身外之物，就是月亮和启明星了。这把我同上天连在贴近的关系里，让我的思想有了高翔的姿式——倘若我把住处安在底层，那是断断不会有的。方才描绘的这扇窗高出屋脊，是最妙的瞭望台。它凌空之高，以致最初的几缕阳光打在窗上时，街上还没亮。于是我享有的一幅景致，美得你难以想象。可再美的景致看滥了也叫人疲倦，眼睛习惯了，也就熟视无睹。而我窗子的位置恰恰使我免了这场灾难：不看都灵平原那壮丽的奇观则已，要看就得爬四五级踏步；我的快乐这样按份发放，便保住了它最初的鲜美和魅力。累了、想给自己找点愉快的消遣时，我就以爬上窗台来结束这一天。
+我这间新房间的尺寸，说也多余。它同原先那间像得出奇，乍一看简直会认错，若不是建筑师细心地让天花板朝临街一侧倾下去，给屋顶留出水力学要求的那个角度好泻雨水。它靠一扇窗采光：窗宽两英尺半、高四英尺，离地板六到七英尺，得踩一架小梯子才够得着。我的窗子离地这般高，正是可以归功于机缘、也可以归功于建筑师天才的那种幸运。近乎垂直的光线从窗里照进来，给我的房间平添一种神秘气氛。古老的万神殿（Pantheon）大抵也是这样采光的。再说，屋外再没有一件东西能分我的心。正如迷失在汪洋里的水手眼里只有天和海，我也只望得见天和我的房间；够得着引我注意的最近的身外之物，就是月亮和启明星了。这把我同上天连在贴近的关系里，让我的思想有了高翔的姿势——倘若我把住处安在底层，那是断断不会有的。方才描绘的这扇窗高出屋脊，是最妙的瞭望台。它凌空之高，以致最初的几缕阳光打在窗上时，街上还没亮。于是我享有的一幅景致，美得你难以想象。可再美的景致看滥了也叫人疲倦，眼睛习惯了，也就熟视无睹。而我窗子的位置恰恰使我免了这场灾难：不看都灵平原那壮丽的奇观则已，要看就得爬四五级踏步；我的快乐这样按份发放，便保住了它最初的鲜美和魅力。累了、想给自己找点愉快的消遣时，我就以爬上窗台来结束这一天。
 
 ===Original===
 On the first step, the sky was still all that I could see; but soon the colossal church of the Superga came in view. Then the hill of Turin, on which it rests rises little by little before me, covered with forests and fruitful vineyards, proudly displaying to the setting sun its broad expanse of gardens and palaces, while some simple and modest houses appeared half hidden in its valleys to afford a retreat for the philosopher and to aid his meditations.
@@ -1701,7 +1701,7 @@ I immediately interrupted him, and my speech reflected the loftiness of my thoug
 ===Chinese===
 我立刻截住他的话头，而我的言辞，正无愧于我思想的高超。
 
-「我美丽邻人的可敬使者呀，」我用游吟诗人的语言说道，「你的双眼为何在浓密的眉毛底下发亮，像克隆巴（Cromba）黑森林里的两颗流星？你可爱的伴侣是一道光，我宁可死上一千次，也不愿搅扰她的安息。可你的面容啊，可敬的使者！你的面容阴沉得像卡莫拉（Camora）岩洞里最深的石窟，当聚拢的雷云遮暗了夜的脸，沉沉压在摩尔温（Morven）寂静止的原野上。」
+「我美丽邻人的可敬使者呀，」我用游吟诗人的语言说道，「你的双眼为何在浓密的眉毛底下发亮，像克隆巴（Cromba）黑森林里的两颗流星？你可爱的伴侣是一道光，我宁可死上一千次，也不愿搅扰她的安息。可你的面容啊，可敬的使者！你的面容阴沉得像卡莫拉（Camora）岩洞里最深的石窟，当聚拢的雷云遮暗了夜的脸，沉沉压在摩尔温（Morven）寂静的原野上。」
 
 ===Original===
 My neighbour, who had probably never read the poems of Ossian, most unfortunately mistook the enthusiastic strain which animated me for a fit of madness and appeared much embarrassed. As it was not my intention to offend him, I offered him a chair and begged him to be seated, but I beheld him retiring, quietly crossing himself, and saying in a low voice, “Mad, by Bacchus, quite mad!”
@@ -1785,7 +1785,7 @@ Each time that I gaze at the starlit sky I experience new pleasures and fresh de
 A melancholy thought, however, diminished the pleasure I experienced in indulging in these meditations. “How few there are,” said I, “who enjoy with me this sublime spectacle which heaven spreads out in vain for a sleepy world;” but, without taking into consideration those who are asleep, it would cost a very slight effort to those who are out walking, or to those who crowd out of the theatre to look up for a moment and admire the brilliant constellations which everywhere are blazing over their heads? No, the attentive spectators of Scapin or Jocrisse deign not to raise their eyes; they go doggedly home or elsewhere without dreaming that there is a sky. How strange! because they can see it often and for nothing they do not care about it. If the firmament were always veiled from us, and if the sight depended on a showman, the first boxes on the roof would be priceless, and the ladies of Turin would scramble for my garret window.
 
 ===Chinese===
-然而一桩扫兴的念头，减损了我沉潜在这些冥想里的乐趣。「能够同我一起欣赏这崇高奇观的，何其少啊，」我说，「上天把它白白铺开，给一个昏睡的世界！」可是，且不算那些睡着了的，那些出来走动的、那些从戏院里拥出来的人，抬头看上一眼、赞叹一番头顶处处辉耀的灿烂星座，要费多大的力气呢？不；斯卡潘（Scapin）和若克里丝（Jocrisse）的专注看客们不屑抬一抬眼皮；他们闷头走回家去或走到别处，做梦也想不到世上还有一片天。怪哉！因为他们看得见它、看得勤、又分文不花，他们就不把它当一回事。倘若天幕永远向我们遮起、这景致须凭一个戏班班主任才看得到，那么屋顶上的前排包厢便要价值连城，都灵的太太们要抢破头争我阁楼上的这扇窗了。
+然而一桩扫兴的念头，减损了我沉潜在这些冥想里的乐趣。「能够同我一起欣赏这崇高奇观的，何其少啊，」我说，「上天把它白白铺开，给一个昏睡的世界！」可是，且不算那些睡着了的，那些出来走动的、那些从戏院里拥出来的人，抬头看上一眼、赞叹一番头顶处处辉耀的灿烂星座，要费多大的力气呢？不；斯卡潘（Scapin）和若克里丝（Jocrisse）的专注看客们不屑抬一抬眼皮；他们闷头走回家去或走到别处，做梦也想不到世上还有一片天。怪哉！因为他们看得见它、看得勤、又分文不花，他们就不把它当一回事。倘若天幕永远向我们遮起、这景致须凭一个戏班班主才看得到，那么屋顶上的前排包厢便要价值连城，都灵的太太们要抢破头争我阁楼上的这扇窗了。
 
 ===Original===
 “Oh! if I were a King,” said I, seized with just indignation, “every night I would have a bell sounded, and compel my subjects of every age, sex, and condition, to place themselves at their windows and look at the stars.” At this point, reason, which, in my kingdom, has only a disputed right of remonstrance, was more than usually successful in the representations that she made to me on the subject of the arbitrary edict, which I desired to proclaim to my subjects. “Sire,” said she, “will not your Majesty deign to make an exception in favour of rainy nights, for then the heavens being clouded over﻿—”
@@ -1921,7 +1921,7 @@ However, since, even in the most embarrassing situations of my life, I have alwa
 The preceding chapters will be sufficient defence to a charge of Mme. de Hautcastel, who ventured to complain of my first voyage, because there was no lovemaking in it. She will not be able to make a similar complaint against this new voyage; and although my adventure with my lovely neighbour had not been carried very far, I assure you that I derived more satisfaction from it than from many others which had made me feel extremely happy on account of there being no rival attraction.
 
 ===Chinese===
-前面这几章，足够答复奥特卡斯尔夫人的一项指控了——她竟敢抱怨我的第一次旅行，说里头没有爱情的章节。这一回她再作不出同样的抱怨了；虽然我同可爱的邻人这段奇遇没有走得很远，我敢向你担保：比起好些别叫我快活非常的艳遇来，我从这里头咂出的满足还要多些，因为这里头没有情敌分我的心。
+前面这几章，足够答复奥特卡斯尔夫人的一项指控了——她竟敢抱怨我的第一次旅行，说里头没有爱情的章节。这一回她再作不出同样的抱怨了；虽然我同可爱的邻人这段奇遇没有走得很远，我敢向你担保：比起好些别的叫我快活非常的艳遇来，我从这里头咂出的满足还要多些，因为这里头没有情敌分我的心。
 
 ===Original===
 Everyone enjoys life in his own way; but I should think myself wanting in what is due to the reader’s kindness, if I left him in ignorance of a discovery which, more than anything else, has contributed to my happiness. But it must be understood that this is in the strictest confidence, for it is nothing less than a new mode of making love, with greater advantages than the preceding one, and with none of its numerous drawbacks.
@@ -1968,7 +1968,7 @@ What sweet, yet melancholy pleasure would not a man of feeling experience in dra
 Beauty in distress has a particular claim on my heart, but the tribute of sympathy I owe to it, does not diminish the interest I take in those who are free from sorrow. This taste gives infinite variety to my pleasures, and enables me to pass, in turn, from the melancholy to the gay, and from sentimental meditation to hilarity.
 
 ===Chinese===
-患难中的美人，于我的心另有一重特别的债权；但我欠它的这份同情的贡赋，并不减我对那些无忧无愁的人们所怀的兴味。这口味使我的乐趣变化无穷，使我能从忧郁转到来喜、从感伤的冥想转到哄笑，轮流来去。
+患难中的美人，于我的心另有一重特别的债权；但我欠它的这份同情的贡赋，并不减我对那些无忧无愁的人们所怀的兴味。这口味使我的乐趣变化无穷，使我能从忧郁转到欢喜、从感伤的冥想转到哄笑，轮流来去。
 
 ===Original===
 And while reading ancient history I often fancy myself the hero of its amorous intrigues, and I thereby efface whole pages in those old chronicles of fate. Many a time have I stayed the murderous hand of Virginius, and saved the life of his unhappy daughter, a victim alike to extremes of crime and virtue. This event fills me with horror when I think of it; and I am not surprised that it was the cause of a revolution.
@@ -2353,7 +2353,7 @@ There is something in this that I cannot understand. How is it that men, disturb
 Thus ended the meditation which the clock of St. Philip’s had inspired. I should have pursued it further if I had not felt some scruples as to the correctness of the code of morality which I had set up; but being unwilling to search deeper into this doubtful question, I whistled the air of the “Follies of Spain,” which has the property of being able to change the current of my ideas when they take a gloomy turn. The effect was so instantaneous that, on the spot, I put an end to my ride on horseback.
 
 ===Chinese===
-圣菲利普教堂的钟引起的这场冥想，就这样收了场。本还可以想下去，只是我对自己立下的那部道德法典是否可靠起了几分疑虑；既不愿往这可疑的题目深处再探，我便吹起《西班牙的痴愚》（"Follies of Spain"）的调子——它有一宗好处：我的念头一旦转阴，便能叫它们改道。功效立竿见影，我当场便结束了骑在马上的这段旅程。
+圣菲利普教堂的钟引起的这场冥想，就这样收了场。本还可以想下去，只是我对自己立下的那部道德法典是否可靠起了几分疑虑；既不愿往这可疑的题目深处再探，我便吹起《西班牙的痴愚》（*Follies of Spain*）的调子——它有一宗好处：我的念头一旦转阴，便能叫它们改道。功效立竿见影，我当场便结束了骑在马上的这段旅程。
 
 ### XXXVIII / 三十八
 
@@ -2385,7 +2385,7 @@ Although usually I take no thought about the rapidity of its flight, there are c
 “Let us take advantage,” I exclaim, “of his rapid fight; let me not waste the moments I shall so shortly lose forever.” Wishing to make the most of this good resolve, at that instant I leaned forward so as to throw myself courageously into the breach, and I made that clacking noise, which has been used from time immemorial to urge on horses, but which it is quite impossible to describe in writing according to the rules of orthography.
 
 ===Chinese===
-「趁他飞得快，」我喊道，「我们也快些吧；莫要糟蹋这转瞬便要求远失去的时辰。」既存了这条好决心，我当时便把身子前倾，奋身往缺口里一扑，随后嘴里打出了那串自太古以来用来催马的咂舌声——只是那声音，任凭怎样的正字法规则，都没法落在纸面上。
+「趁他飞得快，」我喊道，「我们也快些吧；莫要糟蹋这转瞬便要永远失去的时辰。」既存了这条好决心，我当时便把身子前倾，奋身往缺口里一扑，随后嘴里打出了那串自太古以来用来催马的咂舌声——只是那声音，任凭怎样的正字法规则，都没法落在纸面上。
 
 ===Original===
 > gh! gh! gh!
@@ -2427,7 +2427,7 @@ How grand it is to be on a familiar footing with the night, the heavens, and the
 How often have I been duped by my trust in *them*? Here I was about to say something on this point, in a note which I have suppressed, because it was longer than all the text put together, and would have ruined the just proportions of my journey, whose brevity is its greatest merit.
 
 ===Chinese===
-我信不过*他们*的时候，何曾少过？本来我在这题目上还有几句要说，写在一则被我删去的按语里——因为它比正文全文加起来还长，会毁了我这趟旅行的匀称比例；而简短，正是它最大的美德。
+我因信任*他们*而上当的时候，何曾少过？本来我在这题目上还有几句要说，写在一则被我删去的按语里——因为它比正文全文加起来还长，会毁了我这趟旅行的匀称比例；而简短，正是它最大的美德。
 
 ## The Leper of the City of Aosta / 奥斯塔城的麻风病人
 
@@ -2791,7 +2791,7 @@ With such an ardent nature as yours, you must have had many a struggle before yo
 ===Chinese===
 军官
 
-我也常有类似的感受。当忧患压顶，而我在他人心中又寻不见自己心中所求的时候，自然与无生命之物的景象便给我安慰。我把感情寄托给岩石与树木，只觉得万物受造之物都是上帝遣来的朋友。
+我也常有类似的感受。当忧患压顶，而我在他人心中又寻不见自己心中所求的时候，自然与无生命之物的景象便给我安慰。我把感情寄托给岩石与树木，只觉得一切受造之物都是上帝遣来的朋友。
 
 麻风病人
 
@@ -3149,7 +3149,7 @@ The Leper paused for some time. “Why,” said he at length, “should I delude
 The traveller withdrew. The Leper closed and fastened the gate.
 
 ===Chinese===
-麻风病人讲完了他的经历，双手掩住脸。旅人悲恸得说不出话来。沉默片刻之后，麻风病人站起身来。「外乡人，」他说，「当忧伤或失意降临到你头上时，请想想奥斯塔城的这位隐士，那么你来看望他的这一趟，就不算徒然了。」他们一同朝园门走去。军官正要跨出门时，把右手戴上了手套。「您从不曾与人握过手；请赐我这个荣幸，与我握一握手，因为我这只手，是一只深切关切您悲惨命运的朋友的手。」麻风病人一时往后一缩，仿佛吃了一惊；随即，他举目举手向天：「慈爱的天父，」他喊道，「请把你的祝福倾注在这位慈悲的人身上！」
+麻风病人讲完了他的经历，双手掩住脸。旅人悲恸得说不出话来。沉默片刻之后，麻风病人站起身来。「外乡人，」他说，「当忧伤或失意降临到你头上时，请想想奥斯塔城的隐士，那么你来看望他的这一趟，就不算徒然了。」他们一同朝园门走去。军官正要跨出门时，把右手戴上了手套。「您从不曾与人握过手；请赐我这个荣幸，与我握一握手，因为我这只手，是一只深切关切您悲惨命运的朋友的手。」麻风病人一时往后一缩，仿佛吃了一惊；随即，他举目举手向天：「慈爱的天父，」他喊道，「请把你的祝福倾注在这位慈悲的人身上！」
 
 「我还有一事相求，」旅人接着说，「我就要离开此地了；再会之日，恐怕遥遥无期。倘若各加小心，我们何不偶尔通通信呢？这或许能为您排遣愁怀，也会给我莫大的快乐。」
 
@@ -3193,7 +3193,7 @@ It is in the midst of these dangerous hordes, and in the centre of this immense 
 ===Chinese===
 高加索群山（Caucasus）久已划入俄罗斯帝国的疆界之内，却始终不曾归入它的管辖。山中未开化的居民利害各异、语言互不相通，聚成一个个小部族；它们彼此之间几乎没有什么政治上的联合，却同样被对独立的热爱和劫掠的习气激荡着。
 
-这些部族中人数最多、最令人生畏的一支，便是车臣人[17]（Tchetchengs）；他们居住在大、小卡巴尔达（Kabarda）——这两个省份的高谷一路延伸到高加索的峰顶。他们是个眉目英俊、血性刚烈、天资聪颖的民族，却又贪婪残忍，同「防线部队」（“troops of the Line”）处于连绵不断的敌对之中。防线部队指的是里海与黑海之间、从捷列克河（Terek）河口到库班河（Kuban）入口一线，由俄军驻守的几处军事哨所。
+这些部族中人数最多、最令人生畏的一支，便是车臣人[17]（Tchetchengs）；他们居住在大、小卡巴尔达（Kabarda）——这两个省份的高谷一路延伸到高加索的峰顶。他们是个眉目英俊、血性刚烈、天资聪颖的民族，却又贪婪残忍，同「防线部队」（*troops of the Line*）处于连绵不断的敌对之中。防线部队指的是里海与黑海之间、从捷列克河（Terek）河口到库班河（Kuban）入口一线，由俄军驻守的几处军事哨所。
 
 正是在这些危险的部族中间，在这片莽莽山脉的中心地带，俄国政府开辟出一条通往它亚洲领地的交通大道。沿途隔段修筑的碉堡护卫着通向格鲁吉亚（Georgia）的道路；但再大胆的旅人也不敢独自穿越两座碉堡之间的地段；每星期两次，一支由步兵、几门野炮和一支强有力的哥萨克（Cossacks）分遣队组成的护送队，为旅人和政府信使担任护卫。其中一座筑在群山入口处的堡垒，不知不觉间已经有了人烟稠密的村镇气象；由于地势居高临下，它得名*弗拉季高加索*（*Vladi-Caucasus*；*Vladeti* 在俄语中意为「统辖、主宰」）；率领部队执行这项劳苦差事——前面已略述过——的军官便驻节于此。
 
@@ -3243,7 +3243,7 @@ The family of this man, whose name was Ibrahim, consisted of the widow of one of
 
 他的房东——不如说狱卒——是个六十岁上下的汉子，身躯魁伟，面目凶悍，而他的心肠也远不辜负这张脸。他有两个儿子死于同俄国人的冲突，俘虏们被交给他看管，一部分原因也正在这里。
 
-这人名叫易卜拉欣（Ibrahim），家里有守寡的儿媳，三十五岁，还有一个七八岁的孩子，叫马梅特（Mamet）。那妇人心肠和他一样硬，脾气又极其暴戾。卡斯坎波在她手上吃尽苦头；可她那小儿子嬉闹的亲昵和爱抚，为他排遣了许多愁苦的时辰，实实在在减轻了他厄运的重负。马梅特同他亲热难分，外公无论恫吓还是鞭打，都拦不住孩子一得机会就往少校跟前跑。孩子管他叫自己的*科尼亚克*（*Koniac*），照当地的土话，意思是「朋友，或宾客」。他常给他带果子来；少校被限食的那些日子，小朋友便瞅准母亲不在的当口，给他送来面包和在灰烬里煨熟的土豆。
+这人名叫易卜拉欣（Ibrahim），家里有守寡的儿媳，三十五岁，还有一个七八岁的孩子，叫马梅特（Mamet）。那妇人心肠和他一样硬，脾气又极其暴戾。卡斯坎波在她手上吃尽苦头；可她那小儿子嬉闹的亲昵和爱抚，为他排遣了许多愁苦的时辰，实实在在减轻了他厄运的重负。马梅特同他亲热难分，祖父无论恫吓还是鞭打，都拦不住孩子一得机会就往少校跟前跑。孩子管他叫自己的*科尼亚克*（*Koniac*），照当地的土话，意思是「朋友，或宾客」。他常给他带果子来；少校被限食的那些日子，小朋友便瞅准母亲不在的当口，给他送来面包和在灰烬里煨熟的土豆。
 
 ===Original===
 Several months had elapsed since the letter had been forwarded, and nothing remarkable occurred. Ivan had, in this time, grown into great favour with the old man and the woman, or at least had rendered himself necessary to them. He was as skilful a cook as any soldier, who has the honour of supplying the mess of an officer commanding a detachment. Nobody excelled him in the preparation of the *kislit chi*, (a liquor made of flour) or of salt cucumbers; and he knew how to make palatable to his host sundry other refinements of the culinary art, as it is practised in the camps and at bivouacs.
@@ -3333,6 +3333,8 @@ Reduced to this lamentable situation, they contrived to outwit their gaoler, in 
 
 那一回的举动虽没有为他赢得所有新伙伴的好感，至少也替他挣来了一位朋友。那个被他救出必死之境的年轻人认他做自己的*科尼亚克*——在高加索山民中间，这个词是一道不可侵犯的护符——并且立誓无论如何都要护他周全，抵御任何来犯者。但这层干系仍不足以保他躲开村中头面人物的仇恨。他表现出的胆气，反倒使他忠于主人这一点愈发可怖。他们再不能把他只当作一个丑角；他们越是回想那趟出师不利，就越惊讶俄国部队怎么会出现在离他们寻常出没如此遥远的地方；不久他们便疑心起来：囚徒们与边界上的同胞之间，怕是有暗中通风报信的勾当。这样的默契虽说存在的可能微乎其微，他们却把伊凡和他的主人看得比先前更紧。老易卜拉欣生怕有人设计营救囚徒，再不许他们两人交谈，忠仆有时便因违抗这道禁令而挨鞭子。
 
+落到这般可悲的境地，他们想出一条计策来骗过狱卒，反叫这老头儿为他们的大事出力。两人原有同唱的习惯，于是每逢少校有要事要密告仆人，便又拿起吉他。他们就这样进行着音乐的对谈；好在两人同唱已久，这等伎俩又用得极少，他们指望不致露出破绽。
+
 ===Original===
 Upwards of three months had now elapsed, since the unsuccessful expedition, when Ivan discovered an unusual stir among the villagers. Mules carrying gunpowder had arrived from the lowlands; the inhabitants were busy in cleaning their arms, and preparing their cartridges; and he had heard that they were making themselves ready for a great expedition. The whole tribe was to unite in an attack against a neighbouring clan, that enjoyed the protection of the Russian troops, and had permitted them to construct a redoubt on their territory. Their design did not stop short of the utter extermination of the whole colony, and of the Russian battalion appointed to watch over the construction of the fortification.
 A few days afterwards, Ivan, leaving his cabin early in the morning, found the village almost deserted, all the men capable of bearing arms having set out during the night. In seeking through the village for information, he acquired new proofs of the evil designs that were formed against him. Old people avoided entering into conversation with him, and a boy told him plainly that his father would soon kill him; and, while he was pensively walking towards his master’s prison, he observed on the terrace of a house a young woman, who tremblingly lifted her veil and made him signs to run away, pointing to the Russian frontier. The adviser was the sister of the young Tchetcheng whose life he had saved.
@@ -3340,11 +3342,13 @@ On entering his house, he found the gaoler intent on inspecting the chains of th
 Kascambo had lately sunk into deep and silent despondency. But Ivan, on the day of which we speak, seemed more animated and even gayer than he had been for some time; he was uncommonly officious in the preparations for dinner, and, from time to time, with seeming negligence, began some of his usual Russian songs.
 
 ===Chinese===
-落到这般可悲的境地，他们想出一条计策来骗过狱卒，反叫这老头儿为他们的大事出力。两人原有同唱的习惯，于是每逢少校有要事要密告仆人，便又拿起吉他。他们就这样进行着音乐的对谈；好在两人同唱已久，这等伎俩又用得极少，他们指望不致露出破绽。
-
 那次失利的行动过去已三个多月，伊凡发现村里动静异乎寻常。驮火药的骡子从低地运来了；居民们忙着擦拭武器、制备弹药；他听说他们正准备来一场大举动。全族要合力攻打邻近一个部族——那部族受着俄国部队的庇护，还容许他们在自己的地界上修筑碉堡。他们的图谋不止于此，竟要把那一处殖民聚落连同负责监护筑堡的俄军营，斩尽杀绝，一个不留。
 
 几天之后，伊凡一清早走出小屋，发现村里几乎空了，凡拿得动武器的男人，夜里都已出发。他在村里四处打听，又得到几桩新证据，显见得针对他的毒计已然酿成。老人们避着不同他搭话，一个孩子直截了当告诉他，他父亲很快就要杀他；他忧心忡忡地朝主人的囚屋走去，一路却望见一座屋的平台上有个年轻女子，颤巍巍地掀起面纱，指着俄国边界的方向，做手势叫他快逃。这位提醒者，正是他救过性命的那个年轻车臣人的妹妹。
+
+一进屋，他便看见狱卒正专心查验少校的铁链。屋里还有一个人，害着间歇热，没能随伙伴们出征，被派到易卜拉欣家看守囚徒。伊凡装出对这道新的防范毫不在意的样子。他觉得动手的时机到了；只是狱卒加倍警惕，又添了看守，成败颇难逆料。另一方面，他也着实害怕村人远征一归，自己的性命便难保全；因为他料定他们必无所获，回来对他这个又恨又疑的人只会更加恼恨。当此关头，他别无选择：要么独自逃走、抛下主人，要么拼却性命，搏一个共同的解脱：他宁可一千次拿性命去闯，也不肯加重长官的不幸。
+
+卡斯坎波近来陷入了深沉而无言的颓唐。可是就在我们所说的这一天，伊凡显得比往常更有生气，甚至更快活；他张罗午饭时分外殷勤，又不时装出漫不经心的样子，哼起他素常唱的那些俄国歌子。
 
 ===Original===
 “The time is come,” said he, in a singing tone, and accompanying his words with the burden of a popular ballad; “hai luli! hai luli! the time is come to put an end to our misery, or we lose our lives. Tomorrow, hai luli! we could be on our way to a town, hai luli! a pretty town, hai luli! which I dare not to name: courage, master, hai luli! lose not your courage: the God of the Russians is great!”
@@ -3352,10 +3356,6 @@ Kascambo, to whom life and death had become equally indifferent, and who was not
 From the dusky corner where he was lying, Ivan examined eagerly the scene before him. The glimmer of the fire, which blazed from time to time, shone on an axe deposited in a hole in the wall. The old man, at length, over come by sleep, let his head at intervals decline on his breast. Ivan rose. The suspicious gaoler asked him immediately, in a rough tone, “What is the matter?” Instead of replying, Ivan came near the fire, yawning aloud, as a person who was just awaking from a profound sleep. Ibrahim, who was endeavouring to keep himself awake, called on Kascambo to play on his guitar. The Major refusing to comply, Ivan reached him the instrument, whispering, “Take it, I have something to tell you.” Kascambo immediately tuned the guitar, and after a short prelude sang with his servant the following duet; introducing at each question and reply, the couplets of a Russian air.
 
 ===Chinese===
-一进屋，他便看见狱卒正专心查验少校的铁链。屋里还有一个人，害着间歇热，没能随伙伴们出征，被派到易卜拉欣家看守囚徒。伊凡装出对这道新的防范毫不在意的样子。他觉得动手的时机到了；只是狱卒加倍警惕，又添了看守，成败颇难逆料。另一方面，他也着实害怕村人远征一归，自己的性命便难保全；因为他料定他们必无所获，回来对他这个又恨又疑的人只会更加恼恨。当此关头，他别无选择：要么独自逃走、抛下主人，要么拼却性命，搏一个共同的解脱：他宁可一千次拿性命去闯，也不肯加重长官的不幸。
-
-卡斯坎波近来陷入了深沉而无言的颓唐。可是就在我们所说的这一天，伊凡显得比往常更有生气，甚至更快活；他张罗午饭时分外殷勤，又不时装出漫不经心的样子，哼起他素常唱的那些俄国歌子。
-
 「时辰到了，」他唱着腔调说，一面用一支流行歌谣的叠句给自己的话伴奏；「嗨卢里！嗨卢里！了结我们苦日子的时辰到了，不然就要没了性命。明天，嗨卢里！我们就该上路进城了，嗨卢里！一座好城，嗨卢里！我都不敢说出它的名字：鼓起劲来，主人，嗨卢里！可别泄气：俄罗斯人的上帝是伟大的！」
 
 生死于卡斯坎波已无分别，仆人肚里的盘算他又一概不知，只答一句：「随你便，闭嘴吧。」傍晚时分，那看守虽然发着热，午饭的甜头却大享特享，对厨子用树枝烤的一块块羊肉——特意做给他尝的俄国*烤肉签*（*chislick*），也就是炭烤肉——着实领情大嚼；不料病势猛然发作起来，他只得先顾自己的身子，再顾不上看守囚徒了。伊凡的快活劲儿早把老狱卒哄得安安稳稳，也就没有强留病中的同伴；伊凡为进一步打消他的疑心，天一擦黑便退到屋子后头，直挺挺躺在靠墙的长凳上，怀着难熬的急躁，只等易卜拉欣也躺下睡去。不料老狱卒打定了主意要守个通宵，不像往常那样在火边的席子上躺下；他果真在卡斯坎波铺位的对面坐上一截木墩，就这样预备过夜，又打发儿媳回隔壁屋去——趁孩子还没睡；她一进屋便闩上了门。
@@ -3534,7 +3534,7 @@ Kascambo, gathering all his strength, seized Ivan by his neck, while he was stri
 Feeling then, as he thought, more strength, he ran after his servant; but in gaining the door, he struck against him, in the dark, as he was coming from the room, and wildly said to him, “master, it is done. Let us lose no time, and take care not to make much noise.”﻿—“Make no noise,” continued he, instead of replying to the reproaches of his incensed master, “make no noise; what is done cannot be recalled. It is too late to shift the ground; as long as we are not perfectly free, every human being we meet, must die, or must kill me. Man, woman, child, foe, or friend, whosoever enters, must perish at my hands.” Having lighted a piece of larch-wood, he proceeded to search Ibrahim’s cartouche box and pockets, but he could not find the key to unlock his master’s chains. He looked also in vain among the woman’s furniture, into a chest, and wherever he imagined that it could be found. While he was engaged in this search, the Major abandoned himself wholly to his present emotions, Ivan endeavouring to console him as well as he could. “You would do better,” said he to him, “to lament the loss of the key. Why do you commiserate these kidnappers, who have tormented you for more than fifteen months? They intended to put us to death. Well! our life was set upon a cast, and our fortune has turned the die for us. A curse on them!”
 
 ===Chinese===
-他自觉这时又添了些力气，便追着仆人跑去；可到门口，黑暗中一头撞在正从屋里出来的仆人身上。仆人急匆匆对他说：「主人，办妥了。咱们别耽搁，留神别弄出声响。」——「别弄出声响，」他不理主人的怒责，自顾自往下说，「别弄出声响；泼出去的水收不回来了。事到如今再挪不得窝：只要咱们还没彻底脱身，撞见的每一个活人，不是死，就是杀了我。男人、女人、孩子、仇家、朋友，谁闯进来，谁就得死在我手上。」他点起一块落叶松柴，动手搜易卜拉欣的弹药盒和口袋，却找不到开主人锁链的钥匙。他又在那些婆娘的家什里翻寻，开箱子，凡想到钥匙可能在的地方都寻遍了，全是徒劳。他忙着搜寻的当口，少校任凭万般心绪翻腾，伊凡则竭力宽慰他。「您与其怜惜这伙人，」他对主人说，「不如心疼那把丢了的钥匙。这帮绑了您、折磨了您十五个多月的绑匪，有什么可怜惜的？他们原是存心取咱们性命。好啊！咱们这条命本就是掷出去的骰子，如今骰子转出了咱们的运道。咒他们！」
+他自觉这时又添了些力气，便追着仆人跑去；可到门口，黑暗中一头撞在正从屋里出来的仆人身上。仆人急匆匆对他说：「主人，办妥了。咱们别耽搁，留神别弄出声响。」——「别弄出声响，」他不理主人的怒责，自顾自往下说，「别弄出声响；泼出去的水收不回来了。事到如今再挪不得窝：只要咱们还没彻底脱身，撞见的每一个活人，不是死，就是杀了我。男人、女人、孩子、仇家、朋友，谁闯进来，谁就得死在我手上。」他点起一块落叶松柴，动手搜易卜拉欣的弹药盒和口袋，却找不到开主人锁链的钥匙。他又在那婆娘的家什里翻寻，开箱子，凡想到钥匙可能在的地方都寻遍了，全是徒劳。他忙着搜寻的当口，少校任凭万般心绪翻腾，伊凡则竭力宽慰他。「您与其怜惜这伙人，」他对主人说，「不如心疼那把丢了的钥匙。这帮绑了您、折磨了您十五个多月的绑匪，有什么可怜惜的？他们原是存心取咱们性命。好啊！咱们这条命本就是掷出去的骰子，如今骰子转出了咱们的运道。咒他们！」
 
 ===Original===
 But the bloody deed was of no avail to the prisoners, so long as Kascambo’s chains were not loosened. Ivan had, with a corner of the axe, burst the gyve by which master’s hand was fettered, but the ring round the feet resist ed his efforts. He was unable besides to act with all his strength, for fear of injuring his master. The night was advanced, and the danger was pressing. Leave the house they must. Ivan determined to bind the chain round the Major’s waist, so that he might move with his assistance, and without clattering with his irons. He put into his knapsack a leg of mutton, which yet remained from the preceding day, and some other provisions, and armed himself with the dagger and pistols of the slain, while Kascambo flung his *fourka*21 over his shoulders. When all this was done, they stole away, and winding round the house they went towards the mountain, instead of taking the ordinary route to Mosdok, in which direction they foresaw they would be pursued. They journeyed during the rest of the night, by the sides of the heights situated on their right, and at daybreak they entered a wood of beech-trees, which clothed the summit of the mountains, and secured them from being seen from afar. It was now the month of February, and the ground at this height and principally in the forest was still covered with hard snow, during the night and a part of the morning; but towards noon, when the sun had acted upon it, the fugitives found it difficult to continue their journey. They reached at length with great difficulty the side of a deep glen, from the bottom of which the snow had already disappeared: a beaten road, that appeared to have been much travelled, wound along a meandering stream. They considered it therefore prudent to conceal themselves behind some insulated rocks, which rose above the snowy ground. Ivan cut with his axe some branches of a fir tree, to make something like a bed for his master on the cold and damp ground; and when the Major had laid himself down, he ventured again from his hiding place, to reconnoitre the field. He saw then that the valley was encircled by high mountains, between which no opening was discoverable, and that it was impossible to avoid the beaten roadway, in order to get out of this labyrinth. Towards eleven o’clock in the evening, the snow beginning to harden by the frost, the fugitives descended into the valley, after having refreshed themselves with some morsels of mutton, some handfuls of snow, and a small draught of brandy. They traversed the valley, without meeting with any person, and entered the defile where the route and the river were narrowed, by the approach of steep and over hanging mountains. They walked on at as quick a pace as they could, fully aware of the danger of encountering their enemies, in this dark passage. It was nine o’clock in the morning when they got out of it, and not until then did they discover, beyond the lowest mountains which lay extended before them, the frontier of Russia, like a distant sea. However deeply we may enter into Kascambo’s feelings at that moment, we should not venture to describe the enthusiastic joy with which he exclaimed: “Russia! oh, Russia!” the only words he was capable of uttering. He and his servant sat down, at the same instant, less to take rest, than to enjoy in their imaginations, the delights of approaching liberty. Yet this delicious anticipation was soon clouded in the Major’s mind, by his recollections of the shocking catastrophe which he had so recently witnessed, and which his gory hands and dress, and his chains, contributed to keep constantly before his eyes. Pondering, besides, on the difficulties and dangers which might yet await him, and harassed by the pains he suffered from his swollen and excoriated feet, his transports were but of very short duration, and were followed by a feverish heat which increased the raging of his thirst. Ivan, while on his way down to the river which ran a little way off, to procure water for his master, found a bridge, constructed of two trees, from which he could discern, at some distance, a hut like the summer-dwellings of the Tchetchengs, and which was obviously uninhabited. In the situation in which the fugitives found themselves, the discovery of such a shelter was hailed by them as a very fortunate event. Ivan immediately rejoined his master, to accompany him to that refuge, and when he had assured himself that there were no other inmates, he proceeded to a thorough investigation of the stores.
@@ -4032,7 +4032,7 @@ She was one evening walking on the side of a row of houses, to beg for a night�
 This terrifying scene, and the dread of what might follow, prevented her for some time from closing her eyes: but when she became assured by the snoring of her hosts, that they were asleep, she recovered by degrees her usual tranquillity of mind, and her lassitude being probably greater than the fears which still agitated her, she fell at last into a tranquil sleep. It was late in the morning when the hostess awoke her. Prascovia left the stove, and could not help being astonished at the composure and seeming benevolence of both her hosts. Yet she would gladly have left them immediately; but they begged her to eat something, before she continued her journey. The woman set herself to work, and showed far more activity than on the preceding evening. She took out of the oven a pot of soup, with salt meat and cabbage, of which she presented to Prascovia a plentiful portion: her husband was not less prompt, and descending into a sort of cellar, beneath the floor, and covered with a trapdoor, brought up a bucket of kvass (a liquor made of wheat-flour), and offered her a full pitcher. Somewhat tranquillized by these attentions, she replied readily to their inquiries, and told them a part of her story. They seemed to take interest in her situation; and, anxious to apologise for their previous behaviour, they protested that they had no other reason for inquiring whether she had money, than because they suspected that she was a thief. She would see, added they, by examining her bag, that, as to themselves, there was no cause to doubt their honesty. Prascovia, on taking leave, was not quite sure what to think of them, but was glad to bid them farewell.
 
 ===Chinese===
-这场骇人的戏、加上对后事的恐惧，叫她好一阵阖不上眼；可待听到两个主人打起鼾来，确知他们睡着了，她那惯常的心境才渐渐回来；那身困乏大约压过了残余的惊惶，末了她竟睡得安稳。早晨已晚，主妇才唤醒她。普拉斯科维娅下了炉炕，见两位主人那份安详、那份近乎慈善的神气，不由得暗暗称奇。她巴不得立刻脱身；他们却留她吃点东西再上路。那妇人忙活起来，比昨晚勤快得多：从炉子里端出一锅腌肉白菜汤，盛了满满一碗给普拉斯科维娅；她丈夫也不含糊，下到地板下盖着活门的那 个地窖里，提上一桶格瓦斯——一种麦粉酿的饮料——满满斟了一罐敬她。这些殷勤叫她稍稍宽心，她便爽快地答他们的问话，讲了身世的一段。他们像是关切起她的处境来；急着给先前的行径赔不是，赌咒说他们问她有没有钱，只因疑心她是个贼，别无缘故。又说，她只需查查自己的口袋便知，他们两个的诚实，原是无须怀疑的。临别时普拉斯科维娅真说不清该把他们当什么人，只巴不得快些道别。
+这场骇人的戏、加上对后事的恐惧，叫她好一阵阖不上眼；可待听到两个主人打起鼾来，确知他们睡着了，她那惯常的心境才渐渐回来；那身困乏大约压过了残余的惊惶，末了她竟睡得安稳。早晨已晚，主妇才唤醒她。普拉斯科维娅下了炉炕，见两位主人那份安详、那份近乎慈善的神气，不由得暗暗称奇。她巴不得立刻脱身；他们却留她吃点东西再上路。那妇人忙活起来，比昨晚勤快得多：从炉子里端出一锅腌肉白菜汤，盛了满满一碗给普拉斯科维娅；她丈夫也不含糊，下到地板下盖着活门的那个地窖里，提上一桶格瓦斯——一种麦粉酿的饮料——满满斟了一罐敬她。这些殷勤叫她稍稍宽心，她便爽快地答他们的问话，讲了身世的一段。他们像是关切起她的处境来；急着给先前的行径赔不是，赌咒说他们问她有没有钱，只因疑心她是个贼，别无缘故。又说，她只需查查自己的口袋便知，他们两个的诚实，原是无须怀疑的。临别时普拉斯科维娅真说不清该把他们当什么人，只巴不得快些道别。
 
 ===Original===
 When she had got a few miles, on her way from the village, she counted her money; and the reader will conceive her astonishment, when she found it increased. Her hosts had added forty kopecks.
@@ -4097,7 +4097,7 @@ Prascovia felt herself very happy, in the company of her new friends. Their affa
 Her health was, however, not so good as might have been expected from the comforts which she now enjoyed. The cold she had caught, in the night she passed in the forest, had been increased by the fatigues and the inclement weather, during her subsequent journey. She was, nevertheless, very industrious in learning to read and write. Her parents might be thought very blameable, for having so much neglected her education, had not their situation been such as to make them fear, that their child, who was, in all probability, to spend her life in the lowest occupations, might become rather miserable than happy through the cultivation of her mind. Her heroism was more interesting for that very neglect of her education. The little practice of reading she had acquired in her childhood, she forgot when afterwards obliged to aid her mother in her domestic employment. Now, however, that, for the first time, she enjoyed leisure, she applied herself with all her natural ardour and perseverance to reading, and, in a few months, was able to peruse the prayerbook, presented to her by her benefactress, who was often obliged to restrain her zeal. Her exertions were so much the more endeared to her, she said, as she found, in the prayerbook, the natural impulses of her heart, explained in the clearest and most affecting language. “How happy are the rich!” she once exclaimed: “how they must pray with all their soul, having so many means of studying and understanding their religion, of expressing their gratitude to their Divine benefactor, and of appreciating his gifts!”
 
 ===Chinese===
-米林夫人虽不大信普拉斯科维娅能成，却没有立刻劝阻她的事业；她同G夫人只拿定主意：无论如何，要留她住到开春。姑娘自己也怕在这样严酷的季节续行——近来天更冷了。两位夫人为叫她安心住下，并不曾把她打算为她做的事、和后来为扶助她那番可敬的出力而做的事，先告诉她。
+米林夫人虽不大信普拉斯科维娅能成，却没有立刻劝阻她的事业；她同 G 夫人只拿定主意：无论如何，要留她住到开春。姑娘自己也怕在这样严酷的季节续行——近来天更冷了。两位夫人为叫她安心住下，并不曾把她们打算为她做的事、和后来为扶助她那番可敬的出力而做的事，先告诉她。
 
 普拉斯科维娅在新朋友的宅子里过得很快乐。她们的和蔼、雅致的举止、毫不做作的善意，给了她一种从未尝过的愉快。那段幸运时日里的桩桩小事，她都爱回味；她提起主恩人的名字，从来没有一次不带深深的激动。
 
@@ -4107,7 +4107,7 @@ Her health was, however, not so good as might have been expected from the comfor
 Mrs. Milin smiled at these reflections of the enthusiastic girl, thinking that nothing could be impossible for so devoted a heart, and so ardent a piety as hers: and she determined, in common with her friend, to encourage Prascovia in her undertaking, and to leave it to the care of Providence, to enable her to surmount those difficulties, in which their aid could be of no avail. Before they knew her as well as they now did, they had, as we have already observed, tried to dissuade her, and made her the most flattering offers to induce her to remain with them. But nothing could alter her determination. She reproached herself, sometimes, for the comforts and the happiness she enjoyed. “How does my poor father do, in the desert, while his daughter forgets herself so much, in her unexpected good fortune?” She often upbraided herself in this way: and her benefactress thought, at last, that it would be better for her to continue her journey, as soon as the weather should permit. In the spring, Mrs. Milin, after having provided for her wants, put her on board of a boat, under the care of a man who was going to Niejeni,25 and who was accustomed to make that difficult voyage. Before leaving the Ural Mountains, which separate Yekaterinburg from Niejeni, the traveller embarks on the rivers, which run from these highlands and flow towards the north. He continues in the boat until he reaches the Tobol, where he lands to cross the mountains. The road is neither very high nor very rugged; and when the mountains have been passed, the traveller embarks anew on the rivers which fall into the Volga. Prascovia went on board of one of the numerous craft, which are employed to carry iron and salt into Russia, along the Tchousova and Khama.
 
 ===Chinese===
-米林夫人听着这位热心肠姑娘的这些感想，微微含笑，心想：这样一颗赤诚的心、这样一团火热的虔敬，天下怕没有什么办不成；她同朋友拿定主意：鼓励普拉斯科维娅去做，把闯难关的事托给上天——那些难关，她们的助力原也够不着。在还不曾像如今这样了解她的时候，她们（如前所说）也曾试过劝阻，还许下顶体面的条件引她留下。可什么也改不了她的决心。有时她还为眼下的安逸和幸福自责。「我那可怜的父亲，在荒地里怎样挨呢，他的女儿却在这样飞来的好运里，把自己都忘了？」她常这样责自己；恩人末了也觉得：天气一许，还是让她续程为好。开春，米林夫人替她置备齐整，送她上了一条船，托付给一个要去下诺夫哥罗德[25]（Niejeni）的人——他惯走那条艰难的水路。出叶卡捷琳堡往下诺夫哥罗德，须先过乌拉尔山；旅人在山这头登上自高原北去的诸河，行船至托博尔河（Tobol）上岸，翻山过岭。山路既不高峻；过了山，再换船，登注入伏尔加河的诸河。普拉斯科维娅搭的，是沿丘索瓦亚河（Tchousova）和卡马河（Khama）往俄国运铁运盐的无数货船中的一条。
+米林夫人听着这位热心肠姑娘的这些感想，微微含笑，心想：这样一颗赤诚的心、这样一团火热的虔敬，天下怕没有什么办不成；她同朋友拿定主意：鼓励普拉斯科维娅去做，把闯难关的事托给上天——那些难关，她们的助力原也够不着。在还不曾像如今这样了解她的时候，她们（如前所说）也曾试过劝阻，还许下顶体面的条件引她留下。可什么也改不了她的决心。有时她还为眼下的安逸和幸福自责。「我那可怜的父亲，在荒地里怎样挨呢，他的女儿却在这样飞来的好运里，把自己都忘了？」她常这样责自己；恩人末了也觉得：天气一许，还是让她续程为好。开春，米林夫人替她置备齐整，送她上了一条船，托付给一个要去下诺夫哥罗德[25]（Niejeni）的人——他惯走那条艰难的水路。出叶卡捷琳堡往下诺夫哥罗德，须先过乌拉尔山；旅人在山这头登上自高原北去的诸河，行船至托博尔河（Tobol）上岸，翻山过岭。山路既不高峻，也不崎岖；过了山，再换船，登注入伏尔加河的诸河。普拉斯科维娅搭的，是沿丘索瓦亚河（Tchousova）和卡马河（Khama）往俄国运铁运盐的无数货船中的一条。
 
 ===Original===
 The person to whose care she was entrusted, spared her many troubles, during this long journey, which she could hardly have performed without such assistance; but, unfortunately for her, he became ill in passing the defiles, and was obliged to remain in a small village, on the banks of the Khama. Deprived again of all protection, she travelled, nevertheless, without any ill accident, till she reached the confluence of the Khama and the Volga. From that place, the boats going up the river are drawn by horses. During that passage, our traveller met with an unfortunate accident. One those violent storms, which are so frequent in that country, had suddenly arisen, and the steersmen, endeavouring to put off the boat, pushed with all their strength a large oar, that supplied the place of the rudder, on the side where several persons were sitting. They had not time to turn it off, and three of the passengers, Prascovia included, were thrown into the river. She was immediately taken out of the water, and, happily, without any injury; but, reluctant to dress herself in the presence of so many persons, she retained her wet apparel, and took a violent cold, which, in the end, proved fatal to her existence.
@@ -4212,7 +4212,7 @@ With the petition in her hand, she went one morning to the palace of the Senate,
 On the next day, at the hour when the Senate meets, she again took her seat on the staircase, and offered her paper to every person that passed near her; hoping, by this means, to avoid her error of the preceding day, and that she should at last meet with some one of those great personages, of whom she still found it difficult to form any definite idea; but nobody cared to take her paper. She saw, at last, a corpulent gentleman with a red ribbon, and stars on each side of his red uniform coat, and a sword. “If this is not a Senator,” she whispered to herself, “surely I shall never meet with one, in my life.” She advanced towards him, praying him to take charge of her petition; but a liveried servant stepped suddenly forward, and gently turned her aside, while the starred gentleman, who thought she asked alms, murmured a “God help you,” and proceeded on his way.
 
 ===Chinese===
-第二天，到了元老院开会的时辰，她又坐上楼梯，逢人便把呈文递上去；指望这样躲过头一天的错，到底撞见一位那样的大人物——她仍旧想不出他们的模样；可谁也不肯接她的纸。末了，她看见一位胖老爷，红十字绶带、红十字制服、两边缀着星章、挎着剑。「倘若这不是元老，」她自忖，「我这辈子怕是遇不上元老了。」她迎上去，求他收下呈文；一个穿号衣的仆人抢上一步，客客气气把她拨开；那位缀星的老爷只当她讨钱，咕哝一声「上帝保佑你」，自管去了。
+第二天，到了元老院开会的时辰，她又坐上楼梯，逢人便把呈文递上去；指望这样躲过头一天的错，到底撞见一位那样的大人物——她仍旧想不出他们的模样；可谁也不肯接她的纸。末了，她看见一位胖老爷，佩着红绶带、穿着红制服、两边缀着星章、挎着剑。「倘若这不是元老，」她自忖，「我这辈子怕是遇不上元老了。」她迎上去，求他收下呈文；一个穿号衣的仆人抢上一步，客客气气把她拨开；那位缀星的老爷只当她讨钱，咕哝一声「上帝保佑你」，自管去了。
 
 ===Original===
 Prascovia went thus to the Senate for two whole weeks, without any better success than on the first day: often, wasted with the fatigue of standing on a cold and wet staircase, she seated herself upon one of the steps, and endeavoured to read in the countenances of those who passed, some sign of compassion and benevolence. But probably nobody imagined what she wanted. This is inevitable in large cities. Opulence and misery, happiness and distress, elbow each other, and yet remain forever separate, unless benevolence and pity, or the exertions of charitable persons, bring them into closer connection than accidental meetings.
@@ -4228,7 +4228,7 @@ The Senate not being in session during the Easter holy-days, Prascovia, contrary
 “I am sure,” answered Prascovia, “that my faith will not be in vain. But I will try today for the last time, my fortune at the Senate; and I am confident that my supplication will be received. God is almighty﻿—yes, He is almighty,” repeated she, alighting from the vehicle, “and if He willed it, even this figure of bronze would move from his seat, and hearken to my request.”
 
 ===Chinese===
-复活节圣假期间元老院不开会，普拉斯科维娅违着自己的性子得了些歇息。她把歇息用在灵修上。敬虔功课里，她一遍遍为事业顺利祈祷；领过圣餐之后，她的信心那样诚笃，笃定下次再进元老院，呈文必被收下——从教堂回来，她这样告诉老板娘。可老板娘没有这份信心，劝她另想法子。到了元老院开会那天，老板娘自己要去「英国滨河街」办事，普拉斯科维娅正要去元老院大厦，便让她搭自己的双轮马车。「真奇怪，」路上她说，「你怎么不灰心。我要在你这境地，元老院也好、元老们也好，我再也不去操这份心了：他们永远不会为你出一点力；你不如把呈文呈给这座雕像，」她指着一尊雄伟的纪念碑——彼得大帝（Peter the Great）的杰作——添道。
+复活节圣假期间元老院不开会，普拉斯科维娅违着自己的性子得了些歇息。她把歇息用在灵修上。敬虔功课里，她一遍遍为事业顺利祈祷；领过圣餐之后，她的信心那样诚笃，笃定下次再进元老院，呈文必被收下——从教堂回来，她这样告诉老板娘。可老板娘没有这份信心，劝她另想法子。到了元老院开会那天，老板娘自己要去「英国滨河街」办事，普拉斯科维娅正要去元老院大厦，便让她搭自己的双轮马车。「真奇怪，」路上她说，「你怎么不灰心。我要在你这境地，元老院也好、元老们也好，我再也不去操这份心了：他们永远不会为你出一点力；你不如把呈文呈给这座雕像，」她指着雄伟的彼得大帝（Peter the Great）纪念碑添道。
 
 「我敢说，」普拉斯科维娅答道，「我的信不会落空。不过今天，我最后再在元老院试一次运气；我笃信我的恳求必蒙收纳。上帝是全能的——是的，他是全能的，」下车时她又说一遍，「他若愿意，连这尊铜人也会离座起身，俯听我的请求。」
 
@@ -4365,7 +4365,7 @@ In the company of her intimate friends, she loved to dwell on the benevolent rec
 The *ukaze* for the recall of her father was delayed, however, longer than she had expected. Pascovia had not forgotten the two prisoners, who had offered to assist her. But when she mentioned them to her protectors, they advised her not to embarrass the success of her principal request, by asking this additional favour; and for fear of injuring the interests of her parents, she was obliged to yield. But her good intentions prevailed at last; for on the day that the *ukaze* for the pardon of her father was to be despatched to the Governor of Siberia, the Emperor, in ordering his minister to congratulate Prascovia, directed him to ask her, at the same time, if she had no favour to solicit for herself. She answered immediately, that the only additional boon she desired, was the liberty of two of her father’s fellow sufferers. Her wish was complied with, and together with the *ukaze*, which set her father at liberty, was sent that for the recall of her two friends, who thus obtained their liberty, in return for the offer of a few kopecks.
 
 ===Chinese===
-然而，召回她父亲的那道*谕旨*（*ukaze*），迟迟于她的意料。普拉斯科维娅没有忘记那两个出过力的流放人。可她向保护人们一提，他们劝她别拿这份额外的恩典，搅了头一件大请托的成败；为着不伤父母的事，她只得让步。可她的好心到底占了上风：在她父亲赦令发往西伯利亚总督的那天，皇帝命大臣向普拉斯科维娅道贺之余，还叫他顺带问一问：她自己可还有什么恩典要请。她立刻答道：她想要的唯一额外的恩惠，就是放她父亲的两位难友自由。她的愿望获准了；随那道放她父亲自由的谕旨，一并发去的，还有召回她那两位朋友的谕旨——他们就这样，用当初几戈比的慷慨，换回了自由。
+然而，召回她父亲的那道*谕旨*（*ukaze*），拖延得比她意料的更久。普拉斯科维娅没有忘记那两个出过力的流放人。可她向保护人们一提，他们劝她别拿这份额外的恩典，搅了头一件大请托的成败；为着不伤父母的事，她只得让步。可她的好心到底占了上风：在她父亲赦令发往西伯利亚总督的那天，皇帝命大臣向普拉斯科维娅道贺之余，还叫他顺带问一问：她自己可还有什么恩典要请。她立刻答道：她想要的唯一额外的恩惠，就是放她父亲的两位难友自由。她的愿望获准了；随那道放她父亲自由的谕旨，一并发去的，还有召回她那两位朋友的谕旨——他们就这样，用当初几戈比的慷慨，换回了自由。
 
 ===Original===
 Nothing now prevented Prascovia from making her long intended pilgrimage to the cathedral of Kiev; and in meditating on the last incidents of her life, she determined definitively to give herself up entirely to her religious duties. While she prepared herself for her new career, and went through the preparations for the monastic vow, her father enjoyed the liberty she had procured him. He received the joyful tidings twenty months after her departure. By an inexplicable mishap, he had heard nothing of her during that whole time. The Emperor Alexander had, in that interval, ascended the imperial throne, and on that occasion many prisoners were liberated, but none of those exiled at Ischim. Lopouloff and his wife felt so much the more discouraged. The separation from their only child had brought them to the brink of despair, when suddenly a messenger from the Governor of Tobolsk arrived with the *ukaze* of their liberty, a passport for their journey to Russia, and a sum of money.
@@ -4440,7 +4440,7 @@ The Abbess, in the expectation of seeing her soon, did not write to inform her o
 In entering the Abbess’s closet, she saw her parents. They had heard nothing of her arrival; they knew not that she had taken the veil, and they threw themselves at her feet, overwhelmed by mingled feelings of gratitude, admiration, and grief. “What are you doing?” shrieked Prascovia, and gasping with her emotions, and falling on her knees, she added: “to God, to God alone we owe our felicity. Let us thank Him for His miraculous interposition.” The nuns, deeply moved by this affecting scene, joined in the thanksgiving of the happy family, who, after this first burst of gratitude to their merciful Creator, exchanged demonstrations of love and tenderness, in the midst of which the mother, pointing to Prascovia’s veil, gave way to her feelings and sobbed aloud.
 
 ===Chinese===
-一进院长的小室，她看见了父母。他们没听说她到；也不知道她已落发；他们扑倒在她脚下，感激、敬爱、悲恸，百感交集，把她压倒了。「你们这是做什么？」普拉斯科维娅失声喊道，激动得喘不过气，跪下身来，又添道：「这幸福，是上帝、唯独是上帝赐的。让我们感谢他那奇迹般的护佑。」修女们被这一幕深深打动，同这一家幸福的人一起献上感谢；这一家人在对仁慈造物主的头一阵感恩之后，交换着爱与温存的表示；其间，做母亲的指着普拉斯科维娅的面纱，再也按捺不住，放声哭了。
+一进院长的小室，她看见了父母。他们没听说她到；也不知道她已落发；他们扑倒在她脚下，感激、敬爱、悲恸，百感交集，几乎不能自持。「你们这是做什么？」普拉斯科维娅失声喊道，激动得喘不过气，跪下身来，又添道：「这幸福，是上帝、唯独是上帝赐的。让我们感谢他那奇迹般的护佑。」修女们被这一幕深深打动，同这一家幸福的人一起献上感谢；这一家人在对仁慈造物主的头一阵感恩之后，交换着爱与温存的表示；其间，做母亲的指着普拉斯科维娅的面纱，再也按捺不住，放声哭了。
 
 ===Original===
 The pleasure they found in their meeting, they knew, would be of short duration, and was therefore not unmingled with regret. Prascovia, in taking the veil, deprived her parents of the happiness they would have found in her company; and the new separation for which they were obliged to prepare themselves, seemed to them more painful than the former, because they could not flatter themselves, as then, to spend, perhaps, the rest of their lives with her. Their means did not permit them to establish themselves at Niejeni. Mrs. Lopouloff had relations at Vladimir, who invited her to live with them; and necessity obliged both parents to accept this invitation. After having passed a week with their daughter, in a quick succession of alternately delicious and agonizing feelings, they determined to depart. The mother was deeply distressed. “What have we gained,” said she, “by this liberty, after which we longed so much! all the toils, and even the success of my poor child, have but ended in her eternal separation from us! I wish rather we had remained in Siberia with her forever!”
@@ -4591,9 +4591,9 @@ When the nuns reentered with candles, Prascovia was dead. Her right hand was ext
 6. The botanical garden of Turin. —﻿Attwell ↩︎
 
 ===Chinese===
-1. *Bête* 一词在这里无法对译。英语的 “animal” 并不比 “beast” 更贴切多少。*Bête* 的语气比 “beast” 温和，用作比喻时，指的是愚蠢而非凶残。有些场合，我们的 “creature” 一词倒能移译它，如 *Pauvre bête!* 即 “Poor creature!”（「可怜的家伙！」）——阿特韦尔（Attwell） ↩︎
+1. *Bête* 一词在这里无法对译。英语的「animal」并不比「beast」更贴切多少。*Bête* 的语气比「beast」温和，用作比喻时，指的是愚蠢而非凶残。有些场合，我们的「creature」一词倒能移译它，如 *Pauvre bête!* 即「Poor creature!」（「可怜的家伙！」）——阿特韦尔（Attwell） ↩︎
 2. 参见《维特》（*Werther*）第二十八章。——阿特韦尔 ↩︎
-3. 还未读到这条足以证明作者熟谙斯特恩（Sterne）著作的凭据，读者多半早已想起《感伤之旅》（“Sentimental Journey”）了。——阿特韦尔 ↩︎
+3. 还未读到这条足以证明作者熟谙斯特恩（Sterne）著作的凭据，读者多半早已想起《感伤之旅》（*Sentimental Journey*）了。——阿特韦尔 ↩︎
 4. 当时一位当红的女帽商。——阿特韦尔 ↩︎
 5. 这部作品未曾出版。——阿特韦尔 ↩︎
 6. 都灵（Turin）的植物园。——阿特韦尔 ↩︎
@@ -4611,7 +4611,7 @@ When the nuns reentered with candles, Prascovia was dead. Her right hand was ext
 8. 歌德（Goethe）的《维特》（*Werther*）。——阿特韦尔 ↩︎
 9. 普雷沃神父（Abbé Prévost）的《克利夫兰》（*Cleveland*）。——阿特韦尔 ↩︎
 10. 此处的译文或许可以容许几分自由。我们的作者看来是凭记忆落笔，给撒旦安上了一双大得足以「遮蔽一支大军」的翅膀。而弥尔顿（Milton）笔下宽得足以容「旌旗招展的大军」通过的，其实是地狱之门的「伸展的双翼」，并非撒旦的翅膀。见《失乐园》（*Paradise Lost*）第二卷第 885 行。——阿特韦尔 ↩︎
-11. 《我的房间之旅》（“Voyage”）写成之时都灵的一位名医。——阿特韦尔 ↩︎
+11. 《我的房间之旅》（*Voyage*）写成之时都灵的一位名医。——阿特韦尔 ↩︎
 12. 撒丁（Sardinian）宫廷中通行的一个头衔。——阿特韦尔 ↩︎
 
 ===Original===
@@ -4623,9 +4623,9 @@ When the nuns reentered with candles, Prascovia was dead. Her right hand was ext
 18. Mosdok: 43° 44′ 5″ lat. 44° 40′ 27″ long. E. Greenwich. —﻿Carey & Lea ↩︎
 
 ===Chinese===
-13. 安德鲁斯（Andrews）把这条狗的名字译作 “Rosine”（罗西娜）；为与阿特韦尔在《我的房间之旅》（“A Journey Round My Room”）中的译法保持一致，我们在此改作 “Rose”（罗丝）。——编者（S.E. Editor） ↩︎
-14. 安德鲁斯把此处译作 “the other one”（「另一个」）；为与阿特韦尔在《我的房间之旅》（“A Journey Round My Room”）中的译法保持一致，我们在此改作 “the **other**”（「**另一个**」）。——编者（S.E. Editor） ↩︎
-15. 《论愚人之乐》（“On the Happiness of Fools”），1782 年。——安德鲁斯 ↩︎
+13. 安德鲁斯（Andrews）把这条狗的名字译作「Rosine」（罗西娜）；为与阿特韦尔在《我的房间之旅》（*A Journey Round My Room*）中的译法保持一致，我们在此改作「Rose」（罗丝）。——编者（S.E. Editor） ↩︎
+14. 安德鲁斯把此处译作「the other one」（「另一个」）；为与阿特韦尔在《我的房间之旅》（*A Journey Round My Room*）中的译法保持一致，我们在此改作「the **other**」（「**另一个**」）。——编者（S.E. Editor） ↩︎
+15. 《论愚人之乐》（*On the Happiness of Fools*），1782 年。——安德鲁斯 ↩︎
 16. 作者出生之地萨伏依（Savoy）行省割还法国时，他正在皮埃蒙特（Piedmont）服役。——安德鲁斯 ↩︎
 17. 据马尔特·布伦（Malte Brun）记载，车臣人（Tchetchengs）居住在七个大村里，是戈斯基（Gosski）——即「山民」（Mountaineer）——诸部落的一支。——凯里与李（Carey & Lea） ↩︎
 18. 莫兹多克（Mosdok）：纬度 43° 44′ 5″，经度（格林尼治以东）44° 40′ 27″。——凯里与李 ↩︎
@@ -4640,7 +4640,7 @@ When the nuns reentered with candles, Prascovia was dead. Her right hand was ext
  For farther details of Ischim, see also pages 529 and 530, of the same work. —﻿Carey & Lea ↩︎
 
 ===Chinese===
-19. 他名叫伊万·斯米尔诺夫（Ivan Smirnoff），意译过来约当「温顺的约翰」；如下文所见，这个名号与他的性情恰成奇异的对照。——凯里与李 ↩︎
+19. 他名叫伊凡·斯米尔诺夫（Ivan Smirnoff），意译过来约当「温顺的约翰」；如下文所见，这个名号与他的性情恰成奇异的对照。——凯里与李 ↩︎
 20. 俄国（Russia）士兵在危急时刻常说的一句口头语。——凯里与李 ↩︎
 21. 一种粗毛防水毡斗篷，样子颇像熊皮，是哥萨克（Cossacks）寻常的外上衣，且唯有其本地织造；有此一件装备在身，整夜躺在守夜篝火旁时，雨水泥泞就算不得什么了。——凯里与李 ↩︎
 22. 叶格罗维斯基（Iegroviesky）：纬度 44° 8′ 55″，经度 43° 29′ 12″。——凯里与李 ↩︎

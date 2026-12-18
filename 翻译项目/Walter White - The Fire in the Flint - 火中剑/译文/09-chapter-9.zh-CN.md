@@ -10,7 +10,7 @@ There was no moon. Light was furnished by pine torches fastened in some instance
 ===Chinese===
 同一夜，还有另一场集会正在举行。从中央城往北两英里，有一座天然的剧场，三面环山，形同一座露天圆形剧场。就在这个地方，一场露天集会正在进行。这地方离大路虽远，足以大致免遭爱打探者的闯入，可通往集会处的几条窄路上，仍有哨兵在来回踱步。骨架似的松树构成了这片僻静之地的又一道屏障，在三座山顶上连成一道天然的边饰。
 
-这夜没有月亮。照明全靠松脂火把——有的绑在树上，有的由集会者高举着。约莫三百人围成一圈，中间地上插着一座粗雕的十字架。每个人都罩着一件垂到脚面的白色长袍。每顶兜帽的左胸上都绣着一个十字，配着些别的怪异图样。每个人头上都扣着一顶兜帽，只在眼睛处开了两个洞。这是中央城三K党（Central City Klan）[1]——三K党佐治亚州分部骑士团——的一次集会。那位崇高独眼巨人（Exalted Cyclops）——他的嗓音和帕克警长惊人地相像——正为新成员主持入会秘仪。他手里拿着一张纸，照着念那段誓词，那些「外人」举起右手，跟着他一句一句复诵。也不知是惊惧、是兴奋，还是夜风太凉，这些准「骑士」们的嗓音里都带着一种古怪的颤抖。在他们四周，一排又一排地站着三K党徒，紧跟着仪式的每一步。
+这夜没有月亮。照明全靠松脂火把——有的绑在树上，有的由集会者高举着。约莫三百人围成一圈，中间地上插着一座粗雕的十字架。每个人都罩着一件垂到脚面的白色长袍。每顶兜帽的左胸上都绣着一个十字，配着些别的怪异图样。每个人头上都扣着一顶兜帽，只在眼睛处开了两个洞。这是中央城三K党（Central City Klan，美国白人至上主义秘密恐怖组织的地方支部）——三K党佐治亚州分部骑士团——的一次集会。那位崇高独眼巨人（Exalted Cyclops）——他的嗓音和帕克警长惊人地相像——正为新成员主持入会秘仪。他手里拿着一张纸，照着念那段誓词，那些「外人」举起右手，跟着他一句一句复诵。也不知是惊惧、是兴奋，还是夜风太凉，这些准「骑士」们的嗓音里都带着一种古怪的颤抖。在他们四周，一排又一排地站着三K党徒，紧跟着仪式的每一步。
 
 「……甘愿遵从——三K党骑士团——之一切规章、惯例与要求——无论现存的——抑或日后——所订立的——并将随时随地——对三K党之帝国当局——效以忠敬——予以坚定的支持——……」
 
@@ -22,7 +22,7 @@ Stodgy, phlegmatic, stupid citizens by day, these by night went through the disc
 ===Chinese===
 嗡嗡的嗓音念完了那段单调的诵文。明灭的火把发出一种诡异的光，被树影投下的黑暗吞没了大半。燃烧松脂的刺鼻气味和那浓重呛人的烟，被乱窜的风吹进那些蒙面人脸上，于是那些含混的诵词便配上了此起彼伏的咳嗽、喷嚏和咒骂。不久前的一场暴雨把这片低地泡得又湿又软，踩在脚下极不舒服。人群随着脚底受潮发凉，不安地挪动着身子。飞蛾、蚊子和别的飞虫被火光吸引，一团团地扑来，钻进兜帽和袍子底下，更增穿戴者的难受。即便是这并不明亮的火光，也照得出这些化装用料之廉价——袍边的褶皱、污垢一览无遗，把这些不合身的衣物暴露得纤毫毕现。有一回，一把噼啪作响的火把溅出一小块燃烧的松脂，正落在举火把那人的手上。他大叫一声扔下火把，又跳又叫，痛得直蹦，那模样滑稽可笑，直到痛劲儿过去了才消停。那把被匆匆甩出去的火把，点燃了它落进去的灌木丛。仪式因此有了一段意想不到的中断——只见二十来个蒙面人，像老姑娘见了耗子一样惊惶地撩起袍子的下摆，绕着圈跺脚叫喊，活像一群旋转舞动的托钵僧，这才把火踩灭。
 
-白天那些沉闷、麻木、愚钝的市民，到了夜里却来忍受这么一个毫无准备的集会场所的种种不适，忍受那些强加在他们头上的荒唐仪式——这些仪式是一些狡猾的无赖编出来，好从他们身上榨取会费和捐献，作为一种特权，让他们得以显得比平日还要愚蠢。除了这份轻信之外，再加上他们对神秘和冒险天生的爱好，再加上一种只有靠对惩罚的恐惧、靠招魂唤鬼之类的恶毒恐吓才能约束的蛮干本能——这么一想，你便多少能明白，这三百名中央城的「白人、新教徒、纯种（Gentile, Protestant）」[2]市民，为何会出现在这场集会上。
+白天那些沉闷、麻木、愚钝的市民，到了夜里却来忍受这么一个毫无准备的集会场所的种种不适，忍受那些强加在他们头上的荒唐仪式——这些仪式是一些狡猾的无赖编出来，好从他们身上榨取会费和捐献，作为一种特权，让他们得以显得比平日还要愚蠢。除了这份轻信之外，再加上他们对神秘和冒险天生的爱好，再加上一种只有靠对惩罚的恐惧、靠招魂唤鬼之类的恶毒恐吓才能约束的蛮干本能——这么一想，你便多少能明白，这三百名中央城的「白人、新教徒、纯种（Gentile, Protestant，即非犹太裔、基督新教徒）」市民，为何会出现在这场集会上。
 
 ===Original===
 The initiation ended, the Exalted Cyclops ordered the Kligrapp or secretary to read several communications from the Imperial Klan Palace at Atlanta. This he did, struggling manfully through the weird and absurd verbiage that would have made any of the men present howl with laughter had he heard his children using it in their play. Instead it was listened to attentively, seriously, and solemnly.
@@ -34,11 +34,11 @@ Then followed a recital of the work to be done by the local Klan. The Kligrapp c
 At this statement a robed figure that, even under the disguise, seemed to resemble him who had been “defamed” by Nancy Ware’s tongue nodded approvingly. The Kligrapp continued after a pause:
 
 ===Chinese===
-入会仪式结束，崇高独眼巨人命纪录官（Kligrapp，即书记）[3]宣读几封来自亚特兰大帝国党宫（Imperial Klan Palace）的通函。纪录官照办，费力地一行行念着那些古怪荒唐的字眼——这些字眼，在场的任何一个人，要是听见自己的孩子在玩耍时说出来，准会笑得直不起腰。可眼下这些话，却被大家一字不漏地、严肃而庄重地听着。
+入会仪式结束，崇高独眼巨人命纪录官（Kligrapp，三K党地方支部书记）宣读几封来自亚特兰大帝国党宫（Imperial Klan Palace）的通函。纪录官照办，费力地一行行念着那些古怪荒唐的字眼——这些字眼，在场的任何一个人，要是听见自己的孩子在玩耍时说出来，准会笑得直不起腰。可眼下这些话，却被大家一字不漏地、严肃而庄重地听着。
 
 接下来是本地三K党待办事务的逐项宣读。纪录官看了看手里的一张纸。
 
-「那只永不阖眼的眼睛，一直在我们城中搜寻那些行事有忤『无形帝国（Invisible Empire）』[4]之人。中央城有一名黑鬼娘们（nigger wench）[5]，名唤南希·韦尔，一直在散布恶毒的言辞，诋毁我们的兄弟乔治·帕克。奉我们神圣结社之名，并为我等捍卫白人至上（white supremacy）[6]之至高职责计，此人正受监视，并将予以处置，以绝其危言。」
+「那只永不阖眼的眼睛，一直在我们城中搜寻那些行事有忤『无形帝国（Invisible Empire，三K党对其组织的自称）』之人。中央城有一名黑鬼娘们（nigger wench，白人种族主义对黑人女子的极端贬称），名唤南希·韦尔，一直在散布恶毒的言辞，诋毁我们的兄弟乔治·帕克。奉我们神圣结社之名，并为我等捍卫白人至上（white supremacy）之至高职责计，此人正受监视，并将予以处置，以绝其危言。」
 
 听到这话，一个蒙面人点了点头，表示赞许——那人即便隔着这身化装，看上去也很像那个被南希·韦尔的舌头「诋毁」了的人。纪录官顿了顿，又往下念：
 
@@ -50,7 +50,7 @@ At this statement a robed figure that, even under the disguise, seemed to resemb
 ===Chinese===
 「又，埃德·斯图尔特兄弟和泰勒兄弟传来消息，说我们这一带有个名叫汤姆·特雷西的年轻黑鬼，专在黑鬼们中间串来串去，鼓动他们阻止白人在庄稼账上劫掠他们。特雷西迄今还只是说说而已，没干什么别的，但我们会盯紧他，他要是再多嘴，就制止他。」一顶顶兜帽点着头，表示赞许。
 
-「还有那么一个黑鬼医生，跑进我办公室里——我是说，他跑进了卫生专员莱恩的办公室——竟然厚着脸皮报告一个黑鬼私酒贩子的死，还说是一个白人因为跟那黑鬼的老婆鬼混而把他杀了。这黑鬼的爹是这城里住过的最好的黑鬼之一，这小子也还算没跟其余那些爱闹事的黑鬼搅在一起，但这些读了书学坏的黑鬼，我们全都得盯着。」他像想起什么似的，又补了一句：「……是在北边（Nawth）[7]读的书。」
+「还有那么一个黑鬼医生，跑进我办公室里——我是说，他跑进了卫生专员莱恩的办公室——竟然厚着脸皮报告一个黑鬼私酒贩子的死，还说是一个白人因为跟那黑鬼的老婆鬼混而把他杀了。这黑鬼的爹是这城里住过的最好的黑鬼之一，这小子也还算没跟其余那些爱闹事的黑鬼搅在一起，但这些读了书学坏的黑鬼，我们全都得盯着。」他像想起什么似的，又补了一句：「……是在北边（Nawth，南方白人对 North 的轻蔑方言读法）读的书。」
 
 ===Original===
 And so he droned on. Negroes, two Jews, three men suspected of Catholic leanings—all were condemned by the self-appointed arbiters of morals and manners. One or two men were singled out as violating the code of morals by consorting with Negro women. There was not much to report on this score, as those who were violating this rule in Central City had rushed, on formation of a Klan there, to join the order, that they might gain immunity from attack and yet continue their extralegal activities without check or interference. With the conclusion of the Kligrapp’s report, the meeting dispersed, the members silently entered the woods and there disrobing, and scattering to their various homes. Some went towards “Factoryville,” some towards the country districts, others climbed into automobiles parked near the road and drove towards the residential section of Central City where lived the more affluent merchants and other upper-class whites of the town.
@@ -70,7 +70,7 @@ In spite of the secrecy surrounding the meeting, next morning all Central City t
 ===Chinese===
 他们是他们自己想在别人身上制造的那种恐惧的造物，他们的日子便是在不断的战栗中度过的——战栗于他们自己所宣扬的那些邪恶与恐怖。这是一种赤裸裸、卑怯的恐惧之上建立起来的体制——恐惧那个被他们称作低人一等的人，一旦有了机会，便会证明自己并非低人一等。正是这种蒙昧的观念，支配着南方各处像组成中央城三K党的那类人——主宰着他们的每一个行动、每一个念头——它把白人拽在原地动弹不得，而黑人——尽管吃尽苦头——却始终把脸朝着成就的那轮太阳……
 
-尽管集会严守秘密，第二天早上整个中央城却都在谈论昨夜发生的事。在这样一个没什么消遣的小城里，但凡有一星半点可以博人一乐的消息，居民们便如饥似渴地抓住不放。这三百人虽都发过骇人的保密毒誓，可要指望他们连一个神秘兮兮的暗示都不露，未免太把人的弱点看得太高了。头脑简单的人天生偏爱这等隐秘勾当——子夜的秘密，煞费苦心安排的迂回赴会，头目们所设的那些与其说是防人干扰、不如说是要震慑部下的层层关卡，那「不可违背」的誓言，那些握手礼和口令——这一切，又都助长了人想在家人、朋友、邻居眼里显得要紧的那份人之常情。于是这三百人里便有许多人，向自己妻子漏了些口风，透露说了些什么、做了些什么。在后院的栅栏边，在李街上的一家家铺子里，在女人们变着法儿凑到一起嚼舌头的无数个场合，议论的话题只有一个，那就是昨夜的集会。这一个把她那点消息告诉另一个，另一个又添上自己那点；每一个人又转告了第三个、第四个。每传一遍，这桩闲话的雪球便滚大一分，每一次复述都添上一些出于事实或出于想象的「点睛之笔」，好叫故事更富戏剧性。到了晌午，层层叠叠累积起来的版本，已夸张到近乎一出英雄壮举了。
+尽管集会严守秘密，第二天早上整个中央城却都在谈论昨夜发生的事。在这样一个没什么消遣的小城里，但凡有一星半点可以博人一乐的消息，居民们便如饥似渴地抓住不放。这三百人虽都发过骇人的保密毒誓，可要指望他们连一个神秘兮兮的暗示都不露，未免把人性看得太高了。头脑简单的人天生偏爱这等隐秘勾当——子夜的秘密，煞费苦心安排的迂回赴会，头目们所设的那些与其说是防人干扰、不如说是要震慑部下的层层关卡，那「不可违背」的誓言，那些握手礼和口令——这一切，又都助长了人想在家人、朋友、邻居眼里显得要紧的那份人之常情。于是这三百人里便有许多人，向自己妻子漏了些口风，透露说了些什么、做了些什么。在后院的栅栏边，在李街上的一家家铺子里，在女人们变着法儿凑到一起嚼舌头的无数个场合，议论的话题只有一个，那就是昨夜的集会。这一个把她那点消息告诉另一个，另一个又添上自己那点；每一个人又转告了第三个、第四个。每传一遍，这桩闲话的雪球便滚大一分，每一次复述都添上一些出于事实或出于想象的「点睛之笔」，好叫故事更富戏剧性。到了晌午，层层叠叠累积起来的版本，已夸张到近乎一出英雄壮举了。
 
 ===Original===
 At the noonday meal, known as dinner, the men found themselves viewed in a new and admiring light by their spouses and offspring. They basked in the temporary glamour and sought to add to the fame of their midnight prowling by elaborate hints of deeds of dark and magnificent proportions.
@@ -138,7 +138,7 @@ The irony in his voice was but thinly veiled. He continued:
 ===Chinese===
 「哦，那倒也不至于，」肯尼思打断他。「我只是说，我想总有些正派的白人……」
 
-「你那些『好白人』，一只手都数得过来，」鲍勃没好气地答道。「要是这些穷白人垃圾铁了心要闹翻天，他们顶个什么用。呸，他们要是闹起来，就是把史蒂文森法官、罗伊·尤因或别的什么人判了私刑也办得到，只要谁想拦他们。你瞧瞧他们在亚特兰大对斯莱顿州长（Governor Slaton）[8]干的好事——就因为他给那个犹太人利奥·弗兰克（Leo Frank）[9]减了刑！」他得意洋洋地补上一句。「甚至有一伙暴民跑到他家，要把*他——堂堂州长*——都处私刑！」
+「你那些『好白人』，一只手都数得过来，」鲍勃没好气地答道。「要是这些穷白人垃圾铁了心要闹翻天，他们顶个什么用。呸，他们要是闹起来，就是把史蒂文森法官、罗伊·尤因或别的什么人判了私刑也办得到，只要谁想拦他们。你瞧瞧他们在亚特兰大对斯莱顿州长（Governor Slaton，1915年将利奥·弗兰克由死刑减为终身监禁的佐治亚州州长）干的好事——就因为他给那个犹太人利奥·弗兰克（Leo Frank，1913年被诬告谋杀白人女工、1915年减刑后遭暴民劫狱私刑绞死的犹太裔工厂主管）减了刑！」他得意洋洋地补上一句。「甚至有一伙暴民跑到他家，要把*他——堂堂州长*——都处私刑！」
 
 「可那是个非同寻常的案子，」肯尼思答道。
 
@@ -165,25 +165,3 @@ Long into the night Kenneth sat alone in his office, wondering how it was all go
 「怎么办？」鲍勃应道。他脸上掠过一道决绝之色，牙关紧咬，两眼眯成了一条细缝。「怎么办？」他重复了一遍，「他们要是敢来招惹我，我就跟他们干——往死里干！」
 
 直到深夜，肯尼思仍独自坐在诊所里，琢磨着这一切究竟会怎样收场。
-
----
-
-> 译注：
->
-> [1] **Central City Klan / Knights of the Ku Klux Klan（中央城三K党 / 三K党佐治亚州分部骑士团）**：三K党（Ku Klux Klan）是美国白人至上主义的秘密恐怖组织，1860 年代由南方邦联旧人创立，20 世纪 20 年代（本书成书之际）借「百分之百美国主义」之名再度猖獗，以暴力恐吓、私刑、纵火等手段迫害黑人及其他少数族裔。本书作者怀特是 NAACP 领袖、黑人平权活动家，本章以讽刺笔触揭露其集会之荒唐与本质之恐怖。下文「崇高独眼巨人（Exalted Cyclops）」「纪录官（Kligrapp）」「帝国党宫（Imperial Klan Palace）」等均为三K党内部职衔与机构，译文照录原称以存其历史语境。
->
-> [2] **Gentile, Protestant（非犹太裔、新教徒）**：三K党入会资格限定为「白人、信基督新教、非犹太裔（white, Gentile, Protestant）」，即所谓「百分之百美国人」，明确排斥黑人、犹太人、天主教徒及外来移民。译文保留原文以见其排他本质。
->
-> [3] **Kligrapp（纪录官）**：三K党地方支部（Klavern）之书记，源自该组织自造的术语体系，与「崇高独眼巨人（Exalted Cyclops，即支部首领）」「大巨人（Great Titan，即州级首领）」「帝国巫师（Imperial Wizard，即全国首领）」等同属其刻意营造神秘感的内部称谓。
->
-> [4] **Invisible Empire（无形帝国）**：三K党自称其组织为「无形帝国」，奉「帝国巫师」为首领，对应其种种帝国式虚衔。下文「永不阖眼的眼睛（the eye that never sleeps）」亦为其内部用语。
->
-> [5] **nigger wench（黑鬼娘们）**：白人种族主义对黑人女子的极度贬称，nigger（黑鬼）之外再加以 wench（旧时指低贱女仆、淫妇）双重贬抑。本章此处出自纪录官宣读三K党文书之口，作者怀特意在揭露其语言与意图之恶毒，译文保留其贬义冲击力，不软化。
->
-> [6] **white supremacy（白人至上）**：三K党的核心信条，主张白种人对其他种族的绝对统治与优越地位，本书时代为南方各州种族隔离与暴行的意识形态根基。
->
-> [7] **Nawth（「北边」）**：南方白人对「North（北方）」的方言读法，纪录官以此补缀「在北边读的书」一语，带轻蔑口吻，指肯尼思等人在北方受教育。译文以「北边」对应并附原文。
->
-> [8] **Governor Slaton（斯莱顿州长）**：约翰·M. 斯莱顿（John M. Slaton），时任佐治亚州州长。1915 年他将被判死刑的犹太工厂主利奥·弗兰克减刑为终身监禁，引发一场暴民骚动——暴民闯入州立监狱将弗兰克劫出私刑绞死，并扬言要惩办斯莱顿本人。本书以这段历史为「白人暴民不可制」之显例。
->
-> [9] **Leo Frank（利奥·弗兰克）**：纽约出生的犹太裔工厂主管，1913 年在亚特兰大被诬告谋杀一名白人女工，在排犹与种族狂热的氛围下被判死刑；1915 年斯莱顿州长复审证据后予以减刑，旋即遭暴民劫狱私刑绞死，为二十世纪美国最著名的犹太人遭私刑冤案之一，亦直接催生了反犹组织「三K党」的死灰复燃与「反诽谤联盟（ADL）」的成立。

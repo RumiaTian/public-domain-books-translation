@@ -80,9 +80,10 @@ The bear smiled, showing a row of large sharp teeth.
 “I have no dwelling. I have no bags of dried meat. I have no arrows. All these I have found here on this spot,” said he, stamping his heavy foot. “I want them! See! I am strong!” repeated he, lifting both his terrible paws.
 
 ===Chinese===
+
 熊抢前一大步，冲着獾的脸晃了晃爪子。他说：「我壮，壮得很！」
 
-「是，是，你确实壮。」獾答道。屋子那头，獾妈妈对着手里的珠子活咕哝：「可不是，你是吃我们家一碗碗的满饭吃壮的。」
+「是，是，你确实壮。」獾答道。屋子那头，獾妈妈对着手里的珠子活咕哝：「可不是，你是吃我们家一碗碗盛得满满的饭吃壮的。」
 
 熊咧嘴一笑，露出一排又大又尖的牙。
 
@@ -124,11 +125,12 @@ This was shelter for the night; but alas! it was empty of food and arrows. All d
 All the little ruffian bears hooted and shouted “ha-ha!” to see the beggar fall upon his face. There was one, however, who did not even smile. He was the youngest cub. His fur coat was not as black and glossy as those his elders wore. The hair was dry and dingy. It looked much more like kinky wool. He was the ugly cub. Poor little baby bear! he had always been laughed at by his older brothers. He could not help being himself. He could not change the differences between himself and his brothers. Thus again, though the rest laughed aloud at the badger’s fall, he did not see the joke. His face was long and earnest. In his heart he was sad to see the badgers crying and starving. In his breast spread a burning desire to share his food with them.
 
 ===Chinese===
+
 「你就没有心肝吗，黑熊？我的孩子们都快饿死了。给我一小块肉，给他们吧。」獾哀求道。
 
 「哇——嗷！」恼怒的熊咆哮着，朝獾猛扑过来。「滚！」他说着，用粗大的后脚，把獾爸爸踢了个四仰八叉。
 
-一帮小恶霸熊崽，看着乞丐摔了个嘴啃泥，又是起哄又是喊「哈哈——！」。可是有一只，连笑都没笑。他是顶小的熊崽。他的毛皮不像哥哥们的那样黑亮，毛发又干又暗，瞧着倒更像卷曲的羊毛。他是只丑熊崽。可怜的小熊崽！他一向被哥哥们取笑。他生来就是他自己，没法子。他改变不了自己和哥哥们之间的那些不一样。所以这一回，尽管别的熊都对着獾的摔跤放声大笑，他也瞧不出有什么好笑。他拉长了脸，一本正经。他心里难受，眼看獾一家又哭又饿。他胸中漫开一股火热的愿望，要把自己的食物分给他们。
+一帮小恶霸熊崽，看着乞丐摔了个嘴啃泥，又是起哄又是喊「哈哈！」。可是有一只，连笑都没笑。他是顶小的熊崽。他的毛皮不像哥哥们的那样黑亮，毛发又干又暗，瞧着倒更像卷曲的羊毛。他是只丑熊崽。可怜的小熊崽！他一向被哥哥们取笑。他生来就是他自己，没法子。他改变不了自己和哥哥们之间的那些不一样。所以这一回，尽管别的熊都对着獾的摔跤放声大笑，他也瞧不出有什么好笑。他拉长了脸，一本正经。他心里难受，眼看獾一家又哭又饿。他胸中漫开一股火热的愿望，要把自己的食物分给他们。
 
 ===Original===
 “I shall not ask my father for meat to give away. He would say ‘No!’ Then my brothers would laugh at me,” said the ugly baby bear to himself.

@@ -18,7 +18,7 @@ He was young, perhaps in his tenth Marsyear, and his crisp black hair was close-
 
 他被手腕吊在柱子上。惨淡的日光在他赤裸的背上微微发亮，他等着，双眼紧闭，脸贴着粗糙的木头，嘴唇缓缓翕动，踮起脚尖去缓解肩头愈来愈沉的酸痛。等脚踝也酸了，他便靠钉穿他前臂腕上一点的钉子吊着。
 
-他还年轻，大约第十个火星年，乌黑的短发剪得极短，那是尚未养育过崽子——或尚未承认养过——的单身汉发式。他精瘦利落，带着野物才有的那种一触即发的疙瘩肌肉和细韧如生皮的四条腿，半饥半饱，肚里蹲伏着一种突袭式的狂烈饥饿。他的脸虽然因疼痛和惊惧而扭曲，却仍是张自负小狗式的脸。
+他还年轻，大约第十个火星年，乌黑的短发剪得极短，那是尚未养育过崽子——或尚未承认养过——的单身汉发式。他精瘦利落，带着野物才有的那种一触即发的疙瘩肌肉和细韧如生皮的四肢，半饥半饱，肚里蹲伏着一种突袭式的狂烈饥饿。他的脸虽然因疼痛和惊惧而扭曲，却仍是张自负小狗式的脸。
 
 ===Original===
 When he opened his eyes he could see the low hills of Mars, sun-washed and gray-green with trees, trees brought down from the heavens by the Ancient Fathers. But he could also see the executioner in the foreground, sitting spraddle-legged and calm while he chewed a blade of grass and waited. A squat man with a thick face, he occasionally peered at the thief with empty blue eyes﻿—while he casually played mumblety-peg with the bleeding-blade. His stare was blank.
@@ -76,8 +76,6 @@ A rhyme from his childhood, a childish chant, an eenie-meenie-miney for determin
 
 ===Chinese===
 童年的一支顺口溜，孩子的念唱，一首“点兵点将”，用来决定谁先喝蜜仙人掌里的汁水。他呻吟一声，想把身子挪得舒服些。玛拉到底在哪儿？
-
----
 
 ===Original===
 “Ready for me yet, Asir?” the squat man asked.
@@ -161,15 +159,13 @@ He cursed inwardly and trembled as he peered at the bored executioner. He licked
 “Are you ready for me yet?”
 
 ===Chinese===
-*倘若她没有出卖他呢？*倘若她已经从托克拉嘴里哄出了判决，知道他会受什么刑罚呢？*我想我倒乐意看他求饶。*
+*倘若她没有出卖我呢？*倘若她已经从托克拉嘴里哄出了判决，知道他会受什么刑罚呢？*我想我倒乐意看他求饶。*
 
 可反过来，这反复无常的小妖精也可能在诓他，诱他去求一道她*明知*是死刑或肢刑的判决——只为给自己取乐。
 
 他心里咒骂着，一边打量那百无聊赖的刽子手，一边发抖。他舔舔嘴唇，忍着眩晕，摸索着措辞。斯鲁比尔听见他咕哝，抬起头来。
 
 “准备好让我动手了吗？”
-
----
 
 ===Original===
 Asir closed his eyes and gritted his teeth. “Give it to me!” he yelped suddenly, and braced himself against the post.
@@ -248,8 +244,6 @@ Welkir snorted again. He picked up the lamp. “He who listens to a thief’s wi
 “好吧，可那焰可以重新点燃，空气可以更新。地窟——”他结巴起来，摇了摇头。“议事会必须听我说。”
 
 “议事会什么也不会听，而你天亮前就得滚蛋。地窟由那个唤作大乔（Big Joe）的沉睡者守着。进去就是死。走吧。”
-
----
 
 ===Original===
 Welkir stepped back and slammed the door. Asir sagged in defeat. He sank down on the doorstep to rest a moment. The night was black, except for lamp-flickers from an occasional window.
@@ -381,14 +375,14 @@ Her face was only a shadow in darkness, but he could see her cool smirk.
 
 黑暗里她的脸只是一团影子，但他看得见她冷静的假笑。
 
+“因为你爱我，弗拉尼克的阿西尔（Asir of Franic）。”
+
 ===Original===
 He dropped his hands and grunted a low curse. She laughed low and took his arm.
 “Come on. We’ll go get the *hüffen*,” she said.
 Why not? he thought. Take her *hüffen*, and take her too. He could dump her a few miles from the village, then circle back to the vaults. She leaned against him as they moved back toward her father’s house, then skirted it and stole back to the field behind the row of dwellings. Phobos hung low in the west, its tiny disk lending only a faint glow to the darkness.
 
 ===Chinese===
-“因为你爱我，弗拉尼克的阿西尔（Asir of Franic）。”
-
 他垂下手，低低骂了一声。她低低一笑，挽住他的手臂。
 
 “走吧。我们去牵*许芬*，”她说。
@@ -400,8 +394,6 @@ He heard the *hüffen*’s breathing as they approached a hulking shadow in the 
 
 ===Chinese===
 走近黑暗中那团庞大的影子时，他听见了*许芬*的呼吸。它觉出他们来了，巨大的翅膀蛇一般缓缓舒展开，发出一声低低的笛音。它是火星土生的物种，跟古人从天上带来的那些牲畜毫无相似之处。它的背覆着甲虫似的薄壳，肚皮却多孔而柔软。它进食的办法是坐在食物上，把它吸进去。翅膀瘦骨嶙峋——一层羊皮纸绷在脆弱的骨架上。它没有头，也没有集中的脑，神经的机能散布周身。
-
----
 
 ===Original===
 The great creature made no protest as they climbed up the broad flat back and strapped themselves down with the belts that had been threaded through holes cut in the *hüffen*’s thin, tough shell. Its lungs slowly gathered a tremendous breath of air, causing the riders to rise up as the huge air-sacs became distended. The girth of an inflated *hüffen* was nearly four times as great as when deflated. When the air was gathered, the creature began to shrink again as its muscles tightened, compressing the breath until a faint leakage-hiss came from behind. It waited, wings taut.
@@ -465,8 +457,6 @@ He gouged her with the point until she yelped. “Tokra be damned, and you with 
 “你*疯*了！古人的魂灵就住在地窟里。”
 
 “我就是要去点燃大风之焰，”他固执地坚持。“现在要么转回去，要么降落，我一个人转回去。”
-
----
 
 ===Original===
 After a hesitant moment, she tugged at a wing-rein and the *hüffen* banked majestically. They flew a mile to the south of the village, then beyond it toward the cloister where the priests of Big Joe guarded the entrance to the vaults. The cloister was marked by a patch of faint light on the ground ahead.
@@ -548,8 +538,6 @@ As he had suspected, she had picked it up. The point was a foot from the small o
 果然不出所料，她把它拾起来了。矛尖离他的后腰只有一英尺。两人对视，她挂着那副笃定的假笑。
 
 “给，”她说，随手把它递过来。“你可能用得上。”
-
----
 
 ===Original===
 They stared at each other again, but it was different this time. Bewildered, he shook his head and resumed the descent toward the vaults. The guards were battering at the door behind them.
@@ -634,8 +622,6 @@ A few paces from the entrance to the room, the voice fell silent. He stopped at 
 他缓缓转身，寻找说话的人。可那声音似乎来自墙上的一只黑色圆盘。兴许是会说话的机器，仪轨里什么地方提到过。
 
 离房间入口几步远，那声音静了下去。他在门口停住，望着里面的怪物。然后他深吸一口气，开始高声念那串二十四个数字，嗓音发颤。大乔蹲在原地纹丝不动。什么也没有发生。他迈过了门槛。
-
----
 
 ===Original===
 Big Joe emitted a deafening roar, straightened with a metallic groan, and lumbered toward him, taloned hands extended and eyes blazing furiously. Asir shrieked and ran for his life.
@@ -729,8 +715,6 @@ But the huge figure remained in his place.
 “*入侵者若走错，大乔必杀。*”
 
 但那庞大的身影仍留在原地。
-
----
 
 ===Original===
 Starting from the first square, the path went left, straight, right, right, right. And after zero, the numbers went 1, 2, 3, 3, 3. Apparently he had found the key. One meant a square to the southeast; two meant south; and three southwest. Shivering, he moved up to the fifth square upon which the monster growled his first warning. He looked back at the door, then at Big Joe. The taloned hands could grab him before he could dive back into the corridor.
@@ -864,8 +848,6 @@ Hearing the rumble of voices, he looked back to see blue-robed men spilling out 
 
 “*入侵者若走错。……*”
 
----
-
 ===Original===
 Hearing their deity speak, the priests of Big Joe babbled wildly and withdrew a little. But one, more impulsive than the rest, began shrieking.
 “*Kill the intruders! Cut them down with your spears!*”
@@ -967,8 +949,6 @@ Perhaps the ancients had been unnecessarily brutal in building such a guard﻿�
 阿西尔盯着那步履沉重的造物，头一回明白它不是活物，只是古人造来执行特定任务的机器。尽管它手上颌上还带着新鲜的红，大乔对斯鲁比尔之死的罪责，并不比一台磨坊更多——假如那个矮壮的虐待狂在火星牛套上碾辊时自己爬了进去，磨坊也一样无罪。
 
 古人造这样一尊守卫，或许残忍得没有必要——但至少他们把它造得*看*上去就是毁灭者，而且给入侵者充分的警告。环顾四周的机器，他隐约明白了大乔存在的缘由。这样的金属，对铸剑匠、铁匠和各路劫掠者来说都意味着财富。
-
----
 
 ===Original===
 Asir straightened his shoulders and addressed the machine.

@@ -52,7 +52,8 @@ Happiness is something one can’t explain. You must take my word for it. Troubl
 Next winter I went back to Pardee and stayed with the O’Briens again, working on the section and studying with Father Duchene and trying to get some word of Blake. Now that I was back on the railroad, I thought I couldn’t fail to find him. I went out to Winslow and to Williams, and I questioned the railroad men. We advertised for him in every possible way, had all the Santa Fe operatives and the police and the Catholic missionaries on the watch for him, offered a thousand dollars reward for whoever found him. But it came to nothing. Father Duchene and our friends down there are still looking. But the older I grow, the more I understand what it was I did that night on the mesa. Anyone who requites faith and friendship as I did, will have to pay for it. I’m not very sanguine about good fortune for myself. I’ll be called to account when I least expect it.
 
 ===Chinese===
-第二年冬天，我回到帕迪，又住在奥布赖恩家，在工段上做工，跟迪谢纳神父读书，还想方设法打听布雷克的下落。既然我又回到了铁路上，我想我总不至于找不到他。我去了温斯洛，去了威廉斯，向那些铁路上的人打听。我们想尽了一切办法登广告找他，把圣菲铁路沿线所有的员工、警察，还有天主教传教士都动员起来留意他，还悬赏一千块钱给找到他的人。可这一切都落了空。迪谢纳神父和我们南边的朋友至今还在找。只是我年纪越长，就越明白那天夜里我在台地上所做的事究竟意味着什么。谁要是像我那样辜负了信赖与情谊，总得为此付出代价。我对自己的福分并不怎么乐观。迟早有一天，会在我最意想不到的时候，被找去清账的。
+
+第二年冬天，我回到帕迪，又住在奥布莱恩家，在工段上做工，跟迪谢纳神父读书，还想方设法打听布雷克的下落。既然我又回到了铁路上，我想我总不至于找不到他。我去了温斯洛，去了威廉斯，向那些铁路上的人打听。我们想尽了一切办法登广告找他，把圣菲铁路沿线所有的员工、警察，还有天主教传教士都动员起来留意他，还悬赏一千块钱给找到他的人。可这一切都落了空。迪谢纳神父和我们南边的朋友至今还在找。只是我年纪越长，就越明白那天夜里我在台地上所做的事究竟意味着什么。谁要是像我那样辜负了信赖与情谊，总得为此付出代价。我对自己的福分并不怎么乐观。迟早有一天，会在我最意想不到的时候，被找去清账的。
 
 ===Original===
 In the spring, just a year after I quarrelled with Roddy, I landed here and walked into your garden, and the rest you know.

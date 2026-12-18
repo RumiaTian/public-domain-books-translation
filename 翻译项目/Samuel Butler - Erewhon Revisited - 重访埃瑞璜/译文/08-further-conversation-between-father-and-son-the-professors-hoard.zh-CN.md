@@ -108,8 +108,6 @@ My father turned sad and unsatisfied away.
 
 「这是我应得的报应，」他自言自语道，「他本来就不该做我的儿子；可是话说回来，既然这样的人竟能用这样或那样的法子来到世上，世人总不该对那来路问长问短。他这一走，眼前的一切显得多么凄凉啊。」
 
----
-
 ===Original===
 By this time it was three o’clock, and in another few minutes my father came upon the ashes of the fire beside which he and the Professors had supped on the preceding evening. It was only some eighteen hours since they had come upon him, and yet what an age it seemed! It was well the Ranger had left him, for though my father, of course, would have known nothing about either fire or poachers, it might have led to further falsehood, and by this time he had become exhausted﻿—not to say, for the time being, sick of lies altogether.
 
@@ -148,7 +146,7 @@ On reflection, he concluded that the hidden property was not likely to be far fr
 He then put the billy, pannikin, and tea, back again inside the blanket, which he tied neatly up, tie for tie with the Professor’s own flax, leaving no sign of any disturbance. He again swarmed the sucker, till he reached the bough to which the blanket and its contents had been made fast, and having attached the bundle, he dropped it back into the hollow of the tree. He did everything quite leisurely, for the Professors would be sure to wait till nightfall before coming to fetch their property away.
 
 ===Chinese===
-盘算一番之后，他断定那批藏起来的财物多半离他此刻立足的地方不远。两位教授会等往桑奇斯顿方向走下相当一程之后再作计较，这样日后要搬动财物时取起来更便当；可一旦碰上小径，又见到种种表明人烟住处不会太远的迹象，他们便会开始物色一个藏东西的地方。而且十之八九，头一个碰上的也就将就用了。「哎呀，我的天，」他失声道，「这棵树是空心的；不知道是不是——」抬头一看，只见一小条毫不起眼的叶子——正是埃瑞洪人趁它青绿时普遍拿来当细绳、甚至当绳索用的那种极其坚韧的纤维叶。长这种叶子的植株，同新西兰遍地皆是的新西兰麻（*Phormium tenax*）——即当地人口中的 flax（亚麻）——如此相像，以至今后我就径直管它叫亚麻；其实在前文某页，我早已不加说明地这样称呼过了；因为这植物在大山脉的两侧都能生长。于是我父亲望见的那根亚麻条，就拴在离地不高的所在，缠绕在一条自栗树根部生出的粗壮萌蘖枝的枝条上，又从那里朝着母树开始空心的部位延展约两英尺光景，末梢便隐没进下面的树洞里去了。我父亲攀着那根萌蘖枝一路上去，直到够着拴亚麻条的那根树枝，没费什么周章，转眼便发觉自己正从树底往上拖拽一件什么东西。说时迟那时快，他已望见自己那条熟识的红毯子从树洞破口的边缘冒出头来；再一眨眼，包裹落到地上，发出叮零当啷的一声响。响声来自裹在毯子里的比利壶和小铁杯。至于毯子，则两头以及中间好几个地方都捆得紧紧的；我父亲心里暗暗佩服两位教授，把他们买下的东西打得这样利落、藏得这样妥帖。「不过，」他笑着自忖道，「我看他们俩准是一个踩上另一个的背，才够得着那根树枝的。」
+盘算一番之后，他断定那批藏起来的财物多半离他此刻立足的地方不远。两位教授会等往桑奇斯顿方向走下相当一程之后再作计较，这样日后要搬动财物时取起来更便当；可一旦碰上小径，又见到种种表明人烟住处不会太远的迹象，他们便会开始物色一个藏东西的地方。而且十之八九，头一个碰上的也就将就用了。「哎呀，我的天，」他失声道，「这棵树是空心的；不知道是不是——」抬头一看，只见一小条毫不起眼的叶子——正是埃瑞洪人趁它青绿时普遍拿来当细绳、甚至当绳索用的那种极其坚韧的纤维叶。长这种叶子的植株，同新西兰遍地皆是的新西兰麻（*Phormium tenax*）——即当地人口中的「亚麻」（flax）——如此相像，以至今后我就径直管它叫亚麻；其实在前文某页，我早已不加说明地这样称呼过了；因为这植物在大山脉的两侧都能生长。于是我父亲望见的那根亚麻条，就拴在离地不高的所在，缠绕在一条自栗树根部生出的粗壮萌蘖枝的枝条上，又从那里朝着母树开始空心的部位延展约两英尺光景，末梢便隐没进下面的树洞里去了。我父亲攀着那根萌蘖枝一路上去，直到够着拴亚麻条的那根树枝，没费什么周章，转眼便发觉自己正从树底往上拖拽一件什么东西。说时迟那时快，他已望见自己那条熟识的红毯子从树洞破口的边缘冒出头来；再一眨眼，包裹落到地上，发出叮零当啷的一声响。响声来自裹在毯子里的比利壶和小铁杯。至于毯子，则两头以及中间好几个地方都捆得紧紧的；我父亲心里暗暗佩服两位教授，把他们买下的东西打得这样利落、藏得这样妥帖。「不过，」他笑着自忖道，「我看他们俩准是一个踩上另一个的背，才够得着那根树枝的。」
 
 「当然了，」他想，「金块他们准是随身带走了。」可他方才似乎除了叮零当啷之外，还听见咚的一声闷响。他解开毯子，细心地解开每一个结，把亚麻条留着。待到完全展开，他又惊又喜地发现：小铁杯在比利壶里，金块连着那张收据又在小铁杯里。装茶叶的纸已经破了，便被裹在一块标着汉基名字的手帕里。
 

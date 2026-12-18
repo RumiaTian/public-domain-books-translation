@@ -9,7 +9,6 @@ Although Mr. Rash was a very black-looking figure, there was something small and
 When they got about a mile from the village Mr. Rash quickened his pace; Jerry quickened his accordingly, but Sennacherib Pepper, who had no object in doing so, did not quicken his. Once the schoolmaster stopped dead, and the young hangman only just pulled up in time, so near was he; and once again the silver thing came out of the pocket, but this time Mr. Rash looked at it before thrusting it back again. Then he began to run.
 
 ===Chinese===
-
 出了村子半英里路，拉什先生（Mr. Rash）始终缀在西拿基立·佩珀（Sennacherib Pepper）身后老远的地方，而杰尔克（Jerk）则又远远跟在学堂先生后头。这是个怪异的夜。万物都鲜明得出奇，不是极黑，便是极亮：触目所及的草是黑草，脚下跨过的路是白路；满天星光明亮，山峦似的乌云却黑沉沉的；大沟渠水闸的闸沿漆黑如墨，渠水和薄薄的淤泥却泛着银钢般的颜色，映照着天光。西拿基立·佩珀是前方一道黑影；学堂先生是一道更黑的影子；至于杰尔克——唉，他瞧不见自己；他倒挺希望自己能瞧见，也好有个伴儿。
 
 拉什先生虽然整个人黑黢黢的，却总有个又小又丑的物件，不时捉住沟渠水里映出的那点银钢色的光。那是什么？杰里琢磨不透。那是拉什先生手里攥着的什么东西，他一遍又一遍把它掏出来，又塞回大衣口袋里去。可这位年轻的冒险家光是不叫自己被发现，就已自顾不暇，否则他本可以看出个究竟，从而救下西拿基立的性命。
@@ -31,7 +30,6 @@ Sennacherib stopped. Jerk drew himself down among the rushes in the dyke and cre
 Just then there was the sound of horses galloping in the distance, Jerk could hear it distinctly.
 
 ===Chinese===
-
 “是您吗，佩珀医生（Doctor Pepper）？”他扬声喊道。
 
 这可就怪了，杰尔克心想，学堂先生总该知道自己追的是谁才是，那先前怎么不吭声呢？
@@ -57,7 +55,6 @@ Just then there was the sound of horses galloping in the distance, Jerk could he
 Indeed it seemed to Jerk that uncertainty was the whole attitude of the schoolmaster. He seemed to be listening to the distant noise of galloping and answering old Sennacherib at random. Perhaps the physician also noticed something in his manner, for he looked at him pretty straight and said:
 
 ===Chinese===
-
 “您找我有什么事？”大夫问。
 
 “是牧师打发我来请您，先生，”学堂先生答道。“他要您立刻就去，教区里有人快不行了。”
@@ -83,7 +80,6 @@ No doubt old Pepper would have pulled the schoolmaster up with a good round turn
 At full gallop across the Marsh were going a score or so of horsemen, lit by a light that shone from their faces and from the heads of their mad horses. Jerk could see Rash shaking as if with the ague, but for some reason he pretended not to see the hideous sight.
 
 ===Chinese===
-
 “我也不觉得是塔普索尔太太，我今天还见过她呢，她快活得像只蟋蟀。”
 
 “她犯病了，先生，就是这么档子事。”学堂先生含含糊糊地答道。
@@ -109,7 +105,6 @@ At full gallop across the Marsh were going a score or so of horsemen, lit by a l
 “What in hell’s name are you trying to scare me for?” cursed the trembling Rash. “Don’t I tell you I see nothing? Ain’t that enough for you?”
 
 ===Chinese===
-
 “你一个劲儿瞧什么呢，”他说，“我可是什么都没瞧见。”
 
 “那儿，瞧那儿！”老佩珀尖声叫道，“那儿准有什么东西，你不会看不见的！”
@@ -129,7 +124,6 @@ At full gallop across the Marsh were going a score or so of horsemen, lit by a l
 The sudden horror of the thing was too much even for the callous Jerk, for his senses failed him and he slid back into the dyke among the rushes, and when he came to himself the first shreds of dawn were rising over Romney Marsh.
 
 ===Chinese===
-
 “那上帝饶恕我吧！”可怜的西拿基立喊道，“我看得见它们，你却看不见；我的灵魂定是出了岔子。”
 
 “那就愿上帝发发慈悲吧！”这话不知怎么地从学堂先生咬紧的牙缝里挤了出来。那点银钢色的寒光从他大衣口袋里蹿出；正当西拿基立抬手指着那些骑手的当儿，他已被人凶狠地朝腋下连捅了两刀。他惨叫一声，扑倒在地；学堂先生整个人都散了架，四肢发颤，牙齿咯咯打战，弯下腰去，把刀飞快地扎进路边泥土里生着的一簇矮草，直没至柄，算是把刀擦干净了。

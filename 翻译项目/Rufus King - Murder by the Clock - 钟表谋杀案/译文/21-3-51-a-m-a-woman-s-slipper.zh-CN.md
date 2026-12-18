@@ -1,4 +1,4 @@
-## XXI 3:51 a.m.—A Woman’s Slipper / 二十一 凌晨三时五十一分——一只女鞋
+## XXI 3:51 a.m.—A Woman’s Slipper / 二十一 凌晨三时五十一分——一只女拖鞋
 
 ===Original===
 Lieutenant Valcour felt a distinct shock, and his eyes became predatorily alert. If this astonishing thing was true and Mrs. Endicott had not taken the narcotic prepared for her by Dr. Worth, then the bypaths one might dart along were numerous and alarming indeed.
@@ -156,7 +156,7 @@ Lieutenant Valcour felt a distinct shock, and his eyes became predatorily alert.
 
 “什么事都是可能的。”
 
-“比方说——霍兰德（Hollander）先生？”
+“比方说——霍兰德先生？”
 
 “一个极恰当的例子。”
 
@@ -196,7 +196,7 @@ Roberts went outside.
 “No, Miss Roberts. But, as I have explained, you are not to leave the house. Cassidy, come inside here with me.”
 
 ===Chinese===
-瓦尔考中尉蓦地走到门口，把门拉开。卡西迪（Cassidy）和汉森（Hansen）正站在走廊里离门不远的地方。
+瓦尔考中尉蓦地走到门口，把门拉开。卡西迪和汉森正站在走廊里离门不远的地方。
 
 “汉森，”他说，“陪罗伯茨小姐上楼到她房里去。她箱子里有一把枪。她会交给您。替我收好。”
 
@@ -244,7 +244,7 @@ Even the city could not kill the fair fresh breezes of dawn. He stared at the di
 
 瓦尔考中尉走过去，借手电筒仔细查验枪响时从底部推起的那扇恩迪科特房间的窗户。他把光投在玻璃面上。玻璃上相当干净。上面寻不见任何鼻子或额头抵压在那光洁表面上的痕迹。那石头的窗台上，也找不出一根足以泄密的丝线，或任何能表明有女人曾到过此处的蛛丝马迹。
 
-他若有所思地朝楼上那间房的窗户端详了一阵——那位怨毒得出奇的西登斯夫人（Mrs. Siddons），此刻想必正在里面歇息，要不然就是在尽情玩着她那种眼神空洞的、在心头诅咒人的把戏。不，他实在没法想象她会顺着绳索、或别的什么梯子下到这阳台上。换作一百年前，她或许真会做出那种事来——用蜡塑一个恩迪科特先生的替身，再念着相称的咒语，往那蜡人身上几处按神秘学的说法最能奏效的部位扎针。可到了我们这个怀疑一切的现代，那样简便的法子她已然用不成了。当然，关于她先前含糊而尖刻地暗示过的、恩迪科特对女佣们所行的那些不堪之事，他还得再找她谈谈。
+他若有所思地朝楼上那间房的窗户端详了一阵——那位怨毒得出奇的西登斯太太，此刻想必正在里面歇息，要不然就是在尽情玩着她那种眼神空洞的、在心头诅咒人的把戏。不，他实在没法想象她会顺着绳索、或别的什么梯子下到这阳台上。换作一百年前，她或许真会做出那种事来——用蜡塑一个恩迪科特先生的替身，再念着相称的咒语，往那蜡人身上几处按神秘学的说法最能奏效的部位扎针。可到了我们这个怀疑一切的现代，那样简便的法子她已然用不成了。当然，关于她先前含糊而尖刻地暗示过的、恩迪科特对女佣们所行的那些不堪之事，他还得再找她谈谈。
 
 即便是这城市，也扼杀不了黎明时分那些明媚清新的微风。他凝望渐次暗淡的星光，心里暗暗琢磨罗伯茨那番离奇的话会不会是谎言。说到底，它所凭依的，不过是床罩边沿上那一块潮湿罢了——而罗伯茨大可以自己在那里泼上点什么，好给自己的说辞添一份佐证。她究竟有没有那么精明呢——他暗想。而就他到目前为止对她所能作出的判断而言，他倒觉得她确有那般精明。
 
@@ -260,4 +260,4 @@ It was a woman’s slipper.
 
 他慢慢朝恩迪科特夫人房间的几扇窗户走去，一路借手电筒细细查验着阳台和窗台。没有污痕，没有丝线，没有任何线索，直到他来到这一排的最后一扇窗前。就在那里，在那扇窗的窗框下方的阳台地面上，手电筒的光圈里，有一样东西灼灼闪耀着明亮的翠绿。
 
-那是一只女鞋。
+那是一只女拖鞋。

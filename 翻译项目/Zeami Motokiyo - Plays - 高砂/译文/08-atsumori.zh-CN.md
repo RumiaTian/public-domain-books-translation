@@ -10,10 +10,11 @@ The bay of Suma is associated in the mind of a Japanese reader not only with thi
 A recitation concerning Atsumori’s death takes place in the Interlude between the two Acts. These interludes are subject to variation and are not considered part of the literary text of the play.
 
 ===Chinese===
+
 十一世纪时，平氏（Taira）与源氏（Minamoto）两大豪族争夺霸权。1181 年，平家首领平清盛（Kiyomori）死去，平家的气运自此衰颓。1183 年，他们被迫逃离京都，携着幼帝仓皇西行。历经重重艰辛流离，他们屯驻于须磨（Suma）海滨，得舰队庇护。
 1184 年初，源氏来攻，在一之谷（Ichi-no-Tani）之战、生田（Ikuta）森林附近，将平家彻底击溃。就在此役中，清盛之侄敦盛（Atsumori）与其兄经正（Tsunemasa）双双战死。
 斩杀敦盛的熊谷直实（Kumagai no Naozane）俯身查看尸身时，发现他身旁横着一支锦囊包裹的竹笛。熊谷取了笛，交给自己的儿子。
-在日本读者心中，须磨海湾不仅系着这场战役，还系着源氏公子与行平（Yukihira）公子的物语。
+在日本读者心中，须磨海湾不仅系着这场战役，还系着光源氏公子与行平（Yukihira）公子的物语。
 关于敦盛之死的一段朗诵，见于两幕之间的间狂言（Interlude）。间狂言随时可更动，不算剧作文学正文的一部分。
 
 ### Characters / 人物表

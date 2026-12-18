@@ -1,4 +1,4 @@
-## XL Of the Hosting in Shadowy Vale / 论幽谷之聚兵
+## XL Of the Hosting in Shadowy Vale / 四十 论幽谷之聚兵
 
 ===Original===
 It was on the evening of the fourth day after the Folk-mote that there came through the Waste to the rocky edge of Shadowy Vale a band of some fifteen score of men-at-arms, and with them a multitude of women and children and old men, some afoot, some riding on asses and bullocks; and with them were sumpter asses and neat laden with household goods, and a few goats and kine. And this was the whole folk of the Woodlanders come to the Hosting in Shadowy Vale and the Home of the Children of the Wolf. Their leaders of the way were Wood-father and Wood-wont and two other carles of Shadowy Vale; and Red-wolf the tall, and Bears-bane and War-grove were the captains and chieftains of their company.
@@ -36,9 +36,9 @@ Then spake Red-wolf, and said: “Ye Sons of the Wolf, who parted from us of old
 Then all that multitude shouted with a loud voice; and when the shout had died away, Folk-might spake again:
 
 ===Chinese===
-于是民强大声喊道："我们向众位兄弟致以全心全意的欢迎！愿众位安好，啊，远古先祖之子（Sons of our Ancient Fathers）！今日你们于我们格外亲近，因为我们看见你们带来了一份馈赠，那便是你们的妻儿子女，以及不堪上阵的高年祖辈。我们由这一番心意，便知你们对我们是何等信赖，又知你们的心意，是再不与我们分离了。啊，愿你们安好；愿你们安好！"
+于是民强大声喊道：「我们向众位兄弟致以全心全意的欢迎！愿众位安好，啊，远古先祖之子（Sons of our Ancient Fathers）！今日你们于我们格外亲近，因为我们看见你们带来了一份馈赠，那便是你们的妻儿子女，以及不堪上阵的高年祖辈。我们由这一番心意，便知你们对我们是何等信赖，又知你们的心意，是再不与我们分离了。啊，愿你们安好；愿你们安好！」
 
-红狼遂开口说道："狼之子民啊，昔日你们在那道山峡之中与我们分袂，如今我们奉上给你们的，正是我们自身；这些人便是我们自身的一部分，我们岂能将他们撇在身后？堡谷与羊栏（the Sheepcotes）之人啊，请你们作证：我们已与幽谷之人合为一族，永不再分！"
+红狼遂开口说道：「狼之子民啊，昔日你们在那道山峡之中与我们分袂，如今我们奉上给你们的，正是我们自身；这些人便是我们自身的一部分，我们岂能将他们撇在身后？堡谷与羊栏（the Sheepcotes）之人啊，请你们作证：我们已与幽谷之人合为一族，永不再分！」
 
 那一片人海便齐声高呼；待呼喊之声平息，民强又说道：
 
@@ -52,13 +52,13 @@ Red-wolf smiled as he answered: “This ye say in jest, brother; for ye may see 
 Said Red-wolf: “Good is that, if we must needs abide till tomorrow; for verily we came not hither to eat and drink and rest our bodies; but it must be as ye will have it.”
 
 ===Chinese===
-"离散之勇士（Warriors of the Sundering）啊，你们的妻儿就留在此处，我们要去走一小段路，以那场硬碰硬的白刃厮杀（handplay）快意心头，取回我们所久缺之物：而这趟出征，已定在明早启程，除非你们被大荒原的路途磨得脚力不支。"
+「离散之勇士（Warriors of the Sundering）啊，你们的妻儿就留在此处，我们要去走一小段路，以那场硬碰硬的白刃厮杀（handplay）快意心头，取回我们所久缺之物：而这趟出征，已定在明早启程，除非你们被大荒原的路途磨得脚力不支。」
 
-红狼微笑着答道："兄弟，这话你是说笑的；你们看得见，我们今日这一程路，连我们这些老汉也算不得太苦，何况那些尚能执剑之人？我们已备好上路，正盼着那场白刃厮杀呢。"
+红狼微笑着答道：「兄弟，这话你是说笑的；你们看得见，我们今日这一程路，连我们这些老汉也算不得太苦，何况那些尚能执剑之人？我们已备好上路，正盼着那场白刃厮杀呢。」
 
-民强道："这便好，这也是意料中事。所以，兄弟，你与你的议事同伴们即刻随我到狼之厅（the Hall of the Wolf）去；在那里，你们吃饱饮足之后，我们便与堡谷和羊栏的众兄弟一同商议，好把出战之事一一安排妥当！"
+民强道：「这便好，这也是意料中事。所以，兄弟，你与你的议事同伴们即刻随我到狼之厅（the Hall of the Wolf）去；在那里，你们吃饱饮足之后，我们便与堡谷和羊栏的众兄弟一同商议，好把出战之事一一安排妥当！」
 
-红狼道："这话甚好，倘若非得等到明日不可的话；因为说实在的，我们可不是为着吃喝、为着歇息身子才到此地来的；不过，就照你们的安排罢了。"
+红狼道：「这话甚好，倘若非得等到明日不可的话；因为说实在的，我们可不是为着吃喝、为着歇息身子才到此地来的；不过，就照你们的安排罢了。」
 
 ===Original===
 Then the Sun-beam left the hand of Face-of-god and came forward, and held out both her palms to the Woodland-folk, and spake in a voice that was heard afar, though it were a woman’s, so clear and sweet it was; and she said:
@@ -68,9 +68,10 @@ Then the Sun-beam left the hand of Face-of-god and came forward, and held out bo
 Therewith she stepped forward daintily and entered into their throng, and took an old man of the Woodlanders by the hand, and kissed his cheek and led him away, and the coming rest seemed sweet to him. And then came other women of the Vale, kind and fair and smiling, and led away, some an old mother of the Woodlanders, some a young wife, some a pair of lads; and not a few forsooth kissed and embraced the stark warriors, and went away with them toward the tents, which stood along the side of the Shivering Flood where it was at its quietest; for there was the grass the softest and most abundant. There on the green grass were tables arrayed, and lamps were hung above them on spears, to be litten when the daylight should fail. And the best of the victual which the Vale could give was spread on the boards, along with wine and dainties, bought in Silverdale, or on the edges of the Westland with sword-strokes and arrow-flight.
 
 ===Chinese===
-于是日光松开面神的手，走上前来，向林中之民摊开双掌，开口说话；她虽是女子，声音却清越甜美，传至远处亦清晰可闻；她说道：
 
-"离散之勇士啊，你们这些不必入厅议事的人，还有你们这些姐妹，带着你们的小孩和父辈，现在就随我们来，下到我们为你们备好的营帐里去；在那里，你们且把这一刻当作我们日思夜想、尚待夺回的家园，与我们一起欢喜，也叫我们欢喜。"
+于是日光松开面神的手，走上前来，向林中汉子摊开双掌，开口说话；她虽是女子，声音却清越甜美，传至远处亦清晰可闻；她说道：
+
+「离散之勇士啊，你们这些不必入厅议事的人，还有你们这些姐妹，带着你们的小孩和父辈，现在就随我们来，下到我们为你们备好的营帐里去；在那里，你们且把这一刻当作我们日思夜想、尚待夺回的家园，与我们一起欢喜，也叫我们欢喜。」
 
 她说完便轻盈地上前，走入他们的人群之中，牵起林中汉子中一位老人的手，吻了他的脸颊，将他领走；那老人觉得即将到来的歇息，甜美无比。随后谷中其他女子也来了，温柔、美丽、面带笑意，她们领走的，有的是林中汉子的一位老母，有的是一位年轻妻子，有的是一对少年；不消说，也有不少女子与那些壮健的武士亲吻拥抱，一同朝营帐而去；那些营帐就扎在战栗川水流最缓之处的沿岸，因为那里的草地最软、最丰。青草之上已摆开了桌案，长枪挑着灯笼挂在案上，只等天色一暗便点燃。谷中所能拿出的最好的饮食都已摆在案上，还有美酒与珍馐——这些有的是在银谷（Silverdale）买下的，有的则是以刀剑和箭矢，在西土（the Westland）的边沿换来的。
 
@@ -120,17 +121,17 @@ She said, no longer smiling: “Yea surely, even so may all men do who can be ca
 He took her hand and kissed it, and held it thereafter; nor did she draw it away. The moon shone brightly on them; but by its light he could not see if she reddened, but he deemed that her face was troubled. Then he said: “It were better for me if I might kiss thy face, and take thee in mine arms.”
 
 ===Chinese===
-"狼之首领，伟大的勇士，你有话要与我说；在战前之夜，在朋友或许此生再不能活着相见之时，朋友之间能聚谈一番，是件好事。"
+「狼之首领，伟大的勇士，你有话要与我说；在战前之夜，在朋友或许此生再不能活着相见之时，朋友之间能聚谈一番，是件好事。」
 
-他说道："我的话不会长；因为你我今夜都须安睡，明日还有事要做。既然，正如你所说，啊，最美的女子，我们也许再不能活着相见，那么我便趁此你我俱活、彼此相近之时，求你容我对你说一说我对你之爱、对你的渴慕。你乃是众神与众族所造万物之中最甜美者，想必不会拒绝我这番请求吧？"
+他说道：「我的话不会长；因为你我今夜都须安睡，明日还有事要做。既然，正如你所说，啊，最美的女子，我们也许再不能活着相见，那么我便趁此你我俱活、彼此相近之时，求你容我对你说一说我对你之爱、对你的渴慕。你乃是众神与众族所造万物之中最甜美者，想必不会拒绝我这番请求吧？」
 
-她甜甜地、却含笑说道："我骨肉之亲的兄弟啊，我怎能拒绝你这番话？不，你这岂不是已经说出口了么？你还能再添上什么，叫我耳中听来有新的意思呢？"
+她甜甜地、却含笑说道：「我骨肉之亲的兄弟啊，我怎能拒绝你这番话？不，你这岂不是已经说出口了么？你还能再添上什么，叫我耳中听来有新的意思呢？」
 
-他说："你说的是实话：那么，我可否一吻你的手？"
+他说：「你说的是实话：那么，我可否一吻你的手？」
 
-她不再含笑，说道："是，自然可以，凡称得上我朋友的人，皆可如此——而你，是我极亲近的朋友。"
+她不再含笑，说道：「是，自然可以，凡称得上我朋友的人，皆可如此——而你，是我极亲近的朋友。」
 
-他握住她的手吻了它，此后仍握着不放；她亦不曾抽回。明月照在他们身上；然而借着那月光，他看不出她是否红了脸，却觉得她面容似有不安。于是他说："若我能吻你的脸、将你拥入怀中，于我便是更好。"
+他握住她的手吻了它，此后仍握着不放；她亦不曾抽回。明月照在他们身上；然而借着那月光，他看不出她是否红了脸，却觉得她面容似有不安。于是他说：「若我能吻你的脸、将你拥入怀中，于我便是更好。」
 
 ===Original===
 Then said she: “This only shall a man do with me when I long to do the like with him. And since thou art so much my friend, I will tell thee that as for this longing, I have it not. Bethink thee what a little while it is since the lack of another man’s love grieved me sorely.”
@@ -150,19 +151,20 @@ She said: “True it is; and thou wert kind to me. Thou didst become a dear frie
 He answered nothing; and still he held her hand that strove not to be gone from his, and she cast down her eyes. Then he spake in a while:
 
 ===Chinese===
-她说道："唯独当我亦愿与那人如此时，那人才可对我如此。既然你是我如此亲近的朋友，我便告诉你：至于这一份心意，我并无之。你且想想，不久之前，因另一个人之爱的缺失，我是何等痛切地悲伤过。"
 
-民强道："若把时辰一一数算，这时间确实不长；然而就在这短短一段里，已有许多事发生。"
+她说道：「唯独当我亦愿与那人如此时，那人才可对我如此。既然你是我如此亲近的朋友，我便告诉你：至于这一份心意，我并无之。你且想想，不久之前，因另一个人之爱的缺失，我是何等痛切地悲伤过。」
 
-她说道："你可知，你能猜到么，我是怀着何等的羞愧走入我的族人之中？我心痛如绞，自觉所有人都能从我脸上看穿我的心，竟不敢正眼去看任何一个人。"
+民强道：「若把小时一一数算，这时间确实不长；然而就在这短短一段里，已有许多事发生。」
 
-他说："我深知此事；然而不久之前，你向我倾诉你的悲伤之时，你对我却不以为耻。"
+她说道：「你可知，你能猜到么，我是怀着何等的羞愧走入我的族人之中？我心痛如绞，自觉所有人都能从我脸上看穿我的心，竟不敢正眼去看任何一个人。」
 
-她说："此言不差；你待我很厚道。我觉得，你已成为我一位至交了。"
+他说：「我深知此事；然而不久之前，你向我倾诉你的悲伤之时，你对我却不以为耻。」
 
-他说："那么你忍心伤害一位至交么？"
+她说：「此言不差；你待我很厚道。我觉得，你已成为我一位至交了。」
 
-她说："啊，不，若我能不作此事。然而倘若我无从选择呢？到那时，难道就没有原谅我了么？"
+他说：「那么你忍心伤害一位至交么？」
+
+她说：「啊，不，若我能不作此事。然而倘若我无从选择呢？到那时，难道就没有原谅我了么？」
 
 他不答；却仍握着她的手，那只手并不挣扎着要离他的手而去；她垂下眼。过了一会，他说道：
 
@@ -182,17 +184,17 @@ Then he caught her in his arms and strained her to him, and then kissed her lips
 So he took her hand and led her on toward the tents of the Steer, and for a while he spake nought; for he doubted himself, what he should say; but at last he spake:
 
 ===Chinese===
-"我的朋友，我方才一直在想你、想我；如今你且听着：倘若你肯说出——当我说我极是渴慕你，如我现在所说；当我吻你的手，如我现在所吻；当我求你容我将双臂拥住你、吻你的脸，如我现在所求——当我说这些之时，你心中拥抱的，全无一丝甜蜜：倘若你肯如此说，我便立刻携你之手，领你回到犍牛族之宅的营帐，向你说一声珍重，待战事完结。你能从你心底的真实之中，说出这话么？"
+「我的朋友，我方才一直在想你、想我；如今你且听着：倘若你肯说出——当我说我极是渴慕你，如我现在所说；当我吻你的手，如我现在所吻；当我求你容我将双臂拥住你、吻你的脸，如我现在所求——当我说这些之时，你心中拥抱的，全无一丝甜蜜：倘若你肯如此说，我便立刻携你之手，领你回到犍牛族之宅的营帐，向你说一声珍重，待战事完结。你能从你心底的真实之中，说出这话么？」
 
-她说："那么，倘若我说不出这话呢？那又如何？"
+她说：「那么，倘若我说不出这话呢？那又如何？」
 
 他又不答；她静静坐了一会儿，随即起身立在他面前，直视他的双眼，说道：
 
-"我说不出。"
+「我说不出。」
 
 于是他将她拥入怀中，紧紧抱住，接着一遍又一遍地吻她的唇、她的脸，她也不与他挣扎。终于她说道：
 
-"然而这一切之后，你仍须立刻领我回到我的族人那里；待战事完结，你我若都还活着，那时我们再细论此事。"
+「然而这一切之后，你仍须立刻领我回到我的族人那里；待战事完结，你我若都还活着，那时我们再细论此事。」
 
 于是他牵着她的手，朝犍牛族之宅的营帐走去，有一程他不发一言；因为他对自己也拿不准，该说什么；终于他说道：
 
@@ -208,13 +210,14 @@ He said: “Yea, true is that; yet once again I say that so measured long and lo
 Now the night wore and the morning came; and Face-of-god was abroad very early in the morning, as his custom was; and he washed the night from off him in the Carles’ Bath of the Shivering Flood, and then went round through the encampment of the host, and saw none stirring save here and there the last watchmen of the night. He spake with one or two of these, and then went up to the head of the Vale, where was the pass that led to Silverdale; and there he saw the watch, and spake with them, and they told him that none had as yet come forth from the pass, and he bade them to blow the horn of warning to rouse up the Host as soon as the messengers came thence. For forerunners had been sent up the pass, and had been set to hold watch at divers places therein to pass on the word from place to place.
 
 ===Chinese===
-"如今于我而言，这已胜过此事不曾发生，无论我是死是活。然而你尚未说过你爱我、你渴慕我。"
 
-她说："你要逼迫我么？今夜我不能说这话。待我们一同凯旋立于银谷之时，我的双唇将说出什么话，谁能预料呢？从现在到那时，时日确然可能显得漫长。"
+「如今于我而言，这已胜过此事不曾发生，无论我是死是活。然而你尚未说过你爱我、你渴慕我。」
 
-他说："是啊，此言不差；然而我再说一遍，自那回你在堡谷初见我、尚不识我之时起，那段日子，我数来数去，竟觉其长而又长。不过如今我不与你拌嘴了，因为你尽可相信，我心中是欢喜的。你看！我们的脚已经把你族人的营帐带到了。愿一切美好与你同在！"
+她说：「你要逼迫我么？今夜我不能说这话。待我们一同凯旋立于银谷之时，我的双唇将说出什么话，谁能预料呢？从现在到那时，时日确然可能显得漫长。」
 
-她说："也与你同在，亲爱的朋友。"她便在原地流连片刻，把头转向营帐，随即又转过脸来向他，伸手搭上他的脖颈，将他的头引向自己，吻了他的脸颊，随即轻盈迅捷地离他而去。
+他说：「是啊，此言不差；然而我再说一遍，自那回我在堡谷初见你、你尚不识我之时起，那段日子，我数来数去，竟觉其长而又长。不过如今我不与你拌嘴了，因为你尽可相信，我心中是欢喜的。你看！我们的脚已经把你族人的营帐带到了。愿一切美好与你同在！」
+
+她说：「也与你同在，亲爱的朋友。」她便在原地流连片刻，把头转向营帐，随即又转过脸来向他，伸手搭上他的脖颈，将他的头引向自己，吻了他的脸颊，随即轻盈迅捷地离他而去。
 
 长夜渐尽，清晨来临；面神清早便出门了，这是他的习惯；他在战栗川的汉子浴（the Carles' Bath）里洗去一身夜色，随后走遍全军营盘，见无人在外走动，唯偶尔遇见几个夜里最后一班的守卒。他与其中一两个攀谈了几句，便上到谷地上端，那里是通往银谷的隘口；他见了守卒，与之交谈，守卒告诉他，隘口中尚无人出来，他便吩咐他们：一旦哨报自隘口而来，便立刻吹响警号，唤醒全军。因为此前已有前哨被派上隘口，分驻其中数处，好将消息一处一处接力传下。
 
@@ -230,11 +233,11 @@ She said: “The heart is light within me today. Deemest thou that this is stran
 ===Chinese===
 面神自那里折回，朝厅堂走去；离厅尚有一程之时，却见一个身形纤秀、闪闪发光的武士自厅门走出，立在门口四下一望，随即轻盈迅捷地朝他奔来；原来不是别人，正是日光！她短袍之外罩着一件长及膝下的锁子甲，头戴盔，足穿鳞甲鞋。她走到他跟前，伸手抚了抚他的脸颊、抚了抚他头上那金色的鬈发（因他未戴帽），含笑对他说道：
 
-"金鬃（Gold-mane）！你曾命我执兵，民强也力劝我如此。你看！"
+「金鬃（Gold-mane）！你曾命我执兵，民强也力劝我如此。你看！」
 
-面神道："那么民强是聪明的，一如我一样；说实在的，也一如你一样。因为你且想想，倘若那张随缘开射的弓，将一支瞎目之箭（eyeless shaft）射向你的胸膛，使我从此成了流浪于本族之外的人，那可如何是好！这条美丽的山谷，倘若再无望于其中见到你，我怎能忍心再看它呢？"
+面神道：「那么民强是聪明的，一如我一样；说实在的，也一如你一样。因为你且想想，倘若那张随缘开射的弓，将一支瞎目之箭（eyeless shaft）射向你的胸膛，使我从此成了流浪于本族之外的人，那可如何是好！这条美丽的山谷，倘若再无望于其中见到你，我怎能忍心再看它呢？」
 
-她说："今日我心头轻松。你以为这奇怪么？你可记得前几日你所说的话——在族人的判决环之中站出来、对我们自己作证，是徒劳无益的？我不愿如此。你在我身上所见到的，并非心思轻浮，而是先祖们置于我心中的勇毅。金鬃啊，不要以为、也不要怕，我们会在他们为我们铺设新婚之榻以前便死去。"
+她说：「今日我心头轻松。你以为这奇怪么？你可记得前几日你所说的话——在族人的判决环之中站出来、对我们自己作证，是徒劳无益的？我不愿如此。你在我身上所见到的，并非心思轻浮，而是先祖们置于我心中的勇毅。金鬃啊，不要以为、也不要怕，我们会在他们为我们铺设新婚之榻以前便死去。」
 
 ===Original===
 He would have kissed her mouth, but she put him away with her hand, and doffed her helm and laid it on the grass, and said:
@@ -250,10 +253,10 @@ And he led her by the hand into the Hall of the Wolf, and there they ate a morse
 ===Chinese===
 他原要吻她的嘴，她却抬手将他轻轻推开，摘下头盔放在草地上，说道：
 
-"金鬃，我的爱人，这并非你最后一次吻我；然而我盼望这一吻，却仿佛它就是最后一回一般，因为先祖们今晨已把我高高举到恐惧与悲伤之上。"
+「金鬃，我的爱人，这并非你最后一次吻我；然而我盼望这一吻，却仿佛它就是最后一回一般，因为先祖们今晨已把我高高举到恐惧与悲伤之上。」
 
 他未言语，只将她拉向自己；他惊奇得不能自已，竟细细端详她的脸许久，才去吻它；说实在的，他在那脸上找不出一丝瑕疵：那张脸仿佛才从众神的锻炉之中新铸出炉；一股极深的渴望攫住了他。然而正当他们两唇相接之时，谷地尽头传来了那柄大号角之声；下游各帐的守卒立刻应之以号；须臾之间，人们的呼喝声、兵器的碰撞声四起——众人正在披甲执兵，其间夹着笑声，因为大多数人都因将战而心喜；又有妇人尖锐清亮的喊声，她们在军队开拔之前忙着预备早膳，往来奔走。然而面神一面仍抚慰着日光，日光也抚慰着他，一面轻声说道：
 
-"那么我们便离开这阴影之谷吧，然而正如我们初见之时你所说过的，你与我再不相离，你要与我一同下到战场上去。"
+「那么我们便离开这阴影之谷吧，然而正如我们初见之时你所说过的，你与我再不相离，你要与我一同下到战场上去。」
 
 他牵着她的手走进狼之厅，二人在那里吃了一口东西；随后面神便不再耽搁，与民强及其他首领一同忙碌起来，整顿全军，准备开拔。

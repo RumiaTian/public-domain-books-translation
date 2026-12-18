@@ -10,7 +10,7 @@ The pounding on the door became hysterical, and Cassidy, who for two cents would
 “Close this door, Officer, and keep these people out. Come in with me, Miss Murrow.”
 
 ===Chinese===
-砸门声已经砸得歇斯底里了，而卡西迪（Cassidy）自己只要再受两分气也要歇斯底里发作起来，他走过去开了锁。只见沃思医生（Dr. Worth）正挤过门槛闯进来，身后簇拥着一群不成体统地亢奋的仆人，两侧由默罗小姐和奥布赖恩（O’Brian）一左一右护着。
+砸门声已经砸得歇斯底里了，而卡西迪自己只要再受两分气也要歇斯底里发作起来，他走过去开了锁。只见沃思医生正挤过门槛闯进来，身后簇拥着一群不成体统地亢奋的仆人，两侧由默罗护士和奥布赖恩一左一右护着。
 
 “是恩迪科特吗？”沃思医生气喘吁吁地问。
 
@@ -26,11 +26,11 @@ Dr. Worth came into the room with Nurse Murrow. Cassidy closed the door, and the
 Cassidy and Hansen lifted Hollander and carried him to the improvised cot Miss Murrow arranged with blankets and a pillow on top of the mahogany chest by the window.
 
 ===Chinese===
-沃思医生和默罗小姐一同进了屋。卡西迪关上门，那片尖利刺耳、兴奋不止的低声嘁嘁喳喳，便如潮水般退了下去。
+沃思医生和默罗护士一同进了屋。卡西迪关上门，那片尖利刺耳、兴奋不止的低声嘁嘁喳喳，便如潮水般退了下去。
 
-“谢天谢地，警官，你们救下恩迪科特了。瞧这一团糟。”沃思医生挑剔地瞥了霍兰德一眼，后者血肉模糊地蜷成一堆，倒在床边的地板上。“你们两个帮默罗小姐一把。把他抬到那边窗前那只箱子上，让他躺平。默罗小姐，在我料理恩迪科特之前，你尽力先照料他。”
+“谢天谢地，警官，你们救下恩迪科特了。瞧这一团糟。”沃思医生挑剔地瞥了霍兰德一眼，后者血肉模糊地蜷成一堆，倒在床边的地板上。“你们两个帮默罗护士一把。把他抬到那边窗前那只箱子上，让他躺平。默罗小姐，在我料理恩迪科特之前，你尽力先照料他。”
 
-卡西迪和汉森（Hansen）抬起霍兰德，把他抬到默罗小姐临时铺设的床榻上——她在窗边那只红木箱的箱面上，用毯子和枕头铺成了一张简易床。
+卡西迪和汉森抬起霍兰德，把他抬到默罗小姐临时铺设的床榻上——她在窗边那只红木箱的箱面上，用毯子和枕头铺成了一张简易床。
 
 ===Original===
 Nurse Murrow then became the acme, the pink of proficiency. She dressed and bound Hollander’s wounds, and applied the proper tourniquet above his shattered wrist. In her opinion, his condition was not fatally serious, when one considered his obvious physique and his probably excellent constitution—of iron—and, yes, he *was* distinctly handsome. What a pity they’d arrest him. Or perhaps he was under arrest already, although she usually associated handcuffings with arrests. But there surely wouldn’t be any handcuffs now. In spite of her long familiarity with dreadful injuries she shuddered a little at that shattered wrist. And they couldn’t be so soulless as to move him to prison. Dr. Worth would never permit any patient of his to be treated like that. And, after all, Hollander *was* the doctor’s patient.…
@@ -42,7 +42,7 @@ Dr. Worth himself was standing beside her. There was a bewildered, curiously gra
 Dr. Worth shrugged helplessly. “He’s dead.”
 
 ===Chinese===
-这一刻，默罗小姐成了干练的化身、卓绝的典范。她替霍兰德清理包扎伤口，又在他那只粉碎的手腕上方扎上了妥帖的止血带。照她看，他的伤势并不致命——只要想想他那副显而易见的体魄，那副想必强健异常、钢铁一般的体质——况且，没错，他确确实实长得英俊。可惜他们就要逮捕他了。又或许他已经被捕了，虽说她平日里总把戴手铐和被捕联系在一起。可这会儿当然不会给他上铐了。尽管她早已见惯了种种可怖的伤，那只粉碎的手腕还是叫她微微打了个寒噤。他们总不至于铁石心肠到要把他挪进牢里去吧。沃思医生决不会容许自己的任何一个病人受到那样的对待。而说到底，霍兰德好歹也是医生的病人……
+这一刻，默罗护士成了干练的化身、卓绝的典范。她替霍兰德清理包扎伤口，又在他那只粉碎的手腕上方扎上了妥帖的止血带。照她看，他的伤势并不致命——只要想想他那副显而易见的体魄，那副想必强健异常、钢铁一般的体质——况且，没错，他确确实实长得英俊。可惜他们就要逮捕他了。又或许他已经被捕了，虽说她平日里总把戴手铐和被捕联系在一起。可这会儿当然不会给他上铐了。尽管她早已见惯了种种可怖的伤，那只粉碎的手腕还是叫她微微打了个寒噤。他们总不至于铁石心肠到要把他挪进牢里去吧。沃思医生决不会容许自己的任何一个病人受到那样的对待。而说到底，霍兰德好歹也是医生的病人……
 
 沃思医生本人正站在她身旁。他脸上带着一种困惑的、异样凝重的神情。她凭着直觉，一下子便察觉到了发生了什么。
 
@@ -252,7 +252,7 @@ Lieutenant Valcour went out, and Dr. Worth proceeded, with the aid of Nurse Murr
 
 “是，先生。”
 
-瓦尔考中尉走了出去，沃思医生便在默罗小姐的协助下，着手探取子弹。
+瓦尔考中尉走了出去，沃思医生便在默罗护士的协助下，着手探取子弹。
 
 ===Original===
 The room had an air about it of a shambles. Cassidy and Hansen, having searched for a gun and found none, leaned dispiritedly against the wall near the chest on which Hollander was lying. They felt a measured sense of relief—had felt it, in fact, from the moment when Lieutenant Valcour had come into the room. Each knew he could never have fired that shot which had killed Endicott. And each was reasonably certain that the other couldn’t have, either.
@@ -299,7 +299,7 @@ But Mrs. Endicott was under the influence of a narcotic, and a nurse and a maid 
 
 But were they?…
 ===Chinese===
-沃思医生指了指一个尚难确定的方位，那片地方也包括了霍兰德正躺着的那一角。瓦尔考中尉的目光越过霍兰德，落在那扇窗户上。正是这扇窗，先前被默罗小姐从底下推开了六七英寸，好让她这位病人呼吸的空气足够清新流通。
+沃思医生指了指一个尚难确定的方位，那片地方也包括了霍兰德正躺着的那一角。瓦尔考中尉的目光越过霍兰德，落在那扇窗户上。正是这扇窗，先前被默罗护士从底下推开了六七英寸，好让她这位病人呼吸的空气足够清新流通。
 
 它依然敞着。
 

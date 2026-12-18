@@ -9,8 +9,9 @@ It will be gathered that the type shows little variety. There is no attempt to d
 In *Sakuragawa* the lyric passages are a potpourri of flower-conceits. The masses of blossom are compared to clouds, or to a billowing sea; and when the wind comes and scatters them, they are waves breaking from above, they are snow, and they are dreams. All the stock fancies are there, woven together by the Chorus and the Madwoman, and through the whole runs a continuous thread of allusion, now understood, now expressed, to the likeness of name between the River and the lost child, "Sakurago."
 
 ===Chinese===
+
 以下是《樱川》大部分内容的译述。间有省略——那些几乎无法妥善翻译的段落——但留存下来的片段，或许仍能让人一窥此剧的精神。它的题材与笔法，与前两篇选目都大不相同。
-《樱川》实为一类以狂女为主角的剧目（狂女物，Kiōjo mono）中的一篇。此类剧目如《隅田川》（Sumida-gawa）——或许是其中最佳——写一位母亲因丧子而疯，四处流浪寻子，却偶然听闻孩子已死；《班女》（Hanjo）写一位女子因离别而癫狂，漫游乡野，直至寻得情郎；《六月祓》（Minadzuki-barai）写一位与丈夫失散的妻子，被丈夫寻见时正在神社前狂乱祷告，祈求夫妻重逢；又有《百万》（Hyakuman），以及另外几篇结构相类的剧。
+《樱川》实为一类以狂女为主角的剧目——狂女物（Kiōjo mono）——中的一篇。此类剧目如《隅田川》（Sumida-gawa）——或许是其中最佳——写一位母亲因丧子而疯，四处流浪寻子，却偶然听闻孩子已死；《班女》（Hanjo）写一位女子因离别而癫狂，漫游乡野，直至寻得情郎；《六月祓》（Minadzuki-barai）写一位与丈夫失散的妻子，被丈夫寻见时正在神社前狂乱祷告，祈求夫妻重逢；又有《百万》（Hyakuman），以及另外几篇结构相类的剧。
 可以看出，这一类型变化不多。剧中并不刻意刻画癫狂，至多不过稍稍加重唱词惯常的凌乱跳荡而已。
 《樱川》中的抒情段落是种种咏花巧喻的杂糅。繁花盛处，或比作云，或比作翻涌的海；风来花散，便是自天上迸碎的浪，便是雪，便是梦。一切惯用的想象俱在其中，由地谣与狂女交织吟出；而贯穿全剧的，是一条绵延不断的双关线索——明写暗点，总不离那河流与失子共有的名字：「樱儿」。
 

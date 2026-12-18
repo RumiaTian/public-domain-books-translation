@@ -198,9 +198,7 @@ St. Johns, Mich., 1886 (Decoration Day).
 
 直到最后一星微弱的生命之火熄灭，
 
-我们也不会把你们的事迹
-
-从记忆的碑版上抹去！
+我们也不会把你们的事迹从记忆的碑版上抹去！
 
 浮游在包裹我们的夜殓布中的精灵们，
 
@@ -1152,7 +1150,7 @@ A bow is bending in the upper air.
 
 从来没有风暴阴沉着脸，而某处
 
-却沒有一道虹在天空中弯起。
+却没有一道虹在天空中弯起。
 
 ===Original===
 Then learn the law if thou wouldst live aright;
@@ -2360,7 +2358,7 @@ Pittsburg, 1889.
 
 匹兹堡，1889 年。
 
-## The Hurricane1 / 飓风（一）
+## The Hurricane1 / 飓风¹
 
 ===Original===
 > "We are the birds of the coming storm."
@@ -2424,7 +2422,7 @@ It wafts o'er lifted hands.
 
 你的呻吟还很低微。
 
-离弃你的沙滩吧！
+你的沙滩一片荒凉！
 
 你的气息还未变得灼热，
 
@@ -2558,7 +2556,7 @@ Sea Isle City, NJ, August, 1889.
 
 *你自己应允了自己的祈祷。*
 
-新泽西州海岛城，1889年8月。
+新泽西州海岛城，1889 年 8 月。
 
 ## Ut Sementem Feceris, Ita Metes / 如你所种，如你所收
 
@@ -2934,11 +2932,11 @@ Ye shall know for aye, where we wander lone.
 
 就这样笑着！
 
-那些你们用温柔的眼睛
+那些你用温柔的眼睛
 
 嘲弄过的蠢人，
 
-那些你们用摇篮般的谎言
+那些你用摇篮般的谎言
 
 哄骗过的信托，
 
@@ -2958,7 +2956,7 @@ Ye shall know for aye, where we wander lone.
 
 我的手臂、我的吻、我的泪、我的呜咽，
 
-你们将永远知晓，在我们孤游的地方。
+你将永远知晓，在我们孤游的地方。
 
 ===Original===
 Love! Love! Thou wert like to me!
@@ -3008,7 +3006,7 @@ Thou shalt stand in their midst, and smile, alone!
 
 走向毁灭的终点。
 
-啊，你们怎样碾碎了他们，我美丽的爱人！
+啊，你怎样碾碎了他们，我美丽的爱人！
 
 像风吹哨响的落叶
 
@@ -3448,7 +3446,7 @@ The hush of pity and love's relief!
 
 把睡意更紧地压在她的眼睑上——安睡吧！
 
-你们要恨她吗？要我恨？我，深知
+你们要我恨她吗？我，深知
 
 世上最温柔的灵魂曾从那里
 
@@ -5532,7 +5530,7 @@ Heaven's help!—hearts to bleed—in vain!
 ---
 
 ===Chinese===
-在人类令其致病的沼泽里，
+在人类沉疴腐病的沼泽里，
 
 读一读答案吧，在无声的白色疤痕里！
 
@@ -5650,7 +5648,7 @@ In the name of your Crucified!
 ---
 
 ===Chinese===
-你们做过什么，哦，教会，
+你做过什么，哦，教会，
 
 让疲惫者祝福你的名？
 
@@ -5814,7 +5812,7 @@ Crushed by you at their very birth.
 
 从蒙选的队列里流出，
 
-他们谨守着你完美的律法；
+他们谨守着你们完美的律法；
 
 对无家者紧锁的门！
 
@@ -8080,7 +8078,7 @@ Are the bones of murdered men?
 
 旋舞的双足？
 
-笑闹报刊上珠光宝气的鼓噪，
+欢笑人潮中珠光宝气的喧嚣，
 
 和欢乐街头的鼎沸？
 
@@ -8386,7 +8384,7 @@ With a lion's spring upstart!
 
 平等的人呼吸着公共的空气，
 
-耕作者公共的土地。
+耕作着公共的土地。
 
 一场梦？一个幻象？随你怎么说；
 
@@ -8632,7 +8630,7 @@ Philadelphia, July, 1901.
 
 费城，1901 年 7 月。
 
-## Written—in—Red2 / 用——红——写成（二）
+## Written—in—Red2 / 用——红——写成²
 
 ===Original===
 (To Our Living Dead in Mexico's Struggle.)

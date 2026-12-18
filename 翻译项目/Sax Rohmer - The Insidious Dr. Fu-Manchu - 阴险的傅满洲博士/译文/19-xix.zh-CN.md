@@ -192,7 +192,7 @@ In some respects I was nonplussed; but, frankly, I think Inspector Weymouth cons
 “Too late!” rapped my friend. “Jump in a taxi and pick up two good men to leave for China at once! Then go and charter a special to Tilbury to leave in twenty-five minutes. Order another cab to wait outside for me.”
 
 ===Chinese===
-「『安达曼』号——第二个！」他突然说。「韦茅斯，去蒂尔伯里的头班车几点？」
+「*『安达曼』号——第二*，」他突然说。「韦茅斯，去蒂尔伯里的头班车几点？」
 
 「芬乔奇街（Fenchurch Street）五点二十二分那班。」这位苏格兰场人员应声答道。
 
@@ -228,7 +228,7 @@ Smith nodded grimly.
 
 史密斯面色凝重地点了点头。
 
-「印度大麻（*Cannabis indica*），」我说，「也就是印度大麻。人家给您下的就是这个药。我毫不怀疑，您现在又恶心又渴得厉害，肌肉酸痛，尤其是三角肌。我想您服下的至少有十五格令（约合1克）。」
+「印度大麻（*Cannabis indica*），」我说——「也就是印度麻。人家给您下的就是这个药。我毫不怀疑，您现在又恶心又渴得厉害，肌肉酸痛，尤其是三角肌。我想您服下的至少有十五格令（约合1克）。」
 
 ===Original===
 Smith stopped his perambulations immediately in front of West, looking into his dulled eyes.
@@ -296,7 +296,7 @@ He laughed shortly.
 ===Chinese===
 「这个中国人，」史密斯向他保证，「是他那个时代最大的新奇事物。现在您能从贝阿德·泰勒的记述里认出自己的症状了吧？」
 
-「韦斯特先生的陈述，」我说，「同莫罗那部论《大麻幻觉》（*Hashish Hallucinations*）的书里好几段如出一辙。只是傅满洲，我想，才会想到用印度大麻。不过我怀疑那是不是纯的印度大麻。无论如何，它起了安眠药的作用——」
+「韦斯特先生的陈述，」我说，「同莫罗那部论《大麻幻觉》（*Hashish Hallucinations*）的书里好几段如出一辙。只有傅满洲，我想，才会想到用印度大麻。不过我怀疑那是不是纯的印度大麻。无论如何，它起了安眠药的作用——」
 
 ===Original===
 “And drugged Mr. West,” interrupted Smith, “sufficiently to enable Fu-Manchu to enter unobserved.”

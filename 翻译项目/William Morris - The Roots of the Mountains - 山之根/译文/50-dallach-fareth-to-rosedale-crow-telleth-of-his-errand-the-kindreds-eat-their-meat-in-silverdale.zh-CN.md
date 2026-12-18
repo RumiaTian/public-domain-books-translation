@@ -8,13 +8,13 @@ But when Face-of-god beheld this he cried out: “Ho, Dallach! is it so that tho
 ===Chinese===
 先前离去了一阵的达拉赫（Dallach）此刻又回到厅堂里来；身后跟着十个汉子，扛着梯子：都是些壮硕之辈，衣衫褴褛短窄，腰间却佩着剑，凡未扛梯子的手里还提着斧头。众人好奇地打量他们，因为看得出这些都是奴隶中最粗豪的一类。他们面容阴沉、目光凶狠，手与裸臂之上还斑斑沾着血迹；一望便知他们方才一直在追杀逃敌，正要他们为昔日所受的种种酷刑偿命。
 
-面神见此情景，高声呼道："喂，达拉赫！莫非你已想起带人进来清扫这座厅堂、清除黝暗人所留的污秽？"
+面神见此情景，高声呼道：「喂，达拉赫！莫非你已想起带人进来清扫这座厅堂、清除黝暗人所留的污秽？」
 
 ===Original===
 “Even so, War-leader,” said Dallach; “also ye shall know that all battle is over in Silverstead; for the thralls fell in numbers not to be endured on the Dusky Men who had turned their backs to us, and hindered them from fleeing north. But though they have slain many, they have not slain all, and the remnant have fled by divers ways westaway, that they may gain the wood and the ways to Rosedale; and the stoutest of the thralls are at their heels, and ever as they go fresh men from the fields join in the chase with great joy. I have gathered together of the best of them two hundreds and a half well-armed; and if thou wilt give me leave, I will get to me yet more, and follow hard on the fleers, and so get me home to Rosedale; for thither will these runaways to meet whatso of their kind may be left there. Also I would fain be there to set some order amongst the poor folk of mine own people, whom this day’s work hath delivered from torment. And if thou wilt suffer a few men of the Dalesmen to come along with me, then shall all things be better done there.”
 
 ===Chinese===
-"正是如此，战首，"达拉赫说，"还有，你们当知道：银镇之内战事已全部了结；因为那些黝暗人背向我们、欲向北逃窜，奴隶们便成群结队扑将上去，其数之众、势不可挡，挡住了他们北逃之路。然而他们虽杀了大批，却未杀尽，余下的从各路向西逃去，意欲钻入林地、夺路奔往玫瑰谷；那些最强壮的奴隶正紧追其后，一路之上，田间的壮丁不断欢欢喜喜地加入追击。我已从其中精选了二百五十名装备齐整之人；你若允准，我还要再招揽些人，紧紧咬住那些逃敌，就此取道回家、直奔玫瑰谷；因为这些逃敌必往那里去，好与彼处可能尚存的同伙会合。再者，今日这一战已将我那些穷苦的族人从苦刑之中解救出来，我也很想赶回去为他们略作安排。你若肯让几位堡谷人随我同去，那边的事便能办得更为妥帖。"
+「正是如此，战首，」达拉赫说，「还有，你们当知道：银镇之内战事已全部了结；因为那些黝暗人背向我们、欲向北逃窜，奴隶们便成群结队扑将上去，其数之众、势不可挡，挡住了他们北逃之路。然而他们虽杀了大批，却未杀尽，余下的从各路向西逃去，意欲钻入林地、夺路奔往玫瑰谷；那些最强壮的奴隶正紧追其后，一路之上，田间的壮丁不断欢欢喜喜地加入追击。我已从其中精选了二百五十名装备齐整之人；你若允准，我还要再招揽些人，紧紧咬住那些逃敌，就此取道回家、直奔玫瑰谷；因为这些逃敌必往那里去，好与彼处可能尚存的同伙会合。再者，今日这一战已将我那些穷苦的族人从苦刑之中解救出来，我也很想赶回去为他们略作安排。你若肯让几位堡谷人随我同去，那边的事便能办得更为妥帖。」
 
 ===Original===
 “Luck go with thine hands!” said Face-of-god. “Take whomso thou wilt of the Burgdalers that have a mind to fare with thee to the number of five score; and send word of thy thriving to Folk-might, the chieftain of the Dale; as for us, meseemeth that we shall abide here no long while. How sayest thou, Folk-might, shall Dallach go?”
@@ -22,7 +22,7 @@ But when Face-of-god beheld this he cried out: “Ho, Dallach! is it so that tho
 Then Folk-might, who stood close beside him, looked up and reddened somewhat, as a man caught heedless when he should be heedful; but he looked kindly on Face-of-god, and said:
 
 ===Chinese===
-"愿好运伴你双手！"面神说，"堡谷人中凡愿随你去的，你尽可挑选，至多一百人；并将你的进展差人告知谷中首领民强；至于我们，我看我们在此地也待不了多久。民强，你以为如何？达拉赫可以去么？"
+「愿好运伴你双手！」面神说，「堡谷人中凡愿随你去的，你尽可挑选，至多一百人；并将你的进展差人告知谷中首领民强；至于我们，我看我们在此地也待不了多久。民强，你以为如何？达拉赫可以去么？」
 
 站在他身旁的民强闻言抬起头来，脸上微微一红，像是该用心时却走了神、被人撞见一般；但他和颜悦色地望着面神，说道：
 
@@ -32,9 +32,9 @@ Then Folk-might, who stood close beside him, looked up and reddened somewhat, as
 Then those about cried out: “Hail to Face-of-god! Hail to the Dalesmen! Hail to our friends!”
 
 ===Chinese===
-"战首，只要你还在诸族为我们夺回的这山谷之中，首领便只有你、不是别人；此事以及一切事务，我都请你随心处置；我在此传令全体族人——他们若爱我，便当无论何时何地都照你的意思去做；其实我也料定，你的意思必会成为他们的意思；因为唯有蠢人方认不出自己的善意之友。亲族们，你们意下如何？"
+「战首，只要你还在诸族为我们夺回的这山谷之中，首领便只有你、不是别人；此事以及一切事务，我都请你随心处置；我在此传令全体族人——他们若爱我，便当无论何时何地都照你的意思去做；其实我也料定，你的意思必会成为他们的意思；因为唯有蠢人方认不出自己的善意之友。亲族们，你们意下如何？」
 
-周围的人便齐声高呼："向面神致敬！向堡谷人致敬！向我们的朋友致敬！"
+周围的人便齐声高呼：「向面神致敬！向堡谷人致敬！向我们的朋友致敬！」
 
 ===Original===
 But Folk-might went up to Face-of-god, and threw his arms about him and kissed him, and he said therewithal, so that most men heard him:
@@ -44,7 +44,7 @@ But Folk-might went up to Face-of-god, and threw his arms about him and kissed h
 ===Chinese===
 民强随即走到面神跟前，张开双臂抱住他、亲吻他，同时说道——声音之高，使在场大多数人都听得见：
 
-"我此处所吻的，不止你这英武辉煌的勇士一人！这一吻、这一抱，乃是献给堡谷诸族与牧羊之民全体男儿的；因为我想，世上再未曾住过比他们更英勇的人。"
+「我此处所吻的，不止你这英武辉煌的勇士一人！这一吻、这一抱，乃是献给堡谷诸族与牧羊之民全体男儿的；因为我想，世上再未曾住过比他们更英勇的人。」
 
 ===Original===
 Therewith all men shouted for joy of him, and were exceeding glad; but Folk-might spake apart to Face-of-god and said:
@@ -54,25 +54,25 @@ Therewith all men shouted for joy of him, and were exceeding glad; but Folk-migh
 ===Chinese===
 众人为他欢呼雀跃，欢喜异常；民强却把面神拉到一旁，单独对他说：
 
-"兄弟，我想你会觉得留在这座厅堂里、或在它近旁才妥当；因为眼下大军的中枢就在这一带。至于我，想告假离开片刻；因为我有一桩差事，你大约是明白的。"
+「兄弟，我想你会觉得留在这座厅堂里、或在它近旁才妥当；因为眼下大军的中枢就在这一带。至于我，想告假离开片刻；因为我有一桩差事，你大约是明白的。」
 
 ===Original===
 Then Face-of-god smiled on him, and said: “Go, and all good go with thee; and tell my father that I would have tidings, since I may not be there.” So he spake; yet in his heart was he glad that he might not go to behold the Bride lying sick and sorry. But Folk-might departed without more words; and in the door of the Hall he met Crow the Shaft-speeder, who would have spoken to him, and given him the tidings; but Folk-might said to him: “Do thine errand to the War-leader, who is within the Hall.” And so went on his way.
 
 ===Chinese===
-面神便对他微笑，说道："去吧，愿一切善事与你同行；并告诉我父亲，说我想知道消息，因为我自己离不开。"他这样说；然而他心里却暗自庆幸，因为不必去探望那卧病忧伤的新娘。民强不多言语便离去了；在厅堂门口，他撞见疾箭者克劳（Crow the Shaft-speeder），克劳正要与他说话、向他禀报消息；民强却对他说："你的差事去禀报战首吧，他就在厅堂里头。"说罢径自去了。
+面神便对他微笑，说道：「去吧，愿一切善事与你同行；并告诉我父亲，说我想知道消息，因为我自己离不开。」他这样说；然而他心里却暗自庆幸，因为不必去探望那卧病忧伤的新娘。民强不多言语便离去了；在厅堂门口，他撞见疾箭者克劳（Crow the Shaft-speeder），克劳正要与他说话、向他禀报消息；民强却对他说：「你的差事去禀报战首吧，他就在厅堂里头。」说罢径自去了。
 
 ===Original===
 Then came Crow up the Hall, and stood before Face-of-god and said: “War-leader, we have done that which was to be done, and have cleared all the houses about the Marketstead. Moreover, by the rede of Dallach we have set certain men of the poor folk of the Dale, who are well looked to by the others, to the burying of the slain felons; and they be digging trenches in the fields on the north side of the Marketstead, and carry the carcasses thither as they may. But the slain whom they find of the kindreds do they array out yonder before this Hall. In all wise are these men tame and biddable, save that they rage against the Dusky Men, though they fear them yet. As for us, they deem us Gods come down from heaven to help them. So much for what is good: now have I an ill word to say; to wit, that in the houses whereas we have found many thralls alive, yet also have we found many dead; for amongst these murder-carles were some of an evil sort, who, when they saw that the battle would go against them, rushed into the houses hewing down all before them﻿—man, woman, and child; so that many of the halls and chambers we saw running blood like to shambles. To be short: of them whom they were going to hew to the Gods, we have found thirteen living and three dead, of which latter is one woman; and of the living, seven women; and all these, living and dead, with the leaden shackles yet on them wherein they should be burned. To all these and others whom we have found, we have done what of service we could in the way of victual and clothes, so that they scarce believe that they are on this lower earth. Moreover, I have with me two score of them, who are men of some wits, and who know of the stores of victual and other wares which the felons had, and these will fetch and carry for you as much as ye will. Is all done rightly, War-leader?”
 
 ===Chinese===
-克劳便走上厅堂，立在面神面前说道："战首，该办的事我们都已办妥，集市坪四周的房屋都已清扫一空。再者，依达拉赫之谋，我们已派了谷中穷苦之民里几名为众人所敬重者，去掩埋那些被杀恶徒的尸首；他们正在集市坪北边的田里挖沟，将尸首尽力搬运过去。至于所发现的诸族阵亡者，则陈列于那边、厅堂之前。这些人处处驯顺听命，唯独对黝暗人恨之入骨——尽管他们至今仍畏惧他们。至于我们，他们把我们当作从天而降、来救助他们的神灵。好消息便是这些；如今我还有一桩坏消息要禀报：即在我们寻见许多活奴隶的屋子里，同样也寻见许多死者；原来那些凶徒之中，有几个最为穷凶极恶之辈，一见战局将败，便冲进屋里见人就砍——无论男女老幼；以至许多厅堂、内室之中，血水横流、宛如屠场。简而言之：那些他们正要砍了献祭诸神的人，我们发现十三人尚活、三人已死，后者之中有一名女子；活着的里面有七个女子；这些无论死活，身上都还带着铅制的镣铐——他们原是要带着这些镣铐被活活烧死的。对所有这些人以及我们寻见的其他受难者，我们都在饮食、衣物质料上尽力周济，使他们简直不敢相信自己还在尘世之上。再者，我身边还有他们之中四十名颇有机灵之人，他们知道那些恶徒所屯的粮食及其他货物的下落，你们要多少、他们便能搬运多少。战首，这一切办得可妥当？"
+克劳便走上厅堂，立在面神面前说道：「战首，该办的事我们都已办妥，集市坪四周的房屋都已清扫一空。再者，依达拉赫之谋，我们已派了谷中穷苦之民里几名为众人所敬重者，去掩埋那些被杀恶徒的尸首；他们正在集市坪北边的田里挖沟，将尸首尽力搬运过去。至于所发现的诸族阵亡者，则陈列于那边、厅堂之前。这些人处处驯顺听命，唯独对黝暗人恨之入骨——尽管他们至今仍畏惧他们。至于我们，他们把我们当作从天而降、来救助他们的神灵。好消息便是这些；如今我还有一桩坏消息要禀报：即在我们寻见许多活奴隶的屋子里，同样也寻见许多死者；原来那些凶徒之中，有几个最为穷凶极恶之辈，一见战局将败，便冲进屋里见人就砍——无论男女老幼；以至许多厅堂、内室之中，血水横流、宛如屠场。简而言之：那些他们正要砍了献祭诸神的人，我们发现十三人尚活、三人已死，后者之中有一名女子；活着的里面有七个女子；这些无论死活，身上都还带着铅制的镣铐——他们原是要带着这些镣铐被活活烧死的。对所有这些人以及我们寻见的其他受难者，我们都在饮食、衣物质料上尽力周济，使他们简直不敢相信自己还在尘世之上。再者，我身边还有他们之中四十名颇有机灵之人，他们知道那些恶徒所屯的粮食及其他货物的下落，你们要多少、他们便能搬运多少。战首，这一切办得可妥当？」
 
 ===Original===
 “Right well,” said Face-of-god, “and we give thee our thanks therefor. And now it were well if these thy folk were to dight our dinner for us in some green field the nighest that may be, and thither shall all the Host be bidden by sound of horn. Meantime, let us void this Hall till it be cleansed of the filth of the Dusky Ones; but hereafter shall we come again to it, and light a fire on the Holy Hearth, and bid the Gods and the Fathers come back and behold their children sitting glad in the ancient Hall.”
 
 ===Chinese===
-"再妥当不过，"面神说，"我们为此向你致谢。如今，最好让你这些手下在最近的草地上为我们备好正餐，并吹响号角，邀全军都去入席。眼下且让我们撤出这座厅堂，待清除黝暗人所留的污秽之后再说；此后我们还要再回到这里，在圣灶之上燃起火，请诸神与列祖回来，看他们的儿女欢然端坐于这座古老的厅堂之中。"
+「再妥当不过，」面神说，「我们为此向你致谢。如今，最好让你这些手下在最近的草地上为我们备好正餐，并吹响号角，邀全军都去入席。眼下且让我们撤出这座厅堂，待清除黝暗人所留的污秽之后再说；此后我们还要再回到这里，在圣灶之上燃起火，请诸神与列祖回来，看他们的儿女欢然端坐于这座古老的厅堂之中。」
 
 ===Original===
 Then men shouted and were exceeding joyous; but Face-of-god said once more: “Bear ye a bench out into the Marketplace over against the door of this Hall: thereon will I sit with other chieftains of the kindreds, that whoso will may have recourse to us.”
@@ -80,7 +80,7 @@ Then men shouted and were exceeding joyous; but Face-of-god said once more: “B
 So therewith all the men of the kindreds made their ways out of the Hall and into the Marketstead, which was by this time much cleared of the slaughtered felons; and the bale for the burnt-offering was now but smouldering, and a thin column of blue smoke was going up wavering amidst the light airs of the afternoon. Men were somewhat silent now; for they were stiff and weary with the morning’s battle; and a many had been hurt withal; and on many there yet rested the after-grief of battle, and sorrow for the loss of friends and well-wishers.
 
 ===Chinese===
-众人欢呼，欢喜异常；面神又说道："你们抬一条长凳出去，放到集市之中、正对这厅堂门的地方：我要与诸族的其他首领同坐其上，好让凡有需要的，都能来找我们。"
+众人欢呼，欢喜异常；面神又说道：「你们抬一条长凳出去，放到集市之中、正对这厅堂门的地方：我要与诸族的其他首领同坐其上，好让凡有需要的，都能来找我们。」
 
 于是诸族之人纷纷走出厅堂、进入集市坪，此时坪中被杀的恶徒尸首已大半被清走；燔祭的柴堆此刻只剩余烬暗燃，一缕细细的青烟在午后微风中摇曳直上。众人此刻都有些沉默；因为晨间一战，他们浑身僵硬疲乏；许多人还带着伤；更多人心中仍压着战后的余哀，为失去朋友与善意之友而悲伤。
 

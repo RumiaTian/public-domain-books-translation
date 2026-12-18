@@ -84,7 +84,7 @@ It was away out on the flat and where the dust wasn’t so thick that Smoky took
 ===Chinese===
 马群从山坡上出溜下来，从岩台上蹦下去，飞身跨过塌垮的沟壑，一条条尾巴甩得噼啪作响。震松的碎石撞上巨石，巨石砸进悬着的枯树，没多会儿，一场滑坡在后头压了阵——可连它也嫌自己慢。小马们和跟在后面的牛仔先一步到了谷底；等滑坡赶到那儿，把十英尺厚的巨石、木头和泥土填进峡谷的时候，这一整帮野家伙已经在半英里开外，在平地边上的山麓丘陵上踢腾起新的烟尘了。
 
-一直跑到外面开阔的平地上、烟尘淡下去的地方，烟儿才回头，从自己耆甲上边瞟了一眼，平生头一回望见了人类。瞧他马妈妈和群里别的伙计那副做派——没命地跑，一门心思要闪开、要把那个人类甩在身后——这准在烟儿心里印下了一个理儿：这是另一路动物，是哪种马都不会停下来跟它斗一斗、讲讲理的动物，能跑就只管跑。
+一直跑到外面开阔的平地上、烟尘淡下去的地方，烟儿才回头，从自己鬐甲上边瞟了一眼，平生头一回望见了人类。瞧他马妈妈和群里别的伙计那副做派——没命地跑，一门心思要闪开、要把那个人类甩在身后——这准在烟儿心里印下了一个理儿：这是另一路动物，是哪种马都不会停下来跟它斗一斗、讲讲理的动物，能跑就只管跑。
 
 ===Original===
 But it didn’t seem possible, for the rider was still right on their tails, and stayed there till he drove ’em into the long wings of big log corrals, which to Smoky seemed like trees growing sideways instead of up and down. But the little horse knowed that there was no going thru them trees. He stuck close as he could to his mammy’s side. She and the bunch milled around for a spell around the big pen, the big gate closed on ’em, and wild eyed, the bunch turned and faced a bowlegged, leather covered, sunburnt human.
@@ -165,7 +165,7 @@ Drifting acrost that flat open country and investigating that new winter territo
 ===Chinese===
 他们的冬牧场，是大草原当中隆起的低岭和阶地。陡峭的沟壑里，柳树和三角叶杨一片一片地长；赶上北风发狠、暴风雪嚎得天下活物都找洞钻的时候，那里面藏身是好极了。高草也有，刨开雪总够得着。冬日里安静的日子，太阳一出来、风一歇，马群就能离开藏身处，到岭上去寻那些被风扫净了雪、青草明摆在眼前的地方。
 
-漂过那片平坦开阔的乡野、考察那片新的冬日地界，把烟儿的眼睛、耳朵和鼻孔忙了个够呛。要看的、要听的、要闻的实在不少。每一个野牛打滚的洼坑、每一道冲沟、每一处隆起，都把他的感官绷在一触即发的弦上；头一场雪下来的时候，他也乐得受用。雪片落在他的耆甲和屁股上，撩得他想尥蹶子撒欢；加上天一冷，牧场先黄后白，他的兴头越发足，一天到晚不肯消停。他再不找什么树荫了。
+漂过那片平坦开阔的乡野、考察那片新的冬日地界，把烟儿的眼睛、耳朵和鼻孔忙了个够呛。要看的、要听的、要闻的实在不少。每一个野牛打滚的洼坑、每一道冲沟、每一处隆起，都把他的感官绷在一触即发的弦上；头一场雪下来的时候，他也乐得受用。雪片落在他的鬐甲和屁股上，撩得他想尥蹶子撒欢；加上天一冷，牧场先黄后白，他的兴头越发足，一天到晚不肯消停。他再不找什么树荫了。
 
 ===Original===
 If Smoky minded the cold he sure didn’t show it, and if you could of felt his warm hide and seen how thick the hair had growed on it, and how long, you’d never wondered why it was that the cold raw winds never fazed him. Mother Nature had seen to that and brought on the winter gradual, till, when the time come for it to set in, Smoky was well prepared. He was packing a natural fur coat on a good thick hide, and with an inch of tallow for a lining, and along with the rich, thick blood which he kept in good circulation he was mighty able to compete with the snows and freezing weather, and was never found to hunt shelter till the blizzard blowed over the ridges from the north.

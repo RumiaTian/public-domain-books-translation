@@ -8,7 +8,7 @@ Mr. Toobad had found his daughter Celinda in London, and after the first joy of 
 “The more is the pity,” said Mr. Toobad: “but I can find means, miss; I can find means. There are more ways than one of breaking in obstinate girls.” They parted for the night with the expression of opposite resolutions, and in the morning the young lady’s chamber was found empty, and what was become of her Mr. Toobad had no clue to conjecture. He continued to investigate town and country in search of her; visiting and revisiting Nightmare Abbey at intervals, to consult with his friend, Mr. Glowry. Mr. Glowry agreed with Mr. Toobad that this was a very flagrant instance of filial disobedience and rebellion; and Mr. Toobad declared, that when he discovered the fugitive, she should find that “the devil was come unto her, having great wrath.”
 
 ===Chinese===
-图巴德先生在伦敦找到了他的女儿塞琳达（Celinda）；重逢的欢喜一过，他便告诉她，他已为她备下了一位丈夫。小姐极其郑重地回答，她要冒昧自己择婿。图巴德先生说，他看明白了，魔鬼是铁了心要插手他的一切计划；但他自己这方面也拿定了主意，绝不肯让「被动服从、不抗 Lucifer（路西弗）」的罪名压在良心上，因此她必须嫁他选定的那个人。图巴德小姐答道，*très posément*（不慌不忙地），她断然不嫁。「塞琳达，塞琳达，」图巴德先生说，「你断然要嫁。」
+图巴德先生在伦敦找到了他的女儿塞琳达（Celinda）；重逢的欢喜一过，他便告诉她，他已为她备下了一位丈夫。小姐极其郑重地回答，她要冒昧自己择婿。图巴德先生说，他看明白了，魔鬼是铁了心要插手他的一切计划；但他自己这方面也拿定了主意，绝不肯让「被动服从、不抗路西弗（Lucifer）」的罪名压在良心上，因此她必须嫁他选定的那个人。图巴德小姐答道，*très posément*（不慌不忙地），她断然不嫁。「塞琳达，塞琳达，」图巴德先生说，「你断然要嫁。」
 
 「我自己名下不是有一份财产吗，先生？」塞琳达说。
 

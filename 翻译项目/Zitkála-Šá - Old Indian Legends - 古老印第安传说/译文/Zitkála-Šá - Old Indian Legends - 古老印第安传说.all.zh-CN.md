@@ -8,11 +8,12 @@ For him the personified elements and other spirits played in a vast world right 
 Iktomi, the snare weaver, Iya, the Eater, and Old Double-Face are not wholly fanciful creatures.
 
 ===Chinese===
+
 这些传说，是我们这片国土上那已然消逝的处女地的遗珍。这些故事，还有许许多多别的故事，正是黑发的小土著孩子最爱在夜晚的炉火旁聆听的。
 
 在他眼里，人格化的自然元素和别的精灵，就在棚屋（wigwam）中央炉火四周那片广阔的天地里嬉戏。
 
-伊克托米（Iktomi）这织罗网的，伊亚（Iya）那吞食一切的，还有双面老怪（Old Double-Face），都并非全然凭空虚构的角色。
+伊克托米（Iktomi）这织罗网的，食兽伊亚（Iya），还有双面老怪（Old Double-Face），都并非全然凭空虚构的角色。
 
 ===Original===
 There were other worlds of legendary folk for the young aborigine, such as “The Star-Men of the Sky,” “The Thunderbirds Blinking Zigzag Lightning,” and “The Mysterious Spirits of Trees and Flowers.”
@@ -212,7 +213,8 @@ He rose and looked around. The squeaking came from the tree. Then he began climb
 “Oh! my foot is crushed!” he howled like a coward. In vain he pulled and puffed to free himself.
 
 ===Chinese===
-那树左右摇晃，用老头儿的嗓音哭喊：「救命！我要断了！我要倒了！」伊克托米耸了耸他的宽肩膀，却一眼也没离开鸭子。琥珀色的油一滴一滴淌进珍珠似的贝壳盘里，看得他饥肠辘辘的两眼直欢喜。老树人身还在呼救。「哈！什么声音吵得我耳朵疼！」伊克托米喊道，一只手按着耳朵。
+
+那树左右摇晃，用老头儿的嗓音哭喊：「救命！我要断了！我要倒了！」伊克托米耸了耸他的宽肩膀，却一眼也没离开鸭子。琥珀色的油一滴一滴淌进珍珠似的贝壳盘里，看得他那双馋眼直发亮。老树人还在呼救。「哈！什么声音吵得我耳朵疼！」伊克托米喊道，一只手按着耳朵。
 
 他站起身来四下张望。吱吱声是从那棵树上来的。于是他爬上树去，要找出那讨厌的声音。他一脚正正踩在一根裂了缝的枝杈上，自己却没看见。恰在此时一阵风刮过，把裂口的两边紧紧压拢。伊克托米的脚就被夹在一只结实的木头手掌里了。
 
@@ -584,11 +586,12 @@ After a little while the vain peacock, dizzy with his bright colors, spread out 
 “No, no!” clucked the elder bird. The flock of chattering birds flew by with whirring wings. “Ōōp! ōōp!” called some to their mates.
 
 ===Chinese===
+
 「哦！」他叫道，「飞起来好费劲啊！颜色鲜亮的羽毛是好看，可我多希望它们轻得能飞起来呀！」话音刚落，老鸟打断了他。「这就是那一个条件：永远别学别的鸟去飞。你试着飞的那一天，你就会变回你原来的样子。」
 
 「哦，亮羽毛飞不上天，多可惜呀！」孔雀喊道。他已经坐不住了。他渴望在长空里翱翔。他一心想飞过树梢，高高地、朝太阳飞上去。
 
-「哦，我看见那边飞来一群鸟！哦！哦！」他说着，扑扇起翅膀，「我得试试我的翅膀！亮尾巴的羽毛我待腻了。我要试试我的翅膀。」
+「哦，我看见那边飞来一群鸟！哦！哦！」他说着，扑扇起翅膀，「我得试试我的翅膀！这身亮尾羽我腻了。我要试试我的翅膀。」
 
 「不行，不行！」老鸟咯咯地叫。那群叽叽喳喳的鸟扑棱着翅膀飞了过去。「哦普！哦普！」有几只向自己的同伴呼唤。
 
@@ -798,9 +801,10 @@ The bear smiled, showing a row of large sharp teeth.
 “I have no dwelling. I have no bags of dried meat. I have no arrows. All these I have found here on this spot,” said he, stamping his heavy foot. “I want them! See! I am strong!” repeated he, lifting both his terrible paws.
 
 ===Chinese===
+
 熊抢前一大步，冲着獾的脸晃了晃爪子。他说：「我壮，壮得很！」
 
-「是，是，你确实壮。」獾答道。屋子那头，獾妈妈对着手里的珠子活咕哝：「可不是，你是吃我们家一碗碗的满饭吃壮的。」
+「是，是，你确实壮。」獾答道。屋子那头，獾妈妈对着手里的珠子活咕哝：「可不是，你是吃我们家一碗碗盛得满满的饭吃壮的。」
 
 熊咧嘴一笑，露出一排又大又尖的牙。
 
@@ -842,11 +846,12 @@ This was shelter for the night; but alas! it was empty of food and arrows. All d
 All the little ruffian bears hooted and shouted “ha-ha!” to see the beggar fall upon his face. There was one, however, who did not even smile. He was the youngest cub. His fur coat was not as black and glossy as those his elders wore. The hair was dry and dingy. It looked much more like kinky wool. He was the ugly cub. Poor little baby bear! he had always been laughed at by his older brothers. He could not help being himself. He could not change the differences between himself and his brothers. Thus again, though the rest laughed aloud at the badger’s fall, he did not see the joke. His face was long and earnest. In his heart he was sad to see the badgers crying and starving. In his breast spread a burning desire to share his food with them.
 
 ===Chinese===
+
 「你就没有心肝吗，黑熊？我的孩子们都快饿死了。给我一小块肉，给他们吧。」獾哀求道。
 
 「哇——嗷！」恼怒的熊咆哮着，朝獾猛扑过来。「滚！」他说着，用粗大的后脚，把獾爸爸踢了个四仰八叉。
 
-一帮小恶霸熊崽，看着乞丐摔了个嘴啃泥，又是起哄又是喊「哈哈——！」。可是有一只，连笑都没笑。他是顶小的熊崽。他的毛皮不像哥哥们的那样黑亮，毛发又干又暗，瞧着倒更像卷曲的羊毛。他是只丑熊崽。可怜的小熊崽！他一向被哥哥们取笑。他生来就是他自己，没法子。他改变不了自己和哥哥们之间的那些不一样。所以这一回，尽管别的熊都对着獾的摔跤放声大笑，他也瞧不出有什么好笑。他拉长了脸，一本正经。他心里难受，眼看獾一家又哭又饿。他胸中漫开一股火热的愿望，要把自己的食物分给他们。
+一帮小恶霸熊崽，看着乞丐摔了个嘴啃泥，又是起哄又是喊「哈哈！」。可是有一只，连笑都没笑。他是顶小的熊崽。他的毛皮不像哥哥们的那样黑亮，毛发又干又暗，瞧着倒更像卷曲的羊毛。他是只丑熊崽。可怜的小熊崽！他一向被哥哥们取笑。他生来就是他自己，没法子。他改变不了自己和哥哥们之间的那些不一样。所以这一回，尽管别的熊都对着獾的摔跤放声大笑，他也瞧不出有什么好笑。他拉长了脸，一本正经。他心里难受，眼看獾一家又哭又饿。他胸中漫开一股火热的愿望，要把自己的食物分给他们。
 
 ===Original===
 “I shall not ask my father for meat to give away. He would say ‘No!’ Then my brothers would laugh at me,” said the ugly baby bear to himself.
@@ -1128,9 +1133,10 @@ Soon four strong men ran forth from the center wigwam toward the hillock, where 
 They reached the side of the stranger, but he did not heed them. Proud and silent he gazed upon the cone-shaped wigwams beneath him. Spreading a handsomely decorated buffalo robe before the man, two of the warriors lifted him by each shoulder and placed him gently on it. Then the four men took, each, a corner of the blanket and carried the stranger, with long proud steps, toward the chieftain’s teepee.
 
 ===Chinese===
+
 一个身穿鹿皮衣的汉子坐在小丘顶上。落日的余晖照得他手中一张硬弓铮亮。他的脸转向山脚下那座圆形的营地。他走了长长的路才到这里，正等着首领手下的人发现他。
 
-不多时，四条健壮的汉子从营地中央的大棚屋（wigwam）里朝小丘跑来，挎长弓的汉子正坐在那儿。
+不多时，四条健壮的汉子从营地中央的棚屋（wigwam）里朝小丘跑来，挎长弓的汉子正坐在那儿。
 
 「他就是来射红鹰的复仇者。」跑来的人们彼此喊道，一边弓着身子，两臂齐挥。
 
@@ -1188,9 +1194,10 @@ Indignant at the bold impostor, the wrathful eyes of the chieftain snapped fire 
 In the meanwhile strong men seized Iktomi and dragged him by his long hair to the hilltop. There upon a mock-pillared grave they bound him hand and feet. Grownups and children sneered and hooted at Iktomi’s disgrace. For a half-day he lay there, the laughingstock of the people. Upon the arrival of the real avenger, Iktomi was released and chased away beyond the outer limits of the campground.
 
 ===Chinese===
+
 第一支箭射上天空时，焦急观望的人们赶紧伸手捂住那半出口的「哎呀」声。第二支、第三支箭也接连飞起，却离那红鹰差着老大一截——它满不在乎地懒洋洋翱翔着，底下是那个挎长弓的小个子汉子。他的箭全都白白射光了。「哎呀！我的毯子蹭了胳膊肘，把箭的路数带偏了！」人们朝他围拢来时，陌生人这么说。
 
-正当这个当口，一个骑马的女子在首领的帐篷前勒住了小马。她不是别人，正是割断绳索、放走那个被缚在树上之人的年轻女子！
+正当这个当口，一个骑马的女子在首领的帐篷前勒住了小马。她不是别人，正是劈开树皮、放走那个被缚在树上之人的年轻女子！
 
 她讲述着那件事，首领垂着头听。「路上我跟他擦肩而过。他就快到了！」她末了说。
 
@@ -1290,6 +1297,7 @@ Just before the run and leap Iktomi put in: “Let the winner have the deer to e
 It was too late now to say no. Patkaša was more afraid of being called a coward than of losing the deer. “Ho-wo,” he replied, still working his short arms. At length he started off on the run. So quick and small were his steps that he seemed to be kicking the ground only. Then the leap! But Patkaša tripped upon a stick and fell hard against the side of the deer.
 
 ===Chinese===
+
 「哦，我怕我不行！」帕特卡沙嚷道，搓着他那双又厚又逗人的手掌。
 
 「别起孬胆的疑心，帕特卡沙。我说了，你是个有本事的汉子，天下就没有你干不成的事。」伊克托米说着这话，把帕特卡沙领到一旁不远的地方。帕特卡沙一小声一小声地笑，笑得不安生。
@@ -1300,7 +1308,7 @@ It was too late now to say no. Patkaša was more afraid of being called a coward
 
 就要起跑起跳的当口，伊克托米插进一句：「赢的人得这头鹿吃！」
 
-这会儿再说不已经迟了。帕特卡沙比起输掉那头鹿，更怕人家叫他孬种。「嗬－喔，」他应着，短胳膊还在甩个不停。他终于起跑了。步子又碎又急，看上去两只脚只在踢着地皮。接着那一跳！可帕特卡沙绊在一根树枝上，重重摔在鹿的肋边。
+这会儿再说「不」已经迟了。帕特卡沙比起输掉那头鹿，更怕人家叫他孬种。「嗬－喔，」他应着，短胳膊还在甩个不停。他终于起跑了。步子又碎又急，看上去两只脚只在踢着地皮。接着那一跳！可帕特卡沙绊在一根树枝上，重重摔在鹿的肋边。
 
 ===Original===
 “Hĕ-hĕ-hĕ!” exclaimed Iktomi, pretending disappointment that his friend had fallen.
@@ -1394,7 +1402,8 @@ A pack of wolves, fearing to come nigh this night fire, stood together a little 
 They were feasting and dancing; they were singing and laughing—those funny little furry fellows.
 
 ===Chinese===
-就在那儿，一具巨大的老野牛头骨里，正开着一场欢宴和舞会！小小小小的田鼠们围成圈，就着一面小小的、小小的鼓的咚咚声又唱又跳。他们选中歌手高声唱着欢快的曲子，他们自己就在一旁又说又笑。
+
+就在那儿，一具巨大的老野牛头骨里，正开着一场欢宴和舞会！小小小小的田鼠们围成圈，就着一面小小的、小小的鼓的咚咚声又唱又跳。他们选中的歌手高声唱着欢快的曲子，他们自己就在一旁又说又笑。
 
 他们在那座怪模怪样的舞屋中央生了一小堆明火。光亮从野牛头骨的各个稀奇的眼窝和窟窿里流淌出来。
 
@@ -1794,11 +1803,12 @@ That night a strange thing happened. While the father and mother slept, Manštin
 “Ho! Be it so!” answered the newly made man.
 
 ===Chinese===
+
 曼斯汀飞快地跳到山头一丛大山艾后面。他弯弓搭箭，筋弦「嘣」的一声。一支箭顿时钉在双面老怪的耳朵上方。那是一支毒箭，巨人倒地死了。曼斯汀抱起棕色的小娃娃，匆匆离开深谷。不多时他来到一座帐篷跟前，里面传出大声的哭嚎。那正是被偷娃娃的家，哭的人是娃娃心碎的爹娘。
 
 豪侠的曼斯汀把孩子送回母亲急切的怀抱时，两个达科他（Dakota）人的眼里突然都露出惊恐。他们生怕那是双面老怪换了新模样，又来折磨他们。兔子明白他们的心思，便说：「我是曼斯汀，好心肠的曼斯汀——曼斯汀，有名的猎人。我是你们的朋友。别怕。」
 
-当天夜里出了一件怪事。趁爹娘熟睡，曼斯汀抱起小小的娃娃。他的两只脚轻轻却牢牢地踩住小孩的小脚趾，攥着每只小手往上拉，把熟睡的孩子拉成了一个身材完全长成的汉子。他用食指在上嘴唇上划出一道人中；第二天早晨男人女人醒来，竟分不出哪个是自己的儿子、哪个是曼斯汀，两个勇士简直像一个模子里刻出来的。
+当天夜里出了一件怪事。趁爹娘熟睡，曼斯汀抱起小小的娃娃。他的两只脚轻轻却牢牢地踩住小孩的小脚趾，攥着每只小手往上拉，把熟睡的孩子拉成了一个身材完全长成的汉子。他用食指在上嘴唇上划出一道裂口（兔唇）；第二天早晨男人女人醒来，竟分不出哪个是自己的儿子、哪个是曼斯汀，两个勇士简直像一个模子里刻出来的。
 
 「从今往后咱们是朋友，互相帮衬，」曼斯汀说着，握住一只右手道别。「大地是咱们共同的耳朵，从天涯海角把一方对另一方最细微的心愿传过去！」
 
@@ -1922,11 +1932,12 @@ The six went on running to make war more quickly. They descended a deep valley, 
 Therefore the five went on the more quickly to make war. They came to a great wood. While they were going through it, the Bladder was heard to sneer and to say, “Hĕ! you should rise above these, brothers.” With these words he went upward among the treetops; and the thorn apple pricked him. He fell through the branches and was nothing! “You see this!” said the four, “this one could not fight.”
 
 ===Chinese===
+
 从前有七位出门去打仗——灰烬、火、膀胱、蚂蚱、蜻蜓、鱼，还有乌龟。他们正说得激奋，挥着拳头比划得厉害，一阵风刮来，把灰烬刮跑了。「嗬！」其余几位喊道，「这位打不了仗！」
 
 剩下六位跑得更急，赶着去打仗。他们下到一道深谷，火走在最前头，一直来到一条河边。火说了声「嘶——噗！」就没影了。「嗬！」其余几位打着呼哨喊道，「这位打不了仗！」
 
-于是剩下五位更快地赶路去打仗。他们来到一座大树林。正穿林子的时候，听见膀胱嗤笑一声说：「哈！弟兄们，你们该升到这些家伙头顶上去。」话音一落，他往树梢上飘；山楂树的刺扎破了他。他从枝杈间摔下来，成了一泡空！「瞧见了吧！」四位说，「这位打不了仗。」
+于是剩下五位更快地赶路去打仗。他们来到一座大树林。正穿林子的时候，听见膀胱嗤笑一声说：「哈！弟兄们，你们该升到这些家伙头顶上去。」话音一落，他往树梢上飘；山楂树的刺扎破了他。他从枝杈间摔下来，什么也不剩了！「瞧见了吧！」四位说，「这位打不了仗。」
 
 ===Original===
 Still the remaining warriors would not turn back. The four went boldly on to make war. The Grasshopper with his cousin, the Dragonfly, went foremost. They reached a marshy place, and the mire was very deep. As they waded through the mud, the Grasshopper’s legs stuck, and he pulled them off! He crawled upon a log and wept, “You see me, brothers, I cannot go!”
@@ -1938,9 +1949,10 @@ The Dragonfly went on, weeping for his cousin. He would not be comforted, for he
 “Come!” he said, “let us go on to make war.”
 
 ===Chinese===
+
 剩下的勇士们还是不肯回头。四位大胆地继续赶路去打仗。蚂蚱和他的堂弟蜻蜓走在最前。他们到了一片沼泽地，泥潭深得很。蹚泥的时候，蚂蚱的腿陷住拔不出来，他索性把两条腿拽了下来！他爬上一根倒木，哭着说：「弟兄们，你们瞧瞧我，我走不了啦！」
 
-蜻蜓哭着他的堂弟，接着往前走。怎么劝也劝不住，他太爱他的堂弟了。他越伤心，哭得越响，直到浑身剧烈地抖起来。他大声擤那红肿的鼻子，一下子把脑袋从细脖子上擤了下来，倒在了草地上。
+蜻蜓哭着他的堂兄，接着往前走。怎么劝也劝不住，他太爱他的堂兄了。他越伤心，哭得越响，直到浑身剧烈地抖起来。他大声擤那红肿的鼻子，一下子把脑袋从细脖子上擤了下来，倒在了草地上。
 
 「瞧瞧这是怎么说的，」鱼不耐烦地甩着尾巴说，「这些人算不得勇士！」
 
@@ -1964,6 +1976,7 @@ From the bewildered crowd witty old Iktomi came forward. “Hĕ, listen!” he s
 “This little strange man says, ‘*Zuya unhipi!* We come to make war!’”
 
 ===Chinese===
+
 就这样，鱼和乌龟来到一座大营地。
 
 「嗬！」这座圆形帐篷村的村人们喊道，「这两个小不点儿是谁？他们想干什么？」
@@ -1978,7 +1991,7 @@ From the bewildered crowd witty old Iktomi came forward. “Hĕ, listen!” he s
 
 机灵的老伊克托米（Iktomi）从发懵的人群里挤上前来。「哈，听着！」他喊道，搓着那双不怀好意的手掌——但凡有什么乱子在酝酿，他总在正当中。
 
-「这位陌生的小个子说的是：『*Zuya unhipi*！（我们出征了！）』我们是来打仗的！」
+「这位陌生的小个子说的是：『*Zuya unhipi!*（我们出征了！）我们是来打仗的！』」
 
 ===Original===
 “Ūun!” resented the people, suddenly stricken glum. “Let us kill the silly pair! They can do nothing! They do not know the meaning of the phrase. Let us build a fire and boil them both!”

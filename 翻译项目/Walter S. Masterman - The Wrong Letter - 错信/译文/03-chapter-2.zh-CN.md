@@ -13,7 +13,7 @@ Four selected pictures were on the walls, but the eye was caught by *Napoleon, t
 Collins rose, rang the bell for coffee, and handed round cigars.
 
 ===Chinese===
-科林斯、辛克莱和博伊斯在科林斯的公寓里用过一顿简单却烹制得法的饭菜之后，刚刚“研讨”完一杯上好的波特酒。
+科林斯、辛克莱和博伊斯在科林斯的公寓里用过一顿简单却烹制得法的饭菜之后，刚刚细细享用完一杯上好的波特酒。
 
 这房间布置得雅致而不奢华，处处带着主人的个性印记。
 

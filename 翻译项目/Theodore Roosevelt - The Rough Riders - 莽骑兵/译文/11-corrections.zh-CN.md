@@ -20,8 +20,6 @@ Lieutenants W. E. Shipp and W. H. Smith were killed, not far from each other, wh
 
 希普中尉（W. E. Shipp）与史密斯中尉（W. H. Smith）在水壶山山坡上英勇率领各自的连队冲锋时阵亡，两人倒下之处相距不远。他们身后都撇下了遗孀和年幼的孩子。
 
----
-
 ===Original===
 Captain (now Colonel) A. L. Mills, the Brigade Adjutant-General, has written me some comments on my account of the fight on July 1st. It was he himself who first brought me word to advance. I then met Colonel Dorst﻿—who bore the same message﻿—as I was getting the regiment forward. Captain Mills was one of the officers I had sent back to get orders that would permit me to advance; he met General Sumner, who gave him the orders, and he then returned to me. In a letter to me Colonel Mills says in part:
 
@@ -32,7 +30,7 @@ Captain (now Colonel) A. L. Mills, the Brigade Adjutant-General, has written me 
 > I reached the head of the regiment as you came out of the lane and gave you the orders to enter the action. These were that you were to move, with your right resting along the wire fence of the lane, to the support of the regular cavalry then attacking the hill we were facing. “The red-roofed house yonder is your objective,” I said to you. You moved out at once and quickly forged to the front of your regiment. I rode in rear, keeping the soldiers and troops closed and in line as well as the circumstances and conditions permitted. We had covered, I judge, from one-half to two-thirds the distance to Kettle Hill when Lieutenant-Colonel Garlington, from our left flank called to me that troops were needed in the meadow across the lane. I put one troop (not three, as stated in your account8) across the lane and went with it. Advancing with the troop, I began immediately to pick up troopers of the Ninth Cavalry who had drifted from their commands, and soon had so many they demanded nearly all my attention. With a line thus made up, the colored troopers on the left and yours on the right, the portion of Kettle Hill on the right of the red-roofed house was first carried. I very shortly thereafter had a strong firing-line established on the crest nearest the enemy, from the corner of the fence around the house to the low ground on the right of the hill, which fired into the strong line of conical straw hats, whose brims showed just above the edge of the Spanish trench directly west of that part of the hill.9 These hats made a fine target! I had placed a young officer of your regiment in charge of the portion of the line on top of the hill, and was about to go to the left to keep the connection of the brigade﻿—Captain McBlain, Ninth Cavalry, just then came up on the hill from the left and rear﻿—when the shot struck that put me out of the fight.
 
 ===Chinese===
-> 您从洼路中出来时，我赶到了团的最前头，向您下达了投入战斗的命令。命令是：您部右翼沿洼路的铁丝栅栏行进，去支援正在攻打我们当面那座山的正规骑兵。「那边那座红屋顶的房子就是您的目标，」我对您说。您立刻出动，很快便冲到了自己全团的最前面。我骑行在后面，在情况与条件允许的范围内，尽量使士兵和各连保持密集、保持战线齐整。据我判断，我们已走完到水壶山全程的二分之一至三分之二，这时，加林顿中校（Lieutenant-Colonel Garlington）从我们的左翼向我喊话，说洼路对面的草场上需要部队。我把一个连（不是您记述8里所说的三个连）派过洼路，并随它同行。同这个连一道推进时，我立刻着手收拢那些同本队走散的第九骑兵团士兵，不多时便收了那么多，几乎占去我的全部注意力。用这样凑成的一条散兵线——左侧是有色人种士兵，右侧是您的士兵——红屋顶房子右侧的那段水壶山率先被攻取。此后不久，我便在离敌人最近的山脊上建起一条坚固的散兵线，从房子四周栅栏的拐角起，一直延展到山右侧的低地；这条线朝那密密一排锥形草帽开火，草帽的帽檐恰好露在那段山头正西面的西班牙战壕壕沿之上9。这些草帽可是绝佳的靶子！我已指派您团里的一名年轻军官掌管山顶那一段战线，正要到左翼去维系全旅的衔接——第九骑兵团的麦克布莱恩上尉（Captain McBlain）恰于此时从左后方向上了山——就在这时，一发子弹击中了我，把我打出了战斗。
+> 您从洼路中出来时，我赶到了团的最前头，向您下达了投入战斗的命令。命令是：您部右翼沿洼路的铁丝栅栏行进，去支援正在攻打我们当面那座山的正规骑兵。「那边那座红屋顶的房子就是您的目标，」我对您说。您立刻出动，很快便冲到了自己全团的最前面。我骑行在后面，在情况与条件允许的范围内，尽量使士兵和各连保持密集、保持战线齐整。据我判断，我们已走完到水壶山全程的二分之一至三分之二，这时，加林顿中校（Lieutenant-Colonel Garlington）从我们的左翼向我喊话，说洼路对面的草场上需要部队。我把一个连（不是您记述8里所说的三个连）派过洼路，并随它同行。同这个连一道推进时，我立刻着手收拢那些同本队走散的第九骑兵团士兵，不多时便收了那么多，几乎占去我的全部注意力。用这样凑成的一条散兵线——左侧是有色人种士兵，右侧是您的士兵——红屋顶房子右侧的那段水壶山率先被攻取。此后不久，我便在离敌人最近的山脊上建起一条坚固的散兵线，从房子四周栅栏的拐角起，一直延展到山右侧的低地；这条线朝那密密一排锥形草帽开火，草帽的帽檐恰好露在那段山头正西面的西班牙战壕壕沿之上9。这些草帽可是绝佳的靶子！我已指派您团里的一名年轻军官掌管山顶那一段战线，正要到左翼去维系全旅的衔接——第九骑兵团的麦克布莱恩上尉（Captain McBlain）恰于此时从左后方登上了山——就在这时，一发子弹击中了我，把我打出了战斗。
 
 ===Original===
 There were many wholly erroneous accounts of the Guasimas fight published at the time, for the most part written by newspapermen who were in the rear and utterly ignorant of what really occurred. Most of these accounts possess a value so purely ephemeral as to need no notice. Mr. Stephen Bonsal, however, in his book, *The Fight for Santiago*, has cast one of them in a more permanent form; and I shall discuss one or two of his statements.
@@ -44,7 +42,7 @@ On page 90 Mr. Bonsal says that in making the “precipitate advance” there 
 ===Chinese===
 当时发表的关于瓜西马斯（Guasimas）之战的记述，许多全然错误，其中大部分出自身在后方、对实际经过一无所知的报记者之手。这些记述大多价值昙花一现，无须理会。不过，斯蒂芬·邦萨尔（Stephen Bonsal）先生在他的《为圣地亚哥而战》（*The Fight for Santiago*）一书里，把其中一则铸成了较为持久的形态；我将讨论他的一两个论断。
 
-邦萨尔先生并未亲历那场战斗；而且，据我所知，他从不曾与骑兵一同临阵。他在书里附了一张他想像中的散兵战场地图；但这份图与实际战场之间的相似，不过是众所周知的「蒙茅斯之于马其顿」（莎士比亚《亨利五世》中的著名类比）罢了。战场上有一条小溪，邦萨尔先生的地图上也有一条。真正的小溪自山间流下，横过谷中大路，在大路与山径之间向下流去，离山径远远的。邦萨尔小溪的流向却与真实小溪成直角，而且两条路都横穿——也就是说，它是往山上流的。很难相信，这张邦萨尔地图会出自身于莽骑兵所走的那条山径、又知道战斗发生在何处的人之手。邦萨尔地图上西班牙战线的位置，与实际情况恰成正相反。
+邦萨尔先生并未亲历那场战斗；而且，据我所知，他从不曾与骑兵一同临阵。他在书里附了一张他想像中的散兵战场地图；但这份图与实际战场之间的相似，不过是众所周知的「蒙茅斯之于马其顿」（莎士比亚《亨利五世》中的著名类比）罢了。战场上有一条小溪，邦萨尔先生的地图上也有一条。真正的小溪自山间流下，横过谷中大路，在大路与山径之间向下流去，离山径远远的。邦萨尔小溪的流向却与真实小溪成直角，而且两条路都横穿——也就是说，它是往山上流的。很难相信，这张邦萨尔地图会出自走过莽骑兵所行那条山径、又知道战斗发生在何处的人之手。邦萨尔地图上西班牙战线的位置，与实际情况恰成正相反。
 
 第 90 页，邦萨尔先生说，「鲁莽急进」之际，正规军与莽骑兵之间存在着一种争先的较量，结果双方都不顾死活地抢着往前赶，要比谁先打到西班牙人。事实恰恰相反。官方报告表明，扬将军的纵队到达西班牙人阵地后曾等候了一阵，好让莽骑兵（他们走的是更难走的路）赶上来。伍德上校让他的纵队保持快步行进，无非是为了开打时正规军不至于无人支援；而事实上，战斗在两翼几乎同时打响。
 
@@ -89,8 +87,6 @@ General Wheeler remained throughout steadfast against any retreat from before Sa
 邦萨尔先生声称有色正规团之于白人正规团效率更优，此说不值一论。他断言，惠勒将军抗命挑起了瓜西马斯之战。米利中尉（Lieutenant Miley）在其《随沙夫特在古巴》（*In Cuba with Shafter*）一书第 83 页表明，惠勒将军是在接到那道据称被他违抗的命令之前打的那一仗。惠勒将军当时在岸上主持指挥；他奉命与敌接触，而他又是生就一身「求战锋芒」（fighting edge）的人，这就意味着他必定要打。任何够格的将领在此情形下都断无不打之理；唯一的问题只在这一仗该怎么打。战争就是要战斗；军人的头号大罪是怯懦。
 
 惠勒将军自始至终坚决反对从圣地亚哥城下撤兵。但是，使大军在圣地亚哥城下坚守不撤、直至城陷的功劳，应归于华盛顿的当局——在战局这至为关键的阶段，他们毅然否决了前线最高将领们局部后撤或放弃夺城之议，显示出高明一筹。
-
----
 
 ===Original===
 The following note, written by Sergeant E. G. Norton, of B Troop, refers to the death of his brother, Oliver B. Norton, one of the most gallant and soldierly men in the regiment:

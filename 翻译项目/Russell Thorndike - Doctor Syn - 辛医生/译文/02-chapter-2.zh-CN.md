@@ -22,7 +22,7 @@ And the dead man's teeth in the bottle."
 He was as proud of this song as if he had written it himself, and it was a continual source of amusement to the fishermen to hear him sing it, which he frequently did of an evening in the parlour of the old Ship Inn when he went there for a chat and a friendly pipe; for Doctor Syn was, as I have said, broad-minded, and held views that would certainly have been beyond those of the diocesan dignitaries. The very daring of a parson drinking with the men in a public inn had a good effect, he declared, upon the parish, for a good parson, as a good sailor, should know when he has had enough. The squire would back him up in this, and there they would both sit every evening laughing and talking with the fishermen, very often accompanying some crew down to the beach to help them launch their boat—and of course all this added to their popularity. But on Sunday nights they dined at the courthouse, leaving the field open for the redoubtable Mipps, who, as has been said, took full advantage of it.
 
 ===Chinese===
-这支歌他引以为傲，倒像是出自他本人手笔；渔民们听他唱这支歌，也总能乐上一阵——傍晚时分，他常到老“船”酒馆（the Ship Inn）的店堂里去聊聊天、随和地共抽一斗烟，兴之所至便唱上一曲。因为辛医生，正如我方才所说，是个心胸开阔的人，他持的那些见解，恐怕远远超出了教区神职显贵们的境界。他宣称，牧师敢在酒馆里同汉子们对饮，单这份大胆就对教区大有好处；因为一个好的牧师，正如一个好的水手，应当知道几时算喝够了量。乡绅在这上头也总替他帮腔，于是每天傍晚，他们俩便坐在那里同渔民们有说有笑，还常常跟着哪一伙船员下到海滩，帮他们把小船推下水——这一切自然叫他们大得人心。可是每逢礼拜天晚上，他们要在议事厅（courthouse）用餐，便把整片场子让给了那位了不得的米普斯（Mipps）；前文说过，他把这个便宜占了个十足。
+这支歌他引以为傲，倒像是出自他本人手笔；渔民们听他唱这支歌，也总能乐上一阵——傍晚时分，他常到老“船”酒馆（the old Ship Inn）的店堂里去聊聊天、随和地共抽一斗烟，兴之所至便唱上一曲。因为辛医生，正如我方才所说，是个心胸开阔的人，他持的那些见解，恐怕远远超出了教区神职显贵们的境界。他宣称，牧师敢在酒馆里同汉子们对饮，单这份大胆就对教区大有好处；因为一个好的牧师，正如一个好的水手，应当知道几时算喝够了量。乡绅在这上头也总替他帮腔，于是每天傍晚，他们俩便坐在那里同渔民们有说有笑，还常常跟着哪一伙船员下到海滩，帮他们把小船推下水——这一切自然叫他们大得人心。可是每逢礼拜天晚上，他们要在议事厅（courthouse）用餐，便把整片场子让给了那位了不得的米普斯（Mipps）；前文说过，他把这个便宜占了个十足。
 
 ===Original===
 Now the ungainly little sexton had a great admirer in the person of Mrs. Waggetts, the landlady of the Ship. Her husband had been dead for a number of years, and she was ever on the lookout for another. She perceived in the person of Mipps her true lord and master. He was enterprising, he had also money of his own, for he was parish undertaker as well as sexton, and ran from his small shop in the village every trade imaginable. You could buy anything, from a bottle of pickles to a marlinspike in that dirty little store, and get a horrible anecdote thrown in with your bargain from the ready lips of the old fellow, who would continue to hammer away at an unfinished coffin as he talked to you.
@@ -84,7 +84,7 @@ Mipps adjusted the lens and looked. "The Devil!" he ejaculated.
 "Well, it looks to me," continued the parson, "it—looks—to—me—uncommonly like a King's frigate. Can't you make out her guns on the port side?"
 
 ===Chinese===
-“你说什么？”医生问。“你刚说什么来着？”原来替国王当差的一名缉私员（preventer man）正从小屋里出来，朝两人走来。
+“你说什么？”医生问。“你刚说什么来着？”原来替国王当差的一名缉私员（preventer men）正从小屋里出来，朝两人走来。
 
 “我是一点头绪也瞧不出来，”司事答道。“兴许您瞧得出来，先生？”
 

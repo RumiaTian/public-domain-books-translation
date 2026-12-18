@@ -124,7 +124,7 @@ Outside, the weaving, fluttering light held the world. Inside, I stood, trying t
 
 这全部时间里，佩珀一直睡着。后来，我感到孤单又心烦，便轻声唤他；他却毫不理会。我又唤了一声，稍稍提高了嗓音；他依旧一动不动。我走到他躺着的地方，用脚碰了碰他，想把他唤醒。就这一碰——尽管那样轻——他竟散了架。事情就是这样；他千真万确、真真切切地碎成了一堆朽坏的骸骨与尘埃。
 
-约有莫一分钟的光景，我俯视着那堆不成形状的东西——那曾是佩珀。我呆立着，只觉神志昏沉。到底出了什么事？我问自己；一时还没能领会那座小小的灰堆的可怖含义。随后，当我用脚拨动那堆东西时，我才恍然：这非得经过一段悠长的岁月不可。一年——又一年。
+约莫有一分钟的光景，我俯视着那堆不成形状的东西——那曾是佩珀。我呆立着，只觉神志昏沉。到底出了什么事？我问自己；一时还没能领会那座小小的灰堆的可怖含义。随后，当我用脚拨动那堆东西时，我才恍然：这非得经过一段悠长的岁月不可。一年——又一年。
 
 外面，那交织扑闪的光占据着整个世界。里面，我伫立着，想要明白这意味着什么——地毯上那一小堆尘土与枯骨，意味着什么。可我思绪纷乱，怎么也想不连贯。
 
@@ -168,9 +168,9 @@ The sky was now grown very much darker, and there was in the blue of it a heavy 
 
 昼夜的闪烁加快了。白昼明显地变得昏暗，大气里仿佛凝着一种古怪的暮色。夜则亮了许多，星星几乎看不见了，只有这里那里偶尔剩下一两根发丝般的火线，似乎还随着月亮微微摇曳。
 
-昼夜的闪烁愈来愈快、愈来愈快；随后仿佛突然之间，我察觉那闪烁已经止息，代之而起的，是一种比较恒定的光，从一条永恒的火焰之河倾泻而下，照临整个世界——那火河以浩大而威猛的摆荡，在南与北之间上下摇荡。
+昼夜的闪烁愈来愈快、愈来愈快；随后仿佛突然之间，我察觉那闪烁已经止息，代之而起的，是一种比较恒定的光，从一条永恒的火焰之河（the river of flame）倾泻而下，照临整个世界——那火河以浩大而威猛的摆荡，在南与北之间上下摇荡。
 
-天空这时已暗得多了，那蓝色里含着一种沉沉的幽暗，仿佛一片浩大的黑暗正透过它俯瞰着地球。然而其中也有一种奇异而可怖的澄澈，与空茫。我时时瞥见一道鬼魅般的火痕，幽暗而纤细地朝着那太阳之流摇曳过去；消失了，又浮现。那是几乎不可见的月亮之流。
+天空这时已暗得多了，那蓝色里含着一种沉沉的幽暗，仿佛一片浩大的黑暗正透过它俯瞰着地球。然而其中也有一种奇异而可怖的澄澈，与空茫。我时时瞥见一道鬼魅般的火痕，幽暗而纤细地朝着那太阳之流（the sun-stream）摇曳过去；消失了，又浮现。那是几乎不可见的月亮之流（the moon-stream）。
 
 ===Original===
 Looking out at the landscape, I was conscious again of a blurring sort of “flitter,” that came either from the light of the ponderous-swinging sun-stream, or was the result of the incredibly rapid changes of the Earth’s surface. And every few moments, so it seemed, the snow would lie suddenly upon the world, and vanish as abruptly, as though an invisible giant “flitted” a white sheet off and on the Earth.

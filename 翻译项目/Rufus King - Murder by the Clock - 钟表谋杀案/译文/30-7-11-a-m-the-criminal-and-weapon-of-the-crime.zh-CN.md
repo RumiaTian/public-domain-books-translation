@@ -26,7 +26,7 @@ Cassidy’s sharp return to consciousness would have reflected credit upon the h
 ===Chinese===
 瓦尔考中尉重新穿上了自己的鞋。哪怕那两只鞋还没系鞋带，也总算让他对万事还算妥帖的那份信心，恢复了些许。
 
-恩迪科特夫人走在前头，领他下了两层楼梯，来到她丈夫房间的门前，瓦尔考中尉推开了门。他朝里一望，看见卡西迪（Cassidy）正坐在窗边那只大红木箱上，睡得正香。比起怪罪卡西迪，他倒宁可羡慕他。
+恩迪科特夫人走在前头，领他下了两层楼梯，来到她丈夫房间的门前，瓦尔考中尉推开了门。他朝里一望，看见卡西迪正坐在窗边那只大红木箱上，睡得正香。比起怪罪卡西迪，他倒宁可羡慕他。
 
 “卡西迪。”
 
@@ -38,11 +38,11 @@ Cassidy’s sharp return to consciousness would have reflected credit upon the h
 
 “是，中尉。我准是打了个盹儿。”
 
-“这事回头再说。我要你把恩迪科特夫人带到下面的门厅，交给奥布赖恩（O’Brian）看管。她已经被捕了。”
+“这事回头再说。我要你把恩迪科特夫人带到下面的门厅，交给奥布赖恩看管。她已经被捕了。”
 
 “是，长官。”
 
-“之后，告诫守仆人门和花园门那两道关卡的人，叫他们打起精神。无论什么借口，只要有人想从他们面前闯过去，就给拦下来。去找汉森（Hansen）——他多半还在后院——然后你们俩一起回这儿来。我们接下来要搜查整幢宅子。”
+“之后，告诫守仆人门和花园门那两道关卡的人，叫他们打起精神。无论什么借口，只要有人想从他们面前闯过去，就给拦下来。去找汉森——他多半还在后院——然后你们俩一起回这儿来。我们接下来要搜查整幢宅子。”
 
 “是，长官。”
 
@@ -55,8 +55,8 @@ Lieutenant Valcour went into Endicott’s room and closed the door. It was getti
 ===Chinese===
 瓦尔考中尉走进恩迪科特的房间，把门带上。对他来说，走到书桌前坐下，已经快要变成一种机械的动作了。那页喷过香水的信笺——他先前两次都因被打断而没能读成——一下子攫住了他的注意。他把信从头到尾读了一遍。
 
-> 我才不信你〔信上开门见山，没有任何客套〕，而且我一开头就告诉你，我觉得你是个骗子，是个虱子。哈里（Harry）根本没给你老婆写过那种东西，就算他写了，也什么都不能证明。谁也证明不了半*桩*事。你以为吓唬我好玩，你要是再来这一套，我就让你瞧瞧这究竟有多他娘的好玩。我跟你一刀两断，就像你老婆跟你一刀两断一样，你是一只恶心的耗子。
-> 玛吉（Marge）。
+> 我才不信你〔信上开门见山，没有任何客套〕，而且我一开头就告诉你，我觉得你是个骗子，是个虱子。哈里根本没给你老婆写过那种东西，就算他写了，也什么都不能证明。谁也证明不了半*桩*事。你以为吓唬我好玩，你要是再来这一套，我就让你瞧瞧这究竟有多他娘的好玩。我跟你一刀两断，就像你老婆跟你一刀两断一样，你是一只恶心的耗子。
+> 玛吉。
 
 ===Original===
 Not really, Lieutenant Valcour decided, an essentially nice person. He folded the letter and put it in his pocket to keep company with the postscript forged by Mrs. Endicott. It would serve ably in establishing a motive and help the prosecuting attorney to clinch the case. Just as soon, he added unhappily, as he had unearthed the criminal and the weapon of the crime. That criminal, he repeated softly to himself, who with her weapon was still at large about the house, unless his theory of the case was basically wrong.
@@ -76,7 +76,7 @@ It seemed obvious to him, for example, that the reason why Mrs. Siddons had gone
 ===Chinese===
 还有那几个小小的枝节问题，可以想一想；那些曾叫他困惑、却与主线并无任何直接瓜葛的枝节。他觉得，不必再亲自查访什么，也照样能把它们解释清楚。
 
-比方说，在奥布赖恩守在前门口、把她吓了回去的那一刻，西登斯太太（Mrs. Siddons）为什么还戴着软帽往楼下走——这其中的缘由，在他看来已昭然若揭：她是想设法与玛吉那位当水手的丈夫取得联络，警告他——她所以为他犯下的那桩罪行——已被发觉、警察已经进了宅子。她曾告诉恩迪科特夫人，说自己相信下午看见过他在街上徘徊。而西登斯太太决不会怀疑自己有本事径直走出去就把他找到，因为只要天意乐意，老天早已替她预先安排好了一处合适的会面之地。
+比方说，在奥布赖恩守在前门口、把她吓了回去的那一刻，西登斯太太为什么还戴着软帽往楼下走——这其中的缘由，在他看来已昭然若揭：她是想设法与梅齐那位当水手的丈夫取得联络，警告他——她所以为他犯下的那桩罪行——已被发觉、警察已经进了宅子。她曾告诉恩迪科特夫人，说自己相信下午看见过他在街上徘徊。而西登斯太太决不会怀疑自己有本事径直走出去就把他找到，因为只要天意乐意，老天早已替她预先安排好了一处合适的会面之地。
 
 ===Original===
 … They came from that corner, really: those definitely significant waves of warning, as insistent as the scent that had led him to find the letter from Marge Myles in the desk. But they weren’t a scent, nor were they anything so definite as a letter. They were (the astonishing thought thrilled him disagreeably) *Marge Myles*—her personality—herself—inimical.… Nonsense, nonsense—the room was empty.…
@@ -86,13 +86,13 @@ He forced himself to think of the two little bewilderments that had troubled him
 ===Chinese===
 ……它们当真来自那个角落：那一阵阵分明意味深长的警告的浪潮，一如那股引领他在书桌里找见玛吉·迈尔斯来信的气味那般执拗。可它们并不是一种气味，也并非一封信那样确凿的东西。它们是（这个惊人的念头让他不快地一阵颤栗）*玛吉·迈尔斯*——她的人格——她本人——带着敌意……胡说，胡说——这屋子里空无一人……
 
-他强迫自己去想那两个叫他把摸不透的罗伯茨（Roberts）更加摸不透的小困惑。她投给他的那个意味深长的眼神——说到底，除了她急欲抹去恩迪科特夫人或许施于他身上的那道迷咒、并在原处种下她自己播下的怀疑之种以外，还能有别的什么或多或少的含义呢。说到底，不过如此罢了。
+他强迫自己去想那两个叫他把摸不透的罗伯茨更加摸不透的小困惑。她投给他的那个意味深长的眼神——说到底，除了她急欲抹去恩迪科特夫人或许施于他身上的那道迷咒、并在原处种下她自己播下的怀疑之种以外，还能有别的什么或多或少的含义呢。说到底，不过如此罢了。
 
 ===Original===
 Now of greater inconsistency had been Roberts’s suggestion of Hollander as the proper friend to stay with Endicott; for Roberts assuredly had held a fantastic passion for Endicott—fantastic in that there was this abnormal interrelationship of his personality with that of her war-killed brother—and she had just as assuredly been convinced that a liaison existed between Hollander and Endicott’s wife. There was but one solution: Roberts had never observed Hollander and Mrs. Endicott together, and she had hoped, should morning bring a meeting, that under the natural dramatic effect of the setting there might be some betrayal. A look, perhaps, was all she wanted to confirm her suspicions. And there could have been in her mind no thought of any real danger to Endicott from Hollander, for had there not been a nurse and two policemen close by on guard? Then later, when Endicott was well again, Roberts could have told him the thing which she had seen.
 
 ===Chinese===
-至于罗伯茨提议让霍兰德（Hollander）来做陪伴恩迪科特的合适人选，就更不合常理了；因为罗伯茨确凿无疑地对恩迪科特怀有一种近乎荒诞的激情——其荒诞之处在于，恩迪科特的人格与她那位死于战事的兄长之间，存在着这样一层异常的相互映照——而她同样确凿无疑地认定，霍兰德与恩迪科特的妻子之间有一段私情。答案只有一个：罗伯茨从未亲眼见过霍兰德与恩迪科特夫人同处的情形，而她所盼望的，是一旦清晨促成一场会面，在这环境天然带出的戏剧性效果之下，或许会露出几分破绽。也许一个眼神，便足以坐实她的疑心。而她脑子里，决不会有半分念头觉得霍兰德当真会给恩迪科特带来什么危险——因为不是还有一名护士和两名警察就近守着吗？那么事后再等恩迪科特好转了，罗伯茨便可以把她所见的那桩事告诉他。
+至于罗伯茨提议让霍兰德来做陪伴恩迪科特的合适人选，就更不合常理了；因为罗伯茨确凿无疑地对恩迪科特怀有一种近乎荒诞的激情——其荒诞之处在于，恩迪科特的人格与她那位死于战事的兄长之间，存在着这样一层异常的相互映照——而她同样确凿无疑地认定，霍兰德与恩迪科特的妻子之间有一段私情。答案只有一个：罗伯茨从未亲眼见过霍兰德与恩迪科特夫人同处的情形，而她所盼望的，是一旦清晨促成一场会面，在这环境天然带出的戏剧性效果之下，或许会露出几分破绽。也许一个眼神，便足以坐实她的疑心。而她脑子里，决不会有半分念头觉得霍兰德当真会给恩迪科特带来什么危险——因为不是还有一名护士和两名警察就近守着吗？那么事后再等恩迪科特好转了，罗伯茨便可以把她所见的那桩事告诉他。
 
 ===Original===
 … Mental fingers, that’s what they were, plucking at his nerves and forming dissonances that chilled him queerly. He *wasn’t* alone—but he must be—the room was empty.…
@@ -102,7 +102,7 @@ He would think of that Mr. “Smith” who lived with Hollander. Did he fit in�
 ===Chinese===
 ……那是些无形的手指，没错，正拨弄着他的神经，奏出令他莫名发冷的失调之音。他并*不*是独自一人——可他理当是的——这屋里空无一人……
 
-他不妨想一想与霍兰德同住的那位“史密斯”（Smith）先生。除了在他后脑勺上狠狠敲的那一记之外，他还牵涉其中吗？也不过像那些依附于每桩大案主干、如寄生虫般攀附的无数枝节之一罢了。大可这样设想（并且有相当的把握，这设想日后将被证实为事实）：霍兰德从事着某种斯文体面的非法行当，比如贩卖私酒；而史密斯先生则替霍兰德在各家夜总会里招揽主顾——顺便再从那些更糊涂的主顾身上顺手敛下几件珠宝。在瓦尔考中尉走到他们寓所那部电话跟前的当儿，史密斯先生很可能心想：要是霍兰德翻了船，自己这只船怕也保不住，于是那只铅头短棍便成了最简便的手段，好担保自己赶紧从这出戏里销声匿迹。
+他不妨想一想与霍兰德同住的那位“史密斯”先生。除了在他后脑勺上狠狠敲的那一记之外，他还牵涉其中吗？也不过像那些依附于每桩大案主干、如寄生虫般攀附的无数枝节之一罢了。大可这样设想（并且有相当的把握，这设想日后将被证实为事实）：霍兰德从事着某种斯文体面的非法行当，比如贩卖私酒；而史密斯先生则替霍兰德在各家夜总会里招揽主顾——顺便再从那些更糊涂的主顾身上顺手敛下几件珠宝。在瓦尔考中尉走到他们寓所那部电话跟前的当儿，史密斯先生很可能心想：要是霍兰德翻了船，自己这只船怕也保不住，于是那只铅头短棍便成了最简便的手段，好担保自己赶紧从这出戏里销声匿迹。
 
 ===Original===
 … The room was empty—the room was empty.…
@@ -178,7 +178,7 @@ Lieutenant Valcour hoped that Hansen would not blunder.
 He could see Hansen quite clearly now, all but pressed against the outside of the window just behind Marge Myles. So Hansen, he reflected, had found that there *was* a way to climb up onto the balcony from the garden down below. What a handy thing it was, at times, to have been a sailor. Lieutenant Valcour fervently hoped that—the usefulness of the rule having been accomplished—Hansen would promptly stop being a sailor and become a policeman. He couldn’t, and didn’t, expect that Hansen would shoot a woman down in cold blood, nor would Hansen dare to startle her by throwing open the window or crashing through its glass. Could Hansen shoot through the glass and knock the pistol from her hand? Maybe once, Lieutenant Valcour thought unhappily, out of every twenty times. And she certainly wouldn’t refrain from pulling the trigger while Hansen practised twenty times.
 
 ===Chinese===
-她尽情享受了整整一刻的静默——说真的，简直沉醉其中——享受着那种凌驾于这个男人之上的权力感。她向来享受自己那副肉体所施展的权力，而能安安静静地痛饮片刻这一种迥然不同的权力——借由她手中纹丝不动的枪这一介质，主宰着生死的服务——倒也别有一种畅快。她很快就要开枪了……
+她尽情享受了整整一刻的静默——说真的，简直沉醉其中——享受着那种凌驾于这个男人之上的权力感。她向来享受自己那副肉体所施展的权力，而能安安静静地痛饮片刻这一种迥然不同的权力——借由她手中纹丝不动的枪这一介质，主宰着生死大权——倒也别有一种畅快。她很快就要开枪了……
 
 瓦尔考中尉只盼汉森别出差错。
 

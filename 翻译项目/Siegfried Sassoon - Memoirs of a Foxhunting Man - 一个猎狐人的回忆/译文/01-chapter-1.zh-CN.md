@@ -11,7 +11,7 @@ Early Days
 
 ### I /
 
-### I / 
+### I / 一
 ===Original===
 
 My childhood was a queer and not altogether happy one. Circumstances conspired to make me shy and solitary. My father and mother died before I was capable of remembering them. I was an only child, entrusted to the care of an unmarried aunt who lived quietly in the country. My aunt was no longer young when I began to live in her comfortable, old-fashioned house with its large, untidy garden. She had settled down to her local interests, seldom had anyone to stay with her, and rarely left home. She was fond of her two Persian cats, busied herself sensibly with her garden, and was charitably interested in the old and rheumatic inhabitants of the village. Beyond this, the radius of her activities extended no further than the eight or ten miles which she could cover in a four-wheeled dogcart driven by Tom Dixon, the groom. The rest of the world was what she described as “beyond calling distance.”
@@ -48,14 +48,14 @@ And now, as I look up from my writing, these memories also seem like reflections
 
 ===Chinese===
 
-由于孤独，我在孩童的白日梦里造出了一位理想的游伴，他比我在圣诞聚会上遇到的那些不友好的男孩要真实得多。（记得有一次姨母开的聚会，游戏中我的一位“小朋友”设法把我锁进了一个碗柜。说实话，能从自家待客的种种可怕里逃开，我高兴还来不及，就势在那一柜子樟脑味里蹲在地板上，一声不响地足足待了大半个钟头。）那位“理想游伴”多半起于我想要一个哥哥的愿望。动笔写这些回忆时，我并没有料到会写到这样一桩显然琐碎的小事——我甚至怀疑这能不能算一桩事——可在一片模糊的记忆里，我的那位“梦中朋友”偏偏带着一种异样的分量浮上来，叫我觉着他值得一提。事实是，我一开始在心里描画我早年生活了那么多年的宅子和花园，就看见我那个小小的、早已消逝的自己身边，站着另一个并不存在的男孩。虽说听起来够傻，可想起那段被遗忘的友谊，我心里怪不是滋味。不知为什么，那个“另一个男孩”的存在，竟使我出奇清晰地看见了童年，把许多我本以为永远褪色的事物带到眼前。比如，我刚刚才想起那面挂在通往教室的阴暗过道里的失去光泽的镜子，想起我偷偷凝望镜中自己那张苍白小脸时，听得见窗外语密密的常春藤里麻雀的啁啾。不知怎么，自己镜中的影子更添了我的孤独，直到姨母在楼梯上同哪个仆人说话的声音，叫我做贼心虚地一惊跳开。……
+由于孤独，我在孩童的白日梦里造出了一位理想的游伴，他比我在圣诞聚会上遇到的那些不友好的男孩要真实得多。（记得有一次姨母开的聚会，游戏中我的一位“小朋友”设法把我锁进了一个碗柜。说实话，能从自家待客的种种可怕里逃开，我高兴还来不及，就势在那一柜子樟脑味里蹲在地板上，一声不响地足足待了大半个钟头。）那位“理想游伴”多半起于我想要一个哥哥的愿望。动笔写这些回忆时，我并没有料到会写到这样一桩显然琐碎的小事——我甚至怀疑这能不能算一桩事——可在一片模糊的记忆里，我的那位“梦中朋友”偏偏带着一种异样的分量浮上来，叫我觉着他值得一提。事实是，我一开始在心里描画我早年生活了那么多年的宅子和花园，就看见我那个小小的、早已消逝的自己身边，站着另一个并不存在的男孩。虽说听起来够傻，可想起那段被遗忘的友谊，我心里怪不是滋味。不知为什么，那个“另一个男孩”的存在，竟使我出奇清晰地看见了童年，把许多我本以为永远褪色的事物带到眼前。比如，我刚刚才想起那面挂在通往教室的阴暗过道里的失去光泽的镜子，想起我偷偷凝望镜中自己那张苍白小脸时，听得见窗外密密的常春藤里麻雀的啁啾。不知怎么，自己镜中的影子更添了我的孤独，直到姨母在楼梯上同哪个仆人说话的声音，叫我做贼心虚地一惊跳开。……
 而如今，从写作中抬起头来，这些记忆也像玻璃中的映像，越来越清晰可辨。坐在这里，陪伴着缓缓流动的思绪，我重新发现了许多只有我自己知道的小小细节——若非如此，它们早随着共度那段时光的一切一同死去、被人遗忘；我情愿在这些细节中间尽量多流连一会儿。
 
 ### II / 二
 
 ### II /
 
-### II / 
+### II / 二
 ===Original===
 
 Now that I come to think about it, it seems to me to be quite on the cards, that, had my Aunt Evelyn employed an unpretentious groom-gardener (who would really have suited her original requirements far better than jaunty young Dixon) I should never have earned the right to call myself a foxhunting man. Dixon’s predecessor was a stolid old coachman who disliked riding. One of my earliest recollections is the advent of Dixon, who lost no time in persuading my aunt to pension off her pair of worn-out carriage horses, which he replaced by two comparatively juvenile animals “warranted quiet to ride or drive.” Dixon dearly loved to do a deal, and my aunt was amenable to his influence. She even went so far as to sanction the purchase of a sidesaddle, and although a timid and incompetent horsewoman, she came to the conclusion that riding was good for her health. Two or three times a week, then, on fine days, shepherded by the dignified and respectful groom, she was to be seen ambling along the lanes in a badly cut brown habit. She never attended a meet of the hounds however, for we lived in an unhunted part of the country, and the nearest meet was more than eight miles away.
@@ -70,7 +70,7 @@ So far as I was concerned, for several years “the hounds” remained a remote 
 
 ===Chinese===
 
-在我方面，好几年的时间里，“猎犬们”始终是个遥远而神秘的重磅传闻，被迪克森挂在嘴边，他也从不停止为猎犬活动的遥远而抱憾。我们那一带狐狸稀少，农夫们射杀它们也毫不遮掩。事实上，我们那一带全无运动之风，连一群比格小猎犬都没有。可迪克森骨子里浸透了运动的天性。他十四岁起就在马房里做工，还一度在赛马房的晨课苦役里熬过几个月。他给艾尔斯伯里谷一位爱好运动的农夫当过“打杂的”，又给一位出手豪绰地资助邓伯勒勋爵猎犬会的、骑术凶悍的乡绅当了三年副马夫。邓伯勒庄园离姨母家十二英里，那些年头，从社交上说，十二英里可非同小可。姨母家足足超出了邓伯勒夫人“巡回拜客”圈两英里。就是这两英里，划出了天壤之别——贵族气派的黄轮四轮大马车，从来不进我们家那道不起眼的白门。我从没听姨母为她这块地界上被排除在郡社交中心之外表示过什么遗憾。可对迪克森，这就是人生的小悲剧之一；只要能把“太太”赶车送去邓伯勒庄园走动走动，叫他拿出什么都愿意，因为猎犬房就在那儿，而在他心里，猎犬房就是本地宇宙的中心。眼下呢，他只能满足于几个游园会，在那里同一大群饶舌的马夫称兄道弟，兴许还能同那位大人物——邓伯勒勋爵的头号车夫——搭上几句话。
+在我方面，好几年的时间里，“猎犬们”始终是个遥远而神秘的重磅传闻，被迪克森挂在嘴边，他也从不停止为猎犬活动的遥远而抱憾。我们那一带狐狸稀少，农夫们射杀它们也毫不遮掩。事实上，我们那一带全无运动之风，连一群比格小猎犬都没有。可迪克森骨子里浸透了运动的天性。他十四岁起就在马房里做工，还一度在赛马房的晨课苦役里熬过几个月。他给艾尔斯伯里谷一位爱好运动的农夫当过“打杂的”，又给一位出手豪绰地资助邓伯勒勋爵猎犬会的、骑术凶悍的乡绅当了三年副马夫。邓伯勒庄园离姨母家十二英里，那些年头，从社交上说，十二英里可非同小可。姨母家足足超出了邓伯勒夫人“巡回拜客”圈两英里。就是这两英里，划出了天壤之别——贵族气派的黄轮四轮大马车，从来不进我们家那道不起眼的白门。我从没听姨母为她这块地界上被排除在郡社交中心之外表示过什么遗憾。可对迪克森，这就是人生的小悲剧之一；只要能把“太太”赶车送去邓伯勒庄园走动走动，叫他拿出什么都愿意，因为犬舍就在那儿，而在他心里，犬舍就是本地宇宙的中心。眼下呢，他只能满足于几个游园会，在那里同一大群饶舌的马夫称兄道弟，兴许还能同那位大人物——邓伯勒勋爵的头号车夫——搭上几句话。
 
 ===Original===
 
@@ -82,9 +82,9 @@ How vividly I remember Dixon’s keen-featured face, as he proudly paraded his l
 
 ===Chinese===
 
-尽管如此，在我童年一个个缓慢接替的季节里，他赶着四轮狗车载着姨母在路上跑，越跑越欢。他管理我这位温和的亲戚兼监护人，手段想必十分高明，因为他总能找到什么说得过去的由头，把两匹马中的一匹打发掉。每一次，他都循着渐变的路子，朝他理想中的“猎马的标准体格”靠拢，用一匹看着更会跑、更会跳的牲口，换掉每一匹可以挑剔的四足兽。这些运作的余地，自然受着姨母不肯为一匹马出某数以上价钱的限制；可迪克森永远睁着眼，留神骑行范围内的任何一位爱运动的农夫或乡绅有没有可能出手的马；他还勤勉地研究伦敦马市的拍卖广告；等他终于大权独揽，“太太”便不声不响地准他“上塔特索斯去一趟”。回来时，他庄重而得意，领回一张他和气的长脸，管那马叫“一幅老式品种的完美图画”。（“品种”，我后来才明白，是猎人们词汇里一个意味深长的字眼。）
+尽管如此，在我童年一个个缓慢接替的季节里，他赶着四轮狗车载着姨母在路上跑，越跑越欢。他管理我这位温和的亲戚兼监护人，手段想必十分高明，因为他总能找到什么说得过去的由头，把两匹马中的一匹打发掉。每一次，他都循着渐变的路子，朝他理想中的“猎马的标准体格”靠拢，用一匹看着更会跑、更会跳的牲口，换掉每一匹可以挑剔的四足兽。这些运作的余地，自然受着姨母不肯为一匹马出某数以上价钱的限制；可迪克森永远睁着眼，留神骑行范围内的任何一位爱运动的农夫或乡绅有没有可能出手的马；他还勤勉地研究伦敦马市的拍卖广告；等他终于大权独揽，“太太”便不声不响地准他“上塔特索斯去一趟”。回来时，他庄重而得意，领回一匹面相温厚、被他称作“一幅老式品种的完美图画”的马，管那马叫“一幅老式品种的完美图画”。（“品种”，我后来才明白，是猎人们词汇里一个意味深长的字眼。）
 我多么清楚地记得迪克森那张轮廓分明的精明面孔，记得他把新买的马牵到宅前砾石道上神气地遛，或是在马房后的大围场里兜着圈慢跑，而姨母和我远远地、安全地观望着那不时发作的、不很合她口味的活泼劲儿。
-“是的，太太，”他勒住马，俰身拍拍那匹响鼻连连的牲口的脖颈，用他恭恭敬敬的声音说，“我看这匹母马保准合您的心意，合到了家。”
+“是的，太太，”他勒住马，俯身拍拍那匹响鼻连连的牲口的脖颈，用他恭恭敬敬的声音说，“我看这匹母马保准合您的心意，合到了家。”
 
 ===Original===
 
@@ -100,7 +100,7 @@ My first appearance in the hunting-field was preceded by more than three years o
 
 ===Chinese===
 
-有一两回，“把您捭在地上”倒是更准的预言——姨母一边紧张地拍着那匹围着主人和她的小外甥转着圈跳华尔兹的“新拉车马”，心里说不定也暗暗这么怀疑！而且确实有过一次遗憾的事故：一匹模样不错、价钱却可疑地便宜的新客（在塔特索斯买的，无保单），存心要把狗车拆散了才算完；那一趟姨母回来时受惊不小，出门时打算送给“卡普洛斯老太太和安布尔赫斯特修道院那户新人家”的名片，一张也没送出去。不过就我记忆所及，不动声色的迪克森很快就让她安下心来，那匹“脾气古怪的马”也被精明地换成了匹懂规矩的。
+有一两回，“把您摔在地上”倒是更准的预言——姨母一边紧张地拍着那匹围着主人和她的小外甥转着圈跳华尔兹的“新拉车马”，心里说不定也暗暗这么怀疑！而且确实有过一次遗憾的事故：一匹模样不错、价钱却可疑地便宜的新客（在塔特索斯买的，无保单），存心要把狗车拆散了才算完；那一趟姨母回来时受惊不小，出门时打算送给“卡普洛斯老太太和安布尔赫斯特修道院那户新人家”的名片，一张也没送出去。不过就我记忆所及，不动声色的迪克森很快就让她安下心来，那匹“脾气古怪的马”也被精明地换成了匹懂规矩的。
 “话说回来，他那样子倒真像一匹擅跳木栅的马。”迪克森摇头说，对那匹被送走的捣蛋鬼怀着温情的惋惜。他对世上任何一匹马都存着热心肠，而且像一切好马夫一样，宁可整夜守着一匹猎马，也不肯冒险让白天狩猎扎进马腿的一根荆刺留在里面。
 据我所知，迪克森从没想过去谋更好的位置。多半他精明得很，明白自己在这里已经极其舒坦。而且我敢肯定，他若辞工，姨母准会非常懊恼。迪克森最大的本事，是极有分寸，从不越线。线的那一边，我毫不怀疑，藏着他隐秘的热望：骑着东家的马，偶尔跟邓伯勒的猎犬们出猎一天。要把“太太”操纵到对逐狐的风险产生中年人的热情，显然毫无指望。既然如此，他进入遥远邓伯勒极乐世界的唯一可能的通行证，就落在太太的外甥身上了。无论如何，要把这孩子造就成一个运动家！
 ---
@@ -130,7 +130,7 @@ He had never called me “sir” before, and my heart warmed toward him as I str
 
 ### III /
 
-### III / 
+### III / 三
 ===Original===
 
 Although, in my mind’s eye, that first pony is clearly visible to me, I am not going to delay my already slow progress toward foxhunting by describing him in detail. It will be sufficient if I quote Dixon, who called him “a perfect picture of a miniature hunter.” His name was Rob Roy, and I thought him the most wonderful pony in the world. Nimble and lightly built, his courageous character never caused him to behave with more than an attractive friskiness. My devotion to him was therefore well justified. But as I sit here reconstructing my life from those remote beginnings, which are so difficult to recover in their authentic aliveness, I cannot help suspecting that I was, by nature, only half a sportsman. Dixon did his best for me as he patiently coaxed me toward my first fence (the idea of “jumping” made me horribly nervous for fully twelve months after I became a proud owner of horseflesh), but there must have been moments when he had grave doubts about my future as a horseman.
@@ -170,7 +170,7 @@ Anyhow, I had returned home with the brush and received the congratulations of D
 
 ===Chinese===
 
-总之，我揣着那条狐尾回了家，接受了迪克森的道贺，这时路边一片格外青翠的三叶草吸引了我的注意：此时我出村子已有一英里，离家差不多两倍远。我想罗布一定需要提提神，便下了马，示意它该吃点草。它一分钟也不耽搁地吃了起来。可那天下午罗布·罗伊肚子里装着坏水。它屈着一膝，用那张小小的嘴又薅又嚼，仿佛一个月没吃过一顿饭。然而，它那只又大又聪明的眼睛，必定一直着我的动静。我以标志性的愚蠢，把缰绳松松地搭在它脖子上，退后几步欣赏它。说时迟那时快，它扬起四蹄，顺着大路朝它马房的方向一路小跑去了。在我看，这是天底下可能发生的最糟的事。这场耻辱，我得用好几年才洗得掉。我一想到罗布·罗伊独自回家路上必遭的种种横祸——它是不是真回家了，我几乎不敢指望——恐慌便攫住了我。多半它的膝盖已经摔破，我再也没脸看迪克森的眼睛了。眼下，我得靠这双落了地的腿，多快跑多快。要能再望见那可恨的罗布·罗伊在路边吃草该多好！要是没放脱它该多好！要是这一趟能从头再来该多好！我该多小心啊！
+总之，我揣着那条狐尾回了家，接受了迪克森的道贺，这时路边一片格外青翠的三叶草吸引了我的注意：此时我出村子已有一英里，离家差不多两倍远。我想罗布一定需要提提神，便下了马，示意它该吃点草。它一分钟也不耽搁地吃了起来。可那天下午罗布·罗伊肚子里装着坏水。它屈着一膝，用那张小小的嘴又薅又嚼，仿佛一个月没吃过一顿饭。然而，它那只又大又聪明的眼睛，必定一直盯着我的动静。我以标志性的愚蠢，把缰绳松松地搭在它脖子上，退后几步欣赏它。说时迟那时快，它扬起四蹄，顺着大路朝它马房的方向一路小跑去了。在我看，这是天底下可能发生的最糟的事。这场耻辱，我得用好几年才洗得掉。我一想到罗布·罗伊独自回家路上必遭的种种横祸——它是不是真回家了，我几乎不敢指望——恐慌便攫住了我。多半它的膝盖已经摔破，我再也没脸看迪克森的眼睛了。眼下，我得靠这双落了地的腿，多快跑多快。要能再望见那可恨的罗布·罗伊在路边吃草该多好！要是没放脱它该多好！要是这一趟能从头再来该多好！我该多小心啊！
 
 ===Original===
 
@@ -212,13 +212,13 @@ Next morning I paid my customary visit to the stable with a few lumps of sugar i
 ===Chinese===
 
 这一番女人家的聒噪叫我火冒三丈，我从她们中间挤过去，一溜烟跑上后楼梯回到教室，伊芙琳姨母立刻跟了上来，又添了无数感叹和责备。我这会儿不光丢了脸，还憋着气；我要是再小上几岁，这场无礼多半要以挨一巴掌、被送上床收场。眼下呢，只是得了句话：不学着规矩点，永远长不成个体面人。随后我被撇下，同我悲悲惨惨的心事做伴。……
-第二天早晨，我照例揣着几块方糖到马房去。迪克森正在小马具房门口擦一只马镫铁；他停下哼着的小曲儿，照例跟我打招呼。我的一身窘迫霎时散了个干净。他那张不动声色的脸，对昨天的灾难得出了提也不提；这份得体的沉默，比什么都更叫我确信，比起厨房里那班嚼舌的女人，他不知要高出多少。
+第二天早晨，我照例揣着几块方糖到马房去。迪克森正在小马具房门口擦一只马镫铁；他停下哼着的小曲儿，照例跟我打招呼。我的一身窘迫霎时散了个干净。他那张不动声色的脸，对昨天的灾难只字不提；这份得体的沉默，比什么都更叫我确信，比起厨房里那班嚼舌的女人，他不知要高出多少。
 
 ### IV / 四
 
 ### IV /
 
-### IV / 
+### IV / 四
 ===Original===
 
 Since the continuity of these memoirs is to depend solely on my experiences as a sportsman, I need not waste many words on the winter, spring, summer, and autumn that chronologically followed the last episode which I narrated. Outwardly monotonous, my life was made up of that series of small inward happenings which belong to the development of any intelligent little boy who spends a fair amount of time with no companion but himself. In this way I continued to fabricate for myself an intensely local and limited world. How faintly the vibrations of the outer world reached us on that rural atmosphere it is not easy to imagine in this later and louder age. When I was twelve years old I hadn’t been to London half a dozen times in my life, and the ten sleepy miles to the county town, whither the village carrier’s van went three times a week, were a road to romance. Ten miles was a long way when I was a child. Over the hills and far away, I used to think to myself, as I stared across the orchards and meadows of the weald, along which ran the proverbially slow railway line to London.
@@ -258,9 +258,9 @@ To one little incident I can give an exact date﻿—not always an easy thing to
 
 ===Chinese===
 
-人家一贯让我相信，我体质孱弱。这也是姨母反对送我上学的理由之一，每当管着我们家事务的红脸律师佩尼特先生来做他例行的拜访，而我的教育问题又当着我的面被提起时，她总要把这条搬出来。律师总是从伦敦下来待一天。为了承认他的男性身份，午饭时姨母总让他坐上首席。我记得他有滋有味地片一只鸭子，用近乎油腻的腔调说：“亲爱的伊芙琳小姐，关于我左边这位小朋友的学校问题，这个老生常谈，您重新考虑过了吗？”
-我也听得见姨母颤声回答，说自从我害过肺炎，她一直为我提心吊胆（虽然她完全清楚，那不过是轻微的肺部炎症，而且已经是两年多前的事了）。我盯着他领带上那枚珍珠大别针，心里想着我到底会不会去上学，到了那儿又是什么滋味。关于斯塔尔先生一个字也没说，可佩尼特先生总要同他单独谈一谈我的进境。
-“您的监护人看来是位极有见识的绅士。”每回谈完，斯塔尔先生总这样对我说。因为佩尼特先生上过哈罗；斯塔尔先生一提起他，我便依稀觉出，他叫这位谦逊的老人比平日更加谦卑了。姨母对斯塔尔先生满意极了，我也一样。可律师知道，我快超出我的塾师了；斯塔尔先生自己，说不定也明白。……的确，就我的年纪说，我已经相当像个大孩子了。村里人都说我“出落得真不赖”，“个头蹿得没完”。……
+人家一贯让我相信，我体质孱弱。这也是姨母反对送我上学的理由之一，每当管着我们家事务的红脸律师佩内特先生来做他例行的拜访，而我的教育问题又当着我的面被提起时，她总要把这条搬出来。律师总是从伦敦下来待一天。为了承认他的男性身份，午饭时姨母总让他坐上首席。我记得他有滋有味地片一只鸭子，用近乎油腻的腔调说：“亲爱的伊芙琳小姐，关于我左边这位小朋友的学校问题，这个老生常谈，您重新考虑过了吗？”
+我也听得见姨母颤声回答，说自从我害过肺炎，她一直为我提心吊胆（虽然她完全清楚，那不过是轻微的肺部炎症，而且已经是两年多前的事了）。我盯着他领带上那枚珍珠大别针，心里想着我到底会不会去上学，到了那儿又是什么滋味。关于斯塔尔先生一个字也没说，可佩内特先生总要同他单独谈一谈我的进境。
+“您的监护人看来是位极有见识的绅士。”每回谈完，斯塔尔先生总这样对我说。因为佩内特先生上过哈罗；斯塔尔先生一提起他，我便依稀觉出，他叫这位谦逊的老人比平日更加谦卑了。姨母对斯塔尔先生满意极了，我也一样。可律师知道，我快超出我的塾师了；斯塔尔先生自己，说不定也明白。……的确，就我的年纪说，我已经相当像个大孩子了。村里人都说我“出落得真不赖”，“个头蹿得没完”。……
 有一件小事，我说得出准确的日期——回头望这么远的时候，这可不总是容易办到的。那是1896年，五月最后一个星期三，我刚骑马遛完下午的一趟回来。姨母正在园子里，戴着长筒皮手套剪丁香，我激动地冲过草坪，喊着：“太棒了，姨母——威尔士亲王赢了德比马赛！”
 “哦，多好啊——真的赢了吗？”她喊道，刚用那把大剪刀从树上剪下的一枝白丁香，脱手落在了地上。
 
@@ -308,13 +308,13 @@ As might be expected, Dixon lost no time in discovering an adequate substitute f
 ===Chinese===
 
 “迪克森，你当真觉得乔治少爷降得住它吗？”姨母问，怀着既不以为然又暗含嘉许的神气打量希拉。迪克森一口咬定，这匹母马乖使得很，安静得跟只老绵羊似的；还添一句说，三十英镑上哪儿再捡这样的便宜去。
-“骑上去吧，乔治少爷，试试它给不给您好脚感。”那个铁了心要把她造成运动家的、不容分说的鼓励声音提议道。说罢他麻利地回避了“这可不是跳栏的事”这个明摆着的事实，把我扶上了鞍子（一副差不多全尺寸的鞍子）。毫无疑问，我离地面远得很。我怯生生地从新的高度打量马房院子。随后迪克森小心地把这匹柯布马领出大门进了围场，它撒开一阵富有弹性的小跑。
+“骑上去吧，乔治少爷，试试它给不给您好脚感。”那个铁了心要把我造就成运动家的、不容分说的鼓励声音提议道。说罢他麻利地回避了“这可不是跳栏的事”这个明摆着的事实，把我扶上了鞍子（一副差不多全尺寸的鞍子）。毫无疑问，我离地面远得很。我怯生生地从新的高度打量马房院子。随后迪克森小心地把这匹柯布马领出大门进了围场，它撒开一阵富有弹性的小跑。
 
 ### V / 五
 
 ### V /
 
-### V / 
+### V / 五
 ===Original===
 
 November, with its darkening afternoons and smell of burning weeds, found me gradually becoming acclimatized to “the new mare,” as I importantly called her (using Dixonian phraseology). The groom was able to give me all his attention, since my aunt never rode in the winter. We now went longer distances; sometimes he would tell me that we were “on the edge of the Dumborough country,” and he would pull up and point out to me, a few miles away, some looming covert where they often went to draw.
@@ -495,10 +495,10 @@ Then to my surprise, the Master himself actually came up and asked me how far I 
 
 ===Chinese===
 
-“嗯，咱们不妨接着走吧。”他笑着把我扶上马。“亏你想得出，跟着麦克多加特先生跳全栏最大的一处。幸亏舍斯顿小姐没瞧见你。”
+“嗯，咱们不妨接着走吧。”他笑着把我扶上马。“亏你想得出，跟着麦克多加特先生跳全栏最大的一处。幸亏舍尔斯顿小姐没瞧见你。”
 提起我姨母，这念头似乎把他逗乐了；他一边引马缓缓前行，一边拍着膝盖直乐。我暗暗为我的失手懊丧，面上却竭力装出高高兴兴。可我忘不了那另一个男孩，忘不了他看见我在地上打滚时心里准把我笑话成什么样。我直觉得自己满身是泥。约莫半个钟头后，我们重新找到了队伍；可我再记不得什么，只记得天色渐黑，猎人——一个中年、桑葚色脸膛、名叫杰克·皮特的男人——坐在他的犬群当中吹着号。那个男孩居然在同他说话——这样的抬举，我连想象都不敢想。那一刻，我几乎恨透了他的那份笃定。
 随后叫我吃了一惊：猎会主人竟亲自走过来，问我离家多远。我窘得只会咕哝说不知道，迪克森拿出他最漂亮的风度接了一句：“差不多十二英里，大人。”
-“听说他是个挺有冲劲的小骑手呢。”……伟人好奇地看了我片刻，才转身走开。我不懂他什么意思，脸腾地红了，只当他是在取笑我。
+“听说他是个挺有冲劲的小骑手呢。”……这位大人物好奇地看了我片刻，才转身走开。我不懂他什么意思，脸腾地红了，只当他是在取笑我。
 
 ---
 
@@ -512,7 +512,7 @@ Now that I have come to the end of my first day’s hunting I am tempted to mora
 
 ### VI / 六
 
-### VI / 
+### VI / 六
 ===Original===
 
 It was nearly seven o’clock when we got home; as Aunt Evelyn had begun to expect me quite early in the afternoon, she was so intensely relieved to see me safe and sound that she almost forgot to make a fuss about my prolonged absence. Dixon, with his persuasive manner next morning, soon hoodwinked her into taking it all as a matter of course. He made our day sound so safe and confidential. Not a word was said about my having tumbled off (and he had carefully brushed every speck of mud off my back when we stopped at the inn for tea).
@@ -566,6 +566,7 @@ I was now positively enjoying the party, but shortly afterwards Aunt Evelyn came
 ===Chinese===
 
 那不是伊芙琳姨母嘛，正同肖特尼太太说话。同旁人一比，她实在不算难看。还有莫恩德尔老乡绅，倚在门边点头微笑，看他系黄丝带的小孙女一圈一圈地转。还有戴单片眼镜的菲茨艾伦将军——瞧着是位挺痛快的老人家。……他经历过印度兵变。……音乐停了，跳舞的人散开去找红酒潘趣和柠檬水。“不知道有什么样的冰点心呢。”我的舞伴猜想着。她话音里那股认真的劲儿，我头一回领教。
+---
 “哦，*快*来嘛，丹尼斯，音乐都开始了。”一个黑发亮眼、系猩红腰带的姑娘喊道——正拉着一个埋头吃冰的男孩的胳膊。他转身跟她走时，我认出了那匹栗色小马上的骑手。那一晚上，我不时望见他同那伙显赫的邓伯勒庄园的人玩得兴高采烈——那一伙人混杂着粗野和倨傲，支配着全场。圈子外的人对他们又是嫉恨又是艳羡的敌视。托奇迹的福，晚饭时我竟同丹尼斯·米尔登面对面坐着，晚饭开的是一张长桌。他隔着桌子望了我一眼，带着一点保留的相识的神气。
 “上星期六你出猎了？”他问。我说出了。
 “糟糕的一天，是不是？”我说是有点儿。
@@ -587,7 +588,7 @@ I wished she wouldn’t call me darling in public, but I fetched my overcoat and
 
 ===Chinese===
 
-我不愿意她当众叫我宝贝儿，可我还是取了大衣，乖乖跟着她下到过堂风颏颏的门厅。丹尼斯恰巧同他的舞伴坐在楼梯上。他礼貌地跳起身，给姨母让路。我朝他的脸投去羞怯的一瞥。
+我不愿意她当众叫我宝贝儿，可我还是取了大衣，乖乖跟着她下到过堂风飕飕的门厅。丹尼斯恰巧同他的舞伴坐在楼梯上。他礼貌地跳起身，给姨母让路。我朝他的脸投去羞怯的一瞥。
 “星期二去苍鹭门吗？”他问。我大喜过望，说只怕对我是太远了。
 “你该想法子去。人家说那是他们数一数二的集合点。”他点头一笑，又坐了回去。
 “刚才那不就是小米尔登嘛——你们出去时你搭话的那位，举止多好的孩子？”马车这个哐当作响的破家伙顺着大路朝门房咕咕碌碌碾下去时，伊芙琳姨母问。
@@ -624,7 +625,7 @@ Emboldened by the fact that I was going out hunting with an inward purpose of my
 
 眼下这局面看似绝望了，可迪克森也许有办法。我瞒着伊芙琳姨母，等到下午骑行出去老远，才装作随口一问：“汤姆，你去过苍鹭门吗？”（我已经给他讲了舞会的事，只是没提丹尼斯·米尔登。）迪克森郑重地承认，苍鹭门他很熟。短短一阵沉默，他把马放慢成走步。“离我们远吗？”我天真地问。他寻思片刻。“我想想——在哈格特山那边还有一段路。……离我们大概十二英里吧。”我捻着希拉的鬃毛，换了个路数。“那天夜里我们收场的时候，离家多远？”
 “差不多十二英里。”
-我再也按捺不住，脱口说出了下星期二去赶集合的渴望。我从没起过疑心：这一切迪克森早就知道了；其实我也该猜到，他早把本地报纸上的集合地点清单看过了。见我的运动本能发展得这样快，他显然很高兴，也没追问为什么我偏想去苍鹭门。对我来说，肯出门就够了。我们用一套相互谎报里程的把戏把伊芙琳姨母蒙了过去（她要查图时，那图哪儿也找不着了）；星期二早晨八点半，趁着亮晶晶的日头和篱垣上消融的白霜，我们离家往苍鹭门去了。
+我再也按捺不住，脱口说出了下星期二去赶集合的渴望。我从没起过疑心：这一切迪克森早就知道了；其实我也该猜到，他早把本地报纸上的集合地点清单看过了。见我的运动本能发展得这样快，他显然很高兴，也没追问为什么我偏想去苍鹭门。对他来说，只要我肯出门就够了。我们用一套相互谎报里程的把戏把伊芙琳姨母蒙了过去（她要查图时，那图哪儿也找不着了）；星期二早晨八点半，趁着亮晶晶的日头和篱垣上消融的白霜，我们离家往苍鹭门去了。
 ---
 揣着一桩自家的心事出猎，胆气便壮了几分，我嘚嘚地紧挨着迪克森走，头抬得高高的。清晨的寒气冻僵了我的手指，我的思绪却在自家的、暖和些的气候里自在地流动。把我磁石般吸向那处遥远集合点的，与其说是我的运动本能，不如说是丹尼斯·米尔登在我想象里激起的引力。他会到场——这是我心里最要紧的念头。生怕再出洋相的那份恐惧，一时之间，远远落到了我的脚底下。单调的家庭生活落在了身后；趁着早晨的清新，我正动身前往一个未知的国度。……
 
@@ -655,7 +656,7 @@ Where we rode the winter sunshine was falling warmly into the wood, though the l
 ===Chinese===
 
 我害怕；倘若我年纪再大些、能分析自己的情绪，说不定会纳闷自己到底来干什么。可等我们在园林外勒住马、我一眼望见丹尼斯骑着他那匹栗色小马时，那份凄惶无着到底轻了些。不过眼下他高攀不上。他以他特有的独立姿态，背对着那些推推揉揉、正一个个从窄窄的猎门进林的骑手。他放马沿着田边轻快地小跑，调转马头对准那道矮栅，不声不响地落进林子里——那份毫不犹豫的自持，叫我羡慕。整套动作，用我今天的话说，带着一种不折不断的韵律。三十年前我只是想：“我怎么就不能骑成那样？”一边神经质地拽着希拉那敏感的嘴，一边跌跌撞撞钻进树丛，差点没把膝盖撞上栅门柱。迪克森领我拐上从中央大道分出的一条小径。
-“咱们得竖起耳朵听着，不然它们会甩下咱们溜了。”他老成地说。“不过，这老家伙想把狐狸撚出来可不容易，咱们多半得在这儿耗大半个上午。”我私下倒盼着如此。
+“咱们得竖起耳朵听着，不然它们会甩下咱们溜了。”他老成地说。“不过，这老家伙想把狐狸撵出来可不容易，咱们多半得在这儿耗大半个上午。”我私下倒盼着如此。
 我们骑行的地方，冬日的阳光正暖融融地落进林子，只是背阴处的长草上还结着霜花。一只乌鸫骂骂咧咧地钻进灌木丛跑了，一只松鸦在爬满常春藤的橡树上吵个不停。不远处，杰克·皮特正不紧不慢地喊着“唷伊——嗬”，吹着他的号。随后我们拐过一道弯，迎面撞上了丹尼斯。他把小马横在小径上，脸上挂着阴沉沉的神气——那种神气，我后来熟悉了，只是意味着他一时半会儿没找到值得想的事。见我讪讪地笑着走近，那沉沉的脸色散了些，可他朝我一点头，干脆而严肃，仿佛他的心思在别处。
 “早。你总算赶来了。”我得到的问候就这一句。我有点泄气，想不出什么话接着往下说。倒是迪克森朝他行了那一下该给“小小运动家”的恭敬触帽礼，又比我敢闯，补了一句：“今儿早上寻得慢了点吧，少爷？”
 

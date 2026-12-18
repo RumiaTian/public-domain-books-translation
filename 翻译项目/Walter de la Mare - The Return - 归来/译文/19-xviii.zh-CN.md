@@ -12,6 +12,7 @@ The water was violently cold. It seemed to Lawford, as it swept up over his body
 He dressed himself with window thrown open to the blackbirds and thrushes, and the occasional shrill solitary whistling of a robin. But, like the sour-sweet fragrance of the brier, its wandering desolate burst of music had power to wake memory, and carried him instantly back to that first aimless descent into the evening gloom of Widderstone from which it was in vain to hope ever to climb again. Surely never a more ghoulish face looked out on its man before than that which confronted him as with borrowed razor he stood shaving those sunken chaps, that angular chin.
 
 ===Chinese===
+
 幽长静谧的卧室里，一阵轻轻的叩门声唤醒了他；赫伯特探进头来。「那边的门后头有浴缸，」他低声说，「不过你要是愿意，我就去威德河里泡一泡。今儿天气醇美。要我等吗？好，」那颗头缩了回去。「别多穿，」门板后传来声音，「咱们二十分钟就回来。」
 
 这清晨的翠绿与明净，想必是蜘蛛们和露水连夜备下的。四下里都张着莹莹的网，每一处都有水珠升起细小的光华，那样清澈、纯净、变幻不定，仿佛它们正以自身的火与色，在空中摇出一缕细碎的水晶乐音。赫伯特在前引路，沿一条黏土小径缓缓而下，头顶的榛树把缀着果子的枝条轻轻摇在一处；走到尽头，眼前豁然是一片浑圆的洼地，百里香丛丛隆起，徐徐斜向威德河青绿的堤岸。河水在一阵雾蒙蒙的日光雨下，如最明净的玻璃般倾泻。
@@ -20,7 +21,7 @@ He dressed himself with window thrown open to the blackbirds and thrushes, and t
 
 河水冷得凛冽刺骨。当它漫上他的身体，当他把被黑夜扭曲的双眼扎入它炫亮的水面之下，罗福德觉得，这水里仿佛蓄着某种奇异而强烈的魔法，要在这彻骨的澄澈里，连他身后那些晦暗失色的日子的记忆也一并洗去。要是人能把那一捆名叫生活的、渍痕斑斑、前言不搭后语的记忆胡乱一扎，抛进一只比蓝胡子的更其偏远的橱子里，锁上门，再把那把很快就会生锈的钥匙丢进这片活水里去，该有多好！
 
-他敞着窗穿衣服，窗外是乌鸫和歌鸫的啼鸣，间或有一只知更鸟孤零零的一声尖哨。然而，正像野蔷薇酸中带甜的芬芳一样，这阵漂泊、凄清、迸发的乐声也有唤醒记忆的力量，霎时便把他带回到头一回茫然走下威德斯通暮色里去的那一刻——从那里，再想爬上来已是徒然。当他借了剃刀，站定去修那两片深陷的嘴唇、那棱角嶙峋的下巴时，他确信，从来还没有哪一张更其食尸鬼似的脸，这样望出来照见过它的人。
+他敞着窗穿衣服，窗外是乌鸫和歌鸫的啼鸣，间或有一只知更鸟孤零零的一声尖哨。然而，正像野蔷薇酸中带甜的芬芳一样，这阵漂泊、凄清、迸发的乐声也有唤醒记忆的力量，霎时便把他带回到头一回茫然走下威德斯通暮色里去的那一刻——从那里，再想爬上来已是徒然。当他借了剃刀，站定去刮那双深陷的脸颊、那棱角嶙峋的下巴时，他确信，从来还没有哪一张更其食尸鬼似的脸，这样望出来照见过它的人。
 
 ===Original===
 And even now, beneath the lantern of broad daylight, just as within that other face had lurked the undeniable ghost and presence of himself, so beneath the sunken features seemed to float, tenuous as smoke, scarcely less elusive than a dream, between eye and object, the sinister darkness of the face that in those two bouts with fear he had by some strange miracle managed to repel.
@@ -218,11 +219,12 @@ Lawford looked across in his mind at his square ungainly house, full-fronting th
 “Well, why not? Why not? Just to reassure yourself that all’s well. And come back here to sleep. If you’d really promise that I’d drive you in. I’d love it. There’s the jolliest little governess-cart we sometimes hire for our picnics. May I? You’ve no idea how much easier in our minds my brother and I would be if you would. And then tomorrow, or at any rate the next day, you shall be surrendered, whole and in your right mind. There, that’s a bargain too. Now we must hurry.”
 
 ===Chinese===
+
 「好的，好的，」格里泽尔热切地说，「我们兄妹俩当然都会*欢喜*的。这不是怪事么？——我就是*知道*你有个女儿。纯属直觉！」
 
 「我说的是『将来有一天』，」罗福德说，「可我心里明白，那个有一天永远不会来。」
 
-「等着；只管等着，」那安静而笃定的嗓音答道，「那也会来的。一次办一件事，罗福德先生。你已经把旧日的自己赢回来了；再过不久，你也会把旧日对生活的热爱赢回来；别怕。哦，病后那可怕的兰兹角（Land's End）——陆地尽头——我岂会不知道；还有那种渴望，那种啃啮人心的、对极北图勒（Ultima Thule）的渴望。所以咱们讲定了：你得快些把你的女儿带来。」她又张罗起茶具来。「还有，当然啦，」她补充道，像是事后才想起，跪在那里，在淡绿的日光里望着他，「今晚回去这个念头，你干脆想都别想。……孤独，我实在觉得，眼下的孤独会是十足的发疯。你今天就写信，人嘛，或许明天再走！」
+「等着；只管等着，」那安静而笃定的嗓音答道，「那也会来的。一次办一件事，罗福德先生。你已经把旧日的自己赢回来了；再过不久，你也会把旧日对生活的热爱赢回来；别怕。哦，病后那可怕的兰兹角（Land's End）——陆地尽头——我岂会不知道；还有那种渴望，那种啃啮人心的、对极北图勒（Ultima Thule）的渴望。所以咱们讲定了：你得快些把你的女儿带来。」她又张罗起茶具来。「还有，当然啦，」她补充道，像是事后才想起，跪在那里，在淡绿的日光里望着他，「今晚回去这个念头，你干脆想都别想……孤独，我实在觉得，眼下的孤独会是十足的发疯。你今天就写信，人嘛，或许明天再走！」
 
 罗福德在心里望过去，望他那方正而笨拙的房子，正正地迎着午后的太阳。他竭力按下一个寒噤。「我想，你可知道，」他说，「我今天就该走。」
 

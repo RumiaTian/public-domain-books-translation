@@ -1,4 +1,4 @@
-## XXXI18 Subject Continued / XXXI18 承前章
+## XXXI18 Subject Continued / XXXI[18] 承前章
 
 ===Original===
 
@@ -36,7 +36,7 @@ The servant bowed, and heavily returned with this chilling message to Charlotte.
 
 仆人躬了躬身，带着这句冷冰冰的回话，脚步沉重地回到夏洛特那里。
 
-“想必克雷顿夫人没有读我的信。去，我的好朋友，求你了，回去告诉她；是夏洛特·坦普尔，求在您好客的屋顶下，寻一个蔽身之所，躲一躲这严冬的酷寒。”
+“想必克雷顿夫人没有读我的信。去，我的好朋友，求你了，回去告诉她；是夏洛特·坦普尔，求在她好客的屋顶下，寻一个蔽身之所，躲一躲这严冬的酷寒。”
 
 “求你别烦我，”仆人正要替那不幸的姑娘说句什么，克雷顿夫人不耐烦地喊道，“我告诉你，我不认识她。”
 

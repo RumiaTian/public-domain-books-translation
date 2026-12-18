@@ -42,9 +42,9 @@ A shrill whistle sounded from the garden; down went Morgan Walters’s head; and
 “You did well, my man,” said the captain. “And now, potboy, after that little experiment I’ll know how to proceed, how to prescribe like an analyzing apothecary, so, as it’s Sunday tomorrow, which ain’t far off now, we’ll get back to the Ship Inn, bo’sun, and you can light us there, whilst Morgan Walters can change his clothes and get back and to sleep.”
 
 ===Chinese===
-“打出去啦！”水手长在花园里喊了一声，随即从窗口翻身爬进屋来，回手掩上了窗板。
+“跑掉啦！”水手长在花园里喊了一声，随即从窗口翻身爬进屋来，回手掩上了窗板。
 
-“说真的，先生，”摩根·沃尔特斯说，“真到了节骨眼上，叫人打那么一下的滋味我倒不放在心上，只是这一阵干等，实在不是滋味。”
+“说真的，先生，”摩根·沃尔特斯说，“真到了节骨眼上，低头躲那一下我倒不放在心上，只是这一阵干等，实在不是滋味。”
 
 “干得漂亮，伙计，”上校说。“好了，酒保，经过这番小小的试验，我知道该怎么行事了，知道该像药剂师析药配方那样对症开方了。眼看明天就是礼拜天，时候也不早；水手长，咱们回‘船’酒馆（the Ship Inn）去吧，你在头里照路；摩根·沃尔特斯呢，换下这身衣裳，回家睡觉去。”
 
@@ -88,4 +88,4 @@ The villagers had it announced to them at the morning service that, in order to 
 
 就这样，礼拜天清晨到来时，又出了两桩怪事：头一桩，摩根·沃尔特斯不见了踪影，连那身牧师衣裳也一并无影无踪；第二桩，辛医生一回到牧师宅，便发现墙上又添了一道狰狞的新口子，他着实庆幸自己昨夜是在议事厅里过的夜。
 
-晨礼拜上，村民听得宣布：为肩负一项向黑人传布福音的大使命，辛医生就在当夜离开迪姆彻奇（Dymchurch）；晚祷之后，他将乘一条渔船（lugger）动身，按约定时辰去接一艘开往牙买加的西班牙商船——那商船次日便从拉伊（Rye）港启航。于是，整个礼拜天下午，村民们一想到就要失去他们忠实的牧人、善良的朋友，无不满怀哀伤；他们沿海堤一路备下堆堆大篝火，直到利特尔斯通（Littlestone），好在那天夜里点亮火光，为他们牧师孤身一人的旅途壮胆送行。
+晨礼拜上，村民听得宣布：为肩负一项向黑人传布福音的大使命，辛医生就在当夜离开迪姆彻奇（Dymchurch）；晚祷之后，他将乘一条斜帆渔船（lugger）动身，按约定时辰去接一艘开往牙买加的西班牙商船——那商船次日便从拉伊（Rye）港启航。于是，整个礼拜天下午，村民们一想到就要失去他们忠实的牧人、善良的朋友，无不满怀哀伤；他们沿海堤一路备下堆堆大篝火，直到利特尔斯通（Littlestone），好在那天夜里点亮火光，为他们牧师孤身一人的旅途壮胆送行。

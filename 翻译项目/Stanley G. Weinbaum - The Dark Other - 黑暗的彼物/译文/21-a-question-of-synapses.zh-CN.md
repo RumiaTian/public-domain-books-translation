@@ -118,7 +118,7 @@ With an apprehensive glance along the street she crossed to his door and rang th
 “Told you not to, eh? And was his warning justified?”
 
 ===Chinese===
-“是这样，我写信让尼克跟我联系，还真收到了回音。他约我在公园里一个我们熟地方见面。就是今晚。”
+“是这样，我写信让尼克跟我联系，还真收到了回音。他约我在公园里一个我们熟的地方见面。就是今晚。”
 
 “你自然就去了。”
 

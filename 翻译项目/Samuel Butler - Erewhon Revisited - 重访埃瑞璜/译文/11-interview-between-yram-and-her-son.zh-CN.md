@@ -140,8 +140,6 @@ She folded her arms about him for a second, without kissing him, and left him. �
 「我的儿，他就是太阳之子希格斯，是那个孩子的父亲；而那个孩子，除了我的丈夫，我爱他胜过普天之下任何一个人。」
 她伸出双臂搂了他片刻，没有吻他，便丢下他走了。「好了，」门一关上她便说，「现在我可以哭了。」
 
----
-
 ===Original===
 She did not cry for long, and having removed all trace of tears as far as might be, she returned to her son outwardly composed and cheerful. “Shall I say more now,” she said, seeing how grave he looked, “or shall I leave you, and talk further with you tomorrow?”
 “Now﻿—now﻿—now!”
@@ -158,7 +156,7 @@ She did not cry for long, and having removed all trace of tears as far as might 
 “You know, my dear, that my mother had been long dead, and I never had a sister or any near kinswoman. At my wits’ end who I should consult, instinct drew me to Mrs. Humdrum, then a woman of about five-and-forty. She was a grand lady, while I was about the rank of one of my own housemaids. I had no claim on her; I went to her as a lost dog looks into the faces of people on a road, and singles out the one who will most surely help him. I had had a good look at her once as she was putting on her gloves, and I liked the way she did it. I marvel at my own boldness. At any rate, I asked to see her, and told her my story exactly as I have now told it to you.
 
 ===Chinese===
-「不出一两个星期，希格斯被押进了监狱；他在那里没多久，我便发觉——或者自以为发觉——我喜欢他胜过喜欢斯特朗。我是个傻瓜——可是算了！至于希格斯，他喜欢我，却并不爱我。我若不去惹他，他也不会来惹我；我们果真也彼此相安，直到他被解往京城的前一天。就在那一天，是我之过还是他之过，我说不清——我们俩谁都不是有意的——亲爱的，那光景就仿佛大自然铁了心，定不肯让你从她指缝里溜走似的——唉，就在那一天，我们忽然自以为是一对肝肠寸断的恋人——其余的便随之而来。而我最亲爱的孩子，如今我看着你，又怎装得出悔恨来？」
+「不出一两个星期，希格斯被押进了监狱；他在那里没多久，我便发觉——或者自以为发觉——我喜欢他胜过喜欢斯特朗。我是个傻瓜——可是算了！至于希格斯，他喜欢我，却并不爱我。我若不去惹他，他也不会来惹我；我们果真也彼此相安，直到他被解往京城的前一天。就在那一天，是我之过还是他之过，我说不清——我们俩谁都不是有意的——亲爱的，那光景就仿佛大自然铁了心，定不肯让你从她指缝里溜走似的——唉，就在那一天，我们忽然自以为是一对肝肠寸断的恋人——其余的便随之而来。而我最亲爱的孩子，如今我看着你，又怎装得出悔恨来？
 「我丈夫从未见过希格斯，除了我对他讲过的那一点点——讲得未免太少了——对此外便一无所知；他却仍执意求婚。希格斯走后约莫一个月，我对他那阵一时的痴迷已经过去，便真心喜欢上市长，答应了他，却没有把本该告诉他的事告诉他——那些话哽在我喉咙里。同他订婚没几天，我便发觉有一桩事情，不久就再瞒不住了。
 「亲爱的，你知道，我母亲早已故去多年，我又从来没有姐妹，也没有任何亲近的女眷。正自走投无路，不知该同谁商量，本能把我引到了亨德伦太太（Mrs. Humdrum）那里，她当年四十五岁上下。她是位气派堂堂的贵妇，而我呢，身份同我自己家的女仆差不多。我对她毫无渊源可攀；我去找她，就像一条迷路的狗在大道上挨个端详行人的脸，单单挑出那个最肯救它的人。我曾细细看过她一回，那时她正在戴手套，我喜欢她戴手套的样子。如今想来，我还诧异自己那副胆量。总之，我求见了她，把自己的事原原本本讲给她听，就同方才讲给你听的一模一样。
 
@@ -172,7 +170,7 @@ She did not cry for long, and having removed all trace of tears as far as might 
 「『你没有母亲吗？』她听罢这一切，说道。
 「『没有。』
 「『那么，亲爱的，我来给你当母亲。希格斯是指望不上的了，斯特朗就必须立刻娶你。我们要把一切都告诉他；由我替你出面，坚决主张你们的婚约就此作罢。我听到不少称道他的话；我们待他公道，他自会待我们宽厚。况且我相信，他爱你爱得肯把灵魂都卖掉，只为得到你。打发他到我这儿来。我比你更对付得了他。』」
-「那么，」乔治说，「我父亲——我打算永远这样称呼他——听了这些话，是怎么说的呢？
+「那么，」乔治说，「我父亲——我打算永远这样称呼他——听了这些话，是怎么说的呢？」
 
 ===Original===
 “Truth bred chivalry in him at once. ‘I will marry her,’ he said, with hardly a moment’s hesitation, ‘but it will be better that I should not be put on any lower footing than Higgs was. I ought not to be denied anything that has been allowed to him. If I am trusted, I can trust myself to trust and think no evil either of Higgs or her. They were pestered beyond endurance, as I have been ere now. If I am held at arm’s length till I am fast bound, I shall marry Yram just the same, but I doubt whether she and I shall ever be quite happy.’
@@ -193,7 +191,7 @@ She did not cry for long, and having removed all trace of tears as far as might 
 “Oh, do, do; she will so like it. And now, my darling boy, tell your poor mother whether or no you can forgive her.”
 
 ===Chinese===
-「然而亨德伦太太斩钉截铁，说什么法术也没有。她屡次听她父亲说，市长的祖父便是浅色头发、蓝眼睛，还说那一家每隔三代，便要生下一个浅色头发的儿子。百姓们也信这个。没有人不信亨德伦太太的话，只是他们更爱那个奇迹，于是事情便这样定了局。」
+「然而亨德伦太太斩钉截铁，说什么法术也没有。她屡次听她父亲说，市长的祖父便是浅色头发、蓝眼睛，还说那一家每隔三代，便要生下一个浅色头发的儿子。百姓们也信这个。没有人不信亨德伦太太的话，只是他们更爱那个奇迹，于是事情便这样定了局。
 「亨德伦太太有没有告诉她丈夫，我始终不得而知；不过我想必定是告诉了，因为我丈夫几乎立刻便在亨德伦先生（Mr. Humdrum）的商行里得到了一个位置。他很能派用场；几年之后入了伙，亨德伦先生一去世，他便做了那家商行的掌门。咱们私下说说，他常笑着说，他此生的一切成就，全靠希格斯和我。」
 「下回见着亨德伦太太，」乔治若有所思地说，「我要加倍多亲她几口。」
 「哦，一定亲，一定亲；她准会喜欢的。现在，我最亲爱的孩子，告诉你可怜的母亲，你究竟能不能原谅她。」

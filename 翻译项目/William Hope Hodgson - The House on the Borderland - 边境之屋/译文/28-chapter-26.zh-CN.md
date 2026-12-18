@@ -28,8 +28,6 @@ This morning, early, I shot the dog, and buried it, away among the bushes. My si
 
 今晨天刚亮，我开枪打死了那条狗，把它埋到了远处的灌木丛中。妹妹又惊又怕；可我已是不顾一切了。再说，这样反倒是个了断。那团秽恶的增生物，几乎已盖没了它的左半边身子。而我——手腕上那处地方，已明显地扩大了。有好几回，我发觉自己在喃喃念诵祷词——都是些孩提时学来的小句子。上帝，全能的上帝，救救我！我要疯了。
 
----
-
 ===Original===
 Six days, and I have eaten nothing. It is night. I am sitting in my chair. Ah, God! I wonder have any ever felt the horror of life that I have come to know? I am swathed in terror. I feel ever the burning of this dread growth. It has covered all my right arm and side, and is beginning to creep up my neck. Tomorrow, it will eat into my face. I shall become a terrible mass of living corruption. There is no escape. Yet, a thought has come to me, born of a sight of the gun-rack, on the other side of the room. I have looked again—with the strangest of feelings. The thought grows upon me. God, Thou knowest, Thou must know, that death is better, aye, better a thousand times than *This*. This! Jesus, forgive me, but I cannot live, cannot, cannot! I dare not! I am beyond *all* help—there is nothing else left. It will, at least, spare me that final horror. …
 
@@ -45,8 +43,6 @@ Hush! I hear something, down—down in the cellars. It is a creaking sound. My G
 我想，我方才必是打了个盹。我虚弱极了，唉！这般凄苦，这般凄苦而疲惫——疲惫不堪。纸页的窸窣声折磨着我的脑子。我的听觉似乎敏锐得异乎寻常。我要再坐一会儿，想一想。……
 
 嘘！我听见什么动静了，在下面——在地窖的深处。是吱呀作响的声音。我的上帝，那是巨大的橡木活板门正在开启。会是什么东西在开它？我笔尖的沙沙声震得我耳鼓欲聋……我必须听着。……楼梯上有脚步声；一种古怪的、脚掌轻软无声的脚步，正一步步上来、逼近。……耶稣，垂怜我吧，垂怜我这个老人。有什么东西正在摸索门把手。哦上帝，此刻救救我！耶稣——门正在开——慢慢地。有个什——
-
----
 
 ===Original===
 That is all.16

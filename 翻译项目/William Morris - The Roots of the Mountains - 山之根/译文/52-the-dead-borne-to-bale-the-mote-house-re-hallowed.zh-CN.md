@@ -1,10 +1,11 @@
-## LI The Dead Borne to Bale: The Mote-House Re-Hallowed / 五十一 亡者舁至柴堆：议事厅重行圣化
+## LI The Dead Borne to Bale: The Mote-House Re-Hallowed / 五十一 亡者舁至柴堆：议事堂重行圣化
 
 ===Original===
 On the morrow they bore to bale their slain men, and there withal what was left of the bodies of the four chieftains of the Great Undoing. They brought them into a most fair meadow to the west of Silverstead, where they had piled up a very great bale for the burning. In that meadow was the Doom-ring and Thingstead of the Folk of the Wolf, and they had hallowed it when they had first conquered Silverdale, and it was deemed far holier than the Mote-house aforesaid, wherein the men of the kindred might hold no due court; but rather it was a Feast-hall, and a house where men had converse together, and wherein precious things and tokens of the Fathers were stored up.
 
 ===Chinese===
-次日，他们将其阵亡之人舁至柴堆，并将大覆灭（the Great Undoing）中四位酋长遗体所余之残骸，一并付诸焚化。他们将遗体舁至银镇（Silverstead）以西一片极美之草甸，在那里早已垛起一座极大之柴堆，以供焚化。此草甸之中有狼族（the Folk of the Wolf）之判决环（the Doom-ring）与议事场（Thingstead），乃他们初征服银谷（Silverdale）之时即已祝圣之地；世人视此地为远较前述议事厅（the Mote-house）更为神圣——盖宗族之人于彼厅之中不得举行正式之裁断；彼处实乃一宴厅（Feast-hall），为众人相聚交谈之所，亦为珍藏贵重之物及列祖遗物之处。
+
+次日，他们将其阵亡之人舁至柴堆，并将大倾覆（the Great Undoing）中四位酋长遗体所余之残骸，一并付诸焚化。他们将遗体舁至银镇（Silverstead）以西一片极美之草甸，在那里早已垛起一座极大之柴堆，以供焚化。此草甸之中有狼族（the Folk of the Wolf）之判决环（the Doom-ring）与议事场（Thingstead），乃他们初征服银谷（Silverdale）之时即已祝圣之地；世人视此地为远较前述议事堂（the Mote-house）更为神圣——盖宗族之人于彼厅之中不得举行正式之裁断；彼处实乃一宴厅（Feast-hall），为众人相聚交谈之所，亦为珍藏贵重之物及列祖遗物之处。
 
 ===Original===
 The Thingstead in the meadow was flowery and well-grassed, and a little stream winding about thereby nearly cast a ring around it; and beyond the stream was a full fair grove of oak-trees, very tall and ancient. There then they burned the dead of the Host, wrapped about in exceeding fair raiment. And when the ashes were gathered, the men of Burgdale and the Shepherds left those of their folk for the kindred to bury there in Silverdale; for they said that they had a right to claim such guesting for them that had helped to win back the Dale.
@@ -94,7 +95,8 @@ But when the Burning was done and the bale quenched, and the ashes gathered and 
  Till all days be dark and the world have end.
 
 ===Chinese===
-焚化既毕、柴堆熄灭，骨灰收聚安葬（此乃又次日之事），众人乃请出诸旗：狼之颚（the Jaws of the Wolf）、红手（the Red Hand）、银臂（the Silver Arm）、金斛（the Golden Bushel）、破锋剑（the Ragged Sword）、林中之狼（the Wolf of the Woodland）；他们满怀极大之喜悦与凯旋，将诸旗舁入议事厅，悬于高堂之上；又举一块明亮之玻璃圆盘对准太阳，于圣灶（the Holy Hearth）之上借日光以点燃火种；随后便在诸旗之前高歌。下面便是他们在诸旗之前所唱之歌的一部分：
+
+焚化既毕、柴堆熄灭，骨灰收聚安葬（此乃又次日之事），众人乃请出诸旗：狼之颚（the Jaws of the Wolf）、赤手（the Red Hand）、银臂（the Silver Arm）、金斗（the Golden Bushel）、残锋剑（the Ragged Sword）、林中之狼（the Wolf of the Woodland）；他们满怀极大之喜悦与凯旋，将诸旗舁入议事堂，悬于高堂之上；又举一块明亮之玻璃圆盘对准太阳，于圣灶（the Holy Hearth）之上借日光以点燃火种；随后便在诸旗之前高歌。下面便是他们在诸旗之前所唱之歌的一部分：
 
 > 尔等去向何方？自何处来，向何处去？
  

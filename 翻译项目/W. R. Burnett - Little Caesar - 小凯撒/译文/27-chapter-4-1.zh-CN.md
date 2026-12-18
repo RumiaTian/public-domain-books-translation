@@ -6,7 +6,7 @@ In Carillo’s attitude since the killing of Courtney, therefore, Vettori saw th
 Vettori had always disliked Rico. Now he hated him. If Carillo or Killer Pepi had remained faithful, he would have had one of them kill him and damn the consequences. But there was no question of that now. He knew that he was whipped and he saw the necessity of a compromise. Hanging was just over the horizon, and Rico’s gun promised an even more certain death. Vettori had never split with anyone. He had always taken with both hands and given as little as possible. But it was split now or die, and Vettori could not contemplate the prospect of dying with any degree of complacency. He sent for Rico.
 ===Chinese===
 巴特·卡里洛从前是个三流轻重量级拳手，三四年来一直替维托里管着一帮流氓。这帮人专干暴力行凶和恐吓的营生：扔炸弹，砸对头帮派开的酒吧和黄赌窝点。换句话说，他们是维托里的突击队。卡里洛是个顶好的副手，执行命令从来一字不差，而且天生想不出自己另立山头当头儿这码事。一个规规矩矩、忠心耿耿、没有野心的下属。维托里信任他。
-因此，自从考特尼（Courtney）被杀之后，卡里洛的态度在维托里眼里就成了自己即将完蛋的最明白不过的征兆。卡里洛已经贴到了里科身边，管他叫「老大」。卡里洛说「老大」二字从不随便；那不是一句应酬话；他喊「老大」的时候，是当真的。一经警觉，维托里便在四周看到了同样的迹象：布莱基·阿韦扎诺身上，杀手佩皮身上，还有十来个别人身上。
+因此，自从考特尼被杀之后，卡里洛的态度在维托里眼里就成了自己即将完蛋的最明白不过的征兆。卡里洛已经贴到了里科身边，管他叫「老大」。卡里洛说「老大」二字从不随便；那不是一句应酬话；他喊「老大」的时候，是当真的。一经警觉，维托里便在四周看到了同样的迹象：布莱基·阿韦扎诺身上，杀手佩皮身上，还有十来个别人身上。
 维托里从来就不喜欢里科。如今他恨他。倘若卡里洛或者杀手佩皮还忠心，他随便点一个去干掉里科，后果去他妈的。可如今没这个指望了。他知道自己败局已定，也看出必须妥协。绞架已在不远处候着，而里科的枪许下的死还要更稳当。维托里从来没跟人分过家。他向来双手往里捞，往外掏得越少越好。可这回不分手就得死，而维托里一想到死，实在没法心安。他派人去叫里科。
 
 ===Original===
@@ -46,7 +46,7 @@ Rico paused in the combing of his hair.
 “Don’t get rough, Sam.”
 ===Chinese===
 佩皮说：
-「我们知道你怂了，萨姆——托尼火冒三丈、追着『来见耶稣』麦科纳加（McConagha）干的时候，你怂了。我们全知道。」
+「我们知道你怂了，萨姆——托尼发了疯、跑去找『来见耶稣』麦科纳加的时候，你怂了。我们全知道。」
 维托里抬眼看他。
 「不然老子养你们这帮家伙干什么！油水是谁发的？」
 里科梳头的手停了停。

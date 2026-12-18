@@ -138,9 +138,10 @@ St. Peter said good night, went down the stairs, and out through the dark pine-t
 The Professor took a turn in the park before going home. The interview had depressed him, and he was afraid he might be wakeful. He had never seen his colleague in such an unbecoming light before. Crane was narrow, but he was straight; a man you could count on in the shifty game of college politics. He had never been out to get anything for himself. St. Peter would have said that nothing about the vulgar success of Outland’s idea could possibly matter to Crane, beyond gratifying his pride as a teacher and friend.
 
 ===Chinese===
-圣彼得道了晚安，下了楼，穿过黑魆魆的松树走出去。证据，克兰说；多半是汤姆在约翰·霍普金斯工作的那一冬写给他的信。唉，这事是没有办法了——除非他能请老哈钦斯医生去劝说克兰，让他雇一个明白的律师。荷马·布赖特的辞令，在一个强奸案或重婚案里也许能打动陪审团，可在一个衡平法院里，只会把法官惹恼。
 
-回家之前，教授在公园里绕了一遭。这次会面叫他心情压抑，他担心自己夜里要失眠了。他从来没有见过他的同事落到这般难堪的模样。克兰狭隘，可是正直；在学院政治那变幻无常的博弈里，他是个靠得住的人。他从来不曾出为己捞过什么。换作从前的圣彼得，他会说，奥特兰那个构想所带来的一切庸俗的成功，对克兰根本不可能有任何意义——除了满足他作为师友的那一份骄傲。
+圣彼得道了晚安，下了楼，穿过黑魆魆的松树走出去。证据，克兰说；多半是汤姆在约翰斯·霍普金斯工作的那一冬写给他的信。唉，这事是没有办法了——除非他能请老哈钦斯医生去劝说克兰，让他雇一个明白的律师。荷马·布赖特的辞令，在一个强奸案或重婚案里也许能打动陪审团，可在一个衡平法院里，只会把法官惹恼。
+
+回家之前，教授在公园里绕了一遭。这次会面叫他心情压抑，他担心自己夜里要失眠了。他从来没有见过他的同事落到这般难堪的模样。克兰狭隘，可是正直；在学院政治那变幻无常的博弈里，他是个靠得住的人。他从来不曾为自己捞过什么。换作从前的圣彼得，他会说，奥特兰那个构想所带来的一切庸俗的成功，对克兰根本不可能有任何意义——除了满足他作为师友的那一份骄傲。
 
 ===Original===
 The park was deserted. The arc-lights were turned off. The leafless trees stood quite motionless in the light of the clear stars. The world was sad to St. Peter as he looked about him; the lake-shore country flat and heavy, Hamilton small and tight and airless. The university, his new house, his old house, everything around him, seemed insupportable, as the boat on which he is imprisoned seems to a seasick man. Yes, it was possible that the little world, on its voyage among all the stars, might become like that; a boat on which one could travel no longer, from which one could no longer look up and confront those bright rings or revolution.

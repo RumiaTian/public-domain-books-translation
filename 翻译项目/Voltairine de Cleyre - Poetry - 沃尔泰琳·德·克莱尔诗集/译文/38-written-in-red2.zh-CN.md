@@ -1,4 +1,4 @@
-## Written—in—Red2 / 用——红——写成（二）
+## Written—in—Red2 / 用——红——写成²
 
 ===Original===
 (To Our Living Dead in Mexico's Struggle.)

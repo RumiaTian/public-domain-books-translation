@@ -101,8 +101,6 @@ Lord Lashmore was watching the speaker.
 
 「心领了，不过我想，来得迟些更合我的用场。」
 
----
-
 ===Original===
 Dr. Cairn and his son dined alone together in Half-Moon Street that night.
 “I saw Antony Ferrara in Regent Street today,” said Robert Cairn. “I was glad to see him.”
@@ -155,7 +153,7 @@ Robert Cairn looked up quickly.
 
 「这当然未必有什么深意；拉什莫尔勋爵多半会比费拉拉活得久——费拉拉看上去比往常还要苍白。」
 
-「您把他看作一个毫无廉耻的猎财之徒？」
+「你把他看作一个毫无廉耻的猎财之徒？」
 
 「正是。」
 

@@ -103,9 +103,9 @@ Dark, angry waves were the heads before him. These waves frothed, raged and roar
 “……她们在挨饿！”
 “你们的孩子在做什么？”
 “……他们在哭！”
-“机器老爷们的妻子在做什么？”
+“机器的老爷们的妻子在做什么？”
 “……她们在欢宴！”
-“机器老爷们的孩子在做什么？”
+“机器的老爷们的孩子在做什么？”
 “……他们在玩耍！”
 
 ===Original===
@@ -136,7 +136,7 @@ Dark, angry waves were the heads before him. These waves frothed, raged and roar
 “You are fools! Blockheads! Blockheads! Throughout your morning, your midday, your evening, your night, the machine howls for food, for food, for food﻿—! You are the food! You are the living food!﻿—The machine devours you like fodder and then spews you up again! Why do you batten the machines with your bodies?﻿—Why do you oil the joints of the machines with your brains?﻿—Why do you not let the machines starve, you fools?﻿—Why do you not let them perish, blockheads﻿—? Why do you feed them﻿—! The more you feed them the more they greed for your flesh, for your bones, for your brains. You are ten thousand! You are a hundred thousand! Why do you not throw yourselves﻿—a hundred thousand murdering fists﻿—upon the machines and strike them dead﻿—? *You* are the masters of the machines﻿—*you!* Not the others who walk in their white silk﻿—! Turn the world about﻿—! Stand the world on its head﻿—! Murder the living and the dead﻿—! Take the inheritance from living and dead﻿—! You have waited long enough﻿—! The hour has come!”
 
 ===Chinese===
-“你们是傻瓜！是蠢货！是蠢货！在你们的早晨、你们的中午、你们的黄昏、你们的深夜里，机器一路嚎叫着要吃的、要吃的、要吃的——！你们就是吃食！你们就是活生生的吃食！——机器把你们当草料吞下去，再吐出来！你们为什么拿血肉之躯去喂肥机器？——为什么拿脑浆去给机器的关节上油？——你们这些傻瓜，为什么不让机器挨饿？——为什么不让它们死掉，蠢货们——？为什么还要喂养它们——！你们喂得越多，它们就对你们的肉、你们的骨、你们的脑浆贪得越厉。你们是一万人！你们是十万人！为什么你们不扑上去——十万只杀人的拳头——砸向机器，把它们砸死——？*你们*才是机器的老爷——*你们*！不是那些穿着白丝绸招摇过路的人——！把世界翻过来——！把世界倒立起来——！把活人和死人统统杀掉——！把活人和死人的家产统统夺过来——！你们等得够久了——！时辰到了！”
+“你们是傻瓜！是蠢货！是蠢货！在你们的早晨、你们的中午、你们的黄昏、你们的深夜里，机器一路嚎叫着要吃的、要吃的、要吃的——！你们就是吃食！你们就是活生生的吃食！——机器把你们当草料吞下去，再吐出来！你们为什么拿血肉之躯去喂肥机器？——为什么拿脑浆去给机器的关节上油？——你们这些傻瓜，为什么不让机器挨饿？——为什么不让它们死掉，蠢货们——？为什么还要喂养它们——！你们喂得越多，它们就对你们的肉、你们的骨、你们的脑浆贪得越厉。你们是一万人！你们是十万人！为什么你们不扑上去——十万只杀人的拳头——砸向机器，把它们砸死——？*你们*才是机器的老爷们——*你们*！不是那些穿着白丝绸招摇过路的人——！把世界翻过来——！把世界倒立起来——！把活人和死人统统杀掉——！把活人和死人的家产统统夺过来——！你们等得够久了——！时辰到了！”
 
 ===Original===
 A voice shouted from among the multitude:
@@ -211,7 +211,7 @@ He wanted to push past Georgi. But the dying man stood like one crucified, with 
 ===Chinese===
 “弟兄们……！”那男人说。他濒死地、却笔直地站着，用整个身子护住约·弗雷德森的儿子。他微微侧过头，去接弗雷德尔的目光。他带着一个在疼痛中变得圣洁的微笑说：
 “弟兄们……”
-弗雷德尔认出了他。是格奥尔基。是一一八一一号——那盏此刻正在熄灭的灯，并且在熄灭中护住了他。
+弗雷德尔认出了他。是格奥尔基。是11811号——那盏此刻正在熄灭的灯，并且在熄灭中护住了他。
 他想从格奥尔基身边挤过去。可这垂死的人像被钉上十字架一般站着，双臂张开，双手抠进身后壁龛的边缘。他那双宝石般的眼睛，死死钉在朝他奔涌而来的人堆上。
 
 ===Original===
@@ -267,7 +267,7 @@ Freder caught him. He sank upon his knee. Georgi’s head fell upon his breast.
 Freder got up, despair in his eyes. He ran to the passage, in which the multitude had died away.
 
 ===Chinese===
-“至高的公道……”一一八一一号说。“由软弱——生出罪……由罪——生出救赎……报信给城里！——报信……！”
+“至高的公道……”11811号说。“由软弱——生出罪……由罪——生出救赎……报信给城里！——报信……！”
 “我把你一个人丢下了——！”
 “我求你……求你——！”
 弗雷德尔站起身，眼里满是绝望。他奔向那条人堆远去后沉寂下来的通道。

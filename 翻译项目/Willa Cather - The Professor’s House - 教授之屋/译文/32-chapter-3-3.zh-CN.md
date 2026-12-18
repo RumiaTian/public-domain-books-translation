@@ -82,4 +82,5 @@ His family wrote constantly about their plans for next summer, when they were go
 But if he went anywhere next summer, he thought it would be down into Outland’s country, to watch the sunrise break on sculptured peaks and impassable mountain passes—to look off at those long, rugged, untamed vistas dear to the American heart. Dear to all hearts, probably—at least, calling to all. Else why had his grandfather’s grandfather, who had tramped so many miles across Europe into Russia with the Grande Armée, come out to the Canadian wilderness to forget the chagrin of his Emperor’s defeat?
 
 ===Chinese===
-可如果明年夏天他真要去什么地方，他想那该是下到奥特兰的国度去，看朝阳在雕凿般的群峰与不可逾越的山隘上绽开——去眺望那些长长的、崎岖的、未被驯服的远景，那是美国人心之所系的远景。多半也是所有人之心所系吧——至少，是向所有人发出呼唤的。若不如此，他的曾祖之父当年随大军徒步穿过欧洲、远入俄国那么些英里，又何必跑到加拿大的荒野里来，好忘掉他那位皇帝兵败所带来的愠恨呢？
+
+可如果明年夏天他真要去什么地方，他想那该是下到奥特兰的国度去，看朝阳在雕凿般的群峰与不可逾越的山隘上绽开——去眺望那些长长的、崎岖的、未被驯服的远景，那是美国人心之所系的远景。多半也是所有人之心所系吧——至少，是向所有人发出呼唤的。若不如此，他的高祖父当年随大军徒步穿过欧洲、远入俄国那么些英里，又何必跑到加拿大的荒野里来，好忘掉他那位皇帝兵败所带来的愠恨呢？

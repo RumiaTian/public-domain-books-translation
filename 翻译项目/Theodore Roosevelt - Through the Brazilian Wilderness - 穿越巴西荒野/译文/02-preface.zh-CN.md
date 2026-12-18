@@ -9,6 +9,6 @@ Sagamore Hill, September 1, 1914
 ===Chinese===
 
 本书记述的是一次穿越巴西腹地的动物地理勘察（zoo-geographic reconnaissance）。
-本次考察队的正式名称由巴西政府所定：罗斯福-龙东科学考察队（Expedição Scientifica Roosevelt-Rondon）。我从美国启程时，原计划是为纽约美国自然历史博物馆（American Museum of Natural History）进行一次以哺乳动物学（mammalogy）和鸟类学（ornithology）为主要任务的考察。此行承蒙奥斯本先生与查普曼先生代表博物馆鼎力主持。在本书正文中，我记述了考察范围如何扩大，又如何因巴西外交部长劳罗·米勒将军（General Lauro Müller）的善意提议，从单纯的动物学考察扩展为兼具地理学性质的考察。考察队经此扩充改组之后，唯有依靠巴西政府的慷慨协助方能成行。正文各处屡屡提及考察队的诸位同僚与旅伴，我已尽力阐扬他们为科学所做的贡献，而对他们，我将永怀最诚挚的友情与敬意。
+本次考察队的正式名称由巴西政府所定：罗斯福-隆东科学考察队（Expedição Scientifica Roosevelt-Rondon）。我从美国启程时，原计划是为纽约美国自然历史博物馆（American Museum of Natural History）进行一次以哺乳动物学（mammalogy）和鸟类学（ornithology）为主要任务的考察。此行承蒙奥斯本先生与查普曼先生代表博物馆鼎力主持。在本书正文中，我记述了考察范围如何扩大，又如何因巴西外交部长劳罗·米勒将军（General Lauro Müller）的善意提议，从单纯的动物学考察扩展为兼具地理学性质的考察。考察队经此扩充改组之后，唯有依靠巴西政府的慷慨协助方能成行。正文各处屡屡提及考察队的诸位同僚与旅伴，我已尽力阐扬他们为科学所做的贡献，而对他们，我将永怀最诚挚的友情与敬意。
 西奥多·罗斯福
 萨加莫尔山（Sagamore Hill），1914年9月1日

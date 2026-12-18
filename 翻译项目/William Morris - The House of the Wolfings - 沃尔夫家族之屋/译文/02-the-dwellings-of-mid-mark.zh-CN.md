@@ -37,7 +37,7 @@ Now the name of this House was the Wolfings, and they bore a Wolf on their banne
 
 ===Chinese===
 且说中部马克本境之内，有许多人的家族（Houses）；因为世世代代以来，他们素来用这个词，称呼那些在同一亲缘徽号之下同居共处之人。河流自南向北奔流，东岸西岸都住着这族民的各家族，他们的居所紧紧倚向森林，因而在居所与河流之间，永远隔着一片耕地与牧场。
-故事要讲的，便是这样一个家族：其居所在水的西岸，坐落于一处平缓的坡地上，寻常的洪水纵然涨高，也漫不到那里。那片土地大抵径直向河边倾落，下延的坡上便是耕地，即“耕亩”（the Acres）——当时的人总用这词称呼耕作过的土地；耕亩之外便是草场，平整秀美，只是间或略有隆起，一直延展到冬河那片乱石滩的唇边。
+故事要讲的，便是这样一个家族：其居所在水的西岸，坐落于一处平缓的坡地上，寻常的洪水纵然涨高，也漫不到那里。那片土地大抵径直向河边倾落，下延的坡上便是耕地，即「耕亩」（the Acres）——当时的人总用这词称呼耕作过的土地；耕亩之外便是草场，平整秀美，只是间或略有隆起，一直延展到冬河那片乱石滩的唇边。
 这家族的名字，唤作沃尔夫族（the Wolfings）。他们的旗帜上绣着一头狼，他们的武士胸前也打着狼的图像，如此，纵使他们阵亡沙场、被人剥去衣甲，人们也能认出他们本是何等样人。
 
 ===Original===
@@ -46,9 +46,9 @@ Also (to make an end at once of these matters of kinship and affinity) the men o
 As to the Roof of the Wolfings, it was a great hall and goodly, after the fashion of their folk and their day; not built of stone and lime, but framed of the goodliest trees of the wildwood squared with the adze, and betwixt the framing filled with clay wattled with reeds. Long was that house, and at one end anigh the gable was the Man’s-door, not so high that a man might stand on the threshold and his helm-crest clear the lintel; for such was the custom, that a tall man must bow himself as he came into the hall; which custom maybe was a memory of the days of onslaught when the foemen were mostly wont to beset the hall; whereas in the days whereof the tale tells they drew out into the fields and fought unfenced; unless at whiles when the odds were over great, and then they drew their wains about them and were fenced by the wain-burg. At least it was from no niggardry that the door was made thus low, as might be seen by the fair and manifold carving of knots and dragons that was wrought above the lintel of the door for some three foot’s space. But a like door was there anigh the other gable-end, whereby the women entered, and it was called the Woman’s-door.
 
 ===Chinese===
-中部马克沃尔夫族的屋宇，亦即他们的“大屋顶”（the Roof），便坐落在前述坡地的最高处，背倚荒林，面朝耕亩与河水。但你须知，在那年月，同一血亲支系的男儿共居于一个屋顶之下，在其中各有位分与尊荣；他们之间也不像后世那样生出许多等级，凡同一血统的人皆为兄弟，尊荣同等。话虽如此，他们也有仆役，即奴隶（thralls），都是战阵上掳来、血统外邦的人；不过诚然，这类人中也时时有被接入家族、尊为血亲兄弟的。
+中部马克沃尔夫族的屋宇，亦即他们的「大屋顶」（the Roof），便坐落在前述坡地的最高处，背倚荒林，面朝耕亩与河水。但你须知，在那年月，同一血亲支系的男儿共居于一个屋顶之下，在其中各有位分与尊荣；他们之间也不像后世那样生出许多等级，凡同一血统的人皆为兄弟，尊荣同等。话虽如此，他们也有仆役，即奴隶（thralls），都是战阵上掳来、血统外邦的人；不过诚然，这类人中也时时有被接入家族、尊为血亲兄弟的。
 再者（索性把这类亲缘婚姻之事一并说尽），同一家族的男子不得娶本家族的女子：在沃尔夫族男子眼中，凡沃尔夫族女子皆如姊妹；他们必须与哈特族（the Hartings）、埃尔克族（the Elkings）、贝林族（the Bearings），或马克中其他与狼血不那么亲近的各族通婚；这是一条谁也未曾梦想违犯的法律。这族人便这样居住着，这便是他们的习俗。
-至于沃尔夫族的大屋顶，那是一座宏大壮美的殿堂，一如他们族人与时代的风尚；不以石头石灰筑成，而是取荒林中最魁伟的佳木，以锛斧削正削方，构作骨架，骨架之间填上掺和芦苇的黏土。那屋宇甚是狭长，一端近山墙处是“男门”（the Man’s-door），门不算高，人立在门槛上，盔顶的翎饰也越不过门楣；因为风俗如此：高大的汉子进堂必得俯首躬身。这风俗，或许是对强敌来犯年月的记念——那时节，敌人大半习惯于围困殿堂；而到故事讲述的年代，人们已出到田野之间，坦然无垒而战；只有偶尔众寡过于悬殊之时，他们才把大车围拢起来，倚车垒（wain-burg）自守。至少，门造得这般低，绝非出于吝啬，只消看门楣之上约三尺宽的那一片雕工便知——绳结与蛟龙之纹，繁美多姿。而在另一端山墙近旁，还有一扇相类的门，供妇人出入，唤作“女门”（the Woman’s-door）。
+至于沃尔夫族的大屋顶，那是一座宏大壮美的殿堂，一如他们族人与时代的风尚；不以石头石灰筑成，而是取荒林中最魁伟的佳木，以锛斧削正削方，构作骨架，骨架之间填上掺和芦苇的黏土。那屋宇甚是狭长，一端近山墙处是「男门」（the Man’s-door），门不算高，人立在门槛上，盔顶的翎饰也越不过门楣；因为风俗如此：高大的汉子进堂必得俯首躬身。这风俗，或许是对强敌来犯年月的记念——那时节，敌人大半习惯于围困殿堂；而到故事讲述的年代，人们已出到田野之间，坦然无垒而战；只有偶尔众寡过于悬殊之时，他们才把大车围拢起来，倚车垒（wain-burg）自守。至少，门造得这般低，绝非出于吝啬，只消看门楣之上约三尺宽的那一片雕工便知——绳结与蛟龙之纹，繁美多姿。而在另一端山墙近旁，还有一扇相类的门，供妇人出入，唤作「女门」（the Woman’s-door）。
 
 ===Original===
 Near to the house on all sides except toward the wood were there many bowers and cots round about the penfolds and the byres: and these were booths for the stowage of wares, and for crafts and smithying that were unhandy to do in the house; and withal they were the dwelling-places of the thralls. And the lads and young men often abode there many days and were cherished there of the thralls that loved them, since at whiles they shunned the Great Roof that they might be the freer to come and go at their pleasure, and deal as they would. Thus was there a clustering on the slopes and bents betwixt the acres of the Wolfings and the wildwood wherein dwelt the wolves.
@@ -66,9 +66,9 @@ But over the dais there hung by chains and pulleys fastened to a tie-beam of the
 This lamp which burned ever was called the Hall-Sun, and the woman who had charge of it, and who was the fairest that might be found was called after it the Hall-Sun also.
 
 ===Chinese===
-然而你不要以为，他们庄严的议事——那些决定何事当行、何事当止的族民大会（folk-motes）——是在那里举行的；因为这类议事会（他们称之为“廷”，Things）无论是家族的、中部马克的还是全族的，都各自在林中相应的廷场（Thing-steads）举行，远离开耕地与草场（我们的祖先此后长时期都沿用这风俗）；在这样的廷会上，家族、中部马克或全族的男子，无不一人一人亲身到场。这些场地，每一处都设有一个判决环（Doom-ring），人与人之间的纠纷，便由推选出来的邻人（即我们今日所称的陪审团）在环中断决；这样的邻人之判、这样的人民之声，从不在任何屋宇之内、任何屋顶之下宣示，甚至如前所述，也不在耕过的田亩或放牧的草场上宣示。这是我们祖先的风俗，多半是为了记念那尚无屋宇、尚无耕稼、尚无畜群，只有大地的表面与其上自由生长之物的年月。
+然而你不要以为，他们庄严的议事——那些决定何事当行、何事当止的族民大会（folk-motes）——是在那里举行的；因为这类议事会（他们称之为「廷」，Things）无论是家族的、中部马克的还是全族的，都各自在林中相应的廷场（Thing-steads）举行，远离开耕地与草场（我们的祖先此后长时期都沿用这风俗）；在这样的廷会上，家族、中部马克或全族的男子，无不一人一人亲身到场。这些场地，每一处都设有一个判决环（Doom-ring），人与人之间的纠纷，便由推选出来的邻人（即我们今日所称的陪审团）在环中断决；这样的邻人之判、这样的人民之声，从不在任何屋宇之内、任何屋顶之下宣示，甚至如前所述，也不在耕过的田亩或放牧的草场上宣示。这是我们祖先的风俗，多半是为了记念那尚无屋宇、尚无耕稼、尚无畜群，只有大地的表面与其上自由生长之物的年月。
 然而，在高台上空，有链子与滑轮系在屋顶高处的一根系梁上，垂下悬着一盏奇妙的灯，以玻璃制成；却不是当时当地族人所制的玻璃，而是一种如祖母绿一般清朗明净的碧色，通体饰着金色的图形与花结、奇异的走兽、一位屠龙的武士，还有冉冉升起于大地之上的太阳：没有任何故事说得出这灯从何而来，但全体马克人都奉它为古老而神圣之物，狼族受命在其中日夜点着一盏灯，永世不熄；他们从本族中指派一位少女执掌此职；这少女必须未嫁，因为凡居于那屋顶之下的已嫁妇人，都不可能是沃尔夫族女子，而必定出自沃尔夫族通婚的那些家族。
-这盏长明的灯，唤作“堂阳”（the Hall-Sun）；而司掌此灯的女子——须是能寻见的最美之人——也循灯之名，同样唤作“堂阳”。
+这盏长明的灯，唤作「堂阳」（the Hall-Sun）；而司掌此灯的女子——须是能寻见的最美之人——也循灯之名，同样唤作「堂阳」。
 
 ===Original===
 At the other end of the hall was the Woman’s-Chamber, and therein were the looms and other gear for the carding and spinning of wool and the weaving of cloth.

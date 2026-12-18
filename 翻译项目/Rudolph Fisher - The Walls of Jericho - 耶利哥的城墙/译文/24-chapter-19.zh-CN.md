@@ -37,11 +37,11 @@ There was, nevertheless, an unmistakable reluctance in his piloting of Bess this
 The question was settled by uproarious but careful navigation of a steep side road which led to a plateau behind the flock of hencoops. Here they were greeted by Mrs. Arabella Fuller, who began at once to wheeze interminable directions.
 
 ===Chinese===
-如今他全不管什么规矩、什么概率；一连加倍五轮是常事，逮着机会就"停庄"，回回都在软十七上要牌，多半还捎上硬十七。
+如今他全不管什么规矩、什么概率；一连加倍五轮是常事，逮着机会就「停庄」，回回都在软十七上要牌，多半还捎上硬十七。
 这些招数一概不解气。钢琴一架也没滑，酒没有一口算得上毒药，到了周末一结账，二十一点倒净赢了他八十六块。
 就在这满身过剩的反应当中，艾萨克斯运输公司接了一单活：一批贵重家具，从弗雷德·梅里特的郊区别墅搬往法院大道的住宅。老艾萨克斯犯了心脏病，告假卧床，不然夏因本可以让老板另点一位工头。眼见这招不成，他暗自拿定主意：娘们在场，也休想叫他躲活儿。
 可这天上午，他掌着贝斯的舵，那份不情愿瞒不了人。梅里特的宅子就在纽约以北十几英里，贝斯却走了两个钟头才到。到了地方，怎么把车挪上那片地，又好一番口舌。
-"这宅子满山乱摊，"布伯点评道，"瞧着跟一窝鸡笼似的。咱们怎么上那上头去？"
+「这宅子满山乱摊，」布伯点评道，「瞧着跟一窝鸡笼似的。咱们怎么上那上头去？」
 这一问，靠的是一条陡峭的岔道——一路鸡飞狗跳又小心翼翼——才算了结，岔道通到鸡笼群背后的一片高台。迎接他们的是阿拉贝拉·富勒太太，她当场就喘着大气、没完没了地指点起来。
 
 ===Original===
@@ -53,10 +53,10 @@ Eventually, in spite of all Mrs. Fuller said, the load was on, each piece swadd
 
 ===Chinese===
 尽管富勒太太有那么一车嘱咐，货总归是装上了，每件家伙什一半裹着棉被，一半裹着那位太太的话语，等贝斯掉头回城走出老远，那些话还缭绕在货上不肯散：
-"对——那件也装——那是他母亲的画像——就剩这一张了，千万仔细着点儿。丢了它，我知道他能死去。别的全丢了也得保住这张。仔细着——你们这些人从来不知道怎么拿东西，冲桌子腿打个喷嚏它们也得折——那是货真价实的红木桌子，你知道那多值钱——留神那个花瓶！——瞧你们拿东西这架势，谁都知道不是你们自个儿的。孩子，那花瓶比你一只脚还金贵——你的脚砸了它，脚还长得好；可你的脚要砸了*它*——对——那是几口箱子，你别当它们没上漆、合页安在外头就不值钱，就能由着性儿糟践；那是从暹罗来的，弗雷德先生去过的那些地方，那儿的人个个都是有色人，偏不肯认账；搬的时候要拿两根扫帚把从两边穿过去抬，可说真的，我没有扫帚把给你们糟蹋、弄断——那儿有他们自个儿的国王王后，样样齐全，跟圣经里一个样；不过依我说，有色人犯不上学白人充体面，学白人总没好下场——另一个小伙子呢——跟你们一块儿来的那个大块头呢？他怎么不上手帮忙？——他块头也够大了——让你们俩把活儿全包了，他也不害臊——这夏天可不是倒了霉，天天下雨，老天爷偏挑我头上什么也不戴站在外头的时候下，你知道这种头发淋了雨成什么德行——"
-"嚯——！"布伯长喘一口气。"这娘们儿一开口，骰子上的点儿都能给她聊掉。"
-"不骗你。光听她说，我这口气到现在还没倒上来。"
-"是啊——你还跟她说，她要是愿意，可以搭咱们的车一块儿回城。"
+「对——那件也装——那是他母亲的画像——就剩这一张了，千万仔细着点儿。丢了它，我知道他能死去。别的全丢了也得保住这张。仔细着——你们这些人从来不知道怎么拿东西，冲桌子腿打个喷嚏它们也得折——那是货真价实的红木桌子，你知道那多值钱——留神那个花瓶！——瞧你们拿东西这架势，谁都知道不是你们自个儿的。孩子，那花瓶比你一只脚还金贵——它要是砸了你的脚，脚还长得好；可你的脚要是砸了*它*——对——那是几口箱子，你别当它们没上漆、合页安在外头就不值钱，就能由着性儿糟践；那是从暹罗来的，弗雷德先生去过的那些地方，那儿的人个个都是有色人，偏不肯认账；搬的时候要拿两根扫帚把从两边穿过去抬，可说真的，我没有扫帚把给你们糟蹋、弄断——那儿有他们自个儿的国王王后，样样齐全，跟圣经里一个样；不过依我说，有色人犯不上学白人充体面，学白人总没好下场——另一个小伙子呢——跟你们一块儿来的那个大块头呢？他怎么不上手帮忙？——他块头也够大了——让你们俩把活儿全包了，他也不害臊——这夏天可不是倒了霉，天天下雨，老天爷偏挑我头上什么也不戴站在外头的时候下，你知道这种头发淋了雨成什么德行——」
+「嚯——！」布伯长喘一口气。「这娘们儿一开口，骰子上的点儿都能给她聊掉。」
+「不骗你。光听她说，我这口气到现在还没倒上来。」
+「是啊——你还跟她说，她要是愿意，可以搭咱们的车一块儿回城。」
 
 ===Original===
 “Who?”
@@ -67,11 +67,11 @@ Eventually, in spite of all Mrs. Fuller said, the load was on, each piece swadd
 The inevitable quarrel ensued, and this somewhat took their minds off Bess’s unusual jogtrot. If the trip out had been slow, the trip back was endless. For out of all that had reached his ears, Shine remembered only one part of Arabella Fuller’s dyspneic discourse, and this hummed in his mind as persistent and unvarying as the rumble of Bess’s innards:
 
 ===Chinese===
-"谁呀？"
-"你呗？"
-"几时？"
-"你不是还停下来叫她一块儿走，说活儿干完了——？"
-"哦，是了。可我起誓，我一直当是在跟你说话呢。你们俩长得跟姐妹似的。你跟她要不是同一个外公，那就是有人对你俩都使了个顶缺德的坏。"
+「谁呀？」
+「你呗？」
+「几时？」
+「你不是还停下来叫她一块儿走，说活儿干完了——？」
+「哦，是了。可我起誓，我一直当是在跟你说话呢。你们俩长得跟姐妹似的。你跟她要不是同一个外公，那就是有人对你俩都使了个顶缺德的坏。」
 照例的一场争吵接踵而至，这倒叫他们多少没留神贝斯这一反常态的小碎步。去程算慢的话，回程简直是没完没了。因为阿拉贝拉·富勒喘着气说的一车话，落进夏因耳朵里的只剩一句，这句在他脑子里嗡嗡打转，执拗又单调，跟贝斯五脏六腑的轰隆声一个样：
 
 ===Original===
@@ -82,7 +82,7 @@ A piano is a malicious thing, the temporary dwelling of some evil spirit that fo
 Every man who enters this work thereby invites this pursuit. Both Jinx and Bubber had escaped for a time, but finally each had been caught. Bubber had lost a part of one foot. Jinx’s elbow had been crushed, leaving a permanent deformity. These injuries, however, did not materially hamper their work, and so Jinx and Bubber considered themselves fortunate; for, as the superstition had it, they now enjoyed immunity.
 
 ===Chinese===
-"上哪儿去，孩子？跟你们回城？不成不成，我还得在这儿多待一个礼拜上下，把过冬的东西归置齐。你们只管先走——琳达在那儿呢，东西搁哪儿我都交代她了，让她指给你们——"
+「上哪儿去，孩子？跟你们回城？不成不成，我还得在这儿多待一个礼拜上下，把过冬的东西归置齐。你们只管先走——琳达在那儿呢，东西搁哪儿我都交代她了，让她指给你们——」
 琳达独自住在那宅子里，守着弗雷德·梅里特——一个酒鬼，一个体面人。
 ---
 钢琴是种歹毒的东西，是某个恶灵的临时居所，这恶灵跟着你，从一架琴游到下一架琴。早晚有一天它趁你不备，拿琴当凶器，又快又狠地下手。要么当场要了你，要么它自己从此一败涂地。
@@ -97,10 +97,10 @@ Shine likewise aloof and apart, refused to enter the house with the others. He s
 The time soon came, however, when all but the piano had been removed. Shine’s active participation had so far consisted only in handing things down from the van. Now he must direct the hoisting and so lend a more active hand.
 
 ===Chinese===
-夏因至今连块油皮都没蹭破，从没让人钻过空子。金克斯和布伯都认定，他八成能一直逃下去。一架钢琴，撞上一个钢打铁衬的人，能有什么胜算？夏因对东西跟对人一样硬，两边不见得哪边更好下手；平日里他倒比多数人慷慨随和——旁人可不敢这么冒被人欺负的险——可事到紧要关头，谁都知道他比基岩还拧。什么都镇不住夏因。"还记得那天屋檐塌了，他抓着那架钢琴不撒手不？"
+夏因至今连块油皮都没蹭破，从没让人钻过空子。金克斯和布伯都认定，他八成能一直逃下去。一架钢琴，撞上一个钢打铁衬的人，能有什么胜算？夏因对东西跟对人一样硬，两边不见得哪边更好下手；平日里他倒比多数人慷慨随和——旁人可不敢这么冒被人欺负的险——可事到紧要关头，谁都知道他比基岩还拧。什么都镇不住夏因。「还记得那天屋檐塌了，他抓着那架钢琴不撒手不？」
 可是今天，夏因的心事头一回让他门户大开；于是今天，那个恶灵下手了。
 ---
-这架琴是台上了年头儿的立式琴，梅里特留着它，因为这是他这辈子头一件奢侈品。它要进的是宅子三楼的前屋——那屋子专门辟作一处幽僻的私人乐园，书房、牌室兼"闹得太凶的聚会"场子，三合一。这大家伙阴沉沉独自杵在乱糟糟的人行道边上，冷着脸，端着架子，孤芳自赏，由着那些次一等的家什先行。
+这架琴是台上了年头儿的立式琴，梅里特留着它，因为这是他这辈子头一件奢侈品。它要进的是宅子三楼的前屋——那屋子专门辟作一处幽僻的私人乐园，书房、牌室兼「闹得太凶的聚会」场子，三合一。这大家伙阴沉沉独自杵在乱糟糟的人行道边上，冷着脸，端着架子，孤芳自赏，由着那些次一等的家什先行。
 夏因也同样冷着脸、离着群，不肯跟大伙儿一道进宅子。他只见过琳达一回，就是她起初开门放金克斯进去那会儿；他虽不许自己明着张望，却借着一次次偷觑知道，姑娘已经退到宅子深处去了，显然一心要躲他，正如他一心要躲她。
 可没多久，除了钢琴，东西就都搬完了。到这时为止，夏因出的力也就是从车上一件件往下递。如今吊装的活儿归他指挥，想不搭把手也不行了。
 
@@ -114,11 +114,11 @@ Jinx would have followed to check up on his confrère’s technic, but Shine hal
 
 ===Chinese===
 就在这当口，他那副失魂落魄，掺上新近添的不管不顾，撺掇他干出一件破天荒的事。跟金克斯和布伯搭伙两年，固定吊装滑轮组的活儿，他一回也没信得过他们哪个。可这会儿，他非但没亲自上房顶去固定，反倒支使布伯替他去。他要是让琳达当他存心想瞧她，他誓不为人。
-"喂——你他妈磨蹭什么呢？"布伯迟疑着没动，疑心自己听岔了，夏因便喝问。布伯慢吞吞回过身，摇着头，大声自言自语：
-"那老黑一犯邪可真犯邪。他那身个头又那么他妈的一大。"
-"那你下来，把那扇窗的窗框卸了，"夏因恶声恶气地下令，"守在边上往里拽，明白？"
+「喂——你他妈磨蹭什么呢？」布伯迟疑着没动，疑心自己听岔了，夏因便喝问。布伯慢吞吞回过身，摇着头，大声自言自语：
+「那老黑一犯邪可真犯邪。他那身个头又那么他妈的一大。」
+「那你下来，把那扇窗的窗框卸了，」夏因恶声恶气地下令，「守在边上往里拽，明白？」
 金克斯本想跟上去查验同伙的手艺，夏因却叫住他，另有吩咐。
-"你那两只扁平脚就钉在人行道上，攥住这根导索。拽的活儿我来。等矮墩墩在上头往里拽了，你再上去帮他卸。"
+「你那两只扁平脚就钉在人行道上，攥住这根导索。拽的活儿我来。等矮墩墩在上头往里拽了，你再上去帮他卸。」
 
 ===Original===
 So it was arranged, and presently Bubber, directed to the roof by the red-hottest mamma that had ever smiled upon him, was casting about for anchorage. A cylindrical airduct presented itself as the most likely object to use; it was well away from the front ledge of the roof; giving good purchase, it was of ample height and diameter, and it was apparently constructed of heavy cast-iron, cold, black, and shiny. As a matter of fact it was made of glazed mortar and had a hidden joint just below the roof.
@@ -128,11 +128,11 @@ It rose in a succession of small, upward jerks, each epitomizing the vehement fo
 Shine’s malevolent pursuer chose to decide this important question: the piano was just short of the end of its journey when the break came. Shine, getting a sort of satisfaction out of prodigious effort, gave an especially tremendous tug﻿—to find resistance vanish so suddenly that he pitched forward on his face still holding the line. He heard Jinx utter a terrified “Jesus!” and as he rolled over, instinctively attempting to clear the pathway of the falling instrument, he glimpsed it swaying above, knew that a second “safety” anchoring was all that gave him that instant’s doubtful grace, and heard a girl scream, “It’s slipping out﻿—! Quick﻿—it’s slipping out!”
 
 ===Chinese===
-事情就这么定了。不多会儿，布伯便领了差遣上房顶，四处物色固定点——下差的那位，够得上他笑脸领教过的娘们儿里头火气最冲的一号。一根圆柱形的通气管看着最像样：离房前沿远远的，吃得住劲，个头粗细也够，瞧那材质分明是厚重的铸铁，又冷又黑又亮。实际上它却是釉浆砌的，紧贴房顶底下还藏着一道接缝。
+事情就这么定了。不多会儿，布伯在生平冲他笑过的最火辣美人的指点下上了房顶，四处物色固定点。一根圆柱形的通气管看着最像样：离房前沿远远的，吃得住劲，个头粗细也够，瞧那材质分明是厚重的铸铁，又冷又黑又亮。实际上它却是釉浆砌的，紧贴房顶底下还藏着一道接缝。
 布伯把主固定点安在这根管子上，绳子缠了一圈又一圈，打的结自成一套繁复学问；为求双保险，他又把绳牵出十英尺开外，绕到一座烟囱上，将余下的统统缠上去，再配上第二套繁复的绳结，钉是钉铆是铆地拴死。他把吊索往檐下一抛，那神气，分明是笃信这活儿至少*他*这一头干得漂亮。
 人行道上，夏因给卸了包装的钢琴围了一圈棉被腰带，又在这圈上松松垮垮地扣了条皮带。他把滑轮钩进皮带顶上固定的铁环，接着攥住轮索，使出一股全用不着的蛮力，一下一下狠拽起来。金克斯攥着导索。钢琴开始往上升。
 钢琴一蹿一蹿地往上挪，每一蹿都是夏因灌进轮索的那股狠劲的缩影。这股劲，再加上钢琴自身的分量，一路传到房顶的固定点上；那根通气管贴着房顶的暗缝便一下下地感受、一下下地应和着约书亚·琼斯内心冲突的每一次冲撞，听见并回应着他每一记任性的发力——心里出不去的，就由肌肉来撒。匀匀地上升，那道缝兴许还扛得住；这么一顿一顿地蹿，它扛不住；问题不在断不断，只在几时断。
-夏因那个恶毒的追杀者，偏挑这时候来裁决这个要紧问题：钢琴眼看只差一寸就要到站，断裂来了。夏因正从那惊天动地的力气里咂摸出一种痛快，猛地又狠命一拽——只觉手上一空，阻力倏然消失，他攥着绳子扑了个嘴啃泥。他听见金克斯失声喊了句"老天爷！"，就势一滚，本能地想闪开那件下坠家什的来路，抬眼瞥见它在头顶上晃，明白全靠第二道"保险"固定，才换来这命悬一线的一瞬，接着就听见一个姑娘尖叫："滑脱了——！快——滑脱了！"
+夏因那个恶毒的追杀者，偏挑这时候来裁决这个要紧问题：钢琴眼看只差一寸就要到站，断裂来了。夏因正从那惊天动地的力气里咂摸出一种痛快，猛地又狠命一拽——只觉手上一空，阻力倏然消失，他攥着绳子扑了个嘴啃泥。他听见金克斯失声喊了句「老天爷！」，就势一滚，本能地想闪开那件下坠家什的来路，抬眼瞥见它在头顶上晃，明白全靠第二道「保险」固定，才换来这命悬一线的一瞬，接着就听见一个姑娘尖叫：「滑脱了——！快——滑脱了！」
 
 ===Original===
 The second anchorage held, but the initial drop had been enough to displace the soft girdle and belt from the center toward one end of the instrument. There was an instant’s hesitancy, as if to give direction, and abruptly the belt released the piano, which dropped like a live thing freed; plunged with a drive to crush and kill, like a beast pouncing on witless prey. The crash was like no other sound on earth﻿—explosion, groan, and whine﻿—thick wood, coarse metal, taut wires﻿—a noise that struck and shattered itself, then rose, spread, and hovered. It was as if a corner of hell had been blasted off and a thousand souls swarmed out, wailing.
@@ -145,9 +145,9 @@ Shine on one side, Jinx on the other, looked down upon the wreckage. The piano l
 ===Chinese===
 第二道固定撑住了，可先前那一下下坠，已把松软的棉被腰带连同皮带从琴身中间蹭到了一头。它迟疑了一瞬，像是在选定方向，随即皮带撒开了钢琴；钢琴像脱了栓的活物直坠而下，带着压碎人、砸死人的冲劲，如猛兽扑向蒙头蒙脑的猎物。那声巨响世上无物可比——爆炸、呻吟、锐啸——厚木板、粗铁件、绷紧的钢丝——一声砸下去又把自己摔碎的巨响，随后腾起、散开、悬在半空。像地狱被轰掉了一角，一千个鬼魂涌出来，哭嚎一片。
 夏因直挺挺站着，晕晕乎乎四下张望，伸着手指摸探一只眼上方的擦伤。恍如显圣一般，琳达出现在他跟前，惊、怕、庆幸，加上一路飞奔赶到他身边的吃力，让她喘不上气来。
-"亲人——"她说，便再也说不出一个字。
-"我没事——哎哟——多亏你喊了那一嗓子——"
-"哦——"她勉强接上，"我在窗口——楼上——"便那么默默站了一会儿。随后，因为话跟不上了，因为有什么攥住了她那双想朝他伸出去的胳膊，还因为她的眼睛和喉咙莫名其妙又可笑地满了上来，她先是空了一瞬，明白自己多么痴傻、多么莽撞，又空了一瞬，害起臊来，一转身飞快躲进宅子里去了。
+「亲人——」她说，便再也说不出一个字。
+「我没事——哎哟——多亏你喊了那一嗓子——」
+「哦——」她勉强接上，「我在窗口——楼上——」便那么默默站了一会儿。随后，因为话跟不上了，因为有什么攥住了她那双想朝他伸出去的胳膊，还因为她的眼睛和喉咙莫名其妙又可笑地满了上来，她先是空了一瞬，明白自己多么痴傻、多么莽撞，又空了一瞬，害起臊来，一转身飞快躲进宅子里去了。
 夏因站在这边，金克斯站在那边，低头看那堆残骸。钢琴半仰着，蜷成一个怪诞的棱角姿势，一排白键森森亮着，像一口牙；琴盖向后弹开、僵在那里，像一头痛苦死去的畜生翻起的上唇。
 
 ===Original===
@@ -159,8 +159,8 @@ Bubber came down. He and Jinx ejaculated comments. Bubber came over to palpate S
 
 ===Chinese===
 金克斯发出一段感恩祷告：
-"这玩意儿分明是铁了心要收拾你——好在如今送它见阎王了。"
+「这玩意儿分明是铁了心要收拾你——好在如今送它见阎王了。」
 夏因一言不发，若有所思。
 布伯下来了。他跟金克斯你一言我一语地惊叹。布伯凑过来把夏因周身捏了捏，问他他妈的究竟是怎么躲过去的。一小群人围拢来。各家的窗户里都探出了脑袋。
-"真是邪了门了，"夏因心不在焉地嘟哝。"‘亲人’——嘿，我这算是让约翰·布朗了——"他的手又摸上眼上那块破皮的地方。"拿点凉水敷敷总没坏处——"说着，他跟着琳达的脚印，也进了宅子。
+「真是邪了门了，」夏因心不在焉地嘟哝。「『亲人』——嘿，这可真见了鬼了——」他的手又摸上眼上那块破皮的地方。「拿点凉水敷敷总没坏处——」说着，他跟着琳达的脚印，也进了宅子。
 

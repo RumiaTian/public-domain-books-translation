@@ -155,9 +155,9 @@ Most of them looked upon the bronze with the critical eyes of professionals. I d
 
 Darnell, McGinty, Wood, Smoky Moore, and a score of others took part in these exhibitions, which included not merely feats in mastering vicious horses, but also feats of broken horses which the riders had trained to lie down at command, and upon which they could mount while at full speed.
 ===Chinese===
-一位老朋友、德国大使馆的冯·斯特恩伯格男爵（Baron von Sternberg）来营中同我共度了一周。他年仅十七岁时便以骠骑兵的身份参加过普法战争，是有名的神枪手——正是阿奇博尔德·福布斯（Archibald Forbes）那篇纪实故事《猪犬》（“The Pig-dog”）里的主人公「小男爵」。多年来，他和我一直在畅谈组建一支恰如我指挥的这种团队的种种可能，他对它怀有浓厚的兴趣。说真的，我曾请求德国大使准许他随团去圣地亚哥，只是没有获准。
+一位老朋友、德国大使馆的冯·斯特恩伯格男爵（Baron von Sternberg）来营中同我共度了一周。他年仅十七岁时便以骠骑兵的身份参加过普法战争，是有名的神枪手——正是阿奇博尔德·福布斯（Archibald Forbes）那篇纪实故事《猪犬》（"The Pig-dog"）里的主人公「小男爵」。多年来，他和我一直在畅谈组建一支恰如我指挥的这种团队的种种可能，他对它怀有浓厚的兴趣。说真的，我曾请求德国大使准许他随团去圣地亚哥，只是没有获准。
 
-解散前的一个礼拜天，我在布朗随军牧师对士兵们的讲道之后，补了一小段劝勉性的布道。我对他们说，我多么为他们骄傲，但告诫他们别以为从此便可回去躺在功劳簿上；我叮嘱他们记住：虽然有那么十天八天，世人愿意把他们当英雄看待，可过了那阵子，他们就会发现，自己必须像所有人一样埋头苦干，除非甘愿被看作一无所用的废物。他们对这篇布道欣然领受，我希望其中一些人真的受益。无论如何，他们以一种实在得多的方式回报了我的感情。一天下午，布罗迪中校把我从帐篷里请了出去（这位勇武的老伙计已归队来同我们团聚），我到外面一看，全团已列成空心方阵，军官和掌旗中士站在当中。我走进阵中，一名士兵走上前来，代表全团把雷明顿那尊精美的青铜雕塑《驯烈马师》（“The Broncobuster”）赠给了我。从这样一个团送出的礼物，再没有比这更贴切的了；我不仅喜欢它，更为促使他们合力相赠的那份情谊深深感动。随后他们鱼贯而过，我一一握手道别。
+解散前的一个礼拜天，我在布朗随军牧师对士兵们的讲道之后，补了一小段劝勉性的布道。我对他们说，我多么为他们骄傲，但告诫他们别以为从此便可回去躺在功劳簿上；我叮嘱他们记住：虽然有那么十天八天，世人愿意把他们当英雄看待，可过了那阵子，他们就会发现，自己必须像所有人一样埋头苦干，除非甘愿被看作一无所用的废物。他们对这篇布道欣然领受，我希望其中一些人真的受益。无论如何，他们以一种实在得多的方式回报了我的感情。一天下午，布罗迪中校把我从帐篷里请了出去（这位勇武的老伙计已归队来同我们团聚），我到外面一看，全团已列成空心方阵，军官和掌旗中士站在当中。我走进阵中，一名士兵走上前来，代表全团把雷明顿那尊精美的青铜雕塑《驯烈马师》（"The Broncobuster"）赠给了我。从这样一个团送出的礼物，再没有比这更贴切的了；我不仅喜欢它，更为促使他们合力相赠的那份情谊深深感动。随后他们鱼贯而过，我一一握手道别。
 
 他们大多数人是以行家的挑剔眼光来看这尊铜像的。世上是否还有第二个团，拥有这么多能骑最狂野、最危险之马的骑手，我很怀疑。在蒙托克角的时候，有一天，第三骑兵团的几名士兵正准备乘马操练，他们的一匹马摔下骑手，跑脱了。这引起了我们一些人的注意，他们踱过去看那骑兵重新上马。他立刻又被摔了下来——那马是一匹红栗色的大个子烈马，是我平生所见最会尥蹶子的家伙之一——他的同伴们没有一个愿意骑这畜生。我们的人自然冷嘲热讽，对方便激他们自己来骑。挑战当场就被接下，唯一的问题是：队伍里那一打出名的驯烈马师该由谁出手。他们最后选中了一个叫达内尔（Darnell）的人。大家商定第二天马匹精力充沛时进行试验，于是第二天，两个团的大多数人都聚到我帐篷前的一大片开阔平地上——那里是旅部所在。结果，在一场谁见了都要叫好的野骑好戏之后——那场较量里，人们简直不知该更惊叹这匹马罕见的凶悍与矫健的蛮力，还是骑手的骑术与胆量——达内尔大获全胜，鞍座自始至终纹丝未动。此后几乎每天都有驯烈马的表演，团里所有的顶尖骑手各显神通，不仅骑遍我们自己的劣马，别的团里哪匹马被认为性情恶劣，也照骑不误。
 
@@ -171,8 +171,6 @@ Next morning Sergeant Wright took down the colors, and Sergeant Guitilias the st
 临近结束的时候，我们还搞过两三次乘马操练；总统莅临营地那天，我们同其余骑兵一样骑马列队迎候。遣散前的最后一夜，是在喧闹却全然无害的狂欢中度过的，我索性听之任之。队伍里各式各样的庆祝都有：科罗拉多一位曾以人民党（Populist）候选人身份竞选过司法部长的人，发表了一通鼓吹自由铸造银币的热烈演说；几个大学生出身的小伙子唱了歌；但大多数人是以即兴的舞蹈来抒发情怀。舞蹈由印第安人领头，纯血统与混血一视同仁，牛仔和矿工们也欢欢喜喜地加入，围成一圈圈呼啸哼吼的舞阵，绕着他们燃起的一大堆篝火蹦跳旋转。
 
 第二天早晨，赖特中士最后一次降下国旗，吉蒂利亚斯中士（Sergeant Guitilias）收起团旗；马匹、步枪和团里其余的公产都已上缴归库；军官与士兵们握手道别，随后便各奔南北的家门——少数人回东部的大城市去，多数人则重新转向西部和奇异的西南部的平原、群山与荒漠。这一天是 9 月 15 日，为时四个月的团队生活就此落幕——这个团里的战士，是穿上合众国军装的人当中最英勇的一批。
-
----
 
 ===Original===
 The regiment was a wholly exceptional volunteer organization, and its career cannot be taken as in any way a justification for the belief that the average volunteer regiment approaches the average regular regiment in point of efficiency until it has had many months of active service. In the first place, though the regular regiments may differ markedly among themselves, yet the range of variation among them is nothing like so wide as that among volunteer regiments, where at first there is no common standard at all; the very best being, perhaps, up to the level of the regulars (as has recently been shown at Manila), while the very worst are no better than mobs, and the great bulk come in between.7 The average regular regiment is superior to the average volunteer regiment in the physique of the enlisted men, who have been very carefully selected, who have been trained to life in the open, and who know how to cook and take care of themselves generally.

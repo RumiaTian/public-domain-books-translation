@@ -22,7 +22,7 @@ The girl’s hand went involuntarily to her bosom, where the note in question wa
 ===Chinese===
 姑娘的手不由自主地按向怀口，那张字条正稳稳地藏在里面。她回答得清脆爽利：“不行，拉什先生，你无权看。”
 
-“有权便有势，小姐，你往后自会明白。我看，咱们如今可以谈条件了。我要你跟我一块儿上牧师宅去；辛医生（Doctor Syn）就在那儿，我有话要当着你我两人说。”
+“有权便有势，小姐，你往后自会明白。我看，咱们如今可以谈条件了。我要你跟我一块儿上牧师宅去；辛医生（Doctor Syn）就在那儿，我有话要当着你们两人的面说。”
 
 “那就走吧。”伊莫金说着，想从他身边绕过去。
 
@@ -104,7 +104,7 @@ The schoolmaster recoiled, trying to look as if the stinging blow had not hurt, 
 
 “你不敢，你这胆小鬼，因为那样一来，你也会把自己一块儿送上绞架。”
 
-“王室的证词会把我保得平平妥妥。”
+“给国王作证会把我保得平平妥妥。”
 
 ===Original===
 “So you’re determined to turn it, are you?”

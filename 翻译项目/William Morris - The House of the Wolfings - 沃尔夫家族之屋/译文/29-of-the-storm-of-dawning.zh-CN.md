@@ -36,11 +36,11 @@ Then turns Thiodolf round to those nighest to him and says, but still softly:
 >  And which of them is happy save he of the swiftest feet?”
 
 ===Chinese===
-“可是，战公，”他说，“我还遇见了我们第二阵（the second battle）的族人，已在林中整列停当，正候着迎击他们；那些家伙准会得到好好的打发，太阳将为我们升起，而不是为他们。”
+「可是，战公，」他说，「我还遇见了我们第二阵（the second battle）的族人，已在林中整列停当，正候着迎击他们；那些家伙准会得到好好的打发，太阳将为我们升起，而不是为他们。」
 
 于是西奥多夫转过身来，向离自己最近的人轻声说道：
 
-> “万民啊，听我一言，说一说敌人的智谋！
+> 「万民啊，听我一言，说一说敌人的智谋！
 >
 >  他们在我们眼前密密聚集，走向的却是死亡之路。
 >
@@ -54,7 +54,7 @@ Then turns Thiodolf round to those nighest to him and says, but still softly:
 >
 >  他们是为掳我们妻儿而来，迎接他们的将是我们的剑锋；
 >
->  他们中间谁能快活，除非他一双脚逃得最快？”
+>  他们中间谁能快活，除非他一双脚逃得最快？」
 
 ===Original===
 Speedily then went that word along the ranks of the Kindred, and men were merry with the restless joy of battle: but scarce had two minutes passed ere suddenly the stillness of the dawn was broken by clamour and uproar; by shouts and shrieks, and the clashing of weapons from the wood on their left hand; and over all arose the roar of the Markmen’s horn, for the battle was joined with the second company of the Kindreds. But a rumour and murmur went from the foemen before Thiodolf’s men; and then sprang forth the loud sharp word of the captains commanding and rebuking, as if the men were doubtful which way they should take.
@@ -78,7 +78,7 @@ Amidst all which Thiodolf brandished his sword, and cried out in a great voice:
 
 在这一片声浪之中，西奥多夫挥剑高呼：
 
-> “就是现在，就是现在，战之子（War-sons）们！
+> 「就是现在，就是现在，战之子（War-sons）们！
 >
 >  狼醒来了！
 >
@@ -88,7 +88,7 @@ Amidst all which Thiodolf brandished his sword, and cried out in a great voice:
 >
 >  但循着他的足踪，
 >
->  奋击，跟上！”
+>  奋击，跟上！」
 
 ===Original===
 And he led forth joyously, and terrible rang the long refrained gathered shout of his battle as his folk rushed on together devouring the little space between their ambush and the hazel-beset greensward.
@@ -134,7 +134,7 @@ As yet Thiodolf had gotten no great hurt, so that when he heard that Arinbiorn�
 
 于是西奥多夫叉开双腿，遮护在倒下的勇士身上，他家族的战士紧随在他的身后；原来他战得聪明，如楔子般劈开敌阵，处处援护同伴，好教同伴也能援护他，因此众人得以一同推进。但当他眼见阿林比约恩倒下，不禁放声喊道：
 
-“痛哉，阿林比约恩！你竟不肯等我一步；今日天色尚早，还太早了啊！”
+「痛哉，阿林比约恩！你竟不肯等我一步；今日天色尚早，还太早了啊！」
 
 于是众人清出栅门外的空地，抬起贝林族的勇士，把他从壁垒前抬了回去。适才一战何等惨烈，紧随他冲杀的那股风暴何等迅猛，他们不得不重新整顿队伍：因为西奥多夫楔进罗马大军的那支人马本就寥寥无几，而敌人众多，壁垒与箭石又近在咫尺。因此，等待第二阵的人马前来，同他们会合了再顶着罗马人的箭石、蜂拥翻过那道新筑的滑腻土墙，方是明智之举。
 
@@ -150,7 +150,7 @@ So now the Wolfings and the Bearings met joyously the kindreds of the Nether Mar
 And of their song of victory thus much the tale telleth:
 
 ===Chinese===
-“是啊，是啊，阿林比约恩本该捱到最后的；在那之前，还有的是恶战呢。”
+「是啊，是啊，阿林比约恩本该捱到最后的；在那之前，还有的是恶战呢。」
 
 于是沃尔夫族与贝林族欣然迎会下部马克的诸亲族以及第二阵的其余人马；他们列着齐整的队形，在罗马人的壁垒近旁高唱胜利之歌，一时弓弦铮鸣，箭矢呼啸，抛石自这边那边嗡嗡掠空。
 
@@ -242,7 +242,7 @@ And of their song of victory thus much the tale telleth:
 >  For the feast of War-father to sweep out the Hall!”
 
 ===Chinese===
-> “如今且听，且听
+> 「如今且听，且听
 >
 >  那令人胆寒的破晓，
 >
@@ -270,7 +270,7 @@ And of their song of victory thus much the tale telleth:
 >
 >  甘心应承了战斗的提尔所下的判决。
 >
-> “再听，又再听，
+> 「再听，又再听，
 >
 >  夜色如何开始消残，
 >
@@ -294,11 +294,11 @@ And of their song of victory thus much the tale telleth:
 >
 >  直到风暴最烈处从林中轰然迸出，
 >
->  战杆齐声唱起恐惧的欢歌，
+>  战箭齐声唱起恐惧的欢歌，
 >
 >  唱的是把利剑引到近前的故事。
 >
-> “来吧，我们如今聚拢，
+> 「来吧，我们如今聚拢，
 >
 >  因为天光正长。
 >
@@ -324,7 +324,7 @@ And of their song of victory thus much the tale telleth:
 >
 >  来吧，战儿们，聚拢来，蜂拥翻过高墙，
 >
->  去为战父的盛宴，把大堂扫荡一空！”
+>  去为战父的盛宴，把大堂扫荡一空！」
 
 ===Original===
 Now amidst of their singing the sun rose upon the earth, and gleamed in the arms of men, and lit the faces of the singing warriors as they stood turned toward the east.

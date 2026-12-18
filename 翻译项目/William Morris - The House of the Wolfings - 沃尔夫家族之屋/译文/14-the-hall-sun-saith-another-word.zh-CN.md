@@ -149,7 +149,7 @@ Now went the word through the Hall and the Women’s-Chamber that the Hall-Sun w
 
 She ceased for a little, but her countenance, which had not changed during her song, changed not at all now: so they all kept silence although they were rejoicing in this new tale of victory; for they deemed that she was not yet at the end of her speaking. And in good sooth she spake again presently, and said:
 ===Chinese===
-> “世界的时日滚滚向前，人在其间降生，
+> 「世界的时日滚滚向前，人在其间降生，
  
 
  一代又一代，赢得形形色色的功业，
@@ -183,7 +183,7 @@ She ceased for a little, but her countenance, which had not changed during her s
  
 
  化作民族之花，化作将临诸亲族的种子。
-> “世界便是这样筑成的：清晨的新日，
+> 「世界便是这样筑成的：清晨的新日，
  
 
  照见昨夜还是荒漠的地上，有一个亲族诞生，
@@ -205,7 +205,7 @@ She ceased for a little, but her countenance, which had not changed during her s
  
 
  春天会无瑕无玷地从积雪的怀抱里升起。
-> “每个亲族也终有那么仅此一回的一日：
+> 「每个亲族也终有那么仅此一回的一日：
  
 
  前一日它还不曾存在，这一日它筑起大堂；
@@ -233,7 +233,7 @@ She ceased for a little, but her countenance, which had not changed during her s
  
 
  抑或这不过是正午的一场风暴，正被风驱赶着过去？
-> “它至今仍完好无损地矗立着；它承受着风暴的飞雪，
+> 「它至今仍完好无损地矗立着；它承受着风暴的飞雪，
  
 
  也不向云空里劈下的闪电低头。
@@ -284,7 +284,7 @@ She ceased for a little, but her countenance, which had not changed during her s
  明日太阳将升起，照临我们寒凉带露的屋顶，
  
 
- 因为那些渴望杀戮的人，已在极远之处遭到杀戮。”
+ 因为那些渴望杀戮的人，已在极远之处遭到杀戮。」
 
 她停了片刻；她的面容在歌唱时未曾变过，此刻也分毫未改：于是众人尽皆屏息缄默，虽然他们正为这新的捷报而心头欢欣；因为他们料想她的话尚未说完。而她也当真不多时便又开口说道：
 
@@ -315,7 +315,7 @@ She ceased for a little, but her countenance, which had not changed during her s
 Her voice grew weaker as she spake the last words, and she sank backward on to her chair: her clenched hands opened, the lids fell down over her bright eyes, her breast heaved no more as it had done, and presently she fell asleep.
 The folk were doubtful and somewhat heavyhearted because of those last words of hers; but they would not ask her more, or rouse her from her sleep, lest they should grieve her; so they departed to their beds and slept for what was yet left of the night.
 ===Chinese===
-> “我不知道遭遇了什么，也不知道我的魂灵今在何处，
+> 「我不知道遭遇了什么，也不知道我的魂灵今在何处，
  
 
  因为我心中纷乱，只看得朦朦胧胧，
@@ -336,7 +336,7 @@ The folk were doubtful and somewhat heavyhearted because of those last words of 
  如今迷雾涌围住我，我两眼昏昏地回来了，
  
 
- 回到沃尔夫族的大屋顶（the House-roof of the Wolfings），回到那无所匮乏的炉灶。”
+ 回到沃尔夫族的大屋顶（the House-roof of the Wolfings），回到那无所匮乏的炉灶。」
 
 她说末几句时，声音渐渐微弱下去，随即向后仰倒在椅上：她紧攥的双手松开了，眼睑垂落在明亮的眼睛上，胸膛不再像先前那样起伏，不多时她便睡熟了。
 众人因她末后那几句话而疑惧不安、心绪沉重；但他们不愿再多问她，也不愿将她从睡梦中唤醒，唯恐使她忧伤；于是各自散归床榻，就着这一夜所余的时辰睡去了。

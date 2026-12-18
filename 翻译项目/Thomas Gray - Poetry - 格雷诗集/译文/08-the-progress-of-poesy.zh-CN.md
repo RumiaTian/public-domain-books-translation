@@ -38,7 +38,7 @@ Headlong, impetuous, see it pour;
 The rocks and nodding groves rebellow to the roar.
 
 ===Chinese===
-I. 1.
+一·1
 
 醒来吧，伊奥利亚的里拉琴，醒来，51
 
@@ -92,7 +92,7 @@ Quenched in dark clouds of slumber lie
 The terror of his beak, and lightnings of his eye.
 
 ===Chinese===
-I. 2.
+一·2
 
 哦！甘愿俯首之魂的主宰，52
 
@@ -156,7 +156,7 @@ O'er her warm cheek, and rising bosom, move
 The bloom of young Desire, and purple light of Love.56
 
 ===Chinese===
-I. 3.
+一·3
 
 歌声与舞蹈都听从你，54
 
@@ -220,7 +220,7 @@ Till down the eastern cliffs afar58
 Hyperion's march they spy, and glittering shafts of war.
 
 ===Chinese===
-II. 1.
+二·1
 
 人类孱弱的种族有何等的灾殃等着！57
 
@@ -274,7 +274,7 @@ Glory pursue, and generous Shame,
 The unconquerable Mind, and Freedom's holy flame.
 
 ===Chinese===
-II. 2.
+二·2
 
 在太阳轨道之外的地带，5960
 
@@ -338,7 +338,7 @@ When Latium had her lofty spirit lost,
 They sought, oh Albion! next thy sea-encircled coast.
 
 ===Chinese===
-II. 3.
+二·3
 
 在德尔斐陡坡上摇曳的树林，61
 
@@ -402,7 +402,7 @@ Of Horror that, and thrilling Fears,
 Or ope the sacred source of sympathetic Tears.
 
 ===Chinese===
-III. 1.
+三·1
 
 远离太阳与夏日和风，
 
@@ -456,9 +456,9 @@ Two Coursers of ethereal race,67
 With necks in thunder clothed, and long-resounding pace.68
 
 ===Chinese===
-III. 2.
+三·2
 
-居其次的那位，他崇高地驰骋，63
+那位亦不居其次，他崇高地驰骋，63
 
 乘着狂喜的炽天使之翼，
 
@@ -520,7 +520,7 @@ Beyond the limits of a vulgar fate,
 Beneath the Good how far—but far above the Great.
 
 ===Chinese===
-III. 3.
+三·3
 
 听，他的双手在里拉琴上探寻！
 
@@ -544,7 +544,7 @@ III. 3.
 
 穿越蔚蓝深邃的空气；
 
-然而他稚嫩的眼前后仍常掠过
+然而他稚嫩的眼前仍常掠过
 
 那样的形影，它们闪耀在缪斯的光线里，
 

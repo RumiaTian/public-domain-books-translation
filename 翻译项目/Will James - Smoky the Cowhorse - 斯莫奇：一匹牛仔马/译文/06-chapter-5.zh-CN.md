@@ -46,7 +46,7 @@ Clint had started riding rough ones long before he quit growing and that’s the
 They’ll keep the ponies fat and feeling good, and some of them horses find it hard to behave and will try to jar loose the eye teeth of their riders. The cowboy wants ’em that way though﻿—it’s a pride of his to have a kinky horse under him that’s feeling good rather than some gentle old plug that’s leg weary. That all gets him in time, but there’s a grin on his face when that time comes, a grin from the pride of knowing that he never was seen on no horse that was against the principle of a cowboy to ride.
 
 ===Chinese===
-牛仔们自会把小马养得肥肥的、舒舒坦坦的，而有些马偏守不住规矩，还想把骑他的人的虎牙都颠松。不过牛仔要的就是这个——胯下是一匹精神头十足的倔马，总比一匹腿脚乏透了的温吞老驛马更叫他面上有光。这一切早晚要讨到他头上的；可等到那一天，他脸上还挂着笑呢——那是打骄傲里挂出来的笑：他知道自己从没让人瞧见骑过哪匹违背牛仔骑乘道义的马。
+牛仔们自会把小马养得肥肥的、舒舒坦坦的，而有些马偏守不住规矩，还想把骑他的人的虎牙都颠松。不过牛仔要的就是这个——胯下是一匹精神头十足的倔马，总比一匹腿脚乏透了的温吞老驽马更叫他面上有光。这一切早晚要讨到他头上的；可等到那一天，他脸上还挂着笑呢——那是打骄傲里挂出来的笑：他知道自己从没让人瞧见骑过哪匹违背牛仔骑乘道义的马。
 
 ===Original===
 Like with Clint, horses was the life of him. He loved ’em for all he was worth and the greatest pleasure in the world for him was in just being with a corral full of ’em, handling ’em and feeling of their hides. The satisfaction he’d get out of seeing some four year old colt learn the things he’d teach meant a heap more to him than the wages he drawed for that work; and there was times as he’d be breaking some right brainy gelding and watch the horse pick up fast on the eddication he’d give him, when he’d feel real attached to the pony. He’d hate to give him up when the time came for all half broke horses to be turned over to the roundup wagons and where more teaching in the handling of the critter begin.
@@ -148,7 +148,7 @@ Clint had just about got to one of them ears when Smoky rubbed his nose along th
 Finally he did reach the bump and rubbed around there a spell. Smoky struck once, Clint dodged the front hoof and kept a rubbing. He rubbed past the left ear and down his neck till the withers was reached, the mane was worked on and all the knots in it untangled. The little horse quivered and flinched every once in a while but the rubbing process went on till Smoky begin showing symptoms that he could stand it all easy enough.
 
 ===Chinese===
-他到底够着了那块疙瘩，围着揉了好一阵。烟儿炮了一蹄子，克林特闪过那只前蹄，手底下没停。他揉过左耳，顺着脖颈往下，一直揉到耆甲，又拾掇起鬃毛，把里头的结一个个解开了。小马时不时打个哆嗦、缩一下，可揉搓的工序照旧进行，直到烟儿渐渐露出苗头：这一切他满受得住，受得挺自在。
+他到底够着了那块疙瘩，围着揉了好一阵。烟儿炮了一蹄子，克林特闪过那只前蹄，手底下没停。他揉过左耳，顺着脖颈往下，一直揉到鬐甲，又拾掇起鬃毛，把里头的结一个个解开了。小马时不时打个哆嗦、缩一下，可揉搓的工序照旧进行，直到烟儿渐渐露出苗头：这一切他满受得住，受得挺自在。
 
 ===Original===
 In the meantime Clint talked to him like he’d never took time to talk to another horse before, and if Smoky could of understood he’d knowed by that talk just what was ahead for him; but Smoky wasn’t thinking on what was ahead﻿—the present had him worried enough as it was, and he was kept busy watching every move that human was making.
@@ -172,7 +172,7 @@ He was learning to stand that well enough too, but the movements of that hand ha
 “I’m sure making a lot of fuss over you,” says Clint as he rubs on past the withers and along his back a ways. “If you was just an ordinary bronc you’d be missing most of this attention and you’d be finding yourself in the corral with me on top of you by tomorrow, and turned in the ‘Remuda’ by another month, but I got a scheme up on account of me liking you the way I do: I’m going to take my time and make you my private top horse and when that’s done I’ll have every cowboy in the country jealous of me for having such a horse as you’re going to turn out to be.”
 
 ===Chinese===
-「我可真是把你当宝贝伺候，」克林特一边说，一边揉过耆甲，顺着脊背往上摩挲了一截。「你要只是匹寻常野马，这份优待多半就轮不上，明儿你就得在畜栏里驮着我了，再过一个月，就编进『雷穆达』（Remuda）里去喽。可我喜欢你这副品相，心里盘算着一件事：我要不紧不慢来，把你调教成我私人的头号坐骑；等功成那天，你出落成的那等好马，得叫这一带每个牛仔都眼红我。」
+「我可真是把你当宝贝伺候，」克林特一边说，一边揉过鬐甲，顺着脊背往上摩挲了一截。「你要只是匹寻常野马，这份优待多半就轮不上，明儿你就得在畜栏里驮着我了，再过一个月，就编进『雷穆达』（Remuda）里去喽。可我喜欢你这副品相，心里盘算着一件事：我要不紧不慢来，把你调教成我私人的头号坐骑；等功成那天，你出落成的那等好马，得叫这一带每个牛仔都眼红我。」
 
 ===Original===
 With Clint’s scheming that way there was a good chance of him winning out, and gradually, steady, the eddication of Smoky started in. That cowboy called on for all he knowed in the profession of horse breaking and used it all with a lot of time to shape out Smoky the way he wanted him. No company time was used on the horse on account Clint felt it wouldn’t been doing the square thing, “cause” as he says “it’ll be bad enough if I have to steal him.”﻿—Of course Clint wouldn’t steal that horse or no other one, but he felt like he’d sure do something out of the ordinary rather than let Smoky go to any other rider.
@@ -203,9 +203,6 @@ Smoky did watch and see and learn, and then one evening Clint untied the long pi
 
 ===Chinese===
 烟儿果然看、果然见、果然学。后来有一天傍晚，克林特把长拴马绳从木桩上解下来，牵着他往畜栏走；小马这时已驯得肯让人牵了，跟得挺顺当。牛仔领他穿过那道大木杆门时，他心里咚咚直跳，猜不透等着自己的是什么。他蹄子抬得高高的、落得细细的，两只眼睛把一切看着可疑的东西都收进去——栏边搭着的一件雨披（slicker）骇得他打响鼻、直往后挣。克林特对他絮叨着，一路又领他穿过另一道门，进了另一座小些的圆栏。圆栏正中竖着一根粗大的拴马桩（snubbing post），桩边搭着一大块油亮的棕色皮子——那是克林特的鞍子。
-
----
-
 ===Original===
 “Well now, little horse, the performance is about to begin, you’re going to get your first smell of saddle leather.” Clint had turned as he spoke and begin rubbing on Smoky’s forehead. For once since Smoky had been caught his attention wasn’t on the cowboy. That hunk of leather was drawing all his interest; and ears pointed straight at it, eyes a shining, he snorted his suspicions and dislike for the looks of the contraption that was laying there, waiting it seemed like to jump at him and eat him alive.
 
@@ -331,9 +328,6 @@ Smoky waited, but it wasn’t thru the talk the cowboy had handed him that he di
 
 ===Chinese===
 烟儿果然等了，可他等，并不是听了牛仔递过来的那一番话；是他记得头一天被拴在栏外木桩上时，那条绳子把他掀翻的那一下；他实在不想再那么挨一回「摔打」。
-
----
-
 ===Original===
 There’s folks that’s read some on how horses are broke on the range, and from that reading they get the idea that the cowboy breaks the horses’ spirit, that it’s the only way a wild horse can be tamed. What I’ve got to say on the subject if that’s what’s believed, is that either them folks read something that’s mighty wrong, or else they got the wrong impression and misunderstood what they read; and breaking a horse the way he’s broke on the range is about the same on the animal as schooling is to the human youngster. The spirit of the wild horse is the same after years of riding as it was before he ever felt a rope, and there’s no human in the world wants to perserve that spirit in the horse like the cowboy does;﻿—he’s the one what knows better than anybody else that a horse with a broken spirit is no horse at all.
 

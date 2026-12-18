@@ -1,4 +1,4 @@
-## XI The Woman and the Serpent / 十一 妇人与长蛇
+## XI The Woman and the Serpent / 第十一章 妇人与长蛇
 ===Original===
 
 I walked thoughtfully back, because, after rendering that unimportant service to Marcos, I began to experience sundry qualms of conscience and inward questionings concerning the strict morality of the whole proceeding. Allowing that I had done something very kind, charitable, and altogether praiseworthy in getting the poor fellow’s unfortunate feet out of the stocks, did all that justify the cajolery I had practised to attain my object? Or, to put it briefly in the old familiar way: Does the end sanctify the means? Assuredly it does in some cases, very easy to be imagined. Let us suppose that I have a beloved friend, an ailing person of a nervous, delicate organisation, who has taken it into his poor cracked brains that he is going to expire at the stroke of twelve on a given night. Without consulting the authorities on ethical questions, I should, in such a case, flit about his room secretly manipulating his timepieces, till I had advanced them a whole hour, and then, just before the stroke of midnight, triumphantly produce my watch and inform him that death had failed to keep the appointment. Such an acted lie as that would weigh nothing on the conscience of any man. The fact of the matter is, the circumstances must always be considered and every case judged on its own particular merits. Now, this affair of getting the key was not one for me to judge, since I had been a chief actor in it, but rather for some acute and learned casuist. I therefore made a mental note of it, with the intention of putting it impartially before the first person of that description I should meet. Having thus disposed of a troublesome matter, I felt greatly relieved in mind, and turned into the kitchen once more. I had scarcely sat down, however, before I round that one disagreeable consequence of my performance﻿—the fat señora’s claim on my undying devotion and gratitude﻿—had yet to be faced. She greeted my entrance with an effusive smile; and the sweetest smiles of some people one meets are less endurable than their black looks. In self-defence I assumed as drowsy and vacant an expression as I could summon on the instant to a countenance by nature almost too ingenuous.
@@ -34,20 +34,17 @@ The wretched little Juez, when I spoke to him, put me off with a number of vague
 When he rode away he left me sitting on the gate, feeling very much disgusted, and almost wishing that, like Marcos Marcó, I had run away during the night. Never had I taken so sudden and violent a dislike to anything as I then and there did to that estancia, where I was an honoured, albeit a compulsory guest. The hot, brilliant morning sunshone down on the discoloured thatch and mud-plastered walls of the sordid-looking building, while all about wherever I cast my eyes they rested on weeds, old bones, broken bottles, and other rubbish﻿—eloquent witnesses of the dirty, idle, thriftless character of the inmates. Meanwhile my sweet, angelic child-wife, with her violet eyes dim with tears, was waiting for me far away in Montevideo, wondering at my long absence, and even now perhaps shading her face with her lily hand and looking out on the white dusty road watching for my arrival!
 
 ===Chinese===
-
 “出了这档子祸事，我心头实乃怒不可遏。”
 
-“你莫非真以为我会在意他逃去何方不成？”她噗嗤失笑道，“为了我的心肝宝贝，倘若我有这通天彻地的权柄，我恨不得把这整个东岸区（Banda）所有大牢的铁门统统敞开呢！”
+“你以为我在乎他逃跑吗？”她咯咯笑道，“为了你，好朋友，我要是有那份权柄，巴不得把东岸区所有监狱的大门统统敞开呢。”
 
-“啊，夫人这般谬赞委实令在下受宠若惊！然而我如今必须立刻向法官大人亲自陈情，坦承是因我的过失才导致了犯人的脱逃。”
+“啊，您真会恭维！不过我现在得去找您丈夫，听听他打算怎么处置这个压根没打算逃跑的囚犯。”
 
-“你若胆敢这般胡来，那便休怪奴家无情了！”她闻言勃然大怒，厉声恐吓道，“费尔南多早已骑着快马去往大营，天晓得何时方能还家；而你眼下乃是奴家的囚徒，由我全权看管。先生，你休想走出这道大门半步，即便跨出门槛，老娘麾下的牛仔也非得把你捆成粽子扔回草料棚不可！”
+借着这个由头，我从她身边脱了身。
 
-说罢，这位夫人气鼓鼓地一甩罗裙，迈着沉重如地动山摇的步履扬长而去。我走出屋外，倚在大门栏杆上，望着远方空旷坦荡的平原，心中不由得泛起一阵凄楚与悲愤。我究竟造了何等孽障，竟教我落入这样一个肥硕女巨魔的魔爪之中！那干瘦刻薄的法官至少尚能以律法与规矩为辞，而这个女人却全然凭着一腔荒唐肉麻的欲念行事。正当我在栅栏上晃荡着双腿、无所适从之际，只见那位夫人换了一身花枝招展的锦绣衣裙款款踱出大宅，面带春风地朝我直奔而来。
+当我找到那个可怜的小法官说话时，他用一大堆空洞含糊的官话敷衍我，满嘴都是什么自己责任重大、职能特殊、共和国局势未稳——仿佛这国家曾经或将来有过半点安稳的时候似的！随后他翻身上马，径直骑往拉斯奎瓦斯，把我独自留给了那个可怕的女人；我由衷相信，他这么做不过是在执行妻子的密令。临走前他给我的唯一宽慰，是答应当天会就我的事给本区司令官（Commandante）捎去一封公函，结果多半是把我移交给那位长官发落。在此期间，他客气地请我把这所宅子和里面的一切都当成自家之物随意使用。这个被蒙在鼓里的可怜小老头自然无意把他的胖妻子往我怀里推；但我毫不怀疑，这些殷勤客套话正是她暗中授意的，兴许她还告诉他，善待这位“英国百万富翁”绝不会吃亏。
 
-“心肝宝贝，”她娇滴滴地唤道，“何必整日里这般闷闷不乐？今日阳光明媚，微风和煦，不如陪奴家去溪谷草甸（*cañada*）散散步、采采野花如何？”
-
-为了免受更深重的肉麻纠缠，我只得硬着头皮从栏杆上跳下，默默跟随着她那庞大如山的尊躯朝草甸缓步踱去。
+他骑马离去后，留下我坐在院门栅栏上，满心厌恶，几乎巴不得昨夜自己也像马科斯·马科那样逃之夭夭。我平生从未像那一刻一样，如此骤然且强烈地厌恶过任何事物——那座我身为贵客实则囚徒的破败庄园。炽烈刺眼的晨光照在脏污褪色的茅草屋顶和泥灰墙面上，举目四望，入眼尽是杂草、旧骨头、碎酒瓶和其他垃圾——无一不雄辩地昭示着这户人家的肮脏、懒惰与败家。与此同时，我那温柔如天使的小妻子，正远在蒙得维的亚泪眼婆娑地盼着我，诧异我何以久出未归，此刻兴许正举起纤手遮在眉前，凝望着尘土飞扬的白色大路，守望我的归来！
 
 ===Original===
 
@@ -61,14 +58,21 @@ I said I would gladly do so, and thanked her for the permission; then she immedi
 Her fright had been caused by a pretty little snake, about eighteen inches long, which she had seen gliding away at her feet. And no wonder it glided away from her with all the speed it was capable of, for how gigantic and deformed a monster that fat woman must have seemed to it!
 
 ===Chinese===
+我被迫在此枯坐，无所事事地在栅栏门上晃荡着双腿，全因那个可恶的肥女人一时兴起硬要把我留在身边！我气得发狂，猛地从栅栏上一跃而下，脱口爆出一句绝不宜入体面人耳的粗话，吓得我的女房东也跟着一跳、发出一声尖叫——原来她（真该死！）正巧站在我身后。
 
-我被迫在此枯坐，无所事事地在栅栏门上晃荡着双腿，全因那个该死的肥女人不知发了哪门子疯、硬要把我强留在她裙裾边上！心头的义愤直逼得我发狂，我猝然从栅栏上一跃而下，口中爆发出了一句绝非体面人耳根所能容受的恶毒诅咒。随后，我信步穿过草滩，朝着大宅后方一条被青草覆盖的浅洼溪谷踱去。溪谷两岸盛开着成片野花，芳香四溢；然而在我满腔的郁愤之中，天地间最娇艳的繁花也引不起我半点兴致。
+“圣徒保佑！”她定下神来笑道，“什么事让你吓了我这么一大跳？”
 
-不多时，一阵沉重粗浊的喘息声自后方幽幽袭来，我心头猛然一紧，自知大难临头。果不其然，那位胖夫人正气喘吁吁地拖着她那庞大如山的尊躯一路小跑追赶而至，脸上堆满了令人肉麻作呕的甜腻笑靥。
+我为自己方才出言不逊致了歉，随后说道：“夫人，我是个精力充沛的年轻人，习惯每天大量活动，眼下像只泥岸上的乌龟似的枯坐在这儿晒太阳，实在憋得发慌。”
 
-“啊，淘气鬼，”她娇嗔地埋怨道，“走得这般飞快，也不知等等人家！你瞧我特意为你采来的这些花儿——”
+“那您何不去散散步呢？”她关切地说。
 
-正当她扬起肥手向我展示手中采撷的雏菊之际，异变骤生！在她前方的乱草丛中，猝然盘踞着一条约莫三英尺长的小花蛇；这可怜的小生灵原本正趴在温热的泥地上安享夏日的暖阳，冷不丁见一座肉山如泰山压顶般轰然碾压而至，惊骇之下，它以周身所能爆发出的全部力气，疯狂在乱草中扭动逃窜——试想在那小长虫的眼里，眼前这位如移动肉丘般的巨硕妇人，该是何等畸形可怖的遮天妖孽啊！
+我答道求之不得，并谢过她的准许；不料她立刻提出要陪我同去。我颇不怜香惜玉地推辞说我步子快，又提醒她日头太毒，心里还恨不得补上一句她实在太胖。她却答道不要紧，像我这样懂礼数的人自然懂得迁就同伴的步速。实在甩不掉她，我只得闷闷不乐地动身散步，这位体态臃肿的夫人则大汗淋漓、毫不动摇地紧跟在我身旁迈步前行。小路领着我们走下了一片小小的溪谷草甸（*cañada*），那里地面湿润，长满各色秀美的野花和羽毛般的柔草，离开庄园大宅周围焦黄干裂的泥地来到此处，令人倍感神清气爽。
+
+“你似乎很爱花呀，”同伴说道，“让我帮你一起采吧。花束扎好了，你打算送给谁呢？”
+
+“夫人，”我被她琐碎的絮叨烦透了，“我要把它送给——”我差点就脱口说出“送给魔鬼”，就在这时，她发出一声刺耳的尖叫，猛地打断了我嘴边这句无礼的话。
+
+把她吓成这样的，是一条约莫十八英寸长的漂亮小蛇，她瞧见它正从自己脚边滑走。难怪它使出浑身解数飞快逃窜——在这小生灵眼里，那位肥硕的妇人该是多么庞大畸形的怪物啊！
 
 ===Original===
 

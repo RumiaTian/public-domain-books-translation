@@ -82,7 +82,7 @@ An hour afterward he was sitting in Col. Zane’s comfortable cabin, where all w
 「你真要走，就叫萨姆卸套之前再拉一车草料下来。」
 上校随手带上房门，他的妻子便对他说：「埃布，你这些弟弟真叫我没法忍耐。一个模子出来的，永远闲不住。不是印第安人的事，就是别的花样。这种天气还要沿河往上游去，亏他们想得出。乔纳森自己不惜命，也该心疼心疼马。」
 「亲爱的，遇见你以前，我跟杰克一样野、一样不安分。」上校说。「你别不信，一个家，加上一个俊俏的小媳妇，对什么样的男人都有妙用。我这几个弟弟，就是没什么能拴住他们的心。」
-「也许吧。我看乔纳森这辈子不会成家。西拉斯倒兴许；他跟玛丽·贝内特相好了这么久，也该成了。你们赞恩家，就你一个人降服了那股闯荡的劲头，不再整天钻林子找东西打了。你家那小子诺亚，长大了准又是一个赞恩。他跟移民村里所有的孩子都打过架，我怎么管也管不过来。他倒不是欺负人的孩子，我从没见他干过什么下作残忍的事，纯粹就是爱打架。」
+「也许吧。我看乔纳森这辈子不会成家。赛拉斯倒兴许；他跟玛丽·贝内特相好了这么久，也该成了。你们赞恩家，就你一个人降服了那股闯荡的劲头，不再整天钻林子找东西打了。你家那小子诺亚，长大了准又是一个赞恩。他跟移民村里所有的孩子都打过架，我怎么管也管不过来。他倒不是欺负人的孩子，我从没见他干过什么下作残忍的事，纯粹就是爱打架。」
 「哈哈！这毛病我怕你是治不了喽。」上校答道。「要说这全是赞恩家传的，那可是天大的笑话。麦卡洛克家又怎么说？你父亲、还有麦卡洛克少校和约翰·麦卡洛克，哪一个不是好斗的种？在咱们这边疆上，这倒是孩子顶好的品性，往后他全用得上。别为他操心。贝蒂呢？」
 「我叫她带孩子们坐雪橇出去兜风。贝蒂该活动活动。她太爱闷在屋里，近来脸色都白了。」
 「什么！贝蒂气色不好！她长这么大没生过一天病。我可没瞧出她有什么两样。」
@@ -117,8 +117,7 @@ Col. Zane looked closely at his sister. Her cheeks were glowing with health; her
 「哎，爸爸。我用一个大雪球正砸中山姆的脑袋，我还把贝蒂赶得逃进屋里，我一个人从山上滑下来了。山姆害怕。」诺亚对父亲说。
 「诺亚，萨米要是看得出滑下山坡危险，那他比你勇敢。你们俩快到安妮那儿去，把这些湿衣裳换下来。」
 「我也得去换身干衣服。」贝蒂说。「都快冻僵了。天越来越冷。我看见杰克进来了。他要去皮特堡吗？」
-「不去了。他决定等天气转好。今天下午我在堡里驻军那儿碰见米勒先生，他想请你今晚去坐雪橇。沃特金斯家那边有个舞会，年轻人都去。路是不近，不过我想包管安全。西拉斯和韦策尔也去。穿暖和些，跟他们一块儿去。老沃特金斯婆婆你还没见过呢。」
-「我很乐意去。」贝蒂说。
+「不去了。他决定等天气转好。今天下午我在堡里驻军那儿碰见米勒先生，他想请你今晚去坐雪橇。
 
 ===Original===
 
@@ -131,7 +130,8 @@ Many weeks had passed since that last night that Betty and Alfred Clarke had bee
 In due time Col. Zane’s men returned and Betty learned from Jonathan that Alfred had left them at Ft. Pitt, saying he was going south to his old home. At first she had expected some word from Alfred, a letter, or if not that, surely an apology for his conduct on that last evening they had been together. But Jonathan brought her no word, and after hoping against hope and wearing away the long days looking for a letter that never came, she ceased to hope and plunged into despair.
 
 ===Chinese===
-
+沃特金斯家那边有个舞会，年轻人都去。路是不近，不过我想包管安全。赛拉斯和韦策尔也去。穿暖和些，跟他们一块儿去。老沃特金斯婆婆你还没见过呢。」
+「我很乐意去。」贝蒂说。
 贝蒂的房间虽说只是拓荒者木屋里的一间，却布置得十分温馨。房里有两扇窗，大的一扇开在临河那面墙上。墙壁抹得光光溜溜，糊着白桦树皮，挂着几幅画和几件印第安饰物。地板上铺一条色泽鲜亮的土织地毯。墙角立着一只小书柜。其余家具是两把椅子、一张小桌、一个带镜子的五斗橱和一口大衣柜。贝蒂从费城带来的那些裙子就收在最后这件家具里，全村的姑娘没有一个不惊叹的。
 「埃布为什么那样盯着我看呢？」贝蒂一面趿上她的小鹿皮鞋，一面寻思。「往常他可不愿意我离堡这么远；这会儿倒好像巴望我今晚去舞会上乐一乐。不知道贝西跟他说了些什么。」
 贝蒂往小石炉里将熄的火上添了几块柴，坐下来想心事。凡是有见不得人的秘密的人，都免不了疑神疑鬼，贝蒂也是这样，生怕连墙壁都猜得出她的心事。一个念头闪电般掠过：哥哥嫂子怕是起了疑，方才正议论她呢，说不定还在可怜她。接着又生出一种恐惧：既然在上校太太面前露了形迹，说不定在旁人面前也露过。想到这很可能是实情，想到姑娘们此刻说不定正议论她、笑话她，她羞愤交加，无地自容。
@@ -178,7 +178,7 @@ At length Betty subdued her excitement, and when she went down to supper a few m
 「少校告诉我，米勒在皮特堡名声不好，还说格蒂没当叛徒那会儿，他是西蒙·格蒂的朋友。」
 「哼！我得跟萨姆说一声。至于认识格蒂，这有什么了不得。女人们好像都把西蒙当成魔鬼头子。格蒂家这几个，我认识多少年了。西蒙投靠印第安人之前并不坏。把格蒂这个姓弄得声名狼藉的那些事，多半是他弟弟詹姆斯干的。」
 「我不喜欢米勒。」赞恩太太迟疑着说下去。「我得承认，我这厌恶说不出个道理。他和气，讨人喜欢，这都不假，可这份和气背后藏着股狠劲儿。这个人心里揣着事。」
-「要是他真像你想的那样爱上了贝蒂，那他心里的事可就够多的了，这我敢打包票。」上校说。「贝蒂生性爱卖弄风情。她既然挺喜欢过克拉克一场，这也算得了个教训。」
+「要是他真像你想的那样爱上了贝蒂，那他心里的事可就够多的了，这我敢打包票。」上校说。「贝蒂生性爱卖弄风情。
 
 ===Original===
 
@@ -193,7 +193,7 @@ The Colonel bundled her in a buffalo robe in a corner of the foremost sled. At h
 The long whips cracked, the bells jingled, the impatient horses plunged forward and away they went over the glistening snow. The night was clear and cold; countless stars blinked in the black vault overhead; the pale moon cast its wintry light down on a white and frozen world. As the runners glided swiftly and smoothly onward showers of dry snow like fine powder flew from under the horses’ hoofs and soon whitened the black-robed figures in the sleds. The way led down the hill past the Fort, over the creek bridge and along the road that skirted the Black Forest. The ride was long; it led up and down hills, and through a lengthy stretch of gloomy forest. Sometimes the drivers walked the horses up a steep climb and again raced them along a level bottom. Making a turn in the road they saw a bright light in the distance which marked their destination. In five minutes the horses dashed into a wide clearing. An immense log fire burned in front of a two-story structure. Streams of light poured from the small windows; the squeaking of fiddles, the shuffling of many feet, and gay laughter came through the open door.
 
 ===Chinese===
-
+她既然挺喜欢过克拉克一场，这也算得了个教训。」
 「真盼着她早成家早安顿。贝蒂在费城那会儿追求的人多，倒也没什么大碍；可在这边疆上，万万使不得。这些男人容不下这个。贝蒂再这样卖弄风情，是要出乱子的。」
 「嗐，贝西，她还不过是个孩子。你要她怎么样？头一个开口的就嫁给他？」
 「大爬犁来了。」雪橇铃铛的叮当声打破了寂静，赞恩太太说道。
@@ -311,7 +311,7 @@ They were quite alone in the room. As Betty finished speaking and started for th
 「我要叫你爱上我，我的骄傲的美人儿。迟早你是我的，用这样那样的法子都一样。」
 「放开我。你敢碰我！」贝蒂喊道，热血涌上脸。她抡起空着的那只手，狠狠抽了他一记耳光，拼尽全力想挣脱；可在他铁钳般的手里，她无能为力。他把她拽得更近了。
 「这一巴掌，豁出命来我也要亲你一下。」他哑着嗓子咕哝。
-「啊，你这懦夫！你这恶棍！放开我，不然我要喊了。」
+「啊，你这懦夫！你这恶棍！
 
 ===Original===
 
@@ -323,12 +323,12 @@ When Betty found that she could not hold Wetzel’s arm she threw her arms round
 “Oh, how dreadful!” cried Betty, dropping upon a bench with a sob of relief. “I am glad you came when you did even though you frightened me more than he did. Promise me that you will not do Miller any further harm. If you had fought it would all have been on my account; one or both of you might have been killed. Don’t look at me so. I do not care for him. I never did. Now that I know him I despise him. He lost his senses and tried to kiss me.
 
 ===Chinese===
-
+放开我，不然我要喊了。」
 她正张口要呼救，忽见一条黑影跨过门槛。她认出那高大的身形是韦策尔。猎人在门口静立了一瞬，随即快如闪电般扑上前去。他一条胳膊只那么一撑，米勒便向后翻过长凳，轰隆一声摔在地板上。米勒好容易才爬起来，一只手扶着脑袋。
-「卢，别拔刀。」贝蒂看见韦策尔的手伸进猎衫，急得喊出声。米勒起身时，她已抢身挡在猎人跟前。两只小手死死拽住猎人粗壮的胳膊，可怎么也拽不住。韦策尔的手滑向了腰带。
-「看在上帝份上，卢，别杀他。」贝蒂哀求道，惊恐地望着猎人那双寒光闪闪的眼睛。「你惩罚他够重的了。他不过是想亲我。我自己也有不是。把刀收起来。别见血。看在我的份上，卢，看在我的份上！」
+「刘，别拔刀。」贝蒂看见韦策尔的手伸进猎衫，急得喊出声。米勒起身时，她已抢身挡在猎人跟前。两只小手死死拽住猎人粗壮的胳膊，可怎么也拽不住。韦策尔的手滑向了腰带。
+「看在上帝份上，刘，别杀他。」贝蒂哀求道，惊恐地望着猎人那双寒光闪闪的眼睛。「你惩罚他够重的了。他不过是想亲我。我自己也有不是。把刀收起来。别见血。看在我的份上，刘，看在我的份上！」
 贝蒂见拉不住韦策尔的胳膊，便搂住他的脖子，用她少女的全部力气吊住他。毫无疑问，她这一搂避免了一场惨祸。倘若米勒当时想拔家伙，那本是个下手的好机会。他是出了名的出手快，从前多次争斗也证明他并非懦夫。可他没有攻击韦策尔的意思。显然，他用眼睛估量着到门口的距离。韦策尔不是寻常人。且不说他惊人的膂力和身手，这个印第安人猎手身上有种叫所有人胆寒的东西。在那双眼睛的逼视下，米勒退缩了。他知道，在他一生的亡命生涯里，从没有一刻像此刻这样贴近死亡。隔在他与黄泉之间的，只有这个纤弱姑娘的一双细臂。猎人朝门口微微一挥手，他便转身出去了。
-「啊，吓死人了！」贝蒂一屁股坐在长凳上，如释重负地抽泣了一声。「亏得你来得及时，尽管你比他吓人多了。答应我，别再跟米勒过不去。你们真要动起手来，全是为了我；你们两个，说不定哪个就没命了。别那样看我。我不喜欢他。从来就不喜欢。如今我看清了他，我鄙视他。他一时昏了头，想亲我。我恨不得亲手杀了他。」
+「啊，吓死人了！」贝蒂一屁股坐在长凳上，如释重负地抽泣了一声。「亏得你来得及时，尽管你比他吓人多了。答应我，别再跟米勒过不去。你们真要动起手来，全是为了我；你们两个，说不定哪个就没命了。别那样看我。我不喜欢他。从来就不喜欢。如今我看清了他，我鄙视他。他一时昏了头，想亲我。
 
 ===Original===
 
@@ -347,11 +347,11 @@ Lewis smiled as she turned round for his benefit. Her hair was a little awry and
 “First teach the boys to plow and the girls to make Johnny cake. How much you favor your brother Isaac. He used to come and see me often. So must you in summertime. Poor lad, I suppose he is dead by this time. I have seen so many brave and good lads go. There now, I did not mean to make you sad,” and the old lady patted Betty’s hand and sighed.
 
 ===Chinese===
-
+我恨不得亲手杀了他。」
 韦策尔没有作声。贝蒂方才说得激动，一直把他的手攥在自己两只手里。
-「我知道，要你咽下我这口气受的辱，有多难。」她恳切地接着说。「可我求你了。你是我最好的朋友，跟亲哥哥差不多。我答应你，往后他要是再对我说一句不三不四的话，我一定告诉你。」
+「我知道，要你咽下对我这番冒犯，有多难。」她恳切地接着说。「可我求你了。你是我最好的朋友，跟亲哥哥差不多。我答应你，往后他要是再对我说一句不三不四的话，我一定告诉你。」
 「既然你这么拦着，我看就放他一马吧。」
-「可你要记住，卢，他记仇，你得时时防着他。」贝蒂想起米勒眼里恶毒的凶光，郑重地说。
+「可你要记住，刘，他记仇，你得时时防着他。」贝蒂想起米勒眼里恶毒的凶光，郑重地说。
 「他那种危险，就像藏在草里的蝮蛇。」
 「我这模样还行吗？头发乱不乱？——神色慌不慌？——没什么吧？」贝蒂问。
 贝蒂转过身来让他打量，刘易斯微微一笑。她的头发有点散乱，领口的蕾丝也扯歪了。脸颊上天然的红晕还没完全回来。他的目光扫过她娇小的身影，眼里带着一种神情——贝蒂若是瞧见了，往后许多天都要琢磨不透。随后他安慰她说她好看得很，便领着她回到舞厅。
@@ -375,13 +375,13 @@ Ample justice was done to the turkey, the venison, and the bear meat. Grandmothe
 ===Chinese===
 
 「他常说起你，还说一定要带我来看你。如今他不在了。」贝蒂说。
-「是啊，他不在了，贝蒂。可你这么年轻，不该伤心。等你熬到我这把年纪再说吧。你认识卢·韦策尔多久了？」
-「打我生下来就认识。我还是吃奶的娃娃时，他常抱着我。那当然不记得了，可记忆里再往前追，追到哪里都有卢。啊，他多少回救我脱险！可您问这个做什么？」
-「我看卢·韦策尔把你看得比全世界都重。他闷得像印第安人，可我是老太婆了，男人的心思我读得懂。要是有人能劝他撇下那种四处漂泊的日子，他就是全边疆最好的男人。」
-「啊，我看您弄错了。卢对我没有那个意思。」贝蒂说，老太太这番斩钉截铁的话叫她又惊讶又不安。
+「是啊，他不在了，贝蒂。可你这么年轻，不该伤心。等你熬到我这把年纪再说吧。你认识刘·韦策尔多久了？」
+「打我生下来就认识。我还是吃奶的娃娃时，他常抱着我。那当然不记得了，可记忆里再往前追，追到哪里都有刘。啊，他多少回救我脱险！可您问这个做什么？」
+「我看刘·韦策尔把你看得比全世界都重。他闷得像印第安人，可我是老太婆了，男人的心思我读得懂。要是有人能劝他撇下那种四处漂泊的日子，他就是全边疆最好的男人。」
+「啊，我看您弄错了。刘对我没有那个意思。」贝蒂说，老太太这番斩钉截铁的话叫她又惊讶又不安。
 一声嘹亮的猎号，把众人的目光引向大厅顶头的平台，丹·沃特金斯站在那里。琴师住了手，跳舞的停下脚步，人人都期待地望着。眼前的场面朴素、有力而真挚。少女们眼里的光，就像墙上松果灯盏映出的光一样闪亮，柔和而温暖。这些荒野里无所畏惧的儿子，这些坚毅的拓荒之子，此刻握着舞伴的手，脸上焕发着幸福的光彩，除了眼前这份欢乐把什么都忘了，而明天一早，他们随时准备出去，为家园、为亲人的性命血战到底。
 「各位街坊，」人声静下来后丹开口说，「我压根儿没料到今儿晚上还得爬上这儿讲话，早知道我就躲进林子去了。不过呢，老婆子和苏珊说，天不早了，该吃宵夜了。大蛋糕里藏着一枚金戒指。哪位姑娘吃着了，就留下吧，算苏珊送的礼；哪个小伙子找着了，可以拿它送给他最心爱的姑娘。另外搭上一份彩头——他可以亲苏珊一口。这一条苏珊有点儿意见，说这场戏里没这一出，可我寻思，走运的年轻人自会拿主意。好了，开席吧！」
-火鸡、鹿肉、熊肉，个个吃得酒足饭饱。沃特金斯婆婆远近闻名的苹果派和南瓜派，像变戏法似的转眼一扫而光。各色糕点、甜苹果酒和苹果酱，也同样消失得无影无踪。
+火鸡、鹿肉、熊肉，个个吃得酒足饭饱。沃特金斯婆婆远近闻名的苹果派和南瓜派，像变戏法似的转眼一扫而光。
 
 ===Original===
 
@@ -392,7 +392,7 @@ In winter time the foes most feared by the settlers were the timber wolves. Thou
 Therefore it was not remarkable that the drivers of our party breathed a sigh of relief when the top of the last steep hill had been reached. The girls were quiet, and tired out and cold they pressed close to one another; the men were silent and watchful.
 
 ===Chinese===
-
+各色糕点、甜苹果酒和苹果酱，也同样消失得无影无踪。
 大蛋糕切开分给客人后，韦策尔在自己那份里发现了金戒指。他把戒指送给了贝蒂，又把亲苏珊的特权转让给乔治·雷诺兹，还撂下一句：「乔治，我寻思那亲嘴的一段，还是你来办，苏珊更乐意。」谁都知道，乔治早就火热地追求苏珊，大家也疑心苏珊对他并非无情。话虽如此，苏珊还是抗议这不公平。乔治一副得了平生头等好机会的做派。他在满堂哄笑中追着苏珊满屋子跑，逮住之后，掰开她捂着通红脸蛋的双手，在她脸颊上结结实实亲了一大口。出乎所有人意料、也叫韦策尔好生狼狈的是，苏珊走到他跟前，说他捡了这么个现成便宜，她要罚他——亲他一口。她说到做到。可怜的刘易斯，那张脸活脱脱一幅大惊失色的画。只怕他这辈子还没被人亲过。
 幸福的时光乘风飞逝。宴席散了，道别的话说过了，姑娘们裹进暖和的皮毯——这时天已冷得厉害。不多时，急于踏上漫长归途的马儿绷紧了嚼子。一行人归途上，再没有来时那股热闹劲儿。雪橇还没离开木堡，铃铛就都摘了，挽索和马具也都查过、紧过，那份小心，活像一群预感到危险、不敢有半点大意的汉子。
 冬天里，移民们最怕的仇敌是大灰狼。成千上万头这样的猛兽盘踞在夹着偏僻道路的莽莽林海里，它们灵敏无比的嗅觉，加上迅捷而不倦的追逐，叫夜里的长途赶路成了一桩可怕的事。只要马跑得飞快，狼群的威胁还不算迫在眉睫；可是一时大意，或是一条挽索、一个轮子出了岔子，酿成的惨剧已不止一桩。

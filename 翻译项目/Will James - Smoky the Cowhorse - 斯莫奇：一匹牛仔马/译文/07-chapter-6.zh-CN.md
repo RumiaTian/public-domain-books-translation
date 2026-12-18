@@ -58,7 +58,7 @@ Instinct pointed out only one way for him to act﻿—it was telling him that ne
 His head went down, and a beller came out of him that said much as “I want you”﻿—Up went Smoky’s withers followed by the hump that made the saddle twist like on a pivot, and last came steel muscles like shot out of the earth, and which carried the whole mixed up and crooked conglameration of man and horse up in mid air and seemed like to shake there for a spell before coming down. All seemed heads and tails and made a picture of the kind that was mighty hard to see, and still harder to figger out.
 
 ===Chinese===
-他的头低了下去，嗓子里滚出一声吼，差不多等于说了句「我冲你来啦」——跟着，烟儿的耆甲腾地拔起，背上那个疙瘩又把鞍子拧得像上了轴一般；末了是钢铁般的肌肉，像从地底下崩出来似的，把人马搅作的那一大团歪七扭八的大家伙整个掀上半空，仿佛还在半空里晃了一阵，才落下来。满眼只见马头马尾搅作一处，那画面，瞧着已经够费劲，要想瞧明白，更是难上加难。
+他的头低了下去，嗓子里滚出一声吼，差不多等于说了句「我冲你来啦」——跟着，烟儿的鬐甲腾地拔起，背上那个疙瘩又把鞍子拧得像上了轴一般；末了是钢铁般的肌肉，像从地底下崩出来似的，把人马搅作的那一大团歪七扭八的大家伙整个掀上半空，仿佛还在半空里晃了一阵，才落下来。满眼只见马头马尾搅作一处，那画面，瞧着已经够费劲，要想瞧明白，更是难上加难。
 
 ===Original===
 Saddle strings was a popping like on a whiplash, leather was a squeaking, corrals shook as the hard hitting hoofs of the pony hit the earth, and a dust was stirred that looked like a young cloud. Smoky was scared, mad, and desperate. All the action, strength, and endurance that was in him was brought out to do its best. Not a hair on his hide was laying idle thru the performance﻿—every muscle tightened and loosened in a way to shake the weight on his back and make it pop.
@@ -83,9 +83,6 @@ Clint was still straight up and on top when Smoky’s hard jumps finally dwindle
 
 ===Chinese===
 「干得真漂亮，小马，」克林特说，「像你这样的马里头，要是寻不出这股子精气神，我才要大大地失望呢。」
-
----
-
 ===Original===
 If Smoky had been raised amongst humans like a dog and been with ’em steady that way, he’d of had a hunch or felt what Clint said and meant. But Smoky was a wild horse of the flats and mountains, and even though the sound of Clint’s tone and the feel of his hand soothed him some, he would buck again and again. It was his instinct to fight the human, and he would fight till that human showed he could handle him and proved a friend.
 
@@ -151,9 +148,6 @@ The saddle was set to one side and the cowboy begin rubbing Smoky’s back with 
 
 ===Chinese===
 「我看哪，」他一边咧嘴笑着搓，一边说，「我天生只怕就是要把你惯坏喽。头一回上鞍才刚了，你这便讨起好来了。」
-
----
-
 ===Original===
 Smoky’s picket grounds was moved to a fresh one for that night and where the grass was tall, a plenty and green﻿—but somehow his appetite wasn’t at its best, and when the break of day come there was very little sign (as Clint noticed) that the pony had et at all. He’d just stood in one spot, looked like, and seemed to’ve done tall wondering and figgering instead of feeding. He was ganted up the same as if he’d been rode all that night, and still there was no show of any appetite for the feed that was under and all around him.
 
@@ -297,9 +291,6 @@ Poor Smoky had lost again, but in a way he’d won﻿—he’d won the heart of 
 
 ===Chinese===
 可怜的烟儿又输了一场；可换一头说，他也赢了——他赢下了一个牛仔的心；因为经过这一场斗，那牛仔的心已经向着这小马了。他看出了、读懂了、也佩服上了那属于烟儿的东西：那副会动脑筋的心思，和那股劲头。
-
----
-
 ===Original===
 The idea might be got, on account of Smoky being the steady loser, that his spirit would get jarred and finally break, but if anybody thinking so could of seen that horse the next day that idea would of been scattered considerable. His time on the picket rope had been spent on *more* thinking and figgering, and the way he went after the tall grass showed he meant to be in shape to carry thru whatever the new scheme was.
 
@@ -317,9 +308,6 @@ Smoky had lost out twice in trying to dodge out from under his man, but he was n
 
 ===Chinese===
 烟儿两回想从自己那个人底下溜出去，两回都输了；可要说这事压根办不到，他还远远没服这个理。第三回克林特上马，这小马尥得比哪一回都狠，那牛仔就端坐上头，由着他尥。这样的尥法，克林特抽过*某些*马的鞭子——可他抽他们，是因为叫他们尥蹶子的是天生的浑劲儿。烟儿不一样，他身上到现在没半点坏心眼——这小马笃信，只消叫他摸透了怎么把蹶子尥到十足地道，天底下就再没有谁坐得住他；他只等着有人*拿实据证明*：克林特果真能那样坐定了，扛过他最狠的去处。这一点一坐实，他多半就此罢手了。
-
----
-
 ===Original===
 The first couple of times Smoky was rode and after he’d quit his bucking, there hadn’t been much more to it excepting that Clint would just run him around a bit and turn him a few times till the hump was well down on that pony’s back. Smoky had got to thinking that was all would ever come of being corralled and saddled, and so, he was some surprised, when after the bucking spell was over at that third setting, to see the corral gate opened wide, the cowboy on him again, and heading him for open country.
 

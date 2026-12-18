@@ -12,7 +12,7 @@
 ===Original===
 The man collecting old wore out and crippled horses had come along and led him away. He had a little salt-grass pasture a short distance out of town, and there’s where he took the old horse. He turned him loose amongst a few more old horses, and would keep him there till the time come when some “chicken man” around town would need the carcass of one of the horses to feed to his chickens; then the horse what looked like it had the shortest to live would be killed and hauled away.
 ===Chinese===
-那个收老弱残马的汉子来了，把他牵走了。他在镇外不远有块小小的盐草牧场，老马就被带到了那儿。他把他跟另外几匹老马放在一处散养着，要一直养到镇上哪个「养鸡人（chicken man）」需要一具马尸来喂鸡的时候；到那时，看着最活不成几天的哪匹马，就会被宰掉拉走。
+那个收老弱残马的汉子来了，把他牵走了。他在镇外不远有块小小的盐草牧场，老马就被带到了那儿。他把他跟另外几匹老马放在一处散养着，要一直养到镇上哪个「养鸡人（chicken man）」需要一具马尸来喂鸡的时候；到那时，看着最活不成几天的那匹马，就会被宰掉拉走。
 
 
 
@@ -26,7 +26,7 @@ It didn’t look like the end was very far for the mouse colored horse. All the 
 ===Original===
 But the old pony had no hint of that, and as it was he wasn’t for quitting as yet. His old stiff legs was still able to carry him around some, the doctoring he’d got at the stable had helped him more than what had been hoped, and then getting out in a pasture where he could keep moving around as he wanted to was helping him some more. Besides, his old heart was still strong, quite a bit solid meat was covering his ribs, and with the salt and wire grass to graze on he could still make out and mighty well.
 ===Chinese===
-可这匹老小马对此毫无所觉，眼下的他也还没打算认输。他那两条僵硬的老腿还驮得动他四处走走，在马房里挨的那些调治也比指望的更见效，再者，到了牧场上能由着性子来回活动，又让他好了几分。何况他那颗老心脏还挺结实，肋骨上还盖着不算薄的一层实实在在的肉，有盐草和铁线草（wire grass）可啃，他照样能把日子撑下去，还撑得挺不赖。
+可这匹老小马对此毫无所觉，眼下的他也还没打算认输。他那四条僵硬的老腿还驮得动他四处走走，在马房里挨的那些调治也比指望的更见效，再者，到了牧场上能由着性子来回活动，又让他好了几分。何况他那颗老心脏还挺结实，肋骨上还盖着不算薄的一层实实在在的肉，有盐草和铁线草（wire grass）可啃，他照样能把日子撑下去，还撑得挺不赖。
 
 
 
@@ -68,7 +68,7 @@ Finally the dickering came to an end and seemed like agreeable to both parties. 
 ===Original===
 As true a saddle horse, and once hard to set on, as the mouse colored horse had been, the feel of that harness on his back was as much the same as if a shovel or a hayfork had been handed to a cowpuncher with the idea of his using ’em. The old horse felt it a plain disgrace, and snorted as it was buckled around him to stay; but the black whiskered hombre that buckled it on never seemed to notice or care that the horse had no liking for the collar and all the straps.
 ===Chinese===
-这匹鼠灰色的马曾是一匹地地道道的鞍马，当年何等难以骑服；如今这挽具搭上背的滋味，就跟把一把铁锹或干草叉塞到牧牛人手里、要他拿去使唤一模一样。老马觉得这简直是明摆着的丢人现眼，挽具往他身上扣定的时候他直打响鼻；可那个黑胡子汉子只管一件一件地扣，像是压根儿没瞧见、也不在乎这马有多讨厌脖圈和这一身的皮带子。
+这匹鼠灰色的马曾是一匹地地道道的鞍马，当年何等难以骑服；如今这挽具搭上背的滋味，就跟把一把铁锹或干草叉塞到牛仔手里、要他拿去使唤一模一样。老马觉得这简直是明摆着的丢人现眼，挽具往他身上扣定的时候他直打响鼻；可那个黑胡子汉子只管一件一件地扣，像是压根儿没瞧见、也不在乎这马有多讨厌脖圈和这一身的皮带子。
 
 
 
@@ -154,16 +154,6 @@ As the long days run into weeks and the work in the field and in the town got to
 ===Chinese===
 漫长的日子一天天拖成一个个星期，地里和镇上的活计一齐压到他身上，老小马甚至到了连恨都不会恨的地步；虐待也好，恩慈也好，在他这儿都成了一回事，谁也换不来他多一点儿反应、多一点儿兴致。缰绳一扯他就走，跟没了知觉似的；夜里被牵进厩里，滋味也一样。他把发霉的秸秆吃了，不为别的，就因为它在鼻子底下。他不在乎那味儿了，什么都不在乎了，再也不了。
 
-
-
----
-
-
-
-			
-
-
-
 ===Original===
 Of the odd jobs that Cloudy’s owner would get to do around town and whenever he could get away from his truck and chicken farm, there was one which he looked forward to the most, and which the thought of made him rub his hands together with pleasure. It was that of scattering the posters advertising The Annual Rodeo, and Celebration, that was pulled off in town and every early fall. But that wasn’t all. There was many other things for him to do at that time for which he could charge without anybody ever finding out whether all he’d been paid to do really had been done.
 ===Chinese===
@@ -202,7 +192,7 @@ They’d come to bid on the big herds of cattle that was being crowded acrost th
 ===Original===
 That’s how come that the stockyards of the border towns was filled with cattle and that the hotels along them same towns was filled with cattle buyers. The Casa Grande Hotel was the most filled on account that along with the business of buying cattle, a little pleasure could be got there afterwards. A rodeo was in that town, and night celebrations; and being that them cattle buyers was still as much cowboys as ever, a good bucking contest and the fun afterwards couldn’t be overlooked, not if it could be helped. “Yep, the town was sure lively.”
 ===Chinese===
-所以边境各镇的牲畜围场里挤满了牛，同一条街上的旅馆里也挤满了牛贩子。卡萨格兰德旅馆塞得最满，因为谈完了买牛的生意，过后还能在那儿找点乐子。镇上正开着竞技会，还有夜里的庆典；这些牛贩子骨子里还跟从前一样是牛仔，一场痛快的尥蹶子比赛加上赛后的热闹，只要躲得开，就断没有错过的道理。「可不是，这镇子真是热闹得很。」
+所以边境各镇的牲畜围场里挤满了牛，同一条街上的旅馆里也挤满了牛贩子。卡萨格兰德旅馆塞得最满，因为谈完了买牛的生意，过后还能在那儿找点乐子。镇上正开着竞技会，还有夜里的庆典；这些牛贩子骨子里还跟从前一样是牛仔，一场痛快的尥蹶子比赛加上赛后的热闹，只要腾得出空，就断没有错过的道理。「可不是，这镇子真是热闹得很。」
 
 
 
@@ -323,16 +313,6 @@ Clint often thought of his little place up in the heart of the cow country to th
 ===Chinese===
 克林特常常想起北边牧牛地深处他那一小块地方。他能想象得出自家的牛群在那儿撒开吃草，光板的牛皮上烙着自家的印记。这样的日子他盼了许久，如今终于到手了。再过两天，他就又要动身北上了——这一回，去了就不走了。
 
-
-
----
-
-
-
-			
-
-
-
 ===Original===
 The last day of the rodeo had come, and Clint was to start with his trainload of stock that night. Him and his friend was setting in the lobby of the hotel that evening a talking and wondering when they’d be seeing one another again, when outside and by the telegraph pole, came the same old mouse colored horse and stopped not an inch from where the two men had seen him a couple of days before.
 ===Chinese===
@@ -434,7 +414,7 @@ Clint was kinda proud in hearing that. He’d heard of The Cougar and that pony�
 ===Original===
 “The first that was seen of that horse is when some cowboys found him on the desert, amongst a bunch of wild horses, and packing a saddle. Nobody had ever showed up to claim him, and as that pony had been more than inclined to buck and fight is how come he was sold as a bucking horse﻿—and believe me, old timer,” went on the stable man, a shaking his head, “he was *some* bucking horse.”
 ===Chinese===
-「这马头一回露面，是几个牛仔在沙漠上发现的，混在一群里野马里，背上还驮着副鞍子。从没人出面认领过他；这小马又一心只想尥蹶子、想干架，所以才当尥蹶子马卖了——信我一句，老前辈，」马房老板摇着头接着说，「他可是匹*了不得*的尥蹶子马。」
+「这马头一回露面，是几个牛仔在沙漠上发现的，混在一群野马里，背上还驮着副鞍子。从没人出面认领过他；这小马又一心只想尥蹶子、想干架，所以才当尥蹶子马卖了——信我一句，老前辈，」马房老板摇着头接着说，「他可是匹*了不得*的尥蹶子马。」
 
 
 
@@ -449,16 +429,6 @@ Clint was kinda proud in hearing that. He’d heard of The Cougar and that pony�
 That night, the big engine was hooked on to the trainload of cattle as to per schedule and started puffing its way on to the north. In the last car, the one next to the caboose, and the least crowded, a space had been partitioned off. In that space was a bale of good hay, a barrel of water, and an old mouse colored horse.
 ===Chinese===
 当天夜里，大车头按点挂上了那一整列牛车，喷着汽往北去了。最后一节车皮——紧挨着守车（caboose）、也最不挤的那节——里头，隔出了一块地方。那块地方里，有一捆上好干草，一桶水，还有一匹鼠灰色的老马。
-
-
-
----
-
-
-
-			
-
-
 
 ===Original===
 The winter that came was very different to any the old mouse colored horse had ever put in. The first part of it went by with him like in a trance, not realizing and hardly seeing. His old heart had dwindled down till only a sputtering flame was left, and that threatened to go out with the first hint of any kind of breeze.
@@ -583,16 +553,6 @@ Clint sat on his horse and watched the bunch lope out over a ridge and out of si
 “I wonder if he ever will.”
 ===Chinese===
 「也不知他到底还会不会。」
-
-
-
----
-
-
-
-			
-
-
 
 ===Original===
 With the green grass growing near an inch a day, Clint wasn’t worried much on how old Smoky was making it. He figgered a horse couldn’t die if he wanted to, not on that range at that time of the year; but some day soon he was going to try and locate the old horse and find out for sure how he really was. Then a lot of work came on which kept the cowboy from going out soon as he wanted to, and then one morning, bright and early, as he stepped out to get a bucket of water, the morning sun throwed a shadow on the door; and as he stuck his head out a nicker was heard.

@@ -58,7 +58,7 @@ Vettori sat down by the window and stared into Halsted Street.
 「我待十分钟。」里科说。
 维托里在窗边坐下，凝望哈尔斯特德街。
 「两块五。」奥特罗说。
-「我跟你掷硬币赌它。」托尼说。
+「我跟你转硬币猜单双赌了。」托尼说。
 
 ===Original===
 “No,” said Otero.
@@ -158,7 +158,7 @@ Otero broke in vehemently, surprising them.
 “All right,” said Vettori, “but take it easy. Now, Joe, you got your hands up, but you watch. If nothing happens nobody knows the difference. But if something does happen, you pull the rod and help the boys get out. All right. Here’s the dope. Get what’s in the cash register first. Get that because that’s easy. If things go right, tackle the safe; it’ll probably be open. Another thing: no frisking in the lobby. That’s too dangerous and takes too long. Let the yaps keep their money. All right.”
 ===Chinese===
 维托里换了换咬着的雪茄，手指朝里科横向点了点。
-「那就是你的毛病，里科。大人物（Big Boy）摆不平谋杀。除了谋杀他什么都能摆平。记住。你动铅弹动得太快。台球房那边那家伙要是死了，咱们这会儿一个也别想坐在这儿……」
+「那就是你的毛病，里科。大老板（Big Boy）摆不平谋杀。除了谋杀他什么都能摆平。记住。你动铅弹动得太快。台球房那边那家伙要是死了，咱们这会儿一个也别想坐在这儿……」
 奥特罗激烈地插进来，让他们吃了一惊。
 「可他那是不得不！不得不！里科做的事没有不对的。」
 「行了，」维托里说，「不过悠着点。现在，乔，你双手举起来，可你眼睛盯着。没出事，谁也看不出分别。真出了事，你就拔枪，帮弟兄们脱身。好。听仔细了。先拿收银机里的钱。先拿那个，因为那容易。顺手了再动保险柜；多半开着。还有一条：别在大堂里搜身。那太险，也太费工夫。让那帮土包子留着他们的钱。行了。」
@@ -269,14 +269,23 @@ Rico went over to the window and stood looking out at the electric sign on a lev
  o
 > Dancing
 ===Chinese===
-> 俱乐部 
+> 俱
+
+ 乐
+
+ 部
 
  帕
 
  勒
 
  莫
-> 跳舞
+
+ ·
+
+ 跳
+
+> 舞
 
 ===Original===
 Rico and Joe felt queer alone together. They were silent. Joe took out his gold cigarette case and lit a cigarette. Snow began to fall past the window.

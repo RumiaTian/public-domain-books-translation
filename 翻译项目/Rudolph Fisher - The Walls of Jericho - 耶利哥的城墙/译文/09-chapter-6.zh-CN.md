@@ -232,7 +232,7 @@ After a vacuous pause, Linda said, “Maybe you mean the G.I.A.”
 
 「促进会？那是什么？」
 
-「大众促进会（General Improvement Association）。」
+「大众促进会（General Improvement Association，简称 G.I.A.）。」
 
 「他们是干什么的？」
 
@@ -260,7 +260,7 @@ The simplicity of this response did not satisfy Miss Cramp, who could never have
 
 「看完，一年也就到头了，又该收下一块了。他们就收下一块。」
 
-「他们怎么不把心思用在自家门口的事上呢？」阿加莎小姐要问个明白。「你们这里头可做的事多着呢——一个陌生的、原始的民族，呆在一座伟大的、陌生的都市里。他们怎么不在本地做点事？」
+「他们怎么不把心思用在自家门口的事上呢？」阿加莎小姐要问个明白。「你们这里头可做的事多着呢——一个陌生的、原始的民族，待在一座伟大的、陌生的都市里。他们怎么不在本地做点事？」
 
 「这个，本地没人搞私刑啊。」
 

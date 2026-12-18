@@ -27,7 +27,7 @@ So the Dayling warrior lifted up his voice and said:
 Then sat he down on the turf seat; but there arose a murmur in the assembly as of men eager to hearken; and without more ado came a man out of a company of the Upper-mark, and clomb up to the top of the Speech-Hill, and spoke in a loud voice:
 ===Chinese===
 于是那戴林族武士扬声说道：
-> 马克人的诸族啊，请听我要说的话；
+> 「马克人的诸族啊，请听我要说的话；
  
 
  今日在此聚集的，绝非出于偶然的大会。
@@ -127,7 +127,7 @@ He paused and turned about to look on the mighty assembly, and his ears drank in
 Therewith he made an end, and deeper and longer was the murmur of the host of freemen, amidst which Bork gat him down from the Speech-Hill, his weapons clattering about him, and mingled with the men of his kindred.
 ===Chinese===
 他停了下来，转过身去环顾这盛大的会众，他说完之后那绵长的低语声，都灌进了他的耳朵；待低语平息下去，他又开口了，用的却是韵语：
-> 看哪，我的音讯便是这些！但还有一事也必须讲明：
+> 「看哪，我的音讯便是这些！但还有一事也必须讲明：
  
 
  这些城池里的强横之徒，对马克人了如指掌：
@@ -303,7 +303,7 @@ Then came forth a man of the kin of the Shieldings of the Upper-mark, and clomb 
  He fell and rolled o’er smitten toward the garth and the Fell-folk’s field.
 ===Chinese===
 接着，上部马克希尔丁族（Shieldings）亲族中走出一个汉子，攀上了土丘；他从头到尾都用韵语讲话，因为他是一位有名的歌人：
-> 看哪，我是希尔丁族的人，盖尔蒙德（Geirmund）便是我的名字；
+> 「看哪，我是希尔丁族的人，盖尔蒙德（Geirmund）便是我的名字；
  
 
  半月之前，我离开荒林，走进了群山之中，
@@ -596,7 +596,7 @@ Therewith Geirmund went down clattering from the Hill and stood with his company
 
  而他们是一族剽悍而敏于事的人，是一支脚步飞快的大军。」
 说罢，盖尔蒙德铿铿锵锵走下丘来，站到自己队里。这时环阵另一边又走出一人，攀上丘顶：这是个红头发的汉子，身量颇大，穿一件皮衣，手里执着弓，背上背着箭壶，腰边挂一柄小斧。他说道：
-「我住在中部马克霍斯族（Hrossings）的家族里，如今已被收作族中之人：不过我并非生在这族里；我母亲是库姆里人（Kymry）一族中一个美丽而刚健的女子，怀着我在身的时候，被掳于战阵；我名叫福克斯（Fox），人称红福克斯（Fox the Red）。
+「我住在中部马克霍斯族（Hrossings）的家族里，如今已被收作族中之人：不过我并非生在这族里；我母亲是坎姆里人（Kymry）一族中一个美丽而刚健的女子，怀着我在身的时候，被掳于战阵；我名叫福克斯（Fox），人称红福克斯（Fox the Red）。
 
 ===Original===
 “These Romans have I seen, and have not died: so hearken! for my tale shall be short for what there is in it.
@@ -609,7 +609,7 @@ Therewith Geirmund went down clattering from the Hill and stood with his company
 「许多人知道，我是个密尔克伍德的猎户，林中所有的路径，和穿过密灌的隘口，我比大多数人都要清楚几分。
 「一个月前，我从中部马克徒步出行，穿过上部马克，进了南边的密灌，又穿过密灌，走到荒原地带；我翻过一道山颈，在破晓时分走进一条小谷，谷上还挂着未散的薄雾。谷尽头，我看见一个人躺在花楸树下的草地上酣睡，他的盾和剑挂在他头顶的一根树枝上，他的马绊着腿，在谷中更高处吃草。
 「我搭箭上弦，悄悄向他爬近，可到了近前，看出他是哥特人的子孙。我便不再疑忌，放下弓，站直身子，走到他跟前唤醒他；他跳将起来，很是恼怒。
-「我对他说：『同族的兄弟在无人之地与你相逢，你也动怒么？
+「我对他说：『同族的兄弟在无人之地与你相逢，你也动怒么？』
 
 ===Original===
 “But he reached out for his weapons; but ere he could handle them I ran in on him so that he gat not his sword, and had scant time to smite at me with a knife which he drew from his waist.
@@ -637,7 +637,7 @@ Therewith Geirmund went down clattering from the Hill and stood with his company
 「他说：『我是往罗马人营垒去的信使，去告知通往马克的道路，领他们穿过密灌；后面还有别的向导要来：但要等三日或四日之后。所以在他们到来之前，罗马营垒里不会有人认出你不是我本人。你若有胆，等我死了就剥下我的衣甲穿在身上，从我颈上取下这只戒指，那是我的信物；他们若向你要口令，你便说「*没有止境*」；那便是口令。朝东南行过一道道山谷，让宽盾岭（Broadshield-fell）始终对正你的右手，让你自己的智谋，福克斯啊，引你到罗马人的营垒，再带着你探得的一切音讯回到你的族人那里——因为他们当真要来——来的是很多很多人。给我点水喝。』
 「他又喝了，说道：『携带这信物的人，名叫河畔哥特人（River Goths）的霍斯提尔（Hrosstyr）。这名字在懦夫行里是挂了号的。你要在我头上放一块草皮。让我的死，抵偿我的生。』
 「说罢他向后一仰，死了。我便照他的嘱咐行事，剥下他那身价值六头牛的行头，穿在自己身上；我在那谷中他头上放了草皮，把我的弓和随身物件藏进近旁一丛黑刺李里，然后牵了他的马，骑走了。
-「我日夜兼程，一直骑到罗马人的营垒；我在那里向他们的哨卒自首，他们把我带到他们的公爵面前——那是个阴鸷而严酷的人。他用可怕的声音问：『你的名字？』我说：『河畔哥特人的霍斯提尔。』他问：『何等止境？』我答：『*没有止境*。』『信物！』他说着伸出手来。我把戒指给了他。『正是此人。』他说。
+「我日夜兼程，一直骑到罗马人的营垒；我在那里向他们的哨卒自首，他们把我带到他们的统帅面前——那是个阴鸷而严酷的人。他用可怕的声音问：『你的名字？』我说：『河畔哥特人的霍斯提尔。』他问：『何等止境？』我答：『*没有止境*。』『信物！』他说着伸出手来。我把戒指给了他。『正是此人。』他说。
 
 ===Original===
 “I thought in my heart, ‘thou liest, lord,’ and my heart danced for joy.
@@ -751,7 +751,7 @@ So Thiodolf went up on to the hill, and all men cried out on him for joy, for th
 于是剑丛之中爆发出一声大喊：「我们要西奥多夫（Thiodolf）；沃尔夫族（the Wolfings）的西奥多夫！」
 阿格尼说：「我没有听见别的名字；你们心意一致么？有谁要说反对的话么？若有，此刻便讲出来，免得到了长矛的麦田里，才不肯随众跟进。讲吧，不愿跟随西奥多夫的人！」
 没有人出声反对：于是那戴林族人说：「马克人的战公，你出来吧！从祭坛的角上拿起金环，戴在你的臂上，到这儿上来！」
-于是西奥多夫走到日光之下，从金环安放之处拿起它，戴在了臂上。这便是族人每逢选定统帅时所用的指环：它古老，做工精巧，却不算沉重：它的年代久远得很，以至于人们说，它是矮人锻打的。
+于是西奥多夫走到日光之下，从金环安放之处拿起它，戴在了臂上。这便是族人每逢选定统帅时所用的臂环：它古老，做工精巧，却不算沉重：它的年代久远得很，以至于人们说，它是矮人锻打的。
 西奥多夫走上丘去，众人都朝他欢呼，因为他们深知他战阵上的智谋。许多人见他未戴头盔，都觉得诧异，但他们猜想他必定为此向诸神起过誓，心里便为之欢喜。他们留意到那件矮人锻成的锁子铠，隔着老远也看得出那是何等的一件锻工珍宝，而且他们觉得十有八九，曾有咒歌在它上面唱过，使它挡得住矛尖与剑刃：因为他们知道，西奥多夫是深得诸神宠爱的。
 
 ===Original===

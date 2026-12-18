@@ -24,7 +24,7 @@ There was just sufficient meaning in the latter part of the remark for his cousi
 
 「我一直闹不懂这事，」威尔弗雷德·卡尔打着哈欠接着说，「根本不合我的路数。我自己的花销都凑不齐，更别说两个人的了。兴许我要是阔得像你，或者像克罗伊斯王，看法就不同了。」
 
-这话后半截的分量恰到好处，他的表哥听了，也就没接茬。
+这话后半截的分量恰到好处，他的表哥听了，也就没接茬。他继续望着窗外，慢慢抽着烟。
 
 「既然阔不过克罗伊斯——也阔不过你，」卡尔垂下眼皮觑着他，重新开了腔，「我就自己划着独木舟，顺时光的溪流往下漂；漂到谁家门口，把船往朋友的门柱上一拴，进屋吃他们的饭去。」
 
@@ -202,8 +202,6 @@ The air was fresh and sweet from the park, heavy with the scent of new-mown gras
 
 园林里吹进来的空气又新鲜又甜美，饱含新割的草香。此刻这香气里又掺进一缕雪茄味。他朝外一瞥，见他表弟正缓缓踱过。他起身朝门口走去，随即又像是改了主意，折回窗前，望着那身影慢慢远去，走进月光深处。然后他再度起身。此后很久，屋里空无一人。
 
----
-
 ===Original===
 It was empty when Mrs. Benson came in some time later to say goodnight to her son on her way to bed. She walked slowly round the table, and pausing at the window gazed from it in idle thought, until she saw the figure of her son advancing with rapid strides toward the house. He looked up at the window.
 
@@ -271,7 +269,7 @@ Two people walking slowly round the park in the fragrant stillness of a summer e
 
 「我只知道你顶爱坐在井沿上，」男人慢吞吞地说，「我劝你别坐了。哪天你往后一仰过了头，可就掉进去了。」
 
-「还能顺便结识一下真理呢——不是说，真理就沉在井底么。」奥莉芙轻快地说，「走吧。」
+「还能顺便结识一下真理呢。」奥莉芙轻快地说，「走吧。」
 
 ===Original===
 She ran from him and was lost in the shadow of the pines, the bracken crackling beneath her feet as she ran. Her companion followed slowly, and emerging from the gloom saw her poised daintily on the edge of the well with her feet hidden in the rank grass and nettles which surrounded it. She motioned her companion to take a seat by her side, and smiled softly as she felt a strong arm passed about her waist.
@@ -339,7 +337,7 @@ She caught her breath and tried to laugh.
 ===Chinese===
 「你并不了解他，」对方的话锋尖利起来，「敲诈的勾当他干得出；为了自己占便宜，毁掉朋友的一生，他也干得出。一个二流子，一条恶狗，一个骗子！」
 
-姑娘仰头看他，神情郑重，又带着怯意，一言不发地挽住他的胳膊。两人默默坐着，暮色渐渐深成夜，月光筛过枝叶，在他们四周织起一片银网。
+姑娘仰头看他，神情郑重，又带着怯意，一言不发地挽住他的胳膊。两人默默坐着，暮色渐渐深成夜，月光筛过枝叶，在他们四周织起一片银网。她的头靠在他肩上，直到突然尖叫一声，猛地站起身来。
 
 「那是什么？」她喘不上气似的喊。
 
@@ -391,7 +389,7 @@ He obeyed slowly and took a seat by her side, drawing so hard at his cigar that 
 
 「过来坐下呀，先生，」奥莉芙用她白白的小手拍拍井沿的砖，喊道，「人家还当你嫌弃你的伴儿呢。」
 
-他慢慢依了她，在她身边坐下，雪茄抽得那么凶，每吸一口，火光都在他脸上亮一下。
+他慢慢依了她，在她身边坐下，雪茄抽得那么凶，每吸一口，火光都在他脸上亮一下。他把一条硬如钢铁的胳膊绕到她身后，手按在她那一侧的砖沿上。
 
 她稍稍动了动，他怜爱地问：「冷不冷？」「还行。」她打了个寒战，「这个时节本不该冷的，可井里往上冒一股又冷又潮的气。」
 
@@ -702,7 +700,7 @@ Fully a minute passed, and the men began to exchange uneasy glances. Then a sudd
 
 足足过了一分钟，两人开始不安地互相递眼色。忽然，绳子猛地重重一拽，跟着又是几下轻些的，差点把绳子从他们手里扯脱。
 
-「拉！」乔治大喊，一只脚蹬住井沿，没命地往上拽，「拉！拉！他卡住了！上不来！**拉——呀——**！」
+「拉！」乔治大喊，一只脚蹬住井沿，没命地往上拽，「拉！拉！他卡住了！上不来！**使——劲——拉**！」
 
 ===Original===
 In response to their terrific exertions the rope came slowly in, inch by inch, until at length a violent splashing was heard, and at the same moment a scream of unutterable horror came echoing up the shaft.

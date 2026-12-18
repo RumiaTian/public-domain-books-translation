@@ -178,7 +178,7 @@ Now she drew herself up and stood a little way before the Gate and looked forth 
 ===Chinese===
 众人就这样来到堡门之前，瞧啊！新娘（the Bride）正倚在一根扶壁旁，以并不迟钝的目光，注视着涌来的众人。她此刻又换回了女子装束，即一件浅色火焰色外袍，内衬绿色短袍；但她头上仍戴着一顶镀金盔，腰间仍佩着一口剑，以为她对神所立之誓的标记。在那最后一场战事中，她曾随厅面（Hall-face）一同出征，并在阵前立下男子般的功勋，奋勇厮杀，却未曾负伤，待到换防之时便回了堡镇。
 
-此时她挺身站定，在堡门前不远之处，望着那群人；待她目光看见那些逃奴杂在堡谷（Burgdale）的持械汉子之间，她脸上泛起红晕，眼中盈满泪水，站在那里，一半是惊奇，一半是在揣测这些人是谁。她等到石面（Stone-face）走到跟前，便扯住老人的衣袖，将他稍稍拉到一旁，对他说道："朋友，这等排场是何意？是谁给这些人穿戴上如此古怪的装扮？那三个赤身露体、身材高大、面相凶悍却又略带贵气的人，又是谁？"
+此时她挺身站定，在堡门前不远之处，望着那群人；待她目光看见那些逃奴杂在堡谷（Burgdale）的持械汉子之间，她脸上泛起红晕，眼中盈满泪水，站在那里，一半是惊奇，一半是在揣测这些人是谁。她等到石面（Stone-face）走到跟前，便扯住老人的衣袖，将他稍稍拉到一旁，对他说道：「朋友，这等排场是何意？是谁给这些人穿戴上如此古怪的装扮？那三个赤身露体、身材高大、面相凶悍却又略带贵气的人，又是谁？」
 
 ===Original===
 For indeed those three men of the kindreds, when they had gotten into the Dale, and had rested them, and drunk a cup of wine, and when they had seen the chaplets and wreaths of the spring-flowers wherewith they were bedecked, and had smelt the sweet savour of them, fell to walking proudly, heeding not their nakedness; for no rag had they upon them save breech-clouts of deerskin: they had changed weapons with the Burgdale carles; and one had gotten a great axe, which he bore over his shoulder, and the shaft thereof was all done about with copper; and another had shouldered a long heavy thrusting-spear, and the third, an exceeding tall man, bore a long broad-bladed war-sword. Thus they went, brown of skin beneath their flower-garlands, their long hair bleached by the sun falling about their shoulders; high they strode amongst the shuffling carles and tripping women of the later-come thralls. But when they heard the music, and saw that they were coming to the Gate in triumph, strange thoughts of old memories swelled up in their hearts, and they refrained them not from weeping, for they felt that the joy of life had come back to them.
@@ -202,7 +202,7 @@ Therewith she smiled on him, and he departed, and she stood a little while, as t
 There she stood as the wind dried the tears upon her cheeks, thinking of the sorrow which these folk had endured, and their stripes and mocking, their squalor and famine; and she wondered and looked on her own fair and shapely hands with the precious finger-rings thereon, and on the dainty cloth and trim broidery of her sleeve; and she touched her smooth cheek with the back of her hand, and smiled, and felt the spring sweet in her mouth, and its savour goodly in her nostrils; and therewith she called to mind the aspect of her lovely body, as whiles she had seen it imaged, all its full measure, in the clear pool at midsummer, or piecemeal, in the shining steel of the Westland mirror. She thought also with what joy she drew the breath of life, yea, even amidst of grief, and of how sweet and pure and well-nurtured she was, and how well beloved of many friends and the whole folk, and she set all this beside those woeful bodies and lowering faces, and felt shame of her sorrow of heart, and the pain it had brought to her; and ever amidst shame and pity of all that misery rose up before her the images of those tall fierce men, and it seemed to her as if she had seen something like to them in some dream or imagination of her mind.
 
 ===Chinese===
-"女儿啊，你问是谁给这些人穿上这等装束？正是苦难把他们打扮成这样；他们的模样，正是我们若贪恋苟活、轻弃美死，从而落入恶徒（the Felons）——即这些人昔日之主——之手后的写照。至于那三个赤身的高大汉子，他们与我们同宗同血，是面神新交的朋友的族人；他们是被征服者中最优秀的一批：早在昔日，他们便已逃离了奴役；正如我们将来或许也要这样做。如今，女儿啊，我劝你既勇毅，便也欢欣起来吧，如此则一切皆安。"
+「女儿啊，你问是谁给这些人穿上这等装束？正是苦难把他们打扮成这样；他们的模样，正是我们若贪恋苟活、轻弃美死，从而落入恶徒（the Felons）——即这些人昔日之主——之手后的写照。至于那三个赤身的高大汉子，他们与我们同宗同血，是面神新交的朋友的族人；他们是被征服者中最优秀的一批：早在昔日，他们便已逃离了奴役；正如我们将来或许也要这样做。如今，女儿啊，我劝你既勇毅，便也欢欣起来吧，如此则一切皆安。」
 
 她闻言对他一笑，他便离去了；她又站了一会儿，看那人群向前涌去，被堡门吞没，目送他们远去；她虽怜悯其余众人，心头所想的，却尽是那几个无所畏惧的高大汉子——他们正是与族人合法通婚的那一血脉之人。
 
@@ -216,7 +216,7 @@ So came the Burgdalers and their guests into the street of Burgstead amidst musi
 ===Chinese===
 于是堡谷人携他们的宾客，在乐声与歌声之中，走进了堡镇的街衢；那里人山人海。面神便命人在这些异乡人周围围成一圈，众人依言而行，圈中只有他与逃奴；他扬声说道：
 
-"谷中之民、堡中之民，你们在这里所见的这些穷愁潦倒之人，正是我们的死敌以折磨他们为乐的那一班；那么，让我们以抚恤他们为乐吧。如今，凡自以为衣食丰足有余的，都请站出来，好各自领这两三个朋友——那般愿意相聚一处的人——回自己家去。我既是战首（War-leader），便有此权，我要第一个挑选我愿领入面神之宅（the House of the Face）的人。瞧啊！我要这个人——"（他把手按在达拉赫（Dallach）身上）——"他是我最先遇见的那一个，也是他为我们找来了所有其余的人；其次，我要那边那三个高大汉子，因为我看出他们正是宜于随侍战首、在战场之上追随他的人。"
+「谷中之民、堡中之民，你们在这里所见的这些穷愁潦倒之人，正是我们的死敌以折磨他们为乐的那一班；那么，让我们以抚恤他们为乐吧。如今，凡自以为衣食丰足有余的，都请站出来，好各自领这两三个朋友——那般愿意相聚一处的人——回自己家去。我既是战首（War-leader），便有此权，我要第一个挑选我愿领入面神之宅（the House of the Face）的人。瞧啊！我要这个人——」（他把手按在达拉赫（Dallach）身上）——「他是我最先遇见的那一个，也是他为我们找来了所有其余的人；其次，我要那边那三个高大汉子，因为我看出他们正是宜于随侍战首、在战场之上追随他的人。」
 
 ===Original===
 Therewith he drew the three Men of the Wolf towards him, but Dallach already was standing beside him. And folk rejoiced in Face-of-god.
@@ -226,11 +226,12 @@ But the Bride came forward next, and spake to him meekly and simply:
 “War-leader, let me have of the women those who need me most, that I may bring them to the House of the Steer, and try if there be not some good days yet to be found for them, wherein they shall but remember the past grief as an ugly dream.”
 
 ===Chinese===
-说着，他便将那三个狼之子（the Men of the Wolf）拉到自己身边，而达拉赫早已立在他身旁了。众人皆因面神而欢喜。
+
+说着，他便将那三个狼之子民（the Men of the Wolf）拉到自己身边，而达拉赫早已立在他身旁了。众人皆因面神而欢喜。
 
 其后，新娘走上前来，谦和而率直地对他说道：
 
-"战首，让我领走那些女子中最需要我的人吧，好把她们带到犍牛族之宅（the House of the Steer）去，看看是否还能为她们寻得几个好日子，使她们把过去的悲苦只当作一场丑陋的梦来回忆。"
+「战首，让我领走那些女子中最需要我的人吧，好把她们带到犍牛族之宅（the House of the Steer）去，看看是否还能为她们寻得几个好日子，使她们把过去的悲苦只当作一场丑陋的梦来回忆。」
 
 ===Original===
 Then Face-of-god looked on her, and him-seemed he had never seen her so fair; and all the shame wherewith he had beheld her of late was gone from him, and his heart ran over with friendly love towards her as she looked into his face with kindly eyes; and he said:
@@ -244,11 +245,11 @@ Then came forward one after other of the worthy goodmen of the Dale, and especia
 ===Chinese===
 面神看着她，只觉自己从未见过她如此美丽；近来他看她时心中所有的那份羞愧，此刻已荡然无存，当她和善地望着他的脸时，他的心溢满了对她的友爱之情；他说道：
 
-"族姐，随你的善心所愿去挑吧，被你挑中的人，必是有福的。"
+「族姐，随你的善心所愿去挑吧，被你挑中的人，必是有福的。」
 
 她庄重地低下头，从宾客中挑了四个最为愁苦可怜的女子，她们的族中并无男子开口要随同前去；她便领着其中一人之手，径自回家去了；这一对一同穿行于日影与树阴之间，那可怜人与这最美的女子同行，倒是奇异的景象。
 
-其后，谷中那些体面的户主一个接一个走上前来，尤其是那些上了年纪的，他们或领走一人，或两人，或三人；常有男子愿随女子同去，或女子愿随男子同去，也不曾有人驳回。如此一来，所有宾客都被分派尽了，那些不得不空手而归的户主，心中大为不满；一人会对另一人说："某某啊，莫要沮丧；这个客人，若他愿意，便算我们两人共有的，在你我两家一月一轮地住；不过头一个月归我，因为是我先来的。"诸如此类，不一而足。
+其后，谷中那些体面的户主一个接一个走上前来，尤其是那些上了年纪的，他们或领走一人，或两人，或三人；常有男子愿随女子同去，或女子愿随男子同去，也不曾有人驳回。如此一来，所有宾客都被分派尽了，那些不得不空手而归的户主，心中大为不满；一人会对另一人说：「某某啊，莫要沮丧；这个客人，若他愿意，便算我们两人共有的，在你我两家一月一轮地住；不过头一个月归我，因为是我先来的。」诸如此类，不一而足。
 
 ===Original===
 Now to prevent the time to come, it may be said about the Runaways, that when they had been a little while amongst the Burgdalers, well fed and well clad and kindly cherished, it was marvellous how they were bettered in aspect of body, and it began to be seen of them that they were well-favoured people, and divers of the women exceeding goodly, black-haired and grey-eyed, and very clear-skinned and white-skinned; most of them were young, and the oldest had not seen above forty winters. They of Rosedale, and especially such as had first fled away to the wood, were very soon seen to be merry and kindly folk; but they who had been longest in captivity, and notably those from Silverdale who were not of the kindreds, were for a long time sullen and heavy, and it availed little to trust to them for the doing of work; albeit they would follow about their friends of Burgdale with the love of a dog; also they were, divers of them, somewhat thievish, and if they lacked anything would liefer take it by stealth than ask for it; which forsooth the Burgdale men took not amiss, but deemed of it as a jest rather.
@@ -278,7 +279,7 @@ And when the men in the Hall beheld such goodly warriors, and remembered their g
 
 厅中众人见到如此英武的战士，又想起他们方才所受的苦，全都站起身来，为他们欢呼。面神陪着他们走过厅堂，立于高台之前，说道：
 
-"堡谷的长老啊、面神之宅的首领啊，我在这里给你们带来的是我们敌人的敌人，是我在野林（the Wildwood）中所遇、邀至我家的客人；据我看，他们将成为我们的朋友，在征战之日与我们并肩而立。所以我说，要么连同这些客人一并收下我，要么把我们一同逐出门外；你若肯收留他们，便请给他们安排你认为相称的座位。"
+「堡谷的长老啊、面神之宅的首领啊，我在这里给你们带来的是我们敌人的敌人，是我在野林（the Wildwood）中所遇、邀至我家的客人；据我看，他们将成为我们的朋友，在征战之日与我们并肩而立。所以我说，要么连同这些客人一并收下我，要么把我们一同逐出门外；你若肯收留他们，便请给他们安排你认为相称的座位。」
 
 ===Original===
 Then stood up the Alderman and said:
@@ -294,10 +295,10 @@ Therewith he stood up and drank the health of the War-leader and the Guests: and
 ===Chinese===
 于是长老（the Alderman）站起身来，说道：
 
-"银谷与玫瑰谷的人们，我欢迎你们！做我们的朋友吧，只要你们觉得如意，便在这里与我们同住，与我们共享我们所有的一切。面神儿啊，引这些武士到高台上你身边的座位去，尽你所知尽力地款待他们吧。"
+「银谷与玫瑰谷的人们，我欢迎你们！做我们的朋友吧，只要你们觉得如意，便在这里与我们同住，与我们共享我们所有的一切。面神儿啊，引这些武士到高台上你身边的座位去，尽你所知尽力地款待他们吧。」
 
 面神便把他们引上高台，坐在他父亲的右手边，达拉赫坐在他的右手，再过去是狼石；其下坐着石面，以便有一个谷中之人陪他们说话、侍奉他们；石面右手边先坐枪拳，再坐神仆。众人坐定，肉肴已上桌，铁面（Iron-face）转向他的儿子面神，握住他的手，扬声说道，好让许多人都能听见：
 
-"面神儿啊，金鬃（Gold-mane）儿啊，你带来的既有厄运，也有好运。前些时你信步走入野林，从那梦之乡中寻觅连你自己也说不清的东西，给我们带回的不过是悲愁与耻辱；而如今你随邻里一同出去、寻你的仇敌而去，却满载着赐予我们的荣光与欢愉而归，我们为你的馈赠致谢，我说你是个有福气的人。族亲啊，我以此杯祝你，祝你的福气长存不衰。"
+「面神儿啊，金鬃（Gold-mane）儿啊，你带来的既有厄运，也有好运。前些时你信步走入野林，从那梦之乡中寻觅连你自己也说不清的东西，给我们带回的不过是悲愁与耻辱；而如今你随邻里一同出去、寻你的仇敌而去，却满载着赐予我们的荣光与欢愉而归，我们为你的馈赠致谢，我说你是个有福气的人。族亲啊，我以此杯祝你，祝你的福气长存不衰。」
 
 说着他便站起身来，为战首与众宾客祝饮：众人想起他在门会（the Gate-thing）上的那场怒火，此刻无不格外欣喜，一边饮那祝酒，一边欢呼雀跃，面神之宅中的盛宴变得极为热闹欢腾；至于那场将来之战，在他们看来，仿佛早已凯旋、尘埃落定一般。

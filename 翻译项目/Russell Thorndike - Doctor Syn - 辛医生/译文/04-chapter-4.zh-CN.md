@@ -1,4 +1,4 @@
-## IV. The Captain / IV　上校
+## IV. The Captain / 四　上校
 
 ===Original===
 Just as suddenly as the pandemonium had begun, just so suddenly did it cease, for there strode through the door a short, thickset man, with a bull neck and a red face, a regular rough fighting dog, who, by his dress and the extraordinary effect he produced upon the men, Denis and Jerk at once knew to be an officer.
@@ -10,7 +10,7 @@ Just as suddenly as the pandemonium had begun, just so suddenly did it cease, fo
 ===Chinese===
 这场大乱来得突然，散得也同样突然：只见门口大步跨进一个矮墩墩的汉子，公牛似的粗脖颈，红彤彤一张脸，活脱脱一条好斗的猛犬。单看他那身行头，再看他一进门就把这群水手镇得服服帖帖的气势，丹尼斯（Denis）和杰尔克（Jerk）立刻断定，这是位军官。
 
-“水手长（bo'sun），”他瓮声瓮气地朝一个水手吩咐，“一刻钟后吹哨，把弟兄们集合到酒馆外头，宿营摊派的事我来料理。这会儿先叫他们把酒钱付清，一个子儿也不许赊。喂，小家伙！”他一把揪住小杰尔克的耳朵喝道，“你要是这儿的跑堂小厮，就赶紧绕到柜台后头干你的活去。”杰尔克心里已经把他咒上了绞架，无奈耳朵疼得钻心，只好乖乖照办。
+“水手长（Bo'sun），”他瓮声瓮气地朝一个水手吩咐，“一刻钟后吹哨，把弟兄们集合到酒馆外头，宿营摊派的事我来料理。这会儿先叫他们把酒钱付清，一个子儿也不许赊。喂，小家伙！”他一把揪住小杰尔克的耳朵喝道，“你要是这儿的跑堂小厮，就赶紧绕到柜台后头干你的活去。”杰尔克心里已经把他咒上了绞架，无奈耳朵疼得钻心，只好乖乖照办。
 
 “那么，先生，”军官又转向丹尼斯，“这个连法律都撇下的烂窝子里，可有谁能用国王的标准英语答我的话？”
 
@@ -216,7 +216,7 @@ The captain was becoming insulting, so Denis took great pains to hold his temper
 
 “小伙子，你给我记住了，”上校说，“'45 那场乱子（一七四五年的詹姆斯党起事）过去还不算久。我是来找走私贩的，不是来找保王党的，不过后者的人头至今还悬着赏格，所以你肚里存着什么见解，最好自己收着。”
 
-“您当真是来找走私贩的，”丹尼斯把他的威吓全不放在眼里，“那您得先下一番功夫讨好我父亲，因为本地司法归他执掌。这片湿地有自己的法度，先生；只怕到时候您会不痛快地发现，‘湿地斯科特人的平定者’¹可是位了不起的大人物。”
+“您当真是来找走私贩的，”丹尼斯把他的威吓全不放在眼里，“那您得先下一番功夫讨好我父亲，因为本地司法归他执掌。这片湿地有自己的法度，先生；只怕到时候您会不痛快地发现，‘湿地税平准官’¹可是位了不起的大人物。”
 
 ===Original===
 "I hold my commission from the King's Admiralty, and that's enough for me," laughed the captain, "and for Marshmen, too, as you'll find."

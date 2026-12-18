@@ -9,8 +9,9 @@ The performance began with the entry, from behind, of the *shite* and his *tsure
 The dancing or posturing would be part of the duty of the actors, not of the chorus, the functions of which only distantly resemble those of the chorus in the Greek Drama.
 
 ===Chinese===
+
 序场之景为阿苏附近的海滨；第一幕之景为高砂海滨，第二幕之景为住吉海滨。（舞台上并不区分场景。）
-地谣（Chorus）最初至少由演员充任。后世则由或多或少乐师与唱方（utahigata）担任合唱。似乎并不存在专门的合唱队。不过也有人推测，胁（waki）出场时有两名祭祓（hafuri，神社执事）随侍，充任地谣。
+地谣（Chorus）最初至少由演员充任。后世则由或多或少的乐师与唱方（utahigata）担任合唱。似乎并不存在专门的合唱队。不过也有人推测，胁（waki）出场时有两名祭祓（hafuri，神社执事）随侍，充任地谣。
 演出伊始，仕手（shite）及其连（tsure）与胁自幕后登场，由他们——后世或许还包括部分乐师——同唱开场的四句谣曲。舞台上原本放置一株真松，后来改以幕上图画代之：图中绘松，树下绘高砂与住吉二松之精，手执木耙，扫拢飘坠的松针。
 舞蹈身段属于演员的职责，而非地谣的职责；地谣的职能与希腊戏剧中的歌队仅略为相似。
 
@@ -35,8 +36,9 @@ The dancing or posturing would be part of the duty of the actors, not of the cho
 **Chorus**. **Tomonari**.
 
 ===Chinese===
+
 **场景。** 肥后阿苏附近的海滨。
-**地谣**. **友成**.
+**地谣**、**友成**。
 
 ===Original===
 **Chorus**：In traveller's trim
@@ -99,8 +101,9 @@ his keel receiveth!
 **Tomonari**. **The Ancient of Suminoye**. **The Dame of Takasago**.
 
 ===Chinese===
+
 **场景。** 高砂[2]海滨，一株苍虬枝繁的古松覆荫其上。
-**友成**. **住之江翁**. **高砂媪**.
+**友成**、**住之江翁**、**高砂媪**。
 
 ===Original===
 **Ancient and Dame together**：In the Pine-tree
@@ -260,7 +263,8 @@ its fame forever!
 **Ancient**：'Tis so, Sir, as you are pleased to say. In the foreword of *Songs, Old and New* is it not written that the story of the Trees of Takasago and Suminoye witnesseth of spousal love? I, this Ancient, am of Sumiyoshi in the land of Tsu, this Dame is native-born, read you us the riddle, if you may, Sir.
 
 ===Chinese===
-**翁**：正是，大人所言极是。《古今和歌集》的序文中，岂不写着高砂与住之江二松的故事足为夫妇之爱的见证？老翁我本是津国住吉之松，这位媪是本地所生；大人若能解此谜，便请为我等解来。
+
+**翁**：正是，大人所言极是。《古今和歌集》的序文中，岂不写着高砂与住之江二松的故事足为夫妇之爱的见证？老翁我本是津国住吉人氏，这位媪是本地所生；大人若能解此谜，便请为我等解来。
 
 ===Original===
 **Tomonari**：A miracle 'tis, good sooth! a wedded pair I behold you dwelling here together, yet hill and sea and moorland wide lie between Suminoye and Takasago; I cannot read the riddle.
@@ -368,10 +372,11 @@ that they do live rejoicing
 in their Lord's abundant bounty.
 
 ===Chinese===
+
 **地谣**[12]：四海波澜不起，
 轻吻我等海岸，
-温软的潮水蜿蜒，
-不向林间惊起一声低语，
+和煦的潮风，
+不在林间惊起一声低语，
 啊，何等美好的时代！
 美好啊那双松的姻缘，
 相生（*äiöino*）
@@ -595,8 +600,9 @@ I reach, fair Sumiyoshi!
 **Chorus**. **The God of Sumiyoshi**.
 
 ===Chinese===
+
 **场景。** 摄津住吉海滨。
-**地谣**. **住吉明神**.
+**地谣**、**住吉明神**。
 
 ===Original===
 **God of Sumiyoshi**：*（Entering.[22]）*

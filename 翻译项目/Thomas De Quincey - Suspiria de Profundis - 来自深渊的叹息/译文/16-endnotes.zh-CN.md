@@ -8,7 +8,7 @@
 3. Amongst the oversights in the *Paradise Lost*, some of which have not yet been perceived, it is certainly *one*—that, by placing in such overpowering light of pathos the sublime sacrifice of Adam to his love for his frail companion, he has too much lowered the guilt of his disobedience to God. All that Milton can say afterwards does not, and cannot, obscure the beauty of that action; reviewing it calmly, we condemn, but taking the impassioned station of Adam at the moment of temptation, we approve in our hearts. This was certainly an oversight; but it was one very difficult to redress. I remember, amongst the many exquisite thoughts of John Paul (Richten), one which strikes me as particularly touching, upon this subject. He suggests, not as any grave theological comment, but as the wandering fancy of a poetic heart, that, had Adam conquered the anguish of separation as a pure sacrifice of obedience to God, his reward would have been the pardon and reconciliation of Eve, together with her restoration to innocence. ↩︎
 
 ===Chinese===
-1. 西塞罗在《伦理学》中一段著名的文字里，把贸易说成若属零售，便无可救药地卑贱；若属批发，则还不至于十足地近于犯罪。他允许一位*真正的*商人（即英语语义下的商人）自视为比"淡啤酒"——亦即不足挂齿的营生——略高一筹。 ↩︎
+1. 西塞罗在《伦理学》中一段著名的文字里，把贸易说成若属零售，便无可救药地卑贱；若属批发，则还不至于十足地近于犯罪。他允许一位*真正的*商人（即英语语义下的商人）自视为比「淡啤酒」——亦即不足挂齿的营生——略高一筹。 ↩︎
 
 2. 为她诊治的有珀西瓦尔医生（Dr. Percival）——一位以文人著称的医师，曾任孔多塞（Condorcet）、达朗贝尔（D'Alembert）诸人的通信者——以及查尔斯·怀特先生（Mr. Charles White），一位极负盛名的外科医生。正是后者宣称，在他平生所见的一切头颅之中，以她的头颅在构造与发育上最为完美——据我所知，此后数年他仍屡屡满怀热忱地重申此说。他于此道绝非门外汉，可由这一事实推知：他曾著述并刊行一部关于人类颅骨的著作，其中援引了他从人类各族各类的头颅中选取标本所作的大量测量。同时，由于我不愿让任何近乎自负的痕迹渗入这份记述，我愿坦率承认：她死于脑积水；而人们往往认为，此类病例中智力的早熟扩张全属病态——事实上不过是疾病刺激所促成。然而我却愿提出另一种可能：疾病与智力表征之间的关系，次序或许恰恰相反。并非疾病总是造成了智力的超常生长；恰恰相反，这生长自行萌发、超出了身体构造的承载能力，或许才是致病之由。 ↩︎
 
@@ -30,8 +30,8 @@
 ↩︎
 
 ===Chinese===
-4. "我伫立于难以想象的恍惚之中，
-　与那无法追忆的剧痛之中。"
+4. 「我伫立于难以想象的恍惚之中，
+　与那无法追忆的剧痛之中。」
 ——阿尔哈德拉（Alhadra）之语，见柯尔律治（Coleridge）《悔恨》（*Remorse*）
 ↩︎
 
@@ -51,7 +51,7 @@
 ===Chinese===
 7. 此处所涉的种种思虑，将见于卷末尾注；因为在这一点上，它们似乎过于打断叙事的进程了。 ↩︎
 
-8. *Der ewige Jude*（德文：永恒的犹太人）——这是德语中对"流浪的犹太人"（the Wandering Jew）的通称，甚至比我们英语的说法更为崇高。 ↩︎
+8. *Der ewige Jude*（德文：永恒的犹太人）——这是德语中对「流浪的犹太人」（the Wandering Jew）的通称，甚至比我们英语的说法更为崇高。 ↩︎
 
 9. 读者在阅读此段及其他段落时，切不可忘记：虽说谈的是孩童的情感，说话的却并非孩童。孩童仅以密码感知的一切，由成年的*我*来破译。这种区分或这种解释，绝不指向任何形而上或可疑之物；凡未曾察觉我在此所指陈者——它不是这个或那个孩子的特质，而是一切孩童的必然——此人必是观察力极度迟钝之人。凡在人的心灵中于成年生活里向其自身意识开花舒展者，必在其婴幼之年便已以胚芽的形态先在。譬如我，孩提时并未*有意识地*从自己深处的情感中读出这些观念。没有，全然没有；孩童也不可能做到这一点。作为孩童的我，拥有那些情感；作为成人的我，将它们破译。在那孩子身上，埋着*他自己*无从索解的手迹；在我身上，则有着诠释与评注。 ↩︎
 
@@ -63,7 +63,7 @@
 12. See 2 Kings 13:20–21. Thirty years ago this impressive incident was made the subject of a large altarpiece by Mr. Allston, an interesting American artist, then resident in London. ↩︎
 
 ===Chinese===
-10. 然而，有一种情形我须除外——那便是因器质性疾患而死的孩子的情形，其死因此故缓慢，且孩子知晓自身的状况。因为这样的孩子已被庄严化，有时在某种局部的意义上还被启示所充盈——被其苦难之深、被其前景之可畏所启沃。这样的孩子，既已在诸多事上脱去尘世之心，自然也可能在一切事上脱去孩童之心。因此，仅就我自身而言，我承认曾怀着激动读到过一个小女孩的记录：她自知数月来已在死亡的被选者之列，为了她所谓的父亲的"皈依"而焦灼，乃至心如病煎。她的孝行与孝敬，早已尽数被孝爱所吞没。 ↩︎
+10. 然而，有一种情形我须除外——那便是因器质性疾患而死的孩子的情形，其死因此故缓慢，且孩子知晓自身的状况。因为这样的孩子已被庄严化，有时在某种局部的意义上还被启示所充盈——被其苦难之深、被其前景之可畏所启沃。这样的孩子，既已在诸多事上脱去尘世之心，自然也可能在一切事上脱去孩童之心。因此，仅就我自身而言，我承认曾怀着激动读到过一个小女孩的记录：她自知数月来已在死亡的被选者之列，为了她所谓的父亲的「皈依」而焦灼，乃至心如病煎。她的孝行与孝敬，早已尽数被孝爱所吞没。 ↩︎
 
 11. 《华伦斯坦之死》（*Death of Wallenstein*），第五幕第一场（柯尔律治译本），关乎他对小皮科洛米尼（the younger Piccolomini）的追忆。 ↩︎
 
@@ -77,9 +77,9 @@
 15. See, amongst Southey's early poems, one upon this superstition. Southey argues contra, but, for my part, I should have been more disposed to hold a brief on the other side. ↩︎
 
 ===Chinese===
-13. 三十年前，关于奥比或奥比巫术（Obi or Obeah magic），原无须置一词；因为其时已有数位知名作家（例如埃奇沃思小姐（Miss Edgeworth）在她的《贝琳达》（*Belinda*）中）将这种迷信用于虚构作品，而"三指杰克"（Three-fingered Jack）的传奇历史——一个被搬上舞台的故事——已使这种迷信作为事实而恶名远扬。然而如今，此事大概早已淡出公众的记忆，那么提上一句或许是适宜的：当一个奥比巫师——亦即这种与人类的恐惧及人类的轻信暗通款曲的行当的操持者——一旦织就他那由鬼魅恐怖结成的可怕罗网，并把它罩向自己选定的牺牲品，那牺牲品便徒然在网眼中扑腾、挣扎、萎顿；除非咒术被解除，他通常必死无疑；且身上并无一处伤口，创伤唯来自他自身那过于横行的想象。 ↩︎
+13. 三十年前，关于奥比或奥比巫术（Obi or Obeah magic），原无须置一词；因为其时已有数位知名作家（例如埃奇沃思小姐（Miss Edgeworth）在她的《贝琳达》（*Belinda*）中）将这种迷信用于虚构作品，而「三指杰克」（Three-fingered Jack）的传奇历史——一个被搬上舞台的故事——已使这种迷信作为事实而恶名远扬。然而如今，此事大概早已淡出公众的记忆，那么提上一句或许是适宜的：当一个奥比巫师——亦即这种与人类的恐惧及人类的轻信暗通款曲的行当的操持者——一旦织就他那由鬼魅恐怖结成的可怕罗网，并把它罩向自己选定的牺牲品，那牺牲品便徒然在网眼中扑腾、挣扎、萎顿；除非咒术被解除，他通常必死无疑；且身上并无一处伤口，创伤唯来自他自身那过于横行的想象。 ↩︎
 
-14. 其后所引——我想是如此（因为在他的文稿所涉之处，我手头并无任何一类书可资查考）——即 *et sera sub nocte rudentum*（夜幕既临，群狮嘶吼）云云，大概是维吉尔（Virgil）的一处笔误；狮子之吼鸣并非因为夜之将临，而是因为夜带来了它们的主餐，随之而来的便是饥火中烧的不耐。 ↩︎
+14. 其后所引——我想是如此（因为在写作此文之地，我手头并无任何一类书可资查考）——即 *et sera sub nocte rudentum*（夜幕既临，群狮嘶吼）云云，大概是维吉尔（Virgil）的一处笔误；狮子之吼鸣并非因为夜之将临，而是因为夜带来了它们的主餐，随之而来的便是饥火中烧的不耐。 ↩︎
 
 15. 见骚塞（Southey）早期诗作中论这一迷信的一首。骚塞持反对之论；但就我而言，我倒更愿意为相反的一方出庭陈词。 ↩︎
 
@@ -93,7 +93,7 @@
 ===Chinese===
 16. 在这一处，我的感受一部分得自华兹华斯先生（Mr. Wordsworth）以韵文对该景象所作的一幅可爱的速写，一部分得自我对这一情形的亲身经验；而诗既不在手头，我竟不知如何按比例致我的谢忱了。 ↩︎
 
-17. "那么，这么说来，"那位愤世嫉俗者抗辩道，"你（而且你毫不讳言）是把你自己的心灵也列入原初构造之列了？"既然我素来喜欢惹他恼怒，回答一句"也许是的"会令我心生快意。但由于我从不回答多于必要的问题，我只限于说：这并非这些字眼的必然推论。有些心灵比起别的更接近人类原初本性的型范，对我们这颗幽暗行星上那块大磁石也更为忠实。那些激情以远超寻常的巨大规模燃动、其震颤更深、震颤的幅度也更广的心灵——无论其智力体系的其他部分是否具备与之相称的容量——从一场可怖的震荡之中，将震颤至更深的深处，并将循着更长的波动曲线回还。 ↩︎
+17. 「那么，这么说来，」那位愤世嫉俗者抗辩道，「你（而且你毫不讳言）是把你自己的心灵也列入原初构造之列了？」既然我素来喜欢惹他恼怒，回答一句「也许是的」会令我心生快意。但由于我从不回答多于必要的问题，我只限于说：这并非这些字眼的必然推论。有些心灵比起别的更接近人类原初本性的型范，对我们这颗幽暗行星上那块大磁石也更为忠实。那些激情以远超寻常的巨大规模燃动、其震颤更深、震颤的幅度也更广的心灵——无论其智力体系的其他部分是否具备与之相称的容量——从一场可怖的震荡之中，将震颤至更深的深处，并将循着更长的波动曲线回还。 ↩︎
 
 18. 这就是（为英语读者之故而添注的）对他真实身份的认知——这一认知在一瞬之间，借启示的可怖闪光，把他与往昔乱伦的、杀人的、弑亲的行为连在一起，并与潜伏于未来的神秘的哀祸之劫数连在一起。 ↩︎
 
@@ -107,7 +107,7 @@
 ===Chinese===
 19. 欧里庇得斯（Euripides）。 ↩︎
 
-20. 例如，在教会节期的历表之中，真十字架的发现（由君士坦丁（Constantine）之母海伦（Helen）寻得）即被记作十字架的"*Invention*"（拉丁文 inventio，义为"发现"）——人们或许会想，这记录里带着一种自觉的讥诮。 ↩︎
+20. 例如，在教会节期的历表之中，真十字架的发现（由君士坦丁（Constantine）之母海伦（Helen）寻得）即被记作十字架的「*Invention*」（拉丁文 inventio，义为「发现」）——人们或许会想，这记录里带着一种自觉的讥诮。 ↩︎
 
 21. 有一情形为邮车旅客所熟知：两辆方向相反的邮车，一南一北，自相距六百英里的两点于同一分钟发车，却几乎恒定地在一座恰好平分全程的桥上相遇。 ↩︎
 
@@ -123,7 +123,7 @@
 
 23. 「Snobs」（下层手艺人）一词，连同它的反义词「nobs」（老爷们），大约十年之后兴起于鞋匠行会的内部派系之争。这两个词或许早已存在，也完全可能；但它们之为世所知，绘声绘色而生实效，实始于一桩恰巧抓住公众注意力的巡回法庭审案。 ↩︎
 
-24. 这一典故出自冯·特罗伊尔（Von Troil）著作中著名的一章，题为《论冰岛的蛇》。全章由这六个词构成——"There art no snakes in Iceland"（冰岛无蛇）。 ↩︎
+24. 这一典故出自冯·特罗伊尔（Von Troil）著作中著名的一章，题为《论冰岛的蛇》。全章由这六个词构成——「There art no snakes in Iceland」（冰岛无蛇）。 ↩︎
 
 ===Original===
 25. The very sternest code of rules was enforced upon the mails by the Post-office. Throughout England, only three outsides were allowed, of whom one was to sit on the box, and the other two immediately behind the box; none, under any pretext, to come near the guard; an indispensable caution; since else, under the guise of a passenger, a robber might by any one of a thousand advantages﻿—which sometimes are created, but always are favoured, by the animation of frank social intercourse﻿—have disarmed the guard. Beyond the Scottish border, the regulation was so far relaxed as to allow of *four* outsides, but not relaxed at all as to the mode of placing them. One, as before, was seated on the box, and the other three on the front of the roof, with a determinate and ample separation from the little insulated chair of the guard. This relaxation was conceded by way of compensating to Scotland her disadvantages in point of population. England, by the superior density of her population, might always count upon a large fund of profits in the fractional trips of chance passengers riding for short distances of two or three stages. In Scotland this chance counted for much less. And therefore, to make good the deficiency, Scotland was allowed a compensatory profit upon one extra passenger. ↩︎
@@ -131,9 +131,9 @@
 26. Yes, false! for the words ascribed to Napoleon, as breathed to the memory of Desaix, never were uttered at all. They stand in the same category of theatrical fictions as the cry of the foundering line-of-battle ship *Vengeur*, as the vaunt of General Cambronne at Waterloo, "*La Garde meurt, mais ne se rend pas*," or as the repartees of Talleyrand. ↩︎
 
 ===Chinese===
-25. 邮政总局对邮车执行着一套极严峻的规章。在全英格兰，车外乘客只许三名：一名坐于御者座上，另两名紧靠御者座之后；任何人不得以任何借口走近护卫员——这是一条必不可少的禁令；否则，一名强盗便可假扮旅客，借着坦诚社交的活跃气氛所时时制造、并且总是有利于他的千般便利之任一种，将护卫员解除武装。越过苏格兰边境，规章有所放宽，容许*四*名车外乘客，但在安置的方式上却毫无放宽：一如先前，一名坐御者座，其余三名坐车顶前部，与护卫员那小小的独立座椅之间保持确定而宽敞的距离。这一放宽，是对苏格兰人口劣势的补偿。英格兰凭借其更稠密的人口，总可以从偶然乘客搭乘两三个站区短途的零星行程中，指望一大宗利润。在苏格兰，这种机会的价值就小得多了。因此，为弥补这一亏空，便容许苏格兰在一名额外乘客身上收取一笔补偿性利润。 ↩︎
+25. 邮政总局对邮车执行着一套极严峻的规章。在全英格兰，车外乘客只许三名：一名坐于御者座上，另两名紧靠御者座之后；任何人不得以任何借口走近卫士——这是一条必不可少的禁令；否则，一名强盗便可假扮旅客，借着坦诚社交的活跃气氛所时时制造、并且总是有利于他的千般便利之任一种，将卫士解除武装。越过苏格兰边境，规章有所放宽，容许*四*名车外乘客，但在安置的方式上却毫无放宽：一如先前，一名坐御者座，其余三名坐车顶前部，与卫士那小小的独立座椅之间保持确定而宽敞的距离。这一放宽，是对苏格兰人口劣势的补偿。英格兰凭借其更稠密的人口，总可以从偶然乘客搭乘两三个站区短途的零星行程中，指望一大宗利润。在苏格兰，这种机会的价值就小得多了。因此，为弥补这一亏空，便容许苏格兰在一名额外乘客身上收取一笔补偿性利润。 ↩︎
 
-26. 是的，那是虚言！因为归于拿破仑名下、说成是对德塞（Desaix）亡灵低诉的那番话，压根不曾出口。它们与下述诸项同属剧场式虚构一类：正在下沉的战列舰"复仇号"（*Vengeur*）的呼号，康布罗纳将军（General Cambronne）在滑铁卢的豪语——"*La Garde meurt, mais ne se rend pas*"（近卫军宁死不降），以及塔列朗（Talleyrand）的种种妙答。 ↩︎
+26. 是的，那是虚言！因为归于拿破仑名下、说成是对德塞（Desaix）亡灵低诉的那番话，压根不曾出口。它们与下述诸项同属剧场式虚构一类：正在下沉的战列舰「复仇号」（*Vengeur*）的呼号，康布罗纳将军（General Cambronne）在滑铁卢的豪语——「*La Garde meurt, mais ne se rend pas*」（近卫军宁死不降），以及塔列朗（Talleyrand）的种种妙答。 ↩︎
 
 ===Original===
 27. The general impression was that the royal livery belonged of right to the mail-coachmen as their professional dress. But that was an error. To the guard it *did* belong, I believe, and was obviously essential as an official warrant, and as a means of instant identification for his person, in the discharge of his important public duties. But the coachman, and especially if his place in the series did not connect him immediately with London and the General Post-Office, obtained the scarlet coat only as an honorary distinction after long (or, if not long, trying and special) service. ↩︎
@@ -143,7 +143,7 @@
 29. Had the reader lived through the last generation, he would not need to be told that, some thirty or thirty-five years back, Mr. Waterton, a distinguished country gentleman of ancient family in Northumberland, publicly mounted and rode in top-boots a savage old crocodile, that was restive and very impertinent, but all to no purpose. The crocodile jibbed and tried to kick, but vainly. He was no more able to throw the squire than Sinbad was to throw the old scoundrel who used his back without paying for it, until he discovered a mode (slightly immoral, perhaps, though some think not) of murdering the old fraudulent jockey, and so circuitously of unhorsing him. ↩︎
 
 ===Chinese===
-27. 人们普遍以为，王室仆役制服依权利本就属于邮车御者，作为他们的职业服装。但那是个错误。我相信，它确然属于护卫员，而且显然必不可少：在他履行重要公职时，那制服是一纸官方凭证，是使他的身份得以立时辨认的手段。而御者——尤其他在邮路序列中的位置若不直接连属伦敦与邮政总局——唯有在长期（或者纵不长也是艰辛而特殊的）服务之后，才作为一项荣誉性殊遇获得那件猩红外套。 ↩︎
+27. 人们普遍以为，王室仆役制服依权利本就属于邮车御者，作为他们的职业服装。但那是个错误。我相信，它确然属于卫士，而且显然必不可少：在他履行重要公职时，那制服是一纸官方凭证，是使他的身份得以立时辨认的手段。而御者——尤其他在邮路序列中的位置若不直接连属伦敦与邮政总局——唯有在长期（或者纵不长也是艰辛而特殊的）服务之后，才作为一项荣誉性殊遇获得那件猩红外套。 ↩︎
 
 28. 作为一个因乔叟（Chaucer）在温情、传神写照与叙事技艺上无可匹敌的美质而敬爱他的人，我极欣喜地注意到，*torrettes* 一词被他用来指称缰绳穿行其间的那些小小的环扣。同一个词、在完全相同的意义上，我曾听到数十位声名赫赫的邮车御者一概如此使用——在我年少之时，我有幸蒙他们容纳于推心置腹的友谊之中。 ↩︎
 
@@ -159,7 +159,7 @@
 ===Chinese===
 30. 狍不像黄鹿或赤鹿那样成群聚居，而是分作一个个家庭，父母与子女同处；这种近乎人类炉灶之神圣的特征，加之它们相对小巧而优雅的形貌，使它们赢得一种格外温柔恳切的怜爱——纵然假定这美丽的生灵在蛮荒与林莽生活的壮丽上、其天性的印记或较浅淡，亦复如此。 ↩︎
 
-31. 法国人便是这样看待它的。而曾令我深感震动的是：倘若伦敦人——在当今女王陛下加冕之期——或曼彻斯特人——在他造访该城之际——曾得知他从滑铁卢战场上不时写下的便笺中谈及我们时的那种倨傲无礼，苏尔特（Soult）本不至于如此受人欢迎。仿佛我军正视一支法军之面容竟已形同重罪似的，他在不止一张便笺上——注明的时刻自下午两点至四点，写于滑铁卢战场——说道："英格兰人在这儿了——我们逮住他们了；他们被当场所获（*en flagrant délit*）。"然而世上不该有人比他更了解我们；无人曾比苏尔特在 1809 年更深地啜饮过屈辱之杯——那一年，我们以雷霆之势把他逐出波尔图（Oporto），又追着他穿过一长串溃败的残迹直抵西班牙边境；其后在阿尔武埃拉（Albuera），在有记载以来最血腥的战役之中——图卢兹（Toulouse）之役姑且不论——他本该领教我们的锋芒。 ↩︎
+31. 法国人便是这样看待它的。而曾令我深感震动的是：倘若伦敦人——在当今女王陛下加冕之期——或曼彻斯特人——在他造访该城之际——曾得知他从滑铁卢战场上不时写下的便笺中谈及我们时的那种倨傲无礼，苏尔特（Soult）本不至于如此受人欢迎。仿佛我军正视一支法军之面容竟已形同重罪似的，他在不止一张便笺上——注明的时刻自下午两点至四点，写于滑铁卢战场——说道：「英格兰人在这儿了——我们逮住他们了；他们被当场所获（*en flagrant délit*）。」然而世上不该有人比他更了解我们；无人曾比苏尔特在 1809 年更深地啜饮过屈辱之杯——那一年，我们以雷霆之势把他逐出波尔图（Oporto），又追着他穿过一长串溃败的残迹直抵西班牙边境；其后在阿尔武埃拉（Albuera），在有记载以来最血腥的战役之中——图卢兹（Toulouse）之役姑且不论——他本该领教我们的锋芒。 ↩︎
 
 32. 我说的是滑铁卢之前的时代。 ↩︎
 
@@ -167,7 +167,7 @@
 33. Of necessity, this scale of measurement, to an American, if he happens to be a thoughtless man, must sound ludicrous. Accordingly, I remember a case in which an American writer indulges himself in the luxury of a little fibbing, by ascribing to an Englishman a pompous account of the Thames, constructed entirely upon American ideas of grandeur, and concluding in something like these terms:﻿—"And, sir, arriving at London, this mighty father of rivers attains a breadth of at least two furlongs, having, in its winding course, traversed the astonishing distance of one hundred and seventy miles." And this the candid American thinks it fair to contrast with the scale of the Mississippi. Now, it is hardly worthwhile to answer a pure fiction gravely; else one might say that no Englishman out of Bedlam ever thought of looking in an island for the rivers of a continent, nor, consequently, could have thought of looking for the peculiar grandeur of the Thames in the length of its course, or in the extent of soil which it drains. Yet, if he *had* been so absurd, the American might have recollected that a river, not to be compared with the Thames even as to volume of water﻿—viz., the Tiber﻿—has contrived to make itself heard of in this world for twenty-five centuries to an extent not reached as yet by any river, however corpulent, of his own land. The glory of the Thames is measured by the destiny of the population to which it ministers, by the commerce which it supports, by the grandeur of the empire in which, though far from the largest, it is the most influential stream. Upon some such scale, and not by a transfer of Columbian standards, is the course of our English mails to be valued. The American may fancy the effect of his own valuations to our English ears by supposing the case of a Siberian glorifying his country in these terms:﻿—"These wretches, sir, in France and England, cannot march half a mile in any direction without finding a house where food can be had and lodging; whereas such is the noble desolation of our magnificent country that in many a direction for a thousand miles I will engage that a dog shall not find shelter from a snowstorm, nor a wren find an apology for breakfast." ↩︎
 
 ===Chinese===
-33. 当然，这一度量之尺，落在一个美国人耳中——倘若他碰巧是个轻率之人——听来必定滑稽。因此我记得一个例子：一位美国作者恣意享受了一回小小撒谎的奢侈，硬安到一位英国人头上一种对泰晤士河的浮夸描写——那描写完全按美国式的宏伟观念构建，并以大致如此的话收束："而且，先生，行抵伦敦，这条众水之父阔达至少两浪，其蜿蜒的流程跨越了一百七十英里的惊人距离。"而这位坦率的美国人认为，拿它同密西西比河的规模相比照是公平的。然而，对一则纯属虚构的东西郑重作答，殊不值得；否则人们不妨说：除了疯人院里的英国人，谁也不曾想过在一座岛屿里寻找大陆的河流，因而也不曾想过在流程的长短、或它灌溉的土地之广袤中去寻找泰晤士河独有的壮丽。可是，就算他*果真*荒唐至此，这位美国人本该记起：有一条河，连水量都无从与泰晤士河相比——即台伯河（the Tiber）——却已经设法让它在这个世界上的声名流传了二十五个世纪，其程度至今仍非他自己国度的任何一条河——无论多么腰阔体肥——所能企及。泰晤士河的荣耀，是以它所服务的生民之命运来度量的，以它所支撑的商业来度量，以它所身处的帝国的宏伟来度量——在那帝国之中，它虽远非最大，却是最具影响的河流。我们英格兰邮车的行程，也当依此类尺度来评价，而不是拿一套哥伦比亚——即美洲——的标准移用过来。美国人若想体会他自己的估价落到我们英国人耳中是什么效应，不妨设想一个西伯利亚人这样颂扬他的国家："先生，法兰西和英格兰的这些可怜虫，无论朝哪个方向走上半英里，都免不了撞见一处有饭吃、有房宿的人家；而我们这壮丽国土的高贵荒凉却是这般：在许多方向上，我敢保证，走上千里之遥，一条狗也找不到躲避风雪的地方，一只鹪鹩也寻不见一顿聊以充饥的早点。" ↩︎
+33. 当然，这一度量之尺，落在一个美国人耳中——倘若他碰巧是个轻率之人——听来必定滑稽。因此我记得一个例子：一位美国作者恣意享受了一回小小撒谎的奢侈，硬安到一位英国人头上一种对泰晤士河的浮夸描写——那描写完全按美国式的宏伟观念构建，并以大致如此的话收束：「而且，先生，行抵伦敦，这条众水之父阔达至少两弗隆，其蜿蜒的流程跨越了一百七十英里的惊人距离。」而这位坦率的美国人认为，拿它同密西西比河的规模相比照是公平的。然而，对一则纯属虚构的东西郑重作答，殊不值得；否则人们不妨说：除了疯人院里的英国人，谁也不曾想过在一座岛屿里寻找大陆的河流，因而也不曾想过在流程的长短、或它灌溉的土地之广袤中去寻找泰晤士河独有的壮丽。可是，就算他*果真*荒唐至此，这位美国人本该记起：有一条河，连水量都无从与泰晤士河相比——即台伯河（the Tiber）——却已经设法让它在这个世界上的声名流传了二十五个世纪，其程度至今仍非他自己国度的任何一条河——无论多么腰阔体肥——所能企及。泰晤士河的荣耀，是以它所服务的生民之命运来度量的，以它所支撑的商业来度量，以它所身处的帝国的宏伟来度量——在那帝国之中，它虽远非最大，却是最具影响的河流。我们英格兰邮车的行程，也当依此类尺度来评价，而不是拿一套哥伦比亚——即美洲——的标准移用过来。美国人若想体会他自己的估价落到我们英国人耳中是什么效应，不妨设想一个西伯利亚人这样颂扬他的国家：「先生，法兰西和英格兰的这些可怜虫，无论朝哪个方向走上半英里，都免不了撞见一处有饭吃、有房宿的人家；而我们这壮丽国土的高贵荒凉却是这般：在许多方向上，我敢保证，走上一千英里之遥，一条狗也找不到躲避风雪的地方，一只鹪鹩也寻不见一顿聊以充饥的早点。」 ↩︎
 
 ===Original===
 34. I must observe that the colour of *green* suffers almost a spiritual change and exaltation under the effect of Bengal lights. ↩︎
@@ -209,7 +209,7 @@
 
 41. 我的读者大多数大概都知道比萨（Pisa）圣田墓园（Campo Santo）的历史——它由从耶路撒冷（Jerusalem）运来的一方圣洁之土垒成，那是十字军的崇高虔诚所能祈求或想象的最高战利品。对于不熟悉英国的读者，或者（身为英国人却）不熟悉英国各座大教堂之城的读者，提一句或许是应当的：各大教堂内部的坟墓往往构成一片平坦的石面，车马*本可以*从上面驶过；而少年时代对某一特定大教堂的记忆——我曾见行人穿越其上、货物扛抬而过，正如约莫两个世纪之前人们穿过伦敦圣保罗大教堂（St. Paul's）的正中那样——或许也曾助成我的梦境。 ↩︎
 
-42. 有些读者或许容易凭英语的全部经验，以为"exorcise"（驱遣亡魂）一词的本义是把魂灵放逐到冥府去。并非如此。*自*冥府召出，或者有时以神秘的咒令加以折磨性的强制，才更近于它的本义。 ↩︎
+42. 有些读者或许容易凭英语的全部经验，以为「exorcise」（驱遣亡魂）一词的本义是把魂灵放逐到冥府去。并非如此。*自*冥府召出，或者有时以神秘的咒令加以折磨性的强制，才更近于它的本义。 ↩︎
 
 ===Original===
 43. Many readers will recall, though, at the moment of writing, my own thoughts did *not* recall, the well-known passage in the *Prometheus*﻿
@@ -239,7 +239,7 @@
 
  
 
- "大海万顷波涛无数的欢笑啊！"埃斯库罗斯（Aeschylus）所设想的这笑声究竟是诉诸听觉还是诉诸视觉，已不可确考。 ↩︎
+ 「大海万顷波涛无数的欢笑啊！」埃斯库罗斯（Aeschylus）所设想的这笑声究竟是诉诸听觉还是诉诸视觉，已不可确考。 ↩︎
 
 ===Original===
 44. This, it may be said, requires a corresponding duration of experience; but, as an argument for this mysterious power lurking in our nature, I may remind the reader of one phenomenon open to the notice of everybody﻿—namely, the tendency of very aged persons to throw back and concentrate the light of their memory upon scenes of early childhood, as to which they recall many traces that had faded even to *themselves* in middle life, whilst they often forget altogether the whole intermediate stages of their experience. This shows that naturally, and without violent agencies, the human brain is by tendency a palimpsest. ↩︎
@@ -249,7 +249,7 @@
 ===Chinese===
 44. 或许有人说，这需要相应长度的经验积累；但作为一种论证——证明我们天性之中潜伏着这种神秘的力量——我可以提醒读者注意一件人人皆可观察的现象：即年迈之人有一种倾向，把记忆之光向后抛投、凝聚于幼年时代的光景之上；关于那些光景，他们唤回的许多痕迹，甚至连他们*自己*在中年时也早已淡忘；与此同时，他们却往往把中间全部的人生阶段忘得干干净净。这说明：自然而然、无须任何暴烈的手段，人脑在趋势上便是一个重写本（palimpsest）。 ↩︎
 
-45. 我从不容许自己去贪图任何人的牛，也不贪图他的驴，凡他所有的，一概不贪；那么，一个哲学家就更不该贪图别人的意象或比喻了。因此，我在此把这幅精美的意象——那旋转的轮与闪烁的辐条，华兹华斯先生曾以之喻昼夜飞逝的交替——原璧奉还给华兹华斯先生。我借它用了片刻，为的是给自家的句子点睛；此事既毕，读者可以作证，我即刻便以专为此目的而作的这条注把它奉还。基于同一原则，我常常在封信时向年轻的小姐们借用她们的印章，因为印上必定镌着某种温柔的情味——什么"回忆"啦，"希望"啦，"玫瑰"啦，"重逢"啦；而我的收信人若竟不被印章的辞采所动，那他必是个十足的莽汉，纵然他趣味低劣到对我的辞采充耳不闻，也难逃此责。 ↩︎
+45. 我从不容许自己去贪图任何人的牛，也不贪图他的驴，凡他所有的，一概不贪；那么，一个哲学家就更不该贪图别人的意象或比喻了。因此，我在此把这幅精美的意象——那旋转的轮与闪烁的辐条，华兹华斯先生曾以之喻昼夜飞逝的交替——原璧奉还给华兹华斯先生。我借它用了片刻，为的是给自家的句子点睛；此事既毕，读者可以作证，我即刻便以专为此目的而作的这条注把它奉还。基于同一原则，我常常在封信时向年轻的小姐们借用她们的印章，因为印上必定镌着某种温柔的情味——什么「回忆」啦，「希望」啦，「玫瑰」啦，「重逢」啦；而我的收信人若竟不被印章的辞采所动，那他必是个十足的莽汉，纵然他趣味低劣到对我的辞采充耳不闻，也难逃此责。 ↩︎
 
 ===Original===
 46. This, the reader will be aware, applies chiefly to the cotton and tobacco States of North America; but not to them only: on which account I have not scrupled to figure the sun which looks down upon slavery as *tropical*﻿—no matter if strictly within the tropics, or simply so near to them as to produce a similar climate. ↩︎
@@ -261,7 +261,7 @@
 ===Chinese===
 46. 读者当能觉察，这主要是指北美的植棉州与烟草州而言；但又不限于它们：因此之故，我才毫不犹豫地把俯照奴隶制的太阳描绘为*热带的*——至于它是严格处于热带之内，抑或只是近到足以产生相似的气候，都无关紧要。 ↩︎
 
-47. *σεμυος* 一词在词典中通常释作"可敬的"（venerable）——对女性而言，这算不上一个恭维的形容。但我倾向于认为，它最接近我们所理解的"崇高"（the *sublime*）的观念——一个希腊词*所能*达到的最近距离。 ↩︎
+47. *σεμυος* 一词在词典中通常释作「可敬的」（venerable）——对女性而言，这算不上一个恭维的形容。但我倾向于认为，它最接近我们所理解的「崇高」（the *sublime*）的观念——一个希腊词*所能*达到的最近距离。 ↩︎
 
 48. 这故事与这诗行，现在是或者曾经是众所周知的。一名学童，假期被禁止归家，据推测写下了那首咏归家之狂喜的拉丁抒情诗，并在这般重温那些于他永无实现之日的光景的剧痛之中，咽下了他的最后一息。……读者切勿以为拉丁文标题有什么疵病。它是省略语；其中涵括着 *revisere*（重归）一词或某个近义的词。 ↩︎
 
@@ -273,7 +273,7 @@
 51. Count Massigli (an Austrian officer in the imperial service) about sixty years ago fathomed and attempted to fathom many parts of the Mediterranean and the Atlantic. If I remember rightly, he found the bottom within less than an English mile. ↩︎
 
 ===Chinese===
-49. 参见那名年轻士兵的故事：他挨了军官的一击，便对军官说，"他要叫他后悔的。"（自传速写之末篇《幼年文学》（"Infant Literature"）。） ↩︎
+49. 参见那名年轻士兵的故事：他挨了军官的一击，便对军官说，「他要叫他后悔的。」（《自传随笔》之末篇〈幼年文学〉（Infant Literature）。） ↩︎
 
 50. 在英格兰与苏格兰两国之中，每年有整整三千名儿童被烧死，其故大半在于父母的疏忽。我战栗着，不敢再添上另一个更黑暗的缘由——那是当代奇深的耻辱。 ↩︎
 
@@ -301,7 +301,7 @@
 ===Chinese===
 52. 这一极为触目的现象，五十年来一直有德、英两国的作家反复描述。然而许多读者不曾遇过这类描述；为了*他们*，我添上几句话作说明，至于此现象最好的科学评注，请他们参见大卫·布儒斯特爵士（Sir David Brewster）的《自然魔法》（*Natural Magic*）。这幽灵呈人形而现；倘若来观者不止一人，幽灵便随之倍增；它们列布于天空的碧色底幕之上，或列于正处其方位的任何云朵的暗色底幕之上，或者有时以数英里之外一面岩壁为衬，轮廓极其分明——而比例始终是巨人的。起初，由于距离之遥与形体之巨，每个观者都以为这显现全然独立于自身之外。但很快他便惊异地发觉自己的动作与姿态竟被摹仿；于是豁然醒悟：这幻影不过是他自己被放大了的映像。这位大地诸幽灵中的泰坦任性至极，倏忽而逝，缘由唯其自知，现身之矜羞更甚于奥维德（Ovid）笔下的厄科女神（Lady Echo）。人之所以难得见它，一个缘由必得归于诸条件的凑合——唯有诸条件俱足，这现象才得显现：太阳须近于地平线（单是这一条，便意味着时刻的不便，对于从埃尔宾格罗德（Elbingerode）那样远的地方动身的人而言）；观者必须背向太阳；空气中须含有若干水汽，但分布须*不均匀*。1799 年圣灵降临节（Whitsunday），柯尔律治偕一批来自哥廷根（Goettingen）的英国学生登布罗肯峰（the Brocken），却未能见到幽灵；后来在英国（且在三条件俱同之下），他见到了一个稀有得多的现象，并以以下八行诗描述之。我照一个无误的本子录出（开端的呼语须理解为对一个观念中的形象而发）：
 
- "你莫非竟是无物？你正是这般：
+ 「你莫非竟是无物？你正是这般：
  
  樵夫向西蜿蜒，行于幽谷，
  
@@ -315,7 +315,7 @@
  
  他膜拜这幻影，为它金黄的光泽，
  
- 并且（不自知地）造出他之所追逐。"
+ 并且（不自知地）造出他之所追逐。」
 
 ===Original===
 53. It is singular, and perhaps owing to the temperature and weather likely to prevail in that early part of summer, that more appearances of the spectre have been witnessed on Whitsunday than on any other day. ↩︎
@@ -327,9 +327,9 @@
 ===Chinese===
 53. 有点奇异的是——或许是由于夏初那一段时节大概率盛行的温度与天气——幽灵的显现以圣灵降临节（Whitsunday）一日所见为最多，过于其他任何日子。 ↩︎
 
-54. "巫师之花"与"巫师之祭坛"——这两个名字至今仍附着于布罗肯峰的银莲花，以及诸峰之一附近那块祭坛形的花岗岩碎片之上；而毫无疑问，这两者皆经由古代传统的链环，与异教（Paganism）那些幽暗的史实相连——在那些年代，整个哈茨山（the Hartz）与布罗肯峰，曾在很长的时间里，充当一种凶戾而行将消亡的偶像崇拜的最后避难所。 ↩︎
+54. 「巫师之花」与「巫师之祭坛」——这两个名字至今仍附着于布罗肯峰的银莲花，以及诸峰之一附近那块祭坛形的花岗岩碎片之上；而毫无疑问，这两者皆经由古代传统的链环，与异教（Paganism）那些幽暗的史实相连——在那些年代，整个哈茨山（the Hartz）与布罗肯峰，曾在很长的时间里，充当一种凶戾而行将消亡的偶像崇拜的最后避难所。 ↩︎
 
-55. 凡亨德尔（Handel）的爱好者都无须我告知：他的清唱剧《以色列人在埃及》（"Israel in Egypt"）中有一段合唱以此名为世所习知。唱词是："他降冰雹代雨；火挟着冰雹，沿地面奔行。" ↩︎
+55. 凡亨德尔（Handel）的爱好者都无须我告知：他的清唱剧《以色列人在埃及》（Israel in Egypt）中有一段合唱以此名为世所习知。唱词是：「他降冰雹代雨；火挟着冰雹，沿地面奔行。」 ↩︎
 
 ===Original===
 56. Mother of the World is the Arabic title of Damascus. That it was before Abraham﻿—i.e. already an old establishment much more than a thousand years before the siege of Troy, and than two thousand years before our Christian era﻿—may be inferred from Genesis 15:2; and, by the general consent of all eastern races, Damascus is accredited as taking precedency in age of all cities to the west of the Indus. ↩︎
@@ -339,8 +339,9 @@
 58. Though a Prophet was not *therefore* and in virtue of that character an Evangelist, yet every Evangelist was necessarily in the scriptural sense a Prophet. For let it be remembered that a Prophet did not mean a *Pre*dicter, or *Fore*shower of events, except derivatively and inferentially. What *was* a Prophet in the uniform scriptural sense? He was a man who drew aside the curtain from the secret counsels of Heaven. He declared, or made public, the previously hidden truths of God: and, because future events might chance to involve divine truth, therefore a revealer of future events might happen so far to be a Prophet. Yet still small was that part of a Prophet's functions which concerned the foreshowing of events; and not necessarily *any* part. ↩︎
 
 ===Chinese===
-56. "世界之母"（Mother of the World）是大马士革（Damascus）的阿拉伯尊号。它在亚伯拉罕（Abraham）之先——即早在特洛伊之围一千余年前、在我们基督教纪元两千年前便已是一座古老的城邑——可由《创世记》15:2 推知；而且，经东方一切种族的一致公认，大马士革被尊为印度河以西诸城中年岁最长者。 ↩︎
+56. 「世界之母」（Mother of the World）是大马士革（Damascus）的阿拉伯尊号。它在亚伯拉罕（Abraham）之先——即早在特洛伊之围一千余年前、在我们基督教纪元两千年前便已是一座古老的城邑——可由《创世记》15:2 推知；而且，经东方一切种族的一致公认，大马士革被尊为印度河以西诸城中年岁最长者。 ↩︎
 
 57. 帕尔米拉（Palmyra）其时尚未臻于它希腊式发展的正午辉煌——那辉煌是在其后近奥勒良（Aurelian）之世才有的；但它已是一座尊贵的城了。 ↩︎
 
 58. 先知（Prophet）虽不会*因此*、也不会凭这身份便是一名福音师（Evangelist），然而每一位福音师在经义的意义上都必然是一名先知。因为须记住：先知并不意味着预言之者、或事件的预报之者——那只是派生的、推论的意义。那么，在始终一贯的经义上，先知究竟*是什么*？他乃是一个把帷幕从上天隐秘的谋议之前拉开的人。他宣明——亦即公之于众——上帝先前隐而未彰的真理；而由于未来的事件或许碰巧会牵涉神圣的真理，所以未来事件的启示者才*或许*就此而言算得一名先知。然而，在先知的诸般职能之中，关涉预报事件的那一部分终究是微小的；而且甚至未必构成其中的*任何*部分。 ↩︎
+

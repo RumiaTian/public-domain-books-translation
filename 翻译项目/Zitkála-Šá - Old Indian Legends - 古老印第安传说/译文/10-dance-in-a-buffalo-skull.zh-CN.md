@@ -26,7 +26,8 @@ A pack of wolves, fearing to come nigh this night fire, stood together a little 
 They were feasting and dancing; they were singing and laughing—those funny little furry fellows.
 
 ===Chinese===
-就在那儿，一具巨大的老野牛头骨里，正开着一场欢宴和舞会！小小小小的田鼠们围成圈，就着一面小小的、小小的鼓的咚咚声又唱又跳。他们选中歌手高声唱着欢快的曲子，他们自己就在一旁又说又笑。
+
+就在那儿，一具巨大的老野牛头骨里，正开着一场欢宴和舞会！小小小小的田鼠们围成圈，就着一面小小的、小小的鼓的咚咚声又唱又跳。他们选中的歌手高声唱着欢快的曲子，他们自己就在一旁又说又笑。
 
 他们在那座怪模怪样的舞屋中央生了一小堆明火。光亮从野牛头骨的各个稀奇的眼窝和窟窿里流淌出来。
 

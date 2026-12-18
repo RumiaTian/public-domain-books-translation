@@ -4,7 +4,8 @@
 It was about three hours before noon that the Host began to enter into the pass out of Shadowy Vale by the riverside; and the women and children, and men unfightworthy, stood on the higher ground at the foot of the cliffs to see the Host wend on the way. Of these a many were of the Woodlanders, who were now one folk with them of Shadowy Vale. And all these had chosen to abide tidings in the Vale, deeming that there was little danger therein, since that last slaughter which Folk-might had made of the Dusky Men; albeit Face-of-god had offered to send them all to Burgstead with two score and ten men-at-arms to guard them by the way and to eke out the warders of the Burg.
 
 ===Chinese===
-约莫距正午尚差三个时辰之时，大军开始循河岸边进入出幽谷的隘道；妇女孩童以及不能上阵的男子，都站在崖脚的高处，目送大军启程上路。这些人当中有许多是林中汉子——他们如今已与幽谷之人合为一族。他们都选择留在谷中等候消息，认为自从民强上次对黝暗人那场屠杀之后，此地已无甚危险；虽然面神曾提议将他们悉数送往堡镇，并派五十名兵士沿途护送，兼以充实山堡（burg）的守卫。
+
+约莫距正午尚差三个小时之时，大军开始循河岸边进入出幽谷的隘道；妇女孩童以及不能上阵的男子，都站在崖脚的高处，目送大军启程上路。这些人当中有许多是林中汉子——他们如今已与幽谷之人合为一族。他们都选择留在谷中等候消息，认为自从民强上次对黝暗人那场屠杀之后，此地已无甚危险；虽然面神曾提议将他们悉数送往堡镇，并派五十名兵士沿途护送，兼以充实山堡（burg）的守卫。
 
 ===Original===
 Now the fighting-men of Shadowy Vale were two long hundreds lacking five; of whom two score and ten were women, and three score and ten lads under twenty winters; but the women, though you might scarce see fairer of face and body, were doughty in arms, all good shooters in the bow; and the swains were eager and light-foot, cragsmen of the best, wont to scaling the cliffs of the Vale in search of the nests of gerfalcons and suchlike fowl, and swimming the strong streams of the Shivering Flood; tough bodies and wiry, stronger than most grown men, and as fearless as the best.
@@ -80,7 +81,8 @@ Now when the men of the Host looked from the high place whereon they stood towar
 So the men of the vanward gat them down the hill, and made the best of their way toward the grassy plain through that rocky maze which had once been as a lake of molten glass; and as short as the way looked from above, it was two hours or ever they came out of it on to the smooth turf, and it was moonlight and night ere the House of the Face had gotten on to the greensward.
 
 ===Chinese===
-于是前队之人下了山，竭力穿过那片昔日曾宛如一湖熔融玻璃的乱石迷宫，朝青草地赶去；从上面望去那段路虽显得很短，他们却走了两个时辰才从其中出来踏上平整的草地；待到面神之宅之人踏上那片青草地时，已是月华皎洁的夜里了。
+
+于是前队之人下了山，竭力穿过那片昔日曾宛如一湖熔融玻璃的乱石迷宫，朝青草地赶去；从上面望去那段路虽显得很短，他们却走了两个小时才从其中出来踏上平整的草地；待到面神之宅之人踏上那片青草地时，已是月华皎洁的夜里了。
 
 ===Original===
 There then the Host abode for that night, and after they had eaten lay down on the green grass and slept as they might. Bow-may would have brought the Sun-beam into the booth with some others of the women, but she would not enter it, because she deemed that otherwise the Bride would abide without; and the Bride, when she came up, along with the House of the Steer, beheld the Sun-beam, that Wood-father’s children had made a lair for her without like a hare’s form; and forsooth many a time had she lain under the naked heaven in Shadowy Vale and the waste about it, even as the Bride had in the meadows of Burgdale. So when the Bride was bidden thereto, she went meekly into the booth, and lay there with others of the damsels-at-arms.

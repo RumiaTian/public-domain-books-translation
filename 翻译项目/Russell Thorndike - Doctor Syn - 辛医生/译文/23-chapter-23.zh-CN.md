@@ -11,7 +11,6 @@
 “Certainly not, Jerry, my boy,” replied that lady affably.
 
 ===Chinese===
-
 “说起结实的娃儿，喏，眼前就有一个，”瓦格茨（Waggetts）太太领着司事米普斯（Mipps）走进那间铺沙的客厅时说道。“还真能吃；要长膘，没有比吃更灵的了，米普斯先生，你说是不是？不过，唉，依我看，你身上那点肥膘压根儿不值一提，因为要说谁像法老梦里那几头瘦牛，那头一个就得数你。”
 
 “叫我瘦下来的是苦活儿，瓦格茨太太，”那个阴恻恻的司事答道；“苦活儿，外加费心盘算；这两样沾上一点，对咱们这儿的杰里小哥，也决没有坏处。”
@@ -31,7 +30,6 @@
 “Aye, that I will,” cried young Jerk; “and when I’m a hangman I ain’t a-goin’ to forget my old friend. I’ll come along from the town every Sunday, I will, and we’ll go and hear Parson Syn preach just the same as we does now, and Mister Mipps will show us into the pew, and everybody will turn round and stare at us and say: ‘Why, there goes Hangman Jerk!’ Then we’ll come back and have a bite of supper together, that is providing I don’t have to sup with the squire at the courthouse.”
 
 ===Chinese===
-
 “那就好，”杰尔克说，接着又转向司事，补了一句：“至于盘算嘛，司事先生，您怎么知道我就不会盘算？有的人光顾着自己的盘算，只怕就腾不出工夫来，瞧瞧别人都在干些什么了。我的盘算多着呢，多着呢。白天我琢磨它们，真的，夜里做梦还梦见它们呢。”
 
 “我还瞧出来了，这些盘算叫你得了一手少见的本事——消受瓦格茨太太的吃食，”司事干巴巴地说。
@@ -51,7 +49,6 @@
 “That’s so,” said Mrs. Waggetts, enthusiastically backing the sexton up. “And don’t you forget that he owns a bit of land on the Marsh, and so he’s a Marshman proper.”
 
 ===Chinese===
-
 “那可保不齐，”米普斯插了一句。
 
 “还有，吃完夜宵，我就讲给你们听：这礼拜里我见过什么骇人的场面，干过什么可怕的勾当；我告诉你，司事米普斯要想拿怪谈跟我打平手，可着实不易呢。”
@@ -71,10 +68,9 @@
 “I will listen most certainly,” replied Jerk, “so soon as Mister Mipps gets on with it. I’m all agog to listen, but there’s no use in listenin’ afore he begins, is there now?”
 
 ===Chinese===
-
 “这个我没忘，”米普斯说；“我一向见着那几位说了算的人物，就把刽子手杰尔克的近况报给他们听，让他们明白：论年纪，他固然还是个孩子；论行事，却全然不是孩子了。于是他们也都同意我的看法，瓦格茨太太：不让他享有湿地汉子的全部特权，于理不公。我敢打包票，杰尔克决不会干出配不上那些特权、叫我丢脸的事来。”
 
-“司事先生，等我明白了那特权究竟是什么，兴许我还真就做不到呢。”
+“司事先生，等我明白了那特权究竟是什么，兴许还真不会叫您丢脸呢。”
 
 “你听着，我就讲给你，”司事答道。“好好听着，杰里，”瓦格茨太太又添了一句，“米普斯先生眼下要说的话，多半就要成全你这个人了。”
 
@@ -89,12 +85,11 @@
 “Never, never!” said the sexton with conviction. “But mind you,” he went on, “you has advantages wot I never had. I had to learn all the tricks o’ my trade, and I had to buy my experience. There was no kind friend to teach me my tricks o’ trade, no benevolent old cove wot ’ud pay for my experience. No, I had to buy and learn for myself, but, my stars and garters! afore they’d done with me I had ’em all scared o’ me. Even England hisself didn’t a-relish my tantrums; and when I was in a regular blinder, why, I solemnly believes he was scared froze o’ me. There was only one man my superior in all the time I sailed them golden seas, and that man was Clegg hisself. I served on his ship, you know, Jerk. I was carpenter, master carpenter, mind you, to Clegg hisself﻿—to no less a man than Clegg. And on Clegg’s own ship it were, too. She was called the *Imogene*. I never knew why she was called so. It sounds a high fiddaddley sort o’ name for a pirate ship, but then Clegg was a regular gentleman in his tastes. Why, I remember him sittin’ so peaceful on the roundhouse roof one day a-readin’ of Virgil﻿—and not in the vulgar tongue, neither. He was a-readin’ it in the foreign language wot it was first wrote in, so he told me. And you couldn’t somehow get hold o’ the fact that that benign-lookin’ cove wot was sittin’ there so peaceful a-readin’ learned books had maybe half an hour before strung up a mutineer to the yardarms or made some wealthy fat merchant walk the dirty plank. No, he was a rummun, and no mistake, was that damned old pirate Clegg. But I’d pull my forelock, supposing I had one, all day long to old Clegg, even were I the Archbishop of Canterbury and he only an out-at-heel seadog. Now with England it was different, as I told you, though I’ll own he could beat the devil hisself for blasphemy when he was put out. But I wasn’t afraid o’ him; he was one you could size up like. But Clegg﻿—oh, he was different. Show me the man wot could size up Clegg, and I’d make him Leveller of Romney Marsh, aye, King of England, supposin’ I had the power. There was only one man wot I ever seed wot made Clegg turn a hair, and that was a rascally Cuban priest, but then he had devil powers, he had. Ugh!” And the sexton relapsed into silence. His listeners watched him, and, watching, they saw him shiver. What old scene of horror was flashing before that curious little man’s mind’s eye? Ah, who could tell? No living body, for the crew of the *Imogene* had all died violent deaths one after another in different lands, and since Clegg was hanged at Rye, why, Mipps was the only veteran left of that historical ship of crime, the *Imogene*.
 
 ===Chinese===
-
 “杰里，”司事说，“你这孩子呀，正合我这副心肠。你真该活在我年少的那年头，像我一样出海去，混到我当年混的那帮‘有意思的人物’中间。是啊，他们真是有意思，也真是亡命。他们粗野——粗野得没边儿；可他们赏我的那些拳脚，我一点儿也不记恨。嗐，正是那些拳脚把我锤炼成了个男子汉，小杰尔克。我告诉你，杰里少爷，那些海上冒险家坏是真坏——坏透了，我的老天——没错，什么亡命的海盗、真正的匪徒，诸如此类，一应俱全——可再坏，他们也干了件好事：他们把我锤炼成了男子汉，杰里。若不是那帮凶神恶煞发善心敲掉了我满脑袋的荒唐念头，我压根儿成不了如今这号人物。”
 
 “哦？您还真成不了？”杰里说。
 
-“万万成不了，万万成不了！”司事深信不疑地说。“不过你听着……你有的那些好条件，我从前可没有。我这一行的种种门道，全得自己学；我的经验，全得自己掏钱买。没有哪位好心肠的朋友来教我行里的门道，也没有哪位乐善好施的老爷肯替我的经验付账。没有，我只好自己买、自己学；可是，我的老天老爷！等他们把我磨炼完，我已叫他们个个怕我。连英格兰（England）本人都消受不起我的牛脾气；我一闹到性起、大发雷霆，说真的，我怕是把他吓得魂儿都冻住了。我在那片黄金海域上闯荡的那些年，只有一个人在我之上，那人便是克莱格（Clegg）本人。我在他船上当过差，你知道的，杰尔克。我当的是木匠——货真价实的大木匠，你听清楚——侍候的正是克莱格本人——是克莱格那样顶天的大人物。而且上的还是克莱格自己的船。那船叫作‘伊莫金号’（Imogene）。叫这个名字的缘故，我始终没弄明白。做海盗船的名字，听着倒花里胡哨、文绉绉的；不过话说回来，克莱格这个人，论趣味十足是位正牌绅士。嗐，我记得有一天，他安安静静坐在船尾楼顶上读维吉尔（Virgil）——还不是用大白话读的。他是照那部书当初写就的外国文字读的，这是他亲口告诉我的。你简直没法叫自己相信：那个坐在那里安安静静读学问书的慈眉善目的家伙，兴许半个钟头之前，才把一个叛变的水手吊上帆桁，或是逼着哪个脑满肠肥的富商去走那脏兮兮的跳板。不错，那个该死的老海盗克莱格，实实在在是个怪人，半点不假。可我情愿一天到晚给老克莱格扯额发行礼——假如我还有额发可扯的话——哪怕我是坎特伯雷大主教，他不过是一条磨穿鞋跟的老海狗，我也情愿。至于英格兰么，就像我方才说的，那就另是一回事了；虽说我承认，他发起性来，骂起亵渎神明的话，连魔王本人也得甘拜下风。可我不怕他；他是那种你掂量得透的人物。可克莱格——哦，他可不同。谁能掂量得透克莱格，就指给我看；只要我有那个权柄，我就封他做罗姆尼湿地的平定者，甚至做英格兰的王。我平生只见过一个人，叫克莱格心里发过毛，那是个奸诈的古巴神父；不过他有邪魔的本事，他有。呃！”说罢，司事又沉入了沉默。听的人都望着他；望着望着，只见他浑身一哆嗦。是怎样一幕陈年的恐怖光景，正闪过这个古怪小个子人物的心眼？啊，谁说得上来？活人里没有谁能说；因为伊莫金号的船员们，后来在异国他乡一个接一个死于非命；而克莱格在拉伊（Rye）上了绞架之后，那艘罪恶滔天、史上留名的伊莫金号，便只剩下米普斯这最后一个老兵了。
+“万万成不了，万万成不了！”司事深信不疑地说。“不过你听着……你有的那些好条件，我从前可没有。我这一行的种种门道，全得自己学；我的经验，全得自己掏钱买。没有哪位好心肠的朋友来教我行里的门道，也没有哪位乐善好施的老爷肯替我的经验付账。没有，我只好自己买、自己学；可是，我的老天老爷！等他们把我磨炼完，我已叫他们个个怕我。连英格兰（England）本人都消受不起我的牛脾气；我一闹到性起、大发雷霆，说真的，我怕是把他吓得魂儿都冻住了。我在那片黄金海域上闯荡的那些年，只有一个人在我之上，那人便是克莱格（Clegg）本人。我在他船上当过差，你知道的，杰尔克。我当的是木匠——货真价实的大木匠，你听清楚——侍候的正是克莱格本人——是克莱格那样顶天的大人物。而且上的还是克莱格自己的船。那船叫作‘伊莫金号’（Imogene）。叫这个名字的缘故，我始终没弄明白。做海盗船的名字，听着倒花里胡哨、文绉绉的；不过话说回来，克莱格这个人，论趣味十足是位正牌绅士。嗐，我记得有一天，他安安静静坐在船尾楼顶上读维吉尔（Virgil）——还不是用大白话读的。他是照那部书当初写就的外国文字读的，这是他亲口告诉我的。你简直没法叫自己相信：那个坐在那里安安静静读学问书的慈眉善目的家伙，兴许半个钟头之前，才把一个叛变的水手吊上帆桁，或是逼着哪个脑满肠肥的富商去走那脏兮兮的跳板。不错，那个该死的老海盗克莱格，实实在在是个怪人，半点不假。可我情愿一天到晚给老克莱格扯额发行礼——假如我还有额发可扯的话——哪怕我是坎特伯雷大主教，他不过是一条磨穿鞋跟的老海狗，我也情愿。至于英格兰么，就像我方才说的，那就另是一回事了；虽说我承认，他发起性来，骂起亵渎神明的话，连魔王本人也得甘拜下风。可我不怕他；他是那种你掂量得透的人物。可克莱格——哦，他可不同。谁能掂量得透克莱格，就指给我看；只要我有那个权柄，我就封他做罗姆尼湿地平准官，甚至做英格兰的王。我平生只见过一个人，叫克莱格心里发过毛，那是个奸诈的古巴神父；不过他有邪魔的本事，他有。呃！”说罢，司事又沉入了沉默。听的人都望着他；望着望着，只见他浑身一哆嗦。是怎样一幕陈年的恐怖光景，正闪过这个古怪小个子人物的心眼？啊，谁说得上来？活人里没有谁能说；因为伊莫金号的船员们，后来在异国他乡一个接一个死于非命；而克莱格在拉伊（Rye）上了绞架之后，那艘罪恶滔天、史上留名的伊莫金号，便只剩下米普斯这最后一个老兵了。
 
 ===Original===
 
@@ -107,7 +102,6 @@
 “Couldn’t what?” asked Jerk, whose anxiety for the breakfast dishes’ safety had driven the context of the sexton’s speech from his mind.
 
 ===Chinese===
-
 “劳驾，米普斯先生，咱们回到手头的正事上来吧，”瓦格茨太太说；“虽说说真的，你高谈哲理、训世说教，我听上一整天也乐意，可小杰尔克早就心痒难耐了。是不是，杰里？”
 
 “正是，”小杰尔克答道。“请接着讲，司事先生。”
@@ -127,7 +121,6 @@
 “Please get on, Mister Sexton,” said Jerry, feeling rather important.
 
 ===Chinese===
-
 “在海上那样大闹过一场之后，办不到再过那种单调乏味的日子。”
 
 “可您不是过上了么，司事先生，不光学上了，眼下还正过着呢，”小杰尔克回道，话里带着几分挖苦。
@@ -147,7 +140,6 @@
 “Why, what a talky old party I’ve become. Time was when I never uttered a word﻿—but do﻿—ah, I was one to do. And much and quick I did, too.”
 
 ===Chinese===
-
 “对，讲啊，讲啊，”瓦格茨太太跟着催道，“我正眼巴巴要听他怎么接这话呢。”
 
 “这还用得着疑心？我就不疑心，”米普斯答道。“我拿我这颗脑袋打赌，他准像个男子汉似的接下来。是不是，杰里·杰尔克，啊？”
@@ -167,7 +159,6 @@
 “Well,” said the sexton, “I must begin with the Marsh﻿—the Romney Marsh. No one knows better than you do that she’s a queer sort of a corner, is Romney Marsh. I’ve seen you a-prowlin’ and a-nosin’ about on her. You scented excitement, you did, on the Marsh. You smelt out a mystery, and like a lad of adventurous spirit you wanted to find out the meanin’ of it all. Very natural. I should have done the same when I was a lad. Well, now the whole business is this: the Marsh don’t approve of folks a-nosin’ and a-prowlin’ after her secrets, see?” And the sexton’s face grew suddenly fierce: all those lines of quizzical humour vanished from around that peculiar mouth and left a face of diabolical cruelty, of cunning, and of deceit. But Jerk was not easily unnerved or put out of countenance. There was something about Mipps that put him on his mettle and stimulated him. He liked Mipps, but he liked to keep even with him, for his own self-respect, which was very great, for in some things Jerry Jerk was most inordinately proud.
 
 ===Chinese===
-
 “这一点我们清楚得很，多谢，司事先生，”杰里说。“就是说，前提是我们知道您的保证靠得住。”
 
 “这你尽管放一百二十个心，”米普斯说，“你还可以放心的另一样是：往后咱们合伙打交道，只要你跟我行的是一条直航道，我就一准儿站在你这一边。”
@@ -187,12 +178,11 @@
 “He does that certainly,” agreed the sexton. “But whether or no he’s the power what brings luck to the Marshmen﻿—Marshmen, mind you, worthy of the name﻿—neither you nor me nor nobody can tell. Sufficient for us that the Marsh is ruled by a power, a mysterious power, wot brings gold and to spare to the Marshmen’s pockets.”
 
 ===Chinese===
-
 “哦，湿地不喜欢了，是吗？那么湿地上的权柄，又是何人何物，会这样跟您说呢？”
 
 “湿地至高的主宰——那位没有名字的人物：种种大计经他的手无不成，他的儿郎们个个兴旺发达。”
 
-“那想必就是乡绅了，”杰里应得飞快，“他是湿地斯科特人的平定者（Leveller of Marsh Scotts），对吧？湿地人的法律都是他立的，对吧？”
+“那想必就是乡绅了，”杰里应得飞快，“他是湿地税平准官（Leveller of Marsh Scotts），对吧？湿地人的法律都是他立的，对吧？”
 
 “这个自然，”司事附和道。“可他究竟是不是给湿地汉子带来好运的那股势力——湿地汉子，你听清楚，得是名副其实的湿地汉子——不管你、我，还是随便哪个，都说不准。够咱们受用的只有一条：这片湿地由一股势力管着，一股神秘的势力，它把金子大把大把地送进湿地汉子的腰包，还绰绰有余。”
 
@@ -207,7 +197,6 @@
 “You’ll be given a horse, and you’ll ride with the Marsh witches, learn their trade, and be apprenticed to their callin’.”
 
 ===Chinese===
-
 “啊，这么说，”杰里两眼放光，“我猜对了。湿地上当真有走私贩子。”
 
 “有的，”司事道；“而且个个家底殷实，虽说你绝计猜不出来；个个胆大包天、爱闯爱冒险，日子过得撒欢儿一般快活，又谈不上有什么危险；因为这门大买卖从头到尾由一颗高明的头脑掌着舵，那颗脑袋像是从来不出岔子。也正是这同一颗高明的头脑点了头，让你来分享湿地的特权，我这才奉命来招募你。”
@@ -227,7 +216,6 @@
 “Aye, it’s well and wise, too, and I’ll tell you. If it was to your advantage to betray us﻿—to that captain p’raps﻿—well, I daresay you’d do it now, wouldn’t you?”
 
 ===Chinese===
-
 “您又怎么知道，我不会多嘴多舌，把您和您那伙人统统送上绞架呢？”杰里放胆问道。
 
 “因为我们掂量过你这个人，掂量过了，我们不疑心你会背叛。就算疑心，对我们也没什么大碍；只是我要是在你身上看走了眼、失了望，那可真要难过得慌，因为我敢说，我记不得几时曾像对你这样称心过哪个年轻人。你就是我的心头好，杰里，就是。跟我当年在你这个岁数的时候一模一样：冒险入了迷，一心想过真正男子汉的日子。”
@@ -247,7 +235,6 @@
 “You’d have a good number to get, my lad,” laughed the sexton. “But it’s no use a-harguin’ like this. You won’t betray us when it don’t serve your turn to do so, and it won’t do that, ’cos we has very fine prospects open for you, and advantages. Why, we can set you in the way of rollin’ in a coach before we’ve done with you, and who knows, years hence, when you’re older than you be now, who knows but what you might not succeed to the headship. If anything was to happen to the great chief wot’s to prevent you from takin’ his place, eh? You’re smart, ain’t you? There’s no gainsayin’ that, now, is there, Missus Waggetts?”
 
 ===Chinese===
-
 “我不知道，”杰尔克说；“那得看情况。不过兴许我真会干。谁说得准呢，是不是？”
 
 “是啊，谁也说不准。说得对。可有一样你会知道：任你逃到天涯海角，任你藏得再好，早晚我们会逮住你；逮住你的那一天，你就只有速死的份儿了——这你尽管信得真真的。”
@@ -267,7 +254,6 @@
 “The great scheme of wool-runnin’,” said Mr. Mipps.
 
 ===Chinese===
-
 “是没得说的，”那位太太答道。
 
 “那就听我一句忠告——听一个老冒险家掏心窝子的忠告——入伙吧。”
@@ -287,7 +273,6 @@
 “I didn’t say that,” retorted the sexton. “I merely remarked that we didn’t want him no more. And now just give me your attention. I’ve every reason to believe, and so has the great chief that I work for, that you are gettin’ very thick with that swab of a King’s captain. Well, now, don’t go suddenly a-givin’ him the cold shoulder, do you see? You can’t drop a friend all at once like a hot potato without excitin’ the gossip and suspicion of folk; so remember what I says and keep civil to him. But it’s my opinion that after tonight you’ll know which side you be on, for once get the thrill of the demon ride and you’ll not want to get dismissed. Besides, gettin’ dismissed by our chief ain’t exactly what you might term a pleasant form of bein’ entertained.”
 
 ===Chinese===
-
 “啊，”杰里叹了口气，“我猜也是这个。那我该干些什么呢——当然是假定我愿意入伙。”
 
 “骑兵一队里正有个空缺——你瞧，少一个人手，马倒是现成的。那是拉什（Rash）先生的马；我们把那位学堂先生请了出去，马留了下来。他不是我们的人，你明白，所以我们发觉再也用不着他了。”
@@ -307,7 +292,6 @@
 “Frighten folk from the Marsh when the ponies are trottin’ under the wool packs.”
 
 ===Chinese===
-
 “那我干什么呢，司事先生？”
 
 “到时候自会样样告诉你。”
@@ -327,7 +311,6 @@
 “That’s the ticket, my lad. Pack ’em all up on ponies and bring back coffins full of spirit from France.”
 
 ===Chinese===
-
 “羊毛包又是打哪儿来的？”
 
 “湿地上差不多每个农庄都有一份。”
@@ -347,7 +330,6 @@
 “Exactly; and as folk ain’t particular fond of amusin’ themselves with a sight of dead ’uns they lets my coffins alone, do you see, and the spirit is treated with every respect and is allowed to go on its way very snug and all knocked up most particular solid.”
 
 ===Chinese===
-
 “一棺材一棺材的烧酒，打法国运回来？”那孩子惊得重复了一遍。
 
 “可不是，所以我才是棺材匠嘛。一口钉死了的棺材，你指望里头是什么？”
@@ -367,7 +349,6 @@
 “Gold and the time of your life.”
 
 ===Chinese===
-
 “这一切的头儿，就是那位乡绅，对不对？”
 
 “这话我可从来没说过，”司事赶忙答道；“这个题目，你想得越少、说得越少越好；因为凡知道大头领是谁的人，宁可自己戳瞎双眼，也不肯出卖他；所以别拿这种念头去绊你年轻的前程。你只消记牢一件事：服从。”
@@ -387,7 +368,6 @@
 “At half-past twelve at Old Tree Cottage; but don’t go to the coffin-shop side. Tap at the back kitchen window.”
 
 ===Chinese===
-
 “那我几时动身？”
 
 “就在今晚。”
@@ -405,7 +385,6 @@
 And a minute afterward he was gone and Jerk was sent by Mrs. Waggetts into the bar to polish up the tankards.
 
 ===Chinese===
-
 “您说，十二点半？”
 
 “就是这个时候，”米普斯答道，一面伸出双手，把杰尔克的手抓在自己两手当中。“我一眼就瞧得出来，往后这桩‘大事’，你准办得风风光光——要知道，我们这一行办的可正是丧家的大事。”

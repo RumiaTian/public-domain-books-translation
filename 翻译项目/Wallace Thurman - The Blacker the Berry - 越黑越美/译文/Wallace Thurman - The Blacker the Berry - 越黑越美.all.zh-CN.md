@@ -40,7 +40,8 @@ But of course she couldn’t have worn blue or black when the call was for the w
 As she thought of these things, Emma Lou glanced at those who sat to the right and to the left of her. She envied them their obvious elation, yet felt a strange sense of superiority because of her immunity for the moment from an ephemeral mob emotion. Get a diploma?—What did it mean to her? College?—Perhaps. A job?—Perhaps again. She was going to have a high school diploma, but it would mean nothing to her whatsoever. The tragedy of her life was that she was too black. Her face and not a slender roll of ribbon-bound parchment was to be her future identification tag in society. High school diploma indeed! What she needed was an efficient bleaching agent, a magic cream that would remove this unwelcome black mask from her face and make her more like her fellow men.
 
 ===Chinese===
-埃玛·卢比以往任何时候都更痛切地感到，自己那身乌亮漆黑的皮肤多少是种拖累，而自己同周围的人如此显著的肤色差异，更是不折不扣的诅咒。倒不是她介意做黑人——既是黑人，就免不了有黑皮肤——她介意的是自己太黑了。她不明白为什么会这样，不明白那些接生的人怎么就那么狠心：大自然调色盘上明明有那么多讨人欢喜的颜色，他们却偏偏像把她往靛蓝墨水里蘸过似的。从遗传上说，这也讲不通：她母亲相当白皙，外婆也一样，舅舅也一样，舅舅的儿子也一样；可他们谁都没有一个黑皮肤的父亲。母亲当年为什么偏偏要嫁给一个黑人？镇上明明有的是像样的棕色皮肤男人。她倒不是特别巴望有一个「浅黄肤色」（high yaller）的父亲，可总该为她着想，找个更折中些的呀。
+
+埃玛·卢比以往任何时候都更痛切地感到，自己那身乌亮漆黑的皮肤多少是种拖累，而自己同周围的人如此显著的肤色差异，更是不折不扣的诅咒。倒不是她介意做黑人——既是黑人，就免不了有黑皮肤——她介意的是自己太黑了。她不明白为什么会这样，不明白那些接生的人怎么就那么狠心：大自然调色盘上明明有那么多讨人欢喜的颜色，他们却偏偏像把她往靛蓝墨水里蘸过似的。从遗传上说，这也讲不通：她母亲相当白皙，外婆也一样，舅舅也一样，舅舅的儿子也一样；可他们谁都没有一个黑皮肤的父亲。母亲当年为什么偏偏要嫁给一个黑人？镇上明明有的是像样的棕色皮肤男人。她倒不是特别巴望有一个“浅黄肤色”（high yaller）的父亲，可总该为她着想，找个更折中些的呀。
 
 后悔她这身黑的，也不止她一个。为自己皮肤的颜色哀叹悲戚，是这个家族沾染来的习性。为了减轻这不幸的状况，能想的法子都想了，凡是有人提议的药方都用遍了；可她的皮肤任凭漂白、搓洗、扑粉，依然黑——不褪色的黑——一如大自然的安排与造化。
 
@@ -60,15 +61,15 @@ She came to with a start. The principal had called her name and stood smiling do
 The principal had called her name again, more sharply than before and his smile was less benevolent. The girl who sat to the left of her nudged her. There was nothing else for her to do but to get out of that anchoring chair and march forward to receive her diploma. But why did the people in the audience have to stare so? Didn’t they all know that Emma Lou Morgan was Boise high school’s only nigger student? Didn’t they all know—but what was the use. She had to go get that diploma, so summoning her most insouciant manner, she advanced to the platform center, brought every muscle of her lithe limbs into play, haughtily extended her shiny black arm to receive the proffered diploma, bowed a chilly thanks, then holding her arms stiffly at her sides, insolently returned to her seat in that forboding white line, insolently returned once more to splotch its pale purity and to mock it with her dark, outlandish difference.
 
 ===Chinese===
-「埃玛·卢·摩根。」
+
+“埃玛·卢·摩根。”
 
 她猛地回过神来。校长念到了她的名字，正垂目含笑、一脸慈祥地望着她。什么人——她知道准是巴迪表弟，那个蠢东西——在鼓掌，轻轻地、气人地鼓着掌。还有人嗤嗤地笑。
 
-「埃玛·卢·摩根。」
+“埃玛·卢·摩根。”
 
 校长又念了一遍她的名字，比刚才更严厉，笑容也没那么慈祥了。坐在她左边的姑娘用胳膊肘碰了碰她。她没有别的办法，只好从那把钉住她的椅子里挣出来，走上前去领文凭。可台下的人干吗要那样盯着她瞧？他们难道不知道埃玛·卢·摩根是博伊西中学唯一的黑鬼学生（译注：原文 nigger，对黑人的种族蔑称，作者如实记录，以呈现肤色歧视语境下的真实世态）？他们难道不知道——可是说了又有什么用。她总得去把文凭领了。于是她摆出最满不在乎的神气，走到台中央，把轻巧四肢的每一块筋肉都调动起来，傲然伸出她那黑亮的胳膊去接递来的文凭，冷冷一躬算是道谢，然后双臂僵直地贴在身侧，放肆地回到那行透着凶兆的白衣队伍里去，放肆地回去，再一次玷污那片惨白的纯净，用她黑黢黢的、蛮荒的不同向它示威。
 
----
 ===Original===
 Emma Lou had been born in a semi-white world, totally surrounded by an all-white one, and those few dark elements that had forced their way in had either been shooed away or else greeted with derisive laughter. It was the custom always of those with whom she came into most frequent contact to ridicule or revile any black person or object. A black cat was a harbinger of bad luck, black crape was the insignia of mourning, and black people were either evil niggers with poisonous blue gums or else typical vaudeville darkies. It seemed as if the people in her world never went halfway in their recognition or reception of things black, for these things seemed always to call forth only the most extreme emotional reactions. They never provoked mere smiles or mere melancholy, rather they were the signal either for boisterous guffaws or pain-induced and tear-attended grief.
 
@@ -79,13 +80,14 @@ She had also began to wonder if it was because of his blackness that he had neve
 Emma Lou’s maternal grandparents, Samuel and Maria Lightfoot, were both mulatto products of slave-day promiscuity between male masters and female chattel. Neither had been slaves, their own parents having been granted their freedom because of their rather close connections with the white branch of the family tree. These freedmen had migrated into Kansas with their children, and when these children had grown up they in turn had joined the westward-ho parade of that current era, and finally settled in Boise, Idaho.
 
 ===Chinese===
-埃玛·卢生在一个半白的世界里，四面又给一个全白的世界团团围住；那少数硬挤进来的黑色成分，不是被嘘走，就是被人报以嘲弄的大笑。她最常接触的那些人，向来以取笑或咒骂任何黑色的人与物为惯例。黑猫是噩运的先兆，黑纱是服丧的记号，黑人呢，不是长着毒蓝牙龈的凶恶黑鬼，就是杂耍舞台上那种典型做派的黑佬（darky，对黑人的轻慢称呼）。生活在她那个世界里的人，对待黑色事物的态度似乎从来没有折中过，因为这些事物唤起的向来只有最极端的情绪反应。它们从不只叫人微微一笑或淡淡一愁，而是要么引来哄堂大笑，要么招致撕心裂肺、以泪洗面的悲恸。
 
-这一点埃玛·卢早就越来越明白了，只是她那还不成熟的心智，始终没有完全领会它全部的、对她而言悲惨的意义。头一桩便是她父亲的事——人家都管他叫「老黑吉姆·摩根」——埃玛·卢常常纳闷，家里议论到的所有人里，为什么偏偏一提到他，口气总像他那身黑就注定他活该得不到旁人的尊重似的。
+埃玛·卢生在一个半白的世界里，四面又给一个全白的世界团团围住；那少数硬挤进来的黑色成分，不是被嘘走，就是被人报以嘲弄的大笑。她最常接触的那些人，向来以取笑或咒骂任何黑色的人与物为惯例。黑猫是噩运的先兆，黑纱是服丧的记号，黑人呢，不是长着毒蓝牙龈的凶恶黑鬼，就是杂耍舞台上那种典型做派的黑仔（darky，对黑人的轻慢称呼）。生活在她那个世界里的人，对待黑色事物的态度似乎从来没有折中过，因为这些事物唤起的向来只有最极端的情绪反应。它们从不只叫人微微一笑或淡淡一愁，而是要么引来哄堂大笑，要么招致撕心裂肺、以泪洗面的悲恸。
 
-她也开始犯疑：他之所以在她记忆里无影无踪，是不是也因为那身黑。她打听，得到的回答总不能教人满意。「你父亲不是个好东西。」「他丢下了你妈，你生下没多久就跑了。」而这些话的前前后后，总要加上些这样的骂名：「没出息的黑东西」，或是「他那身赖皮黑肉真该死」。全家只有一个人不这样讲她父亲，那就是乔舅舅；而舅舅也恰是家里唯一让她觉得亲近的人，因为只有他，似乎从不惋惜、哀叹或取笑她的黑皮肤。哀叹的是外婆，惋惜的是母亲，取笑的是巴迪表弟和她的玩伴们——白人玩伴有，有色玩伴也有。
+这一点埃玛·卢早就越来越明白了，只是她那还不成熟的心智，始终没有完全领会它全部的、对她而言悲惨的意义。头一桩便是她父亲的事——人家都管他叫“老黑吉姆·摩根”——埃玛·卢常常纳闷，家里议论到的所有人里，为什么偏偏一提到他，口气总像他那身黑就注定他活该得不到旁人的尊重似的。
 
-埃玛·卢的外祖父母塞缪尔·莱特富特和玛丽亚·莱特富特，都是奴隶时代男主人同女奴苟且的产物，是黑白混血儿。两人自己没当过奴隶——他们的父母因为同家族里白人一支关系颇近，早已获释。这些获了自由的人带着儿女迁到堪萨斯；儿女长大成人后，又赶上了那个年代「向西部去」的洪流，最终在爱达荷的博伊西落了脚。
+她也开始犯疑：他之所以在她记忆里无影无踪，是不是也因为那身黑。她打听，得到的回答总不能教人满意。“你父亲不是个好东西。”“他丢下了你妈，你生下没多久就跑了。”而这些话的前前后后，总要加上些这样的骂名：“没出息的黑东西”，或是“他那身赖皮黑肉真该死”。全家只有一个人不这样讲她父亲，那就是乔舅舅；而舅舅也恰是家里唯一让她觉得亲近的人，因为只有他，似乎从不惋惜、哀叹或取笑她的黑皮肤。惋惜的是外婆，哀叹的是母亲，取笑的是巴迪表弟和她的玩伴们——白人玩伴有，有色玩伴也有。
+
+埃玛·卢的外祖父母塞缪尔·莱特富特和玛丽亚·莱特富特，都是奴隶时代男主人同女奴苟且的产物，是黑白混血儿。两人自己没当过奴隶——他们的父母因为同家族里白人一支关系颇近，早已获释。这些获了自由的人带着儿女迁到堪萨斯；儿女长大成人后，又赶上了那个年代“向西部去”的洪流，最终在爱达荷的博伊西落了脚。
 
 ===Original===
 Samuel and Maria, like many others of their kind and antecedents, had had only one compelling desire, which motivated their every activity and dictated their every thought. They wished to put as much physical and mental space between them and the former home of their parents as was possible. That was why they had left Kansas, for in Kansas there were too many reminders of that which their parents had escaped and from which they wished to flee. Kansas was too near the former slave belt, too accessible to disgruntled southerners, who, deprived of their slaves, were inculcated with an easily communicable virus, nigger hatred. Then, too, in Kansas all Negroes were considered as belonging to one class. It didn’t matter if you and your parents had been freedmen before the Emancipation Proclamation, nor did it matter that you were almost three-quarters white. You were, nevertheless, classed with those hordes of hungry, ragged, ignorant black folk arriving from the South in such great numbers, packed like so many stampeding cattle in dirty, manure-littered box cars.
@@ -99,15 +101,16 @@ There was of course in such a small and haphazardly populated community some soc
 Emma Lou’s grandmother then, holding herself aloof from the inmates of “Whore Row,” and not wishing to associate with such as old Mammy Lewis’ daughters, who did most of the town wash, and others of their ilk, was forced to choose her social equals slowly and carefully. This was hard, for there were so few Negroes in Boise anyway that there wasn’t much cream to skim off. But as the years passed, others, who, like Maria and her husband, were mulatto offsprings of mulatto freedmen seeking a freer land, moved in, and were soon initiated into what was later to be known as the blue vein circle, so named because all of its members were fair-skinned enough for their blood to be seen pulsing purple through the veins of their wrists.
 
 ===Chinese===
+
 塞缪尔和玛丽亚，同他们那种出身、那种来历的许多人一样，只有一个压倒一切的愿望，它左右着他们的一举一动，支配着他们的一念一想：恨不得在身体上和心智上，都离他们父母的旧居越远越好。他们之所以离开堪萨斯，就为着这个。在堪萨斯，他们父母所逃离、他们自己也想逃离的那个东西，留下的痕迹太多了。堪萨斯离原先的蓄奴地带太近，那些被夺走奴隶、满肚子怨气的南方人太容易到达；这些人身上带着一种一染就上的病毒——对黑鬼的仇恨。再说，在堪萨斯，所有黑人一概被划成一个阶级。你和你父母早在《解放黑人奴隶宣言》之前就是自由民也好，你身上流着将近四分之三的白人血也好，都无济于事。你照样被归进那群从南方大批涌来的饥馑、褴褛、愚昧的黑人堆里——他们挤在污秽的、粪迹斑斑的棚车里，像惊逃的牲口一般被运来。
 
 埃玛·卢的外祖父母就是从这一切里逃出来的，逃进了落基山区的诸州——那是新近解放的黑奴们够不着的地方，何况他们大多相信，世界到梅森-迪克森线以北几英里就到了头。再说，落基山区不仅够不着这群喧腾发臭、新近解放的摘棉工和种植园苦力，而且那里住的是拓荒者——从东部来的、结实的觅地人与淘金客，一路向西，永远向西，去寻他们的黄金国（El Dorado）；他们忙着这桩事业，顾不上为种族问题动肝火，除非经济因素把事情逼到眼前。
 
 于是塞缪尔和玛丽亚便进了落基山区一块鲜为人知的腹地，在博伊西安顿下来。那时的博伊西，不过是印第安人和白人做买卖的一个货栈，是左近牛仔、牧羊人和矿工寻欢作乐的红灯中心。塞缪尔开酒馆发了家。玛丽亚拉扯起一个家，并开始为一支日后的黑人上流社交队伍搜罗核心成员。
 
-在这样一个人口稀少又杂乱凑成的社区里，白人与黑人之间自然有些社交上的混杂。白人赌徒同黑人赌徒一起掷骰子，发法罗牌时合伙做手脚，还结成同盟一起去算计轮盘。白人男人同黑人男人亲亲热热地同进酒馆和舞厅。白人女人同黑人女人一起从「窑子街」（Whore Row）那些偷工减料的木板房和圆木小屋的门口、窗口探出身来。白人主妇同黑人主妇隔着后院栅栏闲磕牙，互通有无地借些家用零碎。可再高一层的社交往来就没有了。拖脚萨尔（Slue-foot Sal）——「窑子街」上最走红的浅黄肤色姑娘——尽可以同爱尔兰佩格和金发莉兹称姐道妹；可是丈夫开着全镇唯一布店的埃莫斯·詹姆斯太太，就万万不能同有色人塞缪尔·莱特富特太太——丈夫开酒馆的——过分亲近了。这又不是两家丈夫营生的差别问题：埃莫斯·詹姆斯太太照旧同白人阿瑟·埃默里太太来往，她丈夫也开酒馆。这纯粹是个肤色问题。
+在这样一个人口稀少又杂乱凑成的社区里，白人与黑人之间自然有些社交上的混杂。白人赌徒同黑人赌徒一起掷骰子，发法罗牌时合伙做手脚，还结成同盟一起去算计轮盘。白人男人同黑人男人亲亲热热地同进酒馆和舞厅。白人女人同黑人女人一起从“窑子街”（Whore Row）那些偷工减料的木板房和圆木小屋的门口、窗口探出身来。白人主妇同黑人主妇隔着后院栅栏闲磕牙，互通有无地借些家用零碎。可再高一层的社交往来就没有了。拖脚萨尔（Slue-foot Sal）——“窑子街”上最走红的浅黄肤色姑娘——尽可以同爱尔兰佩格和金发莉兹称姐道妹；可是丈夫开着全镇唯一布店的埃莫斯·詹姆斯太太，就万万不能同有色人塞缪尔·莱特富特太太——丈夫开酒馆的——过分亲近了。这又不是两家丈夫营生的差别问题：埃莫斯·詹姆斯太太照旧同白人阿瑟·埃默里太太来往，她丈夫也开酒馆。这纯粹是个肤色问题。
 
-这么一来，埃玛·卢的外祖母既不肯同「窑子街」里的姐妹们厮混，又不愿同刘易斯大婶（Mammy Lewis）家那类承包了镇上大半洗衣活儿的女儿们之流交往，便只好慢慢地、仔仔细细地挑选自己的社交同侪。这很难，因为博伊西的黑人本来就少，能撇出来的奶油更没多少。但年复一年，另一些像玛丽亚夫妇一样、寻觅更自由土地的黑白混血自由民的混血后代也迁了进来，很快就被接纳进日后所谓「蓝筋会」（blue vein circle）的圈子——得了这个名字，是因为会中成员个个肤色浅得能看见自己手腕皮下青紫跳动的血脉。
+这么一来，埃玛·卢的外祖母既不肯同“窑子街”里的姐妹们厮混，又不愿同刘易斯大婶（Mammy Lewis）家那类承包了镇上大半洗衣活儿的女儿们之流交往，便只好慢慢地、仔仔细细地挑选自己的社交同侪。这很难，因为博伊西的黑人本来就少，能撇出来的奶油更没多少。但年复一年，另一些像玛丽亚夫妇一样、寻觅更自由土地的黑白混血自由民的混血后代也迁了进来，很快就被接纳进日后所谓“蓝筋会”（blue vein circle）的圈子——得了这个名字，是因为会中成员个个肤色浅得能看见自己手腕皮下青紫跳动的血脉。
 
 ===Original===
 Emma Lou’s grandmother was the founder and the acknowledged leader of Boise’s blue veins, and she guarded its exclusiveness passionately and jealously. Were they not a superior class? Were they not a very high type of Negro, comparable to the persons of color group in the West Indies? And were they not entitled, ipso facto, to more respect and opportunity and social acceptance than the more pure blooded Negroes? In their veins was some of the best blood of the South. They were closely akin to the only true aristocrats in the United States. Even the slave masters had been aware of and acknowledged in some measure their superiority. Having some of Marse George’s blood in their veins set them apart from ordinary Negroes at birth. These mulattoes as a rule were not ordered to work in the fields beneath the broiling sun at the urge of a Simon Legree lash. They were saved and trained for the more gentle jobs, saved and trained to be ladies’ maids and butlers. Therefore, let them continue this natural division of Negro society. Let them also guard against unwelcome and degenerating encroachments. Their motto must be “Whiter and whiter every generation,” until the grandchildren of the blue veins could easily go over into the white race and become assimilated so that problems of race would plague them no more.
@@ -117,7 +120,8 @@ Maria had preached this doctrine to her two children, Jane and Joe, throughout t
 So Samuel had remained adamant and the two carefully reared scions of Boise’s first blue vein family had of necessity sought their mates among the lower orders. However, Joe’s wife was not as undesirable as Emma Lou’s father, for she was almost three-quarters Indian, and there was scant possibility that her children would have revolting dark skins, thick lips, spreading nostrils, and kinky hair. But in the case of Emma Lou’s father, there were no such extenuating characteristics, for his physical properties undeniably stamped him as a full blooded Negro. In fact, it seemed as if he had come from one of the few families originally from Africa, who could not boast of having been seduced by some member of the southern aristocracy, or befriended by some member of a strolling band of Indians.
 
 ===Chinese===
-埃玛·卢的外祖母是博伊西蓝筋会的创始人，也是公认的领袖，她以极度的热忱和猜忌守护着它的排他性。他们难道不是个更高的阶级？难道不是黑人里极高等的一种，比得上西印度群岛的「有色人」群体？难道不因此就有资格得到比血统更纯的黑人更多的尊重、机会和社会接纳？他们的血管里流着南方一些最好的血统。他们同合众国唯一真正的贵族沾亲带故。连当年的奴隶主都多少察觉并承认他们的优越。血管里有几滴乔治老爷（Marse George，指种植园主人）的血，就使他们生来有别于寻常黑人。这些黑白混血儿照例不被驱赶到毒日头底下的田里，去挨西蒙·勒格里（Simon Legree，《汤姆叔叔的小屋》中的残暴监工）式皮鞭的抽打。他们被留出来、调教去干更轻省的差事——留出来调教成太太们的贴身女仆和管家。因此，就让黑人社会的这种自然分工延续下去吧。也要警惕那些不受欢迎的、致人堕落的侵犯。他们的座右铭必须是「一代更比一代白」，直到蓝筋人家的孙儿孙女们可以轻而易举地跨进白人种族、被同化掉，从此种族问题再也不来纠缠他们。
+
+埃玛·卢的外祖母是博伊西蓝筋会的创始人，也是公认的领袖，她以极度的热忱和猜忌守护着它的排他性。他们难道不是个更高的阶级？难道不是黑人里极高等的一种，比得上西印度群岛的“有色人”群体？难道不因此就有资格得到比血统更纯的黑人更多的尊重、机会和社会接纳？他们的血管里流着南方一些最好的血统。他们同合众国唯一真正的贵族沾亲带故。连当年的奴隶主都多少察觉并承认他们的优越。血管里有几滴乔治老爷（Marse George，指种植园主人）的血，就使他们生来有别于寻常黑人。这些黑白混血儿照例不被驱赶到毒日头底下的田里，去挨西蒙·勒格里（Simon Legree，《汤姆叔叔的小屋》中的残暴监工）式皮鞭的抽打。他们被留出来、调教去干更轻省的差事——留出来调教成太太们的贴身女仆和管家。因此，就让黑人社会的这种自然分工延续下去吧。也要警惕那些不受欢迎的、致人堕落的侵犯。他们的座右铭必须是“一代更比一代白”，直到蓝筋人家的孙儿孙女们可以轻而易举地跨进白人种族、被同化掉，从此种族问题再也不来纠缠他们。
 
 玛丽亚在简和乔这一双儿女成长的年月里，把这个教义灌输个不停；所以后来兄妹俩——先是乔，接着是埃玛·卢的母亲——娶的嫁的都不是黑白混血儿，而是一个红铜棕、一个蓝黑的时候，她当场垮倒，也就情有可原了。这多少也是没法子的事：轮到春心萌动的时候，手边偏偏一个像样的蓝筋会子弟也没有。他们年少的同伴大多被送去外地上学，或者去东部城市谋前程了；留下来的那几个，也早都各自觅定了终身伴侣。玛丽亚早料到会有这一着，曾劝塞缪尔把简和乔送到东部什么寄宿学校去，可塞缪尔死活不肯。他对孩子会在寄宿学校里学些什么、又有多少机会去实践所学，自有一番见解。不错，在博伊西的公立学校里，他们或许同样能学到那些本事；可住在家里，就不得不受些父母的管束，学以致用的机会总要打折扣。在塞缪尔看来，家里阁楼上的一张帆布小床，总比寄宿学校宿舍里一张铁架子四柱大床，更叫一个成长中的孩子睡得安稳。
 
@@ -131,13 +135,13 @@ Despite the rancor of her mother and the whispering of her mother’s friends, J
 Her birth had served no good purpose. It had driven her mother back to seek the confidence and aid of Maria, and it had given Maria the chance she had been seeking to break up the undesirable union of her daughter with what she termed an ordinary black nigger. But Jim’s departure hadn’t solved matters at all, rather it had complicated them, for although he was gone, his child remained, a tragic mistake which could not be stamped out or eradicated even after Jane, by getting a divorce from Jim and marrying a red-haired Irish Negro, had been accepted back into blue vein grace.
 
 ===Chinese===
-谁也闹不明白埃玛·卢的母亲怎么会嫁给吉姆·摩根，最闹不明白的是简自己。说实话，直到埃玛·卢出生，她都没怎么细想过这件事。她是在教堂的野餐会上头一回遇见吉姆的——就在城郊一片草坪树林里；她还没弄清是怎么回事，就发现自己夜复一夜地溜出家门，陪着她母亲明令不许她再见的那个人，在一条浓荫遮蔽、人称「情人巷」的街上散步。没多久两人就商量定了：只有私奔，才能保住他们在一起的快活，不必提防莱特富特老太的震怒、多嘴的邻居、爱管闲事的镇警长，还有草地上蹭脏衣裳的草渍。
+
+谁也闹不明白埃玛·卢的母亲怎么会嫁给吉姆·摩根，最闹不明白的是简自己。说实话，直到埃玛·卢出生，她都没怎么细想过这件事。她是在教堂的野餐会上头一回遇见吉姆的——就在城郊一片草坪树林里；她还没弄清是怎么回事，就发现自己夜复一夜地溜出家门，陪着她母亲明令不许她再见的那个人，在一条浓荫遮蔽、人称“情人巷”的街上散步。没多久两人就商量定了：只有私奔，才能保住他们在一起的快活，不必提防莱特富特老太的震怒、多嘴的邻居、爱管闲事的镇警长，还有草地上蹭脏衣裳的草渍。
 
 尽管母亲怒气不消、母亲的朋友们嚼舌不休，直到埃玛·卢出生之前，简倒真没觉得自己这桩婚事有什么可后悔的。孩子一生下来，母亲从小灌输给她的那些恐惧——社会加在黑皮肤黑人、尤其是黑皮肤黑人姑娘身上的惩罚——一下子全涌上了心头。孩子的颜色把她惊得目瞪口呆，因为她原以为凭自己这么白，孩子说什么也不至于黑得像他父亲。她原以为会是个可心的中和：金棕色，五官全承母亲的秀气，头发也是母亲的头发。可她没算到大自然爱使性子，也没考虑那个躲不开的事实：她自己的祖先里也有黑人，他们的一些肤色染色体还埋在她的身体里。埃玛·卢有幸生了一头像母亲一样的头发——又黑又鬈、丰厚服帖；却也不幸生了一张同父亲一样黑的脸，外加一只虽然算不上塌、却同她那两片过厚的嘴唇一样分明带着黑人特征的鼻子。
 
-她的出生没派上什么好用场。她把母亲赶回了玛丽亚身边去讨主意、求帮衬，也让玛丽亚逮着了久候的机会，去拆散女儿同她所谓「一个平平常常的黑鬼」的这段要不得的结合。可吉姆一走，事情非但没有了结，反倒更缠手：人是走了，孩子还在，一个抹不掉、除不尽的可悲错误——纵然简后来同吉姆离了婚，改嫁一个红头发的爱尔兰裔黑人，重蒙蓝筋会的恩宠，也还是不行。
+她的出生没派上什么好用场。她把母亲赶回了玛丽亚身边去讨主意、求帮衬，也让玛丽亚逮着了久候的机会，去拆散女儿同她所谓“一个平平常常的黑鬼”的这段要不得的结合。可吉姆一走，事情非但没有了结，反倒更缠手：人是走了，孩子还在，一个抹不掉、除不尽的可悲错误——纵然简后来同吉姆离了婚，改嫁一个红头发的爱尔兰裔黑人，重蒙蓝筋会的恩宠，也还是不行。
 
----
 ===Original===
 Emma Lou had always been the alien member of the family and of the family’s social circle. Her grandmother, now a widow, made her feel it. Her mother made her feel it. And her Cousin Buddie made her feel it, to say nothing of the way she was regarded by outsiders. As early as she could remember, people had been saying to her mother, “What an extraordinarily black child! Where did you adopt it?” or else, “Such lovely unniggerish hair on such a niggerish-looking child.” Some had even been facetious and made suggestions like, “Try some lye, Jane, it may eat it out. She can’t look any worse.”
 
@@ -146,9 +150,10 @@ Then her mother’s remarriage had brought another person into her life, a perso
 But such was not to be the case, for Emma Lou’s prospective stepfather was so conscious of the Negro blood in his veins and so bitter because of it, that he used up whatever talents he had groaning inwardly at capricious fate, and planning revenge upon the world at large, especially the black world. For it was Negroes and not whites whom he blamed for his own, to him, life’s tragedy. He was not fair enough of skin, despite his mother’s and his own hopes, to pass for white. There was a brownness in his skin, inherited from his mother, which immediately marked him out for what he was, despite the red hair and the Irish blue eyes. And his facial features had been modeled too generously. He was not thin lipped, nor were his nostrils as delicately chiseled as they might have been. He was a Negro. There was no getting around it, although he tried in every possible way to do so.
 
 ===Chinese===
-在这个家里，在家的社交圈子里，埃玛·卢从来都是个外人。如今守了寡的外祖母让她感觉到这一点，母亲让她感觉到这一点，巴迪表弟也让她感觉到这一点，更不必说外人看她的那副眼光了。打她记事起，人们就当着她的面对她母亲说：「这孩子怎么黑得这样出奇！你是从哪儿抱来的？」要不然就是：「这孩子一副黑鬼模样，头发倒不像黑鬼的，真难得。」有人还逗趣出主意：「简，给她使点碱水吧，兴许能烧掉些。反正她再丑也丑不到哪儿去了。」
 
-后来母亲改嫁，又给她的生活添了一个人——一个注定要在她还是个小孩子的时候，就叫她尝尽痛苦委屈的人。此人名叫阿洛伊修斯·麦克纳马拉，是个爱尔兰政客同黑人洗衣妇的私生子。在被送去东部上教区学校之前，他一直叫阿洛伊修斯·华盛顿——阿洛伊修斯是他父亲的中间名——他那又骄傲又卑微的母亲，从没向他透露过生父是谁。可既然父亲被说动了、肯出学费，麦克纳马拉太太觉得时机到了，该让儿子知道自己的真实出身，让他姓回自己本来的姓。她指望他远离家乡之后，或许能冒充白人，不被肤色的栅栏拦着，一路走向名利。
+在这个家里，在家的社交圈子里，埃玛·卢从来都是个外人。如今守了寡的外祖母让她感觉到这一点，母亲让她感觉到这一点，巴迪表弟也让她感觉到这一点，更不必说外人看她的那副眼光了。打她记事起，人们就当着她的面对她母亲说：“这孩子怎么黑得这样出奇！你是从哪儿抱来的？”要不然就是：“这孩子一副黑鬼模样，头发倒不像黑鬼的，真难得。”有人还逗趣出主意：“简，给她使点碱水吧，兴许能烧掉些。反正她再丑也丑不到哪儿去了。”
+
+后来母亲改嫁，又给她的生活添了一个人——一个注定要在她还是个小孩子的时候，就叫她尝尽痛苦委屈的人。此人名叫阿洛伊修斯·麦克纳马拉，是个爱尔兰政客同黑人洗衣妇的私生子。在被送去东部上教区学校之前，他一直叫阿洛伊修斯·华盛顿——阿洛伊修斯是他父亲的中间名——他那又骄傲又卑微的母亲，从没向他透露过生父是谁。可既然父亲被说动了、肯出学费，阿洛伊修斯的母亲觉得时机到了，该让儿子知道自己的真实出身，让他姓回自己本来的姓。她指望他远离家乡之后，或许能冒充白人，不被肤色的栅栏拦着，一路走向名利。
 
 事情偏偏不如人愿。埃玛·卢这位未来的继父，对自己血管里的黑人血统既过分清醒，又怨毒入骨，以致把原本那点本事，全耗在了暗自咒骂乖戾的命运、筹划向整个世界尤其黑人世界复仇上头。因为他怪罪的并不是白人，而是黑人——在他看来，是黑人害了他，这才是他一生的悲剧。尽管他母亲和他自己都存着指望，他的皮肤却不够白，冒充不了白人。他皮肤里有母亲传下的一层棕，一眼就把他标记成他的本相，任凭那头红头发和一双爱尔兰蓝眼睛也遮不住。他脸上的五官也生得太慷慨了些：嘴唇不薄，鼻孔也远不如理想中那样雕琢得精致。他是个黑人。这一点绕不过去，虽然他想尽了一切法子绕。
 
@@ -158,11 +163,11 @@ Finishing school, he had returned West for the express purpose of making his fat
 His only satisfaction in life was the pleasure he derived from insulting and ignoring the real blacks. Persons of color, mulattoes, were all right, but he couldn’t stand detestable black Negroes. Unfortunately, Emma Lou fell into this latter class, and suffered at his hands accordingly, until he finally ran away from his wife, Emma Lou, Boise, Negroes, and all, ran away to Canada with Diamond Lil of “Whore Row.”
 
 ===Chinese===
-书一念完，他便回到西部，专为逼父亲公开认他、亲手提携他的前程。他想当律师，盘算着父亲的政治势力够大，能把他拽过种族的藩篱，把他另眼安置。父亲对这些打算倒不全冷淡，父亲的太太可冷淡得很。丈夫拿钱给这个黑鬼私生子，偶尔在家中私下见见他，她不介意——她努力要开明；可她不能让外人指着她窃窃私语：「那是麦克纳马拉大老板的太太。不知那个黑鬼儿子是他跟谁生的。外头可都说呢……」于是阿洛伊修斯被撵回了他所不齿的黑人世界。谁也没法叫他明白：做黑人，并不就注定没出息。照他自己说，倘若他是白人，他早成了功成名就的刑辩律师；可既然人家当他是黑人，他这辈子撑死了也就当个普尔曼卧车乘务员或者餐车侍者——既然打的是这个前提，他也就索性不往别处想了。
 
-他此生唯一的满足，是作践和无视真正黑皮肤的人时得着的那点快意。有色人、黑白混血儿都还罢了，他受不了可憎的黑皮肤黑人。不幸埃玛·卢偏属于后一类，于是在他手里吃足了苦头——直到他终于丢下老婆、埃玛·卢、博伊西、黑人以及这一切，跟着「窑子街」的钻石莉尔（Diamond Lil）私奔去了加拿大。
+书一念完，他便回到西部，专为逼父亲公开认他、亲手提携他的前程。他想当律师，盘算着父亲的政治势力够大，能把他拽过种族的藩篱，把他另眼安置。父亲对这些打算倒不全冷淡，父亲的太太可冷淡得很。丈夫拿钱给这个黑鬼私生子，偶尔在家中私下见见他，她不介意——她努力要开明；可她不能让外人指着她窃窃私语：“那是麦克纳马拉大老板的太太。不知那个黑鬼儿子是他跟谁生的。外头可都说呢……”于是阿洛伊修斯被撵回了他所不齿的黑人世界。谁也没法叫他明白：做黑人，并不就注定没出息。照他自己说，倘若他是白人，他早成了功成名就的刑辩律师；可既然人家当他是黑人，他这辈子撑死了也就当个普尔曼卧车乘务员或者餐车侍者——既然打的是这个前提，他也就索性不往别处想了。
 
----
+他此生唯一的满足，是作践和无视真正黑皮肤的人时得着的那点快意。有色人、黑白混血儿都还罢了，他受不了可憎的黑皮肤黑人。不幸埃玛·卢偏属于后一类，于是在他手里吃足了苦头——直到他终于丢下老婆、埃玛·卢、博伊西、黑人以及这一切，跟着“窑子街”的钻石莉尔（Diamond Lil）私奔去了加拿大。
+
 ===Original===
 Summer vacation was nearly over and it had not yet been decided what to do with Emma Lou now that she had graduated from high school. She herself gave no help nor offered any suggestions. As it was, she really did not care what became of her. After all it didn’t seem to matter. There was no place in the world for a girl as black as she anyway. Her grandmother had assured her that she would never find a husband worth a dime, and her mother had said again and again, “Oh, if you had only been a boy!” until Emma Lou had often wondered why it was that people were not able to effect a change of sex or at least a change of complexion.
 
@@ -173,13 +178,14 @@ Jane and Maria, while not agreeing entirely with what Joe said, were nevertheles
 “People in large cities,” he had said, “are broad. They do not have time to think of petty things. The people in Boise are fifty years behind the times, but you will find that Los Angeles is one of the world’s greatest and most modern cities, and you will be happy there.”
 
 ===Chinese===
-暑假快过完了，埃玛·卢高中也毕业了，把她怎么办，还没有个定夺。她自己不出主意，也不提建议。说实话，她才不管自己会落个什么样呢。横竖都无所谓。世上反正没有她这么黑的姑娘待的地方。外祖母断言她一辈子也找不着一个值一毛钱的丈夫，母亲则一遍又一遍地念叨：「唉，你要是个男孩多好！」念得埃玛·卢常常纳闷：人怎么就不能换个性别，至少也换换肤色。
+
+暑假快过完了，埃玛·卢高中也毕业了，把她怎么办，还没有个定夺。她自己不出主意，也不提建议。说实话，她才不管自己会落个什么样呢。横竖都无所谓。世上反正没有她这么黑的姑娘待的地方。外祖母断言她一辈子也找不着一个值一毛钱的丈夫，母亲则一遍又一遍地念叨：“唉，你要是个男孩多好！”念得埃玛·卢常常纳闷：人怎么就不能换个性别，至少也换换肤色。
 
 最后是乔舅舅劝动了母亲，送她去洛杉矶的南加州大学。他的道理是：在那儿，她能碰上一个更大、更有见识的社交圈子。洛杉矶那么大的城市里，各阶级、各肤色、各社会地位的黑人都有。就让埃玛·卢去那儿吧，总比去东部什么学院离家近些。
 
 简和玛丽亚虽然不全认同乔的话，却也庆幸总算有一件像样而稳妥的事，可以替埃玛·卢办一办了。她要读四年大学，拿一个教育方面的学士文凭，然后回南方去教书。她们觉得这是条体面的前程。埃玛·卢活了十八年，一家人头一回多少都称了心。连埃玛·卢自己也叫这趟远行的前景鼓动起来。乔舅舅喋喋不休地讲大城市里社交往来如何不同，讲得她心里痒痒的。他总对他们重申：只要你是黑人，具体的肤色同你的日子没多大干系，得救全看各人自己——也许他毕竟是对的。他还在他俩照例的一次私谈里告诉埃玛·卢，只有小城小地方，才有她在故乡蓝筋会圈子里碰见的那种蠢货肤色偏见。
 
-「大城市的人，」他说，「眼界宽。他们没工夫为鸡毛蒜皮操心。博伊西的人落后了五十年；可你会发现，洛杉矶是世界上最伟大、最摩登的城市之一，你在那儿会快活的。」
+“大城市的人，”他说，“眼界宽。他们没工夫为鸡毛蒜皮操心。博伊西的人落后了五十年；可你会发现，洛杉矶是世界上最伟大、最摩登的城市之一，你在那儿会快活的。”
 
 ===Original===
 On arriving in Los Angeles, Emma Lou was so busy observing the colored inhabitants that she had little time to pay attention to other things. Palm trees and wild geraniums were pleasant to behold, and such strange phenomena as pepper trees and century plants had to be admired. They were very obvious and they were also strange and beautiful, but they impinged upon only a small corner of Emma Lou’s consciousness. She was minutely aware of them, necessarily took them in while passing, viewing the totality without pondering over or lingering to praise their stylistic details. They were, in this instance, exquisite theatrical props, rendered insignificant by a more beautiful human pageant. For to Emma Lou, who, in all her life, had never seen over five hundred Negroes, the spectacle presented by a community containing over fifty thousand, was sufficient to make relatively commonplace many more important and charming things than the far famed natural scenery of Southern California.
@@ -197,11 +203,11 @@ Her Uncle Joe had been right. Here, in the colored social circles of Los Angeles
 Such had been the credo of her grandmother and of her mother and of their small circle of friends in Boise. But Boise was a provincial town, given to the molding of provincial people with provincial minds. Boise was a backwoods town out of the mainstream of modern thought and progress. Its people were cramped and narrow, their intellectual concepts stereotyped and static. Los Angeles was a happy contrast in all respects.
 
 ===Chinese===
-乔舅舅说对了。在洛杉矶的有色社交圈里，埃玛·卢相信自己准能找到许多合式的同伴——各种肤色的、聪明的、心胸开阔的人，彼此往来，又都忙着别的大事，犯不上为自己的肤色或旁人的肤色操心。乔舅舅说过，黑人就是黑人，黄皮肤也好，棕皮肤也好，黑皮肤也好；有意剔除深色成分，既证明不了什么，也解决不了什么。世上再没有比蓝筋会的信条更蠢的了：「一代更比一代白。你越接近白人，白人就越尊重你。所以浅色黑人只娶浅色黑人。这样一代一代坚持下去，白人终会接纳这个种族意义上的杂种贵族，让那些真正要紧的黑人，逃脱美国黑人的社会与经济劣势。」
+
+乔舅舅说对了。在洛杉矶的有色社交圈里，埃玛·卢相信自己准能找到许多合式的同伴——各种肤色的、聪明的、心胸开阔的人，彼此往来，又都忙着别的大事，犯不上为自己的肤色或旁人的肤色操心。乔舅舅说过，黑人就是黑人，黄皮肤也好，棕皮肤也好，黑皮肤也好；有意剔除深色成分，既证明不了什么，也解决不了什么。世上再没有比蓝筋会的信条更蠢的了：“一代更比一代白。你越接近白人，白人就越尊重你。所以浅色黑人只娶浅色黑人。这样一代一代坚持下去，白人终会接纳这个种族意义上的杂种贵族，让那些真正要紧的黑人，逃脱美国黑人的社会与经济劣势。”
 
 这便是她外祖母、她母亲以及她们博伊西那一小圈朋友的信条。可博伊西是个外省小城，专会陶冶出心胸狭窄的外省人。博伊西是个闭塞落后的镇子，在时代思想与进步的主流之外。那里的人局促、狭隘，脑子里的观念刻板僵死。洛杉矶却在一切方面都构成一个可喜的反面。
 
----
 ===Original===
 On registration day, Emma Lou rushed out to the campus of the University of Southern California one hour before the registrar’s office was scheduled to open. She spent the time roaming around, familiarizing herself with the layout of the campus and learning the names of the various buildings, some old and vineclad, others new and shiny in the sun, and watching the crowds of laughing students, rushing to and fro, greeting one another and talking over their plans for the coming school year. But her main reason for such an early arrival on the campus had been to find some of her fellow Negro students. She had heard that there were to be quite a number enrolled, but in all her hour’s stroll she saw not one, and finally somewhat disheartened she got into the line stretched out in front of the registrar’s office, and, for the moment, became engrossed in becoming a college freshman.
 
@@ -236,23 +242,24 @@ Two white girls who had fallen into line behind Emma Lou snickered. Emma Lou ans
 “I am,” answered Emma Lou, putting much emphasis on the “I am.”
 
 ===Chinese===
+
 财务处里，她起先还颇有些欢喜：排在她前头的正巧又是个有色姑娘，那姑娘当即回过身来，道了声好，随后扯开一副又高又哑的嗓门宣布：
 
-「俺这两只脚可真累得够呛！」
+“俺这两只脚可真累得够呛！”
 
 埃玛·卢吃了一惊，答不上话来。上大学的人可不这么说话。可那位姑娘又接下去了：
 
-「这注册的事儿，乱得不像话吧？」
+“这注册的事儿，乱得不像话吧？”
 
 排在埃玛·卢身后的两个白人姑娘嗤嗤笑了。埃玛·卢摇了摇头算作回答。那姑娘又往下说：
 
-「站队啊，爬楼啊，说话啊，签字啊，折腾这一天，俺都快散架了。」
+“站队啊，爬楼啊，说话啊，签字啊，折腾这一天，俺都快散架了。”
 
-「是挺累人的。」埃玛·卢轻声应了一句，指望对方识趣，把自己那副尖利的嗓门压一压。可她没有。
+“是挺累人的。”埃玛·卢轻声应了一句，指望对方识趣，把自己那副尖利的嗓门压一压。可她没有。
 
-「累人？那可差得远喽！」她宣告似的，嗓门比先前更响了，接着又问：「你是新生啵？」
+“累人？那可差得远喽！”她宣告似的，嗓门比先前更响了，接着又问：“你是新生啵？”
 
-「我是。」埃玛·卢答道，把「我是」两个字咬得清清楚楚。
+“我是。”埃玛·卢答道，把“我是”两个字咬得清清楚楚。
 
 ===Original===
 She wanted the white people who were listening to know that she knew her grammar if this other person didn’t. “Is you,” indeed! If this girl was a specimen of the Negro students with whom she was to associate, she most certainly did not want to meet another one. But it couldn’t be possible that all of them—those three girls and those two boys for instance—were like this girl. Emma Lou was unable to imagine how such a person had ever gotten out of high school. Where on earth could she have gone to high school? Surely not in the North. Then she must be a southerner. That’s what she was, a southerner—Emma Lou curled her lips a little—no wonder the colored people in Boise spoke as they did about southern Negroes and wished that they would stay South. Imagine anyone preparing to enter college saying “Is you,” and, to make it worse, right before all these white people, these staring white people, so eager and ready to laugh. Emma Lou’s face burned.
@@ -266,15 +273,16 @@ Emma Lou was almost at the place where she was ready to take even this statement
 “I really do not know,” Emma Lou returned precisely and chillily. She had no intentions of becoming friendly with this sort of person. Why she would be ashamed even to be seen on the street with her, dressed as she was in a red-stripped sport suit, a white hat, and white shoes and stockings. Didn’t she know that black people had to be careful about the colors they affected?
 
 ===Chinese===
-她要让旁边听着的那些白人知道：这个人不懂语法，她可是懂的。亏她说得出「你是……啵」！要是这位就是她往后要同其来往的黑人同学的样品，那她千真万确一个也不想再见到第二个了。可总不至于个个如此吧——比方说早上那三个姑娘、楼梯上那两个男生。埃玛·卢想不明白，这样的人是怎么从高中混出来的。她到底是在哪儿上的高中？总不会在北方。那准是南方来的。就是个南方来的——埃玛·卢微微撇了撇嘴——难怪博伊西的有色人提起南方黑人就是那副口气，巴不得他们待在南方别出来。想想看，一个要上大学的人，张口闭口「你是……啵」，还偏偏当着这许多白人、这些瞪着眼瞧、专等着笑的白人。埃玛·卢的脸烧起来了。
 
-「再等俩，俺就要钻袜子啦。」
+她要让旁边听着的那些白人知道：这个人不懂语法，她可是懂的。亏她说得出“你是……啵”！要是这位就是她往后要同其来往的黑人同学的样品，那她千真万确一个也不想再见到第二个了。可总不至于个个如此吧——比方说早上那三个姑娘、楼梯上那两个男生。埃玛·卢想不明白，这样的人是怎么从高中混出来的。她到底是在哪儿上的高中？总不会在北方。那准是南方来的。就是个南方来的——埃玛·卢微微撇了撇嘴——难怪博伊西的有色人提起南方黑人就是那副口气，巴不得他们待在南方别出来。想想看，一个要上大学的人，张口闭口“你是……啵”，还偏偏当着这许多白人、这些瞪着眼瞧、专等着笑的白人。埃玛·卢的脸烧起来了。
 
-埃玛·卢几乎真要拿这话当实话听了，险些离队而去。万一这家伙真「钻进袜子」里去了可怎么好！老天爷可别！
+“再等俩，俺就要钻袜子啦。”
 
-「怪了，那些黑哥儿们（原文 spades，对黑人的俚称）都躲哪儿去了？除了你，俺统共才见着俩。」
+埃玛·卢几乎真要拿这话当实话听了，险些离队而去。万一这家伙真“钻进袜子”里去了可怎么好！老天爷可别！
 
-「我确实无从奉告。」埃玛·卢答得字字精确、冷冰冰的。她无意同这路人结什么交情。跟她一块儿上街都嫌丢人：瞧她那身打扮——红条子运动套装，白帽子，白鞋白袜。难道她不知道，黑人穿颜色就得格外当心吗？
+“怪了，那些‘黑桃’（spades，对黑人的谑称）都躲哪儿去了？除了你，俺统共才见着俩。”
+
+“我确实无从奉告。”埃玛·卢答得字字精确、冷冰冰的。她无意同这路人结什么交情。跟她一块儿上街都嫌丢人：瞧她那身打扮——红条子运动套装，白帽子，白鞋白袜。难道她不知道，黑人穿颜色就得格外当心吗？
 
 ===Original===
 The girl had finally reached the bursar’s window and was paying her fees, and loudly differing with the cashier about the total amount due.
@@ -288,15 +296,22 @@ The cashier obligingly turned to her adding machine and once more obtained the s
 Finally she moved away from the window, but not before she had turned to Emma Lou and said, “You’re next,” and then proceeded to wait until Emma Lou had finished.
 
 ===Chinese===
+
 那姑娘终于挪到了财务处的窗口跟前缴费，还同出纳员大声争执起应付的总数来。
 
-「俺告诉你，没这么多，」她隔着窗栅栏嚷，「俺出门前自己合计过的。」
+“俺告诉你，没这么多，”她隔着窗栅栏嚷，“俺出门前自己合计过的。”
 
 出纳员殷勤地转向加算机，又算出同一个总数。那姑娘看了，只是咧嘴一笑，把单子细细端详了一遍，说：
 
-「俺照付，可俺还是觉得你算错了。」
+“俺照付，可俺还是觉得你算错了。”
 
-末了她总算离开了窗口，可临走还回身对埃玛·卢说了句「该你了」，然后索性站在一旁，等埃玛·卢办完。
+末了她总算离开了窗口，可临走还回身对埃玛·卢说了句“该你了”，然后索性站在一旁，等埃玛·卢办完。
+
+===Original===
+Emma Lou vainly sought some way to escape, but was unable to do so, and had no choice but to walk with the girl to the registrar’s office where they had their cards stamped in return for the bursar’s receipt. This done, they went onto the campus together. Hazel Mason was the girl’s name. Emma Lou had fully expected it to be either Hyacinth or Geranium. Hazel was from Texas, Prairie Valley, Texas, and she told Emma Lou that her father, having become quite wealthy when oil had been found on his farmlands, had been enabled to realize two life ambitions—obtain a Packard touring car and send his only daughter to a “fust-class” white school.
+
+===Chinese===
+埃玛·卢徒劳地想找个由头脱身，却脱身不得，只得陪着这姑娘走到教务处，用出纳处的收据换盖了卡片。办完这道手续，两人一同迈进校园。那姑娘名叫黑兹尔·梅森（Hazel Mason）。埃玛·卢原以为她不是叫风信子（Hyacinth），就准是叫天竺葵（Geranium）的。黑兹尔打得克萨斯来，得克萨斯的草原谷（Prairie Valley）；她告诉埃玛·卢，她爹在自家的农田里打出了石油，发了横财，这辈子两大心愿总算得以成全——买一辆帕卡德（Packard）旅行车，再把唯一的宝贝闺女送进一所“一等一”（fust-class）的白人学校。
 
 ===Original===
 Emma Lou had planned to loiter around the campus. She was still eager to become acquainted with the colored members of the student body, and this encounter with the crass and vulgar Hazel Mason had only made her the more eager. She resented being approached by anyone so flagrantly inferior, anyone so noticeably a typical southern darky, who had no business obtruding into the more refined scheme of things. Emma Lou planned to lose her unwelcome companion somewhere on the campus so that she could continue unhindered her quest for agreeable acquaintances.
@@ -306,11 +321,12 @@ But Hazel was as anxious to meet someone as was Emma Lou, and having found her w
 “Honey, I was just achin’ to see a black face,” she had said, and, though Emma Lou was experiencing the same ache, she found herself unable to sympathize with the other girl, for Emma Lou classified Hazel as a barbarian who had most certainly not come from a family of best people. No doubt her mother had been a washerwoman. No doubt she had innumerable relatives and friends all as ignorant and as ugly as she. There was no sense in anyone having a face as ugly as Hazel’s, and Emma Lou thanked her stars that though she was black, her skin was not rough and pimply, nor was her hair kinky, nor were her nostrils completely flattened out until they seemed to spread all over her face. No wonder people were prejudiced against dark skinned people when they were so ugly, so haphazard in their dress, and so boisterously mannered as was this present specimen. She herself was black, but nevertheless she had come from a good family, and she could easily take her place in a society of the right sort of people.
 
 ===Chinese===
-埃玛·卢原打算在校园里多盘桓一阵。她还在热切地想结识学生里的有色人，同粗鄙庸俗的黑兹尔·梅森这一场遭遇，反倒叫她愈发急切了。被一个这般公然下等的人搭讪，她心里有气——一个如此扎眼的地道南方黑佬，根本没资格挤进斯文些的场面里来。埃玛·卢盘算着，在校园哪个角落把这块甩不掉的包袱撂下，好不受拦阻地继续寻她可意的相识。
 
-可黑兹尔同埃玛·卢一样急着想结识人，既然逮着了一个，不争一争是决不放手的。她也是初来这个环境，从某种意义上说，比埃玛·卢更孤单、更渴望自己人作伴，因为她从来没有同这么多白人挨得这么近过。她的日子一向只在黑人中间过。学校里的同学和老师从来是有色人；用她向埃玛·卢招认的话说，她怎么也习惯不了「这么多白人」。
+埃玛·卢原打算在校园里多盘桓一阵。她还在热切地想结识学生里的有色人，同粗鄙庸俗的黑兹尔·梅森这一场遭遇，反倒叫她愈发急切了。被一个这般公然下等的人搭讪，她心里有气——一个如此扎眼的地道南方黑仔，根本没资格挤进斯文些的场面里来。埃玛·卢盘算着，在校园哪个角落把这块甩不掉的包袱撂下，好不受拦阻地继续寻她可意的相识。
 
-「乖乖，俺刚才就巴望着见一张黑脸，想得心口疼。」她是这么说的。埃玛·卢心里其实也疼着同一处，却发现自己怎么也同情不起来这位姑娘，因为埃玛·卢把黑兹尔归类为蛮子，认定她绝不是好人家出身。她母亲八成给人洗衣裳。她少不得有一大帮亲戚朋友，个个同她一样无知、一样丑。天底下长黑兹尔那副脸实在没有道理；埃玛·卢暗自庆幸：自己虽黑，皮肤却不糙不起疙瘩，头发不鬈得打结，鼻孔也没塌得摊开半张脸。也难怪人们存着偏见了——深色皮肤的人要是都长这副模样、穿得这样没谱、举止这样咋呼，像眼前这一位似的。她自己也黑，可她出身好人家，在上等人的社会里立得住脚。
+可黑兹尔同埃玛·卢一样急着想结识人，既然逮着了一个，不争一争是决不放手的。她也是初来这个环境，从某种意义上说，比埃玛·卢更孤单、更渴望自己人作伴，因为她从来没有同这么多白人挨得这么近过。她的日子一向只在黑人中间过。学校里的同学和老师从来是有色人；用她向埃玛·卢招认的话说，她怎么也习惯不了“这么多白人”。
+
+“乖乖，俺刚才就巴望着见一张黑脸，想得心口疼。”她是这么说的。埃玛·卢心里其实也疼着同一处，却发现自己怎么也同情不起来这位姑娘，因为埃玛·卢把黑兹尔归类为蛮子，认定她绝不是好人家出身。她母亲八成给人洗衣裳。她少不得有一大帮亲戚朋友，个个同她一样无知、一样丑。天底下长黑兹尔那副脸实在没有道理；埃玛·卢暗自庆幸：自己虽黑，皮肤却不糙不起疙瘩，头发不鬈得打结，鼻孔也没塌得摊开半张脸。也难怪人们存着偏见了——深色皮肤的人要是都长这副模样、穿得这样没谱、举止这样咋呼，像眼前这一位似的。她自己也黑，可她出身好人家，在上等人的社会里立得住脚。
 
 ===Original===
 The two strolled along the lawn-bordered gravel path which led to a vine-covered building at the end of the campus. Hazel never ceased talking. She kept shouting at Emma Lou, shouting all sorts of personal intimacies as if she were desirous of the whole world hearing them. There was no necessity for her to talk so loudly, no necessity for her to afford everyone on the crowded campus the chance to stare and laugh at them as they passed. Emma Lou had never before been so humiliated and so embarrassed. She felt that she must get away from her offensive companion. What did she care if she had to hurt her feelings to do so. The more insulting she could be now, the less friendly she would have to be in the future.
@@ -326,17 +342,18 @@ And still holding on to Emma Lou’s arm, she led the way to the side street whe
 “Here we are,” she shouted, and releasing Emma Lou’s arm, salaamed before a sport model Stutz roadster. “Oscar,” she continued, “meet the new girlfriend. Pleased to meetcha, says he. Climb aboard.”
 
 ===Chinese===
+
 两人沿着草坪夹道的碎石路缓缓走着，路通到校园尽头一座爬满藤蔓的楼。黑兹尔的话没有停过。她冲着埃玛·卢嚷，嚷的净是种种私房话，仿佛巴不得全世界都听见。她犯不着嗓门这么大，犯不着让这挤挤挨挨的校园里人人都有机会冲她们瞪眼、笑话她们——一路走一路被人这么瞧。埃玛·卢从来没有这样丢人、这样下不来台过。她觉得非摆脱这个冒犯人的同伴不可。为了这个伤了她的心，又有什么要紧。这会儿把她得罪得越狠，往后要敷衍她的工夫就越少。
 
-「再见，」她没头没脑地说，「我得回家了。」说完一转身，朝着相反的方向快步走去。没走几步，她发觉那姑娘跟了上来。她加快脚步，可姑娘撵上了她，一把攥住埃玛·卢的胳膊，嚷道：「吁——站住，萨莉。」
+“再见，”她没头没脑地说，“我得回家了。”说完一转身，朝着相反的方向快步走去。没走几步，她发觉那姑娘跟了上来。她加快脚步，可姑娘撵上了她，一把攥住埃玛·卢的胳膊，嚷道：“吁——站住，萨莉。”
 
 在埃玛·卢看来，全校的人怕都在围观、都在欣赏这场黑脸杂耍般的表演。她气冲冲地想挣脱，可姑娘抓得死紧。
 
-「姑娘，你走的可真快。俺跟你顺路。来，让俺的小马车送你回家。」
+“姑娘，你走得可真快。俺跟你顺路。来，让俺的小马车送你回家。”
 
 她攥着埃玛·卢的胳膊不放，领着她往学生们停车的横街走去。埃玛·卢无力抗拒。姑娘也不给她机会：攥得紧紧的，随即又接上了方才被埃玛·卢的告辞打断的独角戏。两人来到街边，黑兹尔还在大着嗓门说话，空着的那只手比画出种种花哨的手势。
 
-「到啦。」她嚷着，松开埃玛·卢的胳膊，对着一辆运动型斯图茨跑车行了个额手大礼。「奥斯卡，」她接着说，「来见见俺的新相好。『幸会幸会，』他说。上车吧。」
+“到啦。”她嚷着，松开埃玛·卢的胳膊，对着一辆运动型斯图茨跑车行了个额手大礼。“奥斯卡，”她接着说，“来见见俺的新相好。‘幸会幸会，’他说。上车吧。”
 
 ===Original===
 And Emma Lou had climbed aboard, perplexed, chagrined, thoroughly angry, and disgusted. What was this little black fool doing with a Stutz roadster? And of course, it would be painted red—Negroes always bedecked themselves and their belongings in ridiculously unbecoming colors and ornaments. It seemed to be a part of their primitive heritage which they did not seem to have sense enough to forget and deny. Black girl—white hat—red and white striped sport suit—white shoes and stockings—red roadster. The picture was complete. All Hazel needed to complete her circus-like appearance, thought Emma Lou, was to have some purple feathers stuck in her hat.
@@ -346,11 +363,12 @@ Still talking, the girl unlocked and proceeded to start the car. As she was back
 Although Emma Lou had finished registering, she returned to the university campus on the following morning in order to continue her quest for collegiate companions without the alarming and unwelcome presence of Hazel Mason. She didn’t know whether to be sorry for the girl and try to help her or to be disgusted and avoid her. She didn’t want to be intimately associated with any such vulgar person. It would damage her own position, cause her to be classified with someone who was in a class by herself, for Emma Lou was certain that there was not, and could not be, anyone else in the university just like Hazel. But despite her vulgarity, the girl was not all bad. Her good nature was infectious, and Emma Lou had surmised from her monologue on the day before how utterly unselfish a person she could be and was. All of her store of the world’s goods were at hand to be used and enjoyed by her friends. There was not, as she had said, “a selfish bone in her body.” But even that did not alter the disgusting fact that she was not one who would be welcome by the “right sort of people.” Her flamboyant style of dress, her loud voice, her raucous laughter, and her flagrant disregard or ignorance of English grammar seemed inexcusable to Emma Lou, who was unable to understand how such a person could stray so far from the environment in which she rightfully belonged to enter a first class university. Now Hazel, according to Emma Lou, was the type of Negro who should go to a Negro college. There were plenty of them in the South whose standard of scholarship was not beyond her ability. And then, in one of those schools, her darky-like clownishness would not have to be paraded in front of white people, thereby causing discomfort and embarrassment to others of her race, more civilized and circumspect than she.
 
 ===Chinese===
+
 埃玛·卢就这样上了车，心里又懵又恼，一肚子的厌恶。这个黑色小傻瓜，怎么开得起斯图茨跑车？还偏偏是红的——黑人就爱把自己和自己的东西，装点成种种可笑而不衬的颜色和饰物。这似乎是他们原始血统里带来、而他们又没那个脑子去忘掉去否认的一部分。黑姑娘——白帽子——红白条纹运动套装——白鞋白袜——红色跑车。画面齐了。依埃玛·卢看，只欠帽子上再插几根紫羽毛，黑兹尔这身马戏班子的行头就全乎了。
 
 姑娘说着话，开了锁，发动车子。她把车从窄窄的车位里往外倒的时候，埃玛·卢听见隔壁汽车里一阵半憋住的咯咯笑。她方才气昏了头，没留意斯图茨旁边那辆车里原来坐着人。可等黑兹尔利落地把车头一转，埃玛·卢瞥见了他们：一车有色人，全都瞪着她，也瞪着黑兹尔。她觉得其中一个姑娘像是早上见过的那三个里的一个；楼梯上那两兄弟，她可是认准了。跑车飞驰而去，笑声还在她耳边回荡——虽说其实并没有听见。可她看见了他们脸上憋着的那股劲，她知道，等她和黑兹尔一走远，那阵压住的笑就要决堤了。
 
-注册虽然办完了，第二天早上埃玛·卢还是回到大学校园，好在没有黑兹尔·梅森那惊人的、不受欢迎的身影在场，继续她的大学生同伴搜寻。她对这姑娘不知是该可怜、该帮一把，还是该嫌恶、该躲着走。她不愿同这样粗俗的人有什么亲密往来，那会坏她自己的身份，害她被人同这个独一份的人物归成一类——埃玛·卢拿准了，全校再找不出第二个黑兹尔这样的。可她粗俗归粗俗，人倒不坏到根上。她那股好心肠是会传染的；头一天的独角戏里，埃玛·卢已经咂摸出，这人能有多无私、又是多无私。她那一整箱身外之物，全摆在朋友手边随人取用随人乐。她自己说的，她「身上没有一根自私的骨头」。可这仍旧改不了一个叫人恶心的事实：「上等人」决计不会欢迎她这样的人。她那身扎眼的穿戴、那副大嗓门、那种哈哈怪笑，还有她对英语语法公然的无知或无视，在埃玛·卢看来全都不可原谅；她弄不明白，这样的人怎么会从她理应归属的环境里跑出来，迷了路，一头闯进一所头等大学。照埃玛·卢的看法，黑兹尔这路人就该上黑人大学去。南方有的是，学术标准不超出她的能力。再说，进了那种学校，她那套黑佬式的滑稽相，也就不必再搬到白人跟前展览，省得连累她种族里那些比她文明、比她知道检点的旁人，跟着一起难堪。
+注册虽然办完了，第二天早上埃玛·卢还是回到大学校园，好在没有黑兹尔·梅森那惊人的、不受欢迎的身影在场，继续她的大学生同伴搜寻。她对这姑娘不知是该可怜、该帮一把，还是该嫌恶、该躲着走。她不愿同这样粗俗的人有什么亲密往来，那会坏她自己的身份，害她被人同这个独一份的人物归成一类——埃玛·卢拿准了，全校再找不出第二个黑兹尔这样的。可她粗俗归粗俗，人倒不坏到根上。她那股好心肠是会传染的；头一天的独角戏里，埃玛·卢已经咂摸出，这人能有多无私、又是多无私。她那一整箱身外之物，全摆在朋友手边随人取用随人乐。她自己说的，她“身上没有一根自私的骨头”。可这仍旧改不了一个叫人恶心的事实：“上等人”决计不会欢迎她这样的人。她那身扎眼的穿戴、那副大嗓门、那种哈哈怪笑，还有她对英语语法公然的无知或无视，在埃玛·卢看来全都不可原谅；她弄不明白，这样的人怎么会从她理应归属的环境里跑出来，迷了路，一头闯进一所头等大学。照埃玛·卢的看法，黑兹尔这路人就该上黑人大学去。南方有的是，学术标准不超出她的能力。再说，进了那种学校，她那套黑仔式的滑稽相，也就不必再搬到白人跟前展览，省得连累她种族里那些比她文明、比她知道检点的旁人，跟着一起难堪。
 
 ===Original===
 The problem irritated Emma Lou. She didn’t see why it had to be. She had looked forward so anxiously, and so happily to her introductory days on the campus, and now her first experience with one of her fellow colored students had been an unpleasant one. But she didn’t intend to let that make her unhappy. She was determined to return to the campus alone, seek out other companions, see whether they accepted or ignored the offending Hazel, and govern herself accordingly.
@@ -380,17 +398,18 @@ One of the group of five had sighted Emma Lou as soon as she had sighted them:
 “I bet she’s going to take Pharmacy,” whispered Amos Blaine.
 
 ===Chinese===
-几乎立刻，她就望见饮水器旁站着一群黑人学生——三男二女，一共五个。她又兴奋又为难：兴奋的是，离她要找的人这么近；为难的是，不知道怎么上前搭话。倘若那边只站着一个，事情就好办得多。她可以含笑走近，道一声「早安」，对方还她一声礼，接下去结识就是水到渠成的事了。
 
-可一下子五个人扎成一堆，彼此熟稔，正亲密地谈笑！——贸然闯进他们的圈子，未免太像擅闯——太冒失、太粗鲁了。再说，道过一声「早安」之后，她还能说什么呢？总不能闯进五个人中间来一句：「我叫埃玛·卢·摩根，是新生，想跟你们交朋友。」不，那可不行。她只消走过时微微一笑，笑得又亲切又和气。他们会看出她是个生人，她的笑会告诉他们：她巴望交朋友，巴望成为他们圈子里受欢迎的新客。
+几乎立刻，她就望见饮水器旁站着一群黑人学生——三男二女，一共五个。她又兴奋又为难：兴奋的是，离她要找的人这么近；为难的是，不知道怎么上前搭话。倘若那边只站着一个，事情就好办得多。她可以含笑走近，道一声“早安”，对方还她一声礼，接下去结识就是水到渠成的事了。
+
+可一下子五个人扎成一堆，彼此熟稔，正亲密地谈笑！——贸然闯进他们的圈子，未免太像擅闯——太冒失、太粗鲁了。再说，道过一声“早安”之后，她还能说什么呢？总不能闯进五个人中间来一句：“我叫埃玛·卢·摩根，是新生，想跟你们交朋友。”不，那可不行。她只消走过时微微一笑，笑得又亲切又和气。他们会看出她是个生人，她的笑会告诉他们：她巴望交朋友，巴望成为他们圈子里受欢迎的新客。
 
 那五个人中的一个，同埃玛·卢望见他们的那一刻，也望见了她：
 
-「这是谁呀？」问话的是海伦·惠顿，法学院四年级生。
+“这是谁呀？”问话的是海伦·惠顿，法学院四年级生。
 
-「大概是新来的一个『黑丫头』（pick，原文用以指黑人姑娘）吧。」答话的鲍勃·阿姆斯特朗，是海伦的未婚夫，建筑学院四年级生。
+“大概是新来的一个‘黑丫头’（pick，原文用以指黑人姑娘）吧。”答话的鲍勃·阿姆斯特朗，是海伦的未婚夫，建筑学院四年级生。
 
-「我打赌她准是要上药学院。」埃莫斯·布莱恩悄声道。
+“我打赌她准是要上药学院。”埃莫斯·布莱恩悄声道。
 
 ===Original===
 “She’s hottentot enough to take something,” mumbled Tommy Brown. “Thank God, she won’t be in any of our classes, eh Amos?”
@@ -422,33 +441,34 @@ Emma Lou was almost abreast of them now. They lowered their voices, and made a p
 “Ta-ta, Amos,” said Verne, “and you needn’t bother to sit in my car any more if you think us so terrible.” She and Helen walked away, leaving the boys to discuss the sad days which had fallen upon the campus.
 
 ===Chinese===
-「她那副霍屯督（Hottentot，西南非洲族群，旧时被借来讥指极黑的肤色）德行，学哪样不够格。」汤米·布朗含混地说，「谢天谢地，她反正上不着咱们的课，呃，埃莫斯？」
+
+“她那副霍屯督（Hottentot，西南非洲族群，旧时被借来讥指极黑的肤色）德行，学哪样不够格。”汤米·布朗含混地说，“谢天谢地，她反正上不着咱们的课，呃，埃莫斯？”
 
 这时埃玛·卢已同他们擦肩而过。他们放低了声音，装出彼此窃窃私语的样子。只有弗恩·戴维斯正眼瞧她，也只有她一个人，还了埃玛·卢一个微笑。
 
-「你冲谁咧嘴呢？」埃玛·卢走出听话的范围后，鲍勃数落弗恩。
+“你冲谁咧嘴呢？”埃玛·卢走出听话的范围后，鲍勃数落弗恩。
 
-「冲那个小新鲜人呗。她朝我咧嘴，我总不能干瞪着不还礼。」
+“冲那个小新鲜人呗。她朝我咧嘴，我总不能干瞪着不还礼。”
 
-「这样的人，我看谁瞧上一眼都得咧嘴。」
+“这样的人，我看谁瞧上一眼都得咧嘴。”
 
-「哦，她也没那么糟。」弗恩说。
+“哦，她也没那么糟。”弗恩说。
 
-「反正够糟的了。」
+“反正够糟的了。”
 
-「这就凑成俩了。」
+“这就凑成俩了。”
 
-「俩什么，埃莫斯？」
+“俩什么，埃莫斯？”
 
-「霍屯督呀，鲍勃。」
+“霍屯督呀，鲍勃。”
 
-「天哪，」汤米嚷起来，「你们怎么不在这儿多招些像样的女同学来？」
+“天哪，”汤米嚷起来，“你们怎么不在这儿多招些像样的女同学来？”
 
-「又不是我们挑的。」海伦回了一句。
+“又不是我们挑的。”海伦回了一句。
 
-「我要转去南部分校了，省得瞧见那些女同学就倒胃口。」
+“我要转去南部分校了，省得瞧见那些女同学就倒胃口。”
 
-「回见，埃莫斯。」弗恩说，「你要是嫌我们这么吓人，往后也犯不上再坐我的车了。」她同海伦走了，把男生们撂在那儿，哀叹校园遭了什么孽。
+“回见，埃莫斯。”弗恩说，“你要是嫌我们这么吓人，往后也犯不上再坐我的车了。”她同海伦走了，把男生们撂在那儿，哀叹校园遭了什么孽。
 
 ===Original===
 Emma Lou, of course, knew nothing of all this. She had gone her way rejoicing. One of the students had noticed her, had returned her smile. This getting acquainted was going to be an easy matter after all. It was just necessary that she exercise a little patience. One couldn’t expect people to fall all over one without some preliminary advances. True, she was a stranger, but she would show them in good time that she was worthy of their attention, that she was a good fellow and a well-bred individual quite prepared to be accepted by the best people.
@@ -458,9 +478,10 @@ She strolled out on to the campus again trying to find more prospective acquaint
 Then Emma Lou saw a solitary Negro girl seated on a stone bench. It did not take her a second to decide what to do. Here was her chance. She would make friends with this girl and should she happen to be a new student, they could become friends and together find their way into the inner circle of those colored students who really mattered.
 
 ===Chinese===
+
 这些话埃玛·卢当然一概不知。她一路走一路欢喜。有个同学注意到她，还了她一个笑。看来这交朋友终究是桩容易事，只消有一点耐性。总不能指望人家毫无来由就对你一头热。不错，她是生人；可她会及时让他们看到，她值得他们的垂青，她是个好性儿的、有教养的人，随时预备被上等人接纳。
 
-她又踱回校园，接着寻她未来的相识。太阳这会儿暖了，草干了，校园挤满了人。空气里有一种青年与欢乐的传染病菌，埃玛·卢没法不受感染。她已经笃定自己觉出了那股人称「大学精神」的无形之物。它仿佛钻进了她身体里，叫她欢腾，叫她每根神经都发麻。这不是清醒的时候。这是青春热血奔流的年纪，是恋爱、运动和健康快活的时光。
+她又踱回校园，接着寻她未来的相识。太阳这会儿暖了，草干了，校园挤满了人。空气里有一种青年与欢乐的传染病菌，埃玛·卢没法不受感染。她已经笃定自己觉出了那股人称“大学精神”的无形之物。它仿佛钻进了她身体里，叫她欢腾，叫她每根神经都发麻。这不是清醒的时候。这是青春热血奔流的年纪，是恋爱、运动和健康快活的时光。
 
 正这时，埃玛·卢望见一个黑人姑娘独自坐在一张石凳上。她一刻也没犹豫。机会来了。她要同这姑娘交朋友；倘若碰巧也是个新生，两人正好做伴，一同打进那批真正要紧的有色学生的内圈里去。
 
@@ -474,13 +495,14 @@ Emma Lou was determined to become associated only with those people who really m
 Alma Martin looked up from the book she was reading, gulped in surprise, then answered, “Good morning.”
 
 ===Chinese===
-埃玛·卢骨子里是个势利人。这毛病，恰恰是从那些存心把她排除在外的人们身上沾来的。她这辈子听惯了「上等人」和「真正要紧的人」，凭这些字眼，她在心里描出了一幅适用者的画像。黑兹尔·梅森断乎入不了这两类。黑兹尔不过是南方来的一个粗鄙的小黑鬼。正是她这路人一北上，把当地有色人的日子搅难了。正是她这路人，全然不懂社交的分寸和体面的规矩。在自己家里，她们干惯了粗活，习惯了更粗的举止；同白人在学校和公共场合亲密接触、多少沾点文气的机会，又从来轮不到她们。等她们果真北上了，进了白人的学校、白人的戏院、白人的图书馆，她们又太生分，识不得自己到手的是什么，自然只会在这样的环境里照旧过她们那套老日子——而这套老日子在此地，分明是格格不入的。
+
+埃玛·卢骨子里是个势利人。这毛病，恰恰是从那些存心把她排除在外的人们身上沾来的。她这辈子听惯了“上等人”和“真正要紧的人”，凭这些字眼，她在心里描出了一幅适用者的画像。黑兹尔·梅森断乎入不了这两类。黑兹尔不过是南方来的一个粗鄙的小黑鬼。正是她这路人一北上，把当地有色人的日子搅难了。正是她这路人，全然不懂社交的分寸和体面的规矩。在自己家里，她们干惯了粗活，习惯了更粗的举止；同白人在学校和公共场合亲密接触、多少沾点文气的机会，又从来轮不到她们。等她们果真北上了，进了白人的学校、白人的戏院、白人的图书馆，她们又太生分，识不得自己到手的是什么，自然只会在这样的环境里照旧过她们那套老日子——而这套老日子在此地，分明是格格不入的。
 
 埃玛·卢打定主意，只同真正要紧的人往来：像她这样的北方人，或者高级些的南方人——倘若有的话——那种同白人的差别只在皮肤颜色的人。眼前这个她就要上去搭话的姑娘，正是她心目中的类型：斯文，穿得体面入时，也不丑。
 
-「早安。」
+“早安。”
 
-阿尔玛·马丁从书页上抬起眼，惊讶得倒抽一口气，随即答道：「早安。」
+阿尔玛·马丁从书页上抬起眼，惊讶得倒抽一口气，随即答道：“早安。”
 
 ===Original===
 Emma Lou sat down on the bench. She was congeniality itself. “Are you a new student?” she inquired of the astonished Alma, who wasn’t used to this sort of thing.
@@ -500,21 +522,22 @@ Emma Lou sat down on the bench. She was congeniality itself. “Are you a new st
 “And mine is Alma Martin.”
 
 ===Chinese===
-埃玛·卢在凳上坐下，一团和气。「你是新生吗？」她问那受宠若惊的阿尔玛——阿尔玛可受不惯这个。
 
-「不是，我是二年级的。」接着她意识到还该多说一句，「你是新来的，对吧？」
+埃玛·卢在凳上坐下，一团和气。“你是新生吗？”她问那受宠若惊的阿尔玛——阿尔玛可受不惯这个。
 
-「是啊，」埃玛·卢答道，嗓音轻快欢畅，「这是我第一年。」
+“不是，我是二年级的。”接着她意识到还该多说一句，“你是新来的，对吧？”
 
-「你觉得会喜欢这儿吗？」
+“是啊，”埃玛·卢答道，嗓音轻快欢畅，“这是我第一年。”
 
-「我简直爱得不行了。你知道，」她凑近一步，推心置腹似的，「我从前上学，身边从来没有一个有色人。」
+“你觉得会喜欢这儿吗？”
 
-「没有吗？」
+“我简直爱得不行了。你知道，”她凑近一步，推心置腹似的，“我从前上学，身边从来没有一个有色人。”
 
-「没有，我可太想结识有色同学了。哦，对了，我叫埃玛·卢·摩根。」
+“没有吗？”
 
-「我叫阿尔玛·马丁。」
+“没有，我可太想结识有色同学了。哦，对了，我叫埃玛·卢·摩根。”
+
+“我叫阿尔玛·马丁。”
 
 ===Original===
 They both laughed. There was a moment of silence. Alma looked at her wristwatch, then got up from the bench.
@@ -524,9 +547,10 @@ They both laughed. There was a moment of silence. Alma looked at her wristwatch,
 Emma Lou was having difficulty in keeping from clapping her hands. At last she had made some headway. She had met a second-year student, one who, from all appearances, was in the know, and, who, as they met from time to time, would see that she met others. In a short time Emma Lou felt that she would be in the whirl of things collegiate. She must write to her Uncle Joe immediately and let him know how well things were going. He had been right. This was the place for her to be. There had been no one in Boise worth considering. Here she was coming into contact with really superior people, intelligent, genteel, college-bred, all trying to advance themselves and their race, unconscious of intra-racial schisms, caused by differences in skin color.
 
 ===Chinese===
+
 两人都笑了。有一会儿没话。阿尔玛看了看手表，从凳上站起身。
 
-「很高兴认识你。我十点半还得见导师。再见。」她款款地走了。
+“很高兴认识你。我十点半还得见导师。再见。”她款款地走了。
 
 埃玛·卢差点没拍起手来。她总算有了进展。她结识了一个二年级生，瞧那气派，是个里外通晓的人；往后不时碰见，自会替她引见旁人。要不了多久，埃玛·卢觉得自己就要卷进大学的那股漩流里去了。她得马上写信告诉乔舅舅，说事情有多顺。他说得对，这地方正配她。博伊西本来就一个值得结交的人也没有。这儿她接触到的，是真正高级的人：聪明，斯文，受过大学教育，个个努力上进、振兴种族，浑然不觉种族内部因肤色差异而生的一道道裂痕。
 
@@ -550,23 +574,24 @@ She mustn’t stop upon meeting one person. She must find others, so once more s
 “Pleased to meet you, Miss Morgan.”
 
 ===Chinese===
+
 认识了一个，可不能就此打住。她还得找旁人，于是她又寻摸起来，几乎立刻就迎面碰上弗恩和海伦，正在校园一条小径上散步。她记起弗恩就是冲她笑过的那个姑娘。她细细端详，赏看那张讨人喜欢的深棕色脸：两枚匀称的酒窝、一双大而眼皮厚重的乌黑眼睛，把那张脸衬得加倍动人。埃玛·卢觉得，她比同她散步的那个面有菜色的黄皮肤姑娘标致多了。这第二个姑娘身上有种东西，叫埃玛·卢觉得不好接近。
 
-「早安。」埃玛·卢已经炼出了一套程式。
+“早安。”埃玛·卢已经炼出了一套程式。
 
-「早安。」两个姑娘齐声道。海伦本要抬脚走，弗恩却站住了。
+“早安。”两个姑娘齐声道。海伦本要抬脚走，弗恩却站住了。
 
-「新生？」她问。
+“新生？”她问。
 
-「是啊。」
+“是啊。”
 
-「我也是。我叫弗恩·戴维斯。」
+“我也是。我叫弗恩·戴维斯。”
 
-「我叫埃玛·卢·摩根。」
+“我叫埃玛·卢·摩根。”
 
-「这位是海伦·惠顿。」
+“这位是海伦·惠顿。”
 
-「幸会，摩根小姐。」
+“幸会，摩根小姐。”
 
 ===Original===
 “And I’m pleased to meet you, too, both of you,” gushed Emma Lou. “You see, I’m from Boise, Idaho, and all through high school I was the only colored student.”
@@ -580,17 +605,17 @@ She mustn’t stop upon meeting one person. She must find others, so once more s
 With which she set out to make still more acquaintances.
 
 ===Chinese===
-「我也幸会，你们两位都幸会。」埃玛·卢热切地说。「是这样，我从爱达荷的博伊西来，整个高中，就我一个有色学生。」
 
-「是吗。」海伦懒洋洋地问了一句，随即转向弗恩说：「快走吧弗恩，你不是还要开车送咱们去『南部分校』吗。」
+“我也幸会，你们两位都幸会。”埃玛·卢热切地说。“是这样，我从爱达荷的博伊西来，整个高中，就我一个有色学生。”
 
-「好。我们这就得跑了。回头见，摩根小姐。再见。」
+“是吗。”海伦懒洋洋地问了一句，随即转向弗恩说：“快走吧弗恩，你不是还要开车送咱们去‘南部分校’吗。”
 
-「再见。」埃玛·卢说着，站在原地看着她们走远。是啊，大学生活将成全她，将是她一生的转机。她要让博伊西那些人瞧瞧：她不必像他们编排她父亲那样做个「没出息的东西」，就因为她是黑的。她要让她们统统瞧瞧，黑皮肤的姑娘同浅皮肤的姑娘一样走得远，一样有机会、有幸福。皮肤的黑白，同人的心智、天生的本事有什么相干？半点也没有。黑小子既然在世上混得开，黑姑娘凭什么混不开——就得她埃玛·卢·摩根，来证明这一点。
+“好。我们这就得跑了。回头见，摩根小姐。再见。”
+
+“再见。”埃玛·卢说着，站在原地看着她们走远。是啊，大学生活将成全她，将是她一生的转机。她要让博伊西那些人瞧瞧：她不必像他们编排她父亲那样做个“没出息的东西”，就因为她是黑的。她要让她们统统瞧瞧，黑皮肤的姑娘同浅皮肤的姑娘一样走得远，一样有机会、有幸福。皮肤的黑白，同人的心智、天生的本事有什么相干？半点也没有。黑小子既然在世上混得开，黑姑娘凭什么混不开——就得她埃玛·卢·摩根，来证明这一点。
 
 想罢，她又出发去结交更多的相识。
 
----
 ===Original===
 Two weeks of school had left Emma Lou’s mind in a chaotic state. She was unable to draw any coherent conclusions from the jumble of new things she had experienced. In addition to her own social strivings, there had been the academic routine to which she had had to adapt herself. She had found it all bewildering and overpowering. The university was a huge business proposition and everyone in it had jobs to perform. Its bigness awed her. Its blatant reality shocked her. There was nothing romantic about going to college. It was, indeed, a serious business. One went there with a purpose and had several other purposes inculcated into one after school began. This getting an education was stern and serious, regulated and systematized, dull and unemotional.
 
@@ -611,11 +636,12 @@ In time Emma Lou became certain that it was because of her intimacy with Hazel t
 Besides Hazel, there was only one other person on the campus who was friendly with Emma Lou. This was Grace Giles, also a black girl, who was registered in the School of Music. The building in which she had her classes was located some distance away, and Grace did not get over to the main campus grounds very often, but when she did, she always looked for Emma Lou and made welcome overtures of friendship. It was her second year in the university, and yet, she too seemed to be on the outside of things. She didn’t seem to be invited to the parties and dances, nor was she a member of the Greek letter sorority which the colored girls had organized. Emma Lou asked her why.
 
 ===Chinese===
-她纳闷，怎么他们说的聚会她一回也没听说，怎么他们的活动一回也没请过她。也许因为自己还新，他们还不熟。她不能忘了：他们彼此大多相识已久，「圈子里」的人提防生客也是本分。就是这么回事。她还是个生客，来了统共才两个星期。她指望什么呢？急什么呢？
+
+她纳闷，怎么他们说的聚会她一回也没听说，怎么他们的活动一回也没请过她。也许因为自己还新，他们还不熟。她不能忘了：他们彼此大多相识已久，“圈子里”的人提防生客也是本分。就是这么回事。她还是个生客，来了统共才两个星期。她指望什么呢？急什么呢？
 
 肤色问题一而再、再而三地冒上心头，可她总把它摁下去。弗恩·戴维斯也是深肤色，圣圈子里可没把她排除在外；非但如此，她还是校园里最得人缘的有色姑娘之一。唯一叫埃玛·卢犯疑的是：弗恩同她一样，也是初来这个圈子、才搬进城不久、也刚上大学第一年的人，怎么就没有被晾在一边，校外那些数得着的大活动一回也没落下。埃玛·卢不明白，两人在社交上的际遇为什么有这样的高下。她怎么也比得上弗恩。
 
-后来埃玛·卢渐渐认定：她在校园上真正想结交的那些人不理睬她，全是因为她同黑兹尔的那点来往。黑兹尔活脱是个丑角。她在校园里窜来窜去，蹦蹦跳跳，给逗乐的白人学生扮黑佬。讲堂里只要黑兹尔问一句答一句，准有笑声。她自有一种把话编排得引人发笑的本事。单是她那嗓音的腔调质地，就注定她是黑脸杂耍班的材料。体育馆里，她跳巴克踢踏舞（buck and wing，一种黑人踢踏舞），在钢琴上弹那股子下流劲儿的布鲁斯。她在自己人里是个弃儿，因为她似乎不懂得大家全懂的道理：黑人可在白人跟前随便发笑，哪怕天性如此也使不得。黑人必须永远端正、严肃，好教白人看出：除了皮肤颜色，他们在一切要紧的地方都同白人合辙、无异。校园上的黑人学生，除了埃玛·卢，个个公开拿她取笑，管她叫托普西（Topsy，《汤姆叔叔的小屋》里顽劣的黑人小姑娘）。埃玛·卢倒可怜她，虽然也遗憾她那身插科打诨的癖性，巴望她少一点戏子气、多一点学生气。
+后来埃玛·卢渐渐认定：她在校园上真正想结交的那些人不理睬她，全是因为她同黑兹尔的那点来往。黑兹尔活脱是个丑角。她在校园里窜来窜去，蹦蹦跳跳，给逗乐的白人学生扮黑仔。讲堂里只要黑兹尔问一句答一句，准有笑声。她自有一种把话编排得引人发笑的本事。单是她那嗓音的腔调质地，就注定她是黑脸杂耍班的材料。体育馆里，她跳巴克踢踏舞（buck and wing，一种黑人踢踏舞），在钢琴上弹那股子下流劲儿的布鲁斯。她在自己人里是个弃儿，因为她似乎不懂得大家全懂的道理：黑人绝不能在白人跟前耍宝逗乐，哪怕天性如此也使不得。黑人必须永远端正、严肃，好教白人看出：除了皮肤颜色，他们在一切要紧的地方都同白人合辙、无异。校园上的黑人学生，除了埃玛·卢，个个公开拿她取笑，管她叫托普西（Topsy，《汤姆叔叔的小屋》里顽劣的黑人小姑娘）。埃玛·卢倒可怜她，虽然也遗憾她那身插科打诨的癖性，巴望她少一点戏子气、多一点学生气。
 
 除了黑兹尔，校园上同埃玛·卢友好的只剩一个人：格雷斯·贾尔斯，也是个黑姑娘，注册在音乐学院。她上课的楼离得远，格雷斯不常到主校园来；可一来，总找埃玛·卢，献上一番友好的殷勤。她上大学已是第二年，却似乎也进不了圈子的里层。聚会舞会像没她的份，有色姑娘们组建的那个希腊字母姊妹会，她也不是会员。埃玛·卢问她为什么。
 
@@ -639,21 +665,22 @@ Emma Lou had thought this too, but she had been loathe to believe it.
 Emma Lou did not know what to make of this. She did not want to believe that the same color prejudice which existed among the blue veins in Boise also existed among the colored college students. Grace Giles was just hypersensitive. She wasn’t taking into consideration the fact that she was not on the campus regularly and thus could not expect to be treated as if she were. Emma Lou fully believed that had Grace been a regularly enrolled student like herself, she would have found things different, and she was also certain that both she and Grace would be asked to join the sorority in due time.
 
 ===Chinese===
-「她们拉你入会了吗？」格雷斯·贾尔斯反问。
 
-「还没有。」
+“她们拉你入会了吗？”格雷斯·贾尔斯反问。
 
-「也不会拉你。」
+“还没有。”
 
-「为什么？」埃玛·卢吃惊地问。
+“也不会拉你。”
 
-「因为你既不是高棕色，也不是半个白人。」
+“为什么？”埃玛·卢吃惊地问。
+
+“因为你既不是高棕色，也不是半个白人。”
 
 这一点埃玛·卢自己也想到过，只是不愿相信。
 
-「你真傻，格雷斯。呃——弗恩不就入了会。」
+“你真傻，格雷斯。呃——弗恩不就入了会。”
 
-「是啊，」格雷斯冷笑一声，「弗恩，主教的女儿，有的是钞票，开一辆大别克。人家凭什么不请她？」
+“是啊，”格雷斯冷笑一声，“弗恩，主教的女儿，有的是钞票，开一辆大别克。人家凭什么不请她？”
 
 这话叫埃玛·卢不知怎么想才好。她不愿相信，博伊西蓝筋会里那套肤色偏见，在有色大学生中间也有。格雷斯·贾尔斯就是神经过敏。她没算上自己不常在校园上这一层，自然不能指望人家把她当常在的人待。埃玛·卢满心相信，格雷斯若像她一样是常注册的学生，情形自会不同；她也断定，她和格雷斯迟早都会被请进姊妹会。
 
@@ -663,9 +690,10 @@ But they weren’t. Nor did an entire term in the school change things one whit.
 It was not long before Hazel was absent from the campus more often than she was present. Going to cabarets and parties, and taking long drunken midnight drives made her more and more unwilling and unable to undertake the scholastic grind on the next morning. Just before the midterm examinations, she was advised by the faculty to drop out of school until the next year, and to put herself in the hands of a tutor during the intervening period. It was evident that her background was not all that it should be; her preparatory work had not been sufficiently complete to enable her to continue in college. As it was, they told her, she was wasting her time. So Hazel disappeared from the campus and was said to have gone back to Texas. “Serves her right, glad she’s gone,” was the verdict of her colored campus fellows.
 
 ===Chinese===
+
 可是没有。整整一学期过去，事情分毫未变。圣诞假期来了又去了，多少聚会，埃玛·卢一场也没受邀。她同格雷斯、黑兹尔抱成团，到校园之外的人里寻课外的乐子。黑兹尔同一帮女佣、一帮只到不得已才肯做工的半大小子混了起来——那帮小子，只要台球厅和女佣们还有利可图，就接着泡、接着耍。黑兹尔有车，钱袋又是鼓的，在这伙人里大受欢迎。她功课本来就吃力，从来跟不上趟；末了明白了自己不属于这儿、也许永远不属于，索性自暴自弃，一了百了。
 
-没多久，黑兹尔缺课的日子就比到校的多了。跑夜总会、赴聚会、深更半夜喝得烂醉地飙车，弄得她第二天越发不想、也熬不动那份学业的苦役。期中考试前，系里劝她退学到明年再念，这段间隔里请个家教补一补。她的底子摆在那儿，预备教育欠着火候，念大学是撑不下去的——他们说，照这样下去，纯粹是耗工夫。于是黑兹尔从校园上消失了，据说回得克萨斯去了。「活该，走了才好。」校园上的有色同学们这样下断语。
+没多久，黑兹尔缺课的日子就比到校的多了。跑夜总会、赴聚会、深更半夜喝得烂醉地飙车，弄得她第二天越发不想、也熬不动那份学业的苦役。期中考试前，系里劝她退学到明年再念，这段间隔里请个家教补一补。她的底子摆在那儿，预备教育欠着火候，念大学是撑不下去的——他们说，照这样下去，纯粹是耗工夫。于是黑兹尔从校园上消失了，据说回得克萨斯去了。“活该，走了才好。”校园上的有色同学们这样下断语。
 
 ===Original===
 The Christmas holidays for Emma Lou were dull and uneventful. The people she lived with were rheumatic and not much given to yuletide festivities. It didn’t seem like Christmas to Emma Lou anyway. There was no snow on the ground, and the sun was shining as brightly and as warmly as it had shone during the late summer and early autumn months. The wild geraniums still flourished, the orange trees were blossoming, and the whole southland seemed to be preparing for the annual New Year’s Day Tournament of Roses parade in Pasadena.
@@ -673,9 +701,10 @@ The Christmas holidays for Emma Lou were dull and uneventful. The people she liv
 Emma Lou received a few presents from home, and a Christmas greeting card from Grace Giles. That was all. On Christmas Day she and Grace attended church in the morning, and spent the afternoon at the home of one of Grace’s friends. Emma Lou never liked the people to whom Grace introduced her. They were a dull, commonplace lot for the most part, people from Georgia, Grace’s former home, untutored people who didn’t really matter. Emma Lou borrowed a word from her grandmother and classified them as “fuddlers,” because they seemed to fuddle everything—their language, their clothes, their attempts at politeness, and their efforts to appear more intelligent than they really were.
 
 ===Chinese===
+
 埃玛·卢的圣诞假期过得平淡无事。同住的那家人风湿缠身，没什么过节的心思。在埃玛·卢看来，这就不像圣诞。地上没有雪，太阳照得同夏末秋初一样明亮温暖。野天竺葵还开着，橘子树正在放花，整个南方像是都在预备帕萨迪纳一年一度的新年玫瑰花车大游行。
 
-埃玛·卢收到家里寄来的几件礼物，格雷斯·贾尔斯寄来一张圣诞贺卡。就这些了。圣诞日那天，她同格雷斯上午上了教堂，下午在格雷斯一个朋友家里过。格雷斯引见的人，埃玛·卢一概不喜欢。大多是些乏味平庸的角色，佐治亚来的——格雷斯的老家——没受过调教、不要紧的人们。埃玛·卢借了外祖母的一个词，管他们叫「浆糊罐」（fuddlers），因为他们样样都弄得一团浆糊：说话，穿衣，客套，还有硬充聪明。
+埃玛·卢收到家里寄来的几件礼物，格雷斯·贾尔斯寄来一张圣诞贺卡。就这些了。圣诞日那天，她同格雷斯上午上了教堂，下午在格雷斯一个朋友家里过。格雷斯引见的人，埃玛·卢一概不喜欢。大多是些乏味平庸的角色，佐治亚来的——格雷斯的老家——没受过调教、不要紧的人们。埃玛·卢借了外祖母的一个词，管他们叫“浆糊罐”（fuddlers），因为他们样样都弄得一团浆糊：说话，穿衣，客套，还有硬充聪明。
 
 ===Original===
 The holidays over, Emma Lou returned to school a little reluctantly. She wasn’t particularly interested in her studies, but having nothing else to do kept up in them and made high grades. Meanwhile she had been introduced to a number of young men and gone out with them occasionally. They too were friends of Grace’s and of the same caliber as Grace’s other friends. There were no college boys among them except Joe Lane who was flunking out in the School of Dentistry. He did not interest Emma Lou. As it was with Joe, so it was with all the other boys. She invariably picked them to pieces when they took her out, and remained so impassive to their emotional advances that they were soon glad to be on their way and let her be. Emma Lou was determined not to go out of her class, determined either to associate with the “right sort of people” or else to remain to herself.
@@ -683,9 +712,10 @@ The holidays over, Emma Lou returned to school a little reluctantly. She wasn’
 Had anyone asked Emma Lou what she meant by the “right sort of people” she would have found herself at a loss for a comprehensive answer. She really didn’t know. She had a vague idea that those people on the campus who practically ignored her were the only people with whom she should associate. These people, for the most part, were children of fairly well-to-do families from Louisiana, Texas and Georgia, who, having made nest eggs, had journeyed to the West for the same reasons that her grandparents at an earlier date had also journeyed West. They wanted to live where they would have greater freedom and greater opportunity for both their children and themselves. Then, too, the World War had given impetus to this westward movement. There was more industry in the West and thus more chances for money to be made, and more opportunities to invest this money profitably in property and progeny.
 
 ===Chinese===
-假期一完，埃玛·卢不大情愿地回了学校。功课她谈不上兴趣，只是没有别的事可做，倒也跟得上，分数考得很高。这期间，有人给她引见了好些青年男子，她偶尔也同他们出去。也都是格雷斯的相知，同格雷斯的其余朋友一个成色。里头没有一个大学生，除了乔·莱恩——牙科学院里眼看待不下去的那位。他引不起埃玛·卢的兴趣。乔如此，别的男孩子也如此。他们带她出去，她回回把人挑剔个稀烂；人家献殷勤，她冷得像块冰。不多久，那些人乐得顺坡下驴，由她去了。埃玛·卢打定主意不降自己的格：要么同「上等人」往来，要么干脆独来独往。
 
-倘若有人问埃玛·卢，「上等人」究竟指什么，她会发现自己答不上个囫囵话来。她实在不知道。她只有个模糊的念头：校园上那些几乎不把她放在眼里的人，才是她唯一该结交的。这些人多半是路易斯安那、得克萨斯和佐治亚几家小康之家的儿女；那几家攒下了一份家底，便像早年间她外祖父母一样，举家西迁。他们想住到一个自己和儿女都能更自由、机会更多的地方去。再者，世界大战又给这股西迁加了把劲。西部工业多，挣钱的机会多，把钱投在房产和儿女身上生利的门路也多。
+假期一完，埃玛·卢不大情愿地回了学校。功课她谈不上兴趣，只是没有别的事可做，倒也跟得上，分数考得很高。这期间，有人给她引见了好些青年男子，她偶尔也同他们出去。也都是格雷斯的相知，同格雷斯的其余朋友一个成色。里头没有一个大学生，除了乔·莱恩——牙科学院里眼看待不下去的那位。他引不起埃玛·卢的兴趣。乔如此，别的男孩子也如此。他们带她出去，她回回把人挑剔个稀烂；人家献殷勤，她冷得像块冰。不多久，那些人乐得顺坡下驴，由她去了。埃玛·卢打定主意不降自己的格：要么同“上等人”往来，要么干脆独来独往。
+
+倘若有人问埃玛·卢，“上等人”究竟指什么，她会发现自己答不上个囫囵话来。她实在不知道。她只有个模糊的念头：校园上那些几乎不把她放在眼里的人，才是她唯一该结交的。这些人多半是路易斯安那、得克萨斯和佐治亚几家小康之家的儿女；那几家攒下了一份家底，便像早年间她外祖父母一样，举家西迁。他们想住到一个自己和儿女都能更自由、机会更多的地方去。再者，世界大战又给这股西迁加了把劲。西部工业多，挣钱的机会多，把钱投在房产和儿女身上生利的门路也多。
 
 ===Original===
 The greater number of them were either mulattoes or light brown in color. In their southern homes they had segregated themselves from their darker skinned brethren and they continued this practice in the North. They went to the Episcopal, Presbyterian, or Catholic churches, and though they were not as frankly organized into a blue vein society as were the Negroes of Boise, they nevertheless kept more or less to themselves. They were not insistent that their children get “whiter and whiter every generation,” but they did want to keep their children and grandchildren from having dark complexions. A light brown was the favored color; it was therefore found expedient to exercise caution when it came to mating.
@@ -693,11 +723,11 @@ The greater number of them were either mulattoes or light brown in color. In the
 The people who, in Emma Lou’s phrase, really mattered, the businessmen, the doctors, the lawyers, the dentists, the more moneyed Pullman porters, hotel waiters, bank janitors, and majordomos, in fact all of the Negro leaders and members of the Negro upper class, were either light skinned themselves or else had light skinned wives. A wife of dark complexion was considered a handicap unless she was particularly charming, wealthy, or beautiful. An ordinary looking dark woman was no suitable mate for a Negro man of prominence. The college youths on whom the future of the race depended practiced this precept of their elders religiously. It was not the girls in the school who were prejudiced—they had no reason to be, but they knew full well that the boys with whom they wished to associate, their future husbands, would not tolerate a dark girl unless she had, like Verne, many things to compensate for her dark skin. Thus they did not encourage a friendship with someone whom they knew didn’t belong. Thus they did not even pledge girls like Grace, Emma Lou, and Hazel into their sorority, for they knew that it would make them the more miserable to attain the threshold only to have the door shut in their faces.
 
 ===Chinese===
-他们大多不是黑白混血，就是浅棕色。在南方老家，他们同肤色更深的弟兄们不相往来，到了西部，照旧行这一套。他们上圣公会、长老会或天主教的教堂；虽不像博伊西的黑人那样明火执仗地结成蓝筋会，却也差不多自成一体。他们不坚持儿女「一代更比一代白」，但确实不愿意儿孙长成深肤色。浅棕是受欢迎的颜色；因此到了婚配的关口，审慎从事便成了明智之举。
+
+他们大多不是黑白混血，就是浅棕色。在南方老家，他们同肤色更深的弟兄们不相往来，到了北方，照旧行这一套。他们上圣公会、长老会或天主教的教堂；虽不像博伊西的黑人那样明火执仗地结成蓝筋会，却也差不多自成一体。他们不坚持儿女“一代更比一代白”，但确实不愿意儿孙长成深肤色。浅棕是受欢迎的颜色；因此到了婚配的关口，审慎从事便成了明智之举。
 
 照埃玛·卢的说法，那些真正要紧的人——生意人、医生、律师、牙医，阔绰些的普尔曼卧车乘务员、旅馆侍应、银行门房、大宅管家，总之黑人领袖与黑人上层的全体——不是自己生得浅色，就是娶了浅色的太太。深肤色的太太被认作拖累，除非她格外有魅力、有钱或有貌。一个长相平常的深色女人，配不上有声望的黑人男子。种族的前途所系的那些大学生，把长辈这一训条奉行得虔诚至极。倒不是学校里的姑娘们存有偏见——她们犯不上；可她们心里透亮：她们想结交的小伙子、她们未来的丈夫，容不下深肤色姑娘，除非她像弗恩那样，有许许多多补偿这身黑皮肤的本钱。于是，她们不肯鼓励一段明知没有名分的交情。于是，她们连格雷斯、埃玛·卢、黑兹尔这样的姑娘，也不拉进姊妹会，因为她们知道：让这样的人摸到门槛，又当脸吃闭门羹，只会叫她们更苦。
 
----
 ===Original===
 Summer vacation time came and Emma Lou went back to Boise. She was thoroughly discouraged and depressed. She had been led to expect so much pleasure from her first year in college and in Los Angeles; but she had found that the people in large cities were after all no different from people in small cities. Her Uncle Joe had been wrong—her mother and grandmother had been right. There was no place in the world for a dark girl.
 
@@ -738,6 +768,7 @@ It was the way of Emma Lou always to create her worlds within her own mind witho
 The next two weeks passed quickly and happily. Weldon called on her almost every night, took her for long walks, and thrilled her with his presence and his love making. Never before in her life had Emma Lou been so happy. She forgot all the sad past. Forgot what she had hitherto considered the tragedy of her birth, forgot the social isolation of her childhood and of her college days. What did being black, what did the antagonistic mental attitudes of the people who really mattered mean when she was in love? Her mother and her Uncle Joe were so amazed at the change in her that they became afraid, sensed danger, and began to be on the lookout for some untoward development; for hitherto Emma Lou had always been sullen and morose and impertinent to all around the house. She had always been the antisocial creature they had caused her to feel she was and, since she was made to feel that she was a misfit, she had encroached upon their family life and sociabilities only to the extent that being in the house made necessary. But now she was changed—she had become a vibrant, joyful being. There was always a smile on her face, always a note of joy in her voice as she spoke or sang. She even made herself agreeable to her Cousin Buddy, who in the past she had either ignored or else barely tolerated.
 
 ===Chinese===
+
 等两人终于回到野餐场，人已散尽，只剩几对像他们这样从大队里溜开的落伍者。这些人是笑笑闹闹、又有点不好意思的一群，收起篮子，恋恋不舍地离开草场，走上回家的长路。埃玛·卢和韦尔登不久便落到了队伍末尾，慢慢走着，他的胳膊还揽着她的腰。此刻，一股前所未有的狂喜涌遍埃玛·卢的全身。这是她头一回亲密的性接触，头一回体察到一女一男两个人所能享受的肉体与情感的欢愉。她觉得有一股磁力，把她吸向身边这个男人，叫她渴望再领受他的身体贴上她身体的快乐，叫她想再尝一回那两唇相就、舌头相触的滋味。她面上走得镇定，其实费了好大的劲，因为心里已经翻腾开了。她的身体成了一座犬舍，关满了相互冲撞、尖声叫嚷、按捺不住的冲动与欲望。她爱这个男人。她把自己交给了他，甘愿忍受一时的皮肉之痛，好被引进一座崭新的、无与伦比地餍足的乐园。
 
 埃玛·卢一刻也没有想过要懊悔自己的失身；母亲和外祖母的那些告诫叮嘱，一回也没有浮上来折磨她的良心。她总算给自己找着了伴侣；总算认识了该爱的男人；是某种逃不开的力量把他们牵到了一起，叫他们打照面的头一刻起就觉得彼此本是一体，命定要一同去探求自然的奥秘。生活到底不那么残酷。总有几段补偿的光景。埃玛·卢相信，她终于寻到了幸福，终于寻到了她的男人。
@@ -746,7 +777,7 @@ The next two weeks passed quickly and happily. Weldon called on her almost every
 
 埃玛·卢的老毛病便是这样：世界一概在自己脑子里造，全不考虑旁人旁物——那些不在她自身之内的东西——也得参与这世界的塑形。她独来独往得太久，在性格塑成的年月里，被关在她有兴趣的那股生活之流外头太久，以至于把自己的想象力当成了全知。于是她凭一段孤零零的经历，盖起了未来的爱情世界，一刻也没想过，当事的另一方兴许不作此想。她被托举到一个至善至美的情感与肉体境界；那么，韦尔登若不曾同样被托举上去，便不可思议、不合情理了。他既一时分享了她的狂喜，那么，照埃玛·卢的推理，他自会同样有效地，分享她所想象的那阵狂喜结出的果实。
 
-接下来两个星期，过得又快又快活。韦尔登几乎夜夜来看她，带她做长距离的散步，用他的陪伴和情爱叫她心醉。埃玛·卢平生从没有这样幸福过。她把伤心的往事全忘了。忘了她一向当作身世之悲的东西，忘了童年和大学时光的孤绝。恋爱着的时候，「黑」算什么，「上等人」的敌意又算什么？母亲和乔舅舅叫她身上的变化惊着了，反而担起心来，嗅出危险，开始留意什么不测的苗头；因为在此以前，埃玛·卢在家里向来是阴沉着脸、闷闷不乐、说话没大没小的。他们一向把她造成了他们让她自觉的那种不合群的东西；既然人人都当她是个格格不入的人，她对家庭生活和家里应酬的参与，也就只限于住在家里所必不可少的那些。可如今她变了——变成一个生气勃勃、欢欢喜喜的人。脸上总挂着笑，说话唱歌，嗓音里总带着喜气。她甚至对巴迪表弟也和气起来——从前她对他，不是不理不睬，就是勉强容忍。
+接下来两个星期，过得又快又快活。韦尔登几乎夜夜来看她，带她做长距离的散步，用他的陪伴和情爱叫她心醉。埃玛·卢平生从没有这样幸福过。她把伤心的往事全忘了。忘了她一向当作身世之悲的东西，忘了童年和大学时光的孤绝。恋爱着的时候，“黑”算什么，“上等人”的敌意又算什么？母亲和乔舅舅叫她身上的变化惊着了，反而担起心来，嗅出危险，开始留意什么不测的苗头；因为在此以前，埃玛·卢在家里向来是阴沉着脸、闷闷不乐、说话没大没小的。他们一向把她造成了他们让她自觉的那种不合群的东西；既然人人都当她是个格格不入的人，她对家庭生活和家里应酬的参与，也就只限于住在家里所必不可少的那些。可如今她变了——变成一个生气勃勃、欢欢喜喜的人。脸上总挂着笑，说话唱歌，嗓音里总带着喜气。她甚至对巴迪表弟也和气起来——从前她对他，不是不理不睬，就是勉强容忍。
 
 ===Original===
 “She must be in love, Joe,” her mother half whined.
@@ -764,19 +795,20 @@ The next two weeks passed quickly and happily. Weldon called on her almost every
 “Damn it, Jane!” her brother snapped at her. “Do you think everyone is like you? The boy seems to like her.”
 
 ===Chinese===
-「她准是恋爱了，乔。」母亲半是哀怨地说。
 
-「那是好事，」他答得干脆，「多半长不了。正好叫她别老想着自己。」
+“她准是恋爱了，乔。”母亲半是哀怨地说。
 
-「可要是她犯起糊涂来呢？」简不依不饶——多半是想起了自己当年犯糊涂的那段日子，同埃玛·卢的父亲。
+“那是好事，”他答得干脆，“多半长不了。正好叫她别老想着自己。”
 
-「她自会当心自己。」乔回答的口气笃定，心里却没底。他也担心，可为埃玛·卢的变化高兴。他唯一怕的是，到头来她把自己弄得比先前任何时候都苦。这个韦尔登他知之不多，瞧着倒是个靠得住的小伙子；只是谁也没有办法断定，他的用意究竟全不全正经。乔想，这种事还是别操心的好。眼下埃玛·卢既然比哪会儿都开心，等将来的难处真冒了头，再愁也不迟。
+“可要是她犯起糊涂来呢？”简不依不饶——多半是想起了自己当年犯糊涂的那段日子，同埃玛·卢的父亲。
 
-「你别替埃玛·卢操心。她有数。」
+“她自会当心自己。”乔回答的口气笃定，心里却没底。他也担心，可为埃玛·卢的变化高兴。他唯一怕的是，到头来她把自己弄得比先前任何时候都苦。这个韦尔登他知之不多，瞧着倒是个靠得住的小伙子；只是谁也没有办法断定，他的用意究竟全不全正经。乔想，这种事还是别操心的好。眼下埃玛·卢既然比哪会儿都开心，等将来的难处真冒了头，再愁也不迟。
 
-「可是乔，万一她跟这个人忘乎所以了呢？他学的是医生，兴许不肯要老婆，尤其是……」
+“你别替埃玛·卢操心。她有数。”
 
-「见鬼，简！」她哥哥冲她喝道，「你以为谁都跟你一样？那小伙子像是喜欢她。」
+“可是乔，万一她跟这个人忘乎所以了呢？他学的是医生，兴许不肯要老婆，尤其是……”
+
+“见鬼，简！”她哥哥冲她喝道，“你以为谁都跟你一样？那小伙子像是喜欢她。”
 
 ===Original===
 “Men like anyone they can use, but you know as well as I that no professional man is going to marry a woman dark as Emma Lou.”
@@ -792,15 +824,16 @@ The next two weeks passed quickly and happily. Weldon called on her almost every
 Then, without any warning, as if to put an end to all problems, Weldon decided to become a Pullman porter. He explained to Emma Lou that he could make more money on the railroad than he could as a hotel waiter in Boise. It was necessary for his future that he make as much money as possible in as short a time as possible. Emma Lou saw the logic of this and agreed that it was the best possible scheme, until she realized that it meant his going away from Boise, perhaps forever. Oakland, California, was to be his headquarters, and he, being a new man, would not have a regular run. It was possible that he might be sent to different sections of the country each and every time he made a trip. There was no way of his knowing before he reported for duty just where he might be sent. It might be Boise or Palm Beach or Albany or New Orleans. One never knew. That was the life of the road, and one had to accept it in order to make money.
 
 ===Chinese===
-「男人嘛，谁肯将就就用谁。可你我都明白，吃专业饭的男人，是不会娶埃玛·卢这么黑的女人的。」
 
-「男人娶的是爱的人，就像你我当年。」
+“男人嘛，谁肯将就就用谁。可你我都明白，吃专业饭的男人，是不会娶埃玛·卢这么黑的女人的。”
 
-「可我当年糊涂。」
+“男人娶的是爱的人，就像你我当年。”
 
-「那不结了。」
+“可我当年糊涂。”
 
-「着啊——你倒无所谓。着啊——随她下地狱去。反正她也没指望了。唉——我当年——干吗要嫁吉姆·摩根呢？」说罢，她照例哭了一场——这句自问之后，照例必有这一场。
+“那不结了。”
+
+“着啊——你倒无所谓。着啊——随她下地狱去。反正她也没指望了。唉——我当年——干吗要嫁吉姆·摩根呢？”说罢，她照例哭了一场——这句自问之后，照例必有这一场。
 
 然后，毫无征兆，像是要一刀斩断所有问题似的，韦尔登决定去当普尔曼卧车乘务员。他向埃玛·卢解释，跑铁路比在博伊西当旅馆侍应挣得多。为了前程，他必须尽快、尽多地挣钱。埃玛·卢听出这话在理，也赞成这是顶好的算计——直到她醒悟过来：这意味着他要离开博伊西，兴许永远不回来了。他的派驻地是加利福尼亚的奥克兰；他是新人，轮不上固定班线。说不定每出一趟车，都给派去不同的地方；报到之前，谁也说不准去哪儿。也许是博伊西，也许是棕榈滩，也许是奥尔巴尼，也许是新奥尔良。天知道。跑铁路的日子就是这样，想挣钱，就得认。
 
@@ -808,7 +841,8 @@ Then, without any warning, as if to put an end to all problems, Weldon decided t
 It made Emma Lou shiver to hear him talk so dispassionately about the matter. There didn’t seem to be the least note of regret in his voice, the least suggestion that he hated to leave her or that he would miss her, and, for the first time since the night of their physical union, Emma Lou began to realize that perhaps after all he did not feel toward her as she did toward him. He couldn’t possibly love her as much as she loved him, and, at the same time, remain so unconcerned about having to part from her. There was something radically wrong here, something conclusive and unexpected which was going to hurt her, going to plunge her back into unhappiness once more. Then she realized that not once had he ever spoken of marriage or even hinted that their relationship would continue indefinitely. He had said that he loved her, he had treated her kindly, and had seemed as thrilled as she over their physical contacts. But now it seemed that since he was no longer going to be near her, no longer going to need her body, he had forgotten that he loved her. It was then that all the old preachments of her mother and grandmother were resurrected and began to swirl through her mind. Hadn’t she been warned that men didn’t marry black girls? Hadn’t she been told that they would only use her for their sexual convenience? That was the case with Weldon! He hadn’t cared about her in the first place. He had taken up with her only because he was a stranger in the town and lonesome for a companion, and she, like a damn fool, had submitted herself to him! And now that he was about to better his condition, about to go someplace where he would have a wider circle of acquaintances, she was to be discarded and forgotten.
 
 ===Chinese===
-听他这样冷冷静静地谈这件事，埃玛·卢直打寒噤。他的声音里似乎没有一丝惋惜，没有半点舍不得她、会惦记她的意思；于是，自那夜肉体结合以来头一遭，埃玛·卢开始明白：他对她的感情，兴许终究不像她对他那样。他不可能像她爱他那样爱她，又同时对离别这样无所谓。这里面有什么从根本上就不对的东西，有什么决定性的、出乎意料的东西，就要伤到她，就要把她重新掼回不幸里去。她这才发觉，他从来没有提过结婚，连一句「他们的关系会一直继续下去」的暗示也没有。他说过他爱她；他待她好；肉体接触时，他看起来同她一样心醉。可如今，既然他不再待在她身边，不再需要她的身体，他仿佛忘了自己爱过她。就在这时，母亲和外祖母的那些老说教统统还了魂，在她脑子里打旋。不是早有人警告过她，男人不娶黑姑娘吗？不是早有人告诉她，他们只会拿她图性事的方便吗？韦尔登就是这样！他起头就没把她放在心上。他同她好，只因为他在镇上人生地不熟，闷得慌想个伴儿；而她呢，像个大傻瓜，把自己交给了他！如今他要奔前程了，要去一个相识圈子宽得多的地方了，她就该被扔掉、被忘掉了。
+
+听他这样冷冷静静地谈这件事，埃玛·卢直打寒噤。他的声音里似乎没有一丝惋惜，没有半点舍不得她、会惦记她的意思；于是，自那夜肉体结合以来头一遭，埃玛·卢开始明白：他对她的感情，兴许终究不像她对他那样。他不可能像她爱他那样爱她，又同时对离别这样无所谓。这里面有什么从根本上就不对的东西，有什么决定性的、出乎意料的东西，就要伤到她，就要把她重新掼回不幸里去。她这才发觉，他从来没有提过结婚，连一句“他们的关系会一直继续下去”的暗示也没有。他说过他爱她；他待她好；肉体接触时，他看起来同她一样心醉。可如今，既然他不再待在她身边，不再需要她的身体，他仿佛忘了自己爱过她。就在这时，母亲和外祖母的那些老说教统统还了魂，在她脑子里打旋。不是早有人警告过她，男人不娶黑姑娘吗？不是早有人告诉她，他们只会拿她图性事的方便吗？韦尔登就是这样！他起头就没把她放在心上。他同她好，只因为他在镇上人生地不熟，闷得慌想个伴儿；而她呢，像个大傻瓜，把自己交给了他！如今他要奔前程了，要去一个相识圈子宽得多的地方了，她就该被扔掉、被忘掉了。
 
 ===Original===
 Thus Emma Lou reasoned to herself and grew bitter. It never occurred to her that the matter of her color had never once entered the mind of Weldon. Not once did she consider that he was acting toward her as he would have acted toward any girl under similar circumstances, whether her face had been white, yellow, brown, or black. Emma Lou did not understand that Weldon was just a selfish normal man and not a color prejudiced one, at least not while he was resident in a community where the girls were few, and there were none of his college friends about to tease him for liking “dark meat.” She did not know that for over a year he had been traveling about from town to town, always seeking a place where money was more plentiful and more easily saved, and that in every town he had managed to find a girl, or girls, who made it possible for him to continue his grind without being totally deprived of pleasurable moments. To Emma Lou there could only be one reason for his not having loved her as she had loved him. She was a black girl and no professional man could afford to present such a wife in the best society. It was the tragic feature of her life once more asserting itself. There could be no happiness in life for any woman whose face was as black as hers.
@@ -822,15 +856,16 @@ Believing this more intensely than ever before Emma Lou yet felt that she must m
 “Now Jane, nothing! I never saw such an ungrateful child.”
 
 ===Chinese===
-埃玛·卢这样一路想，心里愈来愈苦。她压根没想到，肤色这回事，韦尔登脑子里其实一回也没有装过。她一刻也不曾考虑：他这样待她，换了任何别的姑娘，情形相仿，他也照样这样待——无论那张脸是白的、黄的、棕的还是黑的。埃玛·卢不明白，韦尔登不过是个自私的正常男人，倒不是个存肤色偏见的人——至少在他眼下住的地方如此：那儿姑娘稀罕，又没有他的大学同学在旁边，拿他喜欢「黑肉」（dark meat，指肤色黑的姑娘）打趣。她也不知道，一年多来，他辗转一个又一个镇子，专找钱多好攒的地方；而在每个镇子，他总有法子找到一个、或几个姑娘，让他熬得住那份苦役，不至于全然没了快活的时辰。在埃玛·卢看来，他不像她爱他那样爱她，缘由只可能有一个：她是个黑姑娘，吃专业饭的男人娶了这样一张脸的太太，在头等社交场里拿不出手。她一生的悲剧特征，又一次抬了头。脸像她这么黑的女人，这辈子休想有幸福。
+
+埃玛·卢这样一路想，心里愈来愈苦。她压根没想到，肤色这回事，韦尔登脑子里其实一回也没有装过。她一刻也不曾考虑：他这样待她，换了任何别的姑娘，情形相仿，他也照样这样待——无论那张脸是白的、黄的、棕的还是黑的。埃玛·卢不明白，韦尔登不过是个自私的正常男人，倒不是个存肤色偏见的人——至少在他眼下住的地方如此：那儿姑娘稀罕，又没有他的大学同学在旁边，拿他喜欢“黑肉”（dark meat，指肤色黑的姑娘）打趣。她也不知道，一年多来，他辗转一个又一个镇子，专找钱多好攒的地方；而在每个镇子，他总有法子找到一个、或几个姑娘，让他熬得住那份苦役，不至于全然没了快活的时辰。在埃玛·卢看来，他不像她爱他那样爱她，缘由只可能有一个：她是个黑姑娘，吃专业饭的男人娶了这样一张脸的太太，在头等社交场里拿不出手。她一生的悲剧特征，又一次抬了头。脸像她这么黑的女人，这辈子休想有幸福。
 
 这信念比以往任何时候都更凶地攫住她；埃玛·卢却愈发觉得，自己总得想法子，既逃出这个家、也逃出这所学校，总得在别处寻着幸福。乔舅舅灌给她的那套小城人心胸狭窄的论调，又回到她脑子里。说到底，洛杉矶精神上也是个小城，住满了精神上矮小的南方黑人，不见得比博伊西强。她这下拿定主意要去东部：那边的生活更世界主义，人也更文明。为着这个，她求母亲和舅舅送她去东部上学。
 
-「你就永远不知足？」
+“你就永远不知足？”
 
-「好了简，」乔照例出来打圆场——
+“好了简，”乔照例出来打圆场——
 
-「好了简，什么好了！我从没见过这么不知道感恩的孩子。」
+“好了简，什么好了！我从没见过这么不知道感恩的孩子。”
 
 ===Original===
 “I’m not ungrateful. I’m just unhappy. I don’t like that school. I don’t want to go there any more.”
@@ -840,9 +875,10 @@ Believing this more intensely than ever before Emma Lou yet felt that she must m
 And rather than remain home Emma Lou returned to Los Angeles and spent another long miserable, uneventful year in the University of Southern California, drawing more and more within herself and becoming more and more bitter. When vacation time came again she got herself a job as maid in a theater, rather than return home, and studied stenography during her spare hours. School began again and Emma Lou reentered with more determination than ever to escape should the chance present itself. It did, and once more Emma Lou fled into an unknown town to escape the haunting chimera of intra-racial color prejudice.
 
 ===Chinese===
-「我不是不知道感恩。我只是不快活。我不喜欢那个学校。我不想再去了。」
 
-「那你要么去那儿，要么待在家里。」简就此把话谈死，再劝也不肯松口。
+“我不是不知道感恩。我只是不快活。我不喜欢那个学校。我不想再去了。”
+
+“那你要么去那儿，要么待在家里。”简就此把话谈死，再劝也不肯松口。
 
 于是埃玛·卢宁可不回家，回到了洛杉矶，在南加州大学又熬了漫长、惨淡、无事可记的一年，愈发往自己心里缩，人也愈发刻毒。再到放假，她宁可不回家，在一家剧院给自己寻了个打杂女佣的差事，空下来的时候便自修速记。开学后，埃玛·卢再入校门，比哪时都更铁了心：一旦有机会，一定逃走。机会果真来了。埃玛·卢又一次逃进一座陌生的城市，去躲种族内部肤色偏见那缠人的幻魇。
 
@@ -872,7 +908,8 @@ She must go to sleep for another hour, for she wished to look “pert” when sh
 It did seem strange, this being in Harlem when only a few weeks before she had been over three thousand miles away. Time and distance—strange things, immutable, yet conquerable. But was time conquerable? Hadn’t she read or heard somewhere that all things were subject to time, even God? Yet, once she was there and now she was here. But even at that she hadn’t conquered time. What was that line in Cullen’s verse, “I run, but Time’s abreast with me?” She had only traversed space and defied distance. This suggested a more banal, if a less arduous thought tangent. She had defied more than distance, she had defied parental restraint—still there hadn’t been much of that—friendly concern—there had been still less of that, and malicious, meddlesome gossip, of which there had been plenty. And she still found herself unable to understand why two sets of people in two entirely different communities should seemingly become almost hysterically excited because she, a woman of twenty-one, with three years’ college training and ample sophistication in the ways of sex and self-support, had decided to take a job as an actress’ maid in order to get to New York. They had never seemed interested in her before.
 
 ===Chinese===
-她统共给家里写过两封信。这在她看来完全没什么不妥。那边她谁也不挂心，除了乔舅舅，而她盘算着，他既要再婚，必定忙得不可开交，哪有工夫惦记她。她唯一放心不下的，是那副可怜景象：母亲、舅舅和表姐得现编些谎话，去应付问东问西的朋友。好吧，今天就写，当然，前提是她还没开始上班；八点钟必须起床——闹钟定了吗？——然后奔职业介绍所去。银行里她只剩三十五美元，要是进项不补上，为了付房租，她说不定得收回对约翰的那番宣言。
+
+她统共给家里写过两封信。这在她看来完全没什么不妥。那边她谁也不挂心，除了乔舅舅，而她盘算着，他既要再婚，必定忙得不可开交，哪有工夫惦记她。她唯一放心不下的，是那副可怜景象：母亲、舅舅和表弟得现编些谎话，去应付问东问西的朋友。好吧，今天就写，当然，前提是她还没开始上班；八点钟必须起床——闹钟定了吗？——然后奔职业介绍所去。银行里她只剩三十五美元，要是进项不补上，为了付房租，她说不定得收回对约翰的那番宣言。
 
 她还得再睡一个钟头，因为去谋职时她想显得“俏丽精神”（pert），尤其是她想谋的那类差事；而她非谋到想谋的差事不可，好向博伊西和洛杉矶那些人证明：她辍了学、离开了家、抛开一切跑到纽约来，是完全有道理的。他们都纳闷她来干什么。如今她自己到了这儿，也纳闷起来。可在动身那一刻，只要能逃开那所可恨的南加州大学，逃开回家这条更可怕的退路，天涯海角她都肯去。家？那从来就不是个家。
 
@@ -1039,11 +1076,13 @@ A heavy set, dark-brown-skinned woman, with full, flopping breasts, and extra wi
 *R-r-ring.* “’Lo, yes. What? Come down to the office. I can’t sell jobs over the wire.”
 
 ===Chinese===
+
 一个身材粗壮、深棕色皮肤的女人，奶子丰满耷拉，屁股格外宽大，从一把嫌窄的椅子里扭着挪下来，怯生生地摇晃着走到桌前。
 
-“去西端大道一户人家干不干？半天清洁工，一小时五毛，九个房间，成不？好嘞？喂，姑娘这就派过去。再见。两个半钟头，萨迪，地址在这儿。快去吧，别磨蹭。”
+“去西端大道一户人家干不干？半天清洁工，一小时五毛，九个房间，成不？好嘞？喂，姑娘这就派过去。再见。两块半，萨迪，地址在这儿。快去吧，别磨蹭。”
 
 *铃——铃——*“喂，是。什么？上所里来谈。电话里我可卖不成活儿。”
+
 ===Original===
 Emma Lou began to see the humor in this sordid situation, began to see something extremely comic in all these plaintive, pitiful-appearing colored folk, some greasy, some neat, some fat, some slim, some brown, some black (why was there only one mulatto in this crowd?), boys and men, girls and women, all single-filing up to the desk, laconically answering laconic questions, impertinently put, showing thanks or sorrow or indifference, as their cases warranted, paying off promptly, or else seeking credit, the while the Jewish overseer of the dirty, dingy office asserted and reasserted her superiority.
 
@@ -1090,9 +1129,10 @@ The rear door opened. A slender, light-brown-skinned boy, his high cheekbones de
 The rear door opened again and a lady with a youthful brown face and iron-gray hair sauntered in and sat down in the swivel chair before the desk. Immediately all talk in the outer office ceased. An air of anticipation seemed to pervade the room. All eyes were turned toward her.
 
 ===Chinese===
+
 椅子全坐满了，还有三个人在桌边站成排。埃玛·卢排到队尾。别无他法。说实在的，进了门她也只能做到这一步——再从外头塞一个人进来，这屋子也容不下了。这间铺子照旧又吵又热，充斥着彼此冲撞的体味。书桌上方角落里那台嗡嗡作响的电扇，任凭怎么呼呼地转，也扇不出一丝风来。
 
-后门开了。一个瘦长的浅棕色皮肤的小伙子走了出来，高额骨上缀着黑头粉刺，一身紧巴巴的爵士装——高腰线、单排一粒扣的上衣、喇叭裤——把他瘦长的身条裹得愈发分明。他咧着大嘴笑，一只手捏着帽子，另一只手捏一条粉红纸片。他侧着膀子挤到大门，一转眼没影了。
+后门开了。一个瘦长的浅棕色皮肤的小伙子走了出来，高颧骨上缀着黑头粉刺，一身紧巴巴的爵士装——高腰线、单排一粒扣的上衣、喇叭裤——把他瘦长的身条裹得愈发分明。他咧着大嘴笑，一只手捏着帽子，另一只手捏一条粉红纸片。他侧着膀子挤到大门，一转眼没影了。
 
 “准是找着活儿了，”有人搭话。“也该轮着他了，”另一个声音说，“他说他在这儿干坐了一个星期。”
 
@@ -1353,11 +1393,12 @@ Mrs. Blake grinned across the desk at Emma Lou. “Your folks won’t do, honey.
 “Do you have many like that?”
 
 ===Chinese===
+
 “我一直想跟你说的就是这个。”
 
 “行吧。”他总算走了出去。
 
-布莱克太太隔着桌子朝埃玛·卢咧嘴一笑：“你那几位保人可不成啊，亲爱的。”
+布莱克太太隔着桌子朝埃玛·卢咧嘴一笑：“咱们自己人真叫人没办法，亲爱的。”
 
 “这样的人你这儿多吗？”
 
@@ -1428,7 +1469,8 @@ Emma Lou opened the door to their office, consisting of one medium-sized outer r
 “Sit down a moment, won’t you, please? Mr. Angus is out but I’ll inform Mr. Brown that you are here.” She picked a powder puff from an open side drawer in her desk, patted her nose and cheeks, then got up and crossed the office to enter cubby hole number one. Emma Lou observed that she, too, looked “pert” in a trim, blue suit and high-heeled patent leather oxfords—
 
 ===Chinese===
-埃玛·卢推开他们事务所的门：一间中等大小的外间，窗子朝139街，还有两个小隔间，窗子朝第七大道。外间坐着两个姑娘。一个忙着打字；另一个从桌子上方透过窗子，望向139街那条绿树成荫的贵族气派小街。两人都满怀期待地抬起头。埃玛·卢注意到她们浅色皮肤扑粉后的光洁，和那剪成齐颈短发、烫出马塞尔波浪的棕色头发的卷曲。她们是姐妹吗？不大像，两人的眉眼毫无相似之处。可那肤色，那棕发——。
+
+埃玛·卢推开他们事务所的门：一间中等大小的外间，窗子朝139街，还有两个小隔间，窗子朝第七大道。外间坐着两个姑娘。一个忙着打字；另一个从桌子上方透过窗子，望向139街那条绿树成荫的贵族气派小街。两人都满怀期待地抬起头。埃玛·卢注意到她们浅色皮肤扑粉后的光洁，和那剪成齐颈短发、烫出马塞尔波浪的棕色头发的卷曲。她们是姐妹吗？不大像，两人的眉眼毫无相似之处。可那肤色，那棕发——
 
 “有什么要帮忙的吗？”闲着的那位开了口，另一位也停下了在打字机键上啄个不停的指尖。埃玛·卢心里一轻快。
 
@@ -1597,9 +1639,10 @@ Emma Lou experienced a feeling of resentment, then, realizing how ridiculous it 
 Seventh Avenue was becoming more crowded now. Schoolchildren were out for their lunch hour, corner loafers and pool-hall loiterers were beginning to collect on their chosen spots. Knots of people, of no particular designation, also stood around talking, or just looking, and there were many pedestrians, either impressing one as being in a great hurry, or else seeming to have no place at all to go. Emma Lou was in this latter class. By now she had reached 142nd Street and had decided to cross over to the opposite side and walk south once more. Seventh Avenue was a wide, well-paved, busy thoroughfare, with a long, narrow, iron fenced-in parkway dividing the east side from the west. Emma Lou liked Seventh Avenue. It was so active and alive, so different from Central Avenue, the dingy main street of the black belt of Los Angeles. At night it was glorious! Where else could one see so many different types of Negroes? Where else would one view such a heterogeneous ensemble of mellow colors, glorified by the night?
 
 ===Chinese===
+
 这时埃玛·卢正走过140街附近一家理发店。一群男人站在那儿，头顶一幅巨大的黑白招牌，上书：“剪短发五角；理发两角五。”他们正朝三个女学生吹口哨——姑娘们约莫十四五岁，一路扭着腰肢咯咯直笑。埃玛·卢撇了撇嘴。哈莱姆的街头，这路光景多的是。她意味深长地瞪了那伙男人一眼，一时忘了他们也好、姑娘们也好，干什么都与她无干。可他们没留意她。他们正忙着跟那几只鲜嫩的小雏儿调笑，哪顾得上别的。
 
-埃玛·卢心里泛起一阵愤懑，随即又觉出这一切有多可笑，一笑置之，重新想起约翰来。她纳闷自己怎么会委身于他。是冷冰冰地偿付他那一番好心的护花之情？大概是吧。约翰不是她中意的类型。他太矮胖、太黑，一看就是乔治亚州摘棉花出身的。他大字不识，这个她可受不了，因为她喜欢的是那种看着聪明伶俐、瘦长条、浅棕色皮肤的男人，就像，唔……就像正打这儿走过的这一位。她放胆欣赏他。他看了她一眼，目光又越过她，走远了。
+埃玛·卢心里泛起一阵愤懑，随即又觉出这一切有多可笑，一笑置之，重新想起约翰来。她纳闷自己怎么会委身于他。是冷冰冰地偿付他那一番好心的护花之情？大概是吧。约翰不是她中意的类型。他太矮胖、太黑，一看就是佐治亚州摘棉花出身的。他大字不识，这个她可受不了，因为她喜欢的是那种看着聪明伶俐、瘦长条、浅棕色皮肤的男人，就像，唔……就像正打这儿走过的这一位。她放胆欣赏他。他看了她一眼，目光又越过她，走远了。
 
 第七大道这会儿越来越拥挤。学生们放午饭钟出来了，街角的闲汉和弹子房里的游手好闲之辈也开始在他们各自相中的地界聚拢。一团一团的人，说不上是什么名目，也站在四下里聊天，或者只是张望；行人很多，有的给人风风火火赶路的印象，有的则仿佛根本无处可去。埃玛·卢属于后一类。这时她已走到142街，决意过到对面，再往南走。第七大道是一条宽阔平整、熙来攘往的大道，一道狭长的铁栏围起的绿带把东侧和西侧分开。埃玛·卢喜欢第七大道。它这样热闹、这样有生气，同洛杉矶黑人区那条灰扑扑的主街中央大道全然两样。到了夜里，它更是气象万千！还有哪儿能见到这么多形形色色的黑人？还有哪儿能一眼望见如此驳杂的一族柔和肤色，被夜色烘托得熠熠生辉？
 
@@ -1649,6 +1692,7 @@ Braxton grew apologetic and explanatory, “Not today… ya… see.…”
 “Aw, man, you make me sick.”
 
 ===Chinese===
+
 九点了。闹钟响了。阿尔瓦的同屋骂骂咧咧地醒来。
 
 “他妈的，你干吗不把闹钟关了？”
@@ -1671,7 +1715,7 @@ Braxton grew apologetic and explanatory, “Not today… ya… see.…”
 
 “差的那两块你就凑不出了？”
 
-布拉克斯顿赔起不是，解释起来：“今儿个不成……你……瞧。……”
+布拉克斯顿赔起不是，解释起来：“今儿个不成……你……瞧……”
 
 “嗐，老兄，你真叫我恶心。”
 
@@ -2151,6 +2195,7 @@ She should have been a boy. A black boy could get along, but a black girl. …
 ---
 
 ===Chinese===
+
 在她来的那座加勒比海岛上，有色人种向来不同黑色人种来往。
 
 打这以后，埃玛·卢的自苦变本加厉，把每一桩恶毒的遭遇翻来覆去地咀嚼、放大。它们在她心里长大，又被没完没了的内省和铁青的回忆滋养着。她又站上了博伊西中学礼堂的台子。那头一回恍然大悟的时刻，连同随之而来的种种苛责，又被掘出来，重新活了过来。她是黑的，太黑了，这没法绕开。母亲就这么想过，还常盼她本该是个男孩。黑男孩还能闯出个名堂，黑女孩呢……
@@ -2165,7 +2210,7 @@ She should have been a boy. A black boy could get along, but a black girl. …
 
 “是这么回事，埃玛·卢，她们姊妹会不要深肤色的姑娘。没被拉入会的就我们俩，我们俩都是黑的。”
 
-*生涩经验的无可回避！人生困惑的泥泞映照。……凡事只以自身度量。……蝮蛇蜇痛般蔓延开去的敏感。*
+*生涩经验的无可回避！人生困惑的泥泞映照……凡事只以自身度量……蝮蛇蜇痛般蔓延开去的敏感。*
 
 “布朗先生另有人选……”
 
@@ -2531,11 +2576,12 @@ Furthermore he always took Geraldine to parties and dances. Geraldine with her o
 Quite accidentally, as things of the sort happen in Harlem with its complex but interdependable social structure, he had become acquainted with a young Negro writer, who had asked him to escort a group of young writers and artists to a house-rent party. Though they had heard much of this phenomenon, none had been on the inside of one, and because of their rather polished manners and exteriors, were afraid that they might not be admitted. Proletarian Negroes are as suspicious of their more sophisticated brethren as they are of white men, and resent as keenly their intrusions into their social world. Alva had consented to act as cicerone, and, realizing that these people would be more or less free from the color prejudice exhibited by his other friends, had decided to take Emma Lou along too. He was also aware of her intellectual pretensions, and felt that she would be especially pleased to meet recognized talents and outstanding personalities. She did not have to know that these were not his regular companions, and from then on she would have no reason to feel that he was ashamed to have her meet his friends.
 
 ===Chinese===
+
 星期六傍晚。阿尔瓦催她下了工赶紧回住宅区来。他要带她去同他的几个朋友聚会。这是他头一回邀她同去任何一种社交场合。他的朋友她一个也没见过，只有布拉克斯顿例外，而那人几乎不同她讲话；阿尔瓦也从没提议过带她去任何公开或半公开的社交集会。他常带她去各家电影院，城里的也去，哈莱姆的也去；每星期至少有三个晚上，他到剧院门口接她，护送她回哈莱姆。这种时候，两人常常先去中国馆子或冷饮店，然后才回家。不过通常是去市立学院公园（City College Park），找个暗角落里的空长凳坐下搂抱亲热一番，然后各自就寝——回她的屋，或者阿尔瓦的屋。
 
 早在这些之前，埃玛·卢就提议过去跳舞或参加聚会，可阿尔瓦总有话挡回来：夏天他从不赴这类场合，他躲着它们的理由同他躲着工作的理由一模一样——因为天太热。他说，跳舞是门体力操，体力操就是干活。因此，同任何一种身体锻炼一样，天热时它是禁忌。
 
-阿尔瓦心里明白，埃玛·卢迟早会察觉他不带她到朋友中间去的真实缘由。他意识到，一个像她这样满脑子肤色的人，不出多久就会得出令他难堪的结论。他不愿冒这个险，在夏天过完之前失去她；可带她见朋友，这个险他同样冒不起，因为他太清楚了：人家会笑话他那副不成体统、专好“深色肉”（dark meat）的口味，还会当众宣布、全然不顾她的感受：“黑猫就得滚蛋。”
+阿尔瓦心里明白，埃玛·卢迟早会察觉他不带她到朋友中间去的真实缘由。他意识到，一个像她这样满脑子肤色的人，不出多久就会得出令他难堪的结论。他不愿冒这个险，在夏天过完之前失去她；可带她见朋友，这个险他同样冒不起，因为他太清楚了：人家会笑话他那副不成体统、专好“黑肉”（dark meat）的口味，还会当众宣布、全然不顾她的感受：“黑猫就得滚蛋。”
 
 再说，带去参加聚会和舞会的，从来都是杰拉尔丁。橄榄色皮肤、黑直头发的杰拉尔丁。在他假装爱着的一切人里，唯有杰拉尔丁真正在情感上、也在肉体上点燃他，是他不图钱财便拿下了的人。可埃玛·卢这边总得有个交代，而把他从这桩两难里解救出来的出路，却从最意想不到的方向冒了出来。
 
@@ -2549,11 +2595,12 @@ Sensing something unusual, Arline told Emma Lou that she would remove her own ma
 As she approached his room door, she heard much talk and laughter, moving her to halt and speculate whether or not she should go in. Even her unusual and high-tensioned jubilance was not powerful enough to overcome immediately her shyness and fears. Suppose these friends of Alva’s would not take kindly to her? Suppose they were like Braxton, who invariably curled his lip when he saw her, and seldom spoke even as much as a word of greeting? Suppose they were like the people who used to attend her mother’s and grandmother’s teas, club meetings and receptions, dismissing her with—“It beats me how this child of yours looks so unlike the rest of you … Are you sure it isn’t adopted.” Or suppose they were like the college youth she had known in Southern California? No, that couldn’t be. Alva would never invite her where she would not be welcome. These were his friends. And so was Braxton, but Alva said he was peculiar. There was no danger. Alva had invited her. She was here. Anyway she wasn’t so black. Hadn’t she artificially lightened her skin about four or five shades until she was almost brown? Certainly it was all right. She needn’t be a foolish ninny all her life. Thus, reassured, she knocked on the door, and felt herself trembling with excitement and internal uncertainty as Alva let her in, took her hat and coat, and proceeded to introduce her to the people in the room.
 
 ===Chinese===
+
 埃玛·卢简直顾不上照应阿琳各幕各场之间换妆换衣的工夫——她一心只想赶紧到阿尔瓦家、赴那场应许了的聚会。她的幸福圆满无缺。如今她确信阿尔瓦爱她，确信他不以此为耻，甚至压根没把她的深肤色放在心上。她从一开始就觉出，他高出那种无聊的劳什子一等，如今更是确知了。阿尔瓦爱的是她这个人本身，而且爱得这样深，连她是个“煤斗金发妞”也不介意。
 
 阿琳觉出有些不寻常，便对埃玛·卢说，散戏后她自己卸妆，好腾出时间让她打扮了去赴会。于是她整个晚上都泡在这上头，长时间坐在阿琳梳妆台前的镜子跟前，修指甲，烫马塞尔波浪，往脸上抹各式油膏和脂粉，好教她那受人鄙夷的黑不那么扎眼。最后，她穿上阿琳一件不太张扬的下午裙，动身去阿尔瓦家。
 
-走近他房门时，她听见屋里笑语喧哗，不由停住脚，盘算该不该进去。就连她这不寻常的、绷得紧紧的欢喜劲儿，也没能一下子压倒她的羞怯和惶恐。万一阿尔瓦这些朋友待她不亲善呢？万一他们像布拉克斯顿——那人一见她就撇嘴，连一句招呼都难得赏——呢？万一他们像从前出入她母亲和外祖母那些茶会、俱乐部聚会和招待会的人们，一句“我真闹不明白，你这孩子怎么长得跟你们家其他人这么不像……是不是抱养的”就把她打发了呢？又万一，他们像她在南加利福尼亚认识的那些大学生呢？不，不会的。阿尔瓦绝不会请她到不受欢迎的地方去。这些是他的朋友。布拉克斯顿也是，可阿尔瓦说他脾气古怪。没有危险。是阿尔瓦请的她。她人已经到了。再说她也没那么黑。她不是靠人工把皮肤漂亮了四五个色阶、几乎漂成了棕色了吗？自然万事妥帖。总不能一辈子当个犯傻的傻丫头。这样宽下心来，她敲了敲门。阿尔瓦开门让她进去，接过她的帽子和外套，把她一一介绍给屋里的人；她只觉自己浑身发颤，一半是兴奋，一半是心里没底。
+走近他房门时，她听见屋里笑语喧哗，不由停住脚，盘算该不该进去。就连她这不寻常的、绷得紧紧的欢喜劲儿，也没能一下子压倒她的羞怯和惶恐。万一阿尔瓦这些朋友待她不亲善呢？万一他们像布拉克斯顿——那人一见她就撇嘴，连一句招呼都难得赏——呢？万一他们像从前出入她母亲和外祖母那些茶会、俱乐部聚会和招待会的人们，一句“我真闹不明白，你这孩子怎么长得跟你们家其他人这么不像……是不是抱养的”就把她打发了呢？又万一，他们像她在南加利福尼亚认识的那些大学生呢？不，不会的。阿尔瓦绝不会请她到不受欢迎的地方去。这些是他的朋友。布拉克斯顿也是，可阿尔瓦说他脾气古怪。没有危险。是阿尔瓦请的她。她人已经到了。再说她也没那么黑。她不是靠人工把皮肤漂浅了四五个色阶、几乎漂成了棕色了吗？自然万事妥帖。总不能一辈子当个犯傻的傻丫头。这样宽下心来，她敲了敲门。阿尔瓦开门让她进去，接过她的帽子和外套，把她一一介绍给屋里的人；她只觉自己浑身发颤，一半是兴奋，一半是心里没底。
 
 ===Original===
 “Miss Morgan, meet Mr. Tony Crews. You’ve probably seen his book of poems. He’s the little jazz boy, you know.”
@@ -2751,6 +2798,7 @@ They drained their glasses and prepared to leave.
 ---
 
 ===Chinese===
+
 雷嘬起嘴唇，吹了声口哨。
 
 “可你似乎忘了，”托尼·克鲁斯不依，“一个男人肤色深，未必就说明他没有混血。不信瞧瞧……”
@@ -2769,7 +2817,7 @@ They drained their glasses and prepared to leave.
 
 “好主意，雷，”科拉应道，“阿尔瓦，再给我们来点冰激凌兑金酒。”
 
-阿尔瓦走进壁龛间去调制下一轮混合酒。托尼给手摇留声机上了发条。特鲁曼转向埃玛·卢——这半天她一直坐在那儿，被阿尔瓦搂着，只觉浑身每一块肌肉都想抽动，不知该难过还是该恼。这些话她参不透。她不明白这些人怎么坐得下去，这样不动声色地议论一桩在她看来格外惨痛的事。这个特鲁曼——她敢肯定自己认识他——满嘴高腔高调，令她厌恶透顶。她拿不准他们是不是个个都在拿她打趣。特鲁曼说话了：
+阿尔瓦走进凹室去调制下一轮混合酒。托尼给手摇留声机上了发条。特鲁曼转向埃玛·卢——这半天她一直坐在那儿，被阿尔瓦搂着，只觉浑身每一块肌肉都想抽动，不知该难过还是该恼。这些话她参不透。她不明白这些人怎么坐得下去，这样不动声色地议论一桩在她看来格外惨痛的事。这个特鲁曼——她敢肯定自己认识他——满嘴高腔高调，令她厌恶透顶。她拿不准他们是不是个个都在拿她打趣。特鲁曼说话了：
 
 “摩根小姐，你在南加利福尼亚上过学吧？”埃玛·卢这才想起在哪儿见过他。原来*这个*就是特鲁曼·沃尔特（Truman Walter），当年校园里人人唤作的那只“称霸小公鸡”。她费了好大劲才答上话来，喉咙里堵着哽咽：“上过。”特鲁曼还没来得及对她说下一句，雷朝他喊：
 
@@ -2786,13 +2834,15 @@ They drained their glasses and prepared to leave.
 众人一饮而尽，收拾动身。
 
 ---
+
 ===Original===
 “Ahhhh, sock it.” … “Ummmm” … Piano playing—slow, loud, and discordant, accompanied by the rhythmic sound of shuffling feet. Down a long, dark hallway to an inside room, lit by a solitary red bulb. “Oh, play it you dirty no-gooder.” … A room full of dancing couples, scarcely moving their feet, arms completely encircling one another’s bodies … cheeks being warmed by one another’s breath … eyes closed … animal ecstasy agitating their perspiring faces. There was much panting, much hip movement, much shaking of the buttocks. … “Do it twice in the same place.” … “Git off that dime.” Now somebody was singing, “I ask you very confidentially.…” “Sing it man, sing it.” … Piano treble moaning, bass rumbling like thunder. A swarm of people, motivating their bodies to express in suggestive movements the ultimate consummation of desire.
 
 The music stopped, the room was suffocatingly hot, and Emma Lou was disturbingly dizzy. She clung fast to Alva, and let the room and its occupants whirl around her. Bodies and faces glided by. Leering faces and lewd bodies. Anxious faces and angular bodies. Sad faces and obese bodies. All mixed up together. She began to wonder how such a small room could hold so many people. “Oh, play it again …” She saw the pianist now, silhouetted against the dark mahogany piano, saw him bend his long, slick-haired head, until it hung low on his chest, then lift his hands high in the air, and as quickly let them descend upon the keyboard. There was one moment of cacophony, then the long, supple fingers evolved a slow, tantalizing melody out of the deafening chaos.
 
 ===Chinese===
-“啊啊啊，狠狠奏。”……“嗯——嗯——”钢琴奏着——缓慢、响亮、不谐和，伴着脚下拖蹭出的一片节拍。沿一条又长又黑的门厅走到里屋，屋里点着一只孤零零的红灯泡。“噢，弹吧，你这下流的窝囊废。”……满屋跳舞的一对对，脚几乎不挪，胳膊把彼此的身子整个圈住……脸颊被彼此的呼吸烘热……眼睛闭着……兽性的迷醉激荡着一张张汗涔涔的脸。喘息声一片，摆胯一片，抖臀一片。……“同一个地方再来两下。”……“别钉在一毛钱上。”这会儿有人唱起来了：“我悄悄地问你一句……”……“唱吧伙计，唱吧。”……钢琴高音呜咽，低音滚得像雷。一大群人，扭动身体，用充满暗示的动作，把欲望的终局一招一式演出来。
+
+“啊啊啊，狠狠奏。”……“嗯——嗯——”钢琴奏着——缓慢、响亮、不谐和，伴着脚下拖蹭出的一片节拍。沿一条又长又黑的门厅走到里屋，屋里点着一只孤零零的红灯泡。“噢，弹吧，你这下流的窝囊废。”……满屋跳舞的一对对，脚几乎不挪，胳膊把彼此的身子整个圈住……脸颊被彼此的呼吸烘热……眼睛闭着……兽性的迷醉激荡着一张张汗涔涔的脸。喘息声一片，摆胯一片，抖臀一片……“同一个地方再来两下。”……“别钉在一毛钱上。”这会儿有人唱起来了：“我悄悄地问你一句……”……“唱吧伙计，唱吧。”……钢琴高音呜咽，低音滚得像雷。一大群人，扭动身体，用充满暗示的动作，把欲望的终局一招一式演出来。
 
 乐声一停，屋里热得窒息，埃玛·卢晕得心慌。她死死贴住阿尔瓦，任那间屋子和屋里的人围着她打转。一具具身体、一张张脸滑过去。淫荡的脸，下流的身子。焦灼的脸，嶙峋的身子。悲苦的脸，臃肿的身子。全都搅作一处。她开始纳闷，这么小一间屋子，怎么盛得下这么多人。“噢，再奏一遍……”她这才看清那个弹钢琴的：深色红木钢琴衬出他的剪影。她看他那颗抹得油亮的长脑袋垂下去，直垂到胸口，然后双手高高扬起，又倏地砸落琴键。刹那间一片刺耳的嘈杂，随后，那双修长柔韧的手指从震耳的混沌里，抽出一条缓慢撩人的旋律。
 
@@ -2852,6 +2902,7 @@ Alva seemed the most unemotional one in the crowd. Paul the most detached. “Lo
 “Afraid of what? Come on, snap out of it! You need another drink.” He pulled her up from the settee and led her through the crowded room down the long narrow dark hallway to the more crowded kitchen.
 
 ===Chinese===
+
 音乐总算停了，阿尔瓦领埃玛·卢到窗边一张长椅上——他这一伙人霸下的地盘。人人兴高采烈，说起话来却都压着嗓门，近乎肃穆。
 
 “这景象妙不妙？”特鲁曼的眼睛里烧着兴致和激动。连托尼·克鲁斯也一反常态地机警。
@@ -2864,11 +2915,11 @@ Alva seemed the most unemotional one in the crowd. Paul the most detached. “Lo
 
 “有什么不行？你们冒充白人的还少吗。”众人大笑，随即把兴趣转回聚会。科拉正在说话：
 
-“看见那个穿粉红的姑娘没有——脸上带疤的那个——跟她跳舞的是那个又高又瘦的独臂男人？她这不是把旧账全摔他脸上了？”
+“看见那个穿粉红的姑娘没有——脸上带疤的那个——跟她跳舞的是那个又高又瘦的独臂男人？她可真豁得出去往他身上蹭啊！”
 
 “看见了，”托尼承认，“可她比起那个墨西哥人模样的姑娘还差着呢。那姑娘准是在开罗出生的。”
 
-“哎——还有那边那个黑家伙，看着真带劲，左边隔两把椅子那个；他是要把那女人憋死吗？”特鲁曼兴奋地问。
+“哎——还有那边那个黑仔，看着真带劲，左边隔两把椅子那个；他是要把那女人憋死吗？”特鲁曼兴奋地问。
 
 “要我说，她倒挺受用，”保罗答完，又点上一支烟。
 
@@ -2949,15 +3000,16 @@ This is a pretty mess, thought Emma Lou. Yet she found herself unable to think o
 Funny people, his friends. Come to think of it they were all very much different from anyone else she had ever known. They were all so, so—she sought for a descriptive word, but could think of nothing save that revolting, “Oh, sock it,” she had heard on first entering the apartment where the house-rent party had been held.
 
 ===Chinese===
+
 埃玛·卢睁圆眼睛，张开了嘴。这女人说的是什么呀？“我想我不明白。”
 
 老太婆答得飞快：“没什么好明白的，就一条：你给我从我家搬出去。我这儿容不得这路勾当。清天白日一大早，一个女人醉成那样，还是让男人抱进来的！嗬，我惊得差点没背过气去。”
 
 埃玛·卢总算开始明白了。显见得她进门时房东太太看见了，多半也看见阿尔瓦把她抱进房，说不定还在门外听了墙根。她又开口了：
 
-“你必须搬。你的房钱这星期三到期。给你三天另找住处，这三天里头，我也还要你行止像个淑女。成什么体统！”她气啉啉吐出这句，昂首阔步出了屋。
+“你必须搬。你的房钱这星期三到期。给你三天另找住处，这三天里头，我也还要你行止像个淑女。成什么体统！”她气咻咻吐出这句，昂首阔步出了屋。
 
-这下可遭了，埃玛·卢想。可她发觉自己既想不了、也做不了什么。这副委靡劲儿让她发愁。眼看要被一个怒气冲冲的房东太太扫地出门，她能做的，居然只是坐在床沿上想——也许我该服一剂泻盐。一时之间她忘了今天是星期天，竟盘算起离上工的钟点还有多久。她惊讶地发现，现在还是上午不早不早的时辰。她怎么也得是四点半或五点以后才上的床，却仿佛已经睡了几个钟头。她觉得自己像被什么阴毒的药水摆布了许久的人。她是被下了药吗？脑袋还在突突地跳，五脏六腑烧着，舌头肿着，嘴唇皴裂发烫。她开始悲叹自己的身体状况，甚至责骂起自己和阿尔瓦昨夜的荒唐来。
+这下可遭了，埃玛·卢想。可她发觉自己既想不了、也做不了什么。这副委靡劲儿让她发愁。眼看要被一个怒气冲冲的房东太太扫地出门，她能做的，居然只是坐在床沿上想——也许我该服一剂泻盐。一时之间她忘了今天是星期天，竟盘算起离上工的钟点还有多久。她惊讶地发现，现在还是上午挺早的时辰。她怎么也得是四点半或五点以后才上的床，却仿佛已经睡了几个钟头。她觉得自己像被什么阴毒的药水摆布了许久的人。她是被下了药吗？脑袋还在突突地跳，五脏六腑烧着，舌头肿着，嘴唇皴裂发烫。她开始悲叹自己的身体状况，甚至责骂起自己和阿尔瓦昨夜的荒唐来。
 
 他这帮朋友，都是些怪人。细想起来，他们同她认得的所有人都不一样，全都是那么、那么——她想找个词形容，脑子里却只蹦出初进那间开交租会的公寓时听见的那句不堪的话：“噢，狠狠奏。”
 
@@ -2993,6 +3045,7 @@ Emma Lou had had to admit that this sounded logical, if illegal. Yet she hadn’
 “Hell, no. The only thing the law bothers niggers about is for stealing, murdering, or chasing white women, and as long as they don’t steal from or murder ofays, the law ain’t none too particular about bothering them. The only time they act about bigamy is when one of the wives squawk, and they hardly ever do that. They’re only too glad to see the old man get married again—then they can do likewise, without spending lots of time on lawyers and courthouse red tape.”
 
 ===Chinese===
+
 到这时她还没能对他发过火。阿尔瓦从不无谓地争辩或抗议。埃玛·卢虽然没察觉，他用的法子更细。他保住一切局面主导权的手段，既有手腕又老到；比方说，她当初是怎么开始给他钱的，她自己始终没弄明白。他肯定没开口讨过。只是过了一些时候，这事显得再自然不过，她也就做了，心甘情愿，不问缘由。两人关系的伦理一面从没让她操过心。她知足，她快乐——至少她占有着一样似乎能给她快乐的东西。她难得担心阿尔瓦对她不忠；她若问起这类事，他就装没听见，把话岔开。唯一看得见的身体反应，是眼睛微微一眯，仿佛在忍着什么内伤的痛，不让自己皱出眉来。
 
 有一回她提起结婚，阿尔瓦对她说，婚礼在他看来纯属浪费时间，把她吓了一跳。他结过两次婚，而且娶第二位之前，连同第一位离婚的手续都懒得办。听了这话，埃玛·卢便撺掇他多讲讲这些婚姻试验，哄了几句，他讲了，讲得极其漠然、极其粗略，像在转述别人的经历。他说他对第一位妻子倒真是爱过的，可她天生是个一妻多夫的女人，他只得退位，把她交还给大众。按阿尔瓦的说法，她的虚荣同布拉克斯顿不相上下，骨子里也离不得奉承。一天三顿正经饭她可以不吃，她那一营甜嘴蜜舌的仰慕者却一天也少不得——人人抢着在恭维话上压倒对方。一个男人永远满足不了她，倒不是说她肉欲反常、算个慕男狂，而是她要的是众星捧月，围着的男人越多，捧她的目光越多。只是她始终没能叫阿尔瓦相信，她那一营仰慕者个个都是柏拉图式的。“黑鬼这种人我太了解了，”阿尔瓦对埃玛·卢一锤定音，“所以我告诉她，她只能走，她就走了。”
@@ -3003,11 +3056,11 @@ Emma Lou had had to admit that this sounded logical, if illegal. Yet she hadn’
 
 “可她人在哪儿？”埃玛·卢当时问，“再说，你喝醉着、又已经有了一个妻子，他们怎么还让你结婚？”
 
-阿尔瓦耸了耸肩。“她在哪儿我不知道。那天从她房里出来，我就再没见过她。我打发布拉克斯顿上去同她谈过。好像她那阵子也醉着。所以说，实在无所谓。至于离婚嘛，就在这哈莱姆，我认识的“黑桃”多的是，想什么时候结婚就什么时候结。要是你非结不可，手里又已经有一个，再弄一个根本不用走那些官样文章，那谁他妈还费那个劲去离婚？”
+阿尔瓦耸了耸肩。“她在哪儿我不知道。那天从她房里出来，我就再没见过她。我打发布拉克斯顿上去同她谈过。好像她那阵子也醉着。所以说，实在无所谓。至于离婚嘛，就在这哈莱姆，我认识的‘黑桃’多的是，想什么时候结婚就什么时候结。要是你非结不可，手里又已经有一个，再弄一个根本不用走那些官样文章，那谁他妈还费那个劲去离婚？”
 
 埃玛·卢只得承认，这话听着在理，虽说违法。可她并没有被说服。“可是，”她坚持道，“他们不会查到你，判你重婚罪？”
 
-“见鬼，不会。法律肯为黑人操心的事，只有偷东西、杀人和追白女人；只要不偷白鬼、不杀白鬼，法律才懒得较真。重婚这事儿，只有老婆嚷起来他们才动一动，可老婆们几乎从不嚷。老头子再娶，她们高兴还来不及呢——这样一来她们也可以照办，省得在律师和法院的官样文章上耗大把工夫。”
+“见鬼，不会。法律肯为黑鬼操心的事，只有偷东西、杀人和追白女人；只要不偷白鬼、不杀白鬼，法律才懒得较真。重婚这事儿，只有老婆嚷起来他们才动一动，可老婆们几乎从不嚷。老头子再娶，她们高兴还来不及呢——这样一来她们也可以照办，省得在律师和法院的官样文章上耗大把工夫。”
 
 ===Original===
 This, and other things which Emma Lou had elicited from Alva, had convinced her that he was undoubtedly the most interesting person she had ever met. What added to this was the strange fact that he seemed somewhat cultured despite his admitted unorganized and haphazard early training. On being questioned, he advanced the theory that perhaps this was due to his long period of service as waiter and valet to socially prominent white people. Many Negroes, he had explained, even of the “dicty” variety, had obtained their savoir faire and knowledge of the social niceties in this manner.
@@ -3021,15 +3074,17 @@ Her head ached no longer, but her body was still lethargic. Alva, Alva, Alva. Co
 ---
 
 ===Chinese===
+
 这些，再加上埃玛·卢从阿尔瓦嘴里套出来的别的种种，使她确信，他毫无疑问是她平生遇上的最有意思的人。更奇的是，他早年所受的调教，按他自己的说法，既无章法又随波逐流，人却透着几分教养。被问起时，他提出一套理论：这也许要归功于他长年给上流社会的白人当侍者和贴身男仆。他解释说，许多黑人——连那些“体面人”在内——那份处世圆融（savoir faire）和社交分寸的学问，都是这么到手的。
 
-埃玛·卢躺在床上，回想两人一起进行过的许多次谈话，多半是在市立学院公园的一条长凳上，或在阿尔瓦的屋里。只要有足够的金酒助兴，阿尔瓦能讲出许多自己一生的故事，把各色境遇讲得活龙活现，听得她入了迷。遇到好听众，他爱怀旧；遇到好谈客，她爱听。阿尔瓦常说，巴不得有人把他的一生写成小说。也许正为这个，他才结交这帮舞文弄墨的人。……再说，这种单方面的倾谈之交，似乎也把两人的肉体纽带越系越紧。它让埃玛·卢在阿尔瓦嘴里更可口，也让阿尔瓦在埃玛·卢眼里更添传奇的光彩。
+埃玛·卢躺在床上，回想两人一起进行过的许多次谈话，多半是在市立学院公园的一条长凳上，或在阿尔瓦的屋里。只要有足够的金酒助兴，阿尔瓦能讲出许多自己一生的故事，把各色境遇讲得活龙活现，听得她入了迷。遇到好听众，他爱怀旧；遇到好谈客，她爱听。阿尔瓦常说，巴不得有人把他的一生写成小说。也许正为这个，他才结交这帮舞文弄墨的人……再说，这种单方面的倾谈之交，似乎也把两人的肉体纽带越系越紧。它让埃玛·卢在阿尔瓦嘴里更可口，也让阿尔瓦在埃玛·卢眼里更添传奇的光彩。
 
 可她这不是在痴想吗，眼下该愁的是往哪儿搬。这地方她反正住不成了，哪怕老太婆回心转意，再赏她一次做体面人的机会。不知怎么，她觉得自己受了侮辱，而且头一遭，对这嚼鼻烟的老泼妇起了火。
 
 她的头不再疼了，身子还是懒懒的。阿尔瓦，阿尔瓦，阿尔瓦。她就再想不了别的了吗？假如她从床上坐直身子——假如她同阿尔瓦同居呢？两人可以租一小套公寓，日日夜夜守在一处。想到这里她立刻浑身是劲。头疼忘了个干净。下床，套上浴袍，沿门厅奔浴室去。连冲个快澡都显得又慢又磨人，她急着要上街给阿尔瓦打电话，好把新计划告诉他，急得差点忘了往脸上抹那必不可少、雷打不动的漂白霜。结果是，忘了用柠檬汁涮一涮脸和手。
 
 ---
+
 ===Original===
 Alva had lost all patience with Braxton, and profanely told him so. No matter what his condition, Braxton would not work. He seemed to believe that because he was handsome, and because he was Braxton, he shouldn’t have to work. He graced the world with his presence. Therefore, it should pay him. “A thing of beauty is joy forever,” and should be sustained by a communal larder. Alva tried to show him that such a larder didn’t exist, that one either worked or hustled.
 
@@ -3038,9 +3093,10 @@ But as Alva had explained to Emma Lou, Braxton wouldn’t work, and as a hustler
 Now, as Alva told Emma Lou, this was a distinct handicap to one who wished to be a hustler, and live by one’s wits off the bounty of others. And the competition was too keen in a place like Harlem, where the adaptability to city ways sometimes took strange and devious turns, for a bungler to have much success. Alva realized this, if Braxton didn’t, and tried to tell him so, but Braxton wouldn’t listen. He felt that Alva was merely being envious—the fact that Alva had more suits than he, and that Alva always had clean shirts, liquor money and room rent, and, that Alva could continue to have these things, despite the fact that he had decided to quit work during the hot weather, meant nothing to Braxton at all. He had facial and physical perfection, a magnetic body and much sex appeal. Ergo, he was a master.
 
 ===Chinese===
+
 阿尔瓦对布拉克斯顿的耐心耗了个干净，还连咒带骂地对他明说了。无论境况如何，布拉克斯顿就是不干活。他似乎认定，凭他这张脸，凭他是布拉克斯顿，他就该免于劳作。他的驾临是给世界增辉。所以，世界理应供养他。“美的事物是永恒的喜悦，”就该由公共食橱来养着。阿尔瓦试图让他明白，这样的食橱并不存在，人要么做工，要么去“混”。
 
-可是，正如阿尔瓦对埃玛·卢解释的，布拉克斯顿不肯做工，论“混”，他又是个不折不扣的失败者。赌，他赌不赢；偷，他没机会；从女人手里弄钱，他的自大又总是坏事。他想当然地以为，他一句话出口，谁的钱包都该听他调遣；他的美貌加风度，是没人招架得住的组合。各宗各派、各色人等有句老生常谈：人心里怎么看自己，自己就是怎样——可惜布拉克斯顿这副肉身，没有力量长成他想象所要造就的那个人。比如他一口咬定，自己是鲁道夫·瓦伦蒂诺（Rudolph Valentino）的青铜复制品。那位遗憾谢世的银幕情圣，他能找来的照片，他不是贴到墙上，就是贴到自己的物件上。偶像的玉照之所以没能占满整面墙，唯一的缘故是阿尔瓦嫌这套摩登郎君的仪式不像话。布拉克斯顿处处效法他这位银幕师父，在银幕上看熟了他的每一个姿势，回到家便站在镜子前，操练鲁迪的身段和表情。说来也怪，两人之间确有几分相像，尤其是布拉克斯顿突然站到屋子中央、即兴模仿他的鲁迪调情或克敌的当口。平日里，布拉克斯顿昂头的角度也同鲁迪一般无二，连怎样微笑、怎样使眼色迷人也学了个十足。可惜他的魅力斧凿痕迹太重，手法又太笨拙。他几乎能把任何人吸到身边，可那些人准会像来时一样突然脱缰而去。他撩得来，却留不住。
+可是，正如阿尔瓦对埃玛·卢解释的，布拉克斯顿不肯做工，论“混”，他又是个不折不扣的失败者。赌，他赌不赢；偷，他没机会；从女人手里弄钱，他的自大又总是坏事。他想当然地以为，他一句话出口，谁的钱包都该听他调遣；他的美貌加风度，是没人招架得住的组合。各宗各派、各色人等有句老生常谈：人心里怎么看自己，自己就是怎样——可惜布拉克斯顿这副肉身，没有力量长成他想象所要造就的那个人。比如他一口咬定，自己是鲁道夫·瓦伦蒂诺（Rudolph Valentino）的金棕色复制品。那位遗憾谢世的银幕情圣，他能找来的照片，他不是贴到墙上，就是贴到自己的物件上。偶像的玉照之所以没能占满整面墙，唯一的缘故是阿尔瓦嫌这套摩登郎君的仪式不像话。布拉克斯顿处处效法他这位银幕师父，在银幕上看熟了他的每一个姿势，回到家便站在镜子前，操练鲁迪的身段和表情。说来也怪，两人之间确有几分相像，尤其是布拉克斯顿突然站到屋子中央、即兴模仿他的鲁迪调情或克敌的当口。平日里，布拉克斯顿昂头的角度也同鲁迪一般无二，连怎样微笑、怎样使眼色迷人也学了个十足。可惜他的魅力斧凿痕迹太重，手法又太笨拙。他几乎能把任何人吸到身边，可那些人准会像来时一样突然脱缰而去。他撩得来，却留不住。
 
 如今，正如阿尔瓦告诉埃玛·卢的，对一个想靠“混”吃饭、凭心机吃别人慷慨的人来说，这是明摆着的短板。何况在哈莱姆这么个地方，竞争太激烈——城里人的路数在这里有时会拐出些古怪而迂回的弯——笨手笨脚的人混不出多大名堂。这一点阿尔瓦明白，布拉克斯顿不明白；阿尔瓦试图点醒他，他偏不听。他觉得阿尔瓦无非是眼红——阿尔瓦西装比他多，永远有干净衬衫、酒钱和房钱，而且大热天里打定主意歇工，这些东西还照旧不缺；这些在布拉克斯顿心里统统不算数。他脸盘身段十全十美，身体自带磁力，性感十足。所以，他是位大爷。
 
@@ -3068,11 +3124,12 @@ No, there was nothing he could do, and there was no sense in working in the summ
 First, he got him a girl, or rather steered him in the direction of one who seemed to be a good bet. She was. And as usual, Braxton had little trouble in attracting her to him. She was a simple-minded oversexed little being from a small town in Central Virginia, new to Harlem, and had hitherto always lived in her hometown where she had been employed since her twelfth year as maid-of-all-work to a wealthy white family. For four years, she had been her master’s concubine, and probably would have continued in that capacity for an unspecified length of time, had not the mistress of the house decided that after all it might not be good for her two adolescent sons to become aware of their father’s philandering. She had had to accept it. Most of the women of her generation and in her circle had done likewise. But these were the post world war days of modernity … and, well, it just wasn’t being done, what with the growing intelligence of the “darkies,” and the increased sophistication of the children.
 
 ===Chinese===
+
 后来他玩起了“数字”彩票，把两角五、五角的硬币押在一个三位数上，天天焦急地研读清算所的日报表，看自己押得对不对。阿尔瓦也一直玩“数字”，而且总有办法稳站在庄家前头；布拉克斯顿呢，不出所料，“中”了两三回，便为彩头兴奋起来，开始一天往同一个数上押两三美元、甚至五美元。这样孤注一掷，既不科学观察，也不细加演算，很快把他甩到了局的后头，赢来的钱转眼散尽，只好彻底收手。
 
 阿尔瓦歇了夏天的工。他振振有词：三伏天里站在蒸汽熨烫机后面，实在太热；别的合意活计又没有。去纽约那几家肯用有色小伙子的旅馆当行李员，钟点太长，班次零碎。钱又给得不多，他也不愿靠赏钱吃饭。开电梯他是断然不干的——一个月撑死六十或六十五美元，还得这个礼拜上夜班、从六点上到八点，下个礼拜换白班，轮着倒。在厂房大楼里开电梯，太要技术、太要耐心、也太费力气。各家批发行敞着的发货员位置，也可作如是观。至于勤杂工，抡拖把，那自然不能指望他。擦皮鞋更提也不用提。剩下的什么都没有。他无一技之长，只会熨衣。从前跟一位满师裁缝当过学徒，但他宁可忘掉那段。
 
-是的，他什么也干不了，夏天做工也没有道理。他从没在夏天做过工；至少，住到纽约以后没有——所以他看不出如今凭什么要做。再说，他那点薪水还不够付酒账；而他的饭钱、房钱、洗衣钱、衣裳钱另有来路——那何不索性歇工，把这些来路开发到满负荷？今年光景比哪年都好。他衣裳更多了，“数字”中得比哪年都勤，赢了一份价值可观的棒球竞猜，而且除了埃玛·卢，春秋两季还结下了许多别的有利可图的关系。他闲得起，可他养不起布拉克斯顿——或者说，他不肯养。不过他待他也算够意思，没把他一脚踹到街上去。总得先给他安排点什么，他对埃玛·卢说。于是阿尔瓦动手安排。
+是的，他什么也干不了，夏天做工也没有道理。他从没在夏天做过工；至少，住到纽约以后没有——所以他看不出如今凭什么要做。再说，他那点薪水还不够付酒账；而他的饭钱、房钱、洗衣钱、衣裳钱另有来路——那何不索性歇工，把这些来路开发到满负荷？今年光景比哪年都好。他衣裳更多了，“数字”中得比哪年都勤，赢了一份价值可观的棒球竞猜，而且除了埃玛·卢，冬春两季还结下了许多别的有利可图的关系。他闲得起，可他养不起布拉克斯顿——或者说，他不肯养。不过他待他也算够意思，没把他一脚踹到街上去。总得先给他安排点什么，他对埃玛·卢说。于是阿尔瓦动手安排。
 
 头一件事，他给他弄了个姑娘，不如说，是把他往一个看着稳赚的姑娘那儿引。那姑娘果然稳赚。而布拉克斯顿照例不费什么事就把她吸到了身边。她是弗吉尼亚中部一个小镇上来的，头脑简单、欲念旺盛的小东西，新来哈莱姆；此前一直住在老家，从十二岁起给一户有钱的白人人家当打杂女仆。有四年，她是男主人的外室，若不是女主人后来拿定主意，觉得让两个半大的儿子察觉父亲的拈花惹草终究不妥，她多半还会这样一直当下去，当到哪年哪月没个准。女主人此前只得认了。她那一辈、她那个圈子的女人，多半都认了。可如今是战后摩登的新时代了……再说，这规矩行不通了：“黑仔们”越来越精明，孩子们也越来越懂事。
 
@@ -3100,11 +3157,12 @@ But as ever, he was insistent upon being perverse. His old swank and swagger was
 Anise finally revolted when Braxton took another girl to a dance on her money. He had done this many times before, but she hadn’t known about it. She wouldn’t have known about it this time if he hadn’t told her. He often did things like that. Thought it made him more desirable. Despite her simple-mindedness, Anise had spunk. She didn’t like to quarrel, but she wasn’t going to let anyone make a fool out of her, so, the next week after the heartbreaking incident, she had moved and left no forwarding address. It was presumed that she had gone downtown to live in the apartment of the woman for whom she worked. Braxton seemed unconcerned about her disappearance, and continued his peacock-like march for some time, with feathers unruffled, even by frequent trips to the pawnshop. But a peacock can hardly preen an unplumaged body, and, though Braxton continued to strut, in a few weeks after the break, he was only a sad semblance of his former self.
 
 ===Chinese===
+
 阿妮丝很快就有了一大批“男朋友”，同他们各有各的深浅。可为了布拉克斯顿，她心甘情愿把这些人一股脑儿丢了；而且，十足一个乡下傻姑娘，还指望他也同样丢掉他那批“女朋友”。哈莱姆那些脚踏两只船的“甜爹”（sugar daddy），她风闻得多了；这门本事她自己也是熟手——她对那位男东家就从来没怎么忠实过——可她偏偏觉得这一回不一样：只要她自己肯规规矩矩，她的郎君也该照办。
 
 阿尔瓦注意到阿妮丝和布拉克斯顿之间进展神速，不由得为自己得意。两人成天黏在一处；阿妮丝在家乡就惯于让“男朋友”们分润些“老板老爷的赏钱”，很快便开始塞给布拉克斯顿些零钱度日。接着她包下了他那半份房租，不出三个星期，用阿尔瓦的话说，已经“把布拉克斯顿当王爷供奉”了。
 
-可他一如既往，偏要走邪路。旧日那副昂首阔步的派头又端了出来。多数衣裳从当铺里赎了回来，他招摇过市，沿着大道一路炫过去，身边是撩人的阿妮丝，一身行头从东家的库房里借来。这尊瓦伦蒂诺青铜复制品，按哈莱姆弹子房小开的行话，已经“出落得十拿九稳”。世界是他的。世界里有一瓶酒，他只需塞上塞子看牢便是。可布拉克斯顿从来不是把什么看牢的人。他就是有天大的本事把整个宇宙抓到手，也关它不住——不出几日他就会撇下它，再去找两个同它一样的。因此，布拉克斯顿要昏头，是意料中事。他昏了，昏得蓄意而恶毒。阿妮丝既然为他疯成那样，他便想象天下女人都该照她的样子办；一个阿妮丝哪比得上两三个来得又惬意又进账。于是他发起一场征讨，把阿妮丝的钱大把大把充作军费。阿尔瓦吵过，阿妮丝威胁过，布拉克斯顿照旧四处开辟、四处开销。
+可他一如既往，偏要走邪路。旧日那副昂首阔步的派头又端了出来。多数衣裳从当铺里赎了回来，他招摇过市，沿着大道一路炫过去，身边是撩人的阿妮丝，一身行头从东家的库房里借来。这尊瓦伦蒂诺青铜复制品，按哈莱姆弹子房小开的行话，已经“出落得十拿九稳”。世界是他的。他把世界装进了瓶子，只需塞上塞子看牢便是。可布拉克斯顿从来不是把什么看牢的人。他就是有天大的本事把整个宇宙抓到手，也关它不住——不出几日他就会撇下它，再去找两个同它一样的。因此，布拉克斯顿要昏头，是意料中事。他昏了，昏得蓄意而恶毒。阿妮丝既然为他疯成那样，他便想象天下女人都该照她的样子办；一个阿妮丝哪比得上两三个来得又惬意又进账。于是他发起一场征讨，把阿妮丝的钱大把大把充作军费。阿尔瓦吵过，阿妮丝威胁过，布拉克斯顿照旧四处开辟、四处开销。
 
 布拉克斯顿拿她的钱带另一个姑娘去跳舞，阿妮丝终于反了。这种事他先前干过许多回，只是她不知道。这一回要不是他自己说漏了嘴，她照样不会知道。他就爱干这种事，觉得这样自己更抢手。阿妮丝别看头脑简单，有的是血性。她不爱吵架，可也决不肯让人当傻子耍。于是，在那桩伤心事后的下一个星期，她搬了家，没留转发地址。据猜，她是下城住到她东家那位女人的公寓里去了。布拉克斯顿对她的消失似乎无动于衷，孔雀开屏似的招摇又持续了一阵，羽毛一丝不乱——连一趟趟跑当铺都没能吹乱。可拔光了毛的孔雀，还怎么开屏？布拉克斯顿虽照旧昂首阔步，决裂后不出几个星期，就只剩昔日自己的一个凄凉影子了。
 
@@ -3169,6 +3227,7 @@ Without untoward incident Emma Lou and Alva found the seats he had reserved. The
 First, a movie was shown while the organ played mournful jazz. About one o’clock the midnight revue went on. The curtain went up on the customary chorus ensemble singing the customary, “Hello, we’re glad to be here, we’re going to please you” opening song. This was followed by the usual song and dance team, a blues singer, a lady Charleston dancer, and two black faced comedians. Each would have his turn, then begin all over again, aided frequently by the energetic and noisy chorus, which somehow managed to appear upon the stage almost naked in the first scene, and keep getting more and more naked as the evening progressed.
 
 ===Chinese===
+
 阿尔瓦要带埃玛·卢去拉法耶特剧院（Lafayette Theater）看午夜场。他趁她下工时来接她，两人乘地铁回住宅区。车上一路攀谈，对着彼此的耳朵喊，想让话音盖过地下铁道的轰鸣。
 
 “新家喜欢吗？”阿尔瓦喊道。她两天前搬的家，他还没见过。
@@ -3193,7 +3252,7 @@ First, a movie was shown while the organ played mournful jazz. About one o’clo
 
 埃玛·卢和阿尔瓦没费什么周折就找到了他订的座位。剧院里一片喧闹，人来人往，黑黢黢的过道里跌跌撞撞。人们动不动就离座，嘱咐同伴看好位子；转眼位子就被别人占了，任凭人家没好气、有时还带火药味的一句“这座有人”。等原主回来，又是一场新口角。这类事频繁到这个地步：观众席的四面八方仿佛自动上演着连台争吵。人们又永远在找人、找什么东西，永远往黑暗里张望，打着暗号口哨，喊着简、吉姆、皮特、比尔的名字。每条过道口，楼上楼下，人都挤成了实心的一团，嘟嘟囔囔、叽叽喳喳的一团，胳膊肘拱着邻座，咒骂院方，踮起脚尖搜寻空着的囫囵座位——囫囵，因为剧院里其余的座位仿佛张张都是坏的。小贩在过道里跑上跑下地喊：“冰激凌、花生、口香糖、糖果。”人们朝他们嘘，要什么的都有。一班少得可怜的引座员低效地领着人从这条过道上去、那条下来，去找他们那号称订好的座位；一名孤零零的消防员依照消防法的规定，奋不顾身地想让过道保持畅通。好一片乌烟瘴气、乱作一团的景象。
 
-先放一场电影，风琴伴奏着哀婉的爵士。一点钟左右，午夜时事讽刺剧开演。大幕升起，照例是合唱队全体亮相，唱着照例的那支开场曲：“你们好，我们很高兴来到这里，我们一定让各位尽兴。”接下来照例是歌舞搭档、一位布鲁斯歌手、一位查尔斯顿舞女，加两个涂黑脸的滑稽演员。轮番各显一遍身手，再从头来过，其间常常得力于那班精力旺盛、吵吵嚷嚷的合唱队——这班人马不知怎么总有本事在第一场就半裸着上台，而且随着夜色加深，越脱越少。
+先放一场电影，风琴伴奏着哀婉的爵士。一点钟左右，午夜时事讽刺剧开演。大幕升起，照例是合唱队全体亮相，唱着照例的那支开场曲：“你们好，我们很高兴来到这里，我们一定让各位尽兴。”接下来照例是歌舞搭档、一位布鲁斯歌手、一位查尔斯顿舞女，加两个涂黑脸的滑稽演员。轮番各显一遍身手，再从头来过，其间常常得力于那班精力旺盛、吵吵嚷嚷的合唱队——这班人马不知怎么总有本事在第一场就半裸着上台，而且随着夜色加深，越穿越少。
 
 ===Original===
 Emma Lou had been to the Lafayette before with John and had been shocked by the scantily clad women and obscene skits. The only difference that she could see in this particular revue was that the performers were more bawdy and more boisterous. And she had never been in or seen such an audience. There was as much, if not more, activity in the orchestra and box seats than there was on the stage. It was hard to tell whether the cast was before or behind the proscenium arch. There seemed to be a veritable contest going on between the paid performers and their paying audience, and Emma Lou found the spontaneous monkey shines and utterances of those around her much more amusing than the stereotyped antics of the hired performers on the stage.
@@ -3219,6 +3278,7 @@ But she gets there, yes my Lord.
 Emma Lou was burning up with indignation. So color-conscious had she become that any time someone mentioned or joked about skin color, she immediately imagined that they were referring to her. Now she even felt that all the people near by were looking at her and that their laughs were at her expense. She remained silent throughout the rest of the performance, averting her eyes from the stage and trying hard not to say anything to Alva before they left the theater. After what seemed an eternity, the finale screamed its goodbye at the audience, and Alva escorted her out into Seventh Avenue.
 
 ===Chinese===
+
 埃玛·卢从前同约翰来过拉法耶特，就为那些半裸的女人和下流的小品惊过一回。这一台戏在她眼里唯一的不同，是演员们更荤、更闹。而这样的观众，她从来没有置身其中，也没有见识过。正厅前排和包厢里的动静，比起台上不遑多让，甚至有过之。演员班底到底在台前还是台后，简直分不清。拿钱的艺人同付钱的观众之间，俨然赛着一场热闹，而埃玛·卢发觉，身边这些人即兴的耍宝和叫喊，比台上雇来的艺员那套刻板的把戏逗人多了。
 
 她惊讶地发现自己竟真的看得快活，转念一想，经过那场交租会，还有什么她受不了的。想想看，有人把自家公寓向公众开放，谁出得起那二十五分钱就放谁进门！想想看，有人真去赶那种疯人院里的酒神会！
@@ -3227,9 +3287,9 @@ Emma Lou was burning up with indignation. So color-conscious had she become that
 
 “他们那儿除了白净的合唱队姑娘，就没有别的了吗？”
 
-阿尔瓦装出一副全神贯注盯着台上戏文的样子。也是巧，正在这个当口，那对涂黑脸的滑稽演员里的一个讲了个含义下流的笑话，惹得满场哄堂。过了一会儿，埃玛·卢发觉自己也笑了。这两个滑稽演员是逗，不管你对老一套偏见多深。看来幽默除了出其不意，还有别的灵药。接着，一个活脱脱托普西（Topsy，《汤姆叔叔的小屋》里的小黑丫头）模样的姑娘，踩着《爱尔兰准是天堂，因为我母亲是从那儿来的》的曲调滑上了台。她不但用软木炭把皮肤涂得乌黑，还戴了一顶毛茸茸的卷假发。嘴唇抹得血红——口红把厚嘴唇衬得愈发厚了。她的到场掀起一阵骚动。戏里人人义愤填膺，这样货色竟敢闯他们的派对。她打算往人群里几个月人身边凑。正经角色只把脸一转，就把她打发了。两个滑稽演员借题大闹，把她推来搡去，最后吵了个天翻地覆，因为彼此咬定是她。收场是两人商定，在《再见，黑鸟》的乐声中把她连人带身子抛下台去，全体来宾则齐声宣告：“黑猫就得滚蛋。”
+阿尔瓦装出一副全神贯注盯着台上戏文的样子。也是巧，正在这个当口，那对涂黑脸的滑稽演员里的一个讲了个含义下流的笑话，惹得满场哄堂。过了一会儿，埃玛·卢发觉自己也笑了。这两个滑稽演员是逗，不管你对老一套偏见多深。看来幽默除了出其不意，还有别的灵药。接着，一个活脱脱托普西（Topsy，《汤姆叔叔的小屋》里的小黑丫头）模样的姑娘，踩着《爱尔兰准是天堂，因为我母亲是从那儿来的》的曲调滑上了台。她不但用软木炭把皮肤涂得乌黑，还戴了一顶毛茸茸的卷假发。嘴唇抹得血红——口红把厚嘴唇衬得愈发厚了。她的到场掀起一阵骚动。戏里人人义愤填膺，这样货色竟敢闯他们的派对。她打算往人群里几个男人身边凑。正经角色只把脸一转，就把她打发了。两个滑稽演员借题大闹，把她推来搡去，最后吵了个天翻地覆，因为彼此咬定是对方请她来的。收场是两人商定，在《再见，黑鸟》的乐声中把她连人带身子抛下台去，全体来宾则齐声宣告：“黑猫就得滚蛋。”
 
-接下来便是拉法耶特每星期照例上演的那套啰唆：数落黑姑娘如何要不得。人人——也就是男人人等——都扬言浅棕姑娘和“浅黄肤”姑娘才“够意思”，可是……话没说完，那个黑小姑娘又骑着骡子回来了，被这样载着穿过舞台，一路凄凄惨惨地唱：
+接下来便是拉法耶特每星期照例上演的那套啰唆：数落黑姑娘如何要不得。人人——也就是男人们——都扬言浅棕姑娘和“浅黄肤”姑娘才“够意思”，可是……话没说完，那个黑小姑娘又骑着骡子回来了，被这样载着穿过舞台，一路凄凄惨惨地唱：
 
 浅黄肤的姑娘坐豪华轿车，
 棕肤的姑娘坐福特，
@@ -3523,11 +3583,12 @@ Emma Lou had heard much of his activity, and had been surprised to find herself 
 Negroes had not liked Campbell Kitchen’s delineation of their life in the world’s greatest colored city. They contended that, like *Nigger Heaven* by Carl Van Vechten, the book gave white people a wrong impression of Negroes, thus lessening their prospects of doing away with prejudice and race discrimination. From what she had heard, Emma Lou had expected to meet a sneering, obscene cynic, intent upon ravaging every Negro woman and insulting every Negro man, but he proved to be such an ordinary, harmless individual that she was won over to his side almost immediately.
 
 ===Chinese===
+
 两年过去了。《歌舞厅女郎》在外巡演了一年，回到纽约，剧团解散。阿琳正准备去欧洲，决定不带女仆随行。不过她决意临走前给埃玛·卢另寻一份差事。她在朋友中间挨个打听，可她认识的那些正忙着登台的演员，没有一个是缺人手的；直到启航前夜，她才总算把埃玛·卢安插进克莱尔·斯隆（Clere Sloane）家里——从前的一位舞台美人，嫁给了一位美国名作家，从此退出了公众生活。
 
 埃玛·卢很快便喜欢上了这个新去处。她做克莱尔的贴身女仆，觉得比跟着阿琳在剧院里省心得多。克莱尔不那么喜怒无常，也不那么风风火火。她过着相当优游的日子，待埃玛·卢与其说当仆人，不如说当女伴。克莱尔的丈夫坎贝尔·基钦（Campbell Kitchen）也和气可亲，只是起初埃玛·卢难得同他照面，因为他同妻子过的实际上是各归各的日子，只在吃饭时、有客时，或碰巧两人同一个钟点起身吃早饭时才见面。偶尔，他们一同去看看戏或赴个聚会，有时也在家请客，但通常各走各的路。
 
-坎贝尔·基钦同许多别的白人艺术家和知识分子一样，对哈莱姆起了兴致。黑人和一切带黑人味儿的东西成了一时风尚，哈莱姆成了一处圣地，引得人们发热似的络绎朝拜。坎贝尔·基钦同卡尔·范维克滕（Carl Van Vechten）一道，是这场“探访哈莱姆，结识黑人”运动的头号推手。同许多别的白人不同，他还真心想发掘黑人生活中那些他认定终能为黑人换得美国生活里更舒坦地位的东西，这一点相当诚恳。正是在新闻界高层掀起鼓动、给这股精神狂热煽风添柴的，是他。把许多默默无闻的布鲁斯歌手挖掘出来、广而告之的，是他。给多半年轻黑人作家当后台、亲自把他们的稿子送到出版商和编辑手里的，也是他。他们中间多数人还没什么可说、还不知道该怎么说就出了书，这不能全怪他。要怪的，倒是那起子赶时髦的美国公众：他们跟着乐队车起哄，不断嚷着还要再来一个，不是因为它有什么出众之处，而是图它耸人听闻，图它那套伪蛮荒的装点。
+坎贝尔·基钦同许多别的白人艺术家和知识分子一样，对哈莱姆起了兴致。黑人和一切带黑人味儿的东西成了一时风尚，哈莱姆成了一处圣地，引得人们发热似的络绎朝拜。坎贝尔·基钦同卡尔·范维克滕（Carl Van Vechten）一道，是这场“探访哈莱姆，结识黑人”运动的头号推手。同许多别的白人不同，他还真心想发掘黑人生活中那些他认定终能为黑人换得美国生活里更舒坦地位的东西，这一点相当诚恳。最早在新闻界高层掀起鼓动、助推了黑人灵歌热潮的，是他。把许多默默无闻的布鲁斯歌手挖掘出来、广而告之的，是他。给多半年轻黑人作家当后台、亲自把他们的稿子送到出版商和编辑手里的，也是他。他们中间多数人还没什么可说、还不知道该怎么说就出了书，这不能全怪他。要怪的，倒是那起子赶时髦的美国公众：他们跟着乐队车起哄，不断嚷着还要再来一个，不是因为它有什么出众之处，而是图它耸人听闻，图它那套伪蛮荒的装点。
 
 埃玛·卢对他的这些作为早有耳闻，发觉自己进了他的家门，很是意外。近来他写了一本关于哈莱姆黑人生活的书，作者本意是要诚恳地呈现哈莱姆生活中那些让他感兴趣的方面。坎贝尔·基钦属于美国现代作家中的世故一派。他的小说多少算些奇幻味的现实主义，在生活的水面上轻捷地掠过，却又总能借浅显照出深处。他那本写哈莱姆的书在文学上是失败了，因为作者想当然地认定这个题材非严肃处理不可。于是他撇开了自己在其他作品里立下的路数，炮制出一锅劲头十足、热闹好看的大杂烩：怪诞被伤感扼死，情欲同庸俗打架。
 
@@ -3678,13 +3739,15 @@ Though meaning well, she did not know that it was precisely because he was one o
 ---
 
 ===Chinese===
-两人都有了情郎，都是在教堂的各样聚会和联欢上认识的。格温德琳执意要她们晾着那些“浅黄肤”，又时常对两人俘获的棕色、黑色小子如痴如醉。埃玛·卢对哪一个也热乎不起来。他们个个显得那么年少、那么乏味。那副无所不晓的派头让她好笑；那套装出来的教门里的清纯本分——多半停留在嘴上——叫她疲惫。他们的世界那么小——教堂、学校、家、妈妈、爸爸、聚会、前程。她免不了拿他们同阿尔瓦比，把他们归作一窝病崽子，自己逗自己发笑。阿尔瓦是条斗牛犬，还是条壮实的。可这些病崽子——她这样叫他们——正是下一代黑人领袖，下一代体面社会中人。他们有前程；阿尔瓦呢，活着不为什么，只为从每一个活着的瞬间里榨出点快活。他不建造什么；那窝崽子会建造——至少，不管造没造，功劳总会记在他们头上。她发觉自己对她们可能建造的一切出奇地无动于衷。她看不出他们造与不造，于这个世界有多大分别。在坎贝尔·基钦门下几个月的世故阅读，把经验播下的悲观种子催了芽。生活无非一场噩梦，万变不离其宗。狗都有得意的一天，狗也都有一死。她如今结识的这些一本正经的小体面人，在她眼里卑贱得无以复加。个个伪善，个个无色无味。他们行他们所谓的罪，同他们侍奉上帝、家庭、种族一样，都是那一副无色无味的做派。谁也没有阿尔瓦那股火气与兴头，也没有他那副没心没肺。她终于结识了“正路人”，却发现他们相当不对路。
+
+两人都有了情郎，都是在教堂的各样聚会和联欢上认识的。格温德琳执意要她们晾着那些“浅黄肤”，又时常对两人俘获的棕色、黑色小子如痴如醉。埃玛·卢对哪一个也热乎不起来。他们个个显得那么年少、那么乏味。那副无所不晓的派头让她好笑；那套装出来的教门里的清纯本分——多半停留在嘴上——叫她疲惫。他们的世界那么小——教堂、学校、家、妈妈、爸爸、聚会、前程。她免不了拿他们同阿尔瓦比，把他们归作一窝病崽子，自己逗自己发笑。阿尔瓦是条斗牛犬，还是条壮实的。可这些病崽子——她这样叫他们——正是下一代黑人领袖，下一代体面社会中人。他们有前程；阿尔瓦呢，活着不为什么，只为从每一个活着的瞬间里榨出点快活。他不建造什么；那窝崽子会建造——至少，不管造没造，功劳总会记在他们头上。她发觉自己对他们可能建造的一切出奇地无动于衷。她看不出他们造与不造，于这个世界有多大分别。在坎贝尔·基钦门下几个月的世故阅读，把经验播下的悲观种子催了芽。生活无非一场噩梦，万变不离其宗。狗都有得意的一天，狗也都有一死。她如今结识的这些一本正经的小体面人，在她眼里卑贱得无以复加。个个伪善，个个无色无味。他们行他们所谓的罪，同他们侍奉上帝、家庭、种族一样，都是那一副无色无味的做派。谁也没有阿尔瓦那股火气与兴头，也没有他那副没心没肺。她终于结识了“正路人”，却发现他们相当不对路。
 
 话虽如此，她还是压下心头渐长的不满，一头扎进功课里。坎贝尔·基钦三番五次对她讲：经济独立几乎是一切难题的解。哪天谋得一份薪水丰厚的好位置，就再不必发愁。其余的自会跟上来，她会发觉自己从追人的一变而为被追的。这便是她如今信奉、如今皈依的福音。她发奋读书，修完了师范学院的课程，参加并通过了教育委员会的考试，又机械地跟着格温德琳转，装作同她同好同恶。一切很快会功德圆满。前途许下的那点乐观，把她那一套悲观教义冲淡了。她甚至对在圣马可结识的一个青年男子起了些兴致。格温德琳偏给泼了冷水：“嗐，埃玛·卢，他是那种浅黄黑鬼；你可别同他搅到一块儿。”
 
 她一片好意，却不知道恰恰因为他属于那种“浅黄黑鬼”，埃玛·卢才喜欢他。
 
 ---
+
 ===Original===
 Emma Lou and her new “yaller nigger,” Benson Brown, were returning from church on a Tuesday evening where they had attended a Young People’s Bible Class. It was a beautiful early fall night, warm and moonlit, and they had left the church early, intent upon slipping away from Gwendolyn, and taking a walk before they parted for the night. Emma Lou had no reason for liking Benson save that she was flattered that a man as light as he should find himself attracted to her. It always gave her a thrill to stroll into church or down Seventh Avenue with him. And she loved to show him off in the reception room of the Y.W.C.A. True, he was almost as colorless and uninteresting to her as the rest of the crowd with whom she now associated, but he had a fair skin and he didn’t seem to mind her darkness. Then, it did her good to show Gwendolyn that she, Emma Lou, could get a yellow-skinned man. She always felt that the reason Gwendolyn insisted upon her going with a dark-skinned man was because she secretly considered it unlikely for her to get a light one.
 
@@ -3695,7 +3758,8 @@ Benson had suggested their walk and Emma Lou had chosen Seventh Avenue in prefer
 Emma Lou didn’t feel like arguing. She walked along in silence, holding tightly to Benson’s arm and wondering whether or not Alva was somewhere on Seventh Avenue. Strange she had never seen him. Perhaps he had gone away. Benson wished to stop in order to listen to one of the street speakers who, he informed Emma Lou, was mighty smart. It seemed that he was the self-styled mayor of Harlem, and his spiel nightly was concerning the fact that Harlem Negroes depended upon white people for most of their commodities instead of opening food and dress commissaries of their own. He lamented the fact that there were no Negro store owners, and regretted that wealthy Negroes did not invest their money in first class butcher shops, grocery stores, et cetera. Then, he perorated, the Jews, who now grew rich off their Negro trade, would be forced out, and the money Negroes spent would benefit Negroes alone.
 
 ===Chinese===
-星期二晚上，埃玛·卢同她新到手的“浅黄黑鬼”本森·布朗（Benson Brown）从教堂回来，两人在那儿上了青年读经班。初秋的夜晚很美，暖洋洋的，月色满满；他们早早地出了教堂，存心甩开格温德琳，在道别之前散一会儿步。埃玛·卢喜欢本森说不上什么道理，无非是暗自得意：一个肤色浅到他这一步的男人，竟会觉出自己被他看中。同他并肩走进教堂，或是在第七大道上同行，总让她一阵阵心头发热。她还爱领他到女青年会的会客室里亮亮相。诚然，同她如今来往的这一群人比，他在她眼里差不多一样乏味、一样没有颜色；可他皮肤白净，又似乎并不嫌弃她黑。再说，让格温德琳瞧瞧她埃玛·卢也弄得到一个黄皮肤男人，这口气出得着实受用。她一直觉得，格温德琳死活要她同深肤色男人来往，暗地里无非是断定她弄不到浅的。
+
+星期二晚上，埃玛·卢同她新到手的“浅黄黑鬼”本森·布朗（Benson Brown）从教堂回来，两人在那儿上了青年读经班。初秋的夜晚很美，暖洋洋的，月色满满；他们早早地出了教堂，存心甩开格温德琳，在道别之前散一会儿步。埃玛·卢喜欢本森说不上什么道理，无非是暗自得意：一个肤色浅到他这一步的男人，竟会被自己吸引。同他并肩走进教堂，或是在第七大道上同行，总让她一阵阵心头发热。她还爱领他到女青年会的会客室里亮亮相。诚然，同她如今来往的这一群人比，他在她眼里差不多一样乏味、一样没有颜色；可他皮肤白净，又似乎并不嫌弃她黑。再说，让格温德琳瞧瞧她埃玛·卢也弄得到一个黄皮肤男人，这口气出得着实受用。她一直觉得，格温德琳死活要她同深肤色男人来往，暗地里无非是断定她弄不到浅的。
 
 本森是个没棱没角的人。他父亲原是传教士，后来改行当普尔曼卧车乘务员，因为禁酒以来，车上挣的比讲坛上多。他母亲是教会里的活跃分子、俱乐部妇女，现任牧师称她“本社区的柱石之一”。本森本人在念大学，学的是商业方法与工商管理。中学他念了六年才念完；大学看样子还要拖得久得多。他有一张平塌塌、没起色、脏兮兮的黄脸，顶着一头红兮兮的粗鬈发，缀着两只灰眼睛。人如其蠢，丑得出奇。旁人多多少少拿他当笑料，偏偏埃玛·卢像是拿他当了真；他乐得她看上自己，同她得意于钓上他，正是一样。他都盘算起退学、做工、娶她了；而埃玛·卢虽没料到这般闪电收场，眼里也只剩两样东西：他的肤色，和他献上的殷勤。
 
@@ -3732,15 +3796,16 @@ Hours passed. Finally the lady came into the room again to see if he or the baby
 Alva got up and paced the room. He felt that he could no longer remain flat on his back. His stomach ached, but it also craved for alcoholic stimulant. So did his brain and nervous system in general. Inadvertently, in one of his trips across the room, he looked into the dresser mirror. What he saw there halted his pacing. Surely that wan, dissipated, bloated face did not belong to him. Perhaps he needed a shave. He set about ridding himself of a week’s growth of beard, but being shaved only made his face look more like the face of a corpse. It was liquor he needed. He wished to hell someone would come along and get him some. But no one came. He went back to bed, his eyes fixed on the clock, watching its hands approach midnight. Five minutes to go.﻿ ﻿… There was a knock on the door. Eagerly he sat up in the bed and shouted, “Come in.”
 
 ===Chinese===
+
 一个出租车司机把阿尔瓦从酒馆送回了家——他在那儿胃痉挛发作，瘫倒了。那是星期一。医生来诊了。病势不轻：胃壁几乎烂穿，整个身子也在纵欲里掏空了。除非彻底休养，戒绝酒水同一切耗损，再无痊愈之望。这倒没怎么叫阿尔瓦犯愁。困在床上他嫌烦，可死不死的，不在他心上。他对杰拉尔丁说，这辈子欠他的本就没几文。欠魔鬼的账，就让魔鬼收去好了，他乐得奉陪。杰拉尔丁可着了急。阿尔瓦若是死了，或者瘫上一年半载，就意味着那个畸形孩子要她独自挑。这副担子她不要。她打定主意不要，也打定主意不伺候阿尔瓦。
 
 阿尔瓦病倒的那个星期一过后，到了星期五早上，杰拉尔丁照常出门上工，当夜却没有回来。那个星期，她每天早晨捎走一包这个、一包那个，把大部分衣裳运了出去。工钱里她攒出了去芝加哥的路费。挑中芝加哥，是因为有个对她有意思的男人住在那儿。她给他去过信，他接信大喜。他开着一处自助公寓派对，正缺个她这样的坐堂女掌。她把一包包细软一天天寄放在一个女友处，收进一只二手皮箱，只等星期六发了工钱就动身。本打算星期五夜里再回家一趟，临了却犹豫了：横竖人已经出来了，在纽约只剩二十四个钟头，索性趁这时分脱身。若回去，说不定露了马脚，要么就是一时心软，又留下了。
 
 星期五杰拉尔丁没从工上回来，阿尔瓦并不怎么意外。五点半一过，隔壁那女人一刻钟一趟地进来问：“你太太还没回来？”她巴不得甩掉这个天天塞到她手里的孩子。她自己有活要干，自家丈夫孩子的晚饭要做；再说，看孩子只算了她白天的钱，可没人雇她连日带夜地看。不打算自己带孩子的人，就不该生孩子。末了阿尔瓦叫她把孩子送回他屋里……太太快回来了。可他心里透亮，杰拉尔丁不会回来了。好一个烂摊子。他做不了工，兴许还得在床上再躺一个星期，也许两个。钱眼看见了底，如今又没了杰拉尔丁拿工钱付房租。妈的。怎么办……怎么办？孩子他带不了。送去收容机构，人家还要他出抚养费。可惜他不认得什么人，能把这孩子一撂了之，像当年他妈撂下他那样。他开始想酒了。
 
-几个钟头过去。那位太太终于又进屋来，看看他或孩子要不要什么。杰拉尔丁没回来，她心里有数。两间屋当中那道板壁薄得很，这边人干什么说什么，那边听得一清二楚。阿尔瓦对她说，他太太准是去长岛看她生病妈去了。他求她替他照看一下孩子，这份额外的操劳，他愿意贴钱。整个这桩事给了她莫大的快乐。她红光满面地出去，急不可待地要把她那一套说法讲给同院的房客们听。
+几个钟头过去。那位太太终于又进屋来，看看他或孩子要不要什么。杰拉尔丁没回来，她心里有数。两间屋当中那道板壁薄得很，这边人干什么说什么，那边听得一清二楚。阿尔瓦对她说，他太太准是去长岛看她生病的妈去了。他求她替他照看一下孩子，这份额外的操劳，他愿意贴钱。整个这桩事给了她莫大的快乐。她红光满面地出去，急不可待地要把她那一套说法讲给同院的房客们听。
 
-阿尔瓦爬起来，在屋里踱步。他觉得自己再躺不下去了。胃疼，可胃也在讨酒喝；他的脑子、他整个的神经系统，都在讨。踱到某一趟，他无意间瞥见五斗柜上的镜子。镜中的东西止住了他的脚步。那张灰败、纵欲、浮肿的脸，总不见得是他的吧。兴许是胡子没刮。他动手剃掉一礼拜的胡茬，刮完，那张脸反倒更像死人的了。他要的是酒。恨不能天降一个人来，给他弄点进去。可一个人也没有。他回床上躺下，眼睛盯着时钟，看指针往午夜挪。还差五分。……有人敲门。他一跃坐起，喊了声：“进来。”
+阿尔瓦爬起来，在屋里踱步。他觉得自己再躺不下去了。胃疼，可胃也在讨酒喝；他的脑子、他整个的神经系统，都在讨。踱到某一趟，他无意间瞥见五斗柜上的镜子。镜中的东西止住了他的脚步。那张灰败、纵欲、浮肿的脸，总不见得是他的吧。兴许是胡子没刮。他动手剃掉一礼拜的胡茬，刮完，那张脸反倒更像死人的了。他要的是酒。恨不能天降一个人来，给他弄点进去。可一个人也没有。他回床上躺下，眼睛盯着时钟，看指针往午夜挪。还差五分……有人敲门。他一跃坐起，喊了声：“进来。”
 
 ===Original===
 But he was by no means expecting or prepared to see Emma Lou.
@@ -3819,15 +3884,16 @@ For the first time now she also saw how Alva had used her during both periods of
 Campbell Kitchen had told her that when she found economic independence, everything else would come. Well now that she had economic independence she found herself more enslaved and more miserable than ever. She wondered what he thought of her. She had never tried to get in touch with him since she had left the Y.W.C.A., and had never let him know of her whereabouts, had just quit communicating with him as unceremoniously as she had quit the Y.W.C.A. No doubt Gwendolyn had told him the whole sordid tale. She could never face him again unless she had made some effort to reclaim herself. Well, that’s what she was going to do. Reclaim herself. She didn’t care what became of Alva Junior. Let Alva and that yellow slut of a wife of his worry about their own piece of tainted suet. She was leaving. She was going back to the Y.W.C.A., back to St. Mark’s A.M.E. Church, back to Gwendolyn, back to Benson. She wouldn’t stay here and have that child grow up to call her “black mammy.” Just because she was black was no reason why she was going to let some yellow nigger use her. At once she was all activity. Putting Alva Junior’s nightgown on, she laid him back into his crib and left him there crying while she packed her trunk and suitcase. Then, asking the woman in the next room to watch him until she returned, she put on her hat and coat and started for the Y.W.C.A., making plans for the future as she went.
 
 ===Chinese===
+
 更叫她难受的，是隔壁那女人的闲话。夜里躺在床上，或是坐在桌前备教案，她都听得见她对着每一个碰巧上门的人讲——
 
-“你晓得隔壁那个男人吧？咳，听我说。他老婆把他甩啦，可不假，甩得他直挺挺躺在床上动弹不得，连孩子一块儿撂给了他。真的，就这么回事。哪天早晨大大方方一出门，说是上工，就再没影儿了。跟着这小黑妮子就上门了。他老婆跑的那天夜里，我亲耳听见她敲的门。起先他还愣了一愣，跟着就灌起迷汤来，又亲又抱，一口一个多爱她多爱她，她呢，傻乎乎一直哭个没完。这辈子没听过这种事。第二天一早她就搬了进来，一直住到这会儿。你没瞧见她疼那孩子那份儿，亲得就跟亲妈似的。如今她在这儿了，也上工了，那黑鬼病也好了，你猜他干吗？照样往外跑，喝得比跟他老婆那阵儿还凶。你信不信？一礼拜三夜四夜不沾家，她呢，天天一早麻利出门赶钟点。……”
+“你晓得隔壁那个男人吧？咳，听我说。他老婆把他甩啦，可不假，甩得他直挺挺躺在床上动弹不得，连孩子一块儿撂给了他。真的，就这么回事。哪天早晨大大方方一出门，说是上工，就再没影儿了。跟着这小黑妮子就上门了。他老婆跑的那天夜里，我亲耳听见她敲的门。起先他还愣了一愣，跟着就灌起迷汤来，又亲又抱，一口一个多爱她多爱她，她呢，傻乎乎一直哭个没完。这辈子没听过这种事。第二天一早她就搬了进来，一直住到这会儿。你没瞧见她疼那孩子那份儿，亲得就跟亲妈似的。如今她在这儿了，也上工了，那黑鬼病也好了，你猜他干吗？照样往外跑，喝得比跟他老婆那阵儿还凶。你信不信？一礼拜三夜四夜不沾家，她呢，天天一早麻利出门赶钟点……”
 
 这话听到第二十来遍，埃玛·卢在心里发狠：再不要听第二遍。（她还打算申请调去一所新学校，东城意大利人区的一所，免得同那么多有色教师共事。）她把小阿尔瓦从摇篮里抱出来，褪下睡袍，让他光溜溜躺在自己膝上。她爱抚摩他那温润蜜色的小身子，爱在卸下矫形架之后摩挲他那小小的、弯曲的四肢。他往后会落个什么下场呢？她显然不能再同阿尔瓦过下去，也断不能把小阿尔瓦永远留在身边。万一那起子坏心肠的教师查出她的日子是怎么过的，报到学务当局去呢？她还有德行教书育人吗？她想起同格温德琳最后那场对话。
 
 直到如今她才算看明白，两段来往里，阿尔瓦都是怎样使唤她的。她也明白了，自己于他，自始至终不过一桩买卖。他一样不喜欢深肤色的女人。他从不带她见朋友，从没当众给过一点表示，说她是他的姑娘。如今他带男朋友回家，开口闭口把她介绍成小阿尔瓦的奶妈。她就是这么个角色，小阿尔瓦的奶妈，而且是个地地道道的黑奶妈。
 
-坎贝尔·基钦对她说过：经济独立一到手，其余自来。如今经济独立到手了，她却发觉自己受的辖制更深、日子更苦。他如今怎么看她？打离开女青年会，她没想过去同他联络，也没让他知道自己的下落，同甩开女青年会一样不打招呼，同他断了音讯。不用问，那桩腌臜事，格温德琳早原原本本讲给他了。不先把自己挣回来，她再没脸见他。好，挣回来，这正是她要做的。小阿尔瓦是死是活，随他去。让阿尔瓦同他那个黄皮荡妇老婆，操心他们自己那块变质板油去。她走。她回女青年会去，回圣马可教堂去，回格温德琳那儿去，回本森那儿去。她断不住在这儿，养大个孩子开口唤她“黑奶妈”。她黑，不等于就活该叫哪个浅黄黑鬼作践。想到就做。她给小阿尔瓦尔套上睡袍，放回摇篮，任他在里面啼哭，自己收拾皮箱和手提箱。然后托隔壁那女人照看到她回来，戴上帽子，穿上外套，往女青年会去，一路盘算着往后的日子。
+坎贝尔·基钦对她说过：经济独立一到手，其余自来。如今经济独立到手了，她却发觉自己受的辖制更深、日子更苦。他如今怎么看她？打离开女青年会，她没想过去同他联络，也没让他知道自己的下落，同甩开女青年会一样不打招呼，同他断了音讯。不用问，那桩腌臜事，格温德琳早原原本本讲给他了。不先把自己挣回来，她再没脸见他。好，挣回来，这正是她要做的。小阿尔瓦是死是活，随他去。让阿尔瓦同他那个黄皮荡妇老婆，操心他们自己那块变质板油去。她走。她回女青年会去，回圣马可教堂去，回格温德琳那儿去，回本森那儿去。她断不住在这儿，养大个孩子开口唤她“黑奶妈”。她黑，不等于就活该叫哪个浅黄黑鬼作践。想到就做。她给小阿尔瓦套上睡袍，放回摇篮，任他在里面啼哭，自己收拾皮箱和手提箱。然后托隔壁那女人照看到她回来，戴上帽子，穿上外套，往女青年会去，一路盘算着往后的日子。
 
 ===Original===
 Halfway there she decided to telephone Benson. It had been seven months now since she had seen him, seven months since, without a word of warning or without leaving a message, she had disappeared, telling only Gwendolyn where she was going. While waiting for the operator to establish connections, she recalled the conversation she and Gwendolyn had had at the time, recalled Gwendolyn’s horror and disgust on hearing what Emma Lou planned doing, recalled﻿ ﻿… someone was answering the phone. She asked for Benson, and in a moment heard his familiar:
@@ -3957,6 +4023,7 @@ The four boys had by this time opened the door and staggered out into the hallwa
 For the moment Emma Lou did not know what to do. Her first impulse was to strike him, but she was restrained because underneath the loathsome beast that he now was, she saw the Alva who had first attracted her to him, the Alva she had always loved. She suddenly felt an immense compassion for him and had difficulty in stifling an unwelcome urge to take him into her arms. Tears came into her eyes, and for a moment it seemed as if all her rationalization would go for naught. Then once more she saw Alva, not as he had been, but as he was now, a drunken, drooling libertine, struggling to keep the embarrassed Bobbie in a vile embrace. Something snapped within her. The tears in her eyes receded, her features grew set, and she felt herself hardening inside. Then, without saying a word, she resolutely turned away, went into the alcove, pulled her suitcases down from the shelf in the clothes-closet, and, to the blasphemous accompaniment of Alva berating Bobbie for wishing to leave, finished packing her clothes, not stopping even when Alva Junior’s cries deafened her, and caused the people in the next room to stir uneasily.
 
 ===Chinese===
+
 “你他妈的怎么回事？”他冲博比吼，不等回话，伸手攥住博比的胳膊，把他一把拽回床上。
 
 “给我待着，我叫你起来再起来。”
@@ -3965,4 +4032,4 @@ For the moment Emma Lou did not know what to do. Her first impulse was to strike
 
 四个小子这会儿已拉开门，趔趄着涌进过道。博比战战兢兢地往旁边挪，阿尔瓦朝埃玛·卢狞笑着咆哮：“看不惯——”
 
-这会儿埃玛·卢不知所措。头一个冲动是扇他一记耳光，可她忍住了：在这具如今令她作呕的畜生底下，她看见了当初把她吸过去的那张阿尔瓦的脸，那个她始终爱着的阿尔瓦。她突然对他涌起莫大的怜悯，好容易才按住那阵不合时宜的冲动，没把他搂进怀里。眼泪涌上眼眶；有一瞬，她那些好不容易想通的道理，眼看要全盘作废。随即她又看见了阿尔瓦——不是从前那个，而是眼前这个：一个醉醺醺、淌着口水的浪荡子，死死箍着窘迫的博比不放。她心里有什么东西断了。眼里的泪退了下去，五官绷紧，她觉得自己从里面硬了起来。然后，一句话也没有，她毅然转过身，走进壁龛间，从衣橱的架子上取下手提箱，就着阿尔瓦痛骂博比要走的那一串渎神的话权当伴奏，收拾完她的衣裳；小阿尔瓦的啼哭震得她耳朵发聋、搅得隔壁的人翻来覆去不安生，她也没有停手。
+这会儿埃玛·卢不知所措。头一个冲动是扇他一记耳光，可她忍住了：在这具如今令她作呕的畜生底下，她看见了当初把她吸过去的那张阿尔瓦的脸，那个她始终爱着的阿尔瓦。她突然对他涌起莫大的怜悯，好容易才按住那阵不合时宜的冲动，没把他搂进怀里。眼泪涌上眼眶；有一瞬，她那些好不容易想通的道理，眼看要全盘作废。随即她又看见了阿尔瓦——不是从前那个，而是眼前这个：一个醉醺醺、淌着口水的浪荡子，死死箍着窘迫的博比不放。她心里有什么东西断了。眼里的泪退了下去，五官绷紧，她觉得自己从里面硬了起来。然后，一句话也没有，她毅然转过身，走进凹室，从衣橱的架子上取下手提箱，就着阿尔瓦痛骂博比要走的那一串渎神的话权当伴奏，收拾完她的衣裳；小阿尔瓦的啼哭震得她耳朵发聋、搅得隔壁的人翻来覆去不安生，她也没有停手。

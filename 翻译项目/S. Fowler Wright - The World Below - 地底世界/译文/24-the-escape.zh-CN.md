@@ -19,8 +19,6 @@ Our thought was single that we should go back to our first station beneath the d
 
 我们的念头只有一个：退回门下我们最初的那处站位，那里想必箭射不着。她轻盈地起了身——她刚离开，另一支箭就钉在她方才躺的地方——我守了长夜，僵僵地、慢慢地跟着。我肉身不济的种种凭证她已见惯，这一回却又引出她新的惊叹。「它不知道你要快些起来么？」她问。「它是不服管，还是十足地蠢？」我尽力替它分辩：「我想它是在用它自己的法子替我尽力。近来我用它用得太狠，它需要修补；不出几分钟，等它明白又得干活了，它就会就绪。它若从不抗议，我就会用到它力所不及，早早把它毁了。
 
-不过，倘若你到我的世界里来，说不定也会发现你自己的身体，在更陌生的条件下，远不似你在这里觉得的这样合用。」
-
 ===Original===
 
 But perhaps if you had come to my world, you would have found your own body less perfectly adapted to more strange conditions than you find here.”
@@ -32,6 +30,8 @@ If she understood my thought, she gave no sign, but went on to tell me, “In th
 We were two-thirds down the floor by now, and she was stepping delicately to avoid the body of the Killer, which had spilled across it, when an arrow passed us, and the next moment I was struck sharply behind the shoulder so that I staggered and recovered myself with difficulty. “I’ve got it now,” I thought, for there was a dull pain under my shoulder-blade, and I was aware of a feathered shaft that projected behind me, but her mind only laughed in answer.
 
 ===Chinese===
+
+不过，倘若你到我的世界里来，说不定也会发现你自己的身体，在更陌生的条件下，远不似你在这里觉得的这样合用。」
 
 她坦白地答：「多半会的。不过我至少知道出了什么事。你在我眼里，像住在你那具身体里的生客，管不住它，信不过它，也不知道它里头在闹什么。
 
@@ -102,7 +102,7 @@ The light had increased now, so that the whole extent of the hall was visible.
 
 「标枪眼下伤不着你：他们掷出去就在空中打转，窗上的条又太密，钻不进。
 
-「这里如今没有看守，那些蝙蝠翼的受害企盼着逃脱，闹得激动万分，可它们似乎没有办法放出自己。……我看箭是射完了。」
+「这里如今没有看守，那些蝙蝠翼的受害者企盼着逃脱，闹得激动万分，可它们似乎没有办法放出自己。……我看箭是射完了。」
 
 我们也这样想，箭已经不再飞进来了。敌人若是指望、或是猜想我们已失去战斗力，必定要上前来查看；挨了一场无从还手的攻击之后，终于能还手了，那种宽慰我此时便觉出来。有一阵我真想拔了闩，等他们推门的一刻冲出去，几斧子劈散他们，一时赢下我们的自由。
 

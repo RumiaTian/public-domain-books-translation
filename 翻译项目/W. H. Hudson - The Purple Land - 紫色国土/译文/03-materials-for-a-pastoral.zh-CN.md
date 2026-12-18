@@ -1,4 +1,4 @@
-## III Materials for a Pastoral / 三 田园诗的素材
+## III Materials for a Pastoral / 第三章 田园诗的素材
 ===Original===
 
 Leaving the eloquent old horse-tamer’s rancho early next morning, I continued my ride, jogging quietly along all day and, leaving the Florida department behind me, entered upon that of the Durazno. Here I broke my journey at an estancia where I had an excellent opportunity of studying the manners and customs of the Orientals, and where I also underwent experiences of a mixed character and greatly increased my knowledge of the insect world. This house, at which I arrived an hour before sunset to ask for shelter (“permission to unsaddle” is the expression the traveller uses), was a long, low structure, thatched with rushes, but the low, enormously thick walls were built of stone from the neighbouring sierras, in pieces of all shapes and sizes, and presenting, outwardly, the rough appearance of a stone fence. How these rudely piled-up stones, without cement to hold them together, had not fallen down was a mystery to me; and it was more difficult still to imagine why the rough interior, with its innumerable dusty holes and interstices, had never been plastered.
@@ -8,7 +8,7 @@ I was kindly received by a very numerous family, consisting of the owner, his ho
 
 翌日大清早告别了那位雄辩的驯马老汉的农舍（*rancho*），我继续策马前行，整日里优哉游哉地慢跑着，将佛罗里达省抛在身后，踏入了杜拉斯诺省（Durazno）境内。在此处的一座大牧场（*estancia*），我歇足小憩，这让我获得了一个考察东岸人风俗人情的极好机会，也让我有了一番喜忧参半的体验，并大大增长了对昆虫世界的见识。我在日落前一小时赶到这处宅院请求留宿（过路旅人惯用的客套话叫“乞准卸鞍”）。那是一座狭长低矮的建筑，屋顶铺着芦苇，但那低矮却异常厚重的墙壁，则是就地取材自邻近山丘的石块砌成，碎石大小各异、形状不一，从外面看宛如一道粗粝的石围墙。这些未经泥灰黏合便粗笨堆叠而成的石墙究竟是如何屹立不倒的，于我委实是个谜团；而更令人费解的是，屋内那遍布尘土、千疮百孔的粗糙石缝与间隙，竟从未曾抹过泥灰。
 
-迎接我的是一大家子人，人口极为兴旺，包括户主本人、他白发苍苍的老岳母、他的妻子、三个儿子以及五个皆已成年的闺女。此外还有几个垂髫小儿，据我推测，多半是那几个虽未婚配的闺女所生。在听到其中一个孩童的名讳时，我着实大吃一惊。诸如三位一体、耶稣之心、圣灵降孕、天主若望、圣母受孕、耶稣升天、道成肉身之类的教名在当地早已屡见不鲜，但即便如此，我也绝未料到世上竟真有人给同胞起名叫——嗯，割礼！除了这一大家子人，院里院外还有数不清的家犬、花猫、火鸡、鸭子、鹅和土鸡。有了这一大群家禽家畜犹嫌不足，他们居然还养了一只嘶声怪叫、烦人至极的长尾小鹦鹉；老太太整天没完没了地同它说话，还时不时压低声音朝旁人解释这鸟儿说了什么、想说什么，或者更确切地说，是她自己臆想这鸟儿想表达什么。此外还有好几只驯养的小美洲鸵，成天在大灶房或起居室里晃荡，眼睛贼溜溜地盯着黄铜顶针、铁勺子或其他细小金属零碎，只要有人稍不留神，便被它们一口吞下肚去。
+迎接我的是一大家子人，人口极为兴旺，包括户主本人、他白发苍苍的老岳母、他的妻子、三个儿子以及五个皆已成年的闺女。此外还有几个垂髫小儿，据我推测，多半是那几个虽未婚配的闺女所生。在听到其中一个孩童的名讳时，我着实大吃一惊。诸如三位一体、耶稣之心、耶稣降生、天主若望、圣母受孕、耶稣升天、道成肉身之类的教名在当地早已屡见不鲜，但即便如此，我也绝未料到世上竟真有人给同胞起名叫——嗯，割礼！除了这一大家子人，院里院外还有数不清的家犬、花猫、火鸡、鸭子、鹅和土鸡。有了这一大群家禽家畜犹嫌不足，他们居然还养了一只嘶声怪叫、烦人至极的长尾小鹦鹉；老太太整天没完没了地同它说话，还时不时压低声音朝旁人解释这鸟儿说了什么、想说什么，或者更确切地说，是她自己臆想这鸟儿想表达什么。此外还有好几只驯养的小美洲鸵，成天在大灶房或起居室里晃荡，眼睛贼溜溜地盯着黄铜顶针、铁勺子或其他细小金属零碎，只要有人稍不留神，便被它们一口吞下肚去。
 
 ===Original===
 
@@ -34,10 +34,11 @@ Imagine then my sensations when I heard the sound of not one, but two or three p
 I rose early, and, going to a wide stream, a quarter of a mile from the house, took a plunge which greatly refreshed me and gave me strength to go in quest of my horse. Poor brute!
 
 ===Chinese===
+它浑身呈焦黑褐色，足有一枚男人的大拇指指甲盖宽，在空腹绝食时，扁平得犹如餐刀的刀刃。白日里它如臭虫般藏匿于墙洞石缝之间，然而蜡烛刚一吹熄，它便倾巢而出，寻觅可吞噬的血肉；盖因它如同瘟疫一般，在黑暗中肆虐游荡。它会飞，在漆黑的屋子里也能察觉你的方位并寻迹而来。挑中一处细嫩的皮肉后，它便用吻针或口器刺入皮肤，贪婪地猛吸两三分钟；说来也怪，即便你睁大眼睛醒着，也丝毫察觉不到这番动静。等它吸足了你血管里的鲜血，原本干瘪纤薄的身躯便已膨胀得如同一颗熟透的醋栗，无论形状、大小还是模样都别无二致。它刚一离去，被叮咬处便立刻肿胀发烫，犹如被荨麻狠狠蜇过一般。痛感不在叮咬之时而在事后才发作，这套安排对锥蝽而言委实占尽便宜；我深表怀疑，世间是否还有其他吸血寄生虫曾蒙造物主如此厚爱。
 
-它浑身呈焦黑褐色，足有一枚男人的大拇指指甲盖宽，在空腹绝食时，扁平得犹如餐刀的刀刃。白日里它如臭虫般藏匿于墙洞石缝之间，然而蜡烛刚一吹熄，它便倾巢而出，寻觅可吞噬的血肉；盖因它如同瘟疫一般，在黑暗中肆虐游荡。它没有臭虫那股难闻的刺鼻气味，反倒散发着一股类似青香蕉的淡淡清香；它下口叮咬时轻微得令人毫无觉察，甚至比蚊蚋的刺痛还要隐秘；然而它的胃口却深不可测。它吸足了血，身躯便膨胀成一颗饱满圆润的浆果；一旦被它盯上，次日你便会发现身上肿起一块婴儿拳头大小的硬块，灼痛发痒，至少两三日方能消退。
+且想象一下，当我听见的不是一对、而是两三对翅膀的振翅声时，心头是何等滋味！我竭力想把这声音抛诸脑后、合眼入睡。我竭力不去想那些布满缝隙的粗糙老石墙——房东告诉我，这墙已有百年历史。多有意思的老宅啊，我暗自想着；就在这时，我的大脚趾冷不丁窜起一阵火烧般的奇痒。来了！我自言自语道，准是血气燥热、晚饭吃得太晚，再加上跳舞折腾的缘故。我几乎要疑心真有什么东西咬了我一口，当然压根不可能有这种事。正当我疯狂抓挠搓揉、恨不得像獾一样把脚趾啃下来时，我的左臂又仿佛被烧红的钢针狠狠扎透。我的注意力立刻转移到左臂；可没过片刻，我那双忙得不可开交的手又被传唤到别处，活像在瘟疫肆虐的城池里疲于奔命的一对医生；就这样，整整一夜，除了偶尔迷糊片刻的凄惨浅睡，这场恶斗始终未曾停歇。
 
-我刚在黑暗中辨认出那声不祥的振翅声，便腾地从卧榻上跳将起来，划亮一根火柴，只见一只巨大的锥蝽正泰然自若地停在我的枕头旁。我当即将其斩于枕上；可未等我再次躺倒，又是一阵嗡嗡声在耳畔回响，紧接着是第二声、第三声。石墙那些未经抹灰的孔洞深处，显然栖息着成千上万只这般恶灵。那一整夜，我都在同这群吸血狂魔作着一场惊心动魄、难分难解的恶斗；到了黎明破晓时分，我不仅精疲力竭、遍体鳞伤，而且怒不可遏、痛苦不堪，只觉得那座农舍里的一切——老妇人、鹦鹉、美貌姑娘、犰狳，乃至我昨夜赞不绝口的诗意田园风光——全都变得可憎可鄙、不可理喻。我一瘸一拐地踱出门，只想着赶紧套马扬长而去，可祸不单行，昨夜还活蹦乱跳的坐骑，不知何时竟也瘸了一条腿。
+我早早起身，走到离宅子四分之一英里外的一条宽阔溪流旁，跳进去痛快地游了个泳，顿时精神大振，有了力气去寻觅我的坐骑。可怜的畜生！
 
 ===Original===
 
@@ -48,12 +49,9 @@ How *they* contrived to endure it, or even to exist, was a puzzle to me; but pos
 I again enjoyed a long siesta, and when night came resolved to place myself beyond the reach of the vampires, and so, after supper, went out to sleep on the plain. About midnight, however, a sudden storm of wind and rain drove me back to the shelter of the house, and the next morning I rose in such a deplorable state that I deliberately caught and saddled my horse, though the poor beast could scarcely put one foot on the ground.
 
 ===Chinese===
+鉴于这家人待我如此亲善好客，我原本打算让坐骑在此歇息一日；可眼下一想到还要在这样的人间地狱里再熬上一宿，我不禁不寒而栗。我发现马匹瘸得几乎无法迈步，只得垂头丧气地徒步踱回宅中。房东宽慰我说，正因昨夜受了那些“四处游走的小东西”的惊扰，白天午睡反倒能睡得更香——他竟用如此轻描淡写的词句来描摹这场酷刑。正午用罢早饭，我依着他的指点，抱了一领毡毯挪到大树阴凉下躺倒，很快便沉沉睡去，这一觉直睡到日头偏西。
 
-鉴于这家人待我如此亲善好客，我原本打算让坐骑在此歇息一日；可眼下一想到还要在这样的人间地狱里再熬上一宿，我不禁不寒而栗。我发现马匹瘸得几乎无法迈步，只得垂头丧气地徒步踱回宅中。我的房东瞧出了我的狼狈窘相，并立刻猜出了缘由。
-
-“啊，朋友，”他体谅地叹道，“昨夜那些小飞虫（*bichitos*）定然是折腾得您够呛吧。”他竟用如此轻描淡写的词句来描摹这场酷刑。晌午用罢便饭，依照他的指点，我抱了一领毡毯挪到大树阴凉下，刚躺倒便沉沉睡去，这一觉直睡到日头偏西。
-
-入夜时分，昨夜那帮后生再度登门，唱歌、跳舞与其他田园风雅之戏又重演了一遍，直至夜深子时；随后，我心想着避开昨夜那帮床笫之客，便把铺盖卷挪到了灶房泥地上。然而在此处，那些该死的锥蝽依然嗅迹而来，更有数以百计的跳蚤整夜打着游击战，教我力竭神散、顾此失彼，好让那更为致命的大敌从容就位。我受尽折磨，天色未明便收拾起铺盖，远远跑出屋外，躺在露天荒原上；可我浑身焦灼刺痛，压根合不上眼。清晨重返马厩，我的坐骑瘸腿依旧毫无起色。
+入夜时分，昨夜那帮后生再度登门，唱歌、跳舞与其他田园风雅之戏又重演了一遍，直至夜深子时；随后，我心想着避开昨夜那帮床笫之客，便把铺盖卷挪到了灶房泥地上。然而在此处，那些该死的锥蝽依然嗅迹而来，更有几十只跳蚤整夜打着游击战，教我力竭神散、顾此失彼，好让那更为致命的大敌从容就位。我受尽折磨，天色未明便收拾起铺盖，远远跑出屋外，躺在露天荒原上；可我浑身焦灼刺痛，压根合不上眼。清晨重返时，我的坐骑瘸腿依旧毫无起色。
 
 “休要急着动身离去，”当我提及此事时，房东劝阻道，“我瞧得出，那些小生灵昨夜又同您杀了一场，且把您杀得大败。无须介怀，假以时日，您自会习以为常的。”
 

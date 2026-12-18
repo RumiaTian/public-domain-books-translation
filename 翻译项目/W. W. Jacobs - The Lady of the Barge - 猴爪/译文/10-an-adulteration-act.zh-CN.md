@@ -80,7 +80,7 @@ The doctor gripped the edge of his friend’s bunk and tried to think; then, a f
 He leaned there for some time without moving, a light breeze cooling his fevered brow, and a small schooner some little distance from them playing seesaw, as he closed his eyes to the heaving blue sea. Land was conspicuous by its absence, and with a groan he turned and looked about him—at the white scrubbed deck, the snowy canvas towering aloft on lazily creaking spars, and the steersman leaning against the wheel regarding the officer who stood near by.
 
 ===Chinese===
-他在那儿伏了好一阵子，一动不动。一阵微风给他发烧的额头降温，不远处一艘小纵帆船荡着跷跷板，他闭起眼睛，不去看那起伏的蓝色大海。陆地则明显地缺席了；他呻吟一声，回身四下打量——刷得雪白的甲板，高高耸立在慵懒作响的桅桁上的雪白帆布，还有斜倚着舵轮、打量近旁那位驾驶员的舵工。
+他在那儿伏了好一阵子，一动不动。一阵微风给他发烧的额头降温，不远处一艘小斯库纳帆船荡着跷跷板，他闭起眼睛，不去看那起伏的蓝色大海。陆地则明显地缺席了；他呻吟一声，回身四下打量——刷得雪白的甲板，高高耸立在慵懒作响的桅桁上的雪白帆布，还有斜倚着舵轮、打量近旁那位驾驶员的舵工。
 
 ===Original===
 Dr. Carson, feeling a little better, walked sternly aft, the officer turning round and glancing in surprise at his rags as he approached.
@@ -230,7 +230,7 @@ Mr. Thomson shook his arm off, and clinging to the mainmast, leaned his cheek ag
 He walked back to the cabin; and the new cook was slowly pushed toward the galley by the second officer, the new A.B., under the same gentle guidance, being conducted back to the forecastle.
 
 ===Chinese===
-「你要为此付出代价的，」卡森火冒三丈，「我们是专业人士，不吃驳船夫这一套辱骂。」
+「你要为此付出代价的，」卡森火冒三丈，「我们是专业人士，不吃驳船佬这一套辱骂。」
 
 「让他说，」汤姆森先生说着，慌忙把朋友从暴怒的船老大跟前拉开，「让他说去。」
 
@@ -460,7 +460,7 @@ The skipper pointed to his trousers, and Mr. Mackenzie, his national spirit risi
 
 「我什么也不说，」医生说，「您刚才说钱在哪儿来着？」
 
-船老大指了指自己的裤子；麦肯齐先生的苏格兰血性腾起一股怒火，掏出讲好的数目，递给了医师。
+船老大指了指自己的裤子；麦肯齐先生的民族自尊心腾起一股怒火，掏出讲好的数目，递给了医师。
 
 「我有危险吗？」船老大说。
 
@@ -558,7 +558,7 @@ He followed the speechless second officer below, and found the boy’s descripti
 
 「你的块头不够，小个子。」医生仍然微笑着说，「好吧好吧，头前带路，看看咱们能做点什么。」
 
-他跟着一言不发的二副下了舱，发现小工对大副病况的描述，正如月光之于日光、清水之于美酒——实情远比说的吓人。连二副都被那景象吓住了，壮着胆子提了句抗议。
+他跟着一言不发的二副下了舱，发现小工对大副病况的描述，与眼前景象相比，正如月光之于日光、清水之于美酒。连二副都被那景象吓住了，壮着胆子提了句抗议。
 
 「马上给我点药！」麦肯齐先生尖叫。
 
@@ -656,7 +656,7 @@ In this state of weakness, and with the fear of impending dissolution before his
 They mended slowly as they approached Hong Kong, though a fit of temper on Mr. Mackenzie’s part, during which he threw out ominous hints about having his money back, led to a regrettable relapse in his case. He was still in bed when they came to anchor in the harbour; but the skipper and his second officer were able to go above and exchange congratulations from adjoining deckchairs.
 
 ===Chinese===
-就在这种虚弱状态里，眼瞅着死期将至的船老大，派人去请哈里·汤姆森先生；把律师和鲨鱼比较了一番、并着重指出后者的某些可取之处以后，他付了一几尼，立了遗嘱。大副照着他的样子也立了一份，只是诊金的数目打了折扣；至于罗杰斯先生，医生替朋友试探了他一下，他摇了摇头，感谢老天爷自己没有什么可遗留的。他说，他的钱都享受过了。
+就在这种虚弱状态里，眼瞅着死期将至的船老大，派人去请哈里·汤姆森先生；把律师和鲨鱼比较了一番、并着重指出后者的某些可取之处以后，他付了一几尼，立了遗嘱。大副照着他的样子也立了一份，只是酬金的数目打了折扣；至于罗杰斯先生，医生替朋友试探了他一下，他摇了摇头，感谢老天爷自己没有什么可遗留的。他说，他的钱都享受过了。
 
 船到香港之前，他们慢慢将养了过来；只是麦肯齐先生发过一回脾气，含沙射影地要把钱讨回去，结果他的病令人遗憾地复发了一场。船在港里抛锚时，他还躺在床上；船老大和二副倒能上了甲板，在并排的两把甲板躺椅上互相道贺。
 

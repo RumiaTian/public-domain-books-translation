@@ -70,7 +70,7 @@ Feeling excited, and wondering to where it could lead, I laid my gun on the floo
 Propping the edge on my knee, I reached for the candle, and held it in the opening, moving it to right and left; but could see nothing. I was puzzled and surprised. There were no signs of steps, nor even the appearance of there ever having been any. Nothing; save an empty blackness. I might have been looking down into a bottomless, sideless well. Then, even as I stared, full of perplexity, I seemed to hear, far down, as though from untold depths, a faint whisper of sound. I bent my head, quickly, more into the opening, and listened, intently. It may have been fancy; but I could have sworn to hearing a soft titter, that grew into a hideous chuckling, faint and distant. Startled, I leapt backward, letting the trap fall, with a hollow clang, that filled the place with echoes. Even then, I seemed to hear that mocking, suggestive laughter; but this, I knew, must be my imagination. The sound I had heard was far too slight to penetrate through the cumbrous trap.
 
 ===Chinese===
-我把门沿支在膝上，申手取过蜡烛，探进那洞口里，左右晃动着照了照；却什么也看不见。我又困惑又惊讶。那里没有台阶的踪影，甚至连从来有过台阶的样子也没有。什么都没有；唯有一片空空的漆黑。我仿佛正俯望着一口无底无壁的井。接着，就在我满腹惧惑地凝望之际，我似乎听见极深的下方，仿佛从不可测度的深处，传来一丝微弱的窜窜声响。我赶紧把头探得更低，凑向洞口，凝神倾听。那也许是幻听；可我几乎可以起誓，我听见了一声轻柔的窃笑，继而化作一阵可憎的嗝嗝低笑，隐隐约约、遥远渺茫。我惊得向后一跃，任那活板门轰然落下，一声空洞的铿锵，震得满室回音四起。即便在那时，我似乎仍听得见那嘲弄的、意味深长的笑声；可我知道，这必是我的想象。我先前听见的那点声响，实在太过微弱，断然穿不透这等笨重的活板门。
+我把门沿支在膝上，伸手取过蜡烛，探进那洞口里，左右晃动着照了照；却什么也看不见。我又困惑又惊讶。那里没有台阶的踪影，甚至连从来有过台阶的样子也没有。什么都没有；唯有一片空空的漆黑。我仿佛正俯望着一口无底无壁的井。接着，就在我满腹困惑地凝望之际，我似乎听见极深的下方，仿佛从不可测度的深处，传来一丝微弱的低语声响。我赶紧把头探得更低，凑向洞口，凝神倾听。那也许是幻听；可我几乎可以起誓，我听见了一声轻柔的窃笑，继而化作一阵可憎的咯咯低笑，隐隐约约、遥远渺茫。我惊得向后一跃，任那活板门轰然落下，一声空洞的铿锵，震得满室回音四起。即便在那时，我似乎仍听得见那嘲弄的、意味深长的笑声；可我知道，这必是我的想象。我先前听见的那点声响，实在太过微弱，断然穿不透这等笨重的活板门。
 
 ===Original===
 For a full minute, I stood there, quivering—glancing, nervously, behind and before; but the great cellar was silent as a grave, and, gradually, I shook off the frightened sensation. With a calmer mind, I became again curious to know into what that trap opened; but could not, then, summon sufficient courage to make a further investigation. One thing I felt, however, was that the trap ought to be secured. This, I accomplished by placing upon it several large pieces of “dressed” stone, which I had noticed in my tour along the east wall.
@@ -78,6 +78,6 @@ For a full minute, I stood there, quivering—glancing, nervously, behind and be
 Then, after a final scrutiny of the rest of the place, I retraced my way through the cellars, to the stairs, and so reached the daylight, with an infinite feeling of relief, that the uncomfortable task was accomplished.
 
 ===Chinese===
-足足有一分钟，我站在那里，浑身发颤——紧张地朝身前身后扫视；可那间大地窖坟茽般死寂，渐渐地，我便抖落了那股惊怖之感。心境稍定，我又好奇起来，想知道那活板门下面究竟通向何处；只是当时，我实在鼓不起足够的勇气再探个究竟。不过有一点我是确定的：这扇门必须封牢。于是我搬来几大块「琢面」的石料——先前沿着东墙巡视时我曾留意到它们——压在了门上，这才作罢。
+足足有一分钟，我站在那里，浑身发颤——紧张地朝身前身后扫视；可那间大地窖坟墓般死寂，渐渐地，我便抖落了那股惊怖之感。心境稍定，我又好奇起来，想知道那活板门下面究竟通向何处；只是当时，我实在鼓不起足够的勇气再探个究竟。不过有一点我是确定的：这扇门必须封牢。于是我搬来几大块「琢面」的石料——先前沿着东墙巡视时我曾留意到它们——压在了门上，这才作罢。
 
 随后，我又把其余的地方最后细细查勘了一遍，便循原路穿过一间间地窖，回到楼梯口，终于重见天光——这桩令人难受的差事总算完毕，我心头涌起一股说不尽的如释重负之感。

@@ -6,9 +6,10 @@ In the Hall of the Face Folk-might sat on the dais at the right hand of the Alde
 But while they sat there Face-of-god went from man to man of the Guests, and made much of each, but especially of Wood-father and his sons and Bow-may, and they loved him, and praised him, and deemed him the best of hall-mates. Nor might the Sun-beam altogether refrain her from looking lovingly on him, and it could be seen of her that she deemed he was doing well, and like a wise leader and chieftain.
 
 ===Chinese===
+
 在面神之厅堂之上，民强坐于高台，居于长老右手，日光则在其左手。然铁面也已察觉新娘面色之变，知其缘故，为此既痛且怒、又复生惭：他又想到这个异乡女子所坐之处，正是新娘往日所坐之地，又想到自己素日待新娘之情，宛若亲生女儿一般；纵然如此，他仍强自克制，对民强与日光皆以礼相待、和颜悦色，这正是身为此宅之长、堡谷长老所当为。再者，日光之端庄明智、民强之丈夫气概（民强乃须眉之中最有大将之风者），亦令他颇为动容。
 
-然当他们坐于此时，面神却自一位客走到另一位客前，一一殷勤款待，尤以林父及其诸子、弓娘为甚；他们皆爱重他、称誉他，视之为厅上之最佳良伴。日光亦不能自已，每每含情凝望于他；众人可见她心中之意：深以他所为为是，视之如明智之领袖、运筹之首领。
+然当他们坐于此时，面神却自一位客走到另一位客前，一一殷勤款待，尤以林父及其诸子、弓娥为甚；他们皆爱重他、称誉他，视之为厅上之最佳良伴。日光亦不能自已，每每含情凝望于他；众人可见她心中之意：深以他所为为是，视之如明智之领袖、运筹之首领。
 
 ===Original===
 So wore away awhile, and men were fulfilled of meat and drink; so then the Alderman arose and spake, and said:
@@ -34,9 +35,10 @@ They all praised his bounty and thanked him for his goodwill: so he arose to go 
 "Kinsman, if thou hast anywhere a hauberk somewhat better than folk are wont to bear, such as thine own hand fashioneth, and a sword of the like stuff, I would have thee give them, the sword to my brother-in-arms Wood-wise here, and the war-coat to my sister Bow-may, who shooteth so well in the bow that none may shoot closer, and very few as close; and her shaft it was that delivered me when my skull was amongst the axes of the Dusky Men: else had I not been here."
 
 ===Chinese===
+
 众人皆称颂他的慷慨，谢他的好意：于是他起身欲往库房去，并吩咐几个从人同去搬取礼物。然他尚未行出三步，面神便赶前一步拦住他道：
 
-「族兄，你若何处有一件比寻常人所穿稍胜之锁子甲——便是你亲手所制那种——再加一柄同样质料之剑，便请你赐下：剑给我这位同袍兄弟林智，战袍则给我妹妹弓娘。她弓射得极准，无人能比她射得更密，能与之并驾者亦寥寥无几；当日我的头颅夹在黝暗人斧刃之间，正是她那一箭救了我的命：若非如此，我今日也不在此了。」
+「族亲，你若何处有一件比寻常人所穿稍胜之锁子甲——便是你亲手所制那种——再加一柄同样质料之剑，便请你赐下：剑给我这位同袍兄弟林智，战袍则给我妹妹弓娥。她弓射得极准，无人能比她射得更密，能与之并驾者亦寥寥无几；当日我的头颅夹在黝暗人斧刃之间，正是她那一箭救了我的命：若非如此，我今日也不在此了。」
 
 ===Original===
 Thereat Bow-may reddened and looked down, like a scholar who hath been overpraised for his learning and diligence; but the Alderman smiled on her and said:
@@ -44,7 +46,8 @@ Thereat Bow-may reddened and looked down, like a scholar who hath been overprais
 "I thank thee, son, that thou hast let me know what these our two friends may be fain of: and as for this damsel-at-arms, it is a little thing that thou askest for her, and we might have found her something more worthy of her goodliness; yet forsooth, since we are all bound for the place where shafts and staves shall be good cheap, a greater treasure might be of less avail to her."
 
 ===Chinese===
-弓娘闻言双颊泛红，垂下目光，恰似一个学童因勤学而被过度夸奖那般；长老却向她微笑道：
+
+弓娥闻言双颊泛红，垂下目光，恰似一个学童因勤学而被过度夸奖那般；长老却向她微笑道：
 
 「儿啊，多谢你让我知道这两位朋友所好。至于这位女战士，你所求之物于她不过是小事一桩；我们本可寻一件更配她之佳美的礼物相赠；然说实话，既然大家都要去那箭矢棍杖充盈易得之地，给她一件更大的宝贝，反倒未必有这般合用。」
 
@@ -80,11 +83,12 @@ But he said to her: "Fair damsel-at-arms, faithful is thy face, and the fashion 
 And Bow-may was exceeding glad, and scarce knew how to cease handling that marvel of ring-mail.
 
 ===Chinese===
-说罢他吻了她的手，便转向他人。他将一件亲手所制之环锁锁子甲赐予弓娘——此甲既为可靠之护身，又是一件妙绝之工艺品，其领圈以黄金宝石镶饰。
+
+说罢他吻了她的手，便转向他人。他将一件亲手所制之环锁锁子甲赐予弓娥——此甲既为可靠之护身，又是一件妙绝之工艺品，其领圈以黄金宝石镶饰。
 
 他又对她说道：「美丽的女战士，你的面容忠诚可信，你的仪态端庄佳美：如今你已成了我们最好的朋友之一，这点东西送你实在微薄；但我们诚心要为你的身躯挡住敌人之刀兵；所以请勿推辞，免得使我们伤心。」
 
-弓娘喜不自胜，爱不释手，几乎不知如何停下抚弄那件环锁宝甲。
+弓娥喜不自胜，爱不释手，几乎不知如何停下抚弄那件环锁宝甲。
 
 ===Original===
 Then to Wood-wise Iron-face gave a most goodly sword, the blade all marked with dark lines like the stream of an eddying river, the hilts of steel and gold marvellously wrought; and all the work of a smith who had dwelt in the house of his father's father, and was a great warrior.

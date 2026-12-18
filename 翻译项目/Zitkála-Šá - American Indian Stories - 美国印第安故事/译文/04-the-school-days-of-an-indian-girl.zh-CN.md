@@ -234,7 +234,7 @@ I grew bitter, and censured the woman for cruel neglect of our physical ills. I 
 The melancholy of those black days has left so long a shadow that it darkens the path of years that have since gone by. These sad memories rise above those of smoothly grinding school days. Perhaps my Indian nature is the moaning wind which stirs them now for their present record. But, however tempestuous this is within me, it comes out as the low voice of a curiously colored seashell, which is only for those ears that are bent with compassion to hear it.
 
 ===Chinese===
-谁要是没到场应自己的名字，又没有哪个伙伴替我们应成功了，她的铅笔便毫不留情地在我们每天的记录上打上黑记。哪怕旷课的人是被沉沉的头痛或痨病那痛苦咳嗽的拖延绊住了，也只来得及记上迟到一笔。这架「文明机器」一旦开始了一天的嗡嗡运转，想脱开铁一般的日程，几乎是不可能的事；而我天生宁可默默受苦，也不肯去哀告一双睁着却看不见我痛苦的耳朵，于是多少回，我都像一头害病的哑口牲口，拖着沉重的步子套着这一天的挽具跋涉。
+谁要是没到场应自己的名字，又没有哪个伙伴替我们应成功了，她的铅笔便毫不留情地在我们每天的记录上打上黑记。哪怕旷课的人是被沉沉的头痛或痨病那痛苦咳嗽的拖延绊住了，也只来得及记上迟到一笔。这架「文明机器」一旦开始了一天的嗡嗡运转，想脱开铁一般的日程，几乎是不可能的事；而我天生宁可默默受苦，也不肯去哀告那睁着眼睛却看不见我痛苦的人，于是多少回，我都像一头害病的哑口牲口，拖着沉重的步子套着这一天的挽具跋涉。
 
 我曾失去一位亲爱的同学。我记得清清楚楚，她从前总蔫蔫地走在我身旁，直到有一天早晨，她再也抬不起头离开枕头了。她弥留时我站在旁边哭泣，那个白脸女人坐在近旁，润着她干裂的嘴唇。床单的褶皱间，我看见摊开的白人的《圣经》书页。垂死的印第安女孩断断续续地念叨着基督耶稣，念叨着那个正给她肿胀的手脚冷敷的白脸人。
 
@@ -280,7 +280,7 @@ As soon as he went away, I asked Dawée about something else.
 “No, my baby sister, I cannot take you with me to the party tonight,” he replied. Though I was not far from fifteen, and I felt that before long I should enjoy all the privileges of my tall cousin, Dawée persisted in calling me his baby sister.
 
 ===Chinese===
-在这蓝绿二色搭成的巨大棚屋里，我骑着马，莽撞而渺小。
+在这蓝绿二色搭成的巨大棚屋里，我驾着车，莽撞而渺小。
 
 忽然，草窠里蹿出一只郊狼，迈着大摇大摆的小跑——这狡贼正朝山那边、山那边的村子去。我一时兴起，追了它老远，着实吓了它一大跳。等我掉头回村，那狼一屁股蹲下歇着，因为那是个炎热的夏日；我缓缓赶车回家时，还看见它尖尖的鼻子一直对着我，直到我消失在山顶的边线以下。
 
@@ -311,6 +311,8 @@ Now my wrath against the fates consumed my tears before they reached my eyes. I 
 母亲为我的不快忧心。她走到我身边，把家里仅有的印刷品递给我。那是一本印第安语《圣经》，是几年前一位传教士送她的。她想安慰我。「拿着，孩子，这是白人的书。读一点吧。」她说得无比虔诚。
 
 看在她的份上，我从她手里接了过来；可我这满腔怒火的心，更想把这本书烧掉——它帮不了我，对我母亲也全然是一场虚妄。我没有读，把它原封合着放在地板上，自己跪坐在旁边。编织的布条在一小盏油里燃着，昏黄的灯光噼噼啪啪地跳——在我拒绝《圣经》之后那场可怕的、无声的风暴里。
+
+此刻，我对命运的怒火还没等泪水涌上眼眶，就将它灼干了。我低着头，如石头般呆坐着。母亲往头和肩上披了一条披肩，步入了夜色之中。
 
 ===Original===
 After an uncertain solitude, I was suddenly aroused by a loud cry piercing the night. It was my mother’s voice wailing among the barren hills which held the bones of buried warriors. She called aloud for her brothers’ spirits to support her in her helpless misery. My fingers grew icy cold, as I realized that my unrestrained tears had betrayed my suffering to her, and she was grieving for me.

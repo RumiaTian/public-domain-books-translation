@@ -216,7 +216,7 @@ I remember well how we used to exchange our necklaces, beaded belts, and sometim
 
 上完这些把人拘住的课，我总是憋了一身的劲儿没处使，一到外面撒开腿乱跑，便觉畅快欢腾。不知多少个夏日午后，四五个玩伴同我一起漫山遍野地游荡。我们每人扛一根削尖的轻杆子，约四英尺长，用它撬出某些甜根来吃。碰上的好根吃尽了，我们就扛起杆子，拐进一片一片茎秆挺立的草丛，在它黄色花朵底下找一滴滴水晶似的树脂。我们把这天然的冰糖一滴一滴收起来，直到每人都能夸口攒下小鸟蛋大的一块。不久吃腻了那股木头似的味道，我们把树脂一丢，又回头去挖甜根。
 
-我清清楚楚记得，我们那时常怎样互换来串珠项链、缀珠腰带，有时甚至连鹿皮鞋也换。我们假装把这些当作礼物彼此相赠。我们最喜欢装扮成各自的母亲，说些从她们闲谈里听来的话，学她们各式各样的做派，连声调的抑扬也学。我们跪坐在草原的怀抱里，把涂了颜色的脸颊搁在掌心里，胳膊肘支在膝上，身子前俯——老妇人们最惯常的就是这副坐相。
+我清清楚楚记得，我们那时常怎样互换串珠项链、缀珠腰带，有时甚至连鹿皮鞋也换。我们假装把这些当作礼物彼此相赠。我们最喜欢装扮成各自的母亲，说些从她们闲谈里听来的话，学她们各式各样的做派，连声调的抑扬也学。我们跪坐在草原的怀抱里，把涂了颜色的脸颊搁在掌心里，胳膊肘支在膝上，身子前俯——老妇人们最惯常的就是这副坐相。
 
 ===Original===
 While one was telling of some heroic deed recently done by a near relative, the rest of us listened attentively, and exclaimed in undertones, “*Han! han!*” (yes! yes!) whenever the speaker paused for breath, or sometimes for our sympathy. As the discourse became more thrilling, according to our ideas, we raised our voices in these interjections. In these impersonations our parents were led to say only those things that were in common favor.
@@ -274,7 +274,7 @@ I felt so sorry for the man in his misfortune that I prayed to the Great Spirit 
 ===Chinese===
 一个夏日午后，母亲留我独自看家，她自己到对面姨妈家去了。
 
-我不大愿意独自留在帐篷里，因为我怕一个高个子、宽肩膀的疯男人，约莫四十岁，在山间四处游荡。维亚卡-纳普比纳（Wiyaka-Napbina，「戴羽项链的人」）并无恶意，他走进谁家棚屋，必是饿极了才去的。他光着身子，只在腰间围着半条红毯子。他一条黄褐色的胳膊上，常抱着一大道野向日葵，那是他漫无目的游荡时采的。他的黑发叫风吹得纠缠成毡，又叫连日的夏阳晒成干红色。他迈着大步，一只棕色的光脚笔直踏在另一只前面，瘦长的胳膊前后甩着。
+我不大愿意独自留在帐篷里，因为我怕一个高个子、宽肩膀的疯男人，约莫四十岁，在山间四处游荡。维亚卡-纳普比纳（Wiyaka-Napbina，「戴羽项链的人」）并无恶意，他走进谁家棚屋，必是饿极了才去的。他光着身子，只在腰间围着半条红毯子。他一条黄褐色的胳膊上，常抱着一大束野向日葵，那是他漫无目的游荡时采的。他的黑发叫风吹得纠缠成毡，又叫连日的夏阳晒成干红色。他迈着大步，一只棕色的光脚笔直踏在另一只前面，瘦长的胳膊前后甩着。
 
 他常常走着走着停下来，手搭在眼上遮光，朝身后远远张望。他认定有个恶灵一路纠缠着他的脚步。这是母亲有一次告诉我的，那时我正嗤笑这么个大个子傻子。有母亲在身边、维亚卡-纳普比纳越走越远的时候，我是勇敢的。
 
@@ -296,7 +296,7 @@ For a moment I did not dare to breathe or stir, for I thought that could be no o
 ===Chinese===
 就这样，那天下午母亲把我一个人留下时，我提心吊胆地坐在帐篷里。我把听到的关于维亚卡-纳普比纳的事在心里过了一遍，又竭力宽慰自己：他兴许会打附近经过，但不会来我们家，因为我们的院子一带没有小姑娘。
 
-正在这时，门外一只手掀起了入口的帆布门帘；一个男人的影子投进棚屋里，一只穿着大鹿皮鞋、走路拖沓的脚跨了进来。
+正在这时，门外一只手掀起了入口的帆布门帘；一个男人的影子投进棚屋里，一只穿着粗糙鹿皮鞋的大脚跨了进来。
 
 有一忽儿我不敢喘气也不敢动，因为我想，除了维亚卡-纳普比纳不会再有别人。可下一刻我便长出了一口气。来的是位老爷爷，他常给我讲伊克托米的传说。
 
@@ -360,7 +360,7 @@ Having once seen the suffering on the thin, pinched features of this dying woman
 
 「妈妈，妈妈，人家请我们赴宴，你干嘛还停下来烧这一小顿饭？」我问，话音里带着愠怒。
 
-「孩子，要学会等待。去赴庆典的路上，我们要到查纽（Chanyu）家停一停。他年老的妈妈病得很重，我想她会愿意尝尝这点野味的。」
+「孩子，要学会等待。去赴庆典的路上，我们要到查纽（Chanyu）家停一停。他年老的岳母病得很重，我想她会愿意尝尝这点野味的。」
 
 我曾见过这位垂死老妇人瘦削干瘪的面容上的苦楚，此刻一时羞愧起来，怪自己先前没有想到她。
 
@@ -416,7 +416,7 @@ There was a little stranger with a black-and-yellow-striped coat that used to co
 When mother had dried all the corn she wished, then she sliced great pumpkins into thin rings; and these she doubled and linked together into long chains. She hung them on a pole that stretched between two forked posts. The wind and sun soon thoroughly dried the chains of pumpkin. Then she packed them away in a case of thick and stiff buckskin.
 
 ===Chinese===
-我在屋子周围嬉耍时，常常猛地停住，怀着惧畏的敬畏，望着那不知名的火冒出的烟。只要那烟还看得见，除非跟母亲同去，我就不敢离棚屋太远。
+我在屋子周围嬉耍时，常常猛地停住，怀着惊惧的敬畏，望着那不知名的火冒出的烟。只要那烟还看得见，除非跟母亲同去，我就不敢离棚屋太远。
 
 母亲和姨妈在河滩洼地肥沃的田里收来好多好多玉米。她们在帐篷近旁的草地上铺开一大块帆布，把甜玉米摊在上面晾晒。留我看守玉米，别让什么东西糟蹋了。我拿玉米棒子做的娃娃在四周玩，给娃娃编上玉米须做的又软又细的头发，再从母亲的针线袋里翻出各色碎布，给它们披上一条条各不相同的毯子。
 
@@ -518,7 +518,7 @@ There was a solemn silence in our home that night. Before I went to bed I begged
 ===Chinese===
 母亲一言不发。传教士们默默等着；我的眼睛开始被泪水模糊了，虽然我拼命把眼泪往回咽。我的嘴角抽动起来，母亲看在眼里。
 
-「我现在还不能给你们答复，」她对她们说，「明天，我会让我儿子给你们回话。」
+「我现在还不能给你们答复，」她对他们说，「明天，我会让我儿子给你们回话。」
 
 说完这话，他们就走了。只剩下我和母亲，我的眼泪一下子决了堤，放声大哭，直摇头，不肯听她对我说的话。我如此不肯舍弃自己的心愿，以至不肯听母亲的话，这是平生头一遭。
 
@@ -796,7 +796,7 @@ I grew bitter, and censured the woman for cruel neglect of our physical ills. I 
 The melancholy of those black days has left so long a shadow that it darkens the path of years that have since gone by. These sad memories rise above those of smoothly grinding school days. Perhaps my Indian nature is the moaning wind which stirs them now for their present record. But, however tempestuous this is within me, it comes out as the low voice of a curiously colored seashell, which is only for those ears that are bent with compassion to hear it.
 
 ===Chinese===
-谁要是没到场应自己的名字，又没有哪个伙伴替我们应成功了，她的铅笔便毫不留情地在我们每天的记录上打上黑记。哪怕旷课的人是被沉沉的头痛或痨病那痛苦咳嗽的拖延绊住了，也只来得及记上迟到一笔。这架「文明机器」一旦开始了一天的嗡嗡运转，想脱开铁一般的日程，几乎是不可能的事；而我天生宁可默默受苦，也不肯去哀告一双睁着却看不见我痛苦的耳朵，于是多少回，我都像一头害病的哑口牲口，拖着沉重的步子套着这一天的挽具跋涉。
+谁要是没到场应自己的名字，又没有哪个伙伴替我们应成功了，她的铅笔便毫不留情地在我们每天的记录上打上黑记。哪怕旷课的人是被沉沉的头痛或痨病那痛苦咳嗽的拖延绊住了，也只来得及记上迟到一笔。这架「文明机器」一旦开始了一天的嗡嗡运转，想脱开铁一般的日程，几乎是不可能的事；而我天生宁可默默受苦，也不肯去哀告那睁着眼睛却看不见我痛苦的人，于是多少回，我都像一头害病的哑口牲口，拖着沉重的步子套着这一天的挽具跋涉。
 
 我曾失去一位亲爱的同学。我记得清清楚楚，她从前总蔫蔫地走在我身旁，直到有一天早晨，她再也抬不起头离开枕头了。她弥留时我站在旁边哭泣，那个白脸女人坐在近旁，润着她干裂的嘴唇。床单的褶皱间，我看见摊开的白人的《圣经》书页。垂死的印第安女孩断断续续地念叨着基督耶稣，念叨着那个正给她肿胀的手脚冷敷的白脸人。
 
@@ -842,7 +842,7 @@ As soon as he went away, I asked Dawée about something else.
 “No, my baby sister, I cannot take you with me to the party tonight,” he replied. Though I was not far from fifteen, and I felt that before long I should enjoy all the privileges of my tall cousin, Dawée persisted in calling me his baby sister.
 
 ===Chinese===
-在这蓝绿二色搭成的巨大棚屋里，我骑着马，莽撞而渺小。
+在这蓝绿二色搭成的巨大棚屋里，我驾着车，莽撞而渺小。
 
 忽然，草窠里蹿出一只郊狼，迈着大摇大摆的小跑——这狡贼正朝山那边、山那边的村子去。我一时兴起，追了它老远，着实吓了它一大跳。等我掉头回村，那狼一屁股蹲下歇着，因为那是个炎热的夏日；我缓缓赶车回家时，还看见它尖尖的鼻子一直对着我，直到我消失在山顶的边线以下。
 
@@ -873,6 +873,8 @@ Now my wrath against the fates consumed my tears before they reached my eyes. I 
 母亲为我的不快忧心。她走到我身边，把家里仅有的印刷品递给我。那是一本印第安语《圣经》，是几年前一位传教士送她的。她想安慰我。「拿着，孩子，这是白人的书。读一点吧。」她说得无比虔诚。
 
 看在她的份上，我从她手里接了过来；可我这满腔怒火的心，更想把这本书烧掉——它帮不了我，对我母亲也全然是一场虚妄。我没有读，把它原封合着放在地板上，自己跪坐在旁边。编织的布条在一小盏油里燃着，昏黄的灯光噼噼啪啪地跳——在我拒绝《圣经》之后那场可怕的、无声的风暴里。
+
+此刻，我对命运的怒火还没等泪水涌上眼眶，就将它灼干了。我低着头，如石头般呆坐着。母亲往头和肩上披了一条披肩，步入了夜色之中。
 
 ===Original===
 After an uncertain solitude, I was suddenly aroused by a loud cry piercing the night. It was my mother’s voice wailing among the barren hills which held the bones of buried warriors. She called aloud for her brothers’ spirits to support her in her helpless misery. My fingers grew icy cold, as I realized that my unrestrained tears had betrayed my suffering to her, and she was grieving for me.
@@ -1052,7 +1054,7 @@ All the morning I looked about me, recognizing old familiar sky lines of rugged 
 ===Chinese===
 一路尾随我归途的酷热和黏腻的煤烟，并没有明显地恢复我的元气。一小时又一小时，我凝望着从我身边迅速退去的原野。当我们驶出森林、进入平原，我注意到地平线渐渐开阔起来。那些高楼大厦——塔顶俯瞰着茂密的林地、巨大的楼群聚成大城市——连同小树林一起渐渐缩小，最后只剩下小小的木屋，安卧在茫茫大草原的怀抱里。云影在久已干黄的草浪上飘移游荡，让我心头一振，宛如故人重逢。
 
-在一座小站——只有一栋木板房、四周围着摇摇晃晃的木栈道——我下了这趟铁马，离母亲和弟弟达维（Dawée）还有整整三十英里。一阵灼热的大风像打定了主意要掀掉我的帽子，把我送回往昔光着脑袋满山漫游的日子。等我那趟火车喷着气驶远之后，我孤零零地站在站台上，四周一片深深的岑寂。远处，平缓起伏的大地蓦地隆起成一座座光秃的山丘。山脚下，一条宽阔的灰白道路绕着群山蜿蜒，一直通到车站旁。我就坐着一辆轻便马车，行在这些山丘之间，赶车的是个可靠的马车夫，他那蓬乱的亚麻色头发乱蓬蓬地垂在耳朵和晒成红褐色的、皮革般的脖颈周围。不知是事故还是蛀蚀，他那长长的门牙已缺了一颗。
+在一座小站——只有一栋木板房、四周围着摇摇晃晃的木栈道——我下了这趟铁马，离母亲和哥哥达维（Dawée）还有整整三十英里。一阵灼热的大风像打定了主意要掀掉我的帽子，把我送回往昔光着脑袋满山漫游的日子。等我那趟火车喷着气驶远之后，我孤零零地站在站台上，四周一片深深的岑寂。远处，平缓起伏的大地蓦地隆起成一座座光秃的山丘。山脚下，一条宽阔的灰白道路绕着群山蜿蜒，一直通到车站旁。我就坐着一辆轻便马车，行在这些山丘之间，赶车的是个可靠的马车夫，他那蓬乱的亚麻色头发乱蓬蓬地垂在耳朵和晒成红褐色的、皮革般的脖颈周围。不知是事故还是蛀蚀，他那长长的门牙已缺了一颗。
 
 虽然我管他叫白脸人（paleface），他的脸颊却是砖一样的红色。他一双湿润的蓝眼睛昏花而布满血丝，不时不由自主地抽动。多年来，他就这样穿过草丛与积雪，从这个孤零零的车站赶车到印第安村子。他那些饱经风霜的衣服，穿在他扭曲的双肩上很不合身。他佝偻着身子，突出的下巴上翘着一撮干枯的亚麻色胡须，一点一点，同他那匹忠实牲口的脑袋一样单调。
 
@@ -1100,9 +1102,9 @@ I found no words with which to answer satisfactorily. I found no reason with whi
 
 「母亲，您的房子为什么不抹上灰泥？您就不想住得舒服些、遮蔽得好些吗？」我问道——她家中这些明显的不便，似乎显出她对这一切并不上心。
 
-「你忘了，孩子，我已经老了，再也不做穿珠的活计了。你弟弟达维也丢了差事，我们如今连买一口吃食的钱都没有。」她回答说。
+「你忘了，孩子，我已经老了，再也不做穿珠的活计了。你哥哥达维也丢了差事，我们如今连买一口吃食的钱都没有。」她回答说。
 
-我最后一次得到消息时，达维还是我们保留地上的政府文书。听母亲说起他失了业，我很是吃惊。见我一脸困惑，她接着说：「达维！哦，他没告诉过你吗？华盛顿的大父亲（Great Father）派来了一个白人儿子，把你弟弟手里的笔夺走了。打那以后，达维在东部学校受的那点教育就一直没用武之地。」
+我最后一次得到消息时，达维还是我们保留地上的政府文书。听母亲说起他失了业，我很是吃惊。见我一脸困惑，她接着说：「达维！哦，他没告诉过你吗？华盛顿的大父亲（Great Father）派来了一个白人儿子，把你哥哥手里的笔夺走了。打那以后，达维在东部学校受的那点教育就一直没用武之地。」
 
 我找不出一句妥帖的话来回答，也找不出一个道理来平息我心中烧起的怒火。
 
@@ -1224,7 +1226,7 @@ At length retracing the uncertain footpath scaling the precipitous embankment, I
 Their quaint round faces of varied hue convince the heart which leaps with glad surprise that they, too, are living symbols of omnipotent thought. With a child’s eager eye I drink in the myriad star shapes wrought in luxuriant color upon the green. Beautiful is the spiritual essence they embody.
 
 ===Chinese===
-当性灵涨满我的胸膛，我爱在青山间从容漫游；有时，我坐在低语的密苏里河岸边，惊叹头顶那一片浩大的蓝。我半阖着眼，望巨大的云影在对岸高崖上无声嬉戏，河水之歌甜柔的旋律汩汩流进我的耳朵。交握的双手搁在膝上，一时忘了它们。我的心和我小小的伏在大地上，像一粒悸动的沙。漂移的云、琤琮的水，连同宜人夏日的温暖，都在雄辩地诉说着环绕我们的那慈爱的奥秘。坐在洒满阳光的河岸上闲坐的这一晌，我也长了些个头，虽说我的长势不如身后高崖边缘那一圈青草来得显明。
+当性灵涨满我的胸膛，我爱在青山间从容漫游；有时，我坐在低语的密苏里河岸边，惊叹头顶那一片浩大的蓝。我半阖着眼，望巨大的云影在对岸高崖上无声嬉戏，河水之歌甜柔的旋律汩汩流进我的耳朵。交握的双手搁在膝上，一时忘了它们。我的心和我小小的伏在大地上，像一粒悸动的沙。漂移的云、琤琮的水，连同宜人夏日的温暖，都在雄辩地诉说着环绕我们的那慈爱的奥秘。在洒满阳光的河岸上闲坐的这一晌，我也长了些个头，虽说我的长势不如身后高崖边缘那一圈青草来得显明。
 
 终于，我循着那条攀上陡坡的说不准的小径折返回去，寻那长着野草原之花的平地。它们，这些可爱的小小人儿，用芬芳的气息安抚我的灵魂。
 
@@ -1350,7 +1352,7 @@ I smiled while my eyes were still fixed upon the bright fire, but I said nothing
 
 「嚯！」我窘得直拽身上的毯子。「还早着呢！」这时母亲把烟斗隔火递给父亲，也说起我该怎么怎么样来。
 
-「儿子，要永远勤快。别嫌狩猎路远。先学会挣下大笔的野牛肉和许多鹿皮，再往家里领媳妇。」过了一会儿，父亲把烟斗递还给祖母，轮到他来劝勉了。
+「儿子，要永远勤快。别嫌狩猎路远。先学会备下丰足的野牛肉和许多鹿皮，再往家里领媳妇。」过了一会儿，父亲把烟斗递还给祖母，轮到他来劝勉了。
 
 ===Original===
 “Ho, my son, I have been counting in my heart the bravest warriors of our people. There is not one of them who won his title in his sixteenth winter. My son, it is a great thing for some brave of sixteen winters to do.”
@@ -1410,7 +1412,7 @@ Useless was my attempt to change the faith in the medicine-man to that abstract 
 ===Chinese===
 席子上躺着父亲，满脸沟壑，一头灰发。他的眼睛和两颊深深陷进头颅里。蜡黄的皮肤薄薄地贴在瘦削的鼻子和高高的颧骨上。我俯下身，握住他滚烫的手。「嗯哪，阿特（Ate，父亲）？」我向他问安。他惺忪的眼里闪过一道光，干裂的嘴唇张开了。「我的儿子！」他用微弱的声音喃喃道。随即那阵喜悦和认出亲人的波光又退了下去。他闭上眼睛，手从我摊开的掌心滑落，掉在地上。
 
-环顾四周，我看见一个低着头坐在那里的老妇人。同她握手时，我才认出是我母亲。我在父亲和母亲中间坐下，像从前那样，却觉得不到家。老祖母从前坐的地方，如今空着。我同母亲一起垂着头。我们俩一样地喉咙哽咽，泪如泉涌；可在心灵上，我们各自的观念和信仰却把我们隔得远远的。我悲伤的是这尚未得救的灵魂；我想，母亲哭的是眼见一个勇士的身子叫病痛拖垮了。
+环顾四周，我看见一个低着头坐在那里的老妇人。同她握手时，我才认出是我母亲。我在父亲和母亲中间坐下，像从前那样，却再也没有在家的感觉。老祖母从前坐的地方，如今空着。我同母亲一起垂着头。我们俩一样地喉咙哽咽，泪如泉涌；可在心灵上，我们各自的观念和信仰却把我们隔得远远的。我悲伤的是这尚未得救的灵魂；我想，母亲哭的是眼见一个勇士的身子叫病痛拖垮了。
 
 我想把他对巫医的信仰，换成那位名叫上帝的玄虚之力，全是徒劳。后来有一天，我义愤填膺，怒火中烧——那巫医竟这样网罗我父亲的灵魂！等他又来念诵他的圣歌时，我朝门口一指，喝他走！那人的眼睛狠狠瞪了我一瞬，慢慢拢起袍子，背过病人，跨出了我们的棚屋。「哈，哈，哈！我的儿子，没有巫医我活不成啊！」圣人走后，我听见父亲这样喊。
 
@@ -1480,7 +1482,7 @@ My father had not risen from his bed since the day the medicine-man led the peop
 “Ha, ha, ha! my son,” my father groaned upon the first snowfall. “My son, our food is gone. There is no one to bring me meat! My son, your soft heart has unfitted you for everything!” Then covering his face with the buffalo-robe, he said no more. Now while I stood out in that cold winter morning, I was starving. For two days I had not seen any food. But my own cold and hunger did not harass my soul as did the whining cry of the sick old man.
 
 ===Chinese===
-在父亲床边守了长长一夜，我走出来看看早晨。黄色的太阳悬在积雪的大地和万里无云的蓝天之间，不偏不倚。新的一天，光是冷的。冬天的强呼吸给雪面结了壳，给河流湖泊罩上了水晶的甲。我站在帐篷前，想着把我们和族人隔开的大草原，又想着是否那高高的天空，也同样隔开了心软的神之子与我们——这时，北方来的寒风穿过了我的头发和头骨。我久未打理的头发已经长长，披到了脖子上。
+在父亲床边守了长长一夜，我走出来看看早晨。黄色的太阳悬在积雪的大地和万里无云的蓝天之间，不偏不倚。新的一天，光是冷的。冬日强劲的呼吸给雪面结了壳，给河流湖泊罩上了水晶的甲。我站在帐篷前，想着把我们和族人隔开的大草原，又想着是否那高高的天空，也同样隔开了心软的神之子与我们——这时，北方来的寒风穿过了我的头发和头骨。我久未打理的头发已经长长，披到了脖子上。
 
 自从巫医领走人们那天起，父亲就没有起过床。虽然我给他读《圣经》，跪在他身旁祈祷，父亲却不肯听。可我相信，我的祷告在天上并非无人听见。
 
@@ -1634,7 +1636,7 @@ The voice of the old woman broke. Swaying her stooped shoulders to and fro as sh
 
 「我的两边太阳穴突突地跳，像一对心脏！
 
-「我正听着，一个传令人从我父亲的帐篷前经过。他骑着马，随着小马的步子一颠一颠，大声宣告这些话（听！我如今还听得见！）：『嚯-波！（Ho-po!）全体听着。一件可怕的事做下了。两个朋友——唉，心里的兄弟——吵翻了。如今一个埋在山上，另一个坐在自己屋里，成了人人惧怕的杀人者。』我们首领说：『杀我们族人的，犯的是仇敌之罪。既是仇敌，就必须受审。让死者的父亲挑选用刑或取命的法子。他受了青一块紫一块的痛楚，唯独他能掂量，多大的惩罚才报得了他的冤仇。』就这么定了。
+「我正听着，一个传令人从我父亲的帐篷前经过。他骑着马，随着小马的步子一颠一颠，大声宣告这些话（听！我如今还听得见！）：『嚯-波！（Ho-po!）全体听着。一件可怕的事做下了。两个朋友——唉，心里的兄弟——吵翻了。如今一个埋在山上，另一个坐在自己屋里，成了人人惧怕的杀人者。』我们首领说：『杀我们族人的，犯的是仇敌之罪。既是仇敌，就必须受审。让死者的父亲挑选用刑或取命的法子。他受了锥心刺骨的痛楚，唯独他能掂量，多大的惩罚才报得了他的冤仇。』就这么定了。
 
 ===Original===
 “ ‘Come, everyone, to witness the judgment of a father upon him who was once his son’s best friend. A wild pony is now lassoed. The man-killer must mount and ride the ranting beast. Stand you all in two parallel lines from the centre teepee of the bereaved family to the wigwam opposite in the great outer ring. Between you, in the wide space, is the given trialway. From the outer circle the rider must mount and guide his pony toward the centre teepee. If, having gone the entire distance, the man-killer gains the centre teepee still sitting on the pony’s back, his life is spared and pardon given. But should he fall, then he himself has chosen death.’
@@ -1696,7 +1698,7 @@ The woman ceased her talking. But only the deep breathing of the girl broke the 
 ===Chinese===
 「孙儿，我心里那些神圣的学问，我几乎从不曾向人吐露。今晚我得说给你一样。你肯定已经到了能懂的年纪。
 
-「我们那位睿智的巫医（medicine man）说，我让奥希耶萨紧跟着它的主人去，是做对了。沿魂路走的旅途上，说不定你祖父会走乏，心里盼着他的小马。那牲口已经上了灵路的羁绊，会被这微妙的念头牵动。主人同牲口，就这样一同走进下一个营地。」
+「我们那位睿智的巫医（medicine man）说，我让奥希耶萨紧跟着它的主人去，是做对了。沿魂路走的旅途上，说不定你祖父会走乏，心里盼着他的小马。那牲口早已踏上了灵路，会被这微妙的念头牵动。主人同牲口，就这样一同走进下一个营地。」
 
 老妇人不再说话了。四下只听得见姑娘深深的呼吸，因为夜风这时已自己哄着自己睡着了。
 
@@ -1914,7 +1916,7 @@ In bitterness of spirit she hears the warriors' murmuring words. With set teeth 
 
 妇人们个个沉默，迈着大步来回奔忙，把大包大包的行李捆上马背。趁着夜色掩护，出征队伍必须赶紧回程。有个女子在藏身之处一动不动地坐着，垂着头。她在为爱人悲伤。
 
-她怀着满腔苦楚，听着勇士们低低的议论。她咬紧牙关，打定主意要从那可恨的敌人手里骗回他们的俘虏。这当儿，低低的暗号一声声传来，出征队伍悄悄开拔了，谁也没有察觉图西不在。小马蹄的轻响越来越远、越来越弱。空谷渐渐的寂静，在年轻女子的耳中嗡嗡作响。她警惕着近处的任何脚步声，屏息聆听。右手按在腰间的长刀上。啊，不错，她知道自己的小马藏在哪里，只是眼下还用不着它。确信近处没有危险之后，她从藏身之处悄然潜出。她迈着豹子般的步子和速度，攀上低谷之外的高岭，从那里窥望敌人的营火。
+她怀着满腔苦楚，听着勇士们低低的议论。她咬紧牙关，打定主意要从那可恨的敌人手里骗回他们的俘虏。这当儿，低低的暗号一声声传来，出征队伍悄悄开拔了，谁也没有察觉图西不在。小马蹄的轻响越来越远、越来越弱。空谷渐渐沉降的寂静，在年轻女子的耳中嗡嗡作响。她警惕着近处的任何脚步声，屏息聆听。右手按在腰间的长刀上。啊，不错，她知道自己的小马藏在哪里，只是眼下还用不着它。确信近处没有危险之后，她从藏身之处悄然潜出。她迈着豹子般的步子和速度，攀上低谷之外的高岭，从那里窥望敌人的营火。
 
 ===Original===
 Rooted to the barren bluff the slender woman's figure stands on the pinnacle of night, outlined against a starry sky. The cool night breeze wafts to her burning ear snatches of song and drum. With desperate hate she bites her teeth.
@@ -1956,7 +1958,7 @@ Silent among the noisy mob, a tall woman, leaning both elbows on the round willo
 The silent young woman looks toward the bound captive. She sees a warrior, scarce older than the captive, flourishing a tomahawk in the Dakota's face. A burning rage darts forth from her eyes and brands him for a victim of revenge. Her heart mutters within her breast, "Come, I wish to meet you, vile foe, who captured my lover and tortures him now with a living death."
 
 ===Chinese===
-喧嚣的人群里，一个高挑的女子默默无言，双肘支在环形的柳条围栏上，向灯火通明的舞场里凝望。舞动的中央火堆照得她俊美的脸庞发亮，把她黑眸里的夜色衬得更深。火光在她的缀珠裙上碎成万点光斑。两旁涌动的人群推推搡搡，她浑然不觉，只狠狠瞪着场内那些可恨的、讥笑不休的男人。忽然她转过头去。窃笑着姑娘们附在她耳边低语：
+喧嚣的人群里，一个高挑的女子默默无言，双肘支在环形的柳条围栏上，向灯火通明的舞场里凝望。舞动的中央火堆照得她俊美的脸庞发亮，把她黑眸里的夜色衬得更深。火光在她的缀珠裙上碎成万点光斑。两旁涌动的人群推推搡搡，她浑然不觉，只狠狠瞪着场内那些可恨的、讥笑不休的男人。忽然她转过头去。窃笑的姑娘们附在她耳边低语：
 
 「看！看！瞧见他了吧，正冲着俘虏的脸冷笑呢。就是他扑向那年轻人，揪着长头发把人拖到那根柱子上的。瞧！他多俊！舞跳得多潇洒！」
 
@@ -2156,7 +2158,7 @@ Like a sudden flurry of wind, tossing loose ends of things, they broke into her 
 Blue-Star Woman became intensely interested.
 
 ===Chinese===
-他们剪得短短的头发，衬着身上褪色的平民间衣服，透着蓝黑色。他们脚上白人的鞋生了锈斑，也不擦。在这老印第安妇人那不合常规的眼睛看来，他们的赛璐珞硬领，倒像文明发亮的标记。蓝星女人从大地母亲的膝上抬起头来，身子没起。「欣努，欣努！」她毫不掩饰自己的惊讶，脱口而出。「请问，这两位想做白人的是谁呀？」她问道。
+他们剪得短短的头发，衬着身上褪色的平民衣服，透着蓝黑色。他们脚上白人的鞋生了锈斑，也不擦。在这老印第安妇人那不合常规的眼睛看来，他们的赛璐珞硬领，倒像文明发亮的标记。蓝星女人从大地母亲的膝上抬起头来，身子没起。「欣努，欣努！」她毫不掩饰自己的惊讶，脱口而出。「请问，这两位想做白人的是谁呀？」她问道。
 
 两个印第安男人异口同声，攀着一份硬认上的亲戚关系同她招呼：「姨妈，我同你握手。」蓝星女人又自语道：「哦，真是！这些快要变成白人的人，倒会说我的母语，还按我们的老规矩握手。」她哪里猜得到实情——这两人不过是些受骗的凡人，骗着别人，更骗着他们自己。他们哈哈大笑，找着话说，轮流攥住她枯瘦的手。
 
@@ -2308,7 +2310,7 @@ A terrific struggle was waged within his being. He fought as he never fought bef
 
 警察抓住小马的笼头，把这匹不情愿的小牲口拨转了头。他们牵着它往回走，老酋长坐在鞍上，没有反抗。高飞被带到主管面前，主管指控他纵火焚烧政府建筑，判他有罪。就这样，高飞酋长被投进了监狱。他这一生已经受过许多苦。他是美国一个发不出声音的人。如今到了老年，又被扔进牢里。这一切的屈辱，加上他全然无力捍卫自己和族人的天赋人权，沉沉压在他的精神上。
 
-阴暗牢房里的浊气，熏得这个爱着旷野的人直犯恶心。他疲惫地坐到破褥子上，褥子铺在粗木板地上。他把袍子往高大的身架上拢紧，半遮着脸，双手拢在褶子里。这个灰发囚徒坐在深深的昏暗里，好几个钟头一动不动，不知道白天什么时候完了，黑夜什么时候开始。他坐在那里，埋在自己的绝望里。眼睛闭着，却睡不着。锡盘里的面包和水放在身边地上，一口没动。他不饿。胆大的老鼠溜上地板，在铁窗栅栏漏进来的微弱星光里乱窜。它们吱吱叫着，互相撺掇着比赛跑过他那双鹿皮鞋，可老酋长既没看见，也没听见。
+阴暗牢房里的浊气，熏得这个爱着旷野的人直犯恶心。他疲惫地坐到破褥子上，褥子铺在粗木板地上。他把袍子往高大的身架上拢紧，半遮着脸，双手拢在褶子里。这个灰发囚徒坐在深深的昏暗里，好几个钟头一动不动，不知道白天什么时候完了，黑夜什么时候开始。他坐在那里，埋在自己的绝望里。眼睛闭着，却睡不着。锡器里的面包和水放在身边地上，一口没动。他不饿。胆大的老鼠溜上地板，在铁窗栅栏漏进来的微弱星光里乱窜。它们吱吱叫着，互相撺掇着比赛跑过他那双鹿皮鞋，可老酋长既没看见，也没听见。
 
 一场剧烈的争斗在他的生命里进行。他从未这样搏斗过。他死死咬住得救的那一天的希望不放——那希望已老得白了头。他蔑视压向他的一切厄运，拒绝交出对好人的信心。
 

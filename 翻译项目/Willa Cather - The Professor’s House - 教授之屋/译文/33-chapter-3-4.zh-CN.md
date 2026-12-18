@@ -112,9 +112,8 @@ Late in the afternoon the heaviness of the air in the room drove him to the wind
 The rainstorm was over in half an hour, but a heavy blow had set in for the night. The wind would be a protection, he thought. Even Augusta would hardly come plodding up the stairs tonight It seemed strange to be dreading Augusta, but just now he did dread her. He believed he was safe, for tonight. Though it was only five o’clock, the sky was black, and the room was dusky and chilly. He lit the stove and lay down on the couch. The fire made a flickering pattern of light on the wall. He lay watching it, vacantly; without meaning to, he fell asleep. For a long while he slept deeply and peacefully. Then the wind, increasing in violence, disturbed him. He began to be aware of noises—things banging and slamming about. He turned over on his back and slept deeper still.
 
 ===Chinese===
-暴雨半个钟头就过了，可一夜的大风却刮了起来。这样的风会是一道屏障，他想。今夜就连奥古斯塔也多半不会拖着步子爬上楼来了。怕起奥古斯塔来，似乎很奇怪，可此刻他确确实实怕她来。他相信自己今夜是安全的。虽才五点钟，天已漆黑，屋里又暗又冷。他生了炉子，在沙发上躺下。炉火在墙上投下明明灭灭的光影。他茫然地躺着看那光影；不知不觉便睡着了。有很长一段时间，他睡得又沉又安稳。后来风势愈猛，惊动了他。他开始觉察到种种声响——是什么东西乒乒乓乓地乱响。他翻了个身，仰面朝天，睡得更沉了。
 
----
+暴雨半个钟头就过了，可一夜的大风却刮了起来。这样的风会是一道屏障，他想。今夜就连奥古斯塔也多半不会拖着步子爬上楼来了。怕起奥古斯塔来，似乎很奇怪，可此刻他确确实实怕她来。他相信自己今夜是安全的。虽才五点钟，天已漆黑，屋里又暗又冷。他生了炉子，在沙发上躺下。炉火在墙上投下明明灭灭的光影。他茫然地躺着看那光影；不知不觉便睡着了。有很长一段时间，他睡得又沉又安稳。后来风势愈猛，惊动了他。他开始觉察到种种声响——是什么东西乒乒乓乓地乱响。他翻了个身，仰面朝天，睡得更沉了。
 
 ===Original===
 When St. Peter at last awoke, the room was pitch-black and full of gas. He was cold and numb, felt sick and rather dazed. The long-anticipated coincidence had happened, he realized. The storm had blown the stove out and the window shut. The thing to do was to get up and open the window. But suppose he did not get up—? How far was a man required to exert himself against accident? How would such a case be decided under English law? He hadn’t lifted his hand against himself—was he required to lift it for himself?

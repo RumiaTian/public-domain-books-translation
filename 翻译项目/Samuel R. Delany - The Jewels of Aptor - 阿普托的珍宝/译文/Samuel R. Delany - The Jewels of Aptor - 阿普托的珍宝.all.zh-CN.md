@@ -76,7 +76,7 @@ She turned away, looked toward the water, and hunched her shoulders a little. �
 
 “那是几年前的情形了，离这儿几百英里。”
 
-“可它到底发生过；你们用窄波束窥探他们，影像一传到显像屏上，你们就把它录成了影片，还有——可你为什么偏偏放给我看？”
+“可它到底发生过；你们用窄波束窥探他们，影像一传到幻象屏（vision screen）上，你们就把它录成了影片，还有——可你为什么偏偏放给我看？”
 
 “我们一直在教你的是什么？”
 
@@ -159,7 +159,7 @@ She looked at him and wondered how he had gotten from one to the other. But he w
 
 “那谁还费劲去记它？”她咧嘴一笑。她是存心惹恼他，可他并没有看她，已经说起了别的。
 
-“还有那位画家，”他正说着，“他是切利尼的朋友，你记得的，在佛罗伦萨（Florence）。他当时在画一幅《拉·乔孔达》（*La Gioconda*）。说起来，他是从那幅那时便已开始剥落的《最后的晚餐》（*The Last Supper*）——被钉上橡木十字架的那个人画的——里匀出时间来画她的。他在她脸上添了一抹微笑，几个世纪以来，人们一直问：‘她笑得这么奇异，缘由是什么？’是的，缘由，你明白吗？只管看看四周。”
+“还有那位画家，”他正说着，“他是切利尼的朋友，你记得的，在佛罗伦萨（Florence）。他当时在画一幅《拉·乔孔达》（*La Gioconda*）。说起来，他是从那幅描摹被钉上橡木十字架之人的、那时便已开始剥落的《最后的晚餐》（*The Last Supper*）里匀出时间来画她的。他在她脸上添了一抹微笑，几个世纪以来，人们一直问：‘她笑得这么奇异，缘由是什么？’是的，缘由，你明白吗？只管看看四周。”
 
 ===Original===
 “What about the Great Fire?” she asked. “When they dropped flames from the skies and the harbors boiled, that was reasonless. That was like what they did to that boy.”
@@ -741,7 +741,7 @@ Jordde looked at all three.
 
 “有人叫我厄尔森。”
 
-“那正是我从前就知道你的名字！你以为我还肯跟你同船？白纸黑字把你写进去、送到这码头每一位船长和大副手里的，正是我本人！这三个月你一个铺位也捞不着，就是三百年没人要你，都不嫌快。”
+“那正是我从前就知道你的名字！你以为我还肯跟你同船？白纸黑字把你写进去、送到这码头每一位船长和大副手里的，正是我本人！这三个月你一个铺位也捞不着，就是三百年没人要你，都嫌太早。”
 
 ===Original===
 Jordde turned to the captain now. “He’s a troublemaker, sir, a fight-starter. Though he’s as wild as waves and with the strength of mizzen spars, spirit in a man is one thing, and a fight or two the same; but good sailor though he be, I’ve sworn not to have him on ship with me, sir. He’s nearly murdered half a dozen men and probably has murdered half a dozen more. No mate who knows the men of this harbor will take him on.”
@@ -750,9 +750,9 @@ Urson was silent a moment. “I have.”
 “Had you told me that,” said the Priestess, “I would have chosen you first. I have need of you also. Captain, you must take him. If he is a good sailor, then we cannot spare him. I will channel what special talents he may have. Geo, since you said the spell, and are his friend, I charge you with his control. Also, I wish to talk with you, poet, student of rituals. Come, you all may stay on board ship tonight.”
 
 ===Chinese===
-约德转向船长。“他是个祸头子，先生，是个惹是生非的。虽说他野得像海浪，有中桅桁般的力气——人有点血性是一回事，打一两场架也是一回事；可哪怕他是个好水手，我也发过誓，绝不跟他同船，先生。他差点弄死过五六个人，多半还真弄死过另外五六个。认得这港湾里水手的大副，没有一个肯收他。”
+约德转向船长。“他是个祸头子，先生，是个惹是生非的。虽说他野得像海浪，有后桅桁般的力气——人有点血性是一回事，打一两场架也是一回事；可哪怕他是个好水手，我也发过誓，绝不跟他同船，先生。他差点弄死过五六个人，多半还真弄死过另外五六个。认得这港湾里水手的大副，没有一个肯收他。”
 
-阿戈的女祭司笑了。“船长，收下他。”接着她看向吉奥。“安抚怒熊的咒词已经当着他的面念过了。现在，吉奥，我们倒要看看你的诗有多好，看看咒灵不灵。”最后她转向厄尔森。“你杀过人吗。”
+阿戈的女祭司笑了。“船长，收下他。”接着她看向吉奥。“安抚怒熊的咒词已经当着他的面念过了。现在，吉奥，我们倒要看看你的诗有多好，看看咒灵不灵。”最后她转向厄尔森。“你杀过人吗？”
 
 厄尔森沉默了片刻。“杀过。”
 
@@ -894,7 +894,7 @@ What﻿ ﻿… man﻿ ﻿… you﻿ ﻿… kill﻿ ﻿… came the sound
 “七海六洲之上，到底是哪个对你下这样的毒手，孩子？”厄尔森追问道。
 蛇摇了摇头。
 “行了，说出来吧，蛇。”他劝道。“总不能对朋友瞒着这样的秘密，又指望他们把你从天知道什么东西里救出去。到底是谁把你的嗓子割没的？”
-什么……人……你们……杀……那声音传来。
+什么……人……你……杀……那声音传来。
 
 ===Original===
 Urson stopped, and then he laughed. “All right,” he said. “I see.” His voice rose once more. “But if you can hear thoughts, you know the man already. And you know the reason. And this is what we’d find out of you, and only for help and friendship’s sake.”
@@ -905,7 +905,7 @@ Sleep, said Snake. You﻿ ﻿… sleep﻿ ﻿… now.
 
 ===Chinese===
 厄尔森一愣，随即笑了。“好吧，”他说，“我明白了。”他的嗓门又提了起来。“可你要是听得见人的想法，那你早知道那人是谁了。你也知道缘故。这本该是我们要从你嘴里问出来的话——只看在相助和交情的份上，仅此而已。”
-你们……认识……那……人，蛇说。
+你……认识……那……人，蛇说。
 吉奥和厄尔森交换了一个大惑不解的皱眉。
 睡觉，蛇说。你们……现在……睡。
 “也许我们真该试试，”吉奥说，“看看究竟是怎么回事。”他走到自己的铺位钻了进去。厄尔森跟着爬上顶铺，两条腿晃晃悠悠搭在木支架上。“今晚要等瞌睡找上我，还早得很呢。”他说，“你懂那些仪式，也懂魔法。异人（the Strange Ones）不也算某种魔法么？”
@@ -937,7 +937,7 @@ Snake, from the middle bunk, shook his head. Urson stretched out on his back, bu
 “你知道那些不过是些传言。”吉奥说。
 “从前蓝酒馆（Blue Tavern）门口就坐过一个长两个脑袋的，成天在那儿抽陀螺。不过那是个傻子。倒是那些坐着轮车满城转悠、耍把戏的侏儒和无腿人，他们机灵得很。只是古怪，而且多半不声不响。”
 “你这蠢货，”吉奥责备道，“你自己没准也是一个。你见过几个男人，是靠寻常路数长到你这个块头和力气的？”
-“你是个疯牛皮匠。”厄尔森说。接着他把眉毛拧成一团想了想，末了耸了耸肩。“反正不管怎么说，能听见人心里想法的这种，我可从没听说过。走在大街上叫人这么听着，我心里可不踏实。”他低头看着自己两腿之间的蛇。“你们个个都会这一手？”
+“你是个胡说八道的疯子。”厄尔森说。接着他把眉毛拧成一团想了想，末了耸了耸肩。“反正不管怎么说，能听见人心里想法的这种，我可从没听说过。走在大街上叫人这么听着，我心里可不踏实。”他低头看着自己两腿之间的蛇。“你们个个都会这一手？”
 蛇从中铺摇了摇头。厄尔森仰面躺平，可突然又越过铺沿朝吉奥那边望去。“喂，吉奥，她带着的那些小玩意儿是怎么回事。你知道它们是什么东西吗？”
 
 ===Original===
@@ -1573,7 +1573,7 @@ Snake didn’t move.
 *But Argo did not hear, for she turned away and walked from the rail, back to her cabin.*
 
 ===Chinese===
-*“你是阿普托的，还是莱普塔的？”阿戈那幽灵似的身影又用那变得稀薄的声音说道，“你效忠的是阿戈，还是哈马（Hama）？我已经跟到了这里。再往前跟之前，你们必须告诉我。”*
+*“你们是阿普托的，还是莱普塔的？”阿戈那幽灵似的身影又用那变得稀薄的声音说道，“你们效忠的是阿戈，还是哈马（Hama）？我已经跟到了这里。再往前跟之前，你们必须告诉我。”*
 
 *有一阵打旋的声响，像是风在努力说话：“海啊……海啊……海啊……”*
 
@@ -1921,8 +1921,8 @@ His hand came to one bead, moved on, and came to another! He looked down. Both t
 ===Chinese===
 此刻吉奥只望得见栏杆边的阿戈和约德。两人在扭打。厄尔森和蛇在水里，就在他近旁。他看到的最后一幕，是约德猛地从阿戈颈间夺下一件什么东西，扬手掷进了大海。女祭司的双手扑向那颗飞出去的珍宝，追着它的弧线，朝水面尖声惊叫。
 随后，有手搭上了他的身体。吉奥在水中转过身，蛇从他身旁消失了，厄尔森突然叫出声来。那些手把他往下拽。
-一侧身子底下是粗粝的沙，另一侧是炽亮的太阳。他的眼睛发烫，眼皮在眼前映成一片橙色。随后起了一阵风。
-他睁开眼，又立刻闭上——光太强了。随后他翻了个身，恍恍惚惚想着枕头和浆得发硬的新床单。伸手一摸，抓到的是沙子。
+一侧身子底下是粗粝的沙，另一侧是炽亮的太阳。他的眼睛发烫，眼皮在眼前映成一片橙色。随后起了一阵风。他睁开眼，又立刻闭上——光太强了。随后他翻了个身，恍恍惚惚想着枕头和浆得发硬的新床单。伸手一摸，抓到的是沙子。
+他睁开眼，双手摊在温热松软的沙砾里，从海滩上撑起身来。那边是礁石，礁石后面是茂密的草木。他摇晃着跪起，沙砾在膝盖骨下咯吱作响。他低头看阳光下自己那条沾满沙粒的胳膊，然后摸了摸胸口。
 他的手碰到一颗圆珠，继续往下，又碰到另一颗！他低头看去。白金爪座的链子和拴铁丝笼的皮绳，一齐挂在他的脖子上。他满心惶惑地撑起身来，可眼球后面涌起的血的潮浪霎时把海滩染成通红，他立刻又坐了下去。他又慢慢站了起来。
 
 ===Original===
@@ -2491,7 +2491,7 @@ Finally Geo asked, “What made you ask that?”
 蛇顿了片刻。然后他点了点头，很慢。
 这下众人都不作声了。
 末了吉奥问：“你怎么会想到问这个？”
-“是你那第一套推想里的一个破绽。”伊米说，“这事我想了有些日子了，我猜你也早知道我在想——对吧，四臂（Four Arms）。你原先认为，约德想除掉我、小白（Whitey）和蛇，他先得手的是小白而不是蛇，纯属偶然。你认为他要除掉小白和我，是因为我们跟着阿戈（Argo）在阿普托的时候见过、或者可能见过什么。我就想，或许他要除掉蛇，也是同一个缘故。这么一来，他没准从前也到过阿普托。”
+“是你那第一套推想里的一个破绽。”伊米说，“这事我想了有些日子了，我猜你也早知道我在想——对吧，四臂（Four Arms）。你原先认为，约德想除掉我、白佬（Whitey）和蛇，他先得手的是白佬而不是蛇，纯属偶然。你认为他要除掉白佬和我，是因为我们跟着阿戈（Argo）在阿普托的时候见过、或者可能见过什么。我就想，或许他要除掉蛇，也是同一个缘故。这么一来，他没准从前也到过阿普托。”
 
 ===Original===
 “Jordde was on Aptor before,” said Urson. “You said that’s when he became a spy for them.”
@@ -2632,14 +2632,14 @@ Stomach pangs were forgotten.
 > 把手中的水滴冻结，
  
 
- 用歌声击碎大地。
+ 用歌声震裂大地。
  
 
- 欢呼男人的身量，
+ 赞颂男人的高度，
  
 
- 也欢呼女人的身量。
-> 众眼囚住了一个幻象。
+ 也赞颂女人的高度。
+> 双眼已囚禁了一个幻象。
  
 
  白蜡树滴淌着血。
@@ -2681,8 +2681,6 @@ Stomach pangs were forgotten.
 
  离开生者半明的微光……”
 
-“这是什么意思？”厄尔森问。
-
 ===Original===
 “What does that mean?” asked Urson.
 “It means that the dead are buried with all the accoutrements of the living. That means that they put food in the graves.”
@@ -2693,13 +2691,13 @@ Grumbling, Urson came forward, took the rings, and twisted. One snapped off in h
 “I think that does it,” Iimmi said.
 
 ===Chinese===
+“这是什么意思？”厄尔森问。
 “意思是说，死者下葬时，要随葬生者用度的一切。也就是说，坟里是放了吃食的。”
 “这边。”伊米喊道。蛇跟在后面，他们来到沿墙柱子后头那一排封着的门前。伊米看了看铭文。“是墓室。”他报告说。他转动把手——那是双环的构造——朝相反方向拧。“这样一座年久失修的老庙，要是机关跟莱普塔的古墓一个样，这会儿早该锈死了。”
 “你研究过古墓？”吉奥兴奋地问，“埃阿德努教授一直认为那是浪费时间。”
 “韦利斯张口闭口全是这个。”伊米笑道，“来，厄尔森，你抵着这个使把劲。”
 厄尔森嘟嘟囔囔地走上前，抓住双环，一拧。一只环咔地断在他手里。另一只松了——门里传来一阵碎裂的闷响。
 “我看成了。”伊米说。
-众人一齐上来拉，门忽然开了一寸，再一使劲，便豁然洞开。
 
 ===Original===
 They all helped pull now, and suddenly the door gave an inch, and then, on the next tug, swung free.
@@ -2712,6 +2710,7 @@ Only a greenish rectangle of light fell through the tomb’s door as the loping 
 They backed to the temple door. Then they turned and ran down the temple steps. The sunlight on the broad rocks touched them; they became still, breathed deeply. They walked quietly. Hunger returned slowly after that, and occasionally one would look aside into the faces of the others in attempt to identify the horror that still pulsed behind their eyes.
 
 ===Chinese===
+众人一齐上来拉，门忽然开了一寸，再一使劲，便豁然洞开。
 蛇先行一步，进了那间小小的石室。
 一张石桌上，侧躺着一具秃顶干瘪、不辨男女的躯体。地板四下散着几只封口的陶罐、一堆堆羊皮纸，还有几摞饰物。
 伊米在陶罐间转。“这只装的是谷子。”他说，“搭把手。”吉奥帮他抬起那只大陶瓮，挪向门口。
@@ -3012,7 +3011,7 @@ It began to walk toward them, raising its hands from its sides. Then, behind it 
 “One, or both, of two things,” Iimmi answered, backing away. “More meat, or more bones.”
 
 ===Chinese===
-它朝他们走来，双手从身侧抬了起来。
+它朝他们走来，双手从身侧抬了起来。接着，在它身后的黑暗里，他们看见有更多正涌过来。
 
 “*该死*，”厄尔森说，“它们是要……？”
 
@@ -3423,7 +3422,7 @@ Iimmi came in now. “Well, I was wondering﻿ ﻿…” He stopped, and let o
 
 “这是怎么弄的？”厄尔森问。
 
-“咱们回去在那些破大梁上走钢丝的时候，”伊米解释道，“咱们的身子在大梁的影子里，射线只够到胳膊。对了，我还有样东西你准感兴趣，吉奥。”
+“先前咱们在那些破大梁上走钢丝的时候，”伊米解释道，“咱们的身子在大梁的影子里，射线只够到胳膊。对了，我还有样东西你准感兴趣，吉奥。”
 
 ===Original===
 “Just tell me where the hell we are,” Urson said.
@@ -3628,17 +3627,17 @@ She stepped out, and the door closed behind her.
  
 
  穿过火焰的头颅，和烟。
-> 把手中的谷粒烧掉，
+> 把掌中的谷粒烧尽，
  
 
- 用歌声捶打星辰。
+ 用歌声撞击群星。
  
 
- 欢呼男人的身量，
+ 赞颂男人的高度，
  
 
- 也欢呼女人的身量。
-> 众眼囚住了一个幻象，
+ 也赞颂女人的高度。
+> 双眼已囚禁了一个幻象，
  
 
  白蜡树滴淌着血。
@@ -3680,7 +3679,7 @@ She stepped out, and the door closed behind her.
 ===Chinese===
 “好。说吧。”
 
-“咱们从三讲起，倒回一，再进到二。规规矩矩，有条有理。”伊米说，“为什么本不该有人知道那些仪式？就因为它们同哈马的仪式太像了。还记得咱们在那座废弃神庙里见过的其他几篇吗？不记得的话，就着这儿正好温习温习。两套仪式几乎并行，只差这儿改个名字、颜色由黑换白、植物象征换个花样。我猜事情是这样的：五百年前哈马的军队入侵莱普塔，莱普塔没多久就看出了这层相似。照新望城的样子看，我想不妨这样断定：在某个时期，比如说五百年前吧，阿普托的文明远高于莱普塔，真要入侵，打败她多半不费什么劲。于是，当莱普塔夺到第一颗珍宝、好歹击退了阿普托之后，莱普塔的祭司们便认定：要想不再被哈马和阿普托渗透，最稳妥的法子，就是把自家的两套仪式改得同敌人哈马的那套尽可能不同。”
+“咱们从三讲起，倒回一，再进到二。规规矩矩，有条有理。”伊米说，“为什么本不该有人知道那些仪式？就因为它们同哈马的仪式太像了。还记得咱们在那座废弃神庙里见过的其他几篇吗？不记得的话，就着这儿正好温习温习。两套仪式几乎并行，只差这儿改个名字、颜色由黑换白、植物象征换个花样。我猜事情是这样的：五百年前哈马的军队入侵莱普塔，莱普塔没多久就看出了这层相似。照新望城的样子看，我想不妨这样断定：在某个时期，比如说五百年前吧，阿普托的文明远高于莱普塔，真要入侵，打败她多半不费什么劲。于是，当莱普塔夺到第一颗珍宝、好歹击退了阿普托之后，莱普塔的祭司们便认定：要想不再被哈马和阿普托渗透，最稳妥的法子，就是把两者的仪式改得同敌人哈马的那套尽可能不同。”
 
 ===Original===
 “The ghouls, the bats, they parallel the stories I’ve heard other sailors tell too closely to be accidents. How many people do you think have been shipwrecked on Aptor and gotten far enough into the place to see what we’ve seen, and then gotten off again to tell about it?”
@@ -3934,7 +3933,7 @@ Jordde laughed. “And Hama never seems to be able to keep hold of them for more
 ===Chinese===
 “费了这许多周折却没拿到珍宝，可惜了。”女祭司说，“不过至少三个都回到了阿普托，都在我们掌心边上。”
 
-约德笑了。“而且哈马好像从来攥不住他们超过十分钟，一转眼他们又从他指缝里溜了。”
+约德笑了。“而且哈马好像从来攥不住它们超过十分钟，一转眼它们又从他指缝里溜了。”
 
 “轮不到你来评判哈马，也轮不到你评判阿戈。”女祭司说道，“留用你，只是为了当差。当你的差，报你的信，别拿你那些见解来烦我们，也烦你自己。没人领情。”
 
@@ -3959,7 +3958,7 @@ Geo turned the switch that darkened the screen.
 
 吉奥拧了拧让屏幕变暗的开关。
 
-“他们什么时候来接咱们？”伊米兴奋地问。
+“她们什么时候来接咱们？”伊米兴奋地问。
 
 ===Original===
 “Right now, probably,” Geo said. Then, as best he could, he repeated the conversation he had overheard to Iimmi, whose expression grew more and more bewildered as Geo went on.
@@ -3980,7 +3979,7 @@ The indignation had turned into something else. Now Iimmi stood with his eyes sh
 
 那股怒火变成了别的东西。此刻伊米紧闭双眼，五官拧作一团。忽然他松了下来。“我刚在心里拼命想了一句话，喊蛇到这儿来，要是厄尔森在附近，也把他带来。”
 
-“可蛇是替……”
+“可蛇是……”
 
 ===Original===
 “… for Hama,” said Iimmi. “And you know something? I don’t care.” He closed his eyes again. After a few moments, he opened them. “Well, if he’s coming, he’s coming. Let’s get going.”
@@ -3988,7 +3987,7 @@ The indignation had turned into something else. Now Iimmi stood with his eyes sh
 “Because I have a poet’s feeling that some fancy mind reading may come in handy.”
 
 ===Chinese===
-“……替哈马的奸细。”伊米说，“可你知道吗？我不在乎。”他又闭上眼。过了片刻，睁开。“好了，他要是来，自然会来。咱们走吧。”
+“……哈马的奸细。”伊米说，“可你知道吗？我不在乎。”他又闭上眼。过了片刻，睁开。“好了，他要是来，自然会来。咱们走吧。”
 
 “可为什么……？”吉奥一面跟出门口，一面问。
 
@@ -4813,14 +4812,14 @@ She glanced at the flame through the door once more and then recited:
 ===Chinese===
 “它会不会是指诸如‘每个问题的两面’这类意思？”吉奥问，“或者类似的东西？”
 
-“也许吧，”阿戈说，“不过我得承认，我没想到过那一层。”
+“也许吧，”阿戈说，“不过我得承认，我没想到过那一层。可真正让我困惑的，是最后那两句。”
 ===Original===
 “*Fear floods in the turning room*,” repeated Geo; “*Love breaks in the burning dome.* I guess that’s the mind and the heart again. You usually think of love with the heart, and fear with the mind. Maybe she meant that they both, the heart and the mind, have control over both love and fear.”
 “Perhaps she did,” Argo smiled. “You must ask her﻿—when you rescue her from the clutches of Hama.”
 Before turning back to the room with his companions, he looked once more out at the fires of the volcano. Light whirled white and red. Blue tongues licked at black rock siding. He turned away now and went back into the darkness.
 
 ===Chinese===
-“可真正让我困惑的，是最后那两句。”“*恐惧涌入旋转的房间*，”吉奥复述道，“*爱撞破燃烧的穹顶。*我猜，这说的还是心灵与心脏。人通常把爱联想给心脏，把恐惧联想给心灵。也许她的意思是：这两者，心脏与心灵，对爱与恐惧都有主宰之力。”
+“*恐惧涌入旋转的房间*，”吉奥复述道，“*爱撞破燃烧的穹顶。*我猜，这说的还是心灵与心脏。人通常把爱联想给心脏，把恐惧联想给心灵。也许她的意思是：这两者，心脏与心灵，对爱与恐惧都有主宰之力。”
 
 “也许是这样，”阿戈微笑道，“你得亲自问她——等你把她从哈马的魔掌里救出来的时候。”
 
@@ -5119,7 +5118,7 @@ Slowly she slid forward, until her free hand slipped on the stone and she droppe
 ===Chinese===
 片刻之后，蛇也上来了。
 
-耳朵也是空的，通往后部一间圆筒形的腔室，直贯神明的头颅。设计这雕像的建筑师想得周到，把神的眼帘留成了翻开的样子。他们爬上梯子，从代表神之头发的乱管丛中钻出来。他们在管丛中向前挤，挤到前额陡然前倾的地方。从这里望下去，能看见透视缩短的鼻梁，以及它上方那只中眼的边沿。再往下，除了千英尺之下的祭坛座，便几乎什么都没有了。“现在你可真能帮上忙了，”她对他说，“抓住我的手腕，把我放下去。我来取珍宝。”
+耳朵也是空的，通往后部一间圆筒形的腔室，直贯神明的头颅。设计这雕像的建筑师想得周到，把神的头盖留成了掀开的样子。他们爬上梯子，从代表神之头发的乱管丛中钻出来。他们在管丛中向前挤，挤到前额陡然前倾的地方。从这里望下去，能看见透视缩短的鼻梁，以及它上方那只中眼的边沿。再往下，除了千英尺之下的祭坛座，便几乎什么都没有了。“现在你可真能帮上忙了，”她对他说，“抓住我的手腕，把我放下去。我来取珍宝。”
 
 两人手腕扣着手腕，蛇另外三只手连同两个膝弯，锁死在他们四周生出的五根管子根部。
 
@@ -5495,7 +5494,7 @@ But Hama led them on, across the broad garden to where the great black urns sat 
 Light fell through the shrubbery across her white tunic and Snake’s bare back as they crouched over the contraption of coils and metal. She twisted two pieces of wire together in a final connection as Snake placed the jewel on an improvised thermocouple. Then they bent over it and both concentrated their thoughts on the bead. The thermocouple glowed red, and electricity jumped in the copper veins, turning the metal bone into a magnet. The armature tugged once around its pivot, and then tugged around once more. Finally it was whipping around steadily, the brushes on its shaft reversing the magnetic poles with each half circle of the arc. It gained speed until it whirred into an invisible copper haze between them. “Hey,” she breathed, “look at it go, will you! Just look at it go.” And the young thieves crouched over the humming motor, oblivious to the eyes of the elder gods that smiled at them from the edge of the green shift of shadow and sunlight, by the side of the marble urn.
 
 ===Chinese===
-光透过灌木，洒在她的白色短袍和蛇赤裸的脊背上，两人正俯身对着那台线圈和金属拼成的装置。她把两根铜线拧在一起，接上最后一处接头，蛇则把珍宝放到一个简易的热电偶上。随后他们俯下身，两人都把心思凝在那焊珠上。热电偶烧红了，电在铜的脉络里跳动，把金属骨架变成一块磁铁。电枢绕着轴心拽转了一圈，又拽转了一圈。终于，它稳定地飞速旋转起来，轴上的电刷每划过半个圆弧就颠倒一次磁极。它越转越快，嗡嗡地转成一团看不见的铜雾。“嘿，”她轻声道，“瞧它转的，瞧啊！快瞧它转的。”两个年轻的小贼俯在那台嗡嗡作响的电动机上，全然没有察觉，年长的神明们正从绿荫与日光移动的边缘、在大理石瓮旁，含笑望着他们。
+光透过灌木，洒在她的白色短袍和蛇赤裸的脊背上，两人正俯身对着那台线圈和金属拼成的装置。她把两根铜线拧在一起，接上最后一处接头，蛇则把珍宝放到一个简易的热电偶上。随后他们俯下身，两人都把心思凝在那珠子上。热电偶烧红了，电在铜的脉络里跳动，把金属骨架变成一块磁铁。电枢绕着轴心拽转了一圈，又拽转了一圈。终于，它稳定地飞速旋转起来，轴上的电刷每划过半个圆弧就颠倒一次磁极。它越转越快，嗡嗡地转成一团看不见的铜雾。“嘿，”她轻声道，“瞧它转的，瞧啊！快瞧它转的。”两个年轻的小贼俯在那台嗡嗡作响的电动机上，全然没有察觉，年长的神明们正从绿荫与日光移动的边缘、在大理石瓮旁，含笑望着他们。
 
 ## XI / 十一、老祖警言
 
@@ -5567,7 +5566,7 @@ Snake shook his head.
 
 ===Chinese===
 “可是……”阿戈开口道，“可我也看不见啊。我看不见它，呆子就把我带回神庙去了。”
-“蛇？”吉奥问，“你知道他们本该看见的是什么吗？还有，为什么给你看过你的遭遇之后，又带阿戈去看它？”
+“蛇？”吉奥问，“你知道他们本该看见的是什么吗？还有，为什么给阿戈看过你的遭遇之后，又带她去看它？”
 少年耸了耸肩。
 伊米冲着蛇发作了。“你到底是知道，还是不肯说？倒是说话呀。我一路撑到今天，图的就是这个，我要知道究竟出了什么事！”
 蛇摇了摇头。
@@ -5796,7 +5795,7 @@ Suddenly a voice boomed at them, like an echo, more than the reverberation that 
 “Yes,” nodded the Old One, with something like a sigh, “at the beach. We have a science that allows us to do things which to you seem impossibilities, as when we carried you in the sea for weeks without your body decaying. We can enter your mind as Snake does. And we can do much else. We have a wisdom which far surpasses even Argo’s and Hama’s on Aptor. Will you then cast the jewels into the sea and trust them with us?”
 
 ===Chinese===
-“那我呢？”阿戈突然尖声插嘴，“在莱普塔，我能教他们各色各样的东西。”她拉起蛇的一只手。“我们还拿一颗当马达来着。”
+“那我呢？”阿戈突然尖声插嘴，“在莱普塔，我能教他们各色各样的东西。”她拉起蛇的一只手。“我们还拿一颗驱动我们的马达来着。”
 “你们会找到别的东西，让你们的马达转起来。”那声音传来。“你不是还有一样东西要看吗？一样你至今还没看见过的东西？”
 “在海滩上？”伊米追问。
 “是的，”老祖点点头，带着一声近乎叹息的动静，“在海滩上。我们有一门科学，能做些在你们看来绝无可能的事，比如驮着你们在海里待上几个星期，你们的身体却不腐烂。我们能像蛇那样进入你们的心智。我们还能做许多别的事。我们有一种智慧，远远胜过阿普托岛上阿戈与哈马的智慧。那么，你们可愿把珍宝抛进大海，托付给我们？”
@@ -5874,7 +5873,7 @@ Snake was thinking again, and this time through the captain’s eyes.
 
 ===Chinese===
 *可阿戈转向船长。“我雇你来，是要你服从我。我命令你，明天早晨把船开到阿普托岸边。”*
-*船长的心念；是啊，是啊。这疲惫，这一无所知。可我必须履行，必须完成。“约德，”他开口道。*
+*船长的心念：是啊，是啊。这疲惫，这一无所知。可我必须履行，必须完成。“约德，”他开口道。*
 *“是，船长。”大副答道，早已会意。“只要天气允许，先生，我会把船开到能靠多近是多近。”此刻他微笑起来，脸上浮起一道薄薄的弧线，转向阿戈。*
 
 ## XII / 十二、浊浪葬友
@@ -6058,7 +6057,7 @@ Snake nodded.
 “Well, why didn’t she take them. Look, I don’t want to see them again.”
 
 ===Chinese===
-“怎么，你把它们交给阿戈了？”吉奥问。
+“怎么？”吉奥问，“你还没把它们交给阿戈吗？”
 
 蛇点了点头。
 
@@ -6170,7 +6169,7 @@ Geo laughed. “I found out what it was we saw on the beach that made us so dang
 ===Chinese===
 “哦，那个，”伊米说，“我记得。是的。”
 
-那一点我也说对了。现在，再往这一切里添上几条哈马那次论生命双重冲动的讲演里的理论。咱们看见的并不是一件东西，而是一种处境，或者不如说，是咱们经历的一场体验。再说，它也并非非在海滩上不可，本来完全可能发生在任何地方。人，连同他那些时时处处南辕北辙的动机，总在试图调和相反的对立。其实你尽可以说，一次行动本身*就是*对他动机二元性的一次调和。现在，把咱们经历过的一切——那些惶乱、痛苦、失序——拿来，去同大海之类事物中一目了然的大秩序相调和：同它的节奏、它的潮汐与波浪、它那压倒一切的宁静，同一片叶子里细胞的排布，或同一群星座。你若做得到，你身上就会发生点什么：你成长了。你变成一个更大的人，能够理解更多，也能够调和更多。
+“那一点我也说对了。现在，再往这一切里添上几条哈马那次论生命双重冲动的讲演里的理论。咱们看见的并不是一件东西，而是一种处境，或者不如说，是咱们经历的一场体验。再说，它也并非非在海滩上不可，本来完全可能发生在任何地方。人，连同他那些时时处处南辕北辙的动机，总在试图调和相反的对立。其实你尽可以说，一次行动本身*就是*对他动机二元性的一次调和。现在，把咱们经历过的一切——那些惶乱、痛苦、失序——拿来，去同大海之类事物中一目了然的大秩序相调和：同它的节奏、它的潮汐与波浪、它那压倒一切的宁静，同一片叶子里细胞的排布，或同一群星座。你若做得到，你身上就会发生点什么：你成长了。你变成一个更大的人，能够理解更多，也能够调和更多。”
 
 “好吧。”伊米说。
 

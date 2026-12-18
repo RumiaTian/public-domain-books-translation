@@ -30,7 +30,7 @@ Whatever it was the old man got worse and worse. The skipper came down and gave 
 The next day Thomas was worse, and it was soon clear to everybody but ’im that ’e was slipping ’is cable. He wouldn’t believe it at first, though the cook told ’im, Bill Hicks told him, and Walter Jones ’ad a grandfather that went off in just the same way.
 
 ===Chinese===
-船出悉尼约莫一个月，老托马斯病倒了。比尔·希克斯说，病因是对不上一笔半便士的账；可沃尔特·琼斯——他家里的人老是生病，他自己也认懂行——说他知道那是什么病，就是想不起名字，还说等到了伦敦、托马斯看了医生，我们就知道他说得对不对了。
+船出悉尼约莫一个月，老托马斯病倒了。比尔·希克斯说，病因是对不上一笔半便士的账；可沃尔特·琼斯——他家里的人老是生病，他自己也自认懂行——说他知道那是什么病，就是想不起名字，还说等到了伦敦、托马斯看了医生，我们就知道他说得对不对了。
 
 不管那是什么病，老人的身子一天不如一天。船老大下来给他吃了药，看了他的舌头，接着又看我们的舌头，比较比较有什么不同。然后他把病人交给厨子照看，自己走了。
 
@@ -370,7 +370,7 @@ We couldn’t figure it out nohow, and to think o’ the second mate, a little m
 “Get away,” says Bill. “Get away afore I do something you won’t like, you bloodthirsty little murderer.”
 
 ===Chinese===
-「依我看只有一条道，」一天男孩说，「比尔哪天离开舵轮的时候，突然中一下日射，一头栽下升降口，摔得动弹不得。他们就会把他安置在船尾的舱里，说不定还得我去护理他。反正，*他*是下去了。」
+「依我看只有一条道，」一天男孩说，「比尔哪天离开舵轮的时候，突然中一下暑，一头栽下升降口，摔得动弹不得。他们就会把他安置在船尾的舱里，说不定还得我去护理他。反正，*他*是下去了。」
 
 「这主意好得很，比尔。」我说。
 
@@ -538,7 +538,7 @@ He gave a start as he saw the bag, and ’is eyes opened wide, and then as we wa
 “Go to blazes,” says Bill; and then, seeing that the last chance ’ad gone, we went below, and ’e chucked the bundle in ’is bunk. There was only one chap down there, and arter spending best part o’ ten minutes doing ’is hair ’e nodded to us and went off.
 
 ===Chinese===
-「我不喜欢你式的惊喜，比尔，所以也不骗你，」男孩说，「你们打算在哪儿拆开它？」
+「我不喜欢你那种惊喜，比尔，所以也不瞒你，」男孩说，「你们打算在哪儿拆开它？」
 
 「我本想在我的铺位里拆，」比尔说，「要是带着它穿过码头，警察没准要查的。走吧，吉米，老伙计。」
 

@@ -64,7 +64,7 @@ Mrs. Endicott blew smoke rings elaborately.
 “That’s the trouble with truth: it often sounds so silly.”
 
 ===Chinese===
-“您开枪的时候，瞄的是谁，恩迪科特夫人？是您丈夫，还是霍兰德先生（Mr. Hollander）？”
+“您开枪的时候，瞄的是谁，恩迪科特夫人？是您丈夫，还是霍兰德先生？”
 
 恩迪科特夫人不慌不忙地吐出一串烟圈。
 
@@ -106,7 +106,7 @@ His respect for her as an adversary began to mount by leaps and bounds. “No, M
 
 “最糟糕的一点，是您没有服下那剂麻醉药，却又装作不省人事。”
 
-她的眼神变得天真得令人发噤。“决定不吃药，这也犯法吗，中尉？”
+她的眼神变得天真得令人发怔。“决定不吃药，这也犯法吗，中尉？”
 
 他视她为对手的敬意，开始飞速地节节攀升。“不犯法，恩迪科特夫人。但在眼下的案子里，这是存心的欺瞒。”
 
@@ -122,7 +122,7 @@ Lieutenant Valcour decided that if anything was to be gained from the interview 
 “No, Mrs. Endicott, sleeping isn’t illegal. Even,” he added negligently, “if your husband has just been killed, and your—well, whatever state of relationship exists between you and Mr. Hollander—your friend, let us say, is wounded to the point of death.”
 
 ===Chinese===
-瓦尔考中尉在脑中描摹她维持着这副姿态的样子——一身剪裁得体、素净中见雅致的黑色衣装，一脸天真，容颜极美——站在十二名易受左右、平日多半沉默寡言的那种陪审员面前。他心有不甘地担心，她说不定真能全身而退。
+瓦尔考中尉在脑中描摹她维持着这副姿态的样子——一身剪裁得体、素净中见雅致的黑色衣装，一脸天真，容颜极美——站在十二名易受左右、平日多半愚钝麻木的陪审员面前。他心有不甘地担心，她说不定真能全身而退。
 
 “再者，睡着也不犯法，”她接着说，“不是吗？”
 
@@ -248,7 +248,7 @@ Lieutenant Valcour stood up abruptly. “You will have to pardon me, Mrs. Endico
 ===Chinese===
 “您会发觉我是位富有同情的听众，恩迪科特夫人。我这点可悲的自负逼着我再补一句：我也会是位听得懂话的听众。”
 
-“您瞧，我听见那位护士（the nurse）和罗伯茨谈这事，差不多就知道出了什么。中尉，您到底想让我承认什么？”
+“您瞧，我听见那位护士和罗伯茨谈这事，差不多就知道出了什么。中尉，您到底想让我承认什么？”
 
 “承认您当时在阳台上。”
 

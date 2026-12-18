@@ -24,4 +24,4 @@ But left church and state to Charles Townshend and Squire.
 
 官职或年金他都无所欲求，
 
-把教会与国家留给查尔斯·汤森和乡绅老爷。
+把教会与国家留给查尔斯·汤森和斯夸尔（Squire）。

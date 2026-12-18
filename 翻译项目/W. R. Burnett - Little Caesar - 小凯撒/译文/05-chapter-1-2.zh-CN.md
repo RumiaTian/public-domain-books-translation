@@ -63,10 +63,10 @@ Vettori’s face hardened.
 They sat silent. Vettori, absorbed, puffed on his stogie. Finally he said:
 ===Chinese===
 斯卡比点点头。
-「本来就该容易。但别开枪，记住，萨姆。大人物要是知道内情，会闹翻天的。」
+「本来就该容易。但别开枪，记住，萨姆。大老板要是知道内情，会闹翻天的。」
 维托里的脸沉了下来。
 「这话我听过一回，斯卡比。够了。这票好得不能错过。」
-「行吧，」斯卡比说，「我的话说完了。可世道不比从前了，萨姆。越来越危险。连大人物都给吓着了。都怪那些该死的报纸。他们把犯罪那套炒得翻了天。大标题，瞧见没？麻烦就在这儿。」
+「行吧，」斯卡比说，「我的话说完了。可世道不比从前了，萨姆。越来越危险。连大老板都给吓着了。都怪那些该死的报纸。他们把犯罪那套炒得翻了天。大标题，瞧见没？麻烦就在这儿。」
 两人坐着没说话。维托里出神地抽着雪茄。末了他说：
 
 ===Original===
@@ -76,7 +76,7 @@ Scabby shook his head vigorously. Vettori took out his billfold and handed Scabb
 Scabby pocketed the money. The waiter came in bringing the spaghetti and the wine. Carillo put his head in the door.
 “Reilley, the dick’s, up front.”
 ===Chinese===
-「听着，斯卡比，你什么也没听见，明白？我得让这帮小子绷紧神经。尤其是乔。大人物的事一个字也别漏。」
+「听着，斯卡比，你什么也没听见，明白？我得让这帮小子绷紧神经。尤其是乔。大老板的事一个字也别漏。」
 斯卡比使劲摇头。维托里掏出钱夹，递给斯卡比一张五十的。
 「这是你分成的一部分，斯卡比。把眼睛放亮，就这些。」
 斯卡比把钱揣进口袋。侍者端着意大利面和葡萄酒进来。卡里洛把头探进门来。

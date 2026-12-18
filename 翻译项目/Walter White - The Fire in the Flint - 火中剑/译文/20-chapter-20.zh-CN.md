@@ -1,4 +1,4 @@
-## XX / 第二十章
+## XX / 二十
 
 ===Original===
 Early Friday morning Kenneth left for Central City, before the *Atlanta Constitution* appeared on the streets for sale. Soon after his train left Macon on the way South, the engine blew out a cylinder head. They remained there until another could be dispatched from Macon to replace it. There had come to his stopping-place in Atlanta, a few minutes after he had left, a telegram which had been sent from a town twenty miles distant from Central City, telling him to remain in Atlanta until further notice. Jane had paid a man liberally to drive through the country to get the telegram off in time. It would not have done to send such a wire from Central City. All these things had so happened as though the very fates themselves were in league against Kenneth.
@@ -8,7 +8,7 @@ In total ignorance of what had happened to Mamie and Bob and the eventful chain 
 ===Chinese===
 星期五清早，肯尼思动身回中央城，那时《亚特兰大宪法报》（*Atlanta Constitution*）还没上街售卖。他乘的火车刚驶离梅肯向南开去，机车就崩了一个汽缸盖。他们被撂在那儿，直到梅肯另派一辆来替换。就在他离开亚特兰大落脚处几分钟之后，一封电报送到了那里——是从离中央城二十英里外的一个镇上发来的，叫他留在亚特兰大听候通知。简花了一大笔钱雇人赶着马车穿过乡间，好把电报及时拍发出去。这样的电报，断不能从中央城发出。这一桩桩一件件凑到一起，仿佛命运本身也伙同起来和肯尼思作对。
 
-玛米和鲍勃出了什么事，他离开中央城这三天里又接连发生了什么——肯尼思全然不知，只坐在那憋闷、发臭、肮脏的吉姆·克劳（Jim Crow）[1]车厢里，一心沉浸在自己的心事中。他邻座是个聒噪、气味难闻的黑人（Negro），每逢他们停靠的那成百上千个小站，这人似乎站站都有熟人。肯尼思挨着窗户坐，那人便探过身、越过他，把头探出窗外，扯开嗓门，乐呵呵地跟月台上的朋友打招呼。遇见那几个没熟人的站，他就向素不相识的人问些傻气、有时倒也逗趣的问题。肯尼思忍了又忍，到底还是请这爱找麻烦的家伙消停些。那人向身后另一个同类抱怨起来，肯尼思虽恼火，听了也觉得好笑。「哼！」他嘟囔道，「我说的就是这话——讲究穿戴的黑鬼（nigger）就是这样——倒好像这火车是他家的。我花的钱，」他越发理直气壮地宣告，「跟他一个子儿不差，他要是不乐意，大可以下车走路去。」说罢，冲自己这句俏皮话长长地笑了一声。肯尼思只望着窗外，并不理他。他的心思全在别处。
+玛米和鲍勃出了什么事，他离开中央城这三天里又接连发生了什么——肯尼思全然不知，只坐在那憋闷、发臭、肮脏的吉姆·克劳（Jim Crow）车厢里，一心沉浸在自己的心事中。他邻座是个聒噪、气味难闻的黑人（Negro），每逢他们停靠的那成百上千个小站，这人似乎站站都有熟人。肯尼思挨着窗户坐，那人便探过身、越过他，把头探出窗外，扯开嗓门，乐呵呵地跟月台上的朋友打招呼。遇见那几个没熟人的站，他就向素不相识的人问些傻气、有时倒也逗趣的问题。肯尼思忍了又忍，到底还是请这爱找麻烦的家伙消停些。那人向身后另一个同类抱怨起来，肯尼思虽恼火，听了也觉得好笑。「哼！」他嘟囔道，「我说的就是这话——讲究穿戴的黑鬼（nigger）就是这样——倒好像这火车是他家的。我花的钱，」他越发理直气壮地宣告，「跟他一个子儿不差，他要是不乐意，大可以下车走路去。」说罢，冲自己这句俏皮话长长地笑了一声。肯尼思只望着窗外，并不理他。他的心思全在别处。
 
 ===Original===
 Every few minutes he would feel the lump in the lower right-hand vest-pocket with a touch that was almost loving in its tenderness. He hoped Jane would like the ring—it had cost a little more than he had expected to pay or could afford, but the best was none too good for a girl like her. He could see Jane’s eyes now when he opened the little box and she for the first time saw the glittering facets of the beautiful stone. He smiled in anticipation of her joy. And then he’d put it on her finger and she’d put her arms around his neck and he’d feel again her warm, soft, passionate, clinging lips. Lucky he didn’t get too deeply tied up with that girl years ago in New York. She had kissed as though she’d had long practice at it. Too sophisticated—nothing like Jane. Jane wasn’t experienced in kissing—but the thrill it gave him! It was funny about girls. Most of them didn’ think a kiss meant very much. He had kissed one—two—three—four—oh, lots of them! But all of them put together couldn’t begin to equal in warmth, the vividness of one kiss from Jane.
@@ -52,11 +52,11 @@ Thank Goodness, there’s Ashland! Next stop’s Central City. Be home in an hou
 
 我眼前已经看见简了。我想想，五点了。大概在做晚饭吧。她菜做得那么好，真叫人高兴。如今的姑娘，多半连烧壶水都能烧糊。
 
-他回想昨夜与斯科特医生、约翰·安东尼，还有戈登那场难得的谈话。知道南方还有那么几个白人，在认真思索种族问题，还想力求公道，这是叫人宽慰的。南方大多数白人，都是当代的本丢·彼拉多（Pontius Pilate）[2]——不论比喻上还是字面上，不论精神上还是道义上，他们都洗清自己，对日益纠缠的种族问题不愿负一点点个人的责任。他不知道南方还有多少像那三位这样的人——胸襟开阔，却不敢开口。尤因、史蒂文森法官、斯科特、安东尼、戈登——言谈举止间，个个都像是怕得要死，生怕外人知道他们心里竟动了「公道」这个念头。他暗想：还要多久，他们才能鼓起足够的勇气，拿出一个男子汉该有的立场来？那一天会不会赶在持续的压迫必将引发的那场不可避免的冲突之前到来？
+他回想昨夜与斯科特医生、约翰·安东尼，还有戈登那场难得的谈话。知道南方还有那么几个白人，在认真思索种族问题，还想力求公道，这是叫人宽慰的。南方大多数白人，都是当代的本丢·彼拉多（Pontius Pilate，审判耶稣时洗手推责的罗马总督）——不论比喻上还是字面上，不论精神上还是道义上，他们都洗清自己，对日益纠缠的种族问题不愿负一点点个人的责任。他不知道南方还有多少像那三位这样的人——胸襟开阔，却不敢开口。尤因、史蒂文森法官、斯科特、安东尼、戈登——言谈举止间，个个都像是怕得要死，生怕外人知道他们心里竟动了「公道」这个念头。他暗想：还要多久，他们才能鼓起足够的勇气，拿出一个男子汉该有的立场来？那一天会不会赶在持续的压迫必将引发的那场不可避免的冲突之前到来？
 
 有色人（coloured）不会再忍多久了。他们在北方组织起来，甚至南方也在组织，要用合法的手段改善自己的命运。可他们当中有些人已经绝望了。武装反抗是愚蠢的，是必死无疑。可无论如何，即便那样，也比一直这么下去要强。
 
-老天，他暗想，先把种族问题搁一搁吧！一个黑人，这辈子都逃不开它，日夜缠着他，像悬在头顶的达摩克利斯之剑（sword of Damocles）[3]。又像漩涡里的一只软木塞，把他这边那边地抛来掷去，永不停歇。得想点别的事，不然会把他逼疯的。玛丽·尤因大概已经脱离危险了吧。
+老天，他暗想，先把种族问题搁一搁吧！一个黑人，这辈子都逃不开它，日夜缠着他，像悬在头顶的达摩克利斯之剑（sword of Damocles）。又像漩涡里的一只软木塞，把他这边那边地抛来掷去，永不停歇。得想点别的事，不然会把他逼疯的。玛丽·尤因大概已经脱离危险了吧。
 
 等她全好了就高兴了。我可不喜欢一趟趟往那种白人宅子里跑。邻居们会说闲话呢。我该向罗伊·尤因收多少？两百块？行，他出得起。盼他早点把钱给我。我和简去度蜜月用得上，差不多正好够开销。蜜月。一向觉得这是顶傻的一个名目。可如今听着倒也不赖了。既是属于我和简的，就不一样了。
 
@@ -70,7 +70,7 @@ When he found no one around, Kenneth picked up his bag and started down the plat
 He thought nothing of the fact that his house was darkened. He rang the bell but no one answered. Thinking his mother and Mamie were out visiting in the neighbourhood, he dug down in his bag, got his keys, and let himself into the house. His mother was coming down the stairs, an oil lamp in her hands. As he went up to kiss her, he noticed her eyes were sunken and red. Anxiously he inquired the reason.
 
 ===Chinese===
-肯尼思下了火车，四下找鲍勃。鲍勃不在。他环顾四周，想另找一个有色人送他回家。他知道，去央哪一位白人出租车司机送他回家都是白搭——他们只会觉得请他载一个黑人（Negro）简直是一种侮辱。他纳闷怎么一个黑人都看不见。往常这会儿总有一大群人。看火车进站，是白人和有色人一天里最大的消遣。那是一种熟悉的、对远方与冒险的向往——想和外面那个更辽阔、更有意思的世界沾上点边儿，虽说他们当中没有谁能把自己去火车站时心底那些根本的心理反应说得头头是道。他们也从不朝那上头想——这只是这一天里一桩叫人快活的小事，如此而已。
+肯尼思下了火车，四下找鲍勃。鲍勃不在。他环顾四周，想另找一个有色人送他回家。他知道，去央求任何一位白人出租车司机送他回家都是白搭——他们只会觉得请他载一个黑人（Negro）简直是一种侮辱。他纳闷怎么一个黑人都看不见。往常这会儿总有一大群人。看火车进站，是白人和有色人一天里最大的消遣。那是一种熟悉的、对远方与冒险的向往——想和外面那个更辽阔、更有意思的世界沾上点边儿，虽说他们当中没有谁能把自己去火车站时心底那些根本的心理反应说得头头是道。他们也从不朝那上头想——这只是这一天里一桩叫人快活的小事，如此而已。
 
 四下找不见一个人，肯尼思拎起手提包，沿着月台朝街上走去。他从那一群群人身边走过时，他们骤然沉寂下来——他注意到了，却没怎么放在心上。他听见一句嘟囔的咒骂，可压根儿没想到这话也许和自己有什么干系。他一心只想赶到家、见着家里人、给海勒姆·塔克打个电话告诉他妻子手术平安、正在静养——又急着把自己收拾清爽、好上简那儿去——便抄近路穿过一片田地，省下半英里的脚程，不必绕远走李街那条穿城的路。他迈着当年当兵时那种又长又自在的大步，一边走，一边接着在火车上的那些胡思乱想。
 
@@ -110,7 +110,7 @@ He laughed—an agonized, terrible mockery that made his mother look at him shar
 He laughed again. His mother had ceased her loud wails of grief and sat rocking to and fro, her arms folded tightly across her breast as though she held there the babe who had grown up and met so terrible a fate. Low, convulsive sobs of anguish seemed to come from her innermost soul.… She anxiously touched Kenneth on the shoulder as he laughed. It had a wild, a demoniacal, an eerie ring to it that terrified her.…
 
 ===Chinese===
-哈珀太太这一场哀号，正像从前那位拉结（Rachel）[4]为她的儿女哀哭，因为他们都不在了。肯尼思呆坐着。这太可怕了——太具毁灭性——是太天崩地裂的一场惨剧，教人无从领会！玛米——他自家亲爱的小妹妹——被撕扯、被蹂躏，一生尽毁！鲍勃——他满腔的热血与抱负，他对一切精美高尚之物的深切敏感，以及他对卑鄙、狭隘、恶毒、不公、肮脏的强烈憎恨——鲍勃——他的兄弟——竟死于一群暴民之手！谢天谢地，他在他们下毒手之前就已经死了！
+哈珀太太这一场哀号，正像从前那位拉结（Rachel，《圣经》中为儿女哀哭的先祖之母）为她的儿女哀哭，因为他们都不在了。肯尼思呆坐着。这太可怕了——太具毁灭性——是太天崩地裂的一场惨剧，教人无从领会！玛米——他自家亲爱的小妹妹——被撕扯、被蹂躏，一生尽毁！鲍勃——他满腔的热血与抱负，他对一切精美高尚之物的深切敏感，以及他对卑鄙、狭隘、恶毒、不公、肮脏的强烈憎恨——鲍勃——他的兄弟——竟死于一群暴民之手！谢天谢地，他在他们下毒手之前就已经死了！
 
 他笑了——那是一种苦痛至极、可怖的、嘲弄的笑，引得母亲锐利地望了他一眼。他一直是个该死的大傻瓜！他苦涩地回想几个小时之前自己在火车上的那些念头。老天，此刻它们显得何其琐碎、何其无聊！那真不过是几个钟头之前的事吗？那一定是几个世纪——几世几劫之前的事了。他听见窗外蟋蟀的鸣叫。从街头飘来一声响亮的大笑。他那软塌塌的衣领叫他心烦。火车上的煤渣还在他背上磨。他纳闷，到了这般田地，自己怎还能觉察到这些琐碎的俗事。
 
@@ -136,7 +136,7 @@ His mother, whom he had forgotten in the intensity of his hatred, became alarmed
 
 「哦，肯！」她焦急地喊，「你要去干什么？」
 
-「我要把每一个我撞见的、那该死的『穷白佬（Cracker）』[5]都杀光！」她扑通一声跪倒，痛苦地哀求着，紧紧抱住他，他则要把她搂在自己膝头的双臂掰开。他像打摆子一样发着抖——脸上是一副复仇的、死灰般的神气。一股狂战士（Berserker）[6]般的狂怒填满了他全身，他恨不得用自己这双手，把一个白人——任何一个白人——活生生地撕成碎片。
+「我要把每一个我撞见的、那该死的『穷白佬（Cracker）』都杀光！」她扑通一声跪倒，痛苦地哀求着，紧紧抱住他，他则要把她搂在自己膝头的双臂掰开。他像打摆子一样发着抖——脸上是一副复仇的、死灰般的神气。一股狂战士（Berserker）般的狂怒填满了他全身，他恨不得用自己这双手，把一个白人——任何一个白人——活生生地撕成碎片。
 
 ===Original===
 “Kenneth, my boy! My boy!” cried his mother. “You’re all I’ve got left! Don’t leave me! Don’t leave me! My little Bob is dead! My Mamie is ruined! You’re all I’ve got! You’re all I’ve got! Don’t leave me, lambkins! Don’t leave your old mother all alone, honey!”
@@ -178,7 +178,7 @@ At length his raging subsided a little. His mother was pleading with him with a 
 ===Chinese===
 肯尼思怒不可遏。他不由自主地咒骂起来。她连他说些什么、这些话里有什么分量，都听不明白了。她甚至没有有意识地听见。他把天下所有活着的白人，不分皂白地一个个咒了个遍。这帮该死的胆小鬼！这帮肮脏的狗东西！这帮臭气熏天的臭鼬，以一千打一个地来欺人！
 
-「优越种族」！「文明的守护者」！「优越」，好一个优越！他们竟说非洲人低人一等！他们竟一脸奸笑的虚伪，去咒骂土耳其人！他们为了比利时，向「匈人（Huns）」[7]开战！这些人当中，没有一个做过哪怕一桩像佐治亚这帮「文明的守护者」所干下的那样禽兽不如的事！文明！见鬼去吧！这帮该死的伪君子！
+「优越种族」！「文明的守护者」！「优越」，好一个优越！他们竟说非洲人低人一等！他们竟一脸奸笑的虚伪，去咒骂土耳其人！他们为了比利时，向「匈人（Huns，一战协约国对德军的蔑称）」开战！这些人当中，没有一个做过哪怕一桩像佐治亚这帮「文明的守护者」所干下的那样禽兽不如的事！文明！见鬼去吧！这帮该死的伪君子！
 
 这帮骗子！这帮恶鬼！「白人的文明」！呸！那是黑皮肤、棕皮肤、黄皮肤的手建起来的！白人像食腐的秃鹫一样，啖食着深色人种腐烂的血肉！还把他们的劳作据为己有！还把那些以自己的血肉之躯垫起他们这肮脏文明的人，一把火烧了！
 
@@ -202,34 +202,12 @@ As though the sounds were worlds away, he heard his mother moving in the room ab
 For hours he lay there. The noises of the street ceased. He heard no more his mother above. Exhausted with the ordeal through which she had passed, she had probably fallen asleep.… And yet he did not move. He heard the clock in the hall strike eleven.… He counted the strokes, marvelling the while that time was yet measured in hours and minutes and days.… His soul was even as the body of a woman in travail.…
 
 ===Chinese===
-他这一场狂怒耗尽了气力，瘫倒在地上。楼上隐隐传来一声微弱的哭叫。「是玛米！」母亲惊慌地低声说。她把他撂在那儿，赶忙跑去看她另一个孩子。临走前，她逼着肯尼思答应：在她回来之前，绝不出去。他躺在地上，像是昏了过去。这是他的客西马尼（Gethsemane）[8]。他觉得仿佛有一只巨手在拧他的灵魂，直拧到它淌出血来。他想起玛米在那片田里躺了那么几个钟头——那是那群恶鬼在她身上逞完了他们那桩肮脏勾当之后的事。流着血，被撕扯，被蹂躏！玛米，一向那样温柔，那样无私，那样不声不响——老天，他怎么没有多想着她一点，多体贴她一些？不，他一味沉浸在自己的幸福和前程里，几乎没有把她放在心上。他怎么就没有呢？他怎会这样自私？他怎能弥补过去这一切的疏慢？
+他这一场狂怒耗尽了气力，瘫倒在地上。楼上隐隐传来一声微弱的哭叫。「是玛米！」母亲惊慌地低声说。她把他撂在那儿，赶忙跑去看她另一个孩子。临走前，她逼着肯尼思答应：在她回来之前，绝不出去。他躺在地上，像是昏了过去。这是他的客西马尼（Gethsemane，耶稣受难前夜独自苦祷之地）。他觉得仿佛有一只巨手在拧他的灵魂，直拧到它淌出血来。他想起玛米在那片田里躺了那么几个钟头——那是那群恶鬼在她身上逞完了他们那桩肮脏勾当之后的事。流着血，被撕扯，被蹂躏！玛米，一向那样温柔，那样无私，那样不声不响——老天，他怎么没有多想着她一点，多体贴她一些？不，他一味沉浸在自己的幸福和前程里，几乎没有把她放在心上。他怎么就没有呢？他怎会这样自私？他怎能弥补过去这一切的疏慢？
 
 这就让他想起了母亲方才说的话。他们如今确实需要他！比以往任何时候都更需要！要不是母亲拦着，他怎会发作起这一场报复的狂乱？他又该从哪儿下手、对谁下手呢？
 
 可这不报仇，难道不是怯懦吗？一想到在这个节骨眼上还怯懦，他就痛恨自己。老天，他这一向怯懦得还嫌不够吗！要是他此刻不能像个男子汉那样作为，九泉之下的鲍勃岂不要咒他？可是，活下去，岂不是需要更大的勇气？这个念头稍稍安慰了他。
 
-那声响仿佛是从几个世界之外飘来的——他听见母亲在楼上屋里走动，照料着玛米。他听见街上的声响。几里外有狗叫。近处有公鸡啼。他想起威尔逊牧师上一个礼拜天的布道，讲的是基督在被卖那一刻的事，讲的是彼得不认他的主[9]，以及鸡叫了三遍。他自己，岂不也是在背弃他的本分——他的家人——他的良知——他的一切吗？他的心思，又在那一片他已经反复趟过的地方兜起圈子来。……
+那声响仿佛是从几个世界之外飘来的——他听见母亲在楼上屋里走动，照料着玛米。他听见街上的声响。几英里外有狗叫。近处有公鸡啼。他想起威尔逊牧师上一个礼拜天的布道，讲的是基督在被卖那一刻的事，讲的是彼得不认他的主，以及鸡叫了三遍。他自己，岂不也是在背弃他的本分——他的家人——他的良知——他的一切吗？他的心思，又在那一片他已经反复趟过的地方兜起圈子来。……
 
 他就这样在地上躺了好几个钟头。街上的声响都歇了。楼上母亲那边也再听不见动静。她熬过了那场劫难，大约已经累极睡过去了。……可他还是一动不动。他听见门厅里那只钟敲了十一下。……他数着钟声，一边纳罕，时间竟仍是用小时、分钟、日子来计量的。……他的灵魂，正如一个正在难产的妇人的身子。……
-
----
-
-> 译注：
->
-> [1] **Jim Crow（吉姆·克劳）**：美国南方种族隔离制度的通称（第1章已注）。此处指南方铁路上隔离黑人的车厢，是制度对黑人之日常屈辱的具体体现。
->
-> [2] **Pontius Pilate（本丢·彼拉多）**：《新约·福音书》中审判耶稣的罗马总督，曾在众人面前「洗手」以示自己对耶稣之死不负责任，成为「推卸罪责」的代名词。此处肯尼思痛斥南方白人明知种族不公，却洗手推卸道义责任。
->
-> [3] **sword of Damocles（达摩克利斯之剑）**：源自希腊传说——叙拉古僭主狄奥尼修斯让廷臣达摩克利斯坐于自己宝座，头顶一柄以单根马鬃悬挂的利剑，喻「权力与荣华之下随时降临的灾祸」。此处喻黑人之于南方种族恐怖体制，日夜头顶悬剑、不知何时落下。
->
-> [4] **Rachel（拉结）**：《旧约·耶利米书》31:15（亦见《马太福音》2:18）载「拉结哭她的儿女，不肯受安慰，因为他们都不在了」，原指以色列民被掳时 Rachel 为后裔悲哭。此处作者以这一典故写哈珀太太为失去儿女而哀号。
->
-> [5] **Cracker（穷白佬）**：美国南方贫苦白人的贬称（第1章已注，本章为肯尼思在盛怒中的痛斥）。此处保留其种族与阶级双重意味。
->
-> [6] **Berseker（原文如此，Berserker 狂战士）**：北欧传说中陷入战斗狂怒、不知痛楚的维京战士。作者此处拼写作 Berseker，系 Berserker 之讹或排版之误，译文从其本义译「狂战士」并附原文。
->
-> [7] **the Huns（匈人）**：一战时期协约国（尤英国）宣传中对德军的蔑称，借五世纪蹂躏欧洲的匈人阿提拉之名妖魔化德国。此处肯尼思反讽：白人以「匈人暴行」开战，自己在佐治亚对黑人所行之兽行，比匈人更甚。
->
-> [8] **Gethsemane（客西马尼）**：《新约》记载耶稣被钉十字架前夜在客西马尼园独自痛苦祈祷之地（《马太福音》26:36–46）。此处喻肯尼思独自经历灵魂最痛苦、最孤独的一夜。
->
-> [9] **Peter denying his Lord, and the cock crowing thrice（彼得不认他的主，及鸡叫三遍）**：《新约·福音书》载，耶稣预言门徒彼得在鸡叫以先要三次不认自己，后皆应验（如《马太福音》26:34、69–75）。此处肯尼思自况：在绝望与恐惧中，他是否也在背弃自己对家人、对良知、对一切的本分，正如彼得在那一夜背弃了他的主。

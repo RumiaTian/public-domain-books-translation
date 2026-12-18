@@ -14,7 +14,7 @@ Dr. Cairn and his son rode ahead, and Sime, with Ali Mohammed, brought up the r
 
 「到金字塔足足还得一个钟头，」凯恩博士说，「别看它显得这么近。」
 
-的确，在紫色的暮霭里，梅杜姆（Méydûm）那座玛斯塔巴（mastabah）式的巨大金字塔虽还隔着足足四英里，看上去却仿佛已经隐隐压临在他们头顶。他们赶着驴子小跑的那条窄径，穿过法尤姆一带肥沃的低地。一行人刚在野狗们一片怒气冲冲的狂吠声中经过一座村子，此刻正循着堤顶的土路前行。前方的绿毯渐渐没入灰色沙海之处，便是沙漠的起点；而在那片沙漠深处，矗立着那座阴郁孤零的建筑——与其说它像出自人手的营造，不如说更像造化的一件诡异造物——埃及学家们将它归于法老斯尼夫鲁（Sneferu）名下。
+的确，在紫色的暮霭里，美杜姆（Méydûm）那座马斯塔巴（mastabah）式的巨大金字塔虽还隔着足足四英里，看上去却仿佛已经隐隐压临在他们头顶。他们赶着驴子小跑的那条窄径，穿过法尤姆一带肥沃的低地。一行人刚在野狗们一片怒气冲冲的狂吠声中经过一座村子，此刻正循着堤顶的土路前行。前方的绿毯渐渐没入灰色沙海之处，便是沙漠的起点；而在那片沙漠深处，矗立着那座阴郁孤零的建筑——与其说它像出自人手的营造，不如说更像造化的一件诡异造物——埃及学家们将它归于法老斯尼夫鲁（Sneferu）名下。
 
 凯恩博士父子骑在前面，西姆则同阿里·穆罕默德（Ali Mohammed）一起，殿着这支小小队伍的后队。
 
@@ -34,7 +34,7 @@ Dr. Cairn and his son rode ahead, and Sime, with Ali Mohammed, brought up the r
 
 「防着什么？」
 
-「罗布，这件事你不可能弄明白。说实话，倘若把我所知道的——不是凭空猜想的，而是确凿知道的——关于梅杜姆金字塔的事情公之于众，我不但要招来全欧洲埃及学家的讥笑，还会被全世界当成疯子。」
+「罗布，这件事你不可能弄明白。说实话，倘若把我所知道的——不是凭空猜想的，而是确凿知道的——关于美杜姆金字塔的事情公之于众，我不但要招来全欧洲埃及学家的讥笑，还会被全世界当成疯子。」
 
 ===Original===
 His son was silent for a time; then:
@@ -104,7 +104,7 @@ Having crossed a narrow wooden bridge, they turned now fully in the direction of
 “This,” answered his father slowly. “The purpose for which I believe him to have come here would detain him at least two days and two nights. I shall say no more about it, because if I am wrong, or if for any reason I am unable to establish my suspicions as facts, you would certainly regard me as a madman if I had confided those suspicions to you.”
 
 ===Chinese===
-跨过一座窄木桥后，他们便全然转向那片巨大的废墟，沿着沟渠对岸的一条小径前行。
+跨过一座窄木桥后，他们便全然转向那片巨大的废墟，沿着沟渠对岸的一条小径前行。他们默默骑行了一阵，罗伯特·凯恩陷入了沉思。
 
 「我想，安东尼奥·费拉拉昨夜当真到过此地，」他忽然说，「尽管我跟不上您的推理。可您凭什么认为他如今还在那里？」
 
@@ -120,7 +120,7 @@ Neither Sime nor Ali Mohammed were of highly strung temperament, neither subject
 The great silence of the desert﻿—a silence like no other in the world; the loneliness, which must be experienced to be appreciated, of that dry and tideless ocean; the traditions which had grown up like fungi about this venerable building; lastly, the knowledge that it was associated in some way with the sorcery, the unholy activity, of Antony Ferrara, combined to chill them with a supernatural dread which called for all their courage to combat.
 
 ===Chinese===
-骑驴从雷卡到梅杜姆金字塔，路程足足要一个半钟头；当一行人越过耕地的边缘、踏上沙漠的沙地时，落日的万丈光华已经融进了埃及紫色的薄暮。那座山岳般的花岗岩巨堆，特有的橙色在月光下泛作一派死气的惨黄，此刻真正显出庞然巨物的规模，宛如一座巨大的方塔，自沙丘上分三层叠起，顶端高出沙漠地面约三百五十英尺。
+骑驴从雷卡到美杜姆金字塔，路程足足要一个半钟头；当一行人越过耕地的边缘、踏上沙漠的沙地时，落日的万丈光华已经融进了埃及紫色的薄暮。那座山岳般的花岗岩巨堆，特有的橙色在月光下泛作一派死气的惨黄，此刻真正显出庞然巨物的规模，宛如一座巨大的方塔，自沙丘上分三层叠起，顶端高出沙漠地面约三百五十英尺。
 
 世间没有什么比这更慑人的了：夜里，远离一切同类，置身于那样一座建筑的阴影之下——它由不知谁人的手、以不知怎样的法子、为不知怎样的目的筑成；因为纵然现代学人智慧再高，这些巍然的遗迹仍是一个神秘民族留给后世的未解之谜。
 
@@ -302,7 +302,7 @@ Sime shuddered.
 ===Chinese===
 「可他要蝙蝠的头颅做什么？」
 
-犬蝠（Cynonycteris），也就是金字塔蝙蝠，鼻旁生有一片叶状的附器。附器里的一个腺体分泌着一种稀罕的油。这种油正是那神香的一味原料——魔法典籍里从不直呼其名的神香。
+「犬蝠（Cynonycteris），也就是金字塔蝙蝠，鼻旁生有一片叶状的附器。附器里的一个腺体分泌着一种稀罕的油。这种油正是那神香的一味原料——魔法典籍里从不直呼其名的神香。」
 
 西姆打了个寒噤。
 

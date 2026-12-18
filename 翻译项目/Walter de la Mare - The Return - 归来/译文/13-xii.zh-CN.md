@@ -33,10 +33,11 @@ Lawford listened in a curious hush that had suddenly fallen over his mind. “�
 “Ah, that settles me again. Don’t they call it an amoeba? But really I am abjectly ignorant of all that kind of stuff. We are *all* we are, and all in a sense we care to dream we are. And for that matter, anything outlandish, bizarre, is a godsend in this rather stodgy life. It is after all just what the old boy said﻿—it’s only the impossible that’s credible; whatever credible may mean.﻿ ﻿…”
 
 ===Chinese===
+
 「可这——这可怜的家伙究竟在搜寻*什么*？还有——唉，他真走的时候，又落得个什么下场？」
 「啊，这可问倒我了！人只能照各自的性情或信念去悬想。格里泽尔说，那是个觅求安宁的可怜的弃魂——说那可怜虫其实是想终于一死，却死不成。萨莉呢，嗅出了罪案。说到底，每一个人是什么？」他兀自说下去；「一大群幽灵——像中国的一匣套盒——一棵棵橡树，曾是橡子，而橡子又出自橡树。死亡在我们身后，不在前头——在我们的祖先身上，一代复一代，往上再往上，直到——」
 「『直到？』」罗福德勉强插了一句。
-「啊，这又把我难住了。他们不是管那叫变形虫么？不过这一路东西，我实在低能得很，一窍不通。我们*就是*我们所是的一切；从某种意义上说，也全是我们甘愿梦想自己所是的一切。再说，任何怪诞离奇之物，在这颇为板滞的生活里都是天赐的恩物。说到底，正如那位老先生所言——唯有不可能之事才可信；至于『可信』是什么意思，随它去罢。……」
+「啊，这又把我难住了。他们不是管那叫变形虫么？不过这一路东西，我实在低能得很，一窍不通。我们*就是*我们所是的一切；从某种意义上说，也全是我们甘愿梦想自己所是的一切。再说，任何怪诞离奇之物，在这颇为板滞的生活里都是天赐的恩物。说到底，正如那位老先生所言——唯有不可能之事才可信；至于『可信』是什么意思，随它去罢……」
 
 ===Original===
 It seemed to Lawford as if the last remark had wafted him bodily into the presence of his kind, blinking, intensely anxious old friend, Mr. Bethany. And what leagues asunder the two men were who had happened on much the same words to express their convictions.
@@ -135,9 +136,10 @@ Lawford hesitated. “Oh, yes,” he said slowly, “it has been noticed﻿—my
 Lawford nodded. Herbert tapped his cigarette on the sill. “Just following up our ludicrous conjecture, you know,” he remarked musingly, “it wasn’t such a bad opportunity for the poor chap.”
 
 ===Chinese===
+
 「你介意这可恶的喧响么？」赫伯特说着，手指搭在敞开的窗扉上。
 「不，不。那么你作何想法？」
-「我亲爱的伙计，我什么想法也没有。这全是再疯狂不过的臆测。比这更离奇的事都曾发生过。这样的事例这里就有几十桩——印成了白纸黑字。我们人类到头来算什么？陶匠手中的泥。我们的身体不过是一份遗产，捆得严严实实、绳索加身。对它的主要机能，我们几乎无从做主。我们连一小片指甲也补换不了。再瞧瞧我们这些脸——其中大多数，对于*任何*一种形像而言，是何等恶劣的嘲弄！可我们知道身体是会变的——年岁、疾病、思想、激情、命数。这证明它们柔顺可塑得出奇。而且哪怕单作一种理论，说凭外界某种暴烈的痉挛似的努力，人的身体*或许*就此改换，也绝非站不住脚。……它以奇特的自发性回应友或敌、微笑或狞嗥。至于我们所谓的自然法则，今天还是纯粹的假定，明天或许就一文不值，只配回炉当废铁。天哪，罗福德，想想人那深不见底的狂妄罢。」他默然吸了一会儿烟。「你说你在那下头睡着了？」
+「我亲爱的伙计，我什么想法也没有。这全是再疯狂不过的臆测。比这更离奇的事都曾发生过。这样的事例这里就有几十桩——印成了白纸黑字。我们人类到头来算什么？陶匠手中的泥。我们的身体不过是一份遗产，捆得严严实实、绳索加身。对它的主要机能，我们几乎无从做主。我们连一小片指甲也补换不了。再瞧瞧我们这些脸——其中大多数，对于*任何*一种形像而言，是何等恶劣的嘲弄！可我们知道身体是会变的——年岁、疾病、思想、激情、命数。这证明它们柔顺可塑得出奇。而且哪怕单作一种理论，说凭外界某种暴烈的痉挛似的努力，人的身体*或许*就此改换，也绝非站不住脚……它以奇特的自发性回应友或敌、微笑或狞嗥。至于我们所谓的自然法则，今天还是纯粹的假定，明天或许就一文不值，只配回炉当废铁。天哪，罗福德，想想人那深不见底的狂妄罢。」他默然吸了一会儿烟。「你说你在那下头睡着了？」
 罗福德点了点头。赫伯特把香烟在窗台上磕了磕。「你知道，不过是顺咱们的荒唐臆想往下推，」他若有所思地说，「对那可怜的家伙来说，那机会倒真不算坏。」
 
 ===Original===
@@ -146,9 +148,10 @@ Herbert glanced reflectively at his companion. “You mustn’t let me tire you,
 “After all, what is this precious dying we talk so much about?” Herbert continued after a while, his eyes restlessly wandering from shelf to shelf. “You remember our talk in the churchyard? We all know that the body fades quick enough when its occupant is gone. Supposing even in the sleep of the living it lies very feebly guarded. And supposing in that state some infernally potent thing outside it, wandering disembodied, just happens on it﻿—like some hungry sexton beetle on the carcase of a mouse. Supposing﻿—I know it’s the most outrageous theorising﻿—but supposing all these years of sun and dark, Sabathier’s emanation, or whatever you like to call it, horribly restless, by some fatality longing on and on just for life, or even for the face, the voice, of some ‘impossible she’ whom he couldn’t get in this muddled world, simply loathing all else; supposing he has been lingering in ambush down beside those poor old dusty bones that had poured out for him such marrowy hospitality﻿—oh, I know it; the dead do. And then, by a chance, one quiet autumn evening, a veritable godsend of a little Miss Muffet comes wandering down under the shade of his immortal cypresses, half asleep, fagged out, depressed in mind and body, perhaps: imagine yourself in his place, and he in yours!” Herbert stood up in his eagerness, his sleek hair shining. “The one clinching chance of a century! Wouldn’t you have made a fight for it? Wouldn’t you have risked the raid? I can just conceive it﻿—the amazing struggle in that darkness within a darkness; like some dazed alien bee bursting through the sentinels of a hive; one mad impetuous clutch at victory; then the appalling stirring on the other side; the groping back to a house dismantled, rearranged, not, mind you, disorganised or disintegrated.﻿ ﻿…” He broke off with a smile, as if of apology for his long, fantastic harangue.
 
 ===Chinese===
+
 「可是照这么说，」罗福德说，仿佛正从一个烛光、轰响的回声与至澄至澈的黑暗织成的梦里，向这个轮廓分明、不动声色的奇怪幽灵说话——「那么，倘是如此，他此刻就在这里了？然而我以名誉担保，哪怕世上我所有的朋友都来矢口否认，我依然故我。记忆清清楚楚、完完整整地一路伸展到童年。我能以非凡的清明看见自己，看见我怎样思考，我的动机以及这一切；尽管有这些我仿佛听得见的嗓音，有这一种想挣脱而去的奇异的渴望，可以说，只想一味前行——是我——是我自己，此刻正从这——这张面具后面同你说话。」
-赫伯特若有所思地瞥了同伴一眼。「你可别让我把你累着了，」他说；「不过即便照咱们的理论，也不必就推论说你自己会受到多大影响。不错，这个萨巴蒂耶的确算得上一号人物。他有一种颇为罕见的生命的渴望，一种一而再、再而三要从经验里榨取并不存在之物的渴求；他似乎永不厌倦于一场堂皇的尝试——要在他的同类身上，尤其在他遇见的女人们身上，寻得那连她们自己——倘若当真怀有——也无法给予的东西。我本想给你看的那本小书，有一部分是自传，还真把这家伙活活立了起来。即便在那里，他也绝对能攫住人的想象。我永远忘不了在查令十字街把他拾到手时那一阵震颤。你要知道，那块古怪的旧墓碑我可是结识多年了。他鲜活至极——全然非我这支拙笔所能描摹，带着一种法兰西式的神采与狂喜。不幸，他的死期我们至多只能框定到两年之内。我不妨这样猜：最后一场毁灭性的梦掠过他，把他往浪头底下多按了一息的呼吸，他便塌了下去。我们知道他自戕了；而此后若还活着，说不定一直懊悔至今。
-「说到底，我们成天挂在嘴边的这桩宝贝的死亡，究竟是什么？」过了一会儿，赫伯特接着说，眼睛不安地从一格书架游移到另一格。「你记得我们在墓园里的那番话罢？我们都知道，身体的主人一去，躯壳衰败得够快的。何况在活人的酣睡里，它守御得何其单薄。再设想，正当这状态，外界某种凶悍有力的东西，无躯游荡，恰恰撞上它——像一只饥饿的埋葬甲虫扑在鼠尸上。设想——我知道这是最无法无天的立论——可是设想这许多年的白昼与黑夜，萨巴蒂耶的流溢之身，随你怎么称呼，惨然不得安生，被某种命数驱迫着，一味渴求生命，或者哪怕只求一张脸、一副嗓音，求那位他在这个浑浊人世求不到的『不可能的她』，对其余一切则一概憎厌；设想他一直潜伏守候在那可怜的尘封老骨近旁——那副骨头，曾为他倾出那样膏腴的款待——哦，这我知道；死者就是这样。而后，碰巧，一个安静秋日的黄昏，一位不折不扣天赐的小玛菲特小姐，半睡半醒、精疲力竭，或许还身心俱沉，信步飘到他那些不朽柏树的荫下：设身处地想想，你处在他的位置，他处在你的位置！」赫伯特兴奋得站起身来，一头光洁的头发发着亮。「百年难得的一锤定音之机！换了你，难道不会拼上一搏？难道不敢冒险一击？我完全能够想见——那黑暗中之黑暗里惊人的搏斗；像一只晕头转向的异乡蜂，硬生生闯过蜂巢的守卫；疯狂地奋力一把，攫向胜利；随后是另一侧那场骇人的骚动；再摸索着回到一座被搬空、被重新布排过的宅子——请注意，并非溃乱，也并未离散。……」他含笑收住话头，仿佛为这番冗长荒诞的宏论致歉。
+赫伯特若有所思地瞥了同伴一眼。「你可别让我把你累着了，」他说；「不过即便照咱们的理论，也不必就推论说你自己会受到多大影响。不错，这个萨巴蒂耶的确算得上一号人物。他有一种颇为罕见的生命的渴望，一种一而再、再而三要从经验里榨取并不存在之物的渴求；他似乎永不厌倦于一场堂皇的尝试——要在他的同类身上，尤其在他遇见的女人们身上，寻得那连她们自己——倘若当真怀有——也无法给予的东西。我本想给你看的那本小书，有一部分是自传，还真把这家伙活活立了起来。即便在那里，他也绝对能攫住人的想象。我永远忘不了在查令十字街把他拾到手时那一阵震颤。你要知道，那块古怪的旧墓碑我可是结识多年了。他鲜活至极——全然非我这支拙笔所能描摹，带着一种法兰西式的神采与狂喜。不幸的是，书里写到他去世前两年就断了。我不妨这样猜：最后一场毁灭性的梦掠过他，把他往浪头底下多按了一息的呼吸，他便塌了下去。我们知道他自戕了；而此后若还活着，说不定一直懊悔至今。」
+「说到底，我们成天挂在嘴边的这桩宝贝的死亡，究竟是什么？」过了一会儿，赫伯特接着说，眼睛不安地从一格书架游移到另一格。「你记得我们在墓园里的那番话罢？我们都知道，身体的主人一去，躯壳衰败得够快的。何况在活人的酣睡里，它守御得何其单薄。再设想，正当这状态，外界某种凶悍有力的东西，无躯游荡，恰恰撞上它——像一只饥饿的埋葬甲虫扑在鼠尸上。设想——我知道这是最无法无天的立论——可是设想这许多年的白昼与黑夜，萨巴蒂耶的流溢之身，随你怎么称呼，惨然不得安生，被某种命数驱迫着，一味渴求生命，或者哪怕只求一张脸、一副嗓音，求那位他在这个浑浊人世求不到的『不可能的她』，对其余一切则一概憎厌；设想他一直潜伏守候在那可怜的尘封老骨近旁——那副骨头，曾为他倾出那样膏腴的款待——哦，这我知道；死者就是这样。而后，碰巧，一个安静秋日的黄昏，一位不折不扣天赐的小玛菲特小姐，半睡半醒、精疲力竭，或许还身心俱沉，信步飘到他那些不朽柏树的荫下：设身处地想想，你处在他的位置，他处在你的位置！」赫伯特兴奋得站起身来，一头光洁的头发发着亮。「百年难得的一锤定音之机！换了你，难道不会拼上一搏？难道不敢冒险一击？我完全能够想见——那黑暗中之黑暗里惊人的搏斗；像一只晕头转向的异乡蜂，硬生生闯过蜂巢的守卫；疯狂地奋力一把，攫向胜利；随后是另一侧那场骇人的骚动；再摸索着回到一座被搬空、被重新布排过的宅子——请注意，并非溃乱，也并未离散……」他含笑收住话头，仿佛为这番冗长荒诞的宏论致歉。
 
 ===Original===
 Lawford sat listening, his eyes fixed on Herbert’s colourless face. There was not a sound else, it seemed, than that slightly drawling scrupulous voice poking its way amid a maze of enticing, baffling thoughts. Herbert turned away with a shrug. “It’s tempting stuff,” he said, choosing another cigarette. “But anyhow, the poor beggar failed.”
@@ -168,9 +171,10 @@ Lawford sat cold and still. “It’s no good, no good,” he said, “I don’t
 “Well,” said Herbert with a faint smile, “that depends on your definition of the word. He wasn’t a flunkey, a fool, or a prig, if that’s what you mean. He wasn’t perhaps on Mrs. Grundy’s visiting list. He wasn’t exactly gregarious. And yet in a sense that kind of temperament is so rare that Sappho, Nelson, and Shelley shared it. To the stodgy, suety world of course it’s little else than sheer moonshine, midsummer madness. Naturally, in its own charming and stodgy way the world kept flicking cold water in his direction. Naturally it hissed.﻿ ﻿… I shall find the book. You shall have the book; oh yes.”
 
 ===Chinese===
+
 赫伯特纵容地一笑。「倘若对一件纯属悬想的东西，人*当真*能怀有什么意思的话。你瞧，我不过是想平心静气地看这件事。我们太容易做纯粹重复的奴隶了。这便是人生——你的和我的——一种*真空中的充实体*（*plenum in vacuo*）。唯有当我们开始偷听；当什么东西出了岔子；当『意外』边关上的哪一名哨兵嘶声喝问一句『*Qui vive*？』——来者何人——唯有那时我们才开始发问；才开始戳一戳我们的市政老爷，拧一拧我们国王的腿肚。唉，那一个根本的问题——我们究竟是身体的囚徒、奴隶、承业者、受造之物，还是创造者？是堕落的天使，还是可怕的尘土？——除了各人自己满意，又有谁能替谁作答？至于同一性、相似、人格，我们所有的不过是邻人的一点颔首，外加一段正在褪色的记忆。不，古老的童话更懂得其中三昧；而巫术终归是巫术，直到全书卷终。老实说——当然，仅仅依着那一番理论，罗福德——我不免这样想：萨巴蒂耶的那场突袭，只成功到把他的印痕留在蜡上的地步。当然，这并不就意味着必然到此为止。它可能——说不定此刻正在渐渐淡去。它也可能，你知道，需要被驱逐出去——用鞭子和蝎子鞭。它也可能，或许，正往里渗透。」
 罗福德冷冷地一动不动坐着。「没用了，没用了，」他说，「我不明白；我跟不上你。我一向愚蠢，一向褊狭而自以为是。这些事在我眼里，从来不过是老太婆的传闻。如今我可得付出代价了。还有这位尼古拉斯·萨巴蒂耶；你说他是个恶棍？」
-「唔，」赫伯特淡淡一笑，「那要看你对这个词下什么定义了。他不是奴才，不是蠢货，也不是自命不凡的道学先生——倘若你指的是这个。他多半也不在格伦迪太太的访客名册上。他也说不上合群。然而在某种意义上，那一类气质如此罕见，连萨福、纳尔逊和雪莱都与它共有。在板结油腻的世人眼里，这当然无非是纯粹的空想、仲夏的癫狂。于是自然，这个世界以它那又迷人又板结的方式，不断朝他泼冷水。于是自然，它嘘了他。……我会找到那本书的。你会看到那本书；哦，一定。」
+「唔，」赫伯特淡淡一笑，「那要看你对这个词下什么定义了。他不是奴才，不是蠢货，也不是自命不凡的道学先生——倘若你指的是这个。他多半也不在格伦迪太太的访客名册上。他也说不上合群。然而在某种意义上，那一类气质如此罕见，连萨福、纳尔逊和雪莱都与它共有。在板结油腻的世人眼里，这当然无非是纯粹的空想、仲夏的癫狂。于是自然，这个世界以它那又迷人又板结的方式，不断朝他泼冷水。于是自然，水浇上去便嘶嘶作响……我会找到那本书的。你会看到那本书；哦，一定。」
 
 ===Original===
 “There’s only one more question,” said Lawford in a dull, slow voice, stooping and covering his face with his hands. “I know it’s impossible for you to realise﻿—but to me time seems like that water there, to be heaping up about me. I wait, just as one waits when the conductor of an orchestra lifts his hand and in a moment the whole surge of brass and wood, cymbal and drum will crash out﻿—and sweep me under. I can’t tell you Herbert, how it all is, with just these groping stirrings of that mole in my mind’s dark. You say it may be this face, working in! God knows. I find it easy to speak to you﻿—this cold, clear sense, you know. The others feel too much, or are afraid, or﻿—Let me think﻿—yes, I was going to ask you a question. But no one can answer it.” He peered darkly, with white face suddenly revealed between his hands. “What remains now? Where do *I* come in? What is there left for *me* to do?”

@@ -10,9 +10,10 @@ Soon four strong men ran forth from the center wigwam toward the hillock, where 
 They reached the side of the stranger, but he did not heed them. Proud and silent he gazed upon the cone-shaped wigwams beneath him. Spreading a handsomely decorated buffalo robe before the man, two of the warriors lifted him by each shoulder and placed him gently on it. Then the four men took, each, a corner of the blanket and carried the stranger, with long proud steps, toward the chieftain’s teepee.
 
 ===Chinese===
+
 一个身穿鹿皮衣的汉子坐在小丘顶上。落日的余晖照得他手中一张硬弓铮亮。他的脸转向山脚下那座圆形的营地。他走了长长的路才到这里，正等着首领手下的人发现他。
 
-不多时，四条健壮的汉子从营地中央的大棚屋（wigwam）里朝小丘跑来，挎长弓的汉子正坐在那儿。
+不多时，四条健壮的汉子从营地中央的棚屋（wigwam）里朝小丘跑来，挎长弓的汉子正坐在那儿。
 
 「他就是来射红鹰的复仇者。」跑来的人们彼此喊道，一边弓着身子，两臂齐挥。
 
@@ -70,9 +71,10 @@ Indignant at the bold impostor, the wrathful eyes of the chieftain snapped fire 
 In the meanwhile strong men seized Iktomi and dragged him by his long hair to the hilltop. There upon a mock-pillared grave they bound him hand and feet. Grownups and children sneered and hooted at Iktomi’s disgrace. For a half-day he lay there, the laughingstock of the people. Upon the arrival of the real avenger, Iktomi was released and chased away beyond the outer limits of the campground.
 
 ===Chinese===
+
 第一支箭射上天空时，焦急观望的人们赶紧伸手捂住那半出口的「哎呀」声。第二支、第三支箭也接连飞起，却离那红鹰差着老大一截——它满不在乎地懒洋洋翱翔着，底下是那个挎长弓的小个子汉子。他的箭全都白白射光了。「哎呀！我的毯子蹭了胳膊肘，把箭的路数带偏了！」人们朝他围拢来时，陌生人这么说。
 
-正当这个当口，一个骑马的女子在首领的帐篷前勒住了小马。她不是别人，正是割断绳索、放走那个被缚在树上之人的年轻女子！
+正当这个当口，一个骑马的女子在首领的帐篷前勒住了小马。她不是别人，正是劈开树皮、放走那个被缚在树上之人的年轻女子！
 
 她讲述着那件事，首领垂着头听。「路上我跟他擦肩而过。他就快到了！」她末了说。
 

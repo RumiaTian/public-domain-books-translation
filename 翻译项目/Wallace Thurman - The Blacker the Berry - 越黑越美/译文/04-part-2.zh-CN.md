@@ -24,7 +24,8 @@ She must go to sleep for another hour, for she wished to look “pert” when sh
 It did seem strange, this being in Harlem when only a few weeks before she had been over three thousand miles away. Time and distance—strange things, immutable, yet conquerable. But was time conquerable? Hadn’t she read or heard somewhere that all things were subject to time, even God? Yet, once she was there and now she was here. But even at that she hadn’t conquered time. What was that line in Cullen’s verse, “I run, but Time’s abreast with me?” She had only traversed space and defied distance. This suggested a more banal, if a less arduous thought tangent. She had defied more than distance, she had defied parental restraint—still there hadn’t been much of that—friendly concern—there had been still less of that, and malicious, meddlesome gossip, of which there had been plenty. And she still found herself unable to understand why two sets of people in two entirely different communities should seemingly become almost hysterically excited because she, a woman of twenty-one, with three years’ college training and ample sophistication in the ways of sex and self-support, had decided to take a job as an actress’ maid in order to get to New York. They had never seemed interested in her before.
 
 ===Chinese===
-她统共给家里写过两封信。这在她看来完全没什么不妥。那边她谁也不挂心，除了乔舅舅，而她盘算着，他既要再婚，必定忙得不可开交，哪有工夫惦记她。她唯一放心不下的，是那副可怜景象：母亲、舅舅和表姐得现编些谎话，去应付问东问西的朋友。好吧，今天就写，当然，前提是她还没开始上班；八点钟必须起床——闹钟定了吗？——然后奔职业介绍所去。银行里她只剩三十五美元，要是进项不补上，为了付房租，她说不定得收回对约翰的那番宣言。
+
+她统共给家里写过两封信。这在她看来完全没什么不妥。那边她谁也不挂心，除了乔舅舅，而她盘算着，他既要再婚，必定忙得不可开交，哪有工夫惦记她。她唯一放心不下的，是那副可怜景象：母亲、舅舅和表弟得现编些谎话，去应付问东问西的朋友。好吧，今天就写，当然，前提是她还没开始上班；八点钟必须起床——闹钟定了吗？——然后奔职业介绍所去。银行里她只剩三十五美元，要是进项不补上，为了付房租，她说不定得收回对约翰的那番宣言。
 
 她还得再睡一个钟头，因为去谋职时她想显得“俏丽精神”（pert），尤其是她想谋的那类差事；而她非谋到想谋的差事不可，好向博伊西和洛杉矶那些人证明：她辍了学、离开了家、抛开一切跑到纽约来，是完全有道理的。他们都纳闷她来干什么。如今她自己到了这儿，也纳闷起来。可在动身那一刻，只要能逃开那所可恨的南加州大学，逃开回家这条更可怕的退路，天涯海角她都肯去。家？那从来就不是个家。
 
@@ -191,11 +192,13 @@ A heavy set, dark-brown-skinned woman, with full, flopping breasts, and extra wi
 *R-r-ring.* “’Lo, yes. What? Come down to the office. I can’t sell jobs over the wire.”
 
 ===Chinese===
+
 一个身材粗壮、深棕色皮肤的女人，奶子丰满耷拉，屁股格外宽大，从一把嫌窄的椅子里扭着挪下来，怯生生地摇晃着走到桌前。
 
-“去西端大道一户人家干不干？半天清洁工，一小时五毛，九个房间，成不？好嘞？喂，姑娘这就派过去。再见。两个半钟头，萨迪，地址在这儿。快去吧，别磨蹭。”
+“去西端大道一户人家干不干？半天清洁工，一小时五毛，九个房间，成不？好嘞？喂，姑娘这就派过去。再见。两块半，萨迪，地址在这儿。快去吧，别磨蹭。”
 
 *铃——铃——*“喂，是。什么？上所里来谈。电话里我可卖不成活儿。”
+
 ===Original===
 Emma Lou began to see the humor in this sordid situation, began to see something extremely comic in all these plaintive, pitiful-appearing colored folk, some greasy, some neat, some fat, some slim, some brown, some black (why was there only one mulatto in this crowd?), boys and men, girls and women, all single-filing up to the desk, laconically answering laconic questions, impertinently put, showing thanks or sorrow or indifference, as their cases warranted, paying off promptly, or else seeking credit, the while the Jewish overseer of the dirty, dingy office asserted and reasserted her superiority.
 
@@ -242,9 +245,10 @@ The rear door opened. A slender, light-brown-skinned boy, his high cheekbones de
 The rear door opened again and a lady with a youthful brown face and iron-gray hair sauntered in and sat down in the swivel chair before the desk. Immediately all talk in the outer office ceased. An air of anticipation seemed to pervade the room. All eyes were turned toward her.
 
 ===Chinese===
+
 椅子全坐满了，还有三个人在桌边站成排。埃玛·卢排到队尾。别无他法。说实在的，进了门她也只能做到这一步——再从外头塞一个人进来，这屋子也容不下了。这间铺子照旧又吵又热，充斥着彼此冲撞的体味。书桌上方角落里那台嗡嗡作响的电扇，任凭怎么呼呼地转，也扇不出一丝风来。
 
-后门开了。一个瘦长的浅棕色皮肤的小伙子走了出来，高额骨上缀着黑头粉刺，一身紧巴巴的爵士装——高腰线、单排一粒扣的上衣、喇叭裤——把他瘦长的身条裹得愈发分明。他咧着大嘴笑，一只手捏着帽子，另一只手捏一条粉红纸片。他侧着膀子挤到大门，一转眼没影了。
+后门开了。一个瘦长的浅棕色皮肤的小伙子走了出来，高颧骨上缀着黑头粉刺，一身紧巴巴的爵士装——高腰线、单排一粒扣的上衣、喇叭裤——把他瘦长的身条裹得愈发分明。他咧着大嘴笑，一只手捏着帽子，另一只手捏一条粉红纸片。他侧着膀子挤到大门，一转眼没影了。
 
 “准是找着活儿了，”有人搭话。“也该轮着他了，”另一个声音说，“他说他在这儿干坐了一个星期。”
 
@@ -505,11 +509,12 @@ Mrs. Blake grinned across the desk at Emma Lou. “Your folks won’t do, honey.
 “Do you have many like that?”
 
 ===Chinese===
+
 “我一直想跟你说的就是这个。”
 
 “行吧。”他总算走了出去。
 
-布莱克太太隔着桌子朝埃玛·卢咧嘴一笑：“你那几位保人可不成啊，亲爱的。”
+布莱克太太隔着桌子朝埃玛·卢咧嘴一笑：“咱们自己人真叫人没办法，亲爱的。”
 
 “这样的人你这儿多吗？”
 
@@ -580,7 +585,8 @@ Emma Lou opened the door to their office, consisting of one medium-sized outer r
 “Sit down a moment, won’t you, please? Mr. Angus is out but I’ll inform Mr. Brown that you are here.” She picked a powder puff from an open side drawer in her desk, patted her nose and cheeks, then got up and crossed the office to enter cubby hole number one. Emma Lou observed that she, too, looked “pert” in a trim, blue suit and high-heeled patent leather oxfords—
 
 ===Chinese===
-埃玛·卢推开他们事务所的门：一间中等大小的外间，窗子朝139街，还有两个小隔间，窗子朝第七大道。外间坐着两个姑娘。一个忙着打字；另一个从桌子上方透过窗子，望向139街那条绿树成荫的贵族气派小街。两人都满怀期待地抬起头。埃玛·卢注意到她们浅色皮肤扑粉后的光洁，和那剪成齐颈短发、烫出马塞尔波浪的棕色头发的卷曲。她们是姐妹吗？不大像，两人的眉眼毫无相似之处。可那肤色，那棕发——。
+
+埃玛·卢推开他们事务所的门：一间中等大小的外间，窗子朝139街，还有两个小隔间，窗子朝第七大道。外间坐着两个姑娘。一个忙着打字；另一个从桌子上方透过窗子，望向139街那条绿树成荫的贵族气派小街。两人都满怀期待地抬起头。埃玛·卢注意到她们浅色皮肤扑粉后的光洁，和那剪成齐颈短发、烫出马塞尔波浪的棕色头发的卷曲。她们是姐妹吗？不大像，两人的眉眼毫无相似之处。可那肤色，那棕发——
 
 “有什么要帮忙的吗？”闲着的那位开了口，另一位也停下了在打字机键上啄个不停的指尖。埃玛·卢心里一轻快。
 
@@ -749,9 +755,10 @@ Emma Lou experienced a feeling of resentment, then, realizing how ridiculous it 
 Seventh Avenue was becoming more crowded now. Schoolchildren were out for their lunch hour, corner loafers and pool-hall loiterers were beginning to collect on their chosen spots. Knots of people, of no particular designation, also stood around talking, or just looking, and there were many pedestrians, either impressing one as being in a great hurry, or else seeming to have no place at all to go. Emma Lou was in this latter class. By now she had reached 142nd Street and had decided to cross over to the opposite side and walk south once more. Seventh Avenue was a wide, well-paved, busy thoroughfare, with a long, narrow, iron fenced-in parkway dividing the east side from the west. Emma Lou liked Seventh Avenue. It was so active and alive, so different from Central Avenue, the dingy main street of the black belt of Los Angeles. At night it was glorious! Where else could one see so many different types of Negroes? Where else would one view such a heterogeneous ensemble of mellow colors, glorified by the night?
 
 ===Chinese===
+
 这时埃玛·卢正走过140街附近一家理发店。一群男人站在那儿，头顶一幅巨大的黑白招牌，上书：“剪短发五角；理发两角五。”他们正朝三个女学生吹口哨——姑娘们约莫十四五岁，一路扭着腰肢咯咯直笑。埃玛·卢撇了撇嘴。哈莱姆的街头，这路光景多的是。她意味深长地瞪了那伙男人一眼，一时忘了他们也好、姑娘们也好，干什么都与她无干。可他们没留意她。他们正忙着跟那几只鲜嫩的小雏儿调笑，哪顾得上别的。
 
-埃玛·卢心里泛起一阵愤懑，随即又觉出这一切有多可笑，一笑置之，重新想起约翰来。她纳闷自己怎么会委身于他。是冷冰冰地偿付他那一番好心的护花之情？大概是吧。约翰不是她中意的类型。他太矮胖、太黑，一看就是乔治亚州摘棉花出身的。他大字不识，这个她可受不了，因为她喜欢的是那种看着聪明伶俐、瘦长条、浅棕色皮肤的男人，就像，唔……就像正打这儿走过的这一位。她放胆欣赏他。他看了她一眼，目光又越过她，走远了。
+埃玛·卢心里泛起一阵愤懑，随即又觉出这一切有多可笑，一笑置之，重新想起约翰来。她纳闷自己怎么会委身于他。是冷冰冰地偿付他那一番好心的护花之情？大概是吧。约翰不是她中意的类型。他太矮胖、太黑，一看就是佐治亚州摘棉花出身的。他大字不识，这个她可受不了，因为她喜欢的是那种看着聪明伶俐、瘦长条、浅棕色皮肤的男人，就像，唔……就像正打这儿走过的这一位。她放胆欣赏他。他看了她一眼，目光又越过她，走远了。
 
 第七大道这会儿越来越拥挤。学生们放午饭钟出来了，街角的闲汉和弹子房里的游手好闲之辈也开始在他们各自相中的地界聚拢。一团一团的人，说不上是什么名目，也站在四下里聊天，或者只是张望；行人很多，有的给人风风火火赶路的印象，有的则仿佛根本无处可去。埃玛·卢属于后一类。这时她已走到142街，决意过到对面，再往南走。第七大道是一条宽阔平整、熙来攘往的大道，一道狭长的铁栏围起的绿带把东侧和西侧分开。埃玛·卢喜欢第七大道。它这样热闹、这样有生气，同洛杉矶黑人区那条灰扑扑的主街中央大道全然两样。到了夜里，它更是气象万千！还有哪儿能见到这么多形形色色的黑人？还有哪儿能一眼望见如此驳杂的一族柔和肤色，被夜色烘托得熠熠生辉？
 

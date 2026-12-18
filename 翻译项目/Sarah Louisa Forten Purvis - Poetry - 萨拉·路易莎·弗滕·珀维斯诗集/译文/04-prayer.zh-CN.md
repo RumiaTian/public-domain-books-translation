@@ -51,7 +51,7 @@ Forgets awhile his slavish fear;
  它使灵魂与基督相连；
  
 
- 人俯首屈膝，
+ 人倾心屈膝，
  
 
  便在祷告中知道自己自由。

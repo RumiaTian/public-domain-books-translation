@@ -306,7 +306,7 @@ Presently Hanky said to my father quite civilly, “And what, my good man, do yo
 “I have had enough of them; tomorrow morning I shall take them with me to the Blue Pool, and drop them into it.”
 
 ===Chinese===
-「都在这儿，老爷。」说着他钻进树林，回来时捧着毯子、比利壶、白铁杯、茶叶，还有那袋天然金块——他一直把这些搁在随手可取的地方。
+「都在这儿，老爷。」说着他钻进树林，回来时捧着毯子、比利壶、小铁杯、茶叶，还有那袋天然金块——他一直把这些搁在随手可取的地方。
 
 「这可真古怪。」汉基说。自打听说此人时不时还杀人，他对父亲已渐渐生出几分惧意。
 

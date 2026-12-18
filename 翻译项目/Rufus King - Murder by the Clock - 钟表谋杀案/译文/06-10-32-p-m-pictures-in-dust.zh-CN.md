@@ -16,7 +16,7 @@ Cassidy went even further. “It’s sacrilege,” he said.
 ===Chinese===
 瓦尔考中尉困惑地盯着那张苍白的脸看了一瞬。
 
-“你什么意思，卡西迪（Cassidy）？”他说。
+“你什么意思，卡西迪？”他说。
 
 “对天发誓，中尉，我说的就是字面上的意思。”
 
@@ -24,7 +24,7 @@ Cassidy went even further. “It’s sacrilege,” he said.
 
 卡西迪还更进一步。“这是亵渎。”他说。
 
-“胡说，”瓦尔考中尉厉声道，“你纯粹是误解了沃思医生（Dr. Worth）。恩迪科特先生也许根本就没死，只是处于某种强直性昏厥的状态。卡西迪，没有人能把死者唤回人间。”
+“胡说，”瓦尔考中尉厉声道，“你纯粹是误解了沃思医生。恩迪科特先生也许根本就没死，只是处于某种强直性昏厥的状态。卡西迪，没有人能把死者唤回人间。”
 
 ===Original===
 “I’m glad to hear you say so, sir.”
@@ -68,7 +68,7 @@ Andrews was alone. He stood near the bed upon which Endicott had been placed, lo
 ===Chinese===
 屋内的景象刺眼得惊人。所有灯上的灯罩都已被摘了下来，家具陈设的每一处细节，都在那惨白的灯光下格外分明地凸显出来。
 
-安德鲁斯（Andrews）独自一人。他站在那张安放着恩迪科特的床边，一脸颇受震动的茫然，望着那具躯体。瓦尔考中尉走到他身旁。一条毛毯一直拉到恩迪科特的下颌，露在外面的那张脸看上去很有些像蜡做的——纹丝不动——的的确确像是个死人的脸。
+安德鲁斯独自一人。他站在那张安放着恩迪科特的床边，一脸颇受震动的茫然，望着那具躯体。瓦尔考中尉走到他身旁。一条毛毯一直拉到恩迪科特的下颌，露在外面的那张脸看上去很有些像蜡做的——纹丝不动——的的确确像是个死人的脸。
 
 ===Original===
 “This is the damnedest thing, Valcour.”
@@ -212,7 +212,7 @@ The two branches would then compare notes, and if a satisfactory amount of evide
 Lieutenant Valcour was glad that in the present instance the homicide chief had felt it useless to set in motion the machinery of the second branch until more definite developments should occur. The case interested him. Mrs. Endicott interested him﻿—her astonishing beauty, her mind, her contradictions﻿—Roberts﻿—Marge Myles﻿—three women who offered an assurance of satisfying an almost blatant curiosity he possessed for discovering the source springs of human behaviour. This talk about reviving Endicott and Endicott himself making a statement﻿—well, perhaps. But until it was accomplished he preferred to think of Endicott as a corpse, the case a definite homicide, and of possible suspects right in the house.
 
 ===Chinese===
-瓦尔考中尉很高兴，在眼下这桩案子里，凶杀科科长觉得在更确切的事态出现之前，启动第二个分支的那台机器纯属徒劳。这案子引起了他的兴趣。恩迪科特夫人引起了他的兴趣——她那惊人的美貌、她的头脑、她的自相矛盾——罗伯茨（Roberts）——玛吉·迈尔斯——三个女人，这三个人担保能让他满足，能满足他那几乎算得上直白外露的好奇心，去探究人类行为背后那眼源之泉。这番让恩迪科特起死回生、由恩迪科特本人亲口作证的议论——好吧，也许成。但在它成为事实之前，他宁可暂且把恩迪科特当作一具尸体，把这案子当作一桩确凿的凶杀，把可能的嫌疑人就放在这幢房子里去想。
+瓦尔考中尉很高兴，在眼下这桩案子里，凶杀科科长觉得在更确切的事态出现之前，启动第二个分支的那台机器纯属徒劳。这案子引起了他的兴趣。恩迪科特夫人引起了他的兴趣——她那惊人的美貌、她的头脑、她的自相矛盾——罗伯茨——玛吉·迈尔斯——三个女人，这三个人担保能让他满足，能满足他那几乎算得上直白外露的好奇心，去探究人类行为背后那眼源之泉。这番让恩迪科特起死回生、由恩迪科特本人亲口作证的议论——好吧，也许成。但在它成为事实之前，他宁可暂且把恩迪科特当作一具尸体，把这案子当作一桩确凿的凶杀，把可能的嫌疑人就放在这幢房子里去想。
 
 ===Original===
 Lieutenant Valcour concentrated his attention upon the cupboard. There were shelves along the back of it, the lowest one being at the height of a man’s head. Numerous suits of clothes were hanging from beneath this lowest shelf. He stood on the chair and played his flashlight along the top of it. There was nothing there but an accumulation of dust. He felt a distinct and highly satisfactory thrill when he noted that streaks showed where the dust had very recently been rubbed away, as if somebody had deliberately wiped both his hands in it. It linked with the dirty cake of soap. Andrews had said nothing about the streaks. It was pretty obvious that the Central Office men had overlooked them﻿—had casually observed that the shelves were empty and had let the matter go at that.

@@ -124,7 +124,7 @@ After breakfast, Tonnison sent him off again on the same errand, while we sat an
 The substance of this knowledge was, that, in the “ancient man’s” youth—and goodness knows how long back that was—there had stood a great house in the center of the gardens, where now was left only that fragment of ruin. This house had been empty for a great while; years before his—the ancient man’s—birth. It was a place shunned by the people of the village, as it had been shunned by their fathers before them. There were many things said about it, and all were of evil. No one ever went near it, either by day or night. In the village it was a synonym of all that is unholy and dreadful.
 
 ===Chinese===
-早饭后，通尼森又派他去办同一桩差，我们坐着抽烟。他去了约莫三刻钟，回来时显然打听到了些东西。原来他同村里一位年迈的老人（the ancient man）攀谈上了；关于那座怪宅，这老人所知道的——虽然也不过那么一丁点——大概比世上任何活人都多。
+早饭后，通尼森又派他去办同一桩差，我们坐着抽烟。他去了约莫三刻钟，回来时显然打听到了些东西。原来他同村里那位老人（the ancient man）攀谈上了；关于那座怪宅，这老人所知道的——虽然也不过那么一丁点——大概比世上任何活人都多。
 
 这些见闻的要旨是：在那位「老人」年轻的时候——天晓得那是多少年以前——花园正中原本矗立着一座大宅，如今只余下那一角残垣。那宅子早已空置多年；早在那位老人出生之前好些年就空了。那是村里人避之惟恐不及的地方，一如他们的父辈先前躲避它那样。关于它流传着种种说法，而种种皆是凶邪。无论白天黑夜，谁也不肯走近它半步。在村子里，它是一切不洁与可怖之物的代名词。
 

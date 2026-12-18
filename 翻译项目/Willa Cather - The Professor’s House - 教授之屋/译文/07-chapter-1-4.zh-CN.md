@@ -34,11 +34,12 @@ Rosamond smiled, unconvinced. "Papa, don't joke with me. I've come to talk about
 "Oh, yes, I am when you're sarcastic. You musn't be today, please. Louie and I have often talked this over. We feel strongly about it. He's often been on the point of blurting out with it, but I've curbed him. You don't always approve of Louie and me. Of course it was only Louie's energy and technical knowledge that ever made Tom's discovery succeed commercially, but we don't feel that we ought to have all the returns from it. We think you ought to let us settle an income on you, so that you could give up your university work and devote all your time to writing and research. That is what Tom would have wanted."
 
 ===Chinese===
+
 「奥古斯塔那些旧东西东一件西一件的，还有那些落满灰的旧模型？她怎么不至少把它们从您这儿搬走呢？」
 「嗳，它们凭着多年的老资格，有权待在这儿。这也是它们的屋子。我可不想在去湖边那条路上的哪个垃圾堆里撞见它们。它们让我想起你们还是小姑娘的那些年，你们头一回赴宴的礼服夜里常常挂在它们身上，我就在那时干活。」
 罗莎蒙德笑了笑，并不信服。「爸爸，别同我打趣了。我来是要谈一件正经事的，很难开口。您知道，我有点儿怕您。」她垂下那双幽幽的、迷人的眼睛。
 「怕我？哪里话！」
-「哦，是的，您讽刺人的时候我就怕。今天请您千万别这样。路易和我常商量这件事。我们心里很过意不去。他好几次差点要脱口而出，都被我拦住了。您并不总是赞同路易和我。固然，汤姆那项发现能在商业上办成，靠的全是路易的精力和专门知识，可我们并不觉得这笔进益全该归我们。我们想，您该让我们给您定一笔年金，这样您就可以辞去大学的差事，把全部时间用在写作和研究上。这也是汤姆所愿意的。」
+「哦，是的，您讽刺人的时候我就怕。今天请您千万别这样。路易和我常商量这件事。我们对此看得很重。他好几次差点要脱口而出，都被我拦住了。您并不总是赞同路易和我。固然，汤姆那项发现能在商业上办成，靠的全是路易的精力和专门知识，可我们并不觉得这笔进益全该归我们。我们想，您该让我们给您定一笔年金，这样您就可以辞去大学的差事，把全部时间用在写作和研究上。这也是汤姆所愿意的。」
 
 ===Original===
 St. Peter rose quickly, with the light, supple spring he had when he was very nervous, crossed to the window, wide on its hook, and half closed it. "My dear daughter," he said decisively, when he had turned round to her, "I couldn't possibly take any of Outland's money."
@@ -71,7 +72,8 @@ His daughter looked perplexed and a little resentful.
 "You had no choice. For you it was settled by his own hand. Your bond with him was social, and it follows the laws of society, and they are based on property. Mine wasn't, and there was no material clause in it. He empowered you to carry out all his wishes, and I realize that you have responsibilities—but none toward me. There is Rodney Blake, of course, if he should ever turn up. You keep up some search for him?"
 
 ===Chinese===
-她父亲又站了起来，带着那种戒备的、紧张的动作。「一句话说完，罗莎蒙德，你要明白：他欠我的，并不比欠他的更多。再没有什么比这更叫我痛心了——听见我家里的什么人说着话，仿佛我们对那个年轻人做过什么了不起的事，造就了他，成全了他似的。我教了一辈子的书，只遇见过一颗非凡的头脑；若非如此，我大好的年华便几乎算是虚掷了。至于我和汤姆·奥特兰之间，决不能有钱的问题。我说不清自己对此究竟是怎样的感觉，可那样做，总好像会损毁我对他的回忆，会让我生命中那段插曲，也像别的种种一样变得平庸无奇。而那于我将是一大损失。我拒绝你的提议，纯粹是出于自私；我与奥特兰的友谊，是我唯一不肯被译成庸俗文字的一件事。」
+
+她父亲又站了起来，带着那种戒备的、紧张的动作。「一句话说完，罗莎蒙德，你要明白：他欠我的，并不比我欠他的更多。再没有什么比这更叫我痛心了——听见我家里的什么人说着话，仿佛我们对那个年轻人做过什么了不起的事，造就了他，成全了他似的。我教了一辈子的书，只遇见过一颗非凡的头脑；若非如此，我大好的年华便几乎算是虚掷了。至于我和汤姆·奥特兰之间，决不能有钱的问题。我说不清自己对此究竟是怎样的感觉，可那样做，总好像会损毁我对他的回忆，会让我生命中那段插曲，也像别的种种一样变得平庸无奇。而那于我将是一大损失。我拒绝你的提议，纯粹是出于自私；我与奥特兰的友谊，是我唯一不肯被译成庸俗文字的一件事。」
 他女儿一脸茫然，又带着几分怨气。
 「有时候，」她低声说，「我觉得您是认为，连我也不该收下那笔钱。」
 「你别无选择。对你而言，那是他亲手定的。你与他的纽带是世间的纽带，遵循世间的法则，而这些法则，是以财产为根基的。我与他的纽带不是那样，其中并无任何物质的条款。他授权你替他实现所有的心愿，我也明白你有你的责任——可这些责任里，没有一桩是对着我的。当然，还有罗德尼·布雷克（Rodney Blake），万一他哪天露面的话。你们还在四处找他？」
@@ -97,8 +99,9 @@ He didn't in the least understand his older daughter. Not that he pretended to u
 She had been much quicker at her lessons than Rosie, and very clever at watercolour portrait sketches. She had done several really good likenesses of her father—one, at least, was the man himself. With her mother she had no luck. She tried again and again, but the face was always hard, the upper lip longer than it seemed in life, the nose long and severe, and she made something cold and plaster-like of Lillian's beautiful complexion. "No, I don't see Mamma like that," she used to say, throwing out her chin. "Of course I don't! It just comes like that." She had done many heads of her sister, all very sentimental and curiously false, though Louie Marsellus protested to like them. Her drawing-teacher at the university had urged Kathleen to go to Chicago and study in the life classes at the Art Institute, but she said resolutely: "No, I can't really do anybody but Papa, and I can't make a living painting him."
 
 ===Chinese===
+
 他一点也不了解他的大女儿。倒不是他自称了解凯瑟琳（Kathleen）；可他通常总能料到她对事情会怎么想，而且她一向似乎比罗莎蒙德更需要他的庇护。她在大学念书那会儿，他偶尔会看见她独自穿过校园，低着头、缩着肩顶着风走，暖手筒贴着脸，窄窄的裙子紧紧贴在身上。她那急急的步子、那神气地微微昂起的小脑袋里，有一种太倔强、太「我自个儿能行」的东西；他不喜欢这样，心里忽然一阵酸。他总是喊住她，赶上她，硬让她挽上自己的臂膀，乖乖顺顺的。
-她做功课比罗西快得多，画水彩人像速写也十分灵巧。她给父亲画过几幅着实传神的像——至少有一幅，画的就是他本人。给母亲画像时，她却怎么也不走运。她一试再试，可那张脸总是画得生硬，上唇比本人看着长，鼻子又长又严厉，把莉莲（Lillian）那美丽的肤色画得有些冰冷、像石膏似的。「不，我眼里的妈妈不是那样的，」她常常扬起下巴说，「当然不是！它就是画成这样。」她给姐姐画过许多头像，幅幅多愁善感，又古怪地失真，尽管路易斯·马塞勒斯（Louie Marsellus）一口咬定说他喜欢。她在大学的绘画老师曾劝凯瑟琳到芝加哥去，进艺术学院的写生班学习，可她坚决地说：「不，除了爸爸，我谁也真画不好，而靠画爸爸是养不活自己的。」
+她做功课比罗西快得多，画水彩人像速写也十分灵巧。她给父亲画过几幅着实传神的像——至少有一幅，画的就是他本人。给母亲画像时，她却怎么也不走运。她一试再试，可那张脸总是画得生硬，上唇比本人看着长，鼻子又长又严厉，把莉莲（Lillian）那美丽的肤色画得有些冰冷、像石膏似的。「不，我眼里的妈妈不是那样的，」她常常扬起下巴说，「当然不是！它就是画成这样。」她给姐姐画过许多头像，幅幅多愁善感，又古怪地失真，尽管路易·马塞勒斯（Louie Marsellus）一口咬定说他喜欢。她在大学的绘画老师曾劝凯瑟琳到芝加哥去，进艺术学院的写生班学习，可她坚决地说：「不，除了爸爸，我谁也真画不好，而靠画爸爸是养不活自己的。」
 
 ===Original===
 "The only unusual thing about Kitty," her father used to tell his friends, "is that she doesn't think herself a bit unusual. Nowadays the girls in my classes who have a spark of aptitude for anything seem to think themselves remarkable."

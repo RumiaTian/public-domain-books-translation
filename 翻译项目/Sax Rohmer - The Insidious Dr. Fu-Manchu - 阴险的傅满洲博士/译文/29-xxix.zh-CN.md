@@ -8,7 +8,7 @@ My friend peered through a gap in the latter.
 “There is quite an extensive estate here,” he said, “not yet cut up by the builder. It is well wooded on one side, and there appears to be a pool lower down.”
 
 ===Chinese===
-暮色四合时分，我们朝着枫舍（Maple Cottage）的方向走去。奈兰·史密斯似乎对这一带地方的情形显得兴味十足。一道又高又古的墙沿着马路绵延，陪我们走了好一大程，后来换成了一道摇摇欲坠的破栅栏。
+暮色四合时分，我们朝着枫舍的方向走去。奈兰·史密斯似乎对这一带地方的情形显得兴味十足。一道又高又古的墙沿着马路绵延，陪我们走了好一大程，后来换成了一道摇摇欲坠的破栅栏。
 
 我的朋友从栅栏的一道缝隙里张望。
 
@@ -56,7 +56,7 @@ Quite willing for a chat, the man stopped, and stood with his thumbs thrust in h
 
 「哦，不。这一带时兴的勾当，是清早面包牛奶刚送到门口，就顺手捞了走。近来这类事格外多。接我班的伙计还得了特别吩咐，要他在早晨多留神呢！」那人咧嘴一笑。「真逮着了谁，也算不上多大的案子！」
 
-「是啊，」史密斯心不在焉地说；「也许算不上。这么暖和的天，您这差事想必怪枯燥的。晚安。」
+「是啊，」史密斯心不在焉地说；「也许算不上。这么暖和的天，您这差事想必怪渴人的。晚安。」
 
 「晚安，先生，」警员答道，怀里多了半克朗（合两先令六便士）——「多谢您啦。」
 
@@ -202,7 +202,7 @@ And hard upon the ringing followed another sound—a sound we all had expected, 
 Breaking up the silence in a manner that set my heart wildly leaping it came—an imperative knocking on the door!
 
 ===Chinese===
-我隐约听见一处钟敲了半点。一阵轻软的微风又悄悄掠过头顶的枝叶。我想，风向必是转了，否则先前怎么听不见那钟声。在这样僻静的一隅，很难相信那钟就是圣保罗教堂（St. Paul’s）的大钟。然而事实正是如此。
+我隐约听见一处钟敲了半点。一阵轻软的微风又悄悄掠过头顶的枝叶。我想，风向必是转了，否则先前怎么听不见那钟声。在这样僻静的一隅，很难相信那钟就是圣保罗大教堂的大钟。然而事实正是如此。
 
 紧跟着钟声而来的，是另一个声响——一个人人都料到、人人都在等候的声响；然而我想，它真正到来时，我们当中已没有一个人能把持得住自己。
 

@@ -10,7 +10,8 @@ All the most important things in his life, St. Peter sometimes reflected, had be
 Tom Outland had been a stroke of chance he couldn’t possibly have imagined; his strange coming, his strange story, his devotion, his early death and posthumous fame—it was all fantastic. Fantastic, too, that this tramp boy should amass a fortune for someone whose name he had never heard, for “an extravagant and wheeling stranger.” The Professor often thought of that curiously bitter burst from the baritone in Brahms’ *Requiem*, attending the words, “*He heapeth up riches and cannot tell who shall scatter them!*” The vehemence of this passage had seemed to him uncalled for until he read it by the light of the history of his own family.
 
 ===Chinese===
-汤姆·奥特兰的出现，是一道他做梦也想不到的机缘；他奇特的到来，他奇特的故事，他的赤诚，他的英年早逝和身后的声名——这一切都离奇得很。同样离奇的还有：这个流浪少年竟会为一个他从未听过的姓氏、为「一个奢靡而油滑的陌生人」积下一笔家财。教授常常想起勃拉姆斯《德意志安魂曲》里男中音那段出奇愤激的乐句，唱的正是那些字眼：「他堆积财富，却不知将由谁来驱散！」从前他总觉得这一段的凌厉来得没来由，直到他借着自己一家人的遭际去读它，才明白过来。
+
+汤姆·奥特兰的出现，是一道他做梦也想不到的机缘；他奇特的到来，他奇特的故事，他的赤诚，他的英年早逝和身后的声名——这一切都离奇得很。同样离奇的还有：这个流浪少年竟会为一个他从未听过的姓氏、为「一个四处漂泊的异乡人」积下一笔家财。教授常常想起勃拉姆斯《德意志安魂曲》里男中音那段出奇愤激的乐句，唱的正是那些字眼：「他堆积财富，却不知将由谁来驱散！」从前他总觉得这一段的凌厉来得没来由，直到他借着自己一家人的遭际去读它，才明白过来。
 
 ===Original===
 St. Peter thought he had fared well with fate. He wouldn’t choose to live his life over—he might not have such good luck again. He had had two romances: one of the heart, which had filled his life for many years, and a second of the mind—of the imagination. Just when the morning brightness of the world was wearing off for him, along came Outland and brought him a kind of second youth.
@@ -34,7 +35,8 @@ If the last four volumes of *The Spanish Adventurers* were more simple and inevi
 Two years after Tom’s graduation they took the copy of Fray Garces’ manuscript that the Professor had made from the original in Spain, and went down into the Southwest together. By autumn they had been over every mile of his trail on horseback. Tom could take a sentence from Garces’ diary and find the exact spot at which the missionary crossed the Rio Colorado on a certain Sunday in 1775. Given one pueblo, he could always find the route by which the priest had reached the next.
 
 ===Chinese===
-汤姆毕业两年之后，他们带着教授从西班牙的原稿抄录回来的加尔塞斯神父那份手稿的副本，一同南下深入西南部。到了秋天，他们已经骑着马把那位传教士走过的每一英里路都踏了一遍。汤姆能从加尔塞斯的日记里拈出一句话，就找到一七七五年某个礼拜天那位传教士渡过科罗拉多河的确切地点。只要给他一个普韦布洛村落，他总能找出那位神父是从哪条路走到下一个村落的。
+
+汤姆毕业两年之后，他们带着教授从西班牙的原稿抄录回来的加尔塞斯神父那份手稿的副本，一同南下深入西南部。到了秋天，他们已经骑着马把那位传教士走过的每一英里路都踏了一遍。汤姆能从加尔塞斯的日记里拈出一句话，就找到 1775 年某个礼拜天那位传教士渡过科罗拉多河的确切地点。只要给他一个普韦布洛村落，他总能找出那位神父是从哪条路走到下一个村落的。
 
 ===Original===
 It was on that trip that they went to Tom’s Blue Mesa, climbed the ladder of spliced pine-trees to the Cliff City, and up to the Eagle’s Nest. There they took Tom’s diary from the stone cupboard where he had sealed it up years ago, before he set out for Washington on his fruitless errand.
@@ -46,15 +48,15 @@ It was on that trip that they went to Tom’s Blue Mesa, climbed the ladder of s
 The next summer Tom went with the Professor to Old Mexico. They had planned a third summer together, in Paris, but it never came off. Outland was delayed by the formalities of securing his patent, and then came August, 1914. Father Duchene, the missionary priest who had been Tom’s teacher, stopped in Hamilton on his way back to Belgium, hurrying home to serve in any capacity he might. The rugged old man stayed in Hamilton only four days, but in that time Outland made up his mind, had a will drawn, packed, and said goodbye. He sailed with Father Duchene on the *Rochambeau*.
 
 ===Chinese===
-第二年夏天，汤姆随教授去了墨西哥。他们原计划第三个夏天一起去巴黎，可这事终未实现。奥特兰为办妥专利的种种手续耽搁下来，接着便到了一九一四年八月。曾经做过汤姆老师的传教士迪谢纳神父，在赶回比利时的途中于汉密尔顿停留，他急着回国去尽自己所能效力。这位硬朗的老人在汉密尔顿只待了四天，可就在这几天里，奥特兰拿定了主意，立好遗嘱，收拾行装，一一告别。他随迪谢纳神父一道登上了「罗尚博号」。
+
+第二年夏天，汤姆随教授去了墨西哥。他们原计划第三个夏天一起去巴黎，可这事终未实现。奥特兰为办妥专利的种种手续耽搁下来，接着便到了 1914 年八月。曾经做过汤姆老师的传教士迪谢纳神父，在赶回比利时的途中于汉密尔顿停留，他急着回国去尽自己所能效力。这位硬朗的老人在汉密尔顿只待了四天，可就在这几天里，奥特兰拿定了主意，立好遗嘱，收拾行装，一一告别。他随迪谢纳神父一道登上了「罗尚博号」。
 
 ===Original===
 To this day St. Peter regretted that he had never got that vacation in Paris with Tom Outland. He had wanted to revisit certain spots with him: to go with him some autumn morning to the Luxembourg Gardens, when the yellow horse-chestnuts were bright and bitter after rain; to stand with him before the monument to Delacroix and watch the sun gleam on the bronze figures—Time, bearing away the youth who was struggling to snatch his palm—or was it to lay a palm? Not that it mattered. It might have mattered to Tom, had not chance, in one great catastrophe, swept away all youth and all palms, and almost Time itself.
 
 ===Chinese===
-直到今天，圣彼得仍在为没能和汤姆·奥特兰同去巴黎度那次假而惋惜。他曾想和他重访几处旧地：想和他一道，在某个秋日的早晨去卢森堡公园，那时雨后的黄色七叶树明艳而苦涩；想和他一同站在德拉克洛瓦的纪念碑前，看阳光在那组铜像上闪耀——时光之神，正把那个挣扎着想攫取棕榈枝的少年挟走——又或者，他原是要献上一枝棕榈？这也无妨。可对于汤姆，这就未必无妨了——只因一场浩劫般的偶然，把所有的青春、所有的棕榈枝，几乎连时光本身，都一并席卷而去了。
 
----
+直到今天，圣彼得仍在为没能和汤姆·奥特兰同去巴黎度那次假而惋惜。他曾想和他重访几处旧地：想和他一道，在某个秋日的早晨去卢森堡公园，那时雨后的黄色七叶树明艳而苦涩；想和他一同站在德拉克洛瓦的纪念碑前，看阳光在那组铜像上闪耀——时光之神，正把那个挣扎着想攫取棕榈枝的少年挟走——又或者，他原是要献上一枝棕榈？这也无妨。可对于汤姆，这就未必无妨了——只因一场浩劫般的偶然，把所有的青春、所有的棕榈枝，几乎连时光本身，都一并席卷而去了。
 
 ===Original===
 And suppose Tom had been more prudent, and had not gone away with his old teacher? St. Peter sometimes wondered what would have happened to him, once the trap of worldly success had been sprung on him. He couldn’t see Tom building “Outland,” or becoming a public-spirited citizen of Hamilton. What change would have come in his blue eye, in his fine long hand with the back-springing thumb, which had never handled things that were not the symbols of ideas? A hand like that, had he lived, must have been put to other uses. His fellow scientists, his wife, the town and State, would have required many duties of it. It would have had to write thousands of useless letters, frame thousands of false excuses. It would have had to “manage” a great deal of money, to be the instrument of a woman who would grow always more exacting. He had escaped all that. He had made something new in the world—and the rewards, the meaningless conventional gestures, he had left to others.

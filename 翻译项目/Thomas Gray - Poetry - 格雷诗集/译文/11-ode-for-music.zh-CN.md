@@ -46,7 +46,7 @@ Hence, away, 'tis holy ground!"
 
 也别让涂脂抹粉的谄媚
 
-在这些圣洁的殿堂里把蛇队列藏进花丛。」
+在这些圣洁的殿堂里把蜿蜒的蛇尾藏进花丛。」
 
 合唱
 
@@ -262,7 +262,7 @@ The liquid language of the skies:—
 
 于是他们以柔和的和声，
 
-说著天空流丽的语言：——
+说着天空流丽的语言：——
 
 ===Original===
 Quartetto

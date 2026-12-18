@@ -116,7 +116,7 @@ When she saw her mother with the new child, who took all her time and care, Jenn
 ===Chinese===
 他也答应过带她去那儿。她十五岁那年夏天，她跟他去猎松鸡。母亲不能同去：那时她正怀着小弟弟。
 
-他们住在朗达内（Rondane）山下一座孤零零的『saeter』（高山牧场）里。她一生中还从没有像睡在自己那张小铺位上醒来时那样幸福过。她赶紧跑出去给继父煮咖啡；他带她登上朗达诸峰，走进斯蒂格（Styg）群山，带她一次次出外垂钓；两人还一同下山到谷中采买口粮。他出外打猎时，她就在冰冷的山溪里洗澡，在荒原上作无尽无休的漫步；或是坐在门廊里织毛线、做梦，编织一位美丽的『saeter』少女同一个猎人的罗曼史——那猎人很有些像伯纳，只是年轻俊美，讲起狩猎和登山来，就像伯纳惯常在晚间炉火旁讲的那样。而他还要答应送她一杆枪，带她登上无人知晓的山顶。
+他们住在朗达内（Rondane）山下一座孤零零的高山牧场（*saeter*）里。她一生中还从没有像睡在自己那张小铺位上醒来时那样幸福过。她赶紧跑出去给继父煮咖啡；他带她登上朗达诸峰，走进斯蒂格（Styg）群山，带她一次次出外垂钓；两人还一同下山到谷中采买口粮。他出外打猎时，她就在冰冷的山溪里洗澡，在荒原上作无尽无休的漫步；或是坐在门廊里织毛线、做梦，编织一位美丽的高山牧场少女同一个猎人的罗曼史——那猎人很有些像伯纳，只是年轻俊美，讲起狩猎和登山来，就像伯纳惯常在晚间炉火旁讲的那样。而他还要答应送她一杆枪，带她登上无人知晓的山顶。
 
 她记得当初知道母亲要有小宝宝时，自己是怎样受煎熬、怎样羞惭难过。她竭力在母亲面前掩住这些心思，可她知道自己只成功了一半。产期临近时伯纳对妻子的焦虑，使她的感情起了变化。他对她谈起这事：「我好害怕，珍妮，因为我太爱你母亲了。」他还告诉她，当年她自己出生时，母亲病得很重。经他这样一说，那种认为母亲眼下这种状态不洁而不自然的想法离开了她，可随之一同离去的，还有那种觉得她与母亲之间的纽带神秘非凡的感觉。一切都变得寻常、平淡了：她出生了，母亲受了苦；她曾经幼小，需要母亲，因此母亲爱过她。不久又要来一个小孩子，比她更需要母亲。珍妮觉得自己一下子长大了；她既怜惜母亲，也怜惜伯纳，还用一种早熟的口吻安慰他：「会顺顺当当过去的；向来都是这样，你知道的。难得有谁为此送命。」
 
@@ -165,8 +165,6 @@ She was to have painted Berner—papa. She had begun to call him thus when his o
 贡纳尔（Gunnar）数落她不肯拿去展出；他觉得它本来会被国内的美术馆买下。打那以后，她再没有画过那么好的一幅画。
 
 她原本该画一画伯纳——画爸爸的。她开始这样称呼他，是在他自己的孩子们咿呀学语的时候；那时她也改口叫母亲「妈妈」了。在她心目中，这就标志着她同那位属于她短暂童年的母亲之间的关系已然变了。
-
----
 
 ===Original===
 The first part of the time out here, when at last she was freed from the constant strain, was not pleasant. She realized that her every nerve was quivering from the strain, and she thought it impossible ever to regain her youth. From her stay in Florence she remembered only that she had been cold, felt lonely, and been unable to assimilate all that was new around her. Little by little the endless treasure of beauty was revealed to her, and she was seized by a great longing to grasp it and live in it, to be young, to love and be loved. She thought of the first spring days when Cesca and Gunnar took her to Viterbo—of the sunshine on the bare trees and the masses of anemones, violets, and cowslips in the faded grass. Of the steppe-like plain outside the city, with fumes of boiling, strongly smelling sulphur springs wafted through the air, and the ground all round white with curdling lime. The thousands of swift emerald-green lizards in the stone walls, the olive trees in the green meadows, where white butterflies fluttered about. The old city with singing fountains and black medieval houses, and the towers in the surrounding wall with moonlight on them. And the yellow, slightly effervescent wine, with a fiery taste from the volcanic soil on which it was grown.

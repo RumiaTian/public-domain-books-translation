@@ -123,7 +123,7 @@ Our sires who once in freedom’s cause,
  便不再顾念被掳者的悲苦。
  
 
- 可怜的、蒙冤的奴隶无从分担
+ 可怜的、蒙冤的奴隶无从享有
  
 
  他心中最珍贵的情感；
@@ -168,4 +168,4 @@ Our sires who once in freedom’s cause,
  因为，哦！我的祖国，难道非得
  
 
- 让他们仍在你身上找到仇敌吗？
+ 让他们仍在你这里遭遇仇敌吗？

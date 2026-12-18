@@ -32,21 +32,22 @@ Her voice was low, but it waked Bow-may, who sat up at once broad awake, after t
 "Nay," she said, "I will not tell thee now; but mayhap in the lighted winter feast-hall, when the kindred are so nigh us and about us that they seem to us as if they were all the world, I may tell it thee; or mayhap I never shall."
 
 ===Chinese===
+
 面神当即移开目光，快步走过，回到自己队中。日光见他归来，立即从酣睡的弓娥身旁起身站起，向他伸出双手；他握住她的手亲吻，又张开双臂将她搂入怀中，吻她的唇、她的脸，她也照样回吻；她道：
 
-"金鬃（Gold-mane）啊，但愿这已经是后日清晨了！然而一切终会顺遂；是不是呢？"
+「金鬃（Gold-mane）啊，但愿这已经是后日清晨了！然而一切终会顺遂；是不是呢？」
 
 她声音虽低，却惊醒了弓娥——她一骨碌坐起，毫无倦态，正如荒原猎人那般，时刻为下一桩变故预备妥当；况且这两日她心里一直惦记着日光，为她担忧，怕她被杀或致残。当下她朝日光笑了笑，说道：
 
-"怎么了？你心里莫不是有不祥的预感？大可不必。我告诉你，咱们这些执剑之人到了银谷（Silverdale），处境并不算坏。自大倾覆（the Overthrow）以来，我已到过那里三回，每回同伴不过十人不到，如今我不还是全须全尾地活着？"
+「怎么了？你心里莫不是有不祥的预感？大可不必。我告诉你，我们这些执剑之人到了银谷（Silverdale），处境并不算坏。自大倾覆（the Overthrow）以来，我已到过那里三回，每回同伴不过十人不到，如今我不还是全须全尾地活着？」
 
-"是啊，妹妹，"面神道，"可是从前你们总是干完一票便远遁；如今我们却是来此常驻的，今夜便是最后一次潜行了。"
+「是啊，妹妹，」面神道，「可是从前你们总是办完事便远遁；如今我们却是来此常驻的，今夜便是最后一次潜行了。」
 
-"唉，"她道，"离此处不远，我曾瞧见一些光景，教我们一行人虽少，也满心愿意多留几日——若不是怕被生擒活捉的话。"
+「唉，」她道，「离此处不远，我曾瞧见一些光景，教我们一行人虽少，也满心愿意多留几日——若不是怕被生擒活捉的话。」
 
-"什么光景？"面神问。
+「什么光景？」面神问。
 
-"罢了，"她道，"我现在不告诉你；也许到了点灯的冬至盛宴厅里，当宗族之人围聚在我们身畔、近得仿佛他们便是整个世界之时，我会告诉你；也许我永远也不说。"
+「罢了，」她道，「我现在不告诉你；也许到了点灯的冬至盛宴厅里，当宗族之人围聚在我们身畔、近得仿佛他们便是整个世界之时，我会告诉你；也许我永远也不说。」
 
 ===Original===
 Said the Sun-beam, smiling: "Thou wilt ever be talking, Bow-may. Now let the War-leader depart, for he will have much to do."
@@ -64,15 +65,16 @@ Therewith she stood up before him, and he tarried not, but kind and smiling took
 Now was the dawn fading into full daylight; and between dawn and sunrise were all men stirring; for the watch had waked the hundred-leaders, and they the leaders of scores and half-scores, and they the whole folk; and they sat quietly in the wood and made no noise.
 
 ===Chinese===
-日光含笑道："弓娥，你这张嘴总闲不住。且让战首（the War-leader）去吧，他还有许多事要办。"
+
+日光含笑道：「弓娥，你这张嘴总闲不住。且让战首（the War-leader）去吧，他还有许多事要办。」
 
 她又因得以再见面神一面而心中宽慰；他却道：
 
-"不然，事也不多；一切都已安排得差不多；再过一个时辰便大天亮，再过两个时辰，大旗便要在银谷边沿树起了。"
+「不然，事也不多；一切都已安排得差不多；再过一个小时便大天亮，再过两个小时，大旗便要在银谷边沿树起了。」
 
-日光双颊一红，旋即又转白，说道："是啊，我们将要站着，正如我们的祖辈当年站着一样——那天他们从荒原下来，望见此地，便知道它将归自己所有。唉！我多么盼望这个早晨啊。可是如今——你说，金鬃，你是不是觉得我怕了？我可是被你当作神的人啊。"
+日光双颊一红，旋即又转白，说道：「是啊，我们将要站着，正如我们的祖辈当年站着一样——那天他们从荒原下来，望见此地，便知道它将归自己所有。唉！我多么盼望这个早晨啊。可是如今——你说，金鬃，你是不是觉得我怕了？我可是被你当作神的人啊。」
 
-弓娥道："兄弟金鬃，只怕不到正午，你便要认她作两重的神了。可是来吧！生死恶战之时已近，我们笑不去它的；所以我要你记着，金鬃——你可曾答应过，在生死恶战的当口，要再吻我一次。"
+弓娥道：「兄弟金鬃，只怕不到正午，你便要认她作两重的神了。可是来吧！生死恶战之时已近，我们笑不去它的；所以我要你记着，金鬃——你可曾答应过，在生死恶战的当口，要再吻我一次。」
 
 说罢她便立在他面前；他也不迟疑，含笑而温柔地用双手捧住她的脸，吻她的唇；她也伸臂搂住他，与他亲吻；随后又颓然坐回草地上，转过身去，把脸埋入青草与蕨丛之间——他们看得见她在哭泣，身子被哽咽抽搐得直抖。日光便跪下身去，伸手轻抚她，柔声对她说些温存的话；而面神则动身去会民强。
 
@@ -106,7 +108,8 @@ To these men also they gave a good sword and a helm each, and bade them be brisk
 Now whereas things had thus betid, and that they knew thus much of their foemen, Face-of-god called all the chieftains together, and they sat on the green grass and held counsel amongst them, and to one and all it seemed good that they should suffer the Dusky Men to gather together before they meddled with them, and then fall upon them in such order and such time as should seem good to the captains watching how things went; and this would be easy, whereas they were all lying in the wood in the same order as they would stand in battle-array if they were all drawn up together on the brow of the hill. Albeit Face-of-god deemed it good, after he had heard all that they who had been in the Stead could tell him thereof, that the Shepherd-Folk, who were more than three long hundreds, and they of the Steer, the Bridge, and the Bull, four hundreds in all, should take their places eastward of the Woodlanders who had led the vanward.
 
 ===Chinese===
-事既如此，对敌情也已探知这许多，面神便召集众首领；他们坐在青草地上共同议事。众口一词皆以为：当任由黝暗人先行聚集，再行动手，然后由各位首领审时度势，择定队形与时机，出其不意地扑将上去；此事并不难办，因为他们此刻卧于林中的次序，正与全军列阵于山脊之上时相同。只不过面神在听取了曾到过镇上之人所能讲的一切之后，认为应当让牧羊之民——其数超过三个长百（long hundreds）——以及犍牛族、桥族（the Bridge）、公牛族（the Bull）——这三族合计四百之众——移至林居之民（the Woodlanders，原领前锋）的东面就位。
+
+事既如此，对敌情也已探知这许多，面神便召集众首领；他们坐在青草地上共同议事。众口一词皆以为：当任由黝暗人先行聚集，再行动手，然后由各位首领审时度势，择定队形与时机，出其不意地扑将上去；此事并不难办，因为他们此刻卧于林中的次序，正与全军列阵于山脊之上时相同。只不过面神在听取了曾到过镇上之人所能讲的一切之后，认为应当让牧羊之民——其数超过三个长百（long hundreds）——以及犍牛族、桥族（the Bridge）、公牛族（the Bull）——这三族合计四百之众——移至林中汉子（the Woodlanders，原领前锋）的东面就位。
 
 ===Original===
 Straightway the word was borne to these men, and the shift was made: so that presently the Woodlanders were amidmost of the Host, and had with them on their right hands the Men of the Steer, the Bridge, and the Bull, and beyond them the Shepherd-Folk. But on their left hand lay the Men of the Vine, then they of the Sickle, and lastly the Men of the Face, and these three kindreds were over five hundreds of warriors: as for the Men of the Wolf, they abode at first with those companies which they had led through the wastes, though this was changed afterwards.
@@ -114,9 +117,10 @@ Straightway the word was borne to these men, and the shift was made: so that pre
 All this being done, Face-of-god gave out that all men should break their fast in peace and leisure; and while men were at their meat, Folk-might spake to Face-of-god and said: "Come, brother, for I would show thee a goodly thing; and thou, Dallach, come with us."
 
 ===Chinese===
-命令立时传到这些人那里，调防即刻完成：不一会儿，林居之民便居于全军正中，右手边是犍牛族、桥族、公牛族之人，再往外围便是牧羊之民。左手边则是葡藤族（the Vine）之人，其次镰族之人，最后是面族之人——这三个宗族合起来超过五百武士：至于狼族（the Wolf）之人，起初仍随他们穿越荒原时所领的那几队，不过后来又有所变动。
 
-这一切安排妥当之后，面神便传令：全军从容安闲地用早饭。众人进食之际，民强对面神说道："来，兄弟，我有一桩美景要指给你看；达拉赫，你也来。"
+命令立时传到这些人那里，调防即刻完成：不一会儿，林中汉子便居于全军正中，右手边是犍牛族、桥族、公牛族之人，再往外围便是牧羊之民。左手边则是葡藤族（the Vine）之人，其次镰族之人，最后是面族之人——这三个宗族合起来超过五百武士：至于狼族（the Wolf）之人，起初仍随他们穿越荒原时所领的那几队，不过后来又有所变动。
+
+这一切安排妥当之后，面神便传令：全军从容安闲地用早饭。众人进食之际，民强对面神说道：「来，兄弟，我有一桩美景要指给你看；达拉赫，你也来。」
 
 ===Original===
 Then he brought them by paths in the wood till Face-of-god saw the sky shine white between the tree-boles, and in a little while they were come well-nigh out of the thicket, and then they went warily; for before them was nought but the slopes of Wood-dale, going down steeply into Silverdale, with nought to hinder the sight of it, save here and there bushes or scattered trees; and so fair and lovely it was that Face-of-god could scarce forbear to cry out. He saw that it was only at the upper or eastern end, where the mountains of the Waste went round about it, that the Dale was narrow; it soon widened out toward the west, and for the most part was encompassed by no such straight-sided a wall as was Burgdale, but by sloping hills and bents, mostly indeed somewhat higher and steeper than the pass wherein they were, but such as men could well climb if they had a mind to, and there were any end to their journey. The Dale went due west a good way, and then winded about to the southwest, and so was hidden from them thereaway by the bents that lay on their left hand. As it was wider, so it was not so plain a ground as was Burgdale, but rose in knolls and little hills here and there. A river greater than the Weltering Water wound about amongst the said mounds; and along the side of it out in the open dale were many goodly houses and homesteads of stone. The knolls were mostly covered over with vines, and there were goodly and great trees in groves and clumps, chiefly oak and sweet chestnut and linden; many were the orchards, now in blossom, about the homesteads; the pastures of the neat and horses spread out bright green up from the waterside, and deeper green showed the acres of the wheat on the lower slopes of the knolls, and in wide fields away from the river.
@@ -154,27 +158,28 @@ Said Face-of-god: "Will they make offerings to their god at the hallowing in of 
 "They shall not long be lacking," said Folk-might. "See you it is getting thronged about the altar and the Mote-house."
 
 ===Chinese===
-"战首，你眼力可好？"他道，"你在市集里能看见什么？"
 
-面神道："我的眼力胜过常人，我看见市集中有个穿猩红衣裳的人站在那旗旁——旗便竖在那大石厅前、靠近有白石的那座土台；我瞧着他手里似捧着一支大号角。"
+「战首，你眼力可好？」他道，「你在市集里能看见什么？」
 
-民强道："是了，那座石厅，从前我们为这谷之主时，便是我们的议事堂（Mote-house）；如今做了黝暗人奴隶的人，正是从那里向他们送去了归降的口信与信物。至于那块白石，便是他们神的祭坛；因为他们只有一位神，便是那一柄弯剑。我如今再细看，市集正中果然有一大堆柴薪，我深知那意味着什么。"
+面神道：「我的眼力胜过常人，我看见市集中有个穿猩红衣裳的人站在那旗旁——旗便竖在那大石厅前、靠近有白石的那座土台；我瞧着他手里似捧着一支大号角。」
 
-"你看！"面神道，"那持号角之人已登上祭坛土台，我瞧他正把号角的小头凑到嘴边。"
+民强道：「是了，那座石厅，从前我们为这谷之主时，便是我们的议事堂（Mote-house）；如今做了黝暗人奴隶的人，正是从那里向他们送去了归降的口信与信物。至于那块白石，便是他们神的祭坛；因为他们只有一位神，便是那一柄弯剑。我如今再细看，市集正中果然有一大堆柴薪，我深知那意味着什么。」
 
-"那就听着！"民强道。不一会儿，一阵粗嗄、不成调的号角声随风传至他们这里；民强道：
+「你看！」面神道，「那持号角之人已登上祭坛土台，我瞧他正把号角的小头凑到嘴边。」
 
-"我想我该懂得那一声号是什么意思；此刻正是大军向前、在这些树后列阵的时候了。战首若允准，我们便留在此处观望敌人的动静，派达拉赫回军中传令；再者，我想请你准我立刻召来五十名——咱们族和林居之民中最精锐的弓手——由林智（Wood-wise）率领，他对这附近的地势了如指掌，也知道该怎么做才妥当。"
+「那就听着！」民强道。不一会儿，一阵粗嗄、不成调的号角声随风传至他们这里；民强道：
 
-"很好，"面神道，"达拉赫，快去！"
+「我想我该懂得那一声号是什么意思；此刻正是大军向前、在这些树后列阵的时候了。战首若允准，我们便留在此处观望敌人的动静，派达拉赫回军中传令；再者，我想请你准我立刻召来五十名——我们族和林中汉子中最精锐的弓手——由林智（Wood-wise）率领，他对这附近的地势了如指掌，也知道该怎么做才妥当。」
+
+「很好，」面神道，「达拉赫，快去！」
 
 达拉赫便轻捷地跑去，两位首领则留在原处；银镇的号角又断断续续地响了一阵，便停了；民强道：
 
-"你看！他们正成群结队涌向议事坪；市集不一会儿就要挤满了。"
+「你看！他们正成群结队涌向议事坪；市集不一会儿就要挤满了。」
 
-面神道："他们这民众大会开坛之时，可要向他们的神献祭？那么祭牲在哪里？"
+面神道：「他们这民众大会开坛之时，可要向他们的神献祭？那么祭牲在哪里？」
 
-民强道："不久便有了。你看，祭坛和议事堂四周不是正挤起来么。"
+民强道：「不久便有了。你看，祭坛和议事堂四周不是正挤起来么。」
 
 ===Original===
 Now there were four ways into the Marketplace of Silverstead turned toward the four airts, and the midmost of the kindreds' battle looked right down the southern one, which went up to the wood, but stopped there in a mere woodland path, and the more part of the town lay north and west of this way, albeit there was a way from the east also. But the hillside just below the two captains lay two furlongs west of this southern way; and it went down softly till it was gotten quite near to the backs of the houses on the south side of the Marketplace, and was sprinkled scantly with bushes and trees as aforesaid; but at last were there more bushes, which well-nigh made a hedge across it, reaching from the side of the southern way; and a foot or two beyond these bushes the ground fell by a steep and broken bent down to the level of the Marketplace, and betwixt that fringe of bushes and the backs of the houses on the south side of the Place was less it maybe than a full furlong: but the southern road aforesaid went down softly into the Marketplace, since it had been fashioned so by men.
@@ -194,9 +199,10 @@ Now the two chiefs heard a loud blast of horns come up from the town, and lo! a 
 As he spake they heard the sound of men marching in the wood behind them, and they turned about and saw that there was come Wood-wise, and with him upwards of two score and ten of the bowmen of the Woodlanders and the Wolf—huntsmen, cragsmen, and scourers of the Waste; men who could shoot the chaffinch on the twig a hundred yards aloof; who could make a hiding-place of the bennets of the wayside grass, or the stem of the slender birch-tree. With these must needs be Bow-may, who was the closest shooter of all the kindreds.
 
 ===Chinese===
-"你看，兄弟！"民强道，"我不是说过，待宰的祭牲不会迟来么？那边那些赤身裸体之人正是了：你们尽可料到，他们便是黝暗人的奴隶；我看他们肤色之白，只怕还是其中最上等的。因为这帮恶徒，想必正指望着在堡谷掳得大批奴隶，因而对自己手头已有的便不那么看重，尽可随手挥霍。"
 
-他正说着，他们忽听得身后林中有行军之声，回头一看，却是林智到了，身后跟着五十余名弓手，皆是林居之民与狼族之人——荒原上的猎户、攀崖者、驰突者；这些人能在百步之外射中枝头上的雀鸟；能以路边草丛的草茎、或纤瘦桦树的树身为藏身之所。这些人里面，自然少不了弓娥——她是各族之中射得最准的人。
+「你看，兄弟！」民强道，「我不是说过，待宰的祭牲不会迟来么？那边那些赤身裸体之人正是了：你们尽可料到，他们便是黝暗人的奴隶；我看他们肤色之白，只怕还是其中最上等的。因为这帮恶徒，想必正指望着在堡谷掳得大批奴隶，因而对自己手头已有的便不那么看重，尽可随手挥霍。」
+
+他正说着，他们忽听得身后林中有行军之声，回头一看，却是林智到了，身后跟着五十余名弓手，皆是林中汉子与狼族之人——荒原上的猎户、攀崖者、驰突者；这些人能在百步之外射中枝头上的雀鸟；能以路边草丛的草茎、或纤瘦桦树的树身为藏身之所。这些人里面，自然少不了弓娥——她是各族之中射得最准的人。
 
 ===Original===
 So then Wood-wise told the War-leader that Dallach had given the word to the Host, and that all men were astir and would be there presently in their ordered companies; and Face-of-god spake to Folk-might, and said: "Chief of the Wolf, wilt thou not give command to these bowmen, and set them to the work; for thou wottest thereof."
@@ -214,9 +220,9 @@ There was clear space round about these poor slaughter-thralls, so that the bowm
 It was clear to be seen from thence that Folk-might was right when he said that these slaughter-thralls were of the best of the house-thralls and bed-mates of the Dusky Men, and that these felons were openhanded to their god, and would not cheat him, or withhold from him the best and most delicate of all they had.
 
 ===Chinese===
-于是林智禀报战首：达拉赫已向全军传了令，众人俱已起身，不一会儿便要各按队形开到这里。面神便对民强道："狼族之长，你何不向这些弓手发号施令、派他们去办事？此事你最在行。"
+于是林智禀报战首：达拉赫已向全军传了令，众人俱已起身，不一会儿便要各按队形开到这里。面神便对民强道：「狼族之长，你何不向这些弓手发号施令、派他们去办事？此事你最在行。」
 
-"好，我来，"民强道，随即转向林智，道："林智，你们下坡去，对这帮正要行凶的恶徒放箭——若有机会办得妥当便办。但无论如何，你们全都要回来；今日后面还用得着每一个人。他们若来追，你们便撤，我们就在此处可作你们退路。你们务必小心，切莫因你们的怠惰，招来狼族与面族的诅咒。"
+「好，我来，」民强道，随即转向林智，道：「林智，你们下坡去，对这帮正要行凶的恶徒放箭——若有机会办得妥当便办。但无论如何，你们全都要回来；今日后面还用得着每一个人。他们若来追，你们便撤，我们就在此处可作你们退路。你们务必小心，切莫因你们的怠惰，招来狼族与面族的诅咒。」
 
 林智只点了点头，向同伴们一抬手，众人便不再耽搁，随他下坡而去。他们走得极为谨慎，仿佛在围猎一见了人便会逃窜的猎物；他们在草间石缝里，从一丛灌木到另一丛灌木，像蛇一般匍匐潜行；黝暗人果然正忙于自家的事务，丝毫未曾察觉；他们便这般来到前述那道破碎坡地上方的灌木边，就此站定，他们身前、那些陡坡之下，便只剩下屋后那一小片空地。至于那些房屋，如前所述，并不如市集别处那般高；在一座低长厅堂的尽头，其山墙与邻屋之间有一道空隙，由此他们可将市集中神坛与旗帜四周一带、连同银谷大石厅及厅前通上门的那道双层石阶，尽收眼底。
 
@@ -246,15 +252,16 @@ There now standeth Bow-may farsighted and keen-eyed, her face as pale as a linen
 There was silence for a moment of time in the Market of Silverstead, as if the bolt of the Gods had fallen there; and then arose a huge wordless yell from those about the altar, and one of the priests who was left hove up his glaive two-handed to smite the naked slaughter-thralls; but or ever the stroke fell, Bow-may's second shaft was through his throat, and he rolled over amidst his dead fellows; and the other fifteen had loosed with her, and then even as they could Wood-wise and the others of their company; and all they notched and loosed without tarrying, and no shout, no word came from their lips, only the twanging strings spake for them; for they deemed the minutes that hurried by were worth much joy of their lives to be. And few indeed were the passing minutes ere the dead men lay in heaps about the Altar of the Crooked Sword, and the wounded men wallowed amidst them.
 
 ===Chinese===
-这时林智对身边之人道："民强必然是要我们给这些可怜奴隶一个机会的，我们非得向那帮要砍杀他们的恶徒放箭不可；若我们还要活着回来，便不能再靠近了。弓娥，你说如何？这距离够不够？能不能动手？"
 
-"够，够，"她道，"是够近了；可是让金环（Gold-ring）与我同去，再挑十个最顶尖的好手——不论是我们族的，还是林居之民的——那些绝不会失手、对着这样的靶子也射得中的人；我们放过后，众人便一齐放，箭不尽便不止。快，快！时辰紧迫；因为大军一旦在山脊上露头，这帮恶徒便要赶在他们回身对付敌人之前，先把他们的祭牲砍翻。让灰雁羽箭携纷乱与惊扰，飞入他们之中吧。"
+这时林智对身边之人道：「民强必然是要我们给这些可怜奴隶一个机会的，我们非得向那帮要砍杀他们的恶徒放箭不可；若我们还要活着回来，便不能再靠近了。弓娥，你说如何？这距离够不够？能不能动手？」
 
-她话尚未说完，林智已与林居之民低声商议停当；熊厄（Bears-bane）正在他们中间，当下便从本族中挑出八名顶尖好手——只要在市集里能看见的，便没有他们射不中的；他们便站定射位，随他们同列的，除弓娥之外，还有狼族的两名女子、四名男子，以及金环——金环是个五十岁的汉子，身形瘦长、筋骨如铁，若世间真有神射手，他便是。
+「够，够，」她道，「是够近了；可是让金环（Gold-ring）与我同去，再挑十个最顶尖的好手——不论是我们族的，还是林中汉子的——那些绝不会失手、对着这样的靶子也射得中的人；我们放过后，众人便一齐放，箭不尽便不止。快，快！时间紧迫；因为大军一旦在山脊上露头，这帮恶徒便要赶在他们回身对付敌人之前，先把他们的祭牲砍翻。让灰雁羽箭携纷乱与惊扰，飞入他们之中吧。」
+
+她话尚未说完，林智已与林中汉子低声商议停当；熊厄（Bears-bane）正在他们中间，当下便从本族中挑出八名顶尖好手——只要在市集里能看见的，便没有他们射不中的；他们便站定射位，随他们同列的，除弓娥之外，还有狼族的两名女子、四名男子，以及金环——金环是个五十岁的汉子，身形瘦长、筋骨如铁，若世间真有神射手，他便是。
 
 这一十六人便一齐将箭扣上弦、搭在紫杉弓上；每人的扣弦手最后两指之间，还夹着另一支备箭，身前地上又插着十余支。
 
-林智随即向这十六人逐一指明：各人当瞄准那帮持刀恶徒中的哪一个；又低声道："救兵自山上来；银谷之中不久便要接战了。"
+林智随即向这十六人逐一指明：各人当瞄准那帮持刀恶徒中的哪一个；又低声道：「救兵自山上来；银谷之中不久便要接战了。」
 
 他们便如此站着，注视弓娥与金环，等他们将箭扣到尽头；等待之间，那群持刀的恶徒开始对他们那位弯剑之神唱起一首粗厉难听的颂歌，市集之中已被黝暗人诸部族挤得水泄不通、纵横皆满。
 

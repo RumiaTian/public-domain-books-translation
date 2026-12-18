@@ -50,7 +50,7 @@ Joe got up. The turnkey unlocked the door. There were two policemen and a plainc
 他烦躁地翻了个身，坐起来。他听见钥匙串顺着走廊叮当而来。一个警察在他牢门前站住，喊道：
 「行了，意大利佬。」
 乔起了身。狱卒开了锁。走廊那头不远处站着两个警察和一个便衣。乔出来时，其中一个警察说：
-「这就是打了考特尼（Courtney）黑枪的家伙。」
+「这就是打了考特尼黑枪的家伙。」
 
 ===Original===
 They stared at him. Joe felt sick at his stomach.
@@ -60,7 +60,7 @@ The turnkey took Joe by the arm.
 Joe walked between the turnkey and the policeman, who had called him. They took him into a big room where there were three policemen and about a dozen prisoners. Joe saw Bugs Liska, Steve Gollancz’s lieutenant. They exchanged a glance.
 ===Chinese===
 他们盯着他看。乔胃里直犯恶心。
-「是啊，」便衣说，「对那号人物，他们不会怎么着。」
+「是啊，」便衣说，「他们可『不会』怎么着那家伙呢。」
 狱卒抓住乔的胳膊。
 「走吧，小子。」他说。
 乔走在狱卒和刚才喊他的那个警察中间。他们把他带进一间大屋，屋里已有三个警察和十来个囚犯。乔看见了巴格斯·利斯卡（Bugs Liska），史蒂夫·戈兰茨手下的副手。两人交换了一个眼色。
@@ -167,7 +167,7 @@ Suddenly he thought of Red Gus. He got to his feet and began to walk back and fo
 「把这意大利佬关回去，」他说，「你，巴格斯，坐到那边椅子上去。」
 ---
 乔躺下想睡。头顶上装着铁栏的窗子开始泛灰。早晨可真来得慢。
-他忽然想起了红发格斯（Red Gus）。他站起身，来回踱步。是啊，他们真把老格斯送上了绞索，而天底下再没有比他更硬的汉子了。是啊，他硬到一时死不透，还在蹬腿。连警察都晕了过去，诸如此类。乔爬上铺位，踮脚朝窗外望。早晨正在到来。他看见一辆送奶车驶过监狱。他怎么偏偏想起红发格斯来？
+他忽然想起了红发格斯。他站起身，来回踱步。是啊，他们真把老格斯送上了绞索，而天底下再没有比他更硬的汉子了。是啊，他硬到一时死不透，还在蹬腿。连警察都晕了过去，诸如此类。乔爬上铺位，踮脚朝窗外望。早晨正在到来。他看见一辆送奶车驶过监狱。他怎么偏偏想起红发格斯来？
 
 ===Original===
 He thought he heard a noise and turned around. There were two cops standing in front of his cell, looking at him. Joe felt uneasy.

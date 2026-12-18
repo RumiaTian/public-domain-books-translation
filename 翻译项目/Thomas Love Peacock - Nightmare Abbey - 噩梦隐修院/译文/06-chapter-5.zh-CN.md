@@ -43,7 +43,7 @@ A parcel was brought in for Mr. Listless; it had been sent express. Fatout was s
 ===Chinese===
 **尊贵的李斯特里斯先生.** 台球！
 
-有包裹送到，是给李斯特里斯先生的，专差递来。法图被唤来拆包：里面是一部新小说、一首新诗，两样都是全体时髦读者引颈久盼的；还有一份风行评论刊物的最新一期——该刊主编及其诸位同寅深得宫廷眷顾，因他们对教会与国家的功勋，坐享着丰厚的养老金5。法图退出时，弗洛斯基先生走了进来，好奇地检阅起这批文学新到货。
+有包裹送到，是给李斯特里斯先生的，专差递来。法图被唤来拆包：里面是一部新小说、一首新诗，两样都是全体时髦读者引颈久盼的；还有一份风行评论刊物的最新一期——该刊主编及其诸位同寅深得宫廷眷顾，因他们对教会与国家的功勋，坐享着丰厚的年金5。法图退出时，弗洛斯基先生走了进来，好奇地检阅起这批文学新到货。
 
 ===Original===
 **Mr. Flosky.** *Turning over the leaves.* “Devilman, a novel.” Hm. Hatred—revenge—misanthropy—and quotations from the Bible. Hm. This is the morbid anatomy of black bile.—“Paul Jones, a poem.” Hm. I see how it is. Paul Jones, an amiable enthusiast—disappointed in his affections—turns pirate from ennui and magnanimity—cuts various masculine throats, wins various feminine hearts—is hanged at the yardarm! The catastrophe is very awkward, and very unpoetical.—“The Downing Street Review.” Hm. First article—An Ode to the Red Book, by Roderick Sackbut, Esquire. Hm. His own poem reviewed by himself. Hm—m—m.

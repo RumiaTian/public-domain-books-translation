@@ -48,7 +48,7 @@ Just what the young king hoped came to pass. Wherever the Brahmans went they tal
 They arrived safely, and made their way to the palace, where they were received, with great rejoicings. None of the wives said a word of reproach to the husbands who had deserted them; and as for Putraka, he was so overjoyed at having his father back, that he gave him a beautiful house to live in and a great deal of money. He was very good to his uncles too, and felt that he had now really nothing left to wish for.
 
 ===Chinese===
-年轻国王盼望的事果真应验了。婆罗门们走到哪里，就把他们家乡和治理家乡的那位了不起的年轻国王讲到哪里。普特拉卡的父亲和叔叔们其实住得并不太远，听到了关于他的种种传闻，向婆罗门们问这问那。那些回答使他们巴不得马上见到普特拉卡，只是起初并没有想到他和自己沾亲带故。直到听见他母亲的名字，他们才猜出真相。普特拉卡的父亲当年抛下妻子时，明知神不久就要赐她一子；这使他当初的抛弃愈发显得恶毒。可如今他把这一切忘得一干二净，一心只盘算着怎样从这位当上国王的儿子身上捞到最大的好处。他想立刻独自回去，叔叔们却不容应——他们也打算从普特拉卡身上各捞一把。这三个自私的人如今都老了，便一同动身，回那片他们早已离开的故土。
+年轻国王盼望的事果真应验了。婆罗门们走到哪里，就把他们家乡和治理家乡的那位了不起的年轻国王讲到哪里。普特拉卡的父亲和叔叔们其实住得并不太远，听到了关于他的种种传闻，向婆罗门们问这问那。那些回答使他们巴不得马上见到普特拉卡，只是起初并没有想到他和自己沾亲带故。直到听见他母亲的名字，他们才猜出真相。普特拉卡的父亲当年抛下妻子时，明知神不久就要赐她一子；这使他当初的抛弃愈发显得恶毒。可如今他把这一切忘得一干二净，一心只盘算着怎样从这位当上国王的儿子身上捞到最大的好处。他想立刻独自回去，叔叔们却不答应——他们也打算从普特拉卡身上各捞一把。这三个自私的人如今都老了，便一同动身，回那片他们早已离开的故土。
 
 他们平安抵达，直奔王宫，在那里受到盛大的欢迎。三位妻子对抛弃自己的丈夫没有一句责难；至于普特拉卡，父亲回来了，他欢喜得不得了，给了父亲一座华丽的宅邸和大笔钱财。他对叔叔们也很好，觉得如今真是别无所求了。
 

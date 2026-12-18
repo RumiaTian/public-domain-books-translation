@@ -6,8 +6,8 @@
 Somehow, somewhere, Mary Cresswell had heard these words; long, long, ago, down there in the great pain-swept shadows of utter agony, where Earth seemed slipping its moorings; and now, today, she lay repeating them mechanically, grasping vaguely at their meaning. Long she had wrestled with them as they twisted and turned and knotted themselves, and she worked and toiled so hard as she lay there to make the thing clear﻿—to understand.
 
 ===Chinese===
-『那孩子，是死产的吗？』
-『比死还糟！』
+「那孩子，是死产的吗？」
+「比死还糟！」
 不知怎的、不知在哪里，玛丽·克雷斯韦尔听见过这两句话；很久很久以前，在那被剧痛横扫的、彻底苦楚的阴影里，在那大地仿佛脱了锚的地方；而如今，今天，她躺着，机械地反复念叨着它们，含糊地去抓它们的意思。她跟它们搏斗了很久，它们扭来转去、打成结；她躺在那里那样费力地劳作、苦熬，要把事情弄清楚——要弄明白。
 
 ===Original===
@@ -17,10 +17,10 @@ Then faint and fainter whisperings: what could be worse than death? She had trie
 “There, now; you’ve been dreaming. You must rest quietly now.” And with a nod he passed into the other room to talk with her husband.
 
 ===Chinese===
-『那孩子，是死产的吗？』
-『比死还糟！』
+「那孩子，是死产的吗？」
+「比死还糟！」
 随后是越来越轻的低语：还有什么能比死更糟？她想问问那位灰白头发的老医生，可他每天都像哄孩子似的哄她，把她留在那里躺着。今天她强了些，头一回坐起来，百无聊赖地望着外面的世界——一个古怪的世界。他们为什么不让她看看那孩子——就看一眼它那死去的小脸？那至少也是一点什么。又一次，医生笑吟吟地转身要走，她想再问那老问题。他锐利地看了她一眼，打断她，和气地说：
-『好啦，好啦；你做梦了。现在你必须安静地歇着。』他点点头，进了另一间房，去跟她丈夫说话。
+「好啦，好啦；你做梦了。现在你必须安静地歇着。」他点点头，进了另一间房，去跟她丈夫说话。
 
 ===Original===
 She was not satisfied. She had not been dreaming. She would tell Harry to ask him﻿—she did not often see her husband, but she must ask him now and she arose unsteadily and swayed noiselessly across the floor. A moment she leaned against the door, then opened it slightly. From the other side the words came distinctly and clearly:
@@ -31,10 +31,10 @@ She was not satisfied. She had not been dreaming. She would tell Harry to ask hi
 
 ===Chinese===
 她不满足。她没做梦。她要叫哈里去问他——她不常见到丈夫，可她现在非问他不可，于是她摇摇晃晃地站起来，悄无声息地晃过地板。她在门边靠了一会儿，把门微微推开。从那一边，字字清晰地传来：
-『——还能有别的孩子吗，医生？』
-『你不能再有别的孩子了，克雷斯韦尔先生。』
-『为什么？』
-『因为父亲的罪，要追讨到子孙，三四代之久。』
+「——还能有别的孩子吗，医生？」
+「你不能再有别的孩子了，克雷斯韦尔先生。」
+「为什么？」
+「因为父亲的罪，要追讨到子孙，三四代之久。」
 
 ===Original===
 Slowly, softly, she crept away. Her mind seemed very clear. And she began a long journey to reach her window and chair﻿—a long, long journey; but at last she sank into the chair again and sat dry-eyed, wondering who had conceived this world and made it, and why.
@@ -75,15 +75,15 @@ There were no little flashes of anger now, no poutings nor sweet reconciliations
 
 ===Chinese===
 如今再没有那些小小的发火、赌气，也没有甜蜜的和好了。日子过得十分顺滑、十分客气；她不去试着重获那份情爱，转而努力去征服他的头脑。她替他任职的一个小组委员会——不直接、而是借他之手——提供数据、报告、书籍和文件，于是他屡屡受到特别的嘉许；这种夸奖既叫他高兴，又叫他不快，因为它暗含着一层惊讶：惊讶他竟做得到。
-『这帮该死的扬基佬！』他嗤笑。『他们以为全国的脑子都长在他们身上。』
-『何不就这个题目做一次演讲呢？』她提议。
+「这帮该死的扬基佬！」他嗤笑。「他们以为全国的脑子都长在他们身上。」
+「何不就这个题目做一次演讲呢？」她提议。
 
 ===Original===
 He laughed. The matter under discussion was the cotton-goods schedule of the new tariff bill, about which really he knew a little; his wife placed every temptation to knowledge before him, even inspiring Senator Smith to ask him to defend that schedule against the low-tariff advocate. Mary Cresswell worked with redoubled energy, and for nearly a week Harry stayed at home nights and studied. Thanks to his wife the speech was unusually informing and well put, and the fact that a prominent free-trader spoke the same afternoon gave it publicity, while Mr. Easterly saw to the press despatches.
 Cresswell subscribed to a clipping-bureau and tasted the sweets of dawning notoriety, and Mrs. Cresswell arranged a select dinner-party which included a cabinet officer, a foreign ambassador, two millionaires, and the leading Southern Congressmen. The talk came around to the failure of the Senate to confirm Mr. Vanderpool, and it was generally assumed that the President would not force the issue.
 
 ===Chinese===
-他笑了。讨论中的事是新关税法案里的棉织品税则，这一项他倒确实懂一点；他妻子把一切引人求知的东西摆到他面前，甚至怂恿史密斯参议员请他出来，替这一税则辩护、对抗那位低关税派。玛丽·克雷斯韦尔加倍卖力地工作，将近一个星期，哈里夜里都待在家里用功。多亏了他妻子，这篇演讲材料异常翔实、措辞精当，而同一天下午恰好有位知名自由贸易派发言，这便替它博得了 publicity，伊斯特利先生又关照了新闻电讯。
+他笑了。讨论中的事是新关税法案里的棉织品税则，这一项他倒确实懂一点；他妻子把一切引人求知的东西摆到他面前，甚至怂恿史密斯参议员请他出来，替这一税则辩护、对抗那位低关税派。玛丽·克雷斯韦尔加倍卖力地工作，将近一个星期，哈里夜里都待在家里用功。多亏了他妻子，这篇演讲材料异常翔实、措辞精当，而同一天下午恰好有位知名自由贸易派发言，这便替它博得了关注，伊斯特利先生又关照了新闻电讯。
 克雷斯韦尔订了剪报公司的服务，尝到了初露头角的甜头；克雷斯韦尔太太则安排了一场精选的晚宴，宾客中有一位内阁部长、一位外国大使、两位百万富翁，以及几位首要的南方众议员。话题转到了参议院拒绝确认范德普尔先生一事，众人普遍认为总统不会再强推此事。
 
 ===Original===
@@ -98,7 +98,7 @@ Mary Cresswell sped her departing guests with a distinct purpose in mind. She mu
 Quick reward and promotion were essential to Harry’s success. He was not one to keep up the strain of effort a long time. Unless, then, tangible results came and came quickly, he was liable to relapse into old habits. Therefore he must succeed and succeed at once. She would have preferred a less ornamental position than the ambassadorship, but there were no other openings. The Alabama senators were firmly seated for at least four years and the Governorship had been carefully arranged for. A term of four years abroad, however, might bring Harry Cresswell back in time for greater advancement. At any rate, it was the only tangible offering, and Mary Cresswell silently determined to work for it.
 
 ===Chinese===
-迅速的奖赏与升迁，对哈里的成功至关重要。他不是那种能长久地绷着劲儿努力的人。因此，若不见看得见的成果、且迅速地见，他便极可能故态复萌。所以他必须成功，而且立刻成功。她本宁愿要一个比大使更不张扬些的职位，可没有别的空缺。亚拉巴马的两名参议员至少四年内稳坐其位，州长一职也已安排妥帖。然而在国外待上四年，也许能让哈里·克雷斯韦尔赶回来谋取更大的高升。无论如何，这是唯一看得见摸得着的出路，玛丽·克雷斯韦尔便默默地决心为之努力。
+迅速的奖赏与升迁，对哈里的成功至关重要。他不是那种能长久地绷着劲儿努力的人。因此，若不见看得见的成果、且迅速地见，他便极可能故态复萌。所以他必须成功，而且立刻成功。她本宁愿要一个比大使更不张扬些的职位，可没有别的空缺。阿拉巴马的两名参议员至少四年内稳坐其位，州长一职也已安排妥帖。然而在国外待上四年，也许能让哈里·克雷斯韦尔赶回来谋取更大的高升。无论如何，这是唯一看得见摸得着的出路，玛丽·克雷斯韦尔便默默地决心为之努力。
 
 ===Original===
 Here it was that she made her mistake. It was one thing for her to be a tactful hostess, pleasing her husband and his guests; it was another for her to aim openly at social leadership and political influence. She had at first all the insignia of success. Her dinners became of real political significance and her husband figured more and more as a leading Southerner. The result was twofold. Cresswell, on the one hand, with his usual selfishness, took his rising popularity as a matter of course and as the fruits of his own work; he was rising, he was making valuable speeches, he was becoming a social power, and his only handicap was his plain and overambitious wife. But on the other hand Mrs. Cresswell forgot two pitfalls: the cleft between the old Southern aristocracy and the pushing new Southerners; and above all, her own Northern birth and presumably pro-Negro sympathies.
@@ -135,17 +135,17 @@ Mrs. Vanderpool was both ashamed and grateful. With money and leisure Mrs. Still
 “Send it,” she counseled with strangely contradictory feelings of enthusiasm, and added: “Enter it under the name of Wynn.”
 
 ===Chinese===
-『难道不值得为此斗一斗吗？』范德普尔太太提议，苍白的脸颊微微涨红了一点。
-『也许吧，』斯蒂林斯太太说着，拿出几件她的作品来。
+「难道不值得为此斗一斗吗？」范德普尔太太提议，苍白的脸颊微微涨红了一点。
+「也许吧，」斯蒂林斯太太说着，拿出几件她的作品来。
 范德普尔太太既惭愧又感激。凭着金钱和清闲，斯蒂林斯太太得以在纽约和波士顿受到她因肤色在华盛顿被拒绝的那种训练。她展出的那些东西确实有水准，其中一组奇特而独创的群像尤其打动了范德普尔太太。
-『送去吧，』她劝道，怀着一种奇怪的、自相矛盾的热忱，又补一句：『用「怀恩」这个名字参赛。』
+「送去吧，」她劝道，怀着一种奇怪的、自相矛盾的热忱，又补一句：「用『怀恩』这个名字参赛。」
 
 ===Original===
 In addition to the general invitations to the art exhibit numbers of special ones were issued to promising Southern amateurs who had never exhibited. For these a prize of a long-term scholarship and other smaller prizes were offered. When Mrs. Vanderpool suggested the name of “Miss Wynn” to Mrs. Cresswell among a dozen others, for special invitation, there was nothing in its sound to distinguish it from the rest of the names, and the invitation went duly. As a result there came to the exhibit a little group called “The Outcasts,” which was really a masterly thing and sent the director, Signor Alberni, into hysterical commendation.
 In the private view and award of prizes which preceded the larger social function the jury hesitated long between “The Outcasts” and a painting from Georgia. Mrs. Cresswell was enthusiastic and voluble for the bit of sculpture, and it finally won the vote for the first prize.
 
 ===Chinese===
-除了发给众人的普通请柬，还向一批大有前途、从未参展过的南方业余爱好者发了特别邀请。为此设了一份长期奖学金大奖和若干小奖。当范德普尔太太在十来个名字里，把『怀恩小姐』推荐给克雷斯韦尔太太作特别邀请时，这名字听着与其他名字并无二致，请柬便如期发出了。结果，展上送来了一组名为《被弃者》的小群像，那确是一件杰作，引得馆长阿尔贝尼先生歇斯底里地连声称赞。
+除了发给众人的普通请柬，还向一批大有前途、从未参展过的南方业余爱好者发了特别邀请。为此设了一份长期奖学金大奖和若干小奖。当范德普尔太太在十来个名字里，把「怀恩小姐」推荐给克雷斯韦尔太太作特别邀请时，这名字听着与其他名字并无二致，请柬便如期发出了。结果，展上送来了一组名为《被弃者》的小群像，那确是一件杰作，引得馆长阿尔贝尼先生歇斯底里地连声称赞。
 在大型社交活动之前的内部预展和评奖中，评委们在《被弃者》和一幅来自佐治亚的画之间犹豫了很久。克雷斯韦尔太太对这尊小雕塑热情洋溢、滔滔不绝，它终于赢得了头奖的票。
 
 ===Original===
@@ -158,9 +158,9 @@ Mary Cresswell paused a moment in triumph looking back at the darkened hall, whe
 ===Chinese===
 一切已为那个大日子准备停当。总统要来，大多数外交使团要来，陆军的要员要来，社交界的头面人物都要来。国会也会派出可观的代表，而克雷斯韦尔出任驻法国大使的造势，几乎已看得见地浮在空气里。
 玛丽·克雷斯韦尔带着胜利的姿态驻足回望那暗下来的大厅，这时一个小个子女人飘了过来，悄声道：
-『克雷斯韦尔太太，您听到那些闲话了吗？』
-『没有——什么闲话？』
-『他们都说那个姓怀恩的女人是个黑鬼。有人悄悄说，您是故意把她弄进来、好强行推动社会平等的。他们还说您从前教过黑佬。当然，他们那些话我并不全信，可我想您总该知道。』她又说了几句，便鬼鬼祟祟地飘走了。
+「克雷斯韦尔太太，您听到那些闲话了吗？」
+「没有——什么闲话？」
+「他们都说那个姓怀恩的女人是个黑鬼。有人悄悄说，您是故意把她弄进来、好强行推动社会平等的。他们还说您从前教过黑佬。当然，他们那些话我并不全信，可我想您总该知道。」她又说了几句，便鬼鬼祟祟地飘走了。
 
 ===Original===
 Mrs. Cresswell sat down limply. She saw ruin ahead﻿—to think of a black girl taking a prize at an all-Southern art exhibit! But there was still a chance, and she leaped to action. This colored woman was doubtless some poor deserving creature. She would call on her immediately, and by an offer of abundant help induce her to withdraw quietly.
@@ -177,10 +177,10 @@ The girl smiled and hesitated.
 “You wished to see﻿—Caroline Wynn?”
 
 ===Chinese===
-她按了门铃，问那个整洁的黑人女仆：『这屋里住着一位叫卡罗琳·怀恩的人吗？』
+她按了门铃，问那个整洁的黑人女仆：「这屋里住着一位叫卡罗琳·怀恩的人吗？」
 那姑娘笑了笑，犹豫了一下。
-『有的，太太，』她终于答。『您请进？』她被请进客厅，在那里坐下。这屋子很有意趣，陈设的趣味无可挑剔。墙上挂着几幅好画，克雷斯韦尔太太正端详其中一幅，忽然听见丝绸衣裙的窸窣声。一位金棕色面孔、直头发的女士站在她面前，带着和悦的微笑。克雷斯韦尔太太在哪里见过她？她努力回想，却想不起来。
-『您要见——卡罗琳·怀恩？』
+「有的，太太，」她终于答。「您请进？」她被请进客厅，在那里坐下。这屋子很有意趣，陈设的趣味无可挑剔。墙上挂着几幅好画，克雷斯韦尔太太正端详其中一幅，忽然听见丝绸衣裙的窸窣声。一位金棕色面孔、直头发的女士站在她面前，带着和悦的微笑。克雷斯韦尔太太在哪里见过她？她努力回想，却想不起来。
+「您要见——卡罗琳·怀恩？」
 
 ===Original===
 “Yes.”
@@ -190,11 +190,11 @@ Something had to be said.
 “I﻿—er﻿—came; that is, I believe you sent a group to the art exhibit?”
 
 ===Chinese===
-『是的。』
-『有什么我能为您效劳的吗？』
+「是的。」
+「有什么我能为您效劳的吗？」
 克雷斯韦尔太太摸索着恰当的开场白，可这位棕色皮肤女士只请她落座，便默默坐下。克雷斯韦尔太太更困惑了。她本打算居高临下、却又宽厚地降临到某个瑟缩的姑娘身上，可这个女人不但仿佛以平等自居，而且一看便真的是如此。匆匆一瞥，克雷斯韦尔太太看见一双黑丝袜、一截花边、一身定制的衣裙，以及一颗顶着两只盈盈黑眼的头，正平静而有礼地等待着。
 总得说点什么。
-『我——呃——来；也就是说，我想，您送了一组作品到艺术展上？』
+「我——呃——来；也就是说，我想，您送了一组作品到艺术展上？」
 
 ===Original===
 “Yes.”
@@ -205,11 +205,11 @@ Miss Wynn said nothing, but sat calmly looking at her visitor. Mrs. Cresswell fe
 Mrs. Cresswell was aghast. Who had rushed the news to this woman? She realized that there were depths to this matter that she did not understand and her irritation increased.
 
 ===Chinese===
-『是的。』
-『它很好——非常好。』
+「是的。」
+「它很好——非常好。」
 怀恩小姐什么也没说，只平静地坐着看她的来客。克雷斯韦尔太太感到一阵恼火。
-『当然，』她勉强接下去，『我们非常抱歉，我们不能接受它。』
-『当真？我听说它得了头奖。』
+「当然，」她勉强接下去，「我们非常抱歉，我们不能接受它。」
+「当真？我听说它得了头奖。」
 克雷斯韦尔太太大惊。谁急着把这消息告诉了这个女人？她意识到这件事别有深浅，是她所不懂的，恼火更甚了。
 
 ===Original===
@@ -221,12 +221,12 @@ Mrs. Cresswell was aghast. Who had rushed the news to this woman? She realized t
 “I was not aware that I had asked for anything.”
 
 ===Chinese===
-『您知道，我们不能把奖给一个——黑人。』
-『为什么不能？』
-『这无关紧要。社会平等是不能强求的。同时我也承认这不公道，我正是来跟您说，倘若您愿意撤回您的作品，就给您波士顿一所学校的奖学金。』
-『我不要。』
-『那么，您要什么？』
-『我并没觉察我讨要过什么。』
+「您知道，我们不能把奖给一个——黑人。」
+「为什么不能？」
+「这无关紧要。社会平等是不能强求的。同时我也承认这不公道，我正是来跟您说，倘若您愿意撤回您的作品，就给您波士顿一所学校的奖学金。」
+「我不要。」
+「那么，您要什么？」
+「我并没觉察我讨要过什么。」
 
 ===Original===
 Mrs. Cresswell felt herself getting angry.
@@ -240,13 +240,13 @@ Mrs. Cresswell was sure that this was a lie and was thoroughly incensed.
 
 ===Chinese===
 克雷斯韦尔太太觉得自己火了。
-『你明知人家不要，为什么还要送作品来？』
-『因为你们请我来的。』
-『我们请的不是有色人。』
-『你们请的是所有南方出生的人。我是个人，我也是南方出生的。再者，你们还给我发了一封亲笔邀请函。』
+「你明知人家不要，为什么还要送作品来？」
+「因为你们请我来的。」
+「我们请的不是有色人。」
+「你们请的是所有南方出生的人。我是个人，我也是南方出生的。再者，你们还给我发了一封亲笔邀请函。」
 克雷斯韦尔太太断定这是撒谎，彻底被激怒了。
-『你拿不到那个奖，』她几乎是抢白。『你要是撤展，我付你任何合理的数目。』
-『谢谢。我不要钱；我要的是公道。』
+「你拿不到那个奖，」她几乎是抢白。「你要是撤展，我付你任何合理的数目。」
+「谢谢。我不要钱；我要的是公道。」
 
 ===Original===
 Mrs. Cresswell arose and her face was white.
@@ -257,10 +257,10 @@ The girl tittered.
 
 ===Chinese===
 克雷斯韦尔太太站起身，脸都白了。
-『你们这些黑人毛病就在这里：你们总想爬到不该你们待的位置上去，硬挤进人家不要你们的地方。这没半点好处，只会惹麻烦、树敌。』克雷斯韦尔太太顿住了，因为那有色人女子已悄悄走出了房间，不一会儿女仆进来，侍立一旁。克雷斯韦尔太太慢慢走到门口，走出去。然后她转过身。
-『怀恩小姐靠什么谋生？』
+「你们这些黑人毛病就在这里：你们总想爬到不该你们待的位置上去，硬挤进人家不要你们的地方。这没半点好处，只会惹麻烦、树敌。」克雷斯韦尔太太顿住了，因为那有色人女子已悄悄走出了房间，不一会儿女仆进来，侍立一旁。克雷斯韦尔太太慢慢走到门口，走出去。然后她转过身。
+「怀恩小姐靠什么谋生？」
 那姑娘咯咯一笑。
-『她从前教书，如今什么也不做。她刚结了婚；她丈夫是斯蒂林斯先生，财政部注册司长。』
+「她从前教书，如今什么也不做。她刚结了婚；她丈夫是斯蒂林斯先生，财政部注册司长。」
 
 ===Original===
 Mrs. Cresswell saw light as she turned to go down the steps. There was but one resource﻿—she must keep the matter out of the newspapers, and see Stillings, whom she now remembered well.
@@ -271,10 +271,10 @@ Mrs. Cresswell turned in amazement. It was evidently a reporter, and the maid wa
 
 ===Chinese===
 克雷斯韦尔太太转身下台阶时，眼前一亮。如今只有一条路——她必须把这事压在报纸之外，并且去见斯蒂林斯，这人她现在想起来了。
-『请问，得了艺术展大奖的那位怀恩小姐，是住在这儿吗？』
+「请问，得了艺术展大奖的那位怀恩小姐，是住在这儿吗？」
 克雷斯韦尔太太惊讶地回过头。显然是个记者，女仆正放他进去。这消息会上报，明天就会闹得满城风雨。她慢慢地上了汽车，疲惫地靠回座垫上。
-『去哪儿，太太？』司机问。
-『我无所谓，』太太回；于是司机把她送回了家。
+「去哪儿，太太？」司机问。
+「我无所谓，」太太回；于是司机把她送回了家。
 
 ===Original===
 She walked slowly up the stairs. All her carefully laid plans seemed about to be thwarted and her castles were leaning toward ruin.
@@ -299,18 +299,18 @@ She heard her husband enter and come upstairs. Quickly finishing her toilet, she
 
 ===Chinese===
 她听见丈夫进门、上楼。她匆匆梳妆完毕，赶下去插花，因为那晚他们只有两个人。电话响了。她知道这电话会响在他楼上的房间里，可她通常替他接，因为他不爱接。她拿起听筒正要说话，才发觉自己闯进了一场对话的中段。
-『——委员会今晚不开会了，哈里。』
-『是吗？行。有什么安排？』
-『有——内尔那儿大乐一场。你去吗？』
-『那还用说；你了解我的！几点？』
-『九点在威拉德碰头。回头见。』
-『回头见。』
+「——委员会今晚不开会了，哈里。」
+「是吗？行。有什么安排？」
+「有——内尔那儿大乐一场。你去吗？」
+「那还用说；你了解我的！几点？」
+「九点在威拉德碰头。回头见。」
+「回头见。」
 
 ===Original===
 She slowly, half guiltily, replaced the receiver. She had not meant to listen, but now to her desperate longing to keep him home was added a new motive. Where was “Nell’s”? What was “Nell’s”? What was﻿—and there was fear in her heart. At dinner she tried all her powers on him. She had his favorite dishes; she mixed his salad and selected his wine; she talked interestingly, and listened sympathetically, to him. He looked at her with more attention. Her cheeks were more brilliant, for she had touched them with rouge. Her eyes flashed; but he glanced furtively at her short hair. She saw the act; but still she strove until he was content and laughing; then coming round back of his chair, she placed her arms about his neck.
 
 ===Chinese===
-她慢慢地、半带愧疚地放回听筒。她本无意偷听，可如今，在她拼命要留住他的渴望之上，又添了一个新动机。『内尔那儿』是哪儿？『内尔那儿』是什么？是什么——而她心里有恐惧。晚饭时她对他使出了浑身解数。她备了他爱吃的菜；她替他拌沙拉、挑酒；她说得有趣，又同情地听他说。他更留意地看她。她的双颊更艳了，因为她抹了胭脂。她的眼睛闪光；可他偷偷瞥了一眼她的短发。她看见了这一瞥；可她仍然努力，直到他心满意足、笑了起来；于是她绕到他椅背后，把双臂搂上他的脖子。
+她慢慢地、半带愧疚地放回听筒。她本无意偷听，可如今，在她拼命要留住他的渴望之上，又添了一个新动机。「内尔那儿」是哪儿？「内尔那儿」是什么？是什么——而她心里有恐惧。晚饭时她对他使出了浑身解数。她备了他爱吃的菜；她替他拌沙拉、挑酒；她说得有趣，又同情地听他说。他更留意地看她。她的双颊更艳了，因为她抹了胭脂。她的眼睛闪光；可他偷偷瞥了一眼她的短发。她看见了这一瞥；可她仍然努力，直到他心满意足、笑了起来；于是她绕到他椅背后，把双臂搂上他的脖子。
 
 ===Original===
 “Harry, will you do me a favor?”
@@ -322,13 +322,13 @@ Standing there, she saw the tableau in her own mind, and it looked strange. She 
 “But what is it you want?” asked her husband.
 
 ===Chinese===
-『哈里，你能帮我一个忙吗？』
-『这个，行啊——要是——』
-『这是一件我非常、非常想要的事。』
-『好，行，要是——』
-『哈里，我今晚觉得有点——歇斯底里，而且——你不会拒绝我的，对吗，哈里？』
+「哈里，你能帮我一个忙吗？」
+「这个，行啊——要是——」
+「这是一件我非常、非常想要的事。」
+「好，行，要是——」
+「哈里，我今晚觉得有点——歇斯底里，而且——你不会拒绝我的，对吗，哈里？」
 她站在那里，在脑海里看见了自己这一幕活画，看着怪异的。她怕自己。她知道，这一仗她若打不赢，便会做出蠢事来。她感到那压倒一切的狂热又回来了，在她体内狂躁不安地翻涌。她若不小心——
-『可你到底想要什么？』她丈夫问。
+「可你到底想要什么？」她丈夫问。
 
 ===Original===
 “I don’t want you to go out tonight.”
@@ -342,15 +342,15 @@ He disengaged himself, half impatiently, and rose, glancing at the clock. It was
 “Just this once﻿—Harry﻿—I﻿—” But the door banged to, and he was gone.
 
 ===Chinese===
-『我不要你今晚出去。』
+「我不要你今晚出去。」
 他尴尬地笑了。
-『胡说，丫头！棉纺品税则小组委员会今晚开会——很重要；不然的话——』
+「胡说，丫头！棉纺品税则小组委员会今晚开会——很重要；不然的话——」
 她为这圆滑的谎言发抖，把他搂得更紧，把脸颊贴上他的。
-『哈里，』她恳求，『就这一回——为了我。』
+「哈里，」她恳求，「就这一回——为了我。」
 他半不耐烦地挣脱开，站起身，看了一眼钟。快九点了。一种绝望之感涌上她心头。
-『哈里，』他套上外衣时她又问。
-『别犯傻，』他咕噜。
-『就这一回——哈里——我——』可门砰地关上了，他走了。
+「哈里，」他套上外衣时她又问。
+「别犯傻，」他咕噜。
+「就这一回——哈里——我——」可门砰地关上了，他走了。
 
 ===Original===
 She stood looking at the closed door a moment. Something in her head was ready to snap. She went to the rack and taking his long heavy overcoat slipped it on. It nearly touched the floor. She seized a soft broad-brimmed hat and umbrella and walked out. Just what she meant to do she did not know, but somehow she must save her husband and herself from evil. She hurried to the Willard Hotel and watched, walking up and down the opposite sidewalk. A woman brushed by her and looked her in the face.
@@ -359,7 +359,7 @@ Mrs. Cresswell looked down at herself involuntarily and smiled wanly. She did lo
 
 ===Chinese===
 她站着看了一会儿那扇关上的门。她脑袋里有什么东西快绷断了。她走到衣帽架前，取下他那件又长又沉的外套，披上身。它几乎拖到地上。她抓起一顶软软的宽檐帽和一把伞，走了出去。她究竟要做什么，自己也不知道，可她总得设法把丈夫和自己从邪恶里救出来。她赶到威拉德饭店，在对面的便道上来回走着、守着。一个女人擦过她身边，直盯着她的脸。
-『见鬼！我还当你是个男的，』那女人说。『这是什么新花招？』
+「见鬼！我还当你是个男的，」那女人说。「这是什么新花招？」
 克雷斯韦尔太太不由自主地低头看看自己，惨然一笑。她看着确实像个男人，戴着帽、披着外套、一头短发。那女人狐疑地打量她。克雷斯韦尔太太留意到，这是个年轻女人，也许从前挺漂亮，穿得稍微过头了一点。
 
 ===Original===
@@ -371,12 +371,12 @@ Mrs. Cresswell winced. “But where is it?” she asked.
 “We’ll walk by it if you want to.”
 
 ===Chinese===
-『你接客吗？』她问。
-『你什么意思？』克雷斯韦尔太太问，随即一下子明白了。她挽起那女人的胳膊，跟她一同走。忽然她停下来。
-『「内尔那儿」在哪儿？』
-那女人皱起眉。『哦，那可是个阔地方，』她说。『参议员和百万富翁去的。咱们够不上飞那么高。』
-克雷斯韦尔太太一缩。『可它在哪儿？』她问。
-『你想的话，咱们可以打它门口走过。』
+「你接客吗？」她问。
+「你什么意思？」克雷斯韦尔太太问，随即一下子明白了。她挽起那女人的胳膊，跟她一同走。忽然她停下来。
+「『内尔那儿』在哪儿？」
+那女人皱起眉。「哦，那可是个阔地方，」她说。「参议员和百万富翁去的。咱们够不上飞那么高。」
+克雷斯韦尔太太一缩。「可它在哪儿？」她问。
+「你想的话，咱们可以打它门口走过。」
 
 ===Original===
 And Mary Cresswell walked in another world. Up from the ground of the drowsy city rose pale gray forms; pale, flushed, and brilliant, in silken rags. Up and down they passed, to and fro, looking and gliding like sheeted ghosts; now dodging policemen, now accosting them familiarly.
@@ -387,10 +387,10 @@ And Mary Cresswell walked in another world. Up from the ground of the drowsy cit
 
 ===Chinese===
 于是玛丽·克雷斯韦尔走入了另一个世界。从那半睡的城市的地面上，升起一个个苍灰的人形；苍白、潮红、又光艳照人，却穿着丝绸的破衣。她们来来去去、走过来又踱过去，像裹着床单的鬼魂一样张望着、滑行着；时而躲着警察，时而熟络地跟他们搭讪。
-『嘿，伊莉丝，』一个大块头蓝衣警察咕噜。
-『嘿，杰克。』
-『这是谁？』他凑近打量克雷斯韦尔太太，她直往后缩。
-『我朋友。没事。』
+「嘿，伊莉丝，」一个大块头蓝衣警察咕噜。
+「嘿，杰克。」
+「这是谁？」他凑近打量克雷斯韦尔太太，她直往后缩。
+「我朋友。没事。」
 
 ===Original===
 A horror crept over Mary Cresswell: where had she lived that she had seen so little before? What was Washington, and what was this fine, tall, quiet residence? Was this﻿—“Nell’s”?
@@ -401,12 +401,12 @@ A horror crept over Mary Cresswell: where had she lived that she had seen so lit
 The girl stared. “Well, you’re a queer one! Thanks. Guess I’ll turn in.”
 
 ===Chinese===
-一种恐怖爬上玛丽·克雷斯韦尔的心头：她从前究竟活在何处，竟这样少见世面？华盛顿是什么，而这座气派、高耸、安静的宅邸又是什么？这就是——『内尔那儿』？
-『对，就是这儿——再会——我得——』
-『等等——你叫什么名字？』
-『我没名字，』那女人疑心地答。
-『好吧——失敬！这个给你！』她把一张钞票塞进那女人手里。
-那姑娘瞪着眼。『嘿，你这个人真怪！多谢。我该回去睡了。』
+一种恐怖爬上玛丽·克雷斯韦尔的心头：她从前究竟活在何处，竟这样少见世面？华盛顿是什么，而这座气派、高耸、安静的宅邸又是什么？这就是——「内尔那儿」？
+「对，就是这儿——再会——我得——」
+「等等——你叫什么名字？」
+「我没名字，」那女人疑心地答。
+「好吧——失敬！这个给你！」她把一张钞票塞进那女人手里。
+那姑娘瞪着眼。「嘿，你这个人真怪！多谢。我该回去睡了。」
 
 ===Original===
 Mary Cresswell turned to see her husband and his companions ascending the steps of the quiet mansion. She stood uncertainly and looked at the opening and closing door. Then a policeman came by and looked at her.
@@ -417,10 +417,10 @@ Mary Cresswell turned to see her husband and his companions ascending the steps 
 
 ===Chinese===
 玛丽·克雷斯韦尔转过身，看见她丈夫和他的同伴们正登上那座安静宅邸的台阶。她迟疑地站着，望着那扇开开合合的门。这时一个警察走过来，看了她一眼。
-『喂，往前走，』他粗暴地命令。她的犹豫顿时消散，毅然登上了台阶。她伸手要按铃，可门无声地飞开，一个男仆站在那里看她。
-『我有些朋友在里面，』她粗着嗓子说。
-『得有人引见才行，』那男人说。她犹豫了一下，转身要走。手插进口袋，却摸到了丈夫的名片夹。她递上一张名片。这使那仆人的态度霎时变了，这一变没逃过她的眼。
-『请进，』他邀她。
+「喂，往前走，」他粗暴地命令。她的犹豫顿时消散，毅然登上了台阶。她伸手要按铃，可门无声地飞开，一个男仆站在那里看她。
+「我有些朋友在里面，」她粗着嗓子说。
+「得有人引见才行，」那男人说。她犹豫了一下，转身要走。手插进口袋，却摸到了丈夫的名片夹。她递上一张名片。这使那仆人的态度霎时变了，这一变没逃过她的眼。
+「请进，」他邀她。
 
 ===Original===
 She did not stop at the outstretched arm of the cloakman, but glided quickly up the stairs toward a vision of handsome women and strains of music. Harry Cresswell was sitting opposite and bending over an impudent blue-and-blonde beauty. Mary slipped straight across to him and leaned across the table. The hat fell off, but she let it go.
@@ -429,7 +429,7 @@ Then the table swayed gently to and fro; the room bowed and whirled about; the v
 
 ===Chinese===
 她没在衣帽间伸出的手臂前停下，而是迅速滑上楼梯，朝着一群美貌女子和阵阵乐声的景象而去。哈里·克雷斯韦尔正坐在对面，俯身向着一位放肆的蓝眼金发美人。玛丽径直穿过走向他，隔着桌子倾过身。帽子掉了，她也任它去。
-『哈里！』他抬头时，她想这样喊。
+「哈里！」他抬头时，她想这样喊。
 随即桌子轻轻地来回摇晃起来；房间鞠躬、旋转；声音越来越轻、越来越轻——整个世界突然远远地退了开去。她慵懒地伸出双手，随即觉得那样彻底地疲倦，便垂下眼皮，睡了过去。
 
 ===Original===
@@ -449,9 +449,9 @@ All at once she hated him and hated his aristocratic repression; this cold calm 
 “You brute! You nasty brute!”
 
 ===Chinese===
-『当然，玛丽，在你的艺术展和昨晚那一幕之后，我们不可能再一起过下去了。』
+「当然，玛丽，在你的艺术展和昨晚那一幕之后，我们不可能再一起过下去了。」
 她瞪着他，彻底惊呆了——失了声、麻木了。
-『这危机我早就看见逼近了，那桩黑人的事把它定了局，』他接着说。『我现在已决定送你回我在亚拉巴马的家，去我父亲或你哥哥那里。我相信你在那里会更快乐。』
+「这危机我早就看见逼近了，那桩黑人的事把它定了局，」他接着说。「我现在已决定送你回我在阿拉巴马的家，去我父亲或你哥哥那里。我相信你在那里会更快乐。」
 他站起身。彬彬有礼地一鞠躬，冷冷地、静静地等着她走。
 她一下子恨透了他，恨透了他那贵族式的压抑；这副冷冰冰的镇定，底下藏着的是地狱和地狱的火。她睁大眼看着他，用一种因恐惧和厌恶而沙哑的嗓音说：
-『你是个畜生！你这个肮脏的畜生！』
+「你是个畜生！你这个肮脏的畜生！」

@@ -8,7 +8,7 @@ Dan Burke, struggling for clarity of thought through the fumes of liquor, stared
 “You drink,” said the elfin, bearded face, “to make real a dream. Is it not so? Either to dream that what you seek is yours, or else to dream that what you hate is conquered. You drink to escape reality, and the irony is that even reality is a dream.”
 
 ===Chinese===
-「可是，什么是真实呢？」那地精模样的矮个男子问道。他朝中央公园四周高耸的楼群一挥手——无数窗口灯火荧荧，恰似克罗马努人城市里的洞穴火光。「一切都是梦，一切都是幻象；我是你眼中的幻象，正如你是我眼中的幻象。」
+「可是，什么是真实呢？」那地精模样的矮个男子问道。他朝中央公园四周高耸的楼群一挥手——无数窗口灯火荧荧，恰似克罗马农人城市里的洞穴火光。「一切都是梦，一切都是幻象；我是你眼中的幻象，正如你是我眼中的幻象。」
 
 丹·伯克（Dan Burke）在酒气的迷雾里挣扎着想理清思绪，茫然打量着同伴那矮小的身影。他开始后悔自己一时冲动，离开派对去公园透口气，却偏偏撞上这位矮小的老疯子作伴。可他确实需要逃开；这类派对他实在赴得太多，就连克莱尔（Claire）和她那双秀气的脚踝也留他不住。他心头冒起一股无名火，只想回家——不是回旅馆，而是回芝加哥的家，回到交易所相对的安宁里去。不过反正他明天就要动身了。
 
@@ -147,8 +147,6 @@ In his room Ludwig fumbled in a bag, producing a device vaguely reminiscent of a
 「屁都没有。就看见对街的窗户和灯火。」
 
 「当然。可现在我启动电解。看！」
-
----
 ===Original===
 There was a moment of chaos. The liquid before Dan’s eyes clouded suddenly white, and formless sounds buzzed. He moved to tear the device from his head, but emerging forms in the mistiness caught his interest. Giant things were writhing there.
 
@@ -558,8 +556,6 @@ Dan stood irresolute in his chamber; he glanced into the large room where Leucon
 「亲爱的影子，」她柔声说，「愿你的梦是音乐。」她走了。
 
 丹在自己房里踌躇不决；他朝大厅里望了一眼，留康仍俯身忙着活计，灰织者抬手庄严地致意，却不发一言。他无意陪老人默然相对，便折回自己房中安歇。
-
----
 ===Original===
 Almost instantly, it seemed, the dawn was upon him and bright elfin pipings were all about him, while the odd ruddy sun sent a broad slanting plane of light across the room. He rose as fully aware of his surroundings as if he had not slept at all; the pool tempted him and he bathed in stinging water. Thereafter he emerged into the central chamber, noting curiously that the globes still glowed in dim rivalry to the daylight. He touched one casually; it was cool as metal to his fingers, and lifted freely from its standard. For a moment he held the cold flaming thing in his hands, then replaced it and wandered into the dawn.
 
@@ -798,7 +794,7 @@ Forgotten now were the words of the Grey Weaver. “I love you, Galatea,” he s
 ===Chinese===
 加拉泰亚指着冉冉上升的红日。「时候不多了，」她说，「你就要回你的幻影世界去了。我会难过的，非常难过。」她的手指抚上他的面颊。「亲爱的影子！」
 
-「要是，」丹哑声说，「我不走呢？要是我离开这儿呢？」他的声音越来越激烈。「我不走！我要留下来！」
+「要是，」丹哑声说，「我不走呢？要是我不离开这儿呢？」他的声音越来越激烈。「我不走！我要留下来！」
 
 姑娘脸上那种平静的哀伤镇住了他；他尝到了同一场梦不可抗拒的进程相抗争的讽刺。她开口了。「倘若法则由我定，你就该留下。可你不能，亲爱的。你不能！」
 
@@ -925,8 +921,6 @@ He saw finally the implication of the name Galatea. Galatea—Pygmalion’s stat
 爱上了一个幻象！更糟——爱上了一个从未活过的姑娘，在一个字面意义上无处存身的荒诞乌托邦里！他扑倒在床上，一声呻吟，半是啜泣。
 
 他终于领会了加拉泰亚这个名字的意味。加拉泰亚——皮格马利翁的雕像，在古希腊神话里被维纳斯赋予了生命。可*他的*加拉泰亚，温暖、可爱、鲜活，却注定永远得不到生命的馈赠，因为他既不是皮格马利翁，也不是上帝。
-
----
 ===Original===
 He woke late in the morning, staring uncomprehendingly about for the fountain and pool of Paracosma. Slow comprehension dawned; how much—*how much*—of last night’s experience had been real? How much was the product of alcohol? Or had old Ludwig been right, and was there no difference between reality and dream?
 

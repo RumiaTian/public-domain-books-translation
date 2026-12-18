@@ -15,18 +15,18 @@ Bles looked up quickly.
 Then the gate opened, the crowd surged through, sweeping them apart, and next moment he was alone.
 
 ===Chinese===
-『我想，学校的消息你总能听到吧？』停了停，他试探着问。
-『哦，是——不是直接听——可佐拉从前常说起。』
+「我想，学校的消息你总能听到吧？」停了停，他试探着问。
+「哦，是——不是直接听——可佐拉从前常说起。」
 布莱斯飞快地抬头。
-『佐拉？』
-『是。她在的时候，你没见到她吗？她已经回去了。』
+「佐拉？」
+「是。她在的时候，你没见到她吗？她已经回去了。」
 这时出口开了，人群涌过，把他们冲散，下一刻他便独自一人了。
 
 ===Original===
 Alwyn turned slowly away. He forgot the friend he was to meet. He forgot everything but the field of the Silver Fleece. It rose shadowy there in the pale concourse, swaying in ghostly breezes. The purple of its flowers mingled with the silver radiance of tendrils that trembled across the hurrying throng, like threads of mists along low hills. In its midst rose a dark, slim, and quivering form. She had been here﻿—here in Washington! Why had he not known? What was she doing? “She has gone back now”﻿—back to the Sun and the Swamp, back to the Burden.
 
 ===Chinese===
-阿尔文慢慢地转身。他忘了要接的朋友。他什么都忘了，只记得那片银色羊毛的田。它幽幽地浮现在那苍白的大厅里，在幽灵般的微风中摇曳。它花朵的紫色，糅合着藤蔓银色的光华，那些藤蔓颤动在匆匆人群之上，像低山间一缕缕的雾丝。在它中央，立着一个幽暗、纤细、颤动的身影。她来过这儿——就在华盛顿！他怎么不知道？她在做什么？『她已经回去了』——回到太阳与沼泽，回到那个重担。
+阿尔文慢慢地转身。他忘了要接的朋友。他什么都忘了，只记得那片银色羊毛的田。它幽幽地浮现在那苍白的大厅里，在幽灵般的微风中摇曳。它花朵的紫色，糅合着藤蔓银色的光华，那些藤蔓颤动在匆匆人群之上，像低山间一缕缕的雾丝。在它中央，立着一个幽暗、纤细、颤动的身影。她来过这儿——就在华盛顿！他怎么不知道？她在做什么？「她已经回去了」——回到太阳与沼泽，回到那个重担。
 
 ===Original===
 Why should not he go back, too? He walked on thinking. He had failed. His apparent success had been too sudden, too overwhelming, and when he had faced the crisis his hand had trembled. He had chosen the Right﻿—but the Right was ineffective, impotent, almost ludicrous. It left him shorn, powerless, and in moral revolt. The world had suddenly left him, as the vision of Carrie Wynn had left him, alone, a mere clerk, an insignificant cog in the great grinding wheel of humdrum drudgery. His chance to do and thereby to be had not come.
@@ -56,7 +56,7 @@ Miss Smith was not to be easily questioned on the subject. She took no hints and
 
 ===Chinese===
 也许，若不是像他这样曾熟知那孩子和那姑娘的人，是不会注意到这一切的；可他看见了，在一阵刺痛里意识到这番蜕变——有什么东西去了；那孩子的天真和惊奇，取而代之的，是某种他所不能理解、近乎幽秘的东西。
-史密斯小姐在这一桩上不容易被问出什么。她不受暗示，也不给消息，有一次他冒险问了几个直截了当的问题，她便猛地转向他，尖酸地说：『我要是你，就会少想些佐拉，多想想她的工作。』
+史密斯小姐在这一桩上不容易被问出什么。她不受暗示，也不给消息，有一次他冒险问了几个直截了当的问题，她便猛地转向他，尖酸地说：「我要是你，就会少想些佐拉，多想想她的工作。」
 
 ===Original===
 Gradually, in his spiritual perplexity, Alwyn turned to Mary Cresswell. She was staying with the Colonel at Cresswell Oaks. Her coming South was supposed to be solely for reasons of health, and her appearance made this excuse plausible. She was lonely and restless, and naturally drawn toward the school. Her intercourse with Miss Smith was only formal, but her interest in Zora’s work grew. Down in the swamp, at the edge of the cleared space, had risen a log cabin; long, low, spacious, overhung with oak and pine. It was Zora’s centre for her settlement-work. There she lived, and with her a half-dozen orphan girls and children too young for the boarding department of the school. Mrs. Cresswell easily fell into the habit of walking by here each day, coming down the avenue of oaks across the road and into the swamp. She saw little of Zora personally but she saw her girls and learned much of her plans.
@@ -82,7 +82,7 @@ Mrs. Cresswell had just had a bit of news which only he would fully appreciate.
 阿尔文想要克雷斯韦尔太太的判断和忠告。他越来越怀疑自己对女人的估量。显然，他的标准里有哪里不对；于是他便在她出现时，找机会和她说话，指望她主动提起佐拉。可她没有。她自己的烦忧和苦楚装得太满，她只太乐意有一双愿意听、有同情的耳朵，好把心事倾倒进去。史密斯小姐很快就开始不安地看待这些交谈。在南方，黑人和白人女子不能这样随随便便地交谈，她也不知道北方在阿尔文脑子里灌了多少念头。
 今天两人几乎是急切地见到了彼此。
 克雷斯韦尔太太刚得到一点消息，只有他才能充分领会。
-『你听说范德普尔家的事了吗？』她问。
+「你听说范德普尔家的事了吗？」她问。
 
 ===Original===
 “No﻿—except that he was appointed and confirmed at last.”
@@ -90,8 +90,8 @@ Mrs. Cresswell had just had a bit of news which only he would fully appreciate.
 But Alwyn, his own mind full, spoke first and rapidly. He, too, had turned to her as he saw her come from Zora’s home. He must know more about the girl. He could no longer endure this silence. Zora beneath her apparent frankness was impenetrable, and he felt that she carefully avoided him, although she did it so deftly that he felt rather than observed it.
 
 ===Chinese===
-『没有——只知道他到底被任命、也被确认了。』
-『唉，他们刚到法国，他就中风死了。我不知道，』克雷斯韦尔太太补了一句，『也许我想错了，而且——我希望自己不是在幸灾乐祸。』随即她脑里跳出一个假设性的问题，跟她自己那古怪的处境有关。她的特点便是这样沉思，然后不安地去找近处唯一知她故事的人商量，以求解脱。今天她又想把这事打开来讲。
+「没有——只知道他到底被任命、也被确认了。」
+「唉，他们刚到法国，他就中风死了。我不知道，」克雷斯韦尔太太补了一句，「也许我想错了，而且——我希望自己不是在幸灾乐祸。」随即她脑里跳出一个假设性的问题，跟她自己那古怪的处境有关。她的特点便是这样沉思，然后不安地去找近处唯一知她故事的人商量，以求解脱。今天她又想把这事打开来讲。
 可阿尔文自己满腹心事，抢先飞快地开了口。他看见她从佐拉家出来时，也转向了她。他非多知道这姑娘一些不可。他再也受不了这份沉默了。佐拉在表面的坦白之下是不可看透的，他觉得她在刻意避开他，尽管她避得那样巧妙，他与其说是观察到的，不如说是感觉到的。
 
 ===Original===
@@ -101,8 +101,8 @@ Miss Smith still systematically snubbed him when he broached the subject of Zora
 
 ===Chinese===
 每当他提起佐拉的话题，史密斯小姐还是照例地训他。对别人他也不说；这事太微妙、太神圣，而他总有一种可怕的恐惧，生怕什么时候、什么地方，会漏出一句致命的闲话，一口恶毒的流言，把一切都打碎。他本不愿把自己的烦恼硬塞给克雷斯韦尔太太——她的灵魂似乎已被撕扯得够受了。可今天他非说不可，纵然时间紧迫。
-『克雷斯韦尔太太，』他匆匆开口，『有一件事——一桩私事——我一直想跟您说——很久了——我——』午饭铃响了，他懊恼地停住。
-『今天下午到屋子里来吧，』她说；『克雷斯韦尔上校不在家——』随即她戛然顿住。一个古怪而惊人的念头闪过她脑际。阿尔文什么也没留意。他热忱地道了谢，匆匆朝饭厅走去，刚拐进学校门口，就迎面遇见骑在马上的克雷斯韦尔上校。
+「克雷斯韦尔太太，」他匆匆开口，「有一件事——一桩私事——我一直想跟您说——很久了——我——」午饭铃响了，他懊恼地停住。
+「今天下午到屋子里来吧，」她说；「克雷斯韦尔上校不在家——」随即她戛然顿住。一个古怪而惊人的念头闪过她脑际。阿尔文什么也没留意。他热忱地道了谢，匆匆朝饭厅走去，刚拐进学校门口，就迎面遇见骑在马上的克雷斯韦尔上校。
 
 ===Original===
 Mary Cresswell walked slowly on, flushing and paling by turns. Could it be that this Negro had dared to misunderstand her﻿—had presumed? She reviewed her conduct. Perhaps she had been indiscreet in thus making a confidant of him in her trouble. She had thought of him as a boy﻿—an old student, a sort of confidential servant; but what had he thought? She remembered Miss Smith’s warning of years before﻿—and he had been North since and acquired Northern notions of freedom and equality. She bit her lip cruelly.
@@ -128,11 +128,11 @@ She smiled bitterly; he noticed it, but went on:
 “You are a Cresswell, even if you have caught Harry up to some of his deviltry,”﻿—she started﻿—“and got miffed about it. It’ll all come out right. You’re a Cresswell, and you must hold yourself too high to ‘Mister’ a nigger or let him dream of any sort of equality.”
 
 ===Chinese===
-『玛丽，』他的嗓音突然换了个调子。『我不喜欢你跟那个阿尔文黑鬼说话的样子。』
+「玛丽，」他的嗓音突然换了个调子。「我不喜欢你跟那个阿尔文黑鬼说话的样子。」
 她沉默了。
-『当然，』他接着说，『你是北方生的，又在这学校当过老师，有些地方跟我们的感觉不一样；可你记住我的话，黑鬼只要有一点由头就会放肆起来，你必须让他们待在该待的地方。再者，你如今是克雷斯韦尔家的人了——』
+「当然，」他接着说，「你是北方生的，又在这学校当过老师，有些地方跟我们的感觉不一样；可你记住我的话，黑鬼只要有一点由头就会放肆起来，你必须让他们待在该待的地方。再者，你如今是克雷斯韦尔家的人了——」
 她苦笑了一下；他注意到了，可还是接下去：
-『你是克雷斯韦尔家的人，哪怕你抓住了哈里一些胡作非为的把柄，』——她一惊——『为这个生了气。都会过去的。你是克雷斯韦尔家的人，你得把自己的身份端得高高的，高到不去对一个黑鬼称『先生』，也不让他做起任何平等的梦。』
+「你是克雷斯韦尔家的人，哪怕你抓住了哈里一些胡作非为的把柄，」——她一惊——「为这个生了气。都会过去的。你是克雷斯韦尔家的人，你得把自己的身份端得高高的，高到不去对一个黑鬼称『先生』，也不让他做起任何平等的梦。」
 
 ===Original===
 He spoke pleasantly, but with a certain sharp insistence that struck a note of fear in Mary’s heart. For a moment she thought of writing Alwyn not to call. But, no; a note would be unwise. She and Colonel Cresswell lunched rather silently.
@@ -141,7 +141,7 @@ He had scarcely reached the highway and ridden a quarter of a mile or so when he
 
 ===Chinese===
 他说得和气，却带着一种尖锐的坚持，在玛丽心里敲出了一声恐惧。有一刻她想写信叫阿尔文别来了。可是，不行；一封信是不智的。她和克雷斯韦尔上校相当沉默地吃了午饭。
-『好了，我得进城去，』他终于宣布。『纱厂董事们今天开会。要是马克斯韦尔来谈那批木材的事，告诉他我在城里见他。』说完他就走了。
+「好了，我得进城去，」他终于宣布。「纱厂董事们今天开会。要是马克斯韦尔来谈那批木材的事，告诉他我在城里见他。」说完他就走了。
 他刚上了大路、骑出大约四分之一英里，便瞥见布莱斯·阿尔文正匆匆穿过田野，朝克雷斯韦尔橡树庄赶去。他皱起眉，继续骑。随即他勒住马，在树荫里停下，盯着阿尔文。
 
 ===Original===
@@ -158,7 +158,7 @@ She sped at last through the oaks, up the terraces, and slowing down to an unste
 ===Chinese===
 她是个强健的女人，柔韧而有力，长年住在户外、惯于步行。一走出听得见的范围，她便甩掉帽子，俯身穿过沼泽跑了起来。起初她跑得轻松而飞快。后来有一阵她发晕，仿佛自己是站着不动，而沼泽正以一种庄严的、嘲弄的壮丽，从她身旁列队而过。她把领口的衣扣松开，飞奔下去。
 她终于穿过橡树、登上阶地，放缓成跌跌撞撞的步子，踉跄着进了屋。谁也不会奇怪她在那里。她时不常来一趟，分拣亚麻衣物、给她的姑娘们装满篮子。她从一扇侧门进去，侧耳听。上校的嗓音在前厅里不耐烦地响着。
-『玛丽！玛丽？』
+「玛丽！玛丽？」
 
 ===Original===
 A pause, then an answer:
@@ -169,9 +169,9 @@ Bles Alwyn had hurried through his dinner duties and hastened to the Oaks. The q
 
 ===Chinese===
 一顿，然后一个回答：
-『在，爸！』
+「在，爸！」
 他开始从前楼梯上来，佐拉便匆匆从狭窄的后楼梯上去，差点撞翻一个仆人。
-『我是来拿衣服的，』她解释。她赶到后面楼梯口时，正好看见克雷斯韦尔上校的头从前楼梯升上来。她一个箭步，几乎跌进楼梯顶头第一间房。
+「我是来拿衣服的，」她解释。她赶到后面楼梯口时，正好看见克雷斯韦尔上校的头从前楼梯升上来。她一个箭步，几乎跌进楼梯顶头第一间房。
 布莱斯·阿尔文匆匆做完午饭的差事，便赶往橡树庄。他心里的那些疑问、那些犹疑、那些不确定，正喧腾着要冲出口。克雷斯韦尔太太到底知道佐拉多少？佐拉如今是怎样的一个女人？克雷斯韦尔太太见过她、跟她谈过话、观察过她。她怎么看？他一边走一边这样组织着自己的问题，半是胆怯，怕问出口，却又铁了心要知道。
 
 ===Original===
@@ -180,7 +180,7 @@ Mrs. Cresswell, waiting for him, was almost panic-stricken. Probably he would be
 
 ===Chinese===
 等着他的克雷斯韦尔太太，几乎是惊惶失措。多半他会拐弯抹角地找进一步的鼓励；可只要有一点苗头，她就必须无情地粉碎他，同时给他指明本分的路。他该娶个好姑娘——不是佐拉，而是某个人。不知怎的，佐拉于他显得太不寻常、太怪异——太不像人了，在玛丽·克雷斯韦尔判断人性的尺度里。她从楼上阳台的座位上、越过前廊望出去，看见阿尔文来了。她在哪儿接待他？在廊下，让马克斯韦尔先生骑马撞见？在客厅里，让仆人们目瞪口呆、窃窃私语？要是她把他带上楼自己的起居室，仆人们会以为他在做什么活儿、或替学校来取什么东西。她简短地招呼他，请他进来。
-『下午好，布莱斯』——她直呼他的名，好让他明白自己的位置，随即又为这一声熟稔在心里退缩了一下。她领他上楼进起居室，把门虚掩着，在屋子另一头坐下，等着。
+「下午好，布莱斯」——她直呼他的名，好让他明白自己的位置，随即又为这一声熟稔在心里退缩了一下。她领他上楼进起居室，把门虚掩着，在屋子另一头坐下，等着。
 
 ===Original===
 He fidgeted, then spoke rapidly.
@@ -192,11 +192,11 @@ Mrs. Cresswell got angrily to her feet.
 
 ===Chinese===
 他坐立不安，随即飞快地说起来。
-『克雷斯韦尔太太——这是一桩私事。』她恼怒地涨红了脸。『一桩情事』——她吓得发白——『而我——』她想说话，却说不出——『我想知道您怎么看佐拉？』
-『佐拉！』她虚弱地喘息。这骤然的反转、她激荡情绪的剧变，叫她喘不过气来。
-『关于佐拉。您知道，我小时候是那样爱她——爱到什么程度，我直到最近才开始明白：我一直在想，我是不是懂了——我是不是没有——』
+「克雷斯韦尔太太——这是一桩私事。」她恼怒地涨红了脸。「一桩情事」——她吓得发白——「而我——」她想说话，却说不出——「我想知道您怎么看佐拉？」
+「佐拉！」她虚弱地喘息。这骤然的反转、她激荡情绪的剧变，叫她喘不过气来。
+「关于佐拉。您知道，我小时候是那样爱她——爱到什么程度，我直到最近才开始明白：我一直在想，我是不是懂了——我是不是没有——」
 克雷斯韦尔太太气冲冲地站起来。
-『你到这儿来，就是要跟我说那个——那个——』她哽住，布莱斯以为自己最可怕的担忧成真了。
+「你到这儿来，就是要跟我说那个——那个——」她哽住，布莱斯以为自己最可怕的担忧成真了。
 
 ===Original===
 “Mary, Mary!” Colonel Cresswell’s voice broke suddenly in upon them. With a start of fear Mrs. Cresswell rushed out into the hall and closed the door.
@@ -204,9 +204,9 @@ Mrs. Cresswell got angrily to her feet.
 “Why, no!” she answered, lying instinctively before she quite realized what her lie meant. She hesitated. “That is, I haven’t seen him. I must have nodded over my book,”﻿—looking toward the little veranda at the front of the upper hall, where her easy chair stood with her book. Then with an awful flash of enlightenment she realized what her lie might mean, and her heart paused.
 
 ===Chinese===
-『玛丽，玛丽！』克雷斯韦尔上校的嗓音突然闯了进来。克雷斯韦尔太太惊恐地一跳，冲进走廊，关上门。
-『玛丽，那个阿尔文黑鬼今天下午来过吗？』克雷斯韦尔先生正一手提着马鞭上楼来。
-『咦，没有！』她答，还来不及完全意识到这句谎意味着什么，便本能地撒了谎。她迟疑了一下。『我是说，我没看见他。我准是看书看打盹了，』——她望向楼上走廊前头那个小阳台，她的安乐椅和书还摆在那里。随即一道可怕的灵光闪过，她意识到自己的谎可能意味着什么，她的心跳停了一拍。
+「玛丽，玛丽！」克雷斯韦尔上校的嗓音突然闯了进来。克雷斯韦尔太太惊恐地一跳，冲进走廊，关上门。
+「玛丽，那个阿尔文黑鬼今天下午来过吗？」克雷斯韦尔先生正一手提着马鞭上楼来。
+「咦，没有！」她答，还来不及完全意识到这句谎意味着什么，便本能地撒了谎。她迟疑了一下。「我是说，我没看见他。我准是看书看打盹了，」——她望向楼上走廊前头那个小阳台，她的安乐椅和书还摆在那里。随即一道可怕的灵光闪过，她意识到自己的谎可能意味着什么，她的心跳停了一拍。
 
 ===Original===
 Cresswell strode up.
@@ -218,11 +218,11 @@ Mary Cresswell stood frozen. The full horror of the thing burst upon her. Her ow
 
 ===Chinese===
 克雷斯韦尔大步走上来。
-『我看见他上来了——他一定进去了。他不在楼下，』他动摇着、皱着眉。『你在起居室里待过吗？』随即不等回答，他便大步走到门前。
-『可这该死的混账谅他也不敢！』
+「我看见他上来了——他一定进去了。他不在楼下，」他动摇着、皱着眉。「你在起居室里待过吗？」随即不等回答，他便大步走到门前。
+「可这该死的混账谅他也不敢！」
 他故意把手伸进右侧后裤兜，一把推开了门。
 玛丽·克雷斯韦尔冻住了。事情全部的恐怖向她扑来。她自己愚蠢的误解、阿尔文对佐拉的痴情、她那轻率的——不，报复性的——把他出卖到比死更糟的境地。她侧耳等着末日的崩裂。她听见远处沼泽里一只鸟在唱；她听见一扇窗子被轻轻推开、一扇门被关上。然后——老天在上！难道她要永远活在这煎熬里吗？——然后，她听见门砰地一声、和克雷斯韦尔先生粗哑的嗓音——
-『咦，他在哪儿？——他不在里头！』
+「咦，他在哪儿？——他不在里头！」
 
 ===Original===
 Mary Cresswell felt that something was giving way within. She swayed and would have crashed to the bottom of the staircase if just then she had not seen at the opposite end of the hall, near the back stairs, Zora and Alwyn emerge calmly from a room, carrying a basket full of clothes. Colonel Cresswell stared at them, and Zora instinctively put up her hand and fastened her dress at the throat. The Colonel scowled, for it was all clear to him now.
@@ -230,7 +230,7 @@ Mary Cresswell felt that something was giving way within. She swayed and would h
 
 ===Chinese===
 玛丽·克雷斯韦尔感到体内有什么东西正在崩塌。她摇晃着，眼看要栽到楼梯底下——就在这时，她看见走廊另一头、后楼梯边，佐拉和阿尔文正平静地从一间屋里走出来，抬着一篮满满的衣服。克雷斯韦尔上校瞪着他们，佐拉本能地抬手扣紧了喉头的衣扣。上校沉下脸，因为此刻他全明白了。
-『听着，』他冲他们怒气冲冲地开口，『你们这些黑鬼要幽会，就别进这屋子；以后我把衣服送下去。天哪，你们要谈情说爱，上沼泽里去！』他跺着脚下了楼，而一层灰白的惨色，悄悄爬上佐拉那张暗红古铜色的脸。
+「听着，」他冲他们怒气冲冲地开口，「你们这些黑鬼要幽会，就别进这屋子；以后我把衣服送下去。天哪，你们要谈情说爱，上沼泽里去！」他跺着脚下了楼，而一层灰白的惨色，悄悄爬上佐拉那张暗红古铜色的脸。
 
 ===Original===
 They walked silently down the road together﻿—the old familiar road. Alwyn was staring moodily ahead.
@@ -241,7 +241,7 @@ She looked at him calmly with infinite compassion. But her reply was uttered unh
 
 ===Chinese===
 他们默默地沿着大路一同走下去——那条旧的、熟稔的路。阿尔文阴郁地瞪着前方。
-『我们得结婚——圣诞节前，佐拉，』过了一会儿他声言，没看她。他感到那篮子一顿，便抬眼望去。她那双幽黑的眼正满含在他身上，他看见那眼底有什么东西，把他拉回了自己，让他意识到自己犯了多大的错。
-『佐拉！』他结巴，『原谅我！你愿意嫁给我吗？』
+「我们得结婚——圣诞节前，佐拉，」过了一会儿他声言，没看她。他感到那篮子一顿，便抬眼望去。她那双幽黑的眼正满含在他身上，他看见那眼底有什么东西，把他拉回了自己，让他意识到自己犯了多大的错。
+「佐拉！」他结巴，「原谅我！你愿意嫁给我吗？」
 她平静地看着他，带着无尽的怜悯。可她的回答毫不犹豫地说出口；清晰，直接。
-『不，布莱斯。』
+「不，布莱斯。」

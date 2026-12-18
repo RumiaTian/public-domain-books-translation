@@ -116,8 +116,6 @@ Robert Cairn reclosed the door, snapped the padlock fast, and began to fumble wi
 
 「上帝啊！」
 
----
-
 ===Original===
 
 That night brought no repetition of the uncanny attack; and in the grey half light before the dawn, Dr. Cairn and his son, themselves like two phantoms, again crept across the field to the barn.

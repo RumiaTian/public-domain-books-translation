@@ -18,9 +18,10 @@ And now was a great Folk-mote holden in Silverdale, whereto the Burgdale men and
 Indeed, the most abode not even there a long while; for they loved the wood and its deeds. So they went forth into the wood, and cleared them space to dwell in, and builded them halls such as they loved, and fell to their old woodland crafts of charcoal-burning and hunting, wherein they throve well. And good for Silverdale was their abiding there, since they became a sure defence and stout outpost against all foemen. For the rest, wheresoever they dwelt, they were guest-cherishing and blithe, and were well beloved by all people; and they wedded with the other Houses of the Children of the Wolf.
 
 ===Chinese===
-此时银谷召开了一场盛大的民众大会（the Folk-mote），堡谷人与牧羊之民皆受邀赴会；会上战帅（War-leader）宣告：大军启程之日定在后日。银谷的诸般事务也在会上一一议定：狼之男儿（Men of the Wolf）本欲请林中之民（the Woodlanders）与他们同住于那营建华美之城，任其随意选取其中精美的石屋而居；然而林中之民婉言谢绝，宁可散居于各处，自行在田亩耕作之极界筑屋而处。
 
-说实在的，他们中大多数人连那里也没久住；因为他们钟爱的是林莽与林中营生。于是他们步入林莽，辟出栖身之地，筑起他们所钟爱的厅堂，重操烧炭与狩猎的旧业，很是兴旺。他们留驻于此，于银谷大有裨益，因为由此添了一道可靠的屏藩、一座抵御一切来敌的坚固前哨。至于其余，无论他们何处落脚，皆好客乐天，深受众人爱戴；他们并与狼之子弟（the Children of the Wolf）的其余诸氏通婚。
+此时银谷召开了一场盛大的民众大会（the Folk-mote），堡谷人与牧羊之民皆受邀赴会；会上战首（War-leader）宣告：大军启程之日定在后日。银谷的诸般事务也在会上一一议定：狼之男儿（Men of the Wolf）本欲请林中汉子（the Woodlanders）与他们同住于那营建华美之城，任其随意选取其中精美的石屋而居；然而林中汉子婉言谢绝，宁可散居于各处，自行在田亩耕作之极界筑屋而处。
+
+说实在的，他们中大多数人连那里也没久住；因为他们钟爱的是林莽与林中营生。于是他们步入林莽，辟出栖身之地，筑起他们所钟爱的厅堂，重操烧炭与狩猎的旧业，很是兴旺。他们留驻于此，于银谷大有裨益，因为由此添了一道可靠的屏藩、一座抵御一切来敌的坚固前哨。至于其余，无论他们何处落脚，皆好客乐天，深受众人爱戴；他们并与狼之子民（the Children of the Wolf）的其余诸氏通婚。
 
 ===Original===
 As to the other matters whereof they took rede at this Folk-mote, they had mostly to do with the warding of the Dale, and the learning of the delivered thralls to handle weapons duly. For men deemed it most like that they would have to meet other men of the kindred of the Felons; which indeed fell out as the years wore.
@@ -40,7 +41,7 @@ Lastly spake Folk-might and said:
 ===Chinese===
 末了，民强开口说道：
 
-“诸位贵客、并肩作战的弟兄们，我们这新宅——本是旧宅——我们已经四处查看过了，其中所藏货物甚丰，我们自己用之不尽，唯有你们也来用，方能尽其用。因此恳请诸位看在情分上，能带走的尽管带去。倘若你们嫌路途遥远——确实也遥远，因为你们打定主意要穿过林莽前往玫瑰谷，再赶赴堡谷（Burgdale）——我们也会为你们备下驮货的牲口，以及那些能在林间小路上通行的车辆。”
+「诸位贵客、并肩作战的弟兄们，我们这新宅——本是旧宅——我们已经四处查看过了，其中所藏货物甚丰，我们自己用之不尽，唯有你们也来用，方能尽其用。因此恳请诸位看在情分上，能带走的尽管带去。倘若你们嫌路途遥远——确实也遥远，因为你们打定主意要穿过林莽前往玫瑰谷，再赶赴堡谷（Burgdale）——我们也会为你们备下驮货的牲口，以及那些能在林间小路上通行的车辆。」
 
 ===Original===
 Then rose up Fox of Upton and said: “O Folk-might, and ye men of the Wolf, be it known unto you, that if we have done anything for your help in the winning of Silverdale, we have thus done that we might help ourselves also, so that we might live in peace henceforward, and that we might have your friendship and fellowship therewithal, so that here in Silverdale might wax a mighty folk who joined unto us should be strong enough to face the whole world. Such are the redes of wise men when they go a-warring. But we have no will to go back home again made rich with your wealth; this hath been far from our thought in this matter.”
@@ -48,7 +49,7 @@ Then rose up Fox of Upton and said: “O Folk-might, and ye men of the Wolf, be 
 And there went up a murmur from all the Burgdalers yea-saying his word.
 
 ===Chinese===
-于是上屯之狐（Fox of Upton）起身说道：“民强啊，还有你们狼之男儿，请听我一言：倘若我们在夺取银谷一事上于你们有所助力，我们之所以如此，也是为自助之计，好使今后得以安居乐业，并与你们结为友盟伙伴；如此一来，银谷这里便能孕育出一支强族，与我们联手，便足以直面整个天下。智者出兵征伐，所谋便是如此。但我们无意揣着你们的财富衣锦还乡；此事我们从未作此想。”
+于是上屯之狐（Fox of Upton）起身说道：「民强啊，还有你们狼之男儿，请听我一言：倘若我们在夺取银谷一事上于你们有所助力，我们之所以如此，也是为自助之计，好使今后得以安居乐业，并与你们结为友盟伙伴；如此一来，银谷这里便能孕育出一支强族，与我们联手，便足以直面整个天下。智者出兵征伐，所谋便是如此。但我们无意揣着你们的财富衣锦还乡；此事我们从未作此想。」
 
 全体堡谷人齐声附和，响起一片赞同之声。
 
@@ -60,7 +61,7 @@ But Folk-might took up the word again and spake:
 ===Chinese===
 民强又接过话头，说道：
 
-“堡谷与羊栏（the Sheepcotes）之民啊，你们这番话既见豪气，又见情谊；然而，我们盼望堡谷与银谷之间的林中之路能被开辟通畅，你们日后会常在宴厅与我们相聚，有时还会在战阵之中与我们并肩而立，因此我们不得不恳请诸位：莫要空手而去，使我们蒙羞；否则日后我们有何面目再见你们？石面，我的朋友，你年高德劭、识见深远；因此我请你在这件事上助我们一臂之力，替我们向你本族之人进言，莫让他们在这件事上回绝我们。”
+「堡谷与羊栏（the Sheepcotes）之民啊，你们这番话既见豪气，又见情谊；然而，我们盼望堡谷与银谷之间的林中之路能被开辟通畅，你们日后会常在宴厅与我们相聚，有时还会在战阵之中与我们并肩而立，因此我们不得不恳请诸位：莫要空手而去，使我们蒙羞；否则日后我们有何面目再见你们？石面，我的朋友，你年高德劭、识见深远；因此我请你在这件事上助我们一臂之力，替我们向你本族之人进言，莫让他们在这件事上回绝我们。」
 
 ===Original===
 Then stood up Stone-face and said: “Forsooth, friends, Folk-might is in the right herein; for he may look for anger from the wights that come and go betwixt his kindred and the Gods, if they see us faring back giftless through the woods. Moreover, now that ye have seen Silverdale, ye may wot how rich a land it is of all good things, and able to bring forth enough and to spare. And now meseemeth the Gods love this Folk that shall dwell here; and they shall become a mighty Folk, and a part of our very selves. Therefore let us take the gifts of our friends, and thank them blithely. For surely, as saith Folk-might, henceforth the wood shall become a road betwixt us, and the thicket a halting-place for friends bearing goodwill in their hands.”
@@ -68,6 +69,6 @@ Then stood up Stone-face and said: “Forsooth, friends, Folk-might is in the ri
 When he had spoken, men yeasaid his words and forbore the gifts no longer; and the Folk-mote sundered in all loving-kindness.
 
 ===Chinese===
-于是石面起身说道：“诸位朋友，实不相瞒，这件事上民强说得在理；因为倘若他本族与诸神之间那些来来往往的神灵，看见我们空手穿过林莽而归，他便要招致他们的怒火了。再者，你们既已见识了银谷，便可知这是一片何等丰饶的土地，所有美好之物无不具备，出产足以生生有余。如今在我看来，诸神是眷爱将居于此地的这一族人的；他们必将壮大为一支强族，成为我们血肉的一部分。因此，让我们收下朋友的馈赠，欣然道谢吧。因为诚如民强所言：从此往后，林莽将化作我们之间的大道，灌丛将化作手捧善意的友人歇脚之处。”
+于是石面起身说道：「诸位朋友，实不相瞒，这件事上民强说得在理；因为倘若他本族与诸神之间那些来来往往的神灵，看见我们空手穿过林莽而归，他便要招致他们的怒火了。再者，你们既已见识了银谷，便可知这是一片何等丰饶的土地，所有美好之物无不具备，出产足以生生有余。如今在我看来，诸神是眷爱将居于此地的这一族人的；他们必将壮大为一支强族，成为我们血肉的一部分。因此，让我们收下朋友的馈赠，欣然道谢吧。因为诚如民强所言：从此往后，林莽将化作我们之间的大道，灌丛将化作手捧善意的友人歇脚之处。」
 
 他话音既落，众人皆附和其言，不再推辞馈赠；民众大会遂在一片友爱之情中散去。

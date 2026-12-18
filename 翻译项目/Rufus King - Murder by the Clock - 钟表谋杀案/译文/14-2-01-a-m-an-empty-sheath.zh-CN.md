@@ -20,7 +20,7 @@ It was the Southern voice.
 The release mechanism on the door was already clicking. Lieutenant Valcour entered a smart little lobby and then an electric lift. He pressed the button for the fourth floor.
 
 ===Chinese===
-刚过两点钟，瓦尔考中尉便踏上了人行道，把车钱付给司机。出租汽车呼哧一声开走了，把一片沉重的寂静留在了街上。霍兰德（Hollander）所住的那栋单身公寓楼，有一道英式半地下层的入口。他在一排五个名字里找到了霍兰德的名字，按下了对应的电铃。他按了四次之后，一只声音才从通话器的听筒里应答他。
+刚过两点钟，瓦尔考中尉便踏上了人行道，把车钱付给司机。出租汽车呼哧一声开走了，把一片沉重的寂静留在了街上。霍兰德所住的那栋单身公寓楼，有一道英式半地下层的入口。他在一排五个名字里找到了霍兰德的名字，按下了对应的电铃。他按了四次之后，一只声音才从通话器的听筒里应答他。
 
 “谁呀，有什么事？”那声音问道。
 
@@ -96,7 +96,7 @@ Mr. Smith looked inexpressibly shocked. “We of the South, sir, do not bring ch
 
 史密斯先生一副说不出口的震惊模样。“我们南方人，先生，是不对一位女士提起控告的。”
 
-“好吧，偷一位女士的项链与对她提起控告，这其间的道德分野，对于我这根北方人的神经来说，未免太微妙了些，领会不来。”瓦尔考中尉漫不经心地踱到一张摆在写字台前的椅子跟前，坐了下来。“请坐，史密斯先生，”他说，“跟我讲讲您那位朋友托马斯（Thomas）的事。”
+“好吧，偷一位女士的项链与对她提起控告，这其间的道德分野，对于我这根北方人的神经来说，未免太微妙了些，领会不来。”瓦尔考中尉漫不经心地踱到一张摆在写字台前的椅子跟前，坐了下来。“请坐，史密斯先生，”他说，“跟我讲讲您那位朋友托马斯的事。”
 
 ===Original===
 “The straightest, squarest gentleman who ever lived, sir. Why…” Mr. Smith plunged into a panegyric that would have brought a blush even to the toughened cheek of a Caligula.
@@ -112,9 +112,9 @@ Lieutenant Valcour did not consider it essential to reach out and turn the page.
 
 瓦尔考中尉任凭他一头扎了下去。在那股洪水灌进他耳朵的当儿，他的眼睛却不显山不露水地，忙着打量写字台上摊着的那些纸张。
 
-> 汤姆，亲爱的〔他读着一张信笺折起的那半页上写道〕：咱们星期四去瑞吉酒店（Ritz）喝下午茶吧。4:30，就同赫伯特……
+> 汤姆，亲爱的〔他读着一张信笺折起的那半页上写道〕：咱们星期四去丽兹酒店喝下午茶吧。4:30，就同赫伯特……
 
-瓦尔考中尉并不觉得有伸手把那页纸翻过来一看的必要。他的手指心不在焉地，把弄着一只皮鞘——那想必是装一把金属裁纸刀的，又或许，是一把匕首。
+瓦尔考中尉并不觉得有伸手把那页纸翻过来一看的必要。他的手指心不在焉地，把弄着一只皮鞘——那想必是装一把金属裁纸刀的，又或许，是一把锥形匕首（stiletto）。
 
 ===Original===
 “Yes, he is an honourable and an upright gentleman, sir, and if you think there is anything wrong with him in the Endicott business”—Mr. Smith temporarily moved north of the Mason and Dixon Line—“you’re all wet.”
@@ -194,7 +194,7 @@ Mr. Smith smothered a sharp intaking of breath.
 “Oh, you know how women talk, Lieutenant. It’s just talk.”
 
 ===Chinese===
-“那对霍兰德想必是桩颇为棘手的事，”瓦尔考中尉若有所思地接着说，“今天下午她在瑞吉酒店同他喝茶时，告诉他她正面临着两件事，二者必居其一。”
+“那对霍兰德想必是桩颇为棘手的事，”瓦尔考中尉若有所思地接着说，“今天下午她在丽兹酒店同他喝茶时，告诉他她正面临着两件事，二者必居其一。”
 
 “您这话怎么讲，中尉？”
 
@@ -238,7 +238,7 @@ Mr. Smith looked a little baffled. “Well, not exactly, Lieutenant.”
 
 “那当然不当真。不比您我碰上这种话会当真的程度更大。”
 
-“他从瑞吉酒店回到这儿，是六点钟？”
+“他从丽兹酒店回到这儿，是六点钟？”
 
 “差不多。”
 
@@ -358,7 +358,7 @@ Lieutenant Valcour’s search of the secretary was swift and thorough. The pigeo
 
 “是的。”
 
-瓦尔考中尉对写字台的搜检，又快又细。那些信件格、那些抽屉，都没能翻出一把大马士革钢的匕首。倒是一只抽屉里藏着一部《牛津英诗选》（*Oxford Book of English Verse*）。那叫他一时来了兴致。他足够留神地翻看了一下，发觉其中被翻阅最多的那部分，正包括莎士比亚的《十四行诗》。可这会儿没有工夫——没有工夫。
+瓦尔考中尉对写字台的搜检，又快又细。那些信件格、那些抽屉，都没能翻出一把大马士革钢的锥形匕首。倒是一只抽屉里藏着一部《牛津英诗选》（*Oxford Book of English Verse*）。那叫他一时来了兴致。他足够留神地翻看了一下，发觉其中被翻阅最多的那部分，正包括莎士比亚的《十四行诗》。可这会儿没有工夫——没有工夫。
 
 ===Original===
 “I’m going through the rooms here,” he said, “and look for that stiletto.”
@@ -370,7 +370,7 @@ Lieutenant Valcour’s search of the secretary was swift and thorough. The pigeo
 Mr. Smith grew almost fervent in his protestations that he had none. Why should he? He had nothing to conceal, nor had Hollander. Of course, there were a bottle or two of gin and a quart of Scotch, but he didn’t imagine the lieutenant would be interested in anything along that line. No, the lieutenant assured him, he wouldn’t be. Liquor was not in his province. Then it would be all right to go ahead and search? Lieutenant Valcour wanted to know. Oh, quite.
 
 ===Chinese===
-“我要把这儿的几间屋子都搜一遍，”他说，“找一找那把匕首。”
+“我要把这儿的几间屋子都搜一遍，”他说，“找一找那把锥形匕首。”
 
 “您要是这么办，那可是越权了，中尉。”
 

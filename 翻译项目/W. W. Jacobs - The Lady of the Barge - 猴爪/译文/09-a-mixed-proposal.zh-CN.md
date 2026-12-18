@@ -114,11 +114,11 @@ It became exciting. The Major was handicapped by his upright bearing and short m
 The man’s manner was suspicious, not to say offensive, and the other had much ado to speak him fair.
 
 ===Chinese===
-比赛渐渐白热化。少校吃了亏——他腰板笔挺，又是军人的碎步子；对方呢，一个简简单单的城里人，身子前倾，抡开双臂，一步跨出老远。到了一条小巷口，他们身后又缀上三个小男孩，一路小跑地跟着，嘴里的评语明白表示：他们自认为是一场竞走的特许观众。少校再也忍不住了，朝最前头那个男孩抡了一手杖，温声喊了暂停。
+比赛渐渐白热化。少校吃了亏——他腰板笔挺，又是军人的碎步子；对方呢，一个简简单单的城里人，身子前倾，抡开双臂，一步跨出老远。到了一条小巷口，他们身后又缀上三个小男孩，一路小跑地跟着，嘴里的评语明白表示：他们自认为是一场赛跑的特许观众。少校再也忍不住了，朝最前头那个男孩抡了一手杖，温声喊了暂停。
 
 「怎么样。」哈利布特停下来说。
 
-这人的态度形迹可疑，说得重些简直无礼，少校费了好大的劲才和他颜悦色起来。
+这人的态度形迹可疑，说得重些简直无礼，少校费了好大的劲才对他和颜悦色起来。
 
 ===Original===
 “This is ridiculous,” he said, trying to smile. “We can’t walk in and propose in a duet. One of us must go today and the other tomorrow.”

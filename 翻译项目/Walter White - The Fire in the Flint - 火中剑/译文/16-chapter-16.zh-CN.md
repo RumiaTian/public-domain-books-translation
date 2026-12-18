@@ -26,7 +26,7 @@ He had not, however, intended that his conversation with Ed Stewart should assum
 They had stopped to pass the time of day and for Stewart to find which of the Negroes on his place was sick. He wanted to know if that sick one was too sick to work the crop, as the loss of even one worker during cotton-picking time was serious, what with the number of Negroes who had gone North. Having gained the information, he started to question Dr. Williams in a way that he thought was exceedingly adroit and clever, but through which ruse the coloured doctor saw instantly and clearly.
 
 ===Chinese===
-不过，他当初和埃德·斯图尔特那一番话，本无意闹到后来那么大的动静。在三K党那场把肯尼思指作「煽动黑人结社的首犯」的聚会前一天，威廉斯医生在阿什兰附近一条乡间路上遇见了埃德·斯图尔特驾车迎面而来。威廉斯刚在那附近出诊回来。斯图尔特是个大块头、骨节粗大、瘦长条子的「穷白佬（Cracker）」——或者照南方黑人的叫法，「佩克佬（Peck）」[1]——正要去查看他那些佃农地里的棉花，好估算今年的收成能有多大，也好照着这个，定下佃户们该为赊欠的农用物资背多大的账。
+不过，他当初和埃德·斯图尔特那一番话，本无意闹到后来那么大的动静。在三K党那场把肯尼思指作「煽动黑人结社的首犯」的聚会前一天，威廉斯医生在阿什兰附近一条乡间路上遇见了埃德·斯图尔特驾车迎面而来。威廉斯刚在那附近出诊回来。斯图尔特是个大块头、骨节粗大、瘦长条子的「穷白佬（Cracker）」——或者照南方黑人的叫法，「佩克佬（Peck，南方黑人对贫苦白人的蔑称）」——正要去查看他那些佃农地里的棉花，好估算今年的收成能有多大，也好照着这个，定下佃户们该为赊欠的农用物资背多大的账。
 
 两人停下车寒暄几句，斯图尔特顺便打听他地头上哪个黑人病了。他要知道那病的人是不是病得太重、下不了地，因为摘棉花的时节，哪怕少一个劳力都是了不得的事——何况已有那么多黑人往北方跑了。问清楚这些之后，他便开始盘问威廉斯医生，自以为这一手极其巧妙机灵，可这点点障眼法，有色人医生一眼就看穿了。
 
@@ -80,7 +80,7 @@ He looked at Stewart shrewdly and appraisingly to see if he had penetrated the s
 ===Chinese===
 「大夫，怎么这帮黑鬼就不能都像你这样，又乖觉、又懂事呢？要南方的黑人都像你这样，就一辈子也不会闹出什么事来。」
 
-「这话不假，斯图尔特先生，不假。今儿早上我还跟你那边几个人说来着，叫他们别再跟那些上过北边（No’th）[2]的有色人屁股后头，学那些个糊涂主意。」
+「这话不假，斯图尔特先生，不假。今儿早上我还跟你那边几个人说来着，叫他们别再跟那些上过北边（No’th）的有色人屁股后头，学那些个糊涂主意。」
 
 他狡黠地、品量似地打量斯图尔特，看他有没有听出自己这话里的弯弯绕。斯图尔特脑筋慢，似乎没全咂摸出味儿来。威廉斯接着说：
 
@@ -167,11 +167,3 @@ Of course, there was nothing else for him to do but go back up the steps and kis
 「三天，太久了。」她幽幽地说。
 
 自然，他再没有别的办法，只能折回台阶上去，把她重新吻别一遍。……
-
----
-
-> 译注：
->
-> [1] **Peck（佩克佬）**：南方黑人对贫苦白人的又一蔑称，与「Cracker（穷白佬）」义近而更轻贱；本书中由叙述者点出斯图尔特这类南方种植园主兼三K党徒的阶级与种族底色。译本首现附原文，存其历史语境。
->
-> [2] **No’th（北边）**：南方白人方言对「North（北方）」的读法，带轻蔑口吻；威廉斯此处刻意模仿白人话头，把自己伪装成「跟白人一条心、也瞧不起上北方念书的黑人」的「乖觉黑人」，正是南方黑人在白人面前惯用的自保伪装。

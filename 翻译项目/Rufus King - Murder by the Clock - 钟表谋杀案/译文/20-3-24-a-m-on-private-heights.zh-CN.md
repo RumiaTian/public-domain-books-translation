@@ -80,7 +80,7 @@ Splendid—splendid—she was a Bernhardt—a Duse.
 Lieutenant Valcour both looked and felt genuinely consoling. He also felt a selfish measure of irritation. The statement was such a perfect period mark. When a young woman, no matter how great a criminal, potentially, announces flatly that her brother has been killed during the war, one can’t ride over the fact roughshod.
 
 ===Chinese===
-“维克斯小姐（Miss Vickers）呢？”
+“维克斯小姐呢？”
 
 “她在楼下厨房里煮咖啡。”
 
@@ -324,7 +324,7 @@ The bullet in Lieutenant Valcour’s pocket had been fired from a Colt .38.
 
 “那您又为什么会有这么一把枪呢，罗伯茨小姐？”
 
-“那是我哥哥十二年前给我的。我一直把它带在身边。”
+“那是我哥哥十二年多以前给我的。我一直把它带在身边。”
 
 “是什么口径？”
 

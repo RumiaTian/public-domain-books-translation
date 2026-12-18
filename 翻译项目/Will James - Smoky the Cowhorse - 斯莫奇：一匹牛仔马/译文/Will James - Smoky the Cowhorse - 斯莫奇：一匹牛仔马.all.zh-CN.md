@@ -28,7 +28,7 @@ Will James
 
 我书里写的这匹马并非绝无仅有，像它这样的还颇有几匹。它不是那种梦呓里编出来、被逼着做违背马之天性之事的虚构马。烟儿就是一匹马，但浑身是马气；我想，有这一句也就说尽了。
 
-至于克林特，那个「调教出」烟儿的牧牛郎，他也不是什么例外。他只是一个能看出并发扬马身上优点的人——不管某些作家怎么描写牛仔对待马的手段，我在此要说，我能找出许许多多像克林特一样对马有真感情的牛仔。
+至于克林特，那个「调教出」烟儿的牛仔，他也不是什么例外。他只是一个能看出并发扬马身上优点的人——不管某些作家怎么描写牛仔对待马的手段，我在此要说，我能找出许许多多像克林特一样对马有真感情的牛仔。
 
 不过除了克林特，烟儿还遇见过许多别的人，形形色色的许多人，故事正打这儿来。如今，在我放烟儿出去结交朋友之际，我最大的心愿就是：将要认识它的读者们，能像我一样看这匹马。
 
@@ -140,9 +140,9 @@ A baby cottontail had jumped up once right under his nose, stood there a second 
 
 His long legs tangled and untangled themselves as he run, and he was sure making speed. Around and around he went and finally lined out straight away from where his mammy was headed. She nickered for him and waited, all patience. He turned after a spell and headed for his mammy again the same as though he’d run acrost another enemy at the other end; and as he got close to his mammy he let out a buck, a squeal, a snort, and stopped﻿—he was sure some little wild horse.
 ===Chinese===
-有一回，一只小棉尾兔就在他鼻子底下蹦了起来，愣了一秒钟，吓得不敢动弹，跟着就从马驹那两条长腿中间一个猛子扎过去，直奔自己的洞去了；烟儿压根儿没瞧见那兔子，连有它在都不知道——不然他没准儿这会儿还跑着呢，因为他等的就是这个：一个撒腿跑的由头。不过后来他自己寻了个由头：过了一阵，他擦着一株又长又干的枯草过去，草梢儿挠着了他的肚皮，他尖嘶一声，打那儿窜了出去。
+有一回，一只小棉尾兔就在他鼻子底下蹦了起来，愣了一秒钟，吓得不敢动弹，跟着就从马驹那几条长腿中间一个猛子扎过去，直奔自己的洞去了；烟儿压根儿没瞧见那兔子，连有它在都不知道——不然他没准儿这会儿还跑着呢，因为他等的就是这个：一个撒腿跑的由头。不过后来他自己寻了个由头：过了一阵，他擦着一株又长又干的枯草过去，草梢儿挠着了他的肚皮，他尖嘶一声，打那儿窜了出去。
 
-他撒开腿跑，两条长腿缠了又解、解了又缠，那速度真叫快。他一圈又一圈地兜着，末了照直跑离了马妈妈去的那个方向。她朝他低嘶，等着，满满的都是耐性。过了一阵他折回来，又朝马妈妈跑去，那架势就像他在另一头又撞见了一个敌人；到了马妈妈跟前，他尥了一个蹶子、尖嘶一声、喷了个响鼻，站住了——他可真是一匹不折不扣的小野马。
+他撒开腿跑，几条长腿缠了又解、解了又缠，那速度真叫快。他一圈又一圈地兜着，末了照直跑离了马妈妈去的那个方向。她朝他低嘶，等着，满满的都是耐性。过了一阵他折回来，又朝马妈妈跑去，那架势就像他在另一头又撞见了一个敌人；到了马妈妈跟前，他尥了一个蹶子、尖嘶一声、喷了个响鼻，站住了——他可真是一匹不折不扣的小野马。
 
 ===Original===
 It took a couple of hours for them two to make that mile to the spring. The mother drank a lot of that good water, a few long breaths and drank some more till the thirst was all gone. Smoky came over and nosed at the pool, but he didn’t take on any of the fluid, it looked just like so much thin air to him, the same with the tender green grass that was beginning to grow in bunches everywhere; it was just growing for him to run on.
@@ -274,7 +274,7 @@ Smoky was the boss and pet of the herd for a good two weeks and then one day, he
 
 But Smoky never seen anything wrong to that, he went on to playing with every horse that would have him and it wasn’t long till he picked up with a young fillie and afterwards went to mingling with other young colts.
 ===Chinese===
-烟儿足足当了两个礼拜马群的头儿和心尖子；后来有一天，又来了一个小家伙——一匹枣红色的小马驹，才落地两天，跟在自己妈妈身边走了进来。烟儿被撂在了一边，眼睁睁看着那天早上在河边为他行过的那套热闹和忙乱，原样又演了一遍。兔褐马再一次一路打进那新来的小家伙心里，一转身就把烟儿忘了个干净。
+烟儿足足当了两个礼拜马群的头儿和心尖子；后来有一天，又来了一个小家伙——一匹骝色的小马驹，才落地两天，跟在自己妈妈身边走了进来。烟儿被撂在了一边，眼睁睁看着那天早上在河边为他行过的那套热闹和忙乱，原样又演了一遍。兔褐马再一次一路打进那新来的小家伙心里，一转身就把烟儿忘了个干净。
 
 可烟儿半点儿没觉得有什么不对，照旧哪匹马肯陪他玩就跟哪匹玩；没多久他搭上了一个小母马，跟着又跟别的小马驹们混在了一起。
 
@@ -301,7 +301,7 @@ His instinct had no warning to give as he strutted towards the smallest one of t
 
 But Smoky wasn’t as yet worried or even thought on what was to come, neither was the little white-faced calf he was exchanging squints with; and when the critter called her long-eared, split-hoofed baby to her side, Smoky just kicked up his heels, put his head down, and bucked and crowhopped all the way to where his mammy and the rest of the bunch was grazing.
 ===Chinese===
-他大摇大摆地朝那群生客里个头最小的一头走去——他挑中的正是这一头——一路上，本能没给过他半点警告。他不怕这动物，这动物瞧着也不怕他，于是烟儿越凑越近，直到两下里只隔一两英尺。烟儿和这个生客都还年幼，都好奇得厉害；两个谁也还不知道，等日后长大，彼此这一号的会面可多着呢——围拢牛群的「分群场」上要碰头，「日牧」上、「夜哨」上要碰头，在那一条条又长又热、尘土飞扬的赶牛道上也要碰头。到那时，会有个牧牛人骑在烟儿背上，赶着一整群牲口往前走——赶的正是一整群跟小烟儿那天忙着查访的这种一个模样的。到那时他们全长大了，自然另有年轻的一茬来顶班，把那些被赶去装车站的换下来。
+他大摇大摆地朝那群生客里个头最小的一头走去——他挑中的正是这一头——一路上，本能没给过他半点警告。他不怕这动物，这动物瞧着也不怕他，于是烟儿越凑越近，直到两下里只隔一两英尺。烟儿和这个生客都还年幼，都好奇得厉害；两个谁也还不知道，等日后长大，彼此这一号的会面可多着呢——围拢牛群的「分群场」上要碰头，「日间牛群」上、「值夜」上要碰头，在那一条条又长又热、尘土飞扬的赶牛道上也要碰头。到那时，会有个牛仔骑在烟儿背上，赶着一整群牲口往前走——赶的正是一整群跟小烟儿那天忙着查访的这种一个模样的。到那时他们全长大了，自然另有年轻的一茬来顶班，把那些被赶去装车站的换下来。
 
 不过烟儿这会儿既不担心，也压根儿没想过往后的事——跟他面对面互相瞪眼的这头小白脸牛犊，也一样没想过。后来那家伙把她那长耳朵、豁蹄子的小娃娃唤到身边去了，烟儿也就踢了踢后蹄，脑袋一低，又尥蹶子又打蹦儿地一路跑回他马妈妈和马群大伙儿吃草的地方去了。
 
@@ -391,7 +391,7 @@ It was away out on the flat and where the dust wasn’t so thick that Smoky took
 ===Chinese===
 马群从山坡上出溜下来，从岩台上蹦下去，飞身跨过塌垮的沟壑，一条条尾巴甩得噼啪作响。震松的碎石撞上巨石，巨石砸进悬着的枯树，没多会儿，一场滑坡在后头压了阵——可连它也嫌自己慢。小马们和跟在后面的牛仔先一步到了谷底；等滑坡赶到那儿，把十英尺厚的巨石、木头和泥土填进峡谷的时候，这一整帮野家伙已经在半英里开外，在平地边上的山麓丘陵上踢腾起新的烟尘了。
 
-一直跑到外面开阔的平地上、烟尘淡下去的地方，烟儿才回头，从自己耆甲上边瞟了一眼，平生头一回望见了人类。瞧他马妈妈和群里别的伙计那副做派——没命地跑，一门心思要闪开、要把那个人类甩在身后——这准在烟儿心里印下了一个理儿：这是另一路动物，是哪种马都不会停下来跟它斗一斗、讲讲理的动物，能跑就只管跑。
+一直跑到外面开阔的平地上、烟尘淡下去的地方，烟儿才回头，从自己鬐甲上边瞟了一眼，平生头一回望见了人类。瞧他马妈妈和群里别的伙计那副做派——没命地跑，一门心思要闪开、要把那个人类甩在身后——这准在烟儿心里印下了一个理儿：这是另一路动物，是哪种马都不会停下来跟它斗一斗、讲讲理的动物，能跑就只管跑。
 
 ===Original===
 But it didn’t seem possible, for the rider was still right on their tails, and stayed there till he drove ’em into the long wings of big log corrals, which to Smoky seemed like trees growing sideways instead of up and down. But the little horse knowed that there was no going thru them trees. He stuck close as he could to his mammy’s side. She and the bunch milled around for a spell around the big pen, the big gate closed on ’em, and wild eyed, the bunch turned and faced a bowlegged, leather covered, sunburnt human.
@@ -472,7 +472,7 @@ Drifting acrost that flat open country and investigating that new winter territo
 ===Chinese===
 他们的冬牧场，是大草原当中隆起的低岭和阶地。陡峭的沟壑里，柳树和三角叶杨一片一片地长；赶上北风发狠、暴风雪嚎得天下活物都找洞钻的时候，那里面藏身是好极了。高草也有，刨开雪总够得着。冬日里安静的日子，太阳一出来、风一歇，马群就能离开藏身处，到岭上去寻那些被风扫净了雪、青草明摆在眼前的地方。
 
-漂过那片平坦开阔的乡野、考察那片新的冬日地界，把烟儿的眼睛、耳朵和鼻孔忙了个够呛。要看的、要听的、要闻的实在不少。每一个野牛打滚的洼坑、每一道冲沟、每一处隆起，都把他的感官绷在一触即发的弦上；头一场雪下来的时候，他也乐得受用。雪片落在他的耆甲和屁股上，撩得他想尥蹶子撒欢；加上天一冷，牧场先黄后白，他的兴头越发足，一天到晚不肯消停。他再不找什么树荫了。
+漂过那片平坦开阔的乡野、考察那片新的冬日地界，把烟儿的眼睛、耳朵和鼻孔忙了个够呛。要看的、要听的、要闻的实在不少。每一个野牛打滚的洼坑、每一道冲沟、每一处隆起，都把他的感官绷在一触即发的弦上；头一场雪下来的时候，他也乐得受用。雪片落在他的鬐甲和屁股上，撩得他想尥蹶子撒欢；加上天一冷，牧场先黄后白，他的兴头越发足，一天到晚不肯消停。他再不找什么树荫了。
 
 ===Original===
 If Smoky minded the cold he sure didn’t show it, and if you could of felt his warm hide and seen how thick the hair had growed on it, and how long, you’d never wondered why it was that the cold raw winds never fazed him. Mother Nature had seen to that and brought on the winter gradual, till, when the time come for it to set in, Smoky was well prepared. He was packing a natural fur coat on a good thick hide, and with an inch of tallow for a lining, and along with the rich, thick blood which he kept in good circulation he was mighty able to compete with the snows and freezing weather, and was never found to hunt shelter till the blizzard blowed over the ridges from the north.
@@ -662,9 +662,6 @@ The winter wore on that way, and as Smoky was met hard at every ornery thing he�
 
 ===Chinese===
 那个冬天就这么熬了过去。烟儿每使一回坏，都挨了硬邦邦的回敬，到头来这一切终于在他身上留了印子，他的自负和犟劲儿，渐渐磨掉了那么几分。可春天来了，别的季节、各样的天气跟着轮转，直到烟儿满了三岁，他才真正算得上沾着了好牧场马规矩的边儿。这匹马的皮囊里裹着的生活力实在太多，要他安分下来、懂点规矩，实在是难；即便到了三岁，他有时还得发作一回，干些顶不像话的事，惹得老马们把耳朵朝后一背，龇出牙来。
-
----
-
 ===Original===
 The start of Smoky’s third year was all to his favor﻿—the spring rains was warmer than on average, the green grass shot up half an inch to the day, and more than met up with the hard to satisfy appetite which was his. Consequences is, when he shed off his long winter coat he was slicker and rounder than ever and looked like he was wrapped up in fine mouse colored silk. His blazed face loomed up snow white and to match his trim ankles. He was a picture to make any cowboy miss a few heart beats as he sometimes raced acrost the prairie sod and with head and tail up showed off the qualities that stuck out at his every move.
 
@@ -673,7 +670,7 @@ But to the bunch, all them qualities and good points of Smoky’s was lost and n
 ===Chinese===
 烟儿这第三个年头的开局，事事都顺着他——春雨比往年暖，青草一天能蹿半英寸，把他那张难喂饱的嘴，伺候得绰绰有余。结果是，等他脱下长长的冬毛，他比以往什么时候都更油光、更滚圆，瞧着就像裹了一身细密的鼠灰色绸子。他的白章脸衬得雪也似的白，正配他那四只利落的蹄踝。他时而掠过草原草皮飞奔一场，昂着头、翘着尾，一举一动里透出的好本事藏都藏不住——那模样，够叫随便哪个牛仔看漏好几拍心跳。
 
-可在在马群眼里，烟儿的这些本事、这些好品相，全都白搭，没有谁放在心上。他就算只是匹平平常常的马，甚至是匹架子歪斜的劣马，他马妈妈也好、其余的谁也好，照样只把他看得那么重。要是他不这么难缠、不用费这么多口舌去开导，大家伙儿本可以更喜欢他些——因为烟儿的个头连同脾气都长到了这么个份上，有些马再想调教他、再想*露一手*自己还压得住他，实在是难了。
+可在马群眼里，烟儿的这些本事、这些好品相，全都白搭，没有谁放在心上。他就算只是匹平平常常的马，甚至是匹架子歪斜的劣马，他马妈妈也好、其余的谁也好，照样只把他看得那么重。要是他不这么难缠、不用费这么多口舌去开导，大家伙儿本可以更喜欢他些——因为烟儿的个头连同脾气都长到了这么个份上，有些马再想调教他、再想*露一手*自己还压得住他，实在是难了。
 
 ===Original===
 His eddication kept on though for there was still a few that packed a convincing hoof, but them few was dwindling down fast and Smoky was steady getting where he could hold his own with most any of ’em, till finally, and after many showdowns, there came a time when there was only two left in the bunch that he wouldn’t stop and argue with, them two was his mammy and the big buckskin.
@@ -775,7 +772,7 @@ His chance came when Smoky turned to land a couple more hard ones. The stud was 
 Smoky squealed and kicked some more, then he whirled and faced the stud, figgering on doing some damage with teeth and front hoofs. Just about then the stud whirled too and planted his two hind hoofs smack bang into Smoky’s ribs. There was an echo which sounded like a steam engine ramming into a stone wall. That echo was followed with a mighty grunt as Smoky was lifted off his feet and throwed out a ways to a staggering standstill.
 
 ===Chinese===
-他的机会来了——烟儿转过身，要再补上两记狠的。种公马正侧身对着这匹骟马，眼看狠蹄子到了，他干脆前身立起，躲出那两蹄的够处，朝一边猛地一个大扑，落下来时顺势疾咬一口，牙关扣进了烟儿的耆甲。烟儿往回一拽，种公马上下牙一磕——磕在中间的，是烟儿一片绸子似的皮。
+他的机会来了——烟儿转过身，要再补上两记狠的。种公马正侧身对着这匹骟马，眼看狠蹄子到了，他干脆前身立起，躲出那两蹄的够处，朝一边猛地一个大扑，落下来时顺势疾咬一口，牙关扣进了烟儿的鬐甲。烟儿往回一拽，种公马上下牙一磕——磕在中间的，是烟儿一片绸子似的皮。
 
 烟儿尖叫着又踢了几蹄，跟着旋过身子，正面对住种公马，打算用牙和前蹄讨回点儿伤。也就在这当口，种公马也一个旋身，两只后蹄不偏不倚，结结实实踹进烟儿的肋。一声闷响，听着像一台蒸汽机车撞上了石墙。闷响过后是重重一声哼唷——烟儿四蹄离地，飞出去一截，踉踉跄跄才算站定。
 
@@ -788,9 +785,6 @@ His life depended in the speed he could make, and Smoky was running, running lik
 烟儿懵了，眼前发花；那团乌云已经掉了头，正一路撕着地皮朝他压下来——提醒他的，兴许全凭天性。反正有什么东西催着他赶紧挪窝；他把周身剩下的力气全使了出来，只求离那个黑魔王远一点儿——黑魔王这会儿在烟儿眼里，活像条大蜈蚣，腿实在太多了。
 
 他这条命，全押在他能跑出的脚程上了。烟儿在跑，跑得这辈子从没这么跑过。那匹疯种公马像是怎么也甩不脱；眼看他就要认栽、要豁出性命背水一战了，那团毁灭性的大肉团忽然撇下了他——等烟儿收住脚、回过头，瞧见种公马翘着尾巴奔回骒马那边去了，他一点儿跟着去的念头也没有。他服了。
-
----
-
 ===Original===
 The next few days that followed was mighty aimless to Smoky, him and the big buckskin had formed a pardnership in that time and the two wandered around like they was lost and didn’t care where they went. They covered a lot of territory, passed up a lot of good grassy hollows and shady places, but they kept a drifting on. They grazed as they drifted and natural like followed up the canyons and crossed over the high passes that’d been the summer range of Smoky’s mammy and the bunch.
 
@@ -887,7 +881,7 @@ That’s the way things stood with Smoky that summer; him and the buckskin range
 Summer passed, the grass had gradually turned to a yellow brown and the leaves of the aspens begin banking up on the edges of the streams; fall had come, and one day the bunch started a grazing steady lower and lower till a few days later the foothills was reached. It was there that Smoky took the lead and headed for the winter range where his mammy had put him thru that first year. The big buckskin followed till, glancing back over his withers he noticed that the mares and colts had left off and branched out another direction. The buckskin stood in his tracks, watched Smoky line out straight ahead, and then looked back at the mares again. For the time being he wasn’t sure whether to go on with his pardner or turn back to the bunch. It was hard for him to decide, he wanted to go with Smoky and still them little colts sure had a mighty holt on his heartstrings. It was just about as he was doing the hardest figgering when one of them little fellers came out of the bunch a ways and nickered for him. That little nicker decided things for the buckskin, he answered it and loped back to join with the other little fellers and the mares.
 
 ===Chinese===
-夏天过去，草渐渐转成黄褐色，山杨（aspen）的叶子开始在溪流边上积起一堆堆；秋天来了。有一天，马群开始一路越吃越低，几天之后就到了山麓丘陵。就在那儿，烟儿领了头，直奔他头一年跟着马妈妈去过的那片冬牧场。大兔褐马跟了一程，回头从自己耆甲上掠过一瞥，才发现骒马和马驹们已经住了脚，朝另一个方向岔出去了。兔褐马站在原地，望着烟儿照直往前牵成一条线，又回头望望骒马们。一时间，他拿不准是跟着伙计走下去，还是折回群里去。这抉择对他太难了：他想跟烟儿走，可那些小驹子，实实在在攥着他的心弦呢。正赶上他掰着最难的那笔账的时候，一个小家伙从群里走出来几步，朝他低嘶了一声。就这一声低嘶，替兔褐马定了局——他应了一声，小跑着回去，归了那群小家伙和骒马。
+夏天过去，草渐渐转成黄褐色，山杨（aspen）的叶子开始在溪流边上积起一堆堆；秋天来了。有一天，马群开始一路越吃越低，几天之后就到了山麓丘陵。就在那儿，烟儿领了头，直奔他头一年跟着马妈妈去过的那片冬牧场。大兔褐马跟了一程，回头从自己鬐甲上掠过一瞥，才发现骒马和马驹们已经住了脚，朝另一个方向岔出去了。兔褐马站在原地，望着烟儿照直往前牵成一条线，又回头望望骒马们。一时间，他拿不准是跟着伙计走下去，还是折回群里去。这抉择对他太难了：他想跟烟儿走，可那些小驹子，实实在在攥着他的心弦呢。正赶上他掰着最难的那笔账的时候，一个小家伙从群里走出来几步，朝他低嘶了一声。就这一声低嘶，替兔褐马定了局——他应了一声，小跑着回去，归了那群小家伙和骒马。
 
 ===Original===
 Smoky went on straight ahead. Maybe he was thinking strong, thinking that he’d see his mammy again on that winter range. Anyway, it never come to him to look back and see if the bunch was following him, and finally when it did come to him that he was drifting on alone, he stopped and looked around in a sort of vacant stare, his instinct had been controlling him and was taking him back to his home range. But when he found himself alone that way it all left him surprised at first and then doubtful as to what to do. He was mighty attached to that buckskin, the little colts, and the bunch in general.
@@ -964,9 +958,6 @@ The older mares showed a lot of spookiness too, which all got Smoky riled up so 
 洼地里那匹大兔褐马识得他们的路数，这从他的一举一动里都看得出来。他不再刨雪找草，把全副心思都放到四下围着他和马群的那一圈山脊顶上。那三条狼把马群上下打量一番、随即消失无踪的做派，弄得他心神不宁、疑神疑鬼；到后来，他只觉得这洼地实在太像个坑——敌人打这儿摸进来，等你望见时已经逼得太近——实在太是个埋伏的好地方了。
 
 几匹老骒马也满眼露着惊惶，这又把烟儿撩得烦躁起来，跟着一个模样；等兔褐马领头走出洼地、奔向四野望得真切的高处时，全群都急巴巴地跟了上去；连小驹子们像是也觉出了要出事，眼白都翻了出来，死死贴在自家马妈妈身侧不肯挪开。
-
----
-
 ===Original===
 A big moon came up and the light of it reflected a path that shined on the crusted snow. The air was mighty still, still with the cold that’d gripped the range and made everything that lived and carried hoofs come to a stand, so that no air would be stirred; a breeze at that temperature would of froze stiff every standing animal in that territory.
 
@@ -1056,9 +1047,6 @@ It was during this commotion of biting and kicking mixture of buckskin and mouse
 也就在这当口，烟儿赶到了。他从兔褐马背后逼了上来；第二条狼从雪里挣起身，一口咬向老马——那一口原是要了老马命的——烟儿横里一记侧踢，快过连了环的闪电。一只后蹄扬起，不偏不倚正落在那条狼一条前腿的腋根底下，把那条腿卸了下来，利索得像掰断一根牙签；——又是一匹打背后杀到、没被算在账上的马。
 
 就在兔褐色和鼠灰色的马肉、又咬又踢的混战、四下乱飞的灰狼搅作一团的乱劲里，第三条——也是唯一一条还齐全能战的——狼凭空没了影。这两匹杀性正浓的小马，把他对小驹子肉的胃口全打没了，只给他留下一股念想：快逃出那毁灭性的铁蹄之外。若是打一开头他们三个就把心思放在这两匹疯马身上，凭同类的数目原可以跟他们较量较量；坏就坏在这一步失了算。事到如今，这孤零零的一条狼，自觉说什么也接不下头狼挑起的那一摊了。——他走了。
-
----
-
 ===Original===
 The moon faded away into the sky; break of day had come. Out on the flat the little bunch of ponies was knee deep in the snow and a pawing away for the grass that was underneath, there wasn’t a scratch on nary a hide to show that any had ever seen a wolf; but if Smoky and his pardner the buckskin hadn’t been in that little bunch there would of been another story to tell. The little colt which was so busy digging up feed for himself, and plum ignorant of the close call he’d had, would of been amongst the missing and just easing the appetites of three grey wolves; and who knows but what a couple more colts might of been killed along with him, for once a wolf gets a taste of warm blood there’s no telling how far he’ll go.
 
@@ -1090,9 +1078,6 @@ The already long winter dragged and hung on like it never was going to quit, sno
 
 ===Chinese===
 这本已够长的冬天还拖着赖着，像永远不打算收场；雪深得很，太阳虽说爬得高了、待得久了，可它那点热乎气，竟不比两个月前、它最低的时候多出一丝。小马们的日子难熬，草料一天比一天更难够着，他们的膘和力气也就一路往下掉。几个月前还浑圆滚壮的身子，如今那股圆润全没了，只剩精瘦瘪塌的肋腔。
-
----
-
 ===Original===
 Finally, and after it seemed there’d be no end to the rough weather, there came a break; it turned warmer, and some time later the snow begin to sag and then melt on the sunny side of the hills, gradually, and after what seemed weeks instead of days the grass showed in plain sight more and more till the time come when the ponies didn’t have to paw for their feed no more. Then after a while there was green stems showing thru the dry grass.﻿—The dangers of the winter was over.
 
@@ -1187,7 +1172,7 @@ Them front feet was jerked away from under him as he sailed in the air and tried
 ===Chinese===
 绳圈备好了，他朝骟马走去。烟儿望着他过来，那副做派分明是想把自己缩没了、消失掉才好；可他尺寸照旧，缩不成零，便看出下一手最好的棋还是走——走，随便是哪儿，老远的就行。人一逼近，别的骟马轰地散开，烟儿全速扎进他们堆里，直奔畜栏另一头；约莫就在那当口，他听见绳子破空的嘶声——那条他当作蛇的东西，一圈，正正套上了他的两只前蹄。
 
-前蹄猛地被抽走，他人悬在半空还想挣，跟着在大气里划了半个圈，侧身平平地砸到了地上。蹄子刚沾地他就想爬起来。他试了一遍又一遍；牛仔一面跟他说话，劝他省着点儿劲儿别斗了，烟儿只把一双狂野的眼甩向那边，打了个响鼻。
+前蹄猛地被抽走，他身子悬在半空还想挣，跟着在大气里划了半个圈，侧身平平地砸到了地上。蹄子刚沾地他就想爬起来。他试了一遍又一遍；牛仔一面跟他说话，劝他省着点儿劲儿别斗了，烟儿只把一双狂野的眼甩向那边，打了个响鼻。
 
 ===Original===
 “Now lay down and be good,” says that cowboy. “I sure don’t want to skin up that pretty hide of yours.”
@@ -1311,7 +1296,7 @@ Clint had started riding rough ones long before he quit growing and that’s the
 They’ll keep the ponies fat and feeling good, and some of them horses find it hard to behave and will try to jar loose the eye teeth of their riders. The cowboy wants ’em that way though﻿—it’s a pride of his to have a kinky horse under him that’s feeling good rather than some gentle old plug that’s leg weary. That all gets him in time, but there’s a grin on his face when that time comes, a grin from the pride of knowing that he never was seen on no horse that was against the principle of a cowboy to ride.
 
 ===Chinese===
-牛仔们自会把小马养得肥肥的、舒舒坦坦的，而有些马偏守不住规矩，还想把骑他的人的虎牙都颠松。不过牛仔要的就是这个——胯下是一匹精神头十足的倔马，总比一匹腿脚乏透了的温吞老驛马更叫他面上有光。这一切早晚要讨到他头上的；可等到那一天，他脸上还挂着笑呢——那是打骄傲里挂出来的笑：他知道自己从没让人瞧见骑过哪匹违背牛仔骑乘道义的马。
+牛仔们自会把小马养得肥肥的、舒舒坦坦的，而有些马偏守不住规矩，还想把骑他的人的虎牙都颠松。不过牛仔要的就是这个——胯下是一匹精神头十足的倔马，总比一匹腿脚乏透了的温吞老驽马更叫他面上有光。这一切早晚要讨到他头上的；可等到那一天，他脸上还挂着笑呢——那是打骄傲里挂出来的笑：他知道自己从没让人瞧见骑过哪匹违背牛仔骑乘道义的马。
 
 ===Original===
 Like with Clint, horses was the life of him. He loved ’em for all he was worth and the greatest pleasure in the world for him was in just being with a corral full of ’em, handling ’em and feeling of their hides. The satisfaction he’d get out of seeing some four year old colt learn the things he’d teach meant a heap more to him than the wages he drawed for that work; and there was times as he’d be breaking some right brainy gelding and watch the horse pick up fast on the eddication he’d give him, when he’d feel real attached to the pony. He’d hate to give him up when the time came for all half broke horses to be turned over to the roundup wagons and where more teaching in the handling of the critter begin.
@@ -1413,7 +1398,7 @@ Clint had just about got to one of them ears when Smoky rubbed his nose along th
 Finally he did reach the bump and rubbed around there a spell. Smoky struck once, Clint dodged the front hoof and kept a rubbing. He rubbed past the left ear and down his neck till the withers was reached, the mane was worked on and all the knots in it untangled. The little horse quivered and flinched every once in a while but the rubbing process went on till Smoky begin showing symptoms that he could stand it all easy enough.
 
 ===Chinese===
-他到底够着了那块疙瘩，围着揉了好一阵。烟儿炮了一蹄子，克林特闪过那只前蹄，手底下没停。他揉过左耳，顺着脖颈往下，一直揉到耆甲，又拾掇起鬃毛，把里头的结一个个解开了。小马时不时打个哆嗦、缩一下，可揉搓的工序照旧进行，直到烟儿渐渐露出苗头：这一切他满受得住，受得挺自在。
+他到底够着了那块疙瘩，围着揉了好一阵。烟儿炮了一蹄子，克林特闪过那只前蹄，手底下没停。他揉过左耳，顺着脖颈往下，一直揉到鬐甲，又拾掇起鬃毛，把里头的结一个个解开了。小马时不时打个哆嗦、缩一下，可揉搓的工序照旧进行，直到烟儿渐渐露出苗头：这一切他满受得住，受得挺自在。
 
 ===Original===
 In the meantime Clint talked to him like he’d never took time to talk to another horse before, and if Smoky could of understood he’d knowed by that talk just what was ahead for him; but Smoky wasn’t thinking on what was ahead﻿—the present had him worried enough as it was, and he was kept busy watching every move that human was making.
@@ -1437,7 +1422,7 @@ He was learning to stand that well enough too, but the movements of that hand ha
 “I’m sure making a lot of fuss over you,” says Clint as he rubs on past the withers and along his back a ways. “If you was just an ordinary bronc you’d be missing most of this attention and you’d be finding yourself in the corral with me on top of you by tomorrow, and turned in the ‘Remuda’ by another month, but I got a scheme up on account of me liking you the way I do: I’m going to take my time and make you my private top horse and when that’s done I’ll have every cowboy in the country jealous of me for having such a horse as you’re going to turn out to be.”
 
 ===Chinese===
-「我可真是把你当宝贝伺候，」克林特一边说，一边揉过耆甲，顺着脊背往上摩挲了一截。「你要只是匹寻常野马，这份优待多半就轮不上，明儿你就得在畜栏里驮着我了，再过一个月，就编进『雷穆达』（Remuda）里去喽。可我喜欢你这副品相，心里盘算着一件事：我要不紧不慢来，把你调教成我私人的头号坐骑；等功成那天，你出落成的那等好马，得叫这一带每个牛仔都眼红我。」
+「我可真是把你当宝贝伺候，」克林特一边说，一边揉过鬐甲，顺着脊背往上摩挲了一截。「你要只是匹寻常野马，这份优待多半就轮不上，明儿你就得在畜栏里驮着我了，再过一个月，就编进『雷穆达』（Remuda）里去喽。可我喜欢你这副品相，心里盘算着一件事：我要不紧不慢来，把你调教成我私人的头号坐骑；等功成那天，你出落成的那等好马，得叫这一带每个牛仔都眼红我。」
 
 ===Original===
 With Clint’s scheming that way there was a good chance of him winning out, and gradually, steady, the eddication of Smoky started in. That cowboy called on for all he knowed in the profession of horse breaking and used it all with a lot of time to shape out Smoky the way he wanted him. No company time was used on the horse on account Clint felt it wouldn’t been doing the square thing, “cause” as he says “it’ll be bad enough if I have to steal him.”﻿—Of course Clint wouldn’t steal that horse or no other one, but he felt like he’d sure do something out of the ordinary rather than let Smoky go to any other rider.
@@ -1468,9 +1453,6 @@ Smoky did watch and see and learn, and then one evening Clint untied the long pi
 
 ===Chinese===
 烟儿果然看、果然见、果然学。后来有一天傍晚，克林特把长拴马绳从木桩上解下来，牵着他往畜栏走；小马这时已驯得肯让人牵了，跟得挺顺当。牛仔领他穿过那道大木杆门时，他心里咚咚直跳，猜不透等着自己的是什么。他蹄子抬得高高的、落得细细的，两只眼睛把一切看着可疑的东西都收进去——栏边搭着的一件雨披（slicker）骇得他打响鼻、直往后挣。克林特对他絮叨着，一路又领他穿过另一道门，进了另一座小些的圆栏。圆栏正中竖着一根粗大的拴马桩（snubbing post），桩边搭着一大块油亮的棕色皮子——那是克林特的鞍子。
-
----
-
 ===Original===
 “Well now, little horse, the performance is about to begin, you’re going to get your first smell of saddle leather.” Clint had turned as he spoke and begin rubbing on Smoky’s forehead. For once since Smoky had been caught his attention wasn’t on the cowboy. That hunk of leather was drawing all his interest; and ears pointed straight at it, eyes a shining, he snorted his suspicions and dislike for the looks of the contraption that was laying there, waiting it seemed like to jump at him and eat him alive.
 
@@ -1596,9 +1578,6 @@ Smoky waited, but it wasn’t thru the talk the cowboy had handed him that he di
 
 ===Chinese===
 烟儿果然等了，可他等，并不是听了牛仔递过来的那一番话；是他记得头一天被拴在栏外木桩上时，那条绳子把他掀翻的那一下；他实在不想再那么挨一回「摔打」。
-
----
-
 ===Original===
 There’s folks that’s read some on how horses are broke on the range, and from that reading they get the idea that the cowboy breaks the horses’ spirit, that it’s the only way a wild horse can be tamed. What I’ve got to say on the subject if that’s what’s believed, is that either them folks read something that’s mighty wrong, or else they got the wrong impression and misunderstood what they read; and breaking a horse the way he’s broke on the range is about the same on the animal as schooling is to the human youngster. The spirit of the wild horse is the same after years of riding as it was before he ever felt a rope, and there’s no human in the world wants to perserve that spirit in the horse like the cowboy does;﻿—he’s the one what knows better than anybody else that a horse with a broken spirit is no horse at all.
 
@@ -1738,7 +1717,7 @@ Instinct pointed out only one way for him to act﻿—it was telling him that ne
 His head went down, and a beller came out of him that said much as “I want you”﻿—Up went Smoky’s withers followed by the hump that made the saddle twist like on a pivot, and last came steel muscles like shot out of the earth, and which carried the whole mixed up and crooked conglameration of man and horse up in mid air and seemed like to shake there for a spell before coming down. All seemed heads and tails and made a picture of the kind that was mighty hard to see, and still harder to figger out.
 
 ===Chinese===
-他的头低了下去，嗓子里滚出一声吼，差不多等于说了句「我冲你来啦」——跟着，烟儿的耆甲腾地拔起，背上那个疙瘩又把鞍子拧得像上了轴一般；末了是钢铁般的肌肉，像从地底下崩出来似的，把人马搅作的那一大团歪七扭八的大家伙整个掀上半空，仿佛还在半空里晃了一阵，才落下来。满眼只见马头马尾搅作一处，那画面，瞧着已经够费劲，要想瞧明白，更是难上加难。
+他的头低了下去，嗓子里滚出一声吼，差不多等于说了句「我冲你来啦」——跟着，烟儿的鬐甲腾地拔起，背上那个疙瘩又把鞍子拧得像上了轴一般；末了是钢铁般的肌肉，像从地底下崩出来似的，把人马搅作的那一大团歪七扭八的大家伙整个掀上半空，仿佛还在半空里晃了一阵，才落下来。满眼只见马头马尾搅作一处，那画面，瞧着已经够费劲，要想瞧明白，更是难上加难。
 
 ===Original===
 Saddle strings was a popping like on a whiplash, leather was a squeaking, corrals shook as the hard hitting hoofs of the pony hit the earth, and a dust was stirred that looked like a young cloud. Smoky was scared, mad, and desperate. All the action, strength, and endurance that was in him was brought out to do its best. Not a hair on his hide was laying idle thru the performance﻿—every muscle tightened and loosened in a way to shake the weight on his back and make it pop.
@@ -1763,9 +1742,6 @@ Clint was still straight up and on top when Smoky’s hard jumps finally dwindle
 
 ===Chinese===
 「干得真漂亮，小马，」克林特说，「像你这样的马里头，要是寻不出这股子精气神，我才要大大地失望呢。」
-
----
-
 ===Original===
 If Smoky had been raised amongst humans like a dog and been with ’em steady that way, he’d of had a hunch or felt what Clint said and meant. But Smoky was a wild horse of the flats and mountains, and even though the sound of Clint’s tone and the feel of his hand soothed him some, he would buck again and again. It was his instinct to fight the human, and he would fight till that human showed he could handle him and proved a friend.
 
@@ -1831,9 +1807,6 @@ The saddle was set to one side and the cowboy begin rubbing Smoky’s back with 
 
 ===Chinese===
 「我看哪，」他一边咧嘴笑着搓，一边说，「我天生只怕就是要把你惯坏喽。头一回上鞍才刚了，你这便讨起好来了。」
-
----
-
 ===Original===
 Smoky’s picket grounds was moved to a fresh one for that night and where the grass was tall, a plenty and green﻿—but somehow his appetite wasn’t at its best, and when the break of day come there was very little sign (as Clint noticed) that the pony had et at all. He’d just stood in one spot, looked like, and seemed to’ve done tall wondering and figgering instead of feeding. He was ganted up the same as if he’d been rode all that night, and still there was no show of any appetite for the feed that was under and all around him.
 
@@ -1977,9 +1950,6 @@ Poor Smoky had lost again, but in a way he’d won﻿—he’d won the heart of 
 
 ===Chinese===
 可怜的烟儿又输了一场；可换一头说，他也赢了——他赢下了一个牛仔的心；因为经过这一场斗，那牛仔的心已经向着这小马了。他看出了、读懂了、也佩服上了那属于烟儿的东西：那副会动脑筋的心思，和那股劲头。
-
----
-
 ===Original===
 The idea might be got, on account of Smoky being the steady loser, that his spirit would get jarred and finally break, but if anybody thinking so could of seen that horse the next day that idea would of been scattered considerable. His time on the picket rope had been spent on *more* thinking and figgering, and the way he went after the tall grass showed he meant to be in shape to carry thru whatever the new scheme was.
 
@@ -1997,9 +1967,6 @@ Smoky had lost out twice in trying to dodge out from under his man, but he was n
 
 ===Chinese===
 烟儿两回想从自己那个人底下溜出去，两回都输了；可要说这事压根办不到，他还远远没服这个理。第三回克林特上马，这小马尥得比哪一回都狠，那牛仔就端坐上头，由着他尥。这样的尥法，克林特抽过*某些*马的鞭子——可他抽他们，是因为叫他们尥蹶子的是天生的浑劲儿。烟儿不一样，他身上到现在没半点坏心眼——这小马笃信，只消叫他摸透了怎么把蹶子尥到十足地道，天底下就再没有谁坐得住他；他只等着有人*拿实据证明*：克林特果真能那样坐定了，扛过他最狠的去处。这一点一坐实，他多半就此罢手了。
-
----
-
 ===Original===
 The first couple of times Smoky was rode and after he’d quit his bucking, there hadn’t been much more to it excepting that Clint would just run him around a bit and turn him a few times till the hump was well down on that pony’s back. Smoky had got to thinking that was all would ever come of being corralled and saddled, and so, he was some surprised, when after the bucking spell was over at that third setting, to see the corral gate opened wide, the cowboy on him again, and heading him for open country.
 
@@ -2236,9 +2203,6 @@ The horse’s actions had all been a puzzle to Jeff at first, and as he finally 
 
 ===Chinese===
 这马的一举一动，起初在杰夫眼里整个是个谜；待他终于明白过来，只剩下一肚子的惊异，人跟失了魂似的怔在那里。他原打算着那马一见他就会撒腿跑掉，结果人家亮出来的，是应战的架势。小马不肯再驮着伤号往前走；他那个没了依着的伙伴，他也不肯托付给任何生人。
-
----
-
 ===Original===
 Two months or more had passed since Clint and Smoky had met in the dust of the bare corral. In that time the man and horse’d had fights; some had been mighty wicked, and the wild horse would of killed the man too if the chance had come, but all thru them fights the man had won﻿—slow and easy, but he’d won. Then gradually Smoky begin to get confidence in the human, and then a liking; he’d got to looking for his company and would nicker with a glad feeling as he’d see that human come towards him of evenings, and he’d go the length of his picket rope to meet him.
 
@@ -2292,9 +2256,6 @@ That was done in time, and as the gate was closed Clint’s hands went limp and 
 
 ===Chinese===
 这事办得正及时，门一关上，克林特两手一软，瘫倒在地。幸亏杰夫隔着畜栏的栏杆够得着他；饶是那样，他也费了好一番腾挪，才把牛仔连拉带拽从栏杆底下弄出来，没惊动烟儿。而杰夫抱起克林特朝屋子走去的时候，横在他和那小马中间的是又高又结实的栏杆——这对他实在是桩天大的好事；因为那畜栏尽管又高又结实，杰夫心里还是犯着几分嘀咕，一边走一边回头张望，拿不准它到底拦不拦得住他。
-
----
-
 ===Original===
 The sun had sunk away, and dark had come before Clint came to well enough so things was plain to him and he could talk. Jeff had made him as comfortable as was possible, boiled some jerky and made a strong broth which he was holding under Clint’s nose for him to sniff at.
 
@@ -2462,9 +2423,6 @@ Clint’s heart fluttered up his throat and came near choking him﻿—“Yep! I
 
 ===Chinese===
 克林特的心扑腾一下蹿上喉咙眼儿，险些把他噎住——「可不！我是真想要他，」工头接着往下说，「可前前后后想过之后，我算计着，这马真论起归属来，与其说是公司的、是我的，不如说是你的。他是匹一个人的马，而你，克林特，就是那一个人；退一步说，就算这马哪天看上了我——我知道没这回事——我也断断不想把他从你身边拿走——在我见过方才那些之后，断断不能。」
-
----
-
 ===Original===
 Clint had underfiggered considerable when he’d said how he thought he’d be all right again in a few days. A week passed and very little strength had gathered from his hips up. His back felt as broke, and he had no power to straighten up again once he’d stoop. He couldn’t even pick up a spur.
 
@@ -2482,9 +2440,6 @@ Clint had looked at Smoky in a new way since Jeff had come and left. The visit o
 
 ===Chinese===
 自打杰夫来过又走，克林特看烟儿，换了一副新眼光。老牛仔这一趟，引出了小马身上的一些东西——那些东西，克林特做梦也不曾想过会出现在随便哪匹马身上。他先是大大吃了一惊，跟着又生出几分得意：能在骟马心里养出这样一份情义的，竟是他。这马也等于是他的了——这一下，把他怕失去马的那桩心事彻底封了顶，万事妥帖。
-
----
-
 ===Original===
 A month went by, the roundup wagons was stringing out for the fall works, and the cow with the big “weaner” calf was hunting a hole. There was twenty-two riders with Jeff Nick’s wagon, and amongst ’em a grinning from ear to ear at some joke a cowboy had sprung was Clint, and riding Smoky.
 
@@ -2543,13 +2498,13 @@ Signs showed where the saddle had been on his back too. A cowboy had run him in 
 Jeff had agreed, and that’s how come Smoky found him in amongst the saddle horses that day. He’d showed some of how he’d took a *natural* liking for the bay, and if one didn’t recognize a brother in the other the way they went at scratching each other’s withers couldn’t of meant much.
 
 ===Chinese===
-杰夫也这么看——所以那天烟儿才会在鞍马堆里找见他。他也多少亮了亮自己那份对骝色马*天生*的亲近；要是俩谁都没在对方身上认出个兄弟，他们那样互相啃起对方耆甲的热乎劲儿，也就算不得什么了。
+杰夫也这么看——所以那天烟儿才会在鞍马堆里找见他。他也多少亮了亮自己那份对骝色马*天生*的亲近；要是俩谁都没在对方身上认出个兄弟，他们那样互相啃起对方鬐甲的热乎劲儿，也就算不得什么了。
 
 ===Original===
 It was thru an intermission at wither scratching that Smoky seen Clint open the outside gate of the corral and walk in. Alongside of him was Jeff Nicks who’d come along to point out Clint’s string of ponies. Smoky watched them two for quite a spell; he watched Jeff the most, but pretty soon went to scratching his brother’s withers again. Clint was all right now and well able to take care of himself, he must of thought﻿—Anyway there wasn’t the feeling in him that Clint needed any protection.
 
 ===Chinese===
-啃耆甲啃到中场歇气的当口，烟儿瞧见克林特推开畜栏的外门走了进来，身边是杰夫·尼克斯，他是专程来指认克林特名下那一串坐骑的。烟儿瞧了那两位好一阵；瞧杰夫瞧得最久，可没多会儿，又回头啃起他兄弟的耆甲来。克林特如今好好的，照管自个儿绰绰有余，他心里约莫是这么想的——反正，他心里没有那层感觉，觉着克林特还需要什么护持。
+啃鬐甲啃到中场歇气的当口，烟儿瞧见克林特推开畜栏的外门走了进来，身边是杰夫·尼克斯，他是专程来指认克林特名下那一串坐骑的。烟儿瞧了那两位好一阵；瞧杰夫瞧得最久，可没多会儿，又回头啃起他兄弟的鬐甲来。克林特如今好好的，照管自个儿绰绰有余，他心里约莫是这么想的——反正，他心里没有那层感觉，觉着克林特还需要什么护持。
 
 ===Original===
 Clint had come to see him that evening, and he’d noticed as his pardner came that some of the cowboys was watching him from the next corral. He looked over Clint’s shoulder at ’em and sent out a long whistling snort.
@@ -2624,9 +2579,6 @@ Smoky had watched the whole proceedings with a lot of interest, the many horses,
 
 ===Chinese===
 烟儿兴致勃勃地看完了全程：这么多的马、这么多的人，逼得他把眼睛耳朵都使唤到了极限；他时不时转过身来，冲这一切打出几声低低的响鼻，那意思明白得跟说话一样：论热闹，眼前这一场，准把他从前见识过的一切全比了个稀碎。
-
----
-
 ===Original===
 “Come and get it, you Rannies!” It was the cook’s holler for the riders to come and eat. About then Smoky seen Clint headed towards him and where he’d been left picketed. A little rub back of the ear and Smoky was led to the rope corral, unsaddled, and turned in with the remuda.
 
@@ -2703,13 +2655,13 @@ But Clint knowed what was the matter, he could hear the thump thump of Smoky’s
 Smoky watched the cowboy leave him to go to where his saddle was laying on the ground out a ways. He watched him put the saddle on the strange horse, and when Clint came back leading the horse and finished saddling by Smoky, that pony nipped at the cowboy’s chap’ leg the same as to say “Stick around a spell.”
 
 ===Chinese===
-烟儿望着牛仔离开他，走到不远处鞍子撂在地上的地方。他望着他把鞍子放上那匹生马的背。等克林特牵着马回来、在烟儿旁边把鞍备齐整时，小马轻轻咬了咬牛仔的皮套裤腿，那意思像是说：「再陪俺待一阵嘛。」
+烟儿望着牛仔离开他，走到不远处鞍子撂在地上的地方。他望着他把鞍子放上那匹生马的背。等克林特牵着马回来、在烟儿旁边把鞍备齐整时，小马轻轻咬了咬牛仔的皮套裤腿，那意思像是说：「再陪我待一阵嘛。」
 
 ===Original===
 Clint did stick around for a spell. He wasted a lot of good company time fooling with the latigos and seeing that his rope was coiled up neat, and even though he knowed that as a good cowboy he should been helping tearing down camp, he stuck by the corral and Smoky till the last rider had caught, saddled, and rode his horse away. The remuda was let out then, the wrangler circled the bunch and started grazing ’em till the wagons started again for that night’s grounds.
 
 ===Chinese===
-克林特还真多待了一阵。他摆弄摆弄拉蒂戈革条，再把绳圈盘得整整齐齐，把大好的相处的工夫全「浪费」在这些上头；他也明明知道，照一个好牛仔的本分，这会儿该去搭手拆营才对，可他就是在畜栏边、在烟儿身边待着不走，直到最后一名骑手抓完马、备好鞍、骑马走人。之后雷穆达被放了出来，马倌（wrangler）兜着马群转圈，领它们啃草，直等到大车重新上路，奔当晚的营地去。
+克林特还真多待了一阵。他摆弄摆弄拉蒂戈革条，再把绳圈盘得整整齐齐，把大好的牧场工时全「浪费」在这些上头；他也明明知道，照一个好牛仔的本分，这会儿该去搭手拆营才对，可他就是在畜栏边、在烟儿身边待着不走，直到最后一名骑手抓完马、备好鞍、骑马走人。之后雷穆达被放了出来，马倌（wrangler）兜着马群转圈，领它们啃草，直等到大车重新上路，奔当晚的营地去。
 
 ===Original===
 Smoky was hazed along and lost in the big horse herd, Clint watched him and when he couldn’t see him no more started coiling up the big cable, which was the rope corral used on open range, and with the help of another rider put it in one of the wagons where it’d be easy reached again.
@@ -2781,7 +2733,7 @@ He kept one eye on the ponies as he worked and if any restless bronc showed indi
 But Smoky and Pecos, which was his brother, had give no such a excuse to the wrangler. They both seemed mighty satisfied, and after they’d had a good drink in the cool stream, and a good roll afterwards, put their time in getting away with all the blue joint grass they could. Every once in a while Smoky would raise his head, and chewing on a mouthful of the tall feed, would look up at the ridges around him, then towards the camp and wonder at the noise the cook was making with his pots and pans. All had him interested, it was all new, and with the nicker he’d often hear from one side of the scattered remuda and then the other, the steady ring of the horse bells and all. The little horse wasn’t hankering for anything only just what he was in the thick of.
 
 ===Chinese===
-倒是烟儿和佩科斯——就是他那位兄弟——没给马倌任何这样的口实。他俩看上去都知足得很：在清凉的溪水里灌了个饱，跟着又美美打了个滚，之后便把光阴全用在能骗到嘴多少蓝茎草（blue joint）上头。烟儿时不时抬起头，嚼着满满一口高草，望望四周的山梁，再望望营地方向，纳闷厨子把锅碗瓢盆敲出了什么名堂。样样都叫他上心，样样都新鲜：散开的雷穆达这一头、那一头不时传来低嘶，马铃铛的脆响连绵不绝，还有这一切的一切。这匹小马什么都不馋，只馋他正泡在里头的这份日子。
+倒是烟儿和佩科斯——就是他那位兄弟——没给马倌任何这样的口实。他俩看上去都知足得很：在清凉的溪水里灌了个饱，跟着又美美打了个滚，之后便把光阴全用在能吃到嘴多少蓝茎草（blue joint）上头。烟儿时不时抬起头，嚼着满满一口高草，望望四周的山梁，再望望营地方向，纳闷厨子把锅碗瓢盆敲出了什么名堂。样样都叫他上心，样样都新鲜：散开的雷穆达这一头、那一头不时传来低嘶，马铃铛的脆响连绵不绝，还有这一切的一切。这匹小马什么都不馋，只馋他正泡在里头的这份日子。
 
 ===Original===
 He’d been grazing for a good long time, and the sun was hitting towards the ridges to the west, when to the south a ways he noticed a big dust a soaring up the sky and a mile high. There was a steady rumbling noise as the dust came closer and pretty soon he could make out the bellering of the critter. A big herd it was, the “combings” of the first “circle,” and a thousand head or more of white-faced, brockle-faced, speckled, red, black, and all colors and sizes of range cattle topped a ridge and on a high lope was swung towards the “cutting grounds.”
@@ -2896,9 +2848,6 @@ He watched it long into the night till all was quiet and the fire had dwindled d
 
 ===Chinese===
 他望着那火光，望到深夜，直到万籁俱寂、火苗萎成了一堆红炭；头一茬值夜快到换班的时候了，烟儿还望着。佩科斯在不远处已经迷迷糊糊，不多时烟儿也犯起了困，便跟着他打起盹来。
-
----
-
 ===Original===
 A new day was no more than hinted by the paling sky to the east when the “nighthawk” begin bunching the ponies and hazing ’em towards camp. It was still faint daylight when the catch ropes was a hissing over the ponies heads once again and loops settled around slick necks. Broncs was drug out, and a fighting against the saddle while the sun was still back of the ridges, but the day’s work had started at the roundup camp.
 
@@ -3141,8 +3090,6 @@ It was the last day of the roundup, all the work was done, the cook climbed on h
 ===Chinese===
 这是围拢的最后一天，活计全完了。厨子爬上驾车座，接过伙计们递来的缰绳，吼出一声战吼，把他那本就一惊一乍的骡马队吓得撒开一路大跑，直奔本部牧场去了。
 
----
-
 ===Original===
 The sight of the big gates was a mighty fine one to all as the outfit clattered in, specially with the sky a threatening the way it was; the old cowhorses had their ears pointed towards the big pole corrals. They knowed what the sight of them meant at that time of the year and none tried to break away as the wrangler run ’em in. They was turned out in a big pasture that night, and the next days a couple of riders came, bunched ’em up, and took ’em thru another gate leading out of the ranch.
 
@@ -3221,8 +3168,6 @@ Smoky watched him ride away and nickered once as the cowboy went over the point 
 ===Chinese===
 烟儿望着他骑远，等那牛仔翻过一道山梁的梁尖没了影，低低嘶了一声。那之后他还望了好久，直到拿准克林特真走了，才转过身，边啃草边往回磨蹭，一直蹭回佩科斯身边。
 
----
-
 ===Original===
 The winter came and hit the range with the average amount of snow, freeze ups, and cold winds. The cayotes howled the hunger they felt, for there was no weak stock to speak of for them to feed off of, and outside of small varmints they could get once in a while, pickings was mighty poor. Horses and cattle was and stayed in fine shape; and the stockman could hit his bed after the long day’s ride knowing that he could go to sleep right off, and not lay awake a wondering what he could do to pull his stock thru.
 
@@ -3257,7 +3202,7 @@ But the black was twice as old as Smoky, more up to the game of fighting, and he
 So, that’s how come, that when the black put down his ears and made another grand tearing rush for Smoky, that something struck him from the off side and upset him and his plans of attack all to pieces. He found hisself jerked off his feet and rolled plum over the top of Smoky and he lit head first on the other side. When he picked himself up out of the snow his spirits was dampened some in wonder, and more so when he shook his head and was able to see and noticed that there was two mighty vicious looking ponies a waiting for him to come again. He shook his head once more at that, and as Smoky and Pecos bowed their necks and came his way the black turned tail and started a looking for other company and which would appreciate him more.
 
 ===Chinese===
-所以呀，等到那黑马抿下耳朵、又朝烟儿发起一轮气势汹汹的猛冲时，有个东西从背侧撞上了他，把他连同他的进攻计划一古脑儿掀了个粉碎。他只觉四脚离地，被扯得整个从烟儿头顶上滚了过去，脑袋朝下砸在另一边。等他从雪里爬起来，那股气焰先懵了三分；再一摇头，眼睛能瞧清楚了——好家伙，两匹满脸凶相的马正候着他再来一回呢，气焰便又灭了七分。他为此又摇了摇头，而烟儿和佩科斯弓着脖子朝他通过来时，这黑马调转屁股就溜，另找更能赏识他的伴儿去了。
+所以呀，等到那黑马抿下耳朵、又朝烟儿发起一轮气势汹汹的猛冲时，有个东西从背侧撞上了他，把他连同他的进攻计划一股脑儿掀了个粉碎。他只觉四脚离地，被扯得整个从烟儿头顶上滚了过去，脑袋朝下砸在另一边。等他从雪里爬起来，那股气焰先懵了三分；再一摇头，眼睛能瞧清楚了——好家伙，两匹满脸凶相的马正候着他再来一回呢，气焰便又灭了七分。他为此又摇了摇头，而烟儿和佩科斯弓着脖子朝他逼过来时，这黑马调转屁股就溜，另找更能赏识他的伴儿去了。
 
 ===Original===
 But whether it was orneriness or just plain thick headedness, the black tried to butt in again the next day; maybe he just wasn’t convinced. Anyway, Pecos noticed him first and before the black could even get to Smoky. War was started right there, but Pecos was no match for the black and even though he wasn’t for quitting, the worst of the battle was on his side. It was about when the crusted snow was flying the thickest that Smoky, who’d been off a ways, noticed the commotion. He seen his pardner down on his knees and the black a chewing away on him, and right about then the standing Smoky was transformed into a eleven hundred pound bombshell. The explosion came as he connected with the black and then black fur begin to fly and soar up above.﻿—Somehow or other the black managed to gather enough of his scattered senses to know what had happened; them senses told him to act, and act quick, and he did. He tore himself away from the pressing, tearing mixture of flying hoofs and sharp teeth and split the breeze making far apart tracks to where horseflesh wasn’t so thick.
@@ -3271,13 +3216,11 @@ The next day he was seen with Boar Hound, the kinked-necked sorrel, the Roman-no
 ===Chinese===
 第二天，有人瞧见他和野猪猎犬——那匹拧脖子栗色马、罗马鼻灰兔褐马，还有「烈性坐骑班」里另外几匹赖皮马——待在了一处。总算是伙更对他脾气的伴儿。
 
----
-
 ===Original===
 The days was getting longer and warmer, the snow begin packing and melting some, and pretty soon bare patches of ground showed in plain sight. Smoky and Pecos’ hides begin a itching and the two was often busy a scratching one another and starting from the neck went to the withers along the backbone to the rump and back again. Big bunches of long winter hair begin a slipping and falling to the ground as they scratched, and came a time when as they rolled, more of that hair was left till finally patches of short slick satin-like hair begin to show.
 
 ===Chinese===
-白天一天天变长变暖，雪开始板结、化冻，没多久，一块块光地明晃晃露了出来。烟儿和佩科斯的皮发起痒来，两个常常忙着互相蹭：从脖子蹭起，顺着脊梁骨过耆甲、到屁股，再蹭回来。一撮撮长长的冬毛随着蹭蹭洒洒落地，到了后来，他们打个滚都能多留下一层毛，末了，一小片一小片又短又滑、缎子似的毛开始露头。
+白天一天天变长变暖，雪开始板结、化冻，没多久，一块块光地明晃晃露了出来。烟儿和佩科斯的皮发起痒来，两个常常忙着互相蹭：从脖子蹭起，顺着脊梁骨过鬐甲、到屁股，再蹭回来。一撮撮长长的冬毛随着蹭蹭洒洒落地，到了后来，他们打个滚都能多留下一层毛，末了，一小片一小片又短又滑、缎子似的毛开始露头。
 
 ===Original===
 Then green and tender grass begin to loom up and plentiful, and that finished the work of ridding the ponies hides of all the long hair that was left. Creeks was swelling from the waters of the fast melting snows, spring had come and the sunshine and warm winds that came with it was doing its work.
@@ -3313,7 +3256,7 @@ Smoky snorted and hightailed it down the side of the butte to where Pecos and a 
 But the ponies wasn’t wanting to get away near as much as might of been thought. It was only that Smoky had got spooked up at the sudden sight of the rider, and him and all the others feeling good as they did wasn’t needing much excuse. The cowboy fogged down on ’em and a little to one side so as to turn ’em. They turned easy enough even though the rider was a long ways behind, and making a big circle that rider finally had ’em headed towards the big corrals of the home ranch.
 
 ===Chinese===
-不过这些马想逃的心思，远没有想的那样重。不过是烟儿乍见那骑人受了惊，加上他和大伙儿身上正得劲儿，不需要多大的由头。牛仔一阵烟似的朝他们压下来，稍稍偏到一边好拐他们的头。他们拐得挺痛快，虽然骑手远远落在后头；兜了个大圈之后，那骑手总算把他们朝着本部牧场的大畜栏赶去了。
+不过这些马想逃的心思，远没有想的那样重。不过是烟儿乍见那骑马人受了惊，加上他和大伙儿身上正得劲儿，不需要多大的由头。牛仔一阵烟似的朝他们压下来，稍稍偏到一边好拐他们的头。他们拐得挺痛快，虽然骑手远远落在后头；兜了个大圈之后，那骑手总算把他们朝着本部牧场的大畜栏赶去了。
 
 ===Original===
 A big grin spread over the cowboy’s features as the sun shined on the slick back of the mouse colored horse at the lead of the bunch, and even though there was a half a mile between him and that horse, *that cowboy* knowed daggone well it was *him*, for the sun never reflected on no other horse’s hide as well as it did on Smoky’s, and besides, there was no mistaking the good feeling action of that pony’s.
@@ -3387,8 +3330,6 @@ Finally, Clint got to where by reaching out he could near of touched Smoky. Slow
 ===Chinese===
 末了，克林特挪到了一伸手就差不多能碰着烟儿的地方。牛仔慢而轻地抬起一只手，悬在离马鼻几英寸的地方。烟儿瞅了瞅，打了个响鼻，可没多会儿就伸出脖子，加着十二分小心，对那只人爪子闻了一闻。他又打个响鼻，猛地把头闪开；可没过多久又闻了一回，接着一闻再闻，响鼻一声比一声轻，到后来，烟儿竟容许那只爪子碰上他的鼻孔了。指头在那儿轻轻揉了一阵，又顺着他鼻子往上蹭，蹭到两眼中间，没多会儿又蹭到两耳中间那个学问包上。五分钟之后，烟儿已经跟着那个咧嘴笑的牛仔满畜栏转悠了。
 
----
-
 ===Original===
 The roundup wagons, all cleaned and loaded, was ready to pull out, the remuda was all accounted for and each string pointed out to each rider, and Jeff giving the whole outfit another look over waved a hand, the pilot reined his horse into a bucking start, all took up his lead and thru the big gates of the home ranch, wagons, riders, remuda, and all lined out. The spring roundup had started.
 
@@ -3399,7 +3340,7 @@ The roundup wagons, all cleaned and loaded, was ready to pull out, the remuda wa
 Smoky broke the record for learning that year, and when the fall roundup was over and the saddle was pulled off him for the last time before being turned out on the winter range, there was two little white spots of white hair showed on each side of his withers and about the size of a dollar﻿—saddle marks they was, and like medals for the good work he’d done. There was a knowing spark in his eyes for the critter too, for the little horse had got to savvy the cow near as well as the old cowhorses that’d been in the same remuda that year.
 
 ===Chinese===
-那一年，烟儿把学东西的纪录都给破了。秋围拢收尾、放他去冬季牧场之前最后一回卸鞍时，他耆甲两侧各露出一小块白毛，差不多一块银元大小——那是鞍痕，也像给他出色活计颁的勋章。他眼里对牛也亮起了内行的火花，因为这匹小马摸牛的道行，已经快赶上那年同在雷穆达里的老牧牛马了。
+那一年，烟儿把学东西的纪录都给破了。秋围拢收尾、放他去冬季牧场之前最后一回卸鞍时，他鬐甲两侧各露出一小块白毛，差不多一块银元大小——那是鞍痕，也像给他出色活计颁的勋章。他眼里对牛也亮起了内行的火花，因为这匹小马摸牛的道行，已经快赶上那年同在雷穆达里的老牧牛马了。
 
 ===Original===
 There was only one thing that could of been held against the good record of that pony, and that was his bucking;﻿—he just had to have his little buck out every morning, and sometimes he bucked harder than other times﻿—that all depended on how cold the weather was﻿—but Clint didn’t seem to mind that at all. If anything he tried to preserve that bucking streak in the pony, and he was often heard to remark:
@@ -3423,7 +3364,7 @@ But Clint had other reasons for keeping the “buck” in Smoky’s backbone.﻿
 Clint felt that the eyes of Old Tom was on Smoky the minute he rode him to the edge of the herd, and an uneasy feeling crawled up his backbone as he noticed that that Old Grizzly seemed to’ve lost his eyesight for anything else but his Smoky horse. Clint knowed Old Tom’s failing for a good horse, and he’d heard of how many a time that same failing had come near putting the cowman in jail for appropriating some horse he couldn’t buy;﻿—of course them times was past, but the failing was still in the old man’s chest, and *Smoky belonged to him*.
 
 ===Chinese===
-克林特骑着烟儿刚到牛群边上，就觉得老汤姆的眼睛落在了烟儿身上；再一看，那头「老灰熊」（Old Grizzly）除了他的烟儿马，简直对旁的一切都失了明，一股不安便顺着克林特自己的脊梁骨往上爬。他知道老汤姆见了好马迈不动腿的老毛病，也听说过这毛病有多少回险些害这牧牛人因为强占哪匹买不来的马而蹲班房——那样的年头当然过去了，可这毛病还窝在老头儿胸口，而烟儿*可是他克林特的*。
+克林特骑着烟儿刚到牛群边上，就觉得老汤姆的眼睛落在了烟儿身上；再一看，那头「老灰熊」（Old Grizzly）除了他的烟儿马，简直对旁的一切都失了明，一股不安便顺着克林特自己的脊梁骨往上爬。他知道老汤姆见了好马迈不动腿的老毛病，也听说过这毛病有多少回险些害这牧牛人因为强占哪匹买不来的马而蹲班房——那样的年头当然过去了，可这毛病还窝在老头儿胸口，而烟儿*本来就是属于这老头儿的*。
 
 ===Original===
 The cowboy had started Smoky to cutting out, a work where all the good points of a cowhorse have a chance to show up, and Smoky sure wasn’t hiding any. Old Tom’s eyes was near popping out of his head as he watched the mouse colored gelding work, and finally, as Clint noticed all the interest, he figgered it a good idea to get out of the herd and hide Smoky somewheres before the old cowman came to him and suggested swapping horses. The cowboy was afraid he’d already showed too much of that horse, and as he come out of the herd he made a circle and took his stand away on the opposite side from where Old Tom was holding.
@@ -3507,7 +3448,7 @@ Clint was for quitting the outfit right there and hit for some other country, bu
 “Yep,” says Clint, grinning sarcastic, “that was too long ago, and you’re too daggoned old now for that kind of a horse.”
 
 ===Chinese===
-「可不，」克林特带着讥诮一笑，「那都是老皇历喽，如今你老得太很喽，那种马骑不动喽。」
+「可不，」克林特带着讥诮一笑，「那都是老皇历喽，如今你老得太狠喽，那种马骑不动喽。」
 
 ===Original===
 Old Tom glared at Clint for a second, and not finding no ready come back done the next best thing and got busy. He went to his saddle, jerked his rope off it, and spitting fire, shook out a loop that could be heard a whistling plum to the other side of the corral.
@@ -3773,7 +3714,7 @@ Winter came on and set in, then spring bloomed out green once again, and with it
 Jeff, the cow boss, the roundup cook, Clint, and a couple more riders was all that was left of the old hands as the wagon pulled out one spring;﻿—the others’d had cravings for new countries and went and throwed their soogans on some other outfit’s wagons.
 
 ===Chinese===
-有一年春天车队拔营时，杰夫、牧牛头儿、围拢厨子、克林特，再加两三个骑手，便是老伙计里剩下的全部了；——旁的都眼馋起别处的新地界来，把铺盖卷（soogan）一扔，扔到了别家车队的车上。
+有一年春天车队拔营时，牧牛头儿杰夫、围拢厨子、克林特，再加两三个骑手，便是老伙计里剩下的全部了；——旁的都眼馋起别处的新地界来，把铺盖卷（soogan）一扔，扔到了别家车队的车上。
 
 ===Original===
 Five years had went by since that day when Clint, riding Smoky, had joined the wagon. Five summers was put in when every time Smoky was saddled and rode Clint was the cowboy that done it. Not another hand had touched Smoky’s hide in that time, excepting when Old Tom had *tried* to appropriate the horse for his own string, and since that day there hadn’t been any excuse for Clint to worry about anybody taking Smoky away from him. There wasn’t a cowboy in the outfit who didn’t more than want the horse, and if Clint ever failed to show up when the spring works started there’d most likely been some argument as to who should get him; but he’d always been the first to ride in at the home ranch at them times and none had the chance to lay claim on the horse.
@@ -3918,10 +3859,6 @@ Clint had kept a smiling all the while the old man was speaking, then he gave hi
 
 ===Chinese===
 老人说这话的当口，克林特自始至终笑着，随后又握了一回那只手，走开了。他知道，老汤姆末了那几句，说来说去不过是想听听自己的嗓音是个什么动静。
-
----
-
-			
 
 ===Original===
 As usual, Smoky was turned out on the range along with the remuda for that winter. Clint had helped haze ’em to the breaks as he’d always done, and noticed as he stopped and let the ponies graze and scatter that the feed was mighty short and scarcer than he’d ever seen it. The whole summer had been mighty dry and the range short on grass, but this little scope of country that was the saddle horse range had always been good, and the ponies had always wintered there better than if they’d been in a warm stable and fed grain.
@@ -4073,10 +4010,6 @@ If it didn’t snow too much more there was no danger for Smoky and the bunch he
 ===Chinese===
 只要雪不再下得太大，烟儿和他那一群就没有什么凶险。他和佩科斯把那片牧场摸得烂熟：寒风乍起、暴风雪嚎叫的时候，哪儿寻得着最好的遮蔽，他们知道；再说，哪几道山梁上、哪几处地方的雪向来最薄，他们心里也有数。老天爷要发什么牌，他们都有一张能接能顶的牌；节目单上接下来排的是日头还是再一场雪，他们都有的是本事消受，或者对付。
 
----
-
-			
-
 ===Original===
 Weeks had passed since Smoky had raised his head out of the hollow in the snow and spotted the rider, who’d been Clint, coming onto him; and then one day, here comes another rider. Smoky had been the first to spot that other rider, and as was natural him and the rest of the bunch made tracks away from there and till the rider couldn’t be seen no more.
 
@@ -4178,10 +4111,6 @@ Letting the poles down, the breed mounted the fresh horse, let the ponies out, a
 
 ===Chinese===
 柳杆放下来，混血儿骑上新换乘的马，放出马群，把他们从谷底赶上一道长长的台地（bench）。大风早把那上头的雪刮了个七七八八，除了几处洼坑里积得深，赶起路来不算费劲。大半夜他都让马群走着快步，遇上雪不太深的地方，就催他们跑成大跑。
-
----
-
-			
 
 ===Original===
 Steady, the gait was kept up, and finally, after the breed seen that the ponies was too tired and weak to travel much more, he begin to look for a place where he could hide ’em and where they could rustle feed during the day that was soon to come. On the other end of the ridge he was following, he knowed of a place; and taking down his rope, he snapped it at the tired ponies and kept ’em on the move till that place was reached. There, another stop was made.
@@ -4431,10 +4360,6 @@ But Smoky, eyes half closed and not seeing, head near touching the ground, and t
 ===Chinese===
 可烟儿两眼半阖着，什么也看不见，脑袋几乎贴到地上，剩下的那副身子还在拼命撑着不倒——他像是压根儿没听见。
 
----
-
-			
-
 ===Original===
 Many months had passed and many things happened since Smoky had been hazed away from his home range on the Rocking R. There’d been long nights of traveling when many miles was covered and very little feed was got on the way. Then long, weary miles of travel had accumulated till near a thousand of ’em separated him from the country where he’d been born and raised.
 
@@ -4619,7 +4544,7 @@ The cowboy up on top of the corral had laughed and enjoyed the performance all t
 The breed layed in a heap, never moving; and then the cowboy, finally getting serious, was for getting him out of there before the horse spotted him, and reduced him into thin air. Somehow, he wasn’t caring to see a human get tore apart and right before his eyes that way even if that human did deserve killing; but Smoky’s interest was all for shedding the saddle right then and all that carried the breed’s smell; finally it begin to slip;﻿—higher and higher on his withers it went till the high point was reached, and then it started going down. When it reached the ground the hackamore had come off with it, and before Smoky, slick and clean, straightened up again, the breed had picked himself up, and without the help of the cowboy, sneaked out of the corral.
 
 ===Chinese===
-混血儿堆作一团，一动不动；牛仔这才正经起来，琢磨着趁马还没瞧见他，先把他弄出去，免得他被撕扯成一阵青烟。说不好为什么，人叫活活撕开、还当着自己的面这么撕——这景象他就是不想看，哪怕那人真该杀；可烟儿那会儿的心思全在甩掉鞍子上，甩掉一切沾着混血儿气味的东西；鞍子终于开始滑了；——在耆甲上越蹭越高，蹭过了高点，又往下走。等鞍子落到地上，笼头也跟着一齐脱落；还没等浑身精光、利利索索的烟儿重新站直，混血儿已经自己爬了起来，不用牛仔搭手，溜出了畜栏。
+混血儿堆作一团，一动不动；牛仔这才正经起来，琢磨着趁马还没瞧见他，先把他弄出去，免得他被撕扯成一阵青烟。说不好为什么，人叫活活撕开、还当着自己的面这么撕——这景象他就是不想看，哪怕那人真该杀；可烟儿那会儿的心思全在甩掉鞍子上，甩掉一切沾着混血儿气味的东西；鞍子终于开始滑了；——在鬐甲上越蹭越高，蹭过了高点，又往下走。等鞍子落到地上，笼头也跟着一齐脱落；还没等浑身精光、利利索索的烟儿重新站直，混血儿已经自己爬了起来，不用牛仔搭手，溜出了畜栏。
 
 ===Original===
 The next few minutes was used by that cowboy in telling the breed to get another horse saddled and hit the trail while the hitting was good, and helping him getting his horses together, boosted him out of camp.﻿—But the breed wasn’t thru with Smoky, he was going to “tend to him” again some other time.
@@ -4655,11 +4580,7 @@ But the breed hadn’t been for quitting﻿—he couldn’t stand to have anythi
 And, that’s how come, when he started out after Smoky again in the fall he knowed just where to place a relay string of ponies. At the other end was a trap corral and well hid. Then the breed spotted the horse late one afternoon, and fell in behind him and the other wild ones he was with. It had been a long chase; the wild ones had dropped out of the run one by one and branched to one side, but Smoky and the rest of the strongest had kept on right along on the trail where the breed had stationed his fresh relay horses. Finally, and as the breed kept a coming in on ’em with fresh horses, the strongest of the mustangs kept a branching out; but Smoky had kept on straight ahead, till, leg weary and staggering, he’d found himself in the wings of the trap corral, and then inside, past being able to see the grinning halfbreed who’d closed the gate on him.
 
 ===Chinese===
-于是，等到那年秋天他再出动去追烟儿，换乘班的马该摆在哪儿，他早已门儿清。另一头，是一座藏得严严实实的陷阱畜栏（trap corral）。一天后半晌，混血儿远远盯上了那匹马，缀上了他和他一起的野马。那是一场长追；野马一匹接一匹退出了狂奔，拐向一旁，可烟儿和几匹最壮实的，一直顺着那条道跑下去——道上正是混血儿摆好的新换乘马。到后来，混血儿骑着新换乘的马步步逼近，最强健的那几匹野马也一匹匹散了拐开；唯独烟儿照直往前，跑到最后，两腿又乏又晃，一抬头已经站在陷阱畜栏的两翼里，跟着就进了栏——人已经木然，连那关上栏门、咧嘴而笑的混血儿都顾不上看了。
-
----
-
-			
+于是，等到那年秋天他再出动去追烟儿，换乘班的马该摆在哪儿，他早已门儿清。另一头，是一座藏得严严实实的陷阱畜栏（trap corral）。一天后半晌，混血儿远远盯上了那匹马，缀上了他和他一起的野马。那是一场长追；野马一匹接一匹退出了狂奔，拐向一旁，可烟儿和几匹最壮实的，一直顺着那条道跑下去——道上正是混血儿摆好的新换乘马。到后来，混血儿骑着新换乘的马步步逼近，最强健的那几匹野马也一匹匹散了拐开；唯独烟儿照直往前，跑到最后，四腿又乏又晃，一抬头已经站在陷阱畜栏的两翼里，跟着就进了栏——他已经木然，连那关上栏门、咧嘴而笑的混血儿都顾不上看了。
 
 ===Original===
 A few days went by when Smoky seemed in a trance. He remembered some of being led and jerked all the way back to the breed’s hangout, of being saddled the next day and jerked around some more, and then rode out, and with spur and quirt, made to trot around. He didn’t realize the breed had set on him or he didn’t seem to care. The little hay that was throwed out to him wasn’t noticed, and hardly did he drink﻿—only if by chance he happened to mope around the corral and find himself standing in the stream that was running in one side of it.
@@ -4907,7 +4828,7 @@ The first two years he put in as The Cougar and bad horse was the most ferocious
 He wasn’t at all the same horse that’d faced a cowboy some eight years or so past. He hadn’t wanted to fight then, he’d just wanted to get away and be left alone, and he’d only fought the rope that held him; and even though his suspicions and hate of the human had been natural he hadn’t seen anything about that cowboy he wanted to disfigure.
 
 ===Chinese===
-他早不是八年前那匹面对一个牛仔的马了。那时候他不想斗，只想脱身、图个清净，斗的也只是拴住他的那条套索；就算对人的疑心和憎恶出白天性，那位牛仔身上，他也还没瞧出什么叫他一心要毁了的东西。
+他早不是八年前那匹面对一个牛仔的马了。那时候他不想斗，只想脱身、图个清净，斗的也只是拴住他的那条套索；就算对人的疑心和憎恶出自天性，那位牛仔身上，他也还没瞧出什么叫他一心要毁了的东西。
 
 ===Original===
 He’d done a mighty neat job of bucking in the Rocking R corrals and made Clint pay attention to his riding pretty well; but his bucking then, even though it was hard, didn’t compare much with the bucking of The Cougar. He’d just been bucking thru instinct. It was the natural thing for a brainy horse to do, and when he bucked it wasn’t for meanness but just to see if he couldn’t get out from under that rig and man. He’d felt like it didn’t belong up there in the middle of him, and he’d only wanted to make sure that it all could stick.
@@ -4956,10 +4877,6 @@ Never did The Cougar lay his ears back unless he was sure of his victim. When he
 
 ===Chinese===
 「美洲狮」从不背耳朵，除非猎物十拿九稳。他一背，竞技场里便该有救护车飞驰，看台上白着脸的人们便压着嗓子、用古怪的调门交换言语；这一桩桩攒下来、堆上去，全垫在了「美洲狮」坏马名声的底下。
-
----
-
-			
 
 ===Original===
 A little bit of a freckle faced hombre who’d made the “grand finals” was along the chute one day and “up” to ride The Cougar. He’d come from acrost the border, and thru the first three days of the rodeo had proved himself to be a “ranahan”5 in bronc riding as well as in steer roping.
@@ -5062,10 +4979,6 @@ For two summers he followed him, in that time, competing with other good riders;
 
 ===Chinese===
 「那马干什么，可都是来真的。」有一回，有人听见他对一个骑手这么说，「老天爷作证，就冲这个，我才咬住他不放。」
-
----
-
-			
 
 ===Original===
 Three more long summers of rodeo work went by, and The Cougar kept on a challenging the world’s best riders. Another spring came, more rodeos was followed and where it was advertised that “The Cougar Will be Present.” The posters went on a telling how in five years’ time no rider had been able to set the horse till the gun was fired, and as the cowboys remarked, “That was one truthful statement.”
@@ -5185,7 +5098,7 @@ But whatever the folks in the grandstand thought, Smoky had reasons of his own f
 Not once, since that day he’d bogged his head in front of the first grandstand, had a club, nor even a twig, ever been layed on him. For the first couple of years, Smoky had let the heart the halfbreed had transplanted in him, control his actions. The poison of hate in that heart had kept him from noticing or go according to the good treatment he’d been getting; and it was close on to the fifth year before his ears begin to perk up to the show of admiration and respect that was handed him from all around.
 
 ===Chinese===
-打他头一回在看台前垂头发蔫那天起，一根棍子、连一截树枝，都不曾落到过他身上。头两年，烟儿由着混血儿移植进他胸口的那颗心，摆布自己的一举一动。那颗心里恨的毒，蒙得他既瞧不见、也不肯顺着自己一直受着的好待遇走；直到将近第五个年头，他的耳朵才渐渐竖起来，听进四面八方递来的那一份看重与敬意。
+打他头一回在看台前把脑袋往下一扎大跳特跳那天起，一根棍子、连一截树枝，都不曾落到过他身上。头两年，烟儿由着混血儿移植进他胸口的那颗心，摆布自己的一举一动。那颗心里恨的毒，蒙得他既瞧不见、也不肯顺着自己一直受着的好待遇走；直到将近第五个年头，他的耳朵才渐渐竖起来，听进四面八方递来的那一份看重与敬意。
 
 ===Original===
 The name of The Cougar lived on for a spell, but the horse that had been packing that name was fast getting away from having the right to such.﻿—Then the next spring came and with it rodeos begin to be pulled off here and there. Good riders begin following The Cougar again as before, and with the hopes that some day, sometime or other, they’d be able to pull their riggins off that pony’s back and be able to say:
@@ -5253,10 +5166,6 @@ The gate was opened, and out came a streak of a mouse colored horse with a cowbo
 ===Chinese===
 栏门开了，一道驮着牛仔的鼠灰色影子蹿将出来；「美洲狮」，那大名鼎鼎的劣马，*迈着悠悠的长步大跑*，径直排开场地去了。
 
----
-
-			
-
 ===Original===
 Anywheres, and in any line, very little respect is ever showed for a “has been.” If The Cougar had fought and tore things up as he’d once had, all would of been hunkydory, and the crowd would all been satisfied; but the horse had come to the end of his fighting streak. Not a jump was left in him, for the Smoky heart had growed over and smothered the heart that’d been The Cougar’s. He was a “has been” and only willing to be the plain behaving Smoky again.
 
@@ -5267,7 +5176,7 @@ Anywheres, and in any line, very little respect is ever showed for a “has been
 The crowd was disappointed, they felt they wasn’t getting their money’s worth, and there was hollers of “Take him away and hook him up on a milk wagon,” or “Sell him for a lady’s saddle horse,” and so on. It was queer, but only natural, to notice that them loud mouth remarks was passed only by the most useless, and of the kind that’s plum helpless whenever away from their home grounds. Others hollered more to kind of show off, but the looks they’d get from the sensible folks around only went to prove that the show off was of just plain *ignorance*.
 
 ===Chinese===
-看客们失望了，觉得这钱花得不值；于是有人喊「牵走，套到送奶车上去」，有人喊「卖给他做太太小姐的鞍马吧」，如此等等。说来也怪，却也不奇怪：那些大嗓门，恰恰出自最没用的一路人——那种人一离了自家地界，就彻底没辙。旁的人喊，多半是为了逞能；可四周明白人递过去的目光恰恰证明：这能逞的，是地道的*无知*。
+看客们失望了，觉得这钱花得不值；于是有人喊「牵走，套到送奶车上去」，有人喊「卖了他做太太小姐的鞍马吧」，如此等等。说来也怪，却也不奇怪：那些大嗓门，恰恰出自最没用的一路人——那种人一离了自家地界，就彻底没辙。旁的人喊，多半是为了逞能；可四周明白人递过去的目光恰恰证明：这能逞的，是地道的*无知*。
 
 ===Original===
 The cowboy rode The Cougar till the other side of the grounds was reached. There he stopped him and climbed off, and hearing the hurrahs from the grandstand, he touched the horse on the neck and says:
@@ -5279,7 +5188,7 @@ The cowboy rode The Cougar till the other side of the grounds was reached. There
 “Never mind, old horse, you’ve done yours﻿—and I’d liked mighty well if I could of turned you loose amongst that bunch that’s making all that noise up there, and watch ’em scatter﻿—but you’re not fighting any more.”
 
 ===Chinese===
-「别往心里去，老伙计，你的份内事办完了——我倒真巴不得，把你放进上头那帮嚷嚷得最凶的人堆里，瞧他们炸窝四散——可你呀，再也不打架了。」
+「别往心里去，老伙计，你的分内事办完了——我倒真巴不得，把你放进上头那帮嚷嚷得最凶的人堆里，瞧他们炸窝四散——可你呀，再也不打架了。」
 
 ===Original===
 The rodeo was on its last day, the prizes was handed out that night, and the next morning the bucking horses was loaded in the stock cars on the way for some other town where another rodeo was going to be pulled off. In them box cars there was one place where The Cougar had stood while on the road, but this time, and in that same place, was a grey horse who snorted as the train begin to move. The Cougar had been left behind, and from the inside of the stockyards watched the train pull out of sight.
@@ -5409,10 +5318,6 @@ That name sounded sort of pleasing all around, and it fitted the color of the po
 ===Chinese===
 这名字四下里听着怪受用，配小马的毛色也配得出奇地好；可它的种种好处，永远也起不来那么高的势——「烟儿」那名字当年在北边牧牛地方立起的名头，它比不了；「美洲狮」那名字一州传一州、光听个响儿就教人心里发颤的劲儿，它也比不了。可话又说回来，这马横竖不是从前那匹了——他从顶尖的牧牛马，做到称雄的尥蹶子马、彻头彻尾的劣马，末了在一座出租马房里消磨下去，张三李四王五，谁乐意谁骑。云儿不过是出租马房里一匹拉车的驽马（plug）。
 
----
-
-			
-
 ===Original===
 As a raw bronc and then cowhorse, Smoky had been for learning all that could be learned. As The Cougar and outlaw, he’d been for killing and disfiguring every man that gave him the chance. There’d been something that called on him to do his best while on the Rocking R range, and there he went to the top as a cowhorse. Something else, and very different, had stirred his interest while in the arena of the rodeo grounds; he’d shined there as a fighting outlaw, and in a way that’d made all the others seem to be out of sight.
 
@@ -5527,10 +5432,6 @@ They didn’t know the difference between a tired, wore out horse and one that�
 ===Chinese===
 他们分不清一匹乏透了的马和一匹精神头十足、正好骑的马。再说，多少人压根没停下来想过。在他们看来，马就是马，他们对马屁也不懂。那种人把马当成一辆汽车，随时候着，要多快给多快；跟汽车不一样的，就是不踩油门儿，只消给马一鞭子，照样叫他一路走下去。
 
----
-
-			
-
 ===Original===
 A winter came and scattered the bright fall days four ways. The coming of the long, cold winter, along with the raw winds that swept down from the divide, brought to the folks around a dread of the dreary months that was to follow. Them folks wasn’t for enjoying being out much any more, and instead found a lot of comfort in being where there was a roof over their heads, and a fire roaring between the four walls.
 
@@ -5583,7 +5484,7 @@ A few years before, and if Cloudy had been the kind of a horse folks would want 
 There was times when he felt like he wanted to split the breeze the same as he used to, but that feeling was mostly in his heart, and his old legs couldn’t follow up. Them old legs had hit the ground too hard, too many times, and jarred too many riders out of the saddle at the rodeos where he’d performed as a bucking horse. Then the first year of livery stable work where he was jammed around on the town’s hard and rocky streets put the kibosh on him for fair. The old tendons had been called on to do too much.
 
 ===Chinese===
-有几回他也想再像从前那样剖开风跑一气，可那股劲儿多半留在心上，两条老腿跟不上了。那两条老腿，落地砸得太狠、太勤，在竞技场上把一个个骑手颠出鞍去——他就吃那碗饭。随后出租马房的头一年，在镇上又硬又硌的街面上磕磕碰碰，把他彻底磕残了。那些老筋腱，使唤得过了数。
+有几回他也想再像从前那样剖开风跑一气，可那股劲儿多半留在心上，四条老腿跟不上了。那四条老腿，落地砸得太狠、太勤，在竞技场上把一个个骑手颠出鞍去——他就吃那碗饭。随后出租马房的头一年，在镇上又硬又硌的街面上磕磕碰碰，把他彻底磕残了。那些老筋腱，使唤得过了数。
 
 ===Original===
 But neither the old gent nor the young lady that was riding him every day noticed the stiffness crawling up on the old horse. He still went, and he still seemed willing to go some more, and far as they could tell he was as good as any four year old. Both took care of him so well that no hint ever came to either of ’em that they was riding an old horse what had along ago earned freedom and a rest for what few years was still his to live.
@@ -5601,7 +5502,7 @@ Every afternoon the girl came, her pockets loaded down with lumps of sugar, and 
 Cloudy hadn’t been much for sugar when it was first introduced to him. He’d sniffed and snorted at the white lump, but the young lady had kept it under his nose till he finally nibbled at it. It didn’t taste so bad, and he’d nibbled at it again, and some more, till came a time as the girl kept a feeding it to him right along he’d got to looking for it. He’d even stop sometimes, look back at her while she was on him, and make it mighty plain that he wanted another one of them white lumps; and when she was by him on the ground he kept a trying to stick his nose in her pockets and reaching for ’em. He knowed where she carried it.
 
 ===Chinese===
-方糖头回引荐给云儿那阵子，他并不怎么领情。冲那白疙瘩又闻又打响鼻，可年轻小姐把它一直抵在他鼻子底下，他末了还是啃了一小口。味道不赖，于是又啃一口，再啃几口；姑娘一路喂将下去，喂到后来，他竟惦记上这口了。有时候他干脆停住，回头望望背上的人，明明白白表示还想要一块那样的白疙瘩；她步行在他旁边时，他一个劲儿把鼻子往她口袋里扎，伸手够糖——他知道她把糖搁在哪儿。
+方糖头回引荐给云儿那阵子，他并不怎么领情。冲那白疙瘩又闻又打响鼻，可年轻小姐把它一直抵在他鼻子底下，他末了还是啃了一小口。味道不赖，于是又啃一口，再啃几口；姑娘一路喂将下去，喂到后来，他竟惦记上这口了。有时候他干脆停住，回头望望背上的人，明明白白表示还想要一块那样的白疙瘩；她步行在他旁边时，他一个劲儿把鼻子往她口袋里扎，拱着够糖——他知道她把糖搁在哪儿。
 
 ===Original===
 What a surprise it would of been for the cowboys who knowed Cloudy when he was The Cougar, the man killer, to’ve seen him in the act of bumming a young lady for sugar that way; and what a surprise it would of been for that same young lady to’ve learned that not so very long ago that horse would of took her hand and snapped it off at the wrist if that hand had ever come to within reaching distance.
@@ -5631,7 +5532,7 @@ Fine warm spring days came, the kind of days when folks and animals alike hunt f
 Out of the stable old Cloudy went, his legs hardly feeling the stiffness that was in ’em, and seeming like his hoofs was more for flying and not at all for touching the ground. The old pony acted like he wanted to go so bad that the girl didn’t have the heart to hold him back; besides the stable man had told her one time that it wouldn’t hurt to let him run once in a while, if for a short ways; so, leaning ahead on her saddle, she let the horse go.
 
 ===Chinese===
-老云儿出了马房，两条腿几乎觉不出里头的僵劲儿，那四只蹄子倒像不是为着落地、是为着飞。老马那副急相，叫姑娘不忍心勒他；再说，马房老板有回跟她提过，偶尔由着他跑一跑、路程短些，不碍什么事；于是她伏低身子贴住鞍子，把缰撒开了给马。
+老云儿出了马房，四条腿几乎觉不出里头的僵劲儿，那四只蹄子倒像不是为着落地、是为着飞。老马那副急相，叫姑娘不忍心勒他；再说，马房老板有回跟她提过，偶尔由着他跑一跑、路程短些，不碍什么事；于是她伏低身子贴住鞍子，把缰撒开了给马。
 
 ===Original===
 Cloudy et up the distance and brought up sudden changes of scenery as mile after mile was covered and left behind. With the warming up of the run, the stiffness went out of his legs. He felt near young again, and was taking the steep hills more like a four year old than the old stove up horse he was. Sweat begin a dripping from him, and as the gait was kept up, that sweat turned to white lather.
@@ -5729,10 +5630,6 @@ It was away after dark when finally the stable was reached, the stable man was t
 ===Chinese===
 「我这么问，是因为我新雇的马房小子今早忘了给他饮水——要不就是他当我喂过了。」
 
----
-
-			
-
 ===Original===
 The gray haired man didn’t get to ride Cloudy the next day, nor did anybody else, for that horse was hardly able to even get out of the stall; his legs was like so many sticks of wood and with no more bend in ’em than them same sticks have. His head hung near to the ground, and not a spear of the hay that’d been put in the manger had been touched.
 
@@ -5813,7 +5710,7 @@ But there was no good range in that country, not for many miles. The stable man 
 ===Original===
 The man collecting old wore out and crippled horses had come along and led him away. He had a little salt-grass pasture a short distance out of town, and there’s where he took the old horse. He turned him loose amongst a few more old horses, and would keep him there till the time come when some “chicken man” around town would need the carcass of one of the horses to feed to his chickens; then the horse what looked like it had the shortest to live would be killed and hauled away.
 ===Chinese===
-那个收老弱残马的汉子来了，把他牵走了。他在镇外不远有块小小的盐草牧场，老马就被带到了那儿。他把他跟另外几匹老马放在一处散养着，要一直养到镇上哪个「养鸡人（chicken man）」需要一具马尸来喂鸡的时候；到那时，看着最活不成几天的哪匹马，就会被宰掉拉走。
+那个收老弱残马的汉子来了，把他牵走了。他在镇外不远有块小小的盐草牧场，老马就被带到了那儿。他把他跟另外几匹老马放在一处散养着，要一直养到镇上哪个「养鸡人（chicken man）」需要一具马尸来喂鸡的时候；到那时，看着最活不成几天的那匹马，就会被宰掉拉走。
 
 
 
@@ -5827,7 +5724,7 @@ It didn’t look like the end was very far for the mouse colored horse. All the 
 ===Original===
 But the old pony had no hint of that, and as it was he wasn’t for quitting as yet. His old stiff legs was still able to carry him around some, the doctoring he’d got at the stable had helped him more than what had been hoped, and then getting out in a pasture where he could keep moving around as he wanted to was helping him some more. Besides, his old heart was still strong, quite a bit solid meat was covering his ribs, and with the salt and wire grass to graze on he could still make out and mighty well.
 ===Chinese===
-可这匹老小马对此毫无所觉，眼下的他也还没打算认输。他那两条僵硬的老腿还驮得动他四处走走，在马房里挨的那些调治也比指望的更见效，再者，到了牧场上能由着性子来回活动，又让他好了几分。何况他那颗老心脏还挺结实，肋骨上还盖着不算薄的一层实实在在的肉，有盐草和铁线草（wire grass）可啃，他照样能把日子撑下去，还撑得挺不赖。
+可这匹老小马对此毫无所觉，眼下的他也还没打算认输。他那四条僵硬的老腿还驮得动他四处走走，在马房里挨的那些调治也比指望的更见效，再者，到了牧场上能由着性子来回活动，又让他好了几分。何况他那颗老心脏还挺结实，肋骨上还盖着不算薄的一层实实在在的肉，有盐草和铁线草（wire grass）可啃，他照样能把日子撑下去，还撑得挺不赖。
 
 
 
@@ -5869,7 +5766,7 @@ Finally the dickering came to an end and seemed like agreeable to both parties. 
 ===Original===
 As true a saddle horse, and once hard to set on, as the mouse colored horse had been, the feel of that harness on his back was as much the same as if a shovel or a hayfork had been handed to a cowpuncher with the idea of his using ’em. The old horse felt it a plain disgrace, and snorted as it was buckled around him to stay; but the black whiskered hombre that buckled it on never seemed to notice or care that the horse had no liking for the collar and all the straps.
 ===Chinese===
-这匹鼠灰色的马曾是一匹地地道道的鞍马，当年何等难以骑服；如今这挽具搭上背的滋味，就跟把一把铁锹或干草叉塞到牧牛人手里、要他拿去使唤一模一样。老马觉得这简直是明摆着的丢人现眼，挽具往他身上扣定的时候他直打响鼻；可那个黑胡子汉子只管一件一件地扣，像是压根儿没瞧见、也不在乎这马有多讨厌脖圈和这一身的皮带子。
+这匹鼠灰色的马曾是一匹地地道道的鞍马，当年何等难以骑服；如今这挽具搭上背的滋味，就跟把一把铁锹或干草叉塞到牛仔手里、要他拿去使唤一模一样。老马觉得这简直是明摆着的丢人现眼，挽具往他身上扣定的时候他直打响鼻；可那个黑胡子汉子只管一件一件地扣，像是压根儿没瞧见、也不在乎这马有多讨厌脖圈和这一身的皮带子。
 
 
 
@@ -5955,16 +5852,6 @@ As the long days run into weeks and the work in the field and in the town got to
 ===Chinese===
 漫长的日子一天天拖成一个个星期，地里和镇上的活计一齐压到他身上，老小马甚至到了连恨都不会恨的地步；虐待也好，恩慈也好，在他这儿都成了一回事，谁也换不来他多一点儿反应、多一点儿兴致。缰绳一扯他就走，跟没了知觉似的；夜里被牵进厩里，滋味也一样。他把发霉的秸秆吃了，不为别的，就因为它在鼻子底下。他不在乎那味儿了，什么都不在乎了，再也不了。
 
-
-
----
-
-
-
-			
-
-
-
 ===Original===
 Of the odd jobs that Cloudy’s owner would get to do around town and whenever he could get away from his truck and chicken farm, there was one which he looked forward to the most, and which the thought of made him rub his hands together with pleasure. It was that of scattering the posters advertising The Annual Rodeo, and Celebration, that was pulled off in town and every early fall. But that wasn’t all. There was many other things for him to do at that time for which he could charge without anybody ever finding out whether all he’d been paid to do really had been done.
 ===Chinese===
@@ -6003,7 +5890,7 @@ They’d come to bid on the big herds of cattle that was being crowded acrost th
 ===Original===
 That’s how come that the stockyards of the border towns was filled with cattle and that the hotels along them same towns was filled with cattle buyers. The Casa Grande Hotel was the most filled on account that along with the business of buying cattle, a little pleasure could be got there afterwards. A rodeo was in that town, and night celebrations; and being that them cattle buyers was still as much cowboys as ever, a good bucking contest and the fun afterwards couldn’t be overlooked, not if it could be helped. “Yep, the town was sure lively.”
 ===Chinese===
-所以边境各镇的牲畜围场里挤满了牛，同一条街上的旅馆里也挤满了牛贩子。卡萨格兰德旅馆塞得最满，因为谈完了买牛的生意，过后还能在那儿找点乐子。镇上正开着竞技会，还有夜里的庆典；这些牛贩子骨子里还跟从前一样是牛仔，一场痛快的尥蹶子比赛加上赛后的热闹，只要躲得开，就断没有错过的道理。「可不是，这镇子真是热闹得很。」
+所以边境各镇的牲畜围场里挤满了牛，同一条街上的旅馆里也挤满了牛贩子。卡萨格兰德旅馆塞得最满，因为谈完了买牛的生意，过后还能在那儿找点乐子。镇上正开着竞技会，还有夜里的庆典；这些牛贩子骨子里还跟从前一样是牛仔，一场痛快的尥蹶子比赛加上赛后的热闹，只要腾得出空，就断没有错过的道理。「可不是，这镇子真是热闹得很。」
 
 
 
@@ -6124,16 +6011,6 @@ Clint often thought of his little place up in the heart of the cow country to th
 ===Chinese===
 克林特常常想起北边牧牛地深处他那一小块地方。他能想象得出自家的牛群在那儿撒开吃草，光板的牛皮上烙着自家的印记。这样的日子他盼了许久，如今终于到手了。再过两天，他就又要动身北上了——这一回，去了就不走了。
 
-
-
----
-
-
-
-			
-
-
-
 ===Original===
 The last day of the rodeo had come, and Clint was to start with his trainload of stock that night. Him and his friend was setting in the lobby of the hotel that evening a talking and wondering when they’d be seeing one another again, when outside and by the telegraph pole, came the same old mouse colored horse and stopped not an inch from where the two men had seen him a couple of days before.
 ===Chinese===
@@ -6235,7 +6112,7 @@ Clint was kinda proud in hearing that. He’d heard of The Cougar and that pony�
 ===Original===
 “The first that was seen of that horse is when some cowboys found him on the desert, amongst a bunch of wild horses, and packing a saddle. Nobody had ever showed up to claim him, and as that pony had been more than inclined to buck and fight is how come he was sold as a bucking horse﻿—and believe me, old timer,” went on the stable man, a shaking his head, “he was *some* bucking horse.”
 ===Chinese===
-「这马头一回露面，是几个牛仔在沙漠上发现的，混在一群里野马里，背上还驮着副鞍子。从没人出面认领过他；这小马又一心只想尥蹶子、想干架，所以才当尥蹶子马卖了——信我一句，老前辈，」马房老板摇着头接着说，「他可是匹*了不得*的尥蹶子马。」
+「这马头一回露面，是几个牛仔在沙漠上发现的，混在一群野马里，背上还驮着副鞍子。从没人出面认领过他；这小马又一心只想尥蹶子、想干架，所以才当尥蹶子马卖了——信我一句，老前辈，」马房老板摇着头接着说，「他可是匹*了不得*的尥蹶子马。」
 
 
 
@@ -6250,16 +6127,6 @@ Clint was kinda proud in hearing that. He’d heard of The Cougar and that pony�
 That night, the big engine was hooked on to the trainload of cattle as to per schedule and started puffing its way on to the north. In the last car, the one next to the caboose, and the least crowded, a space had been partitioned off. In that space was a bale of good hay, a barrel of water, and an old mouse colored horse.
 ===Chinese===
 当天夜里，大车头按点挂上了那一整列牛车，喷着汽往北去了。最后一节车皮——紧挨着守车（caboose）、也最不挤的那节——里头，隔出了一块地方。那块地方里，有一捆上好干草，一桶水，还有一匹鼠灰色的老马。
-
-
-
----
-
-
-
-			
-
-
 
 ===Original===
 The winter that came was very different to any the old mouse colored horse had ever put in. The first part of it went by with him like in a trance, not realizing and hardly seeing. His old heart had dwindled down till only a sputtering flame was left, and that threatened to go out with the first hint of any kind of breeze.
@@ -6385,16 +6252,6 @@ Clint sat on his horse and watched the bunch lope out over a ridge and out of si
 ===Chinese===
 「也不知他到底还会不会。」
 
-
-
----
-
-
-
-			
-
-
-
 ===Original===
 With the green grass growing near an inch a day, Clint wasn’t worried much on how old Smoky was making it. He figgered a horse couldn’t die if he wanted to, not on that range at that time of the year; but some day soon he was going to try and locate the old horse and find out for sure how he really was. Then a lot of work came on which kept the cowboy from going out soon as he wanted to, and then one morning, bright and early, as he stepped out to get a bucket of water, the morning sun throwed a shadow on the door; and as he stuck his head out a nicker was heard.
 ===Chinese===
@@ -6446,16 +6303,30 @@ Cowboy. ↩︎
 Overrun. ↩︎
 
 ===Chinese===
-- 代表其他牧场出赛的骑手。 ↩︎
+- 
 
-- 整个冬天圈在棚里喂养的老牛。 ↩︎
+代表其他牧场的骑手。 ↩︎
 
-- 只不过剪剪鬃毛，一时变了模样。 ↩︎
+- 
 
-- 源自早期西班牙种。 ↩︎
+整个冬天圈在棚里喂养的老牛。 ↩︎
 
-- 头等骑手。 ↩︎
+- 
 
-- 牛仔。 ↩︎
+只不过剪剪体毛，一时变了模样。 ↩︎
 
-- 越界跑过头了。 ↩︎
+- 
+
+源自早期西班牙种。 ↩︎
+
+- 
+
+头等骑手。 ↩︎
+
+- 
+
+牛仔。 ↩︎
+
+- 
+
+跑过头了。 ↩︎

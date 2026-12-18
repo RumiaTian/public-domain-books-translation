@@ -68,8 +68,6 @@ She was surprised to discover the bitterness developing in her.
 「你可真蒙了我们一手。」哈钦森说，不带恶意；从那时起，他们待她，与其说当个女人，不如说当个对等的对手了。
 她惊讶地发现，自己心里正生出一种苦涩。
 
----
-
 ===Original===
 Often in the evenings she walked in the quiet streets of little houses. Women were watering the lawns. A cool, sweet odor rose from refreshened grass and clumps of dripping flowers. Here and there a man leaned on the handle of a lawnmower, pipe in hand, talking to a neighbor. Children were playing in the twilight. Their young voices rose in happy shouts, and their feet pattered on the pavement. Hardness and bitterness vanished then, and Helen felt only an ache of wistfulness.
 Later, lights bloomed through the deepening night, and the houses became dark masses framing squares of brightness. Vaguely beyond lace curtains Helen saw a woman swaying in a rocking-chair, a group of girls gathered at a piano. From dim porches mothers called the children to bed, and at an upstairs window a shade came down like an eyelid. Helen felt alone and very lonely. She realized that she had been walking for a long time on tired feet. But she did not want to go back to the hotel. She must remind herself that tomorrow would be another hard day.
@@ -136,7 +134,7 @@ Hutchinson did not take the proposition very seriously. She had not expected tha
 
 ===Chinese===
 广告的钱她出得起，可她需要一个人同她一起干。她提议哈钦森入伙，对半分账。门上可以挂他的名字；他可以去同公司交涉地界的事。把地界给她，公司会有犹豫。可他知道她卖得动地。两个人搭伙，能挣到钱。
-哈钦森没把这项提议当多当真。她也没指望他会。他想了想，咧嘴一笑。
+哈钦森没把这项提议太当真。她也没指望他会。他想了想，咧嘴一笑。
 「那我可得千万小心，别叫我老婆觉出蹊跷！」他说。
 「少来这套！」她说，嗓音像刀子一样劈出来。她把满腔的怒火朝他、朝所有的男人一股脑放了出来，眼睛冒火地瞪着他。他结巴起来——他不是那个意思——「我同你谈生意的时候，别忘了这是生意。」她说。她拿起她那夹地图的皮夹，走出了办公室。走出去时她想，这个方案能成。
 

@@ -122,8 +122,7 @@ Indeed at that instant along the road came the sound of the sharp, quick steps o
 “听着，噢，你们这班好心的国王的人马，正蹲在湿漉漉的水沟里，候着朝我们放枪。你们那位仁厚的上校如今在我们手里啦，一杆喇叭口火铳正瞅着他的后脑勺。你们要朝我们放枪，好心的国王的人马，那火铳就要朝好心的上校开火，到那时——
 
 “‘纵有国王的千军和万马
-					
-	
+
 					也难把上校重新拼作一个囫囵人。’”
 
 ===Original===
@@ -138,8 +137,7 @@ Even if the words were not sufficient to explain the situation to the sailors, t
 这些话即便还不够叫水兵们明白眼下的局面，马队打头的几条人影可就把一切都说明白了。一头毛驴从雾里颠了出来，牵驴的是两个步行的鬼火儿（jack-o’-lantern）；驴背上捆着一个堵着嘴的人，左右各有一个魔卒搀扶着。那堵嘴的苦主就是上校，这不用谁费一句口舌——灯光底下，他那身制服看得清清楚楚；而他正后方，一点不差，正是那杆话里说的火铳，由一个沾着鼻烟末的小恶魔端着——同伙们都管他叫地狱煞（Hellspite），正弓着身子骑在一匹寒碜的小驽马上。这一小队人在离沟中水兵不远不近的地方停住，地狱煞又把他那套小演说念了一遍，末句是：
 
 “‘纵有国王的千军和万马
-					
-	
+
 					也难把上校重新拼作一个囫囵人。’”
 
 ===Original===
@@ -158,8 +156,7 @@ Now the poor bo’sun in command had all his life grown so used to taking other 
 
 ===Chinese===
 “‘你们若开枪，好心的国王的人马
-					
-	
+
 					恶魔就要轰烂你们的上校。’”
 
 “还有你们这些好心的国王的人马，也一样！”背后那些狰狞的恶魔又是尖叫又是嗥叫，一杆杆手枪、火铳，把沟里每一个水兵都罩得死死的。
@@ -222,4 +219,4 @@ The captain was accordingly lifted from the donkey and laid upon the road. The s
 Just as the dawn was breaking Mipps was returning from the vicarage barn, where he had deposited a bundle of weapons outside the door, when he saw a yellow-faced man creeping along the field by the churchyard wall. As he watched the figure disappear into a deep dyke he muttered: “I wonder if that there thing is real or unreal? I wonder if he did get off that reef in his body? If he did, what the blarsted hell’s he findin’ to live upon? and if he ain’t—well, God help one of us in this ’ere place!” And he scurried back to the coffin shop like a sneaking rat.
 
 ===Chinese===
-天光将破未破之际，米普斯从牧师宅谷仓折返回来——他把一捆兵器撂在了谷仓门外——忽见一条汉子贴着教堂墓地墙根的田垄悄悄爬行，正是那个黄脸汉子。他望着那条身影钻进一道深沟，嘴里咕哝道：“不晓得那玩意儿到底是真是假？不晓得他那副皮囊当真从那块礁石上脱了身没有？若真脱了身，这该死的东西这阵子吃什么活着？若没脱身——那好，上帝可得救救这地方上的咱们啦！”说罢，他像一只鬼头鬼脑的老鼠，一溜烟窜回棺材铺去了。
+天光将破未破之际，米普斯从牧师宅谷仓折返回来——他把一捆兵器撂在了谷仓门外——忽见一条汉子贴着教堂墓地墙根的田垄悄悄爬行，正是那个黄脸汉子。他望着那条身影钻进一道深沟，嘴里咕哝道：“不晓得那玩意儿到底是真是假？不晓得他那副皮囊当真从那块礁石上脱了身没有？若真脱了身，这该死的东西这阵子吃什么活着？若没脱身——那好，上帝可得救救这地方上咱们当中的那一位啦！”说罢，他像一只鬼头鬼脑的老鼠，一溜烟窜回棺材铺去了。

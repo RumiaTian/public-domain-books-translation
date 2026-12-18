@@ -131,7 +131,7 @@ She made no reply. He tugged violently at her wrist, dragging her a few inches a
 Then they were moving along a level floor, and her arm was bruised against another door. There was a moment of stillness, and then she was released, dropped indifferently to the surface of a bed or couch. A moment later a light flashed on.
 
 ===Chinese===
-“起来，”他咆哮道，“你不过是拖拖躲不掉的事。非要我拖你不可？”
+“起来，”他咆哮道，“你不过是在拖延躲不掉的事。非要我拖你不可？”
 她不答。他狠狠拽她的手腕，把她在路面上拖出几寸。然后他俯下身，把她抱起来，朝那扇门黑洞洞的门口走去。他把她的肩膀和膝盖磕得生疼，也全然不管，硬把她塞进门去。她听见他一脚把门踢上的一声闷响，接着意识到他们正在登上一段楼梯，走进那压抑逼人的黑暗深处。
 随后他们走在平坦的地面上，她的胳膊又撞在另一扇门上，撞得生疼。静了片刻，她被松开，被漠然地丢在一张床还是长椅的东西上。过了一会儿，灯一亮。
 

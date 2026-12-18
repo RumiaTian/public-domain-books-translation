@@ -12,9 +12,10 @@ Mr. Troy received the earliest intelligence of what was going on. He wrote at on
 “You are intimately acquainted, I know, with Lady Barville, the late Lord Montbarry’s eldest sister. The solicitors employed by her husband are also the solicitors to one of the two insurance offices. There may possibly be something in the report of the commission of inquiry touching on Ferrari’s disappearance. Ordinary persons would not be permitted, of course, to see such a document. But a sister of the late lord is so near a relative as to be an exception to general rules. If Sir Theodore Barville puts it on that footing, the lawyers, even if they do not allow his wife to look at the report, will at least answer any discreet questions she may ask referring to it. Let me hear what you think of this suggestion, at your earliest convenience.”
 
 ===Chinese===
+
 特洛伊（Troy）先生最早得知了事态进展。他立刻写信将消息告知阿格尼丝（Agnes），并附上了他认为颇有价值的建议，信中写道：
 
-“我知道你与巴维尔（Barville）太太相熟，她是已故蒙巴里伯爵的长姐。她丈夫聘用的律师正是其中一家保险公司的法律顾问。调查委员会的报告中或许会涉及法拉利（Ferrari）失踪一事。普通人自然无权查阅此类文件。但已故伯爵的姐妹作为至亲，可视为通例之外的特例。若西奥多·巴维尔（Theodore Barville）爵士以此为由提出要求，律师即便不让他的妻子查阅报告，至少也会回答她就此提出的审慎问题。请尽早告知你对此建议的看法。”
+“我知道你与巴维尔夫人（Lady Barville）相熟，她是已故蒙巴里伯爵的长姐。她丈夫聘用的律师正是其中一家保险公司的法律顾问。调查委员会的报告中或许会涉及法拉利（Ferrari）失踪一事。普通人自然无权查阅此类文件。但已故伯爵的姐妹作为至亲，可视为通例之外的特例。若西奥多·巴维尔（Theodore Barville）爵士以此为由提出要求，律师即便不让他的妻子查阅报告，至少也会回答她就此提出的审慎问题。请尽早告知你对此建议的看法。”
 
 ===Original===
 The reply was received by return of post. Agnes declined to avail herself of Mr. Troy’s proposal.
@@ -22,9 +23,10 @@ The reply was received by return of post. Agnes declined to avail herself of Mr.
 “My interference, innocent as it was,” she wrote, “has already been productive of such deplorable results, that I cannot and dare not stir any further in the case of Ferrari. If I had not consented to let that unfortunate man refer to me by name, the late Lord Montbarry would never have engaged him, and his wife would have been spared the misery and suspense from which she is suffering now. I would not even look at the report to which you allude if it was placed in my hands﻿—I have heard more than enough already of that hideous life in the palace at Venice. If Mrs. Ferrari chooses to address herself to Lady Barville (with your assistance), that is of course quite another thing. But, even in this case, I must make it a positive condition that my name shall not be mentioned. Forgive me, dear Mr. Troy! I am very unhappy, and very unreasonable﻿—but I am only a woman, and you must not expect too much from me.”
 
 ===Chinese===
+
 回信随邮班即至。阿格尼丝拒绝了特洛伊先生的提议。
 
-“我的干预，尽管出于善意，”她写道，“已造成如此可悲的后果，我既不能也不敢再插手法拉利一案。若非我同意让那个不幸的人提及我的名字，已故蒙巴里伯爵绝不会聘用他，他的妻子也就不必承受如今正经受的痛苦与煎熬。即便你提到的报告摆在我面前，我也不会去看——关于威尼斯那座宫殿里的骇人生活，我已听得够多了。若法拉利太太选择在你的协助下向巴维尔太太求助，那自然是另一回事。但即便如此，我必须明确要求不得提及我的名字。原谅我吧，亲爱的特洛伊先生！我非常痛苦，也非常不近人情——但我只是个女人，请你不要对我期望太高。”
+“我的干预，尽管出于善意，”她写道，“已造成如此可悲的后果，我既不能也不敢再插手法拉利一案。若非我同意让那个不幸的人提及我的名字，已故蒙巴里伯爵绝不会聘用他，他的妻子也就不必承受如今正经受的痛苦与煎熬。即便你提到的报告摆在我面前，我也不会去看——关于威尼斯那座宫殿里的骇人生活，我已听得够多了。若法拉利太太选择在你的协助下向巴维尔夫人求助，那自然是另一回事。但即便如此，我必须明确要求不得提及我的名字。原谅我吧，亲爱的特洛伊先生！我非常痛苦，也非常不近人情——但我只是个女人，请你不要对我期望太高。”
 
 ===Original===
 Foiled in this direction, the lawyer next advised making the attempt to discover the present address of Lady Montbarry’s English maid. This excellent suggestion had one drawback: it could only be carried out by spending money﻿—and there was no money to spend. Mrs. Ferrari shrank from the bare idea of making any use of the thousand-pound note. It had been deposited in the safe keeping of a bank. If it was even mentioned in her hearing, she shuddered and referred to it, with melodramatic fervour, as “my husband’s blood-money!”

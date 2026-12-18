@@ -26,7 +26,7 @@ After dinner, I went to see him, again. He seemed quiet, and disinclined to leav
 
 过了一会儿，我便撇下它走开了，还有别的事要料理。
 
-正饭后，我又去看它。它显得安静，却不肯离开狗窝。我从妹妹那里得知，它今天水米未进。她告诉我时，神色有些困惑；却全然没有疑心到有什么可怕之处。
+午饭后，我又去看它。它显得安静，却不肯离开狗窝。我从妹妹那里得知，它今天水米未进。她告诉我时，神色有些困惑；却全然没有疑心到有什么可怕之处。
 
 ===Original===
 The day has passed, uneventfully enough. After tea, I went, again, to have a look at the dog. He seemed moody, and somewhat restless; yet persisted in remaining in his kennel. Before locking up for the night, I moved his kennel out, away from the wall, so that I shall be able to watch it from the small window, tonight. The thought came to me, to bring him into the house for the night; but consideration has decided me, to let him remain out. I cannot say that the house is, in any degree, less to be feared than the gardens. Pepper was in the house, and yet.﻿ ﻿…

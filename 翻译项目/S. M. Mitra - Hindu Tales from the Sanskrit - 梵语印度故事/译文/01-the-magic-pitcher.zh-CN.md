@@ -208,7 +208,7 @@ When the woodcutter was quite sure that everyone was gone and nobody could see w
 He was going to pick up the pieces to see if they could be stuck together, but to his very great surprise he could not touch them. He heard a silvery laugh, and what sounded like children clapping their hands, and he thought he also heard the words, “Our pitcher is ours again!” Could it all have been a dream? No: for there on the ground were the fruits and cakes that had been in the pitcher, and there were his wife, his children and his friends, all looking sadly and angrily at him. One by one the friends went away, leaving Subha Datta alone with his family.
 
 ===Chinese===
-樵夫确信人都走光了、再没有人能看见他藏罐子的地方之后，才把罐子从藏着的洞里取出来，小心翼翼地抱回家。你可以想见，他一在门口露面，家里人怎样一拥而出迎接他，把他团团围住，罐子险些被挤落在地摔个粉碎。不过苏巴·达塔总算平平安安进了屋。接着他开始从罐子里往外掏东西，一件件扔在地上，嘴里喊着：「我是贼吗？我是贼吗？谁敢说我是贼？」后来越说越亢奋，他竟抓起罐子顶在肩上，狂舞起来。妻子朝他喊：「哎，当心，当心！你会摔了它的！」他理也不理。可是突然，他觉得一阵头晕，摔倒在地，罐子也随着脱了手。罐子摔了个粉碎，目睹这场横祸的人无不发出一声悲痛的惊呼。樵夫自己更是心都碎了，因为他明白这场祸是他自己闯下的，只要当初抵住酒的诱惑，宝贝此刻还会在他手里。
+樵夫确信人都走光了、再没有人能看见他藏罐子的地方之后，才把罐子从藏着的洞里取出来，小心翼翼地抱回家。你可以想见，他一在门口露面，众人怎样一拥而出迎接他，把他团团围住，罐子险些被挤落在地摔个粉碎。不过苏巴·达塔总算平平安安进了屋。接着他开始从罐子里往外掏东西，一件件扔在地上，嘴里喊着：「我是贼吗？我是贼吗？谁敢说我是贼？」后来越说越亢奋，他竟抓起罐子顶在肩上，狂舞起来。妻子朝他喊：「哎，当心，当心！你会摔了它的！」他理也不理。可是突然，他觉得一阵头晕，摔倒在地，罐子也随着脱了手。罐子摔了个粉碎，目睹这场横祸的人无不发出一声悲痛的惊呼。樵夫自己更是心都碎了，因为他明白这场祸是他自己闯下的，只要当初抵住酒的诱惑，宝贝此刻还会在他手里。
 
 他想去捡那些碎片，看看能不能拼拢起来，可是大大出乎他意料，那些碎片他碰都碰不着。他听见一阵银铃般的笑声，还有像是孩子们拍手的声音，他仿佛还听见这样一句话：「我们的罐子又归我们了！」难道这一切全是一场梦？不是梦：地上还摊着原先装在罐子里的果子和糕饼，他的妻子、孩子和朋友们也都还在，个个又伤心又气愤地望着他。朋友们一个接一个走了，把苏巴·达塔一个人留在家人中间。
 

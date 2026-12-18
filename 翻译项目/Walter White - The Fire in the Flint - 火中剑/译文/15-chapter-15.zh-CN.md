@@ -6,9 +6,9 @@ It was the next night. In the gully on the road leading from that one out of Cen
 A figure whose arms waved excitedly as he talked was haranguing the crowd, which paid close attention to him. Had Tom Tracy been there, he would certainly have recognized the voice of the speaker. Ed Stewart’s wife, had she been there, would also have recognized it and dragged the speaker home by force had he resisted.
 
 ===Chinese===
-那是次一夜。在中央城朝北那条路岔出去的一条沟壑里，中央城三K党——三K党骑士团佐治亚州分部——正召开一次临时召集的大会。上回，袍服裹身的人影有三百之数。三个月后的今夜，有组织的不宽容其风靡程度，由足足五百人的到场可见一斑。南希·韦尔遭逢的那桩事，成了招徕新信徒的有力引子。有这样一个强势有力的组织来封住那些嘴——专封那些对忠诚三K党徒（Klansmen）的夜间行迹多嘴多舌的人——真是太妙了。再说，天哪，你若正在做什么不愿叫人知晓、不愿叫人拦阻的事，那最好你自己就在这组织里头。
+那是第二天夜里。在中央城朝北那条路岔出去的一条沟壑里，中央城三K党——三K党骑士团佐治亚州分部——正召开一次临时召集的大会。上回，袍服裹身的人影有三百之数。三个月后的今夜，有组织的不宽容其风靡程度，由足足五百人的到场可见一斑。南希·韦尔遭逢的那桩事，成了招徕新信徒的有力引子。有这样一个强势有力的组织来封住那些嘴——专封那些对忠诚三K党徒（Klansmen）的夜间行迹多嘴多舌的人——真是太妙了。再说，天哪，你若正在做什么不愿叫人知晓、不愿叫人拦阻的事，那最好你自己就在这组织里头。
 
-一个说话时手臂激动挥舞的人影，正在对人群慷慨陈词，众人凝神听着。汤姆·特雷西若在场，定能听出这说话人的嗓子。埃德·斯图尔特（Ed Stewart）[1]的太太若在场，也能听出来——他若不肯回家，便要硬把他拖回去。
+一个说话时手臂激动挥舞的人影，正在对人群慷慨陈词，众人凝神听着。汤姆·特雷西若在场，定能听出这说话人的嗓子。埃德·斯图尔特（Ed Stewart）的太太若在场，也能听出来——他若不肯回家，便要硬把他拖回去。
 
 ===Original===
 “White civilization in the South is tottering on its throne!” he shouted. “We who hold in our hands the future of civilization have been asleep! While we have gone about our ways, the damn niggers are plottin’ to kill us all in our beds! Right now they’re bringing into our fair city great passels of guns and ammunition marked ‘sewin’ m’chines’ and ‘ploughs’! They’re meetin’ ev’ry night in these nigger churches all over the county and they’re plottin’ an’ plannin’ to kill ev’ry white man, woman an’ chile in this county and take the lan’ for themselves! They’re led by a damn nigger doctor right here in Central City named Harper! I know it’s so, ’cause another nigger doctor named Williams tol’ me yestiddy mornin’ all about it and said that this nigger Harper was leadin’ this vile plot! He’s been goin’ all over the county stirrin’ up the damn niggers and incitin’ them to murder all of us! What’re you men goin’ to do?” he challenged in a voice that shrilled in pretended rage and terror.
@@ -16,7 +16,7 @@ A figure whose arms waved excitedly as he talked was haranguing the crowd, which
 A deep-throated roar answered him. Cries of “Kill the bastards!” “Lynch ’em!” “Kill every black bastard befo’ mornin!” It was the age-long voice of the mob bent on murder—the pack in full cry. But it was more than the voice of the mob of the Roman Colosseum, for that ancient cry was one of pleasure at the death of a single Christian. This was the shout of those intent on a wild, murderous rampage that spared neither man, woman, nor child.
 
 ===Chinese===
-「南方的白人文明正从宝座上摇摇欲坠！」他吼道，「把文明的未来攥在手中的我们，竟一直在打瞌睡！我们各忙各事的时候，那帮该死的黑鬼正密谋着把我们一个个死在自家床上！这会儿他们正把一包包一捆捆枪支弹药运进我们这座好城，外头标着『缝纫机』、『犁』！他们每晚在县里各处的黑鬼教堂里碰头，阴谋策划，要把这县里每一个白人男女老少全杀了，把地全占归他们！领头的，就是中央城本地一个该死的黑鬼医生，姓哈珀！这事我千真万确，因为另一个姓威廉斯的黑鬼医生，昨天早上亲口把一切告诉了我，说就是这个黑鬼哈珀在牵头主使这桩阴毒的阴谋！他满县乱跑，煽动那帮该死的黑鬼，怂恿他们把我们全杀光！你们这些男人，打算怎么办？」他以一声尖锐的、佯装盛怒与惊恐的嗓音发难。
+「南方的白人文明正从宝座上摇摇欲坠！」他吼道，「把文明的未来攥在手中的我们，竟一直在打瞌睡！我们各忙各事的时候，那帮该死的黑鬼正密谋着把我们一个个杀死在自家床上！这会儿他们正把一包包一捆捆枪支弹药运进我们这座好城，外头标着『缝纫机』、『犁』！他们每晚在县里各处的黑鬼教堂里碰头，阴谋策划，要把这县里每一个白人男女老少全杀了，把地全占归他们！领头的，就是中央城本地一个该死的黑鬼医生，姓哈珀！这事我千真万确，因为另一个姓威廉斯的黑鬼医生，昨天早上亲口把一切告诉了我，说就是这个黑鬼哈珀在牵头主使这桩阴毒的阴谋！他满县乱跑，煽动那帮该死的黑鬼，怂恿他们把我们全杀光！你们这些男人，打算怎么办？」他以一声尖锐的、佯装盛怒与惊恐的嗓音发难。
 
 一声发自胸腔深处的怒吼回应了他。「杀掉这帮杂种！」「动私刑！」「天亮前杀光每一个黑杂种！」这是一心行凶的暴民那自古以来的嗓门——是猎犬群穷追时的嘶吠。可比罗马斗兽场那暴民的呐喊还要可怖：那古时的嘶吼，是一个基督徒死去时取乐的欢呼；这一片，却是一群打定主意要放手屠戮、不论男女老幼一概不饶的人的呐喊。
 
@@ -36,11 +36,11 @@ A voice like that of a bull roared until the tumult had subsided. It was the Exa
 ===Chinese===
 「三K党徒！」
 
-一声如公牛般的吼叫，直到骚乱平息才止。是中央城三K党的崇高独眼巨人（Exalted Cyclops）[2]。他默然立着，等这一群罩头戴帽的人影静下来。
+一声如公牛般的吼叫，直到骚乱平息才止。是中央城三K党的崇高独眼巨人（Exalted Cyclops）。他默然立着，等这一群罩头戴帽的人影静下来。
 
 「三K党这一尊贵骑士团，处理这等情形，可不像一群暴民！」众袍影屏息期待，急切等着下文。
 
-「我们已听过了同党的陈述。各位随时待命，听候无形帝国（Invisible Empire）[3]号令。我们已筹划好怎样了结这桩卑劣阴谋，并把其主谋者处以死罪！」
+「我们已听过了同党的陈述。各位随时待命，听候无形帝国（Invisible Empire）号令。我们已筹划好怎样了结这桩卑劣阴谋，并把其主谋者处以死罪！」
 
 「对！杀！动私刑！烧死这帮杂种！」人群喊。
 
@@ -60,11 +60,11 @@ Sheriff Parker chuckled softly. “Well, Ed, looks like somethin’ is about to 
 Parker laughed again. Waving his hand at the departing Klansmen, there came to his face a cynical sneer. “An’ them damn fools really think they’re sho’ly goin’ to be murdered by the damn niggers!”
 
 ===Chinese===
-几个更头脑发热的人喊出「去他妈的政府！」。但冷静一派的判断占了上风。是要动手，可那不详的「动手」究竟为何，并未挑明。每人都得随时待命，一俟三K党召唤便立即当差。立即动手不智，因为党内的调查人员尚未完工。行动得等那一桩完成，因为绝不能让一个阴谋者漏网，这至关重要。
+几个更头脑发热的人喊出「去他妈的政府！」。但冷静一派的判断占了上风。是要动手，可那不祥的「动手」究竟为何，并未挑明。每人都得随时待命，一俟三K党召唤便立即当差。立即动手不智，因为党内的调查人员尚未完工。行动得等那一桩完成，因为绝不能让一个阴谋者漏网，这至关重要。
 
 最后这一点被反复强调。人群总算更平静了些，决意将其报复推迟到确有把握做绝之时。随即四散，化为三五成群，兴奋地议论这骇人听闻的消息、及早动手的必要、白人如此之快便识破阴谋的鸿运、以及对阴谋中黑人的恶毒咒骂。
 
-其中一群人的对话却不同。群中一人是那位崇高独眼巨人，在日常生活里是鲍勃·帕克警长（Sheriff Bob Parker）；另一人是纪录官（Kligrapp）[4]，即卫生委员亨利·莱恩；第三人便是揭露阴谋的发言者，埃德·斯图尔特，汤姆·特雷西的东家。
+其中一群人的对话却不同。群中一人是那位崇高独眼巨人，在日常生活里是鲍勃·帕克警长（Sheriff Bob Parker）；另一人是纪录官（Kligrapp），即卫生委员亨利·莱恩；第三人便是揭露阴谋的发言者，埃德·斯图尔特，汤姆·特雷西的东家。
 
 帕克警长轻声嘿嘿一笑。「哎，埃德，看来要有事要爆开啦，嗯？」他说。
 
@@ -116,7 +116,7 @@ Ewing walked over to the doctor, grasped the older man’s shoulders so fiercely
 
 尤因走到医生跟前，凶狠地抓住老人的双肩，抓得老人疼得直皱眉。
 
-「天哪，」他对贝内特医生吼，「你得动手术！我不能眼睁睁看着我的小玛丽死在我面前！你去吧，照你以为最好的去做。总比我们站在这儿干看着她死强！」。
+「天哪，」他对贝内特医生吼，「你得动手术！我不能眼睁睁看着我的小玛丽死在我面前！你去吧，照你以为最好的去做。总比我们站在这儿干看着她死强！」
 
 ===Original===
 “Roy,” Dr. Bennett groaned, “you know there ain’t anythin’ I wouldn’t do for you—’cept this.” He waved his hand vaguely towards the bed. As he did so, he looked with keen appraisement at Ewing in the dim light. He seemed to be debating in his mind whether or not he dared take a very long chance. If the chance would not be more disastrous. If Mary’s life might not be better lost than that! Ewing almost stopped breathing as he saw the momentary indecision in the physician’s face. Mrs. Ewing saw none of this byplay, for she had sunk down on the bed, where her body was shaken with the sobs she could not restrain.
@@ -269,15 +269,3 @@ The three men carried the unconscious form to her room. With a short “Good nig
 尤因奔出去给妻子报信去了……
 
 三人把那个仍不省人事的小身子抬回她的房间。肯尼思向贝内特医生简短道了声「晚安」，便带着约翰逊太太离开这户人家，驱车而去……
-
----
-
-> 译注：
->
-> [1] **Ed Stewart 埃德·斯图尔特**：本章登场人物，白人种植园主、汤姆·特雷西的东家，三K党徒、揭发「黑人阴谋」的发言者。须与第12章出现的黑人牧师斯图尔特（Reverend Stewart）严格区分——二人同名不同人、不同种族，本书有意以这一巧合凸显南方种族鸿沟。译文中以「埃德·斯图尔特」标注，黑人牧师作「斯图尔特牧师」。
->
-> [2] **Exalted Cyclops 崇高独眼巨人**：三K党地方分部（Klavern）的首领职衔，名取自其种族主义神秘仪式。本章此职由鲍勃·帕克警长兼任，揭示三K党与南方白人执法权力结构的勾连。
->
-> [3] **Invisible Empire 无形帝国**：三K党自封的国中之国称号，呼应其罩袍蒙面、秘密夜行的组织形式。
->
-> [4] **Kligrapp 纪录官**：三K党地方分部的秘书职衔，本章此职由卫生委员亨利·莱恩兼任——卫生委员同时是三K党纪录官，照应本书所揭南方白人权力网络与三K党的渗透。

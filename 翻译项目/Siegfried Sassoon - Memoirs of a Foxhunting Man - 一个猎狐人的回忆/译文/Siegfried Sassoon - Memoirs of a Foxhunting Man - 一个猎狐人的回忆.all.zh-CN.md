@@ -11,7 +11,7 @@ Early Days
 
 ### I /
 
-### I / 
+### I / 一
 ===Original===
 
 My childhood was a queer and not altogether happy one. Circumstances conspired to make me shy and solitary. My father and mother died before I was capable of remembering them. I was an only child, entrusted to the care of an unmarried aunt who lived quietly in the country. My aunt was no longer young when I began to live in her comfortable, old-fashioned house with its large, untidy garden. She had settled down to her local interests, seldom had anyone to stay with her, and rarely left home. She was fond of her two Persian cats, busied herself sensibly with her garden, and was charitably interested in the old and rheumatic inhabitants of the village. Beyond this, the radius of her activities extended no further than the eight or ten miles which she could cover in a four-wheeled dogcart driven by Tom Dixon, the groom. The rest of the world was what she described as “beyond calling distance.”
@@ -48,14 +48,14 @@ And now, as I look up from my writing, these memories also seem like reflections
 
 ===Chinese===
 
-由于孤独，我在孩童的白日梦里造出了一位理想的游伴，他比我在圣诞聚会上遇到的那些不友好的男孩要真实得多。（记得有一次姨母开的聚会，游戏中我的一位“小朋友”设法把我锁进了一个碗柜。说实话，能从自家待客的种种可怕里逃开，我高兴还来不及，就势在那一柜子樟脑味里蹲在地板上，一声不响地足足待了大半个钟头。）那位“理想游伴”多半起于我想要一个哥哥的愿望。动笔写这些回忆时，我并没有料到会写到这样一桩显然琐碎的小事——我甚至怀疑这能不能算一桩事——可在一片模糊的记忆里，我的那位“梦中朋友”偏偏带着一种异样的分量浮上来，叫我觉着他值得一提。事实是，我一开始在心里描画我早年生活了那么多年的宅子和花园，就看见我那个小小的、早已消逝的自己身边，站着另一个并不存在的男孩。虽说听起来够傻，可想起那段被遗忘的友谊，我心里怪不是滋味。不知为什么，那个“另一个男孩”的存在，竟使我出奇清晰地看见了童年，把许多我本以为永远褪色的事物带到眼前。比如，我刚刚才想起那面挂在通往教室的阴暗过道里的失去光泽的镜子，想起我偷偷凝望镜中自己那张苍白小脸时，听得见窗外语密密的常春藤里麻雀的啁啾。不知怎么，自己镜中的影子更添了我的孤独，直到姨母在楼梯上同哪个仆人说话的声音，叫我做贼心虚地一惊跳开。……
+由于孤独，我在孩童的白日梦里造出了一位理想的游伴，他比我在圣诞聚会上遇到的那些不友好的男孩要真实得多。（记得有一次姨母开的聚会，游戏中我的一位“小朋友”设法把我锁进了一个碗柜。说实话，能从自家待客的种种可怕里逃开，我高兴还来不及，就势在那一柜子樟脑味里蹲在地板上，一声不响地足足待了大半个钟头。）那位“理想游伴”多半起于我想要一个哥哥的愿望。动笔写这些回忆时，我并没有料到会写到这样一桩显然琐碎的小事——我甚至怀疑这能不能算一桩事——可在一片模糊的记忆里，我的那位“梦中朋友”偏偏带着一种异样的分量浮上来，叫我觉着他值得一提。事实是，我一开始在心里描画我早年生活了那么多年的宅子和花园，就看见我那个小小的、早已消逝的自己身边，站着另一个并不存在的男孩。虽说听起来够傻，可想起那段被遗忘的友谊，我心里怪不是滋味。不知为什么，那个“另一个男孩”的存在，竟使我出奇清晰地看见了童年，把许多我本以为永远褪色的事物带到眼前。比如，我刚刚才想起那面挂在通往教室的阴暗过道里的失去光泽的镜子，想起我偷偷凝望镜中自己那张苍白小脸时，听得见窗外密密的常春藤里麻雀的啁啾。不知怎么，自己镜中的影子更添了我的孤独，直到姨母在楼梯上同哪个仆人说话的声音，叫我做贼心虚地一惊跳开。……
 而如今，从写作中抬起头来，这些记忆也像玻璃中的映像，越来越清晰可辨。坐在这里，陪伴着缓缓流动的思绪，我重新发现了许多只有我自己知道的小小细节——若非如此，它们早随着共度那段时光的一切一同死去、被人遗忘；我情愿在这些细节中间尽量多流连一会儿。
 
 ### II / 二
 
 ### II /
 
-### II / 
+### II / 二
 ===Original===
 
 Now that I come to think about it, it seems to me to be quite on the cards, that, had my Aunt Evelyn employed an unpretentious groom-gardener (who would really have suited her original requirements far better than jaunty young Dixon) I should never have earned the right to call myself a foxhunting man. Dixon’s predecessor was a stolid old coachman who disliked riding. One of my earliest recollections is the advent of Dixon, who lost no time in persuading my aunt to pension off her pair of worn-out carriage horses, which he replaced by two comparatively juvenile animals “warranted quiet to ride or drive.” Dixon dearly loved to do a deal, and my aunt was amenable to his influence. She even went so far as to sanction the purchase of a sidesaddle, and although a timid and incompetent horsewoman, she came to the conclusion that riding was good for her health. Two or three times a week, then, on fine days, shepherded by the dignified and respectful groom, she was to be seen ambling along the lanes in a badly cut brown habit. She never attended a meet of the hounds however, for we lived in an unhunted part of the country, and the nearest meet was more than eight miles away.
@@ -70,7 +70,7 @@ So far as I was concerned, for several years “the hounds” remained a remote 
 
 ===Chinese===
 
-在我方面，好几年的时间里，“猎犬们”始终是个遥远而神秘的重磅传闻，被迪克森挂在嘴边，他也从不停止为猎犬活动的遥远而抱憾。我们那一带狐狸稀少，农夫们射杀它们也毫不遮掩。事实上，我们那一带全无运动之风，连一群比格小猎犬都没有。可迪克森骨子里浸透了运动的天性。他十四岁起就在马房里做工，还一度在赛马房的晨课苦役里熬过几个月。他给艾尔斯伯里谷一位爱好运动的农夫当过“打杂的”，又给一位出手豪绰地资助邓伯勒勋爵猎犬会的、骑术凶悍的乡绅当了三年副马夫。邓伯勒庄园离姨母家十二英里，那些年头，从社交上说，十二英里可非同小可。姨母家足足超出了邓伯勒夫人“巡回拜客”圈两英里。就是这两英里，划出了天壤之别——贵族气派的黄轮四轮大马车，从来不进我们家那道不起眼的白门。我从没听姨母为她这块地界上被排除在郡社交中心之外表示过什么遗憾。可对迪克森，这就是人生的小悲剧之一；只要能把“太太”赶车送去邓伯勒庄园走动走动，叫他拿出什么都愿意，因为猎犬房就在那儿，而在他心里，猎犬房就是本地宇宙的中心。眼下呢，他只能满足于几个游园会，在那里同一大群饶舌的马夫称兄道弟，兴许还能同那位大人物——邓伯勒勋爵的头号车夫——搭上几句话。
+在我方面，好几年的时间里，“猎犬们”始终是个遥远而神秘的重磅传闻，被迪克森挂在嘴边，他也从不停止为猎犬活动的遥远而抱憾。我们那一带狐狸稀少，农夫们射杀它们也毫不遮掩。事实上，我们那一带全无运动之风，连一群比格小猎犬都没有。可迪克森骨子里浸透了运动的天性。他十四岁起就在马房里做工，还一度在赛马房的晨课苦役里熬过几个月。他给艾尔斯伯里谷一位爱好运动的农夫当过“打杂的”，又给一位出手豪绰地资助邓伯勒勋爵猎犬会的、骑术凶悍的乡绅当了三年副马夫。邓伯勒庄园离姨母家十二英里，那些年头，从社交上说，十二英里可非同小可。姨母家足足超出了邓伯勒夫人“巡回拜客”圈两英里。就是这两英里，划出了天壤之别——贵族气派的黄轮四轮大马车，从来不进我们家那道不起眼的白门。我从没听姨母为她这块地界上被排除在郡社交中心之外表示过什么遗憾。可对迪克森，这就是人生的小悲剧之一；只要能把“太太”赶车送去邓伯勒庄园走动走动，叫他拿出什么都愿意，因为犬舍就在那儿，而在他心里，犬舍就是本地宇宙的中心。眼下呢，他只能满足于几个游园会，在那里同一大群饶舌的马夫称兄道弟，兴许还能同那位大人物——邓伯勒勋爵的头号车夫——搭上几句话。
 
 ===Original===
 
@@ -82,9 +82,9 @@ How vividly I remember Dixon’s keen-featured face, as he proudly paraded his l
 
 ===Chinese===
 
-尽管如此，在我童年一个个缓慢接替的季节里，他赶着四轮狗车载着姨母在路上跑，越跑越欢。他管理我这位温和的亲戚兼监护人，手段想必十分高明，因为他总能找到什么说得过去的由头，把两匹马中的一匹打发掉。每一次，他都循着渐变的路子，朝他理想中的“猎马的标准体格”靠拢，用一匹看着更会跑、更会跳的牲口，换掉每一匹可以挑剔的四足兽。这些运作的余地，自然受着姨母不肯为一匹马出某数以上价钱的限制；可迪克森永远睁着眼，留神骑行范围内的任何一位爱运动的农夫或乡绅有没有可能出手的马；他还勤勉地研究伦敦马市的拍卖广告；等他终于大权独揽，“太太”便不声不响地准他“上塔特索斯去一趟”。回来时，他庄重而得意，领回一张他和气的长脸，管那马叫“一幅老式品种的完美图画”。（“品种”，我后来才明白，是猎人们词汇里一个意味深长的字眼。）
+尽管如此，在我童年一个个缓慢接替的季节里，他赶着四轮狗车载着姨母在路上跑，越跑越欢。他管理我这位温和的亲戚兼监护人，手段想必十分高明，因为他总能找到什么说得过去的由头，把两匹马中的一匹打发掉。每一次，他都循着渐变的路子，朝他理想中的“猎马的标准体格”靠拢，用一匹看着更会跑、更会跳的牲口，换掉每一匹可以挑剔的四足兽。这些运作的余地，自然受着姨母不肯为一匹马出某数以上价钱的限制；可迪克森永远睁着眼，留神骑行范围内的任何一位爱运动的农夫或乡绅有没有可能出手的马；他还勤勉地研究伦敦马市的拍卖广告；等他终于大权独揽，“太太”便不声不响地准他“上塔特索斯去一趟”。回来时，他庄重而得意，领回一匹面相温厚、被他称作“一幅老式品种的完美图画”的马，管那马叫“一幅老式品种的完美图画”。（“品种”，我后来才明白，是猎人们词汇里一个意味深长的字眼。）
 我多么清楚地记得迪克森那张轮廓分明的精明面孔，记得他把新买的马牵到宅前砾石道上神气地遛，或是在马房后的大围场里兜着圈慢跑，而姨母和我远远地、安全地观望着那不时发作的、不很合她口味的活泼劲儿。
-“是的，太太，”他勒住马，俰身拍拍那匹响鼻连连的牲口的脖颈，用他恭恭敬敬的声音说，“我看这匹母马保准合您的心意，合到了家。”
+“是的，太太，”他勒住马，俯身拍拍那匹响鼻连连的牲口的脖颈，用他恭恭敬敬的声音说，“我看这匹母马保准合您的心意，合到了家。”
 
 ===Original===
 
@@ -100,7 +100,7 @@ My first appearance in the hunting-field was preceded by more than three years o
 
 ===Chinese===
 
-有一两回，“把您捭在地上”倒是更准的预言——姨母一边紧张地拍着那匹围着主人和她的小外甥转着圈跳华尔兹的“新拉车马”，心里说不定也暗暗这么怀疑！而且确实有过一次遗憾的事故：一匹模样不错、价钱却可疑地便宜的新客（在塔特索斯买的，无保单），存心要把狗车拆散了才算完；那一趟姨母回来时受惊不小，出门时打算送给“卡普洛斯老太太和安布尔赫斯特修道院那户新人家”的名片，一张也没送出去。不过就我记忆所及，不动声色的迪克森很快就让她安下心来，那匹“脾气古怪的马”也被精明地换成了匹懂规矩的。
+有一两回，“把您摔在地上”倒是更准的预言——姨母一边紧张地拍着那匹围着主人和她的小外甥转着圈跳华尔兹的“新拉车马”，心里说不定也暗暗这么怀疑！而且确实有过一次遗憾的事故：一匹模样不错、价钱却可疑地便宜的新客（在塔特索斯买的，无保单），存心要把狗车拆散了才算完；那一趟姨母回来时受惊不小，出门时打算送给“卡普洛斯老太太和安布尔赫斯特修道院那户新人家”的名片，一张也没送出去。不过就我记忆所及，不动声色的迪克森很快就让她安下心来，那匹“脾气古怪的马”也被精明地换成了匹懂规矩的。
 “话说回来，他那样子倒真像一匹擅跳木栅的马。”迪克森摇头说，对那匹被送走的捣蛋鬼怀着温情的惋惜。他对世上任何一匹马都存着热心肠，而且像一切好马夫一样，宁可整夜守着一匹猎马，也不肯冒险让白天狩猎扎进马腿的一根荆刺留在里面。
 据我所知，迪克森从没想过去谋更好的位置。多半他精明得很，明白自己在这里已经极其舒坦。而且我敢肯定，他若辞工，姨母准会非常懊恼。迪克森最大的本事，是极有分寸，从不越线。线的那一边，我毫不怀疑，藏着他隐秘的热望：骑着东家的马，偶尔跟邓伯勒的猎犬们出猎一天。要把“太太”操纵到对逐狐的风险产生中年人的热情，显然毫无指望。既然如此，他进入遥远邓伯勒极乐世界的唯一可能的通行证，就落在太太的外甥身上了。无论如何，要把这孩子造就成一个运动家！
 ---
@@ -130,7 +130,7 @@ He had never called me “sir” before, and my heart warmed toward him as I str
 
 ### III /
 
-### III / 
+### III / 三
 ===Original===
 
 Although, in my mind’s eye, that first pony is clearly visible to me, I am not going to delay my already slow progress toward foxhunting by describing him in detail. It will be sufficient if I quote Dixon, who called him “a perfect picture of a miniature hunter.” His name was Rob Roy, and I thought him the most wonderful pony in the world. Nimble and lightly built, his courageous character never caused him to behave with more than an attractive friskiness. My devotion to him was therefore well justified. But as I sit here reconstructing my life from those remote beginnings, which are so difficult to recover in their authentic aliveness, I cannot help suspecting that I was, by nature, only half a sportsman. Dixon did his best for me as he patiently coaxed me toward my first fence (the idea of “jumping” made me horribly nervous for fully twelve months after I became a proud owner of horseflesh), but there must have been moments when he had grave doubts about my future as a horseman.
@@ -170,7 +170,7 @@ Anyhow, I had returned home with the brush and received the congratulations of D
 
 ===Chinese===
 
-总之，我揣着那条狐尾回了家，接受了迪克森的道贺，这时路边一片格外青翠的三叶草吸引了我的注意：此时我出村子已有一英里，离家差不多两倍远。我想罗布一定需要提提神，便下了马，示意它该吃点草。它一分钟也不耽搁地吃了起来。可那天下午罗布·罗伊肚子里装着坏水。它屈着一膝，用那张小小的嘴又薅又嚼，仿佛一个月没吃过一顿饭。然而，它那只又大又聪明的眼睛，必定一直着我的动静。我以标志性的愚蠢，把缰绳松松地搭在它脖子上，退后几步欣赏它。说时迟那时快，它扬起四蹄，顺着大路朝它马房的方向一路小跑去了。在我看，这是天底下可能发生的最糟的事。这场耻辱，我得用好几年才洗得掉。我一想到罗布·罗伊独自回家路上必遭的种种横祸——它是不是真回家了，我几乎不敢指望——恐慌便攫住了我。多半它的膝盖已经摔破，我再也没脸看迪克森的眼睛了。眼下，我得靠这双落了地的腿，多快跑多快。要能再望见那可恨的罗布·罗伊在路边吃草该多好！要是没放脱它该多好！要是这一趟能从头再来该多好！我该多小心啊！
+总之，我揣着那条狐尾回了家，接受了迪克森的道贺，这时路边一片格外青翠的三叶草吸引了我的注意：此时我出村子已有一英里，离家差不多两倍远。我想罗布一定需要提提神，便下了马，示意它该吃点草。它一分钟也不耽搁地吃了起来。可那天下午罗布·罗伊肚子里装着坏水。它屈着一膝，用那张小小的嘴又薅又嚼，仿佛一个月没吃过一顿饭。然而，它那只又大又聪明的眼睛，必定一直盯着我的动静。我以标志性的愚蠢，把缰绳松松地搭在它脖子上，退后几步欣赏它。说时迟那时快，它扬起四蹄，顺着大路朝它马房的方向一路小跑去了。在我看，这是天底下可能发生的最糟的事。这场耻辱，我得用好几年才洗得掉。我一想到罗布·罗伊独自回家路上必遭的种种横祸——它是不是真回家了，我几乎不敢指望——恐慌便攫住了我。多半它的膝盖已经摔破，我再也没脸看迪克森的眼睛了。眼下，我得靠这双落了地的腿，多快跑多快。要能再望见那可恨的罗布·罗伊在路边吃草该多好！要是没放脱它该多好！要是这一趟能从头再来该多好！我该多小心啊！
 
 ===Original===
 
@@ -212,13 +212,13 @@ Next morning I paid my customary visit to the stable with a few lumps of sugar i
 ===Chinese===
 
 这一番女人家的聒噪叫我火冒三丈，我从她们中间挤过去，一溜烟跑上后楼梯回到教室，伊芙琳姨母立刻跟了上来，又添了无数感叹和责备。我这会儿不光丢了脸，还憋着气；我要是再小上几岁，这场无礼多半要以挨一巴掌、被送上床收场。眼下呢，只是得了句话：不学着规矩点，永远长不成个体面人。随后我被撇下，同我悲悲惨惨的心事做伴。……
-第二天早晨，我照例揣着几块方糖到马房去。迪克森正在小马具房门口擦一只马镫铁；他停下哼着的小曲儿，照例跟我打招呼。我的一身窘迫霎时散了个干净。他那张不动声色的脸，对昨天的灾难得出了提也不提；这份得体的沉默，比什么都更叫我确信，比起厨房里那班嚼舌的女人，他不知要高出多少。
+第二天早晨，我照例揣着几块方糖到马房去。迪克森正在小马具房门口擦一只马镫铁；他停下哼着的小曲儿，照例跟我打招呼。我的一身窘迫霎时散了个干净。他那张不动声色的脸，对昨天的灾难只字不提；这份得体的沉默，比什么都更叫我确信，比起厨房里那班嚼舌的女人，他不知要高出多少。
 
 ### IV / 四
 
 ### IV /
 
-### IV / 
+### IV / 四
 ===Original===
 
 Since the continuity of these memoirs is to depend solely on my experiences as a sportsman, I need not waste many words on the winter, spring, summer, and autumn that chronologically followed the last episode which I narrated. Outwardly monotonous, my life was made up of that series of small inward happenings which belong to the development of any intelligent little boy who spends a fair amount of time with no companion but himself. In this way I continued to fabricate for myself an intensely local and limited world. How faintly the vibrations of the outer world reached us on that rural atmosphere it is not easy to imagine in this later and louder age. When I was twelve years old I hadn’t been to London half a dozen times in my life, and the ten sleepy miles to the county town, whither the village carrier’s van went three times a week, were a road to romance. Ten miles was a long way when I was a child. Over the hills and far away, I used to think to myself, as I stared across the orchards and meadows of the weald, along which ran the proverbially slow railway line to London.
@@ -258,9 +258,9 @@ To one little incident I can give an exact date﻿—not always an easy thing to
 
 ===Chinese===
 
-人家一贯让我相信，我体质孱弱。这也是姨母反对送我上学的理由之一，每当管着我们家事务的红脸律师佩尼特先生来做他例行的拜访，而我的教育问题又当着我的面被提起时，她总要把这条搬出来。律师总是从伦敦下来待一天。为了承认他的男性身份，午饭时姨母总让他坐上首席。我记得他有滋有味地片一只鸭子，用近乎油腻的腔调说：“亲爱的伊芙琳小姐，关于我左边这位小朋友的学校问题，这个老生常谈，您重新考虑过了吗？”
-我也听得见姨母颤声回答，说自从我害过肺炎，她一直为我提心吊胆（虽然她完全清楚，那不过是轻微的肺部炎症，而且已经是两年多前的事了）。我盯着他领带上那枚珍珠大别针，心里想着我到底会不会去上学，到了那儿又是什么滋味。关于斯塔尔先生一个字也没说，可佩尼特先生总要同他单独谈一谈我的进境。
-“您的监护人看来是位极有见识的绅士。”每回谈完，斯塔尔先生总这样对我说。因为佩尼特先生上过哈罗；斯塔尔先生一提起他，我便依稀觉出，他叫这位谦逊的老人比平日更加谦卑了。姨母对斯塔尔先生满意极了，我也一样。可律师知道，我快超出我的塾师了；斯塔尔先生自己，说不定也明白。……的确，就我的年纪说，我已经相当像个大孩子了。村里人都说我“出落得真不赖”，“个头蹿得没完”。……
+人家一贯让我相信，我体质孱弱。这也是姨母反对送我上学的理由之一，每当管着我们家事务的红脸律师佩内特先生来做他例行的拜访，而我的教育问题又当着我的面被提起时，她总要把这条搬出来。律师总是从伦敦下来待一天。为了承认他的男性身份，午饭时姨母总让他坐上首席。我记得他有滋有味地片一只鸭子，用近乎油腻的腔调说：“亲爱的伊芙琳小姐，关于我左边这位小朋友的学校问题，这个老生常谈，您重新考虑过了吗？”
+我也听得见姨母颤声回答，说自从我害过肺炎，她一直为我提心吊胆（虽然她完全清楚，那不过是轻微的肺部炎症，而且已经是两年多前的事了）。我盯着他领带上那枚珍珠大别针，心里想着我到底会不会去上学，到了那儿又是什么滋味。关于斯塔尔先生一个字也没说，可佩内特先生总要同他单独谈一谈我的进境。
+“您的监护人看来是位极有见识的绅士。”每回谈完，斯塔尔先生总这样对我说。因为佩内特先生上过哈罗；斯塔尔先生一提起他，我便依稀觉出，他叫这位谦逊的老人比平日更加谦卑了。姨母对斯塔尔先生满意极了，我也一样。可律师知道，我快超出我的塾师了；斯塔尔先生自己，说不定也明白。……的确，就我的年纪说，我已经相当像个大孩子了。村里人都说我“出落得真不赖”，“个头蹿得没完”。……
 有一件小事，我说得出准确的日期——回头望这么远的时候，这可不总是容易办到的。那是1896年，五月最后一个星期三，我刚骑马遛完下午的一趟回来。姨母正在园子里，戴着长筒皮手套剪丁香，我激动地冲过草坪，喊着：“太棒了，姨母——威尔士亲王赢了德比马赛！”
 “哦，多好啊——真的赢了吗？”她喊道，刚用那把大剪刀从树上剪下的一枝白丁香，脱手落在了地上。
 
@@ -308,13 +308,13 @@ As might be expected, Dixon lost no time in discovering an adequate substitute f
 ===Chinese===
 
 “迪克森，你当真觉得乔治少爷降得住它吗？”姨母问，怀着既不以为然又暗含嘉许的神气打量希拉。迪克森一口咬定，这匹母马乖使得很，安静得跟只老绵羊似的；还添一句说，三十英镑上哪儿再捡这样的便宜去。
-“骑上去吧，乔治少爷，试试它给不给您好脚感。”那个铁了心要把她造成运动家的、不容分说的鼓励声音提议道。说罢他麻利地回避了“这可不是跳栏的事”这个明摆着的事实，把我扶上了鞍子（一副差不多全尺寸的鞍子）。毫无疑问，我离地面远得很。我怯生生地从新的高度打量马房院子。随后迪克森小心地把这匹柯布马领出大门进了围场，它撒开一阵富有弹性的小跑。
+“骑上去吧，乔治少爷，试试它给不给您好脚感。”那个铁了心要把我造就成运动家的、不容分说的鼓励声音提议道。说罢他麻利地回避了“这可不是跳栏的事”这个明摆着的事实，把我扶上了鞍子（一副差不多全尺寸的鞍子）。毫无疑问，我离地面远得很。我怯生生地从新的高度打量马房院子。随后迪克森小心地把这匹柯布马领出大门进了围场，它撒开一阵富有弹性的小跑。
 
 ### V / 五
 
 ### V /
 
-### V / 
+### V / 五
 ===Original===
 
 November, with its darkening afternoons and smell of burning weeds, found me gradually becoming acclimatized to “the new mare,” as I importantly called her (using Dixonian phraseology). The groom was able to give me all his attention, since my aunt never rode in the winter. We now went longer distances; sometimes he would tell me that we were “on the edge of the Dumborough country,” and he would pull up and point out to me, a few miles away, some looming covert where they often went to draw.
@@ -495,10 +495,10 @@ Then to my surprise, the Master himself actually came up and asked me how far I 
 
 ===Chinese===
 
-“嗯，咱们不妨接着走吧。”他笑着把我扶上马。“亏你想得出，跟着麦克多加特先生跳全栏最大的一处。幸亏舍斯顿小姐没瞧见你。”
+“嗯，咱们不妨接着走吧。”他笑着把我扶上马。“亏你想得出，跟着麦克多加特先生跳全栏最大的一处。幸亏舍尔斯顿小姐没瞧见你。”
 提起我姨母，这念头似乎把他逗乐了；他一边引马缓缓前行，一边拍着膝盖直乐。我暗暗为我的失手懊丧，面上却竭力装出高高兴兴。可我忘不了那另一个男孩，忘不了他看见我在地上打滚时心里准把我笑话成什么样。我直觉得自己满身是泥。约莫半个钟头后，我们重新找到了队伍；可我再记不得什么，只记得天色渐黑，猎人——一个中年、桑葚色脸膛、名叫杰克·皮特的男人——坐在他的犬群当中吹着号。那个男孩居然在同他说话——这样的抬举，我连想象都不敢想。那一刻，我几乎恨透了他的那份笃定。
 随后叫我吃了一惊：猎会主人竟亲自走过来，问我离家多远。我窘得只会咕哝说不知道，迪克森拿出他最漂亮的风度接了一句：“差不多十二英里，大人。”
-“听说他是个挺有冲劲的小骑手呢。”……伟人好奇地看了我片刻，才转身走开。我不懂他什么意思，脸腾地红了，只当他是在取笑我。
+“听说他是个挺有冲劲的小骑手呢。”……这位大人物好奇地看了我片刻，才转身走开。我不懂他什么意思，脸腾地红了，只当他是在取笑我。
 
 ---
 
@@ -512,7 +512,7 @@ Now that I have come to the end of my first day’s hunting I am tempted to mora
 
 ### VI / 六
 
-### VI / 
+### VI / 六
 ===Original===
 
 It was nearly seven o’clock when we got home; as Aunt Evelyn had begun to expect me quite early in the afternoon, she was so intensely relieved to see me safe and sound that she almost forgot to make a fuss about my prolonged absence. Dixon, with his persuasive manner next morning, soon hoodwinked her into taking it all as a matter of course. He made our day sound so safe and confidential. Not a word was said about my having tumbled off (and he had carefully brushed every speck of mud off my back when we stopped at the inn for tea).
@@ -566,6 +566,7 @@ I was now positively enjoying the party, but shortly afterwards Aunt Evelyn came
 ===Chinese===
 
 那不是伊芙琳姨母嘛，正同肖特尼太太说话。同旁人一比，她实在不算难看。还有莫恩德尔老乡绅，倚在门边点头微笑，看他系黄丝带的小孙女一圈一圈地转。还有戴单片眼镜的菲茨艾伦将军——瞧着是位挺痛快的老人家。……他经历过印度兵变。……音乐停了，跳舞的人散开去找红酒潘趣和柠檬水。“不知道有什么样的冰点心呢。”我的舞伴猜想着。她话音里那股认真的劲儿，我头一回领教。
+---
 “哦，*快*来嘛，丹尼斯，音乐都开始了。”一个黑发亮眼、系猩红腰带的姑娘喊道——正拉着一个埋头吃冰的男孩的胳膊。他转身跟她走时，我认出了那匹栗色小马上的骑手。那一晚上，我不时望见他同那伙显赫的邓伯勒庄园的人玩得兴高采烈——那一伙人混杂着粗野和倨傲，支配着全场。圈子外的人对他们又是嫉恨又是艳羡的敌视。托奇迹的福，晚饭时我竟同丹尼斯·米尔登面对面坐着，晚饭开的是一张长桌。他隔着桌子望了我一眼，带着一点保留的相识的神气。
 “上星期六你出猎了？”他问。我说出了。
 “糟糕的一天，是不是？”我说是有点儿。
@@ -587,7 +588,7 @@ I wished she wouldn’t call me darling in public, but I fetched my overcoat and
 
 ===Chinese===
 
-我不愿意她当众叫我宝贝儿，可我还是取了大衣，乖乖跟着她下到过堂风颏颏的门厅。丹尼斯恰巧同他的舞伴坐在楼梯上。他礼貌地跳起身，给姨母让路。我朝他的脸投去羞怯的一瞥。
+我不愿意她当众叫我宝贝儿，可我还是取了大衣，乖乖跟着她下到过堂风飕飕的门厅。丹尼斯恰巧同他的舞伴坐在楼梯上。他礼貌地跳起身，给姨母让路。我朝他的脸投去羞怯的一瞥。
 “星期二去苍鹭门吗？”他问。我大喜过望，说只怕对我是太远了。
 “你该想法子去。人家说那是他们数一数二的集合点。”他点头一笑，又坐了回去。
 “刚才那不就是小米尔登嘛——你们出去时你搭话的那位，举止多好的孩子？”马车这个哐当作响的破家伙顺着大路朝门房咕咕碌碌碾下去时，伊芙琳姨母问。
@@ -624,7 +625,7 @@ Emboldened by the fact that I was going out hunting with an inward purpose of my
 
 眼下这局面看似绝望了，可迪克森也许有办法。我瞒着伊芙琳姨母，等到下午骑行出去老远，才装作随口一问：“汤姆，你去过苍鹭门吗？”（我已经给他讲了舞会的事，只是没提丹尼斯·米尔登。）迪克森郑重地承认，苍鹭门他很熟。短短一阵沉默，他把马放慢成走步。“离我们远吗？”我天真地问。他寻思片刻。“我想想——在哈格特山那边还有一段路。……离我们大概十二英里吧。”我捻着希拉的鬃毛，换了个路数。“那天夜里我们收场的时候，离家多远？”
 “差不多十二英里。”
-我再也按捺不住，脱口说出了下星期二去赶集合的渴望。我从没起过疑心：这一切迪克森早就知道了；其实我也该猜到，他早把本地报纸上的集合地点清单看过了。见我的运动本能发展得这样快，他显然很高兴，也没追问为什么我偏想去苍鹭门。对我来说，肯出门就够了。我们用一套相互谎报里程的把戏把伊芙琳姨母蒙了过去（她要查图时，那图哪儿也找不着了）；星期二早晨八点半，趁着亮晶晶的日头和篱垣上消融的白霜，我们离家往苍鹭门去了。
+我再也按捺不住，脱口说出了下星期二去赶集合的渴望。我从没起过疑心：这一切迪克森早就知道了；其实我也该猜到，他早把本地报纸上的集合地点清单看过了。见我的运动本能发展得这样快，他显然很高兴，也没追问为什么我偏想去苍鹭门。对他来说，只要我肯出门就够了。我们用一套相互谎报里程的把戏把伊芙琳姨母蒙了过去（她要查图时，那图哪儿也找不着了）；星期二早晨八点半，趁着亮晶晶的日头和篱垣上消融的白霜，我们离家往苍鹭门去了。
 ---
 揣着一桩自家的心事出猎，胆气便壮了几分，我嘚嘚地紧挨着迪克森走，头抬得高高的。清晨的寒气冻僵了我的手指，我的思绪却在自家的、暖和些的气候里自在地流动。把我磁石般吸向那处遥远集合点的，与其说是我的运动本能，不如说是丹尼斯·米尔登在我想象里激起的引力。他会到场——这是我心里最要紧的念头。生怕再出洋相的那份恐惧，一时之间，远远落到了我的脚底下。单调的家庭生活落在了身后；趁着早晨的清新，我正动身前往一个未知的国度。……
 
@@ -655,7 +656,7 @@ Where we rode the winter sunshine was falling warmly into the wood, though the l
 ===Chinese===
 
 我害怕；倘若我年纪再大些、能分析自己的情绪，说不定会纳闷自己到底来干什么。可等我们在园林外勒住马、我一眼望见丹尼斯骑着他那匹栗色小马时，那份凄惶无着到底轻了些。不过眼下他高攀不上。他以他特有的独立姿态，背对着那些推推揉揉、正一个个从窄窄的猎门进林的骑手。他放马沿着田边轻快地小跑，调转马头对准那道矮栅，不声不响地落进林子里——那份毫不犹豫的自持，叫我羡慕。整套动作，用我今天的话说，带着一种不折不断的韵律。三十年前我只是想：“我怎么就不能骑成那样？”一边神经质地拽着希拉那敏感的嘴，一边跌跌撞撞钻进树丛，差点没把膝盖撞上栅门柱。迪克森领我拐上从中央大道分出的一条小径。
-“咱们得竖起耳朵听着，不然它们会甩下咱们溜了。”他老成地说。“不过，这老家伙想把狐狸撚出来可不容易，咱们多半得在这儿耗大半个上午。”我私下倒盼着如此。
+“咱们得竖起耳朵听着，不然它们会甩下咱们溜了。”他老成地说。“不过，这老家伙想把狐狸撵出来可不容易，咱们多半得在这儿耗大半个上午。”我私下倒盼着如此。
 我们骑行的地方，冬日的阳光正暖融融地落进林子，只是背阴处的长草上还结着霜花。一只乌鸫骂骂咧咧地钻进灌木丛跑了，一只松鸦在爬满常春藤的橡树上吵个不停。不远处，杰克·皮特正不紧不慢地喊着“唷伊——嗬”，吹着他的号。随后我们拐过一道弯，迎面撞上了丹尼斯。他把小马横在小径上，脸上挂着阴沉沉的神气——那种神气，我后来熟悉了，只是意味着他一时半会儿没找到值得想的事。见我讪讪地笑着走近，那沉沉的脸色散了些，可他朝我一点头，干脆而严肃，仿佛他的心思在别处。
 “早。你总算赶来了。”我得到的问候就这一句。我有点泄气，想不出什么话接着往下说。倒是迪克森朝他行了那一下该给“小小运动家”的恭敬触帽礼，又比我敢闯，补了一句：“今儿早上寻得慢了点吧，少爷？”
 
@@ -707,7 +708,7 @@ The Flower Show Match
 
 ### I / 一
 
-### I / 
+### I / 一
 ===Original===
 
 Ten minutes late, in the hot evening sunshine, my train bustled contentedly along between orchards and hop gardens, jolted past the signal-box, puffed importantly under the bridge, and slowed up at Baldock Wood. The station was exactly the same as usual and I was very pleased to see it again. I was back from Ballboro’ for the summer holidays. As I was going forward to the guard’s van to identify my trunk and my wooden play-box, the stationmaster (who, in those days, wore a top-hat and a baggy black frock-coat) saluted me respectfully. Aunt Evelyn always sent him a turkey at Christmas.
@@ -738,7 +739,7 @@ Now the Flower Show Match was the match of the year, and to play in it for the f
 
 “当然，你也上场？”我问。他又点头。迪克森是村队的主力之一——一员左打猛将，右臂投球沉稳可靠。我深深吸了一口家乡的空气。我真是回家放假来了！余下一英里半的路程，全被对明天战况的行家式讨论占满了。
 
-“舍斯顿小姐见着你，不定多高兴呢，”车子轻快地拐进白漆大门时他说。“她可想你想得不行，少爷。”
+“舍尔斯顿小姐见着你，不定多高兴呢，”车子轻快地拐进白漆大门时他说。“她可想你想得不行，少爷。”
 
 ===Original===
 
@@ -754,7 +755,7 @@ My window was wide open when I went to bed, and I had left the curtains half-dra
 
 ===Chinese===
 
-伊芙琳姨母听见我们的车驶上车道，便穿着白裙子勿勿穿过草地迎出来。她兴高采烈的欢迎以这样一句收尾：“不过你脸看着可有点瘦了，亲爱的。……迪克森，*你*说乔治少爷是不是看着有点瘦？……咱们得赶他回去之前好好把他喂起来。”迪克森笑了笑，赶着小马和车绕马厩院去了。
+伊芙琳姨母听见我们的车驶上车道，便穿着白裙子匆匆穿过草地迎出来。她兴高采烈的欢迎以这样一句收尾：“不过你脸看着可有点瘦了，亲爱的。……迪克森，*你*说乔治少爷是不是看着有点瘦？……咱们得赶他回去之前好好把他喂起来。”迪克森笑了笑，赶着小马和车绕马厩院去了。
 
 “好了，亲爱的，你猜出了什么事？他们请我明天去花展当蔬菜评判哩。说真的，我还挺紧张！以前除了香豌豆我什么都没评过。当然，香豌豆还是归我评。”我竭力克制着说，我担保蔬菜一定很有意思、很难评。
 
@@ -786,7 +787,7 @@ From over the fields and orchards Butley Church struck five in mellow tones. The
 
 ### II / 二
 
-### II / 
+### II / 二
 ===Original===
 
 After breakfast there was no time to be wasted. First of all I had to rummage about for the tin of Blanco, which was nowhere to be found. Probably the parlourmaid had bagged it; why on earth couldn’t they leave things alone? I knew exactly where I’d left the tin at the end of last holidays﻿—on the shelf in the schoolroom, standing on an old case of beetles (of which, for a short time, I had been a collector). And now, unless I could find the tin quickly, there’d never be time for me to Blanco my pads, for they took ever so long to dry in the sun, even on a blazing hot day like this one.﻿ ﻿…
@@ -801,7 +802,7 @@ In a hasty parenthesis she confessed that she had given the tin to Dixon only a 
 
 “真是的，太过分了，伊芙琳姨母；有人拿走了我那罐漂白粉，”我嘟囔道。可她正忙得心烦，此刻正一心一意跟园丁马布认真讨论她借给板球茶会的那批瓷器怎么运过去。
 
-她忙里抽空承认，一两个星期前她把罐子给了迪克森，于是我带上我那副脏护腿转移阵地到鞍具房，发现迪克森正在给他的白色板球靴收尾；我的靴子他已经擦好了，护腿没弄，他道歉说没找着。我埋头给护腿涂涂抹抹时，我们愉快地聊了聊郡级板球；他还告诉我，他最近开始繁育粗毛牧羊犬，其中一只在水晶宫犬展上得了“高度评价”。自从我上学后，他买马的营生消停了一阵；那以后我不再骑马，因为姨母养不起一匹专供我假期骑的矮脚马。迪克森便用他的牧羊犬和村队板球自遣：马鞍如今只在他遛那匹稳重的马时才用——如今拉车的活计由它和那匹漂亮的“火箭”小马分担。
+她忙里抽空承认，一两个星期前她把罐子给了迪克森，于是我带上我那副脏护腿转移阵地到鞍具房，发现迪克森正在给他的白色板球靴收尾；我的靴子他已经擦好了，护腿没弄，他道歉说没找着。我埋头给护腿涂涂抹抹时，我们愉快地聊了聊郡级板球；他还告诉我，他最近开始繁育短毛牧羊犬，其中一只在水晶宫犬展上得了“高度评价”。自从我上学后，他买马的营生消停了一阵；那以后我不再骑马，因为姨母养不起一匹专供我假期骑的矮脚马。迪克森便用他的牧羊犬和村队板球自遣：马鞍如今只在他遛那匹稳重的马时才用——如今拉车的活计由它和那匹漂亮的“火箭”小马分担。
 
 ===Original===
 
@@ -819,7 +820,7 @@ Carrying this into the garden I set about consulting the omens for my success in
 
 “真搞不懂那个讨厌的坎贝尔-班纳曼在搞什么名堂；不过谢天谢地，激进党再也上不了台了，”她嚷道，把载有板球消息的那版递给我。
 
-我拿着它走进花园，着手为我在比赛中的成败请教朕兆。我在一级赛事的比分栏里勤勉地搜寻，挑出那些和我一样姓 S 开头、名字缩写是 G 的业余选手。那天只有两个：结果大大不妙。G. 肖，跑动出局，1分；G. 史密斯，利利投菲尔德接，0分。照这么算，我总共只能得半分。于是我又请教职业选手，得了报偿：*舒兹伯里，未出局*，127分。这一下把我架在了一个非常为难的境地。平均下来是64分。我此生最高得分是51，还是巴尔博罗的一场练习赛。再说，64减51剩13，是个不吉利的数目。指望我在巴特利花展赛打出64分，这念头本身就是荒唐的。20到30之间倒还鼓舞人心。可是伊芙琳姨母的声音从客厅窗口传来，说再不到十分钟她就要动身了，我便跑上楼换法兰纶球衣去了。反正，天气再好不过了。……我们穿过田野时，伊芙琳姨母在阶梯栅栏顶上停下来说，她确信贝尔福先生会成为一位出色的首相。而我正想着舒兹伯里的那一局。哪怕只有一天，我多希望能像他那样击球啊！
+我拿着它走进花园，着手为我在比赛中的成败请教朕兆。我在一级赛事的比分栏里勤勉地搜寻，挑出那些和我一样姓 S 开头、名字缩写是 G 的业余选手。那天只有两个：结果大大不妙。G. 肖，跑动出局，1分；G. 史密斯，菲尔德投、利利接，0分。照这么算，我总共只能得半分。于是我又请教职业选手，得了报偿：*舒兹伯里，未出局*，127分。这一下把我架在了一个非常为难的境地。平均下来是64分。我此生最高得分是51，还是巴尔博罗的一场练习赛。再说，64减51剩13，是个不吉利的数目。指望我在巴特利花展赛打出64分，这念头本身就是荒唐的。20到30之间倒还鼓舞人心。可是伊芙琳姨母的声音从客厅窗口传来，说再不到十分钟她就要动身了，我便跑上楼换法兰纶球衣去了。反正，天气再好不过了。……我们穿过田野时，伊芙琳姨母在阶梯栅栏顶上停下来说，她确信贝尔福先生会成为一位出色的首相。而我正想着舒兹伯里的那一局。哪怕只有一天，我多希望能像他那样击球啊！
 
 ---
 
@@ -885,7 +886,9 @@ Butley Church clock was tolling twelve while our opponents were bearing down on 
 
 ---
 
-罗瑟登人从场地那头压过来时，巴特利教堂正敲十二点，威廉·多德已经迎出去半程。可罗瑟登人似乎并不急着开赛，半路停下来看了看球道。与此同时，巴特利的钟声雍容地敲完上天每三个钟头准赐给他们一回的悠扬加演。……“他们怕是把最强阵容都带来了吧？”我底气不足地对迪克森说，他正眯着眼辨认那群尚在远处的好汉。
+罗瑟登人从场地那头压过来时，巴特利教堂正敲十二点，威廉·多德已经迎出去半程。可罗瑟登人似乎并不急着开赛，半路停下来看了看球道。与此同时，巴特利的钟声雍容地敲完上天每三个钟头准赐给他们一回的悠扬加演。……
+
+“他们怕是把最强阵容都带来了吧？”我底气不足地对迪克森说，他正眯着眼辨认那群尚在远处的好汉。
 
 “你算说对了！”他狞笑着答道。
 
@@ -903,7 +906,7 @@ But they had also produced a less localized effect on me. Rotherden was on the �
 
 ### III / 三
 
-### III / 
+### III / 三
 ===Original===
 
 Butley had lost the toss. As we went on to the field I tightened the black and yellow scarf which I wore round my waist; the scarf proved that I had won a place in my House Eleven at school, and it was my sole credential as a cricketer. But today was more exciting and important than any House Match, and my sense of my own inferiority did not prevent me from observing every detail of the proceedings which I am now able to visualize so clearly across the intervening years.
@@ -918,7 +921,7 @@ Bill Sutler, our umpire, is totally different. To begin with, he has a wooden le
 
 穿长白外套的裁判们已把小横木安上三柱门，各安各的那一头，还在确认柱子立得足够笔直。罗瑟登的裁判汤姆·西马克是个红脸膛、好运动的老客栈老板，块头大得像座灯塔。当裁判他有一套斩钉截铁的做派：有人申诉时，他宣布否定判决用一声严厉洪亮的“**没出局**”；而判定击球员出局时，他一言不发，右臂朝天直插——一个威严而不可更改的手势，足以弹压一切非议。他当然是这门行当的大行家，不忙于重大职责的时候，也是你所能遇到的最快活的人之一。
 
-我们这边的裁判比尔·萨特勒则完全是另一路。头一条，他装着一条木腿。没人知道他那条腿是怎么没的；他不否认本地传说他当过兵，可哪怕喝高了，也从不曾听他宣称那条腿是为女王和祖国献的。不过有两条确凿无疑：他如今是个鞋匠（上蜡的大胡子），而巴特利也不再否认，他是个偏心得没边的裁判。与汤姆·西马克恰成对照，他宣布“没出局”永远靠酸溜溜的一摇头；要是判“出局”，他就“好——！”地大吼一声，像被黄蜂蜇了似的。据说有一回（在一场咬得极紧的终局里判对方最后一人腿部截球出局之后），有人听见他压着嗓子得意洋洋地补了一句——“我那五先令赢到手了。”还有人指控他拿木腿在球道上凿洞，好帮巴特利的投手们一臂之力。
+我们这边的裁判比尔·萨特勒则完全是另一路。头一条，他装着一条木腿。没人知道他那条腿是怎么没的；他不否认本地传说他当过兵，可哪怕喝高了，也从不曾听他宣称那条腿是为女王和祖国献的。不过有两条确凿无疑：他如今是个鞋匠（上蜡的大胡子），而巴特利也不再否认，他是个偏心得没边的裁判。与汤姆·西马克恰成对照，他宣布“没出局”永远靠酸溜溜的一摇头；要是判“出局”，他就“出——局！”地大吼一声，像被黄蜂蜇了似的。据说有一回（在一场咬得极紧的终局里判对方最后一人腿部截球出局之后），有人听见他压着嗓子得意洋洋地补了一句——“我那五先令赢到手了。”还有人指控他拿木腿在球道上凿洞，好帮巴特利的投手们一臂之力。
 
 ===Original===
 
@@ -930,7 +933,7 @@ I see myself, an awkward overgrown boy, fielding anxiously at mid-on. And there�
 
 裁判们各就各位了。不过，他们身上那件白外套，是照在我自己澄澈的回望的阳光里的。方才描画他们的时候，我竟忘了他们两位都已死去多年。可他们的嗓音我听得清清楚楚。“界线照老规矩，比尔？”西马克嚷道，声大得像在自家酒馆跟聋子顾客讲话。“照*老*规矩，西马克先生；三面围栏三分，越篱四分。六点半平局收场，要是有戏就打到七点，”萨特勒说。于是，带着一种加倍超然的目光，我环顾四周的巴特利球员，他们此刻已安然分布在全知的多德给他们指定的位置上。
 
-我看见自己，一个笨手笨脚、疯长个儿的男孩，提心吊胆地守在一垒守备的位置。那儿还有内德·诺克斯，络腮胡、独眼的守门员，虽说四十五开外，依旧警觉而灵活。他凭一只眼（外加一只玻璃眼）看得比我们大多数人都多，一招一式都透着对这项游戏的痴心。他旁边懒洋洋倚着大个子威尔·皮克塞特，一个寡言和善的乡下小伙子；威尔的动作虽嫌太慢，却是队里的一座靠山，他那两条棕色大臂把半截好球横扫到边界线，跟割草似的。可再没工夫描画守备队员了，因为多德已经把一只鲜红的球抛给弗兰克·佩克汉姆，由他从上端开始投球。趁克伦普和毕晓普还在往三柱门走的路上，我不禁想，在现代人眼里，巴特利队会不会显得有点不合规矩。比如威廉·多德，穿一件淡粉衬衫、灰裤子，舒舒服服；还有场地管理员彼得·贝特普（脸框在一圈“纽盖特式络腮”里），穿着带细绿条的脏白裤，投他那手诱人的左手慢球时，帽子掖在腰带上。不过那个年头讲究不同。
+我看见自己，一个笨手笨脚、疯长个儿的男孩，提心吊胆地守在中内场（mid-on）的位置。那儿还有内德·诺克斯，络腮胡、独眼的守门员，虽说四十五开外，依旧警觉而灵活。他凭一只眼（外加一只玻璃眼）看得比我们大多数人都多，一招一式都透着对这项游戏的痴心。他旁边懒洋洋倚着大个子威尔·皮克塞特，一个寡言和善的乡下小伙子；威尔的动作虽嫌太慢，却是队里的一座靠山，他那两条棕色大臂把半截好球横扫到边界线，跟割草似的。可再没工夫描画守备队员了，因为多德已经把一只鲜红的球抛给弗兰克·佩克汉姆，由他从上端开始投球。趁克伦普和毕晓普还在往三柱门走的路上，我不禁想，在现代人眼里，巴特利队会不会显得有点不合规矩。比如威廉·多德，穿一件淡粉衬衫、灰裤子，舒舒服服；还有场地管理员彼得·贝特普（脸框在一圈“纽盖特式络腮胡”里），穿着带细绿条的脏白裤，投他那手诱人的左手慢球时，帽子掖在腰带上。不过那个年头讲究不同。
 
 ===Original===
 
@@ -992,13 +995,13 @@ From an undersized platform in front of the Horticultural Tent the Butley brass 
 
 ===Chinese===
 
-“*沃杰*说上一个得几分？”他大吼，其实记分员离他不过几英尺。
+“*你说*上一个得几分？”他大吼，其实记分员离他不过几英尺。
 
 “上一位，*零蛋*。”
 
 牧师正在旁边长凳上解护腿，我离得够近，把他那不合福音的面相看得一清二楚——他从那顶缠着马里波恩板球俱乐部缎带的巴拿马帽帽檐下抬眼望着。亚尔登先生在巴特利场子上不得人心，小愣子把这天上赐的机会用足了。
 
-园艺帐篷前一座小小的平台上，巴特利铜管乐队此刻奏起了《女王的士兵们》。这真像打郡赛呢，我一面想，一面打量沿着场地两侧围栏站成一排的观众。本地士绅中几个一眼认得出的身影，已经看过花展、寒暄着朝茶会帐篷踱去。我看见行动迟缓的卡迈恩少校，巴特利穿得最讲究的人，白鞋罩，扣眼里一朵康乃馨；还有那位热心的副牧师，人送外号“真倒霉”，因为无论看还是打板球、草地网球、曲棍球，他总爱喊“哦，真倒霉！”。他正陪着帕顿姐妹，一对永远穿得一模一样的老小姐。还有伊芙琳姨母，撑着红阳伞，走在红光满面的赫克斯台布尔老上尉和他那身装束古怪、咯咯说笑的太太中间。好一派锦绣景象，巴特利乐队正以实验性的、叫人不大信服的嘟嘟声和鼓点，竭力把它撑住。
+园艺帐篷前一座小小的平台上，巴特利铜管乐队此刻奏起了《女王的士兵们》。这真像打郡赛呢，我一面想，一面打量沿着场地两侧围栏站成一排的观众。本地士绅中几个一眼认得出的身影，已经看过花展、寒暄着朝茶会帐篷踱去。我看见行动迟缓的卡迈恩少校，巴特利穿得最讲究的人，白鞋罩，扣眼里一朵康乃馨；还有那位热心的副牧师，人送外号“真倒霉”，因为无论看还是打板球、草地网球、曲棍球，他总爱喊“哦，真倒霉！”。他正陪着帕顿姐妹，一对永远穿得一模一样的老小姐。还有伊芙琳姨母，撑着红阳伞，走在红光满面的赫克斯特布尔老上尉和他那身装束古怪、咯咯说笑的太太中间。好一派锦绣景象，巴特利乐队正以实验性的、叫人不大信服的嘟嘟声和鼓点，竭力把它撑住。
 
 ===Original===
 
@@ -1030,7 +1033,7 @@ Having ascertained that I was last but one on the list in the score-book, I made
 
 “二十分了，”记分员宣布，当值的小愣子急赤白脸地差点把自己绊倒，忙着往记分板上挂数字。亚尔登牧师为一次门后接杀发出惊天动地的申诉，被萨特勒用他最阴沉的一摇头顶了回去；这位拄拐的裁判换到投球线一端去时，成了全场最受欢迎的人。四十分挂上；随后多德被克伦普干净利落地击落三柱门。
 
-“这个*怎么样*？”大路上停着的一辆篷车里，某个促狭的罗瑟登拥趸大吼一声，那位滚圆的击球员随即退场；他汗流渎背却威仪不减，把那顶箍头小帽微微一掀，答谢观众的掌声。人人都为他打得这么好而高兴；啤酒帐篷里公认他是“一个不折不扣的老牌运动家”，茶会帐篷里则说“这把年纪，真是个了不得的人”。随后，谦逊的杰克·巴查德出场，接受了一场布尔战争式的欢呼。
+“这个*怎么样*？”大路上停着的一辆篷车里，某个促狭的罗瑟登拥趸大吼一声，那位滚圆的击球员随即退场；他汗流浃背却威仪不减，把那顶箍头小帽微微一掀，答谢观众的掌声。人人都为他打得这么好而高兴；啤酒帐篷里公认他是“一个不折不扣的老牌运动家”，茶会帐篷里则说“这把年纪，真是个了不得的人”。随后，谦逊的杰克·巴查德出场，接受了一场布尔战争式的欢呼。
 
 ===Original===
 
@@ -1064,13 +1067,13 @@ But the menace of Roman Catholicism was her most substantial and engrossing them
 
 ===Chinese===
 
-姨母是左近少数乐意见马斯卡尔小姐的人之一。因为这位老太太有个毛病：总忘了世上旁人都比她耳朵好使；她当着本地士绅的面，用颤抖的声音对他们下的那些考语，往往刻毒得叫人忘不掉。据说她被国王乔治四世亲过。她穿一件鼓鼓囊囊的黑绸裙，那张精致地枯萎了的脸，框在一顶黑伞帽里，颠下系一条白蕾丝披巾。凭那双锐利警觉的眼睛和鹰钩鼻，她活像一只年高德劭的聪明的鸟。总而言之，她是位极有身份的老人，我怀着诚惶诚恐的敬畏走近她。她对教育抱持旧见解，惯于用吱吱作响的嗓音问我，近来可曾被塾师鞭笞。
+姨母是左近少数乐意见马斯卡尔小姐的人之一。因为这位老太太有个毛病：总忘了世上旁人都比她耳朵好使；她当着本地士绅的面，用颤抖的声音对他们下的那些考语，往往刻毒得叫人忘不掉。据说她被国王乔治四世亲过。她穿一件鼓鼓囊囊的黑绸裙，那张精致地枯萎了的脸，框在一顶黑伞帽里，颔下系一条白蕾丝披巾。凭那双锐利警觉的眼睛和鹰钩鼻，她活像一只年高德劭的聪明的鸟。总而言之，她是位极有身份的老人，我怀着诚惶诚恐的敬畏走近她。她对教育抱持旧见解，惯于用吱吱作响的嗓音问我，近来可曾被塾师鞭笞。
 
 不过罗马天主教的威胁，才是她最殷实、最放不下的题目；直到九十高龄，她仍坚持把《泰晤士报》和《晨邮报》上所能找到的这方面的文章，统统糊到她卧室的墙上。伊芙琳姨母告诉我，那四面墙几乎整个被印刷品裱满，她不止一次撞见马斯卡尔小姐坐在图书梯最高一级上，读着某篇论“猩红妇人”这一重大问题的高头文章。直到咽气那天，她对一副眼镜都不曾稍假辞色。可我在花展赛上见到她时，她精神好得很。她笔直坐在柳条椅里，把我细细端详一番，然后赏我一点友好的领首，手上同时不停，继续用“手指谈话”听我姨母要告诉她的事。
 
 “那个人*到底*干了什么，伊芙琳？”她问道，那古怪失控的嗓音颤抖着拔高到鸟啭一般的尖利。她那有缺陷的语调里有种叫人发怵的东西。
 
-“写下来；写下来，”她尖声叫道，从膝上抓出一个小本和铅笔塞给伊芙琳姨母，姨母勿勿涂了两三行递还给她朗读：“一件可怕的事，评委们查出来，巴斯威克的得奖蔬菜是作弊来的。”她把本子递回去，喉咙里咯咯直笑。
+“写下来；写下来，”她尖声叫道，从膝上抓出一个小本和铅笔塞给伊芙琳姨母，姨母匆匆涂了两三行递还给她朗读：“一件可怕的事，评委们查出来，巴斯威克的得奖蔬菜是作弊来的。”她把本子递回去，喉咙里咯咯直笑。
 
 ===Original===
 
@@ -1094,7 +1097,7 @@ Next moment I was safely back in the present, and craning my neck for a glimpse 
 
 马斯卡尔小姐把比赛衬得远了。她对板球毫无兴趣，来不过为了过一个快活的下午。可她在花展巡视的一路上寡言少语：待我们把她安进那辆寒酸的老四轮敞篷马车，她向后一靠，阖上了眼。多年以前，她想必有一张可爱的脸。我们望着她的马车转过街角时，我在想，八十七岁是什么滋味；但我从没把这样的高寿跟自己的将来联系起来。早在我出生以前，她已见过绅士们蓄着古怪的络腮胡、戴着高帽打板球了。
 
-下一刻我已安然回到现在，一面催着伊芙琳姨母赶往茶会帐篷，一面伸长脖子瞟记分板。我们不在时过了一轮茶点间歇，所以错过的也不算多。五柱门换九十分，板球员们的影子在斜贯球场的暖融融的强光里越拉越长。我自己在这场比赛里的那份份额攮住了我；一想到我可能马上就要走进场地中央，去迎克伦普和毕晓普的投球——这会儿他们显得巨大而狰狞——我便浑身不自在。偏偏这时，性急的内德·诺克斯非要拉弗兰克·佩克汉姆跑一个根本跑不成的短程，他的搭档气冲冲一摇头，退回了。现在一切系于迪克森，他临危从来是镇定的。
+下一刻我已安然回到现在，一面催着伊芙琳姨母赶往茶会帐篷，一面伸长脖子瞟记分板。我们不在时过了一轮茶点间歇，所以错过的也不算多。五柱门换九十分，板球员们的影子在斜贯球场的暖融融的强光里越拉越长。我自己在这场比赛里的那份份额攫住了我；一想到我可能马上就要走进场地中央，去迎克伦普和毕晓普的投球——这会儿他们显得巨大而狰狞——我便浑身不自在。偏偏这时，性急的内德·诺克斯非要拉弗兰克·佩克汉姆跑一个根本跑不成的短程，他的搭档气冲冲一摇头，退回了。现在一切系于迪克森，他临危从来是镇定的。
 
 ===Original===
 
@@ -1137,7 +1140,7 @@ A Fresh Start
 
 ### I /
 
-### I / 
+### I / 一
 ===Original===
 
 Except for the letters written to me by Mr. Pennett I have no documentary evidence concerning the young man who was existing under my name in the summer after I left Cambridge. The fact that I have preserved them is a proof that I was aware of their significance, although it is now nearly twenty years since I last read them through. In these days they would be typewritten; but in those days they were fair-copied by a clerk, and the slanting calligraphy helps me to recapture my faded self as I was when I apprehensively extracted them from their envelopes. Even now they make rather uncomfortable reading, and I find myself wondering how their simple-minded recipient managed to repel such an onslaught of worldly wisdom.
@@ -1184,7 +1187,7 @@ Butley batted first. I was in eighth. Mr. Pennett’s letter was in my pocket. 
 
 ===Chinese===
 
-“亲爱的乔治：我从你的学院导师处得知——深感遗憾——你已离开剑桥，无论如何这个学期是回不去了。我认为你此举失当，而这多半出于你对大学教育之价值缺乏体认。大学生涯的目的之一，是为学生备好人生的战斗；年岁渐长，你将发现世人估量一个人，就看他在大学里弄出了什么结果。那是一种打在人身上的印戳，据信能表明他是块什么料。有了学位，你起步便先赚下一笔本钱；反之，一旦开始大学生涯而又半途而废，这一事实将对你此后几乎一切营生都大为不利。你虽已年近二十二，尚不能指望你用同那些阅历更深者一般无二的眼光看事；但正因我深知此事干系重大，我才最恳切地乞求你，重新考虑你已作出的决定。G. 舍斯顿文学硕士，比一个光板 G. 舍斯顿身份要高；单凭你能把那几个有魔力的字母缀在名后这一事实，便足见无论你才具如何，你至少有骨气、有恒心。因此我希望你能看出，你走的这一步属于不智之举，并望你趁为时未晚，郑重重新考虑。原谅我这一篇训诫；但我确信，无论合不合你的口味，你至少会承认，它出于一片想对你有所助益的诚心——来自你真诚的朋友，珀西瓦尔·G. 佩内特。”
+“亲爱的乔治：我从你的学院导师处得知——深感遗憾——你已离开剑桥，无论如何这个学期是回不去了。我认为你此举失当，而这多半出于你对大学教育之价值缺乏体认。大学生涯的目的之一，是为学生备好人生的战斗；年岁渐长，你将发现世人估量一个人，就看他在大学里弄出了什么结果。那是一种打在人身上的印戳，据信能表明他是块什么料。有了学位，你起步便先赚下一笔本钱；反之，一旦开始大学生涯而又半途而废，这一事实将对你此后几乎一切营生都大为不利。你虽已年近二十二，尚不能指望你用同那些阅历更深者一般无二的眼光看事；但正因我深知此事干系重大，我才最恳切地乞求你，重新考虑你已作出的决定。G. 舍尔斯顿文学硕士，比一个光板 G. 舍尔斯顿身份要高；单凭你能把那几个有魔力的字母缀在名后这一事实，便足见无论你才具如何，你至少有骨气、有恒心。因此我希望你能看出，你走的这一步属于不智之举，并望你趁为时未晚，郑重重新考虑。原谅我这一篇训诫；但我确信，无论合不合你的口味，你至少会承认，它出于一片想对你有所助益的诚心——来自你真诚的朋友，珀西瓦尔·G. 佩内特。”
 
 ===Original===
 
@@ -1210,7 +1213,7 @@ I very much doubt whether anybody wants to look ahead unless he is anxious to es
 
 ### II /
 
-### II / 
+### II / 二
 ===Original===
 
 It was a wet and windy afternoon toward the end of September. We were on our way home from a seaside place in Devonshire, where we had been staying for a change of air. Aunt Evelyn was going through a period of bad health, and her headaches were probably much worse than she admitted. Anyhow, she had been content to do very little, and I caused her no anxiety, for I had “taken up golf” and most of my time and energy had evaporated on the links. The people I played with at Bidmouth were equally engrossed by the game, and if they had any ideas about things other than golf they showed no inclination to share them with me. Aunt Evelyn wasn’t sorry to be going home again; there was plenty to be done in the garden, and how the cats had got on without her she couldn’t imagine.
@@ -1267,7 +1270,7 @@ For the remainder of the journey I couldn’t bring myself to say another word, 
 
 ### III /
 
-### III / 
+### III / 三
 ===Original===
 
 It was now an accepted fact that I had quitted Cambridge University. During the autumn I was limply incorporating myself with Aunt Evelyn’s localized existence. Nothing was being said on the subject of what I was going to do, and I cannot remember that the problem was perplexing my thoughts, or that I felt any hankerings for more eventful departments of human experience. I was content to take it easy until something happened. But since I had no responsibilities and no near relatives except my aunt, whose connection with the world beyond her own “round of calls” was confined to a few old friends who seldom wrote to her, the things which could happen were humdrum and few.
@@ -1286,7 +1289,7 @@ Over at Amblehurst, about four miles away, there is a hazardless nine-hole cours
 
 “哦，午饭后我多半骑车去安布尔赫斯特打一轮高尔夫，”我答。
 
-安布尔赫斯特在四英里外，莫德尔乡绅那座被羊啃得短短的园子里，有一圈不带障碍的九洞球场。园子朝西南，缓缓斜向一条亲切的小河——尼斯河——据说河水在那里（我从未费神去核实）划分肯特与萨塞克斯两郡。河对面就是村子。莫德尔乡绅那口当当响的马厩钟，与村校的钟楼共享着报出安布尔赫斯特时刻的特权。我在园子里从一个袖珍果岭颠到另一个袖珍果岭，一路伴着羊铃温和的喧闹（春天则是羊羔和焦心母羊的大声连祷）。莫德尔乡绅那座十八世纪宅邸的窗子，俯瞰着我之字形的闲逛，神情像一位还没拿定主意要不要给牧师宅那户新贵留名片的郡门老太。通常球场归我独享，不过偶尔“小”莫德尔乡绅（之所以称“小”，因为他八十七岁的老父尚在人间）会顶着猎鹿帽出现在天际线上，脚跟一条阴沉的黑寻回犬，我们便友好地打上一轮。
+安布尔赫斯特在四英里外，莫恩德尔乡绅那座被羊啃得短短的园子里，有一圈不带障碍的九洞球场。园子朝西南，缓缓斜向一条亲切的小河——尼斯河——据说河水在那里（我从未费神去核实）划分肯特与萨塞克斯两郡。河对面就是村子。莫恩德尔乡绅那口当当响的马厩钟，与村校的钟楼共享着报出安布尔赫斯特时刻的特权。我在园子里从一个袖珍果岭颠到另一个袖珍果岭，一路伴着羊铃温和的喧闹（春天则是羊羔和焦心母羊的大声连祷）。莫恩德尔乡绅那座十八世纪宅邸的窗子，俯瞰着我之字形的闲逛，神情像一位还没拿定主意要不要给修道院那户新人家留名片的郡门老太。通常球场归我独享，不过偶尔“小”莫恩德尔乡绅（之所以称“小”，因为他八十七岁的老父尚在人间）会顶着猎鹿帽出现在天际线上，脚跟一条阴沉的黑寻回犬，我们便友好地打上一轮。
 
 ===Original===
 
@@ -1296,7 +1299,7 @@ Aunt Evelyn always enjoyed a game of croquet with him at a garden party.
 
 ===Chinese===
 
-无意贬损他——他一向和气有礼——我可以说，他的眉眼和嗓音，同那些在他用他那谨慎、生硬而全自动的打法攻果岭时抬起温和的、边啋边看的脸望着他的羊，颇有些共通之处。他属于那种精明而胆怯的人，照例要被更有把握的同伙们拿来取笑。福斯塔夫准能跟他借出五十镑来，尽管他有出手抠门的名声。他的词汇同他的思路一样有限，说话带着一种老式的、掐头去尾的简短。双唇总噘着，仿佛一声永远吹不出来的口哨。这片球场——每一丛草每一座鼹鼠丘他都了如指掌——永远“状况好得很”；我打出长打，他便喊“这一下够劲！”或者“这球归萨塞克斯了！”（意指我的球滚过河去的渺茫可能）。但他表达方式最有代表性的一例，是我有一回问他，马厩院外月桂丛里那一小片灰色石碑是怎么回事。他朝寻回犬吹了声口哨，答道：“家里的狗埋在灌木丛：打猎的狗埋在园子。……”
+无意贬损他——他一向和气有礼——我可以说，他的眉眼和嗓音，同那些在他用他那谨慎、生硬而全自动的打法攻果岭时抬起温和的、边嚼边看的脸望着他的羊，颇有些共通之处。他属于那种精明而胆怯的人，照例要被更有把握的同伙们拿来取笑。福斯塔夫准能跟他借出五十镑来，尽管他有出手抠门的名声。他的词汇同他的思路一样有限，说话带着一种老式的、掐头去尾的简短。双唇总噘着，仿佛一声永远吹不出来的口哨。这片球场——每一丛草每一座鼹鼠丘他都了如指掌——永远“状况好得很”；我打出长打，他便喊“这一下够劲！”或者“这球归萨塞克斯了！”（意指我的球滚过河去的渺茫可能）。但他表达方式最有代表性的一例，是我有一回问他，马厩院外月桂丛里那一小片灰色石碑是怎么回事。他朝寻回犬吹了声口哨，答道：“家里的狗埋在灌木丛：打猎的狗埋在园子。……”
 
 游园会上，伊芙琳姨母总爱同他打一场槌球。
 
@@ -1340,9 +1343,9 @@ There was no doubt that I had a fondness for books﻿—especially old ones. But
 
 ===Chinese===
 
-上楼去教室的路上——那屋子从前叫“日间育婴室”——我琢瘧着这名字还得再升一格。“书房”不合适，显老气。“吸烟室”也不行，因为我还没开始抽烟，尽管冬天晚上坐在炉边叼烟斗是个舒服的念头。“图书室，”我想（在黑黢黢的过道里停住，一只手搭在黄铜门把上），从“教室”一下跳到“图书室”，步子太大。况且也没有什么图书室。“图书室”意味着玻璃门书柜，柜顶上摆着凯撒和西塞罗的黄色半身像。走进灯火通明的房间，我扑向米里亚姆搁在桌上的那只笨重包裹。“藏书室，”我一边急扯那根粗绳一边想。于是它便试探性地成了“藏书室”。
+上楼去教室的路上——那屋子从前叫“日间育婴室”——我琢磨着这名字还得再升一格。“书房”不合适，显老气。“吸烟室”也不行，因为我还没开始抽烟，尽管冬天晚上坐在炉边叼烟斗是个舒服的念头。“图书室，”我想（在黑黢黢的过道里停住，一只手搭在黄铜门把上），从“教室”一下跳到“图书室”，步子太大。况且也没有什么图书室。“图书室”意味着玻璃门书柜，柜顶上摆着凯撒和西塞罗的黄色半身像。走进灯火通明的房间，我扑向米里亚姆搁在桌上的那只笨重包裹。“藏书室，”我一边急扯那根粗绳一边想。于是它便试探性地成了“藏书室”。
 
-无疑我有一种对书的癖好——尤其是旧书。可我读书东一榔头西一棒子，囫囵不化。文字在我埋头其中时给我一团乱麻的印象，事后也很少引起什么回味。我器重我的书，多半是为了它们的外表。我欣赏旧皮面装帧，一想到火光在幽暗的烫金、秋天颜色的书脊上闪烁——一排又一排，我自己坐在扶手椅里，咀㖼艾迪生与斯梯尔、吉本与哥尔德斯密斯这些悦耳的名字——我便心痒。伯明翰旧书商的目录里又能翻出多少了不得的便宜货！就在上礼拜，我才花七先令六便士买到《伯内特博士论君主处置教会圣俸之权，1685年》。初版。原装羊皮，稀见。还有蒂洛森的《布道文集》，十卷雍容的鼠灰绿摩洛哥皮。我是连同约翰逊博士《文集》十二卷本（同时代的斑纹小牛皮）一起买的，甚至读过几篇较短的《诗人传》（比如加思、布鲁姆、马利特、斯普拉特）。我还发过一阵短命的狠，要读《拉塞拉斯》。……
+无疑我有一种对书的癖好——尤其是旧书。可我读书东一榔头西一棒子，囫囵不化。文字在我埋头其中时给我一团乱麻的印象，事后也很少引起什么回味。我器重我的书，多半是为了它们的外表。我欣赏旧皮面装帧，一想到火光在幽暗的烫金、秋天颜色的书脊上闪烁——一排又一排，我自己坐在扶手椅里，咀嚼艾迪生与斯梯尔、吉本与哥尔德斯密斯这些悦耳的名字——我便心痒。伯明翰旧书商的目录里又能翻出多少了不得的便宜货！就在上礼拜，我才花七先令六便士买到《伯内特博士论君主处置教会圣俸之权，1685年》。初版。原装羊皮，稀见。还有蒂洛森的《布道文集》，十卷雍容的鼠灰绿摩洛哥皮。我是连同约翰逊博士《文集》十二卷本（同时代的斑纹小牛皮）一起买的，甚至读过几篇较短的《诗人传》（比如加思、布鲁姆、马利特、斯普拉特）。我还发过一阵短命的狠，要读《拉塞拉斯》。……
 
 ===Original===
 
@@ -1362,7 +1365,7 @@ Of woes unnumbered, heavenly goddess, sing.﻿ ﻿…
 
 ### IV / 四
 
-### IV / 
+### IV / 四
 ===Original===
 
 To those who are expecting to see me in the saddle again it may seem that I have delayed over-long in acquiring my first hunter. But I take this opportunity of reminding my invisible audience that there was no imperative reason why I should ever have bought a horse at all; in fact, candour compels me to confess that if I had been left to my own devices I should probably have spent the forty-five guineas on something else. For though I was living so quietly and paying Aunt Evelyn nothing for my keep, I never seemed to have much of a balance at the bank. And Mr. Pennett, who appeared to consider me utterly irresponsible in matters of money, had so far refused to disgorge more than £450 a year out of my estimated income of £600. So, what with buying books and a new bicycle, and various other apparently indispensable odds and ends, I found myself “going in for economy” when early in January Dixon began his campaign to revive my interest in the stable.
@@ -1373,7 +1376,7 @@ During the winter I had been taking a walk every afternoon. I usually went five 
 
 对那些巴望再看到我跨上马鞍的读者来说，我拖了这么久才置办头一匹猎马，未免太磨蹭。但请容我提醒诸位看不见的听众：当初根本没有什么非买马不可的缘由；老实说，坦白逼我承认：倘若随我自己做主，那四十五几尼我多半会花到别的什么上头。因为虽然我日子过得这样清简，膳宿又分文不付给伊芙琳姨母，我在银行里似乎从来没有多少结余。佩内特先生——他看来认定我在钱的事情上全无责任能力——至今只肯从我大约六百镑的年收入里吐出四百五十镑。于是，买书啦，添一辆新自行车啦，再加上种种显然必不可少的零七八碎，等一月初迪克森发起那场重振我对马厩之兴趣的运动时，我已“厉行节约”起来了。
 
-整个冬天我每天下午都要散步。通常走五六英里，可这些散步很快变得无精打采，我自觉与乡间没有一点真正的瓜葛。别人家或有田产，或租农场，或干点乡土营生；我却只会沿公路走走，或鬼鬼祟祟抄人家的田埂近道，叫人撞见，一顿吼是免不了的。在本地的土地爷们中间，我自觉怕生、“格格不入”——他们谈话多半围绕打猎。于是我阴着脸，在这片压过来的风景里越走越没情绪地神游：风向标吱呀的啤酒花烘房，打旋的椋鸟群，堆成金字塔、像士兵帐篷似的啤酒花竿。常常，回家吃五点茶的时候，我心里含混地巴望住到别处去——比如住到1850年，那时的一切想必那样舒适而古旧，像特罗洛普小说里的大教堂区。天气又坏得打不成高尔夫，连“小”莫德尔乡绅也不得不承认安布尔赫斯特的球场状况远非一流。去伦敦似乎也从来提不出个理由，虽然那边当然有可看的东西（伊芙琳姨母一直打算哪天上去一日，看一场比尔博姆·特里的新排莎剧日场）。
+整个冬天我每天下午都要散步。通常走五六英里，可这些散步很快变得无精打采，我自觉与乡间没有一点真正的瓜葛。别人家或有田产，或租农场，或干点乡土营生；我却只会沿公路走走，或鬼鬼祟祟抄人家的田埂近道，叫人撞见，一顿吼是免不了的。在本地的土地爷们中间，我自觉怕生、“格格不入”——他们谈话多半围绕打鸟。于是我阴着脸，在这片压过来的风景里越走越没情绪地神游：风向标吱呀的啤酒花烘房，打旋的椋鸟群，堆成金字塔、像士兵帐篷似的啤酒花竿。常常，回家吃五点茶的时候，我心里含混地巴望住到别处去——比如住到1850年，那时的一切想必那样舒适而古旧，像特罗洛普小说里的大教堂区。天气又坏得打不成高尔夫，连“小”莫恩德尔乡绅也不得不承认安布尔赫斯特的球场状况远非一流。去伦敦似乎也从来提不出个理由，虽然那边当然有可看的东西（伊芙琳姨母一直打算哪天上去一日，看一场比尔博姆·特里的新排莎剧日场）。
 
 ===Original===
 
@@ -1417,7 +1420,7 @@ I read the advertisement in a stupefied way, but Dixon allowed me no time for he
 
 元旦那天，我一半是步行者，一半是自行车手，没想过要做别的什么。不出一个星期，我发现自己已是羽翼丰满的马主，正看迪克森抡着锤子凿子起劲地撬一只精巧的木箱，里面装着西区老字号坎皮恩-韦布尔商行的一副新马鞍。这一连串振奋人心的事变，责任全在迪克森。
 
-一天早晨，早饭后米里亚姆来报，说迪克森有件要紧事想同我讲，正在下人堂等着。我心里犯嘀咕不知是什么，便叫她请他上藏书室来。我先到；一两分钟后，过道里传来他那从容的脚步声；他煞有介事地敲了敲门，恭敬地走进来，带进一丝淡淡的马厩气味。他一副矜持地按捄着的兴奋，敏锐的脸颠骨上微微泛红。他毫不耽搁，从口袋里掏出一份《马与猎犬》（*Horse and Hound*），仔细展开递给我，只说了一句：“请您看看*这个*，少爷。”他拇指所指的*这个*，是塔特索斯每周拍卖清单上的如下一条：
+一天早晨，早饭后米里亚姆来报，说迪克森有件要紧事想同我讲，正在下人堂等着。我心里犯嘀咕不知是什么，便叫她请他上藏书室来。我先到；一两分钟后，过道里传来他那从容的脚步声；他煞有介事地敲了敲门，恭敬地走进来，带进一丝淡淡的马厩气味。他一副矜持地按捺着的兴奋，敏锐的脸颧骨上微微泛红。他毫不耽搁，从口袋里掏出一份《马与猎犬》（*Horse and Hound*），仔细展开递给我，只说了一句：“请您看看*这个*，少爷。”他拇指所指的*这个*，是塔特索斯每周拍卖清单上的如下一条：
 
 “科兹莫·加菲金先生财产：‘哈卡威三世’。栗色阉马；高龄；十六掌高；好猎马；表现极其出色；随邓伯勒猎群出猎，素负盛名，至今照常出猎。可预约，至韦尔布鲁克米斯特利宅马厩总管处看马试骑。”
 
@@ -1441,11 +1444,11 @@ When we arrived at Mistley House it soon became clear even to my unsuspicious mi
 
 ===Chinese===
 
-一个钟头后，迪克森已把我塞进狗车（双轮轻便马车），赶着我往韦尔布鲁克去——十里路。那是个温和的灰色早晨；既然我自觉已无力左右事态，对即将到来的会面也就无所谓紧张了。面对我试探性的提问，迪克森显示出对哈卡威和他现任主人相关一切惊人地内行的了解；当我提出对方期望的价码对我必然太高时，他甚至说，他有很硬的理由相信，五十镑就能拿下。
+一个钟头后，迪克森已把我塞进狗车（双轮轻便马车），赶着我往韦尔布鲁克去——十英里路。那是个温和的灰色早晨；既然我自觉已无力左右事态，对即将到来的会面也就无所谓紧张了。面对我试探性的提问，迪克森显示出对哈卡威和他现任主人相关一切惊人地内行的了解；当我提出对方期望的价码对我必然太高时，他甚至说，他有很硬的理由相信，五十镑就能拿下。
 
-到了米斯特利宅，连我这不设防的头脑也很快看出，马厩总管早候着我们了。哈卡威从马厩里牵出来时，我的第一印象是：一匹明显偏窄的马，那张良种而聪慧的脸上有一道白流星。可我更想赞叹而不是挑剔，几分钟后，加菲金先生本人骑一匹鬃毛编成辫的轻快黑马，嘚嘚地进了马厩院。马厩总管把我介绍为“舍斯顿先生，长官；从巴特利过来看哈卡威的，长官。”加菲金先生三十五上下，脸有些虚胖，一部够尺寸的棕色胡子。他和气、健谈、满口行话、随随便便，浑身运动家气派。他提起哈卡威全是好话，而且割舍之际似乎痛惜得很。
+到了米斯特利宅，连我这不设防的头脑也很快看出，马厩总管早候着我们了。哈卡威从马厩里牵出来时，我的第一印象是：一匹明显偏窄的马，那张良种而聪慧的脸上有一道白流星。可我更想赞叹而不是挑剔，几分钟后，加菲金先生本人骑一匹鬃毛编成辫的轻快黑马，嘚嘚地进了马厩院。马厩总管把我介绍为“舍尔斯顿先生，长官；从巴特利过来看哈卡威的，长官。”加菲金先生三十五上下，脸有些虚胖，一部够尺寸的棕色胡子。他和气、健谈、满口行话、随随便便，浑身运动家气派。他提起哈卡威全是好话，而且割舍之际似乎痛惜得很。
 
-“可实情是，”他推心置腹地解释，“这匹老马驮不动我的分量了，我还得腾位置给一匹年轻的越障马。您可比我轻一英石，他驮您就跟驮只鸟似的——跟驮只鸟似的，是不是，老伙计？”——他疼爱地捋了捋哈卡威那对灵巧的小耳朵。“是的，”他接着说，“不瞒您说，他是我骑过的最敢干的一匹。顶刮刮的猎马。我从没见他回过头。绝对的保险玩意儿；这一点我可以担保，舍斯顿先生。”
+“可实情是，”他推心置腹地解释，“这匹老马驮不动我的分量了，我还得腾位置给一匹年轻的越障马。您可比我轻一英石，他驮您就跟驮只鸟似的——跟驮只鸟似的，是不是，老伙计？”——他疼爱地捋了捋哈卡威那对灵巧的小耳朵。“是的，”他接着说，“不瞒您说，他是我骑过的最敢干的一匹。顶刮刮的猎马。我从没见他回过头。绝对的保险玩意儿；这一点我可以担保，舍尔斯顿先生。”
 
 ===Original===
 
@@ -1463,7 +1466,7 @@ The arrival of Harkaway was a red-letter day for our uneventful household. Dixon
 
 ===Chinese===
 
-说罢他撺掎我跳上老马背，试试手感如何。（他一口一个“老”字，仿佛在哈卡威身上，高龄是一种极可宝贵的品质。）我意识到自己邋遢的灰法兰绒裤同加菲金先生那奇迹般紧凑的白护腿、剪裁完美的棕色马裤之间的悬殊，笨拙地爬上了马鞍。颠出马厩院时，我自觉配不上我这匹名贵的坐骑。想到行家们的目光正审视着我，我又觉得，加菲金先生给我这个试骑“老马”以便拿定主意的机会，是赏了我一个体面。我跑到园门又折回来之后，众口一词：哈卡威与我，堪称天作之合。
+说罢他撺掇我跳上老马背，试试手感如何。（他一口一个“老”字，仿佛在哈卡威身上，高龄是一种极可宝贵的品质。）我意识到自己邋遢的灰法兰绒裤同加菲金先生那奇迹般紧凑的白护腿、剪裁完美的棕色马裤之间的悬殊，笨拙地爬上了马鞍。颠出马厩院时，我自觉配不上我这匹名贵的坐骑。想到行家们的目光正审视着我，我又觉得，加菲金先生给我这个试骑“老马”以便拿定主意的机会，是赏了我一个体面。我跑到园门又折回来之后，众口一词：哈卡威与我，堪称天作之合。
 
 “我开价五十——放到塔特索斯多半还能多卖些。可我实在巴望给老家伙找个真正的好人家，四十五就归您，我高兴还来不及，”加菲金先生向我保证，又补一句：“四十五*几尼*；对他这个级别的马算不得什么，何况他还能再熬好几个严酷的猎季。”我表示这价钱实在公道。“那么，进来吃点午饭，咱们再细细谈。”可谁都看得出来，这桩买卖已然成交，迪克森打定主意趁老马还不至于太老，先给他添几分膘。
 
@@ -1481,7 +1484,7 @@ Sure enough, there was Harkaway with Dixon on his back, and we all three went ou
 
 ===Chinese===
 
-果不其然，哈卡威站在外头，迪克森骑在他背上，我们三个都出去观赏。伊芙琳姨母对他的降临全盘嘉许，评论说他有一双“那样慈善的眼睛”。迪克森自然满面得色。米里亚姆在门槛上打转，兴奋得手忙脚乱。总而言之，我仿佛办成了一件露脸的事。我躇躇满志、以主自居地抚着老马的脖子，觉得至少在他身上，我有了一个同盟，可以对抗那屡屡用自卑感压迫我的世界的傲慢。可这个大喜的日子也是律师来信的日子。我的自满被傍晚送到的佩内特先生的回信打了折扣。我拿着它上楼消化完毕，心下不自在地觉得：教室虽有了个更气派的新名字，到底还是教室。为对写信人公平起见，我得再次一字不漏（*in toto*）地引用他的信——他自己就会这么说。
+果不其然，哈卡威站在外头，迪克森骑在他背上，我们三个都出去观赏。伊芙琳姨母对他的降临全盘嘉许，评论说他有一双“那样慈善的眼睛”。迪克森自然满面得色。米里亚姆在门槛上打转，兴奋得手忙脚乱。总而言之，我仿佛办成了一件露脸的事。我踌躇满志、以主自居地抚着老马的脖子，觉得至少在他身上，我有了一个同盟，可以对抗那屡屡用自卑感压迫我的世界的傲慢。可这个大喜的日子也是律师来信的日子。我的自满被傍晚送到的佩内特先生的回信打了折扣。我拿着它上楼消化完毕，心下不自在地觉得：教室虽有了个更气派的新名字，到底还是教室。为对写信人公平起见，我得再次一字不漏（*in toto*）地引用他的信——他自己就会这么说。
 
 ===Original===
 
@@ -1495,7 +1498,7 @@ Dismissing the idea of working steadily in a barrister’s chambers, which was t
 
 “亲爱的乔治：我承认你的信叫我失望。一年四百五十镑是一大笔钱，应当绰绰有余地应付你的*一切*需用。你发现有必要买一匹马，对此我不拟置评，尽管你觉得日子难熬，我并不惊讶。上次见面时我告诉过你，照我的看法，你最好的一条路是取得出庭律师资格，进大律师的事务所，在那里踏实工作，直到取得出庭资格。这种训练极好，能使你洞悉商事，并养成持续专心的能力。我也已尽最大力度向你示意：你正把时间和精力浪费在东翻西看的散漫阅读上。一个有你这样的体魄、又有中等以上头脑的小伙子，竟甘于游游荡荡，不肯就一项正经的志业，我认为这是一桩耻辱。我斗胆预言：有朝一日这番话会应验在你身上——而且多半为时已晚。我的座右铭是：‘别骑高头大马。’它驮不了你跳越野地，十有八九你会在栅栏上摔个倒栽葱。你真诚的，珀西瓦尔·G. 佩内特。又及——为你所述的目的花五十镑是一大笔钱。故此我已向你的账户存入三十五镑，此数将从你下一期进款中扣除。”
 
-在大律师事务所踏实工作这个念头太倒胃口，连略想一想都不肯，我便把它撇开，只琢瘧佩内特先生的预言究竟会不会“应验在我身上”。钱的事固然恼人；不过哈卡威总归已经到我家了。于是我当场给科兹莫·加菲金先生开支票一张，巩固了我的阵地。此后，为替我的自由再筑一道抵御律师进攻的工事，我从客厅取来《斯庞先生猎游记》（*Mr. Sponge's Sporting Tour*），安心捧读。一面回味斯庞先生散漫的奇遇，一面拿定主意：等自觉够格骑着我这匹表现极其出色的坐骑公开亮相了，立刻随邓伯勒猎群出猎。
+在大律师事务所踏实工作这个念头太倒胃口，连略想一想都不肯，我便把它撇开，只琢磨佩内特先生的预言究竟会不会“应验在我身上”。钱的事固然恼人；不过哈卡威总归已经到我家了。于是我当场给科兹莫·加菲金先生开支票一张，巩固了我的阵地。此后，为替我的自由再筑一道抵御律师进攻的工事，我从客厅取来《斯庞先生猎游记》（*Mr. Sponge's Sporting Tour*），安心捧读。一面回味斯庞先生散漫的奇遇，一面拿定主意：等自觉够格骑着我这匹表现极其出色的坐骑公开亮相了，立刻随邓伯勒猎群出猎。
 
 ---
 
@@ -1523,7 +1526,7 @@ Until the middle of February his reappearance with the hounds was not referred t
 
 我总是一个人出去，因为拉车那匹马是个无名之辈，没有狗车轻易不露面。再者，正如我说过的，我的马术试验没有谁来干涉或监督。回到家迪克森便问：“他走得还顺吧？”我便在散厩旁边转悠，看哈卡威被擦汗。两小时骑下来，我总有几件事可以向迪克森报告——怎么穿过胡克汉树林、让他撒欢跑了一气；回家路上怎么跳了邓克风车旁那道树篱（那道篱实在矮小，我掉了一只马镫，险些栽下来，不过这个就不必提了）。然后我们一致认为老马气色好极了，一天一个样。大家还一致认为，加菲金先生带他打猎必定让他吃了不少苦头，一段轻省日子于他百利而无一害。
 
-直到二月中旬，猎犬群里重新出现他的事一直没被提起。可有一天下午（我刚谦虚地承认，抄克莱山与马尔庄园之间的近道时我们跳过了一道小阶梯栅栏），迪克森停下手里嗤嗤的活计，抬眼望着我，用他最不置可否的声调说：“我看他们礼拜二在芬丘斯特绿地集合。”这句话的分量不容误读。第二天我就骑车去阿什布里奇，买了一双现成的“屠夫靴”。
+直到二月中旬，猎犬群里重新出现他的事一直没被提起。可有一天下午（我刚谦虚地承认，抄克莱山与马尔庄园之间的近道时我们跳过了一道小阶梯栅栏），迪克森停下手里嗤嗤的活计，抬眼望着我，用他最不置可否的声调说：“我看他们礼拜二在芬彻斯特格林集合。”这句话的分量不容误读。第二天我就骑车去阿什布里奇，买了一双现成的“屠夫靴”。
 
 ---
 
@@ -1533,7 +1536,7 @@ Of all the pairs of hunting-boots which I have ever owned, the Ashbridge pair re
 
 ===Chinese===
 
-在我拥有过的所有猎靴里，阿什布里奇这双作为最糟糕的一双，至今历历在目。拿我后来养成的挑剔标准衡量，它们那副模样可谓寒磣。与之不相上下的，是往脚上挣扎的艰难，以及穿在脚上时那份罪。随便哪位长腿的“猛人”都会告诉你，一双漂亮的靴子头几天注定要吃苦头。这是漂亮必须付的代价。（我还听说过一位踝骨骨折的青年，靴子往下脱时疼得几乎晕过去，仍能喘着气说——“别剪开；这是克拉克斯韦尔给我做的最好的一双。”）可是我动身去芬丘斯特绿地那天，这双阿什布里奇靴没挂马刺，一边一只挂在哈卡威身上，又硬又走形，一望而知出自外省。出于只有那位无名靴匠自己晓得的理由，它们死活不肯“吃油上光”。虽说伊芙琳姨母的打杂老头已经把胳膊肘的力气全使上了，它们的脸色仍旧灰暗粘腻。直到我偷偷把它们同别人的靴子一比，我才认清它们的短处（其中顶糟糕的一条，是靴筒不够长）。一只靴子能跟人一样蠢相毕露。
+在我拥有过的所有猎靴里，阿什布里奇这双作为最糟糕的一双，至今历历在目。拿我后来养成的挑剔标准衡量，它们那副模样可谓寒碜。与之不相上下的，是往脚上挣扎的艰难，以及穿在脚上时那份罪。随便哪位长腿的“猛人”都会告诉你，一双漂亮的靴子头几天注定要吃苦头。这是漂亮必须付的代价。（我还听说过一位踝骨骨折的青年，靴子往下脱时疼得几乎晕过去，仍能喘着气说——“别剪开；这是克拉克斯韦尔给我做的最好的一双。”）可是我动身去芬彻斯特格林那天，这双阿什布里奇靴没挂马刺，一边一只挂在哈卡威身上，又硬又走形，一望而知出自外省。出于只有那位无名靴匠自己晓得的理由，它们死活不肯“吃油上光”。虽说伊芙琳姨母的打杂老头已经把胳膊肘的力气全使上了，它们的脸色仍旧灰暗粘腻。直到我偷偷把它们同别人的靴子一比，我才认清它们的短处（其中顶糟糕的一条，是靴筒不够长）。一只靴子能跟人一样蠢相毕露。
 
 ===Original===
 
@@ -1740,7 +1743,7 @@ It seemed as though my diffident arrival on the scene had somehow relieved their
 
 斯蒂芬牵着缰绳；在我记忆留存的那幅图景里，他正低头望着马低垂的头，脸上是他特有的那种敏感而温厚的神情。距我上一回见他已近三年，但在学校里我同他相当熟。此刻望着他，我几乎同自己要骑上校那匹马一样紧张。我料想这是他平生头一场比赛，而且我知道他心里的感受：万一出岔，全是他一个人的错；倘若出丑，他再也没脸见上校。这样的忧惧，他多半已煎熬了好几天。怪不得他拍着杰里那副达观侧脸的手，抖得肉眼可见。随后他抬起头，撞上我同情的目光，脸一下子认出了我，亮了起来。那正是他急需这样一记分神的时刻，他立刻让我觉得，我是个来得正巧的不速之客。
 
-“咦，这不是舍斯顿嘛！”他喊道。“真想不到你会在这儿冒出来！”他朝我龇牙一乐，私下里传达着他的心慌。
+“咦，这不是舍尔斯顿嘛！”他喊道。“真想不到你会在这儿冒出来！”他朝我龇牙一乐，私下里传达着他的心慌。
 
 他后来告诉我，那一刻他但愿两件事之一：要么比赛已经结束，要么发生点什么，叫比赛根本办不成。人们有时忘了：没有这类心情，也就无所谓英雄气概。
 
@@ -1788,7 +1791,7 @@ It was after eight o’clock when I got home and Aunt Evelyn was beginning to wo
 
 称完体重出来的斯蒂芬，一脸如梦如痴的热狂，翻来覆去只念叨一句话：“天哪，老马跳得跟牡鹿一样；”时不时再补一句：他这辈子没骑过这么痛快的一场。他凝望老马，仿佛这辈子不想再看别的东西了，可上校很快把他引去波特酒和三明治那边。走的时候斯蒂芬拉了拉我的胳膊：“来呀，你这个怪老头；你那脸色可一点也不够亮堂。”其实我正在想：同这个万物都像欢乐好运的节日的运动天堂相比，我住的那地方何其一潭死水。
 
-我们享用了上校的酒食，斯蒂芬领我下田去看农夫赛，说那通常是一出很逗的好戏。两人独自溜达着，我把被人错认成他兄弟的事讲了，又问起他家那天的动静。他告诉我，两个兄弟都在国外。老大陆杰克一个月前随团去印度了。小的在海军，正随地中海舰队。
+我们享用了上校的酒食，斯蒂芬领我下田去看农夫赛，说那通常是一出很逗的好戏。两人独自溜达着，我把被人错认成他兄弟的事讲了，又问起他家那天的动静。他告诉我，两个兄弟都在国外。老大杰克一个月前随团去印度了。小的在海军，正随地中海舰队。
 
 “他们俩对狩猎都狂热得很。再开猎的时候，牧师宅没了他们，可要闷得发霉了，”他说。
 
@@ -1848,7 +1851,7 @@ The lower half of Kipward & Son’s shop window was fitted with a fine wire scr
 
 于是我坐上一辆双轮马车去裁缝铺，以显示我的独立——铺子在牛津街那头还有一段路。我不大喜欢出租车，虽然满街如今都是。
 
-基普沃德父子商号橱窗的下半截装着细铁纱，上面画着几位尚未被擑下宝座的欧洲陛下的王冠和鹰徽。尽管有这样一副架子，这铺面此刻倒显得挺亲热，进门时我自觉不那么无足轻重了。一个很可能就是基普沃德先生本人的人迎上前来；他眼里带着公爵管家那种文雅而半带轻蔑的探询，一时间似乎还没拿准我的来历。墙上挂着几颗带角鹿头，整间铺子对运动的了解看上去都比我深得多。他咬字圆润的一声“怎么称呼？”让那管家气派更显豁了；可接着一句“啊，是的，舍斯顿先生，没错；您的外套和马裤都备好了，请您试穿，先生”，加上他把我拂上一段宽敞楼梯的那份殷勤，他又变成一位干过一流差事的老式客栈老板，世上仿佛没有什么他不能替我张罗。在这样一家店里，哪怕问一件马甲的价钱都是有伤体统的。可被引进试衣间时，我还是忍不住暗暗盘算：我这件黑猎装到底要吃掉我几尼。
+基普沃德父子商号橱窗的下半截装着细铁纱，上面画着几位尚未被拉下宝座的欧洲陛下的王冠和鹰徽。尽管有这样一副架子，这铺面此刻倒显得挺亲热，进门时我自觉不那么无足轻重了。一个很可能就是基普沃德先生本人的人迎上前来；他眼里带着公爵管家那种文雅而半带轻蔑的探询，一时间似乎还没拿准我的来历。墙上挂着几颗带角鹿头，整间铺子对运动的了解看上去都比我深得多。他咬字圆润的一声“怎么称呼？”让那管家气派更显豁了；可接着一句“啊，是的，舍尔斯顿先生，没错；您的外套和马裤都备好了，请您试穿，先生”，加上他把我拂上一段宽敞楼梯的那份殷勤，他又变成一位干过一流差事的老式客栈老板，世上仿佛没有什么他不能替我张罗。在这样一家店里，哪怕问一件马甲的价钱都是有伤体统的。可被引进试衣间时，我还是忍不住暗暗盘算：我这件黑猎装到底要吃掉我几尼。
 
 ===Original===
 
@@ -1880,7 +1883,7 @@ During the serenely opening bars of the accompaniment both the bow and the violi
 
 ===Chinese===
 
-等我在女王音乐厅楼厅的座位下收好圆顶帽，我已经为克莱斯勒陷入一种不合运动家身份的亢奋。这名字本身就透着显赫；我知道他是位大提琴家手——不，小提琴家，虽然还不知道他日后将成为世上最负盛名的一位。我也没意识到，自己根本分辨不出好的小提琴手和二流的。我的钦佩能力是自动而无限的，节目单上他的照片更让我觉得他必定是位了不起的人物。听众也影响了我：期待之切，化作一阵压低的嗡嗡议论，又夏然而止，被迎接克莱斯勒登场的那阵掌声风暴席卷一空。
+等我在女王音乐厅楼厅的座位下收好圆顶帽，我已经为克莱斯勒陷入一种不合运动家身份的亢奋。这名字本身就透着显赫；我知道他是位伟大的小提琴家，虽然还不知道他日后将成为世上最负盛名的一位。我也没意识到，自己根本分辨不出好的小提琴手和二流的。我的钦佩能力是自动而无限的，节目单上他的照片更让我觉得他必定是位了不起的人物。听众也影响了我：期待之切，化作一阵压低的嗡嗡议论，又戛然而止，被迎接克莱斯勒登场的那阵掌声风暴席卷一空。
 
 还没奏响音乐会开场那支亨德尔奏鸣曲的第一个音，连我也看得出他是位卓越的小提琴家。他走上台时肩头那一下安静而自信的小摆动里有点什么；他脚跟并拢鞠躬的样子有点什么；伴奏者在钢琴上抚平乐谱时，他挺直而尊严的仪态里有点什么；这“点什么”让我大为倾倒。随后他紧凑而沉着一点头，示意已就绪，高远的目光重新投向听众。
 
@@ -1937,9 +1940,9 @@ I was keen to see what the new Master of the Potford was like. Dixon had heard q
 
 ===Chinese===
 
-不过我指望，我的外表不至于给迪克森丢脸；我身边的座位上躺着最新的斩获：一柄短皮猎鞭，拖着一条极长的鞭梢。鞭梢之长，虽然极其合乎规矩，也着实累赘。这鞭子前一天才到，我曾在草坪上试着甩响它。可我怎么也制造不出猎群仆役们仿佛毫不费力就甩出的那种脆响，我那点绵软的噼啪以一下抽在自己脖子上、火辣辣地疼告终。于是我决意细细观摩，看看他们究竟是怎么弄的。比尔·贾格特那种大人物，一见离群的猎犬就绝不放过甩鞭的机会。我不敢想象自己敢那样，更不敢用那么雷霆的嗓门喊“前——进——”；不过，知道自己想叫天穹回响就能用新鞭办到，毕竟是件美事。这一层道理我还要日久才learn得到：安静而不招摇的骑手，远比聒噪而好管闲事的招猎犬手和他的助手们喜欢。
+不过我指望，我的外表不至于给迪克森丢脸；我身边的座位上躺着最新的斩获：一柄短皮猎鞭，拖着一条极长的鞭梢。鞭梢之长，虽然极其合乎规矩，也着实累赘。这鞭子前一天才到，我曾在草坪上试着甩响它。可我怎么也制造不出猎群仆役们仿佛毫不费力就甩出的那种脆响，我那点绵软的噼啪以一下抽在自己脖子上、火辣辣地疼告终。于是我决意细细观摩，看看他们究竟是怎么弄的。比尔·贾格特那种大人物，一见离群的猎犬就绝不放过甩鞭的机会。我不敢想象自己敢那样，更不敢用那么雷霆的嗓门喊“前——进——”；不过，知道自己想叫天穹回响就能用新鞭办到，毕竟是件美事。这一层道理我还要日久才学得到：安静而不招摇的骑手，远比聒噪而好管闲事的招猎犬手和他的助手们喜欢。
 
-我琢瘧着随波特福德出来的人里有没有我认得的，又懊恼早晨那条白领巾打得实在不像样。打领巾这门功课很难，尤其在我根本不会打的时候。加菲金先生那条妙极了，我巴不得跟他熟到能请教那份效果是怎么做出来的。
+我琢磨着随波特福德出来的人里有没有我认得的，又懊恼早晨那条白领巾打得实在不像样。打领巾这门功课很难，尤其在我根本不会打的时候。加菲金先生那条妙极了，我巴不得跟他熟到能请教那份效果是怎么做出来的。
 
 我急于一睹波特福德这位新主人的尊容。迪克森听来不少他的传闻。他名叫盖伊·沃德，是个中年人，自己亲任猎犬手，事事都往最省里办。他在塔特索斯（Tattersalls）近乎白捡地买些糟透的老驽马，让马夫们一路从伦敦骑下来，省下运马车的钱，第二天就带出来打猎。看来猎群已分裂成拥他倒他的两派，他还能不能再猎这块地盘一个猎季，尚在未定之天。据说他骑术很糟，跳栅栏时总抓着鞍桥。还谣传他有时烂醉。人们抱怨他慢，常常步行搜树丛。可他在农夫中人缘好，而且最近杀狐杀得邪行地多。
 
@@ -1991,7 +1994,7 @@ To my surprise Mr. Gaffikin came up and congratulated me admirably on the way I
 
 “都说这位老先生的鼻子比他哪条狗都灵，”有人议论。
 
-尽管我千方百计躲着贾格特，却发觉自己正紧站在他背后，他正吹嘘上礼拜“在梅尔顿”那美妙的一天。可我此刻自在多了，便把鞭梢轻轻荡来荡去以示从容。后果是灾难性的。鞭梢不知怎么甩到了贾格特那匹栗花母马的臀上；那马神经质而灵巧地一夹尾巴，把我的鞭梢压在了尾巴底下。随即她开始炮起蹶子，我手忙脚乱想抽回鞭梢，却发现自己正在“遛”贾格特和他的马，像钓着一条大鱼。接下来的言语尽可想象，我为自己的蠢态臊得五魂出窍。等我抽出鞭绳、那场风波平息成一连串咕哝的咒骂，我便撤退了。
+尽管我千方百计躲着贾格特，却发觉自己正紧站在他背后，他正吹嘘上礼拜“在梅尔顿”那美妙的一天。可我此刻自在多了，便把鞭梢轻轻荡来荡去以示从容。后果是灾难性的。鞭梢不知怎么甩到了贾格特那匹栗花母马的臀上；那马神经质而灵巧地一夹尾巴，把我的鞭梢压在了尾巴底下。随即她开始尥起蹶子，我手忙脚乱想抽回鞭梢，却发现自己正在“遛”贾格特和他的马，像钓着一条大鱼。接下来的言语尽可想象，我为自己的蠢态臊得五魂出窍。等我抽出鞭绳、那场风波平息成一连串咕哝的咒骂，我便撤退了。
 
 没想到加菲金先生踱过来，为我把“比尔·贾格特的腿好好扯了一回”向我热烈道贺。他说这是他平生所见最干净利落的一手，说什么也不肯错过。他乐得直拍大腿，我便谦虚地领受了“我是故意的”这层含义。这时盖伊·沃德从他的灌木丛考察中钻出来，吹号把猎犬带出树丛。
 
@@ -2070,7 +2073,7 @@ With a knowing air I told him that Mr. Gaffikin had said it was a drag.
 
 我承认他*是*走得有点不对。迪克森一眼看见的东西，我十二英里愣没瞧出来。我的重要感缩了水。我跟着他们俩进散厩。迪克森的马灯立刻照出哈卡威一只前蹄蹄踵上一处交突伤。谁也没提我没瞧见这回事；照我们的说法，伤口齐整，比淤伤强多了。问他今天猎得可好，我答“好极了”，迪克森却似乎不急于听详情，出去备麸粥了。老马急切地啜饮时我默默站在一旁——迪克森满意地评一句：他“不留神能把桶底吸出来”。
 
-我再也按捄不住，冲口发布我的新闻：“他们笔直横穿河谷，跑了大约二十五分钟；五英里一个点，中途不停。照实际跑程算，准有七八英里！”
+我再也按捺不住，冲口发布我的新闻：“他们笔直横穿河谷，跑了大约二十五分钟；五英里一个点，中途不停。照实际跑程算，准有七八英里！”
 
 正弯腰给哈卡威的腿刷干泥的迪克森直起身，打了个呼哨。“你全程都跟住了？”
 
@@ -2154,9 +2157,9 @@ Having read this through twice I allowed my thoughts to dally with the delightfu
 
 ===Chinese===
 
-逢站必停的慢车，把我从容地载进苏塞克斯。我坐在空车厢里，膝上摊着《南方日报》，脑子的运转也同样本地化、同样从容。我买这份朴素的报纸，是为了读灵韦尔猎犬的消息，它们的行踪每天都有报道。果然，前一天的活动有详详细细的报道，"出场人数众多"的名单里有"小科尔伍德先生"的名字，夹在一大串名字中间。虽然狐狸雷纳德一路跑过的那些教区我还一无所知，我还是正正经经读完了它如何"越过唐菲尔德与博法姆之间的公路，向右进入胡克斯沃斯林，又猛地折回，一路穿过田野直到伊克尔斯菲尔德"，等等等等，直到"猎犬在近三小时的林地追猎后把它扑倒"。报道末尾是这样一句："倘若猎犬有资格见血，这一次它们当之无愧，因为它们几乎是逐码把狐狸的路线查出来的。"
+逢站必停的慢车，把我从容地载进萨塞克斯。我坐在空车厢里，膝上摊着《南方日报》，脑子的运转也同样本地化、同样从容。我买这份朴素的报纸，是为了读灵韦尔猎犬的消息，它们的行踪每天都有报道。果然，前一天的活动有详详细细的报道，“出场人数众多”的名单里有“小科尔伍德先生”的名字，夹在一大串名字中间。虽然狐狸雷纳德一路跑过的那些教区我还一无所知，我还是正正经经读完了它如何“越过唐菲尔德与博法姆之间的公路，向右进入胡克斯沃斯林，又猛地折回，一路穿过田野直到伊克尔斯菲尔德”，等等等等，直到“猎犬在近三小时的林地追猎后把它扑倒”。报道末尾是这样一句：“倘若猎犬有资格见血，这一次它们当之无愧，因为它们几乎是逐码把狐狸的路线查出来的。”
 
-通读两遍之后，我便任由思绪流连在一个可爱的前景上：明天，我自己也将成为同类场面的一名参与者。我不时情意绵绵地飘一眼那只鼓鼓的行李袋，里面装着克拉克斯韦尔和基普沃德两家的杰作，为它们我可是跑了好几趟担惊受怕的伦敦。斯蒂芬会不会看中我的靴子呢？我一边想，一边望着窗外——十二月浓云的午后，天色低沉，淹水的草甸泛着单调的反光，林子一片棕色的幽暗。
+通读两遍之后，我便任由思绪流连在一个可爱的前景上：明天，我自己也将成为同类场面的一名参与者。我不时情意绵绵地瞟一眼那只鼓鼓的行李袋，里面装着克拉克斯韦尔和基普沃德两家的杰作，为它们我可是跑了好几趟担惊受怕的伦敦。斯蒂芬会不会看中我的靴子呢？我一边想，一边望着窗外——十二月浓云的午后，天色低沉，淹水的草甸泛着单调的反光，林子一片棕色的幽暗。
 
 ===Original===
 
@@ -2164,7 +2167,7 @@ Whatever he might think of my boots, there was no doubt that he approved of my a
 
 ===Chinese===
 
-不管他对我的靴子作何感想，等这辆咋咋呼呼的小火车最后一次停下、我看见他在月台上等我时，他对我本人的光临是十二万分赞成的。我由他把我的行李袋拖出车站，不多时他已把它塞进那辆黄轮子的旧轻便马车，朝他父亲的心爱猎马甩了个鞭子叫它小跑起来（"跳栏一流，慢得像灵车"），一路对我大讲前一天那场呱呱叫的狩猎，又说他多爱读我写的波特福大奔驰。"你这家伙真有天生的笔墨，你这怪老哥！给《马与猎犬》或者《田野》写稿，你能发大财！"他嚷嚷道。我们一致认为，我总不至于写得比《南方日报》那位更糟，他那套"狐狸随即横穿田野"云云，后来成了我们的保留笑话之一。
+不管他对我的靴子作何感想，等这辆咋咋呼呼的小火车最后一次停下、我看见他在月台上等我时，他对我本人的光临是十二万分赞成的。我由他把我的行李袋拖出车站，不多时他已把它塞进那辆黄轮子的旧轻便马车，朝他父亲的心爱猎马甩了个鞭子叫它小跑起来（“跳栏一流，慢得像灵车”），一路对我大讲前一天那场呱呱叫的狩猎，又说他多爱读我写的波特福德大奔驰。“你这家伙真有天生的笔墨，你这怪老哥！给《马与猎犬》或者《田野》写稿，你能发大财！”他嚷嚷道。我们一致认为，我总不至于写得比《南方日报》那位更糟，他那套“狐狸随即横穿田野”云云，后来成了我们的保留笑话之一。
 
 ===Original===
 
@@ -2174,9 +2177,9 @@ In describing my friendship with Stephen I am faced by a difficulty which usuall
 
 ===Chinese===
 
-描述我和斯蒂芬的交情，我碰上一个老难题：凡是想把关系亲密之人的谈话怪癖搬到纸上的，都会碰上它。我们养成并锤炼了一套专门的行话，几乎全数取自瑟蒂斯小说里的人物；这些书我们差不多能背，它们便为我们提供了一种自家方言，无忧无虑的时刻，我们便用罗姆福德先生、亚默顿少校、摩西·曼钱斯爵士这类角色那套维多利亚中期的语言交谈，而乔罗克斯先生的影响无处不在。我们对瑟蒂斯的痴迷走得太远，逢着合适的场合，几乎把自己认作书中的某几号人物。斯蒂芬给我硬派的一个得意角色，是一位名叫比利·普林格尔的阔少爷——在他出场的那部小说里，此人以巨富著称。于是我那六百镑年金被吹成想象中的一万镑，他百叫不厌，称我为"全英格兰最富有的平民"。我们只管强调我的豪富，从不去记小说里的普林格尔先生其实是个花架子草包，"只算半个上等人"。我不记得自己可曾替斯蒂芬找到一个固定的角色，但这套瑟蒂斯游戏我从一开始便照单全收；把灵韦尔猎群移植进那位观察入微的小说家笔下的世界，也毫不费事——灵韦尔的订户里，一大部分简直可以从他的书页里原样走出来。他们的种种癖性，我以后再按次序交代；此刻我还在去霍德利牧师宅的路上，斯蒂芬正指给我看大路两旁看得见的猎狐景物，我们在这辆旧式车子里摇摇晃晃、其乐酷酷。……
+描述我和斯蒂芬的交情，我碰上一个老难题：凡是想把关系亲密之人的谈话怪癖搬到纸上的，都会碰上它。我们养成并锤炼了一套专门的行话，几乎全数取自瑟蒂斯小说里的人物；这些书我们差不多能背，它们便为我们提供了一种自家方言，无忧无虑的时刻，我们便用罗姆福德先生、亚默顿少校、摩西·曼钱斯爵士这类角色那套维多利亚中期的语言交谈，而乔罗克斯先生的影响无处不在。我们对瑟蒂斯的痴迷走得太远，逢着合适的场合，几乎把自己认作书中的某几号人物。斯蒂芬给我硬派的一个得意角色，是一位名叫比利·普林格尔的阔少爷——在他出场的那部小说里，此人以巨富著称。于是我那六百镑年金被吹成想象中的一万镑，他百叫不厌，称我为“全英格兰最富有的平民”。我们只管强调我的豪富，从不去记小说里的普林格尔先生其实是个花架子草包，“只算半个上等人”。我不记得自己可曾替斯蒂芬找到一个固定的角色，但这套瑟蒂斯游戏我从一开始便照单全收；把灵韦尔猎群移植进那位观察入微的小说家笔下的世界，也毫不费事——灵韦尔的订户里，一大部分简直可以从他的书页里原样走出来。他们的种种癖性，我以后再按次序交代；此刻我还在去霍德利牧师宅的路上，斯蒂芬正指给我看大路两旁看得见的猎狐景物，我们在这辆旧式车子里摇摇晃晃、其乐融融。……
 
-"那是巴塞特林——我们顶顶好的星期三树丛之一，"他说，拿马鞭指了指两英里外一带黑压压的树影，衬在落日昏黄的云带底下。他打量着中间那片隐约起伏的牧场，骑马的眼睛在脑子里把它们跑了一遍，一如他多少次当真跑过那样。
+“那是巴塞特林——我们顶顶好的星期三树丛之一，”他说，拿马鞭指了指两英里外一带黑压压的树影，衬在落日昏黄的云带底下。他打量着中间那片隐约起伏的牧场，骑马的眼睛在脑子里把它们跑了一遍，一如他多少次当真跑过那样。
 
 ===Original===
 
@@ -2192,15 +2195,15 @@ I consoled him with a reminder that he’d spent most of August and September sh
 
 ===Chinese===
 
-"星期一我们就要到那儿了，"他接着说，那张长而严肃的脸一亮，目光回到面前的路上。"对，星期一我们就去那儿遛林子，"他嘿嘿一笑，"只要能翻出一只脖子挺直的老狐，那我可要跟一张五镑票子过不去——不弄死它我就是孬种！"
+“星期一我们就要到那儿了，”他接着说，那张长而严肃的脸一亮，目光回到面前的路上。“对，星期一我们就去那儿遛林子，”他嘿嘿一笑，“只要能翻出一只脖子挺直的老狐，那我可要跟一张五镑票子过不去——不弄死它我就是孬种！”
 
 我说这一带的乡野看着不坏，又问他们常不常往这边跑。斯蒂芬的脸色沉了些，说他们实在没什么缘故往这边跑。
 
-"一直到大路，连一根铁丝都没有，"他嚷道，"可那一边"——（指指左边）"有个二馏子浑蛋，把他家的栅栏全上了铁丝。还不算，他的看守见狐就打，只要敢在树丛里探头。而且乔治老弟你信不信：占有那些树丛的那位歪嘴老混蛋，正是当年撺掇老爸叫我去当注册会计师的那一位！我还能再熬多久，天晓得！七个月了，我在伦敦把心都熬焦了，全为了巴望在那个假仁假义的杀狐老贼的账房里混把椅子坐。"
+“一直到大路，连一根铁丝都没有，”他嚷道，“可那一边”——（指指左边）“有个二馏子浑蛋，把他家的栅栏全上了铁丝。还不算，他的看守见狐就打，只要敢在树丛里探头。而且乔治老弟你信不信：占有那些树丛的那位歪嘴老混蛋，正是当年撺掇老爸叫我去当注册会计师的那一位！我还能再熬多久，天晓得！七个月了，我在伦敦把心都熬焦了，全为了巴望在那个假仁假义的杀狐老贼的账房里混把椅子坐。”
 
-我拿话宽慰他：八月九月他大半日子在苏格兰打猎钓鱼来着。（他父亲每年夏天在斯凯岛租一处宅子。）于是余下的路程，我们便热烈讨论那件大快人心、且并非无望的事——斯蒂芬如何从注册会计师行当里逃出生天。他的主意只有一个："走后门进陆军。"只要能进炮兵，他就别无所求了。他哥哥杰克在炮兵，眼看要从印度调往爱尔兰。而爱尔兰，据说，是猎狐的极乐世界。
+我拿话宽慰他：八月九月他大半日子在苏格兰打猎钓鱼来着。（他父亲每年夏天在斯凯岛租一处宅子。）于是余下的路程，我们便热烈讨论那件大快人心、且并非无望的事——斯蒂芬如何从注册会计师行当里逃出生天。他的主意只有一个：“走后门进陆军。”只要能进炮兵，他就别无所求了。他哥哥杰克在炮兵，眼看要从印度调往爱尔兰。而爱尔兰，据说，是猎狐的极乐世界。
 
-"我真得找赫斯蒙上校好好聊聊。对了，这老宝贝明天请咱们俩吃午饭。"
+“我真得找赫斯蒙上校好好聊聊。对了，这老宝贝明天请咱们俩吃午饭。”
 
 ===Original===
 
@@ -2216,15 +2219,15 @@ There was only one thing against him, said Stephen, and that was that he hadn’
 
 ===Chinese===
 
-这一来引出他对杰里那匹头等好马的长篇赞歌——那是他赢了重量级赛马后上校送给他的。而我的哈卡威，相形之下倒是个叫人操心的话题，我不情愿地招认：它似乎驮不动我的分量。可惜呀，斯蒂芬说，我当初怎么没把小刘易森那匹六岁马买下来。"他二十一岁生日，叔叔送的，掳了一百七十镑。可小刘易森骑不了那马一根毛，尽管它跳栏顶好，模样也百里挑一。上礼拜他们把它送到塔特索尔去，报上说只卖了九十镑。好家伙，落到谁手里谁可捡了大便宜！"
+这一来引出他对杰里那匹头等好马的长篇赞歌——那是他赢了重量级赛马后上校送给他的。而我的哈卡威，相形之下倒是个叫人操心的话题，我不情愿地招认：它似乎驮不动我的分量。可惜呀，斯蒂芬说，我当初怎么没把小刘易森那匹六岁马买下来。“他二十一岁生日，叔叔送的，掳了一百七十镑。可小刘易森骑不了那马一根毛，尽管它跳栏顶好，模样也百里挑一。上礼拜他们把它送到塔特索尔去，报上说只卖了九十镑。好家伙，落到谁手里谁可捡了大便宜！”
 
-这段奇闻吊足了我对马肉的胃口，可我纳闷，倘若我写信告诉佩内特先生我又买了九十镑的货，他作何感想。因为佩内特先生至今只肯让我从六百镑里动四百五十镑。余下的，他说，必须"存起来以防不时之需"。
+这段奇闻吊足了我对好马的兴致，可我纳闷，倘若我写信告诉佩内特先生我又买了九十镑的货，他作何感想。因为佩内特先生至今只肯让我从六百镑里动四百五十镑。余下的，他说，必须“存起来以防不时之需”。
 
 ---
 
-斯蒂芬那番"驻防卡拉、在庞彻斯敦赛马"的神游，被我们抵达牧师宅打断了。夏天我在这里住过不止一回，所以埃布尔——那个铁灰络腮胡的板脸小老头马夫——朝我行了个粗声粗气却并不失友好的礼，赶着我们的车稳稳当当往马厩院去了。这马夫是旧派的马车夫，从没人听见他说过六个字以上的句子。问起哪匹马的好坏，他惯常的回答不是"还成"就是"不大精神"。斯蒂芬这时提醒他（全然多此一举，多半也不是头一回）：星期一有两匹马要出去打猎。埃布尔哼了一声："今儿下午都钉好了掌。"赶着马车绕过灌木丛的拐角不见了。
+斯蒂芬那番“驻防卡拉、在庞彻斯敦赛马”的神游，被我们抵达牧师宅打断了。夏天我在这里住过不止一回，所以埃布尔——那个铁灰络腮胡的板脸小老头马夫——朝我行了个粗声粗气却并不失友好的礼，赶着我们的车稳稳当当往马厩院去了。这马夫是旧派的马车夫，从没人听见他说过六个字以上的句子。问起哪匹马的好坏，他惯常的回答不是“还成”就是“不大精神”。斯蒂芬这时提醒他（全然多此一举，多半也不是头一回）：星期一有两匹马要出去打猎。埃布尔哼了一声：“今儿下午都钉好了掌。”赶着马车绕过灌木丛的拐角不见了。
 
-斯蒂芬说，此人只有一样毛病：修剪马尾完全不得要领，那几条尾巴永远丢人现眼。"我一遍遍叫他用手*拔*，"他说，"他照旧拿剪子铰，结果每回开猎那天，那几条尾巴活像几盆菊花！"
+斯蒂芬说，此人只有一样毛病：修剪马尾完全不得要领，那几条尾巴永远丢人现眼。“我一遍遍叫他用手*拔*，”他说，“他照旧拿剪子铰，结果每回开猎那天，那几条尾巴活像几盆菊花！”
 
 ===Original===
 
@@ -2234,9 +2237,9 @@ The Rev. Harry Colwood, as I remember him, was a composite portrait of Charles K
 
 ===Chinese===
 
-由此可以推想，牧师宅马厩里还有许多够不上斯蒂芬理想的东西。他和几个兄弟一直在设法叫"老爷子"跟上他们心目中默尔顿莫布雷的漂亮标准。还有一桩，是劝他买汽车。可科尔伍德牧师生是苏塞克斯人，他看重本乡本土的土气，胜过子女们那双天真的眼睛望着的、遥远处各猎郡的荣华。我那时认识的牧师宅，有一种未被现代沾染的可爱。
+由此可以推想，牧师宅马厩里还有许多够不上斯蒂芬理想的东西。他和几个兄弟一直在设法叫“老爷子”跟上他们心目中梅尔顿莫布雷的漂亮标准。还有一桩，是劝他买汽车。可科尔伍德牧师生是萨塞克斯人，他看重本乡本土的土气，胜过子女们那双天真的眼睛望着的、遥远处各猎郡的荣华。我那时认识的牧师宅，有一种未被现代沾染的可爱。
 
-我记得的哈里·科尔伍德牧师，是查尔斯·金斯利和马修·阿诺德的合像。这个想象的相似同文学无干——对文学，科尔伍德先生的态度是敬而远之。我把他半同阿诺德挂上钩，多半因为六十年代哪一年他进过拉格比公学的校队。而且我确实听他讲起过阿诺德的诗《拉格比小教堂》。但同金斯利的相近更一眼可辨。同金斯利一样，科尔伍德先生爱骑马、爱打猎、爱钓鱼，并且相信这些运动同他不声不响信奉并身体力行的基督教义并行不悖。只是他未必肯赞同金斯利的基督教社会主义。他的座右铭之一是"娶妻莫图财，娶个有财的"，并且身体力行：四十开外娶了一位明理的苏格兰太太，带着一年一千五百镑的进项，从而三个儿子得以养成了热心的猎狐人、猎物射手和钓鲑人。无论他所信宗教的创始人会怎样痛责这些运动，谁也不能不给他"温和、耐心、公正"这些基督徒的形容词。
+我记得的哈里·科尔伍德牧师，是查尔斯·金斯利和马修·阿诺德的合像。这个想象的相似同文学无干——对文学，科尔伍德先生的态度是敬而远之。我把他半同阿诺德挂上钩，多半因为六十年代哪一年他进过拉格比公学的校队。而且我确实听他讲起过阿诺德的诗《拉格比小教堂》。但同金斯利的相近更一眼可辨。同金斯利一样，科尔伍德先生爱骑马、爱打猎、爱钓鱼，并且相信这些运动同他不声不响信奉并身体力行的基督教义并行不悖。只是他未必肯赞同金斯利的基督教社会主义。他的座右铭之一是“娶妻莫图财，娶个有财的”，并且身体力行：四十开外娶了一位明理的苏格兰太太，带着一年一千五百镑的进项，从而三个儿子得以养成了热心的猎狐人、猎物射手和钓鲑人。无论他所信宗教的创始人会怎样痛责这些运动，谁也不能不给他“温和、耐心、公正”这些基督徒的形容词。
 
 ===Original===
 
@@ -2248,7 +2251,7 @@ When I arrived that afternoon both the Rector and his wife were attending some p
 
 起初我是怕他的，因为他打量我的那一眼又恳切又严厉。他那双眼睛从平直的眉毛底下直直望着世界，嘴角的线条透着严格。可他天性的和善从嗓音里透出来——那嗓音压得低而适度。他的声音里，像有一种求欢的欲望在同一个与生俱来的忧伤角力。这层忧伤的底色，也许随着他对这个世界——并非处处嬉游与运动的世界——的阅历加深而愈发深了；斯蒂芬（他好比他父亲的一个加长、五官更散的版本）继承了同样的音质。科尔伍德先生天生神经质而情感强烈，却时时刻刻把它死死压住。
 
-那天下午我到的时候，牧师夫妇都到村里赴什么教区活动去了。于是斯蒂芬把我带上家庭教室，我们在那儿喝茶，他对我大谈马匹与狩猎，谈了个心满意足。最后他宣布：与其"在间破办公室里挣钱精蹋一辈子，他宁可坐轮椅看一群博美犬追黄鼠狼"。
+那天下午我到的时候，牧师夫妇都到村里赴什么教区活动去了。于是斯蒂芬把我带上家庭教室，我们在那儿喝茶，他对我大谈马匹与狩猎，谈了个心满意足。最后他宣布：与其“在间破办公室里挣钱糟蹋一辈子，他宁可坐轮椅看一群博美犬追黄鼠狼”。
 
 ### II / 二
 ===Original===
@@ -2265,7 +2268,7 @@ My sense of unfamiliarity with what was going on was renewed when Colonel Hesmon
 
 礼拜进行中，我偷偷打量四周会众那一副副谨慎的星期天的脸。我想起外面的世界，两相对照，外面的生活显得古怪而不真实。我觉得我们仿佛都坐在一条船里，正开往下星期去。可我是谁呢？我到底一直在干什么来着？连我自己的名字都忽然像是勉强才属于我的了。好在斯蒂芬就坐在我旁边；他的身份毫无疑义，我心里想，他这张脸多好看：温和、幽默、闪着天然的聪明。我从他望到他父亲——到方才为止他还一直在幕后，因为经文是助理牧师念的（用一种平平的公事公办的嗓音）。可牧师的目光撞上了我的，我心虚地一躲，白日梦就此打断。他那目光，落到教堂后排哪个咳嗽的村童身上，想必也是这样。
 
-赫斯蒙上校那张干瘪的脸和蓬蓬的灰眉毛从锃亮的铜鹰上方升起来宣读第一经时，我对眼前这桩事的不熟悉感又添了一层。这同八个月前那副为越野赛马激动得发狂的上校判若两人——那时他一遍遍嚷："我跟那小子说了，他要是赢了，*我就把那匹马送给他*！"
+赫斯蒙上校那张干瘪的脸和蓬蓬的灰眉毛从锃亮的铜鹰上方升起来宣读第一经时，我对眼前这桩事的不熟悉感又添了一层。这同八个月前那副为越野赛马激动得发狂的上校判若两人——那时他一遍遍嚷：“我跟那小子说了，他要是赢了，*我就把那匹马送给他*！”
 
 ===Original===
 
@@ -2273,7 +2276,7 @@ The Colonel’s voice was on church parade now, and he was every inch a churchwa
 
 ===Chinese===
 
-上校的嗓音如今上了教堂检阅的架势，而且他从头到脚都是一位教堂执事。他读经文，字字清楚、毫不动情，速度极快。因为是《以赛亚书》里长长的一段，用他自己的话说，他跑了个"呱呱叫的疾驰"。可这些话，我想，出在上校嘴里未免不搭："他必竖立大旗，使远方的国民招来，向地极嘛哨；看哪，他们必迅速赶到，无一疲乏，无一绊跌；无一打盹，无一睡觉；腰间束带不曾放松，鞋带也不曾折断；他们的箭快利，弓也上了弦，马蹄算如坚石，车轮好像旋风；他们吼叫像母狮子，咆哮如少壮狮子；他们要吼叫抓食，坦然叨去，无人救回。那日他们要向以色列吼叫，多像海浪砰訇；人若望地，只见黑暗艰难，光明在云中变为昏暗。这是第一篇经文。"这位利落的小个子翻过书页，翻到《彼得书》的一段，摆正金线刺绣的书签，挺直而得体地回到他的座位上。
+上校的嗓音如今上了教堂检阅的架势，而且他从头到脚都是一位教堂执事。他读经文，字字清楚、毫不动情，速度极快。因为是《以赛亚书》里长长的一段，用他自己的话说，他跑了个“呱呱叫的疾驰”。可这些话，我想，出在上校嘴里未免不搭：“他必竖立大旗，使远方的国民招来，向地极发嘶声；看哪，他们必迅速赶到，无一疲乏，无一绊跌；无一打盹，无一睡觉；腰间束带不曾放松，鞋带也不曾折断；他们的箭快利，弓也上了弦，马蹄算如坚石，车轮好像旋风；他们吼叫像母狮子，咆哮如少壮狮子；他们要吼叫抓食，坦然叨去，无人救回。那日他们要向以色列吼叫，多像海浪砰訇；人若望地，只见黑暗艰难，光明在云中变为昏暗。这是第一篇经文。”这位利落的小个子翻过书页，翻到《彼得书》的一段，摆正金线刺绣的书签，挺直而得体地回到他的座位上。
 
 ===Original===
 
@@ -2283,7 +2286,7 @@ The sun was shining when we emerged from the musty smelling interior. The Colone
 
 ===Chinese===
 
-二十分钟后，科尔伍德先生踏着《千古保障歌》的调子登上讲坛。我在唱诗上的贡献不显眼，只偷偷看了眼表，害得正把圣歌唱得有板有眼的斯蒂芬用胳膊肘捣我。布道辛辛苦苦持续了十二分钟。牧师有个紧张的习气：左手不停地把法衣拢起来，仿佛在用指头检验那块亚麻布的质地。奉献金是给一个传教会的，他选的经文是："*有两件衣裳的，就分给那没有的；有食物的，也当这样行。*"奉献的结果由上校用一只木盘奉给他；上校饭后吃午饭时说，"他不想多嘴，可就算心肠再好，他也宁愿把那半镑金币送给离自家近些的人"——斯蒂芬早抢先把那个太明显的玩笑开过了："不管牧师布道里怎么讲'分给'，我要是添了新猎装，旧的那件就他妈留着雨天穿！"
+二十分钟后，科尔伍德先生踏着《千古保障歌》的调子登上讲坛。我在唱诗上的贡献不显眼，只偷偷看了眼表，害得正把圣歌唱得有板有眼的斯蒂芬用胳膊肘捣我。布道辛辛苦苦持续了十二分钟。牧师有个紧张的习气：左手不停地把法衣拢起来，仿佛在用指头检验那块亚麻布的质地。奉献金是给一个传教会的，他选的经文是：“*有两件衣裳的，就分给那没有的；有食物的，也当这样行。*”奉献的结果由上校用一只木盘奉给他；上校饭后吃午饭时说，“他不想多嘴，可就算心肠再好，他也宁愿把那半镑金币送给离自家近些的人”——斯蒂芬早抢先把那个太明显的玩笑开过了：“不管牧师布道里怎么讲‘分给’，我要是添了新猎装，旧的那件就他妈留着雨天穿！”
 
 我们从霉味的堂里出来，太阳正照。上校拿着卷得漂漂亮亮的伞、刷得一尘不染的圆顶礼帽，一双眨个不停的眼睛，周到而和蔼地向科尔伍德太太致敬；随后他把斯蒂芬和我引走，午饭前去参观他的马厩。不到五分钟就到了，上校一路谈兴大发，就算我有胆插嘴，也休想插进一个字。
 
@@ -2295,9 +2298,9 @@ The Colonel had been a widower for many years, and like most lonely living peopl
 
 ===Chinese===
 
-上校做了多年鬲夫，同大多数独居的人一样，很容易话多。他这个家什的每一样，都按精细的规矩摆布和操持；他对马厩尤为得意，里面有半打猎马，各自站在通风宽敞的散放厩里，享尽上校的心思所能张罗的种种奢侈：每匹马的名字都写在一块小牌上，悬在料槽上方。雅致的绿色马厩水桶（白漆着上校名号的缩写，一长串）沿墙一字排开，间隔匀称；鞍具室里挂满衔铁和笼头，够开一家马具铺。用斯蒂芬事后对我说的："一座地道的衔铁博物馆。"因为上校属于那种手艺平平、永远在给马换新衔铁的爱折腾的骑手。
+上校做了多年鳏夫，同大多数独居的人一样，很容易话多。他这个家什的每一样，都按精细的规矩摆布和操持；他对马厩尤为得意，里面有半打猎马，各自站在通风宽敞的散放厩里，享尽上校的心思所能张罗的种种奢侈：每匹马的名字都写在一块小牌上，悬在料槽上方。雅致的绿色马厩水桶（白漆着上校名号的缩写，一长串）沿墙一字排开，间隔匀称；鞍具室里挂满衔铁和笼头，够开一家马具铺。用斯蒂芬事后对我说的：“一座地道的衔铁博物馆。”因为上校属于那种手艺平平、永远在给马换新衔铁的爱折腾的骑手。
 
-"我还没找到这匹母马嘴上的钥匙，"他会这么说，那匹恼火的马甩着头，把白沫子溅了周围人一身。打猎回来，他会对他那位心腹老马夫长说："我看这母马衔口还是轻了点，邓布雷尔。"于是再骑它之前，鞍具室里的衔铁得让他们辩论掉一半。
+“我还没找到这匹母马嘴上的钥匙，”他会这么说，那匹恼火的马甩着头，把白沫子溅了周围人一身。打猎回来，他会对他那位心腹老马夫长说：“我看这母马衔口还是轻了点，邓布雷尔。”于是再骑它之前，鞍具室里的衔铁得让他们辩论掉一半。
 
 ===Original===
 
@@ -2305,7 +2308,7 @@ The Colonel had been a widower for many years, and like most lonely living peopl
 
 ===Chinese===
 
-"星期天早上的马厩"既是他心爱的仪式之一，上校此刻便领我们一间散放厩一间看过去，对每一匹房客都深情评点一番，听众里有一个生人，更叫他来了劲。看样子，每一匹都是一部独特马匹品质的百科全书，我怀着不掺假的钦敬望着它们，斯蒂芬从旁帮腔："从没见这匹老栗子毛这么精神过，上校，"或者"活脱脱一幅画"，而邓布雷尔始终恭恭敬敬侍立在侧，分享着对各位受托之马的颂词。当然，上校对每一匹都有一套保留节目，包括它如何赢了某场越野赛，或者（更常见的）为何没赢。我们看的最后一匹是匹血统高大的棕色马，站相"膝部前拱"得厉害。上校骑了它十二个猎季，对它也有一套等长的絮叨，开头是："我记得萨姆·海姆斯跟我说——（它是我从莱斯特的老海姆斯手里买的，你知道）——这马是我马厩里见过的最天生的跳栏好手。他说得对，十二年老马只把我摔过一回狠的，那还不怪它，它落在一截柳树桩上；就在克劳特林子外头那道粗栅栏那儿——地方也刁——史蒂夫你记得吧，前儿我还指给你看过的"；这一套斯蒂芬恐怕听过五十遍，那处"刁地方"也额外看过半打了。直到听见午饭锣远远地嗡嗡响，上校才恋恋不舍地从棕色马的散放厩脱身。
+“星期天早上的马厩”既是他心爱的仪式之一，上校此刻便领我们一间散放厩一间看过去，对每一匹房客都深情评点一番，听众里有一个生人，更叫他来了劲。看样子，每一匹都是一部独特马匹品质的百科全书，我怀着不掺假的钦敬望着它们，斯蒂芬从旁帮腔：“从没见这匹老栗子毛这么精神过，上校，”或者“活脱脱一幅画”，而邓布雷尔始终恭恭敬敬侍立在侧，分享着对各位受托之马的颂词。当然，上校对每一匹都有一套保留节目，包括它如何赢了某场越野赛，或者（更常见的）为何没赢。我们看的最后一匹是匹血统高大的棕色马，站相“膝部前拱”得厉害。上校骑了它十二个猎季，对它也有一套等长的絮叨，开头是：“我记得萨姆·海姆斯跟我说——（它是我从莱斯特的老海姆斯手里买的，你知道）——这马是我马厩里见过的最天生的跳栏好手。他说得对，十二年老马只把我摔过一回狠的，那还不怪它，它落在一截柳树桩上；就在克劳特林子外头那道粗栅栏那儿——地方也刁——史蒂夫你记得吧，前儿我还指给你看过的”；这一套斯蒂芬恐怕听过五十遍，那处“刁地方”也额外看过半打了。直到听见午饭锣远远地嗡嗡响，上校才恋恋不舍地从棕色马的散放厩脱身。
 
 ===Original===
 
@@ -2315,9 +2318,9 @@ It did not strike me at the time that there was something dumbly pathetic about 
 
 ===Chinese===
 
-进屋的路上，我们穿过他唤作"清理间"的地方——一条带天窗的宽走廊。沿墙立着一长列惊人的猎靴。这阵仗多得叫我动了数一数的念头：二十七双。一双好长靴，若勤加保养修补，能穿上好多年；三年添一双新靴，对一个起手就有两三双的人来说，也算得上阔绰了。可上校这人，凡事非"规律"二字不可。每年秋天，他都怀着莫大的庄严，去拜访牛津街上一位鼎鼎大名的靴匠；于是每一双无可挑剔的小靴子，都标志着又一场开幕猎会的到来。而且它们被保养得无可挑剔，上校一星期打猎又难得超过三天，于是便积攒了下来。我们从它们面前走过，活像罗伯茨勋爵检阅本地义勇军；拿他同那位英勇的陆军元帅相比，上校还会受宠若惊呢。
+进屋的路上，我们穿过他唤作“清理间”的地方——一条带天窗的宽走廊。沿墙立着一长列惊人的猎靴。这阵仗多得叫我动了数一数的念头：二十七双。一双好长靴，若勤加保养修补，能穿上好多年；三年添一双新靴，对一个起手就有两三双的人来说，也算得上阔绰了。可上校这人，凡事非“规律”二字不可。每年秋天，他都怀着莫大的庄严，去拜访牛津街上一位鼎鼎大名的靴匠；于是每一双无可挑剔的小靴子，都标志着又一场开幕猎会的到来。而且它们被保养得无可挑剔，上校一星期打猎又难得超过三天，于是便积攒了下来。我们从它们面前走过，活像罗伯茨勋爵检阅本地义勇军；拿他同那位英勇的陆军元帅相比，上校还会受宠若惊呢。
 
-当时我并不觉得，这些按年份排开、顶着红木色、坚果棕和鲑鱼红翻口的靴子，有什么哑然的可怜处。可如今我明白了，它们象征着上校生涯里多少机械而贫瘠的东西。他二十年前退了伍，如今六十六岁，倒还硬朗齐整。那二十年里的每一年，都同他的头脑一样千篇一律。他给自己定型的那些观念，一半是团里的，一半是运动场的。作为军人，他浸透了巴拉克拉瓦精神；人们也完全想得出他站在一条下沉的运兵船上喊"妇女儿童先上"的样子（是不是九十年代初沉没的"沃伦·黑斯廷斯号"？）。可布尔战争来得太迟，误了他七年，要害在于：他从没上过一天阵。而且不知怎么，同他处熟了以后，人们竟*不大*能想象他参加轻骑兵冲锋的模样：这也许因为，尽管他言谈里一派骠悍的轻骑兵腔，他服役的却是一个步兵团，还算不上一流的。（他的阔绰，始于"娶了个有财的"那天。）
+当时我并不觉得，这些按年份排开、顶着红木色、坚果棕和鲑鱼红翻口的靴子，有什么哑然的可怜处。可如今我明白了，它们象征着上校生涯里多少机械而贫瘠的东西。他二十年前退了伍，如今六十六岁，倒还硬朗齐整。那二十年里的每一年，都同他的头脑一样千篇一律。他给自己定型的那些观念，一半是团里的，一半是运动场的。作为军人，他浸透了巴拉克拉瓦精神；人们也完全想得出他站在一条下沉的运兵船上喊“妇女儿童先上”的样子（是不是九十年代初沉没的“沃伦·黑斯廷斯号”？）。可布尔战争来得太迟，误了他七年，要害在于：他从没上过一天阵。而且不知怎么，同他处熟了以后，人们竟*不大*能想象他参加轻骑兵冲锋的模样：这也许因为，尽管他言谈里一派骠悍的轻骑兵腔，他服役的却是一个步兵团，还算不上一流的。（他的阔绰，始于“娶了个有财的”那天。）
 
 ===Original===
 
@@ -2329,11 +2332,11 @@ On this special Sunday, however, I could still estimate the Colonel’s importan
 
 ===Chinese===
 
-作为运动家，他师法的是我所谓的怀斯-梅尔维尔标准。他的谈吐做派，应和着维多利亚中期运动小说和略早一点彩色版画里的情怀与嬉闹。然而，人们既想象不出他会去参加月光障碍赛，也想象不出他会在一场"不成功便成仁"的冲锋里被子弹打穿胸前口袋里的《圣经》。同许多尚武的心肠一样，他永远够不到自己矄准的理想。他言必称"布鲁克斯比"——一位笔头飞快的记者，在上校的全盛年月里常给《田野》写稿。那样的活泛文集他有几种，孤寂的夜晚读了又读，读得各猎郡每一片金雀花丛和林地他都叫得出名字。
+作为运动家，他师法的是我所谓的怀斯-梅尔维尔标准。他的谈吐做派，应和着维多利亚中期运动小说和略早一点彩色版画里的情怀与嬉闹。然而，人们既想象不出他会去参加月光障碍赛，也想象不出他会在一场“不成功便成仁”的冲锋里被子弹打穿胸前口袋里的《圣经》。同许多尚武的心肠一样，他永远够不到自己瞄准的理想。他言必称“布鲁克斯比”——一位骑术凶悍的记者，在上校的全盛年月里常给《田野》写稿。那样的活泛文集他有几种，孤寂的夜晚读了又读，读得各猎郡每一片金雀花丛和林地他都叫得出名字。
 
-可正如斯蒂芬可能说的（假如他肯稍稍松开他对教父那份可嘉的忠心）："老上校张口莱斯特郡闭口莱斯特郡，可我估摸他从落地起，统共在那儿待不满六天！"上校请人去"俱乐部"吃饭时（"阿斯科特赛马周，你准能在城里找到我，亲爱的孩子"），那"俱乐部"（他有两个）也够不上他自定的标准：那并不是登峰造极的老古董会"海陆军俱乐部"，只好硬着头皮充一充（"顶好的俱乐部！好多可人的小伙子！"）"青年俱乐部"罢了。
+可正如斯蒂芬可能说的（假如他肯稍稍松开他对教父那份可嘉的忠心）：“老上校张口莱斯特郡闭口莱斯特郡，可我估摸他从落地起，统共在那儿待不满六天！”上校请人去“俱乐部”吃饭时（“阿斯科特赛马周，你准能在城里找到我，亲爱的孩子”），那“俱乐部”（他有两个）也够不上他自定的标准：那并不是登峰造极的老古董会“海陆军俱乐部”，只好硬着头皮充一充（“顶好的俱乐部！好多可人的小伙子！”）“青年俱乐部”罢了。
 
-不过在那个特殊的星期天，我掂量上校的分量，还相当于二十七双长靴。说实话，我当他是位了不得的大人物；听说他当年做英武的年轻少尉时赢过全国大赛，我也不会吃惊。午饭（烤牛肉加苹果馅饼）桌上，他是最殷勤的主人；等到波特酒巡过（"我看这酒你们会觉得清淡合口。我是从俱乐部进的"），他心爱的轶事已放送了大半。酒瓶巡到中途，斯蒂芬向他诉起苦来：学做注册会计师多么受罪。这诉苦大受欢迎；等他说到："上校，我一直在想，能不能走特别后备役进炮兵？"这主意当即被评为妙极。
+不过在那个特殊的星期天，我掂量上校的分量，还相当于二十七双长靴。说实话，我当他是位了不得的大人物；听说他当年做英武的年轻少尉时赢过全国大赛，我也不会吃惊。午饭（烤牛肉加苹果馅饼）桌上，他是最殷勤的主人；等到波特酒巡过（“我看这酒你们会觉得清淡合口。我是从俱乐部进的”），他心爱的轶事已放送了大半。酒瓶巡到中途，斯蒂芬向他诉起苦来：学做注册会计师多么受罪。这诉苦大受欢迎；等他说到：“上校，我一直在想，能不能走特别后备役进炮兵？”这主意当即被评为妙极。
 
 ===Original===
 
@@ -2343,9 +2346,9 @@ Warmed up by the thought of Stephen getting a commission, he asked me whether I 
 
 ===Chinese===
 
-上校满面生光："我告诉你怎么办，孩子，我马上写信给陆军部的一位老朋友。出色的军官——从前在二十三团。马背上也是个顶用的人。"
+上校满面生光：“我告诉你怎么办，孩子，我马上写信给陆军部的一位老朋友。出色的军官——从前在二十三团。马背上也是个顶用的人。”
 
-被斯蒂芬要谋军职的念头烧得暖烘烘，他转而问我参加义勇骑兵没有。我不大情愿地承认没有，又补一句：正在考虑；这是实话，而且这念头一直叫我惶恐得说不出。离席时，上校引我看墙上装饰的几幅油画，画的都是他已往和眼下的猎马——据他说，没有一匹"懂得失蹄是怎么回事"。他给我们看的种种纪念品和纪念物里，还有一只大绿鹦鹉，"二十五年前从一个水手手里买的"。他教会了那鸟喊"撕了它吃掉它"，还会别的打猎的动静。最后，他带着几分大领主的威严，在前门台阶上朝我们挥了挥手，闪身进屋去了——多半是给陆军部的老朋友写信去了。
+被斯蒂芬要谋军职的念头烧得暖烘烘，他转而问我参加义勇骑兵没有。我不大情愿地承认没有，又补一句：正在考虑；这是实话，而且这念头一直叫我惶恐得说不出。离席时，上校引我看墙上装饰的几幅油画，画的都是他已往和眼下的猎马——据他说，没有一匹“懂得失蹄是怎么回事”。他给我们看的种种纪念品和纪念物里，还有一只大绿鹦鹉，“二十五年前从一个水手手里买的”。他教会了那鸟喊“撕了它吃掉它”，还会别的打猎的动静。最后，他带着几分大领主的威严，在前门台阶上朝我们挥了挥手，闪身进屋去了——多半是给陆军部的老朋友写信去了。
 
 ### III / 三
 ===Original===
@@ -2358,11 +2361,11 @@ After breakfast he told me that I’d no more idea of tying a stock than an iron
 
 ===Chinese===
 
-第二天早上九点，我冻僵的手指正照例笨手笨脚地学打白色领巾；没人教过我打法，屡试屡败也就不奇怪了，虽然我自然巴望着头一回出席灵韦尔猎群的集合，别给牧师宅丢脸。早饭铃之外，又添了斯蒂芬催我快点的吆喝，什么"向前赶喽"以及诸如此类猎仆的声响，愈发叫我感到今天非同小可。我还在对仪容做最后修饰，听见他朝草坪上乱窜的两只苏格兰梗大喊（他自己在外面，正查看天气那桩大事）。
+第二天早上九点，我冻僵的手指正照例笨手笨脚地学打白色领巾；没人教过我打法，屡试屡败也就不奇怪了，虽然我自然巴望着头一回出席灵韦尔猎群的集合，别给牧师宅丢脸。早饭铃之外，又添了斯蒂芬催我快点的吆喝，什么“向前赶喽”以及诸如此类猎仆的声响，愈发叫我感到今天非同小可。我还在对仪容做最后修饰，听见他朝草坪上乱窜的两只苏格兰梗大喊（他自己在外面，正查看天气那桩大事）。
 
 穿戴停当、心里有点发毛，我咚咚咚下了楼，循着餐厅里低低的谈话嗡嗡声走去。我打算摆出打猎早晨相称的、稍微闹哄哄的架势推门进去。愣了一瞬，我倒退回过道——眼前全家正跪着，高矮不一的脊背一齐朝着我：我正好在主祷文中间进了门。我在草坪上迂回遛了一圈，再蹑手蹑脚进屋；斯蒂芬咧嘴一笑，递给我一盘麦片粥，我这回失仪，谁也没有再提。
 
-早饭后他说，我打领巾的本事，同五金铺老板不相上下；他替我重新打过，端详片刻，满意地宣布：我现在"可以出去跟天底下所有又砍又刺的军官老爷们一较高下了"。
+早饭后他说，我打领巾的本事，同五金铺老板不相上下；他替我重新打过，端详片刻，满意地宣布：我现在“可以出去跟天底下所有又砍又刺的军官老爷们一较高下了”。
 
 ===Original===
 
@@ -2374,7 +2377,7 @@ As I gathered up the thin and unflexible reins I felt that he was conferring a p
 
 十点一刻，牧师赶着轻便马车送我去集合地——马夫骑着马同斯蒂芬先走了，斯蒂芬骑着杰里，稳稳当当颠着。牧师的大衣领是羔羊皮的，人不大开口，去集合地的五英里，我们没说上几句话。可是在我孤身闯荡之后，能有两位友好的提调护送，是桩安慰；斯蒂芬还打包票，说我这匹雇来的马认得全乡每一道栅栏，从没听说过它回头。我唯一疑心的是：它的骑手配不配得上它。我们到得不迟不早，沃特曼先生——一个顶大的块头，开着顶大的车马行，夏天还驾一辆长途公共马车——对我那匹雇马的品质赞不绝口，一边张罗我在马鞍上坐稳；那鞍子坐着又硬又滑。
 
-我收拢那两条又细又不听使唤的缰绳，只觉得他容我骑这匹马，是赏了我一个天大的面子——三十五先令的价钱，实在算不得像样的报偿。我的坐骑是匹精瘦、毛色说不清的牲口，沉稳而不易激动。头一分钟就看得出来：这一行的门道，它比我懂的多得多。它是那种叫作"安全载客"或"保险锁"的马；这一条，足够抵偿它一身干巴巴、没人梳洗的外表了。骑上它一个钟头，我比当年跟邓伯勒猎群出猎的任何时候都自在。
+我收拢那两条又细又不听使唤的缰绳，只觉得他容我骑这匹马，是赏了我一个天大的面子——三十五先令的价钱，实在算不得像样的报偿。我的坐骑是匹精瘦、毛色说不清的牲口，沉稳而不易激动。头一分钟就看得出来：这一行的门道，它比我懂的多得多。它是那种叫作“安全载客”或“保险锁”的马；这一条，足够抵偿它一身干巴巴、没人梳洗的外表了。骑上它一个钟头，我比当年跟邓伯勒猎群出猎的任何时候都自在。
 
 ===Original===
 
@@ -2384,9 +2387,9 @@ In the meantime I had got no more than a rough idea of the seventy or eighty tac
 
 ===Chinese===
 
-集合地在"五铃"酒店，巴塞特林边上的一家路边客栈——那片林子是灵韦尔乡野这一带保狐的大本营。在巴塞特找狐，从来不成问题。那林子差不多一英里见方，林间道修得好，出入方便，只是想把狐狸从里头弄出去不大容易。正如我们进林时斯蒂芬说的，这地方也是个容易被人甩下的地方，除非把眼和耳朵都支起来。一想到能跟着猎犬稳稳当当出林，把四分之三的人马惊在林子另一头的空地方瞎聊，他那张脸就发亮。那是个灰蒙蒙的早晨，空气里一点硬人的寒意，叫他满怀指望："猎犬一到开阔地保管叫着飞跑"；而我，平生头一回，一想到要坐稳了逼着我的马朝每一道拦路的障碍硬闯，竟感到一阵锐利的快意。
+集合地在“五铃”酒店，巴塞特林边上的一家路边客栈——那片林子是灵韦尔乡野这一带保狐的大本营。在巴塞特找狐，从来不成问题。那林子差不多一英里见方，林间道修得好，出入方便，只是想把狐狸从里头弄出去不大容易。正如我们进林时斯蒂芬说的，这地方也是个容易被人甩下的地方，除非把眼和耳朵都支起来。一想到能跟着猎犬稳稳当当出林，把四分之三的人马甩在林子另一头的空地方瞎聊，他那张脸就发亮。那是个灰蒙蒙的早晨，空气里一点硬人的寒意，叫他满怀指望：“猎犬一到开阔地保管叫着飞跑”；而我，平生头一回，一想到要坐稳了逼着我的马朝每一道拦路的障碍硬闯，竟感到一阵锐利的快意。
 
-这时候，那七八十个或沉默或聒噪的骑马人，正沿着主林道缓缓前行，猎人的吆喝声在前面不远的橡树和灌木间隐约可闻——对这些人，我也只得了个粗略的印象。我早已看见几个庄稼汉猎手，戴蓝丝绒帽，穿乡下裁的长下摆黑大衣。穿猩红猎装的赫斯蒙上校，用戴棕手套的两根手指头同我握了握，一副衣着讲究、心不在焉的大人物那种轻飘飘的潇洒派头。他骑着他那匹蹦蹦跳跳的小灰矮马，这一路骑得似乎相当够哚。看那矮马一阵阵的火暴劲，想必上校还没找着它嘴上的钥匙。
+这时候，那七八十个或沉默或聒噪的骑马人，正沿着主林道缓缓前行，猎人的吆喝声在前面不远的橡树和灌木间隐约可闻——对这些人，我也只得了个粗略的印象。我早已看见几个庄稼汉猎手，戴蓝丝绒帽，穿乡下裁的长下摆黑大衣。穿猩红猎装的赫斯蒙上校，用戴棕手套的两根手指头同我握了握，一副衣着讲究、心不在焉的大人物那种轻飘飘的潇洒派头。他骑着他那匹蹦蹦跳跳的小灰矮马，这一路骑得似乎相当够呛。看那矮马一阵阵的火暴劲，想必上校还没找着它嘴上的钥匙。
 
 ===Original===
 
@@ -2400,9 +2403,9 @@ Chief among these was Nigel Croplady. When I first observed him he was sitting s
 
 林子顶头的一片空场，是众小径的汇合点，那些小径都是那条主河道——中林道——的支流。在这处要津，队伍里几位头面人物勒住了马；猎犬还没找到狐，我便有余裕对我脑海里的灵韦尔群像观察几位日后越来越熟的人物。其中有猎群主人：此公无可多说，只知是个富人，辞职的传闻早已四起。他唯一的资格就是钱，又倒了霉（或是走了眼），雇了个不行的猎人。不必说，订户们的批评和挑刺——这些人既无他的财，也无他的识，更无他的担当——把主人的烦恼又添了三分。这许多，我在牧师宅已有耳闻；在那里，大家也公道地承认，他把这份无人领情的差事尽力办得漂亮。那天早上他坐在一匹过分漂亮、血统极好的马上，看上去阴郁而心不在焉，仿佛疑心背过身后，队伍里大多数人都要笑话他。他的烦恼之一，是从没学会怎样把号子吹像样，那不成腔的嘟嘟声，正好给爱拿他取笑的人一个充分的口实。
 
-取笑的头一名是奈杰尔·克罗普莱迪。我初见他时，他侧坐在他那匹紧凑的短尾棕马上；一顶亮顶大礼帽斜扣到鼻子上。他那张刮得干干净净、目中无人的脸，正全神贯注对自己那条左腿作着松着嘴唇的检阅；靴口是娇嫩的贝壳粉，那条擦得雪白的鹿皮马裤，也确实当得起他自我陶醉的端详。
+取笑的头一名是奈杰尔·克罗普拉迪。我初见他时，他侧坐在他那匹紧凑的短尾棕马上；一顶亮顶大礼帽斜扣到鼻子上。他那张刮得干干净净、目中无人的脸，正全神贯注对自己那条左腿作着松着嘴唇的检阅；靴口是娇嫩的贝壳粉，那条擦得雪白的鹿皮马裤，也确实当得起他自我陶醉的端详。
 
-"那家伙整天念叨什么抢跑，"斯蒂芬低声说，"可猎犬一跑起来，他就是全苏塞克斯最胆小的绕道鬼。"这话当天晚些时候我便得了验证：我看见他对一道堤上的小栅栏犹豫不决，喊一声"小心铁丝"把马横了过来，急急忙忙找门去了，倒让一个猛冲的庄稼汉顺势一跃而过——所谓铁丝，不过是克罗普莱迪那颗过分谨慎的头脑的即兴虚构。
+“那家伙整天念叨什么抢跑，”斯蒂芬低声说，“可猎犬一跑起来，他就是全萨塞克斯最胆小的绕道鬼。”这话当天晚些时候我便得了验证：我看见他对一道堤上的小栅栏犹豫不决，喊一声“小心铁丝”把马横了过来，急急忙忙找门去了，倒让一个猛冲的庄稼汉顺势一跃而过——所谓铁丝，不过是克罗普拉迪那颗过分谨慎的头脑的即兴虚构。
 
 ===Original===
 
@@ -2422,13 +2425,13 @@ Just as these negotiations concluded, a chorus of excited hallooings on the outs
 
 我打量的这一伙人里，还有两位不动声色的老先生（据斯蒂芬说，都是五十镑的订户、有势力的林地主），和几位饱经风霜的太太，个个都不像怕多沾点泥水的样子。
 
-科尔伍德牧师（骑一匹独眼劣马，是他当兵的儿子在军用后备马拍卖会上十七镑淘来的）这时也加入了这一伙。他在鞍上坐得前倾，带着一副随时提防两腿交叉、把他从头顶上抛出去的人的拘谨相。他旁边，一匹滚圆的白驮重马上，是个瘦削的中年人，穿一件褪色的粉上衣，逢人便洒下热闹的呼喊。"早啊，主人。早啊，莫法特太太。早啊，奈杰尔。"他那满面春风的招呼，像拜年一样把全世界都囊括了进去。还有"哈啰，斯蒂芬老伙计"，他朝我们这边猛一转身，喊得他那牲口滚圆的后臀撞在牧师那匹马的瞎眼一侧，差点把它撞翻。这场相撞的高潮，是他一把攥住我的手热切地摇，嘴里说："哎呀，杰克小子，我还当你还在印度呢！"我惊愕地瞪着他，他的兴高采烈变成了困惑和抱歉。
+科尔伍德牧师（骑一匹独眼劣马，是他当兵的儿子在军用后备马拍卖会上十七镑淘来的）这时也加入了这一伙。他在鞍上坐得前倾，带着一副随时提防两腿交叉、把他从头顶上抛出去的人的拘谨相。他旁边，一匹滚圆的白驮重马上，是个瘦削的中年人，穿一件褪色的粉上衣，逢人便洒下热闹的呼喊。“早啊，主人。早啊，莫法特太太。早啊，奈杰尔。”他那满面春风的招呼，像拜年一样把全世界都囊括了进去。还有“哈啰，斯蒂芬老伙计”，他朝我们这边猛一转身，喊得他那牲口滚圆的后臀撞在牧师那匹马的瞎眼一侧，差点把它撞翻。这场相撞的高潮，是他一把攥住我的手热切地摇，嘴里说：“哎呀，杰克小子，我还当你还在印度呢！”我惊愕地瞪着他，他的兴高采烈变成了困惑和抱歉。
 
-"真是杰克吗？"他问，随即呵呵大笑，"不对，到底是另一个愣小子。可你是斯蒂芬他哥的活脱脱一个模子——随你怎么说！"
+“真是杰克吗？”他问，随即呵呵大笑，“不对，到底是另一个愣小子。可你是斯蒂芬他哥的活脱脱一个模子——随你怎么说！”
 
-就这样，我认识了猎群中最得人心的人物之一。亚瑟·布兰德威克是个医生，几年前歇了乡间的小诊所。"永远快活明亮"是他的座右铭，如今他把单身汉的全部精力献给两桩事业：追狐狸，和把全人类改造成乐天派。
+就这样，我认识了猎群中最得人心的人物之一。亚瑟·布兰德威克是个医生，几年前歇了乡间的小诊所。“永远快活明亮”是他的座右铭，如今他把单身汉的全部精力献给两桩事业：追狐狸，和把全人类改造成乐天派。
 
-一位紫红脸膛的严肃人物，一直在拿眼打量我，仿佛对我的身份也存着疑，这时走上前来向我要一镑金币。这是麦科什先生，猎群的司库；这是我头一回以生客身份"被募捐"。我掏出那枚金币，可斯蒂芬说明我是牧师宅的客人之后，他客客气气退了回来。
+一位紫红脸膛的严肃人物，一直在拿眼打量我，仿佛对我的身份也存着疑，这时走上前来向我要一镑金币。这是麦科什先生，猎群的司库；这是我头一回以生客身份“被募捐”。我掏出那枚金币，可斯蒂芬说明我是牧师宅的客人之后，他客客气气退了回来。
 
 这笔交涉刚完，林子边上一阵兴奋的呐喊，宣布有人步行看见狐狸了。
 
@@ -2448,17 +2451,17 @@ Young Lewison (I remembered what Stephen had said about him and the expensive hu
 
 ===Chinese===
 
-"又是那帮该死的步行的！我赌十镑，他们把它顶回去了！"克罗普莱迪冷笑。他对下等阶级的蔑视，只有他对头衔的痴迷堪与匹敌。（他家是唐菲尔德的老牌律师，可奈杰尔派头太大，不大肯在他父亲的事务所做事，只拿他那拖长的腔调和花花公子做派去惹恼客户——客户里好些是庄稼人。）
+“又是那帮该死的步行的！我赌十镑，他们把它顶回去了！”克罗普拉迪冷笑。他对下等阶级的蔑视，只有他对头衔的痴迷堪与匹敌。（他家是唐菲尔德的老牌律师，可奈杰尔派头太大，不大肯在他父亲的事务所做事，只拿他那拖长的腔调和花花公子做派去惹恼客户——客户里好些是庄稼人。）
 
-"来吧，雪球！"布兰德威克喊，把他那匹肥胖的白骏马颠成小跑，顺着主林道去了，一手拿鞭把帽子往头上砸实，泥点子溅向四面八方。
+“来吧，雪球！”布兰德威克喊，把他那匹肥胖的白骏马颠成小跑，顺着主林道去了，一手拿鞭把帽子往头上砸实，泥点子溅向四面八方。
 
-"这傻头傻脑的老家伙！疯得像帽匠，心肠却好得没挑，"斯蒂芬说，望着他拖着飘在马宽臀上的下摆，在坑洼间一起一伏。他随即不慌不忙地沿一条小林道出发，我和我的雇马跟在后面。
+“这傻头傻脑的老家伙！疯得像帽匠，心肠却好得没挑，”斯蒂芬说，望着他拖着飘在马宽臀上的下摆，在坑洼间一起一伏。他随即不慌不忙地沿一条小林道出发，我和我的雇马跟在后面。
 
 人人都匆忙钻进林子去了，只有那位木然的司库和另外两位老行家除外。他们断定狐狸必在林中兜圈，便钉在原地一动不动，像三尊骑马铜像，守着它横穿中林道。他们是对的。猎狐的诸葛亮们通常总是对的（尽管在那些日子，我任性地惯于把一切宁走门不肯连滚带爬跳栅栏的人，都看作配不上运动家三个字）。
 
-随后，斯蒂芬和我竖着耳朵在林中巡行时，赶上了骑着漂亮枣红马的闷脸青年。"哈啰，托尼！我还当你上礼拜把那匹扎眼的四足兽在塔特索尔脱手了呢，"斯蒂芬嚷着，雄赳赳赶上去，友好地拍了拍枣红马的后臀。
+随后，斯蒂芬和我竖着耳朵在林中巡行时，赶上了骑着漂亮枣红马的闷脸青年。“哈啰，托尼！我还当你上礼拜把那匹扎眼的四足兽在塔特索尔脱手了呢，”斯蒂芬嚷着，雄赳赳赶上去，友好地拍了拍枣红马的后臀。
 
-小刘易森（斯蒂芬说他"骑不了那匹贵马一根毛"的那位）告诉我们：马被沃里克郡的马贩子买走，又因为有点喘鸣退了回来。"我看它一眼都看腻了，"他说，缰绳有气无力地垂在马颈上。
+小刘易森（斯蒂芬说他“骑不了那匹贵马一根毛”的那位）告诉我们：马被沃里克郡的马贩子买走，又因为有点喘鸣退了回来。“我看它一眼都看腻了，”他说，缰绳有气无力地垂在马颈上。
 
 ===Original===
 
@@ -2480,17 +2483,17 @@ I had scarcely settled myself in the new saddle when there was a shrill halloa f
 
 我望着那匹漂亮的牲口，心里把它同亲爱的老哈卡威比了比。这一比，全然向着这匹退回来的喘鸣马，它的优点连我这对生眼都一目了然。说实话，它漂亮得几乎可疑，虽然那四条好看的腿、斜出的肩、深陷的胸，没有一处透着轻浮。
 
-"你从没察觉，那它喘得不厉害，"斯蒂芬端详着它说，"而且它看去实在一表绅士。"
+“你从没察觉，那它喘得不厉害，”斯蒂芬端详着它说，“而且它看去实在一表绅士。”
 
-那马安安静静站着，像在让人画像。"老天爷，谁肯给我五十镑我就谢天谢地了，"刘易森烦躁地说。我猛然生出那种怪感觉：这一幕从前发生过。整场戏在我眼前奇异地亮起来；他一个字没出口，我就能发誓知道他要说什么。而当我半秒不犹豫地接上一句"*我*给你五十镑"，我也不过是把自己早就说过的一句话又听见了一遍。
+那马安安静静站着，像在让人画像。“老天爷，谁肯给我五十镑我就谢天谢地了，”刘易森烦躁地说。我猛然生出那种怪感觉：这一幕从前发生过。整场戏在我眼前奇异地亮起来；他一个字没出口，我就能发誓知道他要说什么。而当我半秒不犹豫地接上一句“*我*给你五十镑”，我也不过是把自己早就说过的一句话又听见了一遍。
 
-小刘易森一脸不信；斯蒂芬毫不惊讶地插了进来："见鬼，乔治，这个价钱买它，你倒不吃亏。从你那雇马上下来，骑骑看什么感觉。"
+小刘易森一脸不信；斯蒂芬毫不惊讶地插了进来：“见鬼，乔治，这个价钱买它，你倒不吃亏。从你那雇马上下来，骑骑看什么感觉。”
 
 我刚刚在新马鞍上坐定，林子远处一角响起一声尖啸。我们疾驰而去，撇下刘易森还单腿绕着那匹跃跃欲试的雇马打转。
 
-"哎哟喂！你这老家伙可真有闯劲！"斯蒂芬失声喊，欢喜得拿马鞭拍自己的腿，随即俯身去听枣红马的喘音。"放开跑，乔治，"他补一句；可我们早已放开四蹄，我只觉得更像是需要拽住它。"要说*我*能听见一丝哨音，我才不信！"从巴塞特林一座猎门里出来时，斯蒂芬咕哝道。
+“哎哟喂！你这老家伙可真有闯劲！”斯蒂芬失声喊，欢喜得拿马鞭拍自己的腿，随即俯身去听枣红马的喘音。“放开跑，乔治，”他补一句；可我们早已放开四蹄，我只觉得更像是需要拽住它。“要说*我*能听见一丝哨音，我才不信！”从巴塞特林一座猎门里出来时，斯蒂芬咕哝道。
 
-"这回咱们给甩瓷实了，老伙计。"他小跑下巷子，跃过一道低矮的起落门，进了草场。我的马不哼不哈跟了上去。追猎的踪影一点不见，我们仍旧往前走，跳了几道便易的栅栏；我的马跳栏的那份利落——先收紧步子、再催开、轻轻巧巧滑了过去——叫我心花怒放，大开眼界。
+“这回咱们给甩瓷实了，老伙计。”他小跑下巷子，跃过一道低矮的起落门，进了草场。我的马不哼不哈跟了上去。追猎的踪影一点不见，我们仍旧往前走，跳了几道便易的栅栏；我的马跳栏的那份利落——先收紧步子、再催开、轻轻巧巧滑了过去——叫我心花怒放，大开眼界。
 
 ===Original===
 
@@ -2518,25 +2521,25 @@ We then crossed the brook by a wooden bridge a few hundred yards away﻿—young
 
 ===Chinese===
 
-"这马是个十足的梦！"斯蒂芬停下来开门闩时，我喘着气说。
+“这马是个十足的梦！”斯蒂芬停下来开门闩时，我喘着气说。
 
-可斯蒂芬的脸这时板得能送葬。"他们准是跑疯了，这季最棒的一场，八成叫咱们错过了。"他嘟噥。
+可斯蒂芬的脸这时板得能送葬。“他们准是跑疯了，这季最棒的一场，八成叫咱们错过了。”他嘟哝。
 
-一转眼他的脸又亮了。"号声——朝右——宾斯特德树丛那边！"说着便撒开老杰里，蹄子翻飞，横冲过一块灯心草地。
+一转眼他的脸又亮了。“号声——朝右——宾斯特德树丛那边！”说着便撒开老杰里，蹄子翻飞，横冲过一块灯心草地。
 
-大片蹄印和一道界栅上的豁口，很快指给我们追猎的去向。眼下到了一片低洼的草甸，他说看来咱们只好跳哈康姆溪了。正走近，下游一声喊，我们望见有人落了难。一个快活脸的年轻庄稼汉泡在齐腋深的水里，他的马在旁边乱刨。
+大片蹄印和一道界栅上的豁口，很快指给我们追猎的去向。眼下到了一片低洼的草甸，他说看来咱们只好跳哈库姆溪了。正走近，下游一声喊，我们望见有人落了难。一个快活脸的年轻庄稼汉泡在齐腋深的水里，他的马在旁边乱刨。
 
-"哈啰，是鲍勃·米利特和他的插管母马！"斯蒂芬跳下杰里赶去搭救。
+“哈啰，是鲍勃·米利特和他的插管母马！”斯蒂芬跳下杰里赶去搭救。
 
-"我正拼了老命不让水灌进我的马身子，"米利特喊，浑身湿透倒像不大在乎。
+“我正拼了老命不让水灌进我的马身子，”米利特喊，浑身湿透倒像不大在乎。
 
-"你没带塞子？"斯蒂芬问。
+“你没带塞子？”斯蒂芬问。
 
-"没带，科尔伍德先生，我拿手指堵着她脖子上的眼儿呢。一松手她就得淹死。"
+“没带，科尔伍德先生，我拿手指堵着她脖子上的眼儿呢。一松手她就得淹死。”
 
 这个古怪的局面由斯蒂芬解决了：他攥住母马的笼头，连拖带拽、大搏了几回合，灵巧地把她弄了出来。
 
-随后我们在几百码外一座木桥上过了溪——小米利特说，往后再出来，一定带上他的塞子。不多久我们赶上了猎犬：狐狸丢了，它们正无精打采地搜索宾斯特德树丛。赫斯蒙上校对我们错过"野外挺利索的一小窜"深表惋惜。他说，他要是在他那匹棕母马背上，非去闯一闯哈康姆溪不可。"可我这匹矮马见了水就打退堂鼓，"他说，又补一句：他见过奎恩猎群半数人马被一条小溪拦住，"那溪你穿着靴子都能跳过去"。
+随后我们在几百码外一座木桥上过了溪——小米利特说，往后再出来，一定带上他的塞子。不多久我们赶上了猎犬：狐狸丢了，它们正无精打采地搜索宾斯特德树丛。赫斯蒙上校对我们错过“野外挺利索的一小窜”深表惋惜。他说，他要是在他那匹棕母马背上，非去闯一闯哈库姆溪不可。“可我这匹矮马见了水就打退堂鼓，”他说，又补一句：他见过夸恩猎群半数人马被一条小溪拦住，“那溪你穿着靴子都能跳过去”。
 
 ---
 
@@ -2558,11 +2561,11 @@ We then exchanged horses, and though the hounds did very little more that aftern
 
 猎人这时把猎犬带往溪对岸一声远呼，给泄了气的场面添了些生气。一个骑自行车的看见我们的狐狸折回巴塞特林去了。我们从巷子里经过那位骑车人时（他正给慌了神的猎人提供精确情报），斯蒂芬告诉我，此公不是别人，正是替《南方日报》报道猎群行踪的那位天才。夏天他还在郡板球赛里当裁判，这使我把他看作一位相当浪漫的人物。
 
-他们沿着一条气味极陈的线路慢慢搜回大林子，这时小刘易森骑着我的雇马重新出现了。他比先前更哭丧着脸，问我觉得科克伯德怎么样。我还没来得及答，斯蒂芬抢了先："它确实出声，托尼，气嗓只会越来越糟。可我这位谢斯顿朋友喜欢它的骑感，他出五十。"
+他们沿着一条气味极陈的线路慢慢搜回大林子，这时小刘易森骑着我的雇马重新出现了。他比先前更哭丧着脸，问我觉得科克伯德怎么样。我还没来得及答，斯蒂芬抢了先：“它确实出声，托尼，气嗓只会越来越糟。可我这位舍尔斯顿朋友喜欢它的骑感，他出五十。”
 
 我掩住惊讶。斯蒂芬先前明明对我说过，那喘音轻得几乎听不出；他还验过科克伯德的腿，断定完美无缺。几乎不可察觉地，斯蒂芬眨了眨眼，向我交了底，我也装出满不在乎，迎着刘易森灰暗的眼睛，把出五十的意愿又说了一遍。可我心里翻江倒海，多贵的价都想把科克伯德据为己有；等我的出价被一锤定音地接受，说什么我也不肯从它背上下来了。我们很快讲定，沃特曼先生的副马夫回唐菲尔德时，顺路到刘易森家取那匹雇马。
 
-"鞍子和笼头明天给你送去！"科克伯德的前主人沿巴塞特林外的巷子远去时，斯蒂芬朝他喊。"托尼这个人，除了回家喝茶什么都不想，"他补了一句。
+“鞍子和笼头明天给你送去！”科克伯德的前主人沿巴塞特林外的巷子远去时，斯蒂芬朝他喊。“托尼这个人，除了回家喝茶什么都不想，”他补了一句。
 
 随后我们对换马骑。那天下午猎犬再没干成什么，我们对我这桩飞来买马的兴致却叫舌头忙个不停；越想越奇，居然有人蠢到五十镑就肯放走它。我们高高兴兴骑马回牧师宅，科克伯德耳朵支在前面，一路颠得匀净。它端庄而不动声色，对换了主人这回事，好像既不知道，也不关心。
 
@@ -2582,13 +2585,13 @@ The idea of my carrying off the Colonel’s Cup had caused me delicious trepidat
 
 ===Chinese===
 
-"佩内特先生见鬼去吧！"晚饭前我泡在浴缸里快活地出神，心里这么说。这时斯蒂芬砰砰敲门，问我打算在里面过夜不成，我只好拔了塞子，水便带着那间浴室特有的尖叫退了下去。（为什么时新的浴室总不如它们维多利亚时代的老祖宗有个性？牧师宅这一间，漆面粗糙，木壳乌暗，有一股由窄杂物间改成的屋子里的味道，热水管是一支压低了的、响声莫测的管弦乐队。）
+“佩内特先生见鬼去吧！”晚饭前我泡在浴缸里快活地出神，心里这么说。这时斯蒂芬砰砰敲门，问我打算在里面过夜不成，我只好拔了塞子，水便带着那间浴室特有的尖叫退了下去。（为什么时新的浴室总不如它们维多利亚时代的老祖宗有个性？牧师宅这一间，漆面粗糙，木壳乌暗，有一股由窄杂物间改成的屋子里的味道，热水管是一支压低了的、响声莫测的管弦乐队。）
 
-水声哗哗败退的当口，我对家庭律师那句轻狂的"最后通牒"，化作了一桩切实的焦虑：科克伯德的账怎么付。随后还有（外加十五基尼）我向灵韦尔缴订费的问题。
+水声哗哗败退的当口，我对家庭律师那句轻狂的“最后通牒”，化作了一桩切实的焦虑：科克伯德的账怎么付。随后还有（外加十五几尼）我向灵韦尔缴订费的问题。
 
-"你当然要让它报名咱们的越野赛，"回家路上斯蒂芬说过。"它比杰里快得多，重量级它简直是白捡。把订费交了，马上开始给它凑资格。你只需带它出场八回。它今天没费什么劲，星期三就能再出。"
+“你当然要让它报名咱们的越野赛，”回家路上斯蒂芬说过。“它比杰里快得多，重量级它简直是白捡。把订费交了，马上开始给它凑资格。你只需带它出场八回。它今天没费什么劲，星期三就能再出。”
 
-一想到我要捧走上校的奖杯，甜滋滋的悸动便涌上来。可此刻，在这漏风的浴室里、就着一支卧室蜡烛，疑惧又来袭击我了。斯蒂芬谈"凑资格"自然轻巧；可我自己这个赛马骑手的资格呢？烛火晃了晃，仿佛凶兆般附和我的疑惧。灯芯上挂着一滴水，火苗眼看要嘶地熄了。我拿它算命：它若灭了，我第一道栅栏就得摔下来。噼啪了几阵之后，它漂亮地缓了过来，一柱火苗，燃得笃定。
+一想到我要捧走上校的奖杯，甜滋滋的悸动便涌上来。可此刻，在这漏风的浴室里、就着一支卧室蜡烛，疑惧又来袭击我了。斯蒂芬谈“凑资格”自然轻巧；可我自己这个赛马骑手的资格呢？烛火晃了晃，仿佛凶兆般附和我的疑惧。灯芯上挂着一滴水，火苗眼看要嘶地熄了。我拿它算命：它若灭了，我第一道栅栏就得摔下来。噼啪了几阵之后，它漂亮地缓了过来，一柱火苗，燃得笃定。
 
 ---
 
@@ -2602,11 +2605,11 @@ On this particular evening my new horse was naturally the main topic, and his he
 
 ===Chinese===
 
-晚饭桌上，牧师带着冷峻的和悦切开一对野鸡——那是他同邓伯勒勋爵打了一天树丛的收成，他称之为"我多年雷打不动的年例"。我们打猎的一天里只偶然瞥见过他几眼。可他跟着猎犬出了巴塞特林，显然以他那种缄默的方式过得很快活。我们各自经历中的每个细枝末节都拿来议论了一遍。和善的科尔伍德太太竭力跟上谈话，一个自打姑娘时代就没骑过马的局外人，能这样已属不易。听说谁出了场、说了什么，她又有兴又有趣，但要她分享丈夫的那份得意——"纳尔逊勋爵"（那匹独眼马）如何从一道起跳别扭、落地带跌的踏级上一跃而过——显然有点吃力。家里人在外打猎，她必定熬过许多提心吊胆的钟点；而她的焦虑之巅，是斯蒂芬参加猎群赛马——那场劫难（只要杰里不瘸）来年四月又将等他。谁也劝不动她去光顾"那些可怕的越野赛"，用她常说的话：去一回少活一回。
+晚饭桌上，牧师带着冷峻的和悦切开一对野鸡——那是他同邓伯勒勋爵打了一天树丛的收成，他称之为“我多年雷打不动的年例”。我们打猎的一天里只偶然瞥见过他几眼。可他跟着猎犬出了巴塞特林，显然以他那种缄默的方式过得很快活。我们各自经历中的每个细枝末节都拿来议论了一遍。和善的科尔伍德太太竭力跟上谈话，一个自打姑娘时代就没骑过马的局外人，能这样已属不易。听说谁出了场、说了什么，她又有兴又有趣，但要她分享丈夫的那份得意——“纳尔逊勋爵”（那匹独眼马）如何从一道起跳别扭、落地带跌的踏级上一跃而过——显然有点吃力。家里人在外打猎，她必定熬过许多提心吊胆的钟点；而她的焦虑之巅，是斯蒂芬参加猎群赛马——那场劫难（只要杰里不瘸）来年四月又将等他。谁也劝不动她去光顾“那些可怕的越野赛”，用她常说的话：去一回少活一回。
 
-这个特别的晚上，我的新马自然是头号话题，大家用一种"斯蒂芬出生那年窖下"的波特酒祝了它的健康。行过这仪式，牧师宣布：他得到确讯，主人要递辞呈了。
+这个特别的晚上，我的新马自然是头号话题，大家用一种“斯蒂芬出生那年窖下”的波特酒祝了它的健康。行过这仪式，牧师宣布：他得到确讯，主人要递辞呈了。
 
-"祝下一位好运，"他重新举杯补一句，"但愿他会聘一位一流的猎人。"
+“祝下一位好运，”他重新举杯补一句，“但愿他会聘一位一流的猎人。”
 
 ===Original===
 
@@ -2614,7 +2617,7 @@ I assumed a sagacious air while they deplored the imperfections of Ben Trotter, 
 
 ===Chinese===
 
-他们叹惋本·特罗特的种种不济、他怎样动不动把猎犬提起来、怎样昏头的时候，我也摆出一副高明的神气。斯蒂芬说，随那些人道主义的怪人怎么讲，让本这样的家伙追狐狸，狐狸实在受不着什么罪：他自己一路去追，从来不给猎犬用鼻子的机会。牧师叹了口气，说灵韦尔这地方天生地冷嗅味，硬装作不是也没用。随后我们转移到书房，不多时，三颗脑袋凑到了陆军测量图上。此刻我还能清清楚楚看见科尔伍德先生：他微皱着眉，从一罐"三个修女"板烟里装他的烟斗；身后墙上，挂着一幅大版画"基督离开彼拉多衙门"。
+他们叹惋本·特罗特的种种不济、他怎样动不动把猎犬提起来、怎样昏头的时候，我也摆出一副高明的神气。斯蒂芬说，随那些人道主义的怪人怎么讲，让本这样的家伙追狐狸，狐狸实在受不着什么罪：他自己一路去追，从来不给猎犬用鼻子的机会。牧师叹了口气，说灵韦尔这地方天生地冷嗅味，硬装作不是也没用。随后我们转移到书房，不多时，三颗脑袋凑到了陆军测量图上。此刻我还能清清楚楚看见科尔伍德先生：他微皱着眉，从一罐“三个修女”板烟里装他的烟斗；身后墙上，挂着一幅大版画“基督离开彼拉多衙门”。
 
 ### IV / 四
 ===Original===
@@ -2629,13 +2632,13 @@ Aunt Evelyn behaved like a brick about Cockbird. (How was it that bricks became 
 
 ===Chinese===
 
-下一个星期四的午后，我坐在马车厢那节颠簸的拖车里踏上了归途。虽说这是一种五等车厢，我却安详自得，不时把手从洞口伸进去，摸摸科克伯德天鹅绒的鼻子。它显然是位温驯而老练的火车旅客；在邓姆布里奇站走出车厢时，那副神气，像是知道自己省下了二十英里的步行。脚夫们打量它，眼里带着一匹血统这么好的牲口应得的敬意。安排好行李袋随货车去巴特利，我便翻身跨上向科尔伍德家借的鞍子。对仲冬来说，那是个暖和的下午；我们从邓姆布里奇店铺的橱窗里照见的自己，叫我觉得——用我当年的话来说——"神气得要命"。科克伯德头一天打猎时无可挑剔的表现更助长了我的自得：此乃既成事实，我到手的是一匹举止完美的头等好马。
+下一个星期四的午后，我坐在马车厢那节颠簸的拖车里踏上了归途。虽说这是一种五等车厢，我却安详自得，不时把手从洞口伸进去，摸摸科克伯德天鹅绒的鼻子。它显然是位温驯而老练的火车旅客；在敦布里奇站走出车厢时，那副神气，像是知道自己省下了二十英里的步行。脚夫们打量它，眼里带着一匹血统这么好的牲口应得的敬意。安排好行李袋随货车去巴特利，我便翻身跨上向科尔伍德家借的鞍子。对仲冬来说，那是个暖和的下午；我们从敦布里奇店铺的橱窗里照见的自己，叫我觉得——用我当年的话来说——“神气得要命”。科克伯德头一天打猎时无可挑剔的表现更助长了我的自得：此乃既成事实，我到手的是一匹举止完美的头等好马。
 
-家里人谁也不知道我在苏塞克斯干了什么；我们的马蹄声咔哒咔哒闯进马厩院时，迪克森吃了他这辈子最大的一惊。在他看来，这是我这辈子里第一桩真正自作主张的大事。我到的时候，他正在车房楼上的小屋里吃茶；我听见他咚咚咚走下陡峭的木楼梯，便石像一般坐着不动，直到他从鞍具室边上的门里出来，嘴里还塞着黄油面包。下午已向晚，可西天似乎还有一抹静静的、纪念似的余光。他站在霞光里，最后咽下那口面包的样子，把他的惊愕总结了个干净。他无疑吓了一跳，嗓音却照旧镇定。"哟，这是怎么了？"他问。我告诉了他。
+家里人谁也不知道我在萨塞克斯干了什么；我们的马蹄声咔哒咔哒闯进马厩院时，迪克森吃了他这辈子最大的一惊。在他看来，这是我这辈子里第一桩真正自作主张的大事。我到的时候，他正在车房楼上的小屋里吃茶；我听见他咚咚咚走下陡峭的木楼梯，便石像一般坐着不动，直到他从鞍具室边上的门里出来，嘴里还塞着黄油面包。下午已向晚，可西天似乎还有一抹静静的、纪念似的余光。他站在霞光里，最后咽下那口面包的样子，把他的惊愕总结了个干净。他无疑吓了一跳，嗓音却照旧镇定。“哟，这是怎么了？”他问。我告诉了他。
 
 ---
 
-伊芙琳姨母对科克伯德表现得像块"砖"。（砖头是怎么同慷慨大方结上缘的呢？）她自然把它大大夸了一通，说我买得这么便宜实在是能干。可轮到开支票付账，我生平头一回，不得不求她借我点钱。她答应过几天给我。
+伊芙琳姨母对科克伯德表现得像块“砖”。（砖头是怎么同慷慨大方结上缘的呢？）她自然把它大大夸了一通，说我买得这么便宜实在是能干。可轮到开支票付账，我生平头一回，不得不求她借我点钱。她答应过几天给我。
 
 ===Original===
 
@@ -2649,13 +2652,13 @@ Miriam then appeared with the tea-tray, and soon afterwards I went upstairs to g
 
 ===Chinese===
 
-第二天早上她进了趟伦敦，"不过去陆海军百货店办点圣诞采购"。她回来时我正在客厅。我听见狗车（双轮轻便马车）驶到前门，接着是伊芙琳姨母的声音，对米里亚姆说自己累得很，叫沏点茶。她进屋时我懒得起来；对我那句例行公事的"今天顺心吗"，她答了一声，便走到写字台前，摆弄起一些纸来。我有点没好气地纳闷：她一进门倒腾个什么劲。鹅毛笔吱吱响了一阵，随后她走到我坐的扶手椅前——我膝上正摊着埃德蒙·戈斯的《父与子》。
+第二天早上她进了趟伦敦，“不过去陆海军百货店办点圣诞采购”。她回来时我正在客厅。我听见狗车（双轮轻便马车）驶到前门，接着是伊芙琳姨母的声音，对米里亚姆说自己累得很，叫沏点茶。她进屋时我懒得起来；对我那句例行公事的“今天顺心吗”，她答了一声，便走到写字台前，摆弄起一些纸来。我有点没好气地纳闷：她一进门倒腾个什么劲。鹅毛笔吱吱响了一阵，随后她走到我坐的扶手椅前——我膝上正摊着埃德蒙·戈斯的《父与子》。
 
-"喏，亲爱的。这是买马的钱，猎群的订费也在里头。"她把一张支票放在椅子扶手上。"这是你的圣诞礼物，"她解释道。这份意外来得太大，我几乎忘了道谢，总算还晓得问一句：她是不是真出得起。
+“喏，亲爱的。这是买马的钱，猎群的订费也在里头。”她把一张支票放在椅子扶手上。“这是你的圣诞礼物，”她解释道。这份意外来得太大，我几乎忘了道谢，总算还晓得问一句：她是不是真出得起。
 
-"唉，亲爱的，"她说，"说实话，我*出不起*。可现在*出得起*了。"她招认：她上伦敦把一只戒指卖了七十五镑。"有什么不可以呢？"她说，"你又骑上马了，我高兴还来不及；年轻人有这么个健康的爱好多好，迪克森都快乐疯了——他那么喜欢这匹新马。再说，亲爱的，这世上除了你，我再没有别的牵挂了。"
+“唉，亲爱的，”她说，“说实话，我*出不起*。可现在*出得起*了。”她招认：她上伦敦把一只戒指卖了七十五镑。“有什么不可以呢？”她说，“你又骑上马了，我高兴还来不及；年轻人有这么个健康的爱好多好，迪克森都快乐疯了——他那么喜欢这匹新马。再说，亲爱的，这世上除了你，我再没有别的牵挂了。”
 
-米里亚姆端着茶盘进来，随后我上了楼，独自啡摸我这好运气去了。
+米里亚姆端着茶盘进来，随后我上了楼，独自回味我这好运气去了。
 
 ## VI / 六
 ===Original===
@@ -2670,7 +2673,7 @@ The Colonel’s Cup
 
 ### I /
 
-### I / 
+### I / 一
 ===Original===
 
 By the end of February I had made further progress in what I believed to be an important phase of my terrestrial experience. In other words (and aided by an exceptionally mild winter) I had averaged five days a fortnight with the hounds. I had, of course, confided in Dixon my intention of entering Cockbird for the Ringwell Heavyweight Race. My main object now seemed to be to jump as many fences as possible before that eventful day arrived. Meets of the Dumborough had been disregarded, and a series of short visits to the Rectory had continued the “qualifying” of Cockbird. (“Qualifying” consisted in drawing the Master’s attention to the horse during each day’s hunting; and I did this more than conscientiously, since Stephen and I were frequently shouted at by him for “larking” over fences when the hounds weren’t running.)
@@ -2699,7 +2702,7 @@ I need hardly say that there was no levity in my own attitude of mind when I set
 
 不必说，既然鹿早已不是英格兰那一带的土产，科什福德的猎鹿人便把鹿养在家里（在离犬舍几英里的一座鹿苑里）。被选中贡献当日乐趣的那头鹿，由鹿倌装在一辆形迹可疑的篷车里运到集合点。鹿倌是个红脸膛的爱尔兰人，穿棕色棉绒外套，以幽默的应对闻名——应付的是路上好事者们没完没了的盘问：问他那口老棺材车里装的到底是什么。
 
-外省猎鹿会名声在外：一场啺啺哈哈、把酒言欢的聚会，开场是款待本地农夫的喧腾猎前早餐。一张张紫红脸让樱桃白兰地壮起胆，翻身上了马，一路越野而去，动不动摔个滑稽的嘴啃泥。可就我所识，科什福德的运动家们做事规矩、行事有度；他们出来是跑一场老式的好奔袭。说实话，我把他们看作一群相当严肃的人。又因随猎的队伍基本由农夫组成，这场合毫无时髦与势利可言。
+外省猎鹿会名声在外：一场嘻嘻哈哈、把酒言欢的聚会，开场是款待本地农夫的喧腾猎前早餐。一张张紫红脸让樱桃白兰地壮起胆，翻身上了马，一路越野而去，动不动摔个滑稽的嘴啃泥。可就我所识，科什福德的运动家们做事规矩、行事有度；他们出来是跑一场老式的好奔袭。说实话，我把他们看作一群相当严肃的人。又因随猎的队伍基本由农夫组成，这场合毫无时髦与势利可言。
 
 不必说，我动身去初尝这门运动新试验的样本时，心境也毫无轻浮可言。尽管头天晚上在迪克森面前吹了牛，我心里害怕多于轻快。因为我是独自去的，到了那里谁也不认识。迪克森同我讲过哈里·巴克曼，此人是业余猎犬手，也是全郡猎赛上有名的骑手。我凭的就是这一星半点，所以当巴克曼歪戴丝绒帽、潇洒地颠马经过集合点时，我怀着兴趣和钦佩打量他。巴克曼一半是马贩，一半是自耕农。夏天他在赛马场骑跳栏马。他父亲当年养过一群猎兔犬，据说年景不好时，他宁可自己不吃晚饭，也不肯短了猎犬的燕麦糊。
 
@@ -2731,9 +2734,9 @@ It can also be inferred from my diary that the weather “came on wet” as soon
 
 ===Chinese===
 
-谁都注意到，“蛮小姐”是怎样被“截住”的，日记里只字未提，虽然那场面我平生头一回亲眼得见。凭我所能追忆：蛮小姐女士打定主意这场戏演得够久了，一头扎进一口小池塘，站在水里只露出小小的头，在泥浆水面上。猎犬们汪汪要往水里扑，被粗声的呵斥和响亮的鞭声拦住；随后和蔼的吉姆林先生在猎群中一位络腮胡智囊的协助下（此人穿一件快到膝盖的风渍黑外套、白灯芯绒马裤、黑屠夫靴，马刺极长），开始拿一根长绳忙活。蛮小姐几次躲开他们的套索，他们终于套住了她的头，说服她出了池塘。随后她被左右架着押走，送进一座农舍建筑，在那里等她的篷车——那车正在乡间转悠，通常出现得比人们预想的早得多。
+谁都注意到，“蛮小姐”是怎样被“截住”的，日记里只字未提，虽然那场面我平生头一回亲眼得见。凭我所能追忆：蛮小姐打定主意这场戏演得够久了，一头扎进一口小池塘，站在水里只露出小小的头，在泥浆水面上。猎犬们汪汪要往水里扑，被粗声的呵斥和响亮的鞭声拦住；随后和蔼的吉姆林先生在猎群中一位络腮胡智囊的协助下（此人穿一件快到膝盖的风渍黑外套、白灯芯绒马裤、黑屠夫靴，马刺极长），开始拿一根长绳忙活。蛮小姐几次躲开他们的套索，他们终于套住了她的头，说服她出了池塘。随后她被左右架着押走，送进一座农舍建筑，在那里等她的篷车——那车正在乡间转悠，通常出现得比人们预想的早得多。
 
-从日记里还可以推知：我刚开始骑那十里回车站、回哈卡威的运马车，天就“转了雨”；科什福德猎群的支持者们各奔一方，互道圣诞快乐、新年如意。还可以推知：可怜的蛮小姐在谷仓里汗涔涔、战兢兢，肚腹起伏，满眼惊惶。我站在门口看他们捆她时，竟没想到要同情她。我只顾盘算离车站还有多远、茶点的荷包蛋还有没有份。我那点同情，全留给了哈卡威，他看上去跑得过了量。可是，当我竖起衣领、雨浸着膝盖、颠颠地沿查特利教堂往回走时，想起白天一桩逗笑的插曲，我还是独自乐出了声。
+从日记里还可以推知：我刚开始骑那十英里回车站、回哈卡威的运马车，天就“转了雨”；科什福德猎群的支持者们各奔一方，互道圣诞快乐、新年如意。还可以推知：可怜的蛮小姐在谷仓里汗涔涔、战兢兢，肚腹起伏，满眼惊惶。我站在门口看他们捆她时，竟没想到要同情她。我只顾盘算离车站还有多远、茶点的荷包蛋还有没有份。我那点同情，全留给了哈卡威，他看上去跑得过了量。可是，当我竖起衣领、雨浸着膝盖、颠颠地沿查特利教堂往回走时，想起白天一桩逗笑的插曲，我还是独自乐出了声。
 
 ===Original===
 
@@ -2751,7 +2754,7 @@ I have analysed the orthodox entry in my diary more fully than I had intended. B
 
 ### II /
 
-### II / 
+### II / 二
 ===Original===
 
 The end of February became the beginning of March, and this unavoidable progression intensified my anticipations of the date in April which meant so much to me. Cockbird had done his eight qualifying days without the slightest mishap or the least sign of unsoundness. He was so delightfully easy to handle that my assurance as a rider had increased rapidly. But in the period of preparation Dixon and I, between us, carried a large invisible load of solicitude and suspense. Our conversational demeanour was jauntily portentous. But when I was alone with myself and indoors, I often felt so nervous that the monthlong remoteness of the point-to-points became almost unbearable. My confidence in Cockbird’s ability to carry off the Colonel’s Cup served only to magnify my imaginations of what might go wrong in the race through my own lack of experience.
@@ -2770,7 +2773,7 @@ Meanwhile Cockbird existed unperturbed, munching large feeds of crushed oats (wi
 
 ===Chinese===
 
-与此同时，科克伯德心无旁骛地过日子，大啋加水的碎燕麦（迪克森往里掺了点水，他认定这于马的呼吸有益），每天在公路上做三小时平稳功课。每周一次，我们带他到山坡上一块十英亩的田里——一位好说话的农夫容我们用作跑道。我们板着郑重的脸一圈圈跑（迪克森骑哈卡威），直到上上下下凑满三英里。勒停之后迪克森翻身下马，我也跳下来，乖乖站在喷着鼻息的马头旁，看他围着科克伯德忙活，那份郑重与操心，不亚于一匹全国大赛的夺标热门。至于我们自己的“全国大赛”（在灵韦尔重量级赛前十天举行），倒完全是次要的事，虽然我们偶尔也随口谈谈，那口气兴许叫生客以为，我们俩谁都能抽空溜一趟利物浦去看看——只要匀得出工夫。我们俩谁都不怀疑，真要科克伯德“跑完安特里”，他也跑得下来。我们公认，他是一匹标准的全国大赛体格的马；我虽从没见过安特里的栅栏，却笃信天底下没有他跳不过去的。
+与此同时，科克伯德心无旁骛地过日子，大嚼加水的碎燕麦（迪克森往里掺了点水，他认定这于马的呼吸有益），每天在公路上做三小时平稳功课。每周一次，我们带他到山坡上一块十英亩的田里——一位好说话的农夫容我们用作跑道。我们板着郑重的脸一圈圈跑（迪克森骑哈卡威），直到上上下下凑满三英里。勒停之后迪克森翻身下马，我也跳下来，乖乖站在喷着鼻息的马头旁，看他围着科克伯德忙活，那份郑重与操心，不亚于一匹全国大赛的夺标热门。至于我们自己的“全国大赛”（在灵韦尔重量级赛前十天举行），倒完全是次要的事，虽然我们偶尔也随口谈谈，那口气兴许叫生客以为，我们俩谁都能抽空溜一趟利物浦去看看——只要匀得出工夫。我们俩谁都不怀疑，真要科克伯德“跑完安特里”，他也跑得下来。我们公认，他是一匹标准的全国大赛体格的马；我虽从没见过安特里的栅栏，却笃信天底下没有他跳不过去的。
 
 ===Original===
 
@@ -2798,7 +2801,7 @@ Such was the burden of my meditations while I lugged the garden roller up and do
 
 ===Chinese===
 
-就在这个特别的下午，我把马镫短短了好几孔。我在一份画报的越野障碍赛照片里注意到，骑师们的膝盖比我高得多。这一试验使我自觉重要而内行，可鞍上却不大稳了。科克伯德猛地一闪（不过是被树篱里飞出的一只乌鸫无端惊了一下，我们贴着篱走，为的是把圈占的地面扩到最大），我差点失了平衡；说真的，险些栽下去。迪克森当时一声不吭，直到回家路上才淡淡说了句，他从来不信把镫吊得很短的骑法。“人们总说，跑点对点，什么都不如守住老式的猎骑坐姿。”我听懂了这提醒，这是明智的。
+就在这个特别的下午，我把马镫调短了好几孔。我在一份画报的越野障碍赛照片里注意到，骑师们的膝盖比我高得多。这一试验使我自觉重要而内行，可鞍上却不大稳了。科克伯德猛地一闪（不过是被树篱里飞出的一只乌鸫无端惊了一下，我们贴着篱走，为的是把圈占的地面扩到最大），我差点失了平衡；说真的，险些栽下去。迪克森当时一声不吭，直到回家路上才淡淡说了句，他从来不信把镫吊得很短的骑法。“人们总说，跑点对点，什么都不如守住老式的猎骑坐姿。”我听懂了这提醒，这是明智的。
 
 成败大半系于科克伯德；可更大部分系于我。有些时刻，我痛感自己作为赛马骑手的过去是一片纯然的空白。谈这场比赛不容易：一来就被一条心照不宣的默认捆住手脚——承认自己全然不知那会是什么滋味。经验的空洞逼得人绕着弯子说话。我唯一的权威是斯蒂芬，他那篇关于去年比赛的有名的叙述，被我改写个没完。灵韦尔乡间离我们自己熟悉的猎群那样远，更给我这番尝试平添了焦虑的分量。我们——一块无声无息的“无限”地区的卑微居民——凭什么指望凯旋地侵入那片每周四猎的浩瀚，那住着上校和他那尊人人心仪的奖杯的浩瀚？
 
@@ -2808,7 +2811,7 @@ Such was the burden of my meditations while I lugged the garden roller up and do
 
 ### III /
 
-### III / 
+### III / 三
 ===Original===
 
 It will have been observed that, in the course of my career as a sportsman, I was never able to believe that I could do a thing until I had done it. Whatever quality it was which caused this tentative progress toward proficiency, it gave intensity to everything that I did. I do not claim that it was unusual﻿—this nervousness of mine about my first point-to-point race. On the contrary, I am sure that it was a normal and exemplary state of mind. Anyone who cares to do so is at liberty to make fun of the trepidations which a young man carries about with him and conceals. But there is a risk in such ridicule. As I remember and write, I grin, but not unkindly, at my distant and callow self and the absurdities which constitute his chronicle. To my mind the only thing that matters is the resolve to do something. Middle-aged retrospection may decide that it wasn’t worth doing; but the perceptions of maturity are often sapless and restrictive; and “the thoughts of youth are long, long thoughts,” even though they are only about buying a racing-cap.
@@ -2935,7 +2938,7 @@ I replied, “Yes, I’m having a ride.”
 
 ===Chinese===
 
-撇开这个不合运动家身份的念头，我继续赶路；半小时后，我那孤零零的自我已经汇入同斯蒂芬的会合，我们正一板一眼地察看头几道栅栏。有一道栽桩绑枝的树篱长在土埂上，我们不大喜欢它的卖相。我们还在它面前开杵着，亚瑟·布兰德威克那乐呵呵的嗓音招呼过来：“斯蒂夫，这地方你得勒一勒你的老马。”同他一道的是奈杰尔·克罗普拉迪，穿白护腿，叼着雪茄；他对我的存在那略带傲慢的认可，让我觉得自己压根没资格站在这儿。克罗普拉迪是点对点委员会的；赛道是他帮着规划的，栅栏的修整装饰也是他监督的。
+撇开这个不合运动家身份的念头，我继续赶路；半小时后，我那孤零零的自我已经汇入同斯蒂芬的会合，我们正一板一眼地察看头几道栅栏。有一道栽桩绑枝的树篱长在土埂上，我们不大喜欢它的卖相。我们还在它面前杵着，亚瑟·布兰德威克那乐呵呵的嗓音招呼过来：“斯蒂夫，这地方你得勒一勒你的老马。”同他一道的是奈杰尔·克罗普拉迪，穿白护腿，叼着雪茄；他对我的存在那略带傲慢的认可，让我觉得自己压根没资格站在这儿。克罗普拉迪是点对点委员会的；赛道是他帮着规划的，栅栏的修整装饰也是他监督的。
 
 “我说不好，咱们是不是该把赛道修得再狠一点，”他说。
 
@@ -2979,11 +2982,11 @@ Cockbird gave a playful hoist of his hind quarters and then snatched a mouthful 
 
 迪克森直起腰，一只手顺着科克伯德的背抹过去。“您别担心那个。我打赌咱们的马够他们中几位喝一壶的！”他答道。
 
-科克伯德顽皮地一撅后躯，从草架上叺了一大口干草。我但愿我这两位同党的信心，传染性再强一点。
+科克伯德顽皮地一撅后躯，从草架上叼了一大口干草。我但愿我这两位同党的信心，传染性再强一点。
 
 ### IV / 四
 
-### IV / 
+### IV / 四
 ===Original===
 
 The races were to be on Wednesday. After exercising our minds on the problem how best to convey Cockbird to the course by two o’clock on that afternoon, we decided against his spending the previous night in Downfield. I suggested that he would probably sleep better in his own stable, which struck me at the time as being improperly expressed, though it was necessary that he should lie down and shut his eyes like everybody else who has something important to do next day. In this connection I should like to mention an odd fact, which is that when I dream about horses, as I often do, they usually talk like human beings, although the things they say, as in most dreams, are only confused fantasias on ordinary speech.
@@ -3014,7 +3017,7 @@ But whatever “bright shoots of everlastingness” my body may have felt, my or
 
 这个早晨滋味甘美；可它只有一个意思：这是点对点的早晨。若能参透这份身体经验的兴头，也就毁了那名为青春与不成熟的幻象——那不瞻前顾后的实在，回望能把它点化成一种澄澈有序的情感。四月的清晨，以我今日的眼光看，象征着我尘世行旅中的一站。
 
-可是，无论我这具身体感到怎样的“永生的亮芽”，我那颗寻常的头脑只忙于一件事：摸摸外套口袋里那半张信纸，上面写着“兹证明 G. 舍斯顿先生之骝阉马科克伯德，已正式并循例随灵韦尔猎群出猎”；猎群主人在其下签了名，并补上了当年猎季的年份——那是我粗心漏掉的。这份文书须在磅秤处出示，虽然我到了那里，司磅员忘了管我要。我确认它还在口袋里时，仍误以为拿不出它来，我就会被取消参赛资格。
+可是，无论我这具身体感到怎样的“永生的亮芽”，我那颗寻常的头脑只忙于一件事：摸摸外套口袋里那半张信纸，上面写着“兹证明 G. 舍尔斯顿先生之骝阉马科克伯德，已正式并循例随灵韦尔猎群出猎”；猎群主人在其下签了名，并补上了当年猎季的年份——那是我粗心漏掉的。这份文书须在磅秤处出示，虽然我到了那里，司磅员忘了管我要。我确认它还在口袋里时，仍误以为拿不出它来，我就会被取消参赛资格。
 
 ===Original===
 
@@ -3038,7 +3041,7 @@ The sun was still shining when I got to the course; but it was now less easy to 
 
 ---
 
-到赛道时太阳还照着；可我已不那么容易相信，聚来这一大群快活乡民的那场热闹，也有我签约的一份贡献。我自觉多余而孤单。别的个个都打定主意，要在这样一个可爱的下午尽情快活。我是从唐菲尔德坐着等在站外的双马游览车勿勿赶来的，车费两个半先令。同车几位是“赌票佬”和他们的录事，带着名牌和巨型阳伞；他们的打趣，把赛马场上那份写实的气氛砸在我心上的生猛，衬得更生猛。我竭力摆出一副“业余骑手绅士”的样子，并努力忘掉这是我头一回出赛。
+到赛道时太阳还照着；可我已不那么容易相信，聚来这一大群快活乡民的那场热闹，也有我签约的一份贡献。我自觉多余而孤单。别的个个都打定主意，要在这样一个可爱的下午尽情快活。我是从唐菲尔德坐着等在站外的双马游览车匆匆赶来的，车费两个半先令。同车几位是“赌票佬”和他们的录事，带着名牌和巨型阳伞；他们的打趣，把赛马场上那份写实的气氛砸在我心上的生猛，衬得更生猛。我竭力摆出一副“业余骑手绅士”的样子，并努力忘掉这是我头一回出赛。
 
 ===Original===
 
@@ -3054,7 +3057,7 @@ After these preliminaries I looked inside the card, at the entries. Good heavens
 
 第一场两点开跑，我的比赛是单子上的第三项，于是我买了那份引人入胜的文件，跨上一只旧谷箱研读。“*请骑手于每场比赛结束后，立即将号码布交还司磅员。*”我竟忘了世上还有号码布，这对我算新闻。“*本次越野障碍赛，关于舞弊欺诈行为，遵全国狩猎规则办理。*”略一思忖，我便确信这条训诫与我无涉；我在全国狩猎规则名下白纸一张，这够明显了——尽管想到自己终于归它管辖，我不免有几分得意。
 
-读罝这些预备事项，我翻到里面的报名栏。天哪，我那场有十四匹！好几个名字我不识。西尔科克上尉的“烤饼”。F. 达克威斯先生的“蚱蜢”。这想必就是那几位驻在唐菲尔德打猎的军官了。G. 巴格韦尔先生的“基尔格拉宾三世”。这位莫不是——对，正是——那个骑匹瘦栗马的小胖子，出猎时老在小木头上拒跳。只要头道栅栏我离他远远的，他那里就没多大危险；多半呢，他连同另外几位，到头来压根不会上起点。我自己的名字看着挺受用。
+读毕这些预备事项，我翻到里面的报名栏。天哪，我那场有十四匹！好几个名字我不识。西尔科克上尉的“烤饼”。F. 达克威斯先生的“蚱蜢”。这想必就是那几位驻在唐菲尔德打猎的军官了。G. 巴格韦尔先生的“基尔格拉宾三世”。这位莫不是——对，正是——那个骑匹瘦栗马的小胖子，出猎时老在小木头上拒跳。只要头道栅栏我离他远远的，他那里就没多大危险；多半呢，他连同另外几位，到头来压根不会上起点。我自己的名字看着挺受用。
 
 ===Original===
 
@@ -3068,9 +3071,9 @@ The shouts of the bookies were now loudening outside in the sunlight, and when I
 
 ===Chinese===
 
-一个蓝下巴、黄马甲的人勿勿进来，喊道：“谁能借我一块负重布？”我瞟了一眼自己的提包，打定主意说什么也不借——我的这块还没领受它的初洗札呢。几位骑手已在备装头一场，可谁也不来理会我，直到红头发的罗杰·庞弗雷特进来。他刚看过赛道，一屁股坐下就往包里翻东西，用袖子抹着那张肥红脸。我试探着问他觉得赛道如何。见着认识的人我相当高兴，虽然更想见的是别人。他赏了我一个愠怒的点头，外加一句：“赛道？不瞒你说，这条什么什么赛道，能叫一头××水牛心碎。净是拐弯抹角，没有一道什么什么栅栏能放开跑，跑了不冒××断脖的风险；布兰德威克那匹×毛糙货，我看我这指望可真美！”
+一个蓝下巴、黄马甲的人匆匆进来，喊道：“谁能借我一块负重布？”我瞟了一眼自己的提包，打定主意说什么也不借——我的这块还没领受它的初次洗礼呢。几位骑手已在备装头一场，可谁也不来理会我，直到红头发的罗杰·庞弗雷特进来。他刚看过赛道，一屁股坐下就往包里翻东西，用袖子抹着那张肥红脸。我试探着问他觉得赛道如何。见着认识的人我相当高兴，虽然更想见的是别人。他赏了我一个愠怒的点头，外加一句：“赛道？不瞒你说，这条什么什么赛道，能叫一头××水牛心碎。净是拐弯抹角，没有一道什么什么栅栏能放开跑，跑了不冒××断脖的风险；布兰德威克那匹×毛糙货，我看我这指望可真美！”
 
-我还没想出怎么接话，他那位渎神事业的好搭档比尔·贾格特进来了（添了一顶棕色圆顶硬礼帽和黑白格子马裤）。贾格特拿他重量级将要享受的那趟什么什么倒毒骑行开起玩笑。“我跟你赌十镑对五镑，你不用摔，跑不完全程，”他哈哈大笑。庞弗雷特接了赌，还奉送他一句“满脸疙瘩的混账”。
+我还没想出怎么接话，他那位渎神事业的好搭档比尔·贾格特进来了（添了一顶棕色圆顶硬礼帽和黑白格子马裤）。贾格特拿他重量级将要享受的那趟什么什么倒霉骑行开起玩笑。“我跟你赌十镑对五镑，你不用摔，跑不完全程，”他哈哈大笑。庞弗雷特接了赌，还奉送他一句“满脸疙瘩的混账”。
 
 我想我还是把行头穿上吧；我蹬上靴子，正用靴钩一丝不苟地掖靴带，斯蒂芬踱了进来；他已戴好那顶褪色的粉帽，还是一年前那副拉长了的焦虑面孔。无疑我的脸同他正相配。我们互相担保了各自马匹绝佳的状态，他问我吃过午饭没有，听我说没有，他掏出一块巧克力和一只橙子，我求之不得。斯蒂芬待人体贴，向来如此。
 
@@ -3142,7 +3145,7 @@ I felt as if I’d never been on Cockbird’s back before; everything around me 
 
 ===Chinese===
 
-“我说，那一组人马看着真够派头！”一个仿佛把遛马场都买了下来的青年喊道。他查了查赛程卡；他们转身走开时，我听见他同伴啼咕什么“他的骑手看着有点嫩”。“咱们还是押奈杰尔那匹吧。都说他赢定了。”
+“我说，那一组人马看着真够派头！”一个仿佛把遛马场都买了下来的青年喊道。他查了查赛程卡；他们转身走开时，我听见他同伴嘀咕什么“他的骑手看着有点嫩”。“咱们还是押奈杰尔那匹吧。都说他赢定了。”
 
 这紧要关头没别的可干，我便问迪克森，霍姆沃德那半克朗押了没有。他说：“押上了，先生；加菲金先生的人刚替我办的，我自己也押了一点。*是只好货色*；他们给他开一赔五。斯蒂芬先生的马开二赔一。”
 
@@ -3150,7 +3153,7 @@ I felt as if I’d never been on Cockbird’s back before; everything around me 
 
 随后加菲金先生替我把帽带打了一个极紧的结；铃铛叮当，一个洪亮的嗓门喊：“那么，诸位，我到起点柱去。”蓝天霎时发白；我的心撞了一下；我发懵、透不过气。随后加菲金先生的声音从远处传来：“我来托你一把，老弟”；我抓住缰绳，抬起一只笨拙的脚，被轻轻巧巧送上滑溜溜的马鞍：科克伯德原地腾了一下，随即站定；迪克森牢牢拢着他的头。我把两膝夹紧马鞍，听见加菲金先生最后的忠告：“能不领跑就别领跑；可*要咬紧他们*。”两人都祝我走运，把我交给了我的命运。
 
-我觉得自己仿佛从没上过科克伯德的背；周围的一切都显得不真实，同我以往的全部经验脱了榫。我随着斯蒂芬走出遛马场，处在一种骑术的迷离里，途中瞥见他父亲的脸：苍白，绷成最用力的那副神情；他的眼睛追随着儿子，儿子此去占满了他，再容不下别人。我们鱼贯穿过树下一道门：“绅士乔治”站在门边；我经过时他仰头望着我。“这才是一块钱押得过的马，”他只说了这一句，可他那沉稳的调子竟叫我神志归了位，下到起点处时，我已能四下打量了。
+我觉得自己仿佛从没上过科克伯德的背；周围的一切都显得不真实，同我以往的全部经验脱了榫。我随着斯蒂芬走出遛马场，处在一种骑术的迷离里，途中瞥见他父亲的脸：苍白，绷成最用力的那副神情；他的眼睛追随着儿子，儿子此去占满了他，再容不下别人。我们鱼贯穿过树下一道门：“绅士乔治”站在门边；我经过时他仰头望着我。“要我押钱，就押这匹马，”他只说了这一句，可他那沉稳的调子竟叫我神志归了位，下到起点处时，我已能四下打量了。
 
 ===Original===
 
@@ -3162,7 +3165,7 @@ When he said “Go” I went with the others, albeit with no sense of initiative
 
 可即便那时，我也更像一名乘客，而不是打定主意要“抢”个好开局的骑手。另有七位。我紧挨着斯蒂芬。我们不安地排开；发令员（骑他那匹矮墩墩的灰矮脚马）正嘱咐我们红旗靠右、白旗靠左（这我们早知道），我却注意到庞弗雷特（骑一匹血统好、脾气躁的褐马）和布朗里格（克罗普拉迪那匹紧凑精神的大栗马）已在离他最远的那一侧悄悄往前蹭。
 
-他喊“跑”时，我便随众人跑了出去，虽则毫无主见。疾驰的蹄声听着陌生。可科克伯德在我胯下劲道十足，步幅平稳不断，轻轻掠过第一道栅栏；他跳得那样大、过栏那样快，以至每跳完一道我都得把他拽回来，好同杰里齐平——杰里一路上都在跑他的全速。其中一位军官（戴大礼帽）领跑，布朗里格和庞弗雷特紧随其后。到那道别扭的第五栏（长在土埂上的那道）时，庞弗雷特的马横着一跳，落地一个趔趄；害得庞弗雷特对他讲了一串不客气的话；到下一道障碍（又一道别扭的）他干脆向左跑偏，还捎带上一位军官。让我大大松了口气的是，这是我最后一次见到他。我跳的那处，是前几场比赛在栏上撞出的一个豁口。下一件我记得的事是小河——步行看时又宽又唬人的那条，如今已聚了一小圈看客。可水障是骗人的东西，科克伯德漂亮地一射而过：（斯蒂芬后来说，他“从没见过哪匹马跳出这么漫大的一个腾跃”）。我们继续登上一长坡结实的草场，我这才意识到自己的责任；我两臂酸痛，指头发麻，越来越难不跑到头里去，因为又跳过两道栅栏、穿过一块轻耕地之后，我们腾过一道带大跌落的树篱，开始下山的另一面。杰里被甩开了，我同米卡多和那位一直领着干的骑兵军官齐平。斯蒂芬落到后面时喊了一句：“上啊，乔治；他们凉透了。”
+他喊“跑”时，我便随众人跑了出去，虽则毫无主见。疾驰的蹄声听着陌生。可科克伯德在我胯下劲道十足，步幅平稳不断，轻轻掠过第一道栅栏；他跳得那样大、过栏那样快，以至每跳完一道我都得把他拽回来，好同杰里齐平——杰里一路上都在跑他的全速。其中一位军官（戴大礼帽）领跑，布朗里格和庞弗雷特紧随其后。到那道别扭的第五栏（长在土埂上的那道）时，庞弗雷特的马横着一跳，落地一个趔趄；害得庞弗雷特对他讲了一串不客气的话；到下一道障碍（又一道别扭的）他干脆向左跑偏，还捎带上一位军官。让我大大松了口气的是，这是我最后一次见到他。我跳的那处，是前几场比赛在栏上撞出的一个豁口。下一件我记得的事是小河——步行看时又宽又唬人的那条，如今已聚了一小圈看客。可水障是骗人的东西，科克伯德漂亮地一射而过：（斯蒂芬后来说，他“从没见过哪匹马跳出这么庞大的一个腾跃”）。我们继续登上一长坡结实的草场，我这才意识到自己的责任；我两臂酸痛，指头发麻，越来越难不跑到头里去，因为又跳过两道栅栏、穿过一块轻耕地之后，我们腾过一道带大跌落的树篱，开始下山的另一面。杰里被甩开了，我同米卡多和那位一直领着干的骑兵军官齐平。斯蒂芬落到后面时喊了一句：“上啊，乔治；他们凉透了。”
 
 ===Original===
 
@@ -3198,7 +3201,7 @@ Forty minutes later I had claimed my cup. (There was no ceremony of presentation
 
 ---
 
-兴奋归兴奋，一个内心的声音告诫我管住自己的话匣子。于是过完磅、扛着鞍子回来，见一小圈行家正围着胜马品评时，我只安然等着迪克森把他擦干、备好、骑着从容地隐去。上校当场祝贺我那“顶呱呱的表现”，更可贵的是，把科克伯德调理得这样健，功劳如数记在了迪克森账上。他当众厚爱那匹马的短短几分钟高高在上，正是迪克森自接手科克伯德以来一切辛苦的报偿。他本不需要这样的激励，可他也再无所求了。他回唐菲尔德的路上，心里说不定还在想：他把我调教得够好，好到能不出大乱子跑完全程。（比赛的全部细节——包括我临近终场那套独特的杂技——他还不得而知；那幕只有米卡多的骑手一人目睹，他不辞辛苦地告诉克罗普拉迪，说他平生没见过这种事；我希望这是一句恭维。）
+兴奋归兴奋，一个内心的声音告诫我管住自己的话匣子。于是过完磅、扛着鞍子回来，见一小圈行家正围着胜马品评时，我只安然等着迪克森把他擦干、备好、骑着从容地隐去。上校当场祝贺我那“顶呱呱的表现”，更可贵的是，把科克伯德调理得这样健，功劳如数记在了迪克森账上。他当众厚爱那匹马的短短几分钟高高在上，正是迪克森自接手科克伯德以来一切辛苦的报偿。他本不需要这样的激励，可他也再无所求了。他回唐菲尔德的路上，心里说不定还在想：他把我调教得够好，好到能不出大乱子跑完全程。（比赛的全部细节——包括我临近终场那套独特的杂技——他还不得而知；那幕只有米卡多的骑手一人目睹，他好心地告诉克罗普拉迪，说他平生没见过这种事；我希望这是一句恭维。）
 
 目送迪克森去后，我发现公众的注意力已聚在义勇骑兵队团体赛上。我乐得独自溜开：走出几块田，我把腿搁在一道五横木栅门上歇松，以自己所能聚拢的最大程度的超然，品咂我的成就。即便那时，我也已有一种把一场经验的原汁原味榨足的本能。兴许我还算运气：尚不知道上一场的胜者，下一场一开跑就被人忘掉。
 
@@ -3262,9 +3265,9 @@ Now and again I accompanied Aunt Evelyn to a garden party where, as a rule, I co
 
 整个格外晴暖的夏天，我常纳闷新主人在灵韦尔乡过得怎样。可一位猎犬主人从四月到九月究竟干些什么，我几乎全然无知。斯蒂芬也难得一见：他在奥尔德肖特，学着做皇家野战炮兵的特别后备役军官。
 
-我自己的精力主要花在俱乐部板球赛上。我每周总能打上三四场；一心想把每局击球平均分守在二十分上下——这远不容易，虽然也有一回大大的风光：代表巴特利对一拨顶平常的村庄投球，我凑足了一百分。那些长长的干爽日子、绿场地上来来往往的白色身影，如今看去，像是我往昔一切太平岁月的缩影。从巴特利穿田步行回家，或在邓姆布里奇郡球场一场高分大战之后、趁傍晚凉快坐车回去，我或者哀叹自己的失手，或者啡摸一桩小小的成功；我从不往前看——除了想到来年冬天的打猎。马儿放青去了；从某种意义上说，我也是。
+我自己的精力主要花在俱乐部板球赛上。我每周总能打上三四场；一心想把每局击球平均分守在二十分上下——这远不容易，虽然也有一回大大的风光：代表巴特利对一拨顶平常的村庄投球，我凑足了一百分。那些长长的干爽日子、绿场地上来来往往的白色身影，如今看去，像是我往昔一切太平岁月的缩影。从巴特利穿田步行回家，或在敦布里奇郡球场一场高分大战之后、趁傍晚凉快坐车回去，我或者哀叹自己的失手，或者回味一桩小小的成功；我从不往前看——除了想到来年冬天的打猎。马儿放青去了；从某种意义上说，我也是。
 
-我时时陪伊芙琳姨母赴园会，照例参加推杆比赛——那是当年时兴的消遣。我一本正经绕着人家的草坪推球，搭档没准是位少校太太或牧师的女儿。在莫恩德尔乡绅家我赢过一只放大镜，另一回捧回一座旅行钟。伊芙琳姨母偏爱槌球，这下大为高兴；我在花境和紫杉篱之间的从容凯旋，更衬托出我对赛马奖杯独有的得意。在赫克斯托布尔上尉家苔痕斑斑、常绿成荫的草坪上，一场紧张的比赛决赛，我惜败于一柄象牙裁纸刀。
+我时时陪伊芙琳姨母赴园会，照例参加推杆比赛——那是当年时兴的消遣。我一本正经绕着人家的草坪推球，搭档没准是位少校太太或牧师的女儿。在莫恩德尔乡绅家我赢过一只放大镜，另一回捧回一座旅行钟。伊芙琳姨母偏爱槌球，这下大为高兴；我在花境和紫杉篱之间的从容凯旋，更衬托出我对赛马奖杯独有的得意。在赫克斯特布尔上尉家苔痕斑斑、常绿成荫的草坪上，一场紧张的比赛决赛，我惜败于一柄象牙裁纸刀。
 
 ===Original===
 
@@ -3278,13 +3281,13 @@ By the middle of September Dixon had got the horses up from grass. Cricket match
 
 ===Chinese===
 
-七月里一个周末，斯蒂芬来小住。炮兵生活没在他身上留下显见的改变。我们纵情怀旧了一番狩猎。先到谷仓嗅了嗅捆好的干草，又到围场端详科克伯德和哈卡威。我们叹息着盼一个湿润的好冬日清晨。斯蒂芬指望能"配属"到一支恰好驻扎在灵韦尔乡的炮兵队。关于新主人，他说不出什么，只知道已经落下个不知疲倦的实干家名声，很得庄稼人喜欢。为了他，我把对丹尼斯·米尔登的最初印象翻了出来——那时他还是个孩子，住在邓伯勒城堡。在我们心里，米尔登已经是个非常伟大的人物了。
+七月里一个周末，斯蒂芬来小住。炮兵生活没在他身上留下显见的改变。我们纵情怀旧了一番狩猎。先到谷仓嗅了嗅捆好的干草，又到围场端详科克伯德和哈卡威。我们叹息着盼一个湿润的好冬日清晨。斯蒂芬指望能“配属”到一支恰好驻扎在灵韦尔乡的炮兵队。关于新主人，他说不出什么，只知道已经落下个不知疲倦的实干家名声，很得庄稼人喜欢。为了他，我把对丹尼斯·米尔登的最初印象翻了出来——那时他还是个孩子，住在邓伯勒城堡。在我们心里，米尔登已经是个非常伟大的人物了。
 
 对那个夏天的记忆回来，像一只蜜蜂嗡嗡飞进一间拉着窗帘的、炎热午后的静屋。
 
 ---
 
-九月中旬，迪克森把马从草地里收了回来。板球赛过了季，可从六月底起一滴雨也没下。知更鸟在我家苹果园里哀声啭鸣，我手头的日子颇有些沉。燠热的午后，我骑着一匹懒洋洋的猎马出去若有所思地遛弯，韦尔德平原和林木坡地都罩着蓝雾。那年采啤酒花结束得早，快活的采花人已伴着手风琴的调子回了伦敦的贫民窟。我正盘算进一趟西区，到基普沃德父子店定一件短下摆猩红上衣和两条白马裤；克拉克斯韦尔则要给我做一双红木色靴口的长靴。我打算在开幕猎会上，以一名羽毛丰满的猎狐人嶄然露头角。
+九月中旬，迪克森把马从草地里收了回来。板球赛过了季，可从六月底起一滴雨也没下。知更鸟在我家苹果园里哀声啭鸣，我手头的日子颇有些沉。燠热的午后，我骑着一匹懒洋洋的猎马出去若有所思地遛弯，韦尔德平原和林木坡地都罩着蓝雾。那年采啤酒花结束得早，快活的采花人已伴着手风琴的调子回了伦敦的贫民窟。我正盘算进一趟西区，到基普沃德父子店定一件短下摆猩红上衣和两条白马裤；克拉克斯韦尔则要给我做一双红木色靴口的长靴。我打算在开幕猎会上，以一名羽毛丰满的猎狐人崭然露头角。
 
 ===Original===
 
@@ -3298,13 +3301,13 @@ The first morning I was there we got up at four o’clock, fortified ourselves w
 
 ===Chinese===
 
-那个秋天是一段焦灼。我巴望落叶、巴望十一月一日。九月晴暖天气里那点发光的忧郁，是序曲，不是挽歌。我对雾霭和丰熟的秋实只算半心半意地爱着。我不怕黑暗的冬天——只有失了青春、独居大城的人才会怕。对那惆怅的华美并非全无感觉、却对它的含义全然盲目，我干等着幼狐狩猎季结束。欧洲于我只是个名字，连日报上关于它的文字我都提不起劲读。可米德兰的幼狐狩猎我读得进：每周《马与猎犬》的版面上都有详详细细的报道。我别的兴味同这些回忆不相干，而且无论哪一样，都从属于我做运动家的抱负。
+那个秋天是一段焦灼。我巴望落叶、巴望十一月一日。九月晴暖天气里那点发光的忧郁，是序曲，不是挽歌。我对雾霭和丰熟的秋实只算半心半意地爱着。我不怕黑暗的冬天——只有失了青春、独居大城的人才会怕。对那惆怅的华美并非全无感觉、却对它的含义全然盲目，我干等着幼狐狩猎季结束。欧洲于我只是个名字，连日报上关于它的文字我都提不起劲读。可中部地区的幼狐狩猎我读得进：每周《马与猎犬》的版面上都有详详细细的报道。我别的兴味同这些回忆不相干，而且无论哪一样，都从属于我做运动家的抱负。
 
 不以为然的佩内特先生自上个冬天起没再来纠缠，眼下我的进项似乎也还够用。
 
 月底，斯蒂芬邀我住到牧师宅去。他从奥尔德肖特逃了出来，就要去他的新旅队报到——旅队正驻在灵韦尔乡。他的两个哥哥都还在海外为国效力。
 
-到那里的头一个早晨，我们四点起床，白煮蛋加可可垫了底，骑车去八英里外一处幼狐狩猎的集合地。地面还硬得像砖，我们决定给马腿省着点，看看凭我们这双"平脚板"能瞧见什么。鸡啼的朦胧变成了白昼；路面又白又干，空气里却有了秋味。我重又见到了米尔登，在一轮安静的橙红日头的斜光里：他骑一匹紧凑的小杂色马，站在雕有鹰兽的宅门外他的猎犬中间，俯身同一位健谈的看守密议。"队伍"由一位带着戴帽章马夫的小姐和一位骑着没剪毛、亢奋不安的四岁马的庄稼人组成。猎犬在宽阔的林带里把一只没经验的幼狐撵上撵下时，又来了几骑。清晨空气里第一阵振奋的合唱唤起我们的热忱之后，天很快燠热起来：我们被蚊蚋叮得喘着气来回跑，随后又跟着队伍转到大林子。
+到那里的头一个早晨，我们四点起床，白煮蛋加可可垫了底，骑车去八英里外一处幼狐狩猎的集合地。地面还硬得像砖，我们决定给马腿省着点，看看凭我们这双“平脚板”能瞧见什么。鸡啼的朦胧变成了白昼；路面又白又干，空气里却有了秋味。我重又见到了米尔登，在一轮安静的橙红日头的斜光里：他骑一匹紧凑的小杂色马，站在雕有鹰兽的宅门外他的猎犬中间，俯身同一位健谈的看守密议。“队伍”由一位带着戴帽章马夫的小姐和一位骑着没剪毛、亢奋不安的四岁马的庄稼人组成。猎犬在宽阔的林带里把一只没经验的幼狐撵上撵下时，又来了几骑。清晨空气里第一阵振奋的合唱唤起我们的热忱之后，天很快燠热起来：我们被蚊蚋叮得喘着气来回跑，随后又跟着队伍转到大林子。
 
 ===Original===
 
@@ -3322,13 +3325,11 @@ Soon afterwards the second-whip rode through the undergrowth encumbered with spa
 
 到十点钟，我们俩的早起热忱都跑光了；他们咬死了一只幼狐，另有一对钻进了兔穴。斯蒂芬告诉我，主人挖狐挖得发了狠——这一带（还有许多别处）狐狸太多，碍着后半个猎季的好戏。他在林中上上下下给猎犬打气，几次三番从我们身边过，却一心扑在活计上，几乎不看我们一眼。
 
-我们到兔穴时，起初只看得见他那件桑葚色旧上衣的背影；他的头和肩半埋在地下，刚放进去一只梗犬，正凝神细听地底下发闷的吠声。斯蒂芬同第一驭犬手威尔攀谈起来——那是他的老朋友，先前在本·特罗特（那位不中用的猎人）手下做第二驭犬手。
+我们到兔穴时，起初只看得见他那件桑葚色旧上衣的背影；他的头和肩半埋在地下，刚放进去一只梗犬，正凝神细听地底下发闷的吠声。斯蒂芬同第一驭犬手威尔攀谈起来——那是他的老朋友，先前在本·特罗特（那位不中用的猎人）手下做第二驭犬手。我不敢指望米尔登还记得我；可等他直起身、把一张快活的红脸转向我，我满怀谦卑的期待望着他。
 
-我不敢指望米尔登还记得我；可等他直起身、把一张快活的红脸转向我，我满怀谦卑的期待望着他。
+我白盼了：他的眼睛越过我落到了第一驭犬手身上，带着他猎基尔卡伦犬群时学来的临时爱尔兰腔嚷道：“他们扛铁锹也忒慢了，威尔！”
 
-我白盼了：他的眼睛越过我落到了第一驭犬手身上，带着他猎基尔卡伦犬群时学来的临时爱尔兰腔嚷道："他们扛铁锹也忒慢了，威尔！"
-
-说罢他抄起那根粗鞭梢的马鞭，把几只吵吵嚷嚷、探头探脑的母犬从兔洞边吹开，用那种没法落到纸上的猎人行话同它们讲话——看它们仰头望他的样子，分明句句都懂。"特林克特……好老姑娘……过来；雷利克；乌弗尔；邦妮贝尔；到那边去，游戏精……好个小游戏精"——中间夹着疼爱的插话，又对威尔说，那只温加尔开叫开得一流，一早上都顶在前头……"叫得多带动，是不是，小温加尔？"温加尔朝他蹦起来，直摇尾巴。
+说罢他抄起那根粗鞭梢的马鞭，把几只吵吵嚷嚷、探头探脑的母犬从兔洞边吹开，用那种没法落到纸上的猎人行话同它们讲话——看它们仰头望他的样子，分明句句都懂。“特林克特……好老姑娘……过来；雷利克；乌弗尔；邦妮贝尔；到那边去，游戏精……好个小游戏精”——中间夹着疼爱的插话，又对威尔说，那只温加尔开叫开得一流，一早上都顶在前头……“叫得多带动，是不是，小温加尔？”温加尔朝他蹦起来，直摇尾巴。
 
 不多时第二驭犬手驮着铁锹穿过灌木丛骑到，他们在斑驳的日影下脱了外衣，实实在在地挖将起来。铁锹掘土的咔嚓声、沙土的气味，同汗津津的犬群、马匹嚼着的碎蕨、狐狸那股冲鼻难忘的气味搅在一处。不管用意多么不人道，这是一幅和善的乡村图景。
 
@@ -3340,9 +3341,9 @@ Emboldened by this, I asked whether by any chance he remembered meeting me out w
 
 ===Chinese===
 
-那个九月的早晨我记得清清楚楚：我提出替一把铁锹，丹尼斯·米尔登看了看我，说："我是不是在哪儿见过你？"我怯生生地答，兴许在越野赛马上见过他。威尔提醒他我赢过猎群重量级，真像天意。米尔登随口说了句："那你那匹马准不坏。"
+那个九月的早晨我记得清清楚楚：我提出替一把铁锹，丹尼斯·米尔登看了看我，说：“我是不是在哪儿见过你？”我怯生生地答，兴许在越野赛马上见过他。威尔提醒他我赢过猎群重量级，真像天意。米尔登随口说了句：“那你那匹马准不坏。”
 
-受了这个鼓励，我问他可还记得差不多十四年前在邓伯勒猎群那里同我照过面。可他实在想不起来了。"你瞧，打那以后我见的新面孔忒多啦！"他快活地说，把蓝丝绒帽从冒汗的脑门上往上推了推。尽管如此，我一路跋涉回牧师宅，对自己这番提醒他"我这块无名的料"的功夫相当满意；斯蒂芬同我一样欢腾：新主人是个地道的一等好人。"身上没有一丝臭派头。"午饭时我们把这一切讲给洗耳恭听的牧师听时，我们俩的腔调说不定都带出了一点爱尔兰味。
+受了这个鼓励，我问他可还记得差不多十四年前在邓伯勒猎群那里同我照过面。可他实在想不起来了。“你瞧，打那以后我见的新面孔忒多啦！”他快活地说，把蓝丝绒帽从冒汗的脑门上往上推了推。尽管如此，我一路跋涉回牧师宅，对自己这番提醒他“我这块无名的料”的功夫相当满意；斯蒂芬同我一样欢腾：新主人是个地道的一等好人。“身上没有一丝臭派头。”午饭时我们把这一切讲给洗耳恭听的牧师听时，我们俩的腔调说不定都带出了一点爱尔兰味。
 
 ### II / 二
 ===Original===
@@ -3359,11 +3360,11 @@ Resplendent in my new red coat, and almost too much admired by Aunt Evelyn and M
 
 十月到了；旱象被四十八小时静静的雨解除；迪克森带着新剪毛机过了个痛快日子——那机器只需说一句：马童摇把手，其余迪克森全包。他这个猎季决定连马腿一起剪；灵韦尔这地方多荆棘，剪过的腿上荆棘不易漏看，而且比毛腿受看、干得也快。
 
-"只有蹩脚马夫才让马后跟皴裂"是他的格言之一。"只有懒马夫才用水冲泥"更不必说。
+“只有蹩脚马夫才让马后跟皴裂”是他的格言之一。“只有懒马夫才用水冲泥”更不必说。
 
 我们常谈起那位新主人，他早已是我三十英里外那片乐土的全部与总和。迪克森记得他清楚；一向把他看作年轻绅士的楷模。我不止一次盼着伊芙琳姨母这个斯文的门第能整个搬进那个狐狸多、水不死的郡里去。一则，倘若我老是装箱把科克伯德和哈卡威运去唐菲尔德、或长住牧师宅，迪克森未免太无趣；可只要我是个打猎的人，迪克森好像就已满足。
 
-我一身簇新的红上衣（伊芙琳姨母和米里亚姆把我夸得过了头），从邓姆布里奇搭早车去唐菲尔德赶开幕猎会。骑半小时马到犬舍，那里已聚起可观的一群人：骑马的、坐车的、步行的。白霜之后出了太阳，人人都想一睹新主人的风采。我的新上衣不过是万红丛中一点，我却自觉派头十足。熟面孔纷纷招呼我；小跑着去遛佩西种植园时，老迪尔伯恩先生穿着褪色的红上衣、蓝白点鸟眼领巾，颠颠地赶在我旁边。"这马背上该换你们这些小伙子才是！"他嚷道。"跳得太高，我这样的老废物吃不消；从没见它失过蹄，灵得像猫——（驾住，行不行！）"……他那匹灵巧的猎马刚在石头上重重绊了一下。
+我一身簇新的红上衣（伊芙琳姨母和米里亚姆把我夸得过了头），从敦布里奇搭早车去唐菲尔德赶开幕猎会。骑半小时马到犬舍，那里已聚起可观的一群人：骑马的、坐车的、步行的。白霜之后出了太阳，人人都想一睹新主人的风采。我的新上衣不过是万红丛中一点，我却自觉派头十足。熟面孔纷纷招呼我；小跑着去遛佩西种植园时，老迪尔伯恩先生穿着褪色的红上衣、蓝白点鸟眼领巾，颠颠地赶在我旁边。“这马背上该换你们这些小伙子才是！”他嚷道。“跳得太高，我这样的老废物吃不消；从没见它失过蹄，灵得像猫——（驾住，行不行！）”……他那匹灵巧的猎马刚在石头上重重绊了一下。
 
 ===Original===
 
@@ -3375,7 +3376,7 @@ Mr. Dearborn remarked, when we lost sight of him in the crowd outside the cover
 
 他把我引见给他另一边一位和气的人物——考斯雷克庄的贝勒比先生。贝勒比先生骑一匹毛躁、母羊脖、腰软的暗黄母马。他一把沙色乱须，一身崭新的衣裳穿得处处不对，像是慌忙间套上的——宽松的黑大衣扣子半开——马刺从宽松的漆皮靴上往下坠——上浆领巾上那枚马蹄形别针摇摇欲坠——剪坏了的白灯芯绒马裤；外加一根长得可笑、没有鞭梢的手杖式猎鞭。鞍后捆着一件卷起的胶布雨衣。他戴苔绿色绒线手套，母马的笼头上缀一条黄黑条纹漆皮的额革。
 
-后来在林子外的人堆里望不见他时，迪尔伯恩先生说，这人生得古怪，在明辛巷却是位有热钱的人物。"在东方发了大财；刚来我们乡下住；听说给宅子接了个台球房；这种人没准肯出五十镑订费，就怕不会骑马。他那匹黄马，撒开跑起来像火车，一到栅栏跟前就刨蹄子。她的底细我全知道——他夏天从我一个邻居手里买的。可惜没问问我的意见。要不然我这一匹一百二十镑就让给他。这一匹是十足的保险锁；你叫它跳房子它都跳！"
+后来在林子外的人堆里望不见他时，迪尔伯恩先生说，这人生得古怪，在明辛巷却是位有热钱的人物。“在东方发了大财；刚来我们乡下住；听说给宅子接了个台球房；这种人没准肯出五十镑订费，就怕不会骑马。他那匹黄马，撒开跑起来像火车，一到栅栏跟前就刨蹄子。她的底细我全知道——他夏天从我一个邻居手里买的。可惜没问问我的意见。要不然我这一匹一百二十镑就让给他。这一匹是十足的保险锁；你叫它跳房子它都跳！”
 
 ===Original===
 
@@ -3387,9 +3388,9 @@ Embarrassed by his effusive acknowledgments I did my best to avoid him during th
 
 ===Chinese===
 
-无巧不巧，考斯雷克庄的新主人恰好供给了那天我记得最活的一场热闹——用本地报那位书记的说法，那天"气味不帮忙"。佩西种植园里翻出一只狐（有人暗示是佩西先生放的——他是个骑得凶的庄稼人，信奉开幕日也该给步行的人一点乐子）。大队人马绕林子外圈抢道，我却自作聪明，走了里面一条草道。贝勒比先生在我前面不远处疾驰；帽子靠一根带子吊在背上蹦跳，他分明跑得比自己打算的快。前头有人推开种植园的门出去了，我们逼近时，敞开的门正缓缓荡回来。胜负难料：是贝勒比先生，还是那扇门。我贴着他的左侧偷步赶上去，恰到火候，用左手抵住门。贝勒比先生从门缝里射了出去，右膝盖险险擦过门柱。我这边不过是举手之劳，因为科克伯德服服帖帖，而且照例，这桩买卖它同主人一样门儿清。贝勒比先生那趟不由自主的特快专列继续冲过一块垄沟田，扑向一道弱篱，猛一偏，整个人射到马脖子的半截上，僵住不动了——这厢科克伯德正顺势一跃而过。
+无巧不巧，考斯雷克庄的新主人恰好供给了那天我记得最活的一场热闹——用本地报那位书记的说法，那天“气味不帮忙”。佩西种植园里翻出一只狐（有人暗示是佩西先生放的——他是个骑得凶的庄稼人，信奉开幕日也该给步行的人一点乐子）。大队人马绕林子外圈抢道，我却自作聪明，走了里面一条草道。贝勒比先生在我前面不远处疾驰；帽子靠一根带子吊在背上蹦跳，他分明跑得比自己打算的快。前头有人推开种植园的门出去了，我们逼近时，敞开的门正缓缓荡回来。胜负难料：是贝勒比先生，还是那扇门。我贴着他的左侧偷步赶上去，恰到火候，用左手抵住门。贝勒比先生从门缝里射了出去，右膝盖险险擦过门柱。我这边不过是举手之劳，因为科克伯德服服帖帖，而且照例，这桩买卖它同主人一样门儿清。贝勒比先生那趟不由自主的特快专列继续冲过一块垄沟田，扑向一道弱篱，猛一偏，整个人射到马脖子的半截上，僵住不动了——这厢科克伯德正顺势一跃而过。
 
-佩西先生的狐狸在半英里外钻了阴沟之后，贝勒比先生重新露面，把他的感激劈头盖脸砸向我。他实在不知道怎样谢才够、怎样贺才配——他一口咬定那是我的"马术丰功"。据他说，这是他多年来最惊险的一遭，上一次还是多年前在萨里，他坐狗车（双轮轻便马车）从陡坡上惊走。他回忆起那个可怕时刻的心潮起伏。"我是跳下去呢，还是坐着不动？我跳下去了！那几秒吓人的光景，我一辈子忘不了！"
+佩西先生的狐狸在半英里外钻了阴沟之后，贝勒比先生重新露面，把他的感激劈头盖脸砸向我。他实在不知道怎样谢才够、怎样贺才配——他一口咬定那是我的“马术丰功”。据他说，这是他多年来最惊险的一遭，上一次还是多年前在萨里，他坐狗车（双轮轻便马车）从陡坡上惊走。他回忆起那个可怕时刻的心潮起伏。“我是跳下去呢，还是坐着不动？我跳下去了！那几秒吓人的光景，我一辈子忘不了！”
 
 被他的千恩万谢弄得很窘，那一天余下的时间我尽力躲他，他却时时刻刻黏着我，凑巧在近旁的每个人都不得不听一遍我那了不起的马术丰功。
 
@@ -3405,9 +3406,9 @@ And our amateur huntsman, as I afterwards discovered, knew exactly what he was d
 
 ===Chinese===
 
-"就差一秒！我真觉得谢斯顿先生救了我的命！"他冲约翰·拉迪莫尔爵士感叹——那是个沉稳而相当排外的大地主，带着一位上了年纪的女儿，亦步亦趋、稳稳当当地跟着猎犬。这位乡绅老爷客气地听完了故事；我却自觉像个傻子，所以等他从一个鳄鱼皮匣子里硬塞给我一支约莫八英寸长的雪茄、颠颠地回考斯雷克庄去之后，我望着他的背影大大松了口气。
+“就差一秒！我真觉得舍尔斯顿先生救了我的命！”他冲约翰·拉迪莫尔爵士感叹——那是个沉稳而相当排外的大地主，带着一位上了年纪的女儿，亦步亦趋、稳稳当当地跟着猎犬。这位乡绅老爷客气地听完了故事；我却自觉像个傻子，所以等他从一个鳄鱼皮匣子里硬塞给我一支约莫八英寸长的雪茄、颠颠地回考斯雷克庄去之后，我望着他的背影大大松了口气。
 
-我回到巴特利，同米尔登连一句话也没搭上。每次望见他，他都是一脸的没有表情，除了他的猎犬和猎犬的动静，仿佛世上再无他物。倒是奈杰尔·克罗普莱迪对他直呼教名，叫人以为打从他接手这片乡野起，自己就一刻离不得。只怕克罗普莱迪这人有那么一点小小的势利。
+我回到巴特利，同米尔登连一句话也没搭上。每次望见他，他都是一脸的没有表情，除了他的猎犬和猎犬的动静，仿佛世上再无他物。倒是奈杰尔·克罗普拉迪对他直呼教名，叫人以为打从他接手这片乡野起，自己就一刻离不得。只怕克罗普拉迪这人有那么一点小小的势利。
 
 一连几个星期，米尔登都高不可攀，虽然我勤勤恳恳跟着他的猎犬出猎，从沃特曼那些硬腿的雇马身上，足额榨取三十五先令的价。这份钱里包括好几回帽着地的重摔，我倒颇引以为荣，因为我唯一的目的就是让主人看看我的热忱。到圣诞为止，猎犬的战绩平平；气味坏，可我偷听到不少怨言（多半出自不敢闯的骑手），说米尔登是个慢性子猎人。他确实看上去不慌不忙，可只要一天跳够了许多，我自己总是满意的。
 
@@ -3421,9 +3422,9 @@ Denis Milden refused to lift his hounds unless he was obliged to do so, and in t
 
 ===Chinese===
 
-随后不久，他在拉格比猎犬拍卖会上买下二十五对没开过猎的母犬；于是，灵韦尔自繁的小狗从寄养户家回来之后，他带着足足三十七对没开猎的犬只开局。在真正懂行的人看来，他这套耐心的做法，同前任猎人那种毛毛躁躁、东轰西赶、吹号乱问"往哪边去了？"的做派，正是可喜的对照。
+随后不久，他在拉格比猎犬拍卖会上买下二十五对没开过猎的母犬；于是，灵韦尔自繁的小狗从寄养户家回来之后，他带着足足三十七对没开猎的犬只开局。在真正懂行的人看来，他这套耐心的做法，同前任猎人那种毛毛躁躁、东轰西赶、吹号乱问“往哪边去了？”的做派，正是可喜的对照。
 
-丹尼斯·米尔登除非万不得已，绝不提他的犬；就这样，他教会它们在刁钻的气味上自打猎，不指望帮手。它们学会了贴着地皮走；米尔登一天天看着它们，把一条勉强能用的线路——狐狸在它们前头半个钟头的线路——一点一点磨出来；队伍里的挑剔话、"热心人"高声奉送的"狐狸往那边去了"，他一概装聋。这样做的结果是：圣诞之后，气味一转好，这批骨架轻巧的母犬打起猎来如疯如魔；用他自己的话说，"一路尖叫着飞"，两群里他实在拿不定哪一队更好——大母犬还是小母犬。大母犬把一只老公狐从巴塞特林里撵出来、五十分钟快猎只一次停顿、六英里直线跑遍星期一乡野的精华、把它咬死之后，小母犬又高出一头：从山上一大片金雀花丛里，来了一场真正漂亮的狩猎。发牢骚的那一伙如今忘了自己发过的每一个字，一时间连发牢骚的本事都使不出来了。可真正的高人，比如约翰·拉迪莫尔爵士和弗雷德·巴扎韦，彼此结论似的点点头，仿佛在说：这不就是我们一直料定的么。
+丹尼斯·米尔登除非万不得已，绝不提他的犬；就这样，他教会它们在刁钻的气味上自打猎，不指望帮手。它们学会了贴着地皮走；米尔登一天天看着它们，把一条勉强能用的线路——狐狸在它们前头半个钟头的线路——一点一点磨出来；队伍里的挑剔话、“热心人”高声奉送的“狐狸往那边去了”，他一概装聋。这样做的结果是：圣诞之后，气味一转好，这批骨架轻巧的母犬打起猎来如疯如魔；用他自己的话说，“一路尖叫着飞”，两群里他实在拿不定哪一队更好——大母犬还是小母犬。大母犬把一只老公狐从巴塞特林里撵出来、五十分钟快猎只一次停顿、六英里直线跑遍星期一乡野的精华、把它咬死之后，小母犬又高出一头：从山上一大片金雀花丛里，来了一场真正漂亮的狩猎。发牢骚的那一伙如今忘了自己发过的每一个字，一时间连发牢骚的本事都使不出来了。可真正的高人，比如约翰·拉迪莫尔爵士和弗雷德·巴扎韦，彼此结论似的点点头，仿佛在说：这不就是我们一直料定的么。
 
 ===Original===
 
@@ -3433,9 +3434,9 @@ Fred Buzzaway, whose name has just cropped up casually, was a totally different 
 
 ===Chinese===
 
-弗雷德·巴扎韦——这名字刚巧冒出来——同那位寡言的乡绅约翰·拉迪莫尔爵士（拉普沃斯园的主人）是截然两路的运动家。弗雷德·巴扎韦天生爱说笑，是个蓝下巴、狗脸的单身汉，穿戴永远像今天要下倾盆大雨。圆顶礼帽压到耳朵根；深色马裤呢上衣、结实的棕马裤；紧窄寒酸的领巾——这就是他的行头，晴雨如一。此刻我还看得见他：溅满泥，衣领竖起，脑袋顶着斜扫的雨。他的靴子通常带泥，因为他有个可嘉的习惯——动不动就下马让马歇脚；慢狩猎时常见他牵着马走，甚至跟着马跑。他步下极利索；不跟骑犬的日子，他就跟着一群步行猎兔犬。猎鹿他瞧不上："一群蠢驴猎一头装车的蠢驴。"是他的考语。年轻时巴扎韦取得过律师资格。朋友们总说，他到了律师学院只要了一瓶巴斯啤酒，发觉走错了门，就再没回去过。由此可以推知，他对好酒有一种健全的信仰。
+弗雷德·巴扎韦——这名字刚巧冒出来——同那位寡言的乡绅约翰·拉迪莫尔爵士（拉普沃斯园的主人）是截然两路的运动家。弗雷德·巴扎韦天生爱说笑，是个蓝下巴、狗脸的单身汉，穿戴永远像今天要下倾盆大雨。圆顶礼帽压到耳朵根；深色马裤呢上衣、结实的棕马裤；紧窄寒酸的领巾——这就是他的行头，晴雨如一。此刻我还看得见他：溅满泥，衣领竖起，脑袋顶着斜扫的雨。他的靴子通常带泥，因为他有个可嘉的习惯——动不动就下马让马歇脚；慢狩猎时常见他牵着马走，甚至跟着马跑。他步下极利索；不跟骑犬的日子，他就跟着一群步行猎兔犬。猎鹿他瞧不上：“一群蠢驴猎一头装车的蠢驴。”是他的考语。年轻时巴扎韦取得过律师资格。朋友们总说，他到了律师学院只要了一瓶巴斯啤酒，发觉走错了门，就再没回去过。由此可以推知，他对好酒有一种健全的信仰。
 
-"啤酒配猎兔正好，"他常说，"可猎狐过后，我觉得需要点更冲的。"
+“啤酒配猎兔正好，”他常说，“可猎狐过后，我觉得需要点更冲的。”
 
 ===Original===
 
@@ -3445,9 +3446,9 @@ As might be imagined, he was by no means difficult to get to know. At first I wa
 
 ===Chinese===
 
-我的猎狐相识里寡言的似乎不多，而巴扎韦，我看，论起经久不衰的健谈，还要盖过他们全体。他喜欢发表观感，观感又精到又家常。他属于那种人：断定被追的狐狸往哪边去了时的自信，只有他跑完一阵疾驰之后对沿途地势的专家级熟稔堪与匹敌。他对本地小地形的亲密，我认识的没人赶得上。哪怕刚跟完邻郡的一群犬，他也能像钟表一样把一路教区名背下来。问他今天过得怎么样，他答："在克拉基特小林找到的，兜了两圈，从霍格斯泰出，过老壕道，进沃索尔林；它试了主洞，又进卡德尔伍德园子；沿班克斯一线进霍克斯拉夫，又从班克斯折回园子，左手过沃索尔林……"滔滔不绝，叫人几乎相信骑狐狸的不是他那匹价廉物美、任劳任怨的猎马，而是他本人。
+我的猎狐相识里寡言的似乎不多，而巴扎韦，我看，论起经久不衰的健谈，还要盖过他们全体。他喜欢发表观感，观感又精到又家常。他属于那种人：断定被追的狐狸往哪边去了时的自信，只有他跑完一阵疾驰之后对沿途地势的专家级熟稔堪与匹敌。他对本地小地形的亲密，我认识的没人赶得上。哪怕刚跟完邻郡的一群犬，他也能像钟表一样把一路教区名背下来。问他今天过得怎么样，他答：“在克拉基特小林找到的，兜了两圈，从霍格斯泰出，过老壕道，进沃索尔林；它试了主洞，又进卡德尔伍德园子；沿班克斯一线进霍克斯拉夫，又从班克斯折回园子，左手过沃索尔林……”滔滔不绝，叫人几乎相信骑狐狸的不是他那匹价廉物美、任劳任怨的猎马，而是他本人。
 
-不难想象，要结识他毫不费事。起初我倒有点怕他：只要我在他近旁，他就动静不断：不是贴在我马后催"向前赶"，就是朝掉队的猎犬甩鞭子，要么跳栏时冲他的马大吼"抬起来"，我总觉得下一个挨吼的就是我。可我很快就发现这是个多么快活的货色，进而成了他最忠实的听众之一。不必说，他同主人熟不拘礼；正是托他的福，我朝真正结识米尔登迈出了第一步。
+不难想象，要结识他毫不费事。起初我倒有点怕他：只要我在他近旁，他就动静不断：不是贴在我马后催“向前赶”，就是朝掉队的猎犬甩鞭子，要么跳栏时冲他的马大吼“抬起来”，我总觉得下一个挨吼的就是我。可我很快就发现这是个多么快活的货色，进而成了他最忠实的听众之一。不必说，他同主人熟不拘礼；正是托他的福，我朝真正结识米尔登迈出了第一步。
 
 ===Original===
 
@@ -3463,15 +3464,15 @@ Milden tucked his horn into the case on his saddle. “Beat, was he? We’ll cat
 
 ===Chinese===
 
-巴扎韦属于那一小撮有特权（或者说脸皮厚）的人：有时可以沿着大路骑在猎人旁边——虽然米尔登那副神不守舍的样子并不鼓励交谈。我不止一回在犬队去集合地的路上赶上他们，但总是不声不响缀在队尾；队伍里有三个副马夫，其中一个袋子里装着一只梗犬。我腼腆到这般地步：在集合地同米尔登擦肩而过，都不敢道一声早安。可十二月中旬的一天，我骑着一匹沃特曼的雇马撑到了散场；往常我总要提早些回唐菲尔德赶火车，可那天天黑得早，猎犬在大林子里跑了一整天，还换了几回狐狸。米尔登站在马镫上吹号；第一驭犬手用鞭子一点一点数着犬，像在指挥一支弦乐队。巴扎韦对着小酒瓶长饮了一口；旁人都回家了。威尔报数：除了"纯洁"，全到。
+巴扎韦属于那一小撮有特权（或者说脸皮厚）的人：有时可以沿着大路骑在猎人旁边——虽然米尔登那副神不守舍的样子并不鼓励交谈。我不止一回在犬队去集合地的路上赶上他们，但总是不声不响缀在队尾；队伍里有三个副马夫，其中一个袋子里装着一只梗犬。我腼腆到这般地步：在集合地同米尔登擦肩而过，都不敢道一声早安。可十二月中旬的一天，我骑着一匹沃特曼的雇马撑到了散场；往常我总要提早些回唐菲尔德赶火车，可那天天黑得早，猎犬在大林子里跑了一整天，还换了几回狐狸。米尔登站在马镫上吹号；第一驭犬手用鞭子一点一点数着犬，像在指挥一支弦乐队。巴扎韦对着小酒瓶长饮了一口；旁人都回家了。威尔报数：除了“纯洁”，全到。
 
-"这该死的纯洁！"米尔登咕哝道；话音未落，纯洁便悔罪似的从林荫里钻了出来，一行人马沿着巷子开拔了。
+“这该死的纯洁！”米尔登咕哝道；话音未落，纯洁便悔罪似的从林荫里钻了出来，一行人马沿着巷子开拔了。
 
-就这样，我发现自己夹在犬群当中，同巴扎韦和主人一路默默骑行。前头，《南方日报》的狩猎通讯员"上横档"骑着自行车摇摇晃晃，从第二驭犬手——一个忧郁的青年，叫比尔·杜兰特——嘴里攒材料；此人被分到的几匹马害得日子更无欢可言，尤其胯下这匹鲱鱼肚皮的花斑马——听他抱怨过，这马"跳木栏邪门地糟"。
+就这样，我发现自己夹在犬群当中，同巴扎韦和主人一路默默骑行。前头，《南方日报》的狩猎通讯员“上横档”骑着自行车摇摇晃晃，从第二驭犬手——一个忧郁的青年，叫比尔·杜兰特——嘴里攒材料；此人被分到的几匹马害得日子更无欢可言，尤其胯下这匹鲱鱼肚皮的花斑马——听他抱怨过，这马“跳木栏邪门地糟”。
 
-"唉，主人，"巴扎韦搭话，"考利斯林里惊起那只新狐狸，您可真是倒霉透顶！我瞧见您追的那只往丹赫斯特树篱回去了，它累成那样，我几乎能亲手逮住它。"
+“唉，主人，”巴扎韦搭话，“考利斯林里惊起那只新狐狸，您可真是倒霉透顶！我瞧见您追的那只往丹赫斯特树篱回去了，它累成那样，我几乎能亲手逮住它。”
 
-米尔登把号收进鞍上的皮套。"累，是吗？下回我们逮住它，你放心。狐狸短了，我们就*拿你*打猎。我敢说，你身后留下的味儿准够劲！"
+米尔登把号收进鞍上的皮套。“累，是吗？下回我们逮住它，你放心。狐狸短了，我们就*拿你*打猎。我敢说，你身后留下的味儿准够劲！”
 
 ===Original===
 
@@ -3481,9 +3482,7 @@ We got to Clumpton crossroads and he said good night. Buzzaway and I trotted bri
 
 ===Chinese===
 
-巴扎韦咧嘴一笑，那份受用，像领受了天下最风雅的恭维。他那条舌头唧唧呱呱说个不停，全不管对方爱答不理。想想他一天喊掉的那许多嗓子，米尔登沉默些、宁可嚼一块用纸捻从口袋里掏出来的大块褐色饼干，也就不足为奇了。
-
-不过后来他还是转向我，问我回去远不远。听说我住在邻郡三十英里外，他说我"跑这么老远，准是迷得不行"，我心里一热。可这同接下来的话一比又算不得什么了："我告诉你，你哪天高兴跟犬，我可以安排你住犬舍。晚上那儿静得吓人，有个人说话我求之不得。前一天给我寄张明信片就行；愿意的话把马也带来；要是骑沃特曼那些驽马，你总有法子从唐菲尔德摸过来。"他用鞭柄挠了挠我那匹雇马的脖子。"它们没白吃草料，是不是？这匹可怜的老货前天也出了工，我知道，因为兵营里哪个傻小子骑着它，一头栽进我的犬群正当中。那些大兵别那么疯跳就好了。他们出场就为这一个！"
+巴扎韦咧嘴一笑，那份受用，像领受了天下最风雅的恭维。他那条舌头唧唧呱呱说个不停，全不管对方爱答不理。想想他一天喊掉的那许多嗓子，米尔登沉默些、宁可嚼一块用纸捻从口袋里掏出来的大块褐色饼干，也就不足为奇了。不过后来他还是转向我，问我回去远不远。听说我住在邻郡三十英里外，他说我“跑这么老远，准是迷得不行”，我心里一热。可这同接下来的话一比又算不得什么了：“我告诉你，你哪天高兴跟犬，我可以安排你住犬舍。晚上那儿静得吓人，有个人说话我求之不得。前一天给我寄张明信片就行；愿意的话把马也带来；要是骑沃特曼那些驽马，你总有法子从唐菲尔德摸过来。”他用鞭柄挠了挠我那匹雇马的脖子。“它们没白吃草料，是不是？这匹可怜的老货前天也出了工，我知道，因为兵营里哪个傻小子骑着它，一头栽进我的犬群正当中。那些大兵别那么疯跳就好了。他们出场就为这一个！”
 
 到了克拉姆普顿十字路口，他道了晚安。巴扎韦和我冒着毛毛雨，小跑着奔唐菲尔德去。我简直不敢相信，我竟被邀去犬舍小住；同伴讲他上季住在兄弟家、跟科茨沃尔德犬群的一天，我听得心不在焉。照平常我准觉得有意思，可我到手的唯一情报只是：科茨沃尔德看看犬打猎还算不坏，灵韦尔却既要胆子又要脑子，而他别无所求。随后同他分手，咔哒咔哒进了沃特曼家的石子院子。
 
@@ -3498,7 +3497,7 @@ Staying at the Kennels was the most significant occasion my little world could o
 
 快到圣诞了，天气还暖。那之后一个星期，我写了一封简短的信，自荐星期三打猎之后到灵韦尔做客——集合地离犬舍只有几英里。在家里，我对自己在运动界这步高升一个字不提，由伊芙琳姨母默认我去霍德利牧师宅。等真去过了犬舍，我可以谈它，之前不行。这么大的事，不能拿来闲聊，连迪克森也蒙在鼓里。伊芙琳姨母对丹尼斯·米尔登表现出恰到好处的兴趣，记得他当年是个多么俊秀的少年，还记得她做姑娘时在北安普敦郡同他家的人打过交道——一户有名的运动人家，宅子很大，她想是在戴文特里附近。我有时巴望自己家也是那样；我那存在的架子显得太寒素，而我渴望同那个狩猎机体牢牢长在一起——那时我以为，世上只此一家值得加入。而它也确乎（虽然圈子有限）是一个界线分明的世界——我们多数人都抱住这个念头不放，除非碰巧是超验的思想家。
 
-住犬舍是我那小世界所能给我的最隆重的一遭；为让科克伯德分享我这尘世的升迁，我把它也带了去。我那张矜持的小简帖，换来丹尼斯一封热络的信：他乐意见我，还细细交代了行李如何从唐菲尔德取送犬舍。他嘱咐务必给马带条毯子，说他那儿"衣物忒紧"。我的行李将由"肉车"运去——那天车正好在唐菲尔德。他肯这样费心叫我吃惊，因为我还没领教他办事的周详彻底。
+住犬舍是我那小世界所能给我的最隆重的一遭；为让科克伯德分享我这尘世的升迁，我把它也带了去。我那张矜持的小简帖，换来丹尼斯一封热络的信：他乐意见我，还细细交代了行李如何从唐菲尔德取送犬舍。他嘱咐务必给马带条毯子，说他那儿“衣物忒紧”。我的行李将由“肉车”运去——那天车正好在唐菲尔德。他肯这样费心叫我吃惊，因为我还没领教他办事的周详彻底。
 
 ===Original===
 
@@ -3508,9 +3507,9 @@ Yet I find it easy enough to recover a few minutes of that grey southwesterly mo
 
 ===Chinese===
 
-那天的打猎我一点也不记得了；日记里照例的一条简记倒把事实钉住：集合地在"大麦垛"，"在皮尔顿灌木和克拉姆普顿柳林找到狐，气味烂透，两处都没搞出什么名堂。下午雨很大；从特罗杰林出来一场近两小时的好猎；四点二十五分在巴塞特林把犬拦住。"结尾那四个字"宿于犬舍"，如今看去是对那桩大事一番多么冷清的浓缩。可我那时哪里想得到，我的运动经历有朝一日会被征用来写书；倘若预见到今天这番把钟表——不，把日历——从1928年拨回1911年的努力，我准会大吃一惊。
+那天的打猎我一点也不记得了；日记里照例的一条简记倒把事实钉住：集合地在“大麦垛”，“在皮尔顿灌木和克拉姆普顿柳林找到狐，气味烂透，两处都没搞出什么名堂。下午雨很大；从特罗杰林出来一场近两小时的好猎；四点二十五分在巴塞特林把犬拦住。”结尾那四个字“宿于犬舍”，如今看去是对那桩大事一番多么冷清的浓缩。可我那时哪里想得到，我的运动经历有朝一日会被征用来写书；倘若预见到今天这番把钟表——不，把日历——从1928年拨回1911年的努力，我准会大吃一惊。
 
-不过，那个灰蒙蒙的西南风早晨的几分钟，我找回来毫不费力：骑马的散成一小撮一小撮匆匆赶路，十二月的空气因追逐的兴奋而发颤，猎犬在一阵短短的停顿之后重新咬上线时，猎人那声鼓劲的吆喝仿佛叫暗绿的田野都应了起来。它们涌着去了，掠过半淹的草场，溅起一朵朵小小的水花。科克伯德飞过一道起跳侧带水沟的栅栏。"活着、而且紧跟在猎场上，多带劲，"我想着，沿着一片绿园子结实的草皮疾冲，掠过一幢安妮女王式的四方粉墙宅子的正面——窗户空茫，烟囱无烟——还有一座带草坪和修剪紫杉篱的规整花园，斜向一道隐垣。一尊石像瞪着我，我心想，这宅子初建时住的是谁。"我正骑过从前"，我想——做梦也想不到有一天我会把这一刻写到纸上；做梦也想不到，我会把这部我当年那样怯生生误闯过来的、简单事物的编年史，修润提炼成今天的模样。
+不过，那个灰蒙蒙的西南风早晨的几分钟，我找回来毫不费力：骑马的散成一小撮一小撮匆匆赶路，十二月的空气因追逐的兴奋而发颤，猎犬在一阵短短的停顿之后重新咬上线时，猎人那声鼓劲的吆喝仿佛叫暗绿的田野都应了起来。它们涌着去了，掠过半淹的草场，溅起一朵朵小小的水花。科克伯德飞过一道起跳侧带水沟的栅栏。“活着、而且紧跟在猎场上，多带劲，”我想着，沿着一片绿园子结实的草皮疾冲，掠过一幢安妮女王式的四方粉墙宅子的正面——窗户空茫，烟囱无烟——还有一座带草坪和修剪紫杉篱的规整花园，斜向一道隐垣。一尊石像瞪着我，我心想，这宅子初建时住的是谁。“我正骑过从前”，我想——做梦也想不到有一天我会把这一刻写到纸上；做梦也想不到，我会把这部我当年那样怯生生误闯过来的、简单事物的编年史，修润提炼成今天的模样。
 
 ===Original===
 
@@ -3522,7 +3521,7 @@ Welcomed by barks from an elderly Aberdeen and a slim white fox-terrier with a b
 
 ===Chinese===
 
-可一天的狩猎总有尽头，我得看着自己颠颠地骑回犬舍去：浑身湿透，却因为同猎群的建制暂时合为一体而暗暗满足；天也扫得干干净净，雨云已随风跑了。很快我们经过村中草地；离犬舍四分之一英里，丹尼斯·米尔登吹起一声悠长颤动的号音，通知犬夫和马夫长：我们到家了。从树下一扇门里转进去，丹尼斯搭起的那一长排活动散放厩外，已有人提着晃荡的马厩灯等着，灯光在他们的红球衣上闪动。他和他的驭犬手飞身下马，进犬舍院子，走进挤挤挨挨的犬群。他嘱咐我自己进屋吃茶、洗澡。科克伯德被牵进一间散放厩，马夫长米斯顿冷眼督着——一个粗声粗气、不爱搭话的人，穿一件长而脏的白犬舍褂。科克伯德晃晃脑袋，乐得卸掉笼头。随后它低下头，我给它扯了一会儿耳朵——大多数马疲了都受用这一手。这地方弥漫着燕麦片和煮马肉的气味；犬群的喧嚷一路送我，我僵硬地摸黑走过一道小门，来到那座旧木造猎人屋——我们叫它"木头棚子"——的正门前。
+可一天的狩猎总有尽头，我得看着自己颠颠地骑回犬舍去：浑身湿透，却因为同猎群的建制暂时合为一体而暗暗满足；天也扫得干干净净，雨云已随风跑了。很快我们经过村中草地；离犬舍四分之一英里，丹尼斯·米尔登吹起一声悠长颤动的号音，通知犬夫和马夫长：我们到家了。从树下一扇门里转进去，丹尼斯搭起的那一长排活动散放厩外，已有人提着晃荡的马厩灯等着，灯光在他们的红球衣上闪动。他和他的驭犬手飞身下马，进犬舍院子，走进挤挤挨挨的犬群。他嘱咐我自己进屋吃茶、洗澡。科克伯德被牵进一间散放厩，马夫长米斯顿冷眼督着——一个粗声粗气、不爱搭话的人，穿一件长而脏的白犬舍褂。科克伯德晃晃脑袋，乐得卸掉笼头。随后它低下头，我给它扯了一会儿耳朵——大多数马疲了都受用这一手。这地方弥漫着燕麦片和煮马肉的气味；犬群的喧嚷一路送我，我僵硬地摸黑走过一道小门，来到那座旧木造猎人屋——我们叫它“木头棚子”——的正门前。
 
 ---
 
@@ -3534,7 +3533,7 @@ Sitting in the poky little living-room on the ground floor, I was surrounded by 
 
 ===Chinese===
 
-坐在楼下那间局促的小起居室里，我被他的随身家当团团围着。有几张照片，多半银框，是他伊顿和牛津的同窗，清一色猎装或赛马装；墙上挂着一排画法平平的马像，都是他养过的；还有一幅大合影，四只犬，得过彼得伯勒犬展一等奖。另有一幅彩色素描，画他自己赢大学障碍赛。几部标准的运动书（包括林赛·戈登的诗集和皮面的《猎犬血统登记簿》）装满一只小书架。写字桌上的信件文件码得整整齐齐。餐具柜上摆着赛马奖杯，还有一只巨大的银盘，"基尔卡伦猎群全体敬赠，以志其对主人任内所示运动之感谢"。画框之间缀着几张狐狸头，白字小楷标着毙命的地名与日期；一两条狐狸尾掖在画框后；一只狐爪镶成了裁纸刀柄。最后（屋里也只剩得下这一点地方）一架立式钢琴带自动演奏装置，证明他还爱点音乐。一张德沃夏克《自新大陆》的唱片，似乎是他同欧洲的唯一纽带。但论出洋，他还比我强：他去过一趟布达佩斯打马球赛。（这是晚饭时他告诉我的，当时我们正说着英国人何等优于一切外国人。）
+坐在楼下那间局促的小起居室里，我被他的随身家当团团围着。有几张照片，多半银框，是他伊顿和牛津的同窗，清一色猎装或赛马装；墙上挂着一排画法平平的马像，都是他养过的；还有一幅大合影，四只犬，得过彼得伯勒犬展一等奖。另有一幅彩色素描，画他自己赢大学障碍赛。几部标准的运动书（包括林赛·戈登的诗集和皮面的《猎犬血统登记簿》）装满一只小书架。写字桌上的信件文件码得整整齐齐。餐具柜上摆着赛马奖杯，还有一只巨大的银盘，“基尔卡伦猎群全体敬赠，以志其对主人任内所示运动之感谢”。画框之间缀着几张狐狸头，白字小楷标着毙命的地名与日期；一两条狐狸尾掖在画框后；一只狐爪镶成了裁纸刀柄。最后（屋里也只剩得下这一点地方）一架立式钢琴带自动演奏装置，证明他还爱点音乐。一张德沃夏克《自新大陆》的唱片，似乎是他同欧洲的唯一纽带。但论出洋，他还比我强：他去过一趟布达佩斯打马球赛。（这是晚饭时他告诉我的，当时我们正说着英国人何等优于一切外国人。）
 
 ===Original===
 
@@ -3544,9 +3543,9 @@ I found afterwards that he had a great gift for pacifying such people, to whom t
 
 ===Chinese===
 
-他进来时已过六点半。他似乎已经拿我当自家人，可还是又说了一遍："有人说话，真叫我高兴坏了。"他脱下湿猎装，钻进沉默的仆人亨利递上的一件破花呢外套。灌下一杯茶，他点上烟斗，在写字桌前坐下拆一大堆信。他递给我一封，脏兮兮的信封上写着"灵韦尔犬舍，米尔登先生收"。写信人抱怨，昨晚又来了一只狐狸，又叼走他三只小母鸡；要是不能赶紧把犬带来，一只也剩不下了，那他们真要开枪打狐狸了；并恭请申报：猎群还欠他十五先令赔偿。丹尼斯的信，许多是养鸡户的抱怨，或是小农户告状——地湿时种子、播过的地被马踩了。我问这些信怎么处置，他说转给老麦科什，猎群司库。"可要是看去要闹，我就亲自上门去谈。"
+他进来时已过六点半。他似乎已经拿我当自家人，可还是又说了一遍：“有人说话，真叫我高兴坏了。”他脱下湿猎装，钻进沉默的仆人亨利递上的一件破花呢外套。灌下一杯茶，他点上烟斗，在写字桌前坐下拆一大堆信。他递给我一封，脏兮兮的信封上写着“灵韦尔犬舍，米尔登先生收”。写信人抱怨，昨晚又来了一只狐狸，又叼走他三只小母鸡；要是不能赶紧把犬带来，一只也剩不下了，那他们真要开枪打狐狸了；并恭请申报：猎群还欠他十五先令赔偿。丹尼斯的信，许多是养鸡户的抱怨，或是小农户告状——地湿时种子、播过的地被马踩了。我问这些信怎么处置，他说转给老麦科什，猎群司库。“可要是看去要闹，我就亲自上门去谈。”
 
-后来我发现，他安抚这类人极有天才；若不是猎群早已是个公认的建制，对他们它本可以是一场十足的灾难。不打猎的庄稼人爱看猎群，却嫌它在地里留下的印子。整桩事业全系于主人的声望与手腕，以及出猎人群的品行。丹尼斯·米尔登的前任出手太滥，五镑钞票见人就撒；结果索赔的人渐渐把"家禽损失基金"当作随叫随到的老朋友，养鸡户的投诉多得没了边。听丹尼斯议论他们，你会当母鸡是社会的公敌，而不是那个万民敬仰的东西——鸡蛋——的供应者。
+后来我发现，他安抚这类人极有天才；若不是猎群早已是个公认的建制，对他们它本可以是一场十足的灾难。不打猎的庄稼人爱看猎群，却嫌它在地里留下的印子。整桩事业全系于主人的声望与手腕，以及出猎人群的品行。丹尼斯·米尔登的前任出手太滥，五镑钞票见人就撒；结果索赔的人渐渐把“家禽损失基金”当作随叫随到的老朋友，养鸡户的投诉多得没了边。听丹尼斯议论他们，你会当母鸡是社会的公敌，而不是那个万民敬仰的东西——鸡蛋——的供应者。
 
 ===Original===
 
@@ -3560,9 +3559,9 @@ When that dinner had been put on and eaten (there was a large joint of beef, I r
 
 看他拆那些信，是我运动教育里重要的一课。在那之前，我还不曾意识到，撵狐狸本身之外还有这么多事要办。从此我越来越明白：一天的顺利出猎，是周密而得体的铺垫结出的果；我不再把一个抡干草叉的怒汉当作笑料了。这会儿我只盼他上楼换掉湿衣裳。可他穿着泥靴又坐了将近一个钟头，用他一笔不苟的小楷写信、记日记——一本细节流水账：哪几匹马出过工，狐在哪儿找到的，等等。
 
-等他洗完澡，已在八点半；他从楼梯顶上朝那位胖壮的灰发厨娘蒂姆森太太喊："蒂姆森太太！叫亨利开饭。"
+等他洗完澡，已在八点半；他从楼梯顶上朝那位胖壮的灰发厨娘蒂姆森太太喊：“蒂姆森太太！叫亨利开饭。”
 
-饭开上、吃罞（记得有一大块烤牛肉），他请我奏点乐。我踩着自动钢琴的踏板，他在一把破扶手椅里打盹，膝上卧着猎狐梗莫尔，地毯拖鞋脚边摊着一堆报纸。我弹完一出轻歌剧选段（记得是《艺妓》），正倒卷那打孔琴谱，他忽地从椅子里撑起来，打个哈欠，说要是能把钢琴弹好他什么都肯，吹声口哨唤狗，放它们进夜色里遛一趟。随后他点起两支蜡烛，熄了没罩的油灯，领路上楼，祝我睡好。这一切听来平淡，可后来我同许多人度过过远为乏味的夜晚——那些人还自以为谈吐生辉。我对高度世故的人物向来看不重，虽然其中某几位，也许正靠翻阅我这本朴素的记述来拓宽智识经验呢。
+饭开上、吃毕（记得有一大块烤牛肉），他请我奏点乐。我踩着自动钢琴的踏板，他在一把破扶手椅里打盹，膝上卧着猎狐梗莫尔，地毯拖鞋脚边摊着一堆报纸。我弹完一出轻歌剧选段（记得是《艺妓》），正倒卷那打孔琴谱，他忽地从椅子里撑起来，打个哈欠，说要是能把钢琴弹好他什么都肯，吹声口哨唤狗，放它们进夜色里遛一趟。随后他点起两支蜡烛，熄了没罩的油灯，领路上楼，祝我睡好。这一切听来平淡，可后来我同许多人度过过远为乏味的夜晚——那些人还自以为谈吐生辉。我对高度世故的人物向来看不重，虽然其中某几位，也许正靠翻阅我这本朴素的记述来拓宽智识经验呢。
 
 ===Original===
 
@@ -3570,7 +3569,7 @@ Lying awake that night I listened to the wind which was making queer noises roun
 
 ===Chinese===
 
-那夜我睡不着，听风在这座单薄的房子四周弄出种种怪响。犬舍里有一两回爆出犬群的合唱。隔着薄薄的板墙，我听得见马夫们的哼哼与鼾声——他们的宿舍就在客房隔壁。窗上的卷帘噼啪作响。我想到住灵韦尔犬舍同自己料想的多么不同，却又正像它理当如此的样子。我想老科克伯德在散放厩里睡了没有；想那位马夫长长相多怪；想我把这些讲给斯蒂芬听时他会多么吃惊；捉摸着打猎时的丹尼斯（不可接近，"一张靴子脸"）同屋里的丹尼斯——家常、和气、好相处——之间的不同；纳闷他是不是真愿意我再来住。想着想着便沉沉睡去，睡得那么死，板墙那头的马夫们在天晓得几点起身、咚咚踩着黑楼梯下去、到十二月潮湿的清晨里上工时，都没能吵醒我。
+那夜我睡不着，听风在这座单薄的房子四周弄出种种怪响。犬舍里有一两回爆出犬群的合唱。隔着薄薄的板墙，我听得见马夫们的哼哼与鼾声——他们的宿舍就在客房隔壁。窗上的卷帘噼啪作响。我想到住灵韦尔犬舍同自己料想的多么不同，却又正像它理当如此的样子。我想老科克伯德在散放厩里睡了没有；想那位马夫长长相多怪；想我把这些讲给斯蒂芬听时他会多么吃惊；捉摸着打猎时的丹尼斯（不可接近，“一张靴子脸”）同屋里的丹尼斯——家常、和气、好相处——之间的不同；纳闷他是不是真愿意我再来住。想着想着便沉沉睡去，睡得那么死，板墙那头的马夫们在天晓得几点起身、咚咚踩着黑楼梯下去、到十二月潮湿的清晨里上工时，都没能吵醒我。
 
 ### IV / 四
 ===Original===
@@ -3579,7 +3578,7 @@ I must pass rather rapidly through the remainder of that season and the one whic
 
 ===Chinese===
 
-那个猎季余下的日子，还有接下来的那一季，我只好快快带过。丹尼斯继续拿出漂亮的狩猎，我自己的成就，包括学会按名字认出犬群里的大多数。这多半是在不打猎的日子"遛犬"时练成的。犬舍旁的大路两侧有宽宽的草带，我们常沿着草带走一两个钟头；吃饱的母犬，毛上扑着硫磺粉，一路被按名叫着，我便这样默默积攒学问。算不上成了什么品鉴犬只骨架的行家，这门学问后来也没生利；可我分得清"明亮"和"简捷"、"漫游"和"顽劣"、"小浪"和"水芹"，这就够我装出懂行的兴致，分享主人对心头好的热忱：我能像模像样地附和说，"风暴"固然好看，真到打猎却远不及它该有的样子；而"无双"配得上它的名字，旁的犬在一片冷犁沟前不知狐狸去向时，常是它把线咬住。
+那个猎季余下的日子，还有接下来的那一季，我只好快快带过。丹尼斯继续拿出漂亮的狩猎，我自己的成就，包括学会按名字认出犬群里的大多数。这多半是在不打猎的日子“遛犬”时练成的。犬舍旁的大路两侧有宽宽的草带，我们常沿着草带走一两个钟头；吃饱的母犬，毛上扑着硫磺粉，一路被按名叫着，我便这样默默积攒学问。算不上成了什么品鉴犬只骨架的行家，这门学问后来也没生利；可我分得清“明亮”和“简捷”、“漫游”和“顽劣”、“小浪”和“水芹”，这就够我装出懂行的兴致，分享主人对心头好的热忱：我能像模像样地附和说，“风暴”固然好看，真到打猎却远不及它该有的样子；而“无双”配得上它的名字，旁的犬在一片冷犁沟前不知狐狸去向时，常是它把线咬住。
 
 ===Original===
 
@@ -3589,7 +3588,7 @@ During January and February in his first season I had many good days with the Ri
 
 ===Chinese===
 
-我定期造访犬舍，加上我随声附和主人见解的娴熟，撑起了我的自满，也叫我在这群会员间有了几分沾光的身份——不然我可没这个。如今我戴上了猎群纽扣，被看作"门里人"；赫斯蒙上校和弗雷德·巴扎韦这样的人物会来问我：下下星期集合地大概在哪儿。不过我最想要的，还是丹尼斯几句夸奖。博他首肯的机会不多；可偶尔，他被一道黏马的大栅栏难住、恰好同我在一阵追猎里时，他会喊一声"上，乔治"。多半前头是一道大而多刺的树篱，我便朝它硬闯，摔个半死也不在乎，只要享有着替他打头阵的荣幸；我在篱上撞开的口子越大，他越高兴。他是位有力而耐心的骑手；这一带乡野大多坎坷多陷阱，黏重的土上道又深，他跳栅栏从不冒失。别人全都一门心思只求跟上犬，丹尼斯却好像从不用半个心在胯下的马上。他的眼睛在犬身上；他过这片乡野，用我们的话说，"仿佛那儿什么都没有"。
+我定期造访犬舍，加上我随声附和主人见解的娴熟，撑起了我的自满，也叫我在这群会员间有了几分沾光的身份——不然我可没这个。如今我戴上了猎群纽扣，被看作“门里人”；赫斯蒙上校和弗雷德·巴扎韦这样的人物会来问我：下下星期集合地大概在哪儿。不过我最想要的，还是丹尼斯几句夸奖。博他首肯的机会不多；可偶尔，他被一道黏马的大栅栏难住、恰好同我在一阵追猎里时，他会喊一声“上，乔治”。多半前头是一道大而多刺的树篱，我便朝它硬闯，摔个半死也不在乎，只要享有着替他打头阵的荣幸；我在篱上撞开的口子越大，他越高兴。他是位有力而耐心的骑手；这一带乡野大多坎坷多陷阱，黏重的土上道又深，他跳栅栏从不冒失。别人全都一门心思只求跟上犬，丹尼斯却好像从不用半个心在胯下的马上。他的眼睛在犬身上；他过这片乡野，用我们的话说，“仿佛那儿什么都没有”。
 
 他头一个猎季的一、二月间，我跟着灵韦尔过了许多好日子；自己的马出不了场时，雇也好借也好，什么马都骑。斯蒂芬从兵营定期来打猎，同我一样欣赏丹尼斯。他说，谁敢对猎人说半个不字，他立马把谁从马上敲下来。他生平的大志是自己带一群犬，于是自封了个业余第二驭犬手；丹尼斯叫他去看林口、或犬群分了家、几对犬追第二只狐狸去时叫他去拦，他再没有更快乐的时候。斯蒂芬说我这老家伙总住犬舍，真走运。当兵他倒也喜欢，可马才是他人生唯一的真兴趣。炮，他说，纯粹是累赘；至少他一个人，没兴趣朝任何人扔炮弹。
 
@@ -3607,7 +3606,7 @@ I saw very little of Denis during that summer, which was a wet one, and bad for 
 
 三月里，煤矿罢工困住了我。火车停开，我错过了那一季几场最好的狩猎。可我同邓伯勒出了几天工，逢栏必跳，好不惹眼。
 
-一直闲着的迪克森，这时接手了为科克伯德备赛越野的种种隆重仪节。我让它跑了几场"公开"赛，发现它速度终究差着一口气，虽然跳栏无可挑剔，还在十二匹马里拿过一回第三。多亏它可靠，我对自己渐渐有了颇高的评价。那年灵韦尔赛马会在四月下旬。丹尼斯骑他最好的马参加重量级，领先我三个马身赢了我。他的获胜在我看来再合适不过，人人也都盼他赢。我从不曾想过要跑在他前头。好心的加菲金先生又来扶我上马，夸我控马大有长进。他一口咬定，我要是连赢两年，往后帽子都戴不上了——这话像是叫他大大受用，带着那种迷死女人的笑，说了一遍又一遍。（言下之意是，我怕要"头脑发昏"。）
+一直闲着的迪克森，这时接手了为科克伯德备赛越野的种种隆重仪节。我让它跑了几场“公开”赛，发现它速度终究差着一口气，虽然跳栏无可挑剔，还在十二匹马里拿过一回第三。多亏它可靠，我对自己渐渐有了颇高的评价。那年灵韦尔赛马会在四月下旬。丹尼斯骑他最好的马参加重量级，领先我三个马身赢了我。他的获胜在我看来再合适不过，人人也都盼他赢。我从不曾想过要跑在他前头。好心的加菲金先生又来扶我上马，夸我控马大有长进。他一口咬定，我要是连赢两年，往后帽子都戴不上了——这话像是叫他大大受用，带着那种迷死女人的笑，说了一遍又一遍。（言下之意是，我怕要“头脑发昏”。）
 
 那个夏天我难得见到丹尼斯。那年夏天多雨，对我的击球平均分很不利；最近七局只得了十五分，我乐得把板球袋收起。九月的第二个星期，我又回犬舍长住了。马换了新的一拨；丹尼斯正苦于没人说话，总有一匹闲马给我骑。
 
@@ -3621,7 +3620,7 @@ Not many minutes afterwards we were out by the range of loose-boxes under the ru
 
 ===Chinese===
 
-灵韦尔的幼狐狩猎日，是我最幸福的记忆之一。那些清晨如今在我脑中重现，鲜活如新，被一个秋天的阳光重新着色——那个秋天，总算补偿了把夏天冲走的连绵雨周。一星期四天，我们天亮前起床。我听见打鼾的马夫们打着哈欠、嘟囵着翻身下床，等沉默的亨利端着蜡烛和一罐温水进我房间时，他们早已在外头忙开了。（亨利自己是怎么起来的，是个谜。）幼狐狩猎什么旧衣裳都对付得过去，我不多时已下楼到那间闷乎乎的小起居室，丹尼斯在那里用一架炊具煮蛋。蛋滚着的当口，他把可可粉拨进杯子，每杯两小勺，一粒不多。第三勺是想都别想的。
+灵韦尔的幼狐狩猎日，是我最幸福的记忆之一。那些清晨如今在我脑中重现，鲜活如新，被一个秋天的阳光重新着色——那个秋天，总算补偿了把夏天冲走的连绵雨周。一星期四天，我们天亮前起床。我听见打鼾的马夫们打着哈欠、嘟哝着翻身下床，等沉默的亨利端着蜡烛和一罐温水进我房间时，他们早已在外头忙开了。（亨利自己是怎么起来的，是个谜。）幼狐狩猎什么旧衣裳都对付得过去，我不多时已下楼到那间闷乎乎的小起居室，丹尼斯在那里用一架炊具煮蛋。蛋滚着的当口，他把可可粉拨进杯子，每杯两小勺，一粒不多。第三勺是想都别想的。
 
 几分钟之后，我们已站在簌簌作响的树下那一排散放厩旁：头顶是安静的星星，早晨还一点影儿没有。犬舍里两群犬隔着各自的院子对吠；丹尼斯从粗声的白褂马夫长手里接过马，一道门一开，犬放出来了——二十五或三十对，个个踮着兴奋。它们涌出来像一脉决口的洪水，吠着，摇着尾巴四面撒开，仿佛头一回见识这个世界。即便那时我也感到这场景的奇崛：一股未出过厩的精力的迸射。威尔洪亮的嗓门和鞭子的炸响，盖过围着丹尼斯和他的马翻腾的喧嚣骚动。随后，不见半点停顿，漩涡变成一股调度有方的急流，从大门涌进大路，蹄声便沿着路面哒哒地、目标明确地远去。于是我也翻身爬上一匹素不相识的马——多半是匹兴奋的——稀里哗啦沿路追赶。有时要赶十二英里，但更常见不到一个钟头就到了集合地。
 
@@ -3643,19 +3642,19 @@ Although I’d never had more than half a sovereign on a horse in my life, and t
 
 ===Chinese===
 
-我记得最津有味的是那些上白垩丘原的早晨。沿一条深深辙印的小巷小跑上去，看天从紫色破成炫目的金；到了羊啃短的冈地上，吸一口清晨的鲜冽；回头俯瞰低地——鸡啼的农庄、盘着雾的水路——这样怀着一种开阔的发现感骑行出征——这岂不是从睡懒觉的世界、从倒霉的城市苦力那里偷来的东西——哪怕收梢不过是咬死一窝小狐狸？（说老实话，对它们，我怀着一份没招认过的同情。）十六年前的九月晴日，在丘原上。……
+我记得最津津有味的是那些上白垩丘原的早晨。沿一条深深辙印的小巷小跑上去，看天从紫色破成炫目的金；到了羊啃短的冈地上，吸一口清晨的鲜冽；回头俯瞰低地——鸡啼的农庄、盘着雾的水路——这样怀着一种开阔的发现感骑行出征——这岂不是从睡懒觉的世界、从倒霉的城市苦力那里偷来的东西——哪怕收梢不过是咬死一窝小狐狸？（说老实话，对它们，我怀着一份没招认过的同情。）十六年前的九月晴日，在丘原上。……
 
-很可能那时也一样：只要胯下是匹规矩的马，我就能半忘掉我们到这儿来干什么——活着、四下张望，实在太惬意。可丹尼斯一嗓子"醒醒，绕到林子那头去"，就把我从白日梦里拽出来；因为这样的山居日，我们常常不讲究什么集合，直奔某片大金雀花丛。丘原的褶皱里还有山毛榉林，在醇熟的阳光里好看极了：夏日的叶子，在那虬结多苔的树根间越积越深地飘落。
+很可能那时也一样：只要胯下是匹规矩的马，我就能半忘掉我们到这儿来干什么——活着、四下张望，实在太惬意。可丹尼斯一嗓子“醒醒，绕到林子那头去”，就把我从白日梦里拽出来；因为这样的山居日，我们常常不讲究什么集合，直奔某片大金雀花丛。丘原的褶皱里还有山毛榉林，在醇熟的阳光里好看极了：夏日的叶子，在那虬结多苔的树根间越积越深地飘落。
 
-"你缺的是一匹又好又硬实、短腿、驮得动你的分量、陷得了泥、熬得了长天的马，"十月里一个下午，丹尼斯说。
+“你缺的是一匹又好又硬实、短腿、驮得动你的分量、陷得了泥、熬得了长天的马，”十月里一个下午，丹尼斯说。
 
 我们已从七点跑到四点，收尾还挖了老半天的洞。说完他往椅子里一坐，点上烟斗，埋头读《运动家报》的赛马情报，一副此案已一劳永逸了结的神气。他形容的那种马，是灵韦尔乡人人想要的马；可丹尼斯从不怕说出不加粉饰的实话。
 
 我说这样的马，价钱恐怕我出不起。
 
-"剑桥郡赛马会在'米迦勒雏菊'身上押五镑。它现在一赔十二。我自己两头各押了十镑。"他头也不回地答。
+“剑桥郡赛马会在‘米迦勒雏菊’身上押五镑。它现在八赔一百。我自己两头各押了十镑。”他头也不回地答。
 
-我平生在马身上押过的，从没超过半镑，而且只在越野赛上；这回我两头各押了两镑十先令，"米迦勒雏菊"以半个马身赢了。
+我平生在马身上押过的，从没超过半镑，而且只在越野赛上；这回我两头各押了两镑十先令，“米迦勒雏菊”以半个马身赢了。
 
 ===Original===
 
@@ -3665,9 +3664,9 @@ The opening meet, therefore, found me prosperous and complacent, exhibiting my n
 
 ===Chinese===
 
-不久，丹尼斯带我去看乡野另一头的一个马贩子，我们要的马恰好就在那儿。贩子（一个有趣的爱尔兰人，他的做派我破例不描述了）巴不得讨好猎犬主人，价钱减了十镑。"桑尼·吉姆"九十镑归了我。它是匹短尾、利落相的枣红马，沿路小跑时爱磨牙。关于它我要说的实在只有一句：这钱花得值，迪克森也认可它是老派的好种。我自己的钱勉强凑得出五十镑，那笔天外飞来的四十镑救了场。哈卡威则移交给了伊芙琳姨母的狗车（双轮轻便马车），在那儿举止庄重得体。
+不久，丹尼斯带我去看乡野另一头的一个马贩子，我们要的马恰好就在那儿。贩子（一个有趣的爱尔兰人，他的做派我破例不描述了）巴不得讨好猎犬主人，价钱减了十镑。“桑尼·吉姆”九十镑归了我。它是匹短尾、利落相的枣红马，沿路小跑时爱磨牙。关于它我要说的实在只有一句：这钱花得值，迪克森也认可它是老派的好种。我自己的钱勉强凑得出五十镑，那笔天外飞来的四十镑救了场。哈卡威则移交给了伊芙琳姨母的狗车（双轮轻便马车），在那儿举止庄重得体。
 
-于是，开幕猎会看见的我，又阔气又自得：向科尔伍德牧师、巴扎韦、"绅士乔治"和我灵韦尔的一干朋友展览我的新马，还同斯蒂芬和他兵营里的军官同僚们较劲较得有声有色。可圣诞前两三个星期，事情的连续性被一桩变故生生折断——这桩变故在灵韦尔猎群的支持者（包括我）中间掀起一场大乱：正当人人笃定要过一个破纪录的猎季，主人递了辞呈。拉普沃斯园的一场草坪集合会因此变得同出丧一般；紫红脸膛、木然的猎群司库麦科什先生灌下一杯浓白兰地苏打，仿佛毒药甜奶是抚平这记打击、消他这口恶气的唯一解药。
+于是，开幕猎会看见的我，又阔气又自得：向科尔伍德牧师、巴扎韦、“绅士乔治”和我灵韦尔的一干朋友展览我的新马，还同斯蒂芬和他兵营里的军官同僚们较劲较得有声有色。可圣诞前两三个星期，事情的连续性被一桩变故生生折断——这桩变故在灵韦尔猎群的支持者（包括我）中间掀起一场大乱：正当人人笃定要过一个破纪录的猎季，主人递了辞呈。拉普沃斯园的一场草坪集合会因此变得同出丧一般；紫红脸膛、木然的猎群司库麦科什先生灌下一杯浓白兰地苏打，仿佛毒药甜奶是抚平这记打击、消他这口恶气的唯一解药。
 
 ===Original===
 
@@ -3677,7 +3676,7 @@ In the meantime, as if to tantalize the Ringwellites, the bitches excelled thems
 
 ===Chinese===
 
-丹尼斯·米尔登拿灵韦尔乡野当通往高处的垫脚石，这早已是公认的事实。谁也不曾指望他一辈子守着一个外郡猎群。可这也太突然了。他同我谈起过谋个更好乡野的前景，可他存心不说时能哑得像根桩子；变故之前他没向我透一丝风——直到那天早晨，他手里捏着一封信下楼吃早饭，告诉我他已当选帕克斯通的猎群主人。他说这话时带着清醒的满足，我也竭力做出欢喜的样子。帕克斯通猎群，我心里明白，远在米德兰。而米德兰，客气地说，离巴特利远着一大截。于是丹尼斯，正如我本可料到的，要升到一个我连想象都想象不出的地方去了。这等于他将从我的人生里退出去，退得同他进来时一样彻底。每回我再到犬舍，一面同他揣想他那新乡野的种种好处，一面越来越难以让自己的嗓音听来像真心。
+丹尼斯·米尔登拿灵韦尔乡野当通往高处的垫脚石，这早已是公认的事实。谁也不曾指望他一辈子守着一个外郡猎群。可这也太突然了。他同我谈起过谋个更好乡野的前景，可他存心不说时能哑得像根桩子；变故之前他没向我透一丝风——直到那天早晨，他手里捏着一封信下楼吃早饭，告诉我他已当选帕克斯通的猎群主人。他说这话时带着清醒的满足，我也竭力做出欢喜的样子。帕克斯通猎群，我心里明白，远在中部地区。而中部地区，客气地说，离巴特利远着一大截。于是丹尼斯，正如我本可料到的，要升到一个我连想象都想象不出的地方去了。这等于他将从我的人生里退出去，退得同他进来时一样彻底。每回我再到犬舍，一面同他揣想他那新乡野的种种好处，一面越来越难以让自己的嗓音听来像真心。
 
 与此同时，像是存心吊灵韦尔人的胃口，那些母犬超水平发挥。唯一的安慰是：他带不走它们。新主人找到了，可谁对他、对未来都没多少信心。大家对他知道得越少，越是摇头议论他难免的种种短处。已经传出风声，说他是全英国最慢的业余猎人；而他如今还打算每周两天亲自带犬。
 
@@ -3687,7 +3686,7 @@ When I discussed Denis Milden’s departure with people out hunting they often a
 
 ===Chinese===
 
-同出猎的人们谈起丹尼斯·米尔登的离去，他们常顺理成章地认定我会跟他走。我审慎地答"还没想过"，虽然实情是我想的净是这个。我不得不让自己习惯那个凄惶的念头：灵韦尔乡野，我又要跌回一个无名过客的身份。可有一天傍晚，丹尼斯格外开怀健谈（那天在犬舍附近那片好草地上过了个好日子之后），他那张直爽和善的脸转向我（他正坐在写字桌前，面前一大堆待复的信），说："我总得想法子把你带到帕克斯通去。想想把你撇下，真是说不出地难受！"他说这话时，我知道他是打定主意要我同行了。而丹尼斯这个人，向来是要什么有什么的。
+同出猎的人们谈起丹尼斯·米尔登的离去，他们常顺理成章地认定我会跟他走。我审慎地答“还没想过”，虽然实情是我想的净是这个。我不得不让自己习惯那个凄惶的念头：灵韦尔乡野，我又要跌回一个无名过客的身份。可有一天傍晚，丹尼斯格外开怀健谈（那天在犬舍附近那片好草地上过了个好日子之后），他那张直爽和善的脸转向我（他正坐在写字桌前，面前一大堆待复的信），说：“我总得想法子把你带到帕克斯通去。想想把你撇下，真是说不出地难受！”他说这话时，我知道他是打定主意要我同行了。而丹尼斯这个人，向来是要什么有什么的。
 
 ## VIII / 八
 ===Original===
@@ -3700,7 +3699,7 @@ Migration to the Midlands
 
 ### I / 一
 
-### I / 
+### I / 一
 ===Original===
 
 When Dixon arrived at the Packlestone Kennels in the middle of October, with my four hunters and a man under him, he was realizing an ambition which must often have seemed unattainable. To break away from Butley for a season in a country which adjoined such notable names as the Quorn, the Pytchley, and Mr. Fernie’s﻿—well might he have wondered how it had been brought about! But there we were; and Aunt Evelyn had been left to drive through a lonely winter with Harkaway and the stable-boy﻿—now nearly eighteen and promoted to the dignity of wearing Dixon’s top-hat and blue livery coat.
@@ -3771,7 +3770,7 @@ There was, however, one discordant element in life which I vaguely referred to a
 
 ### II / 二
 
-### II / 
+### II / 二
 ===Original===
 
 The Packlestone foxhunters prided themselves on being hail-fellow-well-met﻿—quite a happy family, in fact﻿—though a large one, for there were always between a hundred and a hundred and fifty riders at a Monday meet. The Mondays, which were in the middle of the Hunt, attracted all the regular fellows, whereas on Fridays there was a cutting and thrusting contingent from two adjoining hunts, and these people were rightly regarded as outsiders by the true-blue Packlestone residents.
@@ -3814,7 +3813,7 @@ While Captain Hinnycraft lived and bulked big in the middle of the Monday countr
 
 ===Chinese===
 
-哈里·辛尼克拉夫特在世一日、盘踞礼拜一乡间的中央一日，礼拜三地区的条条道路便通向瑟罗园的奥克菲尔德太太。时髦的礼拜五有几处像样的庄园、不少重要的护狐人和铁杆支持者，却无一人称雄。礼拜六呢，则有一位不会认错的大亨：福尔斯福德堂的乔斯林·波蒂斯-波蒂斯爵士。礼拜六乡间是四片里最不受待见的一片。林密，坡多，间或被煤矿毁容，住在里面的人倒认为它非常够味。礼拜六的猎是一场手脚并用地挤、犬乐喧天地响的差事，中年热心家们骑着慢马，乐在其中。我记得一个次要特色：冬青树极多，给我对礼拜六的印象添了一种暖融融的老式圣诞气氛。“晴天吉姆”——我那匹短尾、短背、短腿的机灵好手——比起其他那几天（剪伏的栅栏、大沟、草场耕地上的一阵阵急冲）来，觉得礼拜六合胃口得多。我很疼吉姆，总是把下午一开工就从口袋里摸出的苹果分他一半。他是位精明的老江湖，有时听见我嚼苹果，便站住，回头来领他那份。有一天他来这一手时，我正松着缰绳，徜徉在福尔斯福德主场树丛间一条宽敞的绿荫道上；威严的乔斯林爵士恰好在我身后。他被晴天吉姆的聪明逗乐的那一幕，是记忆赏我的一记小小幸遇，因为要描画他而不显得对波蒂斯-波蒂斯稍有不敬，实在不容易。（请注意那个姓氏拼写的帝王级变奏。）
+哈里·辛尼克拉夫特在世一日、盘踞礼拜一乡间的中央一日，礼拜三地区的条条道路便通向瑟罗园的奥克菲尔德太太。时髦的礼拜五有几处像样的庄园、不少重要的护狐人和铁杆支持者，却无一人称雄。礼拜六呢，则有一位不会认错的大亨：福尔斯福德堂的乔斯林·波蒂斯-波蒂斯爵士。礼拜六乡间是四片里最不受待见的一片。林密，坡多，间或被煤矿毁容，住在里面的人倒认为它非常够味。礼拜六的猎是一场手脚并用地挤、犬乐喧天地响的差事，中年热心家们骑着慢马，乐在其中。我记得一个次要特色：冬青树极多，给我对礼拜六的印象添了一种暖融融的老式圣诞气氛。“桑尼·吉姆”——我那匹短尾、短背、短腿的机灵好手——比起其他那几天（剪伏的栅栏、大沟、草场耕地上的一阵阵急冲）来，觉得礼拜六合胃口得多。我很疼吉姆，总是把下午一开工就从口袋里摸出的苹果分他一半。他是位精明的老江湖，有时听见我嚼苹果，便站住，回头来领他那份。有一天他来这一手时，我正松着缰绳，徜徉在福尔斯福德主场树丛间一条宽敞的绿荫道上；威严的乔斯林爵士恰好在我身后。他被桑尼·吉姆的聪明逗乐的那一幕，是记忆赏我的一记小小幸遇，因为要描画他而不显得对波蒂斯-波蒂斯稍有不敬，实在不容易。（请注意那个姓氏拼写的帝王级变奏。）
 
 ===Original===
 
@@ -3830,7 +3829,7 @@ Why there had never been any balls at Folesford I am still at a loss to understa
 
 ===Chinese===
 
-谁见了乔斯林爵士，都无法对他的浮夸气派视而不见。而当他在福尔斯福德的园子中央——连同那一串树林、那过多的狐狸与雉鸡——他简直比真人还大一号。（狐狸与雉鸡这两样猎事上的冤家在他那里竟同库满仓盈，他为此得意，情有可原。）他的祖宅（波蒂斯家族自金雀花王朝时代便坐在那里）如果我没记错，是一座哥特式的核心，外加都锋和詹姆士一世的扩建。从如画封建的立场看，大煞风景的是他那座宏大门楼外冒出来的一排排工业民居。这些，连同那些难看的煤矿烟囱，是他生计里的进项，代表着庄园主的矿租。然而他对这班平民暴发户态度高峻而懵然：可以说，由于无人引见，他不曾有幸与他们相识。乔斯林爵士是个矮个子、敦实、罗圈腿，五官端正，一部胡子。指摘他面带自满未免不公：继承了这样一份膏腴人生的人，怎么可能不摆出一副舒泰自得的面相？他举止高傲，却不含恶意，只是被他那不自觉的习惯加重了——说话时，用规律复现的吸鼻音断句。说到这里，我抵不住诱惑，要转录他某次出猎时对我讲过的一句名言。
+谁见了乔斯林爵士，都无法对他的浮夸气派视而不见。而当他在福尔斯福德的园子中央——连同那一串树林、那过多的狐狸与雉鸡——他简直比真人还大一号。（狐狸与雉鸡这两样猎事上的冤家在他那里竟同库满仓盈，他为此得意，情有可原。）他的祖宅（波蒂斯家族自金雀花王朝时代便坐在那里）如果我没记错，是一座哥特式的核心，外加都铎和詹姆士一世的扩建。从如画封建的立场看，大煞风景的是他那座宏大门楼外冒出来的一排排工业民居。这些，连同那些难看的煤矿烟囱，是他生计里的进项，代表着庄园主的矿租。然而他对这班平民暴发户态度高峻而懵然：可以说，由于无人引见，他不曾有幸与他们相识。乔斯林爵士是个矮个子、敦实、罗圈腿，五官端正，一部胡子。指摘他面带自满未免不公：继承了这样一份膏腴人生的人，怎么可能不摆出一副舒泰自得的面相？他举止高傲，却不含恶意，只是被他那不自觉的习惯加重了——说话时，用规律复现的吸鼻音断句。说到这里，我抵不住诱惑，要转录他某次出猎时对我讲过的一句名言。
 
 那年冬天，他为长女的初入社交开了一场舞会。（同一周奥克菲尔德太太也开了一场——对猎群里那些婷婷的仙女、飞扬的火花、钻石镶嵌的贵妇，那是极其刺激的一周。）
 
@@ -3861,7 +3860,7 @@ Not far from Mr. Jariott’s house there was a strip of woodland named Lady Byr
 
 ===Chinese===
 
-遗憾的是，我记得自己多么不会赏识那些屡屡相遇的醇厚人物。那位住在花哨的多山墙大厦里的暴发厂主够显眼了，他骑一匹为他花了大价钱的、模样体面而嘴严的灰马，踱着问我：“您*盘算*养几匹马？”而照我今日的眼光，更有意思的是贾里奥特先生，一位礼数精美绝伦的银发绅士，独居在一座浅顶白墙的房子里，宅园起伏得体。作为几座好树丛——小而易出——的主人，他是一位一丝不苟的护狐人。据说他能叫得出他所有狐狸的名字，死了一只还要哀悼。可他的树丛若被搜空，他又准会大惊失色；而据我所闻，这种事从未发生过。他的衣裳剪裁素雅而入时，带旧气；言语则羞怯而俭省。我听说他繁育某一品种的枪猎犬，而且这门学问全英格兰数他懂得最多。我记得那狗是金棕色的，丝毛，秀气。他家里我只进去过一回，那天猎犬在他宅前集合：内部给我一种只住着一半的印象；我想象贾里奥特先生是它殷勤而孤独的住户，盒子似的房子，窗子茫茫地望着宜人的园子。
+遗憾的是，我记得自己多么不会赏识那些屡屡相遇的醇厚人物。那位住在花哨的多山墙大厦里的暴发厂主够显眼了，他骑一匹为他花了大价钱的、模样体面而稳重可靠的灰马，踱着问我：“您*盘算*养几匹马？”而照我今日的眼光，更有意思的是贾里奥特先生，一位礼数精美绝伦的银发绅士，独居在一座浅顶白墙的房子里，宅园起伏得体。作为几座好树丛——小而易出——的主人，他是一位一丝不苟的护狐人。据说他能叫得出他所有狐狸的名字，死了一只还要哀悼。可他的树丛若被搜空，他又准会大惊失色；而据我所闻，这种事从未发生过。他的衣裳剪裁素雅而入时，带旧气；言语则羞怯而俭省。我听说他繁育某一品种的枪猎犬，而且这门学问全英格兰数他懂得最多。我记得那狗是金棕色的，丝毛，秀气。他家里我只进去过一回，那天猎犬在他宅前集合：内部给我一种只住着一半的印象；我想象贾里奥特先生是它殷勤而孤独的住户，盒子似的房子，窗子茫茫地望着宜人的园子。
 
 离贾里奥特先生的房子不远，有一带小树林，名叫拜伦夫人树丛。多年以后我才知道，那位诗人曾携他那“有德行的克吕泰涅斯特拉”——他的妻子——在那座宅子里住过一阵；他去意大利之后，她还在那满腹委屈的幽居里住了很久。我知道了这段掌故，似乎就解释了那宅子当年印在我心上的那阵萦绕不去的愁苦。我很想知道，老贾里奥特先生对这一切作何感想。
 
@@ -3911,7 +3910,7 @@ I then became aware that I was very drunk myself, and soon afterwards Denis gent
 
 回来时丹尼斯正在照应躺平的杰克；我记得他嘴里发出嗤嗤的声音，像在给马刷洗，我心想这人真是副热心肠。他叫我去吩咐杰克的马车。我去厨房，压低嗓子通报：佩珀莫尔先生醉得不轻。车夫咧嘴一笑，出去套马。
 
-接着我察觉，我自己也醉得不轻；不多时，丹尼斯轻轻把我搴上陡峭的楼梯，送进我的房间。第二天早晨我很庆幸不用出猎。这是我平生头一回货真价实地酩酊大醉。
+接着我察觉，我自己也醉得不轻；不多时，丹尼斯轻轻把我扶上陡峭的楼梯，送进我的房间。第二天早晨我很庆幸不用出猎。这是我平生头一回货真价实地酩酊大醉。
 
 ### IV / 四
 ===Original===
@@ -3966,7 +3965,7 @@ And so my life lumbered on into July, very much with the same sedate manner of p
 
 ===Chinese===
 
-我离开伊芙琳姨母已近七个月。要向她讲述我这多事的行止，实在不容易——尤其她那静静候我归来的背景同一切都原样如故。巴特利的一切同往常分毫不差；也正因如此，我不可避免地觉得它单调。我快快地把那匹神骏的栗马在塔特索斯卖了三十六几尼。买主是一位比利时军官。其余的马我一匹也割舍不下；也同迪克森议论不了我的运动前途，尽管他对我那些难处无疑了然。同佩内特先生有过一场不快的会面之后，我总算多榨出了一百镑；于是安顿下来，过了一个平静的夏天：躁动而内心不满，拿不定下个冬天怎么办，身体却比此生任何时候都健康——（虽然我当时不曾察觉）从生理学的角度说，这话的分量着实不轻。
+我离开伊芙琳姨母已近七个月。要向她讲述我这多事的行止，实在不容易——尤其她那静静候我归来的背景同一切都原样如故。巴特利的一切同往常分毫不差；也正因如此，我不可避免地觉得它单调。我怏怏地把那匹神骏的栗马在塔特索斯卖了三十六几尼。买主是一位比利时军官。其余的马我一匹也割舍不下；也同迪克森议论不了我的运动前途，尽管他对我那些难处无疑了然。同佩内特先生有过一场不快的会面之后，我总算多榨出了一百镑；于是安顿下来，过了一个平静的夏天：躁动而内心不满，拿不定下个冬天怎么办，身体却比此生任何时候都健康——（虽然我当时不曾察觉）从生理学的角度说，这话的分量着实不轻。
 
 我说巴特利一切如旧。其实不然：忠心的米里亚姆已经退出家务行当，而她退出的方式，同她的品格一脉相承。冬天里伊芙琳姨母见她身体明显见坏，劝她去海滨休养两周。在海滨，她不动声色地死于心力衰竭。直到最后，她都做到了不成为任何人的拖累。这对伊芙琳姨母是沉重的打击。她于这个地方早已浑然一体，以致她做的一切我都习以为常。如今她去了，我才开始为那些对她太少体恤的时刻追悔。
 
@@ -4102,7 +4101,7 @@ But the uncertainty and excitement had dwindled. And here I was, riding past the
 
 ===Chinese===
 
-可是那种不定与亢奋都消散了。此刻的我，正骑马走过基奇纳勋爵乡间宅邸的园墙，心里盘算这种日子还要过多久。基奇纳告诉全国：要打三年。我入伍填的就是“三年或战事始终”。一想到那三年的囚禁与阴郁的不适，我的心沉到靴子里（那靴子宽得进不了马镫）。这温煦宜人的午后和这舒服的肯特风景，更叫人难受。倘若我在干一件明确的事，还不至于这样糟。可这种日子里实在没有什么可以写信回家的。早饭前摞马粪，早已不是新鲜经验。同伴们的玩笑与乐呵，同样失了鲜。他们都是好小伙子，可是能同我真正谈谈战前旧事的，原本只有年轻的纳本恩一个。所幸还有粗壮的鲍勃·詹纳，灵韦尔猎群里一位大农场主的儿子；他在我班上，因为瞎了一只眼没能当上军官。没有他可以说话，我真不知道该怎么办。出猎时我就认识他，所以我们共享着许许多多简单的记忆。……
+可是那种不定与亢奋都消散了。此刻的我，正骑马走过基奇纳勋爵乡间宅邸的园墙，心里盘算这种日子还要过多久。基奇纳告诉全国：要打三年。我入伍填的就是“三年或战事始终”。一想到那三年的囚禁与阴郁的不适，我的心沉到靴子里（那靴子宽得进不了马镫）。这温煦宜人的午后和这舒服的肯特风景，更叫人难受。倘若我在干一件明确的事，还不至于这样糟。可这种日子里实在没有什么可以写信回家的。早饭前耙马粪，早已不是新鲜经验。同伴们的玩笑与乐呵，同样失了鲜。他们都是好小伙子，可是能同我真正谈谈战前旧事的，原本只有年轻的纳本恩一个。所幸还有粗壮的鲍勃·詹纳，灵韦尔猎群里一位大农场主的儿子；他在我班上，因为瞎了一只眼没能当上军官。没有他可以说话，我真不知道该怎么办。出猎时我就认识他，所以我们共享着许许多多简单的记忆。……
 
 ===Original===
 
@@ -4123,7 +4122,7 @@ The Yeomanry were now in a camp of huts close to the town. Every Saturday Bob Je
 
 事故两个月后，我对着镜子端详自己的脸，把这副苍白相，同当年在军队里用凉水刮脸时那一小片碎镜中的健康形象作着比较。我晒出的那身健康与结实，随同我的旧马裤一去不返（照看我的护士把马裤扔了，说它们熏得满屋马厩味），可我还留着那件窄小的军上衣，提醒我：我签掉了我的自由。我寄居的医生宅外，又一个风雨大作的十二月的下午合拢过来，暴雨如注。雨究竟会不会停，我不知道。我这条右臂，究竟几时才卸掉这副要命的夹板？不过，我十二月的那张脸，同天气倒是依旧般配，同八九月份一模一样地般配。
 
-义勇骑兵们如今驻在城边一片板棚营地里。每个礼拜六，鲍勃·詹纳或别的哪位来看我；他们在跟前时，我的热忱便回暖；可再独处时，我发觉越来越难想象自己去分享他们满不在乎讲述的那些苦处。可我不过是从一座监狱换到另一座监狱；在报上读了九个星期的战况之后，我胸中的“信念与火焰”几近熄灭。我的胳膊拒不“入伍”，我在麻醉下躺了一个多钟头，由医生往骨头上拧了一块银板。每吸一口深气，断处就晃一晃，胳膊肿得厉害。吊着胳膊出门散步时，我自觉像个骗子，因为迎面来的人自然以为我上过前线。中队长来看我时，我不由得觉得他疑心我故意不好利索。我仍然没法把自己想象成一名军官。走到义勇骑兵营地不过半个钟头的路，我却始终提不起脚去。
+义勇骑兵们如今驻在城边一片板棚营地里。每个礼拜六，鲍勃·詹纳或别的哪位来看我；他们在跟前时，我的热忱便回暖；可再独处时，我发觉越来越难想象自己去分享他们满不在乎讲述的那些苦处。可我不过是从一座监狱换到另一座监狱；在报上读了九个星期的战况之后，我胸中的“信念与火焰”几近熄灭。我的胳膊拒不愈合，我在麻醉下躺了一个多钟头，由医生往骨头上拧了一块银板。每吸一口深气，断处就晃一晃，胳膊肿得厉害。吊着胳膊出门散步时，我自觉像个骗子，因为迎面来的人自然以为我上过前线。中队长来看我时，我不由得觉得他疑心我故意不好利索。我仍然没法把自己想象成一名军官。走到义勇骑兵营地不过半个钟头的路，我却始终提不起脚去。
 
 ===Original===
 
@@ -4135,7 +4134,7 @@ It was five and a half months since I had been home. I had left Butley without t
 
 ===Chinese===
 
-天气同战报一样叫人沮丧。我同所有人一样，贪婪地吞下报上东普鲁士俄军大捷之类的乐观消息。“俄国压路机”——这话如今听着多么遥远！……我常常祷告：战争啊，趁我胳膊没好就结束吧。几星期后医生说骨头接上了，我又挨了一刀，取掉钢板。一月中旬，获准回家，胳膊还上着夹板。
+天气同战报一样叫人沮丧。我同所有人一样，贪婪地吞下报上东普鲁士俄军大捷之类的乐观消息。“俄国压路机”——这话如今听着多么遥远！……我常常祷告：战争啊，趁我胳膊没好就结束吧。几星期后医生说骨头接上了，我又挨了一刀，取掉银板。一月中旬，获准回家，胳膊还上着夹板。
 
 出事以后，我陆续收到斯蒂芬的一系列来信，他随一个弹药纵列在西线，显然一时没有危险。他说弗兰德斯没有一道老实的、跳得过的栅栏；他对来年开猎日的强打精神，没能让我相信他当真指望那场他口中的“大赛”届时收场。丹尼斯进了一个骑兵团，人还在英国。世界在他那里已被战争打得粉碎，可他似乎在勉力善后。
 
@@ -4161,7 +4160,9 @@ Captain Huxtable was therefore an epitome of all that was most pleasant and home
 
 ===Chinese===
 
-好在我熬过了那个冬天种种秘不示人的绝望；我愿意记得那个下午的自己——走去向赫克斯特布尔上尉请教一个步兵团委任的事。赫克斯特布尔上尉对我的前程素来怀着近乎舅父般的关切，他一八六〇年入伍。他是个爽利、长雀斑、敬上帝、乐呵呵的小个子男人；虽说已年过七十，从我做孩子时起，他在相貌上竟似乎没有变过。以他的年纪而论，他是个了不起的人。本地治安法庭庭长、教堂执事，乐意同芒德尔乡绅消磨上一个打猎日，守着一处俯瞰维尔德原野的中等农庄安稳度日——他是睦邻诸德的一个样板；要论痛痛快快嚼嚼舌头，伊芙琳姨母再没有比他更投契的伴儿。两人之间流通着几件老掉牙的笑话，他对她的做派欢快、齐整而殷勤。他滑冰的姿势干净利落；每当初雪封塘、他在坚硬铮鸣的冰面上裁出他那些利落的弧线时，他那穿粗呢的敦实身条才算得着了最相宜的布景；他那红苹果似的脸膛，也有一种与霜冻天气正相称的欣然好脾气。他是那种识得好斯蒂尔顿奶酪、而且偏爱它熟过了头的人。他那双精明警觉的眼睛，早把乡间的种种准确知识囤进了脑子。用他自己的话说，他“嗜好观察秃鼻乌鸦的习性”；他还是个热心的园丁。
+好在我熬过了那个冬天种种秘不示人的绝望；我愿意记得那个下午的自己——走去向赫克斯特布尔上尉请教一个步兵团委任的事。赫克斯特布尔上尉对我的前程素来怀着近乎舅父般的关切，他一八六〇年入伍。他是个爽利、长雀斑、敬上帝、乐呵呵的小个子男人；虽说已年过七十，从我做孩子时起，他在相貌上竟似乎没有变过。以他的年纪而论，他是个了不起的人。本地治安法庭庭长、教堂执事，乐意同莫恩德尔乡绅消磨上一个打鸟日，守着一处俯瞰维尔德原野的中等农庄安稳度日——他是睦邻诸德的一个样板；要论痛痛快快嚼嚼舌头，伊芙琳姨母再没有比他更投契的伴儿。两人之间流通着几件老掉牙的笑话，他对她的做派欢快、齐整而殷勤。他滑冰的姿势干净利落；每当初雪封塘、他在坚硬铮鸣的冰面上裁出他那些利落的弧线时，他那穿粗呢的敦实身条才算得着了最相宜的布景；他那红苹果似的脸膛，也有一种与霜冻天气正相称的欣然好脾气。他是那种识得好斯蒂尔顿奶酪、而且偏爱它熟过了头的人。他那双精明警觉的眼睛，早把乡间的种种准确知识囤进了脑子。用他自己的话说，他“嗜好观察秃鼻乌鸦的习性”；他还是个热心的园丁。
+
+因此，赫克斯特布尔上尉堪称我正准备为之以身犯险的那种乡间生活中一切最可人、最家常之物的缩影。于是，尽管我们俩都未曾意识到，我偏偏找他帮忙这件事本身，便带上了几分冷峻的讽刺意味。可以推想，他绝不希望我战死，而且照当时的情形，倘若他自己能上阵，定会乐意亲自前往；但若是见我逃避责任，他倒会视之为更大的悲剧。对他来说，正如对我一样，这场战争是不可避免且合乎正义的。勇气依旧是一种美德。而倘若允许我说一句如此显而易见的话，对勇气的利用，正是这场战争的根本悲剧——正如如今人人公认的那样，这是一场反人类的罪行。
 
 ===Original===
 
@@ -4171,7 +4172,7 @@ Luckily for my peace of mind, I had no such intuitions when I walked across the 
 
 幸而为我心境的安宁计，那个下午穿田越陌走向巴特利时，我并没有这类预感。灰色的教堂钟楼正用醇厚的调子敲四点，村童们零零落落地从学堂回家，维尔德原野的农事安宁，在淡淡的薄晴里铺展开去。赫克斯特布尔上尉宅子近旁的高树上，秃鼻乌鸦们正开着某种会议；我怀着轻快的心拐进他的院门。恰在我按门铃的当口，一艘飞艇嗡嗡地从宅子上空飞过。每天下午那艘飞艇都从我们教区上空过境——据说，是往法国去。上尉走出来，在门阶上望它；等它消失，他把我领进他的书斋，给我看一张它的小心翼翼的铅笔画，那是它亮闪闪的艇身头一回出现在他园子上空时，他画的。在那张拘谨的小素描底下，他写着“飞艇过吾宅”，还有日期。这是他“载入记录”一桩大事的方式。十六个月之后，他说不定记下过这样一则备忘：“今晨十一至十二时之间，我们正收最后一车干草，我清清楚楚听见法国的炮声。一种极轻的砰砰声，但只要听得见，便连绵不断。”可索姆河上那种密集的炮火准备，他就画不出一张干净的铅笔画了。
 
-### III / 
+### III / 三
 ===Original===
 
 As a result of my conversation with Captain Huxtable he wrote a letter about me to the Adjutant at the Training Depot of the Royal Flintshire Fusiliers, which was his old regiment. As far as he was concerned the Flintshire Fusiliers were, as he said, ancient history; but the Adjutant happened to be the nephew of an old brother officer of his, and he jovially remarked that he would perjure himself for once in a way by giving me a good character. For him his old “corps” ranked next below religion, and to be thus almost actively in touch with the regiment gave him deep satisfaction.
@@ -4184,11 +4185,11 @@ When I broke the news to Aunt Evelyn she said that of course I was doing the rig
 
 ===Chinese===
 
-同赫克斯台布尔上尉一番长谈的结果，是他替我给皇家弗林特郡燧发枪团训练基地的副官（Adjutant）写了封信——那是他的老团队。在他看来，弗林特郡燧发枪团如他所说已是古代史；可那位副官恰是他的老战友的侄子，他乐呵呵地说，这回他要破例做一回伪证，把我好好夸上一番。对他来说，他的老“军团”地位仅次于宗教；这样近乎实实在在地同团队搭上关系，给了他深深的满足。
+同赫克斯特布尔上尉一番长谈的结果，是他替我给皇家弗林特郡燧发枪团训练基地的副官（Adjutant）写了封信——那是他的老团队。在他看来，弗林特郡燧发枪团如他所说已是古代史；可那位副官恰是他的老战友的侄子，他乐呵呵地说，这回他要破例做一回伪证，把我好好夸上一番。对他来说，他的老“军团”地位仅次于宗教；这样近乎实实在在地同团队搭上关系，给了他深深的满足。
 
-他的房间里陈设着许多同他军旅生涯相关的东西；他在印度服过驻防役；有几件那时的纪念品；还有那些我从前就常见的小幅水彩异国写生。他的佩剑，当然，挂在墙上。与赫克斯台布尔上尉团队生涯相关的一切，突然变得意味深长、催人奋进。弗林特郡燧发枪团——我常听他谈起（而我素来兴味寥寥）——成了一件我必须对得起的东西。我要为他增光，我横穿黑黢黢的田野回家时，暗暗立誓。
+他的房间里陈设着许多同他军旅生涯相关的东西；他在印度服过驻防役；有几件那时的纪念品；还有那些我从前就常见的小幅水彩异国写生。他的佩剑，当然，挂在墙上。与赫克斯特布尔上尉团队生涯相关的一切，突然变得意味深长、催人奋进。弗林特郡燧发枪团——我常听他谈起（而我素来兴味寥寥）——成了一件我必须对得起的东西。我要为他增光，我横穿黑黢黢的田野回家时，暗暗立誓。
 
-本地医生说我明天就可以拆掉胳膊上的夹板，这是朝正确方向迈的一步。直到一星期后收到副官善意的回信，我才把同她这位老友的合谋告诉伊芙琳姨母。我将正式申请特别后备军的委任。特别后备军是老民团的改头换面；新军的一个临时委任其实大同小异，可赫克斯台布尔上尉要我把事情办得规矩。尽管他钦佩基奇纳新军各营的精神，却忍不住有点看不大起它们。
+本地医生说我明天就可以拆掉胳膊上的夹板，这是朝正确方向迈的一步。直到一星期后收到副官善意的回信，我才把同她这位老友的合谋告诉伊芙琳姨母。我将正式申请特别后备军的委任。特别后备军是老民团的改头换面；新军的一个临时委任其实大同小异，可赫克斯特布尔上尉要我把事情办得规矩。尽管他钦佩基奇纳新军各营的精神，却忍不住有点看不大起它们。
 
 我向伊芙琳姨母捅破这个消息时，她说我做的当然是正事。“可我真不愿你去啊，亲爱的！”她补了一句。我是不是得一路跑到弗林特郡去，她问。我说我想是免不了的，因为基地在那儿。
 
@@ -4200,7 +4201,7 @@ Stephen, when I wrote and told him about it, replied that since I was so keen on
 
 ===Chinese===
 
-虽然我也同意，离得近些本是美事，可我私下有个信念：我要在一群对我一无所知的人中间重新起步。迪克森说过（总动员第二天他牵科克伯德去唐菲尔德时）——如果我非当兵不可，就该挑个没人认识我的地方。后来我发现这话大有道理。义勇骑兵队里若是没一个军官认识从前的我，我本可以过得更自在。此刻我强烈主张同旧日的种种瓜葛一刀两断。赫克斯台布尔上尉已把我需要的送行给足了。伊芙琳姨母在志愿救护队的医院帮工，用她的话说，这让她顾不上多想。
+虽然我也同意，离得近些本是美事，可我私下有个信念：我要在一群对我一无所知的人中间重新起步。迪克森说过（总动员第二天他牵科克伯德去唐菲尔德时）——如果我非当兵不可，就该挑个没人认识我的地方。后来我发现这话大有道理。义勇骑兵队里若是没一个军官认识从前的我，我本可以过得更自在。此刻我强烈主张同旧日的种种瓜葛一刀两断。赫克斯特布尔上尉已把我需要的送行给足了。伊芙琳姨母在志愿救护队的医院帮工，用她的话说，这让她顾不上多想。
 
 我写信告诉斯蒂芬这件事，他回信说：既然我这么急着送命，不如穿得体面点去死，并把他惯用的军装裁缝的名号开给我——那名号相当不吉利：克雷文父子。他本指望休一周假，却因即将到来的“大炮击”被取消了；（不久便爆发了新夏佩尔之战）。
 
@@ -4222,7 +4223,7 @@ A few weeks later (a second lieutenant in appearance only) I arrived at the trai
 
 他一让我安下心，我便成了他手里的蜡。他对我的需要，比我自己清楚得多，以至于我第二次去试军上衣时，简直该由他来给我上一小课班教练。不过对正进行着的军训大灾难，他只提过一回，还是在我挑卡其衬衫的时候。“*这东西颜色再深也不嫌深*；”我的眼光飘向一件浅些的花色时，他坚持道。“那种我们也得备着货——当然，是发往东方的——可基奇纳新军有些军官的穿法实在不成体统：说真的，宪兵主任早该管管他们招摇的那一身草黄衬衫和领带。”他惊恐地抬起眼睛。……
 
-几个星期后（只在外表上算一名少尉），我抵达“第二十五团”的训练基地。这一整套机构不久前刚从弗林特郡那座战前的小营房，迁到利物浦郊外一座崭新的板棚营。四月末一个晴朗的下午，我在克里瑟兰站下了本地电气铁路。另一位显然也是新到的军官也下了车，我们合雇一辆出租马车进营，崭新行囊在车顶上滚来滚去。我这位同伴的装束离经叛道，口音一听便是约克郡人。他和气的那张脸顶着一顶软塌塌的帽子——我的帽子却硬邦邦。他的衬衫领带与其说卡其，不如说发黄。马裤是鲜亮的浅牛皮色。军上衣颜色倒对，可套在他圆胖的身子上别别扭扭。他告诉我他姓曼斯菲尔德，而且毫不隐瞒：他扔下了一份年薪八百镑的差事。“还指望再捞回来呢，想得美！”他补了一句。
+几个星期后（只在外表上算一名少尉），我抵达“第二十五团”的训练基地。这一整套机构不久前刚从弗林特郡那座战前的小营房，迁到利物浦郊外一座崭新的板棚营。四月末一个晴朗的下午，我在克利瑟兰站下了本地电气铁路。另一位显然也是新到的军官也下了车，我们合雇一辆出租马车进营，崭新行囊在车顶上滚来滚去。我这位同伴的装束离经叛道，口音一听便是约克郡人。他和气的那张脸顶着一顶软塌塌的帽子——我的帽子却硬邦邦。他的衬衫领带与其说卡其，不如说发黄。马裤是鲜亮的浅牛皮色。军上衣颜色倒对，可套在他圆胖的身子上别别扭扭。他告诉我他姓曼斯菲尔德，而且毫不隐瞒：他扔下了一份年薪八百镑的差事。“还指望再捞回来呢，想得美！”他补了一句。
 
 ===Original===
 
@@ -4230,20 +4231,20 @@ When our luggage was unloaded we went to report ourselves at the orderly room. E
 
 ===Chinese===
 
-行李卸下后，我们去办公室报到。四下安静而空旷，部队正在营外那条大路往上几百码的一大块场地上操练。我们走进办公室。副官坐在一张摊满文件的桌子后。我们笨拙地敬礼，他却有一两分钟没抬头。等他赏脸抬眼时，目光落在了曼斯菲尔德身上。在漫长的端详中，他扶正了单片眼镜。终于，他往椅背上一靠，用一种无可复制的傲慢迸出一句：“*天哪！你的裁缝是谁？*”——这（外加一句提醒他该理发了），便是曼斯菲尔德为放弃毛纺业的好差事，从他感恩的祖国那里领到的团队式嘉奖。至于我的接待，则同我衣裳的剪裁和赫克斯台布尔上尉的保举相称。
+行李卸下后，我们去办公室报到。四下安静而空旷，部队正在营外那条大路往上几百码的一大块场地上操练。我们走进办公室。副官坐在一张摊满文件的桌子后。我们笨拙地敬礼，他却有一两分钟没抬头。等他赏脸抬眼时，目光落在了曼斯菲尔德身上。在漫长的端详中，他扶正了单片眼镜。终于，他往椅背上一靠，用一种无可复制的傲慢迸出一句：“*天哪！你的裁缝是谁？*”——这（外加一句提醒他该理发了），便是曼斯菲尔德为放弃毛纺业的好差事，从他感恩的祖国那里领到的团队式嘉奖。至于我的接待，则同我衣裳的剪裁和赫克斯特布尔上尉的保举相称。
 
 ### IV / 四
 
 ### IV /
 
-### IV / 
+### IV / 四
 ===Original===
 
 It is ten years since I uttered an infantry word of command: and I am only one of a multitude of men in whose minds parade ground phraseology has become as obsolete and derelict as a rusty kettle in a ditch. So much so that it seems quite illuminating to mention the fact. “At the halt on the left form platoon” now sounds to me positively peculiar, and to read *Infantry Training 1914* for a few minutes might be an almost stimulating experience. Though banished to the backs of our minds, those automatic utterances can still be recalled; but who can restore Clitherland Camp and its counterparts all over the country? Most of them were constructed on waste land; and to waste land they have relapsed. I cannot imagine any ex-soldier revisiting Clitherland in pensive pilgrimage. Apart from its deadening associations, it was in an unattractive neighborhood. The district was industrial. Half a mile away were the chimneys of Bryant’s Match Factory. Considerably closer was a hissing and throbbing inferno, which incessantly concocted the form of high explosive known as T.N.T.; when the wind was in the east the Camp got the benefit of the fumes, which caused everyone to cough. Adjoining the Camp, on the other side, was a large Roman Catholic cemetery. Frequent funeral processions cheered up the troops. The surrounding country, with its stunted dwelling-houses, dingy trees, disconsolate canal, and flat rootfields, was correspondingly unlikable.
 
 ===Chinese===
 
-我喊出上一句步兵口令，已是十年前的事了：而且我不过是芸芸众人中的一个——操场用语在我们脑子里，已像沟里一只生锈的水壶那样陈旧而废弃。以至提一提这个事实，都显得颇有启发。“原地——左翼成排”如今听来实在古怪，把《步兵操典1914》读上几分钟，几乎算得上一桩提神的经验。那些机械化的口令虽被放逐到脑海后院，终究还能召回；可谁能复原克里瑟兰营，和它遍布全国的同类？它们多半建在荒地上；如今又荒了回去。我想不出哪位老兵会怀着幽思，去克里瑟兰故地重游。除开那些死气沉沉的联想，它的地段也毫无可爱处。那是一片工业区。半英里外是布赖恩特火柴厂的烟囱。近得多的是一座咝咝搏动的地狱，昼夜不休地熬制那种名叫TNT的高爆炸药；风向朝东时，营区便领受那毒雾的恩惠，人人咳嗽。营区另一侧毗邻一座颇大的天主教墓园。络绎不绝的出殡队伍为官兵们提神。四下的乡间——矮墩墩的住屋、灰暗的树木、愁苦的运河、平坦的萝卜田——也同样叫人喜欢不起来。
+我喊出上一句步兵口令，已是十年前的事了：而且我不过是芸芸众人中的一个——操场用语在我们脑子里，已像沟里一只生锈的水壶那样陈旧而废弃。以至提一提这个事实，都显得颇有启发。“原地——左翼成排”如今听来实在古怪，把《步兵操典1914》读上几分钟，几乎算得上一桩提神的经验。那些机械化的口令虽被放逐到脑海后院，终究还能召回；可谁能复原克利瑟兰营，和它遍布全国的同类？它们多半建在荒地上；如今又荒了回去。我想不出哪位老兵会怀着幽思，去克利瑟兰故地重游。除开那些死气沉沉的联想，它的地段也毫无可爱处。那是一片工业区。半英里外是布赖恩特火柴厂的烟囱。近得多的是一座咝咝搏动的地狱，昼夜不休地熬制那种名叫TNT的高爆炸药；风向朝东时，营区便领受那毒雾的恩惠，人人咳嗽。营区另一侧毗邻一座颇大的天主教墓园。络绎不绝的出殡队伍为官兵们提神。四下的乡间——矮墩墩的住屋、灰暗的树木、愁苦的运河、平坦的萝卜田——也同样叫人喜欢不起来。
 
 ===Original===
 
@@ -4253,7 +4254,7 @@ The cell-like room was already occupied by one other officer. He transpired as a
 
 ===Chinese===
 
-头一天下午，在一间毫无舒适的板棚里摊开行囊时，我同过去所做的一切彻底断绝了。营里直到今天没有一个人见过我。而要等我够格上前线所须学的一切，我一概无知。搭我那张折叠床（搭的时候还夹了手指头）时，我听这个新世界要对我说什么。一阵军号吹响——颇走调——可它宣告何事，我说不上。一名军官的勤务兵在快活地吹口哨，多半是吹给一双棕色皮鞋听的。一扇门砰地撞上，他的军用靴沿过道咚咚跑远。随后一阵沉稳的脚步踏上地板，显然是某位资深军官。静了一阵，接着我听见行军足音带起的尘土的节律；部队正从大路上头的操场回来。末了，军官宿舍后面的空场上，一个男子气的年轻嗓音喊道：“原地——左翼成排纵队靠拢。”克里瑟兰营又混过了一个下午的操练。我身处一座士兵制造厂，虽然当时我没这么看。
+头一天下午，在一间毫无舒适的板棚里摊开行囊时，我同过去所做的一切彻底断绝了。营里直到今天没有一个人见过我。而要等我够格上前线所须学的一切，我一概无知。搭我那张折叠床（搭的时候还夹了手指头）时，我听这个新世界要对我说什么。一阵军号吹响——颇走调——可它宣告何事，我说不上。一名军官的勤务兵在快活地吹口哨，多半是吹给一双棕色皮鞋听的。一扇门砰地撞上，他的军用靴沿过道咚咚跑远。随后一阵沉稳的脚步踏上地板，显然是某位资深军官。静了一阵，接着我听见行军足音带起的尘土的节律；部队正从大路上头的操场回来。末了，军官宿舍后面的空场上，一个男子气的年轻嗓音喊道：“原地——左翼成排纵队靠拢。”克利瑟兰营又混过了一个下午的操练。我身处一座士兵制造厂，虽然当时我没这么看。
 
 这间牢房似的屋里已住着另一位军官。他显形为一位不声不响的前土木工程师——已婚，指望随下一批补充军官开赴法国。他和气而不多话；晚间饭毕，他惯于坐在床上一副小纸牌摆单人牌阵。切莫以为我觉得营中生活阴惨难受。一切都像那位红发军士长一样，干劲十足、精神抖擞——由他教新军官们如何成四列、持枪，等等，直到他们能气壮如山地操练一连新兵。1915年5月的新兵都是志愿投军的人，少尉的平均年龄二十一岁，“厌战”一词尚无人听说。我自己二十八了，看着却年轻五岁；没几天，我已是这批表面轻快的人众中的一员，他们唯一的目标是尽快“被派出去”。
 
@@ -4263,7 +4264,7 @@ The significant aspects of Clitherland as it was then can now be seen clearly, a
 
 ===Chinese===
 
-克里瑟兰当年的种种意味，如今可以看清了，而且我认为值得复活。那是一个——倘若在这样痉挛的条件下还有配称共同体之物的话——含有反差各色的共同体。有战前特别后备营那批名义上的资深军官（其中几位缀着南非战争的绶带，好显得更有派头）；又有那些向他们敬礼的青年，而按理说，这些青年在前线的成败，正由他们负责。对这些青年，营区与克里瑟兰（在那年明亮的夏日里）同他们已订下的去处（比如卢斯之战、达达尼尔）之间，是一重反差。粗略地说，就是生之在场（营际板球赛、利物浦豪华馆子里的好饭）与死之前景（反正，明年冬天在堑壕里）的分别。还有一重次要的（社交性的）反差：服役营军官一批批越涌越多，他们一来，多少就同挑选较严的特别后备委任（比如我这一份）、同皇家军校出来的公学生撞了车。我提这层“感觉”，是因为那些“临时绅士”（恶心的词）——做派口音动辄招副官讥评——到了堑壕，往往证明是一流的军官。为副官说句公道话，得记住：他坐在那里，就是要努力把这些人捏合成他所体现的正规军“军官兼绅士”的范型。于是，杂牌军官来了又去，克里瑟兰营便像一只筏子，他们蹲在上面，等候登船的时刻，把他们作为补充兵，卸到海峡对岸那些更岌岌可危的共同体里去。
+克利瑟兰当年的种种意味，如今可以看清了，而且我认为值得复活。那是一个——倘若在这样痉挛的条件下还有配称共同体之物的话——含有反差各色的共同体。有战前特别后备营那批名义上的资深军官（其中几位缀着南非战争的绶带，好显得更有派头）；又有那些向他们敬礼的青年，而按理说，这些青年在前线的成败，正由他们负责。对这些青年，营区与克利瑟兰（在那年明亮的夏日里）同他们已订下的去处（比如卢斯之战、达达尼尔）之间，是一重反差。粗略地说，就是生之在场（营际板球赛、利物浦豪华馆子里的好饭）与死之前景（反正，明年冬天在堑壕里）的分别。还有一重次要的（社交性的）反差：服役营军官一批批越涌越多，他们一来，多少就同挑选较严的特别后备委任（比如我这一份）、同皇家军校出来的公学生撞了车。我提这层“感觉”，是因为那些“临时绅士”（恶心的词）——做派口音动辄招副官讥评——到了堑壕，往往证明是一流的军官。为副官说句公道话，得记住：他坐在那里，就是要努力把这些人捏合成他所体现的正规军“军官兼绅士”的范型。于是，杂牌军官来了又去，克利瑟兰营便像一只筏子，他们蹲在上面，等候登船的时刻，把他们作为补充兵，卸到海峡对岸那些更岌岌可危的共同体里去。
 
 ===Original===
 
@@ -4277,7 +4278,7 @@ And they would march away in the dark singing to the beat of drums. It wasn’t 
 
 ===Chinese===
 
-一两年后有幸归来的人，会在满堂新面孔里，看见同样几位随和的民团少校，安安稳稳坐在上首，品他们的波特。因为，说白了，他们不是机动的人，虽然他们已为大动员而动员了。他们是太平年月的产物，战争把他们从各自惯熟的角落旮旯里硬生生扳了出来。团长是位可敬（但有点琐碎）的布雷肯郡地主。他如今发现自己管着三千人和大约一百名军官，陆军部的公文没顶。他的副手是个高个子爱尔兰人，好猎鹬。造化给了他一副威武的军人仪表；实际上却是天下最温和的人。这位和蔼客气的绅士发现，自己不得不在利物浦郊外一间板棚里无限期地住下去。
+一两年后有幸归来的人，会在满堂新面孔里，看见同样几位随和的民团少校，安安稳稳坐在上首，品他们的波特。因为，说白了，他们不是机动的人，虽然他们已为大战而被征召了。他们是太平年月的产物，战争把他们从各自惯熟的角落旮旯里硬生生扳了出来。团长是位可敬（但有点琐碎）的布雷肯郡地主。他如今发现自己管着三千人和大约一百名军官，陆军部的公文没顶。他的副手是个高个子爱尔兰人，好猎鹬。造化给了他一副威武的军人仪表；实际上却是天下最温和的人。这位和蔼客气的绅士发现，自己不得不在利物浦郊外一间板棚里无限期地住下去。
 
 少校还有好几位；其中三位上过前线，却只待了几个星期——俱乐部橱窗与掩体之间的落差，他们消受不起。反正，他们在这儿，战争在那儿，直到今天我也看不出这事还能怎么安排。他们像是些缺乏想象力的人；某晚一批补充兵“开赴前线”，上校趿趿地走出饭堂时，多半把这当作日常公事。广场上，他会发现大约一百五十人已列队站好；军纪谈不上顶严，因为多数人刚在营部小卖部里给自己壮过行。他会发表他那结结巴巴的小小送别辞：要为团增光；去参加那场将结束战争的大攻势；等等。随后本地牧师会劝他们信靠救主，伴奏的是威尔士语的俏皮话和旁白。
 
@@ -4293,7 +4294,7 @@ Needless to say, I felt awestruck by my surroundings as I edged my way shyly int
 
 ===Chinese===
 
-年轻军官由干练的军士们操练；资深军官负责连队账目、被服检查及营区例行诸事，而团队之魂，想必笼罩着我们全体。我有理由相信，克里瑟兰是全国管理得最得法的营地之一；上峰视之为楷模。
+年轻军官由干练的军士们操练；资深军官负责连队账目、被服检查及营区例行诸事，而团队之魂，想必笼罩着我们全体。我有理由相信，克利瑟兰是全国管理得最得法的营地之一；上峰视之为楷模。
 
 不必说，头一晚怯生生蹭进食堂时，我被四周震住了。快快活活的下级军官们坐在两张长桌旁，长桌尽头横着上首一席，坐着方才写到的那几位仪表堂堂的常任者。缀着南非、中国乃至阿散蒂奖章绶带的老兵们端着盘子进出奔忙。
 
@@ -4305,7 +4306,7 @@ It was a sad story, but I make no apology for dragging it from its decent oblivi
 
 ===Chinese===
 
-在外面傍晚的光里，混在候着诸神从休息室里出来的少尉们中间，我还没同谁说过话。此刻挨着我的是个话太多的年轻人，一副急于炫耀自己社交资格的架势。我打头一眼就觉得这人有点不对劲。而他也确实是我战争期间所遇最彻底的失败者之一。G. 薇薇安-辛普森两三个月前入营，一度被视为精明有为。或许有点暴发户气，但十足热心，可望成器。年轻军官们送他外号“对不起”，那是他的口头禅。可怜的“对不起”渐渐被人人看穿。他的社交冒充被揭了底。（他原是利物浦一个没没无闻的银行职员。）他那带连字符的姓氏成了笑柄。他整套虚假的大厦土崩瓦解。他因旷操、射击不合格吃副官的整。总之，他被认定彻底不可靠，一个十足的恶棍。他窝窝囊囊在营里待了两年半。新军官一批批来，训练齐全，一批批开赴堑壕。其间默西河沿岸的船坞须有人派岗，“对不起”通常负责这类例行小事中的一桩。他在船坞想必过了不少阴冷的日子，但有谣传说他以风流艳遇自遣。后来，在他最没想到的时候，他竟被派去了前线。运气同他作对；他被介绍给了伊普尔突出部最坏的时期。他的结局是人家这样讲给我听的：“可怜的老‘对不起’！他带一伙刘易斯枪手守前哨。他爬回连部吃早饭。你记得他那副馋痨相吧！哎，他回自己的弹坑约莫一个钟头后，又想去碰碰运气，再弄一份鸡蛋咸肉。半道上叫狙击手撂倒了，第二顿早饭到底没吃上！”
+在外面傍晚的光里，混在候着诸神从休息室里出来的少尉们中间，我还没同谁说过话。此刻挨着我的是个话太多的年轻人，一副急于炫耀自己社交资格的架势。我打头一眼就觉得这人有点不对劲。而他也确实是我战争期间所遇最彻底的失败者之一。G. 维维安-辛普森两三个月前入营，一度被视为精明有为。或许有点暴发户气，但十足热心，可望成器。年轻军官们送他外号“对不起”，那是他的口头禅。可怜的“对不起”渐渐被人人看穿。他的社交冒充被揭了底。（他原是利物浦一个没没无闻的银行职员。）他那带连字符的姓氏成了笑柄。他整套虚假的大厦土崩瓦解。他因旷操、射击不合格吃副官的整。总之，他被认定彻底不可靠，一个十足的恶棍。他窝窝囊囊在营里待了两年半。新军官一批批来，训练齐全，一批批开赴堑壕。其间默西河沿岸的船坞须有人派岗，“对不起”通常负责这类例行小事中的一桩。他在船坞想必过了不少阴冷的日子，但有谣传说他以风流艳遇自遣。后来，在他最没想到的时候，他竟被派去了前线。运气同他作对；他被介绍给了伊普尔突出部最坏的时期。他的结局是人家这样讲给我听的：“可怜的老‘对不起’！他带一伙刘易斯枪手守前哨。他爬回连部吃早饭。你记得他那副馋痨相吧！哎，他回自己的弹坑约莫一个钟头后，又想去碰碰运气，再弄一份鸡蛋咸肉。半道上叫狙击手撂倒了，第二顿早饭到底没吃上！”
 
 这是个悲惨的故事，可我把它从体面的湮没里拖出来，不觉得抱歉。战争中一切卑琐、下贱、不体面的成分都应被记住。任何一个上过战场的人的内心史，读起来都不会是英雄史诗。我自己那部，我倒有几分想写。
 
@@ -4333,9 +4334,9 @@ Such was Dick Tiltwood, who had left school six months before and had since pass
 
 ===Chinese===
 
-第二天又到了几位新军官，其中一位补进了我屋里那位沉默的土木工程师的位置。本地板球场归我们使用；那天傍晚我在网里打了一小时击球投球，进屋时心平气和。这似乎是件值得感恩的事——战争还没杀死板球；而且穿上法兰纶、脱下军装已经是一种解脱。快快活活进得棚屋，我头一回见到我的新同屋。他已解完行装、安顿停当，正坐在行军床上擦一只崭新的烟斗。他抬起头来看我。暮色四合，屋里只有一扇小窗，可即便半明半暗里，他那张脸的坦白与新鲜也叫我一惊。他有着金发端正五官那种一目了然的好看，可真正让我意外的是他表情里那种光亮的正直。我收拾停当去吃饭的当口，我们交谈了几句。他的声调同他的仪表一样，单纯而令人安心。他是怎么保养出这副面相的？我想；一时间我自觉足龄了，虽然这个世界教给我的东西何其少——这一点我那时就知道，如今知道得更清楚。他那张脸是真理的亮面容；无知而不疑；不会遮掩，却强于缄默与谦逊。总之，他是纯金，认识他的人无不一望而知。
+第二天又到了几位新军官，其中一位补进了我屋里那位沉默的土木工程师的位置。本地板球场归我们使用；那天傍晚我在网里打了一小时击球投球，进屋时心平气和。这似乎是件值得感恩的事——战争还没杀死板球；而且穿上法兰绒、脱下军装已经是一种解脱。快快活活进得棚屋，我头一回见到我的新同屋。他已解完行装、安顿停当，正坐在行军床上擦一只崭新的烟斗。他抬起头来看我。暮色四合，屋里只有一扇小窗，可即便半明半暗里，他那张脸的坦白与新鲜也叫我一惊。他有着金发端正五官那种一目了然的好看，可真正让我意外的是他表情里那种光亮的正直。我收拾停当去吃饭的当口，我们交谈了几句。他的声调同他的仪表一样，单纯而令人安心。他是怎么保养出这副面相的？我想；一时间我自觉足龄了，虽然这个世界教给我的东西何其少——这一点我那时就知道，如今知道得更清楚。他那张脸是真理的亮面容；无知而不疑；不会遮掩，却强于缄默与谦逊。总之，他是纯金，认识他的人无不一望而知。
 
-这位便是迪克·蒂尔特伍德，半年前离校，随后在桑赫斯特过了一遍。他是一位享有优渥圣俸的牧师之子。几代端方的乡绅造就了迪克·蒂尔特伍德这个人，而他恰逢其时地步入成年，来为国效力——他自然而然地认定这是一场正义而光荣的战争。人人都这样告诉他；他来到克里瑟兰营时，是他那未曾衔恨的一代的一个发光的缩影：那一代人欢欢喜喜地把自己献给德国的炮弹和机枪——兴许，比知道了自己有多少可失去（也有人会说，可失去的可真不多）的那一代更欢喜。迪克使我在克里瑟兰的生活焕然改观。且不说他那仿佛晴日永驻的快活陪伴，他在桑赫斯特的训练使他能够帮上我的训练。我一遍遍背步枪机件的时候，他耐心听我背。还有连排教练——我学得慢——他同样帮得上。
+这位便是迪克·蒂尔特伍德，半年前离校，随后在桑赫斯特过了一遍。他是一位享有优渥圣俸的牧师之子。几代端方的乡绅造就了迪克·蒂尔特伍德这个人，而他恰逢其时地步入成年，来为国效力——他自然而然地认定这是一场正义而光荣的战争。人人都这样告诉他；他来到克利瑟兰营时，是他那未曾衔恨的一代的一个发光的缩影：那一代人欢欢喜喜地把自己献给德国的炮弹和机枪——兴许，比知道了自己有多少可失去（也有人会说，可失去的可真不多）的那一代更欢喜。迪克使我在克利瑟兰的生活焕然改观。且不说他那仿佛晴日永驻的快活陪伴，他在桑赫斯特的训练使他能够帮上我的训练。我一遍遍背步枪机件的时候，他耐心听我背。还有连排教练——我学得慢——他同样帮得上。
 
 ===Original===
 
@@ -4366,7 +4367,7 @@ At the Front
 
 ### I /
 
-### I / 
+### I / 一
 ===Original===
 
 Dick and I were on our way to the first battalion. The real War, that big bullying bogey, had stood up and beckoned to us at last, and now the Base Camp was behind us with its overcrowded discomforts that were unmitigated by esprit de corps. Still more remote, the sudden shock of being uprooted from the Camp at Clitherland, and the strained twenty-four hours in London before departure. For the first time in our lives we had crossed the Channel. We had crossed it in bright moonlight on a calm sea﻿—Dick and I sitting together on a tarpaulin cover in the bow of the boat, which was happily named *Victoria*. Long after midnight we had left Folkestone; had changed our course in an emergency avoidance of Boulogne (caused by the sinking of a hospital ship, we heard afterwards), had stared at Calais harbour, and seen sleepy French faces in the blear beginnings of November daylight. There had been the hiatus of uncertainty at Etaples (four sunless days of north wind among pine-trees), while we were waiting to be “posted” to our battalion. And now, in a soiled fawn-coloured first-class compartment, we clanked and rumbled along and everything in the world was behind us.﻿ ﻿…
@@ -4377,9 +4378,9 @@ To have finished with farewells; that in itself was a burden discarded. And now 
 
 ===Chinese===
 
-迪克和我正开赴第一营。真正的战争，那个大块头的小霸王，终于站起来朝我们招手了；如今，后方基地营连同它那不用团队精神冲淡的拥挤不适，已落在身后。更远处，是被连根拔出克里瑟兰营的骤然一震，和启程前在伦敦紧绷的二十四小时。我们平生头一回渡过了海峡。我们是在明亮的月光下、平静的海面上渡过的——迪克和我并肩坐在船头一张防水帆布盖上，那船的名字吉利，叫“维多利亚号”。后半夜我们驶离福克斯通；为避开布洛涅临时改了航线（事后听说，是因一艘医院船被击沉）；我们凝望过加来港，在十一月熹微的破晓里见过一张张睡眼惺忪的法国脸。在埃塔普勒有过一段悬而未决的空档（北风里松林间四个不见太阳的日子），等我们被“分发”到营里。此刻，在一间脏兮兮的黄褐色头等车厢里，我们哐当隆隆地行进，世上的一切都被撇在了身后。……
+迪克和我正开赴第一营。真正的战争，那个大块头的小霸王，终于站起来朝我们招手了；如今，后方基地营连同它那全无团队精神可资宽慰的拥挤不适，已落在身后。更远处，是被连根拔出克利瑟兰营的骤然一震，和启程前在伦敦紧绷的二十四小时。我们平生头一回渡过了海峡。我们是在明亮的月光下、平静的海面上渡过的——迪克和我并肩坐在船头一张防水帆布盖上，那船的名字吉利，叫“维多利亚号”。后半夜我们驶离福克斯通；为避开布洛涅临时改了航线（事后听说，是因一艘医院船被击沉）；我们凝望过加来港，在十一月熹微的破晓里见过一张张睡眼惺忪的法国脸。在埃塔普勒有过一段悬而未决的空档（北风里松林间四个不见太阳的日子），等我们被“分发”到营里。此刻，在一间脏兮兮的黄褐色头等车厢里，我们哐当隆隆地行进，世上的一切都被撇在了身后。……
 
-维多利亚车站：伊芙琳姨母那最后一丝拼命挤出来的笑；还有迪克的父亲蒂尔特伍德教长，自豪而魁伟，在颀长的儿子身旁来回踱步，把快活像一件不台教士身份的轻外套似的披在身上，却遮不住一颗铅一般沉重的心。火车喷着鼻息开走、在他们面前留下一片空荡之后，他同伊芙琳姨母，彼此说了些什么呢？……
+维多利亚车站：伊芙琳姨母那最后一丝拼命挤出来的笑；还有迪克的父亲蒂尔特伍德教长，自豪而魁伟，在颀长的儿子身旁来回踱步，把快活像一件不合教士身份的轻外套似的披在身上，却遮不住一颗铅一般沉重的心。火车喷着鼻息开走、在他们面前留下一片空荡之后，他同伊芙琳姨母，彼此说了些什么呢？……
 
 总算告别完毕；这本身就是卸下的一桩重负。眼下再没有什么可担心的了。一切在身后，第一营在前头。
 
@@ -4393,9 +4394,9 @@ It felt funny to be in France for the first time. The sober-coloured country all
 
 ===Chinese===
 
-到了九点钟，我们谁都精神不到哪儿去：凌晨两点我们已全装集合，而那列火车站足了战时的架子，又拖了三个钟头才开。车厢里坐着迪克、我，还有曼斯菲尔德（终于从平时陆军的清规里放了出来）和乔·巴利斯（一位锥子髭的前军士长，正以哲人的气度忍受擢升为军官的煎熬，并按固定的间隔往地板上啐痰）。绕来绕去的旅途中，我们在圣波尔停了一次，听见几声远处的巨响——听着像谁家在摔一扇沉重的门。巴利斯先前出来过；第一次伊普尔之战挂了彩；家里撇下老婆孩子；听见炮声，他磕出烟斗里的灰，啐上一口，子弹似的脑袋狠狠一抖。我们其余几个如今都指望他领路，而他也以他那寡言、就事论事的方式，把我们需要的都给了我们，直到把我们平安报到第一营为止。
+到了九点钟，我们谁都精神不到哪儿去：凌晨两点我们已全装集合，而那列火车站足了战时的架子，又拖了三个钟头才开。车厢里坐着迪克、我，还有曼斯菲尔德（终于从平时陆军的清规里放了出来）和乔·巴勒斯（一位锥子髭的前军士长，正以哲人的气度忍受擢升为军官的煎熬，并按固定的间隔往地板上啐痰）。绕来绕去的旅途中，我们在圣波尔停了一次，听见几声远处的巨响——听着像谁家在摔一扇沉重的门。巴勒斯先前出来过；第一次伊普尔之战挂了彩；家里撇下老婆孩子；听见炮声，他磕出烟斗里的灰，啐上一口，子弹似的脑袋狠狠一抖。我们其余几个如今都指望他领路，而他也以他那寡言、就事论事的方式，把我们需要的都给了我们，直到把我们平安报到第一营为止。
 
-头一回踏上法国，感觉很怪。从埃塔普勒一路过来，那素净色调的乡间显得死气而乏味，我觉得。可在一个饥饿的灰色十一月的早晨，本也不能指望太多。一片没指望的猎乡，看着是。……要不是这场战争，上礼拜本该是开猎日。……迪克啋着巧克力，读着《海滨杂志》，封面上是对伦敦街车的温煦提示。谢天谢地，我至今没同他分开。克里瑟兰的副官赌咒发誓，要把我们俩都送到第一营。他办成了，多半也是撞上的运气。反正是个吉利的开头。我嘴里一股火车味！有杯咖啡就好了，虽说法国咖啡相当难喝，我觉得。……十点半，我们到了贝蒂讷。
+头一回踏上法国，感觉很怪。从埃塔普勒一路过来，那素净色调的乡间显得死气而乏味，我觉得。可在一个饥饿的灰色十一月的早晨，本也不能指望太多。一片没指望的猎乡，看着是。……要不是这场战争，上礼拜本该是开猎日。……迪克嚼着巧克力，读着《海滨杂志》，封面上是对伦敦街车的温煦提示。谢天谢地，我至今没同他分开。克利瑟兰的副官赌咒发誓，要把我们俩都送到第一营。他办成了，多半也是撞上的运气。反正是个吉利的开头。我嘴里一股火车味！有杯咖啡就好了，虽说法国咖啡相当难喝，我觉得。……十点半，我们到了贝蒂讷。
 
 ---
 
@@ -4419,7 +4420,7 @@ Barton (like all the battalion officers except the C.O., the Second-in-Command, 
 
 ===Chinese===
 
-曼斯菲尔德（受到的是有所保留的热络）、迪克（人见人爱，又出身桑赫斯特，自然处处受欢迎），和我（无须注释）都被分发到缺军官的C连。营里近来长期缺编，此刻正靠补充兵填齐。我们来得正是时候，因为我们师即将撤到后方地带休整长假。拉巴塞运河畔日旺希的堑壕已索取了它们的伤亡。眼下，西线以相对的舒适与家居收容了我们。我们在贝蒂讷通往费斯蒂贝尔大路旁一所小屋的底层、一间贴瓷砖的小屋里，找到了连长巴顿上尉，他守着一只冒烟冒得厉害的炉子。烟熏得我直流泪，可其余一切都相当快活。我们都睡地板，其硬其冷可想而知。不过，一如既往，我的睡袋（我们叫它“跳蚤袋”）是位好朋友；而且比起士兵们，我们已是置身苜蓿：（凡经历过这场战争的人，无须提醒这一免不了的差别）。
+曼斯菲尔德（受到的是有所保留的热络）、迪克（人见人爱，又出身桑赫斯特，自然处处受欢迎），和我（无须注释）都被分发到缺军官的C连。营里近来长期缺编，此刻正靠补充兵填齐。我们来得正是时候，因为我们师即将撤到后方地带休整长假。拉巴塞运河畔给西的堑壕已索取了它们的伤亡。眼下，西线以相对的舒适与家居收容了我们。我们在贝蒂讷通往费斯蒂贝尔大路旁一所小屋的底层、一间贴瓷砖的小屋里，找到了连长巴顿上尉，他守着一只冒烟冒得厉害的炉子。烟熏得我直流泪，可其余一切都相当快活。我们都睡地板，其硬其冷可想而知。不过，一如既往，我的睡袋（我们叫它“跳蚤袋”）是位好朋友；而且比起士兵们，我们已是享清福了：（凡经历过这场战争的人，无须提醒这一免不了的差别）。
 
 巴顿（同全营军官一样，除了团长、副团长、军需官和四五位桑赫斯特出身的少尉）是平民出身。他高大、魁伟、和善、随和；上过哈罗，战前靠一份足够的非劳动收入，过着舒舒服服的婚后生活。他是个安逸家居型的人；单是他那副样子（夹着夹鼻眼镜）出现在最前线的堑壕里，就让人觉得这地方*照理*总该舒舒服服。巴顿这样一个生性和善的人，时刻提醒着战争同日常人性的不搭调。与此同时，他正英勇地努力按职业军人的样子行事，撑住他连长的门面。可那只炉子实在不该用它的窒息浓烟把屋子搞得没法住人。这对老巴顿这样一位老兄实在不公——他向来过惯了明亮的炉火和一杯真正的好波特。……
 
@@ -4443,7 +4444,7 @@ To revert to my earlier fact, “got to Bethune by half-past ten,” it may well
 
 回到我先前那句“十点半到了贝蒂讷”，人们尽可以问：到达时间我怎么报得这样笃定。我的依据是离开英国后开始记的那本日记。是的；我记了日记，而且打算引用它（尽管里面的材料寒酸）。可这还需要放大吗？……
 
-“星期四。随劳工队出工，下午三时至十时半。行军至费斯蒂贝尔，一座被炮火夷平的废村。约四点半，在黑暗和雨中，带六十人沿轻轨铁道线穿过沼泽走了半英里。随后他们扛着活动围栏进交通壕，约四分之三英里，走了两个钟头。照明弹频起；几发炮弹，高过头顶，远远落在我们身后炸开。堑壕极湿。最后在一处一、二线堑壕后方的地段钻出，那里正在挖新堑壕（带‘高司胸墙’）。
+“星期四。随劳工队出工，下午三时至十时半。行军至费斯蒂贝尔，一座被炮火夷平的废村。约四点半，在黑暗和雨中，带六十人沿轻轨铁道线穿过沼泽走了半英里。随后他们扛着活动围栏进交通壕，约四分之三英里，走了两个钟头。照明弹频起；几发炮弹，高过头顶，远远落在我们身后炸开。堑壕极湿。最后在一处一、二线堑壕后方的地段钻出，那里正在挖新堑壕（带‘高位胸墙’）。
 
 “星期六。又是劳工队。晚九点四十五分出发，明月光，铁霜。十二点挖到两点。士兵们在费斯蒂贝尔一所废屋里喝汤，月光从火柴杆似的房架间漏下来。堑壕后方，冻硬的泥沼、水沟和旧工事浴着月光，暗色的人影一列列穿过开阔地，深一脚浅一脚防着滑。凌晨四点一刻到家。
 
@@ -4463,7 +4464,7 @@ I can see myself coming in, that last night, with Julian Durley, a shy, stolid-f
 
 ### II /
 
-### II / 
+### II / 二
 ===Original===
 
 When I had been with the battalion a week we moved away from the La Bassée sector at nine o’clock on a fine bright morning. In spite of my quite mild experiences there, I felt that I’d seen more than enough of that part of the country. Barton and Durley and young Ormand (who was now second-in-command of the company) were always talking about the Givenchy trenches and how their dugout had been “plastered with trench-mortars and whizzbangs.” Now that they were out of it they seemed to take an almost morbid delight in remembering their escapes. No one knew where we were moving to, but the quartermaster had told Barton that we might be going south. “New Army” battalions were beginning to arrive in France, and the British line was being extended.
@@ -4472,7 +4473,7 @@ On our second day’s march (we had done ten kilometres to a comfortable billet 
 
 ===Chinese===
 
-我到营里一星期后，一个晴朗明亮的早晨九点，我们撤离了拉巴塞地段。尽管我在那里的经历算温和，我已觉得自己把那片乡间看得够够的了。巴顿、德利和年轻的奥蒙德（现任连里的副手）总在谈日旺希的堑壕，谈他们的掩体如何被堑壕炮和“咻砰弹”“糊了个遍”。既然已经出来，他们回忆死里逃生，几乎带着一种病态的乐趣。没人知道我们要开到哪里去，不过军需官告诉巴顿，我们可能南调。基奇纳新军的营正陆续抵达法国，英军的防线正在拉长。
+我到营里一星期后，一个晴朗明亮的早晨九点，我们撤离了拉巴塞地段。尽管我在那里的经历算温和，我已觉得自己把那片乡间看得够够的了。巴顿、德利和年轻的奥曼德（现任连里的副手）总在谈给西的堑壕，谈他们的掩体如何被堑壕炮和“咻砰弹”“糊了个遍”。既然已经出来，他们回忆死里逃生，几乎带着一种病态的乐趣。没人知道我们要开到哪里去，不过军需官告诉巴顿，我们可能南调。基奇纳新军的营正陆续抵达法国，英军的防线正在拉长。
 
 行军第二天（头一天我们走了十公里，宿处舒适），我们同一支基奇纳军的步兵旅擦肩而过。下着雨；平坦凄凉的原野半藏在雾里，路面是稀泥。他们经过时我们已出列小歇。一队接一队，四人一排，有些戴着那时英军还新奇的钢盆盔。钢盔给了他们一副中国相。说实话，他们披着亮闪闪的防水斗篷、背着行囊汗涔涔走过时，一张张脸显得阴沉、愁苦而粗野。骑在马上一脸焦虑的平民军官，穿崭新防雨战壕大衣、娃娃脸的少尉；步行的长队后面，沉重的运输马在泥浆里跋涉，绷紧了拉载，木然的车夫们嚼着、抽着、咧着嘴，彼此吼着粗野的浑话。这没错，就是战争；而他们正朝战争走去。
 
@@ -4490,7 +4491,7 @@ Joe Dottrell now entered, his cap hiding his bald brow, and his British-warm coa
 
 ===Chinese===
 
-那天傍晚较晚，我从驻地走出去一小段。在凝滞的寂静里，我望着柳树、白杨，和映着水蒙蒙落日淡淡红晕的闪光沟渠。一只苍鹭缓缓滑过雾气弥漫的耕作平地。暮色渐深，贝蒂讷那头的天空，星光的曳光弹忽明忽暗。天空沉甸甸地压向弗兰德斯；这是一个压抑的、糊住灵魂的乡间，我一面走回那条邋遢村街上我们的连部食堂，一面想。进门只见迪克正拿烟斗蹭鼻子擦亮，奥蒙德和曼斯菲尔德在打“纳普”，德利端端正正读着一本人人丛书版的《修道院与炉边》。我们已经俨然是一个快活的大家庭了。“老爷子巴顿”——我们这样叫他——已经出去请军需官同我们共进晚餐。直到那天晚上，我只远远见过军需官一面，但我已经明白，他是全营的基岩（这也相称：我们的口粮全指望他）。头一个晚上，我就看穿了他的本色（虽然不及如今看得这样清）。
+那天傍晚较晚，我从驻地走出去一小段。在凝滞的寂静里，我望着柳树、白杨，和映着水蒙蒙落日淡淡红晕的闪光沟渠。一只苍鹭缓缓滑过雾气弥漫的耕作平地。暮色渐深，贝蒂讷那头的天空，星光的曳光弹忽明忽暗。天空沉甸甸地压向弗兰德斯；这是一个压抑的、糊住灵魂的乡间，我一面走回那条邋遢村街上我们的连部食堂，一面想。进门只见迪克正拿烟斗蹭鼻子擦亮，奥曼德和曼斯菲尔德在打“纳普”，德利端端正正读着一本人人丛书版的《修道院与炉火边》。我们已经俨然是一个快活的大家庭了。“老爷子巴顿”——我们这样叫他——已经出去请军需官同我们共进晚餐。直到那天晚上，我只远远见过军需官一面，但我已经明白，他是全营的基岩（这也相称：我们的口粮全指望他）。头一个晚上，我就看穿了他的本色（虽然不及如今看得这样清）。
 
 乔·多特雷尔战前是军需军士长；现任代理军需官，衔至上尉，因为正牌军需官早已淡入陆军总部一个“肥缺”里去了。（事实上，营里开赴第一次伊普尔之战前他就找好了那个避风港，那一仗打完，全营只剩下八十五名士兵和一名军官——乔·多特雷尔。）无论出什么事，乔永远在那里，口粮永远送得上来；什么炮击也拦不住他。那些“迪西”桶里的热茶意味着什么，没等过它的人不会知道。他是个瘦小的人——一个典型的“老兵”。他的杰出战功勋章是在南非挣的，一排绶带正配他那张脸：风吹雨打加威士忌腌出的紫红色，天一冷就转成青的。
 
@@ -4510,7 +4511,7 @@ Next day we took it easy. The day after that we travelled to our destination. I 
 
 ===Chinese===
 
-他接过递上的酒杯，祝我们“一切都好”，而他在场，恰恰给了我们那种我们正需要的安全感。可厨房里出了岔子，晚饭成了一场耻辱。巴顿把勤务兵们“痛斥”得人仰马翻，多特雷尔却说烤奶酪不算太糟，“世上还有比温吞马科诺奇更糟的东西呢，”他说。（想必记得，马科诺奇是一种肉菜合一的罐头；不过它或许熬过了战争。若真如此，我谨致同情。）
+他接过递上的酒杯，祝我们“一切都好”，而他在场，恰恰给了我们那种我们正需要的安全感。可厨房里出了岔子，晚饭成了一场耻辱。巴顿把勤务兵们“痛斥”得人仰马翻，多特雷尔却说烤奶酪不算太糟，“世上还有比温吞马科诺基更糟的东西呢，”他说。（想必记得，马科诺基是一种肉菜合一的罐头；不过它或许熬过了战争。若真如此，我谨致同情。）
 
 ---
 
@@ -4526,7 +4527,7 @@ We marched two miles into Lillers and entrained. The train started at noon. Ten 
 
 我们向后防的大转移清晨六点开始。到点必须起床，因为行装须在七点半前打好备齐。我们就在烛光下、在闷罐似的驻处吃了培根鸡蛋，军官的勤务兵随即动手收拢锡盘锡碟；我记得自己怎样独自走进清晨最初的灰色，走上鸡鸣声声的村街。我慢慢走到一片高地上，望得见树林、尖塔和煤矿烟囱：白嘴鸦在几棵高树上聒噪，衬着水蒙蒙破晓的淡彩；本堂神甫从花园墙上一扇门里出来，走过时向我道了声早安。这是礼拜天的早晨，到八点钟，远近都响起了教堂的钟。随后一队骡马晨操，嘚嘚地碾过路面，有几匹由裹头巾的印度人牵着。我坐在一块里程碑上看太阳出来，一只鸫在近处唱了几声——我在法国听到的第一只。可军中的清静又稀缺又金贵，十点半我已站上了操场。
 
-我们行军两英里进利莱，登车。正午开车。十个钟头后，我们在离亚眠三英里的一个站下车。我们平均时速四英里；这时已过十点：一个漆黑、无风的夜，不时飘点小雨。士兵、运输马、军官的坐骑、弹药车和野战厨房（人称“灶车”）一一卸下。这一切用去两个钟头。我们喝了点茶。……倘若此刻我能再尝到一口“迪西”里那种茶，我就会把这一切写得同原样分毫不差。活的兴头会被那口茶唤醒，而那滋味，任何记忆的功夫都追不回来了。
+我们行军两英里进利莱尔，登车。正午开车。十个钟头后，我们在离亚眠三英里的一个站下车。我们平均时速四英里；这时已过十点：一个漆黑、无风的夜，不时飘点小雨。士兵、运输马、军官的坐骑、弹药车和野战厨房（人称“灶车”）一一卸下。这一切用去两个钟头。我们喝了点茶。……倘若此刻我能再尝到一口“迪西”里那种茶，我就会把这一切写得同原样分毫不差。活的兴头会被那口茶唤醒，而那滋味，任何记忆的功夫都追不回来了。
 
 ===Original===
 
@@ -4540,7 +4541,7 @@ As we were the first troops who had ever been billeted in the village, old Joe a
 
 午夜过一刻，我们开拔。谣传只剩几英里路了。我们随着鼓点匀匀的节拍前进，每五十分钟歇十分钟。第二次歇息之后，道路似乎多山了起来。约摸每个钟头，我们穿过一座沉睡的黑村庄。队列尾上的一辆弹药车挂着一盏灯。有两回，我看见我们的影子投在村中一面白墙上。头一回，是几颗巨大的头颅，带着倾侧的肩和背着的枪；第二回，在一堵死白的墙上，是一行腿；只有腿；一条条巨腿大步离我们而去，仿佛在嘲笑我们坚持行进的努力。行走变成了机械，我发觉自己边走边睡。士兵们还有背囊和装具的分量吊着他们的神志呢！
 
-六点刚过，天将亮未亮，我们在一座有座漂亮教堂的小镇第六次歇脚。我坐在教堂门前的台阶上，迪克挨着我。巴顿过来告诉我们，还有五公里，要“翻一座高山”。我们怎么撑过来的，我说不上，总之一个钟头后，我们进了林木高地上一座散落的村子。我们一瘸一拐挪进去时，军需官迎了上来——他同译员（一位细胞腿的法国人，心肠温软，军人式大胡子——可怜的人，从波城的珠宝店里流亡出来）比我们先到几个钟头。
+六点刚过，天将亮未亮，我们在一座有座漂亮教堂的小镇第六次歇脚。我坐在教堂门前的台阶上，迪克挨着我。巴顿过来告诉我们，还有五公里，要“翻一座高山”。我们怎么撑过来的，我说不上，总之一个钟头后，我们进了林木高地上一座散落的村子。我们一瘸一拐挪进去时，军需官迎了上来——他同译员（一位细长腿的法国人，心肠温软，军人式大胡子——可怜的人，从波城的珠宝店里流亡出来）比我们先到几个钟头。
 
 我们是村里历来驻扎的头一支军队，老乔和佩里诺先生同那些乡下住户着实忙乱了一阵——他们半夜被从床上敲起来，对弗林特郡燧发枪团毫无好感。看着士兵们进了破棚，我们再各自分派住处。迪克和我合住一所空农舍里的一小间。我的日记告诉我，我从十一点睡到五点。我们走了十六英里。把一个步兵营运到五十英里外，绝非小事。愿那些乘着舒适汽车游历欧陆的人们记住这一点，并且感恩。
 
@@ -4548,7 +4549,7 @@ As we were the first troops who had ever been billeted in the village, old Joe a
 
 ### III /
 
-### III / 
+### III / 三
 ===Original===
 
 Dick and I and Mansfield were starting our active service with a peaceful interlude which we had no right to expect. We had “struck it lucky” as Mansfield remarked. Young Ormand made round eyes under his dark eyebrows as he gloated over the difference between Divisional Rest and those ruddy Givenchy trenches. He was a sturdy little public-school boy who made no secret of his desire to avoid appearing in the Roll of Honour. He wanted life, and he appeared capable of making good use of it, if allowed the opportunity. Dick remained silent; he usually kept his thoughts to himself, confirming other people’s opinions with one of his brilliant smiles and the trustful look which he carried in his grey eyes. Julian Durley, too contented for speech, stretched his hands toward the blazing wood fire which crackled cheerfully while the wind blustered comfortably around the cottage.
@@ -4557,9 +4558,9 @@ We were all five of us sitting round the fire in my billet, which had a good ope
 
 ===Chinese===
 
-迪克、我和曼斯菲尔德，正以一段我们无权指望的太平插曲开始我们的战地服役。用曼斯菲尔德的话说，我们“撞上好运了”。年轻的奥蒙德拿乌黑眉毛底下的一双圆眼，得意地掂量着师休整同那红彤彤的日旺希堑壕之间的差别。他是个壮实的小小公学生，毫不隐瞒自己不想上阵亡名录的心思。他要的是活着，而且看那样子，只要给他机会，他很会把日子过好。迪克不响；他通常把想法揣在自己心里，用他那灿烂的一笑和灰眼睛里那副信任的目光，附和别人的见解。朱利安·德利则满足得懒得开口，只把双手伸向烧得噼啪作响的柴火，风在农舍四周痛痛快快地呼啸。
+迪克、我和曼斯菲尔德，正以一段我们无权指望的太平插曲开始我们的战地服役。用曼斯菲尔德的话说，我们“撞上好运了”。年轻的奥曼德拿乌黑眉毛底下的一双圆眼，得意地掂量着师休整同那该死的给西堑壕之间的差别。他是个壮实的小小公学生，毫不隐瞒自己不想上阵亡名录的心思。他要的是活着，而且看那样子，只要给他机会，他很会把日子过好。迪克不响；他通常把想法揣在自己心里，用他那灿烂的一笑和灰眼睛里那副信任的目光，附和别人的见解。朱利安·德利则满足得懒得开口，只把双手伸向烧得噼啪作响的柴火，风在农舍四周痛痛快快地呼啸。
 
-我们五个围坐在我的驻处炉边；这屋子有一副好敞炉、几件旧家具，还有一座从容走字的钟，仿佛世上并无战争。农舍主人在法国军队里。村里四十岁以下的男人一个也没有，多半看着都像七十的老倌。他们抱怨营里烧光了他们的柴，可柴火有的是：村子离一座小林子不过半英里，四下又都是树。这一点，加上它的偏僻，给了它一种逃避了兵役的神气。我们正坐着，我的勤务兵弗卢克（从前是兰开夏的铁路信号员）扛着一大袋柴火，跌跌撞撞撞进门来，往瓷砖地上一捠，如释重负地喘一口气，又用那句如今已难追忆的战时黑话说了一句什么，逗得我们全笑了。他解释说，老乡们正跟译员闹得凶，所以他趁天一黑就溜到旁边一个柴垛，赶在开闹之前再弄些“柴火”来。他把袋子在墙角倒空，又出门去跑下一趟。
+我们五个围坐在我的驻处炉边；这屋子有一副好敞炉、几件旧家具，还有一座从容走字的钟，仿佛世上并无战争。农舍主人在法国军队里。村里四十岁以下的男人一个也没有，多半看着都像七十的老倌。他们抱怨营里烧光了他们的柴，可柴火有的是：村子离一座小林子不过半英里，四下又都是树。这一点，加上它的偏僻，给了它一种逃避了兵役的神气。我们正坐着，我的勤务兵弗卢克（从前是兰开夏的铁路信号员）扛着一大袋柴火，跌跌撞撞撞进门来，往瓷砖地上一撂，如释重负地喘一口气，又用那句如今已难追忆的战时黑话说了一句什么，逗得我们全笑了。他解释说，老乡们正跟译员闹得凶，所以他趁天一黑就溜到旁边一个柴垛，赶在开闹之前再弄些“柴火”来。他把袋子在墙角倒空，又出门去跑下一趟。
 
 ===Original===
 
@@ -4599,7 +4600,7 @@ Thus, in those delusive surroundings, I reverted fictitiously to the jaunts and 
 
 ===Chinese===
 
-可即便那时，想到死也不容易。……迪克陪着我就更不容易了，那时我们在进行模拟狩猎。我惯于假想自己带一群猎犬，他做我的副手。摆出一副丹尼斯·米尔登的做派（丹尼斯随骑兵在鲁昂，多半要一直待在那儿，不管团长对开阔地战有什么高见），我会煞有介事地穿过一座树林，给想象中的猎犬打气。假想的狐狸被找出之后，我们便撒欢奔逃，白白寻觅可以跳的栅栏，在假想的停顿后做假想的巡回，马跑够了，狐狸也就丢了。不知怎么，假想的扑杀引不起我的兴致。有一回，我大喊大叫地从树林里疾冲而出，一拐弯，险些把旅长撞下马。他正带着参谋上尉出骑；不过他想必嘉许我这份运动家的假戏，而我没敢停下道歉，因为旅长是位很大很大的人物。迪克很享受这些出游，我那些打猎的吆喝令他印象至深。黑母马似乎也乐在其中。
+可即便那时，想到死也不容易。……迪克陪着我就更不容易了，那时我们在进行模拟狩猎。我惯于假想自己带一群猎犬，他做我的副手。摆出一副丹尼斯·米尔登的做派（丹尼斯随骑兵在鲁昂，多半要一直待在那儿，不管团长对开阔地战有什么高见），我会煞有介事地穿过一座树林，给想象中的猎犬打气。假想的狐狸被找出之后，我们便撒欢飞奔，白白寻觅可以跳的栅栏，在假想的停顿后做假想的搜寻，马跑够了，狐狸也就丢了。不知怎么，假想的扑杀引不起我的兴致。有一回，我大喊大叫地从树林里疾冲而出，一拐弯，险些把旅长撞下马。他正带着参谋上尉出骑；不过他想必嘉许我这份运动家的假戏，而我没敢停下道歉，因为旅长是位很大很大的人物。迪克很享受这些出游，我那些打猎的吆喝令他印象至深。黑母马似乎也乐在其中。
 
 就这样，在那些惑人的环境里，我虚构地回到了和平年代的游冶与欢乐，为我这位年轻朋友编造出一段轻快的猎事——一段他没能活到年纪去亲历的猎事。不过，遇见那几名驻在邻村的黑胡子孟加拉枪骑兵时，还是觉得奇异。他们在这片林岗之间做什么呢？这些小路蜿蜒着爬过坡地，通向一轮低低的黄色落日，通向生命那一时缓刑、还须活满天年之数的“无处”。
 
@@ -4643,11 +4644,11 @@ Are in a class beyond compare﻿ ﻿…
 
 ===Chinese===
 
-一月的一个礼拜天，我获准进城去亚眠。（一班走走停停的火车花一个半钟头走完十八英里。）迪克同行。一顿好午饭之后，我们参观了大教堂——同我们这段生活恰成对照。可里面挤满了观光的英国兵：穿褶裙的“苏格兰佬”在中殿里走来走去，仿佛他们征服了法兰西；我还记得看见一名日本军官，好奇的眼睛一闪而入。许多士兵披着长斗篷，一副中世纪气派，倨傲而霸气。可背景庄严而美。白柱耸入光的百合；彩窗同圣咏的歌声与风琴那令人餍足的声音调和成一片。我瞟了一眼迪克，心想他多像一个加拉哈德（一个得过板球校队彩色的加拉哈德）。
+一月的一个礼拜天，我获准进城去亚眠。（一班走走停停的火车花一个半钟头走完十八英里。）迪克同行。一顿好午饭之后，我们参观了大教堂——同我们这段生活恰成对照。可里面挤满了观光的英国兵：穿褶裙的“苏格兰佬”在中殿里走来走去，仿佛他们征服了法兰西；我还记得看见一名日本军官，好奇的眼睛一闪而入。许多士兵披着长斗篷，一副中世纪气派，倨傲而霸气。可背景庄严而美。白柱耸入光的百合；彩窗同圣咏的歌声与风琴那令人餍足的声音调和成一片。我瞟了一眼迪克，心想他多像一个加拉哈德（一个得过板球校队荣誉徽章的加拉哈德）。
 
 回到蒙塔涅的连部食堂，我们发现军需官正同巴顿谈话，巴顿脸色不很亮堂，因为老乔似乎认为我们随时可能调回防线。
 
-年轻的奥蒙德把他心爱的唱片放上小留声机。那首甜腻的流行歌，日后每当我回忆这场战争，总在我耳边萦绕：
+年轻的奥曼德把他心爱的唱片放上小留声机。那首甜腻的流行歌，日后每当我回忆这场战争，总在我耳边萦绕：
 
 我把你的美妙讲给他们听，
 
@@ -4671,7 +4672,7 @@ But before we left Montagne Colonel Winchell sent for me and told me to take ove
 
 ---
 
-可还没等我们离开蒙塔涅，温切尔上校把我叫了去，叫我接任运输官。这真是个虎头蛇尾，因为这意味着我不进堑壕了。前任运输官休假去了，现在又传来消息，他已调回英国的一个后备营。曼斯菲尔德评论说“上帝好像照看着某些人”。他好像也照看着我们全体。C连食堂人人都对我的任命表示宽宏的赞许，认为这安排得其所哉，理由是我猎狐人的名声。我以“新官三把火”的劲头上任了。黑母马如今归我天天骑。眼下我仍留在C连吃饭，但到了防线，我就要同多特雷尔和译员住在一起了。这是份安逸的小差事，本来正合巴顿的心意。
+可还没等我们离开蒙塔涅，温切尔上校把我叫了去，叫我接任运输官。这真是个虎头蛇尾，因为这意味着我不进堑壕了。前任运输官休假去了，现在又传来消息，他已调回英国的一个后备营。曼斯菲尔德评论说“上帝好像照看着某些人”。他好像也照看着我。C连食堂人人都对我的任命表示宽宏的赞许，认为这安排得其所哉，理由是我猎狐人的名声。我以“新官三把火”的劲头上任了。黑母马如今归我天天骑。眼下我仍留在C连吃饭，但到了防线，我就要同多特雷尔和译员住在一起了。这是份安逸的小差事，本来正合巴顿的心意。
 
 ===Original===
 
@@ -4703,7 +4704,7 @@ On the third day, having marched thirty-three miles altogether, we entered Morla
 
 ===Chinese===
 
-到目前为止，对本连以外的军官我几乎只字未提；在开赴防线的路上，他们也没有什么可提的，除了：平均年龄约二十五岁，而其中多数我早在克里瑟兰就认识。那个雾蒙蒙的早晨跨过索姆河的，是一个多少未经战阵的营。可它的元气的魂还在，靠那些连军士长和排军士撑着——他们的职责何其苛重；全靠他们撑到什么程度，只有当过步兵军官的人说得准；照我自己的经验，一切都靠他们。可军队本是一个层层相依的机构：旅长在路上迎到我们时，温切尔上校脸上换上了另一种焦虑的表情，同他带着副官骑在队列旁煞有介事地来回督察时那副，并不一样。（顺带一说，那位副官战后当了罗马天主教神父；他感到需要换一换精神气候，我不奇怪。）而旅长呢，遇上师长，又变成一个多少温驯而和气的人。如此类推，直到在圣奥默临朝的陆军元帅弗伦奇（身边许多名门青年辅弼着他）。
+到目前为止，对本连以外的军官我几乎只字未提；在开赴防线的路上，他们也没有什么可提的，除了：平均年龄约二十五岁，而其中多数我早在克利瑟兰就认识。那个雾蒙蒙的早晨跨过索姆河的，是一个多少未经战阵的营。可它的元气的魂还在，靠那些连军士长和排军士撑着——他们的职责何其苛重；全靠他们撑到什么程度，只有当过步兵军官的人说得准；照我自己的经验，一切都靠他们。可军队本是一个层层相依的机构：旅长在路上迎到我们时，温切尔上校脸上换上了另一种焦虑的表情，同他带着副官骑在队列旁煞有介事地来回督察时那副，并不一样。（顺带一说，那位副官战后当了罗马天主教神父；他感到需要换一换精神气候，我不奇怪。）而旅长呢，遇上师长，又变成一个多少温驯而和气的人。如此类推，直到在圣奥默临朝的陆军元帅弗伦奇（身边许多名门青年辅弼着他）。
 
 那天我们走了十三英里。我记得第二天刚出发不久，经过一条林荫道的道口，道尽头隐约闪出一座古庄园的倩影。我的心向那座宅子飞去：它似乎象征着我们撇在身后的一切。可那是个晴朗的早晨，我骑着我那匹独眼母马神气活现地走，迪克却在自己的排前步行——我还有什么可抱怨的？……
 
@@ -4721,7 +4722,7 @@ I remembered then that Willie (a very nice boy) had always gone home to Hanover 
 
 ===Chinese===
 
-那天下午人人都忙得团团转：巴顿和其余连长被营部接二连三的“条子”搅得焦头烂额，正像年轻的奥蒙德把留声机托付给我照管时说的，“人人都相当发了毛”。唯一毫无烦躁迹象的是军需官，他继续拿佩里诺先生打趣，同他在村里蹽着腿四处安抚、排难解纷。
+那天下午人人都忙得团团转：巴顿和其余连长被营部接二连三的“条子”搅得焦头烂额，正像年轻的奥曼德把留声机托付给我照管时说的，“人人都相当发了毛”。唯一毫无烦躁迹象的是军需官，他继续拿佩里诺先生打趣，同他在村里迈着大步四处安抚、排难解纷。
 
 傍晚较晚，我被派到一英里外一个小村落，去（向明天要被我们换防的新军营的宿营官）打探有关给前线送口粮的几项例行细节。那位宿营官先认出了我，我才想起他是谁。他姓雷格尔（如今他把它念作“雷加尔”）。同窗一别，我早忘了此人的存在。他如今有条不紊地口授他的情报，等我潦草记完“水车马的安排”“第一道障垒外一点的骡厩”等等，我们聊了一会儿旧日。
 
@@ -4733,7 +4734,7 @@ I remembered then that Willie (a very nice boy) had always gone home to Hanover 
 
 ### IV /
 
-### IV / 
+### IV / 四
 ===Original===
 
 Morlancourt was tucked away among the fold of long slopes and bare ridges of ploughland. Five roads entered the village and each road, in its friendly convergence with the others, had its little crop of houses. There was a church with a slated tower and a gilt vane, round which birds wheeled and clacked. In the hollow ground in the middle, where the five roads met, there was a congregation of farm buildings round an open space with a pond on one side of it. It seemed a comfortable village when one looked down on its red and grey roofs and its drab and ochre walls.
@@ -4756,7 +4757,7 @@ Our serious activities began after lunch. At half-past two I mounted the black m
 
 在这里，趁营里开始它的“堑壕轮值”（六天进，四天出），我舒舒服服同温和的勒内·佩里诺先生和乔·多特雷尔一起吃饭。我睡在紧挨运输队的一片帆布棚里，就着四英里外堑壕战的轰鸣与哐当入睡；晴天早晨醒来，看得见鸟影掠过我的帆布小屋，听得见近旁农舍果树和山墙上椋鸟的哨音。早饭后我会在多特雷尔驻处炉边坐一坐读点书，而那位士兵厨子在约莫三码外放开嗓门唱《我要去密歇根》。可不管他多想去密歇根，他不在堑壕里就是走运，我也是；这我心里有数，当我趿趿地颠下运输队，同霍斯金斯军士商量给马弄点胡萝卜青料、领几副新料袋和弹药车颈圈的时候。有几匹马看着皮紧了，我答应军士，等休假就去买两英担亚麻籽喂他们。亚麻籽是个暖洋洋的念头；它叫我想起和平年月。
 
-正经的活动午饭后开始。两点半我跨上黑母马，老乔一屁股坐上他的小马苏珊（一匹老资格，第一次伊普尔之战左臀上挨过一块弹片），运输队便载着全营口粮沿布雷大路出发。日子长了，这趟差出发得越来越晚，因为天黑之前我们过不得布雷。绕来绕去七英里，倘若三点动身，十点前休想到家。可家我们总是回的，进门便见佩里诺先生就着奥蒙德的留声机自遣：“可当我把你的美妙讲给他们听”，或者“只要一点点爱，一个轻轻的吻”：（佩里诺盼着不久休假，他的太太在波城等他）。
+正经的活动午饭后开始。两点半我跨上黑母马，老乔一屁股坐上他的小马苏珊（一匹老资格，第一次伊普尔之战左臀上挨过一块弹片），运输队便载着全营口粮沿布雷大路出发。日子长了，这趟差出发得越来越晚，因为天黑之前我们过不得布雷。绕来绕去七英里，倘若三点动身，十点前休想到家。可家我们总是回的，进门便见佩里诺先生就着奥曼德的留声机自遣：“可当我把你的美妙讲给他们听”，或者“只要一点点爱，一个轻轻的吻”：（佩里诺盼着不久休假，他的太太在波城等他）。
 
 ===Original===
 
@@ -4776,7 +4777,7 @@ I had written to Dixon, telling him all about my new job, and I now received a r
 
 我给迪克森写了信，把我的新差事原原本本讲了，如今接到回信。显然，我们同属一个军，所以他离得不会太远。
 
-“我一直在琢瘧，先生，”他写道，“能不能想法子把调到您营里当运输军士这事办成。您说您的军士开战就在法国，那他也出过力了！我给您当运输军士，就同从前一个样了。科尔伍德先生阵亡，真是桩痛心的事，先生。打完这场仗，我们大家都会想他的。”
+“我一直在琢磨，先生，”他写道，“能不能想法子把调到您营里当运输军士这事办成。您说您的军士开战就在法国，那他也出过力了！我给您当运输军士，就同从前一个样了。科尔伍德先生阵亡，真是桩痛心的事，先生。打完这场仗，我们大家都会想他的。”
 
 ===Original===
 
@@ -4792,7 +4793,7 @@ I nodded wisely. For everyone now knew that Winchell had got his brigade, and Ma
 
 迪克森的信把我送进愉快的遐想：有他在身边，一切都将不同，我想。战前我熟识的一切仿佛都在枯萎、散架。丹尼斯难得给我写信，他正谋一个参谋位子；可只要有迪克森说话，我便仍觉得旧日正同战争分庭抗礼；我要旧日活下去，重新开始；这念头就像这场坏天气——生死在其间贴得那样近的坏天气——另一侧的白昼。斯蒂芬死了这件事，我始终习惯不了。丹尼斯也变得那样遥远，我很少想起他，虽然我说不清为什么。
 
-所以，等我拿信给多特雷尔看时，我已认定迪克森的调动十拿九稳。乔把信从头到尾读了两遍。“你这位老马夫准是个好样的，”他说着给自己倒了两指高的白兰地，兑上等量的水。“可要办成他的调动，得费一大把神通。而且你要听我的私见，小乔治，他最好待在原地。往后咱们要蹲的地方，比这儿可差得远，你说他都四十五了。……”他把信递还给我。“再说，万一咱们折了人，你自己说不定还得回C连。如今这年月，事情说变就变。金杰克来接营的时候，保准要换上几个人，我敢打赌！”
+所以，等我拿信给多特雷尔看时，我已认定迪克森的调动十拿九稳。乔把信从头到尾读了两遍。“你这位老马夫准是个好样的，”他说着给自己倒了两指高的陈年高地威士忌，兑上等量的水。“可要办成他的调动，得费一大把神通。而且你要听我的私见，小乔治，他最好待在原地。往后咱们要蹲的地方，比这儿可差得远，你说他都四十五了。……”他把信递还给我。“再说，万一咱们折了人，你自己说不定还得回C连。如今这年月，事情说变就变。金杰克来接营的时候，保准要换上几个人，我敢打赌！”
 
 我乖觉地点头。因为如今人人都知道温切尔到手了他的旅，金杰克少校（从第二营调来）一两个星期内可到。而金杰克作为纪律家，名声有点吓人。照从小就认识他的多特雷尔说，他是“一个顶呱呱的军人，可你要是站错了边，就是一头十足的猪”。老爷子巴顿对新团长惶惶不安，他说他唯一的指望，是金杰克会以不称职为由把他送回国。巴顿这时进来了，营里是前一天从堑壕回来的。
 
@@ -4818,7 +4819,7 @@ And they both drank damnation to the (enigmatic) part of the population which wa
 
 我们说好出骑，他就去看各班的晚饭了。他走后，巴顿说他真希望迪克在防线上多爱惜自己。“两夜前我派他出去做一次短巡逻，可他在外头待了差不多一个半钟头，一直摸到德国人的铁丝网跟前。”老乔也承认他是难得的好小伙子；绝无缩脚的时候；这样的青年，国家折损不起几位了。……
 
-随后他谈兴转上他的老题目——“阶级与群众”。乔是在曼彻斯特最不见天日的地段长大的，并以做一个老派社会主义者自傲。可他的社会主义，又掺着他那一视同仁的公道：他看得见军官阶级中佼佼者的种种美德——入伍以来他同他们朝夕相处。他攥紧一只疙疙瘩瘩的拳头。“这场战争，”他用沙哑的嗓音喊道，“是全国最高与最低的人在撑着——蓝血的上层十家，加上被哪个蠢货称作‘没入水底的十分之一’的不幸穷人。其余的人都在趋火打劫，脏活儿一概溜边。自私的猪羔！政客们也不强多少。”
+随后他谈兴转上他的老题目——“阶级与群众”。乔是在曼彻斯特最不见天日的地段长大的，并以做一个老派社会主义者自傲。可他的社会主义，又掺着他那一视同仁的公道：他看得见军官阶级中佼佼者的种种美德——入伍以来他同他们朝夕相处。他攥紧一只疙疙瘩瘩的拳头。“这场战争，”他用沙哑的嗓音喊道，“是全国最高与最低的人在撑着——蓝血的上层十家，加上被哪个蠢货称作‘没入水底的十分之一’的不幸穷人。其余的人都在趋火打劫，脏活儿一概溜边。自私的猪猡！政客们也不强多少。”
 
 “说得好，乔。就该这么教训他们！”巴顿说。
 
@@ -4836,7 +4837,7 @@ My ride with Dick was a great success. Over the rolling uplands and through an o
 
 ### V / 五
 
-### V / 
+### V / 五
 ===Original===
 
 Lieutenant-Colonel Kinjack (to give him his new rank) exceeded all our expectations. He was the personification of military efficiency. Personal charm was not his strong point, and he made no pretension to it. He was aggressive and blatant, but he knew his job, and for that we respected him and were grateful. His predecessor had departed in his Brigadier’s cap without saying goodbye to anyone. For that we were less grateful; but as Dottrell said, “He’d had Brigadier on the brain ever since he came back off leave, and now he’d never be satisfied till he’d got a Division and another decoration to go with it.” Dottrell had just got his D.S.O., so he had no cause to feel jealous, even if he had been capable of that feeling, which he wasn’t. His only complaint was that they didn’t make his “acting rank” permanent. He aired that grievance several evenings a week, especially when he had got back late with the ration party, and his reference to the “permanent” Quartermaster (at Army Headquarters) were far from flattering.
@@ -4863,7 +4864,7 @@ That same day, at about midnight, I was awakened by Dottrell, who told me that I
 
 ===Chinese===
 
-就在那同一天约莫半夜，多特雷尔把我叫醒，告诉我明早休假。我赶马耳他车上车站；火车九点半开，一路爬到勒阿弗尔，第二天十点我已到了伦敦。我在法国前后不满四个月。论战阵资历，我自觉像个冒牌货。我注意到，休完十天假回来的军官，谈起假期多半沉默。过几个星期，他们又开始盼下一次假，谈那桩未来的事。可我的假没什么可谈的：天寒彻骨，一场大雪把我打猎的指望砸了个正着。于是我安安静静陪伊芙琳姨母待在巴特利，安慰自己说每天一个热水澡已是奢侈，只等解冻。解了冻，我就可以骑赫斯蒙上校的马，随灵韦尔猎上两三天。还可以住进霍德利牧师宅。可解冻始终不来，我没进牧师宅就回了法国——反正那念头本来就让人难受。教区长显然同感，他给我来了一封伤心的信，信里说：“每念及这场可怕斗争中的种种苦难与死亡、忧惧与丧亲，我便觉得，以我们的无知，唯有安歇在这一句话上：‘我如今所行的，你不知道，后来必知道。’虽受苦难与死亡，仍为正与真理而服从、而牺牲自己，这便是基督教。……”这封信我在巴特利的最后一天收到。深夜独坐教室，我为老朋友的善良与忍耐而感动，却无法以恰当的心领受他的话。他说得太早了。我太年轻，还不懂得。而英格兰也不是从前的英格兰了。那天下午我过去向赫克斯台布尔上尉道了别；战争正把他变成一个老人，虽然他强打精神。好心的伊芙琳姨母恨恨地谈起德国人，骂他们是“地狱的猎犬”。我发觉自己竟在替他们辩护，尽管我一个德国人也不认得（除了威利·雷格尔，可我见了面也认不出他）。
+就在那同一天约莫半夜，多特雷尔把我叫醒，告诉我明早休假。我赶马耳他车上车站；火车九点半开，一路爬到勒阿弗尔，第二天十点我已到了伦敦。我在法国前后不满四个月。论战阵资历，我自觉像个冒牌货。我注意到，休完十天假回来的军官，谈起假期多半沉默。过几个星期，他们又开始盼下一次假，谈那桩未来的事。可我的假没什么可谈的：天寒彻骨，一场大雪把我打猎的指望砸了个正着。于是我安安静静陪伊芙琳姨母待在巴特利，安慰自己说每天一个热水澡已是奢侈，只等解冻。解了冻，我就可以骑赫斯蒙上校的马，随灵韦尔猎上两三天。还可以住进霍德利牧师宅。可解冻始终不来，我没进牧师宅就回了法国——反正那念头本来就让人难受。教区长显然同感，他给我来了一封伤心的信，信里说：“每念及这场可怕斗争中的种种苦难与死亡、忧惧与丧亲，我便觉得，以我们的无知，唯有安歇在这一句话上：‘我如今所行的，你不知道，后来必知道。’虽受苦难与死亡，仍为正与真理而服从、而牺牲自己，这便是基督教。……”这封信我在巴特利的最后一天收到。深夜独坐教室，我为老朋友的善良与忍耐而感动，却无法以恰当的心领受他的话。他说得太早了。我太年轻，还不懂得。而英格兰也不是从前的英格兰了。那天下午我过去向赫克斯特布尔上尉道了别；战争正把他变成一个老人，虽然他强打精神。好心的伊芙琳姨母恨恨地谈起德国人，骂他们是“地狱的猎犬”。我发觉自己竟在替他们辩护，尽管我一个德国人也不认得（除了威利·雷格尔，可我见了面也认不出他）。
 
 ===Original===
 
@@ -4899,7 +4900,7 @@ Stumbling and splashing up a communication trench known as Canterbury Avenue, wi
 
 到了口粮堆放场，军需军士告诉我们：全营已戒备两个小时。德国人有可能扑过来。C连在最前线。喧嚣正在平息，我便上去，撇下乔去营部作他每夜的例行拜访。
 
-深一脚浅一脚、踩着水花，沿一条名叫坎特伯雷大道的交通壕上坡，背包里塞着那包熏鲑鱼，我觉得熏鲑鱼实在算不得什么解药，给刚挨了那一场炮火的人。可总算是一点心意。……转过下一个弯，我不得不把自己贴在湿壕沟的壁上，因为有人正被担架抬下去。跟在后面的一名多余的担架手告诉我，是C连的普赖斯下士。“一发枪榴弹打中了他……看样子不行了。……”昏暗里他的脸只是模糊的一团白；随后，随着他们靴子踏在壕板上的咚咚声，普赖斯下士把战争撇在了身后。我依稀记得他是德利排里一个安静的小个子。他，烟熏鲑鱼是无用武之地了，我一面想，一面走到坎特伯雷大道的顶上，照例在最前线后面那片坑道小壕的迷宫里迷了路。我要找的是瓦特林街。不住在上面的人，黑夜里在堑壕里认路绝非易事。我经过枫树堡支援连的各掩体。烛光和炭盆在门帘缝里闪烁，小小地下舱里传出瓮声瓮气的低语（倘若再往深处凿，本可更安全些）。时不时，对面一声步枪的劈裂脆响，或一发五点九的炮弹，安详地嗡嗡掠过高空，轰地一声空空炸开；庞大的回响沿山谷滚过去。一支火箭浅白的闪光，让我瞥见堡上成堆的漂白马沙袋。那一瞬的白色向下熄灭，留下一个黑世界；拐角处寒风迎面，穿过胸墙缝隙呜呜地吹，凄凉刺骨；同家里花园那株雪松上唱歌的风声，何其不同。……
+深一脚浅一脚、踩着水花，沿一条名叫坎特伯雷大道的交通壕上坡，背包里塞着那包熏鲑鱼，我觉得熏鲑鱼实在算不得什么解药，给刚挨了那一场炮火的人。可总算是一点心意。……转过下一个弯，我不得不把自己贴在湿壕沟的壁上，因为有人正被担架抬下去。跟在后面的一名多余的担架手告诉我，是C连的普赖斯下士。“一发枪榴弹打中了他……看样子不行了。……”昏暗里他的脸只是模糊的一团白；随后，随着他们靴子踏在壕板上的咚咚声，普赖斯下士把战争撇在了身后。我依稀记得他是德利排里一个安静的小个子。他，烟熏鲑鱼是无用武之地了，我一面想，一面走到坎特伯雷大道的顶上，照例在最前线后面那片坑道小壕的迷宫里迷了路。我要找的是瓦特林街。不住在上面的人，黑夜里在堑壕里认路绝非易事。我经过枫树堡支援连的各掩体。烛光和炭盆在门帘缝里闪烁，小小地下舱里传出瓮声瓮气的低语（倘若再往深处凿，本可更安全些）。时不时，对面一声步枪的劈裂脆响，或一发五点九的炮弹，安详地嗡嗡掠过高空，轰地一声空空炸开；庞大的回响沿山谷滚过去。一支火箭浅白的闪光，让我瞥见堡上成堆的漂白沙袋。那一瞬的白色向下熄灭，留下一个黑世界；拐角处寒风迎面，穿过胸墙缝隙呜呜地吹，凄凉刺骨；同家里花园那株雪松上唱歌的风声，何其不同。……
 
 ===Original===
 
@@ -4929,11 +4930,11 @@ Dick was still lying in his dark corner when I said good night and groped my way
 
 ===Chinese===
 
-他把熏鲑鱼递到迪克鼻子底下，说他真是走运的小鬼，过两三天就休假了。迪克不像往常那样亮堂；他头痛得厉害，他说。巴顿说他最好让奥蒙德替他出去带架线队。可他说不用，到时候就好了，况且昨夜出去的是奥蒙德。巴顿告诉我，他们近来同团长处得不轻松：“他下令把整条前线的铁丝网重架；我们夜夜干，可他今早夹着那具大潜望镜上来，为雷坑一带的缺口骂骂咧咧没个完。他说那铁丝连一辆独轮车都拦不住——为什么偏是独轮车，天知道！”他笑了，笑得近乎歇斯底里；他的神经绷到了头，也难怪。……因为照他说，雪一化处处是烂泥，加上金杰克撵，再加上整下午挨“克伦普弹”，这段日子简直不值得过。奇怪的是，好心的老巴顿似乎同样为另一件事痛心：那场雪害得我休假期间一场猎也没打成。迪克也附和说，这对我实在亏得慌。
+他把熏鲑鱼递到迪克鼻子底下，说他真是走运的小鬼，过两三天就休假了。迪克不像往常那样亮堂；他头痛得厉害，他说。巴顿说他最好让奥曼德替他出去带架线队。可他说不用，到时候就好了，况且昨夜出去的是奥曼德。巴顿告诉我，他们近来同团长处得不轻松：“他下令把整条前线的铁丝网重架；我们夜夜干，可他今早夹着那具大潜望镜上来，为雷坑一带的缺口骂骂咧咧没个完。他说那铁丝连一辆独轮车都拦不住——为什么偏是独轮车，天知道！”他笑了，笑得近乎歇斯底里；他的神经绷到了头，也难怪。……因为照他说，雪一化处处是烂泥，加上金杰克撵，再加上整下午挨“克伦普弹”，这段日子简直不值得过。奇怪的是，好心的老巴顿似乎同样为另一件事痛心：那场雪害得我休假期间一场猎也没打成。迪克也附和说，这对我实在亏得慌。
 
-曼斯菲尔德和奥蒙德这时进来了；这俩是很好的朋友，永远像在互相打气。他们把德利一个人留在了前壕值哨。他们想听我讲在伦敦看的全部好戏，可我什么也讲不出（但愿能讲），因为戏院一场没进；女王音乐厅的交响音乐会又没法讲——如今想起，只觉得自己有点道学。
+曼斯菲尔德和奥曼德这时进来了；这俩是很好的朋友，永远像在互相打气。他们把德利一个人留在了前壕值哨。他们想听我讲在伦敦看的全部好戏，可我什么也讲不出（但愿能讲），因为戏院一场没进；女王音乐厅的交响音乐会又没法讲——如今想起，只觉得自己有点道学。
 
-我道晚安时，迪克仍躺在他的暗角落里；我摸索着上台阶，把熏鲑鱼留给他们的尽情享用。下坎特伯雷大道时黑得伸手不见五指；身后山肩那片鬼蜣地域，一两回升起照明弹；借着那不人间的强光，黑暗变成了荒凉。
+我道晚安时，迪克仍躺在他的暗角落里；我摸索着上台阶，把熏鲑鱼留给他们尽情享用。下坎特伯雷大道时黑得伸手不见五指；身后山肩那片鬼魅地域，一两回升起照明弹；借着那不人间的强光，黑暗变成了荒凉。
 
 ---
 
@@ -4959,7 +4960,7 @@ A few days later, when the battalion was back at Morlancourt, and Kinjack was ha
 
 ### VI / 六
 
-### VI / 
+### VI / 六
 ===Original===
 
 Easter was late in April that year; my first three tours of trenches occupied me during the last thirty days of Lent. This essential season in the Church calendar was not, as far as I remember, remarked upon by anyone in my company, although the name of Christ was often on our lips, and Mansfield (when a cannister made a mess of the trench not many yards away from him) was even heard to refer to our Saviour as “murry old Jesus!” These innocuous blasphemings of the holy name were a peculiar feature of the War, in which the principles of Christianity were either obliterated or falsified for the convenience of all who were engaged in it. Up in the trenches every man bore his own burden; the Sabbath was not made for man; and if a man laid down his life for his friends it was no part of his military duties. To kill an enemy was an effective action; to bring in one of own wounded was praiseworthy, but unrelated to our war-aims. The Brigade chaplain did not exhort us to love our enemies. He was content to lead off with the hymn “How sweet the name of Jesus sounds!”
@@ -5006,7 +5007,7 @@ Memory eliminates the realities of bodily discomfort which made the texture of t
 
 ===Chinese===
 
-“昨夜他们又在弗朗塞林林带前挖。”我说。
+“昨夜他们又在法兰西林堑壕前挖。”我说。
 
 巴顿刚接到营部来令：连正面须彻底巡逻。
 
@@ -5028,7 +5029,7 @@ I can see myself sitting in the sun in a nook among the sandbags and chalky debr
 
 ===Chinese===
 
-我看得见自己：坐在支援线后方一个角落的太阳地里，四围是沙袋和白垩碎屑，一股浓烈的漂白粉味。我正用一把生锈的工兵铲，刮掉裹腿上结块的泥。昨夜我同奥布莱恩列兵出去巡逻——他从前是加的夫的码头工。我们朝一班正在架铁丝的德国劳工扔了几枚米尔斯手榴弹；他们对我们本无敌意。此刻我说不定正为此洋洋自得。时不时，一发不慌不忙的五点九炮弹，掠过头顶那片云雀歌唱的蓝天。炮弹的声音像水细细注进铁罐。它的弹道之弧听着安详，直到最后那声轰然。一只小鼬鼠从我伸出的脚边跑过，一双亮晶晶的小眼睛瞥我一眼，显然不怕。我们的一发榴霰弹，咝咝飞向敌阵，空空地炸开。映着清澈的晨空，一团黑烟胀开，飘散。慢慢地，它那灰暗扭结的烟阵，幻成一个戴兜帽的巨人，两条胳膊笨拙地摊开，似在抗辩。随后，一个渐次的顺从的手势，它侧身一歪，倒成侧泳的泳姿。就这样溶化于无。也许那发弹杀了人。杀了也罢，没杀也罢，我继续刮我的裹腿，鼬鼠继续赶它的路。太阳照得一架飞机的翅膀发亮，正向西锻造而去。我身后坡上什么地方，一只鹧鸪发出它那毫不军人的声响——就在几个星期前埋葬迪克的那一带。迪克的父亲是使枪的好手，迪克过去常说。……
+我看得见自己：坐在支援线后方一个角落的太阳地里，四围是沙袋和白垩碎屑，一股浓烈的漂白粉味。我正用一把生锈的工兵铲，刮掉裹腿上结块的泥。昨夜我同奥布莱恩列兵出去巡逻——他从前是加的夫的码头工。我们朝一班正在架铁丝的德国劳工扔了几枚米尔斯手榴弹；他们对我们本无敌意。此刻我说不定正为此洋洋自得。时不时，一发不慌不忙的五点九炮弹，掠过头顶那片云雀歌唱的蓝天。炮弹的声音像水细细注进铁罐。它的弹道之弧听着安详，直到最后那声轰然。一只小鼬鼠从我伸出的脚边跑过，一双亮晶晶的小眼睛瞥我一眼，显然不怕。我们的一发榴霰弹，咝咝飞向敌阵，空空地炸开。映着清澈的晨空，一团黑烟胀开，飘散。慢慢地，它那灰暗扭结的烟阵，幻成一个戴兜帽的巨人，两条胳膊笨拙地摊开，似在抗辩。随后，一个渐次的顺从的手势，它侧身一歪，倒成侧泳的泳姿。就这样溶化于无。也许那发弹杀了人。杀了也罢，没杀也罢，我继续刮我的裹腿，鼬鼠继续赶它的路。太阳照得一架飞机的翅膀发亮，正向西破空疾飞而去。我身后坡上什么地方，一只鹧鸪发出它那毫不军人的声响——就在几个星期前埋葬迪克的那一带。迪克的父亲是使枪的好手，迪克过去常说。……
 
 ---
 
@@ -5060,7 +5061,7 @@ Prisoners were seldom seen at that time. I never saw one myself until the Somme 
 
 金杰克说，为着识别，一具尸体聊胜于无。一个月夜，奥布莱恩和我出去，到无人地带一段没有雷坑的地带。上级吩咐我们抬回一具尸体（据我们的观测官说，就躺在外头）。德国人前夜过来剪过我们的铁丝，刘易斯枪军官一口咬定，他叫他们伤亡惨重。总之，一只靴子从一个弹坑里支棱出来，看得见。可等我们摸到靴子跟前，发现它连在一具法国士兵身上，在那儿躺了几个月了。这我不大受用；可奥布莱恩对我耳语：“上校要的就是靴子。”于是那只靴子，连同半条腿，被送下去给金杰克，作为我们干练的凭据。
 
-那时候很少能见到俘虏。我自己直到夏天索姆河开打才见到一个。风景就在我们眼前；同我们身后的那片性情相仿，却因“德军防线之后”这一未知的品性而神秘。我们望得见弗里库尔和马梅兹的骷髅村，和那片荒废的墓园（士兵们叫它“休养营”）。可敌人是无形的。寂静的夜里，我们瞑睡的哨兵听得见他从雷坑那头咳嗽。他巡逻，我们也巡逻。常常，我趴在地上匍匐时，把一块土坷垃想象成一额满怀敌意的头和肩，正从弹坑里望我。好在巡逻队彼此有个明智的习惯：避免亲身接触。坑道连的人从矿井竖井里钻出来，眨着眼，一身白尘，说他们听见敌人在地层深处挖掘。他们甚至可能听见过德语人声的闷闷低语。可除了他寄给我们的那些投射物，敌人于我们是一个未知数。真正对他无所不知的，是参谋部的人。……
+那时候很少能见到俘虏。我自己直到夏天索姆河开打才见到一个。风景就在我们眼前；同我们身后的那片性情相仿，却因“德军防线之后”这一未知的品性而神秘。我们望得见弗里库尔和马梅兹的骷髅村，和那片荒废的墓园（士兵们叫它“休养营”）。可敌人是无形的。寂静的夜里，我们瞑睡的哨兵听得见他从雷坑那头咳嗽。他巡逻，我们也巡逻。常常，我趴在地上匍匐时，把一块土坷垃想象成一颗满怀敌意的头和肩，正从弹坑里望我。好在巡逻队彼此有个明智的习惯：避免亲身接触。坑道连的人从矿井竖井里钻出来，眨着眼，一身白尘，说他们听见敌人在地层深处挖掘。他们甚至可能听见过德语人声的闷闷低语。可除了他寄给我们的那些投射物，敌人于我们是一个未知数。真正对他无所不知的，是参谋部的人。……
 
 ---
 
@@ -5098,13 +5099,13 @@ Then there was the bombing-post up a sap which went thirty or forty yards out in
 
 ===Chinese===
 
-熬过堑壕里的坏天气，梅奥特上方树林里的一个晴朗下午，是值得感恩的。下层灌木已被伐去，风信子、黄花九轮草和银莲开着，间或一株野樱树满树的花。成队的马拉着耙行在高地上，像一列仪仗，鬃毛迎风。可这一带的田园之魂，早被补给棚、工兵仓库和地平线上的炮声赶跑了。阿尔贝（儒勒·凡尔纳从前往过的地方），带着它两三根烟囱和巴西利卡塔的残躯，从河滨一排高树上探出来；我望着它，一片安详的屋顶杂陈，实则是一座荒废的空城。近景里，贝库尔的教堂塔从一道山肩上探出，像一颗断牙。
+熬过堑壕里的坏天气，梅奥特上方树林里的一个晴朗下午，是值得感恩的。下层灌木已被伐去，风信子、黄花九轮草和银莲开着，间或一株野樱树满树的花。成队的马拉着耙行在高地上，像一列仪仗，鬃毛迎风。可这一带的田园之魂，早被补给棚、工兵仓库和地平线上的炮声赶跑了。阿尔贝（儒勒·凡尔纳从前住过的地方），带着它两三根烟囱和巴西利卡塔的残躯，从河滨一排高树上探出来；我望着它，一片安详的屋顶杂陈，实则是一座荒废的空城。近景里，贝库尔的教堂塔从一道山肩上探出，像一颗断牙。
 
 不管怎样，黑母马已把新运输官治得服服帖帖。这总算是件事，我颠着回家时想。
 
-我忠心的勤务兵弗卢克总有办法在我们上堑壕时供我橙子。一只橙子，加上一有机会就脱掉湿透的靴子（虽属犯禁），是我在最前线两大消遣。凌晨两点，弗卢克拿着一只橙子叫我；我得去接奥蒙德的班，他从半夜站到现在。橙子让我醒了神。可那是个湿夜，而且十点到十二点我随架线队出了工。沿一条灌满泥水的窄壕拖着一卷卷蛇腹铁丝，不是什么乐事；再拖它跌跌撞撞过弹坑和绊索，更糟。不过，我们到底放出去不少。……
+我忠心的勤务兵弗卢克总有办法在我们上堑壕时供我橙子。一只橙子，加上一有机会就脱掉湿透的靴子（虽属犯禁），是我在最前线两大消遣。凌晨两点，弗卢克拿着一只橙子叫我；我得去接奥曼德的班，他从半夜站到现在。橙子让我醒了神。可那是个湿夜，而且十点到十二点我随架线队出了工。沿一条灌满泥水的窄壕拖着一卷卷蛇腹铁丝，不是什么乐事；再拖它跌跌撞撞过弹坑和绊索，更糟。不过，我们到底放出去不少。……
 
-一旦抖掉那阵迷糊，夜气里站着倒也不坏。雨停了，奥蒙德无可汇报。往后两个钟头，我将提着我的短木棒来回溜达；时不时朝沿后胸墙跑过的一只老鼠抡一记。我从这一“哨位”挪到那一哨位，停下来同哨兵低声说句话；他们裹着防水布，耐心地站在踏垛上，从胸墙上探望出去，直到凄凉的曙色初现。雨后，壕沟多处塌得厉害。……
+一旦抖掉那阵迷糊，夜气里站着倒也不坏。雨停了，奥曼德无可汇报。往后两个钟头，我将提着我的短木棒来回溜达；时不时朝沿后胸墙跑过的一只老鼠抡一记。我从这一“哨位”挪到那一哨位，停下来同哨兵低声说句话；他们裹着防水布，耐心地站在踏垛上，从胸墙上探望出去，直到凄凉的曙色初现。雨后，壕沟多处塌得厉害。……
 
 还有那处投弹哨，在一条伸出无人地带三四十码的坑道尽头。刚才一切都很安静，投弹手们咕哝。……
 

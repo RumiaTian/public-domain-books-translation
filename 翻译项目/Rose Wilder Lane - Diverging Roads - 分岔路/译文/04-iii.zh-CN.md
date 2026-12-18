@@ -134,7 +134,7 @@ Her mother said one other thing that stayed in her mind, perhaps because of its 
 可到头来是她赢了。他去续办抵押的时候，又从银行多借了一百美元。揣着五十美元过三个月，在他们看来已经算得上一注财富。她跟母亲一起把她的衣裳翻检了一遍，母亲拿出那只圆筒旅行袋，给她装衣裳用。
 一面收拾，母女之间却生出一种别扭的亲近。母亲说，她先出去干一阵子好差事也好。这样也许她就不会还没弄清自己的心思，就傻里傻气地嫁了人。海伦没作声。她觉得，结婚这样的事，跟自己的母亲开口，实在不容易。
 母亲还说过另外一句话，一直留在她心里——也许因为那话说得含含糊糊，也许因为母亲说出口时那份难为情，那副窘态叫她们俩都拘谨起来。
-「有件事我得跟你说，海伦。」她说，眼睛盯着手里正熨着的腰身，脸涨得通红。「你父亲还是不赞成你出远门这个主意。他说，说不定什么时候一转眼，我们就会发现你惹了麻烦，回到我们手上要人照管。我要你答应我，万一碰上什么事，瞧着不大对头，你马上让我知道，我就径直赶到特伦顿（Trenton）去接你。你一个人待在那样一座城里，我放不下心。」
+「有件事我得跟你说，海伦。」她说，眼睛盯着手里正熨着的上衣，脸涨得通红。「你父亲还是不赞成你出远门这个主意。他说，说不定什么时候一转眼，我们就会发现你惹了麻烦，回到我们手上要人照管。我要你答应我，万一碰上什么事，瞧着不大对头，你马上让我知道，我就径直赶到特伦顿（Trenton）去接你。你一个人待在那样一座城里，我放不下心。」
 
 ===Original===
 She promised quickly, uncertainly, and her mother began in a hurry to talk of something else. Mrs. Updike, who lived on the next farm, was going down to San Francisco to visit her sister. She would take Helen as far as Sacramento and see her settled there. Helen must be sure to eat her meals regularly and keep her clothes mended and write every week and study hard. She promised all those things.

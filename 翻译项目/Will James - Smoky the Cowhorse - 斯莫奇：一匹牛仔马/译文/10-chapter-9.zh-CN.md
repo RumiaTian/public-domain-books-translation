@@ -60,8 +60,6 @@ It was the last day of the roundup, all the work was done, the cook climbed on h
 ===Chinese===
 这是围拢的最后一天，活计全完了。厨子爬上驾车座，接过伙计们递来的缰绳，吼出一声战吼，把他那本就一惊一乍的骡马队吓得撒开一路大跑，直奔本部牧场去了。
 
----
-
 ===Original===
 The sight of the big gates was a mighty fine one to all as the outfit clattered in, specially with the sky a threatening the way it was; the old cowhorses had their ears pointed towards the big pole corrals. They knowed what the sight of them meant at that time of the year and none tried to break away as the wrangler run ’em in. They was turned out in a big pasture that night, and the next days a couple of riders came, bunched ’em up, and took ’em thru another gate leading out of the ranch.
 
@@ -140,8 +138,6 @@ Smoky watched him ride away and nickered once as the cowboy went over the point 
 ===Chinese===
 烟儿望着他骑远，等那牛仔翻过一道山梁的梁尖没了影，低低嘶了一声。那之后他还望了好久，直到拿准克林特真走了，才转过身，边啃草边往回磨蹭，一直蹭回佩科斯身边。
 
----
-
 ===Original===
 The winter came and hit the range with the average amount of snow, freeze ups, and cold winds. The cayotes howled the hunger they felt, for there was no weak stock to speak of for them to feed off of, and outside of small varmints they could get once in a while, pickings was mighty poor. Horses and cattle was and stayed in fine shape; and the stockman could hit his bed after the long day’s ride knowing that he could go to sleep right off, and not lay awake a wondering what he could do to pull his stock thru.
 
@@ -176,7 +172,7 @@ But the black was twice as old as Smoky, more up to the game of fighting, and he
 So, that’s how come, that when the black put down his ears and made another grand tearing rush for Smoky, that something struck him from the off side and upset him and his plans of attack all to pieces. He found hisself jerked off his feet and rolled plum over the top of Smoky and he lit head first on the other side. When he picked himself up out of the snow his spirits was dampened some in wonder, and more so when he shook his head and was able to see and noticed that there was two mighty vicious looking ponies a waiting for him to come again. He shook his head once more at that, and as Smoky and Pecos bowed their necks and came his way the black turned tail and started a looking for other company and which would appreciate him more.
 
 ===Chinese===
-所以呀，等到那黑马抿下耳朵、又朝烟儿发起一轮气势汹汹的猛冲时，有个东西从背侧撞上了他，把他连同他的进攻计划一古脑儿掀了个粉碎。他只觉四脚离地，被扯得整个从烟儿头顶上滚了过去，脑袋朝下砸在另一边。等他从雪里爬起来，那股气焰先懵了三分；再一摇头，眼睛能瞧清楚了——好家伙，两匹满脸凶相的马正候着他再来一回呢，气焰便又灭了七分。他为此又摇了摇头，而烟儿和佩科斯弓着脖子朝他通过来时，这黑马调转屁股就溜，另找更能赏识他的伴儿去了。
+所以呀，等到那黑马抿下耳朵、又朝烟儿发起一轮气势汹汹的猛冲时，有个东西从背侧撞上了他，把他连同他的进攻计划一股脑儿掀了个粉碎。他只觉四脚离地，被扯得整个从烟儿头顶上滚了过去，脑袋朝下砸在另一边。等他从雪里爬起来，那股气焰先懵了三分；再一摇头，眼睛能瞧清楚了——好家伙，两匹满脸凶相的马正候着他再来一回呢，气焰便又灭了七分。他为此又摇了摇头，而烟儿和佩科斯弓着脖子朝他逼过来时，这黑马调转屁股就溜，另找更能赏识他的伴儿去了。
 
 ===Original===
 But whether it was orneriness or just plain thick headedness, the black tried to butt in again the next day; maybe he just wasn’t convinced. Anyway, Pecos noticed him first and before the black could even get to Smoky. War was started right there, but Pecos was no match for the black and even though he wasn’t for quitting, the worst of the battle was on his side. It was about when the crusted snow was flying the thickest that Smoky, who’d been off a ways, noticed the commotion. He seen his pardner down on his knees and the black a chewing away on him, and right about then the standing Smoky was transformed into a eleven hundred pound bombshell. The explosion came as he connected with the black and then black fur begin to fly and soar up above.﻿—Somehow or other the black managed to gather enough of his scattered senses to know what had happened; them senses told him to act, and act quick, and he did. He tore himself away from the pressing, tearing mixture of flying hoofs and sharp teeth and split the breeze making far apart tracks to where horseflesh wasn’t so thick.
@@ -190,13 +186,11 @@ The next day he was seen with Boar Hound, the kinked-necked sorrel, the Roman-no
 ===Chinese===
 第二天，有人瞧见他和野猪猎犬——那匹拧脖子栗色马、罗马鼻灰兔褐马，还有「烈性坐骑班」里另外几匹赖皮马——待在了一处。总算是伙更对他脾气的伴儿。
 
----
-
 ===Original===
 The days was getting longer and warmer, the snow begin packing and melting some, and pretty soon bare patches of ground showed in plain sight. Smoky and Pecos’ hides begin a itching and the two was often busy a scratching one another and starting from the neck went to the withers along the backbone to the rump and back again. Big bunches of long winter hair begin a slipping and falling to the ground as they scratched, and came a time when as they rolled, more of that hair was left till finally patches of short slick satin-like hair begin to show.
 
 ===Chinese===
-白天一天天变长变暖，雪开始板结、化冻，没多久，一块块光地明晃晃露了出来。烟儿和佩科斯的皮发起痒来，两个常常忙着互相蹭：从脖子蹭起，顺着脊梁骨过耆甲、到屁股，再蹭回来。一撮撮长长的冬毛随着蹭蹭洒洒落地，到了后来，他们打个滚都能多留下一层毛，末了，一小片一小片又短又滑、缎子似的毛开始露头。
+白天一天天变长变暖，雪开始板结、化冻，没多久，一块块光地明晃晃露了出来。烟儿和佩科斯的皮发起痒来，两个常常忙着互相蹭：从脖子蹭起，顺着脊梁骨过鬐甲、到屁股，再蹭回来。一撮撮长长的冬毛随着蹭蹭洒洒落地，到了后来，他们打个滚都能多留下一层毛，末了，一小片一小片又短又滑、缎子似的毛开始露头。
 
 ===Original===
 Then green and tender grass begin to loom up and plentiful, and that finished the work of ridding the ponies hides of all the long hair that was left. Creeks was swelling from the waters of the fast melting snows, spring had come and the sunshine and warm winds that came with it was doing its work.
@@ -232,7 +226,7 @@ Smoky snorted and hightailed it down the side of the butte to where Pecos and a 
 But the ponies wasn’t wanting to get away near as much as might of been thought. It was only that Smoky had got spooked up at the sudden sight of the rider, and him and all the others feeling good as they did wasn’t needing much excuse. The cowboy fogged down on ’em and a little to one side so as to turn ’em. They turned easy enough even though the rider was a long ways behind, and making a big circle that rider finally had ’em headed towards the big corrals of the home ranch.
 
 ===Chinese===
-不过这些马想逃的心思，远没有想的那样重。不过是烟儿乍见那骑人受了惊，加上他和大伙儿身上正得劲儿，不需要多大的由头。牛仔一阵烟似的朝他们压下来，稍稍偏到一边好拐他们的头。他们拐得挺痛快，虽然骑手远远落在后头；兜了个大圈之后，那骑手总算把他们朝着本部牧场的大畜栏赶去了。
+不过这些马想逃的心思，远没有想的那样重。不过是烟儿乍见那骑马人受了惊，加上他和大伙儿身上正得劲儿，不需要多大的由头。牛仔一阵烟似的朝他们压下来，稍稍偏到一边好拐他们的头。他们拐得挺痛快，虽然骑手远远落在后头；兜了个大圈之后，那骑手总算把他们朝着本部牧场的大畜栏赶去了。
 
 ===Original===
 A big grin spread over the cowboy’s features as the sun shined on the slick back of the mouse colored horse at the lead of the bunch, and even though there was a half a mile between him and that horse, *that cowboy* knowed daggone well it was *him*, for the sun never reflected on no other horse’s hide as well as it did on Smoky’s, and besides, there was no mistaking the good feeling action of that pony’s.
@@ -306,8 +300,6 @@ Finally, Clint got to where by reaching out he could near of touched Smoky. Slow
 ===Chinese===
 末了，克林特挪到了一伸手就差不多能碰着烟儿的地方。牛仔慢而轻地抬起一只手，悬在离马鼻几英寸的地方。烟儿瞅了瞅，打了个响鼻，可没多会儿就伸出脖子，加着十二分小心，对那只人爪子闻了一闻。他又打个响鼻，猛地把头闪开；可没过多久又闻了一回，接着一闻再闻，响鼻一声比一声轻，到后来，烟儿竟容许那只爪子碰上他的鼻孔了。指头在那儿轻轻揉了一阵，又顺着他鼻子往上蹭，蹭到两眼中间，没多会儿又蹭到两耳中间那个学问包上。五分钟之后，烟儿已经跟着那个咧嘴笑的牛仔满畜栏转悠了。
 
----
-
 ===Original===
 The roundup wagons, all cleaned and loaded, was ready to pull out, the remuda was all accounted for and each string pointed out to each rider, and Jeff giving the whole outfit another look over waved a hand, the pilot reined his horse into a bucking start, all took up his lead and thru the big gates of the home ranch, wagons, riders, remuda, and all lined out. The spring roundup had started.
 
@@ -318,7 +310,7 @@ The roundup wagons, all cleaned and loaded, was ready to pull out, the remuda wa
 Smoky broke the record for learning that year, and when the fall roundup was over and the saddle was pulled off him for the last time before being turned out on the winter range, there was two little white spots of white hair showed on each side of his withers and about the size of a dollar﻿—saddle marks they was, and like medals for the good work he’d done. There was a knowing spark in his eyes for the critter too, for the little horse had got to savvy the cow near as well as the old cowhorses that’d been in the same remuda that year.
 
 ===Chinese===
-那一年，烟儿把学东西的纪录都给破了。秋围拢收尾、放他去冬季牧场之前最后一回卸鞍时，他耆甲两侧各露出一小块白毛，差不多一块银元大小——那是鞍痕，也像给他出色活计颁的勋章。他眼里对牛也亮起了内行的火花，因为这匹小马摸牛的道行，已经快赶上那年同在雷穆达里的老牧牛马了。
+那一年，烟儿把学东西的纪录都给破了。秋围拢收尾、放他去冬季牧场之前最后一回卸鞍时，他鬐甲两侧各露出一小块白毛，差不多一块银元大小——那是鞍痕，也像给他出色活计颁的勋章。他眼里对牛也亮起了内行的火花，因为这匹小马摸牛的道行，已经快赶上那年同在雷穆达里的老牧牛马了。
 
 ===Original===
 There was only one thing that could of been held against the good record of that pony, and that was his bucking;﻿—he just had to have his little buck out every morning, and sometimes he bucked harder than other times﻿—that all depended on how cold the weather was﻿—but Clint didn’t seem to mind that at all. If anything he tried to preserve that bucking streak in the pony, and he was often heard to remark:
@@ -342,7 +334,7 @@ But Clint had other reasons for keeping the “buck” in Smoky’s backbone.﻿
 Clint felt that the eyes of Old Tom was on Smoky the minute he rode him to the edge of the herd, and an uneasy feeling crawled up his backbone as he noticed that that Old Grizzly seemed to’ve lost his eyesight for anything else but his Smoky horse. Clint knowed Old Tom’s failing for a good horse, and he’d heard of how many a time that same failing had come near putting the cowman in jail for appropriating some horse he couldn’t buy;﻿—of course them times was past, but the failing was still in the old man’s chest, and *Smoky belonged to him*.
 
 ===Chinese===
-克林特骑着烟儿刚到牛群边上，就觉得老汤姆的眼睛落在了烟儿身上；再一看，那头「老灰熊」（Old Grizzly）除了他的烟儿马，简直对旁的一切都失了明，一股不安便顺着克林特自己的脊梁骨往上爬。他知道老汤姆见了好马迈不动腿的老毛病，也听说过这毛病有多少回险些害这牧牛人因为强占哪匹买不来的马而蹲班房——那样的年头当然过去了，可这毛病还窝在老头儿胸口，而烟儿*可是他克林特的*。
+克林特骑着烟儿刚到牛群边上，就觉得老汤姆的眼睛落在了烟儿身上；再一看，那头「老灰熊」（Old Grizzly）除了他的烟儿马，简直对旁的一切都失了明，一股不安便顺着克林特自己的脊梁骨往上爬。他知道老汤姆见了好马迈不动腿的老毛病，也听说过这毛病有多少回险些害这牧牛人因为强占哪匹买不来的马而蹲班房——那样的年头当然过去了，可这毛病还窝在老头儿胸口，而烟儿*本来就是属于这老头儿的*。
 
 ===Original===
 The cowboy had started Smoky to cutting out, a work where all the good points of a cowhorse have a chance to show up, and Smoky sure wasn’t hiding any. Old Tom’s eyes was near popping out of his head as he watched the mouse colored gelding work, and finally, as Clint noticed all the interest, he figgered it a good idea to get out of the herd and hide Smoky somewheres before the old cowman came to him and suggested swapping horses. The cowboy was afraid he’d already showed too much of that horse, and as he come out of the herd he made a circle and took his stand away on the opposite side from where Old Tom was holding.
@@ -426,7 +418,7 @@ Clint was for quitting the outfit right there and hit for some other country, bu
 “Yep,” says Clint, grinning sarcastic, “that was too long ago, and you’re too daggoned old now for that kind of a horse.”
 
 ===Chinese===
-「可不，」克林特带着讥诮一笑，「那都是老皇历喽，如今你老得太很喽，那种马骑不动喽。」
+「可不，」克林特带着讥诮一笑，「那都是老皇历喽，如今你老得太狠喽，那种马骑不动喽。」
 
 ===Original===
 Old Tom glared at Clint for a second, and not finding no ready come back done the next best thing and got busy. He went to his saddle, jerked his rope off it, and spitting fire, shook out a loop that could be heard a whistling plum to the other side of the corral.

@@ -30,7 +30,7 @@ And when the old carle saw the guests, he fixed his eyes on Thiodolf, and presen
  And stand amidst of the spear-hail for the praise of the hand and the head!”
 Then his hands left Thiodolf’s head, and strayed down to his shoulders and his breast, and he felt the cold rings of the hauberk, and let his hands fall down to his side again; and the tears gushed out of his old eyes and again he spake:
 ===Chinese===
-> “强者的头颅何其可贵，何其似树上的苹果，
+> 「强者的头颅何其可贵，何其似树上的苹果，
  
 
  那树以民族的生机开花，这民族今在而将永在！
@@ -45,7 +45,7 @@ Then his hands left Thiodolf’s head, and strayed down to his shoulders and his
  啊！我若仍年轻如往昔，我必奔赴战场，
  
 
- 立于矛雹之中，为那手与那头颅的荣名！”
+ 立于矛雹之中，为那手与那头颅的荣名！」
 随后他的双手离开西奥多夫的头，游移而下，抚过他的肩头与胸膛；他触到锁子铠（hauberk）冰冷的环扣，便又把双手垂回身侧；老泪从他衰迈的眼中涌出，他再度开口：
 
 ===Original===
@@ -73,7 +73,7 @@ Then his hands left Thiodolf’s head, and strayed down to his shoulders and his
  And the kindness of their feast-halls mine eyes shall never see.”
 Thiodolf’s lips still smiled on the old man, but a shadow had come over his eyes and his brow; and the chief of the Daylings and their mighty guests stood by listening intently with the knit brows of anxious men; nor did any speak till the ancient man again betook him to words:
 ===Chinese===
-> “壮士心腑的居所啊，战主的胸膛啊，
+> 「壮士心腑的居所啊，战主的胸膛啊，
  
 
  你为何冷冷藏起，避不见剑刃摇曳的火光？
@@ -94,7 +94,7 @@ Thiodolf’s lips still smiled on the old man, but a shadow had come over his ey
  他们仍在，一如亘古以来，但他们的炉火不再为我燃起；
  
 
- 他们宴堂里的恩慈，我这双眼将永无福得见。”
+ 他们宴堂里的恩慈，我这双眼将永无福得见。」
 西奥多夫唇边仍朝着老人含笑，他的双眼和眉头却已罩上一重阴影；戴林族的首领和尊贵的宾客们侍立一旁，蹙着焦灼之人紧锁的眉，凝神谛听；无人言语，直到老者再度开口：
 
 ===Original===
@@ -122,16 +122,16 @@ Thiodolf’s lips still smiled on the old man, but a shadow had come over his ey
  And that now for my heart’s desire I had sold the world’s goodhap.”
 Therewith the ancient man turned slowly away from Thiodolf, and departed sadly to his own place. Thiodolf changed countenance but little, albeit those about him looked strangely on him, as though if they durst they would ask him what these words might be, and if he from his hidden knowledge might fit a meaning to them. For to many there was a word of warning in them, and to some an evil omen of the days soon to be; and scarce anyone heard those words but he had a misgiving in his heart, for the ancient man was known to be foreseeing, and wild and strange his words seemed to them.
 ===Chinese===
-> “我进了仇敌的家门，是饥饿教我变作痴愚；
+> 「我进了仇敌的家门，是饥饿教我变作痴愚；
  
 
- 仇敌便说：‘你乏了，喏，把脚搁在这凳上；’
+ 仇敌便说：『你乏了，喏，把脚搁在这凳上；』
  
 
  我便伸出双脚——随即被锁上镣铐：他带着懦夫的奸笑说道：
  
 
- ‘客人啊，你双手沉重；且让它们歇上一歇！’
+ 『客人啊，你双手沉重；且让它们歇上一歇！』
  
 
  于是我伸出双手，冰冷的手械扣上了左右双腕：
@@ -143,7 +143,7 @@ Therewith the ancient man turned slowly away from Thiodolf, and departed sadly t
  这便是那古老的陷阱，久已布下的圈套，
  
 
- 知道我为了一念贪求，已卖尽了世间的鸿运。”
+ 知道我为了一念贪求，已卖尽了世间的鸿运。」
 说罢，老者缓缓从西奥多夫身边转过身去，怏怏然回到自己的座位上。西奥多夫的神色几乎没有改变，虽然他身旁的人都用惊怪的眼光望着他，仿佛只要敢开口，便要问他这些话究竟是什么意思，问他能否凭他隐秘的智识，为这些话配出一个解悟。因为在许多人听来，那话里带着警诫；在另一些人听来，则是不久将临的日子的凶兆；凡是听到这些话的人，心中几乎无不生出疑惧，因为世人都知道这位老者具有先见之明，而他的言语在他们听来，又是那样荒远而奇异。
 
 ===Original===
@@ -153,8 +153,8 @@ But Agni would make light of it, and he said: “Asmund the Old is of good will,
 But Thiodolf spake nought of the matter, though in his heart he pondered it.
 So the guests were led to table, and the feast began, within the hall and without it, and wide about the plain; and the Dayling maidens went in bands trimly decked out throughout all the host and served the warriors with meat and drink, and sang the overword to their lays, and smote the harp, and drew the bow over the fiddle till it laughed and wailed and chuckled, and were blithe and merry with all, and great was the glee on the eve of battle. And if Thiodolf’s heart were overcast, his face showed it not, but he passed from hall to wain-burg and from wain-burg to hall again blithe and joyous with all men. And thereby he raised the hearts of men, and they deemed it good that they had gotten such a War-duke, meet to uphold all hearts of men both at the feast and in the fray.
 ===Chinese===
-阿格尼（Agni）却想把这事轻轻带过，他说道：“老阿斯蒙德（Asmund the Old）心怀善意，人也明智；只是一得到战讯，便对男儿的功业生出发烫的渴望；因为他当年本是了不起的战士、一双手沾满鲜血的劈杀好手；他深爱亲族，若不能随族人出征，便引为恨事；因为死在草榻之间这个念头，是他所深恶痛绝的。”
-“是啊，”另一人说，“况且他曾亲眼看着自己钟爱的儿子们战死沙场；如今他一见正当盛年的武士，心里便生出怜爱，为之忧惧。”
-“不过，”第三个人说，“阿斯蒙德有先见之明；西奥多夫，或许你参得透这些话的深意，还会讲给我们听。”
+阿格尼（Agni）却想把这事轻轻带过，他说道：「老阿斯蒙德（Asmund the Old）心怀善意，人也明智；只是一得到战讯，便对男儿的功业生出发烫的渴望；因为他当年本是了不起的战士、一双手沾满鲜血的劈杀好手；他深爱亲族，若不能随族人出征，便引为恨事；因为死在草榻之间这个念头，是他所深恶痛绝的。」
+「是啊，」另一人说，「况且他曾亲眼看着自己钟爱的儿子们战死沙场；如今他一见正当盛年的武士，心里便生出怜爱，为之忧惧。」
+「不过，」第三个人说，「阿斯蒙德有先见之明；西奥多夫，或许你参得透这些话的深意，还会讲给我们听。」
 西奥多夫却对这事只字不提，尽管心里反复思量。
 于是宾客们被引至席前，宴饮开始了，大堂之内，大堂之外，直摆到平原的远近四处；戴林族的少女们装扮齐整，成群结队走遍全军，以酒食伺奉众武士，为他们的歌谣唱和叠句（overword），或拨响竖琴，或引弓擦响提琴，直到琴声欢笑、悲鸣、又咯咯作响；她们待人人欢快亲热，大战前夜，满场洋溢着欢愉。西奥多夫心头纵有阴翳，脸上却毫不显露；他从大堂走到车垒，又从车垒走回大堂，与所有人同欢同乐。他借此振奋了众人之心；人人都称庆幸，说自己得了这样一位战公——无论宴席之上，还是厮杀阵中，都足以撑起所有人的心。

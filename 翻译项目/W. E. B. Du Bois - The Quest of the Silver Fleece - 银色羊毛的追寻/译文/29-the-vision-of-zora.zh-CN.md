@@ -10,14 +10,14 @@ How Zora found the little church she never knew; but somehow, in the long dark w
 She had dreamed that she would help﻿—unknown, unseen﻿—and perhaps she had helped a little through Mrs. Vanderpool. It was all right, and yet why so suddenly had the threads of life let go? Why was she drifting in vast waters; in uncharted wastes of sea? Why was the puzzle of life suddenly so intricate when but a little week ago she was reading it, and its beauty and wisdom and power were thrilling her delighted hands? Could it be possible that all unconsciously she had dared dream a forbidden dream? No, she had always rejected it. When no one else had the right; when no one thought; when no one cared, she had hovered over his soul as some dark guardian angel; but now, now somebody else was receiving his gratitude. It was all right, she supposed; but she, the outcast child of the swamp, what was there for her to do in the great world﻿—her, the burden of whose sin﻿—
 
 ===Chinese===
-她曾梦想自己会去帮他——不为人知、不被看见——也许她透过范德普尔太太，也已帮上了一点忙。这样很好，可为什么生命的线头忽然一下子都松开了？为什么她在浩瀚的水面上漂流；在没有海图的茫茫大海上？为什么人生的谜一下子变得这样错综，不过一个是期之前，她还在研读它，它的美、它的智慧、它的力量，还令她欢欣的双手颤栗？难道她竟在不知不觉间，敢做了一个被禁的梦吗？不，她一向都拒斥它的。当旁人都没有权利时；当没有人去想时；当没有人在意时，她像某个幽暗的守护天使，盘桓在他灵魂之上；可如今，如今承受他感激的，是另一个人。这样很好，她猜想；可她，沼泽边那个被放逐的孩子，在这大千世界里，还有什么可做的——她，她罪孽的重担——
+她曾梦想自己会去帮他——不为人知、不被看见——也许她透过范德普尔太太，也已帮上了一点忙。这样很好，可为什么生命的线头忽然一下子都松开了？为什么她在浩瀚的水面上漂流；在没有海图的茫茫大海上？为什么人生的谜一下子变得这样错综，不过一个星期之前，她还在研读它，它的美、它的智慧、它的力量，还令她欢欣的双手颤栗？难道她竟在不知不觉间，敢做了一个被禁的梦吗？不，她一向都拒斥它的。当旁人都没有权利时；当没有人去想时；当没有人在意时，她像某个幽暗的守护天使，盘桓在他灵魂之上；可如今，如今承受他感激的，是另一个人。这样很好，她猜想；可她，沼泽边那个被放逐的孩子，在这大千世界里，还有什么可做的——她，她罪孽的重担——
 
 ===Original===
 But then came the voice of the preacher: “*Behold the Lamb of God, that taketh away the sin of the world.*”
 She found herself all at once intently listening. She had been to church many times before, but under the sermons and ceremonies she had always sat coldly inert. In the South the cries, contortions, and religious frenzy left her mind untouched; she did not laugh or mock, she simply sat and watched and wondered. At the North, in the white churches, she enjoyed the beauty of wall, windows, and hymn, liked the voice and surplice of the preacher; but his words had no reference to anything in which she was interested. Here suddenly came an earnest voice addressed, by singular chance, to her of all the world.
 
 ===Chinese===
-可就在这时，传教士的声音响起：『*看哪，上帝的羔羊，除去世人罪孽的。*』
+可就在这时，传教士的声音响起：「*看哪，上帝的羔羊，除去世人罪孽的。*」
 她发现自己忽然全神贯注地听起来。从前她也去过许多次教堂，可在布道和仪式之下，她总是冷冷地、木然地坐着。在南方，那些呼喊、扭曲、宗教式的狂热，触不动她的心；她不笑也不嘲，只是坐着看、看着纳罕。在北方，在白人的教堂里，她欣赏墙壁、窗子和圣歌的美，喜欢牧师的嗓音和白法衣；可他的话跟她感兴趣的任何事都搭不上界。而这里，忽然有了一个恳切的声音，因着奇异的机缘，是对着全世界的她一个人说的。
 
 ===Original===
@@ -25,8 +25,8 @@ She listened, bending forward, her eyes glued to the speaker’s lips and lettin
 “Life is sin, and sin is sorrow. Sorrow is born of selfishness and self-seeking﻿—our own good, our own happiness, our own glory. As if any one of us were worth a life! No, never. A single self as an end is, and ought to be, disappointment; it is too low; it is nothing. Only in a whole world of selves, infinite, endless, eternal world on worlds of selves﻿—only in their vast good is true salvation. The good of others is our true good; work for others; not for your salvation, but the salvation of the world.”
 
 ===Chinese===
-她倾身听着，眼睛紧盯着说话人的嘴唇，一字不让落下。他有狂信者的身形和面貌：瘦得几近解脱；棕色皮肤；目光炯炯；他的话字字如鞭，带着神经质的精力甩出来，又带着可畏的恳切铮铮作响。
-『生命即是罪，罪即是忧愁。忧愁生于自私与自利——我们自己的好处，我们自己的幸福，我们自己的荣耀。仿佛我们哪一个人，值得上一条命似的！不，决不。把单一个自我当作目的，这是、也理当是失望；它太低；它什么也不是。唯有在一个由众自我构成的整个世界里——无穷无尽、永恒不绝、一重世界叠着一重世界的众自我里——唯有在他们广大的善里，才有真正的拯救。他人的善，才是我们真正的善；为他人而作工；不是为你自己的拯救，而是为世界的拯救。』
+她倾身听着，眼睛紧盯着说话人的嘴唇，一字不让落下。他有狂信者的身形和面貌：消瘦得几近脱形；棕色皮肤；目光炯炯；他的话字字如鞭，带着神经质的精力甩出来，又带着可畏的恳切铮铮作响。
+「生命即是罪，罪即是忧愁。忧愁生于自私与自利——我们自己的好处，我们自己的幸福，我们自己的荣耀。仿佛我们哪一个人，值得上一条命似的！不，决不。把单一个自我当作目的，这是、也理当是失望；它太低；它什么也不是。唯有在一个由众自我构成的整个世界里——无穷无尽、永恒不绝、一重世界叠着一重世界的众自我里——唯有在他们广大的善里，才有真正的拯救。他人的善，才是我们真正的善；为他人而作工；不是为你自己的拯救，而是为世界的拯救。」
 
 ===Original===
 The audience gave a low uneasy groan and the minister in whose pulpit the stranger preached stirred uneasily. But he went on tensely, with flying words:
@@ -34,15 +34,15 @@ The audience gave a low uneasy groan and the minister in whose pulpit the strang
 
 ===Chinese===
 听众发出一阵低低的、不安的呻吟，让出讲坛给这外乡人布道的本堂牧师也局促地挪动了一下。可他绷紧了身子，话语飞驰地接下去：
-『无私即是牺牲——耶稣便是至高的牺牲。』（『阿门，』一个声音尖叫。）『在你们黑暗的生命里，』他喊，『荣耀的王*是谁*？是牺牲。那么，众偏见与仇恨之门哪，抬起你们的头来，让荣耀的王进来。忘掉你们自己、忘掉你们那些鸡毛蒜皮的欲求，看看你们挨饿的族人。黑色千百万人的哀号席卷长空——东方西方，他们喊，救命！救命！你们哑了吗？你们瞎了吗？你们又舞又笑，却听不见、看不见吗？死亡的呼号就在空气里；他们谋杀、焚烧、残害我们！』（『哦——哦——』人们呻吟，在座位上摇晃。）『我们呼喊，他们嘲弄我们；他们毁了我们的女人，败坏我们的孩子——我们该怎么办？
+「无私即是牺牲——耶稣便是至高的牺牲。」（「阿门，」一个声音尖叫。）「在你们黑暗的生命里，」他喊，「荣耀的王*是谁*？是牺牲。那么，众偏见与仇恨之门哪，抬起你们的头来，让荣耀的王进来。忘掉你们自己、忘掉你们那些鸡毛蒜皮的欲求，看看你们挨饿的族人。黑色千百万人的哀号席卷长空——东方西方，他们喊，救命！救命！你们哑了吗？你们瞎了吗？你们又舞又笑，却听不见、看不见吗？死亡的呼号就在空气里；他们谋杀、焚烧、残害我们！」（「哦——哦——」人们呻吟，在座位上摇晃。）「我们呼喊，他们嘲弄我们；他们毁了我们的女人，败坏我们的孩子——我们该怎么办？
 
 ===Original===
 “Behold the Lamb of God that taketh away sin. Behold the Supreme Sacrifice that makes us clean. Give up your pleasures; give up your wants; give up all to the weak and wretched of our people. Go down to Pharaoh and smite him in God’s name. Go down to the South where we writhe. Strive﻿—work﻿—build﻿—hew﻿—lead﻿—inspire! God calls. Will you hear? Come to Jesus. The harvest is waiting. Who will cry: ‘Here am I, send me!’ ”
 Zora rose and walked up the aisle; she knelt before the altar and answered the call: “Here am I﻿—send me.”
 
 ===Chinese===
-『看哪，上帝的羔羊，除去世人罪孽的。看哪那至高的牺牲，使我们洁净。舍弃你们的享乐；舍弃你们的欲求；把一切都舍给本族里那些软弱可怜的人。下去见法老，奉上帝的名击打他。下到南方去，到我们受煎熬的地方去。奋斗——作工——建造——开劈——引领——鼓舞！上帝在呼召。你们可听见了？到耶稣这里来。庄稼等着收割。谁会喊：『我在这里，差遣我！』』
-佐拉站起来，沿着过道走上前去；她跪在祭坛前，应了那呼召：『我在这里——差遣我。』
+「看哪，上帝的羔羊，除去世人罪孽的。看哪那至高的牺牲，使我们洁净。舍弃你们的享乐；舍弃你们的欲求；把一切都舍给本族里那些软弱可怜的人。下去见法老，奉上帝的名击打他。下到南方去，到我们受煎熬的地方去。奋斗——作工——建造——开劈——引领——鼓舞！上帝在呼召。你们可听见了？到耶稣这里来。庄稼等着收割。谁会喊：『我在这里，差遣我！』」
+佐拉站起来，沿着过道走上前去；她跪在祭坛前，应了那呼召：「我在这里——差遣我。」
 
 ===Original===
 And then she walked out. Above her sailed the same great stars; around her hummed the same hoarse city; but within her soul sang some new song of peace.
@@ -50,7 +50,7 @@ And then she walked out. Above her sailed the same great stars; around her humme
 
 ===Chinese===
 然后她走了出来。头顶航行着同样浩大的星辰；身边嗡响着同样粗哑的城市；可她灵魂里，唱着一支新的、宁静的歌。
-『你怎么了，佐拉？』范德普尔太太问，因为她仿佛从姑娘的脸和仪态里，看出了一种微妙的变化；某种像是在说，做梦的人怎样从梦里迈进了事情的真实；追寻者怎样骤然看见了；漂泊者面前，那条路怎样豁然洞开。
+「你怎么了，佐拉？」范德普尔太太问，因为她仿佛从姑娘的脸和仪态里，看出了一种微妙的变化；某种像是在说，做梦的人怎样从梦里迈进了事情的真实；追寻者怎样骤然看见了；漂泊者面前，那条路怎样豁然洞开。
 
 ===Original===
 Just how she sensed this Mrs. Vanderpool could not have explained, nor could Zora. Was there a change, sudden, cataclysmic? No. There were to come in future days all the old doubts and shiverings, the old restless cry: “It is all right﻿—all right!” But more and more, above the doubt and beyond the unrest, rose the great end, the mighty ideal, that flickered and wavered, but ever grew and waxed strong, until it became possible, and through it all things else were possible. Thus from the grave of youth and love, amid the soft, low singing of dark and bowed worshippers, the Angel of the Resurrection rolled away the stone.
@@ -59,10 +59,10 @@ Zora looked up, almost happily﻿—standing poised on her feet as if to tell of
 “I have found the Way,” she cried joyously.
 
 ===Chinese===
-她究竟是怎么感觉到的，范德普尔太太说不清，佐拉也说不清。有没有一种变化，骤然的、翻天覆地的？没有。往后的日子里，那些旧日的疑虑和战栗还会来，那声不安的呼喊还会来：『这样很好——很好的！』可越来越多地，在疑虑之上、在不安之外，升起了一个宏大的目标，一个磅礴的理想，它明灭不定、摇摇摆摆，却始终在长、在变强，直到成为可能，而通过它，其余一切也都成为可能。就这样，在青春与爱情的坟茔之上，在那些皮肤黝黑、垂首礼拜者轻柔低沉的歌声里，复活的天使把石头滚开了。
-『你怎么了，佐拉？』范德普尔太太又说了一遍。
+她究竟是怎么感觉到的，范德普尔太太说不清，佐拉也说不清。有没有一种变化，骤然的、翻天覆地的？没有。往后的日子里，那些旧日的疑虑和战栗还会来，那声不安的呼喊还会来：「这样很好——很好的！」可越来越多地，在疑虑之上、在不安之外，升起了一个宏大的目标，一个磅礴的理想，它明灭不定、摇摇摆摆，却始终在长、在变强，直到成为可能，而通过它，其余一切也都成为可能。就这样，在青春与爱情的坟茔之上，在那些皮肤黝黑、垂首礼拜者轻柔低沉的歌声里，复活的天使把石头滚开了。
+「你怎么了，佐拉？」范德普尔太太又说了一遍。
 佐拉抬起头，几乎可以说是快乐地——她稳稳地站着，像是要昭告力量和目标。
-『我找到了那条路，』她欢欣地喊。
+「我找到了那条路，」她欢欣地喊。
 
 ===Original===
 Mrs. Vanderpool gave her a long searching look.
@@ -73,10 +73,10 @@ Mrs. Vanderpool gave her a long searching look.
 
 ===Chinese===
 范德普尔太太长长地、探究地看了她一眼。
-『你去哪儿了？』她问。『我一直等着。』
-『对不起——可我——我皈依了。』于是她讲了原委。
-『呸，佐拉！』范德普尔太太不耐烦地说。『他是个江湖骗子。』
-『也许吧，』佐拉安详而平静地说；『可他带来了那道话。』
+「你去哪儿了？」她问。「我一直等着。」
+「对不起——可我——我皈依了。」于是她讲了原委。
+「呸，佐拉！」范德普尔太太不耐烦地说。「他是个江湖骗子。」
+「也许吧，」佐拉安详而平静地说；「可他带来了那道话。」
 
 ===Original===
 “Zora, don’t talk cant; it isn’t worthy of your intelligence.”
@@ -85,10 +85,10 @@ Mrs. Vanderpool gave her a long searching look.
 But Zora merely smiled. “All you say may be true. But what does it matter? I know one thing, like the man in the Bible: ‘Whereas I was blind now I see.’ ”
 
 ===Chinese===
-『佐拉，别说那些套话；那配不上你的智力。』
-『那不止是智力的事——那是真的。』
-『佐拉——你听我说，孩子！你今晚是太激动了，神经紧张——发狂。你见到自己族人很高兴，他说一个字，你替他补了两个字。你归在他名下的，其实是你自己灵魂的声音。』
-可佐拉只是笑了笑。『你说的也许都对。可那又有什么要紧？我知道一件事，就像《圣经》里那个人说的：『我从前是瞎的，如今能看见了。』』
+「佐拉，别说那些套话；那配不上你的智力。」
+「那不止是智力的事——那是真的。」
+「佐拉——你听我说，孩子！你今晚是太激动了，神经紧张——发狂。你见到自己族人很高兴，他说一个字，你替他补了两个字。你归在他名下的，其实是你自己灵魂的声音。」
+可佐拉只是笑了笑。「你说的也许都对。可那又有什么要紧？我知道一件事，就像《圣经》里那个人说的：『我从前是瞎的，如今能看见了。』」
 
 ===Original===
 Mrs. Vanderpool gave a little helpless gesture. “And what shall you do?” she asked.
@@ -98,11 +98,11 @@ Zora came gently forward and slipped her arms lovingly about the other woman’s
 “Not right off,” she said gently; “not until I learn more. I hate to leave you, but﻿—it calls!”
 
 ===Chinese===
-范德普尔太太做了一个无奈的手势。『那你打算怎么办？』她问。
-『我要回南方去，为我族人做事。』
-『什么时候？』那种饱经忧患的神色，又悄悄爬上了范德普尔太太的脸。
+范德普尔太太做了一个无奈的手势。「那你打算怎么办？」她问。
+「我要回南方去，为我族人做事。」
+「什么时候？」那种饱经忧患的神色，又悄悄爬上了范德普尔太太的脸。
 佐拉温柔地走上前，把双臂亲昵地搂住对方的脖子。
-『不是马上，』她柔声说；『得等我再学得多些。我舍不得离开你，可是——它在召唤！』
+「不是马上，」她柔声说；「得等我再学得多些。我舍不得离开你，可是——它在召唤！」
 
 ===Original===
 Mrs. Vanderpool held the dark girl close and began craftily:
@@ -113,10 +113,10 @@ Mrs. Vanderpool held the dark girl close and began craftily:
 
 ===Chinese===
 范德普尔太太把这位黝黑的姑娘搂紧了，开始用心计：
-『你瞧，佐拉，你懂得越多，能做的就越多。』
-『是。』
-『你既然下了决心，我便管教你受到教育。你必须懂得社区服务工作和改革运动；不单在这儿，还要——』她迟疑了一下——『在英国——在法国。』
-『要很久吗？』佐拉问，抚着这位太太的头发。
+「你瞧，佐拉，你懂得越多，能做的就越多。」
+「是。」
+「你既然下了决心，我便管教你受到教育。你必须懂得社区服务工作和改革运动；不单在这儿，还要——」她迟疑了一下——「在英国——在法国。」
+「要很久吗？」佐拉问，抚着这位太太的头发。
 
 ===Original===
 Mrs. Vanderpool considered. “No﻿—five years is not long; it is all too short.”
@@ -127,12 +127,12 @@ Mrs. Vanderpool threw back her head.
 “There is Alwyn’s career,” and Mrs. Vanderpool looked into Zora’s eyes.
 
 ===Chinese===
-范德普尔太太想了想。『不——五年不算长；实在是太短了。』
-『五年：那很长啊；可要学的东西太多。我非得学五年吗？』
+范德普尔太太想了想。「不——五年不算长；实在是太短了。」
+「五年：那很长啊；可要学的东西太多。我非得学五年吗？」
 范德普尔太太把头一昂。
-『佐拉，我知道我自私，可五年实在不算长。再者，佐拉，这五年里我们有事要做。』
-『什么事？』
-『还有阿尔文的前程呢，』范德普尔太太说着，望进佐拉的眼睛。
+「佐拉，我知道我自私，可五年实在不算长。再者，佐拉，这五年里我们有事要做。」
+「什么事？」
+「还有阿尔文的前程呢，」范德普尔太太说着，望进佐拉的眼睛。
 
 ===Original===
 The girl did not shrink, but she paused.
@@ -149,16 +149,16 @@ The girl did not shrink, but she paused.
 
 ===Chinese===
 姑娘没有退缩，可她顿了一下。
-『是，』她慢慢地说，『我们得帮他。』
-『等他腾达之后——』
-『他会成婚。』
-『娶谁？』
-『他所爱的那个女子，』佐拉平静地回。
-『是啊——这样最好，』范德普尔太太叹道。『可我们怎么帮他呢？』
-『让他当上合众国财务长，而不牺牲他的人格、不出卖他的族人。』
-『这个，我能办到，』范德普尔太太慢慢地说。
-『这要付出代价的，』佐拉说。
-『我付，』这位太太坚定地担保。佐拉吻了她。
+「是，」她慢慢地说，「我们得帮他。」
+「等他腾达之后——」
+「他会成婚。」
+「娶谁？」
+「他所爱的那个女子，」佐拉平静地回。
+「是啊——这样最好，」范德普尔太太叹道。「可我们怎么帮他呢？」
+「让他当上合众国财务长，而不牺牲他的人格、不出卖他的族人。」
+「这个，我能办到，」范德普尔太太慢慢地说。
+「这要付出代价的，」佐拉说。
+「我付，」这位太太坚定地担保。佐拉吻了她。
 
 ===Original===
 The next afternoon Mrs. Cresswell went down to a white social settlement of which Congressman Todd had spoken, where a meeting of the Civic Club was to be held. She had come painfully to realize that if she was to have a career she must make it for herself. The plain, unwelcome truth was that her husband had no great interests in life in which she could find permanent pleasure. Companionship and love there was and, she told herself, always would be; but in some respects their lives must flow in two streams. Last night, for the second time, she had irritated him; he had spoken almost harshly to her, and she knew she must brood or work today. And so she hunted work, eagerly.
@@ -180,11 +180,11 @@ She felt the atmosphere the moment she entered. There were carelessly gowned wom
 “Very well; work with him; and when we can be of real service let us know. Meantime, this Child Labor bill is different. It’s bound to pass. Both parties are back of it, and public opinion is aroused. Now our work is to force amendments enough to make the bill effective.”
 
 ===Chinese===
-『可共和党人打算把它搁置起来；我有最可靠的消息。』有人说。
-『没错；可我们能不能逼他们通过呢？』
-『只有靠政治力量，而他们刚刚赢了一场竞选。』
-『他们赢，靠的是黑人的选票，而拉来那些选票的那个黑人，正巴望这个法案呢；他是个好人，老实人。』
-『很好；那就跟他合作；等我们真能派上用场时再吱声。眼下，这个童工法案不一样。它一定要通过。两党都在背后撑着，舆论也起来了。我们现在的活儿，是促成足够的修正案，让这法案真正管用。』
+「可共和党人打算把它搁置起来；我有最可靠的消息。」有人说。
+「没错；可我们能不能逼他们通过呢？」
+「只有靠政治力量，而他们刚刚赢了一场竞选。」
+「他们赢，靠的是黑人的选票，而拉来那些选票的那个黑人，正巴望这个法案呢；他是个好人，老实人。」
+「很好；那就跟他合作；等我们真能派上用场时再吱声。眼下，这个童工法案不一样。它一定要通过。两党都在背后撑着，舆论也起来了。我们现在的活儿，是促成足够的修正案，让这法案真正管用。」
 
 ===Original===
 Discussion followed; not flamboyant and declamatory, but tense, staccato, pointed. Mrs. Cresswell found herself taking part. Someone mentioned her name, and one or two glances of interest and even curiosity were thrown her way. Congressmen’s wives were rare at the Civic Club.
@@ -199,12 +199,12 @@ Mrs. Cresswell blushed.
 ===Chinese===
 随之是讨论；不张扬、不雄辩，却绷得紧紧的，一顿一挫、切中要害。克雷斯韦尔太太发觉自己也参与了进去。有人提到了她的名字，一两道带着兴趣、甚至好奇的目光投向她。众议员的太太，在公民俱乐部是稀罕的。
 讨论结束后，托德众议员力劝克雷斯韦尔太太留下，参加华盛顿各社区服务所干事和工作人员的一场会议。
-『你们有很多服务所吗？』她问。
-『一共三家——两家白人的，一家有色人的。』
-『都会派代表来吗？』
-『是的，当然，克雷斯韦尔太太。要是您不愿意跟有色人同场——』
+「你们有很多服务所吗？」她问。
+「一共三家——两家白人的，一家有色人的。」
+「都会派代表来吗？」
+「是的，当然，克雷斯韦尔太太。要是您不愿意跟有色人同场——」
 克雷斯韦尔太太脸红了。
-『哪里的话，』她答；『我从前就教过有色人。』
+「哪里的话，」她答；「我从前就教过有色人。」
 
 ===Original===
 She watched this new group gather: a business man, two fashionable ladies, three college girls, a gray-haired colored woman, and a young spectacled brown man, and then, to her surprise, Mrs. Vanderpool and Zora.
@@ -226,7 +226,7 @@ The meeting never got beyond a certain constraint. The Congressman made an excel
 
 ===Chinese===
 这场会议始终没能摆脱某种拘束。那位众议员做了一番精彩的发言；工作人员读了几组数字；怀恩小姐又用几个切中要害的提问和评论，添了一点辛辣。随后，散会了，克雷斯韦尔太太走上前要跟佐拉说话，范德普尔太太设法让自己凑到了怀恩小姐身边，被引见了。两人客客气气地交换了几句，小心地试探着对方的腕力和兴趣，像在击剑。她们谈了谈天气、谈了谈社区工作；可怀恩小姐并不打算让自己搁浅在黑人问题上。
-『我想，下一桩热闹事就是就职典礼了，』她对范德普尔太太说。
+「我想，下一桩热闹事就是就职典礼了，」她对范德普尔太太说。
 
 ===Original===
 “I understand it will be unusually elaborate,” returned Mrs. Vanderpool, a little surprised at the turn. Then she added pleasantly: “I think I shall see it through, from speech to ball.”
@@ -236,11 +236,11 @@ Mrs. Vanderpool was further surprised. Did colored people attend the ball?
 “I do not know,” smiled Miss Wynn.
 
 ===Chinese===
-『我听说这次会格外铺张，』范德普尔太太回道，对这转折有点意外。然后她愉快地补了一句：『我想我会从头看到尾，从演说到舞会。』
-『是的，我通常都参加，』怀恩小姐一边整理皮草一边声言。
+「我听说这次会格外铺张，」范德普尔太太回道，对这转折有点意外。然后她愉快地补了一句：「我想我会从头看到尾，从演说到舞会。」
+「是的，我通常都参加，」怀恩小姐一边整理皮草一边声言。
 范德普尔太太更意外了。有色人也参加舞会？
-『我们太缺一个像样的国家舞厅了，』她说。『人口普查大楼那地方，不是糟透了吗？』
-『我不知道，』怀恩小姐微笑。
+「我们太缺一个像样的国家舞厅了，」她说。「人口普查大楼那地方，不是糟透了吗？」
+「我不知道，」怀恩小姐微笑。
 
 ===Original===
 “Oh, I thought you said﻿—”
@@ -250,11 +250,11 @@ Mrs. Vanderpool was further surprised. Did colored people attend the ball?
 “Yes,” she acknowledged politely, “few of us can afford maids, and therefore we do not usually arrange for them; but I think we can have your protégée look on from the gallery. Good afternoon.”
 
 ===Chinese===
-『哦，我以为你说——』
-『我说的是*我们*的舞会。』
-『哦！』这回轮到范德普尔太太了。『哦！』她忽然有了个主意。当然，有色人自己有他们的舞会；她记得听人说起过。何不把佐拉送去？她一头扎了进去：
-『怀恩小姐，我有个女仆——那样聪明的一个姑娘；我真希望她能参加你们的舞会——』她见自己失言，顿住了。怀恩小姐正不慌不忙地扣手套。
-『是的，』她客气地应承，『我们当中没几个雇得起女仆，因此我们通常不为她们做安排；不过，我想我们可以让您的被保护人在楼座上看看。下午好。』
+「哦，我以为你说——」
+「我说的是*我们*的舞会。」
+「哦！」这回轮到范德普尔太太了。「哦！」她忽然有了个主意。当然，有色人自己有他们的舞会；她记得听人说起过。何不把佐拉送去？她一头扎了进去：
+「怀恩小姐，我有个女仆——那样聪明的一个姑娘；我真希望她能参加你们的舞会——」她见自己失言，顿住了。怀恩小姐正不慌不忙地扣手套。
+「是的，」她客气地应承，「我们当中没几个雇得起女仆，因此我们通常不为她们做安排；不过，我想我们可以让您的被保护人在楼座上看看。下午好。」
 
 ===Original===
 As Mrs. Vanderpool drove home she related the talk to Zora. Zora was silent at first. Then she said deliberately:
@@ -266,8 +266,8 @@ As Mrs. Vanderpool drove home she related the talk to Zora. Zora was silent at f
 
 ===Chinese===
 范德普尔太太坐车回家，一路上把那番对话讲给佐拉听。佐拉先是沉默。然后她一字一顿地说：
-『怀恩小姐是对的。』
-『哎呀，佐拉！』
-『四年前海伦参加舞会了吗？』
-『可是，佐拉，难道你们这些人连我们的荒唐事，也要跟着学，连同正经事一起？』
-『是你们逼我们这样的，』佐拉说。
+「怀恩小姐是对的。」
+「哎呀，佐拉！」
+「四年前埃莱娜参加舞会了吗？」
+「可是，佐拉，难道你们这些人连我们的荒唐事，也要跟着学，连同正经事一起？」
+「是你们逼我们这样的，」佐拉说。

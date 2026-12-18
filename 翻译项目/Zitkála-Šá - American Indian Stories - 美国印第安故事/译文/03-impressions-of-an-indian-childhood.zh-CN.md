@@ -194,7 +194,7 @@ I remember well how we used to exchange our necklaces, beaded belts, and sometim
 
 上完这些把人拘住的课，我总是憋了一身的劲儿没处使，一到外面撒开腿乱跑，便觉畅快欢腾。不知多少个夏日午后，四五个玩伴同我一起漫山遍野地游荡。我们每人扛一根削尖的轻杆子，约四英尺长，用它撬出某些甜根来吃。碰上的好根吃尽了，我们就扛起杆子，拐进一片一片茎秆挺立的草丛，在它黄色花朵底下找一滴滴水晶似的树脂。我们把这天然的冰糖一滴一滴收起来，直到每人都能夸口攒下小鸟蛋大的一块。不久吃腻了那股木头似的味道，我们把树脂一丢，又回头去挖甜根。
 
-我清清楚楚记得，我们那时常怎样互换来串珠项链、缀珠腰带，有时甚至连鹿皮鞋也换。我们假装把这些当作礼物彼此相赠。我们最喜欢装扮成各自的母亲，说些从她们闲谈里听来的话，学她们各式各样的做派，连声调的抑扬也学。我们跪坐在草原的怀抱里，把涂了颜色的脸颊搁在掌心里，胳膊肘支在膝上，身子前俯——老妇人们最惯常的就是这副坐相。
+我清清楚楚记得，我们那时常怎样互换串珠项链、缀珠腰带，有时甚至连鹿皮鞋也换。我们假装把这些当作礼物彼此相赠。我们最喜欢装扮成各自的母亲，说些从她们闲谈里听来的话，学她们各式各样的做派，连声调的抑扬也学。我们跪坐在草原的怀抱里，把涂了颜色的脸颊搁在掌心里，胳膊肘支在膝上，身子前俯——老妇人们最惯常的就是这副坐相。
 
 ===Original===
 While one was telling of some heroic deed recently done by a near relative, the rest of us listened attentively, and exclaimed in undertones, “*Han! han!*” (yes! yes!) whenever the speaker paused for breath, or sometimes for our sympathy. As the discourse became more thrilling, according to our ideas, we raised our voices in these interjections. In these impersonations our parents were led to say only those things that were in common favor.
@@ -252,7 +252,7 @@ I felt so sorry for the man in his misfortune that I prayed to the Great Spirit 
 ===Chinese===
 一个夏日午后，母亲留我独自看家，她自己到对面姨妈家去了。
 
-我不大愿意独自留在帐篷里，因为我怕一个高个子、宽肩膀的疯男人，约莫四十岁，在山间四处游荡。维亚卡-纳普比纳（Wiyaka-Napbina，「戴羽项链的人」）并无恶意，他走进谁家棚屋，必是饿极了才去的。他光着身子，只在腰间围着半条红毯子。他一条黄褐色的胳膊上，常抱着一大道野向日葵，那是他漫无目的游荡时采的。他的黑发叫风吹得纠缠成毡，又叫连日的夏阳晒成干红色。他迈着大步，一只棕色的光脚笔直踏在另一只前面，瘦长的胳膊前后甩着。
+我不大愿意独自留在帐篷里，因为我怕一个高个子、宽肩膀的疯男人，约莫四十岁，在山间四处游荡。维亚卡-纳普比纳（Wiyaka-Napbina，「戴羽项链的人」）并无恶意，他走进谁家棚屋，必是饿极了才去的。他光着身子，只在腰间围着半条红毯子。他一条黄褐色的胳膊上，常抱着一大束野向日葵，那是他漫无目的游荡时采的。他的黑发叫风吹得纠缠成毡，又叫连日的夏阳晒成干红色。他迈着大步，一只棕色的光脚笔直踏在另一只前面，瘦长的胳膊前后甩着。
 
 他常常走着走着停下来，手搭在眼上遮光，朝身后远远张望。他认定有个恶灵一路纠缠着他的脚步。这是母亲有一次告诉我的，那时我正嗤笑这么个大个子傻子。有母亲在身边、维亚卡-纳普比纳越走越远的时候，我是勇敢的。
 
@@ -274,7 +274,7 @@ For a moment I did not dare to breathe or stir, for I thought that could be no o
 ===Chinese===
 就这样，那天下午母亲把我一个人留下时，我提心吊胆地坐在帐篷里。我把听到的关于维亚卡-纳普比纳的事在心里过了一遍，又竭力宽慰自己：他兴许会打附近经过，但不会来我们家，因为我们的院子一带没有小姑娘。
 
-正在这时，门外一只手掀起了入口的帆布门帘；一个男人的影子投进棚屋里，一只穿着大鹿皮鞋、走路拖沓的脚跨了进来。
+正在这时，门外一只手掀起了入口的帆布门帘；一个男人的影子投进棚屋里，一只穿着粗糙鹿皮鞋的大脚跨了进来。
 
 有一忽儿我不敢喘气也不敢动，因为我想，除了维亚卡-纳普比纳不会再有别人。可下一刻我便长出了一口气。来的是位老爷爷，他常给我讲伊克托米的传说。
 
@@ -338,7 +338,7 @@ Having once seen the suffering on the thin, pinched features of this dying woman
 
 「妈妈，妈妈，人家请我们赴宴，你干嘛还停下来烧这一小顿饭？」我问，话音里带着愠怒。
 
-「孩子，要学会等待。去赴庆典的路上，我们要到查纽（Chanyu）家停一停。他年老的妈妈病得很重，我想她会愿意尝尝这点野味的。」
+「孩子，要学会等待。去赴庆典的路上，我们要到查纽（Chanyu）家停一停。他年老的岳母病得很重，我想她会愿意尝尝这点野味的。」
 
 我曾见过这位垂死老妇人瘦削干瘪的面容上的苦楚，此刻一时羞愧起来，怪自己先前没有想到她。
 
@@ -394,7 +394,7 @@ There was a little stranger with a black-and-yellow-striped coat that used to co
 When mother had dried all the corn she wished, then she sliced great pumpkins into thin rings; and these she doubled and linked together into long chains. She hung them on a pole that stretched between two forked posts. The wind and sun soon thoroughly dried the chains of pumpkin. Then she packed them away in a case of thick and stiff buckskin.
 
 ===Chinese===
-我在屋子周围嬉耍时，常常猛地停住，怀着惧畏的敬畏，望着那不知名的火冒出的烟。只要那烟还看得见，除非跟母亲同去，我就不敢离棚屋太远。
+我在屋子周围嬉耍时，常常猛地停住，怀着惊惧的敬畏，望着那不知名的火冒出的烟。只要那烟还看得见，除非跟母亲同去，我就不敢离棚屋太远。
 
 母亲和姨妈在河滩洼地肥沃的田里收来好多好多玉米。她们在帐篷近旁的草地上铺开一大块帆布，把甜玉米摊在上面晾晒。留我看守玉米，别让什么东西糟蹋了。我拿玉米棒子做的娃娃在四周玩，给娃娃编上玉米须做的又软又细的头发，再从母亲的针线袋里翻出各色碎布，给它们披上一条条各不相同的毯子。
 
@@ -496,7 +496,7 @@ There was a solemn silence in our home that night. Before I went to bed I begged
 ===Chinese===
 母亲一言不发。传教士们默默等着；我的眼睛开始被泪水模糊了，虽然我拼命把眼泪往回咽。我的嘴角抽动起来，母亲看在眼里。
 
-「我现在还不能给你们答复，」她对她们说，「明天，我会让我儿子给你们回话。」
+「我现在还不能给你们答复，」她对他们说，「明天，我会让我儿子给你们回话。」
 
 说完这话，他们就走了。只剩下我和母亲，我的眼泪一下子决了堤，放声大哭，直摇头，不肯听她对我说的话。我如此不肯舍弃自己的心愿，以至不肯听母亲的话，这是平生头一遭。
 

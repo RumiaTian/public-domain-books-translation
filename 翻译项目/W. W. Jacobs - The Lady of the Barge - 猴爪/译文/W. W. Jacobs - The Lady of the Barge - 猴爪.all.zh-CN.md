@@ -36,7 +36,7 @@ Almost at the same moment a dark figure appeared on the jetty above and began to
 
 「行啦。」船老大嗓门略微抬高——他注意到方才那位对手还挂在他钟爱的那个费劲姿势上，母亲的一句口头禅恰好浮上心头：「别跟我说话；我这半个钟头净跟一个『彼列的儿子』——无赖——拌嘴来着。」
 
-「驳船佬。」那位彼列之子不动声色地说。
+「驳船佬。」那位彼列的儿子不动声色地说。
 
 「别理他，特德。」船老大满脸怜悯。
 
@@ -226,7 +226,7 @@ At breakfast-time a little friction was caused by what the mate bitterly termed 
 
 ===Chinese===
 
-「阿拉贝拉号」乘着落潮缓缓往下游去。风太小，一路上每座高大的仓库都能把她晒在原地。不过过了格林尼治，风渐渐有了些劲儿；又过了一会儿，哈里斯小姐上了甲板，脸色有些发白，头发有些散乱。
+「阿拉贝拉号」乘着落潮缓缓往下游去。风太小，一路上每座高大的仓库都能把风挡住，让她停在原地。不过过了格林尼治，风渐渐有了些劲儿；又过了一会儿，哈里斯小姐上了甲板，脸色有些发白，头发有些散乱。
 
 「镜子在哪儿？」特德忙迎上来招呼，她问道，「我这头发看着怎么样？」
 
@@ -740,7 +740,7 @@ To his indignant surprise the drowned man opened one eye and winked acquiescence
 
 船老大像狗似的抖了抖身上的水，大副却直挺挺躺在甲板上，躺在一汪积水里。吉布斯太太疯了似的拍打他的手；哈里斯小姐俯下身去，用一阵狂吻实施急救。
 
-吉布斯把她推开。「你这么一个劲儿地亲，他回不过魂儿来。」他粗声嚷道。
+吉布斯船长把她推开。「你这么一个劲儿地亲，他回不过魂儿来。」他粗声嚷道。
 
 叫他愕然又着恼的是，那位落水的人睁开一只眼睛，会意地眨了眨。船老大两条胳膊垂在身侧，呆呆地瞪着他。
 
@@ -1142,7 +1142,7 @@ The visitor bowed in assent. “Badly hurt,” he said, quietly, “but he is no
 
 「他受伤了？」母亲发狂似的追问。
 
-来客欠身表示正是。「伤得很重，」他平静地说，「不过他一点也不痛苦了。」
+来客欠身表示正是。「伤得很重，」他平静地说，「不过他并不觉得痛。」
 
 ===Original===
 “Oh, thank God!” said the old woman, clasping her hands. “Thank God for that! Thank﻿—”
@@ -1402,7 +1402,7 @@ The knocking ceased suddenly, although the echoes of it were still in the house.
 
 「门闩，」她大声喊，「下来呀。我够不着。」
 
-可她丈夫正手脚并用地趴在地板上，疯了似的乱摸，找那只猴爪。但愿能在门外那东西进来之前找到它。密如连珠炮的敲门声在房子里回荡，他听见椅子腿擦地的声响——妻子把它拖到过道里抵住了门。他听见门闩慢慢抽回的吱呀声；也就在这一刻，他摸到了猴爪，慌乱中许出了他的第三个、也是最后一个愿望。
+可她丈夫正手脚并用地趴在地板上，疯了似的乱摸，找那只猴爪。但愿能在门外那东西进来之前找到它。密如连珠炮的敲门声在房子里回荡，他听见椅子腿擦地的声响——妻子把它拖到过道里靠在了门边。他听见门闩慢慢抽回的吱呀声；也就在这一刻，他摸到了猴爪，慌乱中许出了他的第三个、也是最后一个愿望。
 
 敲门声戛然而止，余音却还在屋里荡。他听见椅子被拖开，门开了。一股冷风冲上楼梯，妻子发出一声又长又响的哀号——失望与悲苦的哀号——倒给了他勇气，使他奔下楼去，到她身边，再奔到外头的院门口。对街的路灯忽明忽暗，照着一条寂静无人的路。
 
@@ -1438,7 +1438,7 @@ Whatever it was the old man got worse and worse. The skipper came down and gave 
 The next day Thomas was worse, and it was soon clear to everybody but ’im that ’e was slipping ’is cable. He wouldn’t believe it at first, though the cook told ’im, Bill Hicks told him, and Walter Jones ’ad a grandfather that went off in just the same way.
 
 ===Chinese===
-船出悉尼约莫一个月，老托马斯病倒了。比尔·希克斯说，病因是对不上一笔半便士的账；可沃尔特·琼斯——他家里的人老是生病，他自己也认懂行——说他知道那是什么病，就是想不起名字，还说等到了伦敦、托马斯看了医生，我们就知道他说得对不对了。
+船出悉尼约莫一个月，老托马斯病倒了。比尔·希克斯说，病因是对不上一笔半便士的账；可沃尔特·琼斯——他家里的人老是生病，他自己也自认懂行——说他知道那是什么病，就是想不起名字，还说等到了伦敦、托马斯看了医生，我们就知道他说得对不对了。
 
 不管那是什么病，老人的身子一天不如一天。船老大下来给他吃了药，看了他的舌头，接着又看我们的舌头，比较比较有什么不同。然后他把病人交给厨子照看，自己走了。
 
@@ -1778,7 +1778,7 @@ We couldn’t figure it out nohow, and to think o’ the second mate, a little m
 “Get away,” says Bill. “Get away afore I do something you won’t like, you bloodthirsty little murderer.”
 
 ===Chinese===
-「依我看只有一条道，」一天男孩说，「比尔哪天离开舵轮的时候，突然中一下日射，一头栽下升降口，摔得动弹不得。他们就会把他安置在船尾的舱里，说不定还得我去护理他。反正，*他*是下去了。」
+「依我看只有一条道，」一天男孩说，「比尔哪天离开舵轮的时候，突然中一下暑，一头栽下升降口，摔得动弹不得。他们就会把他安置在船尾的舱里，说不定还得我去护理他。反正，*他*是下去了。」
 
 「这主意好得很，比尔。」我说。
 
@@ -1946,7 +1946,7 @@ He gave a start as he saw the bag, and ’is eyes opened wide, and then as we wa
 “Go to blazes,” says Bill; and then, seeing that the last chance ’ad gone, we went below, and ’e chucked the bundle in ’is bunk. There was only one chap down there, and arter spending best part o’ ten minutes doing ’is hair ’e nodded to us and went off.
 
 ===Chinese===
-「我不喜欢你式的惊喜，比尔，所以也不骗你，」男孩说，「你们打算在哪儿拆开它？」
+「我不喜欢你那种惊喜，比尔，所以也不瞒你，」男孩说，「你们打算在哪儿拆开它？」
 
 「我本想在我的铺位里拆，」比尔说，「要是带着它穿过码头，警察没准要查的。走吧，吉米，老伙计。」
 
@@ -1998,7 +1998,7 @@ There was just sufficient meaning in the latter part of the remark for his cousi
 
 「我一直闹不懂这事，」威尔弗雷德·卡尔打着哈欠接着说，「根本不合我的路数。我自己的花销都凑不齐，更别说两个人的了。兴许我要是阔得像你，或者像克罗伊斯王，看法就不同了。」
 
-这话后半截的分量恰到好处，他的表哥听了，也就没接茬。
+这话后半截的分量恰到好处，他的表哥听了，也就没接茬。他继续望着窗外，慢慢抽着烟。
 
 「既然阔不过克罗伊斯——也阔不过你，」卡尔垂下眼皮觑着他，重新开了腔，「我就自己划着独木舟，顺时光的溪流往下漂；漂到谁家门口，把船往朋友的门柱上一拴，进屋吃他们的饭去。」
 
@@ -2176,8 +2176,6 @@ The air was fresh and sweet from the park, heavy with the scent of new-mown gras
 
 园林里吹进来的空气又新鲜又甜美，饱含新割的草香。此刻这香气里又掺进一缕雪茄味。他朝外一瞥，见他表弟正缓缓踱过。他起身朝门口走去，随即又像是改了主意，折回窗前，望着那身影慢慢远去，走进月光深处。然后他再度起身。此后很久，屋里空无一人。
 
----
-
 ===Original===
 It was empty when Mrs. Benson came in some time later to say goodnight to her son on her way to bed. She walked slowly round the table, and pausing at the window gazed from it in idle thought, until she saw the figure of her son advancing with rapid strides toward the house. He looked up at the window.
 
@@ -2245,7 +2243,7 @@ Two people walking slowly round the park in the fragrant stillness of a summer e
 
 「我只知道你顶爱坐在井沿上，」男人慢吞吞地说，「我劝你别坐了。哪天你往后一仰过了头，可就掉进去了。」
 
-「还能顺便结识一下真理呢——不是说，真理就沉在井底么。」奥莉芙轻快地说，「走吧。」
+「还能顺便结识一下真理呢。」奥莉芙轻快地说，「走吧。」
 
 ===Original===
 She ran from him and was lost in the shadow of the pines, the bracken crackling beneath her feet as she ran. Her companion followed slowly, and emerging from the gloom saw her poised daintily on the edge of the well with her feet hidden in the rank grass and nettles which surrounded it. She motioned her companion to take a seat by her side, and smiled softly as she felt a strong arm passed about her waist.
@@ -2313,7 +2311,7 @@ She caught her breath and tried to laugh.
 ===Chinese===
 「你并不了解他，」对方的话锋尖利起来，「敲诈的勾当他干得出；为了自己占便宜，毁掉朋友的一生，他也干得出。一个二流子，一条恶狗，一个骗子！」
 
-姑娘仰头看他，神情郑重，又带着怯意，一言不发地挽住他的胳膊。两人默默坐着，暮色渐渐深成夜，月光筛过枝叶，在他们四周织起一片银网。
+姑娘仰头看他，神情郑重，又带着怯意，一言不发地挽住他的胳膊。两人默默坐着，暮色渐渐深成夜，月光筛过枝叶，在他们四周织起一片银网。她的头靠在他肩上，直到突然尖叫一声，猛地站起身来。
 
 「那是什么？」她喘不上气似的喊。
 
@@ -2365,7 +2363,7 @@ He obeyed slowly and took a seat by her side, drawing so hard at his cigar that 
 
 「过来坐下呀，先生，」奥莉芙用她白白的小手拍拍井沿的砖，喊道，「人家还当你嫌弃你的伴儿呢。」
 
-他慢慢依了她，在她身边坐下，雪茄抽得那么凶，每吸一口，火光都在他脸上亮一下。
+他慢慢依了她，在她身边坐下，雪茄抽得那么凶，每吸一口，火光都在他脸上亮一下。他把一条硬如钢铁的胳膊绕到她身后，手按在她那一侧的砖沿上。
 
 她稍稍动了动，他怜爱地问：「冷不冷？」「还行。」她打了个寒战，「这个时节本不该冷的，可井里往上冒一股又冷又潮的气。」
 
@@ -2676,7 +2674,7 @@ Fully a minute passed, and the men began to exchange uneasy glances. Then a sudd
 
 足足过了一分钟，两人开始不安地互相递眼色。忽然，绳子猛地重重一拽，跟着又是几下轻些的，差点把绳子从他们手里扯脱。
 
-「拉！」乔治大喊，一只脚蹬住井沿，没命地往上拽，「拉！拉！他卡住了！上不来！**拉——呀——**！」
+「拉！」乔治大喊，一只脚蹬住井沿，没命地往上拽，「拉！拉！他卡住了！上不来！**使——劲——拉**！」
 
 ===Original===
 In response to their terrific exertions the rope came slowly in, inch by inch, until at length a violent splashing was heard, and at the same moment a scream of unutterable horror came echoing up the shaft.
@@ -2808,7 +2806,7 @@ The ex-policeman got up from the table, and taking a seat on the settle opposite
 ===Chinese===
 「艾玛怎么说？」博德菲什先生问。
 
-「艾玛说了一大堆，」内杰特太太气冲冲地答，「听她那套话的口气，你还当她是一家主母、我倒是女仆呢。我当场就辞了她一个月，她径直上楼，坐在她的箱子上哭。」
+「艾玛说了一大堆，」内杰特太太气冲冲地答，「听她那套话的口气，你还当她是一家主母、我倒是女仆呢。我当场就给了她一个月的解雇通知，她径直上楼，坐在她的箱子上哭。」
 
 「坐在她的箱子上？」退役警官一字一顿地重复，「哦！」
 
@@ -2836,7 +2834,7 @@ The ex-policeman got up from the table, and taking a seat on the settle opposite
 
 「我把她的箱子搜了个底朝天，」他外甥女说，「可胸针不在；我下了楼，一个人痛痛快快哭了一场。」
 
-「这药对你最对症。」内杰特先生深有感触地说。
+「这样哭对你最合适。」内杰特先生深有感触地说。
 
 ===Original===
 Mrs. Negget’s uncle instinctively motioned his niece to silence, and holding his chin in his hand, scowled frightfully in the intensity of thought.
@@ -3082,7 +3080,7 @@ Mr. Negget made no reply, but in a cowardly fashion jerked his thumb toward his 
 
 她舅舅往椅背上一靠，脸上还困惑地皱着；忽然皱纹全没了，被一脸大红赶得无影无踪，他勃然大怒地站起身，像塔一样罩住那个做媒的内杰特先生。「你怎么敢？」他喘着气说。
 
-内杰特先生没答话，只是怂怂地朝自己太太那边竖了竖大拇指。
+内杰特先生没答话，只是怂怂地朝自己太太那边戳了戳大拇指。
 
 「哦！乔治！你怎么能这么说？」后者说。
 
@@ -3296,7 +3294,7 @@ Mr. Bodfish, incapable of speech, glared at him ferociously.
 “Why, you silly man,” said Mrs. Clowes, gleefully, as she paused at the door, “that don’t want any explanation. Now, Mr. Bodfish, we’re giving you your chance. Mind you make the most of it, and don’t be too shy.”
 
 ===Chinese===
-「博——菲什先生！」他终于慢吞吞地说。
+「博——德菲什先生！」他终于慢吞吞地说。
 
 博德菲什先生说不出话，恶狠狠地瞪着他。
 
@@ -3406,11 +3404,11 @@ He rose from his chair again. This time Fletcher took his pipe from his mouth an
 
 「她要出去一整夜，」他慢慢地说，「简也去；她们结伴去了什么地方，明早八点半回来。」
 
-「这么说，你还要让我在老地方再吃一顿早饭，」伯利说，「八点半，八点——」
+「这么说，你还要让我在老地方再吃一顿早饭，」伯利说，「八点半，八点半——」
 
 他又从椅子里站起来。这一回弗莱彻从嘴里拿下烟斗，紧紧盯着他。伯利弯下腰，捡起那些钞票，放进了口袋。
 
-「既然要把我扫地出门，总不能单把你留在这儿享福。」他嗓音发滞地说。
+「既然要把我扫地出门，我也绝不把你留在这儿。」他嗓音发滞地说。
 
 ===Original===
 He crossed over and shut the door; as he turned back Fletcher rose from his chair and stood confronting him. Burleigh put his hand to the wall, and drawing a small Japanese sword from its sheath of carved ivory, stepped slowly toward him.
@@ -3502,7 +3500,7 @@ Or suppose he went to the sea? Who would look for him in flannels, bathing and b
 ===Chinese===
 先跑出八个钟头；揣上二百多镑。起初他要在什么人烟稠密的街区租间房，让脸上的毛发长起来。等缉捕的风声过了，他就出国，重新开始生活。他要夜里出门，给自己寄信，或者更好——寄明信片，好让房东太太看。快活的朋友寄来的明信片，姐姐寄来的，哥哥寄来的。白天他待在家里写东西——一个自称记者的人，正该如此。
 
-再不然，去海边怎么样？谁会到一个穿法兰绒、跟寻常快活人儿一起游泳划船的人堆里找他？他坐着盘算。一条路是生，一条路是死。选哪条？
+再不然，去海边怎么样？他穿一身法兰绒衣裳，跟寻常快活人儿一起游泳划船，谁会往他身上找？他坐着盘算。一条路是生，一条路是死。选哪条？
 
 ===Original===
 His face burned as he thought of the responsibility of the choice. So many people went to the sea at that time of year that he would surely pass unnoticed. But at the sea one might meet acquaintances. He got up and nervously paced the room again. It was not so simple, now that it meant so much, as he had thought.
@@ -3586,7 +3584,7 @@ He stumbled into the room, followed by the constable, and two shafts of light fr
 Burleigh, standing in the doorway, looked on coldly, reserving himself for the scene which was to follow. Except for the stumbling of the men and the sharp catch of the prisoner’s breath, there was no noise. A helmet fell off and bounced and rolled along the floor. The men fell; there was a sobbing snarl and a sharp click. A tall figure rose from the floor; the other, on his knees, still held the man down. The standing figure felt in his pocket, and, striking a match, lit the gas.
 
 ===Chinese===
-他踉跄着冲进屋里，巡警跟着，两人腰间手电的两道光柱在屋里乱晃。躲在门后的一个人夺路想冲，下一瞬间，三条汉子扭作了一团。
+他踉跄着冲进屋里，巡警跟着，两人腰间提灯的两道光柱在屋里乱晃。躲在门后的一个人夺路想冲，下一瞬间，三条汉子扭作了一团。
 
 伯利站在门口，冷冷地看着，留着精神应付接下来的场面。除了人们的踉跄和囚徒急促的抽气，没有任何声音。一顶头盔掉了下来，蹦着滚过地板。人们倒下了；一声呜咽般的嘶吼，一下干脆的咔嗒。一条高大的身影从地板上站起来；另一条跪着，仍把那人按在地上。站着的那位往口袋里一摸，划了根火柴，点着了煤气灯。
 
@@ -3650,7 +3648,7 @@ He pushed him into a chair, and crossing the room, poured out a glass of whiskey
 “You damned villain!”
 
 ===Chinese===
-警长顺着那双吓黑了的眼睛的方向，在桌边俯下身去。然后他短促地惊呼一声，把桌布拽开了。伯利一声恐怖的锐叫，踉跄着退到墙边。
+警长顺着那双满是惊恐的黑眼睛望去的方向，在桌边俯下身去。然后他短促地惊呼一声，把桌布拽开了。伯利一声恐怖的锐叫，踉跄着退到墙边。
 
 「没事了，先生，」警长扶住他说，「没事了。把头转开去。」
 
@@ -4224,7 +4222,7 @@ Affairs at the Golden Key grew steadily worse and worse. Gunn dominated the plac
 ===Chinese===
 他几乎是恳求地望着对方，声音发颤。冈恩挺直身子，带着得意的冷笑望了他一眼，一言不发地出了房。
 
-「金钥匙」的日子每况愈下。冈恩主宰了这地方，他那恶浊的为人像一团阴影罩在店上。向客栈老板申诉全属徒劳；他的健康垮得飞快，只阴沉地推说不管。冈恩任用了他自己挑的仆人——厚颜的女仆和满嘴脏话的男仆。老主顾们不再登「金钥匙」的门，客房空着。女仆们简直不屑接琼的吩咐，男仆们跟她说话也没大没小。就在这一片乌烟瘴气之中，早已抱怨过一两回头晕的客栈老板，中风发作了。
+「金钥匙」的日子每况愈下。冈恩主宰了这地方，他那恶浊的为人像一团阴影罩在店上。向客栈老板申诉全属徒劳；他的健康垮得飞快，只阴沉地推说不管。冈恩任用了他自己挑的仆人——厚颜的女仆和满嘴脏话的男仆。老主顾们不再登「金钥匙」的门，客房空着。女仆们简直不屑接琼的吩咐，男仆们跟她说话也没大没小。就在这一片乌烟瘴气之中，早已抱怨过一两回头晕的客栈老板，骤然惊厥发作了。
 
 ===Original===
 Joan, flying to him for protection against the brutal advances of Gunn, found him lying in a heap behind the door of his small office, and in her fear called loudly for assistance. A little knot of servants collected, and stood regarding him stupidly. One made a brutal jest. Gunn, pressing through the throng, turned the senseless body over with his foot, and cursing vilely, ordered them to carry it upstairs.
@@ -4260,7 +4258,7 @@ Gunn himself was in a dilemma. With Mullet dead, his power was at an end and his
 ===Chinese===
 琼又悲又怕，脸色苍白，仍尽心尽力地侍奉他。继父的膂力在镇上素来有口皆碑，多少性急的市民都领教过他胳膊的厉害。家里越来越没王法，令她惶恐；冈恩那下作的殷勤比从前更纠缠不休。她在病房里用饭，时间就在病房和她自己房里两头分。
 
-冈恩自己也进退两难。马利特一死，他的权势到头，发财的美梦也就散了。他决计立刻把窝铺好，便去找外科医生摸底。医生的话少得瘆人；那看护倒是兴冲冲的一副扒坟鬼相。
+冈恩自己也进退两难。马利特一死，他的权势到头，发财的美梦也就散了。他决计立刻中饱私囊，便去找外科医生摸底。医生的话少得瘆人；那看护倒是兴冲冲的一副扒坟鬼相。
 
 「我给他四天，」她平平静静地说，「宝贵的四天；不过他随时都可能滑掉，也说不定。」
 
@@ -4478,7 +4476,7 @@ The painter admitted his ignorance, and, finding that the allusion had no refere
 ===Chinese===
 「谁也不会再把您这招牌认成别的，只当它是一棵花椰菜，」老人说，「瞧着都好吃。」
 
-漆匠微微一笑，把大酒杯往桌子对面一推。他是个心软的人，有一回——给「威尔弗里德·劳森爵士」酒馆画招牌的时候——自己也尝过缺啤酒喝的滋味（那位爵士是出名的禁酒派政客，偏有酒馆拿他的名字做招牌）。他开始高谈艺术，把花椰菜这个题材说得颇为不堪；又摇着头，说起一头带斑点的母牛或一头蓝狮子可能具有的种种妙处。
+漆匠微微一笑，把大酒杯往桌子对面一推。他是个心软的人，有一回——给「威尔弗里德·劳森爵士」酒馆画招牌的时候——自己也尝过缺啤酒喝的滋味。他开始高谈艺术，把花椰菜这个题材说得颇为不堪；又摇着头，说起一头带斑点的母牛或一头蓝狮子可能具有的种种妙处。
 
 「说到狮子，」老古董若有所思地说，「我估摸着，你从来没听说过克莱伯里的老虎吧？我料想，那是你上这些地方来以前的事了。」
 
@@ -4576,7 +4574,7 @@ The painter admitted his ignorance, and, finding that the allusion had no refere
 
 「『看见？』流浪汉打了个哆嗦说，『老天爷！』
 
-「他比划着还要白兰地，「亨纳利」·沃克——当时正代行店主的差事——没等人开口就递给了他（原文自此拼作 Henery，是乡人嘴里念走样的 Henry）。
+「他比划着还要白兰地，亨纳利（Henery）·沃克——当时正代行店主的差事——没等人开口就递给了他。
 
 「『它追了我一英里多地，』流浪汉说，『我的心都要碎了。』
 
@@ -4624,7 +4622,7 @@ The painter admitted his ignorance, and, finding that the allusion had no refere
 “The way Frederick Scott went on about it you’d ’ardly believe. He said that Govinment ’ud ’ave to make it up to ’im, and instead o’ going to work ’e put the two little chicks and the feathers into a pudding basin and walked to Cudford, four miles off, where they ’ad a policeman.
 
 ===Chinese===
-「谁也不乐意上工，可工不能不上；吉尔农夫说，老虎白天都睡觉，只在天擦黑时出来，我们听了稍觉宽心。那天晚上，谁也不敢上「花椰菜」来，就怕摸黑回家；可那一夜平安无事，我们便开始指望老虎已经走远了。
+「谁也不乐意上工，可工不能不上；吉尔农夫说，老虎白天都睡觉，只在天擦黑时出来，我们听了稍觉宽心。那天晚上，谁也不敢上『花椰菜』来，就怕摸黑回家；可那一夜平安无事，我们便开始指望老虎已经走远了。
 
 「鲍勃·普雷蒂把整件事当笑话，说他才不信有什么老虎；可谁也不理会他的话——鲍勃·普雷蒂，正如我常跟人说的，是克莱伯里的害群之马：一半因为偷猎，一半因为——更糟的是——他那满肚子的诡计。
 
@@ -4644,7 +4642,7 @@ The painter admitted his ignorance, and, finding that the allusion had no refere
 “ ‘Look ’ere,’ ses Policeman White, ‘if you don’t take yourself and that pudding basin off pretty quick, you’ll come along o’ me, d’ye see? You’ve been drinking and you’re in a excited state.’
 
 ===Chinese===
-「他看见那位警察——名字叫威廉·怀特——正站在「狐狸与猎犬」酒馆的后门口，朝店家的鸡撒一把玉米；怀特先生开口头一句就是：『这不归我管。』他说。
+「他看见那位警察——名字叫威廉·怀特——正站在『狐狸与猎犬』酒馆的后门口，朝店家的鸡撒一把玉米；怀特先生开口头一句就是：『这不归我管。』他说。
 
 「『可您歇班的时候总可以管管，怀特先生，』弗雷德里克·斯科特说。『老虎十有八九还会回我鸡舍来吃剩下那几只，它要是探头进来，看见您正守在那儿等它，保管大吃一惊。』
 
@@ -4664,7 +4662,7 @@ The painter admitted his ignorance, and, finding that the allusion had no refere
 ===Chinese===
 「他推了弗雷德里克·斯科特一把，跟着他沿路走；弗雷德里克每停下来问他在干什么，他就再推他一把，权当回答。
 
-「弗雷德里克·斯科特当晚把这一切讲给我们听；我们里头胆子最大的几个上了「花椰菜」，商量对策——不过我们留神赶在天光还亮堂的时候就回了家。当夜，彼得·格宾斯的两头猪没了。那是我这辈子见过的最有出息的两头猪，彼得·格宾斯毫无办法，只能坐在床上发着抖，听老虎把猪往远处拖时那阵嚎叫。第二天早上，克莱伯里差不多全村人都围在那猪圈边上，看那豁开的栅栏。有人找老虎的脚印，可天旱，一个也没找见。谁也不知道下一个轮到谁；在场的最有头脑的人——萨姆·琼斯——径直回了家，赶在上工前把自家的猪先宰了。
+「弗雷德里克·斯科特当晚把这一切讲给我们听；我们里头胆子最大的几个上了『花椰菜』，商量对策——不过我们留神赶在天光还亮堂的时候就回了家。当夜，彼得·格宾斯的两头猪没了。那是我这辈子见过的最有出息的两头猪，彼得·格宾斯毫无办法，只能坐在床上发着抖，听老虎把猪往远处拖时那阵嚎叫。第二天早上，克莱伯里差不多全村人都围在那猪圈边上，看那豁开的栅栏。有人找老虎的脚印，可天旱，一个也没找见。谁也不知道下一个轮到谁；在场的最有头脑的人——萨姆·琼斯——径直回了家，赶在上工前把自家的猪先宰了。
 
 「谁也不知道该怎么办；霍尔农夫说这是当兵的差事，赶车去威克姆跟警察这么说了，可毫无下文。当天夜里十一点五十，比尔·钱伯斯的猪没了。那是克莱伯里养出过的最大的猪之一，可老虎把它弄走，轻松得不能再轻松。比尔听见猪叫，还有胆子往窗外瞧了一眼，可那阵咆哮声实在怕人，他吓得连手指脚趾都不敢动一动。
 
@@ -4748,7 +4746,7 @@ The painter admitted his ignorance, and, finding that the allusion had no refere
 
 「牧师说得倒轻巧，可就在他回来的当天夜里，亨纳利·沃克的猪没了，同一时候，乔治·凯特尔丢了五六只鸭子。
 
-「乔治是个闷人，可火一上来就什么都豁得出去。来克莱伯里之前他当过民兵团；那天晚上在「花椰菜」，他扛着一杆枪露了面，发了一通演说，问谁有种跟他去猎老虎。还在为猪伤心的比尔·钱伯斯头一个应了，接着又有人站出来，末了凑了整整十七个。有的扛镰刀，有的扛干草叉，还有一两个带枪的；乔治·凯特尔把他们排成四人一排，齐步开拔——那是我这辈子见过的最壮观的景象之一。
+「乔治是个闷人，可火一上来就什么都豁得出去。来克莱伯里之前他当过民兵团；那天晚上在『花椰菜』，他扛着一杆枪露了面，发了一通演说，问谁有种跟他去猎老虎。还在为猪伤心的比尔·钱伯斯头一个应了，接着又有人站出来，末了凑了整整十七个。有的扛镰刀，有的扛干草叉，还有一两个带枪的；乔治·凯特尔把他们排成四人一排，齐步开拔——那是我这辈子见过的最壮观的景象之一。
 
 ===Original===
 “They went straight up the road, then across Farmer Gill’s fields to get to Plashett’s wood, where they thought the tiger ’ud most likely be, and the nearer they got to the wood the slower they walked. The sun ’ad just gone down and the wood looked very quiet and dark, but John Biggs, the blacksmith, and George Kettle walked in first and the others follered, keeping so close together that Sam Jones ’ad a few words over his shoulder with Bill Chambers about the way ’e was carrying ’is pitchfork.
@@ -4760,7 +4758,7 @@ The painter admitted his ignorance, and, finding that the allusion had no refere
 ===Chinese===
 「他们顺着大路直走，然后穿过吉尔农夫的田地，往普拉舍特树林去——他们估摸老虎多半在那儿；离树林越近，他们的脚步越慢。太阳刚落下去，树林显得又安静又黑，可是铁匠约翰·比格斯和乔治·凯特尔领头走了进去，其余的跟着，彼此贴得那么紧，萨姆·琼斯不得不扭过头去，数落比尔·钱伯斯干草叉的扛法。
 
-「时不时有人冒出一句『*那是什么！*』，大家便一齐站住，挤作一堆，以为时辰到了；可是没有，于是他们又哆哆嗦嗦往前走，直到把树林兜了一整圈，除了一两只兔子什么也没见着。约翰·比格斯和乔治·凯特尔本想守到天黑，其余的人死活不肯，怕吓着自家老婆；天刚擦黑，他们便踏着步子，一队人开回了「花椰菜」。
+「时不时有人冒出一句『*那是什么！*』，大家便一齐站住，挤作一堆，以为时辰到了；可是没有，于是他们又哆哆嗦嗦往前走，直到把树林兜了一整圈，除了一两只兔子什么也没见着。约翰·比格斯和乔治·凯特尔本想守到天黑，其余的人死活不肯，怕吓着自家老婆；天刚擦黑，他们便踏着步子，一队人开回了『花椰菜』。
 
 「史密斯请每人喝了半品脱；他们全站在外头这儿，为自己干下的事稍稍得意了一阵——正在这时，我们看见老帕斯利拄着两根拐杖，以他所能的最快速度赶来了。
 
@@ -5044,11 +5042,11 @@ It became exciting. The Major was handicapped by his upright bearing and short m
 The man’s manner was suspicious, not to say offensive, and the other had much ado to speak him fair.
 
 ===Chinese===
-比赛渐渐白热化。少校吃了亏——他腰板笔挺，又是军人的碎步子；对方呢，一个简简单单的城里人，身子前倾，抡开双臂，一步跨出老远。到了一条小巷口，他们身后又缀上三个小男孩，一路小跑地跟着，嘴里的评语明白表示：他们自认为是一场竞走的特许观众。少校再也忍不住了，朝最前头那个男孩抡了一手杖，温声喊了暂停。
+比赛渐渐白热化。少校吃了亏——他腰板笔挺，又是军人的碎步子；对方呢，一个简简单单的城里人，身子前倾，抡开双臂，一步跨出老远。到了一条小巷口，他们身后又缀上三个小男孩，一路小跑地跟着，嘴里的评语明白表示：他们自认为是一场赛跑的特许观众。少校再也忍不住了，朝最前头那个男孩抡了一手杖，温声喊了暂停。
 
 「怎么样。」哈利布特停下来说。
 
-这人的态度形迹可疑，说得重些简直无礼，少校费了好大的劲才和他颜悦色起来。
+这人的态度形迹可疑，说得重些简直无礼，少校费了好大的劲才对他和颜悦色起来。
 
 ===Original===
 “This is ridiculous,” he said, trying to smile. “We can’t walk in and propose in a duet. One of us must go today and the other tomorrow.”
@@ -5704,7 +5702,7 @@ The doctor gripped the edge of his friend’s bunk and tried to think; then, a f
 He leaned there for some time without moving, a light breeze cooling his fevered brow, and a small schooner some little distance from them playing seesaw, as he closed his eyes to the heaving blue sea. Land was conspicuous by its absence, and with a groan he turned and looked about him—at the white scrubbed deck, the snowy canvas towering aloft on lazily creaking spars, and the steersman leaning against the wheel regarding the officer who stood near by.
 
 ===Chinese===
-他在那儿伏了好一阵子，一动不动。一阵微风给他发烧的额头降温，不远处一艘小纵帆船荡着跷跷板，他闭起眼睛，不去看那起伏的蓝色大海。陆地则明显地缺席了；他呻吟一声，回身四下打量——刷得雪白的甲板，高高耸立在慵懒作响的桅桁上的雪白帆布，还有斜倚着舵轮、打量近旁那位驾驶员的舵工。
+他在那儿伏了好一阵子，一动不动。一阵微风给他发烧的额头降温，不远处一艘小斯库纳帆船荡着跷跷板，他闭起眼睛，不去看那起伏的蓝色大海。陆地则明显地缺席了；他呻吟一声，回身四下打量——刷得雪白的甲板，高高耸立在慵懒作响的桅桁上的雪白帆布，还有斜倚着舵轮、打量近旁那位驾驶员的舵工。
 
 ===Original===
 Dr. Carson, feeling a little better, walked sternly aft, the officer turning round and glancing in surprise at his rags as he approached.
@@ -5854,7 +5852,7 @@ Mr. Thomson shook his arm off, and clinging to the mainmast, leaned his cheek ag
 He walked back to the cabin; and the new cook was slowly pushed toward the galley by the second officer, the new A.B., under the same gentle guidance, being conducted back to the forecastle.
 
 ===Chinese===
-「你要为此付出代价的，」卡森火冒三丈，「我们是专业人士，不吃驳船夫这一套辱骂。」
+「你要为此付出代价的，」卡森火冒三丈，「我们是专业人士，不吃驳船佬这一套辱骂。」
 
 「让他说，」汤姆森先生说着，慌忙把朋友从暴怒的船老大跟前拉开，「让他说去。」
 
@@ -6084,7 +6082,7 @@ The skipper pointed to his trousers, and Mr. Mackenzie, his national spirit risi
 
 「我什么也不说，」医生说，「您刚才说钱在哪儿来着？」
 
-船老大指了指自己的裤子；麦肯齐先生的苏格兰血性腾起一股怒火，掏出讲好的数目，递给了医师。
+船老大指了指自己的裤子；麦肯齐先生的民族自尊心腾起一股怒火，掏出讲好的数目，递给了医师。
 
 「我有危险吗？」船老大说。
 
@@ -6182,7 +6180,7 @@ He followed the speechless second officer below, and found the boy’s descripti
 
 「你的块头不够，小个子。」医生仍然微笑着说，「好吧好吧，头前带路，看看咱们能做点什么。」
 
-他跟着一言不发的二副下了舱，发现小工对大副病况的描述，正如月光之于日光、清水之于美酒——实情远比说的吓人。连二副都被那景象吓住了，壮着胆子提了句抗议。
+他跟着一言不发的二副下了舱，发现小工对大副病况的描述，与眼前景象相比，正如月光之于日光、清水之于美酒。连二副都被那景象吓住了，壮着胆子提了句抗议。
 
 「马上给我点药！」麦肯齐先生尖叫。
 
@@ -6280,7 +6278,7 @@ In this state of weakness, and with the fear of impending dissolution before his
 They mended slowly as they approached Hong Kong, though a fit of temper on Mr. Mackenzie’s part, during which he threw out ominous hints about having his money back, led to a regrettable relapse in his case. He was still in bed when they came to anchor in the harbour; but the skipper and his second officer were able to go above and exchange congratulations from adjoining deckchairs.
 
 ===Chinese===
-就在这种虚弱状态里，眼瞅着死期将至的船老大，派人去请哈里·汤姆森先生；把律师和鲨鱼比较了一番、并着重指出后者的某些可取之处以后，他付了一几尼，立了遗嘱。大副照着他的样子也立了一份，只是诊金的数目打了折扣；至于罗杰斯先生，医生替朋友试探了他一下，他摇了摇头，感谢老天爷自己没有什么可遗留的。他说，他的钱都享受过了。
+就在这种虚弱状态里，眼瞅着死期将至的船老大，派人去请哈里·汤姆森先生；把律师和鲨鱼比较了一番、并着重指出后者的某些可取之处以后，他付了一几尼，立了遗嘱。大副照着他的样子也立了一份，只是酬金的数目打了折扣；至于罗杰斯先生，医生替朋友试探了他一下，他摇了摇头，感谢老天爷自己没有什么可遗留的。他说，他的钱都享受过了。
 
 船到香港之前，他们慢慢将养了过来；只是麦肯齐先生发过一回脾气，含沙射影地要把钱讨回去，结果他的病令人遗憾地复发了一场。船在港里抛锚时，他还躺在床上；船老大和二副倒能上了甲板，在并排的两把甲板躺椅上互相道贺。
 
@@ -6440,7 +6438,7 @@ Mrs. Tidger read it through hastily, and then snatching the baby from her lap, h
 
 「波莉，你不觉得这是个骗局吧？」她问道。
 
-「骗局？」她姐姐说，「当然不是。律师不开玩笑，他们的工夫金贵着呢。没错，你是女继承人了，安，我替你高兴。哪怕是我自个儿得了这笔钱，也不能比这更高兴。」
+「骗局？」她妹妹说，「当然不是。律师不开玩笑，他们的工夫金贵着呢。没错，你是女继承人了，安，我替你高兴。哪怕是我自个儿得了这笔钱，也不能比这更高兴。」
 
 ===Original===
 She kissed her again, and going to pat her back once more, discovered that she had sunk down sufficiently low in her chair to obtain the protection of its back.
@@ -6538,7 +6536,7 @@ Mr. Tidger gazed at her open-mouthed, and taking advantage of that fact, blew ou
 
 蒂杰尔太太咬着嘴唇，轻蔑地朝他直摇头。「说得再明白不过了，蒂杰尔，我能说得多白就多白，」她板着脸说，「——他们打的是安和她那点钱的主意。」
 
-蒂杰尔先生目瞪口呆地望着她，并趁着嘴还张着这一有利态势，一口气吹灭了蜡烛，好遮掩自己的狼狈。「什么！」他茫茫然地说，「在她这把年纪？」
+蒂杰尔先生目瞪口呆地望着她，并趁着嘴还张着这一有利态势，吹灭了蜡烛，好遮掩自己的狼狈。「什么！」他茫茫然地说，「在她这把年纪？」
 
 ===Original===
 “Watch ’em to-morrer,” said his wife.
@@ -6802,7 +6800,7 @@ Mr. Miller looked doubtful; then he put his great fingers to his lips by way of 
 “That’s easy enough,” said the dealer, and repeated the offense.
 
 ===Chinese===
-「有人天生就会下跳棋，」普伦太太谦虚地说，「跟弹个手指头一样容易。」
+「有人天生就会下跳棋，」普伦太太谦虚地说，「跟亲一下手指头一样容易。」
 
 米勒先生面露疑惑；随即把他的粗手指放到唇边试验了一番，再让它们确凿无疑地朝那位寡妇的方向落下去。普伦太太低下头，几乎红了脸。木匠夫妇悲愤交加地对视一眼。
 
@@ -7304,4 +7302,4 @@ The talk in the coffee-room had been of ghosts and apparitions, and nearly every
 
 「在这之前我们已干过好几轮，可老人起身举杯时那副气度，自有一种撼人的庄严。他高大的身影仿佛又高大了三分；他自豪地望着自己面容毁损的儿子，声音铮铮作响。
 
-「『祝孩子们健康——我儿子救下的那些孩子！』他说罢，仰脖一饮而尽。
+「『祝孩子们健康——我儿子救下的那些孩子！』他说罢，仰脖一饮而尽。」

@@ -74,7 +74,7 @@ Cresswell went out on the high-pillared porch until the trap appeared.
 哈里·克雷斯韦尔独自留下，摇铃叫管家。
 「还在想着走，是吗，山姆？」仆人来了，克雷斯韦尔漫不经心地问。他是个年轻的浅棕色皮肤的小伙子，态度卑躬屈膝。
 「哎呀，是，先生——要是您能放我走的话。」
-「放你走，你这个黑混球！你横竖是要走的。哼，你将来会后悔的；北方可不是黑人待的地方。听好，我一点钟要两个人的午饭。」接下来的吩咐十分明确，事无巨细，倒叫山姆纳闷起来。「把我的轻便马车备好。」他最后吩咐道。
+「放你走，你这个黑混球！你横竖是要走的。哼，你将来会后悔的；北方可不是黑鬼待的地方。听好，我一点钟要两个人的午饭。」接下来的吩咐十分明确，事无巨细，倒叫山姆纳闷起来。「把我的轻便马车备好。」他最后吩咐道。
 克雷斯韦尔走到高柱门廊上，等着马车出来。
 「哦，哈里！我想坐马车去——带上我？」妹妹撒娇。
 「对不住，妹妹，我走的是另一条路。」
@@ -132,7 +132,7 @@ Miss Taylor was perplexed, but eager. “You must correspond with my brother, Mr
 「那种植园主为何不采取点行动呢？」
 「跟黑人能有什么办法？」他的语气苦涩。「去冬我们在『农民同盟』里试着联合起来对付工厂老板。我父亲是主席。这场消遣花了他五万块。」
 泰勒小姐困惑，却很热切。「您一定要跟我哥哥通信，克雷斯韦尔先生，」她郑重地说，「我肯定他——」话还没说完，一个监工骑马过来。他突兀地开口说起话来，飞快地侧眼瞟了玛丽一下，那目光里她或许捕捉到了一丝惊讶的好奇。
-「底下那块地的老黑奴吉姆·赛克斯（Jim Sykes），先生，今早又没露面。」
+「底下那块地的老黑鬼吉姆·赛克斯（Jim Sykes），先生，今早又没露面。」
 
 ===Original===
 Cresswell nodded. “I’ll drive by and see,” he said carelessly.
@@ -181,7 +181,7 @@ But Mr. Cresswell came out just then, and with him a big, fat, and greasy black
 「你住哪儿，巴迪？」
 「我跟奶奶住，在上头那块地。」
 「好，我去找雷切尔大婶，请她送你上学。」
-「没用的——她问过了，克雷斯韦尔先生说，他不能再让他家的黑奴——」
+「没用的——她问过了，克雷斯韦尔先生说，他不能再让他家的黑鬼——」
 可克雷斯韦尔先生这会儿出来了，跟他一起的是一个又大又肥、油光水滑的黑人，小眼睛，软款款的哄人嗓音。他侧着身、稍稍落后地跟着克雷斯韦尔，手里拿着帽子，歪着头，恭恭敬敬地说着话。克雷斯韦尔大步随意地走着，以和善的宽容之态答着他。
 
 ===Original===
@@ -308,7 +308,7 @@ Colonel Cresswell started; this man evidently had inside information. Did he kno
 “Don’t be alarmed. I’m safe,” Taylor assured him. “Now, then, if we can get the banks, wholesale merchants, and biggest planters into line we can control the cotton crop.”
 
 ===Chinese===
-「再者，」约翰·泰勒接着说，「南方有一百万个棉花农场，一半由黑人经营，一半由白人经营。只要黑人还被剥夺选举权，就把他们先撇开不论。那五十万个白人农场，由五千名批发商和三千名大地主拥有或控制——克雷斯韦尔上校，您那五万亩地，使他们当中最大的之一。十家银行控制着这八千人——其中一家便是蒙哥马利的杰斐逊国民银行（Jefferson National），您是它的隐名董事。」
+「再者，」约翰·泰勒接着说，「南方有一百万个棉花农场，一半由黑人经营，一半由白人经营。只要黑人还被剥夺选举权，就把他们先撇开不论。那五十万个白人农场，由五千名批发商和三千名大地主拥有或控制——克雷斯韦尔上校，您那五万英亩地，在他们当中也是数一数二的。十家银行控制着这八千人——其中一家便是蒙哥马利的杰斐逊国民银行（Jefferson National），您是它的隐名董事。」
 克雷斯韦尔上校一惊；此人显然有内线消息。那笔抵押他知道吗？
 「别慌。我靠得住。」泰勒向他保证。「那么，只要我们能让银行、批发商和最大的种植园主站到一条线上，我们就能控制棉花产量。」
 
@@ -372,7 +372,7 @@ The next afternoon John Taylor was sitting beside Helen Cresswell on the porch w
 「不成啊——得赶下一班火车回去。」
 「可这事我们还得再谈。」上校坚持。「况且，还有令妹呢。」
 「哎哟！我把玛丽忘得一干二净。」约翰·泰勒有一搭没一搭地扯了几句，便随主人上楼去了。
-第二天下午，约翰·泰勒坐在能俯瞰露台的那道门廊上，挨着海伦·克雷斯韦尔，总的说来，他这几年来想到棉花的时候都没有今天这么少。当然，他嘴上是在谈棉花；可那只是机械地、出于长久习惯地谈着，他心里真正想的是：海伦·克雷斯韦尔这姑娘，多么迷人啊。她迷住了他。对他妹妹，泰勒怀有一种近乎轻蔑的优越感。女人竟想弄懂、竟想就男人们了然于胸的事情来争论！他欣赏那位张扬漂亮的伊斯特利小姐，可她叫他害怕，叫他恼怒得笨手笨脚。眼前这个姑娘却不同，她只是懒洋洋地歪着，带着觉得有趣儿的笑听着，要不就问些最孩子气的问题。她理直气壮地要他伺候她——给她摆弄靠垫，递糖给她，替她找丢了扇子。泰勒先生自母亲去世后便没伺候过谁——母亲生前也伺候得不多——却在这些小小的家常里，尝到一种说不清的快活。他好几回掏出表来皱眉；却还是乐呵呵地陪着她。
+第二天下午，约翰·泰勒坐在能俯瞰露台的那道门廊上，挨着海伦·克雷斯韦尔，总的说来，他这几年来想到棉花的时候都没有今天这么少。当然，他嘴上是在谈棉花；可那只是机械地、出于长久习惯地谈着，他心里真正想的是：海伦·克雷斯韦尔这姑娘，多么迷人啊。她迷住了他。对他妹妹，泰勒怀有一种近乎轻蔑的优越感。女人竟想弄懂、竟想就男人们了然于胸的事情来争论！他欣赏那位张扬漂亮的伊斯特利小姐，可她叫他害怕，叫他恼怒得笨手笨脚。眼前这个姑娘却不同，她只是懒洋洋地歪着，带着觉得有趣儿的笑听着，要不就问些最孩子气的问题。她理直气壮地要他伺候她——给她摆弄靠垫，递糖给她，替她找丢了的扇子。泰勒先生自母亲去世后便没伺候过谁——母亲生前也伺候得不多——却在这些小小的家常里，尝到一种说不清的快活。他好几回掏出表来皱眉；却还是乐呵呵地陪着她。
 
 ===Original===
 On her part Miss Cresswell was vastly amused. Her acquaintance with men was not wide, but it was thorough so far as her own class was concerned. They were all well-dressed and leisurely, fairly good looking, and they said the same words and did the same things in the same way. They paid her compliments which she did not believe, and they did not expect her to believe. They were charmingly deferential in the matter of dropped handkerchiefs, but tyrannical of opinion. They were thoughtful about candy and flowers, but thoughtless about feelings and income. Altogether they were delightful, but cloying. This man was startlingly different; ungainly and always in a desperate, unaccountable hurry. He knew no pretty speeches, he certainly did not measure up to her standard of breeding, and yet somehow he was a gentleman. All this was new to Helen Cresswell, and she liked it.
@@ -380,6 +380,7 @@ Meanwhile the men above-stairs lingered in the Colonel’s office﻿—the older
 
 ===Chinese===
 克雷斯韦尔小姐这边呢，则大大地觉着有趣。她认识的男子不多，可就她本阶级而言，认识得够透。他们个个衣着得体、从容不迫，长相还算周正，说的话一模一样，做事也如出一辙。他们恭维她，她不信，他们也不指望她信。手帕掉地这种事上，他们殷勤得迷人，可一论起观点，又专横得厉害。他们贴心地送糖送花，却对别人的感受和收入漫不经心。总而言之，他们可爱，却腻人。这个男人则截然不同地叫人吃惊；笨手笨脚，永远处于一种莫名其妙的、拼命的赶时间状态。他不会说漂亮话，他的教养显然够不上她的标准，可不知怎的，他是个绅士。这一切对海伦·克雷斯韦尔来说都是新鲜的，而她喜欢。
+与此同时，楼上的两个男人还在上校的书房里磨蹭——年长的那个心神不宁、嘟嘟囔囔，年轻的那个寸步不让、镇定自若。
 
 ===Original===
 “The fact is, father,” he was saying, “as you yourself have said, one bad crop of cotton would almost ruin us.”
@@ -389,10 +390,9 @@ Meanwhile the men above-stairs lingered in the Colonel’s office﻿—the older
 “Precisely,” said Harry Cresswell, calmly. “Now, our plan is to take no chances; I propose going North and looking into this matter thoroughly. If he represents money and has money, and if the trust has really got the grip he says it has, why, it’s a case of crush or get crushed, and we’ll have to join them on their own terms. If he’s bluffing, or the thing looks weak, we’ll wait.”
 
 ===Chinese===
-与此同时，楼上的两个男人还在上校的书房里磨蹭——年长的那个心神不宁、嘟嘟囔囔，年轻的那个寸步不让、镇定自若。
 「事实是，父亲，」他正说着，「您自己也说过，棉花只要一季歉收，就差不多能毁了咱们。」
 「可前景不错啊。」
-「三月里谈什么前景？不，父亲，情况是这样的——连着三季丰收，就能还清咱们的债，到时候咱们面对的，不过是低价和黑奴短缺罢了；可另一方面——」父亲不耐烦地打断。
+「三月里谈什么前景？不，父亲，情况是这样的——连着三季丰收，就能还清咱们的债，到时候咱们面对的，不过是低价和黑鬼短缺罢了；可另一方面——」父亲不耐烦地打断。
 「是啊，另一方面，要是我们更深地陷入债务、出卖朋友，我们要么变成百万富翁，要么——变成穷光蛋。」
 「一点不错。」哈里·克雷斯韦尔平静地说。「这样，咱们的计划是不冒任何风险；我提议北上，把这事彻查一番。要是他后面真有资本、真有钱，要是那个托拉斯真有他说的那么紧的把控，那么，这就是个要么挤人、要么被挤的局面，我们只能按他们的条件入伙。要是他在虚张声势，或者这事看着不牢靠，我们就等着。」
 
@@ -422,7 +422,7 @@ The Colonel snorted his amazement, and Harry Cresswell cut in:
 ===Chinese===
 「哎呀，克雷斯韦尔小姐，我——我——」约翰·泰勒顾不上社交客套，把自己拉回了正题。「好，」他简短地说，「现在谈正事——准备好了吗？」说完便把克雷斯韦尔小姐忘到了脑后，一头冲进客厅。
 「我们的决定是这样的，」哈里·克雷斯韦尔说。「我们欠了债，这您知道。」
-「四万九千七百四十二块一毛二，」泰勒应声而答；「分三张期票，十二、二十四、三十六个月到期，年息八厘，持票人是——」
+「四万九千七百四十二块十二分，」泰勒应声而答；「分三张期票，十二、二十四、三十六个月到期，年息八厘，持票人是——」
 上校惊讶得直哼了一声，哈里·克雷斯韦尔插进来：
 「是，」他平静地承认，「可只要三年丰收，我们就没事；哪怕两年丰收，我们的日子也还算过得去。」
 
@@ -456,6 +456,6 @@ His eyes strayed to the porch where his pretty sister sat languidly, and then to
 「那么，事情就是这样：要是您能向我们证明情况如您所说，我们就入伙。」
 「好！在纽约见我，时间嘛——我想想，今天是三月十号——好，五月三号。」
 小克雷斯韦尔脑筋飞转。此人毫无疑问后面有钱。他急于结盟。为什么？这一切是光明正大，还是整桩行动里藏着花招？
-他的目光溜向门廊——他那漂亮的妹妹正懒洋洋地坐在那儿——又转向那所学校，另一个妹妹住在那儿。约翰·泰勒也朝门廊望去。两人飞快地对视了一眼，各自揣测对方是否与自己所想相同。哈里·克雷斯韦尔没把心里话说出来，因为他并不完全乐见那个念头；可他还是忍不住以近乎交心的口吻说：
+他的目光溜向门廊——他那漂亮的妹妹正懒洋洋地坐在那儿——又转向泰勒的妹妹玛丽住的那所学校。约翰·泰勒也朝门廊望去。两人飞快地对视了一眼，各自揣测对方是否与自己所想相同。哈里·克雷斯韦尔没把心里话说出来，因为他并不完全乐见那个念头；可他还是忍不住以近乎交心的口吻说：
 「那么这桩买卖，您能向您自己的朋友推荐喽？」
 「向我自己的家人。」约翰·泰勒一口咬定，带着突如其来的兴味看着哈里·克雷斯韦尔。可克雷斯韦尔先生只是盯着自己雪茄的烟头。

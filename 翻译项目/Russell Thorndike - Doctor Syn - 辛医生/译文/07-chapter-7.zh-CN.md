@@ -1,4 +1,4 @@
-## VII. Clegg the Buccaneer / VII　海盗克莱格
+## VII. Clegg the Buccaneer / 七　海盗克莱格
 
 ===Original===
 There was one man who knew Romney Marsh as well as the squire. This was Sennacherib Pepper, and, what’s more, he knew the Marsh by night as well as by day, for he was the visiting physician to the Marsh farms, and his work called him to patients sometimes at night. He had seen curious things upon the Marsh from his own account, hinting darkly about the witches and devils that rode on fiery steeds through the mists. The villagers, of course, believed his yarns, but the squire pooh-poohed them, and, as it was well known that Sennacherib Pepper was a hard drinker, some people put his stories down to the effects of wine. But although he gave no credence to his tales, Sir Antony rather enjoyed the physician, and he was a frequent visitor to the courthouse. He had prevailed upon him to stay to supper this very night, introducing him to the captain as his dear friend Sennacherib Pepper, the worst master of physics and the most atrocious liar on Romney Marsh, for although Sennacherib was a very touchy old customer and was ever on the brink of losing his temper, Sir Antony could never resist a joke at his expense.
@@ -156,7 +156,7 @@ There was a pause, and the gentlemen looked at him with grave faces. Presently t
 
 “我拿他当追踪的活宝贝使，”上校答道，“你们知道，这类杂种混血儿——南海种种坏血脉掺和出来的货色——有的天生就有追踪的奇能。这个无赖鼻子一嗅便能嗅出一扇活板门、一处藏身窟，那份本事简直邪门。这一趟趟追查走私的差事，他对我可算无价之宝。想来这宅子里头，总不会有那类玩意儿吧？”
 
-“偏偏这壁炉角上就有一道暗梯，通到一个神父藏身洞（priest’s hole），任你怎么猜也猜不着，”乡绅答道，“不但如此，我赌一枚基尼金币，谁也找不出它来。”
+“偏偏这壁炉角上就有一道暗梯，通到一个神父藏身洞（priest’s hole），任你怎么猜也猜不着，”乡绅答道，“不但如此，我赌一枚几尼金币（guinea），谁也找不出它来。”
 
 ===Original===
 “I’ll lay you ten to one that the mulatto will; aye, and within a quarter of an hour!”
@@ -318,7 +318,7 @@ But at that instant the butler opened the door, and Job Mallet shuffled into the
 
 “留神魔鬼！”教区牧师握着手笑道。
 
-“他们才得留神我呢，先生，”西拿基立说着攥紧他那根粗手杖。晚饭的聚会就此散了：乡绅掌灯送的上校回房；辛医生回牧师宅；西拿基立·佩珀则独自上路，徒步穿过那片群魔盘踞的湿地。
+“他们才得留神我呢，先生，”西拿基立说着攥紧他那根粗手杖。晚饭的聚会就此散了：乡绅掌灯送上校回房；辛医生回牧师宅；西拿基立·佩珀则独自上路，徒步穿过那片群魔盘踞的湿地。
 
 ===Original===
 The window of the captain’s room looked out upon the courtyard; he could see nothing of the sea, nothing of the Marsh. Now, as these were the two things he intended to see—aye, and on that very night—he waited patiently till the house was still; for he considered that there was more truth in Sennacherib Pepper’s stories than the squire allowed. Indeed, it was more than likely that the squire disallowed them for reasons of his own. This he determined to find out. So half an hour after the squire had bade him goodnight he softly crossed the room to open the door.

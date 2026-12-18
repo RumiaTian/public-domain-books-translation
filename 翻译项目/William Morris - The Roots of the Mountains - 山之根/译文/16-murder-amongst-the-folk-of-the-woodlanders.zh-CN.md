@@ -26,9 +26,10 @@ These men, said they who told the tidings, were outlanders, and no man had seen 
 Now the Woodland Carle gave them of such things as he had, and was kind and blithe to them: there were in his house besides himself five men of his sons and kindred, and his wife and three daughters and two other maids. So they feasted after the Woodlanders’ fashion, and went to bed a little before midnight. Two hours after, the carle awoke and heard a little stir, and he looked and saw the guests on their feet amidst the hall clad in all their war-gear; and they had betwixt them his two youngest daughters, maids of fifteen and twelve winters, and had bound their hands and done clouts over their mouths, so that they might not cry out; and they were just at point to carry them off. Thereat the goodman, naked as he was, caught up his sword and made at these murder-carles, and or ever they were ware of him he had hewn down one and turned to face the other, who smote at him with his steel axe and gave him a great wound on the shoulder, and therewithal fled out at the open door and forth into the wood.
 
 ===Chinese===
-据报消息之人言道，这两人乃是外乡人，从未有人见过这等模样：他们带着兵器，佩角制短弓、圆盾，身覆角鳞编缀之甲衣；腰间系着弯刀，还有一体锻成之钢斧，皆是上好利器。他们身着大红衣裳，衣上、兵器之上缀银甚多，臂上更套着粗大的银环；而这些银饰看来皆是崭新锃亮。
 
-那林中汉子将自己所有之物尽数款待他们，态度亲切欢愉：他家中除自己外，尚有五个儿子及族中男子、妻子、三个女儿，另有两个使女。于是众人依林中之俗设宴畅饮，将近半夜时便就寝了。过了两个时辰，汉子醒来，听得些许动静，定睛一看，只见那两位客人已披挂齐全、立于厅堂之中；他们二人各挟着他两个最小的女儿——一个十五岁、一个十二岁——已将她们双手反绑、口中塞了布团，使之不能呼救；正要携之遁走。好主人见状，顾不得赤身裸体，抄起佩剑便向这两个杀人恶徒扑去，趁他们尚未察觉，已劈倒一个，转身来迎另一个；那人挥起钢斧向他砍来，在他肩头重重劈了一记，随即夺门而出，窜入林中。
+据报消息之人言道，这两人乃是外乡人，从未有人见过这等模样：他们带着兵器，佩角制短弓、圆盾，身覆角鳞编缀之甲衣；腰间系着弯剑，还有一体锻成之钢斧，皆是上好利器。他们身着大红衣裳，衣上、兵器之上缀银甚多，臂上更套着粗大的银环；而这些银饰看来皆是崭新锃亮。
+
+那林中汉子将自己所有之物尽数款待他们，态度亲切欢愉：他家中除自己外，尚有五个儿子及族中男子、妻子、三个女儿，另有两个使女。于是众人依林中之俗设宴畅饮，将近半夜时便就寝了。过了两个小时，汉子醒来，听得些许动静，定睛一看，只见那两位客人已披挂齐全、立于厅堂之中；他们二人各挟着他两个最小的女儿——一个十五岁、一个十二岁——已将她们双手反绑、口中塞了布团，使之不能呼救；正要携之遁走。好主人见状，顾不得赤身裸体，抄起佩剑便向这两个杀人恶徒扑去，趁他们尚未察觉，已劈倒一个，转身来迎另一个；那人挥起钢斧向他砍来，在他肩头重重劈了一记，随即夺门而出，窜入林中。
 
 ===Original===
 The Woodlander made no stay to raise the cry (there was no need, for the hall was astir now from end to end, and men getting to their weapons), but ran out after the felon even as he was; and, in spite of his grievous hurt, overran him no long way from the house before he had gotten into the thicket. But the man was nimble and strong, and the goodman unsteady from his wound, and by then the others of the household came up with the hue and cry he had gotten two more sore wounds and was just making an end of throttling the felon with his bare hands. So he fell into their arms fainting from weakness, and for all they could do he died in two hours’ time from that axe-wound in his shoulder, and another on the side of his head, and a knife-thrust in his side; and he was a man of sixty winters.
@@ -36,7 +37,8 @@ The Woodlander made no stay to raise the cry (there was no need, for the hall wa
 But the stranger he had slain outright; and the one whom he had smitten in the hall died before the dawn, thrusting all help aside, and making no sound of speech.
 
 ===Chinese===
-那林中汉子顾不得呼喊示警（也无需呼喊，因整座大厅此刻已从头到尾骚动起来，众人纷纷抄起兵器），便这般赤身追了出去；虽伤势沉重，仍在那恶徒尚未钻入密林之前不远追上了他。然那人身手矫健、力气甚大，而好主人因伤脚步不稳，待到家中众人闻声呼喝赶来时，他身上又添了两处重伤，正赤手空拳将那恶徒扼至将死。于是他力竭晕厥，倒在众人臂中；众人竭力施救，到底无济于事——两个时辰后他便断了气：肩头那一斧、头侧那一击、胁下那一刀，终送了性命；他已是花甲之年的人了。
+
+那林中汉子顾不得呼喊示警（也无需呼喊，因整座大厅此刻已从头到尾骚动起来，众人纷纷抄起兵器），便这般赤身追了出去；虽伤势沉重，仍在那恶徒尚未钻入密林之前不远追上了他。然那人身手矫健、力气甚大，而好主人因伤脚步不稳，待到家中众人闻声呼喝赶来时，他身上又添了两处重伤，正赤手空拳将那恶徒扼至将死。于是他力竭晕厥，倒在众人臂中；众人竭力施救，到底无济于事——两个小时后他便断了气：肩头那一斧、头侧那一击、胁下那一刀，终送了性命；他已是花甲之年的人了。
 
 至于他赤手扼毙的那名陌生人，早已气绝；而他在厅中劈倒的另一个，则在天亮前也死了——推拒一切救护，不发一言。
 
@@ -44,7 +46,8 @@ But the stranger he had slain outright; and the one whom he had smitten in the h
 When these tidings came to Burgstead they seemed great to men, and to Gold-mane more than all. So he and many others took their weapons and fared up to Wildlake’s Way, and so came to the Woodland Carles. But the Woodlanders had borne out the carcasses of those felons and laid them on the green before Wood-grey’s door (for that was the name of the dead goodman), and they were saying that they would not bury such accursed folk, but would bear them a little way so that they should not be vexed with the stink of them, and cast them into the thicket for the wolf and the wildcat and the stoat to deal with; and they should lie there, weapons and silver and all; and they deemed it base to strip such wretches, for who would wear their raiment or bear their weapons after them.
 
 ===Chinese===
-此消息传至堡镇，众人皆以为大事，金鬃尤甚。于是他与许多人一同带上兵器，取道野湖径而上，来到林中汉子之中。林中之民已将那两个恶徒的尸首抬出，陈于林灰（Wood-grey）——这便是那位死去的男主人之名——门前草地上，并说他们不愿埋葬这种可诅咒之人，只想抬到稍远之处、免得受尸臭之扰，然后丢进密林之中，任狼、野猫、白鼬去处置；尸首连同兵器银饰一并扔在那里；他们以为剥此等恶人之物是卑劣行径，因为谁会去穿他们的衣裳、用他们的兵器呢。
+
+此消息传至堡镇，众人皆以为大事，金鬃尤甚。于是他与许多人一同带上兵器，取道野湖径而上，来到林中汉子之中。林中汉子已将那两个恶徒的尸首抬出，陈于林灰（Wood-grey）——这便是那位死去的男主人之名——门前草地上，并说他们不愿埋葬这种可诅咒之人，只想抬到稍远之处、免得受尸臭之扰，然后丢进密林之中，任狼、野猫、白鼬去处置；尸首连同兵器银饰一并扔在那里；他们以为剥此等恶人之物是卑劣行径，因为谁会去穿他们的衣裳、用他们的兵器呢。
 
 ===Original===
 There was a great ring of folk round about them when they of Burgstead drew near, and they shouted for joy to see their neighbours, and made way before them. Then the Dalesmen cursed these murderers who had slain so good a man, and they all praised his manliness, whereas he ran out into the night naked and wounded after his foe, and had fallen like his folk of old time.
@@ -56,13 +59,14 @@ It was a bright spring afternoon in that clearing of the Wood, and they looked a
 And some of the older folk of the Woodlanders who stood by hearkened what he said, and deemed his words wise, for they remembered their ancient lore and many a tale of old time.
 
 ===Chinese===
+
 堡镇之人走近时，只见围着一大圈人；众人看见邻人到来，齐声欢呼，为他们让出路来。谷民痛骂这些杀人恶贼——竟害死如此好人；人人称赞那条汉子的壮勇——赤身负伤、连夜追出门外追杀仇敌，正如他先祖当年一般壮烈捐躯。
 
-其时林中空地之上正是一个明媚的春日下午，众人细看那两具尸首；金鬃此前一直沉默寡言、面色郁郁，此时却谈笑风生起来；因为他细看那两人，见其面目全然陌生：身量矮短、罗圈腿、长臂，体型虽小气力却大；蓝眼细小、塌鼻梁、阔口薄唇、肤色黝黑，容貌丑陋至极。他与众人皆纳罕此二人究竟何人、来自何处，因从未见过这等模样的人；林中之民常接待各部各族迷路的外乡人，也说从未见过此等人。但站在金鬃身旁的石面摇头道：
+其时林中空地之上正是一个明媚的春日下午，众人细看那两具尸首；金鬃此前一直沉默寡言、面色郁郁，此时却谈笑风生起来；因为他细看那两人，见其面目全然陌生：身量矮短、罗圈腿、长臂，体型虽小气力却大；蓝眼细小、塌鼻梁、阔口薄唇、肤色黝黑，容貌丑陋至极。他与众人皆纳罕此二人究竟何人、来自何处，因从未见过这等模样的人；林中汉子常接待各部各族迷路的外乡人，也说从未见过此等人。但站在金鬃身旁的石面摇头道：
 
-“野林（the Wildwood）之中藏有许多怪事，这便是其中之一：邪恶精怪之种在其中孕育滋生，有时又如雪一般消融殆尽；这两具尸首，恐怕也是如此。”
+「野林（the Wildwood）之中藏有许多怪事，这便是其中之一：邪恶精怪之种在其中孕育滋生，有时又如雪一般消融殆尽；这两具尸首，恐怕也是如此。」
 
-旁立的几位年长的林中之民闻言，皆觉此言有理——因他们记得古老传说与诸多旧日故事。
+旁立的几位年长的林中汉子闻言，皆觉此言有理——因他们记得古老传说与诸多旧日故事。
 
 ===Original===
 Thereafter they of Burgstead went into Wood-grey’s hall, or as many of them as might, for it was but a poor place and not right great. There they saw the goodman laid on the dais in all his war-gear, under the last tie-beam of his hall, whereon was carved amidst much goodly work of knots and flowers and twining stems the image of the Wolf of the Waste, his jaws open and gaping: the wife and daughters of the goodman and other women of the folk stood about the bier singing some old song in a low voice, and some sobbing therewithal, for the man was much beloved: and much people of the Woodlanders was in the hall, and it was somewhat dusk within.
@@ -72,7 +76,8 @@ So the Burgstead men greeted that folk kindly and humbly, and again they fell to
 And this is some of what they sang:
 
 ===Chinese===
-随后堡镇之人走入林灰的厅堂——或者说是尽可能进去的人，因那屋子简陋、并不甚大。只见好主人全身甲胄停于台上，正在厅堂最后一根脊梁之下；梁上于花结、繁花、缠枝诸般精美雕饰之中，刻着一尊荒原之狼的像，狼口大张、獠牙毕露：好主人之妻女及族中其他妇人环绕灵床，低声唱着某首古老歌谣，其间有人呜咽啜泣——因这汉子深得众人爱戴；厅堂之中林中之民甚多，室内颇为昏暗。
+
+随后堡镇之人走入林灰的厅堂——或者说是尽可能进去的人，因那屋子简陋、并不甚大。只见好主人全身甲胄停于台上，正在厅堂最后一根脊梁之下；梁上于花结、繁花、缠枝诸般精美雕饰之中，刻着一尊荒原之狼的像，狼口大张、獠牙毕露：好主人之妻女及族中其他妇人环绕灵床，低声唱着某首古老歌谣，其间有人呜咽啜泣——因这汉子深得众人爱戴；厅堂之中林中汉子甚多，室内颇为昏暗。
 
 堡镇之人谦和地向他们致以慰问，又再称赞那死者，说他的壮举必将在谷中及远近长久传颂；称他无畏之人、大义之士。妇人们闻言，停下低吟与啜泣，骄傲地站起身来、昂首抬眸、双目灼灼；待堡镇之人话音落下，十人一排立于那简陋厅堂的台上，面朝山墙与那饰狼之脊梁，齐声高歌、嘹亮清澈，全然不顾身前身后有何物事。
 
@@ -206,11 +211,12 @@ As for Gold-mane he knew not what to think, except that his friends of the Mount
 So wore the days awhile.
 
 ===Chinese===
+
 她们如此唱着：众人闻歌无不激荡，人人忆起先祖之旧日、旌旗远扬于天下的那些岁月。
 
-林中之民竭尽所有款待堡镇之人，随后谷民各自归家；然后日他们又再前来，林灰便在族人云集之中入土安葬。
+林中汉子竭尽所有款待堡镇之人，随后谷民各自归家；然后日他们又再前来，林灰便在族人云集之中入土安葬。
 
-许多人说，那两个恶徒毫无疑问便是洗劫铜拇指（Penny-thumb）与鹿祸（Harts-bane）宅院的那伙人；布赖特林（Brightling）之子布里斯勒（Bristler）起初也是这般想：然过了一阵，待他细想之后，却改了主意；他说此等人若要动手，必先杀人、后行劫掠：还有些人，既不爱铜拇指、也不爱鹿祸，便说道，那伙人何苦偏偏挑中谷中两个最不堪的人来打劫——此二人之死，于旁人而言并无损失，唯其自家方觉损失罢了。
+许多人说，那两个恶徒毫无疑问便是洗劫便士拇（Penny-thumb）与鹿厄（Harts-bane）宅院的那伙人；亮生（Brightling）之子鬃汉（Bristler）起初也是这般想：然过了一阵，待他细想之后，却改了主意；他说此等人若要动手，必先杀人、后行劫掠：还有些人，既不爱便士拇、也不爱鹿厄，便说道，那伙人何苦偏偏挑中谷中两个最不堪的人来打劫——此二人之死，于旁人而言并无损失，唯其自家方觉损失罢了。
 
 至于金鬃，他不知该作何想，只知他山中那些朋友与此事无干。
 

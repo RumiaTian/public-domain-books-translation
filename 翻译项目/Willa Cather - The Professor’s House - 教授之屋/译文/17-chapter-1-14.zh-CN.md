@@ -16,9 +16,8 @@ Louie accompanied them to Chicago, where he was to join his brother, the one who
 He took Rosamond’s arm, and they turned away from the shining rails. “We must be diligent, Rosie. He expects wonders of us.”
 
 ===Chinese===
-他挽起罗莎蒙德的手臂，两人转身离开那闪亮的铁轨。「咱们得勤快点，罗西。他可指望咱们干出点奇迹来呢。」
 
----
+他挽起罗莎蒙德的手臂，两人转身离开那闪亮的铁轨。「咱们得勤快点，罗西。他可指望咱们干出点奇迹来呢。」
 
 ===Original===
 Scott McGregor got on the Blue Bird Express one afternoon, returning from a business trip for his paper. On entering the smoking-car, he came upon his father-in-law lying back in a leather chair, his clothes covered with dust, his eyes closed, a dead cigar hanging between the relaxed lingers of his dark, muscular hand. It gave Scott a start; he thought the Professor didn’t look well.
@@ -42,9 +41,8 @@ Scott McGregor got on the Blue Bird Express one afternoon, returning from a busi
 Scott sat down beside him and tried to interest him in one subject after another, without success. It occurred to him that he had never before seen the Professor when he seemed absolutely flattened out and listless. That was a bad sign; he was glad they were only half an hour from Hamilton. “The old chap needs rest,” he reflected. “Rosamond’s run him to death in Chicago. He oughtn’t to be used as a courier, anyhow! I’m going to tell Kitty that we must look out for her father a little. The Marselluses have no mercy, and Lillian has always taken it for granted that he was as strong as three men.”
 
 ===Chinese===
-斯科特在他身边坐下，想用一个又一个话题引他打起精神，却全无效果。他忽然想到，自己还从未见过教授这般全然瘫软、没精打采的样子。这可不是好兆头；所幸离汉密尔顿只有半小时车程了。「这老伙计需要休息，」他心想，「罗莎蒙德在芝加哥把他折腾坏了。无论如何不该把他当差役使唤！我得跟凯蒂说一声，咱们得替她父亲稍微留点意。马塞勒斯一家毫无怜悯之心，而莉莲一向想当然地以为他一个人抵得上三个壮汉。」
 
----
+斯科特在他身边坐下，想用一个又一个话题引他打起精神，却全无效果。他忽然想到，自己还从未见过教授这般全然瘫软、没精打采的样子。这可不是好兆头；所幸离汉密尔顿只有半小时车程了。「这老伙计需要休息，」他心想，「罗莎蒙德在芝加哥把他折腾坏了。无论如何不该把他当差役使唤！我得跟凯蒂说一声，咱们得替她父亲稍微留点意。马塞勒斯一家毫无怜悯之心，而莉莲一向想当然地以为他一个人抵得上三个壮汉。」
 
 ===Original===
 That evening Mrs. St. Peter was standing by the French windows in the drawing-room, watching somewhat anxiously for her husband. The Chicago train was usually punctual, and surely he would have taken a cab from the station, for it was a raw February night with a freezing wind blowing off the lake. St. Peter arrived on foot, however. As he came through the gate, she could see by his walk and the set of his shoulders that he was very tired. She hurried to open the front door, and asked him why he hadn’t come up in a taxi.

@@ -64,7 +64,7 @@ Poor slave! shall we sorrow that death was thy friend,
  他的主人再不能用号令之声唤醒他；
  
 
- 他不再知晓、不再听见那残暴的号令。
+ 他不再知晓、不再听见那残暴的苛求。
 没有一滴泪、一声叹来熏香他冰冷的坟，
  
 

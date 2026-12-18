@@ -26,7 +26,7 @@ Then perforce they made stay, and gathered together under a bent which by good l
 
 然而他们方才上路不多时，前述之东南风便越刮越大，终至狂风大作，又夹着一阵细雪飞旋；众人仍勉力前行，却走得甚慢，到后来飞雪浓密，相隔五步之遥竟彼此不能相辨。
 
-无奈之下众人只得停下，幸而撞见一处背风土坡，便聚于其下，得以避开飞雪最猛之处。他们便在那里暂避，不到一个钟头，飞雪渐止，风亦息；再过一会儿便豁然晴朗，日头明晃晃地照着，初生渐盈之月皓白高悬于天；霜寒反倒比前更重。
+无奈之下众人只得停下，幸而撞见一处背风土坡，便聚于其下，得以避开飞雪最猛之处。他们便在那里暂避，不到一个小时，飞雪渐止，风亦息；再过一会儿便豁然晴朗，日头明晃晃地照着，初生渐盈之月皓白高悬于天；霜寒反倒比前更重。
 
 ===Original===
 This seemed good to them; but now that they could see each other's faces they fell to telling over their company, and there was none missing save Face-of-god. They were somewhat dismayed thereat, but knew not what to do, and they deemed he might not be far off, either a little behind or a little ahead; and Hall-face said:
@@ -50,7 +50,7 @@ Then was there some jeering at him that he was come back empty-handed from the h
 Face-of-god laughed and answered but little, and they all betook them to the House of the Face and held high feast therein, for as late as the night was, in honour of this Hunting of the Elk.
 
 ===Chinese===
-且说众人到达堡镇之时，已是深夜，所携死兽甚是沉重；但他们并不以夜行为意，盖因月色明亮，几乎如同白昼。然而当他们来到屯门之时，堡中的户长与少年们已执火炬、捧美酒齐集相迎。金鬃也先他们而归——已回来足足两个钟头了；只见他身着节庆华服，对他们微笑而立。
+且说众人到达堡镇之时，已是深夜，所携死兽甚是沉重；但他们并不以夜行为意，盖因月色明亮，几乎如同白昼。然而当他们来到屯门之时，堡中的户长与少年们已执火炬、捧美酒齐集相迎。金鬃也先他们而归——已回来足足两个小时了；只见他身着节庆华服，对他们微笑而立。
 
 于是有人取笑他空手而归、说他经不起风雪、半途而废；他却一笑置之，盖因这一切不过是戏耍玩笑，因众人素知他是个厉害的猎手、硬朗的林中汉子；又素来当他是个宝——倘若他真如某些人所担心的那样葬身雪海，必是莫大损失：他的兄弟厅面则搂住他亲了一口，对他说道：「下次你再去林中，我必与你并肩同行、寸步不离，到那时，你遭逢的故事我自然就知道了，料想必不是一桩乏味之事。」
 

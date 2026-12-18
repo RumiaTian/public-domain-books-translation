@@ -8,7 +8,7 @@ The strange adventures related in the story of the Beetle and the Silken Thread 
 The ruler of Allahabad was a very selfish and hot-tempered Raja named Surya Pratap, signifying “Powerful as the Sun,” who expected everybody to obey him without a moment’s delay, and was ready to punish in a very cruel manner those who hesitated to do so. He would never listen to a word of explanation, or own that he had been mistaken, even when he knew full well that he was in the wrong. He had a *mantri*, that is to say, a chief vizier or officer, whom he greatly trusted, and really seemed to be fond of, for he liked to have him always near him. The vizier was called Dhairya-Sila, or “the Patient One,” because he never lost his temper, no matter what provocation he received. He had a beautiful house, much money and many jewels, carriages to drive about in, noble horses to ride and many servants to wait upon him, all given to him by his master. But what he loved best of all was his faithful wife, Buddhi-Mati, or “the Sensible One,” whom he had chosen for himself, and who would have died for him.
 
 ===Chinese===
-甲虫与丝线的故事里讲述的那些奇遇，发生在阿拉哈巴德（Allahabad）城。这座城被称为「神之城」，因为它坐落在印度两条圣河交汇处的近旁：一条是恒河，印度人深情地称它为恒河母亲（Mother Ganga），相信河水能洗净人的罪愆；另一条是朱木纳河（即亚穆纳河），在人们心目中，它也几乎同样神圣。
+甲虫与丝线的故事里讲述的那些奇遇，发生在阿拉哈巴德（Allahabad）城。这座城被称为「神之城」，因为它坐落在印度两条圣河交汇处的近旁：一条是恒河，印度人深情地称它为恒河母亲（Mother Ganga），相信河水能洗净人的罪愆；另一条是朱木纳河（Jumna，即亚穆纳河），在人们心目中，它也几乎同样神圣。
 
 统治阿拉哈巴德的，是一位极其自私、脾气暴躁的拉贾（Raja，国王），名叫苏里亚·普拉塔普（Surya Pratap，意为「如日般强大」）。他要求人人须臾不得迟延地服从他，谁稍有迟疑，他便准备施以极残酷的惩罚。他从不肯听一句解释，也从不肯认错，哪怕自己心里明明白白知道错在自己。他有一位曼特里（mantri），也就是首席大臣，深得他的信任，而且看来是真心喜爱，因为他喜欢让这位大臣时刻随侍在侧。这位大臣名叫达里亚·西拉（Dhairya-Sila，意为「坚忍者」），因为无论受到怎样的挑衅，他从不发脾气。他有一座华美的宅邸，许多钱财珠宝，出门有马车可乘，有骏马可骑，还有许多仆人侍候——这一切都是主人赐给他的。而他最爱的是自己忠贞的妻子布迪·玛蒂（Buddhi-Mati，意为「贤智者」）。这位妻子是他自己择定的，为了他甘愿赴死。
 
@@ -52,7 +52,7 @@ When her husband did not come home at night, Buddhi-Mati was very much distresse
 ===Chinese===
 「我亲爱的夫君还活着吗？」她低声问，「有什么我能帮上他的吗？」
 
-「只要我吩咐你的每一样你都照办，救我所需的一切你都能办到。」达里亚·西拉平静地答道，「千万别以为我绝望了。如今我比我的主人更有力量——他想害我，恰恰露出了他的虚弱。现在听好。明晚这个时辰再来，带上以下东西：第一，一只甲虫；第二，六十码最细的丝线，要细得像蛛丝；第三，六十码棉线，能弄到多细就用多细，但要非常结实；第四，六十码上好的粗麻线；第五，六十码绳子，要结实得能吊住我的重量；最后一样，也万万少不得——一滴最纯的蜜蜂蜂蜜。」
+「只要我吩咐你的每一样你都照办，救我所需的一切你都能办到。」达里亚·西拉平静地答道，「千万别以为我绝望了。如今我比我的主人更有力量——他想害我，恰恰露出了他的虚弱。现在听好。明晚这个时辰再来，带上以下东西：第一，一只甲虫；第二，六十码最细的丝线，要细得像蛛丝；第三，六十码棉线，能弄到多细就用多细，但要非常结实；第四，六十码上好的粗麻线；第五，六十码绳子，要结实得能吊住我的重量；最后一样，也万万少不得——一滴最纯的蜂蜜。」
 
 ### III / III
 
@@ -98,7 +98,7 @@ Very happily Buddhi-Mati obeyed once more; and soon the cotton thread and twine 
 ===Chinese===
 「事成一半了，」他低声对忠实的妻子说，「你差不多已经救出我了。拿麻线来，接到棉线头上。」
 
-布迪·玛蒂欢欢喜喜地又照办了；不多时，棉线和麻线也收完了，最后接上的粗绳正被聪明的大臣飞快地拽上塔去。他知道，晒死饿死的恐惧都过去了。绳子全部收上塔后，他把一头拴在环绕站台的铁栏杆上——他就站在这站台上——然后飞快地滑到塔底。妻子正在那里等他，喜得浑身发颤。
+布迪·玛蒂欢欢喜喜地又照办了；不多时，棉线和麻线也收完了，最后接上的粗绳正被聪明的大臣飞快地拽上塔去。他知道，晒死饿死的恐惧都过去了。绳子全部收上塔后，他把一头拴在环绕平台的铁栏杆上——他就站在这平台上——然后飞快地滑到塔底。妻子正在那里等他，喜得浑身发颤。
 
 ### VI / VI
 

@@ -250,9 +250,9 @@ There followed an account of how that brilliant Civil Servant, F. D. Boyce, Comm
 
 **“内政大臣遇害”，
 
-					“嫌犯落网”，
+“嫌犯落网”，
 
-					“全盘供认。”**
+“全盘供认。”**
 
 接下去是一篇报道，说那位才华出众的文官、警察总监 F. D. 博伊斯，如何为破案日夜操劳，终于将一名狂暴的疯子捉拿归案，此人对那桩滔天罪行已供认不讳。
 

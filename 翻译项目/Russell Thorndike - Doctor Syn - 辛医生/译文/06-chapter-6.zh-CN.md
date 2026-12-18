@@ -1,4 +1,4 @@
-## VI. Doctor Syn Takes Cold / VI　辛医生着了凉
+## VI. Doctor Syn Takes Cold / 六　辛医生着了凉
 
 ===Original===
 You can imagine that the coming of the King’s men caused some stir in Dymchurch; for after leaving the Ship Inn they were marched round the village and drawn up in front of the courthouse. Here they waited while the captain knocked upon the front door and asked for the squire.

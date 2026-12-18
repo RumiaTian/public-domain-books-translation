@@ -83,7 +83,7 @@ The responsibility rests with the whole community. We considered the sentence to
 
 「我以为无须辩护。她已被定罪收押，正就刑罚上诉。在这种情势下企图脱逃，就是公然反抗我们据以生活的法律；这样的事若不受罚，秩序和纪律就没法维持。」
 
-「你的论证我懂，虽然未必服我。因为逃避既加之刑而再加刑，这层不公太明显，犯不上正经驳它；我也注意到你并不试图主张它，只肯倚在权宜一个论证上。受了你们那样刑罚的牺牲者会甘心领受，这不是情理中事；这一案里你们也知道她不甘心——她上诉了。她若躲得掉，你们不能指望她俯首受刑。上诉期间把她收押，你们自己就承认了这一层。这份职责（若算职责）又履行得不利——不然脱逃的机会根本无从起来。为了你们自家仆役的这一过失，你们判她的罚，比原判还重。
+「你的论证我懂，虽然未必服我。因为逃避既加之刑而再加刑，这层不公太明显，犯不上正经驳它；我也注意到你并不试图主张它，只肯倚在权宜一个论证上。受了你们那样刑罚的牺牲者会甘心领受，这不是情理中事；这一案里你们也知道她不甘心——她上诉了。她若躲得掉，你们不能指望她俯首受刑。上诉期间把她收押，你们自己就承认了这一层。这份职责（若算职责）又履行得不力——不然脱逃的机会根本无从起来。为了你们自家仆役的这一过失，你们判她的罚，比原判还重。
 
 「『必需』这套论证，她为自己辩护、对第一项指控时，用起来都远比你们在此处有力；何况组织得公正的社群，其权利必须永远从属于组成它的个人——这又是一层。其余的话，我打算把我的道理讲个明白：为什么我认为居留者的判决是对的、你们的性命不该延续。讲完，你们回话也就回得着边际，好说服你们自己选定的这位裁判。」
 
@@ -116,6 +116,12 @@ For the first time there was a pause of some seconds before his mind took up the
 
 「任何文明国家，都必须假定个人对同住者的法律有所同意，或至少担着责任，并对其不从者施罚。」
 
+「把事实先弄清，再来理论。她没有同意过？」
+
+「逐条取得个人同意，显然办不到。」
+
+「她没有同意过？」
+
 ===Original===
 
 “Not in that way; but she knew that she must obey the laws of the country in which she lived.”
@@ -136,12 +142,6 @@ The rapid interchange paused for a moment, and thinking that my companion was ab
 I said, “If we are not speedy, we shall all burn together.
 
 ===Chinese===
-
-「把事实先弄清，再来理论。她没有同意过？」
-
-「逐条取得个人同意，显然办不到。」
-
-「她没有同意过？」
 
 「不是那样同意的；可她知道，她必须遵守所居国家的法律。」
 
@@ -200,7 +200,7 @@ Until a few weeks earlier, the present couple had lived prosperously. Trade was 
 
 它们的故事是这样：隔着一种复杂而高度组织的文明的模糊印象，清楚地立着一群住屋，住着一个商贾之家的成员；这两只便是其中一宅的住户，看样子还是业主。
 
-照当地的惯例，底层是不住的：有种白蛞蝓为患，一定的季节从地里爬出来，钻进屋子。上层呢，从天花板的圆洞里飞上去——从下层房里的栖架上起飞。它们的家政还有多少没说清的，我也不去追问，那同正题只有间接的干系。我得的印象是：上层不知怎样不遭这些蛞蝓——那是一种了不得的祸害或烦扰，也没有法子保底层完全清净。因为这个缘故，惯例是容一个较穷的做工的占住底层，换若干贱役。这类二房在任何情形下都不得飞入上层。
+照当地的惯例，底层是不住的：有种白蛞蝓为患，一定的季节从地里爬出来，钻进屋子。上层呢，从天花板的圆洞里飞上去——从下层房里的栖架上起飞。它们的家政还有多少没说清的，我也不去追问，那同正题只有间接的干系。我得的印象是：上层不知怎样不遭这些蛞蝓——那是一种了不得的祸害或烦扰，也没有法子保底层完全清净。因为这个缘故，惯例是容一个较穷的做工的占住底层，换若干贱役。这类二房客在任何情形下都不得飞入上层。
 
 直到几个星期以前，这一对日子过得蒸蒸日上。生意好；按法律准许的，它们每一个月里只被查获舞弊一次。
 
@@ -214,7 +214,7 @@ But the time passed without decisive action being taken, till the week of the su
 
 它们运气还好，养出一个女儿，两边肩上各有一块鲜黄的斑，卖了一大笔钱。
 
-底层住着一个雌的，做着某种伤翅膀的工，翅膀废了，夜里栖身的环只能吊在离地几尺的地方。有一条仁惠的法律：这样受了亏的，可以从大路上捡取一些东西，卖了活命。可她自诉眼越来越瞎，捡不着她应得的那一份；开春饭的时节近了，她便在雇主进出时堵着道，烦扰他们，求他们给口吃的。这样无理的要求，它们回绝了，还善意地指点她几样最合她情形的自尽方法；见劝不听，索性更进一步，把她荐给一位不收钱的医生，那医生肯白白毁掉她，换一个研究她那些病症的机会。可惜它们没有亲手杀她——那样本可以只受一点小罚：在这一点上，它们的法律比我们的公道，杀人的罚同被害者寿命的期望、同那命在他自己的估值成比例。它们本还可以合谋同杀，把刑罚对半分摊——在这一点上，它们的法律也比我们的公道：两三个人合犯一罪，各按二分之一、三分之一、或各人应得的份额受罚。
+底层住着一个雌的，做着某种伤翅膀的工，翅膀废了，夜里栖身的环只能吊在离地几英尺的地方。有一条仁惠的法律：这样受了亏的，可以从大路上捡取一些东西，卖了活命。可她自诉眼越来越瞎，捡不着她应得的那一份；开春饭的时节近了，她便在雇主进出时堵着道，烦扰他们，求他们给口吃的。这样无理的要求，它们回绝了，还善意地指点她几样最合她情形的自尽方法；见劝不听，索性更进一步，把她荐给一位不收钱的医生，那医生肯白白毁掉她，换一个研究她那些病症的机会。可惜它们没有亲手杀她——那样本可以只受一点小罚：在这一点上，它们的法律比我们的公道，杀人的罚同被害者寿命的期望、同那命在他自己的估值成比例。它们本还可以合谋同杀，把刑罚对半分摊——在这一点上，它们的法律也比我们的公道：两三个人合犯一罪，各按二分之一、三分之一、或各人应得的份额受罚。
 
 可时间过去，没有决定性的行动；夏饭的那一个星期近了，那可怜虫比先前更瞎，六个月的斋又饿软了，没有挣得自己一餐的权利，便又回头去讨。
 
@@ -227,7 +227,7 @@ Instead, however, of following these suggestions, she had contumaciously appeale
 
 ===Chinese===
 
-宴席前夜，它们把吃食聚在楼上一间屋里，出门去换一只纹身得很别致的环耳猴，换第二天的吃喝之后要用的翅粉；回来时，发现她坐在她那间屋上方洞口的边上——翅膀那个样子，不敢扑下去。他们发现一盆石榴猪肝的香味杂拌——第一天进正餐前吃的那种——已经被吃得精光，还有两个食球。她不解释怎么爬上那间屋的；想来必有个同伙，本也该帮她下去，后来害了怕，跑了。她承认吃了那些吃食，却说是不得不吃，而且剩下的尽够它们自己的需用。
+宴席前夜，它们把吃食聚在楼上一间屋里，出门去拿一只纹身得很别致的环耳猴，换第二天的吃喝之后要用的翅粉；回来时，发现她坐在她那间屋上方洞口的边上——翅膀那个样子，不敢扑下去。他们发现一盆石榴猪肝的香味杂拌——第一天进正餐前吃的那种——已经被吃得精光，还有两个食球。她不解释怎么爬上那间屋的；想来必有个同伙，本也该帮她下去，后来害了怕，跑了。她承认吃了那些吃食，却说是不得不吃，而且剩下的尽够它们自己的需用。
 
 受理她的两位法官待她极有体恤。判了八鞭——凭她咽下去的那些食，这刑她多半受得住；又下令缓三日执行，三日里把她关进一间专为这类案子设的囚室，她在里面可以毫无滞碍地了却自己的烦恼。
 
@@ -253,9 +253,7 @@ My companion commenced immediately﻿—“I have thought of all that you said, 
 
 我们回到大法官蹲着不动的原处；那双眼睛一直阴沉沉、亮晶晶地望着这一场。
 
-同伴立刻开口——「你说的我都想过了，你们的心思里暗示、却没有说出的，我也想了许多。你们给我看的那些活法，比我从前想象的还低，虽然我身边的这位朋友也对我讲过些又怪又暗的事。也许你们自己的境况并不比他生来的那个更坏，只是在他看来两样，因为他属于另一类。因为我听说那个半瞎的东西——你们判她受苦、又劝她自毁的那个——朝你们制不服她的无能讥诮地抖翅膀的时候，我忽然想到：哪怕在这些黑暗可怕的世道里，凡自身足够强健的灵，也未必没有干净的路可走。有一刻我几乎觉得：只有我们的灵是实，其余全是幻。可若当真如此，这样黑的一场梦，又是绕着怎样的灵聚起来的呢——一场把你们带到这里来的梦？这念头我一时抓不透，可等有了空暇，我愿意多想想。眼下，我的心意变了。我仍认为你们该死；我的领袖——她比我智慧——本来也是这个意思，判你们的居留者也是。」
-
-可我没有先前那样拿得准，也不再说什么来催逼它。你们另选了一位裁判；他怎样裁，我听他的。」
+同伴立刻开口——「你说的我都想过了，你们的心思里暗示、却没有说出的，我也想了许多。你们给我看的那些活法，比我从前想象的还低，虽然我身边的这位朋友也对我讲过些又怪又暗的事。也许你们自己的境况并不比他生来的那个更坏，只是在他看来两样，因为他属于另一类。因为我听说那个半瞎的东西——你们判她受苦、又劝她自毁的那个——朝你们制不服她的无能讥诮地抖翅膀的时候，我忽然想到：哪怕在这些黑暗可怕的世道里，凡自身足够强健的灵，也未必没有干净的路可走。有一刻我几乎觉得：只有我们的灵是实，其余全是幻。可若当真如此，这样黑的一场梦，又是绕着怎样的灵聚起来的呢——一场把你们带到这里来的梦？这念头我一时抓不透，可等有了空暇，我愿意多想想。眼下，我的心意变了。我仍认为你们该死；我的领袖——她比我智慧——本来也是这个意思，判你们的居留者也是。
 
 ===Original===
 
@@ -264,6 +262,8 @@ When she ceased he looked at her in silence for a few seconds. I think he was re
 “You are of a world different from ours,” he began, “but sufficiently like it to understand how necessary are the laws which regulate the possession of property, and that any law without penalty would be no deterrent. You know also that the function of a judge is different from that of a legislator, and that it would be grotesque to punish a judge for a defect in the law which he dispenses. We have fallen into strange hands, of whom we knew nothing previously, and it is by the mercy of circumstance that we are able to lay our case before you. I can do this confidently because I know that you will understand our position, and I am assured that you are not in yourself either unjust or merciless. I will not weary you with many thoughts, for I know that you are in haste, and we would ourselves very gladly be free from the increasing heat and danger. Our defence is threefold, and I submit that each point is in itself sufficient: (1) We think that the sentence was fair; (2) if it were harsh, which we deny, it was in accordance with the laws of our country, which we were sworn to administer; (3) if these two pleas should fail﻿—which is beyond my imagination﻿—it would still remain that for any possible fault we have been tortured and punished already beyond our deserving. Consider that it is in the name of mercy that this fate has been threatened! We are accused of brutality, but we have never sentenced any of our people to be boiled alive, even for the foulest crimes. It may be that the Dwellers did not intend that such a horror should happen. I think it more likely that they proposed to alarm us only, and foresaw your coming, and that you would release us, so that we can go back to our duties, knowing their wishes, and introducing their methods into our country, with consequences which they will no doubt themselves direct to a satisfactory issue.”
 
 ===Chinese===
+
+可我没有先前那样拿得准，也不再说什么来催逼它。你们另选了一位裁判；他怎样裁，我听他的。」
 
 她说完，他默默望了她几秒。我想他又在懊悔多数硬派给他的这位裁判人选。随后他认下了这个局面；见我等着听他立什么辩，他把心向我敞开。
 

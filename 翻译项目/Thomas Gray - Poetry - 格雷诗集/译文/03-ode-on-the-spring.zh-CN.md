@@ -106,7 +106,7 @@ Some show their gaily-gilded trim
 Quick-glancing to the sun.6
 
 ===Chinese===
-忧劳的操劳之手歇了；
+忧虑那辛劳之手已歇；
 
 喘息的畜群安歇了；
 
@@ -196,7 +196,7 @@ We frolic, while 'tis May.
 
 可怜的道学家！你又是什么？
 
-一只孤零零的苍蝇！
+一只孤零零的飞虫！
 
 你的欢乐没有闪光的雌性来分享，
 

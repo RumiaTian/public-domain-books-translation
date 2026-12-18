@@ -58,7 +58,8 @@ It was beautifully proportioned, that tower, swelling out to a larger girth a li
 As I stood looking up at it, I wondered whether I ought to tell even Blake about it; whether I ought not to go back across the river and keep that secret as the mesa had kept it. When I at last turned away, I saw still another canyon branching out of this one, and in its wall still another arch, with another group of buildings. The notion struck me like a rifle ball that this mesa had once been like a beehive; it was full of little cliff-hung villages, it had been the home of a powerful tribe, a particular civilization.
 
 ===Chinese===
-我站在那里仰望它，心里却踌躇起来：这事我该不该就连布雷克也告诉他呢？我该不该回到河对岸去，把这个秘密守住，就像台地一直守着它那样？等我终于转身要走的时候，我又看见从这条峡谷里还分出另一条峡谷，而在它崖壁上，又是一个石洞，又有一群落落在一起的屋宇。一个念头像步枪子弹一样击中了我：这座台地从前一定像一座蜂房；它里头密密麻麻全是这种悬在崖壁上的小村落，它曾是一个强悍的部族、一个独特的文明的家园。
+
+我站在那里仰望它，心里却踌躇起来：这事我该不该就连布雷克也告诉他呢？我该不该回到河对岸去，把这个秘密守住，就像台地一直守着它那样？等我终于转身要走的时候，我又看见从这条峡谷里还分出另一条峡谷，而在它崖壁上，又是一个石洞，又有一群簇拥在一起的屋宇。一个念头像步枪子弹一样击中了我：这座台地从前一定像一座蜂房；它里头密密麻麻全是这种悬在崖壁上的小村落，它曾是一个强悍的部族、一个独特的文明的家园。
 
 ===Original===
 That night when I got home Blake was on the riverbank waiting for me. I told him I’d rather not talk about my trip until after supper﻿—that I was beat out. I think he’d meant to upbraid me for sneaking off, but he didn’t. He seemed to realize from the first that this was a serious matter to me, and he accepted it in that way.

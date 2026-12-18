@@ -6,7 +6,7 @@ Kenneth Harper gazed slowly around his office. A smile of satisfaction wreathed 
 He walked around the room and fingered with almost loving tenderness the newly installed apparatus. He adjusted and readjusted the examining-table of shining nickel and white enamel which had arrived that morning from New York. He arranged again the black leather pads and cushions. With his handkerchief he wiped imaginary spots of dust from the plate glass door and shelves of the instrument case, though his sister Mamie had polished them but half an hour before until they shone with crystal clearness. Instrument after instrument he fondled with the air of a connoisseur examining a rare bit of porcelain. He fingered critically their various parts to see if all were in perfect condition. He tore a stamp from an old letter and placed it under the lens of the expensive microscope adjusting and readjusting until every feature of the stamp stood out clearly even to the most infinite detail. He raised and lowered half a dozen times or more the lid of the nickelled sterilizer. He set at various angles the white screen which surrounded the examining-table, viewed it each time from different corners of the room, and rearranged it until it was set just right. He ran his hand over the card index files in his small desk. He looked at the clean white cards with the tabs on them—the cards which, though innocent now of writing, he hoped and expected would soon be filled with the names of innumerable sick people he was treating.
 
 ===Chinese===
-肯尼思·哈珀缓缓环顾自己的诊所，一脸满意的笑，映出他内心的踏实。他觉得自己像一个长跑者，历经许多里煎熬的奔逐之后，终于望见前方那梦寐以求的终点。肯尼思累了，可他全不在意这疲惫。两周的辛苦操劳，数不清的烦扰，似无止境的拖延——这一切如今都消融在弥漫他全身的那股暖意里，被忘得一干二净。他，肯尼思·B. 哈珀医学博士，如今已准备好迎接那一流他确信即将涌来的病人。
+肯尼思·哈珀缓缓环顾自己的诊所，一脸满意的笑，映出他内心的踏实。他觉得自己像一个长跑者，历经许多英里煎熬的奔逐之后，终于望见前方那梦寐以求的终点。肯尼思累了，可他全不在意这疲惫。两周的辛苦操劳，数不清的烦扰，似无止境的拖延——这一切如今都消融在弥漫他全身的那股暖意里，被忘得一干二净。他，肯尼思·B. 哈珀医学博士，如今已准备好迎接那源源不断、他确信即将涌来的病人。
 
 他在屋里踱来踱去，几乎是带着爱怜的柔情，抚摸着新装的器械。那张从纽约那天早上运到的检查台，闪亮的镀镍白搪瓷，他调了又调。他把黑色皮革的软垫、靠枕又整理了一遍。他用帕子去擦器械柜那玻璃门和搁架上并不存在的灰——其实半小时前妹妹玛米才擦过它们，已擦得水晶般透亮。一件又一件器械，他以鉴赏家端详一件稀世瓷器的神气把玩，挑剔地拨弄各处零件，看是否都在最佳状态。他从一封旧信上撕下一枚邮票，放到那台昂贵显微镜的镜头下，调了又调，直到邮票的每一处细节都纤毫毕现。他把那镀镍消毒器的盖子提起来又放下去，少说也有六七回。他把围着检查台的那道白色屏风摆出各种角度，每次都从屋里不同的角落审视一番，再重新摆过，直到摆得恰到好处。他用手抚过小书桌里那套卡片索引，望着那些干净雪白、带着标签的卡片——这些卡片此刻虽是一片空白，他却满怀希望、满怀期待，盼着它们很快就会写满他所诊治的无数病人的名字。
 
@@ -40,7 +40,7 @@ The reception room was as pleasing to him as he sat there as had been the privat
 Kenneth felt that he had good reason to feel content with the present outlook. He lighted a cigarette and settled himself more comfortably in the deep chair and let his mind wander over the long trail he had covered. He thought of the eight happy years he had spent at Atlanta University—four of high school and four of college. He remembered gratefully the hours of companionship with those men and women who had left comfortable homes and friends in the North to give their lives to the education of coloured boys and girls in Georgia. They were so human—so sincere—so genuinely anxious to help. It wasn’t easy for them to do it, either, for it meant ostracism and all its attendant unpleasantnesses to teach coloured children in Georgia anything other than industrial courses. And they were so different from the white folks he knew in Central City. Here he had always been made to feel that because he was a “nigger” he was predestined to inferiority. But there at Atlanta they had treated him like a human being. He was glad he had gone to Atlanta University. It had made him realize that all white folks weren’t bad—that there were decent ones, after all.
 
 ===Chinese===
-肯尼思觉得自己有充分的理由为眼前的一切感到满意。他点上一支烟，在深陷的椅里坐得更舒服些，任思绪沿着自己走过的那条长路漫游。他想起在亚特兰大大学度过的八个快活年头——四年中学、四年大学。他怀着感激，想起与那些男女相处的时光，他们抛下北方舒适的家和朋友，把一生献给佐治亚有色人（coloured）[1]子弟的教育。他们是那样有人情味——那样真诚——那样真心实意地想帮人。可这事对他们并不容易，因为在佐治亚教有色人孩子念任何技艺课程以外的东西，都意味着被排挤，以及随之而来种种不快。他们又和他所熟识的中央城的白人如此不同。在这里，他向来被灌输这样一件事：因为他是个「黑鬼（nigger）」[2]，他天生就低人一等。可在亚特兰大，人家把他当一个人看待。他庆幸自己上了亚特兰大大学。这让他明白，白人不全是坏人——到底还是有正派人的。
+肯尼思觉得自己有充分的理由为眼前的一切感到满意。他点上一支烟，在深陷的椅里坐得更舒服些，任思绪沿着自己走过的那条长路漫游。他想起在亚特兰大大学度过的八个快活年头——四年中学、四年大学。他怀着感激，想起与那些男女相处的时光，他们抛下北方舒适的家和朋友，把一生献给佐治亚有色人（coloured，注：成书年代拼写，指美国黑人，属历史语境下的标准称谓）子弟的教育。他们是那样有人情味——那样真诚——那样真心实意地想帮人。可这事对他们并不容易，因为在佐治亚教有色人孩子念任何技艺课程以外的东西，都意味着被排挤，以及随之而来种种不快。他们又和他所熟识的中央城的白人如此不同。在这里，他向来被灌输这样一件事：因为他是个「黑鬼（nigger，注：白人种族主义贬语，作者怀特借以揭露南方种族压迫，译文保留贬义冲击力）」，他天生就低人一等。可在亚特兰大，人家把他当一个人看待。他庆幸自己上了亚特兰大大学。这让他明白，白人不全是坏人——到底还是有正派人的。
 
 ===Original===
 And then medical school in the North! How eagerly he had looked forward to it! The bustle, the air of alert and eager determination, the lovely old ivied walls of the buildings where he attended classes. He laughed softly to himself as he remembered how terribly lonesome he had been that first day when as an ignorant country boy he found himself really at a Northern school. That had been a hard night to get through. Everybody had seemed so intent on doing something that was interesting, going so rapidly towards the places where those interesting things were to take place, greeting old friends and acquaintances affectionately and with all the boisterous bonhomie that only youth, and college youth at that, seem to be able to master. It had been a bitter pill for him to swallow that he alone of all that seething, noisy, tremendous mass of students, was alone—without friend or acquaintance—the one lonely figure of the thousands around him.
@@ -56,7 +56,7 @@ That hadn’t lasted long though. Good old Bill Van Vleet! That’s what having 
 His friendship with Van Vleet seemed to Kenneth now almost like the memory of a pleasant dream on awaking. Even then it had often seemed but a fleeting, evanescent experience a wholly temporary arrangement that was intended to last only through the four years of medical school. Those times when Bill had invited him to spend Christmas holidays at his home they had been hard invitations to get out of. Bill had been sincere enough, no doubt of that. But Bill’s father—his mother—their friends—would they—old Pennsylvania Dutch family that they were would they be as glad to welcome a Negro into their home? He had always been afraid to take the chance of finding that they wouldn’t. Decent enough had they been when Bill introduced him to them on one of their visits to Philadelphia. But—and this was a big “but”—there was a real difference between being nice to a coloured friend of Bill’s at school and treating that same fellow decently in their own home. Kenneth was conscious of a vague feeling even now that he had not treated them fairly in judging them by the white people of Central City. Yet, white folks were white folks—and that’s that! Hadn’t his father always told him that the best way to get along with white people was to stay away from them and let them alone as much as possible?
 
 ===Chinese===
-如今在肯尼思看来，他和范·弗利特的友谊几乎像是一场醒来后犹记的愉快梦境。即便在当时，它也常显得不过是一段飘忽、转瞬即逝的经历，一种纯粹临时的安排，原本就只打算维持医学院那四年。那几次比尔邀他去家里过圣诞假期，他都很难推脱。比尔的诚意是毋庸置疑的。可比尔的父亲——他母亲——他们的亲友——他们会——他们那样一个宾夕法尼亚荷兰裔的老世家——会乐意欢迎一个黑人（Negro）[3]进他们的家门吗？他始终不敢冒这个险去试他们会不会。比尔带他在费城和他们见面时，他们待他倒也算体面。但是——这个「但是」分量不轻——在学校里对比尔的有色人朋友客气，和在自己家里同样体面地待这个人，这中间有天壤之别。即便到现在，肯尼思也隐隐觉得，自己拿中央城的白人来揣度他们，对他们并不公平。然而，白人终归是白人——就是这样！他父亲不是一向告诉他，和白人相处的最好办法，就是尽量躲着他们、别去招惹他们吗？
+如今在肯尼思看来，他和范·弗利特的友谊几乎像是一场醒来后犹记的愉快梦境。即便在当时，它也常显得不过是一段飘忽、转瞬即逝的经历，一种纯粹临时的安排，原本就只打算维持医学院那四年。那几次比尔邀他去家里过圣诞假期，他都很难推脱。比尔的诚意是毋庸置疑的。可比尔的父亲——他母亲——他们的亲友——他们会——他们那样一个宾夕法尼亚荷兰裔的老世家——会乐意欢迎一个黑人（Negro，注：1920年代美国对黑人的标准中性称谓，与贬语 nigger 区别）进他们的家门吗？他始终不敢冒这个险去试他们会不会。比尔带他在费城和他们见面时，他们待他倒也算体面。但是——这个「但是」分量不轻——在学校里对比尔的有色人朋友客气，和在自己家里同样体面地待这个人，这中间有天壤之别。即便到现在，肯尼思也隐隐觉得，自己拿中央城的白人来揣度他们，对他们并不公平。然而，白人终归是白人——就是这样！他父亲不是一向告诉他，和白人相处的最好办法，就是尽量躲着他们、别去招惹他们吗？
 
 ===Original===
 Through his mind passed memories of the many conversations he had had with his father on that subject. Especially that talk together before he had gone away to medical school. He didn’t know then it was the last time he would see his father alive. He had had no way of knowing that his father, always so rugged, so buoyantly healthy, so uncomplaining, would die of appendicitis while he, Kenneth, was in France. If he had only been at home!
@@ -66,7 +66,7 @@ He’d have known it wasn’t a case of plain cramps, as that old fossil, Dr. Be
 ===Chinese===
 他脑中掠过他和父亲就这事进行过的许多次谈话的记忆。尤其是他离家上医学院之前，父子俩的那一席谈。那时他不知道，这将是父亲生前他和父亲最后一次见面。他无从知道，一向那么壮实、那么精神、那么从不叫苦的父亲，会在他身在法国时死于阑尾炎。要是他那时在家就好了！
 
-他就会知道那不是普通的腹绞痛，像那个老古董贝内特医生所说的那样。他父亲在他们最后那次谈话里，是怎么原原本本讲他在南方的人生哲学的来着？大意是这样：任何一个黑人（Negro），只要管好自己的事，在南方就能平安无事，不惹麻烦。有色人不论地位如何，都得坐吉姆·克劳（Jim Crow）[4]隔离车厢，不能投票，不能用公共图书馆，以及种种其他——这不幸运，有时也极不痛快、极不舒服。私刑（lynching）也是坏事。可只有坏黑人才会遭私刑。再说，这些毕竟不是生活的全部。布克·华盛顿是对的。那些老是嚷着要权利的人是错的。学一门手艺或一份专业。置一个家。置一点产业。存一笔银行存款。做点事！做个人物！等到有足够多的黑人都到了那一步，选票以及现在被剥夺的其他一切，自然就来了。白人到那时就会看见，黑人是配得上那些权利和特权的，会心甘情愿、高高兴兴地给他，不用他开口。这就是他的想法。所以当比尔·范·弗利特拉他一起去吃饭或看戏时，他总能找出些个借口，比尔信也好不信也好，都得收下。好老比尔！在那些大体快活的日子里，他们谁也不知道，命运为他们两人都安排了什么。
+他就会知道那不是普通的腹绞痛，像那个老古董贝内特医生所说的那样。他父亲在他们最后那次谈话里，是怎么原原本本讲他在南方的人生哲学的来着？大意是这样：任何一个黑人（Negro），只要管好自己的事，在南方就能平安无事，不惹麻烦。有色人不论地位如何，都得坐吉姆·克劳（Jim Crow，注：美国南方以法律强制实施的种族隔离制度通称）隔离车厢，不能投票，不能用公共图书馆，以及种种其他——这不幸运，有时也极不痛快、极不舒服。私刑（lynching）也是坏事。可只有坏黑人才会遭私刑。再说，这些毕竟不是生活的全部。布克·华盛顿是对的。那些老是嚷着要权利的人是错的。学一门手艺或一份专业。置一个家。置一点产业。存一笔银行存款。做点事！做个人物！等到有足够多的黑人都到了那一步，选票以及现在被剥夺的其他一切，自然就来了。白人到那时就会看见，黑人是配得上那些权利和特权的，会心甘情愿、高高兴兴地给他，不用他开口。这就是他的想法。所以当比尔·范·弗利特拉他一起去吃饭或看戏时，他总能找出些个借口，比尔信也好不信也好，都得收下。好老比尔！在那些大体快活的日子里，他们谁也不知道，命运为他们两人都安排了什么。
 
 ===Original===
 Neither of them had known that the German Army was going to sweep down through Belgium. Nor did they know that Bill was fated to end his short but brilliant career as an aviator in a blazing, spectacular descent behind the German lines, the lucky shot of a German antiaircraft gun.
@@ -84,7 +84,7 @@ Kenneth lighted another cigarette and draped his legs over the arm of the chair.
 That had been some exciting ride across. And then the Meuse, the Argonne, then Metz. God, but that was a terrible nightmare! Right back of the lines had he been assigned. Men with arms and legs shot off. Some torn to pieces by shrapnel. Some burned horribly by mustard gas. The worse night had been when the Germans made that sudden attack at the Meuse. For five days they had been fighting and working. That night he had almost broken down. How he had cursed war! And those who made war. And the civilization that permitted war—even made it necessary. Never again for him! Seemed like a horrible dream—a nightmare worse than any he had ever known as a boy when he’d eaten green apples or too much mince pie.
 
 ===Chinese===
-肯尼思又点了一支烟，把腿搭在椅子扶手上。如今这一切都过去了，回想起来倒也不坏。尤其是当兵那一段。他离开贝尔维尤才一周，就有了去迪莫伊纳斯黑人军官训练营的机会。医疗队的少尉军衔。然后是在厄普顿营长达数月的训练和苦干，偶尔去一趟纽约算是调剂。他被分到第九十二师三六七团，算是走运。能在纽约这样一座真正的城市附近，挺好。
+肯尼思又点了一支烟，把腿搭在椅子扶手上。如今这一切都过去了，回想起来倒也不坏。尤其是当兵那一段。他离开贝尔维尤才一周，就有了去迪莫伊纳斯黑人军官训练营的机会。医疗队的中尉军衔。然后是在厄普顿营长达数月的训练和苦干，偶尔去一趟纽约算是调剂。他被分到第九十二师三六七团，算是走运。能在纽约这样一座真正的城市附近，挺好。
 
 渡海过去那一程可是够惊心动魄的。然后是默兹、阿尔贡，然后是梅斯。天哪，那真是一场可怖的噩梦！他被派到了紧贴前线的地方。断臂缺腿的伤兵，有的被弹片撕成了碎块，有的被芥子气烧得惨不忍睹。最糟的是德军在默兹突然发起进攻那一夜。他们已经连战连干了五天。那一夜他几乎要垮掉。他那时是怎样诅咒战争啊！诅咒那些发动战争的人。诅咒那个容许战争——甚至使战争成为必然的文明。他这辈子再不要了！那就像一场可怖的梦——一个比他小时候吃了青苹果或太多肉馅饼之后所做的任何噩梦都更可怕的噩梦。
 
@@ -94,7 +94,7 @@ That awful experience he had soon relegated to the background of his mind. Espec
 And now, Central City again. It was good to get back. Four—eight—sixteen years had he spent in preparation. Now he was all ready to get to work at his profession. For a time he’d have to do general practising. Had to make money. Then he’d specialize in surgery—major surgery. Soon’s he got enough money ahead, he’d build a sanitarium. Make of it as modern a hospital as he could afford. He’d draw on all of South Georgia for his patients. Nearest one now is Atlanta. All South Georgia—most of Florida—even from Alabama. Ten years from now he’d have a place known and patronized by all the coloured people in the South. Something like the Mayo Brothers up in Rochester, Minnesota!
 
 ===Chinese===
-那段可怕的经历，他很快便压到了心底。尤其是在巴黎大学（Sorbonne）度过那蒙福的六个月里。那也是费了好大劲才办成的事。他们不愿任何黑人留在法国。他们大呼小叫，又搬出成里成里长的繁文缛节。可他不理会那些叫嚷，把那些繁文缛节一一解开。
+那段可怕的经历，他很快便压到了心底。尤其是在巴黎大学（Sorbonne）度过那蒙福的六个月里。那也是费了好大劲才办成的事。他们不愿任何黑人留在法国。他们大呼小叫，又搬出连绵数英里的繁文缛节。可他不理会那些叫嚷，把那些繁文缛节一一解开。
 
 如今，又回到中央城了。能回来真好。四——八——十六年，他一路为之准备。如今他一切就绪，要开始行医了。有一阵子他还得做全科。得赚钱。然后他要做外科——做大手术。一旦手头攒够了钱，他就盖一所疗养院，把它办成他能负担得起的最现代化的医院。整个南佐治亚的病人都会被他吸引来。如今离这儿最近的大医院是亚特兰大。整个南佐治亚——大半个佛罗里达——甚至阿拉巴马。不出十年，他这一处地方，南方所有的有色人都会知道、都会来求医。就像明尼苏达州罗切斯特的梅奥兄弟那样！
 
@@ -110,7 +110,7 @@ Kenneth, aroused suddenly from his retrospection and daydreams, jumped at the un
 
 肯尼思正沉在回忆和白日梦里，被身后这突如其来的声音一吓，跳了一下。是他弟弟鲍勃。他为自己竟被吓了一跳，略带些不好意思地笑了。鲍勃不等他答话，便走进屋里，面对着肯尼思坐在桌沿上。
 
-「是啊！事情进展得相当不错。如今万事俱备，只欠病人。可我相信，病人也很快就来了，」肯尼思满怀信心地答道。他接着兴致勃勃地讲起鲍勃进来时他正在搭建的那些空中楼阁——他要盖的那所医院——他计划每年去参加州医学大会，好和佐治亚其他有色人医生订立合约——来年他打算走访中央城方圆百里之内所有有色人医生，争取他们的支持。他还讨论起给医院起名的事。叫「哈珀疗养院」如何？还是「中央城医院」更好些？或者「南佐治亚医院」？
+「是啊！事情进展得相当不错。如今万事俱备，只欠病人。可我相信，病人也很快就来了，」肯尼思满怀信心地答道。他接着兴致勃勃地讲起鲍勃进来时他正在搭建的那些空中楼阁——他要盖的那所医院——他计划每年去参加州医学大会，好和佐治亚其他有色人医生订立合约——来年他打算走访中央城方圆百英里之内所有有色人医生，争取他们的支持。他还讨论起给医院起名的事。叫「哈珀疗养院」如何？还是「中央城医院」更好些？或者「南佐治亚医院」？
 
 ===Original===
 On and on Kenneth rambled, talking half to Bob, half in audible continuation of his reverie before Bob had entered. But Bob wasn’t listening to him. On his face was the usual half-moody, half-discontented expression which Kenneth knew so well. Bob was looking down the dusty expanse of the road which bore rather poorly the imposing title of State Street. The house was located at the corner of Lee and State Streets. It was set back about fifty feet from the streets, and the yard outside showed the work of one who loved flowers. There was an expanse of smooth lawn, dotted here and there with flowering beds of pansies, of nasturtiums. There were several abundantly laden rosebushes and two of “cape jessamine” that filled the air with an intoxicating, almost cloying sweetness.
@@ -152,7 +152,7 @@ Kenneth laughed easily, almost as though a five-year-old had asked some exceedin
 ===Chinese===
 肯尼思说个不停，讲着他要把自己的医院影响力扩展到整个南方的种种计划。鲍勃一心想着自己的心事，几乎没听进去多少。忽然他打断了肯尼思，尖锐地抛出一个问题。
 
-「肯，你干嘛回中央城来？」他问。他不等回答，接着往下说：「要是我有你那些去北方、去法国读书的机会，住在一个你用不着成天提心吊胆怕招惹那些穷白佬（Crackers）[5]的地方，我宁肯干别的任何事，也不愿回到这个烂地方来过下半辈子。」
+「肯，你干嘛回中央城来？」他问。他不等回答，接着往下说：「要是我有你那些去北方、去法国读书的机会，住在一个你用不着成天提心吊胆怕招惹那些穷白佬（Crackers，注：美国南方贫苦白人的贬称，带阶级与种族双重意味）的地方，我宁肯干别的任何事，也不愿回到这个烂地方来过下半辈子。」
 
 肯尼思轻松地笑了笑，仿佛一个五岁孩子问了什么极其愚蠢的问题。
 
@@ -289,17 +289,3 @@ It was a happy and reasonably prosperous, intelligent family group—one that ca
 一家四口坐下吃晚饭。除了肯尼思如何把开业这事办成这一桩眼前的当务之急外，别的难题都被抛到了脑后。他们热切地谈着他的计划、他的前景、他的抱负。鲍勃一言不发，直到大家把话题转到了他身上，谈他来年秋天复学的事——如今肯尼思回来了，正好把乔·哈珀遗产中剩余的那些细枝末节料理完……
 
 这是一个快活、相当殷实、又聪明的一家子——这样的家庭，在南方可以找到许许多多。
-
----
-
-> 译注：
->
-> [1] **coloured（有色人）**：本书成书年代的拼写形式，指美国黑人；当时的标准称谓，无贬义。作者怀特在使用此类历史用语时，意在揭露种族隔离社会的语境，译本予以保留并加注说明。
->
-> [2] **nigger（黑鬼）**：白人种族主义贬语。本书作者怀特是 NAACP 领袖、黑人平权活动家，有意在叙事中保留此类词语以揭露南方种族压迫的现实，故译文不软化其贬义冲击力，并加注说明。
->
-> [3] **Negro（黑人）**：本书成书年代（1924）对黑人的标准称谓，叙述及黑人角色用语，为历史语境下的中性词；与白人种族主义贬语 nigger 区别。译文保留原文以存历史语境。
->
-> [4] **Jim Crow（吉姆·克劳）**：美国南方种族隔离制度的通称，源自十九世纪一首贬抑黑人的滑稽歌谣；本书时代指南方各州以法律强制实施的种族隔离体系，包括隔离公共设施、剥夺投票权等。
->
-> [5] **Cracker（穷白佬）**：美国南方贫苦白人的贬称，语源或与赶牲口时的鞭声有关；书中由黑人角色说出，带阶级与种族双重意味。

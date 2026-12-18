@@ -184,8 +184,6 @@ Here the conversation closed; but it was useless trying to talk of anything else
 
 「它们一定会来，」乔治正色道，「只是眼下要保它们来，还差几分把握。明天，希格斯或许能助我一臂之力。」
 
----
-
 ===Original===
 
 “Now what,” said Panky as they went upstairs, “does that woman mean﻿—for she means something? Black and white horses indeed!”

@@ -30,9 +30,9 @@ Arthur looked, and drew at the caitiff who went afoot beside Atra, and Birdalone
 
 紧接着又来了四人同行，其中一个瘦骨嶙峋的中年汉子正说道：“倒不在乎咱们路上要走多久，关键是到了窝里之后怎么收场。这可不像抢一群牛，大伙儿分起来容易；这帮白生生的两条腿牲口，啃一口还照样能留着玩，分赃时准得闹内讧。你们瞧瞧，这还没到家呢不就已经闹起来了：咱们硬是让三个最精壮的弟兄下马步行，就为了叫这三个白皮贱货每人独占一匹马，不然那帮家伙早为了谁能在马鞍前头搂一个姑娘而打起来了——真是一帮蠢货！”
 
-他身旁几人哄笑起来，一个年轻人朝他抛了句粗俗玩笑，鸟独与亚瑟没听真切意思，只听那几人又是一阵大笑，随即那一队也过去了。紧接着后面跟来更大一队人马，约莫十来个，个个也在嘻嘻哈哈地嘲弄；而在他们正中间，清清楚楚可见三个女子跨坐马背，脚踝在马腹底下被绳索拧绑在一起，双手反剪在身后：最前头是依然一身黑衣的阿特拉，其次是身着麦黄色长裙的奥蕾亚，最后是一身绿衣的维里迪斯。阿特拉端坐马上，直视前方；奥蕾亚拼命低垂着头，一头长长的红发披散遮住脸庞；唯独维里迪斯已经昏厥过去，全靠左右各一名歹徒架着才没从马鞍上栽下来。她们衣衫倒还算齐整，只是不知哪个恶棍撕破了维里迪斯长裙的前襟，把布料扯了下来，露出她半边光裸的左肩。
+他身旁几人哄笑起来，一个年轻人朝他抛了句粗俗玩笑，鸟独与亚瑟没听真切意思，只听那几人又是一阵大笑，随即那一队也过去了。紧接着后面跟来更大一队人马，约莫十来个，个个也在嘻嘻哈哈地嘲弄；而在他们正中间，清清楚楚可见三个女子跨坐马背，脚踝在马腹底下被绳索拧绑在一起，双手反剪在身后：最前头是依然一身黑衣的阿特拉，其次是身着麦黄色长裙的奥蕾亚，最后是一身绿衣的薇里迪丝。阿特拉端坐马上，直视前方；奥蕾亚拼命低垂着头，一头长长的红发披散遮住脸庞；唯独薇里迪丝已经昏厥过去，全靠左右各一名歹徒架着才没从马鞍上栽下来。她们衣衫倒还算齐整，只是不知哪个恶棍撕破了薇里迪丝长裙的前襟，把布料扯了下来，露出她半边光裸的左肩。
 
-亚瑟定睛一望，拉弓瞄准了走在阿特拉马旁步行的那名歹徒，鸟独则瞄准了维里迪斯身旁那名——她早就料定亚瑟的箭会射向何方。两张弓几乎在同一声弦响中撒放；两名歹徒应声毙命倒地，其余人惊愕之下挤成一团，随即纷纷朝两侧灌木丛散逃；往北逃去的那几个中，有两人因亚瑟一身绿甲掩映，竟全然没瞧见他，直到利剑加身才察觉死期已至。紧接着亚瑟冲入敌群，虽有三人围攻上来，却丝毫撑不住几合——他们的兵刃根本砍不透仙境甲胄，而他手中的林间利剑却劈皮甲、断锁甲，直透皮肉骨骼：他招招力沉势猛，转眼间三人便全都倒地打滚。
+亚瑟定睛一望，拉弓瞄准了走在阿特拉马旁步行的那名歹徒，鸟独则瞄准了薇里迪丝身旁那名——她早就料定亚瑟的箭会射向何方。两张弓几乎在同一声弦响中撒放；两名歹徒应声毙命倒地，其余人惊愕之下挤成一团，随即纷纷朝两侧灌木丛散逃；往北逃去的那几个中，有两人因亚瑟一身绿甲掩映，竟全然没瞧见他，直到利剑加身才察觉死期已至。紧接着亚瑟冲入敌群，虽有三人围攻上来，却丝毫撑不住几合——他们的兵刃根本砍不透仙境甲胄，而他手中的林间利剑却劈皮甲、断锁甲，直透皮肉骨骼：他招招力沉势猛，转眼间三人便全都倒地打滚。
 
 ===Original===
 Even therewith the seven who had passed on had turned back and were come on him a-horseback; and hard had it gone with him, despite of his might and his valour and the trustiness of Habundia’s mail. But meanwhile Birdalone had run to Viridis, who had fallen a dead weight aside of her horse, and lay half hanging by the bonds of her ankles. Birdalone swiftly cut the cords both of her feet and her hands, and drew her off her horse as best she might, and laid her down on the grass; and then ran to Arthur sword aloft, just as his new battle was at point to begin.
@@ -41,11 +41,11 @@ But as she ran it came into her mind in a twinkling that her sword would be but 
 
 Yet was not the wood-wife’s promise unavailing, for even while the voice of the horn was in the air, the way and thickets were alive with men-at-arms, green-clad as those twain, who straightway fell on the caitiffs, and with Arthur to help, left not one of them alive. Then went some to Viridis, and raised her up, and so dealt with her that she came to herself again; and the like they did by Birdalone, and she stood, and looked about confusedly, but yet saw this, that they had gotten the victory. Some went withal to Aurea, and cut her bonds and took her off her horse and set her on the ground; and she was all bewildered, and knew not where she was.
 ===Chinese===
-就在这当口，先前骑过去的那七名匪徒闻变调转马头，策马回扑亚瑟；哪怕他神力盖世、勇武过人，又有哈本迪亚的宝甲护身，以寡敌众也险些陷入苦战。与此同时，鸟独已奔到维里迪斯身旁——维里迪斯失了支撑，死沉沉地歪倒在马侧，全靠脚踝的绳索半吊着。鸟独飞快割断她手脚上的绳索，竭尽全力将她抱下马背放到草地上，随即高举长剑奔向亚瑟，恰逢他新一轮恶战即将开场。
+就在这当口，先前骑过去的那七名匪徒闻变调转马头，策马回扑亚瑟；哪怕他神力盖世、勇武过人，又有哈本迪亚的宝甲护身，以寡敌众也险些陷入苦战。与此同时，鸟独已奔到薇里迪丝身旁——薇里迪丝失了支撑，死沉沉地歪倒在马侧，全靠脚踝的绳索半吊着。鸟独飞快割断她手脚上的绳索，竭尽全力将她抱下马背放到草地上，随即高举长剑奔向亚瑟，恰逢他新一轮恶战即将开场。
 
 可她刚跑出两步，电光石火间忽然想起自己剑术尚弱，而那只号角正挂在颈间。于是她刹住脚步，举起号角抵住双唇用力一吹；那象牙号角发出一声悠长奇异、宛如歌声般的鸣响。可就在号角尚在她唇边之际，一名匪徒已策马冲到她面前，暴喝道：“哈，女巫！该死的绿女巫！”说着从马鞍上俯身挥剑狠狠劈下，正中她的头盔；尽管那剑刃砍不破这顶神妙头盔，震力仍震得她晕厥倒地、不省人事。
 
-然而林中妇人的诺言绝非虚妄：号角余音尚在林间回荡，小径与灌木丛中便瞬间涌出无数身穿绿甲的武士，装束一如他二人，当即扑向那群匪徒，与亚瑟里应外合，将匪徒斩尽杀绝、不留一个活口。随后几名武士走上前扶起维里迪斯，细心救治使她苏醒过来；他们也同样救醒了鸟独，鸟独站起身迷糊地环顾四周，总算看清他们已大获全胜。另有几人走向奥蕾亚，割断她的绳索，扶她下马站在地上；她神情恍惚，完全不知自己身在何处。
+然而林中妇人的诺言绝非虚妄：号角余音尚在林间回荡，小径与灌木丛中便瞬间涌出无数身穿绿甲的武士，装束一如他二人，当即扑向那群匪徒，与亚瑟里应外合，将匪徒斩尽杀绝、不留一个活口。随后几名武士走上前扶起薇里迪丝，细心救治使她苏醒过来；他们也同样救醒了鸟独，鸟独站起身迷糊地环顾四周，总算看清他们已大获全胜。另有几人走向奥蕾亚，割断她的绳索，扶她下马站在地上；她神情恍惚，完全不知自己身在何处。
 
 ===Original===
 But Arthur, when he saw Birdalone on her feet, and unhurt by seeming, went to Atra, and cut her bonds and loosed her, and set her on the earth, all without a word, and then stood before her shyly. Came the colour back into her face therewith, and she flushed red, for she knew him despite his outlandish green war-harness, and she reached out her hand to him, and he knelt before her and took her hand and kissed it. But she bent over him till her face was anigh his, and he lifted up his face and kissed her mouth. And she drew aback a little, but yet looked on him earnestly, and said: Thou hast saved my life, not from death indeed, but from a loathsome hell; I may well thank thee for that. And O, if my thanks might be fruitful to thee! And her bosom heaved, and the sobs came, and the tears began to run down her cheeks. And he hung his head before her. But in a while she left weeping, and turned about her face and looked round the field of deed; and she said: Who is yonder slim green warrior who hath even now knelt down by Viridis? Is it not a woman? Arthur reddened: Yea, said he; it is Birdalone. Thy love? she said. He said swiftly: Yea, and thy friend, and this time thy deliverer. So it is, she said. It is five years since I beheld her. My heart yearns for her; I shall rejoice at the meeting of us.
@@ -60,9 +60,9 @@ Therewith was Arthur on him and cutting his bonds, and when he was loose they fe
 
 With that word she looked kindly on Arthur, and again they laughed all three; though forsooth they were well-nigh weeping-ripe; one for joy, and that was Hugh; one for memory of the days gone by; and one for the bitterness of love that should never be rewarded; albeit dear even unto her was the meeting of friends and the glory of forgiveness and the end of enmity.
 ===Chinese===
-而亚瑟见鸟独已站起身、似乎并未受伤，便走到阿特拉马前，一言不发地割断她的绳索扶她下马站稳，随即羞怯地立在她面前。阿特拉脸色骤然恢复血色、双颊泛红——尽管他穿着这身奇异的绿甲，她还是一眼认出了他。她朝他伸出手，亚瑟单膝跪下，执起她的手一吻。阿特拉俯下身凑近他脸庞，他仰起头吻了吻她的唇。她微微退开些，仍旧凝神望着他说道：“你救了我的命——倒不是从死神手里，而是从一座肮脏地狱里救了我；我真该好好谢你。啊，但愿我的感激能给你带来福报！”说罢她胸口起伏，哽咽出声，泪水顺着脸颊滑落。亚瑟在她面前低下了头。过了一会儿，她止住哭泣，转过脸环顾方才交战的草地，问道：“那边方才跪在维里迪斯身旁的纤细绿甲武士是谁？那不是个女子吗？”亚瑟脸一红：“是的，”他说，“是鸟独。”“你的爱人？”她问。他连忙答道：“是的，也是你的挚友，更是这回救你性命的恩人。”“原来如此，”她说道，“我已有五年未曾见过她了。我心里好生思念她；能与她重逢，我定然欢喜。”
+而亚瑟见鸟独已站起身、似乎并未受伤，便走到阿特拉马前，一言不发地割断她的绳索扶她下马站稳，随即羞怯地立在她面前。阿特拉脸色骤然恢复血色、双颊泛红——尽管他穿着这身奇异的绿甲，她还是一眼认出了他。她朝他伸出手，亚瑟单膝跪下，执起她的手一吻。阿特拉俯下身凑近他脸庞，他仰起头吻了吻她的唇。她微微退开些，仍旧凝神望着他说道：“你救了我的命——倒不是从死神手里，而是从一座肮脏地狱里救了我；我真该好好谢你。啊，但愿我的感激能给你带来福报！”说罢她胸口起伏，哽咽出声，泪水顺着脸颊滑落。亚瑟在她面前低下了头。过了一会儿，她止住哭泣，转过脸环顾方才交战的草地，问道：“那边方才跪在薇里迪丝身旁的纤细绿甲武士是谁？那不是个女子吗？”亚瑟脸一红：“是的，”他说，“是鸟独。”“你的爱人？”她问。他连忙答道：“是的，也是你的挚友，更是这回救你性命的恩人。”“原来如此，”她说道，“我已有五年未曾见过她了。我心里好生思念她；能与她重逢，我定然欢喜。”
 
-她沉默片刻，他也静立不语；随后她说道：“可他还被绑着、正受着身心煎熬呢，咱们怎能在这儿闲聊耽搁？他那样英勇、仁厚又亲爱的兄弟！走，别再问了。”说着她沿着绿意盎然的小径大步向西走去，亚瑟紧随身旁；经过维里迪斯身边时，恰巧奥蕾亚也走了过去，鸟独此刻已摘下头盔，正亲吻安慰着她们。阿特拉高声喊道：“维里迪斯，振作起来！咱们这就去把你的夫君平平安安接回来！”
+她沉默片刻，他也静立不语；随后她说道：“可他还被绑着、正受着身心煎熬呢，咱们怎能在这儿闲聊耽搁？他那样英勇、仁厚又亲爱的兄弟！走，别再问了。”说着她沿着绿意盎然的小径大步向西走去，亚瑟紧随身旁；经过薇里迪丝身边时，恰巧奥蕾亚也走了过去，鸟独此刻已摘下头盔，正亲吻安慰着她们。阿特拉高声喊道：“薇里迪丝，振作起来！咱们这就去把你的夫君平平安安接回来！”
 
 没顺着绿径走出多远，他们便见休爵士被五花大绑在一棵大树干上，身上只剩一件贴身衬衣；近旁躺着两名壮汉的尸首，咽喉皆被割断——原来当年绿骑士带进恶林的随从，便只有这两名忠厚汉子和那两个出卖他们的恶徒。说来也巧，夜里众人安睡时正轮到那两个叛徒守夜，歹徒趁众人熟睡摸上来，当场杀死了那两名忠心武士，却把休绑在树上，好叫他慢慢受苦折磨而死——反正他们料定这荒僻去处除了自己人绝不会有旁人经过。这些原委都是后来休亲口告诉他们的。
 

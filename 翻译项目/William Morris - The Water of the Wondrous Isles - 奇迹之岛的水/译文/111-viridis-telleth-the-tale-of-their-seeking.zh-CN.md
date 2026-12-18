@@ -1,4 +1,4 @@
-## XXXIII Viridis Telleth the Tale of Their Seeking / XXXIII 维里迪斯讲述他们寻访的经过
+## XXXIII Viridis Telleth the Tale of Their Seeking / XXXIII 薇里迪丝讲述他们寻访的经过
 
 ===Original===
 Now came they back to where were the three others, and Viridis was quite come to herself and ran to meet her man, and he took her in his arms and caressed her sweetly; and then he turned to Birdalone, and spared no sign of friendly love to her; and Arthur, for his part, did so much for Aurea and Viridis. No long tale there was between them for that while, for they would busk them to be gone. But first they dug a grave for those two poor men who had been slain by the felons, and prayed for them. As for the caitiffs who lay slain there, one score and two of them, they left them for the wolves to devour, and the tearing of the kites and crows; nor meddled they with any of their gear or weapons. But they speedily found Hugh’s raiment, and his pouch, wherein was money good store; and they found also rings and ouches and girdles, which had been torn from the damsels in the first rage of their taking.
@@ -9,13 +9,13 @@ Then she brought forth victual and wine from Habundia’s store, and set it out 
 
 So there they abode merrily for some three hours, whereas the day was yet young; and they asked and told each other much, so that the whole tale, both of the seekers from the world and of the seekers from the waterside, came out little by little. Now of the last ye have heard what there is to tell, but for the others Viridis took up the tale, as erst she did with the dealings of the Knights of the Quest in the Isle of Increase Unsought; and it seemed by her tale that Hugh and the ladies, though they were living happily and prosperously in the land of the Green Mountains, wherein Hugh had wealth enow, yet the thought both of Arthur and of Birdalone would not out of their minds, and often it was that they thought of them, not as friends think of friends of whom they are content to know that they are yet alive and most-like thriving, but as friends think of friends whose absence cuts a shard out of their lives, so that they long to see them day by day. Wherefore it came to this at last, after much talk hereof, that Hugh left his possessions and his children (for he had two women-bairns born of Viridis) in the keeping of trusty folk, and took with him Viridis his wife, and Aurea and Atra, and they set out to seek those twain the world over till they should find them. And first by the rede of Atra they fared to Greenford, and there tarried a month, and sought tidings of many, and heard a word here and there whereby they deemed that Birdalone had passed therethrough some little time before. So they went thence to the Castle of the Quest, and found it in such plight as ye have heard, and it went sore to their hearts to behold it and to be there. But therewithal they happed upon Leonard the priest, and he was rejoiced beyond measure to see them, and told them all that ye have heard concerning Birdalone’s coming thither and departing thence; and he told them therewith about those hauntings and sendings in the hall of the castle, and that they came to an end the very day that Birdalone departed thence in the Sending Boat. Yet for the last three days there had been visions therein; but being questioned he was loth to tell thereof, so they forbore him a while.
 ===Chinese===
-这时他们回到其余三人所在之处，维里迪斯已完全苏醒过来，跑上前迎向自己的夫君，休将她拥入怀中温柔爱抚；随后他又转向鸟独，毫不吝惜地向她流露友爱之情；亚瑟也同样上前慰问奥蕾亚与维里迪斯。当时众人并未久谈，只因急着收拾动身。不过他们先替那两名遭歹徒杀害的可怜随从挖了坟墓安葬，并为他们祈祷。至于横尸当地的那二十二名匪徒，他们便撇下不管，任凭野狼吞噬、苍鹰乌鸦啄食；对匪徒的衣甲兵刃也一概不碰。不过他们很快找回了休的衣裳和钱袋——里头装着大把银钱；此外还寻回了那些姑娘们起初被掳时遭强行扯下的戒指、胸针和腰带。
+这时他们回到其余三人所在之处，薇里迪丝已完全苏醒过来，跑上前迎向自己的夫君，休将她拥入怀中温柔爱抚；随后他又转向鸟独，毫不吝惜地向她流露友爱之情；亚瑟也同样上前慰问奥蕾亚与薇里迪丝。当时众人并未久谈，只因急着收拾动身。不过他们先替那两名遭歹徒杀害的可怜随从挖了坟墓安葬，并为他们祈祷。至于横尸当地的那二十二名匪徒，他们便撇下不管，任凭野狼吞噬、苍鹰乌鸦啄食；对匪徒的衣甲兵刃也一概不碰。不过他们很快找回了休的衣裳和钱袋——里头装着大把银钱；此外还寻回了那些姑娘们起初被掳时遭强行扯下的戒指、胸针和腰带。
 
 不过首先，待众人挑出所需马匹、放走其余马儿任其奔入林间后，鸟独便领着三位女伴下到山谷里，让她们在溪水潭中沐浴，像贴身侍女般细心伺候她们，令三人精神大振；她还采来野蔷薇、忍冬等林间鲜花替她们编成花环；她自己也洗漱一番，不再穿回战甲，而是换上了女子的衣裙。
 
 随后她从哈本迪亚的藏粮处取出食物和美酒，摆在溪畔；接着走上山坡回到绿径，把休和亚瑟请下来见几位淑女，教他们瞧瞧她们如今变得何等整洁动人，自然又免不了一番亲吻拥抱；众人满怀欢欣与友爱享用早饭——虽说方才亚瑟握住阿特拉的手并轻吻她脸颊时，阿特拉心里滋味百味杂陈、苦乐交织，可哪怕拿全世界来换，她也是不肯错过那一刻的。
 
-趁着天色尚早，众人在那里快快活活地歇了约莫三个时辰；彼此你问我答、倾诉衷肠，无论是从尘世远道来寻人的，还是从水畔出发重聚的，整段故事渐渐拼凑齐全。水畔这边的前情诸位早已听过，至于那边，则由维里迪斯接过话头讲述，一如昔日在不期而获之岛讲述探求骑士们的遭遇那般。据她所言，休与几位淑女在青山之地虽过得幸福富足——休在那里家财丰厚——然而亚瑟与鸟独的身影却始终萦绕在他们心头挥之不去；他们念及这两人时，绝非寻常朋友那种“知道对方还活着、多半过得不错便足矣”的牵挂，而是朋友久别如同从生命里硬生生剜去一块，日复一日地渴望相见。于是经过再三商议，休终于将田产与两个孩子（维里迪斯为他生了两个女儿）托付给忠实可靠之人照管，带着妻子维里迪斯以及奥蕾亚、阿特拉动身，走遍天涯海角也要寻回这两人。起初依阿特拉的建议，他们先去了绿津，在那里逗留了一个月，四处打听消息，从零星传闻里推断鸟独不久前曾路过此地。于是他们又赶往探求城堡，见到的正是诸位先前所闻的那副荒凉景象，目睹此情此景不禁心如刀绞。所幸他们撞见了伦纳德神父，神父见了他们喜出望外，把鸟独来去城堡的始末尽数相告；又说起城堡大厅里闹鬼现形之事，正是鸟独乘遣行舟离去那日才戛然而止。唯独最近三天里，大厅中又现出了幻象；众人追问时他却支吾不愿细说，大家便暂且不逼他。
+趁着天色尚早，众人在那里快快活活地歇了约莫三个小时；彼此你问我答、倾诉衷肠，无论是从尘世远道来寻人的，还是从水畔出发重聚的，整段故事渐渐拼凑齐全。水畔这边的前情诸位早已听过，至于那边，则由薇里迪丝接过话头讲述，一如昔日在不期而获之岛讲述探求骑士们的遭遇那般。据她所言，休与几位淑女在青山之地虽过得幸福富足——休在那里家财丰厚——然而亚瑟与鸟独的身影却始终萦绕在他们心头挥之不去；他们念及这两人时，绝非寻常朋友那种“知道对方还活着、多半过得不错便足矣”的牵挂，而是朋友久别如同从生命里硬生生剜去一块，日复一日地渴望相见。于是经过再三商议，休终于将田产与两个孩子（薇里迪丝为他生了两个女儿）托付给忠实可靠之人照管，带着妻子薇里迪丝以及奥蕾亚、阿特拉动身，走遍天涯海角也要寻回这两人。起初依阿特拉的建议，他们先去了绿津，在那里逗留了一个月，四处打听消息，从零星传闻里推断鸟独不久前曾路过此地。于是他们又赶往探求城堡，见到的正是诸位先前所闻的那副荒凉景象，目睹此情此景不禁心如刀绞。所幸他们撞见了伦纳德神父，神父见了他们喜出望外，把鸟独来去城堡的始末尽数相告；又说起城堡大厅里闹鬼现形之事，正是鸟独乘遣行舟离去那日才戛然而止。唯独最近三天里，大厅中又现出了幻象；众人追问时他却支吾不愿细说，大家便暂且不逼他。
 
 ===Original===
 At these tidings they were sore moved, and they talked the matter over betwixt themselves (and Leonard also was in their redes), and they must needs deem that either Birdalone was cast away, or that she had come to her old dwelling, the House under the Wood, and belike had fallen into the hands of the witch once more, and thereat were they sore downcast; and yet somewhat it was, that they had heard sure tidings of her; though meanwhile of Arthur had they heard nought.
@@ -51,9 +51,9 @@ Five days they went thus, and on the fifth evening they lay down to sleep in the
 ===Chinese===
 话音一落，幻影便如来时般悄然消散；伦纳德同众人一样以为那是鸟独的幻影，说自己这三天见到的正是这副模样。于是他们再不躺下歇息，毫不耽搁地动身前往绿津，趁着余下的短夜一路策马，直到抵达绿津。伦纳德却不愿随行；休向他许诺，只要自己安然无恙、诸事顺遂，日后定会设法重返探求城堡，好生修葺，叫它不再如此荒凉。他们到了绿津后，便毫不避讳地向人放出风声，说要骑马穿行恶林朝圣，急需寻觅向导；他们在城里住了两天，好些人苦口婆心劝阻，说那趟路简直是十死无生，绝非寻常险阻可比。可到了第三天，有两个装备精良的壮汉找上休爵士，自称熟知通往恶林及穿林而过的所有路径，愿受雇领路。这俩汉子生得并不体面，瞧着颇有几分流氓无赖相，换作平时在自家府上休绝不会收留这等人物；但他想起那句警示，若因以貌取人而误了行程、错失寻访挚友之机，那便是胆小而非智慧，于是还是雇下了这两人，一行人朝恶林西缘进发。
 
-沿途经过无数市镇村落，每逢人们听闻他们的去向，总是苦苦劝阻；可他们全不放在心上，众人主意已定，除了寻回挚友别无他念，若寻不到，往后余生也算毁了。况且，他们每个人——尤其是阿特拉与维里迪斯——夜里还时不时做梦，梦见那位绿衣女子（不论她是鸟独还是旁人）频频招手，召唤他们踏入恶林。
+沿途经过无数市镇村落，每逢人们听闻他们的去向，总是苦苦劝阻；可他们全不放在心上，众人主意已定，除了寻回挚友别无他念，若寻不到，往后余生也算毁了。况且，他们每个人——尤其是阿特拉与薇里迪丝——夜里还时不时做梦，梦见那位绿衣女子（不论她是鸟独还是旁人）频频招手，召唤他们踏入恶林。
 
-至于那两名向导，也不知是众人渐渐看惯了他们的嘴脸，还是他们一路举止尚算规矩、并不粗暴，日子久了，大伙儿对他们的疑心竟渐渐淡去——唯独维里迪斯例外，那两人一走近她便浑身起鸡皮疙瘩，活像撞见了面目可憎的毒虫。至于阿特拉，她此时对周遭事物已不大上心，仿佛整颗心全系在了此行的终点上。
+至于那两名向导，也不知是众人渐渐看惯了他们的嘴脸，还是他们一路举止尚算规矩、并不粗暴，日子久了，大伙儿对他们的疑心竟渐渐淡去——唯独薇里迪丝例外，那两人一走近她便浑身起鸡皮疙瘩，活像撞见了面目可憎的毒虫。至于阿特拉，她此时对周遭事物已不大上心，仿佛整颗心全系在了此行的终点上。
 
 终于他们走到了非依靠这两名向导不可的地步，因为他们已抵达恶林边缘。众人步入森林，那两人领着他们穿行在灌木丛间隐约难辨的小径上，竟从未迷过半步路。
 
@@ -70,12 +70,12 @@ Good speed they made, so that ere the night had fallen on them, though the sun w
 
 Here ends the Sixth Part of the Water of the Wondrous Isles, which is called The Days of Absence, and begins the Seventh Part, which is called The Days of Returning.
 ===Chinese===
-维里迪斯的故事到此便讲完了，末了她还补充道：方才亚瑟与鸟独在灌木丛里听见的那两声尖叫，正是她发出来的——那时两名叛徒向导伸手抓她，要把她从被绑在树上等死的夫君身旁拖走，结果被那两个恶棍狠狠打昏过去，这才止住了她的哭喊。
+薇里迪丝的故事到此便讲完了，末了她还补充道：方才亚瑟与鸟独在灌木丛里听见的那两声尖叫，正是她发出来的——那时两名叛徒向导伸手抓她，要把她从被绑在树上等死的夫君身旁拖走，结果被那两个恶棍狠狠打昏过去，这才止住了她的哭喊。
 
-故事讲完后，众人在这秀美的小山谷里又歇了一阵，互诉了许多友爱亲切的话语，随后重新登上绿径，挑出所需的马匹驮上行装（鸟独可不肯丢下哈本迪亚赠她的那副精良宝甲），备好坐骑预备回程，其余马匹则放归森林；众人随即策马启程，鸟独一路与阿特拉并肩而行，亚瑟陪着奥蕾亚，而维里迪斯则非要叫休始终留在自己伸手可及之处不可。
+故事讲完后，众人在这秀美的小山谷里又歇了一阵，互诉了许多友爱亲切的话语，随后重新登上绿径，挑出所需的马匹驮上行装（鸟独可不肯丢下哈本迪亚赠她的那副精良宝甲），备好坐骑预备回程，其余马匹则放归森林；众人随即策马启程，鸟独一路与阿特拉并肩而行，亚瑟陪着奥蕾亚，而薇里迪丝则非要叫休始终留在自己伸手可及之处不可。
 
 众人脚程极快，虽说太阳已经落山，却赶在夜幕彻底降临前抵达了林下之屋；新来的几位见了这处居所，又是一番惊叹与欢喜，大伙儿围坐享用屋里备下的简单吃食，欢宴一番，随后便在这座昔日鸟独曾饱受无数悲苦与恐惧的屋子里，心满意足地度过了安稳舒心的一夜。
 
 ---
 
-《奇迹群岛之水》第六部《离别之日》至此终结，第七部《归来之日》自此开篇。
+《奇迹之岛的水》第六部《离别岁月》至此终结，第七部《归来岁月》自此开篇。

@@ -81,7 +81,7 @@ Thus it had happened that Miss Taylor came to Lake George for her vacation after
 ===Chinese===
 就这样，泰勒小姐在史密斯学校教完第一年之后，便来到乔治湖度假；她和史密斯小姐在她临行前心照不宣地达成默契——她还是不再回来的好。可下百老汇的神明们另有安排。倒不是说玛丽·泰勒不信史密斯小姐的事业——她为人太诚实，不会不信教育；可她确信那不是她的事业，而她脑子里也还没成形一套黑人在其中各得其所的世界观。因此，当自己被人当作这一问题的专家，她颇感意外。先是哥哥来攻她，不光攻棉花，还——这更出乎她意料——攻黑人教育；听完了她结结巴巴、含糊其辞的话之后，他给她提了几点，让她在格雷太太跟她谈话时最好照此相信。
 「她对黑鬼们（注：原文 darkies，系对黑人的轻慢称呼）挺上心的，你瞧，」他总结道，「指望你给她说道说道呢。她要下重注之前，你最好悠着点，劝她先按兵不动。」
-「可史密斯小姐需要钱啊——」新英格兰的良知提示道。约翰·泰利尖刻地打断：
+「可史密斯小姐需要钱啊——」新英格兰的良知提示道。约翰·泰勒尖刻地打断：
 「我们都需要钱，我知道有些人，眼下比史密斯小姐更需要格雷太太的钱。」
 
 ===Original===
@@ -138,7 +138,7 @@ The atmosphere of Mrs. Grey’s ornate cottage was different from that of the V
 
 ===Chinese===
 在玛丽·泰勒到来之前，范德普尔家与格雷太太的交情，主要不过是含笑颔首而已。泰勒小姐来了之后，便有了互访和泛泛的往来——格雷太太大喜过望，范德普尔太太则半是好笑、半是懊恼。格雷太太宣布，伊斯特利一家和约翰·泰勒周末就到。范德普尔太太想不出比这更不无聊的事，便答应赴宴。
-格雷太太那装潢华丽的别墅，气氛与范德普尔家不同。财富与奢华的炫耀，带着一丝蛮荒之气。玛丽·泰勒喜欢，尽管她觉得范德普尔家的氛围更微妙地令人满足。格雷家的红木与天鹅绒底下，有一种阴沉的力量，令人心惊又令人战栗。正是事物这一面吸引了她哥哥。对面那种朴素的雅致，他怕是看不出什么名堂；而在这里，他看见一只日本花瓶，少一毛都卖不了一千块。他下定决心，有朝一日也要有能力置办一只。他知道六十年前的格雷又穷、又不如他精明。
+格雷太太那装潢华丽的别墅，气氛与范德普尔家不同。财富与奢华的炫耀，带着一丝蛮荒之气。玛丽·泰勒喜欢，尽管她觉得范德普尔家的氛围更微妙地令人满足。格雷家的红木与天鹅绒底下，有一种阴沉的力量，令人心惊又令人战栗。正是事物这一面吸引了她哥哥。对面那种朴素的雅致，他怕是看不出什么名堂；而在这里，他看见一只日本花瓶，少一分钱都卖不了一千块。他下定决心，有朝一日也要有能力置办一只。他知道六十年前的格雷又穷、又不如他精明。
 
 ===Original===
 The dead millionaire had begun his fortune by buying and selling cotton﻿—travelling in the South in reconstruction times, and sending his agents. In this way he made his thousands. Then he took a step forward, and instead of following the prices induced the prices to follow him. Two or three small cotton corners brought him his tens of thousands. About this time Easterly joined him and pointed out a new road﻿—the buying and selling of stock in various cotton-mills and other industrial enterprises. Grey hesitated, but Easterly pushed him on and he made his hundreds of thousands. Then Easterly proposed buying controlling interests in certain large mills and gradually consolidating them. The plan grew and succeeded, and Grey made his millions.
@@ -152,7 +152,7 @@ Then Grey stopped; he had money enough, and he would venture no farther. He “w
 Easterly was disgusted. He, too, had made millions﻿—not as many as Grey, but a few. It was not, however, simply money that he wanted, but power. The lust of financial dominion had gripped his soul, and he had a vision of a vast trust of cotton manufacturing covering the land. He talked this incessantly into Grey, but Grey continued to shake his head; the thing was too big for his imagination. He was bent on retiring, and just as he had set the date a year hence he inadvertently died. On the whole, Mr. Easterly was glad of his partner’s definite withdrawal, since he left his capital behind him, until he found his vast plans about to be circumvented by Mrs. Grey withdrawing this capital from his control. “To give to the niggers and Chinamen,” he snorted to John Taylor, and strode up and down the veranda.
 
 ===Chinese===
-伊斯特利大失所望。他也赚了几百万——不及格雷多，但也算不少了。然而他想要的不仅仅是钱，更是权力。金融统治的欲念攫住了他的灵魂，他眼前浮现出一幅图景：一个庞大的棉纺托拉斯，覆盖整个国土。他不住地向格雷灌输这个想法，可格雷只是一个劲儿摇头；这东西对他而言大得难以想象。他铁了心要退休，正当他定下一年后的日子时，却一不留神死了。总的来说，伊斯特利先生对合伙人这番彻底退出倒也乐见——既然他把自己的资本留了下来；直到他发现自己宏大的计划眼看要被格雷太太从他的掌控下抽走这笔资本而功亏一篑。「拿去给黑鬼（注：原文 niggers，蔑称）和中国佬！」他冲约翰·泰利嗤了一声，在门廊里来回踱步。约翰·泰利脱了外套，点上一支黑雪茄，把脚翘了起来。太太们都在客厅里，那几位伊斯特利家的女眷正向范德普尔太太顶礼膜拜。
+伊斯特利大失所望。他也赚了几百万——不及格雷多，但也算不少了。然而他想要的不仅仅是钱，更是权力。金融统治的欲念攫住了他的灵魂，他眼前浮现出一幅图景：一个庞大的棉纺托拉斯，覆盖整个国土。他不住地向格雷灌输这个想法，可格雷只是一个劲儿摇头；这东西对他而言大得难以想象。他铁了心要退休，正当他定下一年后的日子时，却一不留神死了。总的来说，伊斯特利先生对合伙人这番彻底退出倒也乐见——既然他把自己的资本留了下来；直到他发现自己宏大的计划眼看要被格雷太太从他的掌控下抽走这笔资本而功亏一篑。「拿去给黑鬼（注：原文 niggers，蔑称）和中国佬！」他冲约翰·泰勒嗤了一声，在门廊里来回踱步。
 
 ===Original===
 John Taylor removed his coat, lighted a black cigar, and elevated his heels. The ladies were in the parlor, where the female Easterlys were prostrating themselves before Mrs. Vanderpool.
@@ -164,11 +164,12 @@ But John Taylor was dead in earnest. He did not smile.
 “First, there’s England﻿—and all Europe; why not bring them into the trust?”
 
 ===Chinese===
-「你的计划究竟是什么？」泰利问，一副毫不知情的样子。
+约翰·泰勒脱了外套，点上一支黑雪茄，把脚翘了起来。太太们都在客厅里，那几位伊斯特利家的女眷正向范德普尔太太顶礼膜拜。
+「你的计划究竟是什么？」泰勒问，一副毫不知情的样子。
 「哎呀，老兄，只要一亿股份过到手，我就能掌控全美国的棉纺厂。你想想！——仅次于钢铁托拉斯的第二大托拉斯。」
-「为何不搞得更大些？」泰利喷着烟，不动声色地问。伊斯特利先生打量着他。他一向视泰利为这桩生意里极有价值的一枚棋子——倚仗他对例行公事的熟稔、他的判断力和他的诚实；可今夜他从这位职员身上察觉出一种新的腔调，一种近乎颐指气使、胸有成竹的东西。他顿了顿，朝他一笑。
+「为何不搞得更大些？」泰勒喷着烟，不动声色地问。伊斯特利先生打量着他。他一向视泰勒为这桩生意里极有价值的一枚棋子——倚仗他对例行公事的熟稔、他的判断力和他的诚实；可今夜他从这位职员身上察觉出一种新的腔调，一种近乎颐指气使、胸有成竹的东西。他顿了顿，朝他一笑。
 「更大？」
-可约翰·泰利是认真的。他没有笑。
+可约翰·泰勒是认真的。他没有笑。
 「首先，还有英国——还有全欧洲；何不把他们一并纳入托拉斯？」
 
 ===Original===
@@ -189,7 +190,7 @@ But John Taylor was dead in earnest. He did not smile.
 「对。」
 「可你的原料呢？钢铁托拉斯可是拥有自己的铁矿的。」
 「当然——矿是可以被垄断、进而要挟托拉斯的；可我们的原料万无一失——农场越分越小、农场彼此隔绝、价格由我们定。这是板上钉钉的事。」
-「你确定？」泰利眯着眼端详他。
+「你确定？」泰勒眯着眼端详他。
 
 ===Original===
 “Certain.”
@@ -202,7 +203,7 @@ Mr. Easterly threw away his cigar and sat down. Taylor straightened up, switche
 ===Chinese===
 「确定。」
 「我不确定。我查了一些东西，有三点你最好研究研究：第一，棉花农场不是越分越小，而是正飞快地越变越大，眼看就要出现一个大的棉地垄断了。第二，南方的银行和批发商行只要联手，*是能*控制棉花产量的。第三，盯着南方大地主们的那个『农民同盟』（Farmers' League）。」
-伊斯特利先生把雪茄一扔，坐了下来。泰利直起身，开了门廊的灯，从外套口袋里掏出一沓文件。
+伊斯特利先生把雪茄一扔，坐了下来。泰勒直起身，开了门廊的灯，从外套口袋里掏出一沓文件。
 「这是人口普查数字，」他说，「商业报告和信件。」他们埋头研究了半个钟头。伊斯特利站起身来。
 「这里头有点名堂，」他承认，「可我们能做什么？你有何高见？」
 「既垄断棉花的制造，也垄断棉花的种植，并用后者把欧洲的制造商打到屈膝。」
@@ -218,10 +219,10 @@ A stir in the parlor indicated departure.
 ===Chinese===
 伊斯特利瞪着他。
 「老天爷！」他脱口而出，「你疯了！」
-可泰利慢慢、薄薄地一笑，把文件收了起来。伊斯特利继续盯着他的下属，带着一种着了魔的神情，带着人在天才出乎意料地从一向被视为平庸之辈身上显露时所感到的那种敬畏。末了他长长吐了口气，含含糊糊地说：
+可泰勒慢慢、薄薄地一笑，把文件收了起来。伊斯特利继续盯着他的下属，带着一种着了魔的神情，带着人在天才出乎意料地从一向被视为平庸之辈身上显露时所感到的那种敬畏。末了他长长吐了口气，含含糊糊地说：
 「我想想。」
 客厅里一阵动静，是要走的意思。
-「那好，你盯着农民同盟，留意它的成效和手法，」约翰·泰利劝道，语气和神态丝毫未变。「然后盘算盘算，它到了——比方说，朋友——的手里，能干出什么名堂。」
+「那好，你盯着农民同盟，留意它的成效和手法，」约翰·泰勒劝道，语气和神态丝毫未变。「然后盘算盘算，它到了——比方说，朋友——的手里，能干出什么名堂。」
 
 ===Original===
 “Who’s running it?”
@@ -241,7 +242,7 @@ Easterly appeared startled.
 「那还用说。」
 「这个，格雷太太分发她一部分慈善款时，好像在听他的主意。」
 伊斯特利似乎吃了一惊。
-「她是这样，是吗！」他嚷道。「可太太们来了。」他立刻迎了上去，约翰·泰利却退到后面。他留意到范德普尔太太，觉得她太瘦太白了。那位张扬年轻的伊斯特利小姐更合他的口味。他打算有朝一日娶一个那样的太太。
+「她是这样，是吗！」他嚷道。「可太太们来了。」他立刻迎了上去，约翰·泰勒却退到后面。他留意到范德普尔太太，觉得她太瘦太白了。那位张扬年轻的伊斯特利小姐更合他的口味。他打算有朝一日娶一个那样的太太。
 
 ===Original===
 “Mary,” said he to his sister as he finally rose to go, “tell me about the Cresswells.”

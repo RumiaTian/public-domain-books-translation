@@ -6,7 +6,7 @@ The strange deeds of Antony Ferrara, as herein related, are intended to illustra
 S. R.
 
 ===Chinese===
-本书所述安东尼·费拉拉（Antony Ferrara）的种种怪异行迹，意在揭示巫术的某些面向——据大量记载，这类巫术古时不仅行于古埃及，中世纪的欧洲亦曾风行。书中归于他名下的种种异能，无一超出一名法器齐备的法师（Adept）所号称拥有的能力。
+本书所述安东尼奥·费拉拉（Antony Ferrara）的种种怪异行迹，意在揭示巫术的某些面向——据大量记载，这类巫术古时不仅行于古埃及，中世纪的欧洲亦曾风行。书中归于他名下的种种异能，无一超出一名法力齐备的法师（Adept）所号称拥有的能力。
 
 S. R.
 
@@ -28,7 +28,7 @@ Cairn turned to his companion, a ruddy and athletic looking man, somewhat bovine
 
 凯恩转向他的同伴——一个面色红润、体格健壮的家伙，长相带着几分牛似的憨气。此刻他正埋头在一颗人头骨上描画切面，一边对照罗斯（Ross）的《神经系统疾病》核对计算结果。
 
-“西姆（Sime），”他说，“一年里这个时节，费拉拉干吗总在屋里生火？”
+「西姆（Sime），」他说，「一年里这个时节，费拉拉干吗总在屋里生火？」
 
 ===Original===
 Sime glanced up irritably at the speaker. Cairn was a tall, thin Scotsman, clean-shaven, square jawed, and with the crisp light hair and grey eyes which often bespeak unusual virility.
@@ -42,11 +42,11 @@ Sime glanced up irritably at the speaker. Cairn was a tall, thin Scotsman, clean
 ===Chinese===
 西姆恼火地抬眼瞥了说话人一眼。凯恩是个瘦高个的苏格兰人，脸刮得干干净净，下颌方正，一头硬挺的浅色头发，一双灰眼睛——这样的相貌往往透着异乎寻常的阳刚精力。
 
-“你不打算干点活吗？”他可怜巴巴地质问，“我还指望你来帮我弄基底核呢。这一门我非砸锅不可；结果你倒好，一直杵在这儿盯着窗外发呆！”
+「你不打算干点活吗？」他可怜巴巴地质问，「我还指望你来帮我弄基底核呢。这一门我非砸锅不可；结果你倒好，一直杵在这儿盯着窗外发呆！」
 
-“最头上那栋的威尔逊，弄到了一颗极其少见的脑子。”凯恩说道，显得文不对题。
+「最头上那栋的威尔逊，弄到了一颗极其少见的脑子。」凯恩说道，显得文不对题。
 
-“是嘛！”西姆顶了一句。
+「是嘛！」西姆顶了一句。
 
 ===Original===
 “Yes, in a bottle. His governor is at Bart’s; he sent it up yesterday. You ought to see it.”
@@ -60,13 +60,13 @@ Cairn relighted his pipe, staring across the quadrangle again. Then﻿—
 Followed a muffled curse, crash, and the skull went rolling across the floor.
 
 ===Chinese===
-“对，泡在瓶子里。他老爸在巴茨医院（Bart's）当差；昨天送来的。你真该去开开眼。”
+「对，泡在瓶子里。他老爸在巴茨医院（Bart's）当差；昨天送来的。你真该去开开眼。」
 
-“‘你的’脑子嘛，永远不会有谁想泡进瓶子里。”眉头紧皱的西姆下了这个断言，又接着用起功来。
+「『你的』脑子嘛，永远不会有谁想泡进瓶子里。」眉头紧皱的西姆下了这个断言，又接着用起功来。
 
 凯恩重新点上烟斗，又朝方庭那头望去。接着——
 
-“你没进过费拉拉的屋子，对吧？”他问道。
+「你没进过费拉拉的屋子，对吧？」他问道。
 
 随之而来的是一声闷骂、一声脆响，人头骨骨碌碌滚过地板。
 
@@ -82,15 +82,15 @@ Followed a muffled curse, crash, and the skull went rolling across the floor.
 “That’s no news,” said Sime, filling his pipe; “we all know he’s a queer chap. But he’s popular with women. He’d make a fortune as a nerve specialist.”
 
 ===Chinese===
-“你听着，凯恩，”西姆嚷道，“我只剩一个礼拜上下了，我这神经系统本就晃晃悠悠快散架；靠它考试，我非垮到底不可。你要是想说话，尽管说。等你说完，我好开工。”
+「你听着，凯恩，」西姆嚷道，「我只剩一个礼拜上下了，我这神经系统本就晃晃悠悠快散架；靠它考试，我非垮到底不可。你要是想说话，尽管说。等你说完，我好开工。」
 
-“好嘞。”凯恩不动声色地说，随手把烟丝袋扔了过去。“我想跟你说的就是费拉拉。”
+「好嘞。」凯恩不动声色地说，随手把烟丝袋扔了过去。「我想跟你说的就是费拉拉。」
 
-“那就讲吧。费拉拉到底怎么了？”
+「那就讲吧。费拉拉到底怎么了？」
 
-“这个嘛，”凯恩答道，“他这人邪门。”
+「这个嘛，」凯恩答道，「他这人邪门。」
 
-“这算不上新闻，”西姆一边往烟斗里装烟丝一边说，“我们都清楚他是个怪人。可他在女人堆里吃得开。他要干神经科这行，准能发大财。”
+「这算不上新闻，」西姆一边往烟斗里装烟丝一边说，「我们都清楚他是个怪人。可他在女人堆里吃得开。他要干神经科这行，准能发大财。」
 
 ===Original===
 “He doesn’t have to; he inherits a fortune when Sir Michael dies.”
@@ -104,15 +104,15 @@ Followed a muffled curse, crash, and the skull went rolling across the floor.
 “Well, it’s silly, I suppose, but what does he want with a fire on a blazing night like this?”
 
 ===Chinese===
-“他用不着发财；等迈克尔爵士（Sir Michael）一死，一大笔遗产就落在他头上。”
+「他用不着发财；等迈克尔爵士（Sir Michael）一死，一大笔遗产就落在他头上。」
 
-“还有位漂亮的表妹，是不是？”西姆狡黠地问。
+「还有位漂亮的表妹，是不是？」西姆狡黠地问。
 
-“有。”凯恩答道。“当然啦，”他接着说，“我老爸和迈克尔爵士是莫逆之交，虽说我和小费拉拉素来没什么来往，我也并没有什么跟他过不去的地方。只是——”他欲言又止。
+「有。」凯恩答道。「当然啦，」他接着说，「我老爸和迈克尔爵士是莫逆之交，虽说我和小费拉拉素来没什么来往，我也并没有什么跟他过不去的地方。只是——」他欲言又止。
 
-“有话直说。”西姆催促道，目光异样地盯着他。
+「有话直说。」西姆催促道，目光异样地盯着他。
 
-“唉，我知道这么想挺傻，可像今晚这么热得冒火的夜，他生个火到底图什么？”
+「唉，我知道这么想挺傻，可像今晚这么热得冒火的夜，他生个火到底图什么？」
 
 ===Original===
 Sime stared.
@@ -128,13 +128,13 @@ Sime stared.
 ===Chinese===
 西姆怔怔地望着他。
 
-“没准儿他是返祖，”他轻描淡写地说，“费拉拉家虽然被算作苏格兰人——是吧？——起先总归是意大利人——”
+「没准儿他是返祖，」他轻描淡写地说，「费拉拉家虽然被算作苏格兰人——是吧？——起先总归是意大利人——」
 
-“是西班牙人，”凯恩纠正道，“他们家的祖上，是制剑匠安德烈亚·费拉拉（Andrea Ferrara）的儿子，那可是个西班牙人。恺撒·费拉拉（Caesar Ferrara）1588 年随无敌舰队（Armada）来到这里，充当军械师。他的船在北面的托伯莫里湾（Bay of Tobermory）失了事，他上了岸——就再没走。”
+「是西班牙人，」凯恩纠正道，「他们家的祖上，是制剑匠安德烈亚·费拉拉（Andrea Ferrara）的儿子，那可是个西班牙人。恺撒·费拉拉（Caesar Ferrara）1588 年随无敌舰队（Armada）来到这里，充当军械师。他的船在北面的托伯莫里湾（Bay of Tobermory）失了事，他上了岸——就再没走。」
 
-“娶了位苏格兰姑娘？”
+「娶了位苏格兰姑娘？」
 
-“一点儿不错。可这家的家谱，解释不了安东尼奥的这些习性。”
+「一点儿不错。可这家的家谱，解释不了安东尼奥的这些习性。」
 
 ===Original===
 “What habits?”
@@ -148,15 +148,15 @@ Sime stared.
 “No. Very few men have. But as I said before, he’s popular with the women.”
 
 ===Chinese===
-“什么习性？”
+「什么习性？」
 
-“你看嘛。”凯恩朝敞开的窗子那边摆了摆手。“他深更半夜摸黑待在屋里，还生着火，到底在干什么？”
+「你看嘛。」凯恩朝敞开的窗子那边摆了摆手。「他深更半夜摸黑待在屋里，还生着火，到底在干什么？」
 
-“得了流感？”
+「得了流感？」
 
-“胡扯！你没进过他的屋子，对吧？”
+「胡扯！你没进过他的屋子，对吧？」
 
-“没有。进去过的没几个人。不过我刚才说了，他在女人那儿吃得开。”
+「没有。进去过的没几个人。不过我刚才说了，他在女人那儿吃得开。」
 
 ===Original===
 “What do you mean?”
@@ -170,15 +170,15 @@ Sime stared.
 “Well, I can see you have serious doubts about the man, as I have myself, so I can unburden my mind. You recall that sudden thunderstorm on Thursday?”
 
 ===Chinese===
-“你这话什么意思？”
+「你这话什么意思？」
 
-“我是说，有人告过他的状。换了别人，早被勒令退学了。”
+「我是说，有人告过他的状。换了别人，早被勒令退学了。」
 
-“你是说他有靠山——”
+「你是说他有靠山——」
 
-“总归是有某种势力的，这一点毫无疑问。”
+「总归是有某种势力的，这一点毫无疑问。」
 
-“好吧，看来你对这人的疑心不轻——正和我自己一样——那我也可以卸下心里这块石头了。你还记得星期四那场突如其来的雷雨吗？”
+「好吧，看来你对这人的疑心不轻——正和我自己一样——那我也可以卸下心里这块石头了。你还记得星期四那场突如其来的雷雨吗？」
 
 ===Original===
 “Rather; quite upset me for work.”
@@ -194,17 +194,17 @@ Sime stared.
 “Not then; something happened which quite changed my line of reflection.”
 
 ===Chinese===
-“怎么不记得；害得我都没法安心用功。”
+「怎么不记得；害得我都没法安心用功。」
 
-“我当时正好在外面，躺在回水湾里一条平底船上——你知道的，‘咱们’那条回水湾。”
+「我当时正好在外面，躺在回水湾里一条平底船上——你知道的，『咱们』那条回水湾。」
 
-“懒骨头。”
+「懒骨头。」
 
-“跟你说实话，我当时正拿不定主意，要不要抛开医学，去接《星球》（*Planet*）杂志给我的那个职位。”
+「跟你说实话，我当时正拿不定主意，要不要抛开医学，去接《星球》（*Planet*）杂志给我的那个职位。」
 
-“药丸换笔杆——离开哈雷街投奔舰队街？你决定了吗？”
+「药丸换笔杆——离开哈利街投奔舰队街？你决定了吗？」
 
-“那会儿还没定；后来出了件事，把我的思路整个改变了。”
+「那会儿还没定；后来出了件事，把我的思路整个改变了。」
 
 ===Original===
 The room was becoming cloudy with tobacco smoke.
@@ -218,9 +218,9 @@ Cairn rose excitedly and strode across to the table, kicking the skull out of hi
 ===Chinese===
 屋里渐渐弥漫起烟草的烟雾。
 
-“四下里静得出奇，”凯恩接着往下说，“一只水鼠在我一英尺开外浮出水面，一只翠鸟就在我胳膊肘边的细枝上忙碌。暮色正悄悄漫上来，我耳朵里只剩河上隐约的桨架吱呀声，偶尔还有撑篙滴水的声音。我只觉得河上似乎突然空了，静得反常——也黑得反常。可我想事情想得太深，压根儿没起过挪窝的念头。”
+「四下里静得出奇，」凯恩接着往下说，「一只水鼠在我一英尺开外浮出水面，一只翠鸟就在我胳膊肘边的细枝上忙碌。暮色正悄悄漫上来，我耳朵里只剩河上隐约的桨架吱呀声，偶尔还有撑篙滴水的声音。我只觉得河上似乎突然空了，静得反常——也黑得反常。可我想事情想得太深，压根儿没起过挪窝的念头。」
 
-“后来，一队天鹅绕过河湾游过来，领头的是阿波罗（Apollo）——你认识阿波罗的，那只鹅王？这时候天已经黑得出奇，可我竟没想到问自己一声为什么。天鹅们悄没声儿地滑行，活脱脱是一群幽灵。一片静默，一片完完全全的静默，笼罩下来。西姆，那阵静默，是一桩怪事的前奏——一桩邪恶不祥的事！”
+「后来，一队天鹅绕过河湾游过来，领头的是阿波罗（Apollo）——你认识阿波罗的，那只鹅王？这时候天已经黑得出奇，可我竟没想到问自己一声为什么。天鹅们悄没声儿地滑行，活脱脱是一群幽灵。一片静默，一片完完全全的静默，笼罩下来。西姆，那阵静默，是一桩怪事的前奏——一桩邪恶不祥的事！」
 
 凯恩激动地站起身，大步走向桌边，一脚把碍事的人头骨踢开。
 
@@ -236,15 +236,15 @@ He began to knock out the ash from his pipe.
 “The big swan﻿—Apollo﻿—was within ten feet of me; he swam in open water, clear of the others; no living thing touched him. Suddenly, uttering a cry that chilled my very blood, a cry that I never heard from a swan in my life, he rose in the air, his huge wings extended﻿—like a tortured phantom, Sime; I can never forget it﻿—six feet clear of the water. The uncanny wail became a stifled hiss, and sending up a perfect fountain of water﻿—I was deluged﻿—the poor old king-swan fell, beat the surface with his wings﻿—and was still.”
 
 ===Chinese===
-“那是暴风雨在酝酿。”西姆抢白道。
+「那是暴风雨在酝酿。」西姆抢白道。
 
-“聚起来的可不是暴风雨！你听着！天色又暗了一层，可不知什么缘故，虽说雷声肯定一直在低低滚动，我却无法把视线从那群天鹅身上挪开。接着，事情就发生了——就是我跑来找你说的这件事；我总得找个人说说——一件我没法轻易忘掉的事。”
+「聚起来的可不是暴风雨！你听着！天色又暗了一层，可不知什么缘故，虽说雷声肯定一直在低低滚动，我却无法把视线从那群天鹅身上挪开。接着，事情就发生了——就是我跑来找你说的这件事；我总得找个人说说——一件我没法轻易忘掉的事。」
 
 他开始磕出烟斗里的烟灰。
 
-“接着讲。”西姆言简意赅地催道。
+「接着讲。」西姆言简意赅地催道。
 
-“那只大天鹅——阿波罗——离我不到十英尺；它游在开阔的水面上，独自离群；没有任何活物挨着它。突然，它发出一声叫我血液都冻住的叫喊——我这辈子从没听哪只天鹅这样叫过——它腾空而起，巨大的双翼完全张开——像一只受刑的幽灵，西姆，我一辈子忘不了——整个身子离水面足有六英尺。那声凄厉可怖的哀鸣变成一阵喑哑的嘶声，激起好大一柱喷泉般的水花——浇了我一身——可怜的老鹅王栽落下来，翅膀拍打着水面——随后便一动不动了。”
+「那只大天鹅——阿波罗——离我不到十英尺；它游在开阔的水面上，独自离群；没有任何活物挨着它。突然，它发出一声叫我血液都冻住的叫喊——我这辈子从没听哪只天鹅这样叫过——它腾空而起，巨大的双翼完全张开——像一只受刑的幽灵，西姆，我一辈子忘不了——整个身子离水面足有六英尺。那声凄厉可怖的哀鸣变成一阵喑哑的嘶声，激起好大一柱喷泉般的水花——浇了我一身——可怜的老鹅王栽落下来，翅膀拍打着水面——随后便一动不动了。」
 
 ===Original===
 “Well?”
@@ -258,15 +258,15 @@ A cloud of tobacco smoke was wafted towards the open window.
 “Well?” rapped the other again, as Cairn paused to refill his pipe.
 
 ===Chinese===
-“然后呢？”
+「然后呢？」
 
-“其余的天鹅幽灵似的滑走了。几颗沉甸甸的雨点啪嗒啪嗒打在上方的树叶上。我承认我吓着了。阿波罗一只翅膀正好搭在船里。我当时站着呢；事情一出我就跳了起来。我俯身碰了碰那只翅膀。鸟已经死得透透的了！西姆，我把天鹅的头从水里拉出来——它的脖子断了；足有三节颈椎骨折！”
+「其余的天鹅幽灵似的滑走了。几颗沉甸甸的雨点啪嗒啪嗒打在上方的树叶上。我承认我吓着了。阿波罗一只翅膀正好搭在船里。我当时站着呢；事情一出我就跳了起来。我俯身碰了碰那只翅膀。鸟已经死得透透的了！西姆，我把天鹅的头从水里拉出来——它的脖子断了；足有三节颈椎骨折！」
 
 一团烟草烟雾朝敞开的窗子飘去。
 
-“能生生拧断阿波罗这样一只大鸟脖子的，百万人里也挑不出一个，西姆；可这事就在我眼皮底下发生了，看不见半点人力或神力的影子！我放下它，抄起撑篙，暴风雨恰好砸了下来。一声炸雷如同千门大炮齐吼，我拼了命把船撑出那片闹鬼的回水湾。进屋的时候我浑身湿透，从河边的浮台一路跑了回来。”
+「能生生拧断阿波罗这样一只大鸟脖子的，百万人里也挑不出一个，西姆；可这事就在我眼皮底下发生了，看不见半点人力或神力的影子！我放下它，抄起撑篙，暴风雨恰好砸了下来。一声炸雷如同千门大炮齐吼，我拼了命把船撑出那片闹鬼的回水湾。进屋的时候我浑身湿透，从河边的浮台一路跑了回来。」
 
-“后来呢？”凯恩停下来重新装烟丝的当口，对方又紧着追问。
+「后来呢？」凯恩停下来重新装烟丝的当口，对方又紧着追问。
 
 ===Original===
 “It was seeing the firelight flickering at Ferrara’s window that led me to do it. I don’t often call on him; but I thought that a rub down before the fire and a glass of toddy would put me right. The storm had abated as I got to the foot of his stair﻿—only a distant rolling of thunder.
@@ -278,13 +278,13 @@ A cloud of tobacco smoke was wafted towards the open window.
 “I ran upstairs and banged on Ferrara’s door. He didn’t open at first, but shouted out to know who was knocking. When I told him, he let me in, and closed the door very quickly. As I went in, a pungent cloud met me﻿—incense.”
 
 ===Chinese===
-“正是望见费拉拉窗口闪动的火光，我才起了那个念头。我不常去找他；可我想着在炉火前把身子擦干，再来上一杯热酒，人就能缓过来。走到他楼梯脚下时，暴风雨已经弱了下去——只剩远处滚动的雷声。
+「正是望见费拉拉窗口闪动的火光，我才起了那个念头。我不常去找他；可我想着在炉火前把身子擦干，再来上一杯热酒，人就能缓过来。走到他楼梯脚下时，暴风雨已经弱了下去——只剩远处滚动的雷声。
 
-“就在那时，从暗影里——四下里黑得很——走进灯光摇曳的范围中来了一个裹得严严实实的身影。我吓得魂飞魄散。是个姑娘，还是个挺标致的姑娘，只是脸色白得吓人，一双眼睛亮得反常。她飞快地抬眼扫了一下我的脸，咕哝了一句什么——我想是句道歉——便又缩回她藏身的地方去了。”
+「就在那时，从暗影里——四下里黑得很——走进灯光摇曳的范围中来了一个裹得严严实实的身影。我吓得魂飞魄散。是个姑娘，还是个挺标致的姑娘，只是脸色白得吓人，一双眼睛亮得反常。她飞快地抬眼扫了一下我的脸，咕哝了一句什么——我想是句道歉——便又缩回她藏身的地方去了。」
 
-“他这是被警告过了，”西姆低声咕噜道，“下回就该下逐客令了。”
+「他这是被警告过了，」西姆低声咕噜道，「下回就该下逐客令了。」
 
-“我跑上楼，擂费拉拉的门。他起初不肯开，隔着门大声问是谁在敲。我报上姓名，他才放我进去，并且飞快地带上了门。一进门，一股呛人的烟气迎面扑来——是熏香。”
+「我跑上楼，擂费拉拉的门。他起初不肯开，隔着门大声问是谁在敲。我报上姓名，他才放我进去，并且飞快地带上了门。一进门，一股呛人的烟气迎面扑来——是熏香。」
 
 ===Original===
 “Incense?”
@@ -296,13 +296,13 @@ A cloud of tobacco smoke was wafted towards the open window.
 “Things﻿—yes! Unholy things! But that brings me to something too. I ought to know more about the chap than anybody; Sir Michael Ferrara and the governor have been friends for thirty years; but my father is oddly reticent﻿—quite singularly reticent﻿—regarding Antony. Anyway, have you heard about him, in Egypt?”
 
 ===Chinese===
-“熏香？”
+「熏香？」
 
-“他那几间屋子闻起来活像座中国庙宇；我也这么直说了。他说他是在试验基菲（Kyphi）——古埃及神庙里用的那种东西。屋里又黑又热；嚯！跟火炉似的。费拉拉的屋子向来古怪，可暑假以后我就没进去过。老天爷，真是恶心透了！”
+「他那几间屋子闻起来活像座中国庙宇；我也这么直说了。他说他是在试验基菲（Kyphi）——古埃及神庙里用的那种东西。屋里又黑又热；嚯！跟火炉似的。费拉拉的屋子向来古怪，可暑假以后我就没进去过。老天爷，真是恶心透了！」
 
-“怎么了？费拉拉这个假期去了埃及；我猜他带了不少玩意儿回来？”
+「怎么了？费拉拉这个假期去了埃及；我猜他带了不少玩意儿回来？」
 
-“玩意儿——可不！邪门透顶的玩意儿！不过这倒让我想起另一桩事。按说这家伙的事我该比谁都清楚；迈克尔·费拉拉爵士和我老爸是三十年的老友；可我父亲一提到安东尼奥就讳莫如深——讳莫如深得简直反常。总之，他在埃及的那段事，你听人说起过吗？”
+「玩意儿——可不！邪门透顶的玩意儿！不过这倒让我想起另一桩事。按说这家伙的事我该比谁都清楚；迈克尔·费拉拉爵士和我老爸是三十年的老友；可我父亲一提到安东尼奥就讳莫如深——讳莫如深得简直反常。总之，他在埃及的那段事，你听人说起过吗？」
 
 ===Original===
 “I’ve heard he got into trouble. For his age, he has a devil of a queer reputation; there’s no disguising it.”
@@ -316,15 +316,15 @@ A cloud of tobacco smoke was wafted towards the open window.
 “*By* Kitchener, Ashby says; but I don’t believe it.”
 
 ===Chinese===
-“我听说他惹了麻烦。就他这个年纪，他那名声邪门得厉害；这是遮掩不掉的。”
+「我听说他惹了麻烦。就他这个年纪，他那名声邪门得厉害；这是遮掩不掉的。」
 
-“哪一种麻烦？”
+「哪一种麻烦？」
 
-“不清楚。好像谁也不知道底细。不过我听小阿什比（Ashby）说，费拉拉是被人客客气气请走的。”
+「不清楚。好像谁也不知道底细。不过我听小阿什比（Ashby）说，费拉拉是被人客客气气请走的。」
 
-“这里头还有桩关于基钦纳（Kitchener）的传闻——”
+「这里头还有桩关于基钦纳（Kitchener）的传闻——」
 
-“是基钦纳‘亲自’请的，阿什比是这么说的；不过我才不信。”
+「是基钦纳『亲自』请的，阿什比是这么说的；不过我才不信。」
 
 ===Original===
 “Well﻿—Ferrara lighted a lamp, an elaborate silver thing, and I found myself in a kind of nightmare museum. There was an unwrapped mummy there, the mummy of a woman﻿—I can’t possibly describe it. He had pictures, too﻿—photographs. I shan’t try to tell you what they represented. I’m not thin-skinned; but there are some subjects that no man anxious to avoid Bedlam would willingly investigate. On the table by the lamp stood a number of objects such as I had never seen in my life before, evidently of great age. He swept them into a cupboard before I had time to look long. Then he went off to get a bath towel, slippers, and so forth. As he passed the fire he threw something in. A hissing tongue of flame leapt up﻿—and died down again.”
@@ -334,11 +334,11 @@ A cloud of tobacco smoke was wafted towards the open window.
 “I am not absolutely certain; so I won’t say what I *think* it was, at the moment. Then he began to help me shed my saturated flannels, and he set a kettle on the fire, and so forth. You know the personal charm of the man? But there was an unpleasant sense of something﻿—what shall I say?﻿—sinister. Ferrara’s ivory face was more pale than usual, and he conveyed the idea that he was chewed up﻿—exhausted. Beads of perspiration were on his forehead.”
 
 ===Chinese===
-“后来——费拉拉点起一盏灯，一件做工繁复的银器，我发觉自己置身在一座噩梦般的博物馆里。那儿摆着一具解开裹布的木乃伊，一具女人的木乃伊——我实在没法形容。他还存着画——照片。它们照的都是什么，我就不打算细说了。我不是脸皮薄的人；可有些题目，但凡还不想进疯人院的人，都不会乐意去深究。灯旁的桌上摆着一批物件，是我这辈子从未见过的东西，显然年代久远。我还没来得及细看，他就把它们一股脑扫进了一个柜子。接着他去给我张罗浴巾、拖鞋等等。路过炉火时，他顺手扔了样东西进去。一条嘶嘶作响的火舌蹿起来——又暗了下去。”
+「后来——费拉拉点起一盏灯，一件做工繁复的银器，我发觉自己置身在一座噩梦般的博物馆里。那儿摆着一具解开裹布的木乃伊，一具女人的木乃伊——我实在没法形容。他还存着画——照片。它们照的都是什么，我就不打算细说了。我不是脸皮薄的人；可有些题目，但凡还不想进疯人院的人，都不会乐意去深究。灯旁的桌上摆着一批物件，是我这辈子从未见过的东西，显然年代久远。我还没来得及细看，他就把它们一股脑扫进了一个柜子。接着他去给我张罗浴巾、拖鞋等等。路过炉火时，他顺手扔了样东西进去。一条嘶嘶作响的火舌蹿起来——又暗了下去。」
 
-“他扔进去的是什么？”
+「他扔进去的是什么？」
 
-“我不敢完全肯定；所以眼下我不打算说自己‘猜想’那是什么。随后他动手帮我剥下湿透的法兰衫，又把一壶水坐到炉上，如此等等。这人的个人魅力你是知道的吧？可总有一种叫人不痛快的感觉——怎么说好呢——一股阴邪气。费拉拉那张象牙色的脸比平时更加苍白，整个人透着一股被榨干了似的——精疲力竭的劲儿。他额头上挂着汗珠。”
+「我不敢完全肯定；所以眼下我不打算说自己『猜想』那是什么。随后他动手帮我剥下湿透的法兰衫，又把一壶水坐到炉上，如此等等。这人的个人魅力你是知道的吧？可总有一种叫人不痛快的感觉——怎么说好呢——一股阴邪气。费拉拉那张象牙色的脸比平时更加苍白，整个人透着一股被榨干了似的——精疲力竭的劲儿。他额头上挂着汗珠。」
 
 ===Original===
 “Heat of his rooms?”
@@ -350,13 +350,13 @@ Sime stared dully through the smoke haze.
 “It gave me a sort of shock,” continued Cairn. “It made me think, harder than ever, of the thing he had thrown in the fire. Then, in his photographic zenana, was a picture of a girl whom I am almost sure was the one I had met at the bottom of the stair. Another was of Myra Duquesne.”
 
 ===Chinese===
-“是他屋里太热？”
+「是他屋里太热？」
 
-“不是，”凯恩简短地答道。“不是那么回事。我擦干了身子，借了条便裤。费拉拉调了格罗格热酒，装出一副尽地主之谊的样子。现在我要说一件没法忘掉的事了；兴许只是巧合，可是——。他屋里挂着不少照片，都是好照片，他自己拍的。我现在说的不是那些怪物、那些不堪入目的东西；我说的是风景，还有姑娘——尤其是姑娘。喏，就在灯正下方一张样式古怪的小画架上，立着一幅漂亮的阿波罗照片——那只天鹅，回水湾的君王。”
+「不是，」凯恩简短地答道。「不是那么回事。我擦干了身子，借了条便裤。费拉拉调了格罗格热酒，装出一副尽地主之谊的样子。现在我要说一件没法忘掉的事了；兴许只是巧合，可是——。他屋里挂着不少照片，都是好照片，他自己拍的。我现在说的不是那些怪物、那些不堪入目的东西；我说的是风景，还有姑娘——尤其是姑娘。喏，就在灯正下方一张样式古怪的小画架上，立着一幅漂亮的阿波罗照片——那只天鹅，回水湾的君王。」
 
 西姆隔着烟雾，木然地瞪视着前方。
 
-“那东西给了我某种震动，”凯恩接着说，“它逼着我比先前更狠地去想他扔进火里的东西。还有，在他那座照片闺阁里，有一张姑娘的相片，我几乎可以断定，就是我在楼梯底下撞见的那一个。另一张，是迈拉·迪凯纳（Myra Duquesne）。”
+「那东西给了我某种震动，」凯恩接着说，「它逼着我比先前更狠地去想他扔进火里的东西。还有，在他那座照片闺阁里，有一张姑娘的相片，我几乎可以断定，就是我在楼梯底下撞见的那一个。另一张，是迈拉·迪凯纳（Myra Duquesne）。」
 
 ===Original===
 “His cousin?”
@@ -370,15 +370,15 @@ Sime walked over to the window.
 “I know; it’s utterly preposterous, of course. But I had to confide in somebody. I’ll shift off now, Sime.”
 
 ===Chinese===
-“他表妹？”
+「他表妹？」
 
-“对。我恨不得把那张照片从墙上扯下来。说实在的，一看见它，我当场就起身要走。我想一路跑回自己屋里，把身上这个男人的衣裳扒个干净！再客客气气待下去，简直成了一场搏斗。西姆，你要是亲眼见过那只天鹅怎么死的——”
+「对。我恨不得把那张照片从墙上扯下来。说实在的，一看见它，我当场就起身要走。我想一路跑回自己屋里，把身上这个男人的衣裳扒个干净！再客客气气待下去，简直成了一场搏斗。西姆，你要是亲眼见过那只天鹅怎么死的——」
 
 西姆踱到窗前。
 
-“你那套骇人的猜疑，我约莫咂摸出一点味儿来了。”他慢吞吞地说，“据我所知，上一个因为这种事被英国大学扫地出门的，是剑桥圣约翰学院的迪伊博士（Dr. Dee）——那都得追溯到十六世纪了。”
+「你那套骇人的猜疑，我约莫咂摸出一点味儿来了。」他慢吞吞地说，「据我所知，上一个因为这种事被英国大学扫地出门的，是剑桥圣约翰学院的迪伊博士（Dr. Dee）——那都得追溯到十六世纪了。」
 
-“我知道；这当然荒唐透顶。可我总得找个人说说心里话。我这就撤了，西姆。”
+「我知道；这当然荒唐透顶。可我总得找个人说说心里话。我这就撤了，西姆。」
 
 ===Original===
 Sime nodded, staring from the open window. As Cairn was about to close the outer door:
@@ -392,9 +392,9 @@ Down in the quadrangle he stood for a moment, reflecting; then, acting upon a su
 ===Chinese===
 西姆点点头，眼睛仍望着敞开的窗外出神。凯恩正要关上外门，只听：
 
-“凯恩，”西姆喊道，“你如今是舞文弄墨的有闲人士了，劳驾顺路去把威尔逊的脑子给我借来。”
+「凯恩，」西姆喊道，「你如今是舞文弄墨的有闲人士了，劳驾顺路去把威尔逊的脑子给我借来。」
 
-“行。”凯恩扬声应道。
+「行。」凯恩扬声应道。
 
 走下楼来，他在方庭里站了片刻，思量着；随即心里突然拿定主意，大步朝大门走去，登上费拉拉的楼梯。
 
@@ -410,7 +410,7 @@ Antony Ferrara faced him. He wore a silver-grey dressing gown, trimmed with whit
 
 安东尼奥·费拉拉（Antony Ferrara）迎面立在他跟前。他穿一件银灰色晨衣，镶着白天鹅绒毛的滚边；晨衣领口之上，他象牙般的脖颈挺秀如雕像。那双杏眼黑得似夜，在低平光洁的额头下诡异地闪着微光。相形之下，他那平直的黑发倒显得黯淡无光。他的嘴唇极红。他的整个外表，透着一种令人反感的女人气。
 
-“我能进来吗？”凯恩没头没脑地问。
+「我能进来吗？」凯恩没头没脑地问。
 
 ===Original===
 “Is it﻿—something important?” Ferrara’s voice was husky but not unmusical.
@@ -422,13 +422,13 @@ Antony Ferrara faced him. He wore a silver-grey dressing gown, trimmed with whit
 “Oh, a visitor?” snapped Cairn.
 
 ===Chinese===
-“是——要紧事吗？”费拉拉的嗓音沙哑，却并不难听。
+「是——要紧事吗？」费拉拉的嗓音沙哑，却并不难听。
 
-“怎么，你忙着呢？”
+「怎么，你忙着呢？」
 
-“呃——这个——”费拉拉笑得怪里怪气。
+「呃——这个——」费拉拉笑得怪里怪气。
 
-“哦，屋里有客？”凯恩抢白道。
+「哦，屋里有客？」凯恩抢白道。
 
 ===Original===
 “Not at all.”
@@ -438,9 +438,9 @@ Antony Ferrara faced him. He wore a silver-grey dressing gown, trimmed with whit
 Ferrara made no reply. But, although he never once glanced back, Cairn knew that Ferrara, leaning over the rail, above, was looking after him; it was as though elemental heat were beating down upon his head.
 
 ===Chinese===
-“没有的事。”
+「没有的事。」
 
-“难怪你半天才开门，”凯恩说着，转身便走。“我猜你是把本人错当成学监大驾亲临了吧。晚安。”
+「难怪你半天才开门，」凯恩说着，转身便走。「我猜你是把本人错当成学监大驾亲临了吧。晚安。」
 
 费拉拉没有答话。可是，尽管他一次也没有回头，凯恩却知道，费拉拉正俯在上方的栏杆边，目送着他；那感觉，就像有一股元素之火般的热力，正当头炙烤下来。
 
@@ -659,7 +659,7 @@ Cairn leapt to his feet, passing his hand over his forehead.
 ===Chinese===
 「他冷冰冰地吩咐我，今早九点打电话去请他的律师，说罢便倒了回去，几乎立刻又睡着了。律师来了，陪了他将近一个钟头。他又唤来自己的一名书记员，两人十点半一同离去。打那以后，伯父就一直恍恍惚惚；事实上，他只清醒过一回，为的是要见凯恩博士。我立刻拍去了电报。」
 「我老爸今晚就到，」凯恩信心十足地说。「告诉我，你自以为看见的那两只手：它们可有什么特别之处？」
-「月光底下，它们仿佛是一种暗哑的白色。一只手上还戴着一枚戒指——一枚绿戒指。哦！」她打了个寒噤。「它如今还在我眼前。」
+「月光底下，它们仿佛是一种暗哑的白色。一根手指上还戴着一枚戒指——一枚绿戒指。哦！」她打了个寒噤。「它如今还在我眼前。」
 「再见到你认得出？」
 
 ===Original===
@@ -685,11 +685,11 @@ He turned over the page, with a hand none too steady.
 ===Chinese===
 半月街（Half-Moon Street）上一片寂静；午夜的钟声敲过已有将近半个钟头，罗伯特·凯恩却仍在他父亲的书房里来回踱步。他脸色极是苍白，一次次把目光投向摊开在桌上的那部书。末了他终于停在书前，把其中几段文字又诵读了一遍。
 
-书上记着：“1571 年，恶名昭彰的特鲁瓦·埃谢尔（Trois Echelles）在格雷夫广场（Place de Grève）被处极刑。他曾在国王查理九世（Charles IX）面前招供……说自己行过种种奇事。……当时在场的德·科利尼海军上将（Admiral de Coligny）也回忆起……两位绅士之死。……他补充道，那两人被发现时浑身发黑、肿胀。”
+书上记着：「1571 年，恶名昭彰的特鲁瓦·埃谢尔（Trois Echelles）在格雷夫广场（Place de Grève）被处极刑。他曾在国王查理九世（Charles IX）面前招供……说自己行过种种奇事。……当时在场的德·科利尼海军上将（Admiral de Coligny）也回忆起……两位绅士之死。……他补充道，那两人被发现时浑身发黑、肿胀。」
 
 他翻过一页书，那只手颤得不轻。
 
-“大名鼎鼎的昂克尔元帅（Maréchal d’Ancre）孔奇尼·孔奇尼（Concini Concini），”他读道，“于 1617 年 4 月 24 日在卢浮宫的吊桥上，被卫队长维特里（Vitry）一枪毙命。……经查明，这位元帅与他的妻子使用蜡像，并将蜡像存放在棺材里。……”
+「大名鼎鼎的昂克尔元帅（Maréchal d’Ancre）孔奇尼·孔奇尼（Concini Concini），」他读道，「于 1617 年 4 月 24 日在卢浮宫的吊桥上，被卫队长维特里（Vitry）一枪毙命。……经查明，这位元帅与他的妻子使用蜡像，并将蜡像存放在棺材里。……」
 
 ===Original===
 Cairn shut the book hastily and began to pace the room again.
@@ -705,13 +705,13 @@ He stepped to a bookshelf and began to look for a book which, so far as his slig
 ===Chinese===
 凯恩慌忙合上书，又踱起步来。
 
-“哦，这事荒唐透顶，荒唐得如同呓语！”他呻吟道。“可我偏偏亲眼看见了——”
+「哦，这事荒唐透顶，荒唐得如同呓语！」他呻吟道。「可我偏偏亲眼看见了——」
 
 他走到书架前，开始找一部书——就他这门学问那点浅薄所知而论，那书或许能给这片黑暗投下一线光亮。可他没能找到。天气尽管燠热，书房里却似乎透出了寒意。他按了铃。
 
-“马斯顿（Marston），”他对不多时进来的仆人说，“你必定累坏了，不过凯恩博士一个钟头之内就会到。告诉他，我到迈克尔·费拉拉爵士府上去了。”
+「马斯顿（Marston），」他对不多时进来的仆人说，「你必定累坏了，不过凯恩博士一个钟头之内就会到。告诉他，我到迈克尔·费拉拉爵士府上去了。」
 
-“可都过十二点了，先生！”
+「可都过十二点了，先生！」
 
 ===Original===
 “I know it is; nevertheless I am going.”
@@ -723,13 +723,13 @@ He stepped to a bookshelf and began to look for a book which, so far as his slig
 “Good night, sir.”
 
 ===Chinese===
-“我知道；可我还是得去。”
+「我知道；可我还是得去。」
 
-“好的，先生。您在那边等博士来吗？”
+「好的，先生。您在那边等博士来吗？」
 
-“正是，马斯顿。晚安！”
+「正是，马斯顿。晚安！」
 
-“晚安，先生。”
+「晚安，先生。」
 
 ===Original===
 Robert Cairn went out into Half-Moon Street. The night was perfect, and the cloudless sky lavishly gemmed with stars. He walked on heedlessly, scarce noting in which direction. An awful conviction was with him, growing stronger each moment, that some mysterious menace, some danger unclassifiable, threatened Myra Duquesne. What did he suspect? He could give it no name. How should he act? He had no idea.
@@ -747,7 +747,7 @@ His thoughts persistently turned to Myra Duquesne, who at that moment would be l
 
 当晚他见过的埃尔温·格罗夫斯爵士（Sir Elwin Groves）已明白暗示过：迈克尔·费拉拉爵士那些怪症，病根怕是在精神上。据这位名医说，迈克尔爵士大清早还同他的律师办过几桩交割，事后竟显然把这事忘了个干净。
 
-“咱们私下说说，凯恩，”埃尔温爵士当时吐露道，“我相信他是改了遗嘱。”
+「咱们私下说说，凯恩，」埃尔温爵士当时吐露道，「我相信他是改了遗嘱。」
 
 出租汽车司机的一声问话打断了凯恩的沉思。他上了车，报出迈克尔·费拉拉爵士府上的地址。
 
@@ -767,13 +767,13 @@ A thousand fears, a thousand reproaches, flooded his brain with frenzy. He went 
 ===Chinese===
 许多个窗口都亮着灯。正门敞开，灯光直泻出门廊。
 
-“我的上帝！”凯恩喊道，纵身跳下汽车。“我的上帝！出什么事了？”
+「我的上帝！」凯恩喊道，纵身跳下汽车。「我的上帝！出什么事了？」
 
 千般恐惧、千般自责，疯狂地灌进他的脑海。他飞奔上台阶，几乎一头撞进那个衣衫不整、立在门口的人怀里。
 
-“费尔顿（Felton）！费尔顿！”他沙哑地低声道。“出什么事了？是谁——”
+「费尔顿（Felton）！费尔顿！」他沙哑地低声道。「出什么事了？是谁——」
 
-“是迈克尔爵士，先生，”那人答道。“我还当是”——他的声音哽住了——“医生来了呢，先生？”
+「是迈克尔爵士，先生，」那人答道。「我还当是」——他的声音哽住了——「医生来了呢，先生？」
 
 ===Original===
 “Miss Myra﻿—”
@@ -787,13 +787,13 @@ Cairn thrust past the servant and ran into the library. The housekeeper and a tr
 The housekeeper, with set face, lowered her head, but did not trust herself to speak. Cairn went out into the hall and tapped Felton on the shoulder. The man turned with a great start.
 
 ===Chinese===
-“迈拉小姐——”
+「迈拉小姐——」
 
-“她晕死过去了，先生。休姆太太（Mrs. Hume）这会儿在书房里陪着她。”
+「她晕死过去了，先生。休姆太太（Mrs. Hume）这会儿在书房里陪着她。」
 
 凯恩从仆人身边挤过去，跑进书房。女管家和一个浑身发抖的女仆正俯身对着迈拉·迪凯纳——她和衣躺着，白得像纸，一动不动，躺在一张切斯特菲尔德式长榻上。凯恩顾不得客套，一把抓住她的手腕，跪倒在地，把耳朵贴上那静止的胸口。
 
-“感谢上帝！”他说。“只是一时昏厥。照护好她，休姆太太。”
+「感谢上帝！」他说。「只是一时昏厥。照护好她，休姆太太。」
 
 女管家绷紧了脸，垂下头去，却不敢让自己开口。凯恩走进门厅，拍了拍费尔顿的肩膀。那人猛然一惊，转过身来。
 
@@ -809,15 +809,15 @@ Felton nodded.
 “There was no one there, sir. Everyone was in bed; I was just undressing, myself. But there was a sort of faint perfume﻿—something like a church, only disgusting, sir﻿—”
 
 ===Chinese===
-“出了什么事？”他追问。“迈克尔爵士他——？”
+「出了什么事？」他追问。「迈克尔爵士他——？」
 
 费尔顿点了点头。
 
-“就在您来之前五分钟，先生。”他的嗓音激动得发哑。“迈拉小姐从房里出来了。她觉得有人叫她。她敲了休姆太太的门，休姆太太正要歇下，便开了门。她也觉得自己听见有人站在楼梯口叫迈拉小姐出去。”
+「就在您来之前五分钟，先生。」他的嗓音激动得发哑。「迈拉小姐从房里出来了。她觉得有人叫她。她敲了休姆太太的门，休姆太太正要歇下，便开了门。她也觉得自己听见有人站在楼梯口叫迈拉小姐出去。」
 
-“后来呢？”
+「后来呢？」
 
-“那儿一个人也没有，先生。所有人都上床了；我自己也正脱着衣裳。可是有一股淡淡的香气——有点像教堂里的味儿，只是叫人恶心，先生——”
+「那儿一个人也没有，先生。所有人都上床了；我自己也正脱着衣裳。可是有一股淡淡的香气——有点像教堂里的味儿，只是叫人恶心，先生——」
 
 ===Original===
 “How﻿—disgusting! Did *you* smell it?”
@@ -833,17 +833,17 @@ Felton nodded.
 “Seemed like he’d been strangled, they told me, and﻿—”
 
 ===Chinese===
-“怎么会——恶心？！‘你’闻到过？”
+「怎么会——恶心？！『你』闻到过？」
 
-“没有，先生，从来没闻到过。休姆太太和迈拉小姐在以前几个晚上都察觉宅子里有这气味，还有一个女仆也闻到过。听说昨天夜里那气味浓得很。后来，先生，她们正站在门边，忽然听见一声可怕的、噎住似的尖叫。两人一齐冲向迈克尔爵士的房间，接着——”
+「没有，先生，从来没闻到过。休姆太太和迈拉小姐在以前几个晚上都察觉宅子里有这气味，还有一个女仆也闻到过。听说昨天夜里那气味浓得很。后来，先生，她们正站在门边，忽然听见一声可怕的、噎住似的尖叫。两人一齐冲向迈克尔爵士的房间，接着——」
 
-“怎么样，怎么样？”
+「怎么样，怎么样？」
 
-“他半个身子搭在床沿外，先生——”
+「他半个身子搭在床沿外，先生——」
 
-“死了？”
+「死了？」
 
-“她们跟我说，那样子像是被人掐死的，还有——”
+「她们跟我说，那样子像是被人掐死的，还有——」
 
 ===Original===
 “Who is with him now?”
@@ -857,11 +857,11 @@ Cairn turned and ran up the stairs. The upper landing was in darkness and the do
 The bed was placed between the windows, and one curtain had been pulled aside, admitting a flood of moonlight. Cairn remembered that Myra had mentioned this circumstance in connection with the disturbance of the previous night.
 
 ===Chinese===
-“这会儿谁在他身边？”
+「这会儿谁在他身边？」
 
 那人的脸色愈加惨白了。
 
-“一个人也没有，凯恩先生，先生。迈拉小姐尖叫起来，说她和休姆太太赶到门口时，有两只手正从爵士喉咙上松开，而房间里一个活人也没有，先生。这事我索性说了吧！我们全都怕进那间屋！”
+「一个人也没有，凯恩先生，先生。迈拉小姐尖叫起来，说她和休姆太太赶到门口时，有两只手正从爵士喉咙上松开，而房间里一个活人也没有，先生。这事我索性说了吧！我们全都怕进那间屋！」
 
 凯恩转身奔上楼梯。楼上楼梯口一片漆黑，他知道属于迈克尔爵士的那间房，房门大敞四开。他一进门，一缕淡淡的香气便钻进鼻孔。这气味使他在门槛上猛然收步，一股超自然的恐怖寒意透体而过。
 
@@ -879,7 +879,7 @@ Someone was running up the stairs. Cairn turned, half dazed, anticipating the en
 “Ferrara!” he cried, coming up to the bed. “Ferrara!”
 
 ===Chinese===
-“看在上帝份上，究竟是谁拉开了那幅窗帘！”他咕哝道。
+「看在上帝份上，究竟是谁拉开了那幅窗帘！」他咕哝道。
 
 迈克尔·费拉拉爵士整个人躺在清冷的白色光芒里，银发闪着微光，那张刚毅而棱角分明的脸仰对着这不速而至的光。他双目失神，眼球暴出眼眶；脸色近乎发黑；手指以死攥的劲道抠着床单。凯恩得拿出全部的勇气，才下得了手去碰他。
 
@@ -887,7 +887,7 @@ Someone was running up the stairs. Cairn turned, half dazed, anticipating the en
 
 有人正跑上楼来。凯恩半带茫然地转过身，只当是本地医生到了。冲进房来的却是他的父亲，一面跑一面顺手开了灯。他红润的肤色底下透出一层灰白。他几乎没有留意他的儿子。
 
-“费拉拉！”他叫道，抢到床前。“费拉拉！”
+「费拉拉！」他叫道，抢到床前。「费拉拉！」
 
 ===Original===
 He dropped on his knees beside the dead man.
@@ -901,7 +901,7 @@ In the hall stood Felton and some other servants.
 ===Chinese===
 他在死者身旁跪倒下来。
 
-“费拉拉，老伙计——”
+「费拉拉，老伙计——」
 
 他的喊声收在一个近乎呜咽的音里。罗伯特·凯恩喉头哽塞，转身下楼去了。
 
@@ -919,15 +919,15 @@ Cairn hesitated, then walked into the deserted library, where a light was burnin
 “Thank you,” said Cairn shortly.
 
 ===Chinese===
-“迪凯纳小姐呢？”
+「迪凯纳小姐呢？」
 
-“她缓过来了，先生。休姆太太带她到另一间卧室去了。”
+「她缓过来了，先生。休姆太太带她到另一间卧室去了。」
 
 凯恩迟疑了一下，随即走进空寂的书房，那儿还亮着一盏灯。他来回踱着，双拳一握一松。不多时费尔顿敲门进来。这人显然巴不得有个机会同人说话。
 
-“已经往牛津给安东尼奥先生挂了电话，先生。我想您或许愿意知道。他正开汽车赶下来，先生，四点钟到。”
+「已经往牛津给安东尼奥先生挂了电话，先生。我想您或许愿意知道。他正开汽车赶下来，先生，四点钟到。」
 
-“谢谢。”凯恩简短地说。
+「谢谢。」凯恩简短地说。
 
 ===Original===
 Ten minutes later his father joined him. He was a slim, well-preserved man, alert-eyed and active, yet he had aged five years in his son’s eyes. His face was unusually pale, but he exhibited no other signs of emotion.
@@ -943,13 +943,13 @@ Robert Cairn leant back against a bookshelf.
 ===Chinese===
 十分钟后他父亲过来了。他是个清瘦而保养得宜的男人，目光锐利，手脚利落，然而在儿子眼里，他苍老了五岁。他的脸白得异样，除此之外却不见别的情绪迹象。
 
-“好了，罗布（Rob），”他言简意赅地说。“我看得出来，你有话要对我说。我听着。”
+「好了，罗布（Rob），」他言简意赅地说。「我看得出来，你有话要对我说。我听着。」
 
 罗伯特·凯恩往后一靠，倚在书架上。
 
-“我‘确实’有话要告诉您，先生，也有话要问您。”
+「我『确实』有话要告诉您，先生，也有话要问您。」
 
-“先把你的事讲了；再提你的问题。”
+「先把你的事讲了；再提你的问题。」
 
 ===Original===
 “My story begins in a Thames backwater﻿—”
@@ -963,15 +963,15 @@ The doctor’s nostrils quivered, and his eyes were ablaze with some hardly repr
 “I cannot swear to it, sir﻿—”
 
 ===Chinese===
-“我这事，要从泰晤士河的一处回水湾讲起——”
+「我这事，要从泰晤士河的一处回水湾讲起——」
 
 凯恩博士眼睛一瞪，腮帮绷紧，但他儿子只管一五一十，讲起鹅王之死的种种情由。他接着讲到安东尼奥·费拉拉屋里发生的事，讲到有什么东西被人从桌上拿起来、扔进了火里——
 
-“停！”凯恩博士说。“他扔进火里的是什么？”
+「停！」凯恩博士说。「他扔进火里的是什么？」
 
 博士的鼻翼颤动着，双眼燃着一种勉强按捺的情绪。
 
-“我不敢起誓说是，先生——”
+「我不敢起誓说是，先生——」
 
 ===Original===
 “Never mind. What do you *think* he threw in the fire?”
@@ -985,15 +985,15 @@ At that, despite his self-control, Dr. Cairn became so pale that his son leapt 
 “Go on,” he said, rather huskily.
 
 ===Chinese===
-“不要紧。你‘认为’他扔进火里的是什么？”
+「不要紧。你『认为』他扔进火里的是什么？」
 
-“一个小像，蜡的或是什么类似的东西——一个……天鹅的像。”
+「一个小像，蜡的或是什么类似的东西——一个……天鹅的像。」
 
 一听这话，凯恩博士尽管素来自制，也白得他儿子一个箭步抢上前去。
 
-“没事，罗布。”他父亲摆手叫他走开，随即转过身，顺着房间缓缓踱下去。
+「没事，罗布。」他父亲摆手叫他走开，随即转过身，顺着房间缓缓踱下去。
 
-“接着讲。”他说，嗓音颇有些发哑。
+「接着讲。」他说，嗓音颇有些发哑。
 
 ===Original===
 Robert Cairn continued his story up to the time that he visited the hospital where the dead girl lay.
@@ -1009,11 +1009,11 @@ Again the younger man resumed his story, relating what he had learnt from Myra D
 ===Chinese===
 罗伯特·凯恩继续往下讲，一直讲到他去那家医院探看死去姑娘的经过。
 
-“你能起誓，她就是安东尼奥屋里那张照片的原型，就是在楼梯脚下等候的同一个？”
+「你能起誓，她就是安东尼奥屋里那张照片的原型，就是在楼梯脚下等候的同一个？」
 
-“我能，先生。”
+「我能，先生。」
 
-“讲下去。”
+「讲下去。」
 
 年轻人又接着讲，说他从迈拉·迪凯纳那里得知的一切；她对他说过的那对幽灵之手；还有费尔顿告诉他的、宅子里隐约可辨的怪异香气。
 
@@ -1029,15 +1029,15 @@ Again the younger man resumed his story, relating what he had learnt from Myra D
 “Less enlightened, boy!” Dr. Cairn turned his blazing eyes upon him. “*More* enlightened where the powers of hell were concerned!”
 
 ===Chinese===
-“那枚戒指，”凯恩博士插话道——“她还能认出它来？”
+「那枚戒指，」凯恩博士插话道——「她还能认出它来？」
 
-“她说能。”
+「她说能。」
 
-“还有别的吗？”
+「还有别的吗？」
 
-“只有一句：先生，倘若您那些书可信，在那么一个欠开化的年代，特鲁瓦·埃谢尔、昂克尔之流就为这类事上了火刑柱！”
+「只有一句：先生，倘若您那些书可信，在那么一个欠开化的年代，特鲁瓦·埃谢尔、昂克尔之流就为这类事上了火刑柱！」
 
-“欠开化，孩子！”凯恩博士灼灼的目光直射向他。“在认清地狱诸般势力这件事上，那年代‘更’开化！”
+「欠开化，孩子！」凯恩博士灼灼的目光直射向他。「在认清地狱诸般势力这件事上，那年代『更』开化！」
 
 ===Original===
 “Then you think﻿—”
@@ -1051,13 +1051,13 @@ He buried his face in quivering hands.
 Dr. Cairn did not speak, did not move.
 
 ===Chinese===
-“那么您认为——”
+「那么您认为——」
 
-“认为！我半生光阴耗在这等学问上，难道全付了流水？我同可怜的迈克尔·费拉拉在埃及苦熬，难道一无所获？公正的上帝啊！他的劳作落得这般下场！我的辛劳又得了什么报偿！”
+「认为！我半生光阴耗在这等学问上，难道全付了流水？我同可怜的迈克尔·费拉拉在埃及苦熬，难道一无所获？公正的上帝啊！他的劳作落得这般下场！我的辛劳又得了什么报偿！」
 
 他把脸埋进颤抖的双手里。
 
-“您这话究竟何指，我说不确切，先生，”罗伯特·凯恩说，“不过这正好引到我的问题上。”
+「您这话究竟何指，我说不确切，先生，」罗伯特·凯恩说，「不过这正好引到我的问题上。」
 
 凯恩博士不作声，也不动。
 
@@ -1073,15 +1073,15 @@ The doctor looked up at that; and it was a haggard face he raised from his hands
 “Yet I can give you none, Rob.”
 
 ===Chinese===
-“安东尼奥·费拉拉，他究竟是什么人？”
+「安东尼奥·费拉拉，他究竟是什么人？」
 
 听了这话，博士抬起头来；从他双手间仰起的，是一张枯槁的脸。
 
-“你从前就想过要问我这个。”
+「你从前就想过要问我这个。」
 
-“我如今再问，先生，得到回答的指望总大些了。”
+「我如今再问，先生，得到回答的指望总大些了。」
 
-“可我给不出答案，罗布。”
+「可我给不出答案，罗布。」
 
 ===Original===
 “Why, sir? Are you bound to secrecy?”
@@ -1095,15 +1095,15 @@ The doctor looked up at that; and it was a haggard face he raised from his hands
 “Good God, sir, you amaze me! I have always felt certain that he was really no Ferrara, but an adopted son; yet it had never entered my mind that you were ignorant of his origin.”
 
 ===Chinese===
-“为什么呢，先生？您受着保密的约束？”
+「为什么呢，先生？您受着保密的约束？」
 
-“多少算受着。可真正的原因是——我并不知道。”
+「多少算受着。可真正的原因是——我并不知道。」
 
-“您不知道！”
+「您不知道！」
 
-“我已经这么说了。”
+「我已经这么说了。」
 
-“老天爷，先生，您真叫我惊愕！我一向笃定他根本不是费拉拉家的血脉，不过是个养子；可我从未想过，您竟不知道他的来历。”
+「老天爷，先生，您真叫我惊愕！我一向笃定他根本不是费拉拉家的血脉，不过是个养子；可我从未想过，您竟不知道他的来历。」
 
 ===Original===
 “You have not studied the subjects which I have studied; nor do I wish that you should; therefore it is impossible, at any rate now, to pursue that matter further. But I may perhaps supplement your researches into the history of Trois Echelles and Concini Concini. I believe you told me that you were looking in my library for some work which you failed to find?”
@@ -1117,13 +1117,13 @@ The doctor looked up at that; and it was a haggard face he raised from his hands
 Dr. Cairn started slightly.
 
 ===Chinese===
-“你没有钻研过我钻研的这些科目；我也不希望你钻研；因此那件事，至少眼下，无从再深谈下去。不过，你在特鲁瓦·埃谢尔和孔奇尼·孔奇尼的历史上下的功夫，我倒或许能替你补上几笔。我记得你说过，你在我这书房里找一部书，没有找到？”
+「你没有钻研过我钻研的这些科目；我也不希望你钻研；因此那件事，至少眼下，无从再深谈下去。不过，你在特鲁瓦·埃谢尔和孔奇尼·孔奇尼的历史上下的功夫，我倒或许能替你补上几笔。我记得你说过，你在我这书房里找一部书，没有找到？」
 
-“我找的是沙巴（Chabas）先生翻译的《哈里斯纸草书》（Papyrus Harris）。”
+「我找的是沙巴（Chabas）先生翻译的《哈里斯纸草书》（Papyrus Harris）。」
 
-“你对它知道些什么？”
+「你对它知道些什么？」
 
-“我曾在安东尼奥·费拉拉的屋里见过一部。”
+「我曾在安东尼奥·费拉拉的屋里见过一部。」
 
 凯恩博士微微一怔。
 
@@ -1139,15 +1139,15 @@ His son bent over the book and read the following:﻿—
 “Hai, the evil man, was a shepherd. He had said: ‘O, that I might have a book of spells that would give me resistless power!’ He obtained a book of the Formulas.﻿ ﻿… By the divine powers of these he enchanted men. He obtained a deep vault furnished with implements. He made waxen images of men, and love-charms. And then he perpetrated all the horrors that his heart conceived.”
 
 ===Chinese===
-“是吗。不巧我那部书就在这儿；前不久我刚借给了——迈克尔爵士。多半就在哪个架子上。”
+「是吗。碰巧我那部书就在这儿；前不久我刚借给了——迈克尔爵士。多半就在哪个架子上。」
 
 他又拧亮几盏灯，开始在成排的书脊间搜寻。不多时——
 
-“在这儿，”他说着取下书，摊开在桌上。“这一段你或许会有兴趣。”他把手指按在那段文字上。
+「在这儿，」他说着取下书，摊开在桌上。「这一段你或许会有兴趣。」他把手指按在那段文字上。
 
-他儿子俯身向书，读到如下一段：——
+他儿子俯身向书，读到如下一段：
 
-“恶人海伊（Hai），本是个牧人。他曾说：‘啊，但愿我得一部咒书，赋予我无可抗拒的伟力！’他得到了一部咒式之书。……凭着其中的神威，他蛊惑了众人。他弄到一间深窖，器具齐备。他捏制人形蜡像，配制迷情之符。随后，凡他心中酝酿的种种恐怖，他一一付诸实行。”
+「恶人海伊（Hai），本是个牧人。他曾说：『啊，但愿我得一部咒书，赋予我无可抗拒的伟力！』他得到了一部咒式之书。……凭着其中的神威，他蛊惑了众人。他弄到一间深窖，器具齐备。他捏制人形蜡像，配制迷情之符。随后，凡他心中酝酿的种种恐怖，他一一付诸实行。」
 
 ===Original===
 “Flinders Petrie,” said Dr. Cairn, “mentions the Book of Thoth as another magical work conferring similar powers.”
@@ -1161,15 +1161,15 @@ His son bent over the book and read the following:﻿—
 “Can I not?” said Dr. Cairn hoarsely. “Ah, Rob, you don’t know!”
 
 ===Chinese===
-“弗林德斯·皮特里（Flinders Petrie），”凯恩博士说，“还提到《托特之书》（Book of Thoth），是另一部能授予类似法力的魔法著作。”
+「弗林德斯·皮特里（Flinders Petrie），」凯恩博士说，「还提到《托特之书》（Book of Thoth），是另一部能授予类似法力的魔法著作。」
 
-“可是先生，说到底——如今都二十世纪了——这纯属迷信！”
+「可是先生，说到底——如今都二十世纪了——这纯属迷信！」
 
-“我从前也这么想——‘从前’！”凯恩博士答道。“可我活到今日才知道，埃及魔法是一种真实而强大的力量。其中一大部分不过是某种催眠术，但另有旁支。比起埃及《亡灵书》（Ritual of the Dead）这样一部文字，我们现代人最有学问的著作不过是摇篮里的儿歌！上帝饶恕我！我做了什么啊！”
+「我从前也这么想——『从前』！」凯恩博士答道。「可我活到今日才知道，埃及魔法是一种真实而强大的力量。其中一大部分不过是某种催眠术，但另有旁支。比起埃及《亡灵书》（Ritual of the Dead）这样一部文字，我们现代人最有学问的著作不过是摇篮里的儿歌！上帝饶恕我！我做了什么啊！」
 
-“无论从哪方面说，您都怪不得自己，先生！”
+「无论从哪方面说，您都怪不得自己，先生！」
 
-“怪不得吗？”凯恩博士哑声道。“唉，罗布，你不知道啊！”
+「怪不得吗？」凯恩博士哑声道。「唉，罗布，你不知道啊！」
 
 ===Original===
 There came a rap on the door, and a local practitioner entered.
@@ -1185,13 +1185,13 @@ There came a rap on the door, and a local practitioner entered.
 ===Chinese===
 门上响起敲击声，进来一位本地医生。
 
-“这桩病例蹊跷，凯恩博士，”他迟疑地开口。“尸检——”
+「这桩病例蹊跷，凯恩博士，」他迟疑地开口。「尸检——」
 
-“胡说！”凯恩博士喊道。“埃尔温·格罗夫斯爵士早有预料——我也早有预料！”
+「胡说！」凯恩博士喊道。「埃尔温·格罗夫斯爵士早有预料——我也早有预料！」
 
-“可是气管两侧有明显的手压痕迹——”
+「可是气管两侧有明显的手压痕迹——」
 
-“那自然。这类病例中，此种痕迹并不罕见。迈克尔爵士久居东方，染上过一种疫病。实际上，他正是死于这病。此病传染性极强，而且几乎没法把它从身体里清除干净。本星期就有一个姑娘死在其中一家医院，喉头带着一模一样的痕迹。”他转向儿子。“你见过她了，罗布？”
+「那自然。这类病例中，此种痕迹并不罕见。迈克尔爵士久居东方，染上过一种疫病。实际上，他正是死于这病。此病传染性极强，而且几乎没法把它从身体里清除干净。本星期就有一个姑娘死在其中一家医院，喉头带着一模一样的痕迹。」他转向儿子。「你见过她了，罗布？」
 
 ===Original===
 Robert Cairn nodded, and finally the local man withdrew, highly mystified, but unable to contradict so celebrated a physician as Dr. Bruce Cairn.
@@ -1209,11 +1209,11 @@ The latter seated himself in an armchair, and rested his chin in the palm of his
 
 博士在扶手椅中落座，左掌托住下巴。罗伯特·凯恩在书房里焦躁地踱来踱去。两人都在等着，各怀期待。两点半，费尔顿端进一盘点心酒馔，可两人谁也没有领受这份款待。
 
-“迪凯纳小姐呢？”年轻的那位问。
+「迪凯纳小姐呢？」年轻的那位问。
 
-“她刚睡着，先生。”
+「她刚睡着，先生。」
 
-“好，”凯恩博士低声道。“青春是有福的。”
+「好，」凯恩博士低声道。「青春是有福的。」
 
 ===Original===
 Silence fell again, upon the man’s departure, to be broken but rarely, despite the tumultuous thoughts of those two minds, until, at about a quarter to three, the faint sound of a throbbing motor brought Dr. Cairn sharply to his feet. He looked towards the window. Dawn was breaking. The car came roaring along the avenue and stopped outside the house.
@@ -1235,7 +1235,7 @@ His face was expressionless, ivory; his red lips were firm, and he drooped his h
 
 他的脸全无表情，象牙一般；红唇抿得紧，头微微垂着。但那双细长的黑眼睛闪闪烁烁，仿佛映着一座熔炉的红光。他穿一件豹皮衬里的驾车大衣，正往下褪那副厚手套。
 
-“有劳二位久候了，博士，”他以他那沙哑而悦耳的嗓音说道——“你也一样，凯恩。”
+「有劳二位久候了，博士，」他以他那沙哑而悦耳的嗓音说道——「你也一样，凯恩。」
 
 ===Original===
 He advanced a few steps into the room. Cairn was conscious of a kind of fear, but uppermost came a desire to pick up some heavy implement and crush this evilly effeminate thing with the serpent eyes. Then he found himself speaking; the words seemed to be forced from his throat.
@@ -1251,11 +1251,11 @@ A faint sound made him turn. Just within the door, where the light from the redd
 ===Chinese===
 他朝房里跨进几步。凯恩觉出一种恐惧，可压倒一切的，是一种欲望——想抄起什么沉重的物件，把这个蛇眼的、透着邪气的女人腔怪物砸个稀烂。接着他发觉自己开了口；那些话像是被人从他喉咙里硬挤出来的。
 
-“安东尼奥·费拉拉，”他说，“你读过《哈里斯纸草书》吗？”
+「安东尼奥·费拉拉，」他说，「你读过《哈里斯纸草书》吗？」
 
 费拉拉的手套落了地，他俯身拾起，淡淡一笑。
 
-“没有，”他答道。“你读过？”他的眼睛几乎阖拢，只剩两道微微发光的细缝。“不过想必，”他接着说，“现在可不是谈书的时候吧，凯恩？作为我可怜父亲的继承人——也就是二位眼下的主人——我恳请二位赏光用些——”
+「没有，」他答道。「你读过？」他的眼睛几乎阖拢，只剩两道微微发光的细缝。「不过想必，」他接着说，「现在可不是谈书的时候吧，凯恩？作为我可怜父亲的继承人——也就是二位眼下的主人——我恳请二位赏光用些——」
 
 一声轻响令他转过身。就在房门内侧，迈拉·迪凯纳立在那里；书房窗口透出的渐红曙色落在她身上，仿佛为她添了一层圣洁。她穿着睡袍，长发披散，一双赤裸的小脚在红地毯上泛出莹白。她双眼圆睁，空洞无神，却直锁定在安东尼奥·费拉拉那只未戴手套的左手上。
 
@@ -1273,13 +1273,13 @@ Dispassionately, mechanically, she delivered her strange indictment. Over her sh
 ===Chinese===
 费拉拉缓缓转过身来面对她，直到背对书房里的两个男人。她开口说话了，声调平板，不带一丝情感，抬手直指着费拉拉手上戴的一枚戒指。
 
-“我如今认出你了，”她说；“我认出你了，邪恶女人之子，因为你戴着她的戒指——托特的圣戒。你已用血玷污了那枚戒指，正如她当日玷污它一样——用的是那些爱过你、信过你的人的血。我本可以叫出你的名姓，但我的唇被封住了——我本可以叫出你的名姓，巫婆的孽种，杀人凶手，因为我如今认出你了。”
+「我如今认出你了，」她说；「我认出你了，邪恶女人之子，因为你戴着她的戒指——托特的圣戒。你已用血玷污了那枚戒指，正如她当日玷污它一样——用的是那些爱过你、信过你的人的血。我本可以叫出你的名姓，但我的唇被封住了——我本可以叫出你的名姓，巫婆的孽种，杀人凶手，因为我如今认出你了。」
 
 她不动声色地、机械地宣读完这篇奇特的控词。她肩后探出休姆太太那张焦急的脸，一根手指抵在唇上。
 
-“我的上帝！”凯恩喃喃道。“我的上帝！这是——”
+「我的上帝！」凯恩喃喃道。「我的上帝！这是——」
 
-“嘘——嘘！”他父亲一把抓住他的手臂。“她是睡着的！”
+「嘘——嘘！」他父亲一把抓住他的手臂。「她是睡着的！」
 
 ===Original===
 Myra Duquesne turned and quitted the room, Mrs. Hume hovering anxiously about her. Antony Ferrara faced around; his mouth was oddly twisted.
@@ -1293,11 +1293,11 @@ Myra Duquesne turned and quitted the room, Mrs. Hume hovering anxiously about h
 ===Chinese===
 迈拉·迪凯纳转身出了书房，休姆太太忧心忡忡地在她身旁打转。安东尼奥·费拉拉转过脸来；他的嘴角扭曲得很古怪。
 
-“她被怪梦缠住了。”他说，嗓音哑极了。
+「她被怪梦缠住了。」他说，嗓音哑极了。
 
-“通灵的梦！”凯恩博士头一次向他开口。“别那样瞪着我，说不定‘我’也认得你！走吧，罗布。”
+「通灵的梦！」凯恩博士头一次向他开口。「别那样瞪着我，说不定『我』也认得你！走吧，罗布。」
 
-“可是迈拉——”
+「可是迈拉——」
 
 ===Original===
 Dr. Cairn laid his hand upon his son’s shoulder, fixing his eyes upon him steadily.
@@ -1309,7 +1309,7 @@ Antony Ferrara stood aside, as the two walked out of the library.
 ===Chinese===
 凯恩博士把手搭上儿子的肩头，目光定定地注视着他。
 
-“这宅子里没有任何东西能伤害迈拉，”他平静地答道，“因为善高于恶。眼下，我们只能走。”
+「这宅子里没有任何东西能伤害迈拉，」他平静地答道，「因为善高于恶。眼下，我们只能走。」
 
 两人走出书房时，安东尼奥·费拉拉侧身让在一边。
 
@@ -1790,7 +1790,7 @@ He threw open all the windows, and entering his bedroom, also opening both the w
 ===Chinese===
 得不到她已平安到家的确讯，他就一刻不得安宁，工作也跟着遭殃；直到中午时分，他借口接受她次日共进午餐的邀请，打电话给迈拉·迪凯纳，听到电话那头她应答的声音，才感到说不出的宽慰。
 
-下午，他突然被召去应付一场盛大的「皇家」日场演出，为此不得不跑回寓所一趟，把哈里斯花呢换成骆马绒呢和开司米。照旧有一股律师文书员之类的人流，涌过通往法院的门洞；但在高大悬铃木荫蔽的远处一角——那里，拾级而上的台阶和磨旧的铁栏杆、底层律师事务所窗口的小块玻璃，连同一种总体上狄更斯式的遗世之气占据着主导——人便踏进了一湾静水。狭窄的门厅里一派静谧——一种深沉的静谧，仿佛世上根本没有机动公共汽车这回事。
+下午，他突然被召去应付一场盛大的「皇家」日场演出，为此不得不跑回寓所一趟，把哈里斯花呢换成骆马绒呢和开司米。照旧有一股律师文书员之类的人流，涌过通往院落的门洞；但在高大悬铃木荫蔽的远处一角——那里，拾级而上的台阶和磨旧的铁栏杆、底层律师事务所窗口的小块玻璃，连同一种总体上狄更斯式的遗世之气占据着主导——人便踏进了一湾静水。狭窄的门厅里一派静谧——一种深沉的静谧，仿佛世上根本没有机动公共汽车这回事。
 
 凯恩跑上楼梯，到了二层平台，开始摸索钥匙。尽管明知这不可能，他却怀着一种怪异的印象，觉得有人正在他寓所里等他。直到开了门、进了屋，那个足够确凿的事实——这种事『就是』不可能——才真正落到他心上。在那之前，他一直以一种潜意识的方式，料着屋里会有一位访客。
 
@@ -2400,7 +2400,7 @@ Groves stared hard at Dr. Cairn.
 
 「你怎么知道的？」对方好奇地问。「你给他看过病？」
 
-「看过，」对方答道，「上星期的一个夜里，他那个东方仆役打电话请我去；我看见费拉拉躺在一间活像帕夏（pasha）后宫的屋子里，人事不省。他那样子简直怕人，可他怎么也不肯说这次发作是怎么来的。我看纯属神经衰竭。他害我白白揪了五分钟的心。顺带一句，那间屋子热得像着了火，炉火熊熊，轰响直贯烟囱，满屋一股印度教神庙的气味。」
+「看过，」对方答道，「上星期的一个夜里，他那个东方仆役打电话请我去；我看见费拉拉躺在一间活像帕夏（pasha）后宫的屋子里，人事不省。他那样子简直怕人，可那仆人怎么也不肯说这次发作是怎么来的。我看纯属神经衰竭。他害我白白揪了五分钟的心。顺带一句，那间屋子热得像着了火，炉火熊熊，轰响直贯烟囱，满屋一股印度教神庙的气味。」
 
 「唉！」凯恩喃喃道，「以他那种活法，加上他那一套古怪的研习，他多半是要垮的。他的底子本来就单薄。」
 
@@ -2662,7 +2662,7 @@ Lord Lashmore retied his stock, standing before the small mirror set in the over
 ===Chinese===
 「她被人发现时已经不省人事。在哪儿？」
 
-「在梳妆室的门口——是通往她自己房间的那扇门，不是通往我房间的那扇。她显然是想赶过来搭救我，半路上便一阵虚弱，昏了过去。」
+「在更衣室的门口——是通往她自己房间的那扇门，不是通往我房间的那扇。她显然是想赶过来搭救我，半路上便一阵虚弱，昏了过去。」
 
 「她自己是怎么叙述的？」
 
@@ -2700,7 +2700,7 @@ Lashmore stood on the rug before the fireplace, with his hands locked behind him
 At that, Lashmore started in good earnest.
 “To what do you refer?”
 ===Chinese===
-「如果我真有一套看法——」
+「如果我真有一套看法——」他开了口。
 
 「您就会来找我求个印证了？」凯恩博士提了一句。
 
@@ -2787,7 +2787,7 @@ Lord Lashmore shifted his feet nervously, and gnawed his fingernails.
 
 「他才是名正言顺的继承人。」
 
-「凯恩博士，」拉什莫尔缓缓说道，「您这是在往一道没有愈合的伤口里探。第四代拉什莫尔男爵，就是世人所谓的『杜恩世家之诅咒』。杜恩城堡里有一间密室，多少所谓的神秘学作家曾为它挥毫命笔，可是几十年来，除了历代继承人，无一人踏入过。连它的确切位置都是个秘密，任凭丈量也寻找不出。看来我家这桩黑暗的秘密，您所知甚多；也许，您还知道那间屋子在杜恩的什么地方？」
+「凯恩博士，」拉什莫尔缓缓说道，「您这是在往一道没有愈合的伤口里探。第四代拉什莫尔男爵，就是世人所谓的『杜恩世家之诅咒』。杜恩城堡里有一间密室，多少所谓的神秘学作家曾为它挥毫命笔，可是几代人以来，除了历代继承人，无一人踏入过。连它的确切位置都是个秘密，任凭丈量也寻找不出。看来我家这桩黑暗的秘密，您所知甚多；也许，您还知道那间屋子在杜恩的什么地方？」
 
 「我当然知道，」凯恩博士平静地答道，「它就在护城河底，离原先那座吊桥的桥址偏西约三十码。」
 
@@ -2980,8 +2980,6 @@ Lord Lashmore was watching the speaker.
 
 「心领了，不过我想，来得迟些更合我的用场。」
 
----
-
 ===Original===
 Dr. Cairn and his son dined alone together in Half-Moon Street that night.
 “I saw Antony Ferrara in Regent Street today,” said Robert Cairn. “I was glad to see him.”
@@ -3034,7 +3032,7 @@ Robert Cairn looked up quickly.
 
 「这当然未必有什么深意；拉什莫尔勋爵多半会比费拉拉活得久——费拉拉看上去比往常还要苍白。」
 
-「您把他看作一个毫无廉耻的猎财之徒？」
+「你把他看作一个毫无廉耻的猎财之徒？」
 
 「正是。」
 
@@ -3370,7 +3368,7 @@ The man was shaking pitifully.
 ===Chinese===
 那仆人抖得可怜。
 「是那笑声，先生！那笑声！我一辈子都忘不掉！我睡在隔壁房间，手里存着老爷房门的钥匙，以备不时之需。可我听见老爷喊出声来——又急又响，先生——像个挨了刀的人——我便跳下床，要赶过去救他。就在我拧动门把手的时候——我那间房的门把手，先生——有人，有什么东西，开始『笑』了！就在这屋里；就在这屋里，先生们！那不是——夫人；那不像『任何』女人。那是个什么东西，我说不上来；可它把宅里每一个睡着的人都惊醒了。」
-「那后来您进去的时候呢？」
+「那后来你进去的时候呢？」
 「我不敢进去，先生！我跑下楼，打电话请来了埃尔温·格罗夫斯爵士。还没等他赶到，宅里其余的人都胡乱套上衣裳，逃出去了——」
 「是我发现他的，」埃尔温爵士插话道——「就是你眼下看到的这副样子；拉什莫尔夫人也躺在她现在躺着的地方。我已经打电话去叫看护了。」
 
@@ -3558,7 +3556,7 @@ Sime reseated himself rather unwillingly. The fortune-teller spread his little c
 ===Chinese===
 一个从印度来的算命师不住地凑上前来兜揽生意。
 
-『Imshi! imshi!』（走开！走开！）西姆低声吼道。
+「『Imshi! imshi!』（走开！走开！）」西姆低声吼道。
 
 「且慢，」凯恩含笑道；「这家伙不是埃及人；咱们问问他听没听说过关于阿弗里特的传闻！」
 
@@ -3870,7 +3868,7 @@ They took their seats at a small table, and in mutual silence loaded and lighted
 「再见到他？」西姆把自己那双略显迟钝的目光转向说话的人。「你又怎么认得他？」
 凯恩抬手掩住额头，那姿态透着一股说不出的无助。
 「认不得，自然认不得——这事实在蹊跷至极。」
-两人在一张小桌旁落座，又默默无言地各自装烟、点烟。西姆和许多血气方刚的年轻医生一样，自有一套理论——那种唯有严酷的经验才能击碎的革命派理论。私底下，他倾向于把肉体凡胎所承的一切疾苦，首先归咎于紊乱的神经系统。显而易见，凯恩的心思执拗地顺着某一道辙痕打转；这番颠三倒四的言语背后另有隐情；他分明已经把塞特的面具（the Mask of Set）看成了一种奇特而独立的存在。
+两人在一张小桌旁落座，又默默无言地各自装烟、点烟。西姆和许多血气方刚的年轻医生一样，自有一套理论——那种唯有严酷的经验才能击碎的革命派理论。私底下，他倾向于把肉体凡胎所承的一切疾苦，首先归咎于紊乱的神经系统。显而易见，凯恩的心思执拗地顺着某一道辙痕打转；这番颠三倒四的言语背后另有隐情；他分明已经把赛特的面具（the Mask of Set）看成了一种奇特而独立的存在。
 
 ===Original===
 “I gather that you had a stiff bout of it in London?” Sime said suddenly.
@@ -4063,8 +4061,8 @@ Cairn’s weakness left him, and in its place came an indescribable anger, a lon
 ===Chinese===
 罗伯特·凯恩（Robert Cairn）头很疼，恶心之感阵阵上涌，在楼梯平台上停住脚，俯望着楼下的中庭。他无法对自己掩饰：他是真的病了——不像在伦敦时那样是神经上的病，而是身体上的难受。这过度灼热的空气很难呼吸；它仿佛正从楼下一波一波地升腾上来。
 起初，他只是倦怠地瞥一眼脚下那些人影；随即，他的神态一变，成了紧张的凝注。
-一个戴着塞特的鳄鱼面具的男子，立在一口栽着棕榈的大陶缸旁，正仰望着这方平台！
-凯恩的虚弱霎时无影无踪，取而代之的是一股难以名状的怒火，一股想把拳头捣进那副咧嘴而笑的面具里的渴望。他转过身，脚步轻快地奔下楼梯，只觉浑身骤然涌起一股劲道。到了楼下，他看见那面具正横穿门厅，朝临街的大门而去。凯恩便尽快跟了上去——他不能撒腿奔跑，一跑便会招来不必要的注目。塞特的身影出门上了露台，可待凯恩也推门而出时，他的猎物已经无影无踪。
+一个戴着赛特的鳄鱼面具的男子，立在一口栽着棕榈的大陶缸旁，正仰望着这方平台！
+凯恩的虚弱霎时无影无踪，取而代之的是一股难以名状的怒火，一股想把拳头捣进那副咧嘴而笑的面具里的渴望。他转过身，脚步轻快地奔下楼梯，只觉浑身骤然涌起一股劲道。到了楼下，他看见那面具正横穿门厅，朝临街的大门而去。凯恩便尽快跟了上去——他不能撒腿奔跑，一跑便会招来不必要的注目。赛特的身影出门上了露台，可待凯恩也推门而出时，他的猎物已经无影无踪。
 
 ===Original===
 Then, in an *arabîyeh* just driving off, he detected the hideous mask. Hatless as he was, he ran down the steps and threw himself into another. The carriage-controller was in attendance, and Cairn rapidly told him to instruct the driver to follow the *arabîyeh* which had just left. The man lashed up his horses, turned the carriage, and went galloping on after the retreating figure. Past the Esbekîya Gardens they went, through several narrow streets, and on to the quarter of the Mûski. Time after time he thought he had lost the carriage ahead, but his own driver’s knowledge of the tortuous streets enabled him always to overtake it again. They went rocking along lanes so narrow that with outstretched arms one could almost have touched the walls on either side; past empty shops and unlighted houses. Cairn had not the remotest idea of his whereabouts, save that he was evidently in the district of the bazaars. A right-angled corner was abruptly negotiated﻿—and there, ahead of him, stood the pursued vehicle! The driver was turning his horses around, to return; his fare was disappearing from sight into the black shadows of a narrow alley on the left.
@@ -4414,7 +4412,7 @@ A swift blow struck the dagger from his hand and the figure on the bed sprang up
 
 再有一秒，匕首便要没柄扎入睡者的胸口——就在这时，响起了一声震耳欲聋、骇人心魄的爆炸。一道狂乱的红光照亮房间，整座楼房仿佛摇晃起来。紧随着那声可怕的巨响，是一声凄厉至极的呼喊，尖利得仿佛把凯恩博士血管里的血都冻成了冰。
 
-「住手，先生，住手！我的上帝！你在做什么！」
+「住手，先生，住手！我的上帝！您在做什么！」
 
 一记迅疾的打击把匕首打脱了他的手，床上的人影一跃而起。凯恩博士天旋地转地立在黑暗里；当邻室被惊醒的住客的声音传进他耳中时，电灯亮了；隔着那张床——那张他方才以为躺着安东尼奥·费拉拉的床——他看见了自己的儿子，罗伯特·凯恩！
 
@@ -4482,7 +4480,7 @@ Dr. Cairn glanced at the dagger upon the carpet, repressed a shudder, and replie
 His voice failed and again his glance sought the weapon which lay so close to his feet. Partly in order to hide his emotion, he stooped, picked up the dagger, and threw it on the bed.
 
 ===Chinese===
-「可我到了这儿迎船之后，先生，我收到一封无线电报，发自那艘明晨抵港的P&O邮轮（P. and O.，半岛—东方轮船公司），说您改变了主意，改经布林迪西（Brindisi）来了。」
+「可我到了这儿迎船之后，先生，我收到一封无线电报，发自那艘明晨抵港的P&O 邮轮（P. and O.，半岛—东方轮船公司），说您改变了主意，改经布林迪西（Brindisi）来了。」
 
 凯恩博士瞥了一眼地毯上的匕首，强按下一阵战栗，用他竭力想稳住的声气回答：
 
@@ -4550,7 +4548,7 @@ He took up the dagger and ran a critical glance over it, from the keen point to 
 ===Chinese===
 「安东尼奥·费拉拉！」
 
-「毫无疑问，罗布！那封发给你的无线电报，正是借安东尼奥·费拉拉之手，从P&O邮轮上发出的。我今夜做的这场梦，也是借安东尼奥·费拉拉之手而来。其实那根本不是一场真正的梦；我是受了——该怎么称呼它呢？——催眠暗示的影响。那股恶毒的意志，在多大程度上促成了你我二人被安置在以一条阳台相通的两间客房里，我们大概永远无从知晓；可即便这份比邻纯属偶然，敌人也没有放过这巧合，乘机加以利用。我睡前躺着看星星，其中一颗似乎就在我注视之下越变越大。」他开始来回踱步，愈益激动。「罗布，我不能不认定：有人——某个一直在窥伺时机的人——确实在我眼前悬起了一面镜子，或一枚水晶。我屈服于那股抚慰之力，就这样蓄意地——蓄意地——把自己置于——安东尼奥·费拉拉——的掌心。」
+「毫无疑问，罗布！那封发给你的无线电报，正是借安东尼奥·费拉拉之手，从P&O 邮轮上发出的。我今夜做的这场梦，也是借安东尼奥·费拉拉之手而来。其实那根本不是一场真正的梦；我是受了——该怎么称呼它呢？——催眠暗示的影响。那股恶毒的意志，在多大程度上促成了你我二人被安置在以一条阳台相通的两间客房里，我们大概永远无从知晓；可即便这份比邻纯属偶然，敌人也没有放过这巧合，乘机加以利用。我睡前躺着看星星，其中一颗似乎就在我注视之下越变越大。」他开始来回踱步，愈益激动。「罗布，我不能不认定：有人——某个一直在窥伺时机的人——确实在我眼前悬起了一面镜子，或一枚水晶。我屈服于那股抚慰之力，就这样蓄意地——蓄意地——把自己置于——安东尼奥·费拉拉——的掌心。」
 
 「您认为他就在这儿，在这家饭店里？」
 
@@ -4900,7 +4898,7 @@ For a moment, the other scarcely comprehended the full purport of the words. Mec
 
 罗伯特·凯恩嗓音沙哑地问，一把抓住父亲的肩膀。
 
-「我看没有，」的回答同样嘶哑。「他正处在——某些古籍里提到过的那种迷眠状态之中；他正在从巫后的石棺里吸取邪恶的力量。……」
+「我看没有，」对方同样嘶哑地答道。「他正处在——某些古籍里提到过的那种迷眠状态之中；他正在从巫后的石棺里吸取邪恶的力量。……」[1]
 
 地窖里响起一阵轻微的窸窣声，似乎越来越响、越来越急；凯恩博士却显然没有留意，因为他转向了儿子——后者虽只能隐约看见他，却知道他的脸已绷得冷峻坚决。
 
@@ -4977,8 +4975,6 @@ Dr. Cairn pointed to the closed door. A fan of smoke was creeping from beneath 
 「但愿是！」回答道。
 
 凯恩博士指着那扇关上的门。一片扇形的烟正从门底下缓缓爬出。
-
----
 
 ===Original===
 The fire which ensued destroyed, not only the house in which it had broken out, but the two adjoining; and the neighbouring mosque was saved only with the utmost difficulty.
@@ -5274,7 +5270,7 @@ Dr. Cairn and his son rode ahead, and Sime, with Ali Mohammed, brought up the r
 
 「到金字塔足足还得一个钟头，」凯恩博士说，「别看它显得这么近。」
 
-的确，在紫色的暮霭里，梅杜姆（Méydûm）那座玛斯塔巴（mastabah）式的巨大金字塔虽还隔着足足四英里，看上去却仿佛已经隐隐压临在他们头顶。他们赶着驴子小跑的那条窄径，穿过法尤姆一带肥沃的低地。一行人刚在野狗们一片怒气冲冲的狂吠声中经过一座村子，此刻正循着堤顶的土路前行。前方的绿毯渐渐没入灰色沙海之处，便是沙漠的起点；而在那片沙漠深处，矗立着那座阴郁孤零的建筑——与其说它像出自人手的营造，不如说更像造化的一件诡异造物——埃及学家们将它归于法老斯尼夫鲁（Sneferu）名下。
+的确，在紫色的暮霭里，美杜姆（Méydûm）那座马斯塔巴（mastabah）式的巨大金字塔虽还隔着足足四英里，看上去却仿佛已经隐隐压临在他们头顶。他们赶着驴子小跑的那条窄径，穿过法尤姆一带肥沃的低地。一行人刚在野狗们一片怒气冲冲的狂吠声中经过一座村子，此刻正循着堤顶的土路前行。前方的绿毯渐渐没入灰色沙海之处，便是沙漠的起点；而在那片沙漠深处，矗立着那座阴郁孤零的建筑——与其说它像出自人手的营造，不如说更像造化的一件诡异造物——埃及学家们将它归于法老斯尼夫鲁（Sneferu）名下。
 
 凯恩博士父子骑在前面，西姆则同阿里·穆罕默德（Ali Mohammed）一起，殿着这支小小队伍的后队。
 
@@ -5294,7 +5290,7 @@ Dr. Cairn and his son rode ahead, and Sime, with Ali Mohammed, brought up the r
 
 「防着什么？」
 
-「罗布，这件事你不可能弄明白。说实话，倘若把我所知道的——不是凭空猜想的，而是确凿知道的——关于梅杜姆金字塔的事情公之于众，我不但要招来全欧洲埃及学家的讥笑，还会被全世界当成疯子。」
+「罗布，这件事你不可能弄明白。说实话，倘若把我所知道的——不是凭空猜想的，而是确凿知道的——关于美杜姆金字塔的事情公之于众，我不但要招来全欧洲埃及学家的讥笑，还会被全世界当成疯子。」
 
 ===Original===
 His son was silent for a time; then:
@@ -5364,7 +5360,7 @@ Having crossed a narrow wooden bridge, they turned now fully in the direction of
 “This,” answered his father slowly. “The purpose for which I believe him to have come here would detain him at least two days and two nights. I shall say no more about it, because if I am wrong, or if for any reason I am unable to establish my suspicions as facts, you would certainly regard me as a madman if I had confided those suspicions to you.”
 
 ===Chinese===
-跨过一座窄木桥后，他们便全然转向那片巨大的废墟，沿着沟渠对岸的一条小径前行。
+跨过一座窄木桥后，他们便全然转向那片巨大的废墟，沿着沟渠对岸的一条小径前行。他们默默骑行了一阵，罗伯特·凯恩陷入了沉思。
 
 「我想，安东尼奥·费拉拉昨夜当真到过此地，」他忽然说，「尽管我跟不上您的推理。可您凭什么认为他如今还在那里？」
 
@@ -5380,7 +5376,7 @@ Neither Sime nor Ali Mohammed were of highly strung temperament, neither subject
 The great silence of the desert﻿—a silence like no other in the world; the loneliness, which must be experienced to be appreciated, of that dry and tideless ocean; the traditions which had grown up like fungi about this venerable building; lastly, the knowledge that it was associated in some way with the sorcery, the unholy activity, of Antony Ferrara, combined to chill them with a supernatural dread which called for all their courage to combat.
 
 ===Chinese===
-骑驴从雷卡到梅杜姆金字塔，路程足足要一个半钟头；当一行人越过耕地的边缘、踏上沙漠的沙地时，落日的万丈光华已经融进了埃及紫色的薄暮。那座山岳般的花岗岩巨堆，特有的橙色在月光下泛作一派死气的惨黄，此刻真正显出庞然巨物的规模，宛如一座巨大的方塔，自沙丘上分三层叠起，顶端高出沙漠地面约三百五十英尺。
+骑驴从雷卡到美杜姆金字塔，路程足足要一个半钟头；当一行人越过耕地的边缘、踏上沙漠的沙地时，落日的万丈光华已经融进了埃及紫色的薄暮。那座山岳般的花岗岩巨堆，特有的橙色在月光下泛作一派死气的惨黄，此刻真正显出庞然巨物的规模，宛如一座巨大的方塔，自沙丘上分三层叠起，顶端高出沙漠地面约三百五十英尺。
 
 世间没有什么比这更慑人的了：夜里，远离一切同类，置身于那样一座建筑的阴影之下——它由不知谁人的手、以不知怎样的法子、为不知怎样的目的筑成；因为纵然现代学人智慧再高，这些巍然的遗迹仍是一个神秘民族留给后世的未解之谜。
 
@@ -5562,7 +5558,7 @@ Sime shuddered.
 ===Chinese===
 「可他要蝙蝠的头颅做什么？」
 
-犬蝠（Cynonycteris），也就是金字塔蝙蝠，鼻旁生有一片叶状的附器。附器里的一个腺体分泌着一种稀罕的油。这种油正是那神香的一味原料——魔法典籍里从不直呼其名的神香。
+「犬蝠（Cynonycteris），也就是金字塔蝙蝠，鼻旁生有一片叶状的附器。附器里的一个腺体分泌着一种稀罕的油。这种油正是那神香的一味原料——魔法典籍里从不直呼其名的神香。」
 
 西姆打了个寒噤。
 
@@ -6061,8 +6057,6 @@ Sime, his breath whistling sibilantly between his clenched teeth, hauled himself
 他喘得透不过气来，像是几乎窒息，却仍保有惊人的自制。一旦踏过这道幽明的边界（the Borderland），勇毅便换了一副面目；那直面血肉之危而毫无惧色的胆气，在未知的烈火面前便消融了。
 
 西姆咬紧牙关，齿缝间咝咝地抽着气，以难以置信的速度拖着自己钻过了那条低矮的通道。两人又艰苦地爬上长长的陡坡。他们看见了头顶的蓝天……
-
----
 
 ===Original===
 “Something like a huge bat,” said Robert Cairn, “crawled out upon the first stage. We both fired﻿—”
@@ -6914,7 +6908,7 @@ Robert Cairn turned his head aside, groaning aloud, but his father grasped him b
 ===Chinese===
 他没有再对桑德森多说一个字，起身走进门厅。他敲了敲书房的门，门随即被罗伯特·凯恩打开了。无需一句言语；那桩焦灼的问题，从他亮得反常的眼睛里便能读出来。凯恩博士把一只手搭在儿子肩上。
 
-「我不愿激起虚妄的希望，罗布，」他嗓音沙哑地说。「我这就回那宅子去，我要你跟我一道。」
+「我不愿激起虚妄的希望，罗布，」他嗓音沙哑地说。「我这就回家去，我要你跟我一道。」
 
 罗伯特·凯恩把头扭向一旁，出声地呻吟起来，但他父亲一把攥住他的手臂；父子二人一同离开了那座暗影幢幢的宅子，上了候在大门口的汽车，一路不曾交一言，来到了半月街。
 
@@ -7284,9 +7278,7 @@ Mr. Saunderson, silent with amazement, met them.
 
 桑德森先生惊得说不出话来，迎上他们。
 
-「什么都别说，」凯恩博士对他说。「去看看你那株『神秘』的死茎吧。你会发现每一株的花心里，都有一根亮泽的头发！……」
-
----
+「什么都别说，」凯恩博士对他说。「去看看你那株『神秘』的死茎吧。你会发现每一根茎心里，都有一根亮泽的头发！……」
 
 ===Original===
 Dr. Cairn opened the door of the sickroom and beckoned to his son, who, haggard, trembling, waited upon the landing.
@@ -7544,8 +7536,6 @@ Cairn ran to the window, and, leaning out, looked down into the court below. He 
 
 凯恩奔到窗前，探出身子，俯瞰楼下的院落。他几乎可以起誓：有一个声音——一个带着奇异乐音的嗓音，沙哑的乐音，可憎之极——曾唤过他的名字。可此刻院中空无一人，因为早已过了法律界同人撇下事务所、匆匆赶回家去的时辰。暗影正在古雅的老拱门下悄悄爬行；暗影正给古老的墙壁披上帷幕。这地方的气象有某种东西令他想起牛津的一处方庭——就在那个决定命运的夜晚，他和另一个人隔着那方庭，望着安东尼奥·费拉拉房间里起起落落的红光。
 
-
-
 ===Original===
 
 Clearly his imagination was playing him tricks; and against this he knew full well that he must guard himself. The light in his rooms was growing dim, but instinctively his gaze sought out and found the mysterious silken cord amid the litter on the table. He contemplated the telephone, but since he had left a message for his father, he knew that the latter would ring him up directly he returned.
@@ -7565,8 +7555,6 @@ Her cheeks were paler than they were wont to be, and the sweet lips had lost som
 她坐在桑德森先生的花园里，那场可怕的大病过后仍显苍白，却依然美丽——在罗伯特·凯恩眼里，比世上任何女子都美丽。微风把她不听话的鬈发吹得拂过双眼——那双眼睛因一种幸福而发亮，一种他最爱看到的幸福。
 
 她的双颊比平日更苍白些，甜美的嘴唇也失了几分坚毅。她披一件短斗篷，戴一顶宽檐帽——式样并不时髦，却衬她。他想，除了迈拉，谁也戴不住那顶帽子。
-
-
 
 ===Original===
 
@@ -7588,8 +7576,6 @@ And this was what he had written:
 
 而他写下的是这样的字句：
 
-
-
 ===Original===
 
 “Robert Cairn﻿—renounce your pursuit of me, and renounce Myra; or tonight﻿—” The sentence was unfinished.
@@ -7609,8 +7595,6 @@ Almost as he spoke there came a sound, from the passage outside, that led him to
 「开始了！」
 
 话音几乎未落，外面走廊里传来一个声响，促使他把手往桌面上一扫——攥住了他的左轮手枪。
-
-
 
 ===Original===
 
@@ -7632,8 +7616,6 @@ And now, he thought he could detect another noise﻿—as of some creature dragg
 
 而且此刻，他想自己还能辨出另一种响动——像是有什么活物正拖着身子在地板上爬行。
 
-
-
 ===Original===
 
 “A lizard!” he thought; and a memory of the basilisk eyes of Antony Ferrara came to him.
@@ -7653,8 +7635,6 @@ The red carpet, to right and left, was innocent of reptiles!
 他手握左轮枪，一个箭步跃过房间，猛地拉开门。
 
 左右两边的红地毯上干干净净，不见一只爬虫！
-
-
 
 ===Original===
 
@@ -7676,8 +7656,6 @@ Ten minutes passed in silence﻿—only broken by the dim murmur of the distant 
 
 十分钟在寂静中过去——只被远处车马的隐约嗡鸣打断过。
 
-
-
 ===Original===
 
 He had almost persuaded himself that his imagination﻿—quickened by the atmosphere of mystery and horror wherein he had recently moved﻿—was responsible for the hiss, when a new sound came to confute his reasoning.
@@ -7697,8 +7675,6 @@ A light burnt inside the outer door, and this, as Cairn knew, must cast a shadow
 外门内侧点着一盏灯，凯恩知道，无论什么东西——或什么人——逼近这房间，这灯光必定先投出一道影子。
 
 『嘶嘶！嘶嘶！』——声响传来，像轻薄衣料的窸窣拂动。
-
-
 
 ===Original===
 
@@ -7720,8 +7696,6 @@ Cairn toyed with the trigger of his revolver.
 
 「西方的技艺，就要同东方的技艺一较胜负了。」他说。
 
-
-
 ===Original===
 
 A shadow!﻿ ﻿…
@@ -7741,8 +7715,6 @@ He raised the revolver.
 有什么人就要现身了。
 
 他举起了左轮枪。
-
-
 
 ===Original===
 
@@ -7764,8 +7736,6 @@ The shadow had come﻿—and gone﻿ ﻿… but there was *no substance*!
 
 「我要疯了！」
 
-
-
 ===Original===
 
 The words forced themselves to his lips. He rested his chin upon his hands and clenched his teeth grimly. Did the horrors of insanity stare him in the face!
@@ -7785,8 +7755,6 @@ He had read of such aberrations.
 现实止于何处，幻象又起于何方？这一切难道仅仅是主观的臆象？
 
 这类心智失常的病例，他读到过。
-
-
 
 ===Original===
 
@@ -7808,8 +7776,6 @@ This latter reflection spurred him to new activity; and, pocketing the revolver,
 
 这后一层想法激励他重新行动起来；他把左轮枪揣进衣袋，关掉书房的灯，朝窗外望去。
 
-
-
 ===Original===
 
 Glancing across the court, he thought that he saw a man standing below, peering upward. With his hands resting upon the window ledge, Cairn looked long and steadily.
@@ -7829,8 +7795,6 @@ The unknown remaining in the same position, apparently watching, Cairn ran downs
 那陌生人既原地不动、分明还在窥望，凯恩便奔下楼去，出到院中，快步走向那棵树。到了树下他愕然止步；树旁不见一个人影，整个院落空空荡荡。
 
 「准是从拱门底下溜走了，」他断定；往回走时，他重新登上楼梯，又进了自己的寓所。
-
-
 
 ===Original===
 
@@ -7852,8 +7816,6 @@ As he did so a hand crept over his shoulder﻿—followed by a bare arm of the h
 
 就在这时，一只手爬上了他的肩头——跟着是一条裸臂，呈着旧象牙的色泽——一条女人的手臂！
 
-
-
 ===Original===
 
 Transfixed he sat, his eyes fastened upon the ring of dull metal, bearing a green stone inscribed with a complex figure vaguely resembling a spider, which adorned the index finger.
@@ -7869,14 +7831,6 @@ In this incredible moment he relaxed that iron control of his mind, which, alone
 一缕幽香钻进他的鼻端——那是秘香的气味；而那戒指，正是巫后的戒指！
 
 在这难以置信的一刻，他松开了那道铁一般的自持——唯独它，从前救过他。他纵然在惊觉的一瞬奋力重振精神，也知道已经太迟；他知道自己完了！
-
----
-
-
-
----
-
-
 
 ===Original===
 
@@ -7902,8 +7856,6 @@ The response was taken up all around﻿—what time a tiny speck grew, in the gl
 
 应和之声四面八方地接续起来——与此同时，幽暗里一个小小的光点渐渐增大——越增越大，直到显出形体；黑暗深处，浮现出一个白衣女子的身形——高高的——远远的。
 
-
-
 ===Original===
 
 Wherever the ray that illumined her figure emanated from, it did not perceptibly dispel the Stygian gloom all about her. She was bathed in dazzling light, but framed in impenetrable darkness.
@@ -7924,8 +7876,6 @@ A glittering zone of the same white metal confined the snowy draperies. Her bare
 
 一条同样白亮的金属腰带束着她雪白的衣袍。她赤裸的双足从飘垂的袍裾下微微探出。
 
-
-
 ===Original===
 
 Above, below, and around her was﻿—Memphian darkness!
@@ -7940,19 +7890,11 @@ Then that, too, vanished.
 
 头顶、脚下、四周，尽是——孟菲斯（Memphian）的黑暗！
 
-寂静——那香气令人窒息。……一个仿佛来自极远处的声音高呼：——「向《托特之书》跪拜！向智慧女王跪拜！她不曾降生，故而不死；她虽生犹死；她的美貌属于万民——好教万民赴死。……」
+寂静——那香气令人窒息。……一个仿佛来自极远处的声音高呼：「向《托特之书》跪拜！向智慧女王跪拜！她不曾降生，故而不死；她虽生犹死；她的美貌属于万民——好教万民赴死。……」
 
 那看不见的全体会众齐声接起了圣歌，光芒黯淡下去，直到只剩蜘蛛饰物下方圆盘上的那个亮点还看得见。
 
 随后，连那一点也熄灭了。
-
----
-
-
-
----
-
-
 
 ===Original===
 
@@ -7978,8 +7920,6 @@ He unhooked the receiver﻿—and heard his father’s voice.
 
 「是我，先生。」凯恩急切地应道，一面拉开抽屉，把手伸进去摸那根丝绳。
 
-
-
 ===Original===
 
 “There is something you have to tell me?”
@@ -7999,8 +7939,6 @@ Followed a short interval; then﻿—
 「等一等，别挂！」凯恩博士的声音传来，颇为冷峻。
 
 接着是短短一阵沉默；然后——
-
-
 
 ===Original===
 
@@ -8213,8 +8151,6 @@ He collapsed, an inert heap, upon the floor. Dr. Cairn leapt in over him.
 他全副体重都吊在那几根手指上——它们死死锁住那枚黄铜圆盘，箍得连黑暗的诸般权能也无法松开分毫。
 门荡开了，凯恩也随着门荡了回去。
 他瘫倒在地板上，成了一堆全无生气的重物。凯恩博士从他身上一跃而进。
-
----
 
 ===Original===
 
@@ -8488,7 +8424,7 @@ Dr. Cairn stood up, and turning, faced his son.
 
 「而且是天大的危险！」
 
-「安东尼奥·费拉拉见我们一心要毁灭他，便正倾尽全力、做最后一搏，要反过来毁灭我们。我知道你在这座宅子所有的窗上都下了某些封印，也知道天黑之后这些窗从不开启。我知道此刻在迈拉房间的窗扉上、你的房间、我的房间以及别处的窗扉上，都可以看到一种印记，奇异地酷似『火焰之手』留下的印记。我知道迈拉的梦绝不是寻常的、无意义的梦。我还掌握了别的证据。我不想剖析这些东西；我承认，我的心智担不起这桩任务。我甚至不想知道这一切的全部含义；眼下我只想知道一件事：『安东尼奥·费拉拉究竟是谁？』」
+「安东尼奥·费拉拉见我们一心要毁灭他，便正倾尽全力、做最后一搏，要反过来毁灭我们。我知道您在这座宅子所有的窗上都下了某些封印，也知道天黑之后这些窗从不开启。我知道此刻在迈拉房间的窗扉上、您的房间、我的房间以及别处的窗扉上，都可以看到一种印记，奇异地酷似『火焰之手』留下的印记。我知道迈拉的梦绝不是寻常的、无意义的梦。我还掌握了别的证据。我不想剖析这些东西；我承认，我的心智担不起这桩任务。我甚至不想知道这一切的全部含义；眼下我只想知道一件事：『安东尼奥·费拉拉究竟是谁？』」
 
 凯恩博士站起身，转过身来，面对儿子。
 
@@ -8901,7 +8837,7 @@ Ferrara had dismissed his cab; he saw him entering a gate and crossing a field o
 
 忽然，他看见前头的车停了。他自己这辆车的司机毫不减速，照旧前行。凯恩唯恐被人瞧见，蹲伏到车厢地板上。左右望不见一座房屋，只有空旷的田野；他知道，在这样一个地方耽搁，不可能不惹人注意。
 
-费拉拉的车驶了过去：
+驶过费拉拉的车后：
 
 「一直往前开，我叫你停再停！」凯恩喊道。
 
@@ -9035,7 +8971,7 @@ Dr. Cairn nodded his head grimly.
 
 「今天恐怕还什么都做不成。显然，要探访他在德威奇公地的巢穴，清晨是最合适的时辰。」
 
-「可宅子的新照片呢？今夜他们又要对我们下手了。」
+「可宅子的新照片呢？今夜他又要对我们下手了。」
 
 ===Original===
 
@@ -9049,7 +8985,7 @@ A bell rang.
 
 ===Chinese===
 
-「是的，今夜他们还会再对我们下手，」博士疲惫地说。「今年是 1914 年；可黄昏一到，在这半月街，我们将要遭受的那种攻击，人类恐怕已有许多个世代不曾领教。我们将不得不沾手这门为人所不齿的魔法；将不得不在门窗上安设某些符印；好防备一个仇敌——他像厄洛斯（Eros）一样，嘲笑门锁与门闩。」
+「是的，今夜他还会再对我们下手，」博士疲惫地说。「今年是 1914 年；可黄昏一到，在这半月街，我们将要遭受的那种攻击，人类恐怕已有许多个世代不曾领教。我们将不得不沾手这门为人所不齿的魔法；将不得不在门窗上安设某些符印；好防备一个仇敌——他像厄洛斯（Eros）一样，嘲笑门锁与门闩。」
 
 「他有可能得手吗？」
 
@@ -9361,8 +9297,6 @@ Robert Cairn reclosed the door, snapped the padlock fast, and began to fumble wi
 
 「上帝啊！」
 
----
-
 ===Original===
 
 That night brought no repetition of the uncanny attack; and in the grey half light before the dawn, Dr. Cairn and his son, themselves like two phantoms, again crept across the field to the barn.
@@ -9393,4 +9327,4 @@ He gently pushed the door open﻿—wider﻿—wider﻿—and looked in. There w
 1. “It seems exceedingly probable that﻿ ﻿… the mummy-case (sarcophagus), with its painted presentment of the living person, was the material basis for the preservation of the﻿ ﻿… *Khu* (magical powers) of a fully-equipped Adept.” —﻿*Collectanea Hermetica*. Vol. VIII. ↩︎
 
 ===Chinese===
-1. 「看来极有可能……那具绘着生者容貌的木乃伊棺（即石棺），正是一位法力齐备的法师（Adept）用以保全其……『库』（Khu，即「魔法之力」）的物质基础。」（引文出处，保留原文不译） —﻿*Collectanea Hermetica*. Vol. VIII. ↩︎
+1. 「看来极有可能……那具绘着生者容貌的木乃伊棺（即石棺），正是一位法力齐备的法师（Adept）用以保全其……『库』（Khu，即魔法之力）的物质基础。」——《赫尔墨斯文献辑录》（*Collectanea Hermetica*），第八卷。 ↩︎

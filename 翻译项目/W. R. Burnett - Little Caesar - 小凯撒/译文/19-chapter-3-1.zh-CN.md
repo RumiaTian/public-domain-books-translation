@@ -8,12 +8,12 @@ The Big Boy shook his head from side to side slowly.
 “OK,” said the Big Boy. “I think you’re the goods, Rico. But don’t get nervous with that gat of yours, or they’ll put a necktie on you. Get this. No more stickups. No more jobs. Just lay low, all of you. If you run out of jack, I’ll stake you. Now I got to beat it. Don’t call me up no more, Sam. Because I can’t do nothing for you and it might give the bulls an idea.”
 The Big Boy got to his feet and stood leaning his huge hairy paws on the table.
 ===Chinese===
-萨姆·维托里那张滞重的黑脸显得浮肿，眼睛也泡肿了。近来他睡不好，一直喝威士忌。他平日喝的是葡萄酒，这威士忌说明他心里远不平静。他坐着嚼一支冷掉的雪茄，不时从肘边的酒瓶里给自己倒上一盅。里科在玩单人纸牌，帽檐压到眼睛上。大人物坐在维托里对面，圆顶礼帽歪戴在头上，两只巨拳摊在面前的桌上——那双手当年在铁路工班里抡过镐头。
-大人物缓缓地左右摇头。
+萨姆·维托里那张滞重的黑脸显得浮肿，眼睛也泡肿了。近来他睡不好，一直喝威士忌。他平日喝的是葡萄酒，这威士忌说明他心里远不平静。他坐着嚼一支冷掉的雪茄，不时从肘边的酒瓶里给自己倒上一盅。里科在玩单人纸牌，帽檐压到眼睛上。大老板坐在维托里对面，圆顶礼帽歪戴在头上，两只巨拳摊在面前的桌上——那双手当年在铁路工班里抡过镐头。
+大老板缓缓地左右摇头。
 「没门，萨姆，」他说，「我帮不了你什么。嗐，你准是疯了。听着，他们正揪着我不放，来势汹汹。我光顾自己都顾不过来，明白吗？你从前日子过得太顺了，萨姆。毛病就出在这儿。你把我当成上帝本尊了。可听着，我不是什么奇迹制造者。多抢一回少抢一回，算个什么？可要说崩了考特尼这样的条子，那就完了！不行，萨姆。从现在起你们只能靠自己了。往后一阵子，咱们谁的日子都不好过。千万别泄了胆气，这是顶要紧的。撑住，盯着那些消息灵通的人。」
 「这个你们交给我。」里科说，头也不抬。
-「行。」大人物说。「我看你是块好料，里科。可你那杆枪别沉不住气，不然他们会给你套上一条『领带』。记住。不许再抢。不许再干活。全都给我蛰伏。钱花光了，我接济你们。现在我得走了。别再给我打电话，萨姆。因为我帮不了你，而且没准让条子起疑。」
-大人物站起来，把两只毛茸茸的大巴掌撑在桌上。
+「行。」大老板说。「我看你是块好料，里科。可你那杆枪别沉不住气，不然他们会给你套上一条『领带』。记住。不许再抢。不许再干活。全都给我蛰伏。钱花光了，我接济你们。现在我得走了。别再给我打电话，萨姆。因为我帮不了你，而且没准让条子起疑。」
+大老板站起来，把两只毛茸茸的大巴掌撑在桌上。
 
 ===Original===
 “Why, you guys are lucky and don’t know it. Wood’s manager got so goddamn rattled he identified one of the plainclothes men as the guy that did the inside stand. Jesus, but it was rich! Spike Rieger was boiling. Pretty soon he pinned the manager down and the damn dummy said that the guys that did the job were Poles. So they went out and grabbed Steve Gollancz. Steve and his bunch had just tapped a bank and Steve thought they had the goods on him. It was funny as hell!”
@@ -24,11 +24,11 @@ The Big Boy put his head back and brayed. Sam Vettori drummed on the table irrit
 “You said a mouthful,” said the Big Boy, “he’s got them eating out of his hand. Well, I’m gonna beat it. You guys lay low and it might blow over. If things get hot, I’ll tip off Scabby and then you all better hit the rods. So long.”
 ===Chinese===
 「嗐，你们这帮家伙是走运，自己还不知道。伍德那儿的经理吓得魂飞魄散，居然把一个便衣指认成了干内应的家伙。老天，真够呛！斯派克·里格（Spike Rieger）肺都气炸了。很快他就把经理钉死追问，那该死的蠢货说干这活儿的是几个波兰人。于是他们出去把史蒂夫·戈兰茨（Steve Gollancz）抓了起来。史蒂夫和他那伙人刚抢了一家银行，史蒂夫还当人家掌握了他的罪证。笑死人！」
-大人物仰头放声大笑。萨姆·维托里烦躁地敲着桌子。
+大老板仰头放声大笑。萨姆·维托里烦躁地敲着桌子。
 「行，你笑吧。」萨姆说。
-「当然要笑，」大人物说；「你要是瞧见史蒂夫弄清是怎么回事时的那副脸，保管笑破裤子。」
+「当然要笑，」大老板说；「你要是瞧见史蒂夫弄清是怎么回事时的那副脸，保管笑破裤子。」
 「史蒂夫是块好料。」里科说。
-「你说到点子上了，」大人物说，「他把那帮人治得服服帖帖。行了，我要走了。你们蛰伏着，兴许风头就过去了。事情吃紧，我会给斯卡比递话，那时候你们最好全都跑路。回见。」
+「你说到点子上了，」大老板说，「他把那帮人治得服服帖帖。行了，我要走了。你们蛰伏着，兴许风头就过去了。事情吃紧，我会给斯卡比递话，那时候你们最好全都跑路。回见。」
 
 ===Original===
 The Big Boy went out slamming the door. They heard him go downstairs; he walked as heavily as a squad of police and banged each step with his heels.
@@ -38,7 +38,7 @@ Rico went on with his game of solitaire.
 Vettori swore softly to himself at Rico’s indifference, then, pouring himself another drink, he said:
 “You think Joe’s safe, Rico.”
 ===Chinese===
-大人物出去，砰地摔上门。他们听见他下楼；他走得像一队警察那么沉，鞋跟把每一级台阶踩得山响。
+大老板出去，砰地摔上门。他们听见他下楼；他走得像一队警察那么沉，鞋跟把每一级台阶踩得山响。
 里科接着玩他的单人牌。
 「唉，」维托里说，「我心里有个声音说，咱们躲不过这一劫。」
 「唉，见鬼！」里科说着，把牌推开，「我真想揪出发明这牌的那家伙。」

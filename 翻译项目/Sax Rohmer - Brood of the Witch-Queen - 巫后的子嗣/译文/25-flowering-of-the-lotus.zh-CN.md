@@ -364,9 +364,7 @@ Mr. Saunderson, silent with amazement, met them.
 
 桑德森先生惊得说不出话来，迎上他们。
 
-「什么都别说，」凯恩博士对他说。「去看看你那株『神秘』的死茎吧。你会发现每一株的花心里，都有一根亮泽的头发！……」
-
----
+「什么都别说，」凯恩博士对他说。「去看看你那株『神秘』的死茎吧。你会发现每一根茎心里，都有一根亮泽的头发！……」
 
 ===Original===
 Dr. Cairn opened the door of the sickroom and beckoned to his son, who, haggard, trembling, waited upon the landing.

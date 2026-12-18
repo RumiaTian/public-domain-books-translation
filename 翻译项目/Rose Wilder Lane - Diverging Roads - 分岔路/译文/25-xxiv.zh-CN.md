@@ -9,7 +9,7 @@ A thousand memories rushed upon her, torturing, unbearable. She rose, trying to 
 ===Chinese===
 十九日清晨，天刚放亮，她拾级而上，回到俄罗斯山上那座褐色小屋。她从梅森维尔坐了一夜的车，在铺位上彻夜清醒着，此刻已疲惫不堪。她累到仿佛再不可能生出半点情绪，只漠然打量这间洒满阳光、红木板壁、盛满回忆的屋子。一大堆互不相干的念头在她心里搅扰：母亲泪汪汪的脸，发往华盛顿申办护照的电报，非买不可的那只航海皮箱，还有梅布尔隔着婴儿的头顶望她时那副艳羡的神情。
 她抬手抹了抹酸涩模糊的眼睛，在书桌前坐下。她必须给保罗写信。她必须告诉他，她就要走了；必须让他明白，两人在里普利车站上那场含笑的道别，就是她的告别。她必须尽力让他看出这样最好，好让他不至于把她的影子在心里留得太久。
-信写完了，她把信纸仔细折好，抽进信封，封上封口。事已办成。她觉得自己从身上撕下了一块，留下一个淌血的空洞。她的大脑久经苦痛、已然学乖，告诉她说这道伤口会愈合，天长日久甚至会被忘却；可这份明智减不了半分疼痛。
+信写完了，她把信纸仔细折好，塞进信封，封上封口。事已办成。她觉得自己从身上撕下了一块，留下一个淌血的空洞。她的大脑久经苦痛、已然学乖，告诉她说这道伤口会愈合，天长日久甚至会被忘却；可这份明智减不了半分疼痛。
 千般回忆向她涌来，折磨着她，教人无法承受。她站起身，想把它们从身边推开，在苦痛中伸手去够工作这味止痛药。皮箱得收拾；几架子的书要送人；还得给裁缝和搬运工打电话。一大群这样的琐事向她伸来搭救的手，一种久经砥砺的自制力领着她把这些一一办过——下巴抬着，唇边带着笑。
 
 ===Original===
@@ -34,8 +34,6 @@ The dull ache at her heart became pain at a sudden memory of Paul’s face. She 
 心头那阵隐隐的钝痛，因猛然记起保罗的脸而化作真切的疼痛。她在椅子里坐直身子，手指把萨拉的手攥得更暖了些。
 「有一件事我是拿得准的，」她恳切地说。「放开任何美好的东西，都——都疼。可是总会有别的来接替它，当然不一样，却更好。将来永远比我们所能设想的更好。这一点我们应当知道——真正*知道*。我们应当确信到这般地步，好教我们撒手撒得爽快些，挥臂游向下一桩事。就像游泳，你们知道的。满怀信心地。我们就应当*满怀信心地*生活。因为不管前头是什么，总要比我们已经有过的好。我告诉你们，姑娘们，我知道准是这样。」
 
----
-
 ===Original===
 She arrived breathlessly at the docks next day, rushing down at the last minute in a taxicab jammed with bundles. Sara and Willetta were part of the mad whirl of the morning, dashing with her to straighten out a last unexpected difficulty with the passports, hounding a delaying express company, telephoning finally for a taxicab to carry the trunks to the docks. Willetta had gone with it to see that the trunks got aboard; Sara had made coffee and toast and pressed them upon Helen while she was dressing. The telephone had rung every moment.
 It was ringing again when Helen, clutching her bag, her purse, her gloves, slammed the door of the little house and ran down the stairs of Jones Street to the waiting cab. Bumping over the cobbles, with Sara beside her, and the bags, the hatbox, an armful of roses, the shawl-strapped steamer-rug, jostled in confusion about her, she looked through the plate-glass panes at San Francisco’s hilly streets, Chinatown’s colorful vegetable markets and glittering shops, Grant Avenue’s suave buildings, and felt nothing but a sense of unreality. Incredible that these would still be here when she was gone! Incredible that she was going, actually going!
@@ -56,9 +54,9 @@ Another whistle. Slowly, with a faint quivering of its great hulk, the ship awok
 
 ===Chinese===
 出租汽车在码头四周黑压压一片汽车当中停了下来，车钱得付给司机，提包、旅行毯和鲜花得一件件拽出来。威利塔已经在那儿了，笑着，眼里含着泪。那位矮小的中国妇人也在，还有安妮和海登先生。她被众人团团围住，笑着，握着手，说着话，随便什么话。
-转眼她们已到了跳板前，跨过跳板，站上了轮船甲板，置身于攒动的人群当中。四下里尽是眼泪和笑声，是亲吻，是道别。她又在同人握手。*《邮报》*来的速记员彼得森小姐往她手里塞进一个白色纸包；电报山下来的两个小姑娘，送来一捧焐得发热、蔫蔫的野花；玛丽·奥布莱恩也来了，出自她写过报道的那个社区服务所；还有旁的人，一些她几乎记不起来的旧相识，几个同她在记者俱乐部跳过舞的男人——「哦，克拉克先生！您能来真是太好了——！再见！——再见！」「祝你旅途愉快。」「哦，谢谢！——谢谢！——再见！」
+转眼她们已到了跳板前，跨过跳板，站上了轮船甲板，置身于攒动的人群当中。四下里尽是眼泪和笑声，是亲吻，是道别。她又在同人握手。《邮报》来的速记员彼得森小姐往她手里塞进一个白色纸包；电报山下来的两个小姑娘，送来一捧焐得发热、蔫蔫的野花；玛丽·奥布莱恩也来了，出自她写过报道的那个社区服务所；还有旁的人，一些她几乎记不起来的旧相识，几个同她在记者俱乐部跳过舞的男人——「哦，克拉克先生！您能来真是太好了——！再见！——再见！」「祝你旅途愉快。」「哦，谢谢！——谢谢！——再见！」
 汽笛响了；人群在她四周打着旋。萨拉最后抱了抱她，颤颤地吻她；威利塔湿漉漉的脸颊贴着她的脸颊；她喉咙里哽着一团呜咽。最后的来客正被人催着离船。有人抛下一条鲜亮的纸彩带，打着卷儿飘向码头。又一条，又一条，几十条，几百条，穿过阳光飞掠、交织，被下面的人群接住；另一些又扬起长长的弧线飘上甲板，直到轮船被这一片彩虹般的颜色，牢牢缚在了岸上。
-又是一声汽笛。庞大的船身微微一颤，轮船缓缓醒了过来，在她脚下成了一个活物。那些鲜亮而徒劳的彩带一根根断开，卷起，落进水里。下面的人群化作一片模糊的白脸。她抹了一把眼睛，找到了自己那一小群人：威利塔、安妮、萨拉，紧紧挨在一处，挥着手绢。隔着越拉越宽的一带水面，她挥动那捧玫瑰，挥了又挥，直到码头缩成一团团灰影，她再也望不见那应答的白色的翻动。轮船在河道里缓缓转身，朝金门外驶去。
+又是一声汽笛。庞大的船身微微一颤，轮船缓缓醒了过来，在她脚下成了一个活物。那些鲜亮而徒劳的彩带一根根断开，卷起，落进水里。下面的人群化作一片模糊的白脸。她抹了一把眼睛，找到了自己那一小群人：威利塔、安妮、萨拉，紧紧挨在一处，挥着手绢。隔着越拉越宽的一带水面，她挥动那捧玫瑰，挥了又挥，直到码头缩成一团团灰影，她再也望不见那应答的白色的翻动。轮船在水道里缓缓转身，朝金门外驶去。
 
 ===Original===
 When the last sight of the dear gray city was lost, when the Ferry Tower, the high cliffs of Telegraph, the castle-like height of Russian Hill, the Presidio, Cliff House, the beach, had sunk into grayness on the horizon, she went down to her stateroom. It was piled with gifts, long striped boxes that held flowers, baskets of fruit, square silver-corded packages that spoke of bonbons, others large and small. She had not known that so many people cared.

@@ -6,7 +6,7 @@ Kenneth Harper gazed slowly around his office. A smile of satisfaction wreathed 
 He walked around the room and fingered with almost loving tenderness the newly installed apparatus. He adjusted and readjusted the examining-table of shining nickel and white enamel which had arrived that morning from New York. He arranged again the black leather pads and cushions. With his handkerchief he wiped imaginary spots of dust from the plate glass door and shelves of the instrument case, though his sister Mamie had polished them but half an hour before until they shone with crystal clearness. Instrument after instrument he fondled with the air of a connoisseur examining a rare bit of porcelain. He fingered critically their various parts to see if all were in perfect condition. He tore a stamp from an old letter and placed it under the lens of the expensive microscope adjusting and readjusting until every feature of the stamp stood out clearly even to the most infinite detail. He raised and lowered half a dozen times or more the lid of the nickelled sterilizer. He set at various angles the white screen which surrounded the examining-table, viewed it each time from different corners of the room, and rearranged it until it was set just right. He ran his hand over the card index files in his small desk. He looked at the clean white cards with the tabs on them—the cards which, though innocent now of writing, he hoped and expected would soon be filled with the names of innumerable sick people he was treating.
 
 ===Chinese===
-肯尼思·哈珀缓缓环顾自己的诊所，一脸满意的笑，映出他内心的踏实。他觉得自己像一个长跑者，历经许多里煎熬的奔逐之后，终于望见前方那梦寐以求的终点。肯尼思累了，可他全不在意这疲惫。两周的辛苦操劳，数不清的烦扰，似无止境的拖延——这一切如今都消融在弥漫他全身的那股暖意里，被忘得一干二净。他，肯尼思·B. 哈珀医学博士，如今已准备好迎接那一流他确信即将涌来的病人。
+肯尼思·哈珀缓缓环顾自己的诊所，一脸满意的笑，映出他内心的踏实。他觉得自己像一个长跑者，历经许多英里煎熬的奔逐之后，终于望见前方那梦寐以求的终点。肯尼思累了，可他全不在意这疲惫。两周的辛苦操劳，数不清的烦扰，似无止境的拖延——这一切如今都消融在弥漫他全身的那股暖意里，被忘得一干二净。他，肯尼思·B. 哈珀医学博士，如今已准备好迎接那源源不断、他确信即将涌来的病人。
 
 他在屋里踱来踱去，几乎是带着爱怜的柔情，抚摸着新装的器械。那张从纽约那天早上运到的检查台，闪亮的镀镍白搪瓷，他调了又调。他把黑色皮革的软垫、靠枕又整理了一遍。他用帕子去擦器械柜那玻璃门和搁架上并不存在的灰——其实半小时前妹妹玛米才擦过它们，已擦得水晶般透亮。一件又一件器械，他以鉴赏家端详一件稀世瓷器的神气把玩，挑剔地拨弄各处零件，看是否都在最佳状态。他从一封旧信上撕下一枚邮票，放到那台昂贵显微镜的镜头下，调了又调，直到邮票的每一处细节都纤毫毕现。他把那镀镍消毒器的盖子提起来又放下去，少说也有六七回。他把围着检查台的那道白色屏风摆出各种角度，每次都从屋里不同的角落审视一番，再重新摆过，直到摆得恰到好处。他用手抚过小书桌里那套卡片索引，望着那些干净雪白、带着标签的卡片——这些卡片此刻虽是一片空白，他却满怀希望、满怀期待，盼着它们很快就会写满他所诊治的无数病人的名字。
 
@@ -40,7 +40,7 @@ The reception room was as pleasing to him as he sat there as had been the privat
 Kenneth felt that he had good reason to feel content with the present outlook. He lighted a cigarette and settled himself more comfortably in the deep chair and let his mind wander over the long trail he had covered. He thought of the eight happy years he had spent at Atlanta University—four of high school and four of college. He remembered gratefully the hours of companionship with those men and women who had left comfortable homes and friends in the North to give their lives to the education of coloured boys and girls in Georgia. They were so human—so sincere—so genuinely anxious to help. It wasn’t easy for them to do it, either, for it meant ostracism and all its attendant unpleasantnesses to teach coloured children in Georgia anything other than industrial courses. And they were so different from the white folks he knew in Central City. Here he had always been made to feel that because he was a “nigger” he was predestined to inferiority. But there at Atlanta they had treated him like a human being. He was glad he had gone to Atlanta University. It had made him realize that all white folks weren’t bad—that there were decent ones, after all.
 
 ===Chinese===
-肯尼思觉得自己有充分的理由为眼前的一切感到满意。他点上一支烟，在深陷的椅里坐得更舒服些，任思绪沿着自己走过的那条长路漫游。他想起在亚特兰大大学度过的八个快活年头——四年中学、四年大学。他怀着感激，想起与那些男女相处的时光，他们抛下北方舒适的家和朋友，把一生献给佐治亚有色人（coloured）[1]子弟的教育。他们是那样有人情味——那样真诚——那样真心实意地想帮人。可这事对他们并不容易，因为在佐治亚教有色人孩子念任何技艺课程以外的东西，都意味着被排挤，以及随之而来种种不快。他们又和他所熟识的中央城的白人如此不同。在这里，他向来被灌输这样一件事：因为他是个「黑鬼（nigger）」[2]，他天生就低人一等。可在亚特兰大，人家把他当一个人看待。他庆幸自己上了亚特兰大大学。这让他明白，白人不全是坏人——到底还是有正派人的。
+肯尼思觉得自己有充分的理由为眼前的一切感到满意。他点上一支烟，在深陷的椅里坐得更舒服些，任思绪沿着自己走过的那条长路漫游。他想起在亚特兰大大学度过的八个快活年头——四年中学、四年大学。他怀着感激，想起与那些男女相处的时光，他们抛下北方舒适的家和朋友，把一生献给佐治亚有色人（coloured，注：成书年代拼写，指美国黑人，属历史语境下的标准称谓）子弟的教育。他们是那样有人情味——那样真诚——那样真心实意地想帮人。可这事对他们并不容易，因为在佐治亚教有色人孩子念任何技艺课程以外的东西，都意味着被排挤，以及随之而来种种不快。他们又和他所熟识的中央城的白人如此不同。在这里，他向来被灌输这样一件事：因为他是个「黑鬼（nigger，注：白人种族主义贬语，作者怀特借以揭露南方种族压迫，译文保留贬义冲击力）」，他天生就低人一等。可在亚特兰大，人家把他当一个人看待。他庆幸自己上了亚特兰大大学。这让他明白，白人不全是坏人——到底还是有正派人的。
 
 ===Original===
 And then medical school in the North! How eagerly he had looked forward to it! The bustle, the air of alert and eager determination, the lovely old ivied walls of the buildings where he attended classes. He laughed softly to himself as he remembered how terribly lonesome he had been that first day when as an ignorant country boy he found himself really at a Northern school. That had been a hard night to get through. Everybody had seemed so intent on doing something that was interesting, going so rapidly towards the places where those interesting things were to take place, greeting old friends and acquaintances affectionately and with all the boisterous bonhomie that only youth, and college youth at that, seem to be able to master. It had been a bitter pill for him to swallow that he alone of all that seething, noisy, tremendous mass of students, was alone—without friend or acquaintance—the one lonely figure of the thousands around him.
@@ -56,7 +56,7 @@ That hadn’t lasted long though. Good old Bill Van Vleet! That’s what having 
 His friendship with Van Vleet seemed to Kenneth now almost like the memory of a pleasant dream on awaking. Even then it had often seemed but a fleeting, evanescent experience a wholly temporary arrangement that was intended to last only through the four years of medical school. Those times when Bill had invited him to spend Christmas holidays at his home they had been hard invitations to get out of. Bill had been sincere enough, no doubt of that. But Bill’s father—his mother—their friends—would they—old Pennsylvania Dutch family that they were would they be as glad to welcome a Negro into their home? He had always been afraid to take the chance of finding that they wouldn’t. Decent enough had they been when Bill introduced him to them on one of their visits to Philadelphia. But—and this was a big “but”—there was a real difference between being nice to a coloured friend of Bill’s at school and treating that same fellow decently in their own home. Kenneth was conscious of a vague feeling even now that he had not treated them fairly in judging them by the white people of Central City. Yet, white folks were white folks—and that’s that! Hadn’t his father always told him that the best way to get along with white people was to stay away from them and let them alone as much as possible?
 
 ===Chinese===
-如今在肯尼思看来，他和范·弗利特的友谊几乎像是一场醒来后犹记的愉快梦境。即便在当时，它也常显得不过是一段飘忽、转瞬即逝的经历，一种纯粹临时的安排，原本就只打算维持医学院那四年。那几次比尔邀他去家里过圣诞假期，他都很难推脱。比尔的诚意是毋庸置疑的。可比尔的父亲——他母亲——他们的亲友——他们会——他们那样一个宾夕法尼亚荷兰裔的老世家——会乐意欢迎一个黑人（Negro）[3]进他们的家门吗？他始终不敢冒这个险去试他们会不会。比尔带他在费城和他们见面时，他们待他倒也算体面。但是——这个「但是」分量不轻——在学校里对比尔的有色人朋友客气，和在自己家里同样体面地待这个人，这中间有天壤之别。即便到现在，肯尼思也隐隐觉得，自己拿中央城的白人来揣度他们，对他们并不公平。然而，白人终归是白人——就是这样！他父亲不是一向告诉他，和白人相处的最好办法，就是尽量躲着他们、别去招惹他们吗？
+如今在肯尼思看来，他和范·弗利特的友谊几乎像是一场醒来后犹记的愉快梦境。即便在当时，它也常显得不过是一段飘忽、转瞬即逝的经历，一种纯粹临时的安排，原本就只打算维持医学院那四年。那几次比尔邀他去家里过圣诞假期，他都很难推脱。比尔的诚意是毋庸置疑的。可比尔的父亲——他母亲——他们的亲友——他们会——他们那样一个宾夕法尼亚荷兰裔的老世家——会乐意欢迎一个黑人（Negro，注：1920年代美国对黑人的标准中性称谓，与贬语 nigger 区别）进他们的家门吗？他始终不敢冒这个险去试他们会不会。比尔带他在费城和他们见面时，他们待他倒也算体面。但是——这个「但是」分量不轻——在学校里对比尔的有色人朋友客气，和在自己家里同样体面地待这个人，这中间有天壤之别。即便到现在，肯尼思也隐隐觉得，自己拿中央城的白人来揣度他们，对他们并不公平。然而，白人终归是白人——就是这样！他父亲不是一向告诉他，和白人相处的最好办法，就是尽量躲着他们、别去招惹他们吗？
 
 ===Original===
 Through his mind passed memories of the many conversations he had had with his father on that subject. Especially that talk together before he had gone away to medical school. He didn’t know then it was the last time he would see his father alive. He had had no way of knowing that his father, always so rugged, so buoyantly healthy, so uncomplaining, would die of appendicitis while he, Kenneth, was in France. If he had only been at home!
@@ -66,7 +66,7 @@ He’d have known it wasn’t a case of plain cramps, as that old fossil, Dr. Be
 ===Chinese===
 他脑中掠过他和父亲就这事进行过的许多次谈话的记忆。尤其是他离家上医学院之前，父子俩的那一席谈。那时他不知道，这将是父亲生前他和父亲最后一次见面。他无从知道，一向那么壮实、那么精神、那么从不叫苦的父亲，会在他身在法国时死于阑尾炎。要是他那时在家就好了！
 
-他就会知道那不是普通的腹绞痛，像那个老古董贝内特医生所说的那样。他父亲在他们最后那次谈话里，是怎么原原本本讲他在南方的人生哲学的来着？大意是这样：任何一个黑人（Negro），只要管好自己的事，在南方就能平安无事，不惹麻烦。有色人不论地位如何，都得坐吉姆·克劳（Jim Crow）[4]隔离车厢，不能投票，不能用公共图书馆，以及种种其他——这不幸运，有时也极不痛快、极不舒服。私刑（lynching）也是坏事。可只有坏黑人才会遭私刑。再说，这些毕竟不是生活的全部。布克·华盛顿是对的。那些老是嚷着要权利的人是错的。学一门手艺或一份专业。置一个家。置一点产业。存一笔银行存款。做点事！做个人物！等到有足够多的黑人都到了那一步，选票以及现在被剥夺的其他一切，自然就来了。白人到那时就会看见，黑人是配得上那些权利和特权的，会心甘情愿、高高兴兴地给他，不用他开口。这就是他的想法。所以当比尔·范·弗利特拉他一起去吃饭或看戏时，他总能找出些个借口，比尔信也好不信也好，都得收下。好老比尔！在那些大体快活的日子里，他们谁也不知道，命运为他们两人都安排了什么。
+他就会知道那不是普通的腹绞痛，像那个老古董贝内特医生所说的那样。他父亲在他们最后那次谈话里，是怎么原原本本讲他在南方的人生哲学的来着？大意是这样：任何一个黑人（Negro），只要管好自己的事，在南方就能平安无事，不惹麻烦。有色人不论地位如何，都得坐吉姆·克劳（Jim Crow，注：美国南方以法律强制实施的种族隔离制度通称）隔离车厢，不能投票，不能用公共图书馆，以及种种其他——这不幸运，有时也极不痛快、极不舒服。私刑（lynching）也是坏事。可只有坏黑人才会遭私刑。再说，这些毕竟不是生活的全部。布克·华盛顿是对的。那些老是嚷着要权利的人是错的。学一门手艺或一份专业。置一个家。置一点产业。存一笔银行存款。做点事！做个人物！等到有足够多的黑人都到了那一步，选票以及现在被剥夺的其他一切，自然就来了。白人到那时就会看见，黑人是配得上那些权利和特权的，会心甘情愿、高高兴兴地给他，不用他开口。这就是他的想法。所以当比尔·范·弗利特拉他一起去吃饭或看戏时，他总能找出些个借口，比尔信也好不信也好，都得收下。好老比尔！在那些大体快活的日子里，他们谁也不知道，命运为他们两人都安排了什么。
 
 ===Original===
 Neither of them had known that the German Army was going to sweep down through Belgium. Nor did they know that Bill was fated to end his short but brilliant career as an aviator in a blazing, spectacular descent behind the German lines, the lucky shot of a German antiaircraft gun.
@@ -84,7 +84,7 @@ Kenneth lighted another cigarette and draped his legs over the arm of the chair.
 That had been some exciting ride across. And then the Meuse, the Argonne, then Metz. God, but that was a terrible nightmare! Right back of the lines had he been assigned. Men with arms and legs shot off. Some torn to pieces by shrapnel. Some burned horribly by mustard gas. The worse night had been when the Germans made that sudden attack at the Meuse. For five days they had been fighting and working. That night he had almost broken down. How he had cursed war! And those who made war. And the civilization that permitted war—even made it necessary. Never again for him! Seemed like a horrible dream—a nightmare worse than any he had ever known as a boy when he’d eaten green apples or too much mince pie.
 
 ===Chinese===
-肯尼思又点了一支烟，把腿搭在椅子扶手上。如今这一切都过去了，回想起来倒也不坏。尤其是当兵那一段。他离开贝尔维尤才一周，就有了去迪莫伊纳斯黑人军官训练营的机会。医疗队的少尉军衔。然后是在厄普顿营长达数月的训练和苦干，偶尔去一趟纽约算是调剂。他被分到第九十二师三六七团，算是走运。能在纽约这样一座真正的城市附近，挺好。
+肯尼思又点了一支烟，把腿搭在椅子扶手上。如今这一切都过去了，回想起来倒也不坏。尤其是当兵那一段。他离开贝尔维尤才一周，就有了去迪莫伊纳斯黑人军官训练营的机会。医疗队的中尉军衔。然后是在厄普顿营长达数月的训练和苦干，偶尔去一趟纽约算是调剂。他被分到第九十二师三六七团，算是走运。能在纽约这样一座真正的城市附近，挺好。
 
 渡海过去那一程可是够惊心动魄的。然后是默兹、阿尔贡，然后是梅斯。天哪，那真是一场可怖的噩梦！他被派到了紧贴前线的地方。断臂缺腿的伤兵，有的被弹片撕成了碎块，有的被芥子气烧得惨不忍睹。最糟的是德军在默兹突然发起进攻那一夜。他们已经连战连干了五天。那一夜他几乎要垮掉。他那时是怎样诅咒战争啊！诅咒那些发动战争的人。诅咒那个容许战争——甚至使战争成为必然的文明。他这辈子再不要了！那就像一场可怖的梦——一个比他小时候吃了青苹果或太多肉馅饼之后所做的任何噩梦都更可怕的噩梦。
 
@@ -94,7 +94,7 @@ That awful experience he had soon relegated to the background of his mind. Espec
 And now, Central City again. It was good to get back. Four—eight—sixteen years had he spent in preparation. Now he was all ready to get to work at his profession. For a time he’d have to do general practising. Had to make money. Then he’d specialize in surgery—major surgery. Soon’s he got enough money ahead, he’d build a sanitarium. Make of it as modern a hospital as he could afford. He’d draw on all of South Georgia for his patients. Nearest one now is Atlanta. All South Georgia—most of Florida—even from Alabama. Ten years from now he’d have a place known and patronized by all the coloured people in the South. Something like the Mayo Brothers up in Rochester, Minnesota!
 
 ===Chinese===
-那段可怕的经历，他很快便压到了心底。尤其是在巴黎大学（Sorbonne）度过那蒙福的六个月里。那也是费了好大劲才办成的事。他们不愿任何黑人留在法国。他们大呼小叫，又搬出成里成里长的繁文缛节。可他不理会那些叫嚷，把那些繁文缛节一一解开。
+那段可怕的经历，他很快便压到了心底。尤其是在巴黎大学（Sorbonne）度过那蒙福的六个月里。那也是费了好大劲才办成的事。他们不愿任何黑人留在法国。他们大呼小叫，又搬出连绵数英里的繁文缛节。可他不理会那些叫嚷，把那些繁文缛节一一解开。
 
 如今，又回到中央城了。能回来真好。四——八——十六年，他一路为之准备。如今他一切就绪，要开始行医了。有一阵子他还得做全科。得赚钱。然后他要做外科——做大手术。一旦手头攒够了钱，他就盖一所疗养院，把它办成他能负担得起的最现代化的医院。整个南佐治亚的病人都会被他吸引来。如今离这儿最近的大医院是亚特兰大。整个南佐治亚——大半个佛罗里达——甚至阿拉巴马。不出十年，他这一处地方，南方所有的有色人都会知道、都会来求医。就像明尼苏达州罗切斯特的梅奥兄弟那样！
 
@@ -110,7 +110,7 @@ Kenneth, aroused suddenly from his retrospection and daydreams, jumped at the un
 
 肯尼思正沉在回忆和白日梦里，被身后这突如其来的声音一吓，跳了一下。是他弟弟鲍勃。他为自己竟被吓了一跳，略带些不好意思地笑了。鲍勃不等他答话，便走进屋里，面对着肯尼思坐在桌沿上。
 
-「是啊！事情进展得相当不错。如今万事俱备，只欠病人。可我相信，病人也很快就来了，」肯尼思满怀信心地答道。他接着兴致勃勃地讲起鲍勃进来时他正在搭建的那些空中楼阁——他要盖的那所医院——他计划每年去参加州医学大会，好和佐治亚其他有色人医生订立合约——来年他打算走访中央城方圆百里之内所有有色人医生，争取他们的支持。他还讨论起给医院起名的事。叫「哈珀疗养院」如何？还是「中央城医院」更好些？或者「南佐治亚医院」？
+「是啊！事情进展得相当不错。如今万事俱备，只欠病人。可我相信，病人也很快就来了，」肯尼思满怀信心地答道。他接着兴致勃勃地讲起鲍勃进来时他正在搭建的那些空中楼阁——他要盖的那所医院——他计划每年去参加州医学大会，好和佐治亚其他有色人医生订立合约——来年他打算走访中央城方圆百英里之内所有有色人医生，争取他们的支持。他还讨论起给医院起名的事。叫「哈珀疗养院」如何？还是「中央城医院」更好些？或者「南佐治亚医院」？
 
 ===Original===
 On and on Kenneth rambled, talking half to Bob, half in audible continuation of his reverie before Bob had entered. But Bob wasn’t listening to him. On his face was the usual half-moody, half-discontented expression which Kenneth knew so well. Bob was looking down the dusty expanse of the road which bore rather poorly the imposing title of State Street. The house was located at the corner of Lee and State Streets. It was set back about fifty feet from the streets, and the yard outside showed the work of one who loved flowers. There was an expanse of smooth lawn, dotted here and there with flowering beds of pansies, of nasturtiums. There were several abundantly laden rosebushes and two of “cape jessamine” that filled the air with an intoxicating, almost cloying sweetness.
@@ -152,7 +152,7 @@ Kenneth laughed easily, almost as though a five-year-old had asked some exceedin
 ===Chinese===
 肯尼思说个不停，讲着他要把自己的医院影响力扩展到整个南方的种种计划。鲍勃一心想着自己的心事，几乎没听进去多少。忽然他打断了肯尼思，尖锐地抛出一个问题。
 
-「肯，你干嘛回中央城来？」他问。他不等回答，接着往下说：「要是我有你那些去北方、去法国读书的机会，住在一个你用不着成天提心吊胆怕招惹那些穷白佬（Crackers）[5]的地方，我宁肯干别的任何事，也不愿回到这个烂地方来过下半辈子。」
+「肯，你干嘛回中央城来？」他问。他不等回答，接着往下说：「要是我有你那些去北方、去法国读书的机会，住在一个你用不着成天提心吊胆怕招惹那些穷白佬（Crackers，注：美国南方贫苦白人的贬称，带阶级与种族双重意味）的地方，我宁肯干别的任何事，也不愿回到这个烂地方来过下半辈子。」
 
 肯尼思轻松地笑了笑，仿佛一个五岁孩子问了什么极其愚蠢的问题。
 
@@ -290,21 +290,7 @@ It was a happy and reasonably prosperous, intelligent family group—one that ca
 
 这是一个快活、相当殷实、又聪明的一家子——这样的家庭，在南方可以找到许许多多。
 
----
-
-> 译注：
->
-> [1] **coloured（有色人）**：本书成书年代的拼写形式，指美国黑人；当时的标准称谓，无贬义。作者怀特在使用此类历史用语时，意在揭露种族隔离社会的语境，译本予以保留并加注说明。
->
-> [2] **nigger（黑鬼）**：白人种族主义贬语。本书作者怀特是 NAACP 领袖、黑人平权活动家，有意在叙事中保留此类词语以揭露南方种族压迫的现实，故译文不软化其贬义冲击力，并加注说明。
->
-> [3] **Negro（黑人）**：本书成书年代（1924）对黑人的标准称谓，叙述及黑人角色用语，为历史语境下的中性词；与白人种族主义贬语 nigger 区别。译文保留原文以存历史语境。
->
-> [4] **Jim Crow（吉姆·克劳）**：美国南方种族隔离制度的通称，源自十九世纪一首贬抑黑人的滑稽歌谣；本书时代指南方各州以法律强制实施的种族隔离体系，包括隔离公共设施、剥夺投票权等。
->
-> [5] **Cracker（穷白佬）**：美国南方贫苦白人的贬称，语源或与赶牲口时的鞭声有关；书中由黑人角色说出，带阶级与种族双重意味。
-
-## II / II
+## II / 二
 
 ===Original===
 Situated in the heart of the farming section of the State, with its fertile soil, its equable climate, its forests of pine trees, Central City was one of the flourishing towns of South Georgia. Its population was between eight and ten thousand, of which some four thousand were Negroes. The wealth and prosperity of the town depended not so much on the town itself as it did on the farmers of the fertile lands surrounding it. To Central City they came on Saturday afternoons to sell their cotton, their corn, their hogs and cows, and to buy in turn sugar, cloth, coffee, farming-implements, shoes, and amusement. It was divided into four nearly equal sections by the intersection of the tracks of the Central of Georgia Railroad and of the Georgia, Southern and Florida Railway. Drowsy, indolent during the first six days of the week, Central City awoke on Saturday morning for “goin’t town” day with its bustle and excitement and lively trade. Then the broad dustiness of Lee Street was disturbed by the Fords and muddied wagons of farmers, white and black. In the wagons were usually splint-bottom chairs or boards stretched from side to side, occupied by scrawny, lanky “po’ whites” with a swarm of children to match, clad in single-piece garments, once red in colour and now, through many washings with lye soap, an indeterminate reddish brown. Or, if the driver was a Negro, he generally was surrounded by just as many little black offspring, clad also in greyish or reddish-brown garments, and scrambling over the farm products being brought to town for sale or exchange for the simple and few store products needed. And beside him the usually buxom, ample-bodied wife, clad in her finest and most gaudy clothing to celebrate the trip to town looked forward to eagerly all the week.
@@ -330,7 +316,7 @@ Here too were the wives of these men, busying themselves with their household du
 ===Chinese===
 天一擦黑，那些大车和福特汽车，装着下个礼拜要用的杂货，载着手里紧紧攥着黏糊糊、亮晶晶糖果的孩子们，便开始辚辚地向乡下驶去；中央城到了日落时分，又恢复了它那睡眼惺忪、懒懒散散、空空荡荡的模样。
 
-从奥格尔索普大道（Oglethorpe Avenue）横跨李街的那个街角——那儿立着一座纪念邦联阵亡将士（Confederate Dead）的碑——起，商业区沿李街往上延伸三个街区。这一段的街道颇为气派，中间有一条窄窄的「公园带」，约莫二十英尺宽，纵贯整条商业大街。碑的那一头，是中央城里那帮比较殷实的白人住户住的区。乔治亚大道（Georgia Avenue）便是这儿上流社交圈的地盘。榆树成荫之下，坐落着几栋多少算得上体面的两层宅子，有的是砖砌的，多数则是木结构。这里有罗伊·尤因（Roy Ewing）的家——他是本地商会的会长，又开着尤因百货商行；有乔治·贝尔德（George Baird）的家——他是中央城银行的行长；有弗雷德·格里 斯沃德（Fred Griswold）的家——他在中央城另一家银行、史密斯县农民银行（Smith County Farmers’ Bank）里担任同样的职位；还有拉尔夫·迈纳（Ralph Minor）的家——他是「好时光」（Bon Ton）百货店的老板兼经理。
+从奥格尔索普大道（Oglethorpe Avenue）横跨李街的那个街角——那儿立着一座纪念邦联阵亡将士（Confederate Dead）的碑——起，商业区沿李街往上延伸三个街区。这一段的街道颇为气派，中间有一条窄窄的「公园带」，约莫二十英尺宽，纵贯整条商业大街。碑的那一头，是中央城里那帮比较殷实的白人住户住的区。乔治亚大道（Georgia Avenue）便是这儿上流社交圈的地盘。榆树成荫之下，坐落着几栋多少算得上体面的两层宅子，有的是砖砌的，多数则是木结构。这里有罗伊·尤因（Roy Ewing）的家——他是本地商会的会长，又开着尤因百货商行；有乔治·贝尔德（George Baird）的家——他是中央城银行的行长；有弗雷德·格里斯沃德（Fred Griswold）的家——他在中央城另一家银行、史密斯县农民银行（Smith County Farmers’ Bank）里担任同样的职位；还有拉尔夫·迈纳（Ralph Minor）的家——他是「好时光」（Bon Ton）百货店的老板兼经理。
 
 这些人的太太也住在这儿，忙她们的家务事和镇上那点鸡毛蒜皮的社交。上午她们料理家务的种种琐事；下午和傍晚，她们便坐在自家的前廊上，要么走门串户，要么驾车出去兜一圈。她们过的日子，平静、平淡、愚钝，所关心的不过是这么一个落后小城里那些鸡毛蒜皮的小事，旁的再无半点兴致。
 
@@ -404,7 +390,7 @@ To some of those who fought, such a change probably did come, but the mental out
 ===Chinese===
 1917 年初那几个月里，宣传机器用尽一切办法要把美国的战争热情煽动起来，当时人们听到的最有力的论调之一，便是军旅生活将对参军入伍的男人们大有裨益。报刊杂志里满是这一套，教堂、戏院、会堂里的演说家们高声宣扬这一套，每一块告示牌都把它塞到美国人眼前。他们把入伍「为民主捍卫世界」之后必将到来的身心成长，描绘成一幅幅诱人的图景。
 
-对少数参战的人来说，这样的变化或许的确发生了；但大多数人的心境几乎没有什么改变。这场战争是太大的事，太可怕、太灼人的灾祸，主要由农家子弟、店员和刚出校门的小伙子组成的战斗队伍，是无法真正领会它的全貌的。他们此前的日子太局限于狭小的天地，因而无法认清自己被骤然卷入的事件何等巨大。他们记得最清楚的，是「那个该死的二等上尉」，是*成桶的白葡萄酒*（beaucoup vin blanc），或者最常想起的，是与那些法国姑娘（mademoiselles）匆匆的、转瞬即逝的风流。战争结束、复员之后，他们享过短短一段被人当英雄崇拜的日子，紧接着便被他们为之打仗的人抛诸脑后。从前那种狭隘的生活重新开始，偶尔几次反叛——反叛这一切的沉闷单调，反叛开战时曾怀抱的远大希望被无情击碎。可就连这些零星的反抗，最后也在与自己同类的人中间化作含糊的牢骚，他们把内心的不满任其散入稀薄的空气里。
+对少数参战的人来说，这样的变化或许的确发生了；但大多数人的心境几乎没有什么改变。这场战争是太大的事，太可怕、太灼人的灾祸，主要由农家子弟、店员和刚出校门的小伙子组成的战斗队伍，是无法真正领会它的全貌的。他们此前的日子太局限于狭小的天地，因而无法认清自己被骤然卷入的事件何等巨大。他们记得最清楚的，是「那个该死的少尉」，是*成桶的白葡萄酒*（beaucoup vin blanc），或者最常想起的，是与那些法国姑娘（mademoiselles）匆匆的、转瞬即逝的风流。战争结束、复员之后，他们享过短短一段被人当英雄崇拜的日子，紧接着便被他们为之打仗的人抛诸脑后。从前那种狭隘的生活重新开始，偶尔几次反叛——反叛这一切的沉闷单调，反叛开战时曾怀抱的远大希望被无情击碎。可就连这些零星的反抗，最后也在与自己同类的人中间化作含糊的牢骚，他们把内心的不满任其散入稀薄的空气里。
 
 ===Original===
 More deep-rooted was this revolt among Negro ex-service men. Many of them entered the army, not so much because they were fired with the desire to fight for an abstract thing like world democracy, but, because they were of a race oppressed, they entertained very definite beliefs that service in France would mean a more decent regime in America, when the war was over, for themselves and all others who were classed as Negroes. Many of them, consciously or subconsciously, had a spirit which might have been expressed like this: "Yes, we'll fight for democracy in France, but when that's over with we're going to expect and we're going to get some of that same democracy for ourselves right here in America." It was because of this spirit and determination that they submitted to the rigid army discipline to which was often added all the contumely that race prejudice could heap upon them.
@@ -466,7 +452,7 @@ His stout form filled the Ford in which he made his professional calls, and it w
 ===Chinese===
 他是那种每逢机会便要说上一句的人：「我忙得要命，连一分钟的空闲都没有。」正如十个说这话的人里有九个一样，威廉斯医生总在重复这句那些以此自抬身价者的口头禅——心胸狭小而想被人看作伟岸的人，少不了这句话——并非因为这是实情，而是要借此在听者眼里、同时也在他自己眼里，抬高他那显赫的地位。
 
-他总是穿着一种类似晨礼服的上衣，当地人嘴里称作「吉姆大摆」("Jim-swingers")。他把头发拉直，从前额往后梳得服服帖帖，像擦得锃亮的钢丝，再抹上厚厚的发蜡和头油，那头发便闪闪发亮，堪比他一双大脚上那双漆皮鞋。
+他总是穿着一种类似晨礼服的上衣，当地人嘴里称作「吉姆大摆」（Jim-swingers）。他把头发拉直，从前额往后梳得服服帖帖，像擦得锃亮的钢丝，再抹上厚厚的发蜡和头油，那头发便闪闪发亮，堪比他一双大脚上那双漆皮鞋。
 
 他那壮硕的身躯把出诊时开的那辆福特车塞得满满当当；他在镇上的街道间堂皇地驶过，向沿途瞧见的熟人优雅地点头致意、大声问好，这景象颇有可观。他对白人鞠的躬，总比对肤色更深的人深上一倍、卑屈上一倍。在肯尼思回来之前，威廉斯医生在中央城一向独断专行。凭借他在兄弟会和教会里的关系，再加上无人竞争，他攒下了一点钱，其中相当一部分来自他担任所属各会馆医务体检员的职位。只要他治的是些小病小痛——刀伤、绞痛、生孩子之类，他几乎没什么麻烦。可一旦他们染上更严重的病症，有色人居民便去请那位白人老医生贝内特医生（Dr. Bennett），而不请威廉斯医生。
 
@@ -552,7 +538,7 @@ Kenneth smiled.
 "Dat's a' right. He give her some med'cine but it ain't done her no good. She's too good a woman fuh me to lose her, even if she do talk a li'l' too much. You make out like you jus' drap in to pass the time o' day with her."
 
 ===Chinese===
-「我可见到你了，真是太高兴了，肯。哎呀，你上了趟北方，长这么大了！你进去之前，我想跟你说点事儿。埃玛这两天都不大好。她肚子胀得厉害，整夜地叫唤。今早她脑袋好像有点不对劲。我跟她说我要请过来看看她，可她说她不要什么年轻黑鬼医生来烦她。你可别往心里去。我要你告诉我该怎么办。」
+「我可见到你了，真是太高兴了，肯。哎呀，你上了趟北方，长这么大了！你进去之前，我想跟你说点事儿。埃玛这两天都不大好。她肚子胀得厉害，整夜地叫唤。今早她脑袋好像有点不对劲。我跟她说我要请你过来看看她，可她说她不要什么年轻黑鬼医生来烦她。你可别往心里去。我要你告诉我该怎么办。」
 
 肯尼思笑了笑。
 
@@ -752,7 +738,7 @@ With a look of regret at his book, Kenneth settled back and prepared to listen.
 “What world problem have you got on your mind now, Bob?”
 
 ===Chinese===
-肯尼思诧异地望着他。罗伊·尤因，公认的「优等种族」的领袖人物！可他对南方的种种做派知道得太多了，不会发表任何议论，也不肯让心里翻腾的太多东西表露到脸上。他照着对方的需要，给他做了处置。这便是肯尼思对南方有色人医生所承担的某一桩营生的入门课。他年少时从未见识过的、或者说在他去北方、去法国开阔眼界之前从身旁溜过而未曾留意的种种人情世相，如今一一被摆到他眼前。这一桩便是其中之一。他越发清楚地看出，自己要走的将是一条艰难的路。他重新下定决心：只要办得到，就只管自己的事，对周围的世事一概不插手。
+肯尼思诧异地望着他。罗伊·尤因，公认的「优越种族」的领袖人物！可他对南方的种种做派知道得太多了，不会发表任何议论，也不肯让心里翻腾的太多东西表露到脸上。他照着对方的需要，给他做了处置。这便是肯尼思对南方有色人医生所承担的某一桩营生的入门课。他年少时从未见识过的、或者说在他去北方、去法国开阔眼界之前从身旁溜过而未曾留意的种种人情世相，如今一一被摆到他眼前。这一桩便是其中之一。他越发清楚地看出，自己要走的将是一条艰难的路。他重新下定决心：只要办得到，就只管自己的事，对周围的世事一概不插手。
 
 尤因走后，肯尼思回到他的书里。刚重新读了几句，鲍勃就进来了。
 
@@ -776,7 +762,7 @@ Bob’s face had on it the look of discontent and resentment that was almost gro
 
 「怎么了？我看一切都还过得去，能指望的也不过如此了。」
 
-「那是因为你出了家门，就是赶着给人送药丸、灌药水。今天我顺路去学校接玛米回家。你该看看他们称作校舍的那个破烂窝。那是一栋又脏又破的老房子，看着就像刮一场大风就会倒下来。里头全部家当就是一张摇摇晃晃的桌子、几条硬板凳，连张书桌都没有；一下雨就得把孩子打发回家，因为地上能积两三英寸深的水。除了玛米，他们这儿连一个念过六年级以上的老师都没有——一个月给有色人老师才发十二块钱，谁肯干就只得用谁。」
+「那是因为你出了家门，就是赶着给人送药丸、灌药水。今天我顺路去学校接玛米回家。你该看看他们称作校舍的那个破烂窝。那是一栋又脏又破的老房子，看着就像刮一场大风就会倒下来。里头全部家当就是一张摇摇晃晃的桌子、几条硬板凳，连张书桌都没有；一下雨就得把孩子打发回家，因为地上能积两三英寸深的水。除了玛米，他们这儿连一个念过六七年级以上的老师都没有——一个月给有色人老师才发十二块钱，谁肯干就只得用谁。」
 
 鲍勃脸上挂着的，是那副几乎已快成慢性的不满和愤懑的神情。
 
@@ -854,9 +840,9 @@ Mr. Ewing looked at Kenneth sharply.
 ===Chinese===
 尤因先生目光锐利地瞥了肯尼思一眼。
 
-「我知道事情不全是该有的样子。对你这样读过书的人来说，肯，是够难的。你不在的这些年，铁路那头棉纺厂一帮工人抓着了一个杰里·伯德，一个替我干了快五年的黑鬼（nigger）。你上北方去之后他才从南边乡下哪个地方过来的。杰里是我所见过的最稳当的人——老实得不能再老实。杰里到哪儿我都信得过，比信这一带有些白人还信得过。他长了一层黑皮，可心是白的。一天夜里，杰里在我家帮尤因太太一直忙到快十点。回家的路上，『工厂镇（Factoryville）』[1]那伙流氓正要找一个吓着了白人姑娘的黑鬼，就把他截住了。杰里一害怕，拔腿就跑，他们便追上去，把他吊死在了一棵树上。而他碰没碰那个白人姑娘，清白跟你我一样。」
+「我知道事情不全是该有的样子。对你这样读过书的人来说，肯，是够难的。你不在的这些年，铁路那头棉纺厂一帮工人抓着了一个杰里·伯德，一个替我干了快五年的黑鬼（nigger）。你上北方去之后他才从南边乡下哪个地方过来的。杰里是我所见过的最稳当的人——老实得不能再老实。杰里到哪儿我都信得过，比信这一带有些白人还信得过。他长了一层黑皮，可心是白的。一天夜里，杰里在我家帮尤因太太一直忙到快十点。回家的路上，『工厂镇』（Factoryville，注：铁路另一侧白人贫苦棉纺厂工人聚居区俗称，与「黑镇」相对）那伙流氓正要找一个吓着了白人姑娘的黑鬼，就把他截住了。杰里一害怕，拔腿就跑，他们便追上去，把他吊死在了一棵树上。而他碰没碰那个白人姑娘，清白跟你我一样。」
 
-「那您怎么样了呢？」鲍勃问。
+「那您怎么处理这事的？」鲍勃问。
 
 ===Original===
 “Nothing. Suppose I had kicked up a ruckus about it. They found out afterwards that the girl hadn’t been bothered at all. But just suppose I had gone and cussed out the fellows who did the lynching. Most of them trade at my store. Or if they don’t, a lot of their friends do. They’d have taken their trade to some other store and I’d ’a’ gained nothing for my trouble.”
@@ -882,7 +868,7 @@ Mr. Ewing looked at Kenneth sharply.
 ===Chinese===
 「是吗？据我看，这一带也好，南方别处也好，所谓强奸案并不见得少多少，哪怕私刑已经搞了四十年。尤因先生，您和这里其他正派的白人，为什么不站出来反对私刑呢？」
 
-「谁？我？绝不！」尤因一脸难以置信地望着这个提议。「哎呀，那会毁了我的生意，我太太就会开始被城里其他所有人家冷落，用不了多久他们就要叫我『黑鬼同情者』了。不，绝不！我还是随大流，得过且过吧。」
+「谁？我？绝不！」尤因一脸难以置信地望着这个提议。「哎呀，那会毁了我的生意，我太太就会开始被城里其他所有人家冷落，用不了多久他们就要叫我『黑鬼佬』了。不，绝不！我还是随大流，得过且过吧。」
 
 「尤因先生，要是这城里有五十个像您这样的人联合起来，旗帜鲜明地反对私刑，还有大把的人会乐意加入进来。」
 
@@ -934,12 +920,6 @@ His talk with Ewing had crystallized the thoughts, half developed, which his obs
 ===Chinese===
 与尤因的那一番话，把他回乡以来凭观察所种下的、那些还只发展了一半的念头，一下子结晶成形了。肯尼思开始看出整个问题真正的盘根错节，他隐隐望见，自己若要走到所立下的那个目标，便不得不去走那些权宜与机会主义的幽暗小径。他已经发现自己向来颇为得意的一个想法，是大可怀疑的了——他原以为，成功会使一个黑人免遭迫害。像一卷在他眼前徐徐展开的画卷，肯尼思如今只是依稀看见：过分的殷实非但不能把他从暴民的威胁中解救出来，反倒会让他和其他每一个黑人，都成了穷苦白人泄愤和嫉妒的显眼靶子——那种嫉妒，「残忍如坟墓」。唉，也罢，他暗想，旁人都躲过了麻烦，他也能。他得格外小心，不可过于张扬，同时又要结交像罗伊·尤因、史蒂文森法官那样的人的善意——一旦有事，他们会为他撑腰。
 
----
-
-> 译注：
->
-> [1] **Factoryville（工厂镇）**：白人贫苦棉纺厂工人聚居区之俗称，与黑人所居的「黑镇（Darktown）」相对。书中由白人角色尤因口中说出，指铁路另一侧的底层白人社区。
-
 ## V / 五
 
 ===Original===
@@ -964,7 +944,7 @@ They went into the parlour.
 
 「你自从回来以后，简直成了个不折不扣的隐士了。快到客厅来吧——简·菲利普斯（Jane Phillips）在那儿，她想见你。还记得她吗？」
 
-肯尼思笑了。「记得简·菲利普斯？我当然记得。瘦骨伶仃的小东西——满手满脚都是胳膊腿儿。她从前是个不起眼的小丫头，是不是？」
+肯尼思笑了。「记得简·菲利普斯？我当然记得。瘦骨伶仃的小东西——瘦得只剩一把胳膊腿儿。她从前是个不起眼的小丫头，是不是？」
 
 这回轮到玛米笑了。
 
@@ -1062,7 +1042,7 @@ With the usual feminine protests that she had no music with her, Jane went to th
 Jane ran over the keys experimentally, improvising. A floor lamp stood near the piano casting a soft light over her. Her long, delicately pointed fingers lingered lovingly on the ivory keys, and then she played the opening bars of Saint-Saën’s “My Heart at Thy Sweet Voice.” Her voice, a rounded, rich contralto, showing considerable training, gave to the song a tender pathos, a yearning, a promise of deep and understanding love. She sang with a grace and clear phrasing that bespoke the simple charm of the singer. Kenneth gazed at her in wonder at the amazing metamorphosis of the shy, gawky child Jane whom he had only rarely noticed, and then with the condescending air of twenty looking at twelve. In her stead had come a woman, rounded, attractive even beautiful, intelligent, and altogether desirable. The chrysalis had changed to the gorgeously coloured butterfly. Her skin was a soft brown﻿—almost bronze. He thought of velvety pansies richly coloured﻿—of the warmth of rubies of great price of the lustrous beauty of the sky on a spring evening. Her eyes shone with a sparkling and provocative clearness, looking straight at one from their brown depths. Little tendrils of her black hair at the back of her neck were disturbed every now and then by the breeze from the open windows, while above were piled masses of coiled blackness that shone in the dim light with a glossy lustre. To Kenneth came visions of a soft-eyed señorita in an old Spanish town leaning from her balcony while below, to the accompaniment of a muted guitar, her lover sang to her of his ardent love. Kenneth blushed when he realized that in every picture he had cast himself for the role of gallant troubadour.
 
 ===Chinese===
-简试着在琴键上随手拂过，即兴弹了起来。钢琴旁立着一盏落地灯，把一片柔和的光洒在她身上。她那修长而尖端纤细的手指，带着爱怜之意在象牙琴键上流连，随后，她弹起了圣桑（Saint-Saëns）那首《我心在你美妙的声音里》（My Heart at Thy Sweet Voice）的前几个小节。她的嗓子是一副圆润丰厚的女低音，显见是受过相当训练的，给这支歌添上了一种温柔的感伤、一种渴慕、一种深沉而善解人意的爱的许诺。她唱得从容，乐句清晰分明，透出歌唱者那种朴实无华的魅力。肯尼思惊异地望着她——那个羞怯、笨拙、他过去难得留意的小姑娘简，即便留意到，也不过是带着二十岁的人看十二岁孩子那种居高临下的神气——竟有了如此惊人的蜕变。如今站在那里的，已是一个发育丰盈、动人、甚至称得上美丽、聪慧、彻头彻尾地令人心动的女人。蛹已化作了色彩绚烂的蝴蝶。她的皮肤是一种柔和的棕色——近乎古铜。他想到色彩浓艳、丝绒般的三色堇——想到珍贵红宝石的暖意，想到春日黄昏天空那明净的美。她的眼睛里闪着一种晶莹而撩人的清亮，从那双深棕色的眼眸里直直地望着人。她后颈上几缕散落的黑发，时不时被窗外吹进来的微风拂动，而那发髻之上，高高盘着一堆堆乌黑的鬈发，在昏暗的光里闪着润泽的光亮。肯尼思的脑海里浮现出一幅幅画面：一座古老的西班牙小城里，一位眼波柔媚的姑娘倚在阳台上，而楼下，在闷住的吉他伴奏声里，她的情人正向她唱着他炽烈的爱情。等肯尼思意识到，自己在每一幅画面里都给自己安排了那位多情游吟诗人的角色时，他不禁红了脸。
+简试着在琴键上随手拂过，即兴弹了起来。钢琴旁立着一盏落地灯，把一片柔和的光洒在她身上。她那修长而尖端纤细的手指，带着爱怜之意在象牙琴键上流连，随后，她弹起了圣桑（Saint-Saëns）那首《我心在你美妙的声音里》（My Heart at Thy Sweet Voice）的前几个小节。她的嗓子是一副圆润丰厚的女低音，显见是受过相当训练的，给这支歌添上了一种温柔的感伤、一种渴慕、一种深沉而善解人意的爱的许诺。她唱得从容，乐句清晰分明，透出歌唱者那种朴实无华的魅力。肯尼思惊异地望着她——那个羞怯、笨拙、他过去难得留意的小姑娘简，即便留意到，也不过是带着二十岁的人看十二岁孩子那种居高临下的神气——竟有了如此惊人的蜕变。如今站在那里的，已是一个发育丰盈、动人、甚至称得上美丽、聪慧、彻头彻尾地令人心动的女人。蛹已化作了色彩绚烂的蝴蝶。她的皮肤是一种柔和的棕色——近乎古铜。他想到色彩浓艳、丝绒般的三色堇——想到珍贵红宝石的暖意，想到春日黄昏天空那明净的美。她的眼睛里闪着一种晶莹而撩人的清亮，从那双深棕色的眼眸里直直地望着人。她后颈上几缕散落的黑发，时不时被窗外吹进来的微风拂动，而那发髻之上，高高盘着一堆堆乌黑的鬈发，在昏暗的光里闪着润泽的光亮。肯尼思的脑海里浮现出一幅幅画面：一座古老的西班牙小城里，一位眼波柔媚的西班牙姑娘（señorita）倚在阳台上，而楼下，在闷住的吉他伴奏声里，她的情人正向她唱着他炽烈的爱情。等肯尼思意识到，自己在每一幅画面里都给自己安排了那位多情游吟诗人的角色时，他不禁红了脸。
 
 ===Original===
 His mother had quietly slipped from the room to retire for the evening. Mamie had gone to prepare something cool for them to drink. Kenneth had not heard them go. In fact, lost in the momentary forgetfulness created by Jane and the song, he had completely forgotten them. He did not, however, fail to realize that the dreams he was having were in large measure due to the soft light, to surprise at the great changes in Jane, to the lulling seductiveness of the music. He was sure that his feeling was due in largest measure to a reaction from his unpleasant conversation with Roy Ewing. He vaguely realized that when on the morrow he saw Jane by daylight, she would not seem half so charming and attractive. Yet he was of such a temperament that he could give himself up to the spell of the moment and extract from it all the pleasure in it. It was in that manner he put aside the things which were unpleasant, enabling him to shake off memories like mists of the morning ascending from the depths of a valley.
@@ -1122,7 +1102,7 @@ Kenneth said nothing. He turned abruptly and strode away without even saying goo
 
 「不——不——肯尼思，你不能这样。我不能让你跟我谈情说爱。咱们就做朋友吧，肯，好好过这几天，把今晚说过的话全忘掉，好不好，请你？」她以恳求作结。
 
-肯尼思一言不发。他猛地转过身，大步走开，连一声晚安也没说。双手深深插在口袋里，头垂着，满心失望和受伤的自尊，他一路匆匆赶回家，一次也没有回头望。……
+肯尼思一言不发。他猛地转过身，大步走开，连一声晚安也没说。双手深深插在口袋里，头垂着，满心失望和受伤的自尊，他一路匆匆赶回家，一次也没有回头望……
 
 ===Original===
 Her ten days of vacation passed all too soon for Jane. She and Kenneth saw each other frequently, but never alone until the night before she returned to North Carolina. It was at a dance given in her honour. All evening he had been seeking a dance with her, but met with no success until the party was almost over. They danced in silence. Jane seemed suddenly sad. All evening she had been happy, gay, even flirtatious, but now that she was with Kenneth, her gaiety had been dropped like a mask. Halfway through the dance they came near a door that opened on a balcony overlooking a flower garden. Saying nothing to Jane, Kenneth danced her through the door and on to the balcony, where they sat on a bench that stood in the semidarkness. Though it was December, the air was warm. No sound disturbed the silence of the night save the music and voices which floated through the open door.
@@ -1252,7 +1232,7 @@ Entering, he was surprised to find it furnished more ornately and comfortably th
 Kenneth found in the front room another excited and chattering lot of men and women. The men seemed rather furtive and were dressed in “peg-top” trousers with wide cuffs, and gaudily coloured shirts. The women were clad in red and pink kimonos and boudoir caps. With an inclusive “Hello, folks,” Kenneth followed a woman who seemed to be in charge of the house into the next room. In the centre of the darkened room there stood the bed, dishevelled, the sheets stained with blood. On them lay a man fully clothed, his eyes closed as though in great pain, and breathing heavily, with sharp gasps every few seconds. By the bed, bathing the man’s brow, stood a woman in a rumpled nightdress and kimono. Kenneth recognized the man as Bud Ware, sometimes a Pullman porter, who used his occupation, it was rumoured, to bring liquor from Atlanta, which his wife sold. It was his wife Nancy who bathed his brow and who moved away from the bed when Kenneth approached. She informed him that he had come home unexpectedly from his run, and had been shot. Kenneth said nothing but went immediately to work. He found Bud with two bullet holes in his abdomen and one through his right leg. It was evident that he had but a few hours, at most, to live. Kenneth did what he could to relieve Bud’s suffering. Turning to Nancy, he told her what he had discovered. She stared at Kenneth wide-eyed for a minute and then burst forth in an agony of weeping.
 
 ===Chinese===
-一进屋，他倒有些意外——这屋子的陈设竟比这一带寻常人家的要华丽、舒适得多。他对这地方早有所闻，记得父亲一向警告他别到这一带来。据说这里头常有些不大对头的事，警察来突袭也并非稀罕。有一次他还亲眼看见那辆巡逻囚车——俗称「黑玛丽」的——装满了一瓶瓶的威士忌和一伙不三不四的有色人男女，开走了。这一带大多数房产都归白人所有，他们死死攥在手里不肯松。他们收的租金，要比「黑镇」（Darktown）[1]其他地段高出两三倍。
+一进屋，他倒有些意外——这屋子的陈设竟比这一带寻常人家的要华丽、舒适得多。他对这地方早有所闻，记得父亲一向警告他别到这一带来。据说这里头常有些不大对头的事，警察来突袭也并非稀罕。有一次他还亲眼看见那辆巡逻囚车——俗称「黑玛丽」的——装满了一瓶瓶的威士忌和一伙不三不四的有色人男女，开走了。这一带大多数房产都归白人所有，他们死死攥在手里不肯松。他们收的租金，要比「黑镇」（Darktown，白人对黑人聚居区的蔑称）其他地段高出两三倍。
 
 肯尼思在前屋又看见一群激动地叽叽喳喳的男女。男人们神色鬼祟，穿着下摆收窄、裤脚宽大的「陀螺裤」，花花绿绿的衬衫。女人们披着红色、粉色的和服式晨衣，头上戴着梳妆帽。肯尼思朝众人笼统地说了声「你们好」，便跟着一个像是这屋里管事的女人进了里屋。这间光线昏暗的屋子正中摆着一张床，床铺凌乱，床单上染着血迹。床上躺着一个男人，衣服穿得齐齐整整，双眼紧闭，像是痛得厉害，喘得沉重，每隔几秒便尖锐地倒抽一口气。床边站着一个女人，穿着皱巴巴的睡裙和晨衣，正在给那男人擦额头。肯尼思认出这人正是巴德·韦尔，他有时在普尔曼卧铺车厢当乘务员，据传他借职务之便从亚特兰大带酒回来，由他妻子兜售。给他擦额头的正是他妻子南希，肯尼思一走近，她便从床边让开了。她告诉肯尼思，巴德这一趟车跑完冷不丁地回了家，便中了枪。肯尼思没说什么，立刻上手救治。他查见巴德腹部有两个弹孔，右腿贯穿了一枪。看样子他至多还有几个钟头的活头。肯尼思尽力减轻巴德的痛苦。他转向南希，把自己发现的情况告诉了她。南希瞪大了眼盯着肯尼思看了一会儿，忽然痛哭失声。
 
@@ -1306,12 +1286,6 @@ He fell back dead. Kenneth, of no further assistance, left Nancy to her grief af
 
 他倒了下去，死了。肯尼思再帮不上什么忙，答应去叫殡仪馆的人来给巴德收殓入葬，便把南希留给她的悲伤，自己挤出那群人——此时门口围观的人已经多了许多。他心里嘀咕这桩谋杀会不会有人管，同时又心知肚明：什么也不会管。南方口口声声说自己崇尚纯洁。三K党徒成天挂在嘴上的那句话是怎么说来着——「捍卫家庭的圣洁，保护女性的贞操」？对，就是这句。要是这案子里两个当事人的肤色调个个儿——要是被堵在一起的是巴德·韦尔和乔治·帕克的妻子，那又当如何？哎呀，全城的人准会倾巢出动，把巴德绑在火刑柱上烧死。有色人女人难道就不算人——她们的贞洁难道就不像白人女人的贞洁一样，对她们是同等珍贵的东西？南希和巴德对这社会算不上什么有用的人，可要是巴德想保全自己妻子的贞洁，他守护自己妻子的身子，难道不拥有和乔治·帕克守护妻子和两个女儿一样的权利吗？他又一次觉得自己撞上了一堵盲墙——没有门，又太高翻不过去。他原打定主意，要远远躲开那只名叫「种族问题」的章鱼那长长的触手——可他感到自己正被一点一点地、阴险地，拽进它的怀抱里去。
 
----
-
-> 译注：
->
-> [1] **Darktown（「黑镇」）**：白人对黑人聚居区的蔑称。本书作者怀特是 NAACP 领袖、黑人平权活动家，本章叙述中沿用此历史语境用语以揭露南方种族压迫与居住隔离的现实，译文予以保留并加注说明。参见术语表「黑镇」条。
-
 ## VII / 七
 
 ===Original===
@@ -1336,7 +1310,7 @@ At the sound of Kenneth’s voice, County Commissioner of Health Henry Lane turn
 
 听见肯尼思的声音，县卫生委员亨利·莱恩在椅子里转过身来——脚却没挪动——看看进来的是谁。他身形又长又瘦，脸上是两天没刮的红胡子，把玉米芯烟斗从嘴里取下时，突出的喉结上下滚动了一下。一看进来的不过是个黑人，他又把烟斗塞回嘴里，抽上几口断断续续的烟气好重新把它抽着，一边没好气地回话：
 
-「你没瞅见我正忙着吗？你干嘛不把那些个报告攒着，攒上一大捆再一块儿送来？反正我哪有闲工夫去给黑鬼（nigger）[1]的死写报告。我每回一转身，准有哪个黑鬼叫人给砍了、给崩了，要不就是出了别的什么岔子。」
+「你没瞅见我正忙着吗？你干嘛不把那些个报告攒着，攒上一大捆再一块儿送来？反正我哪有闲工夫去给黑鬼（nigger，白人种族主义贬语）的死写报告。我每回一转身，准有哪个黑鬼叫人给砍了、给崩了，要不就是出了别的什么岔子。」
 
 ===Original===
 “I understand it’s the law, Mr. Lane, that deaths of anybody, white or coloured, must be reported by the physician at once.”
@@ -1392,7 +1366,7 @@ Lane spat disgustedly.
 
 莱恩厌恶地啐了一口。
 
-「本分，见鬼！你是个该死的大傻瓜，是这一带那种成天给这儿惹麻烦的混账黑鬼之一。我早说过，读书会把黑鬼宠坏，老天作证，你这就是明证。我告诉你件事——只要你还在这地界待着，最好给我记牢了：凡是听见白人跟黑鬼之间闹了什么事，你最好把嘴闭紧。有多少黑鬼，就因为比你今早说的还轻的事儿，就遭了私刑（lynching）。难道你连这点见识都没有——你压根儿就不该上这儿来跟我说帕克先生的事？你不知道他兄弟是警长？要是上北方那一趟把你走以前那丁点见识都给走没了的话。」
+「本分，见鬼！你是个该死的大傻瓜，是这一带那种成天给这儿惹麻烦的混账黑鬼之一。我早说过，读书会把黑鬼宠坏，老天作证，你这就是明证。我告诉你件事——只要你还在这地界待着，最好给我记牢了：凡是听见白人跟黑鬼之间闹了什么事，你最好把嘴闭紧。有多少黑鬼，就因为比你今早说的还轻的事儿，就遭了私刑（lynching）。难道你连这点见识都没有——你压根儿就不该上这儿来跟我说帕克先生的事？你不知道他兄弟是警长？要不是这样，那就是上北方那一趟把你走以前那丁点见识都给走没了。」
 
 ===Original===
 Kenneth stood silent, a deep red flush suffusing his face, while the official continued his vituperative tirade. His fists, thrust deep into his pockets, were clenched until they hurt, but he did not feel the pain. He longed to take that long, yellow, unshaven neck in his hands and twist it until Lane’s eyes popped out and his face turned black. He knew it would be suicide if he did it. He realized now that he had done an unwise thing in telling Lane who had killed Bud Ware—he should have remembered and said that he did not know. If he was going to stay in the South, he would have to remember these things.
@@ -1428,7 +1402,7 @@ Hardly had Kenneth left the court house before Lane rushed as fast as his natura
 
 「消消气，亨利。谁招你惹你了？」
 
-「鲍勃，你知不知道乔治昨天早上在『黑镇』（Darktown）[2]开枪打死了一个叫韦尔的年轻黑鬼（nigger buck）？」莱恩总算把话憋了出来。
+「鲍勃，你知不知道乔治昨天早上在『黑镇』（Darktown）开枪打死了一个叫韦尔的年轻黑鬼（nigger buck）？」莱恩总算把话憋了出来。
 
 「知道。怎么啦？乔治昨晚跟我说了，」警长轻描淡写地答道。
 
@@ -1554,7 +1528,7 @@ He paused while Kenneth looked at this man and saw him in a new light. He had kn
 ===Chinese===
 他停了停，肯尼思望着这个人，对他有了新的认识。他知道威尔逊先生许多年前——在来中央城之前——曾在亚特兰大的一家神学院读过书，他一直纳闷，一个人怎么能在一家像样的神学院读过书，却说起那么蹩脚的英文来。他从未想过，这也许是故意的。
 
-「还有另一个缘故，」威尔逊牧师接着说。「这儿的白人，对任何一个按他们的标准读书太多的黑人，都满腹狐疑。他们觉得，一有风吹草动，这种人就会去煽动黑人群起反抗。许多年前我不得不做一个抉择。我认定，总得有人帮这些可怜的有色人扛一扛他们的担子，安慰他们、给他们鼓劲。我知道，要是我把心里想的、嘴里该说的都亮出来，要么哪天夜里我会被人从家里拖出去遭了私刑，要么就是被赶出城去。所以我就决定，笑着忍下这一切，去做白人以为他们想要的那种人——也就是有色人所说的『白人的黑鬼（white man’s nigger）』[3]。这一路走来不容易，可主到底给了我力量，让我撑到了今天。」
+「还有另一个缘故，」威尔逊牧师接着说。「这儿的白人，对任何一个按他们的标准读书太多的黑人，都满腹狐疑。他们觉得，一有风吹草动，这种人就会去煽动黑人群起反抗。许多年前我不得不做一个抉择。我认定，总得有人帮这些可怜的有色人扛一扛他们的担子，安慰他们、给他们鼓劲。我知道，要是我把心里想的、嘴里该说的都亮出来，要么哪天夜里我会被人从家里拖出去遭了私刑，要么就是被赶出城去。所以我就决定，笑着忍下这一切，去做白人以为他们想要的那种人——也就是有色人所说的『白人的黑鬼（white man’s nigger，黑人社区内部对顺从白人者的讥讽称呼）』。这一路走来不容易，可主到底给了我力量，让我撑到了今天。」
 
 ===Original===
 With his deliberately imperfect English, there had gone from the preacher’s face the subservient smile. Kenneth felt his heart warming to this man. He found his feeling of distaste and repulsion dissipating, now that the shell had been removed and he saw beneath the surface. The simile of the protective device of the chameleon came to his mind. Yes, the Negro in the South had many things in common with the chameleon—he had to be able to change his colour figuratively to suit the environment of the South in order to be allowed to stay alive. His own trouble with the Parkers and Lane seemed much more trivial now than before. He looked at Mr. Wilson and asked:
@@ -1573,16 +1547,6 @@ Kenneth deliberated several minutes before giving his answer. What Mr. Wilson w
 「是这样。我那些会众里头，一大半是住在乡下的乡亲。多年来，他们想从自己为其种地的东家那儿得到一个公道的结算，一直碰钉子。这五年里头，我手底下有两个会众，就因为不肯再忍气吞声地任人坑骗，遭了私刑。乡下的乡亲如今日子很不好过，他们想请咱们给他们出出主意，看怎样行事最妥当。这会儿我没工夫细说，今晚都会一并议一议。我能指望你到场吗？我们需要你这样的人，有你这样的学问。」
 
 肯尼思斟酌了好几分钟才作答。威尔逊先生要他做的，恰恰是他原本打定主意不去做的事。可去参加这个聚会，又能出什么岔子呢？要是不想掺和到那些计划里，他不掺和就是了。再说，一个人越是想躲开种族问题，似乎就越深地陷进去。既然不必抛头露面，那就不妨尽一点绵薄之力。他横竖是要去的。他告诉威尔逊牧师，当晚他们会看到他。
-
----
-
-> 译注：
->
-> [1] **nigger（黑鬼）**：白人种族主义贬语。本书作者怀特是 NAACP 领袖、黑人平权活动家，有意在叙事中保留此类词语以揭露南方种族压迫的现实，译文不软化其贬义冲击力。本章卫生委员亨利·莱恩、帕克警长等白人角色口中反复出现，保留其轻蔑与威胁的语气；参见术语表「种族用语」条及第1章译注。
->
-> [2] **Darktown（「黑镇」）**：白人对黑人聚居区的蔑称。本章莱恩口中再次出现，承接第6章首现之译注（揭露居住隔离与租金盘剥）；参见术语表同名条。
->
-> [3] **white man's nigger（「白人的黑鬼」）**：有色人社区内部的讥讽用语，指那些为求自保而顺从白人、对白人唯唯诺诺的黑人；威尔逊牧师以此自况其多年来的生存策略——以佯装粗鄙、唯唯诺诺为伪装，掩护其在南方种族压迫下暗中帮扶族人、替人扛担的真实用心。译注呼应术语表「nigger」条，保留「黑鬼」之贬义冲击力以存原文批判锋芒。
 
 ## VIII / 八
 
@@ -1654,7 +1618,7 @@ The discouraged air changed to one of greater courage and determination. His voi
 ===Chinese===
 那股泄气的劲头又变了，变成了一种更有勇气、更有决心的神气。他的声音随着愤懑和激动高了起来。
 
-「我受够了这些坑蒙拐骗了！泰勒先生要是以为我会一辈子忍着这种事，那他就是把我当傻子看。今年正月他给我那张结算单的时候，我本想当面告诉他我知道他在骗我，可我一下想起两年前乔·托德的事——乔跟他的东家那个老斯坦顿说了同样的话。那老头子要动手打乔，乔先下手打了他一拳就跑了。后来有一天夜里，他们来叫开乔家的门，把他押到沼泽地里去了，第二天一早，人们发现乔浑身是子弹，吊在一棵树上。报上说乔对个白人女人说了无礼的话，可有色的也好，白人也好，大家都知道，乔那天根本连个白人女人的面都没见着。他们知道，只要说是他侮辱了白人女人，北方那边的人就不会怪他们在佐治亚这儿把一个黑鬼（nigger）[1]给私刑处死了。所以我把嘴闭得紧紧的。现在我们想知道，到底有没有什么法子，能叫我们给做工的这些白人，别再坑蒙拐骗、劫掠我们这些穷苦的有色人。」
+「我受够了这些坑蒙拐骗了！泰勒先生要是以为我会一辈子忍着这种事，那他就是把我当傻子看。今年正月他给我那张结算单的时候，我本想当面告诉他我知道他在骗我，可我一下想起两年前乔·托德的事——乔跟他的东家那个老斯坦顿说了同样的话。那老头子要动手打乔，乔先下手打了他一拳就跑了。后来有一天夜里，他们来叫开乔家的门，把他押到沼泽地里去了，第二天一早，人们发现乔浑身是子弹，吊在一棵树上。报上说乔对个白人女人说了无礼的话，可有色的也好，白人也好，大家都知道，乔那天根本连个白人女人的面都没见着。他们知道，只要说是他侮辱了白人女人，北方那边的人就不会怪他们在佐治亚这儿把一个黑鬼（nigger）给私刑处死了。所以我把嘴闭得紧紧的。现在我们想知道，到底有没有什么法子，能叫我们给做工的这些白人，别再坑蒙拐骗、劫掠我们这些穷苦的有色人。」
 
 ===Original===
 He sat down, evidently greatly relieved at finishing a task so arduous. Kenneth had listened in amazement to the story of exploitation, crudely told, yet with a simplicity that was convincing and eloquent. Having lived in the South all his life, he naturally was not unaware of the abuses under the “share-cropping” or “tenant-farming” system in the South, but it had never been brought home to him so forcefully how close at hand and how oppressive and dishonest the system really was. No wonder the South lynched, disfranchised, Jim-Crowed the Negro, he reflected. If the Negro had a yote and a voice in the local government of affairs, most of these bankers and merchants and landowners would have to go to work for the first time in their lives instead of waxing fat on the toil of humble Negroes like Hiram Tucker. He turned to Tucker to get further information on the system.
@@ -1662,7 +1626,7 @@ He sat down, evidently greatly relieved at finishing a task so arduous. Kenneth 
 “Mr. Tucker, have you and the other folks like you ever thought of trying to get loans from the Federal Government through the banks they have established to aid farmers in buying land and raising their crops?”
 
 ===Chinese===
-他坐下了，显然是卸下了一桩这么吃力的差事，大大地松了一口气。肯尼思听得目瞪口呆地听完了这一番被压榨的故事——讲得粗糙，却因其质朴而格外有说服力、格外动人。他一辈子住在南方，自然不是不知道南方这种「分成制」或者「佃农制」下的种种弊端，但这制度离他竟如此之近、如此苛刻、如此奸诈，却从未这样有力地直击过他的心。难怪南方要对黑人施以私刑、剥夺黑人的选举权、把黑人关进吉姆·克劳（Jim Crow）的隔离车厢——他心里想。要是黑人在地方的政务上有一张选票、有一副嗓子，这些银行家、商人、地主中的大多数，就得有生以来头一回自己下地干活了，再也靠不着像海勒姆·塔克这样卑微的黑人的血汗来养肥自己。他转向塔克，想再打听些这制度的情况。
+他坐下了，显然是卸下了一桩这么吃力的差事，大大地松了一口气。肯尼思目瞪口呆地听完了这一番被压榨的故事——讲得粗糙，却因其质朴而格外有说服力、格外动人。他一辈子住在南方，自然不是不知道南方这种「分成制」或者「佃农制」下的种种弊端，但这制度离他竟如此之近、如此苛刻、如此奸诈，却从未这样有力地直击过他的心。难怪南方要对黑人施以私刑、剥夺黑人的选举权、把黑人关进吉姆·克劳（Jim Crow）的隔离车厢——他心里想。要是黑人在地方的政务上有一张选票、有一副嗓子，这些银行家、商人、地主中的大多数，就得有生以来头一回自己下地干活了，再也靠不着像海勒姆·塔克这样卑微的黑人的血汗来养肥自己。他转向塔克，想再打听些这制度的情况。
 
 「塔克先生，您和您周围这些乡亲们，有没有想过，通过政府设立的那些帮助农户买地、种庄稼的银行，去向联邦政府借钱呢？」
 
@@ -1744,12 +1708,6 @@ James Swann’s story was along the same lines as the others. The seven men ente
 
 詹姆斯·斯旺讲的也和别的人大同小异。七个人便讨论起种种办法，想赶在这季还长在地里的庄稼收割之前，做点什么，好让大家的日子好过些。一个主意接着一个主意提出来，可一提出就因为本地这层那层的难处马上被否掉了。到了半夜，什么也没议定。眼看着再议也议不出结果，大家就推举肯尼思和威尔逊先生、菲利普斯先生三人，商量出一个办法来，向一周后召开的下次会议汇报。
 
----
-
-> 译注：
->
-> [1] **nigger（黑鬼）**：白人种族主义贬语。本章为黑人农户塔克转述白人加害者的话时所引——南方白人惯于以「侮辱白人女人」为名对黑人施以私刑，并以「私刑处死一个 nigger」自辩，料定北方不会追究。译文依项目种族用语策略保留其贬义冲击力，不软化，以存原文对种族压迫的批判锋芒。参见术语表「nigger / niggers」条。
-
 ## IX / 九
 
 ===Original===
@@ -1762,7 +1720,7 @@ There was no moon. Light was furnished by pine torches fastened in some instance
 ===Chinese===
 同一夜，还有另一场集会正在举行。从中央城往北两英里，有一座天然的剧场，三面环山，形同一座露天圆形剧场。就在这个地方，一场露天集会正在进行。这地方离大路虽远，足以大致免遭爱打探者的闯入，可通往集会处的几条窄路上，仍有哨兵在来回踱步。骨架似的松树构成了这片僻静之地的又一道屏障，在三座山顶上连成一道天然的边饰。
 
-这夜没有月亮。照明全靠松脂火把——有的绑在树上，有的由集会者高举着。约莫三百人围成一圈，中间地上插着一座粗雕的十字架。每个人都罩着一件垂到脚面的白色长袍。每顶兜帽的左胸上都绣着一个十字，配着些别的怪异图样。每个人头上都扣着一顶兜帽，只在眼睛处开了两个洞。这是中央城三K党（Central City Klan）[1]——三K党佐治亚州分部骑士团——的一次集会。那位崇高独眼巨人（Exalted Cyclops）——他的嗓音和帕克警长惊人地相像——正为新成员主持入会秘仪。他手里拿着一张纸，照着念那段誓词，那些「外人」举起右手，跟着他一句一句复诵。也不知是惊惧、是兴奋，还是夜风太凉，这些准「骑士」们的嗓音里都带着一种古怪的颤抖。在他们四周，一排又一排地站着三K党徒，紧跟着仪式的每一步。
+这夜没有月亮。照明全靠松脂火把——有的绑在树上，有的由集会者高举着。约莫三百人围成一圈，中间地上插着一座粗雕的十字架。每个人都罩着一件垂到脚面的白色长袍。每顶兜帽的左胸上都绣着一个十字，配着些别的怪异图样。每个人头上都扣着一顶兜帽，只在眼睛处开了两个洞。这是中央城三K党（Central City Klan，美国白人至上主义秘密恐怖组织的地方支部）——三K党佐治亚州分部骑士团——的一次集会。那位崇高独眼巨人（Exalted Cyclops）——他的嗓音和帕克警长惊人地相像——正为新成员主持入会秘仪。他手里拿着一张纸，照着念那段誓词，那些「外人」举起右手，跟着他一句一句复诵。也不知是惊惧、是兴奋，还是夜风太凉，这些准「骑士」们的嗓音里都带着一种古怪的颤抖。在他们四周，一排又一排地站着三K党徒，紧跟着仪式的每一步。
 
 「……甘愿遵从——三K党骑士团——之一切规章、惯例与要求——无论现存的——抑或日后——所订立的——并将随时随地——对三K党之帝国当局——效以忠敬——予以坚定的支持——……」
 
@@ -1774,7 +1732,7 @@ Stodgy, phlegmatic, stupid citizens by day, these by night went through the disc
 ===Chinese===
 嗡嗡的嗓音念完了那段单调的诵文。明灭的火把发出一种诡异的光，被树影投下的黑暗吞没了大半。燃烧松脂的刺鼻气味和那浓重呛人的烟，被乱窜的风吹进那些蒙面人脸上，于是那些含混的诵词便配上了此起彼伏的咳嗽、喷嚏和咒骂。不久前的一场暴雨把这片低地泡得又湿又软，踩在脚下极不舒服。人群随着脚底受潮发凉，不安地挪动着身子。飞蛾、蚊子和别的飞虫被火光吸引，一团团地扑来，钻进兜帽和袍子底下，更增穿戴者的难受。即便是这并不明亮的火光，也照得出这些化装用料之廉价——袍边的褶皱、污垢一览无遗，把这些不合身的衣物暴露得纤毫毕现。有一回，一把噼啪作响的火把溅出一小块燃烧的松脂，正落在举火把那人的手上。他大叫一声扔下火把，又跳又叫，痛得直蹦，那模样滑稽可笑，直到痛劲儿过去了才消停。那把被匆匆甩出去的火把，点燃了它落进去的灌木丛。仪式因此有了一段意想不到的中断——只见二十来个蒙面人，像老姑娘见了耗子一样惊惶地撩起袍子的下摆，绕着圈跺脚叫喊，活像一群旋转舞动的托钵僧，这才把火踩灭。
 
-白天那些沉闷、麻木、愚钝的市民，到了夜里却来忍受这么一个毫无准备的集会场所的种种不适，忍受那些强加在他们头上的荒唐仪式——这些仪式是一些狡猾的无赖编出来，好从他们身上榨取会费和捐献，作为一种特权，让他们得以显得比平日还要愚蠢。除了这份轻信之外，再加上他们对神秘和冒险天生的爱好，再加上一种只有靠对惩罚的恐惧、靠招魂唤鬼之类的恶毒恐吓才能约束的蛮干本能——这么一想，你便多少能明白，这三百名中央城的「白人、新教徒、纯种（Gentile, Protestant）」[2]市民，为何会出现在这场集会上。
+白天那些沉闷、麻木、愚钝的市民，到了夜里却来忍受这么一个毫无准备的集会场所的种种不适，忍受那些强加在他们头上的荒唐仪式——这些仪式是一些狡猾的无赖编出来，好从他们身上榨取会费和捐献，作为一种特权，让他们得以显得比平日还要愚蠢。除了这份轻信之外，再加上他们对神秘和冒险天生的爱好，再加上一种只有靠对惩罚的恐惧、靠招魂唤鬼之类的恶毒恐吓才能约束的蛮干本能——这么一想，你便多少能明白，这三百名中央城的「白人、新教徒、纯种（Gentile, Protestant，即非犹太裔、基督新教徒）」市民，为何会出现在这场集会上。
 
 ===Original===
 The initiation ended, the Exalted Cyclops ordered the Kligrapp or secretary to read several communications from the Imperial Klan Palace at Atlanta. This he did, struggling manfully through the weird and absurd verbiage that would have made any of the men present howl with laughter had he heard his children using it in their play. Instead it was listened to attentively, seriously, and solemnly.
@@ -1786,11 +1744,11 @@ Then followed a recital of the work to be done by the local Klan. The Kligrapp c
 At this statement a robed figure that, even under the disguise, seemed to resemble him who had been “defamed” by Nancy Ware’s tongue nodded approvingly. The Kligrapp continued after a pause:
 
 ===Chinese===
-入会仪式结束，崇高独眼巨人命纪录官（Kligrapp，即书记）[3]宣读几封来自亚特兰大帝国党宫（Imperial Klan Palace）的通函。纪录官照办，费力地一行行念着那些古怪荒唐的字眼——这些字眼，在场的任何一个人，要是听见自己的孩子在玩耍时说出来，准会笑得直不起腰。可眼下这些话，却被大家一字不漏地、严肃而庄重地听着。
+入会仪式结束，崇高独眼巨人命纪录官（Kligrapp，三K党地方支部书记）宣读几封来自亚特兰大帝国党宫（Imperial Klan Palace）的通函。纪录官照办，费力地一行行念着那些古怪荒唐的字眼——这些字眼，在场的任何一个人，要是听见自己的孩子在玩耍时说出来，准会笑得直不起腰。可眼下这些话，却被大家一字不漏地、严肃而庄重地听着。
 
 接下来是本地三K党待办事务的逐项宣读。纪录官看了看手里的一张纸。
 
-「那只永不阖眼的眼睛，一直在我们城中搜寻那些行事有忤『无形帝国（Invisible Empire）』[4]之人。中央城有一名黑鬼娘们（nigger wench）[5]，名唤南希·韦尔，一直在散布恶毒的言辞，诋毁我们的兄弟乔治·帕克。奉我们神圣结社之名，并为我等捍卫白人至上（white supremacy）[6]之至高职责计，此人正受监视，并将予以处置，以绝其危言。」
+「那只永不阖眼的眼睛，一直在我们城中搜寻那些行事有忤『无形帝国（Invisible Empire，三K党对其组织的自称）』之人。中央城有一名黑鬼娘们（nigger wench，白人种族主义对黑人女子的极端贬称），名唤南希·韦尔，一直在散布恶毒的言辞，诋毁我们的兄弟乔治·帕克。奉我们神圣结社之名，并为我等捍卫白人至上（white supremacy）之至高职责计，此人正受监视，并将予以处置，以绝其危言。」
 
 听到这话，一个蒙面人点了点头，表示赞许——那人即便隔着这身化装，看上去也很像那个被南希·韦尔的舌头「诋毁」了的人。纪录官顿了顿，又往下念：
 
@@ -1802,7 +1760,7 @@ At this statement a robed figure that, even under the disguise, seemed to resemb
 ===Chinese===
 「又，埃德·斯图尔特兄弟和泰勒兄弟传来消息，说我们这一带有个名叫汤姆·特雷西的年轻黑鬼，专在黑鬼们中间串来串去，鼓动他们阻止白人在庄稼账上劫掠他们。特雷西迄今还只是说说而已，没干什么别的，但我们会盯紧他，他要是再多嘴，就制止他。」一顶顶兜帽点着头，表示赞许。
 
-「还有那么一个黑鬼医生，跑进我办公室里——我是说，他跑进了卫生专员莱恩的办公室——竟然厚着脸皮报告一个黑鬼私酒贩子的死，还说是一个白人因为跟那黑鬼的老婆鬼混而把他杀了。这黑鬼的爹是这城里住过的最好的黑鬼之一，这小子也还算没跟其余那些爱闹事的黑鬼搅在一起，但这些读了书学坏的黑鬼，我们全都得盯着。」他像想起什么似的，又补了一句：「……是在北边（Nawth）[7]读的书。」
+「还有那么一个黑鬼医生，跑进我办公室里——我是说，他跑进了卫生专员莱恩的办公室——竟然厚着脸皮报告一个黑鬼私酒贩子的死，还说是一个白人因为跟那黑鬼的老婆鬼混而把他杀了。这黑鬼的爹是这城里住过的最好的黑鬼之一，这小子也还算没跟其余那些爱闹事的黑鬼搅在一起，但这些读了书学坏的黑鬼，我们全都得盯着。」他像想起什么似的，又补了一句：「……是在北边（Nawth，南方白人对 North 的轻蔑方言读法）读的书。」
 
 ===Original===
 And so he droned on. Negroes, two Jews, three men suspected of Catholic leanings—all were condemned by the self-appointed arbiters of morals and manners. One or two men were singled out as violating the code of morals by consorting with Negro women. There was not much to report on this score, as those who were violating this rule in Central City had rushed, on formation of a Klan there, to join the order, that they might gain immunity from attack and yet continue their extralegal activities without check or interference. With the conclusion of the Kligrapp’s report, the meeting dispersed, the members silently entered the woods and there disrobing, and scattering to their various homes. Some went towards “Factoryville,” some towards the country districts, others climbed into automobiles parked near the road and drove towards the residential section of Central City where lived the more affluent merchants and other upper-class whites of the town.
@@ -1822,7 +1780,7 @@ In spite of the secrecy surrounding the meeting, next morning all Central City t
 ===Chinese===
 他们是他们自己想在别人身上制造的那种恐惧的造物，他们的日子便是在不断的战栗中度过的——战栗于他们自己所宣扬的那些邪恶与恐怖。这是一种赤裸裸、卑怯的恐惧之上建立起来的体制——恐惧那个被他们称作低人一等的人，一旦有了机会，便会证明自己并非低人一等。正是这种蒙昧的观念，支配着南方各处像组成中央城三K党的那类人——主宰着他们的每一个行动、每一个念头——它把白人拽在原地动弹不得，而黑人——尽管吃尽苦头——却始终把脸朝着成就的那轮太阳……
 
-尽管集会严守秘密，第二天早上整个中央城却都在谈论昨夜发生的事。在这样一个没什么消遣的小城里，但凡有一星半点可以博人一乐的消息，居民们便如饥似渴地抓住不放。这三百人虽都发过骇人的保密毒誓，可要指望他们连一个神秘兮兮的暗示都不露，未免太把人的弱点看得太高了。头脑简单的人天生偏爱这等隐秘勾当——子夜的秘密，煞费苦心安排的迂回赴会，头目们所设的那些与其说是防人干扰、不如说是要震慑部下的层层关卡，那「不可违背」的誓言，那些握手礼和口令——这一切，又都助长了人想在家人、朋友、邻居眼里显得要紧的那份人之常情。于是这三百人里便有许多人，向自己妻子漏了些口风，透露说了些什么、做了些什么。在后院的栅栏边，在李街上的一家家铺子里，在女人们变着法儿凑到一起嚼舌头的无数个场合，议论的话题只有一个，那就是昨夜的集会。这一个把她那点消息告诉另一个，另一个又添上自己那点；每一个人又转告了第三个、第四个。每传一遍，这桩闲话的雪球便滚大一分，每一次复述都添上一些出于事实或出于想象的「点睛之笔」，好叫故事更富戏剧性。到了晌午，层层叠叠累积起来的版本，已夸张到近乎一出英雄壮举了。
+尽管集会严守秘密，第二天早上整个中央城却都在谈论昨夜发生的事。在这样一个没什么消遣的小城里，但凡有一星半点可以博人一乐的消息，居民们便如饥似渴地抓住不放。这三百人虽都发过骇人的保密毒誓，可要指望他们连一个神秘兮兮的暗示都不露，未免把人性看得太高了。头脑简单的人天生偏爱这等隐秘勾当——子夜的秘密，煞费苦心安排的迂回赴会，头目们所设的那些与其说是防人干扰、不如说是要震慑部下的层层关卡，那「不可违背」的誓言，那些握手礼和口令——这一切，又都助长了人想在家人、朋友、邻居眼里显得要紧的那份人之常情。于是这三百人里便有许多人，向自己妻子漏了些口风，透露说了些什么、做了些什么。在后院的栅栏边，在李街上的一家家铺子里，在女人们变着法儿凑到一起嚼舌头的无数个场合，议论的话题只有一个，那就是昨夜的集会。这一个把她那点消息告诉另一个，另一个又添上自己那点；每一个人又转告了第三个、第四个。每传一遍，这桩闲话的雪球便滚大一分，每一次复述都添上一些出于事实或出于想象的「点睛之笔」，好叫故事更富戏剧性。到了晌午，层层叠叠累积起来的版本，已夸张到近乎一出英雄壮举了。
 
 ===Original===
 At the noonday meal, known as dinner, the men found themselves viewed in a new and admiring light by their spouses and offspring. They basked in the temporary glamour and sought to add to the fame of their midnight prowling by elaborate hints of deeds of dark and magnificent proportions.
@@ -1890,7 +1848,7 @@ The irony in his voice was but thinly veiled. He continued:
 ===Chinese===
 「哦，那倒也不至于，」肯尼思打断他。「我只是说，我想总有些正派的白人……」
 
-「你那些『好白人』，一只手都数得过来，」鲍勃没好气地答道。「要是这些穷白人垃圾铁了心要闹翻天，他们顶个什么用。呸，他们要是闹起来，就是把史蒂文森法官、罗伊·尤因或别的什么人判了私刑也办得到，只要谁想拦他们。你瞧瞧他们在亚特兰大对斯莱顿州长（Governor Slaton）[8]干的好事——就因为他给那个犹太人利奥·弗兰克（Leo Frank）[9]减了刑！」他得意洋洋地补上一句。「甚至有一伙暴民跑到他家，要把*他——堂堂州长*——都处私刑！」
+「你那些『好白人』，一只手都数得过来，」鲍勃没好气地答道。「要是这些穷白人垃圾铁了心要闹翻天，他们顶个什么用。呸，他们要是闹起来，就是把史蒂文森法官、罗伊·尤因或别的什么人判了私刑也办得到，只要谁想拦他们。你瞧瞧他们在亚特兰大对斯莱顿州长（Governor Slaton，1915年将利奥·弗兰克由死刑减为终身监禁的佐治亚州州长）干的好事——就因为他给那个犹太人利奥·弗兰克（Leo Frank，1913年被诬告谋杀白人女工、1915年减刑后遭暴民劫狱私刑绞死的犹太裔工厂主管）减了刑！」他得意洋洋地补上一句。「甚至有一伙暴民跑到他家，要把*他——堂堂州长*——都处私刑！」
 
 「可那是个非同寻常的案子，」肯尼思答道。
 
@@ -1918,28 +1876,6 @@ Long into the night Kenneth sat alone in his office, wondering how it was all go
 
 直到深夜，肯尼思仍独自坐在诊所里，琢磨着这一切究竟会怎样收场。
 
----
-
-> 译注：
->
-> [1] **Central City Klan / Knights of the Ku Klux Klan（中央城三K党 / 三K党佐治亚州分部骑士团）**：三K党（Ku Klux Klan）是美国白人至上主义的秘密恐怖组织，1860 年代由南方邦联旧人创立，20 世纪 20 年代（本书成书之际）借「百分之百美国主义」之名再度猖獗，以暴力恐吓、私刑、纵火等手段迫害黑人及其他少数族裔。本书作者怀特是 NAACP 领袖、黑人平权活动家，本章以讽刺笔触揭露其集会之荒唐与本质之恐怖。下文「崇高独眼巨人（Exalted Cyclops）」「纪录官（Kligrapp）」「帝国党宫（Imperial Klan Palace）」等均为三K党内部职衔与机构，译文照录原称以存其历史语境。
->
-> [2] **Gentile, Protestant（非犹太裔、新教徒）**：三K党入会资格限定为「白人、信基督新教、非犹太裔（white, Gentile, Protestant）」，即所谓「百分之百美国人」，明确排斥黑人、犹太人、天主教徒及外来移民。译文保留原文以见其排他本质。
->
-> [3] **Kligrapp（纪录官）**：三K党地方支部（Klavern）之书记，源自该组织自造的术语体系，与「崇高独眼巨人（Exalted Cyclops，即支部首领）」「大巨人（Great Titan，即州级首领）」「帝国巫师（Imperial Wizard，即全国首领）」等同属其刻意营造神秘感的内部称谓。
->
-> [4] **Invisible Empire（无形帝国）**：三K党自称其组织为「无形帝国」，奉「帝国巫师」为首领，对应其种种帝国式虚衔。下文「永不阖眼的眼睛（the eye that never sleeps）」亦为其内部用语。
->
-> [5] **nigger wench（黑鬼娘们）**：白人种族主义对黑人女子的极度贬称，nigger（黑鬼）之外再加以 wench（旧时指低贱女仆、淫妇）双重贬抑。本章此处出自纪录官宣读三K党文书之口，作者怀特意在揭露其语言与意图之恶毒，译文保留其贬义冲击力，不软化。
->
-> [6] **white supremacy（白人至上）**：三K党的核心信条，主张白种人对其他种族的绝对统治与优越地位，本书时代为南方各州种族隔离与暴行的意识形态根基。
->
-> [7] **Nawth（「北边」）**：南方白人对「North（北方）」的方言读法，纪录官以此补缀「在北边读的书」一语，带轻蔑口吻，指肯尼思等人在北方受教育。译文以「北边」对应并附原文。
->
-> [8] **Governor Slaton（斯莱顿州长）**：约翰·M. 斯莱顿（John M. Slaton），时任佐治亚州州长。1915 年他将被判死刑的犹太工厂主利奥·弗兰克减刑为终身监禁，引发一场暴民骚动——暴民闯入州立监狱将弗兰克劫出私刑绞死，并扬言要惩办斯莱顿本人。本书以这段历史为「白人暴民不可制」之显例。
->
-> [9] **Leo Frank（利奥·弗兰克）**：纽约出生的犹太裔工厂主管，1913 年在亚特兰大被诬告谋杀一名白人女工，在排犹与种族狂热的氛围下被判死刑；1915 年斯莱顿州长复审证据后予以减刑，旋即遭暴民劫狱私刑绞死，为二十世纪美国最著名的犹太人遭私刑冤案之一，亦直接催生了反犹组织「三K党」的死灰复燃与「反诽谤联盟（ADL）」的成立。
-
 ## X / 十
 
 ===Original===
@@ -1952,9 +1888,9 @@ But now this was different. Jane had no such absurd notions as those girls up No
 ===Chinese===
 第二天，肯尼思收到简·菲利普斯的一封信。信里她说她将于周一早晨抵达中央城。
 
-肯尼思脸上浮起一抹满意的笑，心底里满是欢喜和踏实。自去年十二月他们一起度过那美妙的十天以来，简在他心思里所占的位置便越来越大。肯尼思这一生，除了母亲之外，几乎没有受过什么女性的影响。这倒不是因为他厌恶这种影响，只是他一直太忙，根本没工夫去谈情说爱的极乐世界里徜徉。在纽约时有过一个姑娘。他是在哈莱姆的一次舞会上认识她的。每逢星期天，以及晚上从医院下班的时候，他们便一起逛中央公园和布朗克斯公园。偶尔也去看看戏。一天夜里，他们在半明半暗的座位上看台上那一幕温柔的爱情戏，两人的手无意间碰到了一起。她没有把手抽回去。他坐在那里，被那一点接触激得心头怦怦直跳，仿佛自己化作了台上那个假想的男主角，正在台上热烈地求爱。自然，那女主角不是别人，正是坐在他身边的那个姑娘。过后，他们坐第五大道的公共汽车顶层回家，整座城市似乎都洋溢着浪漫。他当时以为自己深爱着那个姑娘。可那段柔情的小插曲，在他告诉对方自己打算回佐治亚之后，很快便收场了。「肯尼思！」她叫道，「你怎么能想再回南方去住呢？你连想想都觉得荒唐！我绝想不到要去他们那种动不动就要把你私刑（lynching）弄死的地方住！那种生活太野蛮、太可怕了，想上一分钟都受不了！」肯尼思想让她明白，事情并不像别人说的那么糟，凡是守本分的有色人（coloured）都不会惹上麻烦。可她固执得很。肯尼思一气之下离开了她家，再也没有回去过。女人家的念头多可笑啊，他心里想。她们那样谈论南方，纯粹是因为无知。就好像他连自己的事都打理不好、躲不开麻烦似的！哼！甩掉这个傻丫头倒好，他庆幸自己在陷得太深之前看清了她。
+肯尼思脸上浮起一抹满意的笑，心底里满是欢喜和踏实。自去年十二月他们一起度过那美妙的十天以来，简在他心思里所占的位置便越来越大。肯尼思这一生，除了母亲之外，几乎没有受过什么女性的影响。这倒不是因为他厌恶这种影响，只是他一直太忙，根本没工夫去谈情说爱的极乐世界里徜徉。在纽约时有过一个姑娘。他是在哈莱姆的一次舞会上认识她的。每逢星期天，以及晚上从医院下班的时候，他们便一起逛中央公园和布朗克斯公园。偶尔也去看看戏。一天夜里，他们在半明半暗的座位上看台上那一幕温柔的爱情戏，两人的手无意间碰到了一起。她没有把手抽回去。他坐在那里，被那一点接触激得心头怦怦直跳，仿佛自己化作了台上那个假想的男主角，正在台上热烈地求爱。自然，那女主角不是别人，正是坐在他身边的那个姑娘。过后，他们坐第五大道的公共汽车顶层回家，整座城市似乎都洋溢着浪漫。他当时以为自己深爱着那个姑娘。可那段柔情的小插曲，在他告诉对方自己打算回佐治亚之后，很快便收场了。「肯尼思！」她叫道，「你怎么能想再回南方去住呢？你连想想都觉得荒唐！我绝不可能去那种动不动就对你施以私刑（lynching）的地方住！那种生活太野蛮、太可怕了，想上一分钟都受不了！」肯尼思想让她明白，事情并不像别人说的那么糟，凡是守本分的有色人（coloured）都不会惹上麻烦。可她固执得很。肯尼思一气之下离开了她家，再也没有回去过。女人家的念头多可笑啊，他心里想。她们那样谈论南方，纯粹是因为无知。就好像他连自己的事都打理不好、躲不开麻烦似的！哼！甩掉这个傻丫头倒好，他庆幸自己在陷得太深之前看清了她。
 
-可这一回不同了。简不像北方那些姑娘有这种荒唐念头。她不是那种离了纽约第七大道、芝加哥州街、华盛顿U街就活不下去的姑娘。这又不是她不知道在北方生活是什么滋味。她不是跟母亲一起去过大西洋城、纽约和华盛顿吗？不，简正是那种能在中央城这样的地方做他合适伴侣的姑娘。聪慧，受过良好教育，又有音乐天赋——她会是个理想的妻子。肯尼思发现自己就这样一路想入非非，直到母亲喊他吃晚饭，才把他唤回来。
+可这一回不同了。简不像北方那些姑娘有这种荒唐念头。她不是那种离了纽约第七大道、芝加哥州街、华盛顿U街就活不下去的姑娘。倒不是她不知道在北方生活是什么滋味。她不是跟母亲一起去过大西洋城、纽约和华盛顿吗？不，简正是那种能在中央城这样的地方做他合适伴侣的姑娘。聪慧，受过良好教育，又有音乐天赋——她会是个理想的妻子。肯尼思发现自己就这样一路想入非非，直到母亲喊他吃晚饭，才把他唤回来。
 
 ===Original===
 It was darned silly of him, he thought as he arose to comply, to go along thinking like this. He and Jane had spoken no word of love when she had been at home at Christmas. Nor had their letters been other than those of good friends. But hadn’t she written him almost every week since she left? She must think something of him to have done that. He determined that as soon as he could he would skilfully direct the conversation to the point where he could find out just where he stood. It was time that he was thinking about settling down, anyhow. He would be twenty-nine his next birthday—he was making money—if he acted wisely his future was assured. Yes, he would find out how Jane felt. Both his mother and Mamie liked Jane—and Mr. Phillips had called him “my boy” several times lately and had repeated to him snatches of the letters that Jane had written home. The only doubtful quantity was the attitude of Jane herself.
@@ -1966,7 +1902,7 @@ Jane greeted him cordially enough, her eyes shining with pleasure at seeing him 
 ===Chinese===
 他站起来准备去吃饭，一边想，自己这样一路想下去，真是太傻了。圣诞节她回家那阵子，他和简之间连一句情话都没说过。他们通的信，也不过是好朋友之间那种。可她走后不是几乎每周都给他写信吗？她要不是心里有他，怎会这样做。他拿定主意，一有机会，就要巧妙地把话引到那个节骨眼上，好摸清自己的处境到底如何。不管怎么说，他也该想想成家的事了。下一个生日他就二十九了——他正在赚钱——只要他行事得当，前途是有保障的。对，他要弄清楚简的心意。母亲和玛米都喜欢简——菲利普斯先生最近也好几次叫他「我的孩子」，还把简写给家里的信一段段念给他听。唯一拿不准的，只是简本人的态度。
 
-周一早晨，肯尼思老早就到了火车站，离火车进站还早着呢。他想在门上挂着「**有色人候车室**（For Coloured）」牌子那个肮脏的小候车室里坐坐，可屋里空气实在太闷，他索性在站外的路上来回踱步。火车总算来了。他朝机车那边走去，吉姆·克劳（Jim Crow）车厢就挂在那儿。那车厢半截是行李车，半截是客车。一群肤色不一的黑人有说有笑地涌下来，朝站台上那群黑人里的亲友大声招呼。肯尼思踮起脚，伸长脖子想瞧见简。车厢的窗户脏得根本看不见里面。她终于出现在站台上，娇小、整洁，看上去就像刚从自己房里走出来一样，全然不顾这车厢的肮脏和煤渣的污浊。肯尼思赶上前去帮简拎行李，穿过挤在车门口的一群有色人——他想起一个比方：一朵玫瑰从一床恶臭难看的杂草丛中亭亭升起。
+周一早晨，肯尼思老早就到了火车站，离火车进站还早着呢。他想在门上挂着「**有色人候车室**（For Coloured）」牌子那个肮脏的小候车室里坐坐，可屋里空气实在太闷，他索性在站外的路上来回踱步。火车总算来了。他朝机车那边走去，吉姆·克劳（Jim Crow）车厢就挂在那儿。那车厢半截是行李车，半截是客车。一群形形色色的黑人有说有笑、大声嚷嚷着涌下来，朝站台上那群黑人里的亲友大声招呼。肯尼思踮起脚，伸长脖子想瞧见简。车厢的窗户脏得根本看不见里面。她终于出现在站台上，娇小、整洁，看上去就像刚从自己房里走出来一样，全然不顾这车厢的肮脏和煤渣的污浊。肯尼思赶上前去帮简拎行李，穿过挤在车门口的一群有色人——他想起一个比方：一朵玫瑰从一床恶臭难看的杂草丛中亭亭升起。
 
 简招呼他倒算热络，眼睛里闪着重逢的欢喜。然而肯尼思心里却有一丝说不清的失望。她不在的这些日子里，他由着自己的心思胡乱驰骋。在他看来，如今只消当面问出那句最要紧的话、再定下婚期，便万事齐备了。他跟在她身后走向自己的车，一路上心里反复琢磨，她的招呼到底哪一点让他如此失望。他也说不上来，可她这般热情地招呼鲍勃、或任何一个男人也全是一样，而他丝毫不会嫉妒。也许是坐了那样又脏又吵的车，累着了？今晚我去看她，她就会大不一样了，他想。
 
@@ -2016,7 +1952,7 @@ The time seemed to go by on dragging feet that day. It seemed as though evening 
 Without pausing for a reply, she went on, her words pouring out in a flood that made Kenneth feel as he did as a boy when spanked by his mother. “No, you wouldn’t! You’d operate! And that’s just what the coloured people and the white people of the South have got to do. That is, those who’ve got any sense and backbone. If they don’t, then this thing they call the race problem is going to grow so big it’s going to consume the South and America. It’s almost that big now.”
 
 ===Chinese===
-「等一下，让我把话说完，」她止住他。「就在几年前他们还说，只要黑人有了产业、做了好公民，种族问题就自然解决了。他们还说，只有坏黑人才会遭私刑，麻烦全是他们一个人惹出来的。可你回想一下，光是中央城这里，过去两年间闹出最大乱子的那批有色人，你都数得上谁？你发现了什么？他们挑中下手的，恰恰是那些产业置得比普通白人还多的黑人。穷白佬（Cracker）[1]见黑人比他们还阔气，心里就嫉恨，便拿那个黑人出气，故意让他日子难过。我说得对——还是说错了？」
+「等一下，让我把话说完，」她止住他。「就在几年前他们还说，只要黑人有了产业、做了好公民，种族问题就自然解决了。他们还说，只有坏黑人才会遭私刑，麻烦全是他们一个人惹出来的。可你回想一下，光是中央城这里，过去两年间闹出最大乱子的那批有色人，你都数得上谁？你发现了什么？他们挑中下手的，恰恰是那些产业置得比普通白人还多的黑人。穷白佬（Cracker，美国南方对贫穷白人的贬称）见黑人比他们还阔气，心里就嫉恨，便拿那个黑人出气，故意让他日子难过。我说得对——还是说错了？」
 
 「我想你说的有几分道理——可办法是什么？做也不是，不做也不是！」
 
@@ -2034,9 +1970,9 @@ Kenneth sat quiet. While she had been pouring forth her tirade, he had thought o
 ===Chinese===
 她停下来喘口气。肯尼思刚要开口，她抬手止住了他。
 
-「我还没说完呢！这事我想了很久了，就像每一个脑瓜子还管点用、还肯动动脑子的黑人一样。那一套鼓吹什么「优越种族」的陈词滥调，我都听腻了、听烦了。优越——哼！肯尼思，你和所有别的黑人最需要明白的一件事是：你们所属的这个种族，在第一个白人来到这世上之前，就已经有了几百年的历史。你得明白，他们口中所谓「白人的文明」，有很大一部分是黑人的手创造的，还有黄种人的、棕种人的、红种人的手，除了白人的手所创造的之外。你得明白，今日的黑人对维持这一文明所做的工作，和白人种族一样多，甚至更多。要为自己的种族骄傲，别再唉声叹气、低三下四！你要不这样，永远也别想有出息！好了，自从去年圣诞节我们谈过之后，我就一直想把这番话痛痛快快地说出来。如今说出来，我也说完了！」
+「我还没说完呢！这事我想了很久了，就像每一个脑瓜子还管点用、还肯动动脑子的黑人一样。那一套鼓吹什么『优越种族』的陈词滥调，我都听腻了、听烦了。优越——哼！肯尼思，你和所有别的黑人最需要明白的一件事是：你们所属的这个种族，在第一个白人来到这世上之前，就已经有了几百年的历史。你得明白，他们口中所谓『白人的文明』，有很大一部分是黑人的手创造的，还有黄种人的、棕种人的、红种人的手，除了白人的手所创造的之外。你得明白，今日的黑人对维持这一文明所做的工作，和白人种族一样多，甚至更多。要为自己的种族骄傲，别再唉声叹气、低三下四！你要不这样，永远也别想有出息！好了，自从去年圣诞节我们谈过之后，我就一直想把这番话痛痛快快地说出来。如今说出来，我也说完了！」
 
-肯尼思默默坐着。她那一番话倾泻而出的时候，他脑子里其实想到好几个可以反驳的逻辑论点。可她根本不给他开口的机会。如今这些论点显得苍白无力。他心里恼火——女人家懂得什么生活中的实际问题与艰难？而他越想越气的是，简显然觉得他一直在逃避对自己、对本族人的责任——觉得他是个懦夫。然而她说的话，大体上是对的。他尽力掩藏住她那番话给自己带来的难堪，把塔克、特雷西、斯旺以及其他佃农（sharecropper）所遭遇的麻烦讲给她听，又把威尔逊牧师家里那次会议的详情细细说了一遍。
+肯尼思默默坐着。她那一番话倾泻而出的时候，他脑子里其实想到好几个可以反驳的逻辑论点。可她根本不给他开口的机会。如今这些论点显得苍白无力。他心里恼火——女人家懂得什么生活中的实际问题与艰难？而这份怒火，并不因意识到简显然觉得他一直在逃避对自己、对本族人的责任——觉得他是个懦夫——而有所消减。然而她说的话，大体上是对的。他尽力掩藏住她那番话给自己带来的难堪，把塔克、特雷西、斯旺以及其他佃农（sharecropper）所遭遇的麻烦讲给她听，又把威尔逊牧师家里那次会议的详情细细说了一遍。
 
 ===Original===
 She sensed the wound to his pride that she had inflicted. She did not regret doing what she had done—on the long ride home she had determined that she would tell him those very things as soon as she could find opportunity—but, with a woman’s natural tenderness, she regretted the necessity of hurting him. She put her hand over his for an instant, touched at his dejected manner.
@@ -2140,12 +2076,6 @@ It was not until Kenneth had gone to bed that he realized that though he had bee
 
 直到肯尼思上了床，他才意识到：尽管他和简待了整整一个晚上，他却连一分钟能向她倾诉爱情的机会都没有。他这样想着，便睡着了。
 
----
-
-> 译注：
->
-> [1] **Cracker（穷白佬）**：美国南方对贫穷白人的贬称，源出他们放牧时甩鞭子驱赶牛群的声响（crack），后泛指南方教育程度不高、生活拮据的白人阶层。此处出自简之口，带阶级与种族的双重意味——她指出正是这些穷白人最嫉恨黑人比他们过得好。译文保留其贬义，以「穷白佬」对应，附原文以存其历史语境。
-
 ## XI / 十一
 
 ===Original===
@@ -2188,7 +2118,7 @@ So absorbed had they been in discussion of their plans that the time had flown b
 
 他们谈计划谈得太投入，时光竟像插上了翅膀一般飞逝。十点钟是楼上房里的菲利普斯先生宣布的——他把鞋子一只接一只地丢在地板上，便是报时。肯尼思无需第二个信号，起身便要走。简陪他走到门口。
 
-「肯尼思，你跟昨天简直判若两人。我真高兴。……」
+「肯尼思，你跟昨天简直判若两人。我真高兴……」
 
 ===Original===
 The next morning he called on Judge Stevenson. The Judge’s office was above the Bon Ton Store in a two-story brick building on Lee Street. Kenneth climbed the flight of dingy, dusty stairs which bore alternately on the vertical portions tin signs inscribed:
@@ -2216,7 +2146,7 @@ The judge’s office was at the head of the stairs and in it Kenneth found the o
 The judge’s life had been a curious combination of contradictions. He had fought valiantly in the Confederate army as a major, serving under “Stonewall” Jackson, whose memory he worshipped second only to that of his wife, who had died some ten years before. He bore a long scar, reminder of the wound that had laid him low during the battle of Atlanta. His mode of brushing his hair back was adopted to cover the mark, but when he talked, as he loved to do, of his martial experiences, he would always, at the same time in the narrative, brush, with one sweep of his hand, the hair down over his forehead and reveal the jagged scar of which he was inordinately proud.
 
 ===Chinese===
-法官的一生，是一个由矛盾凑成的奇特组合。他当年在邦联军（Confederate army）里官至少校，奋勇作战，曾在「石墙」杰克逊（“Stonewall” Jackson）麾下效力——他对这位将军的追念，仅次于对亡妻的追念，妻子大约已去世十年。他身上留着一道长长的伤疤，那是亚特兰大战役中把他放倒的那处创伤留下的。他把头发往后梳的这种做法，原本就是为遮住这道疤，可每当他像他所爱做的那样，谈起自己的戎马生涯时，总会在讲到同一处时，用手一拂，把头发披到前额上，露出那道参差的伤疤——他对此自负得了不得。
+法官的一生，是一个由矛盾凑成的奇特组合。他当年在邦联军（Confederate army）里官至少校，奋勇作战，曾在「石墙」杰克逊（Stonewall Jackson）麾下效力——他对这位将军的追念，仅次于对亡妻的追念，妻子大约已去世十年。他身上留着一道长长的伤疤，那是亚特兰大战役中把他放倒的那处创伤留下的。他把头发往后梳的这种做法，原本就是为遮住这道疤，可每当他像他所爱做的那样，谈起自己的戎马生涯时，总会在讲到同一处时，用手一拂，把头发披到前额上，露出那道参差的伤疤——他对此自负得了不得。
 
 ===Original===
 With the end of the Civil War, he had reconciled himself to the result though it had meant the loss of most of his wealth. He harboured little bitterness towards the North, unlike most of his comrades in arms who never were willing to forgo any opportunity to vent their venomous hatred of their conquerors. Judge Stevenson had counselled against such a spirit. So vigorously had he done it, he had alienated most of those who had been his closest friends. Following a speech he had delivered at one of the reunions of Confederate veterans in which he urged his comrades at least to meet halfway the overtures of friendliness from the North, he had been denounced from the floor of the convention as a “Yankee-lover,” and threatened with violence. Judge Stevenson with flashing eye and belligerent manner had jumped to his feet, offered to fight any man, or any ten men, who thought him guilty of treachery to the cause of the Confederacy, and when none accepted the challenge, denounced them as cowards and quit the convention.
@@ -2312,7 +2242,7 @@ He ran his hand through his hair—a favourite trick of his when excited, and pa
 The judge spat disgustedly.
 
 ===Chinese===
-「我想你说得对，肯。这帮蠢货不知道自己是在玩炸药。」他的声音带上了几分抱怨。「我们这儿一直处得还不错，除了有些从棉纺厂出来、或者从松节油营地（turpentine camps）出来的穷白人（po’ whites），或者一些不正经的尼格拉（nigra）[1]灌了一肚子劣酒或私酿（moonshine）闹事之外。」他既不说「黑人（Negro）」，也不说那不堪入耳的「黑鬼（nigger）」，而是取了个介于两者之间的说法——「尼格拉（nigra）」。「现在这帮蠢货偏偏又要挑事，老天才知道这事会闹到什么地步收场。」
+「我想你说得对，肯。这帮蠢货不知道自己是在玩炸药。」他的声音带上了几分抱怨。「我们这儿一直处得还不错，除了有些从棉纺厂出来、或者从松节油营地（turpentine camps）出来的穷白人（po’ whites），或者一些不正经的尼格拉（nigra，南方白人对黑人的轻蔑读法，介于 Negro 与 nigger 之间）灌了一肚子劣酒或私酿（moonshine）闹事之外。」他既不说「黑人（Negro）」，也不说那不堪入耳的「黑鬼（nigger）」，而是取了个介于两者之间的说法——「尼格拉（nigra）」。「现在这帮蠢货偏偏又要挑事，老天才知道这事会闹到什么地步收场。」
 
 他把手插进头发里——这是他一激动就爱做的小动作——在屋里踱来踱去。
 
@@ -2490,12 +2420,6 @@ It was almost a prayer.
 
 这几乎是一句祷告。
 
----
-
-> 译注：
->
-> [1] **nigra（尼格拉）**：美国南方白人对黑人的轻蔑读法，介于标准称谓「Negro（黑人）」与种族主义极端贬语「nigger（黑鬼）」之间。原文在此处特地点明——「他既不说 Negro，也不说那不堪入耳的 nigger，而是取了个介于两者之间的 nigra」。这一语音上的细微差别，是南方白人中那种「自以为不算太失礼、实则仍含轻蔑」的典型态度的写照。译文依项目策略以「尼格拉」音译保留其介于两者之间的语气，不软化其贬义，以存其历史与批判语境。法官作为本章中相对开明的白人角色，其使用此词，正折射出即便是较开通的南方白人，也无法摆脱那一套根深蒂固的种族轻蔑——这亦是怀特批判笔锋所指之一。
-
 ## XII / 十二
 
 ===Original===
@@ -2576,13 +2500,13 @@ Kenneth laughed and, with a few bantering words, mollified the irascible old wom
 ===Chinese===
 肯尼思走后，简独自坐了许久，为她正面对的那个难题苦苦挣扎。她该怎么办？还是个小姑娘时，她曾以一种单纯的孩子气的爱恋爱过肯尼思，可那时的他，隔着八岁年纪的那道鸿沟，根本没把她放在心上。如今她对自己对他的那份感情究竟为何，全无把握。她喜欢他，这倒是真的，可要说比这更深的什么，她就拿不准了。她一向听人说、也一向信以为真：爱情来时，是一道灼人的、毁灭性的、令人目眩的狂热，要把眼前一切都席卷而尽。这种种狂热她一丝也没有体会到，那种彻底的缴械投降——她原以为是那叫作爱情的东西里应有的一部分——她也未曾经验过分毫。简这处境，倒很像是那个坐在慕道席上的罪人：人家告诉他，等他成了基督徒，天使和种种天上的异象便会奇迹般显现在他眼前，可他什么也看不见，便觉得自己是让人给骗了。
 
-简从肯尼思眼里看出来，他不久就要对她作一番爱情的表白。她要怎么说呢？她不知道。……
+简从肯尼思眼里看出来，他不久就要对她作一番爱情的表白。她要怎么说呢？她不知道……
 
 坐在那温暖的阳光里和简说话，实在太惬意了，肯尼思把时间都忘了。一进诊所，他见已有半打病人在那里等候，等得颇有些不耐烦。他走进里间诊室时，听见好拌嘴成性的阿莫斯老太太嘟囔道：
 
-「我就是这么说来着。一个黑鬼（nigger）[1]才刚要在世上发迹，就觉得自己比我们这些穷人强了。觉着可以随便打发我们了。」
+「我就是这么说来着。一个黑鬼（nigger）才刚要在世上发迹，就觉得自己比我们这些穷人强了。觉着可以随便打发我们了。」
 
-肯尼思笑起来，几句打趣的话，便把这位火暴脾气的老太太哄住了。有色人的医生，既要当医生，又得当外交家——他绝不能让哪怕最卑微的病人得到一种印象，觉得他自视比他们高。构成美国这个杂色人群的诸多种族中，没有哪一个比黑人更爱自我批判的了——它对那些从众人里冒尖的人，那种往往有失公允、吹毛求疵的批评，倒正是一剂上好的解药，专治过分的骄傲与自负。……
+肯尼思笑起来，几句打趣的话，便把这位火暴脾气的老太太哄住了。有色人的医生，既要当医生，又得当外交家——他绝不能让哪怕最卑微的病人得到一种印象，觉得他自视比他们高。构成美国这个杂色人群的诸多种族中，没有哪一个比黑人更爱自我批判的了——它对那些从众人里冒尖的人，那种往往有失公允、吹毛求疵的批评，倒正是一剂上好的解药，专治过分的骄傲与自负……
 
 ===Original===
 The next evening the seven men met again at Mr. Wilson’s. Kenneth stopped by for Mr. Phillips, but he did not see Jane. The Reverend Stewart, Tucker, Tracy, Swann, and Mr. Wilson sat awaiting them. Tom Tracy was exhibiting, somewhat proudly it seemed, a note he had found tacked to his door that morning. It was crudely lettered in red ink on a cheap-quality paper. It read:
@@ -2628,7 +2552,7 @@ At first the plan was considered a bit too ambitious, but as Kenneth warmed up t
 
 起初大家觉得这计划未免有点好高骛远，可肯尼思越是讲得投入，尽可能把话说得浅显而有力量，那些反对意见便一条一条地被化解了。不过，有一处非改不可。这意见是海勒姆·塔克提出来的。
 
-「你就不打算弄点暗号、口令，还有什么握手礼，像那个什么奇异兄弟会啦、共济会啦、毕达哥拉斯骑士团[2]啦他们那一套？」他问。
+「你就不打算弄点暗号、口令，还有什么握手礼，像那个什么奇异兄弟会啦、共济会啦、皮西亚斯骑士团（Knights of Pythias，美国著名的兄弟会组织）啦他们那一套？」他问。
 
 「我没觉得有这个必要，」肯尼思答道。
 
@@ -2642,17 +2566,7 @@ This question was disposed of, after more discussion, by the adoption of Hiram T
 ===Chinese===
 肯尼思原本指望这个团体能在一个体面而讲理智的基础上运转，可他意识到，到底还是海勒姆·塔克说得对。那些佃农大多蒙昧无知——至少是不识字。光是排场、铺张、花花绿绿的制服和响亮的名头，在他们生活里就占了很大的分量，而这说到底，与其说是哪一族的特性，不如说是人的天性。那三K党在名号、仪式和衣着上的荒唐，岂不是黑人连想都想不到的吗？
 
-这一问题，经过进一步讨论，因采纳海勒姆·塔克的建议而告解决。肯尼思被委派去把组织的各项细节拟订出来，会议便散了。全国黑人农户合作保护同盟（The National Negro Farmers’ Cooperative and Protective League）[3]就此诞生了。
-
----
-
-> 译注：
->
-> [1] **nigger（黑鬼）**：本章此处出自黑人老妇人阿莫斯太太之口（黑人口语 dat/nigger/hisself/po’ 等），系黑人在底层群体内部沿用白人种族主义贬语以讥刺同族中「发迹」者——作者怀特意在刻画种族压迫语境下底层内部的自我贬抑与攀比心理。译文保留「黑鬼（nigger）」之贬义冲击力不软化（与第1章以来全书处理一致），并据其口吻译乡土中文。下文三K党恐吓信中的「Nigger」为白人种族主义恐吓用语，照例保留冲击力。
->
-> [2] **Odd Fellows / Masons / Knights of Pythias（奇异兄弟会 / 共济会 / 毕达哥拉斯骑士团）**：美国三大兄弟会组织，均以暗号、口令、握手礼（grip）及 elaborate 仪式著称。「Odd Fellows」（独立奇异兄弟会，Independent Order of Odd Fellows）、「Masons」（共济会，Freemasons）、「Knights of Pythias」（毕达哥拉斯骑士团，以古希腊哲学家毕达哥拉斯之谊为名）在十九世纪末至二十世纪初的美国社会生活中影响甚广，黑人间亦有相应的平行组织（如黑人的「黑白骑士团」Prince Hall Freemasonry）。海勒姆·塔克据此建议农户合作社也采用类似仪式化包装，以吸引不识字的农户。
->
-> [3] **The National Negro Farmers’ Cooperative and Protective League（全国黑人农户合作保护同盟）**：本章农户合作社正式定名，旨在联合黑人农户集中采购物资（糖、面粉、鞋、衣物、肥料、种子、农具）、并以积累的辩护基金在法庭上为受东家欺瞒的佃农打试验性官司。首部分部设于阿什兰（呼应第1章阿什兰佃农与东家之争、第8章分成制弊端陈述），计划逐步铺开至全县。原文末段作「National Negro Farmer’s」（单数所有格），与前文「Farmers’」（复数所有格）不一致，显系排版之误，译文统一作「农户合作保护同盟」。
+这一问题，经过进一步讨论，因采纳海勒姆·塔克的建议而告解决。肯尼思被委派去把组织的各项细节拟订出来，会议便散了。全国黑人农户合作保护同盟（The National Negro Farmers’ Cooperative and Protective League）就此诞生了。
 
 ## XIII / 十三
 
@@ -2690,7 +2604,7 @@ He sat down. A salvo of applause greeted him. A Daniel had arisen to lead them! 
 ===Chinese===
 「你们这些做丈夫的、做儿子的、做兄弟的——三年前，人家叫你们去为自由、为正义、为民主打仗！如今你们得到这些了吗？」回答他的是一声炸雷般的「没有！」「那你们打算怎么办？」他追问。「单枪匹马，你们什么也办不成！组织起来，你们就能为自由奋力一击——不光是为你们自己，更是为千千万万尚未出生的有色人孩子！有史以来，没有一个种族的自由和权利是别人用银盘子端到它面前的——这样的权利，只有当人愿意去挣扎、去牺牲、去流汗、必要时去送命，才能到手！今晚我就在这儿号召你们，加入这一运动——它迟早要从我们手脚上砸断那捆绑着我们的镣铐，好让我们作为一个种族一同前行，走向我们渴慕已久、也被剥夺了已久的那更大的自由！只有奴隶和懦夫才哼哼唧唧、伸手乞讨！真正的男人和女人，他们立得稳、站得直，一路向前、向上，挣扎奋斗，直到达到目标！」他有意顿了一顿，全场鸦雀无声。他把全场扫视了足有一分钟，然后以清亮的嗓音发问：「你们要做什么——奴隶，还是人？」
 
-他坐下了。一阵雷鸣般的掌声向他涌来。一位但以理[1]在他们中间兴起，要引领他们了！在听众的眼里、心里，肯尼思有了新的分量，也添了新的亲厚。他听见了他们马其顿人的呼声[2]，并作出了回应。
+他坐下了。一阵雷鸣般的掌声向他涌来。一位但以理（《圣经》中以智慧引领族人的先知）在他们中间兴起，要引领他们了！在听众的眼里、心里，肯尼思有了新的分量，也添了新的亲厚。他听见了他们马其顿人的呼声（典出《使徒行传》，喻迫切求助之声），并作出了回应。
 
 ===Original===
 As he mopped his brow, Kenneth felt that he had made a good beginning, although he was a bit ashamed of having made so direct an appeal at the end to emotion instead of to reason. At the same time he knew that it had been necessary. “’Rousements” were absolutely essential to awaken the response needed to get the cooperative societies under way. Without them his humble audience might not have been aroused to the point of action that was so necessary.
@@ -2710,7 +2624,7 @@ It was a perfect night—one created for making love. A soft light filtered thro
 ===Chinese===
 会后，菲利普斯先生应了威尔逊先生的邀请，搭他的车回去。肯尼思并不反对——这倒让他能和简单独待在一起。他们一边朝汽车走，一边说着方才的会。简轻轻捏了捏肯尼思的手。「哦，肯尼思，你太棒了！」她说。
 
-这是个完美的夜晚——一个天生为谈情说爱而造的夜晚。柔和的光透过树叶筛下来，在地上投下花边般的阴影。空气柔软而慵懒，只有南方春天的夜晚才能这样，柔软而爱抚，像婴儿的小手摸在脸上一样。近处飘来金银花、月橘、木兰和玫瑰混合在一起的香气。整个世界仿佛都已安睡。除了反舌鸟[3]婉转啼鸣——那声音之美，一如丝绒般嗓音饱满的小提琴的低泣——以及渐行渐远、正离开这座如今已空荡荡的教堂的人群的说话声，再没有什么惊扰这一片空气。要抵御这样一个完美夜晚的魔力，需要比肯尼思硬气得多的男人。他并非多愁善感到肉麻的那种人——相反，他讨厌那种痴情种子的男人，眼睛骨碌碌转，见着哪位姑娘都凑到人家耳边，低声说些空洞、愚蠢的奉承话。可在另一方面，他对女人简直惊人地无知。小时候，他极怕招惹邻里的小女孩，宁可把时间都花在打棒球、弹玻璃珠上。这份羞怯一辈子也没完全离开过他。从少年时起，他这一生只有过一种强烈的激情——这股激情占据了他每一念的心思，他一切的抱负都围绕着它——那就是成为一名伟大外科医生的渴望与决心。他唯一一次认真走进谈情说爱这一领域，是和纽约那个姑娘的一段情，可那段情并没在他身上扎下足够深的根，没能留下多深的印记。它来去都那么快，以至于他从中所得的，对于「亲昵（petting）」这门美国大运动而言，几乎谈不上什么经验。因此，他很容易就一头栽进对简的热恋里——因为事实上，除妹妹之外，简是他生命中第一个不只是萍水相逢走进来的姑娘。
+这是个完美的夜晚——一个天生为谈情说爱而造的夜晚。柔和的光透过树叶筛下来，在地上投下花边般的阴影。空气柔软而慵懒，只有南方春天的夜晚才能这样，柔软而爱抚，像婴儿的小手摸在脸上一样。近处飘来金银花、栀子花、木兰和玫瑰混合在一起的香气。整个世界仿佛都已安睡。除了反舌鸟（mockingbird）婉转啼鸣——那声音之美，一如丝绒般嗓音饱满的小提琴的低泣——以及渐行渐远、正离开这座如今已空荡荡的教堂的人群的说话声，再没有什么惊扰这一片空气。要抵御这样一个完美夜晚的魔力，需要比肯尼思硬气得多的男人。他并非多愁善感到肉麻的那种人——相反，他讨厌那种痴情种子的男人，眼睛骨碌碌转，见着哪位姑娘都凑到人家耳边，低声说些空洞、愚蠢的奉承话。可在另一方面，他对女人简直惊人地无知。小时候，他极怕招惹邻里的小女孩，宁可把时间都花在打棒球、弹玻璃珠上。这份羞怯一辈子也没完全离开过他。从少年时起，他这一生只有过一种强烈的激情——这股激情占据了他每一念的心思，他一切的抱负都围绕着它——那就是成为一名伟大外科医生的渴望与决心。他唯一一次认真走进谈情说爱这一领域，是和纽约那个姑娘的一段情，可那段情并没在他身上扎下足够深的根，没能留下多深的印记。它来去都那么快，以至于他从中所得的，对于「亲昵（petting）」这门美国大运动而言，几乎谈不上什么经验。因此，他很容易就一头栽进对简的热恋里——因为事实上，除妹妹之外，简是他生命中第一个不只是萍水相逢走进来的姑娘。
 
 ===Original===
 Jane, on the other hand, had, innocently enough, flirted as every pretty girl (and many who are not pretty) will do. She appreciated Kenneth’s fine qualities: he was capable, industrious, and handsome in a way. He annoyed her at times by his almost bovine stupidity in expressing his love. She naturally liked the idea of having the love of a man who is naive, who has not run the whole gamut of emotions in affairs with other girls; yet, also naturally enough, she did expect him to have at least some savoir faire, to be able to win her with some degree of the finesse that every girl wants and expects. She resented his businesslike matter-of-factness in seeking her—as coldly calculating, it seemed to her, as though he were operating on one of his patients. In this she was doing him an injustice. Underneath his surface placidity Kenneth’s love had become a raging flame—he cursed the shell of professional dignity which had crossed over and become a part of himself.
@@ -2720,7 +2634,7 @@ Thus they walked through the soft spring air, she wishing he would do that which
 ===Chinese===
 简呢，在另一方面，则像每一个漂亮姑娘（许多不算漂亮的也一样）那样，多少也算清白无罪地调过情。她欣赏肯尼思的好品质：他能干、勤勉，有几分英俊。他表达爱意时那种近乎牛一般的木讷，有时也叫她恼火。她自然喜欢这样一个念头：得到一个天真男子的爱——这男子没有在别的姑娘身上跑遍情感的整个音域；然而，同样合乎情理地，她也确实指望他至少有那么一点处世的本事，能够带着每个姑娘都想要、都指望着的那一点手腕来赢得她。他追求她时那副公事公办的实在劲儿，叫她心里有气——那样子冷冷地算计着，她觉得，就像他在给哪一个病人开刀一样。在这一点上，她是冤枉了他。在肯尼思那表面平静之下，他对她的爱已烧成了一片熊熊烈火——他咒骂那层职业尊严的外壳，那外壳不知何时已反过来长进了他自己身上，成了他的一部分。
 
-他们就这样在柔软的春夜里走着，她盼着他做那件事，而他因自己的懵懂，反而觉得那是他所能尝试的最不明智的一件事。人生便是如此，由这一桩桩自相相成的处境构成——一句话、一个眼神、一个本来微不足道的手势，便能在顷刻之间扫净堆积如山的疑虑和误解。
+他们就这样在柔软的春夜里走着，她盼着他做那件事，而他因自己的懵懂，反而觉得那是他所能尝试的最不明智的一件事。人生便是如此，由这一桩桩自相矛盾的处境构成——一句话、一个眼神、一个本来微不足道的手势，便能在顷刻之间扫净堆积如山的疑虑和误解。
 
 ===Original===
 Jane stood, one foot on the ground, the other on the step, her hand resting on the opened door of the car. A faintly provocative smile flitted over her face. Kenneth longed to seize this elusive, seductive girl in his arms, press her close to him, and tell her of his love. She wanted him to. Instead he steeled himself against yielding to the impulse that almost overcame him, and helped her with complete decorum into the car.…
@@ -2772,7 +2686,7 @@ After the application of restoratives regularly for an hour, she began to show s
 Another wait. Then, at Kenneth’s questioning, she began to tell what had happened. For weeks he had thought but little of her and the tragedy that had taken place in this same house, other events having crowded it out of his mind.
 
 ===Chinese===
-每小时定时地用强心药，过了一个钟头，她开始显出苏醒的迹象。肯尼思紧张地盯着她。又过五分钟，她的眼皮动了动。她低低地呻吟了一声——几乎像是一声呜咽。忽然，她在谵妄的恐惧里尖叫起来：「别让他们再打我啦！别让他们再打我啦？！」痛得在床上扭动。她挣扎着想爬起来，肯尼思坐在床边，在那位老妇人的帮助下，把南希按住、安抚下来。过后她神志清楚了一些。她睁开了眼。眼里有一道认出肯尼思的光，他知道她已苏醒过来了。
+每隔片刻便定时用强心药，这样过了一个钟头，她开始显出苏醒的迹象。肯尼思紧张地盯着她。又过五分钟，她的眼皮动了动。她低低地呻吟了一声——几乎像是一声呜咽。忽然，她在谵妄的恐惧里尖叫起来：「别让他们再打我啦！别让他们再打我啦！」痛得在床上扭动。她挣扎着想爬起来，肯尼思坐在床边，在那位老妇人的帮助下，把南希按住、安抚下来。过后她神志清楚了一些。她睁开了眼。眼里有一道认出肯尼思的光，他知道她已苏醒过来了。
 
 又是一阵等待。后来，在肯尼思的探问下，她开始讲起出了什么事。这几个礼拜以来，他几乎没怎么想过她，也没怎么想过发生在这同一座屋子里的那场悲剧——别的事早已把它从他的脑子里挤了出去。
 
@@ -2802,21 +2716,9 @@ It was just as Kenneth had suspected. Good God, and these were the self-elected 
 Nancy was resting easily Kenneth, shaken by the fury of his anger, more devastating because he knew that he could do nothing but hurl silent imprecations on the heads of those who had done this deed—impotent because his skin was black and he lived in the South—went home to roll and toss during the few hours of the night which remained before he took the train to Atlanta.
 
 ===Chinese===
-果不其然，正如肯尼思所料。老天爷，这一帮人，就是南方自封的道德捍卫者！就算南希不是什么清白女人——那更大的罪过该算在谁头上——是她，还是乔治·帕克？他如今还能看见他在那银行里——一脸得意，挂着一副虚伪的笑，谈着白人该怎么办才能挡住这些麻烦的「黑鬼（nigger）」[4]，叫他们别再不知天高地厚——谈着要保护「纯洁」的南方女人，免遭「黑皮肤、壮硕的野兽」的侵犯。而那三K党，吹得天花乱坠、四处张扬的骑士精神——竟要二三十个壮汉去围殴、凌辱一个孤身女人，因为她竟「话太多」，谈了她丈夫被残暴、冷血地杀害一事！肯尼思对于组织合作社的那份乐观，开始凉下去——取而代之的，是一种盲目的、无理性的仇恨，是对这些向南希·韦尔下此毒手之人的一腔狂怒。老天爷，他恨不得豁出自己所有的一切，把他们统统抓到一处，一个一个慢慢地弄死——用上他所想得出的所有酷刑！这帮该死的、怯懦的恶鬼！这帮肮脏的、一脸得意的伪君子！
+果不其然，正如肯尼思所料。老天爷，这一帮人，就是南方自封的道德捍卫者！就算南希不是什么清白女人——那更大的罪过该算在谁头上——是她，还是乔治·帕克？他如今还能看见他在那银行里——一脸得意，挂着一副虚伪的笑，谈着白人该怎么办才能挡住这些麻烦的「黑鬼（nigger）」，叫他们别再不知天高地厚——谈着要保护「纯洁」的南方女人，免遭「黑皮肤、壮硕的野兽」的侵犯。而那三K党，吹得天花乱坠、四处张扬的骑士精神——竟要二三十个壮汉去围殴、凌辱一个孤身女人，因为她竟「话太多」，谈了她丈夫被残暴、冷血地杀害一事！肯尼思对于组织合作社的那份乐观，开始凉下去——取而代之的，是一种盲目的、无理性的仇恨，是对这些向南希·韦尔下此毒手之人的一腔狂怒。老天爷，他恨不得豁出自己所有的一切，把他们统统抓到一处，一个一个慢慢地弄死——用上他所想得出的所有酷刑！这帮该死的、怯懦的恶鬼！这帮肮脏的、一脸得意的伪君子！
 
 南希安安稳稳地睡着了。肯尼思却被自己怒火的烈度震撼——而这烈度更叫他崩溃，因为他明白，自己除了在心里默念咒骂这些下毒手的人，什么也做不了——这般无力，是因为他的皮肤是黑的，又住在南方——他回了家，在搭火车去亚特兰大之前那短短几个钟头的夜里，翻来覆去，再也睡不着。
-
----
-
-> 译注：
->
-> [1] **但以理（A Daniel）**：典出《旧约·但以理书》。但以理是犹太被掳至巴比伦的少年，因智慧与解梦之能居异邦高位，被视为领袖与审判者。此处喻肯尼思如一位先知般在他们当中兴起、引领族人。「A Daniel come to judgement」亦为莎剧《威尼斯商人》第四幕中之名句，已成英语喻指「智慧卓越之裁断者/领袖」的典故。
->
-> [2] **马其顿人的呼声（Macedonian cry）**：典出《新约·使徒行传》16:9，保罗夜间见异象，「有一个马其顿人站着求他说：『请你过到马其顿来帮助我们。』」后成英语典故，喻来自远方之迫切求助呼声。此处指肯尼思听见族人的呼救并作出回应。
->
-> [3] **反舌鸟（mockingbird）**：北美常见的模仿鸟，善仿他鸟啼鸣及环境声响，歌声婉转多变。南方春夜常见，其啼鸣在本书中是南方田园夜色的标志意象。
->
-> [4] **nigger（黑鬼）**：此章多处涉及种族贬语与三K党暴行。①银行出纳乔治·帕克口中的「niggers」与「black, burly brutes」，系白人种族主义对黑人的蔑称与污名化刻板印象，作者怀特借此揭露三K党所谓「保护南方女性纯洁」之说的虚伪——乔治·帕克本人即与南希通奸、并枪杀其夫巴德（第6章），却以「黑鬼勃然兴事」「野兽侵犯白人女子」等陈词滥调为自身及白人暴行开脱；②三K党徒以「白人老爷（white gemmen）」自称、对南希施以柏油鞭刑，其「保护白人女性」之意识形态与实际暴行之荒谬反差，作者以冷峻反讽笔调直陈。译文一律保留「黑鬼（nigger）」「有色人（coloured）」之原貌与贬义冲击力不软化，与第1章以来全书处理一致（同杜波依斯项目原则）。又，南希口述遭遇一段用黑人乡村方言（de/do’/dem/mouf/ca’ied/po’ed/he’p/cullud 等），译文以中文乡土口吻传达其惊惧与质朴，不用怪异拼写（与第6章巴德临终口吻、第8章塔克/特雷西陈述、第12章塔克建议之口吻一致）。
 
 ## XIV / 十四
 
@@ -2830,7 +2732,7 @@ But Kenneth had hung up. He telephoned the local telegraph office to send a wire
 ===Chinese===
 肯尼思觉得自己才刚刚坠入一段烦躁的浅睡，就被床边电话铃声叮铃铃地吵醒了。是海勒姆·塔克。
 
-「大夫，我寻思您今儿到底还是不用上亚特兰大去了。我那口子，她叫我跟您说，那手术她改主意不做了。……您说啥？......不，先生，她就是有点儿怕，怕吸了那氯仿（chlo’form）[1]醒不过来。……是，先生，是，先生，我知道都安排好了，可大夫，您没成过家，您一点儿也不懂女人家的事。……赶明儿您就明白了，她们要是说自个儿不做一件事，那就是铁了心不做了，再也不会去做的......喂......喂......喂！」
+「大夫，我寻思您今儿到底还是不用上亚特兰大去了。我那口子，她叫我跟您说，那手术她改主意不做了……您说啥？……不，先生，她就是有点儿怕，怕吸了那氯仿（chlo’form）醒不过来……是，先生，是，先生，我知道都安排好了，可大夫，您没成过家，您一点儿也不懂女人家的事……赶明儿您就明白了，她们要是说自个儿不做一件事，那就是铁了心不做了，再也不会去做的……喂……喂……喂！」
 
 可肯尼思已经把电话挂了。他给本地电报局打电话，让他们给亚特兰大的医院拍份电报，取消他为次日手术所做的全部安排，然后一头栽回床上，睡得像个死人，一直睡到日头老高。是鲍勃把他叫醒的，告诉他候诊室里已经坐了半屋子病人，等了这么久，都等得不耐烦了。他不情愿地爬起来，眼睛里还满是睡意。鲍勃靠在墙上，两手插在口袋里，带着一脸看好戏的笑望着哥哥。肯尼思还没彻底醒透，有一阵子没理会他，可到底还是注意到了鲍勃的笑。
 
@@ -2894,7 +2796,7 @@ Kenneth said nothing, but he gripped Bob’s hand in his and there passed betwee
 ===Chinese===
 「这事就发生在有色人区？」他惊讶地问。肯尼思点头称是。
 
-「我原觉着他们在打什么坏主意，可没想到他们竟敢直接跑到『黑镇』[2]来动手。我纳闷，」他若有所思地说，「那天对明妮·巴克斯特说那些下流话的那个肮脏的小吉姆·阿切尔，是不是三K党里的人。今早我在李街跟他打了个照面，他冲我咧嘴一笑，活像一只刚吞下肥老鼠的猫。」
+「我原觉着他们在打什么坏主意，可没想到他们竟敢直接跑到『黑镇』来动手。我纳闷，」他若有所思地说，「那天对明妮·巴克斯特说那些下流话的那个肮脏的小吉姆·阿切尔，是不是三K党里的人。今早我在李街跟他打了个照面，他冲我咧嘴一笑，活像一只刚吞下肥老鼠的猫。」
 
 「可能是，」肯尼思答道，「南希·韦尔昨夜告诉我，她听出了帕克警长、亨利·莱恩、乔治·帕克，还有本地两三个显赫白人的嗓子。」
 
@@ -2914,7 +2816,7 @@ Kenneth knew there was nothing to be done towards the punishment of the men who 
 ===Chinese===
 肯尼思下楼去照看他的病人，他俩之间再没提起这件事。鲍勃对生活有了一番新的兴致。他那阴郁，他因身为有色人、在本镇与白人打交道时不得不忍受的层出不穷的气恼和侮辱而生的郁结，他对那些既无他的才智、又无他的教养、也无他的家产、却偏偏摆出一副居高临下架子的穷而无知的白人的愤懑——这一切，都消融在他为自己规划的新生活所作的热切准备之中了。他已经看见自己成了本族一位强有力的捍卫者，他怀着少年人全部的冲劲和理想主义的热忱，为这一幅前景欢欣鼓舞。
 
-至于肯尼思，他把时间分作三处：行医、简，以及把 N.N.F.C.P.L.[3]的更多分部办起来。
+至于肯尼思，他把时间分作三处：行医、简，以及把 N.N.F.C.P.L.（全国黑人农户合作保护同盟的缩写）的更多分部办起来。
 
 肯尼思知道，要惩罚那些如此凶残地毒打南希·韦尔的人，是无计可施的。他甚至知道，这事自己说太多都不明智。倘若帕克警长本人就是三K党徒，那么把这场暴行去报告他，实际上等于通知对方自己正在插手三K党的事，这在肯尼思最怕节外生枝的当口——至少在各合作社尚未站稳脚跟、切实运转起来之前——可能招来灾难性的后果。尽管这重束缚和他自己在此事上的无能为力令他焦灼难耐，肯尼思心里清楚，他的干预不过是拿脑袋去撞石墙，既无用又冒失。
 
@@ -2926,7 +2828,7 @@ As for the coloured people, there were several days of excited gossip over what 
 ===Chinese===
 他想到把事情原原本本告诉史蒂文森法官。法官靠得住，对三K党的无法无天，他和肯尼思一样深恶痛绝。法官神情凝重地听到末了，只在这里那里插问一句，没作别的评论。「这看起来比我预想的还糟，」他半是自言自语地说，「再这么来几下，这一带可就要大难临头了。不过你去插一手，没半点好处，」他是这样回答肯尼思该怎么办的问话的，「要是南希没认错人，鲍勃·帕克真在里头，那你一说出去，反倒把他们引到你身上来了。你不如先把你的那些团体办起来立住脚，到那时你身后就有了依仗。到那时你也就不是一个人单打独斗了。」
 
-至于有色人这边，南希·韦尔的事闹得他们兴奋地议论了好几天。可也议论不出什么来，她被那场可怖的遭遇吓坏了，破天荒头一回不肯开口。唯一看得见摸得着的影响是：一个个贴着家用器皿名目的神秘包裹，开始送进有色人各家各户的门，里面装的都是枪支弹药。嘴唇也明显地抿紧了，黑白之间原本的关系也不再那么热络。黑人们（Negroes）觉得求诸法律无望，觉得自己正被人一寸一寸地把背脊往墙上摁。几个钟头之内，黑白之间旧日那种*由衷的亲睦*（*esprit cordial*）[4]便荡然无存。那些一向随遇而安、无忧无虑、待人厚道和气的黑人，开始彼此议论起：被逼到尽头，便「拼死一战」。
+至于有色人这边，南希·韦尔的事闹得他们兴奋地议论了好几天。可也议论不出什么来，她被那场可怖的遭遇吓坏了，破天荒头一回不肯开口。唯一看得见摸得着的影响是：一个个贴着家用器皿名目的神秘包裹，开始送进有色人各家各户的门，里面装的都是枪支弹药。嘴唇也明显地抿紧了，黑白之间原本的关系也不再那么热络。黑人们（Negroes）觉得求诸法律无望，觉得自己正被人一寸一寸地把背脊往墙上摁。几个钟头之内，黑白之间旧日那种*由衷的亲睦*（*esprit cordial*）便荡然无存。那些一向随遇而安、无忧无虑、待人厚道和气的黑人，开始彼此议论起：被逼到尽头，便「拼死一战」。
 
 ===Original===
 July came with all its heat. August passed with yet more heat. With the coming of September there had been formed in Smith County alone seven branch societies of the Cooperative and Protective League with a membership of more than twelve hundred. Kenneth worked as one inspired, one who knew neither heat nor cold, fatigue nor hunger. During the day he was busy with his practice, but it mattered not how busy he had been, he was always ready and willing to drive five, ten, fifteen miles at night to aid in establishing new branches or directing and guiding and advising those already established.
@@ -2934,7 +2836,7 @@ July came with all its heat. August passed with yet more heat. With the coming o
 The Ashland Branch, through the hard work of Hiram Tucker and Tom Tracy, had enrolled three hundred and fifteen members. In its treasury it had $657.85, to which it was constantly adding as new members were enrolled. At a meeting held during the latter part of August the members decided that they would forgo the purchasing of their supplies in bulk that year but would use the money raised towards prosecuting one of the cases of dishonest settlements when the time came for such settlements, usually in December or January. This step was decided upon after due and lengthy deliberation, as it was felt that if they could end the cheating of the farmers through court action, then these same farmers would have more money through the settlement of their accounts for the present season and could then begin the cooperative buying and distribution the following year.
 
 ===Chinese===
-七月带着它全部的酷暑来了。八月过去了，暑气更甚。到了九月，光史密斯县一地，就已经成立了合作保护同盟的七个分部，会员总数超过一千二百人。肯尼思干得像个受了感召的人，不知寒暑，不知疲倦，不知饥饿。白天他忙着看诊，可无论白天有多忙，夜里他总是欣然驱车五里、十里、十五里，去帮着建立新分部，或是去指导、指点、参谋那些已经建起来的分部。
+七月带着它全部的酷暑来了。八月过去了，暑气更甚。到了九月，光史密斯县一地，就已经成立了合作保护同盟的七个分部，会员总数超过一千二百人。肯尼思干得像个受了感召的人，不知寒暑，不知疲倦，不知饥饿。白天他忙着看诊，可无论白天有多忙，夜里他总是欣然驱车五英里、十英里、十五英里，去帮着建立新分部，或是去指导、指点、参谋那些已经建起来的分部。
 
 阿什兰分部，靠海勒姆·塔克和汤姆·特雷西的苦干，已经招募了三百一十五名会员。库房里有 657.85 元的公积金，还随着新会员的加入在不断添增。八月底开的一次会上，会员们议定：这一年他们暂不集中批量采购物资，而把筹集起来的钱用在来日清算时打一桩东家欺账的官司——这种清算通常在十二月或一月。这一步是经过郑重而长久的商议才定下的，因为他们觉得，要是能借打官司了结对农户的欺蒙，那么这些农户在今季清算账目时就能多拿到些钱，第二年也就可以着手合作采买和分发了。
 
@@ -2946,7 +2848,7 @@ As a loyal ally Kenneth learned to rely on Jane more and more. Often she went wi
 Her mother’s health had not been of the best during the summer. That had been throughout the summer her only worry. In August her mother had suffered an attack of paralysis, her second one. Jane decided to remain at home instead of going to Oberlin to resume her music. Dr. Bennett had been dismissed and Kenneth was now treating Mrs. Phillips. During her more serious illness in August, Jane often sat on one side of her mother’s bed until late in the night while Kenneth sat on the other, ministering to the aged woman’s wants. There came a new and stronger feeling of companionship between the two. Often Kenneth would look up suddenly and catch in Jane’s eyes a new tenderness. Without knowing what it meant, he felt a subtly conveyed encouragement in them.
 
 ===Chinese===
-这个即将了结佃农与东家之间那不尽如人意关系的新团体，其名声迅速传遍了周围各县。一封封措辞粗笨累赘、拼得一塌糊涂的信寄到肯尼思手里，还常有人亲自上门，求他去他们县里也把团体办起来。肯尼思为这种热切的迹象欢欣鼓舞。他原本料想有色人农户那边会有大量的反对意见。口角和吹毛求疵的挑剔倒也着实不少，可他们大多把他看作一位新的摩西（Moses）[5]，要引领他们走进经济上独立的应许之地。各地分部内部争权夺利的小纠纷也屡见不鲜。但没有一桩是难办的，因为会员们自己急于挣脱桎梏，也就容不下他们的干事搞多少 petty 的权术和私心。
+这个即将了结佃农与东家之间那不尽如人意关系的新团体，其名声迅速传遍了周围各县。一封封措辞粗笨累赘、拼得一塌糊涂的信寄到肯尼思手里，还常有人亲自上门，求他去他们县里也把团体办起来。肯尼思为这种热切的迹象欢欣鼓舞。他原本料想有色人农户那边会有大量的反对意见。口角和吹毛求疵的挑剔倒也着实不少，可他们大多把他看作一位新的摩西（Moses），要引领他们走进经济上独立的应许之地。各地分部内部争权夺利的小纠纷也屡见不鲜。但没有一桩是难办的，因为会员们自己急于挣脱桎梏，也就容不下他们的干事搞多少 鸡毛蒜皮的权术和私心。
 
 作为一位忠实的盟友，肯尼思学会了越来越多地倚重简。她常随他一起出席集会，向尚未组织起来的人群讲话。肯尼思同男人们谈，简便在妇女中间周旋——这么一位衣裳讲究、教养又好的姑娘，竟肯花那么多时间和气力，同她们这样卑微的人说话，她们心里隐隐觉着受宠若惊。
 
@@ -2982,7 +2884,7 @@ That night Jane looked better than Kenneth had ever seen her look before. They s
 As usual they sat on the vine-covered porch where a breath of cool air was more likely to be had than in the parlour. That day he had had one of his more frequently recurring spells when he felt that he could not keep his promise a day longer to wait until Jane had made up her mind. At first he had thought of telephoning her and saying that he was ill or busy—any old excuse to stay away. But he wanted to see her too much for that patent evasion. He would go over to see her but would talk of nothing but business or cooperative societies. That’s it, he would keep in “safe” territory. But Jane had never looked more lovely than on that particular night. Kenneth’s heart jumped as he greeted her after she had kept him waiting just the right length of time. He likened her instinctively to a flame-coloured flower of rare beauty. All of the suppressed passion surged upward in him. He felt himself slipping. He turned away to gain control of himself. Had he not done so, he would have seen the swift look of disappointment on her face at his restraint.
 
 ===Chinese===
-那天晚上，简比肯尼思从未见过的任何时候都要好看。除了坐他的车出去兜一小会儿风，他们难得出门。因为他们也无处可去。中央城只有一处可以夸耀的公共娱乐场所——「闲暇时光」影剧院。可那地方，黑人去不得。从前他们也准许黑人上楼座。可体面些的人谁也不去，因为要走到那个专给他们走的入口，非得穿过一条又黑又臭的窄巷不可。而那些自尊心容得下他们去的那一类黑人，又吵又闹，笑得又响，弄得连他们也很快被拒之门外了。
+那天晚上，简比肯尼思以往见过的任何时候都要好看。除了坐他的车出去兜一小会儿风，他们难得出门。因为他们也无处可去。中央城只有一处可以夸耀的公共娱乐场所——「闲暇时光」影剧院。可那地方，黑人去不得。从前他们也准许黑人上楼座。可体面些的人谁也不去，因为要走到那个专给他们走的入口，非得穿过一条又黑又臭的窄巷不可。而那些自尊心容得下他们去的那一类黑人，又吵又闹，笑得又响，弄得连他们也很快被拒之门外了。
 
 他们照旧坐在爬满藤蔓的门廊上，那里比客厅里更易得一丝凉风。那天，他又犯了那阵子里越来越频繁发作的老毛病——他觉得自己再也不能多忍一天，再也守不住「等简拿定主意」这个诺言了。起初他想打电话给她，说自己病了或忙——随便找个什么老借口躲着不去。可他太想见她了，那样的明摆着的推托根本行不通。他要过去看她，但只谈正事，只谈合作社。就这样，他要把自己圈在「安全」地带。可偏偏那天夜里，简比哪一回都妩媚。她让他恰到好处地等了那么一会儿，随后他向她问好时，心猛地一跳。他本能地把她比作一朵火焰色、美得罕见的奇花。所有被压抑下去的激情一齐往上涌。他觉得自己在往下溜。他转过脸去，好镇定一下自己。他要是不转开，就会看见她脸上因他的克制而飞快掠过的那抹失望。
 
@@ -2994,7 +2896,7 @@ Kenneth threw away the stump of his cigar. It had suddenly occurred to him that 
 Jane sat silent as though unmindful of his having risen. He looked closely at her. Tears of he knew not what stood in her eyes. He dropped to the seat beside her, wondering what he had done to hurt her so. “Jane, what’s the matter?” he asked in a troubled voice. “What have I done?” She looked at him.… He didn’t know what happened next. Suddenly he found her in his arms. He strained her to him with all the passion he had been restraining for the months that seemed like years. He kissed her hair. He mumbled incoherently, yet with perfect understanding, to Jane, tender endearments. At length she raised her face from where it had been buried on his chest, gazed straight into his eyes. Their lips met in a long, clinging, rapturous kiss.…
 
 ===Chinese===
-他目光死死盯着正前方，乏味又乏味地讲着他头天晚上参加的那场会，讲阿莫斯太太那天犯风湿时有多磨人、多气人，讲他终于说动了海勒姆·塔克太太去亚特兰大做她推了又推的那场手术。简心不在焉地答应着，一个字一个字地往外蹦。末了她挪动身子，那动作几乎是再明显不过地含着意思，挪到门廊上那张帆布吊椅那边，倚在堆于一角的靠枕上。可肯尼思还是枯燥地一个劲儿讲下去。他又讲到今早和鲍勃的一席谈——讲到自己多高兴鲍勃要去外地念书。简轻轻地荡来荡去——什么也不说。菲利普斯先生走到门廊上，递给肯尼思一支雪茄，他接过来点着了。菲利普斯先生坐下，两个男人一边抽烟他一边絮叨个不停。简觉得自己简直要尖叫出来才好。过了仿佛一个钟头，菲利普斯先生能聊的话题都聊尽了，又见简使了个不容忽视的眼色，这才吃力地站起来，拖着沉重的脚步又挪进屋里去了。
+他目光死死盯着正前方，倦怠而乏味地讲着他头天晚上参加的那场会，讲阿莫斯太太那天犯风湿时有多磨人、多气人，讲他终于说动了海勒姆·塔克太太去亚特兰大做她推了又推的那场手术。简心不在焉地答应着，一个字一个字地往外蹦。末了她挪动身子，那动作几乎是再明显不过地含着意思，挪到门廊上那张帆布吊椅那边，倚在堆于一角的靠枕上。可肯尼思还是枯燥地一个劲儿讲下去。他又讲到今早和鲍勃的一席谈——讲到自己多高兴鲍勃要去外地念书。简轻轻地荡来荡去——什么也不说。菲利普斯先生走到门廊上，递给肯尼思一支雪茄，他接过来点着了。菲利普斯先生坐下，两个男人一边抽烟他一边絮叨个不停。简觉得自己简直要尖叫出来才好。过了仿佛一个钟头，菲利普斯先生能聊的话题都聊尽了，又见简使了个不容忽视的眼色，这才吃力地站起来，拖着沉重的脚步又挪进屋里去了。
 
 肯尼思把雪茄蒂一扔。他猛地意识到，过去这一个钟头简没说几句话。他站起来要走。
 
@@ -3012,23 +2914,7 @@ Everything must end eventually. Kenneth walked homewards through the soft light 
 
 她告诉了他。讲她那漫长的挣扎，她的决定，她对他的迟钝的恼火。他们热烈地谈着，一直谈到十点过后许久。他听见菲利普斯先生在挪椅子、在丢鞋子——这都是再明显不过的暗示：早该走了。他们对这些危险信号全不理会，只自顾自地轻声笑。
 
-凡事总有尽头。肯尼思在九月柔和的月光里往家走。「如履云端」[6]这几个字，逗趣地浮上他心头。他出声笑了。「如履云端」拿来比方他此刻的感觉，那就好比拿患风湿的老阿莫斯太太一瘸一拐的挪步来比方一样……
-
----
-
-> 译注：
->
-> [1] **chlo’form（氯仿）**：原文 chlo’form 为 chloroform（氯仿，一种吸入式麻醉剂）的黑人乡土方言读法。塔克太太对麻醉的恐惧，反映了二十世纪初美国南方黑人对现代医学既向往又畏惧的心态。译文保留方言口吻作「氯仿（chlo’form）」。
->
-> [2] **「黑镇」（Darktown）**：白人对黑人聚居区的蔑称，主表已收。本章鲍勃口中此词带反讽意味——三K党竟敢直接闯入黑人聚居区行凶。
->
-> [3] **N.N.F.C.P.L.**：即第十二章成立的「全国黑人农户合作保护同盟（The National Negro Farmers’ Cooperative and Protective League）」之首字母缩写。本章肯尼思在全县铺开其分部。
->
-> [4] ***esprit cordial*（由衷的亲睦）**：法语，意为「真诚的亲善、热忱」。原文以斜体标示此为外来语，译文保留斜体并附原文，加中译「由衷的亲睦」。怀特以此词反衬黑白之间旧日表面的和睦，在一夜暴行之后荡然无存。
->
-> [5] **摩西（Moses）**：《圣经》中引领以色列人出埃及、走向应许之地的领袖（《出埃及记》）。此处黑人农户视肯尼思为引领他们摆脱经济奴役的新摩西，呼应全书「应许之地（promised land）」之喻。
->
-> [6] **「如履云端」（walking on air）**：英语习语，形容欣喜若狂、飘飘欲仙。肯尼思以阿莫斯太太患风湿的蹒跚步态作戏谑反衬，极言自己求爱成功后轻飘飘的狂喜。
+凡事总有尽头。肯尼思在九月柔和的月光里往家走。「如履云端」这几个字，逗趣地浮上他心头。他出声笑了。「如履云端」拿来比方他此刻的感觉，那就好比拿患风湿的老阿莫斯太太一瘸一拐的挪步来比方一样……
 
 ## XV / 十五
 
@@ -3038,9 +2924,9 @@ It was the next night. In the gully on the road leading from that one out of Cen
 A figure whose arms waved excitedly as he talked was haranguing the crowd, which paid close attention to him. Had Tom Tracy been there, he would certainly have recognized the voice of the speaker. Ed Stewart’s wife, had she been there, would also have recognized it and dragged the speaker home by force had he resisted.
 
 ===Chinese===
-那是次一夜。在中央城朝北那条路岔出去的一条沟壑里，中央城三K党——三K党骑士团佐治亚州分部——正召开一次临时召集的大会。上回，袍服裹身的人影有三百之数。三个月后的今夜，有组织的不宽容其风靡程度，由足足五百人的到场可见一斑。南希·韦尔遭逢的那桩事，成了招徕新信徒的有力引子。有这样一个强势有力的组织来封住那些嘴——专封那些对忠诚三K党徒（Klansmen）的夜间行迹多嘴多舌的人——真是太妙了。再说，天哪，你若正在做什么不愿叫人知晓、不愿叫人拦阻的事，那最好你自己就在这组织里头。
+那是第二天夜里。在中央城朝北那条路岔出去的一条沟壑里，中央城三K党——三K党骑士团佐治亚州分部——正召开一次临时召集的大会。上回，袍服裹身的人影有三百之数。三个月后的今夜，有组织的不宽容其风靡程度，由足足五百人的到场可见一斑。南希·韦尔遭逢的那桩事，成了招徕新信徒的有力引子。有这样一个强势有力的组织来封住那些嘴——专封那些对忠诚三K党徒（Klansmen）的夜间行迹多嘴多舌的人——真是太妙了。再说，天哪，你若正在做什么不愿叫人知晓、不愿叫人拦阻的事，那最好你自己就在这组织里头。
 
-一个说话时手臂激动挥舞的人影，正在对人群慷慨陈词，众人凝神听着。汤姆·特雷西若在场，定能听出这说话人的嗓子。埃德·斯图尔特（Ed Stewart）[1]的太太若在场，也能听出来——他若不肯回家，便要硬把他拖回去。
+一个说话时手臂激动挥舞的人影，正在对人群慷慨陈词，众人凝神听着。汤姆·特雷西若在场，定能听出这说话人的嗓子。埃德·斯图尔特（Ed Stewart）的太太若在场，也能听出来——他若不肯回家，便要硬把他拖回去。
 
 ===Original===
 “White civilization in the South is tottering on its throne!” he shouted. “We who hold in our hands the future of civilization have been asleep! While we have gone about our ways, the damn niggers are plottin’ to kill us all in our beds! Right now they’re bringing into our fair city great passels of guns and ammunition marked ‘sewin’ m’chines’ and ‘ploughs’! They’re meetin’ ev’ry night in these nigger churches all over the county and they’re plottin’ an’ plannin’ to kill ev’ry white man, woman an’ chile in this county and take the lan’ for themselves! They’re led by a damn nigger doctor right here in Central City named Harper! I know it’s so, ’cause another nigger doctor named Williams tol’ me yestiddy mornin’ all about it and said that this nigger Harper was leadin’ this vile plot! He’s been goin’ all over the county stirrin’ up the damn niggers and incitin’ them to murder all of us! What’re you men goin’ to do?” he challenged in a voice that shrilled in pretended rage and terror.
@@ -3048,7 +2934,7 @@ A figure whose arms waved excitedly as he talked was haranguing the crowd, which
 A deep-throated roar answered him. Cries of “Kill the bastards!” “Lynch ’em!” “Kill every black bastard befo’ mornin!” It was the age-long voice of the mob bent on murder—the pack in full cry. But it was more than the voice of the mob of the Roman Colosseum, for that ancient cry was one of pleasure at the death of a single Christian. This was the shout of those intent on a wild, murderous rampage that spared neither man, woman, nor child.
 
 ===Chinese===
-「南方的白人文明正从宝座上摇摇欲坠！」他吼道，「把文明的未来攥在手中的我们，竟一直在打瞌睡！我们各忙各事的时候，那帮该死的黑鬼正密谋着把我们一个个死在自家床上！这会儿他们正把一包包一捆捆枪支弹药运进我们这座好城，外头标着『缝纫机』、『犁』！他们每晚在县里各处的黑鬼教堂里碰头，阴谋策划，要把这县里每一个白人男女老少全杀了，把地全占归他们！领头的，就是中央城本地一个该死的黑鬼医生，姓哈珀！这事我千真万确，因为另一个姓威廉斯的黑鬼医生，昨天早上亲口把一切告诉了我，说就是这个黑鬼哈珀在牵头主使这桩阴毒的阴谋！他满县乱跑，煽动那帮该死的黑鬼，怂恿他们把我们全杀光！你们这些男人，打算怎么办？」他以一声尖锐的、佯装盛怒与惊恐的嗓音发难。
+「南方的白人文明正从宝座上摇摇欲坠！」他吼道，「把文明的未来攥在手中的我们，竟一直在打瞌睡！我们各忙各事的时候，那帮该死的黑鬼正密谋着把我们一个个杀死在自家床上！这会儿他们正把一包包一捆捆枪支弹药运进我们这座好城，外头标着『缝纫机』、『犁』！他们每晚在县里各处的黑鬼教堂里碰头，阴谋策划，要把这县里每一个白人男女老少全杀了，把地全占归他们！领头的，就是中央城本地一个该死的黑鬼医生，姓哈珀！这事我千真万确，因为另一个姓威廉斯的黑鬼医生，昨天早上亲口把一切告诉了我，说就是这个黑鬼哈珀在牵头主使这桩阴毒的阴谋！他满县乱跑，煽动那帮该死的黑鬼，怂恿他们把我们全杀光！你们这些男人，打算怎么办？」他以一声尖锐的、佯装盛怒与惊恐的嗓音发难。
 
 一声发自胸腔深处的怒吼回应了他。「杀掉这帮杂种！」「动私刑！」「天亮前杀光每一个黑杂种！」这是一心行凶的暴民那自古以来的嗓门——是猎犬群穷追时的嘶吠。可比罗马斗兽场那暴民的呐喊还要可怖：那古时的嘶吼，是一个基督徒死去时取乐的欢呼；这一片，却是一群打定主意要放手屠戮、不论男女老幼一概不饶的人的呐喊。
 
@@ -3068,11 +2954,11 @@ A voice like that of a bull roared until the tumult had subsided. It was the Exa
 ===Chinese===
 「三K党徒！」
 
-一声如公牛般的吼叫，直到骚乱平息才止。是中央城三K党的崇高独眼巨人（Exalted Cyclops）[2]。他默然立着，等这一群罩头戴帽的人影静下来。
+一声如公牛般的吼叫，直到骚乱平息才止。是中央城三K党的崇高独眼巨人（Exalted Cyclops）。他默然立着，等这一群罩头戴帽的人影静下来。
 
 「三K党这一尊贵骑士团，处理这等情形，可不像一群暴民！」众袍影屏息期待，急切等着下文。
 
-「我们已听过了同党的陈述。各位随时待命，听候无形帝国（Invisible Empire）[3]号令。我们已筹划好怎样了结这桩卑劣阴谋，并把其主谋者处以死罪！」
+「我们已听过了同党的陈述。各位随时待命，听候无形帝国（Invisible Empire）号令。我们已筹划好怎样了结这桩卑劣阴谋，并把其主谋者处以死罪！」
 
 「对！杀！动私刑！烧死这帮杂种！」人群喊。
 
@@ -3092,11 +2978,11 @@ Sheriff Parker chuckled softly. “Well, Ed, looks like somethin’ is about to 
 Parker laughed again. Waving his hand at the departing Klansmen, there came to his face a cynical sneer. “An’ them damn fools really think they’re sho’ly goin’ to be murdered by the damn niggers!”
 
 ===Chinese===
-几个更头脑发热的人喊出「去他妈的政府！」。但冷静一派的判断占了上风。是要动手，可那不详的「动手」究竟为何，并未挑明。每人都得随时待命，一俟三K党召唤便立即当差。立即动手不智，因为党内的调查人员尚未完工。行动得等那一桩完成，因为绝不能让一个阴谋者漏网，这至关重要。
+几个更头脑发热的人喊出「去他妈的政府！」。但冷静一派的判断占了上风。是要动手，可那不祥的「动手」究竟为何，并未挑明。每人都得随时待命，一俟三K党召唤便立即当差。立即动手不智，因为党内的调查人员尚未完工。行动得等那一桩完成，因为绝不能让一个阴谋者漏网，这至关重要。
 
 最后这一点被反复强调。人群总算更平静了些，决意将其报复推迟到确有把握做绝之时。随即四散，化为三五成群，兴奋地议论这骇人听闻的消息、及早动手的必要、白人如此之快便识破阴谋的鸿运、以及对阴谋中黑人的恶毒咒骂。
 
-其中一群人的对话却不同。群中一人是那位崇高独眼巨人，在日常生活里是鲍勃·帕克警长（Sheriff Bob Parker）；另一人是纪录官（Kligrapp）[4]，即卫生委员亨利·莱恩；第三人便是揭露阴谋的发言者，埃德·斯图尔特，汤姆·特雷西的东家。
+其中一群人的对话却不同。群中一人是那位崇高独眼巨人，在日常生活里是鲍勃·帕克警长（Sheriff Bob Parker）；另一人是纪录官（Kligrapp），即卫生委员亨利·莱恩；第三人便是揭露阴谋的发言者，埃德·斯图尔特，汤姆·特雷西的东家。
 
 帕克警长轻声嘿嘿一笑。「哎，埃德，看来要有事要爆开啦，嗯？」他说。
 
@@ -3148,7 +3034,7 @@ Ewing walked over to the doctor, grasped the older man’s shoulders so fiercely
 
 尤因走到医生跟前，凶狠地抓住老人的双肩，抓得老人疼得直皱眉。
 
-「天哪，」他对贝内特医生吼，「你得动手术！我不能眼睁睁看着我的小玛丽死在我面前！你去吧，照你以为最好的去做。总比我们站在这儿干看着她死强！」。
+「天哪，」他对贝内特医生吼，「你得动手术！我不能眼睁睁看着我的小玛丽死在我面前！你去吧，照你以为最好的去做。总比我们站在这儿干看着她死强！」
 
 ===Original===
 “Roy,” Dr. Bennett groaned, “you know there ain’t anythin’ I wouldn’t do for you—’cept this.” He waved his hand vaguely towards the bed. As he did so, he looked with keen appraisement at Ewing in the dim light. He seemed to be debating in his mind whether or not he dared take a very long chance. If the chance would not be more disastrous. If Mary’s life might not be better lost than that! Ewing almost stopped breathing as he saw the momentary indecision in the physician’s face. Mrs. Ewing saw none of this byplay, for she had sunk down on the bed, where her body was shaken with the sobs she could not restrain.
@@ -3302,18 +3188,6 @@ The three men carried the unconscious form to her room. With a short “Good nig
 
 三人把那个仍不省人事的小身子抬回她的房间。肯尼思向贝内特医生简短道了声「晚安」，便带着约翰逊太太离开这户人家，驱车而去……
 
----
-
-> 译注：
->
-> [1] **Ed Stewart 埃德·斯图尔特**：本章登场人物，白人种植园主、汤姆·特雷西的东家，三K党徒、揭发「黑人阴谋」的发言者。须与第12章出现的黑人牧师斯图尔特（Reverend Stewart）严格区分——二人同名不同人、不同种族，本书有意以这一巧合凸显南方种族鸿沟。译文中以「埃德·斯图尔特」标注，黑人牧师作「斯图尔特牧师」。
->
-> [2] **Exalted Cyclops 崇高独眼巨人**：三K党地方分部（Klavern）的首领职衔，名取自其种族主义神秘仪式。本章此职由鲍勃·帕克警长兼任，揭示三K党与南方白人执法权力结构的勾连。
->
-> [3] **Invisible Empire 无形帝国**：三K党自封的国中之国称号，呼应其罩袍蒙面、秘密夜行的组织形式。
->
-> [4] **Kligrapp 纪录官**：三K党地方分部的秘书职衔，本章此职由卫生委员亨利·莱恩兼任——卫生委员同时是三K党纪录官，照应本书所揭南方白人权力网络与三K党的渗透。
-
 ## XVI / 十六
 
 ===Original===
@@ -3342,7 +3216,7 @@ He had not, however, intended that his conversation with Ed Stewart should assum
 They had stopped to pass the time of day and for Stewart to find which of the Negroes on his place was sick. He wanted to know if that sick one was too sick to work the crop, as the loss of even one worker during cotton-picking time was serious, what with the number of Negroes who had gone North. Having gained the information, he started to question Dr. Williams in a way that he thought was exceedingly adroit and clever, but through which ruse the coloured doctor saw instantly and clearly.
 
 ===Chinese===
-不过，他当初和埃德·斯图尔特那一番话，本无意闹到后来那么大的动静。在三K党那场把肯尼思指作「煽动黑人结社的首犯」的聚会前一天，威廉斯医生在阿什兰附近一条乡间路上遇见了埃德·斯图尔特驾车迎面而来。威廉斯刚在那附近出诊回来。斯图尔特是个大块头、骨节粗大、瘦长条子的「穷白佬（Cracker）」——或者照南方黑人的叫法，「佩克佬（Peck）」[1]——正要去查看他那些佃农地里的棉花，好估算今年的收成能有多大，也好照着这个，定下佃户们该为赊欠的农用物资背多大的账。
+不过，他当初和埃德·斯图尔特那一番话，本无意闹到后来那么大的动静。在三K党那场把肯尼思指作「煽动黑人结社的首犯」的聚会前一天，威廉斯医生在阿什兰附近一条乡间路上遇见了埃德·斯图尔特驾车迎面而来。威廉斯刚在那附近出诊回来。斯图尔特是个大块头、骨节粗大、瘦长条子的「穷白佬（Cracker）」——或者照南方黑人的叫法，「佩克佬（Peck，南方黑人对贫苦白人的蔑称）」——正要去查看他那些佃农地里的棉花，好估算今年的收成能有多大，也好照着这个，定下佃户们该为赊欠的农用物资背多大的账。
 
 两人停下车寒暄几句，斯图尔特顺便打听他地头上哪个黑人病了。他要知道那病的人是不是病得太重、下不了地，因为摘棉花的时节，哪怕少一个劳力都是了不得的事——何况已有那么多黑人往北方跑了。问清楚这些之后，他便开始盘问威廉斯医生，自以为这一手极其巧妙机灵，可这点点障眼法，有色人医生一眼就看穿了。
 
@@ -3396,7 +3270,7 @@ He looked at Stewart shrewdly and appraisingly to see if he had penetrated the s
 ===Chinese===
 「大夫，怎么这帮黑鬼就不能都像你这样，又乖觉、又懂事呢？要南方的黑人都像你这样，就一辈子也不会闹出什么事来。」
 
-「这话不假，斯图尔特先生，不假。今儿早上我还跟你那边几个人说来着，叫他们别再跟那些上过北边（No’th）[2]的有色人屁股后头，学那些个糊涂主意。」
+「这话不假，斯图尔特先生，不假。今儿早上我还跟你那边几个人说来着，叫他们别再跟那些上过北边（No’th）的有色人屁股后头，学那些个糊涂主意。」
 
 他狡黠地、品量似地打量斯图尔特，看他有没有听出自己这话里的弯弯绕。斯图尔特脑筋慢，似乎没全咂摸出味儿来。威廉斯接着说：
 
@@ -3484,14 +3358,6 @@ Of course, there was nothing else for him to do but go back up the steps and kis
 
 自然，他再没有别的办法，只能折回台阶上去，把她重新吻别一遍。……
 
----
-
-> 译注：
->
-> [1] **Peck（佩克佬）**：南方黑人对贫苦白人的又一蔑称，与「Cracker（穷白佬）」义近而更轻贱；本书中由叙述者点出斯图尔特这类南方种植园主兼三K党徒的阶级与种族底色。译本首现附原文，存其历史语境。
->
-> [2] **No’th（北边）**：南方白人方言对「North（北方）」的读法，带轻蔑口吻；威廉斯此处刻意模仿白人话头，把自己伪装成「跟白人一条心、也瞧不起上北方念书的黑人」的「乖觉黑人」，正是南方黑人在白人面前惯用的自保伪装。
-
 ## XVII / 十七
 
 ===Original===
@@ -3540,8 +3406,6 @@ But Bob was too far away to hear her.
 
 可鲍勃已经跑得太远，听不见她了。
 
----
-
 ===Original===
 In front of Ewing’s Store there sat a group of nine or ten men and boys. They were gathered around one who seemed to be relating a highly interesting and humorous story. Every few minutes there’d be a loud laugh and a slapping of each other on the back. Suddenly, silence. A hatless and coatless figure was running down the street toward them. The group opened as its members started to scatter. In the middle of it there stood Jim Archer and Charley Allen. The former had been telling the story.
 
@@ -3552,7 +3416,7 @@ The rest of the crowd had fled.
 Without hurrying, Bob stepped into a Ford delivery truck that had been left at the curb, its engine running. Before the crowd which with miraculous suddenness filled the street could stop him, he drove straight down Lee Street, turned into Oglethorpe Avenue, and headed for the country beyond the town.…
 
 ===Chinese===
-尤因百货商行门前坐着八九个十个男人和小子。他们围着一个人，那人似乎在讲一个极有趣、极好笑的故事。每隔几分钟就爆出一阵大笑，互相拍着后背。忽然，静了。一个没戴帽子、没穿外套的人影正顺着街朝他们飞奔过来。那一伙人散开，各人四下里躲。当中站着吉姆·阿切尔和查利·艾伦。先前讲故事的正是前者。
+尤因百货商行门前坐着九个、十来个男人和小子。他们围着一个人，那人似乎在讲一个极有趣、极好笑的故事。每隔几分钟就爆出一阵大笑，互相拍着后背。忽然，静了。一个没戴帽子、没穿外套的人影正顺着街朝他们飞奔过来。那一伙人散开，各人四下里躲。当中站着吉姆·阿切尔和查利·艾伦。先前讲故事的正是前者。
 
 鲍勃径直走到吉姆·阿切尔跟前，阿切尔的脸比平时那副灰白相还要白上几分。他转身要逃，可已经来不及了。鲍勃一言不发，眼里烧着一种要置人于死地的恨，举起手里的左轮手枪，朝阿切尔的胸口开了一枪——两枪。查利·艾伦朝鲍勃扑上来，要夺他的枪。迎面两颗子弹正撞上他，他倒气喘着、呛咳着，摔在鲍勃脚下。
 
@@ -3622,7 +3486,7 @@ One—two—three—four gone! Six left! Five for the “Crackers”! One for me
 
 这是第二个阿切尔，再也不会追有色人姑娘了！砰！妈的，没打中！不能再这样浪费了！得当心点！下次得瞄准了再打！砰！砰！见鬼，又没打中！不对！打中一个！
 
-一——二——三——四个倒了！还剩六颗！五颗给那些「穷白佬（Crackers）」！一颗给我自己！砰！砰！
+一——二——三——四颗打光了！还剩六颗！五颗给那些「穷白佬（Crackers）」！一颗给我自己！砰！砰！
 
 ===Original===
 Got another! Must reload! One—two—three four! Nearly all gone! Five—ten—fifteen minutes to live! Why did they pick on Mamie?
@@ -3638,7 +3502,7 @@ What’s th’ matter? Looks like they’ve gone! Wonder if I can make a run for
 
 他们干嘛不去挑巴特勒街那些房子里住的姑娘？那些成天围着男人转的姑娘？干嘛要来糟蹋玛米这样一个本分姑娘？
 
-砰！听他嚎的？这才是好音乐呢！听那该死的「穷白佬（Peck）」[1]嚎得多响！
+砰！听他嚎的？这才是好音乐呢！听那该死的「佩克佬（Peck）」嚎得多响！
 
 怎么回事？好像他们撤了！不知道我能不能冲出去跑一阵？这帮该死的孬种！五十个——一百个——一千个——五千个——对付一个！「穷白佬」打起有色人来向来都是这个打法！从没听说过哪一个「穷白佬」单挑一个黑人（Negro）的！总得凑上几千个，才能弄死鲍勃·哈珀这么一个小个子！
 
@@ -3662,7 +3526,7 @@ It was some time after Bob had died before the posse dared enter the barn which 
 The mob dragged the body hastily into the open. The roof of the old barn was about to fall in. Before dragging it forth, they had taken no chances. A hundred shots were fired into the dead body. Partly in anger at being cheated of the joy of killing him themselves. They tied it to the rear axle of a Ford. Howling, shouting gleefully, the voice of the pack after the kill, they drove rapidly back to town, the dead body, riddled and torn, bumping grotesquely over the holes in the road.…
 
 ===Chinese===
-鲍勃死后又过了好一阵，追捕队（posse）[2]才敢进那座这时已烧得正旺的谷仓。他们怕那枪声的停歇不过是个诱他们露面的圈套。末了，他们先朝那燃烧的屋架扫了一通子弹，几个胆大的才小心翼翼地走近谷仓，进去，找到了鲍勃的尸体。他自己那把枪的子弹射入他的头颅，使他当场毙命之后，他的身子从他坐着的木箱上向后仰倒下去。他的两条腿搭在箱子上，大腿竖直，身子躺在地上，头微微前倾，靠在一个牛栏的隔板上。他的双臂大大地张开着。那把空了的手枪落在大约十英尺开外，是他向后倒下时甩出去的。他脸上很安详。嘴角挂着一丝讥诮的笑，仿佛他在死去的一刻，嘲笑着那一群嚎叫的人——笑他们到底没能亲手弄死他、没能尝到那份快意。
+鲍勃死后又过了好一阵，追捕队（posse，由警长临时召集的平民武装队）才敢进那座这时已烧得正旺的谷仓。他们怕那枪声的停歇不过是个诱他们露面的圈套。末了，他们先朝那燃烧的屋架扫了一通子弹，几个胆大的才小心翼翼地走近谷仓，进去，找到了鲍勃的尸体。他自己那把枪的子弹射入他的头颅，使他当场毙命之后，他的身子从他坐着的木箱上向后仰倒下去。他的两条腿搭在箱子上，大腿竖直，身子躺在地上，头微微前倾，靠在一个牛栏的隔板上。他的双臂大大地张开着。那把空了的手枪落在大约十英尺开外，是他向后倒下时甩出去的。他脸上很安详。嘴角挂着一丝讥诮的笑，仿佛他在死去的一刻，嘲笑着那一群嚎叫的人——笑他们到底没能亲手弄死他、没能尝到那份快意。
 
 暴民们急急忙忙把尸体拖到露天里。旧谷仓的屋顶眼看就要塌下来。在把尸体拖出来之前，他们可没敢冒任何险。他们朝那具尸体又打了一百枪。其中一部分，是出气——出他们没能亲手杀掉他的那口恶气。他们把尸体拴在一辆福特车的后轴上。他们嚎着，兴高采烈地叫着，那正是狼群噬杀猎物之后的声音，他们飞速开车回城，那具千疮百孔、残破不堪的尸体，在路上的坑洼间古怪荒诞地一路颠簸着……
 
@@ -3683,14 +3547,6 @@ The show ended. The crowd dispersed. Home to breakfast.
 ……一个十二岁的男孩冲进将熄的火堆。他跑了出来，沙哑地笑着，得意地举起他抢到的一根烧焦的骨头，黑乎乎、脆生生的。……又一个冲了进去。……又一个。……又一个。……这儿是一根肋骨。……那儿是一截臂骨。……一声更响的欢呼。……头骨。……好小子！约翰尼！……我们要把它供在家里壁炉台上。……五块钱卖不卖，约翰尼！……不卖！……我要自己留着！……
 
 表演结束。人群散去。各自回家吃早饭去了。
-
----
-
-> 译注：
->
-> [1] **Peck（穷白佬）**：本章为鲍勃在谷仓负隅、向围攻的白人暴民开枪时口中的蔑称，是 peckerwood 的简称。peckerwood 本是啄木鸟的方言读法，为南方白人对自己的「雅化」自称，后被黑人反转借用，作为对穷白人的轻蔑称呼（与 Cracker 同义）。此处鲍勃用以痛斥围攻的白人，译作「穷白佬」并保留原文，呼应本书种族用语分级处理策略。
->
-> [2] **posse（追捕队）**：美国南方由警长临时召集、追捕逃犯的平民武装队。本章中这支追捕队实为白人暴民借合法之名行私刑之实，是 1920 年代南方种族恐怖的典型装置。
 
 ## XVIII / 十八
 
@@ -3728,7 +3584,7 @@ The sheriff broke into Stewart’s monologue in a complaining, reminiscent fashi
 
 警长带着几分埋怨、几分追忆的口吻，打断了斯图尔特这番独白：
 
-「不晓得如今这些黑鬼中了什么邪。他们不像从前了。拿这个黑鬼的爹来说。老哈珀是我见过的顶听话的黑鬼（Negro）[1]了。一天里在街上碰见你二十回，他每回都脱下帽子，腰几乎要弯到地。可这些新派黑鬼，我实在摸不着头脑。就说今天早上他们烧掉的那个不知天高地厚的黑鬼。成天沉着一张脸，像吞了一肚子野山楂。那个吉姆·阿切尔（Jim Archer）不过是跟他妹妹开了点小玩笑，又怎么了？糟蹋不到一个黑鬼娘们（nigger wench）[2]身上。白人男人要她，她该觉得光彩才是。」
+「不晓得如今这些黑鬼中了什么邪。他们不像从前了。拿这个黑鬼的爹来说。老哈珀是我见过的顶听话的黑鬼（nigger）了。一天里在街上碰见你二十回，他每回都脱下帽子，腰几乎要弯到地。可这些新派黑鬼，我实在摸不着头脑。就说今天早上他们烧掉的那个不知天高地厚的黑鬼。成天沉着一张脸，像吞了一肚子野山楂。那个吉姆·阿切尔（Jim Archer）不过是跟他妹妹开了点小玩笑，又怎么了？糟蹋不到一个黑鬼娘们（nigger wench）身上。白人男人要她，她该觉得光彩才是。」
 
 ===Original===
 His voice took on at the next remark a tone of pained and outraged surprise.
@@ -3832,7 +3688,7 @@ There was a plain card enclosed, also of cheap and easily obtained quality, on w
 Mirabile dictu, each of the fifteen recipients of this cryptic missive was a Ku Klux Klansman.…
 
 ===Chinese===
-第二天早上，中央城十五位「白人、新教徒、纯种」[3]公民，每人都收到了一封信。信封上除了姓名地址之外，没有任何字迹。信封是最普通的那种，随便一家廉价文具店里五分钱一打就能买到。里头是一封打字机打在素净白纸上的信，纸张的廉价与信封相称。信上没有任何印刷字样，抬头也只有一句：「敬启者。」信上写道：
+第二天早上，中央城十五位「白人、新教徒、纯种（即非犹太裔白人）」公民，每人都收到了一封信。信封上除了姓名地址之外，没有任何字迹。信封是最普通的那种，随便一家廉价文具店里五分钱一包就能买到。里头是一封打字机打在素净白纸上的信，纸张的廉价与信封相称。信上没有任何印刷字样，抬头也只有一句：「敬启者。」信上写道：
 
 「敬启者：
 
@@ -3844,21 +3700,7 @@ Mirabile dictu, each of the fifteen recipients of this cryptic missive was a Ku 
 
 信里附了一张素净的卡片，同样是那种廉价易得的货色，上面用打字机打着日期、时间和地点。……
 
-说来也奇（Mirabile dictu）[4]，这封鬼头鬼脑的信所送达的十五位收信人，个个都是三K党徒（Ku Klux Klan）[5]。……
-
----
-
-> 译注：
->
-> [1] **nigger（黑鬼）**：白人种族主义贬语。本章为南方白人密谋者（帕克警长、斯图尔特、莱恩）赤裸裸的筹谋之语，nigger 一词贯穿全章是其种族压迫逻辑的底色。作者怀特系 NAACP 领袖、黑人平权活动家，有意以白人三K党徒的原始口吻揭露南方种族恐怖体制的狰狞，故译文不软化其贬义冲击力，保留白人方言的粗鄙口吻。原文为南方白人各方言拼写（nigger / she’ff / ’bout / ev’rythin’ / Gov’nor 等），译文以中文粗鄙口语对等传达，不用怪异拼写制造「口音感」。本注为本书该贬语首现（第1章）译注的延续。
->
-> [2] **nigger wench（黑鬼娘们）**：白人种族主义对黑人女子的极度贬称，在 nigger 之外再加以 wench（低贱女仆/淫妇）的双重贬抑。本章出自帕克之口，为吉姆·阿切尔调戏玛米开脱，直白呈现南方白人将黑人女性视作可随意凌辱之猎物的禽兽逻辑，译文保留冲击力。
->
-> [3] **「白人、新教徒、纯种」（white, Protestant, Gentile）**：三K党入会资格限定（见第9章术语表），排斥黑人、犹太人、天主教徒及外来移民。本章以三K党召集信的收件人身份为隐语，揭示中央城地方权力网络与三K党的高度重合。Gentile 此处指「非犹太裔白人」。
->
-> [4] **Mirabile dictu（说来也奇）**：拉丁语，字面意为「说来令人惊奇」，常带反讽口吻。作者以此拉丁短语反讽这十五位「忠诚、勇敢、慎言」的公民碰巧全是三K党徒——并非巧合，而是南方白人权力结构的写照。译文保留原文以存反讽意味。
->
-> [5] **Ku Klux Klansman（三K党徒）**：白人至上主义秘密恐怖组织成员（见第9章术语表）。本章为三K党徒以召集信密谋迫害肯尼思·哈珀的开端，照应全书种族压迫主题。
+说来也奇（Mirabile dictu，拉丁语），这封鬼头鬼脑的信所送达的十五位收信人，个个都是三K党徒（Ku Klux Klansman）。……
 
 ## XIX / 十九
 
@@ -3886,7 +3728,7 @@ It was with a deal of eagerness﻿—and with some degree of anxiety, for he did
 Educated in Southern schools where the textbooks of history always exalted the leaders of the Confederacy, raising Lee and Jackson and Johnston and Gordon to heights but little lower than the heroes of Grecian mythology, and ever tending to disparage and revile the Union cause and its leaders, Kenneth, like many coloured youths, had accepted the readymade and fallacious estimates set before him. It was, therefore, but natural that he set his hopes for stalwart, unafraid leadership too high and, at the same time, failed to realize that the South had never begotten an Abraham Lincoln, a Garrison, a Sumner, or even a meteor-like John Brown, bursting into brilliance born of indignation against stupidity or ignorance or wrong and dying gloriously for that cause. Kenneth’s eyes had partially been opened by his memorable talk with Judge Stevenson. Etched upon his mind by the acid of bitter truths were the judge’s words that the boasted Anglo-Saxonism of the South had curdled into moral cowardice on all subjects by the repression incident to the race problem. Nevertheless Kenneth was too inexperienced as yet in the ways of life to comprehend the full import of the older man’s cynicism. He yet sought him who would fulfil his ideal of a great leader who, like a latter-day Crusader, would guide white and black together out of the impasse in which the South seemed to be. Kenneth thus anxiously examined the three before him to see if by chance any one of them bore the accolade which would stamp him the Moses that he sought.
 
 ===Chinese===
-那天傍晚肯尼思动身赴会，心里既怀着几分热切的盼望，也揣着几分忐忑——因为他不知道斯科特医生和其他几位会怎样待他。他在约翰·安东尼的办公室里见到有三个人在等着他，安东尼便是这三人之一。他走过那栋空无一人的大楼的走廊，脚步声像幽灵似的来回回荡。敞开的窗外，从下面街上飘进来压低了的汽车嘈杂声、报童的叫卖声，还有那悠闲的人群在桃树街（Peachtree Street）[1]上来来往往时不安分的窸窣脚步声。肯尼思打量着这三位，他感到他们是那种人们听得耳熟、却难得见到行动迹象的「新南方」的代表。他想要揣摩他们的动机，揣摩他们打算怎样去为黑人争取那份公道，想弄清他们究竟敢走多远，去挑战那正从智识上、道德上、经济上扼杀着南方的既定秩序。肯尼思对他所处的环境怀着太高的理想，急切地寻觅着他梦中那位伟大的斗士——一个肯为南方黑人一个更光明的新时代，敢冒危险、敢受辱骂、甚至敢舍生赴死的人——这寻觅近乎天真。自他回到中央城以来所见的种种，已叫这希望暗淡了几分，因为他不是个不肯反思的人。然而，他还没看透那座由激情、仇恨与贪婪堆成的、便是所谓南方的火山底下究竟埋着什么；他还没意识到：南方从未为任何一桩伟大的道德事业造就过一个殉道者——一个有足够的勇气、不计后果地站出来反对南方任何一条既定、教条信念的人。诚然，内战之中也有些人怀着南方是对的这等坚定的信念而战——纵然后来证明他们的理想主义是扭歪了的。可即便在那时，这些人也只是随地域偏见的潮流而动，并非逆流而上。
+那天傍晚肯尼思动身赴会，心里既怀着几分热切的盼望，也揣着几分忐忑——因为他不知道斯科特医生和其他几位会怎样待他。他在约翰·安东尼的办公室里见到有三个人在等着他，安东尼便是这三人之一。他走过那栋空无一人的大楼的走廊，脚步声像幽灵似的来回回荡。敞开的窗外，从下面街上飘进来压低了的汽车嘈杂声、报童的叫卖声，还有那悠闲的人群在桃树街（Peachtree Street，亚特兰大主干大道）上来来往往时不安分的窸窣脚步声。肯尼思打量着这三位，他感到他们是那种人们听得耳熟、却难得见到行动迹象的「新南方」的代表。他想要揣摩他们的动机，揣摩他们打算怎样去为黑人争取那份公道，想弄清他们究竟敢走多远，去挑战那正从智识上、道德上、经济上扼杀着南方的既定秩序。肯尼思对他所处的环境怀着太高的理想，急切地寻觅着他梦中那位伟大的斗士——一个肯为南方黑人一个更光明的新时代，敢冒危险、敢受辱骂、甚至敢舍生赴死的人——这寻觅近乎天真。自他回到中央城以来所见的种种，已叫这希望暗淡了几分，因为他不是个不肯反思的人。然而，他还没看透那座由激情、仇恨与贪婪堆成的、便是所谓南方的火山底下究竟埋着什么；他还没意识到：南方从未为任何一桩伟大的道德事业造就过一个殉道者——一个有足够的勇气、不计后果地站出来反对南方任何一条既定、教条信念的人。诚然，内战之中也有些人怀着南方是对的这等坚定的信念而战——纵然后来证明他们的理想主义是扭歪了的。可即便在那时，这些人也只是随地域偏见的潮流而动，并非逆流而上。
 
 肯尼思是在南方的学校里受的教，那里的历史课本一向把邦联的领袖们捧得高高的，把李、杰克逊、约翰斯顿、戈登抬到只比希腊神话里的英雄低那么一点点的高度，又一味地贬损、咒骂北方的事业和北方的领袖。像许许多多有色人青年一样，肯尼思把摆在他面前的这一套现成的、谬误百出的评判照单全收了。因此，他把对坚强、无畏的领袖的指望定得过高，同时又没能看清南方从未孕育出一个亚伯拉罕·林肯、一个加里森（Garrison）、一个萨姆纳（Sumner），甚至连一个像约翰·布朗（John Brown）那样、因对愚蠢、无知与罪恶的愤慨而迸发出夺目光华、又为这一桩事业壮烈赴死的流星式人物都不曾有过——这其实再自然不过。那次与史蒂文森法官令人难忘的长谈，已使肯尼思的眼睛睁开了一半。法官的话——说南方自夸的盎格鲁-撒克逊优越论（Anglo-Saxonism），因种族问题所带来的种种压制，已在一切事情上凝结成了道德上的懦弱——像酸液一样蚀刻在他的心头。然而肯尼思于人情世故毕竟还太生，还无法完全领会这位长者那番愤世之言的全部分量。他仍在寻觅那个能符合他心目中伟大领袖理想的人——那个人会像一个新时代的十字军，引领白人和黑人一同走出南方似乎正陷在其中的这潭死水。于是肯尼思满怀焦灼地审视着面前的这三位，想看看他们当中是不是碰巧有人佩着那枚足以证明他就是他所寻觅的摩西（Moses）的勋章。
 
@@ -3900,7 +3742,7 @@ He had been reviled, misunderstood both deliberately and by those who were not s
 ===Chinese===
 自然而然地，他的目光头一个便落在斯科特医生身上，因为史蒂文森法官说起他时最为赞许。他是亚特兰大一所较大教堂的牧师，常常替佐治亚仗义执言，呼吁对黑人要多一分仁慈、多一分公道，言辞颇见气力。他个子极高。那超出常人的身量，配上又干又细又长的身板，使他看上去几乎有些形容枯槁，他那一身宽松的黑毛呢西服又把这副模样衬得更甚。低领的褶子底下探出一只上了浆的白麻布蝴蝶结领结，四个尖端僵僵地翘着，各朝一方，活像风车的四片翅翼。他那颇大的脑袋头顶已秃，可边上绕着一圈黄白色的头发，发梢打着卷，叫他的脸显得比实际更圆。浓密的眉毛遮着一双淡蓝色的眼睛，那双眼睛与随时挂在脸上的笑一起眨动着，笑时露出一口大大的黄牙。斯科特医生说话，时不时夹进些牧师的口吻——「耶稣的精神」——「作为基督徒」——「我们的主和救主」。他称呼他的白人同伴总是「安东尼弟兄」「戈登弟兄」。对肯尼思，他始终只称「医生」。
 
-肯尼思对斯科特医生的诚意隐隐生出几分疑窦。他想要看透那张仿佛罩在牧师脸上的面具——那面具把他脑中翻腾的一切都遮得严严实实。某种说不清道不明、却又实实在在的东西挡住了他的去路——一种过分殷勤的和气，油腻得让人难以相信是真心。不，肯尼思思忖，斯科特医生不是那个人。这番打量前后不过几秒钟，肯尼思心里却已拿定了主意。他这样仓促地给斯科特医生下了断语，对斯科特医生实在是一种虽出于无心、却确确实实的不公。在斯科特医生的心底深处，他其实早就明白：要在南方为开明做点什么事，他就势必——至少在审慎所指引的范围之内——做一个心智上的变色龙（chameleon）[2]。他为这一抉择吃过苦，因为倘若命运把他放在一个更开明、更明理的环境里，他的宗教信仰以及种种别的信念，本会比现在先进得多。他那块心智之矿里本含的金子，已在他因直言反对一套在他看来不义的制度而招来的苦楚中显露了出来。
+肯尼思对斯科特医生的诚意隐隐生出几分疑窦。他想要看透那张仿佛罩在牧师脸上的面具——那面具把他脑中翻腾的一切都遮得严严实实。某种说不清道不明、却又实实在在的东西挡住了他的去路——一种过分殷勤的和气，油腻得让人难以相信是真心。不，肯尼思思忖，斯科特医生不是那个人。这番打量前后不过几秒钟，肯尼思心里却已拿定了主意。他这样仓促地给斯科特医生下了断语，对斯科特医生实在是一种虽出于无心、却确确实实的不公。在斯科特医生的心底深处，他其实早就明白：要在南方为开明做点什么事，他就势必——至少在审慎所指引的范围之内——做一个心智上的变色龙（chameleon）。他为这一抉择吃过苦，因为倘若命运把他放在一个更开明、更明理的环境里，他的宗教信仰以及种种别的信念，本会比现在先进得多。他那块心智之矿里本含的金子，已在他因直言反对一套在他看来不义的制度而招来的苦楚中显露了出来。
 
 他挨过咒骂，被人误解——有的是人家存心的，有的则出于那些不如他开明的人。无论什么落到他头上，他都默默忍下，哪怕是三K党扬言要给他涂柏油、要他的命之类的威胁，他也一味忍着，所寻的不过是一条由审慎——若说不上由勇气——所指点的路。
 
@@ -3956,7 +3798,7 @@ Frankly and clearly Kenneth told of the simple scheme. Occasionally one of his h
 ===Chinese===
 「还有哇，史蒂文森法官也一直写信跟我谈起你，」斯科特医生接着说。「我们这几位对你做的事都很感兴趣，医生，我们盼你开诚布公地谈。对我们，你尽可以敞开来说，」他添了一句。
 
-这三位对肯尼思正在筹划的那套计划，确实抱着真切的兴趣。他们都够聪明，看得出：为着避免一场不可避免的冲突，南方的种族关系非得作某种调整不可。至于那「某种」调整究竟是什么，他们并不知道。他们觉得挑战现有秩序的时机尚未成熟，而且哪怕时机成熟，他们多半也不愿下这样一道的命令。然而他们又急切地想审视这位有色人提出的计划，心存一线几乎无望的希望——其中或许藏着一条轻易解开这道难题的捷径。
+这三位对肯尼思正在筹划的那套计划，确实抱着真切的兴趣。他们都够聪明，看得出：为着避免一场不可避免的冲突，南方的种族关系非得作某种调整不可。至于那「某种」调整究竟是什么，他们并不知道。他们觉得挑战现有秩序的时机尚未成熟，而且哪怕时机成熟，他们多半也不愿下这样一道命令。然而他们又急切地想审视这位有色人提出的计划，心存一线几乎无望的希望——其中或许藏着一条轻易解开这道难题的捷径。
 
 肯尼思坦率而清楚地讲了一遍这套简单的方案。听的人偶尔插进来问一句，但大多数时候都静静地把他的话听完。事情讲完，三人都默然坐着，各自在心里盘算这套计划的种种可能。约翰·安东尼头一个开口，可他一上来谈的却是整个种族问题，而不是肯尼思针对其中某一方面所提的方案。
 
@@ -4114,15 +3956,7 @@ It was Gordon who answered.
 
 「可南方倒好，一门心思要解决种族问题，却把哈珀这样受过教育的黑人一笔从账上撇开不算。咱们是该醒醒了。」
 
----
-
-> 译注：
->
-> [1] **Peachtree Street（桃树街）**：亚特兰大最著名的主干大道，该城商业与社会生活的中枢街道。本章肯尼思赴会的写字楼便坐落于此，窗外飘进来的正是亚特兰大都会的市声。
->
-> [2] **变色龙（chameleon）**：呼应第7章术语表所记——肯尼思曾以「变色龙」喻南方黑人的生存策略：「变换肤色以迁就环境」方可存活。此处作者将这同一比喻反手用在白人开明派斯科特医生身上：在种族压迫如铁桶般的南方，即便是心怀开明的白人，欲有所作为亦不得不随时变换立场以求自保，足见这套体制对黑白两族的共同扭曲。
-
-## XX / 第二十章
+## XX / 二十
 
 ===Original===
 Early Friday morning Kenneth left for Central City, before the *Atlanta Constitution* appeared on the streets for sale. Soon after his train left Macon on the way South, the engine blew out a cylinder head. They remained there until another could be dispatched from Macon to replace it. There had come to his stopping-place in Atlanta, a few minutes after he had left, a telegram which had been sent from a town twenty miles distant from Central City, telling him to remain in Atlanta until further notice. Jane had paid a man liberally to drive through the country to get the telegram off in time. It would not have done to send such a wire from Central City. All these things had so happened as though the very fates themselves were in league against Kenneth.
@@ -4132,7 +3966,7 @@ In total ignorance of what had happened to Mamie and Bob and the eventful chain 
 ===Chinese===
 星期五清早，肯尼思动身回中央城，那时《亚特兰大宪法报》（*Atlanta Constitution*）还没上街售卖。他乘的火车刚驶离梅肯向南开去，机车就崩了一个汽缸盖。他们被撂在那儿，直到梅肯另派一辆来替换。就在他离开亚特兰大落脚处几分钟之后，一封电报送到了那里——是从离中央城二十英里外的一个镇上发来的，叫他留在亚特兰大听候通知。简花了一大笔钱雇人赶着马车穿过乡间，好把电报及时拍发出去。这样的电报，断不能从中央城发出。这一桩桩一件件凑到一起，仿佛命运本身也伙同起来和肯尼思作对。
 
-玛米和鲍勃出了什么事，他离开中央城这三天里又接连发生了什么——肯尼思全然不知，只坐在那憋闷、发臭、肮脏的吉姆·克劳（Jim Crow）[1]车厢里，一心沉浸在自己的心事中。他邻座是个聒噪、气味难闻的黑人（Negro），每逢他们停靠的那成百上千个小站，这人似乎站站都有熟人。肯尼思挨着窗户坐，那人便探过身、越过他，把头探出窗外，扯开嗓门，乐呵呵地跟月台上的朋友打招呼。遇见那几个没熟人的站，他就向素不相识的人问些傻气、有时倒也逗趣的问题。肯尼思忍了又忍，到底还是请这爱找麻烦的家伙消停些。那人向身后另一个同类抱怨起来，肯尼思虽恼火，听了也觉得好笑。「哼！」他嘟囔道，「我说的就是这话——讲究穿戴的黑鬼（nigger）就是这样——倒好像这火车是他家的。我花的钱，」他越发理直气壮地宣告，「跟他一个子儿不差，他要是不乐意，大可以下车走路去。」说罢，冲自己这句俏皮话长长地笑了一声。肯尼思只望着窗外，并不理他。他的心思全在别处。
+玛米和鲍勃出了什么事，他离开中央城这三天里又接连发生了什么——肯尼思全然不知，只坐在那憋闷、发臭、肮脏的吉姆·克劳（Jim Crow）车厢里，一心沉浸在自己的心事中。他邻座是个聒噪、气味难闻的黑人（Negro），每逢他们停靠的那成百上千个小站，这人似乎站站都有熟人。肯尼思挨着窗户坐，那人便探过身、越过他，把头探出窗外，扯开嗓门，乐呵呵地跟月台上的朋友打招呼。遇见那几个没熟人的站，他就向素不相识的人问些傻气、有时倒也逗趣的问题。肯尼思忍了又忍，到底还是请这爱找麻烦的家伙消停些。那人向身后另一个同类抱怨起来，肯尼思虽恼火，听了也觉得好笑。「哼！」他嘟囔道，「我说的就是这话——讲究穿戴的黑鬼（nigger）就是这样——倒好像这火车是他家的。我花的钱，」他越发理直气壮地宣告，「跟他一个子儿不差，他要是不乐意，大可以下车走路去。」说罢，冲自己这句俏皮话长长地笑了一声。肯尼思只望着窗外，并不理他。他的心思全在别处。
 
 ===Original===
 Every few minutes he would feel the lump in the lower right-hand vest-pocket with a touch that was almost loving in its tenderness. He hoped Jane would like the ring—it had cost a little more than he had expected to pay or could afford, but the best was none too good for a girl like her. He could see Jane’s eyes now when he opened the little box and she for the first time saw the glittering facets of the beautiful stone. He smiled in anticipation of her joy. And then he’d put it on her finger and she’d put her arms around his neck and he’d feel again her warm, soft, passionate, clinging lips. Lucky he didn’t get too deeply tied up with that girl years ago in New York. She had kissed as though she’d had long practice at it. Too sophisticated—nothing like Jane. Jane wasn’t experienced in kissing—but the thrill it gave him! It was funny about girls. Most of them didn’ think a kiss meant very much. He had kissed one—two—three—four—oh, lots of them! But all of them put together couldn’t begin to equal in warmth, the vividness of one kiss from Jane.
@@ -4176,11 +4010,11 @@ Thank Goodness, there’s Ashland! Next stop’s Central City. Be home in an hou
 
 我眼前已经看见简了。我想想，五点了。大概在做晚饭吧。她菜做得那么好，真叫人高兴。如今的姑娘，多半连烧壶水都能烧糊。
 
-他回想昨夜与斯科特医生、约翰·安东尼，还有戈登那场难得的谈话。知道南方还有那么几个白人，在认真思索种族问题，还想力求公道，这是叫人宽慰的。南方大多数白人，都是当代的本丢·彼拉多（Pontius Pilate）[2]——不论比喻上还是字面上，不论精神上还是道义上，他们都洗清自己，对日益纠缠的种族问题不愿负一点点个人的责任。他不知道南方还有多少像那三位这样的人——胸襟开阔，却不敢开口。尤因、史蒂文森法官、斯科特、安东尼、戈登——言谈举止间，个个都像是怕得要死，生怕外人知道他们心里竟动了「公道」这个念头。他暗想：还要多久，他们才能鼓起足够的勇气，拿出一个男子汉该有的立场来？那一天会不会赶在持续的压迫必将引发的那场不可避免的冲突之前到来？
+他回想昨夜与斯科特医生、约翰·安东尼，还有戈登那场难得的谈话。知道南方还有那么几个白人，在认真思索种族问题，还想力求公道，这是叫人宽慰的。南方大多数白人，都是当代的本丢·彼拉多（Pontius Pilate，审判耶稣时洗手推责的罗马总督）——不论比喻上还是字面上，不论精神上还是道义上，他们都洗清自己，对日益纠缠的种族问题不愿负一点点个人的责任。他不知道南方还有多少像那三位这样的人——胸襟开阔，却不敢开口。尤因、史蒂文森法官、斯科特、安东尼、戈登——言谈举止间，个个都像是怕得要死，生怕外人知道他们心里竟动了「公道」这个念头。他暗想：还要多久，他们才能鼓起足够的勇气，拿出一个男子汉该有的立场来？那一天会不会赶在持续的压迫必将引发的那场不可避免的冲突之前到来？
 
 有色人（coloured）不会再忍多久了。他们在北方组织起来，甚至南方也在组织，要用合法的手段改善自己的命运。可他们当中有些人已经绝望了。武装反抗是愚蠢的，是必死无疑。可无论如何，即便那样，也比一直这么下去要强。
 
-老天，他暗想，先把种族问题搁一搁吧！一个黑人，这辈子都逃不开它，日夜缠着他，像悬在头顶的达摩克利斯之剑（sword of Damocles）[3]。又像漩涡里的一只软木塞，把他这边那边地抛来掷去，永不停歇。得想点别的事，不然会把他逼疯的。玛丽·尤因大概已经脱离危险了吧。
+老天，他暗想，先把种族问题搁一搁吧！一个黑人，这辈子都逃不开它，日夜缠着他，像悬在头顶的达摩克利斯之剑（sword of Damocles）。又像漩涡里的一只软木塞，把他这边那边地抛来掷去，永不停歇。得想点别的事，不然会把他逼疯的。玛丽·尤因大概已经脱离危险了吧。
 
 等她全好了就高兴了。我可不喜欢一趟趟往那种白人宅子里跑。邻居们会说闲话呢。我该向罗伊·尤因收多少？两百块？行，他出得起。盼他早点把钱给我。我和简去度蜜月用得上，差不多正好够开销。蜜月。一向觉得这是顶傻的一个名目。可如今听着倒也不赖了。既是属于我和简的，就不一样了。
 
@@ -4194,7 +4028,7 @@ When he found no one around, Kenneth picked up his bag and started down the plat
 He thought nothing of the fact that his house was darkened. He rang the bell but no one answered. Thinking his mother and Mamie were out visiting in the neighbourhood, he dug down in his bag, got his keys, and let himself into the house. His mother was coming down the stairs, an oil lamp in her hands. As he went up to kiss her, he noticed her eyes were sunken and red. Anxiously he inquired the reason.
 
 ===Chinese===
-肯尼思下了火车，四下找鲍勃。鲍勃不在。他环顾四周，想另找一个有色人送他回家。他知道，去央哪一位白人出租车司机送他回家都是白搭——他们只会觉得请他载一个黑人（Negro）简直是一种侮辱。他纳闷怎么一个黑人都看不见。往常这会儿总有一大群人。看火车进站，是白人和有色人一天里最大的消遣。那是一种熟悉的、对远方与冒险的向往——想和外面那个更辽阔、更有意思的世界沾上点边儿，虽说他们当中没有谁能把自己去火车站时心底那些根本的心理反应说得头头是道。他们也从不朝那上头想——这只是这一天里一桩叫人快活的小事，如此而已。
+肯尼思下了火车，四下找鲍勃。鲍勃不在。他环顾四周，想另找一个有色人送他回家。他知道，去央求任何一位白人出租车司机送他回家都是白搭——他们只会觉得请他载一个黑人（Negro）简直是一种侮辱。他纳闷怎么一个黑人都看不见。往常这会儿总有一大群人。看火车进站，是白人和有色人一天里最大的消遣。那是一种熟悉的、对远方与冒险的向往——想和外面那个更辽阔、更有意思的世界沾上点边儿，虽说他们当中没有谁能把自己去火车站时心底那些根本的心理反应说得头头是道。他们也从不朝那上头想——这只是这一天里一桩叫人快活的小事，如此而已。
 
 四下找不见一个人，肯尼思拎起手提包，沿着月台朝街上走去。他从那一群群人身边走过时，他们骤然沉寂下来——他注意到了，却没怎么放在心上。他听见一句嘟囔的咒骂，可压根儿没想到这话也许和自己有什么干系。他一心只想赶到家、见着家里人、给海勒姆·塔克打个电话告诉他妻子手术平安、正在静养——又急着把自己收拾清爽、好上简那儿去——便抄近路穿过一片田地，省下半英里的脚程，不必绕远走李街那条穿城的路。他迈着当年当兵时那种又长又自在的大步，一边走，一边接着在火车上的那些胡思乱想。
 
@@ -4234,7 +4068,7 @@ He laughed—an agonized, terrible mockery that made his mother look at him shar
 He laughed again. His mother had ceased her loud wails of grief and sat rocking to and fro, her arms folded tightly across her breast as though she held there the babe who had grown up and met so terrible a fate. Low, convulsive sobs of anguish seemed to come from her innermost soul.… She anxiously touched Kenneth on the shoulder as he laughed. It had a wild, a demoniacal, an eerie ring to it that terrified her.…
 
 ===Chinese===
-哈珀太太这一场哀号，正像从前那位拉结（Rachel）[4]为她的儿女哀哭，因为他们都不在了。肯尼思呆坐着。这太可怕了——太具毁灭性——是太天崩地裂的一场惨剧，教人无从领会！玛米——他自家亲爱的小妹妹——被撕扯、被蹂躏，一生尽毁！鲍勃——他满腔的热血与抱负，他对一切精美高尚之物的深切敏感，以及他对卑鄙、狭隘、恶毒、不公、肮脏的强烈憎恨——鲍勃——他的兄弟——竟死于一群暴民之手！谢天谢地，他在他们下毒手之前就已经死了！
+哈珀太太这一场哀号，正像从前那位拉结（Rachel，《圣经》中为儿女哀哭的先祖之母）为她的儿女哀哭，因为他们都不在了。肯尼思呆坐着。这太可怕了——太具毁灭性——是太天崩地裂的一场惨剧，教人无从领会！玛米——他自家亲爱的小妹妹——被撕扯、被蹂躏，一生尽毁！鲍勃——他满腔的热血与抱负，他对一切精美高尚之物的深切敏感，以及他对卑鄙、狭隘、恶毒、不公、肮脏的强烈憎恨——鲍勃——他的兄弟——竟死于一群暴民之手！谢天谢地，他在他们下毒手之前就已经死了！
 
 他笑了——那是一种苦痛至极、可怖的、嘲弄的笑，引得母亲锐利地望了他一眼。他一直是个该死的大傻瓜！他苦涩地回想几个小时之前自己在火车上的那些念头。老天，此刻它们显得何其琐碎、何其无聊！那真不过是几个钟头之前的事吗？那一定是几个世纪——几世几劫之前的事了。他听见窗外蟋蟀的鸣叫。从街头飘来一声响亮的大笑。他那软塌塌的衣领叫他心烦。火车上的煤渣还在他背上磨。他纳闷，到了这般田地，自己怎还能觉察到这些琐碎的俗事。
 
@@ -4260,7 +4094,7 @@ His mother, whom he had forgotten in the intensity of his hatred, became alarmed
 
 「哦，肯！」她焦急地喊，「你要去干什么？」
 
-「我要把每一个我撞见的、那该死的『穷白佬（Cracker）』[5]都杀光！」她扑通一声跪倒，痛苦地哀求着，紧紧抱住他，他则要把她搂在自己膝头的双臂掰开。他像打摆子一样发着抖——脸上是一副复仇的、死灰般的神气。一股狂战士（Berserker）[6]般的狂怒填满了他全身，他恨不得用自己这双手，把一个白人——任何一个白人——活生生地撕成碎片。
+「我要把每一个我撞见的、那该死的『穷白佬（Cracker）』都杀光！」她扑通一声跪倒，痛苦地哀求着，紧紧抱住他，他则要把她搂在自己膝头的双臂掰开。他像打摆子一样发着抖——脸上是一副复仇的、死灰般的神气。一股狂战士（Berserker）般的狂怒填满了他全身，他恨不得用自己这双手，把一个白人——任何一个白人——活生生地撕成碎片。
 
 ===Original===
 “Kenneth, my boy! My boy!” cried his mother. “You’re all I’ve got left! Don’t leave me! Don’t leave me! My little Bob is dead! My Mamie is ruined! You’re all I’ve got! You’re all I’ve got! Don’t leave me, lambkins! Don’t leave your old mother all alone, honey!”
@@ -4302,7 +4136,7 @@ At length his raging subsided a little. His mother was pleading with him with a 
 ===Chinese===
 肯尼思怒不可遏。他不由自主地咒骂起来。她连他说些什么、这些话里有什么分量，都听不明白了。她甚至没有有意识地听见。他把天下所有活着的白人，不分皂白地一个个咒了个遍。这帮该死的胆小鬼！这帮肮脏的狗东西！这帮臭气熏天的臭鼬，以一千打一个地来欺人！
 
-「优越种族」！「文明的守护者」！「优越」，好一个优越！他们竟说非洲人低人一等！他们竟一脸奸笑的虚伪，去咒骂土耳其人！他们为了比利时，向「匈人（Huns）」[7]开战！这些人当中，没有一个做过哪怕一桩像佐治亚这帮「文明的守护者」所干下的那样禽兽不如的事！文明！见鬼去吧！这帮该死的伪君子！
+「优越种族」！「文明的守护者」！「优越」，好一个优越！他们竟说非洲人低人一等！他们竟一脸奸笑的虚伪，去咒骂土耳其人！他们为了比利时，向「匈人（Huns，一战协约国对德军的蔑称）」开战！这些人当中，没有一个做过哪怕一桩像佐治亚这帮「文明的守护者」所干下的那样禽兽不如的事！文明！见鬼去吧！这帮该死的伪君子！
 
 这帮骗子！这帮恶鬼！「白人的文明」！呸！那是黑皮肤、棕皮肤、黄皮肤的手建起来的！白人像食腐的秃鹫一样，啖食着深色人种腐烂的血肉！还把他们的劳作据为己有！还把那些以自己的血肉之躯垫起他们这肮脏文明的人，一把火烧了！
 
@@ -4326,37 +4160,15 @@ As though the sounds were worlds away, he heard his mother moving in the room ab
 For hours he lay there. The noises of the street ceased. He heard no more his mother above. Exhausted with the ordeal through which she had passed, she had probably fallen asleep.… And yet he did not move. He heard the clock in the hall strike eleven.… He counted the strokes, marvelling the while that time was yet measured in hours and minutes and days.… His soul was even as the body of a woman in travail.…
 
 ===Chinese===
-他这一场狂怒耗尽了气力，瘫倒在地上。楼上隐隐传来一声微弱的哭叫。「是玛米！」母亲惊慌地低声说。她把他撂在那儿，赶忙跑去看她另一个孩子。临走前，她逼着肯尼思答应：在她回来之前，绝不出去。他躺在地上，像是昏了过去。这是他的客西马尼（Gethsemane）[8]。他觉得仿佛有一只巨手在拧他的灵魂，直拧到它淌出血来。他想起玛米在那片田里躺了那么几个钟头——那是那群恶鬼在她身上逞完了他们那桩肮脏勾当之后的事。流着血，被撕扯，被蹂躏！玛米，一向那样温柔，那样无私，那样不声不响——老天，他怎么没有多想着她一点，多体贴她一些？不，他一味沉浸在自己的幸福和前程里，几乎没有把她放在心上。他怎么就没有呢？他怎会这样自私？他怎能弥补过去这一切的疏慢？
+他这一场狂怒耗尽了气力，瘫倒在地上。楼上隐隐传来一声微弱的哭叫。「是玛米！」母亲惊慌地低声说。她把他撂在那儿，赶忙跑去看她另一个孩子。临走前，她逼着肯尼思答应：在她回来之前，绝不出去。他躺在地上，像是昏了过去。这是他的客西马尼（Gethsemane，耶稣受难前夜独自苦祷之地）。他觉得仿佛有一只巨手在拧他的灵魂，直拧到它淌出血来。他想起玛米在那片田里躺了那么几个钟头——那是那群恶鬼在她身上逞完了他们那桩肮脏勾当之后的事。流着血，被撕扯，被蹂躏！玛米，一向那样温柔，那样无私，那样不声不响——老天，他怎么没有多想着她一点，多体贴她一些？不，他一味沉浸在自己的幸福和前程里，几乎没有把她放在心上。他怎么就没有呢？他怎会这样自私？他怎能弥补过去这一切的疏慢？
 
 这就让他想起了母亲方才说的话。他们如今确实需要他！比以往任何时候都更需要！要不是母亲拦着，他怎会发作起这一场报复的狂乱？他又该从哪儿下手、对谁下手呢？
 
 可这不报仇，难道不是怯懦吗？一想到在这个节骨眼上还怯懦，他就痛恨自己。老天，他这一向怯懦得还嫌不够吗！要是他此刻不能像个男子汉那样作为，九泉之下的鲍勃岂不要咒他？可是，活下去，岂不是需要更大的勇气？这个念头稍稍安慰了他。
 
-那声响仿佛是从几个世界之外飘来的——他听见母亲在楼上屋里走动，照料着玛米。他听见街上的声响。几里外有狗叫。近处有公鸡啼。他想起威尔逊牧师上一个礼拜天的布道，讲的是基督在被卖那一刻的事，讲的是彼得不认他的主[9]，以及鸡叫了三遍。他自己，岂不也是在背弃他的本分——他的家人——他的良知——他的一切吗？他的心思，又在那一片他已经反复趟过的地方兜起圈子来。……
+那声响仿佛是从几个世界之外飘来的——他听见母亲在楼上屋里走动，照料着玛米。他听见街上的声响。几英里外有狗叫。近处有公鸡啼。他想起威尔逊牧师上一个礼拜天的布道，讲的是基督在被卖那一刻的事，讲的是彼得不认他的主，以及鸡叫了三遍。他自己，岂不也是在背弃他的本分——他的家人——他的良知——他的一切吗？他的心思，又在那一片他已经反复趟过的地方兜起圈子来。……
 
 他就这样在地上躺了好几个钟头。街上的声响都歇了。楼上母亲那边也再听不见动静。她熬过了那场劫难，大约已经累极睡过去了。……可他还是一动不动。他听见门厅里那只钟敲了十一下。……他数着钟声，一边纳罕，时间竟仍是用小时、分钟、日子来计量的。……他的灵魂，正如一个正在难产的妇人的身子。……
-
----
-
-> 译注：
->
-> [1] **Jim Crow（吉姆·克劳）**：美国南方种族隔离制度的通称（第1章已注）。此处指南方铁路上隔离黑人的车厢，是制度对黑人之日常屈辱的具体体现。
->
-> [2] **Pontius Pilate（本丢·彼拉多）**：《新约·福音书》中审判耶稣的罗马总督，曾在众人面前「洗手」以示自己对耶稣之死不负责任，成为「推卸罪责」的代名词。此处肯尼思痛斥南方白人明知种族不公，却洗手推卸道义责任。
->
-> [3] **sword of Damocles（达摩克利斯之剑）**：源自希腊传说——叙拉古僭主狄奥尼修斯让廷臣达摩克利斯坐于自己宝座，头顶一柄以单根马鬃悬挂的利剑，喻「权力与荣华之下随时降临的灾祸」。此处喻黑人之于南方种族恐怖体制，日夜头顶悬剑、不知何时落下。
->
-> [4] **Rachel（拉结）**：《旧约·耶利米书》31:15（亦见《马太福音》2:18）载「拉结哭她的儿女，不肯受安慰，因为他们都不在了」，原指以色列民被掳时 Rachel 为后裔悲哭。此处作者以这一典故写哈珀太太为失去儿女而哀号。
->
-> [5] **Cracker（穷白佬）**：美国南方贫苦白人的贬称（第1章已注，本章为肯尼思在盛怒中的痛斥）。此处保留其种族与阶级双重意味。
->
-> [6] **Berseker（原文如此，Berserker 狂战士）**：北欧传说中陷入战斗狂怒、不知痛楚的维京战士。作者此处拼写作 Berseker，系 Berserker 之讹或排版之误，译文从其本义译「狂战士」并附原文。
->
-> [7] **the Huns（匈人）**：一战时期协约国（尤英国）宣传中对德军的蔑称，借五世纪蹂躏欧洲的匈人阿提拉之名妖魔化德国。此处肯尼思反讽：白人以「匈人暴行」开战，自己在佐治亚对黑人所行之兽行，比匈人更甚。
->
-> [8] **Gethsemane（客西马尼）**：《新约》记载耶稣被钉十字架前夜在客西马尼园独自痛苦祈祷之地（《马太福音》26:36–46）。此处喻肯尼思独自经历灵魂最痛苦、最孤独的一夜。
->
-> [9] **Peter denying his Lord, and the cock crowing thrice（彼得不认他的主，及鸡叫三遍）**：《新约·福音书》载，耶稣预言门徒彼得在鸡叫以先要三次不认自己，后皆应验（如《马太福音》26:34、69–75）。此处肯尼思自况：在绝望与恐惧中，他是否也在背弃自己对家人、对良知、对一切的本分，正如彼得在那一夜背弃了他的主。
 
 ## XXI / 二十一
 
@@ -4470,7 +4282,7 @@ He paused for breath and then continued his vitriolic diatribe against the white
 “And where’s that cowardly husband of yours?” he demanded in a voice of rising fury. “Why didn’t he come and ask me to save your daughter? No, he’s like the rest of the damned cowards—makes his wife do it, thinking I’m fool enough not to know he’s there at the telephone telling you what to say. No, no, wait until I’m through! … He’s where? Atlanta? What’s he doing there? Why did he leave his daughter when he knew she might die any minute? Oh, no! You can’t feed me any bait like that! I’m through, I tell you—I’m through listening to the lying flattery you white folks use to fool ignorant and blind Negroes like me! What? Why—I don’t see—don’t understand! Oh, well, I suppose I might as well, then. Yes, I’ll be over within ten minutes. Tell Dr. Bennett to wait there until I come. What? He’s gone! All right, I’ll come! Goodbye!”
 
 ===Chinese===
-「还有你那个缩头缩脑的丈夫哪儿去了？」他声音里的怒意节节攀升地质问道。「他干嘛不来求我救你女儿？哼，他和那帮该死的懦夫一个样——支使他老婆来干，还当我蠢得看不出他就守在电话旁，教你该说什么话？不，不，等我说完！…… 他在哪儿？亚特兰大？他去那儿干什么？他明知道女儿随时都可能咽气，干嘛还丢下她？哦，休想！你休想拿这种饵来钓我！我受够了，告诉你——我受够了听你们白人那一套骗人的奉承，专门用来哄骗我这种又瞎又盲的黑人（Negro）！什么？怎么——我不明白——听不懂！哦，也罢，我想我只好如此了。好，我十分钟内就到。叫贝内特医生在那儿等我。什么？他已经走了！好，我来！再见！」
+「还有你那个缩头缩脑的丈夫哪儿去了？」他声音里的怒意节节攀升地质问道。「他干嘛不来求我救你女儿？哼，他和那帮该死的懦夫一个样——支使他老婆来干，还当我蠢得看不出他就守在电话旁，教你该说什么话？不，不，等我说完！…… 他在哪儿？亚特兰大？他去那儿干什么？他明知道女儿随时都可能咽气，干嘛还丢下她？哦，休想！你休想拿这种饵来钓我！我受够了，告诉你——我受够了听你们白人那一套骗人的奉承，专门用来哄骗我这种又无知又盲目的黑人（Negro）！什么？怎么——我不明白——听不懂！哦，也罢，我想我只好如此了。好，我十分钟内就到。叫贝内特医生在那儿等我。什么？他已经走了！好，我来！再见！」
 
 ===Original===
 Slightly puzzled, he hung up the receiver and sat for a minute gazing at the desk pad in front of him, but seeing nothing. Why should Roy Ewing have gone to Atlanta to see him? Ewing knew he’d be back on Friday. He had told him so before leaving. It was mighty strange for him to act that way.
@@ -4482,7 +4294,7 @@ His mother entered the room, awakened by the sound of his shouting over the tele
 ===Chinese===
 他略带困惑地挂上听筒，坐了一分钟，眼睛盯着面前的吸墨纸，却什么也看不见。罗伊·尤因干嘛要跑去亚特兰大找他？尤因知道他周五就回来。临走之前他还跟他打过招呼。他这么个做法，真是太奇怪了。
 
-他母亲进了屋——她在电话里喊叫的声音吵醒了。她为自己撇下他这么久，满怀歉意地对他说话。
+他母亲进了屋——被他在电话里喊叫的声音吵醒了。她为自己撇下他这么久，满怀歉意地对他说话。
 
 「玛米一直闹得不安生，」她解释道，「等我好歹把她哄安静了，准是在她床边坐着睡着了。」她脸上浮起一个怅惘的笑。「你瞧，我已经三天没合眼了。」
 
@@ -4506,7 +4318,7 @@ His mind intent on his own tragedy, Kenneth drove on, guiding his car without co
 ===Chinese===
 哈珀太太得了这句应承，也只好将就着安心了。她的忧惧既已平伏，肯尼思吻了吻她，搀着她上楼回她的房间。回到诊所，他把该用的东西装进药箱，走到后院的车库，摇转福特车的引擎，开车上了乔治亚大道——距那场降临到他和他一家人头上、出自这同一群白人之手的双重浩劫，前后还不到七十二个钟头，他便去给一个白人病人瞧病了。
 
-他驶出院子时，听见母亲从窗口唤他：「早点回来呀，乖乖。」她上一次这么唤他，已是十五年前的事了。…… 他驱车穿过中央城黑黢黢的街道——下了李街，驶过那些早已人去楼空的商铺，驶过邦联纪念碑，又越过那条看不见、却分明存在的界线，把中央城殷实的白人与那些不那么走运的白人分隔开来。……
+他驶出院子时，听见母亲从窗口唤他：「早点回来呀，乖乖。」她上一次这么唤他，已是十五年多前的事了。…… 他驱车穿过中央城黑黢黢的街道——下了李街，驶过那些早已人去楼空的商铺，驶过邦联纪念碑，又越过那条看不见、却分明存在的界线，把中央城殷实的白人与那些不那么走运的白人分隔开来。……
 
 肯尼思一心系在自己的悲剧上，往前开着车，毫无意识地、机械地驾着方向。他清醒的头脑忙着把这一连串事情翻来覆去地盘桓，想找出一处哪怕再小的落脚之地，好让自己的心思有个着落。……
 
@@ -4536,9 +4348,9 @@ He paused impressively and allowed his eyes slowly to traverse the group, restin
 
 他煞有介事地顿了顿，让目光缓缓扫过众人，轮流在每个人脸上停下一道尖利、阴毒的逼视。他字斟句酌，把它们像勃朗宁机关枪的子弹一样一颗一颗吐出来。
 
-「你们——千万得记住——头一件——顶要紧的事！就是这一桩！出了事——不许——回头向我或者无形帝国（Invisible Empire）[1]任何一个官儿——报告！」他又顿了顿。「等那桩『意外』——出了之后！」他补充道。
+「你们——千万得记住——头一件——顶要紧的事！就是这一桩！出了事——不许——回头向我或者无形帝国（Invisible Empire）任何一个官儿——报告！」他又顿了顿。「等那桩『意外』——出了之后！」他补充道。
 
-「我想你们要知道的，就这些了，」他这话是打发众人。「他今儿夜里从亚特兰大回来了！报馆那边咱们已经打点妥当！你们里头要是有人被抓了，我想帕克警长（She’f Bob）[2]也不会把你们扣多久！」他自信地笑了起来收尾，他那个同伴也跟着一道笑。…… 
+「我想你们要知道的，就这些了，」他这话是打发众人。「他今儿夜里从亚特兰大回来了！报馆那边咱们已经打点妥当！你们里头要是有人被抓了，我想帕克警长（She’ff Parker）也不会把你们扣多久！」他自信地笑了起来收尾，他那个同伴也跟着一道笑。…… 
 
 ===Original===
 Though there was none to hear or see, they dispersed with silent and cautious movements and voices. They crept down the unlighted stairs, hands extended, fingers touching the walls on either side to aid them in making as little noise as possible. As the foremost reached the landing at the botton, he drew back sharply as he was about to step into the street.
@@ -4640,7 +4452,7 @@ The words he’d use sprang to his mind. “You murdered Mary yourselves!” he�
 ===Chinese===
 他在脑海中描画出第二天他将在其中担纲主演的那一幕。这个念头带来的那一阵快意的酥麻，使他的嘴唇浮起一个冷酷的笑。玛丽将躺在楼下客厅的棺材里。罗伊·尤因和他那个该死的、一把鼻涕一把泪的老婆，将在楼上嚎啕大哭、哀哀举丧。而他——肯尼思·哈珀，一个黑人，一个「该死的黑鬼」——将得意洋洋地凌驾于他们之上，用他尖刻如刀的痛斥鞭笞他们的灵魂、活活剥下他们的皮！他会言不由衷地、雷霆大发！他要骂他们是蠢货、恶棍、杀人凶手、杀孩子的凶手！
 
-他要说的那些话在脑海里一一浮现。「是你们亲手害死了玛丽！」他会说。「我不是叮嘱过你们，十天内不准给她吃任何东西吗？」他诘问。然后他们会哆嗦着承认，他的确是这么叮嘱他们的。「可是，不，」他会接着说，「你们不肯听一个『该死的黑鬼』的话！老贝内特，他懂的医学还不如一个马夫——多半还不如——他有一身白皮肤！而我的皮肤是黑的！所以——」说到这里他会一面佯装谦卑地鞠躬，一面极尽讽刺——「*所以*你们宁愿听他的，不听我的！而这一听——」这里再深深一鞠躬——「你们就亲手害死了自己的女儿！」说到这里他的嗓门将陡然拔高，怒不可遏地痛斥：「你们是杀人凶手！对，你们就是这种人！你们是杀人凶手！*是你们亲手害死了自己的女儿！我巴不得如此！我恨不得你们和你那一窝肮脏的种，通通跟她一起躺进那口棺材里！你们这一群，自以为是上帝的心肝宝贝、天选之族！你们这一群，自以为世上一切智慧都裹在你们那肮脏的小躯壳里！一切美德！一切聪明才智！一切！一切！**一切！***」
+他要说的那些话在脑海里一一浮现。「是你们亲手害死了玛丽！」他会说。「我不是叮嘱过你们，十天内不准给她吃任何东西吗？」他诘问。然后他们会哆嗦着承认，他的确是这么叮嘱他们的。「可是，不，」他会接着说，「你们不肯听一个『该死的黑鬼』的话！老贝内特，他懂的医学还不如一个兽医——多半还不如——他有一身白皮肤！而我的皮肤是黑的！所以——」说到这里他会一面佯装谦卑地鞠躬，一面极尽讽刺——「*所以*你们宁愿听他的，不听我的！而这一听——」这里再深深一鞠躬——「你们就亲手害死了自己的女儿！」说到这里他的嗓门将陡然拔高，怒不可遏地痛斥：「你们是杀人凶手！对，你们就是这种人！你们是杀人凶手！*是你们亲手害死了自己的女儿！我巴不得如此！我恨不得你们和你那一窝肮脏的种，通通跟她一起躺进那口棺材里！你们这一群，自以为是上帝的心肝宝贝、天选之族！你们这一群，自以为世上一切智慧都裹在你们那肮脏的小躯壳里！一切美德！一切聪明才智！一切！一切！**一切！***」
 
 ===Original===
 Oh, yes, he’d finish with infinite scorn: “*And you’ve got nothing! Nothing! **Nothing!** Nothing but lies and deceit and conceit and filthy, empty pride!*”
@@ -4652,7 +4464,7 @@ His maniacal exultation swept him on and on. He had stopped ministering to the s
 ===Chinese===
 哦，对，他会以无尽的鄙夷收尾：「*而你们一无所有！一无所有！**一无所有！**除了谎言、欺诈、自负，和那肮脏、空洞的骄傲，一无所有！*」
 
-老天，那他可真是了不起！布斯、特尔、巴里摩尔，还有他们所称道的一切伟大的演员，全凑在一处，也比不上他那一腔鄙夷，比不上他那忽高忽低的嗓门，比不上他那惊天动地的高潮！然后他将气宇轩昂地大步走出房间，留下他们像挨了打的狗一样蜷缩在那里！
+老天，那他可真是了不起！布斯、特里、巴里摩尔，还有他们所称道的一切伟大的演员，全凑在一处，也比不上他那一腔鄙夷，比不上他那忽高忽低的嗓门，比不上他那惊天动地的高潮！然后他将气宇轩昂地大步走出房间，留下他们像挨了打的狗一样蜷缩在那里！
 
 他那疯狂的亢奋把他一浪一浪地往前推。他已经不再照料床上那个生病的女孩了。他往后一靠，脸上挂着一丝狰狞的狞笑，看着眼前那个半昏迷的身躯在疼痛中挣扎。这一天——本来开始得那么光明、那么满怀希望——其中可怖的重压，对他已是太过了。他庆幸命运如此仁慈，及时把这样一个人送进他手里，好充当他替那些无缘无故给了他致命打击的人受过的替身。他觉得鲍勃——不管他现在是什么样——此刻也正含笑赞许他的所作所为。……
 
@@ -4680,7 +4492,7 @@ Kenneth, wearied beyond measure, rose and stupidly, weariedly, made preparations
 ===Chinese===
 肯尼思仍坐在玛丽的床边。他觉得眼皮沉重。很难睁着。复仇开始失去它的滋味。不像方才看起来那么甜美了。他想，把这些打算当面说给尤因一家听，又有什么用？他们不会懂的。他们从未见过舞台上伟大的演员。他们所见过的，无非是那些黏黏糊糊的电影戏子和傻里傻气的女人。简直是明珠暗投！他们永远不会领会他这场戏的妙处！不，不是戏。是反讽。是讥刺。是满盛怒火的瓶。是斟满苦胆的杯。
 
-为什么空气这样沉重？睁不开眼了。像是泡在氯仿（chloroform）[3]里。
+为什么空气这样沉重？睁不开眼了。像是泡在氯仿（chloroform）里。
 
 肯尼思陡然从昏迷中惊醒。玛丽正可怕地咳嗽着——喘不上气——窒息。她母亲尖锐地叫了一声。肯尼思飞快地清醒过来。天哪！刚才那真是一场可怖的梦。他手忙脚乱地施救起来。他使出自己所知的一切手段。他英勇地、急切地、拼命地忙活着。玛丽几乎已经没了。在像是过了好几个钟头之后，她才开始一点点夺回她在肯尼思沉溺于臆想复仇时所失去的生机。我的天！想想我刚才竟差点由着她死！愿主饶恕我！……
 
@@ -4774,16 +4586,6 @@ Promising her impatiently, without even comprehending what he promised, he ran d
 
 他不耐烦地应承着她，自己连应承了什么都没听明白，便奔下台阶，一心只想赶紧回家。
 
----
-
-> 译注：
->
-> [1] **Invisible Empire（无形帝国）**：三K党（Ku Klux Klan）自封的名号，对应其帝国式虚衔体系。本书第九章已交代，三K党内部以「无形帝国」之尊号与层级（如「崇高独眼巨人」「帝国党宫」等）自称，意在渲染其神秘性与权力威势。此处出自李街密谋召集三K党众的胖子首领之口，训诫党徒「事后不得向无形帝国的官儿报告」。
->
-> [2] **She’f Bob（鲍勃警长）**：原文为南方白人对警长（Sheriff）的方言读法，本书第七章已首现。指中央城警长罗伯特·帕克（Sheriff Robert Parker），亦为三K党徒同谋。胖子首领以「帕克警长不会把你们扣多久」一句，点破本地警权与三K党勾结、共谋加害肯尼思之实。
->
-> [3] **chloroform（氯仿）**：吸入式麻醉剂。本书第14章已首现其黑人乡土方音读法「chlo’form」，此处为肯尼思在极度疲惫中昏然入睡时的内心感受——「像是泡在氯仿里」，借医学意象写其神志的沉坠。塔克太太对麻醉的恐惧（第14章）与此处肯尼思自觉如堕麻醉之海的描写，共同构成二十世纪初南方黑人对现代医学既依赖又畏惧的复调。
-
 ## XXIII / 二十三
 
 ===Original===
@@ -4818,7 +4620,7 @@ The next morning, in a house in the coloured section of Central City, there sat 
 
 第二天早晨，在中央城有色人聚居区的一所房子里，坐着一个姑娘。……她眼里已无泪。……她脸上是绝望的神情。……她的悲恸太深，深得流不出泪。……她的膝上摊着一团柔软、雪白、泛着光泽、蓬松如云的东西。……它像奶油色的软缎（cream charmeuse）……像一件嫁衣。……一个女人走进屋来。……她的眼睛憔悴失神。……肩上围着一条围裙。……她是把它当作披肩胡乱披上的，自己却浑然不觉。……
 
-「孩子！孩子！」她喊道。「玛米睡了……所以我跑过来一会儿。」……她温柔地搂住那个年轻女子。……溃决了。眼泪的宣泄来了。滚烫、灼目、滚烫的泪，纷纷落在那团柔软的东西上——它再也不会被派上用场了。……两个女人，就这样哭作一团。……
+「孩子！孩子！」她喊道。「玛米睡了……所以我跑过来一会儿。」……她温柔地搂住那个年轻女子。……溃决了。眼泪的宣泄来了。炙热、灼目、滚烫的泪，纷纷落在那团柔软的东西上——它再也不会被派上用场了。……两个女人，就这样哭作一团。……
 
 ===Original===
 In the newspapers of the country there appeared the same day an Associated Press dispatch. It was sent out by Nat Phelps, editor of the *Central City Dispatch* and local agent for the Associated Press. It read:
@@ -4840,12 +4642,6 @@ This is the second lynching in Central City this week. On Thursday morning Bob H
 In a telegram to the Governor today, Sheriff Parker reported that all was quiet in the city and he anticipated no further trouble.
 
 ===Chinese===
-这是本周中央城发生的第二起私刑。星期四早晨，今日遭私刑处死的黑人之兄弟鲍勃·哈珀，在发狂杀死两名白人青年之后，被一支追捕队（posse）[1]击毙。至于该黑人为何要杀害这两名青年，无从查究，因这两人在本地一向声誉极佳。据信该黑人当时已暂时精神失常。
+这是本周中央城发生的第二起私刑。星期四早晨，今日遭私刑处死的黑人之兄弟鲍勃·哈珀，在发狂杀死两名白人青年之后，被一支追捕队（posse）击毙。至于该黑人为何要杀害这两名青年，无从查究，因这两人在本地一向声誉极佳。据信该黑人当时已暂时精神失常。
 
 在今天致州长的电报中，帕克警长报告称城中一切平静，预计不会再起风波。
-
----
-
-> 译注：
->
-> [1] **追捕队（posse）**：美国南方由警长临时召集、追捕逃犯的平民武装队。在 1920 年代的南方种族恐怖中，这种「追捕队」往往只是白人暴民借合法之名行私刑之实的掩护（见第十七章术语表）。

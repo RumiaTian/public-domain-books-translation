@@ -40,7 +40,7 @@ Dr. Worth was inclined to take the idea more seriously. “But a rope ladder—t
 
 “老天为证——我亲爱的老兄——”
 
-“哦，讲点道理，医生，您当然没有。那么，在您对门那间房里、同样也位于阳台正上方的，又是谁？是西登斯太太（Mrs. Siddons），那位管家。您只要见她一面，就断难想象她在一条绳梯上爬上爬下。不，医生，无论谁上了那阳台，都是从恩迪科特夫人房里过去的。我们又回到了同样那三个人身上：恩迪科特夫人、她的女佣，还有她的护士。”
+“哦，讲点道理，医生，您当然没有。那么，在您对门那间房里、同样也位于阳台正上方的，又是谁？是西登斯太太，那位管家。您只要见她一面，就断难想象她在一条绳梯上爬上爬下。不，医生，无论谁上了那阳台，都是从恩迪科特夫人房里过去的。我们又回到了同样那三个人身上：恩迪科特夫人、她的女佣，还有她的护士。”
 
 “可恩迪科特夫人根本不可能啊，中尉。她仍在我给她服的安眠药力之下。”
 
@@ -50,7 +50,7 @@ Dr. Worth was inclined to take the idea more seriously. “But a rope ladder—t
 
 “我还说不准。”
 
-“她和维克斯小姐（Miss Vickers）一样值得怀疑，不是吗？天下哪有半点道理，让维克斯小姐去枪杀恩迪科特？”
+“她和维克斯小姐一样值得怀疑，不是吗？天下哪有半点道理，让维克斯小姐去枪杀恩迪科特？”
 
 ===Original===
 “I’m not seriously considering Miss Vickers at all. It’s perfectly obvious that whoever did shoot Endicott was either directly responsible for the earlier attack during the evening or else involved in it as an accomplice.”
@@ -118,7 +118,7 @@ Nurse Vickers came in without the formality of knocking. Her glance toward the b
 
 “为什么呢，维克斯小姐？”
 
-“因为我自己当时并不在那里。我下楼到厨房煮咖啡去了。我把罗伯茨（Roberts）留下来照看恩迪科特夫人。您要知道，当时并没有什么非做不可的事，只要有人待在那儿就行。我敢说那样安排是完全可以的。”
+“因为我自己当时并不在那里。我下楼到厨房煮咖啡去了。我把罗伯茨留下来照看恩迪科特夫人。您要知道，当时并没有什么非做不可的事，只要有人待在那儿就行。我敢说那样安排是完全可以的。”
 
 “当然可以。维克斯小姐，我绝没有半点别的意思。”瓦尔考中尉打量了她一秒钟，然后说，“我只是想知道，您能不能帮我核实一下开了几枪。”
 

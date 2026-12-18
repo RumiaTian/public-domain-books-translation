@@ -94,6 +94,7 @@ One only was commemorated with a tombstone, a rather unusual oval-headed stone, 
  MDCCXXXIX.”
 
 ===Chinese===
+
 他反复低念着这两行字，带着一种凄凉的苦涩。「正是这样——正是这样；世事正是这般轮回！」……他轻轻打了个呵欠；小径已到尽头。再往前，草长得更密更乱，一座座愈发湮没无闻的坟冢之间，有一张老而多痕的橡木座椅，掩在几株常青的柏树和结着珊瑚色果实的紫杉的荫翳里。而在这一切之上、之外，悬着一弯淡蓝的天空拱顶，缀着几朵游云，宛如镀银的羊毛；割茬地与牧草地平静开阔的曲线绵延而去。他目光茫然地站着，全然不觉得自己戴着手套、拄着雨伞、戴着帽子，立在斑驳欲倒的墓碑之间，是怎样一个古怪的身影。随后，只为消磨完这一个钟头，又半沉在冥想里，他缓缓走向柏树下那几座孤坟。
 
 只有一座坟立有墓碑——一块样式颇为特别的椭圆顶石碑，四角各雕着一个头像，许是天使，许是异教的树精，用磨蚀殆尽、双目失明的脸彼此盲然相对。坟上覆着一道低矮弯曲的花岗岩顶篷，石与石之间的裂隙宽得出奇，罗福德竟当真俯下身去，把戴着手套的手指探了进去。他叹息一声，直起身来，极艰难地辨认那几乎漫漶不清的碑文：
@@ -101,7 +102,7 @@ One only was commemorated with a tombstone, a rather unusual oval-headed stone, 
 > 「此处安卧一人之遗骨：
  
 
- 尼古拉斯·萨巴蒂埃（Nicholas Sabathier），本教区之生客，
+ 尼古拉斯·萨巴蒂耶（Nicholas Sabathier），本教区之生客，
  
 
  其人自绝于己手，时在
@@ -122,9 +123,10 @@ Of the date he was a little uncertain. The “Hand” had lost its *n* and *d*; 
 “What is the good of it all?” he asked himself inconsequently—this monotonous, restless, stupid life to which he was soon to be returning, and for good. He began to realize how ludicrous a spectacle he must be, kneeling here amid the weeds and grass beneath the solemn cypresses. “Well, you can’t have everything,” seemed loosely to express his disquiet.
 
 ===Chinese===
-对那个年份，他有点拿不准。“手（Hand）”一词磨掉了 *n* 和 *d*；“天使们（Angels）”则已被雨水抹了个干净。就连“生客”二字，他也不敢遽然认定。只剩一个大而丰腴的 *S*，还有一截 *g* 字扭曲的尾巴；不管怎样，罗福德含笑想道，他如今可不是生客了。可这名字多么罕见、多么令人难忘啊！显然是法国人；多半是个雨格诺教徒（Huguenot）。他还依稀记得，雨格诺教徒当年是相当了不起的一“伙”人。他想，自己小时候甚至还玩过一回“雨格诺”的游戏来着。那人叫什么名字来着？科利尼（Coligny）；对，当然是科利尼。「而且我猜想，」罗福德继续喃喃自语，「我猜想这可怜的家伙是被挪到这儿、眼不见为净的。他们本可以，你知道，」他举起雨伞的金属伞尖，像吐露心腹似的补了一句，「他们本可以拿根木桩子从你身上戳过去，再把你埋在十字路口。」于是又一阵无聊之感、一阵对自己这点小小俏皮话的淡淡厌恶，蒙上了他的心头。可惜思绪总爱拣最省力的路走，就像旧沟渠里的水。
 
-「『此处安卧一人之遗骨，尼古拉斯·萨巴蒂埃，』」他又开始低声念叨起来——「请注意，仅仅是遗骨而已；头脑和心肠可另当别论。而且十有八九，这家伙是有几分头脑的。再说，可怜的人！他是自尽的。这仿佛便暗示着头脑……哦，我的老天爷！」他叫出声来；声音之大，连一只栖在几乎伸手可及的细枝上的知更鸟也被惊动了——它目光灼灼，幽红的前胸之上凝着专注，正打量着另一只更为罕见的生客。
+对那个年份，他有点拿不准。「手（Hand）」一词磨掉了 *n* 和 *d*；「天使们（Angels）」则已被雨水抹了个干净。就连「生客」二字，他也不敢遽然认定。只剩一个大而丰腴的 *S*，还有一截 *g* 字扭曲的尾巴；不管怎样，罗福德含笑想道，他如今可不是生客了。可这名字多么罕见、多么令人难忘啊！显然是法国人；多半是个雨格诺教徒（Huguenot）。他还依稀记得，雨格诺教徒当年是相当了不起的一「伙」人。他想，自己小时候甚至还玩过一回「雨格诺」的游戏来着。那人叫什么名字来着？科利尼（Coligny）；对，当然是科利尼。「而且我猜想，」罗福德继续喃喃自语，「我猜想这可怜的家伙是被挪到这儿、眼不见为净的。他们本可以，你知道，」他举起雨伞的金属伞尖，像吐露心腹似的补了一句，「他们本可以拿根木桩子从你身上戳过去，再把你埋在十字路口。」于是又一阵无聊之感、一阵对自己这点小小俏皮话的淡淡厌恶，蒙上了他的心头。可惜思绪总爱拣最省力的路走，就像旧沟渠里的水。
+
+「『此处安卧一人之遗骨，尼古拉斯·萨巴蒂耶，』」他又开始低声念叨起来——「请注意，仅仅是遗骨而已；头脑和心肠可另当别论。而且十有八九，这家伙是有几分头脑的。再说，可怜的人！他是自尽的。这仿佛便暗示着头脑……哦，我的老天爷！」他叫出声来；声音之大，连一只栖在几乎伸手可及的细枝上的知更鸟也被惊动了——它目光灼灼，幽红的前胸之上凝着专注，正打量着另一只更为罕见的生客。
 
 「也不知到底是 XXXIX 还是 LXXIX。」罗福德小心翼翼地回头，从自己圆浑的灰呢肩头上掠了一眼，随后费力地在墓碑旁跪下，朝那道裂开的缝隙里窥去。他在那里撞见的，只是一只大蜘蛛的眼睛——细小，淡绿，隐约可辨，正与他的目光对峙。一时之间，这体验令人心惊，却又隐隐令人着迷。那两点近乎无色的微火，一动也不动。但即便它们终于隐没进那座安静居所的深处之后，罗福德仍没有从膝上起身。一种全然无理可喻的惊惶，一阵突如其来的虚弱与倦怠，攫住了他。
 
@@ -140,11 +142,12 @@ The flaming rose that had swiftly surged from the west into the zenith, dyeing a
 In his small cage of darkness Lawford shuddered and raised a furtive head. He stood up and peered eagerly and strangely from side to side. He stayed quite still, listening as raptly as some wandering night-beast to the indiscriminate stir and echoings of the darkness. He cocked his head above his shoulder and listened again, then turned upon the soundless grass towards the hill. He felt not the faintest astonishment or strangeness in his solitude here; only a little chilled, and physically uneasy; and yet in this vast darkness a faint spiritual exaltation seemed to hover.
 
 ===Chinese===
+
 他茫然瞪视着那块绿锈斑驳的墓碑，隐约觉出自己的心脏正跳得异样吃力。他感到不适，感到虚弱。他把手撑在碑石上，挪起身子，坐上近旁那张低矮的木座椅。他褪下手套，把赤裸的手探进背心底下按住心口，嘴微微张着，眼睛盯住那座方方正正的暗色角塔——塔上的钟，轮廓分明地衬在暮色天空上。
 
-「死了！」一个苦涩的内在声音仿佛骤然开口说话；「死了！」无形的空气里似乎聚满了藏匿的旁听者。那份极度的澄澈、那水晶般的寂静，正是他们的埋伏。唯有他一个人，仿佛是冷淡而怀敌意的窥伺所瞄准的靶子。这爽利苍白的阳光里，竟没有一口可供呼吸的气。一切都太稀薄、太稀薄了。阴影铺陈着，像永不张开的翅膀。那只一直是他唯一活证人的知更鸟昂起喉咙，仿佛从现实最遥远的边陲，迸出它那尖细而无动于衷的歌声。罗福德沉重的目光从一件东西挪到另一件——鸟——镀着夕照的碑石——那两张风蚀的小小面孔——他自己的手——草丛里一阵窸窣，仿佛有什么活物正奋力向上攀爬。再坐下去已经无益。他现在必须回去了。幻想用来换换口味固然不坏，但在这个献身于现实的世界里，它们只能偶一为客。他把手倚在那暗灰色的木头上，阖上了眼睛。眼睑旋即微微启开一线，霎时露出惊愕而委屈的瞳仁，随即又轻轻地、缓缓地垂落下来。……
+「死了！」一个苦涩的内在声音仿佛骤然开口说话；「死了！」无形的空气里似乎聚满了藏匿的旁听者。那份极度的澄澈、那水晶般的寂静，正是他们的埋伏。唯有他一个人，仿佛是冷淡而怀敌意的窥伺所瞄准的靶子。这爽利苍白的阳光里，竟没有一口可供呼吸的气。一切都太稀薄、太稀薄了。阴影铺陈着，像永不张开的翅膀。那只一直是他唯一活证人的知更鸟昂起喉咙，仿佛从现实最遥远的边陲，迸出它那尖细而无动于衷的歌声。罗福德沉重的目光从一件东西挪到另一件——鸟——镀着夕照的碑石——那两张风蚀的小小面孔——他自己的手——草丛里一阵窸窣，仿佛有什么活物正奋力向上攀爬。再坐下去已经无益。他现在必须回去了。幻想用来换换口味固然不坏，但在这个献身于现实的世界里，它们只能偶一为客。他把手倚在那暗灰色的木头上，阖上了眼睛。眼睑旋即微微启开一线，霎时露出惊愕而委屈的瞳仁，随即又轻轻地、缓缓地垂落下来……
 
-那一团烈焰般的玫瑰色，方才还从西天迅猛地涌上中天，把满墓园的草染成一片恣肆鲜明的绿，把俯身的碑石染成一抹纯净的淡紫，此刻已如落回池盆的喷泉，柔柔地消退下去。几分钟后，西天只剩一线暗淡的橙红，用那一带光晕微微照着低矮木座上蜷缩的身影——他的右手仍按在微弱搏动的心口上。暮色四合；第一批白色的星星现出来了；昏暗的田野里传来夜鹰的咕鸣。而坟茔之间，唯有落露的寂静。在这墨黑的柏树底下，草叶被寒冷的露珠压得俯下了头；黑暗铺陈下来，像一袭巨大斗篷的下摆，那缀在佩斗篷者胸前的珠宝，兴许便是深不可测的澄澈里熠熠生辉的群星。……
+那一团烈焰般的玫瑰色，方才还从西天迅猛地涌上中天，把满墓园的草染成一片恣肆鲜明的绿，把俯身的碑石染成一抹纯净的淡紫，此刻已如落回池盆的喷泉，柔柔地消退下去。几分钟后，西天只剩一线暗淡的橙红，用那一带光晕微微照着低矮木座上蜷缩的身影——他的右手仍按在微弱搏动的心口上。暮色四合；第一批白色的星星现出来了；昏暗的田野里传来夜鹰的咕鸣。而坟茔之间，唯有落露的寂静。在这墨黑的柏树底下，草叶被寒冷的露珠压得俯下了头；黑暗铺陈下来，像一袭巨大斗篷的下摆，那缀在佩斗篷者胸前的珠宝，兴许便是深不可测的澄澈里熠熠生辉的群星……
 
 在他那小小的黑暗囚笼里，罗福德打了个寒噤，鬼鬼祟祟地抬起头来。他站起身，急切而古怪地左右张望。他一动不动地立着，像某头夜游的野兽一般，全神贯注地谛听黑暗中杂沓的骚动与回响。他歪过脑袋在肩头上侧耳再听，随后踏上无声的草地，朝小山走去。对只身在此，他丝毫不觉诧异，也不觉异样；只是微微有些发冷，身上不太自在；然而在这浩瀚的黑暗里，仿佛萦绕着一缕淡淡的心灵的昂扬。
 
@@ -534,11 +537,12 @@ With one swift dexterous movement he drew the door to after him, looking straigh
 Lawford watched his wife with an almost extraneous interest. She was certainly extremely interesting from that point of view, that very novel point of view. “It’s quite useless,” he said, “to get in the least nervous or hysterical. I don’t care for the darkness just now. That was all. Tell the girl I am a strange doctor﻿—Dr. Simon’s new partner. You are clever at conventionalities, Sheila. Invent! I said our patient must be kept quiet﻿—I really think he must. That is all, so far as Ada is concerned.﻿ ﻿… What on earth else *are* we to say?” he broke out. “That, for the present to *everybody*, is our only possible story. It will give us what we must have﻿—time. And next﻿—where is the second volume of Quain? I want that. And next﻿—why have you broken faith with me?” Mrs. Lawford sat down. This sudden and baffling outburst had stupefied her.
 
 ===Chinese===
+
 他以一个迅捷利落的动作反手带拢房门，直视着她那双近乎无色的、镇定的眼睛。「啊，」他当即开口，嗓音又高又轻，「药粉，谢谢；对，罗福德先生的药粉；谢谢，谢谢。他必须绝对静养——绝对。罗福德太太随后就到。她回来时，请告诉她我在这儿。这么说克里切特先生在店里？谢谢。务请保持绝对的、绝对的安静。」那根骨节虬结、戏味十足的手指又一次高高竖起；而那具瘦削、枯槁的躯壳里，寄居其中的灵魂被这鬼魅般的大胆吓得发颤。可它是得胜的。女仆当即退下，下楼去了。他听见几缕压低的嗓音在交头接耳。片刻之后，希拉的绸裙又窸窣响上楼梯。罗福德放下灯，看着她从容地关上了门。
 
 「这是什么意思？」她劈头就问，「我听说——艾达告诉我这儿有个陌生人；发号施令，指手画脚。他是谁？他在哪儿？你拿你庄严的保证拴住了自己，说好我回来之前绝不挪动。你……你这样轻率不检点，叫我怎么，叫我们怎么能体面地了结这桩可怕的事？你打发艾达去了药店。做什么？做什么？我问你。」
 
-罗福德以一种近乎旁观的兴味注视着妻子。从这个角度看——这个何等新奇的角度看——她着实有趣极了。「这完全无用，」他说，「哪怕有半点慌乱或歇斯底里也是无用。我眼下不想待在黑地里。就这么回事。告诉那姑娘，我是位陌生的医生——希蒙医生新来的合伙人。你素来长于应付俗套，希拉。编吧！我说了咱们的病人必须静养——我也确实认为他必须。就艾达而言，如此而已。……除此之外我们*究竟*还能说什么呢？」他爆发出来。「眼下对*所有人*，那是我们唯一能编的说法。它会给我们必须弄到手的东西——时间。其次——奎因辞典的第二卷在哪儿？我要那一卷。再其次——你为什么失信于我？」罗福德太太坐下了。这突如其来的、令人无所适从的爆发把她惊得呆了。
+罗福德以一种近乎旁观的兴味注视着妻子。从这个角度看——这个何等新奇的角度看——她着实有趣极了。「这完全无用，」他说，「哪怕有半点慌乱或歇斯底里也是无用。我眼下不想待在黑地里。就这么回事。告诉那姑娘，我是位陌生的医生——希蒙医生新来的合伙人。你素来长于应付俗套，希拉。编吧！我说了咱们的病人必须静养——我也确实认为他必须。就艾达而言，如此而已……除此之外我们*究竟*还能说什么呢？」他爆发出来。「眼下对*所有人*，那是我们唯一能编的说法。它会给我们必须弄到手的东西——时间。其次——奎因辞典的第二卷在哪儿？我要那一卷。再其次——你为什么失信于我？」罗福德太太坐下了。这突如其来的、令人无所适从的爆发把她惊得呆了。
 
 ===Original===
 “I can’t, I can’t make head or tail of what you say. And as for having broken faith, as you call it, would any wife, would any sane woman face what you have brought on us, a situation like this, without seeking advice and help? Mr. Bethany will be perfectly discreet﻿—if he thinks discretion desirable. He is the only available friend we have close enough to ask at once. And things of this kind are, I suppose, if anybody’s concern, his. It’s certain to leak out. Everybody will hear of it. Don’t flatter yourself you are going to hush up a thing like this for long. You can’t keep *living* skeletons in a cupboard. You think only of yourself, only of your own misfortune. But who’s to know, pray, that you really are my husband﻿—if you are? The sooner I get the vicar on my side the better for us both. Who in the whole of the parish﻿—I ask you﻿—and you must have the sense left to see that﻿—who will believe that a respectable man, a gentleman, a Churchman, would deliberately go out to seek an afternoon’s amusement in a poky little country churchyard? Why, apart from everything else, *that* was absolutely mad to start with. Can you really wonder at the result?”
@@ -581,10 +585,11 @@ Mr. Bethany sat awaiting them in the dining-room, a large, heavily-furnished ro
 “Dear me, no,” said Mr. Bethany cheerfully, “I wish nothing, nothing, old friend. You must not burden yourself with me. If I may be of any help, here I am.﻿ ﻿… Oh, no, no.﻿ ﻿…” he paused, with blinking eyes, but wits still shrewd and alert. Why doesn’t the man raise his head? he thought. A mere domestic dispute!
 
 ===Chinese===
+
 贝塔尼先生坐在饭厅里等候他们——那是个陈设厚重的大房间，壁炉架上立着一面气象祥和的大穿衣镜，一座大理石钟，四垂着华贵的旧锦缎窗帘。他们进屋时，这位来客身上看得见的，只有一头银絮般蓬松的头发。可贝塔尼先生一听见他们的动静，便从椅子里起了身，微微一震，霍然转过脸来。于是，戴金丝眼镜的牧师与罗福德就这样初次打了个照面：一个立在明亮的灯光里，一个嵌在门口的幽暗之中。贝塔尼先生起初的端详是怯生而客气的，但在那目光底下，他竭力想看得真切，还几乎是小跑着绕过桌子，想尽量不失分寸地凑近看上一眼。可罗福德随手在身后带上门，径直走到炉火前坐定，双手掩住了脸。贝塔尼先生淡然一笑，挥了挥手，那手势近乎祝福，却分明是安抚，又轻轻拍了拍罗福德太太，引她在另一侧的椅子上落座。他自己却仍旧站着。
 「我敢说，罗福德太太竟把家里的秘密都讲出来了，」他开了腔，随即停住，眯眼端详。「不过罢了，你会原谅一个老友的唐突的——关于换换环境的这点体己话，亲爱的伙计——关于出门走走、换换空气？」他坐下来，仰起那张慈和的、打满皱褶的小脸，又端详了罗福德一阵，接着慌忙瞥了一眼他的妻子。可她的心思全凝在对面那个低垂的身影上。罗福德没有抬头，只这样应了这句谨慎的试探。
 「您不是要我把内人说她已告诉过您的那一切，再原样重复一遍吧？」
-「天哪，不，」贝塔尼先生欣然道，「我别无所求，别无所求，老朋友。你千万别把我当成负担。我若能帮上什么忙，人就在这儿。……哦，不，不。……」他顿住，眨着眼睛，心思却依旧敏锐警醒。这人怎么不抬头呢？他想。不过是场家庭口角罢了！
+「天哪，不，」贝塔尼先生欣然道，「我别无所求，别无所求，老朋友。你千万别把我当成负担。我若能帮上什么忙，人就在这儿……哦，不，不……」他顿住，眨着眼睛，心思却依旧敏锐警醒。这人怎么不抬头呢？他想。不过是场家庭口角罢了！
 
 ===Original===
 “I thought,” he went on ruminatingly, “I thought on Tuesday, yes, on Tuesday, that you weren’t looking quite the thing. Indeed, I remarked on it. But now, I understand from Mrs. Lawford that the malady has taken a graver turn﻿—eh, Lawford, an heretical turn? I hear you have been wandering from the true fold.” Mr. Bethany leaned forward with what might be described as a very large smile in a very small compass. “And that, of course, entailed instant retribution.” He broke off solemnly. “I know Widderstone churchyard well; a most verdant and beautiful spot. The late rector, a Mr. Strickland, was a very old friend of mine. And his wife, dear good Alicia, used to set out her babies, in the morning, to sleep and to play there, twenty, dear me, perhaps twenty-five years ago. But I did not know, my dear Lawford, that you﻿—” and suddenly, without an instant’s warning, something seemed to shout at him, “Look, look! He is looking at you!” He stopped, faltered, and a slight warmth came into his face. “And﻿—and you were taken ill there?” His voice had fallen flat and faint.
@@ -617,9 +622,10 @@ It was, none the less, a sheer act of faith. He took off his spectacles and took
 Mrs. Lawford sat perfectly still, absorbedly listening, turning her face first this way, then that, to each speaker in turn. “That is what I thought,” she said, and cast one fleeting glance across at the fireplace, “but﻿—”
 
 ===Chinese===
+
 贝塔尼先生依旧一动不动、一言不发，竭力让自己一次只容得下一个念头。他的嘴唇翕动着，像在自言自语。而这一回打破沉默的，又是罗福德迟疑的声音。「您是知道的，」他说，「我从来没有……从来没犯过什么发作，或诸如此类的情形。我记得星期二……哦对，记得清清楚楚。我那会儿确实难受，非常难受。我们还聊了天来着，不是吗？——收获节啦，瓦因太太（Mrs. Wine）的花啦，新做的奉献袋啦，等等。看在上帝份上，牧师，事情不至于像——像他们说的那样糟吧？」
 贝塔尼先生悚然惊觉。他俯下身，伸出一条长长的黑呢皱袖，堪堪够得着，轻轻拍了拍罗福德的膝盖。「别担忧，别担忧，」他宽慰道，「我们相信，我们相信。」
-然而这终究纯粹是一回信仰之举。他摘下眼镜，掏出手帕。「咱们如今该做的，呃，亲爱的，」他半侧过身朝罗福德太太，「咱们该做的是商议，对，一同商议。往后——还得请教——请教医家；除非——我颇疑心正是如此——这不过是一点纯属一时的身体乖常。听说科学正大步迈进，做着种种试验，摸索那些从前任何神志清明的人都不曾梦见的物事——而且还不至于因此被活活烧死。名目何足道哉？是神经作祟，尤其是，罗福德。
+然而这终究纯粹是一回信仰之举。他摘下眼镜，掏出手帕。「咱们如今该做的，呃，亲爱的，」他半侧过身朝罗福德太太，「咱们该做的是商议，对，一同商议。往后——还得请教——请教医家；除非——我颇疑心正是如此——这不过是一点纯属一时的身体乖常。听说科学正大步迈进，做着种种试验，摸索那些从前任何神志清明的人都不曾梦见的物事——而且还不至于因此被活活烧死。名目何足道哉？是神经作祟，尤其是，罗福德。」
 罗福德太太纹丝不动地坐着，凝神谛听，脸庞随着说话的人轮转，一时朝这边，一时朝那边。「我也是这么想的，」她说着，朝壁炉那边投去匆匆一瞥，「可是——」
 
 ===Original===
@@ -629,10 +635,11 @@ Lawford took a deep breath. “Of course,” he said, “you realise my wife doe
 The vicar rubbed busily on. “I have found, Lawford,” he said smoothly, “that in all real difficulties the only feasible plan is﻿—is to face the main issue. The others right themselves. Now, to take a plunge into your generosity. You have let me in far enough to make it impossible for me to get out﻿—may I hear then exactly the whole story? All that I know now, so far as I could gather from your wife, poor soul, is of course inconceivable: that you went out one man and came home another. You will understand, my dear man, I am speaking, as it were, by rote. God has mercifully ordered that the human brain works slowly; first the blow, hours afterwards the bruise. Oh, dear me, that man Hume﻿—‘on miracles’﻿—positively amazing! So that too, please, you will be quite clear about. *Credo*﻿—not *quia impossible est*, but because you, Lawford, have told me. Now then, if it won’t be too wearisome to you, the whole story.’ He sat, lean and erect in his big chair, a hand resting loosely on each knee, in one spectacles, in the other a dangling pocket handkerchief. And the dark, sallow, aquiline, formidable figure, with its oddly changing voice, retold the whole story from the beginning.
 
 ===Chinese===
+
 小个子老先生猛地转过脸来，半盲的眼睛，抿紧的嘴唇。「依我看，」他说，带着一种冷峻的谐谑，「依我看，你可知道，我看不出有什么『可是』。」他顿了顿，仿佛在捕捉那话的回声，又补上一句：「这是咱们唯一的路。」他继续一圈一圈地擦拭着眼镜。罗福德太太仪态堂皇地站起身来。
 「也许我该让你们俩单独待上一会儿？我不会走远。这——」她解释道，仿佛对着一片巨大的虚空，「这是一场可怕的天降之灾。」她庄重地绕过桌子，在身后极轻、却又极决然地掩上了门。
 罗福德深深吸了一口气。「自然，」他说，「您明白，我妻子是不信我的。她认为——」他天真地解释道，仿佛说给自己听，「她认为我是个冒名顶替的家伙。天知道她到底怎么想。我自己也想不了多少——想不长久！」
-牧师忙着擦个不停。「我素来发觉，罗福德，」他娓娓道来，「在一切真正的难处里，唯一可行的法子就是——就是直面那桩要害。其余的自会理顺。如今，我就斗胆仰仗你的宽宏了。你既已放我进到这般深的地界，教我再也退不出去——那么可否让我听听事情的全部原委？我如今所知的一切，就我从你太太——可怜的人——那里听来的而言，自然是无从设想：说你是这般一个人出门去，又换了一个人回到家来。你要明白，亲爱的，我这会儿说话，照例还是照本宣科。上帝仁慈，特意把人的心智安排得迟缓；先是那一击，几个小时之后才见淤伤。哦，天哪，休谟（Hume）那家伙——那篇《论神迹》——简直惊人才气！所以这一层也请你务必了然。*Credo*——我信，却不是*quia impossible est*——不是「因其不可能，故我信」，而是因为你，罗福德，亲口告诉了我。那么现在，倘若不嫌烦累，就把事情从头讲一遍吧。」他坐在那把大椅子里，清瘦而挺直，两只手松松地各搭在一侧膝上，一只手里是眼镜，另一只手里垂着一方手帕。而那黝黑、蜡黄、鹰钩鼻的、令人望而生畏的身影，便用那副古怪多变的嗓音，把事情从头至尾讲述了一遍。
+牧师忙着擦个不停。「我素来发觉，罗福德，」他娓娓道来，「在一切真正的难处里，唯一可行的法子就是——就是直面那桩要害。其余的自会理顺。如今，我就斗胆仰仗你的宽宏了。你既已放我进到这般深的地界，教我再也退不出去——那么可否让我听听事情的全部原委？我如今所知的一切，就我从你太太——可怜的人——那里听来的而言，自然是无从设想：说你是这般一个人出门去，又换了一个人回到家来。你要明白，亲爱的，我这会儿说话，照例还是照本宣科。上帝仁慈，特意把人的心智安排得迟缓；先是那一击，几个小时之后才见淤伤。哦，天哪，休谟（Hume）那家伙——那篇《论神迹》——简直惊人才气！所以这一层也请你务必了然。*Credo*——我信，却不是*quia impossible est*——不是『因其不可能，故我信』，而是因为你，罗福德，亲口告诉了我。那么现在，倘若不嫌烦累，就把事情从头讲一遍吧。」他坐在那把大椅子里，清瘦而挺直，两只手松松地各搭在一侧膝上，一只手里是眼镜，另一只手里垂着一方手帕。而那黝黑、蜡黄、鹰钩鼻的、令人望而生畏的身影，便用那副古怪多变的嗓音，把事情从头至尾讲述了一遍。
 
 ===Original===
 “You were aware then of nothing different, I understand, until you actually looked into the glass?”
@@ -737,8 +744,9 @@ Lawford listened and stared solemnly. “Whatever it may be, Sheila, I will be l
 Her sobs hushed, and again cold horror crept over her. Nobody in the whole world could have said that “I will be loyal” quite like that﻿—nobody but Arthur. She stood up, patting her hair. “I don’t think my brain would bear much more. It’s useless to talk. If you will go up; I will put out the lamp.”
 
 ===Chinese===
+
 罗福德的脸颊比先前愈发蜡黄了。「你不过是装装找的样子，」他说，「想试探我。咱们俩都一清二楚，锁早坏了。艾达弄坏的。」
-希拉由着那盖子落下去；可有一阵子，她的眼睛还在上面逡巡，仿佛在狂乱地搜寻什么。随后她转过身来：「牧师在家，我真是有说不出的高兴。」她朗声说。「还有，记着，记着要歇息，亚瑟。事情再坏，也还有更坏的余地。……哦，我受不了，我受不了啦！」她坐进椅子里，把脸深埋进双手之间，呜咽个不停，却流不出一滴眼泪。
+希拉由着那盖子落下去；可有一阵子，她的眼睛还在上面逡巡，仿佛在狂乱地搜寻什么。随后她转过身来：「牧师在家，我真是有说不出的高兴。」她朗声说。「还有，记着，记着要歇息，亚瑟。事情再坏，也还有更坏的余地……哦，我受不了，我受不了啦！」她坐进椅子里，把脸深埋进双手之间，呜咽个不停，却流不出一滴眼泪。
 罗福德听着，神情庄重地凝视着。「不管这一切究竟是什么，希拉，我会忠诚的。」他说。
 她的呜咽静了下去，冰冷的恐怖又一次悄悄爬上她周身。普天之下，没有谁能把那句「我会忠诚的」说得同这一声一模一样——除了亚瑟，再没有第二个人。她站起身，拍了拍头发。「我想我的脑子再也经不起更多了。说也无益。你这就上楼去；我来熄灯。」
 
@@ -933,9 +941,9 @@ But at the same moment he too broke silence, suddenly stepping back with the inn
 
 「那部医学辞典。」
 
-「哦，对了；哎呀；当然。……一场沉静而酣畅的睡眠，彻底的虚脱——彻底的神经衰竭。这也难怪吧？可怜的人，可怜的人！」他走到窗前，从百叶帘的缝隙里张望。「麻雀，阳光——对了，邮差来了，」他像是自言自语地说。随后他霍地转过身，主意已定。
+「哦，对了；哎呀；当然……一场沉静而酣畅的睡眠，彻底的虚脱——彻底的神经衰竭。这也难怪吧？可怜的人，可怜的人！」他走到窗前，从百叶帘的缝隙里张望。「麻雀，阳光——对了，邮差来了，」他像是自言自语地说。随后他霍地转过身，主意已定。
 
-「好了，您就把我留在这儿吧，」他说。「您去安安静静歇上半小时。他醒来的时候，有我这么个乏味的老家伙做伴，会高兴的。至于我那位漂亮的新娘子，我要是误了火车，她就得等下一班了。好好磨练磨练，亲爱的。哎呀我的天！*我*可是不会变的。这样的经历，对我这样一个步履蹒跚、絮絮叨叨、猫头鹰似的教区老古董来说，该是多难得的宝贝啊。好了，好了。我知道，轻飘飘的话会压得人心沉。我会很舒服的。不，不用，我在家用过早饭了。帽子和伞都在这儿；到 9.3 的车我就能飞走。」
+「好了，您就把我留在这儿吧，」他说。「您去安安静静歇上半小时。他醒来的时候，有我这么个乏味的老家伙做伴，会高兴的。至于我那位漂亮的新娘子，我要是误了火车，她就得等下一班了。好好磨练磨练，亲爱的。哎呀我的天！*我*可是不会变的。这样的经历，对我这样一个步履蹒跚、絮絮叨叨、猫头鹰似的教区老古董来说，该是多难得的宝贝啊。好了，好了。我知道，轻飘飘的话会压得人心沉。我会很舒服的。不，不用，我在家用过早饭了。帽子和伞都在这儿；到九点零三分那班车我就能飞走。」
 
 ===Original===
 
@@ -1092,9 +1100,10 @@ At half-past eleven Dr. Simon entered this soundless seclusion. He sat down bes
 
 他紧握了握罗福德的手。然后，胳膊底下夹着伞，头上戴着帽，重新架好眼镜，匆匆出了房门。罗福德太太跟了出去。有那么几分钟，罗福德一动不动地坐着，头微微低垂，眼睛不安地扫视着房门。随后他霍地起身，一刻钟后便躺进了被窝，独自伴着他迟缓的思绪：一碗玉米糊原封未动地搁在床边小桌上，最好的那间客房的小壁炉里，炉火烧得正欢。
 
-十一点半，希蒙医生走进了这片无声的静居。他在罗福德身旁坐下，量体温，测脉搏。然后他半阖上眼睑，从一张异乎寻常黝黑、全无英国人相、生着乌黑直发的脸上，细细打量他的病人，专心听着他那番颇为语无伦次的叙述。那叙述已经大加删改、圆滑收束。罗福德也没有引导希蒙医生去注意壁炉上方墙里那幅画像，它此刻正在两人头顶带着惯常的微笑俯视着他们。
+十一点半，希蒙医生走进了这片无声的静居。他在罗福德身旁坐下，量体温，测脉搏。然后他半阖上眼睑，从一张异乎寻常黝黑、全无英国人相、生着乌黑直发的脸上，细细打量他的病人，专心听着他那番颇为语无伦次的叙述。那叙述已经大加删改、圆滑收束。罗福德也没有引导希蒙医生去注意壁炉上方墙上那幅画像，它此刻正在两人头顶带着惯常的微笑俯视着他们。
 
 「那地方挺荒凉——风又大；而且我想，我大概，是染了点流感。去那儿本是件蠢事。可是话虽如此，希蒙医生，谁也料不到——唉，怎么说呢，我觉得自己不像原来的那个人了——就身体而言。我实在说不清这变化有多大。可我又自觉身子骨毫无毛病。要不是怕——怕被人笑话，我今天就想回城去了。要不然，我妻子怎么差点认不出我。」
+
 ===Original===
 
 Dr. Simon continued his scrutiny. Try as he would, Lawford could not raise his downcast eyes to meet direct the doctor’s polite attention.
@@ -1113,7 +1122,7 @@ Dr. Simon faced the window, and drew his hand softly over his head. “We never
 
 「不疼，一点也不疼，」罗福德说；「我想，也许，毋宁说我的脸*确实*瘦削了一点——却又拉长了；至少摸上去是这感觉；还有一点轻微的风湿痛。至于我的头发——唉，我说不好；自己看自己，难说得很。」他心想，只要心绪能安宁下来，那些荒谬的蛊惑和声音能静止，他本可以好受得多。
 
-希蒙医生转向窗户，一只手轻轻抚过自己的头顶。「人到了某个年纪，怎么小心都不为过，流感之后尤其如此，」他说。「它侵蚀整个机体，尤其是神经系统；使心灵沦为最阴郁的幻想的猎物。流感耍起把戏来有多厉害，说出来准会让您吃惊，罗福德先生。……轻微的神经震荡，加上受凉；很轻微，我希望。休息几天，多多进补。没什么要紧；体温微不足道。一切都不难解释。您千万放宽心！至于您说的那个变化」——他望着枕上那张黝黑的脸，和蔼地微笑——「我看我们不必为此多虑。昨天的风确实又冷又硬——还是一片墓园，亲爱的先生！太不谨慎了——是的，很不。」他伸出手来。「您不必惊慌，」他说得字字清晰，带着一星几乎察觉不出的口音；「空气，阳光，静养，营养，睡眠——仅此而已。小窗不妨开上几寸，还有——再来点轻松的读物。」
+希蒙医生转向窗户，一只手轻轻抚过自己的头顶。「人到了某个年纪，怎么小心都不为过，流感之后尤其如此，」他说。「它侵蚀整个机体，尤其是神经系统；使心灵沦为最阴郁的幻想的猎物。流感耍起把戏来有多厉害，说出来准会让您吃惊，罗福德先生……轻微的神经震荡，加上受凉；很轻微，我希望。休息几天，多多进补。没什么要紧；体温微不足道。一切都不难解释。您千万放宽心！至于您说的那个变化」——他望着枕上那张黝黑的脸，和蔼地微笑——「我看我们不必为此多虑。昨天的风确实又冷又硬——还是一片墓园，亲爱的先生！太不谨慎了——是的，很不。」他伸出手来。「您不必惊慌，」他说得字字清晰，带着一星几乎察觉不出的口音；「空气，阳光，静养，营养，睡眠——仅此而已。小窗不妨开上几寸，还有——再来点轻松的读物。」
 
 ===Original===
 
@@ -1133,7 +1142,7 @@ Mrs. Lawford gently closed the door after him. A glimpse of Ada, crossing from 
 
 「迁就他，迁就他，」他宽容地重复道。「静养和清静很快就会把那点小烦恼从他脑子里赶出去。哦对了，我确实注意到了——那种紧绷凹陷的神气，还有那倦容：没错。再会。」
 
-罗福德太太在他身后轻轻掩上了门。瞥见艾达正从一间房走向另一间房，她想到一桩防患未然的事，便以她最清亮的嗓音扬声吩咐。「艾达，我不在家的时候，倘若弗格森医生来了，请告诉他，希蒙医生很抱歉没能等他。谢谢。」她手搭栏杆停了片刻，随后缓缓上楼。她丈夫的脸朝着天花板，双手交叠枕在脑后。她在壁炉边站定，一只穿绸面拖鞋的脚踏在炉围上。「希蒙医生叫人放心，」她说，「不过我真的希望，亚瑟，你能听从他的嘱咐。他看着是个相当聪明的人。……只是诊所繁忙。……亲爱的，你觉得，他是否充分意识到了那——那变化的程度？」
+罗福德太太在他身后轻轻掩上了门。瞥见艾达正从一间房走向另一间房，她想到一桩防患未然的事，便以她最清亮的嗓音扬声吩咐。「艾达，我不在家的时候，倘若弗格森医生来了，请告诉他，希蒙医生很抱歉没能等他。谢谢。」她手搭栏杆停了片刻，随后缓缓上楼。她丈夫的脸朝着天花板，双手交叠枕在脑后。她在壁炉边站定，一只穿绸面拖鞋的脚踏在炉围上。「希蒙医生叫人放心，」她说，「不过我真的希望，亚瑟，你能听从他的嘱咐。他看着是个相当聪明的人……只是诊所繁忙……亲爱的，你觉得，他是否充分意识到了那——那变化的程度？」
 
 ===Original===
 
@@ -1167,7 +1176,7 @@ Lawford drew further into his pillow. “Do as you think best, Sheila,” he sai
 
 「极度的紧张会改变一个人头发的颜色，」罗福德木然说；「至少，能变白。咳，我还读到过一个在印度的人，是印度教徒还是什么的，他——」
 
-「可是你*受过*什么极度的紧张，或者忧愁吗？」希拉插嘴道。「你本可以，至少，跟我吐露一点；除非——不过算了，亚瑟，你不觉得吗，要是我们立刻再请人看看，各方面岂不都妥当得多？爱丽丝下星期就回来了。明天是收获节，下星期，当然，又是祝圣节；再有，义卖会无论如何是去不成了。她们只得另找一位管摊位的。我们必须竭尽全力避免闲话与丑闻。每一分钟都得用来——用来把这样一件事敲定。我承认，直到此刻我还不能明白这场可怕的灾祸究竟意味着什么。一味愁思无济于事。我们必须——正如那位可怜的亲爱的老牧师昨晚才说的——保持头脑清明。不过我敢肯定，希蒙医生是误会了。倘若现在把事情跟他解释得，稍微再充分些，亚瑟——一张照片。唉，怎么都好，只别是这样可怕难挨的悬而不决！再说……希蒙这姓氏，究竟算不算个英国姓氏？」
+「可是你*受过*什么极度的紧张，或者忧愁吗？」希拉插嘴道。「你本可以，至少，跟我吐露一点；除非——不过算了，亚瑟，你不觉得吗，要是我们立刻再请人看看，各方面岂不都妥当得多？爱丽丝下星期就回来了。明天是收获节，下星期，当然，又是祝圣节；再有，义卖会无论如何是去不成了。她们只得另找一位管摊位的。我们必须竭尽全力避免闲话与丑闻。每多耽搁一分钟，都只会让这种变化——让它定型下来。我承认，直到此刻我还不能明白这场可怕的灾祸究竟意味着什么。一味愁思无济于事。我们必须——正如那位可怜的亲爱的老牧师昨晚才说的——保持头脑清明。不过我敢肯定，希蒙医生是误会了。倘若现在把事情跟他解释得，稍微再充分些，亚瑟——一张照片。唉，怎么都好，只别是这样可怕难挨的悬而不决！再说……希蒙这姓氏，究竟算不算个英国姓氏？」
 
 罗福德往枕头里又缩了缩。「你看怎么好就怎么办吧，希拉，」他说。「就我而论，我相信也许正如他所暗示——一部分是错觉，加上一点神经衰弱。事情不可能有我想的那么糟。倘若真那么糟，你就不会在这儿这样同我说话了；贝塔尼也一个字不会信我的话。不管它是什么，满城呐喊没有好处。给我时间，只要时间。再说，他心里究竟怎么想，我们哪知道？医生不会把什么都告诉病人。给这可怜的家伙一个机会吧，何况他还是个外国人。他」——他的声音低得近乎耳语——「他的肤色，也不比这更深。还有，求求你，希拉，把这要命的东西端走吧，给我来点扎实的。我没有病——不是那种病。我只要安宁和清静，有时间思索。让我独自打赢这一仗。它是突然落到我头上的。最难的日子还没过去。可我会挺过去的；等着瞧！万一挺不过去——嗯，你也不会受连累，希拉。别怕。还有别的出路。」
 
@@ -1241,9 +1250,10 @@ He scrambled up and turned his face towards the westering sun. What was there in
 Why not walk on and on? In time real wholesome weariness would come; he could sleep at ease in some pleasant wayside inn, without once meeting the eyes that stood as it were like a window between himself and a shrewd incredulous scoffing world that would turn him into a monstrosity and his story into a fable. And in a little while, perhaps in three days, he would awaken out of this engrossing nightmare, and know he was free, this black dog gone from his back, and (as the old saying expressed it without anyone dreaming what it really meant) his own man again. How astonished Sheila would be; how warmly she would welcome him!﻿ ﻿… Oh yes, of course she would.
 
 ===Chinese===
+
 房间里放着三本书——杰里米·泰勒（Jeremy Taylor）的《圣洁的生与死》、一册《箭囊》（*Quiver*）杂志，还有一本讲野花的烫金小书。他读不进去。他躺着，听自己心绪喧腾，间或有声响——苍蝇的嗡鸣、卖奶人的吆喝、货车驶过的辚辚——从劳碌的人世闯进来，搅扰其上。淡金的日光悄悄漫过床沿。他把托盘里的东西吃了个精光。他甚至在梦魇的浅滩上，还昏昏沉沉做了一阵梦。可是渐渐地，随着时辰缓缓流转，他越来越沉不住气，越来越不甘心就这样一动不动地躺着。每一只啁啾的麻雀，都在他脑中吹响起床号。他怀着一种与其性情全然陌生的热切，巴望着起身做点什么。
 倘若他的不幸——正如他方才在亢奋之际向希拉暗示的那样——不过是一种病态的心神错乱，而旁人也多少信以为真，全凭他那番荒唐招认的力量呢？就算他当真要疯了，谁又知道那未尝不是一场何等安宁的解脱？倘若这变化真如他所想的那般彻底，他那位精明的老牧师还会对他这般深信不疑么？他掀开被子，锁上了门。他穿起衣裳，恍惚间又带着一阵致命的厌恶察觉：上衣的袖子似乎短了一截，马甲似乎肥了一分。正穿戴间，希拉端着他的午饭来了。「对不起，」他扬声说，一面在床边匆匆俯下身去，「我这会儿说不了话。请把托盘搁下吧。」
-约莫半小时后，他听见外面的大门合上了，从窗帘后窥看，只见妻子出了门。整幢屋子困倦地静着。他像小学生似的把午饭狼吞虎咽吃了个干净。连屑带渣吃罢，他片刻也不耽搁，用一条毛巾蒙住脸，在身后锁上门，把钥匙揣进口袋，轻手轻脚跑下楼去。他把毛巾塞进长外套的口袋，戴上一顶软软的宽檐帽，悄没声儿地放自己出了门。随即他怀着近乎歇斯底里的狂喜，转身跑了起来——跑得像风一般，不停步，不思想，一路直前，拐上一条巷口，又折下另一条，直到抵达一片开阔宽广的公地。那里林木森然，缀生着荆豆、榛丛和山楂花，凋残的石楠淡淡泛紫。他就在明丽的阳光里、在渐黄的蕨丛间一躺而下，好缓过气来。
+约莫半小时后，他听见外面的大门合上了，从窗帘后窥看，只见妻子出了门。整幢屋子困倦地静着。他像小学生似的把午饭狼吞虎咽吃了个干净。连屑带渣吃罢，他片刻也不耽搁，用一条毛巾蒙住脸，在身后锁上门，把钥匙揣进口袋，轻手轻脚跑下楼去。他把毛巾塞进长外套的口袋，戴上一顶软软的宽檐帽，悄没声儿地放自己出了门。随即他怀着近乎歇斯底里的狂喜，转身跑了起来——跑得像风一般，不停步，不思想，一路直前，拐上一条巷口，又折下另一条，直到抵达一片开阔宽广的公地。那里林木森然，缀生着荆豆、榛丛和山楂，凋残的石楠淡淡泛紫。他就在明丽的阳光里、在渐黄的蕨丛间一躺而下，好缓过气来。
 他在那里躺了许多分钟，思绪几乎归于镇定。出逃，似乎一时压下了那另一个微弱挣扎着的人格的索求——它正开始悄然渗入他的意识，正是它，那般不可思议地破门而入，占据了他的身体。此刻他不愿去想。他所需要的，只是一点安静与忍耐，然后再把那些权利永远地、干干净净地抛开——那自由的权利，做自己的主人的权利，自称神志健全的权利。
 他一骨碌爬起来，把脸转向西斜的日头。那明丽光辉的静穆之中，究竟有什么，似乎磨利了他的恐怖与艰难，却又怂动起他自少年而后从未经历过的那般大胆与顽劣？四下里几乎听不见生息；不知何处有一只叫不出名目的鸟在啼啭，几只迟暮的蜜蜂在蕨丛里嗡嗡低吟。这些年来，他像一匹瞎眼的老马，冥顽地在自己设下的一套沉闷例行里兜着圈子。而如今，恰恰在反叛的心气来了、无害的逃学兴致来了的时候，这骇人的谜也随之一同降临。他坐在那里，心目中浮着那张脸的幽暗侧影——此刻它正浴满阳光。他重新动身，攀上那道碎石坡。
 何不就这样一直走下去呢？久而久之，一种真正康健的疲惫自会袭来；他可以安安稳稳睡进哪家惬意的路边客栈，再不必遇见那样的目光——那目光仿佛一扇窗，隔在他自己与一个精明、多疑、讪笑的世界之间，那世界要把他变成一个怪物，把他的遭遇变成一桩无稽之谈。再过不久，也许三天之后，他就会从这场缠人不去的梦魇中醒来，知道自己自由了，那只黑狗已从背上卸去，而且——正如那句老话所道出的，尽管没有人梦想到这话当真意味着什么——他又重新「是他自己的人」了。希拉该多么吃惊；她会多么热诚地迎他！……哦，是的，她自然会的。
@@ -1337,12 +1347,13 @@ Lawford hesitated an immeasurable moment. In one swift glance he perceived the l
 “Wouldn’t it,” began Sheila softly, “be rather a pity perhaps? Dr. Simon seemed to think.﻿ ﻿… But, of course, you must decide that.”
 
 ===Chinese===
+
 罗福德伸出一只手拦住她。「我们别去惊动她；别去惊动她。我自己认得上楼的路；哦，不必了，谢谢你！」
 可艾达仍旧脸色苍白地拦着路。「我想，先生，」她说，「罗福德太太还是宁愿亲自见您；她特意叮嘱过我，『凡有来客』都一样。至于罗福德先生，那是无论如何不许打扰的。」
 「打扰？上天不容！」罗福德说，可他这双幽黑的眼睛，终究没能打动那双最浅淡的榛色眼睛。「好吧，」他漫不经心地接着说，「也许——也许——罗福德太太若是知道我在这儿，倒*未尝*不好。不，谢谢你，我不进去了。请你去告诉——」可女仆刚要转身领命，希拉本人已经戴着帽子、蒙着面纱，出现在饭厅门口了。
 罗福德踌躇了一瞬，悠长得无可计量的一瞬。电光石火的一瞥里，他望见了灯火初上的黄昏的奥秘，它在招手，在呼唤，在恳求——逃吧，逃吧！这儿就是你的家。重新开始，重新开始。而他面前，女仆与主妇正带着安静而含敌意的体面并立着。他摘下帽子，疾步走了进去。
 「只怕是回来得太迟，太迟了，」他口齿伶俐地开腔道。「一桩临时的出诊，一段简直不可能赶完的路。依您看，我们要不要去惊动他？」
-「那样的话，」希拉轻声开言道，「岂不太煞风景了么？希蒙医生仿佛也是这么想的。……不过，这自然得由您来定夺。」
+「那样的话，」希拉轻声开言道，「岂不太煞风景了么？希蒙医生仿佛也是这么想的……不过，这自然得由您来定夺。」
 
 ===Original===
 Ada turned quiet small eyes.
@@ -1449,11 +1460,12 @@ Mrs. Lawford opened the door, and called after her, “Is Jimmie gone?”
 Lawford opened his mouth, gulped, and shook his head.
 
 ===Chinese===
+
 「累得都不能……哦，那好吧，妈妈。」
 罗福德太太开了门，朝她背后唤道：「吉米走了吗？」
 「哦，走了，走了几个钟头了。」
 「你们在哪儿碰上的？」
-「车站在雇不着马车。他替我提着梳妆袋；我央他别提。另一件行李随后就到。你知道吉米是那号人。我*幸亏*当真赶回家了。我自己也说不清为什么；只是一时兴起；她们还把我笑话坏了呢。亲爱的爸爸——跟我说句话呀；你现在怎么样了？」
+「在车站雇不着马车。他替我提着梳妆袋；我央他别提。另一件行李随后就到。你知道吉米是那号人。我*幸亏*当真赶回家了。我自己也说不清为什么；只是一时兴起；她们还把我笑话坏了呢。亲爱的爸爸——跟我说句话呀；你现在怎么样了？」
 罗福德张了张嘴，咽了口唾沫，摇了摇头。
 
 ===Original===
@@ -1481,11 +1493,12 @@ Sheila, with a shrug of extreme distaste and vexation, hastily opened the door. 
 “Yes,” said her husband, “what! I think I’ll be getting to bed again, Sheila; I forgot I had been ill. And now I do really feel very tired. But I should like to feel﻿—in spite of this hideous﻿—I should like to feel we are friends, Sheila.”
 
 ===Chinese===
+
 「哎呀，急死人，急死人；你难道*看不见*么？我们必须把她支出去。你不明白么？昨晚你打发人上克里切特先生铺子里买的药是什么来着？就说那药已经用完了：我们还要*那种*药。」
-罗福德沉沉地瞪视着。「哦，是，是，」他含混地说，「还要那种药。……」
+罗福德沉沉地瞪视着。「哦，是，是，」他含混地说，「还要那种药……」
 希拉极度厌恶又气恼地耸了耸肩，急忙开了门。「弗格森医生还要添一批克里切特先生昨晚替罗福德先生配的药。你最好这就去，艾达，还请你务必越快越好。」
 「我说，我说，」罗福德刚起了个头；可是已经来不及了，门已关上。
-「我多么厌恶这套可鄙的谎言与狡计。到底是什么鬼迷了你的心窍，让你。……？」
+「我多么厌恶这套可鄙的谎言与狡计。到底是什么鬼迷了你的心窍，让你……？」
 「是啊，」她丈夫说，「什么心窍！我想我该再躺回床上去了，希拉；我都忘了自己生过病了。这会儿我实在觉得累得很。可我仍然愿意觉得——尽管有这桩骇人的事——我愿意觉得，我们还是朋友，希拉。」
 
 ===Original===
@@ -1601,8 +1614,9 @@ She laughed gaily and tenderly. “You silly silly; I should love you more than 
 Lawford held tight his daughter’s hand. “You do love me, Alice? You would not turn against me, whatever happened? Ah, you shall see, you shall see.” A sudden burning hope sprang up in him. Surely when all was well again, these last few hours would not have been spent in vain. Like the shadow of death they had been, against whose darkness the green familiar earth seems beautiful as the plains of paradise. Had he but realized before how much he loved her﻿—what years of life had been wasted in leaving it all unsaid! He came back from his reverie to find his hand wet with her tears. He stroked her hair, and touched gently her eyelids without speaking.
 
 ===Chinese===
+
 「黑黑的、尖峭的，一双眼睛幽幽凝驻；你知道的，梦里见到的那种长脸：像鹰，像变戏法的。」
-像变戏法的！——这是头一句不加提防、未加粉饰的评语。「也许，亲爱的，要是你发觉我的嗓音变了，我的手缩瘦了，你也会发觉我的脸变了——变得像变戏法的。……那又怎么样呢？」
+像变戏法的！——这是头一句不加提防、未加粉饰的评语。「也许，亲爱的，要是你发觉我的嗓音变了，我的手缩瘦了，你也会发觉我的脸变了——变得像变戏法的……那又怎么样呢？」
 她欢快而温柔地笑了。「你这个小傻瓜、小傻瓜；我会比从前更爱你。你的手冰凉冰凉的。我怎么也捂不热。」
 罗福德紧紧握住女儿的手。「你当真爱我么，爱丽丝？无论出什么事，你都不会反过来嫌弃我么？啊，你会看见的，你会看见的。」一阵灼热的希望蓦地在他心中蹿起。等到一切复元，这几个钟头想必就不会是白费的了。它们方才一直像死亡的阴影，衬着那片黑暗，青翠熟悉的大地才显得美如天堂的平野。他要是早先就明白自己多么爱她该多好——多少年的生命，都白白荒废在把这一切始终缄着不说上！他从遐想里回过神来，发觉手上被她的眼泪浸湿了。他抚着她的头发，又轻轻触了触她的眼睑，一言不发。
 
@@ -2074,9 +2088,10 @@ Mr. Bethany, with a convulsive effort, woke. He turned swiftly on Mrs. Lawford
 Lawford peered as if out of a gathering dusk, that thickened and flickered with shadows before his eyes. “What’s he mean, then,” he muttered huskily, “coming here with his black, still carcase﻿—peeping, peeping﻿—what’s he mean, I say?” There was a moment’s silence. Then with lifted brows and wide eyes that to every one of his three witnesses left an indelible memory of clear and wolfish light within their glassy pupils, he turned heavily, and climbed back to his solitude.
 
 ===Chinese===
+
 贝塔尼先生一阵痉挛似的用力，才醒过神来。他倏地转向罗福德太太。「为什么，为什么，你竟没有看出来？」他喊道。
 
-「没有用的，牧师。她整个儿是个十足的老底嘉派。忽而吹热，忽而吹冷。北、南、东、西——娶一尊风向标做太太，无异于同风成亲。从可怜的希拉身上什么也捞不着，除了。……」
+「没有用的，牧师。她整个儿是个十足的老底嘉派。忽而吹热，忽而吹冷。北、南、东、西——娶一尊风向标做太太，无异于同风成亲。从可怜的希拉身上什么也捞不着，除了……」
 
 「罗福德！」小个子男人的嗓音劈啪一响，利如鞭梢；「我不许你这样。听见了吗？我不许。要有一点自制；亲爱的好人儿，记住，记住叫我们维持着呼吸的，唯有意志，唯有意志。」
 
@@ -2342,7 +2357,7 @@ Her husband yawned, and smiled, and almost as if lit with that thin last sunshin
 
 ===Chinese===
 
-「在死亡之门前，」罗福德低声自语；「这话方才是谁说的？你可曾在梦里，希拉，或者就像人的念头有时飘忽而过那样，见过那扇门？……它那残破的石楣，雕成生满地衣的石首……在最后一线稀薄的阳光里寂然无声，门扉虚掩，安安静静地悬着，不曾上闩。燥热、被追猎、痛楚万状——那冰冷、绿衣披覆的幽暗门廊，便是港湾，是圣所。……可门的另一边——哦，上帝，另一边！」
+「在死亡之门前，」罗福德低声自语；「这话方才是谁说的？你可曾在梦里，希拉，或者就像人的念头有时飘忽而过那样，见过那扇门？……它那残破的石楣，雕成生满地衣的石首……在最后一线稀薄的阳光里寂然无声，门扉虚掩，安安静静地悬着，不曾上闩。燥热、被追猎、痛楚万状——那冰冷、绿衣披覆的幽暗门廊，便是港湾，是圣所……可门的另一边——哦，上帝，另一边！」
 
 希拉睁着一双惊愕的眼睛站在那里听。「这些也都是《奎因》里的话吗？」她颇为心慌地问。
 
@@ -2448,7 +2463,7 @@ None the less green Widderstone kept calling him, much as a bell in the imaginat
 
 希拉没有作答；甚至连眼睛也没有抬。
 
-「总有一天，希拉——」他声音呆钝地起了个头，又断了，再没说一个字，甚至没有再看一眼那张静卧的脸和那双泛蓝的、抽动着的眼睑，便快步从她身旁走了过去；转瞬间，希拉听见临街的大门关上了。她霍地起身，朝那间空荡荡的卧室里望了一眼，随手锁上了门；然后匆匆上楼去取芳香氨醑和古龙水。……
+「总有一天，希拉——」他声音呆钝地起了个头，又断了，再没说一个字，甚至没有再看一眼那张静卧的脸和那双泛蓝的、抽动着的眼睑，便快步从她身旁走了过去；转瞬间，希拉听见临街的大门关上了。她霍地起身，朝那间空荡荡的卧室里望了一眼，随手锁上了门；然后匆匆上楼去取芳香氨醑和古龙水……
 
 罗福德出现在自家门廊底下时，天光还亮着。他环顾一周，那小心审慎的一瞥，几乎透着唯恐遭人追踪的意味；他走下台阶，却随即发觉，艾达正带着一种鬼鬼祟祟的热切，把这位神秘的弗格森医生，指给正目不转睛盯着看的厨娘。他遇上几张熟面孔、更多记忆犹存的面孔，都在人行道上那股去城里办公的、黑衣黑履的稀落人流里。那是一个静谧高爽的傍晚，望着他们那一本正经、多少矜作、多少沉闷的体面面孔，他心里涌起一种近乎凄凉的怜悯。
 
@@ -2571,10 +2586,11 @@ Lawford listened in a curious hush that had suddenly fallen over his mind. “�
 “Ah, that settles me again. Don’t they call it an amoeba? But really I am abjectly ignorant of all that kind of stuff. We are *all* we are, and all in a sense we care to dream we are. And for that matter, anything outlandish, bizarre, is a godsend in this rather stodgy life. It is after all just what the old boy said﻿—it’s only the impossible that’s credible; whatever credible may mean.﻿ ﻿…”
 
 ===Chinese===
+
 「可这——这可怜的家伙究竟在搜寻*什么*？还有——唉，他真走的时候，又落得个什么下场？」
 「啊，这可问倒我了！人只能照各自的性情或信念去悬想。格里泽尔说，那是个觅求安宁的可怜的弃魂——说那可怜虫其实是想终于一死，却死不成。萨莉呢，嗅出了罪案。说到底，每一个人是什么？」他兀自说下去；「一大群幽灵——像中国的一匣套盒——一棵棵橡树，曾是橡子，而橡子又出自橡树。死亡在我们身后，不在前头——在我们的祖先身上，一代复一代，往上再往上，直到——」
 「『直到？』」罗福德勉强插了一句。
-「啊，这又把我难住了。他们不是管那叫变形虫么？不过这一路东西，我实在低能得很，一窍不通。我们*就是*我们所是的一切；从某种意义上说，也全是我们甘愿梦想自己所是的一切。再说，任何怪诞离奇之物，在这颇为板滞的生活里都是天赐的恩物。说到底，正如那位老先生所言——唯有不可能之事才可信；至于『可信』是什么意思，随它去罢。……」
+「啊，这又把我难住了。他们不是管那叫变形虫么？不过这一路东西，我实在低能得很，一窍不通。我们*就是*我们所是的一切；从某种意义上说，也全是我们甘愿梦想自己所是的一切。再说，任何怪诞离奇之物，在这颇为板滞的生活里都是天赐的恩物。说到底，正如那位老先生所言——唯有不可能之事才可信；至于『可信』是什么意思，随它去罢……」
 
 ===Original===
 It seemed to Lawford as if the last remark had wafted him bodily into the presence of his kind, blinking, intensely anxious old friend, Mr. Bethany. And what leagues asunder the two men were who had happened on much the same words to express their convictions.
@@ -2673,9 +2689,10 @@ Lawford hesitated. “Oh, yes,” he said slowly, “it has been noticed﻿—my
 Lawford nodded. Herbert tapped his cigarette on the sill. “Just following up our ludicrous conjecture, you know,” he remarked musingly, “it wasn’t such a bad opportunity for the poor chap.”
 
 ===Chinese===
+
 「你介意这可恶的喧响么？」赫伯特说着，手指搭在敞开的窗扉上。
 「不，不。那么你作何想法？」
-「我亲爱的伙计，我什么想法也没有。这全是再疯狂不过的臆测。比这更离奇的事都曾发生过。这样的事例这里就有几十桩——印成了白纸黑字。我们人类到头来算什么？陶匠手中的泥。我们的身体不过是一份遗产，捆得严严实实、绳索加身。对它的主要机能，我们几乎无从做主。我们连一小片指甲也补换不了。再瞧瞧我们这些脸——其中大多数，对于*任何*一种形像而言，是何等恶劣的嘲弄！可我们知道身体是会变的——年岁、疾病、思想、激情、命数。这证明它们柔顺可塑得出奇。而且哪怕单作一种理论，说凭外界某种暴烈的痉挛似的努力，人的身体*或许*就此改换，也绝非站不住脚。……它以奇特的自发性回应友或敌、微笑或狞嗥。至于我们所谓的自然法则，今天还是纯粹的假定，明天或许就一文不值，只配回炉当废铁。天哪，罗福德，想想人那深不见底的狂妄罢。」他默然吸了一会儿烟。「你说你在那下头睡着了？」
+「我亲爱的伙计，我什么想法也没有。这全是再疯狂不过的臆测。比这更离奇的事都曾发生过。这样的事例这里就有几十桩——印成了白纸黑字。我们人类到头来算什么？陶匠手中的泥。我们的身体不过是一份遗产，捆得严严实实、绳索加身。对它的主要机能，我们几乎无从做主。我们连一小片指甲也补换不了。再瞧瞧我们这些脸——其中大多数，对于*任何*一种形像而言，是何等恶劣的嘲弄！可我们知道身体是会变的——年岁、疾病、思想、激情、命数。这证明它们柔顺可塑得出奇。而且哪怕单作一种理论，说凭外界某种暴烈的痉挛似的努力，人的身体*或许*就此改换，也绝非站不住脚……它以奇特的自发性回应友或敌、微笑或狞嗥。至于我们所谓的自然法则，今天还是纯粹的假定，明天或许就一文不值，只配回炉当废铁。天哪，罗福德，想想人那深不见底的狂妄罢。」他默然吸了一会儿烟。「你说你在那下头睡着了？」
 罗福德点了点头。赫伯特把香烟在窗台上磕了磕。「你知道，不过是顺咱们的荒唐臆想往下推，」他若有所思地说，「对那可怜的家伙来说，那机会倒真不算坏。」
 
 ===Original===
@@ -2684,9 +2701,10 @@ Herbert glanced reflectively at his companion. “You mustn’t let me tire you,
 “After all, what is this precious dying we talk so much about?” Herbert continued after a while, his eyes restlessly wandering from shelf to shelf. “You remember our talk in the churchyard? We all know that the body fades quick enough when its occupant is gone. Supposing even in the sleep of the living it lies very feebly guarded. And supposing in that state some infernally potent thing outside it, wandering disembodied, just happens on it﻿—like some hungry sexton beetle on the carcase of a mouse. Supposing﻿—I know it’s the most outrageous theorising﻿—but supposing all these years of sun and dark, Sabathier’s emanation, or whatever you like to call it, horribly restless, by some fatality longing on and on just for life, or even for the face, the voice, of some ‘impossible she’ whom he couldn’t get in this muddled world, simply loathing all else; supposing he has been lingering in ambush down beside those poor old dusty bones that had poured out for him such marrowy hospitality﻿—oh, I know it; the dead do. And then, by a chance, one quiet autumn evening, a veritable godsend of a little Miss Muffet comes wandering down under the shade of his immortal cypresses, half asleep, fagged out, depressed in mind and body, perhaps: imagine yourself in his place, and he in yours!” Herbert stood up in his eagerness, his sleek hair shining. “The one clinching chance of a century! Wouldn’t you have made a fight for it? Wouldn’t you have risked the raid? I can just conceive it﻿—the amazing struggle in that darkness within a darkness; like some dazed alien bee bursting through the sentinels of a hive; one mad impetuous clutch at victory; then the appalling stirring on the other side; the groping back to a house dismantled, rearranged, not, mind you, disorganised or disintegrated.﻿ ﻿…” He broke off with a smile, as if of apology for his long, fantastic harangue.
 
 ===Chinese===
+
 「可是照这么说，」罗福德说，仿佛正从一个烛光、轰响的回声与至澄至澈的黑暗织成的梦里，向这个轮廓分明、不动声色的奇怪幽灵说话——「那么，倘是如此，他此刻就在这里了？然而我以名誉担保，哪怕世上我所有的朋友都来矢口否认，我依然故我。记忆清清楚楚、完完整整地一路伸展到童年。我能以非凡的清明看见自己，看见我怎样思考，我的动机以及这一切；尽管有这些我仿佛听得见的嗓音，有这一种想挣脱而去的奇异的渴望，可以说，只想一味前行——是我——是我自己，此刻正从这——这张面具后面同你说话。」
-赫伯特若有所思地瞥了同伴一眼。「你可别让我把你累着了，」他说；「不过即便照咱们的理论，也不必就推论说你自己会受到多大影响。不错，这个萨巴蒂耶的确算得上一号人物。他有一种颇为罕见的生命的渴望，一种一而再、再而三要从经验里榨取并不存在之物的渴求；他似乎永不厌倦于一场堂皇的尝试——要在他的同类身上，尤其在他遇见的女人们身上，寻得那连她们自己——倘若当真怀有——也无法给予的东西。我本想给你看的那本小书，有一部分是自传，还真把这家伙活活立了起来。即便在那里，他也绝对能攫住人的想象。我永远忘不了在查令十字街把他拾到手时那一阵震颤。你要知道，那块古怪的旧墓碑我可是结识多年了。他鲜活至极——全然非我这支拙笔所能描摹，带着一种法兰西式的神采与狂喜。不幸，他的死期我们至多只能框定到两年之内。我不妨这样猜：最后一场毁灭性的梦掠过他，把他往浪头底下多按了一息的呼吸，他便塌了下去。我们知道他自戕了；而此后若还活着，说不定一直懊悔至今。
-「说到底，我们成天挂在嘴边的这桩宝贝的死亡，究竟是什么？」过了一会儿，赫伯特接着说，眼睛不安地从一格书架游移到另一格。「你记得我们在墓园里的那番话罢？我们都知道，身体的主人一去，躯壳衰败得够快的。何况在活人的酣睡里，它守御得何其单薄。再设想，正当这状态，外界某种凶悍有力的东西，无躯游荡，恰恰撞上它——像一只饥饿的埋葬甲虫扑在鼠尸上。设想——我知道这是最无法无天的立论——可是设想这许多年的白昼与黑夜，萨巴蒂耶的流溢之身，随你怎么称呼，惨然不得安生，被某种命数驱迫着，一味渴求生命，或者哪怕只求一张脸、一副嗓音，求那位他在这个浑浊人世求不到的『不可能的她』，对其余一切则一概憎厌；设想他一直潜伏守候在那可怜的尘封老骨近旁——那副骨头，曾为他倾出那样膏腴的款待——哦，这我知道；死者就是这样。而后，碰巧，一个安静秋日的黄昏，一位不折不扣天赐的小玛菲特小姐，半睡半醒、精疲力竭，或许还身心俱沉，信步飘到他那些不朽柏树的荫下：设身处地想想，你处在他的位置，他处在你的位置！」赫伯特兴奋得站起身来，一头光洁的头发发着亮。「百年难得的一锤定音之机！换了你，难道不会拼上一搏？难道不敢冒险一击？我完全能够想见——那黑暗中之黑暗里惊人的搏斗；像一只晕头转向的异乡蜂，硬生生闯过蜂巢的守卫；疯狂地奋力一把，攫向胜利；随后是另一侧那场骇人的骚动；再摸索着回到一座被搬空、被重新布排过的宅子——请注意，并非溃乱，也并未离散。……」他含笑收住话头，仿佛为这番冗长荒诞的宏论致歉。
+赫伯特若有所思地瞥了同伴一眼。「你可别让我把你累着了，」他说；「不过即便照咱们的理论，也不必就推论说你自己会受到多大影响。不错，这个萨巴蒂耶的确算得上一号人物。他有一种颇为罕见的生命的渴望，一种一而再、再而三要从经验里榨取并不存在之物的渴求；他似乎永不厌倦于一场堂皇的尝试——要在他的同类身上，尤其在他遇见的女人们身上，寻得那连她们自己——倘若当真怀有——也无法给予的东西。我本想给你看的那本小书，有一部分是自传，还真把这家伙活活立了起来。即便在那里，他也绝对能攫住人的想象。我永远忘不了在查令十字街把他拾到手时那一阵震颤。你要知道，那块古怪的旧墓碑我可是结识多年了。他鲜活至极——全然非我这支拙笔所能描摹，带着一种法兰西式的神采与狂喜。不幸的是，书里写到他去世前两年就断了。我不妨这样猜：最后一场毁灭性的梦掠过他，把他往浪头底下多按了一息的呼吸，他便塌了下去。我们知道他自戕了；而此后若还活着，说不定一直懊悔至今。」
+「说到底，我们成天挂在嘴边的这桩宝贝的死亡，究竟是什么？」过了一会儿，赫伯特接着说，眼睛不安地从一格书架游移到另一格。「你记得我们在墓园里的那番话罢？我们都知道，身体的主人一去，躯壳衰败得够快的。何况在活人的酣睡里，它守御得何其单薄。再设想，正当这状态，外界某种凶悍有力的东西，无躯游荡，恰恰撞上它——像一只饥饿的埋葬甲虫扑在鼠尸上。设想——我知道这是最无法无天的立论——可是设想这许多年的白昼与黑夜，萨巴蒂耶的流溢之身，随你怎么称呼，惨然不得安生，被某种命数驱迫着，一味渴求生命，或者哪怕只求一张脸、一副嗓音，求那位他在这个浑浊人世求不到的『不可能的她』，对其余一切则一概憎厌；设想他一直潜伏守候在那可怜的尘封老骨近旁——那副骨头，曾为他倾出那样膏腴的款待——哦，这我知道；死者就是这样。而后，碰巧，一个安静秋日的黄昏，一位不折不扣天赐的小玛菲特小姐，半睡半醒、精疲力竭，或许还身心俱沉，信步飘到他那些不朽柏树的荫下：设身处地想想，你处在他的位置，他处在你的位置！」赫伯特兴奋得站起身来，一头光洁的头发发着亮。「百年难得的一锤定音之机！换了你，难道不会拼上一搏？难道不敢冒险一击？我完全能够想见——那黑暗中之黑暗里惊人的搏斗；像一只晕头转向的异乡蜂，硬生生闯过蜂巢的守卫；疯狂地奋力一把，攫向胜利；随后是另一侧那场骇人的骚动；再摸索着回到一座被搬空、被重新布排过的宅子——请注意，并非溃乱，也并未离散……」他含笑收住话头，仿佛为这番冗长荒诞的宏论致歉。
 
 ===Original===
 Lawford sat listening, his eyes fixed on Herbert’s colourless face. There was not a sound else, it seemed, than that slightly drawling scrupulous voice poking its way amid a maze of enticing, baffling thoughts. Herbert turned away with a shrug. “It’s tempting stuff,” he said, choosing another cigarette. “But anyhow, the poor beggar failed.”
@@ -2706,9 +2724,10 @@ Lawford sat cold and still. “It’s no good, no good,” he said, “I don’t
 “Well,” said Herbert with a faint smile, “that depends on your definition of the word. He wasn’t a flunkey, a fool, or a prig, if that’s what you mean. He wasn’t perhaps on Mrs. Grundy’s visiting list. He wasn’t exactly gregarious. And yet in a sense that kind of temperament is so rare that Sappho, Nelson, and Shelley shared it. To the stodgy, suety world of course it’s little else than sheer moonshine, midsummer madness. Naturally, in its own charming and stodgy way the world kept flicking cold water in his direction. Naturally it hissed.﻿ ﻿… I shall find the book. You shall have the book; oh yes.”
 
 ===Chinese===
+
 赫伯特纵容地一笑。「倘若对一件纯属悬想的东西，人*当真*能怀有什么意思的话。你瞧，我不过是想平心静气地看这件事。我们太容易做纯粹重复的奴隶了。这便是人生——你的和我的——一种*真空中的充实体*（*plenum in vacuo*）。唯有当我们开始偷听；当什么东西出了岔子；当『意外』边关上的哪一名哨兵嘶声喝问一句『*Qui vive*？』——来者何人——唯有那时我们才开始发问；才开始戳一戳我们的市政老爷，拧一拧我们国王的腿肚。唉，那一个根本的问题——我们究竟是身体的囚徒、奴隶、承业者、受造之物，还是创造者？是堕落的天使，还是可怕的尘土？——除了各人自己满意，又有谁能替谁作答？至于同一性、相似、人格，我们所有的不过是邻人的一点颔首，外加一段正在褪色的记忆。不，古老的童话更懂得其中三昧；而巫术终归是巫术，直到全书卷终。老实说——当然，仅仅依着那一番理论，罗福德——我不免这样想：萨巴蒂耶的那场突袭，只成功到把他的印痕留在蜡上的地步。当然，这并不就意味着必然到此为止。它可能——说不定此刻正在渐渐淡去。它也可能，你知道，需要被驱逐出去——用鞭子和蝎子鞭。它也可能，或许，正往里渗透。」
 罗福德冷冷地一动不动坐着。「没用了，没用了，」他说，「我不明白；我跟不上你。我一向愚蠢，一向褊狭而自以为是。这些事在我眼里，从来不过是老太婆的传闻。如今我可得付出代价了。还有这位尼古拉斯·萨巴蒂耶；你说他是个恶棍？」
-「唔，」赫伯特淡淡一笑，「那要看你对这个词下什么定义了。他不是奴才，不是蠢货，也不是自命不凡的道学先生——倘若你指的是这个。他多半也不在格伦迪太太的访客名册上。他也说不上合群。然而在某种意义上，那一类气质如此罕见，连萨福、纳尔逊和雪莱都与它共有。在板结油腻的世人眼里，这当然无非是纯粹的空想、仲夏的癫狂。于是自然，这个世界以它那又迷人又板结的方式，不断朝他泼冷水。于是自然，它嘘了他。……我会找到那本书的。你会看到那本书；哦，一定。」
+「唔，」赫伯特淡淡一笑，「那要看你对这个词下什么定义了。他不是奴才，不是蠢货，也不是自命不凡的道学先生——倘若你指的是这个。他多半也不在格伦迪太太的访客名册上。他也说不上合群。然而在某种意义上，那一类气质如此罕见，连萨福、纳尔逊和雪莱都与它共有。在板结油腻的世人眼里，这当然无非是纯粹的空想、仲夏的癫狂。于是自然，这个世界以它那又迷人又板结的方式，不断朝他泼冷水。于是自然，水浇上去便嘶嘶作响……我会找到那本书的。你会看到那本书；哦，一定。」
 
 ===Original===
 “There’s only one more question,” said Lawford in a dull, slow voice, stooping and covering his face with his hands. “I know it’s impossible for you to realise﻿—but to me time seems like that water there, to be heaping up about me. I wait, just as one waits when the conductor of an orchestra lifts his hand and in a moment the whole surge of brass and wood, cymbal and drum will crash out﻿—and sweep me under. I can’t tell you Herbert, how it all is, with just these groping stirrings of that mole in my mind’s dark. You say it may be this face, working in! God knows. I find it easy to speak to you﻿—this cold, clear sense, you know. The others feel too much, or are afraid, or﻿—Let me think﻿—yes, I was going to ask you a question. But no one can answer it.” He peered darkly, with white face suddenly revealed between his hands. “What remains now? Where do *I* come in? What is there left for *me* to do?”
@@ -2895,9 +2914,10 @@ She paused to place a little pencil tick at the foot of the page of her butcher�
 “It was of course absurd to suppose that sitting on a seat beside the broken-down grave of a suicide would have the slightest effect on one’s﻿—one’s physical condition; though possibly it might affect one’s brain. It would mine; I am at least certain of that. It was your own prescription, however; and it merely occurred to me to inquire whether the actual experience has not brought you round to my own opinion.”
 
 ===Chinese===
+
 「我试过了？试什么？」
 
-「我原先可是以为，」她缓缓在椅中转过身来说，「是你让我以为，你出门去，正是抱着那个明确的目的，要去试着复得。……好了，原谅我，亚瑟；我想我对这处境准是有点儿麻木了——至少，就我心中对那些相当外行的试验还能帮上什么忙所存的一点指望而言。坦白说出心里的话，或许显得我冷酷。可外行也罢，不外行也罢，你行事古怪得出奇。哎呀，你要真是你扮演得那么惟妙惟肖的那位弗格森医生，也几乎过不上比这更忙碌的生活了。」
+「我原先可是以为，」她缓缓在椅中转过身来说，「是你让我以为，你出门去，正是抱着那个明确的目的，要去试着复得……好了，原谅我，亚瑟；我想我对这处境准是有点儿麻木了——至少，就我心中对那些相当外行的试验还能帮上什么忙所存的一点指望而言。坦白说出心里的话，或许显得我冷酷。可外行也罢，不外行也罢，你行事古怪得出奇。哎呀，你要真是你扮演得那么惟妙惟肖的那位弗格森医生，也几乎过不上比这更忙碌的生活了。」
 
 「你的意思无非是说，希拉，我失败了。」
 
@@ -2945,6 +2965,7 @@ Lawford shot a rather doglike glance over his toast. “Danton?” he said.
 “Well,” said Lawford, “wasn’t it indiscreet, don’t you think, to risk divine retribution by marrying me? Shouldn’t you have inquired? Wasn’t it indiscreet to allow me to remain here in﻿—in my ‘visitation?’ Wasn’t it indiscreet to risk the moral stigma this unhappy face of mine must cast on its surroundings? I am not sure whether such a change as this constitutes cruelty.﻿ ﻿… Oh, what is the use of fretting and babbling on like this?”
 
 ===Chinese===
+
 罗福德隔着吐司投去一瞥，那眼神几乎像条小狗。「丹东？」他说。
 
 「坦白说，亚瑟，丹东先生怀疑这整个故事。你自己的那番行径——唉，细究起来也没什么用处。可另一方面，坦白说，丹东先生倒也提了几条极有帮助的建议——当然是把你的说法当作*实情*才提的。他见过的世面很多；而且，千真万确，极神秘的事的确会降临到全然无辜、心存善意的人身上，连最淡的阴影般的预兆也没有，而正如贝塔尼先生自己说的，恶鸟终要归巢，而且往往是晴天里凭空飞来。可是你瞧，我每想到一个新的解释，这事情就只显得更荒唐，更——我本想说——更不体面——我当然是指，对外人而言。而我们对他们，我想，也是负有义务的。唉，我们还能说什么？我们能给自己拿出什么说得过去的交代？我们再也不能正视任何人的脸了。我只能——我不得不相信，是上帝乐意把这桩确切的降罚加在我们身上——以眼还眼，我猜想，在*冥冥之中*。这个信念我要坚守，直到实际的情况使我相信它是虚妄。然而——这也是我如今要说的全部——我所不能理解的，是你那些惊人的轻率之举。」
@@ -2953,7 +2974,7 @@ Lawford shot a rather doglike glance over his toast. “Danton?” he said.
 
 「我的轻率之举，亚瑟？」
 
-「哼，」罗福德说，「嫁给我，拿天谴来冒险，你以为这不轻率吗？你当初难道不该先打听打听？容我留在这儿，顶着——顶着这桩『降罚』，这不轻率吗？拿我这张不幸的脸必然投给四邻的道德污点去冒险，这不轻率吗？我都拿不准，这样的变故算不算得上残忍。……唉，这样焦躁絮叨下去，又有什么用处？」
+「哼，」罗福德说，「嫁给我，拿天谴来冒险，你以为这不轻率吗？你当初难道不该先打听打听？容我留在这儿，顶着——顶着这桩『降罚』，这不轻率吗？拿我这张不幸的脸必然投给四邻的道德污点去冒险，这不轻率吗？我都拿不准，这样的变故算不算得上残忍……唉，这样焦躁絮叨下去，又有什么用处？」
 
 ===Original===
 “Am I to understand, then, that you refuse positively to discuss this horrible business any more? You are doing your best to drive me away, Arthur; you must see that. Will you be very disappointed if I refuse to go?”
@@ -3021,15 +3042,16 @@ But a moment’s comparison in the glass of the two faces side by side suddenly 
 “Please understand, Arthur, that I am not taking this step in pique, or even in anger. It would serve no purpose to go on like this﻿—this incessant heedlessness and recrimination. There have been mistakes, misconceptions, perhaps, on both sides. To me naturally yours are most conspicuous. That need not, however, blind me to my own.”
 
 ===Chinese===
+
 「不是疯——是被附了身。」他轻声说。
 
 「我还要添上一句，」希拉喊道，仿佛隔着一副悲剧的面具在说话，「在过去某个地方，无论是在你自己的生命里，还是在那些把你带到世上的人们的生活里——那个你装得那么轻巧便鄙弃的世上——某处藏着一个卑污的秘密。上帝要清算一切罪孽。偿还终于落到你头上了。*这个*我相信。你逃不掉的，就像被锁进橱柜里受罚的孩子逃不掉一样。如今还有谁会来听你？是你自己存心回绝了把我当朋友。那就独自去挣扎吧！」
 
 罗福德听见门关上了，听见那这些年月里始终不息的伴随之声渐渐远去——妻子裙裾的窸窣，她那干脆而威严的脚步。他转向倾泻进来的阳光，阳光正照在仰起的镜面上。他心里没有浮起任何清晰决断的念头，只有一种模糊的领悟：就希拉而言，这就是终结了。没有悔恨，没有愧疚来造访他。他只是又孤独了，如此而已——孤独，一如他实际上始终孤独着，只是从来不曾有见识或力量去看清它、承认它。他说过的一切，不过是那一刻漂浮的渣滓，如今它赤裸裸地、无可挽回地立在他与过去之间。
 
-他茫然失神地坐下来。一段挣扎的记忆一次又一次试图强闯进来；他一次又一次把它打退。他掏出赫伯特给他的那本污损卷角的书，与其说想在书页里寻得什么真正的兴味或启迪，不如说只想找点什么岔开注意。他慢慢翻动书页，又翻到了萨巴蒂埃那里。他们长谈的零星记忆回到了他心里；可是，正像那座暗黑的、为水所萦绕的房子当初仿佛驱散了他对此刻所坐的房间、对往昔熟悉生活的记忆与现实感一样，如今那座房子、昨天那些脸孔，轮到它们显得虚幻了，几乎像幽灵一般，而污渍斑斑的书页上浓黑的铅字，也不比一篇读过就丢的故事更有意义。
+他茫然失神地坐下来。一段挣扎的记忆一次又一次试图强闯进来；他一次又一次把它打退。他掏出赫伯特给他的那本污损卷角的书，与其说想在书页里寻得什么真正的兴味或启迪，不如说只想找点什么岔开注意。他慢慢翻动书页，又翻到了萨巴蒂耶那里。他们长谈的零星记忆回到了他心里；可是，正像那座暗黑的、为水所萦绕的房子当初仿佛驱散了他对此刻所坐的房间、对往昔熟悉生活的记忆与现实感一样，如今那座房子、昨天那些脸孔，轮到它们显得虚幻了，几乎像幽灵一般，而污渍斑斑的书页上浓黑的铅字，也不比一篇读过就丢的故事更有意义。
 
-可是往镜子里并排一比那两张脸，他的注意陡然锐利起来——那相似如此古怪地攫住人，然而，然而，又是如此奇妙地难以论定。这么说，还剩下几分坚忍的古撒克逊人的底子，他想。还是说那是复得回来的？究竟是哪一样？不只是这问题的错综，还有一股半自觉的、不愿面对它的嫌恶，使他开始极慢极吃力地读这位埋骨地下的萨巴蒂埃的生平的头几页，因为他的法语不过是些支离破碎的残忆。可他进展得极慢，那不情愿几乎近于厌憎。许多词对他毫无意义，而他时时刻刻发现自己正凝神细听，捕捉楼下希拉在做什么、他脚下这屋子里正发生什么的些微动静。他没等多久。他正坐着，头倚在手上，书被另一只手压在桌上无人理会，身后的门又开了，希拉走进来。她戴着面纱，安静而庄重地站着，低头朝他望了片刻。
+可是往镜子里并排一比那两张脸，他的注意陡然锐利起来——那相似如此古怪地攫住人，然而，然而，又是如此奇妙地难以论定。这么说，还剩下几分坚忍的古撒克逊人的底子，他想。还是说那是复得回来的？究竟是哪一样？不只是这问题的错综，还有一股半自觉的、不愿面对它的嫌恶，使他开始极慢极吃力地读这位埋骨地下的萨巴蒂耶的生平的头几页，因为他的法语不过是些支离破碎的残忆。可他进展得极慢，那不情愿几乎近于厌憎。许多词对他毫无意义，而他时时刻刻发现自己正凝神细听，捕捉楼下希拉在做什么、他脚下这屋子里正发生什么的些微动静。他没等多久。他正坐着，头倚在手上，书被另一只手压在桌上无人理会，身后的门又开了，希拉走进来。她戴着面纱，安静而庄重地站着，低头朝他望了片刻。
 
 「请你明白，亚瑟，我走这一步并非出于赌气，甚至也不是出于愤怒。再这样下去是毫无用处的——这无休无止的疏忽与相互指责。双方都有过差错，或许还有误解。在我看来，你的自然最显眼。然而这也不该使我看不到自己的。」
 
@@ -3097,9 +3119,10 @@ Sheila paused. “Could *any* woman answer such a question?” she almost sighed
 “Mrs. Gull will do nicely, Sheila. It’s very good of you to have given me so much thought.” A long and rather arduous pause followed.
 
 ===Chinese===
-「唉，我毕竟还没有真的开口要求。我承认，」他郁郁地补了一句，声音低得近乎自语，「那会是——危险的。……可是你看，希拉，我这张可怜的旧面具快要磨损尽了。不知怎么，我确信这一点。到头来剩下什么，只有上帝知道。你方才说——」他猛地站起来。「请，请坐。」他说；「我没留意你还站着。」
 
-「我一会儿就走，不多耽搁你。」她急忙答道；「我坐在这儿就是。实情是，亚瑟，」她又近乎郑重地开了口，「撇开一切感情和——和善意不谈，我留在这里，只会搅扰你，拖累你。我还没有自我中心到连*这一点*都意识不到。结果是，经过冷静的——我希望也是体谅的——通盘考虑，我得出结论：倘若我干脆离开几天，引起的议论会极少，在这情形下，或许已是再少不过的了。你谈不上有什么病。事实上，我从没见你这么——这么强健，这么有精神。你会独自一人：也许，有贝塔尼先生。……你进出尽可以随心所欲。说不定，」希拉在面纱底下坦然一笑，「连你发明的这位弗格森医生也会是个帮手呢。只剩女仆们还需要交代。」
+「唉，我毕竟还没有真的开口要求。我承认，」他郁郁地补了一句，声音低得近乎自语，「那会是——危险的……可是你看，希拉，我这张可怜的旧面具快要磨损尽了。不知怎么，我确信这一点。到头来剩下什么，只有上帝知道。你方才说——」他猛地站起来。「请，请坐。」他说；「我没留意你还站着。」
+
+「我一会儿就走，不多耽搁你。」她急忙答道；「我坐在这儿就是。实情是，亚瑟，」她又近乎郑重地开了口，「撇开一切感情和——和善意不谈，我留在这里，只会搅扰你，拖累你。我还没有自我中心到连*这一点*都意识不到。结果是，经过冷静的——我希望也是体谅的——通盘考虑，我得出结论：倘若我干脆离开几天，引起的议论会极少，在这情形下，或许已是再少不过的了。你谈不上有什么病。事实上，我从没见你这么——这么强健，这么有精神。你会独自一人：也许，有贝塔尼先生……你进出尽可以随心所欲。说不定，」希拉在面纱底下坦然一笑，「连你发明的这位弗格森医生也会是个帮手呢。只剩女仆们还需要交代。」
 
 「我宁可完全独自一人。」
 
@@ -3269,7 +3292,8 @@ He handed her her money without a word.
 She hesitated, listening to a small faraway voice that kept urging her with an almost frog-like pertinacity to do, to say something, and yet as stubbornly would not say what; and she was gone.
 
 ===Chinese===
-「你知道么？你见着了么？」她微微俯身向前说。「尽管有这一切，我还是相信。……」他神情庄重，几乎是猫头鹰似的一本正经，从自己那张日渐褪淡的面具后面凝望着。
+
+「你知道么？你见着了么？」她微微俯身向前说。「尽管有这一切，我还是相信……」他神情庄重，几乎是猫头鹰似的一本正经，从自己那张日渐褪淡的面具后面凝望着。
 
 「等贝塔尼先生告诉你吧；从他口中，你说不定就信了。」他看见那只戴灰手套的手，多少有些勉强地朝他抬起来。
 
@@ -3325,12 +3349,13 @@ Still muttering, he shut the door and turned the key. In another moment his ligh
 “Oh, yes; all gone. It was my choice. I preferred it so.”
 
 ===Chinese===
+
 他嘴里还喃喃着，关上门，转动了钥匙。转瞬之间，他的烛光便照上了来客那张灰白的、惶惶不安的脸，和他那黑色窄窄的双肩。
 「你可把我吓了一大跳，」老头儿几乎是恼怒地说；「你伤了脚，还是怎么了？」
 「楼道里很黑，」罗福德说，「下楼梯的时候。」
 「什么！」贝塔尼先生愈加恼火地说，从那双没戴眼镜的眼睛里眨巴着望出来；「这么说，她连煤气都给断了？」
 「便条你收到了？」罗福德说，无动于衷。
-「收到了，收到了；便条我收到了。……人走了？」
+「收到了，收到了；便条我收到了……人走了？」
 「哦，走了；全走了。这是我的选择。我宁愿这样。」
 
 ===Original===
@@ -3341,10 +3366,11 @@ Mr. Bethany sat down on one of the hard old wooden chairs that stood on either 
 “Him?”
 
 ===Chinese===
+
 贝塔尼先生在高敞门厅两侧摆放的硬木旧椅中的一把上坐下，呼吸有些浊重，两手搭在膝上。「出什么事了？」他仰头望着蜡烛问道。「我忘了戴眼镜，老糊涂了，亲爱的伙计，看你看不真切。可你这嗓子——」
 「我想，」罗福德说，「我想它开始回来了。」
 「什么，整个儿回来了！哦不，我亲爱的、亲爱的朋友；跟我坦白说；不会是整个儿吧？」
-「是的，」罗福德说，「整个儿——非常非常缓慢地，不知不觉地。我想连希拉都察觉了。不过我与其说是看见，不如说是感觉到它；如此而已。……我正在把他逼进死角。」
+「是的，」罗福德说，「整个儿——非常非常缓慢地，不知不觉地。我想连希拉都察觉了。不过我与其说是看见，不如说是感觉到它；如此而已……我正在把他逼进死角。」
 「他？」
 
 ===Original===
@@ -3393,7 +3419,8 @@ Mr. Bethany had been listening attentively. He scrambled up from his knees with
 Lawford hardly heard the question. Before his eyes had suddenly arisen the peace, the friendly unquestioning stillness, the thunderous lullaby old as the grave. “It’s only a fancy. It seemed I could begin again.”
 
 ===Chinese===
-「我以名誉担保，我宁愿这样。我本来也撑不下去了。独自一人，我几乎就忘了这——这狼疮。她小指头一动一动，都提醒着它。我们人人都是孤独的，不管自己知道不知道；这话是你自己说的。而且，赤裸裸地、不含混地认清这一点，反倒更好。再说，你想象不到有——有多么古怪的东西。……那边兴许有；那边*确实*有一样东西。我要奋力闯到它跟前。」
+
+「我以名誉担保，我宁愿这样。我本来也撑不下去了。独自一人，我几乎就忘了这——这狼疮。她小指头一动一动，都提醒着它。我们人人都是孤独的，不管自己知道不知道；这话是你自己说的。而且，赤裸裸地、不含混地认清这一点，反倒更好。再说，你想象不到有——有多么古怪的东西……那边兴许有；那边*确实*有一样东西。我要奋力闯到它跟前。」
 贝塔尼先生一直凝神听着。他膝上抱着一只半空的苏打水瓶，撑着站起身来。「你听着，罗福德，」他说；「倘若你当真想知道你眼下手头最隐伏、最危险的症状是什么，那就是灵性的骄傲。你自以为打了一场家庭官司的胜仗；几乎承受不起那份荣光了。哦，你尽管耸肩！请问，这位高人一等、两副面孔的家伙，如今要闯到跟前的，这『那边』究竟*是*个什么？」他几乎带着辛酸、几乎带着轻蔑地把这话敲了出来。
 罗福德几乎没有听见这句问话。他眼前蓦地又浮现出那份安宁，那友好而不加疑问的静谧，那古老如坟墓的、雷鸣般的催眠曲。「那不过是个痴想。我仿佛觉得，自己能够重新开始。」
 
@@ -3403,8 +3430,9 @@ He bunched up a big white handkerchief and mopped it over his head. “That’s 
 Lawford gazed gravely. “There is just one little thing I want to ask you before you go. I’ve wormed out an extraordinary old French book; and﻿—just as you say﻿—to pass the time, I’ve been having a shot at translating it. But I’m frightfully rusty; it’s old French; would you mind having a look?”
 
 ===Chinese===
+
 「唉，你听着，」贝塔尼先生说，整张脸霎时间刻满皱纹、灰得老态。「你不能够。这是我要说的独一无二的一句话，这几十年里，我早、午、晚都对自己说过。你不能够重新开始；那全是虚妄，全是罗网。你说我们孤独。我们确实孤独。世界是一场梦，一座舞台，一处蜃景，一副刑架，随你怎么叫它——可*你*不变，*你*绝非幻象。*你*没有反悔的余地，没有脱线的头绪，没有崭新的一页可翻。你得受着这——这磨难，这灾殃——我亲爱的、亲爱的朋友，教我说什么好，才能让你知道我为你多么悲叹、多么呻吟——哦对了，我还当真笑过，我认账，一阵卑劣的歇斯底里的笑，一想起这事。你得背上这几乎无法承受的重负；它像夜间的贼一样来了；可你必须受着，还得*独自*受着！人们说，死就是上床就寝；我有点儿不信；可不管怎样，生是一场漫长的宽衣。我们啼哭着赤身进来，出去之前，一针一线都得脱尽。我们必须以全副拉伯雷式的赤裸，站直了，眼看世界褪色。那么，今天之后，你再也别想从我这些疲惫的老脑筋里诱出半句正经话了——我只想说，别认输！咳，倘若你现在站在这儿，脱去了这副恶魔的伪装，还原成上上个星期日在他的教堂座位里、在我眼皮底下坐着打呵欠打得脑袋都要掉的那个又老又胖、没精打采的家伙，只要我对人性还略知一二，我就敢当面说你，管你什么虚荣、什么听天由命，都去它的——你后来的境况会比先前的更糟。就是这样！」
-他攥起一方白色大手中，在头上抹了一圈。「说完了，」他说，「咱们不再回头。我现在想知道的是，你打算怎么办？你睡在哪儿？你打算想些什么？我要留下——对，对，就得这样：我必须留下。可我顶讨厌陌生的床。我要留下，*不许*你一个人待着。你听见没有，罗福德？——*不许*你一个人待着！」
+他攥起一方白色大手帕，在头上抹了一圈。「说完了，」他说，「咱们不再回头。我现在想知道的是，你打算怎么办？你睡在哪儿？你打算想些什么？我要留下——对，对，就得这样：我必须留下。可我顶讨厌陌生的床。我要留下，*不许*你一个人待着。你听见没有，罗福德？——*不许*你一个人待着！」
 罗福德神色郑重地望着他。「在你走之前，我正有一桩小事想求你。我好不容易弄到了一本异乎寻常的法国旧书；而且——正像你说的——为了消磨时光，我试着动手翻译它。可我荒疏得厉害；那是古法文；你可愿意看一看？」
 
 ===Original===
@@ -3431,12 +3459,13 @@ Mr. Bethany was sitting as he had left him, looking steadily on the floor, when
 “There’s a portrait of him a few pages back.”
 
 ===Chinese===
+
 「这书是家里本来就有的？」过了一会儿他问道。
 「不是，」罗福德说；「是一位朋友借给我的——赫伯特。」
 「哼！不认识。不管怎么说，这东西拙劣得可以。这个萨巴蒂耶，不管他是谁，看来是个专事炫夸的十八世纪冒险家，显然以为把自身那些感伤的情史长篇大论写出来，世界会更受裨益。一个卢梭，性情里掺着几分堂吉诃德，还带着那位妖魔之王爱伦·坡的余音！老天爷，究竟是什么鬼使神差，让你挑了这本书来作养病消遣的读物？」
-「萨巴蒂埃是活人，不是吗？」
+「萨巴蒂耶是活人，不是吗？」
 「我从没说他不是活人。在我这副老脑筋看来，他未免活得太精神了，满纸不是这位小姐、就是那位太太；兴许，对一个嗜好广藿香味的专业文学鼻子来说，还算有趣。」
-「可我想，就连这样的人物也不算很罕见吧？」贝塔尼先生从那本暗旧的书上抬起眼，看着他那副天真发问的样子。「我该断然说，这家伙是个*非常*罕见的人物——只要你这『罕见』不是『好』的意思。亲爱的伙计，单因为一个人与众不同就迷恋他，这是当今最无聊的蠢事之一。人一旦离群走岔了道，在灌木丛里碰上狼，要比碰上天使容易得多。就从这几页里能读到的来看，这萨巴蒂埃生前似乎是个多情、冒险、易感的法国人，以他自己的天性和他那个时代所容许的轻易与迅疾，一路堕了下去。而且我要说，罗福德，对眼下你这样一位心烦意乱的可怜老隐士来说，他实在是不折不扣的坏读物。」
+「可我想，就连这样的人物也不算很罕见吧？」贝塔尼先生从那本暗旧的书上抬起眼，看着他那副天真发问的样子。「我该断然说，这家伙是个*非常*罕见的人物——只要你这『罕见』不是『好』的意思。亲爱的伙计，单因为一个人与众不同就迷恋他，这是当今最无聊的蠢事之一。人一旦离群走岔了道，在灌木丛里碰上狼，要比碰上天使容易得多。就从这几页里能读到的来看，这萨巴蒂耶生前似乎是个多情、冒险、易感的法国人，以他自己的天性和他那个时代所容许的轻易与迅疾，一路堕了下去。而且我要说，罗福德，对眼下你这样一位心烦意乱的可怜老隐士来说，他实在是不折不扣的坏读物。」
 「往前翻几页，有一张他的画像。」
 
 ===Original===
@@ -3447,7 +3476,8 @@ The old face flushed. “What conceivable bearing, I say, has this dead and gone
 “Resemblance?” repeated Mr. Bethany in a flat voice, and without raising his face again to meet Lawford’s direct scrutiny. “Resemblance to whom?”
 
 ===Chinese===
-贝塔尼先生带着几分不耐烦，翻回到那幅版画。「『尼古拉斯·德·萨巴蒂埃』，」他喃喃念道。「『德』，好大的派头！」他眯起眼睛，凑近细看那张发黄的印画。「我不否认这张脸惹眼，甚至也许，还相当讨人喜欢。我不否认。」他愈发凝神地看下去，猛地抬起头来。「你听着，罗福德，究竟搞的什么名堂——你这会儿是在耍我什么把戏？」
+
+贝塔尼先生带着几分不耐烦，翻回到那幅版画。「『尼古拉斯·德·萨巴蒂耶』，」他喃喃念道。「『德』，好大的派头！」他眯起眼睛，凑近细看那张发黄的印画。「我不否认这张脸惹眼，甚至也许，还相当讨人喜欢。我不否认。」他愈发凝神地看下去，猛地抬起头来。「你听着，罗福德，究竟搞的什么名堂——你这会儿是在耍我什么把戏？」
 「把戏？」罗福德说；整个世界带着极轻的一声水响，落进寂静之中，像幽暗池塘的水面上，一只鲜亮的小浮子。
 老脸涨红了。「我倒要问，这个早已死透的老浪荡子，同我们眼下有什么相干？」
 「那么你是觉得，这里头看不出什么相像——*任何*一点相像也没有？」
@@ -3473,7 +3503,8 @@ Mr. Bethany pushed the book a few inches away from him. “Who, did you say﻿�
 Mr. Bethany clasped his knuckled fingers on the tablecloth. “It’s no good,” he concluded after a long pause; “the fellow’s got up into my head. I can’t think him out. We must thrash it out quietly in the morning with the blessed sun at the window; not this farthing dip. To me the whole idea is as revolting as it is incredible. Why, above a century﻿—no, no! And on the other hand, how easily one’s fancy builds! A few straws and there’s a nest and squawking fledglings, all complete. Is that why﻿—is that why that good, practical wife of yours and all your faithful household have absconded? Does it”﻿—he threw up his head as if towards the house above them﻿—“does it *reek* with him?”
 
 ===Chinese===
-贝塔尼先生把书朝外推了几英寸。「是谁来着——你说是谁把这件事塞进你脑袋的？准是个古怪的朋友吧？」他无可奈何地顿了顿。「再者，请问你怎么知道，」他又开了口，语气更坚决了，「即便威德斯通真葬着一个萨巴蒂耶，你怎么知道就是这位萨巴蒂埃？依我看，这名字，」他大着胆子补了一句，「不见得很罕见；至少是有两个*b*的。坟在什么地方？」
+
+贝塔尼先生把书朝外推了几英寸。「是谁来着——你说是谁把这件事塞进你脑袋的？准是个古怪的朋友吧？」他无可奈何地顿了顿。「再者，请问你怎么知道，」他又开了口，语气更坚决了，「即便威德斯通真葬着一个萨巴蒂耶，你怎么知道就是这位萨巴蒂耶？依我看，这名字，」他大着胆子补了一句，「不见得很罕见；至少是有两个*b*的。坟在什么地方？」
 「就在最底下的树底下。我跟你说过的小座位也在那儿，我就是那儿睡着的。你要知道，」他解释道，「那座坟几乎孤零零的；我猜，是因为他自寻了短见。」
 贝塔尼先生把瘦骨嶙峋的手指扣在桌布上。「没用的，」半晌，他下了结论；「那家伙钻进我脑袋里来了。我想不明白。咱们得等到清早，有福的太阳照进窗户，再安安静静把它掰扯清楚；不是就着这支只值一法新的小蜡烛。在我看，这整个念头，教人不能相信，也教人憎恶。咳，一个多世纪了——不，不！可话说回来，人的幻想营构起来多么容易！几根干草，便是一座巢，还有叽叽喳喳的雏鸟，一应俱全。是不是因为这个——是不是为这个，你那位善良讲实际的太太，还有你全家忠心的仆役，全都弃屋而逃了？这座宅子是不是」——他把头猛地朝上一扬，仿佛冲着头顶上的整座房子——「是不是处处*弥漫*着他？」
 
@@ -3500,8 +3531,9 @@ Again Mr. Bethany sank into a fixed yet uneasy reverie, and again shook himself
 “She said that!” Mr. Bethany sat back. “I see, I see,” he said. “I’m nothing but a fumbling old meddler. And there was I, not ten minutes ago, preaching for all I was worth on a text I knew nothing about. God bless me, Lawford, how long we take a-learning. I’ll say no more. But what an illusion. To think this﻿—this”﻿—he laid a long lean hand at arm’s length flat upon the table towards his friend﻿—“to think this is our old jog-trot Arthur Lawford! From henceforth I throw you over, you old wolf in sheep’s wool. I wash my hands of you. And now where am I going to sleep?”
 
 ===Chinese===
+
 贝塔尼先生又一次陷入一场专注而不安的冥想，又一次猛然回神，抬起眼来。
-「那么，」他说，那嗓音烦躁得近乎乖戾，「我的提议是：第一，你在这儿安安静静待着；第二，写信把你妻子接回来。你说你好些了。我记得你自己也说过，她察觉了些许起色。这不正跟我预见的一模一样？可她还是走了！不过那不关咱们的事。把她接回来。至于另一位，一刹那也不要为他费神；一刹那也不要，我恳求你，罗福德。不出一个星期，这整个事情就不过是一场沉闷荒诞的梦了。……你不*回答*我！」他冲动地喊道。
+「那么，」他说，那嗓音烦躁得近乎乖戾，「我的提议是：第一，你在这儿安安静静待着；第二，写信把你妻子接回来。你说你好些了。我记得你自己也说过，她察觉了些许起色。这不正跟我预见的一模一样？可她还是走了！不过那不关咱们的事。把她接回来。至于另一位，一刹那也不要为他费神；一刹那也不要，我恳求你，罗福德。不出一个星期，这整个事情就不过是一场沉闷荒诞的梦了……你不*回答*我！」他冲动地喊道。
 「可这样的一个梦，人能这么轻易忘掉吗？」
 「你不肯说实话，罗福德；你是说*她*不肯。」
 「至少，这事总得显得有几分是我自找的，或是我自己谋划的；再不，至少——这是她说的——是我自身的遗传，或是我不自知的应得。」
@@ -3565,9 +3597,10 @@ Sabathier none the less, and in spite of his unintelligible literariness, did be
 At a mean little barber’s with a pole above his lettered door he went in to be shaved. And a few steps further on he sat down at the crumb-littered counter of a little baker’s shop to have some tea. It pleased him almost to childishness to find how easily he could listen and even talk to the oiled and crimpy little barber, and to the pretty, consumptive-looking, print-dressed baker’s wife. Whatever his face might now be conniving at, the Arthur Lawford of last week could never have hobnobbed so affably with his social “inferiors.”
 
 ===Chinese===
+
 到第二天上午十点，罗福德已沐浴更衣完毕。十点半，他从希拉那本胖墩墩的小法语词典和那本《回忆录》跟前起身，去应古尔太太按响的地下室门铃。小个子妇人站在那里，双臂交叠抱着一只空空的大提包，友好的脸上挂着一副经久不散的愁容。她怯怯地道了声「早安」，便一头扎进厨房里去了。时辰慢慢地拖过去，寂静里只偶尔断着一两声铃响。三点光景，她从屋里出来，提包钩挎在臂弯里，登上地下室的台阶。他望着那小小的黑影直到望不见，又望见一个戴白帆布帽的男人登上台阶，把一份蓝印的传单塞进信箱。天开始下起小雨来。他回到早餐厅，窗户大敞着，透进叶间沙沙的凉意，他一行一行极其缓慢地挪过那晦涩的法文印刷字。
 
-尽管如此，尽管萨巴蒂埃的文墨晦涩难通，那个人却当真开始显出轮廓、立起分量。就是他本身——呼吸着、思索着的这个人——即便在那寥寥几页半明半昧的文字里，也开始为罗福德活了过来，只是远不似贝塔尼先生概括的那样可怖。可是，当西天随着西沉的日头渐渐明亮起来，那老一套的不宁，那老一套的无友而不祥的倦怠，又悄悄爬上了罗福德的孤独。他合上书，在门厅桌上放好一支烛台和两盒火柴，点亮一粒豆大的煤气灯火，又出门走进雨意清甜的街道。
+尽管如此，尽管萨巴蒂耶的文墨晦涩难通，那个人却当真开始显出轮廓、立起分量。就是他本身——呼吸着、思索着的这个人——即便在那寥寥几页半明半昧的文字里，也开始为罗福德活了过来，只是远不似贝塔尼先生概括的那样可怖。可是，当西天随着西沉的日头渐渐明亮起来，那老一套的不宁，那老一套的无友而不祥的倦怠，又悄悄爬上了罗福德的孤独。他合上书，在门厅桌上放好一支烛台和两盒火柴，点亮一粒豆大的煤气灯火，又出门走进雨意清甜的街道。
 
 在一家寒碜的小理发店——写着字号的门楣上头立着一根理发转柱——他进去刮了脸。再往前走几步，他在一家小面包房那面包屑狼藉的柜台边坐下，喝了些茶。他发现自己竟能那么容易地听、甚至开口同那位头发抹油、鬈发拳曲的小个子理发师交谈，同那位漂亮的、带着痨病相、穿印花布裙的老板娘交谈，快活得几乎像个孩子。且不论他这张脸如今在暗中图谋什么，上礼拜的那个亚瑟·罗福德，是决计不能同他社交上的「下等人」这么亲热地套交情的。
 
@@ -3615,7 +3648,8 @@ Colour suddenly faded out of the light streaming between the branches. And depre
 “Are they worth, do you think, quite a penny?” suddenly inquired a quiet voice in the silence. He looked up into the almost colourless face, into the grey eyes beneath their clear narrow brows.
 
 ===Chinese===
-他在教堂墓园大门外坐下，就坐在当初、在荨麻的酸涩气味里头一回翻开萨巴蒂埃《回忆录》的那道坡坎上。苍白的天穹下，世界静静躺着。不多时，那位矮胖的小个子教区长走上坡来，袖口底下还露着一截手腕。罗福德若有所思地望着他走过去。紧跟着又过来一个小男孩，手里一根鞭条，一只小小的鼻子，臂弯里晃着一只小瓦罐，两颊映着落日的红光。罗福德朝他勾了勾手指，把那袋果馅饼递了过去。他望着他半信半疑地捧着这份意外之财，一回又一回警惕地回头张望，走出了视线。他独自坐了许久，只有晚来的鸟儿，从教堂墓园的青碧与静默里啼唱出来。生活是一个多么萦绕不去、无从逃遁的谜。
+
+他在教堂墓园大门外坐下，就坐在当初、在荨麻的酸涩气味里头一回翻开萨巴蒂耶《回忆录》的那道坡坎上。苍白的天穹下，世界静静躺着。不多时，那位矮胖的小个子教区长走上坡来，袖口底下还露着一截手腕。罗福德若有所思地望着他走过去。紧跟着又过来一个小男孩，手里一根鞭条，一只小小的鼻子，臂弯里晃着一只小瓦罐，两颊映着落日的红光。罗福德朝他勾了勾手指，把那袋果馅饼递了过去。他望着他半信半疑地捧着这份意外之财，一回又一回警惕地回头张望，走出了视线。他独自坐了许久，只有晚来的鸟儿，从教堂墓园的青碧与静默里啼唱出来。生活是一个多么萦绕不去、无从逃遁的谜。
 
 蓦地，颜色从枝柯间流泻的光里褪尽了。而抑郁——它一向埋伏在他这份自由的新奇劲儿旁边——开始像雾一样，从他纷乱不宁的思绪上头升起来。这一切空得如此可恶——世界这只木筏，在暮影底下漂着。他从前听过的布道何其多，篇篇都拿「生之海洋」的比喻添着光泽。如今都应到他头上来了。他睡着了——不中用的水手——云雾深处的贼偷走了桨、帆和罗盘，撇下他漂流在浪涛的起伏之间。
 
@@ -3655,11 +3689,12 @@ She glanced at him quickly. “We had a talk.”
 “Does he? He’s tremendously interested; but then, he’s pretty easily interested when he’s interested at all. If he can possibly twist anything into the slightest show of a mystery, he will. But, of course, you won’t, you can’t, take all he says seriously. The tiniest pinch of salt, you know. He’s an absolute fanatic at talking in the air. Besides, it doesn’t really matter much.”
 
 ===Chinese===
+
 她飞快地瞥了他一眼。「我们谈过一次。」
 
 「那么你确实知道——？」他猛地刹住，朝她转过身去。「你这会儿看着我，当真意识到它？」
 
-「我意识到，」她正色说道，「你看上去比我前几日夜里初见你时，还要更苍白憔悴一点。我们兄妹俩，你知道，还满以为你昨天准会来呢。其实，我傍晚还进威德斯通镇去找过你——知道你有夜行的癖好。……」她又看了他一眼，带着一种羞怯的焦灼。
+「我意识到，」她正色说道，「你看上去比我前几日夜里初见你时，还要更苍白憔悴一点。我们兄妹俩，你知道，还满以为你昨天准会来呢。其实，我傍晚还进威德斯通镇去找过你——知道你有夜行的癖好……」她又看了他一眼，带着一种羞怯的焦灼。
 
 「为什么——为什么你哥哥那么——为什么他由着我那样可怕地烦他？」
 
@@ -3679,13 +3714,14 @@ He touched her arm, and they stopped again, face to face. “Tell me what differ
 “I think, to begin with,” she began, with exaggerated candour, “his is rather a detestable face.”
 
 ===Chinese===
+
 「空口空谈？」
 
 「我是说，一个理论一旦钻进他脑袋——越是牵强，只要够新奇，就越好——它便开花发散，长成一大桩叫人不敢相信的奇观。当然，天底下无论什么事，都能从他那些暗旧的对开本里翻出证据来。他为什么偏偏借给你*那本*书？」
 
 「那他没告诉过你这个？」
 
-「他说是萨巴蒂埃。」她似乎只在一瞬之间凝神深想了极短的一刹，随即转过脸来。「不过老实说，我看他把那相似之处夸大得没边儿。至于……」
+「他说是萨巴蒂耶。」她似乎只在一瞬之间凝神深想了极短的一刹，随即转过脸来。「不过老实说，我看他把那相似之处夸大得没边儿。至于……」
 
 他碰了碰她的手臂，两人又停了下来，面对着面。「告诉我，你看见的究竟是些什么差别，」他说。「老实说，我现在完全又是自己了；请把你想到的最糟的话，都只管告诉我。」
 
@@ -3737,13 +3773,14 @@ The grey eyes questioned him. “You see,” he explained in a whisper, as if af
 “No one else in the house? And you like this?”
 
 ===Chinese===
+
 巷路窄了下来。他们已登上那座窄窄的石桥的桥拱，桥下是平滑黑沉的威德河。几只晚出的椋鸟在高天远处振翅。黑暗迅速地漫上来。他们伫立了片刻，俯望黑色的流水，偶或有一点温润的银光，那是昏昏沉在多少里之下的一颗星。「恐怕，」格里泽尔静静地抬起脸来，说，「是你引得我说了一通最没心肝的废话。也不知我昨夜在黑暗里睁着眼躺了多少个钟头，想着你？老实说，我永远、*永远*忘不了那一趟同行。它缠着我，缠了又缠。」
 
 「想着我？你当真是这个意思？那么那就不全是想象了；不只是溺水的人死命捞着的一根稻草吧？」
 
 那双灰眼睛询问地望着他。「你瞧，」他压低了声音解释，像是怕叫人听了去，「它——它又回来了，而且——你们只管笑话我，我一点儿也不在乎！我睡着了，做了一个可怕透顶的梦，就是那种梦：仿佛暗示着有朝一日*那一边*才是我们真实的世界，暗示着有一天我们也许会在别处醒来，在那里做的梦，梦见的却是这一个世界；我醒了——回来了——楼下正有一阵好大的敲门声。我知道屋里再没有别人——」
 
-「屋里没有别人？这样的情形你还喜欢？」
+「屋里没有别人？而你又这副样子？」
 
 ===Original===
 “Yes,” said Lawford, stolidly, “they were all out as it happened. And, of course,” he went on quickly, “there was nothing for me to do but simply to go down and open the door. And yet, do you know, at first I simply couldn’t move. I lit a candle, and then﻿—then somehow I got to know that waiting for me was just﻿—but there,” he broke off half-ashamed, “I mustn’t bother you with all this morbid stuff. Will your brother be in now, do you think?”
@@ -3779,6 +3816,7 @@ They turned and retraced their way slowly up the hill.
 “And then, we﻿—you and I, you know﻿—simply drove him downstairs, and I could hear myself grunting as if it was really a physical effort; we drove him, step by step, downstairs. And﻿—” He laughed outright, and boyishly continued his adventure. “What do you think I did then, without the ghost of a smile, too, at the idiocy of the thing? I locked the poor beggar in the drawing-room. I saw him there, as plainly as I ever saw anything in my life, and the furniture glimmering, though it was pitch dark: I can’t describe it. It all seemed so desperately real, absolutely vital then. It all seems so meaningless and impossible now. And yet, although I am utterly played out and done for, and however absurd it may *sound*, I wouldn’t have lost it; I wouldn’t go back for any bribe there is. I feel just as if a great bundle had been rolled off my back. Of course, the queerest, the most detestable part of the whole business is that it﻿—the thing on the stairs﻿—was this”﻿—he lifted a grave and haggard face towards her again﻿—“or rather *that*,” he pointed with his stick towards the starry churchyard. “Sabathier,” he said.
 
 ===Chinese===
+
 「那个——那个存在，那道影子。当然，我不是说它是一道真的影子。它是从——从里头来的，不是吗？仿佛从某一个闻所未闻的藏身之处钻出来，早在人的童年之前，它就在那儿潜伏了一纪又一纪；至少，如今在我感觉是这样。可它虽然确是从里头来的，却同时又在你跟前，在你眼前，甚至拿你的恐惧喂养自己，只是守着，等着——这些话在你听来，该是何等的胡说八道啊！」
 
 「是的，是的；后来呢？」
@@ -3787,7 +3825,7 @@ They turned and retraced their way slowly up the hill.
 
 「后来呢？」
 
-「后来，我们——你和我，你知道——干脆就把他赶下了楼，我能听见自己哼哧哼哧地出着力气，仿佛那真是筋骨上的劳作；我们一步一步，把他赶下了楼。还有——」他朗声笑了，带着孩子气继续讲他的历险。「你猜后来我干了什么，而且干这桩蠢事时，脸上连一丝笑影都没有？我把那可怜虫锁进客厅里去了。我看见他在那儿，就像我此生看见过的任何东西一样真切，家具也微微泛着光，虽然四下里漆黑：我没法形容。当时这一切显得那么要命地真实，绝对性命交关。现在这一切又显得那么无聊，那么不可能。然而，尽管我已经彻底累垮、完了，也不管它听上去多么*荒唐*，我也不肯失去它；天底下有什么贿赂，我也不肯退回去。我只觉得，仿佛一大捆东西从我背上滚了下去。当然，整桩事情里最古怪、最可憎的部分是：它——楼梯上的那东西——就是这个」——他又朝她抬起一张凝重憔悴的脸——「或者不如说，是*那个*，」他用手杖朝星光下的教堂墓园一指。「萨巴蒂埃。」他说。
+「后来，我们——你和我，你知道——干脆就把他赶下了楼，我能听见自己哼哧哼哧地出着力气，仿佛那真是筋骨上的劳作；我们一步一步，把他赶下了楼。还有——」他朗声笑了，带着孩子气继续讲他的历险。「你猜后来我干了什么，而且干这桩蠢事时，脸上连一丝笑影都没有？我把那可怜虫锁进客厅里去了。我看见他在那儿，就像我此生看见过的任何东西一样真切，家具也微微泛着光，虽然四下里漆黑：我没法形容。当时这一切显得那么要命地真实，绝对性命交关。现在这一切又显得那么无聊，那么不可能。然而，尽管我已经彻底累垮、完了，也不管它听上去多么*荒唐*，我也不肯失去它；天底下有什么贿赂，我也不肯退回去。我只觉得，仿佛一大捆东西从我背上滚了下去。当然，整桩事情里最古怪、最可憎的部分是：它——楼梯上的那东西——就是这个」——他又朝她抬起一张凝重憔悴的脸——「或者不如说，是*那个*，」他用手杖朝星光下的教堂墓园一指。「萨巴蒂耶。」他说。
 
 ===Original===
 Again they had paused together before the white gate, and this time Lawford pushed it open, and followed his companion up the narrow path.
@@ -3803,9 +3841,10 @@ She pulled the bell almost as if in some inward triumph. “But don’t you thin
 But a little old woman had opened the door, and the sentence, for the moment, was left unfinished.
 
 ===Chinese===
+
 他们俩又一次在那扇白门前一同停住，这一回罗福德推开了门，跟着他的同伴走上窄窄的小径。
 
-她停了片刻，手搭在门铃上。「当真是我哥哥把那个可怕的念头放进你脑子里的么？——关于萨巴蒂埃的？」
+她停了片刻，手搭在门铃上。「当真是我哥哥把那个可怕的念头放进你脑子里的么？——关于萨巴蒂耶的？」
 
 「哦不，倒也不是他放进我脑子里的，」罗福德空落落地说。「他不过是在那儿发现了它；把它点亮了。」
 
@@ -3836,9 +3875,10 @@ There was no one in the room, and no light, when they entered. For a moment Gris
 “I just grubbed through a page or two; but most of my French was left at school. What I did do, though, was to show the book to an old friend of ours﻿—my wife’s and mine﻿—just to skim﻿—a Mr. Bethany. He’s an old clergyman﻿—our vicar, in fact.”
 
 ===Chinese===
+
 「是哪一句？」赫伯特带着毫不做作的好奇说。
-「喏，你说过，即便萨巴蒂埃失败了，即便我仍旧是我原先那个呆滞的自己，你以为那张脸——那张脸，你知道——也许会渐渐渗进来。不知怎么，有时我觉得它已经渗进来了。它实在相当纠缠着我。倘若那样——嗯，那便如何？」罗福德自己听这番缠夹不清的解释，就像看人完成一套困难的戏法：惊叹的与其说是做成它的难处，不如说是它居然做成了。
-「『渗进来』，」赫伯特重复道，像个面对新式机械玩具、多少有些腻味的孩子；「我真说过这话？呃，老实讲，不坏；照那个假说，正该料到这样的话。你要知道，我们之所以互不相同，可这么说，只在各自的差异上。脚一跨过门槛，便占了九分理！可我不记得说过这话。」他红着脸、天真地招认道：「我说的话实在太多了。我又总在改主意。这是我妹妹拿来编排我的老笑话。她说，记录天使在我的账上得写两面：星期一、三、五一面；星期二、四、六一面——信念截然相反，而且两边都错。到了星期日，我见了什么人便是什么人。至于萨巴蒂埃，顺便说一句，我实在特别想再把他推敲推敲。我把他细细想了一遍，恐怕在某些方面他不大经得起推敲。这倒提醒我——那可怜家伙的书，你读了么？」
+「喏，你说过，即便萨巴蒂耶失败了，即便我仍旧是我原先那个呆滞的自己，你以为那张脸——那张脸，你知道——也许会渐渐渗进来。不知怎么，有时我觉得它已经渗进来了。它实在相当纠缠着我。倘若那样——嗯，那便如何？」罗福德自己听这番缠夹不清的解释，就像看人完成一套困难的戏法：惊叹的与其说是做成它的难处，不如说是它居然做成了。
+「『渗进来』，」赫伯特重复道，像个面对新式机械玩具、多少有些腻味的孩子；「我真说过这话？呃，老实讲，不坏；照那个假说，正该料到这样的话。你要知道，我们之所以互不相同，可这么说，只在各自的差异上。脚一跨过门槛，便占了九分理！可我不记得说过这话。」他红着脸、天真地招认道：「我说的话实在太多了。我又总在改主意。这是我妹妹拿来编排我的老笑话。她说，记录天使在我的账上得写两面：星期一、三、五一面；星期二、四、六一面——信念截然相反，而且两边都错。到了星期日，我见了什么人便是什么人。至于萨巴蒂耶，顺便说一句，我实在特别想再把他推敲推敲。我把他细细想了一遍，恐怕在某些方面他不大经得起推敲。这倒提醒我——那可怜家伙的书，你读了么？」
 「我只囫囵啃过一两页；不过我的法语大半丢在学校里了。我倒是做了一件事：把那本书拿给我们的一位老朋友——我太太和我的老朋友——请他略翻一翻——一位贝塔尼先生。他是位老教士——其实就是我们的牧师。」
 
 ===Original===
@@ -3848,8 +3888,9 @@ Herbert had sat down, and with eyes slightly narrowed was listening with peculia
 Lawford nodded. “But then,” he added simply, “whenever he comes to see me now he leaves his spectacles at home.”
 
 ===Chinese===
+
 赫伯特已经坐下，微微眯起眼睛，怀着异样的专注听着。他略带雍容地一笑。「他的判词，想必是一桩十足的乐事。」
-「他说，」罗福德用他那低沉而单调的声音说，「他说那是蹩脚透顶的货色，说他让它想起了广藿香；还说萨巴蒂耶——我是说那幅版画——看起来像个狡狐似的老浪子。我想，这正是他的原话。昨夜就我们两个人在一起。」
+「他说，」罗福德用他那低沉而单调的声音说，「他说那是蹩脚透顶的货色，说它让他想起了广藿香；还说萨巴蒂耶——我是说那幅版画——看起来像个狡狐似的老浪子。我想，这正是他的原话。昨夜就我们两个人在一起。」
 「你不会是说，他竟连一丝一毫的相像都没有看出来吧？」
 罗福德点点头。「不过，」他坦然补了一句，「如今他每次来看我，总把眼镜落在家里。」
 
@@ -3881,9 +3922,10 @@ Although the remark carried nothing comparatively of a shock with it, yet it see
 “Whom﻿—you﻿—Sabathiered!” repeated Herbert carefully, with infinite relish, looking sidelong at his visitor. “And it is just precisely that.﻿ ﻿…”
 
 ===Chinese===
+
 「可事情是这样的，你知道，」赫伯特说着，激动地站起身，转念一想，下一刻又从容地坐回去。「你家里那些人，究竟有几个当真*看见*了它？有几个承认它像你说的那样糟、那样彻底？我一点也不想硬生生截断你昨夜说的话——我们那番谈话——可每个问题都有两百万个侧面，而不显眼的那些，往往倒有更健全的——嗯——根子。仅此而已。」
 「真的，你知道，我宁可不再把那桩可憎的事从头细数一遍。没有几个；不过有我太太，还有一个我认识的人，叫丹东的，他——他是有成见的。毕竟，我也得顾着自己。而自始至终，自始至终——这一点毫无疑问——他们心里全都知道那是我。他们知道我在底子里。这一点我随时随地都感觉得到；我们使唤的不光是眼睛耳朵，还得把我们自己算进去——虽说只有上帝知道这话究竟什么意思。可口令是在那儿的，不妨这么说；他们全都知道我知道口令，全都知道——除了——」他抬眼四顾，仿佛茫然不解——「除了恰恰一个人，一位可怜的老太太，我母亲的一位极老的朋友，被我——给萨巴蒂耶了一把！」
-「把人家——你——萨巴蒂耶了一把！」赫伯特一字一顿地复述道，带着无限的玩味，斜眼望着客人。「而妙处恰恰正在这里。……」
+「把人家——你——萨巴蒂耶了一把！」赫伯特一字一顿地复述道，带着无限的玩味，斜眼望着客人。「而妙处恰恰正在这里……」
 
 ===Original===
 But at that moment his sister appeared in the doorway to say that supper was ready. And it was not until Herbert was actually engaged in carving a cold chicken that he followed up his advantage. “Mr. Lawford, Grisel,” he said, “has just enriched our jaded language with a new verb﻿—to Sabathier. And if I may venture to define it in the presence of the distinguished neologist himself, it means, ‘To deal with histrionically’; or, rather, that’s what it will mean a couple of hundred years hence. For the moment it means, ‘To act under the influence of subliminalization’; ‘To perplex, or bemuse, or estrange with *otherness*.’ Do tell us, Lawford, more about the little old lady.” He passed with her plate a little meaningful glance at his sister, and repeated, “Do!”
@@ -3892,8 +3934,9 @@ But at that moment his sister appeared in the doorway to say that supper was rea
 He wheeled his black eyes as if for inspiration, and helped himself to salad. “It’s this,” he said. “Isn’t it possible, isn’t it even probable that being ill, and overstrung, moping a little over things more or less out of the common ruck, and sitting there in a kind of trance﻿—isn’t it possible that you may have very largely *imagined* the change? Hypnotised yourself into believing it much worse﻿—more profound, radical, acute﻿—and simply absolutely hypnotizing others into thinking so, too. Christendom is just beginning to rediscover that there is such a thing as faith, that it is just possible that, say, megrims or melancholia may be removed at least as easily as mountains. The converse, of course, is obvious on the face of it. A man fails because he thinks himself a failure. It’s the men that run away that lose the battle. Suppose then, Lawford”﻿—he leaned forward, keen and suave﻿—“suppose you have been and ‘Sabathiered’ yourself!”
 
 ===Chinese===
+
 可正在这时，他妹妹出现在门口，说晚饭已经备好。直到赫伯特当真动刀切起一只冷鸡来，他才乘胜追击。「罗福德先生，格里泽尔，」他说，「方才为我们这门用旧了的语言增添了一个新动词——『萨巴蒂耶』。倘若容我当着这位卓越的造词家本人，斗胆给它下一个定义，它的意思是：『以戏子腔调对付』；或者不如说，那是它二三百年以后才会有的意思。眼下它的意思是：『在潜意识化的影响之下行事』；『以*异己感*使人惶惑、迷乱或疏离』。快给我们讲讲吧，罗福德，多讲讲那位小个子老太太。」他一面把她那份盘子递过去，一面向妹妹递了个小小的、意味深长的眼色，又重复一遍：「快讲！」
-「可我已经烦扰你妹妹够多的了。你们要后悔……」罗福德刚起了个头，又把那双疲惫已极的眼睛，转向另外那两双正坦然候着它们的眼睛——那份完好的友善，竟像是他满腹烦忧的一场歇肩。「你要知道，」他接着说，「我一再思来想去的，就是要得一个全然不偏不倚、全无成见的看法。她认识我有好些年了，虽然自我母亲去世之后，我们实际上统共没见过一两面。她正好同我一起坐在那样一张小座椅的另一头，就像——」他转过身去——朝着赫伯特——「就像我们这张，在威德斯通的那张一样。那是在比尤利公地上：如今我还能看见那一切；正当日落。我就那么转过身去，用一种呜呜咽咽、拿腔拿调的样子问她可还记得我；等过了好半天，她终于承认，无论从哪一点看都不记得了——我便声言，认*她*是认错了人。」「我想，」他补充道，从他的两位古怪朋友的这一位望到那一位，「我想那是我记忆里最刻薄的一桩把戏。」
+「可我已经烦扰你妹妹够多的了。你们要后悔……」罗福德刚起了个头，又把那双疲惫已极的眼睛，转向另外那两双正坦然候着它们的眼睛——那份完好的友善，竟像是他满腹烦忧的一场歇肩。「你要知道，」他接着说，「我一再思来想去的，就是要得一个全然不偏不倚、全无成见的看法。她认识我有好些年了，虽然自我母亲去世之后，我们实际上统共没见过一两面。她正好同我一起坐在那样一张小座椅的另一头，就像——」他转过身去——朝着赫伯特——「就像我们这张，在威德斯通的那张一样。那是在比尤利公地上：如今我还能看见那一切；正当日落。我就那么转过身去，用一种呜呜咽咽、拿腔拿调的样子问她可还记得我；等过了好半天，她终于承认，无论从哪一点看都不记得了——我便声言，认*她*是认错了人。我想，」他补充道，从他的两位古怪朋友的这一位望到那一位，「我想那是我记忆里最刻薄的一桩把戏。」
 「哼，」赫伯特一本正经地说：「但愿我也有一副这么敏感的良心。可你的老朋友既没认出你来，又有谁吃了亏呢？至于她没认出来，只想想几年的光阴在一个男人身上造成的改变，再加上*随便哪*一场厉害的打击。人生这东西磨损得可怕极了。话说回来，谁不变化呢，连品性都变——可又有谁自称看得见这变化？注意，我说的不是本质！可是我们遇见的那些人间幽魂，又有几个是照着本质认识的？谁也不想那样。那简直会是一场灭顶的灾变。正是这一点使我回过头来觉得，罗福德——恕我斗胆进言——你对自己这桩案子，也许郁结得太深、思虑得太切了。告诉谁你身上不爽快，他会同情你，同情得叫你当真作呕。告诉随便哪个教士说你的灵魂处在危险里；他会等证据么？只剩下没完没了的垂怜经与补赎。告诉随便哪个女人你爱她；她会否认么、能否认么、该否认么？如此而已。你瞧，天机已经漏出去了。我妹妹和我谈这桩事，一直谈到后半夜。我说我要孤注一掷。我说我甘冒风险，落一个开天辟地以来最愚顽、最自相矛盾的恶徒的名声。我不否认，前儿夜里我话里暗示的意思，此刻听来必定有一部分，正和我现在要说的话相反。」
 他骨碌碌转起那双黑眼睛，仿佛在讨一口灵感，一边给自己添了些色拉。「是这样，」他说。「岂止可能，岂不是简直近于必然：你正病着，神经过度紧绷，为些多多少少超出寻常俗流的事闷闷不乐，又坐在那儿半入迷离——你岂不是很可能把这变故大大地*想象*过了头？把自己催眠得信它坏得多——更深、更绝、更烈——又干脆把旁人也彻头彻尾催眠得这么想。基督世界才刚刚重新发现，世上原来有信仰这样东西，才刚刚想到：譬如说，愁郁啦、郁症啦，没准儿至少同大山一样容易挪去。反过来，道理自然明摆着。人失败，是因为他自认是个失败者。打败仗的，正是那些逃跑的人。那么姑且设想，罗福德」——他俯身向前，又锐利、又温文——「姑且设想，你早就把自己给『萨巴蒂耶』了一把！」
 
@@ -3903,8 +3946,9 @@ Herbert lifted his glass as if to his visitor’s acumen and set it down again w
 “I think, dear, you are talking absolute nonsense; what do they call it﻿—‘darkening counsel’? It’s ‘the hair of the dog,’ Mr. Lawford.”
 
 ===Chinese===
+
 这些天来，罗福德已经惯于发觉自己像个孩子似的向外凝望着现实，仿佛隔着梦的窗户。这番冗长、针脚稀疏的铺垫论证，从某种意义上说，他是跟了下来；他至少部分地意识到，自己坐在两副清明而友善的头脑中间，而这两副头脑正以最友善、最不加掩饰的默契串通一气。可他已无力把注意力紧紧钉在赫伯特这篇辩词的任何一个碎片上，也振作不起精神，去做一个比无动于衷、兴致寥寥的看客更多的什么——在那出小情节剧里，而命运显然在最后一刻起意任性，把它拧成了一出闹剧。他含笑转向那张紧盯着他、正为那个辛辛苦苦兜了半天才兜出来的问题而亢奋的脸：「可是说真的，我不大明白……」
-赫伯特举起酒杯，仿佛是敬客人的敏锐，随即一口未沾又放下了。「呃，亲爱的伙计，」他得意洋洋地说，「梦也得有个挂钉。你这场梦挂的，便是那位忘不掉的老自尽者。老实说吧，萨巴蒂埃身上究竟有多少是你自己的？尽管昨夜里那个异想天开的家伙——赫伯特——说了那一大堆话，死人可是*不*讲故事的。天下找幽灵最找不着的地方，恰恰是他那副负心的骨头正在酥朽着的所在。天哪，想想看，倘若每一块墓碑底下都藏着它的幽灵，我们手边将会有多少铁证如山的材料！不；那家伙不过是用他那篇阴森森的墓志铭把你截住了：那篇墓志铭，请你注意，从文学的眼光看是分明有肥力的。它以它自己那副粗粝的样子攫住人的兴致，正如一页又一页远为繁复的东西，以另一种方式占领人的想象，在里面发芽、抽条。我们个个都是心灵上的寄生物。哎呀，有了那篇墓志铭，有了那样的周遭，我敢打赌，随便哪一颗敏感的意识都能把他的相貌猜出来；而猜着猜着，不妨这么说，便把它虚构出来了。你觉得呢，格里泽尔？」
+赫伯特举起酒杯，仿佛是敬客人的敏锐，随即一口未沾又放下了。「呃，亲爱的伙计，」他得意洋洋地说，「梦也得有个挂钉。你这场梦挂的，便是那位忘不掉的老自尽者。老实说吧，萨巴蒂耶身上究竟有多少是你自己的？尽管昨夜里那个异想天开的家伙——赫伯特——说了那一大堆话，死人可是*不*讲故事的。天下找幽灵最找不着的地方，恰恰是他那副负心的骨头正在酥朽着的所在。天哪，想想看，倘若每一块墓碑底下都藏着它的幽灵，我们手边将会有多少铁证如山的材料！不；那家伙不过是用他那篇阴森森的墓志铭把你截住了：那篇墓志铭，请你注意，从文学的眼光看是分明有肥力的。它以它自己那副粗粝的样子攫住人的兴致，正如一页又一页远为繁复的东西，以另一种方式占领人的想象，在里面发芽、抽条。我们个个都是心灵上的寄生物。哎呀，有了那篇墓志铭，有了那样的周遭，我敢打赌，随便哪一颗敏感的意识都能把他的相貌猜出来；而猜着猜着，不妨这么说，便把它虚构出来了。你觉得呢，格里泽尔？」
 「我觉得，亲爱的，你说的完全是十足的胡话；这叫什么来着——『蒙昧了谋略』？这叫『狗毛治狗咬』，罗福德先生。」
 
 ===Original===
@@ -3960,8 +4004,9 @@ He hardly knew how long he stood there, leaning on his hands, surveying almost l
 He knelt down by force of habit to say his prayers; but no words came. Well, between earthly friends a betrayal such as this would have caused a livelong estrangement and hostility. The God the old Lawford used to pray to would forgive him, he thought wearily, if just for the present he was a little too sore at heart to play the hypocrite. But if, while kneeling, he said nothing, he saw a good many things in such tranquillity and clearness as the mere eyes of the body can share but rarely with their sisters of the imagination. And now it was Alice who looked mournfully out of the dark at him; and now the little old charwoman, Mrs. Gull, with her bag hooked over her arm, climbed painfully up the area steps; and now it was the lean vexed face of a friend, nursing some restless and anxious grievance against him﻿—Mr. Bethany; and then and ever again it was the face of one who seemed pure dream and fantasy and yet﻿ ﻿… He listened intently and fancied even now he could hear the voices of brother and sister talking quietly and circumspectly together in the room beneath.
 
 ===Chinese===
+
 他道了晚安；闩上他那间狭长低矮的屋子的门。屋子的顶棚椽木密排，紧贴着陡峭的屋坡；褐色的墙上挂着一幅幅沉静、幽暗、凝思而美丽的面容，庄重地隔着屋子望他。他手擎蜡烛，在床沿坐了下来。一切玄思都散尽了。他脑子里那座喧闹的钟，又走完了发条。他朝梳妆台上那面老式椭圆镜转过身去，没有一丝兴趣、悬念或焦灼的悸动。一个人长成什么模样，又有什么要紧？——一个如今已熟悉、却衰弱而带歉意似的声音仿佛在说。他知道一场变故已然降临。连希拉都觉察到了。自那以后，还有什么他没有经受过的？如今在这里的这个，似乎无足轻重——至少就这个世界而论。
-终于，他费了一把劲站起身，走过高低不平的地板，无动于衷地照见了自己那张可怜的脸回到他身上的模样：比起近几年来那个光鲜、自得、和气而倦怠的亚瑟·罗福德，它确实变得几乎令人难以置信；却仍旧萦绕着那位黑暗冒险家那种板定的、冰冷的锋芒，那挑衅与冒犯的淡淡残迹——只是这一切，已被磨得何其无可计量地黯淡、钝损、褪色了。它还会——（这念头掠过他的心头，随即消逝）——它还会那样确凿无疑地在那里么，倘若他是飞奔而来、心怀着恐惧、一心指望着要看见那另一个？可是——他又何尝不失望！
+终于，他费了一把劲站起身，走过高低不平的地板，无动于衷地照见了自己那张可怜的脸回到他身上的模样：比起近几年来那个光鲜、自得、和气而倦怠的亚瑟·罗福德，它确实变得几乎令人难以置信；却仍旧萦绕着那位黑暗冒险家那种板定的、冰冷的锋芒，那挑衅与冒犯的淡淡残迹——只是这一切，已被磨得何其无可计量地黯淡、钝损、褪色了。他早就料到会如此。它还会——（这念头掠过他的心头，随即消逝）——它还会那样确凿无疑地在那里么，倘若他是飞奔而来、心怀着恐惧、一心指望着要看见那另一个？可是——他又何尝不失望！
 他几乎不知道自己在那里站了多久，双手拄着，在烛光里近乎恹恹地端详那张起了皱纹、蓬乱灰败、绝望的脸，端详那双眼窝深陷、闷燃的眼睛——它们的瞳仁即便此刻也张得那样大，随意一瞥，绝寻不出一丝虹膜的痕迹。「你从前想必是个相当坏的东西，你知道，要么就是干过相当坏的事，」它们仿佛竭力想对他说，「才把我们拖累到了这步田地。」
 他出于习惯跪下做祷告；可是没有言语出来。唉，在人世的朋友之间，这样的一场背弃，足以酿成终生的疏远与敌意。老罗福德素来祈祷的那位上帝，他想得倦倦的，想必会宽恕他——倘若他眼下心里创痛太深，一时扮不来伪善的人。可他跪着虽然一言不发，却看见了许多事情，那份宁静与澄明，是肉身的眼睛难得与它们想象的姊妹们共享的。这一刻，是爱丽丝哀哀地从黑暗里望着他；这一刻，是那个打杂的小个子老妇人古尔太太，胳膊上挎着提包，正吃力地爬上地下室的台阶；这一刻，是一位朋友那张清瘦烦恼的脸，怀里还抱着一桩对他不安而焦灼的怨怼——贝塔尼先生；而随后，且一次又一次地，是那一张仿佛纯属梦与幻想、然而又……的脸。他凝神听着，恍惚觉得此刻仍能听见楼下房间里，兄妹俩安静而审慎地交谈的声音。
 
@@ -3979,6 +4024,7 @@ The water was violently cold. It seemed to Lawford, as it swept up over his body
 He dressed himself with window thrown open to the blackbirds and thrushes, and the occasional shrill solitary whistling of a robin. But, like the sour-sweet fragrance of the brier, its wandering desolate burst of music had power to wake memory, and carried him instantly back to that first aimless descent into the evening gloom of Widderstone from which it was in vain to hope ever to climb again. Surely never a more ghoulish face looked out on its man before than that which confronted him as with borrowed razor he stood shaving those sunken chaps, that angular chin.
 
 ===Chinese===
+
 幽长静谧的卧室里，一阵轻轻的叩门声唤醒了他；赫伯特探进头来。「那边的门后头有浴缸，」他低声说，「不过你要是愿意，我就去威德河里泡一泡。今儿天气醇美。要我等吗？好，」那颗头缩了回去。「别多穿，」门板后传来声音，「咱们二十分钟就回来。」
 
 这清晨的翠绿与明净，想必是蜘蛛们和露水连夜备下的。四下里都张着莹莹的网，每一处都有水珠升起细小的光华，那样清澈、纯净、变幻不定，仿佛它们正以自身的火与色，在空中摇出一缕细碎的水晶乐音。赫伯特在前引路，沿一条黏土小径缓缓而下，头顶的榛树把缀着果子的枝条轻轻摇在一处；走到尽头，眼前豁然是一片浑圆的洼地，百里香丛丛隆起，徐徐斜向威德河青绿的堤岸。河水在一阵雾蒙蒙的日光雨下，如最明净的玻璃般倾泻。
@@ -3987,7 +4033,7 @@ He dressed himself with window thrown open to the blackbirds and thrushes, and t
 
 河水冷得凛冽刺骨。当它漫上他的身体，当他把被黑夜扭曲的双眼扎入它炫亮的水面之下，罗福德觉得，这水里仿佛蓄着某种奇异而强烈的魔法，要在这彻骨的澄澈里，连他身后那些晦暗失色的日子的记忆也一并洗去。要是人能把那一捆名叫生活的、渍痕斑斑、前言不搭后语的记忆胡乱一扎，抛进一只比蓝胡子的更其偏远的橱子里，锁上门，再把那把很快就会生锈的钥匙丢进这片活水里去，该有多好！
 
-他敞着窗穿衣服，窗外是乌鸫和歌鸫的啼鸣，间或有一只知更鸟孤零零的一声尖哨。然而，正像野蔷薇酸中带甜的芬芳一样，这阵漂泊、凄清、迸发的乐声也有唤醒记忆的力量，霎时便把他带回到头一回茫然走下威德斯通暮色里去的那一刻——从那里，再想爬上来已是徒然。当他借了剃刀，站定去修那两片深陷的嘴唇、那棱角嶙峋的下巴时，他确信，从来还没有哪一张更其食尸鬼似的脸，这样望出来照见过它的人。
+他敞着窗穿衣服，窗外是乌鸫和歌鸫的啼鸣，间或有一只知更鸟孤零零的一声尖哨。然而，正像野蔷薇酸中带甜的芬芳一样，这阵漂泊、凄清、迸发的乐声也有唤醒记忆的力量，霎时便把他带回到头一回茫然走下威德斯通暮色里去的那一刻——从那里，再想爬上来已是徒然。当他借了剃刀，站定去刮那双深陷的脸颊、那棱角嶙峋的下巴时，他确信，从来还没有哪一张更其食尸鬼似的脸，这样望出来照见过它的人。
 
 ===Original===
 And even now, beneath the lantern of broad daylight, just as within that other face had lurked the undeniable ghost and presence of himself, so beneath the sunken features seemed to float, tenuous as smoke, scarcely less elusive than a dream, between eye and object, the sinister darkness of the face that in those two bouts with fear he had by some strange miracle managed to repel.
@@ -4185,11 +4231,12 @@ Lawford looked across in his mind at his square ungainly house, full-fronting th
 “Well, why not? Why not? Just to reassure yourself that all’s well. And come back here to sleep. If you’d really promise that I’d drive you in. I’d love it. There’s the jolliest little governess-cart we sometimes hire for our picnics. May I? You’ve no idea how much easier in our minds my brother and I would be if you would. And then tomorrow, or at any rate the next day, you shall be surrendered, whole and in your right mind. There, that’s a bargain too. Now we must hurry.”
 
 ===Chinese===
+
 「好的，好的，」格里泽尔热切地说，「我们兄妹俩当然都会*欢喜*的。这不是怪事么？——我就是*知道*你有个女儿。纯属直觉！」
 
 「我说的是『将来有一天』，」罗福德说，「可我心里明白，那个有一天永远不会来。」
 
-「等着；只管等着，」那安静而笃定的嗓音答道，「那也会来的。一次办一件事，罗福德先生。你已经把旧日的自己赢回来了；再过不久，你也会把旧日对生活的热爱赢回来；别怕。哦，病后那可怕的兰兹角（Land's End）——陆地尽头——我岂会不知道；还有那种渴望，那种啃啮人心的、对极北图勒（Ultima Thule）的渴望。所以咱们讲定了：你得快些把你的女儿带来。」她又张罗起茶具来。「还有，当然啦，」她补充道，像是事后才想起，跪在那里，在淡绿的日光里望着他，「今晚回去这个念头，你干脆想都别想。……孤独，我实在觉得，眼下的孤独会是十足的发疯。你今天就写信，人嘛，或许明天再走！」
+「等着；只管等着，」那安静而笃定的嗓音答道，「那也会来的。一次办一件事，罗福德先生。你已经把旧日的自己赢回来了；再过不久，你也会把旧日对生活的热爱赢回来；别怕。哦，病后那可怕的兰兹角（Land's End）——陆地尽头——我岂会不知道；还有那种渴望，那种啃啮人心的、对极北图勒（Ultima Thule）的渴望。所以咱们讲定了：你得快些把你的女儿带来。」她又张罗起茶具来。「还有，当然啦，」她补充道，像是事后才想起，跪在那里，在淡绿的日光里望着他，「今晚回去这个念头，你干脆想都别想……孤独，我实在觉得，眼下的孤独会是十足的发疯。你今天就写信，人嘛，或许明天再走！」
 
 罗福德在心里望过去，望他那方正而笨拙的房子，正正地迎着午后的太阳。他竭力按下一个寒噤。「我想，你可知道，」他说，「我今天就该走。」
 
@@ -4203,9 +4250,10 @@ He opened the door and went in. For a moment he stood in the vacant hall; then h
 “Work in’﻿—what on earth else could this chill sense of strangeness mean? Would he ever free his memory from that one haphazard, haunting hint? And as he stood in the doorway of the big, calm room, which seemed even now to be stirring with the restless shadow of these last few faraway days; now pacing sullenly to and fro; now sitting hunched-up to think; and now lying impotent in a vain, hopeless endeavour only for the breath of a moment to forget﻿—he awoke out of reverie to find himself smiling at the thought that a changed face was practically at the mercy of an incredulous world, whereas a changed heart was no one’s deadly dull affair but its owner’s. The merest breath of pity even stole over him for the Sabathier who after all had dared and had needed, perhaps, nothing like so arrogant and merciless a coup de grâce to realise that he had so ignominiously failed.
 
 ===Chinese===
+
 赫伯特亲自下楼去吩咐备那辆单马小篷车，还拿一条车毯把他们两人安顿妥当。暮色里，格里泽尔把罗福德放在他那条街的拐角，赶着车往前去一家旧书铺——替她哥哥办一桩受托的事——说好一个钟头后回来接他。尘土和几茎干草静静躺在门廊的石阶上，仿佛摆成某种玄奥的图样，正是落日最后那一阵淡淡回旋的风撇下它们时的模样。拉上了窗帘的窗户，像一只只闭着的、视而不见、漠然无动的眼睑，似乎在向这浪游归来的人致意。
 他开了门，走进去。他在空荡荡的门厅里站了片刻；先朝放下了百叶的餐室里张望了一眼——那屋子像一只空酒瓶，淡淡地、暗暗地透着一丝甜味。他又轻轻走上几步，只把客厅的门推开一线，望了望里面微光闪烁的暝色。可是，他先前竖在墙角、作为对那败退的幽影（Shade）最后一次怨毒挑衅的凝结烛桩，不见了。他缓慢而从容地登上楼梯，心里怀着一种奇特的物主之感——这屋子虽只离开了短短一时，竟已换上如此古怪的陌生面目。他几乎像一个孤身的继承人，在这颇为凄清的暮色里前来察看，悲苦的命运不期而至地馈赠给他的是怎样一份产业。
-「做工呢？」——这彻骨的陌生之感，除了这还能意味着什么呢？他的记忆，可会有从那偶然遗下、萦回不去的一声暗示里解脱出来的日子？当他站在那间宽大安静的房间的门口——这房间似乎直到此刻还在为方才那遥远几日里焦躁不安的影子所搅动：时而阴郁地来回踱步，时而蜷起身子坐着沉思，时而又颓然躺倒，作一场徒然而无望的努力，只想得着呼吸般短促的一瞬，把一切忘却——他从遐想中醒来，发觉自己正微笑着想起这样一层道理：一张变了的脸，实际上只得听凭一个不肯轻信的世界摆布；而一颗变了的心，除了它的主人，再没有谁会当成一桩要命的乏味事。甚至有一丝最淡薄的怜悯，也悄悄漫上心头，怜悯那个萨巴蒂耶——他毕竟曾经孤注一掷地敢作敢为，而要明白自己败得那样不体面，或许本不需要如此傲慢、如此无情的一记致命打击。
+「渗进来」——这彻骨的陌生之感，除了这还能意味着什么呢？他的记忆，可会有从那偶然遗下、萦回不去的一声暗示里解脱出来的日子？当他站在那间宽大安静的房间的门口——这房间似乎直到此刻还在为方才那遥远几日里焦躁不安的影子所搅动：时而阴郁地来回踱步，时而蜷起身子坐着沉思，时而又颓然躺倒，作一场徒然而无望的努力，只想得着呼吸般短促的一瞬，把一切忘却——他从遐想中醒来，发觉自己正微笑着想起这样一层道理：一张变了的脸，实际上只得听凭一个不肯轻信的世界摆布；而一颗变了的心，除了它的主人，再没有谁会当成一桩要命的乏味事。甚至有一丝最淡薄的怜悯，也悄悄漫上心头，怜悯那个萨巴蒂耶——他毕竟曾经孤注一掷地敢作敢为，而要明白自己败得那样不体面，或许本不需要如此傲慢、如此无情的一记致命打击。
 
 ===Original===
 “But there, that’s done!” he exclaimed out loud, not without a tinge of regret that theories, however brilliant and bizarre, could never now be anything else﻿—that now indeed that the symptoms had gone, the “malady,” for all who had not been actually admitted into the shocked circle, was become nothing more than an inanely “tall” story; stuffing not even savoury enough for a goose. How wide exactly, he wondered, would Sheila’s discreet, shocked circle prove? He stood once more before the looking-glass, hearing again Grisel’s words in the still green shadow of the beech-tree, “Except of course, horribly, horribly ill.” “What a fool, what a coward she thinks I am!”
@@ -4213,9 +4261,10 @@ There was still nearly an hour to be spent in this great barn of faded interests
 He turned the woolly leaves over very slowly. He frowned impatiently, and from the end backwards turned them over again. Then he laid the book softly down on the table and sat back. He stared with narrowed lids into the flame of his quiet friendly candle. Every trace, every shred of portrait and memoir were gone. Once more, deliberately, punctiliously, he examined page by page the blurred and unfamiliar French﻿—the sooty heads, the long, lean noses, the baggy eyes passing like figures in a peepshow one by one under his hand﻿—to the last fragmentary and dexterously mended leaf. Yes, Sabathier was gone. Quite the old slow Lawford smile crept over his face at the discovery. It was a smile a little sheepish too, as he thought of Sheila’s quiet vigilance.
 
 ===Chinese===
+
 「好了，这事完结了！」他出声说道，却不无一丝惋惜——无论怎样高妙、怎样奇僻的理论，如今也只能永远是理论了——如今症状既去，这场「病」，对一切不曾真正被接纳进那个震惊小圈子的人而言，已不过是一桩傻里傻气的「牛皮故事」；拿去做填鹅的馅，都嫌不够滋味。他暗自纳罕，希拉那个谨慎的、惊愕的小圈子，究竟会有多大？他又一次站到穿衣镜前，耳畔重新响起山毛榉树静谧绿荫下格里泽尔的话：「只是——当然，病得，病得太厉害了。」「她把我看成多大的一个傻瓜、多大的一个懦夫啊！」
 还得在这座盛满褪色兴味的大谷仓似的屋子里，消磨将近一个钟头。他点起一支蜡烛，下到厨房。他推开门时，一只老鼠窜回洞去。想起那天早晨狼吞虎咽的一餐，他一阵恶心。这里的空气带酸味，静极了；他直挺挺站着；空气里淡淡一股泥土气。早餐室里，书柜的门还半敞着。夜色披覆了花园；他百无聊赖，又在桌边坐下，翻开来与可怜的老友萨巴蒂耶作最后一次不算不友善的对酌。那本书他要带回去。当然，将由赫伯特替他翻译。倘若那位沉得住气的老法国人当初强袭的是赫伯特——那才真称得上一场漂亮的奇袭！那些癫狂的书。那人荒唐的言谈。赫伯特说得一点不错——就是来上五十位老雨格诺教徒，他也能面不改色地款待。「我可真是个乏味透顶的大呆子。」
-他极缓慢地翻动那些毛糙起绒的书页。他不耐烦地皱起眉，又从末尾倒着翻了一遍。随后他把书轻轻放回桌上，坐直了身子。他眯起眼睑，凝望那支安静友好的蜡烛的火苗。肖像与回忆录的每一丝痕迹、每一片残页，都不见了。他又一次从容地、一丝不苟地逐页检视那部模糊而陌生的法文书——煤烟似的头颅、瘦长的鼻子、松弛的眼袋，像西洋景里的人影，一个一个从他手底下走过——直到最后那残破而修补得巧妙的一页。是的，萨巴蒂埃走了。发现这一点，十足旧日那种慢悠悠的罗福德式微笑，慢慢爬上他的脸。那微笑里也带着几分赧然，因为他想到了希拉那不动声色的戒备。
+他极缓慢地翻动那些毛糙起绒的书页。他不耐烦地皱起眉，又从末尾倒着翻了一遍。随后他把书轻轻放回桌上，坐直了身子。他眯起眼睑，凝望那支安静友好的蜡烛的火苗。肖像与回忆录的每一丝痕迹、每一片残页，都不见了。他又一次从容地、一丝不苟地逐页检视那部模糊而陌生的法文书——煤烟似的头颅、瘦长的鼻子、松弛的眼袋，像西洋景里的人影，一个一个从他手底下走过——直到最后那残破而修补得巧妙的一页。是的，萨巴蒂耶走了。发现这一点，十足旧日那种慢悠悠的罗福德式微笑，慢慢爬上他的脸。那微笑里也带着几分赧然，因为他想到了希拉那不动声色的戒备。
 
 ===Original===
 And the next instant he had looked up sharply, with a sudden peculiar shrug, and a kind of cry, like the first thin cry of an awakened child, in his mind. Without a moment’s hesitation he climbed swiftly upstairs again to the big sepulchral bedroom. He pressed with his fingernail the tiny spring in the looking-glass. The empty drawer flew open. There were fingermarks still in the dust.
@@ -4403,11 +4452,12 @@ Herbert turned for a moment to the open window.
 “I see,” was the cryptic answer. “And yet, Herbert,” Lawford solemnly began again, “it has changed me; even in my way of thinking. When I shut my eyes now﻿—I only discovered it by chance﻿—I see immediately faces quite strange to me; or places, sometimes thronged with people; and once an old well with someone sitting in the shadow. I can’t tell you how clearly, and yet it is all altogether different from a dream. Even when I sit with my eyes open, I am conscious, as it were, of a kind of faint, colourless mirage. In the old days﻿—I mean before Widderstone, what I saw was only what I’d seen already. Nothing came uncalled for, unexplained. This makes the old life seem so blank; I did not know what extraordinarily *real* things I was doing without. And whether for that reason or another, I can’t quite make out what in fact I did want then, and was always fretting and striving for. I can see no wisdom or purpose in anything now but to get to one’s journey’s end as quickly and bravely as one can. And even then, even if we do call life a journey, and death the inn we shall reach at last in the evening when it’s over; that, too, I feel will be only as brief a stopping-place as any other inn would be. Our experience here is so scanty and shallow﻿—nothing more than the moment of the continual present. Surely that must go on, even if one does call it eternity. And so we shall all have to begin again. Probably Sabathier himself.﻿ ﻿… But there, what on earth *are* we, Herbert, when all is said? Who is it has﻿—has done all this for us﻿—what kind of self? And to what possible end? Is it that the clockwork has been wound up and must still jolt on a while with jarring wheels? Will it never run down, do you think?”
 
 ===Chinese===
+
 赫伯特带着品评的眼光打量他。「你如今的兴味究竟在哪儿，罗福德？你总不会是说，我那套老『理论』如今还留着什么刺吧？」
 「没有刺；哦没有。我只是好奇。不过你自己如今还是当真的，不是么？」
 赫伯特朝敞开的窗子转过脸去，待了片刻。
 「我当时不过是想找出个东西，来套合你所经历的那些事实。可如今事实既已去了——它们是去了，不是么？——那我的理论自然也就退场了！」
-「我明白，」这一声回答隐晦。「然而，赫伯特，」罗福德又郑重地开了口，「它把我改变了；连我思考的路数也变了。如今我一闭上眼——这我是碰巧才发现的——立刻就会看见一些与我全然陌生的脸；或者是地方，有时挤满了人；还有一回，是一口老井，井影里坐着一个人。我说不出那有多清晰，而这一切又全然与梦不同。就连我睁着眼坐着的时候，我也仿佛意识到一种淡淡的、无色的蜃景。从前——我是说去威德斯通以前——我所看见的，不过是我早已见过的东西。没有什么东西不请自来、无从解释。这使旧日的生活显得那样空白；我不知道自己竟错过了多少格外*真实*的东西。也不知是为了这个缘故，还是别的什么，我说不清自己当时究竟想要什么，又总在为什么焦灼、为什么奔忙。如今我在任何事情里都看不出智慧或目的，只除了尽快地、勇敢地走完自己的旅程。而即便如此，即便我们当真把生命叫作一场旅程，把死亡叫作日暮时终究要抵达的客栈——那客栈，我也觉得，不过同任何别的客栈一样，是同样短促的一处歇脚。我们在此地的经历是这样贫乏而浅薄——不过是连绵当下的这一瞬罢了。这必定还要继续下去，哪怕人管它叫永恒。于是我们都还得从头再来。多半连萨巴蒂耶自己也得如此。……可是，说到底，我们究竟*是*什么，赫伯特？究竟是谁——是谁替我们做成了这一切——那是怎样一种自我？又为着什么可能的结局？莫非是那具机械已经上足了发条，只好还要带着轧轧作响的轮子再颠簸一阵？你说，它永远也停不下来么？」
+「我明白，」这一声回答隐晦。「然而，赫伯特，」罗福德又郑重地开了口，「它把我改变了；连我思考的路数也变了。如今我一闭上眼——这我是碰巧才发现的——立刻就会看见一些与我全然陌生的脸；或者是地方，有时挤满了人；还有一回，是一口老井，井影里坐着一个人。我说不出那有多清晰，而这一切又全然与梦不同。就连我睁着眼坐着的时候，我也仿佛意识到一种淡淡的、无色的蜃景。从前——我是说去威德斯通以前——我所看见的，不过是我早已见过的东西。没有什么东西不请自来、无从解释。这使旧日的生活显得那样空白；我不知道自己竟错过了多少格外*真实*的东西。也不知是为了这个缘故，还是别的什么，我说不清自己当时究竟想要什么，又总在为什么焦灼、为什么奔忙。如今我在任何事情里都看不出智慧或目的，只除了尽快地、勇敢地走完自己的旅程。而即便如此，即便我们当真把生命叫作一场旅程，把死亡叫作日暮时终究要抵达的客栈——那客栈，我也觉得，不过同任何别的客栈一样，是同样短促的一处歇脚。我们在此地的经历是这样贫乏而浅薄——不过是连绵当下的这一瞬罢了。这必定还要继续下去，哪怕人管它叫永恒。于是我们都还得从头再来。多半连萨巴蒂耶自己也得如此……可是，说到底，我们究竟*是*什么，赫伯特？究竟是谁——是谁替我们做成了这一切——那是怎样一种自我？又为着什么可能的结局？莫非是那具机械已经上足了发条，只好还要带着轧轧作响的轮子再颠簸一阵？你说，它永远也停不下来么？」
 
 ===Original===
 Herbert smiled faintly, but made no answer.
@@ -4447,9 +4497,10 @@ In the evening after supper Grisel sat her guest down in front of a big wood fir
 “You won’t,” he said, stooping towards them as if in extreme confidence, “you won’t much notice? They come and go. I try not to﻿—to speak. It’s the only way through. It is not that I don’t know they’re only dreams. But if once the﻿—the others thought there had been any tampering”﻿—he tapped his forehead meaningly﻿—“here: if once they thought *that*, it would, you know, be quite over then. How could I prove﻿ ﻿… ?” He turned cautiously towards the door, and with laborious significance nodded his head at them.
 
 ===Chinese===
+
 格里泽尔俯身向前，碰了碰他的手。「别去想；连试也别试。你何必呢？我们想不了；我们*万不可*回去。」
-罗福德仍旧凝望不已，又把一张阴沉下来的脸转向陡峭的山坡。「我想，你知道，」他俯下身，低声说，「*他*会认得——那扇窗、那太阳、那歌声。啊，当然，已经太迟了。你明白——太迟了。而一旦……人就回不去了；哦，回不去的。你们不会丢下我吧？你们瞧，你们要是走了，那就只剩一切……我就不能算是这么孤单了。可是德查姆——德查姆？也许你们不肯信我——告诉我？那不是这个名字。」他猛地一颤，转过一双狗一般乞怜的眼睛。「明天——对，明天，」他说，「只要你们现在不丢下我，我什么都答应。有一次——」可是，那条细细穿行在记忆那座解不开的迷宫里的线，又从他手里溜掉了。「只要你们现在不丢下我！」他向她哀告道。
-她正徒劳地想把镇定找回来，一时答不上他的话。……
+罗福德仍旧凝望不已，又把一张阴沉下来的脸转向陡峭的山坡。「我想，你知道，」他俯下身，低声说，「*他*会认得——那扇窗、那太阳、那歌声。啊，当然，已经太迟了。你明白——太迟了。而一旦……人就回不去了；哦，回不去的。你们不会丢下我吧？你们瞧，你们要是走了，那就只剩一切……我实在受不了那么孤单。可是德查姆——德查姆？也许你们不肯信我——告诉我？那不是这个名字。」他猛地一颤，转过一双狗一般乞怜的眼睛。「明天——对，明天，」他说，「只要你们现在不丢下我，我什么都答应。有一次——」可是，那条细细穿行在记忆那座解不开的迷宫里的线，又从他手里溜掉了。「只要你们现在不丢下我！」他向她哀告道。
+她正徒劳地想把镇定找回来，一时答不上他的话……
 晚间，晚饭之后，格里泽尔让她的客人在旧书室里一大炉柴火跟前坐下；他望着跳动的火焰，便能安然坠入那近乎凝然不动的遐想——他若试图驱散它，似乎反倒只是搅扰自己、磨累自己。她打开房间远端的小钢琴，随着兴之所至弹了一曲又一曲——肖邦（Chopin）与贝多芬（Beethoven），巴赫（Bach）的一首赋格，还有几支可爱而凄清的古英国调子——直弹到那音乐仿佛不仅是一副劝慰着、沉吟着、悲叹着的声音，更把流水空洞的澎湃与黑暗都聚拢到了自己身边；怅惘而清朗，像一个孤零零的孩子的思绪。不时有一根木柴烧尽了气力，在火星里塌落下去，像一头不安生的动物，搅动一下寂静；或是赫伯特在角落里抬起头，朝客人望一眼，再翻过一页书。终于，音乐也静默下来，罗福德手执蜡烛站起身，用一种奇怪的专注，端详着这一对兄妹。他的目光在烛火照亮的静谧房间里缓缓扫过。
 「你们不会，」他说，朝他们俯下身去，仿佛交心交到了极处，「你们不会太在意吧？它们来了又去。我尽力不去——去说。这是唯一过得去的路。并不是我不知道它们不过是些梦。可万一那些——那些旁人起了疑心，以为这里头动过什么手脚」——他会意地敲了敲自己的额头——「这儿：万一他们*那么*想了，那你们知道，就全完了。我还能怎么证明……？」他小心地转向门口，又吃力而意味深长地朝他们点了点头。
 
@@ -4577,13 +4628,14 @@ They wandered on a little way, and came back and listened to the first few birds
 They talked, and were silent, and talked again without question, or sadness, or regret, or reproach; she mocking even at themselves, mocking at this “change”﻿—“Why, and yet without it, would you ever even have dreamed once a poor fool of a Frenchman went to his restless grave for me﻿—for me? Need we understand? Were we told to pry? Who made us human must be human too. Why must we take such care, and make such a fret﻿—this soul? I know it, I know it; it is all we have﻿—‘to save,’ they say, poor creatures. No, never to *spend*, and so they daren’t for a solitary instant lift it on the finger from its cage. Well, we have; and now, soon, back it must go, back it must go, and try its best to whistle the day out. And yet, do you know, perhaps the very freedom does a little shake its﻿—its monotony. It’s true, you see, they have lived a long time; these Worldly Wisefolk; they were wise before they were swaddled.﻿ ﻿…
 
 ===Chinese===
+
 她走进日光里，两人一同穿过那道小栅门。她走得很快，一路无言，过了桥，经过一座小小的村舍，蜀葵在低矮的燧石墙头倾侧着，行将谢尽。绕过一片麦茬地，她循一条陡陡爬上坡去的小径进了树林。渐渐地，他们来到一处幽谷——二十年前的伐木人曾在此伐倒树木，在参天老树的环抱中间，留下一洼青绿的幼林。
 
 「好了，」她向他伸出手去，说道，「这下只剩我们两个了。不过六个钟头上下——太阳就会到那儿，」她指向西边的树梢，「那时你就得走了；一去不返，一去不返——你走你的路，我走我的。多么缠结的一团乱麻——我们这条命就是一团乱麻。我何曾梦想到，你和我，竟会有这样说话的一天？不过一个钟头的朋友。往后你会怎么想我？要紧么？别说话。什么也别说——可怜的脸，可怜的手。哪怕有个什么可以仰望——可以祈告的也好！」她俯在他的手上，把它按向自己的胸口。「我们一同见识过怎样的天地啊，你和我。然后——又是一场别离。」
 
 他们又信步走了一小程，又折回来，听最早几只鸟儿飞上高枝去歌唱——正午已过，正是它们开嗓的时辰。
 
-他们说了话，又沉默，再说起话来，没有质问，没有悲伤，没有悔恨，也没有责难；她甚至嘲弄他们自己，嘲弄这场「变化」——「可不是么，可若没有它，你可曾梦见过，曾有一个可怜的傻法国人，为了我——为了我——躺进他那不得安息的坟墓？我们非要懂得么？有谁吩咐我们去窥探了？那造我们为人的，自己必定也有人性。为什么对这个灵魂，我们还要如此小心，这样焦灼操心？我知道的，我知道的；它是我们仅有的一切——『拯救』它，他们说，那些可怜的生灵。不，从来不肯*花费*它，于是连一霎时也不敢把它从笼里托上指头。好了，我们托出来了；而现在，很快，它就得回去，回去，尽力把这一天的歌唱完。可是你知道吗，也许恰恰是这份自由，多少摇动了它的——它的单调。真的，你瞧；他们活得久了，这些尘世智者；还没裹上襁褓，他们就已经聪明了。……
+他们说了话，又沉默，再说起话来，没有质问，没有悲伤，没有悔恨，也没有责难；她甚至嘲弄他们自己，嘲弄这场「变化」——「可不是么，可若没有它，你可曾梦见过，曾有一个可怜的傻法国人，为了我——为了我——躺进他那不得安息的坟墓？我们非要懂得么？有谁吩咐我们去窥探了？那造我们为人的，自己必定也有人性。为什么对这个灵魂，我们还要如此小心，这样焦灼操心？我知道的，我知道的；它是我们仅有的一切——『拯救』它，他们说，那些可怜的生灵。不，从来不肯*花费*它，于是连一霎时也不敢把它从笼里托上指头。好了，我们托出来了；而现在，很快，它就得回去，回去，尽力把这一天的歌唱完。可是你知道吗，也许恰恰是这份自由，多少摇动了它的——它的单调。真的，你瞧；他们活得久了，这些尘世智者；还没裹上襁褓，他们就已经聪明了……
 
 ===Original===
 “There, and you are hungry?” she asked him, laughing in his eyes. “Of course, of course you are﻿—scarcely a mouthful since that first still wonderful supper. And you haven’t slept a wink, except like a tired-out child after its first party, on that old garden chair. I sat and watched, and yes, almost hoped you’d never wake in case﻿—in case. Come along, see, down there. I can’t go home just yet. There’s a little old inn﻿—we’ll go and sit down there﻿—as if we were really trying to be romantic! I know the woman quite well; we can talk there﻿—just the day out.”
@@ -4615,6 +4667,7 @@ She rose and stood with her hand pressed over her mouth, watching him.
 “I can’t answer you. I can’t reason. Only, still, I do know, talk, put off, forget as I may, must is must. Right and wrong, who knows what *they* mean, except that one’s to be done and one’s to be forsworn; or﻿—forgive, my friend, the truest thing I ever said﻿—or else we lose the savour of both. Oh, then, and I know, too, you’d weary of me. I know you, Monsieur Nicholas, better than you can ever know yourself, though you *have* risen from your grave. You follow a dream, no voice or face or flesh and blood; and not to do what the one old raven within you cries you *must*, would be in time to hate the very sound of my footsteps. You shall go back, poor turncoat, and face the clearness, the utterly more difficult, bald, and heartless clearness, as together we faced the dark. Life is a little while. And though I have no words to tell what always are and must be foolish reasons because they are not reasons at all but ghosts of memory, I know in my heart that to face the worst is your only hope of peace. Should I have staked so much on your finding that, and now throw up the game? Don’t let us talk any more. I’ll walk half the way, perhaps. Perhaps I will walk *all* the way. I think my brother guesses﻿—at least *my* madness. I’ve talked and talked him nearly past his patience. And then, when you are quite safely, oh yes, quite safely and soundly gone, then I shall go away for a little, so that we can’t even hear each other speak, except in dreams. Life!﻿—well, I always thought it was much too plain a tale to have as dull an ending. And with us the powers beyond have played a newer trick, that’s all. Another hour, and we will go. Till then there’s just the solitary walk home and only the dull old haunted house that hoards as many ghosts as we ourselves to watch our coming.”
 
 ===Chinese===
+
 不一会儿，一个孩子从客栈的门廊走进花园，抱着一只破旧了的娃娃站在那里，悄悄望了他们好一会儿。可当格里泽尔微笑着想哄她过来时，她却放声大笑，跑回屋里去了。
 
 罗福德呻吟一声，在椅子里俯身向前。「你瞧，」他说，「全世界都在嘲弄我。你说『今天傍晚』；非得这样么，一定要是今天傍晚么？你要是知道他们把我逼到了哪一步才好。你要是知道我们到头来会仅仅因为说出、因为听进而彼此憎恶，才好。这整个儿事情已经磨钝了、变味了。谁要一个换生儿？谁要一只涂了彩的鸟？谁不厌恶皈依了的人？——而我已皈依了萨巴蒂耶的上帝。若不是这样，此刻我们还能坐在这里说这些话么？我不能，我不能回去。」
@@ -4623,7 +4676,7 @@ She rose and stood with her hand pressed over her mouth, watching him.
 
 「你还不肯明白么？」他接着说。「我是一个被放逐的人——一个当场就被拿住的罪人，带着肉身来领受一场丑恶而又公义的审判。我听见自己说着这一切；然而，格里泽尔，我确实、确实爱着你，倾尽我此生那点沉闷里最好的东西。现在不成，那就将来；我甚至不求什么新的。我能够，我也愿意从头开始。上帝知道，我的脸孔本来就已经变得够多了。就把我当作你那个可怜的、游荡的幽灵吧；我可以多么轻易地躲起来——躲进你的记忆里；只是等着，等着你。假以时日，连这场狂乱而无谓的疯癫也会褪去。那时我就能回来。容我试一试么？」
 
-「我回答不了你。我也讲不出道理。只是，任凭我怎样谈说、拖延、遗忘，我依然知道：必须就是必须。对与错，谁知道*它们*究竟是什么意思，只知道一件该做、一件该弃绝；不然——原谅我，我的朋友，这是我说过的最真的一句话——不然，两者的滋味我们便都失去了。哦，还有，我也知道，你会厌倦我的。我了解你，尼古拉先生，比你自己永远所能了解的还深，尽管你*确实*从坟墓里起来过。你追随的是一个梦，不是什么嗓音、脸孔或血肉之躯；而不去做你心里那只老乌鸦声声催着*必须*的事，到头来，你会连我脚步的声响都憎恨。你得回去，可怜的变节者，去面对那清明——那无比更难的、光秃秃、无情的清明，就像我们曾一同面对黑暗。生命是短短的一晌。虽然我没有言语能说清那些永远是、也必定是愚蠢的理由——因为它们根本不是理由，只是记忆的幽灵——但我心里知道，直面最坏的处境，是你得到安宁的唯一希望。我既已为你寻得它而押下这么大的注，如今难道要中途弃局不成？咱们别再说了。我会送你半程，也许。也许我会送*一整*程。我想我哥哥猜到了几分——至少猜到了*我的*疯狂。我说啊说啊，说得他几乎耐不住了。然后，等你安安稳稳地——哦是的，安安稳稳、完完全全地走了——我就出门避些时日，好教我们连彼此说话的声音都听不见，除非在梦里。生命！——唔，我一向觉得，它是个太素净的故事，不该配有这么沉闷的结局。而冥冥中的那些力量，拿我们耍了一个新鲜些的把戏，如此而已。再过一个钟头，我们就动身。在那之前，有的只是孤身走回的家路，只有那座沉闷的、闹鬼的老宅——它囤着的鬼魂和我们自己心里囤着的一样多——等着看我们回去。」
+「我回答不了你。我也讲不出道理。只是，任凭我怎样谈说、拖延、遗忘，我依然知道：必须就是必须。对与错，谁知道*它们*究竟是什么意思，只知道一件该做、一件该弃绝；不然——原谅我，我的朋友，这是我说过的最真的一句话——不然，两者的滋味我们便都失去了。哦，还有，我也知道，你会厌倦我的。我了解你，尼古拉斯先生，比你自己永远所能了解的还深，尽管你*确实*从坟墓里起来过。你追随的是一个梦，不是什么嗓音、脸孔或血肉之躯；而不去做你心里那只老乌鸦声声催着*必须*的事，到头来，你会连我脚步的声响都憎恨。你得回去，可怜的变节者，去面对那清明——那无比更难的、光秃秃、无情的清明，就像我们曾一同面对黑暗。生命是短短的一晌。虽然我没有言语能说清那些永远是、也必定是愚蠢的理由——因为它们根本不是理由，只是记忆的幽灵——但我心里知道，直面最坏的处境，是你得到安宁的唯一希望。我既已为你寻得它而押下这么大的注，如今难道要中途弃局不成？咱们别再说了。我会送你半程，也许。也许我会送*一整*程。我想我哥哥猜到了几分——至少猜到了*我的*疯狂。我说啊说啊，说得他几乎耐不住了。然后，等你安安稳稳地——哦是的，安安稳稳、完完全全地走了——我就出门避些时日，好教我们连彼此说话的声音都听不见，除非在梦里。生命！——唔，我一向觉得，它是个太素净的故事，不该配有这么沉闷的结局。而冥冥中的那些力量，拿我们耍了一个新鲜些的把戏，如此而已。再过一个钟头，我们就动身。在那之前，有的只是孤身走回的家路，只有那座沉闷的、闹鬼的老宅——它囤着的鬼魂和我们自己心里囤着的一样多——等着看我们回去。」
 
 ===Original===
 Evening began to shine between the trees; they seemed to stand aflame, with a melancholy rapture in their uplifted boughs above their fading coats. The fields of the garnered harvest shone with a golden stillness, awhir with shimmering flocks of starlings. And the old birds that had sung in the spring sang now amid the same leaves, grown older too to give them harbourage.
@@ -4659,13 +4712,14 @@ Herbert rose and paced slowly across to the window. “The longer I live, Lawfor
 “Well,” said Lawford, as if with an almost hopeless effort to turn thought into such primitive speech, “that’s where we stand, then.” He got up suddenly like a man awakened in the midst of unforeseen danger, “Where is your sister?” he cried, looking into the shadow. And as if in actual answer to his entreaty, they heard the clinking of the cups on the little, old, green lacquer tray she was at that moment carrying into the room. She sat down on the window seat and put the tray down beside her. “It will be before dark even now,” she said, glancing out at the faintly burning skies.
 
 ===Chinese===
-赫伯特缓缓转过身来。「我不大明白为什么是『道别』，罗福德。而且——坦白说，没有什么要解释的。我们选择过一种非常僻远的生活，」他接着说，像是顺着一串思绪想下去。……「实情是，人若想真活一活——我是说，活自己的命——就没有工夫结交许多朋友。至于目不转睛盯牢你邻人的尾巴、跟着它一路下到『乌有之乡』去——在我看来，那正是催眠术里最致命的一种。人只管走自己的路，尽力把心里的伪善涤除干净——这多半也会把一些顶好的东西随垃圾一道扫出去。这个险总得冒。而结果就是，说这话未免莽撞，可我不认为——我不认为我会把一枚格罗特的心思，放在任何一种同我自己的意见一样属人的意见上，无论好坏。我妹妹做一个女人，比我做一个男人要强上一百万倍。那么，我还可能有什么可说的呢？」他带着一丝不安的微笑转过身来。「为什么就非得道别呢？」
+
+赫伯特缓缓转过身来。「我不大明白为什么是『道别』，罗福德。而且——坦白说，没有什么要解释的。我们选择过一种非常僻远的生活，」他接着说，像是顺着一串思绪想下去……「实情是，人若想真活一活——我是说，活自己的命——就没有工夫结交许多朋友。至于目不转睛盯牢你邻人的尾巴、跟着它一路下到『乌有之乡』去——在我看来，那正是催眠术里最致命的一种。人只管走自己的路，尽力把心里的伪善涤除干净——这多半也会把一些顶好的东西随垃圾一道扫出去。这个险总得冒。而结果就是，说这话未免莽撞，可我不认为——我不认为我会把一枚格罗特的心思，放在任何一种同我自己的意见一样属人的意见上，无论好坏。我妹妹做一个女人，比我做一个男人要强上一百万倍。那么，我还可能有什么可说的呢？」他带着一丝不安的微笑转过身来。「为什么就非得道别呢？」
 
 罗福德不由自主地朝那扇门瞥了一眼，门在阴影里幽幽地半开着。「好吧，」他说，「我们谈过了，我们认为必定如此——直到，至少，」他淡淡一笑，「我能像你跟我说起过的你那位老幽灵一样，悄没声地回来；那样的话，要等的时日也许就不算太久了。」
 
 两人的视线在这间静悄悄、侧耳倾听的房间里一触即分。「我越想，」罗福德缓缓往下说，「越不明白落到我身上这一切那狂乱的无谓。直到我走下去——如你所说，一个『天赐的小玛菲特小姐』——那场不可思议的闹剧当真演成了，我还算快活，还算满足于跳我那小小的木偶舞，等耍戏的人把我重新放回他的匣子里去。而现在——喏，我在这里了。整件事情已经过去，几乎没有留下一丝来过的痕迹。我在这里，尽可由我的朋友们赌咒作保；然而，赫伯特，恕我拿这些自己的事来搅扰你，没有一个信念、一个念头、一桩欲望不是换了样的。我希望你把这一切记住。这当然不是道歉的一星半影，仅仅是事实而已。」
 
-赫伯特站起身，缓缓踱到窗前。「我活得越久，罗福德，就越要诅咒言语这无用的禀赋。瞧我，想要告诉你、想要坦然说出的东西——倘若心灵能直接向心灵呼告，那不过像一阵风穿过一树的叶子，只消一声——一声浩大的沙沙作响；可我若想把它放进词句里——唉，天亮时我们还得在这儿摸索呢。……」他转过身来，脸上挂着一种古怪的苦笑。「这是个喑哑的世界：可我们就是如此。总有一天，你会再来的。」
+赫伯特站起身，缓缓踱到窗前。「我活得越久，罗福德，就越要诅咒言语这无用的禀赋。瞧我，想要告诉你、想要坦然说出的东西——倘若心灵能直接向心灵呼告，那不过像一阵风穿过一树的叶子，只消一声——一声浩大的沙沙作响；可我若想把它放进词句里——唉，天亮时我们还得在这儿摸索呢……」他转过身来，脸上挂着一种古怪的苦笑。「这是个喑哑的世界：可我们就是如此。总有一天，你会再来的。」
 
 「好吧，」罗福德说，仿佛怀着近乎无望的努力，要把思想转换成这般原始的言语，「那么，我们的境地就是如此了。」他突然站起身，像一个在猝不及防的危险当中惊醒过来的人。「你妹妹在哪儿？」他喊道，眼睛望进阴影里。而仿佛真的应答他的祈求似的，他们听见杯盏在一张小小的旧绿漆托盘上叮当碰响——她这时正把它端进房来。她在窗座上坐下，把托盘搁在手边。「就是这会儿动身，也还赶在天黑以前，」她说，朝外面微微燃烧的天空望了一眼。
 
@@ -4732,7 +4786,7 @@ One by one, with a thin remote exultation in his progress, he mounted the kitche
 ===Chinese===
 
 暗夜的声息曾经呼唤过他一次：它们绝不会永远徒劳无功地召唤他。他再次抬起双眼望向窗户。究竟是些什么客人聚拢在此，要把他这个异己者驱逐出门？他眯起眼皮，朝那座空洞不友善的宅子露出一抹冷笑。随后他转过身，凭着一股突如其来的冲动，摸索着踏上了通往花园的碎石小径。正如他离去时那样，那扇白色的长窗依然虚掩着。
-他极为谨慎地将窗户悄无声息地往上一推，翻身爬了进去，再次在窗后漆黑的过道里伫足倾听。待到完全平复了呼吸，心口的狂跳渐渐平息，他才放轻脚步向前摸索，直到转过墙角，厨房的门映入眼帘。此刻那扇门狭窄地敞开着，那缝隙大概仅容得下一只猫钻过；当他悄然走近、凝神向内张望时，瞧见艾达正坐在空荡荡的桌旁，头顶悬着唯一一盏发出咝咝声的枝形吊灯，身上穿着黑衣服，头戴一顶黑色草帽。她显然正在看书；但她背对着他，胳膊肘以下的部分隐没在视线之外。紧接着，几乎就在那一瞬间，当他挺直身子一动不动地注视着她时，他发觉她并非在看书，而是暗中飞快地将目光从桌下的印刷品上移开，同样屏气凝神地侧耳倾听着什么。他移开视线，静静等候。当他再次窥探时，她似乎又重新俯身阅读杂志，他便悄然溜了过去。
+他极为谨慎地将窗户悄无声息地往上一推，翻身爬了进去，再次在窗后漆黑的过道里伫足倾听。待到完全平复了呼吸，心口的狂跳渐渐平息，他才放轻脚步向前摸索，直到转过墙角，厨房的门映入眼帘。此刻那扇门狭窄地敞开着，那缝隙大概仅容得下一只猫钻过；当他悄然走近、凝神向内张望时，瞧见艾达正坐在空荡荡的桌旁，头顶悬着唯一一盏发出咝咝声的枝形吊灯，身上穿着黑衣服，头戴一顶黑色草帽。她显然正在看书；但她背对着他，胳膊肘以下的部分隐没在视线之外。紧接着，几乎就在那一瞬间，当他挺直身子一动不动地注视着她时，他发觉她并非在看书，而是暗中飞快地将目光从面前桌上的印刷品上移开，同样屏气凝神地侧耳倾听着什么。他移开视线，静静等候。当他再次窥探时，她似乎又重新俯身阅读杂志，他便悄然溜了过去。
 他心头泛起一丝淡淡的、隐秘的欣喜，一步一步登上了通往厨房的台阶，随着每一个审慎而摸索的脚步，楼上的谈话声变得愈发清晰可辨。终于，在门厅的黑暗中，唯有餐室门缝透出的一线微弱灯光微微摇曳，他伫立在客厅门槛前，能够以深浅不一的清晰度，听见那些友善的嗓音究竟在如此全神贯注地讨论着什么。他的耳朵仿佛某件精密的科学仪器，被动地记录着最轻微的声响、最细碎的字眼，并且正如仪器一般，全然不去干涉言语所承载的思想。他就只是这么伫立倾听，僵立着一动不动，宛如花园树影掩映下的某尊粗朴雕像，石化无觉，不做任何揣想。
 「噢，可你要么是不肯相信，贝蒂，要么就是不明白事情远比那要糟糕得多。」希拉似乎在责备上一个发言者，或者至少是在与对方讲道理。
 
@@ -4926,7 +4980,7 @@ At the same moment, at the creak of a footstep on the kitchen stairs, Lawford al
 「是啊，罗福德太太，」克雷克先生微微探出身子问道，「我们当真该这么理解您的意思吗？」
 「年份一模一样，亲爱的，名字连拼写都分毫不差；我还能怎么想？」
 「也就是说，那个躺在坟墓里的可怜虫当真从黑暗深渊里爬了出来，而且——嗯，怎么着了？」
-「我*现在*知道的并不比你多，贝蒂。可是那两张脸——诸位必须记住，你们打那*之后*就没再见过我的丈夫。诸位必须记住，你们并未亲耳听见他——亚瑟本人——对我说过的那些古怪至极的——最最离奇古怪的话。那些哪怕身为妻子也……而且绝非戏言，贝蒂；我向你担保。……」
+「我*现在*知道的并不比你多，贝蒂。可是那两张脸——诸位必须记住，你们打那*之后*就没再见过我的丈夫。诸位必须记住，你们并未亲耳听见他——亚瑟本人——对我说过的那些古怪至极的——最最离奇古怪的话。那些哪怕身为妻子也……而且绝非戏言，贝蒂；我向你担保……」
 「那么贝塔尼先生呢？」克雷克先生谦逊地试探着插话。
 「呸，少提贝塔尼，克雷克！哪怕魔鬼老尼克本人编个动听的故事找上门来，他也会举双手支持。」
 
@@ -4967,10 +5021,10 @@ He started out of his reverie at Danton’s voice close at hand.
 「恕我冒犯，先生，我十分克制。我无非是说，我没法一个人继续在楼下待着了。这屋里有人。」
 这间小小的屋子里刹那间陷入了一片凝重的死寂。
 「『有人』——可究竟是谁？」希拉从寂静中打破沉默。「你跑到这儿来胡思乱想，艾达。屋里能有什么人？根本没人敲门——也没听见脚步声。」
-「回太太，据我所听，确实既没人敲门，也没听见脚步声。是弗格森医生，太太。头一天晚上他就在这儿；打那以后他就一直阴魂不散。周二我过来时他就在；昨晚他也在。现在他依然在这儿。我自己的直觉断不会欺骗我。这样遮遮掩掩把我蒙在骨里，可不大公道，也不够坦诚。要是您没意见，我想回家去了。」
+「回太太，据我所听，确实既没人敲门，也没听见脚步声。是弗格森医生，太太。头一天晚上他就在这儿；打那以后他就一直阴魂不散。周二我过来时他就在；昨晚他也在。现在他依然在这儿。我自己的直觉断不会欺骗我。这样遮遮掩掩把我蒙在鼓里，可不大公道，也不够坦诚。要是您没意见，我想回家去了。」
 在极度的困顿疲惫中，罗福德几乎合拢了房门，此刻正蜷缩在一张椅子上，茫然思忖着这出拙劣的滑稽戏究竟何时才能收场，内心深处以前所未有的炽烈渴望着凛冽的夜风与开阔的苍穹。然而他的双耳依然贪婪地吮吸着最细微的声响与动静。他听见丹东压低嗓门嘟囔着他的论调。他听见艾达在门厅的黑暗中悄悄抽着鼻子。而这，便是他的世界！这便是他人生的全景画卷，在每一次颠簸中嘎吱作响。这便是格里泽尔差遣他归来的那个「必须」——这帮困在惊恐中瑟瑟发抖的可怜蠢货，竟为了一桩陈腐发馊的旧谈吓破了胆！好嘛，他们一会儿全都会涌出门来，聚成一团；而那位趾高气扬、咯咯乱叫的家伙会护送着他们安安全全逃出这处闹鬼的农舍小院。
 丹东近在咫尺的说话声将他从沉思中惊醒。
-「听我说，好姑娘，我们可丝毫没有要把你蒙在骨里的意思。如果你当真想在女主人满腹焦灼的当口这样弃她而去，她说你可以走，悉听尊便。但你跑上楼来扯这些无稽之谈，可没有半点用处。
+「听我说，好姑娘，我们可丝毫没有要把你蒙在鼓里的意思。如果你当真想在女主人满腹焦灼的当口这样弃她而去，她说你可以走，悉听尊便。但你跑上楼来扯这些无稽之谈，可没有半点用处。
 
 ===Original===
 
@@ -4984,13 +5038,13 @@ The door was unchained and unbolted, and “Good night” said. And Sheila swept
 
 ===Chinese===
 
-实情是你们家老爷疯了，这就是不争的铁证——不可救药地疯了，你明白吗；我们必须把他找出来。但谁也不准走漏风声，懂了吗？这事必须办得不动声色，绝不能闹出丑闻。不过要是需要什么见证人之类的，嘿，你不就在这儿嘛；而且，」他把嗓音压低成近乎听不见的低语，「而且保准少不了你的好处！你确实见过他对吧？钻进圈套什么的？」
-艾达沉默了片刻。「我不知道，先生，」她平静地开口道，「您凭什么权利把我的话称作无稽之谈。如果老爷*当真*疯了，我对*任何人*都只能说，听到这消息我深表难过。先生，请恕我直言，我是来侍奉女主人的；我更乐意听从有权发号施令之人的差遣。太太，我刚才的话您听明白了吗，您今晚是不是不再需要我当差了？」
+实情是你们家老爷疯了，这就是不争的铁证——不可救药地疯了，你明白吗；我们必须把他找出来。但谁也不准走漏风声，懂了吗？这事必须办得不动声色，绝不能闹出丑闻。不过要是需要什么见证人之类的，嘿，你不就在这儿嘛；而且，」他把嗓音压低成近乎听不见的低语，「而且保准少不了你的好处！你确实见过他对吧？看见他上了小马车什么的？」
+艾达沉默了片刻。「我不知道，先生，」她平静地开口道，「您凭什么权利把我的话称作无稽之谈。如果老爷*当真*疯了，我对*任何人*都只能说，听到这消息我深表难过。先生，请恕我直言，我是来侍奉女主人的；我更乐意听从有权发号施令之人的差遣。太太，我没听错您的意思吧，您今晚是不再需要我当差了吗？」
 希拉威严端庄地疾步走向门口。「丹东先生说的句句都是好意，艾达。我完全理解你的心情——完全理解。在如此艰难的关头，你对我的一片忠心，我感激不尽。我们大家的意见完全一致——不得不接受丹东先生刚才——刚才表达的可怕结论。我知道你的嘴很严。要是你当真害怕，一分钟也别多待。可是艾达，你说『有人』的时候，指的是——指的是像你我这样的大活人呢；还是说——是指那另一个？」
 「我先前一直瘫坐在厨房里，太太，动弹不得。我走到哪儿都觉得有人在窥视我。前几天傍晚我走进客厅——当时屋里就我一个人——而且……我说不上来。那屋里并不暗；可四下一片死寂漆黑，就像大火过后的废墟。我不是说我真瞧见了什么，只是那副景象宛如定格。再就是那道窥探的视线——我十分清楚在某些人听来这全是瞎琢磨。可我并不迷信，从来都不。我只是想说——我没法一个人干坐在这儿。我不敢。除此以外，我神智清醒得很。所以要是您用不着我了；要是我没法为您或者为——为罗福德先生再帮上什么忙，我更想回家去。」
 「那好吧，艾达；谢谢你。你可以从这边门走。」
 门链拉开，门栓退下，道了声「晚安」。希拉带着阴沉的威严仪态重新折回她那群全神贯注的朋友身旁。
-「她骨子里是个挺不错的实诚人，」她坦白地解释道，仿佛要撇清任何心机，「忠心得近乎唐吉诃德。可诸位觉得，她到底是什么意思呢？她向来这么执拗。
+「她骨子里是个挺不错的实诚人，」她坦白地解释道，仿佛要撇清任何心机，「忠心得近乎堂吉诃德。可诸位觉得，她到底是什么意思呢？她向来这么执拗。
 
 ===Original===
 
@@ -5031,7 +5085,7 @@ Danton began a busy tuneless whistle between his teeth.
 「但就此案而言，你瞧，」她沉思着反驳道，「要是各方传闻属实，克雷克先生，显然是那个邪恶的法国人作的孽，而希拉不过是拒——不过瞧瞧；丹东先生急着赶回家去了。」
 「如果诸位都走到门口去，」丹东抓住转瞬即逝的良机挑起双眉，那神态甚至比再度冲希拉耸肩还要意味深长，「我就把灯熄了。」
 随着丹东匆匆摸索着走出餐室，夜风顺着门厅涌入了漆黑的宅邸。
-「唯独有一件事，」希拉缓缓说道。「上次我见我丈夫时，诸位知道，我觉得他似乎稍稍有了起色。他向来死心塌地坚信一切迟早会恢复如常。我想这正是在外头——在外头过夜的原因。可万一当真恢复了呢？」
+「唯独有一件事，」希拉缓缓说道。「上次我见我丈夫时，诸位知道，我觉得他似乎稍稍有了起色。他向来死心塌地坚信一切迟早会恢复如常。我想这正是他一直在外头——在外头过夜的原因。可万一当真恢复了呢？」
 「就我而言，」洛瓦特太太呼吸着西方吹来的微弱清风说道，「我会舒一口长气；我会揉揉双眼；我会感谢上帝赐予了一场如此扣人心弦的梦境；然后舒服地翻个身，重新安然入睡。我绝对全心全意站在亚瑟这一边——背靠着墙殊死力挺到底。」
 「就我而言，」丹东庞大的身躯在暮色中若隐若现，「管他是不是朋友，我会同那——我会同他彻底绝交。不过放宽心吧，罗福德太太，不管他是神是鬼，他反正是永远回不来了。」
 「至于我嘛——」克雷克先生刚开口；恰在此刻，大门砰然闭合。
@@ -5066,7 +5120,7 @@ Just with one’s lantern lit, on the edge of the whispering unknown, and a reit
 
 然而，这毕竟已是他惯常的孤独：眼下他所愿的，除了黑暗的殷勤款待，本来也无多。他在清朗、黢黑、纹丝不动的空气里环顾四周。这里那里，仿佛有些隆起的或细瘦的形体，任谁来也守着自己被动的位置。这里那里，游动着一星一点微弱的光。一夜又一夜，这些桌椅守着它们空白的更次。为什么呢，他想，这念头让他像个过度疲倦的孩子似的欢喜——从某种意义上说，它们永远孤独，禁闭在一种浑无知觉里——正同我们大家一样。可是什么——什么，他猛然从椅子里站起来问自己——它们究竟是同什么孤独*在一起*？这个问题没有得到确切的回答。可当他在门口转过身来、望向夜色——在凋萎的苹果树叶上方黑暗的天宇里，这里那里闪动着光——长长的黑墙，寂静无人的路——连同星星纷乱的搏动——至少有一件事，他觉得这些天来自己是学到了：他知道了自己是在怎样一个地方孤独*待着*。
 
-这夜色仿佛对他织起一道魔咒，唤起一种他自童年起便不复记省的乡愁。而那古怪的怀乡病，无论如何，全是萨巴蒂埃的手笔，他想，带着他那颇为忧劳的神气微笑了。萨巴蒂耶！正是这神秘——如今已剥尽了恐惧——连同这美，才使生命成了它所是的那件无穷的、变幻而不变的东西。然而，神秘也罢，可爱也罢，都只有当一个人的双腿——不妨这样说——悬空垂荡在墓口的时候，才真正体味得到。
+这夜色仿佛对他织起一道魔咒，唤起一种他自童年起便不复记省的乡愁。而那古怪的怀乡病，无论如何，全是萨巴蒂耶的手笔，他想，带着他那颇为忧劳的神气微笑了。萨巴蒂耶！正是这神秘——如今已剥尽了恐惧——连同这美，才使生命成了它所是的那件无穷的、变幻而不变的东西。然而，神秘也罢，可爱也罢，都只有当一个人的双腿——不妨这样说——悬空垂荡在墓口的时候，才真正体味得到。
 
 只消提着点亮的灯笼，立在低语着的未知的边缘，又一次次从孤独里回转身，走进光与温暖，走进人声与流转的眼波，道一声别——这毕竟便是尘世的此生，对那些既观看又扮演的人而言。尘世之家纵然空了，又何妨？——那焦躁不安的旅人仍旧必须滞留；「因为这事最可怕、最糟的地方，我的朋友，」他说，像是对身后某个默默聆听的同伴说话，「最糟的是，*你*走的路子，干脆就只是、单单是自杀。」赫伯特当时是怎么称呼它的？对了，一条死胡同——黑黢黢、高耸耸、极其静谧、古老、如画，可仍旧不过是一条可鄙的死胡同；绝非安身之地，甚至它的石板都几乎容不下那逃亡的、受骗的流亡者的一声呻吟。恶人必不得平安。于是那问题自然随之而来——究竟任何地方，对任何人，可有平安么？
 
@@ -5300,7 +5354,7 @@ Lawford stared at his watch again for some few moments without replying. “It�
 
 「怎么！一点儿都没有！」罗福德喊道；「最淡的痕迹也没有？」
 
-「我亲爱的好罗福德先生，」她拍着膝头劝说道，「连*您*——她的亲儿子——身上，我那亲爱的美丽的玛丽也只剩下比一丝痕迹多不了多少了。哪儿能指望——哪儿能指望在他身上、在一个彻头彻尾的生人身上找着呢？不，那不过是我自己愚蠢的好心罢了。就我所能记得的来说，他把我说成是玛丽的儿子也无不可。请您记得，我已经好些年没有福气接待*您*的来访了。我坚定地认为，我*是*有理的。我的动机全然是一片好意。可是接着——叫我实实在在吃了一惊——唉，人不在场，我不说重话；可他冷不丁冲我来了一句『多谢您，贝内特小姐』。贝内特，您听听！也许您不会赞成，说我为此恼火、并——并为此觉得受了冒犯，全无道理。」
+「我亲爱的好罗福德先生，」她拍着膝头劝说道，「连*您*——她的亲儿子——身上，我那亲爱的美丽的玛丽也只剩下比一丝痕迹多不了多少了。哪儿能指望——哪儿能指望在他身上、在一个彻头彻尾的生人身上找着呢？不，那不过是我自己愚蠢的好心罢了。就我所能记得的来说，他兴许真是玛丽的儿子也未可知。请您记得，我已经好些年没有福气接待*您*的来访了。我坚定地认为，我*是*有理的。我的动机全然是一片好意。可是接着——叫我实实在在吃了一惊——唉，人不在场，我不说重话；可他冷不丁冲我来了一句『多谢您，贝内特小姐』。贝内特，您听听！也许您不会赞成，说我为此恼火、并——并为此觉得受了冒犯，全无道理。」
 
 「我想，辛尼特小姐，」罗福德郑重地说，「您是完全有理的。哦，完全。您竟有这份耐性，给真正的亚瑟·罗福德一个机会，让他替那位——那位生客——向您告罪，这我都觉得难得。」
 
@@ -5330,7 +5384,8 @@ She looked at him without a trace of emotion or constraint in her large, quiet f
 
 接着她俯身向前，慈和而信任地碰了碰他的膝盖。「有苦恼也罢，没苦恼也罢，」她说，「提醒一个人想想他的母亲，永远不嫌晚。而且我敢说，罗福德先生，听说您正从病里挣扎着好起来，我很高兴。我们都得守住一颗勇敢的心，四十也罢，七十也罢，不管我们是哪个年纪：『愁苦的日子尚未来到，你所说「我毫无喜乐」的那些年日尚未临近之先』——那些日子连我都还没到呢；我也打心底里盼望，不至于临到*您*。」
 
-她望着他，那张阔大而安静的脸上一丝激动或拘促也没有；他们的目光相遇了一瞬，正是那种短促、凝定、令人不解的相遇，仿佛证明人类终究不过是一种哑口的、戴面具的生灵，驮着语言这一虚妄的幻念。
+她望着他，那张阔大而安静的脸上一丝激动或拘束也没有；他们的目光相遇了一瞬，正是那种短促、凝定、令人不解的相遇，仿佛证明人类终究不过是一种哑口的、戴面具的生灵，驮着语言这一虚妄的幻念。
+
 ===Original===
 
 “And now that I’ve eased my conscience,” said the old lady, pulling down her veil, “I must beg pardon for intruding at such an hour of the evening. And may I have your arm down those dreadful steps? Really, Mr. Lawford, judging from the houses they erect for us, the builders must have a very peculiar notion of mankind. Is the fly still there? I expressly told the man to wait, and what I am going to do if﻿—!”
@@ -5395,11 +5450,11 @@ He leant back in his chair, his fingers pressed against his eyelids. And clearer
 
 他把门半掩在身后，留给所剩无几的一点时光，站着想了一会儿。然后，他提着灯，下到早点室去取纸笔墨水。他在那地下般的静谧里坐了好一阵，像个心烦意乱又自觉失态的学童似的咬着笔杆。终于他写道：
 
-**亲爱的希拉**——我得先告诉你，那场*变化*如今已经全部消退了。我——尽一个人的可能——完完全全又是我自己了。其次：今晚餐厅里说的话，我全都听见了。
+「**亲爱的希拉**——我得先告诉你，那场*变化*如今已经全部消退了。我——尽一个人的可能——完完全全又是我自己了。其次：今晚餐厅里说的话，我全都听见了。
 
-「听壁脚我很抱歉；可如今再翻这些也没用了。事已至此，而且，如你所说，为了爱丽丝，我们只能尽力善处。我要出门一阵子，去寻个机会——若寻得着——把心静一静。我想，人迟早都会活到那样一个时节：除了闭上眼睛、跌跌撞撞往前走，再没有别的法子。如今我也只能这样了——跌跌撞撞往前走。……」
+「听壁脚我很抱歉；可如今再翻这些也没用了。事已至此，而且，如你所说，为了爱丽丝，我们只能尽力善处。我要出门一阵子，去寻个机会——若寻得着——把心静一静。我想，人迟早都会活到那样一个时节：除了闭上眼睛、跌跌撞撞往前走，再没有别的法子。如今我也只能这样了——跌跌撞撞往前走……」
 
-他停了笔，忽然，这些话在他心里的回声，激起了一阵情感的逆流——羞愧与对自我的憎恶涌了上来，他把信撕成了碎片。他又一次起了头，「亲爱的希拉」，随即笔落下了，他久久呆坐着，又冷又木然，几乎不能承受地怀着一星可怜的、无望的渴念。……写给格里泽尔的信，改天再说吧。
+他停了笔，忽然，这些话在他心里的回声，激起了一阵情感的逆流——羞愧与对自我的憎恶涌了上来，他把信撕成了碎片。他又一次起了头，「亲爱的希拉」，随即笔落下了，他久久呆坐着，又冷又木然，几乎不能承受地怀着一星可怜的、无望的渴念……写给格里泽尔的信，改天再说吧。
 
 他向后靠进椅子里，手指抵着眼睑。想象的图画，比五彩万象的现实所能呈现的更加清晰，在他眼前浮游上来。真的，仿佛此刻正有一个幽灵、一个他自己的还魂者坐在那儿，坐在那座古老的绿墓园里，头顶只覆着千千万万颗星星。黑暗的呼吸轻轻拂上他的脸颊。一个小小的疾窜的影子溜了过去。一只鸟高高地在那寰球之上，奇异而肃穆地啼了一声。他微微一颤，重新望进这间小小的、灯亮的屋子。
 
@@ -5417,7 +5472,7 @@ At last it seemed in the haunted quietness other thoughts came to him. A cloud, 
 
 ===Chinese===
 
-这里，也全然是一样莫名其妙的来来往往。一只苍蝇在他眼皮底下的桌面上爬着，步态不安，像一个活得比自己的时辰、也比大多数同伴都久的家伙。老鼠在空荡荡的厨房里奔窜尖叫。而在他四周，在无形的空气里，另一种生命的幢幢幻影来来去去，全不理会他纹丝不动的身体。他坠入了一种感官的昏沉，过了好一会儿，才渐渐觉察到窗上那奇异的、绵长的雨的叹息。他起身推开了窗。夜气涌了进来，带着雨水的寒意，带着尘埃的一点淡淡芳香。它把一切思绪抚平了一会儿。他回到椅子上。他要等雨势平息了再动身。……
+这里，也全然是一样莫名其妙的来来往往。一只苍蝇在他眼皮底下的桌面上爬着，步态不安，像一个活得比自己的时辰、也比大多数同伴都久的家伙。老鼠在空荡荡的厨房里奔窜尖叫。而在他四周，在无形的空气里，另一种生命的幢幢幻影来来去去，全不理会他纹丝不动的身体。他坠入了一种感官的昏沉，过了好一会儿，才渐渐觉察到窗上那奇异的、绵长的雨的叹息。他起身推开了窗。夜气涌了进来，带着雨水的寒意，带着尘埃的一点淡淡芳香。它把一切思绪抚平了一会儿。他回到椅子上。他要等雨势平息了再动身……
 
 午夜前一会儿，房门被轻轻地、极其小心地推开了，贝塔尼先生那张老脸，带着一种热切而锐利的审视，朝这灯亮的房间里望进来。他仿佛还在留神四周空墙之内最细微的声息，走近前来，隔着桌子俯下身，从眼镜后面凝视他朋友那张侧着的脸——那么安静，两手那么轻地搭在椅子扶手上，老人须得细看细察，才能从他沉沉的睡眠里辨出胸口缓慢而匀整的起伏。
 

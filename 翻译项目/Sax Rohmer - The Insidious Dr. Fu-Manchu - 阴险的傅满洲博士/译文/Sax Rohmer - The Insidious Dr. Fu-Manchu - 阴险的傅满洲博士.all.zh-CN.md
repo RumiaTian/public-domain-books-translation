@@ -888,7 +888,7 @@ He resumed his seat, smoking hard.
 ===Chinese===
 「可这些香笺是怎么回事？」
 
-「在我提到过的那个地区的沼泽森林里，有时能遇上一种珍稀的兰花，颜色近乎绿色，带着一股特异的香气。这股浓香我立刻便认了出来。我料想，杀害旅人的那个东西，正是被这种兰花引来的。你会注意到，这香气沾上什么便缠着什么不放，我怀疑用寻常的法子根本洗不掉。至少有过一回谋害克莱顿爵士未能得手——您可记得，上一次他就觉得书房里藏着什么东西？——打那以后，傅满洲便想出了香笺这一招。他手头或许存着一批这种绿色兰花——没准儿就是拿来喂那东西的。」
+「在我提到过的那个地区的沼泽森林里，有时能遇上一种珍稀的兰花，颜色近乎绿色，带着一股特异的香气。这股浓香我立刻便认了出来。我料想，杀害旅人的那个东西，正是被这种兰花引来的。你会注意到，这香气沾上什么便缠着什么不放，我怀疑用寻常的法子根本洗不掉。至少有过一回谋害克莱顿爵士未能得手——你可记得，上一次他就觉得书房里藏着什么东西？——打那以后，傅满洲便想出了香笺这一招。他手头或许存着一批这种绿色兰花——没准儿就是拿来喂那东西的。」
 
 ===Original===
 “What creature? How could any kind of creature have got into Sir Crichton’s room tonight?”
@@ -1030,7 +1030,7 @@ Nayland Smith passed me the evening paper and pointed to the above paragraph.
 “For ‘lascar’ read ‘dacoit,’ ” he said. “Our visitor, who came by way of the ivy, fortunately for us, failed to follow his instructions. Also, he lost the centipede and left a clue behind him. Dr. Fu-Manchu does not overlook such lapses.”
 
 ===Chinese===
-> 「今晨六时，河水警察在蒂尔伯里（Tilbury）外的泰晤士河中，捞起一具拉斯卡水手（lascar）的尸体，装束是半岛东方公司（P.O.）邮轮上惯见的样式。据推测，此人系离船时遭遇不测。」
+> 「今晨六时，河水警察在蒂尔伯里（Tilbury）外的泰晤士河中，捞起一具拉斯卡水手（lascar）的尸体，装束是半岛东方公司邮轮（P.O. boats）上惯见的样式。据推测，此人系离船时遭遇不测。」
 
 奈兰·史密斯把晚报递给我，指着上面那段文字。
 
@@ -1092,7 +1092,7 @@ Smith struck his right fist into the palm of his left hand and swore under his b
 The body lay prone upon the deal table﻿—this latest of the river’s dead﻿—dressed in rough sailor garb, and, to all outward seeming, a seaman of nondescript nationality﻿—such as is no stranger in Wapping and Shadwell. His dark, curly hair clung clammily about the brown forehead; his skin was stained, they told me. He wore a gold ring in one ear, and three fingers of the left hand were missing.
 
 ===Chinese===
-尸体俯卧在松木桌上——这是河里新近捞起的亡者——穿着粗劣的水手装束，外表看去是个国籍难辨的海员——这类人在沃平（Wapping）和沙德韦尔（Shadwell）一带本不稀罕。他深色的鬈发湿冷地黏在棕色的额头上；他们告诉我，他的皮肤已经泡得变了色。他一只耳朵上戴着一枚金环，左手三根手指不见了。
+尸体俯卧在松木桌上——这是河里新近捞起的亡者——穿着粗劣的水手装束，外表看去是个国籍难辨的海员——这类人在沃平（Wapping）和沙德韦尔（Shadwell）一带本不稀罕。他深色的鬈发湿冷地黏在棕色的额头上；他们告诉我，他的皮肤是染过色的。他一只耳朵上戴着一枚金环，左手三根手指不见了。
 
 ===Original===
 “It was almost the same with Mason.” The river police inspector was speaking. “A week ago, on a Wednesday, he went off in his own time on some funny business down St. George’s way﻿—and Thursday night the ten o’clock boat got the grapnel on him off Hanover Hole. His first two fingers on the right hand were clean gone, and his left hand was mutilated frightfully.”
@@ -1158,7 +1158,7 @@ He threw it down, and fell to pacing the room again.
 
 「你们是在哪儿发现他的——确切地点？」他问。
 
-「莱姆豪斯（Limehouse）河段——商业码头栈桥（Commercial Dock Pier）底下——整整一个钟头之前。」
+「莱姆豪斯河段（Limehouse Reach）——商业码头栈桥（Commercial Dock Pier）底下——整整一个钟头之前。」
 
 ===Original===
 “And you last saw him at eight o’clock last night?”﻿—to Weymouth.
@@ -1250,7 +1250,7 @@ Weymouth returned from the telephone.
 “The address is No. —﻿—﻿— Cold Harbor Lane,” he reported. “I shall not be able to come along, but you can’t miss it; it’s close by the Brixton Police Station. There’s no family, fortunately; he was quite alone in the world. His casebook isn’t in the American desk, which you’ll find in his sitting-room; it’s in the cupboard in the corner﻿—top shelf. Here are his keys, all intact. I think this is the cupboard key.”
 
 ===Chinese===
-「地址是寒港巷（Cold Harbor Lane）某某号。」他交代道。「我脱不开身陪您去了，不过那地方一找便着——就在布里克斯顿警局近旁。所幸他没有家眷；他在这个世上孑然一身。他的办案簿不在那张某式书桌里——桌子就在他起居室里——簿子在墙角的橱柜里，最上一层搁板。他的钥匙都在这儿，一把不少。我想这一把就是开橱柜的。」
+「地址是寒港巷（Cold Harbor Lane）某某号。」他交代道。「我脱不开身陪您去了，不过那地方一找便着——就在布里克斯顿警局近旁。所幸他没有家眷；他在这个世上孑然一身。他的办案簿不在那张美式书桌里——桌子就在他起居室里——簿子在墙角的橱柜里，最上一层搁板。他的钥匙都在这儿，一把不少。我想这一把就是开橱柜的。」
 
 ===Original===
 Smith nodded.
@@ -1662,7 +1662,7 @@ I ceased to pursue a train of thought which promised to lead to morbid depths, a
 ===Chinese===
 这一番口角过后约莫二十分钟，两个面目凶悍、水手装束的恶棍登上候着的马车，由韦茅斯探长陪同，驶进伦敦之夜的莽原深处。在我看来，这桩戏班式的营生颇有几分可笑——简直近乎孩子气——倘若不是狰狞的悲剧就潜伏在闹剧近旁，我本可以放声大笑一场。
 
-只消想到旅程尽头的某处正有傅满洲候着我们，便足以叫我冷静下来——傅满洲，任凭奈兰·史密斯所代表的全部力量与他为敌，他依然节节得手地推行着黑暗的图谋，就藏匿在这一片被如此勤勉巡弋的地段之内——傅满洲，我从未见过此人，他的名字却意味着难以名状的恐怖！也许今夜，我命中注定要会一会这位可怕的中国医生。
+只消想到旅程尽头的某处正有傅满洲候着我们，便足以叫我冷静下来——傅满洲，任凭奈兰·史密斯所代表的全部力量与他为敌，他依然节节得手地推行着黑暗的图谋，就藏匿在这一片被如此勤勉巡弋的地段之内——傅满洲，我从未见过此人，他的名字却意味着难以名状的恐怖！也许今夜，我命中注定要会一会这位可怕的中国博士。
 
 我不再顺着这条思路想下去——它分明要通向病态的深渊——转而留神去听史密斯正在说的话。
 
@@ -1804,7 +1804,7 @@ From the tone of his voice I knew that the night mystery of the Thames had claim
 
 「那就找个便当的地方放我们下去，」史密斯应道，「随后贴近了守着，把耳朵放得尖尖的。我们说不定得撒腿奔逃，所以千万别走远。」
 
-从他话音里我听出，泰晤士河这夜的秘密，又至少索去了一条人命。
+从他话音里我听出，泰晤士河的夜之神秘，至少又俘获了一位倾倒者。
 
 「微速前进。」传来赖曼的号令。「我们在斯通斯泰尔斯（Stone Stairs）靠岸。」
 
@@ -1964,7 +1964,7 @@ Fu-Manchu, from Smith’s account, in no way resembled this crouching apparition
 He was watching us.
 
 ===Chinese===
-照史密斯的说法，傅满洲的相貌同这个蹲行的鬼影毫无相似之处——这东西顶着骷髅似的面孔，步态柔软轻灵；但某种本能告诉我，我们循迹而来是对路的——这是那医生的一名仆役。这结论我如何得来，我说不明白；只是心里毫不动摇地认定，这是那个令人生畏的凶杀集团的一名党羽，眼看着那黄种人愈爬愈近、愈爬愈近，悄然无声，弓着身子，窥探着。
+照史密斯的说法，傅满洲的相貌同这个蹲行的鬼影毫无相似之处——这东西顶着骷髅似的面孔，步态柔软轻灵；但某种本能告诉我，我们循迹而来是对路的——这是那博士的一名仆役。这结论我如何得来，我说不明白；只是心里毫不动摇地认定，这是那个令人生畏的凶杀集团的一名党羽，眼看着那黄种人愈爬愈近、愈爬愈近，悄然无声，弓着身子，窥探着。
 
 他在监视我们。
 
@@ -2056,7 +2056,7 @@ Of his face, as it looked out at me over the dirty table, I despair of writing c
 
 他穿一领素净的黄袍，颜色几乎同他那光洁无毛的面皮一模一样。他的双手宽大、修长、瘦骨嶙峋；他指节朝上托着双手，尖尖的下巴便支在那双瘦手之上。他的额头脑门又高又阔，头顶覆着一层稀疏的、不灰不黄的头发。
 
-至于他那张隔着脏桌案朝我望过来的脸，我是写也写不像的。那是一张邪恶天使长的脸，全然被一双世间最诡谲的眼睛统摄着——再深的人心灵魂魄，那双眼睛也能照出来——它们又窄又长，微微上挑，莹莹的绿。但它们独一份的可怖，在于一层若有若无的薄膜（它令我想起鸟儿眼中的*membrana nictitans*，即瞬膜）：我猛然推开门时，它遮着那双眼睛；待我真正跨过门槛，它仿佛掀了起来，将那双眼睛满目的斑斓绿彩袒露无遗。
+至于他那张隔着脏桌案朝我望过来的脸，我是写也写不像的。那是一张邪恶天使长的脸，全然被一双有史以来映照人类灵魂的最诡谲的眼睛统摄着——它们又窄又长，微微上挑，莹莹的绿。但它们独一份的可怖，在于一层若有若无的薄膜（它令我想起鸟儿眼中的*membrana nictitans*，即瞬膜）：我猛然推开门时，它遮着那双眼睛；待我真正跨过门槛，它仿佛掀了起来，将那双眼睛满目的斑斓绿彩袒露无遗。
 
 ===Original===
 I know that I stopped dead, one foot within the room, for the malignant force of the man was something surpassing my experience. He was surprised by this sudden intrusion—yes, but no trace of fear showed upon that wonderful face, only a sort of pitying contempt. And, as I paused, he rose slowly to his feet, never removing his gaze from mine.
@@ -2448,7 +2448,7 @@ Smith smiled.
 
 史密斯笑了。
 
-「您是在纳闷，那片『教会阴云』究竟因何而起吧？」他提示道，「嘿，我们这位可敬的牧师朋友搅起的那场根深蒂固的偏见，到头来酿成的，正是义和团起事。」
+「你是在纳闷，那片『教会阴云』究竟因何而起吧？」他提示道，「嘿，我们这位可敬的牧师朋友搅起的那场根深蒂固的偏见，到头来酿成的，正是义和团起事。」
 
 ===Original===
 
@@ -2984,7 +2984,7 @@ I sat in Smith’s room that night for some time, he pacing the floor smoking an
 
 「这正是谜之所在。不过灌木林里那条死狗，大有文章。」
 
-「您当真以为，傅满洲的什么密使此刻就在壕沟之内？」
+「你当真以为，傅满洲的什么密使此刻就在壕沟之内？」
 
 「不可能，佩特里。你是在想暗道机关那一套。这儿没有。埃尔瑟姆把宅子每一英尺都丈量过了，连一个鼠洞都有下落；至于壕沟底下的地道——这宅子坐落在一整块坚实的罗马砖石建筑上，是哈德良（Hadrian）时代一座旧营盘的故址。我见过一份很古老的图纸，这地方旧称圆壕修道院（Round Moat Priory）。除了一道台阶，无门可入，也无路可出。那么，那条狗是怎么被弄死的？」
 
@@ -3316,7 +3316,7 @@ That day dragged slowly on. A party of us scoured the neighborhood for traces of
 “I think not,” he replied. “You see, unless we can prevail upon him, Eltham sails in a fortnight. So the Doctor has no time to waste. Furthermore, I have an idea that his arrangements are of such a character that they *must* go forward. He might turn aside, of course, to assassinate me, if opportunity arose! But we know, from experience, that he permits nothing to interfere with his schemes.”
 
 ===Chinese===
-「您在这里坐镇，难道不能促使傅满洲放弃他的计划么？」我问史密斯。
+「你在这里坐镇，难道不能促使傅满洲放弃他的计划么？」我问史密斯。
 
 「我想不能，」他答道，「你瞧，除非我们能劝转埃尔瑟姆，否则两周后他就要起航了。所以那位博士没有工夫可虚掷。再者，我总觉得他的种种布置，性质上是*非*推行下去不可的。当然，倘若机会来了，他也许会腾出手来把我暗杀了事！可我们从经验中知道，他绝不容任何事情干扰他的图谋。」
 
@@ -3576,8 +3576,6 @@ We all ran our best and swiftest. But Eltham outran us. Like a fury he tore at b
 
 「该死！它拖着伤腿，」史密斯嘶声道，「没它领路，无异于追一道影子！」
 
----
-
 ===Original===
 A few hours later the shrubbery yielded up its secret, a simple one enough: A big cask sunk in a pit, with a laurel shrub cunningly affixed to its movable lid, which was further disguised with tufts of grass. A slender bamboo-jointed rod lay near the fence. It had a hook on the top, and was evidently used for attaching the ladder.
 
@@ -3588,7 +3586,7 @@ A few hours later the shrubbery yielded up its secret, a simple one enough: A bi
 “It was the end of this ladder which Miss Eltham saw,” said Smith, “as he trailed it behind him into the shrubbery when she interrupted him in her father’s room. He and whomever he had with him doubtless slipped in during the daytime—whilst Eltham was absent in London—bringing the prepared cask and all necessary implements with them. They concealed themselves somewhere—probably in the shrubbery—and during the night made the cache. The excavated earth would be disposed of on the flowerbeds; the dummy bush they probably had ready. You see, the problem of getting *in* was never a big one. But owing to the ‘defenses’ it was impossible (whilst Eltham was in residence at any rate) to get *out* after dark. For Fu-Manchu’s purposes, then, a working-base *inside* Redmoat was essential. His servant—for he needed assistance—must have been in hiding somewhere outside; Heaven knows where! During the day they could come or go by the gates, as we have already noted.”
 
 ===Chinese===
-「埃尔瑟姆小姐看见的，正是这梯子的末端，」史密斯说，「她闯进父亲房间、惊动那人的当口，那人拖着梯子退进灌木林，露在外头的就是这一头。他连同随行的什么人，八成是白天——趁埃尔瑟姆去伦敦不在家时——溜进来的，把预制好的木桶和一切必需的家什一并带了进来。他们藏在什么地方——多半就在灌木林里——趁着夜色掘成了这处暗窖。掘出的土想必处理到了花坛上；那丛假灌木恐怕也是早就备好的。你瞧，*进*来的难题从来算不得大。可碍着那些『防御工事』，天黑之后便无法*出*去（至少埃尔瑟姆住在这里的时候如此）。如此一来，为傅满洲的用途计，雷德莫特*里头*的一处活动据点便必不可少。他的仆役——因为他需要帮手——必是藏身在外头某处；天知道在哪儿！白天他们尽可以从大门进出，这一点我们已经见识过了。」
+「埃尔瑟姆小姐看见的，正是这梯子的末端，」史密斯说，「她在父亲房间惊动那人的当口，那人拖着梯子退进灌木林，露在外头的就是这一头。他连同随行的什么人，八成是白天——趁埃尔瑟姆去伦敦不在家时——溜进来的，把预制好的木桶和一切必需的家什一并带了进来。他们藏在什么地方——多半就在灌木林里——趁着夜色掘成了这处暗窖。掘出的土想必处理到了花坛上；那丛假灌木恐怕也是早就备好的。你瞧，*进*来的难题从来算不得大。可碍着那些『防御工事』，天黑之后便无法*出*去（至少埃尔瑟姆住在这里的时候如此）。如此一来，为傅满洲的用途计，雷德莫特*里头*的一处活动据点便必不可少。他的仆役——因为他需要帮手——必是藏身在外头某处；天知道在哪儿！白天他们尽可以从大门进出，这一点我们已经见识过了。」
 
 ===Original===
 “You think it was the Doctor himself?”
@@ -3715,17 +3713,23 @@ Smith shook his head, and lighted the blackened briar.
 ===Chinese===
 
 我刚把这一条贴进本子里，奈兰·史密斯便推门而入，扑通一声陷进一张扶手椅中，隔着桌子与我相对而坐。我把剪报递给他看。
+
 「看在埃尔瑟姆的份上——还有那姑娘的份上，我倒挺欣慰，」这是他的评语。「可这标志着傅满洲又拿下一局！苍天啊！天谴为何迟迟不降临！」
-他扯着左耳，阴郁地凝视着壁炉里的火光。
-「这是什么？」他猛地问了一句，目光扫向那本剪贴簿。
-我一五一十地告诉了他。
-「哼！」他不耐烦地敲击着桌面。「中国人可不全都是那副德行，佩特里。但傅满洲是。老天！我宁肯折寿一年，也想弄明白他眼下究竟躲在何处！」
-「还没有线索？」
-「毫无头绪。真叫人恼火。过去这十天里，他连半点痕迹也没露过。」
-「兴许他已经离开英格兰了？」我猜测道。
+
+打从史密斯开始同这个我想是世人所曾交锋过的最诡谲的对手搏斗以来，他那张晒得黝黑的脸比以往任何时候都消瘦了。他站起身来，焦躁地在屋里踱来踱去，狠命往他的石楠木烟斗里塞着烟丝。
+
+「我见过莱昂内尔·巴顿爵士了，」他猝然说道；「长话短说，他把我嘲笑了一通！这几个月里我一直纳闷他去了哪儿，原来他一直待在埃及某处。他准是命带护身符，因为据他写给《泰晤士报》的那封信来看，他在西藏见识了傅满洲绝不愿西方世界知晓的事情；事实上，我想他已经找到了通往印度帝国大门的一个新锁眼！」
+
+早在很久以前，我们就把莱昂内尔·巴顿爵士的名字列入了那份名单——名单上的人，其性命都横亘在傅满洲与其目的达成之间。作为东方学家与探险家，这位无畏的旅行者曾第一个深入拉萨，曾三度化装朝圣潜入禁地麦加；而今他又把注意力重新转向了西藏——由此无异于亲手签下了自己的死刑执行令。
+
+「他活着回到了英格兰，这总算是个有希望的兆头吧？」我试探道。
+
 史密斯摇摇头，点燃了那只熏黑的石楠木烟斗。
+
 「英格兰眼下就是那张蛛网，」他答道。「蜘蛛只会静静蹲守。佩特里，我有时真感到绝望。莱昂内尔爵士这号人，压根儿没法照看。你真该去瞧瞧他在芬奇利的宅子。一座低矮敦实的院落，四周全被大树围得严严实实。潮湿得像沼泽，气味闻着像热带丛林。屋里的一切都乱七八糟。他今天才刚到，就在书房里办公、用膳（料想也在那儿歇息），那书房活像苏富比拍卖行刚经历过一场大地震。宅子里其余地方半像兽栏、半像马戏团。他雇了个贝都因马倌，一个华人贴身仆从，天晓得还招揽了些什么古怪人物！」
+
 「华人！」
+
 「不错，我亲眼见着了；是个斜眼的广东佬，他管人家叫奎。我瞧着就不顺眼。此外还有个名叫斯特罗扎的秘书，长着一副面目可憎的面孔。
 
 ===Original===
@@ -4342,7 +4346,7 @@ I was arranging my notes respecting the case of Sir Lionel Barton. They were hop
 
 那是花楸府双重惨案发生的次日夜晚。奈兰·史密斯同韦茅斯探长一道，在码头料理一桩神秘的查访，我则留在家里，续写我这份离奇的记事。而——为什么不坦白承认呢？——那些回忆叫我心惊。
 
-我正在整理关于莱昂内尔·巴顿爵士一案的笔记。这些笔记残缺得叫人绝望。比方说，我匆匆记下了下面几条疑问：——（1）勒罗瓦先生之死，与中国人奎之死、与斯特罗扎之死之间，可真有什么平行相似之处？（2）美卡拉（Mekara）的木乃伊下落如何？（3）凶手是怎样从一间上了锁的屋子里脱身的？（4）那只橡皮塞子作何用途？（5）奎为什么藏身花房？（6）那团绿雾究竟只是主观的幻象——克罗克斯特德（Croxted）想象出来的虚影——还是他当真看见了？
+我正在整理关于莱昂内尔·巴顿爵士一案的笔记。这些笔记残缺得叫人绝望。比方说，我匆匆记下了下面几条疑问：——（1）勒罗瓦先生之死，与中国人奎之死、与斯特罗扎之死之间，可真有什么平行相似之处？（2）梅卡拉（Mekara）的木乃伊下落如何？（3）凶手是怎样从一间上了锁的屋子里脱身的？（4）那只橡皮塞子作何用途？（5）奎为什么藏身花房？（6）那团绿雾究竟只是主观的幻象——克罗克斯特德（Croxted）想象出来的虚影——还是他当真看见了？
 
 ===Original===
 
@@ -4782,8 +4786,6 @@ Then—a complete blank.
 
 然后——一片彻底的空白。
 
----
-
 ===Original===
 My head throbbed madly; my brain seemed to be clogged—inert; and though my first, feeble movement was followed by the rattle of a chain, some moments more elapsed ere I realized that the chain was fastened to a steel collar—that the steel collar was clasped about my neck.
 
@@ -4826,7 +4828,7 @@ He stirred beneath my trembling hands.
 
 他在我颤抖的双手底下动了动。
 
-「谢天谢地！」我喃喃道；我不能否认，我的欢喜里掺着几分自私。因为，在那穿不透的黑暗中醒来，满心还萦着我做过的那个梦，一想到自己将孤身一人、戴着锁链，亲身高对那可怕的中国医生的肉身，我算是懂得了恐惧为何物。史密斯开始语无伦次地喃喃自语。
+「谢天谢地！」我喃喃道；我不能否认，我的欢喜里掺着几分自私。因为，在那穿不透的黑暗中醒来，满心还萦着我做过的那个梦，一想到自己将孤身一人、戴着锁链，亲身高对那可怕的中国博士的肉身，我算是懂得了恐惧为何物。史密斯开始语无伦次地喃喃自语。
 
 ===Original===
 “Sandbagged! … Look out, Petrie! … He has us at last! … Oh, Heavens!” … He struggled on to his knees, clutching at my hand.
@@ -4860,7 +4862,7 @@ He grasped my hand.
 ===Chinese===
 他紧紧握住我的手。
 
-「有两个中国人，穿着西装——老天，我头疼得厉害！——就在那写字间门口。他们用沙袋打了我们，佩特里——你想想！——光天化日之下，离斯特兰德大街（the Strand）一喊之遥的地方！我们被塞进汽车——一切就都完了，还没等——」他的声音低弱下去。「天哪！他们那一记敲得我真狠！」
+「有两个中国人，穿着西装——老天，我头疼得厉害！——就在那写字间门口。他们用沙袋打了我们，佩特里——你想想！——光天化日之下，离斯特兰德街（the Strand）一喊之遥的地方！我们被塞进汽车——一切就都完了，还没等——」他的声音低弱下去。「天哪！他们那一记敲得我真狠！」
 
 ===Original===
 “Why have we been spared, Smith? Do you think he is saving us for—”
@@ -5280,7 +5282,7 @@ We had exactly fourteen minutes in which to catch the last train to Waterloo; an
 “I couldn't determine. But at any rate, it stands close to the riverside. It should be merely a question of time to identify it. I shall set Scotland Yard to work immediately; but I am hoping for nothing. Our escape will warn him.”
 
 ===Chinese===
-「十一点五十一分到滑铁卢，」史密斯喘着气说，「那就是说，我们有三十九分钟过河、赶到他的旅馆。」
+「十一点五十一分到滑铁卢车站，」史密斯喘着气说，「那就是说，我们有三十九分钟过河、赶到他的旅馆。」
 
 「天哪，那宅子到底坐落在哪里？我们方才是往上游去，还是往下游去？」
 
@@ -5452,7 +5454,7 @@ I thought how each twinkling window denoted the presence of some bird of passage
 
 ===Chinese===
 
-火车误点了。当我们的出租马车驶出滑铁卢车站、开始向桥上爬去时，一百座教堂尖顶骤然响起午夜的钟声，圣保罗教堂的大钟凌驾于众响之上，与大本钟低沉的嗓音争鸣。
+火车误点了。当我们的出租马车驶出滑铁卢车站、开始向桥上爬去时，一百座教堂尖顶骤然响起午夜的钟声，圣保罗大教堂的大钟凌驾于众响之上，与大本钟低沉的嗓音争鸣。
 
 我从车窗望出去，隔着河，只见伦敦最大的几家大客栈灯火灼灼，巍然高踞于河滨大道（the Embankment）之上——那地方，千百桩惨剧的渊薮——万家灯火汇成一片小小的星座。我的目光从标示公共餐厅的柔和灯焰向上望去，望向那数百个星子般的亮点——那便是这些巨厦客栈里一间间私人客房的标记。
 
@@ -5684,7 +5686,7 @@ He switched off the light.
 
 「只知道今天人家告诉我的——说他是某个激进政治团体的代理人。」
 
-「你能回不丹去，正与他的利益相悖。换一个更好糊弄的代理人，对他更为相宜。所以，除非您绝对听从我的指令，否则您永远休想离开英国！」
+「您能回不丹去，正与他的利益相悖。换一个更好糊弄的代理人，对他更为相宜。所以，除非您绝对听从我的指令，否则您永远休想离开英国！」
 
 ===Original===
 
@@ -5902,8 +5904,6 @@ Smith made a choking noise, and fell back, swooning in my arms.
 
 史密斯喉头哽响一声，向后仰倒，晕厥在我的臂弯里。
 
----
-
 ===Original===
 
 When, later, we stood looking down upon the mutilated thing which had been brought in from where it fell, Smith showed me a mark on the brow—close beside the wound where his bullet had entered.
@@ -5950,7 +5950,7 @@ He grasped Smith’s hand.
 
 「伊洛瓦底江（Irrawaddy）上那一案，你不是对我说起过么？」我问。
 
-「说起过，」他答道，「我也知道你在想什么。伊洛瓦底江船队的汽船，顶层甲板上都罩着波纹铁皮的棚顶。『科拉西』号（Colassie）从下面一层甲板驶过时，那塔格匪必定正伏在上头。」
+「说起过，」他答道，「我也知道你在想什么。伊洛瓦底江船队的汽船，顶层甲板上都罩着波纹铁皮的棚顶。那名科拉西水手从下面一层甲板走过时，那塔格匪必定正伏在上头。」
 
 ===Original===
 
@@ -6592,19 +6592,25 @@ That was an electric moment.
 
 ===Chinese===
 
-就在那一刹那，废船猛地剧烈颠簸了一下，我脚下一绊，在那屏息凝神的一瞬间，直直俯视着下方黑暗中泛着微光的水面。我踩滑了脚，若非侥幸一把抓住了平台搭架，险些一头栽进泰晤士河里。
-待站稳脚跟，我踏上梯子的第一级横档，迅速向下爬去。我发觉史密斯正在沾满泥浆的甲板上等着我。
-「稳住！」他在我耳边嘶声提醒。「底下有人在走动！」
-我们伫立倾听。涨涌的潮水正凄清地拍击着这艘古老旧船的舷侧，但脚下的舱房里却听不见半点动静。我们等待了片刻；接着，穿过漆黑一团的夜色，史密斯摸索着走向一处凸起的舱面建筑，那里显然设有着通往底舱的扶梯。
-他警惕地碰了碰我的手，我便尾随其后。我们摸到了扶梯口，史密斯握着我的手，开始缓缓拾级而下，我则一步一步摸索着前行。
-扶梯很短，梯脚挂着一副门帘。门帘后透出一束明亮的灯光。我们停住脚步，屏气敛息。
-旋即，史密斯以一种猎豹般骤然发难的身形，猛地掀开门帘，我们双双跃入舱内，举枪瞄准。
-「举起手来！」史密斯厉喝一声。
-舱房正中摆着一张桌子，桌子上方悬挂着一盏油灯。坐在这张桌旁奋笔疾书的，是一个身穿素色华服长袍的高大男子。
-面对我们这番突如其来的闯入，他既没有惊跳起来，执笔的手也未曾发颤。他极从容地写完了正在落笔的那个字，随后缓缓搁下毛笔，抬起头来。
-正是傅满洲博士！
-我原以为自己对这场会面已做足了心理准备；可当这一刻真正降临，我的心口猛地一阵恶心发紧，一股奇异的寒意仿佛死死扼住了我的咽喉。
-他比我想象中更加高大，身形瘦削，双肩却古怪地佝偻着。他的前额宽阔伟岸，高耸在一双泛着绿光的眼睛之上，那双眼眸极具磁力，蒙着一层奇异的薄膜般的翳障，内里却燃烧着一股不自然的幽火。他的面孔带着陈旧羊皮纸般的蜡黄色，除了一撇下垂的髭须和几绺稀疏的下巴短须外，寸草不生。他头戴一顶小圆帽，帽顶缀有一颗珊瑚顶珠。
+就在那一刹那，废船猛地剧烈颠簸了一下，我脚下一绊，在那屏息凝神的一瞬间，俯视着下方划破黑暗、泛着微光的水面。我踩滑了脚，若非双手死死抓住了最上一级横档，那一瞬间多半就已宣告我在对抗傅满洲的战斗中走到了尽头。即便如此，也是死里逃生。我觉察到有一样东西从我裤后袋里滑了出去，可梯子古怪的吱呀声、废船吃力的呻吟声，以及浪花拍打搭架的哗哗声，吞没了我的左轮手枪坠入河中时的落水声。
+
+我想我当时脸色颇为惨白，随后便到甲板上与史密斯会合。他目睹了我方才的险情，只是——
+
+「我们必须冒这个险，」他在我耳边低语道。「眼下绝不能回头了。」
+
+他一头扎进半明半暗之中，朝船舱走去，我只得紧随其后。
+
+下到扶梯底部，我们完全走进了从那间奇特舱室门口倾泻出来的灯光里。那里被布置成了一间实验室。我瞥见架子上摆满了大大小小的罐子与瓶子，一张桌子上杂乱地堆着科学器皿、曲颈瓶、盛有活体生物的奇形怪状的试管，以及种种仪器——其中有些样式我生平闻所未闻。我还看见光秃秃的木地板上散落着书册、纸张和一卷卷羊皮纸。接着，史密斯的嗓音压过四周嘈杂的声响，锐利而威严地响起：
+
+「你已经在我的枪口下了，傅满洲博士！」
+
+因为傅满洲正坐在桌旁。
+
+那一刻他所呈现出的画面，至今仍固执地盘踞在我的记忆里。他身披黄色长袍，那张面具般富于智识的脸俯在桌上那堆纷乱的奇异物件中间，高阔的额头在头顶罩灯的光亮下熠熠生辉，那双蒙着翳障、反常的绿眼睛抬起来望着我们——他宛如一个从谵妄之境走出来的人物。然而最令人惊骇的是，他本人以及他周围的一切，竟与我身陷铁链、躺在囚室时出现在眼前的那幅梦境图景几乎一模一样！
+
+屋里几只大罐子中装着解剖标本。空气里浮着一缕淡淡的鸦片气味；在傅满洲当作长榻坐着的一堆软垫上，一只小小的狨猴正拨弄着其中一个坐垫的流苏，上蹿下跳、吱吱喳喳地叫个不停。
+
+那是令人神经绷紧如触电的一刻。
 
 ===Original===
 
@@ -6627,23 +6633,34 @@ There, below, in that groaning hulk, I knew more of icy terror than any of our m
 ===Chinese===
 
 我原已做好了应付一切变故的准备——除了眼前真正发生的这一幕。
-博士那张奇伟而邪恶的面孔上，没有流露出丝毫的情绪波动。眼睑在那对蒙翳的双眼上微微眨动，在摇晃的吊灯下，眼眸中的绿意宛如翡翠般幽幽发亮。
-「晚上好，史密斯先生，」他开口道，操着那种古怪而喉音浓重的英语，但其吐字咬音之精准教人毛骨悚然。「晚上好，佩特里医生。」
-史密斯手里的左轮手枪始终瞄准着这位身材高大的华人脑袋。
-「双手放在桌上！」他厉声喝令。
-傅满洲博士笑了起来。那是种可怕的冷笑，毫无欢意，微妙而残忍。
-「您太富有戏剧性了，史密斯先生，」他轻声说道。「您未免把事情想得太理所当然了。您当真以为能在这儿——孤身一人将我诱捕吗？」
-「我知道你并非孤身一人，」史密斯厉声道。「这艘废船上无疑藏着达寇匪徒。但我的弟兄就在外头，这条船已被团团包围。你是我的俘虏了，傅满洲博士！」
-那名华人修长纤细的手指在桌面上轻轻敲击。
-「您是个勇士，史密斯先生，」他低语道。「这一点我一向予以首肯。但您手头的消息却极其闭塞。外头根本没有您的人马。你们是独自前来的——就你们两个人。你们是凭着一个女奴的消息找上门来的，而那女奴竟愚蠢到了以为自己能瞒天过海欺骗傅满洲。」
-这番话宛如一记实打实的重锤砸在我心头。卡拉曼娜！难道她出卖了我们？
-史密斯没有退缩。
-「一派胡言，」他冷冷地说。
-「这句句是实情，」傅满洲平静地答复。「那姑娘一直被人盯着。是我准许她偷走那张字条；是我准许她与您的朋友佩特里医生接头。我甚至准许她自以为是在帮他。那份情报之所以透露给她，正是为了在今夜将二位引诱到这里。」
-「那么你自己钻进了自己的圈套！」史密斯冷冷地说。「我的枪口正对着你。动一动手指，我就开枪！」
-傅满洲博士叹了口气。
-「您还是不明白，」他说。「二位从村子里一路过来，自始至终都有人尾随。我的仆从已将这地方严密包围。你们插翅难逃。既然如此，又何必逼我下达将二位处决的命令呢？」
-我深知他说的是实话。沼泽地的死寂，我们一路走来的孤立无援，全都是假象。我们被包围了！
+
+博士那张奇伟而邪恶的面孔上，没有流露出丝毫情绪。眼睑在蒙翳的双眼上微微一颤，那抹绿意刹那间明亮起来，旋即又覆上一层薄翳。
+
+「举起手来！」史密斯厉声喝道，「别耍花招。」他的声音因激动而发颤。「这场戏唱完了，傅满洲。佩特里，找点什么东西把他捆起来。」
+
+我上前来到史密斯身旁，正要从狭窄的门口越过他。废船在我们脚下像活物般蠕动着，呻吟、吱呀作响——河水拍打着腐朽的木船体，发出无尽凄凉的声响。
+
+「举起手来！」史密斯不容置疑地命令道。
+
+傅满洲缓缓举起双手，那张冷漠的脸上浮起一丝笑意——一丝毫无欢意、唯有威胁的笑，露出一口整齐而发黄的牙齿，可那双蒙翳的眼睛却依旧毫无生气，呆滞而非人。
+
+他轻声开口，语调带着丝丝气音。
+
+「我奉劝佩特里医生，动步之前先往身后瞥上一眼。」
+
+史密斯那双锐利的灰眼睛一刻也未离开说话之人。闪亮的枪管纹丝未动。可我飞快地回头越过肩头一瞥——硬生生把一声纯粹出于恐怖的尖叫咽了回去。
+
+一张凶恶的麻子脸，龇着狼一般的尖牙，一双黄疸般的眼睛斜睨着我，离我不过两英寸。一只精瘦的棕色手臂，筋腱像绳索般虬结暴起，正握着一把月牙形的弯刀，刀锋悬在我的颈静脉上方不到一英寸处。我只要稍一动弹，便立时毙命；我毫不怀疑，那柄可怕的兵器只要一挥，便能把我的头颅从脖子上砍下来。
+
+「史密斯！」我声音嘶哑地耳语道，「别回头。看在上帝份上，继续拿枪指着他。可有一名达寇匪徒把刀架在我咽喉上了！」
+
+直到这时，史密斯的手才头一回颤抖了一下。但他的目光丝毫未从傅满洲博士那张恶毒而毫无表情的脸上移开。他死死咬紧牙关，两腮的肌肉棱角毕露。
+
+我想，在我作出这可怕发现之后的那片沉寂，不过持续了短短几秒钟。可于我而言，每一秒都像一场漫长的凌迟。
+
+就在底下，在这艘呻吟不止的废船里，我体会到了比先前任何一次与这个杀人团伙交锋都更刺骨的冰冷恐惧；一个念头在我脑中突突搏动：那姑娘出卖了我们！
+
+「您以为我独自一人？」傅满洲轻描淡写地说。「我的确是独自一人。」
 
 ===Original===
 
@@ -6669,26 +6686,40 @@ A guttural word of command from Fu-Manchu, and we left the cabin, with its evil 
 ===Chinese===
 
 然而，当我们闯入之时，那张面无表情的蜡黄面具上却未曾掠过丝毫惧色。
-「但我忠心耿耿的仆从一路尾随着你们，」他补了一句。「我很感激他。史密斯先生，这盘棋的胜算，我看该归我了吧？」
-史密斯没有接茬。他的手指在扳机上微微颤动。
-「咱们还是讲讲理吧，」博士说。「我在此地还有诸多大业要操持，而二位总叫我烦心。不过我并不记恨二位。你们二位都是有才干之人，是不成多得的敌手。我可以向二位开出条件。」
-「条件！」史密斯倒吸一口凉气。
-「条件。二位放下兵器。二位以名誉担保，从此不再插手干预我的大计。作为回报，我放二位一条生路，准许二位安然无恙地从这里离开。」
-「那要是不答应呢？」
-「死，」傅满洲博士语气平淡地说。
-舱房里陷入了一片沉寂。油灯轻轻晃荡，在那张黄色面孔上投下一道道阴影，那面容如此平静，透着一股叫人不寒而栗的笃定。
-「史密斯，」我低语道，「别听他的。这是圈套。」
-「绝非圈套，」博士说，那双奇异的眼眸直直凝视着我。「我的诺言一诺千金。问问史密斯先生吧，他知晓我的为人。」
-「我绝不与你谈任何条件！」史密斯咬牙切齿地说道。「你是个杀人凶手，是个淬毒的恶魔。倘若我今夜命丧于此，自会有人替我复仇！」
-「这么说，您选择死路了？」傅满洲的声音轻柔如丝。
-「我选择就地将你击毙在座椅上！」
-「您办不到，」博士心平气和地说。「瞧瞧二位身后吧。」
-我深知这是引诱我们回头的诡计，但身旁暗藏强敌的预感实在过于强烈，我终究忍不住回头瞥了一眼。
-一张狰狞丑陋的黝黑面孔正从门帘缝里窥探进来。那是一名达寇匪徒，赤裸的上身涂满油脂，在微光中泛亮，正蓄势待扑。
-「史密斯！」我大吼一声。
-就在那一刹那，油灯被熄灭了！
-骤然降临的黑暗将我们彻底吞没。我对着黑暗盲目开了一枪，震耳欲聋的枪声瞬间充斥了狭窄的舱室。
-一只手死死扼住了我的喉咙。我用左拳猛击出去，顿感拳头结结实实砸在了一张人脸上，脖颈上的钳制随之松开。紧接着，我便被人从身后一把拽住，狠狠掀翻在地板上。
+
+「不过我忠实的仆从一路尾随着你们，」他又补充道。「我得谢谢他。史密斯先生，我看这一局的筹码，该算归我了吧？」
+
+史密斯没有作答。我猜他此刻正飞快地转动脑筋。傅满洲抬起手去抚摸那只狨猴——它顽皮地跳上了他的肩头，蹲伏在那里，发出尖哨般的叫声冲我们嘲弄。
+
+「别动！」史密斯凶狠地说。「我警告你！」
+
+傅满洲保持着手举在半空。
+
+「冒昧问一句，您是怎么找到我这处隐居之所的？」他问道。
+
+「打从天亮起，这艘废船就一直在监视之下，」史密斯厚着脸皮撒谎道。
+
+「哦？」博士那双蒙翳的眼睛清亮了一瞬。「而且今天您还逼得我烧了一座宅子，又抓了我手下一个人。我向您道贺。哪怕用蝎子鞭抽打，她也是绝不会背叛我的。」
+
+那柄闪亮的大弯刀离我的脖颈如此之近，我想，刀刃与血管之间连一张信纸都塞不进去；可听见他这番话，我的心却跳得更加狂乱了。
+
+「眼下是个僵局，」傅满洲说。「我有个提议。我料想您是绝不会相信我的任何诺言的？」
+
+「我绝不信，」史密斯干脆利落地答道。
+
+「因此，」这个中国人接着说，唯独偶尔逸出的一记喉音，才稍稍破了他一口无可挑剔的英语，「我只好相信您的诺言。对于这舱房之外您有多少人手，我一无所知；我想，您对我的底细也同样一无所知。那么，就由我这位缅甸朋友和佩特里医生走在前头，您和我跟在后面。我们横穿沼泽走出去，比方说三百码。届时您把手枪放在地上，并以名誉担保不再去动它。我还需要您保证，在我原路退回之前，您不向我采取任何行动。我和我这位好仆从就此撤离，待约定的时间一满，您便可自行其是。同意吗？」
+
+史密斯迟疑了一下，随即道：
+
+「达寇匪徒也必须把他的刀留下，」他提出条件。傅满洲再次露出了他那邪恶的微笑。
+
+「同意。由我带路吗？」
+
+「不！」史密斯厉声道。「佩特里和达寇匪徒打头；然后是你；我断后。」
+
+傅满洲用喉音发出一声简短的命令，我们便离开了这间弥漫着恶臭、充斥着解剖标本与奇异仪器的舱房，按约定的次序登上甲板。
+
+「爬梯子会不大方便，」傅满洲说。「佩特里医生，我相信您的诺言，相信您会恪守约定。」
 
 ===Original===
 
@@ -6712,20 +6743,36 @@ I have said that the hulk lay off a sort of promontory. East and west, then, we 
 ===Chinese===
 
 「我答应，」我说，这两个字几乎叫我窒息。
-我们攀上起伏摇晃的木梯，都登上了栈桥，随即快步穿过滩涂，那个华人始终在史密斯的左轮手枪近距离威逼之下。
-除了我们仓促的脚步声和靴子踩在烂泥中的湿软噗嗤声，寂静的长夜里听不见一丝声响。明月高悬在万里无云的晴空中，给这片荒原披上了一层银辉。正前方远处，洛氏村舍的那抹孤灯隔着滩涂微茫闪烁。
-「在我们抵达那些村舍之前，」史密斯警告那达寇匪徒道，「你绝不许试图跟上来。否则我就开枪，绝不会打偏。」
-那怪物默不作声，只是在栈桥上一动不动地挺立着，在银白色的水面上勾勒出一道漆黑的剪影。
-我们加快脚步疾行，呼吸变得短促而痛苦。舱房里那惊心动魄一幕带来的神经紧绷，此刻正激起一阵肉体上的剧烈反噬，一股可怕的脱力感悄然爬满了我的四肢百骸。
-「佩特里，」史密斯开口道，语调紧绷而生硬，「我们能捡回一条命全仗奇迹。但他决不会善罢甘休。他定会把我们追杀到底。」
-「他曾许下过诺言，」我喘着气说。
-「诺言！」史密斯冷笑了一声。「也许他表面上守诺；但他自会另寻途径。那人根本就不是人。他兼具三个天才的大脑，却长着一颗爬虫的灵魂。」
-我们一路跋涉，随着接近村舍，沼泽逐渐让位于坚实的泥土。然而遭人追猎的危机感却挥之不去。要说人家当真会放任我们平平安安从那处魔窟里脱身走人，简直到不可思议。
-「别回头，」史密斯低声咕哝。「只管往前走。」
-我们大概走出了四分之一英里，身后荒凉的滩涂那头，冷不丁传来了一声悠长低沉的呼哨。
-在我们的右翼某处，竟立刻有人呼应了一声！
-史密斯猝然停下脚步。在月色下，他的脸色一片惨白。
-「被包抄了！」他耳语道。「那个毒物食言了！」
+
+我们攀上起伏摇晃的木梯，全都登上了栈桥，随即迈步穿过滩涂，那个中国人始终在史密斯左轮手枪的近距离威逼之下。那只狨猴绕着我们的脚边忽而向前蹿跳，忽而嬉戏着跑回，来来去去。那名达寇匪徒全身只围着一块深色兜裆布，提着他的大弯刀走在我身旁，不时用嗜血的目光瞥我一眼。我敢说，秋夜的明月从未在这地方照见过如此奇景。
+
+「我们就在这里分手吧，」傅满洲说，又对他的随从吩咐了一句。
+
+那人把刀扔在了地上。
+
+「搜他的身，佩特里，」史密斯吩咐道。「他可能还藏着第二把。」
+
+博士表示同意；我便伸手在那人单薄的衣物上摸索了一遍。
+
+「现在搜傅满洲的身。」
+
+我也照办了。我生平从未在任何人身上体会过如此强烈的厌恶感。我打了个寒噤，仿佛触碰到了一条剧毒的爬虫。
+
+史密斯扔下了他的左轮手枪。
+
+「我咒骂自己是个守信的蠢货，」他说。「就算我当场把你一枪毙命，也没人能质疑我的正当权利。」
+
+我太了解史密斯了，从他强自压抑的激愤嗓音里我听得出：傅满洲博士此刻之所以能逃脱应有的天谴，全仗他毫不迟疑地接受了我朋友的诺言，并深信他必会恪守。尽管他是个魔鬼，我却钦佩他的胆色；因为这一切，他自己想必也心知肚明。
+
+博士转过身，带着达寇匪徒往回走去。奈兰·史密斯接下来的举动令我大吃一惊。正当我在心里默默感谢上帝让我脱险之际，我的朋友却开始脱起上衣、硬领和马甲来。
+
+「把值钱东西揣进兜里，你也照做，」他嘶哑地低声道。「我们胜算渺茫，不过咱俩身子骨都还算结实。今晚，佩特里，我们实打实地得拔腿逃命了。」
+
+我们活在一个太平时代，很少有人会落到要靠双脚快慢来保命的地步。听到史密斯这番话，我刹那间便明白，今晚等待我们的正是这样的命运。
+
+我先前说过，那艘废船泊在一处类似海角的地段外。东西两面，我们便全无指望；南面是傅满洲。就在我们卸下沉重衣物、开始朝北狂奔的当口，达寇匪徒那诡异的暗号声在夜空中响起，旋即得到了回应——又得到了另一声回应。
+
+「至少三个，」史密斯嘶声道；「三个带着武器的达寇匪徒。毫无希望了。」
 
 ===Original===
 
@@ -6748,24 +6795,37 @@ But I recovered myself. Bare feet pattered close upon our heels, and panting bre
 
 ===Chinese===
 
-「把手枪拿着，」我叫喊道。「史密斯，这——」
-「不，」他咬着牙厉声打断。「身为东方的大英帝国臣仆，行事准则是：『哪怕粉身碎骨，也当守信践诺！』佩特里，我看咱们未必能挨到那些村舍了。只能撒腿跑了！」
-我们拔腿飞奔。
-身后再次响起了那非人的凄厉呼号，如今这声音已有好几处嗓音在附和，在空旷死寂的沼泽上空阴森回荡。前方村舍的灯火仿佛在嘲弄般遥不可及。
-透过昏暗的夜色，我瞧见数道黑影正穿插拦截在我们的去路上。幽灵仿佛从泥土里直接钻出来一般。达寇匪徒正在收网。
-「并肩在一块儿！」史密斯喊道。「朝大门冲！」
-一道黑影从我左侧的水沟里一跃而出。一把寒光闪闪的利刃贴着我的面颊擦空划过。我抡起左轮手枪盲目砸过去，顿感沉重的金属枪管狠狠砸在了骨头上。那汉子伴着一声闷哼栽倒在地，但重击的反震力险些将兵器从我手中震飞。
-史密斯跑在我身前半个身位。当我踉跄前冲时，瞧见两个从高耸的沼泽草丛中窜出的人影一把揪住了他。他被二人扑倒在地，拼死扭打搏斗。
-我立刻纵身扑入战团。我倒握住枪管，运足全身力气将枪托狠狠砸向其中一名袭击者的光头。那人顿时像泄了气的皮囊般瘫软倒地。
-另一名达寇匪徒松开史密斯，宛如龇牙咧嘴的野猫般扑向我。他手中利刃寒芒闪烁。我试图转动手枪迎敌，但他那钢丝般的十指却死死扣住了我的手腕。
-我们在月光下扭打晃动，他嘴里呼出的污浊热气直喷我的脸颊。我感到自己的气力在渐渐不支。利刃正缓缓逼近我的喉管。
-就在这时，史密斯的双臂一把钳住了那人的膝弯，猛然用力一掀，将他重重摔翻在地。眨眼间史密斯便骑跨在他身上，敏捷而毫无怜悯地一拧颈骨，彻底叫他断了气。
-史密斯踉踉跄跄地挣扎起身，气喘如牛。
-「快跑！」他气喘吁吁地催促。「更多人追上来了！」
-我们俩谁也不敢回头。一码又一码，我们并肩狂奔。我的心口仿佛要炸裂开来，腿部肌肉阵阵剧痛。终于，那座空荡荡的村舍已近在眼前，可对于我而言，再迈出三码竟宛如横跨三英里般难如登天。我脚下一绊，险些跌倒。
-「老天爷！」史密斯虚弱地惊呼了一声。
-但我勉强稳住了身形。赤脚踩踏地面的噗嗤声紧随在我们的脚后跟上，那粗重的喘息声表明，即便强如傅满洲麾下的猎犬，被我们这搏命的冲刺速度折腾得也颇为吃力。
-「史密斯，」我低语道，「看前头。有人！」
+「把手枪拿上，」我喊道。「史密斯，这——」
+
+「不，」他咬着牙厉声打断。「大英帝国驻东方的臣仆向来奉行一条准则：『哪怕丢了性命，也当守信践诺！』我想不必担心他们拿这把枪来对付我们。傅满洲向来回避闹出响动的手段。」
+
+于是我们循着早先来时的路往回狂奔。距离第一座建筑——一所空置的村舍——大约有一英里，再往前四分之一英里才有住着人家的屋舍。
+
+除了傅满洲的达寇匪徒之外，我们撞见半个活人的机会几乎等于零。
+
+起初我们跑得还算从容，因为真正决定我们生死的，是后半英里。我知道，紧追在我们身后的那些职业杀手跑起来快如美洲豹；我不敢让自己的思绪停留在那些手持雪亮弯刀的黄色身影上。好长一段路，我们俩谁也没有回头。
+
+我们一直跑，一直跑——默默地，咬牙死撑地。
+
+接着，史密斯倒抽了一口凉气，向我示警了不妙的兆头。
+
+我也该回头看一眼吗？是的。那种骇人的魔力令人无法抗拒。
+
+我飞快地越过肩头瞥了一眼。
+
+这一生我都绝不会忘记自己所见的那一幕。追兵中有两名达寇匪徒已经把其余同伙远远甩在身后，此刻距我们竟然不到三百码。
+
+他们看上去与其说是人，不如说是可怕的野兽，弓着身子向前猛冲，脑袋古怪地微微仰起。即便隔着那么远，即便只是这痛苦而仓促的一瞥，我仍看见皎洁的月光映在他们龇出的白牙上，也映在那些月牙形的弯刀上。
+
+「拼命冲吧，」史密斯气喘吁吁地说。「我们得想法子闯进那所空村舍。这是唯一的机会。」
+
+我年轻时从不算什么长跑好手；史密斯如何，我不敢断言。但我确信，接下来那半英里我们跑出的速度，便是放在顶尖好手面前也绝不丢人。我们俩再也没回头看过一眼。一码又一码，我们并肩向前死命奔跑。我的心脏仿佛要炸裂开来，双腿肌肉阵阵剧痛。终于，那所空村舍已进入视野，而我却到了这般田地：再多跑三码，竟显得像跑三英里一样遥不可及。有一次我脚下还绊了一下。
+
+「我的天哪！」史密斯虚弱地低呼一声。
+
+但我稳住了身形。赤脚踏地的啪嗒声紧咬在我们脚后跟上，粗重的喘息声表明，即便强如傅满洲麾下的猎犬，也被我们这搏命的配速逼得颇为吃力。
+
+「史密斯，」我低声道，「看前头。有人！」
 
 ===Original===
 
@@ -7589,7 +7649,7 @@ In some respects I was nonplussed; but, frankly, I think Inspector Weymouth cons
 “Too late!” rapped my friend. “Jump in a taxi and pick up two good men to leave for China at once! Then go and charter a special to Tilbury to leave in twenty-five minutes. Order another cab to wait outside for me.”
 
 ===Chinese===
-「『安达曼』号——第二个！」他突然说。「韦茅斯，去蒂尔伯里的头班车几点？」
+「*『安达曼』号——第二*，」他突然说。「韦茅斯，去蒂尔伯里的头班车几点？」
 
 「芬乔奇街（Fenchurch Street）五点二十二分那班。」这位苏格兰场人员应声答道。
 
@@ -7625,7 +7685,7 @@ Smith nodded grimly.
 
 史密斯面色凝重地点了点头。
 
-「印度大麻（*Cannabis indica*），」我说，「也就是印度大麻。人家给您下的就是这个药。我毫不怀疑，您现在又恶心又渴得厉害，肌肉酸痛，尤其是三角肌。我想您服下的至少有十五格令（约合1克）。」
+「印度大麻（*Cannabis indica*），」我说——「也就是印度麻。人家给您下的就是这个药。我毫不怀疑，您现在又恶心又渴得厉害，肌肉酸痛，尤其是三角肌。我想您服下的至少有十五格令（约合1克）。」
 
 ===Original===
 Smith stopped his perambulations immediately in front of West, looking into his dulled eyes.
@@ -7693,7 +7753,7 @@ He laughed shortly.
 ===Chinese===
 「这个中国人，」史密斯向他保证，「是他那个时代最大的新奇事物。现在您能从贝阿德·泰勒的记述里认出自己的症状了吧？」
 
-「韦斯特先生的陈述，」我说，「同莫罗那部论《大麻幻觉》（*Hashish Hallucinations*）的书里好几段如出一辙。只是傅满洲，我想，才会想到用印度大麻。不过我怀疑那是不是纯的印度大麻。无论如何，它起了安眠药的作用——」
+「韦斯特先生的陈述，」我说，「同莫罗那部论《大麻幻觉》（*Hashish Hallucinations*）的书里好几段如出一辙。只有傅满洲，我想，才会想到用印度大麻。不过我怀疑那是不是纯的印度大麻。无论如何，它起了安眠药的作用——」
 
 ===Original===
 “And drugged Mr. West,” interrupted Smith, “sufficiently to enable Fu-Manchu to enter unobserved.”
@@ -7721,7 +7781,7 @@ Smith pulled out his watch. “That,” he said rapidly, “I cannot delay to ex
 It was with my mind in a condition of unique perplexity that I hurried with Nayland Smith into the cab which waited and dashed off through the streets in which the busy life of London just stirred into being. I suppose I need not say that I could penetrate no farther into this, Fu-Manchu’s latest plot, than the drugging of Norris West with hashish? Of his having been so drugged with Indian hemp﻿—that is, converted temporarily into a maniac﻿—would have been evident to any medical man who had heard his statement and noted the distressing aftereffects which conclusively pointed to Indian hemp poisoning. Knowing something of the Chinese doctor’s powers, I could understand that he might have extracted from West the secret of the combination by sheer force of will whilst the American was under the influence of the drug. But I could not understand how Fu-Manchu had gained access to locked chambers on the third story of a building.
 
 ===Chinese===
-我怀着一种前所未见的困惑心境，同奈兰·史密斯匆匆上了那辆候着的马车，一路疾驰，穿过条条街衢——伦敦的繁忙生活才刚刚在这些街道上苏醒。我想，对于傅满洲博士这桩最新的阴谋，我所能参透的至多是给诺里斯·韦斯特下了大麻这一点，此外便无须多说了吧？至于他是被印度大麻麻醉的——也就是说，一时变成了狂人——任何一个听过他的陈述、又注意到那些恼人后遗症状的医生，都一看便知：种种症状明白无误地指向印度大麻中毒。我对这位中国医生的能耐略知一二，因此能够理解：趁这个美国人受药物支配之际，他完全可能纯凭意志之力，从韦斯特身上榨出那转字密码的秘密。可我无法理解的是，傅满洲究竟是怎么进入一幢楼房三层上着锁的寓所的。
+我怀着一种前所未见的困惑心境，同奈兰·史密斯匆匆上了那辆候着的马车，一路疾驰，穿过条条街衢——伦敦的繁忙生活才刚刚在这些街道上苏醒。我想，对于傅满洲博士这桩最新的阴谋，我所能参透的至多是给诺里斯·韦斯特下了大麻这一点，此外便无须多说了吧？至于他是被印度大麻麻醉的——也就是说，一时变成了狂人——任何一个听过他的陈述、又注意到那些恼人后遗症状的医生，都一看便知：种种症状明白无误地指向印度大麻中毒。我对这位中国博士的能耐略知一二，因此能够理解：趁这个美国人受药物支配之际，他完全可能纯凭意志之力，从韦斯特身上榨出那转字密码的秘密。可我无法理解的是，傅满洲究竟是怎么进入一幢楼房三层上着锁的寓所的。
 
 ===Original===
 “Smith,” I said, “those bird tracks on the windowsill﻿—they furnish the key to a mystery which is puzzling me.”
@@ -7773,8 +7833,6 @@ I reviewed in my mind the creatures gruesome and terrible which surrounded the C
 「*『安达曼』号——第二*，」我说。「她这话是什么意思？」
 「你还没悟过来吗？」马车拐进车站时，史密斯兴奋地喊道。「东方航运公司的『安达曼』号，趁下一班潮水就要从蒂尔伯里启航，开往中国各口岸。我们要找的人是个二等舱乘客。我这就发电报让他们推迟开船，专车不出四十分钟便能把我们送到码头。」
 
----
-
 ===Original===
 Very vividly I can reconstruct in my mind that dash to the docks through the early autumn morning. My friend being invested with extraordinary powers from the highest authorities, by Inspector Weymouth’s instructions the line had been cleared all the way.
 Something of the tremendous importance of Nayland Smith’s mission came home to me as we hurried on to the platform, escorted by the stationmaster, and the five of us﻿—for Weymouth had two other C.I.D. men with him﻿—took our seats in the special.
@@ -7782,7 +7840,7 @@ Off we went on top speed, roaring through stations, where a glimpse might be had
 
 ===Chinese===
 直到今日，我仍能在脑海里十分清晰地重建那个初秋清晨直奔码头的那一路疾驰。我的朋友身负最高当局赋予的非常权力，奉韦茅斯探长的指令，铁路一路为我们清了道。
-我们在站长陪同下匆匆登上站台，一行五人——韦茅斯探长还带着另外两名刑事部（C.I.D.）侦探——在专车里落了座；直到这时，奈兰·史密斯这项使命干系何等重大，我才多少真切地体会到。
+我们在站长陪同下匆匆登上站台，一行五人——韦茅斯探长还带着另外两名刑侦科（C.I.D.）侦探——在专车里落了座；直到这时，奈兰·史密斯这项使命干系何等重大，我才多少真切地体会到。
 专车以最高速度开动，轰鸣着穿过一座座车站，月台上满脸讶异的职员一瞥而过——在这条线路上，专车可是件稀罕事。在我们经过之前，一切寻常的行车安排尽数停让；抵达蒂尔伯里所用的时间，我毫不怀疑，足可创下一项纪录。
 
 ===Original===
@@ -7831,7 +7889,7 @@ I may have neglected opportunities﻿—later, you shall judge if I did so﻿—
 
 ===Chinese===
 另一桩，是我躺在温莎附近那座宅子的地窖里时，显现于我眼前的那个奇异的幻象。事后我才想到，它带着几分酷似大麻幻觉的特征。莫非我们那一次也被人下了印度大麻？印度大麻（*Cannabis indica*）是一种凶险的麻醉品，凡行医之人无不了然；而傅满洲对这味药物的通晓，远远走在我们迟缓的科学前头。韦斯特的遭遇已经证明了这么多。
-我或许错失过一些机会——日后诸位自会评断我是否如此——一些为西方世界撷取几分隐秘东方奇诡知识的机会。也许将来某个时候，我还能弥补自己的过失。也许那些智慧——傅满洲所囤积的智慧——已永远失传。然而，至少尚存一缕部分留存于世的可能；我也并未全然绝望，有朝一日，要为这份我们与这位中国医生打交道的记录，写出一部科学的续篇。
+我或许错失过一些机会——日后诸位自会评断我是否如此——一些为西方世界撷取几分隐秘东方奇诡知识的机会。也许将来某个时候，我还能弥补自己的过失。也许那些智慧——傅满洲所囤积的智慧——已永远失传。然而，至少尚存一缕部分留存于世的可能；我也并未全然绝望，有朝一日，要为这份我们与这位中国博士打交道的记录，写出一部科学的续篇。
 
 ## XXI / XXI
 
@@ -8311,7 +8369,7 @@ Dr. Fu-Manchu felt for the pulse of the boy whom a moment since I had pronounce
 Then all the wonders I had heard of this man became possible, and with an awe which any other physician who had examined Aziz must have felt, I admitted him a miracle-worker. For as I watched, all but breathless, the dead came to life! The glow of health crept upon the olive cheek﻿—the boy moved﻿—he raised his hands above his head﻿—he sat up, supported by the Chinese doctor!
 
 ===Chinese===
-于是，我听说过的关于此人的种种奇事，一下子都变得可信了；怀着任何一位检查过阿齐兹的医生都必会生出的敬畏，我承认他是位创造奇迹的人。因为我眼看着——几乎屏住了呼吸——死者复活了！健康的红润爬上那橄榄色的脸颊——男孩动了——他双手举过头顶——他在那位中国医生的扶持下坐了起来！
+于是，我听说过的关于此人的种种奇事，一下子都变得可信了；怀着任何一位检查过阿齐兹的医生都必会生出的敬畏，我承认他是位创造奇迹的人。因为我眼看着——几乎屏住了呼吸——死者复活了！健康的红润爬上那橄榄色的脸颊——男孩动了——他双手举过头顶——他在那位中国博士的扶持下坐了起来！
 
 ===Original===
 Fu-Manchu touched some hidden bell. A hideous yellow man with a scarred face entered, carrying a tray upon which were a bowl containing some steaming fluid, apparently soup, what looked like oaten cakes, and a flask of red wine.
@@ -8454,8 +8512,6 @@ Conversation lapsed, until, just as the cab turned into the station, Smith said:
 「三年了吗？」
 「大约。」
 「啊！」
-
----
 
 ===Original===
 We reached the station in time to secure a non-corridor compartment to ourselves, and to allow Smith leisure carefully to inspect the occupants of all the others, from the engine to the guard's van. He was muffled up to the eyes, and he warned me to keep out of sight in the corner of the compartment. In fact, his behavior had me bursting with curiosity. The train having started:
@@ -8626,7 +8682,7 @@ Mr. Henderson had fallen in a swoon to the floor of the vault.
 ===Chinese===
 我们手忙脚乱地替这活人褪去死人的装裹，萨瑟里闷叫一声，坐了起来，用一双半呆滞的眼睛四下里望了望，又倒了下去。「天哪！」史密斯喊道。
 「不要紧了，」我说，同时还有余裕注意到，自己的嗓音已然换上了一副职业腔调。「眼下只需要我随身酒壶里的一点白兰地。」
-「医生，您眼下可有两位病人了，」我的朋友劈口说道。
+「医生，你眼下可有两位病人了，」我的朋友劈口说道。
 亨德森先生已昏厥过去，倒在了墓室的地上。
 
 ===Original===
@@ -8733,7 +8789,7 @@ It was the weirdest moment of the night wherein we heard that newly buried man s
 萨瑟里虚弱地开了腔。
 「诸位先生，」他说，「看来我是从死里被救回来了。」
 那是这一夜里最诡谲的一刻：我们竟听着这个新近入土的人，从坟墓的泥土中开口说话。
-「是啊，」史密斯缓缓答道，「你也逃脱了那份命运——天知道已有多少天才遭了同样的毒手。那个黄色社团眼下正缺一位萨瑟里，不过我有理由相信，三年前傅满洲博士曾到过德国；因此，纵然不去拜谒您那位大约正当其时猝然殒命的日耳曼伟大对手之墓，我也敢于断言：他们手里已经有一位冯·洪贝尔（Von Homber）了。而中国那个未来派集团，最懂得怎样*驱使*人为它效力！」
+「是啊，」史密斯缓缓答道，「您也逃脱了那份命运——天知道已有多少天才遭了同样的毒手。那个黄色社团眼下正缺一位萨瑟里，不过我有理由相信，三年前傅满洲博士曾到过德国；因此，纵然不去拜谒您那位大约正当其时猝然殒命的日耳曼伟大对手之墓，我也敢于断言：他们手里已经有一位冯·洪伯了。而中国那个未来派集团，最懂得怎样*驱使*人为它效力！」
 
 ## XXIV / XXIV
 
@@ -8909,7 +8965,7 @@ My feet sinking in the rich pile of the carpet, I came through the gloom of the 
 
 她竖起手指示意噤声；随即招手要我过去。
 
-双脚陷进地毯厚密的绒毛里，我穿过那大间居所的幽暗，走进那一方光亮，与卡拉曼娜并肩站定，低头端详那少年。正是阿齐兹，她的弟弟；以西方学问的判断力而论他已是死人，全凭那中国医生匪夷所思的力量，才在那死亡般的迷醉中维系着生机。
+双脚陷进地毯厚密的绒毛里，我穿过那大间居所的幽暗，走进那一方光亮，与卡拉曼娜并肩站定，低头端详那少年。正是阿齐兹，她的弟弟；以西方学问的判断力而论他已是死人，全凭那中国博士匪夷所思的力量，才在那死亡般的迷醉中维系着生机。
 
 ===Original===
 “Be quick,” she said; “be quick! Awaken him! I am afraid.”
@@ -8975,7 +9031,7 @@ Her thoughts were all for the boy; and her solicitude touched me. I again examin
 
 「你让他从我们指缝里溜掉了！」我急促地说。「你答应过帮我们擒他——给我们捎信——可你一拖再拖，拖到——」
 
-「不，」她说；「不！」又一把抓住我的手臂。「啊！他这不是正慢慢缓过来吗？您肯定没弄错？」
+「不，」她说；「不！」又一把抓住我的手臂。「啊！他缓过来得是不是太慢了？你肯定没弄错？」
 
 她的心思全在那少年身上；她这份牵挂令我动容。我再次检查阿齐兹——我忙碌的行医生涯中最异乎寻常的病人。
 
@@ -9093,7 +9149,7 @@ Nayland Smith jerked his thumb toward the curtain.
 At that, and before we could utter a word, Weymouth stepped to the draped door. He was a man who drove straight at his goal and saved reflections for subsequent leisure. I think, moreover, that the atmosphere of the place (stripped as it was it retained its heavy, voluptuous perfume) had begun to get a hold upon him. He was anxious to shake it off; to be up and doing.
 
 ===Chinese===
-「我已经把那少年送到车站赖曼的房间里去了，」他说。「分区警医会照看他，直到您赶到，佩特里医生。眼下一切就绪。汽艇就停在码头外，这地方的每一面都在监视之中。咱们要抓的人在哪儿？」
+「我已经把那少年送到警署赖曼的房间里去了，」他说。「分区警医会照看他，直到您赶到，佩特里医生。眼下一切就绪。汽艇就停在码头外，这地方的每一面都在监视之中。咱们要抓的人在哪儿？」
 
 他从口袋里掏出一副手铐，询问似的扬起眉毛。四下无声无息——他前来逮捕的那个鬼魅般的中国人没有半点动静——这让他满腹狐疑。
 
@@ -9139,7 +9195,6 @@ The air was hot, steamy, and loaded with a smell as of rotting vegetation. I won
 我正被人扛着走过一条光线幽暗、隧道般的地方——像只口袋似的，横搭在一个缅甸人的肩头。他个子不大，却显然毫不费力地驮着我这副不轻的躯体。一阵要命的恶心攫住了我，但这一番粗手粗脚的折腾，倒把我折腾得恢复了知觉。我的手脚都被捆得结结实实。我像一条湿毛巾似的软软垂挂着：我感到，这缕在我体内摇曳复燃的、饱受折磨的生命之火，用不了多久便将最终熄灭。
 
 空气灼热、湿闷，弥漫着一股草木腐烂般的气味。我不明白，扛我的这个人在穿过这一间间似乎是地窖的地方时，为何那样小心翼翼，绝不肯碰触任何一样看着不干不净的滋生之物，只在那一个个臃肿怪异的形体之间迂回绕行，赤裸的棕色双脚抬起来时，轻巧得像猫一般。
----
 
 ===Original===
 He passed under a low arch, dropped me roughly to the ground and ran back. Half stunned, I lay watching the agile brown body melt into the distances of the cellars. Their walls and roof seemed to emit a faint, phosphorescent light.
@@ -9149,7 +9204,6 @@ He passed under a low arch, dropped me roughly to the ground and ran back. Half 
 他钻过一道低矮的拱门，把我往地上一撂，撂得毫不客气，转身便跑了回去。我给摔得半晕，躺在那里，眼看着那具矫捷的棕色身影消融在地窖深处的暗影里。四壁和窖顶仿佛泛着一层幽幽的磷光。
 
 「佩特里！」前方某处传来一个虚弱的声音。……「是你吗，佩特里？」
----
 
 ===Original===
 It was Nayland Smith!
@@ -9159,13 +9213,11 @@ It was Nayland Smith!
 是奈兰·史密斯！
 
 「史密斯！」我喊道，挣扎着想坐起来。可那阵剧烈的恶心压倒了我，险些叫我当场昏厥过去。
----
 
 ===Original===
 I heard his voice again, but could attach no meaning to the words which he uttered. A sound of terrific blows reached my ears, too. The Burman reappeared, bending under the heavy load which he bore. For, as he picked his way through the bloated things which grew upon the floors of the cellars, I realized that he was carrying the inert body of Inspector Weymouth. And I found time to compare the strength of the little brown man with that of a Nile beetle, which can raise many times its own weight. Then, behind him, appeared a second figure, which immediately claimed the whole of my errant attention.
 ===Chinese===
 我又听见了他说话的声音，可他吐出的字句，我一个也听不出意思来。一阵惊天动地的撞击声也传进我耳中。那缅甸人再度出现，被背负的重物压弯了腰。因为，就在他从地窖地面那些臃肿之物中间择路穿行时，我看清了：他背的是韦茅斯探长那不省人事的躯体。我竟然还有余暇去把这棕色小个子的膂力，比作能举起数倍于自身体重之物的尼罗河圣甲虫。接着，他身后又出现了第二条身影，登时把我涣散的注意力整个攫了过去。
----
 
 ===Original===
 “Fu-Manchu!” hissed my friend, from the darkness which concealed him.
@@ -9175,7 +9227,6 @@ It was indeed none other than Fu-Manchu﻿—the Fu-Manchu whom we had thought t
 「傅满洲！」我的朋友在遮蔽着他的黑暗中嘶声喊道。
 
 果然不是别人，正是傅满洲——正是那个我们原以为已经动弹不得的傅满洲。这个中国人心机的深不可测、他胆气的精纯高绝，作为两桩惊人事实，硬生生地砸进了我的意识里。
----
 
 ===Original===
 He had assumed the appearance of a drugged opium-smoker so well as to dupe me﻿—a medical man; so well as to dupe Karamanèh﻿—whose experience of the noxious habit probably was greater than my own. And, with the gallows dangling before him, he had waited﻿—played the part of a lure﻿—whilst a body of police actually surrounded the place!
@@ -9185,7 +9236,6 @@ I have since thought that the room probably was one which he actually used for o
 他把一个吸足鸦片的瘾君子烟客的模样装得那样逼真，连我这行医的都被瞒过了；连卡拉曼娜（Karamanèh）都被瞒过了——她对这个恶癖的阅历，只怕比我还深。而且，绞架分明已悬在他眼前，他却按兵不动——甘当诱饵——彼时一队警察实际上已把那地方团团围住！
 
 我后来琢磨，那间屋子多半真是他纵欲抽鸦片用的，那道陷阱机关，原是为了在他昏醉不省人事的当口保护他自己。
----
 
 ===Original===
 Now, holding a lantern above his head, the deviser of the trap whereinto we, mouselike, had blindly entered, came through the cellars, following the brown man who carried Weymouth. The faint rays of the lantern (it apparently contained a candle) revealed a veritable forest of the gigantic fungi﻿—poisonously colored﻿—hideously swollen﻿—climbing from the floor up the slimy walls﻿—climbing like horrid parasites to such part of the arched roof as was visible to me.
@@ -9195,25 +9245,21 @@ Fu-Manchu picked his way through the fungi ranks as daintily as though the disto
 此刻，这陷阱的设计者——我们像老鼠一般盲目闯入的正是他布下的机关——提着一盏灯笼举过头顶，跟在背着韦茅斯的那个棕色汉子后面，穿过地窖而来。灯笼的微光（里面点的显然是一支蜡烛）映出一片名副其实的巨型真菌之林——色调毒艳——臃肿得骇人——从地面攀上黏滑的四壁——又像狰狞的寄生之物，攀向我视野所及的那一带拱顶。
 
 傅满洲在真菌的队列间择路而行，那份轻巧讲究，仿佛这些畸形臃肿的东西个个都长着蝰蛇的脑袋似的。
----
 
 ===Original===
 The resounding blows which I had noted before, and which had never ceased, culminated in a splintering crash. Dr. Fu-Manchu and his servant, who carried the apparently insensible detective, passed in under the arch, Fu-Manchu glancing back once along the passages. The lantern he extinguished, or concealed; and whilst I waited, my mind dully surveying memories of all the threats which this uncanny being had uttered, a distant clamor came to my ears.
 ===Chinese===
 我先前留意到的、一直未曾停歇的那阵震耳撞击声，到末了轰然一声，化作木屑纷飞的巨响。傅满洲博士和他的仆人——后者背着那显然已人事不省的探长——钻进了拱门之下，傅满洲回头朝通道那头望了一眼。灯笼被他熄了，或是藏了起来；我等着，昏沉的脑海里一一掠过这个可怕人物发出过的种种威胁，就在这时，一阵遥远的喧嚣传进我耳中。
----
 
 ===Original===
 Then, abruptly, it ceased. Dr. Fu-Manchu had closed a heavy door; and to my surprise I perceived that the greater part of it was of glass. The will-o’-the-wisp glow which played around the fungi rendered the vista of the cellars faintly luminous, and visible to me from where I lay. Fu-Manchu spoke softly. His voice, its guttural note alternating with a sibilance on certain words, betrayed no traces of agitation. The man’s unbroken calm had in it something inhuman. For he had just perpetrated an act of daring unparalleled in my experience, and, in the clamor now shut out by the glass door I tardily recognized the entrance of the police into some barricaded part of the house﻿—the coming of those who would save us﻿—who would hold the Chinese doctor for the hangman!
 ===Chinese===
-接着，喧嚣戛然而止。傅满洲博士关上了一扇厚重的门；叫我吃惊的是，这扇门大半竟是玻璃的。萦绕在真菌四周的鬼火般的幽光，把地窖深处的景致映得微微发亮，我躺在原地也能望见。傅满洲柔声说起话来。他的嗓音，喉音之间在某些字眼上换作一缕咝咝的气音，听不出一丝激动的痕迹。这人那份纹丝不乱的镇定，里头有种非人的东西。因为他刚刚干下了我一生的阅历中无可比拟的胆大妄为之事；而隔着玻璃门被关在外面的那阵喧嚣里，我才迟迟醒悟：那是警察攻进了宅子某处路障——是来救我们的人到了——是要把这个中国医生捆去交给绞刑手的人到了！
----
+接着，喧嚣戛然而止。傅满洲博士关上了一扇厚重的门；叫我吃惊的是，这扇门大半竟是玻璃的。萦绕在真菌四周的鬼火般的幽光，把地窖深处的景致映得微微发亮，我躺在原地也能望见。傅满洲柔声说起话来。他的嗓音，喉音之间在某些字眼上换作一缕咝咝的气音，听不出一丝激动的痕迹。这人那份纹丝不乱的镇定，里头有种非人的东西。因为他刚刚干下了我一生的阅历中无可比拟的胆大妄为之事；而隔着玻璃门被关在外面的那阵喧嚣里，我才迟迟醒悟：那是警察攻进了宅子某处路障——是来救我们的人到了——是要把这个中国博士捆去交给绞刑手的人到了！
 
 ===Original===
 “I have decided,” he said deliberately, “that you are more worthy of my attention than I had formerly supposed. A man who can solve the secret of the Golden Elixir (I had not solved it; I had merely stolen some) should be a valuable acquisition to my Council. The extent of the plans of Mr. Commissioner Nayland Smith and of the English Scotland Yard it is incumbent upon me to learn. Therefore, gentlemen, you live﻿—for the present!”
 ===Chinese===
 「我已断定，」他不紧不慢地说，「你比我从前的估计更值得我垂注。一个能参破金丹（Golden Elixir）之秘的人（我何曾参破；我不过是偷了一些），理当成为我议事会里一宗宝贵的进项。专员奈兰·史密斯先生与英国苏格兰场图谋的规模，我有责任摸个清楚。所以，诸位，你们活着——眼下还活着！」
----
 
 ===Original===
 “And you’ll swing,” came Weymouth’s hoarse voice, “in the near future! You and all your yellow gang!”
@@ -9223,13 +9269,11 @@ Then, abruptly, it ceased. Dr. Fu-Manchu had closed a heavy door; and to my sur
 「你也一样要上绞架，」韦茅斯沙哑的嗓音传来，「就在不远的将来！你，还有你那帮黄皮匪党，统统一样！」
 
 「但愿不至于。」回答平心静气。「我手下的人大半都已脱身：有的已扮作拉斯卡水手上了邮轮；其余的也各循门路离去了。啊！」
----
 
 ===Original===
 That last word was the only one indicative of excitement which had yet escaped him. A disk of light danced among the brilliant poison hues of the passages﻿—but no sound reached us; by which I knew that the glass door must fit almost hermetically. It was much cooler here than in the place through which we had passed, and the nausea began to leave me, my brain to grow more clear. Had I known what was to follow I should have cursed the lucidity of mind which now came to me; I should have prayed for oblivion﻿—to be spared the sight of that which ensued.
 ===Chinese===
 那最后一个字，是他到此为止唯一泄露出一分激动的言辞。一小圆盘似的光点在通道那毒艳的斑斓色彩间跳动——却没有任何声响传到我们这里；由此我明白，那扇玻璃门必定密合得近乎不透空气。这里比我们方才穿过的地方凉快得多，恶心渐渐退去，我的头脑也愈发清明。倘若我知道接下来将发生什么，我定会咒骂此刻降临于我的这份神志清明；我定会祈求昏昧——祈求上苍饶过我，别让我目睹随后那一幕。
----
 
 ===Original===
 “It’s Logan!” cried Inspector Weymouth; and I could tell that he was struggling to free himself of his bonds. From his voice it was evident that he, too, was recovering from the effects of the narcotic which had been administered to us all.
@@ -9243,13 +9287,11 @@ But the cry beat back upon us in that enclosed space and seemed to carry no fart
 「洛根！」他喊道。「洛根！这边——*救命！*」
 
 可喊声在那个封闭的空间里撞回到我们自己身上，仿佛怎么也传不出这牢狱无形的高墙。
----
 
 ===Original===
 “The door fits well,” came Fu-Manchu’s mocking voice. “It is fortunate for us all that it is so. This is my observation window, Dr. Petrie, and you are about to enjoy an unique opportunity of studying fungology. I have already drawn your attention to the anaesthetic properties of the *lycoperdon*, or common puffball. You may have recognized the fumes? The chamber into which you rashly precipitated yourselves was charged with them. By a process of my own I have greatly enhanced the value of the puffball in this respect. Your friend, Mr. Weymouth, proved the most obstinate subject; but he succumbed in fifteen seconds.”
 ===Chinese===
 「这门关得严实。」傅满洲的声音带着讥诮。「它如此严实，对我们大家都是件幸事。这就是我的观察窗，佩特里医生，你马上就要享有一次研究真菌学的绝佳机会了。我早已提请你注意过马勃（*lycoperdon*，即普通马勃菌）的麻醉性能。那股烟气，你或许已经认出来了？你们贸然闯入的那间屋子，里面就饱蓄着它。经我自己的一道工序，我已把马勃在这方面的效用大为增进。你的朋友韦茅斯先生被证明是最难缠的试验对象；但他也不过在十五秒之内便屈服了。」
----
 
 ===Original===
 “Logan! Help! *Help!* This way, man!”
@@ -9259,13 +9301,11 @@ Something very like fear sounded in Weymouth’s voice now. Indeed, the situatio
 「洛根！救命！*救命！*这边，伙计！」
 
 此刻韦茅斯的嗓音里透出一种近乎恐惧的东西。的确，这局面诡异得几乎不似真实。一队人已进入了最远处的那些地窖，为首一个提着一支电光袖珍灯。那道冷硬的白光从一簇簇臃肿的灰色真菌跳到另一些形状如噩梦、色彩毒艳夺目的真菌上。那带着讲堂腔的讥诮声音继续说道：
----
 
 ===Original===
 “Note the snowy growth upon the roof, Doctor. Do not be deceived by its size. It is a giant variety of my own culture and is of the order *empusa*. You, in England, are familiar with the death of the common housefly﻿—which is found attached to the windowpane by a coating of white mold. I have developed the spores of this mold and have produced a giant species. Observe the interesting effect of the strong light upon my orange and blue amanita fungus!”
 ===Chinese===
 「请留意窖顶那雪白的滋生之物，医生。不要被它的个头蒙骗。那是我自行培育的巨型变种，属虫霉（*empusa*）一类。你们在英国的人，想必熟悉普通家蝇的死状——人们发现它们被一层白霉裹住，粘在窗玻璃上。我把这种霉的孢子培育壮大，造出了一个巨型种。再请观察强光打在我的橙蓝二色鹅膏菌（*amanita*）上的效果，颇有意味！」
----
 
 ===Original===
 Hard beside me I heard Nayland Smith groan, Weymouth had become suddenly silent. For my own part, I could have shrieked in pure horror. *For I knew what was coming.* I realized in one agonized instant the significance of the dim lantern, of the careful progress through the subterranean fungi grove, of the care with which Fu-Manchu and his servant had avoided touching any of the growths. I knew, now, that Dr. Fu-Manchu was the greatest fungologist the world had ever known; was a poisoner to whom the Borgias were as children﻿—and I knew that the detectives blindly were walking into a valley of death.
@@ -9275,13 +9315,11 @@ Then it began﻿—the unnatural scene﻿—the saturnalia of murder.
 我听见奈兰·史密斯就在我身旁发出一声呻吟，韦茅斯则骤然哑了声。至于我自己，简直要出于纯粹的恐怖而尖叫出来。*因为我已然知道接下来是什么。*在一瞬间的极度痛苦中，我恍然明白了那盏昏灯的全部含义，明白了在地底真菌之林中一路小心穿行的含义，明白了傅满洲和他的仆人为何那样当心、绝不肯碰触任何一株滋生之物的含义。我此刻明白了：傅满洲博士是旷古未有的大真菌学家；在他的面前，波吉亚家族（the Borgias）辈的投毒者直如孩童——我也明白了，那群侦探正蒙着眼，一步步走进一座死亡之谷。
 
 随后，它开始了——那违背天理的一幕——那场杀戮的狂欢。
----
 
 ===Original===
 Like so many bombs the brilliantly colored caps of the huge toadstool-like things alluded to by the Chinaman exploded, as the white ray sought them out in the darkness which alone preserved their existence. A brownish cloud﻿—I could not determine whether liquid or powdery﻿—arose in the cellar.
 ===Chinese===
 那白光在黑暗中逐一搜寻出那中国人提到过的、形如巨型毒伞的东西，它们色彩斑斓的菌盖便如一颗颗炸弹般炸裂开来——唯有那黑暗，才维系着它们的存在。一团褐色的云雾在地窖里腾起——我分辨不清它是液态还是粉状。
----
 
 ===Original===
 I tried to close my eyes﻿—or to turn them away from the reeling forms of the men who were trapped in that poison-hole. It was useless:
@@ -9291,31 +9329,26 @@ I must look.
 我竭力想闭上眼睛——或是把目光从那些困在那毒窟里、跌跌撞撞的人影上挪开。没有用：
 
 我必须看。
----
 
 ===Original===
 The bearer of the lamp had dropped it, but the dim, eerily illuminated gloom endured scarce a second. A bright light sprang up﻿—doubtless at the touch of the fiendish being who now resumed speech:
 ===Chinese===
 提灯的人已把灯摔落在地，可那幽光诡照的昏暗只延续了不到一秒。一道亮光倏然亮起——无疑是那个魔鬼般的人物伸手点亮的，此刻他又开口了：
----
 
 ===Original===
 “Observe the symptoms of delirium, Doctor!” Out there, beyond the glass door, the unhappy victims were laughing﻿—tearing their garments from their bodies﻿—leaping﻿—waving their arms﻿—were become *maniacs*!
 ===Chinese===
 「请观察谵妄的症状，医生！」玻璃门外，在那一边，那些不幸的受害者正在狂笑——撕扯着身上的衣衫——蹦跳着——挥舞着手臂——都已变成了*疯子*！
----
 
 ===Original===
 “We will now release the ripe spores of giant *empusa*,” continued the wicked voice. “The air of the second cellar being supercharged with oxygen, they immediately germinate. Ah! it is a triumph! That process is the scientific triumph of my life!”
 ===Chinese===
 「现在，我们要放出巨型虫霉（*empusa*）的成熟孢子了。」那邪恶的声音继续道。「第二间地窖的空气里饱充着氧气，孢子一入其中便立即发芽。啊！这是一大成功！那道工序，是我一生中科学上的最大成功！」
----
 
 ===Original===
 Like powdered snow the white spores fell from the roof, frosting the writhing shapes of the already poisoned men. Before my horrified gaze, *the fungus grew*; it spread from the head to the feet of those it touched; it enveloped them as in glittering shrouds.﻿ ﻿…
 ===Chinese===
 白色的孢子如研成粉末的雪，从窖顶纷纷坠落，给那些已然中毒、辗转翻滚的人形覆上一层白霜。在我惊骇欲绝的注视下，*那真菌生长起来*；它从它触及之人的头顶蔓延到脚底；把他们裹进一层闪闪发亮的裹尸布似的东西里。……
----
 
 ===Original===
 “They die like flies!” screamed Fu-Manchu, with a sudden febrile excitement; and I felt assured of something I had long suspected: that that magnificent, perverted brain was the brain of a homicidal maniac﻿—though Smith would never accept the theory.
@@ -9432,7 +9465,7 @@ He turned to the cowering girl—who shrank away from him in pitiful, abject ter
 ===Chinese===
 傅满洲注视着我们，昏暗的光线里——我的眼睛已渐渐适应了这光线——他那变了色的牙齿隐约可辨。
 
-「佩特里医生，」他说，「您将做我在中国的宅邸里尊贵的客人。您将协助我给化学来一场革命。史密斯先生，恐怕您对我的计划所知之多，已超出我原先认为您可能探得的限度；我很急于知道，您有没有心腹同谋。凡您记不起的地方，凡我的档案和铁丝刑衣无能为力的地方，韦茅斯探长的记性或许更为可靠。」
+「佩特里医生，」他说，「您将做我在中国的宅邸里尊贵的客人。您将协助我给化学来一场革命。史密斯先生，恐怕您对我的计划所知之多，已超出我原先认为您可能探得的限度；我很急于知道，您有没有心腹同谋。凡您记不起的地方，凡我的锉刀和铁丝刑衣无能为力的地方，韦茅斯探长的记性或许更为可靠。」
 
 他转向那个瑟瑟发抖的姑娘——她正满怀可怜的、卑怯的恐怖，缩着身子躲开他。
 
@@ -9514,7 +9547,6 @@ He was thinking, as I was, of Weymouth.
 「我的天哪！」他呻吟道。「我的天哪！」
 
 他心里想着的，和我心里想着的一样，是韦茅斯。
----
 
 ===Original===
 And when, an hour later, the police boat located us (on the mud-flats below Greenwich) and we heard that the toll of the poison cellars was eight men, we also heard news of our brave companion.
@@ -9524,7 +9556,6 @@ And when, an hour later, the police boat located us (on the mud-flats below Gree
 一个钟头后，警方巡逻艇找到了我们（在格林尼治下游的泥滩上）；我们得知毒物地窖夺走了八条人命，同时也听到了我们那位勇敢同伴的消息。
 
 「就在后面那片雾里，长官，」负责指挥的赖曼探长报告道，嗓音怎么也镇定不住，「有一种瘆人的嚎叫，还有一阵阵的大笑——往后好几个星期，我夜夜都要梦见那笑声——」
----
 
 ===Original===
 Karamanèh, who nestled beside me like a frightened child, shivered; and I knew that the needle had done its work, despite Weymouth’s giant strength.
@@ -9538,13 +9569,11 @@ Smith swallowed noisily.
 史密斯咕咚一声，重重咽了口唾沫。
 
 「求上天保佑，那条河已经吞了那个黄撒旦，」他说。「只要能亲眼看见他那耗子般的尸身挑在抓钩尖上，我情愿折寿一年！」
----
 
 ===Original===
 We were a sad party that steamed through the fog homeward that night. It seemed almost like deserting a staunch comrade to leave the spot﻿—so nearly as we could locate it﻿—where Weymouth had put up that last gallant fight. Our helplessness was pathetic, and although, had the night been clear as crystal, I doubt if we could have acted otherwise, it came to me that this stinking murk was a new enemy which drove us back in coward retreat.
 ===Chinese===
 那天夜里，我们一行人凄凄惶惶地乘着汽艇破雾返家。离开那一带水面——我们所能大致定位出的、韦茅斯打完那最后一仗英勇之战的地方——几乎无异于抛下一位忠贞的战友。我们的束手无策实在可悲；而且，纵然当夜的夜色澄清如水晶，我也怀疑我们是否就真能另有作为，可我仍旧不禁感到，这股腥臭的浓黑本身就是一个新的敌人，它逼得我们怯懦地退了回来。
----
 
 ===Original===
 But so many were the calls upon our activity, and so numerous the stimulants to our initiative in those times, that soon we had matter to relieve our minds from this stress of sorrow.
@@ -9554,7 +9583,6 @@ There was Karamanèh to be considered﻿—Karamanèh and her brother. A brief c
 但在那段日子里，要我们奔忙的事务何其多，激发我们主动精神的刺激又何其不少，不多时我们便有了别的事情，得以把心头这份悲恸的重压纾解几分。
 
 还有卡拉曼娜需要安置——卡拉曼娜和她的弟弟。我们简短地商议了一番，决定眼下先把他们安顿到一家旅馆里去。
----
 
 ===Original===
 “I shall arrange,” Smith whispered to me, for the girl was watching us, “to have the place patrolled night and day.”
@@ -9568,13 +9596,11 @@ There was Karamanèh to be considered﻿—Karamanèh and her brother. A brief c
 「你总不至于以为——」
 
 「佩特里！我不能、也不敢断定傅满洲已经死了——除非我亲眼看见他死！」
----
 
 ===Original===
 Accordingly we conveyed the beautiful Oriental girl and her brother away from that luxurious abode in its sordid setting. I will not dwell upon the final scene in the poison cellars lest I be accused of accumulating horror for horror’s sake. Members of the fire brigade, helmed against contagion, brought out the bodies of the victims wrapped in their living shrouds.﻿ ﻿…
 ===Chinese===
 于是我们带着那位美丽的东方少女和她的弟弟，离开了那座坐落于污秽环境中的华宅。毒物地窖里最后的一幕，我不愿细加铺陈，免得被指为为恐怖而堆砌恐怖。消防队员们戴着防疫的头盔，把遇害者的尸身一具具抬了出来——他们还裹在那活生生的裹尸布之中。……
----
 
 ===Original===
 From Karamanèh we learned much of Fu-Manchu, little of herself.
@@ -9588,7 +9614,6 @@ And she would droop her lashes over her dark eyes.
 「我算什么呢？我这段可怜的身世——对谁又有什么要紧？」凡是问到她自己的话，她都这样回答。
 
 而她总会垂下睫毛，掩住那双深色的眼睛。
----
 
 ===Original===
 The dacoits whom the Chinaman had brought to England originally numbered seven, we learned. As you, having followed me thus far, will be aware, we had thinned the ranks of the Burmans. Probably only one now remained in England. They had lived in a camp in the grounds of the house near Windsor (which, as we had learned at the time of its destruction, the Doctor had bought outright). The Thames had been his highway.
@@ -9598,7 +9623,6 @@ Other members of the group had occupied quarters in various parts of the East En
 我们得知，那中国人带到英国来的达寇匪徒原先共计七人。诸位一路跟随我读到此处，自然早已明白，我们已把那些缅甸人的班底削薄了几分。如今还留在英国的，恐怕只剩一人了。他们原先在温莎附近那座宅子的园子里扎营而居（那座宅子——我们在它被捣毁之时已经得知——是博士出钱整个买断的）。泰晤士河便是他的通衢大道。
 
 团伙的其他成员则散住在东区的各处——那是各国水手麇集之地。沈彦的铺子便是东区的大本营。他从抵达此地之日起，就把那艘废船用作一间实验室，专做某一类不宜设在居所近旁的实验。
----
 
 ===Original===
 Nayland Smith asked the girl on one occasion if the Chinaman had had a private seagoing vessel, and she replied in the affirmative. She had never been on board, however, had never even set eyes upon it, and could give us no information respecting its character. It had sailed for China.
@@ -9620,13 +9644,11 @@ Nayland Smith asked the girl on one occasion if the Chinaman had had a private s
 「傅满洲要是搭客轮走，想必很不容易吧？」
 
 「他的计划究竟如何，我无从奉告。」
----
 
 ===Original===
 In a state of singular uncertainty, then, readily to be understood, we passed the days following the tragedy which had deprived us of our fellow-worker.
 ===Chinese===
 就这样，在那场夺去我们战友的惨剧之后，我们怀着一种异乎寻常的、却又不难理解的不确定之感，一天天捱了过去。
----
 
 ===Original===
 Vividly I recall the scene at poor Weymouth’s home, on the day that we visited it. I then made the acquaintance of the Inspector’s brother. Nayland Smith gave him a detailed account of the last scene.
@@ -9644,13 +9666,11 @@ Vividly I recall the scene at poor Weymouth’s home, on the day that we visited
 「我巴不得它果真只是一场虚幻！」
 
 「阿门，但愿如此，韦茅斯先生。不过令兄的收场极见英气。哪怕他一生仅只做了扫除傅满洲这一桩好事，他这条命也算没有虚掷。」
----
 
 ===Original===
 James Weymouth smoked awhile in thoughtful silence. Though but four and a half miles S. S. E. of St. Paul’s the quaint little cottage, with its rustic garden, shadowed by the tall trees which had so lined the village street before motor buses were, was a spot as peaceful and secluded as any in broad England. But another shadow lay upon it today﻿—chilling, fearful. An incarnate evil had come out of the dim East and in its dying malevolence had touched this home.
 ===Chinese===
 詹姆斯·韦茅斯抽着烟，沉思地默然了好一会儿。这座古雅的小村舍带着一方质朴的园子，庇荫于高大的树木之下——在公共汽车尚未通行的年月里，那些大树正是这样夹排在村街两旁的——虽然距圣保罗大教堂的东南偏南方不过四英里半，却是在广袤的英格兰全境也数得着的一处安宁幽僻之地。可是今天，另一道阴影笼罩了它——寒气砭骨，令人心悸。一桩化身为人的邪恶自朦胧的东方而来，在它垂死的怨毒之中，沾染了这座家园。
----
 
 ===Original===
 “There are two things I don’t understand about it, sir,” continued Weymouth. “What was the meaning of the horrible laughter which the river police heard in the fog? And where are the bodies?”
@@ -9660,13 +9680,11 @@ Karamanèh, seated beside me, shuddered at the words. Smith, whose restless spir
 「这件事里有两处我不明白，先生，」韦茅斯接着说。「河水警察在雾里听见的那阵骇人的狂笑，究竟是什么意思？还有，那些尸首都在哪儿？」
 
 坐在我身旁的卡拉曼娜听了这话，不由得浑身一颤。史密斯那颗躁动不安的心难得容他歇息片刻，此刻他正在屋里漫无目的地踱着步，闻言便停住脚，望着她。
----
 
 ===Original===
 In these latter days of his Augean labors to purge England of the unclean thing which had fastened upon her, my friend was more lean and nervous-looking than I had ever known him. His long residence in Burma had rendered him spare and had burned his naturally dark skin to a coppery hue; but now his gray eyes had grown feverishly bright and his face so lean as at times to appear positively emaciated. But I knew that he was as fit as ever.
 ===Chinese===
 在他做那清扫奥革阿斯牛圈式的苦工、要将缠附在英格兰身上的污秽之物涤荡干净的后期时日里，我的朋友比我历来所见任何时候都更显瘦削、更显神经质。长年的缅甸旅居已使他筋骨精瘦，把本就黝黑的皮肤炙成了古铜色；而如今他的灰眼睛烧得异样发亮，面容消瘦得有时简直形销骨立。但我知道，他的身手一如既往地精悍。
----
 
 ===Original===
 “This lady may be able to answer your first question,” he said. “She and her brother were for some time in the household of Dr. Fu-Manchu. In fact, Mr. Weymouth, Karamanèh, as her name implies, was a slave.”
@@ -9676,13 +9694,11 @@ Weymouth glanced at the beautiful, troubled face with scarcely veiled distrust. 
 「这位女士兴许能回答你的第一个问题，」他说。「她和她弟弟曾在傅满洲博士的门下待过一段时日。说实在的，韦茅斯先生，卡拉曼娜——正如她的名字所暗示的——是个女奴。」
 
 韦茅斯望着那张美丽的、含着愁苦的脸，目光里带着几乎不加掩饰的猜疑。「小姐，您瞧着可不像是从中国来的，」他说，语气里含着几分不由自主的赞叹。
----
 
 ===Original===
 “I do not come from China,” replied Karamanèh. “My father was a pure Bedawee. But my history does not matter.” (At times there was something imperious in her manner; and to this her musical accent added force.) “When your brave brother, Inspector Weymouth, and Dr. Fu-Manchu, were swallowed up by the river, Fu-Manchu held a poisoned needle in his hand. The laughter meant that the needle had done its work. Your brother had become mad!”
 ===Chinese===
 「我不是从中国来的，」卡拉曼娜答道。「我的父亲是个纯粹的贝都因人（Bedawee）。可我的身世无关紧要。」（她的举止时而透着一股倨傲之气；她那音乐般的口音又给这股倨傲平添了几分力量。）「您那位勇敢的哥哥、韦茅斯探长，与傅满洲博士一同被大河吞没之际，傅满洲手里正握着一枚淬毒的针。那阵狂笑，意味着毒针已经奏效。您的哥哥——疯了！」
----
 
 ===Original===
 Weymouth turned aside to hide his emotion. “What was on the needle?” he asked huskily.
@@ -9704,7 +9720,6 @@ Weymouth turned aside to hide his emotion. “What was on the needle?” he aske
 「可两具尸首至今一具也没有捞起，这一点你又作何解释？」
 
 「河水警察的赖曼告诉我，在那个地方落水的人，不一定都能找得回来——有时要过很久才找得回来。」
----
 
 ===Original===
 There was a faint sound from the room above. The news of that tragic happening out in the mist upon the Thames had prostrated poor Mrs. Weymouth.
@@ -9718,13 +9733,11 @@ Half he addressed the words to Smith, half to Karamanèh.
 「实情连一半都没有告诉她，」她的小叔子说道。「她还不知道那枚——毒针的事。这个傅满洲博士究竟是个什么样的魔鬼？」他陡然迸发出一腔狂怒。「约翰从前就不肯多告诉我，你们又不肯让半个字见报。他究竟是什么？他到底是谁？」
 
 这些话，他一半是说给史密斯，一半是说给卡拉曼娜的。
----
 
 ===Original===
 “Dr. Fu-Manchu,” replied the former, “was the ultimate expression of Chinese cunning; a phenomenon such as occurs but once in many generations. He was a superman of incredible genius, who, had he willed, could have revolutionized science. There is a superstition in some parts of China according to which, under certain peculiar conditions (one of which is proximity to a deserted burial-ground) an evil spirit of incredible age may enter unto the body of a newborn infant. All my efforts thus far have not availed me to trace the genealogy of the man called Dr. Fu-Manchu. Even Karamanèh cannot help me in this. But I have sometimes thought that he was a member of a certain very old Kiangsu family﻿—and that the peculiar conditions I have mentioned prevailed at his birth!”
 ===Chinese===
 「傅满洲博士，」前者答道，「是中国式狡诈的终极化身；是数代之中方能一见的奇象。他是一位天才得令人难以置信的超人，倘若他愿意，本可以彻底革新科学。中国有些地方流传着一种迷信，说是某种特殊条件之下（其一是紧邻一片荒废的坟场），一个古老得难以想象的恶灵会进入一个新生婴儿的躯体。我至今使尽了一切努力，仍未能查清这个称作傅满洲博士的人的世系渊源。在这件事上，连卡拉曼娜也帮不上我。但我有时不免想：他或许是某个极其古老的江苏世家的族人——而我方才所说的那种特殊条件，恰在他降生之时凑齐了！」
----
 
 ===Original===
 Smith, observing our looks of amazement, laughed shortly, and quite mirthlessly.
@@ -9734,7 +9747,6 @@ Smith, observing our looks of amazement, laughed shortly, and quite mirthlessly.
 史密斯见我们个个面露惊愕，短促地笑了一声，笑得毫无欢意。
 
 「可怜的老韦茅斯！」他突兀地说道。「我想我这份差事是做到头了；可我远谈不上大功告成。韦茅斯太太的病情可有起色？」
----
 
 ===Original===
 “Very little,” was the reply; “she has lain in a semiconscious state since the news came. No one had any idea she would take it so. At one time we were afraid her brain was going. She seemed to have delusions.”
@@ -9756,7 +9768,6 @@ The other pulled nervously at his mustache.
 对方紧张地捻着自己的髭须。
 
 「我妻子打从——出事那天起就一直陪着她，」他解释道；「接连三个晚上，可怜的约翰的遗孀都在同一个时辰——两点半——惊叫起来，说是有人在敲门。」
----
 
 ===Original===
 “What door?”
@@ -9786,13 +9797,11 @@ Nayland Smith was standing before him, alert, bright-eyed.
 奈兰·史密斯已经站到了他面前，神情警觉，目光炯炯。
 
 「她也听见了那敲门声！」
----
 
 ===Original===
 The sun was streaming into the cozy little sitting-room; but I will confess that Weymouth’s words chilled me uncannily. Karamanèh laid her hand upon mine, in a quaint, childish fashion peculiarly her own. Her hand was cold, but its touch thrilled me. For Karamanèh was not a child, but a rarely beautiful girl﻿—a pearl of the East such as many a monarch has fought for.
 ===Chinese===
 阳光正源源不断地泻进这间温馨的小客厅；可是我必须承认，韦茅斯的话让我莫名地遍体生寒。卡拉曼娜把手放到我的手上，用的是她独有的一种古雅而孩子气的姿态。她的手很凉，那一触却让我心头发颤。因为卡拉曼娜并不是孩子，而是一位难得一见的美貌少女——一颗东方的明珠，为了这样的明珠，多少君王都曾兴兵相争。
----
 
 ===Original===
 “What then?” asked Smith.
@@ -9823,17 +9832,15 @@ Of all that we had hoped for in our pursuit of Fu-Manchu how little had we accom
 In the absence of such a veto a veritable panic must have seized upon the entire country; for a monster﻿—a thing more than humanly evil﻿—existed in our midst.
 
 ===Chinese===
-追缉傅满洲的行动，我们曾寄予多少期望，而所成者何其寥寥。除了卡拉曼娜和她弟弟（他们是中国医生的受害者，而非其党羽），那个可怖团伙中没有一人活着落入我们手中。骇人的罪行，标刻着傅满洲在这片国土上留下的一道道行迹。公开于众的连真相的一半都不到（后来的种种进展更是一字未提）——奈兰·史密斯的权柄，足以辖制报界。
+追缉傅满洲的行动，我们曾寄予多少期望，而所成者何其寥寥。除了卡拉曼娜和她弟弟（他们是中国博士的受害者，而非其党羽），那个可怖团伙中没有一人活着落入我们手中。骇人的罪行，标刻着傅满洲在这片国土上留下的一道道行迹。公开于众的连真相的一半都不到（后来的种种进展更是一字未提）——奈兰·史密斯的权柄，足以辖制报界。
 
 若没有这道封禁，一场真正的恐慌势必攫住整个国家；因为一个怪物——一种罪恶超乎人间的东西——就存在于我们中间。
----
 
 ===Original===
 Always Fu-Manchu’s secret activities had centered about the great waterway. There was much of poetic justice in his end; for the Thames had claimed him, who so long had used the stream as a highway for the passage to and fro for his secret forces. Gone now were the yellow men who had been the instruments of his evil will; gone was the giant intellect which had controlled the complex murder machine. Karamanèh, whose beauty he had used as a lure, at last was free, and no more with her smile would tempt men to death﻿—that her brother might live.
 
 ===Chinese===
 傅满洲的秘密活动，向来以那条大河为轴心。他的下场颇有几分天道好还的意味：泰晤士河终于收走了他——这条被他久已用作秘密党羽往来穿梭通衢的水道。那些充当其邪恶意志之工具的黄种人，如今都已烟消云散；那颗统御着这部复杂杀人机器的巨智，也已殒灭。卡拉曼娜——他曾拿她的美色作饵——终于得到了自由，再不会用一个微笑去引诱男人赴死——好让她弟弟活命。
----
 
 ===Original===
 Many there are, I doubt not, who will regard the Eastern girl with horror. I ask their forgiveness in that I regarded her quite differently. No man having seen her could have condemned her unheard. Many, having looked into her lovely eyes, had they found there what I found, must have forgiven her almost any crime.
@@ -9844,21 +9851,18 @@ That she valued human life but little was no matter for wonder. Her nationality�
 无疑会有许多人，怀着恐惧看待这个东方少女。我请求他们宽恕——因为我看待她的眼光全然不同。任何见过她的男子，都不可能不问情由便定她的罪。许多人只要在她的妙目中看见我所看见的东西，那么无论她犯下什么罪，几乎都会予以宽宥。
 
 她不甚把人命放在心上，这不足为怪。她的血统——她的身世——足以为这一态度开脱；这态度若换在一位受过同等教养的欧洲女子身上，便是无从宽宥的了。
----
 
 ===Original===
 But indeed let me confess that hers was a nature incomprehensible to me in some respects. The soul of Karamanèh was a closed book to my shortsighted Western eyes. But the body of Karamanèh was exquisite; her beauty of a kind that was a key to the most extravagant rhapsodies of Eastern poets. Her eyes held a challenge wholly Oriental in its appeal; her lips, even in repose, were a taunt. And, herein, East is West and West is East.
 
 ===Chinese===
 不过说实在的，请容我承认：她的天性在某些方面于我全然不可解。卡拉曼娜的灵魂，在我这双短视的西方眼睛面前，是一本合着的书。可卡拉曼娜的形体却是精美绝伦；她的美，恰是开启东方诗人最恣肆狂想的一把钥匙。她的眸子里含着一种挑战，那撩人的意味全然是东方的；她的唇，即使在静谧之中，也像一句揶揄。而就在这一点上，东方便是西方，西方便是东方。
----
 
 ===Original===
 Finally, despite her lurid history, despite the scornful self-possession of which I knew her capable, she was an unprotected girl﻿—in years, I believe, a mere child﻿—whom Fate had cast in my way. At her request, we had booked passages for her brother and herself to Egypt. The boat sailed in three days. But Karamanèh’s beautiful eyes were sad; often I detected tears on the black lashes. Shall I endeavor to describe my own tumultuous, conflicting emotions? It would be useless, since I know it to be impossible. For in those dark eyes burned a fire I might not see; those silken lashes veiled a message I dared not read.
 
 ===Chinese===
 末了，尽管她有一段骇人的过往，尽管我知道她能摆出何等冷傲自持的神情，她终究是个无依无靠的姑娘——论年纪，我相信还不过是个孩子——被命运抛到了我的路途上。应她的请求，我们为她姐弟俩订了赴埃及的舱位。船三天后启航。可卡拉曼娜那双美丽的眼睛里盛着哀愁；我屡屡看到黑色的睫毛上挂着泪珠。要我试着描摹自己纷乱交战的心绪么？那是徒劳的，因为我知道那不可能。在那双幽暗的眼睛里，燃着一团我不该看的火；那丝缎般的睫毛，掩着一封我不敢读的信。
----
 
 ===Original===
 Nayland Smith was not blind to the facts of the complicated situation. I can truthfully assert that he was the only man of my acquaintance who, having come in contact with Karamanèh, had kept his head.
@@ -9869,14 +9873,12 @@ We endeavored to divert her mind from the recent tragedies by a round of amuseme
 奈兰·史密斯并未无视这一复杂局面中的种种事实。我可以毫不虚言地断言：凡我相识之人当中，与卡拉曼娜有过接触而仍能保持清醒头脑的，唯他一人。
 
 我们设法带她连日游乐，好把她的心思从近来的惨祸上引开；只是可怜的韦茅斯的遗体还在不知名的河水里听凭摆布，史密斯和我实在强颜欢笑得勉强；而我们那位可爱的女伴所到之处无不引人倾倒，对这份倾倒，我心头怀着一种阴郁的得意。那些日子里我才明白，一个真正美丽的女人，在天地间是何等罕见之物。
----
 
 ===Original===
 One afternoon we found ourselves at an exhibition of water colors in Bond Street. Karamanèh was intensely interested in the subjects of the drawings﻿—which were entirely Egyptian. As usual, she furnished matter for comment amongst the other visitors, as did the boy, Aziz, her brother, anew upon the world from his living grave in the house of Dr. Fu-Manchu.
 
 ===Chinese===
 一天下午，我们置身于邦德街的一个水彩画展。卡拉曼娜对画作的题材大感兴趣——那些画清一色是埃及风物。和往常一样，她在其他观者中间惹来纷纷议论；她弟弟阿齐兹也一样——这少年刚从傅满洲博士宅中那座活坟墓里脱身出来，重回人间未久。
----
 
 ===Original===
 Suddenly Aziz clutched at his sister’s arm, whispering rapidly in Arabic. I saw her peachlike color fade; saw her become pale and wild-eyed﻿—the haunted Karamanèh of the old days.
@@ -9887,7 +9889,6 @@ She turned to me.
 忽然，阿齐兹一把抓住姐姐的手臂，急促地用阿拉伯语低语起来。我眼见她那桃晕般的血色褪去；眼见她变得面色苍白、双目圆睁——又成了往日那个如遭鬼魅缠身的卡拉曼娜。
 
 她转向我。
----
 
 ===Original===
 “Dr. Petrie﻿—he says that Fu-Manchu is here!”
@@ -9902,14 +9903,12 @@ Nayland Smith rapped out the question violently, turning in a flash from the pic
 「在哪儿？」
 
 奈兰·史密斯劈头厉声喝问，霎时间便从他正端详着的画前转过身来。
----
 
 ===Original===
 “In this room!” she whispered glancing furtively, affrightedly about her. “Something tells Aziz when *he* is near﻿—and I, too, feel strangely afraid. Oh, can it be that he is not dead!”
 
 ===Chinese===
 「就在这个房间里！」她低声说，一边偷偷摸摸、惶惶不安地朝四下张望。「*他*一靠近，阿齐兹便有所感应——连我也莫名地害怕起来。啊，难道他竟没有死！」
----
 
 ===Original===
 She held my arm tightly. Her brother was searching the room with big, velvet black eyes. I studied the faces of the several visitors; and Smith was staring about him with the old alert look, and tugging nervously at the lobe of his ear. The name of the giant foe of the white race instantaneously had strung him up to a pitch of supreme intensity.
@@ -9919,8 +9918,7 @@ Our united scrutinies discovered no figure which could have been that of the Chi
 ===Chinese===
 她紧紧攥住我的手臂。她弟弟正睁着一双天鹅绒般的大黑眼睛扫视整个展厅。我端详着在场几位观者的面孔；史密斯正带着往日那副警觉神情环视四周，紧张地扯着耳垂。白种人的那个大敌之名，霎时间便把他绷紧到了极点。
 
-我们几道目光一齐细察，却没有发现任何一个身形可能是那位中国医生的。那瘦长的身影、木乃伊般高耸的双肩，还有那难以名状的步态——我只能拿一只笨拙的猫来比拟——谁能认错呢？
----
+我们几道目光一齐细察，却没有发现任何一个身形可能是那位中国博士的。那瘦长的身影、木乃伊般高耸的双肩，还有那难以名状的步态——我只能拿一只笨拙的猫来比拟——谁能认错呢？
 
 ===Original===
 Then, over the heads of a group of people who stood by the doorway, I saw Smith peering at someone﻿—at someone who passed across the outer room. Stepping aside, I, too, obtained a glimpse of this person.
@@ -9931,7 +9929,6 @@ As I saw him, he was a tall, old man, wearing a black Inverness coat and a rathe
 这时，越过门口一小群人的头顶，我看见史密斯正盯视着某个人——一个正穿过外间展厅的人。我侧身一让，也瞥见了此人。
 
 在我眼里，那是个高个子老人，穿一件黑色因弗内斯斗篷式大衣，戴一顶颇显寒酸的大礼帽。他一头长长的白发，蓄着族长般的大胡子，鼻上架着烟色眼镜，拄着手杖，缓步而行。
----
 
 ===Original===
 Smith’s gaunt face paled. With a rapid glance at Karamanèh, he made off across the room.
@@ -9942,21 +9939,18 @@ Could it be Dr. Fu-Manchu?
 史密斯瘦削的脸刷地白了。他飞快地朝卡拉曼娜瞥了一眼，随即大步穿过展厅而去。
 
 那会否是傅满洲博士？
----
 
 ===Original===
 Many days had passed since, already half-choked by Inspector Weymouth’s iron grip, Fu-Manchu, before our own eyes, had been swallowed up by the Thames. Even now men were seeking his body, and that of his last victim. Nor had we left any stone unturned. Acting upon information furnished by Karamanèh, the police had searched every known haunt of the murder group. But everything pointed to the fact that the group was disbanded and dispersed; that the lord of strange deaths who had ruled it was no more.
 
 ===Chinese===
 自那一日至今，已过去许多天了：傅满洲被韦茅斯探长的铁腕扼得半窒息，当着我们自己的眼睛，被泰晤士河吞没。直到此时此刻，仍有人在寻觅他的尸体，连同他最后一个受害者的尸体。我们也未曾放过一块未翻之石。警方根据卡拉曼娜提供的情报，已搜遍那个杀人团伙每一处已知的巢穴。但种种迹象都表明：团伙已然解散四散；那个统御着它的怪异死亡的主宰，已不复存在。
----
 
 ===Original===
 Yet Smith was not satisfied. Neither, let me confess, was I. Every port was watched; and in suspected districts a kind of house-to-house patrol had been instituted. Unknown to the great public, in those days a secret war waged﻿—a war in which all the available forces of the authorities took the field against one man! But that one man was the evil of the East incarnate.
 
 ===Chinese===
 然而史密斯并不满足。容我招认，我也不满足。每一个港口都有人盯守；在嫌疑地段，还实行了一种挨家挨户的巡查。广大公众并不知道，那些日子里正在进行着一场秘密战争——一场当局所有可用兵力尽数上阵、对付一个人的战争！可那一个人，乃是东方之恶的化身。
----
 
 ===Original===
 When we rejoined him, Nayland Smith was talking to the commissionaire at the door. He turned to me.
@@ -9967,7 +9961,6 @@ When we rejoined him, Nayland Smith was talking to the commissionaire at the doo
 我们回到他身边时，奈兰·史密斯正在门口同门警说话。他转向我。
 
 「那是詹纳·蒙德教授（Professor Jenner Monde）。」他说。「这位中士对他知之甚详。」
----
 
 ===Original===
 The name of the celebrated Orientalist of course was familiar to me, although I had never before set eyes upon him.
@@ -9978,7 +9971,6 @@ The name of the celebrated Orientalist of course was familiar to me, although I 
 这位著名东方学家的名字，我自然早已耳熟，只是从未亲眼见过其人。
 
 「上回我在东方的时候，教授正在那边，先生。」门警说道。「我从前常常见到他。不过他是位古怪的老先生，仿佛活在自己的天地里。我想，他最近刚从中国回来。」
----
 
 ===Original===
 Nayland Smith stood clicking his teeth together in irritable hesitation. I heard Karamanèh sigh, and, looking at her, I saw that her cheeks were regaining their natural color.
@@ -9993,7 +9985,6 @@ She smiled in pathetic apology.
 她歉然一笑，笑得楚楚可怜。
 
 「他若是在这儿，如今也走了。」她说。「我现在不怕了。」
----
 
 ===Original===
 Smith thanked the commissionaire for his information and we quitted the gallery.
@@ -10012,7 +10003,6 @@ Smith thanked the commissionaire for his information and we quitted the gallery.
 「你在想什么，史密斯？」
 
 「我在想，他会不会是博士的一个同党！」
----
 
 ===Original===
 I stared at him in amazement.
@@ -10027,14 +10017,12 @@ I stared at him in amazement.
 「倘若我们要把这件事当真，」我说，「那就必须记住：那少年的感应——还有卡拉曼娜的——是傅满洲本人就在近旁。」
 
 「我*确实*把这件事当真，佩特里；他们对这类感应天生敏锐。不过，即便是阿齐兹那超常的机体，能否分辨出暗中所藏的是博士的某个爪牙、还是博士本人，我也心存怀疑。我决定专门去拜访一趟詹纳·蒙德教授。」
----
 
 ===Original===
 But Fate had ordained that much should happen ere Smith made his proposed call upon the Professor.
 
 ===Chinese===
 然而命运却另有钦定——在史密斯如约登门拜访教授之前，还有许多事要发生。
----
 
 ===Original===
 Karamanèh and her brother safely lodged in their hotel (which was watched night and day by four men under Smith’s orders), we returned to my quiet suburban rooms.
@@ -10045,7 +10033,6 @@ Karamanèh and her brother safely lodged in their hotel (which was watched night
 把卡拉曼娜和她弟弟安顿进旅馆（那里日夜有四个人奉史密斯之命盯守）之后，我们回到了我那地处郊区、清静的寓所。
 
 「首先，」史密斯说，「咱们来看看，关于蒙德教授能打听到些什么。」
----
 
 ===Original===
 He went to the telephone and called up New Scotland Yard. There followed some little delay before the requisite information was obtained. Finally, however, we learned that the Professor was something of a recluse, having few acquaintances, and fewer friends.
@@ -10056,7 +10043,6 @@ He lived alone in chambers in New Inn Court, Carey Street. A charwoman did such 
 他走到电话机旁，打给了新苏格兰场。等了不大工夫，所需的消息才弄到手。不过最后我们总算得知：这位教授算得上一位隐士，相识寥寥，朋友更少。
 
 他独自住在凯里街新旅社巷（New Inn Court）的一套公寓房间里。家中不雇常设的仆佣，只由一个打杂女工做些教授认为必要的清扫。他在伦敦的时候，倒是不时可以在大英博物馆里见到他，馆里的人员对那寒酸的身影都看熟了。他不在伦敦的时候——也就是每年的大半光阴——便没有人知道他的去向。他从不留下任何可供转递信件的地址。
----
 
 ===Original===
 “How long has he been in London now?” asked Smith.
@@ -10067,14 +10053,12 @@ So far as could be ascertained from New Inn Court (replied Scotland Yard) roughl
 「他这次待在伦敦有多久了？」史密斯问。
 
 据新旅社巷方面所能查明的情况（苏格兰场如此答复），大约有一个星期。
----
 
 ===Original===
 My friend left the telephone and began restlessly to pace the room. The charred briar was produced and stuffed with that broad cut Latakia mixture of which Nayland Smith consumed close upon a pound a week. He was one of those untidy smokers who leave tangled tufts hanging from the pipe-bowl and when they light up strew the floor with smoldering fragments.
 
 ===Chinese===
 我的朋友放下听筒，开始焦躁地在屋里踱来踱去。他掏出那只烧得焦黑的石楠木烟斗，装上粗切的拉塔基亚板烟丝——这种烟，奈兰·史密斯一星期要消耗将近一磅。他是那种邋遢的烟客：烟锅边总垂着纠结的烟丝团，一点着火，便把闷燃的碎屑撒得满地都是。
----
 
 ===Original===
 A ringing came, and shortly afterwards a girl entered.
@@ -10089,7 +10073,6 @@ A ringing came, and shortly afterwards a girl entered.
 「詹姆斯·韦茅斯先生求见，先生。」
 
 「哟！」史密斯急声问道。「这是怎么回事？」
----
 
 ===Original===
 Weymouth entered, big and florid, and in some respects singularly like his brother, in others as singularly unlike. Now, in his black suit, he was a somber figure; and in the blue eyes I read a fear suppressed.
@@ -10097,10 +10080,9 @@ Weymouth entered, big and florid, and in some respects singularly like his broth
 “Mr. Smith,” he began, “there’s something uncanny going on at Maple Cottage.”
 
 ===Chinese===
-韦茅斯走了进来，身材高大、面色红润，有些地方同他弟弟像得出奇，另一些地方又不像得出奇。这一回，他一身黑色西装，整个人显得郁郁沉沉；我从他那双蓝眼睛里，读出一种强压下去的恐惧。
+韦茅斯走了进来，身材高大、面色红润，有些地方同他哥哥像得出奇，另一些地方又不像得出奇。这一回，他一身黑色西装，整个人显得郁郁沉沉；我从他那双蓝眼睛里，读出一种强压下去的恐惧。
 
-「史密斯先生，」他开口道，「枫屋（Maple Cottage）那边出了邪门的事。」
----
+「史密斯先生，」他开口道，「枫舍（Maple Cottage）那边出了邪门的事。」
 
 ===Original===
 Smith wheeled the big armchair forward.
@@ -10111,7 +10093,6 @@ Smith wheeled the big armchair forward.
 史密斯把那把大扶手椅推上前来。
 
 「请坐，韦茅斯先生。」他说。「我并不完全感到意外。不过，你已引起我的注意了。出了什么事？」
----
 
 ===Original===
 Weymouth took a cigarette from the box which I proffered and poured out a peg of whisky. His hand was not quite steady.
@@ -10122,7 +10103,6 @@ Weymouth took a cigarette from the box which I proffered and poured out a peg of
 韦茅斯从我递过去的烟盒里取了一支烟，又斟了一小杯威士忌。他的手不怎么稳。
 
 「就是那个敲门声。」他解释道。「你们去过的第二天夜里，它又响起来了。韦茅斯太太——我是说我内子——觉得说什么也不能独自在那儿再过一夜了。」
----
 
 ===Original===
 “Did she look out of the window?” I asked.
@@ -10133,7 +10113,6 @@ Weymouth took a cigarette from the box which I proffered and poured out a peg of
 「她朝窗外看了么？」我问。
 
 「没有，医生；她不敢。可昨天夜里，我在楼下起居室里守了一夜——*我*朝外看了！」
----
 
 ===Original===
 He took a gulp from his glass. Nayland Smith, seated on the edge of the table, his extinguished pipe in his hand, was watching him keenly.
@@ -10144,7 +10123,6 @@ He took a gulp from his glass. Nayland Smith, seated on the edge of the table, h
 他仰头从杯中灌了一大口。奈兰·史密斯坐在桌子边上，手里握着熄了的烟斗，正目光锐利地注视着他。
 
 「我承认，我并没有立刻往外看。」韦茅斯接着说下去。「先生们，三更半夜里那样敲门——敲呀，敲呀——实在邪门得很。我想到了」——他的声音发起抖来——「想到可怜的杰克，正躺在河底污泥里的什么地方——啊，我的天哪！我忽然觉得，敲门的就是杰克——我不敢去想他——不敢想那东西——会是什么模样！」
----
 
 ===Original===
 He leaned forward, his chin in his hand. For a few moments we were all silent.
@@ -10159,14 +10137,12 @@ Pausing again, he cleared his throat, and went on:
 「我知道我当时是怯了。」他哑着嗓子继续道。「可后来我妻子走到楼梯口，低声对我说：『又来了。老天爷，这到底是什么东西？』——我便起身去拉门闩。敲门声已经停了。四下里一片死寂。我听见玛丽——*他的*遗孀——在楼上啜泣；此外便什么也没有了。我把门一点儿、一点儿地拉开。」
 
 他又停了停，清了清嗓子，接着说：
----
 
 ===Original===
 “It was a bright night, and there was no one there﻿—not a soul. But somewhere down the lane, as I looked out into the porch, I heard most awful groans! They got fainter and fainter. Then﻿—I could have sworn I heard *someone laughing*! My nerves cracked up at that; and I shut the door again.”
 
 ===Chinese===
 「那晚天色很亮，门外空无一人——连个人影也没有。可我朝门廊外望时，听见小巷那头什么地方传来凄厉至极的呻吟！那声音越来越弱，越来越弱。接着——我可以起誓，我听见*有人在笑*！我的神经到这儿便垮了；我把门又关上了。」
----
 
 ===Original===
 The narration of his weird experience revived something of the natural fear which it had occasioned. He raised his glass, with unsteady hand, and drained it.
@@ -10177,7 +10153,6 @@ Smith struck a match and relighted his pipe. He began to pace the room again. Hi
 复述这段离奇经历，把他当初那阵本能的恐惧又带了几分回来。他抬手颤颤地举起酒杯，一饮而尽。
 
 史密斯划亮一根火柴，重新点上烟斗，又开始在屋里踱起步来。他的双眼简直要喷出火来。
----
 
 ===Original===
 “Would it be possible to get Mrs. Weymouth out of the house before tonight? Remove her to your place, for instance?” he asked abruptly.
@@ -10187,12 +10162,11 @@ Weymouth looked up in surprise.
 “She seems to be in a very low state,” he replied. He glanced at me. “Perhaps Dr. Petrie would give us an opinion?”
 
 ===Chinese===
-「能不能在今天夜里之前，把韦茅斯太太从那座房子里接出来？比如，接到你府上去？」他唐突地问道。
+「能不能在今天夜里之前，把韦茅斯太太从那座房子里接出来？比如，接到你家里去？」他唐突地问道。
 
 韦茅斯愕然抬头。
 
 「她近来似乎精神很萎靡。」他答道，又朝我看了一眼。「也许佩特里医生肯给个意见？」
----
 
 ===Original===
 “I will come and see her,” I said. “But what is your idea, Smith?”
@@ -10207,7 +10181,6 @@ Weymouth looked up in surprise.
 「我要听听那敲门声！」他急声道。「可我要怎么行动，总不能让一个病中的女人在旁边碍手碍脚。」
 
 「无论如何，她的身体状况总还容得下我们给她服一剂麻醉药，」我提议道。「这样能应付局面么？」
----
 
 ===Original===
 “Good!” cried Smith. He was intensely excited now. “I rely upon you to arrange something, Petrie. Mr. Weymouth”﻿—he turned to our visitor﻿—“I shall be with you this evening not later than twelve o’clock.”
@@ -10215,10 +10188,9 @@ Weymouth looked up in surprise.
 Weymouth appeared to be greatly relieved. I asked him to wait whilst I prepared a draught for the patient. When he was gone:
 
 ===Chinese===
-「好！」史密斯喊道。他此刻已兴奋到了极点。「这事就仰仗你安排了，佩特里。韦茅斯先生」——他转向我们的来客——「今晚十二点之前，我必到你府上。」
+「好！」史密斯喊道。他此刻已兴奋到了极点。「这事就仰仗你安排了，佩特里。韦茅斯先生」——他转向我们的来客——「今晚十二点之前，我必到你那儿。」
 
 韦茅斯显得如释重负。我请他稍候，一面为病人调配一副药水。他走之后：
----
 
 ===Original===
 “What do you think this knocking means, Smith?” I asked.
@@ -10244,7 +10216,7 @@ My friend peered through a gap in the latter.
 “There is quite an extensive estate here,” he said, “not yet cut up by the builder. It is well wooded on one side, and there appears to be a pool lower down.”
 
 ===Chinese===
-暮色四合时分，我们朝着枫舍（Maple Cottage）的方向走去。奈兰·史密斯似乎对这一带地方的情形显得兴味十足。一道又高又古的墙沿着马路绵延，陪我们走了好一大程，后来换成了一道摇摇欲坠的破栅栏。
+暮色四合时分，我们朝着枫舍的方向走去。奈兰·史密斯似乎对这一带地方的情形显得兴味十足。一道又高又古的墙沿着马路绵延，陪我们走了好一大程，后来换成了一道摇摇欲坠的破栅栏。
 
 我的朋友从栅栏的一道缝隙里张望。
 
@@ -10292,7 +10264,7 @@ Quite willing for a chat, the man stopped, and stood with his thumbs thrust in h
 
 「哦，不。这一带时兴的勾当，是清早面包牛奶刚送到门口，就顺手捞了走。近来这类事格外多。接我班的伙计还得了特别吩咐，要他在早晨多留神呢！」那人咧嘴一笑。「真逮着了谁，也算不上多大的案子！」
 
-「是啊，」史密斯心不在焉地说；「也许算不上。这么暖和的天，您这差事想必怪枯燥的。晚安。」
+「是啊，」史密斯心不在焉地说；「也许算不上。这么暖和的天，您这差事想必怪渴人的。晚安。」
 
 「晚安，先生，」警员答道，怀里多了半克朗（合两先令六便士）——「多谢您啦。」
 
@@ -10438,7 +10410,7 @@ And hard upon the ringing followed another sound—a sound we all had expected, 
 Breaking up the silence in a manner that set my heart wildly leaping it came—an imperative knocking on the door!
 
 ===Chinese===
-我隐约听见一处钟敲了半点。一阵轻软的微风又悄悄掠过头顶的枝叶。我想，风向必是转了，否则先前怎么听不见那钟声。在这样僻静的一隅，很难相信那钟就是圣保罗教堂（St. Paul’s）的大钟。然而事实正是如此。
+我隐约听见一处钟敲了半点。一阵轻软的微风又悄悄掠过头顶的枝叶。我想，风向必是转了，否则先前怎么听不见那钟声。在这样僻静的一隅，很难相信那钟就是圣保罗大教堂的大钟。然而事实正是如此。
 
 紧跟着钟声而来的，是另一个声响——一个人人都料到、人人都在等候的声响；然而我想，它真正到来时，我们当中已没有一个人能把持得住自己。
 
@@ -10562,7 +10534,6 @@ He had hidden himself cunningly; but witnesses appeared who had seen him, in the
 后来陆续有证据表明，可怜的韦茅斯曾度着一段野人般的生活，藏匿在村子与邻近山冈上那片城郊之间的茂密灌木丛里。实实在在地说，他已退化回原始的蛮荒状态；他吃的一部分食物，竟是低等动物吃的东西——不过偷窃之事他也不惮为之，这是他的巢穴被发现之后我们才获知的。
 
 他把自己藏得十分狡黠；但仍有目击者现身，说曾在暮色里望见过他，并吓得从他面前逃开。这些人始终不知道，他们惧怕的对象竟是约翰·韦茅斯探长。他是如何从泰晤士河的死劫中逃生、又如何穿越伦敦而无人察觉，我们永远无从知晓；但他每天凌晨两点半敲响自家大门的怪癖（一种与旧日习惯神秘相连的、神志初醒的征候），凡研究精神错乱的学者，对这类症状都不陌生。
----
 
 ===Original===
 I revert to the night when Smith solved the mystery of the knocking.
@@ -10572,7 +10543,6 @@ In a car which he had in waiting at the end of the village we sped through the d
 让我回到史密斯解开敲门之谜的那个夜晚。
 
 他预先备好一辆汽车候在村尾，我们驱车飞掠过阒无一人的街道，直抵新旅社巷。我曾一路追随奈兰·史密斯，历经他这项使命的挫折与成功，我知道，今夜他超越了自己以往的一切；他没有辜负最高当局寄予他的信任。
----
 
 ===Original===
 We were admitted to an untidy room—that of a student, a traveler and a crank—by a plainclothes officer. Amid picturesque and disordered fragments of a hundred ages, in a great carven chair placed before a towering statue of the Buddha, sat a handcuffed man. His white hair and beard were patriarchal; his pose had great dignity. But his expression was entirely masked by the smoked glasses which he wore.
@@ -10590,7 +10560,6 @@ Two other detectives were guarding the prisoner.
 「詹纳·蒙德教授刚进门，我们就把他逮捕了，长官，」开门的那人报告道。「他没有作任何陈述。但愿没有抓错人。」
 
 「但愿如此，」史密斯厉声道。
----
 
 ===Original===
 He strode across the room. He was consumed by a fever of excitement. Almost savagely, he tore away the beard, tore off the snowy wig—dashed the smoked glasses upon the floor.
@@ -10604,7 +10573,6 @@ A great, high brow was revealed, and green, malignant eyes, which fixed themselv
 一副高阔的额头露了出来，还有一双绿色的凶眼，直勾勾地盯住他，那神情我永远无法忘怀。
 
 正是傅满洲博士！
----
 
 ===Original===
 One intense moment of silence ensued—of silence which seemed to throb. Then:
@@ -10614,7 +10582,6 @@ One intense moment of silence ensued—of silence which seemed to throb. Then:
 接下来是一刻凝重至极的寂静——那寂静仿佛在突突悸动。然后：
 
 「你把蒙德教授怎么了？」史密斯喝问。
----
 
 ===Original===
 Dr. Fu-Manchu showed his even, yellow teeth in the singularly evil smile which I knew so well. A manacled prisoner he sat as unruffled as a judge upon the bench. In truth and in justice I am compelled to say that Fu-Manchu was absolutely fearless.
@@ -10624,7 +10591,6 @@ Dr. Fu-Manchu showed his even, yellow teeth in the singularly evil smile which I
 傅满洲博士露出他一口整齐的黄牙，泛起那副我再熟悉不过的、邪气独具的微笑。他身为戴镣的囚徒，却安之若素，俨然高踞审判席的法官。凭真实、凭公道，我不得不说：傅满洲是彻头彻尾无所畏惧的。
 
 「他被留滞在中国了，」他答道，语调柔润，丝丝作响——「被十万火急的事务绊住了。他那张广为人知的面孔，加上他那不喜交游的习性，在这儿可帮了我大忙！」
----
 
 ===Original===
 Smith, I could see, was undetermined how to act; he stood tugging at his ear and glancing from the impassive Chinaman to the wondering detectives.
@@ -10642,7 +10608,6 @@ The three withdrew. I divined now what was coming.
 「留下佩特里医生和我单独看守囚犯，等我叫你们再进来。」
 
 三人退了出去。此刻我已猜到接下来要发生什么。
----
 
 ===Original===
 “Can you restore Weymouth’s sanity?” rapped Smith abruptly. “I cannot save you from the hangman, nor”—his fists clenched convulsively—“would I if I could; but—”
@@ -10652,7 +10617,6 @@ Fu-Manchu fixed his brilliant eyes upon him.
 「你能让韦茅斯恢复神志么？」史密斯猝然厉声发问。「我救不了你逃过绞刑刽子手，而且」——他的双拳猛地攥紧——「便是能救，我也断不肯救；可是——」
 
 傅满洲把那双炯炯的锐眼定在他身上。
----
 
 ===Original===
 “Say no more, Mr. Smith,” he interrupted; “you misunderstand me. I do not quarrel with that, but what I have done from conviction and what I have done of necessity are separated—are seas apart. The brave Inspector Weymouth I wounded with a poisoned needle, in self-defense; but I regret his condition as greatly as you do. I respect such a man. There is an antidote to the poison of the needle.”
@@ -10662,7 +10626,6 @@ Fu-Manchu fixed his brilliant eyes upon him.
 「不必再说了，史密斯先生，」他插言道；「您误会我了。我无意与那一点争辩，但我出于信念所行之事，与出于必要所行之事，是判然分开的——相隔何止重洋。那位勇毅的韦茅斯探长，我以一枚毒针刺他，乃是自卫；然而我对他眼下境况的痛惜，与您一般无二。我敬重这样的人。针毒是有解药的。」
 
 「说出来，」史密斯道。
----
 
 ===Original===
 Fu-Manchu smiled again.
@@ -10676,7 +10639,6 @@ Fu-Manchu smiled again.
 「没有用的，」他答道。「唯我一人能配制它。我的秘密将随我一同死去。我会让韦茅斯探长重新成为一个神志清明的人，但届时屋中除他与我之外，不得有第三个人。」
 
 「四周会有警察团团围住，」史密斯冷冷地打断道。
----
 
 ===Original===
 “As you please,” said Fu-Manchu. “Make your arrangements. In that ebony case upon the table are the instruments for the cure. Arrange for me to visit him where and when you will—”
@@ -10686,7 +10648,6 @@ Fu-Manchu smiled again.
 「悉听尊便，」傅满洲说。「您自行安排就是。桌上那只乌木匣内，便是施治用的器具。您要在何时何地让我去见他，任凭安排——」
 
 「我对你一丝一毫也信不过。这必定又是某种诡计，」史密斯脱口道。
----
 
 ===Original===
 Dr. Fu-Manchu rose slowly and drew himself up to his great height. His manacled hands could not rob him of the uncanny dignity which was his. He raised them above his head with a tragic gesture and fixed his piercing gaze upon Nayland Smith.
@@ -10696,7 +10657,6 @@ Dr. Fu-Manchu rose slowly and drew himself up to his great height. His manacled 
 傅满洲博士缓缓起身，把自己那高大的身躯挺得笔直。受镣铐束缚的双手，褫夺不走他与生俱来的那股森然威仪。他以一个悲壮的姿势将双手举过头顶，一道穿透人心的目光，直定在奈兰·史密斯身上。
 
 「震旦的神明听着，」他说，嗓音里透出一记低沉的喉音——「我起誓——」
----
 
 ===Original===
 The most awful visitor who ever threatened the peace of England, the end of the visit of Fu-Manchu was characteristic—terrible—inexplicable.
@@ -10706,7 +10666,6 @@ Strange to relate, I did not doubt that this weird being had conceived some kind
 这个曾威胁英格兰安宁的空前可怕的访客——傅满洲，他此番来访的结局，正见其本色——恐怖——莫测。
 
 说来奇怪，我竟不怀疑：这个诡异的人物，对他曾施以如此酷毒戕害的人，怀有某种钦仰或敬重。他是生得出这类情感的——因为对我，他也怀着几分与此相似的情愫。
----
 
 ===Original===
 A cottage farther down the village street than Weymouth’s was vacant, and in the early dawn of that morning became the scene of outré happenings. Poor Weymouth, still in a comatose condition, we removed there (Smith having secured the key from the astonished agent). I suppose so strange a specialist never visited a patient before—certainly not under such conditions.
@@ -10716,7 +10675,6 @@ For into the cottage, which had been entirely surrounded by a ring of police, Dr
 村街上有一所村舍，比韦茅斯家更靠街尾，正空着；那天凌晨的熹微曙光里，它成了一幕幕离奇事件的现场。我们便把仍处于昏迷状态的可怜的韦茅斯移到了那里（钥匙是史密斯从那位惊愕的房产中介手里取得的）。我想，这般古怪的一位专科医生，从未有过出诊的先例——在这样条件下的出诊，更是绝无仅有。
 
 因为，傅满洲博士正是从那辆密闭的汽车里，被引进了这所已被警察围得水泄不通的村舍；待他的疗治一毕，这辆车便将载他前往监狱——前往死亡！
----
 
 ===Original===
 Law and justice were suspended by my royally empowered friend that the enemy of the white race might heal one of those who had hunted him down!
@@ -10726,7 +10684,6 @@ No curious audience was present, for sunrise was not yet come; no concourse of e
 法律与正义，都被我这位身蒙皇家授权的朋友暂且悬置，好教这个白种人的大敌，去救治追剿他的人们中的一员！
 
 现场没有一个好奇的观众，因为太阳还没有升起；也没有一群激动的学生簇拥着追随大师之手；然而就在那所被团团围住的村舍之内，一桩科学的奇迹就此施行——若在别种境遇之下，这类奇迹本足以令傅满洲博士的声名永垂不朽。
----
 
 ===Original===
 Inspector Weymouth, dazed, disheveled, clutching his head as a man who has passed through the Valley of the Shadow—but sane—sane!—walked out into the porch!
@@ -10740,7 +10697,6 @@ He looked towards us—his eyes wild, but not with the fearsome wildness of insa
 他朝我们望来——双目狂乱，却不是精神失常的那种骇人的狂乱。
 
 「史密斯先生！」他喊道——一路踉跄着沿小径走下来——「佩特里医生！这是——」
----
 
 ===Original===
 There came a deafening explosion. From *every* visible window of the deserted cottage flames burst forth!
@@ -10754,7 +10710,6 @@ He raced up the path, past Inspector Weymouth, who stood swaying there like a dr
 「快！」史密斯的声音几乎拔成了尖叫——「进屋去！」
 
 他沿着小径直冲上去，越过兀自站在那里、像醉汉一样摇摇晃晃的韦茅斯探长。我紧随其后，警察们又跟在我身后。
----
 
 ===Original===
 The door was impassable! Already, it vomited a deathly heat, borne upon stifling fumes like those of the mouth of the Pit. We burst a window. The room within was a furnace!
@@ -10768,7 +10723,6 @@ The door was impassable! Already, it vomited a deathly heat, borne upon stifling
 「我的天哪！」有人喊道。「这简直是超自然的现象！」
 
 「听！」另一人喊道。「听！」
----
 
 ===Original===
 The crowd which a fire can conjure up at any hour of day or night, out of the void of nowhere, was gathering already. But upon all descended a pall of silence.
@@ -10786,7 +10740,6 @@ The abnormal flames rose higher—leaping forth from every window.
 反常的火焰越蹿越高——从每一扇窗户里腾跃而出。
 
 「发警报！」史密斯声音嘶哑地说。「叫消防队来！」
----
 
 ===Original===
 I come to the close of my chronicle, and feel that I betray a trust—the trust of my reader. For having limned in the colors at my command the fiendish Chinese doctor, I am unable to conclude my task as I should desire, unable, with any consciousness of finality, to write “Finis” to the end of my narrative.
@@ -10796,7 +10749,6 @@ It seems to me sometimes that my pen is but temporarily idle—that I have but d
 我的这部记事至此行将收束，而我自觉辜负了一重信托——读者对我的信托。因为我既已倾尽笔下所能调遣的色彩，描摹了那个恶魔般的中国博士，却无法如愿为这项任务作结，无法怀着任何尘埃落定之感，在这篇叙事的末尾写下「完」（Finis）二字。
 
 有时我觉得，我的笔不过暂且搁置——我所记下的，不过是一场百相纷呈的运动中的一相而已。有一个后续，我期盼着，尽管一切逻辑与西方成见都在劝阻。至于这份期盼能否成真，此时我不敢妄言。
----
 
 ===Original===
 The future, ’mid its many secrets, holds this precious one from me.
@@ -10806,13 +10758,11 @@ I ask you then, to absolve me from the charge of ill completing my work; for any
 未来，在它拥藏的无数秘密之中，也把这一件珍秘对我秘而不宣。
 
 为此我请求诸位，赦免我未能善终此篇的罪责；因为这篇记事可能加于读者心头的任何悬想，执笔者自己同样肩负着。
----
 
 ===Original===
 With intent, I have rushed you from the chambers of Professor Jenner Monde to that closing episode at the deserted cottage; I have made the pace hot in order to impart to these last pages of my account something of the breathless scurry which characterized those happenings.
 ===Chinese===
 我是有意为之：领着诸位从詹纳·蒙德教授的居室一路疾冲，直奔空舍中的那场终局；我把步子催得火急，为的是让我这份记述的最后几页，也沾上几分那些事件特有的、令人屏息的仓皇奔逐。
----
 
 ===Original===
 My canvas may seem sketchy: it is my impression of the reality. No hard details remain in my mind of the dealings of that night. Fu-Manchu arrested—Fu-Manchu, manacled, entering the cottage on his mission of healing; Weymouth, miraculously rendered sane, coming forth; the place in flames.
@@ -10826,7 +10776,6 @@ To a shell the cottage burned, with an incredible rapidity which pointed to some
 再然后呢？
 
 那村舍烧成了一副空壳，快得匪夷所思，显见有某种潜藏的力量在暗中作用；空壳之下，灰烬之中，竟寻不出半点人类骸骨的痕迹！
----
 
 ===Original===
 It has been asked of me: Was there no possibility of Fu-Manchu’s having eluded us in the ensuing confusion? Was there no loophole of escape?
@@ -10836,7 +10785,6 @@ I reply, that so far as I was able to judge, a rat could scarce have quitted the
 有人曾这样问我：在随之而起的混乱里，傅满洲难道全无趁隙遁走的可能？难道没有一线脱身的漏洞？
 
 我作答：依我所能判断，连一只老鼠也难以离开那座建筑而不被察觉。然而，傅满洲确曾以某种不可解的方式、凭某种神秘的手段，催生出那场反常的大火——这一点我无法怀疑。他是自愿点燃了自己的火葬柴堆么？
----
 
 ===Original===
 As I write, there lies before me a soiled and creased sheet of vellum. It bears some lines traced in a cramped, peculiar, and all but illegible hand. This fragment was found by Inspector Weymouth (to this day a man mentally sound) in a pocket of his ragged garments.
@@ -10847,14 +10795,13 @@ When it was written I leave you to judge. How it came to be where Weymouth found
 > “Greeting! I am recalled home by One who may not be denied. In much that I came to do I have failed. Much that I have done I would undo; some little I have undone. Out of fire I came—the smoldering fire of a thing one day to be a consuming flame; in fire I go. Seek not my ashes. I am the lord of the fires! Farewell.
 > “Fu-Manchu.”
 ===Chinese===
-在我落笔的此刻，面前摊着一页污痕摺皱的犊皮纸。纸上数行字迹，笔画局促、古怪，几乎无法辨认。这片残笺，是韦茅斯探长（时至今日，他神志依然健全）在自己褴褛衣衫的一只口袋里发现的。
+在我落笔的此刻，面前摊着一页污痕褶皱的犊皮纸。纸上数行字迹，笔画局促、古怪，几乎无法辨认。这片残笺，是韦茅斯探长（时至今日，他神志依然健全）在自己褴褛衣衫的一只口袋里发现的。
 
 它写于何时，留给诸位裁断。至于它何以恰在韦茅斯寻获之处，则无须任何解释：
 
 > 「致专员**奈兰·史密斯**先生暨**佩特里**医生——
 > 「谨致问候！我奉召归返家邦，召我者不容抗命。我此来欲成之事，多有败绩。我已做下之事，多有愿其未作者；其中少许，业经挽回。我自火中来——一件他日终将化作吞灭一切的烈焰之物，它那闷燃之火，即我所从来；我向火中去。勿寻我的灰烬。我乃群火之主！别矣。
 > 「傅满洲。」
----
 
 ===Original===
 Who has been with me in my several meetings with the man who penned that message I leave to adjudge if it be the letter of a madman bent upon self-destruction by strange means, or the gibe of a preternaturally clever scientist and the most elusive being ever born of the land of mystery—China.
@@ -10864,7 +10811,6 @@ For the present, I can aid you no more in the forming of your verdict. A day may
 凡随我一同经历过我与那位执笔人几度会面的读者，这封信究竟是出自一个存心以离奇手段自毁的疯子之手，还是出自一位智巧超群的科学家——有史以来生于神秘之国中国的最难捉摸的生命——的一记嘲弄，就请自下裁断。
 
 眼下，在诸位形成裁断一事上，我已无法再效绵薄。然而有那么一天或会到来——我祈求它莫来——届时我将能为此案中许多幽暗不明之处投下新的光亮。依我所判，那一天唯有一种情况下才会破晓：那中国人尚在人世；所以我祈求，那层帷幕永勿揭开。
----
 
 ===Original===
 But, as I have said, there is another sequel to this story which I can contemplate with a different countenance. How, then, shall I conclude this very unsatisfactory account?
@@ -10878,10 +10824,8 @@ No, let me, instead, conclude with the words of Nayland Smith:
 要不要最终向诸位讲一讲，在那艘即将载她远赴埃及的邮轮上，我与可爱的黑眼睛姑娘卡拉曼娜话别的光景？
 
 不，还是让我改用奈兰·史密斯的话来作结吧：
----
 
 ===Original===
 “*I* sail for Burma in a fortnight, Petrie. I have leave to break my journey at the Ditch. How would a run up the Nile fit your programme? Bit early for the season, but you might find something to amuse you!”
 ===Chinese===
 「我嘛，两周后就启程赴缅甸了，佩特里。我获准中途在『那条沟』（the Ditch，即苏伊士运河）逗留盘桓。溯尼罗河跑一趟，看跟你的日程合不合拍？就时令说是早了些，不过你兴许能寻着些乐子！」
----

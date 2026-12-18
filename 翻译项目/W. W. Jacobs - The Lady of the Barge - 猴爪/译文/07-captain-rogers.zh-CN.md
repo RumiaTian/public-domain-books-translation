@@ -412,7 +412,7 @@ Affairs at the Golden Key grew steadily worse and worse. Gunn dominated the plac
 ===Chinese===
 他几乎是恳求地望着对方，声音发颤。冈恩挺直身子，带着得意的冷笑望了他一眼，一言不发地出了房。
 
-「金钥匙」的日子每况愈下。冈恩主宰了这地方，他那恶浊的为人像一团阴影罩在店上。向客栈老板申诉全属徒劳；他的健康垮得飞快，只阴沉地推说不管。冈恩任用了他自己挑的仆人——厚颜的女仆和满嘴脏话的男仆。老主顾们不再登「金钥匙」的门，客房空着。女仆们简直不屑接琼的吩咐，男仆们跟她说话也没大没小。就在这一片乌烟瘴气之中，早已抱怨过一两回头晕的客栈老板，中风发作了。
+「金钥匙」的日子每况愈下。冈恩主宰了这地方，他那恶浊的为人像一团阴影罩在店上。向客栈老板申诉全属徒劳；他的健康垮得飞快，只阴沉地推说不管。冈恩任用了他自己挑的仆人——厚颜的女仆和满嘴脏话的男仆。老主顾们不再登「金钥匙」的门，客房空着。女仆们简直不屑接琼的吩咐，男仆们跟她说话也没大没小。就在这一片乌烟瘴气之中，早已抱怨过一两回头晕的客栈老板，骤然惊厥发作了。
 
 ===Original===
 Joan, flying to him for protection against the brutal advances of Gunn, found him lying in a heap behind the door of his small office, and in her fear called loudly for assistance. A little knot of servants collected, and stood regarding him stupidly. One made a brutal jest. Gunn, pressing through the throng, turned the senseless body over with his foot, and cursing vilely, ordered them to carry it upstairs.
@@ -448,7 +448,7 @@ Gunn himself was in a dilemma. With Mullet dead, his power was at an end and his
 ===Chinese===
 琼又悲又怕，脸色苍白，仍尽心尽力地侍奉他。继父的膂力在镇上素来有口皆碑，多少性急的市民都领教过他胳膊的厉害。家里越来越没王法，令她惶恐；冈恩那下作的殷勤比从前更纠缠不休。她在病房里用饭，时间就在病房和她自己房里两头分。
 
-冈恩自己也进退两难。马利特一死，他的权势到头，发财的美梦也就散了。他决计立刻把窝铺好，便去找外科医生摸底。医生的话少得瘆人；那看护倒是兴冲冲的一副扒坟鬼相。
+冈恩自己也进退两难。马利特一死，他的权势到头，发财的美梦也就散了。他决计立刻中饱私囊，便去找外科医生摸底。医生的话少得瘆人；那看护倒是兴冲冲的一副扒坟鬼相。
 
 「我给他四天，」她平平静静地说，「宝贵的四天；不过他随时都可能滑掉，也说不定。」
 

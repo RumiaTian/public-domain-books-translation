@@ -10,13 +10,13 @@ The vertical line in Caroline Wynn’s forehead became pronounced.
 “Is there anything in Washington that the South does not already own?”
 
 ===Chinese===
-『毫无疑问，怀恩小姐，』史密斯参议员正说着，『本区的学校将要改组。』
-『教育委员会也要废除？』她追问。
-『是的。权力将授予一位白人督学独揽。』
+「毫无疑问，怀恩小姐，」史密斯参议员正说着，「本区的学校将要改组。」
+「教育委员会也要废除？」她追问。
+「是的。权力将授予一位白人督学独揽。」
 卡罗琳·怀恩额头上那道竖纹变得分明起来。
-『这是谁的手笔，参议员？』她问。
-『这个嘛，这次变动背后自然有各方势力：在野的一派、改革派、集中责任的整体趋势，等等。但坦白说，决定性的因素，是南方的要求。』
-『华盛顿还有哪一样，是南方尚未据为己有的？』
+「这是谁的手笔，参议员？」她问。
+「这个嘛，这次变动背后自然有各方势力：在野的一派、改革派、集中责任的整体趋势，等等。但坦白说，决定性的因素，是南方的要求。」
+「华盛顿还有哪一样，是南方尚未据为己有的？」
 
 ===Original===
 Senator Smith smiled thinly.
@@ -28,11 +28,11 @@ Senator Smith smiled thinly.
 
 ===Chinese===
 史密斯参议员淡淡一笑。
-『不多了，』他干巴巴地说；『不过南方在我们手里。』
-『而代价的一部分，就是把本区的有色人种学校交到一个南方人手里，让我们在管理上彻底失语？』
-『一点不错，怀恩小姐。可你要是知道，正是黑人自己煽起了南方的这一要求，怕是要吃惊的。』
-『一点也不；您指的是那些有色人种报纸吧。』
-『正是，再加上蒂尔斯韦尔那些精明的文章；他的搭档斯蒂林斯又在克雷斯韦尔身上下功夫，大谈『放肆的黑人教师』，直到克雷斯韦尔发了疯似的要让南方接管学校。』
+「不多了，」他干巴巴地说；「不过南方在我们手里。」
+「而代价的一部分，就是把本区的有色人种学校交到一个南方人手里，让我们在管理上彻底失语？」
+「一点不错，怀恩小姐。可你要是知道，正是黑人自己煽起了南方的这一要求，怕是要吃惊的。」
+「一点也不；您指的是那些有色人种报纸吧。」
+「正是，再加上蒂尔斯韦尔那些精明的文章；他的搭档斯蒂林斯又在克雷斯韦尔身上下功夫，大谈『放肆的黑人教师』，直到克雷斯韦尔发了疯似的要让南方接管学校。」
 
 ===Original===
 “But what do Teerswell and Stillings want?”
@@ -43,12 +43,12 @@ Senator Smith smiled thinly.
 “I believe you can. Well, now, if Alwyn should act unwisely and offend the South, somebody else stands in line for the appointment.”
 
 ===Chinese===
-『可蒂尔斯韦尔和斯蒂林斯图的是什么？』
-『他们要布莱斯·阿尔文出丑。』
-『这话有点费解，』怀恩小姐沉吟。参议员加以阐明。
-『我们把华盛顿的学校交给南方，又毙掉教育法案，以换取他们对咱们一些法案的支持、以及对阿尔文任命的同意。你瞧，我说话坦白。』
-『我受得住，参议员。』
-『我相信你受得住。那么，倘若阿尔文行事失当、冒犯了南方，自然就有人排在他后面接这个任命。』
+「可蒂尔斯韦尔和斯蒂林斯图的是什么？」
+「他们要布莱斯·阿尔文出丑。」
+「这话有点费解，」怀恩小姐沉吟。参议员加以阐明。
+「我们把华盛顿的学校交给南方，又毙掉教育法案，以换取他们对咱们一些法案的支持、以及对阿尔文任命的同意。你瞧，我说话坦白。」
+「我受得住，参议员。」
+「我相信你受得住。那么，倘若阿尔文行事失当、冒犯了南方，自然就有人排在他后面接这个任命。」
 
 ===Original===
 “As Treasurer?” she asked in surprise.
@@ -57,10 +57,10 @@ Senator Smith smiled thinly.
 “Too easily, I fear﻿—unless *you* are very careful. Alwyn has been working like a beaver for the National Education Bill. He’s been in to see me several times, as you probably know. His heart is set on it. He regards its passage as a sort of vindication of his defence of the party.”
 
 ===Chinese===
-『接财务长？』她惊讶地问。
-『哦，不，他们没那么傻，不会提这个；那会触怒他们的靠山——或者我该说他们的工具，南方人。不，他们要的只是财政部注册司长和副司长。这是有色人多年担任过的职位，对他们而言已算雄心勃勃了；斯蒂林斯正是这样向克雷斯韦尔和他的朋友们保证的。』
-『我明白了，』怀恩小姐慢慢地承认。『可他们指望怎样让阿尔文先生栽跟头呢？』
-『太容易了，我怕——除非*你*格外小心。阿尔文为全国教育法案像只河狸似的卖力。他也来见过我好几回，你多半知道。他一颗心全扑在上面了。他把这法案的通过，视作他当初为党辩护的一种正名。』
+「接财务长？」她惊讶地问。
+「哦，不，他们没那么傻，不会提这个；那会触怒他们的靠山——或者我该说他们的工具，南方人。不，他们要的只是财政部注册司长和副司长。这是有色人多年担任过的职位，对他们而言已算雄心勃勃了；斯蒂林斯正是这样向克雷斯韦尔和他的朋友们保证的。」
+「我明白了，」怀恩小姐慢慢地承认。「可他们指望怎样让阿尔文先生栽跟头呢？」
+「太容易了，我怕——除非*你*格外小心。阿尔文为全国教育法案像只河狸似的卖力。他也来见过我好几回，你多半知道。他一颗心全扑在上面了。他把这法案的通过，视作他当初为党辩护的一种正名。」
 
 ===Original===
 “Yes.”
@@ -73,14 +73,14 @@ Senator Smith smiled thinly.
 “Shrewd Mr. Stillings,” the Senator corrected; “but perhaps too shrewd. Suppose Mr. Alwyn should take this occasion to make a thorough defence of the party?”
 
 ===Chinese===
-『是的。』
-『如今，党已经把这法案彻底丢开了，阿尔文不乐意。他要是掉过头来攻击党——』
-『他不会的，』怀恩小姐叫起来，这一惊泄了底，叫人看出她原也没把握。
-『你可知道，他将被邀请，给有色人种高中的毕业生做主旨演讲？』
-『可是，』她反对。『他们已经选定了约翰逊主教；我——』
-『我知道你选了，』参议员笑道，『可法官接到了上头的命令。』
-『精明的蒂尔斯韦尔先生，』怀恩小姐睿智地点评。
-『精明的斯蒂林斯先生，』参议员纠正；『不过也许太精明了。倘若阿尔文先生借这机会，替党做一番彻头彻尾的辩护呢？』
+「是的。」
+「如今，党已经把这法案彻底丢开了，阿尔文不乐意。他要是掉过头来攻击党——」
+「他不会的，」怀恩小姐叫起来，这一惊泄了底，叫人看出她原也没把握。
+「你可知道，他将被邀请，给有色人种高中的毕业生做主旨演讲？」
+「可是，」她反对。「他们已经选定了约翰逊主教；我——」
+「我知道你选了，」参议员笑道，「可法官接到了上头的命令。」
+「精明的蒂尔斯韦尔先生，」怀恩小姐睿智地点评。
+「精明的斯蒂林斯先生，」参议员纠正；「不过也许太精明了。倘若阿尔文先生借这机会，替党做一番彻头彻尾的辩护呢？」
 
 ===Original===
 “But﻿—will he?”
@@ -89,10 +89,10 @@ Miss Wynn walked slowly up Pennsylvania Avenue with a smile on her face.
 “I did not give him the credit,” she declared, repeating it; “I did not give him the credit. Here I was, playing an alluring game on the side, and my dear Tom transforms it into a struggle for bread and butter; for of course, if the Board of Education goes, I lose my place.” She lifted her head and stared along the avenue.
 
 ===Chinese===
-『可是——他会吗？』
-『这就轮到你出场了，』史密斯参议员起身指出，『也是这次面谈的真正缘由。我们全靠你，把党从一个难堪的坑里拽出来。』他和来客握了握手。
+「可是——他会吗？」
+「这就轮到你出场了，」史密斯参议员起身指出，「也是这次面谈的真正缘由。我们全靠你，把党从一个难堪的坑里拽出来。」他和来客握了握手。
 怀恩小姐沿宾夕法尼亚大道慢慢走着，脸上带着笑。
-『我倒没把他算到这份上，』她声明，又重复了一遍；『我倒没把他算到这份上。我本来还在一边玩着一局挺带劲的游戏，我亲爱的汤姆却把它变成了谋饭碗的搏斗；因为教育委员会要是没了，我自然也丢了位子。』她昂起头，沿着大道望去。
+「我倒没把他算到这份上，」她声明，又重复了一遍；「我倒没把他算到这份上。我本来还在一边玩着一局挺带劲的游戏，我亲爱的汤姆却把它变成了谋饭碗的搏斗；因为教育委员会要是没了，我自然也丢了位子。」她昂起头，沿着大道望去。
 
 ===Original===
 A bitterness dawned in her eyes. The whole street was a living insult to her. Here she was, an American girl by birth and breeding, a daughter of citizens who had fought and bled and worked for a dozen generations on this soil; yet if she stepped into this hotel to rest, even with full purse, she would be politely refused accommodation. Should she attempt to go into this picture show she would be denied entrance. She was thirsty with the walk; but at yonder fountain the clerk would roughly refuse to serve her. It was lunch time; there was no place within a mile where she was allowed to eat. The revolt deepened within her.
@@ -106,7 +106,7 @@ This was the thing poor blind Bles was trying to attack by “appeals” for “
 
 ===Chinese===
 这些已知的、明确的歧视之外，还有那未知的、阴魂不散的。在那边的店里，没什么能拦住伙计格外地放肆；在那边的电车上，售票员可能把他的礼貌全留给白人；这个警察的本分，就是把黑人和棕色皮肤的人摁在他们的位置上。这一切卡罗琳·怀恩都想到了，随即笑了笑。
-这就是可怜的、盲目的布莱斯，想靠『呼吁』『正义』去攻讦的东西。胡扯！人会向那头掐住自己脖子的红眼野兽『呼吁』吗？不会。他会稳住自己，直视死亡的眼睛，轻声细语，碰碰运气。于是怀恩小姐稳住了自己，朝一个路过的熟人欢快地挥挥手，又去一家百货店配了几条缎带。那伙计是新来的，急于卖货。
+这就是可怜的、盲目的布莱斯，想靠「呼吁」「正义」去攻讦的东西。胡扯！人会向那头掐住自己脖子的红眼野兽「呼吁」吗？不会。他会稳住自己，直视死亡的眼睛，轻声细语，碰碰运气。于是怀恩小姐稳住了自己，朝一个路过的熟人欢快地挥挥手，又去一家百货店配了几条缎带。那伙计是新来的，急于卖货。
 
 ===Original===
 Meantime her brain was busy. She had a hard task before her. Alwyn’s absurd conscience and quixotic ideas were difficult to cope with. After his last indiscreet talk she had ventured deftly to remonstrate, and she well remembered the conversation.
@@ -119,12 +119,12 @@ Meantime her brain was busy. She had a hard task before her. Alwyn’s absurd co
 
 ===Chinese===
 与此同时，她脑子没闲着。摆在她面前的是一桩难事。阿尔文那荒唐的良心和堂吉诃德式的念头，难对付得很。上回他说了些轻率的话之后，她曾婉转地劝过，那番对话她记得清楚。
-『我说的难道不是实情？』他曾问。
-『完全属实。这就是把它说出口的理由吗？』
-『事实总该让人知道。』
-『是，可该由你来揭穿吗？』
-『不是我，那由谁？』
-『某个在旁处没那么顶用、我又不那么喜欢的人。』
+「我说的难道不是实情？」他曾问。
+「完全属实。这就是把它说出口的理由吗？」
+「事实总该让人知道。」
+「是，可该由你来揭穿吗？」
+「不是我，那由谁？」
+「某个在旁处没那么顶用、我又不那么喜欢的人。」
 
 ===Original===
 “Carrie,” he had been intensely earnest. “I want to do the best thing, but I’m puzzled. I wonder if I’m selling my birthright for six thousand dollars?”
@@ -135,11 +135,11 @@ Meantime her brain was busy. She had a hard task before her. Alwyn’s absurd co
 Well, she must begin again. As she had hoped, he was waiting for her when she reached home. She welcomed him cordially, made a little music for him, and served tea.
 
 ===Chinese===
-『卡丽，』他曾极其热切。『我想做最对的事，可我犯难。我疑心自己是不是在用长子权换六千块钱？』
-『拿不准的时候，就换了罢。』
-『可这正是疑心所在：我也许能感化人；我也许能叫瞎子睁眼；我也许能掀起一场为黑人争权利的十字军。』
-『别信这个；没用的；我们在这国度里永远也争不到权利。』
-『你不信这个！』他惊骇地脱口而出。
+「卡丽，」他曾极其热切。「我想做最对的事，可我犯难。我疑心自己是不是在用长子权换六千块钱？」
+「拿不准的时候，就换了罢。」
+「可这正是疑心所在：我也许能感化人；我也许能叫瞎子睁眼；我也许能掀起一场为黑人争权利的十字军。」
+「别信这个；没用的；我们在这国度里永远也争不到权利。」
+「你不信这个！」他惊骇地脱口而出。
 那么，她得从头再来。如她所愿，她到家时他正等着。她热忱地迎他，为他弹了一曲，端上茶。
 
 ===Original===
@@ -152,13 +152,13 @@ Well, she must begin again. As she had hoped, he was waiting for her when she re
 “Yes, and probably your nomination will come before the speech and confirmation after.”
 
 ===Chinese===
-『布莱斯，』她说，『反对派给你布下了一个相当精明的陷阱。』
-『什么？』他心不在焉地问。
-『他们要让你当选高中毕业典礼的演讲人。』
-『我？胡扯！』
-『就是你——而且不是胡扯，『教育』会是你顺理成章的题目。说真的，他们运作得使党的头头们都指望着，你来替他们放弃教育法案一事辩护。』
-『什么！』
-『是的，而且你的提名多半会在演讲之前下来，确认在演讲之后。』
+「布莱斯，」她说，「反对派给你布下了一个相当精明的陷阱。」
+「什么？」他心不在焉地问。
+「他们要让你当选高中毕业典礼的演讲人。」
+「我？胡扯！」
+「就是你——而且不是胡扯，『教育』会是你顺理成章的题目。说真的，他们运作得使党的头头们都指望着，你来替他们放弃教育法案一事辩护。」
+「什么！」
+「是的，而且你的提名多半会在演讲之前下来，确认在演讲之后。」
 
 ===Original===
 Bles walked the floor excitedly for a while and then sat down and smiled.
@@ -171,10 +171,12 @@ Bles walked the floor excitedly for a while and then sat down and smiled.
 
 ===Chinese===
 布莱斯激动地在屋里来回走了几圈，然后坐下，笑了。
-『这一手很精明，』他说；『可我觉得我得谢谢他们。』
-『我可不谢。不过嘛——
+「这一手很精明，」他说；「可我觉得我得谢谢他们。」
+「我可不谢。不过嘛——
 
-> 「『眼见那工兵被自家的炮仗炸上天，倒是一桩乐事。』」』
+> 『眼见那工兵被自家的炮仗
+
+ 炸上天，倒是一桩乐事。』」
 
 ===Original===
 Bles mused and she watched him covertly. Suddenly she leaned over.
@@ -184,7 +186,7 @@ He did not discuss the matter, and she was equally reticent; but when he entered
 
 ===Chinese===
 布莱斯沉吟，她悄悄地观察他。忽然她倾过身来。
-『再者，』她说，『大约就在那个日子，我有可能丢掉教书的差事。』
+「再者，」她说，「大约就在那个日子，我有可能丢掉教书的差事。」
 他飞快地看她一眼，她便解释了学校管理上即将到来的那场变革。
 他没有讨论这事，她也同样缄默；可当他走进寓所大门、收起邮件、缓缓登上楼梯时，他这一生的战斗来了。
 
@@ -208,13 +210,13 @@ The cold sweat oozed on his face; throwing up the window, he drank in the Spring
 
 ===Chinese===
 他把报纸一摔，热血在耳畔轰鸣。那叫人作呕的念头是：这是真的。他若真做了那篇被要求的演讲，便像一条听主人号令的狗。
-冷汗渗上了他的脸；他推开窗，大口吸着春风，凝视这座他曾觉得那样迷人的城市。不知怎的，它看着像那片沼泽，只是不如沼泽美；他伸展双臂，唇间吐出一个名字——『佐拉！』
+冷汗渗上了他的脸；他推开窗，大口吸着春风，凝视这座他曾觉得那样迷人的城市。不知怎的，它看着像那片沼泽，只是不如沼泽美；他伸展双臂，唇间吐出一个名字——「佐拉！」
 
 ===Original===
 He turned hastily to his desk and looked at the other piece of mail﻿—a single sealed note carefully written on heavy paper. He did not recognize the handwriting. Then his mind flew off again. What would they say if he failed to get the office? How they would silently hoot and jeer at the upstart who suddenly climbed so high and fell. And Carrie Wynn﻿—poor Carrie, with her pride and position dragged down in his ruin: how would she take it? He writhed in soul. And yet, to be a man; to say calmly, “No”; to stand in that great audience and say, “My people first and last”; to take Carrie’s hand and together face the world and struggle again to newer finer triumphs﻿—all this would be very close to attainment of the ideal. He found himself staring at the little letter. Would she go? Would she, could she, lay aside her pride and cynicism, her dainty ways and little extravagances? An odd fancy came to him: perhaps the answer to the riddle lay sealed within the envelope he fingered.
 
 ===Chinese===
-他急忙转身回到书桌前，看另一件邮件——一封封了口的短信，工整地写在厚信纸上。他认不出这字迹。随即他的心思又飞远了。他若是丢了这官位，他们会怎么说？他们该怎样暗暗嗤笑、讥诮这个骤然爬得这么高又栽下来的人。而卡丽·怀恩——可怜的卡丽，她的骄傲和地位要随着他的倾覆一同被拖下水：她怎么受得了？他的灵魂在扭动。然而，做一个男子汉；平静地说一声『不』；站在那广大的听众面前说：『我的族人，从头到尾，是第一位的』；牵起卡丽的手，一同面对世界，重新奋斗，去争更崭新、更精微的胜利——这一切，都将近乎达成那个理想。他发觉自己正盯着那封小信。她会走吗？她肯不肯、能不能放下她的骄傲和愤世、她的精致做派和那些小小的奢靡？一个古怪的念头冒上来：也许这谜语的答案，就封在他指间的这只信封里。
+他急忙转身回到书桌前，看另一件邮件——一封封了口的短信，工整地写在厚信纸上。他认不出这字迹。随即他的心思又飞远了。他若是丢了这官位，他们会怎么说？他们该怎样暗暗嗤笑、讥诮这个骤然爬得这么高又栽下来的人。而卡丽·怀恩——可怜的卡丽，她的骄傲和地位要随着他的倾覆一同被拖下水：她怎么受得了？他的灵魂在扭动。然而，做一个男子汉；平静地说一声「不」；站在那广大的听众面前说：「我的族人，从头到尾，是第一位的」；牵起卡丽的手，一同面对世界，重新奋斗，去争更崭新、更精微的胜利——这一切，都将近乎达成那个理想。他发觉自己正盯着那封小信。她会走吗？她肯不肯、能不能放下她的骄傲和愤世、她的精致做派和那些小小的奢靡？一个古怪的念头冒上来：也许这谜语的答案，就封在他指间的这只信封里。
 
 ===Original===
 He opened it. Within lay four lines of writing﻿—no more﻿—no address, no signature; simply the words:
@@ -229,10 +231,10 @@ He stared at the lines. Eleven o’clock﻿—twelve﻿—one﻿—chimed the de
 ===Chinese===
 他拆开它。里面是四行字——再没有别的——没有地址，没有署名；只有这些话：
 
-> 「『任那门道如何狭窄，
+> 「任那门道如何狭窄，
  任那卷册如何载满刑谴；
  我是我命运的主宰，
- 我是我灵魂的统帅。』」
+ 我是我灵魂的统帅。」
 
 他凝视着这几行。十一点——十二点——一点——低沉嗓音的钟在外面敲响，阿尔文这才上床。
 
@@ -254,13 +256,13 @@ Mrs. Vanderpool heard Miss Wynn’s story next day with some inward dismay. Real
 “And if that strong influence were found?” said Mrs. Vanderpool thoughtfully.
 
 ===Chinese===
-『可我并不认识阿尔文先生。』
-『我还以为您认识；您极力举荐过他。』
-『在南方时我略有耳闻，在这里我也关注过他的前程。』
-『这样的前程此刻被毁，未免太可惜了。』
-『可有这个必要吗？倘若他维护教育法案呢？』
-『还要批评本党？』怀恩小姐问。『那要拉他过来，得费大力气。』
-『要是这大力气找得到呢？』范德普尔太太若有所思地说。
+「可我并不认识阿尔文先生。」
+「我还以为您认识；您极力举荐过他。」
+「在南方时我略有耳闻，在这里我也关注过他的前程。」
+「这样的前程此刻被毁，未免太可惜了。」
+「可有这个必要吗？倘若他维护教育法案呢？」
+「还要批评本党？」怀恩小姐问。「那要拉他过来，得费大力气。」
+「要是这大力气找得到呢？」范德普尔太太若有所思地说。
 
 ===Original===
 “It would surely involve some other important concession to the South.”
@@ -269,9 +271,9 @@ Mrs. Vanderpool looked up, and an interjection hovered on her lips. Was it possi
 Miss Wynn hesitated. She had not succeeded even in guessing the source of Mrs. Vanderpool’s interest in Alwyn, and without that her appeal was but blind groping. She stopped on her way to the door to admire a bronze statuette and find time to think.
 
 ===Chinese===
-『那势必牵连着，要对南方做出某些别的重要让步。』
+「那势必牵连着，要对南方做出某些别的重要让步。」
 范德普尔太太抬起头，一声惊叹悬在唇边。难道阿尔文男子气概的代价，会是她丈夫去巴黎的任命吗？倘若真是如此呢？
-『我尽力而为，』她和气地说；『可我怕也帮不上多少忙。』
+「我尽力而为，」她和气地说；「可我怕也帮不上多少忙。」
 怀恩小姐犹豫了。她连范德普尔太太为何对阿尔文上心都猜不透，少了这一层，她的请求不过是盲人摸象。她在走向门口的途中停下，赞赏一尊青铜小像，也好争取点时间想想。
 
 ===Original===
@@ -282,11 +284,11 @@ On the way up town she concluded that there was but one chance of success: she m
 “What will you say in your speech?” she asked him that night as he rose to go.
 
 ===Chinese===
-『您对青铜器有兴趣？』范德普尔太太问。
-『哦，不；我可穷多了。不过我在雕塑上略有些涉猎。』
-『当真？』范德普尔太太流露出一点兴趣，怀恩小姐却不得不带着不多的一点收获告辞了。
+「您对青铜器有兴趣？」范德普尔太太问。
+「哦，不；我可穷多了。不过我在雕塑上略有些涉猎。」
+「当真？」范德普尔太太流露出一点兴趣，怀恩小姐却不得不带着不多的一点收获告辞了。
 回城里的路上，她断定成功只有一线机会：她得替阿尔文写那篇演讲。她拿出当机立断的性子，立刻着手筹划。
-『你那篇演讲打算说什么？』那天晚上他起身要走时，她问。
+「你那篇演讲打算说什么？」那天晚上他起身要走时，她问。
 
 ===Original===
 He looked at her and she wavered slightly under his black eyes. The fight was becoming a little too desperate even for her steady nerves.
@@ -296,8 +298,8 @@ She asked herself why she had been so foolish; and yet, somehow, sitting there a
 
 ===Chinese===
 他看着她，在那双黑眼睛下她微微动摇了。这场较量即便对她那稳健的神经而言，也开始太凶险了些。
-『你总不至于要我不老实吧？』他问。
-『不至于，』她不由自主地答，话一出口便后悔了。他给了她一个少有的、甜美的微笑，随即起身，她还没领会他的意图，他已吻过她的手，走了。
+「你总不至于要我不老实吧？」他问。
+「不至于，」她不由自主地答，话一出口便后悔了。他给了她一个少有的、甜美的微笑，随即起身，她还没领会他的意图，他已吻过她的手，走了。
 她问自己怎么这般蠢；然而，不知怎的，独自坐在炉光里，她有生以来头一回为自己超越了阴谋诡计而高兴。继而她叹息、微笑，又开始重新盘算。后来蒂尔斯韦尔来了，还带来了他的朋友斯蒂林斯。他们见到的女主人快快活活、妙语如珠。
 
 ===Original===
@@ -316,10 +318,10 @@ Did he understand? She was not sure. She was sorry she had said it; but she mean
 
 ===Chinese===
 大日子到了。他有她的笔记、她的建议、她的暗示，可她也不知道他最终会说什么。
-『你来听吗？』他问。
-『不来，』她低声说。
-『这样最好，』他说，随即慢慢补了一句，『我不愿你有一天鄙视我。』
-她尖锐地回：『我就是要鄙视你！』
+「你来听吗？」他问。
+「不来，」她低声说。
+「这样最好，」他说，随即慢慢补了一句，「我不愿你有一天鄙视我。」
+她尖锐地回：「我就是要鄙视你！」
 他懂了吗？她拿不准。她后悔说了这话；可她说得狠狠地、是真心的。随后他离开她——已是下午四点，而他八点开讲。
 
 ===Original===
@@ -327,7 +329,7 @@ In the morning she came down early, despite some dawdling over her toilet. She b
 She laid the paper aside and slowly finished her coffee. A few minutes later she went to her desk and sat there so long that she started at hearing the clock strike nine.
 
 ===Chinese===
-早上她起了个大早，盥洗时虽有几分磨蹭。她把晨报带进餐厅，坐着边喝咖啡边看。她往后一靠，从容地浏览标题。头版上不过是一桩离婚、一场革命、一家新托拉斯。她又抿了一口咖啡，翻过一页。就在那儿：『有色人种高中落幕——黑人次演说家恶毒攻击共和党。』
+早上她起了个大早，盥洗时虽有几分磨蹭。她把晨报带进餐厅，坐着边喝咖啡边看。她往后一靠，从容地浏览标题。头版上不过是一桩离婚、一场革命、一家新托拉斯。她又抿了一口咖啡，翻过一页。就在那儿：「有色人种高中落幕——黑人演说家恶毒攻击共和党。」
 她把报纸搁在一边，慢慢喝完咖啡。几分钟后她走到书桌前坐下，坐得那样久，听见钟敲九点时猛地一惊。
 
 ===Original===
@@ -338,7 +340,7 @@ When she reached home Stillings was there, and they talked earnestly. The bell r
 ===Chinese===
 一天过去了。她放学回家时买了一份晚报。得知参议院否决了阿尔文的提名；萨缪尔·斯蒂林斯被提名并确认为财政部注册司长，而汤姆·蒂尔斯韦尔先生将任其副手；又，改组教育委员会的法案也已通过——她对这一切并不意外。她写了两张便条，出门散步时顺道寄了。
 她到家时斯蒂林斯在，两人谈得恳切。门铃猛烈地响起来。蒂尔斯韦尔冲了进来。
-『嘿，卡丽！』他急切地叫。
+「嘿，卡丽！」他急切地叫。
 
 ===Original===
 “Well, Tom,” she responded, giving him a languid hand. Stillings rose and departed. Teerswell nodded and said:
@@ -350,13 +352,13 @@ When she reached home Stillings was there, and they talked earnestly. The bell r
 “With his bargain?” quickly. “Yes.”
 
 ===Chinese===
-『嘿，汤姆，』她应，慵懒地递给他一只手。斯蒂林斯起身走了。蒂尔斯韦尔点点头，说：
-『那么，你觉得昨晚怎样？』
-『听说是篇了不起的演说。』
-『一篇蠢演说——我算下来，这篇演说让他损失了两万四到四万八千块。』
-『说不定他对这买卖很满意。』
-『说不定。你呢？』
-『对他的买卖？』她飞快地说。『满意。』
+「嘿，汤姆，」她应，慵懒地递给他一只手。斯蒂林斯起身走了。蒂尔斯韦尔点点头，说：
+「那么，你觉得昨晚怎样？」
+「听说是篇了不起的演说。」
+「一篇蠢演说——我算下来，这篇演说让他损失了两万四到四万八千块。」
+「说不定他对这买卖很满意。」
+「说不定。你呢？」
+「对他的买卖？」她飞快地说。「满意。」
 
 ===Original===
 “No,” he pressed her, “with your bargain?”
@@ -368,13 +370,13 @@ When she reached home Stillings was there, and they talked earnestly. The bell r
 “Come. See what I’ve bought. You know I have a salary now.” He produced a ring with a small diamond cluster.
 
 ===Chinese===
-『不，』他逼问，『对你自己的买卖呢？』
-『什么买卖？』她闪避。
-『嫁给他呀。』
-『哦，不；那告吹了。』
-『吹了？』蒂尔斯韦尔欢喜地叫。『好极了！从一开始就是犯傻——那个黑人乡下——』
-『轻点儿，』怀恩小姐制止他。『我这习惯还没戒掉。』
-『来。瞧我买了什么。你知道我现在有薪水了。』他拿出一枚镶着一小簇钻石的戒指。
+「不，」他逼问，「对你自己的买卖呢？」
+「什么买卖？」她闪避。
+「嫁给他呀。」
+「哦，不；那告吹了。」
+「吹了？」蒂尔斯韦尔欢喜地叫。「好极了！从一开始就是犯傻——那个黑人乡下——」
+「轻点儿，」怀恩小姐制止他。「我这习惯还没戒掉。」
+「来。瞧我买了什么。你知道我现在有薪水了。」他拿出一枚镶着一小簇钻石的戒指。
 
 ===Original===
 “How pretty!” she said, taking it and looking at it. Then she handed it back.
@@ -385,12 +387,12 @@ She looked at him queerly.
 “I have. This is still another.” And uncovering her hand she showed a ring with a large and beautiful diamond.
 
 ===Chinese===
-『真漂亮！』她说，接过来端详。然后又递还给他。
-他快活地笑。『它是你的了，卡丽。你要嫁给我。』
+「真漂亮！」她说，接过来端详。然后又递还给他。
+他快活地笑。「它是你的了，卡丽。你要嫁给我。」
 她怪怪地看着他。
-『是吗？可我已经另有一枚戒指了，』她说。
-『哦，把阿尔文那枚退回去就是。』
-『退过了。这又是另一枚。』她把手上的覆盖物一掀，露出一枚镶着一颗又大又美的钻石的戒指。
+「是吗？可我已经另有一枚戒指了，」她说。
+「哦，把阿尔文那枚退回去就是。」
+「退过了。这又是另一枚。」她把手上的覆盖物一掀，露出一枚镶着一颗又大又美的钻石的戒指。
 
 ===Original===
 He rose. “Whose is that?” he demanded apprehensively.
@@ -403,14 +405,14 @@ He stared at her helplessly. “I﻿—I﻿—don’t understand!” he stammere
 “No,” she coolly interrupted, “to the Register of the Treasury.”
 
 ===Chinese===
-他站起身。『这是谁的？』他不安地质问。
-『我的——』她的眼睛迎上他的。
-『可谁送给你的？』
-『斯蒂林斯先生，』是柔软的回答。
-他无助地瞪着她。『我——我——不明白！』他结巴。
-『这个嘛，长话短说，我跟斯蒂林斯先生订婚了。』
-『什么！跟那个扁头的——』
-『不，』她冷冷地打断，『是跟财政部注册司长。』
+他站起身。「这是谁的？」他不安地质问。
+「我的——」她的眼睛迎上他的。
+「可谁送给你的？」
+「斯蒂林斯先生，」是柔软的回答。
+他无助地瞪着她。「我——我——不明白！」他结巴。
+「这个嘛，长话短说，我跟斯蒂林斯先生订婚了。」
+「什么！跟那个扁头的——」
+「不，」她冷冷地打断，「是跟财政部注册司长。」
 
 ===Original===
 The man was too dumbfounded, too overwhelmed for coherent speech.
@@ -420,9 +422,9 @@ She motioned him to a chair. He obeyed like one in a trance.
 
 ===Chinese===
 这男人惊得目瞪口呆、五雷轰顶，话都说不囫囵了。
-『可——可——来吧；看在上帝的份上——你何苦把自己糟蹋在——在这样一个——你在开玩笑——你——』
+「可——可——来吧；看在上帝的份上——你何苦把自己糟蹋在——在这样一个——你在开玩笑——你——」
 她示意他坐下。他像梦游似的照做了。
-『好了，汤姆，冷静些。我还是奶娃娃的时候爱过你，可那早过去了。如今，汤姆，你是个叫人受不了的无赖，而我嘛——我也太像你了，一家子里容不下两个。』
+「好了，汤姆，冷静些。我还是奶娃娃的时候爱过你，可那早过去了。如今，汤姆，你是个叫人受不了的无赖，而我嘛——我也太像你了，一家子里容不下两个。」
 
 ===Original===
 “But, Stillings!” he burst forth, almost in tears. “The snake﻿—what is he?”
@@ -432,11 +434,11 @@ She laughed.
 “I think he is. But he’s such an exceptional rascal; he appeals to me. You know, Tom, we’re all more or less rascally﻿—except one.”
 
 ===Chinese===
-『可是，斯蒂林斯！』他几乎要落泪地爆发出来。『那条蛇——他算什么东西？』
-『几乎跟你一样坏，我承认；可他有四千块的年薪，又有攒得住钱的脑子。说真的，我需要它；因为，多亏了你的政治活动，我自己的位子没了。』
-『可他是个——该死的无赖！』受伤的自负这会儿占了上风。
+「可是，斯蒂林斯！」他几乎要落泪地爆发出来。「那条蛇——他算什么东西？」
+「几乎跟你一样坏，我承认；可他有四千块的年薪，又有攒得住钱的脑子。说真的，我需要它；因为，多亏了你的政治活动，我自己的位子没了。」
+「可他是个——该死的无赖！」受伤的自负这会儿占了上风。
 她笑起来。
-『我也这么想。可他是个出类拔萃的无赖；正对我的胃口。你知道的，汤姆，咱们多少都有点无赖——除了一个人。』
+「我也这么想。可他是个出类拔萃的无赖；正对我的胃口。你知道的，汤姆，咱们多少都有点无赖——除了一个人。」
 
 ===Original===
 “Except who?” he asked quickly.
@@ -445,10 +447,10 @@ She laughed.
 “Yes,” she slowly agreed. “Bles Alwyn, the Fool﻿—and the Man. But by grace of the Negro Problem, I cannot afford to marry a man﻿—Hark! Someone is on the steps. I’m sure it’s Bles. You’d better go now. Don’t attempt to fight with him; he’s very strong. Good night.”
 
 ===Chinese===
-『除了谁？』他急切地问。
-『布莱斯·阿尔文。』
-『那个傻子！』
-『是的，』她慢慢地点头。『布莱斯·阿尔文，那个傻子——也是那个男子汉。可承蒙黑人问题的恩典，我可嫁不起一个男子汉——听！台阶上有人。准是布莱斯。你最好这就走吧。别想跟他动手；他力气很大。晚安。』
+「除了谁？」他急切地问。
+「布莱斯·阿尔文。」
+「那个傻子！」
+「是的，」她慢慢地点头。「布莱斯·阿尔文，那个傻子——也是那个男子汉。可承蒙黑人问题的恩典，我可嫁不起一个男子汉——听！台阶上有人。准是布莱斯。你最好这就走吧。别想跟他动手；他力气很大。晚安。」
 
 ===Original===
 Alwyn entered. He didn’t notice Teerswell as he passed out. He went straight to Miss Wynn holding a crumpled note, and his voice faltered a little.
@@ -460,11 +462,11 @@ Alwyn entered. He didn’t notice Teerswell as he passed out. He went straight t
 
 ===Chinese===
 阿尔文进来。蒂尔斯韦尔出去时他都没留意。他径直走向怀恩小姐，手里捏着一张揉皱的便条，嗓音有点颤。
-『你是当真的？』
-『是的，布莱斯。』
-『为什么？』
-『因为我自私，而且——渺小。』
-『不，你不渺小。你想渺小；可算了罢，卡丽；这不值得。来，咱们本本分分地穷——而自由。』
+「你是当真的？」
+「是的，布莱斯。」
+「为什么？」
+「因为我自私，而且——渺小。」
+「不，你不渺小。你想渺小；可算了罢，卡丽；这不值得。来，咱们本本分分地穷——而自由。」
 
 ===Original===
 She regarded him a moment, searchingly, then a look half quizzical, half sorrowful came into her eyes. She put both her hands on his shoulders and said as she kissed his lips:
@@ -472,4 +474,4 @@ She regarded him a moment, searchingly, then a look half quizzical, half sorrowf
 
 ===Chinese===
 她探究地端详了他片刻，随即一种半是揶揄、半是哀伤的神情浮上她眼里。她把双手搭在他肩上，吻着他的唇说：
-『布莱斯，你几乎要说服我——去做个傻子了。去吧。』
+「布莱斯，你几乎要说服我——去做个傻子了。去吧。」

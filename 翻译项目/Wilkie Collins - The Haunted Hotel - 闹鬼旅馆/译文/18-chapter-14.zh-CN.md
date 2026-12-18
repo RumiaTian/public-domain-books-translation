@@ -6,9 +6,10 @@ As the summer months advanced, the transformation of the Venetian palace into th
 The outside of the building, with its fine Palladian front looking on the canal, was wisely left unaltered. Inside, as a matter of necessity, the rooms were almost rebuilt—so far at least as the size and the arrangement of them were concerned. The vast saloons were partitioned off into "apartments" containing three or four rooms each. The broad corridors in the upper regions afforded spare space enough for rows of little bedchambers, devoted to servants and to travellers with limited means. Nothing was spared but the solid floors and the finely-carved ceilings.
 
 ===Chinese===
+
 随着夏日时光的推移，威尼斯旧宫（the Venetian palace）改建为现代旅馆的工程迅速接近尾声。
 
-建筑的外观——面向运河的精美的帕拉第奥式立面——被明智地保留原样。内部则因实际需要几乎重建——至少在房间的大小和布局上是如此。宽敞的大厅被分隔成一间间"套房"，每套包含三四间房。上层宽阔的走廊提供了足够的空间，排列着一排排小卧室，供仆役和囊中羞涩的旅客使用。只有坚固的地板和精美雕刻的天花板得以保留。
+建筑的外观——面向运河的精美的帕拉第奥式立面——被明智地保留原样。内部则因实际需要几乎重建——至少在房间的大小和布局上是如此。宽敞的大厅被分隔成一间间“套房”，每套包含三四间房。上层宽阔的走廊提供了足够的空间，排列着一排排小卧室，供仆役和囊中羞涩的旅客使用。只有坚固的地板和精美雕刻的天花板得以保留。
 
 ===Original===
 These last, in excellent preservation as to workmanship, merely required cleaning, and regilding here and there, to add greatly to the beauty and importance of the best rooms in the hotel. The only exception to the complete reorganization of the interior was at one extremity of the edifice, on the first and second floors. Here there happened, in each case, to be rooms of such comparatively moderate size, and so attractively decorated, that the architect suggested leaving them as they were. It was afterwards discovered that these were no other than the apartments formerly occupied by Lord Montbarry (on the first floor), and by Baron Rivar (on the second). The room in which Montbarry had died was still fitted up as a bedroom, and was now distinguished as Number Fourteen. The room above it, in which the Baron had slept, took its place on the hotel-register as Number Thirty-Eight. With the ornaments on the walls and ceilings cleaned and brightened up, and with the heavy old-fashioned beds, chairs, and tables replaced by bright, pretty, and luxurious modern furniture, these two promised to be at once the most attractive and the most comfortable bedchambers in the hotel. As for the once-desolate and disused ground floor of the building, it was now transformed, by means of splendid dining-rooms, reception-rooms, billiard-rooms, and smoking-rooms, into a palace by itself.
@@ -52,11 +53,12 @@ Miss Haldane looked up quickly from her work. "Surely he is not going to leave u
 "My dear! he has already stayed at his uncle's house a month longer than he intended. His father and mother naturally expect to see him at home again."
 
 ===Chinese===
-"我不知道，"她有一天说，"等亚瑟走了我该怎么办。"
 
-海尔丹小姐从手中的活计上抬起头来。"他不会要离开我们吧！"她惊呼道。
+“我不知道，”她有一天说，“等亚瑟走了我该怎么办。”
 
-"亲爱的！他在他舅舅家已经多住了一个月。他的父母自然盼着他回家。"
+海尔丹小姐从手中的活计上抬起头来。“他不会要离开我们吧！”她惊呼道。
+
+“亲爱的！他在他舅舅家已经多住了一个月。他的父母自然盼着他回家。”
 
 ===Original===
 Miss Haldane met this difficulty with a suggestion, which could only have proceeded from a judgment already disturbed by the ravages of the tender passion. "Why can't his father and mother go and see him at Lord Montbarry's?" she asked. "Sir Theodore's place is only thirty miles away, and Lady Barville is Lord Montbarry's sister. They needn't stand on ceremony."
@@ -70,13 +72,14 @@ Miss Haldane met this difficulty with a suggestion, which could only have procee
 Miss Haldane bent her head again over her work. Suddenly as it was done, her aunt had seen her face—and her face betrayed her.
 
 ===Chinese===
-海尔丹小姐提出了一个应对这个难题的建议，而这建议只能出自一个已被柔情的侵扰搅乱了判断力的人。"他的父母为什么不能去蒙巴里勋爵那里看他呢？"她问。"西奥多爵士（Sir Theodore）的庄园离这里只有三十英里，巴维尔夫人（Lady Barville）是蒙巴里勋爵的妹妹。他们不必拘礼。"
 
-"他们可能还有别的安排，"卡伯里太太评论道。
+海尔丹小姐提出了一个应对这个难题的建议，而这建议只能出自一个已被柔情的侵扰搅乱了判断力的人。“他的父母为什么不能去蒙巴里勋爵那里看他呢？”她问。“西奥多爵士（Sir Theodore）的庄园离这里只有三十英里，巴维尔夫人（Lady Barville）是蒙巴里勋爵的妹妹。他们不必拘礼。”
 
-"亲爱的姨妈，这我们可不知道！不如您问问亚瑟？"
+“他们可能还有别的安排，”卡伯里太太评论道。
 
-"不如*你*问他？"
+“亲爱的姨妈，这我们可不知道！不如您问问亚瑟？”
+
+“不如*你*问他？”
 
 海尔丹小姐又低下头做手中的活计。尽管动作很快，她姨母还是看到了她的脸——而她的脸出卖了她。
 

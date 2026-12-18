@@ -119,9 +119,6 @@ The horse’s actions had all been a puzzle to Jeff at first, and as he finally 
 
 ===Chinese===
 这马的一举一动，起初在杰夫眼里整个是个谜；待他终于明白过来，只剩下一肚子的惊异，人跟失了魂似的怔在那里。他原打算着那马一见他就会撒腿跑掉，结果人家亮出来的，是应战的架势。小马不肯再驮着伤号往前走；他那个没了依着的伙伴，他也不肯托付给任何生人。
-
----
-
 ===Original===
 Two months or more had passed since Clint and Smoky had met in the dust of the bare corral. In that time the man and horse’d had fights; some had been mighty wicked, and the wild horse would of killed the man too if the chance had come, but all thru them fights the man had won﻿—slow and easy, but he’d won. Then gradually Smoky begin to get confidence in the human, and then a liking; he’d got to looking for his company and would nicker with a glad feeling as he’d see that human come towards him of evenings, and he’d go the length of his picket rope to meet him.
 
@@ -175,9 +172,6 @@ That was done in time, and as the gate was closed Clint’s hands went limp and 
 
 ===Chinese===
 这事办得正及时，门一关上，克林特两手一软，瘫倒在地。幸亏杰夫隔着畜栏的栏杆够得着他；饶是那样，他也费了好一番腾挪，才把牛仔连拉带拽从栏杆底下弄出来，没惊动烟儿。而杰夫抱起克林特朝屋子走去的时候，横在他和那小马中间的是又高又结实的栏杆——这对他实在是桩天大的好事；因为那畜栏尽管又高又结实，杰夫心里还是犯着几分嘀咕，一边走一边回头张望，拿不准它到底拦不拦得住他。
-
----
-
 ===Original===
 The sun had sunk away, and dark had come before Clint came to well enough so things was plain to him and he could talk. Jeff had made him as comfortable as was possible, boiled some jerky and made a strong broth which he was holding under Clint’s nose for him to sniff at.
 
@@ -345,9 +339,6 @@ Clint’s heart fluttered up his throat and came near choking him﻿—“Yep! I
 
 ===Chinese===
 克林特的心扑腾一下蹿上喉咙眼儿，险些把他噎住——「可不！我是真想要他，」工头接着往下说，「可前前后后想过之后，我算计着，这马真论起归属来，与其说是公司的、是我的，不如说是你的。他是匹一个人的马，而你，克林特，就是那一个人；退一步说，就算这马哪天看上了我——我知道没这回事——我也断断不想把他从你身边拿走——在我见过方才那些之后，断断不能。」
-
----
-
 ===Original===
 Clint had underfiggered considerable when he’d said how he thought he’d be all right again in a few days. A week passed and very little strength had gathered from his hips up. His back felt as broke, and he had no power to straighten up again once he’d stoop. He couldn’t even pick up a spur.
 
@@ -365,9 +356,6 @@ Clint had looked at Smoky in a new way since Jeff had come and left. The visit o
 
 ===Chinese===
 自打杰夫来过又走，克林特看烟儿，换了一副新眼光。老牛仔这一趟，引出了小马身上的一些东西——那些东西，克林特做梦也不曾想过会出现在随便哪匹马身上。他先是大大吃了一惊，跟着又生出几分得意：能在骟马心里养出这样一份情义的，竟是他。这马也等于是他的了——这一下，把他怕失去马的那桩心事彻底封了顶，万事妥帖。
-
----
-
 ===Original===
 A month went by, the roundup wagons was stringing out for the fall works, and the cow with the big “weaner” calf was hunting a hole. There was twenty-two riders with Jeff Nick’s wagon, and amongst ’em a grinning from ear to ear at some joke a cowboy had sprung was Clint, and riding Smoky.
 
@@ -426,13 +414,13 @@ Signs showed where the saddle had been on his back too. A cowboy had run him in 
 Jeff had agreed, and that’s how come Smoky found him in amongst the saddle horses that day. He’d showed some of how he’d took a *natural* liking for the bay, and if one didn’t recognize a brother in the other the way they went at scratching each other’s withers couldn’t of meant much.
 
 ===Chinese===
-杰夫也这么看——所以那天烟儿才会在鞍马堆里找见他。他也多少亮了亮自己那份对骝色马*天生*的亲近；要是俩谁都没在对方身上认出个兄弟，他们那样互相啃起对方耆甲的热乎劲儿，也就算不得什么了。
+杰夫也这么看——所以那天烟儿才会在鞍马堆里找见他。他也多少亮了亮自己那份对骝色马*天生*的亲近；要是俩谁都没在对方身上认出个兄弟，他们那样互相啃起对方鬐甲的热乎劲儿，也就算不得什么了。
 
 ===Original===
 It was thru an intermission at wither scratching that Smoky seen Clint open the outside gate of the corral and walk in. Alongside of him was Jeff Nicks who’d come along to point out Clint’s string of ponies. Smoky watched them two for quite a spell; he watched Jeff the most, but pretty soon went to scratching his brother’s withers again. Clint was all right now and well able to take care of himself, he must of thought﻿—Anyway there wasn’t the feeling in him that Clint needed any protection.
 
 ===Chinese===
-啃耆甲啃到中场歇气的当口，烟儿瞧见克林特推开畜栏的外门走了进来，身边是杰夫·尼克斯，他是专程来指认克林特名下那一串坐骑的。烟儿瞧了那两位好一阵；瞧杰夫瞧得最久，可没多会儿，又回头啃起他兄弟的耆甲来。克林特如今好好的，照管自个儿绰绰有余，他心里约莫是这么想的——反正，他心里没有那层感觉，觉着克林特还需要什么护持。
+啃鬐甲啃到中场歇气的当口，烟儿瞧见克林特推开畜栏的外门走了进来，身边是杰夫·尼克斯，他是专程来指认克林特名下那一串坐骑的。烟儿瞧了那两位好一阵；瞧杰夫瞧得最久，可没多会儿，又回头啃起他兄弟的鬐甲来。克林特如今好好的，照管自个儿绰绰有余，他心里约莫是这么想的——反正，他心里没有那层感觉，觉着克林特还需要什么护持。
 
 ===Original===
 Clint had come to see him that evening, and he’d noticed as his pardner came that some of the cowboys was watching him from the next corral. He looked over Clint’s shoulder at ’em and sent out a long whistling snort.

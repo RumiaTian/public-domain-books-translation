@@ -5,4 +5,4 @@ Scene Swanhaven Lodge
 
 ===Chinese===
 
-场景：天鹅湖别墅
+场景：斯旺海文庄园

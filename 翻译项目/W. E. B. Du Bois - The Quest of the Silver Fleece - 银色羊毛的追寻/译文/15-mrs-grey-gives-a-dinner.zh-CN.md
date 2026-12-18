@@ -4,7 +4,7 @@
 The Hon. Charles Smith, Miss Sarah’s brother, was walking swiftly uptown from Mr. Easterly’s Wall Street office and his face was pale. At last the Cotton Combine was to all appearances an assured fact and he was slated for the Senate. The price he had paid was high: he was to represent the interests of the new trust and sundry favorable measures were already drafted and reposing in the safe of the combine’s legal department. Among others was one relating to child labor, another that would effect certain changes in the tariff, and a proposed law providing for a cotton bale of a shape and dimensions different from the customary﻿—the last constituting a particularly clever artifice which, under the guise of convenience in handling, would necessitate the installation of entirely new gin and compress machinery, to be supplied, of course, by the trust.
 
 ===Chinese===
-可敬的查尔斯·史密斯（Charles Smith），萨拉小姐的哥哥，正从伊斯特利先生的华尔街办公室快步往城里走，脸色发白。棉花合并案总算万事俱备、只欠东风了，而他也内定了参议院的位置。他付的代价可不低：他要代表新托拉斯的利益，几桩有利的法案已经拟好，躺在托拉斯法律部的保险柜里了。其中包括一项关于童工的，另一项会对关税作若干改动，还有一项拟议中的法律，规定一种与惯例不同的形状和尺寸的棉包——最后这一项是个特别精巧的伎俩，名为便于搬运，实则必须安装全新的轧花和压包设备，而这些设备，当然，概由托拉斯供应。
+尊敬的查尔斯·史密斯（Charles Smith），萨拉小姐的哥哥，正从伊斯特利先生的华尔街办公室快步往城里走，脸色发白。棉花联合体总算万事俱备、只欠东风了，而他也内定了参议院的位置。他付的代价可不低：他要代表新托拉斯的利益，几桩有利的法案已经拟好，躺在棉花联合体法律部的保险柜里了。其中包括一项关于童工的，另一项会对关税作若干改动，还有一项拟议中的法律，规定一种与惯例不同的形状和尺寸的棉包——最后这一项是个特别精巧的伎俩，名为便于搬运，实则必须安装全新的轧花和压包设备，而这些设备，当然，概由托拉斯供应。
 
 ===Original===
 As Mr. Smith drew near Mrs. Grey’s Murray Hill residence his face had melted to a cynical smile. After all why should he care? He had tried independence and philanthropy and failed. Why should he not be as other men? He had seen many others that very day swallow the golden bait and promise everything. They were gentlemen. Why should he pose as better than his fellows? There was young Cresswell. Did his aristocratic air prevent his succumbing to the lure of millions and promising the influence of his father and the whole Farmer’s League to the new project? Mr. Smith snapped his fingers and rang the bell. The door opened softly. The dark woodwork of the old English wainscoting glowed with the crimson flaming of logs in the wide fireplace. There was just the touch of early autumn chill in the air without, that made both the fire and the table with its soft linen, gold and silver plate, and twinkling glasses a warming, satisfying sight.
@@ -91,7 +91,7 @@ Mrs. Grey wanted particulars. “What did you disagree about?” she asked blun
 “Well, I volunteered advice once in this case and I shan’t repeat the experiment soon,” said Cresswell laughing. Mrs. Grey wanted to hear the incident, but the young man was politely reluctant. Mary Taylor, however, related the tale of Zora to Mrs. Grey’s private ear later.
 
 ===Chinese===
-「可您是 说，您连给她出出主意都不行？」
+「可您是说，您连给她出出主意都不行？」
 「哦，不；我们能。可是——我们并不——呃——怎么受欢迎。事实上，」克雷斯韦尔郑重地说，「我对你们北方人办的那些黑人学校，最大的批评就是：它们不但不去争取*最好的*南方人的同情和帮助，反倒把人家拒之门外。」
 「这太不对了——太不对了。」英国人热烈地评论，格雷太太也赶忙附和。
 「当然，」克雷斯韦尔接着说，「我坦白说，我个人并不想染指什么慈善，也不想办什么学校；我手头别的事已经够多了。」

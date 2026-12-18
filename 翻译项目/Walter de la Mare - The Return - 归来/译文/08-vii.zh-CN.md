@@ -95,8 +95,9 @@ She laughed gaily and tenderly. “You silly silly; I should love you more than 
 Lawford held tight his daughter’s hand. “You do love me, Alice? You would not turn against me, whatever happened? Ah, you shall see, you shall see.” A sudden burning hope sprang up in him. Surely when all was well again, these last few hours would not have been spent in vain. Like the shadow of death they had been, against whose darkness the green familiar earth seems beautiful as the plains of paradise. Had he but realized before how much he loved her﻿—what years of life had been wasted in leaving it all unsaid! He came back from his reverie to find his hand wet with her tears. He stroked her hair, and touched gently her eyelids without speaking.
 
 ===Chinese===
+
 「黑黑的、尖峭的，一双眼睛幽幽凝驻；你知道的，梦里见到的那种长脸：像鹰，像变戏法的。」
-像变戏法的！——这是头一句不加提防、未加粉饰的评语。「也许，亲爱的，要是你发觉我的嗓音变了，我的手缩瘦了，你也会发觉我的脸变了——变得像变戏法的。……那又怎么样呢？」
+像变戏法的！——这是头一句不加提防、未加粉饰的评语。「也许，亲爱的，要是你发觉我的嗓音变了，我的手缩瘦了，你也会发觉我的脸变了——变得像变戏法的……那又怎么样呢？」
 她欢快而温柔地笑了。「你这个小傻瓜、小傻瓜；我会比从前更爱你。你的手冰凉冰凉的。我怎么也捂不热。」
 罗福德紧紧握住女儿的手。「你当真爱我么，爱丽丝？无论出什么事，你都不会反过来嫌弃我么？啊，你会看见的，你会看见的。」一阵灼热的希望蓦地在他心中蹿起。等到一切复元，这几个钟头想必就不会是白费的了。它们方才一直像死亡的阴影，衬着那片黑暗，青翠熟悉的大地才显得美如天堂的平野。他要是早先就明白自己多么爱她该多好——多少年的生命，都白白荒废在把这一切始终缄着不说上！他从遐想里回过神来，发觉手上被她的眼泪浸湿了。他抚着她的头发，又轻轻触了触她的眼睑，一言不发。
 

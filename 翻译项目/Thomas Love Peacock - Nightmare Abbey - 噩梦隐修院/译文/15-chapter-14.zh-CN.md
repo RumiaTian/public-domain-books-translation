@@ -1,4 +1,4 @@
-## XIV / XIV
+## XIV / 第十四章
 
 ===Original===
 Scythrop was still in this position when Raven entered to announce that dinner was on table.
@@ -16,7 +16,7 @@ Raven sighed. "Something is the matter," said Raven: "but man is born to trouble
 "Shall I bring your dinner here?" said Raven. "A boiled fowl and a glass of Madeira are prescribed by the faculty in cases of low spirits. But you had better join the party: it is very much reduced already."
 
 ===Chinese===
-斯克罗普还这么坐着，雷文进来票报：晚饭上台了。
+斯克罗普还这么坐着，雷文进来禀报：晚饭上台了。
 
 「我来不了，」斯克罗普说。
 

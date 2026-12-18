@@ -40,7 +40,7 @@ I had succeeded in finding Texas, my surviving horse, much the worse for his for
 
 下午，开拔的命令传来。惠勒将军活像一只好斗的公鸡，跟劳顿一样巴望抢先见血，铁了心要让骑兵师尽快顶到最前面。劳顿的前卫已与西班牙人接触，后者曾同一股古巴人打了一场小仗，古巴人被击退了。惠勒将军亲自实施侦察，摸清了敌军位置，随即指示扬将军率我们的旅向前推进，以便次日凌晨对敌实施打击。他有权这样做——沙夫特将军（General Shafter）尚在舰上时，岸上的指挥权归他。
 
-我找到了我那匹幸存的战马“得克萨斯”。它在运输舰上熬了两个星期，又经受了下船时的那番折腾，已经大伤元气，但还驮得动我。
+我找到了我那匹幸存的战马「得克萨斯」。它在运输舰上熬了两个星期，又经受了下船时的那番折腾，已经大伤元气，但还驮得动我。
 
 ===Original===
 It was mid-afternoon and the tropic sun was beating fiercely down when Colonel Wood started our regiment﻿—the First and Tenth Cavalry and some of the infantry regiments having already marched. Colonel Wood himself rode in advance, while I led my squadron, and Major Brodie followed with his. It was a hard march, the hilly jungle trail being so narrow that often we had to go in single file. We marched fast, for Wood was bound to get us ahead of the other regiments, so as to be sure of our place in the body that struck the enemy next morning. If it had not been for his energy in pushing forward, we should certainly have missed the fight. As it was, we did not halt until we were at the extreme front.
@@ -124,7 +124,7 @@ We could hear the faint reports of the Hotchkiss guns and the reply of two Spani
 
 这当口，我已同卢埃伦、格林韦、凯恩和他们的士兵前出到一处山肩上；它探临一道深涧，把我们与右方一道大山岭分隔开来。西班牙人的一部分堑壕就设在那道山岭上，而山谷大路正通到山岭的那一侧，正规军此刻正沿着它发起攻击；不过我们当时对此一无所知。无烟火药的效果实在触目惊心。空气中似乎满是毛瑟子弹掠过的嗖嗖声，因为西班牙人摸清了我们推进的小径，正朝我们的位置猛烈开火。况且我们推进时自然暴露在外，他们看得见我们，尽可以从容瞄准。可他们自己却全然不见踪影。丛林遮蔽了一切，四面八方连一丝最淡的硝烟也看不见，无从判断子弹究竟从何而来。过了好一阵子士兵们才开枪；卢埃伦、凯恩和我焦灼地端详地形，想找出对手的位置，却全然无从捉摸。
 
-我们听得见霍奇基斯炮低沉的炮声和两门西班牙火炮的还击；毛瑟子弹从头顶的树梢间穿行而过，嗡嗡作响，像电话线的鸣响；可它们究竟从何处射来，我们说不上来。西班牙人打得偏高，多数时候用齐射，枪法并不很高明——这或许不足为奇，他们隔得远呢。然而渐渐地他们摸到了距离，偶尔我们这边便有人中弹瘫倒。无论哪一次，中弹的人都不哼一声，仿佛把中弹看作理所当然；充其量来一句：“好嘛，这回我挨了一下。”几乎无人有半分畏缩。我说“几乎”，是因为虽然我本人未曾亲见一例，虽然前沿的士兵个个表现卓越，但确有极少数人落在后面，慢慢蹭回了我们一路走来的那条小径。这场战斗的性质恰恰助长了这种行为，对新兵更是一场极其严峻的考验；因为丛林太密，我们疏开队形推进时，每个人都不时落到几乎孤身一人、脱离军官视线的境地。溜号而不被察觉的机会无穷无尽，而承受一个看不见的敌人的射击、眼见身边的人接连栽倒、自己却一时无法还击、而且对战场其余地段的动静一概懵然无知——这滋味尤其难熬。
+我们听得见霍奇基斯炮低沉的炮声和两门西班牙火炮的还击；毛瑟子弹从头顶的树梢间穿行而过，嗡嗡作响，像电话线的鸣响；可它们究竟从何处射来，我们说不上来。西班牙人打得偏高，多数时候用齐射，枪法并不很高明——这或许不足为奇，他们隔得远呢。然而渐渐地他们摸到了距离，偶尔我们这边便有人中弹瘫倒。无论哪一次，中弹的人都不哼一声，仿佛把中弹看作理所当然；充其量来一句：「好嘛，这回我挨了一下。」几乎无人有半分畏缩。我说「几乎」，是因为虽然我本人未曾亲见一例，虽然前沿的士兵个个表现卓越，但确有极少数人落在后面，慢慢蹭回了我们一路走来的那条小径。这场战斗的性质恰恰助长了这种行为，对新兵更是一场极其严峻的考验；因为丛林太密，我们疏开队形推进时，每个人都不时落到几乎孤身一人、脱离军官视线的境地。溜号而不被察觉的机会无穷无尽，而承受一个看不见的敌人的射击、眼见身边的人接连栽倒、自己却一时无法还击、而且对战场其余地段的动静一概懵然无知——这滋味尤其难熬。
 
 ===Original===
 It was Richard Harding Davis who gave us our first opportunity to shoot back with effect. He was behaving precisely like my officers, being on the extreme front of the line, and taking every opportunity to study with his glasses the ground where we thought the Spaniards were. I had tried some volley firing at points where I rather doubtfully believed the Spaniards to be, but had stopped firing and was myself studying the jungle-covered mountain ahead with my glasses, when Davis suddenly said: “There they are, Colonel; look over there; I can see their hats near that glade,” pointing across the valley to our right. In a minute I, too, made out the hats, and then pointed them out to three or four of our best shots, giving them my estimate of the range. For a minute or two no result followed, and I kept raising the range, at the same time getting more men on the firing-line. Then, evidently, the shots told, for the Spaniards suddenly sprang out of the cover through which we had seen their hats, and ran to another spot; and we could now make out a large number of them.
@@ -134,7 +134,7 @@ I accordingly got all of my men up in line and began quick firing. In a very few
 At every halt we took advantage of the cover, sinking down behind any mound, bush, or tree trunk in the neighborhood. The trees, of course, furnished no protection from the Mauser bullets. Once I was standing behind a large palm with my head out to one side, very fortunately; for a bullet passed through the palm, filling my left eye and ear with the dust and splinters.
 
 ===Chinese===
-正是理查德·哈丁·戴维斯，给了我们第一次有效还击的机会。他的做派与我的军官们毫无二致：身处全线的最前端，一有机会便用望远镜研究我们认为藏有西班牙人的地段。我曾在几个自己将信将疑的地点试过几轮齐射，之后便停了火，正亲自用望远镜观察前方丛林覆盖的山地，戴维斯忽然开口：“上校，他们在那儿；往那边看；我看得见那片林间空地附近有他们的帽子，”他指着山谷对面我们的右翼。一分钟后，我也辨认出了那些帽子，随即指给我方三四名最好的射手，并报出我对距离的估测。有一两分钟毫无战果，我便不断上调距离，同时把更多士兵派上火线。随后，枪弹显然奏了效：西班牙人突然从我们望见帽子的那片掩蔽中蹿出，奔向另一处地点；这下我们能看清他们为数众多的一大群了。
+正是理查德·哈丁·戴维斯，给了我们第一次有效还击的机会。他的做派与我的军官们毫无二致：身处全线的最前端，一有机会便用望远镜研究我们认为藏有西班牙人的地段。我曾在几个自己将信将疑的地点试过几轮齐射，之后便停了火，正亲自用望远镜观察前方丛林覆盖的山地，戴维斯忽然开口：「上校，他们在那儿；往那边看；我看得见那片林间空地附近有他们的帽子，」他指着山谷对面我们的右翼。一分钟后，我也辨认出了那些帽子，随即指给我方三四名最好的射手，并报出我对距离的估测。有一两分钟毫无战果，我便不断上调距离，同时把更多士兵派上火线。随后，枪弹显然奏了效：西班牙人突然从我们望见帽子的那片掩蔽中蹿出，奔向另一处地点；这下我们能看清他们为数众多的一大群了。
 
 于是我把手下全部拉上战线，开始急速射击。没几分钟，我们的子弹便开始奏效，西班牙人向左退入丛林，从我们视野中消失了。就在同一时刻，一大队人马顺着那片林间空地进入视野，跟在我们刚刚逐出堑壕的那批人后面撤退——后来才弄清，他们是西班牙人。我们原以为扬将军身边带有大批古巴人，并不知道这些古巴人根本没有露面；由于无从分辨古巴人和西班牙人，又断不定这些人是追击溃敌的古巴人，还是尾随第一批之后撤退的另一队西班牙兵（实情正是后者），我们没敢开火，转瞬之间他们已越过空地，消失得无影无踪。
 
@@ -162,9 +162,9 @@ Here, at the very outset of our active service, we suffered the loss of two as g
 Among the men who showed marked courage and coolness was the tall color-sergeant, Wright; the colors were shot through three times.
 
 ===Chinese===
-战斗刚打响伍德匆匆向前赶去之后，我就再没见到过他。开火时，有些士兵开始咒骂。“别骂娘——开枪！”伍德牵着马、大步走在小径上低喝道，众人大笑，随即又冷静下来。西班牙人的前哨离我们的前卫很近，接下来是几分钟最炽烈的对射，他们才被击退，穿过丛林溜向后方的主体防线。
+战斗刚打响伍德匆匆向前赶去之后，我就再没见到过他。开火时，有些士兵开始咒骂。「别骂娘——开枪！」伍德牵着马、大步走在小径上低喝道，众人大笑，随即又冷静下来。西班牙人的前哨离我们的前卫很近，接下来是几分钟最炽烈的对射，他们才被击退，穿过丛林溜向后方的主体防线。
 
-就在我们实战生涯的开端，我们便痛失穿军装的人中最英勇的两位。汉密尔顿·菲什中士在全线的最前端，一面督率尖兵组坚守职责、朝西班牙前卫的潜伏处回击，一面中弹，当场阵亡；与他同组的三名士兵也相继中弹。卡普伦上尉亲自率领前卫，在指挥上展现出同样的胆识与沉着，也身负重伤，几分钟后捐躯。连队的指挥权遂落到中尉小托马斯（Thomas）肩上。与卡普伦一样，托马斯也是父子相承在美国军队中服役的第五代，只是他这一支是在义勇军而非正规军；前面四代分别在独立战争、1812 年战争、美墨战争和南北战争中出过军人。几分钟后，托马斯腿部被射穿，指挥权又移交至少尉戴（Day）——他是“阿尔伯马尔”库欣（"Albemarle" Cushing）的侄子，就是那位击沉邦联巨型铁甲冲角舰的库欣。戴后来证明是我们最能干的军官之一，他继续把部队调度得滴水不漏，稳稳带向前进。L 连来自印第安领地（Indian Territory），连里的白人、印第安人和混血儿作战同样勇敢。麦克林托克上尉（Captain McClintock）奉命率他那一连亚利桑那人赶来接应。几分钟后他也腿部中弹，其职由他的中尉威尔科克斯（Wilcox）接替，后者带兵的老练干练与戴如出一辙。
+就在我们实战生涯的开端，我们便痛失穿军装的人中最英勇的两位。汉密尔顿·菲什中士在全线的最前端，一面督率尖兵组坚守职责、朝西班牙前卫的潜伏处回击，一面中弹，当场阵亡；与他同组的三名士兵也相继中弹。卡普伦上尉亲自率领前卫，在指挥上展现出同样的胆识与沉着，也身负重伤，几分钟后捐躯。连队的指挥权遂落到中尉小托马斯（Thomas）肩上。与卡普伦一样，托马斯也是父子相承在美国军队中服役的第五代，只是他这一支是在义勇军而非正规军；前面四代分别在独立战争、1812 年战争、美墨战争和南北战争中出过军人。几分钟后，托马斯腿部被射穿，指挥权又移交至少尉戴（Day）——他是「阿尔伯马尔」库欣（"Albemarle" Cushing）的侄子，就是那位击沉邦联巨型铁甲冲角舰的库欣。戴后来证明是我们最能干的军官之一，他继续把部队调度得滴水不漏，稳稳带向前进。L 连来自印第安领地（Indian Territory），连里的白人、印第安人和混血儿作战同样勇敢。麦克林托克上尉（Captain McClintock）奉命率他那一连亚利桑那人赶来接应。几分钟后他也腿部中弹，其职由他的中尉威尔科克斯（Wilcox）接替，后者带兵的老练干练与戴如出一辙。
 
 表现出过人胆识与沉着的人当中，有高个子掌旗中士赖特（Wright）；军旗被子弹三次射穿。
 
@@ -180,7 +180,7 @@ I now had under me Captains Luna, Muller, and Houston, and I began to take them 
 
 我抵达前沿后不久，布罗迪便中弹了，子弹打碎了他的一条手臂，打得他站在原地打了个旋。他自始至终顶在最前端，以自身的身影和表率把部下稳得纹丝不动；起初他拒绝去后方，但伤口痛得厉害，人又虚弱到站立不住，只得被送了下去。于是，伍德命我接替布罗迪执掌左翼并率之前进；我便过去了。
 
-这时我手下有卢纳（Luna）、穆勒（Muller）和休斯敦（Houston）三位上尉，我开始让他们疏开队形，穿过一片相当疏朗的林间高草地向前推进。我注意到休斯敦连里的古德里奇（Goodrich）跟在自己士兵身后跋涉，一门心思督促他们彼此保持适当间隔、放慢射速、仔细瞄准。待我走近该连的边缘，他瞥见我，把我错当成自己手下一名挤得过近的散兵，扬声喊道：“保持间隔，长官；保持间隔，往前推进。”
+这时我手下有卢纳（Luna）、马勒（Muller）和休斯敦（Houston）三位上尉，我开始让他们疏开队形，穿过一片相当疏朗的林间高草地向前推进。我注意到休斯敦连里的古德里奇（Goodrich）跟在自己士兵身后跋涉，一门心思督促他们彼此保持适当间隔、放慢射速、仔细瞄准。待我走近该连的边缘，他瞥见我，把我错当成自己手下一名挤得过近的散兵，扬声喊道：「保持间隔，长官；保持间隔，往前推进。」
 
 ===Original===
 A perfect hail of bullets was sweeping over us as we advanced. Once I got a glimpse of some Spaniards, apparently retreating, far in the front, and to our right, and we fired a couple of rounds after them. Then I became convinced, after much anxious study, that we were being fired at from some large red-tiled buildings, part of a ranch on our front. Smokeless powder, and the thick cover in our front, continued to puzzle us, and I more than once consulted anxiously the officers as to the exact whereabouts of our opponents. I took a rifle from a wounded man and began to try shots with it myself. It was very hot and the men were getting exhausted, though at this particular time we were not suffering heavily from bullets, the Spanish fire going high. As we advanced, the cover became a little thicker and I lost touch of the main body under Wood; so I halted and we fired industriously at the ranch buildings ahead of us, some five hundred yards off. Then we heard cheering on the right, and I supposed that this meant a charge on the part of Wood’s men, so I sprang up and ordered the men to rush the buildings ahead of us. They came forward with a will. There was a moment’s heavy firing from the Spaniards, which all went over our heads, and then it ceased entirely. When we arrived at the buildings, panting and out of breath, they contained nothing but heaps of empty cartridge-shells and two dead Spaniards, shot through the head.
@@ -204,7 +204,7 @@ General Rubin also reports that he lost but seven men killed. This is certainly 
 That afternoon we made camp and dined, subsisting chiefly on a load of beans which we found on one of the Spanish mules which had been shot. We also looked after the wounded. Dr. Church had himself gone out to the firing-line during the fight, and carried to the rear some of the worst wounded on his back or in his arms. Those who could walk had walked in to where the little field-hospital of the regiment was established on the trail. We found all our dead and all the badly wounded. Around one of the latter the big, hideous land-crabs had gathered in a gruesome ring, waiting for life to be extinct. One of our own men and most of the Spanish dead had been found by the vultures before we got to them; and their bodies were mangled, the eyes and wounds being torn.
 
 ===Chinese===
-鲁宾将军报告说他击退了美军的进攻；特赫伊罗中尉（Lieutenant Tejeiro）也在其书中声称，鲁宾将军迫使美国人后退，并把进攻兵力开列为三个正规步兵团，外加马萨诸塞第二团和第七十一纽约义勇团（这几支部队一枪未发，也根本不在战场附近），再加上十六个下马作战的骑兵连。换句话说，由于这五个步兵团每团辖十二个连，他把进攻兵力恰好夸大了五倍。至于那场“击退”，我方战线在任何地点都从未后退十码，推进实际上始终稳步向前；战斗开始一个半小时后，我们已完全占领西班牙人的全部阵地，他们的部队正成群结队地沿大路溃逃，只是我们的士兵精疲力竭，无力追击。
+鲁宾将军报告说他击退了美军的进攻；特赫伊罗中尉（Lieutenant Tejeiro）也在其书中声称，鲁宾将军迫使美国人后退，并把进攻兵力开列为三个正规步兵团，外加马萨诸塞第二团和第七十一纽约义勇团（这几支部队一枪未发，也根本不在战场附近），再加上十六个下马作战的骑兵连。换句话说，由于这五个步兵团每团辖十二个连，他把进攻兵力恰好夸大了五倍。至于那场「击退」，我方战线在任何地点都从未后退十码，推进实际上始终稳步向前；战斗开始一个半小时后，我们已完全占领西班牙人的全部阵地，他们的部队正成群结队地沿大路溃逃，只是我们的士兵精疲力竭，无力追击。
 
 鲁宾将军还报告说，己方仅阵亡七人。这肯定不确，因为奥尼尔上尉和我极其仔细地踏勘了战场，数出十一具西班牙人的尸体，全部由我们的掩埋队实际掩埋。可能还有两三个我们漏数的，但我认为我方官方报告所称发现四十二具西班牙人尸体也不准确——其所依据的战报里，恐怕有些西军死者被数了两三遍。说实话，我甚至怀疑他们的损失是否真比我们的重：他们躲在掩体后面，而我们常常在开阔地上推进；他们的主体防线早在我们逼近之前许久就已遁走。这是一片极其难攻的地形，一队精兵若指挥坚决，以一敌二敌三都可轻松扼守这道隘口。而实际上，我们以半正规军、半义勇军的兵力，把据守坚固阵地、数量占优的西班牙正规军逐了出去，自身损失并不为重。西班牙人的火力虽猛，依我看准头欠佳；我们只是远远站着朝他们射击时，他们打得很起劲，可一旦我们推进，他们总是在我们尚无机会与之接触之前许久便退走了。我们的士兵表现得的确非常出色——白人正规军、黑人正规军和莽骑兵同样优异。依我看，报界未能充分公正地对待白人正规军，原因很简单：谁都知道他们能打，而莽骑兵这支义勇部队、第十骑兵团这支黑人部队表现如何，此前颇多疑问；于是便有了以贬低第一正规骑兵团为代价来拔高我们战功的倾向——后者的勇气与良好表现被视作了理所当然。这场战斗的严酷远超伤亡数字所示，因为让新兵对抗看不见的敌人、在战友纷纷倒下之际仍稳步前进、只是偶尔才逮到还击的机会，实在是一种煎熬。伍德当年与阿帕奇人作战的经验，此刻大有用场。换一个全然的新手处在他那个位置上，像他这样实际上独立指挥一场战斗，处境会极其为难。这一仗扫清了通往圣地亚哥的道路，此后我们再未遭遇抵抗。
 
@@ -218,9 +218,9 @@ One of the men who fired first, and who displayed conspicuous gallantry was a Ch
 Thomas Isbell, a half-breed Cherokee in the squad under Hamilton Fish, was among the first to shoot and be shot at. He was wounded no less than seven times. The first wound was received by him two minutes after he had fired his first shot, the bullet going through his neck. The second hit him in the left thumb. The third struck near his right hip, passing entirely through the body. The fourth bullet (which was apparently from a Remington and not from a Mauser) went into his neck and lodged against the bone, being afterward cut out. The fifth bullet again hit his left hand. The sixth scraped his head and the seventh his neck. He did not receive all of the wounds at the same time, over half an hour elapsing between the first and the last. Up to receiving the last wound he had declined to leave the firing-line, but by that time he had lost so much blood that he had to be sent to the rear. The man’s wiry toughness was as notable as his courage.
 
 ===Chinese===
-遭此残害的那名莽骑兵在巴基·奥尼尔的连里；我们望着遗体时，奥尼尔转头问我：“上校，说起秃鹫，那不是惠特曼的诗句吗——‘它们啄去王公的眼睛，撕下国王的血肉’？”我回答说，这话出自何处我记不真切了。仅仅一个星期之后，我们便在为他的遗体遮挡猛禽了。
+遭此残害的那名莽骑兵在巴基·奥尼尔的连里；我们望着遗体时，奥尼尔转头问我：「上校，说起秃鹫，那不是惠特曼的诗句吗——『它们啄去王公的眼睛，撕下国王的血肉』？」我回答说，这话出自何处我记不真切了。仅仅一个星期之后，我们便在为他的遗体遮挡猛禽了。
 
-最早开枪、表现尤为英勇的士兵之一，是个切罗基混血儿，身上七处中弹，自然只得回美国本土去了。他在蒙托克角（Montauk Point）归队之前，还经历过一场小小的私人战争：他回去时发现一个牛仔拐跑了他的心上人，随后爆发的争斗中，他一枪打翻了情敌。L 连另一个同样表现卓著的，是埃利奥特·考丁。这些平原与山地的汉子，一生的习惯早已把他们磨炼得用铁一般的冷峻看待生死。我从两个瘦高个的俄克拉何马赶牛人身边走过时，听见一个说：“唉，有几个小伙子把命丢了！”另一个用南方平原那句冷峻的谚语回答：“好马也难免一死。”
+最早开枪、表现尤为英勇的士兵之一，是个切罗基混血儿，身上七处中弹，自然只得回美国本土去了。他在蒙托克角（Montauk Point）归队之前，还经历过一场小小的私人战争：他回去时发现一个牛仔拐跑了他的心上人，随后爆发的争斗中，他一枪打翻了情敌。L 连另一个同样表现卓著的，是埃利奥特·考丁。这些平原与山地的汉子，一生的习惯早已把他们磨炼得用铁一般的冷峻看待生死。我从两个瘦高个的俄克拉何马赶牛人身边走过时，听见一个说：「唉，有几个小伙子把命丢了！」另一个用南方平原那句冷峻的谚语回答：「好马也难免一死。」
 
 汉密尔顿·菲什班里的切罗基混血儿托马斯·伊斯贝尔（Thomas Isbell），是最早开枪、也最早挨枪的人之一。他负伤多达七处。第一处伤是在他打出第一枪两分钟后中的，子弹穿透颈部。第二处打中左手拇指。第三处打在右髋附近，贯穿全身。第四颗子弹（显然出自雷明顿而非毛瑟）射入颈部，抵在骨头上，后来被剜了出来。第五颗再度打中他的左手。第六颗擦过头部，第七颗擦过颈侧。这些伤并非一时所致，第一处与最后一处之间隔了半个多小时。直到最后一处负伤之前，他一直拒绝离开火线，但到那时他失血太多，只得被送往后方。这人钢筋铁骨般的坚韧，与他的勇气同样罕见。
 

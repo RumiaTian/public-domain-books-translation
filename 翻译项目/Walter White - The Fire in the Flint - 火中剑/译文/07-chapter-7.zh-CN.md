@@ -22,7 +22,7 @@ At the sound of Kenneth’s voice, County Commissioner of Health Henry Lane turn
 
 听见肯尼思的声音，县卫生委员亨利·莱恩在椅子里转过身来——脚却没挪动——看看进来的是谁。他身形又长又瘦，脸上是两天没刮的红胡子，把玉米芯烟斗从嘴里取下时，突出的喉结上下滚动了一下。一看进来的不过是个黑人，他又把烟斗塞回嘴里，抽上几口断断续续的烟气好重新把它抽着，一边没好气地回话：
 
-「你没瞅见我正忙着吗？你干嘛不把那些个报告攒着，攒上一大捆再一块儿送来？反正我哪有闲工夫去给黑鬼（nigger）[1]的死写报告。我每回一转身，准有哪个黑鬼叫人给砍了、给崩了，要不就是出了别的什么岔子。」
+「你没瞅见我正忙着吗？你干嘛不把那些个报告攒着，攒上一大捆再一块儿送来？反正我哪有闲工夫去给黑鬼（nigger，白人种族主义贬语）的死写报告。我每回一转身，准有哪个黑鬼叫人给砍了、给崩了，要不就是出了别的什么岔子。」
 
 ===Original===
 “I understand it’s the law, Mr. Lane, that deaths of anybody, white or coloured, must be reported by the physician at once.”
@@ -78,7 +78,7 @@ Lane spat disgustedly.
 
 莱恩厌恶地啐了一口。
 
-「本分，见鬼！你是个该死的大傻瓜，是这一带那种成天给这儿惹麻烦的混账黑鬼之一。我早说过，读书会把黑鬼宠坏，老天作证，你这就是明证。我告诉你件事——只要你还在这地界待着，最好给我记牢了：凡是听见白人跟黑鬼之间闹了什么事，你最好把嘴闭紧。有多少黑鬼，就因为比你今早说的还轻的事儿，就遭了私刑（lynching）。难道你连这点见识都没有——你压根儿就不该上这儿来跟我说帕克先生的事？你不知道他兄弟是警长？要是上北方那一趟把你走以前那丁点见识都给走没了的话。」
+「本分，见鬼！你是个该死的大傻瓜，是这一带那种成天给这儿惹麻烦的混账黑鬼之一。我早说过，读书会把黑鬼宠坏，老天作证，你这就是明证。我告诉你件事——只要你还在这地界待着，最好给我记牢了：凡是听见白人跟黑鬼之间闹了什么事，你最好把嘴闭紧。有多少黑鬼，就因为比你今早说的还轻的事儿，就遭了私刑（lynching）。难道你连这点见识都没有——你压根儿就不该上这儿来跟我说帕克先生的事？你不知道他兄弟是警长？要不是这样，那就是上北方那一趟把你走以前那丁点见识都给走没了。」
 
 ===Original===
 Kenneth stood silent, a deep red flush suffusing his face, while the official continued his vituperative tirade. His fists, thrust deep into his pockets, were clenched until they hurt, but he did not feel the pain. He longed to take that long, yellow, unshaven neck in his hands and twist it until Lane’s eyes popped out and his face turned black. He knew it would be suicide if he did it. He realized now that he had done an unwise thing in telling Lane who had killed Bud Ware—he should have remembered and said that he did not know. If he was going to stay in the South, he would have to remember these things.
@@ -114,7 +114,7 @@ Hardly had Kenneth left the court house before Lane rushed as fast as his natura
 
 「消消气，亨利。谁招你惹你了？」
 
-「鲍勃，你知不知道乔治昨天早上在『黑镇』（Darktown）[2]开枪打死了一个叫韦尔的年轻黑鬼（nigger buck）？」莱恩总算把话憋了出来。
+「鲍勃，你知不知道乔治昨天早上在『黑镇』（Darktown）开枪打死了一个叫韦尔的年轻黑鬼（nigger buck）？」莱恩总算把话憋了出来。
 
 「知道。怎么啦？乔治昨晚跟我说了，」警长轻描淡写地答道。
 
@@ -240,7 +240,7 @@ He paused while Kenneth looked at this man and saw him in a new light. He had kn
 ===Chinese===
 他停了停，肯尼思望着这个人，对他有了新的认识。他知道威尔逊先生许多年前——在来中央城之前——曾在亚特兰大的一家神学院读过书，他一直纳闷，一个人怎么能在一家像样的神学院读过书，却说起那么蹩脚的英文来。他从未想过，这也许是故意的。
 
-「还有另一个缘故，」威尔逊牧师接着说。「这儿的白人，对任何一个按他们的标准读书太多的黑人，都满腹狐疑。他们觉得，一有风吹草动，这种人就会去煽动黑人群起反抗。许多年前我不得不做一个抉择。我认定，总得有人帮这些可怜的有色人扛一扛他们的担子，安慰他们、给他们鼓劲。我知道，要是我把心里想的、嘴里该说的都亮出来，要么哪天夜里我会被人从家里拖出去遭了私刑，要么就是被赶出城去。所以我就决定，笑着忍下这一切，去做白人以为他们想要的那种人——也就是有色人所说的『白人的黑鬼（white man’s nigger）』[3]。这一路走来不容易，可主到底给了我力量，让我撑到了今天。」
+「还有另一个缘故，」威尔逊牧师接着说。「这儿的白人，对任何一个按他们的标准读书太多的黑人，都满腹狐疑。他们觉得，一有风吹草动，这种人就会去煽动黑人群起反抗。许多年前我不得不做一个抉择。我认定，总得有人帮这些可怜的有色人扛一扛他们的担子，安慰他们、给他们鼓劲。我知道，要是我把心里想的、嘴里该说的都亮出来，要么哪天夜里我会被人从家里拖出去遭了私刑，要么就是被赶出城去。所以我就决定，笑着忍下这一切，去做白人以为他们想要的那种人——也就是有色人所说的『白人的黑鬼（white man’s nigger，黑人社区内部对顺从白人者的讥讽称呼）』。这一路走来不容易，可主到底给了我力量，让我撑到了今天。」
 
 ===Original===
 With his deliberately imperfect English, there had gone from the preacher’s face the subservient smile. Kenneth felt his heart warming to this man. He found his feeling of distaste and repulsion dissipating, now that the shell had been removed and he saw beneath the surface. The simile of the protective device of the chameleon came to his mind. Yes, the Negro in the South had many things in common with the chameleon—he had to be able to change his colour figuratively to suit the environment of the South in order to be allowed to stay alive. His own trouble with the Parkers and Lane seemed much more trivial now than before. He looked at Mr. Wilson and asked:
@@ -259,13 +259,3 @@ Kenneth deliberated several minutes before giving his answer. What Mr. Wilson w
 「是这样。我那些会众里头，一大半是住在乡下的乡亲。多年来，他们想从自己为其种地的东家那儿得到一个公道的结算，一直碰钉子。这五年里头，我手底下有两个会众，就因为不肯再忍气吞声地任人坑骗，遭了私刑。乡下的乡亲如今日子很不好过，他们想请咱们给他们出出主意，看怎样行事最妥当。这会儿我没工夫细说，今晚都会一并议一议。我能指望你到场吗？我们需要你这样的人，有你这样的学问。」
 
 肯尼思斟酌了好几分钟才作答。威尔逊先生要他做的，恰恰是他原本打定主意不去做的事。可去参加这个聚会，又能出什么岔子呢？要是不想掺和到那些计划里，他不掺和就是了。再说，一个人越是想躲开种族问题，似乎就越深地陷进去。既然不必抛头露面，那就不妨尽一点绵薄之力。他横竖是要去的。他告诉威尔逊牧师，当晚他们会看到他。
-
----
-
-> 译注：
->
-> [1] **nigger（黑鬼）**：白人种族主义贬语。本书作者怀特是 NAACP 领袖、黑人平权活动家，有意在叙事中保留此类词语以揭露南方种族压迫的现实，译文不软化其贬义冲击力。本章卫生委员亨利·莱恩、帕克警长等白人角色口中反复出现，保留其轻蔑与威胁的语气；参见术语表「种族用语」条及第1章译注。
->
-> [2] **Darktown（「黑镇」）**：白人对黑人聚居区的蔑称。本章莱恩口中再次出现，承接第6章首现之译注（揭露居住隔离与租金盘剥）；参见术语表同名条。
->
-> [3] **white man's nigger（「白人的黑鬼」）**：有色人社区内部的讥讽用语，指那些为求自保而顺从白人、对白人唯唯诺诺的黑人；威尔逊牧师以此自况其多年来的生存策略——以佯装粗鄙、唯唯诺诺为伪装，掩护其在南方种族压迫下暗中帮扶族人、替人扛担的真实用心。译注呼应术语表「nigger」条，保留「黑鬼」之贬义冲击力以存原文批判锋芒。

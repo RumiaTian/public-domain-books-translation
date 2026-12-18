@@ -56,7 +56,7 @@ She had chosen her mule long before﻿—a big, black beast, snorting over his p
 
 ===Chinese===
 帮工和马夫们的声音在紫色的暮霭里越来越细、越来越远，直到最后一人也消失了。寂静降临，深沉而柔软；那是一个白日沉入睡眠的寂静。直到那时，佐拉才从藏身处溜了出来。
-她早就挑好了她的骡子——一头黑色的大牲口，正对着一堆玉米打响鼻——她滑到它跟前，把它的晚饭拢进裙裾，找了一根结实的笼头，少量少量地喂它，引它跟着自己走。她飞快地解开栅栏的铁丝，把牲口牵过去，又把铁丝接好；然后，以狐狸般的谨慎，引着她的战利品穿过沼泽迷宫般的曲径。四下里又黑又诡异，不时升起孤寂的夜啼。姑娘微微发抖，却毅然前行，直到半轮月亮那朦胧的银盘开始从树间闪现。这时她加快了脚步，喂得更省，直到最后，在黑色的潟湖边，月光倾泻在他们身上，佐拉试着把这牲口赶进静水里；可它大声抗议地打了个响鼻，死活不肯。她用巧妙的诱惑让它明白，黑水那头有的是好东西，随即灵巧地翻身上了它的背，沿着潟湖边骑上骑下，一边抚慰它，一边对它低语那头的种种好处。慢慢地，她的眼睛越睁越大；她仿佛骑着什么妖怪的坐骑，正从梦境里走出来。
+她早就挑好了她的骡子——一头黑色的大牲口，正对着一堆玉米打响鼻——她滑到它跟前，把它的晚饭拢进裙裾，找了一根结实的笼头，少量少量地喂它，引它跟着自己走。她飞快地解开栅栏的铁丝，把牲口牵过去，又把铁丝接好；然后，以狐狸般的谨慎，引着她的战利品穿过沼泽迷宫般的曲径。四下里又黑又诡异，不时升起孤寂的夜啼。姑娘微微发抖，却毅然前行，直到半轮月亮那朦胧的银盘开始从树间闪现。这时她加快了脚步，喂得更省，直到最后，在黑水湖边，月光倾泻在他们身上，佐拉试着把这牲口赶进静水里；可它大声抗议地打了个响鼻，死活不肯。她用巧妙的诱惑让它明白，黑水那头有的是好东西，随即灵巧地翻身上了它的背，沿着湖边骑上骑下，一边抚慰它，一边对它低语那头的种种好处。慢慢地，她的眼睛越睁越大；她仿佛骑着什么妖怪的坐骑，正从梦境里走出来。
 
 ===Original===
 Deeper and deeper they penetrated into the dark waters. Now they entered the slime; now they stumbled on hidden roots; but deeper and deeper they waded until at last, turning the animal’s head with a jerk, and giving him a sharp stroke of the whip, she headed straight for the island. A moment the beast snorted and plunged; higher and higher the black still waters rose round the girl. They crept up her little limbs, swirled round her breasts and gleamed green and slimy along her shoulders. A wild terror gripped her. Maybe she was riding the devil’s horse, and these were the yawning gates of hell, black and sombre beneath the cold, dead radiance of the moon. She saw again the gnarled and black and claw-like fingers of Elspeth gripping and dragging her down.
@@ -91,7 +91,7 @@ All day Saturday and part of Sunday they worked feverishly. The trees crashed an
 
 ===Chinese===
 而她欢喜得战栗起来。
-整个礼拜六和礼拜天的一部分，他们发狂似地干活。大树轰然倒下，树桩呻吟着一寸寸被拽出地面，荆棘丛熊熊燃烧、冒着烟；受惊的小动物四散奔逃；一大片黑色的肥沃壤土越拓越宽，直到除了背风的东面之外，每一面都与潟湖的黑水相接。礼拜天深夜，那骡子又一次游过黏糊糊的潟湖，朝克雷斯韦尔的田地方向消失了。然后布莱斯在佐拉身边坐下，面朝那片田，郑重地握住她的手。她以骤然屏息的恐惧看着他。
+整个礼拜六和礼拜天的一部分，他们发狂似地干活。大树轰然倒下，树桩呻吟着一寸寸被拽出地面，荆棘丛熊熊燃烧、冒着烟；受惊的小动物四散奔逃；一大片黑色的肥沃壤土越拓越宽，直到除了背风的东面之外，每一面都与黑水湖相接。礼拜天深夜，那骡子又一次游过黏糊糊的黑水湖，朝克雷斯韦尔的田地方向消失了。然后布莱斯在佐拉身边坐下，面朝那片田，郑重地握住她的手。她以骤然屏息的恐惧看着他。
 「佐拉，」他说，「你有时候撒谎，对不对？」
 
 ===Original===

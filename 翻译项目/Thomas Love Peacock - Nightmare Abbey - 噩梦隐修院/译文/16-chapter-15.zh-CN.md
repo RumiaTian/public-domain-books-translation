@@ -1,10 +1,10 @@
-## XV / XV
+## XV / 第十五章
 
 ===Original===
 The day after Mr. Glowry's departure was one of incessant rain, and Scythrop repented of the promise he had given. The next day was one of bright sunshine: he sat on the terrace, read a tragedy of Sophocles, and was not sorry, when Raven announced dinner, to find himself alive. On the third evening, the wind blew, and the rain beat, and the owl flapped against his windows; and he put a new flint in his pistol. On the fourth day, the sun shone again; and he locked the pistol up in a drawer, where he left it undisturbed, till the morning of the eventful Thursday, when he ascended the turret with a telescope, and spied anxiously along the road that crossed the fens from Claydyke: but nothing appeared on it. He watched in this manner from ten a.m. till Raven summoned him to dinner at five; when he stationed Crow at the telescope, and descended to his own funeral-feast. He left open the communications between the tower and turret, and called aloud at intervals to Crow—"Crow, Crow, is anything coming?" Crow answered, "The wind blows, and the windmills turn, but I see nothing coming;" and, at every answer, Scythrop found the necessity of raising his spirits with a bumper. After dinner, he gave Raven his watch to set by the abbey clock. Raven brought it, Scythrop placed it on the table, and Raven departed. Scythrop called again to Crow; and Crow, who had fallen asleep, answered mechanically, "I see nothing coming." Scythrop laid his pistol between his watch and his bottle. The hour-hand passed the VII—the minute-hand moved on;—it was within three minutes of the appointed time. Scythrop called again to Crow: Crow answered as before. Scythrop rang the bell: Raven appeared.
 
 ===Chinese===
-格洛里先生走后第一天，雨下个不停，斯克罗普对自己许下的诺言后悔起来。第二天阳光明媚：他坐在露台上，读一部索福克勒斯的悲剧，到雷文票报开饭时，发觉自己还活着，倒也不觉得遗憾。第三天晚上，风刮雨打，猫头鹰扑打着他的窗子；他给手枪换上了一枚新燧石。第四天，太阳又出来了；他把手枪锁进抽屉，任它安安静静地躺着，直到那个性命攸关的星期四早晨：他带着望远镜登上角楼，焦灼地沿那条从克莱迪克穿越沼泽的大路张望：路上却什么也没有。他就这么从上午十点一直守到五点雷文唤他用饭；然后他让克罗代守望远镜，自己下来赴他自己的丧宴。他把塔与角楼之间的通道一路敞开，隔一阵就朝克罗高喊——「克罗，克罗，有什么来了吗？」克罗答道：「风在刮，风车在转，可我什么也没望见。」每得一次这样的回答，斯克罗普就觉得有必要举一杯满杯给自己提神。饭后，他把表交给雷文，叫他照隐修院的大钟拨准。雷文把表送来，斯克罗普把它摆在桌上，雷文退了出去。斯克罗普又喊克罗；克罗睡着了，机械地答道：「我什么也没望见。」斯克罗普把手枪摆在表和酒瓶中间。时针走过了 VII——分针继续前移；——离约定的时刻只剩三分钟了。斯克罗普又喊克罗：克罗照旧回答。斯克罗普摇铃：雷文出现了。
+格洛里先生走后第一天，雨下个不停，斯克罗普对自己许下的诺言后悔起来。第二天阳光明媚：他坐在露台上，读一部索福克勒斯的悲剧，到雷文禀报开饭时，发觉自己还活着，倒也不觉得遗憾。第三天晚上，风刮雨打，猫头鹰扑打着他的窗子；他给手枪换上了一枚新燧石。第四天，太阳又出来了；他把手枪锁进抽屉，任它安安静静地躺着，直到那个性命攸关的星期四早晨：他带着望远镜登上角楼，焦灼地沿那条从克莱迪克穿越沼泽的大路张望：路上却什么也没有。他就这么从上午十点一直守到五点雷文唤他用饭；然后他让克罗代守望远镜，自己下来赴他自己的丧宴。他把塔与角楼之间的通道一路敞开，隔一阵就朝克罗高喊——「克罗，克罗，有什么来了吗？」克罗答道：「风在刮，风车在转，可我什么也没望见。」每得一次这样的回答，斯克罗普就觉得有必要举一杯满杯给自己提神。饭后，他把表交给雷文，叫他照隐修院的大钟拨准。雷文把表送来，斯克罗普把它摆在桌上，雷文退了出去。斯克罗普又喊克罗；克罗睡着了，机械地答道：「我什么也没望见。」斯克罗普把手枪摆在表和酒瓶中间。时针走过了 VII——分针继续前移；——离约定的时刻只剩三分钟了。斯克罗普又喊克罗：克罗照旧回答。斯克罗普摇铃：雷文出现了。
 
 ===Original===
 "Raven," said Scythrop, "the clock is too fast."
@@ -64,7 +64,7 @@ Scythrop impatiently broke the seals. The contents were these:
 > Celinda Flosky
 
 ===Chinese===
-> 我在英国举目无亲，为了逃避父辈的专横、逃避一场任意摆布的婚姻，投奔到一位陌生人、一位哲学家的庇护之下，满以为他总该比他那一文不值的族类的其余成员强些，或者至少有所不同。发生了这一切之后，我指望您给我的，难道竟只是打发令尊来同我、同我的家人，替我议婚这等俗不可耐的唐突之举吗？倘若我能相信您真有能力实行令尊所说的、万一我执意不从您便要实行的那些决意，我倒该为您稍稍动一动心；不过我毫不怀疑您会执行它们的——至少就那一品脱酒而论，您会执行上两遍。祝您同奥卡罗尔小姐百年好合。我将永远怀着感激之情记着噩梦隐修院，因为它使我得以结识一位真正的先验论者；虽然他年纪比我大了些——这在德国根本不算一回事——我不久便将怀着愉快，署名为
+> 我在英国举目无亲，为了逃避父辈的专横、逃避一场任意摆布的婚姻，投奔到一位陌生人、一位哲学家的庇护之下，满以为他总该比他那一文不值的族类的其余成员强些，或者至少有所不同。发生了这一切之后，我指望您给我的，难道竟只是打发令尊来同我、同家父，替我议婚这等俗不可耐的唐突之举吗？倘若我能相信您真有能力实行令尊所说的、万一我执意不从您便要实行的那些决意，我倒该为您稍稍动一动心；不过我毫不怀疑您会执行它们的——至少就那一品脱酒而论，您会执行上两遍。祝您同奥卡罗尔小姐百年好合。我将永远怀着感激之情记着噩梦隐修院，因为它使我得以结识一位真正的先验论者；虽然他年纪比我大了些——这在德国根本不算一回事——我不久便将怀着愉快，署名为
 
 > 塞琳达·弗洛斯基
 

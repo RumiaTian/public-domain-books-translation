@@ -35,10 +35,11 @@ Kathleen threw her hat and jacket into the sewing-chair and walked about, touchi
 "Even if you can do anything with her, she's determined to make Augusta admit her folly, and it can't be done that way. Augusta is terribly proud. When I told her customers ought to make it up to her, she was very haughty and said she wasn't that kind of a sewing-woman; that she gave her ladies good measure for their money. Scott thought we could buy stock in some good company and tell her we had used our influence and got an exchange, but that she must keep quiet about it. We could manage some such little fib, she knows so little about business. I know I can get the Dudleys and the Browns to help. We needn't go to the Marselluses."
 
 ===Chinese===
+
 「不肯？她不能不肯的，我的孩子。我要跟她说。」他那语气里的坚定，以及皮肤底下那一阵飞快涌上来的红葡萄酒色，令他女儿很是欣慰。
 「她说，路易当初特意去找他的银行家谈过，又找了好几位做铜业的人问过，才劝奥古斯塔的；又说她这一次若不吸取教训，下回还是要照样犯。罗莎蒙德说他们以后会替奥古斯塔做点什么，可她没说做什么。」
 「罗莎蒙德交给我。我会说服她。」
-「就算你能说动她，她也是铁了心要叫奥古斯塔认错，可这办法行不通。奥古斯塔要面子极了。我跟她说主顾们理应替她补上，她神气得很，说她不是那种缝纫女工；她给她的主顾们一寸都不短地足量交货。斯科特想，咱们可以在某家好公司里买下股票，告诉她咱们托了人情、换成了这家公司的股票，但这件事她得守口如瓶。这种小小的善意谎言咱们是瞒得住的，她对生意上的事一窍不通。我能请杜德利一家和布朗一家帮忙。咱们不必去求马塞勒斯（Marsellus）一家。」
+「就算你能说动她，她也是铁了心要叫奥古斯塔认错，可这办法行不通。奥古斯塔要面子极了。我跟她说主顾们理应替她补上，她神气得很，说她不是那种缝纫女工；她给她的主顾们一寸都不短地足量交货。斯科特想，咱们可以在某家好公司里买下股票，告诉她咱们托了人情、换成了这家公司的股票，但这件事她得守口如瓶。这种小小的善意谎言咱们是瞒得住的，她对生意上的事一窍不通。我能请达德利一家和布朗一家帮忙。咱们不必去求马塞勒斯（Marsellus）一家。」
 
 ===Original===
 "Wait a few days. It's a disgrace to us as a family not to make it up ourselves. On her own account, we oughtn't to let Rosamond out. She's altogether too blind to responsibilities of that kind. In a world full of blunderers, why should Augusta have to pay scrupulously for her mistakes? It's very petty of Rosie, really!"

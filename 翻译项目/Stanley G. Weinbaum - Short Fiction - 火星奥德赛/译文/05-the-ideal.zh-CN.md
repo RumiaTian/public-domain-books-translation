@@ -16,9 +16,9 @@ But it did not speak. Long hours, long weeks, the *doctor mirabilis* watched his
 
 青年张着嘴呆望，先是看那颗头，又看修士。「可它是铁的呀！」他低声道，「这头是铁做的，好神父。」
 
-「外为铁，内藏巧，我的孩子，」罗吉尔·培根（Roger Bacon）说，「到了恰当的时辰，它会以它自己的方式开口，因为我已如此造下了它。聪明人能把魔鬼的技艺扭来为上帝的旨意效力，就此骗过那恶棍——嘘！晚祷的钟声响了！*Plena gratia, ave Virgo*——」
+「外为铁，内藏巧，我的孩子，」罗吉尔·培根（Roger Bacon）说，「到了恰当的时辰，它会以它自己的方式开口，因为我已如此造下了它。聪明人能把魔鬼的技艺扭来为上帝的旨意效力，就此骗过那恶棍——嘘！晚祷的钟声响了！*Plena gratia, ave Virgo*（万福，满被圣宠的童贞女）——」
 
-可它没有开口。长长的时辰，长长的礼拜，那位「奇绝博士」（*doctor mirabilis*）守着他的造物，然而铁唇缄默，铁眼黯然，僧房里除伟人自己的声音外别无声息，他问出的问题也从未得到回答——直到有一天，他坐着端详自己的作品，正给远在科隆（Cologne）的邓斯·司各脱（Duns Scotus）写信——有一天——
+可它没有开口。漫长的时辰，漫长的数周，那位「奇绝博士」（*doctor mirabilis*）守着他的造物，然而铁唇缄默，铁眼黯然，僧房里除伟人自己的声音外别无声息，他问出的问题也从未得到回答——直到有一天，他坐着端详自己的作品，正给远在科隆（Cologne）的邓斯·司各脱（Duns Scotus）写信——有一天——
 
 「时间存在！」那造像说，并慈祥地笑了。
 
@@ -39,8 +39,6 @@ The image smiled no longer. “Time is past!” it roared in tones deep as the c
 「时间确实存在过，」修士说。「时间过去存在，现在存在，将来也存在，因为时间正是事件得以发生的介质。物质存在于空间，而事件——」
 
 造像不再笑了。「时间已逝！」它吼道，声如外头大教堂的钟鸣一般深沉，随即迸裂成千万碎片。
-
----
 ===Original===
 “There,” said old Haskel van Manderpootz, shutting the book, “is my classical authority in this experiment. This story, overlaid as it is with medieval myth and legend, proves that Roger Bacon himself attempted the experiment—and failed.” He shook a long finger at me. “Yet do not get the impression, Dixon, that Friar Bacon was not a great man. He was—extremely great, in fact; he lighted the torch that his namesake Francis Bacon took up four centuries later, and that now van Manderpootz rekindles.”
 
@@ -106,8 +104,6 @@ I got. It was late anyway, so late that I overslept more than usual in the morni
 他脸涨成了猪肝色。「我刚讲过了！」他咆哮。「白痴！低能儿！范·曼德普茨讲话，你居然做梦！滚出去！滚出去！」
 
 我滚了。反正时间已晚，晚到第二天早晨我比平时睡得更过头，在办公室里也比平时多领受了一通父亲关于守时的训诫。
-
----
 ===Original===
 Van Manderpootz had forgotten his anger by the next time I dropped in for an evening. The robot still stood in the corner near the window, and I lost no time asking its purpose.
 
@@ -202,7 +198,7 @@ I hesitated, nonplussed.
 
 「容易。首先，我们赋予我的机器人以智能。用老式的卡什曼延迟阀（Cushman delayed valve）给它加上机械记忆；随便用哪种计算机器给它加上数学头脑；再用磁力脉冲钢丝录音机给它一副嗓子和一套词汇。现在我要说的是：假定有一台智能机器，那么同它构造一样的其他每一台机器，是不是必然具有一模一样的品性？内脏相同的每台机器人，性格岂不是分毫不差？」
 
-「才不呢！」我厉声说。「人类造不出两台一模一样的机器。总会有细微的差别：有的反应比别人快，有的偏爱拿福克斯「空中劈风机」（Fox Airsplitters）当猎物，有的见了卡尼卡（Carnecar）来劲得最凶。换句话说，它们会有——*个性*！」我得意地咧嘴笑了。
+「才不呢！」我厉声说。「人类造不出两台一模一样的机器。总会有细微的差别：有的反应比别人快，有的偏爱拿福克斯『空中劈风机』（Fox Airsplitters）当猎物，有的见了卡尼卡（Carnecar）来劲得最凶。换句话说，它们会有——*个性*！」我得意地咧嘴笑了。
 
 ===Original===
 “My point exactly,” observed van Manderpootz. “You admit, then, that this individuality is the result of imperfect workmanship. If our means of manufacture were perfect, all robots would be identical, and this individuality would not exist. Is that true?”
@@ -361,8 +357,6 @@ Well, I was late to the office again.
 「当真。数目当然少些，但一模一样。所以，我的理想化仪显示的，是你的思维摆脱了你个性的印痕之后的样子。它把它显示成——理想的！」
 
 得，我上班又迟到了。
-
----
 ===Original===
 A week later I thought of van Manderpootz. Tips was on tour somewhere, and I didn’t dare take anyone else out because I’d tried it once before and she’d heard about it. So, with nothing to do, I finally dropped around to the professor’s quarter, found him missing, and eventually located him in his laboratory at the Physics Building. He was puttering around the table that had once held that damned subjunctivisor of his, but now it supported an indescribable mess of tubes and tangled wires, and as its most striking feature, a circular plane mirror etched with a grating of delicately scratched lines.
 
@@ -527,11 +521,9 @@ The laughter died. I went miserably home, spent half the remainder of the night 
 
 我愣了愣，随即爆出一阵干笑。镜子在转；成排的管子亮着；装置在运转。
 
-范·曼德普茨抬起脸，比平时红了那么一点。我笑得近乎歇斯底里。「说到底，」他悻悻地说，「一个人对『人』的理想，也未必不能低于范·曼德普茨嘛。我看你那处境也没什么可笑的。」
+范·曼德普茨抬起脸，比平时红了那么一点。我笑得近乎歇斯底里。「说到底，」他悻悻地说，「一个人对『人』的理想，还大可以不如范·曼德普茨呢。我看这绝没有你的处境那么可笑。」
 
 笑声止了。我凄凄惶惶地回了家，下半夜有一半消磨在阴郁的凝思里，抽掉将近两包烟，第二天干脆没去办公室。
-
----
 ===Original===
 Tips Alva got back to town for a weekend broadcast, but I didn’t even bother to see her, just phoned her and told her I was sick. I guess my face lent credibility to the story, for she was duly sympathetic, and her face in the phone screen was quite anxious. Even at that, I couldn’t keep my eyes away from her lips because, except for a bit too lustrous makeup, they were the lips of the ideal. But they weren’t enough; they just weren’t enough.
 
@@ -689,8 +681,6 @@ It was one of the few times I have seen the colossal blandness of van Manderpoot
 「那——她为什么要来这里？」
 
 「因为，」他端着架子说，「范·曼德普茨在这里。我如今仍是德利斯勒的朋友。」他转身俯向桌上那套复杂的装置。「把那把扳手递给我。」他吩咐道。「今晚我把它拆了，明天开始改装进艾萨克的脑袋。」
-
----
 ===Original===
 But when, the following week, I rushed eagerly back to van Manderpootz’s laboratory, the idealizator was still in place. The professor greeted me with a humorous twist to what was visible of his bearded mouth. “Yes, it’s still here,” he said, gesturing at the device. “I’ve decided to build an entirely new one for Isaak, and besides, this one has afforded me considerable amusement. Furthermore, in the words of Oscar Wilde, who am I to tamper with a work of genius. After all, the mechanism is the product of the great van Manderpootz.”
 
@@ -705,7 +695,7 @@ Nor was Denise, apparently, quite as femininely modest as my image of perfection
 
 他是存心吊我的胃口。他知道我来不是听他论艾萨克、甚至论无与伦比的范·曼德普茨的。随后他笑了，缓和下来，转身走向隔壁那间小里间——艾萨克一身金属冷峻地立着的那间屋子。「丹妮丝！」他喊道，「到这儿来。」
 
-我说不清自己究竟期待着什么，但姑娘进门时我的呼吸确实停了。她同我理想中的影像自然不完全吻合；兴许苗条了那么一丝丝，还有她的眼睛——呃，那必定极像德利斯勒·达格里翁的眼睛，因为那是我见过的最澄澈的祖母绿。那是一双放肆而直视人的眼睛，我不难想象范·曼德普茨同『蜻蜓』为什么会吵个没完；望着『蜻蜓』的女儿的这双眼睛，这一点很容易想象。
+我说不清自己究竟期待着什么，但姑娘进门时我的呼吸确实停了。她同我理想中的影像自然不完全吻合；兴许苗条了那么一丝丝，还有她的眼睛——呃，那必定极像德利斯勒·达格里翁的眼睛，因为那是我见过的最澄澈的祖母绿。那是一双放肆而直视人的眼睛，我不难想象范·曼德普茨同「蜻蜓」为什么会吵个没完；望着「蜻蜓」的女儿的这双眼睛，这一点很容易想象。
 
 丹妮丝显然也不大有我那完美影像般的女性端庄。她穿着当日那种极尽暴露的服装，遮住的身体，我想，约莫同二十世纪中叶的一件连体泳衣差不多。她给人的印象，与其说是倏忽的优雅，不如说是轻盈柔韧的力道，一种独立、坦率、还有——我再说一遍——放肆的气派。
 
@@ -854,8 +844,6 @@ But as I moved toward her, she uttered a choking scream, her eyes dulled, her kn
 「丹妮丝！」我喊。「是我呀，迪克。看着我，丹妮丝！」
 
 可我一朝她挪步，她就发出一声哽住的尖叫，眼睛失了神，膝盖一软，晕了过去。不管她看见了什么，那必定骇人到了极点，因为丹妮丝绝不是动辄晕倒的人。
-
----
 ===Original===
 It was a week later that I sat facing van Manderpootz in his little inner office. The grey metal figure of Isaak was missing, and the table that had held the idealizator was empty.
 

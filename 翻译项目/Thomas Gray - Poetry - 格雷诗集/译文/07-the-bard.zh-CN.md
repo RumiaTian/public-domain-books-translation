@@ -38,7 +38,7 @@ Stout Glo'ster stood aghast in speechless trance;20
 "To arms!" cried Mortimer, and couched his quivering lance.21
 
 ===Chinese===
-I. 1.
+一·1
 
 「愿毁灭抓住你，无情的国王！
 
@@ -100,7 +100,7 @@ Vocal no more, since Cambria's fatal day,
 To high-born Hoel's harp, or soft Llewellyn's lay.
 
 ===Chinese===
-I. 2.
+一·2
 
 在一块岩石上，它倨傲的眉宇
 
@@ -174,7 +174,7 @@ With me in dreadful harmony they join,
 And weave with bloody hands the tissue of thy line."27
 
 ===Chinese===
-I. 3.
+一·3
 
 卡德瓦洛的舌已冰冷，
 
@@ -248,7 +248,7 @@ Amazement in his van, with Flight combined,
 And sorrow's faded form, and solitude behind."
 
 ===Chinese===
-II. 1.
+二·1
 
 「织经线，织纬线，
 
@@ -310,7 +310,7 @@ Regardless of the sweeping Whirlwind's sway,
 That, hushed in grim repose, expects his evening-prey."
 
 ===Chinese===
-II. 2.
+二·2
 
 「威严的胜利者，威严的君王！
 
@@ -384,7 +384,7 @@ Now, Brothers, bending o'er th' accursed loom
 Stamp we our vengeance deep, and ratify his doom."
 
 ===Chinese===
-II. 3.
+二·3
 
 「把闪亮的酒盏斟满，34
 
@@ -458,7 +458,7 @@ No more our long-lost Arthur we bewail.43
 All hail, ye genuine Kings, Britannia's Issue, hail!"44
 
 ===Chinese===
-III. 1.
+三·1
 
 「爱德华，看哪！突至的命运
 
@@ -520,7 +520,7 @@ Bright Rapture calls, and soaring, as she sings,
 Waves in the eye of Heaven her many-coloured wings."
 
 ===Chinese===
-III. 2.
+三·2
 
 「簇拥着许多勇毅的男爵，
 
@@ -594,7 +594,7 @@ He spoke, and headlong from the mountain's height
 Deep in the roaring tide he plunged to endless night.
 
 ===Chinese===
-III. 3.
+三·3
 
 「让诗行再度装点
 

@@ -32,7 +32,7 @@ The next morning, in a house in the coloured section of Central City, there sat 
 
 第二天早晨，在中央城有色人聚居区的一所房子里，坐着一个姑娘。……她眼里已无泪。……她脸上是绝望的神情。……她的悲恸太深，深得流不出泪。……她的膝上摊着一团柔软、雪白、泛着光泽、蓬松如云的东西。……它像奶油色的软缎（cream charmeuse）……像一件嫁衣。……一个女人走进屋来。……她的眼睛憔悴失神。……肩上围着一条围裙。……她是把它当作披肩胡乱披上的，自己却浑然不觉。……
 
-「孩子！孩子！」她喊道。「玛米睡了……所以我跑过来一会儿。」……她温柔地搂住那个年轻女子。……溃决了。眼泪的宣泄来了。滚烫、灼目、滚烫的泪，纷纷落在那团柔软的东西上——它再也不会被派上用场了。……两个女人，就这样哭作一团。……
+「孩子！孩子！」她喊道。「玛米睡了……所以我跑过来一会儿。」……她温柔地搂住那个年轻女子。……溃决了。眼泪的宣泄来了。炙热、灼目、滚烫的泪，纷纷落在那团柔软的东西上——它再也不会被派上用场了。……两个女人，就这样哭作一团。……
 
 ===Original===
 In the newspapers of the country there appeared the same day an Associated Press dispatch. It was sent out by Nat Phelps, editor of the *Central City Dispatch* and local agent for the Associated Press. It read:
@@ -54,12 +54,6 @@ This is the second lynching in Central City this week. On Thursday morning Bob H
 In a telegram to the Governor today, Sheriff Parker reported that all was quiet in the city and he anticipated no further trouble.
 
 ===Chinese===
-这是本周中央城发生的第二起私刑。星期四早晨，今日遭私刑处死的黑人之兄弟鲍勃·哈珀，在发狂杀死两名白人青年之后，被一支追捕队（posse）[1]击毙。至于该黑人为何要杀害这两名青年，无从查究，因这两人在本地一向声誉极佳。据信该黑人当时已暂时精神失常。
+这是本周中央城发生的第二起私刑。星期四早晨，今日遭私刑处死的黑人之兄弟鲍勃·哈珀，在发狂杀死两名白人青年之后，被一支追捕队（posse）击毙。至于该黑人为何要杀害这两名青年，无从查究，因这两人在本地一向声誉极佳。据信该黑人当时已暂时精神失常。
 
 在今天致州长的电报中，帕克警长报告称城中一切平静，预计不会再起风波。
-
----
-
-> 译注：
->
-> [1] **追捕队（posse）**：美国南方由警长临时召集、追捕逃犯的平民武装队。在 1920 年代的南方种族恐怖中，这种「追捕队」往往只是白人暴民借合法之名行私刑之实的掩护（见第十七章术语表）。

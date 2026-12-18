@@ -134,8 +134,6 @@ She told Nichols that she wanted the money and the contract. She was going to ta
 海伦发觉自己正踉踉跄跄撞在汽车边上，觉得尼科尔斯一面扶她上车，一面狂喜地捏她的胳膊。待她能重新思索时，他们已经回到里普利。随后她说，她不跟麦克亚当斯回科林加了。他们送他上了火车。
 她告诉尼科尔斯，她要拿到钱和合同。她要搭下一班火车去旧金山。他反对。她隔着一层雾气同他争辩，最大的难处是让嗓音保持清亮。可她咬定主意不松口。后来，她带着合同和尼科尔斯开给克拉克-海沃德的支票上了火车。她睡着了；在去旧金山一家旅馆的出租汽车上又睡着了。她觉得自己在登记簿上签名的时候还在睡梦里。她不知怎么地在一名侍者身后关上了一扇门，终于能不受打扰地睡了。
 
----
-
 ===Original===
 At nine o’clock the next morning she sat facing Mr. Clark across a big flat-topped desk. The contract and Nichols’ check lay upon it.
 Mr. Clark was a lean, shrewd-looking man about forty-five years old. He gave the impression of having kept his nerves at high tension for so many years that now he must strain them still tighter or relax altogether. This catastrophe he would have described as “losing his grip,” and Helen felt that he lived in dread of it as the ultimate calamity. They had been talking for some time. Mr. Clark did not know where Bert was.

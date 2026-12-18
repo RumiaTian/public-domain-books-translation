@@ -8,7 +8,7 @@ So Jerry watched them as they breakfasted in the sanded parlour of the Ship, kee
 Presently the captain turned to him and inquired whether he had breakfasted. Jerry replied that he certainly had had a snack or two, but that broiled fish always did go down very pleasant with bread and butter and fresh milk, and accepted with alacrity the invitation from the captain to bring a chair and help himself.
 
 ===Chinese===
-用饭的当儿，杰里·杰尔克（Jerry Jerk）把这两个男人细细打量了一番。上校的神情阴沉，一脸的不痛快；他心里翻来覆去掂量的，尽是他力不能解的事情——那些事压根儿超出了他的见识。辛医生（Doctor Syn）却正相反，显得极乐意谈论这些桩桩件件的怪事；只是在他那有趣、文雅、从容的谈吐底下，闷燃着一种无名的恐惧，时不时腾起一团火热的怒焰——怒的是上校在设法缉拿那个神秘的黑白混血儿（mulatto）一事上显然按兵不动。不过他从不把话说过头，从不说过一句他的乖巧抹不平的话；说实在的，他煞费苦心不与上校争执，不像乡绅那样；因为上校那副粗鲁的外表底下，分明有一根敏感的神经——他不肯想法子去同乡绅重修旧好，便是一个明证。
+用饭的当儿，杰里·杰尔克把这两个男人细细打量了一番。上校的神情阴沉，一脸的不痛快；他心里翻来覆去掂量的，尽是他力不能解的事情——那些事压根儿超出了他的见识。辛医生（Doctor Syn）却正相反，显得极乐意谈论这些桩桩件件的怪事；只是在他那有趣、文雅、从容的谈吐底下，闷燃着一种无名的恐惧，时不时腾起一团火热的怒焰——怒的是上校在设法缉拿那个神秘的黑白混血儿（mulatto）一事上显然按兵不动。不过他从不把话说过头，从不说过一句他的乖巧抹不平的话；说实在的，他煞费苦心不与上校争执，不像乡绅那样；因为上校那副粗鲁的外表底下，分明有一根敏感的神经——他不肯想法子去同乡绅重修旧好，便是一个明证。
 
 于是，杰里便一面看着他俩在“船”酒馆（the Ship）那间撒沙的客厅里用早餐，一面使出浑身解数赖在屋里，生怕给打发出去。
 
@@ -312,7 +312,7 @@ Then the captain sat down in the armchair and laughed till the tears rolled down
 ===Chinese===
 “您知道？”杰尔克大叫，惊得目瞪口呆，“那准是辛医生告诉您的，因为我可是一个字都没漏过。”
 
-“这事我全知道，我的孩子，因为我就躲在同您一条沟渠里。好了，听着，照我对你这几面的观察，我想你这人靠得住。咱们就照那位牧师的书上撕下一页来，照样画葫芦。咱们要探出他的秘密。咱们要把这片该死的湿地上的全部秘密，都翻个底朝天。至于当药剂师嘛，嘿，赌个咒，当就当。他既然话说到这份上，咱们就领他这个话头。”
+“这事我全知道，我的孩子，因为我就躲在同你一条沟渠里。好了，听着，照我对你这几面的观察，我想你这人靠得住。咱们就照那位牧师的书上撕下一页来，照样画葫芦。咱们要探出他的秘密。咱们要把这片该死的湿地上的全部秘密，都翻个底朝天。至于当药剂师嘛，嘿，赌个咒，当就当。他既然话说到这份上，咱们就领他这个话头。”
 
 “当药剂师，长官？”杰里问，这下他比先前愈发糊涂了。
 

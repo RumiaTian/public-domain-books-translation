@@ -178,7 +178,7 @@ For quite a minute we stood in silence, staring in bewilderment at the sight; th
 
 「当心！」通尼森冲我喊道，「看着脚下。」紧接着，猛然间，我们便走出了树丛，来到一片巨大的空地上；在我们正前方不出六步远的地方，豁然敞开着一道骇人巨坑（the pit）的裂口，那轰鸣声连同我们在远处堤岸上所目睹的那片绵延不绝、雾气般的水沫，似乎正是从这坑底升腾而起。
 
-足足有一分钟，我们默然伫立，惊愕地瞪着眼前这景象；随后我朋友小心翼翼地走到深渊的边缘。我跟上去，两人一同透过翻涌的水雾俯瞰：只见坑壁上，一道怪异的、白沫翻滚的巨瀑自近一百英尺（约三十米）的下方喷涌而出。
+足足有一分钟，我们默然伫立，惊愕地瞪着眼前这景象；随后我朋友小心翼翼地走到深渊的边缘。我跟上去，两人一同透过翻涌的水雾俯瞰：只见坑壁上，一道白沫翻滚的巨瀑自近一百英尺（约三十米）的下方喷涌而出。
 
 ===Original===
 “Good Lord!” said Tonnison.
@@ -196,7 +196,7 @@ Presently, I looked up and across to the further side of the chasm. There, I saw
 
 过了一会儿，我抬起眼，望向巨坑的另一侧。在那儿，我看见有什么东西在雾气中高高耸起：看上去像是一处巨大废墟的残片，我便碰了碰通尼森的肩膀。他一惊，转过身来，我朝那东西一指。他的目光顺着我手指看去，待那物件映入眼帘，他的双眼倏地闪过一道兴奋的光。
 
-「来呀，」他在一片喧响之上嚷道，「我们去瞧瞧。这地方有点邪门；我骨子里就感觉得出来。」说着他便动身，沿着那仿佛火山口般的深渊的边缘走去。等我们走近这新发现的东西，我才看出自己最初的印象并没有错。那无疑是一座某座已毁建筑的一部分；可我现在才看清，它并不像我起初所以为的那样建在巨坑的边沿上，而是栖息在一道巨大岩脊的几乎最末端，那岩脊凌空探出深渊上方足有五六十英尺（约十五至十八米）。事实上，那堆嶙峋的废墟简直就是悬在半空之中。
+「来呀，」他在一片喧响之上嚷道，「我们去瞧瞧。这地方有点邪门；我骨子里就感觉得出来。」说着他便动身，沿着那仿佛火山口般的深渊的边缘走去。等我们走近这新发现的东西，我才看出自己最初的印象并没有错。那无疑是某座已毁建筑的一部分；可我现在才看清，它并不像我起初所以为的那样建在巨坑的边沿上，而是栖息在一道巨大岩脊的几乎最末端，那岩脊凌空探出深渊上方足有五六十英尺（约十五至十八米）。事实上，那堆嶙峋的废墟简直就是悬在半空之中。
 
 ===Original===
 Arriving opposite it, we walked out on to the projecting arm of rock, and I must confess to having felt an intolerable sense of terror as I looked down from that dizzy perch into the unknown depths below us—into the deeps from which there rose ever the thunder of the falling water and the shroud of rising spray.
@@ -252,7 +252,7 @@ He nodded in reply, and glanced at the woods behind furtively. I asked him if he
 
 这会儿，离开了那喷涌瀑布的喧响，我们总算能听见彼此说话，而不必扯着嗓子大喊；我问通尼森觉得这地方如何——我告诉他，我不喜欢这里，越早离开此地我越高兴。
 
-他点头作答，又鬼鬼祟祟地朝身后的树林瞟了一眼。我问他是不是看见或听见了什么。他不作声；只是静立着，仿佛在倾听，我也屏息不出声。
+他点头作答，又悄悄地朝身后的树林瞟了一眼。我问他是不是看见或听见了什么。他不作声；只是静立着，仿佛在倾听，我也屏息不出声。
 
 ===Original===
 Suddenly, he spoke.
@@ -300,7 +300,7 @@ Presently, Tonnison began to talk.
 “Perhaps,” he continued, “we shall learn something from it when we get back to the tent. We had better hurry, too; we’re a long way off still, and I don’t fancy, now, being caught out here in the dark.”
 
 ===Chinese===
-「书还在吧，」我说着，把手伸进了挎包。
+「还有那本书呢，」我说着，把手伸进了挎包。
 
 「你放好了？」他问，骤然涌起一阵焦虑。
 

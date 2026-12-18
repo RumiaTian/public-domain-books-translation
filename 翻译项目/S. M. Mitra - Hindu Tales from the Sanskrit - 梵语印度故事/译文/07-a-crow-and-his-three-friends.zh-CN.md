@@ -92,7 +92,7 @@ The feelings of the crow were very much hurt at this speech, the more that he kn
 “Pray do not misjudge me so. Never would I harm you! Even if I did not wish to have you for a friend, I should not dream of gobbling you up, as you say, however hungry I might be. Surely you are aware that I am a strict vegetarian, and never eat the flesh of other creatures. At least give me a trial. Let us share a meal together, and talk the matter over.”
 
 ===Chinese===
-「请别这么错看我。我绝不会伤害你！就算不打算同你交朋友，无论多饿，我也做梦想不到要把你吞下肚去。你总该如何道，我是严格的素食者，从不吃别的生灵的肉。至少让我试一试。咱们一起吃顿饭，把事情说开来。」
+「请别这么错看我。我绝不会伤害你！就算不打算同你交朋友，无论多饿，我也做梦想不到要把你吞下肚去。你总该知道，我是严格的素食者，从不吃别的生灵的肉。至少让我试一试。咱们一起吃顿饭，把事情说开来。」
 
 ### IV / IV
 

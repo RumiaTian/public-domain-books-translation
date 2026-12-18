@@ -8,8 +8,8 @@ Sam crossed his legs with difficulty and took out a stogie. The crap game had en
 “Aw, rest your jaw,” said Kid Bean.
 ===Chinese===
 萨姆·维托里半睡半醒地窝在扶手椅里，看一伙人掷骰子赌钱。上午十一点来钟，大多数百叶窗还垂着。赌台的转轮全罩了布，椅子都摞在桌上。这场赌局打得有气无力，谁手上都没多少钱。这不算场子开的局，不过是维托里帮里几个人自己消遣，萨姆偶尔也押上一点，跟这个或那个对赌。
-自里科崛起之后，萨姆就把心思收拢到打理小阿尼（Little Arnie）留下的那处老场子上。他财源滚滚，也乐得成天坐在扶手椅里，监着伙计们干活。他成加仑地灌葡萄酒，一盘接一盘地吃通心粉。一个月下来胖了十五磅。他本来就肥，这一添斤两更成了庞然大物。鹰钩似的面孔胀得几乎没了原样，后脑勺下堆起一圈圈的肉。萨姆松了缰绳，整个人懈了下去。从前是操劳撑着他的精气神，如今舒舒服服、无责一身轻，那种一辈子威胁着他的要命的怠惰，终于把他整个占据了。
-萨姆费劲地跷起二郎腿，摸出一支雪茄。骰子局以一场争吵收了场。小比恩（Kid Bean）扯着嗓门嚷嚷，说自己被坑了。
+自里科崛起之后，萨姆就把心思收拢到打理小阿尼留下的那处老场子上。他财源滚滚，也乐得成天坐在扶手椅里，监着伙计们干活。他成加仑地灌葡萄酒，一盘接一盘地吃意大利面。一个月下来胖了十五磅。他本来就肥，这一添斤两更成了庞然大物。鹰钩似的面孔胀得几乎没了原样，后脑勺下堆起一圈圈的肉。萨姆松了缰绳，整个人懈了下去。从前是操劳撑着他的精气神，如今舒舒服服、无责一身轻，那种一辈子威胁着他的要命的怠惰，终于把他整个占据了。
+萨姆费劲地跷起二郎腿，摸出一支雪茄。骰子局以一场争吵收了场。小比恩扯着嗓门嚷嚷，说自己被坑了。
 「都闭嘴，你们这帮家伙，」萨姆说，「让你们在这儿掷两把是给你们脸。再这么闹，以后就别想了。你们要是懂得攒钱，也犯不着为两毛五分钱吵破天。」
 「得了，省省吧您。」小比恩说。
 
@@ -20,7 +20,7 @@ Joe Peeper took the dice and flung them out of the window.
 “Well,” said Sam, “since Blackie’s got all the jack, the rest of you guys can pitch pennies. Listen, Kid, don’t forget you owe me two bucks.”
 “You can take it out of my hide,” said the Kid.
 ===Chinese===
-乔·皮珀（Joe Peeper）抓起骰子，扬手扔出了窗外。
+乔·皮珀抓起骰子，扬手扔出了窗外。
 「这俩小祖宗再也烦不着我了。」乔说。
 「瞧这叫什么事儿！」小比恩说。
 「这么着，」萨姆说，「既然钱全进了布莱基的腰包，你们剩下的就改玩掷铜板吧。听着，小家伙，别忘了你还欠我两块钱。」
@@ -48,7 +48,7 @@ Yawning and stretching, Sam went into his office and shut the door. Scabby was s
 ===Chinese===
 「哎，萨姆，」小比恩说，「给我们一副牌行不行？」
 「不行，」萨姆说，「你们连牌是干嘛用的都不懂。」他慢腾腾撑起身子，转头对切斯蒂接着说：「给这帮家伙拿副牌，把他们锁到什么屋里去。两毛五他们都能拼个你死我活，我可不想这块好地毯遭殃。」
-萨姆打着哈欠、伸着懒腰进了办公室，关上门。斯卡比（Scabby）站在屋子中央，咬着指甲。
+萨姆打着哈欠、伸着懒腰进了办公室，关上门。斯卡比站在屋子中央，咬着指甲。
 「来瓶葡萄酒还是别的什么，斯卡比？」萨姆问。
 「天哪，不要！」斯卡比叫道。
 
@@ -73,7 +73,7 @@ Sam’s jaw fell and he ran his hands over his face in a bewildered way.
 “It’s the God’s truth,” said Scabby; “boy, the bulls sure played this one slick. Listen, I didn’t even know nothing about it. They kept the newspaper guys out, and when a couple guys who were in the know came looking for Joe they told them that they must have him at the Chicago Avenue station. And out at Chicago Avenue they sent ’em some place else. Yeah, it’s all over now.”
 ===Chinese===
 「哪个乔？」
-「乔·马萨拉（Joe Massara），」斯卡比说，「他们借着考特尼的案子逮了他，他招了。」
+「乔·马萨拉，」斯卡比说，「他们借着考特尼的案子逮了他，他招了。」
 萨姆下巴都掉了，怔怔地用手抹着脸。
 「是吗？」他说。
 「千真万确，」斯卡比说，「好家伙，条子们这出戏玩得真溜。听着，连我都蒙在鼓里。他们把报社的人全挡在外头，有几个知情的人来找乔，他们就打发说人准押在芝加哥大道分局（Chicago Avenue）。等赶到芝加哥大道，又给指到别处。是啊，如今全完了。」
@@ -176,7 +176,7 @@ The door was flung violently open and Killer Pepi stepped in.
 Scabby raised his gun but it misfired. The Killer shot from his hip, then ran out, slamming the door.
 “Did he plug you, Scabby?” cried Sam.
 ===Chinese===
-门被猛地推开，杀手佩皮（Killer Pepi）一步跨了进来。
+门被猛地推开，杀手佩皮一步跨了进来。
 「你们这帮杂种的话我都听见了，」他说，「小家伙告诉我出事了。要出卖老大，是吧？」
 「下地狱去。」萨姆说。
 斯卡比抬起了枪，可是哑了火。杀手从腰间就是一枪，随即冲出门去，把门摔得砰砰响。
@@ -216,7 +216,7 @@ Scabby disappeared down the fire-escape. Sam took out his automatic and put his 
 Spike Rieger came in followed by two policemen.
 ===Chinese===
 「条子！」他喊道。
-斯卡比顺着防火梯溜得没了影。萨姆掏出自动手枪，背抵住墙。斯派克·里格（Spike Rieger）朝门里探了探头，又慌忙缩了回去。
+斯卡比顺着防火梯溜得没了影。萨姆掏出自动手枪，背抵住墙。斯派克·里格朝门里探了探头，又慌忙缩了回去。
 「萨姆，」他喊道，「投降吧。」
 「行。」萨姆说着，把枪摔在地上。
 斯派克·里格走了进来，身后跟着两个警察。

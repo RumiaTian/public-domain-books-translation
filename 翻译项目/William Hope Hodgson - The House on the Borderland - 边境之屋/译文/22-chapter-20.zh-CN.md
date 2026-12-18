@@ -38,7 +38,7 @@ For a little, I gazed, and could scarcely believe I saw aright. I glanced ’rou
 ===Chinese===
 蓦地，我觉察到一声响动破了那不可思议的寂静。那像是大海风平浪静时的絮语——一片在酣睡中呼吸着的海。渐渐的，遮蔽我视线的迷雾开始消散；于是，过了一阵，我的目光又落在了沉睡之海（the Sea of Sleep）那静默的海面上。
 
-有一小会儿，我凝望着，几乎不敢相信自己所见不虚。我环顾四周。那颗淡火色的大光球正浮游着，一如我先前所见，悬在朦胧的地平线上方不远处。在我左手边，隔着遥远的海面，我随即发现一线淡淡的长痕，宛如薄雾，我猜想那便是海岸——在旧日地球的那些岁月里，蒙恩准我魂游的奇妙时光中，我与妹妹曾在那岸边相会。
+有一小会儿，我凝望着，几乎不敢相信自己所见不虚。我环顾四周。那颗淡火色的大光球正浮游着，一如我先前所见，悬在朦胧的地平线上方不远处。在我左手边，隔着遥远的海面，我随即发现一线淡淡的长痕，宛如薄雾，我猜想那便是海岸——在旧日地球的那些岁月里，蒙恩准我魂游的奇妙时光中，我与爱人曾在那岸边相会。
 
 ===Original===
 Another, a troubled, memory came to me﻿—of the Formless Thing that had haunted the shores of the Sea of Sleep. The guardian of that silent, echoless place. These, and other, details, I remembered, and knew, without doubt that I was looking out upon that same sea. With the assurance, I was filled with an overwhelming feeling of surprise, and joy, and shaken expectancy, conceiving it possible that I was about to see my Love, again. Intently, I gazed around; but could catch no sight of her. At that, for a little, I felt hopeless. Fervently, I prayed, and ever peered, anxiously.﻿  … How still was the sea!
@@ -46,15 +46,15 @@ Another, a troubled, memory came to me﻿—of the Formless Thing that had haunt
 Down, far beneath me, I could see the many trails of changeful fire, that had drawn my attention, formerly. Vaguely, I wondered what caused them; also, I remembered that I had intended to ask my dear One about them, as well as many other matters﻿—and I had been forced to leave her, before the half that I had wished to say, was said.
 
 ===Chinese===
-又一段纷乱不安的记忆浮上我心头——那萦绕沉睡之海沿岸的无形之物（the Formless Thing），那片寂静无回应之地的守护者。这些细节，连同其余种种，我都记起来了，并且毫不怀疑地知道，我此刻眺望的，正是那同一片海。有了这份确信，我心中登时充满了一种压倒一切的惊奇、喜悦，与震颤的期盼——想着我或许就要再见到妹妹了。我急切地四下凝望；却捕不到她的半点踪影。为此，有一阵子，我感到无望。我热切地祈祷着，一面焦灼地张望个不停。……这海是何等的静谧啊！
+又一段纷乱不安的记忆浮上我心头——那萦绕沉睡之海沿岸的无形之物（the Formless Thing），那片寂静无回应之地的守护者。这些细节，连同其余种种，我都记起来了，并且毫不怀疑地知道，我此刻眺望的，正是那同一片海。有了这份确信，我心中登时充满了一种压倒一切的惊奇、喜悦，与震颤的期盼——想着我或许就要再见到我的爱人了。我急切地四下凝望；却捕不到她的半点踪影。为此，有一阵子，我感到无望。我热切地祈祷着，一面焦灼地张望个不停。……这海是何等的静谧啊！
 
-在我下方极深极远处，我能望见那许多道变幻不定的火光轨迹，它们从前便曾引我注目。我恍惚思量着，不知是什么造就了它们；我还记起，我原打算向我亲爱的妹妹问起它们，还有许许多多别的事——然而我却被迫离开了她，心里想说的话，连一半都未曾说完。
+在我下方极深极远处，我能望见那许多道变幻不定的火光轨迹，它们从前便曾引我注目。我恍惚思量着，不知是什么造就了它们；我还记起，我原打算向我亲爱的她问起它们，还有许许多多别的事——然而我却被迫离开了她，心里想说的话，连一半都未曾说完。
 
 ===Original===
 My thoughts came back with a leap. I was conscious that something had touched me. I turned quickly. God, Thou wert indeed gracious﻿—it was She! She looked up into my eyes, with an eager longing, and I looked down to her, with all my soul. I should like to have held her; but the glorious purity of her face kept me afar. Then, out of the winding mist, she put her dear arms. Her whisper came to me, soft as the rustle of a passing cloud. “Dearest!” she said. That was all; but I had heard, and, in a moment I held her to me﻿—as I prayed﻿—forever.
 
 ===Chinese===
-我的思绪猛地一跳，收了回来。我察觉有什么东西碰了碰我。我倏然转身。上帝啊，祢实在仁慈——是她！是妹妹！她仰起脸来，望进我的眼睛，眼里满是热切的渴念；我俯视着她，倾尽我全部的灵魂。我多想拥她入怀；可她脸上那圣洁的荣光，使我止步不敢近前。于是，自那缭绕的云雾之中，她伸出了她亲爱的双臂。她的低语传到我耳畔，轻柔得如同一片流云拂过的窸窣。「最亲爱的！」她说。就这一句；可我听见了，霎时间便将她拥入怀中——如我所祈愿的——直到永远。
+我的思绪猛地一跳，收了回来。我察觉有什么东西碰了碰我。我倏然转身。上帝啊，祢实在仁慈——是她！她仰起脸来，望进我的眼睛，眼里满是热切的渴念；我俯视着她，倾尽我全部的灵魂。我多想拥她入怀；可她脸上那圣洁的荣光，使我止步不敢近前。于是，自那缭绕的云雾之中，她伸出了她亲爱的双臂。她的低语传到我耳畔，轻柔得如同一片流云拂过的窸窣。「最亲爱的！」她说。就这一句；可我听见了，霎时间便将她拥入怀中——如我所祈愿的——直到永远。
 
 ===Original===
 In a little, she spoke of many things, and I listened. Willingly, would I have done so through all the ages that are to come. At times, I whispered back, and my whispers brought to her spirit face, once more, an indescribably delicate tint﻿—the bloom of love. Later, I spoke more freely, and to each word she listened, and made answer, delightfully; so that, already, I was in Paradise.

@@ -94,9 +94,10 @@ I trust that in God’s good providence this letter will be handed to you in saf
 Within a fortnight, two fellows from Macon, Georgia, have been in Boston for the purpose of arresting our friends William and Ellen. A writ was served against them from the United States District Court; but it was not served by the United States Marshal; why not, is not certainly known: perhaps through fear, for a general feeling of indignation, and a cool determination not to allow this young couple to be taken from Boston into slavery, was aroused, and pervaded the city. It is understood that one of the judges told the Marshal that he would not be authorised in breaking the door of Craft’s house. Craft kept himself close within the house, armed himself, and awaited with remarkable composure the event. Ellen, in the meantime, had been taken to a retired place out of the city. The Vigilance Committee (appointed at a late meeting in Fanueil Hall) enlarged their numbers, held an almost permanent session, and appointed various subcommittees to act in different ways. One of these committees called repeatedly on Messrs. Hughes and Knight, the slave-catchers, and requested and advised them to leave the city. At first they peremptorily refused to do so, “ ’till they got hold of the niggers.” On complaint of different persons, these two fellows were several times arrested, carried before one of our county courts, and held to bail on charges of “conspiracy to kidnap,” and of “defamation,” in calling William and Ellen “*slaves*.” At length, they became so alarmed, that they left the city by an indirect route, evading the vigilance of many persons who were on the lookout for them. Hughes, at one time, was near losing his life at the hands of an infuriated coloured man. While these men remained in the city, a prominent whig gentleman sent word to William Craft, that if he would submit peaceably to an arrest, he and his wife should be bought from their owners, cost what it might. Craft replied, in effect, that he was in a measure the representative of all the other fugitives in Boston, some 200 or 300 in number; that, if he gave up, they would all be at the mercy of the slave-catchers, and must fly from the city at any sacrifice; and that, if his freedom could be bought for two cents, he would not consent to compromise the matter in such a way. This event has stirred up the slave spirit of the country, south and north; the United States government is determined to try its hand in enforcing the Fugitive Slave law; and William and Ellen Craft would be prominent objects of the slaveholders’ vengeance. Under these circumstances, it is the almost unanimous opinion of their best friends, that they should quit America as speedily as possible, and seek an asylum in England! Oh! shame, shame upon us, that Americans, whose fathers fought against Great Britain, in order to be *free*, should have to acknowledge this disgraceful fact! God gave us a fair and goodly heritage in this land, but man has cursed it with his devices and crimes against human souls and human rights. Is America the “land of the free, and the home of the brave?” God knows it is not; and we know it too. A brave young man and a virtuous young woman must fly the American shores, and seek, under the shadow of the British throne, the enjoyment of “life, liberty, and the pursuit of happiness.”
 
 ===Chinese===
+
 我深信，凭着上帝美好的眷顾，这封信将由我们的好朋友威廉和埃伦·克雷夫安全地交到您手中。他们住在我们中间约有两年，各方面都证明配得上我们的信任与敬重。这个共和而信奉基督的国度的法律（这话莫在莫斯科讲，也别在君士坦丁堡讲），只把他们当奴隶——动产——私产看待。但两年之前，他们以自己的奋勇，赢得并维护了自身对自由的名分与权利；至少他们这样以为。而今，奴隶势力借助丹尼尔·韦伯斯特和一帮稍逊一筹的叛徒，立下了一部法律，把他们以重价换来的自由置于万分危急之中；向每一个见利忘义、无法无天的恶棍伸出厚利的诱饵，诱其充当绑匪；更刺激得奴隶主们为追回他们逃亡的“财产”，干出这届政府历史上前所未有的铤而走险之举。
 
-两星期之内，佐治亚梅肯来的两个家伙一直在波士顿，图谋拘捕我们的朋友威廉和埃伦。联邦地区法院对他们签发了传票；但联邦法警没有送达；为何没有，不得确知：也许是出于畏惧，因为一股义愤、一股决不容这对年轻人被从波士顿掳进奴隶制的冷静决心，已经激荡并弥漫全城。据说有位法官告诉法警，他无权破门进入克雷夫的家。克雷夫闭门不出，武装自卫，以罕见的沉着静待事态。其间，埃伦已被送到城外一处幽僻的地方。警戒委员会（在法纳尔大厅近期一次大会上委出）扩充了人数，几乎常年驻会，并分设各小组，分头行事。其中一个小组屡次登门拜访休斯和奈特这两个捕奴贼，劝告并敦促他们离城。起初他们断然拒绝，“不拿到那两个黑鬼不走。”因多人控告，这两个家伙几次被捕，被押到本郡的一个法庭，以“合谋绑掳”及诽谤（把威廉和埃伦唤作“奴隶”）的罪名具保候审。他们终于惊惶起来，取道僻径溜出了城，躲开了许多盯着他们的人的眼线。休斯有一回险些送命，动手的是一个怒不可遏的有色人。这两人滞留城内期间，一位显赫的辉格党绅士传话给威廉·克雷夫：若他肯俯首就捕，他和妻子将由人出钱向其主人赎买，不惜代价。克雷夫的意思是回答：他在某种程度上是波士顿所有逃亡者的代表，这些人约有 200 至 300 之数；他若屈服，他们便都要任捕奴贼宰割，不得不牺牲一切逃离此城；况且，他的自由哪怕只消两个铜板就能买回，他也不肯把事情这样妥协了结。这一事件激起了全国南北的奴隶精神；联邦政府决意亲自出手，推行《逃亡奴隶法》；而威廉和埃伦·克雷夫将成为奴隶主们泄愤的显要目标。在这种情况下，他们最好的朋友几乎众口一词：他们应尽快离开美国，到英国去寻求庇护！唉！耻辱啊，耻辱，落在我们头上！美国人的父辈为求*自由*而同大不列颠奋战，他们的后人竟不得不承认这桩丢脸的事实！上帝在这片土地上给了我们美好公道的基业，人却以他的诡计、以他侵害人的灵魂与人权的罪孽，把它咒诅了。美国是“自由的土地、勇敢者的家园”吗？上帝知道不是；我们也知道不是。一个勇敢的青年和一个贞淑的少女，竟不得不逃离美国的海岸，到大不列颠王座的荫庇之下，去求“生命、自由与追求幸福”的享有。
+两星期之内，佐治亚州梅肯来的两个家伙一直在波士顿，图谋拘捕我们的朋友威廉和埃伦。联邦地区法院对他们签发了传票；但联邦法警没有送达；为何没有，不得确知：也许是出于畏惧，因为一股义愤、一股决不容这对年轻人被从波士顿掳进奴隶制的冷静决心，已经激荡并弥漫全城。据说有位法官告诉法警，他无权破门进入克雷夫的家。克雷夫闭门不出，武装自卫，以罕见的沉着静待事态。其间，埃伦已被送到城外一处幽僻的地方。警戒委员会（在法纳尔大厅近期一次大会上委出）扩充了人数，几乎常年驻会，并分设各小组，分头行事。其中一个小组屡次登门拜访休斯与奈特这两个捕奴贼，劝告并敦促他们离城。起初他们断然拒绝，“不拿到那两个黑鬼不走。”因多人控告，这两个家伙几次被捕，被押到本郡的一个法庭，以“合谋绑掳”及诽谤（把威廉和埃伦唤作“奴隶”）的罪名具保候审。他们终于惊惶起来，取道僻径溜出了城，躲开了许多盯着他们的人的眼线。休斯有一回险些送命，动手的是一个怒不可遏的有色人。这两人滞留城内期间，一位显赫的辉格党绅士传话给威廉·克雷夫：若他肯俯首就捕，他和妻子将由人出钱向其主人赎买，不惜代价。克雷夫的意思是回答：他在某种程度上是波士顿所有逃亡者的代表，这些人约有 200 至 300 之数；他若屈服，他们便都要任捕奴贼宰割，不得不牺牲一切逃离此城；况且，他的自由哪怕只消两个铜板就能买回，他也不肯把事情这样妥协了结。这一事件激起了全国南北的奴隶精神；联邦政府决意亲自出手，推行《逃亡奴隶法》；而威廉和埃伦·克雷夫将成为奴隶主们泄愤的显要目标。在这种情况下，他们最好的朋友几乎众口一词：他们应尽快离开美国，到英国去寻求庇护！唉！耻辱啊，耻辱，落在我们头上！美国人的父辈为求*自由*而同大不列颠奋战，他们的后人竟不得不承认这桩丢脸的事实！上帝在这片土地上给了我们美好公道的基业，人却以他的诡计、以他侵害人的灵魂与人权的罪孽，把它咒诅了。美国是“自由的土地、勇敢者的家园”吗？上帝知道不是；我们也知道不是。一个勇敢的青年和一个贞淑的少女，竟不得不逃离美国的海岸，到大不列颠王座的荫庇之下，去求“生命、自由与追求幸福”的享有。
 
 ===Original===
 But I must pursue my plain, sad story. All day long, I have been busy planning a safe way for William and Ellen to leave Boston. We dare not allow them to go on board a vessel, even in the port of Boston; for the writ is yet in the Marshal’s hands, and he *may* be waiting an opportunity to serve it; so I am expecting to accompany them tomorrow to Portland, Maine, which is beyond the reach of the Marshal’s authority; and there I hope to see them on board a British steamer.
@@ -110,7 +111,8 @@ I am, very respectfully yours,
 Samuel May, Jr.
 
 ===Chinese===
-可我必须继续讲我这朴素而悲伤的故事。这一整天，我都在忙着为威廉和埃伦筹划一条平安离开波士顿的路。我们不敢放他们上船，哪怕在波士顿港里；因为传票还在法警手里，他*或许*正伺机送达；所以我打算明天陪他们去缅因的波特兰，那里超出了法警的权辖；我盼望能在那儿看他们登上英国的轮船。
+
+可我必须继续讲我这朴素而悲伤的故事。这一整天，我都在忙着为威廉和埃伦筹划一条平安离开波士顿的路。我们不敢放他们上船，哪怕在波士顿港里；因为传票还在法警手里，他*或许*正伺机送达；所以我打算明天陪他们去缅因州波特兰，那里超出了法警的权辖；我盼望能在那儿看他们登上英国的轮船。
 
 这封信正是为把他们引荐给您而写。我知道贵体多恙；但我敢说，纵然您卧于病榻、处于最后一病之中，只要还能抬一抬手，您也必伸出手来，欢迎这对被追猎的可怜人。从今往后，英国就是他们的国家和家园。我们怀着对自身损失的真挚惋惜，怀着对这块配不上他们的土地的灼灼羞愧，送走他们——不如说，任他们离去。而以他们在最严酷的时刻表现出的坚毅勇气，他们自己也看得分明：再想在此地多留，便是莽夫的轻率了。
 
@@ -170,9 +172,10 @@ The Right Rev. Bishop Hopkins, of Vermont, in a Lecture at Lockport, says, “It
 The Rev. Orville Dewey, D.D., of the Unitarian connection, maintained in his lectures that the safety of the Union is not to be hazarded for the sake of the African race. He declares that, for his part, he would send his own brother or child into slavery, if needed to preserve the Union between the free and the slaveholding States; and, counselling the slave to similar magnanimity, thus exhorts him:﻿—“*Your right to be free is not absolute, unqualified, irrespective of all consequences.* If my espousal of your claim is likely to involve your race and mine together in disasters infinitely greater than your personal servitude, then you ought not to be free. In such a case personal rights ought to be sacrificed to the general good. You yourself ought to see this, and be willing to suffer for a while﻿—one for many.”
 
 ===Chinese===
+
 康涅狄格纽黑文的圣公会牧师泰勒博士在一次联合大会上演讲，非难对该法的鼓噪，敦促众人服从；他问：——“宪法的这一条，违背自然法、万国法，或上帝的旨意吗？是这样吗？这样说，可有一丝一毫的道理？我无从发现。我难道没有向你们证明：为了那些（南方）各州崇高、重大、紧要的利益，依法交出亡奴，是合法的吗？”
 
-佛蒙特的主教霍普金斯尊者在洛克波特的一次讲座中说：“这有旧约为据”；又问：“福音在废除奴隶制上起了什么作用？一点也没有。”于是他论称：圣经既明文容许，奴隶制本身便不含罪愆；每个基督徒都得了神法的授权可以蓄奴，只要不以不必要的残忍相待。
+佛蒙特的霍普金斯主教在洛克波特的一次讲座中说：“这有旧约为据”；又问：“福音在废除奴隶制上起了什么作用？一点也没有。”于是他论称：圣经既明文容许，奴隶制本身便不含罪愆；每个基督徒都得了神法的授权可以蓄奴，只要不以不必要的残忍相待。
 
 一位论派的奥维尔·杜威博士在其讲座中力陈：联邦的安全，不可拿去为黑人种族冒险。他宣称，就他而论，若为保全自由州与蓄奴州之间的联邦，须把自己的兄弟或儿女送进奴隶制，他也在所不惜；他还劝奴隶拿出同样的宽宏，这样勉励他：——“*你获得自由的权利，不是绝对的、无条件的、不问后果的。*倘若我对你诉求的支持，可能使你我的种族一同陷入远比你个人受奴役更惨的灾难，那么你就不该自由。在这种情况下，个人权利应牺牲于公众福祉。你自己也应看清这一点，甘愿受苦一时——以一人换众人。”
 
@@ -196,7 +199,8 @@ In the 23rd chapter of Deuteronomy, 15th and 16th verses, it is thus written:﻿
 The great majority of the American ministers are not content with uttering sentences similar to the above, or remaining wholly indifferent to the cries of the poor bondman; but they do all they can to blast the reputation, and to muzzle the mouths, of the few good men who dare to beseech the God of mercy “to loose the bonds of wickedness, to undo the heavy burdens, and let the oppressed go free.” These reverend gentlemen pour a terrible cannonade upon “Jonah,” for refusing to carry God’s message against Nineveh, and tell us about the whale in which he was entombed; while they utterly overlook the existence of the whales which trouble their republican waters, and know not that they themselves are the “Jonahs” who threaten to sink their ship of state, by steering in an unrighteous direction. We are told that the whale vomited up the runaway prophet. This would not have seemed so strange, had it been one of the above lukewarm Doctors of Divinity whom he had swallowed; for even a whale might find such a morsel difficult of digestion.
 
 ===Chinese===
-“你要隐藏被赶散的人，不可显露逃亡的人。我地上的居民哪，你当容我这被赶散的人寄居。愿你作他们的庇护所，使他们脱离欺压者的面。”——《以赛亚书》3:4
+
+“你要隐藏被赶散的人，不可显露逃亡的人。容我这被赶散的人与你同住。愿你作他们的庇护所，使他们脱离欺压者的面。”——《以赛亚书》3:4（原文如此，所引经文实见《以赛亚书》16:3–4——译注）
 
 美国的大多数牧师，说了同上面相仿的话还不满足，或者对穷苦奴仆的哀号全然冷漠；他们更竭力败坏那少数好人的名声、堵住他们的嘴——那几个好人，敢于恳求怜悯的上帝“松开凶恶的绳索，解下重轭，放被欺压的得自由”。这些尊敬的先生们，为约拿不肯向尼尼微宣告上帝的信息，对他发起猛烈的炮轰，对我们大讲吞了约拿的那条鲸鱼；却全然忽略了搅扰他们共和国水域的群鲸，也不知道他们自己就是那班“约拿”——正把国家这艘船引向不义的方向，势将弄沉它。人们告诉我们，鲸鱼把那个逃跑的先知吐了出来。倘若吞下的是上述哪位不冷不热的神学博士，倒也不足为奇；因为连鲸鱼也会觉得，这样一口食物难于消化。
 
@@ -240,6 +244,7 @@ May God ever bless his dear widow, and eventually unite them in His courts above
 We finally got off to St. John’s, New Brunswick, where we had to wait two days for the steamer that conveyed us to Windsor, Nova Scotia.
 
 ===Chinese===
+
 现在，我只得把这些尊敬的先生们，交在那位最知道怎样处置变节传道人的主手中。
 
 我不愿人以为，合众国的牧师尽是巴兰一路的人。也有人对待奴隶主，像摩西对待法老那样决不妥协；又像但以理，决不拜那竖起来的大假神。
@@ -250,7 +255,7 @@ We finally got off to St. John’s, New Brunswick, where we had to wait two day
 
 愿上帝永远赐福他亲爱的遗孀，并终有一天在天庭使他们重聚！
 
-我们终于启程去了新不伦瑞克的圣约翰，在那里候了两天，才搭上送我们去新斯科舍温莎的轮船。
+我们终于启程去了新不伦瑞克圣约翰，在那里候了两天，才搭上送我们去新斯科舍温莎的轮船。
 
 ===Original===
 On going into a hotel at St. John’s, we met the butler in the hall, to whom I said, “We wish to stop here tonight.” He turned round, scratching his head, evidently much put about. But thinking that my wife was white, he replied, “We have plenty of room for the lady, but I don’t know about yourself; we never take in coloured folks.” “Oh, don’t trouble about me,” I said; “if you have room for the lady, that will do; so please have the luggage taken to a bedroom.” Which was immediately done, and my wife went upstairs into the apartment.
@@ -336,7 +341,8 @@ Heaven sure had kept this spot of earth uncurs’d,
 To show how all things were created first.
 
 ===Chinese===
-离开波士顿时，我们夫妻都已抱恙；去哈利法克斯一路又受了风寒，到了那里便病倒了，在医生的看护下几乎躺满两周。买车票也大费周章，冠达公司的售票处百般刁难我们。他们起先说，船没到不开卖；这不是实话。我再去，他们又说，船准会从波士顿满员而来，因此我们“顶好另想法子去利物浦”。又编了些卑劣的美国佬式借口；直到一位有势力的绅士——波士顿的弗朗西斯·杰克逊先生好心为我们写了封介绍信给此人——上门把他们训斥了一顿，我们才算买到票。上船时我妻子已十分虚弱，航程中又病得厉害，我不信她能活着见到利物浦。
+
+离开波士顿时，我们夫妻都已抱恙；去哈利法克斯一路又受了风寒，到了那里便病倒了，在医生的看护下几乎躺满两周。买船票也大费周章，冠达公司售票处百般刁难我们。他们起先说，船没到不开卖；这不是实话。我再去，他们又说，船准会从波士顿满员而来，因此我们“顶好另想法子去利物浦”。又编了些卑劣的美国佬式借口；直到一位有势力的绅士——波士顿的弗朗西斯·杰克逊先生好心为我们写了封介绍信给此人——上门把他们训斥了一顿，我们才算买到票。上船时我妻子已十分虚弱，航程中又病得厉害，我不信她能活着见到利物浦。
 
 然而，感谢上帝，她平安到了；在利物浦重病卧床两三周之后，渐渐复元了。
 

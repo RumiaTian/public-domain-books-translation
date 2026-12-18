@@ -14,9 +14,9 @@ Dr. Worth was finished with bewilderments. In spite of the camel’s-hair robe s
 “Will you also let me know where to keep in touch with the two nurses? Their testimony will be needed, too.”
 
 ===Chinese===
-“那么，”瓦尔考中尉走进恩迪科特的房间，与沃思医生（Dr. Worth）会合时说道，“您现在作何想法？”
+“那么，”瓦尔考中尉走进恩迪科特的房间，与沃思医生会合时说道，“您现在作何想法？”
 
-沃思医生已再无惊愕可言。尽管身上仍裹着那件驼毛晨袍，他倒已大程度地重新拾回了自己那股气度。
+沃思医生已再无惊愕可言。尽管身上仍裹着那件驼毛晨袍，他倒已很大程度上重新拾回了自己那股气度。
 
 “中尉，”他说，“我想我这宅子里已用不着我的本事了。您若允许，我便把那两名护士遣散，自己回家去了。”
 
@@ -44,7 +44,7 @@ Dr. Worth stated the name and address of the Nurses’ Home at which Miss Vicker
 “Yes, sir.”
 
 ===Chinese===
-沃思医生报出了维克斯小姐（Miss Vickers）和默罗小姐（Miss Murrow）随时都能被找到的那所护士宿舍的名字与地址，瓦尔考中尉把它们一一记进了笔记本里。
+沃思医生报出了维克斯小姐和默罗小姐随时都能被找到的那所护士宿舍的名字与地址，瓦尔考中尉把它们一一记进了笔记本里。
 
 “中尉，您见到恩迪科特夫人的时候，劳您驾替我知会她一声说我已经走了，会不会太麻烦您？”
 
@@ -52,7 +52,7 @@ Dr. Worth stated the name and address of the Nurses’ Home at which Miss Vicker
 
 “我估摸着她不会再需要我做什么了。”他在门口停了片刻。“先生，那个女人，是铁打的。”
 
-“我不奇怪，医生。无论如何，她浑身上下可算是被铁皮裹了个严严实实。我这就派卡西迪（Cassidy）陪您下去，好把您和两位护士送到门口，让奥布赖恩（O’Brian）放行。您要知道，没有得到许可，谁也不得离开这宅子。”
+“我不奇怪，医生。无论如何，她浑身上下可算是被铁皮裹了个严严实实。我这就派卡西迪陪您下去，好把您和两位护士送到门口，让奥布赖恩放行。您要知道，没有得到许可，谁也不得离开这宅子。”
 
 “多谢您，中尉。再会。”
 
@@ -118,7 +118,7 @@ The prosecuting attorney could offer a thousand. The most prominent ones would i
 
 动机？
 
-检察官能举出一千条来。最显眼的几条，无外乎她丈夫与别的女人那些轻易便可坐实的风流勾当所惹起的醋性大发作，以及她自己那对霍兰德意味颇为深长的态度。是的，要让检察官把恩迪科特夫人定罪，再捎带把霍兰德以从犯之名一齐收罗进来，那是再容易不过。可要把这案子办成铁案，他还得有那把凶器。瓦尔考中尉这才想起凶器的事。他站起身，走到门边，把门打开。汉森（Hansen）正守在门外——卡西迪送沃思医生和两位护士出去之后尚未回来，他便暂替了这处岗位。
+检察官能举出一千条来。最显眼的几条，无外乎她丈夫与别的女人那些轻易便可坐实的风流勾当所惹起的醋性大发作，以及她自己那对霍兰德意味颇为深长的态度。是的，要让检察官把恩迪科特夫人定罪，再捎带把霍兰德以从犯之名一齐收罗进来，那是再容易不过。可要把这案子办成铁案，他还得有那把凶器。瓦尔考中尉这才想起凶器的事。他站起身，走到门边，把门打开。汉森正守在门外——卡西迪送沃思医生和两位护士出去之后尚未回来，他便暂替了这处岗位。
 
 ===Original===
 “Hansen,” Lieutenant Valcour said, “I want you to search the backyard for a revolver that may have been thrown there from the balcony. If you can’t find it, search the two adjoining backyards, and the three in the rear as well. Don’t wake up the people in the other houses, just get a stepladder and cross the party walls.”

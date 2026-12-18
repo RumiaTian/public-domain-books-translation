@@ -117,7 +117,7 @@ Suddenly another memory rose out of the grave of forgetfulness and went gibberin
 “Possessed by a devil,” said Pat thoughtfully. “What happened to him?”
 
 ===Chinese===
-“像发痫风？”
+“像发羊痫风？”
 “神父说，那是魔鬼。他来给他祷告，过了一阵他就安安静静的，后来就好了。”
 “被魔鬼附了体，”帕特若有所思地说，“他后来怎么样了？”
 

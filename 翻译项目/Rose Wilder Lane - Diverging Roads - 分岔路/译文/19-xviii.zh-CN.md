@@ -103,7 +103,7 @@ She heard unmoved his cajoling, confident expostulation. That was a nice way to 
 “God, but you’re hard!” His accusation held an unwilling admiration. She saw that the way to lose this man was to cling to him; he wanted her now, because she had no need of him. Memories of all the wasted love, the self-surrender and faith she had given him, for which he had not cared at all, which he had never seen or known how to value, came back to her in a flood of pain. Her lips tightened, and looking at him across the desk, she said:
 
 ===Chinese===
-「你好。」她说着，动手去解手套的扣子：
+「你好。」她说着，动手去解手套的扣子。
 她明明想不起他的脸，那脸却熟悉得像天天见面：低平白皙的额头，一绺浅金头发搭在上面，明亮的眼睛，鹰钩鼻子，那片没什么形状的嘴——不对，她不记得他的嘴是这样的。她那双有经验的眼睛，从他脸颊松软的肉里、眼皮微微的浮肿里，看出了纵欲和荒唐。她的颤抖越来越厉害，可这颤抖影响不到她。她十分冷静，十分镇定。
 她无动于衷地听着他哄劝的、自信满满的数落：人家来了，就这么迎人家，像话么——她肩膀一偏，挡开他搂过来的胳膊。「咱们还是坐下吧。失陪。」她坐进他让出来的那把椅子——她自己的椅子，她曾在那上头应付过多少买地的主顾。
 「天哪，你可真狠！」他的指责里带着一分不情愿的佩服。她看明白了：要丢掉这个男人，法子就是缠住他；他如今要她，正因为她不需要他了。所有那些白白抛掷的爱、她给过他的顺从与信赖——他全不放在心上，从没看见过，也不知道该怎么珍重——一齐涌回她心里，涌来一阵淹没般的疼痛。她抿紧嘴唇，隔着桌子望着他，说：
@@ -167,8 +167,6 @@ Wearily she bathed her face with cold water, combed her hair, adjusted her hat. 
 一个钟头过去了，又一个钟头过去了。后来，外间办公室里响起的脚步声惊动了她。多半是进来了一位有指望的主顾。她抬起头，一动不动地等着，直到脚步声又出去了。街上的喧闹照常传上来；电车叮叮当当地驶过，报童喊着号外。对面拐角上，圣何塞银行大楼的时钟指针一下一下地小小跳动，把一分钟一分钟刻走。
 六点钟了。一声急迫的召唤敲响了心里一扇关着的门。六点钟了。她看了看腕表，记忆醒了。她六点半有个约会，要把那桩四十英亩买卖的最后合同签掉。哈钦森正指着她来办这件事。窗子底下，报童又喊了一声「开战啦！」
 她疲乏地用冷水擦了脸，梳了头，戴正帽子。合同拿在手里，她锁上办公室的门走出去，脸上挂着那副少不了的、愉快而无忧的神情。买主的妻子被她的微笑迷住了；那男人虽然已经让战争的消息搅得有点心神不定，海伦还是劝得他们把合同签了。
-
----
 
 ===Original===
 A week later she announced to Hutchinson that she was going to stop selling land. She could give him no reasons that satisfied his startled curiosity. She was simply quitting; that was all. He could manage the office himself or get another partner; her leaving would make little difference.

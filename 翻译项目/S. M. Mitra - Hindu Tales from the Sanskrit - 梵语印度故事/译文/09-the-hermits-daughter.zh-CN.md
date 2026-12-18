@@ -72,9 +72,9 @@ Now amongst these ladies was a very wise woman who could see what was going to h
 Kadali-Garbha laughed when the wise woman talked about trouble coming to her. She was so happy, she could not believe she would want to come home again so soon. “My father can come to me when I want him,” she said. “I need only tell my dear husband to send for him.” But for all that she took the packet of seeds and hid it in her dress.
 
 ===Chinese===
-婚事没费什么周折便定下了。马纳·卡纳卡虽痛失爱女，心里悲伤，却也欢喜她将成为王后，在自己身后有人照顾她。自这回初访林中小屋，国王天天来看卡达利·加尔巴，给她带来各式各样的礼物。她对他的爱越来越深，盼婚期早至的心，同他一样急切。日子定下后，国王派宫中几位命妇为新娘装扮，给她穿上的衣裳比她梦想过的还要华美；穿上这身衣裳，她比恋人初见那天更加动人。
+婚事没费什么周折便定下了。马纳·卡纳卡虽痛失爱女，心里悲伤，却也欢喜她将成为王后，在自己身后有人照顾她。自这回初访林中小屋，国王天天来看卡达利·加尔巴，给她带来各式各样的礼物。她对他的爱越来越深，盼婚期早至的心，同他一样急切。日子定下后，国王派宫中几位女官为新娘装扮，给她穿上的衣裳比她梦想过的还要华美；穿上这身衣裳，她比恋人初见那天更加动人。
 
-这些命妇中有一位非常有智慧的女人，能预知将要发生的事。她知道年轻的王后在宫中会有烦恼，因为许多人会嫉妒她的幸福。她十分喜欢这个天真美丽的姑娘，一心想帮帮她，便设法寻了个机会同她单独待了一会儿，对她说：「我要你答应我一件事：把这一包芥子收好，藏在你衣裙的怀里；同丈夫骑马去王宫时，一路走，一路把种子撒在小径上。你知道芥菜长得多快。它们很快就会出芽；你若想回家，跟着青青的苗儿走，很容易就找到路了。唉，只怕还没等它们枯萎，你就用得着它们了！」
+这些女官中有一位非常有智慧的女人，能预知将要发生的事。她知道年轻的王后在宫中会有烦恼，因为许多人会嫉妒她的幸福。她十分喜欢这个天真美丽的姑娘，一心想帮帮她，便设法寻了个机会同她单独待了一会儿，对她说：「我要你答应我一件事：把这一包芥子收好，藏在你衣裙的怀里；同丈夫骑马去王宫时，一路走，一路把种子撒在小径上。你知道芥菜长得多快。它们很快就会出芽；你若想回家，跟着青青的苗儿走，很容易就找到路了。唉，只怕还没等它们枯萎，你就用得着它们了！」
 
 听智慧女人说自己会有烦恼，卡达利·加尔巴笑了。她太幸福了，不信自己这么快就想回家。「我想父亲的时候，他可以来看我，」她说，「只消吩咐我亲爱的丈夫派人去接他。」话虽如此，她还是把那包种子收下，藏进了怀里。
 
@@ -90,7 +90,7 @@ After the wedding was over, the king mounted his beautiful horse, and bending do
 For several weeks there was nobody in the wide world so happy and lighthearted as the bride. The king spent many hours a day with her, and was never tired of listening to all she had to tell him about her life in the forest with her father. Every day he gave her some fresh proof of his love, and he never refused to do anything she asked him to do. But presently a change came. Amongst the ladies of the court there was a beautiful woman, who had hoped to be queen herself, and hated Kadali-Garbha so much that she made up her mind to get her into disgrace with the king. She asked first one powerful person and then another to help her; but everybody loved the queen, and the wicked woman began to be afraid that those she had told about her wish to harm her would warn the king. So she sought about for someone who did not know Kadali-Garbha, and suddenly remembered a wise woman named Asoka-Mala, who lived in a cave not far from the town, to whom many people used to go for advice in their difficulties. She went to this woman one night, and told her a long story in which there was not one word of truth. The young queen, she said, did not really love the king; and with the help of her father, who was a magician, she meant to poison him. How could this terrible thing be prevented, she asked; and she promised that if only Asoka-Mala would help to save Dridha-Varman, she would give her a great deal of money.
 
 ===Chinese===
-接连几个星期，普天之下再没有谁比这位新娘更快活、更无忧无虑了。国王每天陪她许多个钟头，听她讲林中同父亲一起的生活，百听不厌。他天天给她新的爱的凭证，她求他做什么，他从不回绝。可是不久，变故来了。宫中命妇里有一位美人，本指望自己能当王后，对卡达利·加尔巴恨之入骨，打定主意要叫她在国王面前失宠。她先求这个权贵、又求那个权贵帮她；可人人都爱王后，这恶毒的女人开始害怕，那些听过她要害王后之言的人会去提醒国王。于是她物色一个不认识卡达利·加尔巴的人，忽然想起一个名叫阿索卡·玛拉（Asoka-Mala）的智慧女人，住在离城不远的山洞里，许多人遇上难处都去找她讨主意。一天夜里她寻上门去，讲了一大篇没有一个字是真的的话。她说，年轻王后并不真爱国王；在她那术士父亲的帮助下，她打算毒死国王。这等可怕的事如何才能阻止？她问；又许诺说，只要阿索卡·玛拉肯帮着救德里达·瓦尔曼，就送她一大笔钱。
+接连几个星期，普天之下再没有谁比这位新娘更快活、更无忧无虑了。国王每天陪她许多个钟头，听她讲林中同父亲一起的生活，百听不厌。他天天给她新的爱的凭证，她求他做什么，他从不回绝。可是不久，变故来了。宫中女子里有一位美人，本指望自己能当王后，对卡达利·加尔巴恨之入骨，打定主意要叫她在国王面前失宠。她先求这个权贵、又求那个权贵帮她；可人人都爱王后，这恶毒的女人开始害怕，那些听过她要害王后之言的人会去提醒国王。于是她物色一个不认识卡达利·加尔巴的人，忽然想起一个名叫阿索卡·玛拉（Asoka-Mala）的智慧女人，住在离城不远的山洞里，许多人遇上难处都去找她讨主意。一天夜里她寻上门去，讲了一大篇没有一个字是真的的话。她说，年轻王后并不真爱国王；在她那术士父亲的帮助下，她打算毒死国王。这等可怕的事如何才能阻止？她问；又许诺说，只要阿索卡·玛拉肯帮着救德里达·瓦尔曼，就送她一大笔钱。
 
 ===Original===
 Asoka-Mala guessed at once that the story was not true, and that it was only because the woman was jealous of the beautiful young queen that she wished to hurt her. But she loved money very much. Instead therefore of at once refusing to have anything to do with the matter, she said: “Bring me fifty gold pieces now, and promise me another fifty when the queen is sent away from the palace, and I will tell you what to do.”
@@ -146,7 +146,7 @@ Although the king said nothing to his wife about what the barber had told him, h
 “I am afraid,” said the king, “that some harm will come to you. There are wild beasts in the depths of the wood who might hurt you. And what should I do if any harm came to my dear one?”
 
 ===Chinese===
-国王虽没对妻子提起理发师的话，待她却不能同从前一模一样了；她很快便纳闷，自己什么地方惹恼了他。她最先察觉的是，每逢她进林子，宫里总有位命妇跟着。她不喜欢这样：她太爱独自同野物们待在一起了，旁边一有人，它们就不来了。她叫那命妇走开，命妇佯装走了，其实只退远了一点儿。王后虽看不见她了，却知道她在那儿，鸟儿和鹿也知道。这样过了些时日，卡达利·加尔巴便求丈夫吩咐下去：她去林中探望朋友们时，谁也不许打扰。
+国王虽没对妻子提起理发师的话，待她却不能同从前一模一样了；她很快便纳闷，自己什么地方惹恼了他。她最先察觉的是，每逢她进林子，宫里总有位女官跟着。她不喜欢这样：她太爱独自同野物们待在一起了，旁边一有人，它们就不来了。她叫那女官走开，女官佯装走了，其实只退远了一点儿。王后虽看不见她了，却知道她在那儿，鸟儿和鹿也知道。这样过了些时日，卡达利·加尔巴便求丈夫吩咐下去：她去林中探望朋友们时，谁也不许打扰。
 
 「我怕，」国王说，「你会遭什么不测。林子深处的猛兽会伤你的。我的亲爱的人儿要是有个三长两短，我可怎么办？」
 
@@ -156,7 +156,7 @@ Kadali-Garbha was grieved when Dridha-Varman said this, for she knew it was not 
 “If my lord does not wish me to be alone in the forest,” answered the queen, “I will be content with the gardens. For no birds or animals would come near me if one of their enemies were with me. But,” she added, as her eyes filled with tears, “will not my lord tell me why he no longer trusts his wife, who loves him with all her heart?”
 
 ===Chinese===
-德里达·瓦尔曼这样说，卡达利·加尔巴很伤心，因为她知道这说的不是实话；她那样哀哀地望着他，他不由得羞愧起来，后悔疑心了她。直到这会儿，事情本也还有救——他若把听到的流言告诉她，她自能证明那是假的。可他没有那样做，只说：「我不能让你离家那么远独自待着。何不安享王宫四周的美丽园子？你若还想去树林，我派一名猎苑看守跟你同去，换掉那位一直盯着你的命妇。这样，有害的野兽一来，他就能保护你。」
+德里达·瓦尔曼这样说，卡达利·加尔巴很伤心，因为她知道这说的不是实话；她那样哀哀地望着他，他不由得羞愧起来，后悔疑心了她。直到这会儿，事情本也还有救——他若把听到的流言告诉她，她自能证明那是假的。可他没有那样做，只说：「我不能让你离家那么远独自待着。何不安享王宫四周的美丽园子？你若还想去树林，我派一名猎苑看守跟你同去，换掉那位一直盯着你的女官。这样，有害的野兽一来，他就能保护你。」
 
 「主上既不愿我独自在林中，」王后答道，「那我就安守园子吧。有它们的敌人跟着，鸟兽是不会近前的。」接着，她眼中噙满泪水，又说：「可是，主上不肯告诉我吗——为什么您不再信任您的妻子了？她是全心全意爱着您的呀。」
 
@@ -184,7 +184,7 @@ Now Dridha-Varman remembered that Kadali-Garbha had left him the night before, �
 ===Chinese===
 第二天早晨理发师为国王修面时，便说听人讲，那位美人又有天夜里被人瞧见了，一面采药草，一面喃喃自语。「人们传说，」那人说，「您主上的名姓就挂在她嘴边上；爱戴您、敬重您的人都为您的安危担忧。说不定这女人真是个女巫，为了她自己的一己之由，要设法毒害您。」
 
-德里达·瓦尔曼想起前一夜卡达利·加尔巴确实离开过他，「说不定，」他想，「我睡熟的那些夜里，她也出去过。」他等不得理发师修完面，急于一探究竟。他匆匆赶到妻子的内室，人不在；侍女们说那天谁也没见着她。这一下他慌了神，传起全宫的人四处寻找。使者们奔来奔去，却连她的影子也寻不见。德里达·瓦尔曼这才认定，理发师所说的女人正是卡达利·加尔巴——他如此深爱、如此信任的妻子。「说不定，」他想，「她已把毒下在我的吃食里，趁我不死在眼前，躲开了。」他不吃不喝，又下令把所有侍奉王后的命妇都锁起来，直到找到她为止。其中就有那个因嫉妒美丽年轻的王后而兴风作浪的恶毒女人——她此刻悔得很，恨自己不该去害她。
+德里达·瓦尔曼想起前一夜卡达利·加尔巴确实离开过他，「说不定，」他想，「我睡熟的那些夜里，她也出去过。」他等不得理发师修完面，急于一探究竟。他匆匆赶到妻子的内室，人不在；侍女们说那天谁也没见着她。这一下他慌了神，传起全宫的人四处寻找。使者们奔来奔去，却连她的影子也寻不见。德里达·瓦尔曼这才认定，理发师所说的女人正是卡达利·加尔巴——他如此深爱、如此信任的妻子。「说不定，」他想，「她已把毒下在我的吃食里，自己躲开了，免得看见我死。」他不吃不喝，又下令把所有侍奉王后的女官都锁起来，直到找到她为止。其中就有那个因嫉妒美丽年轻的王后而兴风作浪的恶毒女人——她此刻悔得很，恨自己不该去害她。
 
 ### IX / IX
 
@@ -224,4 +224,4 @@ The king was obliged to let Mana Kanaka go, but after this he took Kadali-Garbha
 
 德里达·瓦尔曼感激岳父把妻子送回自己身边，想留他在朝中住下，许他极高的职位。可马纳·卡纳卡什么封赏都不受，说自己爱林中小屋，胜过王宫里可能给他的华堂广厦。「我唯一的愿望，」他说，「就是我亲爱的孩子幸福。盼你从此再莫听信中伤你妻子的话。你若再听，我保管会知道；下回再得知你亏待了她，我定叫你受应得的惩罚。」
 
-国王只得放马纳·卡纳卡回去；打这以后，他常常带卡达利·加尔巴去林中探望父亲。后来王后有了自己的孩子，孩子们最大的乐事，便是去密林深处那座小小的家。他们也学会了爱动物，养了许多宠儿，只是没有一只关在笼子里。
+国王只得放马纳·卡纳卡回去；打这以后，他常常带卡达利·加尔巴去林中探望父亲。后来王后有了自己的孩子，孩子们最大的乐事，便是去密林深处那座小小的家。他们也学会了爱动物，养了许多宠物，只是没有一只关在笼子里。

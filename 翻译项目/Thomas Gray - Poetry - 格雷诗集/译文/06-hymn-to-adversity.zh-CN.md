@@ -170,9 +170,9 @@ With screaming Horror's funeral cry,
 Despair, and fell Disease, and ghastly Poverty.
 
 ===Chinese===
-哦，温和地放在你祈求者的头上，
+哦，请轻柔地按在祈求者头上，
 
-可畏的女神，放下你惩戒的手！
+可畏的女神，按上你惩戒之手！
 
 别以戈耳工的恐怖装束现身，
 

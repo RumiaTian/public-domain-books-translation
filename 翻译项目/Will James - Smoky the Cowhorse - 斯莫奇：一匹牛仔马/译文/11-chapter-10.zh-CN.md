@@ -40,7 +40,7 @@ Winter came on and set in, then spring bloomed out green once again, and with it
 Jeff, the cow boss, the roundup cook, Clint, and a couple more riders was all that was left of the old hands as the wagon pulled out one spring;﻿—the others’d had cravings for new countries and went and throwed their soogans on some other outfit’s wagons.
 
 ===Chinese===
-有一年春天车队拔营时，杰夫、牧牛头儿、围拢厨子、克林特，再加两三个骑手，便是老伙计里剩下的全部了；——旁的都眼馋起别处的新地界来，把铺盖卷（soogan）一扔，扔到了别家车队的车上。
+有一年春天车队拔营时，牧牛头儿杰夫、围拢厨子、克林特，再加两三个骑手，便是老伙计里剩下的全部了；——旁的都眼馋起别处的新地界来，把铺盖卷（soogan）一扔，扔到了别家车队的车上。
 
 ===Original===
 Five years had went by since that day when Clint, riding Smoky, had joined the wagon. Five summers was put in when every time Smoky was saddled and rode Clint was the cowboy that done it. Not another hand had touched Smoky’s hide in that time, excepting when Old Tom had *tried* to appropriate the horse for his own string, and since that day there hadn’t been any excuse for Clint to worry about anybody taking Smoky away from him. There wasn’t a cowboy in the outfit who didn’t more than want the horse, and if Clint ever failed to show up when the spring works started there’d most likely been some argument as to who should get him; but he’d always been the first to ride in at the home ranch at them times and none had the chance to lay claim on the horse.
@@ -185,10 +185,6 @@ Clint had kept a smiling all the while the old man was speaking, then he gave hi
 
 ===Chinese===
 老人说这话的当口，克林特自始至终笑着，随后又握了一回那只手，走开了。他知道，老汤姆末了那几句，说来说去不过是想听听自己的嗓音是个什么动静。
-
----
-
-			
 
 ===Original===
 As usual, Smoky was turned out on the range along with the remuda for that winter. Clint had helped haze ’em to the breaks as he’d always done, and noticed as he stopped and let the ponies graze and scatter that the feed was mighty short and scarcer than he’d ever seen it. The whole summer had been mighty dry and the range short on grass, but this little scope of country that was the saddle horse range had always been good, and the ponies had always wintered there better than if they’d been in a warm stable and fed grain.
@@ -340,10 +336,6 @@ If it didn’t snow too much more there was no danger for Smoky and the bunch he
 ===Chinese===
 只要雪不再下得太大，烟儿和他那一群就没有什么凶险。他和佩科斯把那片牧场摸得烂熟：寒风乍起、暴风雪嚎叫的时候，哪儿寻得着最好的遮蔽，他们知道；再说，哪几道山梁上、哪几处地方的雪向来最薄，他们心里也有数。老天爷要发什么牌，他们都有一张能接能顶的牌；节目单上接下来排的是日头还是再一场雪，他们都有的是本事消受，或者对付。
 
----
-
-			
-
 ===Original===
 Weeks had passed since Smoky had raised his head out of the hollow in the snow and spotted the rider, who’d been Clint, coming onto him; and then one day, here comes another rider. Smoky had been the first to spot that other rider, and as was natural him and the rest of the bunch made tracks away from there and till the rider couldn’t be seen no more.
 
@@ -445,10 +437,6 @@ Letting the poles down, the breed mounted the fresh horse, let the ponies out, a
 
 ===Chinese===
 柳杆放下来，混血儿骑上新换乘的马，放出马群，把他们从谷底赶上一道长长的台地（bench）。大风早把那上头的雪刮了个七七八八，除了几处洼坑里积得深，赶起路来不算费劲。大半夜他都让马群走着快步，遇上雪不太深的地方，就催他们跑成大跑。
-
----
-
-			
 
 ===Original===
 Steady, the gait was kept up, and finally, after the breed seen that the ponies was too tired and weak to travel much more, he begin to look for a place where he could hide ’em and where they could rustle feed during the day that was soon to come. On the other end of the ridge he was following, he knowed of a place; and taking down his rope, he snapped it at the tired ponies and kept ’em on the move till that place was reached. There, another stop was made.

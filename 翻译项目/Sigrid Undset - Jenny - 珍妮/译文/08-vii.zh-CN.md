@@ -16,7 +16,7 @@ Gram greeted them as he passed. They made a movement as if inviting him to sit a
 
 ===Chinese===
 
-圣诞周里的一天，格拉姆（Gram）走进一家『trattoria』（小饭馆）。赫根（Heggen）和珍妮（Jenny）正坐在一张桌旁，没有看见他。他脱大衣的时候，听见赫根说：
+圣诞周里的一天，格拉姆（Gram）走进一家小饭馆（*trattoria*）。赫根（Heggen）和珍妮（Jenny）正坐在一张桌旁，没有看见他。他脱大衣的时候，听见赫根说：
 
 「我不喜欢那个人。」
 
@@ -140,7 +140,7 @@ Jenny walked in front with Gram, who carried her grey dust-coat. She was radiant
 
 ===Chinese===
 
-珍妮的生日是一月十七日。她和弗朗切斯卡在坎帕尼亚、新阿皮亚大道（Via Appia Nuova）上的一家小『osteria』（酒馆）里设了一席聚餐。作陪的有阿林（Ahlin）、赫根、格拉姆，还有那位丹麦护士，帕尔姆（Palm）小姐。
+珍妮的生日是一月十七日。她和弗朗切斯卡在坎帕尼亚、新阿皮亚大道（Via Appia Nuova）上的一家小酒馆（*osteria*）里设了一席聚餐。作陪的有阿林（Ahlin）、赫根、格拉姆，还有那位丹麦护士，帕尔姆（Palm）小姐。
 
 从电车终点站起，他们两人一排，沿着那条阳光和煦的白色大路走去。空气里已经有了春意，褐色的坎帕尼亚泛出灰绿；整个冬天或多或少一直开着的雏菊，开始星星点点铺成一片银白；篱笆旁接骨木丛上一簇簇仿佛等得不耐烦的嫩绿新芽，也都抽长了。
 
@@ -334,7 +334,7 @@ She turned halfway towards him, with a faint smile, and shook her head.
 
 ===Chinese===
 
-「我并不觉得遗憾，」他平静地说。「这一点您想必注意到了。一个月前我说不定还会。……她从前待我多甜美啊，那么和善、那么贴心，那种滋味我是不曾惯的。我便把它当作——唔，当作『l’invitation à la valse』（邀舞之请），您明白吧，可如今……我仍然觉得她甜美，不过她要是同别人跳舞，我一点儿也不在乎了。」
+「我并不觉得遗憾，」他平静地说。「这一点您想必注意到了。一个月前我说不定还会。……她从前待我多甜美啊，那么和善、那么贴心，那种滋味我是不曾惯的。我便把它当作——唔，当作「邀舞之请」（*l’invitation à la valse*），您明白吧，可如今……我仍然觉得她甜美，不过她要是同别人跳舞，我一点儿也不在乎了。」
 
 他躺在那里望着她：「我相信，我爱上的是您，珍妮，」他突然说。
 
@@ -394,7 +394,7 @@ She did not move.
 
 ===Chinese===
 
-「『L’invitation à la valse』？」她淡淡一笑。
+「『邀舞』（*L’invitation à la valse*）？」她淡淡一笑。
 
 「我不知道——可就在这样一个日子，我向您讨一个小小的吻，您总不能为这个生我的气吧。我不过是把心里盼望的说给您听，说到底，您为什么就不能给我呢？」
 

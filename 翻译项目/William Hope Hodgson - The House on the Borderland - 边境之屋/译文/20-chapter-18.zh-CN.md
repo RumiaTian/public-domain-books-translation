@@ -106,7 +106,7 @@ Suddenly, as I watched, the lower edge of the star vanished﻿—cut by a straig
 With the darkness came an intolerable feeling of loneliness and dread. For the first time, I thought of the Pit, and its inmates. After that, there rose in my memory the still more terrible Thing, that had haunted the shores of the Sea of Sleep, and lurked in the shadows of this old building. Where were they? I wondered﻿—and shivered with miserable thoughts. For a time, fear held me, and I prayed, wildly and incoherently, for some ray of light with which to dispel the cold blackness that enveloped the world.
 
 ===Chinese===
-这时，那颗星已行到离隐没的地平线约三十度之内。论大小，它如今已可与满月的月亮相颉颃；虽然我仍辨不出它的圆盘。这事实使我不免想到：它离我们仍是异乎寻常地远；而既然如此，我便知道，它必定巨大无比，远非人类的悟性所能理解或想象。
+这时，那颗星已行到离隐没的地平线约三十度之内。论大小，它如今已可与满月相颉颃；虽然我仍辨不出它的圆盘。这事实使我不免想到：它离我们仍是异乎寻常地远；而既然如此，我便知道，它必定巨大无比，远非人类的悟性所能理解或想象。
 
 蓦地，就在我注视之下，那星的底缘消失了——被一条笔直的暗线切断。一分钟——或者一个世纪——过去了，它沉得更低，直到一半都已隐没。在茫茫大平原的远处，我看见一道庞大的暗影正遮没平原，疾速推进。此刻只剩三分之一颗星还看得见。接着，如电光一闪，这奇景的谜底向我显明。那颗星正沉落到死太阳那庞大的巨躯之后。或者说得更确切些，是太阳——驯服于它的引力——正朝它追升上去，12地球则曳随其后。当这些思绪在我脑中铺展开来，那颗星便隐没了；被太阳那庞大的巨躯完全遮住。大地上，再度落下了那冥然低覆的黑夜。
 

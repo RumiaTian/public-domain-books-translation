@@ -42,11 +42,11 @@ Said Bow-may: “It is well both with all those and with me; and my heart laughs
 But all men looked on the child in her arms and wondered what it was. But Bow-may took the babe, which was both fair and great, and set it on the knees of the Bride, and said:
 
 ===Chinese===
-于是民强起身说道："向我友善的朋友、我族之女，致以美好的问候与爱意！弓娥啊，所有友善女子之中最善者，你可安好？我的妹妹、面神我的兄弟可安好？我们在那佳美山谷中的朋友与帮手们又如何？"
+于是民强起身说道：「向我友善的朋友、我族之女，致以美好的问候与爱意！弓娥啊，所有友善女子之中最善者，你可安好？我的妹妹、面神我的兄弟可安好？我们在那佳美山谷中的朋友与帮手们又如何？」
 
-弓娥说："他们众人和我都好；我的心因见到你、民强，见到这些勇者的长老，以及我们可爱的妹妹新娘而欢笑。但我从面神那里带了一句话给你：你要不要我在此处传达？"
+弓娥说：「他们众人和我都好；我的心因见到你、民强，见到这些勇者的长老，以及我们可爱的妹妹新娘而欢笑。但我从面神那里带了一句话给你：你要不要我在此处传达？」
 
-"自然要的，"民强说着走上前来，握住她的手，吻了她的双颊和嘴唇。新娘也走上前来，张开双臂抱住她，吻了她；她二人在两旁引着她，走到高台上民强身旁的一个座位。
+「自然要的，」民强说着走上前来，握住她的手，吻了她的双颊和嘴唇。新娘也走上前来，张开双臂抱住她，吻了她；她二人在两旁引着她，走到高台上民强身旁的一个座位。
 
 众人都望着她怀中的孩子，不知是怎么回事。弓娥却抱起那婴孩——那孩子既俊美又壮健——将他放在新娘的膝上，说道：
 
@@ -58,11 +58,11 @@ Then the Bride kissed Bow-may again, and fell to fondling of the child, which wa
 But she spake again: “To thee also, Folk-might, I have a message from Face-of-god, who saith: ‘Mighty warrior, friend and fellow, all things thrive with us, and we are happy. Yet is there a hollow place in our hearts which grieveth us, and only thou and thine may amend it. Though whiles we hear tell of thee, yet we see thee not, and fain were we, might we see thee, and wot if the said tales be true. Wilt thou help us somewhat herein, or wilt thou leave us all the labour? For sure we be that thou wilt not say that thou rememberest us no more, and that thy love for us is departed.’ This is his message, Folk-might, and he would have an answer from thee.”
 
 ===Chinese===
-"面神这样说：『朋友兼亲人，深受爱重的玩伴，你从前在悲伤中所求于我的礼物，如今便在欢乐中收下吧；对你朋友之子，尽你所能施以一切美意。我从前在面神之宅的花园中给你的那枚戒指，请你交给我那忠实而深爱的弓娥，作为我履行所托的信物。』"
+「面神这样说：『朋友兼亲人，深受爱重的玩伴，你从前在悲伤中所求于我的礼物，如今便在欢乐中收下吧；对你朋友之子，尽你所能施以一切美意。我从前在面神之宅的花园中给你的那枚戒指，请你交给我那忠实而深爱的弓娥，作为我履行所托的信物。』」
 
 于是新娘又吻了弓娥，便开始抚弄那孩子——那孩子还舍不得离开弓娥。
 
-她又说道："民强，面神也有一句话给你，他说：『英勇的武士，朋友和同袍，我们这里百事兴旺，我们很快乐。然而我们心中有一处空缺令我们伤感，唯有你和你的族人才能弥补。虽然我们时或听人谈起你，却见不到你；我们多盼能见你一面，好知道那些传闻是否属实。你愿否在此事上略略助我们一臂之力，还是要把所有操劳都留给我们？因为我们确信，你绝不会说你已不再记挂我们，你对我们的情谊已经消逝。』民强，这就是他的话，他要你给一个答复。"
+她又说道：「民强，面神也有一句话给你，他说：『英勇的武士，朋友和同袍，我们这里百事兴旺，我们很快乐。然而我们心中有一处空缺令我们伤感，唯有你和你的族人才能弥补。虽然我们时或听人谈起你，却见不到你；我们多盼能见你一面，好知道那些传闻是否属实。你愿否在此事上略略助我们一臂之力，还是要把所有操劳都留给我们？因为我们确信，你绝不会说你已不再记挂我们，你对我们的情谊已经消逝。』民强，这就是他的话，他要你给一个答复。」
 
 ===Original===
 Then laughed Folk-might and said: “Sister Bow-may, seest thou these weaponed men hereby?”
@@ -76,15 +76,16 @@ Then Crow stood forth and greeted Bow-may friendly, and said: “Friend Bow-may,
 Then said Folk-might: “What say’st thou to the message, Bow-may?”
 
 ===Chinese===
-民强听了大笑，说道："弓娥妹妹，你可见到旁边这些执兵器的人？"
 
-"见到了，"她说。
+民强听了大笑，说道：「弓娥妹妹，你可见到旁边这些执兵器的人？」
 
-他说："这些人带给面神我兄弟一句话。疾箭者克劳（Crow the Shaft-speeder），站出来，把我教给你口传的话——一字不漏地——告诉你朋友弓娥。"
+「见到了，」她说。
 
-于是克劳站上前去，友善地向弓娥致意，说道："弓娥朋友，这是我们长老的话：『朋友和帮手啊，在你们赠予我们的这条山谷之中，百事兴旺；三年的光阴并未使我们衰老，我们的记忆也未尝减退。我们极其渴望见到你们，在银谷款待你们——这一日终将到来。与此同时，请知悉：我们狼族与林中之民，上念生养我等之土地、掘出我等之土坑，有意每过三年重返幽谷一行，在古老的狼族厅堂中举行盛会，坐进我们先祖的判决环之中。然而，既然你们在战场上与我们并肩，又无偿无酬地将这条山谷——我们的性命与财富——赐予我们，我们便视你们为真正的兄弟；你们若不与我们同坐其处，我们厅堂中的欢乐便微不足道，我们的判决环在我们看来也将空虚无趣。那么来吧，好让我们以睹面容、以闻声音而彼此欢悦；好让我们共议关乎福祉之事；使我们三族能合为一族。若此事在你们看来可行，须知我们将于半月之后身在幽谷。切勿令我们伤心而不来。』弓娥，这就是口信，我已背得烂熟，因为传这口信令我十分欢喜。"
+他说：「这些人带给面神我兄弟一句话。疾箭者克劳（Crow the Shaft-speeder），站出来，把我教给你口传的话——一字不漏地——告诉你朋友弓娥。」
 
-于是民强说："弓娥，你觉得这口信如何？"
+于是克劳站上前去，友善地向弓娥致意，说道：「弓娥朋友，这是我们长老的话：『朋友和帮手啊，在你们赠予我们的这条山谷之中，百事兴旺；三年的光阴并未使我们衰老，我们的记忆也未尝减退。我们极其渴望见到你们，在银谷款待你们——这一日终将到来。与此同时，请知悉：我们狼族与林中汉子，上念生养我等之土地、掘出我等之土坑，有意每过三年重返幽谷一行，在古老的狼族厅堂中举行盛会，坐进我们先祖的判决环之中。然而，既然你们在战场上与我们并肩，又无偿无酬地将这条山谷——我们的性命与财富——赐予我们，我们便视你们为真正的兄弟；你们若不与我们同坐其处，我们厅堂中的欢乐便微不足道，我们的判决环在我们看来也将空虚无趣。那么来吧，好让我们以睹面容、以闻声音而彼此欢悦；好让我们共议关乎福祉之事；使我们三族能合为一族。若此事在你们看来可行，须知我们将于半月之后身在幽谷。切勿令我们伤心而不来。』弓娥，这就是口信，我已背得烂熟，因为传这口信令我十分欢喜。」
+
+于是民强说：「弓娥，你觉得这口信如何？」
 
 ===Original===
 “It is good in all ways,” said she, “but is it timely? May our folk have the message and get to Shadowy Vale, so as to meet you there?”
@@ -96,13 +97,13 @@ Therewith he turned to those men again, and said: “Kinsman Crow, depart now, a
 So the messengers began to stir; but Bow-may cried out: “Ho! Folk-might, my friend, I perceive thou art little changed from the man I knew in Shadowy Vale, who would have his dinner before the fowl were plucked. For shall I not go back with these thy messengers, so that I also may get all ready to wend to the Mote-house of Shadowy Vale?”
 
 ===Chinese===
-"各方面都好，"她说，"但时间上来得及么？我们的人能否得到这口信、赶到幽谷，以便与你们在那里相会？"
+「各方面都好，」她说，「但时间上来得及么？我们的人能否得到这口信、赶到幽谷，以便与你们在那里相会？」
 
-"自然来得及，"民强说，"因为我们这些族人将取道幽谷而行，四日之后便可抵达堡谷，而你也知道，从堡谷到幽谷不过区区两日路程。"
+「自然来得及，」民强说，「因为我们这些族人将取道幽谷而行，四日之后便可抵达堡谷，而你也知道，从堡谷到幽谷不过区区两日路程。」
 
-说罢他又转向那些人，说道："族人克劳，现在出发吧，尽心尽力去传达你的口信。"
+说罢他又转向那些人，说道：「族人克劳，现在出发吧，尽心尽力去传达你的口信。」
 
-信使们便起身要行；弓娥却叫道："嘿！民强，我的朋友，我看你跟我在幽谷时所认识的那个人没什么两样——那时家禽还没拔毛，他便要吃晚饭了。因为我难道不该随你这些信使回去，好让我也把一切准备妥当、动身前往幽谷的议事堂么？"
+信使们便起身要行；弓娥却叫道：「嘿！民强，我的朋友，我看你跟我在幽谷时所认识的那个人没什么两样——那时家禽还没拔毛，他便要吃晚饭了。因为我难道不该随你这些信使回去，好让我也把一切准备妥当、动身前往幽谷的议事堂么？」
 
 ===Original===
 But the Bride looked kindly on her, and laughed and said: “Sister Bow-may, his meaning is that thou shouldest abide here in Silverdale till we depart for the Folk-thing, and then go thither with us; and this I also pray thee to do, that thou mayst rejoice the hearts of thine old friends; and also that thou mayst teach me all that I should know concerning this fair child of my brother and my sister.”
@@ -112,11 +113,11 @@ And she looked on her so kindly as she caressed the babe, that Bow-may’s heart
 “Would that I might never depart from the house wherein thou dwellest, O Bride of my Kinsman! And this that thou biddest me is easy and pleasant for me to do. But afterwards I must get me back to Burgdale; for I seem to have left much there that calleth for me.”
 
 ===Chinese===
-新娘却和善地望着她，笑道："弓娥妹妹，他的意思是：你应当在银谷住下，等到我们启程前往民众大会（the Folk-thing）之时再与我们同去；我也求你这样做，好让你旧日朋友的心欢喜；也让你可以教导我一切我应当知道的、关于我兄弟和我妹妹这可爱孩子的事。"
+新娘却和善地望着她，笑道：「弓娥妹妹，他的意思是：你应当在银谷住下，等到我们启程前往民众大会（the Folk-thing）之时再与我们同去；我也求你这样做，好让你旧日朋友的心欢喜；也让你可以教导我一切我应当知道的、关于我兄弟和我妹妹这可爱孩子的事。」
 
 她一边抚弄着婴孩，一边如此和善地望着她，弓娥的心都融化了，叫道：
 
-"但愿我永远不必离开你所居住的这所宅子，我族人的新娘啊！你所吩咐我的事，我做来既轻松又愉快。但之后我必须回到堡谷去；因为我似乎在那里留下了许多牵挂我的东西。"
+「但愿我永远不必离开你所居住的这所宅子，我族人的新娘啊！你所吩咐我的事，我做来既轻松又愉快。但之后我必须回到堡谷去；因为我似乎在那里留下了许多牵挂我的东西。」
 
 ===Original===
 “Yea,” said Folk-might, “and art thou wedded, Bow-may? Shalt thou never bend the yew in battle again?”
@@ -130,15 +131,16 @@ Said the Bride: “Thou sayest sooth, there is no better man in the Dale.”
 Said Bow-may: “Sun-beam bade me wed him when he pressed hard upon me.” She stayed awhile, and then said: “Face-of-god also deemed I should not naysay the man; and now my son by him is of like age to this little one.”
 
 ===Chinese===
-"哦，"民强说，"那么你可成了婚，弓娥？你难道再也不在战阵之上弯动紫杉之弓了么？"
 
-弓娥郑重地说："首领，谁能知道呢？是的，我成婚已两年了；当初我追随他二人穿过野林前往堡谷之时，对此也并不感到意外。"
+「哦，」民强说，「那么你可成了婚，弓娥？你难道再也不在战阵之上弯动紫杉之弓了么？」
 
-她说着叹了口气，说道："整条山谷之中，论手艺没有比我丈夫更好的男子，论相貌也没有比他更俊伟的；他便是那高崖之鹿（the Hart of Highcliff），新娘，你是熟知他的！"
+弓娥郑重地说：「首领，谁能知道呢？是的，我成婚已两年了；当初我追随他二人穿过野林前往堡谷之时，最不曾料到的便是此事。」
 
-新娘说："你说的是实情，这山谷中确实没有比他更好的男子了。"
+她说着叹了口气，说道：「整条山谷之中，论手艺没有比我丈夫更好的男子，论相貌也没有比他更俊伟的；他便是那高崖之鹿（the Hart of Highcliff），新娘，你是熟知他的！」
 
-弓娥说："他苦苦求我之时，是日光劝我嫁给他的。"她停了一阵，又说："面神也觉得我不该拒绝他；如今我跟他生的儿子，年纪与这小家伙相仿。"
+新娘说：「你说的是实情，这山谷中确实没有比他更好的男子了。」
+
+弓娥说：「他苦苦求我之时，是日光劝我嫁给他的。」她停了一阵，又说：「面神也觉得我不该拒绝他；如今我跟他生的儿子，年纪与这小儿相仿。」
 
 ===Original===
 “Good is thy story,” said Folk-might; “or deemest thou, Bow-may, that such strong and goodly women as thou, and women so kind and friendly, should forbear the wedding and the bringing forth of children? Yea, and we who may even yet have to gather to another field before we die, and fight for life and the goods of life.”
@@ -148,9 +150,9 @@ Said Bow-may: “Sun-beam bade me wed him when he pressed hard upon me.” She s
 Therewith she fell a-musing, and made as though she were hearkening to the soft voice of the Bride caressing the new-come baby; but in sooth neither heard nor saw what was going on about her, for her thoughts were in bygone days. Howbeit presently she came to herself again, and fell to asking many questions concerning Silverdale and the kindred, and those who had once been thralls of the Dusky Men; and they answered all duly, and told her the whole story of the Dale since the Day of the Victory.
 
 ===Chinese===
-"你的故事很好，"民强说，"——弓娥，难道你以为像你这般强壮美丽、这般和善亲切的女子，竟不该婚配、不该生儿育女么？况且我们这些人，到死之前或许还要在另一个战场上集结，为性命与性命所资而战呢。"
+「你的故事很好，」民强说，「——弓娥，难道你以为像你这般强壮美丽、这般和善亲切的女子，竟不该婚配、不该生儿育女么？况且我们这些人，到死之前或许还要在另一个战场上集结，为性命与性命所资而战呢。」
 
-"你说得对，"她说，"自从那日我在那边草坡之巅射出一箭以来，凡临到我身上的一切都是好的。"
+「你说得对，」她说，「自从那日我在那边草坡之巅射出一箭以来，凡临到我身上的一切都是好的。」
 
 说罢她便陷入沉思，装作在倾听新娘抚弄新来婴孩时的轻柔声音；实则周围发生的一切她既没听见也没看见，因为她的心思都飞到了往昔岁月之中。不过不久她又回过神来，开始询问许多关于银谷和族人、以及那些从前为黝暗人所奴之人的事；众人一一作答，把自胜利之日（the Day of the Victory）以来山谷中的全部故事都讲给她听。
 

@@ -19,9 +19,10 @@ There was no one in the room, and no light, when they entered. For a moment Gris
 “I just grubbed through a page or two; but most of my French was left at school. What I did do, though, was to show the book to an old friend of ours﻿—my wife’s and mine﻿—just to skim﻿—a Mr. Bethany. He’s an old clergyman﻿—our vicar, in fact.”
 
 ===Chinese===
+
 「是哪一句？」赫伯特带着毫不做作的好奇说。
-「喏，你说过，即便萨巴蒂埃失败了，即便我仍旧是我原先那个呆滞的自己，你以为那张脸——那张脸，你知道——也许会渐渐渗进来。不知怎么，有时我觉得它已经渗进来了。它实在相当纠缠着我。倘若那样——嗯，那便如何？」罗福德自己听这番缠夹不清的解释，就像看人完成一套困难的戏法：惊叹的与其说是做成它的难处，不如说是它居然做成了。
-「『渗进来』，」赫伯特重复道，像个面对新式机械玩具、多少有些腻味的孩子；「我真说过这话？呃，老实讲，不坏；照那个假说，正该料到这样的话。你要知道，我们之所以互不相同，可这么说，只在各自的差异上。脚一跨过门槛，便占了九分理！可我不记得说过这话。」他红着脸、天真地招认道：「我说的话实在太多了。我又总在改主意。这是我妹妹拿来编排我的老笑话。她说，记录天使在我的账上得写两面：星期一、三、五一面；星期二、四、六一面——信念截然相反，而且两边都错。到了星期日，我见了什么人便是什么人。至于萨巴蒂埃，顺便说一句，我实在特别想再把他推敲推敲。我把他细细想了一遍，恐怕在某些方面他不大经得起推敲。这倒提醒我——那可怜家伙的书，你读了么？」
+「喏，你说过，即便萨巴蒂耶失败了，即便我仍旧是我原先那个呆滞的自己，你以为那张脸——那张脸，你知道——也许会渐渐渗进来。不知怎么，有时我觉得它已经渗进来了。它实在相当纠缠着我。倘若那样——嗯，那便如何？」罗福德自己听这番缠夹不清的解释，就像看人完成一套困难的戏法：惊叹的与其说是做成它的难处，不如说是它居然做成了。
+「『渗进来』，」赫伯特重复道，像个面对新式机械玩具、多少有些腻味的孩子；「我真说过这话？呃，老实讲，不坏；照那个假说，正该料到这样的话。你要知道，我们之所以互不相同，可这么说，只在各自的差异上。脚一跨过门槛，便占了九分理！可我不记得说过这话。」他红着脸、天真地招认道：「我说的话实在太多了。我又总在改主意。这是我妹妹拿来编排我的老笑话。她说，记录天使在我的账上得写两面：星期一、三、五一面；星期二、四、六一面——信念截然相反，而且两边都错。到了星期日，我见了什么人便是什么人。至于萨巴蒂耶，顺便说一句，我实在特别想再把他推敲推敲。我把他细细想了一遍，恐怕在某些方面他不大经得起推敲。这倒提醒我——那可怜家伙的书，你读了么？」
 「我只囫囵啃过一两页；不过我的法语大半丢在学校里了。我倒是做了一件事：把那本书拿给我们的一位老朋友——我太太和我的老朋友——请他略翻一翻——一位贝塔尼先生。他是位老教士——其实就是我们的牧师。」
 
 ===Original===
@@ -31,8 +32,9 @@ Herbert had sat down, and with eyes slightly narrowed was listening with peculia
 Lawford nodded. “But then,” he added simply, “whenever he comes to see me now he leaves his spectacles at home.”
 
 ===Chinese===
+
 赫伯特已经坐下，微微眯起眼睛，怀着异样的专注听着。他略带雍容地一笑。「他的判词，想必是一桩十足的乐事。」
-「他说，」罗福德用他那低沉而单调的声音说，「他说那是蹩脚透顶的货色，说他让它想起了广藿香；还说萨巴蒂耶——我是说那幅版画——看起来像个狡狐似的老浪子。我想，这正是他的原话。昨夜就我们两个人在一起。」
+「他说，」罗福德用他那低沉而单调的声音说，「他说那是蹩脚透顶的货色，说它让他想起了广藿香；还说萨巴蒂耶——我是说那幅版画——看起来像个狡狐似的老浪子。我想，这正是他的原话。昨夜就我们两个人在一起。」
 「你不会是说，他竟连一丝一毫的相像都没有看出来吧？」
 罗福德点点头。「不过，」他坦然补了一句，「如今他每次来看我，总把眼镜落在家里。」
 
@@ -64,9 +66,10 @@ Although the remark carried nothing comparatively of a shock with it, yet it see
 “Whom﻿—you﻿—Sabathiered!” repeated Herbert carefully, with infinite relish, looking sidelong at his visitor. “And it is just precisely that.﻿ ﻿…”
 
 ===Chinese===
+
 「可事情是这样的，你知道，」赫伯特说着，激动地站起身，转念一想，下一刻又从容地坐回去。「你家里那些人，究竟有几个当真*看见*了它？有几个承认它像你说的那样糟、那样彻底？我一点也不想硬生生截断你昨夜说的话——我们那番谈话——可每个问题都有两百万个侧面，而不显眼的那些，往往倒有更健全的——嗯——根子。仅此而已。」
 「真的，你知道，我宁可不再把那桩可憎的事从头细数一遍。没有几个；不过有我太太，还有一个我认识的人，叫丹东的，他——他是有成见的。毕竟，我也得顾着自己。而自始至终，自始至终——这一点毫无疑问——他们心里全都知道那是我。他们知道我在底子里。这一点我随时随地都感觉得到；我们使唤的不光是眼睛耳朵，还得把我们自己算进去——虽说只有上帝知道这话究竟什么意思。可口令是在那儿的，不妨这么说；他们全都知道我知道口令，全都知道——除了——」他抬眼四顾，仿佛茫然不解——「除了恰恰一个人，一位可怜的老太太，我母亲的一位极老的朋友，被我——给萨巴蒂耶了一把！」
-「把人家——你——萨巴蒂耶了一把！」赫伯特一字一顿地复述道，带着无限的玩味，斜眼望着客人。「而妙处恰恰正在这里。……」
+「把人家——你——萨巴蒂耶了一把！」赫伯特一字一顿地复述道，带着无限的玩味，斜眼望着客人。「而妙处恰恰正在这里……」
 
 ===Original===
 But at that moment his sister appeared in the doorway to say that supper was ready. And it was not until Herbert was actually engaged in carving a cold chicken that he followed up his advantage. “Mr. Lawford, Grisel,” he said, “has just enriched our jaded language with a new verb﻿—to Sabathier. And if I may venture to define it in the presence of the distinguished neologist himself, it means, ‘To deal with histrionically’; or, rather, that’s what it will mean a couple of hundred years hence. For the moment it means, ‘To act under the influence of subliminalization’; ‘To perplex, or bemuse, or estrange with *otherness*.’ Do tell us, Lawford, more about the little old lady.” He passed with her plate a little meaningful glance at his sister, and repeated, “Do!”
@@ -75,8 +78,9 @@ But at that moment his sister appeared in the doorway to say that supper was rea
 He wheeled his black eyes as if for inspiration, and helped himself to salad. “It’s this,” he said. “Isn’t it possible, isn’t it even probable that being ill, and overstrung, moping a little over things more or less out of the common ruck, and sitting there in a kind of trance﻿—isn’t it possible that you may have very largely *imagined* the change? Hypnotised yourself into believing it much worse﻿—more profound, radical, acute﻿—and simply absolutely hypnotizing others into thinking so, too. Christendom is just beginning to rediscover that there is such a thing as faith, that it is just possible that, say, megrims or melancholia may be removed at least as easily as mountains. The converse, of course, is obvious on the face of it. A man fails because he thinks himself a failure. It’s the men that run away that lose the battle. Suppose then, Lawford”﻿—he leaned forward, keen and suave﻿—“suppose you have been and ‘Sabathiered’ yourself!”
 
 ===Chinese===
+
 可正在这时，他妹妹出现在门口，说晚饭已经备好。直到赫伯特当真动刀切起一只冷鸡来，他才乘胜追击。「罗福德先生，格里泽尔，」他说，「方才为我们这门用旧了的语言增添了一个新动词——『萨巴蒂耶』。倘若容我当着这位卓越的造词家本人，斗胆给它下一个定义，它的意思是：『以戏子腔调对付』；或者不如说，那是它二三百年以后才会有的意思。眼下它的意思是：『在潜意识化的影响之下行事』；『以*异己感*使人惶惑、迷乱或疏离』。快给我们讲讲吧，罗福德，多讲讲那位小个子老太太。」他一面把她那份盘子递过去，一面向妹妹递了个小小的、意味深长的眼色，又重复一遍：「快讲！」
-「可我已经烦扰你妹妹够多的了。你们要后悔……」罗福德刚起了个头，又把那双疲惫已极的眼睛，转向另外那两双正坦然候着它们的眼睛——那份完好的友善，竟像是他满腹烦忧的一场歇肩。「你要知道，」他接着说，「我一再思来想去的，就是要得一个全然不偏不倚、全无成见的看法。她认识我有好些年了，虽然自我母亲去世之后，我们实际上统共没见过一两面。她正好同我一起坐在那样一张小座椅的另一头，就像——」他转过身去——朝着赫伯特——「就像我们这张，在威德斯通的那张一样。那是在比尤利公地上：如今我还能看见那一切；正当日落。我就那么转过身去，用一种呜呜咽咽、拿腔拿调的样子问她可还记得我；等过了好半天，她终于承认，无论从哪一点看都不记得了——我便声言，认*她*是认错了人。」「我想，」他补充道，从他的两位古怪朋友的这一位望到那一位，「我想那是我记忆里最刻薄的一桩把戏。」
+「可我已经烦扰你妹妹够多的了。你们要后悔……」罗福德刚起了个头，又把那双疲惫已极的眼睛，转向另外那两双正坦然候着它们的眼睛——那份完好的友善，竟像是他满腹烦忧的一场歇肩。「你要知道，」他接着说，「我一再思来想去的，就是要得一个全然不偏不倚、全无成见的看法。她认识我有好些年了，虽然自我母亲去世之后，我们实际上统共没见过一两面。她正好同我一起坐在那样一张小座椅的另一头，就像——」他转过身去——朝着赫伯特——「就像我们这张，在威德斯通的那张一样。那是在比尤利公地上：如今我还能看见那一切；正当日落。我就那么转过身去，用一种呜呜咽咽、拿腔拿调的样子问她可还记得我；等过了好半天，她终于承认，无论从哪一点看都不记得了——我便声言，认*她*是认错了人。我想，」他补充道，从他的两位古怪朋友的这一位望到那一位，「我想那是我记忆里最刻薄的一桩把戏。」
 「哼，」赫伯特一本正经地说：「但愿我也有一副这么敏感的良心。可你的老朋友既没认出你来，又有谁吃了亏呢？至于她没认出来，只想想几年的光阴在一个男人身上造成的改变，再加上*随便哪*一场厉害的打击。人生这东西磨损得可怕极了。话说回来，谁不变化呢，连品性都变——可又有谁自称看得见这变化？注意，我说的不是本质！可是我们遇见的那些人间幽魂，又有几个是照着本质认识的？谁也不想那样。那简直会是一场灭顶的灾变。正是这一点使我回过头来觉得，罗福德——恕我斗胆进言——你对自己这桩案子，也许郁结得太深、思虑得太切了。告诉谁你身上不爽快，他会同情你，同情得叫你当真作呕。告诉随便哪个教士说你的灵魂处在危险里；他会等证据么？只剩下没完没了的垂怜经与补赎。告诉随便哪个女人你爱她；她会否认么、能否认么、该否认么？如此而已。你瞧，天机已经漏出去了。我妹妹和我谈这桩事，一直谈到后半夜。我说我要孤注一掷。我说我甘冒风险，落一个开天辟地以来最愚顽、最自相矛盾的恶徒的名声。我不否认，前儿夜里我话里暗示的意思，此刻听来必定有一部分，正和我现在要说的话相反。」
 他骨碌碌转起那双黑眼睛，仿佛在讨一口灵感，一边给自己添了些色拉。「是这样，」他说。「岂止可能，岂不是简直近于必然：你正病着，神经过度紧绷，为些多多少少超出寻常俗流的事闷闷不乐，又坐在那儿半入迷离——你岂不是很可能把这变故大大地*想象*过了头？把自己催眠得信它坏得多——更深、更绝、更烈——又干脆把旁人也彻头彻尾催眠得这么想。基督世界才刚刚重新发现，世上原来有信仰这样东西，才刚刚想到：譬如说，愁郁啦、郁症啦，没准儿至少同大山一样容易挪去。反过来，道理自然明摆着。人失败，是因为他自认是个失败者。打败仗的，正是那些逃跑的人。那么姑且设想，罗福德」——他俯身向前，又锐利、又温文——「姑且设想，你早就把自己给『萨巴蒂耶』了一把！」
 
@@ -86,8 +90,9 @@ Herbert lifted his glass as if to his visitor’s acumen and set it down again w
 “I think, dear, you are talking absolute nonsense; what do they call it﻿—‘darkening counsel’? It’s ‘the hair of the dog,’ Mr. Lawford.”
 
 ===Chinese===
+
 这些天来，罗福德已经惯于发觉自己像个孩子似的向外凝望着现实，仿佛隔着梦的窗户。这番冗长、针脚稀疏的铺垫论证，从某种意义上说，他是跟了下来；他至少部分地意识到，自己坐在两副清明而友善的头脑中间，而这两副头脑正以最友善、最不加掩饰的默契串通一气。可他已无力把注意力紧紧钉在赫伯特这篇辩词的任何一个碎片上，也振作不起精神，去做一个比无动于衷、兴致寥寥的看客更多的什么——在那出小情节剧里，而命运显然在最后一刻起意任性，把它拧成了一出闹剧。他含笑转向那张紧盯着他、正为那个辛辛苦苦兜了半天才兜出来的问题而亢奋的脸：「可是说真的，我不大明白……」
-赫伯特举起酒杯，仿佛是敬客人的敏锐，随即一口未沾又放下了。「呃，亲爱的伙计，」他得意洋洋地说，「梦也得有个挂钉。你这场梦挂的，便是那位忘不掉的老自尽者。老实说吧，萨巴蒂埃身上究竟有多少是你自己的？尽管昨夜里那个异想天开的家伙——赫伯特——说了那一大堆话，死人可是*不*讲故事的。天下找幽灵最找不着的地方，恰恰是他那副负心的骨头正在酥朽着的所在。天哪，想想看，倘若每一块墓碑底下都藏着它的幽灵，我们手边将会有多少铁证如山的材料！不；那家伙不过是用他那篇阴森森的墓志铭把你截住了：那篇墓志铭，请你注意，从文学的眼光看是分明有肥力的。它以它自己那副粗粝的样子攫住人的兴致，正如一页又一页远为繁复的东西，以另一种方式占领人的想象，在里面发芽、抽条。我们个个都是心灵上的寄生物。哎呀，有了那篇墓志铭，有了那样的周遭，我敢打赌，随便哪一颗敏感的意识都能把他的相貌猜出来；而猜着猜着，不妨这么说，便把它虚构出来了。你觉得呢，格里泽尔？」
+赫伯特举起酒杯，仿佛是敬客人的敏锐，随即一口未沾又放下了。「呃，亲爱的伙计，」他得意洋洋地说，「梦也得有个挂钉。你这场梦挂的，便是那位忘不掉的老自尽者。老实说吧，萨巴蒂耶身上究竟有多少是你自己的？尽管昨夜里那个异想天开的家伙——赫伯特——说了那一大堆话，死人可是*不*讲故事的。天下找幽灵最找不着的地方，恰恰是他那副负心的骨头正在酥朽着的所在。天哪，想想看，倘若每一块墓碑底下都藏着它的幽灵，我们手边将会有多少铁证如山的材料！不；那家伙不过是用他那篇阴森森的墓志铭把你截住了：那篇墓志铭，请你注意，从文学的眼光看是分明有肥力的。它以它自己那副粗粝的样子攫住人的兴致，正如一页又一页远为繁复的东西，以另一种方式占领人的想象，在里面发芽、抽条。我们个个都是心灵上的寄生物。哎呀，有了那篇墓志铭，有了那样的周遭，我敢打赌，随便哪一颗敏感的意识都能把他的相貌猜出来；而猜着猜着，不妨这么说，便把它虚构出来了。你觉得呢，格里泽尔？」
 「我觉得，亲爱的，你说的完全是十足的胡话；这叫什么来着——『蒙昧了谋略』？这叫『狗毛治狗咬』，罗福德先生。」
 
 ===Original===
@@ -143,7 +148,8 @@ He hardly knew how long he stood there, leaning on his hands, surveying almost l
 He knelt down by force of habit to say his prayers; but no words came. Well, between earthly friends a betrayal such as this would have caused a livelong estrangement and hostility. The God the old Lawford used to pray to would forgive him, he thought wearily, if just for the present he was a little too sore at heart to play the hypocrite. But if, while kneeling, he said nothing, he saw a good many things in such tranquillity and clearness as the mere eyes of the body can share but rarely with their sisters of the imagination. And now it was Alice who looked mournfully out of the dark at him; and now the little old charwoman, Mrs. Gull, with her bag hooked over her arm, climbed painfully up the area steps; and now it was the lean vexed face of a friend, nursing some restless and anxious grievance against him﻿—Mr. Bethany; and then and ever again it was the face of one who seemed pure dream and fantasy and yet﻿ ﻿… He listened intently and fancied even now he could hear the voices of brother and sister talking quietly and circumspectly together in the room beneath.
 
 ===Chinese===
+
 他道了晚安；闩上他那间狭长低矮的屋子的门。屋子的顶棚椽木密排，紧贴着陡峭的屋坡；褐色的墙上挂着一幅幅沉静、幽暗、凝思而美丽的面容，庄重地隔着屋子望他。他手擎蜡烛，在床沿坐了下来。一切玄思都散尽了。他脑子里那座喧闹的钟，又走完了发条。他朝梳妆台上那面老式椭圆镜转过身去，没有一丝兴趣、悬念或焦灼的悸动。一个人长成什么模样，又有什么要紧？——一个如今已熟悉、却衰弱而带歉意似的声音仿佛在说。他知道一场变故已然降临。连希拉都觉察到了。自那以后，还有什么他没有经受过的？如今在这里的这个，似乎无足轻重——至少就这个世界而论。
-终于，他费了一把劲站起身，走过高低不平的地板，无动于衷地照见了自己那张可怜的脸回到他身上的模样：比起近几年来那个光鲜、自得、和气而倦怠的亚瑟·罗福德，它确实变得几乎令人难以置信；却仍旧萦绕着那位黑暗冒险家那种板定的、冰冷的锋芒，那挑衅与冒犯的淡淡残迹——只是这一切，已被磨得何其无可计量地黯淡、钝损、褪色了。它还会——（这念头掠过他的心头，随即消逝）——它还会那样确凿无疑地在那里么，倘若他是飞奔而来、心怀着恐惧、一心指望着要看见那另一个？可是——他又何尝不失望！
+终于，他费了一把劲站起身，走过高低不平的地板，无动于衷地照见了自己那张可怜的脸回到他身上的模样：比起近几年来那个光鲜、自得、和气而倦怠的亚瑟·罗福德，它确实变得几乎令人难以置信；却仍旧萦绕着那位黑暗冒险家那种板定的、冰冷的锋芒，那挑衅与冒犯的淡淡残迹——只是这一切，已被磨得何其无可计量地黯淡、钝损、褪色了。他早就料到会如此。它还会——（这念头掠过他的心头，随即消逝）——它还会那样确凿无疑地在那里么，倘若他是飞奔而来、心怀着恐惧、一心指望着要看见那另一个？可是——他又何尝不失望！
 他几乎不知道自己在那里站了多久，双手拄着，在烛光里近乎恹恹地端详那张起了皱纹、蓬乱灰败、绝望的脸，端详那双眼窝深陷、闷燃的眼睛——它们的瞳仁即便此刻也张得那样大，随意一瞥，绝寻不出一丝虹膜的痕迹。「你从前想必是个相当坏的东西，你知道，要么就是干过相当坏的事，」它们仿佛竭力想对他说，「才把我们拖累到了这步田地。」
 他出于习惯跪下做祷告；可是没有言语出来。唉，在人世的朋友之间，这样的一场背弃，足以酿成终生的疏远与敌意。老罗福德素来祈祷的那位上帝，他想得倦倦的，想必会宽恕他——倘若他眼下心里创痛太深，一时扮不来伪善的人。可他跪着虽然一言不发，却看见了许多事情，那份宁静与澄明，是肉身的眼睛难得与它们想象的姊妹们共享的。这一刻，是爱丽丝哀哀地从黑暗里望着他；这一刻，是那个打杂的小个子老妇人古尔太太，胳膊上挎着提包，正吃力地爬上地下室的台阶；这一刻，是一位朋友那张清瘦烦恼的脸，怀里还抱着一桩对他不安而焦灼的怨怼——贝塔尼先生；而随后，且一次又一次地，是那一张仿佛纯属梦与幻想、然而又……的脸。他凝神听着，恍惚觉得此刻仍能听见楼下房间里，兄妹俩安静而审慎地交谈的声音。

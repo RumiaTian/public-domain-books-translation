@@ -32,7 +32,7 @@ There was then a young tattooer of talent, called Seikichi. He was reputed to be
 
 刺青会常在两国（Ryogoku）举行。与会的人拍着自己遍体的好刺青，夸耀自己夺目的图样，或是品评别人的作品。
 
-当时有位年轻而有才气的刺青师，名叫清吉（Seikichi）。世人都说，浅草的ちゃり文（Charimon）、松岛町的奴平（Yakkohei）、こんこん次郎（Konkon Jiro）这些名刺青师，也不见得能胜过他。早已有几十个人在他笔下定过躯体，宛如一块块画布。刺青会上有口皆碑的作品，多半出自他的笔下。据说达磨金（Daruma Kin）精于晕染刺，唐草权太（Karakusa Gonta）号称朱刺的奇才，而清吉则以图案醒目、设色浓艳著称。
+当时有位年轻而有才气的刺青师，名叫清吉（Seikichi）。世人都说，浅草的ちゃり文（Charimon）、松岛町的奴平（Yakkohei）、こんこん次郎（Konkon Jiro）这些名刺青师，也不见得能胜过他。早已有几十个人在他笔下袒露过躯体，宛如一块块画布。刺青会上有口皆碑的作品，多半出自他的笔下。据说达磨金（Daruma Kin）精于晕染刺，唐草权太（Karakusa Gonta）号称朱刺的奇才，而清吉则以图案醒目、设色浓艳著称。
 
 ===Original===
 Seikichi, who had once earned his living by the profession of an ukiyo-e painter following the style of Toyokuni and Kunisada, retained something of the conscience and sentiment of an artist even after he had degenerated into being a tattooer. Persons who did not possess such skin and constitution as appealed to his artistic sense could not obtain the favour of his tattooing. Even when one obtained the favour, it was always understood that one must be prepared to accept the patterns and fee exactly as he desired, to say nothing of the pain of his needle which lasted for one month or two.
@@ -142,7 +142,7 @@ The girl gazed for a moment at the picture; but gradually her eyes began to twin
 “Your mind is reflected in the picture,” said Seikichi, and laughed in a satisfied manner, looking into the face of the astonished girl.
 
 ===Chinese===
-画上画的是中国暴君纣王（King Chou）的宠妃妲己（Mohsi）。王妃凭栏支着纤弱的身子，头上那顶镶满翡翠珍珠的金冠，重量似乎已非她所能承受；绫罗长衣的裙裾，从楼梯上半幅拖曳而下。她右手擎着大杯饮酒，眼睛望着园中即将受刑的囚徒；那囚徒四肢被铁链锁在铜柱上，垂着头阖着眼，只等最后的一刻——这些细节，无一不画得精妙绝伦，逼人毛发倒竖，又绝无此类画惯有的俗艳之气。
+画上画的是中国暴君纣王（King Chou）的宠妃末喜（Mohsi）。王妃凭栏支着纤弱的身子，头上那顶镶满翡翠珍珠的金冠，重量似乎已非她所能承受；绫罗长衣的裙裾，从楼梯上半幅拖曳而下。她右手擎着大杯饮酒，眼睛望着园中即将受刑的囚徒；那囚徒四肢被铁链锁在铜柱上，垂着头阖着眼，只等最后的一刻——这些细节，无一不画得精妙绝伦，逼人毛发倒竖，又绝无此类画惯有的俗艳之气。
 
 姑娘对着画望了半晌；渐渐地，眼睛发起光来，嘴唇也不由自主地颤抖。说来奇怪，她的脸，渐渐同画中王妃的脸一模一样了。她在画里看见了自己从未显露过的本相。
 
@@ -210,7 +210,7 @@ So saying, Seikichi went up to the girl in a nonchalant manner. In his pocket wa
 
 “再等等。我要把你变成一个真正的美人。”
 
-说着，清吉漫不经心地走到姑娘身旁。他怀里藏着一小瓶氯仿（chloroform），是从一个荷兰医生那里弄来的。
+说着，清吉漫不经心地走到姑娘身旁。他怀里藏着一小瓶氯仿，是从一个荷兰医生那里弄来的。
 
 ===Original===
 ---
@@ -818,7 +818,7 @@ Then, Santa’s prediction began to prove true. The sky had been completely over
 On this line of parting words, he took his leave.
 
 ===Chinese===
-“怕是快敲四时了，”清次不耐烦起来，“我还有一桩事，得赶到小梅（Koume）去。这鬼天气，可怎么走？”他由着心头的烦躁发作出来，拍手唤侍女，那手势里竟带着几分狠劲。
+“怕是快敲四时了，”11清次不耐烦起来，“我还有一桩事，得赶到小梅（Koume）去。这鬼天气，可怎么走？”他由着心头的烦躁发作出来，拍手唤侍女，那手势里竟带着几分狠劲。
 
 “新殿，你担待，我再不走就来不及了，只好坐驾笼。你倒不用忙——多喝几杯，陪着三太，爱待多久待多久。”
 
@@ -1018,7 +1018,7 @@ Once the deed completed, he suddenly felt himself fagged out, exhaustion no doub
 
 他的念头霎时间转得更加决绝、更加凶狠。他仍旧一声不吭，从脚边拾起一截麻绳，飞快地套上那女人的脖颈。方才在心里过的一遍，他原样做了一遍。
 
-事毕，他忽觉浑身脱力，想来是一夜的惊心动魄过后，疲惫一齐涌了上来。“我是个罪重的人了”——这念头钉进他心里，他忽然觉得自己手脚的皮肤上，蒙了一层阴惨惨的颜色。若要立刻逃走，这一身血衣断然使不得。他走进厨房，脱光衣裳，把身上的血迹洗了个干净。恰好壁橱架上有清次的一套衣裳，他扯下来穿在自己身上。那是一套厚绸絮棉的袄裤，外配一条深棕底、正中压条纹的硬衬腰带；恰恰是把他装扮成安分斯文人的行头。接着他注意到衣柜，从里面取了金银若干，约莫凑成三两（*ryo*）之数。一来应急，二来好把这桩案子做成一桩入户行窃。换下的衣裳卷作一包，坠上一块腌菜压缸用的重石，沉进了宅后水渠深处。这些都料理停当，防备也算周全，这屋子里已寻不出一点能把他同三太或这女人的命案牵在一起的证据。——或者说，他强逼着自己这样想。
+事毕，他忽觉浑身脱力，想来是一夜的惊心动魄过后，疲惫一齐涌了上来。“我是个罪重的人了”——这念头钉进他心里，他忽然觉得自己手脚的皮肤上，蒙了一层阴惨惨的颜色。若要立刻逃走，这一身血衣断然使不得。他走进厨房，脱光衣裳，把身上的血迹洗了个干净。恰好壁橱架上有清次的一套衣裳，他扯下来穿在自己身上。那是一套厚绸絮棉的袄裤，外配一条深棕底、正中压条纹的硬衬腰带；恰恰是把他装扮成安分斯文人的行头。接着他注意到衣柜，从里面取了金银若干，约莫凑成三两（ryo）之数。一来应急，二来好把这桩案子做成一桩入户行窃。换下的衣裳卷作一包，坠上一块腌菜压缸用的重石，沉进了宅后水渠深处。这些都料理停当，防备也算周全，这屋子里已寻不出一点能把他同三太或这女人的命案牵在一起的证据。——或者说，他强逼着自己这样想。
 
 ===Original===
 Without, the rain had ceased. In the sky clear and open, the midnight moon shone frosty and serene. He covered his head in a deep cap that he had not forgotten to bring. And, at the first corner of the wider thoroughfare, he passed before the patrol box, unchallenged.
@@ -1078,7 +1078,7 @@ The neighbourhood of the canal road was given up for the present. Each of those 
 Such was the glad tidings Kinzo brought home one evening in late April. Kinzo had treated, he explained, himself and a couple or so of his men at the tea house Obana-ya, in Fukagawa, the same evening. One of the geisha called into the party happened to fit closely the description that had been given him by the young man. To begin with, she had eyelids of rather heavy appearance, though a girl of rare prettiness, and her eyebrows full even to the point of masculine sternness, more or less. When she smiled, her eye tooth on the right side was slightly disclosed under the upper lip and, because of its appearance out of line with the other teeth, made her smiling face all the more attractive. Her habit of giving a slight twist to her lips and pressing her teeth on the lower lip when engaged in conversation. Her voice with a ring of exquisite richness that seemed to make a straight appeal to a man’s heart. These characteristics so coincided with what Kinzo had been told about Tsuya that he went so far as to make a sly inquiry into her case. It was learnt that a gambler named Tokubey, living at Sunamura, stood as her guarantor. He was also able to ferret out the information that this man Tokubey was a thimble-rigger, a mean character disliked even amongst his own professional people, and that there was most likely a friendship between this man and the boatman Seiji, though not in any open way. With so much raked in, there was scarce room for doubt. Shinsuké was also ready to concur in the same opinion.
 
 ===Chinese===
-水渠沿街那一带，暂时撇开了。城里凡有官准妓楼、艺伎屋的场份，他一处一处挨着查访。寻访的范围直推到城圈外沿的小梅、桥场（Hashiba）、入谷（Iriya），连城中富豪显贵养别墅、蓄外室的那几处有名去处，也搜了个遍。到二月过完，他仍在原处打转。又挨了些时日，向岛沿堤的樱树开花了。春天太平年月的天空里，挂起一层薄纱似的雾。暖洋洋的日子来了，连沿街叫卖的他，也像被施了瞌睡的魔咒。时间的钟摆荡到了春潮，给他的心带来爱恋与哀愁的阵阵锐痛。他是这样想见阿艳，哪怕在转瞬即逝的梦里见一见也好。
+水渠沿街那一带，暂时撇开了。城里凡有官准妓楼、艺伎屋的场份，他一处一处挨着查访。寻访的范围直推到城圈外沿的小梅、桥场（Hashiba）、入谷（Iriya），连城中富豪显贵养别墅、蓄外室的那几处有名去处，也搜了个遍。到二月过完，他仍在原处打转。又挨了些时日，向岛（Mukojima）沿堤的樱树开花了。春天太平年月的天空里，挂起一层薄纱似的雾。暖洋洋的日子来了，连沿街叫卖的他，也像被施了瞌睡的魔咒。时间的钟摆荡到了春潮，给他的心带来爱恋与哀愁的阵阵锐痛。他是这样想见阿艳，哪怕在转瞬即逝的梦里见一见也好。
 
 “新助，我在想，你找的那位姑娘，会不会就是那个自称染吉（Somékichi）的，仲町（Naka-cho）游里的艺伎。”
 
@@ -1094,7 +1094,7 @@ However, it was quite open to question whether she had surrendered herself to To
 ===Chinese===
 “这么说，十有八九错不了。只是有一层我不大明白。这话讲出来怕你不痛快，万一这姑娘真是那位；不过——”
 
-金藏这么起头，接着把从花柳界风闻来的、关于这姑娘的话，一五一十讲给他听。这染吉来仲町登台，前后不过一个半月；可这姑娘的名声——凭她的弹唱、讨喜的性子、爽利的做派，还有赛过那半城花柳的姿色——转眼便挂在众人嘴上，成了那一带的红人。下町一家大绸缎庄的少爷、一位*Hatamoto*13身份的军官，还有五六个闲汉浪荡子，都为她神魂颠倒，火辣辣地一路狂掷，掷进去的银子多得叫人难以置信，到头来扑了个空。那一带的人多半这样揣度：这德兵卫自己迷她入骨，凡惹他吃醋的，他都要横插一杠。她挂名的艺伎屋主人，正是德兵卫的外室，拿他的本钱撑着场面。这一三角鼎立的几方，没有一天不吵不打。事情闹到后来，那外室十天前被打发走了，染吉如今成了屋里头一号要紧人，就此在头等红艺伎里占得一席。于是风言风语都说：德兵卫固然是个狠心人，可染吉这样年纪轻轻，那份胆气，同她那张脸一样，出奇地硬扎。
+金藏这么起头，接着把从花柳界风闻来的、关于这姑娘的话，一五一十讲给他听。这染吉来仲町登台，前后不过一个半月；可这姑娘的名声——凭她的弹唱、讨喜的性子、爽利的做派，还有赛过那半城花柳的姿色——转眼便挂在众人嘴上，成了那一带的红人。下町一家大绸缎庄的少爷、一位旗本13身份的军官，还有五六个闲汉浪荡子，都为她神魂颠倒，火辣辣地一路狂掷，掷进去的银子多得叫人难以置信，到头来扑了个空。那一带的人多半这样揣度：这德兵卫自己迷她入骨，凡惹他吃醋的，他都要横插一杠。她挂名的艺伎屋主人，正是德兵卫的外室，拿他的本钱撑着场面。这一三角鼎立的几方，没有一天不吵不打。事情闹到后来，那外室十天前被打发走了，染吉如今成了屋里头一号要紧人，就此在头等红艺伎里占得一席。于是风言风语都说：德兵卫固然是个狠心人，可染吉这样年纪轻轻，那份胆气，同她那张脸一样，出奇地硬扎。
 
 不过，她是不是真已委身德兵卫，倒也大可存疑——风言风语素来如此；金藏添上自己的见解，像是存心叫年轻人多存几分指望。依他看，多半德兵卫也同旁的男人一样不济事，空自追得心痒，到头来一无所获。一个众目所妒的女人，天然要招谤箭，那些谤语一多半只当小说看罢。只是金藏在席上亲眼看来，有一桩叫他暗暗称奇：这姑娘的一身做派老练得可以，叫人难以相信，几个月前她还是当铺大户人家的闺秀。从她那份从容自若里，看不出半点哀愁——照理，一个痛失以身相许之人的女子，总该有几分。她从头到尾又说又笑，喝酒的豪爽，女子里少有。她若真是借酒浇愁——多半也是实情——那倒不难理解。
 
@@ -1470,7 +1470,7 @@ The parley downstairs seemed to drag rather long. Save for occasional tappings o
 “Shin-san, I suppose you wouldn’t﻿—.” She suddenly checked herself, seemingly on some sudden thought. She rose again and went to survey outside the door, down the stairway to its foot, assuring herself there was no eavesdropping. She returned to her previous posture to resume in a voice subdued into a faint huskiness. “I suppose you wouldn’t care so much﻿—would you?﻿—if I tipped it off to that man Tokubey about you and what you intend to do about yourself﻿—even tomorrow, for that matter﻿—to take punishment for what you’ve done﻿—. Really, it’s too late if you did, anyhow. I’ve just done it on my own initiative﻿—”
 
 ===Chinese===
-楼下的交涉似乎拖得颇久。除了烟袋锅偶尔磕一磕、通一通火，听不见半点动静；奇怪的是，连阿艳那副高嗓门也没有。约莫过了一个时辰，才头一回听见她打破沉寂：“那么，您且等等。我去问问我们家那口子怎么说。”说着，她匆匆上了楼。她在他跟前蹲下，把脸凑近他，像要密告一件天大的事，眉眼间果然带着一层心事。
+楼下的交涉似乎拖得颇久。除了烟袋锅偶尔磕一磕、通一通火，听不见半点动静；奇怪的是，连阿艳那副高嗓门也没有。约莫过了一个钟头，才头一回听见她打破沉寂：“那么，您且等等。我去问问我们家那口子怎么说。”说着，她匆匆上了楼。她在他跟前蹲下，把脸凑近他，像要密告一件天大的事，眉眼间果然带着一层心事。
 
 “到底出了什么事？”她那副神色不像有好事，他到底憋不住，先开了口。
 
@@ -1498,7 +1498,7 @@ Shinsuké’s face blenched. And, for good reason; because, notwithstanding his 
 “ ‘That lamb of a boy to do that?’ he said in surprise﻿—and surprised he was, let me tell you!﻿—But, anyway, he seemed satisfied with what I had told him; there’s little danger that he should get any foolish idea into his head.﻿—So much for that, and now, listen, Shin-san, from what I’ve been told﻿—the way things stand﻿—I don’t see how I could possibly help myself about this thing tonight. That is, after all, I should have to go over to Mukojima from now﻿—”
 
 ===Chinese===
-“这就说到德兵卫找我什么事了。‘阿新是你的心上人，’他对我说，‘那他随你怎样，我不来多嘴。你要留他在楼上住多久住多久，我没二话。只是，’他接着说，‘今夜这一晚，我要你替我出一把力。’看他那意思，袖子里笼着一桩来快钱的把戏——要我在那一头搭桥牵线的什么局。他要我这会儿就随他去向岛（Mukojima），到一位叫芹泽（Ashizawa）的旗本老爷的别墅去。只是我不肯把你一个人撂在家里，同他好一番争讲——没肯轻易答应。自然，向岛那边我是要去的，这瞒不了人——可不能撂下你去；况且我总觉着这桩事里有些不干净。他面上待人接物，倒一向规规矩矩；可骨子里，他是要一步步把我欠他的情分做足，做到我再也脱不了身，好最后把我挣到手。这一层我看得明白，就怕我一不在家，他把你去出来害了。再不然，兴许是这样：清次不知从哪儿撞见了你，托他做个了断。可他们若知道你是个自己就要寻死的人，我想他们犯不着再脏自己的手。前前后后一想，我就索性把底细全告诉了他。就是这么回事。你说，我不这样，还有什么路？”
+“这就说到德兵卫找我什么事了。‘阿新是你的心上人，’他对我说，‘那他随你怎样，我不来多嘴。你要留他在楼上住多久住多久，我没二话。只是，’他接着说，‘今夜这一晚，我要你替我出一把力。’看他那意思，袖子里笼着一桩来快钱的把戏——要我在那一头搭桥牵线的什么局。他要我这会儿就随他去向岛，到一位叫芹泽（Ashizawa）的旗本老爷的别墅去。只是我不肯把你一个人撂在家里，同他好一番争讲——没肯轻易答应。自然，向岛那边我是要去的，这瞒不了人——可不能撂下你去；况且我总觉着这桩事里有些不干净。他面上待人接物，倒一向规规矩矩；可骨子里，他是要一步步把我欠他的情分做足，做到我再也脱不了身，好最后把我挣到手。这一层我看得明白，就怕我一不在家，他把你骗出去害了。再不然，兴许是这样：清次不知从哪儿撞见了你，托他做个了断。可他们若知道你是个自己就要寻死的人，我想他们犯不着再脏自己的手。前前后后一想，我就索性把底细全告诉了他。就是这么回事。你说，我不这样，还有什么路？”
 
 “他怎么说？”
 
@@ -1512,7 +1512,7 @@ The more he heard from her, the more depressed was he by his own helpless rage a
 “Why shouldn’t you accept the call, if it is such an important occasion as you say? Whatever we had to talk about we have done. It would be just having the same thing over again, if I stayed here a little longer. Perhaps, this business of yours is not an ill wind that blows us no good, if it can bring both of us to it now and say a goodbye to each other. For a man stepping into a noose round his neck, it wouldn’t make much difference if he were to do so a little sooner or later.”
 
 ===Chinese===
-她跟着又死缠着求他再留一夜，说她天亮前赶不回来。别处的局她一概推得，独独今夜向岛芹泽别墅这一局推不得——误了它，麻烦可就大了；拿钱说，出入足有一百两（*ryo*）。还不止此：这桩把戏——她同德兵卫合谋设的局，用的法子同明火执仗的诈骗只差一层——处处有铺垫、有讹诈，一招一式、一分一秒都有定规，错一着，满盘皆塌。——她把真的、掺假的种种缘由，一条条码得有声有色；多半是她的算计：既要多留他一日，总得给他一个结结实实、好抓得住的说辞。
+她跟着又死缠着求他再留一夜，说她天亮前赶不回来。别处的局她一概推得，独独今夜向岛芹泽别墅这一局推不得——误了它，麻烦可就大了；拿钱说，出入足有一百两。还不止此：这桩把戏——她同德兵卫合谋设的局，用的法子同明火执仗的诈骗只差一层——处处有铺垫、有讹诈，一招一式、一分一秒都有定规，错一着，满盘皆塌。——她把真的、掺假的种种缘由，一条条码得有声有色；多半是她的算计：既要多留他一日，总得给他一个结结实实、好抓得住的说辞。
 
 她说得越多，他越是无处发泄地愤懑、灰心——这年轻女人竟沉沦到了这一步。从骏河屋那样清白体面人家的闺秀，堕落到替人设局诈骗一位官绅——这一变，变得叫人晕眩。他连唤她回头的那点热心也提不起来了，只觉得心口烧着一股急火：赶紧走，越快越好，离开这个是非之地——这地方对他身子的凶险、对他心魂的凶险，一般大。
 
@@ -1616,7 +1616,7 @@ Without a word or a cry, Shinsuké sprang upon the floor from his place on the k
 
 “您动怒理所应当；可她没有罪！饶她一命，求您！”
 
-“你是什么人？”军官回头看着，放低了刀。眼前是个轮廓清秀俊美的男人，脸刮得干干净净，约莫三十四五岁年纪，穿一身深黄褐色的纺绸衣，束黑丝绒腰带，通身一副齐整体面的气派。
+“你是什么人？”军官回头看着，放低了刀。新助眼前出现的，是个轮廓清秀俊美的男人，脸刮得干干净净，约莫三十四五岁年纪，穿一身深黄褐色的纺绸衣，束黑丝绒腰带，通身一副齐整体面的气派。
 
 ===Original===
 “I am a page sent out from the Naka-cho to fetch back Somékichi-san. Be what it will, that has brought things to this pass, you are a man of too honoured a name and position. Please be lenient and save her﻿—and your good self from unnecessary scandal! I pray you to put that sword back in its sheath!”
@@ -1756,7 +1756,7 @@ Shinsuké who had gathered himself into a stony lump, like a dead body, in an at
 
 “这么说，你肯为我这样做？啊，多好！”阿艳欢叫起来，欢喜得手舞足蹈；末了扑进他怀里，贴着那溅满血块的胸膛。
 
-新助缩成一尊石块，像具死尸，深深想着心事；阿艳不再理会他，自行动手收拾尸首。头一件，她把手伸进死人怀里，掏出一只装着一百两（*ryo*）的钱袋——用她的话说，死人下黄泉，用不着盘缠。衣裳一件件细细剥下，卷成紧实一卷，拿绳子捆牢。她打的算盘是：凡可能成为罪证的东西，一样也不留。末一件，她拿起剃刀，把死人的脸横七竖八割了个遍，才把他埋进水田的烂泥里。纵然日后被人翻出来，这具尸首也没人认得出是谁了。
+新助缩成一尊石块，像具死尸，深深想着心事；阿艳不再理会他，自行动手收拾尸首。头一件，她把手伸进死人怀里，掏出一只装着一百两的钱袋——用她的话说，死人下黄泉，用不着盘缠。衣裳一件件细细剥下，卷成紧实一卷，拿绳子捆牢。她打的算盘是：凡可能成为罪证的东西，一样也不留。末一件，她拿起剃刀，把死人的脸横七竖八割了个遍，才把他埋进水田的烂泥里。纵然日后被人翻出来，这具尸首也没人认得出是谁了。
 
 ===Original===
 More unfrequented ways were carefully picked, as they turned back for the Naka-cho. Late that night, the two fugitive figures crawled into their home.
@@ -1888,7 +1888,7 @@ Mistress of the situation, she calmly fed up the wick in the oil, and looked dow
 ===Chinese===
 局面的主人是她；她从容地挑亮灯芯，低头看那张女人的脸。多半是勒毙时血涌上头的缘故，那脸色倒鲜活红润，同活人一般。眉眼间凝着的痛楚，仿佛一直拖成了似有似无的一丝笑影。只有那双直勾勾瞪着天花板的、没了魂的眼睛，透着一股怕人的死气。
 
-“船在外头备好了。把这具壳子带上，到河心沉了她。——至于钱，这是我攒下的——”清次在她面前几乎撂下一只沉甸甸的草席包，说里头是五百两（*ryo*）金子。正在这时，厨房那扇门第二次无声地开了；新助溜了进来。
+“船在外头备好了。把这具壳子带上，到河心沉了她。——至于钱，这是我攒下的——”清次在她面前几乎撂下一只沉甸甸的草席包，说里头是五百两金子。正在这时，厨房那扇门第二次无声地开了；新助溜了进来。
 
 “清次哥，久违了。我的阿艳，承你多番照拂。”
 
@@ -1918,7 +1918,7 @@ The bag of five hundred *ryo* that they brought back from this sally was lavishe
 
 ---
 
-这趟出手带回的那包五百两（*ryo*），两人挥霍在无所顾忌的荒唐里，同年年底就见了底。他们那可怕的爱，至此已整整缠了一年。
+这趟出手带回的那包五百两，两人挥霍在无所顾忌的荒唐里，同年年底就见了底。他们那可怕的爱，至此已整整缠了一年。
 
 ===Original===
 “I really wish something nice were drifting our way soon, or we’ll be wishing each other a pretty sorry sort of New Year!” They would oft whisper between them in such complaint of fortune, as it kept sinking lower and lower. However, there was nothing forthcoming to bring them a smile or a windfall. There was but one course to be reckoned with, and Tsuya followed it with a vengeance. She brought into play the best that was in her against the men answering to her siren call, and her terms of capitulation were of relentless rigor.
@@ -1998,7 +1998,7 @@ Even the while he dealt out punishment, he became conscious of a sharp feeling o
 “Beat!﻿—beat me as much as you want! I do really love that man Ashizawa, as you supposed! For a long time I’ve had enough of a dolt like you!”
 
 ===Chinese===
-说着，他一把揪住她脑后的头发，把她掼倒在膝下。手边够着了衣架上抄来的东西，劈头盖脸，一下也不曾留情。
+说着，他一把揪住她脑后的头发，把她掼倒在膝下。手边抄起一根衣架，劈头盖脸，一下也不曾留情。
 
 一边打，他心里一边涌上一股尖锐的凄凉，像孩子被爹娘抛下一般，涨满了胸膛。今夜这场问话，怎会问成这样——落到这样阴惨的丑恶，他做梦也不曾梦到。他本想杀她个措手不及，谁知对面那一颗心，竟比他预备得还足。她此刻若真走了，他可怎么办？——这个念头，他不敢让自己想下去。
 
@@ -2312,7 +2312,7 @@ Osayo
 哎呀，姨妈家还有这样的事，我都不知道。可小角呢，我敢说他不是狐狸迷的——他只是脑子略略有些痴。咱们多怜着他些、疼着他些，他说不定还能缓过来呢。
 
 Mother
-不，小夜，我不信他只是寻常的疯病。人家说，常有人半夜里瞧见他跟一只纯白毛皮的狐狸，在这「白狐」（Byakko）温泉近旁走动。
+不，小夜，我不信他只是寻常的疯病。人家说，常有人半夜里瞧见他跟一只纯白毛皮的狐狸，在这“白狐”（Byakko）温泉近旁走动。
 
 Osayo
 妈妈，我说呀，您就是耳根太软，人家说什么您信什么；人家编这些神神怪怪、想入非非的故事，不过逗您玩儿罢了。您想，那些话未必作得真。
@@ -2744,7 +2744,7 @@ Osayo
 可那要是只狐狸，你怎么办？
 
 Kakutaro
-（又往小屋里看。）罗莎小姐（Miss Rosa）！罗莎小姐！你不认得我了吗？我是神户那家裁缝铺（tailor’s shop）送信的呀！
+（又往小屋里看。）罗莎小姐（Miss Rosa）！罗莎小姐！你不认得我了吗？我是神户那家裁缝铺送信的呀！
 
 ===Original===
 Osayo
@@ -3069,7 +3069,7 @@ The Fox
 是，我心里只有你一个人。那两个男人我哪个都恨，可又不得不陪着喝酒哄他们高兴，不得不给他们取乐，不然就要惹祸。
 
 Kakutaro
-罗莎小姐，您送我的那块手帕，我至今还留着。（他从怀里取出一块玫瑰色的丝手帕。）您看，就是您给我的那块；您递给我的时候说：“这块送给你，角太郎先生！
+罗莎小姐，您送我的那块手帕，我至今还留着。（他从怀里取出一块玫瑰色的丝手帕。）您看，就是您给我的那块；您递给我的时候说：“这块送给你，角太郎先生！”
 
 The Fox
 是，就是那一块。真想不到，你一直留到今天！
@@ -3171,7 +3171,7 @@ The Fox
 哦，您是说这个？（她把袖子又往上卷了卷，把一样东西露给他看。）这根本不是疮。我担保，这是一颗十足的红宝石。人家总当它是疮，其实是我哄他们的——真真是一颗亮晶晶的红宝石，你自己看……来，用指尖轻轻碰碰它，你就知道了。
 
 Kakutaro
-（伸手一碰，只觉那真是一颗红宝石，嵌进她的胫骨，嵌得巧夺天工。他还看见她珍珠似的白臂上，生着一层天鹅绒似的绒毛。）啊，是红宝石！……真的是红宝石！跟我猜的一模一样，根本不是疮！
+（伸手一碰，只觉那真是一颗红宝石，嵌进她的肌肤里，嵌得巧夺天工。他还看见她珍珠似的白臂上，生着一层天鹅绒似的绒毛。）啊，是红宝石！……真的是红宝石！跟我猜的一模一样，根本不是疮！
 
 The Fox
 哈！哈！哈！（又放声大笑。）
@@ -3264,7 +3264,7 @@ Kakutaro
 （点头，站起身来。）好，罗莎小姐，您去哪儿我就去哪儿。您会永远疼我么？
 
 The Fox
-当然会，好孩子。你真是个顶「乖」的孩子。我答应你，一到巴黎我家里，就给你做一身新衣裳，天下的好东西，样样给你吃。来，咱们得赶紧了！（两人正要动身，右岸的白萩花丛里响起一阵窸窣，白狐的两个孩子化作女孩的模样现出身来。她们已在暗处蹲了好一阵，听着白狐和角太郎说话。两个都穿着亮闪闪的白衣裳，蹦上小桥，连连行礼。）
+当然会，好孩子。你真是个顶“乖”的孩子。我答应你，一到巴黎我家里，就给你做一身新衣裳，天下的好东西，样样给你吃。来，咱们得赶紧了！（两人正要动身，右岸的白萩花丛里响起一阵窸窣，白狐的两个孩子化作女孩的模样现出身来。她们已在暗处蹲了好一阵，听着白狐和角太郎说话。两个都穿着亮闪闪的白衣裳，蹦上小桥，连连行礼。）
 
 1st Child
 罗莎小姐，罗莎小姐。
@@ -3445,7 +3445,7 @@ The Old Woman Servant
 
 ===Chinese===
 The Foreign Woman
-（听见「罗莎」的名字，朝**巡查**走过来，扫了一眼那手帕。）什么！这手帕是我的东西。在神户就被人偷走了！（怒气冲冲。）这手帕怎么会在他手里？
+（听见“罗莎”的名字，朝**巡查**走过来，扫了一眼那手帕。）什么！这手帕是我的东西。在神户就被人偷走了！（怒气冲冲。）这手帕是谁拿着的？
 
 The Old Woman Servant
 哎呀，罗莎小姐，可不就是您的么，您看！上面绣着 R 和 K 两个字母！（她转向那外国男人。）凯利先生（Mr. Kelley），这是您的纪念手帕呀。
@@ -3536,13 +3536,13 @@ The Voice
 6. Incorrectness in the manners or conduct of a man in a lower level of culture or intellect, if not ill meant and not pushed too far, is generally taken as a matter of course more or less, and treated as such. Benevolence and understanding have always been regarded by the Japanese as so much of virtue as well as the prerogative of a man in a more favoured position of life. Thus it is seen why the boatman’s manners, above described, coming so openly and frankly from a man who knew no better, were accepted as a well-meant effort to amuse the company at the expense of nobody but himself. ↩︎
 
 ===Chinese===
-1. 「町」（cho）通常译作「街」，用来指称城中一处特定的地段，既包括沿街一线，也常含其四邻一带。 ↩︎
+1. “町”（cho）通常译作“街”，用来指称城中一处特定的地段，既包括沿街一线，也常含其四邻一带。 ↩︎
 
-2. 「阿民殿」（O-Tami-don）是熟人之间称呼人的一种方式。「阿」（O）是敬语词头，往往带着亲昵的口吻；「殿」（don）缀于人名之后，多为做工的、当仆役的人们招呼自己同类时所用。 ↩︎
+2. “阿民殿”（O-Tami-don）是熟人之间称呼人的一种方式。“阿”（O）是敬语词头，往往带着亲昵的口吻；“殿”（don）缀于人名之后，多为做工的、当仆役的人们招呼自己同类时所用。 ↩︎
 
-3. 金币的价值难以确考，因为市面上流通着各个时代铸造的钱币，成色优劣不一。不过，大额金币所谓「两」（ryo），按如今的币制和购买力折算，约当一百日元——至少就本书的用途而言，这个近似值也够准确了。 ↩︎
+3. 金币的价值难以确考，因为市面上流通着各个时代铸造的钱币，成色优劣不一。不过，大额金币所谓“两”（ryo），按如今的币制和购买力折算，约当一百日元——至少就本书的用途而言，这个近似值也够准确了。 ↩︎
 
-4. 「小」（chan）是亲昵称呼人时用的。「艳」（Tsu）之于「阿艳」，正如「新」（Shin）之于「新助」（Shinsuké），都是熟人说话缩短人名的例子。 ↩︎
+4. “小”（chan）是亲昵称呼人时用的。“艳”（Tsu）之于“阿艳”，正如“新”（Shin）之于“新助”（Shinsuké），都是熟人说话缩短人名的例子。 ↩︎
 
 5. 盂兰盆（Bon）节在七月中旬，是为迎接亡魂回归旧日居所而设的节日。流传至今，与其说靠的是普遍的宗教热忱，不如说它成了划分上半年岁事的一个便利节点。一年两回——盂兰盆时节和新年前后——人们互赠礼品，以为节候的问候。届时身份低于自己的人登门造访，受拜的一方照例要赏些或大或小的酒钱以作酬答。 ↩︎
 
@@ -3568,11 +3568,11 @@ The Voice
 
 9. 从前艺伎侍坐宾客跟前，不得穿鞋袜，为的是自贬身份，以示对客人恩顾的敬意。不过这习俗，又常被双足纤美的女子看作一种可以卖弄的特权。 ↩︎
 
-10. 「san」缀于人名之后，是较为正式的敬称，也是人们称呼彼此时用得最多的一种。 ↩︎
+10. “样”（san，日常亦译作“哥”“先生”或“大人”）缀于人名之后，是较为正式的敬称，也是人们称呼彼此时用得最多的一种。 ↩︎
 
 11. 十点钟。 ↩︎
 
-12. 文政八年即公元1825年 ↩︎
+12. 文政八年即公元1825年。 ↩︎
 
 ===Original===
 13. Hatamoto, the Shogun’s bodyguards; therefore, the most honoured amongst the samurai under the Shogunate regime. ↩︎
@@ -3594,4 +3594,4 @@ The Voice
 
 16. 三味线（samisen，也常读作 shamisen），一种三根弦的乐器。艺伎的音乐侍宴里，它总是担着主奏的角色。 ↩︎
 
-17. 河东节（katobushi）是「江户文明」特有的一种音乐，属于为唱词伴奏的曲调——唱词往往敷演一段戏剧性的情节，或自成首尾的一个故事。 ↩︎
+17. 河东节（katobushi）是“江户文明”特有的一种音乐，属于为唱词伴奏的曲调——唱词往往敷演一段戏剧性的情节，或自成首尾的一个故事。 ↩︎

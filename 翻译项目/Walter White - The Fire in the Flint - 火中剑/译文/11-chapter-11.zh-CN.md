@@ -40,7 +40,7 @@ So absorbed had they been in discussion of their plans that the time had flown b
 
 他们谈计划谈得太投入，时光竟像插上了翅膀一般飞逝。十点钟是楼上房里的菲利普斯先生宣布的——他把鞋子一只接一只地丢在地板上，便是报时。肯尼思无需第二个信号，起身便要走。简陪他走到门口。
 
-「肯尼思，你跟昨天简直判若两人。我真高兴。……」
+「肯尼思，你跟昨天简直判若两人。我真高兴……」
 
 ===Original===
 The next morning he called on Judge Stevenson. The Judge’s office was above the Bon Ton Store in a two-story brick building on Lee Street. Kenneth climbed the flight of dingy, dusty stairs which bore alternately on the vertical portions tin signs inscribed:
@@ -68,7 +68,7 @@ The judge’s office was at the head of the stairs and in it Kenneth found the o
 The judge’s life had been a curious combination of contradictions. He had fought valiantly in the Confederate army as a major, serving under “Stonewall” Jackson, whose memory he worshipped second only to that of his wife, who had died some ten years before. He bore a long scar, reminder of the wound that had laid him low during the battle of Atlanta. His mode of brushing his hair back was adopted to cover the mark, but when he talked, as he loved to do, of his martial experiences, he would always, at the same time in the narrative, brush, with one sweep of his hand, the hair down over his forehead and reveal the jagged scar of which he was inordinately proud.
 
 ===Chinese===
-法官的一生，是一个由矛盾凑成的奇特组合。他当年在邦联军（Confederate army）里官至少校，奋勇作战，曾在「石墙」杰克逊（“Stonewall” Jackson）麾下效力——他对这位将军的追念，仅次于对亡妻的追念，妻子大约已去世十年。他身上留着一道长长的伤疤，那是亚特兰大战役中把他放倒的那处创伤留下的。他把头发往后梳的这种做法，原本就是为遮住这道疤，可每当他像他所爱做的那样，谈起自己的戎马生涯时，总会在讲到同一处时，用手一拂，把头发披到前额上，露出那道参差的伤疤——他对此自负得了不得。
+法官的一生，是一个由矛盾凑成的奇特组合。他当年在邦联军（Confederate army）里官至少校，奋勇作战，曾在「石墙」杰克逊（Stonewall Jackson）麾下效力——他对这位将军的追念，仅次于对亡妻的追念，妻子大约已去世十年。他身上留着一道长长的伤疤，那是亚特兰大战役中把他放倒的那处创伤留下的。他把头发往后梳的这种做法，原本就是为遮住这道疤，可每当他像他所爱做的那样，谈起自己的戎马生涯时，总会在讲到同一处时，用手一拂，把头发披到前额上，露出那道参差的伤疤——他对此自负得了不得。
 
 ===Original===
 With the end of the Civil War, he had reconciled himself to the result though it had meant the loss of most of his wealth. He harboured little bitterness towards the North, unlike most of his comrades in arms who never were willing to forgo any opportunity to vent their venomous hatred of their conquerors. Judge Stevenson had counselled against such a spirit. So vigorously had he done it, he had alienated most of those who had been his closest friends. Following a speech he had delivered at one of the reunions of Confederate veterans in which he urged his comrades at least to meet halfway the overtures of friendliness from the North, he had been denounced from the floor of the convention as a “Yankee-lover,” and threatened with violence. Judge Stevenson with flashing eye and belligerent manner had jumped to his feet, offered to fight any man, or any ten men, who thought him guilty of treachery to the cause of the Confederacy, and when none accepted the challenge, denounced them as cowards and quit the convention.
@@ -164,7 +164,7 @@ He ran his hand through his hair—a favourite trick of his when excited, and pa
 The judge spat disgustedly.
 
 ===Chinese===
-「我想你说得对，肯。这帮蠢货不知道自己是在玩炸药。」他的声音带上了几分抱怨。「我们这儿一直处得还不错，除了有些从棉纺厂出来、或者从松节油营地（turpentine camps）出来的穷白人（po’ whites），或者一些不正经的尼格拉（nigra）[1]灌了一肚子劣酒或私酿（moonshine）闹事之外。」他既不说「黑人（Negro）」，也不说那不堪入耳的「黑鬼（nigger）」，而是取了个介于两者之间的说法——「尼格拉（nigra）」。「现在这帮蠢货偏偏又要挑事，老天才知道这事会闹到什么地步收场。」
+「我想你说得对，肯。这帮蠢货不知道自己是在玩炸药。」他的声音带上了几分抱怨。「我们这儿一直处得还不错，除了有些从棉纺厂出来、或者从松节油营地（turpentine camps）出来的穷白人（po’ whites），或者一些不正经的尼格拉（nigra，南方白人对黑人的轻蔑读法，介于 Negro 与 nigger 之间）灌了一肚子劣酒或私酿（moonshine）闹事之外。」他既不说「黑人（Negro）」，也不说那不堪入耳的「黑鬼（nigger）」，而是取了个介于两者之间的说法——「尼格拉（nigra）」。「现在这帮蠢货偏偏又要挑事，老天才知道这事会闹到什么地步收场。」
 
 他把手插进头发里——这是他一激动就爱做的小动作——在屋里踱来踱去。
 
@@ -341,9 +341,3 @@ It was almost a prayer.
 「这事有个好结果就好了。盼他别惹上什么麻烦。可就算他真惹上了，后头还有更多像他这样的人要来——他们头脑够用，再也不会忍着尼格拉（nigras）受过的那些罪了。主啊，我们要是也有几个有头脑的白人就好了……」
 
 这几乎是一句祷告。
-
----
-
-> 译注：
->
-> [1] **nigra（尼格拉）**：美国南方白人对黑人的轻蔑读法，介于标准称谓「Negro（黑人）」与种族主义极端贬语「nigger（黑鬼）」之间。原文在此处特地点明——「他既不说 Negro，也不说那不堪入耳的 nigger，而是取了个介于两者之间的 nigra」。这一语音上的细微差别，是南方白人中那种「自以为不算太失礼、实则仍含轻蔑」的典型态度的写照。译文依项目策略以「尼格拉」音译保留其介于两者之间的语气，不软化其贬义，以存其历史与批判语境。法官作为本章中相对开明的白人角色，其使用此词，正折射出即便是较开通的南方白人，也无法摆脱那一套根深蒂固的种族轻蔑——这亦是怀特批判笔锋所指之一。

@@ -12,7 +12,7 @@ So at last Thiodolf led forward with Throng-plough held aloft in his right hand;
 
 族人就这样迟疑了一会儿，他们心中惶惑，士气低落，因为西奥多夫不像往常那样，如鹰隼扑向猎物一般飞袭敌人。至于罗马人，他们此刻已经立定，重新面向敌人，而且占了居高临下之利，因为田野朝着沃尔夫族居地的方向渐渐上升；他们见哥特人踌躇不前、按兵不动，便重新鼓起了勇气。但太阳正在西沉，暮色已迫在眉睫。
 
-于是西奥多夫终于率军向前，右手高举着破阵犁；左手却向身侧伸了出去，仿佛正牵着什么人同行。他一边走，一边喃喃自语：“这些可诅咒的地底儿郎几时才肯给我们让开路，好教我们两人独自在一起，在花间日影里彼此相悦？”
+于是西奥多夫终于率军向前，右手高举着破阵犁；左手却向身侧伸了出去，仿佛正牵着什么人同行。他一边走，一边喃喃自语：「这些可诅咒的地底儿郎几时才肯给我们让开路，好教我们两人独自在一起，在花间日影里彼此相悦？」
 
 ===Original===
 Now as the two hosts drew near to one another, again came the sound of trumpets afar off, and men knew that this would be succour coming to the Romans from their main-battle, and the Romans thereon shouted for joy, and the host of the kindreds might no longer forbear, but rushed on fiercely against them; and for Thiodolf it was now come to this, that so entangled was he in his dream that he rather went with his men than led them. Yet had he Throng-plough in his right hand, and he muttered in his beard as he went, “Smite before! smite behind! and smite on the right hand! but never on the left!”
@@ -22,7 +22,7 @@ Thus then they met, and as before, neither might the Goths sweep the Romans away
 Yet still fought the warriors of the kindred most valiantly, making stand and facing the foe again and again in knots of a score or two score, or maybe ten score; and though many a man was slain, yet scarce any one before he had slain or hurt a Roman; and some there were, and they the oldest, who fought as if they and the few about them were all the host that was left to the folk, and heeded not that others were driven back, or that the Romans gathered about them, cutting them off from all succour and aid, but went on smiting till they were felled with many strokes.
 
 ===Chinese===
-两军渐渐相近时，远方又传来号角之声，众人明白这必是罗马人的主阵派来了援兵；罗马人闻声顿时欢声大作，族人的大军再也不能隐忍，向他们猛扑过去；至于西奥多夫，事到如今已到了这般地步：他深陷梦中，与其说是统领部众，不如说是随着部众而行。然而他右手仍握着破阵犁，一路对着胡须喃喃念叨：“前面砍！后面砍！右手边砍！左手边却决计不砍！”
+两军渐渐相近时，远方又传来号角之声，众人明白这必是罗马人的主阵派来了援兵；罗马人闻声顿时欢声大作，族人的大军再也不能隐忍，向他们猛扑过去；至于西奥多夫，事到如今已到了这般地步：他深陷梦中，与其说是统领部众，不如说是随着部众而行。然而他右手仍握着破阵犁，一路对着胡须喃喃念叨：「前面砍！后面砍！右手边砍！左手边却决计不砍！」
 
 两军就这样接了阵，同先前一样，哥特人扫荡不开罗马人，罗马人也冲不垮哥特人使之溃逃；然而族中许多人焦虑不安，因为他们知道罗马人的救兵将到，听那号角声越来越近、越来越欢；末了，当族人的战士渐渐打得力乏之际，那些号角声简直如在耳畔，又传来步兵踏地的雷鸣，他们知道一支生力大军已经压到；这时，先前与之厮杀的那些敌人在他们面前分开，向左右两边退闪，生力军从中间穿过，如开闸的河水一般扑向哥特人。他们进击得极有法度，队伍始终不乱，却又迅捷无比，一路砍杀推挤着前进，就这样冲破了哥特大军的阵线，把他们朝着四面八方赶下坡去。
 

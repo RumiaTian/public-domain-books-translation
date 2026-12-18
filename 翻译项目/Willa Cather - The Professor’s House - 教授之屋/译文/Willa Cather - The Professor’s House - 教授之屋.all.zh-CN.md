@@ -19,8 +19,9 @@ The moving was over and done. Professor St. Peter was alone in the dismantled ho
 Certain wobbly stair treads, certain creaky boards in the upstairs hall, had made him wince many times a day for twenty-odd years—and they still creaked and wobbled. He had a deft hand with tools, he could easily have fixed them, but there were always so many things to fix, and there was not time enough to go round. He went into the kitchen, where he had carpentered under a succession of cooks, went up to the bathroom on the second floor, where there was only a painted tin tub; the taps were so old that no plumber could ever screw them tight enough to stop the drip, the window could only be coaxed up and down by wriggling, and the doors of the linen closet didn’t fit. He had sympathized with his daughters’ dissatisfaction, though he could never quite agree with them that the bath should be the most attractive room in the house. He had spent the happiest years of his youth in a house at Versailles where it distinctly was not, and he had known many charming people who had no bath at all. However, as his wife said: “If your country has contributed one thing, at least, to civilization, why not have it?” Many a night, after blowing out his study lamp, he had leaped into that tub, clad in his pyjamas, to give it another coat of some one of the many paints that were advertised to behave like porcelain, and didn’t.
 
 ===Chinese===
-搬家的事，结束并了结了。圣彼得教授（Professor St. Peter）独自留在这栋搬空了的房子里——自打结婚以来他便住在这里，他的事业是在这里做出来的，他的两个女儿也是在这里养大的。这房子简直丑得不能再丑了；方方正正，三层高，漆成灰烬的颜色——前廊窄得只差那么一点就不舒服，地板倾斜，台阶下陷。九月一个晴朗的早晨，教授在空荡荡、回声阵阵的房间里缓步踱着，若有所思地打量着他这么多年来忍受的那些毫无必要的种种不便：太陡的楼梯，太逼仄的门厅，那些笨重的橡木壁炉架，配着粗圆柱子，柱头是一颗颗趾高气扬的木球，立在贴绿瓷砖的壁炉之上。
-有几种摇摇晃晃的楼梯踏板，楼上走廊里有几块吱呀作响的地板，二十多年来一天里不知叫他暗暗皱眉多少回——它们至今还是吱呀作响、摇摇晃晃。他手很巧，会摆弄工具，本可以轻易修好，可要修的东西总是那么多，时间却总也不够分。他走进厨房——他曾在那里，在一个接一个厨娘的锅铲之下做木工活；又上了二楼的浴室，那里只有一只漆过的白铁澡盆；水龙头旧得没有哪个管子工能把它拧紧到不滴水，窗户只能靠扭来扭去才哄得它上下滑动，而放床单布巾的壁橱门则根本合不上。他对女儿们的不满向来是同情的，只是总没法完全同意她们——觉得浴室理应是屋里最招人喜爱的一间。他年轻时最幸福的几年是在凡尔赛（Versailles）的一所房子里度过的，那里的浴室分明就不是如此；他也结识过许多可爱的人，他们压根儿就没有浴室。不过，正如他妻子所说：「既然你的祖国至少对文明贡献过一样东西，何不用着呢？」有许许多多个夜晚，他吹熄书房的灯，穿着睡衣，跳进那只澡盆，给它再刷上一层漆——那些广告里说刷上去会像瓷釉一样的种种漆里的一种——可它偏不像。
+
+搬家的事，结束并了结了。圣彼得教授（Professor St. Peter）独自留在这栋搬空了的房子里——自打结婚以来他便住在这里，他的事业是在这里做出来的，他的两个女儿也是在这里养大的。这房子简直丑得不能再丑了；方方正正，三层高，漆成灰烬的颜色——前廊窄得刚好让人觉得不舒服，地板倾斜，台阶下陷。九月一个晴朗的早晨，教授在空荡荡、回声阵阵的房间里缓步踱着，若有所思地打量着他这么多年来忍受的那些毫无必要的种种不便：太陡的楼梯，太逼仄的门厅，那些笨重的橡木壁炉架，配着粗圆柱子，柱头是一颗颗趾高气扬的木球，立在贴绿瓷砖的壁炉之上。
+有几级摇摇晃晃的楼梯踏板，楼上走廊里有几块吱呀作响的地板，二十多年来一天里不知叫他暗暗皱眉多少回——它们至今还是吱呀作响、摇摇晃晃。他手很巧，会摆弄工具，本可以轻易修好，可要修的东西总是那么多，时间却总也不够分。他走进厨房——他曾在那里，在一个接一个厨娘的锅铲之下做木工活；又上了二楼的浴室，那里只有一只漆过的白铁澡盆；水龙头旧得没有哪个管子工能把它拧紧到不滴水，窗户只能靠扭来扭去才哄得它上下滑动，而放床单布巾的壁橱门则根本合不上。他对女儿们的不满向来是同情的，只是总没法完全同意她们——觉得浴室理应是屋里最招人喜爱的一间。他年轻时最幸福的几年是在凡尔赛（Versailles）的一所房子里度过的，那里的浴室分明就不是如此；他也结识过许多可爱的人，他们压根儿就没有浴室。不过，正如他妻子所说：「既然你的祖国至少对文明贡献过一样东西，何不用着呢？」有许许多多个夜晚，他吹熄书房的灯，穿着睡衣，跳进那只澡盆，给它再刷上一层漆——那些广告里说刷上去会像瓷釉一样的种种漆里的一种——可它偏不像。
 
 ===Original===
 The Professor in pyjamas was not an unpleasant sight; for looks, the fewer clothes he had on, the better. Anything that clung to his body showed it to be built upon extremely good bones, with the slender hips and springy shoulders of a tireless swimmer. Though he was born on Lake Michigan, of mixed stock (Canadian French on one side, and American farmers on the other), St. Peter was commonly said to look like a Spaniard. That was possibly because he had been in Spain a good deal, and was an authority on certain phases of Spanish history. He had a long brown face, with an oval chin over which he wore a close-trimmed Van Dyke, like a tuft of shiny black fur. With this silky, very black hair, he had a tawny skin with gold lights in it, a hawk nose, and hawk-like eyes—brown and gold and green. They were set in ample cavities, with plenty of room to move about, under thick, curly, black eyebrows that turned up sharply at the outer ends, like military moustaches. His wicked-looking eyebrows made his students call him Mephistopheles—and there was no evading the searching eyes underneath them; eyes that in a flash could pick out a friend or an unusual stranger from a throng. They had lost none of their fire, though just now the man behind them was feeling a diminution of ardour.
@@ -120,7 +121,8 @@ Augusta said she must be leaving. St. Peter heard her well-known tread as she de
 During the fifteen years he had been working on his *Spanish Adventurers in North America*, this room had been his centre of operations. There had been delightful excursions and digressions; the two Sabbatical years when he was in Spain studying records, two summers in the Southwest on the trail of his adventurers, another in Old Mexico, dashes to France to see his foster-brothers. But the notes and the records and the ideas always came back to this room. It was here they were digested and sorted, and woven into their proper place in his history.
 
 ===Chinese===
-「我可从来没抱怨过，奥古斯塔。我抱怨的，也许是它们唤起的种种失望，也许是它们所暗示的残酷的生物学法则——可对它们本人，从来没有！去给提醒我什么时候是万灵节、四季斋日、濯足节之类的日子呀，行么？」
+
+「我可从来没抱怨过，奥古斯塔。我抱怨的，也许是它们唤起的种种失望，也许是它们所暗示的残酷的生物学法则——可对它们本人，从来没有！去买些新的吧——可谁来提醒我什么时候是万灵节、四季斋日、濯足节之类的日子呀？」
 奥古斯塔说她该走了。圣彼得听见她那熟悉的脚步声下楼去。可不，她叫他想起的事可真多！她在这宅子里来得最勤的那些年，正是他女儿们还是小姑娘、需要那么多件干净连衣裙的时候。也正是在那些年，他开始动手写他的大书；那时，要做这件事的渴望和这件事所伴随的种种难处，在他心里相持不下，像麦克白那两个筋疲力尽的泅水者——那是些他有勇气对自己说「我要做成这件炫目的、美丽的、全然不可能的事！」的年头。
 在为他的《北美的西班牙冒险家》（*Spanish Adventurers in North America*）伏案的十五年里，这间屋子便是他运筹的中枢。其间有过令人愉快的远行与岔路：两个休学年，他在西班牙查阅档案；两个夏天，他在西南部追寻他那群冒险家的踪迹；还有一年在旧墨西哥；以及临时赶往法国去看望他的义兄们。然而笔记、材料和想法，最终总要回到这间屋子里来。就是在这儿，它们被消化、被分门别类，被织进他的史书里应在的位置。
 
@@ -138,7 +140,8 @@ St. Peter had managed for years to live two lives, both of them very intense. He
 But he had burned his candle at both ends to some purpose—he had got what he wanted. By many petty economies of purse, he had managed to be extravagant with not a cent in the world but his professor’s salary—he didn’t, of course, touch his wife’s small income from her father. By eliminations and combinations so many and subtle that it now made his head ache to think of them, he had done full justice to his university lectures, and at the same time carried on an engrossing piece of creative work. A man can do anything if he wishes to enough, St. Peter believed. Desire is creation, is the magical element in that process. If there were an instrument by which to measure desire, one could foretell achievement. He had been able to measure it, roughly, just once, in his student Tom Outland—and he had foretold.
 
 ===Chinese===
-家里若碰巧有人病了，他就干脆不上书房。一星期里有两个晚上他陪妻子女儿，还有一个晚上他和妻子出门赴宴，或是看戏、听音乐会。这么一来，他就只剩下四个晚上了。星期六、星期日当然是他的，这两天里他像一个被雪崩压住的矿工那样拼了命地干。星期六奥古斯塔不许来，虽然那天的工钱照算。他夜里如此凶猛地工作的同时，白天还在谋生：承担大学的全部课业，在课堂和答疑里把自己分发给成百的学生。可那是另一种生活。
+
+家里若碰巧有人病了，他就干脆不上书房。一星期里有两个晚上他陪妻子女儿，还有一个晚上他和妻子出门赴宴，或是看戏、听音乐会。这么一来，他就只剩下四个晚上了。星期六、星期日当然是他的，这两天里他像一个被塌方压住的矿工那样拼了命地干。星期六奥古斯塔不许来，虽然那天的工钱照算。他夜里如此凶猛地工作的同时，白天还在谋生：承担大学的全部课业，在课堂和答疑里把自己分发给成百的学生。可那是另一种生活。
 多年来，圣彼得设法同时过着两种生活，两种都极为紧张。他本很乐意削减大学的课业，很乐意给学生一些糠麸和锯末——许多教员给学生的不过是这些，也照样过得不错——可他的不幸在于，他热爱青春——他抵抗不了青春，青春能把他点燃。只要整整一教室平庸的少男少女之中，有一双渴望的眼睛、一个怀疑的、爱批判的头脑、一份活泼的好奇心，他便成了它的仆人。那份热忱可以驱遣他。这种敏锐的反应性并没有随岁月磨灭，正如磁力不会磨损；它与时间无关。
 可他这支蜡烛两头烧，到底烧出了名堂——他得到了他想要的。靠钱包上许许多多的小节省，他竟设法奢华起来——世上除了一份教授的薪水，他别无分文——当然，他妻子从父亲那里继承的那点微薄收入，他是分文不动的。靠着那许许多多、如今回想起来都叫人头疼的删汰与组合，他既对得起大学的全部讲义，又同时进行着一项引人入胜的创造性工作。一个人只要足够想，就能做成任何事——圣彼得是这么信的。欲望即创造，是那过程中魔幻的元素。倘若有一件仪器能量度欲望，人就能预卜成就。他曾经量度过一回，粗略地，就在他的学生汤姆·奥特兰身上——而且他预言准了。
 
@@ -147,15 +150,17 @@ There was one fine thing about this room that had been the scene of so many defe
 When he remembered his childhood, he remembered blue water. There were certain human figures against it, of course; his practical, strong-willed Methodist mother, his gentle, weaned-away Catholic father, the old Kanuck grandfather, various brothers and sisters. But the great fact in life, the always possible escape from dullness, was the lake. The sun rose out of it, the day began there; it was like an open door that nobody could shut. The land and all its dreariness could never close in on you. You had only to look at the lake, and you knew you would soon be free. It was the first thing one saw in the morning, across the rugged cow pasture studded with shaggy pines, and it ran through the days like the weather, not a thing thought about, but a part of consciousness itself. When the ice chunks came in of a winter morning, crumbly and white, throwing off gold and rose-coloured reflections from a copper-coloured sun behind the grey clouds, he didn’t observe the detail or know what it was that made him happy; but now, forty years later, he could recall all its aspects perfectly. They had made pictures in him when he was unwilling and unconscious, when his eyes were merely open wide.
 
 ===Chinese===
+
 这间见证过那么多败绩与凯旋的屋子，有一样好处。从窗口望出去，他看得见，在很远很远的、就在地平线上的地方，有一道长长的、蓝色的、雾蒙蒙的抹痕——密歇根湖，他童年时那片内陆的海。每当他疲倦迟钝，每当他面前那些白纸依旧空白、或满是划掉的句子，他便离开书桌，坐火车到十二英里外的一个小站，在湖上和他的帆船消磨一整天：跳下水游泳，仰面漂浮在船边，然后再爬回船上去。
-当他记起童年，他记起的是蓝色的水。当然，以它为背景的，有几个人物的身影：他讲求实际、意志坚强的卫理公会派母亲，他温和的、日渐淡出天主教的父亲，那个老法裔加祖父，还有各式各样的兄弟姐妹。可生活中的大事实，那种随时都可能从乏味中脱身的逃路，便是这湖。太阳从湖里升起，一天就从那里开始；它像一扇谁也关不上的敞开的门。陆地和它所有的沉闷，永远没法把你围拢。你只需看一眼湖，就知道你很快便会自由。那是清晨第一眼望见的东西，隔着那片长满蓬松松的松树、高低不平的放牛牧场；它像天气一样穿过那些日子，不是一件被想起的事，而是意识本身的一部分。冬日早晨，冰块涌来，碎白一片，从灰云后面那轮古铜色的太阳那里反射出金色和玫瑰色的光，他那时并不曾留意这些细节，也不知是什么让他快活；可如今，四十年后，他却能纤毫毕现地回想出它的一切面貌。它们是在他还不情愿、还不自觉、只是把眼睛睁得大大的的时候，便在他心里成了画的。
+当他记起童年，他记起的是蓝色的水。当然，以它为背景的，有几个人物的身影：他讲求实际、意志坚强的卫理公会派母亲，他温和的、日渐淡出天主教的父亲，那个老法裔加拿大祖父，还有各式各样的兄弟姐妹。可生活中的大事实，那种随时都可能从乏味中脱身的逃路，便是这湖。太阳从湖里升起，一天就从那里开始；它像一扇谁也关不上的敞开的门。陆地和它所有的沉闷，永远没法把你围拢。你只需看一眼湖，就知道你很快便会自由。那是清晨第一眼望见的东西，隔着那片长满蓬松松的松树、高低不平的放牛牧场；它像天气一样穿过那些日子，不是一件被想起的事，而是意识本身的一部分。冬日早晨，冰块涌来，碎白一片，从灰云后面那轮古铜色的太阳那里反射出金色和玫瑰色的光，他那时并不曾留意这些细节，也不知是什么让他快活；可如今，四十年后，他却能纤毫毕现地回想出它的一切面貌。它们是在他还不情愿、还不自觉、只是把眼睛睁得大大的的时候，便在他心里成了画的。
 
 ===Original===
 When he was eight years old, his parents sold the lakeside farm and dragged him and his brothers and sisters out to the wheat lands of central Kansas. St. Peter nearly died of it. Never could he forget the few moments on the train when that sudden, innocent blue across the sand dunes was dying forever from his sight. It was like sinking for the third time. No later anguish, and he had had his share, went so deep or seemed so final. Even in his long, happy student years with the Thierault family in France, that stretch of blue water was the one thing he was homesick for. In the summer he used to go with the Thierault boys to Brittany or to the Languedoc coast; but his lake was itself, as the Channel and the Mediterranean were themselves. “No,” he used to tell the boys, who were always asking him about *le Michigan*, “it is altogether different. It is a sea, and yet it is not salt. It is blue, but quite another blue. Yes, there are clouds and mists and seagulls, but—I don’t know, *il est toujours plus naïf*.”
 Afterward, when St. Peter was looking for a professorship, because he was very much in love and must marry at once, out of the several positions offered him he took the one at Hamilton, not because it was the best, but because it seemed to him that any place near the lake was a place where one could live. The sight of it from his study window these many years had been of more assistance than all the convenient things he had done without would have been.
 
 ===Chinese===
-他八岁那年，父母卖掉了湖边的农场，把他和他的兄弟姐妹们拖到了堪萨斯中部的麦地里。圣彼得几乎为此送了命。他永远忘不了火车上的那几个瞬间——沙丘外那一抹突如其来、天真无邪的蓝色，正从他的眼前永远地消逝。那像第三次沉下去一样。此后的任何痛苦——他也受过不少——都不曾沉得那么深，或显得那么不可挽回。即便是在法国与蒂罗（Thierault）一家共度的那些漫长而幸福的学生时代，那一片蓝色的水，也是他唯一想家的东西。夏天他常和蒂罗家的男孩们到布列塔尼、或到朗格多克的海岸去；可他的湖自有它的样子，正如英吉利海峡和地中海各有各的样子。「不，」他常常对那些总爱追问他《密歇根湖》（*le Michigan*）的男孩们说，「它完全不同。它是海，可它不咸。它是蓝的，却又是另一种蓝。是的，那里也有云、有雾、有海鸥，可是——我也说不清，它永远更天真些（*il est toujours plus naïf*）。」
+
+他八岁那年，父母卖掉了湖边的农场，把他和他的兄弟姐妹们拖到了堪萨斯中部的麦地里。圣彼得几乎为此送了命。他永远忘不了火车上的那几个瞬间——沙丘外那一抹突如其来、天真无邪的蓝色，正从他的眼前永远地消逝。那像第三次沉下去一样。此后的任何痛苦——他也受过不少——都不曾沉得那么深，或显得那么不可挽回。即便是在法国与蒂罗（Thierault）一家共度的那些漫长而幸福的学生时代，那一片蓝色的水，也是他唯一想家的东西。夏天他常和蒂罗家的男孩们到布列塔尼、或到朗格多克的海岸去；可他的湖自有它的样子，正如英吉利海峡和地中海各有各的样子。「不，」他常常对那些总爱追问他密歇根湖（*le Michigan*）的男孩们说，「它完全不同。它是海，可它不咸。它是蓝的，却又是另一种蓝。是的，那里也有云、有雾、有海鸥，可是——我也说不清，它永远更天真些（*il est toujours plus naïf*）。」
 后来，圣彼得因为热恋着、不得不马上成婚，便四处谋求一个教授职位。在提供给他的好几个位置里，他挑了汉密尔顿的那个，不是因为它最好，而是因为在他看来，凡是靠近这湖的地方，就是一个可以过活的地方。这些年来，从书房窗口望见它，比所有他未曾享用的便利之物加起来，都更有助益。
 
 ===Original===
@@ -190,17 +195,18 @@ That evening St. Peter was in the new house, dressing for dinner. His two daught
 Mrs. St. Peter laughed—a pleasant, easy laugh with genuine amusement in it. "No, you are very handsome, my dear, especially in your bathrobe. You grow better-looking and more intolerant all the time."
 
 ===Chinese===
+
 那天傍晚，圣彼得在新宅里换衣服，准备赴晚宴。他的两个女儿和女婿都要来一同进餐，还有一位英国客人。圣彼得太太经过他房门时，听见淋浴的水声。她走进房间，等他裹着浴袍出来，正用毛巾擦那一头湿漉漉、墨一般黑的头发。
 
-"你总得承认，有一间自己的浴室是件痛快事。"她说道，目光越过他，望进他刚刚离开的那个洁白耀眼、被电灯照得通明的小隔间。
+「你总得承认，有一间自己的浴室是件痛快事。」她说道，目光越过他，望进他刚刚离开的那个洁白耀眼、被电灯照得通明的小隔间。
 
-"谁说过我不承认了？可我最喜欢的，其实是那几间衣橱。我喜欢地方宽敞，所有的衣服都摆得开，不必一件压一件地挂着，也用不着跪下膝盖，在黑黢黢的角落里摸来找去找鞋子。"
+「谁说过我不承认了？可我最喜欢的，其实是那几间衣橱。我喜欢地方宽敞，所有的衣服都摆得开，不必一件压一件地挂着，也用不着跪下膝盖，在黑黢黢的角落里摸来找去找鞋子。」
 
-"你当然喜欢。到了你这年纪，有一间属于自己的屋子，也体面得多。"
+「你当然喜欢。到了你这年纪，有一间属于自己的屋子，也体面得多。」
 
-"方便是方便，不过我总还不至于老得叫人看了生厌吧？"他朝镜子里瞟了一眼，挺了挺肩膀，仿佛在试一件外套合不合身。
+「方便是方便，不过我总还不至于老得叫人看了生厌吧？」他朝镜子里瞟了一眼，挺了挺肩膀，仿佛在试一件外套合不合身。
 
-圣彼得太太笑了起来——笑得悦耳、从容，带着真切的趣味。"不，你很英俊，亲爱的，尤其穿着浴袍的时候。你是越长越好看，也越长越挑剔了。"
+圣彼得太太笑了起来——笑得悦耳、从容，带着真切的趣味。「不，你很英俊，亲爱的，尤其穿着浴袍的时候。你是越长越好看，也越长越挑剔了。」
 
 ===Original===
 "Intolerant?" He put down his shoe and looked up at her. The thing that stuck in his mind constantly was that she was growing more and more intolerant, about everything except her sons-in-law; that she would probably continue to do so, and that he must school himself to bear it.
@@ -212,13 +218,14 @@ St. Peter sat with his elbows on his knees, leaning forward and playing absently
 "Oh, Godfrey, how can you be such a poor judge of your own behaviour? But we won't argue about it now. You'll put on your dinner coat? And do try to be sympathetic and agreeable tonight."
 
 ===Chinese===
-"挑剔？"他放下鞋子，抬头看她。他心里一直搁着一件事：她正变得越来越挑剔，对什么事都挑剔，唯独对两个女婿例外；这情形怕是要一天天继续下去，而他必须设法锻炼自己去忍受。
 
-"我想这是个自然而然的过程，"她接着说，"可你应当努力——我是说，认真努力——在影响女儿们幸福的地方收敛一些。你对斯科特和路易太严了。年轻小伙子都有些愚蠢的虚荣心——当年你自己也不少。"
+「挑剔？」他放下鞋子，抬头看她。他心里一直搁着一件事：她正变得越来越挑剔，对什么事都挑剔，唯独对两个女婿例外；这情形怕是要一天天继续下去，而他必须设法锻炼自己去忍受。
 
-圣彼得坐着，两肘撑在膝上，身子前倾，心不在焉地摆弄浴袍上的流苏。"嗳，莉莲，我对这两个年轻人所施的耐心，比对我课堂里走过的成千上万个混小子加起来还多。我的忍让已经用力过度，泄了气啦。我的毛病就在这里。"
+「我想这是个自然而然的过程，」她接着说，「可你应当努力——我是说，认真努力——在影响女儿们幸福的地方收敛一些。你对斯科特和路易太严了。年轻小伙子都有些愚蠢的虚荣心——当年你自己也不少。」
 
-"哎呀，戈弗雷，你怎么对自己行为的判断力这么差？不过这会儿咱们不争了。你要换上晚餐外套吧？今晚可得尽量和气些、随和些。"
+圣彼得坐着，两肘撑在膝上，身子前倾，心不在焉地摆弄浴袍上的流苏。「嗳，莉莲，我对这两个年轻人所施的耐心，比对我课堂里走过的成千上万个混小子加起来还多。我的忍让已经用力过度，泄了气啦。我的毛病就在这里。」
+
+「哎呀，戈弗雷，你怎么对自己行为的判断力这么差？不过这会儿咱们不争了。你要换上晚餐外套吧？今晚可得尽量和气些、随和些。」
 
 ===Original===
 Half an hour later Mr. and Mrs. Scott McGregor and Mr. and Mrs. Louie Marsellus arrived, and soon after them the English scholar, Sir Edgar Spilling, so anxious to do the usual thing in America that he wore a morning street suit. He was a gaunt, rugged, large-boned man of fifty, with long legs and arms, a pear-shaped face, and a drooping, prewar moustache. His specialty was Spanish history, and he had come all the way to Hamilton, from his cousin's place in Saskatchewan, to enquire about some of Doctor St. Peter's "sources."
@@ -226,7 +233,8 @@ Half an hour later Mr. and Mrs. Scott McGregor and Mr. and Mrs. Louie Marsellus 
 Introductions over, it was the Professor's son-in-law, Louie Marsellus, who took Sir Edgar in hand. He remembered having met in China a Walter Spilling, who was, it turned out, a brother of Sir Edgar. Marsellus had also a brother there, engaged in the silk trade. They exchanged opinions on conditions in the Orient, while young McGregor put on his horn-rimmed spectacles and roamed restlessly up and down the library. The two daughters sat near their mother, listening to the talk about China.
 
 ===Chinese===
-半小时后，斯科特·麦格雷戈夫妇和路易·马塞勒斯夫妇到了，紧随其后的是英国学者埃德加·斯皮林爵士（Sir Edgar Spilling）——他太想在美国事事入乡随俗，竟穿了一身上街穿的日间常礼服。他是个五十岁的瘦长男人，骨架粗大结实，手脚都很长，脸呈梨形，唇上蓄着战前那种下垂的胡须。他专攻西班牙史，此番专程从他在萨斯喀彻温一位表亲的住处赶到汉密尔顿，是为请教圣彼得博士一些"史料来源"。
+
+半小时后，斯科特·麦格雷戈夫妇和路易·马塞勒斯夫妇到了，紧随其后的是英国学者埃德加·斯皮林爵士（Sir Edgar Spilling）——他太想在美国事事入乡随俗，竟穿了一身上街穿的日间常礼服。他是个五十岁的瘦长男人，骨架粗大结实，手脚都很长，脸呈梨形，唇上蓄着战前那种下垂的胡须。他专攻西班牙史，此番专程从他在萨斯喀彻温一位表亲的住处赶到汉密尔顿，是为请教圣彼得博士一些「史料来源」。
 
 介绍完毕，是教授的女婿路易·马塞勒斯主动张罗起斯皮林爵士。他记得在中国见过一位沃尔特·斯皮林，一问，原来是埃德加爵士的兄弟。马塞勒斯自己也有个兄弟在那边，做丝绸生意。两人交换着对东方局势的看法，年轻的麦格雷戈则戴上角质框眼镜，在书房里来来回回焦躁地踱步。两个女儿坐在母亲身边，听他们谈论中国。
 
@@ -252,9 +260,10 @@ Mrs. St. Peter frankly liked having a son-in-law who could tot up acquaintances 
 Marsellus, silenced during the soup, came in with a warm smile and a slight shrug of the shoulders. "Building is the word with us, Sir Edgar, my—oh, isn't it! My wife and I are in the throes of it. We are building a country house, rather an ambitious affair, out on the wooded shores of Lake Michigan. Perhaps you would like to run out in my car and see it? What are your engagements for tomorrow? I can take you out in half an hour, and we can lunch at the Country Club. We have a magnificent site; primeval forest behind us and the lake in front, with our own beach—my father-in-law, you must know, is a formidable swimmer. We've been singularly fortunate in our architect—a young Norwegian, trained in Paris. He's doing us a Norwegian manor house, very harmonious with its setting, just the right thing for rugged pine woods and high headlands."
 
 ===Chinese===
-"哦？那么要是我早两个星期凑巧过来，就碰不上你们在这儿了？不过，自己盖房子、照自己的心意布置，一定很有意思吧。"他应道。
 
-喝汤时被噤了声的马塞勒斯，此刻带着热切的微笑和微微一耸肩接口道。"盖房子这话对我们正合适，埃德加爵士，我——可不是嘛！我太太和我正为这事苦不堪言。我们正在盖一幢乡间别墅，相当气派的一个工程，就在密歇根湖林木葱茏的湖滨。您也许愿意坐我的汽车去看看？您明天有什么安排？我半小时就能把您送到那儿，咱们可以在乡村俱乐部吃午饭。我们的地段好极了：背后是原始森林，前面临湖，还有自家的沙滩——您要知道，我岳父可是位了不起的游泳健将。我们在建筑师人选上运气奇好——一个年轻的挪威人，在巴黎受过训练。他为我们设计的是一幢挪威式庄园住宅，与四周的环境十分协调，配那粗犷的松林和高峻的岬角正相宜。"
+「哦？那么要是我早两个星期凑巧过来，就碰不上你们在这儿了？不过，自己盖房子、照自己的心意布置，一定很有意思吧。」他应道。
+
+喝汤时被噤了声的马塞勒斯，此刻带着热切的微笑和微微一耸肩接口道。「盖房子这话对我们正合适，埃德加爵士，我——可不是嘛！我太太和我正为这事苦不堪言。我们正在盖一幢乡间别墅，相当气派的一个工程，就在密歇根湖林木葱茏的湖滨。您也许愿意坐我的汽车去看看？您明天有什么安排？我半小时就能把您送到那儿，咱们可以在乡村俱乐部吃午饭。我们的地段好极了：背后是原始森林，前面临湖，还有自家的沙滩——您要知道，我岳父可是位了不起的游泳健将。我们在建筑师人选上运气奇好——一个年轻的挪威人，在巴黎受过训练。他为我们设计的是一幢挪威式庄园住宅，与四周的环境十分协调，配那粗犷的松林和高峻的岬角正相宜。」
 
 ===Original===
 Sir Edgar seemed most willing to make this excursion, and allowed Marsellus to fix an hour, greatly to the surprise of McGregor, whose look at his wife implied that he entertained serious doubts whether this baronet with walrus moustaches amounted to much after all.
@@ -266,13 +275,14 @@ Mrs. St. Peter sighed. Scott and Kathleen had just glass-knobbed their new bunga
 "We've been extremely fortunate in getting all the little things right," Louie was gladly confiding to Sir Edgar. "There's really not a flaw in the conception. I can say that, because I'm a mere onlooker; the whole thing's been done by the Norwegian and my wife and Mrs. St. Peter. And," he put his hand down affectionately upon Mrs. St. Peter's bare arm, "*and* we've named our place! I've already ordered the house stationery. No, Rosamond, I won't keep our little secret any longer. It will please your father, as well as your mother. We call our place 'Outland,' Sir Edgar."
 
 ===Chinese===
+
 埃德加爵士似乎极愿意作这一趟出游，便任由马塞勒斯定下时辰，这倒叫麦格雷戈大感意外——他投向妻子的那一眼分明是说，他当真怀疑这位蓄着海象胡的从男爵究竟有多少分量。
 
-约定之后，路易转向圣彼得太太。"您也一起来吧，亲爱的？自从我们从芝加哥弄到那副精巧的铁艺门配件，您还没去看过呢。我们寻到了恰恰合适的一种铰链和门闩，埃德加爵士，又把其余的统统照它仿制。我们可不要那种殖民地式的玻璃门球！"
+约定之后，路易转向圣彼得太太。「您也一起来吧，亲爱的？自从我们从芝加哥弄到那副精巧的铁艺门配件，您还没去看过呢。我们寻到了恰恰合适的一种铰链和门闩，埃德加爵士，又把其余的统统照它仿制。我们可不要那种殖民地式的玻璃门球！」
 
 圣彼得太太叹了口气。斯科特和凯瑟琳刚把他们那幢新平房的门全装上了玻璃球，可她知道路易并非有意刺伤他们——是他那不顾前后的热心，常叫他说出些不识趣的话来。
 
-"我们在所有这些小事上一向运气极好，"路易正乐呵呵地向埃德加爵士吐露。"整个构想真可以说无懈可击。这话我说得出口，因为我不过是个旁观者；全靠那位挪威人、我太太和圣彼得太太一手操办。还有，"他亲昵地把一只手按在圣彼得太太裸露的手臂上，"我们还给我们的地方起了名字！家里的信纸我都已经订制好了。不，罗莎蒙德，我不愿再保守我们这点小秘密啦。这名字会让您父亲高兴，也会让您母亲高兴。我们把我们的地方叫做'奥特兰'（Outland），埃德加爵士。"
+「我们在所有这些小事上一向运气极好，」路易正乐呵呵地向埃德加爵士吐露。「整个构想真可以说无懈可击。这话我说得出口，因为我不过是个旁观者；全靠那位挪威人、我太太和圣彼得太太一手操办。还有，」他亲昵地把一只手按在圣彼得太太裸露的手臂上，「我们还给我们的地方起了名字！家里的信纸我都已经订制好了。不，罗莎蒙德，我不愿再保守我们这点小秘密啦。这名字会让您父亲高兴，也会让您母亲高兴。我们把我们的地方叫做『奥特兰』（Outland），埃德加爵士。」
 
 ===Original===
 He dropped the announcement and drew back. His mother-in-law rose to it—Spilling could scarcely be expected to understand.
@@ -282,11 +292,12 @@ He dropped the announcement and drew back. His mother-in-law rose to it—Spilli
 "Yes, isn't it? I knew that would go to your hearts." The Professor had expressed his emotion only by lifting his heavy, sharply uptwisted eyebrow. "Let me explain, Sir Edgar," Marsellus went on eagerly. "We have named our place for Tom Outland, a brilliant young American scientist and inventor, who was killed in Flanders, fighting with the Foreign Legion, the second year of the war, when he was barely thirty years of age. Before he dashed off to the front, this youngster had discovered the principle of the Outland vacuum, worked out the construction of the Outland engine that is revolutionizing aviation. He not only invented it, but, curiously enough for such a hotheaded fellow, had taken pains to protect it by patent. He had no time to communicate his discovery or to commercialize it—simply bolted to the front and left the most important discovery of his time to take care of itself."
 
 ===Chinese===
+
 他抛出这句话，随即退了一步。他的岳母应声接了上去——斯皮林恐怕是听不懂其中含义的。
 
-"多气派，路易！真是灵机一动的好主意。"
+「多气派，路易！真是灵机一动的好主意。」
 
-"可不是吗？我就知道这名字能打动你们的心。"教授表达自己情绪的方式，只是把那两道浓重、陡然上拧的眉毛抬了一抬。"让我给您解释一下，埃德加爵士，"马塞勒斯热切地接着说，"我们这个地方是为汤姆·奥特兰而命名的。他是一位才华横溢的美国青年科学家和发明家，战争第二年在弗兰德斯随外籍兵团作战时阵亡，当时年仅三十出头。这小伙子在奔赴前线之前，已经发现了奥特兰真空的原理，设计出了正在使航空业发生革命的奥特兰发动机的构造。他不仅发明了它，而且——对这样一个性子火爆的人来说倒是出奇地难得——还费心用专利把它保护起来。他没来得及公布自己的发现，也没来得及把它投入商业应用——便径直冲上了前线，把他那个时代最重要的一项发明丢在那里，听其自然。"
+「可不是吗？我就知道这名字能打动你们的心。」教授表达自己情绪的方式，只是把那两道浓重、陡然上拧的眉毛抬了一抬。「让我给您解释一下，埃德加爵士，」马塞勒斯热切地接着说，「我们这个地方是为汤姆·奥特兰而命名的。他是一位才华横溢的美国青年科学家和发明家，战争第二年在弗兰德斯随外籍兵团作战时阵亡，当时才刚满三十岁。这小伙子在奔赴前线之前，已经发现了奥特兰真空的原理，设计出了正在使航空业发生革命的奥特兰发动机的构造。他不仅发明了它，而且——对这样一个性子火爆的人来说倒是出奇地难得——还费心用专利把它保护起来。他没来得及公布自己的发现，也没来得及把它投入商业应用——便径直冲上了前线，把他那个时代最重要的一项发明丢在那里，听其自然。」
 
 ===Original===
 Sir Edgar, fork arrested, looked a trifle dazed. "Am I to understand that you are referring to the inventor of the Outland engine?"
@@ -296,9 +307,10 @@ Louie was delighted. "Exactly that! Of course you would know all about it. My wi
 While Louie paused long enough to have some intercourse with the roast before it was taken away, Sir Edgar remarked that he himself had been in the Air Service during the war, in the construction department, and that it was most extraordinary to come thus by chance upon the genesis of the Outland engine.
 
 ===Chinese===
-埃德加爵士餐叉停在半空，神情有几分发怔。"我是否可以理解为，您指的就是那位奥特兰发动机的发明者？"
 
-路易喜出望外。"正是！您当然对此了如指掌。我太太当年就是小奥特兰的未婚妻——实际上可说是他的遗孀。他去法国之前立下了一份有利于她的遗嘱；他实在没有一个在世的亲人了。临近战争结束时，我们才开始意识到奥特兰在其实验室里所做的工作的重要性——我本行是电气工程师。我们请了专家协助，把那构想从实验室搬进了实业界。所带来的经济收益，过去和现在当然都颇为可观。"
+埃德加爵士餐叉停在半空，神情有几分发怔。「我是否可以理解为，您指的就是那位奥特兰发动机的发明者？」
+
+路易喜出望外。「正是！您当然对此了如指掌。我太太当年就是小奥特兰的未婚妻——实际上可说是他的遗孀。他去法国之前立下了一份有利于她的遗嘱；他实在没有一个在世的亲人了。临近战争结束时，我们才开始意识到奥特兰在其实验室里所做的工作的重要性——我本行是电气工程师。我们请了专家协助，把那构想从实验室搬进了实业界。所带来的经济收益，过去和现在当然都颇为可观。」
 
 路易趁空停下，赶在被撤走之前对付了一阵那道烤肉。埃德加爵士则说起自己战时也在航空兵部队服役，在制造部门，能这样偶然地撞见奥特兰发动机的起源，实在非同寻常。
 
@@ -308,9 +320,10 @@ While Louie paused long enough to have some intercourse with the roast before it
 "Even Rosamond," murmured McGregor, his eyes upon his cool green salad. He was struggling with a desire to shout to the Britisher that Marsellus had never so much as seen Tom Outland, while he, McGregor, had been his classmate and friend.
 
 ===Chinese===
-"您要知道，"路易对他说，"奥特兰从这件事里得到的，除了死亡和荣誉之外别无所有。我们自然觉得亏欠得厉害。我们觉得，自己一生头一桩本分，就是照他生前所希望的那样去使用那笔钱——我们已在他自己的这所大学里设立了奖学金，诸如此类。而我们的房子，我们希望把它当作某种纪念他的所在。如果大学方面允许，我们打算把他的实验室整个搬到那里去——连他工作用过的全部仪器。我们还专门设了一间屋子，安放他的藏书和画像。等他的科学家同仁到汉密尔顿来寻访他、打听他的事迹——他们眼下已经在这样做了——在奥特兰，他们将找到他的书籍和仪器，找到他全部灵感的源头。"
 
-"连罗莎蒙德也是。"麦格雷戈喃喃道，眼睛盯着自己那盘清凉的绿色沙拉。他正强忍着一股冲动，想对那个英国人嚷出真相：马塞勒斯连见都没见过汤姆·奥特兰，而他麦格雷戈，才是奥特兰的同窗与挚友。
+「您要知道，」路易对他说，「奥特兰从这件事里得到的，除了死亡和荣誉之外别无所有。我们自然觉得亏欠得厉害。我们觉得，自己一生头一桩本分，就是照他生前所希望的那样去使用那笔钱——我们已在他自己的这所大学里设立了奖学金，诸如此类。而我们的房子，我们希望把它当作某种纪念他的所在。如果大学方面允许，我们打算把他的实验室整个搬到那里去——连他工作用过的全部仪器。我们还专门设了一间屋子，安放他的藏书和画像。等他的科学家同仁到汉密尔顿来寻访他、打听他的事迹——他们眼下已经在这样做了——在奥特兰，他们将找到他的书籍和仪器，找到他全部灵感的源头。」
+
+「连罗莎蒙德也是。」麦格雷戈喃喃道，眼睛盯着自己那盘清凉的绿色沙拉。他正强忍着一股冲动，想对那个英国人嚷出真相：马塞勒斯连见都没见过汤姆·奥特兰，而他麦格雷戈，才是奥特兰的同窗与挚友。
 
 ===Original===
 Sir Edgar was as much interested as he was mystified. He had come here to talk about manuscripts shut up in certain mouldering monasteries in Spain, but he had almost forgotten them in the turn the conversation had taken. He was genuinely interested in aviation and all its problems. He asked few questions, and his comments were almost entirely limited to the single exclamation, "Oh!" But this, from his lips, could mean a great many things; indifference, sharp interrogation, sympathetic interest, the nervousness of a modest man on hearing disclosures of a delicately personal nature. McGregor, before the others had finished dessert, drew a big cigar from his pocket and lit it at one of the table candles, as the horridest thing he could think of to do.
@@ -318,9 +331,10 @@ Sir Edgar was as much interested as he was mystified. He had come here to talk a
 When they left the dining-room, St. Peter, who had scarcely spoken during dinner, took Sir Edgar's arm and said to his wife: "If you will excuse us, my dear, we have some technical matters to discuss." Leading his guest into the library, he shut the door.
 
 ===Chinese===
-埃德加爵士既觉着迷，又觉困惑。他本是来谈论那些封存在西班牙某些霉朽修道院里的手稿的，可话头一转，他几乎把它们忘了个干净。他对航空及与之相关的一切问题都怀着由衷的兴趣。他很少发问，他的评语也几乎只限于一声惊叹："哦！"可这一声"哦"，从他的唇间说出来，却能意味着许多种意思：淡漠、锐利的诘问、感同身受的关切，或是一个谦逊的人在听到涉及私密之事时的局促。其余人还没用完甜点，麦格雷戈已从口袋里掏出一支大雪茄，就着桌上一支蜡烛点燃了——这是他能想到的最煞风景的一招。
 
-离开餐厅时，整晚晚餐上几乎没怎么开口的圣彼得，挽起埃德加爵士的胳膊，对妻子说："亲爱的，失陪了，我们有些学术上的事要谈。"他把客人领进书房，随手关上了门。
+埃德加爵士既觉着迷，又觉困惑。他本是来谈论那些封存在西班牙某些霉朽修道院里的手稿的，可话头一转，他几乎把它们忘了个干净。他对航空及与之相关的一切问题都怀着由衷的兴趣。他很少发问，他的评语也几乎只限于一声惊叹：「哦！」可这一声「哦」，从他的唇间说出来，却能意味着许多种意思：淡漠、锐利的诘问、感同身受的关切，或是一个谦逊的人在听到涉及私密之事时的局促。其余人还没用完甜点，麦格雷戈已从口袋里掏出一支大雪茄，就着桌上一支蜡烛点燃了——这是他能想到的最煞风景的一招。
+
+离开餐厅时，整晚晚餐上几乎没怎么开口的圣彼得，挽起埃德加爵士的胳膊，对妻子说：「亲爱的，失陪了，我们有些学术上的事要谈。」他把客人领进书房，随手关上了门。
 
 ===Original===
 Marsellus looked distinctly disappointed. He stood gazing wistfully after them, like a little boy told to go to bed. Louie's eyes were vividly blue, like hot sapphires, but the rest of his face had little colour—he was a rather mackerel-tinted man. Only his eyes, and his quick, impetuous movements, gave out the zest for life with which he was always bubbling. There was nothing Semitic about his countenance except his nose—that took the lead. It was not at all an unpleasing feature, but it grew out of his face with masterful strength, well-rooted, like a vigorous oak-tree growing out of a hillside.
@@ -330,11 +344,12 @@ Mrs. St. Peter, always concerned for Louie, asked him to come and look at the ne
 McGregor was left with the two sisters. "Outland, outlandish!" he muttered, while he fumbled about for an ashtray. Rosamond pretended not to hear him, but the dusky red on her cheeks crept a little farther toward her ears.
 
 ===Chinese===
+
 马塞勒斯明显地露出失望之色。他站在那里，怅然地望着他们的背影，活像一个被吩咐去睡觉的小男孩。路易的眼睛是鲜亮的蓝色，像灼热的蓝宝石，可他脸上其余部分却没多少血色——他是个略带鲭鱼般青黑色调的男人。唯有那双眼睛，和他那敏捷、急促的举动，泄露着他身上始终汩汩涌动的对生活的热切。他的容貌上没有什么闪族特征，除了那只鼻子——鼻子倒是当仁不让。这倒绝非一个惹人厌的特征，它只是以一种强悍的力量从他的脸上长出来，根基深厚，好似一株茁壮的橡树从山坡上长出。
 
 圣彼得太太一向关心路易，便请他过去看看她卧室里那块新地毯。这一下又叫他来了精神；他挽起她的手臂，两人一同上了楼。
 
-麦格雷戈和两姐妹留了下来。"奥特兰，奥特兰ish（古怪）！"他咕哝着，手忙脚乱地四处找烟灰缸。罗莎蒙德装作没听见，可她双颊上那片暗红却悄悄朝耳根蔓延开去。
+麦格雷戈和两姐妹留了下来。「奥特兰，奥特兰式古怪（Outland, outlandish）！」他咕哝着，手忙脚乱地四处找烟灰缸。罗莎蒙德装作没听见，可她双颊上那片暗红却悄悄朝耳根蔓延开去。
 
 ===Original===
 "Remember, we are leaving early, Scott," said Kathleen. "You have to finish your editorial tonight."
@@ -350,15 +365,16 @@ Bang, bang!"
 He threw his cigar-end savagely into the fireplace. He knew that Rosamond detested his editorials and his jingles. She had fastidious taste in literature, like her mother—though he didn't think she had half the general intelligence of his wife. She also, now that she was Tom Outland's heir, detested to hear sums of money mentioned, especially small sums.
 
 ===Chinese===
-"别忘了，我们得早走，斯科特，"凯瑟琳说，"你今晚还得赶完那篇社论。"
 
-"你总不至于连晚上也逼着他干活吧？"罗莎蒙德问，"他难道有时不需要让脑子歇一歇？幽默这东西，总是自然流露出来的才好。"
+「别忘了，我们得早走，斯科特，」凯瑟琳说，「你今晚还得赶完那篇社论。」
 
-"嗳，这正是我的毛病，"斯科特向她保证，"要不是我死死把鼻子按在磨盘上，我就未免太'自然流露'，要说出大实话来，公众可受不了。我要赶完的倒不是社论，是我替报业 syndicate 写的那篇每日散文诗，能挣二十五块大洋。主旨是这样的：
+「你总不至于连晚上也逼着他干活吧？」罗莎蒙德问，「他难道有时不需要让脑子歇一歇？幽默这东西，总是自然流露出来的才好。」
 
-> '当你口袋里缺了银钱，心里头姑娘又太多，你骂归骂，也只得承认，这到底还是个顶呱呱的好世界。'
+「嗳，这正是我的毛病，」斯科特向她保证，「要不是我死死把鼻子按在磨盘上，我就未免太『自然流露』，要说出大实话来，公众可受不了。我要赶完的倒不是社论，是我替报业辛迪加写的那篇每日散文诗，能挣二十五块大洋。主旨是这样的：
 
-砰，砰！"
+> 『当你口袋里缺了银钱，心里头姑娘又太多，你骂归骂，也只得承认，这到底还是个顶呱呱的好世界。』
+
+砰，砰！「
 
 他把雪茄头狠狠地甩进壁炉。他知道罗莎蒙德厌恶他的社论和他的那些打油诗。她在文学上的趣味极为挑剔，像她母亲一样——不过他觉得，她的总见识还及不上他妻子的一半。况且她如今既是汤姆·奥特兰的继承人，也最讨厌听见人提起钱的数目，尤其是小数目。
 
@@ -366,7 +382,8 @@ He threw his cigar-end savagely into the fireplace. He knew that Rosamond detest
 After the good nights were said, and they were outside the front door, McGregor seized his wife's elbow and rushed her down the walk to the gate where his Ford was parked, breaking out in her ear as they ran: "Now what the hell is a virtual widow? Does he mean a virtuous widow, or the reverseous? Bang, bang!"
 
 ===Chinese===
-互道了晚安，走到大门外之后，麦格雷戈一把抓住妻子的胳膊，拽着她沿小径一路奔到停着他的福特车的大门边，一边跑一边冲着她的耳朵发作起来："他妈的，'实际上'的寡妇算什么玩意儿？他说的是'有德行'（virtuous）的寡妇呢，还是反着来的？砰，砰！"
+
+互道了晚安，走到大门外之后，麦格雷戈一把抓住妻子的胳膊，拽着她沿小径一路奔到停着他的福特车的大门边，一边跑一边冲着她的耳朵发作起来：「他妈的，『实际上』的寡妇算什么玩意儿？他说的是『有德行』（virtuous）的寡妇呢，还是反着来的？砰，砰！」
 
 ### III / III
 
@@ -392,6 +409,7 @@ She refilled his cup and handed it across the table. “Nice hands,” he murmur
 “Not quite yet. You never have time to talk to me. Just when did it begin, Godfrey, in the history of manners—that convention that if a man were pleased with his wife or his house or his success, he shouldn’t say so, frankly?” Mrs. St. Peter spoke thoughtfully, as if she had considered this matter before.
 
 ===Chinese===
+
 第二天早晨，圣彼得醒来，心里巴不得有人连人带床垫把他从新宅搬回旧屋去。可这天是星期日，每逢这一天，他妻子总陪他一起用早餐。躲是躲不过去的；他们总要在餐桌上见面。
 他走进餐厅时，莉莲（Lillian）已在桌旁坐着，坐在渗滤式咖啡壶后面。「早安，戈弗雷。昨夜睡得好么？」她的语气里隐隐透着一层意思——他根本不配睡得好。
 「好极了。你呢？」
@@ -408,8 +426,8 @@ She refilled his cup and handed it across the table. “Nice hands,” he murmur
 圣彼得太太若有所思地皱起眉头。「我就知道你不会喜欢，可他们那么高兴，他们的用意又那么慷慨——」
 「得了吧，奥特兰用不着他们的慷慨！他们已经把他本该有的一切都拿去了，他们至少该做的，就是对此闭口不谈，别把他连骨头都化为他们个人的一份资产。归根结底，亲爱的：一个人要么喜欢华丽做作的派头，要么不喜欢。你自己从前也不喜欢的。再给我一点咖啡，好么？」
 她替他续上咖啡，隔着桌子递过来。「一双手真好看，」他接过杯子，挑剔地端详着它们，低声说，「总是这么好看的一双手。」
-「谢谢。我厌恶那种华而不实，是当它被打起来掩饰某种欠缺、顶替某种东西的时候。我从没厌恶过它出于生命力充沛的时候。那不叫华而不实，那不过是浓烈的色彩。」
-「很好；有些人就是不喜欢浓烈的色彩。那会叫他们疲倦。」他叠好餐巾。「现在我得上楼去伏案了。」
+「谢谢。我厌恶那种华而不实，是当它被刻意鼓捣出来掩饰某种欠缺、顶替某种东西的时候。我从没厌恶过它出于生命力充沛的时候。那不叫华而不实，那不过是浓烈的色彩。」
+「很好；有些人就是不喜欢浓烈的色彩。那会叫他们疲倦。」他叠好餐巾。「现在我得去伏案了。」
 「先别急。你从来就没工夫和我说说话。戈弗雷，到底是什么时候、在礼节史上是怎么开始的——那条规矩：一个男人若是对自己的妻子、自己的房子、自己的成就满意，就不该坦白说出来？」圣彼得太太若有所思地说着，仿佛这件事她早就琢磨过。
 
 ===Original===
@@ -496,7 +514,8 @@ St. Peter waved his hand with a gesture of negation, and detained the churchgoer
 When young Langtry first came there, his specialty was supposed to be American history. His uncle was president of the board of regents, and very influential in State politics; the institution had to look to him, indeed, to get its financial appropriations passed by the Legislature. Langtry was a Tory in his point of view, and was considered very English in his tone and manner. His lectures were dull, and the students didn’t like him. Every inducement was offered to make his courses popular. Liberal credits were given for collateral reading. A student could read almost anything that had ever been written in the United States and get credit for it in American history. He could charge up the time spent in perusing *The Scarlet Letter* to Colonial history, and *Tom Sawyer* to the Missouri Compromise, it was said. St. Peter openly criticized these lax methods, both to the faculty and to the regents. Naturally, “Madame Langtry” paid him out. During the Professor’s second Sabbatical year in Spain, Horace and his uncle together very nearly got his department away from him. They worked so quietly that it was only at the eleventh hour that St. Peter’s old students throughout the State got wind of what was going on, dropped their various businesses and professions for a few days, and came up to the capital in dozens and saved his place for him. The opposition had been so formidable that when it came time for his third year away, the Professor had not dared ask for it, but had taken an extension of his summer vacation instead. The fact that he was carrying on another line of work than his lectures, and was publishing books that weren’t strictly textbooks, had been used against him by Langtry’s uncle.
 
 ===Chinese===
-小朗特里初来乍到时，他的专长据说还是美国史。他伯父是评议会主席，在本州政坛颇有势力；学校要使自己的经费拨款在州议会通过，的确还得仰仗他。朗特里的立场是个托利党人，谈吐举止都被认为非常英国派。他的讲课乏味得很，学生们都不喜欢他。校方千方百计使他的课变得受欢迎。课外阅读被给予宽厚的学分。一个学生几乎可以读遍美国有史以来写过的一切，把它算作美国史的学分。据说，他可以把啃《红字》（*The Scarlet Letter*）的时间记到殖民史的账上，把《汤姆·索亚历险记》（*Tom Sawyer*）记到密苏里妥协案的账上。圣彼得曾当着全体教员的面、也当着评议员的面，公开批评过这些松松垮垮的做法。自然，这位「朗特里夫人」是要报复的。教授第二次到西班牙休学那年，霍勒斯和他伯父两人差点把他的系从他手里夺走。他们干得悄无声息，直到最后一刻，圣彼得遍布全州的老学生们才嗅出风声，纷纷丢下各自的生意和营生几天，成打地赶到州首府来，才替他保住了位子。那次反对的声势之猛烈，到了他第三个该休学年的当口，教授竟不敢再开口申请，只好改请一段延长的暑假来代替。他除了讲义之外还在从事另一条线的工作、所出版的书又不严格算是教科书，这一事实也被朗特里的伯父拿来当作反对他的把柄。
+
+小朗特里初来乍到时，他的专长据说还是美国史。他伯父是评议会主席，在本州政坛颇有势力；学校要使自己的经费拨款在州议会通过，的确还得仰仗他。朗特里在立场上是个托利党人，谈吐举止都被认为非常英国派。他的讲课乏味得很，学生们都不喜欢他。校方千方百计使他的课变得受欢迎。课外阅读被给予宽厚的学分。一个学生几乎可以读遍美国有史以来写过的一切，把它算作美国史的学分。据说，他可以把啃《红字》（*The Scarlet Letter*）的时间记到殖民史的账上，把《汤姆·索亚历险记》（*Tom Sawyer*）记到密苏里妥协案的账上。圣彼得曾当着全体教员的面、也当着评议员的面，公开批评过这些松松垮垮的做法。自然，这位「朗特里夫人」是要报复的。教授第二次到西班牙休学那年，霍勒斯和他伯父两人差点把他的系从他手里夺走。他们干得悄无声息，直到最后一刻，圣彼得遍布全州的老学生们才嗅出风声，纷纷丢下各自的生意和营生几天，成打地赶到州首府来，才替他保住了位子。那次反对的声势之猛烈，到了他第三个该休学年的当口，教授竟不敢再开口申请，只好改请一段延长的暑假来代替。他除了讲义之外还在从事另一条线的工作、所出版的书又不严格算是教科书，这一事实也被朗特里的伯父拿来当作反对他的把柄。
 
 ===Original===
 As Langtry felt that the unpopularity of his course was due to his subject, a new chair was created for him. There couldn’t be two heads in European history, so the board of regents made for him a chair of Renaissance history, or, as St. Peter said, a Renaissance chair of history. Of late years, for reasons that had not much to do with his lectures, Langtry had prospered better. To the new generations of country and village boys now pouring into the university in such large numbers, Langtry had become, in a curious way, an instructor in manners—what is called an “influence.” To the football-playing farmer boy who had a good allowance but didn’t know how to dress or what to say, Langtry looked like a shortcut. He had several times taken parties of undergraduates to London for the summer, and they had come back wonderfully brushed up. He introduced a very popular fraternity into the university, and its members looked after his interests, as did its affiliated sorority. His standing on the faculty was now quite as good as St. Peter’s own, and the Professor wondered what Langtry still had to be sore about.
@@ -542,11 +561,12 @@ Rosamond smiled, unconvinced. "Papa, don't joke with me. I've come to talk about
 "Oh, yes, I am when you're sarcastic. You musn't be today, please. Louie and I have often talked this over. We feel strongly about it. He's often been on the point of blurting out with it, but I've curbed him. You don't always approve of Louie and me. Of course it was only Louie's energy and technical knowledge that ever made Tom's discovery succeed commercially, but we don't feel that we ought to have all the returns from it. We think you ought to let us settle an income on you, so that you could give up your university work and devote all your time to writing and research. That is what Tom would have wanted."
 
 ===Chinese===
+
 「奥古斯塔那些旧东西东一件西一件的，还有那些落满灰的旧模型？她怎么不至少把它们从您这儿搬走呢？」
 「嗳，它们凭着多年的老资格，有权待在这儿。这也是它们的屋子。我可不想在去湖边那条路上的哪个垃圾堆里撞见它们。它们让我想起你们还是小姑娘的那些年，你们头一回赴宴的礼服夜里常常挂在它们身上，我就在那时干活。」
 罗莎蒙德笑了笑，并不信服。「爸爸，别同我打趣了。我来是要谈一件正经事的，很难开口。您知道，我有点儿怕您。」她垂下那双幽幽的、迷人的眼睛。
 「怕我？哪里话！」
-「哦，是的，您讽刺人的时候我就怕。今天请您千万别这样。路易和我常商量这件事。我们心里很过意不去。他好几次差点要脱口而出，都被我拦住了。您并不总是赞同路易和我。固然，汤姆那项发现能在商业上办成，靠的全是路易的精力和专门知识，可我们并不觉得这笔进益全该归我们。我们想，您该让我们给您定一笔年金，这样您就可以辞去大学的差事，把全部时间用在写作和研究上。这也是汤姆所愿意的。」
+「哦，是的，您讽刺人的时候我就怕。今天请您千万别这样。路易和我常商量这件事。我们对此看得很重。他好几次差点要脱口而出，都被我拦住了。您并不总是赞同路易和我。固然，汤姆那项发现能在商业上办成，靠的全是路易的精力和专门知识，可我们并不觉得这笔进益全该归我们。我们想，您该让我们给您定一笔年金，这样您就可以辞去大学的差事，把全部时间用在写作和研究上。这也是汤姆所愿意的。」
 
 ===Original===
 St. Peter rose quickly, with the light, supple spring he had when he was very nervous, crossed to the window, wide on its hook, and half closed it. "My dear daughter," he said decisively, when he had turned round to her, "I couldn't possibly take any of Outland's money."
@@ -579,7 +599,8 @@ His daughter looked perplexed and a little resentful.
 "You had no choice. For you it was settled by his own hand. Your bond with him was social, and it follows the laws of society, and they are based on property. Mine wasn't, and there was no material clause in it. He empowered you to carry out all his wishes, and I realize that you have responsibilities—but none toward me. There is Rodney Blake, of course, if he should ever turn up. You keep up some search for him?"
 
 ===Chinese===
-她父亲又站了起来，带着那种戒备的、紧张的动作。「一句话说完，罗莎蒙德，你要明白：他欠我的，并不比欠他的更多。再没有什么比这更叫我痛心了——听见我家里的什么人说着话，仿佛我们对那个年轻人做过什么了不起的事，造就了他，成全了他似的。我教了一辈子的书，只遇见过一颗非凡的头脑；若非如此，我大好的年华便几乎算是虚掷了。至于我和汤姆·奥特兰之间，决不能有钱的问题。我说不清自己对此究竟是怎样的感觉，可那样做，总好像会损毁我对他的回忆，会让我生命中那段插曲，也像别的种种一样变得平庸无奇。而那于我将是一大损失。我拒绝你的提议，纯粹是出于自私；我与奥特兰的友谊，是我唯一不肯被译成庸俗文字的一件事。」
+
+她父亲又站了起来，带着那种戒备的、紧张的动作。「一句话说完，罗莎蒙德，你要明白：他欠我的，并不比我欠他的更多。再没有什么比这更叫我痛心了——听见我家里的什么人说着话，仿佛我们对那个年轻人做过什么了不起的事，造就了他，成全了他似的。我教了一辈子的书，只遇见过一颗非凡的头脑；若非如此，我大好的年华便几乎算是虚掷了。至于我和汤姆·奥特兰之间，决不能有钱的问题。我说不清自己对此究竟是怎样的感觉，可那样做，总好像会损毁我对他的回忆，会让我生命中那段插曲，也像别的种种一样变得平庸无奇。而那于我将是一大损失。我拒绝你的提议，纯粹是出于自私；我与奥特兰的友谊，是我唯一不肯被译成庸俗文字的一件事。」
 他女儿一脸茫然，又带着几分怨气。
 「有时候，」她低声说，「我觉得您是认为，连我也不该收下那笔钱。」
 「你别无选择。对你而言，那是他亲手定的。你与他的纽带是世间的纽带，遵循世间的法则，而这些法则，是以财产为根基的。我与他的纽带不是那样，其中并无任何物质的条款。他授权你替他实现所有的心愿，我也明白你有你的责任——可这些责任里，没有一桩是对着我的。当然，还有罗德尼·布雷克（Rodney Blake），万一他哪天露面的话。你们还在四处找他？」
@@ -605,8 +626,9 @@ He didn't in the least understand his older daughter. Not that he pretended to u
 She had been much quicker at her lessons than Rosie, and very clever at watercolour portrait sketches. She had done several really good likenesses of her father—one, at least, was the man himself. With her mother she had no luck. She tried again and again, but the face was always hard, the upper lip longer than it seemed in life, the nose long and severe, and she made something cold and plaster-like of Lillian's beautiful complexion. "No, I don't see Mamma like that," she used to say, throwing out her chin. "Of course I don't! It just comes like that." She had done many heads of her sister, all very sentimental and curiously false, though Louie Marsellus protested to like them. Her drawing-teacher at the university had urged Kathleen to go to Chicago and study in the life classes at the Art Institute, but she said resolutely: "No, I can't really do anybody but Papa, and I can't make a living painting him."
 
 ===Chinese===
+
 他一点也不了解他的大女儿。倒不是他自称了解凯瑟琳（Kathleen）；可他通常总能料到她对事情会怎么想，而且她一向似乎比罗莎蒙德更需要他的庇护。她在大学念书那会儿，他偶尔会看见她独自穿过校园，低着头、缩着肩顶着风走，暖手筒贴着脸，窄窄的裙子紧紧贴在身上。她那急急的步子、那神气地微微昂起的小脑袋里，有一种太倔强、太「我自个儿能行」的东西；他不喜欢这样，心里忽然一阵酸。他总是喊住她，赶上她，硬让她挽上自己的臂膀，乖乖顺顺的。
-她做功课比罗西快得多，画水彩人像速写也十分灵巧。她给父亲画过几幅着实传神的像——至少有一幅，画的就是他本人。给母亲画像时，她却怎么也不走运。她一试再试，可那张脸总是画得生硬，上唇比本人看着长，鼻子又长又严厉，把莉莲（Lillian）那美丽的肤色画得有些冰冷、像石膏似的。「不，我眼里的妈妈不是那样的，」她常常扬起下巴说，「当然不是！它就是画成这样。」她给姐姐画过许多头像，幅幅多愁善感，又古怪地失真，尽管路易斯·马塞勒斯（Louie Marsellus）一口咬定说他喜欢。她在大学的绘画老师曾劝凯瑟琳到芝加哥去，进艺术学院的写生班学习，可她坚决地说：「不，除了爸爸，我谁也真画不好，而靠画爸爸是养不活自己的。」
+她做功课比罗西快得多，画水彩人像速写也十分灵巧。她给父亲画过几幅着实传神的像——至少有一幅，画的就是他本人。给母亲画像时，她却怎么也不走运。她一试再试，可那张脸总是画得生硬，上唇比本人看着长，鼻子又长又严厉，把莉莲（Lillian）那美丽的肤色画得有些冰冷、像石膏似的。「不，我眼里的妈妈不是那样的，」她常常扬起下巴说，「当然不是！它就是画成这样。」她给姐姐画过许多头像，幅幅多愁善感，又古怪地失真，尽管路易·马塞勒斯（Louie Marsellus）一口咬定说他喜欢。她在大学的绘画老师曾劝凯瑟琳到芝加哥去，进艺术学院的写生班学习，可她坚决地说：「不，除了爸爸，我谁也真画不好，而靠画爸爸是养不活自己的。」
 
 ===Original===
 "The only unusual thing about Kitty," her father used to tell his friends, "is that she doesn't think herself a bit unusual. Nowadays the girls in my classes who have a spark of aptitude for anything seem to think themselves remarkable."
@@ -642,7 +664,8 @@ They entered and went along the hall until they came to number 17; the door was 
 "Moses learned the importance of that in the Egyptian court, and when he wanted to make a population of slaves into an independent people in the shortest possible time, he invented elaborate ceremonials to give them a feeling of dignity and purpose. Every act had some imaginative end. The cutting of the finger nails was a religious observance. The Christian theologians went over the books of the Law, like great artists, getting splendid effects by excision. They reset the stage with more space and mystery, throwing all the light upon a few sins of great dramatic value—only seven, you remember, and of those only three that are perpetually enthralling. With the theologians came the cathedral-builders; the sculptors and glassworkers and painters. They might, without sacrilege, have changed the prayer a little and said, Thy will be done in art, as it is in heaven. How can it be done anywhere else as it is in heaven? But I think the hour is up. You might tell me next week, Miller, what you think science has done for us, besides making us very comfortable."
 
 ===Chinese===
-「摩西在埃及宫廷里学到了这一层的要紧，所以当他要在最短的时间里把一群奴隶变成一个独立的民族，他发明了繁复的仪典，好让他们生出尊严和目标之感。每一个举动都有一个想象的归宿。剪指甲都是一桩宗教的仪节。基督教的神学家们重新审阅律法书，像大艺术家那样，靠删削取得辉煌的效果。他们重新搭起舞台，留出更多的空间和神秘，把所有的光都打在几桩极具戏剧价值的罪上——只有七桩，你记得，而其中真正永远叫人着迷的，只有三桩。和神学家们一同到来的，是大教堂的建造者，是雕刻匠、镶嵌玻璃的工匠和画师们。他们原可以不算亵渎地把那句祷词改上一改，说：愿你的旨意行在地上，如同行在艺术里，正如行在天上。除了像在天上那样，它又怎能在别处行得出来呢？不过我想，时辰到了。下星期你可以告诉我，米勒，除开让我们过得十分舒服这一层之外，你以为科学究竟为我们做了些什么。」
+
+「摩西在埃及宫廷里学到了这一层的要紧，所以当他要在最短的时间里把一群奴隶变成一个独立的民族，他发明了繁复的仪典，好让他们生出尊严和目标之感。每一个举动都有一个想象的归宿。剪指甲都是一桩宗教的仪节。基督教的神学家们重新审阅律法书，像大艺术家那样，靠删削取得辉煌的效果。他们重新搭起舞台，留出更多的空间和神秘，把所有的光都打在几桩极具戏剧价值的罪上——只有七桩，你记得，而其中真正永远叫人着迷的，只有三桩。和神学家们一同到来的，是大教堂的建造者，是雕刻匠、镶嵌玻璃的工匠和画师们。他们原可以不算亵渎地把那句祷词改上一改，说：愿你的旨意行在艺术里，如同行在天上。除了像在天上那样，它又怎能在别处行得出来呢？不过我想，时辰到了。下星期你可以告诉我，米勒，除开让我们过得十分舒服这一层之外，你以为科学究竟为我们做了些什么。」
 
 ===Original===
 As the young men filed out of the room, Mrs. St. Peter and McGregor went in.
@@ -677,8 +700,9 @@ By five o'clock St. Peter and McGregor were dressed and lying on the sand, their
 "Well, you surely don't like the idea, do you?"
 
 ===Chinese===
+
 到了五点钟，圣彼得和麦格雷戈已经穿好衣裳，躺在沙地上，把大衣裹在身上，抽着烟。斯科特忽然轻声笑了起来。
-「哦，教授，您认识您那位英国朋友，埃德加·斯皮林爵士（Sir Edgar Spilling）吧？我在您家见到他的第二天，他跑到我在《先驱报》（*Herald*）的办公室来，要打听一些您过于谦虚、不肯告诉他的情况。他临走时，站着端详我书桌上方挂着的一张格言牌子——『别敲打』（**Don't Knock**）——说道：『我可否请问，您为什么不把这张告示贴在门的外面？我没看出还有什么别的办法进来。』他们就是开不了窍，是不是？他其实是去看马塞勒斯那处宅子的——好像挺感兴趣。博士，您就由着他们用汤姆的名字来给那地方命名么？」
+「哦，教授，您认识您那位英国朋友，埃德加·斯皮林爵士（Sir Edgar Spilling）吧？我在您家见到他的第二天，他跑到我在《先驱报》（*Herald*）的办公室来，要打听一些您过于谦虚、不肯告诉他的情况。他临走时，站着端详我书桌上方挂着的一张格言牌子——『勿敲』（**Don't Knock**，意为莫发牢骚，字面作勿敲门）——说道：『我可否请问，您为什么不把这张告示贴在门的外面？我没看出还有什么别的办法进来。』他们就是开不了窍，是不是？他其实是去看马塞勒斯那处宅子的——好像挺感兴趣。博士，您就由着他们用汤姆的名字来给那地方命名么？」
 「我亲爱的孩子，我怎么拦得住呢？」
 「嗯，您当然不喜欢这主意，是吧？」
 
@@ -687,8 +711,9 @@ The Professor lit another cigarette and was a long while about it. When he had g
 "I get you. Sorry he riles me so. I always say it shan't occur the next time, but it does." Scott took out his pipe and lay silent for a time, looking at the gold glow burning on the water and on the wings of the gulls as they flew by. His expression was wistful, rather mournful. He was a good-looking fellow, with sunburned blond hair, splendid teeth, attractive eyes that usually frowned a little unless he was laughing outright, a small, prettily cut mouth, restless at the corners. There was something moody and discontented about his face. The Professor had a great deal of sympathy for him; Scott was too good for his work. He had been delighted when his daily poem and his "uplift" editorials first proved successful, because that enabled him to marry. Now he could sell as many good-cheer articles as he had time to write, on any subject, and he loathed doing them. Scott had early picked himself out to do something very fine, and he felt that he was wasting his life and his talents. The new group of poets made him angry. When a new novel was discussed seriously by his friends, he was perfectly miserable. St. Peter knew that the poor boy had seasons of desperate unhappiness. His disappointed vanity ate away at his vitals like the Spartan boy's wolf, and only the deep lines in his young forehead and the twitching at the corners of his mouth showed that he suffered.
 
 ===Chinese===
+
 教授又点了一支烟，点了好半天。等烟点着了，他撑起一只胳膊肘侧过身来，看着麦格雷戈。「斯科特，你总该明白，我没法对路易提出什么建议。他这人前后如一，再一致不过。他比我慷慨得多，也比我热心公益得多，我的偏好在他看来一定是莫名其妙。我也没法那么得体地当着你的面，对他的事发表什么意见。」
-「我明白。可惜他老把我惹毛。我总说下回决不再这样了，可还是这样。」斯科特掏出烟斗，躺着沉默了一阵，望着金色的光在水面上、在飞过的海鸥翅膀上燃烧。他神情里有一种怅惘，近乎哀伤。他是个相貌好看的青年，一头晒褪了色的金发，一口漂亮的牙齿，一双迷人的眼睛——除非他正在哈哈大笑，否则那双眼睛总微微皱着眉；一张小小的、轮廓秀气的嘴，嘴角总有些不安分。他脸上有一种阴郁的、不满足的东西。教授对他怀着深深的同情；斯科特干他这行，实在是大材小用。当初他每天一首的诗和他那些『振奋人心』的社论头一回证明是成功的，他高兴极了，因为那笔收入使他得以成婚。如今，只要他有时间写，不论什么题目，他想要卖多少篇『皆大欢喜』的应景文章都卖得出去，可他厌恶写这些东西。斯科特早就把自己挑出来，要干一件非常漂亮的事，而此刻他觉得，他正在虚掷自己的生命与才华。新出的一拨诗人让他恼怒。当朋友们郑重其事地讨论一本新小说时，他便痛苦万分。圣彼得知道，这可怜的孩子有那种走投无路般不快的时令。他那受挫的虚荣心，像斯巴达男孩怀里的那只狼一样，啃啮着他的脏腑，而只有他年轻额头上那些深深的皱纹、嘴角那微微抽动，才显出他在受苦。
+「我明白。可惜他老把我惹毛。我总说下回决不再这样了，可还是这样。」斯科特掏出烟斗，躺着沉默了一阵，望着金色的光在水面上、在飞过的海鸥翅膀上燃烧。他神情里有一种怅惘，近乎哀伤。他是个相貌好看的青年，一头晒褪了色的金发，一口漂亮的牙齿，一双迷人的眼睛——除非他正在哈哈大笑，否则那双眼睛总微微皱着眉；一张小小的、轮廓秀气的嘴，嘴角总有些不安分。他脸上有一种阴郁的、不满足的东西。教授对他怀着深深的同情；斯科特干他这行，实在是大材小用。当初他每天一首的诗和他那些「振奋人心」的社论头一回证明是成功的，他高兴极了，因为那笔收入使他得以成婚。如今，只要他有时间写，不论什么题目，他想要卖多少篇「皆大欢喜」的应景文章都卖得出去，可他厌恶写这些东西。斯科特早就把自己挑出来，要干一件非常漂亮的事，而此刻他觉得，他正在虚掷自己的生命与才华。新出的一拨诗人让他恼怒。当朋友们郑重其事地讨论一本新小说时，他便痛苦万分。圣彼得知道，这可怜的孩子有那种走投无路般不快的时令。他那受挫的虚荣心，像斯巴达男孩怀里的那只狼一样，啃啮着他的脏腑，而只有他年轻额头上那些深深的皱纹、嘴角那微微抽动，才显出他在受苦。
 
 ===Original===
 Not long ago, when the students were giving an historical pageant to commemorate the deeds of an early French explorer among the Great Lakes, they asked St. Peter to do a picture for them, and he had arranged one which amused him very much, though it had nothing to do with the subject. He posed his two sons-in-law in a tapestry-hung tent, for a conference between Richard Plantagenet and the Saladin, before the walls of Jerusalem. Marsellus, in a green dressing-gown and turban, was seated at a table with a chart, his hands extended in reasonable, patient argument. The Plantagenet was standing, his plumed helmet in his hand, his square yellow head haughtily erect, his unthoughtful brows fiercely frowning, his lips curled and his fresh face full of arrogance. The tableau had received no special notice, and Mrs. St. Peter had said dryly that she was afraid nobody saw his little joke. But the Professor liked his picture, and he thought it quite fair to both the young men.
@@ -806,6 +831,7 @@ Early in November there was a picturesque snowstorm, and that day Kathleen telep
 "It's *taupe*."
 
 ===Chinese===
+
 「当然。我所有的东西都是他替我挑的，」罗莎蒙德骄傲地说。
 
 「嗯，他挑得不错。他知道什么适合你。」圣彼得继续满意地上下打量她。「凯瑟琳也要添几件新皮毛。你给她出主意了吗？」
@@ -814,7 +840,7 @@ Early in November there was a picturesque snowstorm, and that day Kathleen telep
 
 「没有吗？那你这件叫什么，是什么兽？」他天真地问，又用光着的手摸了摸那皮毛。
 
-「是 *taupe*（鼹鼠皮）。」
+「是鼹鼠皮（*taupe*）。」
 
 ===Original===
 "Oh, moleskin!" He drew back a little. "Couldn't be better for your complexion. And is it warm?"
@@ -983,15 +1009,17 @@ Louie was so warm with his plan that the Professor could only express satisfacti
 At eight o’clock he and his wife were in their places in the Auditorium. The overture brought a smile to his lips and a gracious mood to his heart. The music seemed extraordinarily fresh and genuine still. It might grow old-fashioned, he told himself, but never old, surely, while there was any youth left in men. It was an expression of youth—that, and no more; with the sweetness and foolishness, the lingering accent, the heavy stresses—the delicacy, too—belonging to that time. After the entrance of the hero, Lillian leaned toward him and whispered: “Am I over-credulous? He looks to me exactly like the pictures of Goethe in his youth.”
 
 ===Chinese===
+
 「我猜就是！」路易吻了两位女士，以表示他的满意。教授已经把接受盛情款待时那一番良心上的不安忘得一干二净。他真的十分高兴能住上临湖的窗子，不必再搬到另一家旅馆去。马塞勒斯一家回自己的房间去之后，他一边打开行李，一边对妻子说，和路易、罗莎蒙德住在同一层楼上，实在方便得多。「总比老是要叫马车横穿芝加哥去会他们强，不是吗？」
-八点钟，他和妻子已经在剧院大堂（Auditorium）的位子上坐好。序曲使他嘴角浮起微笑，心里升起一片温柔。这音乐似乎格外清新、真挚。它也许会变得过时，他对自己说，但绝不会变得衰老——只要人身上还残存着一点青春，就一定不会。它是青春的一种表露——如此而已，再无其他；它带着那一段时光所有的甜蜜与痴傻、缠绵的口吻、沉重的重音——也带着那时的纤巧。男主角登场之后，莉莲凑过来低声说：「是我太轻信了吗？他看起来简直就跟歌德（Goethe）年轻时的画像一模一样。」
+八点钟，他和妻子已经在礼堂剧院（Auditorium）的位子上坐好。序曲使他嘴角浮起微笑，心里升起一片温柔。这音乐似乎格外清新、真挚。它也许会变得过时，他对自己说，但绝不会变得衰老——只要人身上还残存着一点青春，就一定不会。它是青春的一种表露——如此而已，再无其他；它带着那一段时光所有的甜蜜与痴傻、缠绵的口吻、沉重的重音——也带着那时的纤巧。男主角登场之后，莉莲凑过来低声说：「是我太轻信了吗？他看起来简直就跟歌德（Goethe）年轻时的画像一模一样。」
 
 ===Original===
 “So he does to me. He is certainly as tall as Goethe. I didn’t know tenors were ever so tall. The *Mignon* seems young, too.”
 She was slender, at any rate, and very fragile beside the courtly *Wilhelm*. When she began her immortal song, one felt that she was right for the part, the pure lyric soprano that suits it best, and in her voice there was something fresh and delicate, like deep wood flowers. “*Connais-tu-le-pays*”—it stirred one like the odours of early spring, recalled the time of sweet, impersonal emotions.
 
 ===Chinese===
-「我看也像。他的身高肯定和歌德差不多。我还从不知道男高音能有这么高的个子。这位《迷娘》看上去也很年轻。」
+
+「我看也像。他的身高肯定和歌德差不多。我还从不知道男高音能有这么高的个子。这位「迷娘」看上去也很年轻。」
 无论如何，她是苗条的，在那风度翩翩的威廉（*Wilhelm*）身旁显得十分娇弱。当她唱起那支不朽的歌，人便觉出她是再合适这个角色不过了——那种最与之相配的纯净的抒情女高音——而她的嗓音里有某种清新纤柔的东西，像幽深树林里的花朵。「你可知道那地方」（*Connais-tu-le-pays*）——它像早春的气息一样搅动人的心，唤回那段甜蜜而超然于自我的情感的时光。
 
 ===Original===
@@ -1089,7 +1117,8 @@ Augusta laughed. "You are a funny man, Doctor St. Peter. If anyone else said the
 "It doesn't matter. What they think today, they'll forget tomorrow." He was walking beside Augusta, with a slack, indifferent stride, very unlike the step he had when he was full of something. "That reminds me: I've been wanting to ask you a question. That passage in the service about the Mystical Rose, Lily of Zion, Tower of Ivory—is that the Magnificat?"
 
 ===Chinese===
-「您还去旧屋吗，教授？」她责备似的问道，脸从他硬挺的黑毛领和硬挺的黑帽子之间朝他笑着。
+
+「您还去旧屋吗，教授？」她责备似的问道，脸从她硬挺的黑毛领和硬挺的黑帽子之间朝他笑着。
 「哦，是的，奥古斯塔，可不一样了。我想念您呀。如今我的女士们到了傍晚再没有新衣裳穿了。您什么时候不进来给她们打扮打扮，给我个惊喜呢？我喜欢看她们打扮得漂漂亮亮的。」
 奥古斯塔笑了。「您这个人真逗，圣彼得博士（Doctor St. Peter）。换了别人在课堂上说您说的那些话，我非骇坏了不可。可我总对人说，您说的话有一半不是当真的。」
 「那请问，您怎么知道我在课堂上说了些什么？」
@@ -1155,10 +1184,11 @@ He took a bunch and handed her a five-franc note. She had no change. Her husband
 "*Deux francs cinquante*," she repeated with painful tension. The price agreed upon had probably been a franc or a franc fifty. The man counted out the change to the student and looked at his wife with admiration. St. Peter was so pleased with his flowers that it hadn't occurred to him to get more; but all his life he had regretted that he didn't buy two bunches, and push their fortunes a little further. He had never again found dahlias of such a beautiful colour, or so charmingly arranged with bright chestnut-leaves.
 
 ===Chinese===
+
 「两个半法郎，先生（Deux francs cinquante, Monsieur），」她说着，带着一种孤注一掷的勇气。
 他拿了一束，递给她一张五法郎的票子。她找不开。她的丈夫在面包店里望着，夹着一条面包便跑了过来。
 「两个半法郎（Deux francs cinquante），」他走近时她朝他喊。他把手伸进口袋里摸索。
-「两个半法郎（Deux francs cinquante），」她痛苦而紧张地重复道。他们原先讲定的价钱大概是一个法郎、或一个半法郎。那男人数出零钱递给学生，钦慕地望了他的妻子一眼。圣彼得对他的花十分满意，竟没想着再多买几束；可他这一辈子都在后悔当时没有买下两束，让他们母子的运气再往前推一点。此后他再也没见过那种美丽颜色的大丽花，再也没见过配着亮栗子叶如此讨人喜欢的扎法。
+「两个半法郎（Deux francs cinquante），」她痛苦而紧张地重复道。他们原先讲定的价钱大概是一个法郎、或一个半法郎。那男人数出零钱递给学生，钦慕地望了他的妻子一眼。圣彼得对他的花十分满意，竟没想着再多买几束；可他这一辈子都在后悔当时没有买下两束，让他们一家人的运气再往前推一点。此后他再也没见过那种美丽颜色的大丽花，再也没见过配着亮栗子叶如此讨人喜欢的扎法。
 
 ===Original===
 A moment later he was strolling down the hill, wondering to whom he could give his bouquet, when a pathetic procession filed past him through the rain. The girls of a charity school came walking two and two, in hideous dark uniforms and round felt hats without ribbon or bow, marshalled by four black-bonneted nuns. They were all looking down, all but one—the pretty one, naturally—and she was looking sidewise, directly at the student and his flowers. Their eyes met, she smiled, and just as he put out his hand with the bouquet, one of the sisters flapped up like a black crow and shut the girl's pretty face from him. She would have to pay for that smile, he was afraid. Godfrey spent his day in the Luxembourg Gardens and walked back to the Gare St. Lazare at evening with nothing but his return ticket in his pocket, very glad to get home to Versailles in time for the family dinner.
@@ -1170,15 +1200,15 @@ A moment later he was strolling down the hill, wondering to whom he could give h
 When he first went to live with the Thieraults, he had found Madame Thierault severe and exacting, stingy about his laundry and grudging about the cheese and fruit he ate for dinner. But in the end she was very kind to him; she never pampered him, but he could depend upon her. Her three sons had always been his dearest friends. Gaston, the one he loved best, was dead—killed in the Boxer uprising in China. But Pierre still lived at Versailles, and Charles had a business in Marseilles. When he was in France their homes were his. They were much closer to him than his own brothers. It was one summer when he was in France, with Lillian and the two little girls, that the idea of writing a work upon the early Spanish explorers first occurred to him, and he had turned at once to the Thieraults. After giving his wife enough money to finish the summer and get home, he took the little that was left and went down to Marseilles to talk over his project with Charles Thierault fils, whose mercantile house did a business with Spain in cork. Clearly St. Peter would have to be in Spain as much as possible for the next few years, and he would have to live there very cheaply. The Thieraults were always glad of a chance to help him. Not with money—they were too French and too logical for that. But they would go to any amount of trouble and no inconsiderable expense to save him a few thousand francs.
 
 ===Chinese===
-他刚去和蒂罗一家同住时，他觉得蒂罗太太（Madame Thierault）又严厉又苛刻，计较他的洗衣，舍不得他晚饭时吃的奶酪和水果。可到头来她对他非常好；她从不娇惯他，但他凡事可以倚仗她。她的三个儿子一向是他最亲爱的朋友。他最爱的那个，加斯东（Gaston），已经死了——在中国义和团（Boxer）事变中阵亡。但皮埃尔（Pierre）仍住在凡尔赛，夏尔（Charles）在马赛（Marseilles）经商。他到法国时，他们的家就是他的家。他们比他自己的亲兄弟还亲。某年夏天，他在法国，和莉莲以及两个小女儿在一起，那时他第一次萌生了写一部关于早期西班牙探险家的著作的念头，他立刻便去找了蒂罗一家。他给妻子留下够过完夏天并回国的钱之后，便带着剩下的那一点，南下马赛去和夏尔·蒂罗子（Charles Thierault fils）商谈他的计划——夏尔的商行做的是与西班牙的软木生意。显然，圣彼得今后几年得尽可能地待在西班牙，而且得过得很省。蒂罗一家总是乐于有机会帮他的忙。不是用钱——他们太法国人、太讲逻辑，不会这么做。但他们会不厌其烦地奔波，不惜一笔不小的开销，只为他省下几千法郎。
+
+他刚去和蒂罗一家同住时，他觉得蒂罗太太（Madame Thierault）又严厉又苛刻，计较他的洗衣，舍不得他晚饭时吃的奶酪和水果。可到头来她对他非常好；她从不娇惯他，但他凡事可以倚仗她。她的三个儿子一向是他最亲爱的朋友。他最爱的那个，加斯东（Gaston），已经死了——在中国义和团（Boxer）事变中阵亡。但皮埃尔（Pierre）仍住在凡尔赛，夏尔（Charles）在马赛（Marseilles）经商。他到法国时，他们的家就是他的家。他们比他自己的亲兄弟还亲。某年夏天，他在法国，和莉莲以及两个小女儿在一起，那时他第一次萌生了写一部关于早期西班牙探险家的著作的念头，他立刻便去找了蒂罗一家。他给妻子留下够过完夏天并回国的钱之后，便带着剩下的那一点，南下马赛去和小夏尔·蒂罗（Charles Thierault fils）商谈他的计划——夏尔的商行做的是与西班牙的软木生意。显然，圣彼得今后几年得尽可能地待在西班牙，而且得过得很省。蒂罗一家总是乐于有机会帮他的忙。不是用钱——他们太法国做派、太讲逻辑，不会这么做。但他们会不厌其烦地奔波，不惜一笔不小的开销，只为他省下几千法郎。
 
 ===Original===
 That summer Charles kept him for three weeks in his oleander-buried house in the Prado, until his little brig, *L'Espoir*, sailed out of the new port with a cargo for Algeciras. The captain was from the Hautes-Pyrénées, and his spare crew were all Provençals, seamen trained in that hard school of the Gulf of Lyons. On the voyage everything seemed to feed the plan of the work that was forming in St. Peter's mind; the skipper, the old Catalan second mate, the sea itself. One day stood out above the others. All day long they were skirting the south coast of Spain; from the rose of dawn to the gold of sunset the ranges of the Sierra Nevadas towered on their right, snow peak after snow peak, high beyond the flight of fancy, gleaming like crystal and topaz. St. Peter lay looking up at them from a little boat riding low in the purple water, and the design of his book unfolded in the air above him, just as definitely as the mountain ranges themselves. And the design was sound. He had accepted it as inevitable, had never meddled with it, and it had seen him through.
 
 ===Chinese===
-那年夏天，夏尔把他留在普拉多（Prado）那座掩映在夹竹桃中的房子里住了三个星期，直到他那艘小双桅纵帆船「希望号」（*L'Espoir*）载着运往阿尔赫西拉斯（Algeciras）的货物从新港启航。船长是上比利牛斯（Hautes-Pyrénées）人，他那人数不多的船员全是普罗旺斯（Provençals）人，是在里昂湾（Gulf of Lyons）那所严酷的学校里磨炼出来的水手。在航程中，一切似乎都在滋养着圣彼得心中正在成形的著作的构想；那位船长，那位加泰罗尼亚（Catalan）老二副，还有大海本身。其中有一天胜过其余各日。他们一整天都沿着西班牙的南岸航行；从黎明的玫瑰色到日落的金色，内华达山脉（Sierra Nevadas）的群峰在他们右边巍然耸立，一座雪峰接一座雪峰，高得超乎想象，闪烁着水晶与黄玉的光泽。圣彼得躺在小小的船上——船低低地吃在紫色的水里——仰望着那些雪峰，他那部书的全局便在他头顶的空中展开，一如那些山脉本身一样分明。而那个全局是站得住的。他把它当作天经地义地接受了，从未对它擅加干预，而它也助他度过了全程。
 
----
+那年夏天，夏尔把他留在普拉多（Prado）那座掩映在夹竹桃中的房子里住了三个星期，直到他那艘小双桅纵帆船「希望号」（*L'Espoir*）载着运往阿尔赫西拉斯（Algeciras）的货物从新港启航。船长是上比利牛斯（Hautes-Pyrénées）人，他那人数不多的船员全是普罗旺斯（Provençals）人，是在里昂湾（Gulf of Lyons）那所严酷的学校里磨炼出来的水手。在航程中，一切似乎都在滋养着圣彼得心中正在成形的著作的构想；那位船长，那位加泰罗尼亚（Catalan）老二副，还有大海本身。其中有一天胜过其余各日。他们一整天都沿着西班牙的南岸航行；从黎明的玫瑰色到日落的金色，内华达山脉（Sierra Nevadas）的群峰在他们右边巍然耸立，一座雪峰接一座雪峰，高得超乎想象，闪烁着水晶与黄玉的光泽。圣彼得躺在小小的船上——船低低地吃在紫色的水里——仰望着那些雪峰，他那部书的全局便在他头顶的空中展开，一如那些山脉本身一样分明。而那个全局是站得住的。他把它当作天经地义地接受了，从未对它擅加干预，而它也助他度过了全程。
 
 ===Original===
 It was late on Christmas afternoon when the Professor got back to the new house, but he was in such a happy frame of mind that he feared nothing, not even a family dinner. He quite looked forward to it, on the contrary. His wife heard him humming his favorite air from *Matrimonio Segreto* while he was dressing.
@@ -1197,11 +1227,12 @@ Louie walked up and down, admiring his wife. "She carries off things like that, 
 "I think so." There was a shade of displeasure in Rosamond's voice, and she turned back into the hall to look for something. "Where are the violets you brought for Mamma?"
 
 ===Chinese===
+
 「还有，凯蒂（Kitty），你还没看见我的宝贝呢！你看怎么样？快瞧瞧。」
 「我正在瞧呢。太可爱了！」
 「你看，这金子很古旧。我费了好大劲才寻到的！你知道，她不喜欢招摇的东西，也不在乎东西本身的值钱不值钱。首先，它得美。」
 「嗯，美是确实美。」
-路易来回踱着，欣赏他的妻子。「她戴这种东西就是镇得住，是不是？可你也知道，她穿简单的我也喜欢。」他陷入了沉思，仿佛独自一人，在自言自语。「我一直记得第一次见到她那晚她戴的一只小手镯。一块镶嵌在银里的绿松石（a turquoise set in silver），对不对？对，一块镶嵌在黯淡银子里的绿松石。你还留着吗，罗西（Rosie）？」
+路易来回踱着，欣赏他的妻子。「她戴这种东西就是镇得住，是不是？可你也知道，她穿简单的我也喜欢。」他陷入了沉思，仿佛独自一人，在自言自语。「我一直记得第一次见到她那晚她戴的一只小手镯。一块镶嵌在银子里的绿松石（a turquoise set in silver），对不对？对，一块镶嵌在暗银里的绿松石。你还留着吗，罗西（Rosie）？」
 「我想还留着吧。」罗莎蒙德的声音里有一丝不悦，她转身回到门厅里去找什么。「你给妈妈（Mamma）带来的紫罗兰在哪儿？」
 
 ===Original===
@@ -1228,6 +1259,7 @@ Mrs. St. Peter came in, followed by the maid and the cocktails. Scott began the 
 "And it's that way about lots of things," said Louie a little plaintively.
 
 ===Chinese===
+
 「我们就是要带你，还有爸爸（Papa）一起。我们就是这么打算的。我带上他是为了安全起见。要是我在欧洲大陆独自跟两位这样美貌的女士同行，那是不能容忍的。准会有人寻衅吵架，亮出匕首，然后就成了哪个寡妇了，」他又转身对妻子说。
 「过来，路易。」圣彼得太太朝他招手。「我有件事要坦白。今晚怕是没有你的晚饭了。」
 「没有我的晚饭？」
@@ -1235,8 +1267,6 @@ Mrs. St. Peter came in, followed by the maid and the cocktails. Scott began the 
 「可谁说我不喜欢奶油浓汤和冰冻布丁了？」路易摊开双手，表示自己的无辜。「而且还有奶油四季豆（haricots verts）对吧？我猜着就是！这个我也喜欢。实话说吧，亲爱的，」他站到她面前，用手指点点她的下巴，「实话说，斯科特那些晚饭我都喜欢，是他不喜欢我的！不讲宽容的是他呀。」
 「你说得对，路易，」教授笑道。
 「好多事情上都是这样，」路易略带委屈地说。
-
----
 
 ===Original===
 "Kitty," said Scott as they were driving home that night, Kathleen in the driver's seat beside him, "that silver bracelet Louie spoke of was one of Tom's trinkets, wasn't it? Do you suppose she has some feeling for him still, under all this pompuosity?"
@@ -1310,6 +1340,7 @@ The Professor tried him out in Spanish and told him he thought he knew enough to
 “I just got in this morning, and your name was the only one here I knew. I read an article by you in a magazine, about Fray Marcos. Father Duchene said it was the only thing with any truth in it he’d read about our country down there.”
 
 ===Chinese===
+
 「我想在这儿上学，圣彼得教授，我来是想请教您的主意。这城里我一个人也不认识。」
 「这么说，你是想进大学咯？你是哪个中学毕业的？」
 「我没上过中学，先生。难就难在这儿。」
@@ -1320,7 +1351,7 @@ The Professor tried him out in Spanish and told him he thought he knew enough to
 「读了多少卷？」
 「一卷卷通读下来的。」他坦然应对教授的提问，眼神坚定，正如他的声音。
 「哦，是这样。」圣彼得把铲子靠在墙上。他方才正在给他那些结红果的山楂树松土。「你能背出几行吗？」
-那小伙子便开口：「*Infandum, jubes renovare dolorem*（天哪，你要我重温那难以言说的悲痛），」一口气稳稳地往下背了五十行不止，直到圣彼得抬起一只手制止他。
+那小伙子便开口：「你要我重温那难以言说的悲痛（*Infandum, jubes renovare dolorem*），」一口气稳稳地往下背了五十行不止，直到圣彼得抬起一只手制止他。
 「好极了。你那位神父是个地道的拉丁学者。你的发音和语调都好。这位神父莫非是法国人？」
 「是的，先生。他是一位传教神父，比利时人。」
 「你跟他学过法文么？」
@@ -1407,11 +1438,12 @@ Again Mrs. St. Peter demurred. She told him very kindly that she couldn’t let 
 “Hold them still a moment,” said the Professor, looking down, not at the turquoises, but at the hand that held them: the muscular, many-lined palm, the long, strong fingers with soft ends, the straight little finger, the flexible, beautifully shaped thumb that curved back from the rest of the hand as if it were its own master. What a hand! He could see it yet, with the blue stones lying in it.
 
 ===Chinese===
+
 「博物馆，」他辛酸地说，「他们才不稀罕我们那些东西。他们要的是克里特或者埃及来的玩意儿。我宁可把我的罐子砸了，也不让他们得去。可这一只嘛，我倒愿意让它有个好归宿，摆在您这些漂亮东西当中，」他打量着四周，目光里满是欣赏。「我没地方放它们。它们碍我的事，尤其是那只大的。我的箱子在车站，可陶器我不放心丢在那儿。能这样囫囵着取出来，可不是常有的事。」
 「可是从什么里取出来，从哪儿？我想把来龙去脉都弄清楚。」
 「也许有朝一日，太太，我能讲给您听，」他说着，用那块手绢擦着沾满烟灰的手指。这回答客气却是不容再问的。他扣好旅行袋的带子，拿起帽子，又犹豫了一下，笑了。他从口袋里掏出一只鹿皮小袋，走到孩子们坐着的窗前座椅那儿，向她们伸出手，说：「这几样，我想送给两个小丫头。」他手心里躺着两块柔软的蓝石头，是知更鸟蛋的那种蓝，又像夏日风平浪静时海面的那种蓝。
 孩子们惊奇得了不得。「哎呀，这是什么？」
-「绿松石，刚从矿里采出来的样子，还没让珠宝匠动手过手脚、弄得发绿。印第安人喜欢的就是这种样子。」
+「绿松石，刚从矿里采出来的样子，还没让珠宝匠动过手脚、弄得发绿。印第安人喜欢的就是这种样子。」
 圣彼得太太又推辞了一番。她和颜悦色地告诉他，她不能让他把自己的石头送给孩子们。「这值不少钱呢。」
 「我不会卖的。是一位朋友送给我的。我有好多，对我没什么用，可它们能给小丫头当漂亮的玩物。」他说这话的语调那样恳切，那样动人，教人再无可推托。
 「拿稳一会儿，别动，」教授说，他低头看的不是那几块绿松石，而是托着石头的那只手：那只肌肉发达、布满纹路的手掌，那修长有力的指头、指端却柔软，那笔直的小指，那灵巧优美、从手掌其余部分往后弯过去的拇指，仿佛自有它的主意。多么好的一只手！他至今还看得见它，看得见那几块蓝石头躺在里头的样子。
@@ -1525,10 +1557,11 @@ Kathleen threw her hat and jacket into the sewing-chair and walked about, touchi
 "Even if you can do anything with her, she's determined to make Augusta admit her folly, and it can't be done that way. Augusta is terribly proud. When I told her customers ought to make it up to her, she was very haughty and said she wasn't that kind of a sewing-woman; that she gave her ladies good measure for their money. Scott thought we could buy stock in some good company and tell her we had used our influence and got an exchange, but that she must keep quiet about it. We could manage some such little fib, she knows so little about business. I know I can get the Dudleys and the Browns to help. We needn't go to the Marselluses."
 
 ===Chinese===
+
 「不肯？她不能不肯的，我的孩子。我要跟她说。」他那语气里的坚定，以及皮肤底下那一阵飞快涌上来的红葡萄酒色，令他女儿很是欣慰。
 「她说，路易当初特意去找他的银行家谈过，又找了好几位做铜业的人问过，才劝奥古斯塔的；又说她这一次若不吸取教训，下回还是要照样犯。罗莎蒙德说他们以后会替奥古斯塔做点什么，可她没说做什么。」
 「罗莎蒙德交给我。我会说服她。」
-「就算你能说动她，她也是铁了心要叫奥古斯塔认错，可这办法行不通。奥古斯塔要面子极了。我跟她说主顾们理应替她补上，她神气得很，说她不是那种缝纫女工；她给她的主顾们一寸都不短地足量交货。斯科特想，咱们可以在某家好公司里买下股票，告诉她咱们托了人情、换成了这家公司的股票，但这件事她得守口如瓶。这种小小的善意谎言咱们是瞒得住的，她对生意上的事一窍不通。我能请杜德利一家和布朗一家帮忙。咱们不必去求马塞勒斯（Marsellus）一家。」
+「就算你能说动她，她也是铁了心要叫奥古斯塔认错，可这办法行不通。奥古斯塔要面子极了。我跟她说主顾们理应替她补上，她神气得很，说她不是那种缝纫女工；她给她的主顾们一寸都不短地足量交货。斯科特想，咱们可以在某家好公司里买下股票，告诉她咱们托了人情、换成了这家公司的股票，但这件事她得守口如瓶。这种小小的善意谎言咱们是瞒得住的，她对生意上的事一窍不通。我能请达德利一家和布朗一家帮忙。咱们不必去求马塞勒斯（Marsellus）一家。」
 
 ===Original===
 "Wait a few days. It's a disgrace to us as a family not to make it up ourselves. On her own account, we oughtn't to let Rosamond out. She's altogether too blind to responsibilities of that kind. In a world full of blunderers, why should Augusta have to pay scrupulously for her mistakes? It's very petty of Rosie, really!"
@@ -1595,8 +1628,9 @@ Doctor Crane had married a girl whom no other man ever thought of courting, a gi
 St. Peter kissed his wife and went forth quite unconscious of what was going on in her mind. During the morning he telephoned Mrs. Crane, and arranged a meeting with her at five o’clock. As the bell in the old house didn’t work now, he waited downstairs on the front porch, to receive his visitor and conduct her up to his study. It was raining drearily, and Mrs. Crane arrived in a rubber coat, and a knitted sport hat belonging to one of her daughters. St. Peter took her wet umbrella and led her up the two flights of stairs.
 
 ===Chinese===
+
 克兰博士当初娶了一个没有别的男人动过念头去追求的姑娘——一个人们总这么说她的人：「哎呀，她可真是个*好人*！」这主要因为她长得实在太不出色了。他们生了三个相貌平平的女儿，全家的生计只靠克兰一份薪水。那些医生和外科医生把他们的腰包掏得够紧的了。
-圣彼得吻了妻子，便出门去了，丝毫没有察觉她心里在转什么念头。上午他给克兰太太打了电话，约好五点钟与她见面。旧屋的门铃如今已不灵了，他便在前廊下面等着，好迎接待来访的客人，领她上楼到书房里去。天阴沉沉地下着雨，克兰太太穿着一件橡胶雨衣，戴着一顶她哪个女儿针织的运动帽。圣彼得接过她湿漉漉的伞，引她上了两段楼梯。
+圣彼得吻了妻子，便出门去了，丝毫没有察觉她心里在转什么念头。上午他给克兰太太打了电话，约好五点钟与她见面。旧屋的门铃如今已不灵了，他便在前廊下面等着，好迎接来访的客人，领她上楼到书房里去。天阴沉沉地下着雨，克兰太太穿着一件橡胶雨衣，戴着一顶她哪个女儿针织的运动帽。圣彼得接过她湿漉漉的伞，引她上了两段楼梯。
 
 ===Original===
 “I’m not very well appointed to receive ladies, Mrs. Crane. This was the sewing-room, you know. There’s Augusta’s chair, which she insisted was comfortable.”
@@ -1662,7 +1696,8 @@ St. Peter felt very unhappy. He began walking up and down the little room. “He
 Mrs. Crane’s dreary face took on more animation than he had supposed it capable of. “It had lain there because it belonged there, and was made there! My husband was done out of it by an adventurer, and his friendship for you tied his hands. I must say you’ve shown very little consideration for him. You might have warned us never to let those papers go. You see Robert getting weaker all the time and having those terrible operations, and our girls going shabby and teaching in the ward schools, and Rosamond riding about in a limousine and building country houses—and you do nothing about it. You take your honours—you’ve deserved them, we never forget that—and move into your new house, and you don’t remember what it is to be in straitened circumstances.”
 
 ===Chinese===
-克兰太太那张愁惨的脸，此刻添了教授意想不到的生动之色。「它躺在那儿，是因为它本该躺在那儿，它本就是在那儿造出来的！我丈夫叫一个冒险家骗走了应得的一份，而他跟您的交情缚住了他的手。我得说，您对他太不体恤了。您本该提醒我们，千万别放那些文件走的。您眼看着罗伯特一天比一天虚弱，挨着一回回可怕的手术，眼看着我们的女儿穿得寒碜，在贫民区学校里教书，而罗莎蒙德坐着豪华轿车招摇过市，盖起一栋栋乡间别墅——您却无动于衷。您只顾收您的荣名——那是您应得的，这一点我们一刻也不曾忘——搬进您的新宅，却不记得手头拮据是什么滋味了。」
+
+克兰太太那张愁惨的脸，此刻添了教授意想不到的生动之色。「它躺在那儿，是因为它本该躺在那儿，它本就是在那儿造出来的！我丈夫叫一个冒险家骗走了应得的一份，而他跟您的交情缚住了他的手。我得说，您对他太不体恤了。您本该提醒我们，千万别放那些文件走的。您眼看着罗伯特一天比一天虚弱，挨着一回回可怕的手术，眼看着我们的女儿穿得寒碜，在区立学校里教书，而罗莎蒙德坐着豪华轿车招摇过市，盖起一栋栋乡间别墅——您却无动于衷。您只顾收您的荣名——那是您应得的，这一点我们一刻也不曾忘——搬进您的新宅，却不记得手头拮据是什么滋味了。」
 
 ===Original===
 St. Peter drew his chair nearer to Mrs. Crane, and addressed her patiently. “Mrs. Crane, if you had any legal rights in the patent, I’d defend them against Rosamond as soon as against anyone else. I think she ought to recognize Dr. Crane’s long friendship and helpfulness to Tom in some way. I don’t see just how it can be done, but I feel it should be. And if you wish, I’ll tell Rosamond how I feel. Why don’t you put this matter before her?”
@@ -1684,7 +1719,8 @@ St. Peter drew his chair nearer to Mrs. Crane, and addressed her patiently. “M
 St. Peter followed her downstairs and put up her umbrella for her, and then went back to his study to think it over. His friendship with Crane had been a strange one. Out in the world they would almost certainly have kept clear of each other; but in the university they had fought together in a common cause. Both, with all their might, had resisted the new commercialism, the aim to “show results” that was undermining and vulgarizing education. The State Legislature and the board of regents seemed determined to make a trade school of the university. Candidates for the degree of Bachelor of Arts were allowed credits for commercial studies; courses in bookkeeping, experimental farming, domestic science, dressmaking, and whatnot. Every year the regents tried to diminish the number of credits required in science and the humanities. The liberal appropriations, the promotions and increases in salary, all went to the professors who worked with the regents to abolish the purely cultural studies. Out of a faculty of sixty, there were perhaps twenty men who made any serious stand for scholarship, and Robert Crane was one of the staunchest. He had lost the Deanship of the College of Science because of his uncompromising opposition to the degrading influence of politicians in university affairs. The honour went, instead, to a much younger man, head of the department of chemistry, who was willing “to give the taxpayers what they wanted.”
 
 ===Chinese===
-圣彼得送她下楼，替她撑开伞，然后回到书房里去细细琢磨这件事。他和克兰的交情是古怪的一种。到了外头的世界上，他们俩几乎一定会彼此远远避开；可在大学里，他们却为着共同的事业并肩作战过。两人都竭尽全力，抗拒那股新兴的重商风气——那种「拿出成绩来看」的做派，正在腐蚀教育、使之庸俗化。州议会和评议会（the board of regents）似乎铁了心要把这所大学办成一所职业学校。攻取文学士（Bachelor of Arts）学位的人，可以凭商业学科拿到学分：簿记啦，实验农作啦，家政学啦，裁缝啦，诸如此类。评议员们年复一年地试图削减理科和人文学科的必修学分数。那些丰厚的拨款、升迁和加薪，全都落到那些与评议员合作、致力于取消纯粹文化学科的教师头上。六十人的教员队伍里，认真为学问据理力争的，满打满算不过二十人，而罗伯特·克兰是其中最坚定的一位。他之所以没能当上理学院院长，就是因为他毫不妥协地反对政客插手大学事务的那股败坏之风。这个位置反倒落到了一个年轻得多的人头上——化学系主任，那人愿意「给纳税人的钱他所要的东西」。
+
+圣彼得送她下楼，替她撑开伞，然后回到书房里去细细琢磨这件事。他和克兰的交情是古怪的一种。到了外头的世界上，他们俩几乎一定会彼此远远避开；可在大学里，他们却为着共同的事业并肩作战过。两人都竭尽全力，抗拒那股新兴的重商风气——那种「拿出成绩来看」的做派，正在腐蚀教育、使之庸俗化。州议会和评议会（the board of regents）似乎铁了心要把这所大学办成一所职业学校。攻取文学士（Bachelor of Arts）学位的人，可以凭商业学科拿到学分：簿记啦，实验农作啦，家政学啦，裁缝啦，诸如此类。评议员们年复一年地试图削减理科和人文学科的必修学分数。那些丰厚的拨款、升迁和加薪，全都落到那些与评议员合作、致力于取消纯粹文化学科的教师头上。六十人的教员队伍里，认真为学问据理力争的，满打满算不过二十人，而罗伯特·克兰是其中最坚定的一位。他之所以没能当上理学院院长，就是因为他毫不妥协地反对政客插手大学事务的那股败坏之风。这个位置反倒落到了一个年轻得多的人头上——化学系主任，那人愿意「给纳税人他们想要的东西」。
 
 ===Original===
 The struggle to preserve the dignity of the university, and their own, had brought St. Peter and Dr. Crane much together. They were, moreover, the only two men on the faculty who were doing research work of an uncommercial nature, and they occasionally dropped in on one another to exchange ideas. But that was as far as it went. St. Peter couldn’t ask Crane to dinner; the presence of a bottle of claret on the table would have made him uncomfortable. Dr. Crane had all the prejudices of the Baptist community in which he grew up. He carried them with him when he went to study at a German university, and brought them back. But Crane knew that none of his colleagues followed his work so closely, and rejoiced at his little triumphs so heartily, as St. Peter.
@@ -1696,7 +1732,8 @@ The struggle to preserve the dignity of the university, and their own, had broug
 St. Peter couldn’t help admiring the man’s courage; poor, ill, overworked, held by his conscience to a generous discharge of his duties as a teacher, he was all the while carrying on these tedious and delicate experiments that had to do with determining the extent of space. Fortunately, Crane seemed to have no social needs or impulses. He never went anywhere, except, once or twice a year, to a dinner at the President’s house. Music disturbed him too much, dancing shocked him—he couldn’t see why it was permitted among the students. Once, after Mrs. St. Peter had sat next him at the President’s dinner-table, she said to her husband: “The man is too dreary! All evening his heavy underwear kept coming down below his cuffs, and he kept poking it bade with his forefinger. I believe he thinks it’s wicked to live with even so plain a woman as Mrs. Crane.”
 
 ===Chinese===
-圣彼得不由得不佩服此人的勇气；贫穷、多病、劳累过度，凭着良心仍毫不苟且地尽着教师那份不薄的职责，与此同时，他还在一刻不停地做着那些繁琐又精密的实验——与测定空间范围有关的实验。所幸克兰似乎没有半点社交的需要或冲动。他哪儿也不去，一年之中只去校长府上赴那么一两次宴。音乐扰得他太厉害，跳舞则令他震惊——他想不通为何竟准许学生这般胡闹。有一回，圣彼得太太在校长的宴席上与他邻座，事后对丈夫说：「这人真是乏味透顶！一整晚他那厚内衣的袖口不住地从衬衫袖口里滑出来，他就用食指不住地把它戳回去。我相信，他八成是觉得，就是和克兰太太这样寡淡的女人过日子，也算是犯了罪了。」
+
+圣彼得不由得不佩服此人的勇气；贫穷、多病、劳累过度，凭着良心仍毫不苟且地充分履行着教师的职责，与此同时，他还在一刻不停地做着那些繁琐又精密的实验——与测定空间范围有关的实验。所幸克兰似乎没有半点社交的需要或冲动。他哪儿也不去，一年之中只去校长府上赴那么一两次宴。音乐扰得他太厉害，跳舞则令他震惊——他想不通为何竟准许学生这般胡闹。有一回，圣彼得太太在校长的宴席上与他邻座，事后对丈夫说：「这人真是乏味透顶！一整晚他那厚内衣的袖口不住地从衬衫袖口里滑出来，他就用食指不住地把它戳回去。我相信，他八成是觉得，就是和克兰太太这样寡淡的女人过日子，也算是犯了罪了。」
 
 ===Original===
 After Tom Outland graduated from the university, he and Dr. Crane worked side by side in the Physics building for several years. The older man had been of great assistance to the younger, without doubt. Though that kind of help, the result of criticism and suggestion, is not easily reckoned in percentages, still St. Peter thought Crane ought to get something out of the patent. He resolved to see Louie about it. But first he had better talk with Crane himself, and try to dissuade him from going to law. His brother-in-law, Homer Bright, would be tempted by the publicity which an action involving the Outland patent would certainly bring him. But he would lose the case, and Crane would get nothing. Whereas Louie, if he were properly approached, would be generous.
@@ -1850,9 +1887,10 @@ St. Peter said good night, went down the stairs, and out through the dark pine-t
 The Professor took a turn in the park before going home. The interview had depressed him, and he was afraid he might be wakeful. He had never seen his colleague in such an unbecoming light before. Crane was narrow, but he was straight; a man you could count on in the shifty game of college politics. He had never been out to get anything for himself. St. Peter would have said that nothing about the vulgar success of Outland’s idea could possibly matter to Crane, beyond gratifying his pride as a teacher and friend.
 
 ===Chinese===
-圣彼得道了晚安，下了楼，穿过黑魆魆的松树走出去。证据，克兰说；多半是汤姆在约翰·霍普金斯工作的那一冬写给他的信。唉，这事是没有办法了——除非他能请老哈钦斯医生去劝说克兰，让他雇一个明白的律师。荷马·布赖特的辞令，在一个强奸案或重婚案里也许能打动陪审团，可在一个衡平法院里，只会把法官惹恼。
 
-回家之前，教授在公园里绕了一遭。这次会面叫他心情压抑，他担心自己夜里要失眠了。他从来没有见过他的同事落到这般难堪的模样。克兰狭隘，可是正直；在学院政治那变幻无常的博弈里，他是个靠得住的人。他从来不曾出为己捞过什么。换作从前的圣彼得，他会说，奥特兰那个构想所带来的一切庸俗的成功，对克兰根本不可能有任何意义——除了满足他作为师友的那一份骄傲。
+圣彼得道了晚安，下了楼，穿过黑魆魆的松树走出去。证据，克兰说；多半是汤姆在约翰斯·霍普金斯工作的那一冬写给他的信。唉，这事是没有办法了——除非他能请老哈钦斯医生去劝说克兰，让他雇一个明白的律师。荷马·布赖特的辞令，在一个强奸案或重婚案里也许能打动陪审团，可在一个衡平法院里，只会把法官惹恼。
+
+回家之前，教授在公园里绕了一遭。这次会面叫他心情压抑，他担心自己夜里要失眠了。他从来没有见过他的同事落到这般难堪的模样。克兰狭隘，可是正直；在学院政治那变幻无常的博弈里，他是个靠得住的人。他从来不曾为自己捞过什么。换作从前的圣彼得，他会说，奥特兰那个构想所带来的一切庸俗的成功，对克兰根本不可能有任何意义——除了满足他作为师友的那一份骄傲。
 
 ===Original===
 The park was deserted. The arc-lights were turned off. The leafless trees stood quite motionless in the light of the clear stars. The world was sad to St. Peter as he looked about him; the lake-shore country flat and heavy, Hamilton small and tight and airless. The university, his new house, his old house, everything around him, seemed insupportable, as the boat on which he is imprisoned seems to a seasick man. Yes, it was possible that the little world, on its voyage among all the stars, might become like that; a boat on which one could travel no longer, from which one could no longer look up and confront those bright rings or revolution.
@@ -1882,9 +1920,8 @@ Louie accompanied them to Chicago, where he was to join his brother, the one who
 He took Rosamond’s arm, and they turned away from the shining rails. “We must be diligent, Rosie. He expects wonders of us.”
 
 ===Chinese===
-他挽起罗莎蒙德的手臂，两人转身离开那闪亮的铁轨。「咱们得勤快点，罗西。他可指望咱们干出点奇迹来呢。」
 
----
+他挽起罗莎蒙德的手臂，两人转身离开那闪亮的铁轨。「咱们得勤快点，罗西。他可指望咱们干出点奇迹来呢。」
 
 ===Original===
 Scott McGregor got on the Blue Bird Express one afternoon, returning from a business trip for his paper. On entering the smoking-car, he came upon his father-in-law lying back in a leather chair, his clothes covered with dust, his eyes closed, a dead cigar hanging between the relaxed lingers of his dark, muscular hand. It gave Scott a start; he thought the Professor didn’t look well.
@@ -1908,9 +1945,8 @@ Scott McGregor got on the Blue Bird Express one afternoon, returning from a busi
 Scott sat down beside him and tried to interest him in one subject after another, without success. It occurred to him that he had never before seen the Professor when he seemed absolutely flattened out and listless. That was a bad sign; he was glad they were only half an hour from Hamilton. “The old chap needs rest,” he reflected. “Rosamond’s run him to death in Chicago. He oughtn’t to be used as a courier, anyhow! I’m going to tell Kitty that we must look out for her father a little. The Marselluses have no mercy, and Lillian has always taken it for granted that he was as strong as three men.”
 
 ===Chinese===
-斯科特在他身边坐下，想用一个又一个话题引他打起精神，却全无效果。他忽然想到，自己还从未见过教授这般全然瘫软、没精打采的样子。这可不是好兆头；所幸离汉密尔顿只有半小时车程了。「这老伙计需要休息，」他心想，「罗莎蒙德在芝加哥把他折腾坏了。无论如何不该把他当差役使唤！我得跟凯蒂说一声，咱们得替她父亲稍微留点意。马塞勒斯一家毫无怜悯之心，而莉莲一向想当然地以为他一个人抵得上三个壮汉。」
 
----
+斯科特在他身边坐下，想用一个又一个话题引他打起精神，却全无效果。他忽然想到，自己还从未见过教授这般全然瘫软、没精打采的样子。这可不是好兆头；所幸离汉密尔顿只有半小时车程了。「这老伙计需要休息，」他心想，「罗莎蒙德在芝加哥把他折腾坏了。无论如何不该把他当差役使唤！我得跟凯蒂说一声，咱们得替她父亲稍微留点意。马塞勒斯一家毫无怜悯之心，而莉莲一向想当然地以为他一个人抵得上三个壮汉。」
 
 ===Original===
 That evening Mrs. St. Peter was standing by the French windows in the drawing-room, watching somewhat anxiously for her husband. The Chicago train was usually punctual, and surely he would have taken a cab from the station, for it was a raw February night with a freezing wind blowing off the lake. St. Peter arrived on foot, however. As he came through the gate, she could see by his walk and the set of his shoulders that he was very tired. She hurried to open the front door, and asked him why he hadn’t come up in a taxi.
@@ -1986,7 +2022,7 @@ When the Professor had been warmed and comforted by a good dinner, he lit a ciga
 「你在想什么呢，戈弗雷？」过了一会儿她说道。「刚才你在笑——笑得还挺舒坦！」
 「我在想，」他心不在焉地答道，「欧里庇得斯；他老了以后，跑到海边的一个洞穴里去住，那时人都觉得这事古怪。看来，是屋子再也让他受不了了。我不知道，这是不是因为他这一辈子把女人观察得太细的缘故。」
 
-### XV / 第十五
+### XV / XV
 
 ===Original===
 The month of March was the dreariest and bleakest of the year in Hamilton, and Louie strove to brighten it by opening a discussion of plans for the summer. He had been hinting for some time that he had a very attractive project up his sleeve, and though he had not succeeded in keeping it from Mrs. St. Peter, he said nothing to the Professor until one night when they were dining at the Marselluses’. All through dinner Louie kept reminding them of the specialties of this and that Paris restaurant, so that St. Peter was not altogether unprepared.
@@ -1994,9 +2030,10 @@ As they left the dining-room, Louie burst out with it. He and Rosamond were to t
 “Understand,” he said, “it is to be our excursion, from Hamilton back to Hamilton. We’ll travel in the most ample comfort, but not in magnificence. We’ll go down to Biarritz for a little fashionable life, and stop at Marseilles to see your foster-brother, Charles Thierault. The rest of the summer we’ll lead a scholarly life in Paris. I have my own reasons for wishing you to go along, Professor. The pleasure of your company would be quite enough, but I have also other reasons. I want to see the intellectual side of Paris, and to meet some of the savants and men of letters whom you know. What a shame Gaston Paris is not living! We could very nicely make up a little party at Lapérouse for him. But there are others.”
 
 ===Chinese===
+
 三月是汉密尔顿一年里最阴沉、最萧瑟的月份，路易便提出商量夏天的计划，好给这日子添点亮色。他暗示了些时日，说袖子里藏着一个很叫人动心的方案；虽说瞒不过圣彼得太太，他对教授却一直没开口，直到有一天晚上，他们在马塞勒斯家赴宴。整顿晚餐，路易不住地提起巴黎这家那家馆子的拿手菜，圣彼得心里也就有了几分底。
 一离开餐厅，路易便脱口而出。他和罗莎蒙德要带圣彼得博士和太太去法国过夏天。日期、轮船、行程，路易都已定好；他沉浸在筹划的乐趣里，简直像醉了一般。
-「要知道，」他说，「这是我们的一次出游，从汉密尔顿出发，再回汉密尔顿。我们要以最宽裕的舒适旅行，却不必奢华。我们要南下比亚里茨过一点时髦生活，在马赛停一停，去看您的义兄夏尔·蒂罗。余下的夏天，我们就在巴黎过学者的日子。教授，我有我自己的理由盼望您同志。能与您同行，这快乐便足够了，可我还有别的理由。我想见识见识巴黎知识界的一面，见见您认识的那些学者和文坛中人。加斯东·帕里斯（Gaston Paris）不在人世了，真可惜！否则我们满可以在拉佩鲁兹为他组一个小小的饭局。不过也还有别的人。」
+「要知道，」他说，「这是我们的一次出游，从汉密尔顿出发，再回汉密尔顿。我们要以最宽裕的舒适旅行，却不必奢华。我们要南下比亚里茨过一点时髦生活，在马赛停一停，去看您的义兄夏尔·蒂罗。余下的夏天，我们就在巴黎过学者的日子。教授，我有我自己的理由盼望您同去。能与您同行，这快乐便足够了，可我还有别的理由。我想见识见识巴黎知识界的一面，见见您认识的那些学者和文坛中人。加斯东·帕里斯（Gaston Paris）不在人世了，真可惜！否则我们满可以在拉佩鲁兹为他组一个小小的饭局。不过也还有别的人。」
 
 ===Original===
 Mrs. St. Peter developed the argument. “Yes, Louie, you and Godfrey can lunch with the scholars while Rosamond and I are shopping.”
@@ -2033,12 +2070,11 @@ Since Rosamond’s marriage to Marsellus, both she and her mother had changed be
 He could get out of it without hurting anybody—though he knew Louie would be sorry. He could simply insist that he must work, and that he couldn’t work away from his old study. There were some advantages about being a writer of histories. The desk was a shelter one could hide behind, it was a hole one could creep into.
 
 ===Chinese===
+
 全家人一晚上都在讨论夏天的计划。路易想马上写信去订默里斯酒店的房间，圣彼得太太否决了——太贵。
 那天夜里上了床之后，圣彼得想为自己那不可避免的拒绝找个名正言顺的理由，却徒劳无功。他是喜欢巴黎的，也喜欢路易。可人不能照着别人的方式去做自己的事；自私也好，不自私也罢，这是实话。况且，他也用不上。他尽可放心把莉莲托给路易照料，而谁也讨不到她更多的欢心，除了这个女婿。女婿（Beaux-fils），看来是老天安排好了的：做丈夫的不再是情人，便由女婿来顶丈夫的缺。莉莲所爱的那一百种傻气的小殷勤，马塞勒斯从不曾忘掉一样。最难得的是，他狂热地钦慕她，她那一份卓尔不群，在他眼里是无价之宝。钦慕她的人很多，可路易钦慕得比谁都深。这几年在莉莲身上强烈滋长起来的那一种世故、那一种想从场合和人身上榨取最大好处的意愿，在路易看来是自然又得宜的——正如在戈弗雷看来是不自然的一样。这一种世故本是莉莲身上一直就有的东西，只要它只表现为挑剔，还不是达到目的的手段，圣彼得从前也是喜欢它的。他知道，正因为这一份世故——更甚于妻子自己有一点私房钱这一事实——她和女儿们才从来不像某些教员太太那样灰扑扑、有些可怜相。她们没有多少，可从不寒碜。她们从不作寒碜的妥协。弄不到合适的，宁可不弄。通常她们总有合适的，至于怎么付的账，总归有法子。他说不上她们奢华；那栋旧屋是够滑稽、够空荡的了，可里面没有一件丑东西。
 自打罗莎蒙德嫁给马塞勒斯，她和母亲两个人在某些方面都变得叫人迷惑——变了，也硬了。可路易——这个一手造成这一切的人——自己却毫发无损。凡事都去求他——为奥古斯塔，为克兰教授，为那些不及他们幸运的人受了伤的心情。他要谢绝这份王侯般的邀请，倒最不是因为路易。
 他能从这件事里抽身而不伤任何人的心——虽说路易会难过，他心里明白。他只消一口咬定他得工作，说他离不开那间旧书房。做一个写史书的人，也有这点好处。书桌是一座可以躲在其后的掩体，是一个可以爬进去藏身的洞穴。
-
----
 
 ===Original===
 When St. Peter told his family of his decision, Louie was disappointed; but he was respectful, and readily conceded that the Professor’s first duty was to his work. Rosamond was incredulous and piqued; she didn’t see how he could be so ungenerous as to spoil an arrangement which would give pleasure to everyone concerned. His wife looked at him with thoughtful disbelief.
@@ -2078,7 +2114,7 @@ St. Peter sighed. “I can’t contradict you there. But I must go on as I can. 
 ===Chinese===
 「我想，」他起身去睡时对妻子说，「我会缓过第二口气的。只是眼下，我不要任何太刺激的东西。巴黎太美了，也太满都是回忆了。」
 
-### XVI / 第十六
+### XVI / XVI
 
 ===Original===
 One Saturday morning in the spring, when the Professor was at work in the old house, he heard energetic footsteps running up the uncarpeted stairway. Louie’s voice called:
@@ -2089,11 +2125,12 @@ St. Peter rose and opened to him. Louie was wearing his golf stockings, and a pu
 “Was it Outland’s, indeed?” Louie stroked it and regarded it in the glass with increased admiration. “I can never forgive destiny that I hadn’t the chance to know that splendid fellow.”
 
 ===Chinese===
+
 春天一个星期六的早晨，教授正在旧屋里伏案，忽然听见一阵虎虎的脚步跑上未铺地毯的楼梯。路易的声音喊道：
-「*cher Papa*（亲爱的岳父），我打扰您太多了吧？」
+「亲爱的岳父（*cher Papa*），我打扰您太多了吧？」
 圣彼得起身给他开门。路易穿着他的高尔夫长袜，上身着一件紫色、带毛皮领的外套。
 「不，我不去打高尔夫。我改了主意，只是没来得及换衣裳。我想请您跟我们一块儿沿湖滨兜一趟风。罗西要和几个朋友在乡村俱乐部（Country Club）吃午饭。我们先陪她兜一圈，再把她送到那儿。今儿这天儿可真好。」路易那双敏锐、好奇的眼睛把这间寒酸的小屋四处打量了一遍。他轻笑起来。「这只老熊，他就是喜欢他这间老窝，是不是？这我太能理解了。您的孩子就是在这儿出生的。不是您的女儿们——是您的儿子们，您那些了不起的西班牙探险家儿子！能和他们沾上亲，哪怕只是姻亲，我都觉得骄傲。还有您这条毯子，这可真有点西班牙味儿！」路易扑向那条紫色毯子，把它披在胸前，把那位铁丝淑女挪开，对着奥古斯塔的镜子端详起自己来。「这给路易做晨衣倒挺合适，是不是？」
-「这是奥特兰的东西——一件宝贝。他那位已故的伙伴从墨西哥带回来的。」
+「这是奥特兰的东西——一件宝贝。他那位失散的伙伴从墨西哥带回来的。」
 「真是奥特兰的？」路易抚摸着它，对着镜子愈加钦慕地端详着。「命运没让我有机会结识那位出色的人物，这事我永远不能原谅它。」
 
 ===Original===
@@ -2103,10 +2140,11 @@ Half an hour later they were spinning along through the country, just coming gre
 “You know, Doctor,” he said presently, “we’ve decided to give up our house before we go abroad, and cut off the rent. We’ll move the books and pictures up to Outland (and our wedding presents, of course), and the silver we’ll put in the bank. There won’t be much of our present furniture that we’ll need. I wonder if you could use any of it? And it has just occurred to me, Rosie,” here he leaned forward and tapped her knee, “that we might ask Scott and Kathleen to come round and select anything they like. No use bothering to sell it, we’d get so little.”
 
 ===Chinese===
+
 教授的眉毛困惑地扬起，像在追问。「那——关于罗西，您知道——说不定会有些尴尬呢。」
 「我从不把他当作情敌，」路易说，一个夸张的大动作把毯子甩了回去。「我把他当作兄弟，一个我所爱慕的、有才华的兄弟。」
 半小时后，他们已驱车飞驰在乡间，万物正刚刚返青。罗莎蒙德和父亲坐在后座，路易面对着他们。教授忽然觉得路易心里有事；他那双不安分的、明亮的眼睛紧紧盯着妻子，仿佛在伺机而动。
-「您知道吗，博士，」过了一会儿他说，「我们决定出国前把这边的房子退了，把租金也省了。我们把书和画都搬到奥特兰去（当然，还有我们收到的结婚礼物），银器存进银行。眼下这些家具，我们用得着的没有多少。不知您能不能用得上其中一些？还有，我刚想到，罗西，」说到这里他探过身去，拍了拍她的膝盖，「我们不妨请司各特和凯瑟琳过来，挑些他们喜欢的东西。费劲去卖也犯不上，卖不了几个钱。」
+「您知道吗，博士，」过了一会儿他说，「我们决定出国前把这边的房子退了，把租金也省了。我们把书和画都搬到奥特兰去（当然，还有我们收到的结婚礼物），银器存进银行。眼下这些家具，我们用得着的没有多少。不知您能不能用得上其中一些？还有，我刚想到，罗西，」说到这里他探过身去，拍了拍她的膝盖，「我们不妨请斯科特和凯瑟琳过来，挑些他们喜欢的东西。费劲去卖也犯不上，卖不了几个钱。」
 
 ===Original===
 Rosamond looked at him in astonishment. It was very evident they had not discussed anything of this sort before. “Don’t be foolish, Louie,” she said quietly. “They wouldn’t want your things.”
@@ -2116,10 +2154,11 @@ Rosamond looked at him in astonishment. It was very evident they had not discuss
 Rosamond’s lip curled.
 
 ===Chinese===
+
 罗莎蒙德惊愕地望着他。显而易见，他们从前没商量过任何这样的事。「别犯傻了，路易，」她平静地说。「他们不会要你的东西的。」
 「可为什么不要呢？」他嬉皮笑脸地追问。「都是些很好的东西。放在奥特兰不合适，放在一栋小房子里却再合适不过。当初我们都是精心挑选的，总不愿它们流进什么脏兮兮的旧货铺子吧。」
 「它们用不着流到那种地方。我们可以把它们存到奥特兰的阁楼里，老天知道那地方够大的！你这会儿根本不必拿它们怎么样。」
-「可要是有人能得着它们的益处，那多可惜。我知道司各特用我那只五斗橱一定挺合适。我记得他当年十分欣赏它，还说他从来没用过一只抽屉像样、能好好放衬衫的橱子呢。」
+「可要是有人能得着它们的益处，那多可惜。我知道斯科特用我那只五斗橱一定挺合适。我记得他当年十分欣赏它，还说他从来没用过一只抽屉像样、能好好放衬衫的橱子呢。」
 罗莎蒙德的嘴唇撇了撇。
 
 ===Original===
@@ -2128,9 +2167,10 @@ Rosamond’s lip curled.
 Louie sank back into his seat and gave it up. “Why do you think such naughty things? I don’t believe it, you know! You are so touchy. Scott and Kitty may be a little standoffish, but it might very possibly make them feel better if you went at them nicely about this.” He rallied and began to coax again. “She’s got it into her head that the McGregors have a grudge, Doctor. There’s nothing to it.”
 
 ===Chinese===
+
 「别这样，罗西！这可不好。别这样！」路易探过身，轻轻摇着她的两肘。「再说，你又没问过他们，怎么能这么肯定麦格雷戈一家不喜欢我们的东西呢？她脑子里竟装着这些莫须有的念头！」
 「他们不会要的，就因为这些东西是我们的，你的和我的，非要说穿的话，」她冷冷地说，从他身边挪开。
-路易倒回座位上，放弃的样子。「你怎么尽想这些不好的念头呢？我才不信呢，你知道的！你这人太敏感。司各特和基蒂也许是有点冷淡，可要是你好好地跟他们提这件事，说不定倒会让他们心里舒坦些。」他又打起精神，重新哄劝起来。「博士，她认定麦格雷戈一家怀恨在心呢。其实没那回事。」
+路易倒回座位上，放弃的样子。「你怎么尽想这些不好的念头呢？我才不信呢，你知道的！你这人太敏感。斯科特和凯蒂也许是有点冷淡，可要是你好好地跟他们提这件事，说不定倒会让他们心里舒坦些。」他又打起精神，重新哄劝起来。「博士，她认定麦格雷戈一家怀恨在心呢。其实没那回事。」
 
 ===Original===
 Rosamond had grown quite pale. Her upper lip, that was so like her mother’s when she was affable, so much harder when she was not, came down like a steel curtain. “I happen to know, Louie, that Scott blackballed you for the Arts and Letters. You can call that a grudge or not, as you please.”
@@ -2139,7 +2179,8 @@ Marsellus was visibly shaken. He looked sad. “Well, if he did, it wasn’t ver
 Louie lay back and shook with laughter. “Oh, the ladies, the ladies! What they do to each other, Professor!”
 
 ===Chinese===
-罗莎蒙德的脸已变得十分苍白。她的上唇——和气时和她母亲如出一辙、不高兴时便硬得多——此刻像一道钢幕落了下来。「路易，我恰好知道，司各特在文学艺术会的入会投票上投了你的黑球。这事你爱叫它怀恨也好，不叫也好，随你。」
+
+罗莎蒙德的脸已变得十分苍白。她的上唇——和气时和她母亲如出一辙、不高兴时便硬得多——此刻像一道钢幕落了下来。「路易，我恰好知道，斯科特在文艺学会的入会投票上投了你的黑球。这事你爱叫它怀恨也好，不叫也好，随你。」
 马塞勒斯显然受了震动。他看上去很难过。「唉，要是他真那么做了，那当然不太好。可是你拿得准吗，罗西？风言风语总是有的，人也爱挑拨人家家里的是非。」
 「不是旁人，也不是风言风语。我千真万确地知道。凯瑟琳最要好的朋友亲口告诉我的。」
 路易往后一仰，笑得直颤。「哎，这些太太们，这些太太们！教授，她们彼此之间下得去的手啊！」
@@ -2150,24 +2191,27 @@ St. Peter was very uncomfortable. “I don’t think I’d accept such evidence,
 Rosamond’s paleness changed to red. Fortunately they were spinning over the gravel loops that led through shaven turf to the Country Club. “You can do as you like with your own things, Louie. But I don’t want any of mine in the McGregors’ bungalow. I know Scott’s brand of humour too well, and the kind of jokes that would be made about them.”
 
 ===Chinese===
-圣彼得十分不安。「这种证据我恐怕不能采信，罗莎蒙德。我不相信司各特会做出这种事，我觉得路易的想法是对的。人都跟孩子似的，而司各特又穷又要面子。我想路易那只五斗橱，要是由路易送给他，准会叫他感动的。我只怕你去办这件事时，不会办得太好看就是了。」
+
+圣彼得十分不安。「这种证据我恐怕不能采信，罗莎蒙德。我不相信斯科特会做出这种事，我觉得路易的想法是对的。人都跟孩子似的，而斯科特又穷又要面子。我想路易那只五斗橱，要是由路易送给他，准会叫他感动的。我只怕你去办这件事时，不会办得太好看就是了。」
 「博士，我亲自到麦格雷戈的办公室去，把这事当面跟他提。他要是瞧不上，那是他倒霉。他将失去一件很派用场的家具。」
-罗莎蒙德脸上的苍白转成了潮红。幸好这时车子已驶上那一条条在修剪齐整的草坪间蜿蜒、通往乡村俱乐部的碎石环形道。「你自己的东西，随你怎么处置，路易。可我不想把我任何一件东西送进麦格雷戈家那栋小平房。司各特那一路的幽默我是太领教了，我也太清楚这些东西到了他们嘴里会被编成什么样的笑话。」
+罗莎蒙德脸上的苍白转成了潮红。幸好这时车子已驶上那一条条在修剪齐整的草坪间蜿蜒、通往乡村俱乐部的碎石环形道。「你自己的东西，随你怎么处置，路易。可我不想把我任何一件东西送进麦格雷戈家那栋小平房。斯科特那一路的幽默我是太领教了，我也太清楚这些东西到了他们嘴里会被编成什么样的笑话。」
 
 ===Original===
 The car stopped. Louie sprang out and gave his arm to his wife. He walked up the steps to the door with her, and his back expressed such patient, protecting kindness that the Professor bit his lower lip with indignation. Louie came back looking quite grey and tired, and sank into the seat beside the Professor with a sadder-and-wiser smile.
 “Louie,” St. Peter spoke with deep feeling, “do you happen to have read a novel of Henry James, *The American*? There’s a rather nice scene in it, in which a young Frenchman, hurt in a duel, apologizes for the behaviour of his family. I’d like to do something of the sort. I apologize to you for Rosamond, and for Scott, if he has done such a mean thing.”
 
 ===Chinese===
+
 车子停了下来。路易跳下车，把胳膊伸给妻子。他陪她走上台阶，向大门走去，他的背影透出那样一种耐心的、护佑般的体贴，惹得教授气愤地咬住了下唇。路易回来时面色灰白、神色疲倦，在教授身边的座位上颓然坐下，嘴角挂着一丝吃了亏、长了智的笑。
-「路易，」圣彼得动情地说，「你读过亨利·詹姆斯（Henry James）的一本小说《美国人》（*The American*）吗？里面有一段挺精彩的情节：一个年轻的法国人决斗受了伤，却替他家人的行为道歉。我倒很想学一学他的样子。我替罗莎蒙德向你道歉，也替司各特——如果他果真做出了这种卑鄙的事。」
+「路易，」圣彼得动情地说，「你读过亨利·詹姆斯（Henry James）的一本小说《美国人》（*The American*）吗？里面有一段挺精彩的情节：一个年轻的法国人决斗受了伤，却替他家人的行为道歉。我倒很想学一学他的样子。我替罗莎蒙德向你道歉，也替斯科特——如果他果真做出了这种卑鄙的事。」
 
 ===Original===
 Louie’s downcast face brightened at once. He squeezed the Professor’s arm warmly. “Oh, *that’s* all right, sir! As for Scott, I can understand. He was the first son of the family, and he was the whole thing. Then I came along, a stranger, and carried off Rosie, and this patent began to pay so well—it’s enough to make any man jealous, and he a Scotchman! But I think Scott will come around in the end; people usually do, if you treat them well, and I mean to. I like the fellow. As for Rosamond, you mustn’t give that a thought. I love her when she’s naughty. She’s a bit unreasonable sometimes, but I’m always hoping for a period of utter, of fantastic unreasonableness, which will be the beginning of a great happiness for us all.”
 “Louie, you are magnanimous and magnificent!” murmured his vanquished father-in-law.
 
 ===Chinese===
-路易低垂的脸登时亮了起来。他热切地紧了紧教授的胳膊。「哎呀，*那*（*that’s*）没什么，先生！至于司各特，我能体谅。他是这家的长子，从前是一家的全部。后来我来了，一个外人，把罗西拐走了，而这项专利又开始这样赚钱——换作任何人都够叫他嫉妒的了，何况他还是个苏格兰人！不过我想司各特终究会回心转意的；人一般都会，只要你好好待他们，我也打算这么待他。我喜欢这小子。至于罗莎蒙德，您千万别往心里去。她犯起小性儿来，我倒爱她爱得更深。她有时是有点不讲道理，可我一直盼着有那么一段彻底的、近乎荒诞的不讲道理的时期，那将是我们所有人巨大幸福的开端。」
+
+路易低垂的脸登时亮了起来。他热切地紧了紧教授的胳膊。「哎呀，*那*没什么，先生！至于斯科特，我能体谅。他是这家的长子，从前是一家的全部。后来我来了，一个外人，把罗西拐走了，而这项专利又开始这样赚钱——换作任何人都够叫他嫉妒的了，何况他还是个苏格兰人！不过我想斯科特终究会回心转意的；人一般都会，只要你好好待他们，我也打算这么待他。我喜欢这小子。至于罗莎蒙德，您千万别往心里去。她犯起小性儿来，我倒爱她爱得更深。她有时是有点不讲道理，可我一直盼着有那么一段彻底的、近乎荒诞的不讲道理的时期，那将是我们所有人巨大幸福的开端。」
 「路易，你真是宽宏大量，了不起！」他那被打败的岳父低声喃喃道。
 
 ### XVII / XVII
@@ -2284,7 +2328,8 @@ One cold, clear night in the fall I started out to hunt up a freight crew that w
 I happened along when a jackpot was running. Two of the fellows I’d come for were in it, and they naturally wanted to finish the hand. I stood by the door with my watch, keeping time for them. Among the players I saw two sheep men who always liked a lively game, and one of the bystanders told me you had to buy a hundred dollars’ worth of chips to get in that night. The crowd was fussing about one fellow, Rodney Blake, who had come in from his engine without cleaning up. That wasn’t customary; the minute a man got in from his run, he took a bath, put on citizen’s clothes, and went to a barber. This Blake was a new fireman on our division. He’d come up town in his greasy overalls and sweaty blue shirt, with his face streaked up with smoke. He’d been drinking; he smelled of it, and his eyes were out of focus. All the other men were clean and freshly shaved, and they were sore at Blake—said his hands were so greasy they marked the cards. Some of them wanted to put him out of the game, but he was a big, heavy-built fellow, and nobody wanted to be the man to do it. It didn’t please them any better when he took the jackpot.
 
 ===Chinese===
-我赶过去的时候，正赶上一个大彩池。我要找的两个人中有两个正在局里，自然想把这一手打完。我拿着表站在门边，替他们掐着点。牌桌当中，我认出了两个养羊的伙计，他们一向爱玩大的；旁边一个看客告诉我，那晚要上桌，非得买一百美元的筹码不可。那一屋子人正为一个家伙闹得不痛快——罗德尼·布雷克（Rodney Blake），他是刚从机车上下来的，连脸都没洗一把。这可不合规矩；一个人一跑完车，头一件事就是洗澡、换上便装、上理发店。这个布雷克是我们这一段新来的司炉工。他穿着一身油乎乎的工装裤、一件汗透的蓝衬衫就上了街，脸上还带着一道道烟灰的痕迹。他喝了酒；一身酒气，眼神也散了焦。在场的别人都干干净净、刚刮过脸，都对布雷克一肚子火——说他那双手油得在牌上留印子。有几个想把他赶出局，可他是个膀大腰圆的壮汉，谁也不想当那个出头的人。等他一把赢走了大彩池，大伙儿心里就更不痛快了。
+
+我赶过去的时候，正赶上一个大彩池。我要找的班组里有两个人正在局里，自然想把这一手打完。我拿着表站在门边，替他们掐着点。牌桌当中，我认出了两个养羊的伙计，他们一向爱玩大的；旁边一个看客告诉我，那晚要上桌，非得买一百美元的筹码不可。那一屋子人正为一个家伙闹得不痛快——罗德尼·布雷克（Rodney Blake），他是刚从机车上下来的，连脸都没洗一把。这可不合规矩；一个人一跑完车，头一件事就是洗澡、换上便装、上理发店。这个布雷克是我们这一段新来的司炉工。他穿着一身油乎乎的工装裤、一件汗透的蓝衬衫就上了街，脸上还带着一道道烟灰的痕迹。他喝了酒；一身酒气，眼神也散了焦。在场的别人都干干净净、刚刮过脸，都对布雷克一肚子火——说他那双手油得在牌上留印子。有几个想把他赶出局，可他是个膀大腰圆的壮汉，谁也不想当那个出头的人。等他一把赢走了大彩池，大伙儿心里就更不痛快了。
 
 ===Original===
 I got my two men and hurried them out, and two others from the row along the wall took their places. One of the chaps who left with me asked me to go up to his house and get his grip with his work clothes. He’d lost every cent of his pay cheque and didn’t want to face his wife. I asked him who was winning.
@@ -2317,7 +2362,8 @@ I thought I’d better follow him home. I knew he lodged with an old Mexican wom
 I struck a match and lit a candle. The bed took up half the room; on the dresser was a grip with his clean clothes in it, just as he’d brought it in from his run. I took out the clothes and began picking up the money; got the bills out of his hat, emptied his pockets, and collected the coins that lay in the hollow of the bed about his hips, and put it all into the grip. Then I blew out the light and sat down to listen. I trusted all the boys who were at the Ruby Light that night, except Barney Shea. He might try to pull something off on a stranger, down in Mexican town. We had a quiet night, however, and a cold one. I found Blake’s winter overcoat hanging on the wall and wrapped up in it. I wasn’t a bit sorry when the roosters began to crow and the dogs began barking all over Mexican town. At last the sun came up and turned the desert and the ’dobe town red in a minute. I began to shake the man on the bed. Waking men who didn’t want to get up was part of my job, and I didn’t let up on him until I had him on his feet.
 
 ===Chinese===
-我想我还是跟着他回家为好。我知道他寄住在一个老墨西哥女人家里，在机车库后面那个黄皮肤区。他那间屋的门朝着街，漆成天蓝色。他进了屋，既没点灯，也没动手脱衣，就那么原样一头栽倒在床上睡着了。他的帽子卡在床头的铁栏杆中间，金币从口袋里滚出来，在黑暗里满光地板地乱滚。
+
+我想我还是跟着他回家为好。我知道他寄住在一个老墨西哥女人家里，在机车库后面那个土黄街区。他那间屋的门朝着街，漆成天蓝色。他进了屋，既没点灯，也没动手脱衣，就那么原样一头栽倒在床上睡着了。他的帽子卡在床头的铁栏杆中间，金币从口袋里滚出来，在黑暗里满光地板地乱滚。
 我划了一根火柴，点上一支蜡烛。那张床占了半间屋子；梳妆台上放着一只旅行袋，里头是他那身干净衣裳，还是他跑车回来时拎进来的样子。我把衣裳掏出来，开始捡钱；从帽子里把钞票取出来，掏空他的口袋，把在他腰边床褥凹处散落的硬币都收拢，全装进那只旅行袋里。然后我吹灭了灯，坐下来听动静。那夜在「红宝石之光」的人我都信得过，只除了巴尼·谢。在墨西哥人镇那边，他对一个外乡人说不定会动手脚。然而那一夜很太平，也很冷。我找到布雷克挂在墙上的冬大衣，把自己裹了进去。等到公鸡开始打鸣、满墨西哥人镇的狗都叫起来，我可一点儿也不觉得难受。太阳终于升起来，一眨眼就把那片沙漠和那座土坯小镇染成了红色。我开始摇床上那个人。把不想起床的人叫醒，本就是我分内的事，我不依不饶，直到把他从床上弄起来站直了为止。
 
 ===Original===
@@ -2332,8 +2378,9 @@ I told him I didn’t want anything off him but breakfast, and I wanted that pre
 “It’s worse than wet. You oughtn’t to go up town without changing. You’re a stranger here, and it makes a bad impression.”
 
 ===Chinese===
+
 「嗨，小子，来叫我班的？」
-我跟他说，我来叫他，是请他去哈维之家（Harvey House）吃一顿早饭。「你欠我个人情。昨儿夜里是我把你弄回来的。」
+我跟他说，我来叫他，是请他去哈维旅馆（Harvey House）吃一顿早饭。「你欠我个人情。昨儿夜里是我把你弄回来的。」
 「行啊，有伴儿我乐意。等我稍微洗一把。」他拿着肥皂、毛巾和梳子走进院子——那是个齐齐整整、铺着沙子的小方院，四周围满花和藤蔓——在水泵下面的石槽边洗起来。接着他喊我过去给他往头上抽水。他在那股凉水里淋了几秒钟，便直起腰来，牙齿捉对儿打架。
 「这下子谁脑袋里的威士忌都该冲干净了，是不是？真痛快，汤姆。」过了一会儿他开始摸自己两侧的口袋。「我是做了个什么梦呢，还是昨儿夜里我连着赢了一串大彩池？」
 「钱在你旅行袋里，」我告诉他。「这钱你不配得，你醉成那样根本顾不上它。我只好跟着你，从泥地里把它捡起来。」
@@ -2384,7 +2431,8 @@ Late in October, Rapp, the foreman, came along to accompany us down to the winte
 The cabin stood in a little grove of piñons, about thirty yards back from the Cruzados river, facing south and sheltered on the north by a low hill. The grama grass grew right up to the doorstep, and the rabbits were running about and the grasshoppers hitting the door when we pulled up and looked at the place. There was no litter around, it was as clean as a prairie-dog’s house. No outbuildings, except a shed for our horses. The hillside behind was sandy and covered with tall clumps of deer-horn cactus, but there was nothing but grass to the south, with streaks of bright yellow rabbit-brush. Along the river the cottonwoods and quaking asps had already turned gold. Just across from us, overhanging us, indeed, stood the mesa, a pile of purple rock, all broken out with red sumach and yellow aspens up in the high crevices of the cliffs. From the cabin, night and day, you could hear the river, where it made a bend round the foot of the mesa and churned over the rocks. It was the sort of place a man would like to stay in forever.
 
 ===Chinese===
-小木屋坐落在一小片矮松（piñon）林里，离克鲁萨多斯河（Cruzados river）约莫三十码远，朝南，北面有一道低矮的山岗替它挡着风。格兰马草（grama grass）一直长到门槛跟前，我们赶车到了、打量这地方的时候，野兔正四处乱跑，蚱蜢蹦到了门上。四下没有一点杂物，干净得像草原犬鼠的窝。除了一个拴马的棚子，再没别的附属屋舍。屋后的山坡是沙土地，一丛一丛高高的鹿角仙人掌（deer-horn cactus）盖满了；可南边除了草什么也没有，只一道道鲜黄的兔刷草（rabbit-brush）。河两岸的三角叶杨（cottonwoods）和白杨（quaking asps）已经转成了金黄。就在我们对岸——简直可以说是悬在我们头顶上——矗立着那座台地（mesa），一整堆紫色的岩石，崖壁高处的裂缝里尽是红的漆树（sumach）和黄的山杨。从屋里，日日夜夜，你都听得见河水——它在台地脚下拐了个弯，在石头上翻滚咆哮。这种地方，人巴不得一辈子待下去。
+
+小木屋坐落在一小片矮松（piñon）林里，离克鲁萨多斯河（Cruzados river）约莫三十码远，朝南，北面有一道低矮的山岗替它挡着风。格兰马草（grama grass）一直长到门槛跟前，我们赶车到了、打量这地方的时候，野兔正四处乱跑，蚱蜢蹦到了门上。四下没有一点杂物，干净得像草原犬鼠的窝。除了一个拴马的棚子，再没别的附属屋舍。屋后的山坡是沙土地，一丛一丛高高的鹿角仙人掌（deer-horn cactus）盖满了；可南边除了草什么也没有，只一道道鲜黄的兔刷草（rabbit-brush）。河两岸的三角叶杨（cottonwoods）和山杨（quaking asps）已经转成了金黄。就在我们对岸——简直可以说是悬在我们头顶上——矗立着那座台地（mesa），一整堆紫色的岩石，崖壁高处的裂缝里尽是红的漆树（sumach）和黄的山杨。从屋里，日日夜夜，你都听得见河水——它在台地脚下拐了个弯，在石头上翻滚咆哮。这种地方，人巴不得一辈子待下去。
 
 ===Original===
 I helped Rapp open the wooden shutters and sweep out the cabin. We put clean blankets on the bunks, and stowed away bacon and coffee and canned stuff on the shelves behind the cookstove. I confess I looked forward to cooking on an iron stove with four holes. Rapp explained to me that Blake and I wouldn’t be able to enjoy all this luxury together for a time. He wanted the herd kept some distance to the north as long as the grass held out up there, and Roddy and I could take turn about, one camping near the cattle and one sleeping in a bed.
@@ -2418,7 +2466,8 @@ I remarked that I had had my eye on the mesa all summer and meant to climb it.
 After the foreman left us, we settled down to easy living and fine weather; blue and gold days, and clear, frosty nights. We kept the cattle off to the north and east and alternated in taking charge of them. One man was with the herd while the other got his sleep and did the cooking at the cabin. The mesa was our only neighbour, and the closer we got to it, the more tantalizing it was. It was no longer a blue, featureless lump, as it had been from a distance. Its skyline was like the profile of a big beast lying down; the head to the north, higher than the flanks around which the river curved. The north end we could easily believe impassable﻿—sheer cliffs that fell from the summit to the plain, more than a thousand feet. But the south flank, just across the river from us, looked accessible by way of the deep canyon that split the bulk in two, from the top rim to the river, then wound back into the solid cube so that it was invisible at a distance, like a mouse track winding into a big cheese. This canyon didn’t break the solid outline of the mesa, and you had to be close to see that it was there at all. We faced the mesa on its shortest side; it was only about three miles long from north to south, but east and west it measured nearly twice that distance. Whether the top was wooded we couldn’t see﻿—it was too high above us; but the cliffs and canyon on the river side were fringed with beautiful growth, groves of quaking asps and piñons and a few dark cedars, perched up in the air like the hanging gardens of Babylon. At certain hours of the day, those cedars, growing so far up on the rocks, took on the bluish tint of the cliffs themselves.
 
 ===Chinese===
-工头走了以后，我们便安顿下来，过起舒坦的日子，赶上好天气；白天蓝澄澄、金灿灿，夜里清清朗朗，降着白霜。我们把牛群放在北边和东边，轮流照看。一个人跟着牛群，另一个就在屋里睡觉、做饭。那座台地是我们唯一的邻居，我们越靠近它，它就越撩拨人心。它再也不是远处望去时那蓝蓝的、光秃秃的一团了。它的天际线像一头卧着的大兽的侧影：兽头朝北，比那两条被河水环绕的腰腹还要高。北端我们很容易相信是无法攀越的——陡直的崖壁从山顶一直落到平原，足有一千多英尺。可南面的腰腹，就在河对岸，看起来倒似乎上得去：一条深峡谷把整座山体劈成两半，从顶上的边缘一直裂到河边，再往这块实心的方块里蜿蜒回去，远远望去根本看不见，像一条老鼠道钻进了一块大奶酪。这条峡谷并没有打破台地那浑然一体的轮廓，你非得走到近处，才看得出它在那儿。我们正对着台地最短的一边；它南北不过三英里来长，东西却有将近两倍那么宽。顶上长没长树，我们看不见——它在我们头顶太高了；可河这边的崖壁和峡谷边上，却缀着一簇簇好看的草木：一片片的白杨和矮松，还有几棵黑黝黾的雪松，高高地悬在半空，活像巴比伦的空中花园。一天里有些时辰，那些长在如此高处的岩石上的雪松，会染上崖壁本身那种蓝幽幽的颜色。
+
+工头走了以后，我们便安顿下来，过起舒坦的日子，赶上好天气；白天蓝澄澄、金灿灿，夜里清清朗朗，降着白霜。我们把牛群放在北边和东边，轮流照看。一个人跟着牛群，另一个就在屋里睡觉、做饭。那座台地是我们唯一的邻居，我们越靠近它，它就越撩拨人心。它再也不是远处望去时那蓝蓝的、光秃秃的一团了。它的天际线像一头卧着的大兽的侧影：兽头朝北，比那两条被河水环绕的腰腹还要高。北端我们很容易相信是无法攀越的——陡直的崖壁从山顶一直落到平原，足有一千多英尺。可南面的腰腹，就在河对岸，看起来倒似乎上得去：一条深峡谷把整座山体劈成两半，从顶上的边缘一直裂到河边，再往这块实心的方块里蜿蜒回去，远远望去根本看不见，像一条老鼠道钻进了一块大奶酪。这条峡谷并没有打破台地那浑然一体的轮廓，你非得走到近处，才看得出它在那儿。我们正对着台地最短的一边；它南北不过三英里来长，东西却有将近两倍那么宽。顶上长没长树，我们看不见——它在我们头顶太高了；可河这边的崖壁和峡谷边上，却缀着一簇簇好看的草木：一片片的山杨和矮松，还有几棵黑黝黝的雪松，高高地悬在半空，活像巴比伦的空中花园。一天里有些时辰，那些长在如此高处的岩石上的雪松，会染上崖壁本身那种蓝幽幽的颜色。
 
 ===Original===
 It was light up there long before it was with us. When I got up at daybreak and went down to the river to get water, our camp would be cold and grey, but the mesa top would be red with sunrise, and all the slim cedars along the rocks would be gold﻿—metallic, like tarnished gold-foil. Some mornings it would loom up above the dark river like a blazing volcanic mountain. It shortened our days, too, considerably. The sun got behind it early in the afternoon, and then our camp would lie in its shadow. After a while the sunset colour would begin to stream up from behind it. Then the mesa was like one great ink-black rock against a sky on fire.
@@ -2512,7 +2561,8 @@ It was beautifully proportioned, that tower, swelling out to a larger girth a li
 As I stood looking up at it, I wondered whether I ought to tell even Blake about it; whether I ought not to go back across the river and keep that secret as the mesa had kept it. When I at last turned away, I saw still another canyon branching out of this one, and in its wall still another arch, with another group of buildings. The notion struck me like a rifle ball that this mesa had once been like a beehive; it was full of little cliff-hung villages, it had been the home of a powerful tribe, a particular civilization.
 
 ===Chinese===
-我站在那里仰望它，心里却踌躇起来：这事我该不该就连布雷克也告诉他呢？我该不该回到河对岸去，把这个秘密守住，就像台地一直守着它那样？等我终于转身要走的时候，我又看见从这条峡谷里还分出另一条峡谷，而在它崖壁上，又是一个石洞，又有一群落落在一起的屋宇。一个念头像步枪子弹一样击中了我：这座台地从前一定像一座蜂房；它里头密密麻麻全是这种悬在崖壁上的小村落，它曾是一个强悍的部族、一个独特的文明的家园。
+
+我站在那里仰望它，心里却踌躇起来：这事我该不该就连布雷克也告诉他呢？我该不该回到河对岸去，把这个秘密守住，就像台地一直守着它那样？等我终于转身要走的时候，我又看见从这条峡谷里还分出另一条峡谷，而在它崖壁上，又是一个石洞，又有一群簇拥在一起的屋宇。一个念头像步枪子弹一样击中了我：这座台地从前一定像一座蜂房；它里头密密麻麻全是这种悬在崖壁上的小村落，它曾是一个强悍的部族、一个独特的文明的家园。
 
 ===Original===
 That night when I got home Blake was on the riverbank waiting for me. I told him I’d rather not talk about my trip until after supper﻿—that I was beat out. I think he’d meant to upbraid me for sneaking off, but he didn’t. He seemed to realize from the first that this was a serious matter to me, and he accepted it in that way.
@@ -2581,7 +2631,8 @@ Blake and I got over to the mesa together for the first time early in May. We ca
 In front of the cluster of buildings, there was an open space, like a courtyard. Along the outer edge of this yard ran a low stone wall. In some places the wall had fallen away from the weather, but the buildings themselves sat so far back under the rim rock that the rain had never beat on them. In thunderstorms I’ve seen the water come down in sheets over the face of that cavern without a drop touching the village.
 
 ===Chinese===
-五月初，布雷克和我头一回一起渡河上了台地。我们把能带的食物都带上了，还有一把斧头、一把铲子。我们花了好几天才找到一条从匣子峡谷（box canyon）谷底通往崖城（the Cliff City）的小路。那路断断续续，中间被几处太陡、人爬不上去的石台截断。在其中一道石台旁边，我们躺着一根早已干透的老雪松树干，上面凿着一级级踏脚的缺口。这是个明摆着的提示。我们砍倒了几棵树，把它们搭上路中那些缺口。快到那个礼拜的末尾、口粮将尽时，我们爬完了最后一段，踏上了那块石台——那就是崖城的地板。
+
+五月初，布雷克和我头一回一起渡河上了台地。我们把能带的食物都带上了，还有一把斧头、一把铲子。我们花了好几天才找到一条从匣子峡谷（box canyon）谷底通往崖城（the Cliff City）的小路。那路断断续续，中间被几处太陡、人爬不上去的石台截断。在其中一道石台旁边，我们发现躺着一根早已干透的老雪松树干，上面凿着一级级踏脚的缺口。这是个明摆着的提示。我们砍倒了几棵树，把它们搭上路中那些缺口。快到那个礼拜的末尾、口粮将尽时，我们爬完了最后一段，踏上了那块石台——那就是崖城的地板。
 在那片建筑群前面，有一块空地，像一个院落。院子外围沿边有一道低矮的石墙。有几处墙被风雨剥蚀坍了，可那些房子本身深深缩在檐岩（rim rock）底下，雨水从来打不到它们身上。打雷下雨的时候，我亲眼见过水像帘子一样顺着那洞窟的正面整面整面地往下泻，却没有一滴落进村子里。
 
 ===Original===
@@ -2644,7 +2695,8 @@ By the first of July our money was nearly gone, but we had our road made, and ou
 Henry, besides doing the housekeeping, was very eager to help us in the “rew-ins,” as he called them. He was more patient than we, and would dig with his fingers half a day to get a pot out of a rubbish pile without breaking it. After all, the old man had a wider knowledge of the world than either of us, and it often came in handy. When we were working in a pale pink house, with two stories, and a sort of balcony before the upper windows, we came on a closet in the wall of the upstairs room; in this were a number of curious things, among them a deerskin bag full of little tools. Henry said at once they were surgical instruments; a stone lancet, a bunch of fine bone needles, wooden forceps, and a catheter.
 
 ===Chinese===
-亨利除了操持家务，还很热心地要帮我们干他所谓的「撸因斯」——他把 ruins（废墟）说成那样。他比我们更有耐性，为了从一堆垃圾里挖出一只罐子而不把它弄破，他会用手指头挖上半天。毕竟这老头比我们俩谁见过的世面都多，这一点常常很派得上用场。我们在一座浅粉色的房子里干活，那房子有两层，上层窗子前面有一种小阳台；我们在楼上房间的墙壁里发现一个壁橱，里面有一些稀奇古怪的东西，其中有一只装满小工具的鹿皮袋。亨利一口咬定那是外科器具：一把石制的柳叶刀、一束细骨针、木制的镊子，还有一根导液管。
+
+亨利除了操持家务，还很热心地要帮我们干他所谓的「撸因斯」——他把废墟（ruins）说成那样。他比我们更有耐性，为了从一堆垃圾里挖出一只罐子而不把它弄破，他会用手指头挖上半天。毕竟这老头比我们俩谁见过的世面都多，这一点常常很派得上用场。我们在一座浅粉色的房子里干活，那房子有两层，上层窗子前面有一种小阳台；我们在楼上房间的墙壁里发现一个壁橱，里面有一些稀奇古怪的东西，其中有一只装满小工具的鹿皮袋。亨利一口咬定那是外科器具：一把石制的柳叶刀、一束细骨针、木制的镊子，还有一根导液管。
 
 ===Original===
 One thing we knew about these people; they hadn’t built their town in a hurry. Everything proved their patience and deliberation. The cedar joists had been felled with stone axes and rubbed smooth with sand. The little poles that lay across them and held up the clay floor of the chamber above, were smoothly polished. The door lintels were carefully fitted (the doors were stone slabs held in place by wooden bars fitted into hasps). The clay dressing that covered the stone walls was tinted, and some of the chambers were frescoed in geometrical patterns, one colour laid on another. In one room was a painted border, little tents, like Indian teepees, in brilliant red.
@@ -2668,7 +2720,8 @@ They hadn’t moved away, for they had taken none of their belongings, not even 
 At last we came upon one of the original inhabitants﻿—not a skeleton, but a dried human body, a woman. She was not in the Cliff City; we found her in a little group of houses stuck up in a high arch we called the Eagle’s Nest. She was lying on a yucca mat, partly covered with rags, and she had dried into a mummy in that water-drinking air. We thought she had been murdered; there was a great wound in her side, the ribs stuck out through the dried flesh. Her mouth was open as if she were screaming, and her face, through all those years, had kept a look of terrible agony. Part of the nose was gone, but she had plenty of teeth, not one missing, and a great deal of coarse black hair. Her teeth were even and white, and so little worn that we thought she must have been a young woman. Henry named her Mother Eve, and we called her that. We put her in a blanket and let her down with great care, and kept her in a chamber in the Cliff City.
 
 ===Chinese===
-我们终于碰上了原先的居民中的一个——不是一副骸骨，而是一具干透的人体，一个女人。她不在崖城里；我们在一处高高拱起、我们称作鹰巢的地方，一小群房屋里找到了她。她躺在一张丝兰纤维的垫子上，半盖着些破布，在那饮水的干燥空气里变成了一具木乃伊。我们觉得她是被人谋杀的；她腰间有一处大伤口，肋骨从干枯的皮肉里戳了出来。她嘴张着，像是在尖叫，那张脸经过这么多年，仍保留着一种极其痛苦的神情。鼻子缺了一部分，但她牙齿齐全，一颗不少，还有一头浓密的粗黑头发。她的牙齿齐整、洁白，磨损得那样少，我们断定她生前一定是个年轻女人。亨利给她取名「夏娃妈妈」，我们也就这么叫她。我们用毯子裹住她，小心翼翼地把她放下去，存放在崖城的一个房间里。
+
+我们终于碰上了原先的居民中的一个——不是一副骸骨，而是一具干透的人体，一个女人。她不在崖城里；我们在一处高高拱起、我们称作鹰巢的地方，一小群房屋里找到了她。她躺在一张丝兰纤维的垫子上，半盖着些破布，在干燥得能吸干水分的空气里变成了一具木乃伊。我们觉得她是被人谋杀的；她腰间有一处大伤口，肋骨从干枯的皮肉里戳了出来。她嘴张着，像是在尖叫，那张脸经过这么多年，仍保留着一种极其痛苦的神情。鼻子缺了一部分，但她牙齿齐全，一颗不少，还有一头浓密的粗黑头发。她的牙齿齐整、洁白，磨损得那样少，我们断定她生前一定是个年轻女人。亨利给她取名「夏娃老祖」，我们也就这么叫她。我们用毯子裹住她，小心翼翼地把她放下去，存放在崖城的一个房间里。
 
 ===Original===
 Yes, we found three other bodies, but afterward. One day, working in the Cliff City, we came upon a stone slab at one end of the cavern, that seemed to lead straight into the rock. It was set in cement, and when we loosened it we found it opened into a small, dark chamber. In this there had been a platform, of fine cedar poles laid side by side, but it had crumbled. In the wreckage were three bodies, one man and two women, wrapped in yucca-fibre, all in the same posture and apparently prepared for burial. They were the bodies of old people. We believed they were among the aged who were left behind when the tribe went down to live on their farms in the summer season; that they had died in the absence of the villagers, and were put into this mortuary chamber to await the return of the tribe, when they would have their funeral rites. Probably these people burned their dead. Of course an archaeologist could have told a great deal about that civilization from those bodies. But they never got to an archaeologist﻿—at least, not on this side of the world.
@@ -2689,8 +2742,9 @@ We buried Henry on the mesa. Father Duchene stayed on with us a week to keep us 
 Why had they ceased? That question puzzled him, too. Smallpox, any epidemic, would have left unburied bodies. Father Duchene suggested what Dr. Ripley, in Washington, afterward surmised: that the tribe had been exterminated, not here in their stronghold, but in their summer camp, down among the farms across the river. Father Duchene had been among the Indians nearly twenty years then, he had seventeen Indian pueblos in his parish, and he spoke several Indian dialects. He was able to explain the use of many of the implements we found, especially those used in religious ceremonies. The night before he left us, he summed up the results of his week’s study, something like this:
 
 ===Chinese===
+
 我们把亨利葬在了台地上。迪谢纳神父留下来陪了我们一个星期。我们伤心得几乎要撒手不干了。可他早就打算来看看我们的发现，是他把我们的心事从悲痛上引开了。他每天都不知疲倦地工作。他把我们做过的每一件事都重新过了一遍，把每一样东西都细细地察看：陶器、织物、石制工具，还有食物的残迹。他量了那些木乃伊的头颅，断定他们脑容量良好。那道深深磨进石头里的小径正中央，长着一棵老雪松，他把它砍倒，借着随身带的袖珍显微镜数它的年轮。用肉眼是数不清的，因为那棵树既是从岩石里一道小缝中长出来的，每年的生长量又极少，那些年轮非得借助放大镜才看得见。他砍倒的那棵树，记录着三百三十六年的生长，而它要在这条被人踩得光滑的小径上生根发芽，只能是人的脚已经不再来来去去之后的事。
-他们为什么不再来了呢？这个问题同样困扰着他。天花（smallpox），任何一种瘟疫，都会留下无人掩埋的尸首。迪谢纳神父提出了后来华盛顿（Washington）的雷普利博士（Dr. Ripley）也作出的推测：这个部族是被灭绝的——并非在这座他们的堡垒里，而是在他们河对岸农场下方的夏营里。那时迪谢纳神父在印第安人中间已经住了将近二十年，他的教区里有十七个印第安普韦布洛（pueblo）村落，他会说好几种印第安方言。我们发现的许多器具，尤其是那些宗教仪式上用的，他都能讲清它们的用途。临走的前一夜，他把这一个星期研究的结果，大致这样归纳道：
+他们为什么不再来了呢？这个问题同样困扰着他。天花（smallpox），任何一种瘟疫，都会留下无人掩埋的尸首。迪谢纳神父提出了后来华盛顿（Washington）的里普利博士（Dr. Ripley）也作出的推测：这个部族是被灭绝的——并非在这座他们的堡垒里，而是在他们河对岸农场下方的夏营里。那时迪谢纳神父在印第安人中间已经住了将近二十年，他的教区里有十七个印第安普韦布洛（pueblo）村落，他会说好几种印第安方言。我们发现的许多器具，尤其是那些宗教仪式上用的，他都能讲清它们的用途。临走的前一夜，他把这一个星期研究的结果，大致这样归纳道：
 
 ===Original===
 “The two square towers on the mesa top, to which you have given little attention, were unquestionably granaries. Under the stones and earth fallen from the walls, there is a quantity of dried corn on the ear. Not a great harvest, for life must have come to an end here in the summer, when the new crop was not yet garnered and the last year’s grain was getting low. The semicircular ridge on the mesa top, which you can see distinctly among the piñons when the sun is low and brings it into high relief, is the buried wall of an amphitheatre, where probably religious exercises and games took place. I advise you not to dig into it. It is probably the most important thing here, and should be left for scholars to excavate.
@@ -2876,7 +2930,8 @@ Virginia Ward, who had been so kind to me, went out to lunch with me that day, a
 The only other person besides Virginia who was genuinely concerned about my affair was a young Frenchman, a lieutenant attached to the French Embassy, who came to the Smithsonian often on business connected with this same International Exposition. He was nice and polite to Virginia, and she introduced him to me. We used to walk down along the Potomac together. He studied my photographs and asked me such intelligent questions about everything that it was a pleasure to talk to him. He had a fine attitude about it all; he was thoughtful, critical, and respectful. I feel sure he’d have gone back to New Mexico with me if he’d had the money. He was even poorer than I.
 
 ===Chinese===
-弗吉尼亚·沃德这一向我待我这样好，那天跟我出去吃午饭，也承认我是叫人给涮了。她几乎和我一样失望。她说里普利博士真心在乎的只有一件事，那就是白蹭一趟欧洲、在评判会上充个数、再弄一枚勋章。「主任要的也是这个，」她说，「那些死了不知多久的印第安人，他们才不放在心上。他们放在心上的，是上巴黎去，在外套上再添一条绶带。」
+
+弗吉尼亚·沃德这一向待我这样好，那天跟我出去吃午饭，也承认我是叫人给涮了。她几乎和我一样失望。她说里普利博士真心在乎的只有一件事，那就是白蹭一趟欧洲、在评判会上充个数、再弄一枚勋章。「主任要的也是这个，」她说，「那些死了不知多久的印第安人，他们才不放在心上。他们放在心上的，是上巴黎去，在外套上再添一条绶带。」
 
 除了弗吉尼亚之外，唯一对我这事真上心的，是一个年轻的法国人——法国大使馆的一位武官，他常为这同一桩博览会的事到史密森学会来。他对弗吉尼亚很和气有礼，她便把他介绍给我。我们仨常常一道沿着波托马克河（Potomac）散步。他仔细看过我的照片，问的每一个问题都那样在行，跟他谈这些事简直是一种愉快。他对这事的态度极正；他肯动脑子，有眼力，又懂得尊重人。我敢说，要是他出得起盘缠，他一定跟我回新墨西哥去了。他比我还穷。
 
@@ -2906,13 +2961,14 @@ I begged him to tell me what stuff he meant.
 “Why, your curios. This German, Fechtig, come along; he’d been buying up a lot of Indian things out here, and he bought your whole outfit and paid four thousand dollars down for it. The transaction made quite a stir here in Tarpin. I’m not kicking. I made a good thing out of it. My mules were busy three weeks packing the stuff out of there on their backs, and I held the Dutchman up for a fancy price. He had packing cases made at the wagon shop and took ’em up to the mesa full of straw and sawdust, and packed the curios out there. I lost one of my mules, too. You remember Jenny? Well, they were leading her down with a big box on her, and right there where the trail runs so narrow around a bump in the cliff above Black Canyon, she lost her balance and fell clean to the bottom, her load on her. Pretty near a thousand feet, I guess. We never went down to hold a postmortem, but Fechtig paid for her like a gentleman.”
 
 ===Chinese===
+
 我跟他说，我不懂他在讲什么。
 
-「你是说，你没听说那个德国人费蒂希（Fechig）的事？嗬，罗德尼给你留着个天大的意外呢！嗨呀，他这运气真是绝了！你们那批东西，他落袋了一笔不坏的小款子。」
+「你是说，你没听说那个德国人费蒂希（Fechtig）的事？嗬，罗德尼给你留着个天大的意外呢！嗨呀，他这运气真是绝了！你们那批东西，他落袋了一笔不坏的小款子。」
 
 我求他告诉我，是哪一批东西。
 
-「嗐，就是你们的那些古怪玩意儿啊。这个叫费蒂希的德国人来了；他一直在这一带四处收购印第安人的东西，就把你们那一整套全买下了，当场付了四千块现洋。这桩买卖在塔平这地方闹得可不小。我没什么可抱怨的。我也跟着沾了光。我那几头骡子整整三个礼拜，驮着那些东西从台地上往外背，我对那荷兰人狠狠宰了一刀，要了个好价钱。他叫造车的铺子打了些包装箱，装满了稻草锯末抬上台去，就在那边把那些古董装箱。我也赔了一头骡子。你记得珍妮（Jenny）吧？唉，他们牵着它、驮着一只大箱子往下走，正走到黑峡谷（Black Canyon）上头那条小径——就是绕着崖壁上一处凸岩窄得只能擦身而过的地方——它一个没稳住，带着那一驮子货，径直跌到了谷底。少说也有一千英尺吧。我们没下去验过尸，可费蒂希倒挺大方，照价赔了它。」
+「嗐，就是你们的那些古怪玩意儿啊。这个叫费蒂希的德国人来了；他一直在这一带四处收购印第安人的东西，就把你们那一整套全买下了，当场付了四千块现洋。这桩买卖在塔平这地方闹得可不小。我没什么可抱怨的。我也跟着沾了光。我那几头骡子整整三个礼拜，驮着那些东西从台地上往外背，我对那德国佬狠狠宰了一刀，要了个好价钱。他叫造车的铺子打了些包装箱，装满了稻草锯末抬上台去，就在那边把那些古董装箱。我也赔了一头骡子。你记得珍妮（Jenny）吧？唉，他们牵着它、驮着一只大箱子往下走，正走到黑峡谷（Black Canyon）上头那条小径——就是绕着崖壁上一处凸岩窄得只能擦身而过的地方——它一个没稳住，带着那一驮子货，径直跌到了谷底。少说也有一千英尺吧。我们没下去验过尸，可费蒂希倒挺大方，照价赔了它。」
 
 ===Original===
 I remember I sat down on the sofa in Hook’s office because I couldn’t stand up any longer, and the smell of the horse blankets began to make me deathly sick. In a minute I went over, like a girl in a novel. Hook pulled me out on the sidewalk and gave me some whisky out of his pocket flask.
@@ -2938,7 +2994,8 @@ I had heard all I wanted to hear. I went to the hotel, got a room, and lay down 
 At the first blink of daylight I jumped up from my damnable bed and went round to the stable to rout Hook out of his bunk. We had breakfast and got out of town with his best team. On the way to the mesa we had a breakdown, one of the old dry wheels smashed to splinters. Hook had to unhitch and ride back to Tarpin and get another. Everything took an unreasonably long time, and the afternoon was half gone when he put me and my trunk down at the foot of the Black Canyon trail. Every inch of that trail was dear to me, every delicate curve about the old piñon roots, every chancy track along the face of the cliffs, and the deep windings back into shrubbery and safety. The wild-currant bushes were in bloom, and where the path climbed the side of a narrow ravine, the scent of them in the sun was so heavy that it made me soft, made me want to lie down and sleep. I wanted to see and touch everything, like homesick children when they come home.
 
 ===Chinese===
-天刚一透亮，我就从那张要命的长凳上跳下来，绕到马厩去把胡克从他的铺上掀了起来。我们吃过早饭，套上他最好的一对马出了镇。往台地去的路上，车坏了一回，一只干透了的旧轮子碎成了劈柴。胡克只好卸了马，骑回塔平去另换一只。桩桩件件都拖长得不成道理，等他把我、连同我的箱子放在黑峡谷那条小径的起点时，下午已经过去了一多半。那条小径的每一寸，于我都是亲的——绕着老矮松树根的每一道秀气的弯、沿崖壁的每一段险径，还有深深钻回灌木丛、钻回安全的每一处回旋，都是亲的。野醋栗的灌木正开着花，那条小径沿着一条窄沟的一侧往上爬的地方，那花香在日头底下浓得发腻，叫人心里发软，叫人想就地躺下去睡一觉。我什么都想看一眼、摸一下，就像离家的孩子终于回到家那样。
+
+天刚一透亮，我就从那张要命的床上跳下来，绕到马厩去把胡克从他的铺上掀了起来。我们吃过早饭，套上他最好的一对马出了镇。往台地去的路上，车坏了一回，一只干透了的旧轮子碎成了劈柴。胡克只好卸了马，骑回塔平去另换一只。桩桩件件都拖长得不成道理，等他把我、连同我的箱子放在黑峡谷那条小径的起点时，下午已经过去了一多半。那条小径的每一寸，于我都是亲的——绕着老矮松树根的每一道秀气的弯、沿崖壁的每一段险径，还有深深钻回灌木丛、钻回安全的每一处回旋，都是亲的。野醋栗的灌木正开着花，那条小径沿着一条窄沟的一侧往上爬的地方，那花香在日头底下浓得发腻，叫人心里发软，叫人想就地躺下去睡一觉。我什么都想看一眼、摸一下，就像离家的孩子终于回到家那样。
 
 ===Original===
 When I pulled out on top of the mesa, the rays of sunlight fell slantingly through the little twisted piñons﻿—the light was all in between them, as red as a daylight fire, they fairly swam in it. Once again I had that glorious feeling that I’ve never had anywhere else, the feeling of being *on the mesa*, in a world above the world. And the air, my God, what air!﻿—Soft, tingling, gold, hot with an edge of chill on it, full of the smell of piñons﻿—it was like breathing the sun, breathing the colour of the sky. Down there behind me was the plain, already streaked with shadow, violet and purple and burnt orange until it met the horizon. Before me was the flat mesa top, thinly sprinkled with old cedars that were not much taller than I, though their twisted trunks were almost as thick as my body. I struck off across it, my long black shadow going ahead.
@@ -3020,9 +3077,10 @@ Rodney explained that he knew I cared about the things, and was proud of them, b
 “If that nice young Frenchman I met had come down here with me, and offered me four million instead of four thousand, I’d have refused him. There never was any question of money with me, where this mesa and its people were concerned. They were something that had been preserved through the ages by a miracle, and handed on to you and me, two poor cowpunchers, rough and ignorant, but I thought we were men enough to keep a trust. I’d as soon have sold my own grandmother as Mother Eve﻿—I’d have sold any living woman first.”
 
 ===Chinese===
+
 罗德尼解释说，他知道我疼这些东西、为它们骄傲，可他一直以为我跟他一样，是打算把它们「变现」的，到头来总归是要换成钱的。「什么东西到头来不是这样？」他补了一句。
 
-「要是我认识的那个好心的年轻法国人跟我一道下来，出的不是四千，而是四百万，我也一样会拒绝他。凡是这座台地、凡是这台上的人，从来就没沾过钱一字边。它们是历经千难万劫、靠一个奇迹保存下来的东西，交到了你我的手里——两个穷得叮当响的放牛娃，粗鲁，没见过世面，可我以为我们至少算得上是能守住一份信托的男人。我会把夏娃老祖宗（Mother Eve）卖了，就跟卖掉我亲祖母一样——但那也得是我先把世上任何一个活着的女人卖光之后。」
+「要是我认识的那个好心的年轻法国人跟我一道下来，出的不是四千，而是四百万，我也一样会拒绝他。凡是这座台地、凡是这台上的人，从来就没沾过钱一字边。它们是历经千难万劫、靠一个奇迹保存下来的东西，交到了你我的手里——两个穷得叮当响的放牛娃，粗鲁，没见过世面，可我以为我们至少算得上是能守住一份信托的男人。我宁可先卖掉世上任何一个活着的女人，也绝不会卖掉夏娃老祖——就像我绝不会卖掉自己的亲祖母一样。」
 
 ===Original===
 “Save your tears,” said Roddy grimly. “She refused to leave us. She went to the bottom of Black Canyon and carried Hook’s best mule along with her. They had to make her box extra wide, and she crowded Jenny out an inch or so too far from the canyon wall.”
@@ -3164,7 +3222,8 @@ Happiness is something one can’t explain. You must take my word for it. Troubl
 Next winter I went back to Pardee and stayed with the O’Briens again, working on the section and studying with Father Duchene and trying to get some word of Blake. Now that I was back on the railroad, I thought I couldn’t fail to find him. I went out to Winslow and to Williams, and I questioned the railroad men. We advertised for him in every possible way, had all the Santa Fe operatives and the police and the Catholic missionaries on the watch for him, offered a thousand dollars reward for whoever found him. But it came to nothing. Father Duchene and our friends down there are still looking. But the older I grow, the more I understand what it was I did that night on the mesa. Anyone who requites faith and friendship as I did, will have to pay for it. I’m not very sanguine about good fortune for myself. I’ll be called to account when I least expect it.
 
 ===Chinese===
-第二年冬天，我回到帕迪，又住在奥布赖恩家，在工段上做工，跟迪谢纳神父读书，还想方设法打听布雷克的下落。既然我又回到了铁路上，我想我总不至于找不到他。我去了温斯洛，去了威廉斯，向那些铁路上的人打听。我们想尽了一切办法登广告找他，把圣菲铁路沿线所有的员工、警察，还有天主教传教士都动员起来留意他，还悬赏一千块钱给找到他的人。可这一切都落了空。迪谢纳神父和我们南边的朋友至今还在找。只是我年纪越长，就越明白那天夜里我在台地上所做的事究竟意味着什么。谁要是像我那样辜负了信赖与情谊，总得为此付出代价。我对自己的福分并不怎么乐观。迟早有一天，会在我最意想不到的时候，被找去清账的。
+
+第二年冬天，我回到帕迪，又住在奥布莱恩家，在工段上做工，跟迪谢纳神父读书，还想方设法打听布雷克的下落。既然我又回到了铁路上，我想我总不至于找不到他。我去了温斯洛，去了威廉斯，向那些铁路上的人打听。我们想尽了一切办法登广告找他，把圣菲铁路沿线所有的员工、警察，还有天主教传教士都动员起来留意他，还悬赏一千块钱给找到他的人。可这一切都落了空。迪谢纳神父和我们南边的朋友至今还在找。只是我年纪越长，就越明白那天夜里我在台地上所做的事究竟意味着什么。谁要是像我那样辜负了信赖与情谊，总得为此付出代价。我对自己的福分并不怎么乐观。迟早有一天，会在我最意想不到的时候，被找去清账的。
 
 ===Original===
 In the spring, just a year after I quarrelled with Roddy, I landed here and walked into your garden, and the rest you know.
@@ -3186,7 +3245,8 @@ All the most important things in his life, St. Peter sometimes reflected, had be
 Tom Outland had been a stroke of chance he couldn’t possibly have imagined; his strange coming, his strange story, his devotion, his early death and posthumous fame—it was all fantastic. Fantastic, too, that this tramp boy should amass a fortune for someone whose name he had never heard, for “an extravagant and wheeling stranger.” The Professor often thought of that curiously bitter burst from the baritone in Brahms’ *Requiem*, attending the words, “*He heapeth up riches and cannot tell who shall scatter them!*” The vehemence of this passage had seemed to him uncalled for until he read it by the light of the history of his own family.
 
 ===Chinese===
-汤姆·奥特兰的出现，是一道他做梦也想不到的机缘；他奇特的到来，他奇特的故事，他的赤诚，他的英年早逝和身后的声名——这一切都离奇得很。同样离奇的还有：这个流浪少年竟会为一个他从未听过的姓氏、为「一个奢靡而油滑的陌生人」积下一笔家财。教授常常想起勃拉姆斯《德意志安魂曲》里男中音那段出奇愤激的乐句，唱的正是那些字眼：「他堆积财富，却不知将由谁来驱散！」从前他总觉得这一段的凌厉来得没来由，直到他借着自己一家人的遭际去读它，才明白过来。
+
+汤姆·奥特兰的出现，是一道他做梦也想不到的机缘；他奇特的到来，他奇特的故事，他的赤诚，他的英年早逝和身后的声名——这一切都离奇得很。同样离奇的还有：这个流浪少年竟会为一个他从未听过的姓氏、为「一个四处漂泊的异乡人」积下一笔家财。教授常常想起勃拉姆斯《德意志安魂曲》里男中音那段出奇愤激的乐句，唱的正是那些字眼：「他堆积财富，却不知将由谁来驱散！」从前他总觉得这一段的凌厉来得没来由，直到他借着自己一家人的遭际去读它，才明白过来。
 
 ===Original===
 St. Peter thought he had fared well with fate. He wouldn’t choose to live his life over—he might not have such good luck again. He had had two romances: one of the heart, which had filled his life for many years, and a second of the mind—of the imagination. Just when the morning brightness of the world was wearing off for him, along came Outland and brought him a kind of second youth.
@@ -3210,7 +3270,8 @@ If the last four volumes of *The Spanish Adventurers* were more simple and inevi
 Two years after Tom’s graduation they took the copy of Fray Garces’ manuscript that the Professor had made from the original in Spain, and went down into the Southwest together. By autumn they had been over every mile of his trail on horseback. Tom could take a sentence from Garces’ diary and find the exact spot at which the missionary crossed the Rio Colorado on a certain Sunday in 1775. Given one pueblo, he could always find the route by which the priest had reached the next.
 
 ===Chinese===
-汤姆毕业两年之后，他们带着教授从西班牙的原稿抄录回来的加尔塞斯神父那份手稿的副本，一同南下深入西南部。到了秋天，他们已经骑着马把那位传教士走过的每一英里路都踏了一遍。汤姆能从加尔塞斯的日记里拈出一句话，就找到一七七五年某个礼拜天那位传教士渡过科罗拉多河的确切地点。只要给他一个普韦布洛村落，他总能找出那位神父是从哪条路走到下一个村落的。
+
+汤姆毕业两年之后，他们带着教授从西班牙的原稿抄录回来的加尔塞斯神父那份手稿的副本，一同南下深入西南部。到了秋天，他们已经骑着马把那位传教士走过的每一英里路都踏了一遍。汤姆能从加尔塞斯的日记里拈出一句话，就找到 1775 年某个礼拜天那位传教士渡过科罗拉多河的确切地点。只要给他一个普韦布洛村落，他总能找出那位神父是从哪条路走到下一个村落的。
 
 ===Original===
 It was on that trip that they went to Tom’s Blue Mesa, climbed the ladder of spliced pine-trees to the Cliff City, and up to the Eagle’s Nest. There they took Tom’s diary from the stone cupboard where he had sealed it up years ago, before he set out for Washington on his fruitless errand.
@@ -3222,15 +3283,15 @@ It was on that trip that they went to Tom’s Blue Mesa, climbed the ladder of s
 The next summer Tom went with the Professor to Old Mexico. They had planned a third summer together, in Paris, but it never came off. Outland was delayed by the formalities of securing his patent, and then came August, 1914. Father Duchene, the missionary priest who had been Tom’s teacher, stopped in Hamilton on his way back to Belgium, hurrying home to serve in any capacity he might. The rugged old man stayed in Hamilton only four days, but in that time Outland made up his mind, had a will drawn, packed, and said goodbye. He sailed with Father Duchene on the *Rochambeau*.
 
 ===Chinese===
-第二年夏天，汤姆随教授去了墨西哥。他们原计划第三个夏天一起去巴黎，可这事终未实现。奥特兰为办妥专利的种种手续耽搁下来，接着便到了一九一四年八月。曾经做过汤姆老师的传教士迪谢纳神父，在赶回比利时的途中于汉密尔顿停留，他急着回国去尽自己所能效力。这位硬朗的老人在汉密尔顿只待了四天，可就在这几天里，奥特兰拿定了主意，立好遗嘱，收拾行装，一一告别。他随迪谢纳神父一道登上了「罗尚博号」。
+
+第二年夏天，汤姆随教授去了墨西哥。他们原计划第三个夏天一起去巴黎，可这事终未实现。奥特兰为办妥专利的种种手续耽搁下来，接着便到了 1914 年八月。曾经做过汤姆老师的传教士迪谢纳神父，在赶回比利时的途中于汉密尔顿停留，他急着回国去尽自己所能效力。这位硬朗的老人在汉密尔顿只待了四天，可就在这几天里，奥特兰拿定了主意，立好遗嘱，收拾行装，一一告别。他随迪谢纳神父一道登上了「罗尚博号」。
 
 ===Original===
 To this day St. Peter regretted that he had never got that vacation in Paris with Tom Outland. He had wanted to revisit certain spots with him: to go with him some autumn morning to the Luxembourg Gardens, when the yellow horse-chestnuts were bright and bitter after rain; to stand with him before the monument to Delacroix and watch the sun gleam on the bronze figures—Time, bearing away the youth who was struggling to snatch his palm—or was it to lay a palm? Not that it mattered. It might have mattered to Tom, had not chance, in one great catastrophe, swept away all youth and all palms, and almost Time itself.
 
 ===Chinese===
-直到今天，圣彼得仍在为没能和汤姆·奥特兰同去巴黎度那次假而惋惜。他曾想和他重访几处旧地：想和他一道，在某个秋日的早晨去卢森堡公园，那时雨后的黄色七叶树明艳而苦涩；想和他一同站在德拉克洛瓦的纪念碑前，看阳光在那组铜像上闪耀——时光之神，正把那个挣扎着想攫取棕榈枝的少年挟走——又或者，他原是要献上一枝棕榈？这也无妨。可对于汤姆，这就未必无妨了——只因一场浩劫般的偶然，把所有的青春、所有的棕榈枝，几乎连时光本身，都一并席卷而去了。
 
----
+直到今天，圣彼得仍在为没能和汤姆·奥特兰同去巴黎度那次假而惋惜。他曾想和他重访几处旧地：想和他一道，在某个秋日的早晨去卢森堡公园，那时雨后的黄色七叶树明艳而苦涩；想和他一同站在德拉克洛瓦的纪念碑前，看阳光在那组铜像上闪耀——时光之神，正把那个挣扎着想攫取棕榈枝的少年挟走——又或者，他原是要献上一枝棕榈？这也无妨。可对于汤姆，这就未必无妨了——只因一场浩劫般的偶然，把所有的青春、所有的棕榈枝，几乎连时光本身，都一并席卷而去了。
 
 ===Original===
 And suppose Tom had been more prudent, and had not gone away with his old teacher? St. Peter sometimes wondered what would have happened to him, once the trap of worldly success had been sprung on him. He couldn’t see Tom building “Outland,” or becoming a public-spirited citizen of Hamilton. What change would have come in his blue eye, in his fine long hand with the back-springing thumb, which had never handled things that were not the symbols of ideas? A hand like that, had he lived, must have been put to other uses. His fellow scientists, his wife, the town and State, would have required many duties of it. It would have had to write thousands of useless letters, frame thousands of false excuses. It would have had to “manage” a great deal of money, to be the instrument of a woman who would grow always more exacting. He had escaped all that. He had made something new in the world—and the rewards, the meaningless conventional gestures, he had left to others.
@@ -3280,7 +3341,8 @@ The man he was now, the personality his friends knew, had begun to grow strong d
 The Kansas boy who had come back to St. Peter this summer was not a scholar. He was a primitive. He was only interested in earth and woods and water. Wherever sun sunned and rain rained and snow snowed, wherever life sprouted and decayed, places were alike to him. He was not nearly so cultivated as Tom’s old cliff-dwellers must have been—and yet he was terribly wise. He seemed to be at the root of the matter; Desire under all desires, Truth under all truths. He seemed to know, among other things, that he was solitary and must always be so; he had never married, never been a father. He was earth, and would return to earth. When white clouds blew over the lake like bellying sails, when the seven pine-trees turned red in the declining sun, he felt satisfaction and said to himself merely: “That is right.” Coming upon a curly root that thrust itself across his path, he said: “That is it.” When the maple-leaves along the street began to turn yellow and waxy, and were soft to the touch—like the skin on old faces—he said: “That is true; it is time.” All these recognitions gave him a kind of sad pleasure.
 
 ===Chinese===
-今年夏天回到圣彼得身边的那个堪萨斯少年，并不是个学者。他是个原始人。他只对土地、林木和水感兴趣。凡是太阳照耀、雨水降落、大雪纷飞之处，凡是生命萌发与腐朽之所，这些地方在他看来都一样。他远不及汤姆那些古老的崖居人那样有教养——然而他却可怕地睿智。他似乎触及了一切事物的根底；是一切欲望之下的欲望，一切真相之下的真相。他仿佛知道许多事，其中之一便是：他是孤独的，而且必将永远如此；他从未娶妻，从未做过父亲。他是泥土，终将归于泥土。当白云如鼓满了风的船帆般从湖上飘过，当那七棵松树在夕阳里转成红色，他便感到满足，只自言自语道：「这就对了。」撞见一条虬结的树根横过长路，他便说：「就是这样。」当街边的枫叶开始泛黄、发涩、摸起来软软的——像老人脸上的皮肤——他便说：「这是真的；是时候了。」所有这些认取，都给他带来一种淡淡的、带着愁绪的愉悦。
+
+今年夏天回到圣彼得身边的那个堪萨斯少年，并不是个学者。他是个原始人。他只对土地、林木和水感兴趣。凡是太阳照耀、雨水降落、大雪纷飞之处，凡是生命萌发与腐朽之所，这些地方在他看来都一样。他远不及汤姆那些古老的崖居人那样有教养——然而他却可怕地睿智。他似乎触及了一切事物的根底；是一切欲望之下的欲望，一切真相之下的真相。他仿佛知道许多事，其中之一便是：他是孤独的，而且必将永远如此；他从未娶妻，从未做过父亲。他是泥土，终将归于泥土。当白云如鼓满了风的船帆般从湖上飘过，当那七棵松树在夕阳里转成红色，他便感到满足，只自言自语道：「这就对了。」撞见一条虬结的树根横在他路上，他便说：「就是这样。」当街边的枫叶开始泛黄、带点蜡质、摸起来软软的——像老人脸上的皮肤——他便说：「这是真的；是时候了。」所有这些认取，都给他带来一种淡淡的、带着愁绪的愉悦。
 
 ===Original===
 When he was not dumbly, deeply recognizing, he was bringing up out of himself long-forgotten, unimportant memories of his early childhood, of his mother, his father, his grandfather. His grandfather, old Napoleon Godfrey, used to go about lost in profound, continuous meditation, sometimes chuckling to himself. Occasionally, at the family dinner-table, the old man would try to rouse himself, from motives of politeness, and would ask some kindly question—nearly always absurd and often the same one he had asked yesterday. The boys used to shout with laughter and wonder what profound matters could require such deep meditation, and make a man speak so foolishly about what was going on under his very eyes. St. Peter thought he was beginning to understand what the old man had been thinking about, though he himself was but fifty-two, and Napoleon had been well on in his eighties. There are only a few years, at the last, in which man can consider his estate, and he thought he might be quite as near the end of his road as his grandfather had been in those days.
@@ -3390,7 +3452,8 @@ His family wrote constantly about their plans for next summer, when they were go
 But if he went anywhere next summer, he thought it would be down into Outland’s country, to watch the sunrise break on sculptured peaks and impassable mountain passes—to look off at those long, rugged, untamed vistas dear to the American heart. Dear to all hearts, probably—at least, calling to all. Else why had his grandfather’s grandfather, who had tramped so many miles across Europe into Russia with the Grande Armée, come out to the Canadian wilderness to forget the chagrin of his Emperor’s defeat?
 
 ===Chinese===
-可如果明年夏天他真要去什么地方，他想那该是下到奥特兰的国度去，看朝阳在雕凿般的群峰与不可逾越的山隘上绽开——去眺望那些长长的、崎岖的、未被驯服的远景，那是美国人心之所系的远景。多半也是所有人之心所系吧——至少，是向所有人发出呼唤的。若不如此，他的曾祖之父当年随大军徒步穿过欧洲、远入俄国那么些英里，又何必跑到加拿大的荒野里来，好忘掉他那位皇帝兵败所带来的愠恨呢？
+
+可如果明年夏天他真要去什么地方，他想那该是下到奥特兰的国度去，看朝阳在雕凿般的群峰与不可逾越的山隘上绽开——去眺望那些长长的、崎岖的、未被驯服的远景，那是美国人心之所系的远景。多半也是所有人之心所系吧——至少，是向所有人发出呼唤的。若不如此，他的高祖父当年随大军徒步穿过欧洲、远入俄国那么些英里，又何必跑到加拿大的荒野里来，好忘掉他那位皇帝兵败所带来的愠恨呢？
 
 ### IV / IV
 
@@ -3506,9 +3569,8 @@ Late in the afternoon the heaviness of the air in the room drove him to the wind
 The rainstorm was over in half an hour, but a heavy blow had set in for the night. The wind would be a protection, he thought. Even Augusta would hardly come plodding up the stairs tonight It seemed strange to be dreading Augusta, but just now he did dread her. He believed he was safe, for tonight. Though it was only five o’clock, the sky was black, and the room was dusky and chilly. He lit the stove and lay down on the couch. The fire made a flickering pattern of light on the wall. He lay watching it, vacantly; without meaning to, he fell asleep. For a long while he slept deeply and peacefully. Then the wind, increasing in violence, disturbed him. He began to be aware of noises—things banging and slamming about. He turned over on his back and slept deeper still.
 
 ===Chinese===
-暴雨半个钟头就过了，可一夜的大风却刮了起来。这样的风会是一道屏障，他想。今夜就连奥古斯塔也多半不会拖着步子爬上楼来了。怕起奥古斯塔来，似乎很奇怪，可此刻他确确实实怕她来。他相信自己今夜是安全的。虽才五点钟，天已漆黑，屋里又暗又冷。他生了炉子，在沙发上躺下。炉火在墙上投下明明灭灭的光影。他茫然地躺着看那光影；不知不觉便睡着了。有很长一段时间，他睡得又沉又安稳。后来风势愈猛，惊动了他。他开始觉察到种种声响——是什么东西乒乒乓乓地乱响。他翻了个身，仰面朝天，睡得更沉了。
 
----
+暴雨半个钟头就过了，可一夜的大风却刮了起来。这样的风会是一道屏障，他想。今夜就连奥古斯塔也多半不会拖着步子爬上楼来了。怕起奥古斯塔来，似乎很奇怪，可此刻他确确实实怕她来。他相信自己今夜是安全的。虽才五点钟，天已漆黑，屋里又暗又冷。他生了炉子，在沙发上躺下。炉火在墙上投下明明灭灭的光影。他茫然地躺着看那光影；不知不觉便睡着了。有很长一段时间，他睡得又沉又安稳。后来风势愈猛，惊动了他。他开始觉察到种种声响——是什么东西乒乒乓乓地乱响。他翻了个身，仰面朝天，睡得更沉了。
 
 ===Original===
 When St. Peter at last awoke, the room was pitch-black and full of gas. He was cold and numb, felt sick and rather dazed. The long-anticipated coincidence had happened, he realized. The storm had blown the stove out and the window shut. The thing to do was to get up and open the window. But suppose he did not get up—? How far was a man required to exert himself against accident? How would such a case be decided under English law? He hadn’t lifted his hand against himself—was he required to lift it for himself?
@@ -3614,7 +3676,8 @@ Augusta sat down by the table and again took up her little religious book. St. P
 Augusta, he reflected, had always been a corrective, a remedial influence. When she sewed for them, she breakfasted at the house—that was part of the arrangement. She came early, often directly from church, and had her breakfast with the Professor, before the rest of the family were up. Very often she gave him some wise observation or discreet comment to begin the day with. She wasn’t at all afraid to say things that were heavily, drearily true, and though he used to wince under them, he hurried off with the feeling that they were good for him, that he didn’t have to hear such sayings half often enough. Augusta was like the taste of bitter herbs; she was the bloomless side of life that he had always run away from—yet when he had to face it, he found that it wasn’t altogether repugnant. Sometimes she used to telephone Mrs. St. Peter that she would be a day late, because there had been a death in the family where she was sewing just then, and she was “needed.” When she met him at the table the next morning, she would look just a little more grave than usual. While she ate a generous breakfast, she would reply to his polite questions about the illness or funeral with befitting solemnity, and then go readily to another topic, not holding the dolorous note. He used to say that he didn’t mind hearing Augusta announce these deaths which seemed to happen so frequently along her way, because her manner of speaking about it made death seem less uncomfortable. She hadn’t any of the sentimentality that comes from a fear of dying. She talked about death as she spoke of a hard winter or a rainy March, or any of the sadnesses of nature.
 
 ===Chinese===
-奥古斯塔，他想，一向是一股矫正的力量、一种疗愈的影响。她来他们家做针线时，是在家里用早饭的——这是约定中的一部分。她来得早，常常是径直从教堂过来，趁家里其余的人还没起身，先和教授一起吃早饭。她往往会给他一句明达的话、或一得体的议论，作为这一天的开场。她一点也不怕说那些沉甸甸的、叫人听了发闷的大实话，虽然他听了常要皱眉，可匆匆出门时又觉得这些话于他有益，觉得这样的话语自己连一半也没听够。奥古斯塔像苦草药的味道；她是生命里那不开花的一面，他一向躲着她——可一旦不得不正视，他发觉它也并不全是叫人厌恶的。有时她会打电话给圣彼得太太，说自己要晚一天来，因为她做活的那户人家死了人，她「被需要着」。第二天早晨在饭桌上遇见他时，她的神情会比平日更凝重一点点。她一边饱饱地吃着早饭，一边得体而庄重地回答他关于那场病或葬礼的客套询问，然后便爽快地转到别的话题上去，并不在那份哀戚的调子上停留。他常说，他并不介意听奥古斯塔通报这些似乎总在她路途上频频发生的死讯，因为她谈吐之间，让死亡显得不那么难堪了。她身上丝毫没有那种源于怕死的感伤。她谈论死亡，就像她谈论一个严寒的冬天、一个多雨的三月，或者大自然任何一种悲凉之处一样。
+
+奥古斯塔，他想，一向是一股矫正的力量、一种疗愈的影响。她来他们家做针线时，是在家里用早饭的——这是约定中的一部分。她来得早，常常是径直从教堂过来，趁家里其余的人还没起身，先和教授一起吃早饭。她往往会给他一句明达的话、或一番得体的议论，作为这一天的开场。她一点也不怕说那些沉甸甸的、叫人听了发闷的大实话，虽然他听了常要皱眉，可匆匆出门时又觉得这些话于他有益，觉得这样的话语自己连一半也没听够。奥古斯塔像苦草药的味道；她是生命里那不开花的一面，他一向躲着她——可一旦不得不正视，他发觉它也并不全是叫人厌恶的。有时她会打电话给圣彼得太太，说自己要晚一天来，因为她做活的那户人家死了人，她「被需要着」。第二天早晨在饭桌上遇见他时，她的神情会比平日更凝重一点点。她一边饱饱地吃着早饭，一边得体而庄重地回答他关于那场病或葬礼的客套询问，然后便爽快地转到别的话题上去，并不在那份哀戚的调子上停留。他常说，他并不介意听奥古斯塔通报这些似乎总在她路途上频频发生的死讯，因为她谈吐之间，让死亡显得不那么难堪了。她身上丝毫没有那种源于怕死的感伤。她谈论死亡，就像她谈论一个严寒的冬天、一个多雨的三月，或者大自然任何一种悲凉之处一样。
 
 ===Original===
 It occurred to St. Peter, as he lay warm and relaxed but undesirous of sleep, that he would rather have Augusta with him just now than anyone he could think of. Seasoned and sound and on the solid earth she surely was, and, for all her matter-of-factness and hard-handedness, kind and loyal. He even felt a sense of obligation toward her, instinctive, escaping definition, but real. And when you admitted that a thing was real, that was enough—now.
@@ -3626,7 +3689,8 @@ It occurred to St. Peter, as he lay warm and relaxed but undesirous of sleep, th
 He didn’t, on being quite honest with himself, feel any obligations toward his family. Lillian had had the best years of his life, nearly thirty, and joyful years they had been, nothing could ever change that. But they were gone. His daughters had outgrown any great need of him. In certain wayward moods Kitty would always come to him. But Rosamond, on that shopping expedition in Chicago, had shown him how painful the paternal relation could be. There was still Augusta, however; a world full of Augustas, with whom one was outward bound.
 
 ===Chinese===
-对自己彻底坦诚地说来，他对家人倒并不觉得有什么义务。莉莲已经拥有了他一生中最好的年华，将近三十年，而那些年是欢乐的年月，无论什么也改变不了这一点。可它们已经过去了。他的女儿们早已过了非他不可的年纪。凯蒂在某些任性发作的时候，总会来找他。可罗莎蒙德，在那次芝加哥的采购之行里，已经让他看到了父女之情可以变得多么难堪。不过，奥古斯塔还在；这世上满是奥古斯塔们，与他们一道，人才能启程向外的航程。
+
+对自己彻底坦诚地说来，他对家人倒并不觉得有什么义务。莉莲已经拥有了他一生中最好的年华，将近三十年，而那些年是欢乐的年月，无论什么也改变不了这一点。可它们已经过去了。他的女儿们早已过了非他不可的年纪。凯蒂在某些任性发作的时候，总会来找他。可罗莎蒙德，在那次芝加哥的采购之行里，已经让他看到了父女之情可以变得多么难堪。不过，奥古斯塔还在；这世上满是奥古斯塔们，与他们一道，人便踏上向外的航程。
 
 ===Original===
 All the afternoon he had sat there at the table where now Augusta was reading, thinking over his life, trying to see where he had made his mistake. Perhaps the mistake was merely in an attitude of mind. He had never learned to live without delight. And he would have to learn to, just as, in a Prohibition country, he supposed he would have to learn to live without sherry. Theoretically he knew that life is possible, may be even pleasant, without joy, without passionate griefs. But it had never occurred to him that he might have to live like that.

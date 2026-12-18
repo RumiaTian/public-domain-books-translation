@@ -40,7 +40,7 @@
 7. “*Covent Garden Drolery, Or a Colection of all the Choice Songs, Poems, Prologues, and Epilogues (Sung and Spoken at Courts and Theaters) never in Print before. Written by the refined’st Witts of the Age*. And Collected by R[ichard] B[rome] Servant to His Majestie. London, Printed for James Magnes neer the Piazza in Russel-Street, 1672.”—*Tarugo’s Wiles, or the Coffee House*; a comedy by Sir Thomas St. Serle, produced in 1668.—*The Slighted Maid*, a comedy by Sir Robert Stapleton, produced in 1663. ↩︎
 
 ===Chinese===
-7. 「《科文特花园谐趣集，或历年宫廷与剧院中所唱所诵之一切上选歌谣、诗篇、开场白与收场白（此前从未付梓。出自当世最风雅之才子手笔）。由国王陛下仆从理[查德]·布[罗姆]辑录。伦敦，罗素街皮亚扎广场附近，詹姆斯·马格尼斯刊行，1672 年。」——《塔鲁戈的诡计，或咖啡馆》（Tarugo’s Wiles, or the Coffee House），托马斯·圣瑟尔爵士（Sir Thomas St. Serle）的喜剧，1668 年上演。——《受冷落的侍女》（The Slighted Maid），罗伯特·斯特普尔顿爵士（Sir Robert Stapleton）的喜剧，1663 年上演。↩︎
+7. 「《科文特花园谐趣集，或历年宫廷与剧院中所唱所诵之一切上选歌谣、诗篇、开场白与收场白（此前从未付梓。出自当世最风雅之才子手笔）》。由国王陛下仆从理[查德]·布[罗姆]辑录。伦敦，罗素街皮亚扎广场附近，詹姆斯·马格尼斯刊行，1672 年。」——《塔鲁戈的诡计，或咖啡馆》（Tarugo’s Wiles, or the Coffee House），托马斯·圣瑟尔爵士（Sir Thomas St. Serle）的喜剧，1668 年上演。——《受冷落的侍女》（The Slighted Maid），罗伯特·斯特普尔顿爵士（Sir Robert Stapleton）的喜剧，1663 年上演。↩︎
 
 ===Original===
 8. A sweet-scented powder. ↩︎

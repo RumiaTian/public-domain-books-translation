@@ -8,7 +8,7 @@ At length retracing the uncertain footpath scaling the precipitous embankment, I
 Their quaint round faces of varied hue convince the heart which leaps with glad surprise that they, too, are living symbols of omnipotent thought. With a child’s eager eye I drink in the myriad star shapes wrought in luxuriant color upon the green. Beautiful is the spiritual essence they embody.
 
 ===Chinese===
-当性灵涨满我的胸膛，我爱在青山间从容漫游；有时，我坐在低语的密苏里河岸边，惊叹头顶那一片浩大的蓝。我半阖着眼，望巨大的云影在对岸高崖上无声嬉戏，河水之歌甜柔的旋律汩汩流进我的耳朵。交握的双手搁在膝上，一时忘了它们。我的心和我小小的伏在大地上，像一粒悸动的沙。漂移的云、琤琮的水，连同宜人夏日的温暖，都在雄辩地诉说着环绕我们的那慈爱的奥秘。坐在洒满阳光的河岸上闲坐的这一晌，我也长了些个头，虽说我的长势不如身后高崖边缘那一圈青草来得显明。
+当性灵涨满我的胸膛，我爱在青山间从容漫游；有时，我坐在低语的密苏里河岸边，惊叹头顶那一片浩大的蓝。我半阖着眼，望巨大的云影在对岸高崖上无声嬉戏，河水之歌甜柔的旋律汩汩流进我的耳朵。交握的双手搁在膝上，一时忘了它们。我的心和我小小的伏在大地上，像一粒悸动的沙。漂移的云、琤琮的水，连同宜人夏日的温暖，都在雄辩地诉说着环绕我们的那慈爱的奥秘。在洒满阳光的河岸上闲坐的这一晌，我也长了些个头，虽说我的长势不如身后高崖边缘那一圈青草来得显明。
 
 终于，我循着那条攀上陡坡的说不准的小径折返回去，寻那长着野草原之花的平地。它们，这些可爱的小小人儿，用芬芳的气息安抚我的灵魂。
 

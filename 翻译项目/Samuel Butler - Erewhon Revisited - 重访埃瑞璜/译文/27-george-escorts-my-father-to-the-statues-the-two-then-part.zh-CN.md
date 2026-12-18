@@ -124,7 +124,7 @@ My father laughed. “My dear George, what a question﻿—I do not know them we
 ===Chinese===
 「我们是不是要助长那种说法，说打断汉基布道的当真是太阳之子？」
 
-「是的，在你们能安然做到的地方就去做，做不到就算了；而且一找到工夫，就尽快把事实写成文字。切莫做任何危及你自身安全的事；敷衍的默许比公开的异议更能成事。再把你们信得过的朋友——把我这些临别赠言是什么，都告诉他们。但尤其是这一条，我郑重嘱咐你：切莫做任何危及你自身安全的事；再没有比在这上头冒险，更能稳稳地把把柄送进汉基手里的了。想想他和潘基会怎样欢喜，想想唐尼博士会怎样痛心。要明智，要谨慎；等待你的时机；在谨慎许可的范围内尽力去做，你会发现你能做很多；偏要做得更多，你就会一事无成。凡事听市长的，听你母亲的——还有听那位亲爱的老太太的，你就要做她的孙女婿了——」
+「是的，在你们能安然做到的地方就去做，做不到就算了；而且一找到工夫，就尽快把事实写成文字。切莫做任何危及你自身安全的事；敷衍的默许比公开的异议更能成事。再把我这些临别赠言，都告诉你们信得过的朋友。但尤其是这一条，我郑重嘱咐你：切莫做任何危及你自身安全的事；再没有比在这上头冒险，更能稳稳地把把柄送进汉基手里的了。想想他和潘基会怎样欢喜，想想唐尼博士会怎样痛心。要明智，要谨慎；等待你的时机；在谨慎许可的范围内尽力去做，你会发现你能做很多；偏要做得更多，你就会一事无成。凡事听市长的，听你母亲的——还有听那位亲爱的老太太的，你就要做她的外孙女婿了——」
 
 「这么说他们已经告诉您了，」青年红透了脸，打断道。
 
@@ -140,13 +140,13 @@ He was all smiles and blushes, and vowed for a few minutes that it was a shame o
 When once Mrs. Humdrum’s granddaughter had been introduced there was no more talking about Hanky and Panky; for George began to bubble over with the subject that was nearest his heart, and how much he feared that it would be some time yet before he could be married. Many a story did he tell of his early attachment and of its course for the last ten years, but my space will not allow me to inflict one of them on the reader. My father saw that the more he listened and sympathised and encouraged, the fonder George became of him, and this was all he cared about.
 
 ===Chinese===
-他满脸笑意，满脸红晕，赌了好几分钟的咒，怪他们不该把这事告诉我，可是过了一会儿他说——
+他满脸笑意，满脸红晕，连声抱怨了好几分钟，怪他们不该把这事告诉我父亲，可是过了一会儿他说——
 
 「这么说您喜欢她。」
 
 「何止喜欢！」我父亲说得热烈，一面同乔治握手。但关于那些金块和金镑，他一字未提，因为他知道雅拉姆不愿他说。乔治对自己明晨动身前往京城、向国王和盘托出一切的决定，也一字未提。连彼此最掏心掏胆的人，这么快就不得不互相隐瞒一些事了。不过那青年向我父亲立下保证，说他绝不做他所指名的那些人不赞成的任何事，我父亲这才得了安慰。
 
-亨德伦太太的孙女一经提起，汉基和潘基就没有人再谈了；因为乔治开始滔滔不绝地讲起他心中最亲近的事，讲他多么担心还得再等些时候才能成婚。他讲了许多自己早年这段情、以及它十年来历程的故事，只是我的篇幅有限，不能拿其中任何一个来折磨读者。我父亲看得出，他越是倾听、越是体恤、越是鼓励，乔治就越是依恋他，而他要的也就只有这个。
+亨德伦太太的外孙女一经提起，汉基和潘基就没有人再谈了；因为乔治开始滔滔不绝地讲起他心中最亲近的事，讲他多么担心还得再等些时候才能成婚。他讲了许多自己早年这段情、以及它十年来历程的故事，只是我的篇幅有限，不能拿其中任何一个来折磨读者。我父亲看得出，他越是倾听、越是体恤、越是鼓励，乔治就越是依恋他，而他要的也就只有这个。
 
 ===Original===
 Thus did they converse hour after hour. They passed the Blue Pool, without seeing it or even talking about it for more than a minute. George kept an eye on the quails and declared them fairly plentiful and strong on the wing, but nothing now could keep him from pouring out his whole heart about Mrs. Humdrum’s granddaughter, until towards noon they caught sight of the statues, and a halt was made which gave my father the first pang he had felt that morning, for he knew that the statues would be the beginning of the end.
@@ -158,7 +158,7 @@ There was no need to light a fire, for Yram had packed for them two bottles of a
 “Now I wonder,” said my father to me, “whether this was true, or whether it was only that dear fellow’s pretty invention; but true or false I was as delighted as he meant me to be.”
 
 ===Chinese===
-两人就这样谈了一个钟头又一个钟头。他们经过蓝池，既没有看见它，连谈论它也没超过一分钟。乔治一路留意着鹌鹑，宣称它们数量颇多、翅膀也硬，可如今任什么也拦不住他把整颗心倾倒出来，尽讲亨德伦太太的孙女，直到将近正午，他们望见了雕像，停下来歇脚——这让我父亲头一回感到了那天早晨的锥心之痛，因为他知道，雕像将是结局的开端。
+两人就这样谈了一个钟头又一个钟头。他们经过蓝池，既没有看见它，连谈论它也没超过一分钟。乔治一路留意着鹌鹑，宣称它们数量颇多、翅膀也硬，可如今任什么也拦不住他把整颗心倾倒出来，尽讲亨德伦太太的外孙女，直到将近正午，他们望见了雕像，停下来歇脚——这让我父亲头一回感到了那天早晨的锥心之痛，因为他知道，雕像将是结局的开端。
 
 生火是不必了，因为雅拉姆给他们装了两瓶甘美的白葡萄酒，有点像卡普里白葡萄酒，同她备下的许多更顶饱的美味正相得益彰。两人饱餐一顿刚毕，我父亲便对乔治说：「我的表你一定得留着做纪念；我瞧你没穿我的靴子。恐怕你穿得不舒服吧，不过你没穿我倒高兴，因为我已打定主意要留下你的了。」
 
@@ -182,7 +182,7 @@ Having thus bribed him, my father broached the possibility of his meeting him at
 
 这样买通了他之后，我父亲便试着提起：来年今日，他或许可以再到雕像来同他相会；至于他为何如此急切地要他来，当然只字未提。
 
-「我会来的，」我父亲说，「到雕像为止，一步不多走；我要是来不了，就派你弟弟来。我会正午到；只是下面那条河有可能涨水，我未必恰好赶得上那个日子，尽管我一定想尽一切办法。因此，倘若约定那天我没来赴，你也务必设法在第二天正午再来一趟。我知道这会叫你多为难，只要有可能，我一定分毫不差地按日子来。」
+「我会来的，」我父亲说，「到雕像为止，一步不多走；我要是来不了，就派你弟弟来。我会正午到；只是下面那条河有可能涨水，我未必恰好赶得上那个日子，尽管我一定想尽一切办法。因此，倘若约定那天我没来赴约，你也务必设法在第二天正午再来一趟。我知道这会叫你多为难，只要有可能，我一定分毫不差地按日子来。」
 
 ===Original===
 To my father’s surprise, George did not raise so many difficulties as he had expected. He said it might be done, if neither he nor my father were to go beyond the statues. “And difficult as it will be for you,” said George, “you had better come a second day if necessary, as I will, for who can tell what might happen to make the first day impossible?”
@@ -232,7 +232,7 @@ So saying he loosed his grip of George’s hand, bared his head, lowered it, and
 George burst into tears, and followed him after he had gone two paces; he threw his arms round him, hugged him, kissed him on his lips, cheeks, and forehead, and then turning round, strode full speed towards Sunch’ston. My father never took his eyes off him till he was out of sight, but the boy did not look round. When he could see him no more, my father with faltering gait, and feeling as though a prop had suddenly been taken from under him, began to follow the stream down towards his old camp.
 
 ===Chinese===
-两人喝完了酒，互祝安康；乔治还祝了我的健康，说他希望我父亲下次带我同来；我父亲则祝了雅拉姆、市长、他们的孩子们、亨德伦太太，尤其是亨德伦太太的孙女的健康。随后他们把带得走的重新打包；我父亲把毯子卷到满意，往肩上一背，握住乔治的手，说：「最亲爱的孩子，等我们各自转过背去，就各走各的路，走得越快越好，尽量别回头。」
+两人喝完了酒，互祝安康；乔治还祝了我的健康，说他希望我父亲下次带我同来；我父亲则祝了雅拉姆、市长、他们的孩子们、亨德伦太太，尤其是亨德伦太太的外孙女的健康。随后他们把带得走的重新打包；我父亲把毯子卷到满意，往肩上一背，握住乔治的手，说：「最亲爱的孩子，等我们各自转过背去，就各走各的路，走得越快越好，尽量别回头。」
 
 说罢，他松开乔治的手，脱了帽，低下头，转身而去。
 

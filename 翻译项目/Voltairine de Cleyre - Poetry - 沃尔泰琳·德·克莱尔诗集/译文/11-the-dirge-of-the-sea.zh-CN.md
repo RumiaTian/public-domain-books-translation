@@ -304,11 +304,11 @@ Ye shall know for aye, where we wander lone.
 
 就这样笑着！
 
-那些你们用温柔的眼睛
+那些你用温柔的眼睛
 
 嘲弄过的蠢人，
 
-那些你们用摇篮般的谎言
+那些你用摇篮般的谎言
 
 哄骗过的信托，
 
@@ -328,7 +328,7 @@ Ye shall know for aye, where we wander lone.
 
 我的手臂、我的吻、我的泪、我的呜咽，
 
-你们将永远知晓，在我们孤游的地方。
+你将永远知晓，在我们孤游的地方。
 
 ===Original===
 Love! Love! Thou wert like to me!
@@ -378,7 +378,7 @@ Thou shalt stand in their midst, and smile, alone!
 
 走向毁灭的终点。
 
-啊，你们怎样碾碎了他们，我美丽的爱人！
+啊，你怎样碾碎了他们，我美丽的爱人！
 
 像风吹哨响的落叶
 

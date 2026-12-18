@@ -108,8 +108,6 @@ Then—a complete blank.
 
 然后——一片彻底的空白。
 
----
-
 ===Original===
 My head throbbed madly; my brain seemed to be clogged—inert; and though my first, feeble movement was followed by the rattle of a chain, some moments more elapsed ere I realized that the chain was fastened to a steel collar—that the steel collar was clasped about my neck.
 
@@ -152,7 +150,7 @@ He stirred beneath my trembling hands.
 
 他在我颤抖的双手底下动了动。
 
-「谢天谢地！」我喃喃道；我不能否认，我的欢喜里掺着几分自私。因为，在那穿不透的黑暗中醒来，满心还萦着我做过的那个梦，一想到自己将孤身一人、戴着锁链，亲身高对那可怕的中国医生的肉身，我算是懂得了恐惧为何物。史密斯开始语无伦次地喃喃自语。
+「谢天谢地！」我喃喃道；我不能否认，我的欢喜里掺着几分自私。因为，在那穿不透的黑暗中醒来，满心还萦着我做过的那个梦，一想到自己将孤身一人、戴着锁链，亲身高对那可怕的中国博士的肉身，我算是懂得了恐惧为何物。史密斯开始语无伦次地喃喃自语。
 
 ===Original===
 “Sandbagged! … Look out, Petrie! … He has us at last! … Oh, Heavens!” … He struggled on to his knees, clutching at my hand.
@@ -186,7 +184,7 @@ He grasped my hand.
 ===Chinese===
 他紧紧握住我的手。
 
-「有两个中国人，穿着西装——老天，我头疼得厉害！——就在那写字间门口。他们用沙袋打了我们，佩特里——你想想！——光天化日之下，离斯特兰德大街（the Strand）一喊之遥的地方！我们被塞进汽车——一切就都完了，还没等——」他的声音低弱下去。「天哪！他们那一记敲得我真狠！」
+「有两个中国人，穿着西装——老天，我头疼得厉害！——就在那写字间门口。他们用沙袋打了我们，佩特里——你想想！——光天化日之下，离斯特兰德街（the Strand）一喊之遥的地方！我们被塞进汽车——一切就都完了，还没等——」他的声音低弱下去。「天哪！他们那一记敲得我真狠！」
 
 ===Original===
 “Why have we been spared, Smith? Do you think he is saving us for—”

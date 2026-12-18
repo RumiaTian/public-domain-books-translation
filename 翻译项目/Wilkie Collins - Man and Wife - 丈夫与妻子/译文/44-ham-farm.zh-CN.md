@@ -5,4 +5,4 @@ Scene Ham Farm
 
 ===Chinese===
 
-场景：哈姆农庄
+场景：汉姆农庄

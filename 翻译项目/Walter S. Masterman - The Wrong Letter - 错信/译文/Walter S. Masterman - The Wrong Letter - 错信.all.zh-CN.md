@@ -240,7 +240,7 @@ The Superintendent made a face. “I’m not big enough to go calling on the Hom
 
 “打他家电话。”辛克莱烦躁地说。
 
-“最好别打，”科林斯说，“如果纯属子虚乌有，咱们可不想出洋相；倘若真出了人命，知道的人越少越好。这么办——我的车就在外面，咱们跑一趟他在利文森广场（Leveson Square）的宅子。你随便找个借口，你本来就常要见他的。”
+“最好别打，”科林斯说，“如果纯属子虚乌有，咱们可不想出洋相；倘若真出了人命，知道的人越少越好。这么办——我的车就在外面，咱们跑一趟他在勒维森广场（Leveson Square）的宅子。你随便找个借口，你本来就常要见他的。”
 
 警司做了个苦脸。“我这级别还不够上门拜访内政大臣的。”
 
@@ -1334,7 +1334,7 @@ The note was short and in type.
 
 便函很短，是打字打的。
 
-“先生，”函上写道，“兹奉命通知：内政大臣詹姆斯·沃森爵士今日下午三时至四时之间，在利文森广场的宅邸中遭不明凶手杀害。子弹贯穿头部，当场毙命。
+“先生，”函上写道，“兹奉命通知：内政大臣詹姆斯·沃森爵士今日下午三时至四时之间，在勒维森广场的宅邸中遭不明凶手杀害。子弹贯穿头部，当场毙命。
 
 “‘案发动因目前不明，凶手亦无线索可寻。苏格兰场已着手查办，并将悬赏缉拿凶犯，凡提供线索有助捕获凶手者皆有重赏。’”
 
@@ -1403,7 +1403,7 @@ Four selected pictures were on the walls, but the eye was caught by *Napoleon, t
 Collins rose, rang the bell for coffee, and handed round cigars.
 
 ===Chinese===
-科林斯、辛克莱和博伊斯在科林斯的公寓里用过一顿简单却烹制得法的饭菜之后，刚刚“研讨”完一杯上好的波特酒。
+科林斯、辛克莱和博伊斯在科林斯的公寓里用过一顿简单却烹制得法的饭菜之后，刚刚细细享用完一杯上好的波特酒。
 
 这房间布置得雅致而不奢华，处处带着主人的个性印记。
 
@@ -2587,7 +2587,7 @@ He arrived at his flat to find Sinclair waiting for him, as he had almost expect
 
 “出什么事了吗？”另一个漫不经心地说。
 
-“出事？”辛克莱说。“可不是嘛。堂堂内政大臣遭人谋害，总不能算没事。今天早上首相把博伊斯召了去，半数内阁成员不是登门便是打电话。他们人人都有‘理论’，要我们照着推演。……好在博伊斯正得其所哉，满口宣称大有希望破案，诸如此类。
+“出事？”辛克莱说。“可不是嘛。堂堂内政大臣遭人谋害，总不能算没事。今天早上首相把博伊斯召了去，半数内阁成员不是登门便是打电话。他们人人都有‘理论’，要我们照着推演。……好在博伊斯正得其所哉，满口宣称大有希望破案，诸如此类。”
 
 ===Original===
 Collins helped Sinclair to a generous whiskey and soda, took a more modest one for himself, and sat down.
@@ -2701,7 +2701,7 @@ Collins laughed.
 
 科林斯笑了。
 
-“那么，你的设想是：他计划好谋杀，写好那封宣告凶案已成的信并且投寄出去，然后告诉打字员他要去动手，再及时赶回来打电话把你叫去、把我也叫去，最后还应你传唤的铃声赶到。”
+“那么，你的设想是：他计划好谋杀，写好那封宣告凶案已成的信并且投寄出去，然后告诉打字员他要去动手，再及时赶回来打电话把你叫去、把我也叫去，最后还应你的铃声赶来。”
 
 ===Original===
 “I suppose nothing,” said Sinclair, nettled. “I am giving you facts, and I haven’t done.”
@@ -2777,7 +2777,7 @@ Collins laughed.
 ===Chinese===
 “这一分确实算你赢。”科林斯说。“真要让你们逮着刘易斯，有他受的。话说回来，此人底细你知道多少？”
 
-“不多。他来部里三年了。原先在一家商行任职，前来应征文书之职。推荐很好，工作一贯勤勉，人也极可靠。我便收他做了左膀右臂兼机要文书。部里的人都称他是我的‘亲信’。”
+“不多。他来部里三年了。原先在一家商行任职，前来应征文书之职。推荐很好，工作一贯勤勉，人也极可靠。我便收他做了左膀右臂兼机要文书。部里的人都称他是我的‘亲随’。”
 
 “这些都顺理成章。你们采取行动了吗？”
 
@@ -3729,7 +3729,7 @@ Collins waited.
 ===Chinese===
 “哦，别，别，先生。”她哀声说道，抬起手来，仿佛怕要挨一记打。
 
-“您明明一清二楚，来的是埃里克·桑德斯先生，而且是他，是您放进来的？”
+“您明明一清二楚，来的是埃里克·桑德斯先生，而且是您放他进来的？”
 
 “哦，先生，您是怎么知道的？”她说，一脸的茫然错愕。
 
@@ -4319,9 +4319,9 @@ There followed an account of how that brilliant Civil Servant, F. D. Boyce, Comm
 
 **“内政大臣遇害”，
 
-					“嫌犯落网”，
+“嫌犯落网”，
 
-					“全盘供认。”**
+“全盘供认。”**
 
 接下去是一篇报道，说那位才华出众的文官、警察总监 F. D. 博伊斯，如何为破案日夜操劳，终于将一名狂暴的疯子捉拿归案，此人对那桩滔天罪行已供认不讳。
 
@@ -4461,7 +4461,7 @@ It was getting dark in the room.
 
 “而且品位也很高。”艾勒里说，“那里面有历来用英文写就的最光辉的一些篇章。
 
-我们当代的作家，没有一个能望其项背。”
+“我们当代的作家，没有一个能望其项背。”
 
 屋里渐渐暗了下来。
 
@@ -5681,8 +5681,6 @@ Collins took his leave, and was driven to Wilton-on-Sea. At the station he dismi
 
 科林斯告辞登车，被送到滨海威尔顿。到了车站，他赏了司机一笔丰厚的小费，打发他把车开回去，目送汽车驶远。随后他到行李房，把提包托运回伦敦的公寓。办完这些，他便动身长途步行，随身只有一根结实的手杖，和一只装着几样过夜必需之物的背包。前头等他的，是一段漫长的跋涉。
 
----
-
 ===Original===
 A steady rain was falling through the thick night, but the wind had dropped. The Vale was wrapped in shadow, not a light was showing. In the shrubbery Collins watched, getting what shelter he could. Unless all his calculations were at fault, here was the crisis of the situation. He was in front of the main door, and here it was that something would take place.
 
@@ -5914,8 +5912,6 @@ Sinclair pricked up his ears. “I wonder,” he said.
 
 “是这样，长官，科林斯一直说，她没对我们讲出全部实情，她隐瞒着什么。”
 
-“这不就成了。”博伊斯说，“当然，若真到了庭审、生死攸关的地步，我们就该把那老太婆翻个底朝天，她多半就会招认；至于她为何要设法包庇他，我就琢磨不透了；反正无论如何，我们有办法撬开她的嘴。嗯，案情就是这样。你觉得如何？”
-
 ===Original===
 “There you are,” said Boyce. “Of course if it was a matter of a trial, and of life and death, we should turn the old woman inside out, and she would probably confess; though why she should try and screen him, is more than I can tell; we may have it out of her in any case. Well, that’s the case. What do you think of it?”
 
@@ -5930,6 +5926,8 @@ Sinclair pricked up his ears. “I wonder,” he said.
 Sinclair remained silent.
 
 ===Chinese===
+“这不就成了。”博伊斯说，“当然，若真到了庭审、生死攸关的地步，我们就该把那老太婆翻个底朝天，她多半就会招认；至于她为何要设法包庇他，我就琢磨不透了；反正无论如何，我们有办法撬开她的嘴。嗯，案情就是这样。你觉得如何？”
+
 “我看任何陪审团都不会定罪。”辛克莱固执地说。
 
 “真是的，辛克莱，你倔得很；我琢磨着，是因为抓这家伙你没出上力吧。”
@@ -5939,8 +5937,6 @@ Sinclair remained silent.
 “这没什么害处，对警方却有好处，”他说，“再说，反正我确信他们迟早也会抓到他。”末了这句，他说得底气不足。
 
 辛克莱不作声。
-
-博伊斯恼了。
 
 ===Original===
 Boyce was annoyed.
@@ -5952,6 +5948,8 @@ Boyce was annoyed.
 “Perhaps he thinks he will write to Sir James on it, who can say? He hangs about waiting for a chance, possibly only to speak to him. He had obtained a revolver, goodness knows where, and then the plan matures. With the cunning and vanity of insanity, he writes to the Central News﻿—which by the way no one but a madman would do, and calls you and Collins up for the same reason. Perhaps he was watching you all the time when you were at the house.
 
 ===Chinese===
+博伊斯恼了。
+
 “依我看，事情经过是这样的。”他颇为烦躁地说。
 
 “我们不妨这样假定：杰克逊从精神病院出来时已部分痊愈。他无所事事，旧日的疯狂便渐渐重新袭来。他对詹姆斯爵士的积怨越养越深，终成痼念。他为这事来找过你。接着他看见你桌上的公文纸，便怀着疯子的狡黠顺走了几张。
@@ -6479,8 +6477,6 @@ They set off into the night at a rapid pace.
 门口，科林斯和沃森已在车里坐定，辛克莱上了后座，老大不情愿。
 
 汽车风驰电掣，一头扎进夜色里。
-
----
 
 ===Original===
 Old John came to the door in answer to their ring, and Collins got down, leaving the others in the car.

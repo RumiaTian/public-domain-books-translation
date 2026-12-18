@@ -10,7 +10,7 @@ The Silver Fleece, darkly cloaked and girded, lay in the cotton warehouse of the
 The world was going well with the Colonel. Freed from money cares, praised for his generalship in the cotton corner, able to entertain sumptuously, he was again a Southern gentleman of the older school, and so in his envied element. Yet today he frowned as he stood poking absently with his cane at the baled Fleece.
 
 ===Chinese===
-这阵子，世事对上校是顺遂的。卸下了银钱上的烦忧，又因棉花囤积一役的『将才』受人称赞，还能大手大脚地款待客人，他又成了一个老派的南方绅士，正得其所在、令人艳羡。然而今天他皱着眉，手杖漫不经心地戳着那打成包的羊毛。
+这阵子，世事对上校是顺遂的。卸下了银钱上的烦忧，又因棉花囤积一役的「将才」受人称赞，还能大手大脚地款待客人，他又成了一个老派的南方绅士，正得其所在、令人艳羡。然而今天他皱着眉，手杖漫不经心地戳着那打成包的羊毛。
 
 ===Original===
 This marriage﻿—or, rather, these marriages﻿—were not to his liking. It was a mésalliance of a sort that pricked him tenderly; it savored grossly of bargain and sale. His neighbors regarded it with disconcerting equanimity. They seemed to think an alliance with Northern millions an honor for Cresswell blood, and the Colonel thumped the nearer bale vigorously. His cane slipped along the iron bands suddenly, and the old man lurching forward, clutched in space to save himself and touched a human hand.
@@ -43,14 +43,14 @@ Awaiting no reply, the Colonel, already half ashamed of his vehemence, stormed o
 But Zora still stood silent in the shadow of the Silver Fleece, hearing and yet not hearing. She was searching for the Way, groping for the threads of life, seeking almost wildly to understand the foundations of understanding, piteously asking for answer to the puzzle of life. All the while the walls rose straight about her and narrow. To continue in school meant charity, yet she had nowhere to go and nothing to go with. To refuse to work for the Cresswells meant trouble for the school and perhaps arrest for herself. To work in the fields meant endless toil and a vista that opened upon death.
 
 ===Chinese===
-不等回答，上校——已对自己方才的声厉内荏有几分惭愧——气冲冲地走进了阳光里，跨上他那匹栗色母马。
-可佐拉仍旧默默站在银色羊毛的阴影里，听见了，又像没听见。她在寻找那条路，摸索着生命的线头，近乎狂乱地想要弄明白『明白』本身的根基，可怜巴巴地求一个人生之谜的答案。而四面墙壁始终笔直地、窄窄地围着她。继续上学意味着受施舍，可她无处可去，也没有任何可傍身之物。拒绝给克雷斯韦尔家干活，意味着给学校招祸，说不定自己也得坐牢。下地干活，则意味着无尽的苦役，和一条通向死亡的远景。
+不等回答，上校——已为自己方才的激烈有几分愧意——气冲冲地走进了阳光里，跨上他那匹栗色母马。
+可佐拉仍旧默默站在银色羊毛的阴影里，听见了，又像没听见。她在寻找那条路，摸索着生命的线头，近乎狂乱地想要弄明白「明白」本身的根基，可怜巴巴地求一个人生之谜的答案。而四面墙壁始终笔直地、窄窄地围着她。继续上学意味着受施舍，可她无处可去，也没有任何可傍身之物。拒绝给克雷斯韦尔家干活，意味着给学校招祸，说不定自己也得坐牢。下地干活，则意味着无尽的苦役，和一条通向死亡的远景。
 
 ===Original===
 Like a hunted thing the girl turned and twisted in thought and faced everywhere the blank Impossible. Cold and dreamlike without, her shut teeth held back seething fires within, and a spirit of revolt that gathered wildness as it grew. Above all flew the dream, the fantasy, the memory of the past, the vision of the future. Over and over she whispered to herself: “This is not the End; this can not be the End.”
 
 ===Chinese===
-姑娘像一头被猎逐的困兽，在思绪里转过来折过去，到头来面对的都是一片空白的『不可能』。外表冷冷的、如梦如幻，紧咬的牙关却压着心头翻腾的烈火，和一股越聚越烈、越聚越狂的反叛之念。在这一切之上，飞翔着梦、幻想、对往昔的追忆、对未来的憧憬。她一遍又一遍地对自己低语：「这不是终点；这不可能是终点。」
+姑娘像一头被猎逐的困兽，在思绪里转过来折过去，到头来面对的都是一片空白的「不可能」。外表冷冷的、如梦如幻，紧咬的牙关却压着心头翻腾的烈火，和一股越聚越烈、越聚越狂的反叛之念。在这一切之上，飞翔着梦、幻想、对往昔的追忆、对未来的憧憬。她一遍又一遍地对自己低语：「这不是终点；这不可能是终点。」
 
 ===Original===
 Somehow, somewhere, would come salvation. Yet what it would be and what she expected she did not know. She sought the Way, but what way and whither she did not know, she dared not dream.
@@ -72,13 +72,13 @@ To Zora’s mind, this beautiful baled fibre was hers; it typified happiness; it
 The Colonel﻿—Zora already forgotten﻿—rode up to the Cresswell Oaks, pondering darkly. It was bad enough to contemplate Helen’s marriage in distant prospect, but the sudden, almost peremptory desire for marrying at Eastertide, a little less than two months away, was absurd. There were “business reasons arising from the presidential campaign in the fall,” John Taylor had telegraphed; but there was already too much business in the arrangement to suit the Colonel. With Harry it was different. Indeed it was his own quiet suggestion that made John Taylor hurry matters.
 
 ===Chinese===
-上校——佐拉早已被忘到脑后——策马回到克雷斯韦尔橡树庄，一路闷闷地思量。远远地盘算海伦的婚事，已经够糟的了，可忽然之间，几乎是斩钉截铁地要求在复活节期间成婚——离现在不到两个月——这简直荒唐。「秋季总统大选带来些生意上的因由，」约翰·泰勒电报里说；可这套安排里生意气已经太重，不合上校的意。哈里那边却不同。其实，正是上校自己不动声色的提议，才让约翰·泰勒把这事催得这么紧。
+上校——佐拉早已被忘到脑后——策马回到克雷斯韦尔橡树庄，一路闷闷地思量。远远地盘算海伦的婚事，已经够糟的了，可忽然之间，几乎是斩钉截铁地要求在复活节期间成婚——离现在不到两个月——这简直荒唐。「秋季总统大选带来些生意上的因由，」约翰·泰勒电报里说；可这套安排里生意气已经太重，不合上校的意。哈里那边却不同。其实，正是哈里自己不动声色的提议，才让约翰·泰勒把这事催得这么紧。
 
 ===Original===
 Harry trusted to the novelty of his father’s new wealth to make the latter complacent; he himself felt an impatient longing for the haven of a home. He had been too long untethered. He distrusted himself. The devil within was too fond of taking the bit in his teeth. He would remember to his dying day one awful shriek in the night, as of a soul tormenting and tormented. He wanted the protection of a good woman, and sometimes against the clear whiteness of her letters so joyous and generous, even if a bit prim and didactic, he saw a vision of himself reflected as he was, and he feared.
 
 ===Chinese===
-哈里指望父亲新富的那股新鲜劲能让老人家顺从；他自己则感到一种急不可耐的、对一个家庭港湾的渴望。他太久了没有系绊。他不信任自己。他心里那魔鬼太喜欢脱缰撒野。他到死都不会忘记那一夜一声可怖的尖叫，像是一个折磨人、又被人折磨的灵魂发出的。他需要一个好女人的庇护，有时，对照着她那些信——欢快、大方，纵然有那么点一本正经、好为人师——那清清白白的底色，他会照见自己本来的面目，于是他怕了。
+哈里指望父亲新富的那股新鲜劲能让老人家顺从；他自己则感到一种急不可耐的、对一个家庭港湾的渴望。他放任不羁太久了。他不信任自己。他心里那魔鬼太喜欢脱缰撒野。他到死都不会忘记那一夜一声可怖的尖叫，像是一个折磨人、又被人折磨的灵魂发出的。他需要一个好女人的庇护，有时，对照着她那些信——欢快、大方，纵然有那么点一本正经、好为人师——那清清白白的底色，他会照见自己本来的面目，于是他怕了。
 
 ===Original===
 It was distinctively disconcerting to Colonel Cresswell to find Harry quite in favor of early nuptials, and to learn that the sole objection even in Helen’s mind was the improbability of getting a wedding-gown in time. Helen had all a child’s naive love for beautiful and dainty things, and a wedding-gown from Paris had been her life dream. On this point, therefore, there ensued spirited arguments and much correspondence, and both her brother and her lover evinced characteristic interest in the planning.
@@ -135,7 +135,7 @@ Mrs. Vanderpool was quite upset. Her French maid, on whom she had depended absol
 “No,” declared Harry decisively, but his sister suggested that she might ask Miss Smith at the colored school.
 
 ===Chinese===
-「我想，我想试试用一个有色人种女仆，」在乘车回家的路上，她笑着告诉克雷斯韦尔家的人。「她们嗓音甜，又脱不下那身制服。海伦摘了帽子围裙，常被人误认作一位淑女，我在新奥尔良的时候，一个法国糕点匠就在这种错觉下娶了她。那么，你们这一带有没有合适的姑娘？」
+「我想，我想试试用一个有色人种女仆，」在乘车回家的路上，她笑着告诉克雷斯韦尔家的人。「她们嗓音甜，又脱不下那身制服。埃莱娜摘了帽子围裙，常被人误认作一位淑女，我在新奥尔良的时候，一个法国糕点匠就在这种错觉下娶了她。那么，你们这一带有没有合适的姑娘？」
 「没有，」哈里断然说，可他妹妹提议，她可以去问问那所有色人种学校的史密斯小姐。
 
 ===Original===
@@ -143,7 +143,7 @@ Again Mrs. Vanderpool laughed, but after tea she wandered idly down the road. Th
 “Can’t I have the girl Zora?” Mrs. Vanderpool at last inquired.
 
 ===Chinese===
-范德普尔太太又笑了笑，可喝过茶后，她便无所事事地顺着大路溜达。沼泽那边的落日把整个世界染成一片绯红。范德普尔太太独自溜达到学校，见到了莎拉·史密斯。后者的招呼里毫无热络，可一听来访者的来意，她的注意立刻被攫住、被留住了。她那些受她照管之人的利益，在她心里始终是头等大事。
+范德普尔太太又笑了笑，可喝过茶后，她便无所事事地顺着大路溜达。沼泽那边的落日把整个世界染成一片绯红。范德普尔太太独自溜达到学校，见到了萨拉·史密斯。后者的招呼里毫无热络，可一听来访者的来意，她的注意立刻被攫住、被留住了。她那些受她照管之人的利益，在她心里始终是头等大事。
 「我不能要那个叫佐拉的姑娘吗？」范德普尔太太终于问。
 
 ===Original===
@@ -160,7 +160,7 @@ She gave Mrs. Vanderpool a searching look. Mrs. Vanderpool glanced involuntarily
 Mrs. Vanderpool looked up quickly. The half mocking answer that rose involuntarily to her lips was checked. Within, Mrs. Vanderpool was a little puzzled at herself. Why had she asked for this girl? She had felt a strange interest in her﻿—a peculiar human interest since she first saw her and as she saw her again this afternoon. But would she make a satisfactory maid? Was it not a rather dangerous experiment? Why had she asked for her? She certainly had not intended to when she entered the house.
 
 ===Chinese===
-范德普尔太太猛地抬起头。一句半带嘲弄、不由自主涌到唇边的答话，被咽了回去。范德普尔太太心里对自己也有几分纳罕。她为什么要这个姑娘？她对她生出了一种奇特的兴趣——一种特别的人之兴趣，从她第一次见她时起就有，今天下午再见到她时又涌起。可她做一个称职的女仆吗？这岂不是个相当危险的尝试？她为什么要她？她进门时可绝没打算要她的。
+范德普尔太太猛地抬起头。一句半带嘲弄、不由自主涌到唇边的答话，被咽了回去。范德普尔太太心里对自己也有几分纳罕。她为什么要这个姑娘？她对她生出了一种奇特的兴趣——一种特别的人之兴趣，从她第一次见她时起就有，今天下午再见到她时又涌起。可她能做一个称职的女仆吗？这岂不是个相当危险的尝试？她为什么要她？她进门时可绝没打算要她的。
 
 ===Original===
 In the silence Miss Smith continued: “Here is a child in whom the fountains of the great deep are suddenly broken up. With peace and care she would find herself, for she is strong. But here there is no peace. Slavery of soul and body awaits her and I am powerless to protect her. She must go away. That going away may make or ruin her. She knows nothing of working for wages and she has not the servant’s humility; but she has loyalty and pluck. For one she loves there is nothing she would not do; but she cannot be driven. Or rather, if she is driven, it may rouse in her the devil incarnate. She needs not exactly affection﻿—she would almost resent that﻿—but intelligent interest and care. In return for this she will gradually learn to serve and serve loyally. Frankly, Mrs. Vanderpool, I would not have chosen you for this task of human education. Indeed, you would have been my last thought﻿—you seem to me﻿—I speak plainly﻿—a worldly woman. Yet, perhaps﻿—who can tell?﻿—God has especially set you to this task. At any rate, I have little choice. I am at my wits’ end. Elspeth, the mother of this child, is not long dead; and here is the girl, beautiful, unprotected; and here am I, almost helpless. She is in debt to the Cresswells, and they are pressing the claim to her service. Take her if you can get her﻿—it is, I fear, her only chance. Mind you﻿—if you can persuade her; and that may be impossible.”
@@ -240,4 +240,4 @@ The older woman drew her down tenderly.
 年长的女人温柔地把她按躺下。
 「不，佐拉，」她说，「有一样东西你比要他更想要，而且是你能够得到的！」
 「什么？」姑娘惊奇地问。
-「他的敬重，」莎拉·史密斯说，「而我，知道那条路。」
+「他的敬重，」萨拉·史密斯说，「而我，知道那条路。」

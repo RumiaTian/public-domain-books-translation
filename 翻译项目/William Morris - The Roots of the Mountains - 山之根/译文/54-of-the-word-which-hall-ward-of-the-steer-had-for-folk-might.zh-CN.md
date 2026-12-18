@@ -1,4 +1,4 @@
-## LIII Of the Word Which Hall-Ward of the Steer Had for Folk-Might / 五十三 牛族厅卫向民强所进之言
+## LIII Of the Word Which Hall-Ward of the Steer Had for Folk-Might / 五十三 犍牛族厅卫向民强所进之言
 
 ===Original===
 But of the time then passing, it is to be said that the whole host abode in Silverdale in great mirth and good liking, till they should hear tidings of Dallach and his company, who had followed hotfoot on the fleers of the Dusky Men. And on the tenth day after the battle, Iron-face and his two sons and Stone-face were sitting about sunset under a great oak-tree by that stream-side which ran through the Motestead; there also was Folk-might, somewhat distraught because of his love for the Bride, who was now mending of her hurts. As they sat there in all content they saw folk coming toward them, three in number, and as they drew nigher they saw that it was old Hall-ward of the Steer, and the Sun-beam and Bow-may following him hand in hand.
@@ -6,7 +6,8 @@ But of the time then passing, it is to be said that the whole host abode in Silv
 When they came to the brook Bow-may ran up to the elder to help him over the stepping-stones; which she did as one who loved him, as the old man was stark enough to have waded the water waist-deep. She was no longer in her war-gear, but was clad after her wont of Shadowy Vale, in nought but a white woollen kirtle. So she stood in the stream beside the stones, and let the swift water ripple up over her ankles, while the elder leaned on her shoulder and looked down upon her kindly. The Sun-beam followed after them, stepping daintily from stone to stone, so that she was a fair sight to see; her face was smiling and happy, and as she stepped forth on to the green grass the colour flushed up in it, but she cast her eyes adown as one somewhat shamefaced.
 
 ===Chinese===
-至于当时这段时日，须得交代一句：全军驻于银谷之中，极为欢畅满足，只待达拉赫及其部众的消息——他们一路火速穷追黝暗人的溃逃者而去。战后第十日，约莫日落时分，铁面与二子及石面坐于议事坪旁那条溪畔的一棵大橡树之下；民强亦在彼处，因心系正在养伤渐愈的新娘，神思略有不属。众人正安坐闲适之际，见有人向他们走来，共三名；及至行近，认出是牛族（the Steer）的老厅卫，日光与弓娥手牵着手随在其后。
+
+至于当时这段时日，须得交代一句：全军驻于银谷之中，极为欢畅满足，只待达拉赫及其部众的消息——他们一路火速穷追黝暗人的溃逃者而去。战后第十日，约莫日落时分，铁面与二子及石面坐于议事坪旁那条溪畔的一棵大橡树之下；民强亦在彼处，因心系正在养伤渐愈的新娘，神思略有不属。众人正安坐闲适之际，见有人向他们走来，共三名；及至行近，认出是犍牛族（the Steer）的老厅卫，日光与弓娥手牵着手随在其后。
 
 三人行至溪畔，弓娥抢步上前搀扶老者踏石而过；她此举全然出于爱敬——其实以老翁之硬朗，本可涉水没腰而渡。她已不披战甲，而是按幽谷的旧惯，只着一袭白羊毛裙衫。她便立于溪中踏石之旁，任湍急的水流漫过脚踝，老者则倚在她肩头，慈祥地俯视着她。日光随在他们身后，自一块踏石轻盈地挪向另一块，其姿之美，令人赏心悦目；她面带微笑、满心欢喜，待双足踏上青草之时，脸上泛起红晕，却如含羞一般垂下双目。
 
@@ -20,7 +21,8 @@ Then Folk-might bade him sit down by him, and all the men sat down again; but th
 Then said Hall-ward: “Folk-might, I have prayed thy kinswoman Bow-may to lead me to thee, that I might speak with thee; and it is good that I find my kinsmen of the Face in thy company; for I would say a word to thee that concerns them somewhat.”
 
 ===Chinese===
-众首领遂在牛族首领面前起身相迎，民强走上前去致意，握其手而吻其颊。厅卫说道：
+
+众首领遂在犍牛族首领面前起身相迎，民强走上前去致意，握其手而吻其颊。厅卫说道：
 
 「宗族的诸位首领，我在世间的挚友们，万安！」
 
@@ -40,7 +42,8 @@ Said Hall-ward: “Tell me, Folk-might, hast thou seen my daughter the Bride tod
 Said Folk-might: “Thou knowest thyself that the fever hath left her, and that she is mending.”
 
 ===Chinese===
-民强道：「客人，牛族的武士，你的话向来是好的；若此番你是来有所求于我，那么你的话便好上加好了。」
+
+民强道：「客人，犍牛族的武士，你的话向来是好的；若此番你是来有所求于我，那么你的话便好上加好了。」
 
 厅卫道：「民强，告诉我，你今日可曾见我女儿新娘？」
 
@@ -82,7 +85,8 @@ Folk-might was silent, and Hall-ward smiled on him and said:
 Then said Hall-ward stroking his beard: “There will be a seat missing in the Hall of the Steer, and a sore lack in the heart of many a man in Burgdale if the Bride come back to us no more. We looked not to lose the maiden by her wedding; for it is no long way betwixt the House of the Steer and the House of the Face. But now, when I arise in the morning and miss her, I shall take my staff and walk down the street of Burgstead; for I shall say, The Maiden hath gone to see Iron-face my friend; she is well in the House of the Face. And then shall I remember how that the wood and the wastes lie between us. How sayest thou, Alderman?”
 
 ===Chinese===
-厅卫捋着胡须说道：「新娘若不再回来，牛族厅堂里便要空出一个座位，堡谷许多人心中也要深以为缺。我们本不曾料到因她出嫁而失了这女子；因牛族之宅与面神之宅之间原非路途遥远。可如今，我早晨起来想她不见，便会拄着手杖沿堡镇的街道走去；因为我心中会想：这女郎是去看望我的朋友铁面了；她在面神之宅中安好。可随即便会想起，那漫漫林莽与荒原隔在你我之间。长老，你以为如何？」
+
+厅卫捋着胡须说道：「新娘若不再回来，犍牛族厅堂里便要空出一个座位，堡谷许多人心中也要深以为缺。我们本不曾料到因她出嫁而失了这女子；因犍牛族之宅与面神之宅之间原非路途遥远。可如今，我早晨起来想她不见，便会拄着手杖沿堡镇的街道走去；因为我心中会想：这女郎是去看望我的朋友铁面了；她在面神之宅中安好。可随即便会想起，那漫漫林莽与荒原隔在你我之间。长老，你以为如何？」
 
 ===Original===
 “A sore lack it will be,” said Iron-face; “but all good go with her! Though whiles shall I go hatless down Burgstead street, and say, Now will I go fetch my daughter the Bride from the House of the Steer; while many a day’s journey shall lie betwixt us.”
@@ -92,11 +96,12 @@ Said Hall-ward: “I will not beat about the bush, Folk-might; what gift wilt th
 Said Folk-might: “Whatever is mine shall be thine; and whatsoever of the Dale the kindred and the poor folk begrudge thee not, that shalt thou have; and deemest thou that they will begrudge thee aught? Is it enough?”
 
 ===Chinese===
-铁面道：「确实是深以为缺；可一切福祉都随她去吧！虽说我日后也会不戴帽子便走下堡镇的街道，口中念着：我如今要去牛族之宅接我女儿新娘回来了——殊不知你我之间已隔着多少日的路程。」
+
+铁面道：「确实是深以为缺；可一切福祉都随她去吧！虽说我日后也会不戴帽子便走下堡镇的街道，口中念着：我如今要去犍牛族之宅接我女儿新娘回来了——殊不知你我之间已隔着多少日的路程。」
 
 厅卫道：「民强，我不兜圈子了：你愿拿什么礼物来换这女子？」
 
-民强道：「凡我所有，皆归于你；凡堡谷之中宗族与贫苦之人不吝于给你的，你皆可取；你以为他们会吝惜什么么？这够不够？」
+民强道：「凡我所有，皆归于你；凡此谷之中宗族与贫苦之人不吝于给你的，你皆可取；你以为他们会吝惜什么么？这够不够？」
 
 ===Original===
 Hall-ward said: “I wot not, chieftain; see thou to it! Bow-may, my friend, bring hither that which I would have from Silverdale for the House of the Steer in payment for our maiden.”
@@ -106,11 +111,12 @@ Then Bow-may came forward speedily, and went up to the Sun-beam, and led her by 
 “Folk-might, chief of the Wolf, since thou wouldst take our maiden the Bride away from us, I ask thee to make good her place with this maiden; so that the House of the Steer may not lack, when they who are wont to wed therein come to us and pray us for a bedfellow for the best of their kindred.”
 
 ===Chinese===
+
 厅卫道：「我不晓得，首领；你自己瞧着办吧！我的朋友弓娥，去把我要从银谷带走、用以偿付我们这女子的东西，带到此处来。」
 
 弓娥随即快步上前，走到日光身旁，牵起她的手，将她领到民强、厅卫及诸位首领面前。民强一惊，从地上跃起；说实话，他方才满心想的都是新娘，全然未将其妹放在心上，全不曾料到厅卫意欲何为——旁人却早已猜到了，此刻见他瞠目结舌的模样，皆开怀欢笑。至于日光，立在那里，脸红得如同六月的玫瑰，却直直望着哥哥的脸；只听厅卫说道：
 
-「民强，狼族的首领，你既要将我们的新娘带走，我便要你以此女子来填补她的位子；好叫牛族之宅不至于有所短缺——日后族中惯来通婚之人前来恳求我们、为他们最出色的子弟求一位良配时，不至于落空。」
+「民强，狼族的首领，你既要将我们的新娘带走，我便要你以此女子来填补她的位子；好叫犍牛族之宅不至于有所短缺——日后族中惯来通婚之人前来恳求我们、为他们最出色的子弟求一位良配时，不至于落空。」
 
 ===Original===
 Then became Folk-might smiling and merry like unto the others, and he said: “Chief of the Steer, this gift is thine, together with aught else which thou mayst desire of us.”
@@ -120,11 +126,12 @@ Then he kissed the Sun-beam, and said: “Sister, we looked for this to befall i
 She said: “The memory of my people shall not fade from me; yet indeed I ask thee for a gift, to wit, Bow-may, and the two sons of Wood-father that are left since Wood-wicked was slain; and belike the elder and his wife will be fain to go with their sons, and ye will not hinder them.”
 
 ===Chinese===
-民强随即也如旁人一般含笑开怀，说道：「牛族首领，此女是你的了，此外凡你愿向我们索取的，一并随你。」
+
+民强随即也如旁人一般含笑开怀，说道：「犍牛族首领，此女是你的了，此外凡你愿向我们索取的，一并随你。」
 
 他随即吻了日光，说道：「妹妹，我们早料到此事终会以某种方式发生。只是原以为那个带你走的人会在我们这里住上一两个月。罢了，不提这些——你虽不再为银谷的宗族生儿育女，却仍要为他们的朋友和同伴传宗接代。如今你且挑一件愿意从我们这里带走的礼物，好时时记着我们。」
 
-她道：「我族之人，我永不会忘；然而我确实要向你讨一件礼物，那就是弓娥，以及自林邪（Wood-wicked）被杀之后林父所余的两个儿子；多半林父老两口也乐意随儿子同去，你们不会拦阻他们吧？」
+她道：「我族之人，我永不会忘；然而我确实要向你讨一件礼物，那就是弓娥，以及自林恶（Wood-wicked）被杀之后林父所余的两个儿子；多半林父老两口也乐意随儿子同去，你们不会拦阻他们吧？」
 
 ===Original===
 “Even so shall it be done,” said Folk-might, and he was silent a while, pondering; and then he said:
@@ -150,13 +157,14 @@ So Hall-ward stood forth and took the Sun-beam’s right hand in his, and said:
 “Now do I take this maiden, Sun-beam of the kindred of the Wolf, and lead her into the House of the Steer, to be in all ways one of the maidens of our House, and to wed in the blood wherein we have been wont to wed. Neither from henceforth let anyone say that this woman is not of the blood of the Steer; for we have given her our blood, and she is of us duly and truly.”
 
 ===Chinese===
+
 厅面道：「我那位兄弟倒并非不通林路之人——这一点诸位去年秋天是领教过的。」
 
-铁面微微一笑，却略带伤色；因他瞧着面神——面神此刻眼中再无旁人，唯有日光；这也不足为奇，因她从未如此美丽。说实话，这位战首心中并非全然畅快；因他想，日光既要去牛族做一介女郎，自己的婚事只怕又要延宕了；他心中暗自半想，若是他牵起她的手、带她穿过野林回家去，只有他与她二人，那该多好；而她羞怯地望着他，似乎猜到了他的心思。然而他深知这不可能——他身为众人推举的战首，岂能为了一己之私扰乱宗族的和局；因他明白这一切皆是为和平而为之。
+铁面微微一笑，却略带伤色；因他瞧着面神——面神此刻眼中再无旁人，唯有日光；这也不足为奇，因她从未如此美丽。说实话，这位战首心中并非全然畅快；因他想，日光既要去犍牛族做一介女郎，自己的婚事只怕又要延宕了；他心中暗自半想，若是他牵起她的手、带她穿过野林回家去，只有他与她二人，那该多好；而她羞怯地望着他，似乎猜到了他的心思。然而他深知这不可能——他身为众人推举的战首，岂能为了一己之私扰乱宗族的和局；因他明白这一切皆是为和平而为之。
 
 于是厅卫走上前来，握住日光的右手，说道：
 
-「我今日收下这女子——狼族宗族的日光——带她进入牛族之宅，从此在各方面做我族中一名女郎，并在我等惯于通婚的血胤之中婚配。自今以后，谁也不得说此女不是牛族的血脉；因我们已将我们的血脉给了她，她千真万确是我们中人。」
+「我今日收下这女子——狼族宗族的日光——带她进入犍牛族之宅，从此在各方面做我族中一名女郎，并在我等惯于通婚的血胤之中婚配。自今以后，谁也不得说此女不是犍牛族的血脉；因我们已将我们的血脉给了她，她千真万确是我们中人。」
 
 ===Original===
 Thereafter they talked together merrily for a little, and then turned toward the houses, for the sun was now down; and as they went Iron-face spake to his son, and said:

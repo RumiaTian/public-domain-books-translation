@@ -18,7 +18,7 @@ Pert barristers, and parsons nothing bright,
 But what awaits me now is worst of all.
 
 ===Chinese===
-稍待片刻，温柔的安妮女主人；
+稍待片刻，温柔的安妮女士；
 
 （可看在仁慈圣徒的份上，先收住你的聒噪）
 

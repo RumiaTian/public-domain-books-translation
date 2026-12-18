@@ -124,7 +124,7 @@ And she would have taken her bow from her back, but he laughed aloud, and said: 
 
 And he made as if he would turn away; but she put forth both her hands and took his in them, and lifted up her face and kissed him kindly, and then turned away to her ferry; while Otter stood still and said in a merry voice: Now is it better than well, for thou art in all ways what I would have thee, and there is nought like unto thee. And therewith he turned away and departed ere Birdalone had stepped into the Sending Boat, and she blushing like a rose the while. Then she did due sacrifice to the wight of the witch-ferry, and sped on her way without any hindrance.
 ===Chinese===
-他凝视了她片刻，随即转开目光，看见她的长剑正落在草地上；于是走过去拾起剑递给她，说道：“你或许还用得着这位锋利的朋友。”她接过剑插回鞘中，因他的缘故心里仍有些发颤，在他面前只觉自己无比柔弱无力。接着他说道：“若你觉得该为方才的事报答我几分，我倒有个小小的请求；只要你应允了，咱们便两清。”“好吧，”她轻声道，“是什么请求？”他道：“你急着此刻、立刻就走吗？”“倒也不急在一时，”鸟独说，“只要这儿没有旁人加害，并且……并且……” “并且只要我信守诺言，肯放你走，是吗？”他笑着接过话头，“哈哈！你不就是想说这句吗？别怕，我指着你的双眸起誓，你随时想走便走。眼下我恳求你的恩典便是：请你在我身旁坐下，讲讲你过往的生平。”她说道：“回想往事着实令我疲惫；不过你有权向我讨个人情，这事倒也不难应允。”
+他凝视了她片刻，随即转开目光，看见她的长剑正落在草地上；于是走过去拾起剑递给她，说道：“你或许还用得着这位锋利的朋友。”她接过剑插回鞘中，因他的缘故心里仍有些发颤，在他面前只觉自己无比柔弱无力。接着他说道：“若你觉得该为方才的事报答我几分，我倒有个小小的请求；只要你应允了，咱们便两清。”“好吧，”她轻声道，“是什么请求？”他道：“你急着此刻、立刻就走吗？”“倒也不急在一时，”鸟独说，“只要这儿没有旁人加害，并且……并且……”“并且只要我信守诺言，肯放你走，是吗？”他笑着接过话头，“哈哈！你不就是想说这句吗？别怕，我指着你的双眸起誓，你随时想走便走。眼下我恳求你的恩典便是：请你在我身旁坐下，讲讲你过往的生平。”她说道：“回想往事着实令我疲惫；不过你有权向我讨个人情，这事倒也不难应允。”
 
 于是她在他身旁坐下；他又道：“还有一件事请成全我，摘下你的头盔吧，既然我们都已知道你是女儿身，戴着它也无用了。”她依言摘下，随即开口讲述，将生平种种尽数道来，唯独隐去了林中妇人那一节；他坐在一旁静静聆听，目光始终注视着她的脸庞。等她讲完，他说道：“如今我不再向你求别的恩典了，尽管我心里万分渴望；可眼下最好还是立刻分别，否则再待下去，我只怕真要忍不住挽留你了。”
 

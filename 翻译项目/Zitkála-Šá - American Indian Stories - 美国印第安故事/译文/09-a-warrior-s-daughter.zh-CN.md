@@ -202,7 +202,7 @@ In bitterness of spirit she hears the warriors' murmuring words. With set teeth 
 
 妇人们个个沉默，迈着大步来回奔忙，把大包大包的行李捆上马背。趁着夜色掩护，出征队伍必须赶紧回程。有个女子在藏身之处一动不动地坐着，垂着头。她在为爱人悲伤。
 
-她怀着满腔苦楚，听着勇士们低低的议论。她咬紧牙关，打定主意要从那可恨的敌人手里骗回他们的俘虏。这当儿，低低的暗号一声声传来，出征队伍悄悄开拔了，谁也没有察觉图西不在。小马蹄的轻响越来越远、越来越弱。空谷渐渐的寂静，在年轻女子的耳中嗡嗡作响。她警惕着近处的任何脚步声，屏息聆听。右手按在腰间的长刀上。啊，不错，她知道自己的小马藏在哪里，只是眼下还用不着它。确信近处没有危险之后，她从藏身之处悄然潜出。她迈着豹子般的步子和速度，攀上低谷之外的高岭，从那里窥望敌人的营火。
+她怀着满腔苦楚，听着勇士们低低的议论。她咬紧牙关，打定主意要从那可恨的敌人手里骗回他们的俘虏。这当儿，低低的暗号一声声传来，出征队伍悄悄开拔了，谁也没有察觉图西不在。小马蹄的轻响越来越远、越来越弱。空谷渐渐沉降的寂静，在年轻女子的耳中嗡嗡作响。她警惕着近处的任何脚步声，屏息聆听。右手按在腰间的长刀上。啊，不错，她知道自己的小马藏在哪里，只是眼下还用不着它。确信近处没有危险之后，她从藏身之处悄然潜出。她迈着豹子般的步子和速度，攀上低谷之外的高岭，从那里窥望敌人的营火。
 
 ===Original===
 Rooted to the barren bluff the slender woman's figure stands on the pinnacle of night, outlined against a starry sky. The cool night breeze wafts to her burning ear snatches of song and drum. With desperate hate she bites her teeth.
@@ -244,7 +244,7 @@ Silent among the noisy mob, a tall woman, leaning both elbows on the round willo
 The silent young woman looks toward the bound captive. She sees a warrior, scarce older than the captive, flourishing a tomahawk in the Dakota's face. A burning rage darts forth from her eyes and brands him for a victim of revenge. Her heart mutters within her breast, "Come, I wish to meet you, vile foe, who captured my lover and tortures him now with a living death."
 
 ===Chinese===
-喧嚣的人群里，一个高挑的女子默默无言，双肘支在环形的柳条围栏上，向灯火通明的舞场里凝望。舞动的中央火堆照得她俊美的脸庞发亮，把她黑眸里的夜色衬得更深。火光在她的缀珠裙上碎成万点光斑。两旁涌动的人群推推搡搡，她浑然不觉，只狠狠瞪着场内那些可恨的、讥笑不休的男人。忽然她转过头去。窃笑着姑娘们附在她耳边低语：
+喧嚣的人群里，一个高挑的女子默默无言，双肘支在环形的柳条围栏上，向灯火通明的舞场里凝望。舞动的中央火堆照得她俊美的脸庞发亮，把她黑眸里的夜色衬得更深。火光在她的缀珠裙上碎成万点光斑。两旁涌动的人群推推搡搡，她浑然不觉，只狠狠瞪着场内那些可恨的、讥笑不休的男人。忽然她转过头去。窃笑的姑娘们附在她耳边低语：
 
 「看！看！瞧见他了吧，正冲着俘虏的脸冷笑呢。就是他扑向那年轻人，揪着长头发把人拖到那根柱子上的。瞧！他多俊！舞跳得多潇洒！」
 

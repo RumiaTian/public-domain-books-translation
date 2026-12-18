@@ -56,7 +56,7 @@ She snatched the pencil from the counter and began a letter to Paul. Her imagina
 
 日子磨人，加上需要更多的钱，促使她到总局去讨了加班的活儿。可是在这里，她同样被丢进机器里，往发报电键跟前一放，连一点匆匆的人情味都难得沾着。她是个新手，定的是四十五美元的薪级，却顶着一个七十五美元的报务员，守着一条繁重的大线；于是那些日子变成了一种绷紧神经的苦熬，全部心思都吊在她耳边嗒嗒作响的音响器上，那间坐着几百部机器、几百个报务员的大厅，渐渐从她的意识里褪去了。
 
-四点放工，她凄凄惶惶地在一家奶品快餐店里吃了饭，便赶往圣弗朗西斯酒店。在这里，至少她可以看看别人的生活。她望着饭店走廊里变幻不定的人流，任由想象把那些近在指尖的浪漫故事和奇遇一一描画出来。一个男子在报摊柜台上方那盏吊灯上点着香烟，同卖雪茄的男孩快快活活地说着话。他是下午各家报纸连篇累牍的一桩丑闻的中心人物，而她手底下正压着他拍给妻子的电文——又是否认，又是恳求，赌咒发誓地说忠诚，说爱情。一个眼神温柔的小个子女人，一身贴身的花边，从电梯里出来迎上一个穿燕尾服的胖子，是来同他敲定一笔大矿业买卖的。这场勾心算计的头绪伸进茫茫的模糊里，可她拍来的那些电报，泄露了这买卖的分量。
+四点放工，她凄凄惶惶地在一家奶品简餐馆里吃了饭，便赶往圣弗朗西斯酒店。在这里，至少她可以看看别人的生活。她望着饭店走廊里变幻不定的人流，任由想象把那些近在指尖的浪漫故事和奇遇一一描画出来。一个男子在报摊柜台上方那盏吊灯上点着香烟，同卖雪茄的男孩快快活活地说着话。他是下午各家报纸连篇累牍的一桩丑闻的中心人物，而她手底下正压着他拍给妻子的电文——又是否认，又是恳求，赌咒发誓地说忠诚，说爱情。一个眼神温柔的小个子女人，一身贴身的花边，从电梯里出来迎上一个穿燕尾服的胖子，是来同他敲定一笔大矿业买卖的。这场勾心算计的头绪伸进茫茫的模糊里，可她拍来的那些电报，泄露了这买卖的分量。
 
 海伦蜷得发麻的身子焦躁地动了动。这间小办公室挤着桌子、椅子和字纸篓，几乎没有挪身的余地。宽敞，在柜台的那一边。
 
@@ -92,7 +92,7 @@ She read the message. “ ‘G. H. Kennedy, Central Trust Company, Los Angeles
 
 「请拿张空白电报纸！」一位顾客俯身在柜台上。她把空白电报纸簿递给他，看着他写。他的侧影很英俊：推回去的帽子底下一绺浅色头发，端直的额头，鹰钩鼻，薄薄的、带点幽默味的嘴。他写得烦躁，铅笔在纸上横冲直撞，撕下一张又等不及地揉成一团，重新再写。写完之后，他把电文朝她这边利落一推，望着她笑了；他眼睛里那一道温暖的光，让她觉出一种魅力。他那躁动的活力像磁石。
 
-她看了看电文。「『G. H. 肯尼迪（Kennedy），中央信托公司（Central Trust Company），洛杉矶。向你支取五百美元。必须拿到。这回是绝对有把握的事。详情随后函告。**吉尔伯特**』。六十七美分。」她说。她巴不得能想出句什么别的话来说；她本来挺愿意同他聊聊。他身上有一种时时刻刻都有事情在发生的气象。他转身走开时顿了一顿，她飞快地看了他一眼。可他是在同隔壁公司的那位报务员说话。
+她看了看电文。「『G. H. 肯尼迪（Kennedy），中央信托公司（Central Trust Company），洛杉矶。向你支取五百美元。必须拿到。这回是绝对有把握的事。详情随后函告。吉尔伯特』。六十七美分。」她说。她巴不得能想出句什么别的话来说；她本来挺愿意同他聊聊。他身上有一种时时刻刻都有事情在发生的气象。他转身走开时顿了一顿，她飞快地看了他一眼。可他是在同隔壁公司的那位报务员说话。
 
 ===Original===
 “Hello, kid!”
@@ -170,8 +170,6 @@ Louise walked to the car-line with her, and it was settled that the next night H
 
 露易丝陪她走到电车站，两人说定了，第二天晚上海伦来吃饭，见见妈妈。这意味着要砍短她的加班，还得付钱让白班报务员在圣弗朗西斯多守一阵，可海伦不心疼这笔开销。这是这座城市递给她的第一个朋友。
 
----
-
 ===Original===
 Three weeks later she was sharing the apartment on Leavenworth Street with Louise and her momma.
 
@@ -240,8 +238,6 @@ The next afternoon Helen packed her bag and left the room on Gough Street. Her f
 
 第二天下午，海伦收拾好提包，离开了高夫街的那个房间。最后一回走下那道窄窄的楼梯、开门走进刮着风的太阳地里时，她的两只脚简直想跳舞。
 
----
-
 ===Original===
 It was maddening to find herself so tied down by her work. In the early mornings, dragging herself from bed, she left Louise drowsy among the pillows and saw while she dressed the tantalizing signs of last night’s gaiety in the dress flung over a chair, the scattered slippers and silk stockings. She came home at midnight to a dark, silent apartment, letting herself in with a latchkey to find the dinner dishes still unwashed and spatterings of powder on the bedroom carpet, where street shoes and a discarded petticoat were tangled together. She enjoyed putting things in order, pretending the place was her own while she did it, but she was lonely. Later she awoke to blink at Louise, sitting half undressed on the edge of the bed, rubbing her face with cold-cream, and to listen sleepily to her chatter.
 
@@ -274,7 +270,7 @@ She fastened the soft folds, pleased by the lines of her round arms seen through
 She was pretty. She was almost﻿—she caught her breath﻿—beautiful. The knowledge was more than beauty itself, for it brought self-assurance. She felt equal to any situation the evening might offer, and she was smiling at herself in the mirror when Louise burst in, a picture in a dashing little serge suit and a hat whose black line was like the stroke of an artist’s pencil.
 
 ===Chinese===
-可它总算过去了，她赶紧回家。公寓里昏暗的静谧是一份歇息的邀请，她没有理会，脱下女衬衫，用冷水泼了泼脸和光胳膊。一只新雪纺绸上衣正在盒子里等着她；她把它从薄纸包装里提出来时，一阵期待的战栗传遍了全身。
+可它总算过去了，她赶紧回家。公寓里昏暗的静谧是一份歇息的邀请，她没有理会，脱下女衬衫，用冷水泼了泼脸和光胳膊。一件新雪纺绸上衣正在盒子里等着她；她把它从薄纸包装里提出来时，一阵期待的战栗传遍了全身。
 
 她系好那柔软的褶裥，看着薄纱底下隐现的圆润手臂的线条、从白色褶边里升起的纤细脖颈，满心欢喜。她拿着手镜，端详梳妆镜里映出的那张鹅蛋脸，忽然一抬眼皮，捉住了黑睫毛底下那双海灰色眼睛出人意表的效果——这效果，直到露易丝说起，她从来不曾知晓。
 

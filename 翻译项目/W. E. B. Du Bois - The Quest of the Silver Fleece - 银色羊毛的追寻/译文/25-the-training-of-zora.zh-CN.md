@@ -4,7 +4,7 @@
 “I did not know the world was so large,” remarked Zora as she and Mrs. Vanderpool flew east and northward on the New York-New Orleans limited. For a long time the girl had given herself up to the sheer delight of motion. Gazing from the window, she compared the lands she passed with the lands she knew: noting the formation of the cotton; the kind and growth of the trees; the state of the roads. Then the comparisons became infinite, endless; the world stretched on and on until it seemed mere distance, and she suddenly realized how vast a thing it was and spoke.
 
 ===Chinese===
-「我不知道这世界竟这么大，」佐拉说——她和范德普尔太太正坐在纽约—新奥尔兰快车上，向东、向北飞驰。有很长一段时间，姑娘都沉浸在运动本身纯粹的快乐里。她从车窗向外望，把她经过的那些土地与她熟悉的土地相比：留意棉花的种法、树木的种类和长势、道路的样子。后来这些比较变得无穷无尽、没完没了；世界一路伸展、一路伸展，直到它似乎只剩下距离本身，她这才猛然意识到这是何等浩大的一样东西，于是开了口。
+「我不知道这世界竟这么大，」佐拉说——她和范德普尔太太正坐在纽约—新奥尔良快车上，向东、向北飞驰。有很长一段时间，姑娘都沉浸在运动本身纯粹的快乐里。她从车窗向外望，把她经过的那些土地与她熟悉的土地相比：留意棉花的种法、树木的种类和长势、道路的样子。后来这些比较变得无穷无尽、没完没了；世界一路伸展、一路伸展，直到它似乎只剩下距离本身，她这才猛然意识到这是何等浩大的一样东西，于是开了口。
 
 ===Original===
 Mrs. Vanderpool was amused. “It’s much smaller than one would think,” she responded.
@@ -12,7 +12,7 @@ When they came to Atlanta Zora stared and wrinkled her brows. It was her first l
 
 ===Chinese===
 范德普尔太太觉得有趣。「它比人想象的要小得多，」她答道。
-到了亚特兰大，佐拉瞪大了眼，皱起了眉。这是她见过的头一座大城市。别的镇子不过是图姆斯维尔的翻版；多在数量上稀奇，不在种类上稀奇；可这一座不同，她闹不明白。它显得既无道理又不合理，可偏偏又是一种奇异的『无道理』，弄得她连该怎样发问都无从下手。车子一路前行，夜带着梦降下来，她一路都很肃穆。
+到了亚特兰大，佐拉瞪大了眼，皱起了眉。这是她见过的头一座大城市。别的镇子不过是图姆斯维尔的翻版；多在数量上稀奇，不在种类上稀奇；可这一座不同，她闹不明白。它显得既无道理又不合理，可偏偏又是一种奇异的「无道理」，弄得她连该怎样发问都无从下手。车子一路前行，夜带着梦降下来，她一路都很肃穆。
 
 ===Original===
 She awoke in Washington to new fairylands and wonders; the endless going and coming of men; great piles that challenged heaven, and homes crowded on homes till one could not believe that they were full of living things. They rolled by Baltimore and Philadelphia, and she talked of everyday matters: of the sky which alone stood steadfast amid whirling change; of bits of empty earth that shook themselves here and there loose from their burden of men, and lay naked in the cold shining sunlight.
@@ -91,7 +91,7 @@ Zora gathered up the clothes and things and shaded the windows, glancing the whi
 ===Chinese===
 佐拉收拾起衣物什物，放下窗帘遮光，一面低头瞥着下面的街。
 「人人都在走啊、走啊，」她低语。「也不知道去哪儿。他们就从来到不了吗？」
-「到的人很少，」范德普尔太太说。佐拉轻轻俯下身，用她凉爽柔软的手拂过自己的额头。
+「到的人很少，」范德普尔太太说。佐拉轻轻俯下身，用她凉爽柔软的手拂过太太的额头。
 「那他们为什么还要走？」
 「也许是寻找的乐趣吧。」
 「不，」佐拉一边悄无声息地走出房间、关上门，一边说；「不，他们是在找一样他们丢了的东西。说不定，他们也在找那条路呢，」想到这里，泪水模糊了她的眼睛。
@@ -100,7 +100,7 @@ Zora gathered up the clothes and things and shaded the windows, glancing the whi
 Mrs. Vanderpool lay in the quiet darkened room with a puzzled smile on her lips. A month ago she had not dreamed that human interest in anybody would take so strong a hold upon her as her liking for Zora had done. She was a woman of unusual personal charm, but her own interest and affections were seldom stirred. Had she been compelled to earn a living she would have made a successful teacher or manipulator of men. As it was, she viewed the human scene with detached and cynical interest. She had no children, few near relations, a husband who went his way and still was a gentleman.
 
 ===Chinese===
-范德普尔太太躺在安静的、拉上窗帘的昏暗房间里，唇边带着一丝困惑的笑。一个月前，她做梦也没想到，对什么人的『人之兴趣』竟能像她对佐拉的喜欢这样，牢牢地攫住她。她是个魅力出众的女人，可她自己的兴致和情意很少被触动。倘若她不得不自食其力，她本可以做一个成功的教师，或者一个善弄人心的高手。如今这般，她只用一种超然的、玩世不恭的兴趣打量着人世。她没有孩子，没什么近亲，一个丈夫走自己的路，倒仍是个绅士。
+范德普尔太太躺在安静的、拉上窗帘的昏暗房间里，唇边带着一丝困惑的笑。一个月前，她做梦也没想到，对什么人的「人之兴趣」竟能像她对佐拉的喜欢这样，牢牢地攫住她。她是个魅力出众的女人，可她自己的兴致和情意很少被触动。倘若她不得不自食其力，她本可以做一个成功的教师，或者一个善弄人心的高手。如今这般，她只用一种超然的、玩世不恭的兴趣打量着人世。她没有孩子，没什么近亲，一个丈夫走自己的路，倒仍是个绅士。
 
 ===Original===
 Essentially Mrs. Vanderpool was unmoral. She held the code of her social set with sportsmanlike honor; but even beyond this she stooped to no intrigue, because none interested her. She had all the elements of power save the motive for doing anything in particular. For the first time, perhaps, Zora gave her life a peculiar human interest. She did not love the girl, but she was intensely interested in her; some of the interest was selfish, for Zora was going to be a perfect maid. The girl’s language came to be more and more like Mrs. Vanderpool’s; her dress and taste in adornment had been Mrs. Vanderpool’s first care, and it led to a curious training in art and sense of beauty until the lady now and then found herself learner before the quick suggestiveness of Zora’s mind.
@@ -226,7 +226,7 @@ After he had gone she walked slowly to Zora’s room and opened the door. For a 
 Hour after hour, day after day, she lay buried, deaf and dumb to all else. Her heart cried, up on the World’s four corners of the Way, and to it came the Vision Splendid. She gossiped with old Herodotus across the earth to the black and blameless Ethiopians; she saw the sculptured glories of Phidias marbled amid the splendor of the swamp; she listened to Demosthenes and walked the Appian Way with Cornelia﻿—while all New York streamed beneath her window.
 
 ===Chinese===
-一时又一时，一日又一日，她埋首其中，对其他一切又聋又哑。她的心喊出了声，立在这世界之『路』的四角之上，于是那辉煌的异象便降临了。她与年迈的希罗多德隔着大地闲谈，一直谈到大地上那些黑色的、清白无辜的埃塞俄比亚人；她看见菲狄亚斯雕刻的荣光，如大理石般矗立在沼泽的辉煌之中；她聆听德摩斯梯尼，与科涅莉娅一同走过阿庇亚大道——而整个纽约，都在她窗下奔流。
+一时又一时，一日又一日，她埋首其中，对其他一切又聋又哑。她的心喊出了声，立在这世界之「路」的四角之上，于是那辉煌的异象便降临了。她与年迈的希罗多德隔着大地闲谈，一直谈到大地上那些黑色的、清白无辜的埃塞俄比亚人；她看见菲狄亚斯雕刻的荣光，如大理石般矗立在沼泽的辉煌之中；她聆听德摩斯梯尼，与科涅莉娅一同走过阿庇亚大道——而整个纽约，都在她窗下奔流。
 
 ===Original===
 She saw the drunken Goths reel upon Rome and heard the careless Negroes yodle as they galloped to Toomsville. Paris, she knew﻿—wonderful, haunting Paris: the Paris of Clovis, and St. Louis; of Louis the Great, and Napoleon III; of Balzac, and her own Dumas. She tasted the mud and comfort of thick old London, and the while wept with Jeremiah and sang with Deborah, Semiramis, and Atala. Mary of Scotland and Joan of Arc held her dark hands in theirs, and Kings lifted up their sceptres.

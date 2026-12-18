@@ -26,7 +26,7 @@ Then spake the Hall-Sun standing in the doorway:
 Then all arose up with great joy, for they knew that the tidings were good, when they looked on the face of the Hall-Sun and beheld the pride of her beauty unmarred by doubt or pain.
 She led them forth to the dais, and there were the sick and the elders gathered and some ancient men of the thralls: so she stepped lightly up to her place, and stood under her namesake, the wondrous lamp of ancient days. And thus she spake:
 ===Chinese===
-> “听吧，有一桩事情，姑娘们，还有你们沃尔夫族的全体妇人，
+> 「听吧，有一桩事情，姑娘们，还有你们沃尔夫族的全体妇人，
  
 
  还有你，沃尔夫族的外邦客人！且请你们都上大堂来，
@@ -35,7 +35,7 @@ She led them forth to the dais, and there were the sick and the elders gathered 
  好教老人们也能听见：因为我想我有一言，
  
 
- 说的是诸亲族的大战，和刀剑的收成。”
+ 说的是诸亲族的大战，和刀剑的收成。」
 
 于是众人都怀着极大的喜悦站起身来；因为望着堂阳的面容，见她美貌的骄傲毫未因疑惧或痛苦而减损，他们便知道消息是好的。
 她领他们走到高台前；那里聚集着病者与长老，还有几名年迈的奴隶：于是她轻步登上自己的位置，立在与她同名的那盏古时奇灯之下。她这样说道：
@@ -72,7 +72,7 @@ She led them forth to the dais, and there were the sick and the elders gathered 
 
 She held her peace for a little while, and no one dared to speak; then she lifted up her head and spake:
 ===Chinese===
-> “我的灵魂上没有重负，也没有战斗的乱结
+> 「我的灵魂上没有重负，也没有战斗的乱结
  
 
  在平原、在谷地、在荒林，缠住我此刻的视线。
@@ -99,7 +99,7 @@ She held her peace for a little while, and no one dared to speak; then she lifte
  可他们的旗下没有沃尔夫族人，没有盾之民的武士，
  
 
- 车垒内外、田野之上，没有盖灵族人，也没有霍斯族人。”
+ 车垒内外、田野之上，没有盖灵族人，也没有霍斯族人。」
 
 她静默了片刻，没有人敢作声；随后她抬起头来，开口说道：
 
@@ -135,7 +135,7 @@ She held her peace for a little while, and no one dared to speak; then she lifte
 
 Then again was she silent; but her head sank not, as of one thinking, as before it did, but she looked straight forward with bright eyes and smiling, as she said:
 ===Chinese===
-> “此刻我沿着荒林的唇边行去，还听见一阵声响，
+> 「此刻我沿着荒林的唇边行去，还听见一阵声响，
  
 
  像是众人行在密灌的小径上，渐渐走近前来。
@@ -162,9 +162,9 @@ Then again was she silent; but her head sank not, as of one thinking, as before 
  每棵树后立着一名武士，刚从矛矢散落的路上归来，
  
 
- 他们正从荒林里走出来，只是一支小小的人马。”
+ 他们正从荒林里走出来，只是一支小小的人马。」
 
-她又静默下来；但这回她的头并不像先前那样、像沉思的人似地垂下去，而是双眼明亮、面带微笑，直望着前方说道：
+她又静默下来；但这回她的头并不像先前那样、像沉思的人似的垂下去，而是双眼明亮、面带微笑，直望着前方说道：
 
 ===Original===
 > “Lo, now the guests they are bringing that ye have not seen before;
@@ -204,7 +204,7 @@ Then again was she silent; but her head sank not, as of one thinking, as before 
 
 Again she stayed her song, which had been loud and joyous, and they who heard her knew that the Kindreds had gained the day, and whilst the Hall-Sun was silent they fell to talking of this fair day of battle and the taking of captives. But presently she spread out her hands again and they held their peace, and she said:
 ===Chinese===
-> “看哪，如今他们正押来的那些客人，是你们从未见过的；
+> 「看哪，如今他们正押来的那些客人，是你们从未见过的；
  
 
  然而这些客人备受虐待；因为他们失了战盾，
@@ -237,7 +237,7 @@ Again she stayed her song, which had been loud and joyous, and they who heard he
  哦马克人，收下这些神赐之礼吧，它们凭自己的双脚走来，
  
 
- 翻过山冈，穿过密尔克伍德的密灌，来与提尔之石（the Stone of Tyr）相会！”
+ 翻过山冈，穿过密尔克伍德的密灌，来与提尔之石（the Stone of Tyr）相会！」
 
 她又一次停住了歌声——那歌声一直是高亢而欢悦的——听她歌唱的人便都知道，诸亲族已经赢得了这一天；趁堂阳静默的当儿，他们纷纷谈论起这场美好的战斗之日和俘虏的擒获。但不一会儿，她重新张开双手，众人便都安静下来，她说道：
 
@@ -313,7 +313,7 @@ Again she stayed her song, which had been loud and joyous, and they who heard he
 
  And ye﻿—yea, hearken, Wolfings, for his feet are at the door.”
 ===Chinese===
-> “我看见了，沃尔夫族的妇人们，我看见了许多事情，
+> 「我看见了，沃尔夫族的妇人们，我看见了许多事情，
  
 
  但并非所有的事情，长老们，今夜你们都能从我这里听闻，
@@ -382,5 +382,5 @@ Again she stayed her song, which had been loud and joyous, and they who heard he
  埃尔克族的妇人们得知此事，她们的心再度欢欣，
  
 
- 而你们——是啊，听吧，沃尔夫族人，因为他的双脚已经到了门前。”
+ 而你们——是啊，听吧，沃尔夫族人，因为他的双脚已经到了门前。」
 

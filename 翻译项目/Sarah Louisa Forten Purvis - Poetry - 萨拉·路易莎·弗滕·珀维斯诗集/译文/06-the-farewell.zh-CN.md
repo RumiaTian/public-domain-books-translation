@@ -104,4 +104,4 @@ Farewell﻿—farewell!﻿—’twere better far
  好过在此相聚须臾，
  
 
- 便要别离——然后彼此忘记。
+ 便要别离——然后遗忘。

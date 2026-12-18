@@ -9,12 +9,12 @@ The Colonel smoked placidly. “You can’t get it cleared,” he said.
 “Niggers won’t work. Now if we had Italians we might do it.”
 
 ===Chinese===
-『太可惜了，』约翰·泰勒断言，带了几分真切的感触。他这个星期日在岳父家过，两人饭后就着雪茄，都若有所思地望着那片沼泽。
-『什么可惜？』克雷斯韦尔上校问。
-『眼看着那么多木材和上好的棉田就这么荒着。你不记得几年前从那儿出来的那几包好棉花了吗？』
-上校平平静静地抽着烟。『你没法把它开出来，』他说。
-『可你难道不能雇些好手？』
-『黑鬼不肯干活。我们要是有意大利人，倒还做得成。』
+「太可惜了，」约翰·泰勒断言，带了几分真切的感触。他这个星期日在岳父家过，两人饭后就着雪茄，都若有所思地望着那片沼泽。
+「什么可惜？」克雷斯韦尔上校问。
+「眼看着那么多木材和上好的棉田就这么荒着。你不记得几年前从那儿出来的那几包好棉花了吗？」
+上校平平静静地抽着烟。「你没法把它开出来，」他说。
+「可你难道不能雇些好手？」
+「黑鬼不肯干活。我们要是有意大利人，倒还做得成。」
 
 ===Original===
 “Yes, and in a few years they’d own the country.”
@@ -25,12 +25,12 @@ The Colonel smoked placidly. “You can’t get it cleared,” he said.
 “That’s just it. You don’t understand. The only way to get decent work out of some niggers is to let them believe they’re buying land. In nine cases out of ten he works hard a while and then throws up the job. We get back our land and he makes good wages for his work.”
 
 ===Chinese===
-『是啊，过不了几年，这国家就是他们的了。』
-『一点不错；所以就这么回事。要开那片沼泽，只有一个法子。』
-『什么法子？』
-『卖给哪个傻黑佬。』
-『卖？那地太值钱，不能卖。』
-『问题就在这儿。你不懂。要从某些黑鬼身上榨出像样的活计，唯一的法子，就是让他们以为自己在买地。十回有九回，他卖力干上一阵，就撂挑子了。地又回到我们手里，而他挣的工钱也不算少。』
+「是啊，过不了几年，这国家就是他们的了。」
+「一点不错；所以就这么回事。要开那片沼泽，只有一个法子。」
+「什么法子？」
+「卖给哪个傻黑佬。」
+「卖？那地太值钱，不能卖。」
+「问题就在这儿。你不懂。要从某些黑鬼身上榨出像样的活计，唯一的法子，就是让他们以为自己在买地。十回有九回，他卖力干上一阵，就撂挑子了。地又回到我们手里，而他挣的工钱也不算少。」
 
 ===Original===
 “But in the tenth case﻿—suppose he should stick to it?”
@@ -38,8 +38,8 @@ The Colonel smoked placidly. “You can’t get it cleared,” he said.
 John Taylor frowned and looked a little puzzled. He was no moralist, but he had his code and he did not understand Colonel Cresswell. As a matter of fact, Colonel Cresswell was an honest man. In most matters of commerce between men he was punctilious to a degree almost annoying to Taylor. But there was one part of the world which his code of honor did not cover, and he saw no incongruity in the omission. The uninitiated cannot easily picture to himself the mental attitude of a former slaveholder toward property in the hands of a Negro. Such property belonged of right to the master, if the master needed it; and since ridiculous laws safeguarded the property, it was perfectly permissible to circumvent such laws. No Negro starved on the Cresswell place, neither did any accumulate property. Colonel Cresswell saw to both matters.
 
 ===Chinese===
-『可第十回呢——万一他真死磕下去呢？』
-『哦，』他轻描淡写地，『我们想要他走时，自然有法子叫他走。这里说了算的是白人。』
+「可第十回呢——万一他真死磕下去呢？」
+「哦，」他轻描淡写地，「我们想要他走时，自然有法子叫他走。这里说了算的是白人。」
 约翰·泰勒皱起眉，有点困惑。他不是个讲道德的人，可他有自己的准则，他弄不懂克雷斯韦尔上校。事实上，克雷斯韦尔上校是个诚实人。在大多数人与人之间的商业往来上，他讲求一丝不苟，几乎到了令泰勒厌烦的地步。但这世上有一块地方，他的荣誉准则是不覆盖的，而他看不见这遗漏有什么不妥。未经点化的人，很难想象一个昔日奴隶主，对黑人之手的财产，抱着怎样的心思。这样的财产，若是主子需要，便理当归主子所有；而既然是些荒唐的法律在保护这财产，那么绕开这些法律，便是完全许可的。克雷斯韦尔的地界上，没有黑人饿死，也没有哪个攒得起家业。这两件事，克雷斯韦尔上校都管到了。
 
 ===Original===
@@ -50,9 +50,9 @@ As the Colonel and John Taylor were thus conferring, Zora appeared, coming up th
 
 ===Chinese===
 正当上校和约翰·泰勒这样商议时，佐拉出现了，顺着小径走来。
-『那是谁？』上校举手遮眼问。
-『是佐拉——跟范德普尔太太北上的那个姑娘，』泰勒为他点破。
-『回来了，是吗？干活熬不住，一肚子北方的歪理，』上校咕噜。『连走路都是北方样——我方才还当她是个淑女呢。』
+「那是谁？」上校举手遮眼问。
+「是佐拉——跟范德普尔太太北上的那个姑娘，」泰勒为他点破。
+「回来了，是吗？干活熬不住，一肚子北方的歪理，」上校咕噜。「连走路都是北方样——我方才还当她是个淑女呢。」
 
 ===Original===
 Neither of the gentlemen ever dreamed how long, how hard, how heart-wringing was that walk from the gate up the winding way beneath their careless gaze. It was not the coming of the thoughtless, careless girl of five years ago who had marched a dozen times unthinking before the faces of white men. It was the approach of a woman who knew how the world treated women whom it respected; who knew that no such treatment would be thought of in her case: neither the bow, the lifted hat, nor even the conventional title of decency. Yet she must go on naturally and easily, boldly but circumspectly, and play a daring game with two powerful men.
@@ -62,9 +62,9 @@ The Colonel did not stir or remove his cigar; he even injected a little gruffnes
 
 ===Chinese===
 两位先生做梦也没想到，从大门开始、在他们漫不经心的目光下、沿着那条蜿蜒小径走上来的这一程，有多么漫长、多么艰难、多么揪心。走来的，不是五年前那个没心没肺、大大咧咧的姑娘——那姑娘曾在白人面前大大咧咧地走过十几回。走来的是一个女子，她深知这世界如何礼待它所尊重的女子；她也深知，轮到她头上，谁也不会想起那样的礼待：不会有一鞠躬、不会有一抬帽，甚至连一个体面的寻常称呼都不会有。然而她必须走得自然、从容，大胆而又审慎，与两个权势人物下一盘大胆的棋。
-『我能跟您说句话吗，上校？』她问。
+「我能跟您说句话吗，上校？」她问。
 上校动也没动，雪茄也没拿下来；他甚至往嗓音里掺了一分粗鲁。
-『什么事？』
+「什么事？」
 
 ===Original===
 Of course, she was not asked to sit, but she stood with her hands clasped loosely before her and her eyes half veiled.
@@ -77,12 +77,12 @@ The Colonel sat up.
 
 ===Chinese===
 她当然没被请坐，可她站着，双手松松地交握在身前，眼睛半垂。
-『上校，我有一千块钱。』她没提另外那九千。
+「上校，我有一千块钱。」她没提另外那九千。
 上校坐直了身子。
-『哪儿来的？』他问。
-『范德普尔太太给我的，让我用来帮有色人。』
-『你打算怎么用它？』
-『嗯，这正是我来找您的事。您瞧，我本可以把它捐给学校，可我一直在想，我想给一些佃户买块地。』
+「哪儿来的？」他问。
+「范德普尔太太给我的，让我用来帮有色人。」
+「你打算怎么用它？」
+「嗯，这正是我来找您的事。您瞧，我本可以把它捐给学校，可我一直在想，我想给一些佃户买块地。」
 
 ===Original===
 “I’ve got no land to sell,” said the Colonel.
@@ -95,14 +95,14 @@ Cresswell and Taylor glanced at each other and the Colonel re-lit his cigar.
 “But you’ve only got a thousand dollars.”
 
 ===Chinese===
-『我没地卖，』上校说。
-『我在想，您也许可以卖一块沼泽。』
+「我没地卖，」上校说。
+「我在想，您也许可以卖一块沼泽。」
 克雷斯韦尔和泰勒对视一眼，上校重新点了雪茄。
-『多少？』他终于问。
-『我也不知道；我想也许两百英亩。』
-『两百英亩？你指望五块钱一英亩买下那地？』
-『哦，不，先生。我想，也许得贵到二十五块。』
-『可你只有一千块。』
+「多少？」他终于问。
+「我也不知道；我想也许两百英亩。」
+「两百英亩？你指望五块钱一英亩买下那地？」
+「哦，不，先生。我想，也许得贵到二十五块。」
+「可你只有一千块。」
 
 ===Original===
 “Yes, sir; I thought I might pay that down and then pay the rest from the crops.”
@@ -114,13 +114,13 @@ Colonel Cresswell considered. There was absolutely no risk. The cost of the land
 “How’s the school getting on?” he asked suddenly.
 
 ===Chinese===
-『是的，先生；我想可以先付这笔定钱，然后从收成里付清余款。』
-『谁来这块地上干活？』
+「是的，先生；我想可以先付这笔定钱，然后从收成里付清余款。」
+「谁来这块地上干活？」
 佐拉报了几个她已说过话的、最稳当的佃户的名字。
-『他们欠我一大笔钱呢，』上校说。
-『我们也想办法还那笔。』
+「他们欠我一大笔钱呢，」上校说。
+「我们也想办法还那笔。」
 克雷斯韦尔上校盘算着。毫无风险。地的价、佃户的旧债——再好的收成也还不清。再者，还能几乎不花一文地把沼泽开出来。
-『学校怎么样了？』他忽然问。
+「学校怎么样了？」他忽然问。
 
 ===Original===
 “Very poorly,” answered Zora sadly. “You know it’s mortgaged, and Miss Smith has had to use the mortgage money for yearly expenses.”
@@ -133,14 +133,14 @@ Zora shook her head doubtfully.
 “Ten percent.”
 
 ===Chinese===
-『很不好，』佐拉难过地答。『您知道它抵押出去了，史密斯小姐不得不把抵押款拿来贴补每年的开支。』
+「很不好，」佐拉难过地答。「您知道它抵押出去了，史密斯小姐不得不把抵押款拿来贴补每年的开支。」
 上校冷酷地笑了笑。
-『五十块一英亩，』他终于说。佐拉面露失望，慢慢地算这笔账。
-『那就是先付一千、再付九千——』
-『还要算利息，』克雷斯韦尔说。
+「五十块一英亩，」他终于说。佐拉面露失望，慢慢地算这笔账。
+「那就是先付一千、再付九千——」
+「还要算利息，」克雷斯韦尔说。
 佐拉犹疑地摇摇头。
-『利息多少呢？』她问。
-『一分。』
+「利息多少呢？」她问。
+「百分之十。」
 
 ===Original===
 She stood silent a moment and Colonel Cresswell spoke up:
@@ -152,11 +152,11 @@ Colonel Cresswell reddened a little, and John Taylor looked away.
 
 ===Chinese===
 她站着静默了一会儿，克雷斯韦尔上校开口：
-『这是附近最好的地，也是你差不多唯一能买到的地——换别人我不卖。』
+「这是附近最好的地，也是你差不多唯一能买到的地——换别人我不卖。」
 她仍在犹豫。
-『难处在于，您瞧，克雷斯韦尔上校，价钱高、利息重。再说，我也未必能凑齐所需数目的佃户。不过，我想我会试一试的，要是——要是我能确定您会公道待我，要是我付了钱就能拿到地。』
+「难处在于，您瞧，克雷斯韦尔上校，价钱高、利息重。再说，我也未必能凑齐所需数目的佃户。不过，我想我会试一试的，要是——要是我能确定您会公道待我，要是我付了钱就能拿到地。」
 克雷斯韦尔上校微微红了脸，约翰·泰勒把目光移开。
-『好吧，你不愿意做，就算了。』
+「好吧，你不愿意做，就算了。」
 
 ===Original===
 Zora looked thoughtfully across the field﻿—
@@ -168,11 +168,11 @@ Zora looked thoughtfully across the field﻿—
 
 ===Chinese===
 佐拉若有所思地望过田野——
-『马克斯韦尔先生有一小块地，』她出神地开口。
-『地力耗尽了，五块钱一英亩都不值！』上校抢白。可他不打算把一千块拱手让给马克斯韦尔。『这样吧，我待你不比待任何人差，这个你是知道的。』
-『这个我相信，先生，』佐拉承认，那语调引得泰尔尔忽然投来一道锐利的目光；可她的脸是一副面具。『我想，这买卖我做了。』
-『好。把钱带来，咱们就把事办了。』
-『钱在这儿，』佐拉说着，从怀里掏出一只信封。
+「马克斯韦尔先生有一小块地，」她出神地开口。
+「地力耗尽了，五块钱一英亩都不值！」上校抢白。可他不打算把一千块拱手让给马克斯韦尔。「这样吧，我待你不比待任何人差，这个你是知道的。」
+「这个我相信，先生，」佐拉承认，那语调引得泰勒忽然投来一道锐利的目光；可她的脸是一副面具。「我想，这买卖我做了。」
+「好。把钱带来，咱们就把事办了。」
+「钱在这儿，」佐拉说着，从怀里掏出一只信封。
 
 ===Original===
 “Well, leave it here, and I’ll see to it.”
@@ -183,18 +183,18 @@ Cresswell laughed. “Well, write one,” he indulgently assented. And Zora wrot
 When Zora left Colonel Cresswell’s about noon that Sunday she knew her work had just begun, and she walked swiftly along the country roads, calling here and there. Would Uncle Isaac help her build a log home? Would the boys help her some time to clear some swamp land? Would Rob become a tenant when she asked? For this was the idle time of the year. Crops were laid by and planting had not yet begun.
 
 ===Chinese===
-『嗯，搁在这儿吧，我来办。』
-『可您瞧，先生，史密斯小姐做事顶讲究；她要些字据或收据的。』
-『这个嘛，今晚太晚了。』
-『也许您可以签个收据，回头再——』
-克雷斯韦尔笑了。『好吧，你写一个，』他宽容地应承。佐拉便写了起来。
+「嗯，搁在这儿吧，我来办。」
+「可您瞧，先生，史密斯小姐做事顶讲究；她要些字据或收据的。」
+「这个嘛，今晚太晚了。」
+「也许您可以签个收据，回头再——」
+克雷斯韦尔笑了。「好吧，你写一个，」他宽容地应承。佐拉便写了起来。
 那个星期日，佐拉大约中午离开克雷斯韦尔上校家时，她知道自己的活儿才刚开头，便沿着乡间小路快步走着，这里那里地敲门询问。艾萨克大叔肯帮她盖一间圆木屋吗？小伙子们肯抽空帮她开几块沼泽地吗？她开口相请时，罗布肯来做佃户吗？因为这是一年里最闲的时节。庄稼已搁置不管，下种还没开始。
 
 ===Original===
 This too was the time of big church meetings. She knew that in her part of the country on that day the black population, man, woman, and child, were gathered in great groups; all day they had been gathering, streaming in snakelike lines along the country roads, in well-brushed, brilliant attire, half fantastic, half crude. Down where the Toomsville-Montgomery highway dipped to the stream that fed the Cresswell swamp squatted a square barn that slept through day and weeks in dull indifference. But on the First Sunday it woke to sudden mighty life. The voices of men and children mingled with the snorting of animals and the cracking of whips. Then came the long drone and singsong of the preacher with its sharp wilder climaxes and the answering “amens” and screams of the worshippers. This was the shrine of the Baptists﻿—shrine and oracle, centre and source of inspiration﻿—and hither Zora hurried.
 
 ===Chinese===
-这也是大型聚会的时候。她知道，在她这一带，这一天，黑色的男女老少都聚成了庞大的人群；他们聚集了一整天，像蛇一般蜿蜒的队列，沿着乡间道路流动，衣着擦得干干净净、鲜艳夺目，一半奇幻，一半粗朴。在图姆斯维尔—蒙哥马利公路下坡、通往那道滋养克雷斯韦尔沼泽的小溪的地方，蹲伏着一座方方正正的大棚屋，平日里日复一日、周复一周地沉睡着，漠然无所事事。可每月第一个礼拜天，它会猛然惊醒，生出磅礴的生气。男女和孩子的声音，和牲口的喷鼻、鞭子的脆响混在一起。接着是牧师悠长的吟诵和念唱，夹杂着尖锐、更狂乱的高潮，和信徒们应答的『阿门』与尖叫。这是浸信会的圣殿——圣殿与神谕、中心与灵感之源——佐拉便朝这里赶来。
+这也是大型聚会的时候。她知道，在她这一带，这一天，黑色的男女老少都聚成了庞大的人群；他们聚集了一整天，像蛇一般蜿蜒的队列，沿着乡间道路流动，衣着擦得干干净净、鲜艳夺目，一半奇幻，一半粗朴。在图姆斯维尔—蒙哥马利公路下坡、通往那道滋养克雷斯韦尔沼泽的小溪的地方，蹲伏着一座方方正正的大棚屋，平日里日复一日、周复一周地沉睡着，漠然无所事事。可每月第一个礼拜天，它会猛然惊醒，生出磅礴的生气。男女和孩子的声音，和牲口的喷鼻、鞭子的脆响混在一起。接着是牧师悠长的吟诵和念唱，夹杂着尖锐、更狂乱的高潮，和信徒们应答的「阿门」与尖叫。这是浸信会的圣殿——圣殿与神谕、中心与灵感之源——佐拉便朝这里赶来。
 
 ===Original===
 The preacher was Jones, a big man, fat, black, and greasy, with little eyes, unctuous voice, and three manners: his white folks manner, soft, humble, wheedling; his black folks manner, voluble, important, condescending; and above all, his pulpit manner, loud, wild, and strong. He was about to don this latter cloak when Zora approached with a request briefly to address the congregation. Remembering some former snubs, his manner was lordly.
@@ -202,7 +202,7 @@ The preacher was Jones, a big man, fat, black, and greasy, with little eyes, unc
 
 ===Chinese===
 布道的是琼斯，个大块头，胖、黑、油光水滑，小眼睛，油滑的嗓音，有三种做派：他待白人的做派，软软的、谦卑的、哄骗的；他待黑人的做派，滔滔不绝、自以为是、居高临下；而最重要的是他讲坛上的做派，响亮、狂野、有力。他正要披上最后这件外衣时，佐拉走上前，请求简短地对会众讲几句话。想起从前几次被晾，他摆出一副老爷派头。
-『我倒看不出，』他一面擦额、一面若有所思地回，『我怎么好匀出时间给你呢；弟兄们都急得不行，要听我讲道呢。』他拉了拉袖口，狐疑地打量她。
+「我倒看不出，」他一面擦额、一面若有所思地回，「我怎么好匀出时间给你呢；弟兄们都急得不行，要听我讲道呢。」他拉了拉袖口，狐疑地打量她。
 
 ===Original===
 “I might speak after you’re through,” she suggested. But he objected that there was the regular collection and two or three other collections, a baptism, a meeting of the trustees; there was no time, in short; but﻿—he eyed her again.
@@ -211,10 +211,10 @@ The preacher was Jones, a big man, fat, black, and greasy, with little eyes, unc
 “You kin say just a word before the sermont,” he finally yielded; “but not long﻿—not long. They’se just a-dying to hear me.”
 
 ===Chinese===
-『我可以等您讲完再说，』她提议。可他反对，说还有例行募捐和另外两三次募捐、一次洗礼、一次理事会议；简而言之，没工夫；可是——他又拿眼瞟她。
-『你莫不是要——募一笔捐？』他疑心地问，因为他想不出几样别的说话理由。再者，他也不想太不通融，毕竟他手下的人都认得佐拉、都喜欢她。
-『哦，不，我一点都不募捐。我只想要他们出一点自愿的力气。』他一脸释然，皱着眉从门口望了望会众，又看看他那块亮金表。人还没到齐呢——说不定——
-『你可以在讲道前说几句话，』他终于让步；『可不能长——不能长。他们正急着要听我讲呢。』
+「我可以等您讲完再说，」她提议。可他反对，说还有例行募捐和另外两三次募捐、一次洗礼、一次理事会议；简而言之，没工夫；可是——他又拿眼瞟她。
+「你莫不是要——募一笔捐？」他疑心地问，因为他想不出几样别的说话理由。再者，他也不想太不通融，毕竟他手下的人都认得佐拉、都喜欢她。
+「哦，不，我一点都不募捐。我只想要他们出一点自愿的力气。」他一脸释然，皱着眉从门口望了望会众，又看看他那块亮金表。人还没到齐呢——说不定——
+「你可以在讲道前说几句话，」他终于让步；「可不能长——不能长。他们正急着要听我讲呢。」
 
 ===Original===
 So Zora spoke simply but clearly: of neglect and suffering, of the sins of others that bowed young shoulders, of the great hope of the children’s future. Then she told something of what she had seen and read of the world’s newer ways of helping men and women. She talked of cooperation and refuges and other efforts; she praised their way of adopting children into their own homes; and then finally she told them of the land she was buying for new tenants and the helping hands she needed. The preacher fidgeted and coughed but dared not actually interrupt, for the people were listening breathless to a kind of straightforward talk which they seldom heard and for which they were hungering.
@@ -228,7 +228,7 @@ And Zora forgot time and occasion. The moments flew; the crowd increased until t
 
 ===Chinese===
 而佐拉忘了时间，也忘了场合。光阴飞逝；人越聚越多，直到那些黝黑仰起的脸所构成的奇妙魔力，在她血里搏动起来。她感到帮助他们那股狂热的渴望，在她耳里擂鼓、在她眼里发盲。
-『哦，我的族人！』她几乎是在抽泣。『我自己的族人，我不是在求你们去帮别人；我是在恳求你们帮你们自己。救救你们自己的骨肉——解放你们自己——解放你们自己！』从那摇摆着、抽泣着的几百人里，迸出一声宏大的『阿门！』
+「哦，我的族人！」她几乎是在抽泣。「我自己的族人，我不是在求你们去帮别人；我是在恳求你们帮你们自己。救救你们自己的骨肉——解放你们自己——解放你们自己！」从那摇摆着、抽泣着的几百人里，迸出一声宏大的「阿门！」
 
 ===Original===
 The minister’s dusky face grew more and more sombre, and the angry sweat started on his brow. He felt himself hoaxed and cheated, and he meant to have his revenge. Two hundred men and women rose and pledged themselves to help Zora; and when she turned with overflowing heart to thank the preacher he had left the platform, and she found him in the yard whispering darkly with two deacons. She realized her mistake, and promised to retrieve it during the week; but the week was full of planning and journeying and talking.
@@ -245,16 +245,16 @@ She tried to think it out: what could have happened? Her people were slow, tardy
 
 ===Chinese===
 她试着想明白：能出什么事？她的人是慢、是拖沓，可不会这样没来由地忘了她、叫她失望，除非有重大的缘由。黄昏时她把姑娘们打发回家，自己凄凄地坐到那棵大橡树下；终于，一个半大的男孩匆匆跑过。
-『我是想来的，佐拉小姐，可我怕。琼斯牧师到处说您的坏话。他说您娘是个巫婆，说您不信上帝，执事们还议了，叫会友不许帮您。』
-『大家信这话吗？』她惊愕地问。
+「我是想来的，佐拉小姐，可我怕。琼斯牧师到处说您的坏话。他说您娘是个巫婆，说您不信上帝，执事们还议了，叫会友不许帮您。」
+「大家信这话吗？」她惊愕地问。
 
 ===Original===
 “They just don’t know what to say. They don’t ’zactly believe it, but they has to ’low that you didn’t say much ’bout religion when you talked. You ain’t been near Big Meetin’﻿—and﻿—and﻿—you ain’t saved.” He hurried on.
 Zora leaned her head back wearily, watching the laced black branches where the starlight flickered through﻿—as coldly still and immovable as she had watched them from those gnarled roots all her life﻿—and she murmured bitterly the world-old question of despair: “What’s the use?” It seemed to her that every breeze and branch was instinct with sympathy, and murmuring, “What’s the use?” She wondered vaguely why, and as she wondered, she knew.
 
 ===Chinese===
-『他们也说不清该怎么办。他们倒不全信，可又不得不承认，您讲话时没怎么提宗教。您又没来大聚会——而且——而且——您没得救。』他匆匆走了。
-佐拉疲惫地把头往后一靠，望着那交织的黑色枝桠，星光在枝缝里闪烁——她冷冷地、一动不动地望着它们，一如她这辈子都从那些虬结的树根上望着它们——她痛苦地喃喃出那句古老的、绝望的诘问：『有什么用？』她觉得每一阵风、每一根枝，都满怀同情，都低语着：『有什么用？』她恍惚地纳罕为什么，而她一纳罕，便知道了。
+「他们也说不清该怎么办。他们倒不全信，可又不得不承认，您讲话时没怎么提宗教。您又没来大聚会——而且——而且——您没得救。」他匆匆走了。
+佐拉疲惫地把头往后一靠，望着那交织的黑色枝桠，星光在枝缝里闪烁——她冷冷地、一动不动地望着它们，一如她这辈子都从那些虬结的树根上望着它们——她痛苦地喃喃出那句古老的、绝望的诘问：「有什么用？」她觉得每一阵风、每一根枝，都满怀同情，都低语着：「有什么用？」她恍惚地纳罕为什么，而她一纳罕，便知道了。
 
 ===Original===
 For yonder where the black earth of the swamp heaved in a formless mound she felt the black arms of Elspeth rising from the sod﻿—gigantic, mighty. They stole toward her with stealthy hands and claw-like talons. They clutched at her skirts. She froze and could not move. Down, down she slipped toward the black slime of the swamp, and the air about was horror﻿—down, down, till the chilly waters stung her knees; and then with one grip she seized the oak, while the great hand of Elspeth twisted and tore her soul. Faint, afar, nearer and nearer and ever mightier, rose a song of mystic melody. She heard its human voice and sought to cry aloud. She strove again and again with that gripping, twisting pain﻿—that awful hand﻿—until the shriek came and she awoke.
@@ -288,9 +288,9 @@ Humanity was near and real. She loved it. But if she talked again of mere men wo
 “Help him, Lord!” cried the multitude.
 
 ===Chinese===
-『这是谁呀，要替主做主自己的工？善书上怎么说？莫为明日忧虑。你干嘛非要改造这旧世界？我唾这世界！从它里头出来吧。寻求耶稣。天堂才是我的家！是你的吗？』『是，』众人呻吟。他一伸手臂，直直地指向佐拉。
-『当心那恶者！』他喊，众人哀鸣。『当心那些把恶叫作善的人。当心那些拜鬼的；那爬行的鬼；那忘了上帝的鬼。』
-『主啊，助他！』众人喊。
+「这是谁呀，要替主做主自己的工？善书上怎么说？莫为明日忧虑。你干嘛非要改造这旧世界？我唾这世界！从它里头出来吧。寻求耶稣。天堂才是我的家！是你的吗？」「是，」众人呻吟。他一伸手臂，直直地指向佐拉。
+「当心那恶者！」他喊，众人哀鸣。「当心那些把恶叫作善的人。当心那些拜鬼的；那爬行的鬼；那忘了上帝的鬼。」
+「主啊，助他！」众人喊。
 
 ===Original===
 Zora stepped into the circle of light. A hush fell on the throng; the preacher paused a moment, then started boldly forward with upraised hands. Then a curious thing happened. A sharp cry arose far off down toward the swamp and the sound of great footsteps coming, coming as from the end of the world; there swelled a rhythmical chanting, wilder and more primitive than song. On, on it came, until it swung into sight. An old man led the band﻿—tall, massive, with tufted gray hair and wrinkled leathery skin, and his eyes were the eyes of death. He reached the circle of light, and Zora started: once before she had seen that old man. The singing stopped but he came straight on till he reached Zora’s side and then he whirled and spoke.
@@ -304,7 +304,7 @@ The words leaped and flew from his lips as he lashed the throng with bitter fury
 
 ===Chinese===
 字句从他唇间迸跳飞舞，他用苦毒的狂怒抽打着人群。他说出了佐拉想说的话，但有两点大不同：第一，他说的是他们的宗教语言，说得带着绝对的自信和权威；第二，他似乎认识在场的每一个人、与他们相熟，所以他不是在对一团无定形的人群说话——他对他们一个个地说，他们敬畏而恐惧地听着。
-『上帝差我来了，』他以激烈的声调声言，『传他悦纳的禧年。没有行为的信是死的；你是谁，敢坐着干等主替你做工？』随即一阵暴怒，『你们这群毒蛇的种类——谁能救你们？』他俯身向前，长指一指。『对，』他喊，『祷告吧，萨姆·柯林斯，你这黑鬼；祷告吧，为你礼拜四偷的玉米。』那黑色的身影动了。『哀号吧，马克斯韦尔姊妹，为你今天背后咬人。尖叫吧，杰克·托利弗，你这鬼鬼祟祟的无赖，直叫主告诉比尔大叔，是谁毁了他女儿。哭吧，梅·海恩斯，为了那个娃——』
+「上帝差我来了，」他以激烈的声调声言，「传他悦纳的禧年。没有行为的信是死的；你是谁，敢坐着干等主替你做工？」随即一阵暴怒，「你们这群毒蛇的种类——谁能救你们？」他俯身向前，长指一指。「对，」他喊，「祷告吧，山姆·柯林斯，你这黑鬼；祷告吧，为你礼拜四偷的玉米。」那黑色的身影动了。「哀号吧，马克斯韦尔姊妹，为你今天背后咬人。尖叫吧，杰克·托利弗，你这鬼鬼祟祟的无赖，直叫主告诉比尔大叔，是谁毁了他女儿。哭吧，梅·海恩斯，为了那个娃——」
 
 ===Original===
 But the woman’s shriek drowned his words, and he whirled full on the preacher, stamping his feet and waving his hands. His anger choked him; the fat preacher cowered gray and trembling. The gaunt fanatic towered over him.
@@ -314,9 +314,9 @@ The gaunt speaker turned again to the people. He talked of little children; he p
 
 ===Chinese===
 可那女人的尖叫淹没了他的话，他猛地转身正对那牧师，跺着脚、挥着手。他的怒火噎住了他；那肥胖的牧师缩成一团，灰白着脸、发着抖。这瘦骨嶙峋的狂信者高高耸立在他头顶。
-『你——你——地狱里下贱的恶犬！上帝从不认识你，魔鬼才占有你的灵魂！』他唇间跃出一番控诉，那样火辣、那样具体、那样激昂，那牧师先是蹲下、弯腰，末了扑倒在地，呻吟起来。
-这瘦削的演说者又转向众人。他谈起小孩子；他描绘他们的罪与被疏忽。『上帝差我来，是要给你们众人救恩，』他喊，众人又哭又号；『不在祷告里，而在行为里。跟从我！』那时辰正当半夜与黎明之间，众人却如痴如狂地跳了起来。
-『跟从我！』他喊。
+「你——你——地狱里下贱的恶犬！上帝从不认识你，魔鬼才占有你的灵魂！」他唇间跃出一番控诉，那样火辣、那样具体、那样激昂，那牧师先是蹲下、弯腰，末了扑倒在地，呻吟起来。
+这瘦削的演说者又转向众人。他谈起小孩子；他描绘他们的罪与被疏忽。「上帝差我来，是要给你们众人救恩，」他喊，众人又哭又号；「不在祷告里，而在行为里。跟从我！」那时辰正当半夜与黎明之间，众人却如痴如狂地跳了起来。
+「跟从我！」他喊。
 
 ===Original===
 And, singing and chanting, the throng poured out upon the black highway, waving their torches. Zora knew his intention. With a half-dozen of younger onlookers she unhitched teams and rode across the land, calling at the cabins. Before sunrise, tools were in the swamp, axes and saws and hammers. The noise of prayer and singing filled the Sabbath dawn. The news of the great revival spread, and men and women came pouring in. Then of a sudden the uproar stopped, and the ringing of axes and grating of saws and tugging of mules was heard. The forest trembled as by some mighty magic, swaying and falling with crash on crash. Huge bonfires blazed and crackled, until at last a wide black scar appeared in the thick south side of the swamp, which widened and widened to full twenty acres.
@@ -332,4 +332,4 @@ Then she looked down to the new edge of the swamp, by the old lagoon, and saw Bl
 ===Chinese===
 太阳越升越高，直到正午烈烈地燃烧。工人们放下了工具。咖啡与烤肉的香气在幽暗清凉的树荫里升起。那些黝黑、半饥半饱的人群，饿虎扑食般扑向食物，随即在彻底的疲倦里伸展身子、睡去：像一尊尊古铜色的大地精灵似的，沿地面躺着、靠着树坐着、蜷在密灌丛里。
 而佐拉坐在他们上方，一摞散发着浓郁香气的高高圆木上。她的感官都睡了，只剩一双不眠的眼。在一片寂静里，她看见那片尚未被伐倒的小树丛中，埃尔斯贝思的小屋颤了颤、叹了口气、消失了，某一种邪灵也随之飞走了。
-然后她向下望向沼泽的新边缘，在那旧潟湖边，看见了布莱斯·阿尔文站在那里。这显得再自然不过；她闭上眼，睡了过去。
+然后她向下望向沼泽的新边缘，在那旧黑水湖边，看见了布莱斯·阿尔文站在那里。这显得再自然不过；她闭上眼，睡了过去。

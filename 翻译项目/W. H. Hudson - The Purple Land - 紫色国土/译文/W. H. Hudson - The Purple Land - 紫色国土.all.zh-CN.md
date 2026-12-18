@@ -18,7 +18,7 @@ September, 1904.
 W. H. H.
 1904 年 9 月
 
-## I Rambles in Modern Troy / 一 现代特洛伊漫游
+## I Rambles in Modern Troy / 第一章 现代特洛伊漫游
 ===Original===
 
 Three chapters in the story of my life﻿—three periods, distinct and well defined, yet consecutive﻿—beginning when I had not completed twenty-five years and finishing before thirty, will probably prove the most eventful of all. To the very end they will come back oftenest to memory and seem more vivid than all the other years of existence﻿—the four-and-twenty I had already lived, and the, say, forty or forty-five﻿—I hope it may be fifty or even sixty﻿—which are to follow. For what soul in this wonderful, various world would wish to depart before ninety! The dark as well as the light, its sweet and its bitter, make me love it.
@@ -50,8 +50,7 @@ I need not linger on the events which took us to the Banda﻿—our nocturnal fl
 This charming state of things came to an end at length in a somewhat curious manner. One night, before we had been a month in the hotel, I was lying wide awake in bed. It was late; I had already heard the mournful, long-drawn voice of the watchman under my window calling out, “Half-past one and cloudy.”
 
 ===Chinese===
-
-我毋庸细表引我们来到东岸区（Banda Orientál）的种种曲折——我们如何趁夜从帕基塔（Paquíta）位于彭巴草原（pampas）的避暑庄园逃走；如何在首都被窝藏并秘密成婚，随后向北潜逃至圣菲（省）（Santa Fe）；我们在那里度过的七八个月略带忧患却又甜蜜的幸福时光；以及最后为了寻找前往异国远方的客船而秘密潜回布宜诺斯艾利斯（Buenos Aires）的经过。在得知无法立刻扬帆前往英格兰后，我们便登上一艘小船渡海前往蒙得维的亚（Montevideo）。当时我们成婚约莫八个月，沉浸在非比寻常的幸福中，人们都说我们是横渡拉普拉塔河（the Plata）的最为般配的一对璧人。或许这不过是旁人委婉暗示我们既年少又懵懂罢了；无论如何，一抵达举目无亲的蒙得维的亚，我们便住进了一家昂贵的高级旅舍，过了两三周挥金如土的阔绰日子，仿佛我们随身携带的一点点金币是取之不尽的聚宝盆。并肩坐在宾客如云的餐厅小桌旁，在我自以为旁人都在投来艳羡赞叹的目光中，我们彼此低声互吐柔情蜜语，只觉得这便是极乐之境。我还记得，当某个邻座结识不过片刻的旅人执意搭讪、打断我们绵绵情话时，我们总会感到无端恼火。为了摆脱这些出于好意的不速之客，我们常漫步于海滩，有时在礁石丛中坐上数小时，看着潮水涌来，直至上涨的浪涛逼得我们不得不挪窝。能厮守在一起，能享有自由，能知晓在这浩荡宽广的大河对岸，便是那些因我们的所作所为而深感被冒犯的人，这一切在我们心中竟是如此美妙。
+我毋庸细表引我们来到东岸区（Banda Orientál）的种种曲折——我们如何趁夜从帕基塔（Paquíta）位于彭巴草原（pampas）的避暑庄园逃走；如何在首都藏匿并秘密成婚，随后向北潜逃至圣菲（省）（Santa Fe）；我们在那里度过的七八个月略带忧患却又甜蜜的幸福时光；以及最后为了寻找带我们离开这个国家的客船而秘密潜回布宜诺斯艾利斯（Buenos Aires）的经过。忧患的幸福！啊，是的，我最大的隐忧便在于凝望她——我终生的伴侣——在她显得最楚楚动人的时刻：她是那样娇小玲珑，深蓝如紫罗兰般的双眸、丝绸般柔滑的乌发，以及娇嫩粉润而微带橄榄色的肌肤，显得如此纤弱！而我竟将她夺走了——偷走了——从她天然的庇护者身边，从那个将她捧若神明的家宅中偷了出来；我既异族又异教，身无长物，更因拐带她而触犯了律法。但这些暂且不提。我的行记便从这里起笔：当我们安然置身于小船之上，布宜诺斯艾利斯的座座塔楼在西方迅速隐去，我们开始摆脱忧惧，全身心沉醉于对眼前乐事的憧憬之中。然而风浪很快便打断了我们的狂喜，帕基塔委实不善航海，因此有好几个钟头我们吃尽了苦头。次日，一阵和顺的西北风骤起，送着我们如飞鸟般掠过那些毫不讨喜的浑红波涛；傍晚时分，我们终于在避难之城蒙得维的亚（Montevideo）登岸。我们住进一家旅舍，一连数日过得快活无比，彼此厮守沉醉；每当我们漫步海滩，凝望落日以神秘的烈焰点燃天穹、河水以及赋予这座城市名号的那座巍峨山丘，并想起我们正遥望着布宜诺斯艾利斯的彼岸时，一想到世界上最宽阔的河流正横亘在我们与那些多半因我们的所作所为而倍感冒犯的人们之间，心中便不由得升起一阵惬意。
 
 这般迷人的光景，最终却以一种颇为奇特的方式戛然而止。在旅店住下尚未满月的一个深夜，我躺在床上毫无睡意。夜色已深，我已听见窗下更夫那凄婉悠长的报更声：“一点半，天阴。”
 
@@ -126,14 +125,9 @@ Notwithstanding the excessive heats we were just then having, many wild flowers 
 “Whichever way I turn,” I said, “I see before me one of the fairest habitations God has made for man: great plains smiling with everlasting spring; ancient woods; swift, beautiful rivers; ranges of blue hills stretching away to the dim horizon. And beyond those fair slopes, how many leagues of pleasant wilderness are sleeping in the sunshine, where the wild flowers waste their sweetness and no plough turns the fruitful soil, where deer and ostrich roam fearless of the hunter, while over all bends a blue sky without a cloud to stain its exquisite beauty? And the people dwelling in yon city﻿—the key to a continent﻿—they are the possessors of it all. It is theirs, since the world, out of which the old spirit is fast dying, has suffered them to keep it. What have they done with this their heritage? What are they doing even now? They are sitting dejected in their houses, or standing in their doorways with folded arms and anxious, expectant faces. For a change is coming: they are on the eve of a tempest. Not an atmospheric change; no blighting simoom will sweep over their fields, nor will any volcanic eruption darken their crystal heavens. The earthquakes that shake the Andean cities to their foundations they have never known and can never know. The expected change and tempest is a political one. The plot is ripe, the daggers sharpened, the contingent of assassins hired, the throne of human skulls, styled in their ghastly facetiousness a Presidential Chair, is about to be assaulted.
 
 ===Chinese===
+尽管当时酷热难当，山坡上却盛开着簇簇野花，使其恍若一座浑然天成的花园。当我登上冠于峰顶的那座古废垒时，我爬上一堵残墙，歇息了半个钟头，任由河面上吹来的清风拂面，尽情饱览眼前的胜景。我并未忘却自己造访这处制高点的严肃使命，只巴望我即将吐出口的诅咒能化作一块松脱的巨岩滚落山坡，一路轰隆跃下山麓，径直飞越海湾，狠狠砸穿对岸那座罪孽深重的城池，令其满目疮痍、惊骇欲绝。
 
-尽管当时酷热难当，山坡上却盛开着簇簇野花，恍若一座浑然天成的花园。当我登上冠于峰顶的那座古废垒时，我爬上一堵残墙，脱下帽子让凉风吹拂我的头发；接着，我转身面朝那座城池，将我满腔的愤懑与刻骨的义愤尽数倾注于如下一番演说之中：
-
-“显赫的蒙得维的亚城啊，”我开口道，“你因自身的美丽而矜夸，因扼守世界第一大河的入海咽喉而自满，因‘拉普拉塔女王’的封号而骄傲，更因在‘蒙得维的亚十年围城’中抗击暴君罗萨斯（Rosas）而名扬天下！美丽的城池啊，你的街巷却为你儿女的鲜血所玷污；你已被洗劫一空；在你满目疮痍的废墟上，你如同拉结痛哭自己的儿女，不肯受安慰，因为他们都不在了！然而你在暗地里却在窃喜；你在心底暗暗说道：‘我的儿女尽是反贼恶犬；他们嗜血成性，我便赐鲜血作他们的浆饮，教他们沉醉在自己的热血之中。’因此，你必将覆亡，大地上你存在的污痕必被荡涤一空！
-
-“还有你，东岸区，你头顶明媚的天空，脚踏微笑的碧绿原野，骑士纵马驰骋纵横全境，竟无一道篱笆或壕沟加以阻拦，愿同一道诅咒也降临在你头上！那是何等广袤而秀美的疆土，宽广得足以容纳无数繁华城邦与万千家园；丘陵、峡谷、林木与江河星罗棋布，产物丰饶，应有尽有，但凡你治下的子民有一小撮懂得克己安分、爱好和平、勤劳耕作，便足以与人间任何强邦并驾齐驱！然而你却成了党争、谋杀与劫掠的温床，你是革命之邦！你是一窝凶顽孽障的巢穴，他们蔑视一切良善，专事滋养毁灭与可憎的劣行。
-
-“而如今，他们却成了这片土地的主人。既是他们的，也是因为旧日的尚武精神在这个世界上正迅速消亡，世人才容忍他们继续霸占下去。面对这份祖产，他们都做了些什么？他们眼下又在干些什么？他们垂头丧气地蜷缩在自家屋里，或是抱臂伫立在门洞前，面带忧心忡忡、惊惶张望的神色。因为剧变将至，他们正处于风暴的前夕。这绝非天象的变幻；既无摧枯拉朽的热风横扫田野，亦无火山喷发遮蔽澄澈的天穹。安第斯山麓那些令城池地动山摇的大震，他们素来未曾遭遇，也注定无从知晓。万众屏息等待的剧变与风暴乃是政局的狂澜。阴谋业已成熟，短匕已然磨砺，行刺的凶手已受雇就位，而那张被他们阴森谑称为‘总统宝座’的白骨王座，转眼便要遭受狂攻强袭！”
+“无论我转向何方，”我开口道，“映入眼帘的皆是上帝为人类造就的最秀美居所之一：微笑着永恒春意的辽阔平原、古老的林莽、湍急秀丽的河流、一路绵延至朦胧天际的苍翠山峦。而在那些柔美的山坡之外，还有多少里格宜人的荒野正沉睡在阳光之中——野花在那里徒然挥洒芬芳，从未有犁铧翻动那片肥沃的泥土，野鹿与美洲鸵无惧猎人地悠然漫步，头顶则穹窿般覆着一碧如洗、纤云不染的绝美蓝天。然而，栖居在彼处那座大陆门户之城的人们——他们却拥有这一切。这片土地归他们所有，因为旧日精神正迅速消亡的这个世界，容忍他们继续据为己有。面对这份祖产，他们都做了些什么？他们眼下又在干些什么？他们垂头丧气地蜷缩在自家屋里，或是抱臂伫立在门洞前，面带忧心忡忡、惊惶张望的神色。因为剧变将至，他们正处于风暴的前夕。这绝非天象的变幻；既无摧枯拉朽的热风横扫田野，亦无火山喷发遮蔽澄澈的天穹。安第斯山麓那些令城池地动山摇的大震，他们素来未曾遭遇，也注定无从知晓。万众屏息等待的剧变与风暴乃是政局的狂澜。阴谋业已成熟，短匕已然磨砺，行刺的凶手已受雇就位，而那张被他们阴森谑称为‘总统宝座’的白骨王座，转眼便要遭受狂攻强袭。”
 
 ===Original===
 
@@ -143,11 +137,11 @@ It is long, weeks or even months, perhaps, since the last wave, crested with blo
 
 ===Chinese===
 
-“距离上一道泛着血色泡沫的巨浪将毁灭的洪流席卷全境，已经过去许久了，或许有几周，乃至数月；因此，人人正该打起精神，准备承受下一波巨浪的冲击。我们认定拔除荆棘蒺藜、排干瘴气沼泽、消灭鼠蛇蛇蝎乃理所应当；可倘若要把这群披着人皮的凶残之徒赶尽杀绝，大抵又会被斥为有违道德吧！正是这帮暴民，其罪行盖过古往今来一切恶徒，致使一整座大洲的名号沦为全球鄙夷与谴责的笑柄，在全人类的鼻息中散发着恶臭！
+“距离上一道泛着血色泡沫的巨浪将毁灭的洪流席卷全境，已经过去许久了，或许有几周，乃至数月；因此，人人正该打起精神，准备承受下一波巨浪的冲击。我们认定拔除荆棘蒺藜、排干瘴气沼泽、消灭鼠辈与毒蛇乃理所应当；可倘若要把这群披着人皮的凶残之徒赶尽杀绝，大抵又会被斥为有违道德吧！正是这帮暴民，其罪行盖过古往今来一切恶徒，致使一整座大洲的名号沦为全球鄙夷与谴责的笑柄，在全人类的鼻息中散发着恶臭！
 
 “我敢起誓，若在这片土地上再盘桓下去，我自己也会变成密谋造反的乱党。啊，倘若能有一千名来自德文郡和萨默塞特郡的热血男儿与我并肩于此，每个人脑中都燃烧着如我一般炽烈的狂念！那将为全人类立下何等辉煌的功勋！我们将为日渐消逝的旧日英格兰的荣耀发出何等惊天动地的欢呼！那街巷中涌流的鲜血将前所未有，或者说，唯有当年英国刺刀将其扫荡一空时方可比拟。而在那之后，和平必将降临，大地上的青草与花朵受此猩红骤雨的浇灌，也必将更加青翠明艳。
 
-“一想到就在五十年前，脚下这些穹顶与塔楼之上还曾飘扬着圣乔治的神圣十字旗，岂不令人痛如嚼蜡、苦甚苦胆！世间再没有比这更神圣的十字军东征，再没有比这更崇高的征服宏图了——那本是为了从无耻之徒手中夺取这片秀丽河山，使其永世归属于伟大的英格兰王国。假若今日尚在吾邦之手，这片明媚无冬的乐土，这座扼守世界至巨河流之门的要邑，又该是何等气象！更何况，这本是为英格兰堂堂正正赢来的，既非巧取豪夺，亦非金银收买，而是以古老撒克逊人的刚硬铁拳、踏着守军堆积如山的尸首攻克拿下的；然而在如此浴血告捷之后，它竟被这般丢失了——说来谁肯置信？——并非战败，而是被一伙根本不配冠以不列颠之名的懦夫不发一枪一弹拱手相让！此时此刻，独自端坐在这山巅之上，每每思及此节，我的脸颊便火辣辣地烧灼——这千载难逢的辉煌契机，竟就此万劫不复！”
+“一想到就在五十年前，脚下这些穹顶与塔楼之上还曾飘扬着圣乔治的神圣十字旗，岂不令人苦如茵陈与苦胆！世间再没有比这更神圣的十字军东征，再没有比这更崇高的征服宏图了——那本是为了从无耻之徒手中夺取这片秀丽河山，使其永世归属于伟大的英格兰王国。假若今日尚在吾邦之手，这片明媚无冬的乐土，这座扼守世界至巨河流之门的要邑，又该是何等气象！更何况，这本是为英格兰堂堂正正赢来的，既非巧取豪夺，亦非金银收买，而是以古老撒克逊人的刚硬铁拳、踏着守军堆积如山的尸首攻克拿下的；然而在如此浴血告捷之后，它竟被这般丢失了——说来谁肯置信？——并非战败，而是被一伙根本不配冠以不列颠之名的懦夫不发一枪一弹拱手相让！此时此刻，独自端坐在这山巅之上，每每思及此节，我的脸颊便火辣辣地烧灼——这千载难逢的辉煌契机，竟就此万劫不复！”
 
 ===Original===
 
@@ -160,7 +154,7 @@ After delivering this comminatory address I felt greatly relieved, and went home
 
 发泄完这通声色俱厉的诅咒演说后，我感到一身轻快，怀着愉悦的心情打道回府用晚饭。那天的晚餐是炖羊颈肉，佐以南瓜、甘薯和嫩甜玉米——对于饥肠辘辘的汉子而言，这实在算得上一顿绝佳的美餐。
 
-## II Peasant Homes and Hearts / 二 农家的身与心
+## II Peasant Homes and Hearts / 第二章 农家的身与心
 ===Original===
 
 Several days passed, and my second pair of boots had been twice resoled before Doña Isidora’s schemes for advancing my fortunes began to take form. Perhaps she was beginning to think us a burden on her somewhat niggardly establishment; anyway, hearing that my preference was for a country life, she gave me a letter containing half a dozen lines of commendation addressed to the Mayordomo of a distant cattle-breeding establishment, asking him to serve the writer by giving her “nephew”﻿—as she called me﻿—employment of some kind on the estancia. Probably she knew that this letter would really lead to nothing, and gave it merely to get me away into the interior of the country, so as to keep Paquíta for an indefinite time to herself, for she had become extremely attached to her beautiful niece. The estancia was on the borders of the Paysandù department, and not less than two hundred miles from Montevideo. It was a long journey, and I was advised not to attempt it without a *tropilla*, or troop of horses. But when a native tells you that you cannot travel two hundred miles without a dozen horses, he only means that you cannot do the distance in two days; for it is hard for him to believe that one may be satisfied with less than one hundred miles a day. *I* travelled on one horse, and it therefore took me several days to accomplish my journey. Before I reached my destination, called Estancia de la Virgin de los Desamparados, I met with some adventures worth relating, and began to feel as much at home with the *Orientales* as I had long been with the *Argentinos*.
@@ -205,8 +199,17 @@ What an inhuman old murderer! I thought. Then I asked him whether he had ever in
 “Yes,” he answered; “when I was a very young man, and had never before dipped weapon in human blood; that was when the siege began. I was sent with half a dozen men in pursuit of a clever spy, who had passed the lines with letters from the besieged. We came to a house where, our officer had been informed, he had been lying concealed. The master of the house was a young man about twenty-two years old. He would confess nothing. Finding him so stubborn, our officer became enraged, and bade him step out, and then ordered us to lance him. We galloped forty yards off, then wheeled back.
 
 ===Chinese===
+“我们的军官怀疑他是奸细，便下令处决他；割断他的喉咙之后，我们把他的尸首丢在空旷的野地里，离一条小溪大约两百五十码远。他身边跟着一条狗，我们策马离去时唤它跟着走，它却一步也不肯离开死去的主人身旁。
 
-“我们的军官怀疑他是奸细，便下令处决他。割断他的喉咙之后，我们把他丢在路旁，继续行军。直到两周后我们循原路折返，那匹马仍在路边吃草，而那条狗——一条瘦骨嶙峋的猎犬——正守在主人残缺不全的遗骸旁。那畜生饿得走不动路，却在看见我们时挣扎着站起来，冲着我们发出虚弱的狂吠。那条忠犬本可以像附近的兀鹰一样靠吃尸肉苟活，或是跑进荒野去捕猎鸟雀填饱肚子，可它宁可饿死，也绝不肯弃主人而去。是的，先生，高乔牧人（gaucho）的狗是顶忠诚的畜生。可人有时候还不如狗呢。我也曾亲手杀过不少人——在战乱年代，谁又能不杀人呢？可我心里从未觉得亏欠。那是长官的命令，是命运使然，人在刀口下求生，由不得自己。有一回，我随队去抓捕一个从大营逃跑的白党（Blanco）逃兵，听说那人潜伏进了一户农舍。屋主是个二十二岁左右的小伙子。他一口咬定自己什么也不知道。见他如此骨鲠嘴硬，我们的军官勃然大怒，喝令他走出门外，命令我们用长矛将他刺死。我们拍马疾驰出四十码远，接着拨转马头狂冲回来。”
+“三天后我们折返原地，只见尸首依然躺在当初丢弃的地方。狐狸和飞鸟都不曾碰过它，因为那条狗仍在那里寸步不离地守卫着。附近聚集着许多兀鹰，伺机等着大快朵颐。我们下马到溪边喝水歇息，随后在那里伫立了半个钟头观察那条狗。它似乎渴得半死，朝小溪走来想喝水；可才走到半路，兀鹰便三三两两地围拢过去，它见状立刻飞奔回去，狂吠着将它们驱散。在尸首旁喘息几分钟后，它又朝小溪走来，直到看见饥饿的恶鸟再次逼近，又一次发狂般扑回去，口吐白沫地怒吠不止。我们眼看着这一幕反复上演了好多次；最后临走时，我们再次试图诱哄那条狗随我们去，它仍旧不为所动。又过了两天，我们因事再度路过那片地方，只见那条狗已经死在了它死去的主人身旁。”
+
+“天哪！”我失声惊呼，“目睹如此惨景，您和您的同伴们心里该是何等毛骨悚然！”
+
+“不，先生，一点儿也不，”老人答道，“先生，当年正是我亲手把刀子捅进那汉子喉咙的。因为在这世上，一个人若不习惯流血，活着反倒成了累赘。”
+
+多么惨无人道的老杀人犯！我暗想。于是我问他，这一生中是否曾为流人鲜血感到过半点悔恨。
+
+“有过，”他答道，“那是在我极年轻的时候，此前从未让兵器沾过人血；那时围城战才刚刚打响。我奉命带着五六个人去追捕一名机灵的奸细，他揣着被围城里送出的密信越过了封锁线。我们来到一户人家，军官得到线报说他正藏身于此。屋主是个约莫二十二岁的小伙子。他什么也不肯招供。见他如此顽固，我们的军官勃然大怒，喝令他走出来，随即下令我们用长矛将他刺死。我们拍马疾驰出四十码远，接着拨转马头狂冲回来。”
 
 ===Original===
 
@@ -391,7 +394,7 @@ When I had declined it, he seated himself once more on his polished horse skull 
 > 漫漫青草在我周遭摇曳——
 > 荒野的牛群在我身旁漫步吃草。
 
-## III Materials for a Pastoral / 三 田园诗的素材
+## III Materials for a Pastoral / 第三章 田园诗的素材
 ===Original===
 
 Leaving the eloquent old horse-tamer’s rancho early next morning, I continued my ride, jogging quietly along all day and, leaving the Florida department behind me, entered upon that of the Durazno. Here I broke my journey at an estancia where I had an excellent opportunity of studying the manners and customs of the Orientals, and where I also underwent experiences of a mixed character and greatly increased my knowledge of the insect world. This house, at which I arrived an hour before sunset to ask for shelter (“permission to unsaddle” is the expression the traveller uses), was a long, low structure, thatched with rushes, but the low, enormously thick walls were built of stone from the neighbouring sierras, in pieces of all shapes and sizes, and presenting, outwardly, the rough appearance of a stone fence. How these rudely piled-up stones, without cement to hold them together, had not fallen down was a mystery to me; and it was more difficult still to imagine why the rough interior, with its innumerable dusty holes and interstices, had never been plastered.
@@ -401,7 +404,7 @@ I was kindly received by a very numerous family, consisting of the owner, his ho
 
 翌日大清早告别了那位雄辩的驯马老汉的农舍（*rancho*），我继续策马前行，整日里优哉游哉地慢跑着，将佛罗里达省抛在身后，踏入了杜拉斯诺省（Durazno）境内。在此处的一座大牧场（*estancia*），我歇足小憩，这让我获得了一个考察东岸人风俗人情的极好机会，也让我有了一番喜忧参半的体验，并大大增长了对昆虫世界的见识。我在日落前一小时赶到这处宅院请求留宿（过路旅人惯用的客套话叫“乞准卸鞍”）。那是一座狭长低矮的建筑，屋顶铺着芦苇，但那低矮却异常厚重的墙壁，则是就地取材自邻近山丘的石块砌成，碎石大小各异、形状不一，从外面看宛如一道粗粝的石围墙。这些未经泥灰黏合便粗笨堆叠而成的石墙究竟是如何屹立不倒的，于我委实是个谜团；而更令人费解的是，屋内那遍布尘土、千疮百孔的粗糙石缝与间隙，竟从未曾抹过泥灰。
 
-迎接我的是一大家子人，人口极为兴旺，包括户主本人、他白发苍苍的老岳母、他的妻子、三个儿子以及五个皆已成年的闺女。此外还有几个垂髫小儿，据我推测，多半是那几个虽未婚配的闺女所生。在听到其中一个孩童的名讳时，我着实大吃一惊。诸如三位一体、耶稣之心、圣灵降孕、天主若望、圣母受孕、耶稣升天、道成肉身之类的教名在当地早已屡见不鲜，但即便如此，我也绝未料到世上竟真有人给同胞起名叫——嗯，割礼！除了这一大家子人，院里院外还有数不清的家犬、花猫、火鸡、鸭子、鹅和土鸡。有了这一大群家禽家畜犹嫌不足，他们居然还养了一只嘶声怪叫、烦人至极的长尾小鹦鹉；老太太整天没完没了地同它说话，还时不时压低声音朝旁人解释这鸟儿说了什么、想说什么，或者更确切地说，是她自己臆想这鸟儿想表达什么。此外还有好几只驯养的小美洲鸵，成天在大灶房或起居室里晃荡，眼睛贼溜溜地盯着黄铜顶针、铁勺子或其他细小金属零碎，只要有人稍不留神，便被它们一口吞下肚去。
+迎接我的是一大家子人，人口极为兴旺，包括户主本人、他白发苍苍的老岳母、他的妻子、三个儿子以及五个皆已成年的闺女。此外还有几个垂髫小儿，据我推测，多半是那几个虽未婚配的闺女所生。在听到其中一个孩童的名讳时，我着实大吃一惊。诸如三位一体、耶稣之心、耶稣降生、天主若望、圣母受孕、耶稣升天、道成肉身之类的教名在当地早已屡见不鲜，但即便如此，我也绝未料到世上竟真有人给同胞起名叫——嗯，割礼！除了这一大家子人，院里院外还有数不清的家犬、花猫、火鸡、鸭子、鹅和土鸡。有了这一大群家禽家畜犹嫌不足，他们居然还养了一只嘶声怪叫、烦人至极的长尾小鹦鹉；老太太整天没完没了地同它说话，还时不时压低声音朝旁人解释这鸟儿说了什么、想说什么，或者更确切地说，是她自己臆想这鸟儿想表达什么。此外还有好几只驯养的小美洲鸵，成天在大灶房或起居室里晃荡，眼睛贼溜溜地盯着黄铜顶针、铁勺子或其他细小金属零碎，只要有人稍不留神，便被它们一口吞下肚去。
 
 ===Original===
 
@@ -427,10 +430,11 @@ Imagine then my sensations when I heard the sound of not one, but two or three p
 I rose early, and, going to a wide stream, a quarter of a mile from the house, took a plunge which greatly refreshed me and gave me strength to go in quest of my horse. Poor brute!
 
 ===Chinese===
+它浑身呈焦黑褐色，足有一枚男人的大拇指指甲盖宽，在空腹绝食时，扁平得犹如餐刀的刀刃。白日里它如臭虫般藏匿于墙洞石缝之间，然而蜡烛刚一吹熄，它便倾巢而出，寻觅可吞噬的血肉；盖因它如同瘟疫一般，在黑暗中肆虐游荡。它会飞，在漆黑的屋子里也能察觉你的方位并寻迹而来。挑中一处细嫩的皮肉后，它便用吻针或口器刺入皮肤，贪婪地猛吸两三分钟；说来也怪，即便你睁大眼睛醒着，也丝毫察觉不到这番动静。等它吸足了你血管里的鲜血，原本干瘪纤薄的身躯便已膨胀得如同一颗熟透的醋栗，无论形状、大小还是模样都别无二致。它刚一离去，被叮咬处便立刻肿胀发烫，犹如被荨麻狠狠蜇过一般。痛感不在叮咬之时而在事后才发作，这套安排对锥蝽而言委实占尽便宜；我深表怀疑，世间是否还有其他吸血寄生虫曾蒙造物主如此厚爱。
 
-它浑身呈焦黑褐色，足有一枚男人的大拇指指甲盖宽，在空腹绝食时，扁平得犹如餐刀的刀刃。白日里它如臭虫般藏匿于墙洞石缝之间，然而蜡烛刚一吹熄，它便倾巢而出，寻觅可吞噬的血肉；盖因它如同瘟疫一般，在黑暗中肆虐游荡。它没有臭虫那股难闻的刺鼻气味，反倒散发着一股类似青香蕉的淡淡清香；它下口叮咬时轻微得令人毫无觉察，甚至比蚊蚋的刺痛还要隐秘；然而它的胃口却深不可测。它吸足了血，身躯便膨胀成一颗饱满圆润的浆果；一旦被它盯上，次日你便会发现身上肿起一块婴儿拳头大小的硬块，灼痛发痒，至少两三日方能消退。
+且想象一下，当我听见的不是一对、而是两三对翅膀的振翅声时，心头是何等滋味！我竭力想把这声音抛诸脑后、合眼入睡。我竭力不去想那些布满缝隙的粗糙老石墙——房东告诉我，这墙已有百年历史。多有意思的老宅啊，我暗自想着；就在这时，我的大脚趾冷不丁窜起一阵火烧般的奇痒。来了！我自言自语道，准是血气燥热、晚饭吃得太晚，再加上跳舞折腾的缘故。我几乎要疑心真有什么东西咬了我一口，当然压根不可能有这种事。正当我疯狂抓挠搓揉、恨不得像獾一样把脚趾啃下来时，我的左臂又仿佛被烧红的钢针狠狠扎透。我的注意力立刻转移到左臂；可没过片刻，我那双忙得不可开交的手又被传唤到别处，活像在瘟疫肆虐的城池里疲于奔命的一对医生；就这样，整整一夜，除了偶尔迷糊片刻的凄惨浅睡，这场恶斗始终未曾停歇。
 
-我刚在黑暗中辨认出那声不祥的振翅声，便腾地从卧榻上跳将起来，划亮一根火柴，只见一只巨大的锥蝽正泰然自若地停在我的枕头旁。我当即将其斩于枕上；可未等我再次躺倒，又是一阵嗡嗡声在耳畔回响，紧接着是第二声、第三声。石墙那些未经抹灰的孔洞深处，显然栖息着成千上万只这般恶灵。那一整夜，我都在同这群吸血狂魔作着一场惊心动魄、难分难解的恶斗；到了黎明破晓时分，我不仅精疲力竭、遍体鳞伤，而且怒不可遏、痛苦不堪，只觉得那座农舍里的一切——老妇人、鹦鹉、美貌姑娘、犰狳，乃至我昨夜赞不绝口的诗意田园风光——全都变得可憎可鄙、不可理喻。我一瘸一拐地踱出门，只想着赶紧套马扬长而去，可祸不单行，昨夜还活蹦乱跳的坐骑，不知何时竟也瘸了一条腿。
+我早早起身，走到离宅子四分之一英里外的一条宽阔溪流旁，跳进去痛快地游了个泳，顿时精神大振，有了力气去寻觅我的坐骑。可怜的畜生！
 
 ===Original===
 
@@ -441,12 +445,9 @@ How *they* contrived to endure it, or even to exist, was a puzzle to me; but pos
 I again enjoyed a long siesta, and when night came resolved to place myself beyond the reach of the vampires, and so, after supper, went out to sleep on the plain. About midnight, however, a sudden storm of wind and rain drove me back to the shelter of the house, and the next morning I rose in such a deplorable state that I deliberately caught and saddled my horse, though the poor beast could scarcely put one foot on the ground.
 
 ===Chinese===
+鉴于这家人待我如此亲善好客，我原本打算让坐骑在此歇息一日；可眼下一想到还要在这样的人间地狱里再熬上一宿，我不禁不寒而栗。我发现马匹瘸得几乎无法迈步，只得垂头丧气地徒步踱回宅中。房东宽慰我说，正因昨夜受了那些“四处游走的小东西”的惊扰，白天午睡反倒能睡得更香——他竟用如此轻描淡写的词句来描摹这场酷刑。正午用罢早饭，我依着他的指点，抱了一领毡毯挪到大树阴凉下躺倒，很快便沉沉睡去，这一觉直睡到日头偏西。
 
-鉴于这家人待我如此亲善好客，我原本打算让坐骑在此歇息一日；可眼下一想到还要在这样的人间地狱里再熬上一宿，我不禁不寒而栗。我发现马匹瘸得几乎无法迈步，只得垂头丧气地徒步踱回宅中。我的房东瞧出了我的狼狈窘相，并立刻猜出了缘由。
-
-“啊，朋友，”他体谅地叹道，“昨夜那些小飞虫（*bichitos*）定然是折腾得您够呛吧。”他竟用如此轻描淡写的词句来描摹这场酷刑。晌午用罢便饭，依照他的指点，我抱了一领毡毯挪到大树阴凉下，刚躺倒便沉沉睡去，这一觉直睡到日头偏西。
-
-入夜时分，昨夜那帮后生再度登门，唱歌、跳舞与其他田园风雅之戏又重演了一遍，直至夜深子时；随后，我心想着避开昨夜那帮床笫之客，便把铺盖卷挪到了灶房泥地上。然而在此处，那些该死的锥蝽依然嗅迹而来，更有数以百计的跳蚤整夜打着游击战，教我力竭神散、顾此失彼，好让那更为致命的大敌从容就位。我受尽折磨，天色未明便收拾起铺盖，远远跑出屋外，躺在露天荒原上；可我浑身焦灼刺痛，压根合不上眼。清晨重返马厩，我的坐骑瘸腿依旧毫无起色。
+入夜时分，昨夜那帮后生再度登门，唱歌、跳舞与其他田园风雅之戏又重演了一遍，直至夜深子时；随后，我心想着避开昨夜那帮床笫之客，便把铺盖卷挪到了灶房泥地上。然而在此处，那些该死的锥蝽依然嗅迹而来，更有几十只跳蚤整夜打着游击战，教我力竭神散、顾此失彼，好让那更为致命的大敌从容就位。我受尽折磨，天色未明便收拾起铺盖，远远跑出屋外，躺在露天荒原上；可我浑身焦灼刺痛，压根合不上眼。清晨重返时，我的坐骑瘸腿依旧毫无起色。
 
 “休要急着动身离去，”当我提及此事时，房东劝阻道，“我瞧得出，那些小生灵昨夜又同您杀了一场，且把您杀得大败。无须介怀，假以时日，您自会习以为常的。”
 
@@ -488,7 +489,7 @@ And doubtless these Orientals, living all together in one great room, with their
 
 毫无疑问，这些东岸人全家老小与孩童宠物同聚一堂生活在一间硕大屋宇之下，正如我们极古老的先祖——那些过着游牧生活的雅利安人一样，确实掌握着这套独特的哑谜语言。倘若不是那些恶毒的锥蝽百般迫害、把我的脑仁折磨得麻木迟钝，教我看不穿连旁观者都心知肚明的情愫，我本可以向这位最热心的女先生把这门美妙的语言学得透彻纯熟。策马驰离大牧场时，回味着终于逃脱这群可恶“小爬虫”魔爪的经历，我心头泛起的滋味，却并非单纯的庆幸与快慰。
 
-## IV Vagabonds’ Rest / 四 浪荡汉之歇
+## IV Vagabonds’ Rest / 第四章 浪荡汉之歇
 ===Original===
 
 Continuing my journey through the Durazno district, I forded the pretty River Yí and entered the Tacuarembó department, which is immensely long, extending right away to the Brazilian frontier. I rode over its narrowest part, however, where it is only about twenty-five miles wide; then, crossing two very curiously named rivers, Rios Salsipuedes Chico and Salsipuedes Grande, which mean Get-out-if-you-can Rivers, Little and Big, I at length reached the termination of my journey in the province or department of Paysandù. The Estancia de la Virgen de los Desamparados, or, to put it very shortly, Vagabonds’ Rest, was a good-sized, square brick house built on very high ground, which overlooked an immense stretch of grassy, undulating country.
@@ -523,8 +524,7 @@ In a few days I got very tired of living exclusively on flesh, for not even a bi
 These ominous croakings produced no effect on me, and the next day I returned to the subject. I did not possess a lasso, and so could not undertake to capture a half-wild cow without assistance. One of my fellow *agregados* at length volunteered to help me, observing that he had not tasted milk for several years, and was inclined to renew his acquaintance with that singular beverage. This newfound friend in need merits being formally introduced to the reader. His name was Epifanio Claro. He was tall and thin, and had an idiotic expression on his long, sallow face. His cheeks were innocent of whiskers, and his lank, black hair, parted in the middle, fell to his shoulders, enclosing his narrow face between a pair of raven’s wings. He had very large, light-coloured, sheepish-looking eyes, and his eyebrows bent up like a couple of Gothic arches, leaving a narrow strip above them that formed the merest apology for a forehead. This facial peculiarity had won for him the nickname of Cejas (Eyebrows), by which he was known to his intimates.
 
 ===Chinese===
-
-只过了寥寥数日，我便对这全肉食谱深恶痛绝，因为在这等“高寒荒僻之境”，连一片饼干也“无处可寻”；至于想吃土豆，那简直同在沙漠里乞求梅子布丁一样荒唐可笑。我心头终于冒出一个念头：放牧着这般成千上万的母牛，弄一口鲜奶喝喝总该不难吧。我将这一宏愿向老黑妇和盘托出，老妪闻言惊骇得两眼圆睁，连连在干瘪的胸脯上划着十字，仿佛我嘴里吐出了耸人听闻的渎圣邪说。她以一种充满宗教虔诚般的肃穆口吻告诫我，说这里的母牛尽皆生性凶猛，任何胆敢接近挤奶之人定教它挑穿肠肚；更何况，即便真能挤下一滴牛乳，凡人喝了也断然没有活命的道理。她向我忆起庄园主人十二年前携年轻娇妻前来巡视的旧事。当时庄园特意备下一头乳牛供夫人取用，可那位夫人“未及进早膳便空腹畅饮”了大量鲜乳，结果腹痛如绞，痛苦万分，众人不得不喂她研磨成细粉的美洲鸵胃囊急救，最后费了九牛二虎之力，用牛车将她一路颠簸送往佩桑杜，再走水路转运至蒙得维的亚。主人当即下令将母牛放生野地；据老妪千真万确的见证，自那以后，“孤苦圣母庄园”便再无一人敢打挤奶的主意。
+只过了寥寥数日，我便对这全肉食谱深恶痛绝，因为在这等“高寒荒僻之境”，连一片饼干也“无处可寻”；至于想吃土豆，那简直同乞求梅子布丁一样荒唐可笑。我心头终于冒出一个念头：放牧着这般成千上万的母牛，兴许能弄些鲜奶来给伙食换换花样。傍晚时分我挑起话头，提议次日大伙去捉一头母牛来驯养。有几个汉子赞同这个主意，说他们自己倒从未想到过；然而那个老黑妇——作为在场唯一的女性代表，众人向来按其身份给予十足敬重、洗耳恭听——却以极大的热忱极力反对。她斩钉截铁地宣称，自从十二年前庄园主人携年轻娇妻前来巡视之后，这座庄园便再未挤过一头母牛的奶。当时庄园特意备下一头乳牛，可那位夫人“未及进早膳便空腹畅饮”了大量鲜乳，结果引发剧烈的消化不良，众人不得不喂她研磨成细粉的美洲鸵胃囊急救，最后费了九牛二虎之力，用牛车将她一路颠簸送往佩桑杜，再走水路转运至蒙得维的亚。主人当即下令将母牛放生；据老妪确凿无疑的记忆，自那以后，“孤苦圣母庄园”便再无一头母牛被人挤过奶。
 
 老妪这一通不祥的乌鸦啼鸣并未能打消我的念头，次日我重提旧话。我手头没有套索，自认无法独自降服一头半野生的母牛。终于，有一位游民同伴自告奋勇表示愿意助我一臂之力，称自己也有好些年未尝过奶味，颇想同这味奇特的饮料重叙旧谊。这位在危难关头挺身而出的新知，委实值得向诸位读者郑重引荐一番。此人名叫埃皮法尼奥·克拉罗（Epifanio Claro）。他身量又高又瘦，一张蜡黄长脸上挂着一副痴呆木讷的表情。两腮光溜溜不见一根胡须，披肩的乌黑直发从当中分缝，垂在双肩两侧，将狭窄的长脸框在两扇漆黑的乌鸦翅膀当中。他生着一双硕大无朋、眼色浅淡、宛如羊眼般呆滞的眼珠，两道眉毛则向上高高拱起，恍若两扇哥特式的尖拱门，在眉峰上方只留下一道窄得可怜的狭长额缝。这一独特的容貌特征为他博得了“浓眉”（Cejas）的浑名，熟识的同伴皆以此相称。
 
@@ -682,7 +682,7 @@ Eyebrows, who had hitherto been rather inclined to patronise me and take me unde
 
 “你瞧，”他解释道，“如今你在这整个辖区里已经树立起了亡命好汉的赫赫声威，而世间男子最嫉恨的莫过于此。这便如同咱们古老的‘抢鸭子’游戏（*pato*），凡抢得肥鸭飞奔之人，必遭全场骑士狂追围堵，唯有证明自己守得住夺来之物，旁人才肯罢休。眼下便有几位你不认得的狠角色，正暗中盘算着找茬同你过招，好试探你的虚实。下回动手你可万万不能只伤不杀，非得要了他的狗命不可，否则你永无宁日。”由于侥幸战胜了“大胡子”布拉斯而惹来这般后果，教我心头大为烦乱；对于我这位多管闲事的朋友克拉罗硬要强加在我头上的这顶桂冠，我也实在消受不起。在佩桑杜这样一个民风彪悍尚武的省份树立起善斗的威名，听来固然教人飘飘然，但随之而来的代价，往轻里说也是烦不胜烦；因此，在谢过“浓眉”这番推心置腹的金玉良言之后，我决意当即告辞离开大牧场。我并非畏惧官府缉拿而遁逃，毕竟我非奸恶之徒；但若为了求得清静太平而不得不大开杀戒，我则是万万不肯奉陪的。于是翌日大清早，在完全未向旁人吐露去向的情形下——同时也教我的好友克拉罗扼腕长叹、失望至极——我翻身上马，悄然辞别了这处“浪荡汉之歇”，奔赴远方去追寻新的历险。
 
-## V A Colony of English Gentlemen / 五 英国绅士殖民地
+## V A Colony of English Gentlemen / 第五章 英国绅士殖民地
 ===Original===
 
 Faith in the estancia as a field for my activities had been weak from the first; the Mayordomo’s words on his return had extinguished it altogether; and after hearing that ostrich parable I had only remained from motives of pride. I now determined to go back towards Montevideo, not, however, over the route I had come by, but making a wide circuit into the interior of the country, where I would explore a new field, and perhaps meet with some occupation at one of the estancias on the way. Riding in a southwesterly direction towards the Rio Marlo in the Tacuarembó department, I soon left the plains of Paysandù behind me, and, being anxious to get well away from a neighbourhood where I was expected to kill someone, I did not rest till I had ridden about twenty-five miles. At noon I stopped to get some refreshment at a little roadside pulperia. It was a wretched-looking place, and behind the iron bars protecting the interior, giving it the appearance of a wild beast’s cage, lounged the storekeeper smoking a cigar. Outside the bar were two men with English-looking faces. One was a handsome young fellow with a somewhat worn and dissipated look on his bronzed face; he was leaning against the counter, cigar in mouth, looking slightly tipsy, I thought, and wore a large revolver slung ostentatiously at his waist. His companion was a big, heavy man, with immense whiskers sprinkled with grey, who was evidently very drunk, for he was lying full-length on a bench, his face purple and swollen, snoring loudly. I asked for bread, sardines, and wine, and, careful to observe the custom of the country I was in, duly invited the tipsy young man to join in the repast. An omission of this courtesy might, amongst proud and sensitive Orientals, involve one in a sanguinary quarrel, and of quarrelling I had just then had enough.
@@ -690,7 +690,7 @@ He declined with thanks, and entered into conversation with me; then the discove
 
 ===Chinese===
 
-我对将大牧场（*estancia*）作为大展拳脚的舞台，从一开始便信心不足；总管归来后的那番话更是将这仅存的希冀彻底扑灭；而在听完那则关于美洲鸵的寓言之后，我不过是出于男人的尊严才强留了一宿。如今我打定主意取道折返蒙得维的亚（Montevideo），但不再循来时的旧路，而是绕一个大圈深入内陆腹地，在那里开拓一片新天地，或许还能在途经的某座牧场谋得一份差事。我策马朝西南方向往塔夸伦博省的马洛河（Rio Marlo）进发，未过多久便将佩桑杜的茫茫平原抛在脑后；由于急于逃离那处逼着我去杀人立威的鬼地方，我一口气飞奔了约莫二十五英里方才下马歇息。正午时分，我在路旁一家小杂货铺（pulperia）打尖觅食。那是一处破败不堪的所在，柜台前装着铁栅栏以护内堂，使它看起来宛如关押猛兽的铁笼；掌柜叼着雪茄，懒洋洋地斜倚在铁栅后面。铁栅外站着两个生着英格兰面孔的男子。其中一个是个相貌英俊的青年，古铜色的脸庞上带着几分憔悴与纵欲后的颓靡；他嘴里叼着雪茄倚在柜台上，在我看来带着几分醉意，腰间招摇地挎着一把硕大的左轮手枪。他的同伴则是个体魄魁伟的大汉，花白茂密的连鬓胡须甚是威风，此时显然早已烂醉如泥，正整个人平摊在长凳上呼呼大睡，面色涨得紫红浮肿，鼾声如雷。我叫了面包、沙丁鱼和麦酒，并恪守当地习俗，依礼客气地邀请那位略带醉意的年轻人一同入席。若是在自尊敏锐的东岸人之中疏忽了这等礼数，往往会招致一场血光之灾，而彼时对于干架争斗，我早已受够了。
+我对将大牧场（*estancia*）作为大展拳脚的舞台，从一开始便信心不足；总管归来后的那番话更是将这仅存的希冀彻底扑灭；而在听完那则关于美洲鸵的寓言之后，我不过是出于男人的尊严才强留了一宿。如今我打定主意取道折返蒙得维的亚（Montevideo），但不再循来时的旧路，而是绕一个大圈深入内陆腹地，在那里开拓一片新天地，或许还能在途经的某座牧场谋得一份差事。我策马朝西南方向往塔夸伦博省的马洛河（Rio Marlo）进发，未过多久便将佩桑杜的茫茫平原抛在脑后；由于急于逃离那处逼着我去杀人立威的鬼地方，我一口气飞奔了约莫二十五英里方才下马歇息。正午时分，我在路旁一家小杂货铺（pulperia）打尖觅食。那是一处破败不堪的所在，柜台前装着铁栅栏以护内堂，使它看起来宛如关押猛兽的铁笼；掌柜叼着雪茄，懒洋洋地斜倚在铁栅后面。铁栅外站着两个生着英格兰面孔的男子。其中一个是个相貌英俊的青年，古铜色的脸庞上带着几分憔悴与纵欲后的颓靡；他嘴里叼着雪茄倚在柜台上，在我看来带着几分醉意，腰间招摇地挎着一把硕大的左轮手枪。他的同伴则是个体魄魁伟的大汉，花白茂密的连鬓胡须甚是威风，此时显然早已烂醉如泥，正整个人平摊在长凳上呼呼大睡，面色涨得紫红浮肿，鼾声如雷。我叫了面包、沙丁鱼和葡萄酒，并恪守当地习俗，依礼客气地邀请那位略带醉意的年轻人一同入席。若是在自尊敏锐的东岸人之中疏忽了这等礼数，往往会招致一场血光之灾，而彼时对于干架争斗，我早已受够了。
 
 他礼貌地婉谢了，并同我攀谈起来；随后我们很快发现彼此皆是不列颠同胞，两人顿时大喜过望。他当即盛情邀我去他宅上做客，并眉飞色舞地向我夸耀起他同另外几位英国侨民过着的逍遥快活日子——他向我拍胸脯保证，个个都是名门绅士之后——他们在这片偏僻乡野买下一片地皮，在此定居操持绵羊牧业。我欣然应允；待我们饮尽杯中物，他便动手摇醒那个沉睡不醒的醉鬼。
 
@@ -826,7 +826,7 @@ We gave the desired promise, plainly perceiving that foxhunting in the English f
 
 我们满口答应了下来，心中皆已彻底明晓：依循英格兰正统排场大张旗鼓的猎狐运动，委实不是一项适宜在这片东岸大地施展的风雅游艺。随后我们打道回府，在“光荣四杰”之一的格林先生（Mr. Girling）宅中消磨了那天的剩余时光，一边狂饮烈酒兑茶，一边燃起无休无止的浓烈烟斗，意犹未尽地反复回味着白日里的行猎奇遇。
 
-## VI The Colony Under a Cloud / 六 乌云笼罩的殖民地
+## VI The Colony Under a Cloud / 第六章 乌云笼罩的殖民地
 ===Original===
 
 I spent several days at the colony; and I suppose the life I led there had a demoralising effect on me, for, unpleasant as it was, every day I felt less inclined to break loose from it, and sometimes I even thought seriously of settling down there myself. This crazy idea, however, would usually come to me late in the day, after a great deal of indulgence in rum and tea, a mixture that would very soon drive any man mad.
@@ -857,11 +857,11 @@ Here the orator was encouraged by a burst of applause.
 
 “诸位绅士，”他一边说着，一边踉踉跄跄踱到屋子正中央，全凭时不时挥舞双臂平衡身形，才勉强维持住一个大致直立的站姿，“本人即将发表一番那什么玩意儿。”
 
-这声宣告博得了一片雷鸣般的狂乱喝彩，席间一名听众由于想到即将聆听同胞的雄辩而激动万分，竟拔出左轮手枪朝天花板连开一枪，打得我们头顶尘封蛛网里盘踞的一大群长腿蜘蛛惊惶四散。
+这声宣告博得了一片雷鸣般的狂乱喝彩，席间一名听众由于想到即将聆听同胞的雄辩而激动万分，竟拔出左轮手枪朝屋顶放了一枪，打得我们头顶尘封蛛网里盘踞的一大群长腿蜘蛛惊惶四散。
 
 我唯恐这番胡作非为会引得全镇居民揭竿而起前来问罪，但大伙向我拍胸脯保证，他们在这间屋里放枪早已是家常便饭，而且由于在镇上无人不知无人不晓，压根不会有半个人敢近前干涉。
 
-“诸位绅士，”待喧嚣终于平息，奇灵沃思先生接着说道，“本人方才一直在沉思默想，一点不假。现在且让咱们来审视一番局势。咱们站在此处，乃是一支由堂堂英格兰绅士结成的殖民地；咱们远离故土家邦，以及诸如此类的一切，你懂的。诗人是怎么说的来着？我敢说诸位弟兄定有人记得那段名句。然而我且问诸位，究竟是为了什么！诸位绅士，咱们聚集于此的宏旨何在？这正是我要向诸位挑明的大义，你懂的。诸位绅士，咱们来到此地，是为了将咱们昂格鲁-撒克逊民族的勃勃生机以及诸如此类的一切，注入到这个行将就木的破烂铁皮罐小邦之中！”
+“诸位绅士，”待喧嚣终于平息，奇灵沃思先生接着说道，“本人方才一直在沉思默想，一点不假。现在且让咱们来审视一番局势。咱们站在此处，乃是一支由堂堂英格兰绅士结成的殖民地；咱们远离故土家邦，以及诸如此类的一切，你懂的。诗人是怎么说的来着？我敢说诸位弟兄定有人记得那段名句。然而我且问诸位，究竟是为了什么！诸位绅士，咱们聚集于此的宏旨何在？这正是我要向诸位挑明的大义，你懂的。诸位绅士，咱们来到此地，是为了将咱们盎格鲁-撒克逊民族的勃勃生机以及诸如此类的一切，注入到这个行将就木的破烂铁皮罐小邦之中！”
 
 演说到此处，满堂爆发出一阵热烈的掌声，极大鼓舞了演说家的豪情。
 
@@ -875,10 +875,9 @@ When the song was finished the loud snoring of Captain Wriothesley became audibl
 “Hallo, we can’t have this!” shouted one of the fellows. “Let’s wake old Cloud by firing at the wall over him and knocking some plaster on to his head. It’ll be awful fun, you know.”
 
 ===Chinese===
+“面对心魔忧思，咱们结成了天下无双的光荣联盟，咱们向来如此！可有时候我心里却禁不住犯嘀咕，你懂的，这地方纵使有再多朗姆烈酒，也无法将心头的愁绪斩尽杀绝。我总是忍不住忆起大洋彼岸那些快活的日子。诸位弟兄可别这么瞪着我，好像以为我要放声大哭似的。我可不会把自己折腾成那么个蠢驴，你懂的。不过我要诸位弟兄告诉我的是：咱们难道要一辈子像畜生一样活下去，成天牛饮朗姆酒——我——诸位绅士，失礼了，我真不是那个意思。朗姆酒大概是这鬼地方唯一像样的东西了。是朗姆酒吊着咱们的命。谁要是敢说朗姆酒半个不字，我就骂他是个天字第一号的蠢驴。诸位绅士，我原本想说的是这个国家——这个腐朽透顶的破国家，你懂的。没板球，没社交圈，没巴斯啤酒，什么都没有。假使咱们当初带着咱们的——咱们的资本和干劲去了加拿大，他们岂不会张开双臂欢迎咱们？可咱们在这儿受到的是什么待遇？现在，诸位绅士，我的提议是：咱们抗议！咱们给那个被他们叫做政府的东西起草一份那什么玩意儿。诸位绅士，咱们把自己的诉求摆到那东西面前；而且咱们要寸步不让、态度强硬；咱们就这么干，你懂的。咱们难道要活在这群可怜的猴子中间，白白奉上咱们的——咱们的——对，诸位绅士，咱们的资本和干劲，却什么回报也得不到吗？不，绝不；咱们非得让他们知道咱们极不满意，知道咱们要对他们动真格发火了。诸位绅士，我要说的差不多就是这些。”
 
-“面对心魔忧思，咱们结成了天下无双的光荣联盟，咱们向来如此！可有时候我心里却禁不住犯嘀咕，你懂的，这地方纵使有再多朗姆烈酒，也无法将心头的愁绪斩尽杀绝。我总是忍不住忆起大洋彼岸那些快活的神仙岁月。如今，难道诸位弟兄就不曾思念过咱们昔日结识的那些英国姑娘？难道你们不想念那一片片麦田、一丛丛覆盆子灌木篱、一扎扎金黄的小麦，还有那一个个农夫的小木屋？难道你们不想念那古老的诺曼教堂，还有那座小石桥与桥下成群的鳟鱼？还有那些戴白软帽的老太太，以及村头那些向绅士脱帽鞠躬的体面老汉？还有星期天早晨的烤牛肉与约克郡布丁？还有……还有——老天爷啊，弟兄们，别冲我干瞪眼了，赶紧递给兄弟一杯朗姆酒吧，否则我非得当场哭出声来不可，你懂的！”
-
-说到此处，演说家哽咽着抱头痛哭，身子猝然瘫软在地。紧接着，一曲《统治吧，不列颠尼亚》（*Rule Britannia*）轰然奏响，人人倾尽胸腔里的每一口气力扯嗓狂嚎，直把漫漫长夜搅得鬼哭狼嚎、阴森可怖。
+话音刚落，满堂爆发出雷鸣般的掌声，演说家就在这片掌声中冷不丁一屁股坐到了地上。紧接着，一曲《统治吧，不列颠尼亚》（*Rule Britannia*）轰然奏响，人人倾尽胸腔里的每一口气力扯嗓狂嚎，直把漫漫长夜搅得鬼哭狼嚎、阴森可怖。
 
 歌声甫落，赖奥思利上尉如雷的鼾声便清晰可闻。他早先曾试图铺开几张毡毯就寝，却无可救药地被马缰绳、肚带与马镫皮带死死缠住，此时已然以脚蹬马鞍、头抵泥地的怪异姿势沉沉睡去。
 
@@ -937,7 +936,7 @@ The shouts and choruses of the revellers grew fainter and fewer, and had almost 
 
 > 咱们不醉不归——不到天明绝不还家。
 
-## VII Love of the Beautiful / 七 慕美之心
+## VII Love of the Beautiful / 第七章 慕美之心
 ===Original===
 
 Early next morning I left Tolosa and travelled the whole day in a southwesterly direction. I did not hurry, but frequently dismounted to give my horse a sip of clear water and a taste of green herbage. I also called during the day at three or four estancia houses, but failed to hear anything that could be advantageous to me. In this way I covered about thirty-five miles of road, going always towards the eastern part of the Florida district in the heart of the country. About an hour before sunset I resolved to go no farther that day; and I could not have hoped to find a nicer resting place than the one now before me﻿—a neat rancho with a wide corridor supported by wooden pillars, standing amidst a bower of fine old weeping-willows. It was a calm, sunshiny afternoon, peace and quiet resting on everything, even bird and insect, for they were silent, or uttered only soft, subdued notes; and that modest lodge, with its rough stone walls and thatched roof, seemed to be in harmony with it all. It looked like the home of simple-minded, pastoral people that had for their only world the grassy wilderness, watered by many clear streams, bounded ever by that far-off, unbroken ring of the horizon, and arched over with blue heaven, starry by night and filled by day with sweet sunshine.
@@ -994,7 +993,7 @@ This was really almost too much for me, and I was powerfully tempted to jump up 
 
 “爹爹（*papita*），咱们今晚正候着安塞尔莫叔叔（Uncle Anselmo）大驾光临呢，”她柔声答道。
 
-“由着孩子去吧，红薯，”母亲打圆场道，“你又不是不知她对安塞尔莫有多着迷；每逢他登门，她总要像个女王一样盛装迎候他呢。”
+“由着孩子去吧，巴塔塔，”母亲打圆场道，“你又不是不知她对安塞尔莫有多着迷；每逢他登门，她总要像个女王一样盛装迎候他呢。”
 
 此情此景委实教我情难自禁，我心头猛然泛起一阵强烈的冲动，恨不得当场跳起来将这一家子人统统拥入怀中。这等浑然天成的赤子童心是何等甘美！毫无疑问，这片茫茫大地之上，唯有此处尚留存着远古黄金时代的最后一缕余晖，正如夕阳西沉之际，残照依恋地抚摩着某座孤绝的峰峦，而天地间其余角落早已深陷昏暗长夜。啊，命运为何偏偏引我踏入这片恬淡的阿卡迪亚（Arcadia）桃源，既然要不了多久，我便非得抽身离去，重返那劳碌争竞的沉沦人世不可？
 
@@ -1037,7 +1036,7 @@ At length, some time after supper, Margarita, to my sorrow, rose to retire, thou
 
 终于，在用罢晚餐良久之后，令我怅然若失的是，玛加丽塔起身准备安歇，临行前自然又再次祈求了叔父的赐福。待少女离席退出灶房之后，发觉不知疲倦的话匣子安塞尔莫依然精神抖擞、高谈阔论不止，我便点燃了一支雪茄，凝神洗耳恭听。
 
-## VIII Manuel, Also Called the Fox / 八 曼努埃尔，人称「狐狸」
+## VIII Manuel, Also Called the Fox / 第八章 曼努埃尔，人称“狐狸”
 ===Original===
 
 When I began to listen, it was a surprise to find that the subject of conversation was no longer the favourite one of horseflesh, which had held undisputed sway the whole evening. Uncle Anselmo was just now expatiating on the merits of gin, a beverage for which he confessed to a special liking.
@@ -1092,32 +1091,31 @@ But about suppertime Manuel came in to molest me, and sat in the kitchen with a 
 “ ‘You say well,’ he replied; ‘but I love not to dismount before checking my horse and taking my toes from the stirrups.’
 
 ===Chinese===
+“然而就在晚饭前后，曼努埃尔却登门叨扰，苦着一张丧气脸在灶房里落座，宛如一个大限将至的死囚犯。
 
-“然而就在晚饭前后，曼努埃尔却不识趣地登门叨扰，苦着一张丧气脸在灶房里落座，宛如一个大限将至的死囚犯。
+“‘倘若天命对整个人类都怒不可遏，’他说道，‘急于拿个人来杀鸡儆猴，我实在想不通为何偏偏挑中了我这样一个老实本分、籍籍无名的小人物。’
 
-“‘倘若冥冥之中天主对整个人间皆怒不可遏，’他唉声叹气道，‘急于拿个替罪羊杀鸡儆猴，我委实想不通为何偏偏挑中了我这个最温良无辜的良民！’
+“‘这有什么法子呢，曼努埃尔？’我答道，‘智者常说，上天降下灾祸原是为了咱们的益处。’
 
-“‘曼努埃尔，’我正色劝道，‘休要这般出言不逊、怨天尤人；一个连自己坐骑的毛色都记不清的糊涂汉，天主又岂会垂青看顾？’
+“‘说得是，我赞同您的话，’他说，‘我本不该心存疑虑，因为一个兵丁若敢对统帅的号令挑三拣四，那算怎么回事？可安塞尔莫，您深知我的为人，这些灾殃偏偏落在一个平生从未造孽、唯一过错只是穷了一辈子的人头上，委实叫人心酸。’
 
-“‘此话怎讲？’他愕然盘问。
+“‘秃鹰，’我说，‘向来专挑虚弱带病的下手。’
 
-“‘你方才说是九匹马，’我答道，‘然而若把那匹青灰母马肚里怀着的马驹算在内，分明就是十匹嘛。’
+“‘先是我输光了所有家当，’他接着说，‘紧接着这婆娘又染上了热病；如今我不得不信，连我这点信用也荡然无存了，因为我想借点急用的钱竟分文借不到。往日最熟识我的人，转眼间全成了陌路人。’
 
-“‘唉！’他长叹道，‘那母马瘦得皮包骨头，天晓得能不能熬到临盆产驹那一遭呢！况且，那也是你情我愿的买卖。’
+“‘人一旦落魄倒了霉，’我说，‘连野狗都要往他身上刨土。’
 
-“‘是这么个理，’我顺水推舟道，‘然而你那九匹马我全都看遍了，实不相瞒，没一匹能入得了老子的法眼。’
+“‘千真万确，’曼努埃尔说，‘自从这些横祸落到我头上，昔日那么些交情如今都哪儿去了？世上再没有比贫穷气味更难闻、更发臭的东西了，旁人一见它，无不掩面而逃，仿佛躲避一场瘟疫。’
 
-“听到这话，他整个人僵住了，一言不发直愣愣地瞪着我，仿佛天雷在他眼前炸响一般。良久，他从怀里掏出一面小铜镜——不知是哪个吉卜赛妇人送给他的玩意儿——端在眼前照了照自己的面庞，随后叹道：
+“‘你说的是实情，曼努埃尔，’我回道，‘但切莫一概而论说世人皆如此；天下生灵何其众多，谁知道你这么说会不会冤枉了某个好人呢。’
 
-“‘安塞尔莫，你是知晓我的；我生来并非丑陋可憎之辈，但在你眼里，我今日这副皮囊莫不是如同魔鬼般令人生厌？’
+“‘我这话可不是说您，’他答道，‘恰恰相反，若说有谁对我怀着恻隐之心，那便是您了；这话我不仅当着您的面说，在众人面前我也逢人便夸。’
 
-“‘你并不丑陋，曼努埃尔，’我答道，‘造化赋予你的容貌并不比旁人寒伧；然而人不可貌相，做买卖全凭眼力见识与银两说话。’
+“这些不过是场面话罢了。‘如今，’他接着说，‘纸牌逼得我不得不卖马换钱；所以我今晚特来听听您的决断。’
 
-“‘既是如此，’他凄凄惨惨地回道，‘我今夜便牵着马匹离去，自去找别的买主。’
+“‘曼努埃尔，’我说，‘你晓得我是个寡言少语、直来直去的汉子，所以你本不必绕这么些客套话，说正事之前先扯上这一大堆；你这么着，可就没把我当朋友看。’
 
-“‘你尽可请便，’我朗声道，‘门外大路宽敞，天底下的买主亦不止我一个；只是临行前，休忘了把那面小铜镜揣进怀里，免得在路上丢了。’
-
-“曼努埃尔起身走出灶房，步履蹒跚得如同一个身负重伤的汉子。我望着他的背影，心中暗想：‘狐狸啊狐狸，你这招以退为进的苦肉计，在老子面前算是白使了。’然而过了一炷香的工夫，门外又传来了马蹄声。曼努埃尔把马拴在栅栏外，再次蹑手蹑脚迈步进门。”
+“‘您说得极是，’他答道，‘可我这人向来不爱没勒住马、没把脚尖抽离马镫就贸然下鞍。’”
 
 ===Original===
 
@@ -1133,20 +1131,25 @@ But about suppertime Manuel came in to molest me, and sat in the kitchen with a 
 “ ‘I do not deny it,’ he replied. ‘But you are not one to stop your ears against reason and poverty when they speak.
 
 ===Chinese===
-
 “‘规矩本该如此，’我说，‘不过你既是来朋友家串门，大可不必把马拴在离院门这般遥远的地方。’
 
-“‘承蒙老哥金玉良言，多谢了，’他答道，‘我身上的毛病比荒原恶狼身上的斑点还要多；然而在尊重长者体面这桩礼数上，我自问从不敢有半点逾矩。我思忖再三，觉得还是该将马匹让渡给老哥；盖因这几匹良驹若落入不知好歹的粗人手里，免不了要挨皮鞭抽打受尽折磨，而老哥向来慈悲为怀，定会好生善待它们。’
+“‘承蒙美意，多谢了，’他答道，‘我身上的毛病比野猫身上的斑点还要多，但草率冒失可不在其列。’
 
-“‘这话听着还算顺耳，’我答道，‘然而慈悲归慈悲，买卖归买卖；五十银圆于我绝非小数目，非得等我好生思量一个通宵方能定夺。’
+“‘我就喜欢你这一点，’我说，‘我向来不爱像个醉汉似的见了生人就搂搂抱抱。可咱俩的交情也不是昨天才结下的，彼此早已看透了对方，直透五脏六腑和骨髓里去。既然咱们从未闹过别扭，也没说过彼此半句坏话，何必见了面反倒像生人一般呢？’
 
-“‘老哥，’他乞怜道，‘我那婆娘眼下在炕上烧得只剩下半条命，若无银两抓药，只怕熬不过明朝五更啊！’
+“‘咱们哪能说彼此的坏话呢，’曼努埃尔答道，‘因为咱俩谁也没动过害对方的念头，连做梦都不曾有过。倒是有些人对我心怀恶意，巴不得拿谎话把您的脑袋吹得像猪尿泡一样大，往我头上扣些莫须有的罪名；天晓得，他们那么顺口推到我头上的勾当，说不定正是他们自己干的。’
 
-“‘曼努埃尔，’我回绝道，‘生死由命富贵在天；药石能医假病，佛法难渡无缘。更何况，这夜深露重的当口，你纵使揣着五十银圆，又上哪儿去寻抓药的郎中？不如在此安歇一宿，明朝天明再作商榷。’
+“‘你若指的是我丢的那几头牛，’我说，‘不必为这点小事费心；那些只因自己心术不正便说你坏话的人要是听见了，准会说：瞧，还没人动过拔刀的念头呢，这厮倒先急着替自己辩解起来了。’
 
-“见我心如铁石，他自知再纠缠亦是徒劳，便长叹一声在灶坑边蜷缩下身子，翻来覆去唉声叹气，直闹腾得满屋鸡犬不宁。我索性蹬掉靴子自顾自回了卧房，把屋门紧紧闩上，合衣仰面躺倒在卧榻之上。
+“‘说得对，他们什么坏话都编得出来，’曼努埃尔说，‘所以我干脆闭口不言，反正多说无益。他们心里早已给我定了罪，而世上没人愿意落个撒谎的名声。’
 
-“列位，这当儿我便开始在脑海里细细扒拉起那笔账目。我暗自寻思：这五十银圆绝非大风刮来的横财；我若掏出这笔巨款买下这群奶油鼻，究竟是赚是赔？我的马群如今已然不小，再添上这九匹马，草场能否吃得消？随即便又琢磨起该如何筹措这笔现银：我手头现银虽有，但若全数垫付给曼努埃尔，家中的盐巴、火柴与各色度日开销又该如何支应？若要变卖牛羊变现，按唐·塞巴斯蒂安（Don Sebastian）——顺带提一句，这老啬鬼是个吃人不吐骨头的奸商——开出的那点微薄价钱，我究竟得卖掉多少头肥阉羊，方能凑齐这笔买马的亏空？”
+“‘至于我，’我说，‘我从未怀疑过你，深知你是个诚实、清醒又勤快的人。倘若你在什么事上冒犯了我，我早就当面告诉你了，我对天下人向来如此坦诚。’
+
+“‘您说的每句话我都深信不疑，’他说，‘我知道您不像旁人那样戴着假面具。正因仰仗您万事坦荡敞亮，我才为这批马登门找您；我不爱同那些给你一粒麦子却抖出一整蒲式耳糠皮的人打交道。’
+
+“‘可是曼努埃尔，’我说，‘你知道我不是金子打的，秘鲁的银矿也没留给我当遗产。你这批马要价太高了。’
+
+“‘我不否认，’他答道，‘但您向来不是个面对情理与贫苦的诉求便塞住耳朵的人。’
 
 ===Original===
 
@@ -1160,8 +1163,19 @@ My horses are my only wealth and happiness, and I have no glory but them.’
 “The idea was good. I was feeling under my pillow for the matches to strike a light when I suddenly remembered that all the grain had been given to the poultry. No matter, said I to myself, I have been spared the trouble of getting out of bed for nothing. Why, it was only yesterday, said I, still thinking about the maize, that Pascuala, the cook, said to me when she put my dinner before me, ‘Master, when are you going to buy some grain for the fowls? How can you expect the soup to be good when there is not even an egg to put in it? Then there is the black cock with the twisted toe﻿—one of the second brood the spotted hen raised last summer, though the foxes carried off no less than three hens from the very bushes where she was sitting﻿—he has been going round with drooping wings all day, so that I verily believe he is going to have the pip. And if any epidemic comes amongst the fowls as there was in neighbour Gumesinda’s the year before last, you may be sure it will only be for want of corn.
 
 ===Chinese===
+“‘我的马是我唯一的财富与欢喜，除此之外我别无荣耀。’
 
-“这正是症结之所在；然而列位好友，我绞尽脑汁也算不出个所以然来。终于，挨到半夜子时前后，我打定主意划亮蜡烛、取一穗老玉米来掐算；把剥下的玉米粒按堆码放，每一小堆代表一头阉羊的抵押银两，随后清点全部颗粒，便能对我所需的数目了然于胸。
+“‘那我就直说了，’我答道，‘明天我给你个准信，买还是不买。’
+
+“‘全凭您的意思；不过朋友，如果您今晚就同我拍板成交，我可以少算些价钱。’
+
+“‘你要是想让价，’我说，‘明天再让也不迟，今晚我还有账目要算，更有千头万绪的事要思量。’
+
+“说完这话，曼努埃尔便翻身上马离去了。外面漆黑一片还下着雨，但他走夜路寻东西向来用不着月亮或灯笼——无论是寻自家屋子，还是寻一头肥母牛，兴许也是他自家的吧。
+
+“随后我上床安歇。吹熄蜡烛后，我问自己的第一个问题是：我羊群里的肥阉羊够不够抵这批奶油鼻的价钱？接着我又问：按唐·塞巴斯蒂安（Don Sebastian）——顺带一提，那老家伙是个吝啬的骗子——给我的单价算，得卖掉多少头肥阉羊才凑得齐这笔数？
+
+“这正是症结之所在；然而列位好友，我绞尽脑汁也算不出个所以然来。终于，挨到半夜子时前后，我打定主意划亮蜡烛、取一穗老玉米来掐算；把剥下的玉米粒按堆码放，每一小堆代表一头阉羊的价钱，随后清点全部颗粒，便能对我所需的数目了然于胸。
 
 “这主意委实精妙绝伦。我正伸手在枕头底下摸索着火柴准备点火，冷不丁猛然记起：家里的玉米粒白日里早已全数喂了院里的家禽！无妨，我暗自宽慰道，倒省得老子白白下床折腾一趟。说起这玉米粒，我脑海里不由得浮现出昨日的光景——就在昨日午膳端上桌时，厨娘帕斯夸拉（Pascuala）还唠唠叨叨冲我嚷嚷：‘东家，您究竟何时才肯去置办些喂鸡的玉米？碗里的汤连半个鸡蛋都没得放，您又岂能指望汤味能鲜美？还有那只歪脚趾的黑公鸡——就是去年夏天花斑母鸡孵出的第二窝雏鸡里的那只，虽说在那灌木丛里抱窝时硬生生被狐狸叼走了整整三只母鸡——那黑公鸡整整一天都在耷拉着翅膀四处乱晃，依我看八成是要得鸡痘喉痹了。这鸡瘟要是如同前年邻舍居梅辛达大娘（Gumesinda）家那般在咱们鸡舍里闹腾开来，您且记着，全因缺了这口救命的玉米口粮！’”
 
@@ -1180,7 +1194,7 @@ And the strangest thing is, and it is quite true, though you may doubt it, for n
 
 “‘我可没说过这等浑话！’帕斯夸拉尖声反唇相讥，扯开妇道人家特有的大嗓门，‘要么是您压根没长耳朵细听我说话，要么就是您揣着明白装糊涂！我何曾说过是花斑母鸡要得鸡痘？若论方圆十里之内最肥美的母鸡，除了感念圣母玛利亚保佑之外，您全得给我磕头谢恩，正如居梅辛达大娘常夸奖的那样，若非我雷打不动一天三次给它喂剁碎的精肉，它能长这身好膘？正因如此它成天在灶房里称王称霸，连猫儿都吓得不敢进门，否则它便如疯婆子般直扑猫脸啄个痛快！可您总是鸡蛋里挑骨头倒打一耙；我方才若是提过半个字的鸡痘，说的也绝非花斑母鸡，而是那只歪脚趾的黑公鸡！’
 
-“‘去你妈的公鸡母鸡！’我气得腾地从椅上霍然而起，大吼大叫，我的耐性彻底被耗尽，这泼妇拿歪脚趾和居梅辛达大娘那一车轱辘鬼话直把我逼得发疯，‘愿恶毒的诅咒降在那个八婆头上，成天像本小报似地到处翻扯邻里的家长里短！她跑来咱们菜园借荷兰芹究竟安的什么黑心，老子心里明镜似的！当初在剪羊毛后的表弟特奥多罗（Cousin Teodoro）舞会上，老子同蒙特内格罗（Montenegro）的闺女跳舞时唱了几句调情的情歌，这八婆便到处添油加醋大肆张扬，可天地良心，老子对那姑娘连半根小手指头的兴趣都没有！’”
+“‘去你妈的公鸡母鸡！’我气得腾地从椅上霍然而起，大吼大叫，我的耐性彻底被耗尽，这泼妇拿歪脚趾和居梅辛达大娘那一车轱辘鬼话直把我逼得发疯，‘愿恶毒的诅咒降在那个八婆头上，成天像本小报似地到处翻扯邻里的家长里短！她跑来咱们菜园借荷兰芹究竟安的什么黑心，老子心里明镜似的！当初在给牛打烙印后的表弟特奥多罗（Cousin Teodoro）舞会上，老子同蒙特内格罗（Montenegro）的闺女跳舞时唱了几句调情的情歌，这八婆便到处添油加醋大肆张扬，可天地良心，老子对那姑娘连半根小手指头的兴趣都没有！’”
 
 ===Original===
 
@@ -1199,7 +1213,7 @@ Here ended Anselmo’s story, without one word about those marvellous matters he
 
 安塞尔莫的故事至此戛然而止，至于他当初口口声声要在故事里向我们展现的那些惊世骇俗的奇遇，竟连半个字也未曾吐露。它们早已被他忘到了九霄云外。随即便见他自顾自卷起了一支卷烟，我唯恐他又要借题发挥搬出某桩崭新的话头喋喋不休，连忙仓促道了声晚安，拔腿开溜逃回了自己的卧榻。
 
-## IX The Botanist and the Simple Native / 九 植物学家与淳朴乡民
+## IX The Botanist and the Simple Native / 第九章 植物学家与淳朴乡民
 ===Original===
 
 Early next morning Anselmo took his departure, but I was up in time to say goodbye to the worthy spinner of interminable yarns leading to nothing. I was, in fact, engaged in performing my morning ablutions in a large wooden bucket under the willows when he placed himself in the saddle; then, after carefully arranging the drapery of his picturesque garments, he trotted gently away, the picture of a man with a tranquil stomach and at peace with the whole world, even neighbour Gumesinda included.
@@ -1213,9 +1227,9 @@ In the course of the morning we had a visitor; a traveller who arrived on a tire
 
 说来也怪，那一夜我竟辗转难眠，尽管那位好客的女房东为我备下了一副无比柔软的锦榻——这在东岸区（Banda Orientál）委实是一桩绝无仅有的奢享，且当我一头栽进被窝时，幽深的褶皱深处并未有饥肠辘辘的吸血虫群在翘首以盼我的降临。我沉思着近旁酣睡的这群淳朴良民如田园诗般恬淡的生活与秉性；而安塞尔莫那则关于曼努埃尔与帕斯夸拉（Pascuala）前言不搭后语的荒唐故事，更教我忍不住噗嗤失笑了好几回。最后，我那如“在罡风呼啸的天穹中狂乱翻飞的秃鼻乌鸦”般四处游荡的心绪，终于安宁下来，全神贯注地思索起眼前这一绝美却悖理的存在、这一谜中之谜——白皙如玉的玛加丽塔（Margarita）。以遗传学的名义起誓，她究竟是如何降生在这等门第之中的？那珍珠般的雪肤与曼妙轻盈的身段究竟承袭自何处；那骄矜却甜美的樱唇、那连古希腊雕刻巨匠菲迪亚斯（Phidias）大概都会引为范本的精巧琼鼻；那清澈如洗、空灵剔透的蓝宝石般眸子，以及那一头若散开来便足以如绝美华服般将她周身笼罩的浓密柔顺秀发？有着这样一桩折磨着好奇脑仁的千古悬案横亘于心，天底下又有哪位哲人能合得上眼呢？
 
-当“红薯”（Batata）见我打点行装准备动身之际，他极热忱地苦留我用过早膳再走。我当即欣然应允，毕竟凡事越是从容不迫，往往越能水到渠成——尤其是在这东岸区。当地人往往直到正午才进早膳，因此我有大把的光阴可以一饱眼福，重温凝望娇美玛加丽塔的无上欢愉。
+当巴塔塔（Batata）见我打点行装准备动身之际，他极热忱地苦留我用过早膳再走。我当即欣然应允，毕竟凡事越是从容不迫，往往越能水到渠成——尤其是在这东岸区。当地人往往直到正午才进早膳，因此我有大把的光阴可以一饱眼福，重温凝望娇美玛加丽塔的无上欢愉。
 
-上午时分，舍下迎来了一位不速之客：那是个骑着疲马而至的远行客，同我的房东“红薯”略有交情，据闻早先也曾在此宅门歇足过脚。此人名叫马科斯·马科（Marcos Marcó）；年约半百，身量瘦长，面色焦黄蜡暗，须发微白，浑身污垢邋遢，穿着一身早已磨损得褴褛不堪的高乔牧人（gaucho）行头。
+上午时分，舍下迎来了一位不速之客：那是个骑着疲马而至的远行客，同我的房东巴塔塔略有交情，据闻早先也曾在此宅门歇足过脚。此人名叫马科斯·马科（Marcos Marcó）；年约半百，身量瘦长，面色焦黄蜡暗，须发微白，浑身污垢邋遢，穿着一身早已磨损得褴褛不堪的高乔牧人（gaucho）行头。
 
 ===Original===
 
@@ -1232,7 +1246,7 @@ This astonished him; and, pleased with the interest he appeared to take in the s
 
 他步履拖沓，神态松垮，脸上带着一种如饥兽般沉得住气、伺机而动且饥肠辘辘的阴鸷神情。他的目光极其狠毒锐利，我好几次抓到他在暗地里贼溜溜地细细审视我。
 
-且由着这位东岸流民同“红薯”闲话家常——我那位好客的房东出于毫无原则的善心，已然主动答应送他一匹快马换乘——我则在早膳前信步走出门外散心。在这趟漫步途中，沿着大宅所在土丘脚下的一弯细弱溪流，我觅得了一朵极其娇艳、呈娇嫩玫瑰红色的钟形野花。我小心翼翼地将其采撷下来带在身边，暗忖若是在路上恰巧撞见玛加丽塔，或许能顺手赠予佳人。待我折返宅第，只见那位过客正独自一人坐在走廊下修补他那副破烂不堪的鞍具皮带，我便凑上前去同他攀谈闲聊。一只精明的蜜蜂无论面对何等凡花，总有本领汲取到足以慰劳自己的蜜汁，是以我毫不犹豫地向眼前这个外表极不讨喜的话题对象发起了试探。
+且由着这位东岸流民同巴塔塔闲话家常——我那位好客的房东出于毫无原则的善心，已然主动答应送他一匹快马换乘——我则在早膳前信步走出门外散心。在这趟漫步途中，沿着大宅所在土丘脚下的一弯细弱溪流，我觅得了一朵极其娇艳、呈娇嫩玫瑰红色的钟形野花。我小心翼翼地将其采撷下来带在身边，暗忖若是在路上恰巧撞见玛加丽塔，或许能顺手赠予佳人。待我折返宅第，只见那位过客正独自一人坐在走廊下修补他那副破烂不堪的鞍具皮带，我便凑上前去同他攀谈闲聊。一只精明的蜜蜂无论面对何等凡花，总有本领汲取到足以慰劳自己的蜜汁，是以我毫不犹豫地向眼前这个外表极不讨喜的话题对象发起了试探。
 
 “这么说来，您是一位英国人喽，”闲扯了几句之后，他搭腔道；我自然给出了首肯的答复。
 
@@ -1265,11 +1279,11 @@ I swallowed my resentment, and when Margarita came to us, looked up into her mat
 
 闹了半天，老子在这头蠢牲口身上白白糟蹋了一朵娇花与满腹经纶！“我演过！”我颇为恼怒地回呛道；紧接着猛然想起“浓眉”当年的金玉良言，我随即冷冷地补充了一句：“而且悲剧大戏我也演得极好。”
 
-“当真如此？”他惊叹道，“那台下的看客该看得何等开怀快活啊！好啦，咱们眼下倒真能有一场大戏看个饱了，因为我瞧见那朵‘白花’正朝这边袅袅婷婷走来，要通报咱们早膳备妥啦。‘红薯’家那一铁钎肥烤牛肉，正好让咱们手中的长刀大显身手；只可惜若能再配上一盘同主人浑名一模一样、沙瓤粉糯的烤红薯，那才真叫赛神仙呢。”
+“当真如此？”他惊叹道，“那台下的看客该看得何等开怀快活啊！好啦，咱们眼下倒真能痛痛快快大干一场了，因为我瞧见那朵‘白花’正朝这边袅袅婷婷走来，要通报咱们早膳备妥啦。巴塔塔家那一铁钎肥烤牛肉，正好让咱们手中的长刀大显身手；只可惜若能再配上一盘同主人浑名一模一样、沙瓤粉糯的烤红薯，那才真叫赛神仙呢。”
 
 我强压下心头的怒火，待玛加丽塔走近身旁，我仰起脸朝着那张绝代芳华报以明媚温厚的微笑，随即起身跟随着她的轻盈步伐踱入灶房。
 
-## X Matters Relating to the Republic / 十 关乎共和国的种种事宜
+## X Matters Relating to the Republic / 第十章 关乎共和国的种种事宜
 ===Original===
 
 After breakfast I bade a reluctant goodbye to my kind entertainers, took a last longing, lingering look at lovely Margarita, and mounted my horse. Scarcely was I in the saddle before Marcos Marcó, who was also about to resume his journey on the fresh horse he had borrowed, remarked:
@@ -1334,28 +1348,27 @@ I did not relish the lies Marcos had taken upon himself to tell about me, but di
 “The government of this country is a generous one,” said the officer sarcastically, “and will pay for all the bread and cheese you will require. It will also provide you with beef.
 
 ===Chinese===
-
 反唇相讥的恶言已涌到我的唇边，然而瞥见他的面容，我却将话生生咽了回去——那副神情，宛如一头被猎犬死死围堵逼入绝境的穷途困兽。
 
-眨眼之间，骑兵们已小跑着合围上来，为首的军官拨转马头面向我，自以为一眼便能从我略显体面的行头中辨认出居高位者，傲然盘问道：
+眨眼之间，骑兵们已小跑着合围上来，为首的军官朝我开口，要查验我的护照。
 
-“列位，敢问诸位是从何方而来，又欲往何处去？”
+“我没带护照，”我答道，“我的国籍便足以护身，正如您所见，我是英国人。”
 
-“我们从杜拉斯诺辖区而来，”我答道，“正前往蒙得维的亚。”
+“那只是你的一面之词，”那人说道，“首都有英国领事，专给英国臣民签发护照以便在这国度里护身。你既没带护照，就得自食其果，怨不得旁人。在我眼里，你不过是个四肢健全的年轻人，而共和国正缺这样的人手。你说话的口音也像是在这片天空下生养的。你必须跟我们走。”
 
-“可有路引通关文牒？”
+“我绝不跟你们走，”我回道。
 
-“并无文牒，”我回道，“我乃是英国人，自认在这片土地上可行走自如，无需劳什子通牒。”
+“老爷，千万别这么说，”马科斯开口道，他语气和神态的骤变令我大吃一惊，“您知道，一个月前我就提醒过您，不带护照离开蒙得维的亚太冒失了。这位军官不过是奉命行事；不过，他也该看得出我们所言非虚。”
 
-“英国人！”军官冷哼一声，将我上下打量了一番，“如今哪怕是美洲鸵，身上若无印信也休想乱跑。至于此人，”他转头打量着马科斯，“显见得是位东岸同胞。你唤作甚名讳，又是何等营生？”
+“噢！”军官转向马科斯惊叹道，“这么说，我猜你也是个没带护照的英国人喽？为了更保险起见，你至少该给自己配上一对瓷蓝色的眼珠和一把黄胡子呀。”
 
-“我叫马科斯·马科，”我那同伴答道，“乃是侍奉这位外国老爷的仆佣差役。”
+“我不过是个贫苦的本地人，”马科斯毕恭毕敬地说，“这位年轻的英国老爷是来物色买牧场的，我从首都随行伺候。我们动身前太大意，忘了领护照。”
 
-“当真如此？”军官冷笑道，“好一个体面阔绰的外国老爷，随身伺候的仆役却生着一副大盗的骨相！依我看，你倒更像个从大营里开了小差的逃兵。至于这位老爷，若真如你所言那般尊贵，盘缠细软想必极为丰厚吧？”
+“那这么说，这位年轻人兜里自然揣着大把现钱喽？”军官说。
 
-“我手头并无多余银两，”我直言不讳地插话道，暗想自己还不至于蠢到揣着大把金银在东岸区这等险地招摇过市，“不过是刚好够支付抵达目的地之前的干酪面包口粮罢了。”
+我实在不喜欢马科斯自作主张替我编造的这套谎话，却又拿不准当场拆穿会招来什么后果。于是我便答道，我还不至于蠢到随身揣着大把银钱在东岸区这样的地方赶路。“身上带的钱，差不多也就够买抵步之前的面包和奶酪罢了，”我补充道。
 
-“本共和国的大统领宽仁慷慨得很，”军官皮笑肉不笑地讥讽道，“诸位往后所需的干酪面包，自有国库替诸位包圆；此外，每日的肥牛肉也管够。”
+“本国政府慷慨得很，”军官皮笑肉不笑地讥讽道，“你需要的所有面包和奶酪都由政府包圆，还会管够牛肉。”
 
 ===Original===
 
@@ -1535,7 +1548,7 @@ He jumped up, and, seizing my hand, wrung it till I almost screamed with pain.
 
 我略带矜持冷淡地将手缓缓抽回；即便是一位天生的老练外交家，手段也未必能拿捏得比此刻更为精妙绝伦。
 
-“夫人，”我故作正色道，“您这是在拿在下寻开心了。方才您已然施以大恩救了我一命，如今难道连这等区区举手之劳的小事也要拂逆我的恳求吗？令尊大人纵使再是雷霆万钧的暴君，只要神不知鬼不觉，您自然能成全此事！且容我去替可怜的马科斯解开木枷，我以人格名誉向您起誓，法官大人定然至死也不会听到半点风声，盖因明朝清晨天色未明、赶在他爬出卧榻之前，我必定早已赶去重新把锁扣得严严实实。”
+“夫人，”我故作正色道，“您这是在拿在下寻开心了。方才您已然施以大恩救了我一命，如今难道连这等区区举手之劳的小事也要拂逆我的恳求吗？您丈夫纵使再是雷霆万钧的暴君，只要神不知鬼不觉，您自然能成全此事！且容我去替可怜的马科斯解开木枷，我以人格名誉向您起誓，法官大人定然至死也不会听到半点风声，盖因明朝清晨天色未明、赶在他爬出卧榻之前，我必定早已赶去重新把锁扣得严严实实。”
 
 “那我又能讨得何等赏赐呢？”她眼波流转，再一次将那只温软的肥手覆在了我的手上。
 
@@ -1560,7 +1573,7 @@ The fellow was overdoing it a little, I thought; then, when I had seen him safel
 
 这家伙未免演得有些用力过猛了吧，我心中暗忖；随后，待我亲眼目睹他被牢牢锁回屋内之后，我迈着沉缓而深思的步履，一步步踱回了那间依旧弥散着油烟的灶房。
 
-## XI The Woman and the Serpent / 十一 妇人与长蛇
+## XI The Woman and the Serpent / 第十一章 妇人与长蛇
 ===Original===
 
 I walked thoughtfully back, because, after rendering that unimportant service to Marcos, I began to experience sundry qualms of conscience and inward questionings concerning the strict morality of the whole proceeding. Allowing that I had done something very kind, charitable, and altogether praiseworthy in getting the poor fellow’s unfortunate feet out of the stocks, did all that justify the cajolery I had practised to attain my object? Or, to put it briefly in the old familiar way: Does the end sanctify the means? Assuredly it does in some cases, very easy to be imagined. Let us suppose that I have a beloved friend, an ailing person of a nervous, delicate organisation, who has taken it into his poor cracked brains that he is going to expire at the stroke of twelve on a given night. Without consulting the authorities on ethical questions, I should, in such a case, flit about his room secretly manipulating his timepieces, till I had advanced them a whole hour, and then, just before the stroke of midnight, triumphantly produce my watch and inform him that death had failed to keep the appointment. Such an acted lie as that would weigh nothing on the conscience of any man. The fact of the matter is, the circumstances must always be considered and every case judged on its own particular merits. Now, this affair of getting the key was not one for me to judge, since I had been a chief actor in it, but rather for some acute and learned casuist. I therefore made a mental note of it, with the intention of putting it impartially before the first person of that description I should meet. Having thus disposed of a troublesome matter, I felt greatly relieved in mind, and turned into the kitchen once more. I had scarcely sat down, however, before I round that one disagreeable consequence of my performance﻿—the fat señora’s claim on my undying devotion and gratitude﻿—had yet to be faced. She greeted my entrance with an effusive smile; and the sweetest smiles of some people one meets are less endurable than their black looks. In self-defence I assumed as drowsy and vacant an expression as I could summon on the instant to a countenance by nature almost too ingenuous.
@@ -1596,20 +1609,17 @@ The wretched little Juez, when I spoke to him, put me off with a number of vague
 When he rode away he left me sitting on the gate, feeling very much disgusted, and almost wishing that, like Marcos Marcó, I had run away during the night. Never had I taken so sudden and violent a dislike to anything as I then and there did to that estancia, where I was an honoured, albeit a compulsory guest. The hot, brilliant morning sunshone down on the discoloured thatch and mud-plastered walls of the sordid-looking building, while all about wherever I cast my eyes they rested on weeds, old bones, broken bottles, and other rubbish﻿—eloquent witnesses of the dirty, idle, thriftless character of the inmates. Meanwhile my sweet, angelic child-wife, with her violet eyes dim with tears, was waiting for me far away in Montevideo, wondering at my long absence, and even now perhaps shading her face with her lily hand and looking out on the white dusty road watching for my arrival!
 
 ===Chinese===
-
 “出了这档子祸事，我心头实乃怒不可遏。”
 
-“你莫非真以为我会在意他逃去何方不成？”她噗嗤失笑道，“为了我的心肝宝贝，倘若我有这通天彻地的权柄，我恨不得把这整个东岸区（Banda）所有大牢的铁门统统敞开呢！”
+“你以为我在乎他逃跑吗？”她咯咯笑道，“为了你，好朋友，我要是有那份权柄，巴不得把东岸区所有监狱的大门统统敞开呢。”
 
-“啊，夫人这般谬赞委实令在下受宠若惊！然而我如今必须立刻向法官大人亲自陈情，坦承是因我的过失才导致了犯人的脱逃。”
+“啊，您真会恭维！不过我现在得去找您丈夫，听听他打算怎么处置这个压根没打算逃跑的囚犯。”
 
-“你若胆敢这般胡来，那便休怪奴家无情了！”她闻言勃然大怒，厉声恐吓道，“费尔南多早已骑着快马去往大营，天晓得何时方能还家；而你眼下乃是奴家的囚徒，由我全权看管。先生，你休想走出这道大门半步，即便跨出门槛，老娘麾下的牛仔也非得把你捆成粽子扔回草料棚不可！”
+借着这个由头，我从她身边脱了身。
 
-说罢，这位夫人气鼓鼓地一甩罗裙，迈着沉重如地动山摇的步履扬长而去。我走出屋外，倚在大门栏杆上，望着远方空旷坦荡的平原，心中不由得泛起一阵凄楚与悲愤。我究竟造了何等孽障，竟教我落入这样一个肥硕女巨魔的魔爪之中！那干瘦刻薄的法官至少尚能以律法与规矩为辞，而这个女人却全然凭着一腔荒唐肉麻的欲念行事。正当我在栅栏上晃荡着双腿、无所适从之际，只见那位夫人换了一身花枝招展的锦绣衣裙款款踱出大宅，面带春风地朝我直奔而来。
+当我找到那个可怜的小法官说话时，他用一大堆空洞含糊的官话敷衍我，满嘴都是什么自己责任重大、职能特殊、共和国局势未稳——仿佛这国家曾经或将来有过半点安稳的时候似的！随后他翻身上马，径直骑往拉斯奎瓦斯，把我独自留给了那个可怕的女人；我由衷相信，他这么做不过是在执行妻子的密令。临走前他给我的唯一宽慰，是答应当天会就我的事给本区司令官（Commandante）捎去一封公函，结果多半是把我移交给那位长官发落。在此期间，他客气地请我把这所宅子和里面的一切都当成自家之物随意使用。这个被蒙在鼓里的可怜小老头自然无意把他的胖妻子往我怀里推；但我毫不怀疑，这些殷勤客套话正是她暗中授意的，兴许她还告诉他，善待这位“英国百万富翁”绝不会吃亏。
 
-“心肝宝贝，”她娇滴滴地唤道，“何必整日里这般闷闷不乐？今日阳光明媚，微风和煦，不如陪奴家去溪谷草甸（*cañada*）散散步、采采野花如何？”
-
-为了免受更深重的肉麻纠缠，我只得硬着头皮从栏杆上跳下，默默跟随着她那庞大如山的尊躯朝草甸缓步踱去。
+他骑马离去后，留下我坐在院门栅栏上，满心厌恶，几乎巴不得昨夜自己也像马科斯·马科那样逃之夭夭。我平生从未像那一刻一样，如此骤然且强烈地厌恶过任何事物——那座我身为贵客实则囚徒的破败庄园。炽烈刺眼的晨光照在脏污褪色的茅草屋顶和泥灰墙面上，举目四望，入眼尽是杂草、旧骨头、碎酒瓶和其他垃圾——无一不雄辩地昭示着这户人家的肮脏、懒惰与败家。与此同时，我那温柔如天使的小妻子，正远在蒙得维的亚泪眼婆娑地盼着我，诧异我何以久出未归，此刻兴许正举起纤手遮在眉前，凝望着尘土飞扬的白色大路，守望我的归来！
 
 ===Original===
 
@@ -1623,14 +1633,21 @@ I said I would gladly do so, and thanked her for the permission; then she immedi
 Her fright had been caused by a pretty little snake, about eighteen inches long, which she had seen gliding away at her feet. And no wonder it glided away from her with all the speed it was capable of, for how gigantic and deformed a monster that fat woman must have seemed to it!
 
 ===Chinese===
+我被迫在此枯坐，无所事事地在栅栏门上晃荡着双腿，全因那个可恶的肥女人一时兴起硬要把我留在身边！我气得发狂，猛地从栅栏上一跃而下，脱口爆出一句绝不宜入体面人耳的粗话，吓得我的女房东也跟着一跳、发出一声尖叫——原来她（真该死！）正巧站在我身后。
 
-我被迫在此枯坐，无所事事地在栅栏门上晃荡着双腿，全因那个该死的肥女人不知发了哪门子疯、硬要把我强留在她裙裾边上！心头的义愤直逼得我发狂，我猝然从栅栏上一跃而下，口中爆发出了一句绝非体面人耳根所能容受的恶毒诅咒。随后，我信步穿过草滩，朝着大宅后方一条被青草覆盖的浅洼溪谷踱去。溪谷两岸盛开着成片野花，芳香四溢；然而在我满腔的郁愤之中，天地间最娇艳的繁花也引不起我半点兴致。
+“圣徒保佑！”她定下神来笑道，“什么事让你吓了我这么一大跳？”
 
-不多时，一阵沉重粗浊的喘息声自后方幽幽袭来，我心头猛然一紧，自知大难临头。果不其然，那位胖夫人正气喘吁吁地拖着她那庞大如山的尊躯一路小跑追赶而至，脸上堆满了令人肉麻作呕的甜腻笑靥。
+我为自己方才出言不逊致了歉，随后说道：“夫人，我是个精力充沛的年轻人，习惯每天大量活动，眼下像只泥岸上的乌龟似的枯坐在这儿晒太阳，实在憋得发慌。”
 
-“啊，淘气鬼，”她娇嗔地埋怨道，“走得这般飞快，也不知等等人家！你瞧我特意为你采来的这些花儿——”
+“那您何不去散散步呢？”她关切地说。
 
-正当她扬起肥手向我展示手中采撷的雏菊之际，异变骤生！在她前方的乱草丛中，猝然盘踞着一条约莫三英尺长的小花蛇；这可怜的小生灵原本正趴在温热的泥地上安享夏日的暖阳，冷不丁见一座肉山如泰山压顶般轰然碾压而至，惊骇之下，它以周身所能爆发出的全部力气，疯狂在乱草中扭动逃窜——试想在那小长虫的眼里，眼前这位如移动肉丘般的巨硕妇人，该是何等畸形可怖的遮天妖孽啊！
+我答道求之不得，并谢过她的准许；不料她立刻提出要陪我同去。我颇不怜香惜玉地推辞说我步子快，又提醒她日头太毒，心里还恨不得补上一句她实在太胖。她却答道不要紧，像我这样懂礼数的人自然懂得迁就同伴的步速。实在甩不掉她，我只得闷闷不乐地动身散步，这位体态臃肿的夫人则大汗淋漓、毫不动摇地紧跟在我身旁迈步前行。小路领着我们走下了一片小小的溪谷草甸（*cañada*），那里地面湿润，长满各色秀美的野花和羽毛般的柔草，离开庄园大宅周围焦黄干裂的泥地来到此处，令人倍感神清气爽。
+
+“你似乎很爱花呀，”同伴说道，“让我帮你一起采吧。花束扎好了，你打算送给谁呢？”
+
+“夫人，”我被她琐碎的絮叨烦透了，“我要把它送给——”我差点就脱口说出“送给魔鬼”，就在这时，她发出一声刺耳的尖叫，猛地打断了我嘴边这句无礼的话。
+
+把她吓成这样的，是一条约莫十八英寸长的漂亮小蛇，她瞧见它正从自己脚边滑走。难怪它使出浑身解数飞快逃窜——在这小生灵眼里，那位肥硕的妇人该是多么庞大畸形的怪物啊！
 
 ===Original===
 
@@ -1727,7 +1744,7 @@ The silence that had fallen on the wood continued, and at last, unable to bear t
 
 ===Chinese===
 
-树林中笼罩的寂静持续弥漫，最终我按捺不住心头的悬疑与紧张，手里紧握左轮手枪，蹑手蹑脚地朝着声源方向摸索前进。我放轻脚步，在密密匝匝的灌木与丛林间穿行，终于望见了一片约莫两三百码（200 到 300 码）宽、杂草丛生的开阔空地。在空地靠近一侧林缘处，我惊异地瞧见约有十二三个男孩聚在一处，年纪大约都在 10 到 15 岁之间，一个个全都肃立不动。其中一个孩子手里握着号角，所有人头上都缠系着红头巾或是红布条。正当我蜷伏在草木掩映之后屏息窥视之时，空地对侧陡然响起了一声刺耳的号音，另一群头上裹着白布的男孩破林而出，嘴里狂呼着“万岁！”与“处死！”，直奔空地中央冲杀而来。那帮红头巾再次吹响号角，毫无惧色地迎面扑向来敌。当两路人马逼近之际，各自带头的大个子男孩不时回头，配合种种夸张狂野的手势向随从们大声呼喝，显然是在鼓舞士气，紧接着，更令我目瞪口呆的一幕发生了——他们竟齐刷刷拔出了长刀，正是当地骑手们惯常佩带的那种长刃，发疯似地猛撞在一处。刹那间，他们混战成一团，口中迸发出骇人听闻的凄厉尖嚎，挥舞的长刀在耀目烈日下寒光四射。这场激战厮杀得这般惨烈凶猛，转眼之间，除了三个佩戴红标识的男孩之外，所有参战的孩子全都直挺挺横卧在草丛之中。这三个杀气腾腾的小恶棍中的一个随即一把抢过号角，吹出了一通洋洋得意的得胜号音，其余两人则在一旁尖叫着“万岁！”与“处死！”以相呼应。正当他们得意忘形之际，一名头裹白巾的男孩挣扎着爬起身来，顺手抄起一把长刀，以孤注一掷的绝大勇气朝着那三名红党冲杀过去。若非亲眼所见的惨景将我震得目瞪口呆、浑身僵直，我当时定会飞奔上前助这孤勇的少年一臂之力；然而只是一眨眼的工夫，三个对手已然一拥而上，将他狠狠按倒在地。
+树林中笼罩的寂静持续弥漫，最终我按捺不住心头的悬疑与紧张，手里紧握左轮手枪，蹑手蹑脚地朝着声源方向摸索前进。我放轻脚步，在密密匝匝的灌木与丛林间穿行，终于望见了一片约莫两三百码宽、杂草丛生的开阔空地。在空地靠近一侧林缘处，我惊异地瞧见约有十二三个男孩聚在一处，年纪大约都在 10 到 15 岁之间，一个个全都肃立不动。其中一个孩子手里握着号角，所有人头上都缠系着红头巾或是红布条。正当我蜷伏在草木掩映之后屏息窥视之时，空地对侧陡然响起了一声刺耳的号音，另一群头上裹着白布的男孩破林而出，嘴里狂呼着“万岁！”与“处死！”，直奔空地中央冲杀而来。那帮红头巾再次吹响号角，毫无惧色地迎面扑向来敌。当两路人马逼近之际，各自带头的大个子男孩不时回头，配合种种夸张狂野的手势向随从们大声呼喝，显然是在鼓舞士气，紧接着，更令我目瞪口呆的一幕发生了——他们竟齐刷刷拔出了长刀，正是当地骑手们惯常佩带的那种长刃，发疯似地猛撞在一处。刹那间，他们混战成一团，口中迸发出骇人听闻的凄厉尖嚎，挥舞的长刀在耀目烈日下寒光四射。这场激战厮杀得这般惨烈凶猛，转眼之间，除了三个佩戴红标识的男孩之外，所有参战的孩子全都直挺挺横卧在草丛之中。这三个杀气腾腾的小恶棍中的一个随即一把抢过号角，吹出了一通洋洋得意的得胜号音，其余两人则在一旁尖叫着“万岁！”与“处死！”以相呼应。正当他们得意忘形之际，一名头裹白巾的男孩挣扎着爬起身来，顺手抄起一把长刀，以孤注一掷的绝大勇气朝着那三名红党冲杀过去。若非亲眼所见的惨景将我震得目瞪口呆、浑身僵直，我当时定会飞奔上前助这孤勇的少年一臂之力；然而只是一眨眼的工夫，三个对手已然一拥而上，将他狠狠按倒在地。
 
 ===Original===
 
@@ -1757,7 +1774,7 @@ On emerging from the forest I found the adjacent plain covered with cattle quiet
 ===Chinese===
 
 然而四周不见人影，也不闻声响，眼见天色渐晚，我又腹中饥馁、干渴难耐，便决定动身去寻一处人家投宿。
-走出树林时，我发现临近的平原上落满了悠然啃草的牛群。任何企图穿过牛群的尝试都无异于自寻死路，因为这些半野性的牲口一旦在开阔平原上逮住下了马的人类，便定会向昔日的主人施以疯狂的报复。它们正从河畔的方向一路漫步过来，慢腾腾地擦着林缘啃食青草，我只得决定暂且潜伏在隐蔽处，等它们走过去再动身。我坐下身竭力保持耐心，可这帮畜生却丝毫不见匆忙，如蜗牛爬行般顺着林边磨磨蹭蹭。直到大约 6 点钟光景，最后一批掉队的牛只才算挪开，我这才壮着胆子走出藏身之处；此时我饥肠辘辘如饿狼一般，唯恐在寻得人烟之前便被黑夜截在荒原上。林子已经被我甩在身后半英里（0.5 英里）开外，我步履匆匆地朝着伊河（Yí 河）河谷的方向赶路，正翻过一座小丘岗时，猛然瞥见一头公牛正卧在草地上静静反刍。糟心的是，那头牲口同时发现了我，当即霍然立起身来。依我看，它大概只有 3 到 4 岁光景，而这般年纪的公牛往往比上了岁数的更具杀伤力；因为它既凶残狂暴，又远比老牛灵捷敏捷。附近毫无任何藏身依托，我心知肚明拔腿狂奔只会让险境雪上加霜，于是端详了它片刻后，我只得装出一副气定神闲、若无其事的模样继续往前迈步；但它显然不吃这一套，开始在后头尾随追赶。于是，在我有生之年头一遭——我也虔诚祈求这是最后一遭——我被迫采取了高乔牧人（gaucho）惯用的伎俩：整个人面朝下扑倒在地，趴在那里装死。这是一种既憋屈又凶险的权宜之计，但在我所处的绝境之下，却是唯一有一线希望逃脱惨死厄运的生路。不过片刻工夫，我便听到了它沉重的践踏脚步声，紧接着感觉它将我周身上下嗅了个遍。随后，它试图把我翻转过来，我猜是想端详我的面孔，好在未能得逞。
+走出树林时，我发现临近的平原上落满了悠然啃草的牛群。任何企图穿过牛群的尝试都无异于自寻死路，因为这些半野性的牲口一旦在开阔平原上逮住下了马的人类，便定会向昔日的主人施以疯狂的报复。它们正从河畔的方向一路漫步过来，慢腾腾地擦着林缘啃食青草，我只得决定暂且潜伏在隐蔽处，等它们走过去再动身。我坐下身竭力保持耐心，可这帮畜生却丝毫不见匆忙，如蜗牛爬行般顺着林边磨磨蹭蹭。直到大约 6 点钟光景，最后一批掉队的牛只才算挪开，我这才壮着胆子走出藏身之处；此时我饥肠辘辘如饿狼一般，唯恐在寻得人烟之前便被黑夜截在荒原上。林子已经被我甩在身后半英里开外，我步履匆匆地朝着伊河（Yí 河）河谷的方向赶路，正翻过一座小丘岗时，猛然瞥见一头公牛正卧在草地上静静反刍。糟心的是，那头牲口同时发现了我，当即霍然立起身来。依我看，它大概只有 3 到 4 岁光景，而这般年纪的公牛往往比上了岁数的更具杀伤力；因为它既凶残狂暴，又远比老牛灵捷敏捷。附近毫无任何藏身依托，我心知肚明拔腿狂奔只会让险境雪上加霜，于是端详了它片刻后，我只得装出一副气定神闲、若无其事的模样继续往前迈步；但它显然不吃这一套，开始在后头尾随追赶。于是，在我有生之年头一遭——我也虔诚祈求这是最后一遭——我被迫采取了高乔牧人（gaucho）惯用的伎俩：整个人面朝下扑倒在地，趴在那里装死。这是一种既憋屈又凶险的权宜之计，但在我所处的绝境之下，却是唯一有一线希望逃脱惨死厄运的生路。不过片刻工夫，我便听到了它沉重的践踏脚步声，紧接着感觉它将我周身上下嗅了个遍。随后，它试图把我翻转过来，我猜是想端详我的面孔，好在未能得逞。
 
 ===Original===
 
@@ -1793,8 +1810,8 @@ He was a tall, well-made, but rather fierce-looking gaucho, with keen black eyes
 
 ===Chinese===
 
-我发疯似地大喊：“圣母颂（Ave Maria）！”随即左轮手枪在手，严阵以待准备应战；可当它们逼近到足够我看清由八到十只（8 到 10 只）黄色的獒犬般巨兽组成的犬群时，我的勇气顿时荡然无存，转身没命逃向牲畜圈，出于极度的恐惧，我以超越野猫的敏捷纵身攀上一根木桩，爬到了它们够不着的高处。在群犬于我脚下狂暴吠叫的夹击中，我扯着喉咙一遍遍高呼“圣母颂”——在这些笃信宗教的纬度，行客靠近生人宅第时理当如此循礼通报。过了好一阵，男人们才走上前来——一共四个人——盘问我是何许人、在此意欲何为。我自报了家门，接着询问眼下是否可以安全落地。男主人心领神会，挥手将那些忠心耿耿的护卫赶走，我这才从那令人叫苦不迭的木桩栖身处滑了下来。
-他是一位身材高大、体魄健硕却面相颇为凶悍的高乔牧人（gaucho），生着一双锐利的黑眼睛和一部浓密的黑络腮胡。他对我似乎颇有戒心——这在当地土著的宅第中极不寻常——连珠炮似地盘问了许多刨根问底的细节；最后，虽然态度仍有些勉强，他还是邀我进了厨房。厨房的大房间中央，高高筑起的泥土炉灶里正燃着一簇欢快跳跃的熊熊柴火，旁边围坐着一位白发苍苍的老妪；一位身材高挑、肤色黝黑、身着紫裙的中年妇人——此乃男主人的妻子；一位年约十六岁（16 岁）、面色苍白却容貌标致的年轻姑娘，还有一个小女童。当我落座后，主人又开始连环盘问；不过他为此向我致歉，解释说我徒步登门的情形实在过于匪夷所思。我便如实相告自己是如何在林子里丢了坐骑、马鞍和雨披（poncho），随后又细述了我与那头凶牛的狭路相逢。他们全都面色凝重地听着，但我敢打包票，在他们眼里这出遭遇简直比滑稽戏还要精彩。宅院的主人兼我的审问者唐·辛福里亚诺·阿尔代（Don Sinforiano Alday）非要我脱下外衣，好查验公牛蹄子在我胳膊和双肩上留下的片片淤青。即便看过了伤痕，他仍急于探听关于我的更多底细，为了安抚他的疑心，我简明扼要地交代了自己在该国的几段历险，一直讲到我同马科斯·马科一同被捕，以及那位巧舌如簧的绅士是如何从治安官的大宅中金蝉脱壳的。
+我发疯似地大喊：“圣母颂（Ave Maria）！”随即左轮手枪在手，严阵以待准备应战；可当它们逼近到足够我看清由八到十只黄色的獒犬般巨兽组成的犬群时，我的勇气顿时荡然无存，转身没命逃向牲畜圈，出于极度的恐惧，我以超越野猫的敏捷纵身攀上一根木桩，爬到了它们够不着的高处。在群犬于我脚下狂暴吠叫的夹击中，我扯着喉咙一遍遍高呼“圣母颂”——在这些笃信宗教的纬度，行客靠近生人宅第时理当如此循礼通报。过了好一阵，男人们才走上前来——一共四个人——盘问我是何许人、在此意欲何为。我自报了家门，接着询问眼下是否可以安全落地。男主人心领神会，挥手将那些忠心耿耿的护卫赶走，我这才从那令人叫苦不迭的木桩栖身处滑了下来。
+他是一位身材高大、体魄健硕却面相颇为凶悍的高乔牧人（gaucho），生着一双锐利的黑眼睛和一部浓密的黑络腮胡。他对我似乎颇有戒心——这在当地土著的宅第中极不寻常——连珠炮似地盘问了许多刨根问底的细节；最后，虽然态度仍有些勉强，他还是邀我进了厨房。厨房的大房间中央，高高筑起的泥土炉灶里正燃着一簇欢快跳跃的熊熊柴火，旁边围坐着一位白发苍苍的老妪；一位身材高挑、肤色黝黑、身着紫裙的中年妇人——此乃男主人的妻子；一位年约十六岁、面色苍白却容貌标致的年轻姑娘，还有一个小女童。当我落座后，主人又开始连环盘问；不过他为此向我致歉，解释说我徒步登门的情形实在过于匪夷所思。我便如实相告自己是如何在林子里丢了坐骑、马鞍和雨披（poncho），随后又细述了我与那头凶牛的狭路相逢。他们全都面色凝重地听着，但我敢打包票，在他们眼里这出遭遇简直比滑稽戏还要精彩。宅院的主人兼我的审问者唐·辛福里亚诺·阿尔代（Don Sinforiano Alday）非要我脱下外衣，好查验公牛蹄子在我胳膊和双肩上留下的片片淤青。即便看过了伤痕，他仍急于探听关于我的更多底细，为了安抚他的疑心，我简明扼要地交代了自己在该国的几段历险，一直讲到我同马科斯·马科一同被捕，以及那位巧舌如簧的绅士是如何从治安官的大宅中金蝉脱壳的。
 
 ===Original===
 
@@ -1808,17 +1825,21 @@ I rose, not very cheerfully, I must say, from my comfortable seat before the fir
 “Follow me this way﻿—quick,” exclaimed my impatient conductor; but just as I reached the door about a dozen mounted men dashed up close to us and burst forth in a perfect storm of yells. Instantly all those who were in the kitchen sprang to their feet uttering loud exclamations and looking greatly excited. Then came from the mounted men another wild outburst as they all yelled together, “*Viva el General Santa Coloma﻿—viv‑a.
 
 ===Chinese===
+这一番话把所有人都逗乐了，刚才我看见骑马赶来的那三个人似乎只是碰巧路过的访客，此刻也变得极为亲善，频频把他们随身带来的朗姆酒瓶递给我喝。
 
-这一番话把所有人都逗乐了，刚才我看见骑马赶来的那三个人似乎只是碰巧路过的访客，此刻也变得极为亲善，连连向我打听起圣科洛马（Santa Coloma）家族的事情，在他们看来，我与这显赫家族似乎颇有渊源。
-从他们随后的交谈中，我察觉他们所有人都对现政权抱有极大的敌意，认定蒙得维的亚的当权者纯粹是一帮残害他们的将领、窃夺了整个国家的无耻恶徒。
-不多时，一大块烤肉（asado）端了上来，我们全都用手指抓着大快朵颐，女人们则恭立一旁，直到我们酒足饭饱后才来收拾残羹冷炙。晚饭过后，阿尔代递给我一盅马黛茶（maté），递茶时说道：“先生，还望您莫怪寒舍礼数不周。我们都是穷苦人家，全家上下就只有这么一根吸管（bombilla），喝葡萄酒连个像样的杯盏都没有。我们既无面包，也无食盐，因为我们生活在这荒原之中，世道又这般艰难。但是，先生，我们这里牛羊肉管够，旷野上的劲风向来最催食欲。”
-我向他保证，自己平生从未吃过如此痛快的大餐，随即请教他所谓荒原究竟所指何意，因为放眼望去四处分明牛马成群。
-“唉，先生，”他叹了口气答道，“牛马再多，若是荒无人烟又有何用？在这鬼地方，方圆 3 里格之内总共也只有两户邻舍。”
-“可今夜贵府不是来了贵客吗？”我顺口说道。
-“不错，”他答道，“而且我们还在等候其他几位朋友，他们此番前来是要与我共商关乎存亡的大计。实不相瞒，我眼下就正候着他们登门，可倘若有外人在场，我们谈起紧要密事来怕是难以推心置腹。”
-“既然您有所不便，您瞧着把我安置在府上哪间屋子合适，我全凭尊便，”我顺水推舟道。
-说老实话，要我从暖烘烘的炉火旁恋恋不舍地站起身来跟着他向外走，心里确实老大不乐意；就在此时，一阵急促如雷的马蹄奔腾声撞入了我们的耳鼓。
-“快跟我往这边走——动作要快！”急躁的引路人催促道；但还没等我跨出门槛，大约十二名骑手已风驰电掣般纵马冲到了门前，爆发出狂风暴雨般的嘶声呐喊。刹那间，厨房里的所有人全都霍然起身，嘴里发出阵阵激动的惊呼，个个神情亢奋异常。紧接着，那帮骑兵中再次迸发出一声狂乱的怒吼，所有人异口同声地狂呼道：“圣科洛马将军万岁——万——
+喝了半个钟头的马黛茶与朗姆酒后，我们坐下来享用了一顿丰盛的晚餐，有烤的、煮的牛肉和羊肉，还有一大盆一大盆调味鲜美的肉汤用来下饭。我吃下去的肉量惊人，事实上跟在座任何一个高乔人都不相上下；对于一个英国人而言，一顿能吃下高乔人那样的分量，委实是一桩值得夸耀的壮举。晚饭过后，我点燃一支雪茄背靠墙壁，同时享受着种种美妙的滋味——温暖、歇息、饱腹之感，以及那位挚友兼慰藉者——神圣烟草——散发出的微妙芬芳。与此同时，屋子另一头，我的房东正低声同其他几个人交谈。他们偶尔投向我这边的目光似乎表明，他们对我仍怀有几分戒心，或者正在商议某些不便让外人听见的要紧大事。
+
+终于，阿尔代站起身来对我说道：“先生，您若是准备安歇了，我现在便带您去另一间屋子，那里有些毡毯和雨披，您可以用来铺床。”
+
+“如果我留在这里不妨碍诸位，”我回道，“我倒宁愿留在火炉边抽抽烟。”
+
+“先生，您瞧，”他说，“我约了几位邻里好友，他们正要来同我商议要紧大事。我眼下就在等他们赶到，有外人在场，我们谈起自己的事情来恐怕不大方便畅所欲言。”
+
+“既然您这么希望，您觉得把我安置在屋里哪一处合适，我都听凭安排，”我答道。
+
+说实话，要我从炉火旁舒适的座位起身跟他走，心里并不怎么痛快；就在这时，一阵急促的马蹄奔腾声传进了我们的耳朵。
+
+“快跟我往这边走——动作要快！”急躁的引路人催促道；但还没等我跨出门槛，大约十二名骑手已风驰电掣般纵马冲到了我们近前，爆发出狂风暴雨般的嘶声呐喊。刹那间，厨房里的所有人全都霍然起身，嘴里发出阵阵激动的惊呼，个个神情亢奋异常。紧接着，那帮骑兵中再次迸发出一声狂乱的怒吼，所有人异口同声地狂呼道：“圣科洛马将军万岁——万——
 
 ===Original===
 
@@ -1838,7 +1859,7 @@ Alday became furious. “Speak, madmen!” he shouted; “tell me, in God’s na
 “弟兄们，你们都疯了吗！”他厉声质问道，“难道没瞧见这儿坐着一个生面孔？若是没出什么天大的新变故，你们这般鬼哭狼嚎究竟是何用意？”
 这番发作引来新来者一阵哄堂大笑，紧接着他们又爆发出震耳欲聋的呼喊：“圣科洛马万岁！”
 阿尔代怒火中烧。“说话呀，你们这帮疯子！”他狂吼道，“看在上帝的分上，快告诉我究竟发生了何事——难道你们想用轻率冒失把一切大计彻底毁掉吗？”
-“听好了，阿尔代，”其中一人朗声答道，“听完你就明白我们何须惧怕生人在场！乌拉圭的救星、祖国的救主、即将把我们从红党（Colorado）刺客与强盗魔爪下解救出来的圣科洛马——圣科洛马将军回来了！他此刻就在我们中间；他已一举拿下了伊河磨坊镇（El Molino del Yí），向蒙得维的亚的无耻伪政权高高举起了起义的大旗！圣科洛马万
+“听好了，阿尔代，”其中一人朗声答道，“听完你就明白我们何须惧怕生人在场！乌拉圭的救星、祖国的救主、即将把我们从红党（Colorado）刺客与强盗魔爪下解救出来的圣科洛马——圣科洛马将军回来了！他此刻就在我们中间；他已一举拿下了伊河畔的埃尔莫利诺（El Molino del Yí），向蒙得维的亚的无耻伪政权高高举起了起义的大旗！圣科洛马万
 
 ===Original===
 
@@ -1873,7 +1894,7 @@ She gave me an anxious look. Evidently doll was a very precious being and had no
 
 ===Chinese===
 
-我方才提到的那个名叫莫妮卡（Monica）的少女，以及那个名叫安妮塔（Anita）的孩子，除了我之外，是全场唯二没有被那一刻高涨的尚武狂热所卷走的人。莫妮卡面色苍白，沉默不语，近乎神情漠然地忙着为众多宾客奉送马黛茶（maté）；而在众人的叫嚷与亢奋达到顶峰之际，那孩子显得惊恐万状，死死揪住阿尔代妻子的衣襟，凄楚地战栗啼哭。可谁也没有理会这个可怜的小人儿，最后她只得悄悄溜进墙角，蜷缩在一捆干柴后面躲藏起来。她的藏身之处恰好挨着我的座位，经过我轻声细语的几番哄劝，我终于引得她离开了角落来到我身旁。这是一个极其凄凉无依的小生灵，面孔苍白削瘦，生着一双硕大幽黑、惹人生怜的大眼睛。她那件寒酸单薄的棉布连衣裙仅仅遮到膝头，两条小腿和双脚全光着。她的年纪大约在 7 岁或 8 岁（七八岁）光景；是个孤儿，阿尔代妻子膝下无子，便收养了她，或者说，容许她在自家的屋檐下自生自长。我把她拉到身边，尽力抚慰她颤抖的身子，试图引逗她开口说话。渐渐地，她放下了戒备，开始轻声回答我的问话；我这才得知，她年纪虽小，却已然是一个小牧羊女了，每天绝大部分时间都在小马驹的马背上跟随着羊群转悠。她的小马以及表姐莫妮卡——孩子口中的亲戚表姐——似乎是她在这世上倾注了最多依恋的两个寄托。
+我方才提到的那个名叫莫妮卡（Monica）的少女，以及那个名叫安妮塔（Anita）的孩子，除了我之外，是全场唯二没有被那一刻高涨的尚武狂热所卷走的人。莫妮卡面色苍白，沉默不语，近乎神情漠然地忙着为众多宾客奉送马黛茶（maté）；而在众人的叫嚷与亢奋达到顶峰之际，那孩子显得惊恐万状，死死揪住阿尔代妻子的衣襟，凄楚地战栗啼哭。可谁也没有理会这个可怜的小人儿，最后她只得悄悄溜进墙角，蜷缩在一捆干柴后面躲藏起来。她的藏身之处恰好挨着我的座位，经过我轻声细语的几番哄劝，我终于引得她离开了角落来到我身旁。这是一个极其凄凉无依的小生灵，面孔苍白削瘦，生着一双硕大幽黑、惹人生怜的大眼睛。她那件寒酸单薄的棉布连衣裙仅仅遮到膝头，两条小腿和双脚全光着。她的年纪大约在七八岁光景；是个孤儿，阿尔代妻子膝下无子，便收养了她，或者说，容许她在自家的屋檐下自生自长。我把她拉到身边，尽力抚慰她颤抖的身子，试图引逗她开口说话。渐渐地，她放下了戒备，开始轻声回答我的问话；我这才得知，她年纪虽小，却已然是一个小牧羊女了，每天绝大部分时间都在小马驹的马背上跟随着羊群转悠。她的小马以及表姐莫妮卡——孩子口中的亲戚表姐——似乎是她在这世上倾注了最多依恋的两个寄托。
 “那你从马上滑下来的时候，又是怎么重新骑上去的呢？”我问道。
 “小马很温驯，我从来不会摔下来，”她说，“有时候我自己跳下来，然后又能爬上去。”
 “那你整天都在做什么呢——跟谁说话，跟谁玩耍？”
@@ -1996,7 +2017,7 @@ But the fox seemed cross, and only answered, without coming out, ‘Go away, Alm
 
 可狐狸似乎脾气不怎么好，连面都没露，只是在洞里没好气地回了一句：‘走开，阿尔玛，找你的小涅布拉说话去。我正忙着给孩子们做晌午饭呢，哪有闲工夫跟你闲扯。’
 “阿尔玛便呜呜哭诉道：‘噢，狐狸，涅布拉嫌我没有漂亮衣裳穿，不肯跟我玩。噢，好狐狸，你能不能赏我一件漂亮裙子，还有鞋袜和一串项链呢？’
-“过了一小会儿，狐狸抱着一个用红色棉布手绢包裹的大包袱钻出了洞口，说道：‘东西全在这儿了，阿尔玛，但愿穿在你身上合身。不过我说阿尔玛呀，你真不该挑这节骨眼上门，我正忙着在灶火前做大餐呢——一只烤犰狳（armadillo），两只焖米饭的野鹧鸪，还有一小盘煎火鸡蛋卷。噢，我当然指的是珩科鸟蛋；我可从来不碰火鸡蛋。’
+“过了一小会儿，狐狸抱着一个用红色棉布手绢包裹的大包袱钻出了洞口，说道：‘东西全在这儿了，阿尔玛，但愿穿在你身上合身。不过我说阿尔玛呀，你真不该挑这节骨眼上门，我正忙着在灶火前做大餐呢——一只烤犰狳（armadillo），两只焖米饭的野鹧鸪，还有一小盘煎火鸡蛋卷。噢，我当然指的是鸻鸟蛋；我可从来不碰火鸡蛋。’
 “阿尔玛连忙道歉，说真过意不去给它添了这么多麻烦。
 “‘哎呀，无妨无妨，’狐狸说道，‘你祖母近来身子骨可好？’
 “‘她老人家身子硬朗，多谢挂念，’阿尔玛说，‘只是有些头疼得厉害。’
@@ -2016,7 +2037,7 @@ After that little Anita was scolded, shaken, washed and dried, then fed, and fin
 ===Chinese===
 
 讲完这个故事后，安妮塔那双硕大、渴望的眼睛依然凝神注视着我的面孔。听了这番奇遇，她显得半是惶惑、半是欣喜；然而片刻之后，还没等这可怜的小家伙吐出半个字，此前一直在远处投来羞怯好奇目光的莫妮卡便轻步走上前，牵起她的小手引她回房歇息去了。此时我也困意袭来，眼见厨房里男人们的高谈阔论与备战喧嚣丝毫没有消停的迹象，我便欣然被领到了另一间屋子里，地上铺着几张羊皮、地毯和两件雨披（poncho），权且当作了我的床铺。
-夜色之中，男人们尽数拔营离去，次日清晨我迈进厨房时，只见那位老妪和阿尔代的妻子正相对啜饮着苦马黛茶。她们告知我说，那孩子早在 1 个小时前（1 小时前）便不知所踪，莫妮卡已然出门寻她去了。阿尔代的妻子对这小家伙的擅自乱跑恼火至极，因为放羊的时辰早已耽误不得。喝过马黛茶后，我信步走出屋门，眺望那片笼罩在银白色薄雾之中的伊河方向，赫然望见莫妮卡正牵着那个戴罪的小犯人缓步往家走，我便快步迎上前去。可怜的小安妮塔！小脸上泪痕斑斑，一双小腿和小脚上裹满了泥浆，在不下 50 处（50 处）被尖锐的芦苇划出了道道红痕，身上的衣衫更是被浓重的湿雾浸得湿漉漉的，模样要多凄楚有多凄楚。
+夜色之中，男人们尽数拔营离去，次日清晨我迈进厨房时，只见那位老妪和阿尔代的妻子正相对啜饮着苦马黛茶。她们告知我说，那孩子早在一个小时前便不知所踪，莫妮卡已然出门寻她去了。阿尔代的妻子对这小家伙的擅自乱跑恼火至极，因为放羊的时辰早已耽误不得。喝过马黛茶后，我信步走出屋门，眺望那片笼罩在银白色薄雾之中的伊河方向，赫然望见莫妮卡正牵着那个戴罪的小犯人缓步往家走，我便快步迎上前去。可怜的小安妮塔！小脸上泪痕斑斑，一双小腿和小脚上裹满了泥浆，在不下五十处被尖锐的芦苇划出了道道红痕，身上的衣衫更是被浓重的湿雾浸得湿漉漉的，模样要多凄楚有多凄楚。
 “你是在哪儿寻着她的？”我轻声询问少女，心头暗暗自责，唯恐自己成了招致这可怜孩子受苦遭罪的罪魁祸首。
 “在河畔，正到处找小涅布拉呢。今早一见她没在屋里，我便猜到她定是去了那儿。”
 “你怎么会猜到的？”我讶然问道，“昨晚我给她讲故事的时候，你分明没在跟前听呀。”
@@ -2031,9 +2052,9 @@ It was dull work talking to those two women in the kitchen. They were both great
 
 ===Chinese===
 
-我惊讶地发现，她竟把自己为了哄她开心而随口编造的荒诞小童话当成了不可动摇的真理；然而这个可怜的幼童平生从未读过一本书，也从未听过半个故事，对于她那久旱饥渴的小小想象力而言，这出童话着实过于震撼深邃了。我回想起另一次经历，当时我给一个年纪与安妮塔相仿、同样未曾受过此类精神食粮熏陶的小女孩，讲了一个在广袤荒原中迷失孩童的凄惨故事。次日清晨她的母亲便告诉我，我那位小小的听众大半夜里都在啜泣抽咽，苦苦哀求大人放她出门去寻找我故事里那个走丢的落难孩子。
+我惊讶地发现，她竟把我为了哄她开心而随口编造的荒诞小童话当成了不可动摇的真理；然而这个可怜的幼童平生从未读过一本书，也从未听过半个故事，对于她那久旱饥渴的小小想象力而言，这出童话着实过于震撼深邃了。我回想起另一次经历，当时我给一个年纪与安妮塔相仿、同样未曾受过此类精神食粮熏陶的小女孩，讲了一个在广袤荒原中迷失孩童的凄惨故事。次日清晨她的母亲便告诉我，我那位小小的听众大半夜里都在啜泣抽咽，苦苦哀求大人放她出门去寻找我故事里那个走丢的落难孩子。
 听闻阿尔代要挨到傍晚或次日才会折返，我便恳求他的妻子借我或送我一匹马，好让我继续踏上征程。然而，这事她却做不得主；接着她又极富风度地补充道，趁着所有男人们都在外未归，我留在宅子里对她而言倒是一桩莫大的宽慰，毕竟宅院里有个成年男子总是极好的护卫。这番安排在我看来对我自身毫无半点益处可言，但鉴于我根本无法徒步跋涉返回蒙得维的亚，我也只得耐下性子坐等阿尔代归来。
-在厨房里同那两个女人枯坐闲聊当真是一桩苦差事。两人全都是话匣子，且显然达成了某种默契，要在她们唯一的听众身上平分秋色，因为先是一个开腔，接着换另一个接茬，语气语调单调得令人发疯。阿尔代的妻子肚子里有 6 个（6 个）心爱的华丽字眼——“要素”、“优越”、“分裂”、“延宕”、“辩白”与“失衡”。她总能想方设法在每一个句子里硬塞进其中一个，有时甚至能一口气塞进两个。每当这般壮举得逞，这番成就感便令她得意洋洋，以至于她会以极其从容冷静、刻意冷酷的姿态，将那个句子完完整整、一字不差地当众再复述一遍。至于那位老太太，她的强项则在于罗列年岁日期。凡是经她之口提及的琐事，不论是轰动朝野的重大公案，还是自家农舍（rancho）里微不足道的家常琐事，她无一例外非要事无巨细地点明哪一年、哪一月、哪一日不可。这两台倒霉的街头手摇风琴就这样一唱一和，一个磨碾着辞藻修辞，另一个转动着纪年编年史，喧闹嘈杂地折腾了整整一个上午；我无数次将求助的目光投向坐在一旁埋头飞针走线的莫妮卡，奢望从她那更动听悦耳的乐器中流淌出一曲别样的清音，却只是徒劳无功，因为那双紧抿的樱唇自始至终未曾吐露半个字音。
+在厨房里同那两个女人枯坐闲聊当真是一桩苦差事。两人全都是话匣子，且显然达成了某种默契，要在她们唯一的听众身上平分秋色，因为先是一个开腔，接着换另一个接茬，语气语调单调得令人发疯。阿尔代的妻子肚子里有六个心爱的华丽字眼——“要素”、“优越”、“分裂”、“延宕”、“辩白”与“失衡”。她总能想方设法在每一个句子里硬塞进其中一个，有时甚至能一口气塞进两个。每当这般壮举得逞，这番成就感便令她得意洋洋，以至于她会以极其从容冷静、刻意冷酷的姿态，将那个句子完完整整、一字不差地当众再复述一遍。至于那位老太太，她的强项则在于罗列年岁日期。凡是经她之口提及的琐事，不论是轰动朝野的重大公案，还是自家农舍（rancho）里微不足道的家常琐事，她无一例外非要事无巨细地点明哪一年、哪一月、哪一日不可。这两台倒霉的街头手摇风琴就这样一唱一和，一个磨碾着辞藻修辞，另一个转动着纪年编年史，喧闹嘈杂地折腾了整整一个上午；我无数次将求助的目光投向坐在一旁埋头飞针走线的莫妮卡，奢望从她那更动听悦耳的乐器中流淌出一曲别样的清音，却只是徒劳无功，因为那双紧抿的樱唇自始至终未曾吐露半个字音。
 
 ===Original===
 
@@ -2052,7 +2073,7 @@ When I had sufficiently thanked her and admired it, I said, “What boon are you
 ===Chinese===
 
 偶尔，那双漆黑明澈的双眸会蓦然抬起一瞬，可一旦与我的目光相遇，便又羞赧万分地悄然低垂下去。早饭过后，我信步沿河岸散步，在那里消磨了数个小时寻觅野花与化石，尽己所能地自寻其乐。成群结队的野鸭、白骨顶鸡、粉红色的琵鹭与黑颈天鹅在清波之中嬉戏欢闹，我暗自庆幸自己手头没有携枪，因而免于经受开枪惊扰它们的诱惑，更不至于用粗暴的枪声打碎这份宁静、击伤其中的任何生灵任其在芦苇丛中奄奄一息地苟延残喘。最后，痛痛快快地畅游了一番之后，我才动身踱步折返大牧场宅第。
-在距离宅子尚有 1 英里（1 英里）左右的归途上，我一边悠闲地甩着手杖，一边心头轻快地放声高歌，正途经一丛柳树林时，我抬头一瞧，只见莫妮卡正俏立在柳荫之下默默注视着我的走近。她亭亭玉立、纹丝不动，当察觉到我的目光时，她矜持端庄地垂下眼帘，仿佛在凝神端详自己光着的双脚，那双脚踏在深绿色的草皮上显得格外雪白无瑕。在她的一只纤手里，握着一把刚刚绽放的猩红色秋季大百合的花茎。我的歌声戛然而止，呆立在原地出神地凝视着这位羞怯纯朴的乡野佳人。
+在距离宅子尚有一英里左右的归途上，我一边悠闲地甩着手杖，一边心头轻快地放声高歌，正途经一丛柳树林时，我抬头一瞧，只见莫妮卡正俏立在柳荫之下默默注视着我的走近。她亭亭玉立、纹丝不动，当察觉到我的目光时，她矜持端庄地垂下眼帘，仿佛在凝神端详自己光着的双脚，那双脚踏在深绿色的草皮上显得格外雪白无瑕。在她的一只纤手里，握着一把刚刚绽放的猩红色秋季大百合的花茎。我的歌声戛然而止，呆立在原地出神地凝视着这位羞怯纯朴的乡野佳人。
 “莫妮卡，你跑了这么远的路，就为了采摘这些百合花呀！”我走近她身边说道，“能送我一枝你的花茎吗？”
 “这些是采来供奉给圣母玛利亚的，所以我一枝也不能送人，”她轻声回答，“要是你肯在树荫下稍候片刻，我去替你寻一枝来送你。”
 我应承在原地等她；随后，她将手中的花束轻轻放在草地上，转身离去。未过多久，她便手持一枝花茎折返回来，那花茎圆润光洁、纤细挺拔如烟斗杆一般，顶端傲然盛开着 3 朵绝美的猩红花朵。
@@ -2151,7 +2172,7 @@ On rising next morning I found that the others were already up.
 
 ===Chinese===
 
-傍晚时分，阿尔代带着他的两位朋友折返回家，一逮着机会，我便把他拉到一旁，恳求他行个方便匀我一匹马，好让我继续赶往蒙得维的亚。他言辞闪烁地推诿说，我在附近树林里丢失的那匹马，大概过上 2 到 3 天（2 至 3 天）就能找回来。我反驳道，只要他肯匀我一匹马，回头等我丢的那匹马、马鞍和雨披等物一找着，全数归他所有。他又辩称，自己很难平白送我一匹马，“况且还得带上鞍桥和嚼子”。看这架势，他分明是别有用心，想以某种企图将我软禁在自家庄园里；这反倒让我更加横下一条心，非要立时动身不可，哪怕莫妮卡从垂敛的长睫毛下向我频频投来脉脉含情又满是幽怨的目光，也动摇不了我的去意。我斩钉截铁地告诉他，要是他不肯给马，我就徒步离开他的大牧场（estancia）。这话着实将了他一军；因为在这一带地方，偷马与牌桌出千尚且被视作无关痛痒的小过失，可要是任由客人徒步离开自己的大牧场，却会被公认为奇耻大辱。他对着我的表态沉吟了数分钟，随后与他的朋友们低声商议了一番，终于允诺次日一定将我所需的一切行装备齐。关于起义革命的动向我并未听到更多风声，然而晚饭过后，阿尔代忽然变得格外推心置腹，声称整个国家在短短数日之内便将揭竿而起、战火遍地，我孤身一人赶往首都蒙得维的亚将凶险至极。他极力渲染圣科洛马将军（General Santa Coloma）的崇高威望——这位名将刚刚向执政的红党（Colorado）举起义旗——最后断言说，于我而言最稳妥的生路莫过于加入义军，跟随他们不日便将向蒙得维的亚进发的征伐大军一同开拔。我冷冷回绝，表示自己对东岸区（Banda Orientál）的党派内讧毫无兴致，绝不想卷入任何形式的武装暴动来引火烧身。他耸了耸肩，再次承诺次日清晨备马，便径自回房安歇了。
+傍晚时分，阿尔代带着他的两位朋友折返回家，一逮着机会，我便把他拉到一旁，恳求他行个方便匀我一匹马，好让我继续赶往蒙得维的亚。他言辞闪烁地推诿说，我在附近树林里丢失的那匹马，大概过上 两三天就能找回来。我反驳道，只要他肯匀我一匹马，回头等我丢的那匹马、马鞍和雨披等物一找着，全数归他所有。他又辩称，自己很难平白送我一匹马，“况且还得带上鞍桥和嚼子”。看这架势，他分明是别有用心，想以某种企图将我软禁在自家庄园里；这反倒让我更加横下一条心，非要立时动身不可，哪怕莫妮卡从垂敛的长睫毛下向我频频投来脉脉含情又满是幽怨的目光，也动摇不了我的去意。我斩钉截铁地告诉他，要是他不肯给马，我就徒步离开他的大牧场（estancia）。这话着实将了他一军；因为在这一带地方，偷马与牌桌出千尚且被视作无关痛痒的小过失，可要是任由客人徒步离开自己的大牧场，却会被公认为奇耻大辱。他对着我的表态沉吟了数分钟，随后与他的朋友们低声商议了一番，终于允诺次日一定将我所需的一切行装备齐。关于起义革命的动向我并未听到更多风声，然而晚饭过后，阿尔代忽然变得格外推心置腹，声称整个国家在短短数日之内便将揭竿而起、战火遍地，我孤身一人赶往首都蒙得维的亚将凶险至极。他极力渲染圣科洛马将军（General Santa Coloma）的崇高威望——这位名将刚刚向执政的红党（Colorado）举起义旗——最后断言说，于我而言最稳妥的生路莫过于加入义军，跟随他们不日便将向蒙得维的亚进发的征伐大军一同开拔。我冷冷回绝，表示自己对东岸区（Banda Orientál）的党派内讧毫无兴致，绝不想卷入任何形式的武装暴动来引火烧身。他耸了耸肩，再次承诺次日清晨备马，便径自回房安歇了。
 次日清晨起身时，我发现其他人早已梳洗完毕。
 
 ===Original===
@@ -2166,13 +2187,13 @@ I had scarcely finished speaking before a blow of a heavy whip-handle descended 
 
 ===Chinese===
 
-屋外门前整齐拴着备好鞍鞯的马匹，阿尔代指着一匹神骏标致的牲口，告知我说这正是替我备下的坐骑，随后又补充说，他和他的朋友们打算陪同我策马走上 1 到 2 里格（1 至 2 里格），好为我指明通往蒙得维的亚的正道。他突然变得如此殷勤热络，可凭着我那单纯的心思，我还以为他不过是在为前一天的慢客之举将功补过呢。
-饮尽了一盅苦马黛茶（maté），我向女主人道谢辞行，最后凝望了一眼莫妮卡那双凄楚幽黑的双眸——她向我抬眼顾盼了一瞬——又俯身吻了吻小安妮塔惹人生怜的小脸，我这番举动引得那小姑娘目瞪口呆，也惹得这一家子人哄然大笑。我们一行人并马前行，大致与河道平行骑行了大约 4 英里（4 英里）光景，我忽然察觉我们前行的方向不对劲——至少对我而言绝非正途。我当即勒住了缰绳，告知同伴们不必再劳驾相送。
+屋外门前整齐拴着备好鞍鞯的马匹，阿尔代指着一匹神骏标致的牲口，告知我说这正是替我备下的坐骑，随后又补充说，他和他的朋友们打算陪同我策马走上 一两里格，好为我指明通往蒙得维的亚的正道。他突然变得如此殷勤热络，可凭着我那单纯的心思，我还以为他不过是在为前一天的慢客之举将功补过呢。
+饮尽了一盅苦马黛茶（maté），我向女主人道谢辞行，最后凝望了一眼莫妮卡那双凄楚幽黑的双眸——她向我抬眼顾盼了一瞬——又俯身吻了吻小安妮塔惹人生怜的小脸，我这番举动引得那小姑娘目瞪口呆，也惹得这一家子人哄然大笑。我们一行人并马前行，大致与河道平行骑行了大约 四英里光景，我忽然察觉我们前行的方向不对劲——至少对我而言绝非正途。我当即勒住了缰绳，告知同伴们不必再劳驾相送。
 “我的朋友，”阿尔代策马上前对我说，“若是你此刻离开我们，必定会撞进巡逻队（partida）的掌心，他们一旦查出你身上没有通行护照，就会把你押送到埃尔莫利诺（El Molino），或是其他集镇。哪怕你手头揣着护照也是白搭，因为他们只会一把撕得粉碎，照样将你缉拿归案。在此等情势之下，你最稳妥的法子莫过于跟我们同赴埃尔莫利诺，圣科洛马将军眼下正在彼处招兵买马集结义军，到了那里你自可向他当面分辩你的来历。”
 “我决不去埃尔莫利诺，”我怒不可遏地喝道，被他的背信弃义激得七窍生烟。
 “那便由不得你了，你这是逼着我们动手押你前去，”他冷冷回道。
 我决不情愿如此之快地重沦为阶下囚，深知唯有孤注一掷方能捍卫自由，我猛地一勒马缰，赫然拔出了腰间的左轮手枪。“朋友们，”我厉声道，“你们的阳关道往那边走；我的独木桥往这边行。恕不奉陪，后会有期！”
-我话音未落，一根沉重的马鞭柄便如闪电般劈头盖脸狠狠砸在我的手肘下方，疼得几乎将小臂骨头砸断，直将我整个人从马背上掀翻下地，左轮手枪更是脱手飞旋出十几码（12 码）开外。这一记阴招正是由阿尔代那两位稍稍落后半个身位的随从之一所施展，这个恶棍在打残我手臂的敏捷与狠辣上着实展现出了惊人的手腕。
+我话音未落，一根沉重的马鞭柄便如闪电般劈头盖脸狠狠砸在我的手肘下方，疼得几乎将小臂骨头砸断，直将我整个人从马背上掀翻下地，左轮手枪更是脱手飞旋出十几码开外。这一记阴招正是由阿尔代那两位稍稍落后半个身位的随从之一所施展，这个恶棍在打残我手臂的敏捷与狠辣上着实展现出了惊人的手腕。
 
 ===Original===
 
@@ -2187,7 +2208,7 @@ Alday spoke to an officer sitting at a table in the room we were shown into, add
 在剧痛与狂怒交加之下，我挣扎着翻身爬起，拔出防身短刀，恶狠狠地扬言谁敢上前一步我就捅死谁；紧接着，我用最难听刺耳的话语痛骂阿尔代寡廉鲜耻、卑鄙残暴。他却只是报以一笑，回答说念在我年轻气盛，并不跟我计较这番污言秽语。
 “好啦，我的朋友，”捡起我的手枪并重新跃上马背之后，他接着说道，“咱们别再白白耽搁工夫了，火速赶往埃尔莫利诺吧，到了那儿你爱怎么向将军诉冤便怎么诉。”
 鉴于我绝不想被人五花大绑捆在马鞍上、以那般难堪屈辱的姿态被一路押解，我只得忍气吞声服从就范。强忍着剧痛费了好大劲爬上鞍鞯，我们一行人放马疾驰，以飞快的狂奔节奏奔向埃尔莫利诺镇。身下马匹粗暴剧烈的颠簸将我臂膀的剧痛放大到了难以忍受的极点；随后同行的一个汉子动了恻隐之心，找来布条将我的断臂吊系在脖颈上充作悬带，这之后我行路才稍稍好受了些，尽管周身依旧痛苦不堪。
-那一天的日头酷热难当，直到下午 3 点钟（3 点）光景我们才抵达目的地。就在进镇之前，我们穿过了一支在高乔牧人（gaucho）营地驻扎的小型义军部队。有些人正围着火堆烤肉，有些人正忙着给战马套鞍，还有二三十人（20 到 30 人）一队一队的骑兵正在平原上进行骑术操练，整座军营处处洋溢着一股令人叹为观止的昂扬生气。几乎所有人都穿着普通的高乔服饰，而那些正在操练的人马手持长矛，矛尖上飘扬着一面上白下红的翻飞三角小军旗。穿过营地，我们蹄声哒哒地闯入了小镇，整个集镇由大约七八十栋（70 到 80 栋）用石块或土坯垒砌的房屋构成，有的盖着茅草，有的覆着瓦顶，每家每户背后都连着一座硕大的果园菜圃。在正对中心广场的衙署官厅门前，荷枪实弹驻扎着一支由 10 名（10 名）手持卡宾枪的卫兵组成的警卫排。我们翻身下马步入建筑，却只打探到将军刚刚离开镇子，预计要到次日才会折返。
+那一天的日头酷热难当，直到下午三点钟光景我们才抵达目的地。就在进镇之前，我们穿过了一支在高乔牧人（gaucho）营地驻扎的小型义军部队。有些人正围着火堆烤肉，有些人正忙着给战马套鞍，还有二三十人一队一队的骑兵正在平原上进行骑术操练，整座军营处处洋溢着一股令人叹为观止的昂扬生气。几乎所有人都穿着普通的高乔服饰，而那些正在操练的人马手持长矛，矛尖上飘扬着一面翻飞的白色三角小军旗。穿过营地，我们蹄声哒哒地闯入了小镇，整个集镇由大约七八十栋用石块或土坯垒砌的房屋构成，有的盖着茅草，有的覆着瓦顶，每家每户背后都连着一座硕大的果园菜圃。在正对中心广场的衙署官厅门前，荷枪实弹驻扎着一支由十名手持卡宾枪的卫兵组成的警卫排。我们翻身下马步入建筑，却只打探到将军刚刚离开镇子，预计要到次日才会折返。
 阿尔代同一位正坐在里间桌旁的军官低声交谈，称呼对方为少校。那是一位身形消瘦、上了岁数的老者，生着一双从容不迫的灰色眼眸和一张毫无血色的苍白面孔，举止神态颇有绅士派头。
 
 ===Original===
@@ -2205,12 +2226,12 @@ I thanked the officer, who had looked and spoken so unlike a revolutionary bandi
 ===Chinese===
 
 听完阿尔代的几句禀报，他转过身来，彬彬有礼地对我表示惋惜，遗憾地通知我必须在埃尔莫利诺滞留等候将军归来，届时由我当面向将军说明原委。
-“我们，”他在结语中说道，“并不愿强求任何外邦侨民，甚至不愿强求任何本土东岸人投身我们的军伍；然而我们对陌生面孔自然存有戒心，皆因近日已在附近抓获了两三名（2 到 3 名）奸细间谍。不巧的是，阁下手头并未备有通行护照，因而最好还是交由将军亲自定夺。”
+“我们，”他在结语中说道，“并不愿强求任何外邦侨民，甚至不愿强求任何本土东岸人投身我们的军伍；然而我们对陌生面孔自然存有戒心，皆因近日已在附近抓获了两三名奸细间谍。不巧的是，阁下手头并未备有通行护照，因而最好还是交由将军亲自定夺。”
 “长官，”我冷声回击道，“靠这般虐待并扣押一名堂堂英国臣民，对你们的大义事业怕是毫无益处。”
 他回答说，对于部下迫不得已对我施加的粗暴对待，他深表痛心——他竟用这般委婉的措辞来粉饰太平。他说，除了当场恢复我的自由之外，他们将竭尽所能让我客居埃尔莫利诺期间过得体面舒适。
 “倘若非要将军亲自过目我才能重获自由，那就烦请这些人立刻带我去见他吧，”我说。
 “将军眼下尚未离镇，”站在屋里的一名勤务传令兵插话道。
-“他就在镇子那头的白宫（Casa Blanca），要挨到 3 点半（3 点半）才会启程动身。”
+“他就在镇子那头的白宫（Casa Blanca），要挨到 三点半才会启程动身。”
 “眼下时辰已差不多了，”军官低头核对了一下怀表说，“阿尔代中尉，火速带他去见将军。”
 我向这位举手投足与言谈举止丝毫不见叛乱草莽匪气的军官致谢，一等我强忍伤痛艰难爬上马鞍，我们便再度沿着主街疾驰飞奔起来。我们在小镇尽头一座气派古旧的石砌大宅门前勒住了马缰，大宅距大路有一段纵深距离，两排高大笔直的伦巴第白杨林荫道将其遮蔽得严严实实。房屋的后墙临街，把马拴在栅门后，我们绕行来到正面，迈入了一座宽敞阔大的天井院落（patio）。沿着主屋正面延伸着一条宽阔的长廊，由涂刷成雪白色的粗大木柱支撑，整座天井院子全被遮蔽在一座硕大无朋的葡萄藤凉棚之下。这显然是当地数一数二的豪门府邸，甫一脱离眩目刺眼的烈日与白尘飞扬的黄土大路，这片被浓密葡萄藤遮蔽得幽凉宁谧的院落长廊显得分外惬意诱人。
 
@@ -2224,7 +2245,7 @@ At length he took the instrument, protesting that his voice was a very bad one; 
 
 ===Chinese===
 
-长廊下聚拢着一派欢歌笑语的人群，足有十二三到十五人（12 到 15 人）之多，有的在浅啜马黛茶，有的在品尝新鲜甘甜的葡萄；当我们跨入庭院之际，一位年轻姑娘正恰好唱完一首动听的歌曲。我一眼便在手抱吉他的年轻小姐身旁认出了圣科洛马将军——他是一位身材高大伟岸、相貌虽非端正英挺却棱角分明、面庞黝黑坚毅的中年统帅。他足蹬高筒皮靴，佩戴锃亮马刺，戎装外罩着一领饰有紫色流苏的华贵白丝雨披（poncho）。从他的面容神采来看，他绝非世人想象中东岸区那种残暴凶悍的考迪罗（Caudillo）独裁草莽枭雄；想到他在短短数分钟后便将拔营离去，我心急如焚地想要抢步上前当面向他陈情分辩。然而其他人却拦住了我，因为将军此刻正同身旁的那位佳人谈笑风生。当我定睛细看那位姑娘时，我的眼里便再也容不下旁人的面孔了。那是一张典型的西班牙绝色芳容，我生平从未见过比这更无可挑剔的惊艳面庞；一头乌黑泛蓝的如云秀发映衬着低平开阔的额头，鼻梁挺直，双眸幽黑明澈，双唇如烈火般猩红娇艳。她身段婀娜修长，无论体态还是容颜皆完美得无懈可击，一袭纯白长裙在胸前仅别着一朵深红色的月季花作为点缀。我孤零零伫立在长廊尽头，浑然忘我、近乎着魔般凝视着她，倾听着她清脆如银铃般的浅笑与机智巧辩，端详着她曼妙优美的姿态、流光溢彩的明眸以及泛着激荡红晕的缎子般粉颊。这当真是一个——我忍不住暗暗发出一声叹息，心底随即为这一声不忠的叹息感到一丝羞愧与刺痛——足以令我顶礼膜拜的绝代佳人啊。她正将吉他塞进将军的手中。
+长廊下聚拢着一派欢歌笑语的人群，足有十二三到十五人之多，有的在浅啜马黛茶，有的在品尝新鲜甘甜的葡萄；当我们跨入庭院之际，一位年轻姑娘正恰好唱完一首动听的歌曲。我一眼便在手抱吉他的年轻小姐身旁认出了圣科洛马将军——他是一位身材高大伟岸、相貌虽非端正英挺却棱角分明、面庞黝黑坚毅的中年统帅。他足蹬高筒皮靴，佩戴锃亮马刺，戎装外罩着一领饰有紫色流苏的华贵白丝雨披（poncho）。从他的面容神采来看，他绝非世人想象中东岸区那种残暴凶悍的考迪罗（Caudillo）独裁草莽枭雄；想到他在短短数分钟后便将拔营离去，我心急如焚地想要抢步上前当面向他陈情分辩。然而其他人却拦住了我，因为将军此刻正同身旁的那位佳人谈笑风生。当我定睛细看那位姑娘时，我的眼里便再也容不下旁人的面孔了。那是一张典型的西班牙绝色芳容，我生平从未见过比这更无可挑剔的惊艳面庞；一头乌黑泛蓝的如云秀发映衬着低平开阔的额头，鼻梁挺直，双眸幽黑明澈，双唇如烈火般猩红娇艳。她身段婀娜修长，无论体态还是容颜皆完美得无懈可击，一袭纯白长裙在胸前仅别着一朵深红色的月季花作为点缀。我孤零零伫立在长廊尽头，浑然忘我、近乎着魔般凝视着她，倾听着她清脆如银铃般的浅笑与机智巧辩，端详着她曼妙优美的姿态、流光溢彩的明眸以及泛着激荡红晕的缎子般粉颊。这当真是一个——我忍不住暗暗发出一声叹息，心底随即为这一声不忠的叹息感到一丝羞愧与刺痛——足以令我顶礼膜拜的绝代佳人啊。她正将吉他塞进将军的手中。
 “您可是答应过在临行前唱上一支曲子的，今天休想赖掉，”她娇嗔地央求道。
 将军终于推脱不过接过了乐器，嘴里连连自谦声称自己的嗓音粗鄙不堪；随即，修长的手指拨动琴弦，引吭高歌起那首关于爱情与沙场的古老西班牙经典壮歌：
 
@@ -2253,7 +2274,7 @@ I stared at him, astonished at his words; and while I looked into his face, sudd
 曲音方落，他便将吉他交还给姑娘，霍然起身向众人匆匆拱手作别，转身欲行。
 我快步抢上前去，直截了当地拦住他的去路朗声开口。
 “我赶时间，眼下无暇听你细述，”他脚步不停、眼皮都未抬一下飞快地说道，“看你是个战俘——似乎还负了伤；罢了，等我凯旋归来——”突然，他骤然刹住了脚步，一把托住我负伤的手臂惊疑道：“你这伤从何而来？快说！”
-他这突如其来的严厉急迫姿态，再加上周围整整二十来号人（20 个人）齐刷刷投过来的诧异目光，让我登时阵脚大乱，舌头打结只能结结巴巴挤出几个含混不清的音节，直觉得整张脸颊刷地涨得通红，一直红到了发根。
+他这突如其来的严厉急迫姿态，再加上周围整整二十来号人齐刷刷投过来的诧异目光，让我登时阵脚大乱，舌头打结只能结结巴巴挤出几个含混不清的音节，直觉得整张脸颊刷地涨得通红，一直红到了发根。
 “启禀将军，容属下细禀，”阿尔代抢步上前说道。
 “退下，退下，”将军挥手喝止，“让他自己说。”
 眼见阿尔代这般急于颠倒黑白抢占先机，我胸中的怒火登时腾地重燃起来，连带着口舌言辞与方才慌乱中丧失的一切从容也一并找了回来。
@@ -2284,7 +2305,7 @@ His manner, I thought, was a little too independent.
 周围的旁观者中爆发出阵阵惊叹与抽气之声，我偷眼瞥向那位伫立在人群中的绝色佳人，只见她那双漆黑澄澈的深眸正凝视着我的脸庞，目光中流淌着一抹温柔而深切的同情，直看得我心旌摇曳、热血沸腾。
 “看样子他们把你伤得着实不轻，”将军转过身来再次关切地对我说，“此时继续顶着伤痛赶路未免太不爱惜身子。听我一句劝，就留在此处宅院安心养伤，直到你臂膀痊愈为止。”随后他转向那位年轻小姐温言道：“多洛蕾丝（Dolores），你与令堂能否替我悉心照料这位年轻朋友，好生医治他的伤臂，直到我凯旋还朝？”
 “将军放心，能将这位先生托付给我们照顾，实乃寒舍莫大的荣幸，”她嫣然一笑，绽放出一抹耀目的明媚笑靥。
-将军随即以“唐·里卡多”（Don Ricardo）的尊称将我郑重介绍给这位风华绝代的塞拉亚·多洛蕾丝（Dolores Zelaya）小姐——因为他并不知道我的真实姓氏；随后他再次向众人抱拳作别，风风火火地拔营疾驰而去。
+将军随即以“唐·里卡多”（Don Ricardo）的尊称将我郑重介绍给这位风华绝代的多洛蕾丝·塞拉亚（Dolores Zelaya）小姐——因为他并不知道我的真实姓氏；随后他再次向众人抱拳作别，风风火火地拔营疾驰而去。
 等将军走后，阿尔代手里捏着帽子走上前，恭恭敬敬地将我早已忘在脑后的左轮手枪双手奉还。我用左手接过枪，顺手塞进大衣口袋。接着，他为方才对我的“粗暴对待”当面致歉——这是少校方才教给他的文雅词汇——然而他的言谈举止间却毫无半点奴颜婢膝的卑躬屈膝之态；说完，他主动伸出右手向我示意。
 “你想要我握哪只手，”我冷笑道，“是被你打残的那只，还是我的左手？”
 他当即神色自若地将右手垂回身侧，躬身一礼，表示他甘愿耐心等候直到我右手恢复如初。转身离去之际，他嘴角挂着一丝微笑补充道，但愿在下的伤势早日康复，好让我能尽快在挚友圣科洛马的大业中横刀跃马、拔剑效命。
@@ -2372,7 +2393,7 @@ I spent three days of enforced idleness at the Casa Blanca, as the house was cal
 “一言为定，我欣然立誓遵从，”我微笑着答道，“这俨然将是一座全新模样的伊甸乐园，园中各样树上的果子我皆可任意采食，唯独这棵树上的智慧之果万不可触碰。”
 她放声欢畅地笑了起来。
 “我眼下得暂且告退了，”她说，“您有伤在身，又这般劳顿。或许眼下能安稳睡上一觉。”说话间，她又细心地替我的脑后垫上了一只软枕，随后轻步退出了房门；不多时，我便沉沉坠入了舒爽香甜的梦乡。
-在圣科洛马折返集镇之前，我在被当地人唤作“白宫”（Casa Blanca）的这座深宅大院里度过了整整 3 天（3 天）无所事事的闲散时光。在经历了此前一段仅靠毫无果蔬搭配的粗粝烤肉果腹的艰苦落魄生涯之后，这几天的幽居岁月于我而言无异于置身天堂乐土。随后，将军凯旋还朝了。他赶来之际我正独自漫步在花园之中，他径直穿过庭院迎向我，亲切热忱地互致问候。
+在圣科洛马折返集镇之前，我在被当地人唤作“白宫”（Casa Blanca）的这座深宅大院里度过了整整三天无所事事的闲散时光。在经历了此前一段仅靠毫无果蔬搭配的粗粝烤肉果腹的艰苦落魄生涯之后，这几天的幽居岁月于我而言无异于置身天堂乐土。随后，将军凯旋还朝了。他赶来之际我正独自漫步在花园之中，他径直穿过庭院迎向我，亲切热忱地互致问候。
 “根据此前见识过你那受不得半分拘束的急躁脾气，我还当真唯恐你早已不辞而别了呢，”他爽朗温和地打趣道。
 “在手头连一匹代步骏马都没有的境况下，我便是想溜也插翅难飞呀，”我半开玩笑地回敬道。
 “哈哈，我此刻登门，正是特意为了赠予你一匹良驹配一具马鞍的。
@@ -2391,7 +2412,7 @@ The Cerro, three leagues distant from the village of El Molino, was a high, coni
 我当场向他许诺绝不立时开溜，这番诺言于我而言算不上什么难事；随后我们步出门外检视起赠我的坐骑，那是一匹神骏非凡的枣红骏马，配有一副英气逼人的本土高乔鞍鞯（recado）。
 “跟我一同上马试骑一番吧，”他说，“我正打算策马出巡一趟独峰丘（Cerro Solo）。”
 这一趟策马驰骋畅快至极，鉴于我已多日未曾登鞍，心头早就渴望着用一场淋漓尽致的颠簸运动来为闲散的时光添几分精神。我们在碧草如茵的平原上放缰疾驰，一路上将军知无不言、言无不尽地畅谈着他的宏图伟略，以及那些懂得把握先机、在举事之初便英明地将自身命运与他的帅旗捆绑在一处的有识之士所将迎来的锦绣前程。
-那座独峰丘距埃尔莫利诺镇有 3 里格（3 里格）之遥，是一座傲然兀立在平原之上、拔地而起的高耸圆锥形山丘，登顶可极目俯瞰方圆无垠的壮阔平原。几名骑术精湛的游骑哨兵正驻扎在山巅极目警戒；与他们简短交谈了几句后，将军引着我来到百码（100 码）开外的一处高地，那里矗立着一座由沙石堆叠而成的大石丘，我们费了好大一番气力才策马攀上顶峰。伫立在石丘之上，他举手指向四周旷野中清晰可见的一处处地标景致，如数家珍地向我点明那些大牧场（estancia）、河流、远山以及其余地理名胜的方位与名称。周围绵延无际的疆土在他胸中仿佛了如指掌。他终于收住了话头，然而目光却依然凝视着那片沐浴在烈日下的辽阔天地，面容上浮现出一抹奇异深邃、神游天外的茫然神色。突然之间，他松开了搭在马颈上的缰绳，双臂向着南方广袤的天际猛然展开，嘴唇翕动着吐露出一串我无法听清的低语，而一抹交织着狂暴狂怒与得意癫狂的复杂神情瞬间扭曲了他的脸庞。这抹神情来得快，去得也同样猝不及防。紧接着，他翻身下马，单膝触地长跪于顽石之上，俯身亲吻了面前的岩石，随后盘膝坐下，神色平静地挥手示意我也如法坐下。
+那座独峰丘距埃尔莫利诺镇有三里格之遥，是一座傲然兀立在平原之上、拔地而起的高耸圆锥形山丘，登顶可极目俯瞰方圆无垠的壮阔平原。几名骑术精湛的游骑哨兵正驻扎在山巅极目警戒；与他们简短交谈了几句后，将军引着我来到百码开外的一处高地，那里矗立着一座由沙石堆叠而成的大石丘，我们费了好大一番气力才策马攀上顶峰。伫立在石丘之上，他举手指向四周旷野中清晰可见的一处处地标景致，如数家珍地向我点明那些大牧场（estancia）、河流、远山以及其余地理名胜的方位与名称。周围绵延无际的疆土在他胸中仿佛了如指掌。他终于收住了话头，然而目光却依然凝视着那片沐浴在烈日下的辽阔天地，面容上浮现出一抹奇异深邃、神游天外的茫然神色。突然之间，他松开了搭在马颈上的缰绳，双臂向着南方广袤的天际猛然展开，嘴唇翕动着吐露出一串我无法听清的低语，而一抹交织着狂暴狂怒与得意癫狂的复杂神情瞬间扭曲了他的脸庞。这抹神情来得快，去得也同样猝不及防。紧接着，他翻身下马，单膝触地长跪于顽石之上，俯身亲吻了面前的岩石，随后盘膝坐下，神色平静地挥手示意我也如法坐下。
 
 ===Original===
 
@@ -2403,7 +2424,7 @@ Then he recalled our first meeting again, spoke of Margarita, that marvellously 
 
 ===Chinese===
 
-言归正传，他重新拾起了在路上谈及的旧话，开始开门见山地极力敦促我投身于他麾下的军伍，跟随他的铁蹄直捣蒙得维的亚。据他说，进军大典不日便将鸣锣开道，且势必将以辉煌的胜利而告终，届时他定将厚赏我在拉斯奎瓦斯治安官（Juez of Las Cuevas）魔爪下助他金蝉脱壳的再造之恩。换在寻常光景——我指的是单身未娶之际——这等诱人的泼天富贵足以及令任何热血男儿热血沸腾；然而此刻我却深知自己不得不婉言谢绝，尽管我并未吐露心底真正的隐衷。他以东岸人特有的生动神态耸了耸肩膀，意味深长地打趣说，若是过上几天我回心转意改变了主意，他老人家也丝毫不会觉得意外。
+言归正传，他重新拾起了在路上谈及的旧话，开始开门见山地极力敦促我投身于他麾下的军伍，跟随他的铁蹄直捣蒙得维的亚。据他说，进军大典不日便将鸣锣开道，且势必将以辉煌的胜利而告终，届时他定将厚赏我在拉斯奎瓦斯治安官（Juez of Las Cuevas）魔爪下助他金蝉脱壳的再造之恩。换在寻常光景——我指的是单身未娶之际——这等诱人的泼天富贵足以令任何热血男儿热血沸腾；然而此刻我却深知自己不得不婉言谢绝，尽管我并未吐露心底真正的隐衷。他以东岸人特有的生动神态耸了耸肩膀，意味深长地打趣说，若是过上几天我回心转意改变了主意，他老人家也丝毫不会觉得意外。
 “绝无可能！”我在心底暗暗斩钉截铁地发誓。
 随后，他又回忆起了我们的初次相遇，提及了玛加丽塔（Margarita）——那个美若天仙的绝色女童，含笑询问我当初是否也曾觉得匪夷所思，这样一朵娇艳脱俗的名花何以竟会从一株土头土脑的红薯（Batata，巴塔塔）根茎上破土而生？我坦言自己起初确实惊为天人，但随即早已坚信她绝非巴塔塔的骨肉，更与那一门草民毫无血缘瓜葛。他随后主动提议将玛加丽塔的身世源流原原本本地讲给我听；而得知他对一切内幕尽皆了然于胸，我倒也丝毫不觉惊异。
 “这是我欠你的情分，”他说，“全当作补偿我那天对你妄议那女孩时口出轻狂的无礼冒犯。然而你须懂得，那时我不过是化名马科斯·马科（Marcos Marcó）的一个穷酸草民，凭着我粗通的那几分戏台勾当，我的言谈举止自然难免像你平日所见到的粗野下层百姓那样，带着几分冷嘲热讽与尖酸刻薄。
@@ -2416,7 +2437,7 @@ The de la Barcas had once possessed great wealth in land in the country, and, I 
 
 ===Chinese===
 
-“德·拉·巴尔卡家族曾几何时在这片疆土上坐拥浩瀚无垠的广袤庄园，且据我所知，乃是源自西班牙本土一支渊源深厚的显赫名门古族。然而在这片多灾多难的土地所遭受的漫长而毁灭性的连年征战岁月中，随着这片国土先后沦入英格兰、葡萄牙、西班牙、巴西以及阿根廷诸邦之手被轮番践踏征服，这个庞大家族日渐式微破落，最终眼看就要走向灯枯油尽的绝境。巴西里奥便是这德·拉·巴尔卡家族最后的孤种孑遗，然而纠缠了这一姓氏整整几代人的厄运之神，却并未对他手下留情。他的一生简直是一连串无穷无尽的惨祸交织而成的苦难史。年轻时他投笔从戎加入了军伍，然而在生平第一场遭遇战中，他便身负奇重之伤，落下了终身残疾，被迫断送了戎马生涯。此后他将仅存的一点微薄私产全数投入经商，结果被一个背信弃义的合伙人卷款潜逃坑得倾家荡产。直到最后，当他已沦落到家徒四壁、食不果腹的凄惨境地时，时年年届四十（40 岁）的他，出于对一位老妇人曾给予他的体贴照拂的无尽感激，竟娶了这位老妪为妻；随后便携妻子一同前往圣玛利亚角（Cabo Santa Maria）以东数里格的荒僻海岸定居。在那个被称作佩雷格里内断崖（Barranca del Peregrine）的荒蛮孤绝之所，在一间低矮狭小的农舍（rancho）里，仅仅依靠着几头牛羊维系生计，他苟延残喘度过了余生。他的妻子虽已上了年纪，却奇迹般为他诞下了一点骨血，是个女儿，取名特兰西塔（Transita）。他们夫妇二人对这孩子毫无教养训导；皆因他们在各方面早已过得与草莽愚民毫无二致，甚至早已忘却了书本字句究竟为何物。加之所居之处地处绝壁荒野，他们终年难得一见一张生人的面孔。特兰西塔的童年时光便是在那片孤寂荒凉的海岸沙丘间漫游度过的，除却野花、海鸟与滔天巨浪之外，她再无半个玩伴。直到有一天，时年她年仅十一岁（11 岁）上下，正像往常那样在浪花间追逐嬉戏，金色的秀发在狂风中肆意飞舞，短小的衣裙与赤裸的双腿被飞溅的海浪浸得透湿，她追赶着退却的潮水，或是伴随着银铃般的欢呼尖叫，躲避着汹涌拍向岸滩、将漫天白沫倾泻在她娇小逃遁身躯上的滚滚狂涛；就在这一刻，一个年方十五岁（15 岁）的少年骑马信步而至，撞见了眼前的这一幕。他原本是在荒原上追猎鸵鸟，在与同伴失散之后，猛然发觉自己来到了大洋水畔，便索性纵马踱向岸边，出神地观赏起汹涌上涨的漫漫潮水来。
+“德·拉·巴尔卡家族曾几何时在这片疆土上坐拥浩瀚无垠的广袤庄园，且据我所知，乃是源自西班牙本土一支渊源深厚的显赫名门古族。然而在这片多灾多难的土地所遭受的漫长而毁灭性的连年征战岁月中，随着这片国土先后沦入英格兰、葡萄牙、西班牙、巴西以及阿根廷诸邦之手被轮番践踏征服，这个庞大家族日渐式微破落，最终眼看就要走向灯枯油尽的绝境。巴西里奥便是这德·拉·巴尔卡家族最后的孤种孑遗，然而纠缠了这一姓氏整整几代人的厄运之神，却并未对他手下留情。他的一生简直是一连串无穷无尽的惨祸交织而成的苦难史。年轻时他投笔从戎加入了军伍，然而在生平第一场遭遇战中，他便身负奇重之伤，落下了终身残疾，被迫断送了戎马生涯。此后他将仅存的一点微薄私产全数投入经商，结果被一个背信弃义的合伙人卷款潜逃坑得倾家荡产。直到最后，当他已沦落到家徒四壁、食不果腹的凄惨境地时，时年年届四十的他，出于对一位老妇人曾给予他的体贴照拂的无尽感激，竟娶了这位老妪为妻；随后便携妻子一同前往圣玛利亚角（Cabo Santa Maria）以东数里格的荒僻海岸定居。在那个被称作佩雷格里内断崖（Barranca del Peregrine）的荒蛮孤绝之所，在一间低矮狭小的农舍（rancho）里，仅仅依靠着几头牛羊维系生计，他苟延残喘度过了余生。他的妻子虽已上了年纪，却奇迹般为他诞下了一点骨血，是个女儿，取名特兰西塔（Transita）。他们夫妇二人对这孩子毫无教养训导；皆因他们在各方面早已过得与草莽愚民毫无二致，甚至早已忘却了书本字句究竟为何物。加之所居之处地处绝壁荒野，他们终年难得一见一张生人的面孔。特兰西塔的童年时光便是在那片孤寂荒凉的海岸沙丘间漫游度过的，除却野花、海鸟与滔天巨浪之外，她再无半个玩伴。直到有一天，时年她年仅十一岁上下，正像往常那样在浪花间追逐嬉戏，金色的秀发在狂风中肆意飞舞，短小的衣裙与赤裸的双腿被飞溅的海浪浸得透湿，她追赶着退却的潮水，或是伴随着银铃般的欢呼尖叫，躲避着汹涌拍向岸滩、将漫天白沫倾泻在她娇小逃遁身躯上的滚滚狂涛；就在这一刻，一个年方十五岁的少年骑马信步而至，撞见了眼前的这一幕。他原本是在荒原上追猎鸵鸟，在与同伴失散之后，猛然发觉自己来到了大洋水畔，便索性纵马踱向岸边，出神地观赏起汹涌上涨的漫漫潮水来。
 “不错，那个少年正是我自己，理查德——你脑子转得向来极快。”这番话并非是在回应我吐露的言辞，而是在解答我心头瞬间泛起的揣测，皆因他向来总能极其准确地洞察旁人的心思。
 
 ===Original===
@@ -2425,7 +2446,7 @@ The de la Barcas had once possessed great wealth in land in the country, and, I 
 
 ===Chinese===
 
-“那宛如精灵般降世的绝美孩童给我留下的震撼印记，绝非凡尘俗世的文字所能摹画万一。我自幼生长在首都繁华之所，在本国首屈一指的学府中饱读诗书，平日里早已司空见惯了形形色色的绝色佳人。我亦曾渡海远游，亲眼领略过阿根廷各大通都大邑中最令人叹为观止的繁华盛景。须知在我们这里，一个年满 15 岁（15 岁）的少年郎早已谙熟人情世故。然而眼前这个在惊涛骇浪间欢畅嬉戏的孩子，却全然不同于我生平所见过的任何凡胎肉身。我从未将她视作一个纯粹的凡间生灵；她更像是一个从我所未知的飘渺天界误坠红尘的仙子，宛如一只羽翼泛着雪白与湛蓝神采、在我们本土丛林中从未得见的珍禽异鸟，偶然被狂风从遥远的热带异国或海外仙岛吹拂至此，令每一个有幸得见者心驰神往、叹为观止。设若你能凭空遐想，且想象一下玛加丽塔那一头在狂风中肆意飞扬的璀璨金发吧，她在波涛间的顾盼腾挪宛如她所追逐的浪花般轻盈迅捷，那一双蓝宝石般的明眸在日光下的波光潋滟中熠熠生辉，那一幅时刻变幻莫测的娇容上泛着海贝般的柔嫩光泽，还有那一串仿佛与沙鸻鸟野性婉转的啼鸣交相辉映的悦耳笑声。玛加丽塔继承的，仅仅是当年那个名叫特兰西塔的孩童的肉身形骸，却并未继承她那独一无二的灵性精魂。眼前的玛加丽塔不过是一座被赋予了呼吸的绝美大理石雕像；而当年的特兰西塔，在拥有同样曼妙婀娜的曲线与同样无懈可击的容色的同时，却将狂风与烈日的磅礴精气尽数吸纳于一身，通体洋溢着野性、飞扬的生机与烈火——那是一个半是凡人、半是天使的神奇造化。我第一眼望见她，便不可自拔地坠入了情网；然而她在我灵魂深处点燃的，却绝非凡夫俗子的鄙俗情欲。我顶礼膜拜她，梦寐以求将她拥入怀中悉心珍藏；然而在当时以及此后极其漫长的一段岁月里，我却甚至不敢将凡人粗鄙炽热的爱欲呼吸，吹拂向这般娇嫩神圣的无瑕天葩。我登门拜访了她的双亲，向他们彻底敞开了心扉。鉴于我的家族与巴西里奥乃是世交旧识，我顺利求得了他的恩准，允诺我日后只要一得空暇便可前往那处偏僻的农舍（rancho）探视；而我亦庄严立誓，在特兰西塔年满 16 岁（16 岁）之前，绝不向她吐露半字儿女私情。在邂逅特兰西塔整整 3 年（3 年）之后，我奉命调往边陲异地驻防，皆因那时我已然身入军伍；因唯恐自己此番远征将有极长岁月无法登门相见，我极力劝服了巴西里奥，恳请他破例容许我向他当时年方 14 岁（14 岁）的爱女倾吐心声。
+“那宛如精灵般降世的绝美孩童给我留下的震撼印记，绝非凡尘俗世的文字所能摹画万一。我自幼生长在首都繁华之所，在本国首屈一指的学府中饱读诗书，平日里早已司空见惯了形形色色的绝色佳人。我亦曾渡海远游，亲眼领略过阿根廷各大通都大邑中最令人叹为观止的繁华盛景。须知在我们这里，一个年满十五岁的少年郎早已谙熟人情世故。然而眼前这个在惊涛骇浪间欢畅嬉戏的孩子，却全然不同于我生平所见过的任何凡胎肉身。我从未将她视作一个纯粹的凡间生灵；她更像是一个从我所未知的飘渺天界误坠红尘的仙子，宛如一只羽翼泛着雪白与湛蓝神采、在我们本土丛林中从未得见的珍禽异鸟，偶然被狂风从遥远的热带异国或海外仙岛吹拂至此，令每一个有幸得见者心驰神往、叹为观止。设若你能凭空遐想，且想象一下玛加丽塔那一头在狂风中肆意飞扬的璀璨金发吧，她在波涛间的顾盼腾挪宛如她所追逐的浪花般轻盈迅捷，那一双蓝宝石般的明眸在日光下的波光潋滟中熠熠生辉，那一幅时刻变幻莫测的娇容上泛着海贝般的柔嫩光泽，还有那一串仿佛与沙鸻鸟野性婉转的啼鸣交相辉映的悦耳笑声。玛加丽塔继承的，仅仅是当年那个名叫特兰西塔的孩童的肉身形骸，却并未继承她那独一无二的灵性精魂。眼前的玛加丽塔不过是一座被赋予了呼吸的绝美大理石雕像；而当年的特兰西塔，在拥有同样曼妙婀娜的曲线与同样无懈可击的容色的同时，却将狂风与烈日的磅礴精气尽数吸纳于一身，通体洋溢着野性、飞扬的生机与烈火——那是一个半是凡人、半是天使的神奇造化。我第一眼望见她，便不可自拔地坠入了情网；然而她在我灵魂深处点燃的，却绝非凡夫俗子的鄙俗情欲。我顶礼膜拜她，梦寐以求将她拥入怀中悉心珍藏；然而在当时以及此后极其漫长的一段岁月里，我却甚至不敢将凡人粗鄙炽热的爱欲呼吸，吹拂向这般娇嫩神圣的无瑕天葩。我登门拜访了她的双亲，向他们彻底敞开了心扉。鉴于我的家族与巴西里奥乃是世交旧识，我顺利求得了他的恩准，允诺我日后只要一得空暇便可前往那处偏僻的农舍（rancho）探视；而我亦庄严立誓，在特兰西塔年满十六岁之前，绝不向她吐露半字儿女私情。在邂逅特兰西塔整整三年之后，我奉命调往边陲异地驻防，皆因那时我已然身入军伍；因唯恐自己此番远征将有极长岁月无法登门相见，我极力劝服了巴西里奥，恳请他破例容许我向他当时年方十四岁的爱女倾吐心声。
 
 ===Original===
 
@@ -2436,7 +2457,7 @@ She had by this time grown extremely fond of me, and she always looked forward w
 ===Chinese===
 
 “到了那时，这姑娘对我早已萌生出了无与伦比的深情依恋，每当我策马登门，她总是翘首以盼、欣喜若狂；我们会整天整天相伴在海岸边漫步盘桓，或是并肩坐在俯瞰沧海的悬崖断壁之上，闲话她所熟识的乡野草木，以及那座她百听不厌、心驰神往的繁华遥远的都会景象。当我终于向她敞开心扉之际，起初听到我吐露的那些崭新而奇异的情愫，她惊得不知所措。然而未过多久，眼见她眸中的惶恐渐渐化作了娇羞与依恋，我心头顿生无尽的欢愉。在短短一日之间，她褪尽了孩童的青涩；绯红的血色如朝霞般染透了她的粉颊，旋即又在下一刻化作了战栗的苍白；她娇嫩的双唇终于战战兢兢地触碰到了那只盛满蜜糖的甘醇酒樽边缘。在我依依惜别之前，她郑重许诺将终身托付于我，分别之际更是死死挽住我的衣襟，那双秋水明眸中溢满了晶莹的泪花。
-“整整 3 年（3 年）光阴流转，我才得以重返故地寻索佳人。在此期间，我曾向巴西里奥投递了数十封家书，却从未收到过半字回音。在激战厮杀中我两度负伤，其中一次伤势险些要了我的性命。我还曾沦为敌军的阶下囚，在暗无天日的牢狱中苦熬了数月之久。最终我寻得良机越狱逃脱，折返蒙得维的亚求得了一纸休假公文。随即，怀揣着如烈火般炽烈的甜蜜憧憬，我风尘仆仆再度奔赴那片孤绝荒凉的海岸，然而映入眼帘的，却唯有丛生的荒草凄凉覆盖在巴西里奥昔日农舍的废墟之上。在四邻乡野打探之下，我才得知他早在 2 年前（2 年前）便已撒手人寰，在他离世之后，遗孀便携着特兰西塔重返了蒙得维的亚。在城中历经了旷日持久的明察暗访，我最终查实那位老妇人在夫君亡故后未过多久亦郁郁而终，而一位外邦贵妇人则将无依无靠的特兰西塔带离了该地，去向成谜，无人知晓其究竟身在何方。她的杳无音信如同一道巨大的浓黑阴霾，彻底笼罩了我后半生的岁月。撕心裂肺的剧痛固然无法永无休止地蔓延，亦无法长久煎熬肉身；唯独那份关于剧痛的记忆，却将与骨血永生相随。或许正是由于这份永不褪色的凄楚记忆，才注定了我至少在某一方面全然异于常人。我深知自己此生再也无法对任何凡间女子燃起半点男女私情了。不，哪怕再世降临一位颠倒众生的卢克雷齐娅·博尔吉亚（Lucrezia Borgia），将狂热崇拜的烈火火种播撒在普天下每一个男儿心头，那些种子也休想在这颗早已荒芜如大漠的心田里绽放出半朵爱情的花蕾。自从痛失特兰西塔的那一刻起，我胸中便唯独剩下一个念头、一份挚爱、一种宗教，而这一切千言万语，尽数凝聚在简简单单的一个词汇之中——那便是祖国（Patria）。
+“整整三年光阴流转，我才得以重返故地寻索佳人。在此期间，我曾向巴西里奥投递了数十封家书，却从未收到过半字回音。在激战厮杀中我两度负伤，其中一次伤势险些要了我的性命。我还曾沦为敌军的阶下囚，在暗无天日的牢狱中苦熬了数月之久。最终我寻得良机越狱逃脱，折返蒙得维的亚求得了一纸休假公文。随即，怀揣着如烈火般炽烈的甜蜜憧憬，我风尘仆仆再度奔赴那片孤绝荒凉的海岸，然而映入眼帘的，却唯有丛生的荒草凄凉覆盖在巴西里奥昔日农舍的废墟之上。在四邻乡野打探之下，我才得知他早在 两年前便已撒手人寰，在他离世之后，遗孀便携着特兰西塔重返了蒙得维的亚。在城中历经了旷日持久的明察暗访，我最终查实那位老妇人在夫君亡故后未过多久亦郁郁而终，而一位外邦贵妇人则将无依无靠的特兰西塔带离了该地，去向成谜，无人知晓其究竟身在何方。她的杳无音信如同一道巨大的浓黑阴霾，彻底笼罩了我后半生的岁月。撕心裂肺的剧痛固然无法永无休止地蔓延，亦无法长久煎熬肉身；唯独那份关于剧痛的记忆，却将与骨血永生相随。或许正是由于这份永不褪色的凄楚记忆，才注定了我至少在某一方面全然异于常人。我深知自己此生再也无法对任何凡间女子燃起半点男女私情了。不，哪怕再世降临一位颠倒众生的卢克雷齐娅·博尔吉亚（Lucrezia Borgia），将狂热崇拜的烈火火种播撒在普天下每一个男儿心头，那些种子也休想在这颗早已荒芜如大漠的心田里绽放出半朵爱情的花蕾。自从痛失特兰西塔的那一刻起，我胸中便唯独剩下一个念头、一份挚爱、一种宗教，而这一切千言万语，尽数凝聚在简简单单的一个词汇之中——那便是祖国（Patria）。
 “悠悠岁月流逝。在围攻我自己的故都蒙得维的亚的那场旷日持久的战役中，我在奥里韦将军（General Oribe）麾下官拜骑兵上尉。某一天，一个少年在我军防线巡逻哨卡前被当场缉拿，险些被作为奸细间谍当场处决。这孩子是从蒙得维的亚城中偷跑出来的，且指名道姓口口声声要寻找我的下落。
 
 ===Original===
@@ -2446,7 +2467,7 @@ He had been sent, he said, by Transita de la Barca, who was lying ill in the tow
 
 ===Chinese===
 
-“据他说，他是受特兰西塔·德·拉·巴尔卡之托特意冒死出城的，那位小姐此刻正卧病在城中垂危等死，渴望在闭眼之前能与我见上最后一面。我当即向对我情深义重的主帅请命，破例获准潜入城中。这趟行程自然凶险万分，且于我而言，其凶险程度恐怕远甚于我麾下的任何同袍军官，皆因在城中守军眼里，我的名姓容貌人尽皆知。然而，通过成功游说驻泊在港口内的一艘法国军舰上的军官们施以援手，我最终达成了心愿。这帮外邦人在当时与交战双方的将领皆保持着体面的睦邻交情，且其中 3 个人（3 个人）此前还曾联袂拜会过我们总司令，乞求批准他们深入腹地猎捕鸵鸟。总司令便将他们引荐给了我，我于是将他们迎入我自家的私人大牧场，好生款待并陪同他们畅快追猎了数天。为了酬谢这份地主之谊，他们曾再三表达感激涕零之意，再三盛情相邀我登舰赴宴，且信誓旦旦扬言但凡我在城中有任何私事需要差遣，常年在城中自由出入的他们定当鼎力效劳。我骨子里向来不喜法国人，认定他们乃是普天下最虚荣自私、因而也是最缺乏骑士风骨的种族；然而既然这帮军官欠着我的人情，我便决定索性用一用这张王牌。趁着夜色的掩护，我潜登了他们的战舰；我向他们和盘托出了我的苦衷，恳请他们容许我乔装打扮成法国水兵的模样，随他们一同登岸入城。经过一番周折推脱，他们终于勉强应承下来，于是次日清晨，我终于得以重返蒙得维的亚城，与我失散多年的特兰西塔重逢。只见她形销骨立、面白如纸、毫无血色地横卧在床榻之上，已然身患某种致命的肺疾绝症步入了风烛残年的最后阶段。在她的床榻上，蜷缩着一个约莫 2 到 3 岁（2 至 3 岁）光景的幼女，容貌与她的母亲惊人地酷肖神似，只需一眼我便笃定这正是特兰西塔的亲生骨肉。眼见佳人沦落至这般凄惨田地，万千悲痛一齐涌上心头，我唯有扑倒在她的床头长跪不起，任由这双眼眸中一生所残存的最后几滴温存清泪尽情倾泻而出。我们东岸人绝非生来铁石心肠、不会流泪的木石之躯，自那之后我也曾数度洒泪，然而每一次却尽是因滔天的狂怒与刻骨的仇恨而落泪。我此生最后一滴为温存柔情而流淌的眼泪，尽数抛洒在了那位命途多舛、奄奄一息的特兰西塔身上。
+“据他说，他是受特兰西塔·德·拉·巴尔卡之托特意冒死出城的，那位小姐此刻正卧病在城中垂危等死，渴望在闭眼之前能与我见上最后一面。我当即向对我情深义重的主帅请命，破例获准潜入城中。这趟行程自然凶险万分，且于我而言，其凶险程度恐怕远甚于我麾下的任何同袍军官，皆因在城中守军眼里，我的名姓容貌人尽皆知。然而，通过成功游说驻泊在港口内的一艘法国军舰上的军官们施以援手，我最终达成了心愿。这帮外邦人在当时与交战双方的将领皆保持着体面的睦邻交情，且其中 三个人此前还曾联袂拜会过我们总司令，乞求批准他们深入腹地猎捕鸵鸟。总司令便将他们引荐给了我，我于是将他们迎入我自家的私人大牧场，好生款待并陪同他们畅快追猎了数天。为了酬谢这份地主之谊，他们曾再三表达感激涕零之意，再三盛情相邀我登舰赴宴，且信誓旦旦扬言但凡我在城中有任何私事需要差遣，常年在城中自由出入的他们定当鼎力效劳。我骨子里向来不喜法国人，认定他们乃是普天下最虚荣自私、因而也是最缺乏骑士风骨的种族；然而既然这帮军官欠着我的人情，我便决定索性用一用这张王牌。趁着夜色的掩护，我潜登了他们的战舰；我向他们和盘托出了我的苦衷，恳请他们容许我乔装打扮成法国水兵的模样，随他们一同登岸入城。经过一番周折推脱，他们终于勉强应承下来，于是次日清晨，我终于得以重返蒙得维的亚城，与我失散多年的特兰西塔重逢。只见她形销骨立、面白如纸、毫无血色地横卧在床榻之上，已然身患某种致命的肺疾绝症步入了最后阶段。在她的床榻上，蜷缩着一个约莫 两三岁光景的幼女，容貌与她的母亲惊人地酷肖神似，只需一眼我便笃定这正是特兰西塔的亲生骨肉。眼见佳人沦落至这般凄惨田地，万千悲痛一齐涌上心头，我唯有扑倒在她的床头长跪不起，任由这双眼眸中一生所残存的最后几滴温存清泪尽情倾泻而出。我们东岸人绝非生来铁石心肠、不会流泪的木石之躯，自那之后我也曾数度洒泪，然而每一次却尽是因滔天的狂怒与刻骨的仇恨而落泪。我此生最后一滴为温存柔情而流淌的眼泪，尽数抛洒在了那位命途多舛、奄奄一息的特兰西塔身上。
 “她言简意赅地向我讲述了她的遭遇。我寄出的信函当年从未有一封能送达巴西里奥手中；人们皆揣测我早已战死沙场，抑或是早已移情别恋。
 
 ===Original===
@@ -2457,7 +2478,7 @@ When her mother lay dying in Montevideo she was visited by a wealthy Argentine l
 
 ===Chinese===
 
-“当她的母亲在蒙得维的亚病入膏肓之际，一位名叫罗梅罗（Romero）的阿根廷富孀登门探视，这妇人不过是道听途说了特兰西塔那绝世的倾城美貌，纯粹出于猎奇的好奇心前来一窥究竟。然而一见之下，她便彻底被这姑娘的容貌倾倒，当场提出愿收养她作为自己的名义养女抚育成人。面对这番提议，那位贫病交加、大限将至的垂死母亲只得含泪欣然应允。特兰西塔就这样被带到了布宜诺斯艾利斯，在那里请了名师悉心点拨调教，出入于金碧辉煌的豪门盛景之中。起初，这般锦衣玉食的阔绰生活确实令她感到新奇着迷；通都大邑的繁华欢场，以及她的美貌所博得的如潮倾慕，一度占据了她年轻的心扉，令她心满意足。然而当她年满 17 岁（17 岁）那年，罗梅罗夫人却作主将她许配给了当地一位名叫安德拉达（Andrada）的豪门阔少。那是一个流连欢场的浮浪子弟、嗜赌如命的浪荡赌徒与穷奢极欲的享乐之徒，皆因对这姑娘萌生了一股狂乱难遏的占有欲，便施展手腕买通了那位夫人为他说媒拉纤。在拜堂成亲之前，特兰西塔曾向他坦言相告，自己对他绝无可能产生任何深挚的情爱；然而这个禽兽不如的恶棍对此却浑不在意，正如一切纯凭肉欲驱使的畜生一样，他所渴求的仅仅是据有她那具绝世的美色皮囊罢了。完婚后不久，他便将她带往欧洲，皆因他心知肚明，对于一个腰缠万贯、而灵魂深处兼具猪猡的贪婪与山羊的淫靡之徒而言，纸醉金迷的巴黎远比拉普拉塔河畔（Plata）更惬意快活得多。在巴黎，特兰西塔过着浮华喧闹却痛苦不堪的惨淡岁月。她丈夫对她那短暂的肉欲狂热转瞬即逝，随之而来的便是无休止的冷落、侮辱与践踏。在熬过了整整 3 年（3 年）度日如年的悲惨光阴后，那禽兽索性将她彻底遗弃，公然与另一个情妇双宿双飞；心力交瘁、病体支离的特兰西塔最终唯有携着年幼的骨肉，凄然漂洋过海逃回了自己的祖国。在蒙得维的亚困顿飘零了数月（几个月）之后，她偶然在街谈巷议中听闻我还侥幸活着、且正身在城外的攻城义军之中；因迫切渴望在临终前将唯一的遗愿托付给昔日的心腹知己，她才命人冒死出城寻我。
+“当她的母亲在蒙得维的亚病入膏肓之际，一位名叫罗梅罗（Romero）的阿根廷富孀登门探视，这妇人不过是道听途说了特兰西塔那绝世的倾城美貌，纯粹出于猎奇的好奇心前来一窥究竟。然而一见之下，她便彻底被这姑娘的容貌倾倒，当场提出愿收养她作为自己的名义养女抚育成人。面对这番提议，那位贫病交加、大限将至的垂死母亲只得含泪欣然应允。特兰西塔就这样被带到了布宜诺斯艾利斯，在那里请了名师悉心点拨调教，出入于金碧辉煌的豪门盛景之中。起初，这般锦衣玉食的阔绰生活确实令她感到新奇着迷；通都大邑的繁华欢场，以及她的美貌所博得的如潮倾慕，一度占据了她年轻的心扉，令她心满意足。然而当她年满十七岁那年，罗梅罗夫人却作主将她许配给了当地一位名叫安德拉达（Andrada）的豪门阔少。那是一个流连欢场的浮浪子弟、嗜赌如命的浪荡赌徒与穷奢极欲的享乐之徒，皆因对这姑娘萌生了一股狂乱难遏的占有欲，便施展手腕买通了那位夫人为他说媒拉纤。在拜堂成亲之前，特兰西塔曾向他坦言相告，自己对他绝无可能产生任何深挚的情爱；然而这个禽兽不如的恶棍对此却浑不在意，正如一切纯凭肉欲驱使的畜生一样，他所渴求的仅仅是据有她那具绝世的美色皮囊罢了。完婚后不久，他便将她带往欧洲，皆因他心知肚明，对于一个腰缠万贯、而灵魂深处兼具猪猡的贪婪与山羊的淫靡之徒而言，纸醉金迷的巴黎远比拉普拉塔河畔（Plata）更惬意快活得多。在巴黎，特兰西塔过着浮华喧闹却痛苦不堪的惨淡岁月。她丈夫对她那短暂的肉欲狂热转瞬即逝，随之而来的便是无休止的冷落、侮辱与践踏。在熬过了整整三年度日如年的悲惨光阴后，那禽兽索性将她彻底遗弃，公然与另一个情妇双宿双飞；心力交瘁、病体支离的特兰西塔最终唯有携着年幼的骨肉，凄然漂洋过海逃回了自己的祖国。在蒙得维的亚困顿飘零了数月之后，她偶然在街谈巷议中听闻我还侥幸活着、且正身在城外的攻城义军之中；因迫切渴望在临终前将唯一的遗愿托付给昔日的心腹知己，她才命人冒死出城寻我。
 “我的朋友，你能否猜得透，天下间又有哪一个须眉男儿，能猜得透特兰西塔在弥留之际所向我托付的遗愿究竟何等悲怆？
 “她伸出枯槁的纤手，指着床榻上的幼女凄声说道：‘难道你没瞧见，小玛加丽塔身上同样继承了这份致命的美貌天赐么——正是这份诅咒，曾替我换来了虚幻的锦衣玉食，却也换来了刻骨铭心的锥心之痛与英年早逝的凄惨下场！用不了多久，甚至或许在我闭眼之前，这世上便绝不会缺少新的罗梅罗夫人登门收养她，然后有朝一日再将她如当年出卖我那般，高价贩卖给某个腰缠万贯却冷酷残忍的富商豪绅；皆因这般动人心魄的容颜，又岂能长久隐匿于世人的贪婪眼目之下？
 
@@ -2471,7 +2492,7 @@ It was with very different views for her that I secretly left Paris and returned
 
 ===Chinese===
 
-“‘正是为了替她谋求一条截然不同的生路，我当年才不惜隐姓埋名秘密逃离巴黎潜返故里。在欧罗巴虚掷的那段生不如死的悲惨岁月里，我日日夜夜无时无刻不在魂牵梦萦着自己当年在那片孤寂海岸上度过的无瑕童年；直到重病缠身之际，我终于横下一条心，誓要重返那片深爱的故土断崖，在当年曾赐予我无尽欢乐的乐土上平静度过残生。我原本的宏愿，是在那片荒原上物色一户忠厚淳朴的乡野农家，恳请他们收留小玛加丽塔，将她当作寻常农家闺女抚育成人，让她一生一世彻底与她生父的显赫门第隔绝，对通都大邑中男男女女那等勾心斗角的肮脏活法一无所知。然而连年围城的烽火与我江河日下的垂危病体，却将这出宏图彻底化作了泡影。我自知大限已至，注定要埋骨于此，再也无缘重见那片你我当年曾无数次并肩远眺滚滚怒涛的孤寂海疆了。然而眼下我心中唯独放不下的，唯有可怜的小玛加丽塔，她转瞬间便要沦为一个无父无母的苦命孤儿：仁慈的挚友啊，你难道就不能伸出援手替我拯救她么？请向我起誓，发誓你一定会将她带往遥远的偏僻荒原，将她当作寻常高乔农家的女儿抚养成眷，让她那禽兽生父生生世世休想寻索到她的踪迹！设若你能在此刻向我许下这番重誓，我眼下便情愿将她托付在你的掌心，哪怕在闭眼辞世的最后一刻，剥夺我眼前有骨肉相伴的凄凉慰藉，我也死而无憾！’
+“‘正是为了替她谋求一条截然不同的生路，我当年才不惜隐姓埋名秘密逃离巴黎潜返故里。在欧罗巴虚掷的那段生不如死的悲惨岁月里，我日日夜夜无时无刻不在魂牵梦萦着自己当年在那片孤寂海岸上度过的无瑕童年；直到重病缠身之际，我终于横下一条心，誓要重返那片深爱的故土断崖，在当年曾赐予我无尽欢乐的乐土上平静度过残生。我原本的宏愿，是在那片荒原上物色一户忠厚淳朴的乡野农家，恳请他们收留小玛加丽塔，将她当作寻常农家闺女抚育成人，让她一生一世彻底与她生父的显赫门第隔绝，对通都大邑中男男女女那等勾心斗角的肮脏活法一无所知。然而连年围城的烽火与我江河日下的垂危病体，却将这出宏图彻底化作了泡影。我自知大限已至，注定要埋骨于此，再也无缘重见那片你我当年曾无数次并肩远眺滚滚怒涛的孤寂海疆了。然而眼下我心中唯独放不下的，唯有可怜的小玛加丽塔，她转瞬间便要沦为一个无父无母的苦命孤儿：仁慈的挚友啊，你难道就不能伸出援手替我拯救她么？请向我起誓，发誓你一定会将她带往遥远的偏僻荒原，将她当作寻常高乔农家的女儿抚养成人，让她那禽兽生父生生世世休想寻索到她的踪迹！设若你能在此刻向我许下这番重誓，我眼下便情愿将她托付在你的掌心，哪怕在闭眼辞世的最后一刻，剥夺我眼前有骨肉相伴的凄凉慰藉，我也死而无憾！’
 “我当面向她郑重起誓，定当不折不扣践行她的遗愿，并承诺在往后岁月里只要时局允许，定会频频探视照看这孩子，待她及笄成人之际，亲自为她物色一位忠厚善良的如意郎君。然而我当时却硬是不忍心在弥留之际骨肉分离夺走她的孩子。我宽慰她说，一旦她魂归天国，玛加丽塔便会被火速护送登上港内的法国战舰，随后安全转交到我的营帐，且我心中早有人选，定会将她妥帖安置在一户深明大义、对我忠心耿耿且对我言听计从的淳朴农家之中抚育。
 “她终于含笑释怀，而我则依依惜别步出内室，紧锣密鼓地筹谋打点践行誓约所需的一切环节。数周之后，特兰西塔撒手人寰，那个孩子随即被密密护送到了我的军前。我当即命心腹将她秘密送往了巴塔塔的农舍，在对自身的显赫身世一无所知的情形下，她如她母亲当年所期许的那般，在旷野间自生自长。但愿她来日方长，切莫重蹈不幸特兰西塔的覆辙，沦入披着人皮的嗜血凶兽的魔爪！”
 “阿门！”我由衷地惊叹道，“然而设若这孩子有朝一日理应继承一笔泼天巨富，将属于她的家业物归原主岂非才是天经地义的正道？”
@@ -2492,7 +2513,7 @@ I laughed, not very gaily, I must confess, and answered that there was no need t
 
 “若要断言我对这孩子的疼惜胜过了天下间其余所有人，那未免言过其实；我胸中唯独挂念的，纯粹是特兰西塔临终前的谆谆重托；于我而言，唯有不折不扣践行遗愿方是人间唯一的公理正道。设若当年我未能将这些重托恪守至最后一字，那我余生势必将深陷无穷无尽的自责悔恨之中。倘若来日方长有朝一日我能在沙场上与安德拉达那厮狭路相逢，一剑贯穿那厮的心窝，我心底却决不会产生半丝半毫的悔意。”
 在漫长的沉寂过后，他抬眼凝视着我正色道：“理查德，初次邂逅之际，你分明对那位倾城佳人倾慕动容、情根深种。听好了，只要你点头应承，我便作主将她许配给你为妻！她天真烂漫，不谙世事，温存体贴，大人吩咐她倾心去爱谁，她便会矢志不渝地去爱谁。巴塔塔那一门上下对我向来言听计从。”
-我苦涩地摇了摇头，嘴角泛起一丝凄然的苦笑，心头蓦然发觉，近几日来接踵而至的风云变故早已将玛加丽塔娇美的倩影在我心底冲淡了大半。况且，这突如其来的求亲提议，更以一种令人猝不及防的沉重姿态，将一个铁打的冷酷事实硬生生砸在我的眼前——凡人男儿只要在教堂神坛前行过一次昏礼大典，便注定已将自身所属性别最辉煌神圣的特权一次性挥霍殆尽——我指的当然是在法律仅容许一夫一妻制明媒正娶的文明邦国之中。无论我日后撞见何等摄人心魄的绝代佳人，我命中注定再也无权堂而皇之地向任何女子吐露“做我的妻子吧”这句誓言了。然而我自然并未将这番实情和盘托付给将军。
+我苦涩地摇了摇头，嘴角泛起一丝凄然的苦笑，心头蓦然发觉，近几日来接踵而至的风云变故早已将玛加丽塔娇美的倩影在我心底冲淡了大半。况且，这突如其来的求亲提议，更以一种令人猝不及防的沉重姿态，将一个铁打的冷酷事实硬生生砸在我的眼前——凡人男儿只要在教堂神坛前行过一次婚礼大典，便注定已将自身所属性别最辉煌神圣的特权一次性挥霍殆尽——我指的当然是在法律仅容许一夫一妻制明媒正娶的文明邦国之中。无论我日后撞见何等摄人心魄的绝代佳人，我命中注定再也无权堂而皇之地向任何女子吐露“做我的妻子吧”这句誓言了。然而我自然并未将这番实情和盘托付给将军。
 “哈，你定是在心底盘算顾虑种种繁文缛节的苛刻条件吧，”将军笑道，“放心，绝无任何羁绊苛求。”
 “不，您这回可当真是猜走了眼——仅此一遭，”我回敬道，“那姑娘确如您所言般完美无瑕；我生平从未得见过比她更倾国倾城的无双尤物，亦从未听闻过比您方才所披露的关于她身世的传奇更动人心魄的凄美故事。我唯有在心底默默呼应您的祈愿，但愿她莫要重蹈她生母的不幸覆辙。所幸她在名义上并非德·拉·巴尔卡一脉的子嗣，或许命运之神念及于此，能对她高抬贵手网开一面吧。”
 他目光如炬地审视了我一眼，意味深长地微笑道：“或许你此刻心头所挂念的，并非玛加丽塔，而全然是多洛蕾丝吧，”他说，“身为年长者，容我当头棒喝提醒你一句其中的凶险，我的年轻朋友。她早已名花有主，许配给旁人为妇了。”
@@ -2516,7 +2537,7 @@ Much of my time was spent in the pleasant orchard adjoining the house. Here, gro
 ===Chinese===
 
 有了代步的骏马，且我的伤臂大为好转、吊带与其说是为了固定不如说是充作装饰，除了先前许下不立即逃跑的承诺之外，其实再无任何由头能将我长久挽留在这座惬意宜人的白宫（Casa Blanca）隐居之所了；换言之，设若我是一个铁石心肠或生铁铸造的无情汉子便当真如此；然而作为血肉之躯的凡人——且恰好是极易动情的一副凡胎肉骨——我无论如何也无法说服自己伤势已彻底痊愈、足以在这片动荡不安的土地上展开漫漫长途跋涉。况且，我离开蒙得维的亚的时日早已如此漫长，多耽搁几日少耽搁几日横竖也无关紧要；于是乎，我便顺理成章地继续留了下来，尽情享受着新结识的朋友们的温存陪伴，然而每过一天，甚至每过一个时辰，一想到自己终将不得不狠心同多洛蕾丝（Dolores）割舍分别，我心头便越发无法忍受这般煎熬。
-我的大部分闲暇时光都是在宅院毗邻的那座幽雅果园里消磨的。园中错落有致、极富野趣地生长着五六十株（50 到 60 株）上了年岁的老桃树、油桃树、杏树、李树和樱桃树，树干足有成年男子的两倍大腿粗细；它们从未遭受过果农剪刀或锯条的残害修剪，庞大的树冠与覆满苍灰地衣的粗粝树皮，赋予了它们一种饱经风霜的古老沧桑之美。在树下的泥土周围，繁茂地盛开着许多我们在旧大陆（Old World）所熟识的亲切花园花卉，如诗如画般交织成一片绚烂的迷离景致，凡是地球上白人定居的温带区域，宅院前后往往皆能见到它们的身影。这里盛开着自古流传的桂竹香、紫罗兰与金盏花，高耸的蜀葵、娇艳的虞美人、明丽的矢车菊；还有半掩在草丛之中的三色堇与勿忘我。红、白、蓝各色的飞燕草处处争奇斗艳；还有那一抹令人难以忘怀的石竹花（sweet-william），一如往昔般明艳挺拔、质感温润如天鹅绒，然而尽管它花色灼灼、生着硬挺的青翠叶鞘，却依旧宛如旧时那般带着几分羞答答的局促神采，仿佛为自己那个过于甜腻的芳名感到难为情一般。这些花卉并未经过人工刻意培植，全凭年复一年散落在泥土里的种子自生自长，园丁除了偶尔除除杂草、在酷暑天泼洒些许清水之外，并未对它们施以更多干预。眼下夏至的酷暑已然消散——在此期间欧洲花园花卉往往会告别花期暂歇一季——如今它们换上了一袭最璀璨夺目的盛装，以迎接自 2 月至 5 月（2 月到 5 月）长达数月的漫长秋季‘第二春’。
+我的大部分闲暇时光都是在宅院毗邻的那座幽雅果园里消磨的。园中错落有致、极富野趣地生长着五六十株上了年岁的老桃树、油桃树、杏树、李树和樱桃树，树干足有成年男子的两倍大腿粗细；它们从未遭受过果农剪刀或锯条的残害修剪，庞大的树冠与覆满苍灰地衣的粗粝树皮，赋予了它们一种饱经风霜的古老沧桑之美。在树下的泥土周围，繁茂地盛开着许多我们在旧大陆（Old World）所熟识的亲切花园花卉，如诗如画般交织成一片绚烂的迷离景致，凡是地球上白人定居的温带区域，宅院前后往往皆能见到它们的身影。这里盛开着自古流传的桂竹香、紫罗兰与金盏花，高耸的蜀葵、娇艳的虞美人、明丽的矢车菊；还有半掩在草丛之中的三色堇与勿忘我。红、白、蓝各色的飞燕草处处争奇斗艳；还有那一抹令人难以忘怀的石竹花（sweet-william），一如往昔般明艳挺拔、质感温润如天鹅绒，然而尽管它花色灼灼、生着硬挺的青翠叶鞘，却依旧宛如旧时那般带着几分羞答答的局促神采，仿佛为自己那个过于甜腻的芳名感到难为情一般。这些花卉并未经过人工刻意培植，全凭年复一年散落在泥土里的种子自生自长，园丁除了偶尔除除杂草、在酷暑天泼洒些许清水之外，并未对它们施以更多干预。眼下夏至的酷暑已然消散——在此期间欧洲花园花卉往往会告别花期暂歇一季——如今它们换上了一袭最璀璨夺目的盛装，以迎接自二月至五月长达数月的漫长秋季“第二春”。
 
 ===Original===
 
@@ -2524,7 +2545,7 @@ At the farther end of this wilderness of flowers and fruit trees was an aloe hed
 
 ===Chinese===
 
-在这片果木与繁花的荒野尽头，矗立着一道芦荟树篱，巨大的肉质叶片如混乱无章的重重厚板般向外伸展，足足霸占了二三十码（20 到 30 码）宽的地界。这道树篱宛如一抹依附在人类驯化的园林旁侧的原始旷野；而那些不被容许与名花争芳斗艳的杂草与野雏，便如被从开阔平原上驱赶出来的草蛇一般，纷纷在此觅得了一处庇护所。在尖刺密布的粗暴堡垒护佑之下，毒芹只要能迎着阳光探出头来，便欣然展开羽状深绿叶簇与雪白的伞形花序。其间还穿插生长着龙葵及其他茄科杂草，结出一串串青紫相间的小浆果，以及野燕麦、狗尾草和荨麻。树篱赐予了它们庇护，却吝于给予水分，因而所有这些野草无不显出一副凄凉干瘪的饥渴面相，顺着强健的芦荟粗茎攀爬挣扎。这道树篱同样是繁衍生灵的乐土。里面栖息着田鼠、豚鼠以及行踪诡秘的小蜥蜴；蟋蟀终日不绝地在篱下引吭高歌，而在每一处稍有空隙的枝丫间，绿腹金蛛都结出了几何形状的规整巨网。因饱含蛛虫，这里便成了那些昆虫界的亡命之徒——泥蜂（mason-wasp）绝佳的捕猎场，它们身披猩红与赤金相间的绚烂战袍，在空中嗡嗡轰鸣盘旋飞舞。此外还有许多生性胆怯的小鸟栖息于此，其中我最偏爱的当属鹪鹩，皆因就其容貌以及那副叽叽喳喳、蹦蹦跳跳、手舞足蹈的做派而言，它与我们英格兰本土的家鹪鹩别无二致，尽管它的啼鸣远比英国鸟雀更加圆润浑厚、激越昂扬。在树篱的另一侧是一片牧场（potrero），里面圈养着一头产奶的母牛和两三匹（2 到 3 匹）马。男仆内波穆西诺（Nepomucino）总揽着果园与牧场的一切杂务，甚至在某种程度上俨然充当着整座府邸的大管家。内波穆西诺是一个纯正的黑人，身材矮小，顶着一颗浑圆的脑袋，生着一双有些昏花的老眼，身高约莫 5 英尺 4 英寸（5 尺 4 寸），头上稀疏卷曲的短发已然一片花白；他的言谈举止迟缓从容，那双黝黑或巧克力色的枯瘦手指关节僵硬弯曲，各自不听使唤地指向不同方位。在人类这一物种之中，我生平从未见过任何一人的尊严仪态能与内波穆西诺相提并论，他那一副深沉庄穆的威严神态与举止，不由得令人强烈联想起一尊神气活现的猫头鹰。
+在这片果木与繁花的荒野尽头，矗立着一道芦荟树篱，巨大的肉质叶片如混乱无章的重重厚板般向外伸展，足足霸占了二三十码宽的地界。这道树篱宛如一抹依附在人类驯化的园林旁侧的原始旷野；而那些不被容许与名花争芳斗艳的杂草与野雏，便如被从开阔平原上驱赶出来的草蛇一般，纷纷在此觅得了一处庇护所。在尖刺密布的粗暴堡垒护佑之下，毒芹只要能迎着阳光探出头来，便欣然展开羽状深绿叶簇与雪白的伞形花序。其间还穿插生长着龙葵及其他茄科杂草，结出一串串青紫相间的小浆果，以及野燕麦、狗尾草和荨麻。树篱赐予了它们庇护，却吝于给予水分，因而所有这些野草无不显出一副凄凉干瘪的饥渴面相，顺着强健的芦荟粗茎攀爬挣扎。这道树篱同样是繁衍生灵的乐土。里面栖息着田鼠、豚鼠以及行踪诡秘的小蜥蜴；蟋蟀终日不绝地在篱下引吭高歌，而在每一处稍有空隙的枝丫间，绿腹金蛛都结出了几何形状的规整巨网。因饱含蛛虫，这里便成了那些昆虫界的亡命之徒——泥蜂（mason-wasp）绝佳的捕猎场，它们身披猩红与赤金相间的绚烂战袍，在空中嗡嗡轰鸣盘旋飞舞。此外还有许多生性胆怯的小鸟栖息于此，其中我最偏爱的当属鹪鹩，皆因就其容貌以及那副叽叽喳喳、蹦蹦跳跳、手舞足蹈的做派而言，它与我们英格兰本土的家鹪鹩别无二致，尽管它的啼鸣远比英国鸟雀更加圆润浑厚、激越昂扬。在树篱的另一侧是一片牧场（potrero），里面圈养着一头产奶的母牛和两三匹马。男仆内波穆西诺（Nepomucino）总揽着果园与牧场的一切杂务，甚至在某种程度上俨然充当着整座府邸的大管家。内波穆西诺是一个纯正的黑人，身材矮小，顶着一颗浑圆的脑袋，生着一双有些昏花的老眼，身高约莫五英尺四英寸，头上稀疏卷曲的短发已然一片花白；他的言谈举止迟缓从容，那双黝黑或巧克力色的枯瘦手指关节僵硬弯曲，各自不听使唤地指向不同方位。在人类这一物种之中，我生平从未见过任何一人的尊严仪态能与内波穆西诺相提并论，他那一副深沉庄穆的威严神态与举止，不由得令人强烈联想起一尊神气活现的猫头鹰。
 
 ===Original===
 
@@ -2617,8 +2638,8 @@ Lying awake that night﻿—for the thought that I had pained and offended Dolor
 ===Chinese===
 
 那一吻我不仅收下了，且掠夺的远远不止于此，既然如今我已然贪婪享用过了这份如痴如醉、转瞬即逝的虚幻欢愉，我便绝无法忍受自己像个卑鄙懦夫般赖账脱逃。
-我满心郁结地步出大屋，在果园里失魂落魄地来回踱步了整整两三个小时（2 到 3 个小时），痴心妄想着多洛蕾丝或许会回心转意来到园中寻我，然而那天我却再也未能得见她的倩影。晚饭席间，唐娜·梅赛德斯显得异样和颜悦色，显而易见女儿并未将心底的隐秘向母亲和盘托出。这位慈祥单纯的妇人关切地告知我说，多洛蕾丝正遭受着严重的头风发作之苦，全因早饭时贪嘴在吃过一片西瓜后又误饮了一杯红葡萄酒所致——她老人家还不忘顺带严肃告诫我切莫犯下这等饮食大忌。
-那一夜我在床榻上辗转反侧彻夜难眠——皆因一想到自己竟令多洛蕾丝蒙受了这般锥心之痛与奇耻大辱，我便痛悔得无法合眼——最终，我横下一条心，决定即刻动身投奔圣科洛马麾下。唯有这一断然抉择方能稍稍宽慰我备受煎熬的良心，且我唯一的期冀，便是靠着这份舍命从军的赤诚，重新赢回这位我已然爱之入骨的红颜知己的信任与尊重。而一旦下定决心迈出这一步，眼前顿时浮现出种种意想不到的莫大好处，以至于我甚至暗暗纳罕自己当初为何竟未曾早作决断；人生在世，往往正是过度的瞻前顾后让我们白白错失了半数良机。不过是多经受数日伴随着刀光剑影的行军打仗罢了，且因裹挟着凶险刺激而更显快意，届时我便能以开国元勋的荣耀姿态重返蒙得维的亚，身后有着一帮位高权重、感恩戴德的显贵同袍作为依仗，足以在异国他乡大展宏图。不错，我越想越觉热血沸腾，自言自语道，一旦这支专横跋扈、臭名昭著且昏聩腐朽的红党政权被枪炮与利刃彻底荡平赶出这片国土——这是理所当然势在必行的——我便会昂然走向圣科洛马呈交配剑，以此断然之举重归我的英国臣民正朔，并作为协助起义义举的唯一封赏，恳请他老人家出面替我谋个差事，譬如指派我去腹地掌管某座万顷良田的大牧场（estancia）。到了那时，或许就在他名下的某处私产之上，我便能如鱼得水、快活赛神仙，在旷野上纵马追猎鸵鸟，围着火堆品尝带皮烤肉（carne con cuero），坐拥一支由 20 匹（20 匹）奶油色骏马构成的私家马群（tropilla）专供跨骑，并靠着贩运牛皮、兽角、牛脂等本土土特产，稳稳当当积攒下一笔体面的家业。晨曦微露之际，我骨碌翻身下床套好马鞍；随后寻着了那位庄穆威严的内波穆西诺——他向来是府里起得最早的百灵鸟（或是早起的黑鸟）——托他转告他的女主人，就说我打算去军营陪伴圣科洛马将军共度此日。
+我满心郁结地步出大屋，在果园里失魂落魄地来回踱步了整整两三个小时，痴心妄想着多洛蕾丝或许会回心转意来到园中寻我，然而那天我却再也未能得见她的倩影。晚饭席间，唐娜·梅赛德斯显得异样和颜悦色，显而易见女儿并未将心底的隐秘向母亲和盘托出。这位慈祥单纯的妇人关切地告知我说，多洛蕾丝正遭受着严重的头风发作之苦，全因早饭时贪嘴在吃过一片西瓜后又误饮了一杯红葡萄酒所致——她老人家还不忘顺带严肃告诫我切莫犯下这等饮食大忌。
+那一夜我在床榻上辗转反侧彻夜难眠——皆因一想到自己竟令多洛蕾丝蒙受了这般锥心之痛与奇耻大辱，我便痛悔得无法合眼——最终，我横下一条心，决定即刻动身投奔圣科洛马麾下。唯有这一断然抉择方能稍稍宽慰我备受煎熬的良心，且我唯一的期冀，便是靠着这份舍命从军的赤诚，重新赢回这位我已然爱之入骨的红颜知己的信任与尊重。而一旦下定决心迈出这一步，眼前顿时浮现出种种意想不到的莫大好处，以至于我甚至暗暗纳罕自己当初为何竟未曾早作决断；人生在世，往往正是过度的瞻前顾后让我们白白错失了半数良机。不过是多经受数日伴随着刀光剑影的行军打仗罢了，且因裹挟着凶险刺激而更显快意，届时我便能以开国元勋的荣耀姿态重返蒙得维的亚，身后有着一帮位高权重、感恩戴德的显贵同袍作为依仗，足以在异国他乡大展宏图。不错，我越想越觉热血沸腾，自言自语道，一旦这支专横跋扈、臭名昭著且昏聩腐朽的红党政权被枪炮与利刃彻底荡平赶出这片国土——这是理所当然势在必行的——我便会昂然走向圣科洛马呈交配剑，以此断然之举重归我的英国臣民正朔，并作为协助起义义举的唯一封赏，恳请他老人家出面替我谋个差事，譬如指派我去腹地掌管某座万顷良田的大牧场（estancia）。到了那时，或许就在他名下的某处私产之上，我便能如鱼得水、快活赛神仙，在旷野上纵马追猎鸵鸟，围着火堆品尝带皮烤肉（carne con cuero），坐拥一支由二十匹奶油色骏马构成的私家马群（tropilla）专供跨骑，并靠着贩运牛皮、兽角、牛脂等本土土特产，稳稳当当积攒下一笔体面的家业。晨曦微露之际，我骨碌翻身下床套好马鞍；随后寻着了那位庄穆威严的内波穆西诺——他向来是府里起得最早的百灵鸟（或是早起的黑鸟）——托他转告他的女主人，就说我打算去军营陪伴圣科洛马将军共度此日。
 
 ===Original===
 
@@ -2629,8 +2650,8 @@ In the afternoon we went together to see the ladies, and the General had a very 
 ===Chinese===
 
 从这位老汉手里接过一盅热气腾腾的马黛茶（maté）一饮而尽后，我飞身上马，一路放蹄狂奔疾驰出了埃尔莫利诺镇。
-赶到已然拔营移防至距镇子四五英里（4 到 5 英里）开外旷野的起义军营地时，只见圣科洛马正整装待发准备登鞍，率队奔赴八九里格（8 到 9 里格）开外的一座小集镇执行收编任务。他当即盛情相邀我与他策马同行，并欣然表态说，得知我回心转意决定投笔从戎，他老人家深感欣慰，却丝毫不觉意外。我们直到夜深更定方才折返大营，而接下来的整整一天，全在单调枯燥的骑兵队列冲杀演练中虚度过去。随后我向将军告假，恳请批准我重返白宫向府上的朋友们正式道别。他告知我说他本人次日清晨亦打算亲赴埃尔莫利诺，届时顺道带我同往。翌晨抵达镇上后，他所办的第一桩要务，便是打发我前往镇上首屈一指的大杂货商铺——那掌柜对白党领袖深信不疑，眼下正以惊人的暴利飞速清仓甩卖大批军需辎重，而充当结算报酬的，不过是圣科洛马大笔一挥签下的数张欠条白条罢了。这位精明地将政治与买卖融为一体的好心掌柜，替我置办了一套齐整且急需的戎装行头，其中包括一套厚实的毛呢便服、一顶宽檐深色软毡帽、一双高筒皮马靴以及一领雨披。回到设立在镇中心广场官厅的起义军司令部大本营后，我正式领到了属于我的佩剑，这柄凶煞的兵刃挂在我这身平民装束上显得颇不协调；然而在这方面，我们这支草莽义军里每 50 个人（50 人）中倒有 49 个人（49 人）同我一样不伦不类，我倒也没什么好自惭形秽的。
-午后时分，我们二人联袂前往白宫探视女眷，将军受到了两位女士极其热忱的盛情款待，唐娜·梅赛德斯对我亦是嘘寒问暖，唯独多洛蕾丝对待我的态度却冷淡疏离到了极点，眼见我腰悬利剑、投身于她昔日口口声声引为信仰的神圣大义，她脸上竟未曾流露出半丝欢愉或讶异之色。这记当头冷水令我大失所望，更对她这番冷酷作态心生恼意。晚饭席间大家高谈阔论盘桓良久，饭后将军先行告退，临别前严令我务必于次日清晨 5 点钟（5 点）整在中心广场帅旗下准时归队。随后我竭力寻找机会想要同多洛蕾丝单独搭话，她却处心积虑避之唯恐不及，且入夜之后府上又迎来了数位宾客——来自镇上的几位名媛贵妇与军营赶来的三四名（3 到 4 名）青年军官，满堂欢歌漫舞一直折腾至夜半更深方才散场。
+赶到已然拔营移防至距镇子四五英里开外旷野的起义军营地时，只见圣科洛马正整装待发准备登鞍，率队奔赴八九里格开外的一座小集镇执行收编任务。他当即盛情相邀我与他策马同行，并欣然表态说，得知我回心转意决定投笔从戎，他老人家深感欣慰，却丝毫不觉意外。我们直到夜深更定方才折返大营，而接下来的整整一天，全在单调枯燥的骑兵队列冲杀演练中虚度过去。随后我向将军告假，恳请批准我重返白宫向府上的朋友们正式道别。他告知我说他本人次日清晨亦打算亲赴埃尔莫利诺，届时顺道带我同往。翌晨抵达镇上后，他所办的第一桩要务，便是打发我前往镇上首屈一指的大杂货商铺——那掌柜对白党领袖深信不疑，眼下正以惊人的暴利飞速清仓甩卖大批军需辎重，而充当结算报酬的，不过是圣科洛马大笔一挥签下的数张欠条白条罢了。这位精明地将政治与买卖融为一体的好心掌柜，替我置办了一套齐整且急需的戎装行头，其中包括一套厚实的毛呢便服、一顶宽檐深色软毡帽、一双高筒皮马靴以及一领雨披。回到设立在镇中心广场官厅的起义军司令部大本营后，我正式领到了属于我的佩剑，这柄凶煞的兵刃挂在我这身平民装束上显得颇不协调；然而在这方面，我们这支草莽义军里每五十个人中倒有 四十九个人同我一样不伦不类，我倒也没什么好自惭形秽的。
+午后时分，我们二人联袂前往白宫探视女眷，将军受到了两位女士极其热忱的盛情款待，唐娜·梅赛德斯对我亦是嘘寒问暖，唯独多洛蕾丝对待我的态度却冷淡疏离到了极点，眼见我腰悬利剑、投身于她昔日口口声声引为信仰的神圣大义，她脸上竟未曾流露出半丝欢愉或讶异之色。这记当头冷水令我大失所望，更对她这番冷酷作态心生恼意。晚饭席间大家高谈阔论盘桓良久，饭后将军先行告退，临别前严令我务必于次日清晨五点钟整在中心广场帅旗下准时归队。随后我竭力寻找机会想要同多洛蕾丝单独搭话，她却处心积虑避之唯恐不及，且入夜之后府上又迎来了数位宾客——来自镇上的几位名媛贵妇与军营赶来的三四名青年军官，满堂欢歌漫舞一直折腾至夜半更深方才散场。
 
 ===Original===
 
@@ -2647,11 +2668,11 @@ I was stung by the extreme bitterness of her tone. “You are unjust to me,” I
 
 ===Chinese===
 
-眼见始终寻不着私下攀谈的良机，又唯恐耽误了清晨 5 点（5 点）的军令集结，我最终满心沮丧与受挫地怏怏退回了自己的客房。连衣服都未脱，我便一头栽倒在床榻之上，鉴于连日奔波跨骑劳顿至极，不多时我便沉沉睡去。当我苏醒过来时，只见一轮皎洁明澈的圆月正透过敞开的门窗倾泻入满室银辉，恍惚间令我误以为已然拂晓天明，我便骨碌翻身坐起。屋里没有计时之物，唯有步入正厅大起居室方能查验那座古旧的老式 8 日链（8 日链）大座钟。当我轻步摸索来到大厅时，眼前的一幕令我目瞪口呆——只见多洛蕾丝正身披素白长裙，神情落寞凄婉地倚坐在敞开的窗扉旁。我的闯入惊动了她，她猛地起身站立，满头乌黑如墨的长发未绾未系、肆意披散在削肩之上，愈发将那一幅绝美的面庞衬托得惨白如纸。
+眼见始终寻不着私下攀谈的良机，又唯恐耽误了清晨五点的军令集结，我最终满心沮丧与受挫地怏怏退回了自己的客房。连衣服都未脱，我便一头栽倒在床榻之上，鉴于连日奔波跨骑劳顿至极，不多时我便沉沉睡去。当我苏醒过来时，只见一轮皎洁明澈的圆月正透过敞开的门窗倾泻入满室银辉，恍惚间令我误以为已然拂晓天明，我便骨碌翻身坐起。屋里没有计时之物，唯有步入正厅大起居室方能查验那座古旧的老式 八日链大座钟。当我轻步摸索来到大厅时，眼前的一幕令我目瞪口呆——只见多洛蕾丝正身披素白长裙，神情落寞凄婉地倚坐在敞开的窗扉旁。我的闯入惊动了她，她猛地起身站立，满头乌黑如墨的长发未绾未系、肆意披散在削肩之上，愈发将那一幅绝美的面庞衬托得惨白如纸。
 “多洛蕾丝，你怎么在这等时分还枯坐在此处？”我脱口惊呼。
 “不错，”她语气冰冷如霜，重新落座下来，“难道在你看来这很奇怪吗，理查德？”
 “冒昧惊扰了您，还望宽恕，”我说，“我来这儿不过是想瞧瞧挂钟核对一下时辰。”
-“眼下刚好夜半 2 点钟（2 点）。难道你深更半夜摸索到这儿来，就单单为了看一眼挂钟不成？难道你真个以为，在未曾弄清你此番重返寒舍究竟怀揣着何等鬼胎之前，我竟能安心合眼入眠？难道这世间的一切，你早已忘得一干二净了吗？”
+“眼下刚好夜半两点钟。难道你深更半夜摸索到这儿来，就单单为了看一眼挂钟不成？难道你真个以为，在未曾弄清你此番重返寒舍究竟怀揣着何等鬼胎之前，我竟能安心合眼入眠？难道这世间的一切，你早已忘得一干二净了吗？”
 我快步走到她身侧，在窗台旁挨着她坐下，随后才沉声开口：“不，多洛蕾丝，”我说，“设若我当真忘得一干二净，你今夜便绝不可能瞧见我佩剑从戎、投身于这一场在外界看来属于叛党、而在我心底却纯粹视作你一人之大义的神圣事业之中了。”
 “哼，如此说来，你此番屈尊大驾光临白宫，倒并非存心来同我说话——依你看那完全多此一举——而纯粹是招摇过市，跑来向我炫耀你身上那柄明晃晃的宝剑罢了！”
 她言辞间那股刻骨铭心的冷嘲热讽狠狠刺痛了我。“你待我太不公允了，”我说，“自从那天被炽烈的激情冲昏头脑的致命时刻起，我无时无刻不在魂牵梦萦地挂念着你，无时无刻不在为自己唐突冒犯了你而痛悔自责。不，我绝非跑来卖弄这柄佩剑的，佩剑从来不是为了充当戏台上的点缀而佩戴；我深更半夜寻来，唯一的心愿不过是想亲口同你倾诉心声，多洛蕾丝，偏偏你却处心积虑处处躲避着我。”
@@ -2680,16 +2701,23 @@ For some moments she sat staring fixedly at me, then, flinging my hand from her,
 
 ===Chinese===
 
-请相信我，至亲的朋友，在那一刻激情的狂潮之中我彻底忘乎所以——忘却了我——忘却了你的芳心早已托付给了旁人。”
-“托付给了旁人？你这话究竟是何用意，理查德？”她惊疑交加地追问。
-“圣科洛马亲口警告过我，”我说，“他说你早已名花有主，许配给旁人为妇了。”
-“圣科洛马！”她失声惊呼，语气中满是掩饰不住的错愕与荒唐，“圣科洛马对你讲了这些？噢，理查德，难道你连这都听不明白吗？那不过是他为了将你牢牢拴在玛加丽塔身边而凭空捏造的鬼话罢了！他巴不得你能迎娶那个小孤女。至于我——我何曾向天底下任何男儿许下过终身？除了——除了——”
-她的话语戛然而止。黑暗之中，那双原本冰冷如霜的美眸瞬间泛起了一抹摄人心魄的柔情与幽怨，两颊更是腾地飞起了如火的红霞。真相如晴天霹雳般在我的脑海中轰然炸响。她并未许配给任何人；她方才那声凄楚欲绝的“除了”，分明是险些脱口招认——她的芳心早已尽数倾注在了我的身上！
-这一刻，狂喜与惊骇如两股惊涛骇浪般在我的胸腔里疯狂绞杀。设若换在往昔，面对这般绝代佳人毫无保留的倾心相许，我定会欣喜若狂地将她紧紧拥入怀中；然而在此刻，当残酷的真实帷幕被一把扯下之际，我只觉一股刺骨的冰水从头顶浇到了脚跟。在东岸区这片土地上，我为了贪图一时的虚荣与逢场作戏，曾处心积虑地隐藏起了自己早已成了家室的铁打事实；而如今，当她这般决绝、这般毫无保留地呼应了我当初鲁莽点燃的情欲烈火之际，一想到自己即将被迫向她坦白那个肮脏的隐秘，我便只觉毛骨悚然、五雷轰顶。
-突然，她扬起那双在月光下闪烁着夺目光彩的幽黑眼眸凝视着我，苍白的面庞上愤怒与羞耻在激烈交织争夺着主导权。
-“说话呀，理查德！”她厉声喝道，“你此刻的沉默对我而言乃是奇耻大辱！”
-“看在上帝的分上，饶恕我吧，多洛蕾丝，”我痛苦地呻吟道，“我并非自由之身——我早已有了妻子。”
-在令人窒息的几秒钟里，她宛如化作了一尊石雕，双眼空洞地死死瞪着我，随后猛地一把将我的手狠狠甩开，双手捂住了面孔。不多时，她再次放下了双手，皆因心头的滔天怒火已然彻底压倒并驱散了一切羞耻之意。
+请相信我，亲爱的朋友，在那一刻激情的狂潮中我忘却了一切——忘却了我——忘却了你的芳心早已许配给了别人。”
+“许配给了别人？你这话是什么意思，理查德？是谁告诉你的？”
+“圣科洛马将军。”
+“将军？他有什么权利操心我的私事？这只是关乎我一个人的事，他插手此事未免太僭越了。”
+“多洛蕾丝，你竟用这种口吻谈论你的英雄？别忘了，他警告我身处险境完全是出于纯粹的友谊。可他的忠告落了空；我那不幸的激情、你动人的容颜，还有你自己不慎吐露的话语，都让我的心承受不住了。”
+她把脸埋进双手，沉默不语。
+“我已为自己的过错受尽折磨，往后还得承受更多。多洛蕾丝，你就不肯说一句原谅我吗？”我说着，伸出了手。
+她握住了我的手，却依然沉默。
+“说吧，最亲爱的朋友，说你原谅了我，我们以朋友的身份道别。”
+“噢，理查德，我们非分别不可吗？”她低声呢喃。
+“是的——就在此时此刻，多洛蕾丝；因为在你起身之前，我就必须翻身上马，赶去与部队会合。向蒙得维的亚进军的行军大概立刻就要开始了。”
+“噢，我受不了！”她忽然脱口惊呼，用双手紧紧握住我的双手，“此刻就让我向你敞开心扉吧。原谅我，理查德，我不该对你那样动怒，可我并不知道将军竟说过那样的话。相信我，他臆想的远比他知道的多。当你把我拥入怀中、紧紧贴在你胸口的那一刻，于我而言便是一场启示。我无法再爱上其他任何男人，也无法将终身托付给别人。理查德，如今你在我眼中便是全世界；你非要离开我，去卷入这场令我所有至亲挚友都丧命其中的残酷内战吗？”
+她得到了她的启示；此刻我也得到了我的，而这启示苦涩至极。如今她如此毫不掩饰地回应了我疯狂吐露的激情，一想到要向她坦白我的秘密，我便浑身战栗。
+突然，她抬起那双幽黑而明亮的眼眸望向我，苍白的脸庞上愤怒与羞耻正在激烈地争夺主导权。
+“说话呀，理查德！”她厉声喊道，“你此刻的沉默对我是一种侮辱。”
+“看在上帝的分上，饶了我吧，多洛蕾丝，”我说，“我不是自由之身——我有妻子。”
+有好一会儿，她定定地坐着死死盯住我，随后猛地甩开我的手，捂住了脸庞。不多时，她又放下了手，因为羞耻已被愤怒压倒并驱散了。
 
 ===Original===
 
@@ -2734,7 +2762,7 @@ He looked searchingly at me. Doubtless some suspicion of the truth was in his mi
 
 ===Chinese===
 
-对于随后几天里发生的那些惊心动魄的风云变幻，我实在没有太多可叙述的，凡是曾饱受过最剧烈的相思相爱之苦煎熬的读者，想必都不会对此感到诧异。在那段日子里，我周旋在一群冒险家、流亡归来者、亡命之徒和心怀不满的异见分子之中，他们每一个人都颇值得细细揣摩研读；白昼的时光大多在骑兵操演或走村串乡的长途远征中度过，而每当夜幕降临围坐在营火旁时，耳畔听闻的种种浪漫传说足可汇编成一部厚厚的传奇。然而，多洛蕾丝的倩影却时刻浮现在我的脑海之中，以至于这长达九到十天（9 到 10 天）的纷乱岁月，在我眼前便宛如一场光怪陆离的走马灯或一幕惶恐不安的噩梦般匆匆掠过，在我的脑海深处仅留下了一团极其模糊杂乱的印记。我不仅为自己带给她的深重哀痛而黯然神伤，更为自己的心灵竟如此残酷地背叛了我自己而痛悔不已——以至于在那个当下，那位曾被我说服背井离乡、抛下父母随我私奔，且被我许下至死不渝誓言的美丽少女，在这股突如其来且不合时宜的狂热激情的冲击下，竟已不再如往昔那般占据我的全部心扉了。将军曾有意在这支衣衫褴褛的乌合之众里授予我一个军职，然而鉴于我对行军打仗之事一窍不通，我便审慎地婉言谢绝了，仅仅恳求作为一项特殊的恩惠，容许我时刻追随他派遣到周边乡野的远征队奔波效命，去搜罗新兵、查抄军械枪支与马匹牲畜，并罢黜各村落里的地方芝麻官，换上他自己的亲信耳目。这一请求得到了准许，因此从清晨到晌午再到深夜，我几乎整日都颠簸在马鞍之上。
+对于随后几天里发生的那些惊心动魄的风云变幻，我实在没有太多可叙述的，凡是曾饱受过最剧烈的相思相爱之苦煎熬的读者，想必都不会对此感到诧异。在那段日子里，我周旋在一群冒险家、流亡归来者、亡命之徒和心怀不满的异见分子之中，他们每一个人都颇值得细细揣摩研读；白昼的时光大多在骑兵操演或走村串乡的长途远征中度过，而每当夜幕降临围坐在营火旁时，耳畔听闻的种种浪漫传说足可汇编成一部厚厚的传奇。然而，多洛蕾丝的倩影却时刻浮现在我的脑海之中，以至于这长达九到十天的纷乱岁月，在我眼前便宛如一场光怪陆离的走马灯或一幕惶恐不安的噩梦般匆匆掠过，在我的脑海深处仅留下了一团极其模糊杂乱的印记。我不仅为自己带给她的深重哀痛而黯然神伤，更为自己的心灵竟如此残酷地背叛了我自己而痛悔不已——以至于在那个当下，那位曾被我说服背井离乡、抛下父母随我私奔，且被我许下至死不渝誓言的美丽少女，在这股突如其来且不合时宜的狂热激情的冲击下，竟已不再如往昔那般占据我的全部心扉了。将军曾有意在这支衣衫褴褛的乌合之众里授予我一个军职，然而鉴于我对行军打仗之事一窍不通，我便审慎地婉言谢绝了，仅仅恳求作为一项特殊的恩惠，容许我时刻追随他派遣到周边乡野的远征队奔波效命，去搜罗新兵、查抄军械枪支与马匹牲畜，并罢黜各村落里的地方芝麻官，换上他自己的亲信耳目。这一请求得到了准许，因此从清晨到晌午再到深夜，我几乎整日都颠簸在马鞍之上。
 一天傍晚，我独自坐在营地里的一堆熊熊篝火旁，神色阴郁地凝视着升腾的烈焰，身旁其他正忙于打牌消遣或轻啜马黛茶（maté）的士兵们忽然仓促起身，肃立行礼。这时我才察觉将军正伫立在不远处，目光如炬地凝视着我。他挥手示意手下人继续玩牌，随后径自走到我身旁坐了下来。
 “你怎么了？”他问道，“我注意到，自从你加入我们之后，整个人仿佛完全变了一副模样。你是在为当初走出的这一步感到后悔吗？”
 “没有，”我答道，随后便陷入了沉默，不知该如何继续启齿。
@@ -2761,8 +2789,8 @@ He laughed. “Richard, you were made for an Oriental,” he said, “only natur
 “你为何会这般说？”他敏锐地追问道。
 “如今我们已不再单纯如我投奔您之前那样是平起平坐的朋友了，”我答道，“您是我的统帅将领；而我不过是您麾下一名普通卒子罢了。”
 “我们之间的情谊依然如初，理查德。既然你如今突如其来地将话头扯到了这个方向，那就坦诚地告诉我，你对眼下这场征伐究竟作何感想？”
-话尾隐约带着一丝讥讽的锋芒，但或许这也是我咎由自取。“既然您执意让我开口，”我直言道，“坦白讲，我对我们眼前极其微弱迟缓的进展深感失望。在我看来，尚未等到您具备出击的实力，您手下部众的热忱与胆魄便早已消磨殆尽了。您根本无法拼凑出一支像模像样的像样军队，而您眼下拥有的这寥寥残兵，武器既破烂不堪，又毫无纪律约束。难道局势还不够明朗吗？在眼下这般境况下，进军蒙得维的亚根本就是痴人说梦，您迟早会被迫退缩到人迹罕至的穷乡僻壤去打游击战。”
-“绝不，”他断然驳斥道，“绝没有什么游击战。当年那个里维拉将军（General Rivera）——那个罪恶滔天的大叛徒与刽子手头目——在东岸区蹂躏涂炭了十年（10 年）之久，早就让东岸区的子民对游击战深恶痛绝了。我们必须在短时间内策马长驱直奔蒙得维的亚。至于我这支人马的底细风貌，我的年轻朋友，探讨这些或许毫无意义。若是我能从欧洲直接引进一支装备精良、训练有素的铁军来替我冲锋陷阵，我自会乐见其成。可东岸区的农夫因无力从英格兰订购脱粒机，便只得亲自跑到平原上去驱赶未驯的野母马在麦场上践踏脱粒；而我眼下的处境亦是如此，能招募士兵的不过是这星罗棋布的几处零星农舍（rancho），除了因陋就简尽力而为之外，我还能指望些什么呢？那么现在告诉我，你是否迫不及待地渴望立刻大干一场——比方说，哪怕是一场我们极有可能一败涂地的恶战？”
+话尾隐约带着一丝讥讽的锋芒，但或许这也是我咎由自取。“既然您执意让我开口，”我直言道，“坦白讲，我对我们眼前极其微弱迟缓的进展深感失望。在我看来，尚未等到您具备出击的实力，您手下部众的热忱与胆魄便早已消磨殆尽了。您根本无法拼凑出一支像模像样的军队，而您眼下拥有的这寥寥残兵，武器既破烂不堪，又毫无纪律约束。难道局势还不够明朗吗？在眼下这般境况下，进军蒙得维的亚根本就是痴人说梦，您迟早会被迫退缩到人迹罕至的穷乡僻壤去打游击战。”
+“绝不，”他断然驳斥道，“绝没有什么游击战。当年那个里维拉将军（General Rivera）——那个罪恶滔天的大叛徒与刽子手头目——在东岸区蹂躏涂炭了十年之久，早就让东岸区的子民对游击战深恶痛绝了。我们必须在短时间内策马长驱直奔蒙得维的亚。至于我这支人马的底细风貌，我的年轻朋友，探讨这些或许毫无意义。若是我能从欧洲直接引进一支装备精良、训练有素的铁军来替我冲锋陷阵，我自会乐见其成。可东岸区的农夫因无力从英格兰订购脱粒机，便只得亲自跑到平原上去驱赶未驯的野母马在麦场上践踏脱粒；而我眼下的处境亦是如此，能招募士兵的不过是这星罗棋布的几处零星农舍（rancho），除了因陋就简尽力而为之外，我还能指望些什么呢？那么现在告诉我，你是否迫不及待地渴望立刻大干一场——比方说，哪怕是一场我们极有可能一败涂地的恶战？”
 “不错，那总强过这般止步不前、坐以待毙。倘若您当真雄壮有力，最好的证明便是展现出您的肌肉与实力。”
 他朗声大笑起来。“理查德，你生来就该做个东岸人，”他慨叹道，“只不过造物主在你降生之时，一时糊涂将你错抛在了别的国度。
 
@@ -2776,7 +2804,7 @@ You are brave to rashness, abhor restraint, love women, and have a light heart; 
 
 你骁勇到了鲁莽的境地，痛恨拘束羁绊，迷恋女人，又生着一颗乐天豁达的心；你近来戴上的这副卡斯蒂利亚式的严肃面具，依我看，不过是过眼云烟的短暂心绪罢了。”
 “您的这番赞辞着实令人受宠若惊，令我满心自豪，”我答道，“但我实在看不出这些同我们方才探讨的话题之间有何相干。”
-“然而它们之间确有千丝万缕的联系，”他神态和蔼地回应道，“尽管你拒绝接受我授予的军衔，但我深信在你的灵魂深处，你早已是我们中的一员，因而我愿意推心置腹，将一件全军上下仅有六位心腹知晓的机密向你全盘托出。你说得很对，倘若我们尚有实力，就必须在全邦民众面前亮出獠牙。这正是我们眼下所要筹谋的。朝廷已经派出了一支骑兵部队前来围剿我们，不出两天时间，我们便将与敌军正面对决。据我所知，双方的兵力大体势均力敌，尽管在装备上敌军自然要精良得多。我们将亲自择定交战的有利地形；倘若他们在长途急行军后疲惫不堪之时发起进攻，抑或敌营阵脚之中出现些许哗变动摇，胜利便将属于我们，而自那之后，东岸区每一位白党（Blanco）义士的佩剑，都将为了我们的大业毅然出鞘。我无需向你反复赘述，待到我凯旋荣归的那一刻——设若真有那一刻的话——我绝不会忘记我对你欠下的恩情；我的夙愿是将你的身心都同这片东岸国土死死融为一体。然而，我亦有可能遭遇惨败，倘若在两天之后我们全军被狂风吹散得七零八落，且容我为你指一条明路：切莫试图立刻折返蒙得维的亚，皆因那般做无异于自投罗网。你可以取道米纳斯（Minas）奔赴南部海岸；当你抵达罗恰省（Rocha）之后，去寻访那个名为罗恰丘陵（Lomas de Rocha）的僻静聚落，那是位于大湖以西三里格（约 3 里格）处的一处村落。在那里你会找到一位开杂货铺的店主，名叫弗洛伦蒂诺·布兰科（Florentino Blanco）——人如其名，骨子里也是个真正的白党忠良。你告诉他是受我所托前去投奔，求他从首府为你周旋弄到一份英国护照；有了护照护身，你便可安然返回蒙得维的亚。设若日后有人指认你曾是我的随从党羽，你大可编织一套说辞来遮掩你为何会出现在我的队伍里。回想起你早先发表过的那场高深莫测的植物学演讲，以及其他诸多机敏应对，我敢断定，你绝非一个缺乏丰富想象力的人。”
+“然而它们之间确有千丝万缕的联系，”他神态和蔼地回应道，“尽管你拒绝接受我授予的军衔，但我深信在你的灵魂深处，你早已是我们中的一员，因而我愿意推心置腹，将一件全军上下仅有六位心腹知晓的机密向你全盘托出。你说得很对，倘若我们尚有实力，就必须在全邦民众面前亮出獠牙。这正是我们眼下所要筹谋的。朝廷已经派出了一支骑兵部队前来围剿我们，不出两天时间，我们便将与敌军正面对决。据我所知，双方的兵力大体势均力敌，尽管在装备上敌军自然要精良得多。我们将亲自择定交战的有利地形；倘若他们在长途急行军后疲惫不堪之时发起进攻，抑或敌营阵脚之中出现些许哗变动摇，胜利便将属于我们，而自那之后，东岸区每一位白党（Blanco）义士的佩剑，都将为了我们的大业毅然出鞘。我无需向你反复赘述，待到我凯旋荣归的那一刻——设若真有那一刻的话——我绝不会忘记我对你欠下的恩情；我的夙愿是将你的身心都同这片东岸国土死死融为一体。然而，我亦有可能遭遇惨败，倘若在两天之后我们全军被狂风吹散得七零八落，且容我为你指一条明路：切莫试图立刻折返蒙得维的亚，皆因那般做无异于自投罗网。你可以取道米纳斯（Minas）奔赴南部海岸；当你抵达罗恰省（Rocha）之后，去寻访那个名为罗恰丘陵（Lomas de Rocha）的僻静聚落，那是位于大湖以西三里格处的一处村落。在那里你会找到一位开杂货铺的店主，名叫弗洛伦蒂诺·布兰科（Florentino Blanco）——人如其名，骨子里也是个真正的白党忠良。你告诉他是受我所托前去投奔，求他从首府为你周旋弄到一份英国护照；有了护照护身，你便可安然返回蒙得维的亚。设若日后有人指认你曾是我的随从党羽，你大可编织一套说辞来遮掩你为何会出现在我的队伍里。回想起你早先发表过的那场高深莫测的植物学演讲，以及其他诸多机敏应对，我敢断定，你绝非一个缺乏丰富想象力的人。”
 
 ===Original===
 
@@ -2789,7 +2817,7 @@ On the next day happened the great event for which we had been preparing, and I 
 
 在进一步给予了我若干悉心的叮嘱后，他向我道了晚安，随后转身离去，却在我的心头留下了一种极其微妙而别扭的笃定感——就在方才，我们二人仿佛临时互换了角色，而我在这一崭新的角色里表现出的拙劣与笨拙，丝毫不逊于我过去在旧角色中的表现。他是那般真诚坦荡，而我却拾起了那张被遗弃的面具扣在脸上，甚至很可能是倒着扣上的，皆因在整个密谈交谈之中，它都让我感到如坐针毡、极不自在。更糟的是，我亦万分确信这层面具压根未能遮掩住我的心绪，他洞悉我身上显现出的种种反常缘由，就像我对自己心知肚明一样透彻。
 不过，这些令人不快的反思并未纠缠我太久，很快，一想到即将同朝廷官军短兵相接，我心头便涌起了一股难以抑制的亢奋。万千思绪让我大半夜辗转反侧难以入眠；然而翌日清晨，当号角在近旁吹响尖锐刺耳的起床军号之际，我一跃而起，心境竟比前些日子的阴郁明快了许多。我开始隐约感到，自己正在逐步摆脱那股曾让我们两人痛不欲生的对多洛蕾丝的癫狂迷恋，而当我们再次策马踏上马鞍之时，将军方才讽刺提及的那股“卡斯蒂利亚式的肃穆庄重”，已然彻底烟消云散了。
-那一天全军并未派出任何远征游击队；在向东朝着巍峨连绵的大库奇利亚山脉（Cuchilla Grande）行军了约莫十二三英里（12 到 13 英里）之后，我们扎下营盘，在用过午膳后便在骑兵操演中打发了整个下午的时光。
+那一天全军并未派出任何远征游击队；在向东朝着巍峨连绵的大库奇利亚山脉（Cuchilla Grande）行军了约莫十二三英里之后，我们扎下营盘，在用过午膳后便在骑兵操演中打发了整个下午的时光。
 到了翌日，我们严阵以待的那场惊天动地的大事终于降临了，我敢断言，面对手中统领的这批乌合残兵，任何人都不可能比圣科洛马（Santa Coloma）做得更为出色，尽管唉！他竭尽全力的所有筹谋终究以惨烈的溃败而告终。我说“唉”，并非因为哪怕在当时我对东岸区的政治角逐当真怀有多么深厚的兴致，而是皆因设若战局走向截然相反，对我个人的处境无疑将大有裨益。况且，许多在凄风苦雨中被冷落排挤了难以理喻之久的可怜虫本可借此翻身掌权，而那些恶贯满盈的红党（Colorado）恶棍们亦将轮到他们去品尝那被流放褫夺的“苦涩面包”。
 
 ===Original===
@@ -2800,7 +2828,7 @@ Quite early in the morning we had breakfast, then every man was ordered to saddl
 ===Chinese===
 
 读到此处，读者或许会情不自禁联想起狐狸与苍蝇的古老寓言；然而，我却更情愿记起卢塞罗讲述的那则关于名为“蒙得维的亚”的参天大树的寓言——树冠各枝丫上盘踞着喧嚣聒噪的猴群聚落，而我则情愿将自己视作那支威严雄壮、正欲合围困死猴群、严惩其顽劣行径的浩荡牛群大军中的一员战卒。
-大清清早我们草草用过早饭，随后全军接到军令各自为最神骏的战马备鞍；皆因我们麾下的每一名骑兵都拥有三四匹骏马。我自然备好了将军先前赠予我的那匹坐骑，平日里它一直被悉心留作应付重大战事的底牌。我们翻身上马，穿过一片极其荒蛮险峻、沟壑纵横的丘陵地带缓缓行进，大方向依旧径直奔向大库奇利亚山脉。将近正午时分，前锋斥候策马飞驰回营报信，称敌军先头部队已然兵临近前。全军原地休整了半个时辰后，我们再度以同样从容舒缓的步调行进，直至两点钟（2 点钟）左右，我们横渡了圣保罗溪谷（Cañada de San Paulo）——那是一道陡峭深邃的峡谷，越过峡谷之后，平原拔地而起上升到约一百五十英尺（150 英尺）的高地。在溪谷之间我们勒马给坐骑饮水，并在此处获悉敌军正顺着谷地疾速挺进，显然企图切断我们假定退往大库奇利亚山脉的退路。跨过圣保罗的涓涓溪流后，我们沿着对岸倾斜平缓的坡地徐徐攀援向上，直至登临最高制高点；随后掉转马头回望，只见兵力约七百人（约 700 人）的敌军主力正陈兵在我们脚下的平原上，排布成了一条极其漫长浩大的阵线。他们正以敏捷的小跑步伐自谷底顺坡向我们逼近而来。此时我们迅速列成三个纵队，中央主力纵队约二百五十人（约 250 人），两侧两翼纵队各约二百人（各约 200 人）。我身处外侧的一支纵队之中，距离最前锋不过相隔四名骑兵的距离。我身旁的战友们先前向来是一副没心没肺、谈笑风生的模样，此刻却冷不丁变得肃穆凝重、鸦雀无声，甚至有些人脸色惨白、神色惶恐。紧挨着我身侧的是一个约十八岁（约 18 岁）顽劣不羁的野小子，生得一副黝黑精瘦的矮小身材，长着一张猴子般的面孔，嗓音尖细刺耳宛如风烛残年的老妪。我目睹他悄然抽出一柄锋利的精致小刀，眼皮都不眨一下地在自己马肚带的上半截来回划拉了三四次；不过他显然仅仅是在演练比划罢了，并未真正割破坚韧的皮质。
+大清清早我们草草用过早饭，随后全军接到军令各自为最神骏的战马备鞍；皆因我们麾下的每一名骑兵都拥有三四匹骏马。我自然备好了将军先前赠予我的那匹坐骑，平日里它一直被悉心留作应付重大战事的底牌。我们翻身上马，穿过一片极其荒蛮险峻、沟壑纵横的丘陵地带缓缓行进，大方向依旧径直奔向大库奇利亚山脉。将近正午时分，前锋斥候策马飞驰回营报信，称敌军先头部队已然兵临近前。全军原地休整了半个时辰后，我们再度以同样从容舒缓的步调行进，直至两点钟左右，我们横渡了圣保罗溪谷（Cañada de San Paulo）——那是一道陡峭深邃的峡谷，越过峡谷之后，平原拔地而起上升到约一百五十英尺的高地。在溪谷之间我们勒马给坐骑饮水，并在此处获悉敌军正顺着谷地疾速挺进，显然企图切断我们假定退往大库奇利亚山脉的退路。跨过圣保罗的涓涓溪流后，我们沿着对岸倾斜平缓的坡地徐徐攀援向上，直至登临最高制高点；随后掉转马头回望，只见兵力约七百人的敌军主力正陈兵在我们脚下的平原上，排布成了一条极其漫长浩大的阵线。他们正以敏捷的小跑步伐自谷底顺坡向我们逼近而来。此时我们迅速列成三个纵队，中央主力纵队约二百五十人，两侧两翼纵队各约二百人。我身处外侧的一支纵队之中，距离最前锋不过相隔四名骑兵的距离。我身旁的战友们先前向来是一副没心没肺、谈笑风生的模样，此刻却冷不丁变得肃穆凝重、鸦雀无声，甚至有些人脸色惨白、神色惶恐。紧挨着我身侧的是一个约十八岁顽劣不羁的野小子，生得一副黝黑精瘦的矮小身材，长着一张猴子般的面孔，嗓音尖细刺耳宛如风烛残年的老妪。我目睹他悄然抽出一柄锋利的精致小刀，眼皮都不眨一下地在自己马肚带的上半截来回划拉了三四次；不过他显然仅仅是在演练比划罢了，并未真正割破坚韧的皮质。
 
 ===Original===
 
@@ -2846,7 +2874,7 @@ A discharge of carbines with which we were received did us no damage.
 
 他们是一帮卖国贼、强盗和刽子手，他振臂高呼；他们犯下了滔天的百万罪孽，然而这一切的一切，在他们犯下的另一桩全天下任何党派都不曾染指过的滔天黑恶罪行面前，全都不值一提。仰仗着巴西人的黄金与刺刀，他们窃取了至高王权；他们是那个蓄奴帝国的卑劣附庸与食禄走狗。他将他们比作一个迎娶了美貌贤妻、却为了靠出卖自身耻辱过上骄奢淫逸生活而将妻子变卖给豪绅巨贾的无耻之徒。他们泼洒在东岸区尊严之上的污泥浊水，唯有用他们的滔滔碧血方能彻底洗刷干净。他伸手指向正步步逼近的敌军阵列，宣称一旦将眼前这批乌合佣兵如风卷残云般吹得七零八落，整片辽阔国土都将响应他的号召，而东岸区在沉沦了半个世纪的奇耻大辱之后，终将彻底且永远地挣脱巴西人的万恶诅咒。
 他振臂挥舞着佩剑，在山呼海啸般的“万岁”（*viva*）呐喊声中策马驰回纵队最前列。
-紧接着，一片死一般的肃穆沉寂笼罩了全军方阵；而在山坡下方，敌军伴随着欢快激越的号角声小跑攀援而上，直至踏过了斜坡约三百码（300 码）的开阔地带，企图化作一张遮天蔽日的合围大网将我们全盘封死，千钧一发之际，冲锋号角骤然撕裂长空，在圣科洛马的亲率督战之下，我们如同一道雷霆风暴般顺着陡坡向敌阵轰鸣碾压而去。
+紧接着，一片死一般的肃穆沉寂笼罩了全军方阵；而在山坡下方，敌军伴随着欢快激越的号角声小跑攀援而上，直至踏过了斜坡约三百码的开阔地带，企图化作一张遮天蔽日的合围大网将我们全盘封死，千钧一发之际，冲锋号角骤然撕裂长空，在圣科洛马的亲率督战之下，我们如同一道雷霆风暴般顺着陡坡向敌阵轰鸣碾压而去。
 读到这篇对东岸内战战况质朴无华纪实的行伍军人，或许会忍不住对圣科洛马的排兵布阵指手画脚；皆因他麾下的将士正如阿拉伯游牧铁骑一般，全是一群骁勇善战的马背骑兵而无其他兵种；况且，他们手持长矛与阔剑，这类重型兵刃本需要极开阔的纵深空间方能施展其骇人威力。然而权衡全局战况，我深信他的决断无懈可击。他心知肚明自己兵单力薄，若按常规阵法同敌军逐人厮杀无异于自取灭亡；他也深知若未战先怯避而不战，他苦心经营的威望便如过眼云烟般荡然无存，起义大业亦将当场土崩瓦解。既然横竖都是孤注一掷的一场豪赌，且深知在阵地决战中必败无疑，他唯一的妙策便是摆出孤注一掷的凶狠姿态，将手下薄弱的部众聚拢成密集冲锋纵队，如离弦之箭般径直狠狠砸向敌阵，寄望以此在敌营阵脚中撕开一道恐慌的大口子，从而乱中取胜、火中取栗。
 敌军迎面射来的一轮卡宾枪齐射，并未给我们造成实质损伤。
 
@@ -2858,7 +2886,7 @@ As we rode away, skirting the hill towards the south, he assured me that all was
 
 ===Chinese===
 
-至少在我近旁，我未曾见到任何人被击落马下，几息工夫之间，我们便如离弦之箭般悍然撕穿了敌军的前锋阵线。全军上下爆发出震耳欲聋的胜利欢呼，皆因那些怯懦的敌军正在我们马蹄前向四面八方抱头鼠窜。我们胜券在握地策马一路疾驰冲杀直至山脚之下，随后才勒住缰绳，皆因在我们面前横亘着圣保罗的涓涓溪流，而那寥寥几个涉水渡河、如受惊美洲鸵般抱头逃窜的溃兵，似乎根本不值得我们大费周章穷追猛打。然而就在此时，伴随着一声震天动地的暴喝，一大群红党精骑如惊雷般顺着山坡狠狠斜插切入了我们的后方与侧翼，极度的恐慌瞬间将我们全盘笼罩。我们阵营里若干军官企图重整阵脚调转马头迎敌的微弱努力，终究全盘化作了泡影。在此之后紧接发生的战局，我实在无从做出任何条理分明的描述，皆因在随后的几分钟里，敌我双方陷入了最癫狂混乱的混战肉搏，而我究竟是如何毫发无损地从中脱身而出的，对我而言至今仍是一个不可思议的谜团。不止一次，我同敌方红党骑兵发生了剧烈的肢体马匹冲撞——他们凭借军服同我们轻易区分开来——数记凶狠毒辣的刀光剑影与长矛直逼我的要害劈刺而来，但我却不可思议地一一避过了锋芒。我一口气打空了柯尔特左轮手枪里的全部六连发（6 颗子弹），但我的弹雨是否伤及了任何敌人的皮肉，我实在不敢妄言。最终，我发觉自己被四名手忙脚乱正拼命策马冲出重围的自军骑兵紧紧簇拥在中间。
+至少在我近旁，我未曾见到任何人被击落马下，几息工夫之间，我们便如离弦之箭般悍然撕穿了敌军的前锋阵线。全军上下爆发出震耳欲聋的胜利欢呼，皆因那些怯懦的敌军正在我们马蹄前向四面八方抱头鼠窜。我们胜券在握地策马一路疾驰冲杀直至山脚之下，随后才勒住缰绳，皆因在我们面前横亘着圣保罗的涓涓溪流，而那寥寥几个涉水渡河、如受惊美洲鸵般抱头逃窜的溃兵，似乎根本不值得我们大费周章穷追猛打。然而就在此时，伴随着一声震天动地的暴喝，一大群红党精骑如惊雷般顺着山坡狠狠斜插切入了我们的后方与侧翼，极度的恐慌瞬间将我们全盘笼罩。我们阵营里若干军官企图重整阵脚调转马头迎敌的微弱努力，终究全盘化作了泡影。在此之后紧接发生的战局，我实在无从做出任何条理分明的描述，皆因在随后的几分钟里，敌我双方陷入了最癫狂混乱的混战肉搏，而我究竟是如何毫发无损地从中脱身而出的，对我而言至今仍是一个不可思议的谜团。不止一次，我同敌方红党骑兵发生了剧烈的肢体马匹冲撞——他们凭借军服同我们轻易区分开来——数记凶狠毒辣的刀光剑影与长矛直逼我的要害劈刺而来，但我却不可思议地一一避过了锋芒。我一口气打空了柯尔特左轮手枪里的全部六发子弹，但我的弹雨是否伤及了任何敌人的皮肉，我实在不敢妄言。最终，我发觉自己被四名手忙脚乱正拼命策马冲出重围的自军骑兵紧紧簇拥在中间。
 “快抽鞭子，上尉，跟我们往这边走！”其中一位认得我的汉子声嘶力竭地吼道，他向来固执地非要安给我一个我根本无权享有的军职头衔不可。
 当我们策马一路向南绕过山头逃遁之际，他斩钉截铁地向我断言战局大势已去，并伸手指向散落在旷野各个方向、漫山遍野狼狈逃窜的己方散兵游勇以资印证。不错，我们彻底惨败了；这已是不争的铁证，在身旁逃亡同伴的催促之下，我几乎无需任何动员便将马刺狠狠扎入马腹，驱使战马狂奔到了极限。设若圣科洛马那双鹰隼般的厉眸在彼时彼刻落在我身上，他原本赠予我的那张东岸性格清单上，或许还得多添上一条极不符合英格兰绅士风骨的特质——那便是在大势已去之际心知肚明、拔腿就跑的自知之明。我深信，在保全自己这副臭皮囊——用东岸本土的俗话说便是保住自己的“喉咙”——的热切渴望上，我不输于在场的任何一名骑兵，甚至连那个生着猴子面孔、嗓音尖细刺耳的毛头小子亦不例外。
 
@@ -2870,7 +2898,7 @@ For a distance of three or four miles we rode at a fast gallop, on the slopes of
 ===Chinese===
 
 设若怀有猎奇求知之心的读者前去查阅乌拉圭正史，我敢说他定然能寻觅到一份比我所能提供的远为详实严谨的关于圣保罗战役的学术战报。而我的开脱之词只能是：这是我生平唯一一次亲身涉足其中的大战——无论是野战还是正规会战——且我在白党军阵中的地位微不足道至极。总而言之，对于自己的这一番行伍戎马表现，我实在算不上有多么扬眉吐气；不过，既然我的表现并不比普鲁士的腓特烈大帝更丢人现眼——他在人生的第一场战役中同样临阵脱逃——我想我亦无须羞愧得满面通红。我的同伴们以东岸人惯有的听天由命的豁达坦然接纳了这番惨败。“您瞧，”其中一人在剖析自己的心态时说道，“天底下的每一场恶斗总得有一方吞下败仗，皆因若是我们今日大获全胜，那红党那帮混账岂不是要一败涂地了。”这番话里深藏着一种质朴过硬的实用主义处世哲学；它颠扑不破，既不曾给我们的脑瓜平添任何无谓的负担，又让我们所有人的心境瞬间变得格外豁然开朗。至于我本人，其实倒未曾多放在心上，只是忍不住翻来覆去地记挂起多洛蕾丝，心知眼下这番崭新的飞来横祸，必将在她千疮百孔的创口上再添一道锥心刺骨的剧痛。
-在疾速狂奔了大约三四英里（3 到 4 英里）后，我们在大库奇利亚山脉的斜坡上勒住战马稍作喘息，翻身下马，在山坡上久久伫立，回望着在我们眼前铺展而开的苍茫辽阔天地。在我们身后耸立着高耸入云、苍翠与褐岩交织的巨型山峦屏障，山脉逶迤连绵地向两侧延展而去，化作一片片幽紫与深蓝交织的雄浑黛色。在我们脚下，起伏如波涛的碧绿与金黄平原宛如浩瀚汪洋般广袤无垠，其间纵横交错着数不胜数的涓涓溪流；而在极远处的一处山坡上，一抹刺眼的黑斑向我们昭示着：击溃我们的仇敌正耀武扬威地在我们折戟沉沙的原地安营扎寨。浩渺的天穹万里无云；唯有在极西的低垂天际，一缕缕紫红与玫瑰色的霞光水汽正悄然凝聚，将西沉落日周遭原本澄澈深邃的青白天空浸染得一片绚烂。天地间笼罩着万籁俱寂的死寂；直至冷不丁地，一群扑棱着黑色羽翼、浑身披着亮橙与烈焰般羽衣的金黄拟鹂，如同一道彩虹般掠过近旁的一丛灌木，倾泻出一阵狂野欢快的鸣禽天籁。这真是一场旷世奇绝的啼鸣盛宴！高亢尖锐的啼声仿佛在向倾听的苍天欢呼雀跃，短促低沉的喉音与清澈动人的啼转交织在一起，其摄人心魄的纯净天籁，远胜人间任何唇舌借由芦笛或铜管所能吹奏出的绝响。
+在疾速狂奔了大约三四英里后，我们在大库奇利亚山脉的斜坡上勒住战马稍作喘息，翻身下马，在山坡上久久伫立，回望着在我们眼前铺展而开的苍茫辽阔天地。在我们身后耸立着高耸入云、苍翠与褐岩交织的巨型山峦屏障，山脉逶迤连绵地向两侧延展而去，化作一片片幽紫与深蓝交织的雄浑黛色。在我们脚下，起伏如波涛的碧绿与金黄平原宛如浩瀚汪洋般广袤无垠，其间纵横交错着数不胜数的涓涓溪流；而在极远处的一处山坡上，一抹刺眼的黑斑向我们昭示着：击溃我们的仇敌正耀武扬威地在我们折戟沉沙的原地安营扎寨。浩渺的天穹万里无云；唯有在极西的低垂天际，一缕缕紫红与玫瑰色的霞光水汽正悄然凝聚，将西沉落日周遭原本澄澈深邃的青白天空浸染得一片绚烂。天地间笼罩着万籁俱寂的死寂；直至冷不丁地，一群扑棱着黑色羽翼、浑身披着亮橙与烈焰般羽衣的金黄拟鹂，如同一道彩虹般掠过近旁的一丛灌木，倾泻出一阵狂野欢快的鸣禽天籁。这真是一场旷世奇绝的啼鸣盛宴！高亢尖锐的啼声仿佛在向倾听的苍天欢呼雀跃，短促低沉的喉音与清澈动人的啼转交织在一起，其摄人心魄的纯净天籁，远胜人间任何唇舌借由芦笛或铜管所能吹奏出的绝响。
 
 ===Original===
 
@@ -2888,8 +2916,7 @@ My comrades, anxious to get through the Cuchilla, were already on horseback, sho
 > 上帝永驻于心房：
 > 凡草皆印其容光。
 
-一心急于翻越库奇利亚山隘的同伴们早已翻身上马，朝着我声嘶力竭地呼喊催促上马。我再一次依依不舍地回眸凝望了一眼那片广袤无垠的壮丽江山——广袤啊，然而在东岸区那片两万平方英里（20000 平方英里）、饱受无数清冽溪流滋养的万古长青沃土之中，这又何尝不是微不足道的一方弹丸角落呢？思绪再度飘向多洛蕾丝，宛如一阵呜咽的悲风狠狠掠过我的心头。为了这片属于她的秀美祖国这件无价至宝，我们究竟动用了何等孱弱无力的小打小闹在负隅顽抗啊！而她那位英姿勃发的大英雄、威名赫赫的拯救者珀尔修斯如今又身在何方呢？或许此刻他正僵冷地横尸在那片日渐昏暗的荒原荒冢之上，浑身淌满了鲜血吧。那尊红党巨怪终究未曾被降伏。
-“安歇在你的磐石上吧，安德洛墨达！”我神色凄凉地喃喃自语，随后纵身跃入马鞍，扬鞭策马狂奔，追赶着前方已然远在半英里（约半英里）开外、渐次隐入阴暗山隘阴影里的撤退同伴。
+一心急于翻越库奇利亚山隘的同伴们早已翻身上马，朝着我声嘶力竭地呼喊催促上马。我再一次依依不舍地回眸凝望了一眼那片广袤无垠的壮丽江山——广袤啊，然而在东岸区那片两万平方英里、饱受无数清冽溪流滋养的万古长青沃土之中，这又何尝不是微不足道的一方弹丸角落呢？思绪再度飘向多洛蕾丝，宛如一阵呜咽的悲风狠狠掠过我的心头。为了这片属于她的秀美祖国这件无价至宝，我们究竟动用了何等孱弱无力的小打小闹在负隅顽抗啊！而她那位英姿勃发的大英雄、威名赫赫的拯救者珀尔修斯如今又身在何方呢？或许此刻他正僵冷地横尸在那片日渐昏暗的荒原荒冢之上，浑身淌满了鲜血吧。那尊红党巨怪终究未曾被降伏。“安歇在你的磐石上吧，安德洛墨达！”我神色凄凉地喃喃自语，随后纵身跃入马鞍，扬鞭策马狂奔，追赶着前方已然远在半英里开外、渐次隐入阴暗山隘阴影里的撤退同伴。
 
 ## XIX Tales of the Purple Land / 第十九章 紫色国土的传说
 ===Original===
@@ -2906,7 +2933,7 @@ After listening for a few moments, we concluded that the sound came from the bel
 
 天色擦黑未久，我们便翻越了山脉，踏入了米纳斯省（Minas）的境域。一路平安无事，直至将近午夜时分，坐骑才开始显出极度疲乏困顿的颓相。我的同伴们原指望能在破晓前赶往一座尚在数里格开外的大牧场（estancia），他们在那里有些熟人，能容留我们潜伏躲藏上几日，以待眼前的风头平息；皆因通常在一场叛乱被镇压后不久，当局便会颁布一道特赦令（*indulto*），自那之后，凡曾举枪对抗现政权的人便可安然无恙地重返家园。但在当下，我们自然是不折不扣的亡命逃犯，随时都有被割喉处决的杀身之祸。我们那些可怜的马匹最终甚至连小跑都难以迈动步子，无可奈何之下，我们只得翻身下马，牵着缰绳徒步前行。
 约莫子夜时分，我们靠近了一条水道——那是黑肚皮河（Rio Barriga Negra，即“黑肚河”）的上游河段——正当靠近河岸时，一阵叮咚作响的铃铛声骤然引起了我们的警觉。在东岸区，每位骑手习惯在自己的骟马群（*tropilla*）里保留一匹领头母马，当地人称之为“铃马”（*madrina*）；这匹母马脖颈上向来系着一枚铃铛，且到了夜间它的前蹄通常会被绊住，以防它游荡跑远；皆因马群对它极为依恋，决计不肯擅自离它而去。
-屏息侧耳倾听了片刻后，我们断定这声响正是出自一匹母铃马脖颈上的铜铃，且它的双前蹄确已被绳索绊住，皆因那铃铛声是以一种剧烈摇晃的顿挫节奏传来的，分明是一头牲口在吃力地单蹄蹦跳。循着声响走上前去，我们发现了一群约十一二匹（11 到 12 匹）黄褐色的骏马正在河畔啃食青草。我们轻手轻脚地将马群驱赶向河岸边，河道一处陡峭的河湾恰好为我们形成了一道天然的合围死角，于是我们立刻动手套取生力坐骑。万幸的是，这些牲口对待生人并不十分怯生，待我们将那匹领头母马套住并拴牢之后，其余马匹便欢快地打着响鼻围拢在它身旁，未消多大工夫，我们便从马群中挑出了五匹（5 匹）相貌最神骏的黄马。
+屏息侧耳倾听了片刻后，我们断定这声响正是出自一匹母铃马脖颈上的铜铃，且它的双前蹄确已被绳索绊住，皆因那铃铛声是以一种剧烈摇晃的顿挫节奏传来的，分明是一头牲口在吃力地单蹄蹦跳。循着声响走上前去，我们发现了一群约十一二匹黄褐色的骏马正在河畔啃食青草。我们轻手轻脚地将马群驱赶向河岸边，河道一处陡峭的河湾恰好为我们形成了一道天然的合围死角，于是我们立刻动手套取生力坐骑。万幸的是，这些牲口对待生人并不十分怯生，待我们将那匹领头母马套住并拴牢之后，其余马匹便欢快地打着响鼻围拢在它身旁，未消多大工夫，我们便从马群中挑出了五匹相貌最神骏的黄马。
 “各位弟兄，依我看这分明是偷窃勾当，”我忍不住开口道，尽管彼时彼刻我自己正手忙脚乱地把马鞍换搭在刚刚套获的坐骑背上。
 “这可真是一条新鲜有趣的长见识消息，”其中一位弟兄答道。
 “偷来的马儿总是格外脚下生风耐力十足，”另一位帮腔道。
@@ -2940,7 +2967,7 @@ We had all heard of the *lampalagua*, a species of boa found in these countries,
 那一天夜晚我们所有人都谈兴正浓，在把东岸区司空见惯的那些日常琐事竹筒倒豆子般全盘倒尽之后，大家的话题便不由自主地偏向了种种奇谈怪论——模样奇特习性离奇的奇禽异兽、荒野鬼魅幽灵以及惊心动魄的冒险奇遇。
 “兰帕拉瓜巨蚺（*lampalagua*）捕食猎物的手段当真玄妙绝伦，”席间一位名叫里瓦罗拉（Rivarola）的汉子开口道。他生得五大三粗、体魄魁梧，蓄着一脸凶神恶煞般的浓密黑胡须与飞扬的大八字胡，然而那双眸子却生得极其温存和善，连说话的嗓音亦如斑鸠求偶般轻柔温和。
 我们早先都曾对兰帕拉瓜巨蚺有所耳闻，那是分布在这一带国度的一种巨蟒，身躯极度粗壮肥硕，行动却异常迟缓木讷。它专门以体型较大的啮齿兽类为食，据我所知，它主要是顺藤摸瓜一路潜入洞穴之中将猎物堵死，使猎物因无法奔跑而沦为其盘中餐。
-“我且给你们讲讲我当年亲眼目睹的一桩奇事吧，我生平可从未见过比这更不可思议的怪状，”里瓦罗拉接续道，“有一回我策马穿行在一片幽深的密林之中，隔着老远便瞧见前方草地上蹲坐着一只野狐，正目不转睛地盯着我策马走近。冷不丁地，只见那狐狸突然凄厉地尖叫一声，拔地凌空窜起老高，随后狠狠跌落回泥土地上，在地上翻滚挣扎咆哮着乱抓乱咬，仿佛正在同某个看不见的死敌展开一场你死我活的殊死搏斗。未消片刻，它便开始顺着林地向前方挪动，步调极其迟缓滞重，且仍在发了疯似地拼命挣扎。它似乎渐渐耗尽了全身力气，尾巴颓然拖在地上，嘴角吐出白沫，舌头耷拉在嘴外，然而整个身子却宛如被一根无形的绳索牵引着一般，身不由己地向前滑行。我策马紧跟其后，甚至靠得极近，可它却对我视若无睹。时而它把利爪深深抓入泥土，时而用利齿死死咬住一根树枝或硬草茎，随后便能借力稍作停歇喘息片刻，直至枯枝不堪重负咔嚓折断，它便在地上咕噜噜连翻好几个跟头，凄惨地呜咽吠叫，却依然身不由己地被向前拖拽而去。不一会儿，顺着我们前行的方向，我赫然瞧见了一条庞大无朋的巨蟒，身子足有人类大腿粗细，头颅高高挺立在草丛之上，宛如一尊石雕巨蟒般纹丝不动。它那血盆大口敞开得宛如深不见底的幽暗洞窟，殷红如血，双眸死死锁定着那只垂死挣扎的野狐。待到狐狸挪动到距离巨蟒约二十码（20 码）开外时，它在地上滑行的速度骤然加快，身上的挣扎也一息比一息微弱，直至整具身躯仿佛凌空飞跃而起一般，一眨眼的工夫便笔直跌入了那巨蟒的大口之中。随后那庞然大物才缓缓垂下头颅，慢条斯理地将它的猎物吞入腹中。”
+“我且给你们讲讲我当年亲眼目睹的一桩奇事吧，我生平可从未见过比这更不可思议的怪状，”里瓦罗拉接续道，“有一回我策马穿行在一片幽深的密林之中，隔着老远便瞧见前方草地上蹲坐着一只野狐，正目不转睛地盯着我策马走近。冷不丁地，只见那狐狸突然凄厉地尖叫一声，拔地凌空窜起老高，随后狠狠跌落回泥土地上，在地上翻滚挣扎咆哮着乱抓乱咬，仿佛正在同某个看不见的死敌展开一场你死我活的殊死搏斗。未消片刻，它便开始顺着林地向前方挪动，步调极其迟缓滞重，且仍在发了疯似地拼命挣扎。它似乎渐渐耗尽了全身力气，尾巴颓然拖在地上，嘴角吐出白沫，舌头耷拉在嘴外，然而整个身子却宛如被一根无形的绳索牵引着一般，身不由己地向前滑行。我策马紧跟其后，甚至靠得极近，可它却对我视若无睹。时而它把利爪深深抓入泥土，时而用利齿死死咬住一根树枝或硬草茎，随后便能借力稍作停歇喘息片刻，直至枯枝不堪重负咔嚓折断，它便在地上咕噜噜连翻好几个跟头，凄惨地呜咽吠叫，却依然身不由己地被向前拖拽而去。不一会儿，顺着我们前行的方向，我赫然瞧见了一条庞大无朋的巨蟒，身子足有人类大腿粗细，头颅高高挺立在草丛之上，宛如一尊石雕巨蟒般纹丝不动。它那血盆大口敞开得宛如深不见底的幽暗洞窟，殷红如血，双眸死死锁定着那只垂死挣扎的野狐。待到狐狸挪动到距离巨蟒约二十码开外时，它在地上滑行的速度骤然加快，身上的挣扎也一息比一息微弱，直至整具身躯仿佛凌空飞跃而起一般，一眨眼的工夫便笔直跌入了那巨蟒的大口之中。随后那庞然大物才缓缓垂下头颅，慢条斯理地将它的猎物吞入腹中。”
 
 ===Original===
 
@@ -2956,13 +2983,13 @@ I laughed at this fable, and was severely rebuked for my levity.
 ===Chinese===
 
 “这当真是你亲眼所见吗？”我忍不住插话问道。
-“千真万确，正是这两只招子亲眼目睹的，”他答道，同时用手里端着的马黛茶杯吸管郑重其事地指了指自己的两只眼珠子，“这是我平生唯一一次亲眼目睹兰帕拉瓜巨蚺大显神通捕食猎物，但这畜生捕猎的门道，天底下人人都是耳熟能详的。你们有所不知，它是凭借一股惊天地泣鬼神的吞吐吸力把猎物硬生生吸过去的。有时候，遇上极其强壮或距离极远的猎物——比方说相隔整整两千码（2000 码）开外——巨蚺在吸扯受害者的过程中腹中吞入了过量的海量空气，身躯便会膨胀得……”
+“千真万确，正是这两只招子亲眼目睹的，”他答道，同时用手里端着的马黛茶杯吸管郑重其事地指了指自己的两只眼珠子，“这是我平生唯一一次亲眼目睹兰帕拉瓜巨蚺大显神通捕食猎物，但这畜生捕猎的门道，天底下人人都是耳熟能详的。你们有所不知，它是凭借一股惊天地泣鬼神的吞吐吸力把猎物硬生生吸过去的。有时候，遇上极其强壮或距离极远的猎物——比方说相隔整整两千码开外——巨蚺在吸扯受害者的过程中腹中吞入了过量的海量空气，身躯便会膨胀得……”
 “膨胀得当场炸裂？”我不合时宜地打趣道。
 “膨胀得不得不暂时停下吸力，把腹中的狂风倒喷出来。每逢此时，那猎物顿感身上的无形吸力一松，便立刻撒丫子拔足狂奔。可惜全属白费气力！那巨蚺将腹内积存的罡风猛然排空，响声宛如平地一声加农炮轰鸣……”
 “不对不对，响声分明像是一杆滑膛枪走火！我可是亲耳听过的，”倾听者之一的布拉斯·阿里亚（Blas Aria）急忙插嘴纠正道。
 “好吧，响声宛如一杆火枪鸣响，紧接着它便再度祭出吸力神通；这般来回较量几番，直至猎物最终不可抗拒地被径直吸入那怪物的獠牙大口之中。谁人不知这兰帕拉瓜巨蚺是上帝创造的万灵之中力气最为霸道的生灵，设若有一个汉子赤条条脱个精光同它肉搏决斗，单凭一身纯粹的筋肉蛮力将它制伏，那巨蟒的通天神力便会尽数灌注到这汉子体内，自那之后他便能在天下间所向披靡、刀枪不入。”
 听到这番荒诞不经的神汉奇谈，我忍不住哑然失笑，却立刻招致了满座同伴对我轻浮举止的严正斥责。
-“那我且给你们讲一桩发生在我身上最离奇古怪的真事吧，”布拉斯·阿里亚清了清嗓子说道，“早年间因某些不可告人的缘故，我只身一人在北部边境颠沛流亡。我涉水横渡了亚瓜龙河（River Yaguaron）潜入了巴西境内，在一条荒无人烟的沼泽大平原上整整策马奔波了一整天，沿途尽是枯黄死寂的芦苇丛，积水萎缩成了一汪汪恶臭的泥坑。那真是一处教人心灰意冷、万念俱灰的穷山恶水。待到夕阳西下，我正开始绝望于不知何年何月才能走出这片不毛死地之际，我赫然撞见了一座用泥土夯筑、顶上覆着芦苇的低矮破泥棚。那棚屋约莫十五码（15 码）见方，仅开了一扇逼仄的小木门，看起来似乎荒无人烟，皆因我策马绕着屋子大声呼喊了半晌亦无人应答。屋里传来一阵阵哼唧与尖叫声，不一会儿，一头大母猪领着一窝嗷嗷待哺的小猪崽晃晃悠悠踱了出来，斜睨了我一眼，随后又扭头钻回了屋里。
+“那我且给你们讲一桩发生在我身上最离奇古怪的真事吧，”布拉斯·阿里亚清了清嗓子说道，“早年间因某些不可告人的缘故，我只身一人在北部边境颠沛流亡。我涉水横渡了亚瓜龙河（River Yaguaron）潜入了巴西境内，在一条荒无人烟的沼泽大平原上整整策马奔波了一整天，沿途尽是枯黄死寂的芦苇丛，积水萎缩成了一汪汪恶臭的泥坑。那真是一处教人心灰意冷、万念俱灰的穷山恶水。待到夕阳西下，我正开始绝望于不知何年何月才能走出这片不毛死地之际，我赫然撞见了一座用泥土夯筑、顶上覆着芦苇的低矮破泥棚。那棚屋约莫十五码长，仅开了一扇逼仄的小木门，看起来似乎荒无人烟，皆因我策马绕着屋子大声呼喊了半晌亦无人应答。屋里传来一阵阵哼唧与尖叫声，不一会儿，一头大母猪领着一窝嗷嗷待哺的小猪崽晃晃悠悠踱了出来，斜睨了我一眼，随后又扭头钻回了屋里。
 
 ===Original===
 
@@ -2978,7 +3005,7 @@ I concluded that she had brought in the meat under her garments, but where she h
 
 ===Chinese===
 
-我暗自揣度，这老妖婆定是将生肉悄悄私藏在宽袍大袖底下载了回来，可她究竟是从何方神圣处弄来的血食，对我而言实乃千古谜团。迷迷糊糊间我开始泛起困意打起盹来。耳畔交织着万千纷杂的声响——有轰鸣的雷声与呜咽的狂风，有门外猪崽受冻的哼唧，还有隔壁妖婆房中篝火的噼啪爆鸣。然而不知不觉间，似乎有别样的诡异声响悄然融汇了进来——那分明是数个人在兴高采烈地高谈阔论、肆意嬉笑与引吭高歌。我瞬间打了个激灵彻底惊醒过来，真真切切地断定这些声音正是出自一墙之隔的内室。有人正在欢快地弹拨着吉他放声歌唱，紧接着其他人便跟着爆发出喧嚣的谈笑声浪。我蹑手蹑脚地凑上前去，试图顺着门板与隔墙的缝隙往里窥探，无奈裂隙过于逼仄根本目不斜视。在土墙齐胸高处的正中央有一道较宽的裂纹，大量猩红的熊熊火光正顺着那道口子倾泻而出，我断定从那里定能将室内春光一览无余。我赶忙将马鞍紧贴着隔墙立起，随后将所有随身携带的毛毯褥子折叠成长方形一层层整齐码在上面，足足堆到了我膝盖的高度。我踮起脚尖颤巍巍地踩在这堆鞍褥之上，双手十指紧抠着土墙边缘借力维持平衡，小心翼翼地把眼睛凑到了裂隙前，往里深情一瞥。只见室内被一头烧得通红的熊熊木柴大篝火照得通明透亮，地面上铺陈着一张宽大华丽的猩红大斗篷，方才我听闻的那伙人正团团围坐在斗篷之上，面前摆放着新鲜瓜果与数个葡萄酒瓶。那位丑陋不堪的老妖婆赫然在列，盘腿端坐时的身量竟几乎同她站立时一般高大；她手中正熟练地弹拨着一把吉他，嘴里哼唱着一首葡萄牙语的古老歌谣。在她身前的大斗篷上，仰卧着一位身材修长、丰腴婀娜的黑人女郎，腰间仅裹着一块狭窄的雪白遮羞布，圆润黝黑的玉臂上套着数道宽厚的白银手镯。她正娇憨地啃食着一根香蕉，而在她微微蜷起的膝弯旁，端坐着一位约十五岁（约 15 岁）的美丽少女，生着一张苍白秀美的小麦色脸蛋。她身披一袭雪白罗裙，双臂如霜雪般裸露在外，青丝挽着一道金箍，如墨的瀑布长发散乱披垂在后背之上。在她身前的大斗篷上，跪伏着一位老翁，面皮干枯布满皱纹宛如风干的胡桃，胡须却雪白如蒲公英的绒毛。他正用一只手紧紧攥着少女的手腕，另一只手则举着一杯琥珀色的醇酒往少女唇边递送。所有这些诡异艳丽的画面皆在一瞬之间尽收我的眼底，然而就在此时，画中的所有人竟不约而同地齐刷刷抬起双眸，目光如炬地径直刺向了我窥探的那道裂纹，仿佛早已心知肚明正有人在暗中窥伺他们一般。我骇得魂飞魄散，失声尖叫着从草垛上仰面重重跌翻在泥地之上。
+我暗自揣度，这老妖婆定是将生肉悄悄私藏在宽袍大袖底下带了回来，可她究竟是从何方神圣处弄来的血食，对我而言实乃千古谜团。迷迷糊糊间我开始泛起困意打起盹来。耳畔交织着万千纷杂的声响——有轰鸣的雷声与呜咽的狂风，有门外猪崽受冻的哼唧，还有隔壁妖婆房中篝火的噼啪爆鸣。然而不知不觉间，似乎有别样的诡异声响悄然融汇了进来——那分明是数个人在兴高采烈地高谈阔论、肆意嬉笑与引吭高歌。我瞬间打了个激灵彻底惊醒过来，真真切切地断定这些声音正是出自一墙之隔的内室。有人正在欢快地弹拨着吉他放声歌唱，紧接着其他人便跟着爆发出喧嚣的谈笑声浪。我蹑手蹑脚地凑上前去，试图顺着门板与隔墙的缝隙往里窥探，无奈裂隙过于逼仄根本看不清里面的情形。在土墙齐胸高处的正中央有一道较宽的裂纹，大量猩红的熊熊火光正顺着那道口子倾泻而出，我断定从那里定能将室内春光一览无余。我赶忙将马鞍紧贴着隔墙立起，随后将所有随身携带的毛毯褥子折叠成长方形一层层整齐码在上面，足足堆到了我膝盖的高度。我踮起脚尖颤巍巍地踩在这堆鞍褥之上，双手十指紧抠着土墙边缘借力维持平衡，小心翼翼地把眼睛凑到了裂隙前，往里深情一瞥。只见室内被一头烧得通红的熊熊木柴大篝火照得通明透亮，地面上铺陈着一张宽大华丽的猩红大斗篷，方才我听闻的那伙人正团团围坐在斗篷之上，面前摆放着新鲜瓜果与数个葡萄酒瓶。那位丑陋不堪的老妖婆赫然在列，盘腿端坐时的身量竟几乎同她站立时一般高大；她手中正熟练地弹拨着一把吉他，嘴里哼唱着一首葡萄牙语的古老歌谣。在她身前的大斗篷上，仰卧着一位身材修长、丰腴婀娜的黑人女郎，腰间仅裹着一块狭窄的雪白遮羞布，圆润黝黑的玉臂上套着数道宽厚的白银手镯。她正娇憨地啃食着一根香蕉，而在她微微蜷起的膝弯旁，端坐着一位约十五岁的美丽少女，生着一张苍白秀美的小麦色脸蛋。她身披一袭雪白罗裙，双臂如霜雪般裸露在外，青丝挽着一道金箍，如墨的瀑布长发散乱披垂在后背之上。在她身前的大斗篷上，跪伏着一位老翁，面皮干枯布满皱纹宛如风干的胡桃，胡须却雪白如蒲公英的绒毛。他正用一只手紧紧攥着少女的手腕，另一只手则举着一杯琥珀色的醇酒往少女唇边递送。所有这些诡异艳丽的画面皆在一瞬之间尽收我的眼底，然而就在此时，画中的所有人竟不约而同地齐刷刷抬起双眸，目光如炬地径直刺向了我窥探的那道裂纹，仿佛早已心知肚明正有人在暗中窥伺他们一般。我骇得魂飞魄散，失声尖叫着从草垛上仰面重重跌翻在泥地之上。
 
 ===Original===
 
@@ -2991,12 +3018,12 @@ Something was then said about witchcraft by the others, all looking very solemn.
 
 ===Chinese===
 
-紧接着隔壁爆发出了一阵阵撕心裂肺、震耳欲聋的尖锐狂笑声，但我早已吓得体若筛糠，再也借不出半分胆量去窥探半眼了。我抱起毛毯蜷缩到外间离门最远的阴暗角落，在战战兢兢中苦苦煎熬等待着黎明破晓。那阵喧嚣的谈笑声整整持续了约两小时（2 小时），随后才渐渐归于平息，从缝隙中透出的火光也随之黯淡熄灭，四野重新陷入了漆黑与死寂。整夜未曾有半个人从那扇门里踏出一步；最终在昏沉睡意的侵袭之下，我身不由己地昏睡了过去。待到我睁开双眸之际，天光早已大亮。我爬起身绕着草屋巡视了一圈，顺着外墙的一处裂痕壮着胆子往那老妪的内室里探头一瞧。里面的景象同我前一日傍晚初见时别无二致；依然是一堆灰烬残炭和一口破黑锅，而在角落的兽皮堆里，那个粗野丑陋的老太婆正蜷缩在皮褥下鼾声如雷。见此情状，我赶忙翻身上马抱头鼠窜，一溜烟策马狂奔逃之夭夭。愿苍天保佑，此生此世我可再也不想遭逢这等活见鬼的惊悚劫难了。”
+紧接着隔壁爆发出了一阵阵撕心裂肺、震耳欲聋的尖锐狂笑声，但我早已吓得体若筛糠，再也借不出半分胆量去窥探半眼了。我抱起毛毯蜷缩到外间离门最远的阴暗角落，在战战兢兢中苦苦煎熬等待着黎明破晓。那阵喧嚣的谈笑声整整持续了约两小时，随后才渐渐归于平息，从缝隙中透出的火光也随之黯淡熄灭，四野重新陷入了漆黑与死寂。整夜未曾有半个人从那扇门里踏出一步；最终在昏沉睡意的侵袭之下，我身不由己地昏睡了过去。待到我睁开双眸之际，天光早已大亮。我爬起身绕着草屋巡视了一圈，顺着外墙的一处裂痕壮着胆子往那老妪的内室里探头一瞧。里面的景象同我前一日傍晚初见时别无二致；依然是一堆灰烬残炭和一口破黑锅，而在角落的兽皮堆里，那个粗野丑陋的老太婆正蜷缩在皮褥下鼾声如雷。见此情状，我赶忙翻身上马抱头鼠窜，一溜烟策马狂奔逃之夭夭。愿苍天保佑，此生此世我可再也不想遭逢这等活见鬼的惊悚劫难了。”
 众人听罢皆面面相觑，神色严肃地议论起巫蛊妖术来。
 “那晚你又饥又渴、精疲力竭，”我大着胆子出言提醒道，“或许是在那妇人反锁房门之后，你昏睡了过去，日有所思夜有所梦，这才梦到了众人聚餐吃果子、弹奏吉他的幻景吧。”
 “昨天我们马失前蹄、拼了老命在刀尖上逃亡，”布拉斯反唇相讥满脸鄙夷，“难不成也是因为咱们吓破了胆做了一场大梦，才凭空套回了五匹黄膘马供咱们逃命不成？”
 “遇上榆木疙瘩疑心病重的人，同他多费口舌也是白搭，”一位身材精瘦、须发花白的干瘪汉子马里亚诺（Mariano）开口道，“如今且由我来给大伙儿讲一桩我年轻气盛时亲身涉足的惊险奇遇吧；但丑话说在前头，我可未曾拿一杆大抬枪顶在任何人的胸口上逼着他硬信。天地间的事，该是怎样便是怎样；谁若是打死不肯信，只管把他的脑袋摇得像拨浪鼓，直到把脑袋摇得咕噜噜掉在地上，像椰子从树上掉下来摔个稀巴烂便是。
-“当年我成了亲之后，便把座下的马匹尽数变卖，倾尽家财购置了两辆牛车（2 辆牛车），盘算着靠走南闯北拉货运货谋生。其中一辆大车由我自己亲自掌鞭，为了赶另一辆大车，我雇佣了一个唤作‘穆拉’（Mula，意为‘骡子’）的小子，尽管这并非他受洗时教父给起的大名，但皆因他脾气又臭又硬、倔头倔脑活像一头驴骡，大伙儿才这般叫唤他。他的母亲是住在近旁的一位贫苦寡妇，一听说我置办了牛车，便领着儿子找上门来哀求道：‘马里亚诺邻舍，念在你家老娘的份上，求你收留我家小子、教他挣口安分嚼谷吧，这小子整日游手好闲最厌恶干正经活计。’于是我便收下了穆拉，每趟拉车长途归来后便把工钱如数结算给那寡妇。
+“当年我成了亲之后，便把座下的马匹尽数变卖，倾尽家财购置了两辆牛车，盘算着靠走南闯北拉货运货谋生。其中一辆大车由我自己亲自掌鞭，为了赶另一辆大车，我雇佣了一个唤作‘穆拉’（Mula，意为‘骡子’）的小子，尽管这并非他受洗时教父给起的大名，但皆因他脾气又臭又硬、倔头倔脑活像一头驴骡，大伙儿才这般叫唤他。他的母亲是住在近旁的一位贫苦寡妇，一听说我置办了牛车，便领着儿子找上门来哀求道：‘马里亚诺邻舍，念在你家老娘的份上，求你收留我家小子、教他挣口安分嚼谷吧，这小子整日游手好闲最厌恶干正经活计。’于是我便收下了穆拉，每趟拉车长途归来后便把工钱如数结算给那寡妇。
 
 ===Original===
 
@@ -3006,7 +3033,7 @@ When there was no freight to be had I sometimes went to the lagoons to cut rushe
 ===Chinese===
 
 每逢无货可拉的闲暇时节，我便时常赶着车前往大大小小的潟湖水洼里割芦苇，把大车装得满满当当，随后走村串乡，把芦苇兜售给那些急需修补屋顶盖茅舍的乡邻。穆拉打心眼里厌恶这桩苦差事。往往当我们在齐大腿深的泥水里泡上一整天，弓着腰把芦苇顺着根部贴地割断，随后扛着沉甸甸的大捆芦苇趟水运上岸时，他便会呜呜咽咽地哭鼻子，痛骂自己的命比黄连还苦。有时候我气不过便会赏他几鞭子，皆因看到一个穷苦人家的半大小子这般挑肥拣瘦好吃懒做，委实教我火冒三丈；此时他便会对我破口大骂，咬牙切齿地发誓早晚有一天要找我报仇雪恨。‘等我哪天咽了气，’他常常冲我恶狠狠地嚷嚷，‘我的厉鬼必定会夜夜显灵回来缠着你，好好吓破你的胆，让你为你抽我的每一记鞭子加倍偿还！’听到这些狠话，我向来只当耳旁风一笑了之。
-“终于到了那一天，在横渡一条因暴雨山洪暴涨的凶险急流时，我那可怜的穆拉一个失足从车辕的高座上跌落了下去，当场被滚滚怒涛卷入了深潭之中活活淹死了。列位爷台且听好了，约莫在那桩惨事过去了一年（约 1 年）之后，有一回我出门去寻觅两头走失的耕牛，夜幕降临之际我尚且身处距离家宅极其遥远的荒郊野岭。在我和家宅之间横亘着一道蜿蜒的连绵山岭，笔直倾斜陡插入一条深邃奔腾的大河之中，山水逼仄得仅剩下一道狭窄陡峭的山隘可供通行，且在极长的距离里绝无第二条通路。当我策马赶到这处险隘时，便踏入了一条两侧灌木乱石与荒树杂生的一线天羊肠小道；就在此时，冷不丁地，一个年轻男子的身影倏地从树影丛中一步跨出，端端正正拦截在我的马头前方。那身影全身上下一片雪白——从宽袍大氅（poncho）、短裤披裙（chiripa）、亵裤到马靴，尽数雪白如纸，头顶还歪戴着一顶宽檐大草帽。我的坐骑当场吓得原地驻足体若筛糠；而我自己亦吓得魂飞魄散，头顶的毛发根根倒竖宛如野猪背上的硬鬃毛一般；额头上滚落的冷汗宛如雨点般噼啪乱砸。那道身影自始至终未曾吐露半个字；仅仅是双臂环抱在胸前，宛如一尊白煞煞的门神般封死了我的去路。于是我壮着胆子声嘶力竭地吼道：‘看在老天爷的份上，你究竟是何方神圣，为何非要拦住马里亚诺·蒙特斯·德·奥卡（Mariano Montes de Oca）的去路作祟？’听到这番质问，那白影冷不丁爆发出了一阵狞笑；随后幽幽开口道：‘怎么，我的老东家难道连我都不认得了吗？我是穆拉啊；我生前难道不曾三番五次警告过你，早晚有一天我会重返阳间找你算总账，替我挨过的每一记鞭子讨回公道吗？哈哈，马里亚诺老爷，您瞧瞧，我如今可当真信守诺言了！’说罢，他便再度前仰后合地狂笑起来。‘愿一万个恶毒诅咒尽数砸在你这混账脑门上！’我吓得破口大骂。
+“终于到了那一天，在横渡一条因暴雨山洪暴涨的凶险急流时，我那可怜的穆拉一个失足从车辕的高座上跌落了下去，当场被滚滚怒涛卷入了深潭之中活活淹死了。列位爷台且听好了，约莫在那桩惨事过去了一年之后，有一回我出门去寻觅两头走失的耕牛，夜幕降临之际我尚且身处距离家宅极其遥远的荒郊野岭。在我和家宅之间横亘着一道蜿蜒的连绵山岭，笔直倾斜陡插入一条深邃奔腾的大河之中，山水逼仄得仅剩下一道狭窄陡峭的山隘可供通行，且在极长的距离里绝无第二条通路。当我策马赶到这处险隘时，便踏入了一条两侧灌木乱石与荒树杂生的一线天羊肠小道；就在此时，冷不丁地，一个年轻男子的身影倏地从树影丛中一步跨出，端端正正拦截在我的马头前方。那身影全身上下一片雪白——从宽袍大氅（poncho）、短裤披裙（chiripa）、亵裤到马靴，尽数雪白如纸，头顶还歪戴着一顶宽檐大草帽。我的坐骑当场吓得原地驻足体若筛糠；而我自己亦吓得魂飞魄散，头顶的毛发根根倒竖宛如野猪背上的硬鬃毛一般；额头上滚落的冷汗宛如雨点般噼啪乱砸。那道身影自始至终未曾吐露半个字；仅仅是双臂环抱在胸前，宛如一尊白煞煞的门神般封死了我的去路。于是我壮着胆子声嘶力竭地吼道：‘看在老天爷的份上，你究竟是何方神圣，为何非要拦住马里亚诺·蒙特斯·德·奥卡（Mariano Montes de Oca）的去路作祟？’听到这番质问，那白影冷不丁爆发出了一阵狞笑；随后幽幽开口道：‘怎么，我的老东家难道连我都不认得了吗？我是穆拉啊；我生前难道不曾三番五次警告过你，早晚有一天我会重返阳间找你算总账，替我挨过的每一记鞭子讨回公道吗？哈哈，马里亚诺老爷，您瞧瞧，我如今可当真信守诺言了！’说罢，他便再度前仰后合地狂笑起来。‘愿一万个恶毒诅咒尽数砸在你这混账脑门上！’我吓得破口大骂。
 
 ===Original===
 
@@ -3050,7 +3077,7 @@ Nobody interrupted him this time, though he seemed to expect it, for he made a l
 猫头鹰自始至终神色淡漠地端坐在一旁，若无其事地抽着卷烟，待到我们所有人全都七嘴八舌嚷嚷完毕，他才慢条斯理地重新开腔。
 “说到撞鬼显灵——”
 这一回再也无人胆敢打断他的话头了，尽管他似乎早已料到会被人横加阻拦，因而特意深沉悠长地顿挫了半晌。
-“说到撞鬼显灵，”他环顾四周，眼中闪烁着凯旋般不可一世的傲慢厉色，再度铿锵有力地重复道，“我早年间曾同一尊离奇诡异的怪物狭路相逢展开过殊死肉搏，而那畜生可‘绝非’什么寻常幽魂。彼时我还年轻力壮——年轻气盛，满腔涌动着热血、力道与初生牛犊不怕虎的血勇之气——皆因我眼下所要交代的这桩奇案，发生在整整二十多年（20 多年）前。那一晚我在一位挚友家中推牌九赌钱，直至午夜时分才抽身离席，策马赶回我父亲的庄园，两地相隔足有整整五里格（5 里格）的长途。那一夜我同旁人发生了激烈口角，输了个精光两手空空夺门而出，胸中对那个出老千耍诈羞辱我、却被旁人死死拦住不准我同他决斗的无耻之徒燃着滔天的雷霆怒火。我暗暗发誓定要找他血债血偿，一路扬鞭放马狂奔；那一夜天地清朗澄澈，月色正值圆满，皎洁的银辉将四野照耀得几乎恍如白昼一般。冷不丁地，我赫然瞧见正前方的去路上赫然横亘着一个庞大无朋的巨人，正跨骑在一匹雪白骏马之上，宛如一尊巍峨雕像般纹丝不动地封死了我的必经之路。
+“说到撞鬼显灵，”他环顾四周，眼中闪烁着凯旋般不可一世的傲慢厉色，再度铿锵有力地重复道，“我早年间曾同一尊离奇诡异的怪物狭路相逢展开过殊死肉搏，而那畜生可‘绝非’什么寻常幽魂。彼时我还年轻力壮——年轻气盛，满腔涌动着热血、力道与初生牛犊不怕虎的血勇之气——皆因我眼下所要交代的这桩奇案，发生在整整二十多年前。那一晚我在一位挚友家中推牌九赌钱，直至午夜时分才抽身离席，策马赶回我父亲的庄园，两地相隔足有整整五里格的长途。那一夜我同旁人发生了激烈口角，输了个精光两手空空夺门而出，胸中对那个出老千耍诈羞辱我、却被旁人死死拦住不准我同他决斗的无耻之徒燃着滔天的雷霆怒火。我暗暗发誓定要找他血债血偿，一路扬鞭放马狂奔；那一夜天地清朗澄澈，月色正值圆满，皎洁的银辉将四野照耀得几乎恍如白昼一般。冷不丁地，我赫然瞧见正前方的去路上赫然横亘着一个庞大无朋的巨人，正跨骑在一匹雪白骏马之上，宛如一尊巍峨雕像般纹丝不动地封死了我的必经之路。
 
 ===Original===
 
@@ -3062,7 +3089,7 @@ I dashed on till I came near him, then shouted aloud. ‘Out of my path, friend,
 
 我满腔怒火攻心，策马疾速逼近直至迫近他的跟前，扯着破锣嗓子厉声暴喝：‘快滚开让路，朋友，休怪老子的马蹄把你踏成肉泥！’皆因彼时彼刻我胸中仍被方才的赌局仇怨烧得双眼通红。
 “眼见那厮对我的厉声斥骂充耳不闻，我毫不犹豫将马刺狠狠扎入马腹，驱使战马如离弦之箭般径直朝着他迎面狠狠撞击而去；就在两匹战马以排山倒海之势发生惊天动地剧烈冲撞的千钧一发之际，我卯足了平生吃奶的全部力道，挥舞起手中铁铸的马鞭手柄朝着他的脑门狠狠砸了下去。那一记闷响清脆得宛如重锤狠狠砸在了铁砧之上，而就在同一刹那，那怪物身形甚至未曾晃动半分，倏地探出一双利爪死死抠住了我的大氅披风。我真切地体味到那是一双骨瘦如柴却坚硬如精钢的怪手，指尖生着一排宛如鹰隼般修长弯曲、锋利无比的尖锐倒钩利爪，竟硬生生撕穿了我的厚实毛毡大氅，深深刺入了我的皮肉骨髓。我失手甩脱了马鞭，伸出双手死死扼住了他的咽喉——那喉管摸上去布满了粗粝的坚硬鳞甲——就这样，我们二人宛如两头狂怒的野兽般绞杀缠斗在一起，在马鞍上拼死向两侧左右摇晃撕扯，各自使出浑身解数企图将对方掀翻拖下马鞍，直至伴随着一声轰然巨响，我们二人同时狼狈万状地滚翻重重砸在了泥地之上。一息之间我们便各自翻身脱开挣扎爬起。快若闪电的一道寒芒骤然撕裂夜空，那是他拔出了一柄修长森寒的兵刃；眼见自己拔刀已然慢了半拍，我索性孤注一掷朝着他迎面猛扑上去，赶在他落刃劈砍之前用双手死死钳制住了他握刀的手腕。
-“有那么几个瞬间，他僵立在原地纹丝不动，一双宛如熊熊燃烧的炽热炭火般的凶眸死死瞪视着我；紧接着，在狂暴的怒火驱使之下，他竟单臂将我整个人凌空拔地抓起，像挥舞投石索里的弹丸一般将我在空中一圈又一圈疯狂旋转，最终凭借着一股移山倒海般的排山神力，将我整个人远远抛飞掷出了一百码（100 码）开外。我被这股沛莫能御的狂暴蛮力狠狠甩进了一大丛荆棘灌木丛正中央，但还没等身上的剧烈震荡消退，我便爆发出了一声杀气腾腾的雷霆怒吼，从乱刺堆中一跃而起朝着他悍然发起了反冲锋。列位爷台啊，这桩奇事你们恐怕打死也不会相信——就在方才一番殊死纠缠的电光石火间，不知凭借何等神鬼莫测的奇运，我竟将他手中的那柄夺命凶刃死死攥在了自己的手心、连人带刀一并夺了过来。那是一柄沉甸甸的双刃匕首，刀尖锋利得宛如绣花针，当我的掌心死死扣住那冰凉刀柄的刹那，只觉得全身上下仿佛被注入了一千名（1000 名）亡命死士的通天神力与狂怒杀意。我步步紧逼刀锋向前，那怪物反而步步退缩，直至他一把攥住了一株巨型刺灌木的最顶端枝丫，腰肢猛力向旁一拧，竟硬生生将整株参天灌木连根从泥土里硬拔了出来。
+“有那么几个瞬间，他僵立在原地纹丝不动，一双宛如熊熊燃烧的炽热炭火般的凶眸死死瞪视着我；紧接着，在狂暴的怒火驱使之下，他竟单臂将我整个人凌空拔地抓起，像挥舞投石索里的弹丸一般将我在空中一圈又一圈疯狂旋转，最终凭借着一股移山倒海般的排山神力，将我整个人远远抛飞掷出了一百码开外。我被这股沛莫能御的狂暴蛮力狠狠甩进了一大丛荆棘灌木丛正中央，但还没等身上的剧烈震荡消退，我便爆发出了一声杀气腾腾的雷霆怒吼，从乱刺堆中一跃而起朝着他悍然发起了反冲锋。列位爷台啊，这桩奇事你们恐怕打死也不会相信——就在方才一番殊死纠缠的电光石火间，不知凭借何等神鬼莫测的奇运，我竟将他手中的那柄夺命凶刃死死攥在了自己的手心、连人带刀一并夺了过来。那是一柄沉甸甸的双刃匕首，刀尖锋利得宛如绣花针，当我的掌心死死扣住那冰凉刀柄的刹那，只觉得全身上下仿佛被注入了一千名亡命死士的通天神力与狂怒杀意。我步步紧逼刀锋向前，那怪物反而步步退缩，直至他一把攥住了一株巨型刺灌木的最顶端枝丫，腰肢猛力向旁一拧，竟硬生生将整株参天灌木连根从泥土里硬拔了出来。
 
 ===Original===
 
@@ -3105,7 +3132,7 @@ It is trivial, perhaps, but will lead me to tell you something about London﻿�
 
 这段经历或许算得上琐碎平淡，但它却能引出一段关于伦敦——也就是想必诸位全都有所耳闻的那座举世闻名的泱泱大都会的奇闻异事。”
 “不错，我们确实听说过伦敦这个名头；依稀记得那是在英格兰吧。快给我们讲讲关于伦敦的故事吧，”布拉斯好整以暇地鼓励道。
-“当时我年纪尚小——刚满十四岁（刚满 14 岁），”我接续开口道，心下暗自庆幸自己的这番谦卑开场白收到了预期的良好成效，“那一年的某天傍晚，我从乡下老家动身赶到了伦敦城。那是在 1 月份（1 月），正值隆冬时节，整座山川原野全被皑皑白雪所覆盖覆盖。”
+“当时我年纪尚小——刚满十四岁，”我接续开口道，心下暗自庆幸自己的这番谦卑开场白收到了预期的良好成效，“那一年的某天傍晚，我从乡下老家动身赶到了伦敦城。那是在 一月份，正值隆冬时节，整座山川原野全被皑皑白雪所覆盖。”
 “恕我冒昧打断一下，上尉，”布拉斯冷不丁插嘴道，“您这可真真是把黄瓜拿反了倒着啃了。我们这儿人人都晓得，1 月分明是骄阳似火的盛夏酷暑嘛。”
 “可在我的故乡并非如此，两半球的寒暑节气是截然相反的，”我耐心分辩道。
 “翌日清晨当我睁眼爬起床时，天地间却黑得伸手不见五指宛如深更半夜，皆因一场遮天蔽日的黑色浓雾已然全盘笼罩了整座大城。”
@@ -3114,14 +3141,14 @@ It is trivial, perhaps, but will lead me to tell you something about London﻿�
 “真是见鬼了！”里瓦罗拉冷不丁嚷嚷起来，“水桶里见底没水了。我得赶紧去水井里打一桶清泉回来，否则咱们大伙儿今晚非得渴死不可。”
 “你就不能等我把故事讲完再去吗？”我颇有些不悦地说道。
 “不成不成，上尉，”他一边提起水桶一边晃晃悠悠踱出门去，“您只管讲您的故事；咱们手头可断断不能断了淡水。”
-“眼见这浓雾整日没有消散的迹象，”我强压着性子继续叙述道，“我便决计出门往稍远的地方转转，自然并未走出伦敦的地界，诸位须得明白，不过是距离我下榻的旅店约三里格（约 3 里格）开外的一座巍峨大山丘，我料想山上的浓雾或许不至于这般浓重，且山顶上耸立着一座通体全由玻璃筑就的巍峨水晶宫殿。”
+“眼见这浓雾整日没有消散的迹象，”我强压着性子继续叙述道，“我便决计出门往稍远的地方转转，自然并未走出伦敦的地界，诸位须得明白，不过是距离我下榻的旅店约三里格开外的一座巍峨大山丘，我料想山上的浓雾或许不至于这般浓重，且山顶上耸立着一座通体全由玻璃筑就的巍峨水晶宫殿。”
 “一座玻璃筑就的宫殿！”猫头鹰再度复述了一遍，那双圆滚滚的硕大眼珠子冷若冰霜、极其严厉地死死钉在我的脸上。
 “不错，一座纯玻璃宫殿——难道这有什么好少见多怪的吗？”
 “马里亚诺，你烟袋里还有烟叶碎末吗？”布拉斯冷不丁又开腔嚷嚷道。
 “恕罪恕罪，上尉，容我插句嘴，您方才讲的这些惊天动地的神迹，若是不点上一支卷烟压压惊可委实消受不起，偏生我这烟袋里早已空空如也了。”
 “很好，列位爷台，如今或许能容许在下继续讲下去了吧，”接二连三遭受这般无礼的横加打断，我心头已然开始窝起了一股邪火，“那座玻璃宫殿广阔无垠，其恢宏体量足可把咱们东岸全境的所有男女老幼尽数容纳在里面。”
 “诸圣保佑啊！马里亚诺，你这烟叶干枯得简直像一撮死灰，”布拉斯大呼小叫道。
-“这有何稀奇，”对方慢条斯理地应道，“毕竟这烟丝在我裤兜里足足捂了三天（3 天）了。请讲下去，上尉。一座大得能把全天下的所有活人尽数装进去的通天玻璃宫殿。那后来呢？”
+“这有何稀奇，”对方慢条斯理地应道，“毕竟这烟丝在我裤兜里足足捂了三天了。请讲下去，上尉。一座大得能把全天下的所有活人尽数装进去的通天玻璃宫殿。那后来呢？”
 “够了，我不讲了，”我当场拍案而起彻底失了耐心。
 
 ===Original===
@@ -3149,7 +3176,7 @@ But I was past shrieking now.
 这番风凉话更是给我的狂笑火上浇油。
 “若是把咱们这处藏身老巢向全邦民众昭告天下，”生性胆小怯懦的布拉斯心惊肉跳地埋怨道，“那咱们昨天拼死从圣保罗战场上抱头鼠窜，岂不是全成了脱裤子放屁多此一举。”
 这番怨声载道顿时引来了我喉咙里新一轮更加刺耳癫狂的狂笑浪潮。
-“我早年间认得一个汉子，”马里亚诺幽幽开口道，“笑声端的是旷世奇绝；隔着整整一里格（1 里格）开外都能听得真真切切，嗓门大得吓人。他本名叫阿尼塞托（Aniceto），但大伙儿都习惯唤他‘毛驴’（El Burro），皆因他的笑声听起来活像一头叫驴在引吭嘶鸣。后来啊，列位爷台，有一回他就像眼前这位上尉这般，为了屁大点毫无由头的事冷不丁放声狂笑，笑着笑着便当场暴毙气绝身亡了。你们有所不知，那可怜虫骨子里患有心室动脉瘤。”
+“我早年间认得一个汉子，”马里亚诺幽幽开口道，“笑声端的是旷世奇绝；隔着整整一里格开外都能听得真真切切，嗓门大得吓人。他本名叫阿尼塞托（Aniceto），但大伙儿都习惯唤他‘毛驴’（El Burro），皆因他的笑声听起来活像一头叫驴在引吭嘶鸣。后来啊，列位爷台，有一回他就像眼前这位上尉这般，为了屁大点毫无由头的事冷不丁放声狂笑，笑着笑着便当场暴毙气绝身亡了。你们有所不知，那可怜虫骨子里患有心室动脉瘤。”
 听到这番冷幽默，我更是笑得近乎断气，直至全身上下的气力彻底被抽空殆尽，我才战战兢兢地将目光投向了猫头鹰，皆因在这四位高人之中，唯独这位最具分量的大佬自始至终尚未置评半句。
 只见他那双硕大浑圆、深沉得无法用言语描摹的严肃眼珠死死定格在我的面庞上，随后轻描淡写地幽幽叹道：“弟兄们，你们且睁眼瞧瞧，就是这么一位爷台，方才居然还一本正经地教训咱们说偷马是伤天害理的勾当呢！”
 然而彼时彼刻的我，早已虚弱得连最后一声尖叫都挤不出来了。
@@ -3170,8 +3197,8 @@ Bidding farewell to my companions in defeat, who had certainly not been frighten
 
 ===Chinese===
 
-破晓方至，我便爬起身来走到火堆旁同马里亚诺会合，他早已生起了火，正忙着烧水冲泡清晨的第一剂马黛茶（maté）。我打心眼里厌恶像被猎犬穷追不舍的野兽那般、毫无指望地无限期潜伏在深林灌木丛里的念头；加之圣科洛马早先曾千叮咛万嘱咐，一旦战败，便让我径直奔赴南部海岸的罗恰丘陵（Lomas de Rocha），眼下看来这无疑是上上之策。尽管“在绿林树荫之下”高卧荒野确实惬意无比，而那些关于恶婆娘、兰帕拉瓜巨蚺（*lampalagua*）和孤魂还魂的逼真奇谈亦教人乐不可支；但若要长年累月——哪怕整整一个月——过这等东躲西藏的亡命生涯，那是无论如何也教人消受不起的；况且若是眼下趁着乡勇警宪尚未大规模出动缉拿叛乱逃犯之际逃往罗恰，日后恐怕便再难有这般生路了。思虑至此，我决意独自行路，在咽下一盅苦涩的马黛茶之后，我套上并备好了那匹黄膘马的马鞍。就盗马一事而言，前一天傍晚猫头鹰对我施加的严厉斥责委实有失公允，皆因我牵走那匹黄马时的内疚自责，并不比一个英国绅士在阴雨绵绵的日子里随手“顺走”一把雨伞时的愧疚多上多少。凡是生息在天南海北各个角落的苍生黎庶，终归会迎来那么一个将侵吞占有邻人财物不仅视为天经地义、甚至引为功勋壮举的特定关头：正如在埃及寄居的以色列人，在自己阴湿多雨的本岛上倒了大霉的英格兰臣民，以及在沙场折戟后仓皇跑路的东岸汉子。鉴于这匹黄膘马已被我据为己有超过了三十多个小时（30 多个小时），我仿佛已然在法理上对其享有了某种时效占有权，如今索性心安理得地将其视作自己的私产；而日后它在长途跋涉中所展现出的惊人耐力与诸般神骏品质，更是让我由衷印证了东岸那句古老谚语——“偷来的骏马最脚下生风”。
-同那几位并未在沙场败局中被吓破丰富想象力的难兄难弟们依依作别之后，正当东方既白之际，我翻身上马启程远行。一路上我煞费苦心地刻意回避了官道与村舍，任由坐骑以舒缓自如的颠步疾行，每小时约莫能跑出十英里（每小时约 10 英里）的程程，直至正午时分；随后我在一座僻静的小农舍（rancho）歇脚，给战马喂了草料饱饮了清泉，自己亦就着烤牛肉与苦马黛茶重振了周身元气。饭后扬鞭继续赶路直至天色向晚；到彼时为止我已纵马奔驰了约四十英里（约 40 英里），腹中雷鸣饥肠辘辘，浑身上下亦开始泛起阵阵倦意。
+破晓方至，我便爬起身来走到火堆旁同马里亚诺会合，他早已生起了火，正忙着烧水冲泡清晨的第一剂马黛茶（maté）。我打心眼里厌恶像被猎犬穷追不舍的野兽那般、毫无指望地无限期潜伏在深林灌木丛里的念头；加之圣科洛马早先曾千叮咛万嘱咐，一旦战败，便让我径直奔赴南部海岸的罗恰丘陵（Lomas de Rocha），眼下看来这无疑是上上之策。尽管“在绿林树荫之下”高卧荒野确实惬意无比，而那些关于恶婆娘、兰帕拉瓜巨蚺（*lampalagua*）和孤魂还魂的逼真奇谈亦教人乐不可支；但若要长年累月——哪怕整整一个月——过这等东躲西藏的亡命生涯，那是无论如何也教人消受不起的；况且若是眼下不趁着乡勇警宪尚未大规模出动缉拿叛乱逃犯之际逃往罗恰，日后恐怕便再难有这般生路了。思虑至此，我决意独自行路，在咽下一盅苦涩的马黛茶之后，我套上并备好了那匹黄膘马的马鞍。就盗马一事而言，前一天傍晚猫头鹰对我施加的严厉斥责委实有失公允，皆因我牵走那匹黄马时的内疚自责，并不比一个英国绅士在阴雨绵绵的日子里随手“顺走”一把雨伞时的愧疚多上多少。凡是生息在天南海北各个角落的苍生黎庶，终归会迎来那么一个将侵吞占有邻人财物不仅视为天经地义、甚至引为功勋壮举的特定关头：正如在埃及寄居的以色列人，在自己阴湿多雨的本岛上倒了大霉的英格兰臣民，以及在沙场折戟后仓皇跑路的东岸汉子。鉴于这匹黄膘马已被我据为己有超过了三十多个小时，我仿佛已然在法理上对其享有了某种时效占有权，如今索性心安理得地将其视作自己的私产；而日后它在长途跋涉中所展现出的惊人耐力与诸般神骏品质，更是让我由衷印证了东岸那句古老谚语——“偷来的骏马最脚下生风”。
+同那几位并未在沙场败局中被吓破丰富想象力的难兄难弟们依依作别之后，正当东方既白之际，我翻身上马启程远行。一路上我煞费苦心地刻意回避了官道与村舍，任由坐骑以舒缓自如的颠步疾行，每小时约莫能跑出十英里的路程，直至正午时分；随后我在一座僻静的小农舍（rancho）歇脚，给战马喂了草料饱饮了清泉，自己亦就着烤牛肉与苦马黛茶重振了周身元气。饭后扬鞭继续赶路直至天色向晚；到彼时为止我已纵马奔驰了约四十英里，腹中雷鸣饥肠辘辘，浑身上下亦开始泛起阵阵倦意。
 
 ===Original===
 
@@ -3181,7 +3208,7 @@ They appeared to be all persons living in the immediate neighbourhood, for they 
 
 ===Chinese===
 
-沿途我曾途经数座农舍和大庄园（estancia）府邸，但我生性多疑，唯恐自投罗网，不敢冒失前往任何一处打尖求宿，只得硬着头皮继续向前摸索，孰料竟是一步步滑向了更加险恶的境地。当那短暂的黄昏薄暮渐次被漆黑夜幕吞噬之际，我撞上了一条宽阔的车马大道，依我揣度，这大概是从东部地区通往蒙得维的亚（Montevideo）的交通要道；见近旁耸立着一座狭长低矮的农舍，且门前竖立着一根高耸的旗杆，我一眼便认出这是一间杂货铺兼小酒馆（pulperia），于是决计在此采购些果腹口粮，随后策马再往前跑上一两英里，在璀璨繁星之下露天露宿——纵然通风透气了些，好歹算是一顶安全可靠的天幕。我把缰绳系在篱笆门桩上，迈步跨入了农舍尽头一处宛如门廊般的凸出前厅，发觉前厅与内室之间被一道厚重的柜台隔开，柜台上方照例竖着一排粗壮的铁栅栏，以防酗酒滋事或寻衅斗殴的泼皮无赖劫掠里头珍藏的金酒、朗姆酒与各类罐头口粮。然而甫一踏入这处门廊，我心头便立刻泛起了一阵悔意，暗怪自己不该冒失在此下马停留，皆因就在柜台前，正倚着十来个（约 12 个）面相极其凶悍粗鄙的粗鲁汉子，一边吞云吐雾一边开怀畅饮。倒霉的是，他们把坐骑拴在了距离篱笆门有些距离的一丛树荫底下，以至于我进门前竟未曾察觉半点风吹草动。然而既然已然误入狼窝，眼下唯一的上策便是极力掩饰内心的不安与慌乱，举止务必温文尔雅，买齐干粮之后便以迅雷不及掩耳之势溜之大吉。众人拿毒辣的目光狠狠上下打量了我一番，倒也还算客客气气地回应了我的颔首致意；随后我自顾自踱步到柜台一处无人的闲置角落，左肘斜支在台面上，张口要了干面包、一盒沙丁鱼罐头与满满一杯红酒。
+沿途我曾途经数座农舍和大庄园（estancia）府邸，但我生性多疑，唯恐自投罗网，不敢冒失前往任何一处打尖求宿，只得硬着头皮继续向前摸索，孰料竟是一步步滑向了更加险恶的境地。当那短暂的黄昏薄暮渐次被漆黑夜幕吞噬之际，我撞上了一条宽阔的车马大道，依我揣度，这大概是从东部地区通往蒙得维的亚（Montevideo）的交通要道；见近旁耸立着一座狭长低矮的农舍，且门前竖立着一根高耸的旗杆，我一眼便认出这是一间杂货铺兼小酒馆（pulperia），于是决计在此采购些果腹口粮，随后策马再往前跑上一两英里，在璀璨繁星之下露天露宿——纵然通风透气了些，好歹算是一顶安全可靠的天幕。我把缰绳系在篱笆门桩上，迈步跨入了农舍尽头一处宛如门廊般的凸出前厅，发觉前厅与内室之间被一道厚重的柜台隔开，柜台上方照例竖着一排粗壮的铁栅栏，以防酗酒滋事或寻衅斗殴的泼皮无赖劫掠里头珍藏的金酒、朗姆酒与各类罐头口粮。然而甫一踏入这处门廊，我心头便立刻泛起了一阵悔意，暗怪自己不该冒失在此下马停留，皆因就在柜台前，正倚着十来个面相极其凶悍粗鄙的粗鲁汉子，一边吞云吐雾一边开怀畅饮。倒霉的是，他们把坐骑拴在了距离篱笆门有些距离的一丛树荫底下，以至于我进门前竟未曾察觉半点风吹草动。然而既然已然误入狼窝，眼下唯一的上策便是极力掩饰内心的不安与慌乱，举止务必温文尔雅，买齐干粮之后便以迅雷不及掩耳之势溜之大吉。众人拿毒辣的目光狠狠上下打量了我一番，倒也还算客客气气地回应了我的颔首致意；随后我自顾自踱步到柜台一处无人的闲置角落，左肘斜支在台面上，张口要了干面包、一盒沙丁鱼罐头与满满一杯红酒。
 “列位爷台若是不嫌弃，酒菜已然齐备，且请同赏光吧，”我客套地让道；众人皆道谢婉拒了我的美意，于是我便自顾自啃起面包与沙丁鱼来。
 瞧这伙人的神态言谈，大抵全是近乡近邻的土著熟客，彼此间推心置腹嬉笑怒骂，正唾沫横飞地高谈阔论着男女风月私情。然而未消多时，其中一人便悄然退出了谈话圈子，不动声色地同众人拉开了距离，独自抱臂斜倚在距离我最远的外侧门廊土墙边。我开始格外警惕地留意起这个汉子，皆因任谁都能一眼看穿，我显然以一种异乎寻常的诡异方式激起了他强烈的兴趣，而他那道肆无忌惮的毒辣窥视，更是教我脊背发凉、浑身不自在。
 
@@ -3196,7 +3223,7 @@ For one moment I felt as if an electric shock had gone through me, and then inst
 
 ===Chinese===
 
-毫无悬念，这是我这辈子有幸撞见过的恶棍之中，模样最为凶神恶煞、杀气腾腾的刽子手雏形：这是在同他深交过招之前，我心头经过深思熟虑后得出的确凿定论。他身材中等，却生着一副极其宽阔敦实的膀臂胸膛，浑身上下透着一股骇人的悍勇蛮力；双手始终深藏在身上那件宽大的粗布毛毡大氅（poncho）底下，头顶歪戴着一顶软呢宽檐帽，帽檐压得极低，仅能勉强露出帽子底下的两只招子。那是一双穷凶极恶、泛着黄绿凶光的狠毒眼珠，眸中的凶芒时而暴涨炽烈、时而晦暗阴沉，却自始至终连半刻都未曾从我的面庞上挪开过分毫。他如墨的乱发披垂及肩，蓄着一抹硬扎扎如钢针般的胡须，却丝毫遮掩不住那张残忍嗜血的血盆大口，亦无长髯去遮盖那张宽阔黝黑的下颚骨。就在他宛如一尊青铜凶神般凝固在原地死死锁定我之际，全身上下唯一尚在蠕动的，便唯有他那副下巴颏了。每隔一阵工夫，他便咬牙切齿地磨磨后槽牙，随后上下嘴唇吧唧作响地猛碰两三下，嘴角边随即泛起一圈黏稠恶心的白沫，令人观之欲呕。
+毫无悬念，这是我这辈子不幸撞见过的恶棍之中，模样最为凶神恶煞、杀气腾腾的刽子手雏形：这是在同他深交过招之前，我心头经过深思熟虑后得出的确凿定论。他身材中等，却生着一副极其宽阔敦实的膀臂胸膛，浑身上下透着一股骇人的悍勇蛮力；双手始终深藏在身上那件宽大的粗布毛毡大氅（poncho）底下，头顶歪戴着一顶软呢宽檐帽，帽檐压得极低，仅能勉强露出帽子底下的两只招子。那是一双穷凶极恶、泛着黄绿凶光的狠毒眼珠，眸中的凶芒时而暴涨炽烈、时而晦暗阴沉，却自始至终连半刻都未曾从我的面庞上挪开过分毫。他如墨的乱发披垂及肩，蓄着一抹硬扎扎如钢针般的胡须，却丝毫遮掩不住那张残忍嗜血的血盆大口，亦无长髯去遮盖那张宽阔黝黑的下颚骨。就在他宛如一尊青铜凶神般凝固在原地死死锁定我之际，全身上下唯一尚在蠕动的，便唯有他那副下巴颏了。每隔一阵工夫，他便咬牙切齿地磨磨后槽牙，随后上下嘴唇吧唧作响地猛碰两三下，嘴角边随即泛起一圈黏稠恶心的白沫，令人观之欲呕。
 “甘达拉（Gandara），你怎的不喝两口？”身旁一位高乔牧人（gaucho）扭过头冲他嚷嚷道。他仅仅是微微摇了摇头，既未发一言，眼珠子亦未曾离开我的脸庞半寸；方才发问的汉子见状讪讪一笑，扭头继续同其他人闲扯起来。
 然而，这个嗜血畜生对我施加的这番漫长、凌厉且直刺灵魂的酷刑般凝视，却以一种猝不及防的爆烈势头骤然迎来了终局。快若闪电一般，一柄宽大修长的凶残利刃倏地从大氅底下的阴影中撕空出鞘，伴随着宛如猎豹扑食般的一记猫腰疾跃，他已然鬼魅般瞬移到了我的鼻尖跟前，那柄狰狞兵刃那冰凉森寒的锋芒尖端，正端端正正顶在我的毛毡大氅之上，直抵我的心窝下腹软肋。
 “休得动弹，叛贼，”他喉咙里挤出一阵沙哑粗粝的嘶吼，“你若是敢动一根毫毛，当场便要你的狗命。”
@@ -3269,7 +3296,7 @@ Some readers might imagine, after what I had related, that my sojourn in the Pur
 
 ===Chinese===
 
-尚未等他的狂言彻底落地，千钧一发的生机便宛如一道狂暴的雷霆闪电般在我的脑海中轰然炸响。就在他那黏腻恶心的厚唇亲吻上刀柄护手的电光石火间，我的右手已然快若奔雷般自肋下猛然下垂，在大氅底下死死扣住了腰间柯尔特左轮手枪的枪柄。他猛地察觉到了异动，极其机敏狠辣地试图重新压低刀柄刺下。只需再过一秒钟的工夫，他手中的尖刀便能将我的肉身扎个透心凉；然而对我而言，抢先到手的这一秒钟已然足够逆转乾坤了。就在腰际之间，隔着厚重的毛毡大氅，我果断扣动了扳机。砰的一声巨响！他的尖刀伴随着刺耳的金属鸣响失手砸在泥地上；他高大的身躯猛烈一晃，随后仰面向后栽倒，伴随着沉闷的巨响重重砸在了泥地之上。我一个箭步纵身凌空跃过他坠落的躯体，甚至还没等他后脑勺沾地，我便已然敏捷地弹跳到了数码开外，随后潇洒掉转马头举目一瞧，只见方才观战的另外两名汉子正惊慌失措地夺门而出向我猛冲而来。
+尚未等他的狂言彻底落地，千钧一发的生机便宛如一道狂暴的雷霆闪电般在我的脑海中轰然炸响。就在他那黏腻恶心的厚唇亲吻上刀柄护手的电光石火间，我的右手已然快若奔雷般自肋下猛然下垂，在大氅底下死死扣住了腰间柯尔特左轮手枪的枪柄。他猛地察觉到了异动，极其机敏狠辣地试图重新压低刀柄刺下。只需再过一秒钟的工夫，他手中的尖刀便能将我的肉身扎个透心凉；然而对我而言，抢先到手的这一秒钟已然足够逆转乾坤了。就在腰际之间，隔着厚重的毛毡大氅，我果断扣动了扳机。砰的一声巨响！他的尖刀伴随着刺耳的金属鸣响失手砸在泥地上；他高大的身躯猛烈一晃，随后仰面向后栽倒，伴随着沉闷的巨响重重砸在了泥地之上。我一个箭步纵身凌空跃过他坠落的躯体，甚至还没等他后脑勺沾地，我便已然敏捷地弹跳到了数码开外，随后迅速转过身来举目一瞧，只见方才观战的另外两名汉子正惊慌失措地夺门而出向我猛冲而来。
 “退后！”我厉声暴喝，手中的黑洞洞枪口已然死死锁定了冲在最前面的汉子眉心。
 二人当场吓得原地急刹僵立在原地。
 “朋友，我们可不是冲着你来的，”其中一人慌忙举手求饶道，“我们不过是想赶紧逃出这间是非之地罢了。”
@@ -3300,7 +3327,7 @@ The blue smoke curling peacefully up from the chimney and the white gleam of the
 
 经历了那场凶险万分的惊魂恶战之后，那一夜我睡得倒也还不算太坏，尽管我是腹中空空露宿荒野（那几尾沙丁鱼几乎算不上什么果腹之物），头顶覆着浩瀚辽阔、洒满漫天繁星的无垠穹苍。当翌日我再度启程赶路之际，“天主之光”（*God’s light*）——虔诚的东岸人习惯以此来指称初升旭日将万道霞光倾泻在人间的破晓晨曦——在我眼中从未显得这般明媚动人，而大地亦从未显得如此娇艳清新；草丛与灌木丛处处悬挂着织网金蛛在一夜之间织就的璀璨星罗蛛网，晶莹剔透地缀满了数不胜数的露珠宝石。在那个清晨，生命在我看来是如此甜美温存，以至于我的心肠彻底软化了下来，每当回想起昨夜企图置我于死地的那个嗜血恶徒，我甚至有些惋惜他如今大概已然双目失明双耳失聪，再也无法领受大自然这般甜美温柔的抚慰了。
 正午前夕，我行至一座宽阔的茅草大宅院跟前，屋舍周围簇拥着几蓬浓密的遮荫树林，四周圈着灌木柴草树篱以及关养牛羊的栏圈。
-一缕青烟自烟囱里悠然袅袅升起，白垩粉刷的泥墙在浓密树荫间若隐若现——皆因这座农舍（rancho）竟然破天荒地耸立着真正的烟囱，且墙面粉刷得雪白——这幅景致对我这双困顿疲惫的眼眸而言，无疑具备着难以抗拒的诱人魅力。倘若能美美饱餐一顿丰盛的早膳，饭后再在浓荫树下舒舒服服睡上一场漫长的午觉，那该是何等快活惬意啊，我心下暗想；然而唉！身后不是正有政治复仇的恐怖幽灵在穷追不舍吗？正当我犹豫不决不知是否该上前叩门之际，座下的战马却自作主张径直向宅院小跑而去，皆因战马向来最通人性，每逢骑手心猿意马拿不定主意之际，它总会毫不犹豫地代为定夺。万幸的是，在这一回我屈尊听从了坐骑的高见。“无论如何，我索性进去讨口水喝，顺带瞧瞧这户人家究竟是何等底细，”我暗自思忖。不出几分钟工夫，我便勒马伫立在了篱笆门前，显然成了六个（6 个）年龄在两岁至十三岁（2 岁到 13 岁）不等的孩童万分好奇的围观焦点，小家伙们一个个瞪大了圆滚滚的眼珠子死死打量着我。他们一个个小脸蛋脏兮兮的，个头最小的那个连两条小泥腿都裸露在外，皆因他（或她）身上仅仅套着一件短小的开衫汗衫。稍大一些的那个除汗衫外还套着一条长及膝盖的类似套裤的破裤衩；以此类推层层递进，直至个头最大的那个大男孩，身上套着的竟是大人淘汰下来的旧衣裤，以至于与衣不蔽体的弟妹们截然相反，在某种程度上他反倒显得有些“衣冠楚楚”、过于拖沓厚重了。我客气地向这个大后生讨要一听清水来解渴，并求一根带火星的木柴来点燃卷烟。
+一缕青烟自烟囱里悠然袅袅升起，白垩粉刷的泥墙在浓密树荫间若隐若现——皆因这座农舍（rancho）竟然破天荒地耸立着真正的烟囱，且墙面粉刷得雪白——这幅景致对我这双困顿疲惫的眼眸而言，无疑具备着难以抗拒的诱人魅力。倘若能美美饱餐一顿丰盛的早膳，饭后再在浓荫树下舒舒服服睡上一场漫长的午觉，那该是何等快活惬意啊，我心下暗想；然而唉！身后不是正有政治复仇的恐怖幽灵在穷追不舍吗？正当我犹豫不决不知是否该上前叩门之际，座下的战马却自作主张径直向宅院小跑而去，皆因战马向来最通人性，每逢骑手心猿意马拿不定主意之际，它总会毫不犹豫地代为定夺。万幸的是，在这一回我屈尊听从了坐骑的高见。“无论如何，我索性进去讨口水喝，顺带瞧瞧这户人家究竟是何等底细，”我暗自思忖。不出几分钟工夫，我便勒马伫立在了篱笆门前，显然成了六个年龄在两岁至十三岁不等的孩童万分好奇的围观焦点，小家伙们一个个瞪大了圆滚滚的眼珠子死死打量着我。他们一个个小脸蛋脏兮兮的，个头最小的那个连两条小泥腿都裸露在外，皆因他（或她）身上仅仅套着一件短小的开衫汗衫。稍大一些的那个除汗衫外还套着一条长及膝盖的类似套裤的破裤衩；以此类推层层递进，直至个头最大的那个大男孩，身上套着的竟是大人淘汰下来的旧衣裤，以至于与衣不蔽体的弟妹们截然相反，在某种程度上他反倒显得有些“衣冠楚楚”、过于拖沓厚重了。我客气地向这个大后生讨要一听清水来解渴，并求一根带火星的木柴来点燃卷烟。
 
 ===Original===
 
@@ -3316,7 +3343,7 @@ There was such a rough, burr-like sound in his speech that I at once concluded h
 ===Chinese===
 
 他飞奔进厨房兼起居室，不一会儿空着双手晃晃悠悠折返了出来，手里既没有舀来清水，亦未曾取来火星。“爹爹（*Papita*）请您进屋喝马黛茶（maté），”他脆生生答道。
-于是我翻身下马，摆出一副安分守己、不问政事的清白顺民那般漫不经心的神态，大摇大摆踱步跨入了那间宽敞开阔的大厨房。只见灶膛里熊熊烈火正烧得正旺，灶上一口巨大无朋的生铁大锅里正沸腾翻滚着滚烫的牛油；一位年约三十岁（约 30 岁）、大汗淋漓且浑身油光锃亮的健硕妇人正手执一把长柄大油勺端坐在铁锅旁。她正忙于撇去滚油上的油脂浮沫，并将撇出的油渣随手泼洒在烈火之中，引得火苗狂喜地爆发出烈焰怒吼，伴随着噼啪炸响的清脆爆裂声贪婪地索求着更多柴油；从头到脚她整个人简直如同在油缸里彻底浸泡过一般——毫无疑问，这是我生平有幸目睹过的最为油头粉面的脂膏尤物。在眼下这般油光满面的境况下，委实难以辨清她面皮原本的天然肤色，但她却生着一双神似天后朱诺的顾盼生辉的硕大明眸，那张嘴唇亦透着掩饰不住的敦厚温和，当她含笑回应我的躬身致意时，满面堆笑尽显和善。她的丈夫则背靠土墙直挺挺坐在泥地上，赤脚径直向前伸展，膝头平铺着一根至少二十英寸宽（至少 20 英寸宽）的巨大生牛皮马肚带，通体雪白未经鞣制；他正用一根根黑色细皮条，埋头吃力地在上面编织刺绣出一幅高乔人围猎美洲鸵的精美图腾。他是个身材矮小、膀大腰圆的敦实汉子，蓄着一头红灰斑驳的短发，连鬓胡须与大八字胡亦呈现出如出一辙的刚硬钢针质感，生着一双敏锐锐利的湛蓝眼眸，鼻梁则明显大大咧咧地向上翘起。
+于是我翻身下马，摆出一副安分守己、不问政事的清白顺民那般漫不经心的神态，大摇大摆踱步跨入了那间宽敞开阔的大厨房。只见灶膛里熊熊烈火正烧得正旺，灶上一口巨大无朋的生铁大锅里正沸腾翻滚着滚烫的牛油；一位年约三十岁、大汗淋漓且浑身油光锃亮的健硕妇人正手执一把长柄大油勺端坐在铁锅旁。她正忙于撇去滚油上的油脂浮沫，并将撇出的油渣随手泼洒在烈火之中，引得火苗狂喜地爆发出烈焰怒吼，伴随着噼啪炸响的清脆爆裂声贪婪地索求着更多油脂；从头到脚她整个人简直如同在油缸里彻底浸泡过一般——毫无疑问，这是我生平有幸目睹过的最为油头粉面的脂膏尤物。在眼下这般油光满面的境况下，委实难以辨清她面皮原本的天然肤色，但她却生着一双神似天后朱诺的顾盼生辉的硕大明眸，那张嘴唇亦透着掩饰不住的敦厚温和，当她含笑回应我的躬身致意时，满面堆笑尽显和善。她的丈夫则背靠土墙直挺挺坐在泥地上，赤脚径直向前伸展，膝头平铺着一根至少二十英寸宽的巨大生牛皮马肚带，通体雪白未经鞣制；他正用一根根黑色细皮条，埋头吃力地在上面编织刺绣出一幅高乔人围猎美洲鸵的精美图腾。他是个身材矮小、膀大腰圆的敦实汉子，蓄着一头红灰斑驳的短发，连鬓胡须与大八字胡亦呈现出如出一辙的刚硬钢针质感，生着一双敏锐锐利的湛蓝眼眸，鼻梁则明显大大咧咧地向上翘起。
 他头上缠着一条红棉布方巾，身穿一件蓝白方格衬衫，腰间胡乱裹着一条羊毛大披肩，用以替代本地土著高乔人惯常穿着的马裤披裙（chiripa）。他以一种短促、洪亮宛如犬吠般的嗓音向我吐出了一句“日安”（*Buen dia*），并挥手招揽我坐下叙话。
 “这个时辰喝生冷凉水最伤脾胃骨髓，”他大声说道，“咱们来喝马黛茶。”
 他的吐字发音里夹杂着一股极其浓重粗粝的卷舌苏格兰喉音，以至于我当场断定他定然是个外邦侨民，抑或是出自东岸某个口音相当于我们英格兰达勒姆或诺森伯兰郡的蛮荒边鄙之地。
@@ -3377,12 +3404,12 @@ After the boy was despatched for the things and my horse taken care of, we sat f
 于是我们二人便神情肃穆、极具力道地久久紧紧握手不放，室内一时间陷入了绝对的静默，而他的浑家则在一旁含笑注视着我们，手里的长勺依然不紧不慢地搅动着滚沸的油锅。
 “婆娘，”他扭过头冲浑家吩咐道，“先把这锅烂油搁到明天再熬。眼下该张罗正经早膳了。屋里头还有羊肉吗？”
 “仅剩下半只羊了，”妇人温顺地应道。
-“半只羊对付一顿早膳足够了，”他快人快语道，“喂，特奥菲洛（Teofilo），快撒腿跑去吩咐安塞尔莫（Anselmo）去鸡窝里抓两只肥雏鸡来——记住，必须挑最肥的。立刻拔毛洗净。顺带去鸡窝里给你们娘亲摸半打（6 枚）新鲜鸡蛋来搁在杂烩炖锅里。还有，费利佩，快去把科斯梅找来，叫他赶紧备好那匹枣骝色小马，立刻飞马奔赴杂货铺采办。来，婆娘，快开张单子瞧瞧短缺什么——大米、白糖、香醋、香油、葡萄干、胡椒、藏红花、细盐、丁香、孜然芹籽、红酒、白兰地……”
+“半只羊对付一顿早膳足够了，”他快人快语道，“喂，特奥菲洛（Teofilo），快撒腿跑去吩咐安塞尔莫（Anselmo）去鸡窝里抓两只肥雏鸡来——记住，必须挑最肥的。立刻拔毛洗净。顺带去鸡窝里给你们娘亲摸半打新鲜鸡蛋来搁在杂烩炖锅里。还有，费利佩，快去把科斯梅找来，叫他赶紧备好那匹枣骝色小马，立刻飞马奔赴杂货铺采办。来，婆娘，快开张单子瞧瞧短缺什么——大米、白糖、香醋、香油、葡萄干、胡椒、藏红花、细盐、丁香、孜然芹籽、红酒、白兰地……”
 “且慢且慢，老哥！”我急忙失声拦阻道，“设若您觉得非得给全军将士备齐整整一个连队的粮饷才配得上招待我用一顿早饭，那我丑话说在前头，我唯独绝不沾白兰地。在这片土地上我向来滴酒不沾烈性白兰地。”
 他又激动地狠狠同我握了一次手。
-“你说得太对了！”他大声赞道，“走遍天下，就得认准当地的土法浆水，哪怕那是泻药一般的黑药汤。在苏格兰便痛饮威士忌，在东岸区就豪饮朗姆烈酒——这便是我老约翰的至高金科玉律。”
+“你说得太对了！”他大声赞道，“走遍天下，就得认准当地的土法浆水，哪怕那是泻药一般的黑药汤。在苏格兰便痛饮威士忌，在东岸区就豪饮朗姆烈酒——这便是我的至高金科玉律。”
 刹那间，整座庄园院落陷入了一片鸡飞狗跳的热闹喧嚣之中，孩童们忙着给小马配鞍，在草地上嗷嗷乱叫追逐四处奔逃的扑棱公鸡，而我这位精力旺盛的东道主则像个统帅般把浑家支使唤得团团转。
-在打发大男孩飞马前去采办、坐骑亦被悉心照料妥当之后，我们在厨房里并肩端坐了半个时辰（半小时），品啜着浓郁的马黛茶，展开了一场无比融洽畅快的促膝长谈。
+在打发大男孩飞马前去采办、坐骑亦被悉心照料妥当之后，我们在厨房里并肩端坐了半小时，品啜着浓郁的马黛茶，展开了一场无比融洽畅快的促膝长谈。
 
 ===Original===
 
@@ -3396,9 +3423,9 @@ Then my host took me out into his garden behind the house to be out of his wife�
 ===Chinese===
 
 随后，趁着女主人忙于在灶台前热火朝天操持早膳的当口，为了腾出宽敞地界免得碍手碍脚，我的东道主便领着我漫步踱到了宅院后方的那片果园菜地之中，并在那里同我用一口纯正的家乡英语推心置腹地倾吐起衷肠来。
-“我漂洋过海踏足这片南美大陆整整二十五年了（25 年），”他向我历数起自己的流亡发迹野史，“其中有整整十八年（18 年）全是在东岸区这片地界上度过的。”
+“我漂洋过海踏足这片南美大陆整整二十五年了，”他向我历数起自己的流亡发迹野史，“其中有整整十八年全是在东岸区这片地界上度过的。”
 “难得的是，您倒一点儿也没荒废遗忘自己的母语乡音，”我接茬道，“想必您平日里时常博览群书吧？”
-“读书？哈！你还不如劝我天天西装革履穿长裤呢！拉倒吧，我的朋友，我这辈子打死也不碰书本。莫问国事政治。谁敢上门寻衅滋事，直接赏他一颗花生米子弹——这便是我老约翰的行事铁律。我的老家在爱丁堡。打小我就把这辈子的书全读吐了；听腻了那帮卫道士唱赞美诗的假正经，看够了把地板擦得锃光瓦亮的虚伪洁癖，足够恶心我一辈子了。我老爹当年是皇家英里大道靠近牛门峡一带的开明书商——那地界你晓得吧！我老娘是个笃信圣经的虔诚信徒——全家上下没一个不道貌岸然。我那当牧师的亲舅舅就跟我们同住一个屋檐下。那段暗无天日的日子对我而言比十八层炼狱还要煎熬百倍。我早年在爱丁堡皇家高中念书——长辈们本一心盼着我日后接班当牧师布道呢，哈哈！我当年唯一的乐子，便是偷偷弄到一本描写蛮荒异域食人族的探险游记，像做贼一样溜回自己的闺房，甩脱马靴，点燃烟斗，反锁房门把所有人全挡在门外，四仰八叉横躺在地上如饥似渴地偷读。哪怕到了安息日礼拜天我依然如法炮制。他们指着我的鼻子骂我是无可救药的罪人，断言我早晚要一头栽进地狱魔窟——且是快马加鞭地堕落。可这就是老子骨子里的天性！他们那帮榆木疙瘩根本不懂——只晓得成天像丧钟一样在我耳根子旁叮咚作响说教不休。整天洗啊擦啊——地板干净得甚至能直接盛饭趴在上面吃；整天没完没了地唱赞美诗——祈祷——斥责训诫。我实在忍无可忍；刚满十五岁（15 岁）那年我便离家出走远走高飞，自那之后直到今天，我连老家的一纸音信都未曾过问过。后来怎样呢？我漂洋过海闯荡到了这里，流血流汗做工攒钱，购置了自己的草场庄园与牛羊牲口；迎娶了贤惠浑家，按自己骨子里最向往的方式快活过活——老子这辈子活得快活如神仙！瞧瞧我那浑家——生养了六个健壮的骨肉儿女（6 个孩子）——你刚才也亲眼目睹了，那当真是个教任何男子汉大丈夫都引以为傲的贤内助。既没有整天像敲丧钟般的指责唠叨，亦没有横眉冷对的丧气脸色，更没有从周一到周六永无休止的洗洗擦擦——在老子的厨房泥地上，你可休想直接趴在地上捡饭粒吃。再瞧瞧我那些小崽子们，前前后后足足六个，有男有女，健壮得像牛犊，随心所欲想把自己滚得多脏就滚得多脏，整天乐天逍遥不知愁滋味；而老子我呢，约翰·卡里克弗格斯（John Carrickfergus）——在全邦上下人人尊称我一声‘唐·胡安’（Don Juan），皆因我的英国苏格兰大姓这群本地土著根本嚼不烂舌头念不出来——受人敬畏、受人爱戴；在四邻八舍眼里，我是一个随叫随到随时肯拔刀相助的过硬硬汉；谁若是敢像秃鹫、野猫或杀手那般不知死活横插在我的去路上，老子拔枪射穿他的脑门连眼皮都不眨一下。如今你全晓得了吧！”
+“读书？哈！你还不如劝我天天西装革履穿长裤呢！拉倒吧，我的朋友，我这辈子打死也不碰书本。莫问国事政治。谁敢上门寻衅滋事，直接赏他一颗花生米子弹——这便是我的行事铁律。我的老家在爱丁堡。打小我就把这辈子的书全读吐了；听腻了那帮卫道士唱赞美诗的假正经，看够了把地板擦得锃光瓦亮的虚伪洁癖，足够恶心我一辈子了。我老爹当年是皇家英里大道靠近牛门峡一带的开明书商——那地界你晓得吧！我老娘是个笃信圣经的虔诚信徒——全家上下没一个不道貌岸然。我那当牧师的亲舅舅就跟我们同住一个屋檐下。那段暗无天日的日子对我而言比十八层炼狱还要煎熬百倍。我早年在爱丁堡皇家高中念书——长辈们本一心盼着我日后接班当牧师布道呢，哈哈！我当年唯一的乐子，便是偷偷弄到一本描写蛮荒异域的探险游记，像做贼一样溜回自己的闺房，甩脱马靴，点燃烟斗，反锁房门把所有人全挡在门外，四仰八叉横躺在地上如饥似渴地偷读。哪怕到了安息日礼拜天我依然如法炮制。他们指着我的鼻子骂我是无可救药的罪人，断言我早晚要一头栽进地狱魔窟——且是快马加鞭地堕落。可这就是老子骨子里的天性！他们那帮榆木疙瘩根本不懂——只晓得成天像丧钟一样在我耳根子旁叮咚作响说教不休。整天洗啊擦啊——地板干净得甚至能直接盛饭趴在上面吃；整天没完没了地唱赞美诗——祈祷——斥责训诫。我实在忍无可忍；刚满十五岁那年我便离家出走远走高飞，自那之后直到今天，我连老家的一纸音信都未曾过问过。后来怎样呢？我漂洋过海闯荡到了这里，流血流汗做工攒钱，购置了自己的草场庄园与牛羊牲口；迎娶了贤惠浑家，按自己骨子里最向往的方式快活过活——老子这辈子活得快活如神仙！瞧瞧我那浑家——生养了六个健壮的骨肉儿女——你刚才也亲眼目睹了，那当真是个教任何男子汉大丈夫都引以为傲的贤内助。既没有整天像敲丧钟般的指责唠叨，亦没有横眉冷对的丧气脸色，更没有从周一到周六永无休止的洗洗擦擦——在老子的厨房泥地上，你可休想直接趴在地上捡饭粒吃。再瞧瞧我那些小崽子们，前前后后足足六个，有男有女，健壮得像牛犊，随心所欲想把自己滚得多脏就滚得多脏，整天乐天逍遥不知愁滋味；而老子我呢，约翰·卡里克弗格斯（John Carrickfergus）——在全邦上下人人尊称我一声‘唐·胡安’（Don Juan），皆因我的英国苏格兰大姓这群本地土著根本嚼不烂舌头念不出来——受人敬畏、受人爱戴；在四邻八舍眼里，我是一个随叫随到随时肯拔刀相助的过硬硬汉；谁若是敢像秃鹫、野猫或杀手那般不知死活横插在我的去路上，老子拔枪射穿他的脑门连眼皮都不眨一下。如今你全晓得了吧！”
 “当真是一段惊心动魄的旷世传奇，”我由衷慨叹道，“不过我猜想，您平日里总归会教授孩子们些许文化知识吧？”
 “一星半点都不教！”他斩钉截铁掷地有声地回绝道。
 
@@ -3412,7 +3439,7 @@ He barked his short laugh and led me back to the house, where the arrangements f
 
 “在咱们英国那片老迈腐朽的故土上，大人们满脑子装的全是书本、整洁卫生和光鲜衣衫；整天煞有介事地琢磨着何为对灵魂、大脑与肚皮大有裨益的清规戒律；结果反倒把孩子们折磨得生不如死。给每一个人最纯粹的自由——这便是老子至高无上的家训。浑身裹满泥巴的小崽子才是最生龙活虎、最无忧无虑的快乐天使。在英格兰若是被蜜蜂蛰了，人们习惯抓一把新鲜的湿泥巴糊在伤口上来镇痛消肿。可在这片自由的热土上，咱们全凭这一捧泥巴来医治人世间的所有疑难杂症。我家的小崽子若是闹了病痛，老子抄起铁锹掘出一铁锨新鲜泥土，在患处狠狠揉搓擦拭一番——天下间绝没有比这更药到病除的无上灵丹妙药了。我虽不信那些假模假样的宗教教条，但我却死死铭记着圣经里的‘一桩’通天神迹。救主当年吐唾沫在泥地上，用唾沫和了泥抹在那瞎子的眼眶上，那盲人立刻双目重见光明。这昭示着何等至理呢？分明是在昭示着，泥土原本就是天地间最普世通行的治病良方嘛。救主何等通天法力，祂老人家本无需借助凡泥，却依然顺从了这份天地风俗，正如祂在其他神迹中所行的一样。在苏格兰那帮道貌岸然的伪君子眼里，污垢泥巴便是万恶的罪愆——可他们究竟该如何向圣经经文自圆其说呢？你且记好了，我嘴里吐露的并非什么‘自然造化’，我强调的乃是‘圣经经文’本身，皆因圣经本就是那帮伪君子指天发誓顶礼膜拜的无上经典，尽管那部巨著压根不是他们自己执笔写就的。”
 “关于对待孩童的教养之道，以及如何抚育后代的至理名言，我定会细细咂摸深思，”我微笑着回应道，“反正我膝下尚无半个子嗣，眼下倒也无需急于拍板定论。”
-他再度爆发出了一声短促如犬吠般的豪迈大笑，领着我折返回了宅邸主屋，此时早膳的筹划已然齐备妥当。孩子们全在宽敞的厨房里各自大快朵颐，而我们则被延请到了毗邻厨房的一间宽大阴凉的正厅雅座之中。一张小巧的长桌上整齐铺陈着一袭洁白无瑕的雪白桌布，桌上摆放着货真价实的考究瓷盘，以及货真价实的不锈钢刀叉。此外竟然还破天荒地备齐了真正的玻璃水杯、西班牙红酒，以及洁白如积雪的土制克里奥尔白面包（*pan creollo*）。显而易见，方才这段工夫我的女东道主以惊人的麻利劲头打理好了一切。待我们方才落座，她便款步迈入了正厅，那一瞬间我险些揉揉眼睛不敢相认；皆因眼前的佳人不仅洗净了周身的油污尘滓，整个人更是显得明艳动人、楚楚动人，那张鸭蛋秀脸上泛着健康饱满的深橄榄肤色，墨染般的青丝梳理得一丝不苟层次分明，深邃的漆黑明眸里流淌着脉脉含情的万千柔波。她此刻换上了一袭雪白的细毛呢连衣裙，裙摆上绣着质朴雅致的栗红色滚边暗纹，颈项间系着一条雪白的真丝方巾，用一枚精致的纯金胸针端庄地别在锁骨中央。凝视着这般风韵犹存的佳人委实令人心旷神怡，而察觉到我眼中流露出的惊艳激赏神色，她在垂眸落座之际面颊泛起了一抹娇羞的绯红，随后扑哧一声忍俊不禁笑出了声来。这顿早膳的水准端的是登峰造极。先是喷香扑鼻的烤全羊肉垫底，随后端上了一大钵用藏红花与红辣椒精心调味焖煨的大米炖肥雏鸡，色泽金黄诱人汤汁浓郁。
+他再度爆发出了一声短促如犬吠般的豪迈大笑，领着我折返回了宅邸主屋，此时早膳的筹划已然齐备妥当。孩子们全在宽敞的厨房里各自大快朵颐，而我们则被延请到了毗邻厨房的一间宽大阴凉的正厅雅座之中。一张小巧的长桌上整齐铺陈着一袭洁白无瑕的雪白桌布，桌上摆放着货真价实的考究瓷盘，以及货真价实的刀叉。此外竟然还破天荒地备齐了真正的玻璃水杯、西班牙红酒，以及洁白如积雪的土制克里奥尔白面包（*pan creollo*）。显而易见，方才这段工夫我的女东道主以惊人的麻利劲头打理好了一切。待我们方才落座，她便款步迈入了正厅，那一瞬间我险些揉揉眼睛不敢相认；皆因眼前的佳人不仅洗净了周身的油污尘滓，整个人更是显得明艳动人、楚楚动人，那张鸭蛋秀脸上泛着健康饱满的深橄榄肤色，墨染般的青丝梳理得一丝不苟层次分明，深邃的漆黑明眸里流淌着脉脉含情的万千柔波。她此刻换上了一袭雪白的细毛呢连衣裙，裙摆上绣着质朴雅致的栗红色滚边暗纹，颈项间系着一条雪白的真丝方巾，用一枚精致的纯金胸针端庄地别在锁骨中央。凝视着这般风韵犹存的佳人委实令人心旷神怡，而察觉到我眼中流露出的惊艳激赏神色，她在垂眸落座之际面颊泛起了一抹娇羞的绯红，随后扑哧一声忍俊不禁笑出了声来。这顿早膳的水准端的是登峰造极。先是喷香扑鼻的烤全羊肉垫底，随后端上了一大钵用红西班牙辣椒粉精心调味增色的大米炖肥雏鸡。与你在东岸区任何一座农舍里都能尝到的这道美味的米饭炖鸡（*guiso de potto*）相比，我们在英格兰烤着吃或煮着吃的鸡肉简直是暴殄天物。
 
 ===Original===
 
@@ -3432,7 +3459,7 @@ Then while we sipped maté I told them the history of my campaign, finding it ne
 
 ===Chinese===
 
-在风卷残云般将肥美肉食尽数扫荡一空之后，我们围坐在一起整整消磨了一小时（1 小时）的悠闲时光，惬意地敲碎核桃坚果，轻啜醇酒，吞云吐雾抽着卷烟，彼此分享着各类妙趣横生的荒野笑谈；我甚至深信，在那个明媚的早晨，在整个乌拉圭全境的辽阔山川之中，绝不可能寻觅到比我们三个人更为快活逍遥的神仙眷侣了——一位早已彻底褪去了苏格兰刻板习气的豪迈汉子约翰·卡里克弗格斯，一位从不唠叨说教的本地土著贤妻，以及他们这位在昨夜刚刚拔枪亲手毙敌逃亡的英伦落难浪子。
+在风卷残云般将肥美肉食尽数扫荡一空之后，我们围坐在一起整整消磨了一小时的悠闲时光，惬意地敲碎核桃坚果，轻啜醇酒，吞云吐雾抽着卷烟，彼此分享着各类妙趣横生的荒野笑谈；我甚至深信，在那个明媚的早晨，在整个乌拉圭全境的辽阔山川之中，绝不可能寻觅到比我们三个人更为快活逍遥的神仙眷侣了——一位早已彻底褪去了苏格兰刻板习气的豪迈汉子约翰·卡里克弗格斯，一位从不唠叨说教的本地土著贤妻，以及他们这位在昨夜刚刚拔枪亲手毙敌逃亡的英伦落难浪子。
 早餐过后，我将自己的毛毡大氅顺势铺展在一株参天大树底下的干燥青草地上，惬意地享受起午间小憩的悠长清梦。这一觉我睡得极其深沉香甜，待到悠悠转醒睁开双眸之际，我惊诧地发现男主人与女主人正双双并肩静坐在我身旁的草地上，他正低头全神贯注地在牛皮肚带上穿针引线雕琢图腾，而她则纤手捧着一盅马黛茶，身旁煨着一壶滚烫的沸水。在我睁开眼睛的那一刹那，我隐约瞥见她正悄悄拭去眼角沁出的泪花。
 “总算睡醒了，老弟！”唐·胡安爽朗和蔼地朗声唤道，“快过来喝口热腾腾的马黛茶吧。你瞧瞧，我家婆娘方才正为你抹眼泪呢。”
 妇人慌忙悄悄扯了扯丈夫的衣襟，示意他莫要多嘴饶舌。
@@ -3464,7 +3491,7 @@ Her hand remained in mine; she stood smiling, and did not seem to think the last
 
 他万分赞同我当下的谋划，认定眼下最明智的方略莫过于径直赶赴罗恰，在当地僻静处潜伏等待首府签发一份正规护照，随后再大摇大摆返回蒙得维的亚。然而那一整天他们断不肯放我启程辞行；正当我们围炉品茗高谈阔论之际，坎德拉里亚已然取过针线，以巧夺天工的娴熟针法将我毛毡大氅上那两道暴露身份的狰狞刀痕缝补得天衣无缝。
 整个下午我全在同那群孩童嬉戏打闹中度过，这帮小泥猴骨子里聪慧机敏至极且讨人喜欢，我给他们胡编乱造了许多光怪陆离的童话寓言，又饶有兴致地倾听他们眉飞色舞地吹嘘起如何掏鸟蛋、在荒野上围追堵截犰狳（armadillo）的种种惊险趣事。及至夜幕降临，一顿丰盛的晚宴再次摆开，饭后孩童们虔诚地做完晚祷便各自回房安歇，随后我们几个大人一边抽着卷烟，一边毫无伴奏地清唱起各类质朴民谣，最终，在一张柔软洁净的温软床榻深处，我沉沉坠入黑甜乡，为这幸福完满的一天画上了圆满的句点。
-前一天我早已向主人家告假，声明自己将在翌日拂晓破晓时分策马启程；当我翌日惊醒睁眼发觉窗外天光微亮之际，便手忙脚乱穿戴齐备赶忙跨出门去，赫然发现自己的坐骑早已被悉心备好马鞍，同另外三匹备好鞍的骏马（3 匹备好鞍的马）并排拴在篱笆门桩旁。在厨房里，唐·胡安、他的浑家以及两个个头最大的大男孩正围坐在一起品啜着清晨的第一道早茶。男主人告诉我，他早在一个时辰前便已起身忙碌了，仅仅是为了在跨马出巡料理牛群之前亲自向我互道珍重祝我一路顺风。他当即豪迈地同我拱手道别，随后领着两个儿子扬长而去，留下我一人在餐厅里享用荷包蛋与热咖啡——这真是一顿地地道道的英格兰式正统早点。
+前一天我早已向主人家告假，声明自己将在翌日拂晓破晓时分策马启程；当我翌日惊醒睁眼发觉窗外天光微亮之际，便手忙脚乱穿戴齐备赶忙跨出门去，赫然发现自己的坐骑早已被悉心备好马鞍，同另外三匹备好鞍的骏马并排拴在篱笆门桩旁。在厨房里，唐·胡安、他的浑家以及两个个头最大的大男孩正围坐在一起品啜着清晨的第一道早茶。男主人告诉我，他早在一小时前便已起身忙碌了，仅仅是为了在跨马出巡料理牛群之前亲自向我互道珍重祝我一路顺风。他当即豪迈地同我拱手道别，随后领着两个儿子扬长而去，留下我一人在餐厅里享用荷包蛋与热咖啡——这真是一顿地地道道的英格兰式正统早点。
 用罢早餐我起身向这位善良贤惠的女主人致谢，感激她全家上下对我的盛情款待。
 “且慢，尊客，”当我伸出右手欲行告别之际她轻声挽留道，顺势从温软的胸襟深处掏出了一只精致小巧的真丝荷包，双手捧着递到了我的面前，“我家夫君临行前特意恩准我，在临别之际将此物赠予尊客充作盘缠。这不过是微不足道的一点薄礼，但眼下您正逢落难多事之秋，远离故土亲友，或许能解您的燃眉之急也未可知。”
 在受尽了这户人家无微不至的温存体贴之后，要我倒收下这位仁厚妇人的银两盘缠，委实大违我的做人底线，因而我只是任由那只沉甸甸的钱袋静静躺在自己平摊的手心之上。
@@ -3486,7 +3513,7 @@ And only the day before I had felt amused at the sight of this woman sitting hot
 彼时彼刻，凝视着眼前这位神色如此温存甜美、满怀深情仁爱的妇人，回想起她夫君在前一日吐露的那番豪迈豁达的金玉良言，我情不自禁俯下身去，深情地吻向了她的粉颊与双唇。
 “永别了，我的朋友，愿天主时刻庇佑你，”她柔声呢喃道。
 当最终转身跨出门槛的那一刻，我依稀瞥见她的眸底闪烁着晶莹的泪光，然而我的视线已然无法分辨得真切，皆因我自己的双眼亦在刹那间被夺眶而出的滚烫泪水彻底遮蔽模糊了。
-而在仅仅一天之前，目睹这位妇人浑身油垢、汗流浃背地围着油锅操劳的狼狈模样，我还曾在心底刻薄地打趣讥讽，戏称她是油罐旁的朱诺！然而在仅仅相识了约十八个小时（约 18 个小时）之后，我竟然真真切切地亲吻了她——一位有夫之妇、六个健壮孩童的亲生母亲（6 个孩子），用颤抖哽咽的嗓音和满眶的热泪向她依依惜别！我心知肚明自己此生此世绝不可能忘怀那一双眸子——那一双倒映在我的眼帘深处、盛满了纯洁无瑕的挚爱深情与温柔体恤的明澈双眸；在未来的漫漫余生里，我将永远怀念坎德拉里亚，像珍爱亲生手足胞妹一般深爱着她。试问在我那极度文明、礼教森严且循规蹈矩得令人窒息的英格兰故土之上，天下间又有哪一位贵妇名媛能在如此短暂的须臾时光里，激荡起我灵魂深处这般纯粹至诚的波澜呢？我想绝无可能。啊，虚伪的现代文明啊，你那成千上万条繁文缛节，你那摧残身心活力的道貌岸然与假正经，你那强加给无辜孩童的无用虚妄教育，你那身披最考究的黑色礼服正襟危坐去教堂礼拜的伪善，你那对一尘不染的病态洁癖，以及你那为了追逐根本无法给心灵带来半分慰藉的物质奢靡而展开的狂热角逐——难道你从头到尾根本就是一场彻头彻尾的弥天大错吗？坎德拉里亚与那位生性豁达开朗的英国逃兵约翰·卡里克弗格斯，逼得我不得不对此深信不疑。啊，不错，我们全人类都在以南辕北辙的荒唐途径虚妄地追逐着幸福。真切的幸福曾经一度常驻在我们身旁任由我们采撷，可我们却弃之如敝履，皆因那不过是博爱的大自然平等恩赐给每一个儿女的质朴寻常之乐，而我们却头也不回地背道而驰，转而去寻觅某种被某些空想家——如培根（Bacon）之流——赌咒发誓宣称我们终将寻得的更为宏大辉煌的虚妄极乐。他们宣称我们只需征服大自然，穷尽造化的全部奥秘，令造化沦为人类任劳任怨的驯服奴隶，人间便将化作无忧乐园伊甸园，而天底下的每一个凡人皆将化作无所不能的亚当与夏娃。如今我们依然在征服大自然的漫漫征途上雄赳赳气昂昂地大步挺进，然而我们整个人类文明却变得何其困顿颓唐、何其凄凉悲哀啊！生命中原本那种质朴的天伦之乐与心底的纯真豁达早已荡然无存，尽管在这场漫长窒息的强行军征途之中，我们偶尔也会驻足片刻，冷眼旁观某个面色惨白的机械狂徒苦苦钻研永动机的徒劳滑稽身影，并拿他的荒唐可悲稍作消遣，挤出一丝干瘪刺耳的冷笑罢了。
+而在仅仅一天之前，目睹这位妇人浑身油垢、汗流浃背地围着油锅操劳的狼狈模样，我还曾在心底刻薄地打趣讥讽，戏称她是油锅旁的朱诺！然而在仅仅相识了约十八个小时之后，我竟然真真切切地亲吻了她——一位有夫之妇、六个健壮孩童的亲生母亲，用颤抖哽咽的嗓音和满眶的热泪向她依依惜别！我心知肚明自己此生此世绝不可能忘怀那一双眸子——那一双倒映在我的眼帘深处、盛满了纯洁无瑕的挚爱深情与温柔体恤的明澈双眸；在未来的漫漫余生里，我将永远怀念坎德拉里亚，像珍爱亲生手足胞妹一般深爱着她。试问在我那极度文明、礼教森严且循规蹈矩得令人窒息的英格兰故土之上，天下间又有哪一位贵妇名媛能在如此短暂的须臾时光里，激荡起我灵魂深处这般纯粹至诚的波澜呢？我想绝无可能。啊，虚伪的现代文明啊，你那成千上万条繁文缛节，你那摧残身心活力的道貌岸然与假正经，你那强加给无辜孩童的无用虚妄教育，你那身披最考究的黑色礼服正襟危坐去教堂礼拜的伪善，你那对一尘不染的病态洁癖，以及你那为了追逐根本无法给心灵带来半分慰藉的物质奢靡而展开的狂热角逐——难道你从头到尾根本就是一场彻头彻尾的弥天大错吗？坎德拉里亚与那位生性豁达开朗的英国逃兵约翰·卡里克弗格斯，逼得我不得不对此深信不疑。啊，不错，我们全人类都在以南辕北辙的荒唐途径虚妄地追逐着幸福。真切的幸福曾经一度常驻在我们身旁任由我们采撷，可我们却弃之如敝履，皆因那不过是博爱的大自然平等恩赐给每一个儿女的质朴寻常之乐，而我们却头也不回地背道而驰，转而去寻觅某种被某些空想家——如培根（Bacon）之流——赌咒发誓宣称我们终将寻得的更为宏大辉煌的虚妄极乐。他们宣称我们只需征服大自然，穷尽造化的全部奥秘，令造化沦为人类任劳任怨的驯服奴隶，人间便将化作无忧乐园伊甸园，而天底下的每一个凡人皆将化作无所不能的亚当与夏娃。如今我们依然在征服大自然的漫漫征途上雄赳赳气昂昂地大步挺进，然而我们整个人类文明却变得何其困顿颓唐、何其凄凉悲哀啊！生命中原本那种质朴的天伦之乐与心底的纯真豁达早已荡然无存，尽管在这场漫长窒息的强行军征途之中，我们偶尔也会驻足片刻，冷眼旁观某个面色惨白的机械狂徒苦苦钻研永动机的徒劳滑稽身影，并拿他的荒唐可悲稍作消遣，挤出一丝干瘪刺耳的冷笑罢了。
 
 ## XXII A Crown of Nettles / 第二十二章 荨麻之冠
 ===Original===
@@ -3495,7 +3522,7 @@ After leaving John and Candelaria’s home of liberty and love, nothing further 
 
 ===Chinese===
 
-在告别了约翰与坎德拉里亚那座充满自由与仁爱的港湾之后，一路风平浪静并无多余的奇闻轶事值得载入青史，直至我行将抵达梦寐以求的避难圣地罗恰丘陵（Lomas de Rocha）——然而造化弄人，这处胜地最终我也仅仅注定只能在遥远的天际回眸远眺罢了。对于这片晴空万里的明朗气候而言，那一天的阳光亦显得异乎寻常的璀璨夺目，待到时近向晚、距离落日约两小时（距落日约 2 小时）的光景，我偏离了前行的路径，策马登临了一座耸立着漫长山脊状峰顶的高耸山丘；山丘的一侧向外陡然跌落，极像是一条绵延山脉在行将沉降湮没入一马平川的大平原之际留下的最后一抹残峰，唯独在此处，那条山脉本身却根本不复存在。这座形单影只的孤丘之上覆满了一丛丛枯黄坚韧的马蔺硬草，间或点缀着几丛零星的野灌木；而靠近峰顶之处，大块大块的砂岩石板赫然探出了地表，看起来宛如某座古老乡村教堂墓园里的斑驳墓碑，上面的全部碑铭早已在漫长岁月与风霜雨雪的侵蚀下荡然无存。从这处高出平原约一百英尺（约 100 英尺）的高地之上，我极目远眺着眼前的浩渺江山，皆因我自身早已饥肠辘辘困顿不堪，座下的战马亦是疲惫至极，我迫切渴望在夜幕降临前寻得一处安身栖所。在我眼前，苍茫的平原宛如浩瀚汪洋般起伏延展，一直向着大洋深处逶迤奔流，然而海平线本身却并未显现于目力所及之处。在苍穹浩瀚剔透的水晶巨碗之上，未曾漂浮着哪怕最微弱的一丝云翳水汽，天地间的大气是如此死寂澄澈，近乎显现出一种超自然的空灵。在极目东南方向数里格开外的一抹碧水蓝光，依我辨识大抵便是罗恰湖的所在；而在极西的地平线上，则耸立着一片宛如淡蓝云团、顶上泛着珍珠母贝般光泽的巍峨峰峦。然而那些并非天际的浮云，而是被当地人赋予了神秘离奇名号的山峦——“幽灵山脉”（Cuchilla de las Animas，意为灵魂与幽灵盘踞之山）。良久之后，恰如一个将双筒望远镜收纳入兜里转而开始打量周遭景物的人一般，我终于将目光从漫无边际的极目远方收了回来，细细端详起近在眼前的咫尺风物。就在距我伫立处六十码（60 码）开外的山坡之上，生长着几丛深碧色的低矮灌木，在依旧炽烈璀璨的夕阳余晖沐浴之下，每一株灌木看起来皆仿若由一整块孔雀石精雕细琢而成；在那覆满枝头的淡紫色茄科花序之上，几只大黄蜂正在贪婪地采蜜授粉。
+在告别了约翰与坎德拉里亚那座充满自由与仁爱的港湾之后，一路风平浪静并无多余的奇闻轶事值得载入青史，直至我行将抵达梦寐以求的避难圣地罗恰丘陵（Lomas de Rocha）——然而造化弄人，这处胜地最终我也仅仅注定只能在遥远的天际回眸远眺罢了。对于这片晴空万里的明朗气候而言，那一天的阳光亦显得异乎寻常的璀璨夺目，待到时近向晚、距离落日约两小时的光景，我偏离了前行的路径，策马登临了一座耸立着漫长山脊状峰顶的高耸山丘；山丘的一侧向外陡然跌落，极像是一条绵延山脉在行将沉降湮没入一马平川的大平原之际留下的最后一抹残峰，唯独在此处，那条山脉本身却根本不复存在。这座形单影只的孤丘之上覆满了一丛丛枯黄坚韧的马蔺硬草，间或点缀着几丛零星的野灌木；而靠近峰顶之处，大块大块的砂岩石板赫然探出了地表，看起来宛如某座古老乡村教堂墓园里的斑驳墓碑，上面的全部碑铭早已在漫长岁月与风霜雨雪的侵蚀下荡然无存。从这处高出平原约一百英尺的高地之上，我极目远眺着眼前的浩渺江山，皆因我自身早已饥肠辘辘困顿不堪，座下的战马亦是疲惫至极，我迫切渴望在夜幕降临前寻得一处安身栖所。在我眼前，苍茫的平原宛如浩瀚汪洋般起伏延展，一直向着大洋深处逶迤奔流，然而海平线本身却并未显现于目力所及之处。在苍穹浩瀚剔透的水晶巨碗之上，未曾漂浮着哪怕最微弱的一丝云翳水汽，天地间的大气是如此死寂澄澈，近乎显现出一种超自然的空灵。在极目东南方向数里格开外的一抹碧水蓝光，依我辨识大抵便是罗恰湖的所在；而在极西的地平线上，则耸立着一片宛如淡蓝云团、顶上泛着珍珠母贝般光泽的巍峨峰峦。然而那些并非天际的浮云，而是被当地人赋予了神秘离奇名号的山峦——“幽灵山脉”（Cuchilla de las Animas，意为灵魂与幽灵盘踞之山）。良久之后，恰如一个将双筒望远镜收纳入兜里转而开始打量周遭景物的人一般，我终于将目光从漫无边际的极目远方收了回来，细细端详起近在眼前的咫尺风物。就在距我伫立处六十码开外的山坡之上，生长着几丛深碧色的低矮灌木，在依旧炽烈璀璨的夕阳余晖沐浴之下，每一株灌木看起来皆仿若由一整块孔雀石精雕细琢而成；在那覆满枝头的淡紫色茄科花序之上，几只大黄蜂正在贪婪地采蜜授粉。
 
 ===Original===
 
@@ -3504,7 +3531,7 @@ Slowly I went down the hill, and to the old man sitting beside the stream. I fou
 
 ===Chinese===
 
-最初吸引我目光投向那些灌木的，正是清晰传入我耳鼓的一阵阵蜜蜂嗡嗡轰鸣声；皆因周遭的大气是如此安详死寂，以至于相隔整整六十码（60 码）的遥远距离，两个人无需刻意提高嗓门便可轻松促膝长谈。而在山坡下方更深邃处，距离灌木丛约二百码（约 200 码）开外的开阔地上，一只白尾鹞鹰正孤傲地伫立在泥土之上，撕扯吞噬着刚刚擒获的猎物，以猛禽特有的凶悍多疑姿态进食，在每一次撕咬吞咽的间隙都要警惕地停顿张望良久。在鹞鹰头顶上方盘旋盘桓着一只黄头叫鹰，一种在习性上极似秃鹫、全凭捡拾残羹冷炙为生的食腐猛禽。出于对同侪好运的眼红嫉妒，抑或是唯恐连骨屑羽毛都捞不到半点残渣，它不断自高空俯冲而下尖声啼鸣，借由振翅拍击企图横加骚扰驱逐那只鹞鹰。而鹞鹰则极为从容老练地在每一次强盗凌空扑击之际低头闪避，随后再度以那种极不舒坦的拧巴姿势接续撕扯着肉食。更远处，在顺着山脚蜿蜒伸展的地势凹陷之中，流淌着一条涓涓小溪，溪流之中繁茂地生长着海量水草与水生植物，以至于水面几乎被彻底掩蔽不见，整条水系看起来宛如一条横卧在日光之下沐浴艳阳、长达数英里的翠绿巨蟒。在小溪距离我最近的一处浅滩旁，一位老者正盘腿坐在地上，似乎正在俯身梳洗沐浴，他正弓着背凑在一处小水洼上方，身后静静伫立着他的坐骑，温驯地耷拉着脑袋，偶尔漫不经心地摇晃尾巴驱赶虻蝇。在约莫一英里开外的开阔地上耸立着一栋宅邸，在我眼中俨然是一座上了年岁的大庄园（estancia）大宅，四周环绕着零星独植或成簇错落的高耸遮荫乔木。这是方圆周遭唯一的人烟建筑，然而在屏息端详了良久之后，我得出了此地已荒无人烟的结论。皆因即便隔着这般遥远的距离，我亦能真切地看清宅院前后毫无半个大活人走动的踪迹，近旁亦无战马或牛羊等家畜生灵出没，且四周绝无任何规整的树篱与篱笆围墙。
+最初吸引我目光投向那些灌木的，正是清晰传入我耳鼓的一阵阵蜜蜂嗡嗡轰鸣声；皆因周遭的大气是如此安详死寂，以至于相隔整整六十码的遥远距离，两个人无需刻意提高嗓门便可轻松促膝长谈。而在山坡下方更深邃处，距离灌木丛约二百码开外的开阔地上，一只白尾鹞鹰正孤傲地伫立在泥土之上，撕扯吞噬着刚刚擒获的猎物，以猛禽特有的凶悍多疑姿态进食，在每一次撕咬吞咽的间隙都要警惕地停顿张望良久。在鹞鹰头顶上方盘旋着一只黄头叫鹰，一种在习性上极似秃鹫、全凭捡拾残羹冷炙为生的食腐猛禽。出于对同侪好运的眼红嫉妒，抑或是唯恐连骨屑羽毛都捞不到半点残渣，它不断自高空俯冲而下尖声啼鸣，借由振翅拍击企图横加骚扰驱逐那只鹞鹰。而鹞鹰则极为从容老练地在每一次强盗凌空扑击之际低头闪避，随后再度以那种极不舒坦的拧巴姿势接续撕扯着肉食。更远处，在顺着山脚蜿蜒伸展的地势凹陷之中，流淌着一条涓涓小溪，溪流之中繁茂地生长着海量水草与水生植物，以至于水面几乎被彻底掩蔽不见，整条水系看起来宛如一条横卧在日光之下沐浴艳阳、长达数英里的翠绿巨蟒。在小溪距离我最近的一处浅滩旁，一位老者正盘腿坐在地上，似乎正在俯身梳洗沐浴，他正弓着背凑在一处小水洼上方，身后静静伫立着他的坐骑，温驯地耷拉着脑袋，偶尔漫不经心地摇晃尾巴驱赶虻蝇。在约莫一英里开外的开阔地上耸立着一栋宅邸，在我眼中俨然是一座上了年岁的大庄园（estancia）大宅，四周环绕着零星独植或成簇错落的高耸遮荫乔木。这是方圆周遭唯一的人烟建筑，然而在屏息端详了良久之后，我得出了此地已荒无人烟的结论。皆因即便隔着这般遥远的距离，我亦能真切地看清宅院前后毫无半个大活人走动的踪迹，近旁亦无战马或牛羊等家畜生灵出没，且四周绝无任何规整的树篱与篱笆围墙。
 我勒马徐徐走下山丘，缓步踱到了那位静坐在溪畔的老翁身旁。我发觉他正致力于一项看起来极其繁重艰巨的大工程——梳理理顺他头顶那一蓬极其茂密滋长、却因常年疏于打理而彻底纠缠打结成一团乱麻的苍苍白发。
 
 ===Original===
@@ -3530,7 +3557,7 @@ On approaching the house I saw that there had formerly been a large plantation b
 
 ===Chinese===
 
-他将脑袋整颗浸泡在冰凉的溪水之中，手里握着一把仅剩七八枚残齿（7 到 8 枚齿）的破旧旧木梳，极其吃力、满怀近乎无限的耐心，极缓慢地一小缕一小缕地将纠结的发丝梳理顺畅。在向他拱手致意之后，我点燃了一支卷烟，下巴轻搭在战马的脖颈上，满怀浓厚的兴致津津有味地观摩起他的这番苦战。他默不作声地埋头苦干了约五六分钟（5 到 6 分钟），随后再度把脑袋狠狠扎入水中浸湿，一边小心翼翼地拧干发丝上的水渍，一边冷不丁漫不经心地吐露道我的马儿看起来疲乏得很。
+他将脑袋整颗浸泡在冰凉的溪水之中，手里握着一把仅剩七八枚残齿的破旧木梳，极其吃力、满怀近乎无限的耐心，极缓慢地一小缕一小缕地将纠结的发丝梳理顺畅。在向他拱手致意之后，我点燃了一支卷烟，下巴轻搭在战马的脖颈上，满怀浓厚的兴致津津有味地观摩起他的这番苦战。他默不作声地埋头苦干了约五六分钟，随后再度把脑袋狠狠扎入水中浸湿，一边小心翼翼地拧干发丝上的水渍，一边冷不丁漫不经心地吐露道我的马儿看起来疲乏得很。
 “正是，”我答道，“马背上的骑手亦累得够呛。老丈能否指点一二，那座大庄园里眼下究竟住着何方神圣？”
 “我的东家，”他言简意赅惜字如金地应道。
 “东家可是位善心肠的长者——肯收留萍水相逢的外乡人借宿一宿吗？”我追问道。
@@ -3570,7 +3597,7 @@ Her gestures and tears had told me eloquently enough that she too belonged to th
 
 ===Chinese===
 
-顺着残破的旧门桩，小径在荒草乱荆之中继续向前延伸，直通宅邸的大门；整栋建筑下半部由坚硬乱石垒砌、上半部由红砖夯筑而成，覆着一道坡度极陡的倾斜瓦顶。在坍塌的旧门桩旁侧，一位身披一袭锈迹斑斑的陈旧黑裙的妇人正斜倚着木桩孑然而立，任由午后炽热滚烫的艳阳暴晒在她未覆头巾的发丝之上。她看起来约莫二十六七岁（约 26 到 27 岁），面容上刻满了无法用言语描摹的倦怠绝望之色，那张面孔苍白得宛如一尊大理石雕塑，唯独在两只硕大幽深的漆黑眸子下方，浮现着两抹乌青微紫的凄凉泪痕。当我策马走到她近前之际，她并未移步挪动半分，仅仅是缓缓抬起那双盛满哀愁的眸子凝视着我的脸颊，对我这不速之客的降临似乎全无半分兴致。
+顺着残破的旧门桩，小径在荒草乱荆之中继续向前延伸，直通宅邸的大门；整栋建筑下半部由坚硬乱石垒砌、上半部由红砖夯筑而成，覆着一道坡度极陡的倾斜瓦顶。在坍塌的旧门桩旁侧，一位身披一袭锈迹斑斑的陈旧黑裙的妇人正斜倚着木桩孑然而立，任由午后炽热滚烫的艳阳暴晒在她未覆头巾的发丝之上。她看起来约莫二十六七岁，面容上刻满了无法用言语描摹的倦怠绝望之色，那张面孔苍白得宛如一尊大理石雕塑，唯独在两只硕大幽深的漆黑眸子下方，浮现着两抹乌青微紫的眼圈。当我牵马走到她近前之际，她并未移步挪动半分，仅仅是缓缓抬起那双盛满哀愁的眸子凝视着我的脸颊，对我这不速之客的降临似乎全无半分兴致。
 我脱帽致意向她躬身行礼，开口道：
 “夫人，我的战马疲惫不堪，而在下正苦苦寻觅一处落脚安歇之地；不知能否容我在贵府的屋檐下借宿一宿？”
 “可以的，先生；天下间又有何不可呢？”她轻声应承道，那嗓音里所流露出的深沉哀恸，甚至比她凄凉的面庞更为教人动容。
@@ -3625,9 +3652,9 @@ I felt strongly inclined just then to jump up and rush out of the room, so tryin
 
 ===Chinese===
 
-“哈，卡利克斯托，”他颤抖着将一双枯槁的老手重重按在我的双肩之上，用那一双深陷眼眶、狂乱嗜血的幽深眼眸死死盯着我，接续嘶吼道，“为父难道还需要多嘴盘问你这些年究竟去了何方吗？一个佩拉尔塔（Peralta）家族的热血男儿，除了伫立在硝烟弥漫的沙场前线，置身于血雨腥风的修罗屠场之中，为了东岸区的锦绣山河舍生忘死浴血奋战之外，还能身在何方！为父从未怪罪过你的长期不归，卡利克斯托——德梅特里亚（Demetria）尽可以向你作证，在漫长煎熬的漫漫岁月里，老夫是何等含辛茹苦坚忍不拔，皆因为父心知肚明你终归有一天会头戴胜利的月桂冠冕凯旋荣归！而老夫我呢，卡利克斯托，孤坐在这一方囚牢之中，头上戴着的又是何物？一顶荨麻编织的荆棘毒冠！不错，整整一百年了（100 年），老夫头顶上死死扣着这顶荨麻冠冕——我的闺女德梅特里亚，你可以向上天指天作证，老夫戴着这顶剧毒灼痛的荨麻之冠，已然足足煎熬了一百年！”
+“哈，卡利克斯托，”他颤抖着将一双枯槁的老手重重按在我的双肩之上，用那一双深陷眼眶、狂乱嗜血的幽深眼眸死死盯着我，接续嘶吼道，“为父难道还需要多嘴盘问你这些年究竟去了何方吗？一个佩拉尔塔（Peralta）家族的热血男儿，除了伫立在硝烟弥漫的沙场前线，置身于血雨腥风的修罗屠场之中，为了东岸区的锦绣山河舍生忘死浴血奋战之外，还能身在何方！为父从未怪罪过你的长期不归，卡利克斯托——德梅特里亚（Demetria）尽可以向你作证，在漫长煎熬的漫漫岁月里，老夫是何等含辛茹苦坚忍不拔，皆因为父心知肚明你终归有一天会头戴胜利的月桂冠冕凯旋荣归！而老夫我呢，卡利克斯托，孤坐在这一方囚牢之中，头上戴着的又是何物？一顶荨麻编织的荆棘毒冠！不错，整整一百年了，老夫头顶上死死扣着这顶荨麻冠冕——我的闺女德梅特里亚，你可以向上天指天作证，老夫戴着这顶剧毒灼痛的荨麻之冠，已然足足煎熬了一百年！”
 言罢，他整个人仿佛被抽空了最后一丝元气一般，虚脱瘫倒回了宽大的扶手椅深处，我忍不住长长松了一口气，暗自庆幸这场惊心动魄的疯癫问询终于画上了休止符。然而我却料错了。他的闺女迅速搬来了一把木椅轻手轻脚搁在老人的座椅旁。“先生，且请在此屈尊落座宽慰陪伴家父片刻，容我去院里替您打理照料坐骑，”她贴着我的耳廓轻声耳语呢喃道，随后身形宛如一抹幽灵般飘然滑出了房门。这对我而言委实是一桩残酷的煎熬苦役，我心下暗自叫苦；然而就在轻声耳语的那寥寥数语间，她温润的指尖轻轻拂过了我的手背，那一双满怀企盼哀婉的明眸投向我时满盛着无尽的感激涕零，为了这位苦难佳人的面子，我由衷庆幸方才自己未曾露出任何马脚坏了大事。
-未消片刻，疯老人再度打起了精神，满面通红情绪激昂地滔滔不绝起来，连珠炮般抛出了一百个（100 个）荒诞狂暴的癫狂诘问，逼得我不得不硬着头皮逐一应对，竭力苦苦维系着自己作为这位从血海硝烟中凯旋归来的久别长子的英雄人设。
+未消片刻，疯老人再度打起了精神，满面通红情绪激昂地滔滔不绝起来，连珠炮般抛出了一百个荒诞狂暴的癫狂诘问，逼得我不得不硬着头皮逐一应对，竭力苦苦维系着自己作为这位从血海硝烟中凯旋归来的久别长子的英雄人设。
 “快快向为父如实招来，你究竟在何方将敌军杀得丢盔弃甲全军覆没？”他扯着尖锐刺耳的破锣嗓子声嘶力竭地尖叫起来，“他们究竟在何处像狂风卷残云般在你面前抱头鼠窜？你究竟在何处用铁骑的万钧铁蹄将他们践踏成肉泥？报出地名来——快把那些血战的地名与战役一五一十向老夫报上名来，卡利克斯托！”
 彼时彼刻，我心头委实涌起了一股想要当场拔腿夺门而逃的强烈冲动，这等同疯癫狂人面面相觑的荒诞对谈对我的神经简直是一场灭顶酷刑；然而一想到他的长女德梅特里亚那张毫无血色、楚楚可怜的悲戚面庞，我终究生生克制住了逃跑的念头。在极度的绝望与抓狂驱使之下，我索性心一横，彻底放弃了理智，开始比他还要疯癫地大肆信口开河起来。我心想索性用最狂暴的战争血腥让他彻底听腻闭嘴。我振臂高呼，宣称我们已然在四海八荒将那帮恶贯满盈的红党（Colorado）恶徒杀得一败涂地、碎尸万段，将他们的残肢断臂轰散到了九霄云外的四面八方！从浩瀚大洋直至巴西边境，我们的大军所向披靡捷报频传！凭借着吹毛断发的佩剑、长矛与森寒刺刀，我们以秋风扫落叶之势攻克并强占了自塔夸伦博（Tacuarembó）直抵蒙得维的亚的沿途所有城镇重镇！
 
@@ -3642,9 +3669,9 @@ I followed her out into the fresh air, which had never seemed so fresh before; t
 
 ===Chinese===
 
-从亚瓜龙河到乌拉圭河的每一条滔滔江河，尽数被红党恶贼的滔天狗血染成了殷红血水！在密林与连绵崇山峻岭深处，我们像围猎野兽般四处穷追猛打他们抱头逃窜的残兵游勇；我们生擒俘虏了数以千计的（成千上万）溃兵俘虏，仅仅是为了将他们统统割断喉管、钉死在十字架上、绑在加农炮口轰成齑粉，并用未驯的野马将他们的骨肉四肢大卸八块五马分尸！
+从亚瓜龙河到乌拉圭河的每一条滔滔江河，尽数被红党恶贼的滔天狗血染成了殷红血水！在密林与连绵崇山峻岭深处，我们像围猎野兽般四处穷追猛打他们抱头逃窜的残兵游勇；我们生擒俘虏了数以千计的溃兵俘虏，仅仅是为了将他们统统割断喉管、钉死在十字架上、绑在加农炮口轰成齑粉，并用未驯的野马将他们的骨肉四肢大卸八块五马分尸！
 孰料我的这番疯言狂语，不过是在他那熊熊燃烧的疯癫狂焰上泼洒了一桶烈性火油罢了。
-“哈哈！”他狂喜地仰天咆哮起来，两只眼珠子迸射出炽烈疯狂的血红精光，骨瘦如柴宛如鹰爪般的枯爪死死抠住了我的臂膀皮肉，“为父难道不知晓——老夫难道不曾未卜先知吗？老夫当年岂不是亦曾整整血战了一百年（100 年），每日每夜皆在尸山血海之中奋勇泅渡，直至最终派遣你这亲骨肉出征去替为父收官荡平寰宇！可每日每夜那些该死的恶贼偏偏跑来老夫耳根子旁聒噪大叫：‘大捷——大捷！’他们骗老夫说你早已战死沙场了，卡利克斯托——说他们的乱刃早已洞穿了你的心窝，说他们早已把你的血肉骨骸扔去喂了荒野上的恶犬！老夫听罢当场放声狂笑！老夫狠狠啐在他们的脸上，拼命拍巴掌嘲弄喝道：‘洗干净你们的狗脖子等着引颈受戮吧，卖国贼、走狗奴才、刽子手们，皆因一位佩拉尔塔——正是被你们以为喂了野狗的卡利克斯托——正提刀杀将回来向你们讨还滔天血债！怎么，苍天难道连一条惩戒暴君心窝的铁臂都不肯留下——难道在这片辽阔热土上连一位佩拉尔塔的骨血都不肯保留了吗！逃吧，跳梁小丑们！受死吧，无耻恶徒！他已然从九泉坟冢之中破土还阳——他已然从无间炼狱杀将回来，携带着九幽冥火誓要将你们的城池焚作灰烬——将你们这帮恶类从天地间彻底斩草除根绝灭干净！’”
+“哈哈！”他狂喜地仰天咆哮起来，两只眼珠子迸射出炽烈疯狂的血红精光，骨瘦如柴宛如鹰爪般的枯爪死死抠住了我的臂膀皮肉，“为父难道不知晓——老夫难道不曾未卜先知吗？老夫当年岂不是亦曾整整血战了一百年，每日每夜皆在尸山血海之中奋勇泅渡，直至最终派遣你这亲骨肉出征去替为父收官荡平寰宇！可每日每夜那些该死的恶贼偏偏跑来老夫耳根子旁聒噪大叫：‘大捷——大捷！’他们骗老夫说你早已战死沙场了，卡利克斯托——说他们的乱刃早已洞穿了你的心窝，说他们早已把你的血肉骨骸扔去喂了荒野上的恶犬！老夫听罢当场放声狂笑！老夫狠狠啐在他们的脸上，拼命拍巴掌嘲弄喝道：‘洗干净你们的狗脖子等着引颈受戮吧，卖国贼、走狗奴才、刽子手们，皆因一位佩拉尔塔——正是被你们以为喂了野狗的卡利克斯托——正提刀杀将回来向你们讨还滔天血债！怎么，苍天难道连一条惩戒暴君心窝的铁臂都不肯留下——难道在这片辽阔热土上连一位佩拉尔塔的骨血都不肯保留了吗！逃吧，跳梁小丑们！受死吧，无耻恶徒！他已然从九泉坟冢之中破土还阳——他已然从无间炼狱杀将回来，携带着九幽冥火誓要将你们的城池焚作灰烬——将你们这帮恶类从天地间彻底斩草除根绝灭干净！’”
 在狂乱演讲临近尾声之际，他那微弱战栗的破锣喉音已然拔高成了一种尖锐刺耳、如芦笛般撕心裂肺的凄厉尖啸，在昏暗死寂的整栋老宅里久久回荡，宛如荒凉沼泽深处的暗夜里冷不丁传出的某种水鸟悠长凄绝的厉鸣一般。
 紧接着，他抠住我手臂的枯爪缓缓脱了力，整个人呜咽战栗着颓然瘫软倒回了皮椅深处。他紧闭双目，全身上下剧烈颤抖不休，模样活像是一个刚刚从癫痫剧烈抽搐中勉强回过神来的重症病人；随后，他似乎渐渐滑入了昏睡的梦乡。此时室内已然黑透了，皆因夕阳早已西沉了多时，正是在这极度的如释重负之中，我赫然瞧见唐娜·德梅特里亚宛如一抹虚无飘渺的幽灵般悄然滑步飘入了厅堂。她伸出纤手轻轻拍了拍我的臂膀，温存耳语道：“来吧，先生，他如今总算是安睡过去了。”
 我跟随着她款步迈出房门，重新踏入了户外的清新空气之中，平生我从未觉得天地间的夜风是这般沁人心脾；随后，她回过身来，急促地向我压低嗓音耳语叮嘱道：“切记，先生，您方才同我吐露的身世底细乃是绝密。对这里的其他任何闲杂人等，断断不可泄露半个字。”
@@ -3659,7 +3686,7 @@ Bony old Ramona at length dished up the supper and carried it out of the kitchen
 ===Chinese===
 
 随后她领着我穿过廊道，径直迈向了宅邸尽头的大厨房。那是唯有在少数殖民时代修建的大庄园（estancia）府邸里方能觅得踪影的古朴宽大厨房，其灶膛地势比地面高出一两英尺，横向贯穿了整面墙壁的全部宽度。室内宽阔幽暗昏黄，墙壁与粗壮的椽木在整整一个世纪的风霜炊烟熏烤下早已一片漆黑，其间密布着悬垂累累的乌黑蛛网；然而灶膛里却正欢快地升腾着熊熊温暖的篝火，篝火前伫立着一位身材修长干瘪的老妇人，正忙于烹煮晚膳并冲泡马黛茶（maté）。这便是拉莫娜（Ramona），大庄园里上了年岁的老女仆。
-白昼里我撞见的那位满头纠结乱发的老兄亦端坐在此处，他显然已然大功告成把乱发彻底梳理通顺了，皆因满头青丝此刻正如深闺妇人的秀发一般柔顺光洁地披垂在后背之上。在篝火近旁还端坐着另一位汉子，年纪看起来大抵在二十五岁到四十五岁（25 岁到 45 岁）之间皆有可能，皆因依我辨识，他周身的血液里定然掺杂着印第安土著的血统，生着一张光滑干瘪、泛着深褐色的阴鸷面孔，这类面容向来极少随岁月流逝而显露苍老痕迹。他身材矮小瘦削，却透着一股精悍强劲的筋骨力道，嘴唇上蓄着一撇精修短小、漆黑如墨的小胡须，面颊与下颌却光洁溜溜毫无须髯。在此宅邸之中他俨然是位颇具分量的要紧人物，当引路的女主人向我将他引见为“唐·希拉里奥”（Don Hilario）之际，他霍然起身，向我行了一个极具仪式感的贴地深躬礼。尽管他言谈举止间客套谦卑得近乎谄媚，然而从目光相撞的第一眼起，我心头便不由自主地对他萌生出了一股强烈的戒备与猜忌；皆因他那一双细小机警的鼠目，始终在以一种鬼鬼祟祟的阴暗眼神偷偷斜睨着我的面颊，且每逢我抬眼与他正视之际，他又会以迅雷不及掩耳之势慌忙闪躲开视线；他分明是一个骨子里根本不敢同旁人坦荡对视的阴鸷之徒。我们围坐在一起品啜着马黛茶闲话家常，席间的气氛却沉闷压抑至极。唐娜·德梅特里亚（Doña Demetria）纵然同我们平起平坐，却自始至终难得吐露半个字；而那位长发汉子——名唤桑托斯（Santos），亦是庄园里唯一的长工雇工（peon）——则在绝对的死寂中默默吞云吐雾抽着卷烟、啜饮着茶水。
+白昼里我撞见的那位满头纠结乱发的老兄亦端坐在此处，他显然已然大功告成把乱发彻底梳理通顺了，皆因满头青丝此刻正如深闺妇人的秀发一般柔顺光洁地披垂在后背之上。在篝火近旁还端坐着另一位汉子，年纪看起来大抵在二十五岁到四十五岁之间皆有可能，皆因依我辨识，他周身的血液里定然掺杂着印第安土著的血统，生着一张光滑干瘪、泛着深褐色的阴鸷面孔，这类面容向来极少随岁月流逝而显露苍老痕迹。他身材矮小瘦削，却透着一股精悍强劲的筋骨力道，嘴唇上蓄着一撇精修短小、漆黑如墨的小胡须，面颊与下颌却光洁溜溜毫无须髯。在此宅邸之中他俨然是位颇具分量的要紧人物，当引路的女主人向我将他引见为“唐·希拉里奥”（Don Hilario）之际，他霍然起身，向我行了一个极具仪式感的贴地深躬礼。尽管他言谈举止间客套谦卑得近乎谄媚，然而从目光相撞的第一眼起，我心头便不由自主地对他萌生出了一股强烈的戒备与猜忌；皆因他那一双细小机警的鼠目，始终在以一种鬼鬼祟祟的阴暗眼神偷偷斜睨着我的面颊，且每逢我抬眼与他正视之际，他又会以迅雷不及掩耳之势慌忙闪躲开视线；他分明是一个骨子里根本不敢同旁人坦荡对视的阴鸷之徒。我们围坐在一起品啜着马黛茶闲话家常，席间的气氛却沉闷压抑至极。唐娜·德梅特里亚（Doña Demetria）纵然同我们平起平坐，却自始至终难得吐露半个字；而那位长发汉子——名唤桑托斯（Santos），亦是庄园里唯一的长工雇工（peon）——则在绝对的死寂中默默吞云吐雾抽着卷烟、啜饮着茶水。
 骨瘦如柴的老仆拉莫娜终于盛好了热腾腾的晚膳，端着盘碟快步迈出了厨房；我们尾随其后折返回了方才我曾踏足过的那间宽敞大厅，在正中央的一张小巧方桌旁团团围坐；皆因这户人家纵然家徒四壁显出一派穷困潦倒之相，却依然恪守着文明礼仪阶层的用餐规矩。在长桌的主位首座之上，端坐着那位满头银丝、目光如炬的凶悍老翁，当我们推门而入之际，他那一双深陷眼窝的厉眸便死死定格在我们身上。
 
 ===Original===
@@ -3682,7 +3709,7 @@ Presently old Peralta raised his glass and fixed his fierce, insane eyes on me.
 发觉老人眼下的心绪已然平复沉淀了下来，我心头顿感如释重负；方才黄昏时分我曾亲眼目睹的那等癫狂咆哮未曾再度上演；唯独偶尔，他会冷不丁将那双燃烧着诡异狂焰的炽热双眸死死锁定在我身上，教我如坐针毡极为不自在。我们以清淡的热肉汤开启了这顿晚宴，大家在沉闷的静默中将肉汤喝得一干二净；而在进餐的当口，唐·希拉里奥那一双敏锐闪烁的贼眼珠片刻不停地在众人面庞上游移扫视；德梅特里亚则面色惨白、神色肉眼可见地拘谨局促，自始至终垂下双眸不敢抬视。
 “拉莫娜，今晚桌上难道连一滴薄酒都没有吗？”当老女仆上前收拾撤下肉汤瓷碗之际，老翁用略带责难抱怨的沙哑嗓音发问道。
 “‘老爷’未曾吩咐过老奴在桌上摆酒，”妇人神色冰冷生硬地回敬道，并在那个令人反感的称谓字眼上刻意加重了鄙夷的重音。
-“此话究竟作何解释，唐·希拉里奥？”老翁扭头逼问身旁的邻座。 “老夫的亲骨肉阔别经年刚刚荣归故里；难道逢此大喜良辰，咱们竟连半杯水酒都沾不得了吗？”
+“此话究竟作何解释，唐·希拉里奥？”老翁扭头逼问身旁的邻座。“老夫的亲骨肉阔别经年刚刚荣归故里；难道逢此大喜良辰，咱们竟连半杯水酒都沾不得了吗？”
 唐·希拉里奥嘴角浮现出一抹若有若无的阴冷笑意，从腰包里悄然摸出一把黄铜钥匙，默不作声地递交到了拉莫娜手中。老妇人嘴里嘟嘟囔囔地离席而起，迈步上前打开了一扇带锁的厚重橱柜，从中取出了满满一瓶红酒。随后她绕桌巡回，给在座的每一位斟上了半玻璃杯香醇浆水，唯独遗漏了她自己和桑托斯——而单凭老桑托斯那张麻木呆滞的呆板面孔便可断定，他平日里也根本不敢奢望能分得半口残羹。
 “慢着，慢着，”老佩拉尔塔拍案喝道，“给桑托斯满上一杯，拉莫娜，你自己也倒上一整杯。你们二人向来是老夫忠心耿耿的至交股肱，更是当年在摇篮襁褓中亲手照料卡利克斯托长大的至亲。逢此大喜良辰，理应由你们一同举杯祝他身强体健，同老夫举家同庆！”
 老女仆闻言麻利地遵命斟酒，而老桑托斯那张宛如木头雕刻般的僵硬面皮，在接过那一满杯教凡人心花怒放的深紫色浆液（我委实不敢妄称那是纯葡萄汁）之际，甚至险些舒展开来挤出了一丝憨笑。
@@ -3698,7 +3725,7 @@ After this ghastly toast nothing more was spoken by anyone at the table. In oppr
 
 “卡利克斯托，我的儿，我们为你饮胜，”他庄严祝酒道，“愿全能天主的万千诅咒狠狠砸在我们死敌的头上；愿他们的狗尸僵卧在他们折戟沉沙的原地，任由荒原恶鹰饕餮啄食其腐肉，任由狂奔的牛群将他们的枯骨践踏成泥沙齑粉；愿他们的肮脏灵魂在地狱不熄的永恒烈焰中受尽永世熬煎！”
 全桌人皆在死寂中默默举杯沾唇，然而待众人将酒杯重新搁回桌面之际，唐·希拉里奥那两撇漆黑的小胡须尖端却诡异地上扬翘起，宛如浮现出一抹阴森的冷笑，而一旁的桑托斯则吧唧着厚嘴唇，满脸陶醉地回味着酒香的醇美。
-在这番令人毛骨悚然的骇人祝酒词过后，餐桌上的所有人皆彻底紧闭了双唇，再无人发一言。在令人窒息压抑的死寂之中，我们默默咀嚼吞咽着端上桌来的烤肉与炖肉；皆因我连半句最寻常的寒暄客套都不敢轻易涉足，唯恐一不留神再度引爆我这位火山般暴躁东道主的癫狂狂澜。用罢晚膳，德梅特里亚款步起身，为她的老父亲奉上了一支卷烟。这分明是一道宣告晚宴告终的无声暗号；紧接着她便退出了厅堂，两位仆役亦随之悄然离去。唐·希拉里奥客客气气地递给我一支香烟，自己亦点燃了一支。我们在烟雾缭绕的死寂中吞云吐雾了数分钟，直至老人渐渐在扶手椅里垂头酣然入梦，我们方才起身折返回了厨房。在领教了餐厅里那股令人窒息的阴森与幽暗之后，哪怕是这间阴暗的僻静厨房，此刻看起来竟然也显得格外温馨可亲起来。未消片刻，唐·希拉里奥站起身来，连连向我致歉告罪，解释说近旁另一座庄园今晚特意延请他前去参加一场盛大舞会，随后便匆匆告辞扬长而去。不久之后，纵然当时不过九点钟（9 点钟）上下，我便被引至了一间为我铺设好铺盖的卧房。那是一间散发着陈腐霉味的空旷大套房，室内空空荡荡，除了我的床榻之外，唯独横七竖八摆放着几张皮面蒙皮已在漫长岁月中磨得发黑的高背硬木椅。地面上铺着粗糙的方砖，而天花板上则宛如悬挂着一顶积满尘埃的蛛网华盖，其间安居乐业地盘踞繁衍着一大帮长腿家蛛。在如此早的夜半时分，我心头毫无半点睡意，甚至忍不住有些羡慕起唐·希拉里奥能远赴乡野去同罗恰的佳人名媛们寻欢作乐了。正对着前院的房门大敞大开着；一轮皎洁的满月刚刚破土升起，用它那通灵玄妙的皎皎银辉洒满了整个澄澈夜空。我吹熄了手中的蜡烛——皆因整栋老宅此刻已然全盘陷入了漆黑与死寂——悄手蹑脚踱步跨出了门槛，到户外信步夜游。
+在这番令人毛骨悚然的骇人祝酒词过后，餐桌上的所有人皆彻底紧闭了双唇，再无人发一言。在令人窒息压抑的死寂之中，我们默默咀嚼吞咽着端上桌来的烤肉与炖肉；皆因我连半句最寻常的寒暄客套都不敢轻易涉足，唯恐一不留神再度引爆我这位火山般暴躁东道主的癫狂狂澜。用罢晚膳，德梅特里亚款步起身，为她的老父亲奉上了一支卷烟。这分明是一道宣告晚宴告终的无声暗号；紧接着她便退出了厅堂，两位仆役亦随之悄然离去。唐·希拉里奥客客气气地递给我一支香烟，自己亦点燃了一支。我们在烟雾缭绕的死寂中吞云吐雾了数分钟，直至老人渐渐在扶手椅里垂头酣然入梦，我们方才起身折返回了厨房。在领教了餐厅里那股令人窒息的阴森与幽暗之后，哪怕是这间阴暗的僻静厨房，此刻看起来竟然也显得格外温馨可亲起来。未消片刻，唐·希拉里奥站起身来，连连向我致歉告罪，解释说近旁另一座庄园今晚特意延请他前去参加一场盛大舞会，随后便匆匆告辞扬长而去。不久之后，纵然当时不过九点钟上下，我便被引至了一间为我铺设好铺盖的卧房。那是一间散发着陈腐霉味的空旷大套房，室内空空荡荡，除了我的床榻之外，唯独横七竖八摆放着几张皮面蒙皮已在漫长岁月中磨得发黑的高背硬木椅。地面上铺着粗糙的方砖，而天花板上则宛如悬挂着一顶积满尘埃的蛛网华盖，其间安居乐业地盘踞繁衍着一大帮长腿家蛛。在如此早的夜半时分，我心头毫无半点睡意，甚至忍不住有些羡慕起唐·希拉里奥能远赴乡野去同罗恰的佳人名媛们寻欢作乐了。正对着前院的房门大敞大开着；一轮皎洁的满月刚刚破土升起，用它那通灵玄妙的皎皎银辉洒满了整个澄澈夜空。我吹熄了手中的蜡烛——皆因整栋老宅此刻已然全盘陷入了漆黑与死寂——悄手蹑脚踱步跨出了门槛，到户外信步夜游。
 
 ===Original===
 
@@ -3709,7 +3736,7 @@ The very thought of striking a loud, exploding match was unendurable to me, so s
 ===Chinese===
 
 在不远处的一丛浓密树荫底下，我寻得了一张老旧的粗木长凳，便顺势坐了下来；皆因这整片庭院早已沦为了一片恶草杂荆丛生的混乱荒野，在其中穿行跋涉不仅步履维艰，更是教人极其烦闷不适。
-在幽暗凄凉的萧索荒烟之中，这栋半坍塌的残破老宅在皎洁月华的笼罩下，开始幻化出一种极其诡异森然、宛如阴曹鬼蜮般的通灵画风。紧挨着我身侧的一侧，耸立着一排错落无章的白杨树，在满月银辉的斜照下，树干在地上拖曳出一条条修长阴暗的黑影，斜斜横跨过一片生长着繁茂野生曼陀罗花丛的宽阔开阔荒地。在白杨树投影切割出的宽厚阴影带的缝隙之间，枝叶在夜色中呈现出一种幽暗灰白的蓝灰色调，其间点缀着无数在这夜间悄然绽放的白花，宛如繁星坠地。几只硕大无朋的苍灰夜蛾在花簇周遭盘旋翩跹，它们突如其来地自浓黑的阴影深处破空而出，而当你凝眸想要细细寻觅之际，它们又以那种神秘通灵的鬼魅姿态悄无声息地凭空蒸发湮没。天地间毫无半点声响来打破这片肃穆死寂，唯独从近旁某处草丛深处传出一只夜蝉微弱凄凉的悠长啼鸣——那是一缕虚无飘渺的空灵天籁，仿佛正孤苦无依地在无垠太虚深处迷途游荡，在极度的孤寂中袅袅升腾浮沉，而苍茫大地则屏息凝神，静静聆听着这超自然的绝对死寂。不一会儿，一只庞大的猫头鹰无声无息地振翅掠过，径直栖息在了近旁一株大树的最顶端枝丫上，喉咙里开始有节奏地吐出一连串单调沉闷的鸣叫，啼声听起来活像是一头猎犬在极其遥远的天际尽头绝望狂吠。过了一阵工夫，另一只夜枭在遥远的某个角落幽幽应和啼鸣，这曲凄凉压抑的禽鸟二重奏在荒野上整整持续回荡了半小时（半小时）。每逢其中一只鸟雀戛然止住那庄严肃穆的连环啼鸣之际，我便发觉自己不由自主地屏住了呼吸，竭力竖起耳鼓企图捕捉远方的应和回音，连身子都不敢挪动半分生怕错漏了半个音节。一抹幽绿的磷火冷不丁贴着我的面颊擦空掠过，突如其来的亮光惊得我猛然一震，随后在昏暗杂草之上拖曳出一道微弱的光痕，飘然远遁而去。掠过的萤火虫适时提醒了我自己嘴里尚且空空如也，心头随之泛起了一个念头——点燃一支雪茄或许能帮我驱散那股悄然笼罩心头的、莫名难名且挥之不去的压抑阴霾。我把手伸入衣兜摸出了一支雪茄，用牙齿咬断了茄帽；然而正当欲在火柴盒上擦亮一根磷面火柴之际，我浑身冷不丁打了个寒战，颤抖着缩回了双手。
+在幽暗凄凉的萧索荒烟之中，这栋半坍塌的残破老宅在皎洁月华的笼罩下，开始幻化出一种极其诡异森然、宛如阴曹鬼蜮般的通灵画风。紧挨着我身侧的一侧，耸立着一排错落无章的白杨树，在满月银辉的斜照下，树干在地上拖曳出一条条修长阴暗的黑影，斜斜横跨过一片生长着繁茂野生曼陀罗花丛的宽阔开阔荒地。在白杨树投影切割出的宽厚阴影带的缝隙之间，枝叶在夜色中呈现出一种幽暗灰白的蓝灰色调，其间点缀着无数在这夜间悄然绽放的白花，宛如繁星坠地。几只硕大无朋的苍灰夜蛾在花簇周遭盘旋翩跹，它们突如其来地自浓黑的阴影深处破空而出，而当你凝眸想要细细寻觅之际，它们又以那种神秘通灵的鬼魅姿态悄无声息地凭空蒸发湮没。天地间毫无半点声响来打破这片肃穆死寂，唯独从近旁某处草丛深处传出一只夜蝉微弱凄凉的悠长啼鸣——那是一缕虚无飘渺的空灵天籁，仿佛正孤苦无依地在无垠太虚深处迷途游荡，在极度的孤寂中袅袅升腾浮沉，而苍茫大地则屏息凝神，静静聆听着这超自然的绝对死寂。不一会儿，一只庞大的猫头鹰无声无息地振翅掠过，径直栖息在了近旁一株大树的最顶端枝丫上，喉咙里开始有节奏地吐出一连串单调沉闷的鸣叫，啼声听起来活像是一头猎犬在极其遥远的天际尽头绝望狂吠。过了一阵工夫，另一只夜枭在遥远的某个角落幽幽应和啼鸣，这曲凄凉压抑的禽鸟二重奏在荒野上整整持续回荡了半小时。每逢其中一只鸟雀戛然止住那庄严肃穆的连环啼鸣之际，我便发觉自己不由自主地屏住了呼吸，竭力竖起耳鼓企图捕捉远方的应和回音，连身子都不敢挪动半分生怕错漏了半个音节。一抹幽绿的磷火冷不丁贴着我的面颊擦空掠过，突如其来的亮光惊得我猛然一震，随后在昏暗杂草之上拖曳出一道微弱的光痕，飘然远遁而去。掠过的萤火虫适时提醒了我自己嘴里尚且空空如也，心头随之泛起了一个念头——点燃一支雪茄或许能帮我驱散那股悄然笼罩心头的、莫名难名且挥之不去的压抑阴霾。我把手伸入衣兜摸出了一支雪茄，用牙齿咬断了茄帽；然而正当欲在火柴盒上擦亮一根磷面火柴之际，我浑身冷不丁打了个寒战，颤抖着缩回了双手。
 光是脑海中闪过划亮火柴那一声清脆刺耳、骤然爆裂的炸响，我心头便感到无法忍受，那一刻我神经质的紧绷已然到了近乎病态的荒唐境地。
 
 ===Original===
@@ -3721,8 +3748,8 @@ Instead of leaving me then, she sat quietly down on the bench. “Señor,” she
 
 ===Chinese===
 
-抑或这纯粹是我自身误入了一种疑神疑鬼的迷信魔障之中。彼时彼刻在我看来，自己仿佛不知不觉间漂流进了一片唯有脱离凡尘的魔幻生灵所盘踞的神秘鬼域。方才同我围坐在一张桌上共进晚餐的那几个人，看起来压根不像是由血肉之躯铸就的阳间凡人。唐·希拉里奥那张干瘪阴鸷的面孔，那闪烁其词的躲闪眼神与墨菲斯托式的狞笑；德梅特里亚那张苍白如纸、凄楚哀怨的娇靥；以及她那满头银丝的老父亲那一双深陷眼窝、狂乱嗜血的幽深疯眼——此刻全都宛如幽灵般在皎洁月华与纠结草莽间将我团团合围。我连挪动半步都不敢；甚至连呼吸都刻意压抑到了极致；连脚下那些生着苍白灰暗叶片的杂草乱藤，亦仿佛被赋予了某种通灵诡异的阴森生命力。正当我沉溺在这般病态乖戾的神经狂乱之中、心头那股毫无理性的恐惧如滚雪球般一分一秒急剧膨胀之际，在距我约三十码（约 30 码）开外的阴影深处，我赫然瞧见一个漆黑的物体正若隐若现地蠕动着，以一种飘忽不定、摇曳颤抖的姿态向着我的方向款款摸索而来。我瞪大双眼死死屏息凝视，可那黑影此刻却纹丝不动，看起来宛如树荫深处一团浓黑且没有形状的混沌阴影。未消片刻，它再度挪动步伐向我逼近，在一步跨入那片澄澈皎洁的银白月光之际，终于显露出了一副人类的玲珑身形。它轻盈掠过了那片明亮的光斑，随后再度隐没入了其他树木的浓黑阴影之中；然而它依然在步步靠近，那是一道轻拂裙摆、飘忽不定的身影，时而前进时而后退，大方向却自始至终在向我寸步不离地靠近。周身的血液在血管里寸寸凝固冰冷；我能真切地体味到自己头顶的毛发根根倒竖而起，直至最终再也无法忍受这般令人抓狂的悬疑酷刑，我失控地从长凳上一跃而起。对面的黑影嘴里当场爆发出了一声撕心裂肺的惊恐尖叫，而借着月光，我这才如梦初醒看清眼前之人赫然正是德梅特里亚。我结结巴巴语无伦次地连声告罪，为自己方才仓皇暴起吓到了佳人而深感愧疚；而察觉到我已然认出了她的真身，她方才款步移向我的身前。
-“啊，先生原来尚未安歇，”她幽幽柔声道，“一个多小时（1 个多小时）前我便从闺房窗棂前瞧见您踱步迈出了庭院。眼见您迟迟未归，我心头不由得担忧焦躁起来，唯恐您舟车劳顿，在外头草地上昏睡了过去。我特意赶来唤醒您，更想警示您一声：任由自己的面颊毫无遮蔽地迎着满月银辉露天沉睡，乃是一桩极其凶险致命的大忌。”
+抑或这纯粹是我自身误入了一种疑神疑鬼的迷信魔障之中。彼时彼刻在我看来，自己仿佛不知不觉间漂流进了一片唯有脱离凡尘的魔幻生灵所盘踞的神秘鬼域。方才同我围坐在一张桌上共进晚餐的那几个人，看起来压根不像是由血肉之躯铸就的阳间凡人。唐·希拉里奥那张干瘪阴鸷的面孔，那闪烁其词的躲闪眼神与墨菲斯托式的狞笑；德梅特里亚那张苍白如纸、凄楚哀怨的娇靥；以及她那满头银丝的老父亲那一双深陷眼窝、狂乱嗜血的幽深疯眼——此刻全都宛如幽灵般在皎洁月华与纠结草莽间将我团团合围。我连挪动半步都不敢；甚至连呼吸都刻意压抑到了极致；连脚下那些生着苍白灰暗叶片的杂草乱藤，亦仿佛被赋予了某种通灵诡异的阴森生命力。正当我沉溺在这般病态乖戾的神经狂乱之中、心头那股毫无理性的恐惧如滚雪球般一分一秒急剧膨胀之际，在距我约三十码开外的阴影深处，我赫然瞧见一个漆黑的物体正若隐若现地蠕动着，以一种飘忽不定、摇曳颤抖的姿态向着我的方向款款摸索而来。我瞪大双眼死死屏息凝视，可那黑影此刻却纹丝不动，看起来宛如树荫深处一团浓黑且没有形状的混沌阴影。未消片刻，它再度挪动步伐向我逼近，在一步跨入那片澄澈皎洁的银白月光之际，终于显露出了一副人类的玲珑身形。它轻盈掠过了那片明亮的光斑，随后再度隐没入了其他树木的浓黑阴影之中；然而它依然在步步靠近，那是一道轻拂裙摆、飘忽不定的身影，时而前进时而后退，大方向却自始至终在向我寸步不离地靠近。周身的血液在血管里寸寸凝固冰冷；我能真切地体味到自己头顶的毛发根根倒竖而起，直至最终再也无法忍受这般令人抓狂的悬疑酷刑，我失控地从长凳上一跃而起。对面的黑影嘴里当场爆发出了一声撕心裂肺的惊恐尖叫，而借着月光，我这才如梦初醒看清眼前之人赫然正是德梅特里亚。我结结巴巴语无伦次地连声告罪，为自己方才仓皇暴起吓到了佳人而深感愧疚；而察觉到我已然认出了她的真身，她方才款步移向我的身前。
+“啊，先生原来尚未安歇，”她幽幽柔声道，“一个多小时前我便从闺房窗棂前瞧见您踱步迈出了庭院。眼见您迟迟未归，我心头不由得担忧焦躁起来，唯恐您舟车劳顿，在外头草地上昏睡了过去。我特意赶来唤醒您，更想警示您一声：任由自己的面颊毫无遮蔽地迎着满月银辉露天沉睡，乃是一桩极其凶险致命的大忌。”
 我赶忙分辩解释说自己心绪烦乱辗转难眠，深感抱歉劳烦她为我牵肠挂肚，并对她无微不至的体贴关怀由衷致以谢意。
 出乎我的预料，她并未就此转身离去，反而在长凳上安详端庄地款款落座。“先生，”她开口道，“设若您原本筹谋着明日一早便再度启程赶路，容我劝告您一句，万万不可那般冒险行事。
 
@@ -3756,7 +3783,7 @@ My father had been one of the bravest officers in the Blanco forces, and could n
 
 ===Chinese===
 
-家父曾是白党军阵中最骁勇善战的宿将武官之一，自然休想侥幸逃脱全邦范围内的大清算与政治株连。朝廷官差不过是在冷眼静候他伤势痊愈，以便将他名正言顺押解至首府大理寺，届时毫无悬念他定会被当众执行枪决。就在他缠绵病榻苟延残喘的艰难岁月里，无数的奇耻大辱与横征暴敛如排山倒海般狠狠砸在我们头上。全府的良驹骏马尽数被本省的军政长官洗劫一空，牛羊牲口被肆意屠宰或成群驱赶变卖，宅邸三番五次被以搜缴火器为名翻了个底朝天，且每周皆有宪兵武官登门造访，名义上是对家父的伤势康复进展进行例行核验汇报。之所以招致这般刻骨铭心的仇视迫害，其中一桩要命的缘由，便是我兄长卡利克斯托侥幸突围逃出生天之后，在巴西边境一带纠集义士对朝廷官军展开了长年累月的游击袭扰。最终，家父的伤势奇迹般地稍有起色，勉强能在旁人的搀扶下每日挪动步子到庭院里踱步一个时辰（1 个时辰）；官府随即派遣了两名荷枪实弹的武装宪兵驻扎在此，昼夜严加看守以防他畏罪潜逃。我们举家上下便是在这般日夜提心吊胆的灭顶恐慌中煎熬度日，直至那一天，一名军官策马登门，亮出了一纸盖有军政长官大印的行辕手令。他并未将公文当面朗读给我听，只是趾高气扬地宣称，这是一道严令罗恰全省境内的每一户宅院必须在屋顶高悬一面红色大旗的强制通令，用以庆祝官军在平叛大捷中所斩获的辉煌胜利。我向他申辩说，佩拉尔塔家绝无公然抗旨不遵的胆量，无奈寒舍翻箱倒柜亦找不出一面红布旗帜来悬挂。他冷笑着反唇相讥说他早已未雨绸缪随身携带了一面红旗。他当场将大旗抖落展开固定在一根长木杆上；随后手脚并用攀爬上了宅邸的瓦顶，将旗杆高高树立并死死绑扎在了房顶中央。然而单单施加这些羞辱折磨他犹嫌不足，竟厉声严令我立刻唤醒正在房中沉睡的老父亲，非要逼着他老人家亦亲眼瞻仰高悬在自家屋脊之上的这面耀武扬威的红旗不可。家父在我的单臂搀扶下步履蹒跚跨出门槛，当他缓缓抬起沉重的双眸、赫然望见那一面刺眼的血红大旗之际，他猛然掉转苍老的身躯，对着那名军官爆发出了一声惊天动地的恶毒诅咒。‘快滚回你的主子走狗那里去，’他声嘶力竭地咆哮道，‘去告诉那帮权贵，纵然你们把这面奇耻大辱的脏旗插在老夫头上，佩拉尔塔上校骨子里依旧是一个顶天立地的白党！去告诉那个巴西人的无耻家奴，当年老夫重伤残废退役之际，早已将老夫的佩剑交托到了亲儿卡利克斯托手中，他自会动用那柄神兵利刃，为了祖国的神圣独立而血战到底！’此时早已翻身上马的那名军官听罢放声狂笑，将那张盖有长官公印的通令随手轻蔑地摔在我们脚下的泥土之中，在马背上极尽嘲弄地躬身行了一礼，随后扬鞭策马绝尘而去。
+家父曾是白党军阵中最骁勇善战的宿将武官之一，自然休想侥幸逃脱全邦范围内的大清算与政治株连。朝廷官差不过是在冷眼静候他伤势痊愈，以便将他名正言顺押解至首府，届时毫无悬念他定会被当众执行枪决。就在他缠绵病榻苟延残喘的艰难岁月里，无数的奇耻大辱与横征暴敛如排山倒海般狠狠砸在我们头上。全府的良驹骏马尽数被本省的军政长官洗劫一空，牛羊牲口被肆意屠宰或成群驱赶变卖，宅邸三番五次被以搜缴火器为名翻了个底朝天，且每周皆有宪兵武官登门造访，名义上是对家父的伤势康复进展进行例行核验汇报。之所以招致这般刻骨铭心的仇视迫害，其中一桩要命的缘由，便是我兄长卡利克斯托侥幸突围逃出生天之后，在巴西边境一带纠集义士对朝廷官军展开了长年累月的游击袭扰。最终，家父的伤势奇迹般地稍有起色，勉强能在旁人的搀扶下每日挪动步子到庭院里踱步一小时；官府随即派遣了两名荷枪实弹的武装宪兵驻扎在此，昼夜严加看守以防他畏罪潜逃。我们举家上下便是在这般日夜提心吊胆的灭顶恐慌中煎熬度日，直至那一天，一名军官策马登门，亮出了一纸盖有军政长官大印的行辕手令。他并未将公文当面朗读给我听，只是趾高气扬地宣称，这是一道严令罗恰全省境内的每一户宅院必须在屋顶高悬一面红色大旗的强制通令，用以庆祝官军在平叛大捷中所斩获的辉煌胜利。我向他申辩说，佩拉尔塔家绝无公然抗旨不遵的胆量，无奈寒舍翻箱倒柜亦找不出一面红布旗帜来悬挂。他冷笑着反唇相讥说他早已未雨绸缪随身携带了一面红旗。他当场将大旗抖落展开固定在一根长木杆上；随后手脚并用攀爬上了宅邸的瓦顶，将旗杆高高树立并死死绑扎在了房顶中央。然而单单施加这些羞辱折磨他犹嫌不足，竟厉声严令我立刻唤醒正在房中沉睡的老父亲，非要逼着他老人家亦亲眼瞻仰高悬在自家屋脊之上的这面耀武扬威的红旗不可。家父在我的单臂搀扶下步履蹒跚跨出门槛，当他缓缓抬起沉重的双眸、赫然望见那一面刺眼的血红大旗之际，他猛然掉转苍老的身躯，对着那名军官爆发出了一声惊天动地的恶毒诅咒。‘快滚回你的主子走狗那里去，’他声嘶力竭地咆哮道，‘去告诉那帮权贵，纵然你们把这面奇耻大辱的脏旗插在老夫头上，佩拉尔塔上校骨子里依旧是一个顶天立地的白党！去告诉那个巴西人的无耻家奴，当年老夫重伤残废退役之际，早已将老夫的佩剑交托到了亲儿卡利克斯托手中，他自会动用那柄神兵利刃，为了祖国的神圣独立而血战到底！’此时早已翻身上马的那名军官听罢放声狂笑，将那张盖有长官公印的通令随手轻蔑地摔在我们脚下的泥土之中，在马背上极尽嘲弄地躬身行了一礼，随后扬鞭策马绝尘而去。
 
 ===Original===
 
@@ -3766,7 +3793,7 @@ After she left me I lit my cigar. The night had lost its ghostly character and m
 
 ===Chinese===
 
-家父颤抖着从泥地里拾起那张公文，只见上面赫然写着这般字句：‘特此通令本省境内所有府邸商贾，一律高悬红旗，以示对官军平叛战功之欢欣庆贺；在此役中，共和国之逆子、恶贯满盈之刺客叛党卡利克斯托·佩拉尔塔，已然当场伏诛丧命！’唉，先生啊，家父毕生视这位长子为心头肉掌中宝，将一生的全部宏愿与骄傲尽数寄托在他身上，加之久经残躯病痛的摧残折磨早已虚弱不堪，我那可怜的老父亲无论如何也承受不起这最后的灭顶一击了。就在那残酷无情的一瞬间，他老人家的神智理智当场全盘彻底崩溃了；然而亦正是仰仗着这场疯癫的心智浩劫，才使得他免遭了被拉赴刑场当众枪决的厄运，那些残暴嗜血的仇敌亦终于停止了对我们母女一家的穷追猛打与残酷迫害。”
+家父颤抖着从泥地里拾起那张公文，只见上面赫然写着这般字句：‘特此通令本省境内所有府邸商贾，一律高悬红旗，以示对官军平叛战功之欢欣庆贺；在此役中，共和国之逆子、恶贯满盈之刺客叛党卡利克斯托·佩拉尔塔，已然当场伏诛丧命！’唉，先生啊，家父毕生视这位长子为心头肉掌中宝，将一生的全部宏愿与骄傲尽数寄托在他身上，加之久经残躯病痛的摧残折磨早已虚弱不堪，我那可怜的老父亲无论如何也承受不起这最后的灭顶一击了。就在那残酷无情的一瞬间，他老人家的神智理智当场全盘彻底崩溃了；然而亦正是仰仗着这场疯癫的心智浩劫，才使得他免遭了被拉赴刑场当众枪决的厄运，那些残暴嗜血的仇敌亦终于停止了对我们父女的穷追猛打与残酷迫害。”
 在向我倾诉这段血泪凝结的惨烈往事之际，德梅特里亚忍不住泪如雨下泣不成声。可怜的女子啊，关于她自己这些年来所吞下的无边辛酸苦楚，她自始至终未曾吐露半字，然而长年累月压在她柔弱双肩上的悲苦与创痛，究竟该是何等的沉重与漫长啊。我心头被激荡起了难以名状的深沉痛惜，不由自主上前轻轻握住了她的柔荑，向她剖白她的这段凄凉家史是何等深深刺痛撕裂了我的心房。随后她款步起身，嘴角带着一抹凄美哀婉的微笑向我道了晚安——纵然哀愁，但这却是我自初见这位佳人以来，首次在她那被悲痛阴霾所笼罩的绝美娇靥上目睹到的第一抹笑靥。我由衷地深切体味到，即便仅仅是一位萍水相逢的外邦过客的真挚体恤，在这座被世人遗忘的凄凉绝域之中，对她而言亦是何等甘甜温存的无上慰藉。
 待她离去之后，我点燃了手中的雪茄。四野的夜色已然彻底褪去了先前那种幽森恐怖的通灵魔障，我心头那些荒诞不经的迷信臆想亦荡然无存。我重新脚踏实地重返到了有血有肉的凡俗人间，脑海中唯独回荡着人世间那种同类相残的灭绝人性，以及在这片紫色国土之上，有不知多少颗千疮百孔的心灵正在无声忍受着这般永无休止的无边剧痛。在这座破败不堪的荒废大庄园里，唯一尚且未曾被揭开的谜团，便唯独剩下那位将酒水牢牢反锁在柜中、被拉莫娜以尖刻反讽的语气尊称为“老爷”、且自视甚高觉得今夜因未能屈尊陪伴我而特意向我郑重赔罪的唐·希拉里奥了。
 
@@ -3803,7 +3830,7 @@ I went out to smoke a cigar amongst the trees, it being a very lovely autumnal e
 终于在那一天，我们在苦苦企盼中翘首以盼的那张珍贵公文从罗恰丘陵（Lomas de Rocha）送抵了庄园；凭借着这份庄严神圣的凭证——上面赫然白纸黑字盖印证实我是大英帝国维多利亚女王陛下的合法臣民——我心头积压的所有疑虑与惶惑终于被一扫而空，我当即开始紧锣密鼓地收拾行囊，准备拔营长驱奔赴蒙得维的亚。
 甫一听闻我行将告别庄园辞行的风声，唐·希拉里奥对待我的态度在转瞬之间发生了惊天动地的大逆转；刹那间他变得热情洋溢得近乎谄媚，苦苦挽留恳请我多盘桓数日，甚至大方地执意要将座下一匹神骏战马作为赠礼赏予我，嘴里更是滔滔不绝地吐露着无数诸如与我相处何其如沐春风的溢美之词。他彻底颠倒了古人那句“迎新客热情，送旧友爽快”的处世老话；然而我心知肚明，他骨子里巴不得立刻目送我从他的视野里彻底消失绝迹。
 在我启程前夕的晚膳过后，他麻利地给自己的坐骑备好了马鞍，策马扬长而去赴一场近旁大庄园举办的舞会或乡民夜宴，皆因眼下既然已然打消了对我的戒心与猜忌，他便迫不及待地渴望重返那些曾因我的存在而被迫搁置的社交寻欢作乐了。
-我信步迈入树荫草莽深处点燃了一支雪茄，那一夜真是一个良辰美景般的宜人秋夜，一轮万里无云的皎洁新月洒下柔和的银辉，恰到好处地冲淡了四野的苍茫夜色。我正沿着杂草丛生的一线天羊肠小道踱步踱来踱去，脑海中深情勾勒着即将同帕基塔重逢的动人画卷，就在此时，老桑托斯悄无声息地从阴影深处摸索而出，神秘兮兮地向我耳语通报说唐娜·德梅特里亚急欲同我一晤。他引着我穿过了我们平日里聚餐进膳的那间宽敞厅堂，随后穿过一条幽暗狭窄的长廊，推开了一扇我早先从未涉足过的偏殿内室之门。尽管此时老宅的其余角落早已陷入了漆黑的死寂之中——皆因老上校早已就寝安歇了——可这间卧房里却灯火通明宛如白昼，四下里错落有致地点亮着约莫半打（6 支）熊熊燃烧的白蜡烛。在厅堂的正中央，老仆拉莫娜满面堆笑、老脸上绽放着近乎孩童般欢天喜地的惊艳神采，正痴痴地凝望着端坐在长榻沙发之上的另一道绰约仙姿。
+我信步迈入树荫草莽深处点燃了一支雪茄，那一夜真是一个良辰美景般的宜人秋夜，一轮万里无云的皎洁新月洒下柔和的银辉，恰到好处地冲淡了四野的苍茫夜色。我正沿着杂草丛生的一线天羊肠小道踱步踱来踱去，脑海中深情勾勒着即将同帕基塔重逢的动人画卷，就在此时，老桑托斯悄无声息地从阴影深处摸索而出，神秘兮兮地向我耳语通报说唐娜·德梅特里亚急欲同我一晤。他引着我穿过了我们平日里聚餐进膳的那间宽敞厅堂，随后穿过一条幽暗狭窄的长廊，推开了一扇我早先从未涉足过的偏殿内室之门。尽管此时老宅的其余角落早已陷入了漆黑的死寂之中——皆因老上校早已就寝安歇了——可这间卧房里却灯火通明宛如白昼，四下里错落有致地点亮着约莫半打熊熊燃烧的白蜡烛。在厅堂的正中央，老仆拉莫娜满面堆笑、老脸上绽放着近乎孩童般欢天喜地的惊艳神采，正痴痴地凝望着端坐在长榻沙发之上的另一道绰约仙姿。
 
 ===Original===
 
@@ -3811,7 +3838,7 @@ And on this individual I also gazed silently for some time; for, though I recogn
 
 ===Chinese===
 
-而在随后的漫长时间里，我的视线亦同样近乎痴傻地凝固在了这道身形之上；皆因尽管我一眼便辨识出了眼前正是德梅特里亚，可她身上发生的惊天蜕变却教我目瞪口呆，甚至惊骇得半晌合不拢嘴。那只一身锈迹斑斑粗布黑裙的丑小鸭毛毛虫，如今竟不可思议地破茧成蝶，化作了一只璀璨夺目、身披翡翠流金华裳的绝美绿蝴蝶！她身披一袭草绿色的名贵真丝罗裙，其裁剪样式是我平生从未得见的古典风尚：腰身收得极高极挺，双肩高高耸起隆起如云，一双硕大如钟磬般的华美喇叭袖直垂及肘弯，整袭华裳上精工刺绣镶嵌着极其考究的米色重工蕾丝滚边。那一头往昔里总是沉甸甸编织成粗粗麻花辫披垂在后背上的浓密墨发，此刻被层层叠叠优雅地盘绕挽成了高耸入云的发髻，发髻顶端赫然插着一柄至少一英尺高（至少 1 尺高）、顶部约十五英寸宽（约 15 英寸宽）的巨大透雕玳瑁发梳，宛如一顶巍峨华丽的通天凤冠高耸在她的青丝之上。在她的两只玉耳之上，悬垂着一对样式奇古的金丝掐丝镂空吊坠耳环，长长垂挂直至她裸露如雪的香肩；修长的雪白颈项上戴着一条由一枚枚西班牙双金币（doubloon）链环串联而成的华贵金链，两条温润如玉的手臂上则套着沉甸甸的纯金手镯。整副装扮奇古雅致到了极致。或许这套昔日的豪门锦绣华服早在一百年前（100 年前）本属于她的祖母；且我敢妄断，那抹明丽逼人的草绿色泽同德梅特里亚那毫无血色的惨白肤色委实算不上多么天作之合；然而即便冒着被世人斥为审美趣味低劣蛮夷的奇险，我亦必须坦白承认：目睹她这幅惊世扮相的刹那，我的灵魂深处被激荡起了一股难以言喻的触电狂喜。她敏锐察觉到了我眼中流露出的极度惊艳与骇然，面颊上不由自主地泛起了一抹娇羞局促的诱人绯红；随后，她重新找回了往昔那种端庄沉静的闺秀自持，轻拂裙摆温存地延请我坐在她身旁的沙发软榻上。我轻轻执起她的柔荑，由衷地对她今夕的倾国风华大加赞美。她爆发出了一声羞怯短促的低笑，随后幽幽吐露道，鉴于我明日一早便将辞行远走，她断断不愿让我在漫漫余生里仅仅将她铭记为一个身披锈黑长裙的枯槁怨妇。我郑重其事地回应道，我此生此世铭记这位佳人，绝非皆因她身上华服的绫罗色泽与古典式样，而是皆因她平生所蒙受的莫须有深重苦难，皆因她金子般至纯至善的无瑕芳心，以及她施予我的这番润物细无声的万千恩德。我的字字肺腑之言显然极大地抚慰了她的芳心，正当我们并肩安坐促膝长谈之际，在我们眼前，拉莫娜与桑托斯一人垂立一人侍坐，皆在以一种近乎贪婪的痴迷目光细细端详着自家女主人的一身璀璨华彩。他们脸上流露出的那种毫无遮掩、纯真如赤子般的狂喜自豪，更是为我心头的审美愉悦平添了一抹无上的醇美滋味。得知自己光彩照人容颜未改，德梅特里亚显得心花怒放，神采奕奕的欢快劲头远胜我与她初见以来的任何时刻。
+而在随后的漫长时间里，我的视线亦同样近乎痴傻地凝固在了这道身形之上；皆因尽管我一眼便辨识出了眼前正是德梅特里亚，可她身上发生的惊天蜕变却教我目瞪口呆，甚至惊骇得半晌合不拢嘴。那只一身锈迹斑斑粗布黑裙的丑小鸭毛毛虫，如今竟不可思议地破茧成蝶，化作了一只璀璨夺目、身披翡翠流金华裳的绝美绿蝴蝶！她身披一袭草绿色的名贵真丝罗裙，其裁剪样式是我平生从未得见的古典风尚：腰身收得极高极挺，双肩高高耸起隆起如云，一双硕大如钟磬般的华美喇叭袖直垂及肘弯，整袭华裳上精工刺绣镶嵌着极其考究的米色重工蕾丝滚边。那一头往昔里总是沉甸甸编织成粗粗麻花辫披垂在后背上的浓密墨发，此刻被层层叠叠优雅地盘绕挽成了高耸入云的发髻，发髻顶端赫然插着一柄至少一英尺高、顶部约十五英寸宽的巨大透雕玳瑁发梳，宛如一顶巍峨华丽的通天凤冠高耸在她的青丝之上。在她的两只玉耳之上，悬垂着一对样式奇古的金丝掐丝镂空吊坠耳环，长长垂挂直至她裸露如雪的香肩；修长的雪白颈项上戴着一条由一枚枚半双金币（half-doubloon）链环串联而成的华贵金链，两条温润如玉的手臂上则套着沉甸甸的纯金手镯。整副装扮奇古雅致到了极致。或许这套昔日的豪门锦绣华服早在一百年前本属于她的祖母；且我敢妄断，那抹明丽逼人的草绿色泽同德梅特里亚那毫无血色的惨白肤色委实算不上多么天作之合；然而即便冒着被世人斥为审美趣味低劣蛮夷的奇险，我亦必须坦白承认：目睹她这幅惊世扮相的刹那，我的灵魂深处被激荡起了一股难以言喻的触电狂喜。她敏锐察觉到了我眼中流露出的极度惊艳与骇然，面颊上不由自主地泛起了一抹娇羞局促的诱人绯红；随后，她重新找回了往昔那种端庄沉静的闺秀自持，轻拂裙摆温存地延请我坐在她身旁的沙发软榻上。我轻轻执起她的柔荑，由衷地对她今夕的倾国风华大加赞美。她爆发出了一声羞怯短促的低笑，随后幽幽吐露道，鉴于我明日一早便将辞行远走，她断断不愿让我在漫漫余生里仅仅将她铭记为一个身披锈黑长裙的枯槁怨妇。我郑重其事地回应道，我此生此世铭记这位佳人，绝非皆因她身上华服的绫罗色泽与古典式样，而是皆因她平生所蒙受的莫须有深重苦难，皆因她金子般至纯至善的无瑕芳心，以及她施予我的这番润物细无声的万千恩德。我的字字肺腑之言显然极大地抚慰了她的芳心，正当我们并肩安坐促膝长谈之际，在我们眼前，拉莫娜与桑托斯一人垂立一人侍坐，皆在以一种近乎贪婪的痴迷目光细细端详着自家女主人的一身璀璨华彩。他们脸上流露出的那种毫无遮掩、纯真如赤子般的狂喜自豪，更是为我心头的审美愉悦平添了一抹无上的醇美滋味。得知自己光彩照人容颜未改，德梅特里亚显得心花怒放，神采奕奕的欢快劲头远胜我与她初见以来的任何时刻。
 
 ===Original===
 
@@ -3871,10 +3898,10 @@ He grinned. “Do you think,” he said, “that it is a thing to be spoken in h
 
 ===Chinese===
 
-翌日早晨约莫八点（8点）钟，我向佩拉尔塔一家辞行，踏上了延宕已久的征途。我依然骑着那匹来路并不光彩却忠心效劳的坐骑，婉拒了忠厚的伊拉里奥（Hilario）赠马的美意。尽管历尽千辛万苦、四处流徙，且为这片东岸土地上的自由事业（抑或当地人为之喋血厮杀的任何名目）立下汗马功劳，却未曾换来一枚铜板，但抚心自问，坎德拉里亚（Candelaria）那份令人没齿难忘的慷慨馈赠，倒叫我免于沦落为身无分文的穷光蛋；事实上，此番归去与帕基塔（Paquíta）相聚，我一身齐整体面，胯下骏马雄健，口袋里揣着的银元也足够护送我们舒舒服服远走高飞、迁离这个国度。桑托斯（Santos）策马与我同行，名义上是为我指引前往蒙得维的亚（Montevideo）的坦途；而我心知肚明，他实则是替德梅特里亚（Demetria）捎带一封至关紧要的心意。并辔策马行了约莫半里格（0.5里格）光景，尽管我多番旁敲侧击，他却始终对正题绝口不提，于是我索性开门见山，径直探问他是否替人带了话给我。
+翌日早晨约莫八点钟，我向佩拉尔塔一家辞行，踏上了延宕已久的征途。我依然骑着那匹来路并不光彩却忠心效劳的坐骑，婉拒了忠厚的希拉里奥（Hilario）赠马的美意。尽管历尽千辛万苦、四处流徙，且为这片东岸土地上的自由事业（抑或当地人为之喋血厮杀的任何名目）立下汗马功劳，却未曾换来一枚铜板，但抚心自问，坎德拉里亚（Candelaria）那份令人没齿难忘的慷慨馈赠，倒叫我免于沦落为身无分文的穷光蛋；事实上，此番归去与帕基塔（Paquíta）相聚，我一身齐整体面，胯下骏马雄健，口袋里揣着的银元也足够护送我们舒舒服服远走高飞、迁离这个国度。桑托斯（Santos）策马与我同行，名义上是为我指引前往蒙得维的亚（Montevideo）的坦途；而我心知肚明，他实则是替德梅特里亚（Demetria）捎带一封至关紧要的心意。并辔策马行了约莫半里格光景，尽管我多番旁敲侧击，他却始终对正题绝口不提，于是我索性开门见山，径直探问他是否替人带了话给我。
 他沉吟思索了半天，耗费的工夫直逼解出一道艰深晦涩的算术难题，方才慢条斯理地应道：确实有话要带。
 “既然如此，”我催促道，“那就说来听听吧。”
-他咧嘴一笑：“您当真以为，三言两语就能把这档子事抖落清楚不成？我颠簸了这老远一趟路，可绝非仅仅跑来通报新月干爽无雨，抑或是昨天逢上礼拜五、多娜·德梅特里亚滴肉未沾这类闲话。这可是一桩说来话长的大事，老爷。”
+他咧嘴一笑：“您当真以为，三言两语就能把这档子事抖落清楚不成？我颠簸了这老远一趟路，可绝非仅仅跑来通报新月干爽无雨，抑或是昨天逢上礼拜五、唐娜·德梅特里亚滴肉未沾这类闲话。这可是一桩说来话长的大事，老爷。”
 “能有几里格长？难道你还打算一路絮叨到蒙得维的亚去？话头越长，你便越该趁早和盘托出才是。”
 “世上的事情，有些轻巧好说，有些却千难万难，”桑托斯回敬道，“不过骑在颠簸的马背上说话，天底下又有谁能办得到呢？”
 “又有何不可？”
@@ -3905,7 +3932,7 @@ At length he began: “There is not in all the Banda Orientál a worse person to
 ===Chinese===
 
 “打呼噜或者拿帕子擤鼻涕的时候，鼻子固然能弄出震天价的响动；可它压根没有通向脑髓的关隘门径。脑子里装的货色，全得打嘴巴里倾泻出来。”
-“成吧，”我不耐烦起来，“随你怎么把嘴巴叫作龙头塞、注水孔还是别的什么，权当鼻子不过是木桶上的挂饰罢。眼下的要紧事是：多娜·德梅特里亚托付了一桶琼浆教你转交给我；现在赶紧给我斟出来，不论浑浊还是清冽都由你。”
+“成吧，”我不耐烦起来，“随你怎么把嘴巴叫作龙头塞、注水孔还是别的什么，权当鼻子不过是木桶上的挂饰罢。眼下的要紧事是：唐娜·德梅特里亚托付了一桶琼浆教你转交给我；现在赶紧给我斟出来，不论浑浊还是清冽都由你。”
 “断断不能浑浊，”他执拗地答道。
 “行！那就清冽干脆地倒出来吧！”我嚷嚷起来。
 “要清清爽爽奉给您，我就断不能骑在马背上，非得下得马来、纹丝不动安坐着才成。”
@@ -3914,11 +3941,11 @@ At length he began: “There is not in all the Banda Orientál a worse person to
 “拔草？真新鲜！一个人往草地上一坐，头一件做的事还能是什么？”
 “卷一支纸烟，”他答道。
 “在我们家乡，人一坐下头一桩事便是随手拔草。”我说。
-“在我们乌拉圭东岸（Banda Orientál），野草可都是留着喂牛群的。”他说。
+“在我们东岸区（Banda Orientál），野草可都是留着喂牛群的。”他说。
 我登时收回了手不再扯草，生怕当真搅扰散了他的心神，随后我也点燃一支纸烟，竭尽所能平心静气地吞云吐雾起来。
-过了良久，他总算打开了话匣子：“要说在整个乌拉圭东岸，找不出第二个比我更不擅言辞、拙嘴笨腮的家伙了。”
+过了良久，他总算打开了话匣子：“要说在整个东岸区，找不出第二个比我更不擅言辞、拙嘴笨腮的家伙了。”
 “你这话说得倒是大实话。”我说。
-“可又有啥法子呢？”他直愣愣盯着正前方继续念叨，对我的插话充耳不闻，宛如策马冲向坚固围栏的猎手对旁人嘀咕天气毫无反应一般，“一个汉子要是摸不着像样的佩刀，他就把一把旧羊毛剪掰成两截，借着其中一把铁刃磨出趁手的家什充当佩刀使唤。多娜·德梅特里亚眼下的处境正是如此；除了她这可怜巴巴的桑托斯之外，她再也寻不到半个人能替她代言伸冤了。”
+“可又有啥法子呢？”他直愣愣盯着正前方继续念叨，对我的插话充耳不闻，宛如策马冲向坚固围栏的猎手对旁人嘀咕天气毫无反应一般，“一个汉子要是摸不着像样的佩刀，他就把一把旧羊毛剪掰成两截，借着其中一把铁刃磨出趁手的家什充当佩刀使唤。唐娜·德梅特里亚眼下的处境正是如此；除了她这可怜巴巴的桑托斯之外，她再也寻不到半个人能替她代言伸冤了。”
 
 ===Original===
 
@@ -3930,7 +3957,7 @@ Presently he resumed: “Señor, you have told my mistress that you are a poor m
 
 “若是她命我为她赴汤蹈火效命舍命，那我眼睛都不带眨一下；可要替她向一位博古通今、既读得懂历书天文又唤得出苍穹所有群星名讳的大人物陈情启齿，这简直是要了我的老命，老爷。又有谁能比我家女主人更深谙此节呢？她打从襁褓婴儿时起便同我亲昵无间，我曾无数次将她抱在怀里哄逗啊。我只能向您禀明这一层，老爷；当我开口之际，还望您体谅我的粗鄙卑微，体谅我家女主人除却我这笨嘴拙舌的舌头之外，再无别的器皿能托付她的一片心肠。她千叮万嘱教我带给您的言辞，偏偏撞见我这该死的坏记性，半道上全忘了个一干二净。落到这步田地，我又能有何作为呢？设若我想买下邻舍的骏马，跑去对人家嚷嚷：‘好邻人，把马卖给我吧，皆因我打心眼底里迷上了它，日思夜想茶饭不思，哪怕倾家荡产不惜一切代价也非得据为己有不可’——您说，这难道不是疯话傻事么，老爷？可我如今偏偏就落得跟那莽撞汉子一个模样。我此番求上门来，原本那些宛如从繁花锦簇的花园里采撷而来的奇珍异卉般的雅致字句，全在荒郊野径上遗失殆尽了。因此，我唯有用我自己粗鄙野蛮的土话，将我家女主人的渴望和盘托出；这些话就仿若我自己从茫茫旷野上顺手采摘的野花，既无馥郁芬芳，亦无丝毫明艳姿色可资称道。”
 这番稀奇古怪的开场白固然并未让话头推进多少，却着实提起了我十足的兴致与警觉，使我深信桑托斯肩负的重托非同小可。他抽完了头一支卷烟，眼下又慢条斯理地卷起了第二支；我则按捺下性子静候他启齿，胸中的急躁已荡然无存，他口中那些“野花”并非毫无纯朴动人之美，而他对不幸女主人的一片赤胆忠心，更是教这些粗粝之词散发出一股沁人心脾的芬芳。
-不一会儿，他再次缓缓开腔：“老爷，您曾对我家女主人吐露过，您是个两袖清风的穷汉；您向来将这片乡土的拓荒生涯视作无拘无束、逍遥自在的天地；更说平生最向往的莫过于坐拥一座广袤的大庄园（estancia），在草场上繁育牛群与赛马，策马飞奔追猎美洲鸵鸟。这一切，她在心头反反复复思量推敲过了；正因她手中恰恰有能耐奉上您朝思暮想的一切，她方才大着胆子，乞求您在她水深火热的危难关头施以援手。眼下，老爷，且听我给您交个实底。佩拉尔塔家的这份家业庄园，一直向南绵延到罗查（Rocha）水系岸畔；足足有整整五里格（5里格）的广袤沃土，放眼咱们整个省份（department），也断然寻不出半块比这更丰腴肥美的牧场了。想当年，这里曾是牛欢马叫牲畜成群的大好基业。”
+不一会儿，他再次缓缓开腔：“老爷，您曾对我家女主人吐露过，您是个两袖清风的穷汉；您向来将这片乡土的拓荒生涯视作无拘无束、逍遥自在的天地；更说平生最向往的莫过于坐拥一座广袤的大庄园（estancia），在草场上繁育牛群与赛马，策马飞奔追猎美洲鸵鸟。这一切，她在心头反反复复思量推敲过了；正因她手中恰恰有能耐奉上您朝思暮想的一切，她方才大着胆子，乞求您在她水深火热的危难关头施以援手。眼下，老爷，且听我给您交个实底。佩拉尔塔家的这份家业庄园，一直向南绵延到罗恰（Rocha）水系岸畔；足足有整整五里格的广袤沃土，放眼咱们整个省份（department），也断然寻不出半块比这更丰腴肥美的牧场了。想当年，这里曾是牛欢马叫牲畜成群的大好基业。”
 
 ===Original===
 
@@ -3940,9 +3967,9 @@ There were thousands of cattle and mares; for my master’s party then ruled in 
 
 ===Chinese===
 
-“漫山遍野曾有成千上万的耕牛与母马；皆因我老爷那一党当时正执掌国柄；红党（Colorados）全被围困封锁在蒙得维的亚孤城之中，弗鲁托斯·里维拉（Frutos Rivera）那个杀人如麻的刽子手更是半步不敢踏入此境。如今牲畜虽只剩下一丁点残羹冷炙，但这片土地无论落入谁的手中，都是一座取之不尽的万贯金矿；待到我家老太爷百年归寿，多娜·德梅特里亚便将继承全部产业。哪怕放在眼下，这产业也尽归她所有，皆因正如您亲眼所见，她的老父亲早已彻底疯癫失心、神志不清了。且让我向您道出道来当年的原委。唐·希拉里奥（Don Hilario）起初不过是个卑微的雇农（peon）苦工——是老上校仁义收留的可怜孤儿。等他长大成人，先是被提拔为小工头（capatas），随后又擢升为总管家（mayordomo）。唐·卡利克斯托（Don Calixto）横死疆场，老上校又丧失了神智，唐·希拉里奥便趁势窃取了大权，肆意摆布他的老东家，将多娜·德梅特里亚的大权彻底架空践踏。他当真守护了庄园的基业吗？恰恰相反，他和咱们的仇敌蛇鼠一窝；每逢那些豺狼野狗般的乱兵贼寇前来劫掠庄园的牛马，他都在背后里应外合通风报信。当白党（Blancos）满盘皆输之际，他干出这等勾当无非是为了巴结讨好当权的红党新贵。如今，他更是妄图强娶多娜·德梅特里亚，好把这片浩瀚土地彻底据为己有。唐·卡利克斯托已逝，又有谁能挺身而出给这恶猫的脖颈系上铃铛呢？哪怕放到现在，他行事也俨然是庄园唯一的太上皇；买进卖出，银钱尽数落入他个人的私囊。我家女主人连几件体面的衣裳都难得穿戴；她无马可骑，在自己祖传的大宅里沦为了不折不扣的囚徒。他监视她，就宛如恶猫窥伺被关在暗室里的孤鸟；一旦他察觉出半点她图谋出逃的风吹草动，必定会痛下杀手杀人灭口。他甚至指咒发誓，除非她屈从下嫁于他，否则定教她血溅当场。这难道不令人痛彻心扉吗？老爷，她求您从这恶魔手中将她搭救解脱出来。她的原话我虽然遗忘了，但请您权且当她此刻正双膝跪倒在您的面前苦苦哀告祈求，想象您已心领神会她的企盼，看着她朱唇微启，纵然您未曾亲耳聆听见她的切切悲音。”
+“漫山遍野曾有成千上万的耕牛与母马；皆因我老爷那一党当时正执掌国柄；红党（Colorados）全被围困封锁在蒙得维的亚孤城之中，弗鲁托斯·里维拉（Frutos Rivera）那个杀人如麻的刽子手更是半步不敢踏入此境。如今牲畜虽只剩下一丁点残羹冷炙，但这片土地无论落入谁的手中，都是一座取之不尽的万贯金矿；待到我家老太爷百年归寿，唐娜·德梅特里亚便将继承全部产业。哪怕放在眼下，这产业也尽归她所有，皆因正如您亲眼所见，她的老父亲早已彻底疯癫失心、神志不清了。且让我向您道来当年的原委。唐·希拉里奥（Don Hilario）起初不过是个卑微的雇农（peon）苦工——是老上校仁义收留的可怜孤儿。等他长大成人，先是被提拔为小工头（capatas），随后又擢升为总管家（mayordomo）。唐·卡利克斯托（Don Calixto）横死疆场，老上校又丧失了神智，唐·希拉里奥便趁势窃取了大权，肆意摆布他的老东家，将唐娜·德梅特里亚的大权彻底架空践踏。他当真守护了庄园的基业吗？恰恰相反，他和咱们的仇敌蛇鼠一窝；每逢那些豺狼野狗般的乱兵贼寇前来劫掠庄园的牛马，他都在背后里应外合通风报信。当白党（Blancos）满盘皆输之际，他干出这等勾当无非是为了巴结讨好当权的红党新贵。如今，他更是妄图强娶唐娜·德梅特里亚，好把这片浩瀚土地彻底据为己有。唐·卡利克斯托已逝，又有谁能挺身而出给这恶猫的脖颈系上铃铛呢？哪怕放到现在，他行事也俨然是庄园唯一的太上皇；买进卖出，银钱尽数落入他个人的私囊。我家女主人连几件体面的衣裳都难得穿戴；她无马可骑，在自己祖传的大宅里沦为了不折不扣的囚徒。他监视她，就宛如恶猫窥伺被关在暗室里的孤鸟；一旦他察觉出半点她图谋出逃的风吹草动，必定会痛下杀手杀人灭口。他甚至指咒发誓，除非她屈从下嫁于他，否则定教她血溅当场。这难道不令人痛彻心扉吗？老爷，她求您从这恶魔手中将她搭救解脱出来。她的原话我虽然遗忘了，但请您权且当她此刻正双膝跪倒在您的面前苦苦哀告祈求，想象您已心领神会她的企盼，看着她朱唇微启，纵然您未曾亲耳聆听见她的切切悲音。”
 “告诉我，我该如何搭救她脱困？”我动情地询问道，心头被他这番控诉深深激荡触动。
-“如何搭救！凭着快马快枪硬生生把她劫走夺走——您听明白了吗？难道您就不能在两三天后带着两三个（2到3名）生死之交杀个回马枪办妥此事么？你们务必乔装改扮、荷枪实弹。若是撞见我挡道阻拦，我表面上自当拼命护主，但您尽可抬手把我打晕在地——您听明白了吗？万万不能让唐·希拉里奥察觉出咱们也是同谋党羽。至于那个恶棍，您大可放宽心，纵然他平日里对着手无寸铁的弱女子耀武扬威以死相逼，可一旦撞上全副武装的汉子，他便不过是一条听见炸雷便吓得夹紧尾巴浑身哆嗦的丧家之犬。”
+“如何搭救！凭着快马快枪硬生生把她劫走夺走——您听明白了吗？难道您就不能在两三天后带着两三个生死之交杀个回马枪办妥此事么？你们务必乔装改扮、荷枪实弹。若是撞见我挡道阻拦，我表面上自当拼命护主，但您尽可抬手把我打晕在地——您听明白了吗？万万不能让唐·希拉里奥察觉出咱们也是同谋党羽。至于那个恶棍，您大可放宽心，纵然他平日里对着手无寸铁的弱女子耀武扬威以死相逼，可一旦撞上全副武装的汉子，他便不过是一条听见炸雷便吓得夹紧尾巴浑身哆嗦的丧家之犬。”
 
 ===Original===
 
@@ -3976,7 +4003,7 @@ Poor old simple-minded Santos, he had done himself great injustice; his love for
 
 ===Chinese===
 
-“难道在那一刻，在您的法眼里，她还不配充当一位相濡以沫的结发贤妻么？您走指南闯北见多识广，阅尽人间各色女子，兴许在哪个遥远的天涯海角曾邂逅过比我家女主人更为娇艳夺目的尤物。可您不妨思忖思忖她这些年过的是何等凄风苦雨的岁月啊！无边的哀痛将她折磨得容颜憔悴、体态孱弱，眼眸底下更是熬出了浓重的青紫淤痕。一颗日日夜夜被彻骨恐惧所吞噬的心灵，又怎能迸发出欢歌笑语呢？若是换一种充满温存的新天地，一切都将焕然一新；她必定会成为万千女子中最为明艳动人的一朵解语解佩幽花啊。”
+“难道在那一刻，在您的法眼里，她还不配充当一位相濡以沫的结发贤妻么？您走南闯北见多识广，阅尽人间各色女子，兴许在哪个遥远的天涯海角曾邂逅过比我家女主人更为娇艳夺目的尤物。可您不妨思忖思忖她这些年过的是何等凄风苦雨的岁月啊！无边的哀痛将她折磨得容颜憔悴、体态孱弱，眼眸底下更是熬出了浓重的青紫淤痕。一颗日日夜夜被彻骨恐惧所吞噬的心灵，又怎能迸发出欢歌笑语呢？若是换一种充满温存的新天地，一切都将焕然一新；她必定会成为万千女子中最为明艳动人的一朵解语名花啊。”
 可怜淳朴忠厚的老桑托斯，此前委实太小觑了自己；他对女主人的赤诚挚爱激荡出了无比动人的雄辩口才，直直叩击着我的心扉。而可怜的德梅特里亚，受尽凄凉孤寂生涯的摧残折磨与恐惧的严刑拷打，竟被迫孤注一掷，向一个萍水相逢的陌生异乡客提出这番看似有违闺秀温良的求婚盟约！然而细细想来，这又何尝真算得上是有悖妇道？皆因放眼凡非将女子视若下贱奴隶的文明国度，在危急穷困之际女子主动求亲结发向来合情合理。即便在我们老家英格兰（England）亦是如此——尽管那里的世态人情宛如一座庞大而刻板的克拉珀姆交汇站（Clapham Junction），世人宛如平板货车与车厢一般，沿着铸铁铺就的陈腐规矩铁轨按部就班滑行，非得冒着车毁人亡的粉身碎骨风险方敢擅自越轨半步。而在眼下这般孤注一掷的绝境之中，这样一桩求亲提议更显得天经地义、无可厚非。在与世隔绝的阴冷囚牢中受尽折磨、终日与名状难言的恐惧为伴，她甘愿将自己的终身托付并双手奉上万贯家产，赠予一个身无分文的亡命浪子。更何况，这绝非轻浮之举，而是发生在她早已深深情系于我、甚至误以为我也对她芳心暗许之后。她更是苦苦隐忍等待到了最紧要的最后一刻，唯有在彻底绝望于我不会主动求亲之后，方才鼓起勇气托人开口。这便全然解释了昨晚那场隆重异常的接风盛宴；解释了她为何特意披上尘封已久的华丽古装，只为搏得我眼中的青睐顾盼；解释了她眼眸中那抹羞怯惘然的切切期盼，以及那份终究难以彻底克制的迟疑踌躇。当我从最初的惊愕失神中渐渐平复过来，胸中唯独充溢着对她无与伦比的由衷敬重与深切同情，同时又痛彻心扉地悔恨自己未曾早早向她坦白我的一应底细过往，好教她免遭眼下不得不承受的莫大屈辱与剜心剧痛。当桑托斯滔滔不绝极力陈说联姻的种种旷世好处之际，这些凄恻忧伤的思绪在我的脑海中飞速翻腾，直到我不得不扬手将他打断。
 “别再往下说了，”我说，“我敢对着苍天向你起誓，桑托斯，倘若命运允许，我千情万愿迎娶德梅特里亚为妻，我对她的敬重与钦佩深达肺腑。但我早已娶妻成家了。”
 
@@ -3993,8 +4020,8 @@ Santos was delighted with my scheme, which was so much more practical, though le
 “瞧瞧这个；这是我妻子的肖像像章”；我一边说着，一边从贴胸衣衫里取下那枚时刻挂在脖颈上的精致微缩画像，双手递到了他的面前。
 他目瞪口呆地直视着我，陷入了良久的死寂与错愕，随后战战兢兢将画像接在手中；正当他凝神屏息、满脸赞叹痴迷地端详着画像之际，我心头则在飞速权衡思忖着刚才听闻的一切。事已至此，我又怎能忍心弃这位苦命女子于不顾，在她甚至甘愿将身心连同全部家业全盘托付于我之后，不作任何搭救她脱离苦海的挣扎便抽身离去呢？在我落难遇险之际，她曾毫不犹豫为我撑起遮风避雨的庇护所，而她方才托人向我吐露的哀求，更伴随着如此赤诚动人、毫无保留的绝对信赖与眷恋，哪怕世间最为铁石心肠、冷血残酷的汉子，此刻也必定会为之深深动容，违背冷漠天性而毅然决然充当她至死不渝的忠贞卫士。
 过了许久，老桑托斯长叹了一口气，依依不舍地将画像递还给我。“这般绝色倾城的仙姿玉貌，小人平生还未曾有幸见过，”他喃喃自语道，“既是如此，便再无旁的话好说了。”
-“旁的话不仅还有，而且多得很，”我坚定地回应道，“我心中已然筹谋出一条搭救你家女主人的万全之策。等你回去向她原原本本复命之际，且替我转告她，切记昨夜我对她许下的承诺。我说过我会视她如亲生手足妹子，我必将誓死信守诺言。你们三个人私下谋划的营救计策，除开刚才告诉我的那一套之外便再无良方，可那归根结底是一条下下策，对她而言更是凶险万分、荆棘丛生。我的计策要远比这简洁稳妥得多。你且教她今夜等到月亮隐没落山的午夜十二点（12点），悄悄步出宅院，前往宅第后方的树林深处与我接头碰面。届时我必会牵着一匹快马在林中静候她，随后快马加鞭护送她奔赴一处隐秘安全的绝密藏身之所，任凭唐·希拉里奥掘地三尺也休想查获她的下落。一旦她彻底脱离了恶魔的魔爪掌控，咱们有的是充裕工夫从容计议，设法将那个窃据庄园的狗贼彻底轰赶出佩拉尔塔大庄园并清算一应旧账。你务必叮嘱她万万不可失约，让她随身收拾少许换洗衣裳和现银盘缠，倘若她手头还有积蓄的话；顺带把她一应的金银细软首饰尽数带在身上，皆因把那些值钱细软留在宅子里同唐·希拉里奥朝夕相对是断断无法令人心安的。”
-桑托斯听闻我的这番营救方略喜出望外，比起他们三个头脑简单忠厚的密谋者苦思冥想出来的拙劣方案，我的计谋显然要切实稳妥得多，纵然在罗曼蒂克的传奇色彩上略逊一筹。他满怀着重燃的炽烈希望正欲告退辞行，冷不丁失声惊呼起来：“然而，老爷，您又从何处替多娜·德梅特里亚张罗到一匹脚力稳健的坐骑与女式侧鞍呢？”
+“旁的话不仅还有，而且多得很，”我坚定地回应道，“我心中已然筹谋出一条搭救你家女主人的万全之策。等你回去向她原原本本复命之际，且替我转告她，切记昨夜我对她许下的承诺。我说过我会视她如亲生手足妹子，我必将誓死信守诺言。你们三个人私下谋划的营救计策，除开刚才告诉我的那一套之外便再无良方，可那归根结底是一条下下策，对她而言更是凶险万分、荆棘丛生。我的计策要远比这简洁稳妥得多。你且教她今夜等到月亮隐没落山的午夜十二点，悄悄步出宅院，前往宅第后方的树林深处与我接头碰面。届时我必会牵着一匹快马在林中静候她，随后快马加鞭护送她奔赴一处隐秘安全的绝密藏身之所，任凭唐·希拉里奥掘地三尺也休想查获她的下落。一旦她彻底脱离了恶魔的魔爪掌控，咱们有的是充裕工夫从容计议，设法将那个窃据庄园的狗贼彻底轰赶出佩拉尔塔大庄园并清算一应旧账。你务必叮嘱她万万不可失约，让她随身收拾少许换洗衣裳和现银盘缠，倘若她手头还有积蓄的话；顺带把她一应的金银细软首饰尽数带在身上，皆因把那些值钱细软留在宅子里同唐·希拉里奥朝夕相对是断断无法令人心安的。”
+桑托斯听闻我的这番营救方略喜出望外，比起他们三个头脑简单忠厚的密谋者苦思冥想出来的拙劣方案，我的计谋显然要切实稳妥得多，纵然在罗曼蒂克的传奇色彩上略逊一筹。他满怀着重燃的炽烈希望正欲告退辞行，冷不丁失声惊呼起来：“然而，老爷，您又从何处替唐娜·德梅特里亚张罗到一匹脚力稳健的坐骑与女式侧鞍呢？”
 
 ===Original===
 
@@ -4002,7 +4029,7 @@ Santos was delighted with my scheme, which was so much more practical, though le
 
 ===Chinese===
 
-“一切尽交由我来调度周全，”我答道；随后我们便分道扬镳、各奔前程，他疾步赶回庄园去宽慰那位料想早已焦灼万分、苦候谈话音讯的女主人，而我则必须想方设法熬过接下来的整整十五个小时（15个小时），尽己所能把每一桩接应行囊筹划妥帖。
+“一切尽交由我来调度周全，”我答道；随后我们便分道扬镳、各奔前程，他疾步赶回庄园去宽慰那位料想早已焦灼万分、苦候谈话音讯的女主人，而我则必须想方设法熬过接下来的整整十五个小时，尽己所能把每一桩接应行囊筹划妥帖。
 
 ## XXVI Lock and Key and Sinners Three / 第二十六章 铁锁、钥匙与三个罪人
 ===Original===
@@ -4011,7 +4038,7 @@ After leaving Santos I rode on to a belt of wood about two miles east of the roa
 
 ===Chinese===
 
-辞别桑托斯之后，我策马折向大路以东约两英里（2英里）处的一片林带；穿林而过，我放眼打量起林外的旷野景致。举目所及唯一的住家，便只有一座孤零零矗立在泛黄草荒原上的牧羊人简陋茅舍（rancho），几匹骏马与一小群稀稀落落的羊群正散落在草场上啃食青草。我打定主意在这片树林里盘桓至将近正午，届时再去那茅舍讨顿早饭充饥，顺道在左近乡邻间打探寻觅一匹马和一具女式侧鞍。我卸下马鞍，将马儿拴在一棵树下，那里的树根周围正好丛生着些许青草可供咀嚼；随后我点燃一支雪茄，在清凉的树荫下铺开马毯，惬意地舒展身子歇息起来。没过多久，树林里便迎来了一群不速之客——一伙俗称“喜鹊”的圭拉鹃（urracas / Guira cuckoos）；这是一种身形修长、喋喋不休的长尾巧鸟，模样酷似喜鹊，却拖着更为飘逸的长尾，生着一张神气活现的猩红喙喙。在我歇脚林中的整段光景里，这群粗鄙无礼的飞禽始终在头顶的枝桠间鬼祟乱窜，扯着那难听刺耳、暴躁刺耳的呱呱鸣叫声对我破口大骂，偶尔还夹杂着尖利的哨音与呻吟哀嚎，吵得我几乎连自己的思绪都听不清了。不多时，它们竟煽动得方圆之内所有听见动静的飞禽齐聚此地，一同加入这场声势浩大的声讨游行。若说这帮杜鹃蛮不讲理，当真是一点也不冤枉它们，皆因眼下早已过了繁殖筑巢的时节，它们根本无法拿为人父母的舐犊焦虑充当这等刁蛮行径的借口。相较之下，其余那些鸟儿——唐纳雀、雀鸟、霸鹟；红的、白的、蓝的、灰的、黄的以及杂色的——平心而论倒规矩得多；它们在枝头蹦跳扑腾了一阵子，尖叫、啼啭了几声之后，便极其明智地振翅飞走了，想必也暗忖它们的杜鹃盟友未免小题大做、折腾得太不像话了。我身边唯一的哺乳动物造访者是一只犰狳，它匆匆忙忙朝我小跑过来，模样滑稽极了，酷似一位身披一袭生锈黑长袍、正为某桩十万火急的大事紧赶慢赶的佝偻老绅士。它一路小跑到距离我的脚边不到三码（3码）远的地方方才驻足，对我这尊庞然大物的出现显出万分惊骇，瞪着那双泪眼汪汪、眨巴不停的小眼睛死死盯视着我，看起来比方才更像那位寒酸邋遢的老绅士了。
+辞别桑托斯之后，我策马折向大路以东约两英里处的一片林带；穿林而过，我放眼打量起林外的旷野景致。举目所及唯一的住家，便只有一座孤零零矗立在泛黄草荒原上的牧羊人简陋茅舍（rancho），几匹骏马与一小群稀稀落落的羊群正散落在草场上啃食青草。我打定主意在这片树林里盘桓至将近正午，届时再去那茅舍讨顿早饭充饥，顺道在左近乡邻间打探寻觅一匹马和一具女式侧鞍。我卸下马鞍，将马儿拴在一棵树下，那里的树根周围正好丛生着些许青草可供咀嚼；随后我点燃一支雪茄，在清凉的树荫下铺开马毯，惬意地舒展身子歇息起来。没过多久，树林里便迎来了一群不速之客——一伙俗称“喜鹊”的圭拉鹃（urracas / Guira cuckoos）；这是一种身形修长、喋喋不休的长尾巧鸟，模样酷似喜鹊，却拖着更为飘逸的长尾，生着一张神气活现的猩红硬喙。在我歇脚林中的整段光景里，这群粗鄙无礼的飞禽始终在头顶的枝桠间鬼祟乱窜，扯着那难听刺耳、暴躁狂乱的呱呱鸣叫声对我破口大骂，偶尔还夹杂着尖利的哨音与呻吟哀嚎，吵得我几乎连自己的思绪都听不清了。不多时，它们竟煽动得方圆之内所有听见动静的飞禽齐聚此地，一同加入这场声势浩大的声讨游行。若说这帮杜鹃蛮不讲理，当真是一点也不冤枉它们，皆因眼下早已过了繁殖筑巢的时节，它们根本无法拿为人父母的舐犊焦虑充当这等刁蛮行径的借口。相较之下，其余那些鸟儿——唐纳雀、雀鸟、霸鹟；红的、白的、蓝的、灰的、黄的以及杂色的——平心而论倒规矩得多；它们在枝头蹦跳扑腾了一阵子，尖叫、啼啭了几声之后，便极其明智地振翅飞走了，想必也暗忖它们的杜鹃盟友未免小题大做、折腾得太不像话了。我身边唯一的哺乳动物造访者是一只犰狳，它匆匆忙忙朝我小跑过来，模样滑稽极了，酷似一位身披一袭生锈黑长袍、正为某桩十万火急的大事紧赶慢赶的佝偻老绅士。它一路小跑到距离我的脚边不到三码远的地方方才驻足，对我这尊庞然大物的出现显出万分惊骇，瞪着那双泪眼汪汪、眨巴不停的小眼睛死死盯视着我，看起来比方才更像那位寒酸邋遢的老绅士了。
 
 ===Original===
 
@@ -4022,7 +4049,7 @@ At the rancho I was received by a somewhat surly-looking young man, with long, i
 ===Chinese===
 
 随后它顺着林间空地小跑开去，可不消片刻又折返回来对我打量二度审视；此后它便这般来来回回兜圈子，直到我冷不丁忍俊不禁噗嗤笑出了声，它才吓得魂飞魄散仓皇逃窜入草莽，再也没敢露面。惊吓到了这只滑稽逗趣的小可怜，我心头倒有些过意不去，皆因我此刻正处于一种极度轻松欢畅的心境之中，哪怕最微不足道的由头都能教我胸中的欢快情绪奔涌溢出。然而就在今晨，可怜的德梅特里亚那番血泪陈情才刚刚深深震撼刺痛过我的心扉，而我此刻正一头扎进一场近乎堂吉诃德式的、乃至凶多吉少的未知凶险大冒险之中！兴许恰恰是前途未卜的冒险本身，在我的心头催生出了一种难以言喻的亢奋与刺激，教我既无法沉溺于凄凄哀伤，甚至连像模像样端起一副庄严肃穆的架子都万难办到。
-在宜人的树荫下消磨了约莫两三个小时（2小时左右），前方茅舍屋顶上升起的袅袅蓝烟，提醒我这户人家的早饭时辰已然临近；于是我备好鞍鞯翻身上马，前去拜门拜访。那群杜鹃则以一连串尖厉嘲弄的啼叫与呼哨欢送我的离去，仿佛在郑重其事地向所有羽族同伴通报，昭告它们终凭本事把这片领地搅得炙热难耐、硬生生将我不客气地驱赶了出去。
+在宜人的树荫下消磨了约莫两小时，前方茅舍屋顶上升起的袅袅蓝烟，提醒我这户人家的早饭时辰已然临近；于是我备好鞍鞯翻身上马，前去登门拜访。那群杜鹃则以一连串尖厉嘲弄的啼叫与呼哨欢送我的离去，仿佛在郑重其事地向所有羽族同伴通报，昭告它们终凭本事把这片领地搅得炙热难耐、硬生生将我不客气地驱赶了出去。
 在那座简陋牧舍（rancho）前迎接我的，是一个神色阴郁孤僻的青年汉子；他留着一头浓密黝黑的长发与两撇漆黑的小胡子，头上没戴毡帽，而是随随便便裹着一块深紫色的棉布头巾。对于我的造访他显得老大不乐意，只是冷冰冰、毫无礼数地丢下一句：若是我想下马歇脚，悉听尊便。我尾随他踱进厨房，只见他那位生着娇嫩棕色肌肤的俏娇妻正在炉台旁料理早饭；一瞥见她的姿容，我心下便豁然开朗：定是这小娇娘的倾城姿色，才教这粗鲁汉子对贸然登门的陌生异乡客如此冷淡防备。这小妇人生得格外标致可人，一身诱人滑腻的柔嫩棕色肌肤，两片丰满微翘的朱唇泛着浓郁的紫红光泽；而每逢她展颜欢笑——这可是家常便饭——一口贝齿便宛如珍珠般晶莹夺目。她那一头漆黑卷曲的青丝并未挽起，而是蓬乱任性地披散在肩头，活脱脱一个不拘小节的慵懒小美人；可是一撞见我踏进门槛，她霎时羞红了脸颊，甩了甩肩头的秀发，随后又小心翼翼地抬手摸了摸悬在耳垂上的耳坠子，确认首饰是否佩戴周正，抑或是存心想勾起我的注意留心。
 
 ===Original===
@@ -4040,14 +4067,14 @@ I answered that I knew it; then proceeded to say that I had met with a misfortun
 ===Chinese===
 
 她那双秋波流转、饱含笑意的黑眸子频频朝我暗送秋波，不出片刻便教我心领神会：她正是那种招人疼爱的俏小娘——确切地说，唯有充当旁人家的小娇妻时才分外惹人怜爱——向来不满足于仅仅博得自家夫婿一人的倾倒艳羡。
-我挑的时辰可谓妙到毫巅，炉火炭盆上翻烤的羊肉正泛出浓郁焦黄的金棕色泽，在空气中弥散着扑鼻诱人的诱人肉香。在随后的进餐过程中，我随口胡诌了几句无伤大雅的谎话，既逗乐了我的听众，也自娱自乐了一番；我开腔谎称自己正从蒙得维的亚（Montevideo）启程返回罗查（Rocha）的归途之中。
+我挑的时辰可谓妙到毫巅，炉火炭盆上翻烤的羊肉正泛出浓郁焦黄的金棕色泽，在空气中弥散着扑鼻诱人的肉香。在随后的进餐过程中，我随口胡诌了几句无伤大雅的谎话，既逗乐了我的听众，也自娱自乐了一番；我开腔谎称自己正从蒙得维的亚（Montevideo）启程返回罗恰（Rocha）的归途之中。
 牧羊人满腹狐疑地插嘴指出，我眼下走的根本不是正道。
 我从容不迫地应承道，此事我自然心知肚明；紧接着我又编排道，只因昨儿个傍晚遭逢了一场无妄之灾，这才阴差阳错迷失了正途。我接着说道，自己成亲才不过寥寥数日；一听我这番交代，男主人脸上的戒备阴霾顿时消散了大半，而那位吉普赛般的小美人眸子里对我的一簇好奇神采，似乎也霎时间荡然无存了。
 “我家浑家，”我胡扯道，“平日里最痴迷骑马游玩，心心念念非要一具称心如意的女式侧鞍不可；因此趁着去城里办公干的当口，我特意在市集替她淘换了一具，昨儿个正把鞍子搭在另一匹牵引的备马上——倒霉的是那恰恰是我浑家心爱的坐骑——半路上在一家乡村杂货铺（pulperia）打尖歇脚吃点干粮充饥。正当我嚼着面包火腿肠之际，店里不知哪个喝得酩酊大醉的醉鬼冷不丁点燃了几枚爆竹噼啪作响，门外拴着的马匹受了剧烈惊吓，好几匹硬生生挣断缰绳脱缰逃窜。我浑家的坐骑背着那具女式侧鞍也跟着狂奔而去；我急忙飞身上马拔腿疾追，可惜终究未能追上这头脱缰野马。后来它一头扎进了一群旷野里的野母马群，那群马儿受了惊吓更是亡命飞奔，引着我穷追不舍了整整好几里格，直到夜幕漆黑伸手不见五指彻底断了踪影。”
 “要是尊夫人的脾性也同我家浑家半斤八两的话，老兄，”他嘴角泛起一丝苦涩的笑意，“哪怕追着那头驮着马鞍的逃畜一路撵到天涯海角，你也非得追到底不可。”
-“我只撂下一句掏心窝子的话，”我一本正经地叹道，“若是弄不着一具女式马鞍，哪怕无论成色好坏，我都绝没脸皮跨进家门去见她。我正打算沿着通往罗查丘陵（Lomas de Rocha）的大道挨家挨户敲门打听，直到撞见有人肯割爱转让马鞍为止。”
+“我只撂下一句掏心窝子的话，”我一本正经地叹道，“若是弄不着一具女式马鞍，哪怕无论成色好坏，我都绝没脸皮跨进家门去见她。我正打算沿着通往罗恰丘陵（Lomas de Rocha）的大道挨家挨户敲门打听，直到撞见有人肯割爱转让马鞍为止。”
 “若是真有人肯卖，你出得起多少两银子？”他神色一动，显然被勾起了浓厚的兴头。
-“全看成色如何。倘若九成新宛如崭新的一般，我不仅原价照付，外加拱手奉上两块钱（2美元）的利钱酬劳。”
+“全看成色如何。倘若九成新宛如崭新的一般，我不仅原价照付，外加拱手奉上两块钱的利钱酬劳。”
 
 ===Original===
 
@@ -4066,16 +4093,16 @@ Getting up, I went to the kitchen, but no person was there. Suddenly a loud knoc
 
 ===Chinese===
 
-“我倒恰好知晓有一具女式马鞍，一年前（1年前）花了整整十块钱（10美元）置办回来的，自打买下便束之高阁从未沾过马背。鞍子如今就在离这儿三里格（3里格）开外的一位街坊手里，我估摸着她肯出手变卖。”
-“快指给我那宅子在何处，”我说，“我这就立马策马登门，双手奉上十二块钱（12美元）买下它。”
-“安东尼奥（Antonio），你说的是多娜·佩特罗娜（Doña Petrona）家的那具马鞍吧？”娇俏的小娇妻插嘴道，“换作是她，照着原价哪怕八块钱（8美元）都乐意脱手变现。哎呀，你个榆木疙瘩大南瓜脑袋，方才怎就不知动脑筋把这笔丰厚利钱稳稳赚进自己腰包呢？那样我好歹能添置几双新缎鞋跟一千样贴心首饰啊。”
+“我倒恰好知晓有一具女式马鞍，一年前花了整整十块钱置办回来的，自打买下便束之高阁从未沾过马背。鞍子如今就在离这儿三里格开外的一位街坊手里，我估摸着她肯出手变卖。”
+“快指给我那宅子在何处，”我说，“我这就立马策马登门，双手奉上十二块钱买下它。”
+“安东尼奥（Antonio），你说的是唐娜·佩特罗娜（Doña Petrona）家的那具马鞍吧？”娇俏的小娇妻插嘴道，“换作是她，照着原价哪怕八块钱都乐意脱手变现。哎呀，你个榆木疙瘩大南瓜脑袋，方才怎就不知动脑筋把这笔丰厚利钱稳稳赚进自己腰包呢？那样我好歹能添置几双新缎鞋跟一千样贴心首饰啊。”
 “你这婆娘就从没知足的时候，克莱塔（Cleta），”他没好气地顶撞道，“难道你脚底下就缺了鞋子穿戴不成？”
 小妇人轻巧地一抬那只玲珑剔透的玉足，展示着套在脚上那只破旧寒酸的旧便鞋；随后娇嗔一笑，把鞋子径直朝他怀里飞踢了过去。“拿去吧，”她尖声嚷嚷道，“揣在怀里当个宝贝疙瘩好生捂着吧——多稀罕的无价之宝啊！改明儿你哪天大摇大摆进了蒙得维的亚的大街，存心要在全城体面人面前摆阔耍威风，就把它大模大样套在你的大脚趾头上招摇过市吧！”
 “又有谁能指望同妇道人家讲出半分正经道理来呢？”安东尼奥耸了耸肩叹道。
 “道理？你的脑瓜子比家养的番鸭多长不出半钱脑浆来，安东尼奥。本来这笔利钱合该归你赚下的，偏偏你一辈子也休想跟旁的正经汉子那样赚进半个铜板，注定一辈子穷得连墙角结网的蜘蛛都不如。这类大实话我早就跟你嚼烂过千万遍了，只盼你这一回千万别当耳旁风，皆因打明儿起老娘懒得再同你费半句唾沫星子了。”
-“我手头哪来现成的十块钱（10美元）去垫付给佩特罗娜买马鞍啊？”他恼羞成怒反唇相讥道。
-“老兄，”我打圆场道，“若是这马鞍当真有着落，这笔跑腿利钱理所应当该归你赚取。拿着这十块钱（10美元）现银，若是你能顺顺当当替我买回来，我回过头再额外打赏你两块钱（2美元）。”
-这番提议教他登时喜逐颜开，而性子浮躁多变的克莱塔也喜不自胜地连连拍手叫好。趁着安东尼奥收拾停当准备赶赴邻家张罗马鞍的当口，我信步踱到茅舍外约莫五十码（50码）开外的一株孤零零的荆棘树下，把我的斗篷马毯在浓荫下铺展开来，躺下身子准备美美睡上一记惬意的午觉（siesta）。
+“我手头哪来现成的十块钱去垫付给佩特罗娜买马鞍啊？”他恼羞成怒反唇相讥道。
+“老兄，”我打圆场道，“若是这马鞍当真有着落，这笔跑腿利钱理所应当该归你赚取。拿着这十块钱现银，若是你能顺顺当当替我买回来，我回过头再额外打赏你两块钱。”
+这番提议教他登时喜逐颜开，而性子浮躁多变的克莱塔也喜不自胜地连连拍手叫好。趁着安东尼奥收拾停当准备赶赴邻家张罗马鞍的当口，我信步踱到茅舍外约莫五十码开外的一株孤零零的荆棘树下，把我的斗篷马毯在浓荫下铺展开来，躺下身子准备美美睡上一记惬意的午觉（siesta）。
 牧羊人动身离去没过多久，我便冷不丁听闻屋子里传来震天响的嘈杂声浪，仿佛有人在死命狠砸门板和铜盆家什；起初我并未放在心上，只当是克莱塔在家里操持某桩动静格外惊人的粗重家务活计。然而过了良久，空旷的原野上竟隐隐传来了急促的呼喊声：“老爷！老爷！”
 我翻身坐起踱进厨房，只见四下空无一人。突然之间，通往内室厢房的那扇紧闭的厚木门上，传来了重重而急促的捶门声。
 
@@ -4101,14 +4128,23 @@ She had evidently sunk down on the floor sobbing, after making that practical su
 
 ===Chinese===
 
-“哎呀，好心肠的异乡朋友，”克莱塔隔着门板带着哭腔尖叫道，“我家那个天杀的粗暴混账男人把我反锁在里头了——您行行好，能设法把我放出去吗？”
-“他平白无故干嘛要把你锁在里头？”我隔门诧异地问道。
-“这还用问！还不是因为他是个彻头彻尾的畜生呗。每逢他出门远足，从来都是这般把房门死死倒锁上。天底下还有比这更惨无人道的恶行吗？”
-“这恰恰印证了他心底里是何等视你如命、舍不得你啊，”我忍不住打趣道，“既然他亲自落了锁，想必是要把你安安稳稳关在里头，那我若是擅自把你放出来，岂不是坏了他的一番苦心？”
-“你这冷酷无情的心肠，莫非也是生铁打铸的不成？”她捶门痛斥道，“快把我放出去！这屋里黑漆漆宛如阴曹地府，热得活像个大烤炉，四下连窗户都没有，我就快被活活憋死了！快把这该死的门撬开，否则我今天非得把屋子点一把火烧成灰烬不可！”
-“即便我诚心救你，我手头又没有钥匙，哪有能耐替你开门呢？”我说。
-“去厨房里！在炉台柴火堆近旁有一根粗铁烤肉钎，还有两三根坚硬的硬木木楔。把烤肉钎顺着门缝狠狠捅进来，卡在锁舌的上下两头，再使劲拿肩膀顶门，锁舌自然就滑脱出来了。求求您啦，发发慈悲吧，我亲爱的大恩人、漂亮迷人的异乡哥哥！”
-听着这番甜言蜜语的哀求与恭维，加之她把撬门的诀窍指点得如此轻车熟路，显然以前不止一次使过这一招脱身伎俩，我也实在无法继续铁石心肠袖手旁观了。我依言在厨房的炉火边寻到了那根粗壮结实的烤肉钎，又顺手捡来了一块楔形的硬木木块。我将它们严严实实卡入锁具上下的门框边缘，借着杠杆的巧劲使出浑身力气往里猛别，不消片刻便听得咔哒一声轻响，门闩应声从锁孔锁扣中顺畅滑脱，门扇应声洞开，令人好不惬意舒坦。
+“哎呀，我的朋友，”门后传来克莱塔的喊声，“我那粗暴的恶汉丈夫把我反锁在里头了——您看您能把我放出去吗？”
+“他干嘛要把你锁在里头？”我问道。
+“这还用问！还不是因为他是个畜生呗。每逢他出门，向来都把我锁起来。难道不可怕吗？”
+“这只说明他有多么疼爱你啊，”我回答道。
+“您竟这么狠心替他说话？我还以为您有颗温柔的心呢——况且生得又这么俊朗！我一见到您心里就说，啊，要是我嫁了这么个男人，日子该有多快活呀！”
+“多谢你如此抬爱，”我说，“你被锁在里头我实在遗憾，因为这样我就看不见你那张俏脸蛋了。”
+“哦，您觉得我长得俏？那您可‘非得’把我放出去不可了。我这会儿已经把头发盘起来了，比您刚才见着我时还要标致呢。”
+“你把头发散下来才更好看，”我答道。
+“啊，那这就再散下来！”她叫道，“——是的，您说得对，还是这样最好看。是不是柔滑得像丝绸一样？等您把我放出来，让您亲手摸摸看。”
+“这我可办不到，我的小克莱塔。你的安东尼奥把钥匙带走了。”
+“哎呀，狠心的男人！他一滴水都没给我留，我快渴死了。我该怎么办呀？瞧，我把手从门底下伸出来，您摸摸有多烫；我在这烤炉里快被热病和干渴烧干了。”
+不多时，她那只棕色的小手果然从我脚边伸了出来，地面与门板之间的缝隙正好够把手递出来。我弯下腰握住她的小手，只觉那只小手滚烫潮湿，脉搏跳得极快。
+“可怜的孩子！”我说，“我往盘子里倒点水，从门底下递给你吧。”
+“哦，您太坏了，竟这样羞辱我！”她叫道，“怎么，我是只猫，要从盘子里舔水喝吗？我能把眼睛都哭肿了”；接着便传来一阵抽泣般的声响。“再说，”她忽然又接话道，“我要的是新鲜空气，不是水。我快闷死了，喘不过气来了。哦，亲爱的朋友，救救我，别让我晕过去。用力把门往回撬，直到锁舌滑出来吧。”
+“不行，不行，克莱塔，这办不到。”
+“怎么，凭您这身力气！连我用这双可怜的小手都快能撬开了。开门，开门，快开门，趁我还没晕过去。”
+提出了这番颇具实操性的建议后，她显然已经瘫坐在地上啜泣起来；我四下寻找能帮得上忙的撬门工具，找到了一根烤肉钎和一块楔形硬木。我把它们分别插在锁的正上方与正下方，用力把门往门框一侧撬退，不多时便如愿以偿地看见锁舌从锁扣里滑脱了出来。
 
 ===Original===
 
@@ -4133,20 +4169,20 @@ She laughed mockingly, and shook her hair like a wild young colt.
 
 克莱塔宛如一只出笼的欢快雀鸟般纵身飞扑了出来；她满面飞霞，眼角犹自挂着晶莹的泪珠，一头乌黑的长发蓬乱地披散在两鬓，却因重获自由而情不自禁发出银铃般咯咯的欢快笑浪。
 “哎呀，亲爱的好哥哥，我还真当您狠心要撇下我不管了呢！”她欢呼雀跃道，“瞧我这心头跳得多剧烈——快摸摸看，这颗心口跳得有多急促。不过没关系，如今我总算能好生报复惩治那个该死的恶棍了。难道复仇不是这世间最甘甜、最解恨的美事吗？”
-“行了，克莱塔，”我说，“如今你且贪婪大口吸上三口（3口）清新的荒野长风，痛痛快快喝上一瓢甘泉，随后便老老实实让我重新把你锁回屋里去吧。”
+“行了，克莱塔，”我说，“如今你且贪婪大口吸上三口清新的荒野长风，痛痛快快喝上一瓢甘泉，随后便老老实实让我重新把你锁回屋里去吧。”
 她嘲弄地格格娇笑起来，像一匹桀骜不驯的旷野小马驹似的大力甩动着满头秀发。
 “得了吧，您又不是动真格的——难道我还瞧不出您的眉高眼低不成？”她娇嗔道，“您的眼睛早就把心底的真话出卖干净了。再说了，哪怕您当真铁了心肠，凭您也休想轻而易举再把我关进那间黑屋去。”话音未落，她冷不丁拔腿就往门外狂奔而去，然而我眼疾手快，一把拦腰将她结结实实抱在怀中成了掌中俘虏。
 “放开我，你这个凶狠的大怪物——哦不，才不是怪物呢，是我最亲、最甜、最贴心的好哥哥，生得比月亮、太阳和漫天繁星还要俊朗迷人。我快要给活活闷死了，只要能在外面透口气，等他快回来时我自会乖乖钻回那个大烤炉里去。要是被他撞见我擅自溜出屋子，非把我揍得皮开肉绽不可！来嘛，好哥哥，咱们一道去大树底下并肩坐坐吧。”
 “若是真这般做，那可是抗旨违逆你家丈夫的规矩了，”我故意板起面孔，拿出一副严厉刻板的夫子模样训诫道。
 “管他呢，改明儿哪天我去了教堂，一五一十全向神甫忏悔交代清楚，神明一宽恕，就当这档子事压根从没发生过一般。摊上这等窝囊粗鄙的丈夫——呸！设若你还是个没成家的单身汉该多好——你莫非当真娶妻成家了？委实太教人惋惜遗憾了！你且凭良心再夸我一句，我生得究竟美不美？”
 “你先老老实实招认，克莱塔，你手里究竟有没有适合妇道人家骑乘的良马；若是有的话，你肯不肯作价转让卖给我？”
-“有啊，自然有，放眼整个乌拉圭东岸（Banda Orientál）也寻不出比它更出色的宝马了。街坊们都说那匹马值整整六块钱（6美元）——你肯掏六块钱（6美元）买下它么？不行，我偏不卖给您——除非您先回答我的问题，否则我绝不松口吐露我有马。好心肠的异乡客老爷，你快说句实话，我究竟美不美嘛？”
+“有啊，自然有，放眼整个东岸区（Banda Orientál）也寻不出比它更出色的宝马了。街坊们都说那匹马值整整六块钱——你肯掏六块钱买下它么？不行，我偏不卖给您——除非您先回答我的问题，否则我绝不松口吐露我有马。好心肠的异乡客老爷，你快说句实话，我究竟美不美嘛？”
 “你先把那马儿的底细交代透彻，随后随你怎么盘问我都依你。”
-“旁的话我一个字也不多漏——半句也不说。好啦好啦，我全招认给您听。您且附耳听仔细了：等安东尼奥那厮买鞍子回来，您就开门见山教他挑一匹马卖给您充当尊夫人的坐骑。他必定会猴急地推销他自己名下的畜生，那是一匹毛病多得跟他这个恶劣主人不相上下的恶魔；步子发虚容易失蹄，肩胛骨有老残伤，呼吸如拉风箱般哮喘，年纪老迈得跟南极吹来的寒风一样苍老。记住喽，那是一匹黑花斑马。您千万别上当，只管指名道姓出价买那一匹生着奶油色鼻梁的杂毛骝马。那才是老娘私房的马儿。您就大模大样只开价六块钱（6美元）。现在您可以说了吧，我生得美不美？”
+“旁的话我一个字也不多漏——半句也不说。好啦好啦，我全招认给您听。您且附耳听仔细了：等安东尼奥那厮买鞍子回来，您就开门见山教他挑一匹马卖给您充当尊夫人的坐骑。他必定会猴急地推销他自己名下的畜生，那是一匹毛病多得跟他这个恶劣主人不相上下的恶魔；步子发虚容易失蹄，肩胛骨有老残伤，呼吸如拉风箱般哮喘，年纪老迈得跟南极吹来的寒风一样苍老。记住喽，那是一匹黑花斑马。您千万别上当，只管指名道姓出价买那一匹生着奶油色鼻梁的杂毛骝马。那才是我自己的马儿。您就大模大样只开价六块钱。现在您可以说了吧，我生得美不美？”
 “美极了，克莱塔；你的眸子宛如苍穹上的朗朗明星，嘴唇娇艳似含苞待放的玫瑰花蕾，比山林间的百花野蜜还要甜上一千倍呢。”
 “这才是明事理的聪明人该说的话嘛，”她开怀咯咯娇笑起来；随后不由分说拉扯着我的大手，领着我一路小跑到荆棘树下，紧挨着我的身侧在马毯上并肩坐了下来。
 “那么你今年芳龄几何了，小丫头？”我柔声探问道。
-“十四岁（14岁）了——难道这岁数已经老得不像话了吗？”
+“十四岁了——难道这岁数已经老得不像话了吗？”
 
 ===Original===
 
@@ -4165,7 +4201,7 @@ Two or three hours thus flew swiftly by while I listened to her lively prattle, 
 
 ===Chinese===
 
-“哎呀，我真真是个大傻瓜，哪有妇道人家老老实实吐露自己芳龄的呀，天底下就没一个聪明的女人会犯这种蠢。我方才干嘛不谎称自己才十三岁（13岁）呢？我都已经成亲整整六个月（6个月）了，日子熬得委实太漫长了！我敢打包票，这会儿工夫我满脑袋上定是冒出了绿色、蓝色、黄色跟灰白色的各色杂毛了。对了，老爷，您方才怎的绝口不夸赞我的青丝秀发呢？我方才难道不是特意为您把头发全披散开来的么？摸上去是不是缎子般柔顺娇美？快跟我说道说道，先生，我的头发究竟如何？”
+“哎呀，我真真是个大傻瓜，哪有妇道人家老老实实吐露自己芳龄的呀，天底下就没一个聪明的女人会犯这种蠢。我方才干嘛不谎称自己才十三岁呢？我都已经成亲整整六个月了，日子熬得委实太漫长了！我敢打包票，这会儿工夫我满脑袋上定是冒出了绿色、蓝色、黄色跟灰白色的各色杂毛了。对了，老爷，您方才怎的绝口不夸赞我的青丝秀发呢？我方才难道不是特意为您把头发全披散开来的么？摸上去是不是缎子般柔顺娇美？快跟我说道说道，先生，我的头发究竟如何？”
 “平心而论，委实柔滑秀美至极，克莱塔，披散在周身宛如一抹深邃的乌云。”
 “可不是嘛！瞧好了，我这就拿头发把整张脸蛋全遮挡起来。瞧，如今我就好比躲藏在重重乌云后面的月亮；再瞧瞧，月亮冷不丁又探出云层钻出来了！我对天上的月亮可敬重神往得很呢。您说，德高望重的圣洁修士老爷，我生得像不像那轮明月？”
 “你且先交代清楚，你那两片巧嘴薄唇为何平白无故唤我作‘圣洁的修士老爷’呢？”
@@ -4176,7 +4212,7 @@ Two or three hours thus flew swiftly by while I listened to her lively prattle, 
 “那月亮可真算是天下头一号幸福的娇妻了，离那暴躁的汉子隔着十万八千里之遥呢！”
 “月亮是一位安分守己、娴静温婉的贤妻，可你叽叽喳喳得活像一只关不住话匣子的小长尾鹦鹉。”
 “难道我就不会娴静安详了吗，修道士哥哥？瞧仔细了，我这就学月亮那般纹丝不动寂静无声——半个字也不吐，连大气都不喘一下。”说罢，她整个人仰面朝天径直倒在马毯上，佯装酣然入梦的假寐模样；双臂高高举过头顶，漆黑的秀发如瀑布般四下散乱，唯有寥寥几绺青丝半遮半掩着她那张飞霞绯红的面庞，以及那起伏不定、全然无法归于平静的浑圆酥胸。在她微翘的唇角边，隐隐噙着一抹狡黠打趣的浅笑，低垂的修长睫毛底下，更是偷漏出一缕饱含促狭秋波的眼眸光泽，皆因她终究按捺不住偷窥我脸上是否浮现出为她神魂颠倒的痴迷艳羡之色。在这般风情万种的撩人姿态面前，哪怕修行有素的清心寡欲苦行僧，那一腔沉寂的温吞热血只怕也要被点燃得彻底沸腾起来。
-两个乃至三个小时（2到3小时）的光景便在这般欢声笑语中飞速流逝而去，我静静聆听着她连珠炮般活泼稚气的小嘴碎碎念，这番絮絮叨叨宛如旷野云雀的长鸣一般几乎毫无间歇，至于她此前那番佯装娴静明月的滑稽尝试，自然彻彻底底沦为了一场破绽百出的滑稽闹剧。终于，她撅起娇艳欲滴的朱唇，怨声载道地哀叹起自己命途多舛的凄凉宿命，嘴里嘟囔着不得不赶回囚牢大宅里去了；然而在我奋力将厚重的门闩重新别回原位的整段工夫里，她隔着门缝的巧嘴舌头依旧未曾停歇过半分。“别了，太阳，月亮的如意郎君！”她娇嗔念叨着，“永别了，我那无比甘甜亲昵的好哥哥，买马鞍的阔绰老爷！你刚才撒的那些弥天大谎——我心里跟明镜似的，全知道，全明白！你满世界踅摸战马跟女式马鞍，分明是打算在今夜偷拐私奔哪家养尊处优的富贵小姐去呢。那个命好的娇娘子可真有福气呀！眼下我又得形单影只、孤苦伶仃地坐在漆黑一团的冰冷黑屋里，苦等那个凶神恶煞的安东尼奥提着他那把大铁钥匙赶回来开锁放人啦——哎呀，我真真是个大傻瓜！”
+两三个小时的光景便在这般欢声笑语中飞速流逝而去，我静静聆听着她连珠炮般活泼稚气的小嘴碎碎念，这番絮絮叨叨宛如旷野云雀的长鸣一般几乎毫无间歇，至于她此前那番佯装娴静明月的滑稽尝试，自然彻彻底底沦为了一场破绽百出的滑稽闹剧。终于，她撅起娇艳欲滴的朱唇，怨声载道地哀叹起自己命途多舛的凄凉宿命，嘴里嘟囔着不得不赶回囚牢大宅里去了；然而在我奋力将厚重的门闩重新别回原位的整段工夫里，她隔着门缝的巧嘴舌头依旧未曾停歇过半分。“别了，太阳，月亮的如意郎君！”她娇嗔念叨着，“永别了，我那无比甘甜亲昵的好哥哥，买马鞍的阔绰老爷！你刚才撒的那些弥天大谎——我心里跟明镜似的，全知道，全明白！你满世界踅摸战马跟女式马鞍，分明是打算在今夜偷拐私奔哪家养尊处优的富贵小姐去呢。那个命好的娇娘子可真有福气呀！眼下我又得形单影只、孤苦伶仃地坐在漆黑一团的冰冷黑屋里，苦等那个凶神恶煞的安东尼奥提着他那把大铁钥匙赶回来开锁放人啦——啊，大蠢货！”
 
 ===Original===
 
@@ -4188,8 +4224,8 @@ Antonio framed his face to express astonishment and virtue indignant; then with 
 ===Chinese===
 
 我在那株荆棘树下重新坐定没多久，安东尼奥便策马凯旋荣归，马背前面耀武扬威地横驮着那具好不容易淘换来的女式马鞍。他先进屋用钥匙解救释放出了自己的浑家，随后大摇大摆迈步走出门来，殷勤延请我一道品啜马黛茶（maté）。借着喝茶的当口，我顺理成章提及自己急需采买一匹脚力稳健的良驹；他一听顿时乐不可支迫不及待想做成这笔买卖，不多时便将马群尽数驱赶到树前供我挑选检阅。他头一个极力兜售的，正是那一匹黑花斑马；这畜生身量颇为英挺神气，性子瞧着温顺沉稳，周身似乎挑不出丝毫暗疾。至于那一匹生着奶油色鼻梁的杂毛骝马，我冷眼一打量，却是一副骨骼嶙峋、马身冗长且眼神呆滞发困、长着母羊般凹陷歪脖子的劣马。难道那刁蛮狡黠的小狐狸精存心要编排瞎话蒙蔽欺瞒我不成？然而转念之间，我便轻蔑地将这股猜忌彻底驱散抛诸脑后了。纵然妇道人家行事再如何虚与委蛇、能把自家的同床夫婿玩弄于股掌之间欺瞒得团团转，但设若同眼前这种迫不及待想把劣马高价硬塞给你的马贩子相较而言，女人简直就是坦荡真诚与冰清玉洁的化身了。我神情严肃、极其挑剔地围着这匹黑花斑马细细勘验了一圈，牵着它遛弯慢走、小跑打圈；掰开马嘴察验牙口，继而俯身细看马蹄与极易滋生腱鞘风胆（windgalls）的球节；凝神死死盯视着它的双瞳，随后毫无征兆地扬起巴掌朝它的马肩胛骨结结实实拍了一记脆响。
-“您任凭掘地三尺也休想挑出半点毛病来，老爷，”满嘴跑火车的安东尼奥拍着胸脯打包票道，在这荒郊野岭狭路相逢的三个罪人之中，此君无疑是道行最深、谎话连篇的头号大恶棍，“这可是小人马厩里顶呱呱的头等良驹，年方四岁（4岁），性情温顺得宛如一只绵羊，周身骨骼筋络结实得好似一口洪钟。走起路来蹄下稳如磐石，老爷，放眼全天下都找不出第二匹这般稳健的宝马；颠簸步态更是平缓得令人叫绝，哪怕您手里稳端着满满一整玻璃杯的清水策马狂奔飞驰，也断然溅洒不出哪怕半滴水星来。念在您方才买马鞍时出手阔绰仁义，小人一心只想诚心实意伺候好您，索性吐血割爱，作价十块钱（10美元）权当半卖半送白送给您了。”
-“多谢你的好意了，老兄，”我冷笑一声拆穿道，“你这匹宝贝花斑马少说也活了整整十五岁（15岁）开外，肩膀骨早落下了跛足顽疾，肺叶拉风箱般哮喘断气，周身积攒的恶习劣性比整个乌拉圭东岸（Banda Orientál）随便挑出七匹马（7匹马）加在一起还要多得多。我可绝舍不得让我家新婚娇妻骑乘这等要人老命的凶险畜生，皆因我方才跟你交待过，我成亲成家才不过寥寥数日呢。”
+“您任凭掘地三尺也休想挑出半点毛病来，老爷，”满嘴跑火车的安东尼奥拍着胸脯打包票道，在这荒郊野岭狭路相逢的三个罪人之中，此君无疑是道行最深、谎话连篇的头号大恶棍，“这可是小人马厩里顶呱呱的头等良驹，年方四岁，性情温顺得宛如一只绵羊，周身骨骼筋络结实得好似一口洪钟。走起路来蹄下稳如磐石，老爷，放眼全天下都找不出第二匹这般稳健的宝马；颠簸步态更是平缓得令人叫绝，哪怕您手里稳端着满满一整玻璃杯的清水策马狂奔飞驰，也断然溅洒不出哪怕半滴水星来。念在您方才买马鞍时出手阔绰仁义，小人一心只想诚心实意伺候好您，索性吐血割爱，作价十块钱权当半卖半送白送给您了。”
+“多谢你的好意了，老兄，”我冷笑一声拆穿道，“你这匹宝贝花斑马少说也活了整整十五岁开外，肩膀骨早落下了跛足顽疾，肺叶拉风箱般哮喘断气，周身积攒的恶习劣性比整个东岸区（Banda Orientál）随便挑出七匹马加在一起还要多得多。我可绝舍不得让我家新婚娇妻骑乘这等要人老命的凶险畜生，皆因我方才跟你交待过，我成亲成家才不过寥寥数日呢。”
 安东尼奥那张面孔骤然扭曲，硬生生挤出一副惊愕万分、受了天大奇耻大辱的正人君子义愤模样；随后他抽出腰间锋利的佩刀，在脚下的黄土地上煞有介事地画出了一具规规整整的十字架图形，当场便欲跪地抚按着十字印记指咒发誓，赌咒硬说是我这双拙劣的眼睛大错特错了，赌咒发誓他那头神驹分明是天上下凡的马中天使，至少也是展翅翱翔的天马珀伽索斯（Pegasus）遗种；我见状连忙出声喝止将他打断。
 
 ===Original===
@@ -4204,13 +4240,13 @@ After taking maté I left them to settle their affairs, not doubting which would
 
 ===Chinese===
 
-“你爱编排多少弥天大谎尽管随你的便，”我说，“我也千情万愿竖起耳朵饶有兴味地听你白话；但你千万莫要对着十字架的圣迹指天画地赌咒发假誓，否则你在那一具女式马鞍上平白搜刮赚取的那四块、五块乃至六块钱（4、5或6美元）的昧心暴利，到头来恐怕连替你这等渎神大罪购买一张神圣赎罪券的银两都远远不够呢。”
+“你爱编排多少弥天大谎尽管随你的便，”我说，“我也千情万愿竖起耳朵饶有兴味地听你白话；但你千万莫要对着十字架的圣迹指天画地赌咒发假誓，否则你在那一具女式马鞍上平白搜刮赚取的那四块、五块乃至六块钱的昧心暴利，到头来恐怕连替你这等渎神大罪购买一张神圣赎罪券的银两都远远不够呢。”
 他悻悻然耸了耸肩膀，将那柄险些犯下渎神重罪的佩刀重新插回刀鞘之中。“那一圈马全拴在那儿摆着呢，”他满腔委屈地嘟囔道，“瞧着您对马匹的门道精明得跟行家里手似的；您自个儿随意挑一匹闭着眼上当受骗去吧。小人一门心思竭尽全力想伺候周全您；可这世间偏偏就有些人狗咬吕洞宾，分不清谁才是掏心掏肺的挚友恩人。”
 于是我气定神闲地将围栏里其余的马匹逐一细细打量了一番，最终将那匹长着奶油色鼻梁的杂毛骝马从马群里大模大样牵引了出来，以此给这场滑稽双簧闹剧画上了句号；而瞧见我挑中此马的那一刻，我这位淳朴牧羊人脸上浮现出的那抹如丧考妣、垂头丧气的灰败神情，着实教我心头暗自畅快不已。
-“你那些神驹良马全不对我的脾胃，”我说，“因此一匹我也瞧不上眼。不过我倒是乐意把这头笨拙的老母牛给折价买下；皆因放眼整个牲口圈，唯独这头蠢物我才敢放心大胆让我家娇妻骑乘跨坐。你若是点头，可以拿走整整七块钱（7美元）——多一枚铜板也休想打发，皆因我说话向来仿若大清国的中国皇帝一般，金口玉言一言九鼎绝不二价。”
-他一把扯下头上那块深紫色的布头巾，抓耳挠腮使劲抓挠着那头乌黑如鸦的蓬乱头发，随后领着我折回厨房去跟他浑家商量拿主意，“皆因，老爷，”他唉声叹气道，“也不知撞了哪门子邪，您偏偏一眼相中了她的私房马匹。”当克莱塔亲耳听闻有人竟肯为这匹杂毛骝马一掷千金开价七块钱（7美元）现银时，她顿时欢喜得笑逐颜开拍手叫绝。“哎呀，安东尼奥，这头老蠢货满打满算顶多也就值个六块钱（6美元）罢了！成交，老爷，马儿归您骑走，不过那七块钱（7美元）现银必须由您亲手交到我的手心里。断断不能落进我男人的腰包。眼下全天下又有谁敢嚼舌根说我克莱塔不会发财赚大钱呢？既然如此，安东尼奥，如今我手头没了代步的马匹，你便合该把那匹前蹄雪白的枣红骏马赔赠给我骑乘啦。”
+“你那些神驹良马全不对我的脾胃，”我说，“因此一匹我也瞧不上眼。不过我倒是乐意把这头笨拙的老母牛给折价买下；皆因放眼整个牲口圈，唯独这头蠢物我才敢放心大胆让我家娇妻骑乘跨坐。你若是点头，可以拿走整整七块钱——多一枚铜板也休想打发，皆因我说话向来仿若大清国的中国皇帝一般，金口玉言一言九鼎绝不二价。”
+他一把扯下头上那块深紫色的布头巾，抓耳挠腮使劲抓挠着那头乌黑如鸦的蓬乱头发，随后领着我折回厨房去跟他浑家商量拿主意，“皆因，老爷，”他唉声叹气道，“也不知撞了哪门子邪，您偏偏一眼相中了她的私房马匹。”当克莱塔亲耳听闻有人竟肯为这匹杂毛骝马一掷千金开价七块钱现银时，她顿时欢喜得笑逐颜开拍手叫绝。“哎呀，安东尼奥，这头老蠢货满打满算顶多也就值个六块钱罢了！成交，老爷，马儿归您骑走，不过那七块钱现银必须由您亲手交到我的手心里。断断不能落进我男人的腰包。眼下全天下又有谁敢嚼舌根说我克莱塔不会发财赚大钱呢？既然如此，安东尼奥，如今我手头没了代步的马匹，你便合该把那匹前蹄雪白的枣红骏马赔赠给我骑乘啦。”
 “你做梦去吧，休想打那匹马的主意！”她丈夫气得当场跳脚失声叫嚷起来。
-在再次慢条斯理品啜过一轮马黛茶之后，我便由得这对冤家夫妻关起门来各展神通清算家务，心下对究竟谁能在这场斗智斗勇的较量中拔得头筹丝毫不存半点疑虑。当我快马加鞭终于望见佩拉尔塔大庄园那片熟悉的参天林带之际，我卸下马鞍，将两匹坐骑稳妥拴系在草桩上放牧，随后将马毯铺开横躺在大地之上。历经这一整天心惊肉跳的刺激风波与无穷乐趣，我的正午午觉（siesta）早已被彻底搅扰剥夺殆尽，此刻身心俱疲，不多时便沉沉沉入了一场香甜无匹的深沉梦乡之中。
+在再次慢条斯理品啜过一轮马黛茶之后，我便由得这对冤家夫妻关起门来各展神通清算家务，心下对究竟谁能在这场斗智斗勇的较量中拔得头筹丝毫不存半点疑虑。当我快马加鞭终于望见佩拉尔塔大庄园那片熟悉的参天林带之际，我卸下马鞍，将两匹坐骑稳妥拴系在草桩上放牧，随后将马毯铺开横躺在大地之上。历经这一整天心惊肉跳的刺激风波与无穷乐趣，我的正午午觉（siesta）早已被彻底搅扰剥夺殆尽，此刻身心俱疲，不多时便沉沉坠入了一场香甜无匹的深沉梦乡之中。
 
 ## XXVII Night and Flight / 第二十七章 夜色与奔逃
 ===Original===
@@ -4225,10 +4261,10 @@ The tall, gaunt form of Ramona drew itself up out of the weeds and cautiously ap
 
 ===Chinese===
 
-当我从梦中惊醒之际，一时间竟辨不清自己身在何方。伸手朝身侧摸索，手掌触及的是被冰冷晨露浸润得湿漉漉的草皮。四周漆黑如墨，唯有极低的天际边缘泛着一抹惨白的光晕，依我暗忖，那想必是破晓黎明即将破土而出的曙光吧。紧接着，白日的记忆如电光石火般在脑海中闪现，我吓得一跃而起弹立在原野上，直到看清那抹微光原来横卧在西方而非东方，不过是那轮正向地平线沉落而去的残月余晖罢了，胸中这才涌起一股难以言表的如释重负之感。我手脚麻利地为两匹坐骑备好鞍鞯，快马加鞭直奔佩拉尔塔家的大庄园而去；抵达庄园近旁后，我小心翼翼地牵引着马匹，遁入紧挨着那条古老破败、近乎被岁月泥沙彻底填平的护壕残迹旁的一簇参天树丛浓荫之中。随后我整个人贴地趴伏在草地上，好更真切地捕捉倾听四下走近的脚步声，静候着德梅特里亚（Demetria）的身影。此时夜色早已跨过了午夜时分（12点过后）：除却夜风中不时传来远处那幽怨凄切、仿若苇管呜咽的夜鸣蝉幽幽悲啼之外，四野听不见哪怕半点人声响动，那哀伤的鸣叫声仿佛世世代代盘踞在此，只为永无休止地悼念佩拉尔塔家族彻底沦丧的昔日荣光。我在冰凉的土地上整整趴伏了半个多小时（0.5小时）之久，心头的焦灼伴随着流逝的每一分每一秒急剧滋长，唯恐德梅特里亚在最后关头失约悔诺；就在此时，风中隐隐传来了一阵极轻极细的窃窃私语声。我屏气凝神细细辨别，那声音分明在压低嗓音呼唤着我的名字，声音正是从几码外的一簇高大曼陀罗刺苹果灌木丛后飘出来的。
+当我从梦中惊醒之际，一时间竟辨不清自己身在何方。伸手朝身侧摸索，手掌触及的是被冰冷晨露浸润得湿漉漉的草皮。四周漆黑如墨，唯有极低的天际边缘泛着一抹惨白的光晕，依我暗忖，那想必是破晓黎明即将破土而出的曙光吧。紧接着，白日的记忆如电光石火般在脑海中闪现，我吓得一跃而起弹立在原野上，直到看清那抹微光原来横卧在西方而非东方，不过是那轮正向地平线沉落而去的残月余晖罢了，胸中这才涌起一股难以言表的如释重负之感。我手脚麻利地为两匹坐骑备好鞍鞯，快马加鞭直奔佩拉尔塔家的大庄园而去；抵达庄园近旁后，我小心翼翼地牵引着马匹，遁入紧挨着那条古老破败、近乎被岁月泥沙彻底填平的护壕残迹旁的一簇参天树丛浓荫之中。随后我整个人贴地趴伏在草地上，好更真切地捕捉倾听四下走近的脚步声，静候着德梅特里亚（Demetria）的身影。此时夜色早已跨过了午夜过后：除却夜风中不时传来远处那幽怨凄切、仿若苇管呜咽的夜鸣蝉幽幽悲啼之外，四野听不见哪怕半点人声响动，那哀伤的鸣叫声仿佛世世代代盘踞在此，只为永无休止地悼念佩拉尔塔家族彻底沦丧的昔日荣光。我在冰凉的土地上整整趴伏了半个多小时之久，心头的焦灼伴随着流逝的每一分每一秒急剧滋长，唯恐德梅特里亚在最后关头失约悔诺；就在此时，风中隐隐传来了一阵极轻极细的窃窃私语声。我屏气凝神细细辨别，那声音分明在压低嗓音呼唤着我的名字，声音正是从几码外的一簇高大曼陀罗刺苹果灌木丛后飘出来的。
 “是谁在说话？”我低声回唤道。
 只见拉莫娜（Ramona）那干瘪瘦长的高大身影从杂草丛中缓缓挺直身子，蹑手蹑脚朝我摸索靠近。她整个人因极度的神经紧绷而剧烈颤抖不止，适才生怕将我误认为敌寇而招来枪弹射击，这才不敢贸然靠前。
-“圣母玛利亚在上啊！”她上下牙关直打冷战，好不容易才挤出几句囫囵话来，“这一整宿把老身折腾得心惊胆战！哎呀，老爷，眼下咱们可该如何是好呀？您的营救妙计分明是天衣无缝的万全之策，老身初次听闻时便深信定是天上的天使下凡附在您耳畔指点的；偏偏我家女主人这会儿死活不肯挪窝动弹了！她的一应行囊细软早已收拾周全——换洗衣裳、盘缠现银、金银首饰样样齐备；过去整整一个时辰里，我和老桑托斯磨破了嘴皮子劝她动身，可任凭怎么劝也无济于事。她死活不肯出来面见您啊，老爷。”
+“圣母玛利亚在上啊！”她上下牙关直打冷战，好不容易才挤出几句囫囵话来，“这一整宿把老身折腾得心惊胆战！哎呀，老爷，眼下咱们可该如何是好呀？您的营救妙计分明是天衣无缝的万全之策，老身初次听闻时便深信定是天上的天使下凡附在您耳畔指点的；偏偏我家女主人这会儿死活不肯挪窝动弹了！她的一应行囊细软早已收拾周全——换洗衣裳、盘缠现银、金银首饰样样齐备；过去整整一小时里，我和老桑托斯磨破了嘴皮子劝她动身，可任凭怎么劝也无济于事。她死活不肯出来面见您啊，老爷。”
 “唐·希拉里奥（Don Hilario）眼下可在宅院里头？”
 “不在，他外出吃酒去了——天底下哪还有比这更千载难逢的良机呢？可任凭怎么劝也是白搭，她整个人早已吓破了胆彻底灰了心，横竖不肯挪步。她就那么一个人缩在闺房里哭得死去活来，嘴里翻来覆去只念叨着她再也没脸面抬头见您的尊容了。”
 “快去告诉她，我已然牵着备好的两匹战马在林间静候她了。”我说。
@@ -4281,7 +4317,7 @@ She was trembling with apprehension and nestled close to me; while we both liste
 “千真万确，我绝无半句虚言相欺。而如今你大可将一切恐惧彻底抛诸脑后了，德梅特里亚，皆因你此刻已然完完全全直视了我的面庞，而你并没有化作僵死的顽石啊。”
 她的面颊霎时间飞掠起两团绯红的云霞；但这一回她未曾再试图遮掩面孔，皆因就在这千钧一发的节骨眼上，宅门外的院落空地上冷不丁传来了由远及近、清脆急促的马蹄声响。
 “圣母玛利亚保佑，救救咱们吧！”她吓得魂飞魄散失声尖叫起来，“是唐·希拉里奥（Don Hilario）回来了。”
-我以迅雷不及掩耳之势一口吹灭了屋内那一根（1支）残烛的昏黄微光。“万万莫慌，休要惊恐，”我贴着她耳畔低语道，“且等四下归于寂静、待他回房安歇入睡之后，咱们便从容逃之夭夭。”
+我以迅雷不及掩耳之势一口吹灭了屋内那一根残烛的昏黄微光。“万万莫慌，休要惊恐，”我贴着她耳畔低语道，“且等四下归于寂静、待他回房安歇入睡之后，咱们便从容逃之夭夭。”
 她因极度的惶恐而瑟瑟发抖，整个人宛如惊弓之鸟般紧紧依偎蜷缩在我的怀抱之中；我们二人屏息凝神侧耳倾听，清晰地听闻唐·希拉里奥在门外卸下马鞍，随后脚步轻浮、嘴里得意洋洋吹着轻佻的小调口哨，慢悠悠踱回了他自己的厢房之中。
 “眼下他已然闭门关锁歇下了，”我附耳低语道，“不出几分钟工夫便会酣然大睡。每逢你忆起那个将你的岁月摧残成无间地狱、教你只要瞧见他踱步靠近便吓得浑身哆嗦的恶棍之际，难道你心头还不庆幸我赶来将你解救逃离苦海吗？”
 “理查德，若非顾忌一桩心病，今夜我便是粉身碎骨也千情万愿随你远走高飞。可经历了昨日那番荒唐求亲之后，你当真以为日后我还有何颜面去直面你那位明媒正娶的结发妻子吗？”
@@ -4301,11 +4337,11 @@ I gladly let him assist Demetria to her seat on the sidesaddle, for that was per
 
 “所有这些在你的心头翻江倒海的猜忌与惊恐，全不过是捕风捉影的虚妄幻影，稍加清风吹拂便会如蓟花冠毛般消散得无影无踪。既然你已向我袒露了如此深沉的心迹，德梅特里亚，我也有一桩长久以来盘踞在我心底深处的困惑，愿坦诚向你全盘托出。”
 “究竟是何事，理查德，快快告诉我吧？”她神情极尽温柔地呢喃道。
-“请你务必信我，德梅特里亚，在此之前我从未察觉出你竟对我萌生了男女爱恋之情。你的言谈举止间从未流露出半点端倪，否则我早就一五一十向你讲明我过往的一应底细了。我此前一直坚信，你待我不过是一位可以推心置腹、托付性命的至交挚友。倘若我自始至终大错特错了，德梅特里亚，倘若你的芳心里当真深埋着一团炽烈的炽热爱火，那我此生都不得不为此痛彻心扉长吁短叹，皆因我竟成了带给你无尽终生凄苦的始作俑者。难道你便不肯将心扉彻底敞开，坦坦荡荡告诉我你心底最真实的感触么？”
+“请你务必信我，德梅特里亚，在此之前我从未察觉出你竟对我萌生了男女爱恋之情。你的言谈举止间从未流露出半点端倪，否则我早就一五一十向你讲明我过往的一应底细了。我此前一直坚信，你待我不过是一位可以推心置腹、托付性命的至交挚友。倘若我自始至终大错特错了，德梅特里亚，倘若你的芳心里当真深埋着一团炽热的爱火，那我此生都不得不为此痛彻心扉长吁短叹，皆因我竟成了带给你无尽终生凄苦的始作俑者。难道你便不肯将心扉彻底敞开，坦坦荡荡告诉我你心底最真实的感触么？”
 她默默无言地捧起我的手抚摩良久，随后轻声答复道：“依我暗忖，你的话是对的，理查德。兴许我生来便不像凡俗间的其他女子那般，懂得什么是轰轰烈烈的炽热烈火。我只觉着——我心里明明白白知晓你是我命中的知己挚友。能依偎在你的身侧，就宛如在酷热焦渴、寸草不生的荒野绝境中，寻得了一株参天绿树投下的清凉浓荫。我曾痴痴地暗想，设若能永远安坐在这片绿荫之下，将过往那些血泪斑斑的苦涩岁月彻底遗忘干净，该是何等惬意甘甜的美事啊。然而，理查德，只要你肯生生世世做我最亲的挚友——做我休戚与共的亲手足兄长，我便心满意足死而无憾了，而我这条命途多舛的残生也终将焕发出全然不同的光彩。”
 “德梅特里亚，你这番话教我何等心花怒放啊！快走吧，那条毒蛇此刻已然沉入梦乡，且由得咱们蹑足潜踪溜之大吉，留他独自在恶魔的噩梦里挣扎去吧。但愿苍天有眼，有朝一日能赐我重返此地的良机，教我抬起脚跟狠狠踩碎他的蛇头。”
 说罢，我将那条宽大的羊毛披肩仔细裹紧她的娇躯，牵引着她轻移莲步潜步走出房门，片刻工夫之后我们便同守候在战马近旁、望眼欲穿的老桑托斯汇合在一处。
-我欣然由得老桑托斯毕恭毕敬搀扶着德梅特里亚稳稳跨坐上那具女式侧鞍，皆因这兴许是他此生能够为自家女主人亲自尽忠奉上的最后一次效劳了。可怜的老汉显然早已老泪纵横，连嗓音都被哭得沙哑哽咽不成声调。在扬鞭策马之前，我顺手在撕下的一张碎纸片上草草写下了我在蒙得维的亚（Montevideo）的落脚寓所地址，郑重叮嘱他务必将纸条秘密呈递给唐·弗洛伦蒂诺·布兰科（Don Florentino Blanco），烦请他在接下来的两三天（2到3天）光景里无论如何修书一封送抵城中，向我通报唐·希拉里奥在庄园里的一举一动与风吹草动。随后我们轻轻催动马蹄，无声无息小跑过柔软湿润的草地，约莫半个小时（0.5小时）之后，便顺畅切入了从罗查（Rocha）直贯蒙得维的亚的官道大路。
+我欣然由得老桑托斯毕恭毕敬搀扶着德梅特里亚稳稳跨坐上那具女式侧鞍，皆因这兴许是他此生能够为自家女主人亲自尽忠奉上的最后一次效劳了。可怜的老汉显然早已老泪纵横，连嗓音都被哭得沙哑哽咽不成声调。在扬鞭策马之前，我顺手在撕下的一张碎纸片上草草写下了我在蒙得维的亚（Montevideo）的落脚寓所地址，郑重叮嘱他务必将纸条秘密呈递给唐·弗洛伦蒂诺·布兰科（Don Florentino Blanco），烦请他在接下来的两三天光景里无论如何修书一封送抵城中，向我通报唐·希拉里奥在庄园里的一举一动与风吹草动。随后我们轻轻催动马蹄，无声无息小跑过柔软湿润的草地，约莫半个小时之后，便顺畅切入了从罗恰（Rocha）直贯蒙得维的亚的官道大路。
 
 ===Original===
 
@@ -4314,8 +4350,8 @@ This we followed till daylight, scarcely pausing once from our swift gallop, and
 
 ===Chinese===
 
-我们沿着这条康庄大道一路狂奔直到东方泛白，中途几乎未曾让四蹄飞扬的快马放缓过半次飞驰的缰绳；在穿行于这片于我而言全然陌生的幽暗旷野的整段夜奔途中，我不下有一百次（100次）在心底默默祈福赞叹那个狡黠刁钻的小狐狸精克莱塔（Cleta）；皆因放眼全天下的牲畜，再也找不出一头比这匹驮着我同伴的其貌不扬的杂毛骝马更为沉稳可靠、四蹄如磐石般稳健的神物了，待到我们在晨曦惨白微光的沐浴下收缰勒马之际，这畜生的精气神竟宛如我们初初扬鞭启程时一般矫健昂扬。随后我们毅然决然脱离了平坦宽阔的官道大道，折向西北方向斜穿过人迹罕至的旷野荒原，策马飞奔了约莫八九英里（8到9英里）的崎岖路程，皆因我急于彻底远离众目睽睽的官道驿路，远离那些沿着大路奔波且惯于刺探隐私、饶舌多嘴的闲杂人等。上午十一时左右（11点左右），我们在一处偏僻的简陋牧舍（rancho）草草用了早饭，随后重整鞍鞯继续赶路，直到我们抵达了一片蜿蜒掩映在一座座起伏丘陵斜坡之上的稀疏荆棘树林。这是一处人迹罕至、恍若世外桃源般的幽僻绝境，溪涧甘泉清洌，草场水草丰美可供战马大快朵颐，茂密的树荫更是赐予我们难能可贵的遮阳庇护；于是我们卸下马鞍，任由马儿在青草丛中散漫啃食充饥，我们二人则背倚着一株参天古木那壮实伟岸的树干并肩坐下休整。从我们隐匿歇脚的这片浓荫庇护所放眼远眺，整座原野那壮丽辽阔的锦绣山河尽收眼底，那正是我们整个清晨并辔疾驰飞跨过的茫茫大地，向着我们身后的远方绵延铺展了整整好几里格；我一边点燃雪茄悠然吞吐着烟圈，一边同我身旁的同伴轻声攀谈，引着她流连欣赏这片沉浸在灿烂阳光下的壮阔原野胜景。
-“你知道吗，德梅特里亚，”我说，“待到严冬漫长寒冷的漫漫长夜降临、待到我有大把充裕闲暇的光阴之际，我打定主意要将我在乌拉圭东岸（Banda Orientál）这一路颠沛流离的漫游经历撰写成一部波澜壮阔的传奇青史，我打算将这本大作命名为《紫色国土》（The Purple Land）；皆因对于这样一个世代被她亲生骨肉的鲜血所浸透染红的悲情国度而言，世间又有哪一个名号能比这更贴切传神呢？往后你自然是无缘捧读此书的了，皆因我必定会用全英文著述此书，且纯粹是为了在遥远的未来取悦我自己的膝下儿女——倘若有朝一日我真能儿女绕膝的话——待到他们幼小稚嫩的道德心智胃囊已然长成，足以消化除却母乳之外的坚实精神食粮之时。但你在这部传奇巨著里必定将占据举足轻重的显赫篇章，德梅特里亚，皆因在这最后的逃亡岁月里，你我早已成为了彼此生命中不可或缺的至亲手足。兴许整部巨著的终曲最后一章，便将原原本本记录下眼下这场你我二人并辔狂奔的荒野大逃亡——记录下我们如何从希拉里奥那个阴魂不散的恶煞魔掌中奋勇挣脱出来，奔向远在崇山峻岭与重重密林之外、远在苍穹地平线那抹蔚蓝轮廓尽头的神圣世外桃源。”
+我们沿着这条康庄大道一路狂奔直到东方泛白，中途几乎未曾让四蹄飞扬的快马放缓过半次飞驰的缰绳；在穿行于这片于我而言全然陌生的幽暗旷野的整段夜奔途中，我不下有一百次在心底默默祈福赞叹那个狡黠刁钻的小狐狸精克莱塔（Cleta）；皆因放眼全天下的牲畜，再也找不出一头比这匹驮着我同伴的其貌不扬的杂毛骝马更为沉稳可靠、四蹄如磐石般稳健的神物了，待到我们在晨曦惨白微光的沐浴下收缰勒马之际，这畜生的精气神竟宛如我们初初扬鞭启程时一般矫健昂扬。随后我们毅然决然脱离了平坦宽阔的官道大道，折向西北方向斜穿过人迹罕至的旷野荒原，策马飞奔了约莫八九英里的崎岖路程，皆因我急于彻底远离众目睽睽的官道驿路，远离那些沿着大路奔波且惯于刺探隐私、饶舌多嘴的闲杂人等。上午十一点左右，我们在一处偏僻的简陋牧舍（rancho）草草用了早饭，随后重整鞍鞯继续赶路，直到我们抵达了一片蜿蜒掩映在一座座起伏丘陵斜坡之上的稀疏荆棘树林。这是一处人迹罕至、恍若世外桃源般的幽僻绝境，溪涧甘泉清洌，草场水草丰美可供战马大快朵颐，茂密的树荫更是赐予我们难能可贵的遮阳庇护；于是我们卸下马鞍，任由马儿在青草丛中散漫啃食充饥，我们二人则背倚着一株参天古木那壮实伟岸的树干并肩坐下休整。从我们隐匿歇脚的这片浓荫庇护所放眼远眺，整座原野那壮丽辽阔的锦绣山河尽收眼底，那正是我们整个清晨并辔疾驰飞跨过的茫茫大地，向着我们身后的远方绵延铺展了整整好几里格；我一边点燃雪茄悠然吞吐着烟圈，一边同我身旁的同伴轻声攀谈，引着她流连欣赏这片沉浸在灿烂阳光下的壮阔原野胜景。
+“你知道吗，德梅特里亚，”我说，“待到严冬漫长寒冷的漫漫长夜降临、待到我有大把充裕闲暇的光阴之际，我打定主意要将我在东岸区（Banda Orientál）这一路颠沛流离的漫游经历撰写成一部波澜壮阔的传奇青史，我打算将这本大作命名为《紫色国土》（The Purple Land）；皆因对于这样一个世代被她亲生骨肉的鲜血所浸透染红的悲情国度而言，世间又有哪一个名号能比这更贴切传神呢？往后你自然是无缘捧读此书的了，皆因我必定会用全英文著述此书，且纯粹是为了在遥远的未来取悦我自己的膝下儿女——倘若有朝一日我真能儿女绕膝的话——待到他们幼小稚嫩的道德心智胃囊已然长成，足以消化除却母乳之外的坚实精神食粮之时。但你在这部传奇巨著里必定将占据举足轻重的显赫篇章，德梅特里亚，皆因在这最后的逃亡岁月里，你我早已成为了彼此生命中不可或缺的至亲手足。兴许整部巨著的终曲最后一章，便将原原本本记录下眼下这场你我二人并辔狂奔的荒野大逃亡——记录下我们如何从希拉里奥那个阴魂不散的恶煞魔掌中奋勇挣脱出来，奔向远在崇山峻岭与重重密林之外、远在苍穹地平线那抹蔚蓝轮廓尽头的神圣世外桃源。”
 
 ===Original===
 
@@ -4329,7 +4365,7 @@ After sleeping for about two hours she woke with a start, and was greatly distre
 “皆因一旦咱们顺顺当当抵达了国都首府，我深信——我料想——确切地说，我心知肚明——”
 我喉头微微一哽，迟疑着不知该不该当面挑明：待到进城之后，我恐怕必须在第一时间内启程彻底逃离这片国度了；然而她并未催促我继续往下说，当我侧过头打量她之际，这才察觉到她早已倚着树干沉沉熟睡了过去。
 可怜的德梅特里亚，整整一宿她都处于神经高度紧绷的惊恐梦魇之中，一路上甚至吓得不敢停下马蹄歇息哪怕半刻，而直到此时此刻，深入骨髓的极度困倦终于将她整个人彻底压垮了。她倚靠着坚硬树干的睡姿看起来极不舒服且摇摇欲坠，于是我小心翼翼地伸手揽过她的臻首，引着她的侧脸极其轻柔地枕靠在我的肩头之上，顺手将她头上的黑纱轻纱（mantilla）轻轻拉下半截遮挡住她阖上的双眸，好任由她继续安稳沉入梦乡。正午那刺目清冽的炽烈阳光，将她那张沉睡的面容映衬得异样憔悴、苍白如纸；凝神注视着她熟睡中的容颜，忆起漫长岁月里她所饱尝吞咽的无穷凄风苦雨与无边惊恐，直到最后这一场无辜由我一手引发的诛心剧痛，我不由得只觉着眼眶阵阵发热发酸，被无边的慈悲同情浸润得一片模糊。
-在香甜的酣睡中沉睡了约莫两个小时（2小时左右）之后，她冷不丁一个激灵惊醒了过来；当她猛然意识到自己竟由我这般用肩膀支撑庇护着安睡了如此漫长的光景时，她顿时显得难为情且局促不安极了。然而历经了这一场沁人心脾的深沉安眠之后，整个人仿佛脱胎换骨般焕发出了截然不同的崭新气象。不仅深入骨髓的疲惫劳顿一扫而空，就连那些如影随形噬咬心扉的惊恐梦魇也几乎烟消云散了。正所谓从危险这株带刺的荨麻丛中，她亲手采撷下了安全这朵芬芳的娇艳之花，而眼下她终于能够由衷沉浸在重获新生的喜悦之中，周身充盈着蓬勃的崭新生命活力与高昂意气。这久违的无拘无束的自由之风与荒野驰骋，伴随着沿途走马灯般流转变换的壮丽山川，对她的身心同样产生了脱胎换骨的提振功效。一抹鲜活娇嫩的红晕悄然飞上了她往昔苍白如纸的面颊；那些铭刻着焦灼岁月与无眠长夜的浓重青紫淤痕渐渐褪去；她展颜绽放出灿烂的浅笑，周身洋溢着灵动欢畅的生机，以至于在漫长而遥远的逃亡征程之中，不论是在正午浓荫下的并肩小憩，还是在碧绿如茵的松软草场上的策马奔驰，我身旁再也寻不出比德梅特里亚更令人赏心悦目、如沐春风的良伴了。目睹她身上发生的这番惊人蜕变，常教我情不自禁联想起老桑托斯当年那番动情的心声，忆起他痛陈哀伤摧残红颜之残酷，预言换一种温存天地便能将他的女主人塑造成“万千佳人中的解语名花”。令人宽慰的是，她对我的一片眷恋深情，归根结底确乎纯粹是一份不掺杂欲念的圣洁亲情与依恋。然而，到了逃亡的终点站，我又究竟该如何安置安顿她的去向呢？皆因我心知肚明，我的妻子正心急如焚、迫不及待想要在毫无延宕的前提下立刻动身返回她自己的故土家园；然而在我看来，设若将孤苦无依的可怜德梅特里亚独自一人撇弃在一群举目无亲的陌生人海之中，未免太过冷酷残忍了。眼见她的心境与精神已然好转恢复得这般明媚欢畅，我终于按捺不住，试探着同她商榷探讨起这桩关乎终身去向的要紧事来。
+在香甜的酣睡中沉睡了约莫两个小时之后，她冷不丁一个激灵惊醒了过来；当她猛然意识到自己竟由我这般用肩膀支撑庇护着安睡了如此漫长的光景时，她顿时显得难为情且局促不安极了。然而历经了这一场沁人心脾的深沉安眠之后，整个人仿佛脱胎换骨般焕发出了截然不同的崭新气象。不仅深入骨髓的疲惫劳顿一扫而空，就连那些如影随形噬咬心扉的惊恐梦魇也几乎烟消云散了。正所谓从危险这株带刺的荨麻丛中，她亲手采撷下了安全这朵芬芳的娇艳之花，而眼下她终于能够由衷沉浸在重获新生的喜悦之中，周身充盈着蓬勃的崭新生命活力与高昂意气。这久违的无拘无束的自由之风与荒野驰骋，伴随着沿途走马灯般流转变换的壮丽山川，对她的身心同样产生了脱胎换骨的提振功效。一抹鲜活娇嫩的红晕悄然飞上了她往昔苍白如纸的面颊；那些铭刻着焦灼岁月与无眠长夜的浓重青紫淤痕渐渐褪去；她展颜绽放出灿烂的浅笑，周身洋溢着灵动欢畅的生机，以至于在漫长而遥远的逃亡征程之中，不论是在正午浓荫下的并肩小憩，还是在碧绿如茵的松软草场上的策马奔驰，我身旁再也寻不出比德梅特里亚更令人赏心悦目、如沐春风的良伴了。目睹她身上发生的这番惊人蜕变，常教我情不自禁联想起老桑托斯当年那番动情的心声，忆起他痛陈哀伤摧残红颜之残酷，预言换一种温存天地便能将他的女主人塑造成“万千佳人中的解语名花”。令人宽慰的是，她对我的一片眷恋深情，归根结底确乎纯粹是一份不掺杂欲念的圣洁亲情与依恋。然而，到了逃亡的终点站，我又究竟该如何安置安顿她的去向呢？皆因我心知肚明，我的妻子正心急如焚、迫不及待想要在毫无延宕的前提下立刻动身返回她自己的故土家园；然而在我看来，设若将孤苦无依的可怜德梅特里亚独自一人撇弃在一群举目无亲的陌生人海之中，未免太过冷酷残忍了。眼见她的心境与精神已然好转恢复得这般明媚欢畅，我终于按捺不住，试探着同她商榷探讨起这桩关乎终身去向的要紧事来。
 
 ===Original===
 
@@ -4339,7 +4375,7 @@ In the department of Canelones, about six leagues from Montevideo, I found the h
 ===Chinese===
 
 起初听闻此言，她的神色不免掠过一丝黯然神伤，但很快她便重振旗鼓鼓起勇气，苦苦乞求允许她跟随我们夫妻二人一同远渡重洋、前往布宜诺斯艾利斯（Buenos Aires）。对于如今的她而言，再次沦为形单影只的孤家寡人是断断无法忍受的酷刑折磨，皆因在蒙得维的亚孤城之中她根本没有哪怕半个推心置腹的私交挚友，而他们佩拉尔塔家族往昔在政坛上的故旧党羽，要么早已流亡海外客死异乡，要么便是隐姓埋名过着深居简出的隐遁岁月。只要能横渡浩瀚拉普拉塔河的滔滔江水，她便能同真正的知己挚友朝夕相伴，且好歹能在相当长一段岁月里彻底避开那个教她闻风丧胆的死敌魔爪。这番提议听起来无疑切实可行且合情合理至极，极大地卸下了我心头沉重如山的千斤重担，纵然从长远来看，这不过是将我面临的棘手难题暂且往后推延了一段时日罢了。
-在距离蒙得维的亚约莫六里格（6里格）开外的卡内洛内斯（Canelones）省辖区境内，我寻得了一位名叫巴克（Barker）的同胞老乡的庄园宅邸；这位老兄在当地扎根生活了漫长岁月，膝下已然儿女成群。午后时分我们策马赶抵他的大庄园（estancia），眼见德梅特里亚在这一趟翻山越岭的长途跋涉下早已疲惫不堪、身子骨快要散了架，我便冒昧恳请巴克先生（Mr. Barker）容留我们在此借宿打尖一宿。我们这位东道主为人极尽热情爽朗周到，绝不问东问西打探任何令人尴尬的隐秘私事，在宾主尽欢推杯换盏闲聊了几个小时（数小时）之后，彼此便宛如多年未见的莫逆之交一般亲密无间了；于是我趁着闲暇悄悄将他拉到一旁，将德梅特里亚那段血泪斑斑的坎坷身世原原本本向他交了实底。正如所有古道热肠、侠肝义胆的硬汉那般，这位仁兄听罢毫不犹豫当场慨然应允，承诺将德梅特里亚安稳藏匿庇护在他的大宅之中，直到我们在蒙得维的亚将一应手续打点停当为止；面对这等雪中送炭的慷慨庇护，我们二人自然欣喜若狂、满怀感激地一口答应了下来。
+在距离蒙得维的亚约莫六里格开外的卡内洛内斯（Canelones）省辖区境内，我寻得了一位名叫巴克（Barker）的同胞老乡的庄园宅邸；这位老兄在当地扎根生活了漫长岁月，膝下已然儿女成群。午后时分我们策马赶抵他的大庄园（estancia），眼见德梅特里亚在这一趟翻山越岭的长途跋涉下早已疲惫不堪、身子骨快要散了架，我便冒昧恳请巴克先生（Mr. Barker）容留我们在此借宿打尖一宿。我们这位东道主为人极尽热情爽朗周到，绝不问东问西打探任何令人尴尬的隐秘私事，在宾主尽欢推杯换盏闲聊了几个小时之后，彼此便宛如多年未见的莫逆之交一般亲密无间了；于是我趁着闲暇悄悄将他拉到一旁，将德梅特里亚那段血泪斑斑的坎坷身世原原本本向他交了实底。正如所有古道热肠、侠肝义胆的硬汉那般，这位仁兄听罢毫不犹豫当场慨然应允，承诺将德梅特里亚安稳藏匿庇护在他的大宅之中，直到我们在蒙得维的亚将一应手续打点停当为止；面对这等雪中送炭的慷慨庇护，我们二人自然欣喜若狂、满怀感激地一口答应了下来。
 
 ## XXVIII Goodbye to the Purple Land / 第二十八章 别了，紫色国土
 ===Original===
@@ -4351,10 +4387,10 @@ When I at length reached the little suburban retreat of my aunt (by marriage), P
 
 ===Chinese===
 
-此后不久，我便轻车熟路折回了蒙得维的亚（Montevideo）。当我向德梅特里亚（Demetria）依依惜别之际，她显得极不舍得同我分开，将我的手紧紧攥在她的掌心之中久久不肯松开。平生大概还是头一遭，她即将被独自留在举目无亲的全然陌生的人家之中，而过去这些天里我们朝夕相处甘苦与共，离别关头她对我难免生出几分依恋不舍，倒也合情合理。我再次紧握了握她的手，温言勉励她务必鼓起勇气，叮嘱她用不了两三天（2到3天）光景一切苦难与凶险都将烟消云散；然而即便如此，她依旧迟迟不肯松手。这份恋恋不舍的深情款款固然教我心头大为感动，亦教我平添了几分自豪，但眼下未免有些不合时宜，皆因我心急如焚迫不及待想要纵马启程进城。片刻之后，她垂首打量着自己周身那一袭破旧褪色的寒酸布裙，轻声细语道：“理查德（Richard），设若我必须在此隐匿避难直到登船同你汇合，那届时我岂不是只能穿着这身寒碜邋遢的旧衣裳去拜见尊夫人了么？”
+此后不久，我便轻车熟路折回了蒙得维的亚（Montevideo）。当我向德梅特里亚（Demetria）依依惜别之际，她显得极不舍得同我分开，将我的手紧紧攥在她的掌心之中久久不肯松开。平生大概还是头一遭，她即将被独自留在举目无亲的全然陌生的人家之中，而过去这些天里我们朝夕相处甘苦与共，离别关头她对我难免生出几分依恋不舍，倒也合情合理。我再次紧握了握她的手，温言勉励她务必鼓起勇气，叮嘱她用不了两三天光景一切苦难与凶险都将烟消云散；然而即便如此，她依旧迟迟不肯松手。这份恋恋不舍的深情款款固然教我心头大为感动，亦教我平添了几分自豪，但眼下未免有些不合时宜，皆因我心急如焚迫不及待想要纵马启程进城。片刻之后，她垂首打量着自己周身那一袭破旧褪色的寒酸布裙，轻声细语道：“理查德（Richard），设若我必须在此隐匿避难直到登船同你汇合，那届时我岂不是只能穿着这身寒碜邋遢的旧衣裳去拜见尊夫人了么？”
 “哎呀，原来你在为了这档子事犯愁啊，德梅特里亚！”我忍不住哑然失笑失声惊呼起来。
 我当即把我们那位热心肠的女东道主唤进屋内，将这桩关乎颜面的重大心事向她交代清楚；女主人听罢毫不含糊，当即自告奋勇应承亲自进一趟蒙得维的亚城，替她置办全套齐整体面的新行头——这等细微关窍我此前压根未曾顾及，然而显而易见，这心结早已在德梅特里亚心头沉甸甸盘踞了良久。
-当我终于赶抵我那位（姻亲）姨妈在城郊僻静幽雅的小宅院时，我和帕基塔（Paquíta）简直高兴得宛如两个彻底失心疯的狂人一般，历经这番漫长坎坷的生离死别之后骤然重逢，胸中的狂喜之情简直无可名状。久别多日我未曾收到过她的一字片纸，而我鸿雁传书寄出的二十来封（20来封）厚厚家信里，辗转投递到她手里的也不过两三封（2到3封）罢了，于是我们心头积攒了上万个（10000个）滔滔不绝的问题急待发问，有着千言万语急待倾吐交代。她宛如看不够似的一遍又一遍深情凝视着我的面庞，对我晒成古铜色的黝黑肌肤和我嘴唇上蓄起的一撇威风凛凛的浓密胡髭赞不绝口；而我可怜的小心肝娇妻呢，面容虽透着少有的苍白柔弱，却依旧娇艳绝伦不可方物，教我暗自惊诧错愕：在坐拥这等倾城绝色之后，漫游途中我怎会一度觉着其他凡俗女子哪怕称得上姿色尚可呢。我将自己这一路的离奇历险巨细靡遗向她原原本本倾囊相告，唯独隐瞒过滤掉了几桩恪守骑士荣誉而断不可对外泄露的闺阁私密。
+当我终于赶抵我那位（姻亲）姨妈在城郊僻静幽雅的小宅院时，我和帕基塔（Paquíta）简直高兴得宛如两个彻底失心疯的狂人一般，历经这番漫长坎坷的生离死别之后骤然重逢，胸中的狂喜之情简直无可名状。久别多日我未曾收到过她的一字片纸，而我鸿雁传书寄出的二十来封厚厚家信里，辗转投递到她手里的也不过两三封罢了，于是我们心头积攒了上万个滔滔不绝的问题急待发问，有着千言万语急待倾吐交代。她宛如看不够似的一遍又一遍深情凝视着我的面庞，对我晒成古铜色的黝黑肌肤和我嘴唇上蓄起的一撇威风凛凛的浓密胡髭赞不绝口；而我可怜的小心肝娇妻呢，面容虽透着少有的苍白柔弱，却依旧娇艳绝伦不可方物，教我暗自惊诧错愕：在坐拥这等倾城绝色之后，漫游途中我怎会一度觉着其他凡俗女子哪怕称得上姿色尚可呢。我将自己这一路的离奇历险巨细靡遗向她原原本本倾囊相告，唯独隐瞒过滤掉了几桩恪守骑士荣誉而断不可对外泄露的闺阁私密。
 
 ===Original===
 
@@ -4365,8 +4401,8 @@ For a moment this intelligence dismayed me. Luckily, Paquíta was out of the hou
 ===Chinese===
 
 因此，当我向她娓娓道来我在佩拉尔塔大庄园（estancia Peralta）做客借宿的奇闻轶事之际，我守口如瓶，未曾吐露半句有违德梅特里亚信任托付的话语；同样我也觉着压根毫无必要向她招认关于克莱塔（Cleta）那个刁钻古怪小妖精的荒唐小插曲；结果帕基塔对我在这场风波里自始至终所展现出的堂堂骑士君子操守大为欢喜赞赏，甚至迫不及待张开双臂要将德梅特里亚拥入怀中视作亲姐妹相待。
-然而我返回蒙得维的亚还不足二十四小时（24小时），罗查丘陵（Lomas de Rocha）杂货铺掌柜飞鸽传书送来的一封急信，便全然印证了我将德梅特里亚安置在远离城郭的乡野是何等明智周全的审慎之举。信中火急火燎通报我：唐·希拉里奥（Don Hilario）早已心明眼亮，猜出正是我横插一杠、强行拐跑了他那位失心疯老东家的千金小姐；而当他查实就在我告辞离去的那一天，一个与我体貌特征丝毫不差的英挺汉子在左近买下了一匹骏马和一具女式侧鞍、且在夜半三更并辔策马直奔庄园折返之际，他心头最后一丝疑窦便彻底荡然无存了。我那位通报信讯的挚友严厉告诫我：唐·希拉里奥脚程极快，甚至可能抢在这封密信送达之前便已然杀入了蒙得维的亚城内，不仅如此，这恶棍还设法刺探掌握了我曾卷入近期白党叛乱的风声把柄，必定会毫不留情将这些罪证呈递给官府衙门，借官军之手将我缉拿归案投入大牢，随后他便能顺理成章、毫不费力地威逼胁迫德梅特里亚乖乖屈从跟他折返老庄园去了。
-初初闻听这等大祸临头的凶讯，一时间真教我心惊胆战乱了方寸。万幸的是，信使叩门之际帕基塔恰好外出未在寓所，唯恐她折返回家撞见我这副心惊肉跳的惶恐失态模样，我当机立断拔腿冲出门去；随后我鬼祟地穿行在荒僻狭窄的偏僻后街与阴暗小巷之中，战战兢兢四下张望警惕，唯恐迎头撞上荷枪实弹的官府鹰犬爪牙，一路仓皇逃出了城门关隘。那一刻我心头唯一的执念，便是尽快遁入一处稳妥安全的绝密避难所，好教我平心静气从容权衡眼下的危局，竭尽所能谋划出一条挫败反制唐·希拉里奥阴谋的制胜良策——这个阴险的家伙显然比我料想的要机敏老辣得多。正当我蜷缩在距离城池约莫一英里（1英里）开外的一处仙人掌树篱阴凉下沉思之际，脑海中走马灯般闪现过无数条应对方案，最终依照我平生久经沙场考验的一贯铁律，我毅然决然采纳了其中最为大胆冒险的一条绝策——那便是光明正大昂首阔步折回蒙得维的亚城，公开向大英帝国领事馆寻求我堂堂母邦的官方庇护。唯一的凶险顾虑在于，设若在进城的半道上不幸被巡捕捕获就擒，帕基塔必将陷入万劫不复的绝望痛苦之中，而德梅特里亚的潜逃大计也将随之彻底功亏一篑。
+然而我返回蒙得维的亚还不足二十四小时，罗恰丘陵（Lomas de Rocha）杂货铺掌柜飞鸽传书送来的一封急信，便全然印证了我将德梅特里亚安置在远离城郭的乡野是何等明智周全的审慎之举。信中火急火燎通报我：唐·希拉里奥（Don Hilario）早已心明眼亮，猜出正是我横插一杠、强行拐跑了他那位失心疯老东家的千金小姐；而当他查实就在我告辞离去的那一天，一个与我体貌特征丝毫不差的英挺汉子在左近买下了一匹骏马和一具女式侧鞍、且在夜半三更并辔策马直奔庄园折返之际，他心头最后一丝疑窦便彻底荡然无存了。我那位通报信讯的挚友严厉告诫我：唐·希拉里奥脚程极快，甚至可能抢在这封密信送达之前便已然杀入了蒙得维的亚城内，不仅如此，这恶棍还设法刺探掌握了我曾卷入近期白党叛乱的风声把柄，必定会毫不留情将这些罪证呈递给官府衙门，借官军之手将我缉拿归案投入大牢，随后他便能顺理成章、毫不费力地威逼胁迫德梅特里亚乖乖屈从跟他折返老庄园去了。
+初初闻听这等大祸临头的凶讯，一时间真教我心惊胆战乱了方寸。万幸的是，信使叩门之际帕基塔恰好外出未在寓所，唯恐她折返回家撞见我这副心惊肉跳的惶恐失态模样，我当机立断拔腿冲出门去；随后我鬼祟地穿行在荒僻狭窄的偏僻后街与阴暗小巷之中，战战兢兢四下张望警惕，唯恐迎头撞上荷枪实弹的官府鹰犬爪牙，一路仓皇逃出了城门关隘。那一刻我心头唯一的执念，便是尽快遁入一处稳妥安全的绝密避难所，好教我平心静气从容权衡眼下的危局，竭尽所能谋划出一条挫败反制唐·希拉里奥阴谋的制胜良策——这个阴险的家伙显然比我料想的要机敏老辣得多。正当我蜷缩在距离城池约莫一英里开外的一处仙人掌树篱阴凉下沉思之际，脑海中走马灯般闪现过无数条应对方案，最终依照我平生久经沙场考验的一贯铁律，我毅然决然采纳了其中最为大胆冒险的一条绝策——那便是光明正大昂首阔步折回蒙得维的亚城，公开向大英帝国领事馆寻求我堂堂母邦的官方庇护。唯一的凶险顾虑在于，设若在进城的半道上不幸被巡捕捕获就擒，帕基塔必将陷入万劫不复的绝望痛苦之中，而德梅特里亚的潜逃大计也将随之彻底功亏一篑。
 
 ===Original===
 
@@ -4375,8 +4411,8 @@ At this speech we all laughed; then when I had pocketed the paper, which bore th
 
 ===Chinese===
 
-正当我陷于这番焦灼思绪之际，一辆紧闭车窗的四轮双马马车慢悠悠从我眼皮底下驶过，驾车的车夫瞧着醉醺醺步伐不稳，正一路朝城门方向趿拉前行。我当机立断从藏身的灌木丛里阔步走出，挥手拦停了马车，当场开价两块钱（2美元）现银雇他火速送我前往英国领事馆（British Consulate）。这原是一辆体面人家的私家包车，但这白捡的两块钱（2美元）横财深深打动了那贪杯的醉车夫，于是收下我预先支付的现银车资后，他便痛快闪身由我钻进了车厢；我紧紧拉上车窗帘幔，后背深陷在厚实的软垫靠背里，马车疾驰如飞，舒舒服服将我径直送抵了这座安全的避难官署。我阔步走进展厅拜会了英国领事先生，向他当面编排了一出专门量身定做的曲折故事——巧妙地将九分真话同少许谎言糅合交织在一处——声称我此前在乡间遭逢白党（Blanco）乱军非法武力拘禁、强征入伍充当叛兵马前卒，好不容易历经九死一生从叛匪魔窟中虎口脱险逃奔蒙得维的亚，如今竟惊愕万分地风闻当地官府衙门正欲以莫须有罪名将我抓捕问罪。领事先生随口向我盘问了几个枝节，细细勘验过他数日前亲自签发给我的那张大英护照，随后爽朗豪迈地展颜大笑，戴上礼帽，殷勤相邀我随他一同赶赴近在咫尺的陆军部（War Office）走一遭。他随口向我透露，陆军部秘书长阿罗塞纳上校（Colonel Arocena）乃是他多年推心置腹的私交挚友，只要能当面见上他一面，一切棘手麻烦便自当迎刃而解。紧随在他身侧迈步在大街上，我心头重拾了十足的安全感与昂扬底气，皆因在某种意义上而言，我此刻宛如正将大手稳稳搭在大英帝国雄狮那威严傲岸的灿烂鬃毛之上——这头雄狮狂暴的怒吼向来是任何宵小之辈绝不敢肆意招惹冒犯的。在陆军部衙署里，经由领事引荐，我见到了他的老友阿罗塞纳上校——一位慈眉善目、光秃着脑门且唇角始终叼着一支纸烟的和蔼老绅士。他面带微笑、颇有兴致且眼神中显然夹杂着几分将信将疑的促狭，静静聆听我控诉在圣科洛马（Santa Coloma）手下那帮谋反叛党匪徒手里所饱尝的悲惨虐待凌辱。待到我陈情完毕，老上校信手扯过一张公文信笺，在上面草草划拉了几行朱批大印，随后推到我的面前戏谑打趣道：“拿去吧，我年轻的英吉利小朋友，随身揣好这道护身符，在蒙得维的亚城内你便可高枕无忧了。阁下在佛罗里达（Florida）的显赫战功，乃至在罗查（Rocha）的威名赫赫，咱们早有所耳闻，不过我们可断然没打算为了你这么个愣头青去同堂堂大英帝国宣战开仗。”
-听闻这番幽默风趣的机锋对白，屋内的众人全都忍不住哄堂大笑起来；随后我将那份加盖着陆军部神圣朱印大印、严令各方军警宵小在本人一切合法往来出入关隘之际严禁擅自骚扰羁押的特赦公文小心揣入怀中，向这位慈祥风趣的老上校千恩万谢辞行告退。我陪同领事先生在阳光明媚的林荫大道上悠然踱步闲逛了半个小时（0.5小时），随后彼此握手作别。
+正当我陷于这番焦灼思绪之际，一辆紧闭车窗的四轮双马马车慢悠悠从我眼皮底下驶过，驾车的车夫瞧着醉醺醺步伐不稳，正一路朝城门方向趿拉前行。我当机立断从藏身的灌木丛里阔步走出，挥手拦停了马车，当场开价两块钱现银雇他火速送我前往英国领事馆（British Consulate）。这原是一辆体面人家的私家包车，但这白捡的两块钱横财深深打动了那贪杯的醉车夫，于是收下我预先支付的现银车资后，他便痛快闪身由我钻进了车厢；我紧紧拉上车窗帘幔，后背深陷在厚实的软垫靠背里，马车疾驰如飞，舒舒服服将我径直送抵了这座安全的避难官署。我阔步走进展厅拜会了英国领事先生，向他当面编排了一出专门量身定做的曲折故事——巧妙地将九分真话同少许谎言糅合交织在一处——声称我此前在乡间遭逢白党（Blanco）乱军非法武力拘禁、强征入伍充当叛兵马前卒，好不容易历经九死一生从叛匪魔窟中虎口脱险逃奔蒙得维的亚，如今竟惊愕万分地风闻当地官府衙门正欲以莫须有罪名将我抓捕问罪。领事先生随口向我盘问了几个枝节，细细勘验过他数日前亲自签发给我的那张大英护照，随后爽朗豪迈地展颜大笑，戴上礼帽，殷勤相邀我随他一同赶赴近在咫尺的陆军部（War Office）走一遭。他随口向我透露，陆军部秘书长阿罗塞纳上校（Colonel Arocena）乃是他多年推心置腹的私交挚友，只要能当面见上他一面，一切棘手麻烦便自当迎刃而解。紧随在他身侧迈步在大街上，我心头重拾了十足的安全感与昂扬底气，皆因在某种意义上而言，我此刻宛如正将大手稳稳搭在大英帝国雄狮那威严傲岸的灿烂鬃毛之上——这头雄狮狂暴的怒吼向来是任何宵小之辈绝不敢肆意招惹冒犯的。在陆军部衙署里，经由领事引荐，我见到了他的老友阿罗塞纳上校——一位慈眉善目、光秃着脑门且唇角始终叼着一支纸烟的和蔼老绅士。他面带微笑、颇有兴致且眼神中显然夹杂着几分将信将疑的促狭，静静聆听我控诉在圣科洛马（Santa Coloma）手下那帮谋反叛党匪徒手里所饱尝的悲惨虐待凌辱。待到我陈情完毕，老上校信手扯过一张公文信笺，在上面草草划拉了几行朱批大印，随后推到我的面前戏谑打趣道：“拿去吧，我年轻的英吉利小朋友，随身揣好这道护身符，在蒙得维的亚城内你便可高枕无忧了。阁下在佛罗里达（Florida）的显赫战功，乃至在罗恰（Rocha）的威名赫赫，咱们早有所耳闻，不过我们可断然没打算为了你这么个愣头青去同堂堂大英帝国宣战开仗。”
+听闻这番幽默风趣的机锋对白，屋内的众人全都忍不住哄堂大笑起来；随后我将那份加盖着陆军部神圣朱印大印、严令各方军警宵小在本人一切合法往来出入关隘之际严禁擅自骚扰羁押的特赦公文小心揣入怀中，向这位慈祥风趣的老上校千恩万谢辞行告退。我陪同领事先生在阳光明媚的林荫大道上悠然踱步闲逛了半个小时，随后彼此握手作别。
 
 ===Original===
 
@@ -4393,12 +4429,12 @@ In a moment he recovered his usual self-possessed manner, and when I asked after
 
 当我们并肩同行之际，我便早已警觉地留心到不远处的街角处戳立着两名身着军服甲胄的官军密探，眼下我独自掉头折返寓所，果然察觉到这两个尾巴正不紧不慢紧随尾行在我的身后。不多时他们便快步追赶了上来，彬彬有礼却不容置疑地宣布要将我逮捕缉拿归案。我嘴角泛起一抹从容浅笑，从怀中摸出那份热气腾腾的陆军部特赦公文，气定神闲递到了他们的眼皮底下。二人定睛一瞧大惊失色，连忙毕恭毕敬双手将公文奉还，因平白冒犯了上谕而连连鞠躬赔罪告饶，随后便灰溜溜闪身退去，由得我在大街上大摇大摆安稳前行。
 整场历险之中，我固然可谓吉星高照洪福齐天；然而我却绝不愿将这番顺风顺水的全身而退全然归功于瞎猫碰上死耗子的虚妄运气，皆因我深知，这主要得益于我当机立断的凌厉行动魄力，以及在千钧一发之际随机应变编织出天衣无缝说辞的过人机智。
-胸中充溢着扬眉吐气的万丈豪情，我惬意地漫步在洒满金辉的大街上，意气风发地挥舞甩动着手中的文明棍拐杖；然而正当我拐过多娜·伊西多拉（Doña Isidora）大宅近旁的那个十字街角之际，我冷不丁与迎面而来的唐·希拉里奥撞了个满怀！这出猝不及防的狭路相逢教我们二人同时乱了方寸，他吓得仓皇向后连连倒退了两三步（2到3步），那张原本就阴鸷的脸庞瞬间吓得惨白如纸，达到了他那泛黄肤色所能显现出的极度煞白极限。然而我率先从惊骇失神中平复了过来。既然截至目前我已然步步抢先将他玩弄于股掌之间，且手头握有无数他所全然被蒙在鼓里的绝密底牌；纵然他眼下已然杀入城中同我平起平坐分庭抗礼，但既然狭路相逢无可逃避，我便电光石火间下定决心，索性佯装全然不知晓他杀入蒙得维的亚的真正勾当企图，宛如久别重逢的莫逆之交般大步迎了上去。
+胸中充溢着扬眉吐气的万丈豪情，我惬意地漫步在洒满金辉的大街上，意气风发地挥舞甩动着手中的文明棍拐杖；然而正当我拐过唐娜·伊西多拉（Doña Isidora）大宅近旁的那个十字街角之际，我冷不丁与迎面而来的唐·希拉里奥撞了个满怀！这出猝不及防的狭路相逢教我们二人同时乱了方寸，他吓得仓皇向后连连倒退了两三步，那张原本就阴鸷的脸庞瞬间吓得惨白如纸，达到了他那泛黄肤色所能显现出的极度煞白极限。然而我率先从惊骇失神中平复了过来。既然截至目前我已然步步抢先将他玩弄于股掌之间，且手头握有无数他所全然被蒙在鼓里的绝密底牌；纵然他眼下已然杀入城中同我平起平坐分庭抗礼，但既然狭路相逢无可逃避，我便电光石火间下定决心，索性佯装全然不知晓他杀入蒙得维的亚的真正勾当企图，宛如久别重逢的莫逆之交般大步迎了上去。
 “唐·希拉里奥——您怎会在此！能在异乡街头瞻仰尊范，真真是三生有幸啊！”我一把拽住他的大手使劲摇晃，脸上堆满了久别重逢、欣喜若狂的热切假笑。
-不消片刻他也重新拾回了平日里喜怒不形于色的深沉面具，每逢我关切探问起多娜·德梅特里亚的起居安好之际，他在片刻的迟疑失神之后，只得悻悻然从容搪塞道她老人家身子骨康健硬朗得很。
+不消片刻他也重新拾回了平日里喜怒不形于色的深沉面具，每逢我关切探问起唐娜·德梅特里亚的起居安好之际，他在片刻的迟疑失神之后，只得悻悻然从容搪塞道她老人家身子骨康健硬朗得很。
 “快请随我来吧，唐·希拉里奥，”我说，“寒舍就在我姨妈伊西多拉的大宅之中，离这儿不过一步之遥，我若是能有幸将您引荐给我家浑家认识，她必定千情万愿当面重重酬谢您昔日在庄园待客的如山盛情厚意呢。”
 “您的结发浑家，唐·里卡多（Don Ricardo）！您是说您早已娶妻成家了？！”他失声惊呼瞠目结舌，满脸写满了不可思议的绝望惊愕，多半暗自断定我早已在暗地里同德梅特里亚私定终身拜了花堂。
-“哎呀，难道我此前未曾同您提起过不成？”我故作惊讶道，“啊，我记起来了，我曾特意向多娜·德梅特里亚吐露过此节。真稀罕她竟未曾向您顺口提及半句。千真万确，早在踏上这片东岸国土之前我便早已明媒正娶成家立业了——我家拙荆乃是地地道道的阿根廷名媛闺秀。快随我一同登门吧，设若一睹倾国倾城的绝代佳人也算得上是一桩赏心乐事的话，尊驾定然不虚此行。”
+“哎呀，难道我此前未曾同您提起过不成？”我故作惊讶道，“啊，我记起来了，我曾特意向唐娜·德梅特里亚吐露过此节。真稀罕她竟未曾向您顺口提及半句。千真万确，早在踏上这片东岸国土之前我便早已明媒正娶成家立业了——我家拙荆乃是地地道道的阿根廷名媛闺秀。快随我一同登门吧，设若一睹倾国倾城的绝代佳人也算得上是一桩赏心乐事的话，尊驾定然不虚此行。”
 
 ===Original===
 
@@ -4410,7 +4446,7 @@ The subtle caution of our snaky guest did not serve to hide from my watchful eye
 ===Chinese===
 
 显而易见，他心头已然被这连环重击震撼得五雷轰顶、百思不得其解，但他很快便重新戴上了那副虚伪的假面具，神态再次恢复了老谋深算的谦恭礼数、沉着内敛与步步为营的极度警觉。
-当我们跨入宅门之际，我顺理成章将他引荐给了恰好在门廊前闲坐的多娜·伊西多拉，由得这位老夫人出面替我应酬寒暄。我心下对此暗自窃喜，皆因我心知肚明，这老狐狸定会抓住一切可乘之机试图从这多嘴多舌的老太婆嘴里套取刺探出点蛛丝马迹来；而他终究注定要大失所望竹篮打水一场空，皆因这位可敬的老妇人打从一开始就压根未曾被准许触碰参与我们半点核心机密。
+当我们跨入宅门之际，我顺理成章将他引荐给了恰好在门廊前闲坐的唐娜·伊西多拉，由得这位老夫人出面替我应酬寒暄。我心下对此暗自窃喜，皆因我心知肚明，这老狐狸定会抓住一切可乘之机试图从这多嘴多舌的老太婆嘴里套取刺探出点蛛丝马迹来；而他终究注定要大失所望竹篮打水一场空，皆因这位可敬的老妇人打从一开始就压根未曾被准许触碰参与我们半点核心机密。
 我快步踱进内室卧房，只见帕基塔正静卧在床榻上小憩午睡（siesta）；在我言辞恳切的千叮万嘱之下，她特意换上了箱底最名贵体面的一袭盛装——那是一件将她绝代风华映衬得无与伦比、宛如夜空幽兰般深邃夺目的黑丝绒华丽长裙；借着她对镜梳妆的工夫，我抓紧时间将待客应酬唐·希拉里奥的方略向她交代清楚。她自然对这个阴险恶棍的斑斑劣迹了如指掌，心底深处对他恨之入骨，将其视作霸占阴森古堡、迫使我不得不火中取栗夺路营救可怜德梅特里亚的邪恶魔头；然而我成功教她领悟到：眼下我们最英明绝顶的策略，莫过于以最温存迷人的礼数将他捧在云端。她毫不犹豫满口应承了下来，皆因论及颠倒众生、优雅高贵的温婉待客风度，天底下没有任何一个国度的红粉佳人能及得上阿根廷的名门淑女，而人世间每逢撞见自己最擅长拿手的绝活技艺，向来总是乐此不疲、急切盼着大展身手的。
 我们这位如毒蛇般阴鸷狡黠的不速之客，纵然掩饰伪装得再如何天衣无缝，也休想逃过我那一双时刻紧盯的冷眼观察：当他骤然直面帕基塔那倾国倾城的绝世仙姿之际，整个人瞬间被震撼得目瞪口呆失魂落魄。帕基塔优雅端坐在他的身侧，用她那宛如泉水叮咚般甜美无瑕的自然娇音，娓娓道来我的平安归来赐予了她何等无边的欢悦，更千恩万谢感念他以及佩拉尔塔庄园上下所有父老乡亲昔日接纳庇护我的一应浩荡深恩。正如我此前所料定的那样，他整个人彻底被她那无可挑剔的惊世美貌与如沐春风的无上娇媚迷得神魂颠倒晕头转向。他暗自受宠若惊，竭尽浑身解数试图表现出得体儒雅的绅士派头，然而与此同时，他眉宇间的那抹狐疑与困惑却愈发浓重深邃。那副百思不得其解的狼狈挫败神情，每分每秒都更加赤裸地暴露在他那张僵硬的面庞之上；他那双惊惶不安的贼眼在客厅的四壁角落间急促乱窜游移，却每一次又身不由己、宛如飞蛾扑火般一次又一次折返回来，死死黏附在那双泛着纯净紫罗兰光泽、正溢满着虚与委蛇之脉脉温存的璀璨星眸之上。帕基塔这出毫无破绽的天才演技教我在一旁看得心花怒放暗自拍案叫绝，我唯独暗自祈盼：由我娇妻亲手注入他四肢百骸骨髓之中的这一记无形诛心软刀子剧毒，能教这恶贯满盈的混账饱尝更为长久而深沉的锥心折磨。
 
@@ -4424,8 +4460,8 @@ When I approached the crest of the great, solitary hill I did not gaze admiringl
 ===Chinese===
 
 待到他终于起身告退辞行之际，我敢打包票，德梅特里亚的人间蒸发在他心头已然演变成了一桩千古难解的无头悬案；而作为临别赠送的致命一击，我热情洋溢地竭力敦请他在羁留国都省府期间务必常来寒舍走动做客，甚至大度地许诺在宅内为他专门腾出一间客房下榻留宿；而帕基塔自然也不甘落后，皆因她早已彻底沉浸在捉弄戏耍这恶棍的无上乐趣之中，她温言软语托付唐·希拉里奥替她捎带一封辞藻极其华美深情的贴心问候，转呈给她神交已久、日思夜想盼着有朝一日能当面并肩把盏的德梅特里亚好妹妹。
-在这出险象环生的闹剧落幕两天（2天）之后，我终于探得确凿音讯：唐·希拉里奥已然收拾行囊彻底灰溜溜撤出了蒙得维的亚。他自始至终未曾查获半点蛛丝马迹，对此我笃定无疑；然而他极有可能在暗地里收买了暗桩眼线在寓所周遭监视盯梢，加之帕基塔眼下归心似箭、迫不及待想要重返她自己的故土家园，我便打定主意绝不再有片刻耽搁延宕。
-我信步踱向喧闹的海港码头，在泊位上寻得了一位往返穿梭于蒙得维的亚与布宜诺斯艾利斯之间经营货运航线的小双桅帆船船长；在探知他的货船打定主意将在三天后（3天后）解缆起航开拔前往终点港口之后，我当场同他谈妥了包揽我们一行渡海的船资，并说服他慨然应允破例允许德梅特里亚在当日便先行登船藏匿栖身。随后我差遣可靠信使火速给巴克先生（Mr. Barker）捎去口信，烦请他亲自驾车将他的贵客护送进城、且在绝不靠近我半步的前提下径直将人秘密送上那艘双桅帆船。两天后（2天后）的清晨拂晓时分，我收到了确凿喜报：德梅特里亚已然安然无恙稳坐船舱之中；至此，我终于彻彻底底将希拉里奥那个卑鄙无耻的狗贼挫败玩弄于股掌之间——设若有机会抬起铁靴鞋跟在那恶棍的毒蛇骷髅脑袋上狠狠踏上一脚踩个稀烂，我定然千情万愿乐意效劳；既然启航前尚有一整天百无聊赖的闲暇光阴，我便欣然动身再次攀登上了城外的那座巍峨山巅，去从那雄奇的制高点极目远眺，向这片我曾度过无数跌宕起伏难忘岁月的紫色国土（Purple Land）致以我最后的深情告别。
+在这出险象环生的闹剧落幕两天之后，我终于探得确凿音讯：唐·希拉里奥已然收拾行囊彻底灰溜溜撤出了蒙得维的亚。他自始至终未曾查获半点蛛丝马迹，对此我笃定无疑；然而他极有可能在暗地里收买了暗桩眼线在寓所周遭监视盯梢，加之帕基塔眼下归心似箭、迫不及待想要重返她自己的故土家园，我便打定主意绝不再有片刻耽搁延宕。
+我信步踱向喧闹的海港码头，在泊位上寻得了一位往返穿梭于蒙得维的亚与布宜诺斯艾利斯之间经营货运航线的小双桅帆船船长；在探知他的货船打定主意将在三天后解缆起航开拔前往终点港口之后，我当场同他谈妥了包揽我们一行渡海的船资，并说服他慨然应允破例允许德梅特里亚在当日便先行登船藏匿栖身。随后我差遣可靠信使火速给巴克先生（Mr. Barker）捎去口信，烦请他亲自驾车将他的贵客护送进城、且在绝不靠近我半步的前提下径直将人秘密送上那艘双桅帆船。两天后的清晨拂晓时分，我收到了确凿喜报：德梅特里亚已然安然无恙稳坐船舱之中；至此，我终于彻彻底底将希拉里奥那个卑鄙无耻的狗贼挫败玩弄于股掌之间——设若有机会抬起铁靴鞋跟在那恶棍的毒蛇骷髅脑袋上狠狠踏上一脚踩个稀烂，我定然千情万愿乐意效劳；既然启航前尚有一整天百无聊赖的闲暇光阴，我便欣然动身再次攀登上了城外的那座巍峨山巅，去从那雄奇的制高点极目远眺，向这片我曾度过无数跌宕起伏难忘岁月的紫色国土（Purple Land）致以我最后的深情告别。
 当我渐渐攀上那座孤峰傲立的巍峨巨岭绝顶之际，眼前扑面而来的壮丽锦绣江山并未教我如痴如醉驻足赞叹，就连从我心爱的无垠大西洋（Atlantic）海面上浩荡吹拂而来的清冽狂风，也未能扫去我胸中的沉郁。我双眸低垂，脚步沉重拖沓，宛如一个行将就木、心力交瘁的疲惫苦旅浪子。然而我身子骨实则并未劳顿疲竭，不过是心头开始翻江倒海忆起：昔日在这座高耸入云的山巅之上，我曾信口雌黄口出狂言，对着一个我自己此前全然一无所知的伟大民族的性格与青史发表了无数何等虚妄、愚蠢且荒谬透顶的高谈阔论。我更是痛彻心扉地铭记起，我踏足这片热土的鲁莽漫游，竟成全了带给一颗至高无上的高洁灵魂无尽且兴许永难抚平的深刻创伤的罪魁祸首。
 
 ===Original===
@@ -4435,8 +4471,8 @@ It is not an exclusively British characteristic to regard the people of other na
 
 ===Chinese===
 
-在心底深处，我不止千百次扪心自问、痛心疾首地忏悔自责于昔日最后诀别之际，我向多洛雷斯（Dolores）吐露的那番何等冷酷无情、尖酸刻薄的决绝之词；而此时此刻，我再一次“前来采摘那苦涩生硬的悔恨与赎罪之果”，甘愿将我那一腔来自傲慢岛民的狭隘偏见尊严狠狠践踏踩碎在尘埃之中，将我往昔在浮躁急躁中妄加评判的一切不公谬论统统收回咽下。
-以一种居高临下的鄙夷傲慢偏见审视打量其他异国同胞，绝非大英子民所独有的秉性专利，但在我们英国同胞身上，这种偏见傲慢往往比凡俗各邦更为根深蒂固，抑或在言谈举止中宣泄得更加肆无忌惮毫无遮拦。且由得我在此刻彻底涤荡摆脱这一大荒谬盲目吧——设若对于那些足不出户、孤陋寡闻的老古董而言，这等盲目偏狭尚且算得上无伤大雅乃至合乎情理，皆因对于一切山高水远、闻所未闻的未知事物心怀本能的猜忌排斥，本就是人类那不可理喻的劣根天性的一部分。且由得我终于将那副镶嵌着橡木厚框、磨制着生硬兽角镜片的陈腐老英格兰眼镜彻底摘下抛弃，将它们生生世世深埋在这座雄奇孤山的黄土之下吧；半个多世纪（50多年）以来，这座巍峨山峦始终巍然俯瞰着一个年轻孱弱的坚韧民族如何浴血奋战抵御外敌蛮横侵略与本土内乱逆贼，而就在短短数月之前，我曾在这同一座山巅上狂妄吹捧大英帝国文明的无上功德，哀叹这种文明在此地被播种插旗、被无数将士的滔滔鲜血充分灌溉浸润之后，竟可悲地被连根拔起尽数抛掷进了茫茫怒海。可历经了我在这片辽阔腹地的万里漫游飘零，历经了在原野上同各色土生土长黎民百姓水乳交融的朝夕相处之后，我周身仅存的那点用来隔阂我与当地高乔人之间达成至诚灵魂共鸣的陈旧祖传傲慢偏见早已烟消云散，此时此刻我断断无法再苟同昔日那套浅薄说辞了。我万难相信，倘若这片沃土当真被大英帝国的铁骑大炮征服并重新沦为殖民奴役的属地，倘若这片天地间所有被我们自以为是的狭隘偏见视作偏狭野蛮的棱角全被生搬硬套修理得笔直方正，我在此地同这群旷野子民的朝夕相处，还会散发出如今这般令我如痴如醉、旷达狂放的销魂魅力吗？设若这等独一无二的摄人魂魄野性芬芳，注定无法同盎格鲁-撒克逊人（Anglo-Saxon）狂热追逐物质繁荣的功利进取野心兼收并蓄并驾齐驱，那我唯愿对着苍天发出由衷的祈愿：但愿这片锦绣热土生生世世永无缘见识此等冰冷枯燥的所谓繁荣！我断然不愿沦为刀下之鬼任人宰割屠戮；天底下没有任何一个凡人会作此下策狂想；然而相较于眼睁睁目睹奔跑的美洲鸵鸟与机敏野鹿被猎犬步枪无情驱赶灭绝于地平线之外，目睹火烈鸟与黑颈天鹅惨死在碧蓝如镜的湖泊血泊之中，目睹生性浪漫的放牧高乔汉子被强行押往阴曹地府冥府、去为换取所谓个人财产人身安全的冰冷法律契约而弹奏拨弄他那凄凉绝望的吉他琴弦——相较于那等万马齐喑的死寂牢笼，我宁可时刻腰横佩刀荷枪实弹，随时随地准备着以血肉之躯去直面刺客死敌猝不及防的拔刀拼杀。
+在心底深处，我不止千百次扪心自问、痛心疾首地忏悔自责于昔日最后诀别之际，我向多洛蕾丝（Dolores）吐露的那番何等冷酷无情、尖酸刻薄的决绝之词；而此时此刻，我再一次“前来采摘那苦涩生硬的悔恨与赎罪之果”，甘愿将我那一腔来自傲慢岛民的狭隘偏见尊严狠狠践踏踩碎在尘埃之中，将我往昔在浮躁急躁中妄加评判的一切不公谬论统统收回咽下。
+以一种居高临下的鄙夷傲慢偏见审视打量其他异国同胞，绝非大英子民所独有的秉性专利，但在我们英国同胞身上，这种偏见傲慢往往比凡俗各邦更为根深蒂固，抑或在言谈举止中宣泄得更加肆无忌惮毫无遮拦。且由得我在此刻彻底涤荡摆脱这一大荒谬盲目吧——设若对于那些足不出户、孤陋寡闻的老古董而言，这等盲目偏狭尚且算得上无伤大雅乃至合乎情理，皆因对于一切山高水远、闻所未闻的未知事物心怀本能的猜忌排斥，本就是人类那不可理喻的劣根天性的一部分。且由得我终于将那副镶嵌着橡木厚框、磨制着生硬兽角镜片的陈腐老英格兰眼镜彻底摘下抛弃，将它们生生世世深埋在这座雄奇孤山的黄土之下吧；半个多世纪以来，这座巍峨山峦始终巍然俯瞰着一个年轻孱弱的坚韧民族如何浴血奋战抵御外敌蛮横侵略与本土内乱逆贼，而就在短短数月之前，我曾在这同一座山巅上狂妄吹捧大英帝国文明的无上功德，哀叹这种文明在此地被播种插旗、被无数将士的滔滔鲜血充分灌溉浸润之后，竟可悲地被连根拔起尽数抛掷进了茫茫怒海。可历经了我在这片辽阔腹地的万里漫游飘零，历经了在原野上同各色土生土长黎民百姓水乳交融的朝夕相处之后，我周身仅存的那点用来隔阂我与当地高乔人之间达成至诚灵魂共鸣的陈旧祖传傲慢偏见早已烟消云散，此时此刻我断断无法再苟同昔日那套浅薄说辞了。我万难相信，倘若这片沃土当真被大英帝国的铁骑大炮征服并重新沦为殖民奴役的属地，倘若这片天地间所有被我们自以为是的狭隘偏见视作偏狭野蛮的棱角全被生搬硬套修理得笔直方正，我在此地同这群旷野子民的朝夕相处，还会散发出如今这般令我如痴如醉、旷达狂放的销魂魅力吗？设若这等独一无二的摄人魂魄野性芬芳，注定无法同盎格鲁-撒克逊人（Anglo-Saxon）狂热追逐物质繁荣的功利进取野心兼收并蓄并驾齐驱，那我唯愿对着苍天发出由衷的祈愿：但愿这片锦绣热土生生世世永无缘见识此等冰冷枯燥的所谓繁荣！我断然不愿沦为刀下之鬼任人宰割屠戮；天底下没有任何一个凡人会作此下策狂想；然而相较于眼睁睁目睹奔跑的美洲鸵鸟与机敏野鹿被猎犬步枪无情驱赶灭绝于地平线之外，目睹火烈鸟与黑颈天鹅惨死在碧蓝如镜的湖泊血泊之中，目睹生性浪漫的放牧高乔汉子被强行押往阴曹地府冥府、去为换取所谓个人财产人身安全的冰冷法律契约而弹奏拨弄他那凄凉绝望的吉他琴弦——相较于那等万马齐喑的死寂牢笼，我宁可时刻腰横佩刀荷枪实弹，随时随地准备着以血肉之躯去直面刺客死敌猝不及防的拔刀拼杀。
 
 ===Original===
 
@@ -4444,7 +4480,7 @@ We do not live by bread alone, and British occupation does not give to the heart
 
 ===Chinese===
 
-人活着绝非单单仰赖面包干粮充饥果腹，而大英帝国的长驱直入也绝无能耐填补人类心灵深处所真正如饥似渴索求的万千神圣寄托。每逢那个赋予我们物质甘霖的庞然巨兽力量，以不可一世的傲慢霸道将寄宿在我们当中的美之精灵与诗神缪斯的温存神魄惊吓驱赶殆尽之际，所谓的天降福祉甚至会在顷刻间沦为万劫不复的诅咒毒药。而这片热土之所以令我爱得如此深入骨髓刻骨铭心，也绝非仅仅因其触动唤醒了我们灵魂深处的诗性浪漫情怀。这是一座完美无瑕的大同共和国：一位饱经世故的旧大陆流亡浪子在此地所体味到的那一股挣脱全副封建枷锁桎梏的无拘无束解放感，是何等沁人心脾、甘甜新奇得无可名状啊。即便在我们老家那高度文明教化的精致樊笼里，我们也总会周期性地挣脱束缚回归大自然母亲的怀抱；大口吞吐着高山之巅的清冽空气，极目远眺着浩瀚无垠的重重山川湖海，我们方才顿悟大自然对于我们的灵魂依旧重如泰山。而每当我们初次扎入同胞血肉同类的怀抱之中，踏足在这片所有凡人生而享有绝对平等与崇高自由的天地之间，我们所体味到的震撼绝非区区皮囊感官层面的舒畅所能涵盖万一。我仿佛听闻某位饱读诗书的博学夫子在此嗤之以鼻尖叫道：“荒谬！一派胡言！你那所谓的紫色国土充其量不过是个挂羊头卖狗肉的虚妄伪共和国罢了；其成文宪法不过是一堆擦屁股的废纸废墨，其官府政权不过是靠着暗杀政变与血腥叛乱勉强苟延残喘的寡头暴政！”这话固然针针见血切中要害；然而那一小撮利欲熏心、整日价尔虞我诈处心积虑把彼此拉下马的野心篡权弄权者，却压根没有半点能耐让普天之下的黎民苍生陷入水深火热的无间深渊。那一卷远比凡间一切纸墨成文律条更为神圣浩瀚的无字天书宪法，早已深深镌刻烙印在每一个生于斯长于斯的热血汉子的胸膛之中，教他生生世世成为一个傲然挺立的真正共和赤子，享有纵然踏遍全球寰宇也万难寻觅比拟的浩瀚大自由。即便沙漠旷野里逐水草而居的贝都因人（Bedouin）也未曾享有这般崇高的自由，皆因他们尚且对本族的部落酋长（sheikh）怀揣着近乎盲目迷信的毕恭毕敬与绝对顺从。可是在这片广袤热土之上，坐拥万顷良田、策马纵横整整数十里格沃土且圈养着不可胜数成群牛马的豪门世胄大庄园主，能够神态自若同他雇佣的牧羊人——一个光着脚板、蜗居在弥漫着刺鼻柴烟的破茅舍里的赤贫穷小子——促膝长谈平起平坐，彼此之间不存在任何逾越不过的阶级门第或种姓高下藩篱，毫无任何贫富悬殊的门第隔阂能冻结两颗赤诚人类心灵之间奔涌的滚烫同情温存暖流。在世间能够邂逅这等浑然天成、毫无拘束的人性自由交往交往，且仅仅被西班牙裔美洲人（Spanish Americans）那骨子里浑然天成的优雅谦和与天生高贵仪态所温存调和，是何等令人心旷神怡、荡涤胸襟的畅快体验啊！对于一个打小挣扎在等级森严、每一个阶层都充斥着令人作呕的无数繁文缛节鄙视链条的旧大陆来客而言——对于一个既无心巴结攀附上流显贵名门、却又对社会底层卑躬屈膝的奴颜婢膝与猥琐姿态不寒而栗的清高游子而言，这天地间的造化巨变是何等具有颠覆性的震撼冲击啊！
+人活着绝非单单仰赖面包干粮充饥果腹，而大英帝国的长驱直入也绝无能耐填补人类心灵深处所真正如饥似渴索求的万千神圣寄托。每逢那个赋予我们物质甘霖的庞然巨兽力量，以不可一世的傲慢霸道将寄宿在我们当中的美之精灵与诗神缪斯的温存神魄惊吓驱赶殆尽之际，所谓的天降福祉甚至会在顷刻间沦为万劫不复的诅咒毒药。而这片热土之所以令我爱得如此深入骨髓刻骨铭心，也绝非仅仅因其触动唤醒了我们灵魂深处的诗性浪漫情怀。这是一座完美无瑕的大同共和国：一位饱经世故的旧大陆流亡浪子在此地所体味到的那一股挣脱全副封建枷锁桎梏的无拘无束解放感，是何等沁人心脾、甘甜新奇得无可名状啊。即便在我们老家那高度文明教化的精致樊笼里，我们也总会周期性地挣脱束缚回归大自然母亲的怀抱；大口吞吐着高山之巅的清冽空气，极目远眺着浩瀚无垠的重重山川湖海，我们方才顿悟大自然对于我们的灵魂依旧重如泰山。而每当我们初次扎入同胞血肉同类的怀抱之中，踏足在这片所有凡人生而享有绝对平等与崇高自由的天地之间，我们所体味到的震撼绝非区区皮囊感官层面的舒畅所能涵盖万一。我仿佛听闻某位饱读诗书的博学夫子在此嗤之以鼻尖叫道：“荒谬！一派胡言！你那所谓的紫色国土充其量不过是个挂羊头卖狗肉的虚妄伪共和国罢了；其成文宪法不过是一堆擦屁股的废纸废墨，其官府政权不过是靠着暗杀政变与血腥叛乱勉强苟延残喘的寡头暴政！”这话固然针针见血切中要害；然而那一小撮利欲熏心、整日价尔虞我诈处心积虑把彼此拉下马的野心篡权弄权者，却压根没有半点能耐让普天之下的黎民苍生陷入水深火热的无间深渊。那一卷远比凡间一切纸墨成文律条更为神圣浩瀚的无字天书宪法，早已深深镌刻烙印在每一个生于斯长于斯的热血汉子的胸膛之中，教他生生世世成为一个傲然挺立的真正共和赤子，享有纵然踏遍全球寰宇也万难寻觅比拟的浩瀚大自由。即便沙漠旷野里逐水草而居的贝都因人（Bedouin）也未曾享有这般崇高的自由，皆因他们尚且对本族的部落酋长（sheikh）怀揣着近乎盲目迷信的毕恭毕敬与绝对顺从。可是在这片广袤热土之上，坐拥万顷良田、策马纵横整整数十里格沃土且圈养着不可胜数成群牛马的豪门世胄大庄园主，能够神态自若同他雇佣的牧羊人——一个光着脚板、蜗居在弥漫着刺鼻柴烟的破茅舍里的赤贫穷小子——促膝长谈平起平坐，彼此之间不存在任何逾越不过的阶级门第或种姓高下藩篱，毫无任何贫富悬殊的门第隔阂能冻结两颗赤诚人类心灵之间奔涌的滚烫同情温存暖流。在世间能够邂逅这等浑然天成、毫无拘束的人性自由交往，且仅仅被西班牙裔美洲人（Spanish Americans）那骨子里浑然天成的优雅谦和与天生高贵仪态所温存调和，是何等令人心旷神怡、荡涤胸襟的畅快体验啊！对于一个打小挣扎在等级森严、每一个阶层都充斥着令人作呕的无数繁文缛节鄙视链条的旧大陆来客而言——对于一个既无心巴结攀附上流显贵名门、却又对社会底层卑躬屈膝的奴颜婢膝与猥琐姿态不寒而栗的清高游子而言，这天地间的造化巨变是何等具有颠覆性的震撼冲击啊！
 
 ===Original===
 
@@ -4452,7 +4488,7 @@ If this absolute equality is inconsistent with perfect political order, I for on
 
 ===Chinese===
 
-设若这等绝对的人人平等大同境地注定无法同严丝合缝、尽善尽美的铁血政治秩序相提并论并行不悖，那我理查德宁愿为目睹那等所谓政治铁血秩序的建立而悲泣哀悼。不仅如此，那些动辄以暴乱纷争与喋血罪案震惊世人的所谓法外狂徒邦国，在灵魂道德层面也绝非如世人所臆断的那般必然逊色于其他规矩文明国度。一个连罪恶与冲动都被彻底阉割殆尽、毫无任何犯罪行径的死寂社会，在道德机体上是断断不可能维系真正健康的。在古印加王朝（Inca）统治下的秘鲁（Peru），平民阶层实则近乎“绝无”任何犯罪作恶可言；在那个僵死的专制帝国疆域之内，一个人倘若胆敢触犯律条越轨半步，简直称得上是一桩破天荒的旷世奇闻。然而造就这等违背大自然天性的畸形死寂的原因何在呢——归根结底，在于印加帝国的专制统治基石，自始至终奠定在一条荒谬绝伦且后患无穷的邪恶教条之上：那便是判定每一个活生生的个体黎民同至高无上的国家社稷之间的依附纽带，等同于襁褓婴孩同严父慈母的关系，判定其打从坠地摇篮直至入土坟墓的整段生命历程，都必须被一个被神化宣扬为全知全能的至高强权巨手全盘规划操控——一个近乎无所不在、无所不能的庞然巨怪。在那样一个僵死的机器国度里，绝无半点个人独立自由意志立足的寸土，绝无任何健康奔放的七情六欲驰骋的生机，自然也就绝无任何滋生罪孽偏航的土壤。这等对于每一个坚信自身意志乃是神圣火花在体内搏动燃烧的真正热血汉子而言无比恶心反胃的窒息专制体系，在迎面遭遇西方外邦坚船利炮侵略的第一遭冲击碰撞之下便土崩瓦解化作齑粉，在它曾横征暴敛统治过的广袤大陆上未曾留下半点流毒残渣，这又有何值得大惊小怪的呢？皆因整座庞大帝国早在彻底解体消亡之前便已然彻底腐朽溃烂千疮百孔，一旦轰然垮塌倒地，便随风散作尘埃泥沙被世人彻底遗忘干净。相较之下，在惨遭俄罗斯帝国野蛮吞并肢解蹂躏之前的波兰（Poland）——一个在内政治理与纷扰混乱层面上同如今的乌拉圭东岸（Banda Orientál）半斤八两如出一辙的动荡国度——在国破家亡之际却未曾化作这等任人践踏的僵死尘土；沙皇（Czar）那冷酷无情、残暴至极的铁血专制手腕，自始至终未曾能够彻底碾碎磨灭波兰子民那桀骜不驯的狂暴民族气节灵魂；其不屈的“意志”在漫漫暗夜中傲然长存，以神圣的复国幻梦照亮了暗无天日的残酷压迫苦难，驱使着一代代波兰热血男儿怀揣着视死如归的悲壮欢愉，死死攥紧那柄贴胸深藏的复仇匕首短刃。然而我何须舍近求远越洋跨海，非得借助旧大陆的青史来阐明我方才这番论断的真谛呢。那些终日坐而论道、大肆撰文抨击南美各大共和国动荡不休的文人墨客政客，向来最热衷于指着巴西（Brazil）——那个幅员辽阔、天下太平且循规蹈矩的繁荣专制大帝国——充当南美各邦效仿膜拜的至高典范楷模。诚然，那确乎是一片规规矩矩秩序井然的乐土，然而生活在那片疆土上的子民，周身上下打从牙缝到脚跟却彻底浸泡沉沦在种种令人作呕的下流罪恶与放荡堕落之中！设若同这群在赤道烈日下被精神阉割殆尽的孱弱行尸走肉相较而言，狂放不羁的乌拉圭东岸高乔人，才真正称得上是大自然母亲怀抱里最顶天立地的高贵赤子啊。
+设若这等绝对的人人平等大同境地注定无法同严丝合缝、尽善尽美的铁血政治秩序相提并论并行不悖，那我理查德宁愿为目睹那等所谓政治铁血秩序的建立而悲泣哀悼。不仅如此，那些动辄以暴乱纷争与喋血罪案震惊世人的所谓法外狂徒邦国，在灵魂道德层面也绝非如世人所臆断的那般必然逊色于其他规矩文明国度。一个连罪恶与冲动都被彻底阉割殆尽、毫无任何犯罪行径的死寂社会，在道德机体上是断断不可能维系真正健康的。在古印加王朝（Inca）统治下的秘鲁（Peru），平民阶层实则近乎“绝无”任何犯罪作恶可言；在那个僵死的专制帝国疆域之内，一个人倘若胆敢触犯律条越轨半步，简直称得上是一桩破天荒的旷世奇闻。然而造就这等违背大自然天性的畸形死寂的原因何在呢——归根结底，在于印加帝国的专制统治基石，自始至终奠定在一条荒谬绝伦且后患无穷的邪恶教条之上：那便是判定每一个活生生的个体黎民同至高无上的国家社稷之间的依附纽带，等同于襁褓婴孩同严父慈母的关系，判定其打从坠地摇篮直至入土坟墓的整段生命历程，都必须被一个被神化宣扬为全知全能的至高强权巨手全盘规划操控——一个近乎无所不在、无所不能的庞然巨怪。在那样一个僵死的机器国度里，绝无半点个人独立自由意志立足的寸土，绝无任何健康奔放的七情六欲驰骋的生机，自然也就绝无任何滋生罪孽偏航的土壤。这等对于每一个坚信自身意志乃是神圣火花在体内搏动燃烧的真正热血汉子而言无比恶心反胃的窒息专制体系，在迎面遭遇西方外邦坚船利炮侵略的第一遭冲击碰撞之下便土崩瓦解化作齑粉，在它曾横征暴敛统治过的广袤大陆上未曾留下半点流毒残渣，这又有何值得大惊小怪的呢？皆因整座庞大帝国早在彻底解体消亡之前便已然彻底腐朽溃烂千疮百孔，一旦轰然垮塌倒地，便随风散作尘埃泥沙被世人彻底遗忘干净。相较之下，在惨遭俄罗斯帝国野蛮吞并肢解蹂躏之前的波兰（Poland）——一个在内政治理与纷扰混乱层面上同如今的东岸区（Banda Orientál）半斤八两如出一辙的动荡国度——在国破家亡之际却未曾化作这等任人践踏的僵死尘土；沙皇（Czar）那冷酷无情、残暴至极的铁血专制手腕，自始至终未曾能够彻底碾碎磨灭波兰子民那桀骜不驯的狂暴民族气节灵魂；其不屈的“意志”在漫漫暗夜中傲然长存，以神圣的复国幻梦照亮了暗无天日的残酷压迫苦难，驱使着一代代波兰热血男儿怀揣着视死如归的悲壮欢愉，死死攥紧那柄贴胸深藏的复仇匕首短刃。然而我何须舍近求远越洋跨海，非得借助旧大陆的青史来阐明我方才这番论断的真谛呢。那些终日坐而论道、大肆撰文抨击南美各大共和国动荡不休的文人墨客政客，向来最热衷于指着巴西（Brazil）——那个幅员辽阔、天下太平且循规蹈矩的繁荣专制大帝国——充当南美各邦效仿膜拜的至高典范楷模。诚然，那确乎是一片规规矩矩秩序井然的乐土，然而生活在那片疆土上的子民，周身上下打从牙缝到脚跟却彻底浸泡沉沦在种种令人作呕的下流罪恶与放荡堕落之中！设若同这群在赤道烈日下被精神阉割殆尽的孱弱行尸走肉相较而言，狂放不羁的东岸高乔人，才真正称得上是大自然母亲怀抱里最顶天立地的高贵赤子啊。
 
 ===Original===
 
@@ -4473,8 +4509,8 @@ Farewell, beautiful land of sunshine and storm, of virtue and of crime; may the 
 
 ===Chinese===
 
-这样一种所谓至善纯洁的僵死国度，是违背天理大自然法则的，是令人作呕、窒息反胃的无间炼狱：对于一颗生机勃勃、意气风发且血肉丰满的健康心灵而言，哪怕万劫不复长眠于毫无梦魇的冰冷荒坟黄土之下，也远比苟活在那样一种行尸走肉般的所谓乌托邦圣境里要舒坦惬意一千倍。设若那位凭借着对大自然玄妙造化奥秘的通天彻地智慧而长生不老的高登西奥·迪·卢卡先生（Signor Gaudentio di Lucca），此刻当真奇迹般显圣降临在这座山巅之上矗立在我面前，郑重其事昭告我他在中非（Central Africa）腹地所隐居修行的那个所谓神圣纯洁无瑕的世外桃源并非虚妄幻梦，且盛情相邀亲自引渡我前往那方神圣乐土，我也定会毫不犹豫拱手婉拒他的美意。我宁愿生生世世扎根滞留在乌拉圭东岸（Banda Orientál）这片泥泞野蛮的热土旷野之上，哪怕任由这方水土的狂暴风霜最终将我同化得同此地任何一个亡命徒一般凶悍桀骜，哪怕落得有朝一日也不惜“踩着尸山血海的滔滔杀戮”一路搏杀问鼎至高无上的总统宝座也在所不惜。皆因即便在我自己的母邦英格兰故土——那个平心而论远算不上如古秘鲁亦或中非波法尔（Pophar）圣境那般尽善尽美的人间帝国——漫长的工业文明早已将我与大自然母亲割裂阻隔得太久太久；而如今恰恰是在这片东岸国度的大地之上，在这片其政治罪愆污点在纯洁傲慢的英格兰与虚伪肮脏的巴西帝国眼中同样沦为荒唐丑闻笑柄的狂放蛮荒热土之上，我终于同生我养我的大自然母亲重修旧好、水乳交融重新紧紧相拥在一处。正因如此，纵然她千般不是万种缺陷，我依旧毫无保留深沉挚爱着她周身的一切。在此刻，且让我效仿当年的圣科洛马（Santa Coloma），双膝跪倒在山巅的大地之上，神圣地亲吻脚下这块坚硬的岩石，就宛如初生的赤子婴儿贪婪亲吻着赐予他生命琼浆的母亲甘甜乳房一般；在此刻，且让我摒弃一切对于尘垢泥泞的虚伪洁癖，效仿狂放不羁的约翰·卡里克弗格斯（John Carrickfergus），将我的一双肉掌深深插进脚下松软肥沃的深褐沃土之中，去紧紧扣合握紧久别重逢的大自然慈母那双温暖有力的粗粝大手。
-别了，在这暴风骤雨与灿烂艳阳交织翻腾的绝美造化热土，在这一半是圣洁美德、一半是滔天罪孽的传奇国度！但愿未来一切胆敢踏足侵犯这片疆土的狂妄侵略者，其下场皆如过往那些折戟沉沙的折翼旧敌一般，到头来唯有丢盔弃甲，留得这片土地上的儿女自主打理掌控自身的造化宿命；但愿圣科洛马那铭刻在骨髓里的豪迈骑士侠骨，多洛雷斯那一腔焚身熔铁的炽烈奔放深情，以及坎德拉里亚（Candelaria）那润物细无声的博大仁爱温存，能够生生世世在你们代代相传的子孙后代血脉中奔涌流淌，以无上的罗曼蒂克与绝代之美点亮照耀他们的壮美人生；但愿我们那自诩高人一等的傲慢外邦文明毒瘤，永无机会玷污摧残你们在原野上自由绽放的烂漫山花，亦或将我们那冰冷所谓的沉重文明枷锁套在你们的高乔牧羊汉子脖颈之上——那群如苍穹飞鸟般无拘无束、优雅洒脱且痴迷乐韵长歌的旷野赤子——断断莫要将他们规训改造成旧大陆那群神情麻木阴郁、摇尾乞怜的可悲农奴苦力！
+这样一种所谓至善纯洁的僵死国度，是违背天理大自然法则的，是令人作呕、窒息反胃的无间炼狱：对于一颗生机勃勃、意气风发且血肉丰满的健康心灵而言，哪怕万劫不复长眠于毫无梦魇的冰冷荒坟黄土之下，也远比苟活在那样一种行尸走肉般的所谓乌托邦圣境里要舒坦惬意一千倍。设若那位凭借着对大自然玄妙造化奥秘的通天彻地智慧而长生不老的高登西奥·迪·卢卡先生（Signor Gaudentio di Lucca），此刻当真奇迹般显圣降临在这座山巅之上矗立在我面前，郑重其事昭告我他在中非（Central Africa）腹地所隐居修行的那个所谓神圣纯洁无瑕的世外桃源并非虚妄幻梦，且盛情相邀亲自引渡我前往那方神圣乐土，我也定会毫不犹豫拱手婉拒他的美意。我宁愿生生世世扎根滞留在东岸区（Banda Orientál）这片泥泞野蛮的热土旷野之上，哪怕任由这方水土的狂暴风霜最终将我同化得同此地任何一个亡命徒一般凶悍桀骜，哪怕落得有朝一日也不惜“踩着尸山血海的滔滔杀戮”一路搏杀问鼎至高无上的总统宝座也在所不惜。皆因即便在我自己的母邦英格兰故土——那个平心而论远算不上如古秘鲁亦或中非波法尔（Pophar）圣境那般尽善尽美的人间帝国——漫长的工业文明早已将我与大自然母亲割裂阻隔得太久太久；而如今恰恰是在这片东岸国度的大地之上，在这片其政治罪愆污点在纯洁傲慢的英格兰与虚伪肮脏的巴西帝国眼中同样沦为荒唐丑闻笑柄的狂放蛮荒热土之上，我终于同生我养我的大自然母亲重修旧好、水乳交融重新紧紧相拥在一处。正因如此，纵然她千般不是万种缺陷，我依旧毫无保留深沉挚爱着她周身的一切。在此刻，且让我效仿当年的圣科洛马（Santa Coloma），双膝跪倒在山巅的大地之上，神圣地亲吻脚下这块坚硬的岩石，就宛如初生的赤子婴儿贪婪亲吻着赐予他生命琼浆的母亲甘甜乳房一般；在此刻，且让我摒弃一切对于尘垢泥泞的虚伪洁癖，效仿狂放不羁的约翰·卡里克弗格斯（John Carrickfergus），将我的一双肉掌深深插进脚下松软肥沃的深褐沃土之中，去紧紧扣合握紧久别重逢的大自然慈母那双温暖有力的粗粝大手。
+别了，在这暴风骤雨与灿烂艳阳交织翻腾的绝美造化热土，在这一半是圣洁美德、一半是滔天罪孽的传奇国度！但愿未来一切胆敢踏足侵犯这片疆土的狂妄侵略者，其下场皆如过往那些折戟沉沙的折翼旧敌一般，到头来唯有丢盔弃甲，留得这片土地上的儿女自主打理掌控自身的造化宿命；但愿圣科洛马那铭刻在骨髓里的豪迈骑士侠骨，多洛蕾丝那一腔焚身熔铁的炽烈奔放深情，以及坎德拉里亚（Candelaria）那润物细无声的博大仁爱温存，能够生生世世在你们代代相传的子孙后代血脉中奔涌流淌，以无上的罗曼蒂克与绝代之美点亮照耀他们的壮美人生；但愿我们那自诩高人一等的傲慢外邦文明毒瘤，永无机会玷污摧残你们在原野上自由绽放的烂漫山花，亦或将我们那冰冷所谓的沉重文明枷锁套在你们的高乔牧羊汉子脖颈之上——那群如苍穹飞鸟般无拘无束、优雅洒脱且痴迷乐韵长歌的旷野赤子——断断莫要将他们规训改造成旧大陆那群神情麻木阴郁、摇尾乞怜的可悲农奴苦力！
 
 ## XXIX Back to Buenos Aires / 第二十九章 重返布宜诺斯艾利斯
 ===Original===
@@ -4489,7 +4525,7 @@ When I got out on deck I found that we were already on our way, sails up, and a 
 我那两位异乡同伴的初次会面，于翌日在帆船上正式拉开序幕；在这艘客船上，我们三人乃是客舱里仅有的头等舱贵客。当我缓步踱进逼仄的客舱客厅之际，德梅特里亚（Demetria）早已在此静候我们多时；换上一袭体面的新衣裙后，她的仪容神态明显大有改观，但面色依旧透着苍白与惶惑不安，皆因于她而言，这一场狭路相逢的尴尬会面想必是一场极难熬的严峻考验。这两位女子彼此目光灼灼、聚精会神地互相打量凝视着对方；然而依我暗忖，德梅特里亚为了遮掩内心的局促紧绷，面上再次戴起了我初识她时那种冷若冰霜、古板僵硬的淡漠神情，而帕基塔（Paquíta）见状不免心生抵触退缩；于是在一番不咸不淡、略显客套的寒暄过后，二人各自落座，言不及义地扯着些无关痛痒的客套闲话。平心而论，放眼天下要想找出两个在容貌、秉性、教养乃至脾性心肠上反差如此巨大的女子，委实千难万难；即便如此，我心底里自始至终深切祈盼她们能成为无话不谈的莫逆闺蜜，目睹这初次照面的冰冷生分，我不免深感懊恼沮丧。在熬过了一段令人如坐针毡的尴尬死寂之后，我们三人不约而同起身离座。正当我迈步准备登上甲板透气、而她们二人正欲各自折回各自的卧舱歇息之际，帕基塔冷不丁毫无征兆地潸然泪下，一把飞扑上前，伸出双臂紧紧搂抱住了德梅特里亚的脖颈。
 “哎呀，我亲爱的好姐姐德梅特里亚，你这些年过得究竟是何等凄风苦雨的悲惨岁月呀！”她动情地失声抽泣惊呼道。
 这真真是帕基塔一贯的天性流露，她是这般纯真率性、敢爱敢恨，冥冥中总有一股精准无误的纯良天性本能，驱使着她在关键时刻做出最无可挑剔的正义之举！德梅特里亚欣喜若狂地热烈回应着这记拥抱，而我则知趣地迅速抽身退避，留得这对佳人在船舱里相拥亲吻、泪水交融在一处。
-当我阔步踏上甲板之际，只见整艘帆船早已起锚扬帆破浪启航，满帆鼓胀，在一股清冽强劲的荒原长风吹拂下，载着我们轻快飞驰在泛着暗绿波光的浑浊水面上。甲板上散落着五名（5名）三等统舱乘客，全是一帮身披脏兮兮斗篷（poncho）、头戴塌毡帽且神色鬼祟落魄的汉子，正慵懒地倚靠在船舷栏杆旁吞云吐雾；可当海船渐渐驶出港湾避风处、船身随着风浪开始上下剧烈颠簸摇摆之际，这帮亡命徒不消片刻便纷纷丢盔弃甲掐灭了雪茄，在水手们咧嘴讥笑的冷眼旁观下，灰溜溜地手脚并用爬回了甲板底舱避风头。甲板上唯独只剩下一位老汉依然如顽石般傲然挺立；那是一位须发灰白、满脸风霜的粗犷老高乔人（gaucho），他纹丝不动稳稳端坐在船尾甲板上，那副执拗的架势仿佛打定主意要将“神山”（The Mount）在视线里彻底看个够——这片地域的英国侨民向来习惯这般称呼麦哲伦山（Magellan's Hill）脚下那座风景如画的海滨卫城。
+当我阔步踏上甲板之际，只见整艘帆船早已起锚扬帆破浪启航，满帆鼓胀，在一股清冽强劲的荒原长风吹拂下，载着我们轻快飞驰在泛着暗绿波光的浑浊水面上。甲板上散落着五名三等统舱乘客，全是一帮身披脏兮兮斗篷（poncho）、头戴塌毡帽且神色鬼祟落魄的汉子，正慵懒地倚靠在船舷栏杆旁吞云吐雾；可当海船渐渐驶出港湾避风处、船身随着风浪开始上下剧烈颠簸摇摆之际，这帮亡命徒不消片刻便纷纷丢盔弃甲掐灭了雪茄，在水手们咧嘴讥笑的冷眼旁观下，灰溜溜地手脚并用爬回了甲板底舱避风头。甲板上唯独只剩下一位老汉依然如顽石般傲然挺立；那是一位须发灰白、满脸风霜的粗犷老高乔人（gaucho），他纹丝不动稳稳端坐在船尾甲板上，那副执拗的架势仿佛打定主意要将“神山”（The Mount）在视线里彻底看个够——这片地域的英国侨民向来习惯这般称呼麦哲伦山（Magellan's Hill）脚下那座风景如画的海滨卫城。
 
 ===Original===
 
@@ -4504,11 +4540,11 @@ I lit my cigar and sat down to have a talk with him.
 
 ===Chinese===
 
-为了彻底查实打消疑窦、确保这帮乌合之众并非唐·希拉里奥安插尾随追捕德梅特里亚的密探爪牙，我悄悄向我们的意大利船长探问他们的底细以及他们究竟登船羁留了多久；当听闻这帮人全是一路仓皇潜逃的亡命之徒——多半是走投无路的叛党败兵——且过去整整三四天（3到4天）里始终严密藏匿在这艘船的阴暗货舱里只等逃离蒙得维的亚时，我心头沉重的大石方才落了地。
-临近傍晚时分，海面上的风浪骤然险恶狂暴起来，狂风猛打旋折向南方，刮起了将近半场大风暴；然而正如俗话所言歪打正着，这股狂暴的风势恰好成了推波助澜的顺风，护送着我们飞速横渡这片被拉普拉塔河两岸文人骚客硬生生肉麻唤作“白银之海”（Silver Sea）的丑陋水域——那泛着恶劣砖红色泽、动辄翻滚颠簸将人五脏六腑颠个底朝天的杂乱恶浪，向来是所有晕船旅人最不堪回首的梦魇深渊。帕基塔与德梅特里亚在颠簸中饱尝了翻江倒海的剧烈绞痛，折腾得死去活来，逼得我不得不寸步不离守在她们身旁悉心照料。我一度极其欠考虑地温言宽慰她们无须惊慌失措，声称这压根算不得什么大病——“不过是寻常晕船罢了”；结果这句风凉话惹得两个心力交瘁的女人在片刻之间由衷对我恨得咬牙切齿。万幸的是我早有先见之明，预先料到了这般天翻地覆的凄惨光景，登船前特意置办了一整瓶香槟美酒备用；待到我当着她们的面一连豪饮下两三杯（2到3杯）以身作则示范打样、向她们昭示这类解酒良药是何等甘甜易咽之后，我终于成功哄劝着她们将残存的酒浆尽数饮尽。直至深夜晚上十点钟左右（10点左右），她们方才渐渐确信这场要命的晕船终究要不了她们的性命，眼见二人的气色大有好转，我便放心地踱上甲板贪婪呼吸几口清凉的新鲜海风。只见在漆黑的船尾甲板处，依旧冷冷端坐着那位坚忍不拔的老高乔汉子，神情看起来委实凄惨落魄至极。
+为了彻底查实打消疑窦、确保这帮乌合之众并非唐·希拉里奥安插尾随追捕德梅特里亚的密探爪牙，我悄悄向我们的意大利船长探问他们的底细以及他们究竟登船羁留了多久；当听闻这帮人全是一路仓皇潜逃的亡命之徒——多半是走投无路的叛党败兵——且过去整整三四天里始终严密藏匿在这艘船的阴暗货舱里只等逃离蒙得维的亚时，我心头沉重的大石方才落了地。
+临近傍晚时分，海面上的风浪骤然险恶狂暴起来，狂风猛打旋折向南方，刮起了将近半场大风暴；然而正如俗话所言歪打正着，这股狂暴的风势恰好成了推波助澜的顺风，护送着我们飞速横渡这片被拉普拉塔河两岸文人骚客硬生生肉麻唤作“白银之海”（Silver Sea）的丑陋水域——那泛着恶劣砖红色泽、动辄翻滚颠簸将人五脏六腑颠个底朝天的杂乱恶浪，向来是所有晕船旅人最不堪回首的梦魇深渊。帕基塔与德梅特里亚在颠簸中饱尝了翻江倒海的剧烈绞痛，折腾得死去活来，逼得我不得不寸步不离守在她们身旁悉心照料。我一度极其欠考虑地温言宽慰她们无须惊慌失措，声称这压根算不得什么大病——“不过是寻常晕船罢了”；结果这句风凉话惹得两个心力交瘁的女人在片刻之间由衷对我恨得咬牙切齿。万幸的是我早有先见之明，预先料到了这般天翻地覆的凄惨光景，登船前特意置办了一整瓶香槟美酒备用；待到我当着她们的面一连豪饮下两三杯以身作则示范打样、向她们昭示这类解酒良药是何等甘甜易咽之后，我终于成功哄劝着她们将残存的酒浆尽数饮尽。直至深夜晚上十点钟左右，她们方才渐渐确信这场要命的晕船终究要不了她们的性命，眼见二人的气色大有好转，我便放心地踱上甲板贪婪呼吸几口清凉的新鲜海风。只见在漆黑的船尾甲板处，依旧冷冷端坐着那位坚忍不拔的老高乔汉子，神情看起来委实凄惨落魄至极。
 “晚上好，老伙计，”我搭讪道，“来一支雪茄提提神么？”
 “年轻的少东家，瞧着您是个菩萨心肠的大善人，”他对着我递过去的雪茄连连摇头推拒道，“看在全能上帝的面子上，行行好替老汉我讨弄一口烈性朗姆酒吧。老汉这心窝子里快要冻僵发冷死了，脑浆子更是转得跟陀螺似的停不下来，偏偏船上这帮满嘴鸟语的外国畜生生硬得很，连半滴酒星子都不肯赏赐给我。”
-“这有何难，老朋友，包在我身上，”我说着便快步折回舵舱，顺利从意大利船主手里软磨硬泡讨来了一整玻璃瓶整整一品脱（1 pint）的烈性朗姆酒。
+“这有何难，老朋友，包在我身上，”我说着便快步折回舵舱，顺利从意大利船主手里软磨硬泡讨来了一整玻璃瓶一品脱的烈性朗姆酒。
 老高乔汉子一见烈酒顿时两眼放光，一把贪婪抓过酒瓶便仰脖咕咚咕咚猛灌了一大口。“哈！”他先是深情拍了拍酒瓶，继而揉了揉热气腾腾的肚皮长舒一口气，“这一口热酒下肚，当真教人枯木逢春还了魂！这要命的苦海颠簸究竟啥时候是个头啊，少东家？每逢老汉跨马驰骋在原野之上，我能把这一把老骨头全忘个一干二净；可这该死翻滚的混账恶浪，却无时无刻不在狠狠提醒我早已是个风烛残年的糟老头子了。”
 我慢悠悠点燃自己的雪茄，在他身侧盘腿坐下同他促膝长谈起来。
 “哎，你们这些走南闯北的洋大人当真不论在旱地还是汪洋都一个模样从容，”他砸吧着嘴感慨道。
@@ -4531,17 +4567,19 @@ His reply disturbed me not a little, for, after all my precautions, this old man
 
 ===Chinese===
 
-“您竟连雪茄烟都能嚼得喷香——这是何等四平八稳的钢筋铁骨与铁打的肚肠啊！不过有一桩奇事一直教老汉我百思不得其解，老爷；您堂堂一个洋人异乡客，怎会携带着咱们本地的良家女眷一同远渡重洋呢。就说那位生着一双迷人紫罗兰眼眸的俊俏少奶奶吧，她究竟是何方神圣？”
-“她是我的明媒正娶结发妻子，老人家，”我应承道。
-“我就暗忖是这么回事，”他颔首道，“她那副做派，任谁一眼瞧去都知晓定是布宜诺斯艾利斯名门望族里娇生惯养的金枝玉叶。可另一位呢——那位眉宇间笼罩着深重阴霾、整日价面无表情的黑衣夫人？她可绝非阿根廷人；她身上的做派骨相，分明是咱们乌拉圭东岸本土的血脉闺秀。”
-“你这双老眼倒毒辣得很，”我说，“正如你所言，她乃是乌拉圭东岸人，不过她在城里举目无亲孤苦无依，我便好心护送她渡海，引荐她前往对岸的省府投奔知己亲友。”
-老高乔人闻言重重啐了一口唾沫，仰脖又灌下了一大口滚烫的烈酒。“投奔知己亲友！”他冷嘲热讽冷笑起来，“乌拉圭东岸人眼下在对岸哪还寻得出半个亲友善类？咱们在这里浴血厮杀，这群软骨头却躲在海峡对岸安享太平，早把同胞死活忘到了九霄云外。她是哪家府上的千金小姐，少东家？”
-“佩拉尔塔家（Peralta），”我脱口而出道。
-“佩拉尔塔？！”老汉失声惊呼，那双原本浑浊发困的老眼霎时间瞪得铜铃般滚圆，仿佛一瞬间将周身的晕船病痛忘了个一干二净；他那只粗糙如树皮的大手猛然死死扣住我的肩膀，整个人凑上前死死盯视着我的瞳孔。“哪一个佩拉尔塔？”他厉声逼问道。
-“老卡利克斯托·佩拉尔塔上校（Colonel Calixto Peralta）的掌上明珠，”我平静答复道。
-“你莫非在拿老汉开涮不成，年轻的少东家！”他咆哮道，“佩拉尔塔家族的人早就死绝灭门了！漫山遍野全被仇敌杀尽斩绝了！那个老疯子佩拉尔塔纵然尚有一口气在，也是个没了魂魄脑髓的废人；他的独生儿子早早横死沙场，家族的良田基业也早被外人巧取豪夺瓜分干净了。世上哪还有什么佩拉尔塔！”
-“她当真是老上校的亲骨肉千金，多娜·德梅特里亚（Doña Demetria），”我坚定不移地直视着他，“你信也罢，不信也罢，随同我一同渡海的这位夫人，千真万确正是佩拉尔塔家唯一的正统骨血遗孤。”
-“正统遗孤！”他鄙夷地嗤笑一声，连连摇头。
+“您竟连雪茄都能抽得泰然自若——您的脑袋该有多稳、胃肠该有多安生啊！不过有件事一直教我纳闷，老爷：您一个外邦人，怎会带着本地的女子一同赶路呢？就说那位生着紫罗兰色眼眸的俊俏少奶奶吧，她究竟是何许人也？”
+“她是我的妻子，老人家，”我笑着答道，被他的好奇心逗得颇觉有趣。
+“啊，那您已经成亲了——这么年轻？她生得美丽、优雅、教养极佳，无疑是富贵人家的千金，可身子骨太单薄、太单薄了，老爷；总有一天，怕是不会太远的一天——哎，我又何必对着一颗欢快的心预言悲伤呢？只是她的容貌，老爷，于我而言很面生；看不出我所熟知的任何东岸家族的轮廓。”
+“这不难解释，”我惊讶于他的眼力之敏锐，“她是阿根廷人，不是东岸人。”
+“啊，这就说得通了，”他说着，又举起酒瓶猛灌了一大口，“至于与您同行的另一位夫人，我倒不必问您‘她’是谁了。”
+“怎么，她是谁？”我反问道。
+“地地道道的佩拉尔塔家人，”他笃定地答道。
+他的回答令我心头颇为不安，因为尽管我百般提防，这老头说不定正是被人派来追踪德梅特里亚的。
+“不错，”他继续说道，言语间流露出对各大家族与面相了如指掌的明显自得，这倒多少打消了我的疑虑，“是佩拉尔塔家人，既不是马达里亚加家（Madariaga），也不是桑切斯家（Sanchez），更不是塞拉亚家（Zelaya）或伊瓦拉家（Ibarra）。难道我见了佩拉尔塔家人还认不出来吗？”说到这里，他仿佛觉得这种念头荒唐透顶，轻蔑地笑了起来。
+“告诉我，”我说，“你是怎么认出佩拉尔塔家人的？”
+“这还用问！”他惊呼道，“您是漂洋过海来的法国人或德国人，不懂这些事。我为国家扛枪征战整整四十年，难道会不认得佩拉尔塔家人！在尘世间他们与我并肩；我若上天堂，能在那里遇见他们；我若下地狱，也能在那里见到他们；试问我哪一回冲进最惨烈的厮杀之中，不曾看见一位佩拉尔塔早已冲在我前头？可我说的都是往事了，老爷；如今我也像被遗忘在战场上的残兵——留给秃鹫与野狐了。您再也见不到他们行走在大地之上；只有在众人持剑冲杀到一处的地方，您才能寻见他们的枯骨。啊，朋友！”说到此处，这位老兵被悲伤的往事淹没，又举起酒瓶灌了一口。
+“他们不可能全都死了，”我说，“如果真如你所料，与我同行的这位夫人就是佩拉尔塔家人的话。”
+“如我所料！”他轻蔑地重复了一句。
 
 ===Original===
 
@@ -4558,7 +4596,7 @@ I was astonished to hear him, but his last words were a mystery to me.
 
 ===Chinese===
 
-“难道老汉我连自己满嘴嚼的是什么道道都分不清吗，年轻的少东家？他们全都入土死绝了，我明明白白告诉你——死得跟翻过去的旧黄历一样干净，死得跟乌拉圭东岸沦丧的独立与尊严一样荡然无存！当年在希尔·德·洛斯·梅达诺斯（Gil de los Medanos）那场尸山血海的血战中，难道不是老汉我亲手并辔策马护卫着佩拉尔塔家最后的幼苗卡利克斯托（Calixto），亲眼看着那孩子领受了他人生中的头一遭铁血洗礼？！那年他仅仅十五岁（15岁）啊，老爷，仅仅十五岁（15岁）的小雏鹰，便嗷嗷叫着挥刀冲入敌阵冲杀，皆因他骨子里流淌着佩拉尔塔家族天生轻生重义的豪侠心肠、视死如归的孤勇胆魄，以及拔刀断魂的疾速刀法！待到那场恶战硝烟散尽，咱们全军的统帅圣科洛马（Santa Coloma）上校——就是前些日子在圣保罗（San Paulo）不幸阵亡捐躯的那位大英雄——当着全军将士的面将那个英勇的孩子紧紧拥入怀中放声大哭。他早就战死殉国了，老爷，而伴随着小卡利克斯托的马革裹尸，赫赫有名的佩拉尔塔门阀世家便已然彻底断子绝孙化作尘埃了。”
+“难道老汉我连自己满嘴嚼的是什么道道都分不清吗，年轻的少东家？他们全都入土死绝了，我明明白白告诉你——死得跟翻过去的旧黄历一样干净，死得跟东岸区沦丧的独立与尊严一样荡然无存！当年在吉尔-德-洛斯-梅达诺斯（Gil de los Medanos）那场尸山血海的血战中，难道不是老汉我亲手并辔策马护卫着佩拉尔塔家最后的幼苗卡利克斯托（Calixto），亲眼看着那孩子领受了他人生中的头一遭铁血洗礼？！那年他仅仅十五岁啊，老爷，仅仅十五岁的小雏鹰，便嗷嗷叫着挥刀冲入敌阵冲杀，皆因他骨子里流淌着佩拉尔塔家族天生轻生重义的豪侠心肠、视死如归的孤勇胆魄，以及拔刀断魂的疾速刀法！待到那场恶战硝烟散尽，咱们全军的统帅圣科洛马（Santa Coloma）上校——就是前些日子在圣保罗（San Paulo）不幸阵亡捐躯的那位大英雄——当着全军将士的面将那个英勇的孩子紧紧拥入怀中放声大哭。他早就战死殉国了，老爷，而伴随着小卡利克斯托的马革裹尸，赫赫有名的佩拉尔塔门阀世家便已然彻底断子绝孙化作尘埃了。”
 “照这么说，你昔日竟当真深谙熟识圣科洛马？”我追问道，“然而老兄你彻底大错特错了，圣科洛马将军并未在圣保罗沙场捐躯，他早在乱军包围中突围逃出生天了。”
 “坊间那些孤陋寡闻的愚民百姓向来以讹传讹这般嚼舌根，”他愤愤然反唇相讥道，“但他千真万确早已马革裹尸了，皆因他满腔赤诚挚爱着自己的祖国热土，而在这片土地上凡是抱持此等赤胆忠心之士，无一例外全被赶尽杀绝横尸荒野了。面对漫山遍野的重重围剿，他一介孤胆英雄又怎能侥幸脱险逃出生天呢？”
 “我敢对着苍天起誓他绝未阵亡，”面对他那顽固不化的冥顽执拗，我不由得心头火起据理力争道，“我也曾深交熟识于他，老人家，在圣保罗那场喋血溃败之中，我自始至终寸步不离侍立在他马前。”
@@ -4584,9 +4622,9 @@ Next morning we arrived at Buenos Aires, and cast anchor about two miles from sh
 他失声喝彩惊呼道，粗糙的大手猛然死命扣住我的臂膀；恰在此时海船随着巨浪冷不丁剧烈横向颠簸猛晃了一下，这老汉为了稳住重心险些连带着将我也一把拽倒在甲板上。在再次抿了一小口烈性朗姆酒平复下心绪之后，他凝视着我继续穷追不舍地盘问起来：“然而你究竟是何方神圣，年轻的少东家，倘若老汉这番盘问算不上冒昧唐突的话？你手头莫非坐拥着万贯家财、泼天权势抑或是手眼通天的达官贵胄至交，才敢这般大包大揽将这个苦命女人的终身安危全揽在自己一人肩头？难道你当真有天大的本事能够挫败并碾碎那群如狼似虎的凶残死敌，不仅能护卫她的人身周全，更能保全她那座一旦群龙无首便势必沦为强盗贼寇肆意瓜分蚕食的万顷庄园产业？”
 “那么你老人家又究竟是何方神圣呢？”面对这一连串直击要害、针针见血的连环拷问，我自知囊中羞涩无法给出任何令他信服的体面答复，索性反戈一击反唇相讥道，“你平白无故干嘛要打破砂锅问到底盘问我这许多私密？还有，你方才口中所提及的那位身居布宜诺斯艾利斯城中、骨子里流淌着佩拉尔塔家族血脉却连德梅特里亚本人都对其存在全然被蒙在鼓里的通天大人物，究竟又是何许人也？”
 老高乔汉子陷入了良久的缄默死寂，只是意味深长地连连摇晃着脑袋，随后不慌不忙摸出烟草袋，慢条斯理地卷起纸烟吞吐起来。他抽烟的神态极尽从容安详惬意，教我暗自疑心：方才他断然回绝我敬奉的雪茄、以及对着船身颠簸发出的那些呼天抢地的凄苦抱怨，八成纯粹是为了从我手中连蒙带骗套取那整瓶朗姆烈酒所使出的苦肉计罢了。显而易见，此君无论在行伍厮杀还是江湖阅历上都是道行极深的老油条；眼见我守口如瓶再也榨不出半句机密，他便索性紧闭蚌壳彻底拒绝回答我的任何探问。唯恐自己方才在推心置腹中已然鲁莽泄露了太多不该吐露的致命底细，我只得悻悻然抽身离去，折回船舱钻进我的铺位安歇下来。
-翌日破晓拂晓时分，我们的海船终于顺畅抵达了布宜诺斯艾利斯外港，并在距离陆地海岸约莫两英里（2英里）处的开阔锚地抛锚下碇，皆因那已然是吃水较深的客船所能靠近陆地的极限距离了。不多时，一艘悬挂着官府旗帜的缉私海关小艇便靠舷登船临检；在此后颇长一段工夫里，我忙于在舱底清点搬运我们随身携带的少量行囊，并同船老大讨价还价商榷雇佣小艇摆渡送我们登陆上岸的事宜。正当我打点停当诸般杂务之际，眼前的景象却教我冷不丁大吃一惊：只见昨夜同我在船尾通宵对饮攀谈的那位老谋深算的老兵油子，不知何时竟已然大摇大摆端坐在那艘缓缓驶离船舷的海关缉私官艇之中了！德梅特里亚当时恰好扶着甲板栏杆目睹了那老汉下船离去的背影，只见她花容失色神情极度亢奋地快步朝我飞奔过来。
+翌日破晓拂晓时分，我们的海船终于顺畅抵达了布宜诺斯艾利斯外港，并在距离陆地海岸约莫两英里处的开阔锚地抛锚下碇，皆因那已然是吃水较深的客船所能靠近陆地的极限距离了。不多时，一艘悬挂着官府旗帜的缉私海关小艇便靠舷登船临检；在此后颇长一段工夫里，我忙于在舱底清点搬运我们随身携带的少量行囊，并同船老大讨价还价商榷雇佣小艇摆渡送我们登陆上岸的事宜。正当我打点停当诸般杂务之际，眼前的景象却教我冷不丁大吃一惊：只见昨夜同我在船尾通宵对饮攀谈的那位老谋深算的老兵油子，不知何时竟已然大摇大摆端坐在那艘缓缓驶离船舷的海关缉私官艇之中了！德梅特里亚当时恰好扶着甲板栏杆目睹了那老汉下船离去的背影，只见她花容失色神情极度亢奋地快步朝我飞奔过来。
 “理查德，”她气喘吁吁压低嗓音惊呼道，“适才同咱们同船渡海、眼下正乘着官船下船离去的那个人，你留心看清他的真面容了吗？那是圣科洛马（Santa Coloma）将军本尊啊！”
-“哎呀，简直是一派胡言天方夜谭！”我当场失声哑然失笑道，“昨儿个后半夜我同那老汉促膝长谈了整整一个钟头（1小时）之久——那不过是个须发皆白、浑身粗鄙的老高乔牧民罢了，通身上下哪有半点神似威名赫赫的圣科洛马将军呢，跟咱们船上的水手相差无几嘛。”
+“哎呀，简直是一派胡言天方夜谭！”我当场失声哑然失笑道，“昨儿个后半夜我同那老汉促膝长谈了整整一小时之久——那不过是个须发皆白、浑身粗鄙的老高乔牧民罢了，通身上下哪有半点神似威名赫赫的圣科洛马将军呢，跟咱们船上的水手相差无几嘛。”
 “我敢打包票我绝没有看走眼，”她斩钉截铁反驳道，“昔年将军曾不止一次骑马登门拜访过我父亲的大庄园，我打小就同他熟稔相识。
 
 ===Original===
@@ -4606,8 +4644,8 @@ Demetria, who had been trying to soothe Paquíta’s intense excitement and infu
 “他眼下乔装改扮了形容相貌，故意把自己收拾得宛如一个目不识丁的乡野下等人，然而方才当他翻过船舷顺着绳梯迈入缉私艇的那一刹那，他猛然抬起头来同我四目相对；我瞬间认出了他并不由得浑身一震，而他也紧接着冲我报以会心一笑，皆因他心明眼亮，看穿了我已然彻底识破了他的伪装行藏。”
 单单是这个外貌平平无奇的乡野老汉竟能堂而皇之搭乘戒备森严的海关缉私官船从容登岸这一铁证，便足以雄辩地证实他绝非等闲之辈，必定是一位深藏不露、乔装避难的军政要人；至此我心头再无怀疑，德梅特里亚的判断千真万确。我不禁为自己此前竟未能看穿他的伪装假面而懊恼得咬牙切齿；皆因设若我当时但凡多存几分机警灵光，只要稍加留心他言谈举止间偶尔流露出的昔日马科斯·马尔科（Marcos Marcó）那种挥斥方遒的独特气度，我早该将他的真身底细猜个八九不离十了。与此同时我心头更是为德梅特里亚捏了一把冷汗深感自责，皆因显而易见，我昨夜由于愚钝而白白错失了一个从这位大将军口中为她探听出某种对她往后命运至关重要的核心机密的绝佳天赐良机。我深感羞愧难当，甚至不敢当面向她吐露昨夜关于一位身居布宜诺斯艾利斯城中的显贵至亲的对话底细，唯有在心底暗下铁石决心：进城之后哪怕掘地三尺，也定要设法寻访到圣科洛马的下落，撬开他的嘴探问出他所掌握的全部内情。
 登陆上岸之后，我们将随身携带的简陋行李装上一辆双轮轻便马车，一路驱车径直开拔前往坐落在利马街（Calle Lima）上的一家幽静小客栈；那是一处由一位德意志掌柜经营的偏僻僻静之所，但我深知那间客栈向来以清净规矩、为人本分且食宿开销极其公道廉洁而在旅人间有口皆碑。
-当天下午五点左右（5点左右），我们三人正齐聚在客栈二楼临街的客厅里隔窗打量着楼下熙熙攘攘的街市景象，一辆装饰考究华丽的高档双马包车忽然稳稳驻足停泊在客栈的大门阶前，车上端坐着一位气度威严的绅士与两位年轻貌美的名媛闺秀。
-“哎呀，理查德，”帕基塔一瞥见车窗里的人影，顿时激动得近乎失控尖叫起来，“那是堂·潘塔莱翁·比利亚贝尔德法官大人（Don Pantaleon Villaverde）！还有他的两位千金小姐，天哪，他们正开门下车呢！”
+当天下午五点左右，我们三人正齐聚在客栈二楼临街的客厅里隔窗打量着楼下熙熙攘攘的街市景象，一辆装饰考究华丽的高档双马包车忽然稳稳驻足停泊在客栈的大门阶前，车上端坐着一位气度威严的绅士与两位年轻貌美的名媛闺秀。
+“哎呀，理查德，”帕基塔一瞥见车窗里的人影，顿时激动得近乎失控尖叫起来，“那是唐·潘塔莱翁·比利亚贝尔德法官大人（Don Pantaleon Villaverde）！还有他的两位千金小姐，天哪，他们正开门下车呢！”
 “比利亚贝尔德究竟是何许人也？”我一头雾水地追问道。
 “怎么，难道你此前未曾听说过他的大名么？他可是咱们布宜诺斯艾利斯赫赫有名的一品初审大法官（Judge of First Instance），而他的两位掌上明珠更是我自幼同甘共苦、情同手足的最亲密手足闺友啊！天底下怎会有这般不可思议的巧合奇遇呢？哎呀，我必须立刻跑下楼去见她们，向她们打听爸爸（papa）和妈妈（mamita）的近况啊！”话未说完，她眼角早已溢满了止不住的激动热泪。
 正当此时，客栈跑堂的侍者手托着托盘快步登上楼来，毕恭毕敬呈递上一张比利亚贝尔德法官大人专程求见“佩拉尔塔小姐”（Señorita Peralta）的名贵烫金名片拜帖。
@@ -4653,7 +4691,7 @@ I forced a smile, and, taking her hand, assured her that I had heard nothing to 
 
 ===Chinese===
 
-我强颜欢笑挤出一副春风化雨般的从容笑靥，顺势一把将她的柔荑紧紧扣在我的掌心之中，信誓旦旦向她拍胸脯打包票，声称方才并未听闻半点值得教她忧心忡忡的坏消息。“走吧，”我柔声宽慰道，“咱们且回房好好打点收拾行囊，准备明日（明天）一早便启程彻底撤出城池。咱们要折返回当初启程远走高飞的宿命原点——回你父亲名下那座熟悉的大庄园去；皆因你日日夜夜提心吊胆、寝食难安苦苦悬在心头的这一场终极会面，哪怕天崩地裂也终究避无可避，那么早一天直面了结它，对于咱们这帮人而言便早一天彻底解脱。”
+我强颜欢笑挤出一副春风化雨般的从容笑靥，顺势一把将她的柔荑紧紧扣在我的掌心之中，信誓旦旦向她拍胸脯打包票，声称方才并未听闻半点值得教她忧心忡忡的坏消息。“走吧，”我柔声宽慰道，“咱们且回房好好打点收拾行囊，准备明日一早便启程彻底撤出城池。咱们要折返回当初启程远走高飞的宿命原点——回你父亲名下那座熟悉的大庄园去；皆因你日日夜夜提心吊胆、寝食难安苦苦悬在心头的这一场终极会面，哪怕天崩地裂也终究避无可避，那么早一天直面了结它，对于咱们这帮人而言便早一天彻底解脱。”
 
 ## Appendix History of the Banda Orientál / 附录 乌拉圭东岸史略
 ===Original===
@@ -4667,9 +4705,9 @@ The heroic period in South American history then passed away. El Dorado, the Spa
 
 ===Chinese===
 
-在本书中被冠以“紫色国土”之名的这一方国度，最早于公元 1500 年由葡萄牙航海家麦哲伦（Magellan）所勘探发现；当年他放眼眺望那座为日后的国都首府赐名的雄奇山峦孤峰，脱口唤其为“蒙特维迪”（Monte Vidi，意即“我见青山”）。据他当年的航海日志描摹，那是一座宛如高顶礼帽般的锥形山峦；而极有可能的是，在四个世纪（4个世纪）前，那种至今在南威尔士（South Wales）乡间妇女头上仍有穿戴的高耸圆锥尖顶帽，在当年的西班牙与葡萄牙本土正是一种风靡一时的寻常服饰形制。
-随着岁月流转，殖民拓荒者的定居点相继建立；然而那一时期的殖民闯客平生唯独将黄金与惊险传奇奉为至高无上的狂热追求，当发觉在乌拉圭东岸既掘不出万贯金矿、又无任何惊世奇遇可寻之际，他们便对这片土地弃如敝履极少放在心上。在整整两个世纪（2个世纪）的漫长光阴里，这片水土近乎被它的白人宗主们彻底遗忘冷落，任由早期随船运入的牲畜牛马在此繁衍生息，并最终重返茹毛饮血的原始野生状态，以惊人的几何级数繁衍遍布漫山遍野。
-随后，南美洲拓荒青史上那段轰轰烈烈的英雄传奇纪元渐渐落下帷幕。往昔西班牙狂徒顶礼膜拜的“黄金国”（El Dorado）与精神圣殿“新耶路撒冷”，终究随风化作了弥漫着疟疾瘟疫的瘴气毒雾与遮天蔽日的吸血蚊云；至于传闻中那些横行大陆的亚马逊女战士、通天巨人、侏儒侏儒矮人，
+在本书中被冠以“紫色国土”之名的这一方国度，最早于公元 1500 年由葡萄牙航海家麦哲伦（Magellan）所勘探发现；当年他放眼眺望那座为日后的国都首府赐名的雄奇山峦孤峰，脱口唤其为“蒙特维迪”（Monte Vidi，意即“我见青山”）。据他当年的航海日志描摹，那是一座宛如高顶礼帽般的锥形山峦；而极有可能的是，在四个世纪前，那种至今在南威尔士（South Wales）乡间妇女头上仍有穿戴的高耸圆锥尖顶帽，在当年的西班牙与葡萄牙本土正是一种风靡一时的寻常服饰形制。
+随着岁月流转，殖民拓荒者的定居点相继建立；然而那一时期的殖民闯客平生唯独将黄金与惊险传奇奉为至高无上的狂热追求，当发觉在乌拉圭东岸既掘不出万贯金矿、又无任何惊世奇遇可寻之际，他们便对这片土地弃如敝履极少放在心上。在整整两个世纪的漫长光阴里，这片水土近乎被它的白人宗主们彻底遗忘冷落，任由早期随船运入的牲畜牛马在此繁衍生息，并最终重返茹毛饮血的原始野生状态，以惊人的几何级数繁衍遍布漫山遍野。
+随后，南美洲拓荒青史上那段轰轰烈烈的英雄传奇纪元渐渐落下帷幕。往昔西班牙狂徒顶礼膜拜的“黄金国”（El Dorado）与精神圣殿“新耶路撒冷”，终究随风化作了弥漫着疟疾瘟疫的瘴气毒雾与遮天蔽日的吸血蚊云；至于传闻中那些横行大陆的亚马逊女战士、通天巨人、侏儒矮人，
 
 > “以及那食人部落，还有那些头颅
 > 生长在双肩之下的异形怪人，”
@@ -4681,8 +4719,8 @@ At the beginning of the nineteenth century the English invasion burst like a sud
 
 ===Chinese===
 
-待到世人抵近前去抽丝剥茧细细查验之际，方才恍然大悟：凡此种种神怪传闻，归根结底不过是放眼整个辽阔大陆、体貌特征大同小异的各色红种印第安土著部族罢了。来自旧大陆的流亡浪子们早已厌倦了在茫茫热带雨林中盲目求索、到头来却仅仅沦为繁花丛中凄凉白骨坟茔的命运。他们心力交瘁痛心疾首，纷纷从那片不久前还曾孕育出灿烂辉煌“太阳之子”（印加王朝）帝国的浩瀚荒原上绝望折返。昔日堆积如山的万贯奇珍异宝早被肆意挥霍挥霍殆尽。圣保罗猎奴队（Paulists）针对耶稣会传教区（Jesuit missions）所发动的灭绝人性的残酷十字军东征杀戮亦已归于沉寂，皆因那些惨无人道的奴隶贩子早已将拓荒原野上那一座座如花似锦的花园村社彻底夷为废墟平地。少数侥幸死里逃生的归化信徒只得重新遁入密林重操茹毛饮血的野蛮生涯，而那些昔日替天主牧羊传道功勋卓著的神父修士们，要么心碎肠断在颠沛流离中客死异乡，要么随波逐流在其他流亡泥淖中湮灭无闻。直至步入沉稳清醒的十八世纪（18世纪），当一切虚妄的黄金狂热彻底幻灭破灭之后，西班牙帝国方才如梦初醒：惊觉在自己同葡萄牙帝国所共同瓜分盘踞的南美温带沃土之中，实则怀抱着一片生机盎然、酷似本土且极具耕作繁育潜力的明媚“小西班牙”。近乎同一时期，葡萄牙当局亦惊喜察觉到：设若将这片气候宜人、酷似故土卢西塔尼亚气候（Lusitanian climate）的温润宝地收入囊中，恰可将他们在南方浩瀚庞大的殖民帝国版图修葺得尽善尽美天衣无缝。刹那间，这两大不可一世的殖民列强巨头便为争夺乌拉圭东岸（Banda）的宗主大权展开了旷日持久的拔刀争斗——纵然这片土地上既未曾矗立着熔铸黄金的神圣殿堂，亦不曾栖息着任何神话异族，更不曾喷涌着永葆青春的不老神泉。这场旷日持久的边境争端原本足以天长地久无限期拖延胶着下去，皆因交战双方在漫长拉锯中皆显得漫不经心疲惫不堪，若非不久之后一连串席卷全球的惊天历史巨浪彻底将这些鸡毛蒜皮的边境摩擦吞没颠覆的话。
-行至十九世纪（19世纪）初叶，大英帝国的远征侵略狂澜宛如平地惊雷般猝然在这片土地上炸响。横跨在这条宛如内海般浩瀚大河两岸的东西双雄——东岸的蒙得维的亚与西岸的布宜诺斯艾利斯——相继失守陷落又相继被当地军民浴血收复夺回。这场短暂的英伦风暴固然匆匆烟消云散，然而它所引发的连锁震荡，却宛如催化剂般直接催生加速了 1810 年席卷南美的五月独立革命风暴，并最终以西班牙帝国彻底丧失其在美洲全境的全部殖民宗主属地而悲壮收场。然而历史的沧桑巨变，带给历尽磨难苦难深重的乌拉圭东岸的，却仅仅是接踵而至的崭新战火与喋血浩劫。西班牙与葡萄牙之间绵延百年的祖传宿怨，原封不动遗留转嫁给了新崛起的巴西帝国与新诞生的阿根廷联邦；这两大新兴霸权巨兽为争夺吞并这片弹丸沃土大打出手兵戎相见，残酷争夺自始至终拉锯持续至 1828 年，双方在两败俱伤精疲力竭之余，方才终于达成和平条约，共同签署协议允许这片苦难热土依照自身的心意独立自治。
+待到世人抵近前去抽丝剥茧细细查验之际，方才恍然大悟：凡此种种神怪传闻，归根结底不过是放眼整个辽阔大陆、体貌特征大同小异的各色红种印第安土著部族罢了。来自旧大陆的流亡浪子们早已厌倦了在茫茫热带雨林中盲目求索、到头来却仅仅沦为繁花丛中凄凉白骨坟茔的命运。他们心力交瘁痛心疾首，纷纷从那片不久前还曾孕育出灿烂辉煌“太阳之子”（印加王朝）帝国的浩瀚荒原上绝望折返。昔日堆积如山的万贯奇珍异宝早被肆意挥霍殆尽。圣保罗猎奴队（Paulists）针对耶稣会传教区（Jesuit missions）所发动的灭绝人性的残酷十字军东征杀戮亦已归于沉寂，皆因那些惨无人道的奴隶贩子早已将拓荒原野上那一座座如花似锦的花园村社彻底夷为废墟平地。少数侥幸死里逃生的归化信徒只得重新遁入密林重操茹毛饮血的野蛮生涯，而那些昔日替天主牧羊传道功勋卓著的神父修士们，要么心碎肠断在颠沛流离中客死异乡，要么随波逐流在其他流亡泥淖中湮灭无闻。直至步入沉稳清醒的十八世纪，当一切虚妄的黄金狂热彻底幻灭破灭之后，西班牙帝国方才如梦初醒：惊觉在自己同葡萄牙帝国所共同瓜分盘踞的南美温带沃土之中，实则怀抱着一片生机盎然、酷似本土且极具耕作繁育潜力的明媚“小西班牙”。近乎同一时期，葡萄牙当局亦惊喜察觉到：设若将这片气候宜人、酷似故土卢西塔尼亚气候（Lusitanian climate）的温润宝地收入囊中，恰可将他们在南方浩瀚庞大的殖民帝国版图修葺得尽善尽美天衣无缝。刹那间，这两大不可一世的殖民列强巨头便为争夺乌拉圭东岸（Banda）的宗主大权展开了旷日持久的拔刀争斗——纵然这片土地上既未曾矗立着熔铸黄金的神圣殿堂，亦不曾栖息着任何神话异族，更不曾喷涌着永葆青春的不老神泉。这场旷日持久的边境争端原本足以天长地久无限期拖延胶着下去，皆因交战双方在漫长拉锯中皆显得漫不经心疲惫不堪，若非不久之后一连串席卷全球的惊天历史巨浪彻底将这些鸡毛蒜皮的边境摩擦吞没颠覆的话。
+行至十九世纪初叶，大英帝国的远征侵略狂澜宛如平地惊雷般猝然在这片土地上炸响。横跨在这条宛如内海般浩瀚大河两岸的东西双雄——东岸的蒙得维的亚与西岸的布宜诺斯艾利斯——相继失守陷落又相继被当地军民浴血收复夺回。这场短暂的英伦风暴固然匆匆烟消云散，然而它所引发的连锁震荡，却宛如催化剂般直接催生加速了 1810 年席卷南美的五月独立革命风暴，并最终以西班牙帝国彻底丧失其在美洲全境的全部殖民宗主属地而悲壮收场。然而历史的沧桑巨变，带给历尽磨难苦难深重的乌拉圭东岸的，却仅仅是接踵而至的崭新战火与喋血浩劫。西班牙与葡萄牙之间绵延百年的祖传宿怨，原封不动遗留转嫁给了新崛起的巴西帝国与新诞生的阿根廷联邦；这两大新兴霸权巨兽为争夺吞并这片弹丸沃土大打出手兵戎相见，残酷争夺自始至终拉锯持续至 1828 年，双方在两败俱伤精疲力竭之余，方才终于达成和平条约，共同签署协议允许这片苦难热土依照自身的心意独立自治。
 
 ===Original===
 
@@ -4690,4 +4728,4 @@ After thus acquiring its independence, the little Belgium of the New World cast 
 
 ===Chinese===
 
-在以这般惨烈代价终于赢取自身独立主权之后，这个被世人誉为“新大陆的比利时”的崭新国度，毅然决然彻底剥除抛弃了那个外表看似优美华丽、实则承载着屈辱奴役记忆的强加省名“西斯普拉廷”（Cisplatina），重新昂首启用了那个自古流淌在原野长风中的欢畅古称——“乌拉圭东岸”（Banda Orientál）。怀揣着挣脱枷锁的轻快豪迈心扉，这个年轻国度的儿女们旋即在政治阵营上决裂分化成了势不两立的两大死敌党派——白党（Whites）与红党（Reds）。无休无止争夺最高统治霸权的血腥党争厮杀自此拉开帷幕，而在这一场场骨肉相残的内耗浩劫之中，隔岸观火的阿根廷人与巴西人则早把当年的神圣停战公约抛诸脑后，无休无止地在暗中拉偏条煽风点火选边站队。然而对于这场宛如乌鸦与喜鹊之间无谓互啄厮杀的漫长喋血内耗，在此多费笔墨赘述实属徒劳，皆因纵然这场自相残杀的惨剧已然在血雨腥风中足足延宕了整整大半个世纪（75年）之久，时至今日却依然未曾彻底偃旗息鼓画上休止符。本书中所巨细靡遗描摹记录的那场波澜壮阔的荒原漫游与生死历险，将我们的思绪重新引领折回至上个世纪六十年代末至七十年代初（19世纪60年代末至70年代初，'60s 或 '70s）的那段沧桑岁月——彼时整座国度依旧完完全全停滞保留在殖民统治时代遗留下来的原始蛮荒旧貌之中；彼时蒙得维的亚长达十年（10年）之久的漫长血腥大围城战硝烟尚未散尽，亦未沦为遥不可及的陈年旧事；而在旅人沿途萍水相逢擦肩而过的寻常乡野高乔父老之中，俯拾皆是不曾卸甲、曾亲身在那场十载围城喋血洗礼中出生入死抛洒热血的铁血老兵。
+在以这般惨烈代价终于赢取自身独立主权之后，这个被世人誉为“新大陆的比利时”的崭新国度，毅然决然彻底剥除抛弃了那个外表看似优美华丽、实则承载着屈辱奴役记忆的强加省名“西斯普拉蒂纳”（Cisplatina），重新昂首启用了那个自古流淌在原野长风中的欢畅古称——“乌拉圭东岸”（Banda Orientál）。怀揣着挣脱枷锁的轻快豪迈心扉，这个年轻国度的儿女们旋即在政治阵营上决裂分化成了势不两立的两大死敌党派——白党（Whites）与红党（Reds）。无休无止争夺最高统治霸权的血腥党争厮杀自此拉开帷幕，而在这一场场骨肉相残的内耗浩劫之中，隔岸观火的阿根廷人与巴西人则早把当年的神圣停战公约抛诸脑后，无休无止地在暗中拉偏条煽风点火选边站队。然而对于这场宛如乌鸦与喜鹊之间无谓互啄厮杀的漫长喋血内耗，在此多费笔墨赘述实属徒劳，皆因纵然这场自相残杀的惨剧已然在血雨腥风中足足延宕了四分之三个世纪之久，时至今日却依然未曾彻底偃旗息鼓画上休止符。本书中所巨细靡遗描摹记录的那场波澜壮阔的荒原漫游与生死历险，将我们的思绪重新引领折回至上个世纪六十年代末或七十年代初的那段沧桑岁月——彼时整座国度依旧完完全全停滞保留在殖民统治时代遗留下来的原始蛮荒旧貌之中；彼时蒙得维的亚长达十年之久的漫长血腥大围城战硝烟尚未散尽，亦未沦为遥不可及的陈年旧事；而在旅人沿途萍水相逢擦肩而过的寻常乡野高乔父老之中，俯拾皆是不曾卸甲、曾亲身在那场十载围城喋血洗礼中出生入死抛洒热血的铁血老兵。

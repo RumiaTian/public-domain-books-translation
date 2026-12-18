@@ -8,11 +8,12 @@ For him the personified elements and other spirits played in a vast world right 
 Iktomi, the snare weaver, Iya, the Eater, and Old Double-Face are not wholly fanciful creatures.
 
 ===Chinese===
+
 这些传说，是我们这片国土上那已然消逝的处女地的遗珍。这些故事，还有许许多多别的故事，正是黑发的小土著孩子最爱在夜晚的炉火旁聆听的。
 
 在他眼里，人格化的自然元素和别的精灵，就在棚屋（wigwam）中央炉火四周那片广阔的天地里嬉戏。
 
-伊克托米（Iktomi）这织罗网的，伊亚（Iya）那吞食一切的，还有双面老怪（Old Double-Face），都并非全然凭空虚构的角色。
+伊克托米（Iktomi）这织罗网的，食兽伊亚（Iya），还有双面老怪（Old Double-Face），都并非全然凭空虚构的角色。
 
 ===Original===
 There were other worlds of legendary folk for the young aborigine, such as “The Star-Men of the Sky,” “The Thunderbirds Blinking Zigzag Lightning,” and “The Mysterious Spirits of Trees and Flowers.”

@@ -38,7 +38,7 @@ Jarvis chuckled. “Anyway,” he said, “if we once get back home, I’m going
 
 「烂透了！」队长哼道，「听着像本教人做甜点（desserts）的食谱。你起码得叫它《火星人的情爱生活》之类的。」
 
-「总之，」他说，「只要回了家，有什么好处我就抓什么好处，而且永远、永远不再离开地球，远到超出一架像样的平流层飞机能送我到的地界。在咱们脚下这颗干瘪药丸上跋涉过之后，我算是学会疼惜地球了。」
+贾维斯轻笑一声。「总之，」他说，「只要回了家，有什么好处我就抓什么好处，而且永远、永远不再离开地球，远到超出一架像样的平流层飞机能送我到的地界。在咱们脚下这颗干瘪药丸上跋涉过之后，我算是学会疼惜地球了。」
 
 「我敢打赌，后年你就回来了。」队长咧嘴一笑，「你还惦记着来看你的老伙计——那只会耍把戏的鸵鸟呢。」
 
@@ -58,7 +58,7 @@ The captain nodded toward the stern, whence issued at that moment a medley of bl
 ===Chinese===
 「你们俩，一对疯子。」哈里森评道。他眯起眼，透过舷窗望向克梅里乌姆海（Mare Cimmerium）灰蒙蒙的幽暗。「太阳出来了。」他顿了顿。「听着，迪克——你和勒罗伊（Leroy）驾驶另一艘辅助火箭出去，把那些胶卷捞回来。」
 
-贾维斯直瞪眼。「俺和勒罗伊？」他连语法也不讲究地照搬了一遍。「干嘛不俺和普茨？万一火箭半道上闹脾气，工程师总还有几分把握把咱们弄过去、再弄回来。」
+贾维斯直瞪眼。「我和勒罗伊？」他连语法也不讲究地照搬了一遍。「干嘛不我和普茨？万一火箭半道上闹脾气，工程师总还有几分把握把咱们弄过去、再弄回来。」
 
 队长朝船尾一颔首；那边此刻正传出一阵敲打声，夹着喉音的咒骂。「普茨（Putz）正在给『阿瑞斯』号检查五脏六腑。」他宣布，「起程前他有的忙，我要每颗螺栓都过一遍目。解缆之后再想修，可就迟了。」
 
@@ -100,11 +100,11 @@ The under-jets roared out their fiery atomic blast; dirt and bits of shattered b
 It was four days before he saw the rocket again. Just at evening, as the sun dropped behind the horizon with the suddenness of a candle falling into the sea, the auxiliary flashed out of the southern heavens, easing gently down on the flaming wings of the under-jets. Jarvis and Leroy emerged, passed through the swiftly gathering dusk, and faced him in the light of the *Ares*. He surveyed the two; Jarvis was tattered and scratched, but apparently in better condition than Leroy, whose dapperness was completely lost. The little biologist was pale as the nearer moon that glowed outside; one arm was bandaged in thermo-skin and his clothes hung in veritable rags. But it was his eyes that struck Harrison most strangely; to one who lived these many weary days with the diminutive Frenchman, there was something queer about them. They were frightened, plainly enough, and that was odd, since Leroy was no coward or he’d never have been one of the four chosen by the Academy for the first Martian expedition. But the fear in his eyes was more understandable than that other expression, that queer fixity of gaze like one in a trance, or like a person in an ecstasy. “Like a chap who’s seen Heaven and Hell together,” Harrison expressed it to himself. He was yet to discover how right he was.
 
 ===Chinese===
-贾维斯和勒罗伊穿过气闸，走上灰色的平原。稀薄的空气还没让初升的太阳焐热，像针一样咬着皮肉和肺叶，两人喘作一团，直犯窒息。他们一屁股坐倒在地，等着各自的身子——在地球上经数月适应舱操练出来的身子——去迁就这稀薄的大气。勒罗伊的脸照例憋成青紫色，贾维斯听见自己的呼吸在喉咙里呼噜作响。但五分钟后，不适退去；两人起身，钻进停在『阿瑞斯』号黑色船壳旁的那艘小辅助火箭。
+贾维斯和勒罗伊穿过气闸，走上灰色的平原。稀薄的空气还没让初升的太阳焐热，像针一样咬着皮肉和肺叶，两人喘作一团，直犯窒息。他们一屁股坐倒在地，等着各自的身子——在地球上经数月适应舱操练出来的身子——去迁就这稀薄的大气。勒罗伊的脸照例憋成青紫色，贾维斯听见自己的呼吸在喉咙里呼噜作响。但五分钟后，不适退去；两人起身，钻进停在「阿瑞斯」号黑色船壳旁的那艘小辅助火箭。
 
 底部喷焰轰然喷出炽烈的原子喷焰；火箭升起时，泥土和震碎的拟植虫（biopod）残块打着旋儿，飞成一片烟云。哈里森望着那枚飞行器拖着烈焰向南而去，随后回身干活。
 
-四天后，他才再见到那艘火箭。正是傍晚时分，太阳沉下地平线，快得像一支蜡烛坠进海里；辅助火箭从南天闪现而出，驾着底部喷焰的烈焰之翼，轻轻降落。贾维斯和勒罗伊出得舱来，穿过迅速拢聚的暮色，站到『阿瑞斯』号的灯光下面前。他打量这两人：贾维斯衣衫褴褛、遍体划痕，但显然比勒罗伊强——后者那一身利落劲儿荡然无存。矮个生物学家苍白得像外面那颗泛光的近月；一条胳膊缠着保温皮（thermo-skin）绷带，衣服真真挂成了破布条。可最叫哈里森觉得异样的是他的眼睛；同这个矮小的法国人朝夕熬过这许多疲惫日子的人，一眼便看得出那眼神不对。那分明是惊恐——这就够怪了，勒罗伊绝非懦夫，否则学院也不会挑他进首支火星探险队那四人之列。可他眼里的恐惧，倒还比不上另一种神情费解——那呆定的凝视，像中了催眠，又像沉浸在某样极乐里。「活像同时见过天堂与地狱的家伙。」哈里森心里如此形容。他还要再过些时候，才知道自己形容得有多准。
+四天后，他才再见到那艘火箭。正是傍晚时分，太阳沉下地平线，快得像一支蜡烛坠进海里；辅助火箭从南天闪现而出，驾着底部喷焰的烈焰之翼，轻轻降落。贾维斯和勒罗伊出得舱来，穿过迅速拢聚的暮色，站到「阿瑞斯」号的灯光下面前。他打量这两人：贾维斯衣衫褴褛、遍体划痕，但显然比勒罗伊强——后者那一身利落劲儿荡然无存。矮个生物学家苍白得像外面那颗泛光的近月；一条胳膊缠着保温皮（thermo-skin）绷带，衣服真真挂成了破布条。可最叫哈里森觉得异样的是他的眼睛；同这个矮小的法国人朝夕熬过这许多疲惫日子的人，一眼便看得出那眼神不对。那分明是惊恐——这就够怪了，勒罗伊绝非懦夫，否则学院也不会挑他进首支火星探险队那四人之列。可他眼里的恐惧，倒还比不上另一种神情费解——那呆定的凝视，像中了催眠，又像沉浸在某样极乐里。「活像同时见过天堂与地狱的家伙。」哈里森心里如此形容。他还要再过些时候，才知道自己形容得有多准。
 
 ===Original===
 He assumed a gruffness as the weary pair sat down. “You’re a fine looking couple!” he growled. “I should’ve known better than to let you wander off alone.” He paused. “Is your arm all right, Leroy? Need any treatment?”
@@ -234,7 +234,7 @@ Jarvis answered. “It’s all right﻿—just gashed. No danger of infection he
 
 「午后过半，我们寻到我那艘火箭的残骸。原封未动；我们拾回胶卷，商量下一步。我想尽可能找到特维尔；从他朝南指的那一出推断，他家就在泰利左近。我们拟了航线，断定此刻脚下的沙漠是泰利二号；泰利一号当在我们东面。于是凭着一股直觉，我们决定去瞧瞧泰利一号——嗡的一声，去了。」
 
-「der 马达呢？」普茨打破长久的沉默，问道。
+「那马达呢？」普茨打破长久的沉默，问道。
 
 「说来稀奇，一路没闹半点毛病，卡尔。你那套原子喷焰好使得很。我们嗡嗡前行，飞得颇高，好望得远些——我说约莫五万英尺。泰利二号铺展开来，像一张橙色地毯；过了一阵，我们到了圈着它的那道克罗尼乌姆海（Mare Chronium）灰色支臂跟前。那道窄；半小时便飞越过去，眼前就是泰利一号——同它的孪生兄弟一样的橙色沙漠。我们转向南，朝奥斯特拉利斯海（Mare Australe）去，沿着沙漠边缘飞。临近日落，我们发现了它。」
 
@@ -354,9 +354,9 @@ Harrison glanced at a Schiaparelli chart. “About 60﻿—eh?” he said. “Cl
 “Man, we were glad to see each other! Tweel set up a twittering and chirping like a farm in summer and went sailing up and coming down on his beak, and I would have grabbed his hands, only he wouldn’t keep still long enough.
 
 ===Chinese===
-「我大喊一声『Tweel！』可他只顾瞪眼；我这才明白，他并非特维尔，而是他同族的另一个火星人。特维尔的羽状饰物更偏橙色，个子也比这位高出好几英寸。勒罗伊激动得语无伦次，那火星人则把凶悍的喙一直对准我们，我只好上前充当和事佬。我拿满含疑问的腔调道了声『Tweel？』毫无反应。试了十来遍，终究只得作罢；我们对不上话。」
+「我大喊一声『特维尔！』可他只顾瞪眼；我这才明白，他并非特维尔，而是他同族的另一个火星人。特维尔的羽状饰物更偏橙色，个子也比这位高出好几英寸。勒罗伊激动得语无伦次，那火星人则把凶悍的喙一直对准我们，我只好上前充当和事佬。我拿满含疑问的腔调道了声『特维尔？』毫无反应。试了十来遍，终究只得作罢；我们对不上话。」
 
-「勒罗伊和我朝石棚走去，那火星人尾随而来。又有两回，别的火星人汇了进来；每回我都冲他们喊『Tweel』，他们只管瞪着我们。我们便这么信步走着，三个跟班缀在后面；忽然我想到，兴许毛病出在我的火星口音上。我面向那一伙，学着特维尔本人的腔调打了个颤音：『Trrrweerrlll！』就这么念的。」
+「勒罗伊和我朝石棚走去，那火星人尾随而来。又有两回，别的火星人汇了进来；每回我都冲他们喊『特维尔』，他们只管瞪着我们。我们便这么信步走着，三个跟班缀在后面；忽然我想到，兴许毛病出在我的火星口音上。我面向那一伙，学着特维尔本人的腔调打了个颤音：『Trrrweerrlll！』就这么念的。」
 
 「这下灵了！其中一个把脑袋一旋，足足转了九十度，尖叫一声『Trrrweeerrlll！』片刻之后，特维尔像离弦之箭，掠过近处的石棚滑翔而来，以喙点地，正落在我面前！」
 
@@ -372,7 +372,7 @@ Harrison glanced at a Schiaparelli chart. “About 60﻿—eh?” he said. “Cl
 “The place was a mystery. Sometimes Tweel would show us through a hall that would have housed an ocean-liner, and he’d seem to swell with pride﻿—and we couldn’t make a damn thing of it! As a display of architectural power, the city was colossal; as anything else it was just nutty!
 
 ===Chinese===
-「其余的火星人和勒罗伊只管干瞧。过了一阵，特维尔不蹦了，局面便僵在那儿。我们同先前一样无法交谈，我喊了两声『Tweel』、他应了两声『Tick』之后，多半没辙了。不过当时才上午过了一半，而尽量摸清特维尔和这座城看来要紧，我便提议：他要是不忙，就领我们到各处走走。我朝后面的建筑指指，又指指他和我们，把这层意思比划了过去。」
+「其余的火星人和勒罗伊只管干瞧。过了一阵，特维尔不蹦了，局面便僵在那儿。我们同先前一样无法交谈，我喊了两声『特维尔』、他应了两声『Tick』之后，多半没辙了。不过当时才上午过了一半，而尽量摸清特维尔和这座城看来要紧，我便提议：他要是不忙，就领我们到各处走走。我朝后面的建筑指指，又指指他和我们，把这层意思比划了过去。」
 
 「唔，他显然不算忙，因为他同我们一道出发了，领先时还来上一个一百五十英尺的俯冲，看得勒罗伊直倒抽气。等我们赶上，他说了句类似『一一二——二二四——不，不——是，是——石头——不夫吸！』的话。听着不像有什么深意；兴许他只是想让勒罗伊知道他会讲英语，也兴许只是把肚里的词汇过了一遍，好提提记性。」
 
@@ -530,7 +530,7 @@ Harrison and Putz stared. “Sun-power!” grunted the captain. “That’s prim
 
 「唔，」贾维斯继续，「这座城便是给水流增压的中继站之一。他们的动力厂是那些巨构中唯一看着有些实际用处的，值得一看。可惜你没亲眼见着，卡尔；你只好从我们的照片里尽力琢磨了。那是一座太阳能电厂！」
 
-哈里森和普茨瞪目结舌。「太阳能！」队长哼道，「可真原始！」工程师还加重语气补了声「*Ja*（正是）！」以示赞同。
+哈里森和普茨瞪目结舌。「太阳能！」队长哼道，「可真原始！」工程师还加重语气补了声「*Ja*！」以示赞同。
 
 「也没那么原始。」贾维斯纠正，「阳光聚焦在一面大凹面镜正中一个古怪的圆筒上，他们便从里面引出电流。电驱动水泵。」
 
@@ -856,7 +856,7 @@ Putz nodded, but Harrison cut in. “Here’s a puzzler. With only coal and oil�
 
 「差得远呢！」贾维斯回敬，「没答案的问题还剩一大把。」
 
-「*Ja*！」普茨接得干脆，「der 蒸发——它是怎么给止住滴？」
+「*Ja*！」普茨接得干脆，「那蒸发——它是怎么给止住滴？」
 
 「运河里的蒸发？这个我也纳闷过；那几千英里水路，又顶着这般低的气压，照理耗损不小。可答案简单得很；他们在水面上浮着一层油皮。」
 
@@ -872,9 +872,9 @@ The engineer nodded. “*Ja!* Der shteam﻿—engine﻿—it iss *sieben-und zwa
 “Yeah?” queried Jarvis sardonically. “You answer these, then. What was the nature of that vast empty city? Why do the Martians *need* canals, since we never saw them eat or drink? Did they really visit the earth before the dawn of history, and, if not atomic energy, what powered their ship? Since Tweel’s race seems to need little or no water, are they merely operating the canals for some higher creature that does? *Are* there other intelligences on Mars? If not, what was the demon-faced imp we saw with the book? There are a few mysteries for you!”
 
 ===Chinese===
-「容易！」贾维斯咧嘴，「火星的引力，火星的空气——答案尽在于此。算算看：第一，他们挖出的土，分量只有地球上的三分之一。第二，此地的蒸汽机膨胀时，对抗的气压比地球上每平方英寸低十磅。第三，他们在此地能把机器造大三倍，内里的分量却不增。对吧，普茨？」
+「容易！」贾维斯咧嘴，「火星的引力，火星的空气——答案尽在于此。算算看：第一，他们挖出的土，分量只有地球上的三分之一。第二，此地的蒸汽机膨胀时，对抗的气压比地球上每平方英寸低十磅。第三，他们在此地能把机器造大三倍，内里的分量却不增。第四，整颗行星几乎是一马平川。对吧，普茨？」
 
-工程师点头。「*Ja*！der 蒸汽——蒸汽机——是 *sieben-und zwanzig*——二十七倍，在这地方，效力高二十七倍。」
+工程师点头。「*Ja*！那蒸汽——蒸汽机——是 *sieben-und zwanzig*——二十七倍，在这地方，效力高二十七倍。」
 
 「好吧，这么一来，最后一个谜也交了差。」哈里森沉吟。
 

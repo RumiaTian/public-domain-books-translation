@@ -30,7 +30,7 @@ I might have used proper names; but if the spirit of it survives Prussia—my am
 
 除了战争。
 
-首先，这本书与诗无关。
+最重要的是，这本书与诗无关。
 
 它的主题是战争，以及战争的悲悯。
 

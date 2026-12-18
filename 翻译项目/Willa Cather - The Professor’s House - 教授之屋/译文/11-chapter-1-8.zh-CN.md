@@ -35,15 +35,17 @@ Louie was so warm with his plan that the Professor could only express satisfacti
 At eight o’clock he and his wife were in their places in the Auditorium. The overture brought a smile to his lips and a gracious mood to his heart. The music seemed extraordinarily fresh and genuine still. It might grow old-fashioned, he told himself, but never old, surely, while there was any youth left in men. It was an expression of youth—that, and no more; with the sweetness and foolishness, the lingering accent, the heavy stresses—the delicacy, too—belonging to that time. After the entrance of the hero, Lillian leaned toward him and whispered: “Am I over-credulous? He looks to me exactly like the pictures of Goethe in his youth.”
 
 ===Chinese===
+
 「我猜就是！」路易吻了两位女士，以表示他的满意。教授已经把接受盛情款待时那一番良心上的不安忘得一干二净。他真的十分高兴能住上临湖的窗子，不必再搬到另一家旅馆去。马塞勒斯一家回自己的房间去之后，他一边打开行李，一边对妻子说，和路易、罗莎蒙德住在同一层楼上，实在方便得多。「总比老是要叫马车横穿芝加哥去会他们强，不是吗？」
-八点钟，他和妻子已经在剧院大堂（Auditorium）的位子上坐好。序曲使他嘴角浮起微笑，心里升起一片温柔。这音乐似乎格外清新、真挚。它也许会变得过时，他对自己说，但绝不会变得衰老——只要人身上还残存着一点青春，就一定不会。它是青春的一种表露——如此而已，再无其他；它带着那一段时光所有的甜蜜与痴傻、缠绵的口吻、沉重的重音——也带着那时的纤巧。男主角登场之后，莉莲凑过来低声说：「是我太轻信了吗？他看起来简直就跟歌德（Goethe）年轻时的画像一模一样。」
+八点钟，他和妻子已经在礼堂剧院（Auditorium）的位子上坐好。序曲使他嘴角浮起微笑，心里升起一片温柔。这音乐似乎格外清新、真挚。它也许会变得过时，他对自己说，但绝不会变得衰老——只要人身上还残存着一点青春，就一定不会。它是青春的一种表露——如此而已，再无其他；它带着那一段时光所有的甜蜜与痴傻、缠绵的口吻、沉重的重音——也带着那时的纤巧。男主角登场之后，莉莲凑过来低声说：「是我太轻信了吗？他看起来简直就跟歌德（Goethe）年轻时的画像一模一样。」
 
 ===Original===
 “So he does to me. He is certainly as tall as Goethe. I didn’t know tenors were ever so tall. The *Mignon* seems young, too.”
 She was slender, at any rate, and very fragile beside the courtly *Wilhelm*. When she began her immortal song, one felt that she was right for the part, the pure lyric soprano that suits it best, and in her voice there was something fresh and delicate, like deep wood flowers. “*Connais-tu-le-pays*”—it stirred one like the odours of early spring, recalled the time of sweet, impersonal emotions.
 
 ===Chinese===
-「我看也像。他的身高肯定和歌德差不多。我还从不知道男高音能有这么高的个子。这位《迷娘》看上去也很年轻。」
+
+「我看也像。他的身高肯定和歌德差不多。我还从不知道男高音能有这么高的个子。这位「迷娘」看上去也很年轻。」
 无论如何，她是苗条的，在那风度翩翩的威廉（*Wilhelm*）身旁显得十分娇弱。当她唱起那支不朽的歌，人便觉出她是再合适这个角色不过了——那种最与之相配的纯净的抒情女高音——而她的嗓音里有某种清新纤柔的东西，像幽深树林里的花朵。「你可知道那地方」（*Connais-tu-le-pays*）——它像早春的气息一样搅动人的心，唤回那段甜蜜而超然于自我的情感的时光。
 
 ===Original===

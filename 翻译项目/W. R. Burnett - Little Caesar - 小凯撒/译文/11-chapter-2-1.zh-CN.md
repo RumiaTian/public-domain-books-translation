@@ -193,7 +193,7 @@ One of the check girls screamed piercingly. The waiter’s knees buckled and he 
 里科还没来得及开口，乔·马萨拉已迎着他们转过身，背靠柜台，举起了双手。
 「我的天，」他喊道，「抢劫了。」
 一个衣帽女郎发出刺耳的尖叫。侍者双膝一软，差点摔倒。其余的人都僵在原地。
-「他妈的没错，是抢劫！」里科吼道，想镇住他们，「而且这可不是闹着玩的。都记住了，你们这帮鸟人。我这枪里灌满了铅弹，手指正痒着呢。谁敢吱一声，就让人拿铁锹拍你们。行，托尼。」
+「他妈的没错，是抢劫！」里科吼道，想镇住他们，「而且这可不是闹着玩的。都记住了，你们这帮鸟人。我这枪里灌满了铅弹，手指正痒着呢。谁敢吱一声，就等着下地让人拿铁锹盖土吧。行，托尼。」
 
 ===Original===
 Tony, white as chalk, took the sacks out of his pocket and walked over to the cashier’s desk. The cashier was standing behind the register, hands raised. When Tony came up she said:

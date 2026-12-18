@@ -15,7 +15,7 @@ Face-of-god reddened as one who lies unused to it, and said:
 
 ===Chinese===
 面神（Face-of-god）坐于其父与石面之间；他上下打量几案、环顾厅堂，竟不见新娘（the Bride），心中便老大不安，不知她究竟出了何事，又疑她莫非因愁成疾。
-铁面（Iron-face）却看在眼里，见他四处张望，不禁大笑；原来他今夜兴致极高，举止全如少年人一般。遂对其子道：“儿啊，你在寻谁？可是少了什么人？”
+铁面（Iron-face）却看在眼里，见他四处张望，不禁大笑；原来他今夜兴致极高，举止全如少年人一般。遂对其子道：「儿啊，你在寻谁？可是少了什么人？」
 面神登时面红过耳，一如不惯撒谎之人被当场说破，道：
 
 ===Original===
@@ -25,10 +25,10 @@ Face-of-god reddened as one who lies unused to it, and said:
 Said Iron-face: “Have patience, son, thou shalt see her anon, and that in such guise as shall please thee.”
 
 ===Chinese===
-“正是，父亲，我方才确在寻我的族妹新娘。”
-“不然，”铁面道，“莫叫她族妹：此中颇有晦气，恐显得你欲娶血脉过近之女。只唤她‘新娘’便好——此名于你于我皆相宜。罢了，儿啊，你可想见她想得紧？”
-“正是，正是，自然想的，”面神道；然而他两目仍不住扫视全厅，恍如心神早已离此地去、离了自家宅院。
-铁面道：“且忍耐片刻，儿啊，你即刻便可见她，且是以令你赏心悦目之姿相见。”
+「正是，父亲，我方才确在寻我的族妹新娘。」
+「不然，」铁面道，「莫叫她族妹：此中颇有晦气，恐显得你欲娶血脉过近之女。只唤她『新娘』便好——此名于你于我皆相宜。罢了，儿啊，你可想见她想得紧？」
+「正是，正是，自然想的，」面神道；然而他两目仍不住扫视全厅，恍如心神早已离此地去、离了自家宅院。
+铁面道：「且忍耐片刻，儿啊，你即刻便可见她，且是以令你赏心悦目之姿相见。」
 
 ===Original===
 Therewithal came the maidens with the ewers of wine, and they filled all horns and beakers, and then stood by the endlong tables on either side laughing and talking with the carles and the older women; and the hall was a fair sight to see, for the many candles burned bright and the fire on the hearth flared up, and those maids were clad in fair raiment, and there was none of them but was comely, and some were fair, and some very fair: the walls also were hung with goodly pictured cloths, and the image of the God of the Face looked down smiling terribly from the gable-end above the high-seat.
@@ -43,7 +43,7 @@ Thus as they sat they heard the sound of a horn winded close outside the hall do
 Thereat some who knew what was toward laughed; but Gold-mane, who had been away from Burgstead some days past, marvelled and knit his brows, and let his right hand fall on his sword-hilt. For this folk, who were of merry ways, were wont to deal diversely with the Yuletide customs in the manner of shows; and he knew not that this was one of them.
 
 ===Chinese===
-“请进罢，任凭是友是敌：纵是仇敌，亦须守这岁末冬至节之圣安，除非尔等乃天下万族万邦之公敌——若果如此，我们便要取尔等性命。”
+「请进罢，任凭是友是敌：纵是仇敌，亦须守这岁末冬至节之圣安，除非尔等乃天下万族万邦之公敌——若果如此，我们便要取尔等性命。」
 在座有些知情之人听了皆笑；独有金鬃（Gold-mane）——他前几日不在堡镇——闻言一头雾水，皱紧眉头，右手已按上剑柄。盖因此族生性乐天，每于岁末冬至节之风俗，好作种种戏耍变通；他不知眼前这一桩便是其中之一。
 
 ===Original===
@@ -63,8 +63,9 @@ Then waxed Face-of-god as red as blood for shame, and he sat him down in his pla
 But Stone-face from the other side looked keenly on him.
 
 ===Chinese===
-面神从座上一跃而起，瞪目直视，宛如方从一场异梦中惊醒：原来一刹那间，他竟以为眼前之人正是那位山中女子（the Woman of the Mountain），穿着与他末次相见时一般无二；他不由得高声呼道：“友伴！友伴（the Friend）！”
-其父闻言放声大笑，在子肩上一拍，道：“正是，正是，孩子，你唤她友伴倒也恰切；因为这位正是你那旧日玩伴——你方才正满厅寻她——今夜如此盛装，正配得上她的容颜与身份。哈，这确确实实是位友伴呢！”
+
+面神从座上一跃而起，瞪目直视，宛如方从一场异梦中惊醒：原来一刹那间，他竟以为眼前之人正是那位山中女子（the Woman of the Mountain），穿着与他末次相见时一般无二；他不由得高声呼道：「朋友！朋友（the Friend）！」
+其父闻言放声大笑，在子肩上一拍，道：「正是，正是，孩子，你唤她朋友倒也恰切；因为这位正是你那旧日玩伴——你方才正满厅寻她——今夜如此盛装，正配得上她的容颜与身份。哈，这确确实实是位朋友呢！」
 面神顿时羞得面红过耳、宛如血染，复又颓然坐下归于本座：原来他这才明白是怎么回事，看清眼前这位绝色女子正是新娘。
 石面在另一侧，却目光锐利地打量着他。
 
@@ -82,9 +83,9 @@ Therewith he sat down, and there strode a man up the hall, strong-built and stur
 “I am Bristler, son of Brightling, a man of the Shepherds. Here by the Holy Boar I swear to follow up the ransackers of Penny-thumb and the slayers of Rusty. And I take this feud upon me, although they be no good men, because I am of the kin and it falleth to me, since others forbear; and when the Court was hallowed hereon I was away out of the Dale and the Downs. So help me the Warrior, and the God of the Earth.”
 
 ===Chinese===
-“尔等勇者之裔，凡心存欲为之事者，上前来，将手按在此剑之上，剑尖指向这头圣兽，把压在你们心头的誓言说出来罢。”
+「尔等勇者之裔，凡心存欲为之事者，上前来，将手按在此剑之上，剑尖指向这头圣兽，把压在你们心头的誓言说出来罢。」
 言罢坐下。只见一人大步穿过厅堂走上前来，骨健筋强、甚是壮实，却生得矮小；黑发、红须、面膛赤红：他立于高台之上，抄起那剑，将剑尖搭在圣猪之上，说道：
-“我乃鬃汉（Bristler），亮生（Brightling）之子，牧羊之民（the Shepherds）中的一员。今在此圣猪之前我立誓：定要追剿劫掠便士拇（Penny-thumb）之贼，与杀害锈皮（Rusty）之仇人。我虽知他们并非什么了得之人，仍将此仇揽于己身，因为我与他们同族、此仇当落于我身，而旁人皆袖手不管；况且昔日判决庭就此事行圣仪之时，我正离谷出丘、不在其地。愿武神（the Warrior）佑我，愿地神（the God of the Earth）佑我。”
+「我乃鬃汉（Bristler），亮生（Brightling）之子，牧羊之民（the Shepherds）中的一员。今在此圣猪之前我立誓：定要追剿劫掠便士拇（Penny-thumb）之贼，与杀害锈皮（Rusty）之仇人。我虽知他们并非什么了得之人，仍将此仇揽于己身，因为我与他们同族、此仇当落于我身，而旁人皆袖手不管；况且昔日判决庭就此事行圣仪之时，我正离谷出丘、不在其地。愿武神（the Warrior）佑我，愿地神（the God of the Earth）佑我。」
 
 ===Original===
 Then the Alderman nodded his head to him kindly, and reached him out a cup of wine, and as he drank there went up a rumour of praise from the hall; and men said that his oath was manly and that he was like to keep it; for he was a good man-at-arms and a stout heart.
@@ -103,7 +104,7 @@ At last uprose the Alderman, and said: “Kinsmen, and good fellows, good days a
 Therewith he sat down, and all men shouted for joy of him, and said that it was most like that he would keep his oath.
 
 ===Chinese===
-末了，长老起身道：“诸位族人，诸位好兄弟，目下谷中正是太平好光阴；这般日子并无多少事迹可述，也犯不着起什么惊世骇俗之誓：然而我仍借此圣兽立下三事：其一，凡有人有所求，只要我力所能及，绝不推辞；其二，将公道置于律法之上，将仁慈置于成规之上；其三，若时局有变、战祸临头——无论敌来或我往——冲锋之际，我必不落人后，至多在最先那人之后三丈之内。愿武神佑我，愿面之神与神圣大地佑我！”
+末了，长老起身道：「诸位族人，诸位好兄弟，目下谷中正是太平好光阴；这般日子并无多少事迹可述，也犯不着起什么惊世骇俗之誓：然而我仍借此圣兽立下三事：其一，凡有人有所求，只要我力所能及，绝不推辞；其二，将公道置于律法之上，将仁慈置于成规之上；其三，若时局有变、战祸临头——无论敌来或我往——冲锋之际，我必不落人后，至多在最先那人之后三丈之内。愿武神佑我，愿面之神与神圣大地佑我！」
 言罢归座，满堂皆为之欢呼，众人皆道他必能践行此誓。
 
 ===Original===
@@ -113,7 +114,7 @@ Therewith he sat down; and once more men shouted for the love of him and of the 
 
 ===Chinese===
 最后，面神起身，抄起那剑端详；只见剑身明如秋水，竟映出新娘身上所佩金饰之影，乃至她容颜之一斑亦隐约可见。他握住剑柄，将剑尖搭在圣猪之上，朗声道：
-“我在此立誓：此年未尽之前，必娶大地之上最美之女子为妻；任凭谷民反对，任凭谷外之人反对，我必行此事。愿武神佑我，愿面之神与神圣大地佑我！”
+「我在此立誓：此年未尽之前，必娶大地之上最美之女子为妻；任凭谷民反对，任凭谷外之人反对，我必行此事。愿武神佑我，愿面之神与神圣大地佑我！」
 言罢归座；众人因疼爱他与新娘之故，再度齐声欢呼，皆道他此誓立得好，大有首领之风。
 
 ===Original===
@@ -123,5 +124,5 @@ So came the swearing to an end, and they fell to on their meat and feasted on th
 
 ===Chinese===
 新娘却注意到：他立誓之时，目光与声音皆异于平日，因为她对他知之甚深；她因此心生不安，因为此刻他身上任何异样，在她看来皆预示来日之凶险。
-石面也注意到他——除了新娘之外，石面比谁都更了解这个年轻人——同时又看出新娘心中不悦，遂暗自盘算：“明日若能寻他独处，我须与我这养子谈一谈。”
+石面也注意到他——除了新娘之外，石面比谁都更了解这个年轻人——同时又看出新娘心中不悦，遂暗自盘算：「明日若能寻他独处，我须与我这养子谈一谈。」
 立誓既毕，众人遂就席大啖，先依礼将诸神应得之分献上，然后享用那赎罪之猪（the Boar of Atonement）；酒在厅中流转，众人尽欢，直至饮过散席之杯，方才就寝——或睡于封闭木榻之中，或厅内宅中凡可容身之处皆已卧满，因为今夜在此之人实在太多。

@@ -58,7 +58,7 @@ Mrs. Vanderpool smiled. “Oh, I meant great active cities and buildings, myriad
 
 ===Chinese===
 「那见世面还有什么用？」
-「咦，人总得活嘛；那为什么不快快活活的呢？」范德普尔太太答道，觉得有趣、又觉无措，一时间反倒从她那长年的倦怠里被撅了起来。
+「咦，人总得活嘛；那为什么不快快活活的呢？」范德普尔太太答道，觉得有趣、又觉无措，一时间反倒从她那长年的倦怠里被激了起来。
 「你快活吗？」佐拉反诘，把她从头到脚细细打量了一番，从丝袜到园艺帽。范德普尔太太收起了那点小小的嘲弄，硬着头皮直面这个场面。
 「不，」她简单地答。她的眼神一下子老而倦了。
 
@@ -102,7 +102,7 @@ Next morning Zora came easily into Mrs. Vanderpool’s life. There was little sh
 With this verdict, the house agreed. The servants waited on “Miss Zora” gladly; the men scarcely saw her, and the ladies ran to her for help in all sorts. Harry Cresswell looked upon this transformation with an amused smile, but the Colonel saw in it simply evidence of dangerous obstinacy in a black girl who hitherto had refused to work.
 
 ===Chinese===
-全家都附和这个判语。仆人们乐意为『佐拉小姐』效劳；男人们几乎看不见她，太太小姐们却大事小事都跑去找她帮忙。哈里·克雷斯韦尔带着好笑的微笑看着这场转变，上校却只把它看作一个黑人姑娘危险而执拗的明证——这姑娘从前可是一直不肯干活的。
+全家都附和这个判语。仆人们乐意为「佐拉小姐」效劳；男人们几乎看不见她，太太小姐们却大事小事都跑去找她帮忙。哈里·克雷斯韦尔带着好笑的微笑看着这场转变，上校却只把它看作一个黑人姑娘危险而执拗的明证——这姑娘从前可是一直不肯干活的。
 
 ===Original===
 Zora had been in the house but a week when a large express package was received from John Taylor. Its unwrapping brought a cry of pleasure from the ladies. There lay a bolt of silken-like cambric of wondrous fineness and lustre, marked: “For the wedding-dress.” The explanation accompanied the package, that Mary Taylor had a similar piece in the North.
@@ -115,7 +115,8 @@ Helen and Harry said nothing of the cablegram to the Paris tailor, and Helen too
 “A Cresswell married in cotton!” Helen was almost in tears lest the Paris gown be delayed, and sure enough a cablegram came at last saying that there was little likelihood of the gown being ready by Easter. It would be shipped at the earliest convenience, but it could hardly catch the necessary boat. Helen had a good cry, and then came a wild rush to get John Taylor’s cloth ready. Still, Helen was querulous. She decided that silk embroidery must embellish the skirt. The dressmaker was in despair.
 
 ===Chinese===
-海伦和哈里对给巴黎裁缝打电报一事只字不提，海伦也迟迟不动手让人拿这细布做嫁衣，连婚礼请帖都发出去了也不做。『一个克雷斯韦尔家的人，竟穿着棉布成婚！』海伦差点急出眼泪，生怕巴黎那件嫁衣耽误了。果不其然，一封电报终于来了，说复活节前赶出嫁衣的希望渺茫。会尽早寄出，但怕是赶不上必要的船了。海伦好好哭了一场，于是又一阵风似的张罗起把约翰·泰勒那匹布赶制出来。可海伦还是满腹牢骚。她认定裙子上一定得加丝绣点缀。裁缝愁得要命。
+海伦和哈里对给巴黎裁缝打电报一事只字不提，海伦也迟迟不动手让人拿这细布做嫁衣，连婚礼请帖都发出去了也不做。
+「一个克雷斯韦尔家的人，竟穿着棉布成婚！」海伦差点急出眼泪，生怕巴黎那件嫁衣耽误了。果不其然，一封电报终于来了，说复活节前赶出嫁衣的希望渺茫。会尽早寄出，但怕是赶不上必要的船了。海伦好好哭了一场，于是又一阵风似的张罗起把约翰·泰勒那匹布赶制出来。可海伦还是满腹牢骚。她认定裙子上一定得加丝绣点缀。裁缝愁得要命。
 
 ===Original===
 “I haven’t a single spare worker,” she declared.
@@ -153,7 +154,7 @@ All this she soon forgot under the cadence of Harry Cresswell’s pleasant voice
 
 ===Chinese===
 玛丽回到这些旧地，心情复杂。尤其让她吃惊的是，看见佐拉竟成了这宅子的一员，而且显然颇受宠。这勾起了她几分旧日的不安与疑心。
-这一切，她很快就在哈里·克雷斯韦尔那悦耳的声调里、在他那爱抚般触着她的手臂间，忘了个干净。他似乎比从前更英俊了；他确实如此，因为睡眠、节制和一个女人的求欢，给他的大理石脸庞添了一丝血色，抚平了眼下的浮肿，也给了他更出众的气度和一只更稳的手。玛丽·泰勒很快活。她哥哥也快活，只是快活得不一样；他在赚钱；他在盘算着赚更多，而且他怀里有一样东西，他觉得格外金贵、格外值钱，正在那里抚弄。
+这一切，她很快就在哈里·克雷斯韦尔那悦耳的声调里、在他那爱抚般触着她的手臂间，忘了个干净。他似乎比从前更英俊了；他确实如此，因为睡眠、节制和向一位女子的求爱，给他的大理石脸庞添了一丝血色，抚平了眼下的浮肿，也给了他更出众的气度和一只更稳的手。玛丽·泰勒很快活。她哥哥也快活，只是快活得不一样；他在赚钱；他在盘算着赚更多，而且他怀里有一样东西，他觉得格外金贵、格外值钱，正在那里抚弄。
 
 ===Original===
 Taylor eagerly inquired after the cloth, and followed the ladies to Zora’s room, adjoining Mrs. Vanderpool’s, to see it. It lay uncut and shimmering, covered with dim silken tracery of a delicacy and beauty which brought an exclamation to all lips.

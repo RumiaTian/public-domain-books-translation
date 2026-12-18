@@ -20,7 +20,6 @@ Presently, amid the chaos of my senses, a sudden thought came to me; I turned, q
 
 过了一会儿，在我神志的一片混沌之中，一个念头蓦然袭来；我猛地转身，呼唤佩珀。没有回答，我心头骤然涌起一阵恐惧，踉踉跄跄地穿过房间。走着的时候，我竭力想喊出他的名字；可我的嘴唇是麻木的。我走到桌边，心头猛地一揪，朝他俯下身去。他躺在桌子的阴影里，我在窗前没能把他看清。此刻，我俯下身来，短促地吸了一口气。佩珀不在了；我伸手探去的，是一小堆狭长的、灰白的、灰烬般的尘埃。……
 
----
 
 ===Original===
 I must have remained in that half-stooped position for some minutes. I was dazed⁠—stunned. Pepper had really passed into the land of shadows.

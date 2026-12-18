@@ -54,11 +54,12 @@ After a little while the vain peacock, dizzy with his bright colors, spread out 
 “No, no!” clucked the elder bird. The flock of chattering birds flew by with whirring wings. “Ōōp! ōōp!” called some to their mates.
 
 ===Chinese===
+
 「哦！」他叫道，「飞起来好费劲啊！颜色鲜亮的羽毛是好看，可我多希望它们轻得能飞起来呀！」话音刚落，老鸟打断了他。「这就是那一个条件：永远别学别的鸟去飞。你试着飞的那一天，你就会变回你原来的样子。」
 
 「哦，亮羽毛飞不上天，多可惜呀！」孔雀喊道。他已经坐不住了。他渴望在长空里翱翔。他一心想飞过树梢，高高地、朝太阳飞上去。
 
-「哦，我看见那边飞来一群鸟！哦！哦！」他说着，扑扇起翅膀，「我得试试我的翅膀！亮尾巴的羽毛我待腻了。我要试试我的翅膀。」
+「哦，我看见那边飞来一群鸟！哦！哦！」他说着，扑扇起翅膀，「我得试试我的翅膀！这身亮尾羽我腻了。我要试试我的翅膀。」
 
 「不行，不行！」老鸟咯咯地叫。那群叽叽喳喳的鸟扑棱着翅膀飞了过去。「哦普！哦普！」有几只向自己的同伴呼唤。
 

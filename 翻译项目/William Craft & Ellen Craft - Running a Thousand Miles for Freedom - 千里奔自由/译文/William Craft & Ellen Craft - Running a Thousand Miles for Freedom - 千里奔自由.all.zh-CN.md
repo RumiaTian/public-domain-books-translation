@@ -138,7 +138,8 @@ Belmonte, the pretended owner of the girl, had obtained possession of her by an 
 The case was elaborately argued on both sides, but was at length decided in favour of the girl, by the Supreme Court declaring that “she was free and white, and therefore unlawfully held in bondage.”
 
 ===Chinese===
-萨洛米·米勒的容貌毫无非洲血统的痕迹。她有一头又长又直的黑发、淡褐色的眼睛、薄薄的嘴唇和一只罗马式鼻子。她面颈的肤色，深得如同肤色最深的浅黑种人。然而，在她二十五年为奴的岁月里，她一如田间劳作的女奴的惯例，头颈无遮无蔽，在路易斯安那的烈日下曝晒于棉田蔗田之间；身上那些得着遮蔽的部位，相比之下便白得多。
+
+萨洛米·米勒的容貌毫无非洲血统的痕迹。她有一头又长又直的黑发、淡褐色的眼睛、薄薄的嘴唇和一只罗马式鼻子。她面颈的肤色，深得如同肤色最深的深发女子。然而，在她二十五年为奴的岁月里，她一如田间劳作的女奴的惯例，头颈无遮无蔽，在路易斯安那的烈日下曝晒于棉田蔗田之间；身上那些得着遮蔽的部位，相比之下便白得多。
 
 冒称女孩主人的贝尔蒙特，是凭约翰·F·米勒的一纸卖契占有了她——萨洛米的父亲正是死在这位种植园主家中服役期间。米勒是个有身份有家产的人，拥有大片蔗田，素以荣誉与诚信著称，对待奴隶也以宽厚闻名。庭审中有人证明，卖掉萨洛米数周后，他曾对贝尔蒙特说，“她是白人，同任何人一样有权得到自由，只有靠小心看管、善加对待，才能把她留在奴役之中。”1838 年促成米勒与贝尔蒙特这笔买卖的掮客在法庭上作证说，他当时认为、如今仍然认为，这女孩是白人！
 
@@ -208,9 +209,10 @@ My old master, then, wishing to make the most of the rest of his slaves, apprent
 My poor sister was sold first: she was knocked down to a planter who resided at some distance in the country. Then I was called upon the stand. While the auctioneer was crying the bids, I saw the man that had purchased my sister getting her into a cart, to take her to his home. I at once asked a slave friend who was standing near the platform, to run and ask the gentleman if he would please to wait till I was sold, in order that I might have an opportunity of bidding her goodbye. He sent me word back that he had some distance to go, and could not wait.
 
 ===Chinese===
+
 这无耻的行径令我生出彻骨的憎恨——所恨的不是真正的基督教，而是奴隶主式的虔敬。
 
-于是，老主人想把余下的奴隶物尽其用，把一个弟弟和我送去当学徒——他学铁匠，我学术匠。有手艺的奴隶，出租或转卖都比没手艺的价高，许多奴隶主正是为此让奴隶学一门手艺。但学徒期未满，老主人急着用钱，便卖掉了我弟弟，又把我妹妹——一个十四岁上下的可爱姑娘——和我，那时约十六岁，抵押给一家银行，弄钱去做棉花投机。这一切我们当时毫不知情；后来期限一到，债款该偿，主人无力支付，银行便把我们押上拍卖台，价高者得。
+于是，老主人想把余下的奴隶物尽其用，把一个弟弟和我送去当学徒——他学铁匠，我学木匠。有手艺的奴隶，出租或转卖都比没手艺的价高，许多奴隶主正是为此让奴隶学一门手艺。但学徒期未满，老主人急着用钱，便卖掉了我弟弟，又把我妹妹——一个十四岁上下的可爱姑娘——和我，那时约十六岁，抵押给一家银行，弄钱去做棉花投机。这一切我们当时毫不知情；后来期限一到，债款该偿，主人无力支付，银行便把我们押上拍卖台，价高者得。
 
 我可怜的妹妹先被卖出：她落槌给了一个住在乡间远处的种植园主。接着传我上台。拍卖人高声唱价时，我看见买下妹妹的那人正把她弄上一辆大车，要载她回家。我立刻求站在台边的一个奴隶朋友跑过去问那位先生，可否等我卖完再走，好让我有机会同她道别。他捎回话说路远，等不得。
 
@@ -250,9 +252,10 @@ The Constitution of Georgia has the following (Art. 4, sec. 12):﻿—“Any per
 I have known slaves to be beaten to death, but as they died under “moderate correction,” it was quite lawful; and of course the murderers were not interfered with.
 
 ===Chinese===
+
 南卡罗来纳则以如下的语言表述：——“奴隶应被视为、被出卖、被取得、在法律上被认定且判定为其主人及占有人、及其遗嘱执行人、遗产管理人与受让人手中的私人动产，适用于任何意图、解释与用途。”——《布雷瓦德法令汇编》第 2 卷第 229 页。
 
-《佐治亚宪法》有如下条文（第 4 条第 12 款）：——“凡恶意肢解奴隶或剥夺奴隶生命者，所受刑罚，应与同等罪行施于自由白人时相同，取证亦同；惟该奴隶暴动、或**该奴隶之死系在给予适度管教时意外发生**者不在此限。”——普林斯法令汇编第 559 页。
+《佐治亚宪法》有如下条文（第 4 条第 12 款）：——“凡恶意肢解奴隶或剥夺奴隶生命者，所受刑罚，应与同等罪行施于自由白人时相同，取证亦同；惟该奴隶暴动、或**该奴隶之死系在给予适度管教时意外发生**者不在此限。”——《普林斯法令汇编》第 559 页。
 
 我知道有奴隶被活活打死，但既然他们死于“适度管教”，便完全合法；杀人凶手当然无人过问。
 
@@ -292,11 +295,12 @@ In endeavouring to reconcile a girl to her fate, the master sometimes says that 
 I am in duty bound to add, that while a great majority of such men care nothing for the happiness of the women with whom they live, nor for the children of whom they are the fathers, there are those to be found, even in that heterogeneous mass of licentious monsters, who are true to their pledges. But as the woman and her children are legally the property of the man, who stands in the anomalous relation to them of husband and father, as well as master, they are liable to be seized and sold for his debts, should he become involved.
 
 ===Chinese===
+
 任何一个有钱的男人（哪怕是个粗野的畜生），都能买下一个美丽贞洁的姑娘，强迫她同他过犯罪的同居生活；法律既然规定奴隶不得诉诸高于主人意志的裁断，她便无路可逃，除非一走了之，或者一死了之。
 
 为劝姑娘认命，主人有时会说，若非法律不许，他本愿娶她为妻。¹然而，他自会一直把她当作妻子，以妻子相待；她呢，也可以把他看作合法的丈夫；倘若生下儿女，孩子们将是自由人，还会受良好的教育。
 
-我必须补充一句：这类男人中的大多数，对同居女子的幸福、对自己身为父亲的孩子们漠不关心；但即便在那群混杂的淫恶怪物中间，也确有恪守承诺的人。只是女子和子女在法律上既是那男人的财产——他身兼丈夫、父亲与主人的畸形名分——他一旦债台高筑，他们便可能被查抄变卖抵债。
+我必须补充一句：这类男人中的大多数，对同居女子的幸福、对自己身为父亲的孩子们漠不关心；但即便在那群混杂的淫恶怪物中间，也确有恪守承诺的人。只是女子和子女在法律上既是那男人的财产——他身兼丈夫、父亲与主人的反常名分——他一旦债台高筑，他们便可能被查抄变卖抵债。
 
 ===Original===
 There are several cases on record where such persons have been sold and separated for life. I know of some myself, but I have only space to glance at one.
@@ -634,9 +638,10 @@ We thought of plan after plan, but they all seemed crowded with insurmountable d
 The greatest excitement prevails at a slave-hunt. The slaveholders and their hired ruffians appear to take more pleasure in this inhuman pursuit than English sportsmen do in chasing a fox or a stag. Therefore, knowing what we should have been compelled to suffer, if caught and taken back, we were more than anxious to hit upon a plan that would lead us safely to a land of liberty.
 
 ===Chinese===
+
 我妻子儿时便被从母亲怀抱里夺走，带往远乡。她见惯了别的孩子也同样被残忍地从父母身边拆散，因此一想到自己竟要为人母、让一个孩子在美利坚奴隶制这悲惨的制度下熬完凄惨的一生，便仿佛魂灵里灌满了恐怖；她既对自己的处境有了这样一种在我看来极郑重的看法，起初我便不急于成婚，而答应协助她设法筹划，先逃出我们不幸的处境，然后再结婚。
 
-我们想了一个又一个主意，却似乎都横着不可逾越的难关。我们知道，任何公共交通工具，未经主人同意都不得载我们为乘客。我们也十分清楚那个骇人的事实：一旦未经同意擅自出走，职业猎奴人很快便会放出凶猛的猎犬，狂吠着追踪我们，不出几日我们就会被拖回奴隶制——不是回到刚离开的那些较好差事，而是被终身拆散，罚去做最早贱、最苦重的劳役；或者被酷刑折磨致死以儆效尤，好叫旁人心胆俱裂，再不敢试图逃离他们残酷的监工。值得一提的事实是：似乎没有什么比追捕和拷打亡奴更令奴隶主们快意。他们宁可操起锋利带毒的皮鞭，把可怜颤抖的猎物抽成齑粉，也不肯放其中一个逃到自由的土地、揭露他所逃离的这个可耻制度。
+我们想了一个又一个主意，却似乎都横着不可逾越的难关。我们知道，任何公共交通工具，未经主人同意都不得载我们为乘客。我们也十分清楚那个骇人的事实：一旦未经同意擅自出走，职业猎奴人很快便会放出凶猛的猎犬，狂吠着追踪我们，不出几日我们就会被拖回奴隶制——不是回到刚离开的那些较好差事，而是被终身拆散，罚去做最卑贱、最苦重的劳役；或者被酷刑折磨致死以儆效尤，好叫旁人心胆俱裂，再不敢试图逃离他们残酷的监工。值得一提的事实是：似乎没有什么比追捕和拷打亡奴更令奴隶主们快意。他们宁可操起锋利带毒的皮鞭，把可怜颤抖的猎物抽成齑粉，也不肯放其中一个逃到自由的土地、揭露他所逃离的这个可耻制度。
 
 猎奴之时，群情鼎沸。奴隶主们和他们雇来的暴徒在这种灭绝人性的追逐中所得到的乐趣，似乎比英国猎人追逐狐狸或牡鹿还大。因此，深知万一被抓回将受何等苦楚，我们便加倍急切地要觅得一条万全之路，通往自由的国土。
 
@@ -732,11 +737,12 @@ My wife had no ambition whatever to assume this disguise, and would not have don
 There are a large number of free negroes residing in the southern States; but in Georgia (and I believe in all the slave States,) every coloured person’s complexion is prima facie evidence of his being a slave; and the lowest villain in the country, should he be a white man, has the legal power to arrest, and question, in the most inquisitorial and insulting manner, any coloured person, male or female, that he may find at large, particularly at night and on Sundays, without a written pass, signed by the master or someone in authority; or stamped free papers, certifying that the person is the rightful owner of himself.
 
 ===Chinese===
+
 我们彻夜未眠，商量计策、置办行装。临到清晨动身的时刻，我把妻子的头发在后脑剪齐，让她换上男装站到屋当中。我看她扮成了一位相貌十分体面的绅士。
 
-我妻子全无乔装之意，若有更简便的法子取得自由，她断不肯如此；但我们知道，南方没有淑女带男仆出行的习俗；因此，尽管我妻子肤色白皙，要她以自由白人淑女的身份、由我做她的奴隶脱身，却是难上加难；事实上，单是她不会写字这一条，便足以令此事全无可能。我们知道，任何公共交通工具，未经主人同意，都不会载我们、或任何奴隶为乘客。而要进入自由州，这种同意永远无从取得。妻子裹着药膏等等，倒正好有一个说得过去的借口，可以躲开泛泛的寒暄客套——扬基旅客们对那套可是热衷得很。
+我妻子全无乔装之意，若有更简便的法子取得自由，她断不肯如此；但我们知道，南方没有淑女带男仆出行的习俗；因此，尽管我妻子肤色白皙，要她以自由白人淑女的身份、由我做她的奴隶脱身，却是难上加难；事实上，单是她不会写字这一条，便足以令此事全无可能。我们知道，任何公共交通工具，未经主人同意，都不会载我们、或任何奴隶为乘客。而要进入自由州，这种同意永远无从取得。妻子裹着药膏等等，倒正好有一个说得过去的借口，可以躲开泛泛的寒暄客套——美国佬旅客们对那套可是热衷得很。
 
-南部各州住着大批自由黑人；但在佐治亚（我相信在所有蓄奴州皆然），每个有色人的肤色本身，就是他为奴的表面证据；全国最早贱的恶棍，只要是白人，便有权以最刁钻横暴、最侮慢无礼的方式，拘查他遇到的任何有色人，无论男女——尤其夜间和礼拜天——凡无主人或有权者签字的通行证、或无证明本人为自身正当主人的盖章自由证者，皆可拘查。
+南部各州住着大批自由黑人；但在佐治亚（我相信在所有蓄奴州皆然），每个有色人的肤色本身，就是他为奴的表面证据；全国最卑贱的恶棍，只要是白人，便有权以最刁钻横暴、最侮慢无礼的方式，拘查他遇到的任何有色人，无论男女——尤其夜间和礼拜天——凡无主人或有权者签字的通行证、或无证明本人为自身正当主人的盖章自由证者，皆可拘查。
 
 ===Original===
 If the coloured person refuses to answer questions put to him, he may be beaten, and his defending himself against this attack makes him an outlaw, and if he be killed on the spot, the murderer will be exempted from all blame; but after the coloured person has answered the questions put to him, in a most humble and pointed manner, he may then be taken to prison; and should it turn out, after further examination, that he was caught where he had no permission or legal right to be, and that he has not given what they term a satisfactory account of himself, the master will have to pay a fine. On his refusing to do this, the poor slave may be legally and severely flogged by public officers. Should the prisoner prove to be a free man, he is most likely to be both whipped and fined.
@@ -746,11 +752,12 @@ The great majority of slaveholders hate this class of persons with a hatred that
 But the Dred Scott decision is the crowning act of infamous Yankee legislation. The Supreme Court, the highest tribunal of the Republic, composed of nine Judge Jeffries’s, chosen both from the free and slave States, has decided that no coloured person, or persons of African extraction, can ever become a citizen of the United States, or have any rights which white men are bound to respect. That is to say, in the opinion of this Court, robbery, rape, and murder are not crimes when committed by a white upon a coloured person.
 
 ===Chinese===
+
 有色人若拒绝答话，便可能挨打；他若还手自卫，便成了法外之徒，纵被打死在当场，凶手也全无干系；待他有问必答、卑恭尽述之后，又可能被投入监狱；倘查明确实身处他无权无凭前往之地，而又不曾给出他们所谓“对自身的满意交代”，主人便须缴罚金；主人若拒缴，这可怜的奴隶便会被官府差役合法地痛加鞭笞。倘若被拘者查明确是自由人，那多半是鞭笞加罚款双管齐下。
 
 奴隶主们大多仇视这一类人，其仇恨之深，唯有地狱里被定罪的鬼魂可堪比拟。对任何他们无法奴役的黑人，他们毫无怜悯，毫无同情。他们说，上帝造黑人就是给白人做奴隶的，并且行事一似当真相信：一切自由有色人都在公然反抗上天的直接命令，而他们白人正是上帝选中的代理人，要向这些人倾泻无尽的报应。譬如，田纳西州议会已有人提出一项法案，禁止自由黑人乘坐该州铁路，并已通过一读。法案规定：凡在自己管辖范围内准许自由黑人乘坐该州任何铁路的总裁，罚款 500 元；凡纵容违犯此法的列车长，罚款 250 元；但该自由黑人若受田纳西州某自由白人公民管束、由其以 1,000 元保单担保品行者，不在此限。阿肯色州已通过法令，将一切自由黑人驱逐出境，该法于 1860 年 1 月 1 日生效；此后凡在该州发现的自由黑人，都可被卖为奴隶——自由这项罪，是不赦之罪。密苏里参议院正审议一项法案：凡 1860 年 9 月后在该州发现的十八岁以上自由黑人，一律卖为奴隶；凡 1861 年 9 月后进入该州并滞留二十四小时者，也一律终身卖为奴隶。密西西比、肯塔基和佐治亚，而且我相信所有蓄奴州，都在如法炮制。奴隶主们就这样把自由有色人出蓄奴州的路几乎堵死，好叫他们不走就卖为奴隶。倘若乘火车的白人个个都得觅人具结 1,000 元保单担保品行，铁路公司早就垮台了。这样卑劣的立法，卑劣得不值一评；我只把这些恶法留给他们自己去现身说法。
 
-但德雷德·斯科特案判决，才是无耻扬基立法的登峰造极之作。共和国的最高法庭——由来自自由州和蓄奴州的九位杰弗里斯组成——裁定：任何有色人、任何有非洲血统者，永远不能成为合众国公民，不能享有任何白人必须尊重的权利。这就是说，依这家法院之见，白人对有色人犯下的抢劫、强奸与谋杀，都不算罪行。
+但德雷德·斯科特案判决，才是无耻的美国佬立法的登峰造极之作。共和国的最高法庭——由来自自由州和蓄奴州的九位杰弗里斯组成——裁定：任何有色人、任何有非洲血统者，永远不能成为合众国公民，不能享有任何白人必须尊重的权利。这就是说，依这家法院之见，白人对有色人犯下的抢劫、强奸与谋杀，都不算罪行。
 
 ===Original===
 Judges who will sneak from their high and honourable position down into the lowest depths of human depravity, and scrape up a decision like this, are wholly unworthy the confidence of any people. I believe such men would, if they had the power, and were it to their temporal interest, sell their country’s independence, and barter away every man’s birthright for a mess of pottage. Well may Thomas Campbell say﻿—
@@ -784,7 +791,8 @@ But what’s the meaning of your stripes?
 They mean your Negro-scars.
 
 ===Chinese===
-白人的自由，以字体
+
+白人的自由，以徽象
 
 赫然彰于你的群星；
 
@@ -920,9 +928,10 @@ Before my master could speak, a rough slave dealer, who was sitting opposite, wi
 “You will have to get on without him if you take him to the North,” continued this man; “for I can tell ye, stranger, as a friend, I am an older cove than you, I have seen lots of this ’ere world, and I reckon I have had more dealings with niggers than any man living or dead. I was once employed by General Wade Hampton, for ten years, in doing nothing but breaking ’em in; and everybody knows that the General would not have a man that didn’t understand his business. So I tell ye, stranger, again, you had better sell, and let me take him down to Orleans. He will do you no good if you take him across Mason’s and Dixon’s line; he is a keen nigger, and I can see from the cut of his eye that he is certain to run away.” My master said, “I think not, sir; I have great confidence in his fidelity.” “Fi*devil*,” indignantly said the dealer, as his fist came down upon the edge of the saucer and upset a cup of hot coffee in a gentleman’s lap. (As the scalded man jumped up the trader quietly said, “Don’t disturb yourself, neighbour; accidents will happen in the best of families.”) “It always makes me mad to hear a man talking about fidelity in niggers. There isn’t a d﻿—﻿—﻿d one on ’em who wouldn’t cut sticks, if he had half a chance.”
 
 ===Chinese===
+
 他坐在船长右首；船长同满船乘客都关切地问候他的贵恙。主人一只手吊着，切食便由我侍候。可我往外走时，船长说：“您这小厮倒殷勤，先生；不过到了北方，您最好像老鹰一样盯住他。在这儿看着挺好，到那边可就难说了。我知道有几位绅士，就在那帮该死的杀人不眨眼的废奴鬼中间，损失了值钱的黑鬼。”
 
-主人还未及开口，对面坐着一个粗野的奴隶贩子，双肘支在桌上，手指间捏着一大块烤鸡，着重地摇着头，用浓重的扬基腔从塞满的嘴里挤出话来：“高论，船长，实在是高论。”说着把鸡放回盘子，往后一靠，两根拇指插在花哨马甲的袖孔里，接着说：“无论如何俺也不会带黑鬼上北方去。俺这辈子同黑鬼打的交道多了，可俺从没见过哪个踏上过自由土的黑鬼还值个屁。”“我说，外乡人，”他冲着我主人说，“你要是打定主意卖那个黑鬼，俺就是买主；开个价吧，只要不离谱，俺就在这船上用现洋付账。”这凶相毕露、胡茬倒竖、硬毛脑袋、红眼睛的怪物，像当年蛇盯夏娃一样盯着我主人，说：“你怎么说，外乡人？”主人答：“我不打算卖，先生；离了他，我诸多不便。”
+主人还未及开口，对面坐着一个粗野的奴隶贩子，双肘支在桌上，手指间捏着一大块烤鸡，着重地摇着头，用浓重的美国佬腔从塞满的嘴里挤出话来：“高论，船长，实在是高论。”说着把鸡放回盘子，往后一靠，两根拇指插在花哨马甲的袖孔里，接着说：“无论如何俺也不会带黑鬼上北方去。俺这辈子同黑鬼打的交道多了，可俺从没见过哪个踏上过自由土的黑鬼还值个屁。”“我说，外乡人，”他冲着我主人说，“你要是打定主意卖那个黑鬼，俺就是买主；开个价吧，只要不离谱，俺就在这船上用现洋付账。”这凶相毕露、胡茬倒竖、硬毛脑袋、红眼睛的怪物，像当年蛇盯夏娃一样盯着我主人，说：“你怎么说，外乡人？”主人答：“我不打算卖，先生；离了他，我诸多不便。”
 
 “不带他你也得过，”这人接着说；“因为俺告诉你，外乡人，俺是拿你当朋友才说——俺比你老练，见过的世面多了，俺敢说同黑鬼打的交道，活人死人里没有谁比俺多。俺从前受韦德·汉普顿将军雇了十年，专门调教这班家伙；谁都知道将军手下不留不懂行的人。所以俺再告诉你一遍，外乡人，你最好卖了，让俺带他下奥尔良。你带他过了梅森—迪克森线，他于你就没有半点好处；他是个精明黑鬼，俺从他眼梢一瞟就看得出来，他准要跑。”主人说：“我想不至于，先生；我对他的忠心深信不疑。”“忠心个鬼！”贩子愤然道，一拳砸在碟沿上，把一杯滚烫的咖啡掀进一位绅士的腿上。（被烫的人跳起来，贩子却慢条斯理地说：“别介，街坊；家家都难免出点意外。”）“一听有人夸黑鬼忠心，俺就冒火。这班家伙，只要有一半机会，没有不撒丫子跑的。”
 
@@ -964,9 +973,10 @@ My master said, he thought the air of Philadelphia would suit his complaint best
 The boat had now reached the wharf. The officer wished my master a safe and pleasant journey, and left the saloon.
 
 ===Chinese===
+
 他出去收拾主人的行李之后，军官说：“就该这样对他们说话。每个黑鬼都照这样操练，他们就会像狗一样驯顺，再不敢跑了。”
 
-这位绅士力劝主人不要北上疗养，而去阿肯色的温泉。
+这位绅士力劝主人不要北上疗养，而去阿肯色温泉。
 
 主人说，他觉得费城的气候对他的病症最相宜；不但如此，他心想在那儿还能得到更高明的指点。
 
@@ -1058,9 +1068,10 @@ This attracted the attention of all the passengers. Just then the young military
 The captain of the steamer, a good-looking, jovial fellow, seeing that the gentleman appeared to know my master, and perhaps not wishing to lose us as passengers, said in an offhand sailor-like manner, “I will register the gentleman’s name, and take the responsibility upon myself.” He asked my master’s name. He said, “William Johnson.” The names were put down, I think, “Mr. Johnson and slave.” The captain said, “It’s all right now, Mr. Johnson.” He thanked him kindly, and the young officer begged my master to go with him, and have something to drink and a cigar; but as he had not acquired these accomplishments, he excused himself, and we went on board and came off to Wilmington, North Carolina. When the gentleman finds out his mistake, he will, I have no doubt, be careful in future not to pretend to have an intimate acquaintance with an entire stranger. During the voyage the captain said, “It was rather sharp shooting this morning, Mr. Johnson. It was not out of any disrespect to you, sir; but they make it a rule to be very strict at Charleston. I have known families to be detained there with their slaves till reliable information could be received respecting them. If they were not very careful, any d﻿—﻿—﻿d abolitionist might take off a lot of valuable niggers.”
 
 ===Chinese===
+
 主人缴了一元，指了指裹在药膏里的那只手，请官员代为登记姓名。这似乎冒犯了那位“高贵的”南卡罗来纳人。他跳将起来，摇着头，双手狠狠捅进裤袋底，一副欺负奴隶惯了的架势，说：“俺才不干。”
 
-这引得满屋旅客侧目。恰在此时，主人在这条船上结识并交谈过的那位年轻军官踱了进来，白兰地喝得微醺；他同主人握手，装得对主人知根知底。他说：“他家里人（也就是朋友）俺熟得很，像翻一本书一样”；由于这军官在查尔斯顿是有头脸的，又将要在此地朋友家小住，这一认，对主人大为有利。
+这引得满屋旅客侧目。恰在此时，主人在从萨凡纳开来的轮船上结识并交谈过的那位年轻军官踱了进来，白兰地喝得微醺；他同主人握手，装得对主人知根知底。他说：“他家里人（也就是朋友）俺熟得很，像翻一本书一样”；由于这军官在查尔斯顿是有头脸的，又将要在此地朋友家小住，这一认，对主人大为有利。
 
 轮船船长是个相貌堂堂、爱说爱笑的人，见这位军官似乎认得主人，又或许不愿失掉我们这两位乘客，便用海员那种爽利的口吻说：“这位老爷的名字我来登记，责任我担。”他问主人贵姓。主人说：“威廉·约翰逊。”名字记下了，我记得写的是“约翰逊先生及奴隶”。船长说：“这就妥了，约翰逊先生。”主人恳切道谢；年轻军官又拉主人同他去喝一杯、抽支雪茄；无奈他并无这两种本事，只得谢绝；我们上了船，开往北卡罗来纳的威尔明顿。等那位绅士发觉认错了人，我想他日后必会小心，再不敢冒充同全然陌路之人过从甚密。航行中船长说：“今早那一手可真够利落，约翰逊先生。那不是对您有什么不敬，先生；只是查尔斯顿这地方，规矩本来就严。我知道有人带着奴隶在那儿耽搁，直到查明可靠底细才放行。他们要不严加提防，随便哪个该死的废奴分子，都可能拐走一批值钱的黑鬼。”
 
@@ -1072,9 +1083,10 @@ We reached Wilmington the next morning, and took the train for Richmond, Virgini
 The gentleman said my master could obtain the very best advice in Philadelphia. Which turned out to be quite correct, though he did not receive it from physicians, but from kind abolitionists who understood his case much better. The gentleman also said, “I reckon your master’s father hasn’t any more such faithful and smart boys as you.” “O, yes, sir, he has,” I replied, “lots on ’em.” Which was literally true. This seemed all he wished to know. He thanked me, gave me a ten-cent piece, and requested me to be attentive to my good master. I promised that I would do so, and have ever since endeavoured to keep my pledge. During the gentleman’s absence, the ladies and my master had a little cosy chat. But on his return, he said, “You seem to be very much afflicted, sir.” “Yes, sir,” replied the gentleman in the poultices. “What seems to be the matter with you, sir; may I be allowed to ask?” “Inflammatory rheumatism, sir.” “Oh! that is very bad, sir,” said the kind gentleman: “I can sympathise with you; for I know from bitter experience what the rheumatism is.” If he did, he knew a good deal more than Mr. Johnson.
 
 ===Chinese===
+
 主人说“想是如此”，又谢了他帮忙解围。
 
-次晨我们抵达威尔明顿，换乘去弗吉尼亚里士满的火车。我说过，美国的铁路客车（他们叫 cars）构造与英国不同。南方有些车厢的一端隔出小间，两边设卧榻，以便利携带家眷的人和病人；他们见主人病得可怜，便准他在弗吉尼亚的彼得斯堡进这样一间小间；一位老绅士和他的两个漂亮女儿——他的千金——也进来了，坐在同一间里。但开车之前，老绅士走进我那节车厢，向我打听主人的事。他想知道主人害的什么病，从哪里来，往哪里去。我告诉他从哪儿来，说他患的是一身并发症，正要去费城，他觉着在那儿能得到比佐治亚更对路的指点。
+次晨我们抵达威尔明顿，换乘去弗吉尼亚里士满的火车。我说过，美国的铁路客车（他们叫 cars）构造与英国不同。南方有些车厢的一端隔出小间，两边设卧榻，以便利携带家眷的人和病人；他们见主人病得可怜，便准他在弗吉尼亚的彼得斯堡进这样一间小间；一位老绅士和两位漂亮的年轻小姐——他的女儿——也进来了，坐在同一间里。但开车之前，老绅士走进我那节车厢，向我打听主人的事。他想知道主人害的什么病，从哪里来，往哪里去。我告诉他从哪儿来，说他患的是一身并发症，正要去费城，他觉着在那儿能得到比佐治亚更对路的指点。
 
 绅士说，主人准能在费城得到顶好的指点。这话后来应验不爽——只是指点他的不是医生，而是几位善心的废奴主义者，他们对他这病症了解深得多。绅士还说：“我看你主人家手底下，再没有像你这样又忠心又伶俐的孩子了吧。”“哦，有的，先生，”我答道，“多着呢。”这话倒也千真万确。他想知道的似乎尽于此了。他谢过我，赏了我一枚十美分的硬币，嘱我好好侍奉我那好主人。我答应必当如此，从那以后也一直竭力践约。绅士离开的当儿，小姐们同主人有一小会儿亲切的闲谈。可他一回来，便说：“您瞧着病害得不轻啊，先生。”“是的，先生，”裹药膏的绅士答。“请问您害的是什么病症，可以说么？”“炎性风湿，先生。”“哎呀，那可糟了，先生，”好心的绅士说：“我是真心同情您；风湿是什么滋味，我是从苦处里领教过的。”他若真领教过，那可比约翰逊先生知道的多多了。
 
@@ -1154,9 +1166,10 @@ The silence which prevailed for a few moments was broken by the gentleman’s sa
 “No, indeed I do not!” scornfully exclaimed the lady, as she impatiently crammed the fine handkerchief into a little workbag. “I have no patience with people who set niggers at liberty. It is the very worst thing you can do for them. My dear husband just before he died willed all his niggers free. But I and all our friends knew very well that he was too good a man to have ever thought of doing such an unkind and foolish thing, had he been in his right mind, and, therefore we had the will altered as it should have been in the first place.”
 
 ===Chinese===
+
 这话引得老太太抽了抽鼻子，从口袋里掏出一方绣工精致的手帕，按在眼角上。只是主人看不出那手帕有一点污渍。
 
-片刻的静默过后，绅士开口说：“您那位‘裘莉’既是那样一个好姑娘，失了健康之前又侍候得那样尽忠，您不觉得当初放她自由，岂不是更好？”
+片刻的静默过后，绅士开口说：“您那位‘裘莉’（原文此处突称 July，前文未交代其名——译注）既是那样一个好姑娘，失了健康之前又侍候得那样尽忠，您不觉得当初放她自由，岂不是更好？”
 
 “不，我才不觉得呢！”老太太轻蔑地嚷道，一面不耐烦地把那方好手帕塞进一只小针线袋。“我最见不得把黑鬼放了的人。那是为他们做的顶顶坏事。我亲爱的丈夫临死前立遗嘱，要把他的黑鬼全都释放。可我同我们所有的朋友都清楚得很：他是个太善良的人，若在神志清醒的时候，断不会想出这样不厚道、这样愚蠢的主意来；所以我们把遗嘱改了，改成原本就该有的样子。”
 
@@ -1218,11 +1231,12 @@ This man’s fierce manner made my master feel rather nervous, and therefore he 
 We left our cottage on Wednesday morning, the 21st of December, 1848, and arrived at Baltimore, Saturday evening, the 24th (Christmas Eve). Baltimore was the last slave port of any note at which we stopped.
 
 ===Chinese===
-为着稍稍改换我的模样，我买了一顶上好的二手白海狸皮帽来戴——这等排场，我从前可从不曾讲究过。于是，快到华盛顿时，一个粗野的种植园主——他一直死死盯着我——对主人说：“俺看呐，外乡人，你由着他戴这么一顶邪门好帽子，是存心惯坏你那黑鬼。你瞧瞧这成色；总统老爷也戴不出更好的来。俺简直想过去一脚把它踢飞。”他的朋友碰了碰他，说：“别这样同一位绅士说话。”“为什么不能？”这家伙嚷道。他咬着满口快磨平的短牙——那是常年嚼烟嚼的——说：“俺一看见哪个该死的黑鬼穿得像个白人模样，俺就浑身发痒，从头到脚。华盛顿这地方，全叫惯坏的黑鬼和自由黑鬼跑满了。要依了俺，俺就把这班狗东西一个个卖到顶南边去，叫魔鬼把邪火从他们身上抽干净。”
+
+为着稍稍改换我的模样，我买了一顶上好的二手白海狸皮帽来戴——这等排场，我从前可从不曾讲究过。于是，快到华盛顿时，一个粗野的种植园主——他一直死死盯着我——对主人说：“俺看呐，外乡人，你由着他戴这么一顶绝好的帽子，是存心惯坏你那黑鬼。你瞧瞧这成色；总统老爷也戴不出更好的来。俺简直想过去一脚把它踢飞。”他的朋友碰了碰他，说：“别这样同一位绅士说话。”“为什么不能？”这家伙嚷道。他咬着满口快磨平的短牙——那是常年嚼烟嚼的——说：“俺一看见哪个该死的黑鬼穿得像个白人模样，俺就浑身发痒，从头到脚。华盛顿这地方，全叫惯坏的黑鬼和自由黑鬼跑满了。要依了俺，俺就把这班狗东西一个个卖到顶南边去，叫魔鬼把邪火从他们身上抽干净。”
 
 这人的凶横模样让主人心里发慌，便想多说不如少说；于是一言不发地走开了。不多时，我们到了华盛顿，雇了辆车，赶往去巴尔的摩的火车。
 
-我们于 1848 年 12 月 21 日星期三清晨离开小屋，24 日星期六傍晚（圣诞前夜）抵达巴尔的摩。巴尔的摩是我们途中停靠的最后一个像样的蓄奴港。
+我们于 1848 年 12 月 21 日星期三清晨离开小屋，24 日星期六傍晚（圣诞前夜）抵达巴尔的摩。巴尔的摩是我们途中停靠的最后一个值得一提的蓄奴大港。
 
 ===Original===
 On arriving there we felt more anxious than ever, because we knew not what that last dark night would bring forth. It is true we were near the goal, but our poor hearts were still as if tossed at sea; and, as there was another great and dangerous bar to pass, we were afraid our liberties would be wrecked, and, like the ill-fated Royal Charter, go down forever just off the place we longed to reach.
@@ -1246,11 +1260,12 @@ This conversation attracted the attention of the large number of bustling passen
 For a few moments perfect silence prevailed. My master looked at me, and I at him, but neither of us dared to speak a word, for fear of making some blunder that would tend to our detection. We knew that the officers had power to throw us into prison, and if they had done so we must have been detected and driven back, like the vilest felons, to a life of slavery, which we dreaded far more than sudden death.
 
 ===Chinese===
+
 进得屋来，我们见到那位主管，主人对他说：“您要见我，先生？”“是的，”这位目光如鹰的官员说；他又道：“先生，照我们的规矩，任何人要把奴隶从巴尔的摩带去费城，都必须先叫我们信得过，他有权带他同行。”“这是为什么？”主人问，语气之镇定出人意料。“因为，先生，”他接着说，那声音和神气几乎使我们血液凝固，“倘若我们放任哪位绅士带着奴隶从这里过境去费城，而后来查明，同那奴隶同行的人并非他的正主；倘使真正的主人前来证明，他的奴隶是从我们这条路上逃走的，我们就得赔他；所以，凡拿不到担保来表明、来叫我们确信一切无误的奴隶，我们一概不放行。”
 
 这场对话引得满屋熙熙攘攘的旅客侧目而视。官员话音刚落，就有几个人“啧、啧、啧”地议论；倒不是疑心我们是图逃的奴隶，只是觉得主人既是位抱病的奴隶主绅士，扣留他未免无理。官员见旅客们都同情主人，便问他，在巴尔的摩可认得哪位绅士，能请来作保，证明我是他的财产、他有权带我上路。他说“不认得”；又说：“我在查尔斯顿买的票，是直通费城的，因此你们无权在这里扣我们。”“那么，先生，”那人愤然道，“有理没理，我们都不放你走。”这几句尖刻的话，像末日审判的霹雳一样落在我们焦灼的心上，叫我们觉得：希望之微笑，只为骗人。
 
-一时间鸦雀无声。主人望着我，我望着主人，可谁也不敢吐一个字，生怕说错一句，招来识破。我们知道官员有权把我们投进监狱，真到那步田地，我们就必定被识破，像最早贱的重犯一样，被押回那种比猝死更令我们恐惧的奴隶生涯里去。
+一时间鸦雀无声。主人望着我，我望着主人，可谁也不敢吐一个字，生怕说错一句，招来识破。我们知道官员有权把我们投进监狱，真到那步田地，我们就必定被识破，像最卑贱的重犯一样，被押回那种比猝死更令我们恐惧的奴隶生涯里去。
 
 ===Original===
 We felt as though we had come into deep waters and were about being overwhelmed, and that the slightest mistake would clip asunder the last brittle thread of hope by which we were suspended, and let us down forever into the dark and horrible pit of misery and degradation from which we were straining every nerve to escape. While our hearts were crying lustily unto Him who is ever ready and able to save, the conductor of the train that we had just left stepped in. The officer asked if we came by the train with him from Washington; he said we did, and left the room. Just then the bell rang for the train to leave; and had it been the sudden shock of an earthquake it could not have given us a greater thrill. The sound of the bell caused every eye to flash with apparent interest, and to be more steadily fixed upon us than before. But, as God would have it, the officer all at once thrust his fingers through his hair, and in a state of great agitation said, “I really don’t know what to do; I calculate it is all right.” He then told the clerk to run and tell the conductor to “let this gentleman and slave pass;” adding, “As he is not well, it is a pity to stop him here. We will let him go.” My master thanked him, and stepped out and hobbled across the platform as quickly as possible. I tumbled him unceremoniously into one of the best carriages, and leaped into mine just as the train was gliding off towards our happy destination.
@@ -1260,7 +1275,8 @@ We thought of this plan about four days before we left Macon; and as we had our 
 We had also been four days on the journey; and as we travelled night and day, we got but very limited opportunities for sleeping. I believe nothing in the world could have kept us awake so long but the intense excitement, produced by the fear of being retaken on the one hand, and the bright anticipation of liberty on the other.
 
 ===Chinese===
-我们只觉得如临深水、行将灭顶，一步走错，就会铰断悬系着我们的最后一根脆弱的命丝，把我们永远坠入那黑暗可怕的痛苦与屈辱的深渊——我们正竭尽全力想从那里挣脱。当我们的心正向那位随时乐意、且大有能力拯救的主高声呼求时，我们方才乘坐的那趟车的列车长走了进来。官员问，我们可是同他一道从华盛顿来的；他说是，说罢便出了屋。正在此时，开车的铃响了；那铃声纵是骤然的地震，给我们的震悚也不过如此。铃声使每一双眼睛都闪出关切的光，比先前更紧地盯住我们。然而天意使然，那官员忽然把手指插进头发里，焦灼已极地说：“我真不知道该怎么办才好；我看，就这么放行吧。”随后吩咐办事员跑去告诉列车长，“放这位老爷和他的奴隶过去”；又补一句：“他既然身子不爽，何苦扣他在这儿。我们放他走。”主人道了谢，跨出车门，尽快一瘸一拐地穿过月台。我不客气地把他塞进一节上等车厢，自己也随即跳进车厢，火车正缓缓滑出，驶向我们幸福的终点。
+
+我们只觉得如临深水、行将灭顶，一步走错，就会铰断悬系着我们的最后一根脆弱的命丝，把我们永远坠入那黑暗可怕的痛苦与屈辱的深渊——我们正竭尽全力想从那里挣脱。当我们的心正向那位随时乐意、且大有能力拯救的主高声呼求时，我们方才乘坐的那趟车的列车长走了进来。官员问，我们可是同他一道从华盛顿来的；他说是，说罢便出了屋。正在此时，开车的铃响了；那铃声纵是骤然的地震，给我们的震悚也不过如此。铃声使每一双眼睛都闪出关切的光，比先前更紧地盯住我们。然而天意使然，那官员忽然把手指插进头发里，焦灼已极地说：“我真不知道该怎么办才好；我看，就这么放行吧。”随后吩咐办事员跑去告诉列车长，“放这位老爷和他的奴隶过去”；又补一句：“他既然身子不爽，何苦扣他在这儿。我们放他走。”主人道了谢，走出门去，尽快一瘸一拐地穿过月台。我不客气地把他塞进一节上等车厢，自己也随即跳进车厢，火车正缓缓滑出，驶向我们幸福的终点。
 
 我们在离开梅肯约四天之前想出这个计策；因为白天各有各的活计，只有夜里才得见面。于是四个长夜，我们通宵坐着，商议计策、置办行装。
 
@@ -1274,9 +1290,10 @@ The road was constructed so as to be raised or lowered to suit the tide. So they
 After the train had got fairly on the way to Philadelphia, the guard came into my car and gave me a violent shake, and bawled out at the same time, “Boy, wake up!” I started, almost frightened out of my wits. He said, “Your master is scared half to death about you.” That frightened me still more﻿—I thought they had found him out; so I anxiously inquired what was the matter. The guard said, “He thinks you have run away from him.” This made me feel quite at ease. I said, “No, sir; I am satisfied my good master doesn’t think that.” So off I started to see him. He had been fearfully nervous, but on seeing me he at once felt much better. He merely wished to know what had become of me.
 
 ===Chinese===
+
 我们傍晚八点前后离开巴尔的摩；因为不知那以后到费城之间还有什么像样的停靠处，又知道顺利的话明晨一早便可抵达，我想不妨在车上打几分钟盹；可我像班扬笔下凉亭里的基督徒一样，在不该睡的时候睡着了，而且睡过了头。于是，火车到哈弗德格雷斯时，全体头等乘客都得下车，登上渡轮，渡过萨斯奎哈纳河，到对岸再换乘火车。
 
-那引道修得能随潮水涨落升降。他们把行李车推上渡船，到对岸再卸下；我睡在紧挨行李车的一间小隔间里，他们觉得不必叫醒我，便连人带行李把我一并翻了过去。可主人被请离座时，天又黑，又冷，还下着雨。这一路他头一回不见了我在此之前每到停车，我总随侍在侧。这曾叫许多奴隶主夸赞我：说从没见过这样贴心的奴隶：因此我的缺席叫他满心惶恐，张皇失措；以色列人到了红海边上，也不过这般烦恼。于是他问列车长，可曾看见他的奴隶。这人多少是个废奴主义者，又当我主人真是奴隶主，便想拿我逗逗他。便说：“没有，先生；有一阵子没见着他了：保准是跑了，这会儿早到费城享自由去了。”主人知道这话没影儿，便请列车长费心找找看。那人愤然答道：“我又不是猎奴的；照我看，谁家的黑鬼谁自家照看。”说罢扬长而去，留下那糊涂的病人自去胡思乱想。主人起初疑心我被人掳去卖为奴了，或是被落下了，或者干脆死在车上了。他也想过停下打探消息，但随即想起自己身边没有钱。那一晚，我们全部的钱都寄放在我口袋里，因为我们想，车上若有扒手，奴隶的口袋是他们最想不到去摸的。然而，主人盼着有朝一日在自由的土地上同我重逢，又因车票在他手里，权衡之下，还是上船来费城最好，在这寒冷凉薄的世上独力挣扎着尽力前行。时限已到，他便上了船，怀着那种可以意会而难以言传的心情渡了过来。
+那引道修得能随潮水涨落升降。他们把行李车推上渡船，到对岸再卸下；我睡在紧挨行李车的一间小隔间里，他们觉得不必叫醒我，便连人带行李把我一并翻了过去。可主人被请离座时，天又黑，又冷，还下着雨。这一路他头一回不见了我。在此之前，每到停车，我总随侍在侧。这曾叫许多奴隶主夸赞我：说从没见过这样贴心的奴隶：因此我的缺席叫他满心惶恐，张皇失措；以色列人到了红海边上，也不过这般烦恼。于是他问列车长，可曾看见他的奴隶。这人多少是个废奴主义者，又当我主人真是奴隶主，便想拿我逗逗他。便说：“没有，先生；有一阵子没见着他了：保准是跑了，这会儿早到费城享自由去了。”主人知道这话没影儿，便请列车长费心找找看。那人愤然答道：“我又不是猎奴的；照我看，谁家的黑鬼谁自家照看。”说罢扬长而去，留下那糊涂的病人自去胡思乱想。主人起初疑心我被人掳去卖为奴了，或是被落下了，或者干脆死在车上了。他也想过停下打探消息，但随即想起自己身边没有钱。那一晚，我们全部的钱都寄放在我口袋里，因为我们想，车上若有扒手，奴隶的口袋是他们最想不到去摸的。然而，主人盼着有朝一日在自由的土地上同我重逢，又因车票在他手里，权衡之下，还是上船来费城最好，在这寒冷凉薄的世上独力挣扎着尽力前行。时限已到，他便上了船，怀着那种可以意会而难以言传的心情渡了过来。
 
 火车稳稳驶向费城之后，乘务员走进我那节车厢，把我狠狠一摇，同时高声喊：“小子，醒醒！”我惊跳起来，魂都吓掉了一半。他说：“你家老爷为你吓了个半死。”这更叫我心惊——我以为他们识破了他；便急问出了什么事。乘务员说：“他当你跑了。”我这才安下心来，说：“不会的，先生；我拿得准，我的好主人不这么想。”说罢我便去看他。他方才怕得厉害，一见我，顿时好多了。他不过想知道我出了什么事。
 
@@ -1400,9 +1417,10 @@ I trust that in God’s good providence this letter will be handed to you in saf
 Within a fortnight, two fellows from Macon, Georgia, have been in Boston for the purpose of arresting our friends William and Ellen. A writ was served against them from the United States District Court; but it was not served by the United States Marshal; why not, is not certainly known: perhaps through fear, for a general feeling of indignation, and a cool determination not to allow this young couple to be taken from Boston into slavery, was aroused, and pervaded the city. It is understood that one of the judges told the Marshal that he would not be authorised in breaking the door of Craft’s house. Craft kept himself close within the house, armed himself, and awaited with remarkable composure the event. Ellen, in the meantime, had been taken to a retired place out of the city. The Vigilance Committee (appointed at a late meeting in Fanueil Hall) enlarged their numbers, held an almost permanent session, and appointed various subcommittees to act in different ways. One of these committees called repeatedly on Messrs. Hughes and Knight, the slave-catchers, and requested and advised them to leave the city. At first they peremptorily refused to do so, “ ’till they got hold of the niggers.” On complaint of different persons, these two fellows were several times arrested, carried before one of our county courts, and held to bail on charges of “conspiracy to kidnap,” and of “defamation,” in calling William and Ellen “*slaves*.” At length, they became so alarmed, that they left the city by an indirect route, evading the vigilance of many persons who were on the lookout for them. Hughes, at one time, was near losing his life at the hands of an infuriated coloured man. While these men remained in the city, a prominent whig gentleman sent word to William Craft, that if he would submit peaceably to an arrest, he and his wife should be bought from their owners, cost what it might. Craft replied, in effect, that he was in a measure the representative of all the other fugitives in Boston, some 200 or 300 in number; that, if he gave up, they would all be at the mercy of the slave-catchers, and must fly from the city at any sacrifice; and that, if his freedom could be bought for two cents, he would not consent to compromise the matter in such a way. This event has stirred up the slave spirit of the country, south and north; the United States government is determined to try its hand in enforcing the Fugitive Slave law; and William and Ellen Craft would be prominent objects of the slaveholders’ vengeance. Under these circumstances, it is the almost unanimous opinion of their best friends, that they should quit America as speedily as possible, and seek an asylum in England! Oh! shame, shame upon us, that Americans, whose fathers fought against Great Britain, in order to be *free*, should have to acknowledge this disgraceful fact! God gave us a fair and goodly heritage in this land, but man has cursed it with his devices and crimes against human souls and human rights. Is America the “land of the free, and the home of the brave?” God knows it is not; and we know it too. A brave young man and a virtuous young woman must fly the American shores, and seek, under the shadow of the British throne, the enjoyment of “life, liberty, and the pursuit of happiness.”
 
 ===Chinese===
+
 我深信，凭着上帝美好的眷顾，这封信将由我们的好朋友威廉和埃伦·克雷夫安全地交到您手中。他们住在我们中间约有两年，各方面都证明配得上我们的信任与敬重。这个共和而信奉基督的国度的法律（这话莫在莫斯科讲，也别在君士坦丁堡讲），只把他们当奴隶——动产——私产看待。但两年之前，他们以自己的奋勇，赢得并维护了自身对自由的名分与权利；至少他们这样以为。而今，奴隶势力借助丹尼尔·韦伯斯特和一帮稍逊一筹的叛徒，立下了一部法律，把他们以重价换来的自由置于万分危急之中；向每一个见利忘义、无法无天的恶棍伸出厚利的诱饵，诱其充当绑匪；更刺激得奴隶主们为追回他们逃亡的“财产”，干出这届政府历史上前所未有的铤而走险之举。
 
-两星期之内，佐治亚梅肯来的两个家伙一直在波士顿，图谋拘捕我们的朋友威廉和埃伦。联邦地区法院对他们签发了传票；但联邦法警没有送达；为何没有，不得确知：也许是出于畏惧，因为一股义愤、一股决不容这对年轻人被从波士顿掳进奴隶制的冷静决心，已经激荡并弥漫全城。据说有位法官告诉法警，他无权破门进入克雷夫的家。克雷夫闭门不出，武装自卫，以罕见的沉着静待事态。其间，埃伦已被送到城外一处幽僻的地方。警戒委员会（在法纳尔大厅近期一次大会上委出）扩充了人数，几乎常年驻会，并分设各小组，分头行事。其中一个小组屡次登门拜访休斯和奈特这两个捕奴贼，劝告并敦促他们离城。起初他们断然拒绝，“不拿到那两个黑鬼不走。”因多人控告，这两个家伙几次被捕，被押到本郡的一个法庭，以“合谋绑掳”及诽谤（把威廉和埃伦唤作“奴隶”）的罪名具保候审。他们终于惊惶起来，取道僻径溜出了城，躲开了许多盯着他们的人的眼线。休斯有一回险些送命，动手的是一个怒不可遏的有色人。这两人滞留城内期间，一位显赫的辉格党绅士传话给威廉·克雷夫：若他肯俯首就捕，他和妻子将由人出钱向其主人赎买，不惜代价。克雷夫的意思是回答：他在某种程度上是波士顿所有逃亡者的代表，这些人约有 200 至 300 之数；他若屈服，他们便都要任捕奴贼宰割，不得不牺牲一切逃离此城；况且，他的自由哪怕只消两个铜板就能买回，他也不肯把事情这样妥协了结。这一事件激起了全国南北的奴隶精神；联邦政府决意亲自出手，推行《逃亡奴隶法》；而威廉和埃伦·克雷夫将成为奴隶主们泄愤的显要目标。在这种情况下，他们最好的朋友几乎众口一词：他们应尽快离开美国，到英国去寻求庇护！唉！耻辱啊，耻辱，落在我们头上！美国人的父辈为求*自由*而同大不列颠奋战，他们的后人竟不得不承认这桩丢脸的事实！上帝在这片土地上给了我们美好公道的基业，人却以他的诡计、以他侵害人的灵魂与人权的罪孽，把它咒诅了。美国是“自由的土地、勇敢者的家园”吗？上帝知道不是；我们也知道不是。一个勇敢的青年和一个贞淑的少女，竟不得不逃离美国的海岸，到大不列颠王座的荫庇之下，去求“生命、自由与追求幸福”的享有。
+两星期之内，佐治亚州梅肯来的两个家伙一直在波士顿，图谋拘捕我们的朋友威廉和埃伦。联邦地区法院对他们签发了传票；但联邦法警没有送达；为何没有，不得确知：也许是出于畏惧，因为一股义愤、一股决不容这对年轻人被从波士顿掳进奴隶制的冷静决心，已经激荡并弥漫全城。据说有位法官告诉法警，他无权破门进入克雷夫的家。克雷夫闭门不出，武装自卫，以罕见的沉着静待事态。其间，埃伦已被送到城外一处幽僻的地方。警戒委员会（在法纳尔大厅近期一次大会上委出）扩充了人数，几乎常年驻会，并分设各小组，分头行事。其中一个小组屡次登门拜访休斯与奈特这两个捕奴贼，劝告并敦促他们离城。起初他们断然拒绝，“不拿到那两个黑鬼不走。”因多人控告，这两个家伙几次被捕，被押到本郡的一个法庭，以“合谋绑掳”及诽谤（把威廉和埃伦唤作“奴隶”）的罪名具保候审。他们终于惊惶起来，取道僻径溜出了城，躲开了许多盯着他们的人的眼线。休斯有一回险些送命，动手的是一个怒不可遏的有色人。这两人滞留城内期间，一位显赫的辉格党绅士传话给威廉·克雷夫：若他肯俯首就捕，他和妻子将由人出钱向其主人赎买，不惜代价。克雷夫的意思是回答：他在某种程度上是波士顿所有逃亡者的代表，这些人约有 200 至 300 之数；他若屈服，他们便都要任捕奴贼宰割，不得不牺牲一切逃离此城；况且，他的自由哪怕只消两个铜板就能买回，他也不肯把事情这样妥协了结。这一事件激起了全国南北的奴隶精神；联邦政府决意亲自出手，推行《逃亡奴隶法》；而威廉和埃伦·克雷夫将成为奴隶主们泄愤的显要目标。在这种情况下，他们最好的朋友几乎众口一词：他们应尽快离开美国，到英国去寻求庇护！唉！耻辱啊，耻辱，落在我们头上！美国人的父辈为求*自由*而同大不列颠奋战，他们的后人竟不得不承认这桩丢脸的事实！上帝在这片土地上给了我们美好公道的基业，人却以他的诡计、以他侵害人的灵魂与人权的罪孽，把它咒诅了。美国是“自由的土地、勇敢者的家园”吗？上帝知道不是；我们也知道不是。一个勇敢的青年和一个贞淑的少女，竟不得不逃离美国的海岸，到大不列颠王座的荫庇之下，去求“生命、自由与追求幸福”的享有。
 
 ===Original===
 But I must pursue my plain, sad story. All day long, I have been busy planning a safe way for William and Ellen to leave Boston. We dare not allow them to go on board a vessel, even in the port of Boston; for the writ is yet in the Marshal’s hands, and he *may* be waiting an opportunity to serve it; so I am expecting to accompany them tomorrow to Portland, Maine, which is beyond the reach of the Marshal’s authority; and there I hope to see them on board a British steamer.
@@ -1416,7 +1434,8 @@ I am, very respectfully yours,
 Samuel May, Jr.
 
 ===Chinese===
-可我必须继续讲我这朴素而悲伤的故事。这一整天，我都在忙着为威廉和埃伦筹划一条平安离开波士顿的路。我们不敢放他们上船，哪怕在波士顿港里；因为传票还在法警手里，他*或许*正伺机送达；所以我打算明天陪他们去缅因的波特兰，那里超出了法警的权辖；我盼望能在那儿看他们登上英国的轮船。
+
+可我必须继续讲我这朴素而悲伤的故事。这一整天，我都在忙着为威廉和埃伦筹划一条平安离开波士顿的路。我们不敢放他们上船，哪怕在波士顿港里；因为传票还在法警手里，他*或许*正伺机送达；所以我打算明天陪他们去缅因州波特兰，那里超出了法警的权辖；我盼望能在那儿看他们登上英国的轮船。
 
 这封信正是为把他们引荐给您而写。我知道贵体多恙；但我敢说，纵然您卧于病榻、处于最后一病之中，只要还能抬一抬手，您也必伸出手来，欢迎这对被追猎的可怜人。从今往后，英国就是他们的国家和家园。我们怀着对自身损失的真挚惋惜，怀着对这块配不上他们的土地的灼灼羞愧，送走他们——不如说，任他们离去。而以他们在最严酷的时刻表现出的坚毅勇气，他们自己也看得分明：再想在此地多留，便是莽夫的轻率了。
 
@@ -1476,9 +1495,10 @@ The Right Rev. Bishop Hopkins, of Vermont, in a Lecture at Lockport, says, “It
 The Rev. Orville Dewey, D.D., of the Unitarian connection, maintained in his lectures that the safety of the Union is not to be hazarded for the sake of the African race. He declares that, for his part, he would send his own brother or child into slavery, if needed to preserve the Union between the free and the slaveholding States; and, counselling the slave to similar magnanimity, thus exhorts him:﻿—“*Your right to be free is not absolute, unqualified, irrespective of all consequences.* If my espousal of your claim is likely to involve your race and mine together in disasters infinitely greater than your personal servitude, then you ought not to be free. In such a case personal rights ought to be sacrificed to the general good. You yourself ought to see this, and be willing to suffer for a while﻿—one for many.”
 
 ===Chinese===
+
 康涅狄格纽黑文的圣公会牧师泰勒博士在一次联合大会上演讲，非难对该法的鼓噪，敦促众人服从；他问：——“宪法的这一条，违背自然法、万国法，或上帝的旨意吗？是这样吗？这样说，可有一丝一毫的道理？我无从发现。我难道没有向你们证明：为了那些（南方）各州崇高、重大、紧要的利益，依法交出亡奴，是合法的吗？”
 
-佛蒙特的主教霍普金斯尊者在洛克波特的一次讲座中说：“这有旧约为据”；又问：“福音在废除奴隶制上起了什么作用？一点也没有。”于是他论称：圣经既明文容许，奴隶制本身便不含罪愆；每个基督徒都得了神法的授权可以蓄奴，只要不以不必要的残忍相待。
+佛蒙特的霍普金斯主教在洛克波特的一次讲座中说：“这有旧约为据”；又问：“福音在废除奴隶制上起了什么作用？一点也没有。”于是他论称：圣经既明文容许，奴隶制本身便不含罪愆；每个基督徒都得了神法的授权可以蓄奴，只要不以不必要的残忍相待。
 
 一位论派的奥维尔·杜威博士在其讲座中力陈：联邦的安全，不可拿去为黑人种族冒险。他宣称，就他而论，若为保全自由州与蓄奴州之间的联邦，须把自己的兄弟或儿女送进奴隶制，他也在所不惜；他还劝奴隶拿出同样的宽宏，这样勉励他：——“*你获得自由的权利，不是绝对的、无条件的、不问后果的。*倘若我对你诉求的支持，可能使你我的种族一同陷入远比你个人受奴役更惨的灾难，那么你就不该自由。在这种情况下，个人权利应牺牲于公众福祉。你自己也应看清这一点，甘愿受苦一时——以一人换众人。”
 
@@ -1502,7 +1522,8 @@ In the 23rd chapter of Deuteronomy, 15th and 16th verses, it is thus written:﻿
 The great majority of the American ministers are not content with uttering sentences similar to the above, or remaining wholly indifferent to the cries of the poor bondman; but they do all they can to blast the reputation, and to muzzle the mouths, of the few good men who dare to beseech the God of mercy “to loose the bonds of wickedness, to undo the heavy burdens, and let the oppressed go free.” These reverend gentlemen pour a terrible cannonade upon “Jonah,” for refusing to carry God’s message against Nineveh, and tell us about the whale in which he was entombed; while they utterly overlook the existence of the whales which trouble their republican waters, and know not that they themselves are the “Jonahs” who threaten to sink their ship of state, by steering in an unrighteous direction. We are told that the whale vomited up the runaway prophet. This would not have seemed so strange, had it been one of the above lukewarm Doctors of Divinity whom he had swallowed; for even a whale might find such a morsel difficult of digestion.
 
 ===Chinese===
-“你要隐藏被赶散的人，不可显露逃亡的人。我地上的居民哪，你当容我这被赶散的人寄居。愿你作他们的庇护所，使他们脱离欺压者的面。”——《以赛亚书》3:4
+
+“你要隐藏被赶散的人，不可显露逃亡的人。容我这被赶散的人与你同住。愿你作他们的庇护所，使他们脱离欺压者的面。”——《以赛亚书》3:4（原文如此，所引经文实见《以赛亚书》16:3–4——译注）
 
 美国的大多数牧师，说了同上面相仿的话还不满足，或者对穷苦奴仆的哀号全然冷漠；他们更竭力败坏那少数好人的名声、堵住他们的嘴——那几个好人，敢于恳求怜悯的上帝“松开凶恶的绳索，解下重轭，放被欺压的得自由”。这些尊敬的先生们，为约拿不肯向尼尼微宣告上帝的信息，对他发起猛烈的炮轰，对我们大讲吞了约拿的那条鲸鱼；却全然忽略了搅扰他们共和国水域的群鲸，也不知道他们自己就是那班“约拿”——正把国家这艘船引向不义的方向，势将弄沉它。人们告诉我们，鲸鱼把那个逃跑的先知吐了出来。倘若吞下的是上述哪位不冷不热的神学博士，倒也不足为奇；因为连鲸鱼也会觉得，这样一口食物难于消化。
 
@@ -1546,6 +1567,7 @@ May God ever bless his dear widow, and eventually unite them in His courts above
 We finally got off to St. John’s, New Brunswick, where we had to wait two days for the steamer that conveyed us to Windsor, Nova Scotia.
 
 ===Chinese===
+
 现在，我只得把这些尊敬的先生们，交在那位最知道怎样处置变节传道人的主手中。
 
 我不愿人以为，合众国的牧师尽是巴兰一路的人。也有人对待奴隶主，像摩西对待法老那样决不妥协；又像但以理，决不拜那竖起来的大假神。
@@ -1556,7 +1578,7 @@ We finally got off to St. John’s, New Brunswick, where we had to wait two day
 
 愿上帝永远赐福他亲爱的遗孀，并终有一天在天庭使他们重聚！
 
-我们终于启程去了新不伦瑞克的圣约翰，在那里候了两天，才搭上送我们去新斯科舍温莎的轮船。
+我们终于启程去了新不伦瑞克圣约翰，在那里候了两天，才搭上送我们去新斯科舍温莎的轮船。
 
 ===Original===
 On going into a hotel at St. John’s, we met the butler in the hall, to whom I said, “We wish to stop here tonight.” He turned round, scratching his head, evidently much put about. But thinking that my wife was white, he replied, “We have plenty of room for the lady, but I don’t know about yourself; we never take in coloured folks.” “Oh, don’t trouble about me,” I said; “if you have room for the lady, that will do; so please have the luggage taken to a bedroom.” Which was immediately done, and my wife went upstairs into the apartment.
@@ -1642,7 +1664,8 @@ Heaven sure had kept this spot of earth uncurs’d,
 To show how all things were created first.
 
 ===Chinese===
-离开波士顿时，我们夫妻都已抱恙；去哈利法克斯一路又受了风寒，到了那里便病倒了，在医生的看护下几乎躺满两周。买车票也大费周章，冠达公司的售票处百般刁难我们。他们起先说，船没到不开卖；这不是实话。我再去，他们又说，船准会从波士顿满员而来，因此我们“顶好另想法子去利物浦”。又编了些卑劣的美国佬式借口；直到一位有势力的绅士——波士顿的弗朗西斯·杰克逊先生好心为我们写了封介绍信给此人——上门把他们训斥了一顿，我们才算买到票。上船时我妻子已十分虚弱，航程中又病得厉害，我不信她能活着见到利物浦。
+
+离开波士顿时，我们夫妻都已抱恙；去哈利法克斯一路又受了风寒，到了那里便病倒了，在医生的看护下几乎躺满两周。买船票也大费周章，冠达公司售票处百般刁难我们。他们起先说，船没到不开卖；这不是实话。我再去，他们又说，船准会从波士顿满员而来，因此我们“顶好另想法子去利物浦”。又编了些卑劣的美国佬式借口；直到一位有势力的绅士——波士顿的弗朗西斯·杰克逊先生好心为我们写了封介绍信给此人——上门把他们训斥了一顿，我们才算买到票。上船时我妻子已十分虚弱，航程中又病得厉害，我不信她能活着见到利物浦。
 
 然而，感谢上帝，她平安到了；在利物浦重病卧床两三周之后，渐渐复元了。
 

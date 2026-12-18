@@ -8,7 +8,7 @@ De Quincey later edited and released an updated version of the *Suspiria* in his
 De Quincey ultimately planned for the *Suspiria* to be published together in a single volume. Unfortunately he didn’t live to see his plan completed, and today only those *Suspiria* remain that escaped time, fire, and addiction. They’re presented in this edition not in the order in which they were originally published, but in the order suggested by Alexander H. Japp in his *The Posthumous Works of Thomas De Quincey*, Volume I.
 
 ===Chinese===
-《叹息集》（Suspiria）的出版历程颇为复杂。托马斯·德·昆西（Thomas De Quincey）最初于1845年将这些篇章发表在《布莱克伍德杂志》（Blackwood’s Magazine）上，本意是作为其《瘾君子自白》（Confessions of an English Opium-Eater）的某种续篇。初次问世时，《梦幻》是以「卷首通告」（Introductory Notice）的名义刊出的，而《生命的幻象》与《追念的叹息》则被合并为单独的「第二部分」。
+《叹息集》（Suspiria）的出版历程颇为复杂。托马斯·德·昆西（Thomas De Quincey）最初于1845年将这些篇章发表在《布莱克伍德杂志》（Blackwood’s Magazine）上，本意是作为其《一个英国鸦片吸食者的自白》（Confessions of an English Opium-Eater）的某种续篇。初次问世时，《论梦》是以「卷首通告」（Introductory Notice）的名义刊出的，而《生命的幻象》与《纪念的叹息》则被合并为单独的「第二部分」。
 
 德·昆西后来在自己的《文集》（Collected Works）中修订并推出了《叹息集》的更新版本，唯有《童年的苦难》例外——这一篇被他并入篇幅更大的《自传随笔》（Autobiographic Sketches）之中。本书所收即《文集》中的诸版本，另附《童年的苦难》最初独立成篇的版本。另有几篇《叹息集》系作者身后刊行的遗作，亦一并收入本书。
 
@@ -22,7 +22,7 @@ Of the *Suspiria* published during De Quincey’s life, to date only the *Blackw
 ===Chinese===
 在德·昆西生前刊行的《叹息集》诸篇中，迄今仅有《布莱克伍德杂志》版曾被制成电子转录本。据编者所知，读者此刻读到的这个版本，是较晚的《文集》版的首次电子转录。
 
-《梦幻》《人脑的重写本》《生命的幻象》《追念的叹息》《蕾瓦娜与忧伤三圣母》与《萨凡纳-拉-马尔》诸篇，转录自戴维·马森（David Masson）编辑的《德·昆西著作集》（De Quincey’s Collected Writings）第十三卷。《童年的苦难》篇末有一段文字与《梦幻》重复，已予删去。
+《论梦》《人脑的重写本》《生命的幻象》《纪念的叹息》《蕾瓦娜与忧伤三圣母》与《萨凡纳-拉-马尔》诸篇，转录自戴维·马森（David Masson）编辑的《德·昆西著作集》（De Quincey’s Collected Writings）第十三卷。《童年的苦难》篇末有一段文字与《论梦》重复，已予删去。
 
 ===Original===
 “Daughter of Lebanon” was transcribed from Volume III of the same set.
@@ -32,7 +32,7 @@ Of the *Suspiria* published during De Quincey’s life, to date only the *Blackw
 ===Chinese===
 《黎巴嫩之女》转录自同一套书的第三卷。
 
-《布罗肯山的幻影》转录自《瘾君子自白及相关论稿》（Confessions of an English Opium-Eater, and Kindred Papers）。
+《布罗肯峰的幻影》转录自《一个英国鸦片吸食者的自白及相关论稿》（Confessions of an English Opium-Eater, and Kindred Papers）。
 
 ===Original===
 Alex Cabal
@@ -43,3 +43,4 @@ Chicago, December 2016
 亚历克斯·卡巴尔（Alex Cabal）
 
 芝加哥，2016年12月
+

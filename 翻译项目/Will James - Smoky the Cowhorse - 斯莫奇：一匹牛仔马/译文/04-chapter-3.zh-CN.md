@@ -105,9 +105,6 @@ The winter wore on that way, and as Smoky was met hard at every ornery thing he�
 
 ===Chinese===
 那个冬天就这么熬了过去。烟儿每使一回坏，都挨了硬邦邦的回敬，到头来这一切终于在他身上留了印子，他的自负和犟劲儿，渐渐磨掉了那么几分。可春天来了，别的季节、各样的天气跟着轮转，直到烟儿满了三岁，他才真正算得上沾着了好牧场马规矩的边儿。这匹马的皮囊里裹着的生活力实在太多，要他安分下来、懂点规矩，实在是难；即便到了三岁，他有时还得发作一回，干些顶不像话的事，惹得老马们把耳朵朝后一背，龇出牙来。
-
----
-
 ===Original===
 The start of Smoky’s third year was all to his favor﻿—the spring rains was warmer than on average, the green grass shot up half an inch to the day, and more than met up with the hard to satisfy appetite which was his. Consequences is, when he shed off his long winter coat he was slicker and rounder than ever and looked like he was wrapped up in fine mouse colored silk. His blazed face loomed up snow white and to match his trim ankles. He was a picture to make any cowboy miss a few heart beats as he sometimes raced acrost the prairie sod and with head and tail up showed off the qualities that stuck out at his every move.
 
@@ -116,7 +113,7 @@ But to the bunch, all them qualities and good points of Smoky’s was lost and n
 ===Chinese===
 烟儿这第三个年头的开局，事事都顺着他——春雨比往年暖，青草一天能蹿半英寸，把他那张难喂饱的嘴，伺候得绰绰有余。结果是，等他脱下长长的冬毛，他比以往什么时候都更油光、更滚圆，瞧着就像裹了一身细密的鼠灰色绸子。他的白章脸衬得雪也似的白，正配他那四只利落的蹄踝。他时而掠过草原草皮飞奔一场，昂着头、翘着尾，一举一动里透出的好本事藏都藏不住——那模样，够叫随便哪个牛仔看漏好几拍心跳。
 
-可在在马群眼里，烟儿的这些本事、这些好品相，全都白搭，没有谁放在心上。他就算只是匹平平常常的马，甚至是匹架子歪斜的劣马，他马妈妈也好、其余的谁也好，照样只把他看得那么重。要是他不这么难缠、不用费这么多口舌去开导，大家伙儿本可以更喜欢他些——因为烟儿的个头连同脾气都长到了这么个份上，有些马再想调教他、再想*露一手*自己还压得住他，实在是难了。
+可在马群眼里，烟儿的这些本事、这些好品相，全都白搭，没有谁放在心上。他就算只是匹平平常常的马，甚至是匹架子歪斜的劣马，他马妈妈也好、其余的谁也好，照样只把他看得那么重。要是他不这么难缠、不用费这么多口舌去开导，大家伙儿本可以更喜欢他些——因为烟儿的个头连同脾气都长到了这么个份上，有些马再想调教他、再想*露一手*自己还压得住他，实在是难了。
 
 ===Original===
 His eddication kept on though for there was still a few that packed a convincing hoof, but them few was dwindling down fast and Smoky was steady getting where he could hold his own with most any of ’em, till finally, and after many showdowns, there came a time when there was only two left in the bunch that he wouldn’t stop and argue with, them two was his mammy and the big buckskin.
@@ -218,7 +215,7 @@ His chance came when Smoky turned to land a couple more hard ones. The stud was 
 Smoky squealed and kicked some more, then he whirled and faced the stud, figgering on doing some damage with teeth and front hoofs. Just about then the stud whirled too and planted his two hind hoofs smack bang into Smoky’s ribs. There was an echo which sounded like a steam engine ramming into a stone wall. That echo was followed with a mighty grunt as Smoky was lifted off his feet and throwed out a ways to a staggering standstill.
 
 ===Chinese===
-他的机会来了——烟儿转过身，要再补上两记狠的。种公马正侧身对着这匹骟马，眼看狠蹄子到了，他干脆前身立起，躲出那两蹄的够处，朝一边猛地一个大扑，落下来时顺势疾咬一口，牙关扣进了烟儿的耆甲。烟儿往回一拽，种公马上下牙一磕——磕在中间的，是烟儿一片绸子似的皮。
+他的机会来了——烟儿转过身，要再补上两记狠的。种公马正侧身对着这匹骟马，眼看狠蹄子到了，他干脆前身立起，躲出那两蹄的够处，朝一边猛地一个大扑，落下来时顺势疾咬一口，牙关扣进了烟儿的鬐甲。烟儿往回一拽，种公马上下牙一磕——磕在中间的，是烟儿一片绸子似的皮。
 
 烟儿尖叫着又踢了几蹄，跟着旋过身子，正面对住种公马，打算用牙和前蹄讨回点儿伤。也就在这当口，种公马也一个旋身，两只后蹄不偏不倚，结结实实踹进烟儿的肋。一声闷响，听着像一台蒸汽机车撞上了石墙。闷响过后是重重一声哼唷——烟儿四蹄离地，飞出去一截，踉踉跄跄才算站定。
 
@@ -231,9 +228,6 @@ His life depended in the speed he could make, and Smoky was running, running lik
 烟儿懵了，眼前发花；那团乌云已经掉了头，正一路撕着地皮朝他压下来——提醒他的，兴许全凭天性。反正有什么东西催着他赶紧挪窝；他把周身剩下的力气全使了出来，只求离那个黑魔王远一点儿——黑魔王这会儿在烟儿眼里，活像条大蜈蚣，腿实在太多了。
 
 他这条命，全押在他能跑出的脚程上了。烟儿在跑，跑得这辈子从没这么跑过。那匹疯种公马像是怎么也甩不脱；眼看他就要认栽、要豁出性命背水一战了，那团毁灭性的大肉团忽然撇下了他——等烟儿收住脚、回过头，瞧见种公马翘着尾巴奔回骒马那边去了，他一点儿跟着去的念头也没有。他服了。
-
----
-
 ===Original===
 The next few days that followed was mighty aimless to Smoky, him and the big buckskin had formed a pardnership in that time and the two wandered around like they was lost and didn’t care where they went. They covered a lot of territory, passed up a lot of good grassy hollows and shady places, but they kept a drifting on. They grazed as they drifted and natural like followed up the canyons and crossed over the high passes that’d been the summer range of Smoky’s mammy and the bunch.
 
@@ -330,7 +324,7 @@ That’s the way things stood with Smoky that summer; him and the buckskin range
 Summer passed, the grass had gradually turned to a yellow brown and the leaves of the aspens begin banking up on the edges of the streams; fall had come, and one day the bunch started a grazing steady lower and lower till a few days later the foothills was reached. It was there that Smoky took the lead and headed for the winter range where his mammy had put him thru that first year. The big buckskin followed till, glancing back over his withers he noticed that the mares and colts had left off and branched out another direction. The buckskin stood in his tracks, watched Smoky line out straight ahead, and then looked back at the mares again. For the time being he wasn’t sure whether to go on with his pardner or turn back to the bunch. It was hard for him to decide, he wanted to go with Smoky and still them little colts sure had a mighty holt on his heartstrings. It was just about as he was doing the hardest figgering when one of them little fellers came out of the bunch a ways and nickered for him. That little nicker decided things for the buckskin, he answered it and loped back to join with the other little fellers and the mares.
 
 ===Chinese===
-夏天过去，草渐渐转成黄褐色，山杨（aspen）的叶子开始在溪流边上积起一堆堆；秋天来了。有一天，马群开始一路越吃越低，几天之后就到了山麓丘陵。就在那儿，烟儿领了头，直奔他头一年跟着马妈妈去过的那片冬牧场。大兔褐马跟了一程，回头从自己耆甲上掠过一瞥，才发现骒马和马驹们已经住了脚，朝另一个方向岔出去了。兔褐马站在原地，望着烟儿照直往前牵成一条线，又回头望望骒马们。一时间，他拿不准是跟着伙计走下去，还是折回群里去。这抉择对他太难了：他想跟烟儿走，可那些小驹子，实实在在攥着他的心弦呢。正赶上他掰着最难的那笔账的时候，一个小家伙从群里走出来几步，朝他低嘶了一声。就这一声低嘶，替兔褐马定了局——他应了一声，小跑着回去，归了那群小家伙和骒马。
+夏天过去，草渐渐转成黄褐色，山杨（aspen）的叶子开始在溪流边上积起一堆堆；秋天来了。有一天，马群开始一路越吃越低，几天之后就到了山麓丘陵。就在那儿，烟儿领了头，直奔他头一年跟着马妈妈去过的那片冬牧场。大兔褐马跟了一程，回头从自己鬐甲上掠过一瞥，才发现骒马和马驹们已经住了脚，朝另一个方向岔出去了。兔褐马站在原地，望着烟儿照直往前牵成一条线，又回头望望骒马们。一时间，他拿不准是跟着伙计走下去，还是折回群里去。这抉择对他太难了：他想跟烟儿走，可那些小驹子，实实在在攥着他的心弦呢。正赶上他掰着最难的那笔账的时候，一个小家伙从群里走出来几步，朝他低嘶了一声。就这一声低嘶，替兔褐马定了局——他应了一声，小跑着回去，归了那群小家伙和骒马。
 
 ===Original===
 Smoky went on straight ahead. Maybe he was thinking strong, thinking that he’d see his mammy again on that winter range. Anyway, it never come to him to look back and see if the bunch was following him, and finally when it did come to him that he was drifting on alone, he stopped and looked around in a sort of vacant stare, his instinct had been controlling him and was taking him back to his home range. But when he found himself alone that way it all left him surprised at first and then doubtful as to what to do. He was mighty attached to that buckskin, the little colts, and the bunch in general.

@@ -80,7 +80,7 @@ Mr. Caldwell seemed to be right, for cotton rose to ten cents a pound﻿—ten 
 银羊毛是金色的，因为它的价钱正在飞升。考德威尔先生告诉克雷斯韦尔上校，他笃定地盼着棉花能到十二分。
 「这一季的收成又好又少，不到一千万包，」他宣称，「价钱必涨无疑。」
 克雷斯韦尔上校迟疑，甚至怀疑；高价棉花的需求通常会迅速萎缩，况且他听说了纱厂减产的传言。于是他一边盼着高价，一边劝农民同盟要戒备。
-考德威尔先生似乎是对的，因为棉花涨到了一毛一磅——一毛零半分——一毛一——于是南方开始看见异象，做起梦来。
+考德威尔先生似乎是对的，因为棉花涨到了十分一磅——十分半——十一分——于是南方开始看见异象，做起梦来。
 
 ===Original===
 “Yes, my dear,” said Mr. Maxwell, whose lands lay next to the Cresswells’ on the northwest, “yes, if cotton goes to twelve or thirteen cents as seems probable, I think we can begin the New House”﻿—for Mrs. Maxwell’s cherished dream was a pillared mansion like the Cresswells’.
@@ -91,10 +91,10 @@ Two miles north of the school an old black woman was shouting and waving her arm
 
 ===Chinese===
 「是啊，亲爱的，」麦克斯韦先生说——他的地在克雷斯韦尔家西北边挨着——「是啊，要是棉花像看上去那样涨到十二三分，我看咱们就能盖那座新宅子了」——因为麦克斯韦太太心心念念的梦，就是一座像克雷斯韦尔家那样的柱廊大宅。
-托利弗先生看了看自己的房子和谷仓。「嗯，闺女，要是这一季棉花卖到一毛二，我就能翻身了，到底也不必把那块地卖给黑鬼学校了。一旦挣脱了克雷斯韦尔家的爪子——嗯，我看咱们能刷上一层漆。」他笑了起来，那是他十年来从未有过的笑。
+托利弗先生看了看自己的房子和谷仓。「嗯，闺女，要是这一季棉花卖到十二分，我就能翻身了，到底也不必把那块地卖给黑鬼学校了。一旦挣脱了克雷斯韦尔家的爪子——嗯，我看咱们能刷上一层漆。」他笑了起来，那是他十年来从未有过的笑。
 在沼泽西边的洼地里，一男一女正对着一面旧石板痛苦地算账。男的是浅棕色皮肤，女的是黄色皮肤。
-「亲爱的，」他哆嗦着说，「我相信咱们办得到——要是棉花涨到一毛二，咱们就能把抵押还清。」
-学校以北两英里处，一个黑人老太太正挥着胳膊喊：「要是棉花涨到一毛二，咱们就能赎身、自由啦！」她把围裙蒙在头上哭了，把孩子们搂进怀里。
+「亲爱的，」他哆嗦着说，「我相信咱们办得到——要是棉花涨到十二分，咱们就能把抵押还清。」
+学校以北两英里处，一个黑人老太太正挥着胳膊喊：「要是棉花涨到十二分，咱们就能赎身、自由啦！」她把围裙蒙在头上哭了，把孩子们搂进怀里。
 
 ===Original===
 But even as she cried a flash and tremor shook the South. Far away to the north a great spider sat weaving his web. The office looked down from the clouds on lower Broadway, and was soft with velvet and leather. Swift, silent messengers hurried in and out, and Mr. Easterly, deciding the time was ripe, called his henchman to him.
@@ -125,7 +125,7 @@ The next day nine and a half was the quotation, and men began to look at each ot
 “Paper says the crop is larger than the government estimate,” said Tolliver, and added, “There’ll be no painting this year.” He looked toward the Smith School and thought of the five thousand dollars waiting; but he hesitated. John Taylor had carefully mentioned seven thousand dollars as a price he was willing to pay and “perhaps more.” Was Cresswell back of Taylor? Tolliver was suspicious and moved to delay matters.
 
 ===Chinese===
-泰勒先生说他听说了，便匆匆前行。第二天早上，百老汇那张巨网上长长的、闪光的电线又颤了又闪，棉花跌到了一毛。
+泰勒先生说他听说了，便匆匆前行。第二天早上，百老汇那张巨网上长长的、闪光的电线又颤了又闪，棉花跌到了十分。
 「今年的新宅子怕是盖不成了。」麦克斯韦先生苦涩地说。
 第二天报价九分半，人们开始面面相觑，发出疑问。
 「报上说，收成比政府估计的大。」托利弗说，又补一句，「今年刷不成漆了。」他朝史密斯学校那边望了望，想起那等着他的五千块；可他犹豫了。约翰·泰勒曾煞费苦心地提过七千块——他愿意出的价，还「说不定更多」。克雷斯韦尔是不是在泰勒背后？托利弗起了疑心，决定拖延。
@@ -165,7 +165,7 @@ The Cotton Combine, then, appealed to him overpoweringly﻿—to his passion for
 Now that the web was weaving its last mesh in early January he haunted Montgomery, and on this day when it seemed that things must culminate or he would go mad, he hastened again down to the Planters’ Hotel and was quickly ushered to John Taylor’s room. The place was filled with tobacco smoke. An electric ticker was drumming away in one corner, a telephone ringing on the desk, and messenger boys hovered outside the door and raced to and fro.
 
 ===Chinese===
-于是，棉花合并案对他产生了压倒一切的吸引力——既合他对财富的激情，又合他好赌的激情。可一旦入了局，这游戏便驱他走向恐惧与狂乱：其一，这是一场漫长的游戏，而哈里·克雷斯韦尔没有受过等待的训练；其二，这是一场他不懂得其中关窍的游戏。他徒劳地想把这事琢磨透。他从北方订书，订了金融杂志，收了特别的电讯稿——只为了把它们一扔，骂一声贴身男仆，再叫一杯白兰地。说到底，他不住地对自己说，他有什么把握、有什么凭据，知道这不是一场「该死的北佬把戏」呢？
+于是，棉花联合体对他产生了压倒一切的吸引力——既合他对财富的激情，又合他好赌的激情。可一旦入了局，这游戏便驱他走向恐惧与狂乱：其一，这是一场漫长的游戏，而哈里·克雷斯韦尔没有受过等待的训练；其二，这是一场他不懂得其中关窍的游戏。他徒劳地想把这事琢磨透。他从北方订书，订了金融杂志，收了特别的电讯稿——只为了把它们一扔，骂一声贴身男仆，再叫一杯白兰地。说到底，他不住地对自己说，他有什么把握、有什么凭据，知道这不是一场「该死的北佬把戏」呢？
 一月初，那网已织到最后一格，他流连在蒙哥马利；这一天，事情似乎非到顶不可，否则他就要疯了，他便又赶下种植园饭店，很快被领进了约翰·泰勒的房间。屋里满是烟草味。一只电动行情机在一个角落里嗒嗒响着，电话在桌上响，送电报的小厮在门外徘徊，跑来跑去。
 
 ===Original===

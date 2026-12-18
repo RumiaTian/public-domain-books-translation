@@ -26,9 +26,10 @@ She answered that﻿—she said, almost in a whisper, "No."
 "You have made me think of the sad days that are gone." She said no more; she only tried to withdraw her hand from his for the second time. He still held it; he lifted it to his lips.
 
 ===Chinese===
+
 亨利（Henry）看着她，犹豫了片刻，然后坐在她旁边的沙发上。
 
-“我非常担心你，阿格尼丝，”他说。“要不是今天碰巧来拜访——谁知道那个恶毒的女人发现你独处时会说什么或做什么？亲爱的，你过着孤独无助的生活，真让人心疼。我不愿去想；我希望看到改变——尤其是今天发生了这样的事。不！不！别跟我说你有老护士照顾。她太老了；她不是你这个阶层的人——对于像你这样身份的女士来说，这样的陪伴不足以提供保护。别误会我，阿格尼丝！我说这些，是出于对你的真心诚意。”他停顿了一下，握住她的手。她无力地想抽回手——但顺从了。“难道那一天永远不会来吗？”他恳求道，“让我有保护你的特权？让你成为我生命的骄傲和快乐，只要我活着？”他轻轻握着她的手。她没有回答。她的脸色时红时白；她的眼睛避开他。“我是不是很不幸地冒犯了你？”
+“我非常担心你，阿格尼丝，”他说。“要不是今天碰巧来拜访——谁知道那个恶毒的女人发现你独处时会说什么或做什么？亲爱的，你过着孤独无助的生活，真让人心疼。我不愿去想；我希望看到改变——尤其是今天发生了这样的事。不！不！别跟我说你有老保姆照顾。她太老了；她不是你这个阶层的人——对于像你这样身份的女士来说，这样的陪伴不足以提供保护。别误会我，阿格尼丝！我说这些，是出于对你的真心诚意。”他停顿了一下，握住她的手。她无力地想抽回手——但顺从了。“难道那一天永远不会来吗？”他恳求道，“让我有保护你的特权？让你成为我生命的骄傲和快乐，只要我活着？”他轻轻握着她的手。她没有回答。她的脸色时红时白；她的眼睛避开他。“我是不是很不幸地冒犯了你？”
 
 她回答了——她几乎是耳语般地说：“没有。”
 
@@ -162,15 +163,16 @@ The reply did not appear to satisfy Agnes. "Why is the hotel called the ‘Palac
 Henry looked at her, and at once penetrated her motive for asking the question. "Yes," he said, "it *is* the palace that Montbarry hired at Venice; and it has been purchased by the company to be changed into an hotel."
 
 ===Chinese===
+
 阿格尼丝看着孩子的信。“露西怎么做到的？”她问。
 
-“露西的家庭教师不是唯一得到遗产的幸运儿，”亨利回答。“你的老护士在屋里吗？”
+“露西的家庭教师不是唯一得到遗产的幸运儿，”亨利回答。“你的老保姆在屋里吗？”
 
-“你不是说护士也得到了遗产吧？”
+“你不是说保姆也得到了遗产吧？”
 
 “她得到了一百英镑。阿格尼丝，你叫她来，我给你看信。”
 
-他从口袋里掏出一把信，翻看着，阿格尼丝则按铃叫人。回到他身边时，她注意到桌上摊开的一封印刷信件。那是一份“招股说明书”，标题是“威尼斯宫殿酒店股份有限公司（有限）”。“宫殿”和“威尼斯”这两个词立刻让她想起了蒙巴里伯爵夫人不受欢迎的来访。“那是什么？”她指着标题问道。
+他从口袋里掏出一把信，翻看着，阿格尼丝则按铃叫人。回到他身边时，她注意到桌上摊开的一封印刷信件。那是一份“招股说明书”，标题是“威尼斯宫殿酒店股份有限公司”。“宫殿”和“威尼斯”这两个词立刻让她想起了蒙巴里伯爵夫人不受欢迎的来访。“那是什么？”她指着标题问道。
 
 亨利停止了翻找，瞥了一眼说明书。“一个真正有前途的投资，”他说。“大型酒店只要管理得当，总是盈利丰厚。我知道被任命为这家酒店经理的人；我对他完全信任，所以成为了公司的股东之一。”
 
@@ -192,15 +194,16 @@ In every class of society, gratitude is the rarest of all human virtues. In the 
 "I wonder who reminded my lord of the old servants?" she said. "He would never have heart enough to remember them himself!"
 
 ===Chinese===
-阿格尼丝默默地转过身，在房间的另一头坐下。亨利让她失望了。她很清楚，作为次子，他的收入需要通过成功的投机来增加。但她仍然不够理性，不赞成他试图从哥哥去世的房子里赚钱。亨利无法理解这种纯粹感性的商业观点，他回到文件中，对阿格尼丝对他态度的突然变化感到有些困惑。就在他找到他正在找的那封信时，护士出现了。他瞥了阿格尼丝一眼，期望她先说话。护士进来时，她甚至没有抬头看一眼。只好由亨利告诉这位老妇人为什么按铃叫她到客厅来。
 
-“好了，护士，”他说，“你遇到了一笔意外之财。你得到了一百英镑的遗产。”
+阿格尼丝默默地转过身，在房间的另一头坐下。亨利让她失望了。她很清楚，作为次子，他的收入需要通过成功的投机来增加。但她仍然不够理性，不赞成他试图从哥哥去世的房子里赚钱。亨利无法理解这种纯粹感性的商业观点，他回到文件中，对阿格尼丝对他态度的突然变化感到有些困惑。就在他找到他正在找的那封信时，保姆出现了。他瞥了阿格尼丝一眼，期望她先说话。保姆进来时，她甚至没有抬头看一眼。只好由亨利告诉这位老妇人为什么按铃叫她到客厅来。
 
-护士没有表现出任何喜悦的外表。她等了一会儿，让遗产的消息在心里好好沉淀——然后平静地说：“亨利少爷，请问是谁给我这笔钱？”
+“好了，保姆，”他说，“你遇到了一笔意外之财。你得到了一百英镑的遗产。”
+
+保姆没有表现出任何喜悦的外表。她等了一会儿，让遗产的消息在心里好好沉淀——然后平静地说：“亨利少爷，请问是谁给我这笔钱？”
 
 “我已故的哥哥蒙巴里伯爵给你的。”（阿格尼丝立刻抬起头，第一次对这件事产生了兴趣。亨利继续说。）“他的遗嘱给家里还在世的老仆人们留了遗产。有一封他律师的信，授权你向他们申请这笔钱。”
 
-在每一个社会阶层中，感恩都是人类所有美德中最稀有的。在护士的阶层中，它极其稀有。她对那个欺骗并抛弃她女主人的男人的看法仍然没有改变，完全不受遗产这个偶然事件的影响。
+在每一个社会阶层中，感恩都是人类所有美德中最稀有的。在保姆的阶层中，它极其稀有。她对那个欺骗并抛弃她女主人的男人的看法仍然没有改变，完全不受遗产这个偶然事件的影响。
 
 “我想知道是谁提醒伯爵阁下想起老仆人们的？”她说。“他自己绝不会有那份心去记住他们！”
 
@@ -214,11 +217,12 @@ The nurse received the smart reproof administered to her with every appearance o
 "There’s a power of obstinacy in young women," she remarked. "Miss Agnes wouldn’t give my lord up as a bad one, even when he jilted her. And now she’s sweet on him after he’s dead. Say a word against him, and she fires up as you see. All obstinacy! It will wear out with time. Stick to her, Master Henry﻿—stick to her!"
 
 ===Chinese===
-阿格尼丝突然插话。大自然总是憎恶单调，它为最温柔的女性性格中储备了脾气。即使阿格尼丝，在罕见的情况下，也会生气。护士对蒙巴里伯爵性格的看法似乎让她忍无可忍。
+
+阿格尼丝突然插话。大自然总是憎恶单调，它为最温柔的女性性格中储备了脾气。即使阿格尼丝，在罕见的情况下，也会生气。保姆对蒙巴里伯爵性格的看法似乎让她忍无可忍。
 
 “如果你还有羞耻心，”她爆发了，“你应该为你刚才说的话感到羞愧！你的忘恩负义让我恶心。我让你跟她说话，亨利——*你*不会介意的！”她留下这意味深长的暗示，表明他也已经失去了她一贯的好感，然后离开了房间。
 
-护士接受了这番尖锐的斥责，表现出完全被逗乐了的样子。门关上后，这位女哲学家对亨利眨了眨眼。
+保姆接受了这番尖锐的斥责，表现出完全被逗乐了的样子。门关上后，这位女哲学家对亨利眨了眨眼。
 
 “年轻女人有很强的固执，”她说。“阿格尼丝小姐即使在我家老爷抛弃她时，也不肯放弃他。现在他死了，她又为他着迷。你说他一句坏话，你看她就像这样发火。全是固执！这会随着时间消失的。坚持追她，亨利少爷——坚持追她！”
 
@@ -236,17 +240,18 @@ The nurse received the smart reproof administered to her with every appearance o
 The nurse shook her head. "Three or four pounds a year? That won’t do! I want more than that. Look here, Master Henry. I don’t care about this bit of money﻿—I never did like the man who has left it to me, though he *was* your brother. If I lost it all tomorrow, I shouldn’t break my heart; I’m well enough off, as it is, for the rest of my days. They say you’re a speculator. Put me in for a good thing, there’s a dear! Neck-or-nothing﻿—and *that* for the funds!" She snapped her fingers to express her contempt for security of investment at three percent.
 
 ===Chinese===
+
 “她似乎没有冒犯你，”亨利说。
 
-“*她？*”护士惊讶地重复道，“她冒犯我？我喜欢她发脾气；这让我想起她还是婴儿的时候。上帝保佑你！当我去向她道晚安时，她会给我一个大大的吻，可怜的宝贝——然后说，护士，我不是故意的！关于这笔钱的事，亨利少爷？如果我年轻些，我会用它来买衣服和珠宝。但我年纪太大了。等我拿到遗产，我该拿它怎么办？”
+“*她？*”保姆惊讶地重复道，“她冒犯我？我喜欢她发脾气；这让我想起她还是婴儿的时候。上帝保佑你！当我去向她道晚安时，她会给我一个大大的吻，可怜的宝贝——然后说，保姆，我不是故意的！关于这笔钱的事，亨利少爷？如果我年轻些，我会用它来买衣服和珠宝。但我年纪太大了。等我拿到遗产，我该拿它怎么办？”
 
 “拿去投资生息，”亨利建议道。“这样每年能得到一些钱。”
 
-“我能得到多少？”护士问道。
+“我能得到多少？”保姆问道。
 
 “如果你把一百英镑投入国债，每年能得到三到四英镑。”
 
-护士摇了摇头。“一年三到四英镑？那不行！我要更多。听着，亨利少爷。我不在乎这点钱——我从来不喜欢那个留给我钱的人，尽管他*确实*是你哥哥。如果明天我全亏了，我也不会伤心；我现在的日子已经够好过了。他们说你是投机者。给我找个好项目，亲爱的好亨利！孤注一掷——国债算什么！”她打了个响指，表达她对百分之三安全投资的鄙视。
+保姆摇了摇头。“一年三到四英镑？那不行！我要更多。听着，亨利少爷。我不在乎这点钱——我从来不喜欢那个留给我钱的人，尽管他*确实*是你哥哥。如果明天我全亏了，我也不会伤心；我现在的日子已经够好过了。他们说你是投机者。给我找个好项目，亲爱的好亨利！孤注一掷——国债算什么！”她打了个响指，表达她对百分之三安全投资的鄙视。
 
 ===Original===
 Henry produced the prospectus of the Venetian Hotel Company. "You’re a funny old woman," he said. "There, you dashing speculator﻿—there is neck-or-nothing for you! You must keep it a secret from Miss Agnes, mind. I’m not at all sure that she would approve of my helping you to this investment."
@@ -278,11 +283,12 @@ Henry looked at her, and submitted. Her refusal to grant him his privilege as a 
 On the first day in the new week, Agnes left London on her way to Ireland. As the event proved, this was not destined to be the end of her journey. The way to Ireland was only the first stage on a roundabout road﻿—the road that led to the palace at Venice.
 
 ===Chinese===
+
 亨利拿出了威尼斯酒店公司的招股说明书。“你是个有趣的老太太，”他说。“给，你这个大胆的投机者——这就是孤注一掷的机会！记住，你必须对阿格尼丝小姐保密。我完全不确定她会赞同我帮你做这个投资。”
 
-护士拿出眼镜。“百分之六，有保证，”她读道；“董事们有充分的理由相信，酒店最终将为股东实现百分之十或更多的收益。”“让我投进去，亨利少爷！无论你去哪里，看在上帝的份上，向你的朋友们推荐这家酒店！”
+保姆拿出眼镜。“百分之六，有保证，”她读道；“董事们有充分的理由相信，酒店最终将为股东实现百分之十或更多的收益。”“让我投进去，亨利少爷！无论你去哪里，看在上帝的份上，向你的朋友们推荐这家酒店！”
 
-于是，护士效仿亨利唯利是图的榜样，也在蒙巴里伯爵去世的房子里拥有了*她的*经济利益。
+于是，保姆效仿亨利唯利是图的榜样，也在蒙巴里伯爵去世的房子里拥有了*她的*经济利益。
 
 三天后，亨利才能再次拜访阿格尼丝。在此期间，他们之间的小乌云已经完全消散。阿格尼丝比平时更加热情地接待了他。她的情绪比平时更好。她写给斯蒂芬·韦斯特威克太太的信已经收到了回信；她的提议被欣然接受了，只有一个修改。她要先去韦斯特威克家住一个月——如果她真的喜欢教孩子们，那么她将同时担任家庭教师、姑妈和表妹——只有在一个她爱尔兰的朋友们坚持考虑的事件发生时，她才会离开，那就是她结婚。
 
@@ -294,7 +300,7 @@ On the first day in the new week, Agnes left London on her way to Ireland. As th
 
 “我什么时候能再见到你？”
 
-“你知道你在我哥哥家总是受欢迎的。你想见我随时可以来。”她伸出手。“请原谅我离开你——我已经开始打包了。”
+“你知道你在你哥哥家总是受欢迎的。你想见我随时可以来。”她伸出手。“请原谅我离开你——我已经开始打包了。”
 
 亨利告别时试图吻她。她立刻躲开了。
 

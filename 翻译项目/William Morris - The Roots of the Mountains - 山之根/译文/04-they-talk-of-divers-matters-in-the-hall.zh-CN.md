@@ -30,7 +30,8 @@ Face-of-god took up the Bride's hand in his and kissed it and laid it to his che
 "Well, son," quoth Iron-face, for he was merry, "a roebuck is but a little deer for such big men as are thou and I. But I rede thee take the Bride along with thee the next time; and she shall seek whilest thou sleepest, and hit when thou missest."
 
 ===Chinese===
-铁面笑道：「你莫不是去了林中汉子（the Woodland-Carles）那里？他们的女子比咱们的表姐妹更美么？」
+
+铁面笑道：「你莫不是去了林中汉子（the Woodland-Carles）那里？他们的女子比我们的表姐妹更美么？」
 
 面神将新娘的手握在自己掌中，吻了一下，贴在脸颊上；然后转向父亲说道：「不曾，父亲，我没见那些林中汉子，也没去他们的住处；我也从不贪慕他们的女子。况且，我还带了一只最肥的獐子回来；只是回来时已误了下锅的时辰，等我到家，案上肉食早已备妥了。」
 
@@ -60,7 +61,8 @@ And he half rose up from his place.
 But his father bent his brow on him and said: "Kinsman, thou hast a long tongue for a half-trained whelp: nor see I whitherward thy mind is wandering, but if it be on the road of a lad's desire to go further and fare worse. Hearken then, I will offer thee somewhat! Soon shall the West-country merchants be here with their winter truck. How sayest thou? hast thou a mind to fare back with them, and look on the Plain and its Cities, and take and give with the strangers? To whom indeed thou shalt be nothing save a purse with a few lumps of gold in it, or maybe a spear in the stranger's band on the stricken field, or a bow on the wall of an alien city. This is a craft which thou mayst well learn, since thou shalt be a chieftain; a craft good to learn, however grievous it be in the learning. And I myself have been there; for in my youth I desired sore to look on the world beyond the mountains; so I went, and I filled my belly with the fruit of my own desires, and a bitter meat was that; but now that it has passed through me, and I yet alive, belike I am more of a grown man for having endured its grip. Even so may it well be with thee, son; so go if thou wilt; and thou shalt go with my blessing, and with gold and wares and wain and spearmen."
 
 ===Chinese===
-但他父亲对他沉下脸来，说道：「族亲啊，你不过是只半调教的幼犬，舌头倒长得长了：我也看不出你的心思跑到哪里去了，除非是顺着少年人'走得越远、日子越糟'的那条老路去了。那么听着，我来给你出个主意！西地的商人们很快就要带着他们过冬的货色到了。你觉得如何？你可愿意跟他们回去，去看看那平原（the Plain）和它的诸城，和陌生人做些买卖交涉？在他们眼里，你不过是一只装了几块金子的钱袋，或者是在战场上异邦队列里的一杆长矛，又或者是异邦城墙上一张挂着的弓罢了。这是一门你该学的手艺，因为你将来要做首领；这门手艺虽然学起来辛苦，却值得一学。我自己也去过；年轻时我极其渴望去看看山外的世界；于是我便去了，把自己欲望的果实饱餐了一顿，那是一块苦涩的肉；可如今它既已从我身上过去了，而我尚且活着，也许正因为忍受了它的钳制，我反倒更像一个成年的汉子了。你也未尝不能如此，儿子；所以你若要去，便去罢；你可以带着我的祝福去，带着金子、货物、车马和枪兵一同去。」
+
+但他父亲对他沉下脸来，说道：「族亲啊，你不过是只半调教的幼犬，舌头倒长得长了：我也看不出你的心思跑到哪里去了，除非是顺着少年人'走得越远、日子越糟'的那条老路去了。那么听着，我来给你出个主意！西乡的商人们很快就要带着他们过冬的货色到了。你觉得如何？你可愿意跟他们回去，去看看那平原（the Plain）和它的诸城，和陌生人做些买卖交涉？在他们眼里，你不过是一只装了几块金子的钱袋，或者是在战场上异邦队列里的一杆长矛，又或者是异邦城墙上一张挂着的弓罢了。这是一门你该学的手艺，因为你将来要做首领；这门手艺虽然学起来辛苦，却值得一学。我自己也去过；年轻时我极其渴望去看看山外的世界；于是我便去了，把自己欲望的果实饱餐了一顿，那是一块苦涩的肉；可如今它既已从我身上过去了，而我尚且活着，也许正因为忍受了它的钳制，我反倒更像一个成年的汉子了。你也未尝不能如此，儿子；所以你若要去，便去罢；你可以带着我的祝福去，带着金子、货物、车马和枪兵一同去。」
 
 ===Original===
 "Nay," said Face-of-god, "I thank thee, for it is well offered; but I will not go, for I have no lust for the Plain and its Cities; I love the Dale well, and all that is round about it; therein will I live and die."
@@ -134,10 +136,11 @@ But up and down the hall men talked with one another about things long ago betid
 Then at last the Alderman called for the cup of good night, and men drank thereof and went their ways to bed.
 
 ===Chinese===
+
 歌声唱起之时，面神握住新娘的手，轻轻抚弄，对她温柔体贴；她红了脸，欢喜得颤抖起来，想起从前参加过的婚宴，想起在那些婚宴上见过的美丽新娘，便忘了方才的忧惧，心中重归安宁。
 
 铁面不时满怀欣慰地看着这两人，面带微笑，却不与他们说话。
 
-厅堂上下众人彼此谈论着古时候发生的事：因为人心气高，渴望着壮举；但在那条美丽的山谷中，年年岁岁如此幸福安宁，竟没有多少事情可讲。夜越来越深，金鬃和新娘仍在甜蜜地低语，偶尔也与旁人和善地攀谈几句；看他的样子，似乎已把那片林子和它的奇景忘得一干二净了。
+厅堂上下众人彼此谈论着古时候发生的事：因为人心气高，渴望着壮举；但在那条美丽的山谷中，年年岁岁如此幸福安宁，竟没有多少事情可讲。夜越来越深、渐至阑珊，金鬃和新娘仍在甜蜜地低语，偶尔也与旁人和善地攀谈几句；看他的样子，似乎已把那片林子和它的奇景忘得一干二净了。
 
 最后，长老终于吩咐斟上晚安酒，众人饮罢，便各自回房安寝去了。

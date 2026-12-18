@@ -1,8 +1,6 @@
-## Lyme Regis / 莱姆里杰斯
+## Lyme Regis / 莱姆里吉斯
 ===Original===
 
 
 
 ===Chinese===
-
-（莱姆里杰斯）

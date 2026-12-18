@@ -14,14 +14,14 @@ Then of a sudden, at midday, the sun shot out, hot and still; no breath of air s
 
 ===Chinese===
 孩子？他一向叫她孩子——可如今，在这些黑暗日子里内心的照亮之下，他认出她既非孩子，也非姐妹，也非朋友，而是那唯一的女人。他这份爱的启示，慢慢地亮起来、亮起来，终于像一轮日出在他头顶燃烧，把他留在灼热的惊奇里。他渴切地想知道，她是否也知道，或知道却不在乎，或在乎却不知道。她是这样一个奇异而有人情气的生灵。于她，凡事都有意义——没有一件事是漫无目的的，没有一件事只是偶然发生。这场雨是在把她对他的爱打下去、压回去，还是她从未爱过？他在房里走来走去，攥紧双手，透过雾蒙蒙的窗子朝沼泽张望——雨、雨、雨，除了雨什么也没有。这世界是水，裹在雾里。
-忽然，正午时分，太阳射了出来，灼热而沉静；没有一丝风；天空像蓝色的钢；大地蒸腾。布莱斯冲到沼泽边上，迟疑地站着。也许——要是水已经从棉花上排走了呢！——它那么壮、那么高！可是，呸！瞎想有什么用？一礼拜前，那潟湖的水就跟堤坝齐平了；现在呢？他几乎能看见那美丽的银羊毛，湿淋淋的、淹死了，在黑色的泥湖底下翻滚。他回去干活，可一大早这念头又把他引了来。他至少得去看看他和佐拉那份希望的坟，并从坟里唤起新的爱与力量。
+忽然，正午时分，太阳射了出来，灼热而沉静；没有一丝风；天空像蓝色的钢；大地蒸腾。布莱斯冲到沼泽边上，迟疑地站着。也许——要是水已经从棉花上排走了呢！——它那么壮、那么高！可是，呸！瞎想有什么用？一礼拜前，那黑水湖的水就跟堤坝齐平了；现在呢？他几乎能看见那美丽的银羊毛，湿淋淋的、淹死了，在黑色的泥湖底下翻滚。他回去干活，可一大早这念头又把他引了来。他至少得去看看他和佐拉那份希望的坟，并从坟里唤起新的爱与力量。
 
 ===Original===
 Perhaps she, too, might be there, waiting, weeping. He started at the thought. He hurried forth sadly. The raindrops were still dripping and gleaming from the trees, flashing back the heavy yellow sunlight. He splashed and stamped along, farther and farther onward until he neared the rampart of the clearing, and put foot upon the tree-bridge. Then he looked down. The lagoon was dry. He stood a moment bewildered, then turned and rushed upon the island. A great sheet of dazzling sunlight swept the place, and beneath lay a mighty mass of olive green, thick, tall, wet, and willowy. The squares of cotton, sharp-edged, heavy, were just about to burst to bolls! And underneath, the land lay carefully drained and black! For one long moment he paused, stupid, agape with utter amazement, then leaned dizzily against a tree.
 The swamp, the eternal swamp, had been drained in its deepest fastness; but, how?﻿—how? He gazed about, perplexed, astonished. What a field of cotton! what a marvellous field! But how had it been saved?
 
 ===Chinese===
-也许她也在那里，等着，哭着呢。这个念头叫他一惊。他哀伤地匆匆出来。雨滴仍从树上滴落、闪光，把浓重的金黄阳光反射回来。他一路蹚着、踩着水，越走越远，直走到那片开垦地的屏障跟前，把脚踏上了树桥。然后他朝下一望。潟湖干了。他怔怔地站了片刻，随即转身冲上岛去。一大片炫目的阳光扫过这地方，底下是一大片橄榄绿的庞然大物，又密、又高、又湿、如柳般柔韧。棉花的青铃，棱角分明、沉甸甸的，眼看就要胀裂成棉铃了！而底下，那地被仔细地排干了水，黑油油的！他愣愣地站了好一会儿，惊得合不拢嘴，然后晕眩地靠在一棵树上。
+也许她也在那里，等着，哭着呢。这个念头叫他一惊。他哀伤地匆匆出来。雨滴仍从树上滴落、闪光，把浓重的金黄阳光反射回来。他一路蹚着、踩着水，越走越远，直走到那片开垦地的屏障跟前，把脚踏上了树桥。然后他朝下一望。黑水湖干了。他怔怔地站了片刻，随即转身冲上岛去。一大片炫目的阳光扫过这地方，底下是一大片橄榄绿的庞然大物，又密、又高、又湿、如柳般柔韧。棉花的青铃，棱角分明、沉甸甸的，眼看就要胀裂成棉铃了！而底下，那地被仔细地排干了水，黑油油的！他愣愣地站了好一会儿，惊得合不拢嘴，然后晕眩地靠在一棵树上。
 那沼泽，那亘古的沼泽，竟在最深的腹地被排干了水；可是，怎么做到的？——怎么做到的？他困惑地、惊奇地四下张望。多好的一片棉花！多奇妙的一片棉花！可它是怎么得救的？
 
 ===Original===
@@ -31,7 +31,7 @@ In dumb despair he dropped beside her and gathered her in his arms. The earth st
 “Miss Smith﻿—!” he gasped, and then﻿—darkness.
 
 ===Chinese===
-他慢慢地绕岛而行，在佐拉的橡树附近停下。谜底就在这里：有人费了无穷的劳作与痛苦，从潟湖挖了一条渠，通到那条小溪，湖水便沿着一条又长又弯的路排了进去，从而直接泄干。那条渠笔直地穿过一百码倔强的泥土，此刻还渗着黏糊糊的水。
+他慢慢地绕岛而行，在佐拉的橡树附近停下。谜底就在这里：有人费了无穷的劳作与痛苦，从黑水湖挖了一条渠，通到那条小溪，湖水便沿着一条又长又弯的路排了进去，从而直接泄干。那条渠笔直地穿过一百码倔强的泥土，此刻还渗着黏糊糊的水。
 他虚弱地、茫然地坐下，一个念头占满了他的心——佐拉！伴随这念头而来的，是一声低低的、痛苦的呻吟。他猛地转身，朝那棵树上滴着水的窝扑过去。她躺在那里——湿透了、狼狈不堪、一动不动，黝黑紧绷的皮肤下透出灰白，她燃烧的眼睛不安地搜寻着什么丢失的东西，嘴唇呻吟着。
 他在绝望的沉默中俯身到她身边，把她抱进怀里。大地在他脚下摇晃，他踉跄前行；泥水四溅，阳光闪烁；他看见长长的蛇从路上滑过，受惊的野兽在他到来前四散奔逃。他不顾路径，径直朝学校奔去，迈着巨大的步子飞奔，却又小心翼翼，听着那一声声让他心死的呻吟。有一次他扑倒在地，可他用大力把她护住，没让她伤着，自己肋间那一阵钻痛也浑不在意。金黄的阳光在他四周、在他身上猛烈地炙烤，他跌跌撞撞地冲上大路，踉踉跄跄地越过泥泞的道路，气喘吁吁地爬上门廊。
 「史密斯小姐——！」他喘着气喊了一声，然后——眼前一黑。
@@ -59,7 +59,7 @@ Then suddenly a panic seized her. He must not find her here﻿—not here; there
 He heard that she was downstairs and ran to meet her with beating heart. The chair was empty; but he knew. There was but one place then for these two souls to meet. Yet it was far, and he feared, and ran with startled eyes.
 
 ===Chinese===
-忽然一阵慌乱攫住了她。他不能在这里找到她——不能在这儿；全天底下他们相会的地方只有一个，那就是那边的银羊毛里。她飞快地一瞥，站起身，把披肩裹紧，然后向前滑去，摇摇晃晃、颤颤巍巍地，溜过大路，钻进了沼泽。沼泽那幽暗的神秘笼罩了她；这地方是她的。她生在它的疆界之内；在它的疆界之内她生活、长大；在它的疆界之内她遇见了她的爱。她一路急赶，直到下到潟湖和岛边，瞧！棉花就在她眼前！一片巨大的白沫铺在它的褐与绿之上；整片田在阳光里波动、战栗。一声低低的欢喜的叫从她唇间迸出；她忘了自己的虚弱，挑着路过了桥，静静地立在齐肩的棉花丛中，用双手爱怜地把它揽住。
+忽然一阵慌乱攫住了她。他不能在这里找到她——不能在这儿；全天底下他们相会的地方只有一个，那就是那边的银羊毛里。她飞快地一瞥，站起身，把披肩裹紧，然后向前滑去，摇摇晃晃、颤颤巍巍地，溜过大路，钻进了沼泽。沼泽那幽暗的神秘笼罩了她；这地方是她的。她生在它的疆界之内；在它的疆界之内她生活、长大；在它的疆界之内她遇见了她的爱。她一路急赶，直到下到黑水湖和岛边，瞧！棉花就在她眼前！一片巨大的白沫铺在它的褐与绿之上；整片田在阳光里波动、战栗。一声低低的欢喜的叫从她唇间迸出；她忘了自己的虚弱，挑着路过了桥，静静地立在齐肩的棉花丛中，用双手爱怜地把它揽住。
 他听说她下楼了，便心跳如鼓地跑去见她。椅子是空的；可他知道。这两个灵魂相会的地方，此刻只有一个。然而那儿远，他害怕，瞪着受惊的眼奔去。
 
 ===Original===

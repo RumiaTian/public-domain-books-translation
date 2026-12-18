@@ -9,7 +9,7 @@ I went as directly as I could to the port of which my father had told me, and re
 ===Chinese===
 本书篇幅早已超出了我的本意，但仍要求读者稍安勿躁，容我把本人亲赴那奇异国度门槛的一番经历约略道来——那国度，我怕读者已开始有点生倦了。
 料理父亲遗产的清结是桩极简单的事，到 1891 年 9 月初我本可脱身动身；可不巧那时我订了婚，自然不愿在外多耽搁一天。倘若由得我自己，我根本就不会去。不过我动身时，比我父亲晚了两个星期。
-动身之前，我给市长买了一块讲究的金质打簧表（repeater），给雅拉姆买了一只珍珠钻石镶金的胸针，花了 200 镑。给雅拉姆的三个女儿和亨德伦太太的孙女，我带了四只胸针，每只约值 15 镑 15 先令；给男孩子们买了三块十基尼的银表。给乔治我只带了一把头等打造的结实英国小刀，和那两千镑的生金——为图携带方便，我已叫人把它铸成了一根根小金条。我还叫人做了一只背包，装下这些金条便再装不下别的——每根金条都牢牢缝定在各自的位置上，一根也挪移不得。每逢上船或上岸，我都把它背在自己背上，除了我自己谁也不许经手——我可以向读者担保，这东西经起手来绝不算轻省。我本该给老亨德伦太太也备一份礼，可是说来惭愧，我把她忘了。
+动身之前，我给市长买了一块讲究的金质打簧表（repeater），给雅拉姆买了一只珍珠钻石镶金的胸针，花了 200 镑。给雅拉姆的三个女儿和亨德伦太太的外孙女，我带了四只胸针，每只约值 15 镑 15 先令；给男孩子们买了三块十基尼的银表。给乔治我只带了一把头等打造的结实英国小刀，和那两千镑的生金——为图携带方便，我已叫人把它铸成了一根根小金条。我还叫人做了一只背包，装下这些金条便再装不下别的——每根金条都牢牢缝定在各自的位置上，一根也挪移不得。每逢上船或上岸，我都把它背在自己背上，除了我自己谁也不许经手——我可以向读者担保，这东西经起手来绝不算轻省。我本该给老亨德伦太太也备一份礼，可是说来惭愧，我把她忘了。
 我径直赶往父亲告诉过我的那个港口，于 11 月 27 日抵达，比他前一年晚了一天。
 
 ===Original===
@@ -43,7 +43,7 @@ Nothing could be grander than the sight of this great river pent into a narrow c
 I now halted, and lit a fire, for there was much dead scrub standing that had remained after the ground had been burned for the first time some years previously. I made myself some tea, and turned Doctor out for a couple of hours to feed. I did not hobble him, for my father had told me that he would always come for bread. When I had dined, and smoked, and slept for a couple of hours or so, I reloaded Doctor and resumed my journey towards the shepherd’s hut, which I caught sight of about a mile before I reached it. When nearly half a mile off it, I dismounted, and made a written note of the exact spot at which I did so. I then turned for a couple of hundred yards to my right, at right angles to the track, where some huge rocks were lying﻿—fallen ages since from the mountain that flanked this side of the valley. Here I deposited my knapsack in a hollow underneath some of the rocks, and put a good sized stone in front of it, for I meant spending a couple of days with the shepherd to let the river go down. Moreover, as it was now only December 3, I had too much time on my hands, but I had not dared to cut things finer.
 
 ===Chinese===
-夜里，店主所料的南风骤暴果然来了，又冷又猛；可我白日横穿平原时，热燥的风一直刮得正紧，这阵风反倒提神。上行一两英里，我经过一座大牧羊场，没有停留。有一两个人惊讶地打量我，问我上哪儿去；我便说，我是为我抵达次晨过夜的那座城的博物馆采集珍稀草木禽鸟。这话满足了他们的好奇心，我便带着狗继续溜着花步前行。顺带说一句：我发现「医生」除了溜花步，别种步法一概不擅；但作长途行旅，尤其是对于身负沉重笨拙之担的人，再没有比溜花步更舒服的步态了，何况它溜得相当快。
+夜里，店主所料的南风骤暴果然来了，又冷又猛；可我白日横穿平原时，热燥的风一直刮得正紧，这阵风反倒提神。上行一两英里，我经过一座大牧羊场，没有停留。有一两个人惊讶地打量我，问我上哪儿去；我便说，我是为我抵达后次日过夜的那座城的博物馆采集珍稀草木禽鸟。这话满足了他们的好奇心，我便带着狗继续溜着花步前行。顺带说一句：我发现「医生」除了溜花步，别种步法一概不擅；但作长途行旅，尤其是对于身负沉重笨拙之担的人，再没有比溜花步更舒服的步态了，何况它溜得相当快。
 我沿着凿通峡谷的马道前行，许多地段我极不喜欢，因为河水仍在涨发，狂怒咆哮。有两处——峡谷较宽、水流较缓的地方——河水漫过马道各有几码，我不敢担保它没有把路冲垮；每逢这种时候，「医生」便朝水面竖起耳朵，心里想的显然同骑它的人一模一样。不过它断定一切无恙，不待我催促便下了水。见它有此主见，我想起父亲的嘱咐，便由它自行其是；只是有一处三四码的水路，水几乎齐到它的肚皮，我为鞍袋里那几块表捏了一把大汗。至于那条狗，我怕已经失了它；可过了一阵它又回到我身边——只是它如何做到的，我说不上来。
 这条大河被逼进狭窄的河槽，时而更像一道巨瀑而不像河，其景象之壮伟无可复加；可我不住地担心前面还有河水漫路的地方，甚或担心自己再也前进不得。于是，这实在是我生平仅见的最动人心魄的景色，我却终究无福消受。「还是给我里士满的泰晤士河吧，」我自言自语。下午两点光景，我发觉自己已出了峡谷、进入一片宽谷，不由得万分感激——不过谷地大半仍覆在河水之下。就在这里，我头一回听见那种古怪的声响：巨砾在大水体底下彼此磕撞，被水推着滚来滚去。
 我在此驻足，生起火来——地上立着不少枯死的灌木，是几年前地面头一回焚烧后残留下来的。我烧了茶，放「医生」出去吃两个钟头的草。我没有给它绊腿，因为父亲告诉过我，它见了面包总会自己回来。吃罢饭，吸了烟，又睡了约莫两个钟头，我重新给「医生」上驮，朝牧羊人的小屋续行；离小屋约一英里时，我望见了它。距小屋尚有半英里光景，我下了马，把下马的确切地点笔录下来。随后我向右手拐了两百来码，与马道成直角，那里横卧着几块巨石——是亘古以前从侧护这道谷的山上崩落下来的。我把背包安置在几块巨石下面的一个空穴里，前面堵上一块够分量的石头，因为我打算陪牧羊人盘桓一两日，等河水落下去。再者，眼下才 12 月 3 日，我手头的时间多得发慌——只是先前不敢把日程掐算得更紧罢了。

@@ -160,7 +160,7 @@ Sime reseated himself rather unwillingly. The fortune-teller spread his little c
 ===Chinese===
 一个从印度来的算命师不住地凑上前来兜揽生意。
 
-『Imshi! imshi!』（走开！走开！）西姆低声吼道。
+「『Imshi! imshi!』（走开！走开！）」西姆低声吼道。
 
 「且慢，」凯恩含笑道；「这家伙不是埃及人；咱们问问他听没听说过关于阿弗里特的传闻！」
 

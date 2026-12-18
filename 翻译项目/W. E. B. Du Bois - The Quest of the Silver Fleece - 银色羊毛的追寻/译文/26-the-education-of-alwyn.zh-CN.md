@@ -4,7 +4,7 @@
 Miss Caroline Wynn of Washington had little faith in the world and its people. Nor was this wholly her fault. The world had dealt cruelly with the young dreams and youthful ambitions of the girl; partly with its usual heartlessness, partly with that cynical and deadening reserve fund which it has today for its darker peoples. The girl had bitterly resented her experiences at first: she was brilliant and well-trained; she had a real talent for sculpture, and had studied considerably; she was sprung from at least three generations of respectable mulattoes, who had left a little competence which yielded her three or four hundred dollars a year. Furthermore, while not precisely pretty, she was good-looking and interesting, and she had acquired the marks and insignia of good breeding. Perhaps she wore her manners just a trifle consciously; perhaps she was a little morbid that she would fail of recognition as a lady. Nor was this unnatural: her brown skin invited a different assumption. Despite this almost unconscious mental aggressiveness, she was unusually presentable and always well-groomed and pleasant of speech. Yet she found nearly all careers closed to her. At first it seemed accidental, the luck of life. Then she attributed it to her sex; but at last she was sure that, beyond chance and womanhood, it was the color-line that was hemming her in. Once convinced of this, she let her imagination play and saw the line even where it did not exist.
 
 ===Chinese===
-华盛顿的卡罗琳·怀恩小姐，对这世界和世上的人没多少信心。这也不全是她的错。这世界对这姑娘年轻的梦和年少抱负下手够狠的；一半用的是它惯常的那副无情，一半用的是它今日为它那些肤色较深的子民备下的、那套愤世而麻木的储备金。姑娘起初对自己的遭遇愤愤不平：她聪颖，训练有素；她颇有雕塑的天分，下过不少功夫钻研；她出身于至少三代体面的穆拉托（mulatto，黑白混血）人家，留下一点薄产，每年能给她三四百元的进项。再者，她虽算不上标致，却好看、耐人寻味，并且已得了良好教养的种种印记和徽章。也许她穿戴上那份仪态时，自觉的意味稍重了那么一分；也许她有些病态地担心，自己不能被认作一位淑女。这也并非不近情理：她那棕色皮肤，招来的本是另一种假定。纵有这近乎无意识的心性上的咄咄逼人，她却出奇地拿得出手，永远仪容整洁、谈吐宜人。然而她发现，几乎所有的人生出路都对她关着门。起初像是偶然，是运气的作弄。后来她归咎于自己的性别；可到末了，她确信，在机缘和身为女人之外，是那条肤色界线把她围了起来。一旦信定了这一点，她便任由想象驰骋，哪怕那界线并不存在，她也能看得见。
+华盛顿的卡罗琳·怀恩小姐，对这世界和世上的人没多少信心。这也不全是她的错。这世界对这姑娘年轻的梦和年少抱负下手够狠的；一半用的是它惯常的那副无情，一半用的是它今日为它那些肤色较深的子民备下的、那套愤世而麻木的储备金。姑娘起初对自己的遭遇愤愤不平：她聪颖，训练有素；她颇有雕塑的天分，下过不少功夫钻研；她出身于至少三代体面的穆拉托（黑白混血）人家，留下一点薄产，每年能给她三四百元的进项。再者，她虽算不上标致，却好看、耐人寻味，并且已得了良好教养的种种印记和徽章。也许她穿戴上那份仪态时，自觉的意味稍重了那么一分；也许她有些病态地担心，自己不能被认作一位淑女。这也并非不近情理：她那棕色皮肤，招来的本是另一种假定。纵有这近乎无意识的心性上的咄咄逼人，她却出奇地拿得出手，永远仪容整洁、谈吐宜人。然而她发现，几乎所有的人生出路都对她关着门。起初像是偶然，是运气的作弄。后来她归咎于自己的性别；可到末了，她确信，在机缘和身为女人之外，是那条肤色界线把她围了起来。一旦信定了这一点，她便任由想象驰骋，哪怕那界线并不存在，她也能看得见。
 
 ===Original===
 With her bit of property and brilliant parts she had had many suitors but they had been refused one after another for reasons she could hardly have explained. For years now Tom Teerswell had been her escort. Whether or not Caroline Wynn would ever marry him was a perennial subject of speculation among their friends and it usually ended in the verdict that she could not afford it﻿—that it was financially impossible.
@@ -26,7 +26,7 @@ Teerswell was furious and began to plot vengeance; but Miss Wynn was attracted b
 Next morning Miss Wynn rather repented her hasty invitation, but of course nothing could be done now. Nothing? Well, there was one thing; and she went to the telephone. A suggestion to Bles that he might profitably extend his acquaintance sent him to a certain tailor shop kept by a friend of hers; a word to the tailor guarded against the least suspicion of intrigue entering Bles’s head.
 
 ===Chinese===
-第二天早上，怀恩小姐对自己那仓促的邀请颇有几分悔意，可如今自然也无可挽回。无可挽回？嗯，倒还有一件事；她走到电话机旁。她向布莱斯提了个建议，说他不妨把交际面再铺得宽些，把他引到一家她朋友开的裁缝铺去；又对那裁缝交代了一句话，好防着布莱斯心里生出哪怕一丝『被做了手脚』的疑心。
+第二天早上，怀恩小姐对自己那仓促的邀请颇有几分悔意，可如今自然也无可挽回。无可挽回？嗯，倒还有一件事；她走到电话机旁。她向布莱斯提了个建议，说他不妨把交际面再铺得宽些，把他引到一家她朋友开的裁缝铺去；又对那裁缝交代了一句话，好防着布莱斯心里生出哪怕一丝「被做了手脚」的疑心。
 
 ===Original===
 It turned out quite as Miss Wynn had designed; Mr. Grey, the tailor, gave Bles some points on dressing, and made him, Southern fashion, a frock-coat for dress wear that set off his fine figure. On the night of the gathering at Miss Wynn’s Bles dressed with care, hesitating long over a necktie, but at last choosing one which he had recently purchased and which pleased him particularly. He was prompt to the minute and was consequently the first guest; but Miss Wynn’s greeting was so quietly cordial that his embarrassment soon fled. She looked him over at leisure and sighed at his tie; otherwise he was thoroughly presentable according to the strictest Washington standard.
@@ -66,13 +66,13 @@ The well-balanced Miss Wynn for a moment lost her aplomb, but only for a moment.
 The company now began to gather, and soon the double parlor held an assemblage of twenty-five or thirty persons. They formed a picturesque group: conventional but graceful in dress; animated in movement; full of good-natured laughter, but quite un-American in the beautiful modulation of their speaking tones; chiefly noticeable, however, to a stranger, in the vast variety of color in skin, which imparted to the throng a piquant and unusual interest. Every color was here; from the dark brown of Alwyn, who was customarily accounted black, to the pale pink-white of Miss Jones, who could “pass for white” when she would, and found her greatest difficulties when she was trying to “pass” for black. Midway between these two extremes lay the sallow pastor of the church, the creamy Miss Williams, the golden yellow of Mr. Teerswell, the golden brown of Miss Johnson, and the velvet brown of Mr. Grey. The guest themselves did not notice this; they were used to asking one’s color as one asks of height and weight; it was simply an extra dimension in their world whereby to classify men.
 
 ===Chinese===
-客人们陆续到齐，很快那间双连客厅里就聚了二三十位。他们构成一幅如画的群像：衣着合乎规矩却不失优雅；举止灵动；满是善意的笑声，可说话声那优美的抑扬顿挫，却又很不美国；不过对陌生人而言，最显眼的还是肤色的千差万别，这给这一群人添了一种别致而不寻常的意趣。各色肤色都在此：从阿尔文那种习惯上被算作『黑人』的深棕，到琼斯小姐那种浅粉白——她愿意时能『冒充白人』，而她最大的难处，倒出在她想『冒充』黑人的时候。在这两个极端之间，是那位脸色蜡黄的教堂牧师、奶油色的威廉斯小姐、金黄的蒂尔斯韦尔先生、金棕色的约翰逊小姐，以及天鹅绒般棕色的格雷先生。客人们自己并不在意这一点；他们惯于像问人的身高体重一样问人的肤色；这不过是他们世界里额外的一个维度，用来把人分门别类而已。
+客人们陆续到齐，很快那间双连客厅里就聚了二三十位。他们构成一幅如画的群像：衣着合乎规矩却不失优雅；举止灵动；满是善意的笑声，可说话声那优美的抑扬顿挫，却又很不美国；不过对陌生人而言，最显眼的还是肤色的千差万别，这给这一群人添了一种别致而不寻常的意趣。各色肤色都在此：从阿尔文那种习惯上被算作「黑人」的深棕，到琼斯小姐那种浅粉白——她愿意时能「冒充白人」，而她最大的难处，倒出在她想「冒充」黑人的时候。在这两个极端之间，是那位脸色蜡黄的教堂牧师、奶油色的威廉斯小姐、金黄的蒂尔斯韦尔先生、金棕色的约翰逊小姐，以及天鹅绒般棕色的格雷先生。客人们自己并不在意这一点；他们惯于像问人的身高体重一样问人的肤色；这不过是他们世界里额外的一个维度，用来把人分门别类而已。
 
 ===Original===
 Beyond this and their hair, there was little to distinguish them from a modern group of men and women. The speech was a softened English, purely and, on the whole, correctly spoken﻿—so much so that it seemed at first almost unfamiliar to Bles, and he experienced again the uncomfortable feeling of being among strangers. Then, too, he missed the loud but hearty good-nature of what he had always called “his people.” To be sure, a more experienced observer might have noted a lively, excitable tropical temperament set and cast in a cold Northern mould, and yet flashing fire now and then in a sudden anomalous out-bursting. But Bles missed this; he seemed to have slipped and lost his bearings, and the characteristics of his simple world were rolling curiously about. Here stood a black man with a white man’s voice, and yonder a white woman with a Negro’s musical cadences; and yet again, a brown girl with exactly Miss Cresswell’s air, and yonder, Miss Williams, with Zora’s wistful willfulness.
 
 ===Chinese===
-除开这一点和他们的头发，几乎没什么能把他们和一群时新的男女区分开来。他们说的是一种柔和的英语，说得纯正，大体上也正确——以至于起初布莱斯竟觉得几乎陌生，又一次体会到那种身处陌生人之间的不自在。再者，他也想念他一向称作『自己人』的那份虽粗声大嗓却热乎乎的好脾气。诚然，一个更有阅历的观察者，也许能看出一种活泼易热的热带性子，被浇铸进一副冷峻的北方模子里，却又时不时地，在某个突兀的反常爆发里闪出火光。可布莱斯没看出这些；他像是脚下一滑，失了方向，他那简单世界里的种种特征，正在古怪地滚来滚去。这边站着一个黑人，却有一副白人的嗓音；那边一个白人女子，却带着黑人的乐感抑扬；再者，一个棕色皮肤的姑娘，举止活脱脱是克雷斯韦尔小姐的派头，而那边，威廉斯小姐，带着佐拉那种怅惘的任性。
+除开这一点和他们的头发，几乎没什么能把他们和一群时新的男女区分开来。他们说的是一种柔和的英语，说得纯正，大体上也正确——以至于起初布莱斯竟觉得几乎陌生，又一次体会到那种身处陌生人之间的不自在。再者，他也想念他一向称作「自己人」的那份虽粗声大嗓却热乎乎的好脾气。诚然，一个更有阅历的观察者，也许能看出一种活泼易热的热带性子，被浇铸进一副冷峻的北方模子里，却又时不时地，在某个突兀的反常爆发里闪出火光。可布莱斯没看出这些；他像是脚下一滑，失了方向，他那简单世界里的种种特征，正在古怪地滚来滚去。这边站着一个黑人，却有一副白人的嗓音；那边一个白人女子，却带着黑人的乐感抑扬；再者，一个棕色皮肤的姑娘，举止活脱脱是克雷斯韦尔小姐的派头，而那边，威廉斯小姐，带着佐拉那种怅惘的任性。
 
 ===Original===
 Bles was bewildered and silent, and his great undying sorrow sank on his heart with sickening hopeless weight. His hands got in the way and he found no natural nook in all those wide and tastefully furnished rooms. Once he discovered himself standing by a marble statue of a nude woman, and he edged away; then he stumbled over a rug and saved himself only to step on Miss Jones’s silken train. Miss Jones’s smile of pardon was wintry. When he did approach a group and listen, they seemed speaking of things foreign to him﻿—usually of people he did not know, their homes, their doings, their daughters and their fathers. They seemed to know people intimately who lived far away.
@@ -97,7 +97,7 @@ Apparently they were not discussing or caring about “the Problem.” He grew d
 
 ===Chinese===
 布莱斯走开了。他失望。他一肚子话要说，一肚子要紧事要议；他恨不得拦住这些人，喊：「喂！早晨的战况如何？黑人权利的那场大战打得怎么样了？我是大军的信使，来见你们这些守在山头上的。」
-显然他们既不议论，也不关心『那个问题』。他越来越反感，正朝门口蹭去，迎面撞见女主人。
+显然他们既不议论，也不关心「那个问题」。他越来越反感，正朝门口蹭去，迎面撞见女主人。
 「一切都还好吗，阿尔文先生？」她轻快地问。
 「不，我并不尽兴，」布莱斯实话实说。
 「妙极了！那是为什么？」
@@ -112,7 +112,7 @@ He looked incredulous.
 
 ===Chinese===
 他热切地望着她。
-「有那么多事可以谈，」他说；「正经的事；要紧的事。我——我想，当我们的人——」他犹豫了。我们的？——『我们的』说得对吗？可他还是接下去：「当我们的人聚在一起，我们该谈谈我们的处境，该做些什么，还有——」
+「有那么多事可以谈，」他说；「正经的事；要紧的事。我——我想，当我们的人——」他犹豫了。我们的？——「我们的」说得对吗？可他还是接下去：「当我们的人聚在一起，我们该谈谈我们的处境，该做些什么，还有——」
 怀恩小姐仍是微笑。
 「我们一直都在谈这个，」她说。
 他将信将疑。
@@ -198,7 +198,7 @@ The discussion thus begun at Miss Wynn’s did not end there. It was on the eve 
 “A debating club﻿—oldest in the city; the best people all attend.”
 
 ===Chinese===
-在怀恩小姐家这么起的这场议论，并没有就此打住。正值两大党的全国代表大会前夕，第二天晚上，萨姆·斯蒂林斯便来蹭这个核心圈子的一些余唾——阿尔文被那么莫名其妙地拽进了这圈子，而斯蒂林斯尽管使尽浑身解数，仍徘徊在圈外，似乎命定要徘徊下去。但斯蒂林斯在那副恭顺的外表下，是个耐心而坚决的人，他在布莱斯身上看到了一块垫脚石。于是他开始时不时到布莱斯住处串门，今晚则邀他去伯特利文学会。
+在怀恩小姐家这么起的这场议论，并没有就此打住。正值两大党的全国代表大会前夕，第二天晚上，山姆·斯蒂林斯便来蹭这个核心圈子的一些余唾——阿尔文被那么莫名其妙地拽进了这圈子，而斯蒂林斯尽管使尽浑身解数，仍徘徊在圈外，似乎命定要徘徊下去。但斯蒂林斯在那副恭顺的外表下，是个耐心而坚决的人，他在布莱斯身上看到了一块垫脚石。于是他开始时不时到布莱斯住处串门，今晚则邀他去伯特利文学会。
 「那是什么？」布莱斯问。
 「一个辩论俱乐部——城里最老的；最好的人家都去。」
 
@@ -210,7 +210,7 @@ When they arrived, the basement of the great church was filling with a throng of
 ===Chinese===
 布莱斯犹豫了。他原本已半打定主意，这会儿正是去拜访怀恩小姐的当口。他跟斯蒂林斯这么说了，也把那晚的聚会和那场讨论讲给他听。
 「嘿，那正是今晚的辩题，」斯蒂林斯断言，「怀恩小姐准到。你回头再访也不迟。说不定，你去拜访时，不介意带上我。」阿尔文伸手去拿帽子。
-他们到时，那大教堂的地下室正挤满了男男女女。不一会儿，会里的干事和今晚的主讲人到了。主席是个棕色皮肤的女人，说话从容得体，介绍了主讲人。那人又高又瘦，一张刀削脸，是个黑人，刮净了胡须，衣着讲究，本行是律师。他的讲题是『民主党与黑人』。他的论证冷静、推理缜密、颇有说服力。他显然在试探听众的同情，而听众虽不狂热，却渐渐被他暖热，他无疑正强烈地打动着他们。
+他们到时，那大教堂的地下室正挤满了男男女女。不一会儿，会里的干事和今晚的主讲人到了。主席是个棕色皮肤的女人，说话从容得体，介绍了主讲人。那人又高又瘦，一张刀削脸，是个黑人，刮净了胡须，衣着讲究，本行是律师。他的讲题是「民主党与黑人」。他的论证冷静、推理缜密、颇有说服力。他显然在试探听众的同情，而听众虽不狂热，却渐渐被他暖热，他无疑正强烈地打动着他们。
 
 ===Original===
 Bles was thinking. He sat in the back of the hall, tense, alert, nervous. As the speaker progressed a white man came in and sat down beside him. He was spectacled, with bushy eyebrows and a sleepy look. But he did not sleep. He was very observant.
@@ -220,7 +220,7 @@ Bles forgot the man. He was almost crouching for a spring, and no sooner had the
 ===Chinese===
 布莱斯在思索。他坐在大厅后排，绷紧、警觉、紧张。主讲人讲着讲着，一个白人走了进来，在他身边坐下。那人戴着眼镜，眉毛浓密，一副瞌睡相。可他并不睡。他眼观六路。
 「谁在讲？」他问布莱斯，布莱斯告诉了他。接着他又打听另外一两个人。布莱斯答不上来，斯蒂林斯却答得上来，也确实答了。斯蒂林斯似乎乐意在他身上花不少工夫。
-布莱斯把这人忘了。他几乎蜷起身子准备一跃，主讲人那段呼吁投票时的独立与理性的精彩感叹话音刚落、屁股刚沾椅，布莱斯便霍然起身，大步走上前去。他身形威严，嗓音深沉而悦耳，那份恳切一目了然得可怕。他几乎没等略带惊讶的主席出声示意，便径直开了口。
+布莱斯把这人忘了。他几乎蜷起身子准备一跃，主讲人那段呼吁投票时的独立与理性的精彩感叹话音刚落、刚一落座，布莱斯便霍然起身，大步走上前去。他身形威严，嗓音深沉而悦耳，那份恳切一目了然得可怕。他几乎没等略带惊讶的主席出声示意，便径直开了口。
 
 ===Original===
 “I am from Alabama,” he began earnestly, “and I know the Democratic Party.” Then he told of government and conditions in the Black Belt, of the lying, oppression, and helplessness of the sodden black masses; then, turning, he reminded them of the history of slavery. Finally, he pointed to Lincoln’s picture and to Sumner’s and mentioned other white friends.
@@ -298,7 +298,7 @@ Bles arose to his feet.
 「听着，」她略带尖锐地打断。「从前有个年轻的棕色皮肤姑娘，对白人有无限的信任，到一个法官的办公室去求一份她本该得到的任命。那里没有旁人。那位慈祥的老法官，一脸圣徒相、一头白发，提议她宽衣，把下午的时光打发在他那儿。」
 布莱斯站了起来。
 「你——你怎么做的？」他问。
-「坐下——乖。」我说：『「法官，两点钟有位朋友在等我，』那时才一点半，『我是不是最好先去打个电话？」』
+「坐下——乖。我说：『法官，两点钟有位朋友在等我，』那时才一点半，『我是不是最好先去打个电话？』」
 
 ===Original===
 “‘Step right into the booth,’ said the Judge, quite indulgently.” Miss Wynn leaned back, and Bles felt his heart sinking; but he said nothing. “And then,” she continued, “I telephoned the Judge’s wife that he was anxious to see her on a matter of urgent business; namely, my appointment.” She gazed reflectively out of the window. “You should have seen his face when I told him,” she concluded. “I was appointed.”

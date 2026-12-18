@@ -32,7 +32,7 @@ His silver-winding way.
 ===Chinese===
 你们，远方的尖顶，你们，古老的楼塔，
 
-加冕着水汪汪的林间草地，
+加冕着水泽萦绕的林间草地，
 
 在那里，感恩的学问仍敬奉着
 
@@ -44,7 +44,7 @@ His silver-winding way.
 
 林莽、草坪与草甸，
 
-在谁的草皮、谁的浓荫、谁的繁花之间，
+在其草皮、浓荫与繁花之间，
 
 霜白的泰晤士缓缓徜徉，
 
@@ -202,7 +202,7 @@ That fly th' approach of morn.
 
 一旦到手便减了甘美；
 
-泪一拭去便忘在脑后，
+泪一落下便忘在脑后，
 
 胸中一片阳光；
 
@@ -720,7 +720,7 @@ Some show their gaily-gilded trim
 Quick-glancing to the sun.6
 
 ===Chinese===
-忧劳的操劳之手歇了；
+忧虑那辛劳之手已歇；
 
 喘息的畜群安歇了；
 
@@ -810,7 +810,7 @@ We frolic, while 'tis May.
 
 可怜的道学家！你又是什么？
 
-一只孤零零的苍蝇！
+一只孤零零的飞虫！
 
 你的欢乐没有闪光的雌性来分享，
 
@@ -1452,11 +1452,11 @@ My grave Lord-keeper led the brawls;11
 The seal, and maces, danced before him.
 
 ===Chinese===
-宽阔的厅堂里，他常在
+宽阔的厅堂里，年过
 
-度过了五十个寒冬之后，
+五十个寒冬之后，
 
-领起庄重大法官的轮舞；11
+我那庄严的大法官常领起轮舞；11
 
 国玺与权杖在他前头起舞。
 
@@ -2058,7 +2058,7 @@ And keep my Lady from her rubbers.
 
 他们恨不得一直唱到永永远远——
 
-也愿别误了夫人的牌局全局。
+也愿别耽误夫人打她的牌局。
 
 ## Hymn to Adversity / 逆境颂
 
@@ -2232,9 +2232,9 @@ With screaming Horror's funeral cry,
 Despair, and fell Disease, and ghastly Poverty.
 
 ===Chinese===
-哦，温和地放在你祈求者的头上，
+哦，请轻柔地按在祈求者头上，
 
-可畏的女神，放下你惩戒的手！
+可畏的女神，按上你惩戒之手！
 
 别以戈耳工的恐怖装束现身，
 
@@ -2322,7 +2322,7 @@ Stout Glo'ster stood aghast in speechless trance;20
 "To arms!" cried Mortimer, and couched his quivering lance.21
 
 ===Chinese===
-I. 1.
+一·1
 
 「愿毁灭抓住你，无情的国王！
 
@@ -2384,7 +2384,7 @@ Vocal no more, since Cambria's fatal day,
 To high-born Hoel's harp, or soft Llewellyn's lay.
 
 ===Chinese===
-I. 2.
+一·2
 
 在一块岩石上，它倨傲的眉宇
 
@@ -2458,7 +2458,7 @@ With me in dreadful harmony they join,
 And weave with bloody hands the tissue of thy line."27
 
 ===Chinese===
-I. 3.
+一·3
 
 卡德瓦洛的舌已冰冷，
 
@@ -2532,7 +2532,7 @@ Amazement in his van, with Flight combined,
 And sorrow's faded form, and solitude behind."
 
 ===Chinese===
-II. 1.
+二·1
 
 「织经线，织纬线，
 
@@ -2594,7 +2594,7 @@ Regardless of the sweeping Whirlwind's sway,
 That, hushed in grim repose, expects his evening-prey."
 
 ===Chinese===
-II. 2.
+二·2
 
 「威严的胜利者，威严的君王！
 
@@ -2668,7 +2668,7 @@ Now, Brothers, bending o'er th' accursed loom
 Stamp we our vengeance deep, and ratify his doom."
 
 ===Chinese===
-II. 3.
+二·3
 
 「把闪亮的酒盏斟满，34
 
@@ -2742,7 +2742,7 @@ No more our long-lost Arthur we bewail.43
 All hail, ye genuine Kings, Britannia's Issue, hail!"44
 
 ===Chinese===
-III. 1.
+三·1
 
 「爱德华，看哪！突至的命运
 
@@ -2804,7 +2804,7 @@ Bright Rapture calls, and soaring, as she sings,
 Waves in the eye of Heaven her many-coloured wings."
 
 ===Chinese===
-III. 2.
+三·2
 
 「簇拥着许多勇毅的男爵，
 
@@ -2878,7 +2878,7 @@ He spoke, and headlong from the mountain's height
 Deep in the roaring tide he plunged to endless night.
 
 ===Chinese===
-III. 3.
+三·3
 
 「让诗行再度装点
 
@@ -2960,7 +2960,7 @@ Headlong, impetuous, see it pour;
 The rocks and nodding groves rebellow to the roar.
 
 ===Chinese===
-I. 1.
+一·1
 
 醒来吧，伊奥利亚的里拉琴，醒来，51
 
@@ -3014,7 +3014,7 @@ Quenched in dark clouds of slumber lie
 The terror of his beak, and lightnings of his eye.
 
 ===Chinese===
-I. 2.
+一·2
 
 哦！甘愿俯首之魂的主宰，52
 
@@ -3078,7 +3078,7 @@ O'er her warm cheek, and rising bosom, move
 The bloom of young Desire, and purple light of Love.56
 
 ===Chinese===
-I. 3.
+一·3
 
 歌声与舞蹈都听从你，54
 
@@ -3142,7 +3142,7 @@ Till down the eastern cliffs afar58
 Hyperion's march they spy, and glittering shafts of war.
 
 ===Chinese===
-II. 1.
+二·1
 
 人类孱弱的种族有何等的灾殃等着！57
 
@@ -3196,7 +3196,7 @@ Glory pursue, and generous Shame,
 The unconquerable Mind, and Freedom's holy flame.
 
 ===Chinese===
-II. 2.
+二·2
 
 在太阳轨道之外的地带，5960
 
@@ -3260,7 +3260,7 @@ When Latium had her lofty spirit lost,
 They sought, oh Albion! next thy sea-encircled coast.
 
 ===Chinese===
-II. 3.
+二·3
 
 在德尔斐陡坡上摇曳的树林，61
 
@@ -3324,7 +3324,7 @@ Of Horror that, and thrilling Fears,
 Or ope the sacred source of sympathetic Tears.
 
 ===Chinese===
-III. 1.
+三·1
 
 远离太阳与夏日和风，
 
@@ -3378,9 +3378,9 @@ Two Coursers of ethereal race,67
 With necks in thunder clothed, and long-resounding pace.68
 
 ===Chinese===
-III. 2.
+三·2
 
-居其次的那位，他崇高地驰骋，63
+那位亦不居其次，他崇高地驰骋，63
 
 乘着狂喜的炽天使之翼，
 
@@ -3442,7 +3442,7 @@ Beyond the limits of a vulgar fate,
 Beneath the Good how far—but far above the Great.
 
 ===Chinese===
-III. 3.
+三·3
 
 听，他的双手在里拉琴上探寻！
 
@@ -3466,7 +3466,7 @@ III. 3.
 
 穿越蔚蓝深邃的空气；
 
-然而他稚嫩的眼前后仍常掠过
+然而他稚嫩的眼前仍常掠过
 
 那样的形影，它们闪耀在缪斯的光线里，
 
@@ -3548,7 +3548,7 @@ The portals nine of hell arise.
 
 （脚下呻吟的大地震颤，）
 
-直到他无畏的眼前后
+直到他无畏的眼前
 
 耸起地狱的九重门。
 
@@ -4280,7 +4280,7 @@ Hence, away, 'tis holy ground!"
 
 也别让涂脂抹粉的谄媚
 
-在这些圣洁的殿堂里把蛇队列藏进花丛。」
+在这些圣洁的殿堂里把蜿蜒的蛇尾藏进花丛。」
 
 合唱
 
@@ -4496,7 +4496,7 @@ The liquid language of the skies:—
 
 于是他们以柔和的和声，
 
-说著天空流丽的语言：——
+说着天空流丽的语言：——
 
 ===Original===
 Quartetto
@@ -4940,17 +4940,21 @@ Gain the rough heights, and grasp the dangerous honour.
 
 自动献上的逢迎誓词——那时他不过是个瘦弱的孩子，
 
-除了一身阿格里皮娜家族
+除了一身血统别无辉泽，
 
-血统的光彩别无辉泽，无名无位地活着；
+唯有阿格里皮娜家族的荣光，他活得
 
-或许还远远觊觎过某个市政官的职位，
+无名无位；或许只敢远远觊觎
 
-奢望着稽查权衡度量的权柄；凭着期望最强健的翅膀，
+某个市政官之职，奢望着
 
-也只敢勉强翱翔到执政官的高度——
+稽查权衡度量的权柄；几乎不敢
 
-那久已被遗忘的自由之空影；而是我，
+凭着期望最强健的翅膀，翱翔至
+
+执政官的高位——那久已被遗忘的
+
+自由之空影；而是我，
 
 睁开了他年轻的眼睛去承受伟业的烈焰；
 
@@ -5236,9 +5240,9 @@ And mother of their Caesars.
 
 正在亚美尼亚（Armenia）镇压帕提亚大军，
 
-归雄武的科尔布罗（Corbulo）统辖，而您早已
+归雄武的科尔布罗（Corbulo）统辖，而他本是由您
 
-属意他们奉您为领袖；这些军团，由旧日
+钦定为统帅的；这些军团，由旧日
 
 敬重与恩义紧紧维系，都是您的。
 
@@ -5322,11 +5326,9 @@ The slackened sinews of time-wearied age.
 
 （生而为奴，生来只会瞪眼看、
 
-在竞技场里吼叫）尚且
+在竞技场里吼叫）尚且会惊起，
 
-一闻「自由」之名便要惊起，
-
-在这名号前浑身发抖，
+一闻「自由」之名便浑身发抖，
 
 被一句无谓的词、一个虚妄的传说蜇刺，
 
@@ -5444,7 +5446,7 @@ My guilt, the blacker his ingratitude.
 
 又出于对宅院主人的本分将我扫地出门。
 
-一想见他我就头痛；蛇怪的目光
+一想到他我就心神作痛；蛇怪的目光
 
 之于视觉，也及不上那冻结恩情
 
@@ -5597,8 +5599,8 @@ Whether she feared, or wished to be pursued.
 
 ===Chinese===
 > ……πόταγ ̕ ὦ ̕γαθέ· τὰν γὰρ ἀοιδὰν（……唱吧，亲爱的；因为歌声）
- Οὕτι πα εἰς Αΐδάν γε τὸν ἐκλελάθοντα φυλαixeῖς.（你带不到哈得斯，那里的人一旦忘却，便无从寻回。）
-> ——忒奥克里托斯，《田园诗》I 63
+ Οὕτι πα εἰς Αΐδάν γε τὸν ἐκλελάθοντα φυλαξεῖς.（你带不到哈得斯，那里的人一旦忘却，便无从寻回。）
+> ——忒奥克里托斯，《田园诗》第一首第 63 行
 
 ===Original===
 Essay I.
@@ -5680,7 +5682,7 @@ And blast the blooming promise of the year.
 
 倘若平等的正义不以无云的容颜
 
-纵容地微笑看待这成长的世代，
+宽厚地微笑看待这成长的世代，
 
 不以自由而节俭的手
 
@@ -6416,7 +6418,7 @@ Melts into air and liquid light.
 
 而最要紧的是云雀高高啭鸣，
 
-唱着颤抖而震颤心弦的狂喜，
+唱出颤动而摄人心魄的狂喜，
 
 渐渐缩小，退出眩目的视野，
 
@@ -6618,7 +6620,7 @@ But left church and state to Charles Townshend and Squire.
 
 官职或年金他都无所欲求，
 
-把教会与国家留给查尔斯·汤森和乡绅老爷。
+把教会与国家留给查尔斯·汤森和斯夸尔（Squire）。
 
 ## Sonnet on the Death of Richard West / 悼理查德·韦斯特之死的十四行诗
 
@@ -7260,7 +7262,7 @@ Pert barristers, and parsons nothing bright,
 But what awaits me now is worst of all.
 
 ===Chinese===
-稍待片刻，温柔的安妮女主人；
+稍待片刻，温柔的安妮女士；
 
 （可看在仁慈圣徒的份上，先收住你的聒噪）
 
@@ -7708,7 +7710,7 @@ Where ghostly Rats their habitations keep,
 Where Spiders spread their Webs, & owlish Goblins sleep.
 
 ===Chinese===
-他并不想探问你们鞑靼洛斯的烈火，
+他并不想探问你们塔耳塔洛斯的烈火，
 
 那酷刑之屋与苦难的深渊；
 
@@ -7858,7 +7860,7 @@ And Alexander wears a Ramilie.
 
 人们一如生前，仍怀抱着种种情欲，
 
-只是风时尚与阳世略有不同。
+只是风尚与阳世略有不同。
 
 阿耳忒弥西亚女王早餐喝着武夷茶，
 
@@ -7896,13 +7898,13 @@ And Alexander wears a Ramilie.
  ↩︎
 
 3. 「疯狂在他盛怒的情绪里大笑。」
-——德莱顿《帕拉蒙与阿赛特的故事》，II 43。
+——德莱顿《帕拉蒙与阿赛特的故事》，卷二第 43 行。
 
  ↩︎
 
 4. 「——一处山坡……
 上方覆盖着甘甜的忍冬。」
-——《仲夏夜之梦》，II 2。
+——《仲夏夜之梦》，第二幕第二场。
 
  ↩︎
 
@@ -7934,14 +7936,14 @@ And Alexander wears a Ramilie.
  ↩︎
 
 ===Chinese===
-5. 「Nare per sestatem liquidam.」（在澄澈的止水中浮游。）
-——维吉尔，《农事诗》，IV 59。
+5. 「Nare per sestatem liquidam.」（在澄澈的夏日长空中浮游。）
+——维吉尔，《农事诗》，卷四第 59 行。
 
  ↩︎
 
 6. 「……以敏捷的目光嬉戏，
 向太阳炫耀它们滴金带波的鳞衣。」
-——《失乐园》，VII 405。
+——《失乐园》，卷七第 405 行。
 
  ↩︎
 
@@ -7981,7 +7983,7 @@ Che paia 'l giorno pianger, che si muore.」（远处传来的钟声，仿佛白
 
  Fredda una lingua, e due begli occhi chiusi（身后留下一只冰冷的舌头、两只合上的美目，）
 
- Rimaner doppo noi pien di faville.」（仍旧满含着火星。）」
+ Rimaner doppo noi pien di faville.」（仍旧满含着火星。）
 ——彼特拉克，《十四行诗》169。
 
  ↩︎
@@ -8015,7 +8017,7 @@ Che paia 'l giorno pianger, che si muore.」（远处传来的钟声，仿佛白
 15. 一周前被绞死的著名拦路大盗。 ↩︎
 
 16. 「以徒然铺展的彩纹嘲弄空气。」
-——莎士比亚《约翰王》，V 1。
+——莎士比亚《约翰王》，第五幕第一场。
 
  ↩︎
 
@@ -8073,17 +8075,17 @@ Che paia 'l giorno pianger, che si muore.」（远处传来的钟声，仿佛白
 
 ===Chinese===
 23. 「闪耀，如一颗流星，曳着光焰奔向风。」
-——弥尔顿《失乐园》，I 537。
+——弥尔顿《失乐园》，卷一第 537 行。
 
  ↩︎
 
 24. 卡纳封郡与安格尔西岛相对的海岸。 ↩︎
 
-25. 坎姆登等人记载，鹰曾年年到斯诺登的岩间筑巢，这些山岩（有人如此认为）便被威尔士人命名为 *Craigian eryri*，即「鹰岩」。时至今日（我被告知），斯诺登的最高点仍被称为 *the eagle's nest*（鹰巢）。这种鸟在此岛绝非稀客，苏格兰人以及坎伯兰、威斯特摩兰等地的居民都可作证；它甚至在德比郡的峰区筑过巢。（参见雷伊刊行的威洛比《鸟类学》。） ↩︎
+25. 坎姆登等人记载，鹰曾年年到斯诺登的岩间筑巢，这些山岩（有人如此认为）便被威尔士人命名为 *Craigian eryri*，即「鹰岩」。时至今日（我被告知），斯诺登的最高点仍被称为「鹰巢」（*the eagle's nest*）。这种鸟在此岛绝非稀客，苏格兰人以及坎伯兰、威斯特摩兰等地的居民都可作证；它甚至在德比郡的峰区筑过巢。（参见雷伊刊行的威洛比《鸟类学》。） ↩︎
 
 26. 「于我同样珍贵的，是那殷红的血滴，
 它们探访我忧伤的心房。」
-——《裘力斯·凯撒》，II 1。
+——《裘力斯·凯撒》，第二幕第一场。
 
  ↩︎
 
@@ -8288,7 +8290,7 @@ Che paia 'l giorno pianger, che si muore.」（远处传来的钟声，仿佛白
 59. 诗才对最偏远、最不开化民族的深远影响：它与自由、以及自然伴随自由而来的诸美德之间的关联。（参见厄尔斯语、挪威语与威尔士语残篇，拉普兰与美洲歌谣。） ↩︎
 
 60. 「Extra anni solisque vias.」（在岁月与太阳的路径之外。）
-——维吉尔，《埃涅阿斯纪》，VI 795。
+——维吉尔，《埃涅阿斯纪》，卷六第 795 行。
 
  「Tutta lontana dal camin del sole.」（全然远离太阳的轨道。）
 ——彼特拉克，《歌集》，2。
@@ -8320,7 +8322,7 @@ Che paia 'l giorno pianger, che si muore.」（远处传来的钟声，仿佛白
 63. 弥尔顿。 ↩︎
 
 64. 「Flammantia moenia mundi.」（宇宙燃烧的城墙。）
-——卢克莱修，I 74。
+——卢克莱修，卷一第 74 行。
 
  ↩︎
 
@@ -8385,9 +8387,9 @@ Che paia 'l giorno pianger, che si muore.」（远处传来的钟声，仿佛白
 
 ===Chinese===
 71. Διὸς πρὸς ὄρνιχα θεῖον（宙斯的神鸟）
-——《奥林匹亚颂》II
+——《奥林匹亚颂》二
 
- 品达以那神鸟自比，而把他的敌人比作在下方徒然聒噪鼓噪的乌鸦；神鸟径自翱翔，全不理会它们的喧声。 ↩︎
+ 品达以那神鸟自比，而把他的敌人比作在下方徒然呱呱鼓噪的乌鸦；神鸟径自翱翔，全不理会它们的喧声。 ↩︎
 
 72. 尼弗尔海姆（Niflheimr），哥特民族的地狱，由九个世界组成，凡因病、老衰或以战斗之外任何方式死去的人都归于那里。主宰它的是死亡女神赫拉（Hela）。 ↩︎
 
@@ -8412,11 +8414,11 @@ Che paia 'l giorno pianger, che si muore.」（远处传来的钟声，仿佛白
 ===Chinese===
 75. 「他们旋身何其迅疾，且飞且退，
 从身后射出箭雨如冰雹般凛冽。」
-——弥尔顿《复乐园》，III 323、324。
+——弥尔顿《复乐园》，卷三第 323、324 行。
 
  ↩︎
 
 76. 「战斗的喧嚣在空中激荡。」
-——莎士比亚，《裘力斯·凯撒》，II 2。
+——莎士比亚，《裘力斯·凯撒》，第二幕第二场。
 
  ↩︎

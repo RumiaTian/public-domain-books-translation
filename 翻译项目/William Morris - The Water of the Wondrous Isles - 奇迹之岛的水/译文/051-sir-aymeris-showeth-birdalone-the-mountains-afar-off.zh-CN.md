@@ -1,4 +1,4 @@
-## V Sir Aymeris Showeth Birdalone the Mountains Afar Off / V 艾默里斯爵士指点远山与鸟独观之
+## V Sir Aymeris Showeth Birdalone the Mountains Afar Off / V 艾梅里斯爵士指点远山与鸟独观之
 ===Original===
 
 When it was morning and they arose, the day was as fair as yesterday, and folk were even as joyous as they had been then, all but Birdalone, and she was silent and downcast, even when she came forth from the fresh water into the sweetness of the midsummer wood. She had dreamed in the night that she was all alone in the Castle of the Quest, and that her old mistress came to her from out of the Sending Boat to fetch her away, and brought her aboard, and stripped her of her rich garments and sat facing her, drawing ugsome grimaces at her; and she thought she knew that her friends were all dead and gone, and she had none to pity or defend her. Then somehow were they two, the witch and she, amidmost of the Isle of Nothing, and the witch drew close anigh her, and was just going to whisper into her ear something of measureless horror, when she awoke; and the sun was bright outside the shaded whiteness of her tent; the shadows of the leaves were dancing on the ground of it; the morning wind was rustling the tree-boughs, and the ripple of the stream was tinkling hard by.
@@ -15,8 +15,8 @@ Birdalone was still somewhat distraught, but she knew not how to naysay him, tho
 
 ===Chinese===
 
-起初鸟独庆幸那终究只是一场梦；可很快她又感到了思念的重压，暗自忖度等回到城堡便会有消息，届时她就会知道朋友们究竟是已然罹难，还是平安无恙地回来了。接着她心里又想，万一那三位勇士和他们的爱人都死了，她又该如何面对留下来的这些人——譬如艾默里斯爵士、伦纳德神父和她的侍女们？一想到那样空虚的生活，她的灵魂便生出深深的厌弃；可她又责怪自己对这些次要的朋友太过冷淡——其实正因为爱着那几位挚友，她才爱屋及乌地敬重他们。因此如前所述，在众人的欢声笑语中，她始终心事重重、默默无言。
-城堡总管艾默里斯爵士看出了她的心事；用过早饭众人准备上马时，他走到她身边说道：小姐，天色还早，咱们若绕道我熟识的另一条路回去，不仅能让你见识些你没见过、兴许还挺奇妙的景致，也照样能按时回到城堡。你可愿意？
+起初鸟独庆幸那终究只是一场梦；可很快她又感到了思念的重压，暗自忖度等回到城堡便会有消息，届时她就会知道朋友们究竟是已然罹难，还是平安无恙地回来了。接着她心里又想，万一那三位勇士和他们的爱人都死了，她又该如何面对留下来的这些人——譬如艾梅里斯爵士、伦纳德神父和她的侍女们？一想到那样空虚的生活，她的灵魂便生出深深的厌弃；可她又责怪自己对这些次要的朋友太过冷淡——其实正因为爱着那几位挚友，她才爱屋及乌地敬重他们。因此如前所述，在众人的欢声笑语中，她始终心事重重、默默无言。
+城堡总管艾梅里斯爵士看出了她的心事；用过早饭众人准备上马时，他走到她身边说道：小姐，天色还早，咱们若绕道我熟识的另一条路回去，不仅能让你见识些你没见过、兴许还挺奇妙的景致，也照样能按时回到城堡。你可愿意？
 鸟独依然有些心神恍惚，却不知该如何推辞，尽管心里巴不得抄最近的路回城堡。于是众人牵来她的坐骑，一行人上路前行，城堡总管始终骑在她身旁。他们走的道路确实风景秀美，四周万物生机勃勃、欢欣明媚，渐渐地鸟独的快活劲儿也回来了，她便顺势振作起来，尽量露出欢愉的神色。
 
 ===Original===
@@ -31,7 +31,7 @@ So thitherward they rode over the unharvested mead, and saw hart and hind thereo
 他们不紧不慢地穿过林间灌木丛、小树林与林间空地，多半顺着昨晚那条小溪溯流而上；终于树木骤然尽了，他们走出森林，眼前豁然开朗，是一片广袤无垠、不见半点屋舍的绿色平原，尽头之外则是起伏的丘陵与高耸入云的青色群山。
 鸟独的目光一望见这片崭新天地，心头一切忧虑顿时烟消云散，她松开缰绳，拍掌欢呼道：啊！大地啊，你是何等美丽，何等美丽！说着她坐在马上凝望良久，白发老人转过头朝她微笑，见她欢喜，自己也满心欢喜。
 过了一会儿她问道：咱们能骑近些去看看么？当然可以，他说，只是我怕越走近，你越不会喜欢它。啊！她说，要是我能置身其中、成为它的一部分，就像从前在树林里那样该多好！
-于是他们策马朝那方向驶过未曾收割的草原，沿途看见公鹿、母鹿、野牛以及数不清的小鹿，却不见一头驯养的牲畜；群山横亘在前方，宛如一堵高墙。待走近些，他们看见那堵山墙被一道狭窄陡峭的山谷劈开，直贯山脉走向；那山谷草木稀疏，裸露的岩石黑如乌鸦。再往前走了一段，他们看出山脚附近的地面隆起一座座小土丘与山脊，只是越靠近谷口，土丘越低矮稀疏。不久他们又遇上一条从谷中流出的溪水，艾默里斯爵士说这正是昨晚他们宿营旁的那条水，只是在这里显得小得多。
+于是他们策马朝那方向驶过未曾收割的草原，沿途看见公鹿、母鹿、野牛以及数不清的小鹿，却不见一头驯养的牲畜；群山横亘在前方，宛如一堵高墙。待走近些，他们看见那堵山墙被一道狭窄陡峭的山谷劈开，直贯山脉走向；那山谷草木稀疏，裸露的岩石黑如乌鸦。再往前走了一段，他们看出山脚附近的地面隆起一座座小土丘与山脊，只是越靠近谷口，土丘越低矮稀疏。不久他们又遇上一条从谷中流出的溪水，艾梅里斯爵士说这正是昨晚他们宿营旁的那条水，只是在这里显得小得多。
 
 ===Original===
 
@@ -45,8 +45,8 @@ Nowise it so befell; they were no more come than was the Day of Doom. And a litt
 
 ===Chinese===
 
-他们在平原上骑了约五英里，来到谷口那群小土丘之间；艾默里斯爵士领着鸟独登上最高的一座土丘顶端，从那里可以望进山谷，只见它一路蜿蜒伸向群山，活像一条阴森凄凉的街道——谷底不仅草色稀疏，而且既无树木也无灌木。此外，谷底四处散落着无数巨石，看上去仿佛从前曾按某种秩序排列过；更奇特的是，这些巨石不像谷壁岩石那样漆黑，而是呈淡灰色，远远望去简直像巨人牧养的庞大羊群正沿着山谷低头吃草。
-鸟独开口道：骑士先生，你果真没骗我，我确是见到了新奇古怪的景象。咱们今天要进这山谷走一小段么？不，小姐，艾默里斯爵士说，今天不去，明天不去，若非迫不得已，哪天也不去；咱们也再不往前靠近了，就停在这儿。为什么不去？鸟独问，在我看来这简直像群山的大门；我真想进山里去呢。
+他们在平原上骑了约五英里，来到谷口那群小土丘之间；艾梅里斯爵士领着鸟独登上最高的一座土丘顶端，从那里可以望进山谷，只见它一路蜿蜒伸向群山，活像一条阴森凄凉的街道——谷底不仅草色稀疏，而且既无树木也无灌木。此外，谷底四处散落着无数巨石，看上去仿佛从前曾按某种秩序排列过；更奇特的是，这些巨石不像谷壁岩石那样漆黑，而是呈淡灰色，远远望去简直像巨人牧养的庞大羊群正沿着山谷低头吃草。
+鸟独开口道：骑士先生，你果真没骗我，我确是见到了新奇古怪的景象。咱们今天要进这山谷走一小段么？不，小姐，艾梅里斯爵士说，今天不去，明天不去，若非迫不得已，哪天也不去；咱们也再不往前靠近了，就停在这儿。为什么不去？鸟独问，在我看来这简直像群山的大门；我真想进山里去呢。
 小姐，城堡总管说，骑马进这山谷太危险了——正如你所说，它正是群山的大门。这条名叫灰岩阵黑谷（the Black Valley of the Greywethers）的幽谷向来恶名昭彰，常有非人精怪出没，连我们的武士也抵挡不住。就算侥幸逃过它们、穿出山口登上群山，我虽不知山区里是否也有这等妖魔鬼怪，却确知那里住着凶残野蛮的野人，行径与魔鬼无异，绝不讲什么和平，见了外来人便杀，除非他们反被来人所杀。
 好吧，鸟独说，那么至少今天咱们不进谷去；不过你可知道关于这些荒野之地的故事？我听过许多，他说，但我嘴笨，讲不好反倒糟蹋了故事。你去问咱们那位伦纳德神父吧，他比旁人知道得多，嘴皮子又利落，最会讲故事。
 鸟独没有再答话，只拨转马头骑下土丘；两人回到随行队伍中，一行人便动身返回探求城堡。

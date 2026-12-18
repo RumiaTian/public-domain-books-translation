@@ -1,13 +1,10 @@
-## The Dark Interpreter / 黑暗的阐释者
+## The Dark Interpreter / 黑暗阐释者
 
 ===Original===
 > “Oh, eternity with outstretched wings, that broodest over the secret truths in whose roots lie the mysteries of man﻿—his whence, his whither﻿—have I searched thee, and struck a right key on thy dreadful organ!”
 
 ===Chinese===
 > 「哦，永恒啊，你这张开铺展的双翼、孵伏于诸般隐秘真理之上的永恒——在那些真理的根柢之中，埋藏着人的奥秘：他从何而来，向何而去——我曾将你搜寻，并在你那可畏的管风琴上，按下了一个准确的琴键！」
-
----
-
 ===Original===
 Suffering is a mightier agency in the hands of nature, as a Demiurgus creating the intellect, than most people are aware of.
 
@@ -21,9 +18,6 @@ The final result of this carnage was not so terrific as it threatened to be. Som
 这一真理，我常在睡梦中从黑暗阐释者（Dark Interpreter）的唇间听到。他是谁？读者啊，他是一个暗影；但请你务须容我引荐，让你与他相识。你无须怕他，因为待我说明了他的性质与来历，你便会看到：他本质上是无害的；即便他有时以面色相威吓，那也属罕见；而且，每当他陷于那种心绪，他的容貌便如疾风中的云影，变换得同样迅疾，你尽可指望那些可怖的面相，聚拢得多么快，消散得也多么快。至于他的来历——它究竟是什么，我了然于心；只是若不先绕一小段路作些铺垫，便无法让*你*明白。或许你知道许多孩子的眼睛里有一种力量：凭这力量，他们在黑暗中能投映出整座幻影横生的剧场，种种魔影在床帐与四壁之间或前或后地移动。在有些孩子身上，这力量是半自主的——他们能节制这些光影之戏，或许还能叫它暂停；但在另一些孩子身上，它却全然出于自动。就我自己而言，直到我上一部自白所记的时日为止，我以这种方式见过的行列——大多肃穆哀戚，属于永恒；但偶尔也有欢欣的、凯旋的盛典，仿佛正要跨入时间的门户——比一切异教宗教，无论狞厉的还是欢娱的，曾经亲见的还要多。而在人类灵魂的幽暗之地——在悲恸里，在恐惧里，在复仇的怒火里——也藏着一种自我投射的力量，与此相去不远。大约三十年前，有一个名叫西蒙斯（Symons）的人，在一场中了星煞般的狂怒骤然发作之际，连行数起凶杀。据我的记忆，这桩案子发生在霍兹登（Hoddesdon），属米德尔塞克斯（Middlesex）。「复仇是甜蜜的！」便是他那一回的地狱箴言；而这句箴言本身，便记下了人的意志所能张开的深渊。复仇*并*不甜蜜，除非借着那「不求自己益处」的仁爱之大能的魅化，它才变而为仁慈（49）。而他所要复仇的，是一个女子的轻蔑。他原是个寻常的农庄雇工；而事实上，他受刑时的穿着——照这类人常有的、对其行当表示应分敬意的规矩——还是一件农家罩衫（smock-frock），或者唤作罩衣（blouse），好把这么刺耳的音节冲突换个说法。他的年轻女主人，无论在哪一方面，无论前程还是教养，都远远胜过他。但此人天性倨傲，于世事又所见甚浅，竟狂妄地抬眼企及他年轻的女主人之一。她以何等的轻蔑斥退了他的放肆，而她的姊妹们也分有了她的鄙夷。对这一番羞辱，他昼夜郁结于怀；待得服役期满，他实际上已被那家人遗忘，一日之间，他猝然降临于那家的女眷之中，恰似复仇之神临凡的化身（Avatar）。他左右挥出杀人的刀子，不分皂白，任那间屋子与过道漂浸在血泊之中。
 
 这场屠戮的最终结果，并不像它所预示的那般可怖。有几位，我想，痊愈了；但也有一位不曾*复原*，而不幸的是，对于他那场怒火的全部缘由，她竟是全然的局外人。这位凶手与狱中牧师交谈时始终坚称：当他沿那地狱的行程狂奔之时，他分明看见右手边有一个幽暗的身影，与自己亦步亦趋。听到*这个*，迷信的人们自然断定是有恶魔现身了，便把这不请自来的在场与那桩幽暗的暴行牵连在一起。西蒙斯算不得哲学家；但我的看法是：他倒是太哲学家了，断乎容不下那个假设；因为，倘若说全欧上下有一个人在那个晚上无须恶魔的诱惑便足以行恶，那人恰恰就是西蒙斯先生——这一点，无人比西蒙斯先生本人更清楚。我无缘与他相识，不然我原可以把这层道理讲给他听。事实是：论到可畏，比起人类天性那不可测度的深处——在足够的激扰之下——所能抛掷出来、甚至凝为定形的那些幽影投映、*本影*（umbras）与*半影*（penumbras）来，一个恶魔不过是件寒碜而琐屑的*小玩意儿*（bagatelle）。这一层意思，日后我还有机会论及。人性的每一部分都藏着创造的动因；纵使穷尽一生，也决计无法把这些动因的千分之一揭示出来。
-
----
-
 ===Original===
 You have heard, reader, in vision which describes our Ladies of Sorrow, particularly in the dark admonition of Madonna, to her wicked sister that hateth and tempteth, what root of dark uses may lie in moral convulsions: not the uses hypocritically vaunted by theatrical devotion which affronts the majesty of God, that ever and in all things loves Truth﻿—prefers sincerity that is erring to piety that cants. Rebellion which is the sin of witchcraft is more pardonable in His sight than speechifying resignation, listening with complacency to its own self-conquests. Show always as much neighbourhood as thou canst to grief that abases itself, which will cost thee but little effort if thine own grief hath been great. But God, who sees thy efforts in secret, will slowly strengthen those efforts, and make that to be a real deed, bearing tranquillity for thyself, which at first was but a feeble wish breathing homage to *Him*.
 
@@ -41,3 +35,4 @@ Pain driven to agony, or grief driven to frenzy, is essential to the ventilation
 > 「也诉说着行将接踵而至的明丽安宁。」
 
 痛楚被驱迫至剧痛，悲恸被驱迫至癫狂，对于深邃天性的疏泄畅达，乃是不可或缺的。一片海，若比马西利伯爵（Count Massigli）（51）所测过的任何海域更深，便非有列万特狂风（levanter）或季风（monsoon）来袭，无从探测，也无从把它沉睡的深处翻搅撕裂起来。一种天性，深邃至于极度，而内倾与出神也至于极度，以致有在无穷无尽的幻想中虚耗自身的危险；有时，非有直抵根基的苦难——翻腾着，搅动着，而终归于谐和——便无从唤醒；而正是在这样的情形之下，黑暗阐释者行他的工：他把疼痛、剧痛与悲苦的诸般世界揭示出来，指明它们之于人是可能的——甚至之于一个孩子的无辜心灵，也是可能的。
+

@@ -120,7 +120,8 @@ Virginia Ward, who had been so kind to me, went out to lunch with me that day, a
 The only other person besides Virginia who was genuinely concerned about my affair was a young Frenchman, a lieutenant attached to the French Embassy, who came to the Smithsonian often on business connected with this same International Exposition. He was nice and polite to Virginia, and she introduced him to me. We used to walk down along the Potomac together. He studied my photographs and asked me such intelligent questions about everything that it was a pleasure to talk to him. He had a fine attitude about it all; he was thoughtful, critical, and respectful. I feel sure he’d have gone back to New Mexico with me if he’d had the money. He was even poorer than I.
 
 ===Chinese===
-弗吉尼亚·沃德这一向我待我这样好，那天跟我出去吃午饭，也承认我是叫人给涮了。她几乎和我一样失望。她说里普利博士真心在乎的只有一件事，那就是白蹭一趟欧洲、在评判会上充个数、再弄一枚勋章。「主任要的也是这个，」她说，「那些死了不知多久的印第安人，他们才不放在心上。他们放在心上的，是上巴黎去，在外套上再添一条绶带。」
+
+弗吉尼亚·沃德这一向待我这样好，那天跟我出去吃午饭，也承认我是叫人给涮了。她几乎和我一样失望。她说里普利博士真心在乎的只有一件事，那就是白蹭一趟欧洲、在评判会上充个数、再弄一枚勋章。「主任要的也是这个，」她说，「那些死了不知多久的印第安人，他们才不放在心上。他们放在心上的，是上巴黎去，在外套上再添一条绶带。」
 
 除了弗吉尼亚之外，唯一对我这事真上心的，是一个年轻的法国人——法国大使馆的一位武官，他常为这同一桩博览会的事到史密森学会来。他对弗吉尼亚很和气有礼，她便把他介绍给我。我们仨常常一道沿着波托马克河（Potomac）散步。他仔细看过我的照片，问的每一个问题都那样在行，跟他谈这些事简直是一种愉快。他对这事的态度极正；他肯动脑子，有眼力，又懂得尊重人。我敢说，要是他出得起盘缠，他一定跟我回新墨西哥去了。他比我还穷。
 
@@ -150,13 +151,14 @@ I begged him to tell me what stuff he meant.
 “Why, your curios. This German, Fechtig, come along; he’d been buying up a lot of Indian things out here, and he bought your whole outfit and paid four thousand dollars down for it. The transaction made quite a stir here in Tarpin. I’m not kicking. I made a good thing out of it. My mules were busy three weeks packing the stuff out of there on their backs, and I held the Dutchman up for a fancy price. He had packing cases made at the wagon shop and took ’em up to the mesa full of straw and sawdust, and packed the curios out there. I lost one of my mules, too. You remember Jenny? Well, they were leading her down with a big box on her, and right there where the trail runs so narrow around a bump in the cliff above Black Canyon, she lost her balance and fell clean to the bottom, her load on her. Pretty near a thousand feet, I guess. We never went down to hold a postmortem, but Fechtig paid for her like a gentleman.”
 
 ===Chinese===
+
 我跟他说，我不懂他在讲什么。
 
-「你是说，你没听说那个德国人费蒂希（Fechig）的事？嗬，罗德尼给你留着个天大的意外呢！嗨呀，他这运气真是绝了！你们那批东西，他落袋了一笔不坏的小款子。」
+「你是说，你没听说那个德国人费蒂希（Fechtig）的事？嗬，罗德尼给你留着个天大的意外呢！嗨呀，他这运气真是绝了！你们那批东西，他落袋了一笔不坏的小款子。」
 
 我求他告诉我，是哪一批东西。
 
-「嗐，就是你们的那些古怪玩意儿啊。这个叫费蒂希的德国人来了；他一直在这一带四处收购印第安人的东西，就把你们那一整套全买下了，当场付了四千块现洋。这桩买卖在塔平这地方闹得可不小。我没什么可抱怨的。我也跟着沾了光。我那几头骡子整整三个礼拜，驮着那些东西从台地上往外背，我对那荷兰人狠狠宰了一刀，要了个好价钱。他叫造车的铺子打了些包装箱，装满了稻草锯末抬上台去，就在那边把那些古董装箱。我也赔了一头骡子。你记得珍妮（Jenny）吧？唉，他们牵着它、驮着一只大箱子往下走，正走到黑峡谷（Black Canyon）上头那条小径——就是绕着崖壁上一处凸岩窄得只能擦身而过的地方——它一个没稳住，带着那一驮子货，径直跌到了谷底。少说也有一千英尺吧。我们没下去验过尸，可费蒂希倒挺大方，照价赔了它。」
+「嗐，就是你们的那些古怪玩意儿啊。这个叫费蒂希的德国人来了；他一直在这一带四处收购印第安人的东西，就把你们那一整套全买下了，当场付了四千块现洋。这桩买卖在塔平这地方闹得可不小。我没什么可抱怨的。我也跟着沾了光。我那几头骡子整整三个礼拜，驮着那些东西从台地上往外背，我对那德国佬狠狠宰了一刀，要了个好价钱。他叫造车的铺子打了些包装箱，装满了稻草锯末抬上台去，就在那边把那些古董装箱。我也赔了一头骡子。你记得珍妮（Jenny）吧？唉，他们牵着它、驮着一只大箱子往下走，正走到黑峡谷（Black Canyon）上头那条小径——就是绕着崖壁上一处凸岩窄得只能擦身而过的地方——它一个没稳住，带着那一驮子货，径直跌到了谷底。少说也有一千英尺吧。我们没下去验过尸，可费蒂希倒挺大方，照价赔了它。」
 
 ===Original===
 I remember I sat down on the sofa in Hook’s office because I couldn’t stand up any longer, and the smell of the horse blankets began to make me deathly sick. In a minute I went over, like a girl in a novel. Hook pulled me out on the sidewalk and gave me some whisky out of his pocket flask.
@@ -182,7 +184,8 @@ I had heard all I wanted to hear. I went to the hotel, got a room, and lay down 
 At the first blink of daylight I jumped up from my damnable bed and went round to the stable to rout Hook out of his bunk. We had breakfast and got out of town with his best team. On the way to the mesa we had a breakdown, one of the old dry wheels smashed to splinters. Hook had to unhitch and ride back to Tarpin and get another. Everything took an unreasonably long time, and the afternoon was half gone when he put me and my trunk down at the foot of the Black Canyon trail. Every inch of that trail was dear to me, every delicate curve about the old piñon roots, every chancy track along the face of the cliffs, and the deep windings back into shrubbery and safety. The wild-currant bushes were in bloom, and where the path climbed the side of a narrow ravine, the scent of them in the sun was so heavy that it made me soft, made me want to lie down and sleep. I wanted to see and touch everything, like homesick children when they come home.
 
 ===Chinese===
-天刚一透亮，我就从那张要命的长凳上跳下来，绕到马厩去把胡克从他的铺上掀了起来。我们吃过早饭，套上他最好的一对马出了镇。往台地去的路上，车坏了一回，一只干透了的旧轮子碎成了劈柴。胡克只好卸了马，骑回塔平去另换一只。桩桩件件都拖长得不成道理，等他把我、连同我的箱子放在黑峡谷那条小径的起点时，下午已经过去了一多半。那条小径的每一寸，于我都是亲的——绕着老矮松树根的每一道秀气的弯、沿崖壁的每一段险径，还有深深钻回灌木丛、钻回安全的每一处回旋，都是亲的。野醋栗的灌木正开着花，那条小径沿着一条窄沟的一侧往上爬的地方，那花香在日头底下浓得发腻，叫人心里发软，叫人想就地躺下去睡一觉。我什么都想看一眼、摸一下，就像离家的孩子终于回到家那样。
+
+天刚一透亮，我就从那张要命的床上跳下来，绕到马厩去把胡克从他的铺上掀了起来。我们吃过早饭，套上他最好的一对马出了镇。往台地去的路上，车坏了一回，一只干透了的旧轮子碎成了劈柴。胡克只好卸了马，骑回塔平去另换一只。桩桩件件都拖长得不成道理，等他把我、连同我的箱子放在黑峡谷那条小径的起点时，下午已经过去了一多半。那条小径的每一寸，于我都是亲的——绕着老矮松树根的每一道秀气的弯、沿崖壁的每一段险径，还有深深钻回灌木丛、钻回安全的每一处回旋，都是亲的。野醋栗的灌木正开着花，那条小径沿着一条窄沟的一侧往上爬的地方，那花香在日头底下浓得发腻，叫人心里发软，叫人想就地躺下去睡一觉。我什么都想看一眼、摸一下，就像离家的孩子终于回到家那样。
 
 ===Original===
 When I pulled out on top of the mesa, the rays of sunlight fell slantingly through the little twisted piñons﻿—the light was all in between them, as red as a daylight fire, they fairly swam in it. Once again I had that glorious feeling that I’ve never had anywhere else, the feeling of being *on the mesa*, in a world above the world. And the air, my God, what air!﻿—Soft, tingling, gold, hot with an edge of chill on it, full of the smell of piñons﻿—it was like breathing the sun, breathing the colour of the sky. Down there behind me was the plain, already streaked with shadow, violet and purple and burnt orange until it met the horizon. Before me was the flat mesa top, thinly sprinkled with old cedars that were not much taller than I, though their twisted trunks were almost as thick as my body. I struck off across it, my long black shadow going ahead.
@@ -264,9 +267,10 @@ Rodney explained that he knew I cared about the things, and was proud of them, b
 “If that nice young Frenchman I met had come down here with me, and offered me four million instead of four thousand, I’d have refused him. There never was any question of money with me, where this mesa and its people were concerned. They were something that had been preserved through the ages by a miracle, and handed on to you and me, two poor cowpunchers, rough and ignorant, but I thought we were men enough to keep a trust. I’d as soon have sold my own grandmother as Mother Eve﻿—I’d have sold any living woman first.”
 
 ===Chinese===
+
 罗德尼解释说，他知道我疼这些东西、为它们骄傲，可他一直以为我跟他一样，是打算把它们「变现」的，到头来总归是要换成钱的。「什么东西到头来不是这样？」他补了一句。
 
-「要是我认识的那个好心的年轻法国人跟我一道下来，出的不是四千，而是四百万，我也一样会拒绝他。凡是这座台地、凡是这台上的人，从来就没沾过钱一字边。它们是历经千难万劫、靠一个奇迹保存下来的东西，交到了你我的手里——两个穷得叮当响的放牛娃，粗鲁，没见过世面，可我以为我们至少算得上是能守住一份信托的男人。我会把夏娃老祖宗（Mother Eve）卖了，就跟卖掉我亲祖母一样——但那也得是我先把世上任何一个活着的女人卖光之后。」
+「要是我认识的那个好心的年轻法国人跟我一道下来，出的不是四千，而是四百万，我也一样会拒绝他。凡是这座台地、凡是这台上的人，从来就没沾过钱一字边。它们是历经千难万劫、靠一个奇迹保存下来的东西，交到了你我的手里——两个穷得叮当响的放牛娃，粗鲁，没见过世面，可我以为我们至少算得上是能守住一份信托的男人。我宁可先卖掉世上任何一个活着的女人，也绝不会卖掉夏娃老祖——就像我绝不会卖掉自己的亲祖母一样。」
 
 ===Original===
 “Save your tears,” said Roddy grimly. “She refused to leave us. She went to the bottom of Black Canyon and carried Hook’s best mule along with her. They had to make her box extra wide, and she crowded Jenny out an inch or so too far from the canyon wall.”

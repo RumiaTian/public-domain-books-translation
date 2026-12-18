@@ -8,7 +8,7 @@ While ascending, he pieced together the information he had picked up from the Pr
 ===Chinese===
 前两章所记的种种变故，前后约莫占去两个钟头；因此，待我父亲得以循原路折返、朝他那天清晨离开的营地走去时，已近午夜了。这一步非走不可，因为他如今已经知道，自己身上这套行头乃属禁服，再往远处去一步也不行。这个时辰，在他抵达那些雕像之前，谅必不会撞见什么巡山人（ranger）；只要奋力赶一程，他便来得及赶在两位教授的通行证期满之前越过禁苑的界线。倘或有人盘诘，他也只好厚起脸皮硬挺，一口咬定自己就是证上开列的那两个人当中的一个。
 他尽管疲惫不堪，依他自己所能估计的，凌晨三点前后还是赶到了那些雕像跟前。此前刮过的那一点点风本是暖风，于是他留下的足迹——两位教授在他走过之后不久必定看见过——如今已杳然无踪。月光之下，那些雕像显得煞是诡异，好在它们并没有吟唱。
-一路向上攀登时，他把从两位教授那里零星听来的消息拼凑了起来。显然，那位「太阳之子」，或者说太阳的孩子，不是别人，正是他自己；而科尔德哈伯（Coldharbour）这个新名字，无疑意在纪念这样一桩事实：那是他抵达埃瑞洪后最先到达的一座城。同样显然的是，人们认定他出身超乎凡类——他乘气球腾空而去，众人视之为奇迹，倒也并不全无道理。数百年来，埃瑞洪人一直在抹除有关他们旧日文明的一切知识；考古学家们固然还能从博物馆里、从几部既难求得、更难读懂的书卷里捡拾一点残屑，然而考古学家寥寥可数，况且纵使他们真做过些研究（做没做也无从考证），他们的辛劳也从未下逮于大众。既然如此，神话这蘑菇般的菌种——它在那饱蓄无知的大气里本就无处不在——落到一方为迎接它而铺垫得如此妥帖的土壤上便发了芽，又何足为怪呢？
+一路向上攀登时，他把从两位教授那里零星听来的消息拼凑了起来。显然，那位「太阳之子」，或者说太阳的孩子，不是别人，正是他自己；而科尔德哈伯（Coldharbour）的那个新名字，无疑意在纪念这样一桩事实：那是他抵达埃瑞洪后最先到达的一座城。同样显然的是，人们认定他出身超乎凡类——他乘气球腾空而去，众人视之为奇迹，倒也并不全无道理。数百年来，埃瑞洪人一直在抹除有关他们旧日文明的一切知识；考古学家们固然还能从博物馆里、从几部既难求得、更难读懂的书卷里捡拾一点残屑，然而考古学家寥寥可数，况且纵使他们真做过些研究（做没做也无从考证），他们的辛劳也从未下逮于大众。既然如此，神话这蘑菇般的菌种——它在那饱蓄无知的大气里本就无处不在——落到一方为迎接它而铺垫得如此妥帖的土壤上便发了芽，又何足为怪呢？
 
 ===Original===
 He saw it all now. It was twenty years next Sunday since he and my mother had eloped. That was the meaning of XIX xii 29. They had made a new era, dating from the day of his return to the palace of the sun with a bride who was doubtless to unite the Erewhonian nature with that of the sun. The New Year, then, would date from Sunday, December 7, which would therefore become XX i 1. The Thursday, now nearly if not quite over, being only two days distant from the end of a month of thirty-one days, which was also the last of the year, would be XIX xii 29, as on the Professors’ permit.
@@ -18,7 +18,7 @@ Going back to my father’s reflections, he perceived that the Erewhonians had n
 ===Chinese===
 如今他把一切都看明白了。到下个星期日，他和我母亲私奔便满二十年了。这便是 XIX xii 29 的含义。他们开创了一个新纪元，从他把新娘带回太阳之宫的那一天起算——那位新娘，无疑是要把埃瑞洪的天性与太阳的天性合而为一的。如此说来，新年将从 12 月 7 日星期日起算，那一天于是便成了 XX i 1。而这个星期四——眼下即使尚未过完，也差不多要过完了——离一个三十一天的月尾只差两天，而那个月又正是一年的末月，所以按两位教授那张通行证上的写法，正是 XIX xii 29。
 我在此想说明一点，后文某页上它会更见分明——我是说，埃瑞洪人按照他们的新教理，并不把太阳奉为神，除非单就这个世界及其余诸行星而论。我父亲当年给他们讲过一点天文学，并使他们确信：一切恒星都是同我们的太阳一样的太阳，各有行星环绕回旋，那些行星上多半也栖居着有智慧的生灵，不管它们同我们如何地不相像。由此他们演化出一套理论：太阳是这个行星体系的主宰，必须把他奉作人形，一如他们曾把空气之神、时间与空间之神、希望之神、正义之神，以及我父亲书中提及的其余神祇奉作人形那样。他们仍旧笃信这些神祇确实存在，只是如今一概使之臣属于太阳。他们距离我们自己的上帝观念最近的一步，是说上帝乃普天之下一切太阳的主宰——诸太阳之于上帝，恰如我们的行星及其居民之于我们的太阳。他们否认上帝对一个太阳及其体系比对另一个更感兴趣。一切太阳连同各自的随行行星，都被视为同等的他的儿女；他把对各自主宰体系的督察与护佑，分派给每一个太阳。因此他们说，我们可以向空气之神等等祈祷，甚至可以向太阳祈祷，却断断不可向上帝祈祷。我们可以感谢他照看诸太阳，但再往前一步，是使不得的。
-回到我父亲的思绪上来：他察觉，埃瑞洪人不但采用了我们的历法——当年他向诺斯尼博一家（the Nosnibors）就不止一遍地讲说过——还采用了我们的星期制，并且同我们一样，把星期日奉为大节。下个星期日，为纪念他飞升后第二十年，他们将把一座庙宇奉献给他；庙里要有一幅画，画的是他携尘世的新娘升天途中的情景，乘一辆由四匹黑白相间的马拉的车——不过汉基教授曾言之凿凿地断言，那不过是几只鹳罢了。
+回到我父亲的思绪上来：他察觉，埃瑞洪人不但采用了我们的历法——当年他向诺斯尼博一家（the Nosnibors）就不止一遍地讲说过——还采用了我们的星期制，并且同我们一样，把星期日奉为大节。下个星期日，为纪念他飞升后第二十年，他们将把一座神殿奉献给他；殿里要有一幅画，画的是他携尘世的新娘升天途中的情景，乘一辆由四匹黑白相间的马拉的车——不过汉基教授曾言之凿凿地断言，那不过是几只鹳罢了。
 
 ===Original===
 Here I interrupted my father. “But were there,” I said, “any storks?”
@@ -40,7 +40,7 @@ Hanky and Panky again. He remembered Bridgeford as the town where the Colleges o
 至于潘基教授那身衣裳前后颠倒的问题，他想起自己当年把旧衣给了王后，还曾想过：她满可以寻一个像样些的假人来陈列它们，何必用那个无头的稻草人——不过他料想，那大约已是她的女官们仓促间所能弄到手的最好的了。倘若那个假人此后从未更换，那么国王一眼之下分不清前后，或许也就不足为怪；而他头一回想岔了，再改口的机会便微乎其微，因为他的第一个念头往往就是他的最后一个念头。不过这件事，他还得多打听打听。
 再有，那块怀表又怎么说呢？他们对机械的看法，难道也变了？抑或凡是他亲手携带进去的机械，都可破例不论？
 还有雅拉姆。她同他分手之后，想必不久便嫁了人。如此说来，她如今已是市长夫人，而且显见得在桑奇斯顿（Sunch'ston）——他想，这地方如今总得这样称呼了——凡事大抵能依自己的意思办。谢天谢地，她境况顺遂！得知她骨子里是个怀疑论者，倒也有趣；她那个浅色头发的儿子，如今的首席巡山人，也是一路。那个儿子？刚满二十岁！婚后七个月便出生！那么市长无疑也是浅色头发了；只是那两个家伙，怎么就不肯说明白雅拉姆是哪个月成的婚呢？倘若他走后不久她便嫁了，那么不曾派人去请他、也不曾写信给他，缘故便都在这里了。求上天保佑，果真如此。至于时下的闲话，人的嘴是封不住的；孩子生得端正健旺，他是谁生的，与他们何干？「不过，」我父亲心想，「幸而我下山的路上没有撞见他。我宁可死在旁人手里。」
-又是汉基和潘基。他记得布里奇福德（Bridgeford）是非理性学院（the Colleges of Unreason）最盛行的城；他到过那里，却忘了它素来号称「无可怀疑者之城」。那里的教授们，星期日显然要大举云集；其中两位既然抢劫了他，他倒可以宽恕他们，因为他从他们身上套来的消息，已给了他一处立足之地（pied à terre）。况且埃瑞洪的钱，他要多少已有多少，因为他已拿定主意，一俟瞻仰过那座奉献给他本人的庙宇，便即刻取路回程。他明知无证横越禁苑要冒怎样的风险，无奈好奇心太盛，便决意豁出去试一试了。
+又是汉基和潘基。他记得布里奇福德（Bridgeford）是非理性学院（the Colleges of Unreason）最盛行的城；他到过那里，却忘了它素来号称「无可怀疑者之城」。那里的教授们，星期日显然要大举云集；其中两位既然抢劫了他，他倒可以宽恕他们，因为他从他们身上套来的消息，已给了他一处立足之地（pied à terre）。况且埃瑞洪的钱，他要多少已有多少，因为他已拿定主意，一俟瞻仰过那座奉献给他本人的神殿，便即刻取路回程。他明知无证横越禁苑要冒怎样的风险，无奈好奇心太盛，便决意豁出去试一试了。
 
 ===Original===
 Soon after he had passed the statues he began to descend, and it being now broad day, he did so by leaps and bounds, for the ground was not precipitous. He reached his old camp soon after five﻿—this, at any rate, was the hour at which he set his watch on finding that it had run down during his absence. There was now no reason why he should not take it with him, so he put it in his pocket. The parrots had attacked his saddlebags, saddle, and bridle, as they were sure to do, but they had not got inside the bags. He took out his English clothes and put them on﻿—stowing his bags of gold in various pockets, but keeping his Erewhonian money in the one that was most accessible. He put his Erewhonian dress back into the saddlebags, intending to keep it as a curiosity; he also refreshed the dye upon his hands, face, and hair; he lit himself a fire, made tea, cooked and ate two brace of quails, which he had plucked while walking so as to save time, and then flung himself on to the ground to snatch an hour’s very necessary rest. When he woke he found he had slept two hours, not one, which was perhaps as well, and by eight he began to reascend the pass.
@@ -112,7 +112,7 @@ The youth was much interested. “Did you really see him ascend?” he asked; �
 
 ===Chinese===
 记着从两位教授那里听来的、有关这位巡山人见解的话，我父亲把「盛大典礼」几个字念得略略带一点讥诮。那青年迅捷而锐利地瞥了他一眼，笑着说：「典礼么，倒确乎够盛大的。」
-「他们盖的这座庙可真气派，」我父亲说。「那幅画我还不曾见过，据说那四匹黑白相间的马画得壮丽非凡。太阳之子升天，我是亲眼看见的；可天上并没有马，连像马的东西也没有。」
+「他们盖的这座神殿可真气派，」我父亲说。「那幅画我还不曾见过，据说那四匹黑白相间的马画得壮丽非凡。太阳之子升天，我是亲眼看见的；可天上并没有马，连像马的东西也没有。」
 那青年大感兴趣。「您当真亲眼看见他升天？」他问，「那么请问，您以为这究竟是怎么回事？」
 「不管究竟是怎么回事，反正马是没有的。」
 

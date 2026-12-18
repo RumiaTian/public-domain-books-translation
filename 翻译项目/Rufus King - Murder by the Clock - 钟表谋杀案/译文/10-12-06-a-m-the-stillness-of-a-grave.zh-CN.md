@@ -18,17 +18,17 @@ A painting on the wall held Lieutenant Valcour’s attention while he waited. A 
 ===Chinese===
 瓦尔考中尉走到楼梯口。
 
-“奥布赖恩（O’Brian）！”他朝楼下喊道。
+“奥布赖恩！”他朝楼下喊道。
 
 奥布赖恩从楼下仰起头看他。
 
 “什么事，中尉？”
 
-“请派汉森（Hansen）上来。”
+“请派汉森上来。”
 
 “是，先生。”
 
-等待的当儿，墙上的一幅画吸住了瓦尔考中尉的目光。他以为是高更（Gauguin）的手笔，走近一验看，果然不错。他的目光飘过整条走廊。触目皆是巨额财富的细节，而这一切的年轻主人，却并非命运垂青的幸福之子，而是一个为人深恶痛绝、又为人狂热痴爱的人物。他眼前再度一幕幕闪过那几张脸——恩迪科特夫人，夏日山中风暴的聚藏所；西登斯太太（Mrs. Siddons），灵性的灰烬；罗伯茨（Roberts），距那在疯狂沼泽里滋生出的某种狂热，仅一步之遥；霍兰德（Hollander）——玛吉·迈尔斯（Marge Myles）——谁知道呢？而人究竟会不会知道呢？倘若正如沃思医生（Dr. Worth）不止一次暗示过的那样，恩迪科特竟不肯开口——倘若他那妻子和医生都如此执拗地反复提及的那种古怪缄默，竟会顽抗到底……
+等待的当儿，墙上的一幅画吸住了瓦尔考中尉的目光。他以为是高更（Gauguin）的手笔，走近一验看，果然不错。他的目光飘过整条走廊。触目皆是巨额财富的细节，而这一切的年轻主人，却并非命运垂青的幸福之子，而是一个为人深恶痛绝、又为人狂热痴爱的人物。他眼前再度一幕幕闪过那几张脸——恩迪科特夫人，夏日山中风暴的聚藏所；西登斯太太，灵性的灰烬；罗伯茨，距那在疯狂沼泽里滋生出的某种狂热，仅一步之遥；霍兰德——玛吉·迈尔斯——谁知道呢？而人究竟会不会知道呢？倘若正如沃思医生不止一次暗示过的那样，恩迪科特竟不肯开口——倘若他那妻子和医生都如此执拗地反复提及的那种古怪缄默，竟会顽抗到底……
 
 ===Original===
 “Lieutenant, sir, Officer Hansen reporting.”
@@ -48,7 +48,7 @@ They went down the corridor and stopped before the door to Endicott’s room.
 Lieutenant Valcour opened the door and beckoned to Cassidy. Cassidy came out and joined them.
 
 ===Chinese===
-“中尉先生，警员汉森前来报到。”
+“中尉先生，汉森警官前来报到。”
 
 瓦尔考中尉恋恋不舍地把目光从那幅高更上移开。
 
@@ -62,7 +62,7 @@ Lieutenant Valcour opened the door and beckoned to Cassidy. Cassidy came out and
 
 “不错。”
 
-瓦尔考中尉拉开门，朝卡西迪（Cassidy）招了招手。卡西迪从房里出来，与他们会合。
+瓦尔考中尉拉开门，朝卡西迪招了招手。卡西迪从房里出来，与他们会合。
 
 ===Original===
 “When you two men go back into that room,” Lieutenant Valcour said, “I want you to get a couple of chairs and sit down just inside the bathroom doorway. Put the chairs where you can watch the bed and this hall door. If you talk, use a low voice that won’t disturb either the patient or the nurse, and from the moment when she indicates that he’s returning to consciousness, say nothing at all and sit still. The shock of knowing that you were there might disturb his heart again. Is that clear?”
@@ -116,7 +116,7 @@ Lieutenant Valcour shrugged. “There are no such things,” he said evenly, “
 “Then we will go in, and you will establish yourselves for the night at once.”
 
 ===Chinese===
-“我这儿，顺带说一句，是把情形往最坏处描。多半什么事都不会有。你们只会熬一个无眠的、乏味的通宵，脖颈落枕，嘴里咒骂当初自己哪根筋搭错、偏要来当警察。那么，还有一桩事，涉及一位托马斯·霍兰德先生（Mr. Thomas Hollander）。沃思医生认为，恩迪科特身边最好有一位至交在场，并成为他恢复知觉时睁眼所见的第一个人。霍兰德先生便是这位朋友。我打算这就设法联系上他，向他说明原委，请他过来一趟。对于我刚才那番吩咐，霍兰德先生自然是例外。别去招惹他，不要干预他，可是——”瓦尔考中尉这一停顿意味深长，“——盯着他。盯着他，我这两位好小伙子，就像两只相安无事的猫，盯着一只出来散步又近视得厉害的老鼠。要我再重复一遍吗？”
+“我这儿，顺带说一句，是把情形往最坏处描。多半什么事都不会有。你们只会熬一个无眠的、乏味的通宵，脖颈落枕，嘴里咒骂当初自己哪根筋搭错、偏要来当警察。那么，还有一桩事，涉及一位托马斯·霍兰德先生。沃思医生认为，恩迪科特身边最好有一位至交在场，并成为他恢复知觉时睁眼所见的第一个人。霍兰德先生便是这位朋友。我打算这就设法联系上他，向他说明原委，请他过来一趟。对于我刚才那番吩咐，霍兰德先生自然是例外。别去招惹他，不要干预他，可是——”瓦尔考中尉这一停顿意味深长，“——盯着他。盯着他，我这两位好小伙子，就像两只相安无事的猫，盯着一只出来散步又近视得厉害的老鼠。要我再重复一遍吗？”
 
 “我懂您的意思了，中尉。”卡西迪说。至于汉森，他大可放心，也同样“懂”了。
 
@@ -132,7 +132,7 @@ Dr. Worth joined Lieutenant Valcour at the door.
 “All right, Doctor. I’ve told my men how things stand.” He nodded toward Cassidy and Hansen, who, on tiptoe, were vanishing into the bathroom with two chairs. “I’ve told them you’re in charge here, and that there’s not to be an unnecessary sound or move out of them.”
 
 ===Chinese===
-他推开门，几人走了进去。沃思医生的安排已一切就绪，他自己也准备歇下了。默罗护士（Nurse Murrow）已领过吩咐，一旦恩迪科特有任何恢复知觉的征兆，便去叫沃思医生。
+他推开门，几人走了进去。沃思医生的安排已一切就绪，他自己也准备歇下了。默罗护士已领过吩咐，一旦恩迪科特有任何恢复知觉的征兆，便去叫沃思医生。
 
 沃思医生走到门口，与瓦尔考中尉会合。
 
@@ -230,3 +230,12 @@ That would be Dr. Worth, she decided, going to bed. What a man! What a shining l
 A complete stillness settled gently on the house. The stillness of a grave.
 
 Yes, she thought, just exactly that—the stillness of a grave.…
+
+===Chinese===
+楼上传来一声地板的吱呀声——仅此一声。
+
+那准是沃思医生上床歇息了，她心想。多么了不起的人物！行当里何等耀眼的明灯！在某些事情上兴许略显固执，却那般气度非凡——令人钦佩——况且还是位单身汉——瞧我胡思乱想些什么！
+
+一片彻头彻尾的寂静轻轻落满整幢宅子。坟墓般的寂静。
+
+是的，她暗自想着，分毫不差——正是坟墓般的寂静。……

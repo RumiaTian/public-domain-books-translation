@@ -58,9 +58,10 @@ So Folk-might took the ring and thrust his hand through it, and took her hand, a
 "Ye Fathers, thou God of the Face, thou Earth-god, thou Warrior, bear witness that my life and my body are plighted to this woman, the Bride of the House of the Steer!"
 
 ===Chinese===
+
 于是民强接过那戒，将手穿过其中，又握住她的手，说道：
 
-「列位先祖！面之神！地神！武士（the Warrior）！请共鉴之：我之性命、我之身躯，已许此女——犍牛之宅（the House of the Steer）之新娘！」
+「列位先祖！面之神！地神！武神（the Warrior）！请共鉴之：我之性命、我之身躯，已许此女——犍牛之宅（the House of the Steer）之新娘！」
 
 ===Original===
 His face was flushed and bright as he spoke, but as his words ceased he noted how feebly her hand lay in his, and his face fell, and he gazed on her timidly. But she lay quiet, and said softly and slowly:
@@ -68,9 +69,10 @@ His face was flushed and bright as he spoke, but as his words ceased he noted ho
 "O Fathers of my kindred! O Warrior and God of the Earth! bear witness that I plight my troth to this man, to lie in his grave if I die, and in his bed if I live."
 
 ===Chinese===
+
 说话之时，他面色潮红、神采焕发；然言语既毕，他便察觉她的手何等无力地躺在自己掌中，脸色随之一黯，怯怯地望着她。她却静静地卧着，轻而缓地说道：
 
-「噫，我族之列位先祖！武士与地神啊！请共鉴之：我以此身许此人——死则同其坟茔，生则同其卧榻。」
+「噫，我族之列位先祖！武神与地神啊！请共鉴之：我以此身许此人——死则同其坟茔，生则同其卧榻。」
 
 ===Original===
 And she smiled on him again, and then closed her eyes; but opened them presently once more, and said:
@@ -88,7 +90,8 @@ Said Folk-might: "So well he did, that none might have done better. He fared in 
 She said: "Wilt thou give him this message from me, that in no wise he forget the oath which he swore upon the finger-ring as it lay on the sundial of the Garden of the Face? And say, moreover, that I am sorry that we shall part, and have between us such breadth of wildwood and mountain-neck."
 
 ===Chinese===
-民强答道：「他战得极好，无人能出其右。他在阵中厮杀，宛如我等之父、那位武士亲临：他诚然是位大首领。」
+
+民强答道：「他战得极好，无人能出其右。他在阵中厮杀，宛如我等之父、武神亲临：他诚然是位大首领。」
 
 她道：「尔可愿替我传一句话给他——千万莫要忘了他在面神之园（the Garden of the Face）日晷之上、对着那枚指环所立之誓？再告诉他，我甚憾我们将要分离，你我之间隔着如此辽阔之林莽山颈。」
 
@@ -118,7 +121,8 @@ But just over the threshold he met old Hall-ward of the House of the Steer, who 
 So men made place for Folk-might beside the War-leader, who looked upon his face, and saw that it was sober and unsmiling, but not heavy or moody with grief. So he deemed that all was as well as it might be with the Bride, and with a good heart fell to taking counsel with the others; and kindly and friendly were the redes which they held there, with no gainsaying of man by man, for the whole folk was glad at heart.
 
 ===Chinese===
-「正逢吉时，」民强道，「盖尔所言皆是真话。」说罢他便离了此屋，来到面神（Face-of-god）跟前——面神正坐于曲剑祭坛（the altar of the Crooked Sword）之前；此时众首领已用罢饭食回来，与他同坐；在座者尚有林父（Wood-father）与林习（Wood-wont）；然弓姝（Bow-may）却在日光（Sun-beam）之处——日光历经那一番惊扰之后，正于那片芳草地之上恬然歇息。
+
+「正逢吉时，」民强道，「盖尔所言皆是真话。」说罢他便离了此屋，来到面神（Face-of-god）跟前——面神正坐于弯剑祭坛（the altar of the Crooked Sword）之前；此时众首领已用罢饭食回来，与他同坐；在座者尚有林父（Wood-father）与林习（Wood-wont）；然弓娥（Bow-may）却在日光（Sun-beam）之处——日光历经那一番惊扰之后，正于那片芳草地之上恬然歇息。
 
 众人为民强在战首（the War-leader）身侧让出一席；战首观其面色，见其凝重不笑，却并未为悲愁所压、郁郁不乐。他遂以为新娘之事已是不幸中之大幸，便欣然与众计议；他们在那里所议之事，皆甚和气友善，无人彼此驳难，盖全族上下心怀欢欣。
 

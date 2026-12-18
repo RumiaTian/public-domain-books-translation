@@ -8,9 +8,10 @@
 - Second *Shite*, or the *Shite* in his second manner or apparition, Genji’s spirit appearing in a sort of glory of waves and moonlight.
 
 ===Chinese===
-- 仕手（shite），一老樵夫，实为主人公源氏（Genji）之化身显圣，作一种地方精灵之态，即须磨海滨之精魂。
+
+- 仕手（shite），一老樵夫，实为主人公光源氏（Genji）之化身显圣，作一种地方精灵之态，即须磨海滨之精魂。
 - 胁（waki），藤原氏，一好搜集民间传说的法师，正遍游灵地。
-- 后仕手（第二仕手），即以第二姿态现形的仕手，源氏之灵显现于波光月华之中。
+- 后仕手（第二仕手），即以第二姿态现形的仕手，光源氏之灵显现于波光月华之中。
 
 ### Scene I / 第一场
 
@@ -27,6 +28,7 @@ Here Genji lived, and here I shall see the young cherry,
 The tree that is so set in the tales—
 
 ===Chinese===
+
 **胁**：*（自报家门。）*
 我，藤原兴范（Fujiwara no Okinori），
 渡海自日向而来；
@@ -35,7 +37,7 @@ The tree that is so set in the tales—
 未曾拜谒伊势大神之宫；
 如今有心前去参拜，
 已先抵须磨海滨。
-源氏曾居于此，在此我将得见那株幼樱，
+光源氏曾居于此，在此我将得见那株幼樱，
 那株在物语里如此生色的树——
 
 ===Original===
@@ -47,12 +49,13 @@ There is the tree, the young cherry.[40]
 And you may be quite right about Genji’s having lived here. That blossom will flare in a moment.[41]
 
 ===Chinese===
+
 **仕手**：而我，是须磨的一个樵夫。
 我在暮色里捕鱼；
 白天捆柴煮盐。
 这里是须磨的山冈。
 那边就是那株树，那株幼樱。[40]
-您说源氏曾住在这里，或许一点不错。那花转眼间便要绽放光华。[41]
+您说光源氏曾住在这里，或许一点不错。那花转眼间便要绽放光华。[41]
 
 ===Original===
 **Waki**：I must find out what that old man knows. *（To **Shite**.）* Sir, you seem very poor, and yet you neglect your road; you stop on your way home, just to look at a flower. Is that the tree of the stories?
@@ -82,7 +85,8 @@ And you may be quite right about Genji’s having lived here. That blossom will 
 **Waki**：Yes; this is where Genji lived, and you are so old that you ought to know a lot of stories about him.
 
 ===Chinese===
-**胁**：正是；源氏当年就住在这里，您这般年长，想必知道许多关于他的故事。
+
+**胁**：正是；光源氏当年就住在这里，您这般年长，想必知道许多关于他的故事。
 
 ===Original===
 **Chorus**：*（Telling out **Genji’s** thoughts.）*
@@ -95,14 +99,15 @@ I was made esquire at twelve, with the hat. The soothsayers unrolled my glories.
 Then I was recalled to the city. I passed from office to office. I was *naidaijin* in Miwotsukushi, I was *dajodaijin* in the lands of Otome, and *daijotenno* in Fuji no Uraba; for this I was called Hikam Kimi.
 
 ===Chinese===
-**地谣**：*（道出源氏的心曲。）*
+
+**地谣**：*（道出光源氏的心曲。）*
 若把逝去的日子一一数过，
 我的衣袖也将枯槁。[42]
 往事在桐壶；
 我回到母亲那可爱的小居，
 而天皇眷爱着我。
 我十二岁便蒙授近侍之职，行加冠之礼。相者为我一一展读日后的荣华。[43] 我被称为光源氏（Hikaru Genji）。我在帚木（Hahakigi）之国任中将（chujo）。我在红叶贺（maple-feasting）之土任中将。[44] 二十五岁来到须磨，尝尽海上漂泊的愁苦，无人侍奉我的梦境，无人听我讲古老的物语。
-后来我被召还京城。官职迁转不已。我在澪标（Miwotsukushi）时任内大臣（naidaijin），在乙女（Otome）之地任太政大臣（dajodaijin），又在藤裏叶（Fuji no Uraba）时为太上天皇；因此我被称为光君（Hikam Kimi）。
+后来我被召还京城。官职迁转不已。我在澪标（Miwotsukushi）时任内大臣（naidaijin），在乙女（Otome）之地任太政大臣（dajodaijin），又在藤里叶（Fuji no Uraba）时为太上天皇；因此我被称为光君（Hikam Kimi）。
 
 ===Original===
 **Waki**：But tell me exactly where he lived. Tell me all that you know about him.
@@ -142,7 +147,8 @@ That woodman is gone in the clouds.
 **Waki**：That “woodman” was Genji himself, who was here talking live words. I will wait for the night. I will stay here to see what happens. *（Announcing his act.[45]）* Then Fujiwara no Okinori lay down and heard the waves filled with music.
 
 ===Chinese===
-**胁**：那「樵夫」正是源氏本人，方才在此说着活生生的话语。我要等待夜晚。我要留在这里看个究竟。*（自报其行。[45]）*于是藤原兴范卧下歇息，听得海涛中充满了乐音。
+
+**胁**：那「樵夫」正是光源氏本人，方才在此说着活生生的话语。我要等待夜晚。我要留在这里看个究竟。*（自报其行。[45]）*于是藤原兴范卧下歇息，听得海涛中充满了乐音。
 
 ### Scene II / 第二场
 
@@ -150,13 +156,15 @@ That woodman is gone in the clouds.
 Scene II begins with the appearance of the **Second *Shite***, that is to say, a bright apparition of **Genji** in supernatural form.
 
 ===Chinese===
-第二场以第二仕手的登场开场，也就是说，源氏以超凡之姿、焕着光华现身。
+
+第二场以后仕手（第二仕手）的登场开场，也就是说，光源氏以超凡之姿、焕着光华现身。
 
 ===Original===
 **Genji**：How beautiful this sea is! When I trod the grass here I was called “Genji the gleaming,” and now from the vaulting heaven I reach down to set a magic on mortals. I sing of the moon in this shadow, here on this sea-marge of Suma. Here I will dance Sei-kai-ha, the blue dance of the sea waves.
 
 ===Chinese===
-**源氏**：这海何其美啊！当年我踏着这里的芳草时，人称「光辉的源氏」，如今我自高天俯身而下，向凡人施下魔力。我在这片荫翳中歌唱月亮，就在这须磨的海滨。在此我要舞一曲「青海波」（Seigaiha）——那碧色的海波之舞。
+
+**光源氏**：这海何其美啊！当年我踏着这里的芳草时，人称「光辉的源氏」，如今我自高天俯身而下，向凡人施下魔力。我在这片荫翳中歌唱月亮，就在这须磨的海滨。在此我要舞一曲《青海波》（Sei-kai-ha）——那碧色的海波之舞。
 
 ===Original===
 *（And then he begins to dance.）*
@@ -205,7 +213,8 @@ But I am come down out of sky
 To put my glamour on mortals.
 
 ===Chinese===
-**源氏**：我的名字世间皆知；
+
+**光源氏**：我的名字世间皆知；
 白浪之畔曾是我的居所；
 而我如今自天而降，
 向凡人布下我的光华。
@@ -215,7 +224,8 @@ To put my glamour on mortals.
 It is like the feel of things at Suma.
 
 ===Chinese===
-**地谣**：源氏的仪容何等典雅，
+
+**地谣**：光源氏的仪容何等典雅，
 恰似须磨万物的情味。
 
 ===Original===
@@ -223,7 +233,8 @@ It is like the feel of things at Suma.
 The wind is abated.
 
 ===Chinese===
-**源氏**：*（兼指舞姿之变。）*
+
+**光源氏**：*（兼指舞姿之变。）*
 风势平息了。
 
 ===Original===
@@ -237,7 +248,8 @@ The wind is abated.
 It seems like the springtime.
 
 ===Chinese===
-**源氏**：——萦绕在澄澈的长空。
+
+**光源氏**：——萦绕在澄澈的长空。
 恍然似春日时光。
 
 ===Original===

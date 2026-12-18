@@ -14,11 +14,12 @@ Furthermore he always took Geraldine to parties and dances. Geraldine with her o
 Quite accidentally, as things of the sort happen in Harlem with its complex but interdependable social structure, he had become acquainted with a young Negro writer, who had asked him to escort a group of young writers and artists to a house-rent party. Though they had heard much of this phenomenon, none had been on the inside of one, and because of their rather polished manners and exteriors, were afraid that they might not be admitted. Proletarian Negroes are as suspicious of their more sophisticated brethren as they are of white men, and resent as keenly their intrusions into their social world. Alva had consented to act as cicerone, and, realizing that these people would be more or less free from the color prejudice exhibited by his other friends, had decided to take Emma Lou along too. He was also aware of her intellectual pretensions, and felt that she would be especially pleased to meet recognized talents and outstanding personalities. She did not have to know that these were not his regular companions, and from then on she would have no reason to feel that he was ashamed to have her meet his friends.
 
 ===Chinese===
+
 星期六傍晚。阿尔瓦催她下了工赶紧回住宅区来。他要带她去同他的几个朋友聚会。这是他头一回邀她同去任何一种社交场合。他的朋友她一个也没见过，只有布拉克斯顿例外，而那人几乎不同她讲话；阿尔瓦也从没提议过带她去任何公开或半公开的社交集会。他常带她去各家电影院，城里的也去，哈莱姆的也去；每星期至少有三个晚上，他到剧院门口接她，护送她回哈莱姆。这种时候，两人常常先去中国馆子或冷饮店，然后才回家。不过通常是去市立学院公园（City College Park），找个暗角落里的空长凳坐下搂抱亲热一番，然后各自就寝——回她的屋，或者阿尔瓦的屋。
 
 早在这些之前，埃玛·卢就提议过去跳舞或参加聚会，可阿尔瓦总有话挡回来：夏天他从不赴这类场合，他躲着它们的理由同他躲着工作的理由一模一样——因为天太热。他说，跳舞是门体力操，体力操就是干活。因此，同任何一种身体锻炼一样，天热时它是禁忌。
 
-阿尔瓦心里明白，埃玛·卢迟早会察觉他不带她到朋友中间去的真实缘由。他意识到，一个像她这样满脑子肤色的人，不出多久就会得出令他难堪的结论。他不愿冒这个险，在夏天过完之前失去她；可带她见朋友，这个险他同样冒不起，因为他太清楚了：人家会笑话他那副不成体统、专好“深色肉”（dark meat）的口味，还会当众宣布、全然不顾她的感受：“黑猫就得滚蛋。”
+阿尔瓦心里明白，埃玛·卢迟早会察觉他不带她到朋友中间去的真实缘由。他意识到，一个像她这样满脑子肤色的人，不出多久就会得出令他难堪的结论。他不愿冒这个险，在夏天过完之前失去她；可带她见朋友，这个险他同样冒不起，因为他太清楚了：人家会笑话他那副不成体统、专好“黑肉”（dark meat）的口味，还会当众宣布、全然不顾她的感受：“黑猫就得滚蛋。”
 
 再说，带去参加聚会和舞会的，从来都是杰拉尔丁。橄榄色皮肤、黑直头发的杰拉尔丁。在他假装爱着的一切人里，唯有杰拉尔丁真正在情感上、也在肉体上点燃他，是他不图钱财便拿下了的人。可埃玛·卢这边总得有个交代，而把他从这桩两难里解救出来的出路，却从最意想不到的方向冒了出来。
 
@@ -32,11 +33,12 @@ Sensing something unusual, Arline told Emma Lou that she would remove her own ma
 As she approached his room door, she heard much talk and laughter, moving her to halt and speculate whether or not she should go in. Even her unusual and high-tensioned jubilance was not powerful enough to overcome immediately her shyness and fears. Suppose these friends of Alva’s would not take kindly to her? Suppose they were like Braxton, who invariably curled his lip when he saw her, and seldom spoke even as much as a word of greeting? Suppose they were like the people who used to attend her mother’s and grandmother’s teas, club meetings and receptions, dismissing her with—“It beats me how this child of yours looks so unlike the rest of you … Are you sure it isn’t adopted.” Or suppose they were like the college youth she had known in Southern California? No, that couldn’t be. Alva would never invite her where she would not be welcome. These were his friends. And so was Braxton, but Alva said he was peculiar. There was no danger. Alva had invited her. She was here. Anyway she wasn’t so black. Hadn’t she artificially lightened her skin about four or five shades until she was almost brown? Certainly it was all right. She needn’t be a foolish ninny all her life. Thus, reassured, she knocked on the door, and felt herself trembling with excitement and internal uncertainty as Alva let her in, took her hat and coat, and proceeded to introduce her to the people in the room.
 
 ===Chinese===
+
 埃玛·卢简直顾不上照应阿琳各幕各场之间换妆换衣的工夫——她一心只想赶紧到阿尔瓦家、赴那场应许了的聚会。她的幸福圆满无缺。如今她确信阿尔瓦爱她，确信他不以此为耻，甚至压根没把她的深肤色放在心上。她从一开始就觉出，他高出那种无聊的劳什子一等，如今更是确知了。阿尔瓦爱的是她这个人本身，而且爱得这样深，连她是个“煤斗金发妞”也不介意。
 
 阿琳觉出有些不寻常，便对埃玛·卢说，散戏后她自己卸妆，好腾出时间让她打扮了去赴会。于是她整个晚上都泡在这上头，长时间坐在阿琳梳妆台前的镜子跟前，修指甲，烫马塞尔波浪，往脸上抹各式油膏和脂粉，好教她那受人鄙夷的黑不那么扎眼。最后，她穿上阿琳一件不太张扬的下午裙，动身去阿尔瓦家。
 
-走近他房门时，她听见屋里笑语喧哗，不由停住脚，盘算该不该进去。就连她这不寻常的、绷得紧紧的欢喜劲儿，也没能一下子压倒她的羞怯和惶恐。万一阿尔瓦这些朋友待她不亲善呢？万一他们像布拉克斯顿——那人一见她就撇嘴，连一句招呼都难得赏——呢？万一他们像从前出入她母亲和外祖母那些茶会、俱乐部聚会和招待会的人们，一句“我真闹不明白，你这孩子怎么长得跟你们家其他人这么不像……是不是抱养的”就把她打发了呢？又万一，他们像她在南加利福尼亚认识的那些大学生呢？不，不会的。阿尔瓦绝不会请她到不受欢迎的地方去。这些是他的朋友。布拉克斯顿也是，可阿尔瓦说他脾气古怪。没有危险。是阿尔瓦请的她。她人已经到了。再说她也没那么黑。她不是靠人工把皮肤漂亮了四五个色阶、几乎漂成了棕色了吗？自然万事妥帖。总不能一辈子当个犯傻的傻丫头。这样宽下心来，她敲了敲门。阿尔瓦开门让她进去，接过她的帽子和外套，把她一一介绍给屋里的人；她只觉自己浑身发颤，一半是兴奋，一半是心里没底。
+走近他房门时，她听见屋里笑语喧哗，不由停住脚，盘算该不该进去。就连她这不寻常的、绷得紧紧的欢喜劲儿，也没能一下子压倒她的羞怯和惶恐。万一阿尔瓦这些朋友待她不亲善呢？万一他们像布拉克斯顿——那人一见她就撇嘴，连一句招呼都难得赏——呢？万一他们像从前出入她母亲和外祖母那些茶会、俱乐部聚会和招待会的人们，一句“我真闹不明白，你这孩子怎么长得跟你们家其他人这么不像……是不是抱养的”就把她打发了呢？又万一，他们像她在南加利福尼亚认识的那些大学生呢？不，不会的。阿尔瓦绝不会请她到不受欢迎的地方去。这些是他的朋友。布拉克斯顿也是，可阿尔瓦说他脾气古怪。没有危险。是阿尔瓦请的她。她人已经到了。再说她也没那么黑。她不是靠人工把皮肤漂浅了四五个色阶、几乎漂成了棕色了吗？自然万事妥帖。总不能一辈子当个犯傻的傻丫头。这样宽下心来，她敲了敲门。阿尔瓦开门让她进去，接过她的帽子和外套，把她一一介绍给屋里的人；她只觉自己浑身发颤，一半是兴奋，一半是心里没底。
 
 ===Original===
 “Miss Morgan, meet Mr. Tony Crews. You’ve probably seen his book of poems. He’s the little jazz boy, you know.”
@@ -234,6 +236,7 @@ They drained their glasses and prepared to leave.
 ---
 
 ===Chinese===
+
 雷嘬起嘴唇，吹了声口哨。
 
 “可你似乎忘了，”托尼·克鲁斯不依，“一个男人肤色深，未必就说明他没有混血。不信瞧瞧……”
@@ -252,7 +255,7 @@ They drained their glasses and prepared to leave.
 
 “好主意，雷，”科拉应道，“阿尔瓦，再给我们来点冰激凌兑金酒。”
 
-阿尔瓦走进壁龛间去调制下一轮混合酒。托尼给手摇留声机上了发条。特鲁曼转向埃玛·卢——这半天她一直坐在那儿，被阿尔瓦搂着，只觉浑身每一块肌肉都想抽动，不知该难过还是该恼。这些话她参不透。她不明白这些人怎么坐得下去，这样不动声色地议论一桩在她看来格外惨痛的事。这个特鲁曼——她敢肯定自己认识他——满嘴高腔高调，令她厌恶透顶。她拿不准他们是不是个个都在拿她打趣。特鲁曼说话了：
+阿尔瓦走进凹室去调制下一轮混合酒。托尼给手摇留声机上了发条。特鲁曼转向埃玛·卢——这半天她一直坐在那儿，被阿尔瓦搂着，只觉浑身每一块肌肉都想抽动，不知该难过还是该恼。这些话她参不透。她不明白这些人怎么坐得下去，这样不动声色地议论一桩在她看来格外惨痛的事。这个特鲁曼——她敢肯定自己认识他——满嘴高腔高调，令她厌恶透顶。她拿不准他们是不是个个都在拿她打趣。特鲁曼说话了：
 
 “摩根小姐，你在南加利福尼亚上过学吧？”埃玛·卢这才想起在哪儿见过他。原来*这个*就是特鲁曼·沃尔特（Truman Walter），当年校园里人人唤作的那只“称霸小公鸡”。她费了好大劲才答上话来，喉咙里堵着哽咽：“上过。”特鲁曼还没来得及对她说下一句，雷朝他喊：
 
@@ -269,13 +272,15 @@ They drained their glasses and prepared to leave.
 众人一饮而尽，收拾动身。
 
 ---
+
 ===Original===
 “Ahhhh, sock it.” … “Ummmm” … Piano playing—slow, loud, and discordant, accompanied by the rhythmic sound of shuffling feet. Down a long, dark hallway to an inside room, lit by a solitary red bulb. “Oh, play it you dirty no-gooder.” … A room full of dancing couples, scarcely moving their feet, arms completely encircling one another’s bodies … cheeks being warmed by one another’s breath … eyes closed … animal ecstasy agitating their perspiring faces. There was much panting, much hip movement, much shaking of the buttocks. … “Do it twice in the same place.” … “Git off that dime.” Now somebody was singing, “I ask you very confidentially.…” “Sing it man, sing it.” … Piano treble moaning, bass rumbling like thunder. A swarm of people, motivating their bodies to express in suggestive movements the ultimate consummation of desire.
 
 The music stopped, the room was suffocatingly hot, and Emma Lou was disturbingly dizzy. She clung fast to Alva, and let the room and its occupants whirl around her. Bodies and faces glided by. Leering faces and lewd bodies. Anxious faces and angular bodies. Sad faces and obese bodies. All mixed up together. She began to wonder how such a small room could hold so many people. “Oh, play it again …” She saw the pianist now, silhouetted against the dark mahogany piano, saw him bend his long, slick-haired head, until it hung low on his chest, then lift his hands high in the air, and as quickly let them descend upon the keyboard. There was one moment of cacophony, then the long, supple fingers evolved a slow, tantalizing melody out of the deafening chaos.
 
 ===Chinese===
-“啊啊啊，狠狠奏。”……“嗯——嗯——”钢琴奏着——缓慢、响亮、不谐和，伴着脚下拖蹭出的一片节拍。沿一条又长又黑的门厅走到里屋，屋里点着一只孤零零的红灯泡。“噢，弹吧，你这下流的窝囊废。”……满屋跳舞的一对对，脚几乎不挪，胳膊把彼此的身子整个圈住……脸颊被彼此的呼吸烘热……眼睛闭着……兽性的迷醉激荡着一张张汗涔涔的脸。喘息声一片，摆胯一片，抖臀一片。……“同一个地方再来两下。”……“别钉在一毛钱上。”这会儿有人唱起来了：“我悄悄地问你一句……”……“唱吧伙计，唱吧。”……钢琴高音呜咽，低音滚得像雷。一大群人，扭动身体，用充满暗示的动作，把欲望的终局一招一式演出来。
+
+“啊啊啊，狠狠奏。”……“嗯——嗯——”钢琴奏着——缓慢、响亮、不谐和，伴着脚下拖蹭出的一片节拍。沿一条又长又黑的门厅走到里屋，屋里点着一只孤零零的红灯泡。“噢，弹吧，你这下流的窝囊废。”……满屋跳舞的一对对，脚几乎不挪，胳膊把彼此的身子整个圈住……脸颊被彼此的呼吸烘热……眼睛闭着……兽性的迷醉激荡着一张张汗涔涔的脸。喘息声一片，摆胯一片，抖臀一片……“同一个地方再来两下。”……“别钉在一毛钱上。”这会儿有人唱起来了：“我悄悄地问你一句……”……“唱吧伙计，唱吧。”……钢琴高音呜咽，低音滚得像雷。一大群人，扭动身体，用充满暗示的动作，把欲望的终局一招一式演出来。
 
 乐声一停，屋里热得窒息，埃玛·卢晕得心慌。她死死贴住阿尔瓦，任那间屋子和屋里的人围着她打转。一具具身体、一张张脸滑过去。淫荡的脸，下流的身子。焦灼的脸，嶙峋的身子。悲苦的脸，臃肿的身子。全都搅作一处。她开始纳闷，这么小一间屋子，怎么盛得下这么多人。“噢，再奏一遍……”她这才看清那个弹钢琴的：深色红木钢琴衬出他的剪影。她看他那颗抹得油亮的长脑袋垂下去，直垂到胸口，然后双手高高扬起，又倏地砸落琴键。刹那间一片刺耳的嘈杂，随后，那双修长柔韧的手指从震耳的混沌里，抽出一条缓慢撩人的旋律。
 
@@ -335,6 +340,7 @@ Alva seemed the most unemotional one in the crowd. Paul the most detached. “Lo
 “Afraid of what? Come on, snap out of it! You need another drink.” He pulled her up from the settee and led her through the crowded room down the long narrow dark hallway to the more crowded kitchen.
 
 ===Chinese===
+
 音乐总算停了，阿尔瓦领埃玛·卢到窗边一张长椅上——他这一伙人霸下的地盘。人人兴高采烈，说起话来却都压着嗓门，近乎肃穆。
 
 “这景象妙不妙？”特鲁曼的眼睛里烧着兴致和激动。连托尼·克鲁斯也一反常态地机警。
@@ -347,11 +353,11 @@ Alva seemed the most unemotional one in the crowd. Paul the most detached. “Lo
 
 “有什么不行？你们冒充白人的还少吗。”众人大笑，随即把兴趣转回聚会。科拉正在说话：
 
-“看见那个穿粉红的姑娘没有——脸上带疤的那个——跟她跳舞的是那个又高又瘦的独臂男人？她这不是把旧账全摔他脸上了？”
+“看见那个穿粉红的姑娘没有——脸上带疤的那个——跟她跳舞的是那个又高又瘦的独臂男人？她可真豁得出去往他身上蹭啊！”
 
 “看见了，”托尼承认，“可她比起那个墨西哥人模样的姑娘还差着呢。那姑娘准是在开罗出生的。”
 
-“哎——还有那边那个黑家伙，看着真带劲，左边隔两把椅子那个；他是要把那女人憋死吗？”特鲁曼兴奋地问。
+“哎——还有那边那个黑仔，看着真带劲，左边隔两把椅子那个；他是要把那女人憋死吗？”特鲁曼兴奋地问。
 
 “要我说，她倒挺受用，”保罗答完，又点上一支烟。
 
@@ -432,15 +438,16 @@ This is a pretty mess, thought Emma Lou. Yet she found herself unable to think o
 Funny people, his friends. Come to think of it they were all very much different from anyone else she had ever known. They were all so, so—she sought for a descriptive word, but could think of nothing save that revolting, “Oh, sock it,” she had heard on first entering the apartment where the house-rent party had been held.
 
 ===Chinese===
+
 埃玛·卢睁圆眼睛，张开了嘴。这女人说的是什么呀？“我想我不明白。”
 
 老太婆答得飞快：“没什么好明白的，就一条：你给我从我家搬出去。我这儿容不得这路勾当。清天白日一大早，一个女人醉成那样，还是让男人抱进来的！嗬，我惊得差点没背过气去。”
 
 埃玛·卢总算开始明白了。显见得她进门时房东太太看见了，多半也看见阿尔瓦把她抱进房，说不定还在门外听了墙根。她又开口了：
 
-“你必须搬。你的房钱这星期三到期。给你三天另找住处，这三天里头，我也还要你行止像个淑女。成什么体统！”她气啉啉吐出这句，昂首阔步出了屋。
+“你必须搬。你的房钱这星期三到期。给你三天另找住处，这三天里头，我也还要你行止像个淑女。成什么体统！”她气咻咻吐出这句，昂首阔步出了屋。
 
-这下可遭了，埃玛·卢想。可她发觉自己既想不了、也做不了什么。这副委靡劲儿让她发愁。眼看要被一个怒气冲冲的房东太太扫地出门，她能做的，居然只是坐在床沿上想——也许我该服一剂泻盐。一时之间她忘了今天是星期天，竟盘算起离上工的钟点还有多久。她惊讶地发现，现在还是上午不早不早的时辰。她怎么也得是四点半或五点以后才上的床，却仿佛已经睡了几个钟头。她觉得自己像被什么阴毒的药水摆布了许久的人。她是被下了药吗？脑袋还在突突地跳，五脏六腑烧着，舌头肿着，嘴唇皴裂发烫。她开始悲叹自己的身体状况，甚至责骂起自己和阿尔瓦昨夜的荒唐来。
+这下可遭了，埃玛·卢想。可她发觉自己既想不了、也做不了什么。这副委靡劲儿让她发愁。眼看要被一个怒气冲冲的房东太太扫地出门，她能做的，居然只是坐在床沿上想——也许我该服一剂泻盐。一时之间她忘了今天是星期天，竟盘算起离上工的钟点还有多久。她惊讶地发现，现在还是上午挺早的时辰。她怎么也得是四点半或五点以后才上的床，却仿佛已经睡了几个钟头。她觉得自己像被什么阴毒的药水摆布了许久的人。她是被下了药吗？脑袋还在突突地跳，五脏六腑烧着，舌头肿着，嘴唇皴裂发烫。她开始悲叹自己的身体状况，甚至责骂起自己和阿尔瓦昨夜的荒唐来。
 
 他这帮朋友，都是些怪人。细想起来，他们同她认得的所有人都不一样，全都是那么、那么——她想找个词形容，脑子里却只蹦出初进那间开交租会的公寓时听见的那句不堪的话：“噢，狠狠奏。”
 
@@ -476,6 +483,7 @@ Emma Lou had had to admit that this sounded logical, if illegal. Yet she hadn’
 “Hell, no. The only thing the law bothers niggers about is for stealing, murdering, or chasing white women, and as long as they don’t steal from or murder ofays, the law ain’t none too particular about bothering them. The only time they act about bigamy is when one of the wives squawk, and they hardly ever do that. They’re only too glad to see the old man get married again—then they can do likewise, without spending lots of time on lawyers and courthouse red tape.”
 
 ===Chinese===
+
 到这时她还没能对他发过火。阿尔瓦从不无谓地争辩或抗议。埃玛·卢虽然没察觉，他用的法子更细。他保住一切局面主导权的手段，既有手腕又老到；比方说，她当初是怎么开始给他钱的，她自己始终没弄明白。他肯定没开口讨过。只是过了一些时候，这事显得再自然不过，她也就做了，心甘情愿，不问缘由。两人关系的伦理一面从没让她操过心。她知足，她快乐——至少她占有着一样似乎能给她快乐的东西。她难得担心阿尔瓦对她不忠；她若问起这类事，他就装没听见，把话岔开。唯一看得见的身体反应，是眼睛微微一眯，仿佛在忍着什么内伤的痛，不让自己皱出眉来。
 
 有一回她提起结婚，阿尔瓦对她说，婚礼在他看来纯属浪费时间，把她吓了一跳。他结过两次婚，而且娶第二位之前，连同第一位离婚的手续都懒得办。听了这话，埃玛·卢便撺掇他多讲讲这些婚姻试验，哄了几句，他讲了，讲得极其漠然、极其粗略，像在转述别人的经历。他说他对第一位妻子倒真是爱过的，可她天生是个一妻多夫的女人，他只得退位，把她交还给大众。按阿尔瓦的说法，她的虚荣同布拉克斯顿不相上下，骨子里也离不得奉承。一天三顿正经饭她可以不吃，她那一营甜嘴蜜舌的仰慕者却一天也少不得——人人抢着在恭维话上压倒对方。一个男人永远满足不了她，倒不是说她肉欲反常、算个慕男狂，而是她要的是众星捧月，围着的男人越多，捧她的目光越多。只是她始终没能叫阿尔瓦相信，她那一营仰慕者个个都是柏拉图式的。“黑鬼这种人我太了解了，”阿尔瓦对埃玛·卢一锤定音，“所以我告诉她，她只能走，她就走了。”
@@ -486,11 +494,11 @@ Emma Lou had had to admit that this sounded logical, if illegal. Yet she hadn’
 
 “可她人在哪儿？”埃玛·卢当时问，“再说，你喝醉着、又已经有了一个妻子，他们怎么还让你结婚？”
 
-阿尔瓦耸了耸肩。“她在哪儿我不知道。那天从她房里出来，我就再没见过她。我打发布拉克斯顿上去同她谈过。好像她那阵子也醉着。所以说，实在无所谓。至于离婚嘛，就在这哈莱姆，我认识的“黑桃”多的是，想什么时候结婚就什么时候结。要是你非结不可，手里又已经有一个，再弄一个根本不用走那些官样文章，那谁他妈还费那个劲去离婚？”
+阿尔瓦耸了耸肩。“她在哪儿我不知道。那天从她房里出来，我就再没见过她。我打发布拉克斯顿上去同她谈过。好像她那阵子也醉着。所以说，实在无所谓。至于离婚嘛，就在这哈莱姆，我认识的‘黑桃’多的是，想什么时候结婚就什么时候结。要是你非结不可，手里又已经有一个，再弄一个根本不用走那些官样文章，那谁他妈还费那个劲去离婚？”
 
 埃玛·卢只得承认，这话听着在理，虽说违法。可她并没有被说服。“可是，”她坚持道，“他们不会查到你，判你重婚罪？”
 
-“见鬼，不会。法律肯为黑人操心的事，只有偷东西、杀人和追白女人；只要不偷白鬼、不杀白鬼，法律才懒得较真。重婚这事儿，只有老婆嚷起来他们才动一动，可老婆们几乎从不嚷。老头子再娶，她们高兴还来不及呢——这样一来她们也可以照办，省得在律师和法院的官样文章上耗大把工夫。”
+“见鬼，不会。法律肯为黑鬼操心的事，只有偷东西、杀人和追白女人；只要不偷白鬼、不杀白鬼，法律才懒得较真。重婚这事儿，只有老婆嚷起来他们才动一动，可老婆们几乎从不嚷。老头子再娶，她们高兴还来不及呢——这样一来她们也可以照办，省得在律师和法院的官样文章上耗大把工夫。”
 
 ===Original===
 This, and other things which Emma Lou had elicited from Alva, had convinced her that he was undoubtedly the most interesting person she had ever met. What added to this was the strange fact that he seemed somewhat cultured despite his admitted unorganized and haphazard early training. On being questioned, he advanced the theory that perhaps this was due to his long period of service as waiter and valet to socially prominent white people. Many Negroes, he had explained, even of the “dicty” variety, had obtained their savoir faire and knowledge of the social niceties in this manner.
@@ -504,15 +512,17 @@ Her head ached no longer, but her body was still lethargic. Alva, Alva, Alva. Co
 ---
 
 ===Chinese===
+
 这些，再加上埃玛·卢从阿尔瓦嘴里套出来的别的种种，使她确信，他毫无疑问是她平生遇上的最有意思的人。更奇的是，他早年所受的调教，按他自己的说法，既无章法又随波逐流，人却透着几分教养。被问起时，他提出一套理论：这也许要归功于他长年给上流社会的白人当侍者和贴身男仆。他解释说，许多黑人——连那些“体面人”在内——那份处世圆融（savoir faire）和社交分寸的学问，都是这么到手的。
 
-埃玛·卢躺在床上，回想两人一起进行过的许多次谈话，多半是在市立学院公园的一条长凳上，或在阿尔瓦的屋里。只要有足够的金酒助兴，阿尔瓦能讲出许多自己一生的故事，把各色境遇讲得活龙活现，听得她入了迷。遇到好听众，他爱怀旧；遇到好谈客，她爱听。阿尔瓦常说，巴不得有人把他的一生写成小说。也许正为这个，他才结交这帮舞文弄墨的人。……再说，这种单方面的倾谈之交，似乎也把两人的肉体纽带越系越紧。它让埃玛·卢在阿尔瓦嘴里更可口，也让阿尔瓦在埃玛·卢眼里更添传奇的光彩。
+埃玛·卢躺在床上，回想两人一起进行过的许多次谈话，多半是在市立学院公园的一条长凳上，或在阿尔瓦的屋里。只要有足够的金酒助兴，阿尔瓦能讲出许多自己一生的故事，把各色境遇讲得活龙活现，听得她入了迷。遇到好听众，他爱怀旧；遇到好谈客，她爱听。阿尔瓦常说，巴不得有人把他的一生写成小说。也许正为这个，他才结交这帮舞文弄墨的人……再说，这种单方面的倾谈之交，似乎也把两人的肉体纽带越系越紧。它让埃玛·卢在阿尔瓦嘴里更可口，也让阿尔瓦在埃玛·卢眼里更添传奇的光彩。
 
 可她这不是在痴想吗，眼下该愁的是往哪儿搬。这地方她反正住不成了，哪怕老太婆回心转意，再赏她一次做体面人的机会。不知怎么，她觉得自己受了侮辱，而且头一遭，对这嚼鼻烟的老泼妇起了火。
 
 她的头不再疼了，身子还是懒懒的。阿尔瓦，阿尔瓦，阿尔瓦。她就再想不了别的了吗？假如她从床上坐直身子——假如她同阿尔瓦同居呢？两人可以租一小套公寓，日日夜夜守在一处。想到这里她立刻浑身是劲。头疼忘了个干净。下床，套上浴袍，沿门厅奔浴室去。连冲个快澡都显得又慢又磨人，她急着要上街给阿尔瓦打电话，好把新计划告诉他，急得差点忘了往脸上抹那必不可少、雷打不动的漂白霜。结果是，忘了用柠檬汁涮一涮脸和手。
 
 ---
+
 ===Original===
 Alva had lost all patience with Braxton, and profanely told him so. No matter what his condition, Braxton would not work. He seemed to believe that because he was handsome, and because he was Braxton, he shouldn’t have to work. He graced the world with his presence. Therefore, it should pay him. “A thing of beauty is joy forever,” and should be sustained by a communal larder. Alva tried to show him that such a larder didn’t exist, that one either worked or hustled.
 
@@ -521,9 +531,10 @@ But as Alva had explained to Emma Lou, Braxton wouldn’t work, and as a hustler
 Now, as Alva told Emma Lou, this was a distinct handicap to one who wished to be a hustler, and live by one’s wits off the bounty of others. And the competition was too keen in a place like Harlem, where the adaptability to city ways sometimes took strange and devious turns, for a bungler to have much success. Alva realized this, if Braxton didn’t, and tried to tell him so, but Braxton wouldn’t listen. He felt that Alva was merely being envious—the fact that Alva had more suits than he, and that Alva always had clean shirts, liquor money and room rent, and, that Alva could continue to have these things, despite the fact that he had decided to quit work during the hot weather, meant nothing to Braxton at all. He had facial and physical perfection, a magnetic body and much sex appeal. Ergo, he was a master.
 
 ===Chinese===
+
 阿尔瓦对布拉克斯顿的耐心耗了个干净，还连咒带骂地对他明说了。无论境况如何，布拉克斯顿就是不干活。他似乎认定，凭他这张脸，凭他是布拉克斯顿，他就该免于劳作。他的驾临是给世界增辉。所以，世界理应供养他。“美的事物是永恒的喜悦，”就该由公共食橱来养着。阿尔瓦试图让他明白，这样的食橱并不存在，人要么做工，要么去“混”。
 
-可是，正如阿尔瓦对埃玛·卢解释的，布拉克斯顿不肯做工，论“混”，他又是个不折不扣的失败者。赌，他赌不赢；偷，他没机会；从女人手里弄钱，他的自大又总是坏事。他想当然地以为，他一句话出口，谁的钱包都该听他调遣；他的美貌加风度，是没人招架得住的组合。各宗各派、各色人等有句老生常谈：人心里怎么看自己，自己就是怎样——可惜布拉克斯顿这副肉身，没有力量长成他想象所要造就的那个人。比如他一口咬定，自己是鲁道夫·瓦伦蒂诺（Rudolph Valentino）的青铜复制品。那位遗憾谢世的银幕情圣，他能找来的照片，他不是贴到墙上，就是贴到自己的物件上。偶像的玉照之所以没能占满整面墙，唯一的缘故是阿尔瓦嫌这套摩登郎君的仪式不像话。布拉克斯顿处处效法他这位银幕师父，在银幕上看熟了他的每一个姿势，回到家便站在镜子前，操练鲁迪的身段和表情。说来也怪，两人之间确有几分相像，尤其是布拉克斯顿突然站到屋子中央、即兴模仿他的鲁迪调情或克敌的当口。平日里，布拉克斯顿昂头的角度也同鲁迪一般无二，连怎样微笑、怎样使眼色迷人也学了个十足。可惜他的魅力斧凿痕迹太重，手法又太笨拙。他几乎能把任何人吸到身边，可那些人准会像来时一样突然脱缰而去。他撩得来，却留不住。
+可是，正如阿尔瓦对埃玛·卢解释的，布拉克斯顿不肯做工，论“混”，他又是个不折不扣的失败者。赌，他赌不赢；偷，他没机会；从女人手里弄钱，他的自大又总是坏事。他想当然地以为，他一句话出口，谁的钱包都该听他调遣；他的美貌加风度，是没人招架得住的组合。各宗各派、各色人等有句老生常谈：人心里怎么看自己，自己就是怎样——可惜布拉克斯顿这副肉身，没有力量长成他想象所要造就的那个人。比如他一口咬定，自己是鲁道夫·瓦伦蒂诺（Rudolph Valentino）的金棕色复制品。那位遗憾谢世的银幕情圣，他能找来的照片，他不是贴到墙上，就是贴到自己的物件上。偶像的玉照之所以没能占满整面墙，唯一的缘故是阿尔瓦嫌这套摩登郎君的仪式不像话。布拉克斯顿处处效法他这位银幕师父，在银幕上看熟了他的每一个姿势，回到家便站在镜子前，操练鲁迪的身段和表情。说来也怪，两人之间确有几分相像，尤其是布拉克斯顿突然站到屋子中央、即兴模仿他的鲁迪调情或克敌的当口。平日里，布拉克斯顿昂头的角度也同鲁迪一般无二，连怎样微笑、怎样使眼色迷人也学了个十足。可惜他的魅力斧凿痕迹太重，手法又太笨拙。他几乎能把任何人吸到身边，可那些人准会像来时一样突然脱缰而去。他撩得来，却留不住。
 
 如今，正如阿尔瓦告诉埃玛·卢的，对一个想靠“混”吃饭、凭心机吃别人慷慨的人来说，这是明摆着的短板。何况在哈莱姆这么个地方，竞争太激烈——城里人的路数在这里有时会拐出些古怪而迂回的弯——笨手笨脚的人混不出多大名堂。这一点阿尔瓦明白，布拉克斯顿不明白；阿尔瓦试图点醒他，他偏不听。他觉得阿尔瓦无非是眼红——阿尔瓦西装比他多，永远有干净衬衫、酒钱和房钱，而且大热天里打定主意歇工，这些东西还照旧不缺；这些在布拉克斯顿心里统统不算数。他脸盘身段十全十美，身体自带磁力，性感十足。所以，他是位大爷。
 
@@ -551,11 +562,12 @@ No, there was nothing he could do, and there was no sense in working in the summ
 First, he got him a girl, or rather steered him in the direction of one who seemed to be a good bet. She was. And as usual, Braxton had little trouble in attracting her to him. She was a simple-minded oversexed little being from a small town in Central Virginia, new to Harlem, and had hitherto always lived in her hometown where she had been employed since her twelfth year as maid-of-all-work to a wealthy white family. For four years, she had been her master’s concubine, and probably would have continued in that capacity for an unspecified length of time, had not the mistress of the house decided that after all it might not be good for her two adolescent sons to become aware of their father’s philandering. She had had to accept it. Most of the women of her generation and in her circle had done likewise. But these were the post world war days of modernity … and, well, it just wasn’t being done, what with the growing intelligence of the “darkies,” and the increased sophistication of the children.
 
 ===Chinese===
+
 后来他玩起了“数字”彩票，把两角五、五角的硬币押在一个三位数上，天天焦急地研读清算所的日报表，看自己押得对不对。阿尔瓦也一直玩“数字”，而且总有办法稳站在庄家前头；布拉克斯顿呢，不出所料，“中”了两三回，便为彩头兴奋起来，开始一天往同一个数上押两三美元、甚至五美元。这样孤注一掷，既不科学观察，也不细加演算，很快把他甩到了局的后头，赢来的钱转眼散尽，只好彻底收手。
 
 阿尔瓦歇了夏天的工。他振振有词：三伏天里站在蒸汽熨烫机后面，实在太热；别的合意活计又没有。去纽约那几家肯用有色小伙子的旅馆当行李员，钟点太长，班次零碎。钱又给得不多，他也不愿靠赏钱吃饭。开电梯他是断然不干的——一个月撑死六十或六十五美元，还得这个礼拜上夜班、从六点上到八点，下个礼拜换白班，轮着倒。在厂房大楼里开电梯，太要技术、太要耐心、也太费力气。各家批发行敞着的发货员位置，也可作如是观。至于勤杂工，抡拖把，那自然不能指望他。擦皮鞋更提也不用提。剩下的什么都没有。他无一技之长，只会熨衣。从前跟一位满师裁缝当过学徒，但他宁可忘掉那段。
 
-是的，他什么也干不了，夏天做工也没有道理。他从没在夏天做过工；至少，住到纽约以后没有——所以他看不出如今凭什么要做。再说，他那点薪水还不够付酒账；而他的饭钱、房钱、洗衣钱、衣裳钱另有来路——那何不索性歇工，把这些来路开发到满负荷？今年光景比哪年都好。他衣裳更多了，“数字”中得比哪年都勤，赢了一份价值可观的棒球竞猜，而且除了埃玛·卢，春秋两季还结下了许多别的有利可图的关系。他闲得起，可他养不起布拉克斯顿——或者说，他不肯养。不过他待他也算够意思，没把他一脚踹到街上去。总得先给他安排点什么，他对埃玛·卢说。于是阿尔瓦动手安排。
+是的，他什么也干不了，夏天做工也没有道理。他从没在夏天做过工；至少，住到纽约以后没有——所以他看不出如今凭什么要做。再说，他那点薪水还不够付酒账；而他的饭钱、房钱、洗衣钱、衣裳钱另有来路——那何不索性歇工，把这些来路开发到满负荷？今年光景比哪年都好。他衣裳更多了，“数字”中得比哪年都勤，赢了一份价值可观的棒球竞猜，而且除了埃玛·卢，冬春两季还结下了许多别的有利可图的关系。他闲得起，可他养不起布拉克斯顿——或者说，他不肯养。不过他待他也算够意思，没把他一脚踹到街上去。总得先给他安排点什么，他对埃玛·卢说。于是阿尔瓦动手安排。
 
 头一件事，他给他弄了个姑娘，不如说，是把他往一个看着稳赚的姑娘那儿引。那姑娘果然稳赚。而布拉克斯顿照例不费什么事就把她吸到了身边。她是弗吉尼亚中部一个小镇上来的，头脑简单、欲念旺盛的小东西，新来哈莱姆；此前一直住在老家，从十二岁起给一户有钱的白人人家当打杂女仆。有四年，她是男主人的外室，若不是女主人后来拿定主意，觉得让两个半大的儿子察觉父亲的拈花惹草终究不妥，她多半还会这样一直当下去，当到哪年哪月没个准。女主人此前只得认了。她那一辈、她那个圈子的女人，多半都认了。可如今是战后摩登的新时代了……再说，这规矩行不通了：“黑仔们”越来越精明，孩子们也越来越懂事。
 
@@ -583,11 +595,12 @@ But as ever, he was insistent upon being perverse. His old swank and swagger was
 Anise finally revolted when Braxton took another girl to a dance on her money. He had done this many times before, but she hadn’t known about it. She wouldn’t have known about it this time if he hadn’t told her. He often did things like that. Thought it made him more desirable. Despite her simple-mindedness, Anise had spunk. She didn’t like to quarrel, but she wasn’t going to let anyone make a fool out of her, so, the next week after the heartbreaking incident, she had moved and left no forwarding address. It was presumed that she had gone downtown to live in the apartment of the woman for whom she worked. Braxton seemed unconcerned about her disappearance, and continued his peacock-like march for some time, with feathers unruffled, even by frequent trips to the pawnshop. But a peacock can hardly preen an unplumaged body, and, though Braxton continued to strut, in a few weeks after the break, he was only a sad semblance of his former self.
 
 ===Chinese===
+
 阿妮丝很快就有了一大批“男朋友”，同他们各有各的深浅。可为了布拉克斯顿，她心甘情愿把这些人一股脑儿丢了；而且，十足一个乡下傻姑娘，还指望他也同样丢掉他那批“女朋友”。哈莱姆那些脚踏两只船的“甜爹”（sugar daddy），她风闻得多了；这门本事她自己也是熟手——她对那位男东家就从来没怎么忠实过——可她偏偏觉得这一回不一样：只要她自己肯规规矩矩，她的郎君也该照办。
 
 阿尔瓦注意到阿妮丝和布拉克斯顿之间进展神速，不由得为自己得意。两人成天黏在一处；阿妮丝在家乡就惯于让“男朋友”们分润些“老板老爷的赏钱”，很快便开始塞给布拉克斯顿些零钱度日。接着她包下了他那半份房租，不出三个星期，用阿尔瓦的话说，已经“把布拉克斯顿当王爷供奉”了。
 
-可他一如既往，偏要走邪路。旧日那副昂首阔步的派头又端了出来。多数衣裳从当铺里赎了回来，他招摇过市，沿着大道一路炫过去，身边是撩人的阿妮丝，一身行头从东家的库房里借来。这尊瓦伦蒂诺青铜复制品，按哈莱姆弹子房小开的行话，已经“出落得十拿九稳”。世界是他的。世界里有一瓶酒，他只需塞上塞子看牢便是。可布拉克斯顿从来不是把什么看牢的人。他就是有天大的本事把整个宇宙抓到手，也关它不住——不出几日他就会撇下它，再去找两个同它一样的。因此，布拉克斯顿要昏头，是意料中事。他昏了，昏得蓄意而恶毒。阿妮丝既然为他疯成那样，他便想象天下女人都该照她的样子办；一个阿妮丝哪比得上两三个来得又惬意又进账。于是他发起一场征讨，把阿妮丝的钱大把大把充作军费。阿尔瓦吵过，阿妮丝威胁过，布拉克斯顿照旧四处开辟、四处开销。
+可他一如既往，偏要走邪路。旧日那副昂首阔步的派头又端了出来。多数衣裳从当铺里赎了回来，他招摇过市，沿着大道一路炫过去，身边是撩人的阿妮丝，一身行头从东家的库房里借来。这尊瓦伦蒂诺青铜复制品，按哈莱姆弹子房小开的行话，已经“出落得十拿九稳”。世界是他的。他把世界装进了瓶子，只需塞上塞子看牢便是。可布拉克斯顿从来不是把什么看牢的人。他就是有天大的本事把整个宇宙抓到手，也关它不住——不出几日他就会撇下它，再去找两个同它一样的。因此，布拉克斯顿要昏头，是意料中事。他昏了，昏得蓄意而恶毒。阿妮丝既然为他疯成那样，他便想象天下女人都该照她的样子办；一个阿妮丝哪比得上两三个来得又惬意又进账。于是他发起一场征讨，把阿妮丝的钱大把大把充作军费。阿尔瓦吵过，阿妮丝威胁过，布拉克斯顿照旧四处开辟、四处开销。
 
 布拉克斯顿拿她的钱带另一个姑娘去跳舞，阿妮丝终于反了。这种事他先前干过许多回，只是她不知道。这一回要不是他自己说漏了嘴，她照样不会知道。他就爱干这种事，觉得这样自己更抢手。阿妮丝别看头脑简单，有的是血性。她不爱吵架，可也决不肯让人当傻子耍。于是，在那桩伤心事后的下一个星期，她搬了家，没留转发地址。据猜，她是下城住到她东家那位女人的公寓里去了。布拉克斯顿对她的消失似乎无动于衷，孔雀开屏似的招摇又持续了一阵，羽毛一丝不乱——连一趟趟跑当铺都没能吹乱。可拔光了毛的孔雀，还怎么开屏？布拉克斯顿虽照旧昂首阔步，决裂后不出几个星期，就只剩昔日自己的一个凄凉影子了。
 
@@ -652,6 +665,7 @@ Without untoward incident Emma Lou and Alva found the seats he had reserved. The
 First, a movie was shown while the organ played mournful jazz. About one o’clock the midnight revue went on. The curtain went up on the customary chorus ensemble singing the customary, “Hello, we’re glad to be here, we’re going to please you” opening song. This was followed by the usual song and dance team, a blues singer, a lady Charleston dancer, and two black faced comedians. Each would have his turn, then begin all over again, aided frequently by the energetic and noisy chorus, which somehow managed to appear upon the stage almost naked in the first scene, and keep getting more and more naked as the evening progressed.
 
 ===Chinese===
+
 阿尔瓦要带埃玛·卢去拉法耶特剧院（Lafayette Theater）看午夜场。他趁她下工时来接她，两人乘地铁回住宅区。车上一路攀谈，对着彼此的耳朵喊，想让话音盖过地下铁道的轰鸣。
 
 “新家喜欢吗？”阿尔瓦喊道。她两天前搬的家，他还没见过。
@@ -676,7 +690,7 @@ First, a movie was shown while the organ played mournful jazz. About one o’clo
 
 埃玛·卢和阿尔瓦没费什么周折就找到了他订的座位。剧院里一片喧闹，人来人往，黑黢黢的过道里跌跌撞撞。人们动不动就离座，嘱咐同伴看好位子；转眼位子就被别人占了，任凭人家没好气、有时还带火药味的一句“这座有人”。等原主回来，又是一场新口角。这类事频繁到这个地步：观众席的四面八方仿佛自动上演着连台争吵。人们又永远在找人、找什么东西，永远往黑暗里张望，打着暗号口哨，喊着简、吉姆、皮特、比尔的名字。每条过道口，楼上楼下，人都挤成了实心的一团，嘟嘟囔囔、叽叽喳喳的一团，胳膊肘拱着邻座，咒骂院方，踮起脚尖搜寻空着的囫囵座位——囫囵，因为剧院里其余的座位仿佛张张都是坏的。小贩在过道里跑上跑下地喊：“冰激凌、花生、口香糖、糖果。”人们朝他们嘘，要什么的都有。一班少得可怜的引座员低效地领着人从这条过道上去、那条下来，去找他们那号称订好的座位；一名孤零零的消防员依照消防法的规定，奋不顾身地想让过道保持畅通。好一片乌烟瘴气、乱作一团的景象。
 
-先放一场电影，风琴伴奏着哀婉的爵士。一点钟左右，午夜时事讽刺剧开演。大幕升起，照例是合唱队全体亮相，唱着照例的那支开场曲：“你们好，我们很高兴来到这里，我们一定让各位尽兴。”接下来照例是歌舞搭档、一位布鲁斯歌手、一位查尔斯顿舞女，加两个涂黑脸的滑稽演员。轮番各显一遍身手，再从头来过，其间常常得力于那班精力旺盛、吵吵嚷嚷的合唱队——这班人马不知怎么总有本事在第一场就半裸着上台，而且随着夜色加深，越脱越少。
+先放一场电影，风琴伴奏着哀婉的爵士。一点钟左右，午夜时事讽刺剧开演。大幕升起，照例是合唱队全体亮相，唱着照例的那支开场曲：“你们好，我们很高兴来到这里，我们一定让各位尽兴。”接下来照例是歌舞搭档、一位布鲁斯歌手、一位查尔斯顿舞女，加两个涂黑脸的滑稽演员。轮番各显一遍身手，再从头来过，其间常常得力于那班精力旺盛、吵吵嚷嚷的合唱队——这班人马不知怎么总有本事在第一场就半裸着上台，而且随着夜色加深，越穿越少。
 
 ===Original===
 Emma Lou had been to the Lafayette before with John and had been shocked by the scantily clad women and obscene skits. The only difference that she could see in this particular revue was that the performers were more bawdy and more boisterous. And she had never been in or seen such an audience. There was as much, if not more, activity in the orchestra and box seats than there was on the stage. It was hard to tell whether the cast was before or behind the proscenium arch. There seemed to be a veritable contest going on between the paid performers and their paying audience, and Emma Lou found the spontaneous monkey shines and utterances of those around her much more amusing than the stereotyped antics of the hired performers on the stage.
@@ -702,6 +716,7 @@ But she gets there, yes my Lord.
 Emma Lou was burning up with indignation. So color-conscious had she become that any time someone mentioned or joked about skin color, she immediately imagined that they were referring to her. Now she even felt that all the people near by were looking at her and that their laughs were at her expense. She remained silent throughout the rest of the performance, averting her eyes from the stage and trying hard not to say anything to Alva before they left the theater. After what seemed an eternity, the finale screamed its goodbye at the audience, and Alva escorted her out into Seventh Avenue.
 
 ===Chinese===
+
 埃玛·卢从前同约翰来过拉法耶特，就为那些半裸的女人和下流的小品惊过一回。这一台戏在她眼里唯一的不同，是演员们更荤、更闹。而这样的观众，她从来没有置身其中，也没有见识过。正厅前排和包厢里的动静，比起台上不遑多让，甚至有过之。演员班底到底在台前还是台后，简直分不清。拿钱的艺人同付钱的观众之间，俨然赛着一场热闹，而埃玛·卢发觉，身边这些人即兴的耍宝和叫喊，比台上雇来的艺员那套刻板的把戏逗人多了。
 
 她惊讶地发现自己竟真的看得快活，转念一想，经过那场交租会，还有什么她受不了的。想想看，有人把自家公寓向公众开放，谁出得起那二十五分钱就放谁进门！想想看，有人真去赶那种疯人院里的酒神会！
@@ -710,9 +725,9 @@ Emma Lou was burning up with indignation. So color-conscious had she become that
 
 “他们那儿除了白净的合唱队姑娘，就没有别的了吗？”
 
-阿尔瓦装出一副全神贯注盯着台上戏文的样子。也是巧，正在这个当口，那对涂黑脸的滑稽演员里的一个讲了个含义下流的笑话，惹得满场哄堂。过了一会儿，埃玛·卢发觉自己也笑了。这两个滑稽演员是逗，不管你对老一套偏见多深。看来幽默除了出其不意，还有别的灵药。接着，一个活脱脱托普西（Topsy，《汤姆叔叔的小屋》里的小黑丫头）模样的姑娘，踩着《爱尔兰准是天堂，因为我母亲是从那儿来的》的曲调滑上了台。她不但用软木炭把皮肤涂得乌黑，还戴了一顶毛茸茸的卷假发。嘴唇抹得血红——口红把厚嘴唇衬得愈发厚了。她的到场掀起一阵骚动。戏里人人义愤填膺，这样货色竟敢闯他们的派对。她打算往人群里几个月人身边凑。正经角色只把脸一转，就把她打发了。两个滑稽演员借题大闹，把她推来搡去，最后吵了个天翻地覆，因为彼此咬定是她。收场是两人商定，在《再见，黑鸟》的乐声中把她连人带身子抛下台去，全体来宾则齐声宣告：“黑猫就得滚蛋。”
+阿尔瓦装出一副全神贯注盯着台上戏文的样子。也是巧，正在这个当口，那对涂黑脸的滑稽演员里的一个讲了个含义下流的笑话，惹得满场哄堂。过了一会儿，埃玛·卢发觉自己也笑了。这两个滑稽演员是逗，不管你对老一套偏见多深。看来幽默除了出其不意，还有别的灵药。接着，一个活脱脱托普西（Topsy，《汤姆叔叔的小屋》里的小黑丫头）模样的姑娘，踩着《爱尔兰准是天堂，因为我母亲是从那儿来的》的曲调滑上了台。她不但用软木炭把皮肤涂得乌黑，还戴了一顶毛茸茸的卷假发。嘴唇抹得血红——口红把厚嘴唇衬得愈发厚了。她的到场掀起一阵骚动。戏里人人义愤填膺，这样货色竟敢闯他们的派对。她打算往人群里几个男人身边凑。正经角色只把脸一转，就把她打发了。两个滑稽演员借题大闹，把她推来搡去，最后吵了个天翻地覆，因为彼此咬定是对方请她来的。收场是两人商定，在《再见，黑鸟》的乐声中把她连人带身子抛下台去，全体来宾则齐声宣告：“黑猫就得滚蛋。”
 
-接下来便是拉法耶特每星期照例上演的那套啰唆：数落黑姑娘如何要不得。人人——也就是男人人等——都扬言浅棕姑娘和“浅黄肤”姑娘才“够意思”，可是……话没说完，那个黑小姑娘又骑着骡子回来了，被这样载着穿过舞台，一路凄凄惨惨地唱：
+接下来便是拉法耶特每星期照例上演的那套啰唆：数落黑姑娘如何要不得。人人——也就是男人们——都扬言浅棕姑娘和“浅黄肤”姑娘才“够意思”，可是……话没说完，那个黑小姑娘又骑着骡子回来了，被这样载着穿过舞台，一路凄凄惨惨地唱：
 
 浅黄肤的姑娘坐豪华轿车，
 棕肤的姑娘坐福特，

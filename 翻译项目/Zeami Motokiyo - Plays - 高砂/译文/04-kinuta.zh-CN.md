@@ -7,8 +7,9 @@ In *Kinuta* ("The Silk-board") the plot is as follows:
 The *Waki*, a country gentleman, has tarried long in the capital. He at last sends the *Tsure*, a maidservant, home with a message to his wife. The servant talks on the road. She reaches the *Waki*'s house and talks with the *Shite* (the wife). The chorus comments. Finally, the wife dies. The chorus sing a death-song, after which the husband returns. The second *Shite*, the ghost of the wife, then appears, and continues speaking alternately with the chorus until the close.
 
 ===Chinese===
-《砧》（"The Silk-board"，捣衣砧）剧情如下：
-胁为一乡绅，久滞京城。他终于遣连——一名侍女——携信回乡致妻。侍女一路自语。她到了胁的家中，与仕手（其妻）交谈。地谣旁评。最后，妻死去。地谣唱起挽歌，随后丈夫归来。第二仕手，即妻之亡魂，随即现身，与地谣交替言说，直至终场。
+
+《砧》（The Silk-board，捣衣砧）剧情如下：
+胁为一乡绅，久滞京城。他终于遣连——一名侍女——携信回乡致妻。侍女一路自语。她到了胁的家中，与仕手（其妻）交谈。地谣旁评。最后，妻死去。地谣唱起挽歌，随后丈夫归来。后仕手（第二仕手），即妻之亡魂，随即现身，与地谣交替言说，直至终场。
 
 ### Characters / 人物表
 
@@ -320,7 +321,8 @@ O foam, let him be as brief.
 **Wife**：The seventh month is come to its seventh day; we are hard on the time of long nights, and I would send him the sadness of these ten thousand voices﻿—the colour of the moon, the breath-colour of the wind, even the points of frost that assemble in the shadow. A time that brings awe to the heart, a sound of beaten cloths, and storms in the night, a crying in the storm, a sad sound of the crickets, make one sound in the falling dew, a whispering lamentation, *hera*, *hera*, a sound in the cloth of beauty.
 
 ===Chinese===
-**妻**：七月已到了初七；长夜时节迫近，我愿把这几千万种声音的悲愁寄给他——月的颜色，风的气息之色，乃至在阴影里聚拢的点点霜华。一个令人心生敬畏的时节，捣衣的声响，夜里的风暴，风暴中的呼号，蟋蟀的悲鸣，都在落露中融成一种声音，一声声低语的哀叹，砰砰（hera），砰砰，一种美丽布帛中的声响。
+
+**妻**：七月已到了初七；长夜时节迫近，我愿把这万种声音的悲愁寄给他——月的颜色，风的气息之色，乃至在阴影里聚拢的点点霜华。一个令人心生敬畏的时节，捣衣的声响，夜里的风暴，风暴中的呼号，蟋蟀的悲鸣，都在落露中融成一种声音，一声声低语的哀叹，砰砰（hera），砰砰，一种美丽布帛中的声响。
 
 ===Original===
 **Maidservant**：What shall I say to all this? A man has just come from the city. The master will not come this year. It seems as if﻿ …

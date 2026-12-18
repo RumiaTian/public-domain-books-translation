@@ -100,8 +100,6 @@ Conversation lapsed, until, just as the cab turned into the station, Smith said:
 「大约。」
 「啊！」
 
----
-
 ===Original===
 We reached the station in time to secure a non-corridor compartment to ourselves, and to allow Smith leisure carefully to inspect the occupants of all the others, from the engine to the guard's van. He was muffled up to the eyes, and he warned me to keep out of sight in the corner of the compartment. In fact, his behavior had me bursting with curiosity. The train having started:
 "Don't imagine, Petrie," said Smith, "that I am trying to lead you blindfolded in order later to dazzle you with my perspicacity. I am simply afraid that this may be a wild-goose chase. The idea upon which I am acting does not seem to have struck you. I wish it had. The fact would argue in favor of its being sound."

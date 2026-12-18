@@ -246,7 +246,7 @@ A bow is bending in the upper air.
 
 从来没有风暴阴沉着脸，而某处
 
-却沒有一道虹在天空中弯起。
+却没有一道虹在天空中弯起。
 
 ===Original===
 Then learn the law if thou wouldst live aright;

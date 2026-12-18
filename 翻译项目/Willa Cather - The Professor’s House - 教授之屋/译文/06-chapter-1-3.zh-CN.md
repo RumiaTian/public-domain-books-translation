@@ -22,6 +22,7 @@ She refilled his cup and handed it across the table. “Nice hands,” he murmur
 “Not quite yet. You never have time to talk to me. Just when did it begin, Godfrey, in the history of manners—that convention that if a man were pleased with his wife or his house or his success, he shouldn’t say so, frankly?” Mrs. St. Peter spoke thoughtfully, as if she had considered this matter before.
 
 ===Chinese===
+
 第二天早晨，圣彼得醒来，心里巴不得有人连人带床垫把他从新宅搬回旧屋去。可这天是星期日，每逢这一天，他妻子总陪他一起用早餐。躲是躲不过去的；他们总要在餐桌上见面。
 他走进餐厅时，莉莲（Lillian）已在桌旁坐着，坐在渗滤式咖啡壶后面。「早安，戈弗雷。昨夜睡得好么？」她的语气里隐隐透着一层意思——他根本不配睡得好。
 「好极了。你呢？」
@@ -38,8 +39,8 @@ She refilled his cup and handed it across the table. “Nice hands,” he murmur
 圣彼得太太若有所思地皱起眉头。「我就知道你不会喜欢，可他们那么高兴，他们的用意又那么慷慨——」
 「得了吧，奥特兰用不着他们的慷慨！他们已经把他本该有的一切都拿去了，他们至少该做的，就是对此闭口不谈，别把他连骨头都化为他们个人的一份资产。归根结底，亲爱的：一个人要么喜欢华丽做作的派头，要么不喜欢。你自己从前也不喜欢的。再给我一点咖啡，好么？」
 她替他续上咖啡，隔着桌子递过来。「一双手真好看，」他接过杯子，挑剔地端详着它们，低声说，「总是这么好看的一双手。」
-「谢谢。我厌恶那种华而不实，是当它被打起来掩饰某种欠缺、顶替某种东西的时候。我从没厌恶过它出于生命力充沛的时候。那不叫华而不实，那不过是浓烈的色彩。」
-「很好；有些人就是不喜欢浓烈的色彩。那会叫他们疲倦。」他叠好餐巾。「现在我得上楼去伏案了。」
+「谢谢。我厌恶那种华而不实，是当它被刻意鼓捣出来掩饰某种欠缺、顶替某种东西的时候。我从没厌恶过它出于生命力充沛的时候。那不叫华而不实，那不过是浓烈的色彩。」
+「很好；有些人就是不喜欢浓烈的色彩。那会叫他们疲倦。」他叠好餐巾。「现在我得去伏案了。」
 「先别急。你从来就没工夫和我说说话。戈弗雷，到底是什么时候、在礼节史上是怎么开始的——那条规矩：一个男人若是对自己的妻子、自己的房子、自己的成就满意，就不该坦白说出来？」圣彼得太太若有所思地说着，仿佛这件事她早就琢磨过。
 
 ===Original===
@@ -126,7 +127,8 @@ St. Peter waved his hand with a gesture of negation, and detained the churchgoer
 When young Langtry first came there, his specialty was supposed to be American history. His uncle was president of the board of regents, and very influential in State politics; the institution had to look to him, indeed, to get its financial appropriations passed by the Legislature. Langtry was a Tory in his point of view, and was considered very English in his tone and manner. His lectures were dull, and the students didn’t like him. Every inducement was offered to make his courses popular. Liberal credits were given for collateral reading. A student could read almost anything that had ever been written in the United States and get credit for it in American history. He could charge up the time spent in perusing *The Scarlet Letter* to Colonial history, and *Tom Sawyer* to the Missouri Compromise, it was said. St. Peter openly criticized these lax methods, both to the faculty and to the regents. Naturally, “Madame Langtry” paid him out. During the Professor’s second Sabbatical year in Spain, Horace and his uncle together very nearly got his department away from him. They worked so quietly that it was only at the eleventh hour that St. Peter’s old students throughout the State got wind of what was going on, dropped their various businesses and professions for a few days, and came up to the capital in dozens and saved his place for him. The opposition had been so formidable that when it came time for his third year away, the Professor had not dared ask for it, but had taken an extension of his summer vacation instead. The fact that he was carrying on another line of work than his lectures, and was publishing books that weren’t strictly textbooks, had been used against him by Langtry’s uncle.
 
 ===Chinese===
-小朗特里初来乍到时，他的专长据说还是美国史。他伯父是评议会主席，在本州政坛颇有势力；学校要使自己的经费拨款在州议会通过，的确还得仰仗他。朗特里的立场是个托利党人，谈吐举止都被认为非常英国派。他的讲课乏味得很，学生们都不喜欢他。校方千方百计使他的课变得受欢迎。课外阅读被给予宽厚的学分。一个学生几乎可以读遍美国有史以来写过的一切，把它算作美国史的学分。据说，他可以把啃《红字》（*The Scarlet Letter*）的时间记到殖民史的账上，把《汤姆·索亚历险记》（*Tom Sawyer*）记到密苏里妥协案的账上。圣彼得曾当着全体教员的面、也当着评议员的面，公开批评过这些松松垮垮的做法。自然，这位「朗特里夫人」是要报复的。教授第二次到西班牙休学那年，霍勒斯和他伯父两人差点把他的系从他手里夺走。他们干得悄无声息，直到最后一刻，圣彼得遍布全州的老学生们才嗅出风声，纷纷丢下各自的生意和营生几天，成打地赶到州首府来，才替他保住了位子。那次反对的声势之猛烈，到了他第三个该休学年的当口，教授竟不敢再开口申请，只好改请一段延长的暑假来代替。他除了讲义之外还在从事另一条线的工作、所出版的书又不严格算是教科书，这一事实也被朗特里的伯父拿来当作反对他的把柄。
+
+小朗特里初来乍到时，他的专长据说还是美国史。他伯父是评议会主席，在本州政坛颇有势力；学校要使自己的经费拨款在州议会通过，的确还得仰仗他。朗特里在立场上是个托利党人，谈吐举止都被认为非常英国派。他的讲课乏味得很，学生们都不喜欢他。校方千方百计使他的课变得受欢迎。课外阅读被给予宽厚的学分。一个学生几乎可以读遍美国有史以来写过的一切，把它算作美国史的学分。据说，他可以把啃《红字》（*The Scarlet Letter*）的时间记到殖民史的账上，把《汤姆·索亚历险记》（*Tom Sawyer*）记到密苏里妥协案的账上。圣彼得曾当着全体教员的面、也当着评议员的面，公开批评过这些松松垮垮的做法。自然，这位「朗特里夫人」是要报复的。教授第二次到西班牙休学那年，霍勒斯和他伯父两人差点把他的系从他手里夺走。他们干得悄无声息，直到最后一刻，圣彼得遍布全州的老学生们才嗅出风声，纷纷丢下各自的生意和营生几天，成打地赶到州首府来，才替他保住了位子。那次反对的声势之猛烈，到了他第三个该休学年的当口，教授竟不敢再开口申请，只好改请一段延长的暑假来代替。他除了讲义之外还在从事另一条线的工作、所出版的书又不严格算是教科书，这一事实也被朗特里的伯父拿来当作反对他的把柄。
 
 ===Original===
 As Langtry felt that the unpopularity of his course was due to his subject, a new chair was created for him. There couldn’t be two heads in European history, so the board of regents made for him a chair of Renaissance history, or, as St. Peter said, a Renaissance chair of history. Of late years, for reasons that had not much to do with his lectures, Langtry had prospered better. To the new generations of country and village boys now pouring into the university in such large numbers, Langtry had become, in a curious way, an instructor in manners—what is called an “influence.” To the football-playing farmer boy who had a good allowance but didn’t know how to dress or what to say, Langtry looked like a shortcut. He had several times taken parties of undergraduates to London for the summer, and they had come back wonderfully brushed up. He introduced a very popular fraternity into the university, and its members looked after his interests, as did its affiliated sorority. His standing on the faculty was now quite as good as St. Peter’s own, and the Professor wondered what Langtry still had to be sore about.

@@ -12,7 +12,7 @@ The other three stared at him sympathetically—Putz, the engineer, Leroy, the b
 
 「能呼吸的空气！」他心花怒放，「比起外头那种稀汤寡水的玩意儿，这空气简直浓得像汤！」他朝舷窗玻璃外点了点头——火星的景色在较近那颗月亮的光照下，平坦荒凉，一望铺展。
 
-另外三位同情地望着他——工程师普茨（Putz）、生物学家勒罗伊（Leroy），还有天文学家兼探险队队长哈里森（Harrison）。迪克·贾维斯（Dick Jarvis）是这支著名队伍里的化学家——「阿瑞斯」号探险队，第一批踏上地球这位神秘近邻、行星火星的人类。当然，这都是老黄历了：离那位疯狂的美国人多赫尼（Doheny）搭上性命完善原子喷焰（atomic blast），还不满二十年；离同样疯狂的卡多萨（Cardoza）骑着它飞上月球，也只过了十年。「阿瑞斯」号这四位是真正的先驱。除了六来次月球探险，和那场冲着诱人的金星去却折戟沉沙的德兰西（de Lancey）飞行，他们是头一批感受到地球以外引力的人，也确凿是头一支成功脱离地月系统的队伍。想想他们经历的艰难与不适——这份成功他们受之无愧：回地球后在水土适应舱里一泡数月，学着呼吸火星那般稀薄的空气；驾着装了二十一世纪那种脾气乖张的反应发动机的小火箭去闯荡虚空；而最要紧的，是直面一个全然未知的世界。
+另外三位同情地望着他——工程师普茨（Putz）、生物学家勒罗伊（Leroy），还有天文学家兼探险队队长哈里森（Harrison）。迪克·贾维斯（Dick Jarvis）是这支著名队伍里的化学家——「阿瑞斯」号探险队，第一批踏上地球这位神秘近邻、行星火星的人类。当然，这都是老黄历了：离那位疯狂的美国人多赫尼（Doheny）搭上性命完善原子喷焰（atomic blast），还不满二十年；离同样疯狂的卡多萨（Cardoza）骑着它飞上月球，也只过了十年。「阿瑞斯」号这四位是真正的先驱。除了六次月球探险，和那场冲着诱人的金星去却折戟沉沙的德兰西（de Lancey）飞行，他们是头一批感受到地球以外引力的人，也确凿是头一支成功脱离地月系统的队伍。想想他们经历的艰难与不适——这份成功他们受之无愧：出发前在地球上的水土适应舱里一泡数月，学着呼吸火星那般稀薄的空气；驾着装了二十一世纪那种脾气乖张的反应发动机的小火箭去闯荡虚空；而最要紧的，是直面一个全然未知的世界。
 
 ===Original===
 Jarvis stretched and fingered the raw and peeling tip of his frostbitten nose. He sighed again contentedly.
@@ -90,7 +90,7 @@ Jarvis met Harrison’s amused glance without the shadow of a smile. “That’s
 
 「二十座呢，如果你管那些土堆叫城的话！」
 
-「这就对了，」贾维斯说，「从这儿起，我要讲几件普茨没见过的了！」他揉了揉发痒的鼻子，继续。「我知道这个季节每天有十六小时白昼，所以从这里往外八小时——八百英里——就该折返了。当时我还在泰利上空，一号还是二号我说不准，进去不过二十五英里。就在那儿，普茨的心肝马达熄火了！」
+「这就对了，」贾维斯说，「从这儿起，我要讲几件普茨没见过的了！」他揉了揉发痒的鼻子，继续。「我知道这个季节每天有十六小时白昼，所以从这里往外八小时——八百英里——就该折返了。当时我还在泰利上空，一号还是二号我说不准，进去不过二十五英里。就在那儿，普茨的宝贝马达熄火了！」
 
 ===Original===
 “Quit? How?” Putz was solicitous.
@@ -252,7 +252,7 @@ Jarvis continued. “So—we stared at each other. Finally the creature went int
 “Huh! You can be funny without talking! Anyway, I put up my gun and said ‘Aw, don’t mention it,’ or something of the sort, and the thing came over and we were pals.
 
 ===Chinese===
-工程师点点头。「*Ja*（对）！我见过！」
+工程师点点头。「*Ja*！我见过！」
 
 贾维斯继续。「于是——我们互相瞪着。末了，那生物咔啦咔啦、啾啾啾来了一串，朝我伸出手来，空着。我把这当作友好的表示。」
 
@@ -388,7 +388,7 @@ Jarvis continued. “So—we stared at each other. Finally the creature went int
 “You can judge of that when I’m through,” said Jarvis. “Well, we plugged along across the Mare Chronium all that day, and all the next. Mare Chronium—Sea of Time! Say, I was willing to agree with Schiaparelli’s name by the end of that march! Just that grey, endless plain of weird plants, and never a sign of any other life. It was so monotonous that I was even glad to see the desert of Xanthus toward the evening of the second day.
 
 ===Chinese===
-「得了，我*还*喜欢你们呢！」贾维斯促狭地回敬。「总之，」他继续，「别以为特维尔身上有什么疯病。说实话，我还真不敢说，咱们捧上天的人类智能，就不该跟他学个一招半式。哦，他不是什么智力超人，我估摸；可别漏了这一点：他想办法弄懂了一点点我的心智是怎么转的，而我呢，连他的一丝门道都没摸着。」
+「得了，我*还*喜欢你呢！」贾维斯促狭地回敬。「总之，」他继续，「别以为特维尔身上有什么疯病。说实话，我还真不敢说，咱们捧上天的人类智能，就不该跟他学个一招半式。哦，他不是什么智力超人，我估摸；可别漏了这一点：他想办法弄懂了一点点我的心智是怎么转的，而我呢，连他的一丝门道都没摸着。」
 
 「因为根本没有门道可摸！」队长接茬，普茨和勒罗伊在一旁专注得直眨眼。
 
@@ -448,7 +448,7 @@ Jarvis continued. “So—we stared at each other. Finally the creature went int
 
 「是啊；我知道，可那对我有什么用？我扒着峭壁，一只手又喊又挥。特维尔也看见了，啼啭个不停，先跳上屏障顶，又蹿上半空。而我眼睁睁看着那机器嗡嗡地飞进南边的阴影里去了。
 
-「我手忙脚乱爬上崖顶。特维尔还在又指又颤音地激动着，朝天射上去，再头朝下栽下来，倒插在沙里的喙上。我指南边，又指自己，他说：『是——是——是』；可不知怎么的，我感觉他认为那飞着的玩意儿是我的亲戚，多半是长辈。也许我冤枉他的智力了；现在我想，我确实冤枉了。
+「我手忙脚乱爬上崖顶。特维尔还在又指又颤音地激动着，朝天射上去，再头朝下栽下来，倒插在沙里的喙上。我指南边，又指自己，他说：『是——是——是』；可不知怎么的，我感觉他认为那飞着的玩意儿是我的亲戚，多半是父母。也许我冤枉他的智力了；现在我想，我确实冤枉了。
 
 ===Original===
 “I was bitterly disappointed by the failure to attract attention. I pulled out my thermo-skin bag and crawled into it, as the night chill was already apparent. Tweel stuck his beak into the sand and drew up his legs and arms and looked for all the world like one of those leafless shrubs out there. I think he stayed that way all night.”
@@ -776,7 +776,7 @@ Jarvis continued. “So—we stared at each other. Finally the creature went int
 “Well how about the language? I couldn’t pick up a single idea of his and he learned six or seven words of mine. And do you realize what complex ideas he put over with no more than those six or seven words? The pyramid-monster—the dream-beast! In a single phrase he told me that one was a harmless automaton and the other a deadly hypnotist. What about that?”
 
 ===Chinese===
-「凭的事情多了！第一，金字塔兽。他从前没见过；他自己这么说的。可能一上来就认出那是一台硅质的、半死不活的自动机。」
+「凭的事情多了！第一，金字塔兽。他从前没见过；他自己这么说的。可他一上来就认出那是一台硅质的、半死不活的自动机。」
 
 「他可能听说过，」哈里森反驳，「要知道，他就住在这一带。」
 
@@ -810,7 +810,7 @@ Jarvis continued. “So—we stared at each other. Finally the creature went int
 ===Chinese===
 「随后？什么随后？」
 
-「运河边泥城里的那些居民。」贾维斯皱起眉头，又接着讲。「我原以为梦兽和硅怪已经是想象所及最怪的生灵了，可我错了。这些生物更加隔膜，比那两个都难理解，远难懂于特维尔——跟特维尔，友谊是可能的，凭耐心和专注，连思想交流都办得到。
+「运河边泥城里的那些居民。」贾维斯皱起眉头，又接着讲。「我原以为梦兽和硅兽已经是想象所及最怪的生灵了，可我错了。这些生物更加隔膜，比那两个都难理解，远难懂于特维尔——跟特维尔，友谊是可能的，凭耐心和专注，连思想交流都办得到。
 
 「总之，」他继续，「我们撇下奄奄一息的梦兽——它拖着身子缩回洞里去了——朝运河走。一层古怪的会走的草铺成地毯，窸窸窣窣给我们让路；到岸边时，有一线黄色的细水在流。我从火箭上注意到的丘城在右边一英里开外，我好奇得想凑过去看看。
 
@@ -994,7 +994,7 @@ Jarvis continued. “So—we stared at each other. Finally the creature went int
 “I grabbed Tweel and out we dashed and after us our twenty pursuers. The daylight felt like Heaven, though I saw at first glance that the sun was all but set, and that was bad, since I couldn’t live outside my thermo-skin bag in a Martian night—at least, without a fire.
 
 ===Chinese===
-「特维尔掏出玻璃枪，我也摔下水箱图个利索，拔出了我的。我们沿走廊且战且退，桶兽们跟着——大约二十只。怪的是——那些推着重车进来的，贴着我们几寸远经过，毫无表示。
+「特维尔掏出玻璃枪，我也撂下水箱图个利索，拔出了我的。我们沿走廊且战且退，桶兽们跟着——大约二十只。怪的是——那些推着重车进来的，贴着我们几寸远经过，毫无表示。
 
 「特维尔准是注意到了这一点。突然，他唰地掏出他那烧红煤块似的点烟器，往一车植物枝条上一碰。呼！整车的货烧起来了——可推车的疯畜生照旧前进，步子都不带变的！不过这在我们那群『朋友』当中倒引起了一阵骚动——于是我看见烟在我们身边打着旋儿流过去，果然，入口就在那儿！
 
@@ -1038,7 +1038,7 @@ Jarvis continued. “So—we stared at each other. Finally the creature went int
 ===Chinese===
 「于是我的枪『砰砰』响，特维尔的枪『噗噗』射，桶兽们一面掷镖，一面准备总攻，嘴里还轰隆隆讲着交朋友。我已经不抱希望。就在这时，一位天使从天而降，化作了普茨的模样——他的底部喷焰把桶畜崩成了小小的碎块！
 
-「哇！我一声欢呼冲向火箭；普茨拉开门，我一头钻了进去，又笑又喊又叫！过了一小会儿我才想起特维尔；我环顾四周，正好看见他一个纵跃掠过土丘，远去了。
+「哇！我一声欢呼冲向火箭；普茨拉开门，我一头钻了进去，又笑又哭又叫！过了一小会儿我才想起特维尔；我环顾四周，正好看见他一个纵跃掠过土丘，远去了。
 
 「我说服普茨跟上去，费了老鼻子劲！等我们把火箭升起来，夜幕已经合拢；你们知道这儿的夜是怎么来的——跟关灯一样。我们飞出沙漠上空，落下去一两回。我喊『特维尔！』，大概喊了一百遍。我们找不见他；他跑起来赛过风，而我所得到的——也说不定是我臆想出来的——只有一缕微弱的啼啭，从南边飘来。他走了，该死的！我多希望——多希望他没走！」
 

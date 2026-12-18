@@ -28,7 +28,7 @@ He was reading in a room as disorderly as ever. “Humph!” he grunted. “Time
 “Well, it’s time you learned to be on time,” he growled. Then his eyes twinkled. “Time!” he ejaculated. “The most fascinating word in the language. Here we’ve used it five times (there goes the sixth time—and the seventh!) in the first minute of conversation; each of us understands the other, yet science is just beginning to learn its meaning. Science? I mean that *I* am beginning to learn.”
 
 ===Chinese===
-我跟老范·曼德普茨约好了下星期见面。原来他已转到纽约大学，执掌「新物理学」系——也就是相对论系。他当之无愧；老家伙是不世出的天才，如今离校八年，我从他课上记得的东西，还是比较的六门课——微积分、蒸汽与燃气机、力学，加上工程师养成之路上的其他难关——加起来还多。于是星期二晚上我登门造访，说句实话，迟到了一个来钟头，因为到了晚上过半，我才想起有这么个约会。
+我跟老范·曼德普茨约好了下星期见面。原来他已转到纽约大学，执掌「新物理学」系——也就是相对论系。他当之无愧；老家伙是不世出的天才，如今离校八年，我从他课上记得的东西，还是比别的六门课——微积分、蒸汽与燃气机、力学，加上工程师养成之路上的其他难关——加起来还多。于是星期二晚上我登门造访，说句实话，迟到了一个来钟头，因为到了晚上过半，我才想起有这么个约会。
 
 他正在一间同当年一样凌乱的房间里看书。「哼！」他哼了一声。「时间改变一切，唯独改不掉习惯，我算是领教了。你原是个好学生，迪克，不过我似乎记得，你总在讲课讲到一半时才进教室。」
 
@@ -256,11 +256,11 @@ And now, there she was on the psychomat screen, obviously plumping out, and not 
 ===Chinese===
 我照办。转瞬的画面聚了又散。机器浑沌的声响嗡嗡然如远处人语，可没有画面的辅助，它们毫无意义。我自己的脸一闪而灭，随后，成了。画面上是我自己，坐在一个轮廓模糊的房间里；就这些。我松开旋钮，做了个手势。
 
-咔哒一响。灯光一暗，复又亮起。画面清晰了；而且神了，另一个人影浮现出来——一个女人。我认出了她；是威姆茜·怀特（Whimsy White），昔日的电视明星、《’09 届「视屏」综艺》（“Vision Varieties of ’09”）的头牌。画面上的她变了些，可我认得。
+咔哒一响。灯光一暗，复又亮起。画面清晰了；而且神了，另一个人影浮现出来——一个女人。我认出了她；是威姆茜·怀特（Whimsy White），昔日的电视明星、《'09 届「视屏」综艺》（*Vision Varieties of '09*）的头牌。画面上的她变了些，可我认得。
 
 何止认得！’07 到 ’10 那段景气年头，我一直追着她团团转，想娶她；老 N. J. 又骂又跳，扬言要把全部家当捐给戈壁荒漠改造协会。我想，正是那些威胁害她不肯点头；可等我把自己的钱在 ’08、’09 年那阵疯狂行情里翻到两百万上下，她软化了。
 
-暂时软化而已。’10 年春天的股灾把我弹回父亲身边、弹回 N. J. 威尔斯公司之后，她的行情以十二比一的跌幅看跌。二月我们还订着婚，四月已经不大讲话，五月，我被强行平仓。我又迟了一步。
+暂时软化而已。’10 年春天的股灾把我弹回父亲身边、弹回 N. J. 威尔斯公司之后，她的行情跌了十二点，大盘才跌一点。二月我们还订着婚，四月已经不大讲话，五月，我被强行平仓。我又迟了一步。
 
 而此刻，她就在心理机的屏幕上，明明白白地发福了，远不如记忆中那般标致。她瞪着我，一脸敌意；我也回瞪。嗡嗡声变成了人声。
 
@@ -280,7 +280,7 @@ And now, there she was on the psychomat screen, obviously plumping out, and not 
 
 「至少他们是*活*的。你是具会走路的僵尸。就因为老天开眼，让你赌钱赌发了家，你就自以为是尊神了。」
 
-「哼，我*可没*觉得*你*是克娄巴特拉！你那帮助友——他们追着你转，不过因为你办派对、撒钱——撒*我的*钱。」
+「哼，我*可没*觉得*你*是克娄巴特拉！你那帮朋友——他们追着你转，不过因为你办派对、撒钱——撒*我的*钱。」
 
 ===Original===
 “Better than spending it to knock a white walnut along a mountainside!”
@@ -290,7 +290,7 @@ And now, there she was on the psychomat screen, obviously plumping out, and not 
 She glared in rage and—well, that was a painful half hour. I won’t give all the details, but I was glad when the screen dissolved into meaningless colored clouds.
 
 ===Chinese===
-「总比撒钱到山坡上去追着一只白胡桃磕强！」
+「总比撒钱到山坡上去追着一颗「白胡桃」高尔夫球磕强！」
 
 「是么？你倒该试试，玛丽。」（那是她的本名。）「没准儿对你身材有好处——不过我怀疑什么都救不了！」
 
@@ -313,8 +313,6 @@ She glared in rage and—well, that was a painful half hour. I won’t give all 
 「喜欢！嘿，看来我输个精光倒是走运。打这以后我再也不懊悔了。」
 
 「这个，」教授气派十足地说，「就是范·曼德普茨对人类幸福的伟大贡献。『笔底唇边千般恨，最恨莫过「本可以」！』这话如今不成立了，我的朋友迪克。范·曼德普茨已经证明，正确的读法是：『本可以——更糟！』」
-
----
 ===Original===
 It was very late when I returned home, and as a result, very late when I rose, and equally late when I got to the office. My father was unnecessarily worked up about it, but he exaggerated when he said I’d never been on time. He forgets the occasions when he’s awakened me and dragged me down with him. Nor was it necessary to refer so sarcastically to my missing the *Baikal*; I reminded him of the wrecking of the liner, and he responded very heartlessly that if I’d been aboard, the rocket would have been late, and so would have missed colliding with the British fruitship. It was likewise superfluous for him to mention that when he and I had tried to snatch a few weeks of golfing in the mountains, even the spring had been late. I had nothing to do with that.
 
@@ -358,8 +356,6 @@ I hated equally not finding out. Uncertainty has its pangs too, quite as painful
 然而这决定不好下。万一——就万一，我发现责任在我呢——当然不是法律责任；谈不上什么刑事过失，或者那一类名堂——甚至也算不上道义责任，因为我绝无可能料到，我在场不在场，竟会在生死的天平上压下这么重的砝码，也料不到天平会朝哪一边倾。只是——有责任；仅此而已。可我害怕去弄明白。
 
 我也同样害怕不去弄明白。悬而未决也有它的痛楚，同悔恨的痛楚一般无二。知道自己有责任，说不定反倒比在徒然的疑虑和无谓的自责里耗神、时时悬着心，要好受些。于是我抓起可视电话（visiphone），拨了大学的号码，终于望着了范·曼德普茨那张宽厚、诙谐而聪明的脸——他被我的电话从早课讲堂上拽了出来。
-
----
 ===Original===
 I was all but prompt for the appointment the following evening, and might actually have been on time but for an unreasonable traffic officer who insisted on booking me for speeding. At any rate, van Manderpootz was impressed.
 
@@ -376,7 +372,7 @@ I ignored this. “Professor, I want to use your—uh—your subjunctivisor.”
 ===Chinese===
 第二天晚上我差不多算准时了；若不是一个不通情理的交警非要给我记一笔超速，我说不定真赶上了点儿。不管怎样，范·曼德普茨是大为动容。
 
-「嚯！」他瓮声瓮气地说。「我差点儿跟你错过，迪克。我正要去俱乐部，没指望你一个钟头内会到。你只迟到了十分钟。」
+「嚯！」他瓮声瓮气地说。「我差点儿跟你错过，迪克森。我正要去俱乐部，没指望你一个钟头内会到。你只迟到了十分钟。」
 
 我不理这茬。「教授，我想用用您的——呃——您的假想仪。」
 
@@ -506,7 +502,7 @@ So you see, we were sympathetic spirits from the beginning. I knew that she like
 ===Chinese===
 呃，责任确实不重；虽说有那么些俱乐部、球童和歌舞队姑娘，各个时期都指望着我那可观的进项过活，倒也令人称奇。可不知怎么，对着这位银眼睛的姑娘，我不想提这些。
 
-我们攀谈起来。原来她名叫乔安娜·考德威尔（Joanna Caldwell），要到巴黎为止。她是个画家，或者盼着有朝一日成为画家；而普天之下，能同时供给训练与灵感的去处，自然非巴黎莫属。所以她此去便是为了进修一年；别看她嘴角含着矜持的打趣、眼里漾着笑意，我看得出来，这件事于她是天大的事。我听出了个大概：她为这巴黎的一年苦挣苦攒，给一家妇女杂志画了三年时装插画，省吃俭用地凑钱，虽然她年纪顶多二十出头几个月。绘画于她意义重大，这我懂得。我对马球也有过那种感情。
+我们攀谈起来。原来她名叫乔安娜·考德威尔（Joanna Caldwell），要到巴黎为止。她是个画家，或者盼着有朝一日成为画家；而普天之下，能同时供给训练与灵感的去处，自然非巴黎莫属。所以她此去便是为了进修一年；别看她嘴角含着矜持的打趣、眼里漾着笑意，我看得出来，这件事于她是天大的事。我听出了个大概：她为这巴黎的一年苦挣苦攒，给一家妇女杂志画了三年时装插画，省吃俭用地凑钱，虽然她才过二十一岁几个月。绘画于她意义重大，这我懂得。我对马球也有过那种感情。
 
 你瞧，我们从头一天起就是意气相投的。我知道她喜欢我，而她显然没有把迪克森·威尔斯同 N. J. 威尔斯公司联想到一处。至于我——呃，自打第一眼望进她那双清凉的银色眼睛，我就再提不起兴致往别处看了。望着她，几个钟头像几分钟一样滴漏而去。
 
@@ -581,8 +577,6 @@ I did not enlighten him. I thanked him, bade him goodnight, and went dolorously 
 「我们，嗯？*我们？*」他眼睛一亮。
 
 我没有说破。我谢过他，道了晚安，凄凄惶惶地回家去了。
-
----
 ===Original===
 Even my father noticed something queer about me. The day I got to the office only five minutes late, he called me in for some anxious questioning as to my health. I couldn’t tell him anything, of course. How could I explain that I’d been late once too often, and had fallen in love with a girl two weeks after she was dead?
 
@@ -591,7 +585,7 @@ The thought drove me nearly crazy. Joanna! Joanna with her silvery eyes now lay 
 At last I felt that I couldn’t stand it. I had to do something—anything at all. I thought finally of the subjunctivisor. I could see—yes, I could see what would have transpired if the ship hadn’t been wrecked! I could trace out that weird, unreal romance hidden somewhere in the worlds of “if.” I could, perhaps, wring a somber, vicarious joy from the things that might have been. I could see Joanna once more!
 
 ===Chinese===
-连我父亲都察觉出我有点不对劲。那天我到办公室只迟到了五分钟，他便把我叫进去，忧心忡忡地盘问起我的健康。我当然什么也不能讲。我怎么解释得清：我又一次迟到了——这一回，是爱上了一个死去两星期之后才「结识」的姑娘？
+连我父亲都察觉出我有点不对劲。那天我到办公室只迟到了五分钟，他便把我叫进去，忧心忡忡地盘问起我的健康。我当然什么也不能讲。我怎么解释得清：我又一次迟到了——这一回，是在一个姑娘死去两星期之后才爱上了她？
 
 这个念头几乎把我逼疯。乔安娜！那双银色眼睛的乔安娜，如今躺在大西洋底的某处。我终日半梦半醒，几乎不开口。一天夜里，我当真连回家的力气都没有，坐在父亲私人办公室那张大弹簧皮椅里抽烟，抽着抽着，终于打起盹来。第二天早晨，老 N. J. 进门，发现我竟比他还先到，登时脸白如纸，一个趔趄，喘着气喊：「我的心脏！」费了好一番口舌，才让他相信我并非提早到了办公室，只不过是回家回得太晚。
 

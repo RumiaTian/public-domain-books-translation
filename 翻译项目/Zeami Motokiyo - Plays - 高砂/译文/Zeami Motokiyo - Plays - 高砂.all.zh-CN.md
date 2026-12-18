@@ -21,8 +21,9 @@ The performance began with the entry, from behind, of the *shite* and his *tsure
 The dancing or posturing would be part of the duty of the actors, not of the chorus, the functions of which only distantly resemble those of the chorus in the Greek Drama.
 
 ===Chinese===
+
 序场之景为阿苏附近的海滨；第一幕之景为高砂海滨，第二幕之景为住吉海滨。（舞台上并不区分场景。）
-地谣（Chorus）最初至少由演员充任。后世则由或多或少乐师与唱方（utahigata）担任合唱。似乎并不存在专门的合唱队。不过也有人推测，胁（waki）出场时有两名祭祓（hafuri，神社执事）随侍，充任地谣。
+地谣（Chorus）最初至少由演员充任。后世则由或多或少的乐师与唱方（utahigata）担任合唱。似乎并不存在专门的合唱队。不过也有人推测，胁（waki）出场时有两名祭祓（hafuri，神社执事）随侍，充任地谣。
 演出伊始，仕手（shite）及其连（tsure）与胁自幕后登场，由他们——后世或许还包括部分乐师——同唱开场的四句谣曲。舞台上原本放置一株真松，后来改以幕上图画代之：图中绘松，树下绘高砂与住吉二松之精，手执木耙，扫拢飘坠的松针。
 舞蹈身段属于演员的职责，而非地谣的职责；地谣的职能与希腊戏剧中的歌队仅略为相似。
 
@@ -47,8 +48,9 @@ The dancing or posturing would be part of the duty of the actors, not of the cho
 **Chorus**. **Tomonari**.
 
 ===Chinese===
+
 **场景。** 肥后阿苏附近的海滨。
-**地谣**. **友成**.
+**地谣**、**友成**。
 
 ===Original===
 **Chorus**：In traveller's trim
@@ -111,8 +113,9 @@ his keel receiveth!
 **Tomonari**. **The Ancient of Suminoye**. **The Dame of Takasago**.
 
 ===Chinese===
+
 **场景。** 高砂[2]海滨，一株苍虬枝繁的古松覆荫其上。
-**友成**. **住之江翁**. **高砂媪**.
+**友成**、**住之江翁**、**高砂媪**。
 
 ===Original===
 **Ancient and Dame together**：In the Pine-tree
@@ -272,7 +275,8 @@ its fame forever!
 **Ancient**：'Tis so, Sir, as you are pleased to say. In the foreword of *Songs, Old and New* is it not written that the story of the Trees of Takasago and Suminoye witnesseth of spousal love? I, this Ancient, am of Sumiyoshi in the land of Tsu, this Dame is native-born, read you us the riddle, if you may, Sir.
 
 ===Chinese===
-**翁**：正是，大人所言极是。《古今和歌集》的序文中，岂不写着高砂与住之江二松的故事足为夫妇之爱的见证？老翁我本是津国住吉之松，这位媪是本地所生；大人若能解此谜，便请为我等解来。
+
+**翁**：正是，大人所言极是。《古今和歌集》的序文中，岂不写着高砂与住之江二松的故事足为夫妇之爱的见证？老翁我本是津国住吉人氏，这位媪是本地所生；大人若能解此谜，便请为我等解来。
 
 ===Original===
 **Tomonari**：A miracle 'tis, good sooth! a wedded pair I behold you dwelling here together, yet hill and sea and moorland wide lie between Suminoye and Takasago; I cannot read the riddle.
@@ -380,10 +384,11 @@ that they do live rejoicing
 in their Lord's abundant bounty.
 
 ===Chinese===
+
 **地谣**[12]：四海波澜不起，
 轻吻我等海岸，
-温软的潮水蜿蜒，
-不向林间惊起一声低语，
+和煦的潮风，
+不在林间惊起一声低语，
 啊，何等美好的时代！
 美好啊那双松的姻缘，
 相生（*äiöino*）
@@ -607,8 +612,9 @@ I reach, fair Sumiyoshi!
 **Chorus**. **The God of Sumiyoshi**.
 
 ===Chinese===
+
 **场景。** 摄津住吉海滨。
-**地谣**. **住吉明神**.
+**地谣**、**住吉明神**。
 
 ===Original===
 **God of Sumiyoshi**：*（Entering.[22]）*
@@ -807,8 +813,9 @@ It will be gathered that the type shows little variety. There is no attempt to d
 In *Sakuragawa* the lyric passages are a potpourri of flower-conceits. The masses of blossom are compared to clouds, or to a billowing sea; and when the wind comes and scatters them, they are waves breaking from above, they are snow, and they are dreams. All the stock fancies are there, woven together by the Chorus and the Madwoman, and through the whole runs a continuous thread of allusion, now understood, now expressed, to the likeness of name between the River and the lost child, "Sakurago."
 
 ===Chinese===
+
 以下是《樱川》大部分内容的译述。间有省略——那些几乎无法妥善翻译的段落——但留存下来的片段，或许仍能让人一窥此剧的精神。它的题材与笔法，与前两篇选目都大不相同。
-《樱川》实为一类以狂女为主角的剧目（狂女物，Kiōjo mono）中的一篇。此类剧目如《隅田川》（Sumida-gawa）——或许是其中最佳——写一位母亲因丧子而疯，四处流浪寻子，却偶然听闻孩子已死；《班女》（Hanjo）写一位女子因离别而癫狂，漫游乡野，直至寻得情郎；《六月祓》（Minadzuki-barai）写一位与丈夫失散的妻子，被丈夫寻见时正在神社前狂乱祷告，祈求夫妻重逢；又有《百万》（Hyakuman），以及另外几篇结构相类的剧。
+《樱川》实为一类以狂女为主角的剧目——狂女物（Kiōjo mono）——中的一篇。此类剧目如《隅田川》（Sumida-gawa）——或许是其中最佳——写一位母亲因丧子而疯，四处流浪寻子，却偶然听闻孩子已死；《班女》（Hanjo）写一位女子因离别而癫狂，漫游乡野，直至寻得情郎；《六月祓》（Minadzuki-barai）写一位与丈夫失散的妻子，被丈夫寻见时正在神社前狂乱祷告，祈求夫妻重逢；又有《百万》（Hyakuman），以及另外几篇结构相类的剧。
 可以看出，这一类型变化不多。剧中并不刻意刻画癫狂，至多不过稍稍加重唱词惯常的凌乱跳荡而已。
 《樱川》中的抒情段落是种种咏花巧喻的杂糅。繁花盛处，或比作云，或比作翻涌的海；风来花散，便是自天上迸碎的浪，便是雪，便是梦。一切惯用的想象俱在其中，由地谣与狂女交织吟出；而贯穿全剧的，是一条绵延不断的双关线索——明写暗点，总不离那河流与失子共有的名字：「樱儿」。
 
@@ -1447,8 +1454,9 @@ In *Kinuta* ("The Silk-board") the plot is as follows:
 The *Waki*, a country gentleman, has tarried long in the capital. He at last sends the *Tsure*, a maidservant, home with a message to his wife. The servant talks on the road. She reaches the *Waki*'s house and talks with the *Shite* (the wife). The chorus comments. Finally, the wife dies. The chorus sing a death-song, after which the husband returns. The second *Shite*, the ghost of the wife, then appears, and continues speaking alternately with the chorus until the close.
 
 ===Chinese===
-《砧》（"The Silk-board"，捣衣砧）剧情如下：
-胁为一乡绅，久滞京城。他终于遣连——一名侍女——携信回乡致妻。侍女一路自语。她到了胁的家中，与仕手（其妻）交谈。地谣旁评。最后，妻死去。地谣唱起挽歌，随后丈夫归来。第二仕手，即妻之亡魂，随即现身，与地谣交替言说，直至终场。
+
+《砧》（The Silk-board，捣衣砧）剧情如下：
+胁为一乡绅，久滞京城。他终于遣连——一名侍女——携信回乡致妻。侍女一路自语。她到了胁的家中，与仕手（其妻）交谈。地谣旁评。最后，妻死去。地谣唱起挽歌，随后丈夫归来。后仕手（第二仕手），即妻之亡魂，随即现身，与地谣交替言说，直至终场。
 
 ### Characters / 人物表
 
@@ -1760,7 +1768,8 @@ O foam, let him be as brief.
 **Wife**：The seventh month is come to its seventh day; we are hard on the time of long nights, and I would send him the sadness of these ten thousand voices﻿—the colour of the moon, the breath-colour of the wind, even the points of frost that assemble in the shadow. A time that brings awe to the heart, a sound of beaten cloths, and storms in the night, a crying in the storm, a sad sound of the crickets, make one sound in the falling dew, a whispering lamentation, *hera*, *hera*, a sound in the cloth of beauty.
 
 ===Chinese===
-**妻**：七月已到了初七；长夜时节迫近，我愿把这几千万种声音的悲愁寄给他——月的颜色，风的气息之色，乃至在阴影里聚拢的点点霜华。一个令人心生敬畏的时节，捣衣的声响，夜里的风暴，风暴中的呼号，蟋蟀的悲鸣，都在落露中融成一种声音，一声声低语的哀叹，砰砰（hera），砰砰，一种美丽布帛中的声响。
+
+**妻**：七月已到了初七；长夜时节迫近，我愿把这万种声音的悲愁寄给他——月的颜色，风的气息之色，乃至在阴影里聚拢的点点霜华。一个令人心生敬畏的时节，捣衣的声响，夜里的风暴，风暴中的呼号，蟋蟀的悲鸣，都在落露中融成一种声音，一声声低语的哀叹，砰砰（hera），砰砰，一种美丽布帛中的声响。
 
 ===Original===
 **Maidservant**：What shall I say to all this? A man has just come from the city. The master will not come this year. It seems as if﻿ …
@@ -1912,9 +1921,10 @@ To a world without taste or breath.
 - Second *Shite*, or the *Shite* in his second manner or apparition, Genji’s spirit appearing in a sort of glory of waves and moonlight.
 
 ===Chinese===
-- 仕手（shite），一老樵夫，实为主人公源氏（Genji）之化身显圣，作一种地方精灵之态，即须磨海滨之精魂。
+
+- 仕手（shite），一老樵夫，实为主人公光源氏（Genji）之化身显圣，作一种地方精灵之态，即须磨海滨之精魂。
 - 胁（waki），藤原氏，一好搜集民间传说的法师，正遍游灵地。
-- 后仕手（第二仕手），即以第二姿态现形的仕手，源氏之灵显现于波光月华之中。
+- 后仕手（第二仕手），即以第二姿态现形的仕手，光源氏之灵显现于波光月华之中。
 
 ### Scene I / 第一场
 
@@ -1931,6 +1941,7 @@ Here Genji lived, and here I shall see the young cherry,
 The tree that is so set in the tales—
 
 ===Chinese===
+
 **胁**：*（自报家门。）*
 我，藤原兴范（Fujiwara no Okinori），
 渡海自日向而来；
@@ -1939,7 +1950,7 @@ The tree that is so set in the tales—
 未曾拜谒伊势大神之宫；
 如今有心前去参拜，
 已先抵须磨海滨。
-源氏曾居于此，在此我将得见那株幼樱，
+光源氏曾居于此，在此我将得见那株幼樱，
 那株在物语里如此生色的树——
 
 ===Original===
@@ -1951,12 +1962,13 @@ There is the tree, the young cherry.[40]
 And you may be quite right about Genji’s having lived here. That blossom will flare in a moment.[41]
 
 ===Chinese===
+
 **仕手**：而我，是须磨的一个樵夫。
 我在暮色里捕鱼；
 白天捆柴煮盐。
 这里是须磨的山冈。
 那边就是那株树，那株幼樱。[40]
-您说源氏曾住在这里，或许一点不错。那花转眼间便要绽放光华。[41]
+您说光源氏曾住在这里，或许一点不错。那花转眼间便要绽放光华。[41]
 
 ===Original===
 **Waki**：I must find out what that old man knows. *（To **Shite**.）* Sir, you seem very poor, and yet you neglect your road; you stop on your way home, just to look at a flower. Is that the tree of the stories?
@@ -1986,7 +1998,8 @@ And you may be quite right about Genji’s having lived here. That blossom will 
 **Waki**：Yes; this is where Genji lived, and you are so old that you ought to know a lot of stories about him.
 
 ===Chinese===
-**胁**：正是；源氏当年就住在这里，您这般年长，想必知道许多关于他的故事。
+
+**胁**：正是；光源氏当年就住在这里，您这般年长，想必知道许多关于他的故事。
 
 ===Original===
 **Chorus**：*（Telling out **Genji’s** thoughts.）*
@@ -1999,14 +2012,15 @@ I was made esquire at twelve, with the hat. The soothsayers unrolled my glories.
 Then I was recalled to the city. I passed from office to office. I was *naidaijin* in Miwotsukushi, I was *dajodaijin* in the lands of Otome, and *daijotenno* in Fuji no Uraba; for this I was called Hikam Kimi.
 
 ===Chinese===
-**地谣**：*（道出源氏的心曲。）*
+
+**地谣**：*（道出光源氏的心曲。）*
 若把逝去的日子一一数过，
 我的衣袖也将枯槁。[42]
 往事在桐壶；
 我回到母亲那可爱的小居，
 而天皇眷爱着我。
 我十二岁便蒙授近侍之职，行加冠之礼。相者为我一一展读日后的荣华。[43] 我被称为光源氏（Hikaru Genji）。我在帚木（Hahakigi）之国任中将（chujo）。我在红叶贺（maple-feasting）之土任中将。[44] 二十五岁来到须磨，尝尽海上漂泊的愁苦，无人侍奉我的梦境，无人听我讲古老的物语。
-后来我被召还京城。官职迁转不已。我在澪标（Miwotsukushi）时任内大臣（naidaijin），在乙女（Otome）之地任太政大臣（dajodaijin），又在藤裏叶（Fuji no Uraba）时为太上天皇；因此我被称为光君（Hikam Kimi）。
+后来我被召还京城。官职迁转不已。我在澪标（Miwotsukushi）时任内大臣（naidaijin），在乙女（Otome）之地任太政大臣（dajodaijin），又在藤里叶（Fuji no Uraba）时为太上天皇；因此我被称为光君（Hikam Kimi）。
 
 ===Original===
 **Waki**：But tell me exactly where he lived. Tell me all that you know about him.
@@ -2046,7 +2060,8 @@ That woodman is gone in the clouds.
 **Waki**：That “woodman” was Genji himself, who was here talking live words. I will wait for the night. I will stay here to see what happens. *（Announcing his act.[45]）* Then Fujiwara no Okinori lay down and heard the waves filled with music.
 
 ===Chinese===
-**胁**：那「樵夫」正是源氏本人，方才在此说着活生生的话语。我要等待夜晚。我要留在这里看个究竟。*（自报其行。[45]）*于是藤原兴范卧下歇息，听得海涛中充满了乐音。
+
+**胁**：那「樵夫」正是光源氏本人，方才在此说着活生生的话语。我要等待夜晚。我要留在这里看个究竟。*（自报其行。[45]）*于是藤原兴范卧下歇息，听得海涛中充满了乐音。
 
 ### Scene II / 第二场
 
@@ -2054,13 +2069,15 @@ That woodman is gone in the clouds.
 Scene II begins with the appearance of the **Second *Shite***, that is to say, a bright apparition of **Genji** in supernatural form.
 
 ===Chinese===
-第二场以第二仕手的登场开场，也就是说，源氏以超凡之姿、焕着光华现身。
+
+第二场以后仕手（第二仕手）的登场开场，也就是说，光源氏以超凡之姿、焕着光华现身。
 
 ===Original===
 **Genji**：How beautiful this sea is! When I trod the grass here I was called “Genji the gleaming,” and now from the vaulting heaven I reach down to set a magic on mortals. I sing of the moon in this shadow, here on this sea-marge of Suma. Here I will dance Sei-kai-ha, the blue dance of the sea waves.
 
 ===Chinese===
-**源氏**：这海何其美啊！当年我踏着这里的芳草时，人称「光辉的源氏」，如今我自高天俯身而下，向凡人施下魔力。我在这片荫翳中歌唱月亮，就在这须磨的海滨。在此我要舞一曲「青海波」（Seigaiha）——那碧色的海波之舞。
+
+**光源氏**：这海何其美啊！当年我踏着这里的芳草时，人称「光辉的源氏」，如今我自高天俯身而下，向凡人施下魔力。我在这片荫翳中歌唱月亮，就在这须磨的海滨。在此我要舞一曲《青海波》（Sei-kai-ha）——那碧色的海波之舞。
 
 ===Original===
 *（And then he begins to dance.）*
@@ -2109,7 +2126,8 @@ But I am come down out of sky
 To put my glamour on mortals.
 
 ===Chinese===
-**源氏**：我的名字世间皆知；
+
+**光源氏**：我的名字世间皆知；
 白浪之畔曾是我的居所；
 而我如今自天而降，
 向凡人布下我的光华。
@@ -2119,7 +2137,8 @@ To put my glamour on mortals.
 It is like the feel of things at Suma.
 
 ===Chinese===
-**地谣**：源氏的仪容何等典雅，
+
+**地谣**：光源氏的仪容何等典雅，
 恰似须磨万物的情味。
 
 ===Original===
@@ -2127,7 +2146,8 @@ It is like the feel of things at Suma.
 The wind is abated.
 
 ===Chinese===
-**源氏**：*（兼指舞姿之变。）*
+
+**光源氏**：*（兼指舞姿之变。）*
 风势平息了。
 
 ===Original===
@@ -2141,7 +2161,8 @@ The wind is abated.
 It seems like the springtime.
 
 ===Chinese===
-**源氏**：——萦绕在澄澈的长空。
+
+**光源氏**：——萦绕在澄澈的长空。
 恍然似春日时光。
 
 ===Original===
@@ -2357,7 +2378,8 @@ Truly a shameful story,
 A tale to bring shame on the gods.
 
 ===Chinese===
-**地谣**：I
+
+**地谣**：一
 到头来他们忘了，忘了。
 木标不再献上，
 风俗已经衰歇。
@@ -2382,7 +2404,8 @@ We return, and return to our lodging.
 The evening sun leaves a shadow.
 
 ===Chinese===
-II
+
+二
 恋之名目，
 如今化作小小符咒，
 只作一缕微弱的护符，
@@ -2454,16 +2477,17 @@ Very well then don’t tell us,
 But be sure we will come to the cave.
 
 ===Chinese===
+
 **地谣**：我们耗尽了整日直到黄昏，
 拨开荒草，
 在 Kefu 荒芜的路上跋涉，
 却还未走到那洞窟。
 哦，那边山上割草的人啊，
-请把这事故在心上。
+请把这事挂在心上。
 「霜还结在路上，
 你倒要问露水在哪里。
 这会儿谁告诉你？」
-好，那就不劳告诉你，
+好，那就不劳你告诉我们，
 可我们定要走到那洞窟。
 
 ===Original===
@@ -3064,9 +3088,10 @@ A wild place, unlit, and unfilled.
 - Chorus. This chorus sometimes speaks in place of the characters, sometimes explains the meaning of their movements.
 
 ===Chinese===
+
 - 百山姥（Hyakma Yamauba），一位歌者。
 - 山姥（Yamauba），山中女妖，剧中先以老妇之形现身。
-- 地谣。此地谣时代角色立言，时而解说其动作的含义。
+- 地谣。此地谣时而代角色立言，时而解说其动作的含义。
 
 ### Act I / 第一幕
 
@@ -3100,7 +3125,8 @@ Now we arrived at Sakaigawa.
 **Servant**：How strange! Oh! How mysterious! The day grows ere the time suddenly dark. What shall we do now?
 
 ===Chinese===
-**仆从**：好生奇怪！哎呀！好不可疑！天色未到时辰，忽然暗了下来。这可如何是好？
+
+**仆从**：好生奇怪！哎呀！好不奇妙！天色未到时辰，忽然暗了下来。这可如何是好？
 
 ===Original===
 **Old Woman**：Ho, ho, travellers, come, come stop over the night at my little mountain hut! The day has already set. This, the Azero mountain pass, is a place far away from human dwellings.
@@ -3252,7 +3278,8 @@ Now we arrived at Sakaigawa.
 **Yamauba**：The lovely moment of the spring like this night is valued beyond a thousand pounds. There is fragrance in the flowers; a shadow with the moon. Pray, do not idle away these precious spring moments. Sing quickly, sing quickly!
 
 ===Chinese===
-**山姥**：如这夜一般的春宵良辰，贵逾千金。花有芬芳，月有清影。求您莫把这类贵的春光虚掷了。快唱吧，快唱吧！
+
+**山姥**：如这夜一般的春宵良辰，贵逾千金。花有芬芳，月有清影。求您莫把这珍贵的春光虚掷了。快唱吧，快唱吧！
 
 ===Original===
 **Singer**：Now I will sing﻿—
@@ -3312,7 +3339,8 @@ Now we arrived at Sakaigawa.
 **Chorus**：The peak of Hosho no Mine Mountain makes one aspire toward a peak of Nirvana; the bottomless depth of the Mumyo valley makes him lament over the bottomless delusion of human life. This Yamauba, the mountain she-devil, knows not where she was born or where is her home. Carried ever by a cloud or water, she does know no place where she can not wander. Sometimes she helps the poor woodman with his heaviest load, and kindly sees him off out of a mountain with the sunken moon. Sometimes she slides herself into the weaver’s busy window, and lightens the work of the woman with tangled threads.
 
 ===Chinese===
-**地谣**：宝生峰（Hosho no Mine）之顶，令人仰慕涅槃之峰；无明谷（Mumyo）的无底之深，令人悲叹人生无底的痴迷。这山姥，山中的女妖，不知自己生于何处，家在何方。常为云水所载，天下没有她游不到的地方。有时她帮贫苦的樵夫背负最重的柴担，怀着月落，善心地送他出山。有时她悄然溜进织女繁忙的窗前，为那被乱线纠缠的女子减轻活计。
+
+**地谣**：宝生峰（Hosho no Mine）之顶，令人仰慕涅槃之峰；无明谷（Mumyo）的无底之深，令人悲叹人生无底的痴迷。这山姥，山中的女妖，不知自己生于何处，家在何方。常为云水所载，天下没有她游不到的地方。有时她帮贫苦的樵夫背负最重的柴担，伴着落月，好心地送他出山。有时她悄然溜进织女繁忙的窗前，为那被乱线纠缠的女子减轻活计。
 
 ===Original===
 **Yamauba**：But she is not a human being﻿—
@@ -3422,10 +3450,11 @@ The bay of Suma is associated in the mind of a Japanese reader not only with thi
 A recitation concerning Atsumori’s death takes place in the Interlude between the two Acts. These interludes are subject to variation and are not considered part of the literary text of the play.
 
 ===Chinese===
+
 十一世纪时，平氏（Taira）与源氏（Minamoto）两大豪族争夺霸权。1181 年，平家首领平清盛（Kiyomori）死去，平家的气运自此衰颓。1183 年，他们被迫逃离京都，携着幼帝仓皇西行。历经重重艰辛流离，他们屯驻于须磨（Suma）海滨，得舰队庇护。
 1184 年初，源氏来攻，在一之谷（Ichi-no-Tani）之战、生田（Ikuta）森林附近，将平家彻底击溃。就在此役中，清盛之侄敦盛（Atsumori）与其兄经正（Tsunemasa）双双战死。
 斩杀敦盛的熊谷直实（Kumagai no Naozane）俯身查看尸身时，发现他身旁横着一支锦囊包裹的竹笛。熊谷取了笛，交给自己的儿子。
-在日本读者心中，须磨海湾不仅系着这场战役，还系着源氏公子与行平（Yukihira）公子的物语。
+在日本读者心中，须磨海湾不仅系着这场战役，还系着光源氏公子与行平（Yukihira）公子的物语。
 关于敦盛之死的一段朗诵，见于两幕之间的间狂言（Interlude）。间狂言随时可更动，不算剧作文学正文的一部分。
 
 ### Characters / 人物表
@@ -4086,7 +4115,8 @@ There are two sayings about the pine-tree which are worth giving. One is *Matsu 
 In Titsingh’s *Japan* will be found an illustration of Takasago no ura.
 
 ===Chinese===
-3. 在村上氏的《播磨名所图会》（*Harima Meisho-zuwe*，《播磨国名所图说》，1863）卷三中，尾上（Onöe，*wo no uhe*）被描述为 Osada 的一处松原，那里座落着两座神社——*Sumiyoshi Myojin*（住吉明神）与 *Ohara Dai myojin*（小原大明神）。最终住吉有了三神，分镇上（较近？）中（较远？）下（最远？）三处水域。神功皇后（Jingu，公元 201–69）征服高丽之后，在此创建住吉神社，并命名此地为高砂（Takasago，高丘）。其后海岸线变迁，高砂（原是一个小港）湮没，旧高砂便成了尾上。〔或许这两株树原本就生长在这些神社近旁，及至津国之住吉出现，二者相邻的记忆便保存在了物语之中。〕
+
+3. 在村上氏的《播磨名所图会》（*Harima Meisho-zuwe*，《播磨国名所图说》，1863）卷三中，尾上（Onöe，*wo no uhe*）被描述为 Osada 的一处松原，那里坐落着两座神社——住吉明神（*Sumiyoshi Myojin*）与小原大明神（*Ohara Dai myojin*）。最终住吉有了三神，分镇上（较近？）中（较远？）下（最远？）三处水域。神功皇后（Jingu，公元 201–69）征服高丽之后，在此创建住吉神社，并命名此地为高砂（Takasago，高丘）。其后海岸线变迁，高砂（原是一个小港）湮没，旧高砂便成了尾上。〔或许这两株树原本就生长在这些神社近旁，及至津国之住吉出现，二者相邻的记忆便保存在了物语之中。〕
 关于这株松树，有两句俗谚值得一提。其一是 *Matsu to ifu ji wo sakashima yomeba tsuma to naru no de ureshikaro*（松字倒读便成妻，故可喜）；把 *ma*、*tsu*（*matsu*，松）两个音节倒过来读，便得 *tsu*、*ma*（*tsuma*，「配偶」），以日本式的巧思而言，这是一则妙语。其二则建基于对「松」字的拆解：*Matsu to ifu ji wo wakachite yomeba kimi to boku to no futari-zure*（松字拆开读，便是君与我二人）；把松字拆开，得「木」（*boku*，「树」）与「公」（*kimi*，「你」）。*Boku* 又恰是「僕」（「我自己」）的读音，于是这句谚语的意思便是：拆字拆出了「我」与「你」一对。前一谚关涉夫妻之爱，后一谚关涉朋友之谊。
 在蒂津（Titsingh）的《日本》一书中，可以找到高砂之浦（Takasago no ura）的插图。
 
@@ -4232,7 +4262,8 @@ In Titsingh’s *Japan* will be found an illustration of Takasago no ura.
 27. The last three lines are a slightly paraphrased rendering of the text. “Blue Sea Wave,” “Joyeuse Rentrée,” “Joy of a Thousand Autumns,” and “Joy of a Myriad Years,” are all titles of Chinese musical pieces.
 
 ===Chinese===
-27. 末三行是对原文的略微改写。「青海波」（Blue Sea Wave）、「还城乐」（Joyeuse Rentrée）、「千秋乐」（Joy of a Thousand Autumns）、「万岁乐」（Joy of a Myriad Years），皆是乐曲之名。
+
+27. 末三行是对原文的略微改写。《青海波》（Blue Sea Wave）、《还城乐》（Joyeuse Rentrée）、《千秋乐》（Joy of a Thousand Autumns）、《万岁乐》（Joy of a Myriad Years），皆是中国乐曲之名。
 
 ===Original===
 28. *Hito akiudo* (人商人). They bought, or kidnapped, youths of agreeable appearance for service in temples.
@@ -4283,10 +4314,11 @@ In *Minazukibarai*, for instance, a villager says to one who enquires what sight
 In Hanjo, a servant, on his master’s behalf, addresses Hanako, “Why dost thou not rave to day, Mad Woman? Rave now to amuse us.” Strange idea of fun﻿—yet not so strange when one remembers that, a century ago, people of fashion used to make up parties to view the antics of lunatics confined in Bedlam.
 
 ===Chinese===
+
 35. 法师问村人，那女子为何言语这般清明，并撺掇他说些能惹她狂乱的话，好让他取乐！村人于是告诉她，花儿正被风吹散。
 狂女物（*Kiōjomono*）中类似的情境并不罕见。狂女被唤出来作客人的余兴，她的呓语狂言，便供人消遣。
 例如在《六月祓》（*Minazukibarai*）中，村人回答询访本地有何可观的人说：「这里有个年轻的狂女……她手舞足蹈的模样最是有趣……我领你去见她。」
-在《班女》（Hanjo）中，仆人奉主人之命向花子（Hanako）说：「狂女，你今日为何不发狂？快发狂来让我们高兴。」好奇怪的取乐之法——不过想到一个世纪前，时麾人物还常结伴去围观贝德拉姆（Bedlam）疯人院里疯人的丑态，也就不足为怪了。
+在《班女》（Hanjo）中，仆人奉主人之命向花子（Hanako）说：「狂女，你今日为何不发狂？快发狂来让我们高兴。」好奇怪的取乐之法——不过想到一个世纪前，时髦人物还常结伴去围观贝德拉姆（Bedlam）疯人院里疯人的丑态，也就不足为怪了。
 
 ===Original===
 36. These ten lines are transferred bodily from Chinese verse.
@@ -4322,7 +4354,8 @@ In Hanjo, a servant, on his master’s behalf, addresses Hanako, “Why dost tho
 41. There is here the double-entente. The blossom will really come out: it is a day of anniversary or something of that kind; also Genji will appear in his proper glory, as the audience knows, though the *Waki* does not.
 
 ===Chinese===
-41. 此处有双重含义。花真的会开：那是一个纪念日或类似的日子；同时，正如观众所知而胁（Waki）未知的那样，源氏将以他本来的光华现身。
+
+41. 此处有双重含义。花真的会开：那是一个纪念日或类似的日子；同时，正如观众所知而胁（Waki）未知的那样，光源氏将以他本来的光华现身。
 
 ===Original===
 42. That is, this present manifestation in the shape of an old man will fade.

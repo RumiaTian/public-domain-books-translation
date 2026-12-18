@@ -48,6 +48,7 @@ The Professor tried him out in Spanish and told him he thought he knew enough to
 “I just got in this morning, and your name was the only one here I knew. I read an article by you in a magazine, about Fray Marcos. Father Duchene said it was the only thing with any truth in it he’d read about our country down there.”
 
 ===Chinese===
+
 「我想在这儿上学，圣彼得教授，我来是想请教您的主意。这城里我一个人也不认识。」
 「这么说，你是想进大学咯？你是哪个中学毕业的？」
 「我没上过中学，先生。难就难在这儿。」
@@ -58,7 +59,7 @@ The Professor tried him out in Spanish and told him he thought he knew enough to
 「读了多少卷？」
 「一卷卷通读下来的。」他坦然应对教授的提问，眼神坚定，正如他的声音。
 「哦，是这样。」圣彼得把铲子靠在墙上。他方才正在给他那些结红果的山楂树松土。「你能背出几行吗？」
-那小伙子便开口：「*Infandum, jubes renovare dolorem*（天哪，你要我重温那难以言说的悲痛），」一口气稳稳地往下背了五十行不止，直到圣彼得抬起一只手制止他。
+那小伙子便开口：「你要我重温那难以言说的悲痛（*Infandum, jubes renovare dolorem*），」一口气稳稳地往下背了五十行不止，直到圣彼得抬起一只手制止他。
 「好极了。你那位神父是个地道的拉丁学者。你的发音和语调都好。这位神父莫非是法国人？」
 「是的，先生。他是一位传教神父，比利时人。」
 「你跟他学过法文么？」
@@ -145,11 +146,12 @@ Again Mrs. St. Peter demurred. She told him very kindly that she couldn’t let 
 “Hold them still a moment,” said the Professor, looking down, not at the turquoises, but at the hand that held them: the muscular, many-lined palm, the long, strong fingers with soft ends, the straight little finger, the flexible, beautifully shaped thumb that curved back from the rest of the hand as if it were its own master. What a hand! He could see it yet, with the blue stones lying in it.
 
 ===Chinese===
+
 「博物馆，」他辛酸地说，「他们才不稀罕我们那些东西。他们要的是克里特或者埃及来的玩意儿。我宁可把我的罐子砸了，也不让他们得去。可这一只嘛，我倒愿意让它有个好归宿，摆在您这些漂亮东西当中，」他打量着四周，目光里满是欣赏。「我没地方放它们。它们碍我的事，尤其是那只大的。我的箱子在车站，可陶器我不放心丢在那儿。能这样囫囵着取出来，可不是常有的事。」
 「可是从什么里取出来，从哪儿？我想把来龙去脉都弄清楚。」
 「也许有朝一日，太太，我能讲给您听，」他说着，用那块手绢擦着沾满烟灰的手指。这回答客气却是不容再问的。他扣好旅行袋的带子，拿起帽子，又犹豫了一下，笑了。他从口袋里掏出一只鹿皮小袋，走到孩子们坐着的窗前座椅那儿，向她们伸出手，说：「这几样，我想送给两个小丫头。」他手心里躺着两块柔软的蓝石头，是知更鸟蛋的那种蓝，又像夏日风平浪静时海面的那种蓝。
 孩子们惊奇得了不得。「哎呀，这是什么？」
-「绿松石，刚从矿里采出来的样子，还没让珠宝匠动手过手脚、弄得发绿。印第安人喜欢的就是这种样子。」
+「绿松石，刚从矿里采出来的样子，还没让珠宝匠动过手脚、弄得发绿。印第安人喜欢的就是这种样子。」
 圣彼得太太又推辞了一番。她和颜悦色地告诉他，她不能让他把自己的石头送给孩子们。「这值不少钱呢。」
 「我不会卖的。是一位朋友送给我的。我有好多，对我没什么用，可它们能给小丫头当漂亮的玩物。」他说这话的语调那样恳切，那样动人，教人再无可推托。
 「拿稳一会儿，别动，」教授说，他低头看的不是那几块绿松石，而是托着石头的那只手：那只肌肉发达、布满纹路的手掌，那修长有力的指头、指端却柔软，那笔直的小指，那灵巧优美、从手掌其余部分往后弯过去的拇指，仿佛自有它的主意。多么好的一只手！他至今还看得见它，看得见那几块蓝石头躺在里头的样子。

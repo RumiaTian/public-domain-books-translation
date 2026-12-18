@@ -104,9 +104,9 @@ A baby cottontail had jumped up once right under his nose, stood there a second 
 
 His long legs tangled and untangled themselves as he run, and he was sure making speed. Around and around he went and finally lined out straight away from where his mammy was headed. She nickered for him and waited, all patience. He turned after a spell and headed for his mammy again the same as though he’d run acrost another enemy at the other end; and as he got close to his mammy he let out a buck, a squeal, a snort, and stopped﻿—he was sure some little wild horse.
 ===Chinese===
-有一回，一只小棉尾兔就在他鼻子底下蹦了起来，愣了一秒钟，吓得不敢动弹，跟着就从马驹那两条长腿中间一个猛子扎过去，直奔自己的洞去了；烟儿压根儿没瞧见那兔子，连有它在都不知道——不然他没准儿这会儿还跑着呢，因为他等的就是这个：一个撒腿跑的由头。不过后来他自己寻了个由头：过了一阵，他擦着一株又长又干的枯草过去，草梢儿挠着了他的肚皮，他尖嘶一声，打那儿窜了出去。
+有一回，一只小棉尾兔就在他鼻子底下蹦了起来，愣了一秒钟，吓得不敢动弹，跟着就从马驹那几条长腿中间一个猛子扎过去，直奔自己的洞去了；烟儿压根儿没瞧见那兔子，连有它在都不知道——不然他没准儿这会儿还跑着呢，因为他等的就是这个：一个撒腿跑的由头。不过后来他自己寻了个由头：过了一阵，他擦着一株又长又干的枯草过去，草梢儿挠着了他的肚皮，他尖嘶一声，打那儿窜了出去。
 
-他撒开腿跑，两条长腿缠了又解、解了又缠，那速度真叫快。他一圈又一圈地兜着，末了照直跑离了马妈妈去的那个方向。她朝他低嘶，等着，满满的都是耐性。过了一阵他折回来，又朝马妈妈跑去，那架势就像他在另一头又撞见了一个敌人；到了马妈妈跟前，他尥了一个蹶子、尖嘶一声、喷了个响鼻，站住了——他可真是一匹不折不扣的小野马。
+他撒开腿跑，几条长腿缠了又解、解了又缠，那速度真叫快。他一圈又一圈地兜着，末了照直跑离了马妈妈去的那个方向。她朝他低嘶，等着，满满的都是耐性。过了一阵他折回来，又朝马妈妈跑去，那架势就像他在另一头又撞见了一个敌人；到了马妈妈跟前，他尥了一个蹶子、尖嘶一声、喷了个响鼻，站住了——他可真是一匹不折不扣的小野马。
 
 ===Original===
 It took a couple of hours for them two to make that mile to the spring. The mother drank a lot of that good water, a few long breaths and drank some more till the thirst was all gone. Smoky came over and nosed at the pool, but he didn’t take on any of the fluid, it looked just like so much thin air to him, the same with the tender green grass that was beginning to grow in bunches everywhere; it was just growing for him to run on.
@@ -238,7 +238,7 @@ Smoky was the boss and pet of the herd for a good two weeks and then one day, he
 
 But Smoky never seen anything wrong to that, he went on to playing with every horse that would have him and it wasn’t long till he picked up with a young fillie and afterwards went to mingling with other young colts.
 ===Chinese===
-烟儿足足当了两个礼拜马群的头儿和心尖子；后来有一天，又来了一个小家伙——一匹枣红色的小马驹，才落地两天，跟在自己妈妈身边走了进来。烟儿被撂在了一边，眼睁睁看着那天早上在河边为他行过的那套热闹和忙乱，原样又演了一遍。兔褐马再一次一路打进那新来的小家伙心里，一转身就把烟儿忘了个干净。
+烟儿足足当了两个礼拜马群的头儿和心尖子；后来有一天，又来了一个小家伙——一匹骝色的小马驹，才落地两天，跟在自己妈妈身边走了进来。烟儿被撂在了一边，眼睁睁看着那天早上在河边为他行过的那套热闹和忙乱，原样又演了一遍。兔褐马再一次一路打进那新来的小家伙心里，一转身就把烟儿忘了个干净。
 
 可烟儿半点儿没觉得有什么不对，照旧哪匹马肯陪他玩就跟哪匹玩；没多久他搭上了一个小母马，跟着又跟别的小马驹们混在了一起。
 
@@ -265,6 +265,6 @@ His instinct had no warning to give as he strutted towards the smallest one of t
 
 But Smoky wasn’t as yet worried or even thought on what was to come, neither was the little white-faced calf he was exchanging squints with; and when the critter called her long-eared, split-hoofed baby to her side, Smoky just kicked up his heels, put his head down, and bucked and crowhopped all the way to where his mammy and the rest of the bunch was grazing.
 ===Chinese===
-他大摇大摆地朝那群生客里个头最小的一头走去——他挑中的正是这一头——一路上，本能没给过他半点警告。他不怕这动物，这动物瞧着也不怕他，于是烟儿越凑越近，直到两下里只隔一两英尺。烟儿和这个生客都还年幼，都好奇得厉害；两个谁也还不知道，等日后长大，彼此这一号的会面可多着呢——围拢牛群的「分群场」上要碰头，「日牧」上、「夜哨」上要碰头，在那一条条又长又热、尘土飞扬的赶牛道上也要碰头。到那时，会有个牧牛人骑在烟儿背上，赶着一整群牲口往前走——赶的正是一整群跟小烟儿那天忙着查访的这种一个模样的。到那时他们全长大了，自然另有年轻的一茬来顶班，把那些被赶去装车站的换下来。
+他大摇大摆地朝那群生客里个头最小的一头走去——他挑中的正是这一头——一路上，本能没给过他半点警告。他不怕这动物，这动物瞧着也不怕他，于是烟儿越凑越近，直到两下里只隔一两英尺。烟儿和这个生客都还年幼，都好奇得厉害；两个谁也还不知道，等日后长大，彼此这一号的会面可多着呢——围拢牛群的「分群场」上要碰头，「日间牛群」上、「值夜」上要碰头，在那一条条又长又热、尘土飞扬的赶牛道上也要碰头。到那时，会有个牛仔骑在烟儿背上，赶着一整群牲口往前走——赶的正是一整群跟小烟儿那天忙着查访的这种一个模样的。到那时他们全长大了，自然另有年轻的一茬来顶班，把那些被赶去装车站的换下来。
 
 不过烟儿这会儿既不担心，也压根儿没想过往后的事——跟他面对面互相瞪眼的这头小白脸牛犊，也一样没想过。后来那家伙把她那长耳朵、豁蹄子的小娃娃唤到身边去了，烟儿也就踢了踢后蹄，脑袋一低，又尥蹶子又打蹦儿地一路跑回他马妈妈和马群大伙儿吃草的地方去了。

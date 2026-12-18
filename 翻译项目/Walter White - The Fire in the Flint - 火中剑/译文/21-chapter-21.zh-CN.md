@@ -110,7 +110,7 @@ He paused for breath and then continued his vitriolic diatribe against the white
 “And where’s that cowardly husband of yours?” he demanded in a voice of rising fury. “Why didn’t he come and ask me to save your daughter? No, he’s like the rest of the damned cowards—makes his wife do it, thinking I’m fool enough not to know he’s there at the telephone telling you what to say. No, no, wait until I’m through! … He’s where? Atlanta? What’s he doing there? Why did he leave his daughter when he knew she might die any minute? Oh, no! You can’t feed me any bait like that! I’m through, I tell you—I’m through listening to the lying flattery you white folks use to fool ignorant and blind Negroes like me! What? Why—I don’t see—don’t understand! Oh, well, I suppose I might as well, then. Yes, I’ll be over within ten minutes. Tell Dr. Bennett to wait there until I come. What? He’s gone! All right, I’ll come! Goodbye!”
 
 ===Chinese===
-「还有你那个缩头缩脑的丈夫哪儿去了？」他声音里的怒意节节攀升地质问道。「他干嘛不来求我救你女儿？哼，他和那帮该死的懦夫一个样——支使他老婆来干，还当我蠢得看不出他就守在电话旁，教你该说什么话？不，不，等我说完！…… 他在哪儿？亚特兰大？他去那儿干什么？他明知道女儿随时都可能咽气，干嘛还丢下她？哦，休想！你休想拿这种饵来钓我！我受够了，告诉你——我受够了听你们白人那一套骗人的奉承，专门用来哄骗我这种又瞎又盲的黑人（Negro）！什么？怎么——我不明白——听不懂！哦，也罢，我想我只好如此了。好，我十分钟内就到。叫贝内特医生在那儿等我。什么？他已经走了！好，我来！再见！」
+「还有你那个缩头缩脑的丈夫哪儿去了？」他声音里的怒意节节攀升地质问道。「他干嘛不来求我救你女儿？哼，他和那帮该死的懦夫一个样——支使他老婆来干，还当我蠢得看不出他就守在电话旁，教你该说什么话？不，不，等我说完！…… 他在哪儿？亚特兰大？他去那儿干什么？他明知道女儿随时都可能咽气，干嘛还丢下她？哦，休想！你休想拿这种饵来钓我！我受够了，告诉你——我受够了听你们白人那一套骗人的奉承，专门用来哄骗我这种又无知又盲目的黑人（Negro）！什么？怎么——我不明白——听不懂！哦，也罢，我想我只好如此了。好，我十分钟内就到。叫贝内特医生在那儿等我。什么？他已经走了！好，我来！再见！」
 
 ===Original===
 Slightly puzzled, he hung up the receiver and sat for a minute gazing at the desk pad in front of him, but seeing nothing. Why should Roy Ewing have gone to Atlanta to see him? Ewing knew he’d be back on Friday. He had told him so before leaving. It was mighty strange for him to act that way.
@@ -122,7 +122,7 @@ His mother entered the room, awakened by the sound of his shouting over the tele
 ===Chinese===
 他略带困惑地挂上听筒，坐了一分钟，眼睛盯着面前的吸墨纸，却什么也看不见。罗伊·尤因干嘛要跑去亚特兰大找他？尤因知道他周五就回来。临走之前他还跟他打过招呼。他这么个做法，真是太奇怪了。
 
-他母亲进了屋——她在电话里喊叫的声音吵醒了。她为自己撇下他这么久，满怀歉意地对他说话。
+他母亲进了屋——被他在电话里喊叫的声音吵醒了。她为自己撇下他这么久，满怀歉意地对他说话。
 
 「玛米一直闹得不安生，」她解释道，「等我好歹把她哄安静了，准是在她床边坐着睡着了。」她脸上浮起一个怅惘的笑。「你瞧，我已经三天没合眼了。」
 
@@ -146,6 +146,6 @@ His mind intent on his own tragedy, Kenneth drove on, guiding his car without co
 ===Chinese===
 哈珀太太得了这句应承，也只好将就着安心了。她的忧惧既已平伏，肯尼思吻了吻她，搀着她上楼回她的房间。回到诊所，他把该用的东西装进药箱，走到后院的车库，摇转福特车的引擎，开车上了乔治亚大道——距那场降临到他和他一家人头上、出自这同一群白人之手的双重浩劫，前后还不到七十二个钟头，他便去给一个白人病人瞧病了。
 
-他驶出院子时，听见母亲从窗口唤他：「早点回来呀，乖乖。」她上一次这么唤他，已是十五年前的事了。…… 他驱车穿过中央城黑黢黢的街道——下了李街，驶过那些早已人去楼空的商铺，驶过邦联纪念碑，又越过那条看不见、却分明存在的界线，把中央城殷实的白人与那些不那么走运的白人分隔开来。……
+他驶出院子时，听见母亲从窗口唤他：「早点回来呀，乖乖。」她上一次这么唤他，已是十五年多前的事了。…… 他驱车穿过中央城黑黢黢的街道——下了李街，驶过那些早已人去楼空的商铺，驶过邦联纪念碑，又越过那条看不见、却分明存在的界线，把中央城殷实的白人与那些不那么走运的白人分隔开来。……
 
 肯尼思一心系在自己的悲剧上，往前开着车，毫无意识地、机械地驾着方向。他清醒的头脑忙着把这一连串事情翻来覆去地盘桓，想找出一处哪怕再小的落脚之地，好让自己的心思有个着落。……

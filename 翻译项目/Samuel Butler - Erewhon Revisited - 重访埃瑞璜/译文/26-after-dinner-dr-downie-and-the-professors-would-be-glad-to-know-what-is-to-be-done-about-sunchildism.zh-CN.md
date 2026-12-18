@@ -124,8 +124,6 @@ Indeed it was, for the tears were in her eyes all the time, as they were also in
 「愿上天降福于您和您的家人，」父亲说，「直到永永远远。」
 「这就够了，」乔治温言道。「现在你们二位握握手，就跟我上楼去吧。」
 
----
-
 ===Original===
 
 When all three of them had got calm, for George had been moved almost as much as his father and mother, they went upstairs, and Panky came for his answer. “You are very possibly right,” said my father﻿—“the version you hold to be corrupt is the one in common use amongst ourselves, but it is only a translation, and very possibly only a translation of a translation, so that it may perhaps have been corrupted before it reached us.”
@@ -137,7 +135,7 @@ My father did as Yram had told him; shook hands with everyone, said all that was
 
 三人各自定下神来——因为乔治所受的感动，比他父母也相差无几——他们上了楼，潘基教授便来讨他的答复。「您很可能是对的，」我父亲说——「您断为讹误的那个本子，正是我们自己中间通行的本子；可它也不过是一部译本，而且很可能只是部译本的译本，所以说不定还没传到我们手里之前，就已经弄讹了。」
 「这一说，」潘基教授道，「什么都解释通了。」说罢，他心满意足地走了。
-父亲又在一旁同亨德伦太太略谈了几句她的孙女和乔治——因为雅拉姆早已告诉他，老太太对这段情缘知之甚详——随后，乔治见父亲维持外表的镇定实在艰难，便说：「希格斯先生，街上已经空了，我们还是走吧。」
+父亲又在一旁同亨德伦太太略谈了几句她的外孙女和乔治——因为雅拉姆早已告诉他，老太太对这段情缘知之甚详——随后，乔治见父亲维持外表的镇定实在艰难，便说：「希格斯先生，街上已经空了，我们还是走吧。」
 父亲依着雅拉姆的嘱咐行事：同众人一一握了手，照例该说的话尽拣简短的说，便随乔治出了屋。市长送他们到门口，还替父亲解了一场尴尬：「希格斯先生，您我相知已深，深到不必说破的地步了。再会，愿您到家之前一路无灾无难。」
 
 ===Original===

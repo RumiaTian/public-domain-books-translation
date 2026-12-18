@@ -14,11 +14,12 @@ Emma Lou had heard much of his activity, and had been surprised to find herself 
 Negroes had not liked Campbell Kitchen’s delineation of their life in the world’s greatest colored city. They contended that, like *Nigger Heaven* by Carl Van Vechten, the book gave white people a wrong impression of Negroes, thus lessening their prospects of doing away with prejudice and race discrimination. From what she had heard, Emma Lou had expected to meet a sneering, obscene cynic, intent upon ravaging every Negro woman and insulting every Negro man, but he proved to be such an ordinary, harmless individual that she was won over to his side almost immediately.
 
 ===Chinese===
+
 两年过去了。《歌舞厅女郎》在外巡演了一年，回到纽约，剧团解散。阿琳正准备去欧洲，决定不带女仆随行。不过她决意临走前给埃玛·卢另寻一份差事。她在朋友中间挨个打听，可她认识的那些正忙着登台的演员，没有一个是缺人手的；直到启航前夜，她才总算把埃玛·卢安插进克莱尔·斯隆（Clere Sloane）家里——从前的一位舞台美人，嫁给了一位美国名作家，从此退出了公众生活。
 
 埃玛·卢很快便喜欢上了这个新去处。她做克莱尔的贴身女仆，觉得比跟着阿琳在剧院里省心得多。克莱尔不那么喜怒无常，也不那么风风火火。她过着相当优游的日子，待埃玛·卢与其说当仆人，不如说当女伴。克莱尔的丈夫坎贝尔·基钦（Campbell Kitchen）也和气可亲，只是起初埃玛·卢难得同他照面，因为他同妻子过的实际上是各归各的日子，只在吃饭时、有客时，或碰巧两人同一个钟点起身吃早饭时才见面。偶尔，他们一同去看看戏或赴个聚会，有时也在家请客，但通常各走各的路。
 
-坎贝尔·基钦同许多别的白人艺术家和知识分子一样，对哈莱姆起了兴致。黑人和一切带黑人味儿的东西成了一时风尚，哈莱姆成了一处圣地，引得人们发热似的络绎朝拜。坎贝尔·基钦同卡尔·范维克滕（Carl Van Vechten）一道，是这场“探访哈莱姆，结识黑人”运动的头号推手。同许多别的白人不同，他还真心想发掘黑人生活中那些他认定终能为黑人换得美国生活里更舒坦地位的东西，这一点相当诚恳。正是在新闻界高层掀起鼓动、给这股精神狂热煽风添柴的，是他。把许多默默无闻的布鲁斯歌手挖掘出来、广而告之的，是他。给多半年轻黑人作家当后台、亲自把他们的稿子送到出版商和编辑手里的，也是他。他们中间多数人还没什么可说、还不知道该怎么说就出了书，这不能全怪他。要怪的，倒是那起子赶时髦的美国公众：他们跟着乐队车起哄，不断嚷着还要再来一个，不是因为它有什么出众之处，而是图它耸人听闻，图它那套伪蛮荒的装点。
+坎贝尔·基钦同许多别的白人艺术家和知识分子一样，对哈莱姆起了兴致。黑人和一切带黑人味儿的东西成了一时风尚，哈莱姆成了一处圣地，引得人们发热似的络绎朝拜。坎贝尔·基钦同卡尔·范维克滕（Carl Van Vechten）一道，是这场“探访哈莱姆，结识黑人”运动的头号推手。同许多别的白人不同，他还真心想发掘黑人生活中那些他认定终能为黑人换得美国生活里更舒坦地位的东西，这一点相当诚恳。最早在新闻界高层掀起鼓动、助推了黑人灵歌热潮的，是他。把许多默默无闻的布鲁斯歌手挖掘出来、广而告之的，是他。给多半年轻黑人作家当后台、亲自把他们的稿子送到出版商和编辑手里的，也是他。他们中间多数人还没什么可说、还不知道该怎么说就出了书，这不能全怪他。要怪的，倒是那起子赶时髦的美国公众：他们跟着乐队车起哄，不断嚷着还要再来一个，不是因为它有什么出众之处，而是图它耸人听闻，图它那套伪蛮荒的装点。
 
 埃玛·卢对他的这些作为早有耳闻，发觉自己进了他的家门，很是意外。近来他写了一本关于哈莱姆黑人生活的书，作者本意是要诚恳地呈现哈莱姆生活中那些让他感兴趣的方面。坎贝尔·基钦属于美国现代作家中的世故一派。他的小说多少算些奇幻味的现实主义，在生活的水面上轻捷地掠过，却又总能借浅显照出深处。他那本写哈莱姆的书在文学上是失败了，因为作者想当然地认定这个题材非严肃处理不可。于是他撇开了自己在其他作品里立下的路数，炮制出一锅劲头十足、热闹好看的大杂烩：怪诞被伤感扼死，情欲同庸俗打架。
 
@@ -169,13 +170,15 @@ Though meaning well, she did not know that it was precisely because he was one o
 ---
 
 ===Chinese===
-两人都有了情郎，都是在教堂的各样聚会和联欢上认识的。格温德琳执意要她们晾着那些“浅黄肤”，又时常对两人俘获的棕色、黑色小子如痴如醉。埃玛·卢对哪一个也热乎不起来。他们个个显得那么年少、那么乏味。那副无所不晓的派头让她好笑；那套装出来的教门里的清纯本分——多半停留在嘴上——叫她疲惫。他们的世界那么小——教堂、学校、家、妈妈、爸爸、聚会、前程。她免不了拿他们同阿尔瓦比，把他们归作一窝病崽子，自己逗自己发笑。阿尔瓦是条斗牛犬，还是条壮实的。可这些病崽子——她这样叫他们——正是下一代黑人领袖，下一代体面社会中人。他们有前程；阿尔瓦呢，活着不为什么，只为从每一个活着的瞬间里榨出点快活。他不建造什么；那窝崽子会建造——至少，不管造没造，功劳总会记在他们头上。她发觉自己对她们可能建造的一切出奇地无动于衷。她看不出他们造与不造，于这个世界有多大分别。在坎贝尔·基钦门下几个月的世故阅读，把经验播下的悲观种子催了芽。生活无非一场噩梦，万变不离其宗。狗都有得意的一天，狗也都有一死。她如今结识的这些一本正经的小体面人，在她眼里卑贱得无以复加。个个伪善，个个无色无味。他们行他们所谓的罪，同他们侍奉上帝、家庭、种族一样，都是那一副无色无味的做派。谁也没有阿尔瓦那股火气与兴头，也没有他那副没心没肺。她终于结识了“正路人”，却发现他们相当不对路。
+
+两人都有了情郎，都是在教堂的各样聚会和联欢上认识的。格温德琳执意要她们晾着那些“浅黄肤”，又时常对两人俘获的棕色、黑色小子如痴如醉。埃玛·卢对哪一个也热乎不起来。他们个个显得那么年少、那么乏味。那副无所不晓的派头让她好笑；那套装出来的教门里的清纯本分——多半停留在嘴上——叫她疲惫。他们的世界那么小——教堂、学校、家、妈妈、爸爸、聚会、前程。她免不了拿他们同阿尔瓦比，把他们归作一窝病崽子，自己逗自己发笑。阿尔瓦是条斗牛犬，还是条壮实的。可这些病崽子——她这样叫他们——正是下一代黑人领袖，下一代体面社会中人。他们有前程；阿尔瓦呢，活着不为什么，只为从每一个活着的瞬间里榨出点快活。他不建造什么；那窝崽子会建造——至少，不管造没造，功劳总会记在他们头上。她发觉自己对他们可能建造的一切出奇地无动于衷。她看不出他们造与不造，于这个世界有多大分别。在坎贝尔·基钦门下几个月的世故阅读，把经验播下的悲观种子催了芽。生活无非一场噩梦，万变不离其宗。狗都有得意的一天，狗也都有一死。她如今结识的这些一本正经的小体面人，在她眼里卑贱得无以复加。个个伪善，个个无色无味。他们行他们所谓的罪，同他们侍奉上帝、家庭、种族一样，都是那一副无色无味的做派。谁也没有阿尔瓦那股火气与兴头，也没有他那副没心没肺。她终于结识了“正路人”，却发现他们相当不对路。
 
 话虽如此，她还是压下心头渐长的不满，一头扎进功课里。坎贝尔·基钦三番五次对她讲：经济独立几乎是一切难题的解。哪天谋得一份薪水丰厚的好位置，就再不必发愁。其余的自会跟上来，她会发觉自己从追人的一变而为被追的。这便是她如今信奉、如今皈依的福音。她发奋读书，修完了师范学院的课程，参加并通过了教育委员会的考试，又机械地跟着格温德琳转，装作同她同好同恶。一切很快会功德圆满。前途许下的那点乐观，把她那一套悲观教义冲淡了。她甚至对在圣马可结识的一个青年男子起了些兴致。格温德琳偏给泼了冷水：“嗐，埃玛·卢，他是那种浅黄黑鬼；你可别同他搅到一块儿。”
 
 她一片好意，却不知道恰恰因为他属于那种“浅黄黑鬼”，埃玛·卢才喜欢他。
 
 ---
+
 ===Original===
 Emma Lou and her new “yaller nigger,” Benson Brown, were returning from church on a Tuesday evening where they had attended a Young People’s Bible Class. It was a beautiful early fall night, warm and moonlit, and they had left the church early, intent upon slipping away from Gwendolyn, and taking a walk before they parted for the night. Emma Lou had no reason for liking Benson save that she was flattered that a man as light as he should find himself attracted to her. It always gave her a thrill to stroll into church or down Seventh Avenue with him. And she loved to show him off in the reception room of the Y.W.C.A. True, he was almost as colorless and uninteresting to her as the rest of the crowd with whom she now associated, but he had a fair skin and he didn’t seem to mind her darkness. Then, it did her good to show Gwendolyn that she, Emma Lou, could get a yellow-skinned man. She always felt that the reason Gwendolyn insisted upon her going with a dark-skinned man was because she secretly considered it unlikely for her to get a light one.
 
@@ -186,7 +189,8 @@ Benson had suggested their walk and Emma Lou had chosen Seventh Avenue in prefer
 Emma Lou didn’t feel like arguing. She walked along in silence, holding tightly to Benson’s arm and wondering whether or not Alva was somewhere on Seventh Avenue. Strange she had never seen him. Perhaps he had gone away. Benson wished to stop in order to listen to one of the street speakers who, he informed Emma Lou, was mighty smart. It seemed that he was the self-styled mayor of Harlem, and his spiel nightly was concerning the fact that Harlem Negroes depended upon white people for most of their commodities instead of opening food and dress commissaries of their own. He lamented the fact that there were no Negro store owners, and regretted that wealthy Negroes did not invest their money in first class butcher shops, grocery stores, et cetera. Then, he perorated, the Jews, who now grew rich off their Negro trade, would be forced out, and the money Negroes spent would benefit Negroes alone.
 
 ===Chinese===
-星期二晚上，埃玛·卢同她新到手的“浅黄黑鬼”本森·布朗（Benson Brown）从教堂回来，两人在那儿上了青年读经班。初秋的夜晚很美，暖洋洋的，月色满满；他们早早地出了教堂，存心甩开格温德琳，在道别之前散一会儿步。埃玛·卢喜欢本森说不上什么道理，无非是暗自得意：一个肤色浅到他这一步的男人，竟会觉出自己被他看中。同他并肩走进教堂，或是在第七大道上同行，总让她一阵阵心头发热。她还爱领他到女青年会的会客室里亮亮相。诚然，同她如今来往的这一群人比，他在她眼里差不多一样乏味、一样没有颜色；可他皮肤白净，又似乎并不嫌弃她黑。再说，让格温德琳瞧瞧她埃玛·卢也弄得到一个黄皮肤男人，这口气出得着实受用。她一直觉得，格温德琳死活要她同深肤色男人来往，暗地里无非是断定她弄不到浅的。
+
+星期二晚上，埃玛·卢同她新到手的“浅黄黑鬼”本森·布朗（Benson Brown）从教堂回来，两人在那儿上了青年读经班。初秋的夜晚很美，暖洋洋的，月色满满；他们早早地出了教堂，存心甩开格温德琳，在道别之前散一会儿步。埃玛·卢喜欢本森说不上什么道理，无非是暗自得意：一个肤色浅到他这一步的男人，竟会被自己吸引。同他并肩走进教堂，或是在第七大道上同行，总让她一阵阵心头发热。她还爱领他到女青年会的会客室里亮亮相。诚然，同她如今来往的这一群人比，他在她眼里差不多一样乏味、一样没有颜色；可他皮肤白净，又似乎并不嫌弃她黑。再说，让格温德琳瞧瞧她埃玛·卢也弄得到一个黄皮肤男人，这口气出得着实受用。她一直觉得，格温德琳死活要她同深肤色男人来往，暗地里无非是断定她弄不到浅的。
 
 本森是个没棱没角的人。他父亲原是传教士，后来改行当普尔曼卧车乘务员，因为禁酒以来，车上挣的比讲坛上多。他母亲是教会里的活跃分子、俱乐部妇女，现任牧师称她“本社区的柱石之一”。本森本人在念大学，学的是商业方法与工商管理。中学他念了六年才念完；大学看样子还要拖得久得多。他有一张平塌塌、没起色、脏兮兮的黄脸，顶着一头红兮兮的粗鬈发，缀着两只灰眼睛。人如其蠢，丑得出奇。旁人多多少少拿他当笑料，偏偏埃玛·卢像是拿他当了真；他乐得她看上自己，同她得意于钓上他，正是一样。他都盘算起退学、做工、娶她了；而埃玛·卢虽没料到这般闪电收场，眼里也只剩两样东西：他的肤色，和他献上的殷勤。
 
@@ -223,15 +227,16 @@ Hours passed. Finally the lady came into the room again to see if he or the baby
 Alva got up and paced the room. He felt that he could no longer remain flat on his back. His stomach ached, but it also craved for alcoholic stimulant. So did his brain and nervous system in general. Inadvertently, in one of his trips across the room, he looked into the dresser mirror. What he saw there halted his pacing. Surely that wan, dissipated, bloated face did not belong to him. Perhaps he needed a shave. He set about ridding himself of a week’s growth of beard, but being shaved only made his face look more like the face of a corpse. It was liquor he needed. He wished to hell someone would come along and get him some. But no one came. He went back to bed, his eyes fixed on the clock, watching its hands approach midnight. Five minutes to go.﻿ ﻿… There was a knock on the door. Eagerly he sat up in the bed and shouted, “Come in.”
 
 ===Chinese===
+
 一个出租车司机把阿尔瓦从酒馆送回了家——他在那儿胃痉挛发作，瘫倒了。那是星期一。医生来诊了。病势不轻：胃壁几乎烂穿，整个身子也在纵欲里掏空了。除非彻底休养，戒绝酒水同一切耗损，再无痊愈之望。这倒没怎么叫阿尔瓦犯愁。困在床上他嫌烦，可死不死的，不在他心上。他对杰拉尔丁说，这辈子欠他的本就没几文。欠魔鬼的账，就让魔鬼收去好了，他乐得奉陪。杰拉尔丁可着了急。阿尔瓦若是死了，或者瘫上一年半载，就意味着那个畸形孩子要她独自挑。这副担子她不要。她打定主意不要，也打定主意不伺候阿尔瓦。
 
 阿尔瓦病倒的那个星期一过后，到了星期五早上，杰拉尔丁照常出门上工，当夜却没有回来。那个星期，她每天早晨捎走一包这个、一包那个，把大部分衣裳运了出去。工钱里她攒出了去芝加哥的路费。挑中芝加哥，是因为有个对她有意思的男人住在那儿。她给他去过信，他接信大喜。他开着一处自助公寓派对，正缺个她这样的坐堂女掌。她把一包包细软一天天寄放在一个女友处，收进一只二手皮箱，只等星期六发了工钱就动身。本打算星期五夜里再回家一趟，临了却犹豫了：横竖人已经出来了，在纽约只剩二十四个钟头，索性趁这时分脱身。若回去，说不定露了马脚，要么就是一时心软，又留下了。
 
 星期五杰拉尔丁没从工上回来，阿尔瓦并不怎么意外。五点半一过，隔壁那女人一刻钟一趟地进来问：“你太太还没回来？”她巴不得甩掉这个天天塞到她手里的孩子。她自己有活要干，自家丈夫孩子的晚饭要做；再说，看孩子只算了她白天的钱，可没人雇她连日带夜地看。不打算自己带孩子的人，就不该生孩子。末了阿尔瓦叫她把孩子送回他屋里……太太快回来了。可他心里透亮，杰拉尔丁不会回来了。好一个烂摊子。他做不了工，兴许还得在床上再躺一个星期，也许两个。钱眼看见了底，如今又没了杰拉尔丁拿工钱付房租。妈的。怎么办……怎么办？孩子他带不了。送去收容机构，人家还要他出抚养费。可惜他不认得什么人，能把这孩子一撂了之，像当年他妈撂下他那样。他开始想酒了。
 
-几个钟头过去。那位太太终于又进屋来，看看他或孩子要不要什么。杰拉尔丁没回来，她心里有数。两间屋当中那道板壁薄得很，这边人干什么说什么，那边听得一清二楚。阿尔瓦对她说，他太太准是去长岛看她生病妈去了。他求她替他照看一下孩子，这份额外的操劳，他愿意贴钱。整个这桩事给了她莫大的快乐。她红光满面地出去，急不可待地要把她那一套说法讲给同院的房客们听。
+几个钟头过去。那位太太终于又进屋来，看看他或孩子要不要什么。杰拉尔丁没回来，她心里有数。两间屋当中那道板壁薄得很，这边人干什么说什么，那边听得一清二楚。阿尔瓦对她说，他太太准是去长岛看她生病的妈去了。他求她替他照看一下孩子，这份额外的操劳，他愿意贴钱。整个这桩事给了她莫大的快乐。她红光满面地出去，急不可待地要把她那一套说法讲给同院的房客们听。
 
-阿尔瓦爬起来，在屋里踱步。他觉得自己再躺不下去了。胃疼，可胃也在讨酒喝；他的脑子、他整个的神经系统，都在讨。踱到某一趟，他无意间瞥见五斗柜上的镜子。镜中的东西止住了他的脚步。那张灰败、纵欲、浮肿的脸，总不见得是他的吧。兴许是胡子没刮。他动手剃掉一礼拜的胡茬，刮完，那张脸反倒更像死人的了。他要的是酒。恨不能天降一个人来，给他弄点进去。可一个人也没有。他回床上躺下，眼睛盯着时钟，看指针往午夜挪。还差五分。……有人敲门。他一跃坐起，喊了声：“进来。”
+阿尔瓦爬起来，在屋里踱步。他觉得自己再躺不下去了。胃疼，可胃也在讨酒喝；他的脑子、他整个的神经系统，都在讨。踱到某一趟，他无意间瞥见五斗柜上的镜子。镜中的东西止住了他的脚步。那张灰败、纵欲、浮肿的脸，总不见得是他的吧。兴许是胡子没刮。他动手剃掉一礼拜的胡茬，刮完，那张脸反倒更像死人的了。他要的是酒。恨不能天降一个人来，给他弄点进去。可一个人也没有。他回床上躺下，眼睛盯着时钟，看指针往午夜挪。还差五分……有人敲门。他一跃坐起，喊了声：“进来。”
 
 ===Original===
 But he was by no means expecting or prepared to see Emma Lou.
@@ -310,15 +315,16 @@ For the first time now she also saw how Alva had used her during both periods of
 Campbell Kitchen had told her that when she found economic independence, everything else would come. Well now that she had economic independence she found herself more enslaved and more miserable than ever. She wondered what he thought of her. She had never tried to get in touch with him since she had left the Y.W.C.A., and had never let him know of her whereabouts, had just quit communicating with him as unceremoniously as she had quit the Y.W.C.A. No doubt Gwendolyn had told him the whole sordid tale. She could never face him again unless she had made some effort to reclaim herself. Well, that’s what she was going to do. Reclaim herself. She didn’t care what became of Alva Junior. Let Alva and that yellow slut of a wife of his worry about their own piece of tainted suet. She was leaving. She was going back to the Y.W.C.A., back to St. Mark’s A.M.E. Church, back to Gwendolyn, back to Benson. She wouldn’t stay here and have that child grow up to call her “black mammy.” Just because she was black was no reason why she was going to let some yellow nigger use her. At once she was all activity. Putting Alva Junior’s nightgown on, she laid him back into his crib and left him there crying while she packed her trunk and suitcase. Then, asking the woman in the next room to watch him until she returned, she put on her hat and coat and started for the Y.W.C.A., making plans for the future as she went.
 
 ===Chinese===
+
 更叫她难受的，是隔壁那女人的闲话。夜里躺在床上，或是坐在桌前备教案，她都听得见她对着每一个碰巧上门的人讲——
 
-“你晓得隔壁那个男人吧？咳，听我说。他老婆把他甩啦，可不假，甩得他直挺挺躺在床上动弹不得，连孩子一块儿撂给了他。真的，就这么回事。哪天早晨大大方方一出门，说是上工，就再没影儿了。跟着这小黑妮子就上门了。他老婆跑的那天夜里，我亲耳听见她敲的门。起先他还愣了一愣，跟着就灌起迷汤来，又亲又抱，一口一个多爱她多爱她，她呢，傻乎乎一直哭个没完。这辈子没听过这种事。第二天一早她就搬了进来，一直住到这会儿。你没瞧见她疼那孩子那份儿，亲得就跟亲妈似的。如今她在这儿了，也上工了，那黑鬼病也好了，你猜他干吗？照样往外跑，喝得比跟他老婆那阵儿还凶。你信不信？一礼拜三夜四夜不沾家，她呢，天天一早麻利出门赶钟点。……”
+“你晓得隔壁那个男人吧？咳，听我说。他老婆把他甩啦，可不假，甩得他直挺挺躺在床上动弹不得，连孩子一块儿撂给了他。真的，就这么回事。哪天早晨大大方方一出门，说是上工，就再没影儿了。跟着这小黑妮子就上门了。他老婆跑的那天夜里，我亲耳听见她敲的门。起先他还愣了一愣，跟着就灌起迷汤来，又亲又抱，一口一个多爱她多爱她，她呢，傻乎乎一直哭个没完。这辈子没听过这种事。第二天一早她就搬了进来，一直住到这会儿。你没瞧见她疼那孩子那份儿，亲得就跟亲妈似的。如今她在这儿了，也上工了，那黑鬼病也好了，你猜他干吗？照样往外跑，喝得比跟他老婆那阵儿还凶。你信不信？一礼拜三夜四夜不沾家，她呢，天天一早麻利出门赶钟点……”
 
 这话听到第二十来遍，埃玛·卢在心里发狠：再不要听第二遍。（她还打算申请调去一所新学校，东城意大利人区的一所，免得同那么多有色教师共事。）她把小阿尔瓦从摇篮里抱出来，褪下睡袍，让他光溜溜躺在自己膝上。她爱抚摩他那温润蜜色的小身子，爱在卸下矫形架之后摩挲他那小小的、弯曲的四肢。他往后会落个什么下场呢？她显然不能再同阿尔瓦过下去，也断不能把小阿尔瓦永远留在身边。万一那起子坏心肠的教师查出她的日子是怎么过的，报到学务当局去呢？她还有德行教书育人吗？她想起同格温德琳最后那场对话。
 
 直到如今她才算看明白，两段来往里，阿尔瓦都是怎样使唤她的。她也明白了，自己于他，自始至终不过一桩买卖。他一样不喜欢深肤色的女人。他从不带她见朋友，从没当众给过一点表示，说她是他的姑娘。如今他带男朋友回家，开口闭口把她介绍成小阿尔瓦的奶妈。她就是这么个角色，小阿尔瓦的奶妈，而且是个地地道道的黑奶妈。
 
-坎贝尔·基钦对她说过：经济独立一到手，其余自来。如今经济独立到手了，她却发觉自己受的辖制更深、日子更苦。他如今怎么看她？打离开女青年会，她没想过去同他联络，也没让他知道自己的下落，同甩开女青年会一样不打招呼，同他断了音讯。不用问，那桩腌臜事，格温德琳早原原本本讲给他了。不先把自己挣回来，她再没脸见他。好，挣回来，这正是她要做的。小阿尔瓦是死是活，随他去。让阿尔瓦同他那个黄皮荡妇老婆，操心他们自己那块变质板油去。她走。她回女青年会去，回圣马可教堂去，回格温德琳那儿去，回本森那儿去。她断不住在这儿，养大个孩子开口唤她“黑奶妈”。她黑，不等于就活该叫哪个浅黄黑鬼作践。想到就做。她给小阿尔瓦尔套上睡袍，放回摇篮，任他在里面啼哭，自己收拾皮箱和手提箱。然后托隔壁那女人照看到她回来，戴上帽子，穿上外套，往女青年会去，一路盘算着往后的日子。
+坎贝尔·基钦对她说过：经济独立一到手，其余自来。如今经济独立到手了，她却发觉自己受的辖制更深、日子更苦。他如今怎么看她？打离开女青年会，她没想过去同他联络，也没让他知道自己的下落，同甩开女青年会一样不打招呼，同他断了音讯。不用问，那桩腌臜事，格温德琳早原原本本讲给他了。不先把自己挣回来，她再没脸见他。好，挣回来，这正是她要做的。小阿尔瓦是死是活，随他去。让阿尔瓦同他那个黄皮荡妇老婆，操心他们自己那块变质板油去。她走。她回女青年会去，回圣马可教堂去，回格温德琳那儿去，回本森那儿去。她断不住在这儿，养大个孩子开口唤她“黑奶妈”。她黑，不等于就活该叫哪个浅黄黑鬼作践。想到就做。她给小阿尔瓦套上睡袍，放回摇篮，任他在里面啼哭，自己收拾皮箱和手提箱。然后托隔壁那女人照看到她回来，戴上帽子，穿上外套，往女青年会去，一路盘算着往后的日子。
 
 ===Original===
 Halfway there she decided to telephone Benson. It had been seven months now since she had seen him, seven months since, without a word of warning or without leaving a message, she had disappeared, telling only Gwendolyn where she was going. While waiting for the operator to establish connections, she recalled the conversation she and Gwendolyn had had at the time, recalled Gwendolyn’s horror and disgust on hearing what Emma Lou planned doing, recalled﻿ ﻿… someone was answering the phone. She asked for Benson, and in a moment heard his familiar:
@@ -448,6 +454,7 @@ The four boys had by this time opened the door and staggered out into the hallwa
 For the moment Emma Lou did not know what to do. Her first impulse was to strike him, but she was restrained because underneath the loathsome beast that he now was, she saw the Alva who had first attracted her to him, the Alva she had always loved. She suddenly felt an immense compassion for him and had difficulty in stifling an unwelcome urge to take him into her arms. Tears came into her eyes, and for a moment it seemed as if all her rationalization would go for naught. Then once more she saw Alva, not as he had been, but as he was now, a drunken, drooling libertine, struggling to keep the embarrassed Bobbie in a vile embrace. Something snapped within her. The tears in her eyes receded, her features grew set, and she felt herself hardening inside. Then, without saying a word, she resolutely turned away, went into the alcove, pulled her suitcases down from the shelf in the clothes-closet, and, to the blasphemous accompaniment of Alva berating Bobbie for wishing to leave, finished packing her clothes, not stopping even when Alva Junior’s cries deafened her, and caused the people in the next room to stir uneasily.
 
 ===Chinese===
+
 “你他妈的怎么回事？”他冲博比吼，不等回话，伸手攥住博比的胳膊，把他一把拽回床上。
 
 “给我待着，我叫你起来再起来。”
@@ -456,5 +463,4 @@ For the moment Emma Lou did not know what to do. Her first impulse was to strike
 
 四个小子这会儿已拉开门，趔趄着涌进过道。博比战战兢兢地往旁边挪，阿尔瓦朝埃玛·卢狞笑着咆哮：“看不惯——”
 
-这会儿埃玛·卢不知所措。头一个冲动是扇他一记耳光，可她忍住了：在这具如今令她作呕的畜生底下，她看见了当初把她吸过去的那张阿尔瓦的脸，那个她始终爱着的阿尔瓦。她突然对他涌起莫大的怜悯，好容易才按住那阵不合时宜的冲动，没把他搂进怀里。眼泪涌上眼眶；有一瞬，她那些好不容易想通的道理，眼看要全盘作废。随即她又看见了阿尔瓦——不是从前那个，而是眼前这个：一个醉醺醺、淌着口水的浪荡子，死死箍着窘迫的博比不放。她心里有什么东西断了。眼里的泪退了下去，五官绷紧，她觉得自己从里面硬了起来。然后，一句话也没有，她毅然转过身，走进壁龛间，从衣橱的架子上取下手提箱，就着阿尔瓦痛骂博比要走的那一串渎神的话权当伴奏，收拾完她的衣裳；小阿尔瓦的啼哭震得她耳朵发聋、搅得隔壁的人翻来覆去不安生，她也没有停手。
-
+这会儿埃玛·卢不知所措。头一个冲动是扇他一记耳光，可她忍住了：在这具如今令她作呕的畜生底下，她看见了当初把她吸过去的那张阿尔瓦的脸，那个她始终爱着的阿尔瓦。她突然对他涌起莫大的怜悯，好容易才按住那阵不合时宜的冲动，没把他搂进怀里。眼泪涌上眼眶；有一瞬，她那些好不容易想通的道理，眼看要全盘作废。随即她又看见了阿尔瓦——不是从前那个，而是眼前这个：一个醉醺醺、淌着口水的浪荡子，死死箍着窘迫的博比不放。她心里有什么东西断了。眼里的泪退了下去，五官绷紧，她觉得自己从里面硬了起来。然后，一句话也没有，她毅然转过身，走进凹室，从衣橱的架子上取下手提箱，就着阿尔瓦痛骂博比要走的那一串渎神的话权当伴奏，收拾完她的衣裳；小阿尔瓦的啼哭震得她耳朵发聋、搅得隔壁的人翻来覆去不安生，她也没有停手。

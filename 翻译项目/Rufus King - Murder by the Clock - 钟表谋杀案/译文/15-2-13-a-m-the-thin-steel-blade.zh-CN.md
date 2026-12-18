@@ -12,11 +12,11 @@ He must have *felt* that she was thinking about him. What a curious expression t
 It was a fancy of Miss Murrow’s to be meticulous in the matter of words. “Really,” she thought, “I don’t see why I couldn’t be an author.” She felt sure she had ever so much more knowledge of life than one encountered in the average run of books. Tripe. Yes, “tripe” was indeed the word. Of course, her books wouldn’t be average. Now that little story of Delia Hackenpoole and the intern with those shifty eyes…
 
 ===Chinese===
-默罗小姐（Miss Murrow）开始觉得坐立不安起来。
+默罗小姐开始觉得坐立不安起来。
 
 即便当了那么多、那么多年护士，她也始终没能让自己习惯在椅子上舒舒服服地坐过一整夜。她总要犯这坐立不安的毛病，怕是会一直犯下去，直到她驶进每一位好护士最终都要驶入的那座归宿之港——嫁一位病人，或者嫁一位医生。两者之间，她其实更中意病人。
 
-她用揣度的目光打量起床那边她眼下这位病人来。也算不上真揣度——她坚定地告诫自己——他已经有妻室了。可话说回来，天晓得这年头婚否还算不算回事。就拿那个红头发的吉尔福德家（Gilford）姑娘来说吧，她就在汤姆林森太太的鼻子底下，把老头子汤姆林森（Tomlinson）一把抢走了——说不定恰恰是因为那位太太的鼻子，而那只鼻子生得出奇地大。默罗小姐咯咯笑出了声。这话俏皮得几乎够得上去讲给霍兰德先生（Mr. Hollander）听了。
+她用揣度的目光打量起床那边她眼下这位病人来。也算不上真揣度——她坚定地告诫自己——他已经有妻室了。可话说回来，天晓得这年头婚否还算不算回事。就拿那个红头发的吉尔福德家（Gilford）姑娘来说吧，她就在汤姆林森太太的鼻子底下，把老头子汤姆林森（Tomlinson）一把抢走了——说不定恰恰是因为那位太太的鼻子，而那只鼻子生得出奇地大。默罗小姐咯咯笑出了声。这话俏皮得几乎够得上去讲给霍兰德先生听了。
 
 他想必是察觉到了，她正在心里想着他。他眼里那神情多么古怪。他刚把目光转向她，那双眼似乎在闪闪发亮。没错，正是这个词——“闪闪发亮”。
 
@@ -38,7 +38,7 @@ Mrs. Sanford Worth. What a pleasant name it would be. *Distingué.* How apt the 
 
 他当然生得英俊。尤其是在那盏远处的灯投下的柔和朦胧的光线里，把他苍白的五官影影绰绰地勾勒出来。那五官也确乎是苍白的。是真苍白。她可真心盼着他别在这节骨眼上病倒、或者神经崩溃，把那位亲爱的医生这桩绝妙的病例给糟蹋了……
 
-桑福德·沃思夫人（Mrs. Sanford Worth）。这名字叫起来该有多悦耳。雅致。法国人用词真贴切！（她一共会十句法语。）
+桑福德·沃思夫人。这名字叫起来该有多悦耳。雅致。法国人用词真贴切！（她一共会十句法语。）
 
 ===Original===
 Was that right hand of Mr. Hollander’s actually moving, or was it an illusion of light and shade? It seemed to be slipping slowly from the arm of the chair and would eventually end up in his lap. It was moving—it wasn’t—quite creepy, really. Damn the fidgets! She shifted her centre of balance and felt temporarily relieved. Overstuffed chairs were really wretched for prolonged periods of sitting, when you came right down to it, whereas a good old-fashioned horsehair sofa, such as Aunt Helen had had at Sciota….
@@ -120,7 +120,7 @@ Miss Murrow smiled a bit superiorly. “It becomes instinct, mostly.”
 
 “快了吗？”
 
-“这便要醒了。我回来之前，请千万小心，别惊扰他，也别弄出什么突然的响动或举动。我要让沃思医生（Dr. Worth）在病人真正恢复意识之前就赶到跟前。”
+“这便要醒了。我回来之前，请千万小心，别惊扰他，也别弄出什么突然的响动或举动。我要让沃思医生在病人真正恢复意识之前就赶到跟前。”
 
 ===Original===
 “You going up to get him now?”
@@ -132,7 +132,7 @@ Miss Murrow left implications of the possible fatal consequences hanging in air 
 ===Chinese===
 “您这就上去叫他？”
 
-“嗯。”她走到浴室门前，对卡西迪（Cassidy）说道。“两位先生小心别让人瞧见，好吗？我劝你们尽量退到门框里头去，因为病人这样子苏醒过来，有时候会有一点点，嗯，躁动，万一他乱动起来，没准儿会瞧见你们。”她嫣然一笑。“一则你们这身制服，再加上种种——”
+“嗯。”她走到浴室门前，对卡西迪说道。“两位先生小心别让人瞧见，好吗？我劝你们尽量退到门框里头去，因为病人这样子苏醒过来，有时候会有一点点，嗯，躁动，万一他乱动起来，没准儿会瞧见你们。”她嫣然一笑。“一则你们这身制服，再加上种种——”
 
 默罗小姐让那句可能招致致命后果的暗示悬在半空，转身回到恩迪科特身边。她又挑剔地审视了他片刻，再次搭了搭脉，便朝房门走去。走到门前她停了一停，对霍兰德说：“我看我出去之后您还是把门锁上为好。瓦尔考中尉再三强调，这门得随时锁着。”
 
@@ -156,6 +156,6 @@ He stood up and joined her at the door. She went outside. He closed the door and
 Hollander stretched cramped muscles and then went back to his armchair beside the bed. He sat down and was all but completely obscured from the two guards by its high back. With imperceptible movements he drew a thin steel blade from beneath the cuff of his left coat sleeve and held it in such a fashion that it was masked in the palm of his right hand, the hilt extending up a little beneath the shirt cuff. He leaned forward and stared down upon Endicott’s quiet face. Not quiet, exactly, for the lids were twitching—opening—and Endicott’s eyes, bright and unseeing from fever, stared up.…
 
 ===Chinese===
-他起身走到门前，与她一道。她走出门外。他关上门，落了锁。他怔怔地盯着那两个警察看了片刻。他们已把椅子稍稍往后挪进了浴室的门框里。汉森（Hansen）正不动声色地端详着头顶的天花板。卡西迪略略前倾，神情肃然地凝视着被窝底下恩迪科特那一动不动身形的轮廓。
+他起身走到门前，与她一道。她走出门外。他关上门，落了锁。他怔怔地盯着那两个警察看了片刻。他们已把椅子稍稍往后挪进了浴室的门框里。汉森正不动声色地端详着头顶的天花板。卡西迪略略前倾，神情肃然地凝视着被窝底下恩迪科特那一动不动身形的轮廓。
 
 霍兰德伸展了一下坐得发僵的肌肉，随即回到床边那张扶手椅前。他坐下身去，椅背高高的，几乎把他整个人挡了个严实，让两名看守看不见他。他以难以察觉的动作，从左首外套袖口底下抽出一柄薄薄的钢刃，握得巧妙，将它掩在右掌心里，刀柄微微往上翘起，藏进衬衫袖口。他俯下身，凝视着恩迪科特那张沉静的脸。说不上沉静，确切地说——因为那双眼皮正在颤动——睁开——恩迪科特的眼睛，因高烧而亮得异样、却没有焦距，直勾勾地朝上盯着……

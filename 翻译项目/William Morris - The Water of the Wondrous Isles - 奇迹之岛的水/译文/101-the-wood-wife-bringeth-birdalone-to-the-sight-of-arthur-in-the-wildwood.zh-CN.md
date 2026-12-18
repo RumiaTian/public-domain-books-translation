@@ -11,7 +11,7 @@ Birdalone had no voice wherewith to answer her, but she stole quietly along by h
 
 So Birdalone forbore, and strove with her passion, though the sobs rent her bosom for a while; and by then the loud lamenting waned and was done, and the sound of sobbing came up from below, as it had been an echo of Birdalone’s grief.
 ===Chinese===
-两人随即再度启程，脚程丝毫不减先前，极少歇息，直到日落前约莫一个时辰。此时哈本迪亚开始放轻脚步、小心翼翼起来，仿佛已走近此行终点与她们所寻之物。她们此刻来到一道长长的林坡上，坡上长满树干粗壮的橡树，树距不算太密，树底下尽是细密短软的绿草；哈本迪亚一棵树接一棵树地谨慎挪动，似乎随时准备隐蔽身形；鸟独紧随其后，从一棵树奔向另一棵树时，早已面颊绯红、双目闪亮、心跳如鼓、双腿微颤。
+两人随即再度启程，脚程丝毫不减先前，极少歇息，直到日落前约莫一个小时。此时哈本迪亚开始放轻脚步、小心翼翼起来，仿佛已走近此行终点与她们所寻之物。她们此刻来到一道长长的林坡上，坡上长满树干粗壮的橡树，树距不算太密，树底下尽是细密短软的绿草；哈本迪亚一棵树接一棵树地谨慎挪动，似乎随时准备隐蔽身形；鸟独紧随其后，从一棵树奔向另一棵树时，早已面颊绯红、双目闪亮、心跳如鼓、双腿微颤。
 
 就这样她们走近坡顶，只见前方的橡树越往另一侧坡下越发稀疏矮小，山坡陡然下沉，显然比她们爬上来的这一侧更为陡峭；树隙之间露出山楂、白面子树与苏木的树梢，其上缠绕着野蔷薇、忍冬以及铁线莲的新藤。林中妇人伸手示意鸟独停步，鸟独走上前站在友人身前，急切得浑身发颤；顷刻间，下方传来一个男子的歌声，只是夹杂在林叶沙沙声与下方山谷里乌鸫、画眉喧闹的鸣啭中，一时还听不清歌词。
 

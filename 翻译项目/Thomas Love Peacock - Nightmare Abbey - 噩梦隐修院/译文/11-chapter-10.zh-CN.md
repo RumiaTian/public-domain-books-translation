@@ -1,4 +1,4 @@
-## X / X
+## X / 第十章
 
 ===Original===
 On the evening on which Mr. Asterias had caught a glimpse of a female figure on the seashore, which he had translated into the visual sign of his interior cognition of a mermaid, Scythrop, retiring to his tower, found his study pre-occupied. A stranger, muffled in a cloak, was sitting at his table. Scythrop paused in surprise. The stranger rose at his entrance, and looked at him intently a few minutes, in silence. The eyes of the stranger alone were visible. All the rest of the figure was muffled and mantled in the folds of a black cloak, which was raised, by the right hand, to the level of the eyes. This scrutiny being completed, the stranger, dropping the cloak, said, "I see, by your physiognomy, that you may be trusted;" and revealed to the astonished Scythrop a female form and countenance of dazzling grace and beauty, with long flowing hair of raven blackness, and large black eyes of almost oppressive brilliancy, which strikingly contrasted with a complexion of snowy whiteness. Her dress was extremely elegant, but had an appearance of foreign fashion, as if both the lady and her mantua-maker were of "a far countree."
@@ -66,7 +66,7 @@ Doubtless, thought Scythrop, this is one of my golden candlesticks. "I have cons
 Scythrop ventured to inquire the name of his fair protégé. "What is a name?" said the lady: "any name will serve the purpose of distinction. Call me Stella. I see by your looks," she added, "that you think all this very strange. When you know me better, your surprise will cease. I submit not to be an accomplice in my sex's slavery. I am, like yourself, a lover of freedom, and I carry my theory into practice. 'They alone are subject to blind authority who have no reliance on their own strength.'"
 
 ===Chinese===
-毫无疑问，斯克罗普心想，这是我的一座金烛台了。「我在这座塔里，」他说，「造了一条通道，通向主楼里一小套无人知晓的房间，我倒要看看世上有什么活人能识破它。您若愿意在那里暂住一两日，等我去给您觅一处更合适的藏身之所，您可以信赖一位先验的自由执政官的信义。」
+毫无疑问，斯克罗普心想，这是我的一座金灯台了。「我在这座塔里，」他说，「造了一条通道，通向主楼里一小套无人知晓的房间，我倒要看看世上有什么活人能识破它。您若愿意在那里暂住一两日，等我去给您觅一处更合适的藏身之所，您可以信赖一位先验的自由执政官的信义。」
 
 「我只信赖我自己，」女士说。「我爱怎么做就怎么做，爱去哪里就去哪里，随世人爱说什么说什么。我的富有，足以向它挑战。它是穷人与弱者的暴君，却是那些它伤不着的人的奴仆。」
 

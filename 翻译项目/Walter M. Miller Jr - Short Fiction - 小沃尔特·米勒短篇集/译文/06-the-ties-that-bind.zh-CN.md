@@ -30,7 +30,6 @@
 > 爱德华，爱德华？
 > 你的佩剑为何滴着血，
 > 你又为何走得这般愁苦，哦？”
->
 > “噢，我杀了我那样好的猎鹰，
 > 母亲，母亲；
 > 噢，我杀了我那样好的猎鹰，
@@ -72,8 +71,6 @@ Beneath the ground, in response to the return of the ships, ancient mechanisms w
 暮色渐深，星星刺破渐渐发黑的天穹，那一波又一波的光梭悄悄爬进月影的暗区。月亮升起时，人们再度仰望，只见黑色的镖机结成双双V字的剪影，滑过月轮。
 
 地底深处，响应舰队的归来，古老的机械嗡然苏醒，技术行会的人们赶去照料它们。地球上有了一个悬念重重的夜晚，怀着希望与恐惧这一对并不相像的孪生子，满载敬畏，因两万年的期待而屏息无声。星际游子——他们回家了。
-
----
 
 ===Original===
 “*Kulturverlaengerung!*” grunted the tense young man in the toga of an Analyst. He stood at one end of the desk, slightly flushed, staring down at the haughty wing leader who watched him icily from a seat at the other end. He said it again, too distinctly, as if the word were a club to hurl at the wingsman. “*Kulturverlaengerung*, that’s why!”
@@ -170,7 +167,7 @@ The analyst stared from one to the other of them in growing consternation, then 
 
 “是，长官。”
 
-“我指的是对本舰队人员的『危险』——对他们的士气、他们的信条、他们的群体效率。我理解为，你看不出有什么危险。”
+“我指的是对本舰队人员的‘危险’——对他们的士气、他们的信条、他们的群体效率。我理解为，你看不出有什么危险。”
 
 “恰恰相反，我看到好几处，”分析官说着缓缓起身，目光灼灼地在众人之间逡巡。“你生在哪儿，翼官？”他问长桌对面的那名军官。
 
@@ -183,7 +180,7 @@ All knew without asking that the baron was born in space, his birthplace one of 
 “It came from there,” he hissed. “She’s your womb, gentlemen. Are you going back?”
 
 ===Chinese===
-一阵烦躁的沉默之后，军官哼道：“利希特六号卫星。”
+片刻烦躁的沉默之后，军官哼道：“利希特六号卫星。”
 
 “你呢？”
 
@@ -193,6 +190,8 @@ All knew without asking that the baron was born in space, his birthplace one of 
 
 “这东西再平常不过，诸位。我们流过很多。而且我们每个人都是一袋行走着的它。”他顿了顿，转身用匕首的尖端去点视屏，玻璃上便留下一线小小的红痕——正落在地球明亮的新月上。雾纱笼罩的她，正贞静地把她的黑夜转成白昼。
 
+“它就是从那儿来的，”他嘶声道，“她是你们的子宫，诸位。你们还要回去吗？”
+
 ===Original===
 “Are you an analyst or a dramatist, Meikl?” the baron asked sharply, hoping to relieve the sudden chill in the room. “This becomes silly.”
 “If you land on her,” Meikl promised ominously, “you’ll go away with a fleet full of hate.”
@@ -200,13 +199,13 @@ Meikl’s arm dropped to his side. He sheathed his dagger. “Is my presence at 
 “Have you anything else to say?”
 
 ===Chinese===
-“它就是从那儿来的，”他嘶声道，“她是你们的子宫，诸位。你们还要回去吗？”
-
 “你到底是分析官还是戏剧家，梅克尔？”男爵尖锐地问，指望以此化解舱内突起的寒意。“这变得可笑了。”
 
 “你们若是降落到她身上，”梅克尔带着不祥的意味断言，“离开时就会带走一支满怀仇恨的舰队。”
 
 梅克尔垂下手，收刀入鞘。“会议上还非要我在场不可吗，长官？”他问男爵。
+
+“你还有什么要说的吗？”
 
 ===Original===
 “Yes﻿—*don’t land on Earth*.”
@@ -280,7 +279,6 @@ Nevertheless, he summoned a priest to his quarters. And, before going to the com
 > 爱德华，爱德华；
 > 你鹰的血从来没那么红，
 > 我亲爱的儿，我告诉你，哦。”
->
 > “噢，我杀了我的红花马，
 > 母亲，母亲；
 > 噢，我杀了我的红花马，
@@ -304,8 +302,6 @@ False dawn was in the east when the slivers of light appeared once again out of 
 > 若贵方尚存记录，我方使用之古盎格鲁-日耳曼语当可表明身份。贵方可有供720艘托尔九级舰船加燃的设施？若无，我方将以当地资源自行建设，并信赖贵方之和平合作。本部队并非再移民，系前往大熊星群途中。鉴于加燃需要，请求降落地点之建议。
 > 请求告知地球当前文化水平之情报。我方轨道观测显示其为一静态农耕-技术复合体，惟细节无从获知。我方武装而来，并无敌意。如有可能，请予回复。
 > 恩斯特利·文·克莱登男爵，分离帝国军太空打击司令部第三惩戒舰队司令
-
----
 
 ===Original===
 So it came, repeated continuously for an hour, followed by an hour of silence, and then by another hour of repetition. The linguists were unable to discern meanings. Thousands of memorizers were consulted, but none knew the words of the harsh voice from the ships. At last, the sages consulted the books and memnoscripts in the ancient vaults, pouring over tomes that had been buried for countless centuries. After hours of hurried study.﻿ ﻿…
@@ -543,14 +539,11 @@ And there was thunder in a cloudless sky.
 > 爱德华，爱德华。
 > 噢你的马已老了，你还有别的马，
 > 你愁苦的必是别的事情，哦。”
->
 > “噢我杀了我亲生的父亲，
 > 母亲，母亲；
 > 噢我杀了我亲生的父亲，
 > 唉，我真是不幸，哦。”
 > ——佚名
-
----
 
 ===Original===
 In accordance with the rules of invasion strategy for semi-civilized planets, the fleet separated itself into three groups. The first group fell into atmospheric braking; the second group split apart and established an “orbital shell” of criscrossing orbits, timed and interlocking, at eight hundred miles, to guard the descent of the first wave of ships, while the third wave remained in battle formation at three thousand miles as a rear guard against possible space attack. When the first wave had finished braking, it fell into formation again and flew as aircraft in the high stratosphere, while the second wave braked itself, and the third wave dropped into the orbital shell.
@@ -584,8 +577,6 @@ It was only a way-station on the long long road from Scorpius to Ursa, and it me
 我毫无感觉，他想。这里有美，有温暖，这里是人类的家园，几乎是一座伊甸园，可我毫无感觉。它不过是绕着一颗小太阳转的又一粒尘埃，对我来说，它只是大自然一座可供开采的补给堆场，一个执行第76-A号规程的地方——“无设施、土著劳力可资利用之类地行星的加燃方法”。
 
 它只是从天蝎座通往大熊座的漫漫长路上的一座途中站，毫无意义，毫无意义可言。它变得太多了。数千年前，当星际大迁徙爆发、携人类跨过半个星系之时，情形并非如此。少数殖民地把地球的信史完好地保存了下来，而大约五千年前，跨空帝国凝聚为统一的社会整体时，这些史册便对所有人开放了。男爵研读过它们，但在太空人的立场上看来，自星际大迁徙之后，人类的历史便与地球再无干系。人是太空的生物，是星际空间的居民——或者说，在分离战争之前曾是——历史一旦迁入太空，地球就成了一座记一半忘一半的小村落。文·克莱登见过历史学家们为博物馆重建的地球景观——轰鸣的工业都市、烈焰翻腾的战场、熙攘的港口与太空港。城市不复存在，地球变成了一座精心打理的日式庭园。
-
----
 
 ===Original===
 As he stared around, he felt a lessening of the anxiety that had gnawed at him since the analyst Meikl had predicted dire consequences after the landing. The cultural blood of Man had diverged into two streams so vastly different that no intermingling seemed possible to him. It would be easy, he decided, to keep the informational quarantine. The order had already been issued. “All personnel are forbidden to attempt the learning of the current Earth-tongue, or to teach any Empire-culture language to the natives, or to attempt any written communication with them. Staff-officers may communicate only under the provisions of Memorandum J-43-C. The possession of any written or recorded material in the native tongue, and the giving of written material to the natives, shall be taken as violations of this order. No sign language or other form of symbolic communication shall be used. This order shall be in force until Semantics section constructs a visual code for limited purposes in dealing with the natives. Staff officers are hereby authorized to impose any penalty ranging to death upon offenders, and to try any such cases by summary courts martial. Junior officers authorized to summarily arrest offenders. Effective immediately. Ven Klaeden, Comm.”
@@ -726,7 +717,7 @@ The baron terminated the contact and turned to his staff with a satisfied smile.
 
 “更像是敬畏吧，”男爵哼道。
 
-“我猜想，答案就在『弟兄』这个词里，”房间后部传来一个声音。
+“我猜想，答案就在‘弟兄’这个词里，”房间后部传来一个声音。
 
 ===Original===
 “Meikl! What are you doing in here?” ven Klaeden barked irritably.
@@ -793,9 +784,9 @@ A wingman coughed raucously. “To be blunt with you, Meikl﻿ ﻿… I think 
 “Exactly.” The wingsman snorted. “How could things like that get passed along from father to son. If you people’d stop the mystical gibberish, and deal in facts.﻿ ﻿…”
 
 ===Chinese===
-房间里一时肃静。“我明白你的意思了，”指挥官哼道，“可『擅离职守』是一种*行为*模式，不是可传递的决定因子。”
+房间里一时肃静。“我明白你的意思了，”指挥官哼道，“可‘擅离职守’是一种*行为*模式，不是可传递的决定因子。”
 
-梅克尔摇头。“在被传递之后，我们才能*知道*什么是可传递的决定因子。”他顿了顿。“假如『拓荒』冲动背后有某种极简单的心理机制。我们感觉不到它，可我们的祖先感觉到了，而我们的文化延续线路里或许还留着它的隐性痕迹。”
+梅克尔摇头。“在被传递之后，我们才能*知道*什么是可传递的决定因子。”他顿了顿。“假如‘拓荒’冲动背后有某种极简单的心理机制。我们感觉不到它，可我们的祖先感觉到了，而我们的文化延续线路里或许还留着它的隐性痕迹。”
 
 一名翼官粗声咳嗽。“跟你直说了吧，梅克尔……我认为这是一派胡言。整套概念都牵强附会。”
 
@@ -834,7 +825,7 @@ A wingman coughed raucously. “To be blunt with you, Meikl﻿ ﻿… I think 
 
 “所以呢？”
 
-“所以——在婴儿期，孩子开始映照父母心意的模式——很可能是通过心灵感应，或某种相关的东西。他没有在基因里『继承』它，但存在一种无意识的文化传递机制——它是遗传的一种类似物。这就是文化延续——它可以在一个家族血脉里潜留许多代而不显于意识。”
+“所以——在婴儿期，孩子开始映照父母心意的模式——很可能是通过心灵感应，或某种相关的东西。他没有在基因里‘继承’它，但存在一种无意识的文化传递机制——它是遗传的一种类似物。这就是文化延续——它可以在一个家族血脉里潜留许多代而不显于意识。”
 
 ===Original===
 “How? If they hadn’t taught the children to play the game.﻿ ﻿…”
@@ -878,14 +869,11 @@ A wingman coughed raucously. “To be blunt with you, Meikl﻿ ﻿… I think 
 > 爱德华，爱德华？
 > 你要为那受怎样的苦行？
 > 我亲爱的儿，现在告诉我，哦。”
->
 > “我要把脚踏进那边的小船，
 > 母亲，母亲；
 > 我要把脚踏进那边的小船，
 > 渡过海去，哦。”
 > ——佚名
-
----
 
 ===Original===
 Phase-A had been accomplished, after six months of toil. Baltun Meikl, Analyst Culturetic of Intelligence Section stood on the sun-swept hill, once forested, but now barren except for the stumps of trees, and watched the slow file of humanity that coursed along the valley, bearing the hand-hewn ties that were being laid from the opening of the mine shaft to the ore dump. Glittering ribbons of steel snaked along the valley, and ended just below him, where a crew of workmen hammered spikes under the watchful eye of a uniformed foreman. In the distance, the central ring of grounded ships dominated the land. Spacers and natives labored together, to lend an impression of egalitarian cooperation under the autocracy of the officer class.
@@ -1008,7 +996,7 @@ Meikl shook himself. He was saying too much. These are the children of the past,
 
 “‘死亡’怎么能被掷出去？”
 
-梅克尔定了定神。他说得太多了。这些是往昔的孩子，他提醒自己，是生下太空儿女的同一个往昔。同样古老的的文化延续痕迹，无论多么隐性、多么沉在知觉之下，都会活在他们的神经图式里。有一件事他知道：在大迁徙以来的两万年间的某个时候，他们曾细心地把文化中争斗的残迹连根拔去。记录被系统地审查、改写。他们不知道战争，不知道屠杀，不知道迫害。历史已经遗忘。他决定用她理解范围里的替代概念来向她解释。
+梅克尔定了定神。他说得太多了。这些是往昔的孩子，他提醒自己，是生下太空儿女的同一个往昔。同样古老的文化延续痕迹，无论多么隐性、多么沉在知觉之下，都会活在他们的神经图式里。有一件事他知道：在大迁徙以来的两万年间的某个时候，他们曾细心地把文化中争斗的残迹连根拔去。记录被系统地审查、改写。他们不知道战争，不知道屠杀，不知道迫害。历史已经遗忘。他决定用她理解范围里的替代概念来向她解释。
 
 ===Original===
 “There were twelve worlds, Letha, with the same Geoark. Five of them wished to break away and establish their separate Geoark. There was a contention for property.”
@@ -1051,8 +1039,6 @@ He looked around at the garden-forests in the distance. A second childhood? he w
 “如今我们老朽枯萎了，梅克尔？”
 
 他环顾远处的园林。第二个童年？他暗想。是否存在第四个阶段？——一种再不会抵达下一场青春期的、最终的永恒少年？他思忖着。天空舰队的到来或许是一次文化上的交合，可会受孕么？
-
----
 
 ===Original===
 A pair of junior officers came wandering along the ridge, speaking in low tones and gazing down toward the valley. There was a casual exchange of salutes as they approached the girl and the analyst. The officers wore police armbands, and they asked for Meikl’s fraternization permit, using the spacer’s tongue.
@@ -1198,14 +1184,11 @@ Something went dead in her eyes. “Let us go to the glade,” she said in a mon
 > 爱德华，爱德华？
 > 你要给你亲生的母亲留下什么，
 > 我亲爱的儿，现在告诉我，哦？”
->
 > “地狱的诅咒，由我给你承受，
 > 母亲，母亲；
 > 地狱的诅咒，由我给你承受；
 > 是你给了我这样的教唆，哦！”
 > ——佚名
-
----
 
 ===Original===
 The trouble had begun on the eighteenth day of the ninth month. A party of unidentified men had stolen into the occupied zone during the night. Without warning, they killed three guards, seized control of the dispensary, raided the pharmacy, taking the entire supply of fungus immunization serum, together with a supply of the deadly phials and needles. They stole a flyer and departed to the south, skimming low over the forest to avoid fire from the grounded fleet. The following day, a leaflet appeared, circulating among the fleet personnel.
@@ -1265,8 +1248,6 @@ He was explaining the hostage-concept lengthily, while the girl’s face drained
 
 “*他们*听懂了你的话，见鬼！”文·克莱登厉声道。“他们懂中介语。”
 
-长老们依旧石雕般坐在巨石上，毫不表示自己听见了。其中一位深深叹息，对另外两位说了几句。他们悲伤地点头，用礼貌的单音节作了回答。
-
 ===Original===
 The elders continued to sit stonily on the boulder without acknowledging that they had heard. One of them sighed deeply and spoke a few words to the others. They nodded sadly, answered with polite monosyllables.
 “*No!*” Letha yelped, suddenly whirling, looking at the elders.
@@ -1275,6 +1256,8 @@ The elders walked casually toward a path leading away from the glade. The guard 
 “Where are they going?” ven Klaeden demanded.
 
 ===Chinese===
+长老们依旧石雕般坐在巨石上，毫不表示自己听见了。其中一位深深叹息，对另外两位说了几句。他们悲伤地点头，用礼貌的单音节作了回答。
+
 “*不！*”莱莎尖叫，猛地转身，望向长老们。
 
 其中一位对她微笑，低声说了几句。随后三人从巨石上滑下来。几步开外持枪而立的卫兵不安地挪了挪。
@@ -1282,8 +1265,6 @@ The elders walked casually toward a path leading away from the glade. The guard 
 长老们步态闲适地走向一条离开空地的小径。卫兵询问地望向军官们。
 
 “他们要去哪儿？”文·克莱登喝问。
-
-“怎么说，莱莎？”梅克尔低声问。
 
 ===Original===
 “Well, Letha?” Meikl muttered.
@@ -1293,6 +1274,8 @@ The elders walked casually toward a path leading away from the glade. The guard 
 The three elderly gentlemen continued toward the path, loose robes gathered up from spindley shins.
 
 ===Chinese===
+“怎么说，莱莎？”梅克尔低声问。
+
 “我——我不知道——”
 
 “你在撒谎，姑娘，”男爵哼道，随即向卫兵喝道：“叫他们停下。”
@@ -1300,8 +1283,6 @@ The three elderly gentlemen continued toward the path, loose robes gathered up f
 “全体，*立定*！”卫兵厉声喝道。
 
 三位老绅士继续朝小径走去，宽松的长袍从细瘦的胫骨上撩起。
-
-“*全体，立定！*”
 
 ===Original===
 “*Party, halt!*”
@@ -1311,6 +1292,8 @@ The elders murmured conversationally among themselves as they continued.
 The guard lifted the snub-nosed shoulder weapon. There was a brief rattling hiss. The back of the elder’s robe went crimson, and he crumpled at the entrance of the pathway.
 
 ===Chinese===
+“*全体，立定！*”
+
 长老们边走边像闲谈似的低语。
 
 “**我叫你们立定！**”

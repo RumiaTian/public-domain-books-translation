@@ -4,7 +4,7 @@
 From the Manuscript discovered in 1877 by Messrs. Tonnison and Berreggnog in the Ruins that lie to the south of the Village of Kraighten, in the west of Ireland. Set out here, with Notes.
 
 ===Chinese===
-本卷所载，取自1877年通尼森（Tonnison）与贝雷格诺格（Berreggnog）两位先生于爱尔兰西部克雷滕（Kraighten）村南面废墟中寻获之手稿（the Manuscript）。兹录于此，并附注释。
+本卷所载，取自1877年通尼森（Tonnison）与贝雷格诺格（Berreggnog）两位先生于爱尔兰西部克雷滕（Kraighten）村南面废墟（the Ruins）中寻获之手稿（the Manuscript）。兹录于此，并附注释。
 
 ## Author’s Introduction to the Manuscript / 手稿之作者导言
 
@@ -24,9 +24,9 @@ Then, conceive of me comfortably a-seat for the evening, and the little, squat b
 I read, and, in reading, lifted the Curtains of the Impossible that blind the mind, and looked out into the unknown. Amid stiff, abrupt sentences I wandered; and, presently, I had no fault to charge against their abrupt tellings; for, better far than my own ambitious phrasing, is this mutilated story capable of bringing home all that the old Recluse, of the vanished house, had striven to tell.
 
 ===Chinese===
-且想象我于某个夜晚安然落座，与那矮墩墩的小册子作伴，共度几个凝神而孤寂的时辰。于是我的判断便起了变化！一种半信半疑悄然萌生。起先它仿佛不过是一篇看似荒诞不经的传奇（fantasia）；然而，作为我不存偏见之潜心研读的报偿，从中渐渐生发出一套严密而连贯的构想，比那“记述”抑或“故事”——任你称作哪一个，我自认倾向于前一种说法——的区区骨架，更牢固地攫住了我的心神。我在那个较小的故事之中，发现了一个更为宏大的故事——而这看似矛盾的悖论，实则并不矛盾。
+且想象我于某个夜晚安然落座，与那矮墩墩的小册子作伴，共度几个凝神而孤寂的时辰。于是我的判断便起了变化！一种半信半疑悄然萌生。起先它仿佛不过是一篇看似荒诞不经的传奇（fantasia）；然而，作为我不存偏见之潜心研读的报偿，从中渐渐生发出一套严密而连贯的构想，比那「记述」抑或「故事」——任你称作哪一个，我自认倾向于前一种说法——的区区骨架，更牢固地攫住了我的心神。我在那个较小的故事之中，发现了一个更为宏大的故事——而这看似矛盾的悖论，实则并不矛盾。
 
-我读着，在阅读之间揭起了那幅遮蔽心智的“不可能之帷幔”（the Curtains of the Impossible），向外凝望那不可知的渊薮。我在那些生硬、突兀的句子里穿行；不久，我便再无从指摘它们那断续生硬的讲述——因为这部残缺不全的故事，远胜过我本人任何矜才使气的铺陈辞藻，足以将那栋消失无踪的屋宅里的老隐士（the old Recluse）所竭力想要诉说的一切，悉数送抵人心。
+我读着，在阅读之间揭起了那幅遮蔽心智的「不可能之帷幔」（the Curtains of the Impossible），向外凝望那不可知的渊薮。我在那些生硬、突兀的句子里穿行；不久，我便再无从指摘它们那断续生硬的讲述——因为这部残缺不全的故事，远胜过我本人任何矜才使气的铺陈辞藻，足以将那栋消失无踪的屋宅里的老隐士（the old Recluse）所竭力想要诉说的一切，悉数送抵人心。
 
 ===Original===
 Of the simple, stiffly given account of weird and extraordinary matters, I will say little. It lies before you. The inner story must be uncovered, personally, by each reader, according to ability and desire. And even should any fail to see, as now I see, the shadowed picture and conception of that to which one may well give the accepted titles of Heaven and Hell; yet can I promise certain thrills, merely taking the story as a story.
@@ -34,9 +34,9 @@ Of the simple, stiffly given account of weird and extraordinary matters, I will 
 One final impression, and I will cease from troubling. I cannot but look upon the account of the Celestial Globes as a striking illustration (how nearly had I said “proof”!) of the actuality of our thoughts and emotions among the Realities. For, without seeming to suggest the annihilation of the lasting reality of Matter, as the hub and framework of the Machine of Eternity, it enlightens one with conceptions of the existence of worlds of thought and emotion, working in conjunction with, and duly subject to, the scheme of material creation.
 
 ===Chinese===
-至于这桩对种种离奇诡谲之事朴素而生硬的记述，我不欲多言。它就摆在你眼前。那个内在的故事，须由每一位读者凭其才力与意愿，亲自去揭开。纵使有人不能如我此刻这般，看清那幅笼罩在阴影之中的图景与构想——那图景所指向之物，大可冠以“天堂”与“地狱”这等世人习用的名号；然而，单是把这个故事当作一个故事来读，我也能担保它必会带来些许战栗。
+至于这桩对种种离奇诡谲之事朴素而生硬的记述，我不欲多言。它就摆在你眼前。那个内在的故事，须由每一位读者凭其才力与意愿，亲自去揭开。纵使有人不能如我此刻这般，看清那幅笼罩在阴影之中的图景与构想——那图景所指向之物，大可冠以「天堂」与「地狱」这等世人习用的名号；然而，单是把这个故事当作一个故事来读，我也能担保它必会带来些许战栗。
 
-最后再叙一点印象，我便不再聒噪。对于那天界巨球（the Celestial Globes）的记述，我无法不将其视作一个有力的例证（我险些便脱口说出“证据”二字！），以印证我们的思想与情感，在诸般“实在”（the Realities）之中亦自有其真实的存在。因为，它似乎并不否定物质那恒久的实在性作为永恒之机（the Machine of Eternity）的枢纽与骨架的地位，反倒使人领悟到：尚有思想与情感的世界存在着，它们与物质造化的整个体系协同运作，又恰如其分地受其统辖。
+最后再叙一点印象，我便不再聒噪。对于那天界巨球（the Celestial Globes）的记述，我无法不将其视作一个有力的例证（我险些便脱口说出「证据」二字！），以印证我们的思想与情感，在诸般「实在」（the Realities）之中亦自有其真实的存在。因为，它似乎并不否定物质那恒久的实在性作为永恒之机（the Machine of Eternity）的枢纽与骨架的地位，反倒使人领悟到：尚有思想与情感的世界存在着，它们与物质造化的整个体系协同运作，又恰如其分地受其统辖。
 
 ===Original===
 William Hope Hodgson
@@ -228,7 +228,7 @@ For quite a minute we stood in silence, staring in bewilderment at the sight; th
 
 「当心！」通尼森冲我喊道，「看着脚下。」紧接着，猛然间，我们便走出了树丛，来到一片巨大的空地上；在我们正前方不出六步远的地方，豁然敞开着一道骇人巨坑（the pit）的裂口，那轰鸣声连同我们在远处堤岸上所目睹的那片绵延不绝、雾气般的水沫，似乎正是从这坑底升腾而起。
 
-足足有一分钟，我们默然伫立，惊愕地瞪着眼前这景象；随后我朋友小心翼翼地走到深渊的边缘。我跟上去，两人一同透过翻涌的水雾俯瞰：只见坑壁上，一道怪异的、白沫翻滚的巨瀑自近一百英尺（约三十米）的下方喷涌而出。
+足足有一分钟，我们默然伫立，惊愕地瞪着眼前这景象；随后我朋友小心翼翼地走到深渊的边缘。我跟上去，两人一同透过翻涌的水雾俯瞰：只见坑壁上，一道白沫翻滚的巨瀑自近一百英尺（约三十米）的下方喷涌而出。
 
 ===Original===
 “Good Lord!” said Tonnison.
@@ -246,7 +246,7 @@ Presently, I looked up and across to the further side of the chasm. There, I saw
 
 过了一会儿，我抬起眼，望向巨坑的另一侧。在那儿，我看见有什么东西在雾气中高高耸起：看上去像是一处巨大废墟的残片，我便碰了碰通尼森的肩膀。他一惊，转过身来，我朝那东西一指。他的目光顺着我手指看去，待那物件映入眼帘，他的双眼倏地闪过一道兴奋的光。
 
-「来呀，」他在一片喧响之上嚷道，「我们去瞧瞧。这地方有点邪门；我骨子里就感觉得出来。」说着他便动身，沿着那仿佛火山口般的深渊的边缘走去。等我们走近这新发现的东西，我才看出自己最初的印象并没有错。那无疑是一座某座已毁建筑的一部分；可我现在才看清，它并不像我起初所以为的那样建在巨坑的边沿上，而是栖息在一道巨大岩脊的几乎最末端，那岩脊凌空探出深渊上方足有五六十英尺（约十五至十八米）。事实上，那堆嶙峋的废墟简直就是悬在半空之中。
+「来呀，」他在一片喧响之上嚷道，「我们去瞧瞧。这地方有点邪门；我骨子里就感觉得出来。」说着他便动身，沿着那仿佛火山口般的深渊的边缘走去。等我们走近这新发现的东西，我才看出自己最初的印象并没有错。那无疑是某座已毁建筑的一部分；可我现在才看清，它并不像我起初所以为的那样建在巨坑的边沿上，而是栖息在一道巨大岩脊的几乎最末端，那岩脊凌空探出深渊上方足有五六十英尺（约十五至十八米）。事实上，那堆嶙峋的废墟简直就是悬在半空之中。
 
 ===Original===
 Arriving opposite it, we walked out on to the projecting arm of rock, and I must confess to having felt an intolerable sense of terror as I looked down from that dizzy perch into the unknown depths below us—into the deeps from which there rose ever the thunder of the falling water and the shroud of rising spray.
@@ -302,7 +302,7 @@ He nodded in reply, and glanced at the woods behind furtively. I asked him if he
 
 这会儿，离开了那喷涌瀑布的喧响，我们总算能听见彼此说话，而不必扯着嗓子大喊；我问通尼森觉得这地方如何——我告诉他，我不喜欢这里，越早离开此地我越高兴。
 
-他点头作答，又鬼鬼祟祟地朝身后的树林瞟了一眼。我问他是不是看见或听见了什么。他不作声；只是静立着，仿佛在倾听，我也屏息不出声。
+他点头作答，又悄悄地朝身后的树林瞟了一眼。我问他是不是看见或听见了什么。他不作声；只是静立着，仿佛在倾听，我也屏息不出声。
 
 ===Original===
 Suddenly, he spoke.
@@ -350,7 +350,7 @@ Presently, Tonnison began to talk.
 “Perhaps,” he continued, “we shall learn something from it when we get back to the tent. We had better hurry, too; we’re a long way off still, and I don’t fancy, now, being caught out here in the dark.”
 
 ===Chinese===
-「书还在吧，」我说着，把手伸进了挎包。
+「还有那本书呢，」我说着，把手伸进了挎包。
 
 「你放好了？」他问，骤然涌起一阵焦虑。
 
@@ -486,7 +486,7 @@ From that strange source of light, I glanced down again to my surroundings. Ever
 ===Chinese===
 不久，我降落下来，伫立着，四围是一片广袤的孤寂之荒。这地方笼罩在一层阴郁的暮光之中，给人一种难以言喻的荒凉之感。
 
-在我右边极远处，天空中燃烧着一圈巨大的暗红火环（the ring-shaped sun），从它的外缘迸射出一团团巨大的、扭曲的、参差交错的烈焰。这火环的内部是黑的，黑得一如外层夜色的幽冥。我当即明白，这地方那凄惨的光，正是源于这轮异乎寻常的太阳。
+在我右边极远处，天空中燃烧着一圈巨大的暗红火环，从它的外缘迸射出一团团巨大的、扭曲的、参差交错的烈焰。这火环的内部是黑的，黑得一如外层夜色的幽冥。我当即明白，这地方那凄惨的光，正是源于这轮异乎寻常的太阳。
 
 我从那奇异的光源上收回目光，又俯视起周遭来。举目所见，唯有同样平板、令人倦怠的无尽旷原。哪里也寻不见丝毫生命的迹象；连一座古老居所的废墟都没有。
 
@@ -830,7 +830,7 @@ Gradually, imperceptibly almost, something stole on my ear﻿—a sound that res
 ===Chinese===
 渐渐地，我平静下来。门外那鬼祟的动静已经止息了。
 
-随后一个钟头，我沉默而警醒地坐着。蓦地，那恐惧之感又攫住了我。我自觉必如一头被蛇盯视着的猎物一般感受。可此刻我又什么也听不见了。然而毫无疑问，有某种莫可名状的影响，正在周遭施展着。
+随后一个钟头，我沉默而警醒地坐着。蓦地，那恐惧之感又攫住了我。我自觉必如一头被蛇盯住的猎物一般。可此刻我又什么也听不见了。然而毫无疑问，有某种莫可名状的影响，正在周遭施展着。
 
 渐渐地，几乎是无声无息地，有什么东西潜入了我的耳中——一个声音，渐渐显形为一缕低弱的呜咽。它迅速滋生、壮大，化作一片窒闷而可怖的兽类尖嚎的大合唱。那声音，仿佛是从大地的腹中升腾起来的。
 
@@ -956,7 +956,7 @@ That the creatures should so soon have found the door was—to me—a proof of t
 ===Chinese===
 奔到门前，我闯进过道；随即疾速转身，砰地关上门、插上门闩，正在此时，头一只怪物猛地撞在门上，震得门板一颤。
 
-妹妹瘫坐在一把椅子里，喘息不已。她看去已近昏厥；但我当时无暇顾及她。我必须查明确保所有的门都已闩牢。所幸，它们都闩着。那扇从我的书房通向花园的门，是我最后去查的一扇。我刚来得及看清它已经闩牢，便觉得听见了门外一丝响动。我一动不动地静静站着，侧耳倾听。没错！这会儿我已能清晰地听见一阵窃窃低语般的声响，又有什么东西带着锉磨刮擦的声响滑过门板。显然，有几只畜生正用它们的爪手在门上四下摸索，想探明是否有可以闯进来的门路。
+妹妹瘫坐在一把椅子里，喘息不已。她看去已近昏厥；但我当时无暇顾及她。我必须确保所有的门都已闩牢。所幸，它们都闩着。那扇从我的书房通向花园的门，是我最后去查的一扇。我刚来得及看清它已经闩牢，便觉得听见了门外一丝响动。我一动不动地静静站着，侧耳倾听。没错！这会儿我已能清晰地听见一阵窃窃低语般的声响，又有什么东西带着锉磨刮擦的声响滑过门板。显然，有几只畜生正用它们的爪手在门上四下摸索，想探明是否有可以闯进来的门路。
 
 那些怪物竟能这样快便找到这扇门——在我看来——正是它们具备推理能力的明证。这使我确信，无论如何绝不可把它们只当作寻常兽类。早先那第一只东西隔窗窥望我时，我便已有几分这样的感触。当时我便以「超乎人类」（superhuman）一词称之，几乎是出于本能地知晓：那怪物与单纯的野兽迥然有别。那是超乎人之上的东西；却绝无半分善意；倒不如说，它是某种污秽之物，与人性中*崇高*与*良善*为敌。一言以蔽之：它有智性，却非人类。光是想到这些怪物，我心中便涌起一阵憎恶。
 
@@ -1254,7 +1254,7 @@ And so, I left her﻿—locking the door, and pocketing the key. It seemed to be
 ===Chinese===
 她依旧置若罔闻。于是我也不再多话，一把将她抱起来，抱到了她房里。起初她狂呼乱叫；待我走到楼梯口时，她已归于沉默的颤抖了。
 
-到了她的房里，我把她放到床上。她躺在那儿，倒还算安静，不言语、也不呜咽——只是一阵疟疾似的寒战，抖个不停。我从近旁的椅子上取来一方毯子，给她盖上。我已再不能为她做什么，便走到佩珀躺着的大篮子那边。自它负伤以来，便由妹妹接手看护；那伤比我想的更重。我欣然注意到，尽管她自己神智恍惚，却仍把这个老狗照料得妥妥帖帖。我俯下身对它说话，它便轻轻地舔了舔我的手，作为回应。它病得太重，除此再无余力了。
+到了她的房里，我把她放到床上。她躺在那儿，倒还算安静，不言语、也不呜咽——只是一阵疟疾似的寒战，抖个不停。我从近旁的椅子上取来一方毯子，给她盖上。我已再不能为她做什么，便走到佩珀躺着的大篮子那边。自它负伤以来，便由妹妹接手看护；那伤比我想的更重。我欣然注意到，尽管她自己神智恍惚，却仍把这条老狗照料得妥妥帖帖。我俯下身对它说话，它便轻轻地舔了舔我的手，作为回应。它病得太重，除此再无余力了。
 
 随后，我走回床边，俯身问妹妹感觉如何；可她只是抖得更厉害了。我心痛万分，却不得不承认，我在跟前，似乎只会令她更糟。
 
@@ -1374,7 +1374,7 @@ Feeling excited, and wondering to where it could lead, I laid my gun on the floo
 Propping the edge on my knee, I reached for the candle, and held it in the opening, moving it to right and left; but could see nothing. I was puzzled and surprised. There were no signs of steps, nor even the appearance of there ever having been any. Nothing; save an empty blackness. I might have been looking down into a bottomless, sideless well. Then, even as I stared, full of perplexity, I seemed to hear, far down, as though from untold depths, a faint whisper of sound. I bent my head, quickly, more into the opening, and listened, intently. It may have been fancy; but I could have sworn to hearing a soft titter, that grew into a hideous chuckling, faint and distant. Startled, I leapt backward, letting the trap fall, with a hollow clang, that filled the place with echoes. Even then, I seemed to hear that mocking, suggestive laughter; but this, I knew, must be my imagination. The sound I had heard was far too slight to penetrate through the cumbrous trap.
 
 ===Chinese===
-我把门沿支在膝上，申手取过蜡烛，探进那洞口里，左右晃动着照了照；却什么也看不见。我又困惑又惊讶。那里没有台阶的踪影，甚至连从来有过台阶的样子也没有。什么都没有；唯有一片空空的漆黑。我仿佛正俯望着一口无底无壁的井。接着，就在我满腹惧惑地凝望之际，我似乎听见极深的下方，仿佛从不可测度的深处，传来一丝微弱的窜窜声响。我赶紧把头探得更低，凑向洞口，凝神倾听。那也许是幻听；可我几乎可以起誓，我听见了一声轻柔的窃笑，继而化作一阵可憎的嗝嗝低笑，隐隐约约、遥远渺茫。我惊得向后一跃，任那活板门轰然落下，一声空洞的铿锵，震得满室回音四起。即便在那时，我似乎仍听得见那嘲弄的、意味深长的笑声；可我知道，这必是我的想象。我先前听见的那点声响，实在太过微弱，断然穿不透这等笨重的活板门。
+我把门沿支在膝上，伸手取过蜡烛，探进那洞口里，左右晃动着照了照；却什么也看不见。我又困惑又惊讶。那里没有台阶的踪影，甚至连从来有过台阶的样子也没有。什么都没有；唯有一片空空的漆黑。我仿佛正俯望着一口无底无壁的井。接着，就在我满腹困惑地凝望之际，我似乎听见极深的下方，仿佛从不可测度的深处，传来一丝微弱的低语声响。我赶紧把头探得更低，凑向洞口，凝神倾听。那也许是幻听；可我几乎可以起誓，我听见了一声轻柔的窃笑，继而化作一阵可憎的咯咯低笑，隐隐约约、遥远渺茫。我惊得向后一跃，任那活板门轰然落下，一声空洞的铿锵，震得满室回音四起。即便在那时，我似乎仍听得见那嘲弄的、意味深长的笑声；可我知道，这必是我的想象。我先前听见的那点声响，实在太过微弱，断然穿不透这等笨重的活板门。
 
 ===Original===
 For a full minute, I stood there, quivering—glancing, nervously, behind and before; but the great cellar was silent as a grave, and, gradually, I shook off the frightened sensation. With a calmer mind, I became again curious to know into what that trap opened; but could not, then, summon sufficient courage to make a further investigation. One thing I felt, however, was that the trap ought to be secured. This, I accomplished by placing upon it several large pieces of “dressed” stone, which I had noticed in my tour along the east wall.
@@ -1382,7 +1382,7 @@ For a full minute, I stood there, quivering—glancing, nervously, behind and be
 Then, after a final scrutiny of the rest of the place, I retraced my way through the cellars, to the stairs, and so reached the daylight, with an infinite feeling of relief, that the uncomfortable task was accomplished.
 
 ===Chinese===
-足足有一分钟，我站在那里，浑身发颤——紧张地朝身前身后扫视；可那间大地窖坟茽般死寂，渐渐地，我便抖落了那股惊怖之感。心境稍定，我又好奇起来，想知道那活板门下面究竟通向何处；只是当时，我实在鼓不起足够的勇气再探个究竟。不过有一点我是确定的：这扇门必须封牢。于是我搬来几大块「琢面」的石料——先前沿着东墙巡视时我曾留意到它们——压在了门上，这才作罢。
+足足有一分钟，我站在那里，浑身发颤——紧张地朝身前身后扫视；可那间大地窖坟墓般死寂，渐渐地，我便抖落了那股惊怖之感。心境稍定，我又好奇起来，想知道那活板门下面究竟通向何处；只是当时，我实在鼓不起足够的勇气再探个究竟。不过有一点我是确定的：这扇门必须封牢。于是我搬来几大块「琢面」的石料——先前沿着东墙巡视时我曾留意到它们——压在了门上，这才作罢。
 
 随后，我又把其余的地方最后细细查勘了一遍，便循原路穿过一间间地窖，回到楼梯口，终于重见天光——这桩令人难受的差事总算完毕，我心头涌起一股说不尽的如释重负之感。
 
@@ -1908,7 +1908,7 @@ At her perverseness, I grew desperate, and essayed to wade out to her; yet, thou
 ===Chinese===
 除了海的低柔絮语，四下是一片浓重的死寂。有好一阵子，我伫立在那里，凝望这满目的奇诡。后来，就在我凝望之际，仿佛有一粒白色的泡沫，自深渊中浮起；接着——至今我也不知那是怎么回事——我已在凝望她的容颜，不，是凝望*进*了她的容颜——是啊！望进她的脸——望进她的灵魂；而她也回望着我，眼中欢欣与哀伤交织成那样一片神色，引得我不顾一切地向她奔去；怀着追忆、恐惧与希望煎熬成的至深苦楚，向她发出古怪的呼喊，唤她到我身边来。然而，任凭我呼喊，她仍留在那片海上，只是哀哀地摇着头；可她眼中，依旧漾着我早在万物之先、在我们离散之前便已识得的、旧日大地之光般的温柔。
 
-见她这般执拗，我顿生决绝之心，便要涉水向她走去；然而，我心虽切，却寸步难行。有什么东西，某道无形的屏障，拦住了我；我只得留在原地，以满腔的灵魂向她呼喊：「哦，我亲爱的妹妹，我亲爱的妹妹——」却再也说不出一个字，只因情炽难胜。而闻声，她倏然掠了过来，触碰了我；那一刻，仿佛天门洞开。然而，当我向她伸出手去，她却以温柔而决绝的双手，将我轻轻推开，我不由得愧窘——
+见她这般执拗，我顿生决绝之心，便要涉水向她走去；然而，我心虽切，却寸步难行。有什么东西，某道无形的屏障，拦住了我；我只得留在原地，以满腔的灵魂向她呼喊：「哦，我的爱人，我的爱人——」却再也说不出一个字，只因情炽难胜。而闻声，她倏然掠了过来，触碰了我；那一刻，仿佛天门洞开。然而，当我向她伸出手去，她却以温柔而决绝的双手，将我轻轻推开，我不由得愧窘——
 
 ### The Fragments2 / 残篇
 
@@ -2080,7 +2080,7 @@ Outside, the weaving, fluttering light held the world. Inside, I stood, trying t
 
 这全部时间里，佩珀一直睡着。后来，我感到孤单又心烦，便轻声唤他；他却毫不理会。我又唤了一声，稍稍提高了嗓音；他依旧一动不动。我走到他躺着的地方，用脚碰了碰他，想把他唤醒。就这一碰——尽管那样轻——他竟散了架。事情就是这样；他千真万确、真真切切地碎成了一堆朽坏的骸骨与尘埃。
 
-约有莫一分钟的光景，我俯视着那堆不成形状的东西——那曾是佩珀。我呆立着，只觉神志昏沉。到底出了什么事？我问自己；一时还没能领会那座小小的灰堆的可怖含义。随后，当我用脚拨动那堆东西时，我才恍然：这非得经过一段悠长的岁月不可。一年——又一年。
+约莫有一分钟的光景，我俯视着那堆不成形状的东西——那曾是佩珀。我呆立着，只觉神志昏沉。到底出了什么事？我问自己；一时还没能领会那座小小的灰堆的可怖含义。随后，当我用脚拨动那堆东西时，我才恍然：这非得经过一段悠长的岁月不可。一年——又一年。
 
 外面，那交织扑闪的光占据着整个世界。里面，我伫立着，想要明白这意味着什么——地毯上那一小堆尘土与枯骨，意味着什么。可我思绪纷乱，怎么也想不连贯。
 
@@ -2124,9 +2124,9 @@ The sky was now grown very much darker, and there was in the blue of it a heavy 
 
 昼夜的闪烁加快了。白昼明显地变得昏暗，大气里仿佛凝着一种古怪的暮色。夜则亮了许多，星星几乎看不见了，只有这里那里偶尔剩下一两根发丝般的火线，似乎还随着月亮微微摇曳。
 
-昼夜的闪烁愈来愈快、愈来愈快；随后仿佛突然之间，我察觉那闪烁已经止息，代之而起的，是一种比较恒定的光，从一条永恒的火焰之河倾泻而下，照临整个世界——那火河以浩大而威猛的摆荡，在南与北之间上下摇荡。
+昼夜的闪烁愈来愈快、愈来愈快；随后仿佛突然之间，我察觉那闪烁已经止息，代之而起的，是一种比较恒定的光，从一条永恒的火焰之河（the river of flame）倾泻而下，照临整个世界——那火河以浩大而威猛的摆荡，在南与北之间上下摇荡。
 
-天空这时已暗得多了，那蓝色里含着一种沉沉的幽暗，仿佛一片浩大的黑暗正透过它俯瞰着地球。然而其中也有一种奇异而可怖的澄澈，与空茫。我时时瞥见一道鬼魅般的火痕，幽暗而纤细地朝着那太阳之流摇曳过去；消失了，又浮现。那是几乎不可见的月亮之流。
+天空这时已暗得多了，那蓝色里含着一种沉沉的幽暗，仿佛一片浩大的黑暗正透过它俯瞰着地球。然而其中也有一种奇异而可怖的澄澈，与空茫。我时时瞥见一道鬼魅般的火痕，幽暗而纤细地朝着那太阳之流（the sun-stream）摇曳过去；消失了，又浮现。那是几乎不可见的月亮之流（the moon-stream）。
 
 ===Original===
 Looking out at the landscape, I was conscious again of a blurring sort of “flitter,” that came either from the light of the ponderous-swinging sun-stream, or was the result of the incredibly rapid changes of the Earth’s surface. And every few moments, so it seemed, the snow would lie suddenly upon the world, and vanish as abruptly, as though an invisible giant “flitted” a white sheet off and on the Earth.
@@ -2162,9 +2162,9 @@ As I peered out, there came to me a sudden, inconsequent memory of that last jou
 ===Chinese===
 我猛然惊醒。有一瞬，我不知自己身在何处。随后，记忆回来了。……
 
-屋里仍亮着那种奇异的光——半是日、半是月的光。我自觉精神一爽，那疲乏困顿的酸痛已离我而去。我缓缓走到窗前，向外望去。头顶上，那条火焰之河（the river of flame）正南北往复地疾驰，掠出一道舞动的半圆火弧。在一阵突至的奇想里，它仿佛成了时间织机上一具巨大的筘座，正把岁月的纬线一根根击打归位。原来时间的流逝已被加速到如此地步，以致太阳东升西落之感荡然无存。唯一可见的动静，便是那太阳之流（the sun-stream）的南北往复；而它如今迅疾到了这般田地，与其说是挥动，不如说是一种*震颤*更为贴切。
+屋里仍亮着那种奇异的光——半是日、半是月的光。我自觉精神一爽，那疲乏困顿的酸痛已离我而去。我缓缓走到窗前，向外望去。头顶上，那条火焰之河正南北往复地疾驰，掠出一道舞动的半圆火弧。在一阵突至的奇想里，它仿佛成了时间织机上一具巨大的筘座，正把岁月的纬线一根根击打归位。原来时间的流逝已被加速到如此地步，以致太阳东升西落之感荡然无存。唯一可见的动静，便是那太阳之流的南北往复；而它如今迅疾到了这般田地，与其说是挥动，不如说是一种*震颤*更为贴切。
 
-我凝望出神之际，一段突兀而莫名的记忆浮上心头——那次穿行外方诸界（the Outer Worlds）的最后旅程。5我想起了临近太阳系时蓦然映入眼帘的那一幕幻象——诸行星绕着太阳飞速旋回——仿佛时间的统摄之性已被悬置，而宇宙这部机械被容许在几个片刻或钟头之内，空转过整整一个永恒。这段记忆过去了，随之而去的，还有一层我仅领会儿分的暗示：我曾蒙准窥见更深远处的时间之域。我又望向窗外，怔怔地盯着那太阳之流的震颤。就在我注视的当口，那速度似乎仍在加快。几度人世的寿数，在我眼睁睁的凝望里来了又去。
+我凝望出神之际，一段突兀而莫名的记忆浮上心头——那次穿行外方诸界（the Outer Worlds）的最后旅程。5我想起了临近太阳系时蓦然映入眼帘的那一幕幻象——诸行星绕着太阳飞速旋回——仿佛时间的统摄之性已被悬置，而宇宙这部机械被容许在几个片刻或钟头之内，空转过整整一个永恒。这段记忆过去了，随之而去的，还有一层我仅领会几分的暗示：我曾蒙准窥见更深远处的时间之域。我又望向窗外，怔怔地盯着那太阳之流的震颤。就在我注视的当口，那速度似乎仍在加快。几度人世的寿数，在我眼睁睁的凝望里来了又去。
 
 ===Original===
 Suddenly, it struck me, with a sort of grotesque seriousness, that I was still alive. I thought of Pepper, and wondered how it was that I had not followed his fate. He had reached the time of his dying, and had passed, probably through sheer length of years. And here was I, alive, hundreds of thousands of centuries after my rightful period of years.
@@ -2506,7 +2506,7 @@ Suddenly, as I watched, the lower edge of the star vanished﻿—cut by a straig
 With the darkness came an intolerable feeling of loneliness and dread. For the first time, I thought of the Pit, and its inmates. After that, there rose in my memory the still more terrible Thing, that had haunted the shores of the Sea of Sleep, and lurked in the shadows of this old building. Where were they? I wondered﻿—and shivered with miserable thoughts. For a time, fear held me, and I prayed, wildly and incoherently, for some ray of light with which to dispel the cold blackness that enveloped the world.
 
 ===Chinese===
-这时，那颗星已行到离隐没的地平线约三十度之内。论大小，它如今已可与满月的月亮相颉颃；虽然我仍辨不出它的圆盘。这事实使我不免想到：它离我们仍是异乎寻常地远；而既然如此，我便知道，它必定巨大无比，远非人类的悟性所能理解或想象。
+这时，那颗星已行到离隐没的地平线约三十度之内。论大小，它如今已可与满月相颉颃；虽然我仍辨不出它的圆盘。这事实使我不免想到：它离我们仍是异乎寻常地远；而既然如此，我便知道，它必定巨大无比，远非人类的悟性所能理解或想象。
 
 蓦地，就在我注视之下，那星的底缘消失了——被一条笔直的暗线切断。一分钟——或者一个世纪——过去了，它沉得更低，直到一半都已隐没。在茫茫大平原的远处，我看见一道庞大的暗影正遮没平原，疾速推进。此刻只剩三分之一颗星还看得见。接着，如电光一闪，这奇景的谜底向我显明。那颗星正沉落到死太阳那庞大的巨躯之后。或者说得更确切些，是太阳——驯服于它的引力——正朝它追升上去，12地球则曳随其后。当这些思绪在我脑中铺展开来，那颗星便隐没了；被太阳那庞大的巨躯完全遮住。大地上，再度落下了那冥然低覆的黑夜。
 
@@ -2606,7 +2606,7 @@ I glanced toward the diminishing sun. It showed, only as a dark blot on the face
 
 在我右手边极远处，我仿佛时不时捕捉到一抹微弱的泛白光晕。有很长一段时候，我拿不准这该归之于幻觉，还是实有。就这样，我怀着新生的惊疑凝望了一阵；直到最后，我确知那并非凭虚之物；而是真实。它愈来愈亮；不久，从那片绿色之中，滑出了一轮柔白至极的苍白球体。它移近了，我看清它分明裹在一袭微光冉冉的云袍之中。时间流逝过去。……
 
-我朝那日渐缩小的太阳瞥去。它此刻只不过是绿星期面上的一团黑斑。在我注视之下，我看见它持续缩小，仿佛正以惊人的速度扑向那更高的星球。我凝神瞪视。将会发生什么？当我意识到它即将撞上环形太阳时，心头涌起异乎寻常的激荡。它缩得不比一粒豌豆更大了，我倾尽整个灵魂凝望，要亲见我们这个太阳系的终局——那个载着世界走过无数纪元、载着它千哀万乐的太阳系；而如今——
+我朝那日渐缩小的太阳瞥去。它此刻只不过是绿星表面上的一团黑斑。在我注视之下，我看见它持续缩小，仿佛正以惊人的速度扑向那更高的星球。我凝神瞪视。将会发生什么？当我意识到它即将撞上环形太阳时，心头涌起异乎寻常的激荡。它缩得不比一粒豌豆更大了，我倾尽整个灵魂凝望，要亲见我们这个太阳系的终局——那个载着世界走过无数纪元、载着它千哀万乐的太阳系；而如今——
 
 ===Original===
 
@@ -2660,7 +2660,7 @@ For a little, I gazed, and could scarcely believe I saw aright. I glanced ’rou
 ===Chinese===
 蓦地，我觉察到一声响动破了那不可思议的寂静。那像是大海风平浪静时的絮语——一片在酣睡中呼吸着的海。渐渐的，遮蔽我视线的迷雾开始消散；于是，过了一阵，我的目光又落在了沉睡之海（the Sea of Sleep）那静默的海面上。
 
-有一小会儿，我凝望着，几乎不敢相信自己所见不虚。我环顾四周。那颗淡火色的大光球正浮游着，一如我先前所见，悬在朦胧的地平线上方不远处。在我左手边，隔着遥远的海面，我随即发现一线淡淡的长痕，宛如薄雾，我猜想那便是海岸——在旧日地球的那些岁月里，蒙恩准我魂游的奇妙时光中，我与妹妹曾在那岸边相会。
+有一小会儿，我凝望着，几乎不敢相信自己所见不虚。我环顾四周。那颗淡火色的大光球正浮游着，一如我先前所见，悬在朦胧的地平线上方不远处。在我左手边，隔着遥远的海面，我随即发现一线淡淡的长痕，宛如薄雾，我猜想那便是海岸——在旧日地球的那些岁月里，蒙恩准我魂游的奇妙时光中，我与爱人曾在那岸边相会。
 
 ===Original===
 Another, a troubled, memory came to me﻿—of the Formless Thing that had haunted the shores of the Sea of Sleep. The guardian of that silent, echoless place. These, and other, details, I remembered, and knew, without doubt that I was looking out upon that same sea. With the assurance, I was filled with an overwhelming feeling of surprise, and joy, and shaken expectancy, conceiving it possible that I was about to see my Love, again. Intently, I gazed around; but could catch no sight of her. At that, for a little, I felt hopeless. Fervently, I prayed, and ever peered, anxiously.﻿  … How still was the sea!
@@ -2668,15 +2668,15 @@ Another, a troubled, memory came to me﻿—of the Formless Thing that had haunt
 Down, far beneath me, I could see the many trails of changeful fire, that had drawn my attention, formerly. Vaguely, I wondered what caused them; also, I remembered that I had intended to ask my dear One about them, as well as many other matters﻿—and I had been forced to leave her, before the half that I had wished to say, was said.
 
 ===Chinese===
-又一段纷乱不安的记忆浮上我心头——那萦绕沉睡之海沿岸的无形之物（the Formless Thing），那片寂静无回应之地的守护者。这些细节，连同其余种种，我都记起来了，并且毫不怀疑地知道，我此刻眺望的，正是那同一片海。有了这份确信，我心中登时充满了一种压倒一切的惊奇、喜悦，与震颤的期盼——想着我或许就要再见到妹妹了。我急切地四下凝望；却捕不到她的半点踪影。为此，有一阵子，我感到无望。我热切地祈祷着，一面焦灼地张望个不停。……这海是何等的静谧啊！
+又一段纷乱不安的记忆浮上我心头——那萦绕沉睡之海沿岸的无形之物（the Formless Thing），那片寂静无回应之地的守护者。这些细节，连同其余种种，我都记起来了，并且毫不怀疑地知道，我此刻眺望的，正是那同一片海。有了这份确信，我心中登时充满了一种压倒一切的惊奇、喜悦，与震颤的期盼——想着我或许就要再见到我的爱人了。我急切地四下凝望；却捕不到她的半点踪影。为此，有一阵子，我感到无望。我热切地祈祷着，一面焦灼地张望个不停。……这海是何等的静谧啊！
 
-在我下方极深极远处，我能望见那许多道变幻不定的火光轨迹，它们从前便曾引我注目。我恍惚思量着，不知是什么造就了它们；我还记起，我原打算向我亲爱的妹妹问起它们，还有许许多多别的事——然而我却被迫离开了她，心里想说的话，连一半都未曾说完。
+在我下方极深极远处，我能望见那许多道变幻不定的火光轨迹，它们从前便曾引我注目。我恍惚思量着，不知是什么造就了它们；我还记起，我原打算向我亲爱的她问起它们，还有许许多多别的事——然而我却被迫离开了她，心里想说的话，连一半都未曾说完。
 
 ===Original===
 My thoughts came back with a leap. I was conscious that something had touched me. I turned quickly. God, Thou wert indeed gracious﻿—it was She! She looked up into my eyes, with an eager longing, and I looked down to her, with all my soul. I should like to have held her; but the glorious purity of her face kept me afar. Then, out of the winding mist, she put her dear arms. Her whisper came to me, soft as the rustle of a passing cloud. “Dearest!” she said. That was all; but I had heard, and, in a moment I held her to me﻿—as I prayed﻿—forever.
 
 ===Chinese===
-我的思绪猛地一跳，收了回来。我察觉有什么东西碰了碰我。我倏然转身。上帝啊，祢实在仁慈——是她！是妹妹！她仰起脸来，望进我的眼睛，眼里满是热切的渴念；我俯视着她，倾尽我全部的灵魂。我多想拥她入怀；可她脸上那圣洁的荣光，使我止步不敢近前。于是，自那缭绕的云雾之中，她伸出了她亲爱的双臂。她的低语传到我耳畔，轻柔得如同一片流云拂过的窸窣。「最亲爱的！」她说。就这一句；可我听见了，霎时间便将她拥入怀中——如我所祈愿的——直到永远。
+我的思绪猛地一跳，收了回来。我察觉有什么东西碰了碰我。我倏然转身。上帝啊，祢实在仁慈——是她！她仰起脸来，望进我的眼睛，眼里满是热切的渴念；我俯视着她，倾尽我全部的灵魂。我多想拥她入怀；可她脸上那圣洁的荣光，使我止步不敢近前。于是，自那缭绕的云雾之中，她伸出了她亲爱的双臂。她的低语传到我耳畔，轻柔得如同一片流云拂过的窸窣。「最亲爱的！」她说。就这一句；可我听见了，霎时间便将她拥入怀中——如我所祈愿的——直到永远。
 
 ===Original===
 In a little, she spoke of many things, and I listened. Willingly, would I have done so through all the ages that are to come. At times, I whispered back, and my whispers brought to her spirit face, once more, an indescribably delicate tint﻿—the bloom of love. Later, I spoke more freely, and to each word she listened, and made answer, delightfully; so that, already, I was in Paradise.
@@ -2704,7 +2704,7 @@ Already, quite half of the immense globe was shrouded. A feeling of desperation 
 
 ===Chinese===
 
-我们的灵魂在欢乐的怀抱里躺了多久，我说不上来；只是蓦然之间，一阵光线的减弱——那照拂着沉睡之海（the Sea of Sleep）的苍白而温柔的光——将我从幸福中唤醒。我怀着大祸将至的预感，转向那轮巨大的白色巨球（the White Orb）。它的一侧正向内凹陷，仿佛一团隆起的黑色暗影，正扫过它的表面。我的记忆回到了从前。上一次分别之前，黑暗正是这样降临的。我询问似的转向妹妹。带着一阵骤然领悟的悲戚，我发觉她已变得何等苍白、何等虚幻——哪怕只在这般短暂的一瞬里。她的声音仿佛从远处传来。她双手的触碰，不过如夏日和风轻轻一压，而且越来越难以察觉。
+我们的灵魂在欢乐的怀抱里躺了多久，我说不上来；只是蓦然之间，一阵光线的减弱——那照拂着沉睡之海（the Sea of Sleep）的苍白而温柔的光——将我从幸福中唤醒。我怀着大祸将至的预感，转向那轮巨大的白色巨球（the White Orb）。它的一侧正向内凹陷，仿佛一团隆起的黑色暗影，正扫过它的表面。我的记忆回到了从前。上一次分别之前，黑暗正是这样降临的。我询问似的转向我的爱人。带着一阵骤然领悟的悲戚，我发觉她已变得何等苍白、何等虚幻——哪怕只在这般短暂的一瞬里。她的声音仿佛从远处传来。她双手的触碰，不过如夏日和风轻轻一压，而且越来越难以察觉。
 
 那庞大的巨球，此刻已有足足一半被遮没了。一阵绝望之感攫住了我。她就要离我而去了么？她是否又不得不走，像上回那样？我焦灼而惶恐地向她发问；她则偎得更近，用那奇异而邈远的声音向我解释：她必须在黑暗太阳（the Sun of Darkness）——她是这样称呼它的——掩尽光亮之前，离我而去。我的恐惧竟得证实，我彻底被绝望压倒；只能无言地，望过那片寂静大海安宁如平原的浩渺水面。
 
@@ -2754,7 +2754,7 @@ A feeling of fierce resentment filled me, and miserable questionings. Why could 
 
 ===Chinese===
 
-一阵强烈的愤懑充满了我的胸臆，还有凄楚的诘问。我为什么不能随妹妹同去？有什么理由要将我们分开？为什么她得以在沉睡之海平静的怀抱里沉睡经年，而我却必须独自等待？沉睡之海！我的思绪毫无来由地脱出苦涩的河道，转向全新而绝望的追问。它在哪儿？它到底在哪儿？我分明才刚在它安静的水面上与妹妹分别，它却已消失得无影无踪。它不可能离得很远！还有那轮白色巨球，我亲眼见它没入黑暗太阳的阴影里！我的目光停留在被食的环形太阳上。是什么遮蔽了它？是否有一颗庞大的死星，正环绕着它运行？那*中央*太阳——我已渐渐如此看待它——莫非是一颗双星？这念头几乎是自行浮现的；可它为何就不能如此呢？
+一阵强烈的愤懑充满了我的胸臆，还有凄楚的诘问。我为什么不能随我的爱人同去？有什么理由要将我们分开？为什么她得以在沉睡之海平静的怀抱里沉睡经年，而我却必须独自等待？沉睡之海！我的思绪毫无来由地脱出苦涩的河道，转向全新而绝望的追问。它在哪儿？它到底在哪儿？我分明才刚在它安静的水面上与我的爱人分别，它却已消失得无影无踪。它不可能离得很远！还有那轮白色巨球，我亲眼见它没入黑暗太阳的阴影里！我的目光停留在被食的环形太阳上。是什么遮蔽了它？是否有一颗庞大的死星，正环绕着它运行？那*中央*太阳——我已渐渐如此看待它——莫非是一颗双星？这念头几乎是自行浮现的；可它为何就不能如此呢？
 
 
 ===Original===
@@ -2880,7 +2880,7 @@ Later, there was no doubt but that I was being carried closer to the red spheres
 Presently, I saw, rising up into the ruddy gloom, the distant peaks of the mighty amphitheatre of mountains, where, untold ages before, I had been shown my first glimpse of the terrors that underlie many things; and where, vast and silent, watched by a thousand mute gods, stands the replica of this house of mysteries﻿—this house that I had seen swallowed up in that hellfire, ere the Earth had kissed the sun, and vanished forever.
 
 ===Chinese===
-不久，我望见群山环抱的那座巍峨剧场的遥远峰峦，冉冉升入赤红的幽暗之中——正是在那里，在无法追忆的亘古之前，我头一回窥见了潜藏于万般事物之下的种种恐怖；也正是在那里，在一千尊缄默之神的守望下，宏大而无声地，矗立着这幢秘宅的副本——而那幢我亲眼看着没入地狱之火的秘宅，早在地球亲吻太阳之前，便已永远地消逝了。
+不久，我望见群山环抱的那座巍峨圆形剧场的遥远峰峦，冉冉升入赤红的幽暗之中——正是在那里，在无法追忆的亘古之前，我头一回窥见了潜藏于万般事物之下的种种恐怖；也正是在那里，在一千尊缄默之神的守望下，宏大而无声地，矗立着这幢秘宅的副本——而那幢我亲眼看着没入地狱之火的秘宅，早在地球亲吻太阳之前，便已永远地消逝了。
 
 ===Original===
 Though I could see the crests of the mountain-amphitheatre, yet it was a great while before their lower portions became visible. Possibly, this was due to the strange, ruddy haze, that seemed to cling to the surface of the Plain. However, be this as it may, I saw them at last.
@@ -2888,7 +2888,7 @@ Though I could see the crests of the mountain-amphitheatre, yet it was a great w
 In a still further space of time, I had come so close to the mountains, that they appeared to overhang me. Presently, I saw the great rift, open before me, and I drifted into it; without volition on my part.
 
 ===Chinese===
-虽然我望得见那群山剧场的峰顶，可又过了许久许久，它们的下半部才显现出来。这也许要归因于那层仿佛贴伏在平原表面上的、奇异的赤红薄翳。然而，无论如何，我总算望见它们了。
+虽然我望得见那群山圆形剧场的峰顶，可又过了许久许久，它们的下半部才显现出来。这也许要归因于那层仿佛贴伏在平原表面上的、奇异的赤红薄翳。然而，无论如何，我总算望见它们了。
 
 又过了一段更长的时光，我已离群山近到它们仿佛当头覆压着我。不久，我看见那道巨大的裂隙在我面前敞开，我便漂了进去；全然不由我自己的意愿。
 
@@ -2898,7 +2898,7 @@ Later, I came out upon the breadth of the enormous arena. There, at an apparent 
 Far to my right, away up among inaccessible peaks, loomed the enormous bulk of the great Beast-god. Higher, I saw the hideous form of the dread goddess, rising up through the red gloom, thousands of fathoms above me. To the left, I made out the monstrous Eyeless-Thing, grey and inscrutable. Further off, reclining on its lofty ledge, the livid Ghoul-Shape showed﻿—a splash of sinister color, among the dark mountains.
 
 ===Chinese===
-后来，我来到那片巨大剧场的开阔地带。在那里，目测约五英里（约八公里）开外，矗立着那栋屋子，庞大、狰狞而无声——正卧在那座慑人剧场的正中央。就我所能看见的而言，它没有丝毫改变；看上去仿佛我昨天才见过它似的。四周，阴沉黝暗的群山，从它们高迥的寂寥中朝我蹙眉俯视。
+后来，我来到那片巨大剧场的开阔地带。在那里，目测约五英里（约八公里）开外，矗立着那栋屋子，庞大、狰狞而无声——正卧在那座慑人圆形剧场的正中央。就我所能看见的而言，它没有丝毫改变；看上去仿佛我昨天才见过它似的。四周，阴沉黝暗的群山，从它们高迥的寂寥中朝我蹙眉俯视。
 
 在我右手边远处，在高不可攀的群峰之间，隐隐现出那尊巨大兽神（the great Beast-god）的庞然躯壳。更高处，我望见那可畏女神狰狞的形影，穿透红色的幽暗冉冉升起，高出我数千英寻（一英寻约一点八米）。左边，我辨认出那怪物般的无眼之物（the Eyeless-Thing），灰色而不可测度。更远处，斜倚在它那高高的岩架上，显出一具青灰色的食尸鬼之形（the Ghoul-Shape）——在黑黢黢的群山之间，泼上一抹凶险的颜色。
 
@@ -2980,7 +2980,6 @@ Presently, amid the chaos of my senses, a sudden thought came to me; I turned, q
 
 过了一会儿，在我神志的一片混沌之中，一个念头蓦然袭来；我猛地转身，呼唤佩珀。没有回答，我心头骤然涌起一阵恐惧，踉踉跄跄地穿过房间。走着的时候，我竭力想喊出他的名字；可我的嘴唇是麻木的。我走到桌边，心头猛地一揪，朝他俯下身去。他躺在桌子的阴影里，我在窗前没能把他看清。此刻，我俯下身来，短促地吸了一口气。佩珀不在了；我伸手探去的，是一小堆狭长的、灰白的、灰烬般的尘埃。……
 
----
 
 ===Original===
 I must have remained in that half-stooped position for some minutes. I was dazed⁠—stunned. Pepper had really passed into the land of shadows.
@@ -3104,7 +3103,7 @@ After dinner, I went to see him, again. He seemed quiet, and disinclined to leav
 
 过了一会儿，我便撇下它走开了，还有别的事要料理。
 
-正饭后，我又去看它。它显得安静，却不肯离开狗窝。我从妹妹那里得知，它今天水米未进。她告诉我时，神色有些困惑；却全然没有疑心到有什么可怕之处。
+午饭后，我又去看它。它显得安静，却不肯离开狗窝。我从妹妹那里得知，它今天水米未进。她告诉我时，神色有些困惑；却全然没有疑心到有什么可怕之处。
 
 ===Original===
 The day has passed, uneventfully enough. After tea, I went, again, to have a look at the dog. He seemed moody, and somewhat restless; yet persisted in remaining in his kennel. Before locking up for the night, I moved his kennel out, away from the wall, so that I shall be able to watch it from the small window, tonight. The thought came to me, to bring him into the house for the night; but consideration has decided me, to let him remain out. I cannot say that the house is, in any degree, less to be feared than the gardens. Pepper was in the house, and yet.﻿ ﻿…
@@ -3312,8 +3311,6 @@ This morning, early, I shot the dog, and buried it, away among the bushes. My si
 
 今晨天刚亮，我开枪打死了那条狗，把它埋到了远处的灌木丛中。妹妹又惊又怕；可我已是不顾一切了。再说，这样反倒是个了断。那团秽恶的增生物，几乎已盖没了它的左半边身子。而我——手腕上那处地方，已明显地扩大了。有好几回，我发觉自己在喃喃念诵祷词——都是些孩提时学来的小句子。上帝，全能的上帝，救救我！我要疯了。
 
----
-
 ===Original===
 Six days, and I have eaten nothing. It is night. I am sitting in my chair. Ah, God! I wonder have any ever felt the horror of life that I have come to know? I am swathed in terror. I feel ever the burning of this dread growth. It has covered all my right arm and side, and is beginning to creep up my neck. Tomorrow, it will eat into my face. I shall become a terrible mass of living corruption. There is no escape. Yet, a thought has come to me, born of a sight of the gun-rack, on the other side of the room. I have looked again—with the strangest of feelings. The thought grows upon me. God, Thou knowest, Thou must know, that death is better, aye, better a thousand times than *This*. This! Jesus, forgive me, but I cannot live, cannot, cannot! I dare not! I am beyond *all* help—there is nothing else left. It will, at least, spare me that final horror. …
 
@@ -3329,8 +3326,6 @@ Hush! I hear something, down—down in the cellars. It is a creaking sound. My G
 我想，我方才必是打了个盹。我虚弱极了，唉！这般凄苦，这般凄苦而疲惫——疲惫不堪。纸页的窸窣声折磨着我的脑子。我的听觉似乎敏锐得异乎寻常。我要再坐一会儿，想一想。……
 
 嘘！我听见什么动静了，在下面——在地窖的深处。是吱呀作响的声音。我的上帝，那是巨大的橡木活板门正在开启。会是什么东西在开它？我笔尖的沙沙声震得我耳鼓欲聋……我必须听着。……楼梯上有脚步声；一种古怪的、脚掌轻软无声的脚步，正一步步上来、逼近。……耶稣，垂怜我吧，垂怜我这个老人。有什么东西正在摸索门把手。哦上帝，此刻救救我！耶稣——门正在开——慢慢地。有个什——
-
----
 
 ===Original===
 That is all.16
@@ -3464,7 +3459,7 @@ After breakfast, Tonnison sent him off again on the same errand, while we sat an
 The substance of this knowledge was, that, in the “ancient man’s” youth—and goodness knows how long back that was—there had stood a great house in the center of the gardens, where now was left only that fragment of ruin. This house had been empty for a great while; years before his—the ancient man’s—birth. It was a place shunned by the people of the village, as it had been shunned by their fathers before them. There were many things said about it, and all were of evil. No one ever went near it, either by day or night. In the village it was a synonym of all that is unholy and dreadful.
 
 ===Chinese===
-早饭后，通尼森又派他去办同一桩差，我们坐着抽烟。他去了约莫三刻钟，回来时显然打听到了些东西。原来他同村里一位年迈的老人（the ancient man）攀谈上了；关于那座怪宅，这老人所知道的——虽然也不过那么一丁点——大概比世上任何活人都多。
+早饭后，通尼森又派他去办同一桩差，我们坐着抽烟。他去了约莫三刻钟，回来时显然打听到了些东西。原来他同村里那位老人（the ancient man）攀谈上了；关于那座怪宅，这老人所知道的——虽然也不过那么一丁点——大概比世上任何活人都多。
 
 这些见闻的要旨是：在那位「老人」年轻的时候——天晓得那是多少年以前——花园正中原本矗立着一座大宅，如今只余下那一角残垣。那宅子早已空置多年；早在那位老人出生之前好些年就空了。那是村里人避之惟恐不及的地方，一如他们的父辈先前躲避它那样。关于它流传着种种说法，而种种皆是凶邪。无论白天黑夜，谁也不肯走近它半步。在村子里，它是一切不洁与可怖之物的代名词。
 

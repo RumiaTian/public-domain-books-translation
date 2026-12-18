@@ -103,7 +103,7 @@ Contrary to custom, he decided to walk down to the newsstand and get a paper. Si
 「那行，可别再让我在你大衣上逮着黑头发。」
 「少废话！」里科说。
 布朗迪砰地关上车门。里科站着，望那车直到看不见。布朗迪跟别的女人没什么两样。如今到了倒贴上赶着的阶段了。成天为点什么叽叽歪歪。里科站在那儿，顺着街望过去。
-他一反常态，决定步行去报摊买份报纸。自打发迹，他很少独自出门；夜里更是从不。奥特罗、杀手佩皮和巴特·卡里洛自封为他的保镖，总有一个在喊得应的距离内。他们把这份差事当特权眼红，有时还为此拌嘴。可今夜引着里科；巴勒莫俱乐部里的空气污浊，湖风却清凉。
+他一反常态，决定步行去报摊买份报纸。自打发迹，他很少独自出门；夜里更是从不。奥特罗、杀手佩皮和巴特·卡里洛自封为他的保镖，总有一个在喊得应的距离内。他们把这份差事当特权眼红，有时还为此拌嘴。可今夜引着里科；帕勒莫俱乐部里的空气污浊，湖风却清凉。
 
 ===Original===
 He had gone scarcely half a block when a large touring-car with the curtains closed passed him. He saw the car, noticing especially the closed curtains and the fact that the driver was hugging the curb, and, fearing the worst, he looked about for a shelter, but, as the car passed him and went on, he paid no further attention to it. Stopping in front of a lighted drugstore window he took out his watch and looked at it. One o’clock! Kid Bean and the Killer ought to be back any minute now. Suddenly he looked up. The big touring car had turned and was coming back at full speed with its exhaust roaring. Rico cursed himself for his carelessness and reached under his armpit for his gun. But the car was abreast of him now and three guns blazed. Rico felt a searing pain in his shoulder and fell to the ground. His gun was stuck in its holster and he couldn’t get it out. One of the men leaned out of the car and emptied his gun at Rico, who, helpless on the ground, heard the bullets sing.
@@ -204,7 +204,7 @@ Jastrow turned around.
 “Nothing doing,” said Jastrow, then he shouted: “You birds quit your damn yelling and get in off the sidewalk.”
 ===Chinese===
 「都闭嘴，」里科说，「这出戏到底他妈谁说了算？」
-一群人候在巴勒莫俱乐部门前。巴特·卡里洛和奥塔维奥·维托里一见里科还站着，扯开嗓子就喊。
+一群人候在帕勒莫俱乐部门前。巴特·卡里洛和奥塔维奥·维托里一见里科还站着，扯开嗓子就喊。
 贾斯特罗回过身。
 「行了，我的差事算是办完了。」
 「那当然，」里科说，「进来喝一杯。」

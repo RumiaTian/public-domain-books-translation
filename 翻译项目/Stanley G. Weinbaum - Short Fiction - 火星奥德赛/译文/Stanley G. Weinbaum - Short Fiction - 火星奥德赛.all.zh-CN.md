@@ -12,7 +12,7 @@ The other three stared at him sympathetically—Putz, the engineer, Leroy, the b
 
 「能呼吸的空气！」他心花怒放，「比起外头那种稀汤寡水的玩意儿，这空气简直浓得像汤！」他朝舷窗玻璃外点了点头——火星的景色在较近那颗月亮的光照下，平坦荒凉，一望铺展。
 
-另外三位同情地望着他——工程师普茨（Putz）、生物学家勒罗伊（Leroy），还有天文学家兼探险队队长哈里森（Harrison）。迪克·贾维斯（Dick Jarvis）是这支著名队伍里的化学家——「阿瑞斯」号探险队，第一批踏上地球这位神秘近邻、行星火星的人类。当然，这都是老黄历了：离那位疯狂的美国人多赫尼（Doheny）搭上性命完善原子喷焰（atomic blast），还不满二十年；离同样疯狂的卡多萨（Cardoza）骑着它飞上月球，也只过了十年。「阿瑞斯」号这四位是真正的先驱。除了六来次月球探险，和那场冲着诱人的金星去却折戟沉沙的德兰西（de Lancey）飞行，他们是头一批感受到地球以外引力的人，也确凿是头一支成功脱离地月系统的队伍。想想他们经历的艰难与不适——这份成功他们受之无愧：回地球后在水土适应舱里一泡数月，学着呼吸火星那般稀薄的空气；驾着装了二十一世纪那种脾气乖张的反应发动机的小火箭去闯荡虚空；而最要紧的，是直面一个全然未知的世界。
+另外三位同情地望着他——工程师普茨（Putz）、生物学家勒罗伊（Leroy），还有天文学家兼探险队队长哈里森（Harrison）。迪克·贾维斯（Dick Jarvis）是这支著名队伍里的化学家——「阿瑞斯」号探险队，第一批踏上地球这位神秘近邻、行星火星的人类。当然，这都是老黄历了：离那位疯狂的美国人多赫尼（Doheny）搭上性命完善原子喷焰（atomic blast），还不满二十年；离同样疯狂的卡多萨（Cardoza）骑着它飞上月球，也只过了十年。「阿瑞斯」号这四位是真正的先驱。除了六次月球探险，和那场冲着诱人的金星去却折戟沉沙的德兰西（de Lancey）飞行，他们是头一批感受到地球以外引力的人，也确凿是头一支成功脱离地月系统的队伍。想想他们经历的艰难与不适——这份成功他们受之无愧：出发前在地球上的水土适应舱里一泡数月，学着呼吸火星那般稀薄的空气；驾着装了二十一世纪那种脾气乖张的反应发动机的小火箭去闯荡虚空；而最要紧的，是直面一个全然未知的世界。
 
 ===Original===
 Jarvis stretched and fingered the raw and peeling tip of his frostbitten nose. He sighed again contentedly.
@@ -90,7 +90,7 @@ Jarvis met Harrison’s amused glance without the shadow of a smile. “That’s
 
 「二十座呢，如果你管那些土堆叫城的话！」
 
-「这就对了，」贾维斯说，「从这儿起，我要讲几件普茨没见过的了！」他揉了揉发痒的鼻子，继续。「我知道这个季节每天有十六小时白昼，所以从这里往外八小时——八百英里——就该折返了。当时我还在泰利上空，一号还是二号我说不准，进去不过二十五英里。就在那儿，普茨的心肝马达熄火了！」
+「这就对了，」贾维斯说，「从这儿起，我要讲几件普茨没见过的了！」他揉了揉发痒的鼻子，继续。「我知道这个季节每天有十六小时白昼，所以从这里往外八小时——八百英里——就该折返了。当时我还在泰利上空，一号还是二号我说不准，进去不过二十五英里。就在那儿，普茨的宝贝马达熄火了！」
 
 ===Original===
 “Quit? How?” Putz was solicitous.
@@ -252,7 +252,7 @@ Jarvis continued. “So—we stared at each other. Finally the creature went int
 “Huh! You can be funny without talking! Anyway, I put up my gun and said ‘Aw, don’t mention it,’ or something of the sort, and the thing came over and we were pals.
 
 ===Chinese===
-工程师点点头。「*Ja*（对）！我见过！」
+工程师点点头。「*Ja*！我见过！」
 
 贾维斯继续。「于是——我们互相瞪着。末了，那生物咔啦咔啦、啾啾啾来了一串，朝我伸出手来，空着。我把这当作友好的表示。」
 
@@ -388,7 +388,7 @@ Jarvis continued. “So—we stared at each other. Finally the creature went int
 “You can judge of that when I’m through,” said Jarvis. “Well, we plugged along across the Mare Chronium all that day, and all the next. Mare Chronium—Sea of Time! Say, I was willing to agree with Schiaparelli’s name by the end of that march! Just that grey, endless plain of weird plants, and never a sign of any other life. It was so monotonous that I was even glad to see the desert of Xanthus toward the evening of the second day.
 
 ===Chinese===
-「得了，我*还*喜欢你们呢！」贾维斯促狭地回敬。「总之，」他继续，「别以为特维尔身上有什么疯病。说实话，我还真不敢说，咱们捧上天的人类智能，就不该跟他学个一招半式。哦，他不是什么智力超人，我估摸；可别漏了这一点：他想办法弄懂了一点点我的心智是怎么转的，而我呢，连他的一丝门道都没摸着。」
+「得了，我*还*喜欢你呢！」贾维斯促狭地回敬。「总之，」他继续，「别以为特维尔身上有什么疯病。说实话，我还真不敢说，咱们捧上天的人类智能，就不该跟他学个一招半式。哦，他不是什么智力超人，我估摸；可别漏了这一点：他想办法弄懂了一点点我的心智是怎么转的，而我呢，连他的一丝门道都没摸着。」
 
 「因为根本没有门道可摸！」队长接茬，普茨和勒罗伊在一旁专注得直眨眼。
 
@@ -448,7 +448,7 @@ Jarvis continued. “So—we stared at each other. Finally the creature went int
 
 「是啊；我知道，可那对我有什么用？我扒着峭壁，一只手又喊又挥。特维尔也看见了，啼啭个不停，先跳上屏障顶，又蹿上半空。而我眼睁睁看着那机器嗡嗡地飞进南边的阴影里去了。
 
-「我手忙脚乱爬上崖顶。特维尔还在又指又颤音地激动着，朝天射上去，再头朝下栽下来，倒插在沙里的喙上。我指南边，又指自己，他说：『是——是——是』；可不知怎么的，我感觉他认为那飞着的玩意儿是我的亲戚，多半是长辈。也许我冤枉他的智力了；现在我想，我确实冤枉了。
+「我手忙脚乱爬上崖顶。特维尔还在又指又颤音地激动着，朝天射上去，再头朝下栽下来，倒插在沙里的喙上。我指南边，又指自己，他说：『是——是——是』；可不知怎么的，我感觉他认为那飞着的玩意儿是我的亲戚，多半是父母。也许我冤枉他的智力了；现在我想，我确实冤枉了。
 
 ===Original===
 “I was bitterly disappointed by the failure to attract attention. I pulled out my thermo-skin bag and crawled into it, as the night chill was already apparent. Tweel stuck his beak into the sand and drew up his legs and arms and looked for all the world like one of those leafless shrubs out there. I think he stayed that way all night.”
@@ -776,7 +776,7 @@ Jarvis continued. “So—we stared at each other. Finally the creature went int
 “Well how about the language? I couldn’t pick up a single idea of his and he learned six or seven words of mine. And do you realize what complex ideas he put over with no more than those six or seven words? The pyramid-monster—the dream-beast! In a single phrase he told me that one was a harmless automaton and the other a deadly hypnotist. What about that?”
 
 ===Chinese===
-「凭的事情多了！第一，金字塔兽。他从前没见过；他自己这么说的。可能一上来就认出那是一台硅质的、半死不活的自动机。」
+「凭的事情多了！第一，金字塔兽。他从前没见过；他自己这么说的。可他一上来就认出那是一台硅质的、半死不活的自动机。」
 
 「他可能听说过，」哈里森反驳，「要知道，他就住在这一带。」
 
@@ -810,7 +810,7 @@ Jarvis continued. “So—we stared at each other. Finally the creature went int
 ===Chinese===
 「随后？什么随后？」
 
-「运河边泥城里的那些居民。」贾维斯皱起眉头，又接着讲。「我原以为梦兽和硅怪已经是想象所及最怪的生灵了，可我错了。这些生物更加隔膜，比那两个都难理解，远难懂于特维尔——跟特维尔，友谊是可能的，凭耐心和专注，连思想交流都办得到。
+「运河边泥城里的那些居民。」贾维斯皱起眉头，又接着讲。「我原以为梦兽和硅兽已经是想象所及最怪的生灵了，可我错了。这些生物更加隔膜，比那两个都难理解，远难懂于特维尔——跟特维尔，友谊是可能的，凭耐心和专注，连思想交流都办得到。
 
 「总之，」他继续，「我们撇下奄奄一息的梦兽——它拖着身子缩回洞里去了——朝运河走。一层古怪的会走的草铺成地毯，窸窸窣窣给我们让路；到岸边时，有一线黄色的细水在流。我从火箭上注意到的丘城在右边一英里开外，我好奇得想凑过去看看。
 
@@ -994,7 +994,7 @@ Jarvis continued. “So—we stared at each other. Finally the creature went int
 “I grabbed Tweel and out we dashed and after us our twenty pursuers. The daylight felt like Heaven, though I saw at first glance that the sun was all but set, and that was bad, since I couldn’t live outside my thermo-skin bag in a Martian night—at least, without a fire.
 
 ===Chinese===
-「特维尔掏出玻璃枪，我也摔下水箱图个利索，拔出了我的。我们沿走廊且战且退，桶兽们跟着——大约二十只。怪的是——那些推着重车进来的，贴着我们几寸远经过，毫无表示。
+「特维尔掏出玻璃枪，我也撂下水箱图个利索，拔出了我的。我们沿走廊且战且退，桶兽们跟着——大约二十只。怪的是——那些推着重车进来的，贴着我们几寸远经过，毫无表示。
 
 「特维尔准是注意到了这一点。突然，他唰地掏出他那烧红煤块似的点烟器，往一车植物枝条上一碰。呼！整车的货烧起来了——可推车的疯畜生照旧前进，步子都不带变的！不过这在我们那群『朋友』当中倒引起了一阵骚动——于是我看见烟在我们身边打着旋儿流过去，果然，入口就在那儿！
 
@@ -1038,7 +1038,7 @@ Jarvis continued. “So—we stared at each other. Finally the creature went int
 ===Chinese===
 「于是我的枪『砰砰』响，特维尔的枪『噗噗』射，桶兽们一面掷镖，一面准备总攻，嘴里还轰隆隆讲着交朋友。我已经不抱希望。就在这时，一位天使从天而降，化作了普茨的模样——他的底部喷焰把桶畜崩成了小小的碎块！
 
-「哇！我一声欢呼冲向火箭；普茨拉开门，我一头钻了进去，又笑又喊又叫！过了一小会儿我才想起特维尔；我环顾四周，正好看见他一个纵跃掠过土丘，远去了。
+「哇！我一声欢呼冲向火箭；普茨拉开门，我一头钻了进去，又笑又哭又叫！过了一小会儿我才想起特维尔；我环顾四周，正好看见他一个纵跃掠过土丘，远去了。
 
 「我说服普茨跟上去，费了老鼻子劲！等我们把火箭升起来，夜幕已经合拢；你们知道这儿的夜是怎么来的——跟关灯一样。我们飞出沙漠上空，落下去一两回。我喊『特维尔！』，大概喊了一百遍。我们找不见他；他跑起来赛过风，而我所得到的——也说不定是我臆想出来的——只有一缕微弱的啼啭，从南边飘来。他走了，该死的！我多希望——多希望他没走！」
 
@@ -1104,7 +1104,7 @@ Jarvis chuckled. “Anyway,” he said, “if we once get back home, I’m going
 
 「烂透了！」队长哼道，「听着像本教人做甜点（desserts）的食谱。你起码得叫它《火星人的情爱生活》之类的。」
 
-「总之，」他说，「只要回了家，有什么好处我就抓什么好处，而且永远、永远不再离开地球，远到超出一架像样的平流层飞机能送我到的地界。在咱们脚下这颗干瘪药丸上跋涉过之后，我算是学会疼惜地球了。」
+贾维斯轻笑一声。「总之，」他说，「只要回了家，有什么好处我就抓什么好处，而且永远、永远不再离开地球，远到超出一架像样的平流层飞机能送我到的地界。在咱们脚下这颗干瘪药丸上跋涉过之后，我算是学会疼惜地球了。」
 
 「我敢打赌，后年你就回来了。」队长咧嘴一笑，「你还惦记着来看你的老伙计——那只会耍把戏的鸵鸟呢。」
 
@@ -1124,7 +1124,7 @@ The captain nodded toward the stern, whence issued at that moment a medley of bl
 ===Chinese===
 「你们俩，一对疯子。」哈里森评道。他眯起眼，透过舷窗望向克梅里乌姆海（Mare Cimmerium）灰蒙蒙的幽暗。「太阳出来了。」他顿了顿。「听着，迪克——你和勒罗伊（Leroy）驾驶另一艘辅助火箭出去，把那些胶卷捞回来。」
 
-贾维斯直瞪眼。「俺和勒罗伊？」他连语法也不讲究地照搬了一遍。「干嘛不俺和普茨？万一火箭半道上闹脾气，工程师总还有几分把握把咱们弄过去、再弄回来。」
+贾维斯直瞪眼。「我和勒罗伊？」他连语法也不讲究地照搬了一遍。「干嘛不我和普茨？万一火箭半道上闹脾气，工程师总还有几分把握把咱们弄过去、再弄回来。」
 
 队长朝船尾一颔首；那边此刻正传出一阵敲打声，夹着喉音的咒骂。「普茨（Putz）正在给『阿瑞斯』号检查五脏六腑。」他宣布，「起程前他有的忙，我要每颗螺栓都过一遍目。解缆之后再想修，可就迟了。」
 
@@ -1166,11 +1166,11 @@ The under-jets roared out their fiery atomic blast; dirt and bits of shattered b
 It was four days before he saw the rocket again. Just at evening, as the sun dropped behind the horizon with the suddenness of a candle falling into the sea, the auxiliary flashed out of the southern heavens, easing gently down on the flaming wings of the under-jets. Jarvis and Leroy emerged, passed through the swiftly gathering dusk, and faced him in the light of the *Ares*. He surveyed the two; Jarvis was tattered and scratched, but apparently in better condition than Leroy, whose dapperness was completely lost. The little biologist was pale as the nearer moon that glowed outside; one arm was bandaged in thermo-skin and his clothes hung in veritable rags. But it was his eyes that struck Harrison most strangely; to one who lived these many weary days with the diminutive Frenchman, there was something queer about them. They were frightened, plainly enough, and that was odd, since Leroy was no coward or he’d never have been one of the four chosen by the Academy for the first Martian expedition. But the fear in his eyes was more understandable than that other expression, that queer fixity of gaze like one in a trance, or like a person in an ecstasy. “Like a chap who’s seen Heaven and Hell together,” Harrison expressed it to himself. He was yet to discover how right he was.
 
 ===Chinese===
-贾维斯和勒罗伊穿过气闸，走上灰色的平原。稀薄的空气还没让初升的太阳焐热，像针一样咬着皮肉和肺叶，两人喘作一团，直犯窒息。他们一屁股坐倒在地，等着各自的身子——在地球上经数月适应舱操练出来的身子——去迁就这稀薄的大气。勒罗伊的脸照例憋成青紫色，贾维斯听见自己的呼吸在喉咙里呼噜作响。但五分钟后，不适退去；两人起身，钻进停在『阿瑞斯』号黑色船壳旁的那艘小辅助火箭。
+贾维斯和勒罗伊穿过气闸，走上灰色的平原。稀薄的空气还没让初升的太阳焐热，像针一样咬着皮肉和肺叶，两人喘作一团，直犯窒息。他们一屁股坐倒在地，等着各自的身子——在地球上经数月适应舱操练出来的身子——去迁就这稀薄的大气。勒罗伊的脸照例憋成青紫色，贾维斯听见自己的呼吸在喉咙里呼噜作响。但五分钟后，不适退去；两人起身，钻进停在「阿瑞斯」号黑色船壳旁的那艘小辅助火箭。
 
 底部喷焰轰然喷出炽烈的原子喷焰；火箭升起时，泥土和震碎的拟植虫（biopod）残块打着旋儿，飞成一片烟云。哈里森望着那枚飞行器拖着烈焰向南而去，随后回身干活。
 
-四天后，他才再见到那艘火箭。正是傍晚时分，太阳沉下地平线，快得像一支蜡烛坠进海里；辅助火箭从南天闪现而出，驾着底部喷焰的烈焰之翼，轻轻降落。贾维斯和勒罗伊出得舱来，穿过迅速拢聚的暮色，站到『阿瑞斯』号的灯光下面前。他打量这两人：贾维斯衣衫褴褛、遍体划痕，但显然比勒罗伊强——后者那一身利落劲儿荡然无存。矮个生物学家苍白得像外面那颗泛光的近月；一条胳膊缠着保温皮（thermo-skin）绷带，衣服真真挂成了破布条。可最叫哈里森觉得异样的是他的眼睛；同这个矮小的法国人朝夕熬过这许多疲惫日子的人，一眼便看得出那眼神不对。那分明是惊恐——这就够怪了，勒罗伊绝非懦夫，否则学院也不会挑他进首支火星探险队那四人之列。可他眼里的恐惧，倒还比不上另一种神情费解——那呆定的凝视，像中了催眠，又像沉浸在某样极乐里。「活像同时见过天堂与地狱的家伙。」哈里森心里如此形容。他还要再过些时候，才知道自己形容得有多准。
+四天后，他才再见到那艘火箭。正是傍晚时分，太阳沉下地平线，快得像一支蜡烛坠进海里；辅助火箭从南天闪现而出，驾着底部喷焰的烈焰之翼，轻轻降落。贾维斯和勒罗伊出得舱来，穿过迅速拢聚的暮色，站到「阿瑞斯」号的灯光下面前。他打量这两人：贾维斯衣衫褴褛、遍体划痕，但显然比勒罗伊强——后者那一身利落劲儿荡然无存。矮个生物学家苍白得像外面那颗泛光的近月；一条胳膊缠着保温皮（thermo-skin）绷带，衣服真真挂成了破布条。可最叫哈里森觉得异样的是他的眼睛；同这个矮小的法国人朝夕熬过这许多疲惫日子的人，一眼便看得出那眼神不对。那分明是惊恐——这就够怪了，勒罗伊绝非懦夫，否则学院也不会挑他进首支火星探险队那四人之列。可他眼里的恐惧，倒还比不上另一种神情费解——那呆定的凝视，像中了催眠，又像沉浸在某样极乐里。「活像同时见过天堂与地狱的家伙。」哈里森心里如此形容。他还要再过些时候，才知道自己形容得有多准。
 
 ===Original===
 He assumed a gruffness as the weary pair sat down. “You’re a fine looking couple!” he growled. “I should’ve known better than to let you wander off alone.” He paused. “Is your arm all right, Leroy? Need any treatment?”
@@ -1300,7 +1300,7 @@ Jarvis answered. “It’s all right﻿—just gashed. No danger of infection he
 
 「午后过半，我们寻到我那艘火箭的残骸。原封未动；我们拾回胶卷，商量下一步。我想尽可能找到特维尔；从他朝南指的那一出推断，他家就在泰利左近。我们拟了航线，断定此刻脚下的沙漠是泰利二号；泰利一号当在我们东面。于是凭着一股直觉，我们决定去瞧瞧泰利一号——嗡的一声，去了。」
 
-「der 马达呢？」普茨打破长久的沉默，问道。
+「那马达呢？」普茨打破长久的沉默，问道。
 
 「说来稀奇，一路没闹半点毛病，卡尔。你那套原子喷焰好使得很。我们嗡嗡前行，飞得颇高，好望得远些——我说约莫五万英尺。泰利二号铺展开来，像一张橙色地毯；过了一阵，我们到了圈着它的那道克罗尼乌姆海（Mare Chronium）灰色支臂跟前。那道窄；半小时便飞越过去，眼前就是泰利一号——同它的孪生兄弟一样的橙色沙漠。我们转向南，朝奥斯特拉利斯海（Mare Australe）去，沿着沙漠边缘飞。临近日落，我们发现了它。」
 
@@ -1420,9 +1420,9 @@ Harrison glanced at a Schiaparelli chart. “About 60﻿—eh?” he said. “Cl
 “Man, we were glad to see each other! Tweel set up a twittering and chirping like a farm in summer and went sailing up and coming down on his beak, and I would have grabbed his hands, only he wouldn’t keep still long enough.
 
 ===Chinese===
-「我大喊一声『Tweel！』可他只顾瞪眼；我这才明白，他并非特维尔，而是他同族的另一个火星人。特维尔的羽状饰物更偏橙色，个子也比这位高出好几英寸。勒罗伊激动得语无伦次，那火星人则把凶悍的喙一直对准我们，我只好上前充当和事佬。我拿满含疑问的腔调道了声『Tweel？』毫无反应。试了十来遍，终究只得作罢；我们对不上话。」
+「我大喊一声『特维尔！』可他只顾瞪眼；我这才明白，他并非特维尔，而是他同族的另一个火星人。特维尔的羽状饰物更偏橙色，个子也比这位高出好几英寸。勒罗伊激动得语无伦次，那火星人则把凶悍的喙一直对准我们，我只好上前充当和事佬。我拿满含疑问的腔调道了声『特维尔？』毫无反应。试了十来遍，终究只得作罢；我们对不上话。」
 
-「勒罗伊和我朝石棚走去，那火星人尾随而来。又有两回，别的火星人汇了进来；每回我都冲他们喊『Tweel』，他们只管瞪着我们。我们便这么信步走着，三个跟班缀在后面；忽然我想到，兴许毛病出在我的火星口音上。我面向那一伙，学着特维尔本人的腔调打了个颤音：『Trrrweerrlll！』就这么念的。」
+「勒罗伊和我朝石棚走去，那火星人尾随而来。又有两回，别的火星人汇了进来；每回我都冲他们喊『特维尔』，他们只管瞪着我们。我们便这么信步走着，三个跟班缀在后面；忽然我想到，兴许毛病出在我的火星口音上。我面向那一伙，学着特维尔本人的腔调打了个颤音：『Trrrweerrlll！』就这么念的。」
 
 「这下灵了！其中一个把脑袋一旋，足足转了九十度，尖叫一声『Trrrweeerrlll！』片刻之后，特维尔像离弦之箭，掠过近处的石棚滑翔而来，以喙点地，正落在我面前！」
 
@@ -1438,7 +1438,7 @@ Harrison glanced at a Schiaparelli chart. “About 60﻿—eh?” he said. “Cl
 “The place was a mystery. Sometimes Tweel would show us through a hall that would have housed an ocean-liner, and he’d seem to swell with pride﻿—and we couldn’t make a damn thing of it! As a display of architectural power, the city was colossal; as anything else it was just nutty!
 
 ===Chinese===
-「其余的火星人和勒罗伊只管干瞧。过了一阵，特维尔不蹦了，局面便僵在那儿。我们同先前一样无法交谈，我喊了两声『Tweel』、他应了两声『Tick』之后，多半没辙了。不过当时才上午过了一半，而尽量摸清特维尔和这座城看来要紧，我便提议：他要是不忙，就领我们到各处走走。我朝后面的建筑指指，又指指他和我们，把这层意思比划了过去。」
+「其余的火星人和勒罗伊只管干瞧。过了一阵，特维尔不蹦了，局面便僵在那儿。我们同先前一样无法交谈，我喊了两声『特维尔』、他应了两声『Tick』之后，多半没辙了。不过当时才上午过了一半，而尽量摸清特维尔和这座城看来要紧，我便提议：他要是不忙，就领我们到各处走走。我朝后面的建筑指指，又指指他和我们，把这层意思比划了过去。」
 
 「唔，他显然不算忙，因为他同我们一道出发了，领先时还来上一个一百五十英尺的俯冲，看得勒罗伊直倒抽气。等我们赶上，他说了句类似『一一二——二二四——不，不——是，是——石头——不夫吸！』的话。听着不像有什么深意；兴许他只是想让勒罗伊知道他会讲英语，也兴许只是把肚里的词汇过了一遍，好提提记性。」
 
@@ -1596,7 +1596,7 @@ Harrison and Putz stared. “Sun-power!” grunted the captain. “That’s prim
 
 「唔，」贾维斯继续，「这座城便是给水流增压的中继站之一。他们的动力厂是那些巨构中唯一看着有些实际用处的，值得一看。可惜你没亲眼见着，卡尔；你只好从我们的照片里尽力琢磨了。那是一座太阳能电厂！」
 
-哈里森和普茨瞪目结舌。「太阳能！」队长哼道，「可真原始！」工程师还加重语气补了声「*Ja*（正是）！」以示赞同。
+哈里森和普茨瞪目结舌。「太阳能！」队长哼道，「可真原始！」工程师还加重语气补了声「*Ja*！」以示赞同。
 
 「也没那么原始。」贾维斯纠正，「阳光聚焦在一面大凹面镜正中一个古怪的圆筒上，他们便从里面引出电流。电驱动水泵。」
 
@@ -1922,7 +1922,7 @@ Putz nodded, but Harrison cut in. “Here’s a puzzler. With only coal and oil�
 
 「差得远呢！」贾维斯回敬，「没答案的问题还剩一大把。」
 
-「*Ja*！」普茨接得干脆，「der 蒸发——它是怎么给止住滴？」
+「*Ja*！」普茨接得干脆，「那蒸发——它是怎么给止住滴？」
 
 「运河里的蒸发？这个我也纳闷过；那几千英里水路，又顶着这般低的气压，照理耗损不小。可答案简单得很；他们在水面上浮着一层油皮。」
 
@@ -1938,9 +1938,9 @@ The engineer nodded. “*Ja!* Der shteam﻿—engine﻿—it iss *sieben-und zwa
 “Yeah?” queried Jarvis sardonically. “You answer these, then. What was the nature of that vast empty city? Why do the Martians *need* canals, since we never saw them eat or drink? Did they really visit the earth before the dawn of history, and, if not atomic energy, what powered their ship? Since Tweel’s race seems to need little or no water, are they merely operating the canals for some higher creature that does? *Are* there other intelligences on Mars? If not, what was the demon-faced imp we saw with the book? There are a few mysteries for you!”
 
 ===Chinese===
-「容易！」贾维斯咧嘴，「火星的引力，火星的空气——答案尽在于此。算算看：第一，他们挖出的土，分量只有地球上的三分之一。第二，此地的蒸汽机膨胀时，对抗的气压比地球上每平方英寸低十磅。第三，他们在此地能把机器造大三倍，内里的分量却不增。对吧，普茨？」
+「容易！」贾维斯咧嘴，「火星的引力，火星的空气——答案尽在于此。算算看：第一，他们挖出的土，分量只有地球上的三分之一。第二，此地的蒸汽机膨胀时，对抗的气压比地球上每平方英寸低十磅。第三，他们在此地能把机器造大三倍，内里的分量却不增。第四，整颗行星几乎是一马平川。对吧，普茨？」
 
-工程师点头。「*Ja*！der 蒸汽——蒸汽机——是 *sieben-und zwanzig*——二十七倍，在这地方，效力高二十七倍。」
+工程师点头。「*Ja*！那蒸汽——蒸汽机——是 *sieben-und zwanzig*——二十七倍，在这地方，效力高二十七倍。」
 
 「好吧，这么一来，最后一个谜也交了差。」哈里森沉吟。
 
@@ -1984,7 +1984,7 @@ Dan Burke, struggling for clarity of thought through the fumes of liquor, stared
 “You drink,” said the elfin, bearded face, “to make real a dream. Is it not so? Either to dream that what you seek is yours, or else to dream that what you hate is conquered. You drink to escape reality, and the irony is that even reality is a dream.”
 
 ===Chinese===
-「可是，什么是真实呢？」那地精模样的矮个男子问道。他朝中央公园四周高耸的楼群一挥手——无数窗口灯火荧荧，恰似克罗马努人城市里的洞穴火光。「一切都是梦，一切都是幻象；我是你眼中的幻象，正如你是我眼中的幻象。」
+「可是，什么是真实呢？」那地精模样的矮个男子问道。他朝中央公园四周高耸的楼群一挥手——无数窗口灯火荧荧，恰似克罗马农人城市里的洞穴火光。「一切都是梦，一切都是幻象；我是你眼中的幻象，正如你是我眼中的幻象。」
 
 丹·伯克（Dan Burke）在酒气的迷雾里挣扎着想理清思绪，茫然打量着同伴那矮小的身影。他开始后悔自己一时冲动，离开派对去公园透口气，却偏偏撞上这位矮小的老疯子作伴。可他确实需要逃开；这类派对他实在赴得太多，就连克莱尔（Claire）和她那双秀气的脚踝也留他不住。他心头冒起一股无名火，只想回家——不是回旅馆，而是回芝加哥的家，回到交易所相对的安宁里去。不过反正他明天就要动身了。
 
@@ -2123,8 +2123,6 @@ In his room Ludwig fumbled in a bag, producing a device vaguely reminiscent of a
 「屁都没有。就看见对街的窗户和灯火。」
 
 「当然。可现在我启动电解。看！」
-
----
 ===Original===
 There was a moment of chaos. The liquid before Dan’s eyes clouded suddenly white, and formless sounds buzzed. He moved to tear the device from his head, but emerging forms in the mistiness caught his interest. Giant things were writhing there.
 
@@ -2534,8 +2532,6 @@ Dan stood irresolute in his chamber; he glanced into the large room where Leucon
 「亲爱的影子，」她柔声说，「愿你的梦是音乐。」她走了。
 
 丹在自己房里踌躇不决；他朝大厅里望了一眼，留康仍俯身忙着活计，灰织者抬手庄严地致意，却不发一言。他无意陪老人默然相对，便折回自己房中安歇。
-
----
 ===Original===
 Almost instantly, it seemed, the dawn was upon him and bright elfin pipings were all about him, while the odd ruddy sun sent a broad slanting plane of light across the room. He rose as fully aware of his surroundings as if he had not slept at all; the pool tempted him and he bathed in stinging water. Thereafter he emerged into the central chamber, noting curiously that the globes still glowed in dim rivalry to the daylight. He touched one casually; it was cool as metal to his fingers, and lifted freely from its standard. For a moment he held the cold flaming thing in his hands, then replaced it and wandered into the dawn.
 
@@ -2774,7 +2770,7 @@ Forgotten now were the words of the Grey Weaver. “I love you, Galatea,” he s
 ===Chinese===
 加拉泰亚指着冉冉上升的红日。「时候不多了，」她说，「你就要回你的幻影世界去了。我会难过的，非常难过。」她的手指抚上他的面颊。「亲爱的影子！」
 
-「要是，」丹哑声说，「我不走呢？要是我离开这儿呢？」他的声音越来越激烈。「我不走！我要留下来！」
+「要是，」丹哑声说，「我不走呢？要是我不离开这儿呢？」他的声音越来越激烈。「我不走！我要留下来！」
 
 姑娘脸上那种平静的哀伤镇住了他；他尝到了同一场梦不可抗拒的进程相抗争的讽刺。她开口了。「倘若法则由我定，你就该留下。可你不能，亲爱的。你不能！」
 
@@ -2901,8 +2897,6 @@ He saw finally the implication of the name Galatea. Galatea—Pygmalion’s stat
 爱上了一个幻象！更糟——爱上了一个从未活过的姑娘，在一个字面意义上无处存身的荒诞乌托邦里！他扑倒在床上，一声呻吟，半是啜泣。
 
 他终于领会了加拉泰亚这个名字的意味。加拉泰亚——皮格马利翁的雕像，在古希腊神话里被维纳斯赋予了生命。可*他的*加拉泰亚，温暖、可爱、鲜活，却注定永远得不到生命的馈赠，因为他既不是皮格马利翁，也不是上帝。
-
----
 ===Original===
 He woke late in the morning, staring uncomprehendingly about for the fountain and pool of Paracosma. Slow comprehension dawned; how much—*how much*—of last night’s experience had been real? How much was the product of alcohol? Or had old Ludwig been right, and was there no difference between reality and dream?
 
@@ -3003,7 +2997,7 @@ He was reading in a room as disorderly as ever. “Humph!” he grunted. “Time
 “Well, it’s time you learned to be on time,” he growled. Then his eyes twinkled. “Time!” he ejaculated. “The most fascinating word in the language. Here we’ve used it five times (there goes the sixth time—and the seventh!) in the first minute of conversation; each of us understands the other, yet science is just beginning to learn its meaning. Science? I mean that *I* am beginning to learn.”
 
 ===Chinese===
-我跟老范·曼德普茨约好了下星期见面。原来他已转到纽约大学，执掌「新物理学」系——也就是相对论系。他当之无愧；老家伙是不世出的天才，如今离校八年，我从他课上记得的东西，还是比较的六门课——微积分、蒸汽与燃气机、力学，加上工程师养成之路上的其他难关——加起来还多。于是星期二晚上我登门造访，说句实话，迟到了一个来钟头，因为到了晚上过半，我才想起有这么个约会。
+我跟老范·曼德普茨约好了下星期见面。原来他已转到纽约大学，执掌「新物理学」系——也就是相对论系。他当之无愧；老家伙是不世出的天才，如今离校八年，我从他课上记得的东西，还是比别的六门课——微积分、蒸汽与燃气机、力学，加上工程师养成之路上的其他难关——加起来还多。于是星期二晚上我登门造访，说句实话，迟到了一个来钟头，因为到了晚上过半，我才想起有这么个约会。
 
 他正在一间同当年一样凌乱的房间里看书。「哼！」他哼了一声。「时间改变一切，唯独改不掉习惯，我算是领教了。你原是个好学生，迪克，不过我似乎记得，你总在讲课讲到一半时才进教室。」
 
@@ -3231,11 +3225,11 @@ And now, there she was on the psychomat screen, obviously plumping out, and not 
 ===Chinese===
 我照办。转瞬的画面聚了又散。机器浑沌的声响嗡嗡然如远处人语，可没有画面的辅助，它们毫无意义。我自己的脸一闪而灭，随后，成了。画面上是我自己，坐在一个轮廓模糊的房间里；就这些。我松开旋钮，做了个手势。
 
-咔哒一响。灯光一暗，复又亮起。画面清晰了；而且神了，另一个人影浮现出来——一个女人。我认出了她；是威姆茜·怀特（Whimsy White），昔日的电视明星、《’09 届「视屏」综艺》（“Vision Varieties of ’09”）的头牌。画面上的她变了些，可我认得。
+咔哒一响。灯光一暗，复又亮起。画面清晰了；而且神了，另一个人影浮现出来——一个女人。我认出了她；是威姆茜·怀特（Whimsy White），昔日的电视明星、《'09 届「视屏」综艺》（*Vision Varieties of '09*）的头牌。画面上的她变了些，可我认得。
 
 何止认得！’07 到 ’10 那段景气年头，我一直追着她团团转，想娶她；老 N. J. 又骂又跳，扬言要把全部家当捐给戈壁荒漠改造协会。我想，正是那些威胁害她不肯点头；可等我把自己的钱在 ’08、’09 年那阵疯狂行情里翻到两百万上下，她软化了。
 
-暂时软化而已。’10 年春天的股灾把我弹回父亲身边、弹回 N. J. 威尔斯公司之后，她的行情以十二比一的跌幅看跌。二月我们还订着婚，四月已经不大讲话，五月，我被强行平仓。我又迟了一步。
+暂时软化而已。’10 年春天的股灾把我弹回父亲身边、弹回 N. J. 威尔斯公司之后，她的行情跌了十二点，大盘才跌一点。二月我们还订着婚，四月已经不大讲话，五月，我被强行平仓。我又迟了一步。
 
 而此刻，她就在心理机的屏幕上，明明白白地发福了，远不如记忆中那般标致。她瞪着我，一脸敌意；我也回瞪。嗡嗡声变成了人声。
 
@@ -3255,7 +3249,7 @@ And now, there she was on the psychomat screen, obviously plumping out, and not 
 
 「至少他们是*活*的。你是具会走路的僵尸。就因为老天开眼，让你赌钱赌发了家，你就自以为是尊神了。」
 
-「哼，我*可没*觉得*你*是克娄巴特拉！你那帮助友——他们追着你转，不过因为你办派对、撒钱——撒*我的*钱。」
+「哼，我*可没*觉得*你*是克娄巴特拉！你那帮朋友——他们追着你转，不过因为你办派对、撒钱——撒*我的*钱。」
 
 ===Original===
 “Better than spending it to knock a white walnut along a mountainside!”
@@ -3265,7 +3259,7 @@ And now, there she was on the psychomat screen, obviously plumping out, and not 
 She glared in rage and—well, that was a painful half hour. I won’t give all the details, but I was glad when the screen dissolved into meaningless colored clouds.
 
 ===Chinese===
-「总比撒钱到山坡上去追着一只白胡桃磕强！」
+「总比撒钱到山坡上去追着一颗「白胡桃」高尔夫球磕强！」
 
 「是么？你倒该试试，玛丽。」（那是她的本名。）「没准儿对你身材有好处——不过我怀疑什么都救不了！」
 
@@ -3288,8 +3282,6 @@ She glared in rage and—well, that was a painful half hour. I won’t give all 
 「喜欢！嘿，看来我输个精光倒是走运。打这以后我再也不懊悔了。」
 
 「这个，」教授气派十足地说，「就是范·曼德普茨对人类幸福的伟大贡献。『笔底唇边千般恨，最恨莫过「本可以」！』这话如今不成立了，我的朋友迪克。范·曼德普茨已经证明，正确的读法是：『本可以——更糟！』」
-
----
 ===Original===
 It was very late when I returned home, and as a result, very late when I rose, and equally late when I got to the office. My father was unnecessarily worked up about it, but he exaggerated when he said I’d never been on time. He forgets the occasions when he’s awakened me and dragged me down with him. Nor was it necessary to refer so sarcastically to my missing the *Baikal*; I reminded him of the wrecking of the liner, and he responded very heartlessly that if I’d been aboard, the rocket would have been late, and so would have missed colliding with the British fruitship. It was likewise superfluous for him to mention that when he and I had tried to snatch a few weeks of golfing in the mountains, even the spring had been late. I had nothing to do with that.
 
@@ -3333,8 +3325,6 @@ I hated equally not finding out. Uncertainty has its pangs too, quite as painful
 然而这决定不好下。万一——就万一，我发现责任在我呢——当然不是法律责任；谈不上什么刑事过失，或者那一类名堂——甚至也算不上道义责任，因为我绝无可能料到，我在场不在场，竟会在生死的天平上压下这么重的砝码，也料不到天平会朝哪一边倾。只是——有责任；仅此而已。可我害怕去弄明白。
 
 我也同样害怕不去弄明白。悬而未决也有它的痛楚，同悔恨的痛楚一般无二。知道自己有责任，说不定反倒比在徒然的疑虑和无谓的自责里耗神、时时悬着心，要好受些。于是我抓起可视电话（visiphone），拨了大学的号码，终于望着了范·曼德普茨那张宽厚、诙谐而聪明的脸——他被我的电话从早课讲堂上拽了出来。
-
----
 ===Original===
 I was all but prompt for the appointment the following evening, and might actually have been on time but for an unreasonable traffic officer who insisted on booking me for speeding. At any rate, van Manderpootz was impressed.
 
@@ -3351,7 +3341,7 @@ I ignored this. “Professor, I want to use your—uh—your subjunctivisor.”
 ===Chinese===
 第二天晚上我差不多算准时了；若不是一个不通情理的交警非要给我记一笔超速，我说不定真赶上了点儿。不管怎样，范·曼德普茨是大为动容。
 
-「嚯！」他瓮声瓮气地说。「我差点儿跟你错过，迪克。我正要去俱乐部，没指望你一个钟头内会到。你只迟到了十分钟。」
+「嚯！」他瓮声瓮气地说。「我差点儿跟你错过，迪克森。我正要去俱乐部，没指望你一个钟头内会到。你只迟到了十分钟。」
 
 我不理这茬。「教授，我想用用您的——呃——您的假想仪。」
 
@@ -3481,7 +3471,7 @@ So you see, we were sympathetic spirits from the beginning. I knew that she like
 ===Chinese===
 呃，责任确实不重；虽说有那么些俱乐部、球童和歌舞队姑娘，各个时期都指望着我那可观的进项过活，倒也令人称奇。可不知怎么，对着这位银眼睛的姑娘，我不想提这些。
 
-我们攀谈起来。原来她名叫乔安娜·考德威尔（Joanna Caldwell），要到巴黎为止。她是个画家，或者盼着有朝一日成为画家；而普天之下，能同时供给训练与灵感的去处，自然非巴黎莫属。所以她此去便是为了进修一年；别看她嘴角含着矜持的打趣、眼里漾着笑意，我看得出来，这件事于她是天大的事。我听出了个大概：她为这巴黎的一年苦挣苦攒，给一家妇女杂志画了三年时装插画，省吃俭用地凑钱，虽然她年纪顶多二十出头几个月。绘画于她意义重大，这我懂得。我对马球也有过那种感情。
+我们攀谈起来。原来她名叫乔安娜·考德威尔（Joanna Caldwell），要到巴黎为止。她是个画家，或者盼着有朝一日成为画家；而普天之下，能同时供给训练与灵感的去处，自然非巴黎莫属。所以她此去便是为了进修一年；别看她嘴角含着矜持的打趣、眼里漾着笑意，我看得出来，这件事于她是天大的事。我听出了个大概：她为这巴黎的一年苦挣苦攒，给一家妇女杂志画了三年时装插画，省吃俭用地凑钱，虽然她才过二十一岁几个月。绘画于她意义重大，这我懂得。我对马球也有过那种感情。
 
 你瞧，我们从头一天起就是意气相投的。我知道她喜欢我，而她显然没有把迪克森·威尔斯同 N. J. 威尔斯公司联想到一处。至于我——呃，自打第一眼望进她那双清凉的银色眼睛，我就再提不起兴致往别处看了。望着她，几个钟头像几分钟一样滴漏而去。
 
@@ -3556,8 +3546,6 @@ I did not enlighten him. I thanked him, bade him goodnight, and went dolorously 
 「我们，嗯？*我们？*」他眼睛一亮。
 
 我没有说破。我谢过他，道了晚安，凄凄惶惶地回家去了。
-
----
 ===Original===
 Even my father noticed something queer about me. The day I got to the office only five minutes late, he called me in for some anxious questioning as to my health. I couldn’t tell him anything, of course. How could I explain that I’d been late once too often, and had fallen in love with a girl two weeks after she was dead?
 
@@ -3566,7 +3554,7 @@ The thought drove me nearly crazy. Joanna! Joanna with her silvery eyes now lay 
 At last I felt that I couldn’t stand it. I had to do something—anything at all. I thought finally of the subjunctivisor. I could see—yes, I could see what would have transpired if the ship hadn’t been wrecked! I could trace out that weird, unreal romance hidden somewhere in the worlds of “if.” I could, perhaps, wring a somber, vicarious joy from the things that might have been. I could see Joanna once more!
 
 ===Chinese===
-连我父亲都察觉出我有点不对劲。那天我到办公室只迟到了五分钟，他便把我叫进去，忧心忡忡地盘问起我的健康。我当然什么也不能讲。我怎么解释得清：我又一次迟到了——这一回，是爱上了一个死去两星期之后才「结识」的姑娘？
+连我父亲都察觉出我有点不对劲。那天我到办公室只迟到了五分钟，他便把我叫进去，忧心忡忡地盘问起我的健康。我当然什么也不能讲。我怎么解释得清：我又一次迟到了——这一回，是在一个姑娘死去两星期之后才爱上了她？
 
 这个念头几乎把我逼疯。乔安娜！那双银色眼睛的乔安娜，如今躺在大西洋底的某处。我终日半梦半醒，几乎不开口。一天夜里，我当真连回家的力气都没有，坐在父亲私人办公室那张大弹簧皮椅里抽烟，抽着抽着，终于打起盹来。第二天早晨，老 N. J. 进门，发现我竟比他还先到，登时脸白如纸，一个趔趄，喘着气喊：「我的心脏！」费了好一番口舌，才让他相信我并非提早到了办公室，只不过是回家回得太晚。
 
@@ -3682,9 +3670,9 @@ But it did not speak. Long hours, long weeks, the *doctor mirabilis* watched his
 
 青年张着嘴呆望，先是看那颗头，又看修士。「可它是铁的呀！」他低声道，「这头是铁做的，好神父。」
 
-「外为铁，内藏巧，我的孩子，」罗吉尔·培根（Roger Bacon）说，「到了恰当的时辰，它会以它自己的方式开口，因为我已如此造下了它。聪明人能把魔鬼的技艺扭来为上帝的旨意效力，就此骗过那恶棍——嘘！晚祷的钟声响了！*Plena gratia, ave Virgo*——」
+「外为铁，内藏巧，我的孩子，」罗吉尔·培根（Roger Bacon）说，「到了恰当的时辰，它会以它自己的方式开口，因为我已如此造下了它。聪明人能把魔鬼的技艺扭来为上帝的旨意效力，就此骗过那恶棍——嘘！晚祷的钟声响了！*Plena gratia, ave Virgo*（万福，满被圣宠的童贞女）——」
 
-可它没有开口。长长的时辰，长长的礼拜，那位「奇绝博士」（*doctor mirabilis*）守着他的造物，然而铁唇缄默，铁眼黯然，僧房里除伟人自己的声音外别无声息，他问出的问题也从未得到回答——直到有一天，他坐着端详自己的作品，正给远在科隆（Cologne）的邓斯·司各脱（Duns Scotus）写信——有一天——
+可它没有开口。漫长的时辰，漫长的数周，那位「奇绝博士」（*doctor mirabilis*）守着他的造物，然而铁唇缄默，铁眼黯然，僧房里除伟人自己的声音外别无声息，他问出的问题也从未得到回答——直到有一天，他坐着端详自己的作品，正给远在科隆（Cologne）的邓斯·司各脱（Duns Scotus）写信——有一天——
 
 「时间存在！」那造像说，并慈祥地笑了。
 
@@ -3705,8 +3693,6 @@ The image smiled no longer. “Time is past!” it roared in tones deep as the c
 「时间确实存在过，」修士说。「时间过去存在，现在存在，将来也存在，因为时间正是事件得以发生的介质。物质存在于空间，而事件——」
 
 造像不再笑了。「时间已逝！」它吼道，声如外头大教堂的钟鸣一般深沉，随即迸裂成千万碎片。
-
----
 ===Original===
 “There,” said old Haskel van Manderpootz, shutting the book, “is my classical authority in this experiment. This story, overlaid as it is with medieval myth and legend, proves that Roger Bacon himself attempted the experiment—and failed.” He shook a long finger at me. “Yet do not get the impression, Dixon, that Friar Bacon was not a great man. He was—extremely great, in fact; he lighted the torch that his namesake Francis Bacon took up four centuries later, and that now van Manderpootz rekindles.”
 
@@ -3772,8 +3758,6 @@ I got. It was late anyway, so late that I overslept more than usual in the morni
 他脸涨成了猪肝色。「我刚讲过了！」他咆哮。「白痴！低能儿！范·曼德普茨讲话，你居然做梦！滚出去！滚出去！」
 
 我滚了。反正时间已晚，晚到第二天早晨我比平时睡得更过头，在办公室里也比平时多领受了一通父亲关于守时的训诫。
-
----
 ===Original===
 Van Manderpootz had forgotten his anger by the next time I dropped in for an evening. The robot still stood in the corner near the window, and I lost no time asking its purpose.
 
@@ -3868,7 +3852,7 @@ I hesitated, nonplussed.
 
 「容易。首先，我们赋予我的机器人以智能。用老式的卡什曼延迟阀（Cushman delayed valve）给它加上机械记忆；随便用哪种计算机器给它加上数学头脑；再用磁力脉冲钢丝录音机给它一副嗓子和一套词汇。现在我要说的是：假定有一台智能机器，那么同它构造一样的其他每一台机器，是不是必然具有一模一样的品性？内脏相同的每台机器人，性格岂不是分毫不差？」
 
-「才不呢！」我厉声说。「人类造不出两台一模一样的机器。总会有细微的差别：有的反应比别人快，有的偏爱拿福克斯「空中劈风机」（Fox Airsplitters）当猎物，有的见了卡尼卡（Carnecar）来劲得最凶。换句话说，它们会有——*个性*！」我得意地咧嘴笑了。
+「才不呢！」我厉声说。「人类造不出两台一模一样的机器。总会有细微的差别：有的反应比别人快，有的偏爱拿福克斯『空中劈风机』（Fox Airsplitters）当猎物，有的见了卡尼卡（Carnecar）来劲得最凶。换句话说，它们会有——*个性*！」我得意地咧嘴笑了。
 
 ===Original===
 “My point exactly,” observed van Manderpootz. “You admit, then, that this individuality is the result of imperfect workmanship. If our means of manufacture were perfect, all robots would be identical, and this individuality would not exist. Is that true?”
@@ -4027,8 +4011,6 @@ Well, I was late to the office again.
 「当真。数目当然少些，但一模一样。所以，我的理想化仪显示的，是你的思维摆脱了你个性的印痕之后的样子。它把它显示成——理想的！」
 
 得，我上班又迟到了。
-
----
 ===Original===
 A week later I thought of van Manderpootz. Tips was on tour somewhere, and I didn’t dare take anyone else out because I’d tried it once before and she’d heard about it. So, with nothing to do, I finally dropped around to the professor’s quarter, found him missing, and eventually located him in his laboratory at the Physics Building. He was puttering around the table that had once held that damned subjunctivisor of his, but now it supported an indescribable mess of tubes and tangled wires, and as its most striking feature, a circular plane mirror etched with a grating of delicately scratched lines.
 
@@ -4193,11 +4175,9 @@ The laughter died. I went miserably home, spent half the remainder of the night 
 
 我愣了愣，随即爆出一阵干笑。镜子在转；成排的管子亮着；装置在运转。
 
-范·曼德普茨抬起脸，比平时红了那么一点。我笑得近乎歇斯底里。「说到底，」他悻悻地说，「一个人对『人』的理想，也未必不能低于范·曼德普茨嘛。我看你那处境也没什么可笑的。」
+范·曼德普茨抬起脸，比平时红了那么一点。我笑得近乎歇斯底里。「说到底，」他悻悻地说，「一个人对『人』的理想，还大可以不如范·曼德普茨呢。我看这绝没有你的处境那么可笑。」
 
 笑声止了。我凄凄惶惶地回了家，下半夜有一半消磨在阴郁的凝思里，抽掉将近两包烟，第二天干脆没去办公室。
-
----
 ===Original===
 Tips Alva got back to town for a weekend broadcast, but I didn’t even bother to see her, just phoned her and told her I was sick. I guess my face lent credibility to the story, for she was duly sympathetic, and her face in the phone screen was quite anxious. Even at that, I couldn’t keep my eyes away from her lips because, except for a bit too lustrous makeup, they were the lips of the ideal. But they weren’t enough; they just weren’t enough.
 
@@ -4355,8 +4335,6 @@ It was one of the few times I have seen the colossal blandness of van Manderpoot
 「那——她为什么要来这里？」
 
 「因为，」他端着架子说，「范·曼德普茨在这里。我如今仍是德利斯勒的朋友。」他转身俯向桌上那套复杂的装置。「把那把扳手递给我。」他吩咐道。「今晚我把它拆了，明天开始改装进艾萨克的脑袋。」
-
----
 ===Original===
 But when, the following week, I rushed eagerly back to van Manderpootz’s laboratory, the idealizator was still in place. The professor greeted me with a humorous twist to what was visible of his bearded mouth. “Yes, it’s still here,” he said, gesturing at the device. “I’ve decided to build an entirely new one for Isaak, and besides, this one has afforded me considerable amusement. Furthermore, in the words of Oscar Wilde, who am I to tamper with a work of genius. After all, the mechanism is the product of the great van Manderpootz.”
 
@@ -4371,7 +4349,7 @@ Nor was Denise, apparently, quite as femininely modest as my image of perfection
 
 他是存心吊我的胃口。他知道我来不是听他论艾萨克、甚至论无与伦比的范·曼德普茨的。随后他笑了，缓和下来，转身走向隔壁那间小里间——艾萨克一身金属冷峻地立着的那间屋子。「丹妮丝！」他喊道，「到这儿来。」
 
-我说不清自己究竟期待着什么，但姑娘进门时我的呼吸确实停了。她同我理想中的影像自然不完全吻合；兴许苗条了那么一丝丝，还有她的眼睛——呃，那必定极像德利斯勒·达格里翁的眼睛，因为那是我见过的最澄澈的祖母绿。那是一双放肆而直视人的眼睛，我不难想象范·曼德普茨同『蜻蜓』为什么会吵个没完；望着『蜻蜓』的女儿的这双眼睛，这一点很容易想象。
+我说不清自己究竟期待着什么，但姑娘进门时我的呼吸确实停了。她同我理想中的影像自然不完全吻合；兴许苗条了那么一丝丝，还有她的眼睛——呃，那必定极像德利斯勒·达格里翁的眼睛，因为那是我见过的最澄澈的祖母绿。那是一双放肆而直视人的眼睛，我不难想象范·曼德普茨同「蜻蜓」为什么会吵个没完；望着「蜻蜓」的女儿的这双眼睛，这一点很容易想象。
 
 丹妮丝显然也不大有我那完美影像般的女性端庄。她穿着当日那种极尽暴露的服装，遮住的身体，我想，约莫同二十世纪中叶的一件连体泳衣差不多。她给人的印象，与其说是倏忽的优雅，不如说是轻盈柔韧的力道，一种独立、坦率、还有——我再说一遍——放肆的气派。
 
@@ -4520,8 +4498,6 @@ But as I moved toward her, she uttered a choking scream, her eyes dulled, her kn
 「丹妮丝！」我喊。「是我呀，迪克。看着我，丹妮丝！」
 
 可我一朝她挪步，她就发出一声哽住的尖叫，眼睛失了神，膝盖一软，晕了过去。不管她看见了什么，那必定骇人到了极点，因为丹妮丝绝不是动辄晕倒的人。
-
----
 ===Original===
 It was a week later that I sat facing van Manderpootz in his little inner office. The grey metal figure of Isaak was missing, and the table that had held the idealizator was empty.
 
@@ -4624,7 +4600,7 @@ Van Manderpootz had ceased to remember that he was as modest and shrinking as a 
 “It depends on how you look at it,” I responded glumly. “I didn’t enjoy it so much, what with Joanna Caldwell and Denise d’Agrion, and your infernal experiments. It’s all in the point of view.”
 
 ===Chinese===
-「正是——正是！」伟大的范·曼德普茨消了气。这样的冒犯若是落在不如我的人头上，那人多半早已向评委们递上一纸怨气冲天的申诉了。可我不。反正我从经验得知，申诉也无济于事。再说，范·曼德普茨纵然伟大，却像紫罗兰一样谦逊羞怯。说到这里他顿住，他那张宽大的红脸努力摆出紫罗兰的样子。
+「正是——正是！」伟大的范·曼德普茨消了气。「这样的冒犯若是落在不如我的人头上，那人多半早已向评委们递上一纸怨气冲天的申诉了。可我不。反正我从经验得知，申诉也无济于事。再说，范·曼德普茨纵然伟大，却像紫罗兰一样谦逊羞怯。」说到这里他顿住，他那张宽大的红脸努力摆出紫罗兰的样子。
 
 我忍住没笑。这位古怪的天才我是老相识了，打我还是迪克森·威尔斯（Dixon Wells）、一个工程系本科生、在这位名教授门下修「新物理学」（也就是相对论）课的时候起。出于某种猜不透的原因，他看中了我，于是毕业以后，我先后被他卷进了好几项实验。比如假想仪（subjunctivisor）那一场，还有理想化仪（idealizator）那一场；头一场里，我蒙受了在一位姑娘显然死去两星期之后爱上她的屈辱，第二场里，蒙受了不逊于此乃至更甚的屈辱——爱上了一位并不存在、从未存在、也永不存在的姑娘——换句话说，爱上了一个理想。兴许我对女性魅力有点招架不住，或者说，兴许从前是；自从理想化仪那场灾祸之后，我已经毅然把这类蠢事归进了故纸堆，害得一众视屏艺人、歌女、舞女之类大为光火。
 
@@ -4663,8 +4639,6 @@ The professor snorted. “Infernal experiments, eh! Point of view! Of course it�
 「可是什么——？」
 
 「等着，」范·曼德普茨说，兀自为他自己头脑的庄严威仪陶醉不已。「等树结了果，你自会看到。在那之前，你且满足于自己在播种里尽过一份力吧。」
-
----
 ===Original===
 It was perhaps a month before I saw van Manderpootz again, but one bright spring evening his broad, rubicund face looked out of the phone-screen at me.
 
@@ -4849,13 +4823,11 @@ He donned the attitudinizor, and I must confess that he stood the shock of the f
 Suddenly he leaped to his feet, tearing the device from a face whose normal ruddiness had deepened to a choleric angry color. “Get out!” he roared. “So *that’s* the way van Manderpootz looks to you! Moron! Idiot! Imbecile! Get out!”
 
 ===Chinese===
-「这是留给艺术家的一座多么好的宝山啊！」他末了脱口喊道。「不幸的是，这座宝山注定永远无人开采，因为哪怕一位艺术家考察过一千种观点、学会无数新颜色，他的颜料呈给观众的，仍将是他俩从小就认得的那老几样。」他若有所思地叹了口气，接着说。「不过，这装置用起来显然相当安全。因此我要来简短地试一试，为一项冷静的科学头脑之考察——一个不为那些似乎老烦着你的鸡毛蒜皮所扰的头脑。」
+「这是留给艺术家的一座多么好的宝山啊！」他末了脱口喊道。「不幸的是，这座宝山注定永远无人开采，因为哪怕一位艺术家考察过一千种观点、学会无数新颜色，他的颜料呈给观众的，仍将是观众中每个人都向来熟悉的那些老颜色。」他若有所思地叹了口气，接着说。「不过，这装置用起来显然相当安全。因此我要来简短地试一试，以一颗冷静的科学头脑投入这项考察——一颗不为那些似乎老烦着你的鸡毛蒜皮所扰的头脑。」
 
 他戴上视点仪，我必须承认，初次试用的震荡，他扛得比我像样些。惊呼一声「嚯！」之后，他便定下神来，怡然自得地分析起我的观点，而我在他平静的端详之下坐得颇不自在。平静，也就是平静了大约三分钟。
 
 突然他一跃而起，把装置从脸上扯下来，那张平时就红润的脸，此刻红成了怒气冲冲的猪肝色。「滚出去！」他咆哮。「原来范·曼德普茨在*你*眼里是这副长相！痴子！蠢货！低能儿！滚出去！」
-
----
 ===Original===
 It was a week or ten days later that I happened to be passing the University on my way from somewhere to somewhere else, and I fell to wondering whether the professor had yet forgiven me. There was a light in the window of his laboratory over in the Physics Building, so I dropped in, making my way past the desk where Carter labored, and the corner where Miss Fitch sat in dull primness at her endless task of transcribing lecture notes.
 
@@ -5010,11 +4982,9 @@ I nodded, chill apprehension gripping me.
 ===Chinese===
 「而且，你还偏偏挑中外头卡特的观点来考察，是不是也是真的？」见我点头，他走到连通两间屋子的门边，把门关上了。等他再转过脸来，那副五官已渐渐堆出忍俊不禁的纹路，猛然化作一阵隆隆大笑。「哈！」他吼道。「你知道美丽的丽莎是谁吗？她是菲奇！」
 
-「菲奇？您疯了！她光彩照人，菲奇却干瘪平庸、相貌平平。您当我是傻子吗？」
+「菲奇？您疯了！她光彩照人，菲奇却相貌平庸、干瘪又丑陋。您当我是傻子吗？」
 
 「你这个问题问得人尴尬。」教授轻笑道。「听我说，迪克森。你看见的那个女人，是我的秘书菲奇小姐——透过卡特的眼睛看见的。你还不明白吗？那白痴卡特爱上了她！」
-
----
 ===Original===
 I suppose I walked the upper levels half the night, oblivious alike of the narrow strip of stars that showed between the towering walls of twenty-first century New York, and the intermittent roar of traffic from the freight levels. Certainly this was the worst predicament of all those into which the fiendish contraptions of the great van Manderpootz had thrust me.
 

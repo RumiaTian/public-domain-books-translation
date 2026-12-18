@@ -88,7 +88,7 @@ The man pointed with his finger and said something Helge did not understand. He 
 
 海尔格向一位先生脱了脱帽：
 
-『San Pietro, favorisca?』（圣彼得教堂，劳驾？）
+「劳驾，去圣彼得教堂怎么走？（*San Pietro, favorisca?*）」
 
 那人用手指了指，说了句海尔格听不懂的话。他拐进一条昏暗的窄街，心里带着一阵欢喜，几乎以为自己认得这条路——因为它同他想象中的意大利街道一模一样：一家接一家摆满古玩的铺子。他凝望着那些灯光暗淡的橱窗。大部分东西都是破烂货——挂在绳子上那些脏兮兮的粗白花边布条，准不是意大利的手工。蒙尘的匣盖里陈列着陶瓷碎片，还有泛着毒绿色的青铜小人像、新旧不一的黄铜烛台，以及缀着一堆堆怎么看也不像真货的石头的胸针。然而他却被一种没有来由的欲望攫住，想进去买点什么——问问价，讲讲价，买下一件。几乎不等他自己明白过来，他已经走进一家闷塞的小铺子，里面堆满了各式各样的东西：天花板上挂着教堂用的灯，有红、绿、白底子上织金花的丝绸零头，还有残破的旧家具。
 
@@ -102,13 +102,13 @@ Several pieces of china were standing on a shelf, rococo figures and vases with 
 “*Quattro*,” said Helge, holding out four fingers in a new brown glove, and felt quite pleased with himself at this leap into the foreign language. He did not understand one word of the man’s arguments, but each time he finished talking Helge raised his four fingers and repeated his quattro, adding with a superior air: “*Non antica!*”
 
 ===Chinese===
-柜台后面坐着一个肤色黝黑的青年，下巴上泛着青色的胡茬，正在读书。海尔格指着各色物件，说一声『Quanto?』（多少钱？），那青年便一边搭话、一边反问个不停。海尔格唯一听懂的是价钱贵得离谱——不过，语言还没学到能跟他们讨价还价的地步，本来就不该急着买东西。
+柜台后面坐着一个肤色黝黑的青年，下巴上泛着青色的胡茬，正在读书。海尔格指着各色物件，说一声「多少钱？（*Quanto?*）」，那青年便一边搭话、一边反问个不停。海尔格唯一听懂的是价钱贵得离谱——不过，语言还没学到能跟他们讨价还价的地步，本来就不该急着买东西。
 
-架子上摆着几件瓷器——洛可可（rococo）风格的人像和绘着玫瑰花枝的花瓶，看上去相当新式。海尔格随手抓起一件，放到柜台上：『Quanto?』（多少钱？）
+架子上摆着几件瓷器——洛可可（rococo）风格的人像和绘着玫瑰花枝的花瓶，看上去相当新式。海尔格随手抓起一件，放到柜台上：「多少钱？（*Quanto?*）」
 
-『Sette』（七），青年说着，张开了七根手指。
+「七（*Sette*）」，青年说着，张开了七根手指。
 
-『Quattro』（四），海尔格说着，从崭新的棕色手套里伸出四根手指，为自己这纵身一跳闯进外语世界的壮举颇为得意。那人的滔滔雄辩他一个字也听不懂，但每次对方一住口，他就举起四根手指，把他的『Quattro』（四）再重复一遍，还带着居高临下的神气补上一句：『Non antica!』（不是古货！）
+「四（*Quattro*）」，海尔格说着，从崭新的棕色手套里伸出四根手指，为自己这纵身一跳闯进外语世界的壮举颇为得意。那人的滔滔雄辩他一个字也听不懂，但每次对方一住口，他就举起四根手指，把他的「四」再重复一遍，还带着居高临下的神气补上一句：「不是古货！（*Non antica!*）」
 
 ===Original===
 But the shopkeeper protested, “*Si, antica.*” “*Quattro*,” said Helge again—the man had now only five fingers in the air—and turned towards the door. The man called him back, accepting, and Helge, feeling highly pleased with himself, went out with his purchase wrapped up in pink tissue paper.
@@ -120,7 +120,7 @@ The dome of the church and the row of saints along the roof of the arcades stood
 Again his ears caught the sound of water emptying into a stone cistern, and the soft ripple of the overflow from one receptacle into another into the basin. He approached one of the fountains and watched the thick, white jet, driven upwards as it were in angry defiance and looking black against the clear atmosphere, to break high in the air and sink back into the darkness, where the water gleamed white again. He kept staring at it until a gust of wind took hold of the jet and bent it towards him, raining icy drops on his face, but he remained where he was, listening and staring. Then he walked a few steps—stood still—and walked again, but very slowly, listening to an inner voice. It was true, then—really true—that he was here, far, far away from everything he had longed so intensely to leave. And he walked still more slowly, furtively, like one who has escaped from prison.
 
 ===Chinese===
-可店主抗辩道：『Si, antica.』（是古货。）『Quattro』（四），海尔格又说了一遍——这会儿那人悬在空中的手指只剩五根了——说罢转身朝门口走去。店主连忙把他唤回来，认了价。海尔格心花怒放，扬扬得意地走出店门，买下的东西已用粉色棉纸包好。
+可店主抗辩道：「是古货。（*Si, antica.*）」「四（*Quattro*）」，海尔格又说了一遍——这会儿那人悬在空中的手指只剩五根了——说罢转身朝门口走去。店主连忙把他唤回来，认了价。海尔格心花怒放，扬扬得意地走出店门，买下的东西已用粉色棉纸包好。
 
 他望见街尽头教堂黑压压的一大团映在天幕上，便继续前行。他匆匆穿过广场的头一段——那里橱窗亮着灯、电车来往穿行——走向那两道半圆形的柱廊；柱廊仿佛伸出两条浑圆的臂膀，环抱住广场的一翼，把它拢进大教堂深沉的静谧与幽暗里；教堂宽阔的台阶呈扇贝形，一直铺展到广场上很远的地方。
 
@@ -162,7 +162,7 @@ The two young girls stopped outside a shop, which was closed, and then walked on
 
 他忽然生出一股冲动，想试一次冒险——向她们问路，好听听她们究竟是不是挪威人——至少总归是斯堪的纳维亚人，因为她们分明是外国人了。他心跳得微微加快，抬脚跟了上去。
 
-两个年轻姑娘在一家铺子门前停下——铺子已经打烊——接着又往前走。海尔格心里盘算，开口该说一声「Please」（请），还是『Bitte』（德语「请」），或者『Scusi』（意语「劳驾」）——还是干脆一开口就脱口一句『Undskyld』（丹麦语「请原谅」）——她们要是当真是挪威人，那就有趣了。
+两个年轻姑娘在一家铺子门前停下——铺子已经打烊——接着又往前走。海尔格心里盘算，开口该说一声「请」（*Please*），还是德语的「请」（*Bitte*），或者意语的「劳驾」（*Scusi*）——还是干脆一开口就脱口一句挪威语的「请原谅」（*Undskyld*）——她们要是当真是挪威人，那就有趣了。
 
 ===Original===
 The girls turned a corner; Helge was close upon them, screwing up courage to address them. The smaller one turned round angrily and said something in Italian in a low voice. He felt disappointed and was going to vanish after an apology, when the tall one said in Norwegian: “You should not speak to them, Cesca—it is much better to pretend not to notice.”
@@ -224,7 +224,7 @@ The taller girl turned to Helge: “The first turning right will take you into a
 
 「才不是呢，」另一位执拗地说，「它先得拐到拉特兰（Lateran）去。」
 
-高个儿姑娘转向海尔格：「第一个路口向右拐，你会走进一处像是市场的地方。从那儿沿着左手边的坎切拉里亚（Cancellaria）走，就到了新的科尔索大街。如果我没记错，电车在坎切拉里亚有一站——反正就在那附近——你会看见站牌的。不过千万记住，要坐标着『圣彼得—特米尼（stazione Termini）车站』的1路车。」
+高个儿姑娘转向海尔格：「第一个路口向右拐，你会走进一处像是市场的地方。从那儿沿着左手边的坎切拉里亚（Cancellaria）走，就到了新的科尔索大街。如果我没记错，电车在坎切拉里亚有一站——反正就在那附近——你会看见站牌的。不过千万记住，要坐那辆标着『圣彼得—特米尼车站（stazione Termini）』的1路车。」
 
 ===Original===
 Helge stood somewhat crestfallen, listening to the foreign names which the girls used with such easy familiarity, and, shaking his head, said: “I am afraid I shall never be able to find it—perhaps I had better walk till I find a cab.”
@@ -392,7 +392,7 @@ Helge followed with Miss Jahrman and the Swedish sculptor.
 Miss Jahrman laughed. Helge felt rather snubbed. He ought perhaps to have said he was tired, and gone home. On their way down through dark, narrow streets Miss Jahrman talked all the time to the sculptor, and scarcely answered when he tried to speak to her. But before he had made up his mind he saw the other couple vanish through a narrow door down the street.
 
 ===Chinese===
-「有的，那个斜眼的和一个家伙，几乎每晚都在。咱们别耽搁工夫了。」
+「有的，那个斜眼的和另一个家伙，几乎每晚都在。咱们别耽搁工夫了。」
 
 海尔格跟在后面，同雅尔曼小姐和那位瑞典雕塑家走在一起。
 
@@ -520,7 +520,7 @@ The sculptor pushed his cigarette-case over to the ladies. Miss Jahrman took one
 
 「我看那串孔雀石项链确实精美，」阿林插进来打岔道——「而且便宜。」
 
-「精美是精美，可在佛罗伦萨（Florence），孔雀石还便宜得多。这串就花了四十七里拉。在佛罗伦萨——珍妮就是在那儿买她那条 *cristallo rosso*（红水晶）的——我花三十五里拉就能拿下一串。珍妮买她那条只花了十八。不过，我自有办法叫他九十里拉把那串珊瑚让给我。」
+「精美是精美，可在佛罗伦萨（Florence），孔雀石还便宜得多。这串就花了四十七里拉。在佛罗伦萨——珍妮就是在那儿买她那条红水晶（*cristallo rosso*）的——我花三十五里拉就能拿下一串。珍妮买她那条只花了十八。不过，我自有办法叫他九十里拉把那串珊瑚让给我。」
 
 ===Original===
 “I don’t quite understand your economy,” said Heggen.
@@ -562,9 +562,9 @@ The sculptor pushed his cigarette-case over to the ladies. Miss Jahrman took one
 
 「就是农家姑娘。你没见过她们戴的那种又大又黑红、磨得锃亮的珊瑚吗？我那串的颜色跟生牛肉一模一样，正中间那颗珠子有这么大」——说着她用拇指和食指圈出一个鸡蛋大小的圈儿。
 
-「那一定好看极了，」海尔格说，总算攀上了话头，心里很高兴。「孔雀石是什么，*cristallo rossa* 又是什么，我都不知道，可我敢说，那样的珊瑚比什么都更配您。」
+「那一定好看极了，」海尔格说，总算攀上了话头，心里很高兴。「孔雀石是什么，「红水晶」（*cristallo rossa*）又是什么，我都不知道，可我敢说，那样的珊瑚比什么都更配您。」
 
-「听见没有，阿林？你还撺掇我买孔雀石项链。赫根的领带别针就是孔雀石的——取下来瞧瞧，贡纳尔——还有珍妮这串珠子是 *cristallo rosso*，不是 *rossa*——就是红水晶嘛，你不知道吧。」
+「听见没有，阿林？你还撺掇我买孔雀石项链。赫根的领带别针就是孔雀石的——取下来瞧瞧，贡纳尔——还有珍妮这串珠子该念作阳性的红水晶（*cristallo rosso*），不是阴性词尾（*rossa*）——就是红水晶嘛，你不知道吧。」
 
 ===Original===
 She handed him the scarf-pin and the necklace. The beads were warm from contact with the young girl’s neck. He looked at them a while; in every bead there were small flaws, as it were, which absorbed the light.
@@ -602,7 +602,7 @@ She handed him the scarf-pin and the necklace. The beads were warm from contact 
 ===Chinese===
 「弗朗切斯卡（Francesca），」阿林悄声道。
 
-「往后我要一直把您当作弗朗切斯卡——*signorina Francesca*（弗朗切斯卡小姐）。」
+「往后我要一直把您当作弗朗切斯卡——弗朗切斯卡小姐（*signorina Francesca*）。」
 
 「干吗不叫雅尔曼小姐？可惜咱们没法用意大利语交谈，谁让您不懂这门语言呢。」她转向旁人。「珍妮，贡纳尔——我明天要去买那串珊瑚。」
 
@@ -624,7 +624,7 @@ Francesca looked at it with contempt. “It costs two fifty in the market. I too
 ===Chinese===
 「在这儿买东西总得讲价钱，」海尔格以行家的口吻说。「今天下午我在圣彼得（San Pietro）附近一家铺子里给我母亲买了这个小玩意儿。他们开口要七里拉，让我四里拉讲到手了。你们说便宜不便宜？」他把那东西摆到桌上。
 
-弗朗切斯卡轻蔑地瞥了它一眼。「市场上两里拉半一个。去年我带回去一打，家里的女仆每人送了一对。」
+弗朗切斯卡轻蔑地瞥了它一眼。「市场上两里拉半一个。去年我给家里每个女仆都带了一对回去。」
 
 「掌柜的还说这是老物件。」海尔格回了一句。
 
@@ -736,11 +736,11 @@ The Italian woman sang. The melody floated sweet and insinuating to the accompan
 
 歌手们调了调音，奏起《风流寡妇》（The Merry Widow）来。那女人嗓音高亢清亮，带着金属的铿锵。
 
-「哦，多难听啊，」弗朗切斯卡惊醒过来，喊道；「咱们不要这个，咱们要点意大利的——*la luna con palido canto*（月儿伴着苍白的歌声），或者来点别的，你们说呢？」
+「哦，多难听啊，」弗朗切斯卡惊醒过来，喊道；「咱们不要这个，咱们要点意大利的——「月儿伴着苍白的歌声」（*la luna con palido canto*），或者来点别的，你们说呢？」
 
 她走到歌手们跟前，像见了老朋友似的同他们招呼——又是笑又是比划，一把抓过吉他，一边哼一边弹了一两支歌的几个小节。
 
-意大利女人唱了起来。曲调踩着叮咚作响的金属琴弦，甜甜地、蛊惑人地荡开去，海尔格的四位新朋友也跟着唱起了副歌。唱的是『爱情』（*amore*）和『亲吻』（*bacciare*）。
+意大利女人唱了起来。曲调踩着叮咚作响的金属琴弦，甜甜地、蛊惑人地荡开去，海尔格的四位新朋友也跟着唱起了副歌。唱的是「爱情」（*amore*）和「亲吻」（*bacciare*）。
 
 ===Original===
 “It is a love song, is it not?”
@@ -776,7 +776,7 @@ He began to feel conscious of having drunk wine.
 ===Chinese===
 这就是罗马的艺术家生活了。这几乎就像看一幅画，或者读一本书里的描写，可他自己并不在画中——恰恰相反，他给毫不留情地撇在了画外。只要事情还只关乎书本和图画，他尽可以做梦想象自己是其中的一份子；可他心里明白，同这些人，他永远打不进去。
 
-该死——唉，算了。他横竖不擅长同人交往，尤其不擅长同这号人交往。瞧珍妮·温格这会儿的样子，捏着那只沾了污渍的深红色酒杯，多么若无其事。这在他是一桩启示。他父亲曾让他留意巴尔斯特兰（Barstrand）那幅取材罗马的画里姑娘手中握着的那只酒杯——那幅画就挂在哥本哈根（Copenhagen）的博物馆里。温格小姐多半会觉得那画画得不行。这几个年轻姑娘恐怕从没在书里读到过坎塞拉里亚宫（Cancellaria）里布拉曼特（Bramante）的庭院——「文艺复兴建筑的这颗明珠」。她们多半是哪天出门买珠子、买小饰件，偶然间撞见的，兴许还领着朋友去看这处新发现的美景——在此之前，她们连做梦也没想到过它。她们从没有在书本里把每一块石头、每一处地方都读到烂熟，不至于落得眼睛再也看不出任何东西的美，除非它同心里先入为主的图样分毫不差。她们望着深蓝天幕前挺立的几根白色廊柱，就能欣赏那景致，用不着迂腐地追问那是哪座神庙的一部分、又是为哪位无名的神祇建造的。
+该死——唉，算了。他横竖不擅长同人交往，尤其不擅长同这号人交往。瞧珍妮·温格这会儿的样子，捏着那只沾了污渍的深红色酒杯，多么若无其事。这在他是一桩启示。他父亲曾让他留意巴尔斯特兰（Barstrand）那幅取材罗马的画里姑娘手中握着的那只酒杯——那幅画就挂在哥本哈根（Copenhagen）的博物馆里。温格小姐多半会觉得那画画得不行。这几个年轻姑娘恐怕从没在书里读到过坎切拉里亚宫（Cancellaria）里布拉曼特（Bramante）的庭院——「文艺复兴建筑的这颗明珠」。她们多半是哪天出门买珠子、买小饰件，偶然间撞见的，兴许还领着朋友去看这处新发现的美景——在此之前，她们连做梦也没想到过它。她们从没有在书本里把每一块石头、每一处地方都读到烂熟，不至于落得眼睛再也看不出任何东西的美，除非它同心里先入为主的图样分毫不差。她们望着深蓝天幕前挺立的几根白色廊柱，就能欣赏那景致，用不着迂腐地追问那是哪座神庙的一部分、又是为哪位无名的神祇建造的。
 
 他读过许多书，做过许多梦，如今他明白了：现实里没有一样东西是他预想的那样。在明亮的日光下，一切显得灰暗而坚硬；梦却曾给他幻想中的图画罩上一层柔和的明暗，赋予它们和谐的圆满，又给废墟披上一层娇嫩的绿。如今他只能四处走一走，核实他读到过的一切确实存在，往后就可以在美术学院对年轻姑娘们开讲座，说自己亲眼见过了。没有一样东西是他能告诉她们、声称是自己发现的；他也学不到任何他原本不知道的东西。每逢遇上活人，他就在心里翻检出他熟知的那些诗歌的死板形象，看看有没有一个能对上号——因为他对活人一无所知，他这个从来不曾生活过的人。赫根那样长着丰厚红润嘴唇的人，多半——他想——才不会像通俗小报小说里写的那样，梦想什么浪漫奇遇，就因为他哪天晚上在罗马街头偶遇了一位姑娘。
 
@@ -830,7 +830,7 @@ He began to feel conscious of having drunk wine.
 “True,” she said. “When a ship sets sail, circumstances may cause it to be wrecked—a collision or a mistake in the construction of a wheel—but it does not start with that presumption. Besides, one must try and conquer circumstances; there is nearly always a way out of them.”
 
 ===Chinese===
-「您没有权利这样说，格拉姆先生。人只要还没落到唯有一死才能解脱的地步，一生的哪一年都不算白过。我不相信老一辈——那些远大幻想年代的人——过得比我们好。他们青年时代的梦想，反倒把生活替他们剥了个精光。我们这些年轻人——我认识的大多数——是全无幻想地开始生活的。我们几乎还没长大成人，就被抛进了生存的竞争里，打一开头就睁着眼睛看生活，把最坏的都料到了。后来有一天，我们懂得了：我们自己也能从生活里挣出一点好东西来。也许发生了什么事，让你心想：这个你都受得住，那就什么都受得住了。人一旦这样赢得了自信，就再没有谁、再没有什么东西能夺走他的幻想了。」
+「您没有权利这样说，格拉姆先生。人只要还没落到唯有一死才能解脱的地步，一生的哪一年都不算白过。我不相信老一辈——那些远大幻想年代的人——过得比我们好。他们青年时代的梦想，反倒把生活替他们剥了个精光。我们这些年轻人——我认识的大多数——是全无幻想地开始生活的。我们几乎还没长大成人，就被抛进了生存的竞争里，打一开头就睁着眼睛看生活，把最坏的都料到了。后来有一天，我们懂得了：我们自己也能从生活里挣出一点好东西来。也许发生了什么事，让你心想：这个你都受得住，那就什么都受得住了。人一旦这样赢得了自信，就再没有什么幻想可供旁人或任何东西夺走了。」
 
 「可环境和机遇也许远比个人强大，到那时，自信也派不上多大用场。」
 
@@ -928,7 +928,7 @@ Helge scarcely knew why he stayed on. They had some green liqueur and he felt dr
 “Pugh! And I was on the verge of falling in love with him just because of that.”
 
 ===Chinese===
-「可不是，你还记得拉雪兹神父公墓（Père Lachaise）拍的那张吗——左手边还垂着紫色的念珠？」珍妮说。
+「可不是，你还记得拉雪兹神父公墓（Père Lachaise）画的那张吗——左手边还垂着紫色的念珠？」珍妮说。
 
 「怎么不记得！那是一件精品；还有那个坐在钢琴前的小姑娘呢？」
 
@@ -964,7 +964,7 @@ The expression on Francesca’s face changed completely; for a second a shadow o
 She smiled again. “Give me some more liqueur.”
 
 ===Chinese===
-「胡说！你们男人全是一路货。你们谁的话我都不信。*Per Bacco*！（我的天！）」
+「胡说！你们男人全是一路货。你们谁的话我都不信。我的天！（*Per Bacco!*）」
 
 「你可千万别这么想，弗朗切斯卡。」阿林把头从手上抬起片刻，说了这一句。
 
@@ -1066,7 +1066,7 @@ It was extraordinary to sit here with utter strangers; he felt lonely, but no lo
 
 温格小姐跪成那副样子，分明是权且充一充天主教徒。赫根直挺挺地坐着，两眼望着祭坛。他一条手臂搂着弗朗切斯卡的肩，她已经靠着睡着了。阿林坐在一根柱子后头，多半也睡了——他望不见他。
 
-同这样一群全然陌生的人生在一处，真是奇事；他觉得孤独，却不再沮丧。头天夜里那种快乐的自由感又回来了。他望着旁人，望着那两位年轻姑娘，珍妮和弗朗切斯卡。他如今知道了她们的名字，可也仅止于此。他们谁也不知道，坐在那里对他是怎样一回事——为了来这一趟，他抛下了多少东西：那些痛苦的挣扎，那些障碍的克服，那些捆缚他的绳索的挣断。他感到一种异样的幸福，几乎为之骄傲；他带着一种温和的怜悯望着那两个女人。切斯卡这么小的一团人儿——还有珍妮——年轻，意气飞扬，白净的小额头后头装着一肚皮现成的、自信的主张。两个年轻姑娘，走的是平平坦坦的人生路，顶多这儿那儿有块小石头要搬一搬，对他走过的这样一条路却一无所知。她们若是非走不可，可怜的姑娘们，可怎么办呢？赫根碰了碰他的肩膀，他吓了一跳，脸红了——原来方才他打了个盹儿。
+同这样一群全然陌生的人坐在一处，真是奇事；他觉得孤独，却不再沮丧。头天夜里那种快乐的自由感又回来了。他望着旁人，望着那两位年轻姑娘，珍妮和弗朗切斯卡。他如今知道了她们的名字，可也仅止于此。他们谁也不知道，坐在那里对他是怎样一回事——为了来这一趟，他抛下了多少东西：那些痛苦的挣扎，那些障碍的克服，那些捆缚他的绳索的挣断。他感到一种异样的幸福，几乎为之骄傲；他带着一种温和的怜悯望着那两个女人。切斯卡这么小的一团人儿——还有珍妮——年轻，意气飞扬，白净的小额头后头装着一肚皮现成的、自信的主张。两个年轻姑娘，走的是平平坦坦的人生路，顶多这儿那儿有块小石头要搬一搬，对他走过的这样一条路却一无所知。她们若是非走不可，可怜的姑娘们，可怎么办呢？赫根碰了碰他的肩膀，他吓了一跳，脸红了——原来方才他打了个盹儿。
 
 ===Original===
 “You have had a nap, too, I see,” said Heggen.
@@ -1080,7 +1080,7 @@ He turned to Jenny Winge, not realizing that his eyes and his voice betrayed his
 ===Chinese===
 「看来你也打过盹了。」赫根说。
 
-走到街上，高高的、静静的房屋闭着百叶窗沉睡。一条电车从横街上驶过来，一辆马车辚辚碾过桥面，一两个又冷又倦的夜行人走在人行道上。
+走到街上，高高的、静静的房屋闭着百叶窗沉睡。一辆电车从横街上驶过来，一辆马车辚辚碾过桥面，一两个又冷又倦的夜行人走在人行道上。
 
 他们拐进一条街，从那里望得见圣三一教堂（Trinita-dei-Monti）前的方尖碑——它衬着平乔（Pincio）一带黑黢黢的冬青，白得耀眼。四下里不见一个活人，也听不到一点声响，唯有他们自己的脚步落在铁桥上，还有一座院子里喷泉的淙淙声。远处，平乔山上泉水的低语穿过寂静传来。海尔格听出了它，朝它走去时，一股越来越涨的欢喜充满了他，仿佛前一夜的欢愉正在上头冬青树下的泉边等着他。
 
@@ -1124,7 +1124,7 @@ They sat with their backs to the breaking dawn and the golden sky, where the pin
 
 「世界上哪儿也比不上罗马的早晨，」珍妮说。「我是说，整座城先沉在一场越来越轻的酣睡里，随后忽然醒来，歇足了，精神焕发。赫根说，这是因为百叶窗的缘故；没有玻璃窗把晨光接住、又反到人脸上来。」
 
-他们背对着破晓的晨光和金色的天空坐着；美第奇花园（Medici garden）里的松树，还有那些顶着小亭子的钟楼，显出刚硬分明的轮廓。太阳一时半刻还升不起来，可那一大片灰蒙蒙的房屋已开始慢慢透出颜色。那光仿佛是从房子内部、从透明的墙壁里透出来的；有的房子泛红，有的转成黄色或白色。马里奥山（Monte Mario）上的别墅，衬着褐色的草坡和黑黢黢的柏树，清晰地耸立出来。
+他们背对着破晓的晨光和金色的天空坐着；美第奇花园（Medici garden）里的松树，还有那些顶着小亭子的钟楼，显出刚硬分明的轮廓。太阳一时半刻还升不起来，可那一大片灰蒙蒙的房屋已开始慢慢透出颜色。那光仿佛是从房子内部、从透明的墙壁里透出来的；有的房子泛红，有的转成黄色或白色。蒙特马里奥（Monte Mario）上的别墅，衬着褐色的草坡和黑黢黢的柏树，清晰地耸立出来。
 
 ===Original===
 All at once there was a sparkling as of a star somewhere on the hills behind the town—a windowpane had caught the first sunray after all—and the foliage turned a golden olive. A small bell began to peal down in the city.
@@ -1140,7 +1140,7 @@ Helge looked up against the limpid blue sky; a sunray brushed the top of the spr
 
 雅尔曼小姐凑近她的朋友，睡意惺忪地靠在她身上：
 
-「*Il levar del sole*（日出）。」
+「日出（*Il levar del sole*）。」
 
 海尔格抬头仰望明净的蓝天；一缕阳光拂过喷泉的水尖，把水珠照得金蓝两色，粼粼闪烁。
 
@@ -1154,7 +1154,7 @@ They went down the Spanish stairs. Helge looked at all the little green leaves t
 “Fancy anything growing where so many people walk up and down.”
 
 ===Chinese===
-「上帝保佑你们大家，我困得要死了，」弗朗切斯卡漫不经心地打着呵欠说。「呃！真冷！珍妮，我怎么也想不通，你怎么坐得住那块冰凉的石头。我要马上回去睡觉——*subito*（马上）！」
+「上帝保佑你们大家，我困得要死了，」弗朗切斯卡漫不经心地打着呵欠说。「呃！真冷！珍妮，我怎么也想不通，你怎么坐得住那块冰凉的石头。我要马上回去睡觉——马上（*subito*）！」
 
 「我也困了。」赫根打个呵欠。「该回家了，不过我要先上我那家牛奶铺喝杯热牛奶。你们去不去？」
 
@@ -1694,7 +1694,7 @@ Francesca placed the lamp on the table by the bed and turned slowly round in the
 ===Chinese===
 弗朗切斯卡把灯放到床边的桌上，就着灯光缓缓转过身来。她白衬衫配绿裙子，肩上随意拢了条条纹围巾。颈间戴着两串深红的珊瑚珠，耳畔垂着长长的、磨得光润的坠子。她笑着把头发从耳后拨开，好让人看清那坠子是用织补毛线拴在耳朵上的。
 
-「你猜怎么着，这对坠子我只花了六十八里拉——捡了个便宜，是不是？你看我戴着好不好？」
+「你猜怎么着，这套首饰我只花了六十八里拉——捡了个便宜，是不是？你看我戴着好不好？」
 
 「好极了！配这身衣裳尤其合适。我真想照你现在这副模样给你画一张。」
 
@@ -1808,7 +1808,7 @@ Jenny said nothing.
 
 「这样是不对的，切斯卡。」珍妮在镜子里迎住她的目光。「你肯动脑子的时候，是世上最可爱的小姑娘；可有时候，你仿佛压根儿不明白，自己打交道的是活生生的人，是有着你必须尊重的感情的人。你要不是这么没心没肺，本『会』尊重他们的，因为我知道，你一心只想做个善良厚道的人。」
 
-「*Per Bacco*（我的天）！这你可别太肯定。不过我得给你看看那些玫瑰。今天下午阿林在西班牙台阶给我买了一大捧呢。」切斯卡挑衅似的笑着。
+「我的天（*Per Bacco*）！这你可别太肯定。不过我得给你看看那些玫瑰。今天下午阿林在西班牙台阶给我买了一大捧呢。」切斯卡挑衅似的笑着。
 
 ===Original===
 “You ought to stop that kind of thing, I think—if only because you know he cannot afford it.”
@@ -2024,7 +2024,7 @@ Jenny laughed again. “I don’t think there is much chance for me. I suppose h
 
 珍妮笑了。「哦，没有！他陪我到阿文丁山（Aventine），一起吃了早饭；然后他就回家了。我还挺喜欢他的，你知道。」
 
-「*Dio mio*（我的天）！珍妮，你心肠好得都出格了。有你照管着我们这帮人，当妈还当不够吗？还是说，你爱上他了？」
+「我的天（*Dio mio*）！珍妮，你心肠好得都出格了。有你照管着我们这帮人，当妈还当不够吗？还是说，你爱上他了？」
 
 珍妮又笑了。「我看我没什么指望。你要是不当心点儿，我猜他会跟其余人一样，爱上你的。」
 
@@ -2118,7 +2118,7 @@ Helge smiled, embarrassed.
 ===Chinese===
 「也许不讨人喜欢，不过我们还有些共同的兴趣，再说，一个人四处游荡，连个说话的人都没有，也实在是……」
 
-「可不是嘛，不过您得下决心说意大利语；这门语言您是懂的，对不对？陪我出去散散步，咱们一路上就说意大利语。我会是个非常严厉的『maestra』（女教师），您瞧着吧。」
+「可不是嘛，不过您得下决心说意大利语；这门语言您是懂的，对不对？陪我出去散散步，咱们一路上就说意大利语。我会是个非常严厉的女教师（*maestra*），您瞧着吧。」
 
 「多谢您了，雅尔曼小姐。只是我怕您会觉得我这个人乏味得很——兴许无意之间倒能逗您一乐。」
 
@@ -2158,7 +2158,7 @@ On the stairs she turned round and smiled awkwardly at him:
 
 「您现在觉得好些了吗？」
 
-「说不上好。珍妮和贡纳尔（Gunnar）都在干活——人人都干活，就除开我一个。您的工作顺不顺利？心里高兴吧？每天下午我都坐着让珍妮画我。今天我歇了一天。我想她那么做，无非是不让我一个人守着心事发呆。有时她还带我坐车到城墙外去兜一圈。她就像我的妈妈——『Mia cara mammina』（我亲爱的好妈妈）。」
+「说不上好。珍妮和贡纳尔（Gunnar）都在干活——人人都干活，就除开我一个。您的工作顺不顺利？心里高兴吧？每天下午我都坐着让珍妮画我。今天我歇了一天。我想她那么做，无非是不让我一个人守着心事发呆。有时她还带我坐车到城墙外去兜一圈。她就像我的妈妈——我亲爱的好妈妈（*Mia cara mammina*）。」
 
 ===Original===
 “You are very fond of your friend?”
@@ -2192,7 +2192,7 @@ Francesca went on talking to the woman while she examined the beds and looked in
 
 弗朗切斯卡（Francesca）一边跟那女人絮絮地说着话，一边检查床铺、望望炉子，又向海尔格解说：
 
-「这里一上午都有太阳。搬走一张床，房间就显得宽敞些；炉子也没毛病。房租四十里拉，灯和炉火不包，另加两里拉的『servizio』（服务费）。便宜的。要我替您应下来吗？您愿意的话，明天就能搬进来。」
+「这里一上午都有太阳。搬走一张床，房间就显得宽敞些；炉子也没毛病。房租四十里拉，灯和炉火不包，另加两里拉的服务费（*servizio*）。便宜的。要我替您应下来吗？您愿意的话，明天就能搬进来。」
 
 「别谢我。帮忙帮得可开心呢，」下楼的时候她说。「希望您会喜欢。帕皮太太（Signora Papi）人是顶爱干净的，这我知道。」
 
@@ -2212,7 +2212,7 @@ Francesca burst out laughing all of a sudden. “The signora thought I was your 
 
 「这方面我没有经验。我一直住在家里。」
 
-弗朗切斯卡忽然放声大笑起来。「您知道吗，那位太太还当我是您的『moglie』（妻子），当我们要一块儿住到那儿去呢。我说我是您的表妹，可她愣是没听懂。『Cugina』（表妹）——看样子这种关系在世界上哪儿都不算数。」
+弗朗切斯卡忽然放声大笑起来。「您知道吗，那位太太还当我是您的妻子（*moglie*），当我们要一块儿住到那儿去呢。我说我是您的表妹，可她愣是没听懂。表妹（*Cugina*）——看样子这种关系在世界上哪儿都不算数。」
 
 ===Original===
 Both laughed.
@@ -2242,7 +2242,7 @@ Francesca nodded to a policeman and said laughingly to Gram:
 “Miss Winge seems to scold you very often. She is a strict mamma, I can see.”
 
 ===Chinese===
-她一路上说个不停，不时望他一眼，看他是不是觉得有趣。他们顺着台伯河边那条新路走去；黄灰色的河水在青翠的坡岸之间翻滚。几朵染着珠色的小云，飘过蒙特马里奥山深色的树丛，飘过常绿树掩映之间一幢幢别墅的楼宇。
+她一路上说个不停，不时望他一眼，看他是不是觉得有趣。他们顺着台伯河边那条新路走去；黄灰色的河水在青翠的坡岸之间翻滚。几朵染着珠色的小云，飘过蒙特马里奥深色的树丛，飘过常绿树掩映之间一幢幢别墅的楼宇。
 
 弗朗切斯卡朝一名警察点了点头，笑着对格拉姆说：
 
@@ -2316,7 +2316,7 @@ When she dropped the twig he picked it up and kept it. They had white wine. Fran
 ===Chinese===
 「天很快就要凉了，不过咱们可以稍微坐一会儿。」
 
-她领着他穿过桥后那座圆形广场。她挑了一家『osteria』（小酒馆），带个小园子。在一座摆着桌椅的棚屋后面，几株光秃秃的榆树下有一张座椅。园子深处是一片草地；河对岸的坡地衬着明净的天空，显得黑沉沉的。弗朗切斯卡从篱边一丛接骨木上折下一根细枝；枝上已抽出小小的绿芽，芽尖却冻得焦黑。
+她领着他穿过桥后那座圆形广场。她挑了一家小酒馆（*osteria*），带个小园子。在一座摆着桌椅的棚屋后面，几株光秃秃的榆树下有一张座椅。园子深处是一片草地；河对岸的坡地衬着明净的天空，显得黑沉沉的。弗朗切斯卡从篱边一丛接骨木上折下一根细枝；枝上已抽出小小的绿芽，芽尖却冻得焦黑。
 
 「整个冬天它们都是那样立在那儿，冻得直打哆嗦，可春天一来，它们一点儿也没受损伤。」
 
@@ -2412,7 +2412,7 @@ The next day when he moved into his new room a majolica vase with small blue iri
 
 「咱们现在回去吧；天冷起来了。」
 
-第二天他搬进新居时，桌上阳光里立着一只插有蓝色小鸢尾的马约利卡（majolica）陶瓶。太太解释说，是他那位『表妹』送来的。等屋里只剩海尔格一个人时，他俯下身去，对着那些花，一朵一朵地吻了过去。
+第二天他搬进新居时，桌上阳光里立着一只插有蓝色小鸢尾的马约利卡（majolica）陶瓶。太太解释说，是他那位「表妹」送来的。等屋里只剩海尔格一个人时，他俯下身去，对着那些花，一朵一朵地吻了过去。
 
 ### VI / 六
 
@@ -2426,7 +2426,7 @@ He spent the afternoons in libraries and museums. As often as he could do so wit
 ===Chinese===
 海尔格·格拉姆（Helge Gram）很喜欢他在里佩塔（Ripetta）附近的寓所。坐在临窗那张小桌前，似乎很容易做出好的活计——窗外是那方院子，四围的阳台上晾着衣裳、摆着花盆。对门人家有两个孩子——一个男孩、一个女孩，约莫六岁和七岁。他们出到阳台上，总朝他点头挥手，他也挥手回礼。近来他连他们的母亲也开始打招呼了，同这几户人家的点头之交，使他在这里住得更觉安适。切斯卡（Cesca）送的那只花瓶就摆在他面前；他总让它插满鲜花。帕皮太太（Signora Papi）很快就能听懂他的意大利语。那是因为她家从前住过丹麦房客，切斯卡说——丹麦人是永远学不会外语的。
 
-每逢有什么差事把帕皮太太引到他房里来，她总要在门边聊上好半天。聊的多半是他的表妹——『che bella』（真美啊），帕皮太太说。有一回雅尔曼（Jahrman）小姐独自来拜访过他，有一回又同温格（Winge）小姐一道来，都是请他去喝茶。等帕皮太太终于发觉自己妨碍了他做事，这才收住话头离去。海尔格仰靠在椅背上，脖子枕着交叉的双手。他想起家里那间屋子，就在厨房隔壁，在那儿他听得见母亲和姐姐议论他，为他焦虑，或者对他不满。每一句他都听得见——多半也是她们有意让他听见的。在这里的每一天都是珍贵的馈赠。他终于得了安宁，可以工作，工作。
+每逢有什么差事把帕皮太太引到他房里来，她总要在门边聊上好半天。聊的多半是他的表妹——「真美啊」（*che bella*），帕皮太太说。有一回雅尔曼（Jahrman）小姐独自来拜访过他，有一回又同温格（Winge）小姐一道来，都是请他去喝茶。等帕皮太太终于发觉自己妨碍了他做事，这才收住话头离去。海尔格仰靠在椅背上，脖子枕着交叉的双手。他想起家里那间屋子，就在厨房隔壁，在那儿他听得见母亲和姐姐议论他，为他焦虑，或者对他不满。每一句他都听得见——多半也是她们有意让他听见的。在这里的每一天都是珍贵的馈赠。他终于得了安宁，可以工作，工作。
 
 下午他泡在图书馆和博物馆里。只要不至于过分打扰，他就尽量去万塔焦街（Via Vantaggio）那两位女画家那里喝晚茶。她们照例都在家；有时也有别的客人。赫根（Heggen）和阿林（Ahlin）几乎回回都在。有两回他碰上温格小姐独自在家，有一回只有弗朗切斯卡（Francesca）一个人。她们总是待在珍妮（Jenny）的房间里；那房间温暖舒服，尽管窗子一直敞开着，直到最后一线天光消逝才关上。炉子烧得红彤彤、噼啪作响，酒精灯上的水壶正唱着歌。如今房里的每一样东西他都认得了——墙上的素描和照片、一只只花瓶、那套蓝茶具、床边的书架，还有摆着弗朗切斯卡画像的画架。房间总有点儿凌乱；窗下的桌上摊满颜料软管和颜料盒、写生簿和一张张素描纸；珍妮摆茶的当儿，用脚把画笔和擦画的破布踢到桌子底下。沙发上常常乱堆着针线活计或者补了一半的长袜，得先收开，才好坐下来给饼干抹黄油。酒精灯和梳妆的零碎小物也时常撂在外面，得一样样挪开。
 
@@ -2752,7 +2752,7 @@ Gram greeted them as he passed. They made a movement as if inviting him to sit a
 
 ===Chinese===
 
-圣诞周里的一天，格拉姆（Gram）走进一家『trattoria』（小饭馆）。赫根（Heggen）和珍妮（Jenny）正坐在一张桌旁，没有看见他。他脱大衣的时候，听见赫根说：
+圣诞周里的一天，格拉姆（Gram）走进一家小饭馆（*trattoria*）。赫根（Heggen）和珍妮（Jenny）正坐在一张桌旁，没有看见他。他脱大衣的时候，听见赫根说：
 
 「我不喜欢那个人。」
 
@@ -2876,7 +2876,7 @@ Jenny walked in front with Gram, who carried her grey dust-coat. She was radiant
 
 ===Chinese===
 
-珍妮的生日是一月十七日。她和弗朗切斯卡在坎帕尼亚、新阿皮亚大道（Via Appia Nuova）上的一家小『osteria』（酒馆）里设了一席聚餐。作陪的有阿林（Ahlin）、赫根、格拉姆，还有那位丹麦护士，帕尔姆（Palm）小姐。
+珍妮的生日是一月十七日。她和弗朗切斯卡在坎帕尼亚、新阿皮亚大道（Via Appia Nuova）上的一家小酒馆（*osteria*）里设了一席聚餐。作陪的有阿林（Ahlin）、赫根、格拉姆，还有那位丹麦护士，帕尔姆（Palm）小姐。
 
 从电车终点站起，他们两人一排，沿着那条阳光和煦的白色大路走去。空气里已经有了春意，褐色的坎帕尼亚泛出灰绿；整个冬天或多或少一直开着的雏菊，开始星星点点铺成一片银白；篱笆旁接骨木丛上一簇簇仿佛等得不耐烦的嫩绿新芽，也都抽长了。
 
@@ -3070,7 +3070,7 @@ She turned halfway towards him, with a faint smile, and shook her head.
 
 ===Chinese===
 
-「我并不觉得遗憾，」他平静地说。「这一点您想必注意到了。一个月前我说不定还会。……她从前待我多甜美啊，那么和善、那么贴心，那种滋味我是不曾惯的。我便把它当作——唔，当作『l’invitation à la valse』（邀舞之请），您明白吧，可如今……我仍然觉得她甜美，不过她要是同别人跳舞，我一点儿也不在乎了。」
+「我并不觉得遗憾，」他平静地说。「这一点您想必注意到了。一个月前我说不定还会。……她从前待我多甜美啊，那么和善、那么贴心，那种滋味我是不曾惯的。我便把它当作——唔，当作「邀舞之请」（*l’invitation à la valse*），您明白吧，可如今……我仍然觉得她甜美，不过她要是同别人跳舞，我一点儿也不在乎了。」
 
 他躺在那里望着她：「我相信，我爱上的是您，珍妮，」他突然说。
 
@@ -3130,7 +3130,7 @@ She did not move.
 
 ===Chinese===
 
-「『L’invitation à la valse』？」她淡淡一笑。
+「『邀舞』（*L’invitation à la valse*）？」她淡淡一笑。
 
 「我不知道——可就在这样一个日子，我向您讨一个小小的吻，您总不能为这个生我的气吧。我不过是把心里盼望的说给您听，说到底，您为什么就不能给我呢？」
 
@@ -3286,7 +3286,7 @@ When she saw her mother with the new child, who took all her time and care, Jenn
 ===Chinese===
 他也答应过带她去那儿。她十五岁那年夏天，她跟他去猎松鸡。母亲不能同去：那时她正怀着小弟弟。
 
-他们住在朗达内（Rondane）山下一座孤零零的『saeter』（高山牧场）里。她一生中还从没有像睡在自己那张小铺位上醒来时那样幸福过。她赶紧跑出去给继父煮咖啡；他带她登上朗达诸峰，走进斯蒂格（Styg）群山，带她一次次出外垂钓；两人还一同下山到谷中采买口粮。他出外打猎时，她就在冰冷的山溪里洗澡，在荒原上作无尽无休的漫步；或是坐在门廊里织毛线、做梦，编织一位美丽的『saeter』少女同一个猎人的罗曼史——那猎人很有些像伯纳，只是年轻俊美，讲起狩猎和登山来，就像伯纳惯常在晚间炉火旁讲的那样。而他还要答应送她一杆枪，带她登上无人知晓的山顶。
+他们住在朗达内（Rondane）山下一座孤零零的高山牧场（*saeter*）里。她一生中还从没有像睡在自己那张小铺位上醒来时那样幸福过。她赶紧跑出去给继父煮咖啡；他带她登上朗达诸峰，走进斯蒂格（Styg）群山，带她一次次出外垂钓；两人还一同下山到谷中采买口粮。他出外打猎时，她就在冰冷的山溪里洗澡，在荒原上作无尽无休的漫步；或是坐在门廊里织毛线、做梦，编织一位美丽的高山牧场少女同一个猎人的罗曼史——那猎人很有些像伯纳，只是年轻俊美，讲起狩猎和登山来，就像伯纳惯常在晚间炉火旁讲的那样。而他还要答应送她一杆枪，带她登上无人知晓的山顶。
 
 她记得当初知道母亲要有小宝宝时，自己是怎样受煎熬、怎样羞惭难过。她竭力在母亲面前掩住这些心思，可她知道自己只成功了一半。产期临近时伯纳对妻子的焦虑，使她的感情起了变化。他对她谈起这事：「我好害怕，珍妮，因为我太爱你母亲了。」他还告诉她，当年她自己出生时，母亲病得很重。经他这样一说，那种认为母亲眼下这种状态不洁而不自然的想法离开了她，可随之一同离去的，还有那种觉得她与母亲之间的纽带神秘非凡的感觉。一切都变得寻常、平淡了：她出生了，母亲受了苦；她曾经幼小，需要母亲，因此母亲爱过她。不久又要来一个小孩子，比她更需要母亲。珍妮觉得自己一下子长大了；她既怜惜母亲，也怜惜伯纳，还用一种早熟的口吻安慰他：「会顺顺当当过去的；向来都是这样，你知道的。难得有谁为此送命。」
 
@@ -3335,8 +3335,6 @@ She was to have painted Berner—papa. She had begun to call him thus when his o
 贡纳尔（Gunnar）数落她不肯拿去展出；他觉得它本来会被国内的美术馆买下。打那以后，她再没有画过那么好的一幅画。
 
 她原本该画一画伯纳——画爸爸的。她开始这样称呼他，是在他自己的孩子们咿呀学语的时候；那时她也改口叫母亲「妈妈」了。在她心目中，这就标志着她同那位属于她短暂童年的母亲之间的关系已然变了。
-
----
 
 ===Original===
 The first part of the time out here, when at last she was freed from the constant strain, was not pleasant. She realized that her every nerve was quivering from the strain, and she thought it impossible ever to regain her youth. From her stay in Florence she remembered only that she had been cold, felt lonely, and been unable to assimilate all that was new around her. Little by little the endless treasure of beauty was revealed to her, and she was seized by a great longing to grasp it and live in it, to be young, to love and be loved. She thought of the first spring days when Cesca and Gunnar took her to Viterbo—of the sunshine on the bare trees and the masses of anemones, violets, and cowslips in the faded grass. Of the steppe-like plain outside the city, with fumes of boiling, strongly smelling sulphur springs wafted through the air, and the ground all round white with curdling lime. The thousands of swift emerald-green lizards in the stone walls, the olive trees in the green meadows, where white butterflies fluttered about. The old city with singing fountains and black medieval houses, and the towers in the surrounding wall with moonlight on them. And the yellow, slightly effervescent wine, with a fiery taste from the volcanic soil on which it was grown.
@@ -3454,7 +3452,7 @@ While he was having his tea he explained:
 “Exactly. I had some other places too, on Fredriksborg and—”
 
 ===Chinese===
-「昨夜我睡不着，一直想啊想的，几乎想到天亮，结果当然睡过了头，半道上来不及进『latteria』（奶品铺）了。我想咱们今天该去卡西亚大道（Via Cassia），到你那片银莲花地去。」
+「昨夜我睡不着，一直想啊想的，几乎想到天亮，结果当然睡过了头，半道上来不及进奶品铺（*latteria*）了。我想咱们今天该去卡西亚大道（Via Cassia），到你那片银莲花地去。」
 
 「银莲花地。」珍妮笑了。「你小时候是不是也有几处专采紫罗兰和蓝铃花的秘密地方，瞒着旁人，年年独自一个人去？」
 
@@ -3490,8 +3488,6 @@ She could manage all but two, and she allowed Gram to help her with them. As she
 
 扣子她只有最上面两颗够不着，便让格拉姆帮她扣。她站在他身旁的阳光里，由他替她系好衣裙，他闻见她头发和身体里透出的淡淡的、温软的香气。他注意到绸面上有一两处细小的裂口，都仔细补缀过；这景象使他心里对她涌起无限的柔情。
 
----
-
 ===Original===
 “Do you think Helge a nice name?” he asked, when they were having lunch at an *osteria* far out on the Campagna.
 
@@ -3502,7 +3498,7 @@ She could manage all but two, and she allowed Gram to help her with them. As she
 “Yes; I saw you had written it in the visitors’ book at the club.” She blushed slightly, thinking he might believe that she had looked it up on purpose.
 
 ===Chinese===
-「你觉得海尔格（Helge）这名字好吗？」他问。这时他们正在坎帕尼亚（Campagna）腹地一家『osteria』（小酒馆）里吃午饭。
+「你觉得海尔格（Helge）这名字好吗？」他问。这时他们正在坎帕尼亚（Campagna）腹地一家小酒馆（*osteria*）里吃午饭。
 
 「挺好；我喜欢。」
 
@@ -3654,8 +3650,6 @@ The last sunrays brushed the bronze figures on top of the pillar and burned on t
 
 最后几缕阳光拂过圆柱顶上的青铜像，在四面墙壁上、在花园里的树梢上燃烧。广场躺在阴翳里，一圈破旧歪斜的老房子，环着那片低于街面、发掘出土的古广场。
 
----
-
 ===Original===
 Jenny and Helge leaned over the railing and tried to count the fat, lazy cats which had taken their abode among the stumps of pillars on the grass-covered plot. They seemed to revive a little as the twilight began to fall. A big red one which had been lying on the pedestal of the Trajan pillar stretched himself, sharpened his claws on the masonry, jumped down on to the grass, and ran away.
 
@@ -3690,7 +3684,7 @@ She leaned again over the railing and stared vaguely at the grass, giving way to
 ===Chinese===
 「怎么啦，亲爱的？」
 
-「我在想那对德国人。」她也笑了——静静地、淡淡地，正是幸福的人笑那些与自己不相干的琐事时的样子。早晨他们路过古罗马广场（Forum），在福卡斯圆柱（Focas pillar）高高的基座上坐了一会儿，咬着耳朵低声说话。他们脚下，是镀着阳光的断壁残垣，一个个黑黑小小的游客在乱石间漫步。一对新婚的德国夫妇自顾自地走着，想在成群的游客当中觅一处清静。丈夫金发红脸，穿一条灯笼裤，带着一架柯达相机，捧着《贝德克尔》（Baedeker）念给妻子听。妻子很年轻，丰满，肤色偏深，那张光滑敷粉的脸上带着承袭而来的『hausfrau』（家庭主妇）印记。她在一根倾颓的圆柱上坐下，摆好姿势让丈夫拍了一张快照。而坐在高处福卡斯圆柱下、低声诉说着爱情的这两个人笑了，全不在意自己是坐在古罗马广场的头顶上。
+「我在想那对德国人。」她也笑了——静静地、淡淡地，正是幸福的人笑那些与自己不相干的琐事时的样子。早晨他们路过古罗马广场（Forum），在福卡斯圆柱（Focas pillar）高高的基座上坐了一会儿，咬着耳朵低声说话。他们脚下，是镀着阳光的断壁残垣，一个个黑黑小小的游客在乱石间漫步。一对新婚的德国夫妇自顾自地走着，想在成群的游客当中觅一处清静。丈夫金发红脸，穿一条灯笼裤，带着一架柯达相机，捧着《贝德克尔》（Baedeker）念给妻子听。妻子很年轻，丰满，肤色偏深，那张光滑敷粉的脸上带着承袭而来的家庭主妇（*hausfrau*）印记。她在一根倾颓的圆柱上坐下，摆好姿势让丈夫拍了一张快照。而坐在高处福卡斯圆柱下、低声诉说着爱情的这两个人笑了，全不在意自己是坐在古罗马广场的头顶上。
 
 「你饿了吗？」海尔格问。
 
@@ -4082,7 +4076,7 @@ Far on the plain the Tiber hurried to the sea, golden when the sunshine fell on 
 
 阳光仿佛在流动，一道道阴影沿着丘冈缓缓移行。有时光柱成束地穿过天上航行的白云斜洒下来。地平线上，最远那道山梁背后，丰塔内（Fontane）泉边黑黢黢的桉树林探出头来，林梢之上腾起一层珍珠黄的薄霭，到傍晚它会愈积愈浓，漫满整个天空。
 
-远处的平原上，台伯河匆匆奔向大海，阳光落在河面上时它一片金黄，映着云影时又变成鱼腹般的银灰色。山丘上的雏菊宛如新落的雪；『osteria』（小酒馆）后面的田里，淡灰色的麦苗丝缎似的正在出土，两株扁桃树开满了浅粉色的花。
+远处的平原上，台伯河匆匆奔向大海，阳光落在河面上时它一片金黄，映着云影时又变成鱼腹般的银灰色。山丘上的雏菊宛如新落的雪；小酒馆（*osteria*）后面的田里，淡灰色的麦苗丝缎似的正在出土，两株扁桃树开满了浅粉色的花。
 
 ===Original===
 “Our last day in the Campagna,” said Helge. “It’s quite sad!”
@@ -4096,7 +4090,7 @@ Far on the plain the Tiber hurried to the sea, golden when the sunshine fell on 
 
 「下次再来就是了。」她说着吻了吻他，竭力不让自己也陷进伤感里去。
 
-「是啊。你想到过吗，珍妮——等我们再坐到这里，就不可能和现在分毫不差了？人一天天在变；再坐到这里时，我们已不是今日的我们。明年——明年春天——不就是这个春天吗？——到那时我们也不会是同样的我们。我们也许照样深爱着对方，只是爱法不会再和现在一模一样了。」
+「是啊。你想到过吗，珍妮——等我们再坐到这里，就不可能和现在分毫不差了？人一天天在变；再坐到这里时，我们已不是今日的我们。明年——明年春天——已不再是今年这个春天——到那时我们也不会是同样的我们。我们也许照样深爱着对方，只是爱法不会再和现在一模一样了。」
 
 ===Original===
 Jenny shivered: “A woman would never say that, Helge.”
@@ -4138,8 +4132,6 @@ He kissed her neck: “You are leaving tomorrow.…”
 
 「嘘，嘘，亲爱的。独自一人、满怀愁绪地度过了那么多个春天之后，我多想同我最亲爱的朋友一起去那里。」
 
----
-
 ===Original===
 They wandered hand in hand in the green Campagna—the haze had risen towards evening, and a slight breeze blew in their direction. From the road came the creaking of hay-carts, pulled by white oxen, and the tinkling of bells on the red harness of mules in front of blue vinecarts.
 
@@ -4150,11 +4142,9 @@ The wind chilled her like a bath, till her body felt like a cool rich leaf, and 
 ===Chinese===
 两人手牵着手在青翠的坎帕尼亚漫游——薄霭已随着暮色升腾起来，一阵微风朝他们迎面吹来。大路上传来干草车的吱呀声，车由白牛拉着；蓝色的葡萄车前头，骡子红色挽具上的铃铛叮当作响。
 
-珍妮温柔地望着这一切，在心里向这些她如此熟悉、如此珍爱的事物一一告别。她曾日复一日同他一起看惯了这些，自己却浑然不觉；此刻她忽然明白，这一切早已连同那些幸福日子的记忆一起，铭刻在她的心上了：这里有那道坡，坡上的短草一天天变得柔软青翠，贫瘠的泥土里开着忠实不变的雏菊；路旁是带刺的篱笆，灌木丛下是马蹄莲肥厚的绿叶；天空里云雀的啭鸣不绝，平原上那些『osteria』（小酒馆）里，数不清的六角手风琴为舞客们伴奏——那琴声有一种奇特的、玻璃似的音色，永远奏着同样几支短小的意大利曲子。为什么她此刻就必须撇下这一切呢？
+珍妮温柔地望着这一切，在心里向这些她如此熟悉、如此珍爱的事物一一告别。她曾日复一日同他一起看惯了这些，自己却浑然不觉；此刻她忽然明白，这一切早已连同那些幸福日子的记忆一起，铭刻在她的心上了：这里有那道坡，坡上的短草一天天变得柔软青翠，贫瘠的泥土里开着忠实不变的雏菊；路旁是带刺的篱笆，灌木丛下是马蹄莲肥厚的绿叶；天空里云雀的啭鸣不绝，平原上那些小酒馆（*osteria*）里，数不清的六角手风琴为舞客们伴奏——那琴声有一种奇特的、玻璃似的音色，永远奏着同样几支短小的意大利曲子。为什么她此刻就必须撇下这一切呢？
 
 风像一场冷水浴，浸得她浑身清凉，直到她觉得自己的身体就像一片凉爽丰润的叶子，渴望着把自己献给他。
-
----
 
 ===Original===
 They said goodbye for the last time at her door, and they could not part.
@@ -4188,8 +4178,6 @@ He kissed her: “I know. But I must not. Thank you for everything. Oh, Jenny, m
 
 他吻了吻她：「我知道。可我不能。谢谢你给我的一切。哦，珍妮，我的珍妮！晚安！谢谢你爱我！」
 
----
-
 ===Original===
 The tears streamed down her cheeks as she lay in bed. She tried to tell herself that there was no sense in crying like that, as if something were gone forever.
 
@@ -4212,7 +4200,7 @@ It was all so different from the southern spring, with its slow, sound breathing
 
 列车一路飞驰，掠过一块块红色花岗岩，那岩石仿佛是从山岭上生生撕下来的；岩块之间，深蓝色峡湾的粼粼波光不时炫目地闪入眼帘。云杉攀附在山坡上，午后的太阳照着它们微红的树干和墨绿发亮的针叶。大自然中的一切，经过融雪的沐浴，显得格外澄澈明净。阔叶树光秃秃的枝桠在稀薄的空气中轮廓分明，一道道细流沿着铁路淙淙作响。
 
-这一切与南方的春天多么不同——那春天的呼吸缓慢而无声，色彩柔和地交融在一起——她是那样想念它。此刻眼前锋锐鲜明的色彩，使她想起另一些春天，那时她心中充满渴望，渴求一种与她如今这份恬静幸福截然不同的欢乐。
+这一切与南方的春天多么不同——那春天的呼吸缓慢而沉稳，色彩柔和地交融在一起——她是那样想念它。此刻眼前锋锐鲜明的色彩，使她想起另一些春天，那时她心中充满渴望，渴求一种与她如今这份恬静幸福截然不同的欢乐。
 
 ===Original===
 Oh! for the spring out there, with the sprouting vegetation on the immense plain and the firm, severe lines of the encircling mountains, which man has robbed of their woods, to build stone-grey cities on the spurs and plant olive groves on the slopes. For thousands of years life has been teeming on the sides of the mountain, borne by it in patience, yet it raises its crown in eternal solitude and quiet towards heaven. Its proud outlines and subdued green and silvery grey colouring, the ancient cities and the slowly advancing spring—in spite of all that can be said of the tumultuous life of the south—make one’s own life run with a calmer, healthier beat, that meets the coming of spring with greater equanimity than here, where it comes in such mighty waves.
@@ -4222,7 +4210,7 @@ Oh, Helge! She longed to be out there with him. It was so far away, and so long 
 —You dear boy of mine—what are you doing now? I miss you so, and I want to be with you. I can scarcely believe that you are mine, and I can’t bear to be alone, longing for you, all this bright, long spring.—
 
 ===Chinese===
-啊，那边的春天！广袤的平原上草木萌发，四周群山线条坚凝严峻，山上的林木早被人类伐去，好让人们把石头灰色的城市筑在山嘴上，把橄榄林种在山坡上。几千年来，生命在山腰间熙熙攘攘，山峦以恒久的耐心承载着它，自己却朝着天空，在永恒的孤寂与安宁中昂起冠顶。那骄傲的轮廓，那沉静的绿色与银灰的色调，那古老的城池和徐徐推进的春天——尽管南方便有着人们所说的那种喧腾生活——却使人自己的生命以更平静、更健康的节律运行，以比这里从容得多的心境迎接春天的到来；而在这里，春天是挟着何等汹涌的波涛扑面而来的啊。
+啊，那边的春天！广袤的平原上草木萌发，四周群山线条坚凝严峻，山上的林木早被人类伐去，好让人们把石头灰色的城市筑在山嘴上，把橄榄林种在山坡上。几千年来，生命在山腰间熙熙攘攘，山峦以恒久的耐心承载着它，自己却朝着天空，在永恒的孤寂与安宁中昂起冠顶。那骄傲的轮廓，那沉静的绿色与银灰的色调，那古老的城池和徐徐推进的春天——尽管南方有着人们所说的那种喧腾生活——却使人自己的生命以更平静、更健康的节律运行，以比这里从容得多的心境迎接春天的到来；而在这里，春天是挟着何等汹涌的波涛扑面而来的啊。
 
 啊，海尔格（Helge）！她渴望和他一起待在那边。那是那么遥远，那一切又仿佛已是久远的事。其实还不到一个星期，却恍如一场梦，仿佛她根本不曾离开过。可她确实去过那里——不是在这里——见过、也感受过那白色的、凝霜的、宁静的冬天怎样节节退让，那干燥、凛冽的淡蓝色空气怎样在正午浸透雾气、颤悠悠地悬浮在大地上空。万物的轮廓或模糊或断裂，色彩却鲜明锋锐——可以说是赤裸裸的——直到夜晚来临，一切才在淡绿色、永不熄灭的光的天空下冻凝。
 
@@ -4518,7 +4506,7 @@ She had been uncommonly pretty; yet Jenny was convinced she was right in thinkin
 
 「那些话没有一丝一毫是真的。」珍妮生硬地说。
 
-「你们这些艺术家，日子过得真自在。」格拉姆太太叹了口气。「我真看不出海尔格还怎么作画——依我看，他信里除了写同您在坎帕尼亚（Campagna）东逛西逛，就没写过别的。」
+「你们这些艺术家，日子过得真自在。」格拉姆太太叹了口气。「我真看不出海尔格还怎么工作——依我看，他信里除了写同您在坎帕尼亚（Campagna）东逛西逛，就没写过别的。」
 
 「哦。」珍妮应了一声。听格拉姆太太谈起那边的事情，实在叫人难受。「我看格拉姆先生工作得很勤，人总得时不时歇上一天嘛。」
 
@@ -4734,8 +4722,6 @@ He laughed too. “Well, it was a stupid question, I admit. One would say I had 
 
 「我明白，对着你他自然会这样。再给我讲讲吧！哦，别露出那么吃惊的样子。我并不是要你把事情原原本本讲给我听。只消讲讲你自己和海尔格，讲讲你的作品——还有罗马。我是个上了年纪的人了。我想再体会一回，做艺术家——而且是自由的——是什么滋味。只为自己钟爱的唯一一件事而工作——年轻——恋爱着——而且幸福。」
 
----
-
 ===Original===
 He stayed for two hours. When he was ready to go and stood with his hat in his hand, he said in a low voice: “It is no use trying to hide from you the state of things at home. When we meet there, it would be better if we pretended not to have met before. I don’t wish Helge’s mother to know that I have made your acquaintance in this way﻿—for your sake, so as not to expose you to any disagreeable, malicious words from her. It is enough for her to know that I like somebody﻿—especially if it is a woman﻿—to turn her against them. You think it strange, I am sure, but you understand, don’t you?”
 
@@ -4878,8 +4864,6 @@ They heard retreating steps on the landing. Helge frowned.
 
 「不，」她吻住他的嘴，又把他的头扳下来，在他耳后的脖颈上再吻了一回。
 
----
-
 ===Original===
 After dinner, when they were having coffee and liqueurs, Jenny said suddenly: “I cannot get over this about Francesca.”
 
@@ -4977,8 +4961,6 @@ They kissed—and forgot to speak any more of Gert Gram.
 「是啊，」——珍妮偎依得离他更近些——「你父亲也许比你我所理解的更值得怜悯。」
 
 他们接了吻——便把格特·格拉姆（Gert Gram）忘在一旁，再没有谈起。
-
----
 
 ===Original===
 “Your people don’t know about it yet?” Helge asked.
@@ -5382,7 +5364,7 @@ He was right, she thought, and reproached herself for not being patient enough. 
 
 「我再没有比这更想要的了，可我们要是不参加他们的仲夏节出游，只会让家里更不痛快。」
 
-「我看得也不会比平常更糟到哪儿去。」她讥诮地说。
+「我看也不会比平常更糟到哪儿去。」她讥诮地说。
 
 「不，糟得多。看在我的份上，你就不能忍一忍吗？岂有此理，『你』又没有义务回回都夹在这漩涡当中，更用不着住在那儿、在那儿干活！」
 
@@ -5430,7 +5412,7 @@ The scent of jessamine was wafted from the old gardens that still remained.
 
 「碰头？——我是瞧见了那片景致，知道能画成一幅好画——如今不也画成了。」
 
-「是，是，画成了。这错处，不用说的，多半在父亲。唉，他讲起她来的那副腔调。」海尔格怒气直冒。「你听见他怎么跟阿戈特说的了——还有他今晚对你说的。『她』」——他模仿着父亲的腔调——「『对你什么话都没说』！记住，被他这么议论的，可是我们的母亲。」
+「是，是，画成了。这错处，不用说的，多半在父亲。唉，他讲起她来的那副腔调。」海尔格怒气直冒。「你听见他怎么跟阿戈特说的了——还有他今晚对你说的。『她』」——他模仿着父亲的腔调——「『不会对你怎么样』！记住，被他这么议论的，可是我们的母亲。」
 
 「我觉得你父亲对你母亲，比她对他体贴客气得多。」
 
@@ -5448,7 +5430,7 @@ The scent of jessamine was wafted from the old gardens that still remained.
 
 「我可怜的、亲爱的男孩。」
 
-「这也不全是母亲的错。人人都更喜欢父亲。你也一样——这很自然——我自己也是，可我明白她为什么会变成这样。她想在每个有心的人里头都占第一位，可从来占不到。可怜的母亲。」
+「这也不全是母亲的错。人人都更喜欢父亲。你也一样——这很自然——我自己也是，可我明白她为什么会变成这样。她想在每个人心里都占第一位，可从来占不到。可怜的母亲。」
 
 「我替她难过。」珍妮说，可她对格拉姆太太的心始终热不起来。他们穿过广场时，空气里饱含着叶与花的浓香。晴朗的夏夜里，树下长凳上低语声、絮语声喃喃不断。
 
@@ -5610,7 +5592,7 @@ Gram bowed his head as if to prolong the slight caress﻿—and without looking 
 
 「这些画，我已经许多年没给任何人看过，连自己也不曾翻看，可我一直想让你看看——说实在的，从我去你画室拜访你的那天起，我就有这个心愿了。你来这儿看海尔格（Helge）的那幅画像时，我本想问问你想不想看看它们；后来你一直在近旁作画，我心里也始终惦记着这件事。
 
-「想想也真奇怪，珍妮，我青年时代所有的梦想，竟都埋葬在这间小小的书房里。它们躺在那口保险柜里，就像坟墓里的尸体，而我自己，也成了一个死了的、被人遗忘的艺术家，还在人前走来走去。」
+「想想也真奇怪，珍妮，我青年时代所有的梦想，竟都埋葬在这间小小的办公室里。它们躺在那口保险柜里，就像坟墓里的尸体，而我自己，也成了一个死了的、被人遗忘的艺术家，还在人前走来走去。」
 
 珍妮没有作声。格拉姆有时用的字眼未免过于伤感，她想，尽管她明白，支配这些字眼的那份苦涩感情是千真万确的。她一时冲动，俯下身去，抚了抚他灰白的头发。
 
@@ -5864,8 +5846,6 @@ When they got down in the street Mrs. Gram was gone.
 
 「我们坐电车吧，格特；不早了。」她说，忽又动起气来：「唉，这一切必须到此为止——哪怕只是为了海尔格。」
 
----
-
 ===Original===
 Mrs. Gram opened the door. Gert Gram ventured an explanation; Jenny looked frankly into the angry eyes of his wife: “I am sorry Helge is out for the evening. Do you think he will be home early?”
 
@@ -5883,8 +5863,6 @@ Mrs. Gram opened the door. Gert Gram ventured an explanation; Jenny looked fran
 「哦，没关系的。」珍妮说。
 
 「我不记得听人说起过海尔格今晚要出门。」格拉姆说。
-
----
 
 ===Original===
 “Fancy your coming without any needlework,” said Mrs. Gram, when they were sitting in the drawing-room after supper. “You are always so industrious.”
@@ -6132,7 +6110,7 @@ She threw herself down on his knee and sobbed: "Let me go away for a time. I wan
 ===Chinese===
 她扑倒在他的膝上，抽泣道：「让我离开一阵子吧。我想上山去。我必须找回我自己。我要做『你的』珍妮，像在罗马时那样。我『真的』想要那样，海尔格，可我现在心乱极了。等我恢复过来，我就写信叫你来，我会重新做你一个人的珍妮——只属于你。」
 
-「我是我母亲的儿子，」海尔格平静地说。「我们母子已经疏远了。你就不能让我相信，我是你在这个世界上的一切，是唯一的男人，胜过其他一切吗？——胜过你的工作和你的朋友们，我总觉得你属于他们，胜过属于我——正像你在我所属的那些人中间，感到自己是个外人一样。」
+「我是我母亲的儿子，」海尔格平静地说。「我们彼此已经疏远了。你就不能让我相信，我是你在这个世界上的一切，是唯一的男人，胜过其他一切吗？——胜过你的工作和你的朋友们，我总觉得你属于他们，胜过属于我——正像你在我所属的那些人中间，感到自己是个外人一样。」
 
 「对你父亲，我并不觉得是外人。」
 
@@ -6217,8 +6195,6 @@ Helge touched her hair lightly, and left.
 「我现在说不出，」她痛苦地低语。
 
 海尔格轻轻碰了碰她的头发，走了。
-
----
 
 ===Original===
 Jenny remained on the sofa crying long and bitterly—her mind a perfect blank. Tired with crying, and worn out after all these months of petty, racking humiliation and quarrels, she felt her heart empty and cold. Helge was probably right.
@@ -6550,7 +6526,7 @@ Jenny sat silent for a second, then said: “Tell me about Cesca.”
 
 ===Chinese===
 
-珍妮笑了。贡纳尔在门口走来走去。
+珍妮笑了。贡纳尔在屋里走来走去。
 
 「我想耶里尔德（Hjerrild）眼下正在写一本关于『斯芬克斯』的书。碰巧，我从前也认识那位女士。事情还没有闹到那样的地步，叫我动手揍她、脏了自己的手，可我对她也曾用情不浅，发现她的欺骗时，心里相当不好受。你看，我已经把它慢慢熬过去了。我认为，没有什么事情是人不能靠自己的努力、随着时间慢慢挺过去的。」
 
@@ -6686,7 +6662,7 @@ Jenny sipped at her drink, and was on the point of saying something when she che
 
 ===Chinese===
 
-「我知道是对的。从我还是个小伙子、上工人学院那阵子起，我对女人就见得够多了。我记得英语班里有一个姑娘；她想学会英语，好去同外国军舰上的水手说话。姑娘们唯一算得上正经的目标，就是到英国或美洲去寻个差事。我们男孩子用功，是因为我们想学点东西、做做脑力体操，想把在学校里学到的功课尽量补足。姑娘们呢，读小说。
+「我知道是对的。从我还是个小伙子、上工人学院那阵子起，我对女人就见得够多了。我记得英语班里有一个姑娘；她想学会英语，好去同外国军舰上的水手说话。姑娘们唯一算得上正经的目标，就是到英国或美国去寻个差事。我们男孩子用功，是因为我们想学点东西、做做脑力体操，想把在学校里学到的功课尽量补足。姑娘们呢，读小说。
 
 「就拿社会主义来说吧。你以为有哪个女人懂得它究竟意味着什么吗——除非她有个丈夫教会了她看问题？你试着向一个女人解释解释看：为什么社会必须进步到这样的地步，让每一个出生的孩子都有机会发展他的才能——如果他真有才能——并且自由而美丽地过他的一生——如果他受得了自由、也有美感的话。女人们以为，自由就是不干活儿、行为不受任何拘束。美感她们是一点儿也没有的；她们只想把自己穿戴得再丑陋不过、再昂贵不过，只因为那是时兴的样子。瞧瞧她们布置的那些家吧。越有钱，越难看。只要有哪样时兴的东西——不管多么丑、多么不成体统——只要她们买得起，哪一样不采用？你无法否认。
 
@@ -6837,7 +6813,7 @@ Jenny moved the flowers to her writing-table and began to arrange them:
 
 “Don’t you think it quite natural that a disappointment like yours should take some time to get over? Your exhibition is a success, and has been well spoken of in the papers. Don’t you think that is enough to make you want to work again? You have got a bid for the Aventine picture already﻿—are you going to accept it?”
 ===Chinese===
-「海尔格又工作起来了，我很高兴。他夏天没画出多少东西。」
+「海尔格又工作起来了，我很高兴。他夏天没做出多少东西。」
 
 「你夏天不也一样吗，亲爱的。」
 
@@ -7127,8 +7103,6 @@ She was quiet for a little, then suddenly drew him close to her for a second, br
 
 「谢谢你。上帝保佑你，珍妮。」
 
----
-
 ===Original===
 When he was gone she paced up and down the floor, shivering without knowing why. In her heart she felt a certain pleasure in remembering his words when he was on his knees before her. She had always looked upon Gert as a weak man, as one who had suffered himself to be dragged down and been trodden upon as those who are down always will be. And now he had suddenly revealed himself to her as possessing a great fortitude of soul, and a being rich enough and willing to help, while she was bewildered, distracted, and sick with longing in her inmost heart behind the shield of opinions and thoughts which she had made for herself.
 
@@ -7316,7 +7290,7 @@ She ran up the stairs—those dreadful iron steps that echoed their movements wh
 She hurried along the corridor and gave the usual three knocks at his door. Gram opened it. He put his arm round her, and locked the door with his other hand as they kissed. Over his shoulder she could see the flowers on the little table, with wine and foreign fruits in a crystal bowl. There was a slight mist of cigarette smoke in the room, and she knew that he had been sitting there since four o’clock waiting for her.
 
 ===Chinese===
-五月一个晴朗无风的下午，临近傍晚，城市黑沉沉的街区上空浮着一层薄霾；光秃秃的墙壁在阳光下泛出红黄色，工厂的烟囱则是一色制服似的深棕。大大小小的房屋、高高低低的屋顶，衬在灰紫色的天幕前显出轮廓，那空气里饱含着尘埃、煤烟和水汽。一堵红墙边有棵小树，绽出淡黄嫩绿的小叶子，在阳光下半透明。
+五月一个晴朗无风的下午，临近傍晚，城市黑沉沉的街区上空浮着一层薄霾；光秃秃的墙壁在阳光下泛出红黄色，工厂的烟囱则呈肝褐似的深棕。大大小小的房屋、高高低低的屋顶，衬在灰紫色的天幕前显出轮廓，那空气里饱含着尘埃、煤烟和水汽。一堵红墙边有棵小树，绽出淡黄嫩绿的小叶子，在阳光下半透明。
 
 工棚木板墙上的霉斑绿得鲜亮，厂房墙上的烟垢有些地方乌黑如漆，有些地方又仿佛覆着一层薄薄的、闪亮的银膜。
 
@@ -7326,7 +7300,7 @@ She hurried along the corridor and gave the usual three knocks at his door. Gram
 
 她奔上楼梯——那道可怕的铁楼梯，冬夜里他们从他房里蹑手蹑脚溜下去时，脚步声在梯级间回响。光秃秃的墙壁仿佛永远存着阴冷生湿的空气。
 
-她匆匆走过走廊，照例在门上敲了三下。格拉姆开了门。他一只胳膊搂住她，另一只手顺势锁上门，两人接了吻。越过他的肩头，她看得见小桌上的花，还有水晶钵里的酒和外国水果。屋里浮着一层淡淡的纸烟烟雾，她知道，他从四点钟起就坐在那里等她了。
+她匆匆走过走廊，照例在门上敲了三下。格拉姆开了门。他一只胳膊搂住她，另一只手顺势锁上门，两人接了吻。越过他的肩头，她看得见小桌上的花，还有酒，以及水晶钵里的外国水果。屋里浮着一层淡淡的纸烟烟雾，她知道，他从四点钟起就坐在那里等她了。
 
 ===Original===
 “I could not come before,” she whispered. “I was so sorry to let you wait.” When he released her she went to the table, bending over the flowers. “I will take two and make myself nice, may I? I am getting so spoilt since I have come to you, Gert.” She stretched out her hands to him.
@@ -7458,8 +7432,6 @@ When he came back she was lying with her eyes wide open, but she closed them und
 
 他回来时，她正睁着眼睛躺着，但在他那有分寸的爱抚下闭上了眼，微微含笑；随后她搂住他的脖子，紧紧贴着他。他惯用的那股淡淡的紫罗兰香水味，温和而好闻。他用探询的目光把她扶起来时，她轻轻点了点头。他想说什么，她却用手掩住他的嘴，随即吻他，叫他开不了口。
 
----
-
 ===Original===
 He saw her to the car. She remained an instant standing on the platform, looking after him as he walked down the street in the blue light of a May night. Then she went in and sat down.
 
@@ -7530,8 +7502,6 @@ And now she was sitting here only wishing for it to end, planning a journey abro
 
 而如今她坐在这里，一心只盼这一切了结，盘算着出趟远门，好逃离这一切。她已接受邀请，要同切斯卡（Cesca）到特格内比（Tegneby）去小住，为这场决裂做铺垫。格特眼下独自一人，这倒好些——倘若她能趁现在了结他们之间的这份生活，她总算还能为他做一点好事。
 
----
-
 ===Original===
 Two young women were sitting opposite her. They were probably not older than she, but stupefied by a few years of marriage. Three or four years ago they had no doubt been a couple of neat office girls, who dressed attractively and sported with their admirers in Nordmarken. She knew the face of one of them, now she thought of it; she had seen her at Hakloa one Easter. Jenny had noticed her then because she was such a good ski-runner and looked so brisk and smart in her sport-suit. In a way she was not badly dressed now either; her walking habit was fashionable enough, but did not fit. The figure had no firmness; she was well covered, and at the same time the shoulders and hips were angular. The face under a big hat with ostrich feathers was old, with bad teeth, and furrows round the mouth. She was talking, and her friend listened interestedly, sitting there heavily and painfully *enceinte*, with knees apart and her hands in a colossal muff. The face was originally pretty, but fat and red, and with a treble chin.
 
@@ -7540,9 +7510,9 @@ Two young women were sitting opposite her. They were probably not older than she
 “I quite believe it.”
 
 ===Chinese===
-她对面上坐着两个少妇，年纪多半不比她大，却被几年的婚姻磨得木然了。三四年前，她们无疑还是一对齐整的办公室姑娘，穿得惹眼，同各自的仰慕者在诺德马克恩（Nordmarken）嬉游取乐。其中一个的脸她认得——这会儿想起来了；有一年复活节，她在哈克洛阿（Hakloa）见过她。珍妮那时注意到她，是因为她滑雪滑得那样好，一身运动装显得那样轻快俏利。平心而论，她如今的穿着也不算差；那身出门的裙服够时髦的了，只是不合身。身段没了骨架子；她养得肉厚体丰，肩膀和胯却又见棱见角。缀着鸵鸟羽毛的大帽子底下，那张脸显老了，牙齿坏了，嘴四周起了褶子。她正说得起劲；她的朋友饶有兴味地听着，坐在那里，笨重而辛苦地『怀着身孕』，双膝分开，两只手插在一只硕大无朋的皮手筒里。那张脸原本生得俊，如今却胖得发红，还叠出了三层下巴。
+她对面坐着两个少妇，年纪多半不比她大，却被几年的婚姻磨得木然了。三四年前，她们无疑还是一对齐整的办公室姑娘，穿得惹眼，同各自的仰慕者在诺德马克恩（Nordmarken）嬉游取乐。其中一个的脸她认得——这会儿想起来了；有一年复活节，她在哈克洛阿（Hakloa）见过她。珍妮那时注意到她，是因为她滑雪滑得那样好，一身运动装显得那样轻快俏利。平心而论，她如今的穿着也不算差；那身出门的裙服够时髦的了，只是不合身。身段没了骨架子；她养得肉厚体丰，肩膀和胯却又见棱见角。缀着鸵鸟羽毛的大帽子底下，那张脸显老了，牙齿坏了，嘴四周起了褶子。她正说得起劲；她的朋友饶有兴味地听着，坐在那里，笨重而辛苦地怀着身孕（*enceinte*），双膝分开，两只手插在一只硕大无朋的皮手筒里。那张脸原本生得俊，如今却胖得发红，还叠出了三层下巴。
 
-「我只好把奶酪锁进餐具柜；一搁进厨房，第二天就只剩一层皮了——那么大一块格吕耶尔（Gruyère）奶酪，花了将近三『克朗』呢。」
+「我只好把奶酪锁进餐具柜；一搁进厨房，第二天就只剩一层皮了——那么大一块格吕耶尔（Gruyère）奶酪，花了将近三克朗呢。」
 
 「我信。」
 
@@ -7571,8 +7541,6 @@ But there was happiness all the same in not being content, in refusing to put up
 她们做姑娘的时候，也一样渴望过爱情——她们的爱情理想，是一个体面挺拔、位子稳当的小伙子，能把她们从办公室或铺子里的单调营生里带走，安顿进一个小家庭；三间屋子摆得下她们全部家当，还可以摊开一幅幅绣着玫瑰和风铃草的针线活——那是她们做着姑娘家的爱情白日梦时一针一线绣成的。如今她们带着居高临下的神气笑那些梦；对还在做梦的人，她们能快慰地宣告：现实完全是另一回事。她们乐意跻身于深谙个中真味的行家之列——而且她们多半心满意足。
 
 可是，不知足里也自有幸福在：不肯将就，不肯在生活端上不值钱的玩意儿时还要感恩图报；宁可说：我相信我的梦；凡不是我认定要得的东西，我一概不叫它幸福，而我深信它存在。倘若它终究归不了我，那是我自己的过错；因为我做了愚拙童女中的一个，不曾儆醒等候新郎；而聪明的童女必得见他，必欢欢喜喜地随他进去。
-
----
 
 ===Original===
 When Jenny came home she saw there was a light in her mother’s room, so she went in to tell her about the party at Ahlström’s studio, and how Heggen was. Ingeborg and Bodil slept farther down in the room, with their black plaits across the pillows. Jenny felt no compunction at standing there telling falsehoods to her mother. She had always done it from the time she was a schoolgirl and used to tell merry tales about the children’s parties, where she had in reality been sitting alone, watching the others dance—an unhappy and lonely little girl who could not dance or talk of anything that the boys cared for.
@@ -7670,7 +7638,7 @@ She spilt the water when she poured some in the basin, and she felt unsteady on 
 
 她的心跳得没有规律，一阵阵热浪掠过全身，直到她通身汗津津的。她凭窗望去的那片景致——泛灰的田野、园中色调轻柔的花坛、衬着苍白夏空的深色树木——在她眼前回旋扭动，房间仿佛也在打转。一股威士忌和利口酒的气味涌上喉头。真难受！
 
-往脸盆里倒水时她洒了出来，脚下也站不稳。『我的珍妮』（Jenny mia），这可真不像话。这点量都经不住，你眼看就要完啦，我的姑娘。搁在从前，翻倍的量你也扛得住。
+往脸盆里倒水时她洒了出来，脚下也站不稳。「我的珍妮」（*Jenny mia*），这可真不像话。这点量都经不住，你眼看就要完啦，我的姑娘。搁在从前，翻倍的量你也扛得住。
 
 ===Original===
 She bathed her face and her hands for a while, keeping her wrists under water; then she pulled off her clothes and squeezed the full sponge over her body. She was wondering if Cesca and Gunnar had noticed it; she had not realized it herself till she got to her room; a good thing the Colonel and Borghild had not been there.
@@ -7684,7 +7652,7 @@ Anyhow, it had passed off now, and, feeling limp and cold and sleepy, she went t
 
 洗过之后她觉得好受了些，穿上睡衣，又到窗边坐下。她的思绪纷乱地游荡着，浮起切斯卡和贡纳尔谈话的零碎片断；可是突然间，她清醒得毫无睡意，带着一种鲜明的惊愕意识到：自己方才是醉了。她从来没有过这样的体验；从前哪怕喝下不少葡萄酒，她也几乎觉察不出酒意。
 
-不管怎样，酒劲此刻总算过去了；她浑身酥软、发冷、犯困，便到大床上躺下。倘若明天早上顶着一颗宿醉的『脑袋』醒来——那倒会是桩新体验。
+不管怎样，酒劲此刻总算过去了；她浑身酥软、发冷、犯困，便到大床上躺下。倘若明天早上顶着一颗宿醉的「脑袋」醒来——那倒会是桩新体验。
 
 ===Original===
 She had scarcely settled down in the bed and closed her eyes when the disagreeable heat again stole over her, plunging her whole body in a bath of perspiration. The bed seemed to rock under her like a ship in a storm, and she felt seasick. Lying perfectly still, she tried to overcome the nausea, telling herself: I will not, I will not, but it was no good. Her mouth filled with water, and she had scarcely time to get up before she was overcome with sickness.
@@ -7754,8 +7722,6 @@ But if it were true. …
 
 可要是这是真的。……
 
----
-
 ===Original===
 When Jenny at last sank into a heavy and dreamless sleep it was almost daylight, but when she awoke again with a shock, it was not much lighter. The sky was a little more yellow above the garden trees, and the birds were chirping sleepily. She was instantly wide awake, and the same thoughts returned; she would hardly get any more sleep that night, and she resigned herself to thinking them over and over again.
 
@@ -7780,7 +7746,7 @@ But there was something else﻿—Jenny felt it distinctly﻿—that Cesca did n
 
 ===Chinese===
 
-赫根（Heggen）已经走了；上校和博尔希尔德（Borghild）回来过一趟，又出门到弗朗切斯卡（Francesca）一位出嫁的姐姐家做客去了。家里只剩珍妮（Jenny）和切斯卡（Cesca）两个人，她们彼此做伴，却各人沉在各人的心事里。
+赫根（Heggen）已经走了；上校和博格希尔德（Borghild）回来过一趟，又出门到弗朗切斯卡（Francesca）一位出嫁的姐姐家做客去了。家里只剩珍妮（Jenny）和切斯卡（Cesca）两个人，她们彼此做伴，却各人沉在各人的心事里。
 
 如今珍妮已确信自己怀了孕，可她还无法真正领会这一切意味着什么；每想试着思考将来，她的想象便停滞不动。总的说来，她现在的心境，比最初那几个绝望的星期里要好些——那时她焦灼地等着，只盼自己的疑心到头来是一场虚惊。
 
@@ -7791,8 +7757,6 @@ But there was something else﻿—Jenny felt it distinctly﻿—that Cesca did n
 切斯卡婚后这头一年日子过得很艰难；家里闹过严重的经济困窘。她显得那么瘦小、那么委顿。晚间，她常一连好几个钟头坐在珍妮床上，向她倾诉持家的一切烦恼。斯德哥尔摩（Stockholm）样样东西都贵，便宜的伙食又坏，尤其是一个人还没学会做饭的时候。家务事对一个像她那样以愚蠢方式被养大的人来说，处处都是难关，而最糟的是这些活儿没完没了，做了一遍又一遍。房子好不容易打扫完，转眼又是一塌糊涂；一顿饭刚做罢，洗碗的活儿跟着就来了——就这样无止无休：做饭，弄脏盘碟，再洗刷。伦纳特（Lennart）想帮她，可他同她一样笨手笨脚、一样不切实际。再说，她还替他操心。纪念碑的委托终究还是给了别人；人家从来不赏识他，可他明明那样有天赋，只是无论作为一个人还是作为艺术家，都太高傲了。这也是没法子的事——她也无意要他变成另一种样子。春天他生了一场大病，猩红热、肺炎外加后续的并发症，在床上躺了两个月——对切斯卡来说，那是一段极难熬的日子。
 
 可还有别的事——珍妮分明觉察得到——是切斯卡没有告诉她的；而她也知道，自己如今再也做不成从前那样的切斯卡的知心人了。她不再有那颗宁静的心、那副敞开的心怀，随时准备承接他人的愁苦、给人以安慰；想到自己再也帮不上忙了，她心里便觉得难受。
-
----
 
 ===Original===
 
@@ -7833,8 +7797,6 @@ Later, when Francesca had had something to eat and they were having a cup of tea
 「他妻子跟他一起来了吗？」珍妮问。
 
 「没有；他们已经离婚了。我在报上看到，他们的小男孩春天没了。我很替她难过。」——切斯卡说罢，便谈起别的事情来。
-
----
 
 ===Original===
 
@@ -8024,7 +7986,7 @@ Jenny could not say a word. “I understand that he cannot forget it and perhaps
 
 「你想不到我曾经多么绝望。可我天生就是这样的人，没有法子。晚间我们同别的艺术家一起出去，我看得出他心境不佳；他什么也不说，可我看得出，他以为我在同他们调情。这也许是真的，因为偶尔能在外面吃上一顿饭，暂且不用做饭洗碗，不必提心吊胆怕把饭菜做坏了——伦纳特横竖还得把它吃下去，我们可扔不起——我就会来了兴致。有时候，不必单独同伦纳特相对，我也暗自庆幸，尽管我喜欢他、他也喜欢我——我知道他喜欢我。我若问起这个，他就说：『你自己清楚得很。』还古怪地微微一笑；可他不信任我，因为我不能用感官去爱，却又喜欢调情。有一回他说，我对爱情究竟是什么毫无概念，那是他的过错，没能把它在我身上唤醒，不过将来大概会有另一个男人做得到。啊，上帝，我哭得多么伤心！
 
-「你知道，我们穷得厉害。今年春天，亏得贡纳尔设法把我的那幅静物画卖掉了——就是三年前我送去展览的那幅。卖得三百克朗（kroner），我们靠它过了好几个月；可伦纳特不愿意花我挣来的钱。我们既然彼此喜欢，这有什么两样，我不明白；可他总说些什么是他把我拖进了苦海，等等。当然，我们也欠着债，所以我想写信向父亲要几百块，他不肯。我觉得这真是可笑。博尔希尔德和海尔加（Helga）这些年不是住在家里就是住在国外，要什么有什么；而我呢，自从成年以来，就一直靠母亲留给我的那一点钱省吃俭用地撑着，因为自从我解除同卡森（Kaasen）的婚约、家里又为了我和汉斯的事说三道四以后，父亲对我说过那样的话，我就不愿再从他手里拿任何东西了。父亲后来承认我是对的。卡森和家里那些人想逼我嫁给他，实在卑鄙——他哄我订婚的时候，我才十七岁，不懂得婚姻除了傻丫头小说里写的那一套，还能意味着别的什么。等我开始明白过来，我就知道，我宁可自杀也不嫁给他。倘若他们真逼成了，我也要叫他们好看的：纯粹出于赌气，我能找多少情人就找多少，好出这口气，报复他们。如今爸爸明白了，他说我要钱，随时都给。
+「你知道，我们穷得厉害。今年春天，亏得贡纳尔设法把我的那幅静物画卖掉了——就是三年前我送去展览的那幅。卖得三百克朗（kroner），我们靠它过了好几个月；可伦纳特不愿意花我挣来的钱。我们既然彼此喜欢，这有什么两样，我不明白；可他总说些什么是他把我拖进了苦海，等等。当然，我们也欠着债，所以我想写信向父亲要几百块，他不肯。我觉得这真是可笑。博格希尔德和海尔加（Helga）这些年不是住在家里就是住在国外，要什么有什么；而我呢，自从成年以来，就一直靠母亲留给我的那一点钱省吃俭用地撑着，因为自从我解除同卡森（Kaasen）的婚约、家里又为了我和汉斯的事说三道四以后，父亲对我说过那样的话，我就不愿再从他手里拿任何东西了。父亲后来承认我是对的。卡森和家里那些人想逼我嫁给他，实在卑鄙——他哄我订婚的时候，我才十七岁，不懂得婚姻除了傻丫头小说里写的那一套，还能意味着别的什么。等我开始明白过来，我就知道，我宁可自杀也不嫁给他。倘若他们真逼成了，我也要叫他们好看的：纯粹出于赌气，我能找多少情人就找多少，好出这口气，报复他们。如今爸爸明白了，他说我要钱，随时都给。
 
 「伦纳特病后身子很虚弱，医生说他必须到乡下去——我自己也疲乏不堪、劳累过度了，于是我说，我该出去换换空气、歇息歇息，因为我快有孩子了。我得了他的许可，写信向爸爸要钱。钱到了手，我们就去了韦姆兰（Wärmland），度过一段美好的时光。伦纳特渐渐好起来，身子硬朗了，我也重新拿起画笔。等他明白我其实并没有身孕，他问我是不是弄错了，我告诉他是我骗了他，因为我不想对他撒谎。可他为此生我的气，我看得出，他并不怎么相信我。倘若他懂得我的天性，你不觉得他会相信我吗？」
 
@@ -8110,7 +8072,7 @@ Then, standing by the bed, she said: “Won’t you come through Stockholm when 
 
 ===Chinese===
 
-随后，她站在床边说：「今年秋天你出国的时候，能不能取道斯德哥尔摩？请你一定要来！可以住在我们家里。父亲要给我一千克朗，因为博尔希尔德去巴黎旅行，他也要给她同样一笔。」
+随后，她站在床边说：「今年秋天你出国的时候，能不能取道斯德哥尔摩？请你一定要来！可以住在我们家里。父亲要给我一千克朗，因为博格希尔德去巴黎旅行，他也要给她同样一笔。」
 
 「谢谢你，我很愿意来，可我还没定下来自己要做什么。」
 
@@ -8405,8 +8367,6 @@ But she regretted her words already, and said hurriedly:
 可她已经后悔了，急忙说：
 
 「是呀，我的工作——我的艺术。」
-
----
 
 ===Original===
 
@@ -8780,7 +8740,7 @@ Heggen ate with excellent appetite, talking all the while. He was delighted with
 
 ===Chinese===
 
-赫根胃口极好地吃着，嘴上一直说个不停。他对柏林赞不绝口；他曾住在工人区——莫阿比特（Moabit）——谈起社会民主党人和军队来同样热情洋溢，因为「这里面有某种宏大而富于男子气概的东西，而且两者互相激发」。他参观过几家大工厂，也考察过夜生活，结识了一位正在蜜月旅行中的挪威工程师，还有一对带着两个可爱女儿的挪威夫妇——两位小姐正巴不得凑近看看一点点堕落勾当。他们去过 National、Riche，还去了 Amorsaale，太太小姐们尽兴极了。
+赫根胃口极好地吃着，嘴上一直说个不停。他对柏林赞不绝口；他曾住在工人区——莫阿比特（Moabit）——谈起社会民主党人和军队来同样热情洋溢，因为「这里面有某种宏大而富于男子气概的东西，而且两者互相激发」。他参观过几家大工厂，也考察过夜生活，结识了一位正在蜜月旅行中的挪威工程师，还有一对带着两个可爱女儿的挪威夫妇——两位小姐正巴不得凑近看看一点点堕落勾当。他们去过民族咖啡馆（National）、里什（Riche），还去了阿莫尔舞厅（Amorsaale），太太小姐们尽兴极了。
 
 「不过恐怕我把她们得罪了——有一天夜里很晚了，我竟请保尔森小姐（Miss Paulsen）陪我回家。」
 
@@ -8836,7 +8796,7 @@ Jenny bent her head.
 
 ===Chinese===
 
-「那边有博物馆可看，还有别的消遣——时不时也有人作伴。反正你也不爱去 National。来吧，就当换换空气，好不好？你在这儿一定闷死了。」
+「那边有博物馆可看，还有别的消遣——时不时也有人作伴。反正你也不爱去民族咖啡馆。来吧，就当换换空气，好不好？你在这儿一定闷死了。」
 
 「哦，不行，贡纳尔——我现在去不了，你是明白的。」
 
@@ -8918,7 +8878,7 @@ Standing so, she began to tell him all about it. Once she looked up at his face;
 
 ===Chinese===
 
-「唉，你是知道的，珍妮，他那个人不值得留下后代——无论如何不值得由你替他生。我近来在报上看到，他得了博士学位。唉，本来兴许会更糟——我原先还担心。……
+「唉，你是知道的，珍妮，他那个人不值得留下后代——无论如何不值得由你替他生。我近来在报上看到，他得了博士学位。唉，本来兴许会更糟——我原先还担心……」
 
 「是他父亲。」她突然说。
 
@@ -8927,8 +8887,6 @@ Standing so, she began to tell him all about it. Once she looked up at his face;
 就这样站着，她开始把一切讲给他听。有一回她抬头看他的脸；那脸苍白憔悴；她又哭了起来。她停下来时，他托起她的头，望着她：
 
 「我的上帝，珍妮——你必定受了多少苦啊！我简直无法想象。」
-
----
 
 ===Original===
 
@@ -8949,8 +8907,6 @@ They walked back to the village in silence.
 「我差不多已经不想了。」她疲惫地说。
 
 「哦，这太可怕了！」他脱口喊道，激烈得让她猛地站住了。「偏偏总是你们中间最好的那些人摊上这种事，而你们要熬过些什么，我们全然不知。太可怕了！」
-
----
 
 ===Original===
 
@@ -9144,8 +9100,6 @@ She had begun a picture of the beach with red and blue children on the white san
 
 她动手起过一张画，画的是海滩，白色的沙滩上有着红衣蓝衣的孩子。有几位心怀怜悯的太太来看这张画，想借此同她结识：「画得真好！」可她自己不喜欢这张草图，既无意把它画完，也无意再起一张新的。
 
----
-
 ===Original===
 
 Then one day the hotel closed up again, the sea was stormy, and summer had gone.
@@ -9172,11 +9126,11 @@ The book fell open by itself at Lorenzo di Medici’s carnival song, where a fol
 
 ===Chinese===
 
-一天晚上，她把赫根（Heggen）的书从书箱里取了出来。其中有一本是诗集——*Fiori della Poesia Italiana*——旅游版，皮面装帧。她一页页翻着，想看看自己的意大利语是不是已经忘了个精光。
+一天晚上，她把赫根（Heggen）的书从书箱里取了出来。其中有一本是诗集——《意大利诗选》（*Fiori della Poesia Italiana*）——旅游版，皮面装帧。她一页页翻着，想看看自己的意大利语是不是已经忘了个精光。
 
 书页自行摊开在洛伦佐·迪·美第奇（Lorenzo di Medici）的狂欢节歌那一篇，里面夹着一张折起的纸，上面是贡纳尔的笔迹：
 
-「**亲爱的妈妈**——现在我可以告诉你了：我已平安抵达意大利，一切都好，而且」——纸的其余部分密密写满了要记的生词。动词旁边他抄下了各种变位；那哀艳动人的诗行一路的页边空白上，也挤得满满的全是批注：*Quant'è bella giovenezza, che se fugge tuttavia*（青春何等美好，却偏偏一去不回）。
+「亲爱的妈妈——现在我可以告诉你了：我已平安抵达意大利，一切都好，而且」——纸的其余部分密密写满了要记的生词。动词旁边他抄下了各种变位；那哀艳动人的诗行一路的页边空白上，也挤得满满的全是批注：「青春何等美好，却偏偏一去不回」（*Quant’è bella giovenezza, che se fugge tuttavia*）。
 
 ===Original===
 
@@ -9188,7 +9142,7 @@ It was as if he had sent her a message more intimate than any of his letters. Yo
 
 ===Chinese===
 
-连最寻常的词他也抄了下来。贡纳尔多半是刚到意大利、对这门语言还一窍不通时，就试着硬读这本书了。扉页上写着「G. Heggen, Firenze, 1903」——格·赫根，佛罗伦萨，1903年——那还是在她认识他之前。
+连最寻常的词他也抄了下来。贡纳尔多半是刚到意大利、对这门语言还一窍不通时，就试着硬读这本书了。扉页上写着「格·赫根，佛罗伦萨，1903年」（*G. Heggen, Firenze, 1903*）——那还是在她认识他之前。
 
 她开始东一处西一处地读。那是莱奥帕尔迪（Leopardi）的《致意大利》，贡纳尔曾对它倾倒不已。她把这首诗读了。页边空白处写满了批注，还有斑斑的墨渍。
 
@@ -9300,7 +9254,7 @@ One or two people in the company smiled. Heggen and Miss Winge lived next door t
 The landlord came up once more to the company, urgently soliciting their departure; the two waiters put out the gas at the farther end of the room and stood waiting by the table, so there was nothing else to be done but pay and leave the place.
 
 ===Chinese===
-席间有一两个人笑了。赫根和温格小姐同住一栋房子的顶层，两家门挨着门，那房子就在巴布伊诺（Babuino）街和科尔索（Corso）大街之间的某个地方；因此两人关系亲密，在大家看来是顺理成章的事。至于舒林小姐，她曾嫁给一位挪威作家，可过了大约一年美满的婚姻生活之后，便丢下丈夫和孩子出走了，用娘家的姓、顶着『小姐』的名头闯荡世界，自称艺术家。
+席间有一两个人笑了。赫根和温格小姐同住一栋房子的顶层，两家门挨着门，那房子就在巴布伊诺（Babuino）街和科尔索（Corso）大街之间的某个地方；因此两人关系亲密，在大家看来是顺理成章的事。至于舒林小姐，她曾嫁给一位挪威作家，可过了大约一年美满的婚姻生活之后，便丢下丈夫和孩子出走了，用娘家的姓、顶着「小姐」的名头闯荡世界，自称艺术家。
 
 店主人又一次走到这伙人跟前，急切地催他们动身；两个侍者已把店堂最里头的煤气灯熄了，站在桌边等着，所以别无他法，只好付账走人。
 
@@ -9408,7 +9362,7 @@ He walked on in silence.
 
 他一声不响地继续走。
 
-「不——要是你自己没有一点意志，那就值得费这个心了。」过了片刻，他说。
+「不错——要是你自己没有一点意志，那就不值得。」过了片刻，他说。
 
 ===Original===
 “Will”—imitating him.
@@ -9884,7 +9838,7 @@ Heggen turned the leaves slowly. Jenny was sitting in the sofa again. He looked 
 
 「我做过那么多打算。南下过来的路上，那些打算又全都回到了我心里。我原打定主意，夏天带他住在巴伐利亚（Bavaria），因为我怕海边的空气对他太猛。他要躺在苹果树下的婴儿车里，我在一旁作画。世界上没有一个我能去的地方，是我不曾在梦里带孩子去过的。趁他还在的时候，世上一切美好漂亮的东西，我没有一样不曾想着要让他学、让他看。我的东西，没有一样不曾也是他的。我常把他裹在我那条红毯子里。你现在画我穿的这条黑裙子，是我重新下床后在瓦尔内明德（Warnemünde）做的，我特意叫人裁成便于给他喂奶的样式。
 
-「我无法工作，因为我满心满脑全是他——对他的渴念使我浑身瘫软。夜里我搂着枕头呜咽，哭我的小宝宝。独自一人时，我呼唤他，跟他说话。我本该画他的，把他每一个年纪的样子都画下来。他现在该有一岁了，该出牙了，会抓东西了，会站了，也许还能走上几步。每个月，每一天，我都在想他——他会长成什么样，会是什么模样。在街上看见哪个女人臂弯里抱着『小娃娃』，或是看见街上的孩子们，我总会想起他，想他到了那些孩子的年纪，会是什么样。」
+「我无法工作，因为我满心满脑全是他——对他的渴念使我浑身瘫软。夜里我搂着枕头呜咽，哭我的小宝宝。独自一人时，我呼唤他，跟他说话。我本该画他的，把他每一个年纪的样子都画下来。他现在该有一岁了，该出牙了，会抓东西了，会站了，也许还能走上几步。每个月，每一天，我都在想他——他会长成什么样，会是什么模样。在街上看见哪个女人臂弯里抱着小娃娃（*bambino*），或是看见街上的孩子们，我总会想起他，想他到了那些孩子的年纪，会是什么样。」
 
 ===Original===
 
@@ -9988,7 +9942,7 @@ They ate in silence. When she had finished Jenny lit a cigarette, and sat sippin
 “Yes; they are back there and going to stay the winter.” Jenny took the letter out of her bag and handed it to him.
 
 ===Chinese===
-两人心照不宣，走过了平日用餐的那家餐馆——那儿总聚着不少他们的同胞——在暮色里继续朝台伯河（Tiber）方向走去，过了桥，进入老博尔戈（Borgo）区。圣彼得广场（Piazza San Pietro）旁的一个角落里有一家小小的『小饭馆』，他们去梵蒂冈（Vatican）游览之后曾在那儿吃过一顿饭，两人便进了这家店。
+两人心照不宣，走过了平日用餐的那家餐馆——那儿总聚着不少他们的同胞——在暮色里继续朝台伯河（Tiber）方向走去，过了桥，进入老博尔戈（Borgo）区。圣彼得广场（Piazza San Pietro）旁的一个角落里有一家小饭馆（*trattoria*），他们去梵蒂冈（Vatican）游览之后曾在那儿吃过一顿饭，两人便进了这家店。
 
 他们默默地吃着。吃完以后，珍妮（Jenny）点上一支烟，坐着小口啜着红酒，拿香喷喷的橘子皮搓着手指头。赫根（Heggen）抽着烟，眼睛直望着前面出神。店里几乎只有他们两个客人。
 
@@ -10114,7 +10068,7 @@ He turned his face from her, staring at the jet of water rising in the moonlight
 
 「我爱你爱得这样深，珍妮，别的一切都不算什么了。你如今不爱我，我并不难过，因为我知道总有一天你会爱的；我感觉得到，我的爱强大得足以让你回应它。我等得起；我的幸福就在爱你本身。
 
-「你说到遭人践踏、要扑到火车底下去的时候，我心里起了一种什么变化。我说不清那是什么。我只知道，听你说那样的话，我受不了。我知道我决不容许那样的事发生——豁出命去也不容许。你说到那孩子的时候，想到你受了那么深的苦，而我什么也帮不上，我觉得无限悲伤。我悲伤，也因为我要你爱我。你说的一切都在我灵魂里激起回响——那没有边际的爱和那苦涩的渴念——我明白了，我对你的爱正是这样的。我们在『小饭馆』里坐着、一路走出来的时候，我心里越来越清楚你对我有多重要，我多么爱你——而且在我看来，事情从来就是如此。我所知道、所记得的关于你的一切，都是这份爱的一部分。我现在明白，你来了以后我为什么那样郁郁寡欢。那是因为我看见你在受苦。头几个星期你那样安静、那样忧伤，接着是那些放浪的发作——我还记得去瓦尔内明德（Warnemünde）路上那一天，你伏在我肩头哭——凡是与你有关的一切，都是我对你的爱的一部分。
+「你说到遭人践踏、要扑到火车底下去的时候，我心里起了一种什么变化。我说不清那是什么。我只知道，听你说那样的话，我受不了。我知道我决不容许那样的事发生——豁出命去也不容许。你说到那孩子的时候，想到你受了那么深的苦，而我什么也帮不上，我觉得无限悲伤。我悲伤，也因为我要你爱我。你说的一切都在我灵魂里激起回响——那没有边际的爱和那苦涩的渴念——我明白了，我对你的爱正是这样的。我们在小饭馆里坐着、一路走出来的时候，我心里越来越清楚你对我有多重要，我多么爱你——而且在我看来，事情从来就是如此。我所知道、所记得的关于你的一切，都是这份爱的一部分。我现在明白，你来了以后我为什么那样郁郁寡欢。那是因为我看见你在受苦。头几个星期你那样安静、那样忧伤，接着是那些放浪的发作——我还记得去瓦尔内明德（Warnemünde）路上那一天，你伏在我肩头哭——凡是与你有关的一切，都是我对你的爱的一部分。
 
 「你认识的那些男人——还有那孩子的父亲——这一切是怎么发生的，我都知道。你同他们谈了又谈，把心里想的都说给他们听，可纵然你竭力让他们明白你的感受，你的话也得不到回应，因为他们理解不了你的心。可我知道——你今天对我讲的这一切，还有那天在瓦尔内明德你对我说的话，你是讲给任何别人都讲不出来的。只讲给我，因为我懂——是不是这样？」
 
@@ -10216,7 +10170,7 @@ Jenny shook her head:
 
 「倘若我心里还剩下一星半点对自己的信心，事情就不同了。要不是我这样痛切地感到，我这一生已经了结，我或许会听你的。你说你爱我，可我知道，你自以为爱着的我身上的那种东西已经毁了——死了。还是那老一套：你爱上的是你梦想中我具备的某种品质——是我从前有过、或者可能养成的。可有朝一日你会看清我真正的样子，到那时，我只是让你也变得不幸罢了。」
 
-「无论我命运如何，我永远不会把它看作不幸。你自己也许没有察觉，可我知道，照你现在这种状态，只消轻轻一推，你就会跌下去——跌进一种疯狂里去。可我爱你，把你引到这一步的那整条路，我都看得清清楚楚；你若觉得我会一路追随你、竭力把你抱回怀中——那是因为，不顾这一切，我依旧爱你。」
+「无论我命运如何，我永远不会把它看作不幸。你自己也许没有察觉，可我知道，照你现在这种状态，只消轻轻一推，你就会跌下去——跌进一种疯狂里去。可我爱你，把你引到这一步的那整条路，我都看得清清楚楚；就算你真的跌下去，我也会追随你、竭力把你抱回怀中，因为不管怎样，我都爱你。」
 
 ===Original===
 As they stood by their doors in the dark passage he took her hands: “Jenny, rather than be alone, would you not like me to remain with you tonight?”
@@ -10242,7 +10196,7 @@ He laughed a little, half angrily, half sadly.
 
 他笑了一声，一半是气，一半是伤悲。
 
-「那我就该硬去。你一旦是我的了，就永远不会再属于任何别人——这一点我太了解你了——不过既然你叫我别去，那我就等着：」他又添了一句，带着同样古怪的一丝笑。
+「那我就该硬去。你一旦是我的了，就永远不会再属于任何别人——这一点我太了解你了——不过既然你叫我别去，那我就等着。」他又添了一句，带着同样古怪的一丝笑。
 
 ### XI / 十一
 
@@ -10364,7 +10318,7 @@ The love she had looked for on byways, driven by her morbid longing and feverish
 
 有时她但愿他用强力把她占有，这样她就无须选择了。他说什么都无关紧要；她知道，倘若她成了他的人，她残存的那一点自尊告诉她：责任要由她自己承担。她必须变回她曾经的样子——变回他相信她曾经是、而且能够再是的那个人。不管她自己情愿与否，她必须洗净如今玷污着她的一切，把自从那个坎帕尼亚（Campagna）的春日、自从她把那一吻给了海尔格·格拉姆——以那一吻，她背叛了自己的信念，也背叛了此前的一生——以来所发生的一切，统统埋进一种新的生活里。
 
-她想做个他的人吗？她爱他，是因为他就是她曾希望自己成为的一切，是因为他的整个存在唤醒了她心中她曾选定去崇敬、去培育的一切——每一项她曾认为值得下功夫发展的才能吗？
+她想做他的人吗？她爱他，是因为他就是她曾希望自己成为的一切，是因为他的整个存在唤醒了她心中她曾选定去崇敬、去培育的一切——每一项她曾认为值得下功夫发展的才能吗？
 
 那份她曾在旁门小径上寻觅的爱——被她病态的渴念与狂热的躁动驱使着寻觅的爱——她能否在这里找到它：向他投降，闭上眼睛，把自己交给这个她真正信得过的男人——这个她全部本能都告诉她、就是她的良心和她那公正法官的男人？
 
@@ -10590,8 +10544,6 @@ They wrestled with each other by the door without a word. It seemed to Jenny tha
 
 两人在门边一言不发地扭作一团。在珍妮看来，她的性命系于打开这扇门、逃进贡纳尔的房间；可是感到海尔格紧贴着她、抱着她，比她强壮，她又觉得无路可逃——终于，她屈服了。
 
----
-
 ===Original===
 In the grey morning light, he came over to her to kiss her:
 
@@ -10764,7 +10716,7 @@ Helge had moved at his side the whole time, his mouth half open as if paralysed 
 
 「我去。把她抱进去。」可他自己把她抱了起来，朝房门走去。一看见那张血污的床，他的脸抽搐了一下。他转过脸去，推开自己房间的门，把她安放在他自己那张未被动过的床上。随后他冲下了楼梯。
 
-这一切时间里，海尔格一直跟在他身边移动着，嘴半张着，仿佛在喊出声的一刹那僵住了。可他在贡纳尔的门口停了下来。等到剩下他单独同她在一起，他才悄悄溜进房间，用指尖碰了碰她的手，随即倒在床边，头抵着床沿，狂乱地、歇斯底里地哭起来。……
+这整个过程中，海尔格一直跟在他身边移动着，嘴半张着，仿佛在喊出声的一刹那僵住了。可他在贡纳尔的门口停了下来。等到剩下他单独同她在一起，他才悄悄溜进房间，用指尖碰了碰她的手，随即倒在床边，头抵着床沿，狂乱地、歇斯底里地哭起来。……
 
 ### XI / 十一
 
@@ -10819,8 +10771,6 @@ She who lay there was his Jenny; she belonged to him alone.
 她死了，一去不返了。她留下了一些画……报上登过一小则讣闻。母亲和妹妹们在家乡为她哀悼，可真正的珍妮她们从不曾认识，对于她的生、她的死，她们一无所知。另一些人——那些知情的人——绝望地目送她而去，却参不透自己知道的一切。
 
 躺在那儿的人，是他的珍妮；她只属于他一个人。
-
----
 
 ===Original===
 
@@ -11034,8 +10984,6 @@ But on the way back the children were the inquisitive ones, and, flattered, he g
 
 可是在归途上，变成孩子们刨根问底了；他受宠若惊，便答得又坦率又详尽，一心要把他们看过的电影好好讲个明白——亚利桑那（Arizona）的牛仔啦，菲律宾（Philippines）的椰子丰收啦。他尽力好好地讲给他们听，回答得从不迟疑。
 
----
-
 ===Original===
 
 Oh, springtime!
@@ -11096,8 +11044,6 @@ He would go there tomorrow to meet the spring, the cold, naked spring, full of e
 
 明天他要到那边去迎春天，那寒冷的、赤裸的春天，满怀期待，所有的花蕾都湿着、在风里颤栗——却照样要开花。
 
----
-
 ===Original===
 
 She and the spring were one to him, she who stood shivering and smiled in the changing weather and wanted to gather all the flowers into her lap. Little Jenny, you were not to gather the flowers, and your dreams never came true﻿—and now I am dreaming them for you.
@@ -11113,8 +11059,6 @@ Tonight I will go to Piazza San Pietro and listen to the wild music of the fount
 等我活得够久，久到心里也充满你那样的渴望时，也许我会学你的样子，对命运说：给我几朵花吧；比起我人生之初想要的，少得多我也就满足了。但我不会像你那样去死，因为你不能甘心。我会记着你，吻你的头、你金色的头发，心里想着：她生来不肯屈居其次，认定最好的一切是自己应得的权利；也许我还会说：感谢上天，她宁可选择了死，也不肯心满意足地活下去。
 
 今晚我要到圣彼得广场（Piazza San Pietro）去，听那永不停歇的喷泉奏出的狂野音乐，去做我的梦。因为你，珍妮，就是我的梦，我从来不曾有过别的梦。
-
----
 
 ===Original===
 
@@ -11139,8 +11083,6 @@ Jenny, I would give my life if you could meet me on the cliff and be as you were
 然而我不悔做过那个梦，也不肯错过此刻正做的这个梦。
 
 珍妮，只要你能到山崖上来同我相会，像当年那样，吻我、爱我，哪怕一天，哪怕一个钟头，我情愿拿我的生命去换。我总在想，倘若你活着、属于我，一切本会是什么样子；在我看来，一场无边的欢喜就这样被虚掷了。哦，你死了，你的死叫我变得这样贫穷。我只剩下我对你的梦；可若拿我的贫穷同别人的富有相比，它却辉煌得多。哪怕舍了我的性命，我也不会停止爱你、梦你、为你哀悼。
-
----
 
 ===Original===
 

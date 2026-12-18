@@ -22,7 +22,7 @@ There was a click. The burring sound started. The line was dead. Whoever had bee
 O’Brian very thoughtfully did likewise.
 
 ===Chinese===
-奥布赖恩（O’Brian）在大门旁那把椅子里略显焦躁地动了动身子，打了个哈欠；随即看了看表。两点一刻快到了。他开始盘算起为了换一杯滚烫的浓黑咖啡，自己情愿付出哪些代价，那件身上的衬衣首当其冲。再不然，倘若喝不上咖啡，来点能叫他清醒的刺激也行。
+奥布赖恩在大门旁那把椅子里略显焦躁地动了动身子，打了个哈欠；随即看了看表。两点一刻快到了。他开始盘算起为了换一杯滚烫的浓黑咖啡，自己情愿付出哪些代价，那件身上的衬衣首当其冲。再不然，倘若喝不上咖啡，来点能叫他清醒的刺激也行。
 
 电话叮铃铃地响了起来。
 
@@ -64,7 +64,7 @@ And there wouldn’t have been that thumping noise, and the tinkle of breaking g
 
 “稍等片刻，”一个嗓音说道，那语调里挂着一副柏油马路般铺平抹光的笑脸。
 
-一分钟拉成了两分钟——十分钟——可最终他被通知：那通电话是从一位托马斯·霍兰德（Thomas Hollander）先生的寓所打来的，随之报出了对方的电话号码和地址。
+一分钟拉成了两分钟——十分钟——可最终他被通知：那通电话是从一位托马斯·霍兰德先生的寓所打来的，随之报出了对方的电话号码和地址。
 
 奥布赖恩把它们一一记下。他随即又拨霍兰德的电话号码——霍兰德这会儿，他心知肚明，就在楼上。他锲而不舍地拨了好几回，都未能唤来半点应答。
 
@@ -160,8 +160,6 @@ The car shot forward, swept to the right at the corner, and lunged up Lexington 
 
 “有可能——时至今日。”
 
----
-
 ===Original===
 Nurse Murrow smoothed the last wrinkles from her uniform while waiting for Dr. Worth to open the door. It paid to look one’s best. Always, at any time at all. One never could tell.
 
@@ -231,8 +229,6 @@ With O’Brian leading, they started down the stairs.
 “这种时候可顾不上惊奇了，医生，”奥布赖恩说，“走吧——动作放轻、放慢些。可不能叫这小子起了疑心。……”
 
 奥布赖恩在前头领着，两人开始下楼。
-
----
 
 ===Original===
 “Hello, Herb,” Hollander said softly.
@@ -332,7 +328,7 @@ A bullet from Cassidy’s gun shattered Hollander’s right wrist. Hansen’s sh
 They were within four or five feet of him and still crouched below him as blood stained the white spread in a sickish smear when Hollander dragged his mangled wrist across it to the floor.
 
 ===Chinese===
-那是恩迪科特平生所见最细的一柄刀。他纳闷霍兰德究竟从哪儿弄来的。没有刀柄——又或者，刀柄正被霍兰德握在掌心里。一柄锥子，没错，就是那东西，它的尖端正穿过白色的床单，压在一个恰在他心脏上方的点上。怎么，若这压力持续下去，它便会径直扎进他的心脏……
+那是恩迪科特平生所见最细的一柄刀。他纳闷霍兰德究竟从哪儿弄来的。没有刀柄——又或者，刀柄正被霍兰德握在掌心里。一柄锥形匕首，没错，就是那东西，它的尖端正穿过白色的床单，压在一个恰在他心脏上方的点上。怎么，若这压力持续下去，它便会径直扎进他的心脏……
 
 啪……
 

@@ -12,7 +12,7 @@ Meantime a lugger was trying to catch the breeze, trying to get out of the great
 
 当时有传言说，辛医生和司事米普斯（Mipps）躲进了老“船”酒馆（the Ship Inn）里走私客的一处避风窝；尽管瓦格茨太太（Mrs. Waggetts）一片清白、连连否认，上头仍旧下了令，要把这地方从地窖到阁楼搜个底朝天。可要搜这样一座七弯八绕的老宅子，谈何容易——里头有一伙亡命徒拼死把守，守的正是他们生计的秘密；须知自打辛医生把羊毛走私的章程掖进黑色法袍底下，白花花的银子便一直在迪姆彻奇人中间宽绰地流转。然而红衫军已经杀红了眼——他们有三人中弹毙命，另有多人伤得不轻——所以待到终于夺下酒馆，他们对瓦格茨太太的家当便毫不留情。至于瓦格茨太太本人嘛——唉，眼见老宅里堆满走私货，红衫军的怒火再也按捺不住，咒骂她是老巫婆，把她吊死在门口那块老“船”字招牌上。
 
-与此同时，一条渔船（lugger）正想借着海风，驶出大海湾、投向开阔的外海；偏偏风息了，船上几个人便伸出桨去，起劲地划将起来。就在这时，滩上哪个蠢货点着了一堆码好的篝火；其余几处也接连燃了起来，火焰顺着海堤一路蹿到利特尔斯通（Littlestone），国王的人马趁势放下了缉私快艇，追那条渔船去了。从“船”酒馆里被驱赶出来的人们纷纷拥上海堤，阻拦国王的人马；可科利尔上校（Captain Collyer）指挥若定，任凭海堤上弹如雨下，硬是替部下们稳住了心神。
+与此同时，一条斜帆渔船（lugger）正想借着海风，驶出大海湾、投向开阔的外海；偏偏风息了，船上几个人便伸出桨去，起劲地划将起来。就在这时，滩上哪个蠢货点着了一堆码好的篝火；其余几处也接连燃了起来，火焰顺着海堤一路蹿到利特尔斯通（Littlestone），国王的人马趁势放下了缉私快艇，追那条渔船去了。从“船”酒馆里被驱赶出来的人们纷纷拥上海堤，阻拦国王的人马；可科利尔上校指挥若定，任凭海堤上弹如雨下，硬是替部下们稳住了心神。
 
 ===Original===
 The cutter was not long in swinging alongside the lugger, and Collyer clambered aboard, with three or four of his men armed with pistols and cutlasses. The men on the lugger had stopped rowing when they saw that they had no chance of escape, and as soon as the captain hailed them they surrendered sullenly.
@@ -24,13 +24,13 @@ The men at the oars were ordered into the cutter, and then the captain turned to
 “Lay that blunderbuss of yours on the deck,” answered the captain, “and step aboard the cutter after your pals.”
 
 ===Chinese===
-缉私快艇不多时便荡到渔船舷侧；科利尔带着三四名部下，握着手枪和弯刀攀上船去。渔船上的人眼见逃生无望，早已停桨不划；船长一喝令，他们便闷声不响地束手就擒。
+缉私快艇不多时便荡到渔船舷侧；科利尔带着三四名部下，握着手枪和弯刀攀上船去。渔船上的人眼见逃生无望，早已停桨不划；上校一喝令，他们便闷声不响地束手就擒。
 
-划桨的人奉命进了快艇，随后船长便朝舱室转过去。舱门外坐着司事米普斯，喇叭铳横在膝头，抬手就能抄起；他却一派安闲，正受用着他那只短陶土烟斗。
+划桨的人奉命进了快艇，随后上校便朝舱室转过去。舱门外坐着司事米普斯，喇叭铳横在膝头，抬手就能抄起；他却一派安闲，正受用着他那只短陶土烟斗。
 
-“晚上好，船长，”他说。“这是要同我们一道出海打鱼来的？”
+“晚上好，上校，”他说。“这是要同我们一道出海打鱼来的？”
 
-“把你那管喇叭铳搁在甲板上，”船长答道，“跟着你那些伙计，上快艇去。”
+“把你那管喇叭铳搁在甲板上，”上校答道，“跟着你那些伙计，上快艇去。”
 
 ===Original===
 “I should like to know what you be,” said Mr. Mipps, “to order a respectable parish sexton about.”
@@ -48,15 +48,15 @@ Mipps pulled desperately at his short clay pipe and sent over his lap a heavy cl
 ===Chinese===
 “我倒要问问，你算老几，”米普斯先生说，“竟敢支使一个体面的教区司事。”
 
-“老伙计，磨磨蹭蹭可救不了你自己，”船长说。“你那点底细，我知道得足足当当，送你上绞架绰绰有余。”
+“老伙计，磨磨蹭蹭可救不了你自己，”上校说。“你那点底细，我知道得足足当当，送你上绞架绰绰有余。”
 
 “请问是什么呀？”司事答道，仍旧一口一口喷着烟斗。
 
 “我方才到你那口棺材铺子里查看了一番，那里面见着的东西，足够让官府白送你一根绞索的了；所以还是乖乖跟我走吧，认了命，把这场坏事对付过去。”
 
-米普斯没命地嘬着他的短陶土烟斗，一大团浓烟喷在膝头。趁着这团烟的掩护，他的手指正悄悄朝喇叭铳的扳机摸去。他心里正盘算着胜算，因为国王的人马已有三支手枪把他指住。倘若自己挨了枪，他也要拉上船长垫背。
+米普斯没命地嘬着他的短陶土烟斗，一大团浓烟喷在膝头。趁着这团烟的掩护，他的手指正悄悄朝喇叭铳的扳机摸去。他心里正盘算着胜算，因为国王的人马已有三支手枪把他指住。倘若自己挨了枪，他也要拉上校垫背。
 
-“有一条路，能救下你这副腌臜皮囊，”船长接着说，却没留意那几根狡猾的手指在动。
+“有一条路，能救下你这副腌臜皮囊，”上校接着说，却没留意那几根狡猾的手指在动。
 
 ===Original===
 “What’s that?” said the sexton behind the blue curtain of tobacco smoke.
@@ -78,9 +78,9 @@ Just then there was a noise below of singing, and something splashed into the se
 
 “多谢你的好意，”司事接着说，“可我压根儿不想躲什么没影儿。我待在原处舒坦得很；你要是有兴致自己去躲没影儿，那我只会更舒坦。”
 
-就在这时，底下一阵歌声传来，紧接着什么东西扑通一声落进海里。船长朝船舷外一望，看见一只黑瓶子。那晚夜色不算深，他看得见瓶子正朝岸边漂去——那边的篝火燃得正旺。
+就在这时，底下一阵歌声传来，紧接着什么东西扑通一声落进海里。上校朝船舷外一望，看见一只黑瓶子。那晚夜色不算深，他看得见瓶子正朝岸边漂去——那边的篝火燃得正旺。
 
-“他就在那间舱室里！”船长喝道。“那只朗姆酒瓶就是他从船尾排水孔扔出来的。”
+“他就在那间舱室里！”上校喝道。“那只朗姆酒瓶就是他从船尾排水孔扔出来的。”
 
 “他要在里头，”司事答道，“那我就劝你，也劝我任何一位朋友，千万别进去；进去可有你们好受的。听！他今晚唱上歌了；克莱格一唱起歌来，你信我一句：他这火气可就大得骇人了。”
 
@@ -98,7 +98,6 @@ And then words were uttered in a drunken voice, the voice of a drunkard in terro
 舱室里传出了那支可怕的歌：
 
 “这一杯，敬那走过跳板的脚板。
-					
 
 					哟嗬！为那死人的扼喉。”
 
@@ -118,7 +117,6 @@ The song turned into a scream of agony. There was the noise of a soul-sickening 
 “是酒！那底下没有人，这舱室里没有人，我说。是个影子，不过是个影子。他不可能到这儿来。是从地狱里爬上来笑话我的影子，我说。他不可能是离了那座礁。那上头除了那个黄皮厨子的腌臜尸首，再没有一样能入口的东西；可就算顶下作的汉子，难道肯吃连鲨鱼都嫌恶的吃食么？此外什么都没有。寸草不生，光秃秃一道珊瑚礁。这会儿我还听得见浪头砸进环礁湖里的响动。喏，听！听哪，他骂上了！没用的，跟他说。船上的人都怕我。他们只敢嘀嘀咕咕，再不敢开口，因为我已经打发妥了皮特（Pete），那个黄皮厨子——拿绞盘棒砸断了他的脊梁。那东西夹在骨头缝里，卡得可真紧。我是拿指甲把它抠出来的。皮特的尸首这就从船舷边丢进清亮的水里去了。呸！这水花溅得多吓人！这水好像也没怎么把他藏住！他那丑八怪似的黄脸还搁在那儿呢！水怎么就不把他藏起来？多少别的丑东西它都藏了，他娘的！起风了，谢天谢地！咱们正在溜走，快些，再快些。那座珊瑚礁正沉进深海里去。那个被放逐的无赖，那个该死的黑白混血儿（mulatto），从那儿可掷不出鱼叉来，他掷不出！他早死透了！把帆扯满，一寸也别剩！都给我爬上桅去！不听我的号令，啊？上去！上去！我要叫你们见识见识克莱格是谁！啊！瞧那儿！有东西在跟船。多可怕的一张脸！我的上帝，是黄的！吓死人！它从海里出来了！它正翻过船尾，顺着甲板爬过来！它要到舵楼来了！闩门！不！不！它就在舵楼里头，就在这儿。你们这帮蠢货，是你们亲手把它同我锁在一处的！你们这帮胆小鬼，它正围着我团团转！那不是他！那不是他！是个影子——一个该死的傻影子。朗姆酒呢？米普斯，你这该死的小海盗，你把朗姆酒藏哪儿去了？”
 
 “再一杯，敬那水柜里漂着的浮尸；
-					
 
 					还有那死人的牙齿，留在瓶中。”
 
@@ -142,7 +140,7 @@ The cabin was small, but larger than might have been expected from the size of t
 
 科利尔抢步冲进舱室；手下们则赶紧给手枪再装弹药，提防辛医生的脑袋从海里冒上来。
 
-“拿灯来！”船长喊道。
+“拿灯来！”上校喊道。
 
 舱室窄小，可就这条船的身量而论，倒也比料想的宽敞些。一盏提灯传进去，照出一间小房间，四壁便是船帮的板壁。一侧摆着一张沉甸甸的小折板桌，用生锈的铁座嵌死在船肋上。这张桌上，直贴桌面、面朝下伏着的，正是辛医生——那姿势，同先前法衣室桌上摩根·沃尔特斯（Morgan Walters）的模样，分毫不差。
 
@@ -158,15 +156,15 @@ The cabin was small, but larger than might have been expected from the size of t
 “You shot the sexton,” cut in the captain, “but for the mulatto—well, it’s my honest opinion that—but there, that sort of thing is beyond a sailor. Here you!” he addressed one of the sailors, “just get a piece of sailcloth from the deck and we’ll stitch this body up, and you two help me get this damned harpoon from his neck. There’s a ballast shot in our boat that’ll do for his feet, for I’m not going to take this body ashore. It might cause a fresh outcry among the people. Besides, now that old Clegg’s log is entered, I’ve no desire to hang his body in chains. It’s a barbarous custom. If ever a man deserved to be buried at sea, Clegg did, for rascal though he was, he was a wonderful seaman, so a seaman’s grave he shall have, or I’m no sailor.”
 
 ===Chinese===
-“我的上帝！”船长失声喊道。“瞧那张脸！”那张紧贴桌面的死人脸，实在是一副骇人的面相：一柄鱼叉正正贯颈而过——那是克莱格的鱼叉；而医生那张素来慈和的老脸上，此刻咧着的狞笑，更是狰狞得不忍多看。
+“我的上帝！”上校失声喊道。“瞧那张脸！”那张紧贴桌面的死人脸，实在是一副骇人的面相：一柄鱼叉正正贯颈而过——那是克莱格的鱼叉；而医生那张素来慈和的老脸上，此刻咧着的狞笑，更是狰狞得不忍多看。
 
 “是辛医生！是克莱格！”闯进舱室的三名水兵齐声惊呼。“那么，当着上帝说，咱们方才在外头打中的究竟是什么？”
 
-“那黑白混血儿，”船长说。“他比咱们先到了一步。”
+“那黑白混血儿，”上校说。“他比咱们先到了一步。”
 
 “这么说，咱们打中的是那黑白混血儿了，长官！”一个水兵嚷道。
 
-“你们打中的是司事，”船长插进话来，“至于那黑白混血儿嘛——唉，说句实在话，依我看哪——罢了，那类事，可不是咱们当水手的说得明白的。喂，你！”他招呼其中一个水兵，“去甲板上取一块帆布来，咱们把这具尸首缝裹起来；你们两个，帮我把这根该死的鱼叉从他脖子里拔出来。咱们艇里有一颗压舱铅弹，正好给他坠脚。这具尸首我不打算运上岸去，只怕又要惹得百姓们一片喧哗。再说，老克莱格的航海日志既然已经记完了最后一笔，我也不愿把他的尸身锁进铁链里吊起来示众——那是个野蛮习俗。若说有谁配得上海葬，克莱格便是一个；这家伙虽是个无赖，却是个了不起的水手，所以水手的葬身之地，他一定要得着，不然我就不配当水手。”
+“你们打中的是司事，”上校插进话来，“至于那黑白混血儿嘛——唉，说句实在话，依我看哪——罢了，那类事，可不是咱们当水手的说得明白的。喂，你！”他招呼其中一个水兵，“去甲板上取一块帆布来，咱们把这具尸首缝裹起来；你们两个，帮我把这根该死的鱼叉从他脖子里拔出来。咱们艇里有一颗压舱铅弹，正好给他坠脚。这具尸首我不打算运上岸去，只怕又要惹得百姓们一片喧哗。再说，老克莱格的航海日志既然已经记完了最后一笔，我也不愿把他的尸身锁进铁链里吊起来示众——那是个野蛮习俗。若说有谁配得上海葬，克莱格便是一个；这家伙虽是个无赖，却是个了不起的水手，所以水手的葬身之地，他一定要得着，不然我就不配当水手。”
 
 ===Original===
 Suddenly a cry arose from the man who had gone from the cabin in search of the sailcloth.
@@ -184,15 +182,15 @@ Suddenly a cry arose from the man who had gone from the cabin in search of the s
 ===Chinese===
 忽然，方才出舱去寻帆布的那个人发出一声喊叫。
 
-“怎么回事？”船长喊问。
+“怎么回事？”上校喊问。
 
 “我的上帝！”那水兵一头冲回舱室，喊道，“司事！司事！”
 
-“司事怎么了？”船长喝问。
+“司事怎么了？”上校喝问。
 
 “他没死！他没死！”那人嚎道。
 
-“好了！好了！”船长说。“他还能活着挨绞吗？”
+“好了！好了！”上校说。“他还能活着挨绞吗？”
 
 ===Original===
 “But he ain’t there at all, sir!” shouted the sailor.
@@ -206,11 +204,11 @@ So they had not even shot the sexton, for as soon as the captain came out of the
 ===Chinese===
 “可他压根儿不在那儿了，长官！”水兵喊道。
 
-“不在了？”船长叫道。
+“不在了？”上校叫道。
 
 “不在了，长官，他没影儿了，哪儿也寻不出他的一点踪迹。”
 
-原来他们连司事也不曾打中——船长一跨出舱门，便看见那具“尸首”果然不在了，千真万确。诚然，米普斯压根儿没让那三颗子弹碰着一根汗毛；他候准了一个时机，悄悄翻下船舷，离了快艇，破水奋力游开——那臂力的强劲、划水的迅疾，谁也不会相信这样一个老朽还有这份本事。
+原来他们连司事也不曾打中——上校一跨出舱门，便看见那具“尸首”果然不在了，千真万确。诚然，米普斯压根儿没让那三颗子弹碰着一根汗毛；他候准了一个时机，悄悄从背着快艇那一侧翻下船舷，破水奋力游开——那臂力的强劲、划水的迅疾，谁也不会相信这样一个老朽还有这份本事。
 
 ===Original===
 They searched for him to no avail, and they searched for the mulatto’s body to no avail, and the horrible corpse of Doctor Syn was buried that night at sea by the captain’s orders, sewn up in a sail with a shot at his feet, so his song came back to him for an epitaph:
@@ -221,9 +219,8 @@ They searched for him to no avail, and they searched for the mulatto’s body to
 					And a ragged bit of sail *was* his winding sheet.”
 
 ===Chinese===
-他们打捞了一阵，一无所获；再去捞那黑白混血儿的尸首，也是一无所获。而辛医生那具骇人的尸身，当晚便奉船长之命葬进了海里：裹进一片帆中，脚上坠着铅弹。给他充当墓志铭的，正是他那支歌的重临：
+他们打捞了一阵，一无所获；再去捞那黑白混血儿的尸首，也是一无所获。而辛医生那具骇人的尸身，当晚便奉上校之命葬进了海里：裹进一片帆中，脚上坠着铅弹。给他充当墓志铭的，正是他那支歌的重临：
 
 “一磅铅弹*曾*系上他的双脚；
-					
 
 					一片破帆*曾*做他的裹尸布。”

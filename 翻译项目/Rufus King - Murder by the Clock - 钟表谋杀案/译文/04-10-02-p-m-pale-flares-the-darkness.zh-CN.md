@@ -16,7 +16,7 @@ Mrs. Endicott’s voice was definitely metallic. As it reached him in the corrid
 ===Chinese===
 瓦尔考中尉缓步穿过走廊，叩响恩迪科特夫人房门的时候，心里仍在揣度着她。一个古怪、古怪的女人，年轻与美貌近乎令人难以置信。他凭直觉便认出，她是生活中那种与周遭格格不入的人物：复杂到一个远远超出寻常曲调的音符；骨子里是个个人主义者；骨子里也不快乐，源于一种无可避免的孤独——这种孤独，是所有被放逐在自身那狭隘而错综的内心牢笼里之人共同的宿命；这是他鲜少遇见的一类人，可他深知世上有这样一种人存在。
 
-罗伯茨（Roberts）开了门。这女人的脸像是被屠宰过一般，眼睛则带着一种玻璃般的质地。
+罗伯茨开了门。这女人的脸已被哭得面目狼藉，眼睛则带着一种玻璃般的质地。
 
 “请问恩迪科特夫人，她可还有气力见我片刻吗？”
 
@@ -90,7 +90,7 @@ Mrs. Endicott offered no immediate comment. She withdrew, for a moment, into som
 “Why, if some person who knew that Mr. Endicott was subject to heart attacks were deliberately to shock or scare him suddenly, or even give him a not especially forceful blow over the heart, and he were to die as a result of any one of those things, that would be murder. It would have to be proved pretty conclusively, of course, that it had been done deliberately.”
 
 ===Chinese===
-“身世使然——环境使然。你也知道，唯有天才，才能完全逃得过这两桩宿命。我的父母从法国移居加拿大，在那里，我父亲在我如今这门行当里颇有几分名气。后来父母相继过世。留下的钱足以供我到麦吉尔大学（McGill）求学——在美国这边又有些人脉……”瓦尔考中尉一笑，那笑意颇能动人。“我倒过来重演了凯撒那一套：我来，我被看见，我被征服。”
+“身世使然——环境使然。你也知道，唯有天才，才能完全逃得过这两桩宿命。我的父母从法国移居加拿大，在那里，我父亲在我如今这门行当里颇有几分名气。后来父母相继过世。留下的钱足以供我到麦吉尔大学求学——在美国这边又有些人脉……”瓦尔考中尉一笑，那笑意颇能动人。“我倒过来重演了凯撒那一套：我来，我被看见，我被征服。”
 
 恩迪科特夫人被逗乐了。“何其自负。”
 

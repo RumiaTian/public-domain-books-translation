@@ -42,7 +42,7 @@ This man wanted by the crown for the murder of Sennacherib Pepper, Doctor of Phy
 						Captain of his Majesty’s Navy, and Coast Agent and Commissioner, Courthouse, Dymchurch.
 
 ===Chinese===
-凡直接促成缉获下述人犯者，无论一人或多人，一律赏给一百基尼金币。其为黑白混血儿，水手。白发；黄脸；哑巴；无耳；身高六英尺；最后露面时着皇家海军厨子制服。颈上挂鲨鱼牙一串。右前臂刺有绞架纹样；左腕刺有凤头鹦鹉；胸口以两色刺青绘有一艘满帆双桅船。
+凡直接促成缉获下述人犯者，无论一人或多人，一律赏给一百几尼金币。其为黑白混血儿，水手。白发；黄脸；哑巴；无耳；身高六英尺；最后露面时着皇家海军厨子制服。颈上挂鲨鱼牙一串。右前臂刺有绞架纹样；左腕刺有凤头鹦鹉；胸口以两色刺青绘有一艘满帆双桅船。
 
 王室缉拿此人，因其谋害医学博士、罗姆尼湿地大夫西拿基立·佩珀。
 
@@ -50,7 +50,7 @@ This man wanted by the crown for the murder of Sennacherib Pepper, Doctor of Phy
 
 **安东尼·科布特**，
 
-						“湿地斯科特人的平定者”，迪姆彻奇议事厅，
+						“湿地税平准官”，迪姆彻奇议事厅，
 
 						以及
 

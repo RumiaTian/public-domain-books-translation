@@ -62,7 +62,7 @@ Where ghostly Rats their habitations keep,
 Where Spiders spread their Webs, & owlish Goblins sleep.
 
 ===Chinese===
-他并不想探问你们鞑靼洛斯的烈火，
+他并不想探问你们塔耳塔洛斯的烈火，
 
 那酷刑之屋与苦难的深渊；
 
@@ -212,7 +212,7 @@ And Alexander wears a Ramilie.
 
 人们一如生前，仍怀抱着种种情欲，
 
-只是风时尚与阳世略有不同。
+只是风尚与阳世略有不同。
 
 阿耳忒弥西亚女王早餐喝着武夷茶，
 

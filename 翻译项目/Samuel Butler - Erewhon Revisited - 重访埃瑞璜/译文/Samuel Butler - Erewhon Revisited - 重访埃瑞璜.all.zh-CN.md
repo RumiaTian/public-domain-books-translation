@@ -68,7 +68,7 @@ The Geographical Society, which had for a few days received him with open arms, 
 ===Chinese===
 在讲述我父亲第二回造访那个非同寻常的国度——约莫三十年前由他发现的国度——之前，我或许应当先用几句话，交代他自 1872 年出书至 1891 年初夏去世之间的际遇；如此也可约略说明，他起初似乎已然赢得的那种对公众的把握，后来因何未能保持。
 
-读者或许知道，他这本书是匿名出版的；而我那可怜的父亲，常把此书受到的喝彩归因于一点：谁也不知道它未必出自哪位名家之手。*Omne ignotum pro magnifico*（凡属未知，皆自不凡），在匿名的那个月里，这本书在上乘的文学圈子里，屡屡是受人赏叹的谈资。可几乎就在人们发觉他不过是个无名之辈的同时，大家便开始觉得自己的倾倒未免下得太急；不久，舆论更恰恰因此愈发郑重地转而与他为敌。认捐一事——伦敦市长（the Lord Mayor）起初还曾热诚支持——开办未满一星期，便由一纸简短通告宣布结束；其成绩之寥寥，以致最终那笔——并非全无异议地——交到我父亲手里的款子究竟几何，我就不去细说了；然而纵使数目区区，他还险些因「假托虚辞骗取钱财」的罪名被提起公诉。
+读者或许知道，他这本书是匿名出版的；而我那可怜的父亲，常把此书受到的喝彩归因于一点：谁也不知道它未必出自哪位名家之手。「凡属未知，皆自不凡」（*Omne ignotum pro magnifico*），在匿名的那个月里，这本书在上乘的文学圈子里，屡屡是受人赏叹的谈资。可几乎就在人们发觉他不过是个无名之辈的同时，大家便开始觉得自己的倾倒未免下得太急；不久，舆论更恰恰因此愈发郑重地转而与他为敌。认捐一事——伦敦市长（the Lord Mayor）起初还曾热诚支持——开办未满一星期，便由一纸简短通告宣布结束；其成绩之寥寥，以致最终那笔——并非全无异议地——交到我父亲手里的款子究竟几何，我就不去细说了；然而纵使数目区区，他还险些因「假托虚辞骗取钱财」的罪名被提起公诉。
 
 地理学会（the Geographical Society）有几天工夫曾对他敞怀接纳，却在最早调头攻击他的人们之列——据我所能查考，这既不是因为他把埃瑞洪（Erewhon）的确切下落罩进重重迷雾，也不是因为人们一再指称他动辄「酒精中毒」发作，而是由于他自己不够圆通，加之神经高度紧张，以致过分看重自己的发现，而对别人的发现又看重得太少。至少，这是我父亲对这件事的说法，是我在他晚年亲耳听来的。
 
@@ -90,7 +90,7 @@ It was Chowbok who, if he did not originate these calumnies, did much to dissemi
 
 有关我父亲动辄「酒精中毒」的种种传闻固然全属子虚，但在他回到英国后的最初几年里，他间或发作、不能自持的亢奋，却给一种见解添了几分颜色：他自称见过做过的事情，许多恐怕只是主观上的真实。我特别指的是他在羊毛棚里与乔博克（Chowbok）的那番对答，以及他对进入埃瑞洪的山口顶端那些雕像的浓墨重彩的描写。这些不久便被断为谵妄中造出的赝品；更有人恶意地絮絮不休：他在书里虽只承认随身带了「两三瓶白兰地」，实际带的多半至少有一打；倘若抵达雕像的前一夜他「只剩四盎司白兰地」，那么在此之前的两个星期乃至三个星期里，他必定喝得很凶。我想，读罢以下各页的读者都会断然排除我父亲当时处于谵妄状态的想法，并且不免诧异，这种想法当初怎么竟会有人当过真。
 
-这些诽谤即便并非乔博克所首创，散播它们并使人信服的也大半是他。他在英国一住数年，孜孜不倦地做一切能贬损我父亲的事。这个狡黠的家伙巴结上了我们几家领风的宗教团体，尤其是其中更热中福音派的那几家。他的虔诚尽可存疑，他的肤色却无可置疑；而在那些年头，一位有色人种的皈依者，是埃克塞特大厅（Exeter Hall）里诸公所抵挡不住的。乔博克看得分明，他与我父亲势不两立，便宣称我那可怜的父亲所讲的经历几乎全属虚妄。他说，他和我的确——嗯——和他和我父亲曾一同探察书中所写的那条河的源头，这话不假；但他矢口否认我父亲曾丢下他独自前行，还把那条河说成远在真正那条河数千英里之外的另一条河。他说，约莫两个星期之后，他便和我父亲一同折返了，因为后者那时已不堪再行。讲到这里，他便耸一耸肩，神色诡秘，这样一来，「酒精中毒」四个字不吐自明，比直说出来还有效。因为一个人的舌头，往往就长在他的肩膀上。
+这些诽谤即便并非乔博克所首创，散播它们并使人信服的也大半是他。他在英国一住数年，孜孜不倦地做一切能贬损我父亲的事。这个狡黠的家伙巴结上了我们几家领风的宗教团体，尤其是其中更热中福音派的那几家。他的虔诚尽可存疑，他的肤色却无可置疑；而在那些年头，一位有色人种的皈依者，是埃克塞特大厅（Exeter Hall）里诸公所抵挡不住的。乔博克看得分明，他与我父亲势不两立，便宣称我那可怜的父亲所讲的经历几乎全属虚妄。他说，他和我父亲曾一同探察书中所写的那条河的源头，这话不假；但他矢口否认我父亲曾丢下他独自前行，还把那条河说成远在真正那条河数千英里之外的另一条河。他说，约莫两个星期之后，他便和我父亲一同折返了，因为后者那时已不堪再行。讲到这里，他便耸一耸肩，神色诡秘，这样一来，「酒精中毒」四个字不吐自明，比直说出来还有效。因为一个人的舌头，往往就长在他的肩膀上。
 
 ===Original===
 Readers of my father’s book will remember that Chowbok had given a very different version when he had returned to his employer’s station; but Time and Distance afford cover under which falsehood can often do truth to death securely.
@@ -104,13 +104,13 @@ I never understood why my father did not bring my mother forward to confirm his 
 “If a man goes far afield for a wife, he will be deceived﻿—or means deceiving.” The proverb is as true for women as for men, and my mother was never quite happy in her new surroundings. Wilfully deceived she assuredly was not, but she could not accustom herself to English modes of thought; indeed she never even nearly mastered our language; my father always talked with her in Erewhonian, and so did I, for as a child she had taught me to do so, and I was as fluent with her language as with my father’s. In this respect she often told me I could pass myself off anywhere in Erewhon as a native; I shared also her personal appearance, for though not wholly unlike my father, I had taken more closely after my mother. In mind, if I may venture to say so, I believe I was more like my father.
 
 ===Chinese===
-读过家父之书的读者当会记得，乔博克回到他雇主的牧场时，讲的可是截然不同的另一套；然而时间和距离提供了掩体，谎言大可躲在其后，从容不迫地把真理置于死地。
+读过我父亲之书的读者当会记得，乔博克回到他雇主的牧场时，讲的可是截然不同的另一套；然而时间和距离提供了掩体，谎言大可躲在其后，从容不迫地把真理置于死地。
 
 我一直不明白，我父亲为什么不把我母亲请出来印证他的说法。在我年纪尚小、一无所知的时候，他也许这样做过。但人们既已拿定主意，便再容不得什么证据；何况我母亲天性羞怯，深居简出。意大利人有言：——
 
-> “Chi lontano va ammogliare
+> 「Chi lontano va ammogliare
 
- Sarà ingannato, o vorrà ingannare.”
+ Sarà ingannato, o vorrà ingannare.」
 
 「谁若远走他乡去娶妻，他不是受骗，便是存心骗人。」这条谚语用于女人同用于男人一样灵验；而我母亲在自己的新环境里，就从来不曾真正快活过。说她是有意受骗，那断然不是；可她怎么也习惯不了英国的思维方式；说实话，我们的语言她连近似精通都谈不上。父亲同她交谈始终用埃瑞洪语，我也是；因为孩提时候，是她教会我这样说的，她的话我讲得同我父亲的母语一样流利。她常说，单凭这一点，我在埃瑞洪随便哪里都能冒充本地人。我的容貌也承袭了她：虽说我同父亲并非毫无相像之处，我却是更像母亲的那一个。至于心性——容我斗胆一言——我相信自己更像父亲。
 
@@ -138,7 +138,7 @@ My father could never divest himself of the feeling that he had wrecked her life
 ===Chinese===
 幸好，替我们把消息传来的那位律师，是个操守极好的人，又极明白事理、心地仁厚。他名叫阿尔弗雷德·埃默里·凯西（Mr. Alfred Emery Cathie），事务所设在伦敦 EC 区克利福德律师学院（Clifford's Inn）15 号，我父亲便把自己毫无保留地托付给了他。我随即被送进一所一流的学校；父亲从前在我身上下过那么多功夫，以致我编入的年级，比按年龄所能指望的还高了一级。他教我的那套法子，使我从不觉得读书可厌，因此书本我抓得还算牢，同时也不曾荒废游戏——那是健康教育中顶要紧的一环。无论对师长还是对同学，我都处处顺遂；尽管如此，人们还是断言我天生神经过敏、富于想象，校医还不止一次劝告校长，不要把我催逼得太急——为这一点，我至今自认欠着他一份情。
 
-1890 年初，我正从牛津回家——我是前一年入学注册的——母亲去世了；与其说是害了什么实打实的病症，不如说是死于一种实际上乃是乡愁的毛病——*maladie du pays*。她始终自觉是个流放之人；在父亲长年同厄运搏斗的日子里，她支撑得极其出色；可家境一旦宽裕、她本人无须再勉力操劳，她反倒渐渐垮了。
+1890 年初，我正从牛津回家——我是前一年入学注册的——母亲去世了；与其说是害了什么实打实的病症，不如说是死于一种实际上乃是乡愁（*maladie du pays*）的毛病。她始终自觉是个流放之人；在父亲长年同厄运搏斗的日子里，她支撑得极其出色；可家境一旦宽裕、她本人无须再勉力操劳，她反倒渐渐垮了。
 
 我父亲永远摆脱不掉一种感觉：是他劝母亲把她的命运同他自己的拴在一起，才毁了她的这一生。说他失去她之后才痛悔交加，犹嫌不足；几乎从成婚的头一年起，他便受着这种痛悔的煎熬；她一去世，他更被自认亏待了她的那桩罪过缠住不放——依我看，这实在冤枉——因为那既不是他的错，也不是她的错——那是阿忒（Atè）。
 
@@ -168,7 +168,7 @@ We were also surprised at his wanting so much money, for he had taken a hundred 
 
 他离家后的头两个月，我屡屡收到他的信；使我不解的是，他竟在去程不止一处停靠之地，盘桓了七日乃至十日。11 月 26 日，他从将启程赴埃瑞洪的那个港口来信，健康与兴致似乎都好；1891 年 12 月 27 日，他却来电报，要人把一百英镑电汇到同一港口给他。这叫凯西先生和我都犯了琢磨：11 月 26 日至 12 月 27 日之间，似乎太短，容不得他去一趟埃瑞洪再回来；何况电文里还添了「即归」两个字，我们倒宁可指望，他已打消了去那边的念头。
 
-他要这么多钱，也叫我们吃惊：因为他带了一百英镑金币——不知出于什么怪念头——收在一只小小的银质首饰盒里，那盒子是他去世前不久送给我母亲的。他还带了价值一百英镑的天然金块，打算到埃瑞洪变卖，好让自己到达之后手头有钱。
+他要这么多钱，也叫我们吃惊：因为他带了一百英镑金币——不知出于什么怪念头——收在一只小小的银质首饰盒里，那盒子是我母亲去世前不久他送给她的。他还带了价值一百英镑的天然金块，打算到埃瑞洪变卖，好让自己到达之后手头有钱。
 
 ===Original===
 I should explain that these nuggets would be worth in Erewhon fully ten times as much as they would in Europe, owing to the great scarcity of gold in that country. The Erewhonian coinage is entirely silver﻿—which is abundant, and worth much what it is in England﻿—or copper, which is also plentiful; but what we should call five pounds’ worth of silver money would not buy more than one of our half-sovereigns in gold.
@@ -242,8 +242,6 @@ His death robbed me of one who had been a very kind and upright elder brother ra
 
 他的死，使我失去的与其说是一位父亲，不如说是一位仁厚正直的兄长；而他的影响至今仍在我身上存留、活着、起作用——我相信是叫我向好——其力之强，竟使我毫不犹豫地抄下他在费尔米德（Fairmead）音乐银行（Musical Bank）里见到的那段碑文¹，把它铭刻在他希望唯一用来标记自己坟墓的那座极简朴的纪念碑上。
 
----
-
 ===Original===
 The foregoing was written in the summer of 1891; what I now add should be dated December 3, 1900. If, in the course of my work, I have misrepresented my father, as I fear I may have sometimes done, I would ask my readers to remember that no man can tell another’s story without some involuntary misrepresentation both of facts and characters. They will, of course, see that *Erewhon Revisited* is written by one who has far less literary skill than the author of *Erewhon*; but again I would ask indulgence on the score of youth, and the fact that this is my first book. It was written nearly ten years ago, i.e. in the months from March to August 1891, but for reasons already given it could not then be made public. I have now received permission, and therefore publish the following chapters, exactly, or very nearly exactly, as they were left when I had finished editing my father’s diaries, and the notes I took down from his own mouth﻿—with the exception, of course, of these last few lines, hurriedly written as I am on the point of leaving England, of the additions I made in 1892, on returning from my own three hours’ stay in Erewhon, and of the Postscript.
 
@@ -260,7 +258,7 @@ He spent three whole days in riding across the plains, and was struck with the v
 If he had attempted to get through the gorge of this river in 1870, he would have found it impassable; but a few riverbed flats had been discovered above the gorge, on which there was now a shepherd’s hut, and on the discovery of these flats a narrow horse track had been made from one end of the gorge to the other.
 
 ===Chinese===
-我父亲抵达那片殖民地——他离开英格兰已有二十二个年头——之后，便买了一匹马，在到达次日的傍晚启程向内陆进发；那一天，如我先前所说，正是 1890 年 11 月末的某一日。他随身带了一副英式马鞍和两只宽敞而结实的鞍囊。囊中装着他的钱款和金块，还有茶叶、糖、烟草、盐、一小瓶白兰地、火柴，以及他估计够用的船用硬饼；肉他并不携带，因为在临近必须扎营露宿的地点之前，沿途的客栈或牧羊场都能补给。他把埃瑞洪装束和少许盥洗必需品卷进一条暖和的红毯子里，把这卷行囊捆在马鞍前部。他的马鞍上配有充足的 D 形环，他又往其余的环上捆了埃瑞洪靴子、一只白铁缸子和一只约可容一夸脱的「比利」（billy）壶。或许我该向英国读者解释一句：所谓 billy，就是一只铁皮罐，这名字（想必源自法裔加拿大语）由「*faire bouillir*」（煮沸）两词而来。他还随身带了一副绊马索和一柄小斧。
+我父亲抵达那片殖民地——他离开英格兰已有二十二个年头——之后，便买了一匹马，在到达次日的傍晚启程向内陆进发；那一天，如我先前所说，正是 1890 年 11 月末的某一日。他随身带了一副英式马鞍和两只宽敞而结实的鞍囊。囊中装着他的钱款和金块，还有茶叶、糖、烟草、盐、一小瓶白兰地、火柴，以及他估计够用的船用硬饼；肉他并不携带，因为在临近必须扎营露宿的地点之前，沿途的客栈或牧羊场都能补给。他把埃瑞洪装束和少许盥洗必需品卷进一条暖和的红毯子里，把这卷行囊捆在马鞍前部。他的马鞍上配有充足的 D 形环，他又往其余的环上捆了埃瑞洪靴子、一只小铁杯和一只约可容一夸脱的比利壶（billy）。或许我该向英国读者解释一句：所谓「比利壶」（billy），就是一只铁皮罐，这名字（想必源自法裔加拿大语）由意为「煮沸」的法语词（*faire bouillir*）演变而来。他还随身带了一副绊马索和一柄小斧。
 
 他骑马穿过平原足足用了三天，一路上所能察觉的变化之少令他暗暗称奇；然而羊毛跌价，加上冻肉贸易迟迟未能开办，已使这个国家的资源得不到任何实质开发。抵达前沿山岭后，他便沿着一条河上溯——那条河在他多年前踏勘过的河的紧北面；当年，正是循着踏勘过的那条河的源头，他才发现通往埃瑞洪的唯一可通行的山口。他之所以如此，一半是为避开当年下到这条偏北的河床上去的那段极其危险的陡落，一半是为躲开或许还记得他的牧羊人或赶牛夫的耳目。
 
@@ -320,9 +318,9 @@ He made a roll of his blanket, and slung it over his shoulder; he also took his 
 
 登陆前一天，他已在船上把头发和须髯剪短。此刻他用从英国带来的染料把须发染了，不出几分钟便几乎染成乌黑。他又把脸和双手涂成深褐色。他把马鞍、辔头、英国靴子和鞍囊挂上他够得着的最高树枝，用撕成条的亚麻叶缚得牢牢实实——他扎营的地面上正长着几丛矮小的亚麻。他担心无论如何，这些东西也逃不过鹦鹉们好奇而成性的偷窃，它们的利喙轻易便能啄断皮革；可他再无别的办法。我忽然想到——尽管父亲从未对我明言——他把英国金镑装进一只带搭扣的金属匣子，叫那些鸟儿无从啄开，或许正是提防这些家伙。
 
-他把毯子卷成一卷，挎在肩上；又带上烟斗、烟草、一点茶叶、几块船用硬饼，还有他的比利壶和白铁缸子；火柴和盐自不待言。诸事安排得大致如意之后，他看了看表——他相信，此后许多个星期之内这将是最后一次——时辰约莫在七点钟。想起这块表多年前给他招来的麻烦，他取下鞍囊，重新打开，把表放了进去。随后他便动身攀登山坡，朝着他当年望见群像的那道鞍状山脊而去。
+他把毯子卷成一卷，挎在肩上；又带上烟斗、烟草、一点茶叶、几块船用硬饼，还有他的比利壶和小铁杯；火柴和盐自不待言。诸事安排得大致如意之后，他看了看表——他相信，此后许多个星期之内这将是最后一次——时辰约莫在七点钟。想起这块表多年前给他招来的麻烦，他取下鞍囊，重新打开，把表放了进去。随后他便动身攀登山坡，朝着他当年望见群像的那道鞍状山脊而去。
 
-## III My Father While Camping Is Accosted by Professors Hanky and Panky / 三、家父露营时遭汉基、潘基二教授搭讪
+## III My Father While Camping Is Accosted by Professors Hanky and Panky / 三、父亲露营时遭汉基、潘基二教授搭讪
 
 ===Original===
 My father found the ascent more fatiguing than he remembered it to have been. The climb, he said, was steady, and took him between four and five hours, as near as he could guess, now that he had no watch; but it offered nothing that could be called a difficulty, and the watercourse that came down from the saddle was a sufficient guide; once or twice there were waterfalls, but they did not seriously delay him.
@@ -331,10 +329,10 @@ He found the statues smaller than he had expected. He had said in his book﻿—
 The snow did not continue far down, but before long my father entered a thick bank of cloud, and had to feel his way cautiously along the stream that descended from the pass. It was some two hours before he emerged into clear air, and found himself on the level bed of an old lake now grassed over. He had quite forgotten this feature of the descent﻿—perhaps the clouds had hung over it; he was overjoyed, however, to find that the flat ground abounded with a kind of quail, larger than ours, and hardly, if at all, smaller than a partridge. The abundance of these quails surprised him, for he did not remember them as plentiful anywhere on the Erewhonian side of the mountains.
 
 ===Chinese===
-家父觉得这趟上山路，比他记忆中的累人得多。据他说，坡道走得匀实，如今没了表，只能尽着估摸，前后走了四五个钟头；好在路上没有什么称得上险阻的地方，从山鞍下来的那条水道，做向导尽够了；其间有一两处瀑布，也没有认真耽搁他。
+我父亲觉得这趟上山路，比他记忆中的累人得多。据他说，坡道走得匀实，如今没了表，只能尽着估摸，前后走了四五个钟头；好在路上没有什么称得上险阻的地方，从山鞍下来的那条水道，做向导尽够了；其间有一两处瀑布，也没有认真耽搁他。
 爬上约莫三千英尺之后，他开始留神细听，提防雕像那边传来鬼魂般的吟唱；结果什么也没有听见，只得继续苦挨，直到踏进一层星星点点的新雪——那是前一天降雪的一部分，他当时曾望见那场雪染白了更高的群山；因此他知道，此刻必定快到山鞍了。雪深得极快，待他走到雕像跟前，地上的积雪已有两三英寸厚。
 他发觉雕像比原先预想的小了些。他在那本书里——书是见到雕像许多个月之后写下的——说它们约有真人的六倍大，如今却觉得，说成四五倍也就尽够了。雕像的嘴大半叫雪堵住，因此即便当真起了大风（其实并没有风），它们也吟唱不成。至于其他方面，他觉得它们神秘慑人的气象，比起初见时毫不稍减。他绕着雕像转了两三圈，便继续赶路。
-雪没有向下延伸多远，可是不久家父便钻进了一团浓云，只好沿着自山隘下来的溪流，摸索着小心前行。约莫两个钟头后，他才钻出云外，透进清朗的空气，发觉自己站在一片平坦的古湖湖底上，如今那里早已长满青草。下山路上有这么一处，他竟忘了个干净——兴许当年云雾就罩在上面；不过他喜出望外地发现，这片平地上多的是一种鹌鹑，比我们这边的个头大，比起鹧鸪来即便小些也小不到哪里去。鹌鹑竟有这么多，他颇为诧异，因为据他记忆，大山属于埃瑞洪的一侧，哪里都不曾见过它们成群。
+雪没有向下延伸多远，可是不久父亲便钻进了一团浓云，只好沿着自山隘下来的溪流，摸索着小心前行。约莫两个钟头后，他才钻出云外，透进清朗的空气，发觉自己站在一片平坦的古湖湖底上，如今那里早已长满青草。下山路上有这么一处，他竟忘了个干净——兴许当年云雾就罩在上面；不过他喜出望外地发现，这片平地上多的是一种鹌鹑，比我们这边的个头大，比起鹧鸪来即便小些也小不到哪里去。鹌鹑竟有这么多，他颇为诧异，因为据他记忆，大山属于埃瑞洪的一侧，哪里都不曾见过它们成群。
 
 ===Original===
 The Erewhonian quail, like its now nearly, if not quite, extinct New Zealand congener, can take three successive flights of a few yards each, but then becomes exhausted; hence quails are only found on ground that is never burned, and where there are no wild animals to molest them; the cats and dogs that accompany European civilisation soon exterminate them; my father, therefore, felt safe in concluding that he was still far from any village. Moreover he could see no sheep or goat’s dung; and this surprised him, for he thought he had found signs of pasturage much higher than this. Doubtless, he said to himself, when he wrote his book he had forgotten how long the descent had been. But it was odd, for the grass was good feed enough, and ought, he considered, to have been well stocked.
@@ -343,7 +341,7 @@ What was he to say when people asked him, as they were sure to do, how he was li
 When, therefore, he saw the quails, he again felt as though some friendly spirit was smoothing his way before him. What more easy than to sell them at Coldharbour (for so the name of the town in which he had been imprisoned should be translated), where he knew they were a delicacy, and would fetch him the value of an English shilling a piece?
 
 ===Chinese===
-埃瑞洪鹌鹑同它如今近乎绝种——纵使尚未绝迹——的新西兰同类一样，能够连飞三阵，每阵几码，随后便力气用尽；因此鹌鹑只见于从不烧荒、又无野兽滋扰的地方；伴随欧洲文明一同到来的猫啊狗啊，很快便把它们斩尽杀绝；家父于是放心断定，自己离开任何村落都还远着呢。再者，他又看不见羊粪山羊粪；这也叫他诧异，因为他记得，自己曾在比这高得多的地方发现过放牧的痕迹。毫无疑问，他自忖道，写书的时候，他把下山那截路的漫长给忘了。不过这事也着实古怪，因为这草分明是顶好的牧草，照他看来，早该放满牲口才是。
+埃瑞洪鹌鹑同它如今近乎绝种——纵使尚未绝迹——的新西兰同类一样，能够连飞三阵，每阵几码，随后便力气用尽；因此鹌鹑只见于从不烧荒、又无野兽滋扰的地方；伴随欧洲文明一同到来的猫啊狗啊，很快便把它们斩尽杀绝；父亲于是放心断定，自己离开任何村落都还远着呢。再者，他又看不见羊粪山羊粪；这也叫他诧异，因为他记得，自己曾在比这高得多的地方发现过放牧的痕迹。毫无疑问，他自忖道，写书的时候，他把下山那截路的漫长给忘了。不过这事也着实古怪，因为这草分明是顶好的牧草，照他看来，早该放满牲口才是。
 一路攀爬，他未曾歇脚用餐，只边走边嚼了些饼干，此刻早已困乏，便痛痛快快歇了一大阵；歇过精神，他追获了两打上下的鹌鹑，一部分预备夜里宿营时吃，其余的则可帮他解一桩烦扰已久的难题。
 人家见了必定要问：您平日靠什么过活？到那时他该怎生作答？再者，在寻着稳妥门路出手几块天然金块之前，他上哪儿去弄足够的埃瑞洪钱币，撑到那一天？乘气球升空时，他身上原带着些埃瑞洪钱，可是气球临将落水那阵，他把随身诸物——除了身上穿的衣裳和手稿——连同钱一并抛了下去。如今他身边没有任何一件敢拿出去卖的东西；金子倒是不少，实际上却是身无分文。
 因此，一望见这些鹌鹑，他便又觉得，仿佛有哪位友善的精灵正在前头为他把路铺平。把它们拿到科尔德哈伯（Coldharbour）去卖——他昔日坐过牢的那座城，名字姑且照此翻译——岂不是再容易不过？他知道在那边这是稀罕美味，一只便可给他换回一枚英国先令的价值。
@@ -358,7 +356,7 @@ The voices drew nearer and nearer, and it was all my father could do to get back
 捉满两打，花了他两三个钟头。自忖存货已足，他便用灯芯草把鹌鹑的腿捆作一串，又把一根结实的木棍从整串里穿过去。不多时，他撞见一片矮松林，林下虽无多少灌木，遮蔽倒着实不小，还容他拾得足够的柴，生起一堆旺火。这正中下怀：白昼虽长，此刻已是黄昏，日头一落，空气便凛冽起来，寒气逼人。
 他决意就在这里过夜。他拣了树木最密的一片地方，生起火来，将四只鹌鹑拔毛净膛，从近旁的溪里灌满比利壶，用小铁杯沏了茶，把两只鸟架在炭火上烤熟吃了；诸事办毕，他点上烟斗，开始把各项事体细细思量。「到目前为止，一切顺利。」他自言自语道；不想这话还未在心里转过，人声骤然而起，吓了他一跳——还在相当远处，但分明正朝着他来。
 他即刻抄起比利壶、小铁杯、茶叶、饼干和毯子——这些物件他原打算次日一早便丢弃藏起——凡是能泄露他行藏的东西，他都火速搬进几码外的林子里，朝着人声来路的相反方向；鹌鹑却任它留在原处，烟斗和烟丝则揣进了衣袋。
-人声愈来愈近，家父好不容易才赶在听清他们谈什么之前回到火边，一脸清白地坐了下来。
+人声愈来愈近，父亲好不容易才赶在听清他们谈什么之前回到火边，一脸清白地坐了下来。
 
 ===Original===
 “Thank goodness,” said one of the speakers (of course in the Erewhonian language), “we seem to be finding somebody at last. I hope it is not some poacher; we had better be careful.”
@@ -369,8 +367,8 @@ The watch, however, was a very small matter; the dress of these two men (for the
 ===Chinese===
 「谢天谢地，」说话人中的一位开言道（用的自然是埃瑞洪语），「我们总算像是找着人了。但愿别是个偷猎的；咱们还是当心些好。」
 「胡说！」另一位道。「必定是巡山人中的一个。谁敢在王家禁苑里偷猎，还敢生火？你那表几点了？」
-「九点半。」说话人从黑暗里走进熊熊火光之中，那表仍擎在手里。家父瞥了一眼，看出它同自己将近二十年前初入埃瑞洪时所戴的那块一模一样。
-不过，表是桩小事；这两个人（统共也只有两个）的衣着才叫人心里发毛。他们穿的不是埃瑞洪装束。一个穿得像个英国人，或者说，像个一心要做成英国人的人；另一个穿着同样的衣裳，却整个儿前后颠倒，于是他脸朝着家父时，身子却似乎背对着家父，*vice verso*——反过来看亦复如是。这人的脑袋，说实在的，像是整个儿给拧转了过来；然而明明白白，若把他的衣裳剥去，他的构造同旁人并无二致。
+「九点半。」说话人从黑暗里走进熊熊火光之中，那表仍擎在手里。父亲瞥了一眼，看出它同自己将近二十年前初入埃瑞洪时所戴的那块一模一样。
+不过，表是桩小事；这两个人（统共也只有两个）的衣着才叫人心里发毛。他们穿的不是埃瑞洪装束。一个穿得像个英国人，或者说，像个一心要做成英国人的人；另一个穿着同样的衣裳，却整个儿前后颠倒，于是他脸朝着父亲时，身子却似乎背对着父亲，反过来看亦复如是（*vice verso*）。这人的脑袋，说实在的，像是整个儿给拧转了过来；然而明明白白，若把他的衣裳剥去，他的构造同旁人并无二致。
 
 ===Original===
 What could it all mean? The men were about fifty years old. They were well-to-do people, well clad, well fed, and were felt instinctively by my father to belong to the academic classes. That one of them should be dressed like a sensible Englishman dismayed my father as much as that the other should have a watch, and look as if he had just broken out of Bedlam, or as King Dagobert must have looked if he had worn all his clothes as he is said to have worn his breeches. Both wore their clothes so easily﻿—for he who wore them reversed had evidently been measured with a view to this absurd fashion﻿—that it was plain their dress was habitual.
@@ -378,9 +376,9 @@ My father was alarmed as well as astounded, for he saw that what little plan of 
 In less time than it will have taken the reader to get through the last foregoing paragraphs, my father took up the cue furnished him by the second speaker.
 
 ===Chinese===
-这一切究竟是什么名堂？两人都五十岁上下，家道殷实，衣着体面，滋养丰足，家父凭直觉便晓得他们是学界中人。其中一位竟穿得像个明白事理的英国人，另一位竟有怀表、那模样活像刚从贝德拉姆疯人院（Bedlam）里逃出来，又像达戈贝尔王（King Dagobert）——据说他连马裤都穿反了，倘若他周身衣裳也都这般穿法，想必就是那副尊容——这两桩事叫家父惊愕得不相上下。两人穿衣又都是那么熨帖自在——那位反着穿的，分明是照这荒唐款式量身裁衣的——可见这般装束早成了他们的家常便饭。
-家父又是惊愕又是心慌：他原先拟下的那一点点行动方略，看来非推倒重来不可，而下一步该朝哪个方向走，他全无主意；但他是个机敏人，深知人们脑子里一旦装进了某个念头，只消稍稍加以印证，那念头便会牢牢生根。第一个念头好比一株壮实的幼苗；只要能长，它就会长。
-读者把上边这几段读完所费的工夫，比家父接住第二位说话人递来的话头所费的工夫，还要多上一些。
+这一切究竟是什么名堂？两人都五十岁上下，家道殷实，衣着体面，滋养丰足，父亲凭直觉便晓得他们是学界中人。其中一位竟穿得像个明白事理的英国人，另一位竟有怀表、那模样活像刚从贝德拉姆疯人院（Bedlam）里逃出来，又像达戈贝尔王（King Dagobert）——据说他连马裤都穿反了，倘若他周身衣裳也都这般穿法，想必就是那副尊容——这两桩事叫父亲惊愕得不相上下。两人穿衣又都是那么熨帖自在——那位反着穿的，分明是照这荒唐款式量身裁衣的——可见这般装束早成了他们的家常便饭。
+父亲又是惊愕又是心慌：他原先拟下的那一点点行动方略，看来非推倒重来不可，而下一步该朝哪个方向走，他全无主意；但他是个机敏人，深知人们脑子里一旦装进了某个念头，只消稍稍加以印证，那念头便会牢牢生根。第一个念头好比一株壮实的幼苗；只要能长，它就会长。
+读者把上边这几段读完所费的工夫，比父亲接住第二位说话人递来的话头所费的工夫，还要多上一些。
 
 ===Original===
 “Yes,” said he, going boldly up to this gentleman, “I am one of the rangers, and it is my duty to ask you what you are doing here upon the King’s preserves.”
@@ -390,7 +388,7 @@ My father inwardly blessed the fog. He did not catch the name of the town, but p
 ===Chinese===
 「不错，」他壮起胆子，径直迎向那位先生，说道，「我便是巡山人之一，二位在这王家禁苑里做何营生，我有职责问个明白。」
 「正是，伙计，」对方答道。「我们是去山隘顶上看雕像的，持有桑奇斯顿市长签发的进入禁苑的许可证。去时遇了大雾，回时又遇了大雾，一路迷了路。」
-家父在心里为那场雾祝福。城名他没听真切，后来才发现，那名字通常就读作我笔下所写的这个音。
+父亲在心里为那场雾祝福。城名他没听真切，后来才发现，那名字通常就读作我笔下所写的这个音。
 
 ===Original===
 “Be pleased to show it me,” said my father in his politest manner. On this a document was handed to him.
@@ -398,9 +396,9 @@ I will here explain that I shall translate the names of men and places, as well 
 I would also express my regret that my father did not either uniformly keep to the true Erewhonian names, as in the cases of Senoj Nosnibor, Ydgrun, Thims, etc.﻿—names which occur constantly in Erewhon﻿—or else invariably invent a name, as he did whenever he considered the true name impossible. My poor mother’s name, for example, was really Nna Haras, and Mahaina’s Enaj Ysteb, which he dared not face. He, therefore, gave these characters the first names that euphony suggested, without any attempt at translation. Rightly or wrongly, I have determined to keep consistently to translation for all names not used in my father’s book; and throughout, whether as regards names or conversations, I shall translate with the freedom without which no translation rises above construe level.
 
 ===Chinese===
-「有劳，把许可证出示给在下一看。」家父拿出他最彬彬有礼的腔调说道。于是一纸文书递到了他手上。
+「有劳，把许可证出示给在下一看。」父亲拿出他最彬彬有礼的腔调说道。于是一纸文书递到了他手上。
 我在此说明：人名地名，连同文书的内容，我都要加以翻译；今后一切名字，也概照此办理。其实方才对桑奇斯顿一名，我正是这么做的。举个例说：读者马上就要结识的汉基、潘基两位，他们真正的埃瑞洪名字是苏科（Sukoh）和苏科普（Sukop）——这两个名字实在刺耳，英国公众读起来断无乐趣可言。务请读者相信，无论哪个名字，我都尽了最大努力，去传达原名中的神韵。
-我还想表示一点遗憾：家父当年既没有一律沿用真正的埃瑞洪名字——比如塞诺吉·诺斯尼博（Senoj Nosnibor）、伊德格伦（Ydgrun）、希姆斯（Thims）等等，这些名字在《埃瑞洪》一书里屡见屡出——也没有一概自创新名，尽管每逢他认为真名无可措手，他向来是这么办的。譬如我可怜的母亲，真名其实是娜·哈拉斯（Nna Haras），马海娜（Mahaina）的真名则是埃娜吉·伊斯特布（Enaj Ysteb），这两个名字家父都不敢领教。于是他给这些人物信手起了些读来顺口的名字，全然不事翻译。对也罢，错也罢，凡家父书中未曾用过的名字，我已打定主意一概以翻译出之；而且自始至终，无论名目还是言谈，我都要译得自由——不如此，任何翻译都超脱不出逐句硬译的窠臼。
+我还想表示一点遗憾：父亲当年既没有一律沿用真正的埃瑞洪名字——比如塞诺吉·诺斯尼博（Senoj Nosnibor）、伊德格伦（Ydgrun）、希姆斯（Thims）等等，这些名字在《埃瑞洪》一书里屡见屡出——也没有一概自创新名，尽管每逢他认为真名无可措手，他向来是这么办的。譬如我可怜的母亲，真名其实是娜·哈拉斯（Nna Haras），马海娜（Mahaina）的真名则是埃娜吉·伊斯特布（Enaj Ysteb），这两个名字父亲都不敢领教。于是他给这些人物信手起了些读来顺口的名字，全然不事翻译。对也罢，错也罢，凡父亲书中未曾用过的名字，我已打定主意一概以翻译出之；而且自始至终，无论名目还是言谈，我都要译得自由——不如此，任何翻译都超脱不出逐句硬译的窠臼。
 
 ===Original===
 Let me now return to the permit. The earlier part of the document was printed, and ran as follows:﻿—
@@ -427,8 +425,8 @@ What a mass of information did not my father gather as he read, but what a far g
 
 ===Chinese===
 接下来是一段手书：「XIX xii 29。兹准汉基教授——布里奇福德（Bridgeford）世俗智慧皇家教授；布里奇福德为治学重镇、无可怀疑者之城——暨该城超俗智慧皇家教授潘基教授，或二人中之一人」〔手书至此为止，许可证其余部分为印刷体〕「自本证日期起四十八小时内，自由通行王家禁苑；惟彼等不得杀害、不得使人杀害陛下之鹌鹑一只或数只，若他人已经杀害，亦不得食之，违者科以十二个月苦役监禁。」
-签名潦草得没法辨认，家父认它不出；底下却印着一行字：「太阳之子斯通市长，旧称科尔德哈伯。」
-家父一路读下去，得来的信息何其多；可他也看得分明：要把方略重新订得头绪清楚，还得先弄到手多少更大量的信息啊。
+签名潦草得没法辨认，父亲认它不出；底下却印着一行字：「太阳之子斯通市长，旧称科尔德哈伯。」
+父亲一路读下去，得来的信息何其多；可他也看得分明：要把方略重新订得头绪清楚，还得先弄到手多少更大量的信息啊。
 
 ===Original===
 “The year three,” indeed; and XIX xii 29, in Roman and Arabic characters! There were no such characters when he was in Erewhon before. It flashed upon him that he had repeatedly shown them to the Nosnibors, and had once even written them down. It could not be that﻿ ﻿… No, it was impossible; and yet there was the European dress, aimed at by the one Professor, and attained by the other. Again “XIX” what was that? “xii” might do for December, but it was now the 4th of December not the 29th. “Afforested” too? Then that was why he had seen no sheep tracks. And how about the quails he had so innocently killed? What would have happened if he had tried to sell them in Coldharbour? What other like fatal error might he not ignorantly commit? And why had Coldharbour become Sunchildston?
@@ -446,7 +444,7 @@ These thoughts raced through my poor father’s brain as he slowly perused the p
 “What do you think, Panky,” he added, turning to his brother Professor, “had we not better stay here till sunrise? We are both of us tired, and this fellow can make us a good fire. It is very dark, and there will be no moon this two hours. We are hungry, but we can hold out till we get to Sunchildston; it cannot be more than eight or nine miles further down.”
 
 ===Chinese===
-「我叫潘基，」揣表的那位说——就是那个衣裳反穿、又疑心家父是偷猎者的。
+「我叫潘基，」揣表的那位说——就是那个衣裳反穿、又疑心父亲是偷猎者的。
 「我叫汉基。」另一位道。
 「潘基，你看怎样，」他又转向教授同僚，「咱们何不在这儿挨到日出再走？咱们俩都乏了，这人还能替咱们生一堆好火。天黑得很，这两个钟头里头不会有月亮。咱们是饿了，可咬紧牙关，撑到桑奇斯顿总还行；再往下走，充其量不过八九英里。」
 
@@ -456,8 +454,8 @@ Quick as thought my father answered, “The Head Ranger sent me a message this m
 “See what comes,” said Panky, “of having a whippersnapper not yet twenty years old in the responsible post of Head Ranger. As for this fellow, he may be speaking the truth, but I distrust him.”
 
 ===Chinese===
-潘基点头应允，可随即猛地转向家父：「伙计，你怎么穿着禁穿的衣裳？为什么不穿巡山人制服？还有这一大串鹌鹑，又是怎么说？」原来他心里那株「此人分明是个偷猎者」的幼苗，正在拼命生长。
-家父应声而答，快得如同不假思索：「首席巡山人今早捎话给我，要我明天下午在桑奇斯顿交给他三打鹌鹑。至于衣裳，穿这身追鹌鹑，追得快些；只要我们穿的是旧衣，临近城前换上制服，他便一字不问。我的制服就放在谷上去一个半钟头路程的巡山人歇脚棚里。」
+潘基点头应允，可随即猛地转向父亲：「伙计，你怎么穿着禁穿的衣裳？为什么不穿巡山人制服？还有这一大串鹌鹑，又是怎么说？」原来他心里那株「此人分明是个偷猎者」的幼苗，正在拼命生长。
+父亲应声而答，快得如同不假思索：「首席巡山人今早捎话给我，要我明天下午在桑奇斯顿交给他三打鹌鹑。至于衣裳，穿这身追鹌鹑，追得快些；只要我们穿的是旧衣，临近城前换上制服，他便一字不问。我的制服就放在谷上去一个半钟头路程的巡山人歇脚棚里。」
 「瞧瞧，」潘基道，「这就是让一个不满二十岁的黄口小儿居首席巡山人这等要职的下场。至于这家伙，他说的或许是实情，可我信不过。」
 
 ===Original===
@@ -466,7 +464,7 @@ Quick as thought my father answered, “The Head Ranger sent me a message this m
 “I see, I see.” Then, turning to Panky, he said, “Of course, they are wanted for the Mayor’s banquet on Sunday. By the way, we have not yet received our invitation; I suppose we shall find it when we get back to Sunchildston.”
 
 ===Chinese===
-「这人没毛病，潘基，」汉基道，「瞧着倒是个够正派的汉子。」接着又问家父：「你得了几对？」说罢朝那串鸟望了一眼，眼里不无艳羡。
+「这人没毛病，潘基，」汉基道，「瞧着倒是个够正派的汉子。」接着又问父亲：「你得了几对？」说罢朝那串鸟望了一眼，眼里不无艳羡。
 「先生，我干了一整天，才得了八对。明天还非再追十对不可。」
 「明白，明白。」随后他转向潘基：「不消说，是备着星期日市长宴席用的。对了，咱们的请帖还没收到呢；想来回到桑奇斯顿就能见着。」
 
@@ -476,9 +474,9 @@ Thus tenderly did he water the Professor’s second seedling. But Panky had his 
 “And what, pray, my man,” he said somewhat peremptorily to my father, “are those two plucked quails doing? Were you to deliver them plucked? And what bird did those bones belong to which I see lying by the fire with the flesh all eaten off them? Are the under-rangers allowed not only to wear the forbidden dress but to eat the King’s quails as well?”
 
 ===Chinese===
-「星期日，星期日，又是星期日！」家父心中暗暗叫苦；脸上却纹丝不动，只朝汉基教授木然说道：「先生，您说的一准儿对；不过这话并没有人对我讲过，我只领了一句话：把鸟送到便是。」
+「星期日，星期日，又是星期日！」父亲心中暗暗叫苦；脸上却纹丝不动，只朝汉基教授木然说道：「先生，您说的一准儿对；不过这话并没有人对我讲过，我只领了一句话：把鸟送到便是。」
 他便是这样殷勤地浇灌着教授的第二株幼苗。可是潘基自己也有株幼苗，而且像该隐一样，眼看汉基那株欣欣向荣、自己这株日渐枯萎，不免妒意横生。
-「那么倒要请问，伙计，」他语气颇为专横地对家父说，「那两只拔了毛的鹌鹑是做什么的？难道交货还兴预先拔好毛？火边那副肉已啃尽的骨头，原是只什么鸟？难道副巡山人不但获准穿禁穿的衣裳，连国王的鹌鹑也获准吃么？」
+「那么倒要请问，伙计，」他语气颇为专横地对父亲说，「那两只拔了毛的鹌鹑是做什么的？难道交货还兴预先拔好毛？火边那副肉已啃尽的骨头，原是只什么鸟？难道副巡山人不但获准穿禁穿的衣裳，连国王的鹌鹑也获准吃么？」
 
 ===Original===
 The form in which the question was asked gave my father his cue. He laughed heartily, and said, “Why, sir, those plucked birds are landrails, not quails, and those bones are landrail bones. Look at this thighbone; was there ever a quail with such a bone as that?”
@@ -486,9 +484,9 @@ I cannot say whether or no Professor Panky was really deceived by the sweet effr
 My father, when I suggested this to him, would not hear of it. “Oh no,” he said; “the man knew well enough that I was lying.” However this may be, the Professor’s manner changed.
 
 ===Chinese===
-这一问的问法，倒给家父递了话柄。他开怀大笑，说：「哎呀先生，那两只拔了毛的是秧鸡（landrail），不是鹌鹑；那些骨头也是秧鸡骨头。您瞧这根腿骨——哪只鹌鹑长过这样的骨头？」
-潘基教授究竟是不是真被家父递骨头时那副和颜悦色的厚脸皮蒙过去了，我无从断言。倘若他真上了当，他那样作答，也纯粹是出于一种学究脾气——断断容不得任何人在任何问题上，比自己更在行。
-这话我向家父提过，他无论如何不肯认账。「哪儿的话，」他说，「那人心里清楚得很，知道我在撒谎。」姑无论真相如何，教授的态度变了。
+这一问的问法，倒给父亲递了话柄。他开怀大笑，说：「哎呀先生，那两只拔了毛的是秧鸡（landrail），不是鹌鹑；那些骨头也是秧鸡骨头。您瞧这根腿骨——哪只鹌鹑长过这样的骨头？」
+潘基教授究竟是不是真被父亲递骨头时那副和颜悦色的厚脸皮蒙过去了，我无从断言。倘若他真上了当，他那样作答，也纯粹是出于一种学究脾气——断断容不得任何人在任何问题上，比自己更在行。
+这话我向父亲提过，他无论如何不肯认账。「哪儿的话，」他说，「那人心里清楚得很，知道我在撒谎。」姑无论真相如何，教授的态度变了。
 
 ===Original===
 “You are right,” he said, “I thought they were landrail bones, but was not sure till I had one in my hand. I see, too, that the plucked birds are landrails, but there is little light, and I have not often seen them without their feathers.”
@@ -497,7 +495,7 @@ My father, when I suggested this to him, would not hear of it. “Oh no,” he s
 
 ===Chinese===
 「你说得对，」他说。「我原就当是秧鸡骨头，只是不拿到手里，不敢断定。那两只拔了毛的鸟是秧鸡，我也看出来了；只是天光太暗，它们不长毛的模样，我又不常见。」
-「我想，」家父后来对我说，「汉基是听懂了他朋友话里的锋芒的，因为他当时说：『潘基，我饿得很哪。』」
+「我想，」父亲后来对我说，「汉基是听懂了他朋友话里的锋芒的，因为他当时说：『潘基，我饿得很哪。』」
 「哎呀汉基，汉基，」另一位忙道，把粗厉的嗓音调得相当悦耳。「可别把这可怜人教坏了。」
 
 ===Original===
@@ -509,9 +507,9 @@ My father saw he was safe. He said, “Perhaps some of them might prove to be so
 
 ===Chinese===
 「潘基，收起那套吧；咱们眼下可不在布里奇福德。我饿得很，而且我瞧这串鸟里，倒有一半怕不是鹌鹑，是秧鸡。」
-家父看出自己稳操胜券了。他说：「先生，在某种情势之下，那里面或者真有几分是秧鸡，也未可知。先生，我是个穷人哪。」
-「哪儿的话，哪儿的话，」汉基说着，往家父手里塞了一笔钱，约合半克朗。
-「先生，我不懂您的意思，」家父道，「就算懂，半克朗也万万不够。」
+父亲看出自己稳操胜券了。他说：「先生，在某种情势之下，那里面或者真有几分是秧鸡，也未可知。先生，我是个穷人哪。」
+「哪儿的话，哪儿的话，」汉基说着，往父亲手里塞了一笔钱，约合半克朗。
+「先生，我不懂您的意思，」父亲道，「就算懂，半克朗也万万不够。」
 「汉基，」潘基道，「你真该拜这家伙为师才是。」
 
 ## IV My Father Overhears More of Hanky and Panky’s Conversation / 四、父亲再偷听汉基与潘基的谈话
@@ -822,7 +820,7 @@ Presently Hanky said to my father quite civilly, “And what, my good man, do yo
 “I have had enough of them; tomorrow morning I shall take them with me to the Blue Pool, and drop them into it.”
 
 ===Chinese===
-「都在这儿，老爷。」说着他钻进树林，回来时捧着毯子、比利壶、白铁杯、茶叶，还有那袋天然金块——他一直把这些搁在随手可取的地方。
+「都在这儿，老爷。」说着他钻进树林，回来时捧着毯子、比利壶、小铁杯、茶叶，还有那袋天然金块——他一直把这些搁在随手可取的地方。
 
 「这可真古怪。」汉基说。自打听说此人时不时还杀人，他对父亲已渐渐生出几分惧意。
 
@@ -934,7 +932,7 @@ While ascending, he pieced together the information he had picked up from the Pr
 ===Chinese===
 前两章所记的种种变故，前后约莫占去两个钟头；因此，待我父亲得以循原路折返、朝他那天清晨离开的营地走去时，已近午夜了。这一步非走不可，因为他如今已经知道，自己身上这套行头乃属禁服，再往远处去一步也不行。这个时辰，在他抵达那些雕像之前，谅必不会撞见什么巡山人（ranger）；只要奋力赶一程，他便来得及赶在两位教授的通行证期满之前越过禁苑的界线。倘或有人盘诘，他也只好厚起脸皮硬挺，一口咬定自己就是证上开列的那两个人当中的一个。
 他尽管疲惫不堪，依他自己所能估计的，凌晨三点前后还是赶到了那些雕像跟前。此前刮过的那一点点风本是暖风，于是他留下的足迹——两位教授在他走过之后不久必定看见过——如今已杳然无踪。月光之下，那些雕像显得煞是诡异，好在它们并没有吟唱。
-一路向上攀登时，他把从两位教授那里零星听来的消息拼凑了起来。显然，那位「太阳之子」，或者说太阳的孩子，不是别人，正是他自己；而科尔德哈伯（Coldharbour）这个新名字，无疑意在纪念这样一桩事实：那是他抵达埃瑞洪后最先到达的一座城。同样显然的是，人们认定他出身超乎凡类——他乘气球腾空而去，众人视之为奇迹，倒也并不全无道理。数百年来，埃瑞洪人一直在抹除有关他们旧日文明的一切知识；考古学家们固然还能从博物馆里、从几部既难求得、更难读懂的书卷里捡拾一点残屑，然而考古学家寥寥可数，况且纵使他们真做过些研究（做没做也无从考证），他们的辛劳也从未下逮于大众。既然如此，神话这蘑菇般的菌种——它在那饱蓄无知的大气里本就无处不在——落到一方为迎接它而铺垫得如此妥帖的土壤上便发了芽，又何足为怪呢？
+一路向上攀登时，他把从两位教授那里零星听来的消息拼凑了起来。显然，那位「太阳之子」，或者说太阳的孩子，不是别人，正是他自己；而科尔德哈伯（Coldharbour）的那个新名字，无疑意在纪念这样一桩事实：那是他抵达埃瑞洪后最先到达的一座城。同样显然的是，人们认定他出身超乎凡类——他乘气球腾空而去，众人视之为奇迹，倒也并不全无道理。数百年来，埃瑞洪人一直在抹除有关他们旧日文明的一切知识；考古学家们固然还能从博物馆里、从几部既难求得、更难读懂的书卷里捡拾一点残屑，然而考古学家寥寥可数，况且纵使他们真做过些研究（做没做也无从考证），他们的辛劳也从未下逮于大众。既然如此，神话这蘑菇般的菌种——它在那饱蓄无知的大气里本就无处不在——落到一方为迎接它而铺垫得如此妥帖的土壤上便发了芽，又何足为怪呢？
 
 ===Original===
 He saw it all now. It was twenty years next Sunday since he and my mother had eloped. That was the meaning of XIX xii 29. They had made a new era, dating from the day of his return to the palace of the sun with a bride who was doubtless to unite the Erewhonian nature with that of the sun. The New Year, then, would date from Sunday, December 7, which would therefore become XX i 1. The Thursday, now nearly if not quite over, being only two days distant from the end of a month of thirty-one days, which was also the last of the year, would be XIX xii 29, as on the Professors’ permit.
@@ -944,7 +942,7 @@ Going back to my father’s reflections, he perceived that the Erewhonians had n
 ===Chinese===
 如今他把一切都看明白了。到下个星期日，他和我母亲私奔便满二十年了。这便是 XIX xii 29 的含义。他们开创了一个新纪元，从他把新娘带回太阳之宫的那一天起算——那位新娘，无疑是要把埃瑞洪的天性与太阳的天性合而为一的。如此说来，新年将从 12 月 7 日星期日起算，那一天于是便成了 XX i 1。而这个星期四——眼下即使尚未过完，也差不多要过完了——离一个三十一天的月尾只差两天，而那个月又正是一年的末月，所以按两位教授那张通行证上的写法，正是 XIX xii 29。
 我在此想说明一点，后文某页上它会更见分明——我是说，埃瑞洪人按照他们的新教理，并不把太阳奉为神，除非单就这个世界及其余诸行星而论。我父亲当年给他们讲过一点天文学，并使他们确信：一切恒星都是同我们的太阳一样的太阳，各有行星环绕回旋，那些行星上多半也栖居着有智慧的生灵，不管它们同我们如何地不相像。由此他们演化出一套理论：太阳是这个行星体系的主宰，必须把他奉作人形，一如他们曾把空气之神、时间与空间之神、希望之神、正义之神，以及我父亲书中提及的其余神祇奉作人形那样。他们仍旧笃信这些神祇确实存在，只是如今一概使之臣属于太阳。他们距离我们自己的上帝观念最近的一步，是说上帝乃普天之下一切太阳的主宰——诸太阳之于上帝，恰如我们的行星及其居民之于我们的太阳。他们否认上帝对一个太阳及其体系比对另一个更感兴趣。一切太阳连同各自的随行行星，都被视为同等的他的儿女；他把对各自主宰体系的督察与护佑，分派给每一个太阳。因此他们说，我们可以向空气之神等等祈祷，甚至可以向太阳祈祷，却断断不可向上帝祈祷。我们可以感谢他照看诸太阳，但再往前一步，是使不得的。
-回到我父亲的思绪上来：他察觉，埃瑞洪人不但采用了我们的历法——当年他向诺斯尼博一家（the Nosnibors）就不止一遍地讲说过——还采用了我们的星期制，并且同我们一样，把星期日奉为大节。下个星期日，为纪念他飞升后第二十年，他们将把一座庙宇奉献给他；庙里要有一幅画，画的是他携尘世的新娘升天途中的情景，乘一辆由四匹黑白相间的马拉的车——不过汉基教授曾言之凿凿地断言，那不过是几只鹳罢了。
+回到我父亲的思绪上来：他察觉，埃瑞洪人不但采用了我们的历法——当年他向诺斯尼博一家（the Nosnibors）就不止一遍地讲说过——还采用了我们的星期制，并且同我们一样，把星期日奉为大节。下个星期日，为纪念他飞升后第二十年，他们将把一座神殿奉献给他；殿里要有一幅画，画的是他携尘世的新娘升天途中的情景，乘一辆由四匹黑白相间的马拉的车——不过汉基教授曾言之凿凿地断言，那不过是几只鹳罢了。
 
 ===Original===
 Here I interrupted my father. “But were there,” I said, “any storks?”
@@ -966,7 +964,7 @@ Hanky and Panky again. He remembered Bridgeford as the town where the Colleges o
 至于潘基教授那身衣裳前后颠倒的问题，他想起自己当年把旧衣给了王后，还曾想过：她满可以寻一个像样些的假人来陈列它们，何必用那个无头的稻草人——不过他料想，那大约已是她的女官们仓促间所能弄到手的最好的了。倘若那个假人此后从未更换，那么国王一眼之下分不清前后，或许也就不足为怪；而他头一回想岔了，再改口的机会便微乎其微，因为他的第一个念头往往就是他的最后一个念头。不过这件事，他还得多打听打听。
 再有，那块怀表又怎么说呢？他们对机械的看法，难道也变了？抑或凡是他亲手携带进去的机械，都可破例不论？
 还有雅拉姆。她同他分手之后，想必不久便嫁了人。如此说来，她如今已是市长夫人，而且显见得在桑奇斯顿（Sunch'ston）——他想，这地方如今总得这样称呼了——凡事大抵能依自己的意思办。谢天谢地，她境况顺遂！得知她骨子里是个怀疑论者，倒也有趣；她那个浅色头发的儿子，如今的首席巡山人，也是一路。那个儿子？刚满二十岁！婚后七个月便出生！那么市长无疑也是浅色头发了；只是那两个家伙，怎么就不肯说明白雅拉姆是哪个月成的婚呢？倘若他走后不久她便嫁了，那么不曾派人去请他、也不曾写信给他，缘故便都在这里了。求上天保佑，果真如此。至于时下的闲话，人的嘴是封不住的；孩子生得端正健旺，他是谁生的，与他们何干？「不过，」我父亲心想，「幸而我下山的路上没有撞见他。我宁可死在旁人手里。」
-又是汉基和潘基。他记得布里奇福德（Bridgeford）是非理性学院（the Colleges of Unreason）最盛行的城；他到过那里，却忘了它素来号称「无可怀疑者之城」。那里的教授们，星期日显然要大举云集；其中两位既然抢劫了他，他倒可以宽恕他们，因为他从他们身上套来的消息，已给了他一处立足之地（pied à terre）。况且埃瑞洪的钱，他要多少已有多少，因为他已拿定主意，一俟瞻仰过那座奉献给他本人的庙宇，便即刻取路回程。他明知无证横越禁苑要冒怎样的风险，无奈好奇心太盛，便决意豁出去试一试了。
+又是汉基和潘基。他记得布里奇福德（Bridgeford）是非理性学院（the Colleges of Unreason）最盛行的城；他到过那里，却忘了它素来号称「无可怀疑者之城」。那里的教授们，星期日显然要大举云集；其中两位既然抢劫了他，他倒可以宽恕他们，因为他从他们身上套来的消息，已给了他一处立足之地（pied à terre）。况且埃瑞洪的钱，他要多少已有多少，因为他已拿定主意，一俟瞻仰过那座奉献给他本人的神殿，便即刻取路回程。他明知无证横越禁苑要冒怎样的风险，无奈好奇心太盛，便决意豁出去试一试了。
 
 ===Original===
 Soon after he had passed the statues he began to descend, and it being now broad day, he did so by leaps and bounds, for the ground was not precipitous. He reached his old camp soon after five﻿—this, at any rate, was the hour at which he set his watch on finding that it had run down during his absence. There was now no reason why he should not take it with him, so he put it in his pocket. The parrots had attacked his saddlebags, saddle, and bridle, as they were sure to do, but they had not got inside the bags. He took out his English clothes and put them on﻿—stowing his bags of gold in various pockets, but keeping his Erewhonian money in the one that was most accessible. He put his Erewhonian dress back into the saddlebags, intending to keep it as a curiosity; he also refreshed the dye upon his hands, face, and hair; he lit himself a fire, made tea, cooked and ate two brace of quails, which he had plucked while walking so as to save time, and then flung himself on to the ground to snatch an hour’s very necessary rest. When he woke he found he had slept two hours, not one, which was perhaps as well, and by eight he began to reascend the pass.
@@ -1038,7 +1036,7 @@ The youth was much interested. “Did you really see him ascend?” he asked; �
 
 ===Chinese===
 记着从两位教授那里听来的、有关这位巡山人见解的话，我父亲把「盛大典礼」几个字念得略略带一点讥诮。那青年迅捷而锐利地瞥了他一眼，笑着说：「典礼么，倒确乎够盛大的。」
-「他们盖的这座庙可真气派，」我父亲说。「那幅画我还不曾见过，据说那四匹黑白相间的马画得壮丽非凡。太阳之子升天，我是亲眼看见的；可天上并没有马，连像马的东西也没有。」
+「他们盖的这座神殿可真气派，」我父亲说。「那幅画我还不曾见过，据说那四匹黑白相间的马画得壮丽非凡。太阳之子升天，我是亲眼看见的；可天上并没有马，连像马的东西也没有。」
 那青年大感兴趣。「您当真亲眼看见他升天？」他问，「那么请问，您以为这究竟是怎么回事？」
 「不管究竟是怎么回事，反正马是没有的。」
 
@@ -1188,8 +1186,6 @@ My father turned sad and unsatisfied away.
 
 「这是我应得的报应，」他自言自语道，「他本来就不该做我的儿子；可是话说回来，既然这样的人竟能用这样或那样的法子来到世上，世人总不该对那来路问长问短。他这一走，眼前的一切显得多么凄凉啊。」
 
----
-
 ===Original===
 By this time it was three o’clock, and in another few minutes my father came upon the ashes of the fire beside which he and the Professors had supped on the preceding evening. It was only some eighteen hours since they had come upon him, and yet what an age it seemed! It was well the Ranger had left him, for though my father, of course, would have known nothing about either fire or poachers, it might have led to further falsehood, and by this time he had become exhausted﻿—not to say, for the time being, sick of lies altogether.
 
@@ -1228,7 +1224,7 @@ On reflection, he concluded that the hidden property was not likely to be far fr
 He then put the billy, pannikin, and tea, back again inside the blanket, which he tied neatly up, tie for tie with the Professor’s own flax, leaving no sign of any disturbance. He again swarmed the sucker, till he reached the bough to which the blanket and its contents had been made fast, and having attached the bundle, he dropped it back into the hollow of the tree. He did everything quite leisurely, for the Professors would be sure to wait till nightfall before coming to fetch their property away.
 
 ===Chinese===
-盘算一番之后，他断定那批藏起来的财物多半离他此刻立足的地方不远。两位教授会等往桑奇斯顿方向走下相当一程之后再作计较，这样日后要搬动财物时取起来更便当；可一旦碰上小径，又见到种种表明人烟住处不会太远的迹象，他们便会开始物色一个藏东西的地方。而且十之八九，头一个碰上的也就将就用了。「哎呀，我的天，」他失声道，「这棵树是空心的；不知道是不是——」抬头一看，只见一小条毫不起眼的叶子——正是埃瑞洪人趁它青绿时普遍拿来当细绳、甚至当绳索用的那种极其坚韧的纤维叶。长这种叶子的植株，同新西兰遍地皆是的新西兰麻（*Phormium tenax*）——即当地人口中的 flax（亚麻）——如此相像，以至今后我就径直管它叫亚麻；其实在前文某页，我早已不加说明地这样称呼过了；因为这植物在大山脉的两侧都能生长。于是我父亲望见的那根亚麻条，就拴在离地不高的所在，缠绕在一条自栗树根部生出的粗壮萌蘖枝的枝条上，又从那里朝着母树开始空心的部位延展约两英尺光景，末梢便隐没进下面的树洞里去了。我父亲攀着那根萌蘖枝一路上去，直到够着拴亚麻条的那根树枝，没费什么周章，转眼便发觉自己正从树底往上拖拽一件什么东西。说时迟那时快，他已望见自己那条熟识的红毯子从树洞破口的边缘冒出头来；再一眨眼，包裹落到地上，发出叮零当啷的一声响。响声来自裹在毯子里的比利壶和小铁杯。至于毯子，则两头以及中间好几个地方都捆得紧紧的；我父亲心里暗暗佩服两位教授，把他们买下的东西打得这样利落、藏得这样妥帖。「不过，」他笑着自忖道，「我看他们俩准是一个踩上另一个的背，才够得着那根树枝的。」
+盘算一番之后，他断定那批藏起来的财物多半离他此刻立足的地方不远。两位教授会等往桑奇斯顿方向走下相当一程之后再作计较，这样日后要搬动财物时取起来更便当；可一旦碰上小径，又见到种种表明人烟住处不会太远的迹象，他们便会开始物色一个藏东西的地方。而且十之八九，头一个碰上的也就将就用了。「哎呀，我的天，」他失声道，「这棵树是空心的；不知道是不是——」抬头一看，只见一小条毫不起眼的叶子——正是埃瑞洪人趁它青绿时普遍拿来当细绳、甚至当绳索用的那种极其坚韧的纤维叶。长这种叶子的植株，同新西兰遍地皆是的新西兰麻（*Phormium tenax*）——即当地人口中的「亚麻」（flax）——如此相像，以至今后我就径直管它叫亚麻；其实在前文某页，我早已不加说明地这样称呼过了；因为这植物在大山脉的两侧都能生长。于是我父亲望见的那根亚麻条，就拴在离地不高的所在，缠绕在一条自栗树根部生出的粗壮萌蘖枝的枝条上，又从那里朝着母树开始空心的部位延展约两英尺光景，末梢便隐没进下面的树洞里去了。我父亲攀着那根萌蘖枝一路上去，直到够着拴亚麻条的那根树枝，没费什么周章，转眼便发觉自己正从树底往上拖拽一件什么东西。说时迟那时快，他已望见自己那条熟识的红毯子从树洞破口的边缘冒出头来；再一眨眼，包裹落到地上，发出叮零当啷的一声响。响声来自裹在毯子里的比利壶和小铁杯。至于毯子，则两头以及中间好几个地方都捆得紧紧的；我父亲心里暗暗佩服两位教授，把他们买下的东西打得这样利落、藏得这样妥帖。「不过，」他笑着自忖道，「我看他们俩准是一个踩上另一个的背，才够得着那根树枝的。」
 
 「当然了，」他想，「金块他们准是随身带走了。」可他方才似乎除了叮零当啷之外，还听见咚的一声闷响。他解开毯子，细心地解开每一个结，把亚麻条留着。待到完全展开，他又惊又喜地发现：小铁杯在比利壶里，金块连着那张收据又在小铁杯里。装茶叶的纸已经破了，便被裹在一块标着汉基名字的手帕里。
 
@@ -1328,7 +1324,7 @@ Presently he passed the new temple, but it was too dark for him to do more than 
 
 同上文描述较详的那家铺子一样，这里也一目了然：当年那些反机器的敕令业已废除，因为店中摆着体力测力机，恰如那边的道德测力机；这样的机器，在旧法之下是片刻也容不得的。
 
-父亲赶在最后几家铺子打烊之前，把东西置办齐了。他注意到，几乎家家铺子都摆满了冠有「落成纪念」字样的货品。有落成纪念姜饼，模印着新神殿的图样；有落成纪念糖浆、落成纪念手帕，手帕上也是神殿，一角还印着家父本人一幅高度理想化的肖像。马车和马匹的图样比比皆是；糖果糕点铺里，陈设着新近发现的圣物的模型——照父亲看来，那是用一小撮樱桃或草莓、外浇厚厚的巧克力做成的。一家裁缝铺门外贴着一张耀眼夺目的广告，只能照实译出如下：「请试本店落成纪念裤，每条十先令六便士。」
+父亲赶在最后几家铺子打烊之前，把东西置办齐了。他注意到，几乎家家铺子都摆满了冠有「落成纪念」字样的货品。有落成纪念姜饼，模印着新神殿的图样；有落成纪念糖浆、落成纪念手帕，手帕上也是神殿，一角还印着父亲本人一幅高度理想化的肖像。马车和马匹的图样比比皆是；糖果糕点铺里，陈设着新近发现的圣物的模型——照父亲看来，那是用一小撮樱桃或草莓、外浇厚厚的巧克力做成的。一家裁缝铺门外贴着一张耀眼夺目的广告，只能照实译出如下：「请试本店落成纪念裤，每条十先令六便士。」
 
 不久他路过新神殿，无奈天色已黑，他只看得出那是一座庞然的殿宇，所费的钱财必无可估量。他每拐一个弯，便越发触目惊心：他已经闯下的祸害，他体认得越发透彻；而这祸害比起日后将要滋长起来的，又必是区区小数。
 
@@ -1368,7 +1364,7 @@ The shops were by this time closed, but the keepers of a few stalls were trying 
 ===Chinese===
 据父亲事后告诉我，上面这番思量，统共不过占了他三四分钟；此前有好几秒钟，一阵晕眩逼得他抓住随手够得着的头一样东西，才没有跌倒；此刻晕眩已消散得无影无踪，他面前的路也似乎变得舒坦而清楚。他拿定主意：正办是买些吃食，趁通行证还有效即刻动身回程，把卖给两位教授的东西径自取回，至于埃瑞洪人，且由他们同上天乐意降下的命运去各显神通地挣扎吧。
 
-然而，这条路未免太豪迈了。他累了，想找张床睡一夜；他饿了，想饱餐一顿实实在在的饭；何况他还存着好奇，想看看那座奉献给他本人的神殿，听听汉基的布道。此外还有一层难处：要取回卖给教授们的东西，就得不退还他们的 4 英镑 10 先令，因为毯子等物他缺不得；就算留下一袋天然金块，拴牢在吸盘上，也要么摆在显眼之处，多半要被人偷走，要么藏得太过巧妙，教授们永远找它不着。于是他折中定计：且在桑奇斯顿吃晚饭、睡一宿，明天尽量不惹人注目地挨过去，把脸和头发上的染色加深，指望容貌一改，神殿落成典礼上便无人认出他来。他不打算做任何叫民众幻灭的事——那样只会把坏事弄得更坏。礼拜一完，他便动身往禁苑去；待天色黑透，再摸向雕像。他指望这样的大日子，巡山人们多半会齐集桑奇斯顿；万一还有留守的，他也只能仗着无月的夜色和自己伶俐的眼耳，平安穿过禁苑了。
+然而，这条路未免太豪迈了。他累了，想找张床睡一夜；他饿了，想饱餐一顿实实在在的饭；何况他还存着好奇，想看看那座奉献给他本人的神殿，听听汉基的布道。此外还有一层难处：要取回卖给教授们的东西，就得不退还他们的 4 英镑 10 先令，因为毯子等物他缺不得；就算留下一袋天然金块，拴牢在萌蘖枝上，也要么摆在显眼之处，多半要被人偷走，要么藏得太过巧妙，教授们永远找它不着。于是他折中定计：且在桑奇斯顿吃晚饭、睡一宿，明天尽量不惹人注目地挨过去，把脸和头发上的染色加深，指望容貌一改，神殿落成典礼上便无人认出他来。他不打算做任何叫民众幻灭的事——那样只会把坏事弄得更坏。礼拜一完，他便动身往禁苑去；待天色黑透，再摸向雕像。他指望这样的大日子，巡山人们多半会齐集桑奇斯顿；万一还有留守的，他也只能仗着无月的夜色和自己伶俐的眼耳，平安穿过禁苑了。
 
 此时铺子都已关门，只有几个摊主还在灯下兜售未脱手的货物。其中有个书摊，父亲把眼睛在几册书上一扫，见到一册题为——
 
@@ -1386,17 +1382,17 @@ Other titles ran﻿—
 > *The Physics of Vicarious Existence*, by Dr. Gurgoyle, President of the Musical Banks for the Province of Sunch’ston. 8vo, 20 pp. 6d.
 
 ===Chinese===
-> *《太阳之子居埃瑞洪言行录》*，书末并附其偕埃瑞洪新娘返回太阳之宫始末信史。本版为音乐银行总长及副总长唯一核定之版本，其余诸本皆残缺讹误。——布里奇福德，XVIII 年，150 页，8 开本，定价 3 先令。
+> 《太阳之子居埃瑞洪言行录》，书末并附其偕埃瑞洪新娘返回太阳之宫始末信史。本版为音乐银行总长及副总长唯一核定之版本，其余诸本皆残缺讹误。——布里奇福德，XVIII 年，150 页，8 开本，定价 3 先令。
 
-读者自会明白：这些价钱，我已是尽量折成英国等值报出的。
+读者自会明白：这些价钱，我已是尽量折成英国等值报出的。另一个书名是——
 
-> *《离婚圣事：应时布道一篇》*，桑奇斯顿省音乐银行总长古戈伊尔博士（Dr. Gurgoyle）宣讲。8 开本，16 页，6 便士。
+> 《离婚圣事：应时布道一篇》，桑奇斯顿省音乐银行总长古戈伊尔博士（Dr. Gurgoyle）宣讲。8 开本，16 页，6 便士。
 
 其余书名有——
 
-> *《不完美箴言》*。8 开本，20 页，6 便士。
-> *《卫生学；或，如何给你的医生下诊断》*。8 开本，10 页，3 便士。
-> *《代人生存的物理学》*，桑奇斯顿省音乐银行总长古戈伊尔博士著。8 开本，20 页，6 便士。
+> 《不完美箴言》。8 开本，20 页，6 便士。
+> 《卫生学；或，如何给你的医生下诊断》。8 开本，10 页，3 便士。
+> 《代人生存的物理学》，桑奇斯顿省音乐银行总长古戈伊尔博士著。8 开本，20 页，6 便士。
 
 ===Original===
 There were many other books whose titles would probably have attracted my father as much as those that I have given, but he was too tired and hungry to look at more. Finding that he could buy all the foregoing for 4s. 9d., he bought them and stuffed them into the valise that he had just bought. His purchases in all had now amounted to a little over £1, 10s. (silver), leaving him about £3 (silver), including the money for which he had sold the quails, to carry him on till Sunday afternoon. He intended to spend say £2 (silver), and keep the rest of the money in order to give it to the British Museum.
@@ -1408,7 +1404,7 @@ Meanwhile other things were happening, of which, happily for his repose, he was 
 ===Chinese===
 此外还有许多书，书名想也会像上列这些一样吸引父亲，可惜他又累又饿，不能再看了。一问之下，上列各书共值 4 先令 9 便士，他便统统买下，塞进刚买的那只旅行提包。至此他购物总数已略超过 1 英镑 10 先令（银币）；把卖鹌鹑所得一并计入，手头还剩约 3 英镑（银币），足够撑到星期日下午。他打算花去约 2 英镑（银币），余下的钱留着，日后送给大英博物馆。
 
-他这才开始寻客栈，在城里不那么时髦的地段转来转去，直到找到一家不事张扬的小客栈，觉得正合己用。在这里，经他再三恳求，店家才拨给他屋顶下的一间仆役房——其余客房早被赶来观礼的游客订一空了。他叫了一顿饭——他正饥肠辘辘——吃罢便早早安置。只是上床之前，他躲着人凑近烟囱，偷偷抽了一斗烟。
+他这才开始寻客栈，在城里不那么时髦的地段转来转去，直到找到一家不事张扬的小客栈，觉得正合己用。在这里，经他再三恳求，店家才拨给他屋顶下的一间仆役房——其余客房早被赶来观礼的游客预订一空了。他叫了一顿饭——他正饥肠辘辘——吃罢便早早安置。只是上床之前，他躲着人凑近烟囱，偷偷抽了一斗烟。
 
 与此同时，别的一些事情正在发生；于他安眠大幸的是，他尚一无所知，直到几天之后才有所闻。为不乱编年次序，我且到下一章里再叙。
 
@@ -1425,7 +1421,7 @@ Among the most attractive ladies present was one for whose Erewhonian name I can
 
 两位教授星期五一早回到旅馆，见有女市长留的一张字条，力邀他们在余下的行程里做她府上的宾客，并于当晚的便宴上会一会其他朋友。他们应允了，随即上床安歇；原来他们整夜守在那棵藏着所购物件的树下，可以想见，几乎不曾合眼。他们歇了一整天，便把人和行李一并挪到市长宅邸，赶上换装赴宴的时辰。
 他们下楼来到客厅，只见高朋满座、光彩照人，多半是与他们一类的音乐银行派（Musical-Bankical）人士。其中有唐尼博士，舌战学教授（Professor of Logomachy），或许还是全埃瑞洪最精微的辩证家；他那一代人里，论把「没什么可说的」用最多的字数说出来，无人能出其右。他所著《混淆视听的艺术》（*Art of Obscuring Issues*）教科书已刊行十版乃至十二版，凡有志于学界功名者，人手一册。他因坚决不肯对任何问题抱定明确见解，赢得了判断稳健的美名；人人都道他稳妥，他年纪尚轻，便被委以王室常任思想家（Thinker in Ordinary to the Royal Family）这一肥缺。在座的还有克兰克院长（Mr. Principal Crank），偕其胞妹夸克太太（Mrs. Quack）；又有加布教授（Professor Gabb）与鲍尔教授（Professor Bawl），携了夫人并两三位博学的千金。
-老亨德伦太太（此君下文还有交代）自然也在座：一头令人起敬的白发，一身华贵的黑缎衣裙，俨然庄严老太君的完美典范。社交界里她通称伊德格伦，因为她同埃瑞洪人心目中这位古怪女神的形象契合得分毫不差。二十年前我父亲系狱之时，前去探望过他的人当中就有她。父亲告诉我她如今被称作伊德格伦时，说道：「我敢肯定，厄里倪厄斯（Erinyes）不过是些亨德伦太太，处得久了，都是极可亲的人。我不信她们干过我们口口相传的那些可怕勾当。我想——虽不十分拿得稳——她们是放过了俄瑞斯忒斯（Orestes）的；不过纵然未曾赦他，我怀疑她们至多也只会下一道*通令*（mot d’ordre），声明往后下午茶会一概不得邀他——话虽如此，这对某些人已是十足的酷刑了。」他又接着说：「无论如何，管它是厄里倪厄斯，还是格伦迪太太（Mrs. Grundy），还是伊德格伦，古往今来、天南地北，一桩过犯社会宽宥与否，终究是女人说了算。」
+老亨德伦太太（此君下文还有交代）自然也在座：一头令人起敬的白发，一身华贵的黑缎衣裙，俨然庄严老太君的完美典范。社交界里她通称伊德格伦，因为她同埃瑞洪人心目中这位古怪女神的形象契合得分毫不差。二十年前我父亲系狱之时，前去探望过他的人当中就有她。父亲告诉我她如今被称作伊德格伦时，说道：「我敢肯定，厄里倪厄斯（Erinyes）不过是些亨德伦太太，处得久了，都是极可亲的人。我不信她们干过我们口口相传的那些可怕勾当。我想——虽不十分拿得稳——她们是放过了俄瑞斯忒斯（Orestes）的；不过纵然未曾赦他，我怀疑她们至多也只会下一道通令（*mot d'ordre*），声明往后下午茶会一概不得邀他——话虽如此，这对某些人已是十足的酷刑了。」他又接着说：「无论如何，管它是厄里倪厄斯，还是格伦迪太太（Mrs. Grundy），还是伊德格伦，古往今来、天南地北，一桩过犯社会宽宥与否，终究是女人说了算。」
 在座女宾中最惹眼的一位，她的埃瑞洪名字我寻不出相当的英文对应，只好姑且称她拉·弗里姆小姐（Miss La Frime）。她是一家高等女子学府的女院长，声名如此显赫，四乡八里的女学生都投奔她来。她为《埃瑞洪文艺与科学丛书》撰写的《猎男之术》（*Art of Man-killing*）入门读本，是此类著作中迄今最完备的一部；不过也曾听得心肠歹毒的人说，她把自己的爱慕者们收拾得太干净，竟没有一个活着熬到娶她。按埃瑞洪风俗，学生们功德圆满的姻缘，每年都镌上学院食堂的橡木护壁；由此辑印的小册子，随寄发学生家长的章程一并附送。据称在拉·弗里姆小姐执掌院政的历年之间，埃瑞洪再无别家女子学塾拿得出这般煊赫的实绩。此外尚有许许多多名声稍逊的宾客，但当晚的名角，还是我们已打过交道的那两位教授，尤其是汉基——由他挽着女市长的手臂入席。潘基自然是把衣裳反穿的，克兰克院长与加布教授亦然；其余诸公则是一派英式装束。
 
 ===Original===
@@ -1492,7 +1488,7 @@ This was worse and worse. She had urged her son to provide her with a supply of 
 「他在我们遇见他的地方与雕像之间那一段捉鹌鹑；说定今天下午给令郎送三打去，备礼拜天市长宴席之用。」
 这就愈发不妙了。她原曾催儿子为礼拜天的宴席备些鹌鹑，他却恳请她莫要执意。埃瑞洪对鹌鹑本无禁猎期之说，但他坚决不让鹌鹑在春夏两季露于席面。冬季里逢着大典，他才许备办几对。
 「我正是要儿子给我弄些来，」雅拉姆说——此刻她已嗅定了踪迹。她又和蔼地笑着补上一句：「至于我那三打还拿不拿得到手，二位能否指点一二？至今还没有信儿呢。」
-「那人捉了不少；我们看见了，可没数。他半夜前后动身去巡山人的哨棚，说是要在那儿一觉睡到天亮，好赶早凑足全数。」
+「那人捉了不少；我们看见了，可没数。他半夜前后动身去巡山人的歇脚棚，说是要在那儿一觉睡到天亮，好赶早凑足全数。」
 
 ===Original===
 
@@ -1505,7 +1501,7 @@ Miss La Frime to Mrs. Humdrum: “You know how he got his professorship? No? I 
 
 ===Chinese===
 
-雅拉姆听儿子抱怨过，禁苑里根本没有哨棚，他还说过入冬前要盖起几座。可见在这一点上，那人的话也必定是假的。她暂且把话头岔开，却悄悄吩咐一个仆人上下张罗着去找儿子，若找得到，即刻叫他来见。随后她又回到先前的话题上。
+雅拉姆听儿子抱怨过，禁苑里根本没有歇脚棚，他还说过入冬前要盖起几座。可见在这一点上，那人的话也必定是假的。她暂且把话头岔开，却悄悄吩咐一个仆人上下张罗着去找儿子，若找得到，即刻叫他来见。随后她又回到先前的话题上。
 「还有呢，这个没心肝的坏东西，明知二位必定饥肠辘辘，就忍心不给你们一两只鹌鹑，权当一番情有可原的慈悲？」
 「我亲爱的女市长，您怎么问出这样的话？我们知道您有多少要多少；何况我们的许可证上声色俱厉，哪怕吃一只鹌鹑，也要拿种种可怕的刑罚吓唬我们。我向您担保，我们连让『吃一只』的念头在脑子里过一过，都从来没有容许过。」
 「这么说，」雅拉姆暗自想道，「他们是放开肚皮吃了个痛快。」除此之外，她还能怎么想呢？此人穿旧式衣裳——那么几乎可以断定，他到过埃瑞洪，却又阔别多年；此人语言说得流利，语法却有破绽——那么可见他又在埃瑞洪住过些时日；此人对颁行已久的造林法一无所知——不然，他怎敢生火？怎敢让人看见他身怀鹌鹑？此人是撒谎的巧手，从两位教授口中套得消息，便急中生智编个由头，立刻循原路折返；况且，此人蓝眼睛、浅睫毛。至于头发乌黑、面色黝黑，又何足为凭——希格斯精明过人，断不会不把头发染黑、不把脸和手涂黑，便贸然二访埃瑞洪。何况他临别之际，还把许可证从教授们手里讨了去；显然，他是打算回来的，而且要赶在许可证失效之前立刻回来。她还能怀疑什么呢？我父亲，她确信，此刻必定已在桑奇斯顿。他会回去换装，那套衣裳必藏在山口那一边不远处，因为不到进埃瑞洪的临头，他不会换上埃瑞洪旧装；英式衣裳他也宁藏勿弃，因为回去时还要穿的。这么说来，他赶在许可证作废前穿过森林绰绰有余，而入夜之后，他势必径直投宿桑奇斯顿。
@@ -1740,8 +1736,6 @@ She folded her arms about him for a second, without kissing him, and left him. �
 「我的儿，他就是太阳之子希格斯，是那个孩子的父亲；而那个孩子，除了我的丈夫，我爱他胜过普天之下任何一个人。」
 她伸出双臂搂了他片刻，没有吻他，便丢下他走了。「好了，」门一关上她便说，「现在我可以哭了。」
 
----
-
 ===Original===
 She did not cry for long, and having removed all trace of tears as far as might be, she returned to her son outwardly composed and cheerful. “Shall I say more now,” she said, seeing how grave he looked, “or shall I leave you, and talk further with you tomorrow?”
 “Now﻿—now﻿—now!”
@@ -1758,7 +1752,7 @@ She did not cry for long, and having removed all trace of tears as far as might 
 “You know, my dear, that my mother had been long dead, and I never had a sister or any near kinswoman. At my wits’ end who I should consult, instinct drew me to Mrs. Humdrum, then a woman of about five-and-forty. She was a grand lady, while I was about the rank of one of my own housemaids. I had no claim on her; I went to her as a lost dog looks into the faces of people on a road, and singles out the one who will most surely help him. I had had a good look at her once as she was putting on her gloves, and I liked the way she did it. I marvel at my own boldness. At any rate, I asked to see her, and told her my story exactly as I have now told it to you.
 
 ===Chinese===
-「不出一两个星期，希格斯被押进了监狱；他在那里没多久，我便发觉——或者自以为发觉——我喜欢他胜过喜欢斯特朗。我是个傻瓜——可是算了！至于希格斯，他喜欢我，却并不爱我。我若不去惹他，他也不会来惹我；我们果真也彼此相安，直到他被解往京城的前一天。就在那一天，是我之过还是他之过，我说不清——我们俩谁都不是有意的——亲爱的，那光景就仿佛大自然铁了心，定不肯让你从她指缝里溜走似的——唉，就在那一天，我们忽然自以为是一对肝肠寸断的恋人——其余的便随之而来。而我最亲爱的孩子，如今我看着你，又怎装得出悔恨来？」
+「不出一两个星期，希格斯被押进了监狱；他在那里没多久，我便发觉——或者自以为发觉——我喜欢他胜过喜欢斯特朗。我是个傻瓜——可是算了！至于希格斯，他喜欢我，却并不爱我。我若不去惹他，他也不会来惹我；我们果真也彼此相安，直到他被解往京城的前一天。就在那一天，是我之过还是他之过，我说不清——我们俩谁都不是有意的——亲爱的，那光景就仿佛大自然铁了心，定不肯让你从她指缝里溜走似的——唉，就在那一天，我们忽然自以为是一对肝肠寸断的恋人——其余的便随之而来。而我最亲爱的孩子，如今我看着你，又怎装得出悔恨来？
 「我丈夫从未见过希格斯，除了我对他讲过的那一点点——讲得未免太少了——对此外便一无所知；他却仍执意求婚。希格斯走后约莫一个月，我对他那阵一时的痴迷已经过去，便真心喜欢上市长，答应了他，却没有把本该告诉他的事告诉他——那些话哽在我喉咙里。同他订婚没几天，我便发觉有一桩事情，不久就再瞒不住了。
 「亲爱的，你知道，我母亲早已故去多年，我又从来没有姐妹，也没有任何亲近的女眷。正自走投无路，不知该同谁商量，本能把我引到了亨德伦太太（Mrs. Humdrum）那里，她当年四十五岁上下。她是位气派堂堂的贵妇，而我呢，身份同我自己家的女仆差不多。我对她毫无渊源可攀；我去找她，就像一条迷路的狗在大道上挨个端详行人的脸，单单挑出那个最肯救它的人。我曾细细看过她一回，那时她正在戴手套，我喜欢她戴手套的样子。如今想来，我还诧异自己那副胆量。总之，我求见了她，把自己的事原原本本讲给她听，就同方才讲给你听的一模一样。
 
@@ -1772,7 +1766,7 @@ She did not cry for long, and having removed all trace of tears as far as might 
 「『你没有母亲吗？』她听罢这一切，说道。
 「『没有。』
 「『那么，亲爱的，我来给你当母亲。希格斯是指望不上的了，斯特朗就必须立刻娶你。我们要把一切都告诉他；由我替你出面，坚决主张你们的婚约就此作罢。我听到不少称道他的话；我们待他公道，他自会待我们宽厚。况且我相信，他爱你爱得肯把灵魂都卖掉，只为得到你。打发他到我这儿来。我比你更对付得了他。』」
-「那么，」乔治说，「我父亲——我打算永远这样称呼他——听了这些话，是怎么说的呢？
+「那么，」乔治说，「我父亲——我打算永远这样称呼他——听了这些话，是怎么说的呢？」
 
 ===Original===
 “Truth bred chivalry in him at once. ‘I will marry her,’ he said, with hardly a moment’s hesitation, ‘but it will be better that I should not be put on any lower footing than Higgs was. I ought not to be denied anything that has been allowed to him. If I am trusted, I can trust myself to trust and think no evil either of Higgs or her. They were pestered beyond endurance, as I have been ere now. If I am held at arm’s length till I am fast bound, I shall marry Yram just the same, but I doubt whether she and I shall ever be quite happy.’
@@ -1793,7 +1787,7 @@ She did not cry for long, and having removed all trace of tears as far as might 
 “Oh, do, do; she will so like it. And now, my darling boy, tell your poor mother whether or no you can forgive her.”
 
 ===Chinese===
-「然而亨德伦太太斩钉截铁，说什么法术也没有。她屡次听她父亲说，市长的祖父便是浅色头发、蓝眼睛，还说那一家每隔三代，便要生下一个浅色头发的儿子。百姓们也信这个。没有人不信亨德伦太太的话，只是他们更爱那个奇迹，于是事情便这样定了局。」
+「然而亨德伦太太斩钉截铁，说什么法术也没有。她屡次听她父亲说，市长的祖父便是浅色头发、蓝眼睛，还说那一家每隔三代，便要生下一个浅色头发的儿子。百姓们也信这个。没有人不信亨德伦太太的话，只是他们更爱那个奇迹，于是事情便这样定了局。
 「亨德伦太太有没有告诉她丈夫，我始终不得而知；不过我想必定是告诉了，因为我丈夫几乎立刻便在亨德伦先生（Mr. Humdrum）的商行里得到了一个位置。他很能派用场；几年之后入了伙，亨德伦先生一去世，他便做了那家商行的掌门。咱们私下说说，他常笑着说，他此生的一切成就，全靠希格斯和我。」
 「下回见着亨德伦太太，」乔治若有所思地说，「我要加倍多亲她几口。」
 「哦，一定亲，一定亲；她准会喜欢的。现在，我最亲爱的孩子，告诉你可怜的母亲，你究竟能不能原谅她。」
@@ -1870,7 +1864,7 @@ My father was much interested in watching the proceedings in a case which he fou
 
 「唉，老爷，我怕是只说了她一句『坏丫头，再不许这样』罢了。」
 
-「那么，你又怎能指望你的孩子学会那一套撒谎骗人的小本领呢？缺了这些本领，谁想骗她，她都只好束手就擒。她自己不曾实地练过几分，又怎能够识破别人嘴里的谎话？再者，什么时候撒谎于她有利、什么时候又该忍住不撒——这分寸她若不是在出了错也无大碍的年纪里、先在小处错过许多回，又从哪里学起？太阳之子（说到这里，他恭恭敬敬举了举帽子），您在他的《言行录》（*Sayings*）第三十一章里可以读到，给我们留下一个动人的故事：一个小男孩砍倒了父亲园里的一棵苹果树，痛心自己不会说谎。的确，有些注家认为，人证物证对这个男孩不利到了那步田地，任什么谎话也救他不得，孩子那句话无非是表明他看透了这一层罢了；可是最权威的学者们还是取他那句朴素的话——『我不会说谎』——最自然的意思，把它看作孩子为自己所受教育之遭荒废而发的慨叹。这案子若是送到我这里，我定要罚那男孩的父亲，除非他能证明那些最权威的学者们弄错了（他们确实也十之八九是错的），证明境遇倘若稍好一些，那孩子本会撒谎，也断无不撒之理。」
+「那么，你又怎能指望你的孩子学会那一套撒谎骗人的小本领呢？缺了这些本领，谁想骗她，她都只好束手就擒。她自己不曾实地练过几分，又怎能够识破别人嘴里的谎话？再者，什么时候撒谎于她有利、什么时候又该忍住不撒——这分寸她若不是在出了错也无大碍的年纪里、先在小处错过许多回，又从哪里学起？太阳之子（说到这里，他恭恭敬敬举了举帽子），您在他的《言行录》（*Sayings*）第三十一章里可以读到，给我们留下一个动人的故事：一个小男孩砍倒了父亲园里的一棵苹果树，痛心自己不会说谎。的确，有些注家认为，人证物证对这个男孩不利到了那步田地，任什么谎话也救他不得，孩子那句话无非是表明他看透了这一层罢了；可是最权威的学者们还是取他那句朴素的话——『我不会说谎』——最自然的意思，把它看作孩子为自己所受教育之遭荒废而发的慨叹。这案子若是送到我这里，我定要罚那男孩的父亲，除非他能证明那些最权威的学者们弄错了（他们确实也十之八九是错的），证明境遇倘若稍好一些，那孩子本会撒谎，也断无不撒之理。
 
 「你不必把孩子送进败化院。凡能避免，我一向不愿用极端手段。况且进了败化院，她几乎必定要结识一批同她一样积重难改的品性。带她回家去吧；下回哪怕她不过胡乱拨弄一下盐罐，也把她打一顿。但凡一有机会你就这样办，我满心指望，你就不必再上我这里来了。」
 
@@ -2045,7 +2039,7 @@ Here it is a mere truism to say that many continue to live a vicarious life long
 
 小册子读罢，他发觉它并没有给墓志铭已经道明的意思添上多少新东西；不过他仍觉得有趣，因为它表明：一国舆论的变革，无论表面上何等天翻地覆，人们总有法子叫新的东西同旧的接上榫头。
 
-许多人早已不复自觉其生存，却仍旧继续过着一段代人的生命——这话在这里说出来，不过是一句自明之理。这一见解，同贺拉斯（Horace）的 non omnis moriar（我未必全然死去）一样古老，而且我们大可断定，还要再早上几千年。因此，我是怀着十二分的惶恐，才决意把下面这些意见撮述一番的——其中许多，我唯一想取悦的读者诸君，恐怕自幼年时代起便已拳拳服膺。简而言之，古戈伊尔博士的论旨，无非是说：生者比我们寻常所想的更死，死者比我们寻常所想的更活。照他的说法，活着，不过是不明白自己死到了什么地步；死了，不过是对自身的活性抱着一副攻不破的无知——因为死者原可以同活人一样活着，只要我们能叫他们相信这一点。
+许多人早已不复自觉其生存，却仍旧继续过着一段代人的生命——这话在这里说出来，不过是一句自明之理。这一见解，同贺拉斯（Horace）「我未必全然死去」（*non omnis moriar*）的名句一样古老，而且我们大可断定，还要再早上几千年。因此，我是怀着十二分的惶恐，才决意把下面这些意见撮述一番的——其中许多，我唯一想取悦的读者诸君，恐怕自幼年时代起便已拳拳服膺。简而言之，古戈伊尔博士的论旨，无非是说：生者比我们寻常所想的更死，死者比我们寻常所想的更活。照他的说法，活着，不过是不明白自己死到了什么地步；死了，不过是对自身的活性抱着一副攻不破的无知——因为死者原可以同活人一样活着，只要我们能叫他们相信这一点。
 
 ## XI President Gurgoyle’s Pamphlet “On the Physics of Vicarious Existence” / 十一、古戈伊尔总长的小册子《论代人生存的物理学》
 
@@ -2365,8 +2359,6 @@ Here the conversation closed; but it was useless trying to talk of anything else
 
 「它们一定会来，」乔治正色道，「只是眼下要保它们来，还差几分把握。明天，希格斯或许能助我一臂之力。」
 
----
-
 ===Original===
 
 “Now what,” said Panky as they went upstairs, “does that woman mean﻿—for she means something? Black and white horses indeed!”
@@ -2621,7 +2613,7 @@ After another stroll about Fairmead, during which he saw nothing but what on a l
 
 到了七点，他对汉基与潘基的惊慌总算平息：这时候还不来，多半便不会来了。他并不知道两位教授正下榻在市长府上，倒已自己认定：他们此刻多半踱回了藏宝的所在，只等夜幕一垂便把东西取下山来。而且真有可能，饭后他们原会寻出个什么借口如此行事的，若不是女主人无意之间谈起太阳之子、绊住了他们。待到上一章所记的那场谈话说完，他们再要编一个说得出口的借口离宅，已嫌太晚；因此我们可以断定，那晚说下的话，远比雅拉姆和乔治所能记住、又能转述给我父亲的多得多。
 
-他又在费尔米德城里逛了一遭——一路所见，无非是他在桑奇斯顿早已见过的种种，只是规模更大罢了——约莫八点半回到客栈，在一间公共餐室里叫了晚饭；那屋子正相当于英国旅馆里的咖啡室。
+他又在费尔米德城里逛了一遭——一路所见，无非是他在桑奇斯顿早已见过更大规模的种种罢了——约莫八点半回到客栈，在一间公共餐室里叫了晚饭；那屋子正相当于英国旅馆里的咖啡室。
 
 ## XIV My Father Makes the Acquaintance of Mr. Balmy, and Walks with Him Next Day to Sunch’ston / 十四、父亲结识巴尔米先生，次日偕行前往桑奇斯顿
 
@@ -2639,7 +2631,7 @@ What then had been its inner history? My father had so fully determined to make 
 
 到这时为止，父亲虽然见得已经够多，足以看清埃瑞洪人舆论大变的主要趋向，但对于这场变革的来龙去脉，他却没能打听到多少。他看得出，这一切都发端于他那次气球升空所造成的所谓奇迹；他也明白，无知的民众被一件同他们全部经验截然相悖的事变惊骇到这般地步，以致他们对经验的信心被彻底击溃、全然瓦解了。倘若一男一女竟能从地面腾起、消失在天上，还有什么事情不可能发生？倘若他们连这件事的不可能都判断错了，那么在多少别的事情上，他们难道就不会也弄错？脚底下的地面动摇了。
 
-这又不是背着人做的勾当。成百上千的人亲眼看见了那次升空；即便在场者寥寥，气球、我母亲连同我父亲本人的消失，也足以坐实他们的说法。于是，一桩不容置疑的头等奇迹足以把小民心中的谨慎藩篱连根拔起——这一点父亲能够理解；但汉基、潘基这样的人物，明明并不相信发生过什么奇迹，却何以会被裹挟着如此起劲地投入一场倾覆他们全部传统的运动，他就不能理解了——在他看来，两位只要顶住不动，本可以轻而易举地戳破这只气球的泡泡，让一切维持*原状*（*in statu quo*）。
+这又不是背着人做的勾当。成百上千的人亲眼看见了那次升空；即便在场者寥寥，气球、我母亲连同我父亲本人的消失，也足以坐实他们的说法。于是，一桩不容置疑的头等奇迹足以把小民心中的谨慎藩篱连根拔起——这一点父亲能够理解；但汉基、潘基这样的人物，明明并不相信发生过什么奇迹，却何以会被裹挟着如此起劲地投入一场倾覆他们全部传统的运动，他就不能理解了——在他看来，两位只要顶住不动，本可以轻而易举地戳破这只气球的泡泡，让一切维持原状（*in statu quo*）。
 
 再者，他们又是怎样把国王劝化的——倘若果真劝化了的话？那次升空的一切筹备，王后全都了如指掌；国王也曾事事听人讲解明白。制作气球和气体的男女工匠都可以作证：所用的无非是自然手段——这些手段，任凭再用多少回，都会产生同样的结果。抵抗的手段既如此充足、又如此轻易，这场运动却居然势不可当，这该怎么讲？因为，倘不是势不可当，像汉基和潘基那样精明的人，谁肯相信他们竟会让自己被牵扯进去？
 
@@ -2887,7 +2879,7 @@ He had not the faintest idea what the matter was, but he let Mr. Balmy walk a l
 
 「哦是，是，」父亲说，「实在可恶，我方才没看清那是什么。」
 
-那到底是怎么回事，他心里全无数；但他让巴尔米先生稍稍走在自己前头，好去看清那几面旗。他发觉，为首那面大旗上画的，单单是一只不折不扣的气球，吊舱里一个人影。不错，旗的上端有一团模糊的涂抹，或许可以当作一辆小小的车辇、几匹极小的马；可被刻意强调的，只有气球。至于队伍，则清一色全是男子；一面小旗上写明，他们是费尔米德钢铁厂的工人。还有第三面旗，上面写着：「既要太阳之子教，也要科学。」
+那到底是怎么回事，他心里全无数；但他让巴尔米先生稍稍走在自己前头，好去看清那几面旗。他发觉，为首那面大旗上画的，单单是一只不折不扣的气球，吊舱里一个人影。不错，旗的上端有一团模糊的涂抹，或许可以当作一辆小小的车辇、几匹极小的马；可被刻意强调的，只有气球。至于队伍，则清一色全是男子；一面小旗上写明，他们是费尔米德钢铁厂的工人。还有第三面旗，上面写着：「科学与太阳之子教并重。」
 
 ## XV The Temple Is Dedicated to My Father, and Certain Extracts Are Read from His Supposed Sayings / 十五、神殿落成，奉献于我父亲名下，所谓《言行录》若干段落当众宣读
 
@@ -3046,7 +3038,7 @@ The Head Manager now resumed his place by President Gurgoyle’s side, and the P
 > He said:﻿—
 
 ===Chinese===
-> 这些便是太阳之子论神与人的言语。他说——
+> 这些便是太阳之子论神与人的言语。他说——（一）神是一切思想、事物与行为那无基之基。（二）因此，凡说有神的人，都在说谎——除非他们同时意指无神；而凡说无神的人，也都在说谎——除非他们同时意指有神。（三）说人是照着神的形象造的，极是真话；然而说这话，又极非真话。（四）神在全宇宙的每一个微粒中活着、动着。因此，把祂看作「他」与「祂」是错的，除非是溺水之人抓稻草般的无可奈何。（五）唯当我们看不见神时，神于我们才是神。当我们即将看见神时，祂便隐退，而我们所见者乃是大自然以代之。（六）当我们把祂视作人类对至善、至智与至力之最高概念的表述时，我们离祂最近。但我们无法升至高于我们自身至高自我的境界去企及祂。（七）当我们赋予祂以人的形象与属性时，我们离祂最远。（八）我的父亲太阳、地球、月亮以及环绕我父亲旋转的所有行星，在神面前，不过如我们体内单个细胞之于我们自身。（九）祂高出于我的父亲，正如我的父亲高出于世间的男女。（十）宇宙之中满溢着神的心智。神的心智存在于万界一切有心智之物中。除宇宙外别无他神，而人在这尘世便是祂的先知。（十一）神的意识生命，就这世界而言，萌芽于纤毛虫，青春发育于高等哺乳类，而在尘世的人身上趋于成熟。这一切生灵皆是互为肢体，亦是神的肢体。（十二）因此，正如人在世间不能无神而生，神在这世间亦不能无人类而生。（十三）若我们因愚昧无知而妄议神，尚可得赦免；但若我们妄议居于善男信女之中的圣灵，断不得赦免。
 总管理人随即回到古戈伊尔总长身旁；总长以国王陛下之名宣布：此殿自即日始，奉献于对太阳之子的观想，及其教义之更完善的阐释。要说的话便只有这些。接着，圣物匣被捧上前来，安置在由后殿通中殿的台阶顶上；原先打算捧着它绕殿一周，也作罢了——生怕聚在此地的无边人海将它团团围挤，闹出差池。随后又是一阵歌唱，简单而动人；唱到其间，恕我不得不承认，我父亲因走路乏了，竟自沉沉睡去，睡得甚是香甜，直到乔治捅了捅他，叫他别打呼噜，方才醒来——那时副总管理人正走向读经台，要去宣读《太阳之子言行录》的另一章——那一章如下：——
 > 太阳之子又向我们讲过一个寓言，说的是那些尚未出世的儿女的不智：他们虽然知道得那么多，却并不像自己以为的那样知道得多。
 > 他说：——
@@ -3155,7 +3147,7 @@ The Professor went on to say a great deal more about the fitness of Bridgeford a
 Meanwhile George was writing on a scrap of paper as though he was taking notes of the sermon. Presently he slipped this into my father’s hand. It ran:﻿—
 
 ===Chinese===
-「哪怕太阳之子天赐的明智不过与凡人相埒，除了他拣选的这一班人，他还能拣谁？我忝列其中，且自认是最不配的一员，却这样热心地替这班人张目，原不相宜；可是放眼埃瑞洪，还有哪一班人，能这样地全然洗脱懒散、营私、先入成见与心术不正的嫌疑？倘若说受太阳之子嘱托的这番查考，有哪一类品质比别的更不可缺，那便是系乎谦逊、系乎涤尽一切灵性骄傲的那几样了。我相信我可以说得毫不虚妄：布里奇福德之所以特别著称，正在这几样品质。她的教授们乐于向人请益，哪怕那人乍看最不像能教他们什么；他们纠正论敌——倘若自觉责无旁贷——何等温厚；一经指误，立时承认，旋即放弃原先的立场，无论先前陷得多深，只消一发觉再守下去便有亏道义，便立时撤出，何等爽利；他们廉耻之感何等细腻；对太阳之子从前常说的所谓「互相标榜」或勾结钻营，他们全然免疫；对一切形同「专击腰带以下」的行径，他们何其鄙夷——我相信我可以如实地说：这些，正是布里奇福德超群出众地著称的美德。
+「哪怕太阳之子天赐的明智不过与凡人相埒，除了他拣选的这一班人，他还能拣谁？我忝列其中，且自认是最不配的一员，却这样热心地替这班人张目，原不相宜；可是放眼埃瑞洪，还有哪一班人，能这样地全然洗脱懒散、营私、先入成见与心术不正的嫌疑？倘若说受太阳之子嘱托的这番查考，有哪一类品质比别的更不可缺，那便是系乎谦逊、系乎涤尽一切灵性骄傲的那几样了。我相信我可以说得毫不虚妄：布里奇福德之所以特别著称，正在这几样品质。她的教授们乐于向人请益，哪怕那人乍看最不像能教他们什么；他们纠正论敌——倘若自觉责无旁贷——何等温厚；一经指误，立时承认，旋即放弃原先的立场，无论先前陷得多深，只消一发觉再守下去便有亏道义，便立时撤出，何等爽利；他们廉耻之感何等细腻；对太阳之子从前常说的所谓『互相标榜』或勾结钻营，他们全然免疫；对一切形同『专击腰带以下』的行径，他们何其鄙夷——我相信我可以如实地说：这些，正是布里奇福德超群出众地著称的美德。」
 教授接着又大谈特谈布里奇福德与音乐银行的主事者们如何堪当太阳之子交付的重任；只是讲到此处，我父亲的注意力已经懈怠了——而且，参看次日早晨桑奇斯顿主要报纸所载这篇布道的逐字记录，我也看不出有什么理由把汉基在这一题目上的话复述于此。总而言之，无非是要表明：差错是断无可能的。
 这当口，乔治正在一张纸片上写字，仿佛在摘记布道。不多时，他把纸片塞进我父亲手里。上面写道：——
 
@@ -3369,7 +3361,7 @@ In passing I may say that George could never get his own boots back again, thoug
 
 ===Chinese===
 
-于是，乔治出于万全之虑——*ex abundanti cautelâ*——从自己一直穿着的那只右靴上敲下一枚钉子，同我父亲换了靴子；只是他又想到，敲掉的钉子若同我父亲靴上缺失的那枚恰恰是同一枚，未免过分凑巧、反倒不像真的，便敲在了别的位置。换定之后，两人各自觉得——或者说各自声称觉得——对方的靴子十分跟脚。
+于是，乔治出于万全之虑（*ex abundanti cautelâ*），从自己一直穿着的那只右靴上敲下一枚钉子，同我父亲换了靴子；只是他又想到，敲掉的钉子若同我父亲靴上缺失的那枚恰恰是同一枚，未免过分凑巧、反倒不像真的，便敲在了别的位置。换定之后，两人各自觉得——或者说各自声称觉得——对方的靴子十分跟脚。
 
 我父亲自始至终，只觉得自己像一只拿给狗的篮子。狗已经把他衔住了，以他为荣，谁也不许试着把他夺走。乔治同他一见即亲的那份利落，「调排」他时那股明摆着的兴味，他那敏捷的判断——在该冒失的地方恰好冒失，他那认定我父亲毫无保留信任他的自信，他同我父亲说话时目光始终不从我父亲眼睛上挪开半分、由是流露的那份彻底坦荡，他那亲切和善的举止、完足无亏的体魄，以及他同自己、同世人一概相处得再好不过的那副神气——凡此种种合在一起，把我那可怜的父亲全然慑服了（其实，同乔治相处不到五分钟，他早被慑服得尽够了）；于是他怀着感激，安然认命做一只篮子，正如乔治兴兴头头地揽下了衔着他走的那份差事。
 
@@ -3421,7 +3413,7 @@ Dinner was brought in almost at the moment when George returned to the gaol. As 
 
 ===Chinese===
 
-一到公事房，他便吩咐他挨肩的弟弟（他已安插他做了副巡山人）到他所描述的那棵树去，把藏在里面的那个包袱取回来。「您去一来一回，」他说，「一个半钟头尽够了；到那个时候，我就要用这包袱了。」
+一到公事房，他便吩咐他挨肩的弟弟（他已安插他做了副巡山人）到他所描述的那棵树去，把藏在里面的那个包袱取回来。「你去一来一回，」他说，「一个半钟头尽够了；到那个时候，我就要用这包袱了。」
 
 那弟弟——他的名字我始终没有弄确切——当即动身。他一走，乔治便从一只抽屉里取出那些鹌鹑的羽毛和骨头，就是他遇见我父亲那天早晨拿给父亲看过的。他把它们分成两半，扎作两包，其中一包贴上签条：「XIX xii 29，汉基教授（P.O.W.W. 等）食余鹌鹑之骨」。潘基的鹌鹑骨，他也照样贴了签。
 
@@ -3445,7 +3437,7 @@ Dinner was brought in almost at the moment when George returned to the gaol. As 
 
 「您把通行证从两位教授手里弄出来的那番经过，确信没有半点记错吗？」
 
-「确信没有。我同他们讲，他们往后用不着它了；又说，他们若把它交给我，我可以省却他们一些麻烦。他们丝毫没有疑心过我要它何用。您以为我可能错在哪里？」
+「确信没有。我同他们讲，他们往后用不着它了；又说，他们若把它交给我，我可以省却他们一些麻烦。他们丝毫没有疑心过我要它何用。你以为我可能错在哪里？」
 
 「您卖金块所得的，比它们价值的二十分之一还少；而且您还饶上了几件稀罕物，那些东西本可以卖到约合金块所得一半的价钱。您说您这样做，是因为急须一笔钱，好支撑到变卖其余金块的时候。这话乍听像样，可是细一掂量，这牺牲大得难以入信。倒更像是一桩好心肠、老实、有男子气概、直截了当的贪赃。」
 
@@ -3471,7 +3463,7 @@ Dinner was brought in almost at the moment when George returned to the gaol. As 
 
 「我自然信。从您口中说出的每一个音节，我都相信；可是，除非我确切知道实情究竟是什么，我便无法把这桩事说成它本来不是的那个样子。」
 
-「实情同我告诉您的分毫不差。」
+「实情同我告诉你的分毫不差。」
 
 「这就够了。那么，我可不可以对我母亲说：您愿意把自己交到她、市长和我的手里，我们吩咐您什么，您便做什么？」
 
@@ -3578,7 +3570,7 @@ Hardly had they reached the Mayor’s house when the Mayor also arrived with Dr.
 “Professor Hanky,” said she to Mrs. Humdrum, in Hanky’s hearing, “is a little alarmed at my having asked you to join our secret conclave. He is not married, and does not know how well a woman can hold her tongue when she chooses. I should have told you all that passed, for I mean to follow your advice, so I thought you had better hear everything yourself.”
 Hanky still looked black, but he said nothing. Luncheon was promptly served, and done justice to in spite of much preoccupation; for if there is one thing that gives a better appetite than another, it is a Sunday morning’s service with a charity sermon to follow. As the guests might not talk on the subject they wanted to talk about, and were in no humour to speak of anything else, they gave their whole attention to the good things that were before them, without so much as a thought about reserving themselves for the evening’s banquet. Nevertheless, when luncheon was over, the Professors were in no more genial, manageable, state of mind than they had been when it began.
 ===Chinese===
-他们刚到市长府邸，市长也领着唐尼博士和亨德伦太太到了；这两位都见过我父亲，而且尽管他染了头发，仍把他认了出来。唐尼博士前番造访布里奇福德时，曾在希姆斯先生寓所的晚餐席上会过他，自然把他端详得仔细。亨德伦太太呢，我在前文说过，在他坐牢的时候不止一次见过他。两人正为这个他们以为早已亡故之人的离奇现身恳谈不已，雅拉姆却对他们下了与方才对两位教授如出一辙的缄口令。
+他们刚到市长府邸，市长也领着唐尼博士和亨德伦太太到了；这两位都见过我父亲，而且尽管他染了头发，仍把他认了出来。我父亲前番造访布里奇福德时，唐尼博士曾在希姆斯先生寓所的晚餐席上会过他，自然把他端详得仔细。亨德伦太太呢，我在前文说过，在他坐牢的时候不止一次见过他。两人正为这个他们以为早已亡故之人的离奇现身恳谈不已，雅拉姆却对他们下了与方才对两位教授如出一辙的缄口令。
 「汉基教授，」她当着汉基的面对亨德伦太太说，「见我请您来加入我们的秘密会议，有几分着慌。他没有娶过亲，不懂得一个女人肯守口的时候，能把口守到何等严实。方才的经过，我原是要一五一十告诉您的——因为我打算依着您的指教行事——所以我想，还是让您亲耳听到一切更好。」
 汉基依旧沉着脸，却没有作声。午餐旋即摆了上来，众人尽管心事重重，仍旧吃得有滋有味；因为世上若有一件事比另一件更能开胃，那便是主日的晨间礼拜外带随后一场募捐布道了。宾客们既不得谈他们想谈的题目，又无心谈别的，便把全副心思交给了眼前的美馔，全不想着为晚间的宴会省着点儿肚子。尽管如此，午餐终席之时，两位教授的心境并不比开席时更见和悦、更可理喻。
 
@@ -3609,7 +3601,7 @@ Here Yram interposed. “These points,” she said, “are details. Should we no
 
 「那么，」雅拉姆说，「明日一早这人被提上来、以偷猎罪名受审的时候，我们该让这个倒霉的家伙做谁呢？」
 
-「没有这个必要，」汉基疾言厉色地说，「不必拿偷猎的罪名提审他。他是个洋鬼子，既是洋鬼子，令郎就有责任不经审判把他扔进蓝池。既然在一桩更重的罪名上必须处他以死刑，又何必另立一条轻罪？我已经告诉过你，除非我确信死刑已经执行，我将责无旁贷，把此事禀报上峰。
+「没有这个必要，」汉基疾言厉色地说，「不必拿偷猎的罪名提审他。他是个洋鬼子，既是洋鬼子，令郎就有责任不经审判把他扔进蓝池。既然在一桩更重的罪名上必须处他以死刑，又何必另立一条轻罪？我已经告诉过你，除非我确信死刑已经执行，我将责无旁贷，把此事禀报上峰。」
 
 「当然，」乔治说，「我们人人都得恪尽职守，我这份我也决不躲闪——只是我既以偷猎的罪名拿住了此人，就必须说出缘由；案子既撤不得，便须公开听审。两位先生究竟肯不肯宣誓具结，证明囚犯就是你们亲眼见过、身边带着鹌鹑的那一个？你们若肯为此具结，他就必定定罪，因为那些鸟分明是他亲手打死的，无可置疑。家父所能判处的最轻之刑，是十二个月带苦役的监禁；他须先服满此刑，我才能把他下蓝池。
 
@@ -3633,7 +3625,7 @@ Here Yram interposed. “These points,” she said, “are details. Should we no
 
 「不管他还能是别的什么，」汉基说，「总之他决不能是太阳之子。倘若偷猎的罪名撤不掉，他就得是个偷猎者、一个洋鬼子。方才我说，我想我认出了此人，正是那个不止一次自称太阳之子的人——这话无疑是我失之急躁了——」
 
-「可是，汉基，」潘基打断道，「你拿得稳么，敢起誓说这人就是我们星期四夜里遇见的那一个？我们不过在他火光底下照过一面，换了我，怕未必问心无愧，下得了这个誓。」
+「可是，汉基，」潘基打断道，「你拿得稳么，敢起誓说这人就是我们星期四夜里遇见的那一个？我们不过在火光底下照过一面，换了我，怕未必问心无愧，下得了这个誓。」
 
 「好好，再细细一想，潘基，我也不敢说死了，说不定你到底是对的；他也未尝不是我布道里所说的那一种人。」
 
@@ -3891,7 +3883,7 @@ They returned in about ten minutes, and Dr. Downie asked Mrs. Humdrum to say w
 
 「因此，我们的结论如下：——
 
-「囚犯必须当庭立誓，撤回他自称太阳之子的话。通译须打点停当，或使他明白自己认错了人。女市长、唐尼博士、我本人，还有典狱长（通译若也打得点下来，便一并算上），须立誓证明囚犯并非希格斯。这便是我们为恢复真理名誉所须尽的一份力。
+「囚犯必须当庭立誓，撤回他自称太阳之子的话。通译须打点停当，或使他明白自己认错了人。女市长、唐尼博士、我本人，还有典狱长（通译若也打点得下来，便一并算上），须立誓证明囚犯并非希格斯。这便是我们为恢复真理名誉所须尽的一份力。
 
 「两位教授的贡献如下：他们必须宣誓，证明囚犯并非他们星期四夜里遇见的那个身上带着鹌鹑的人。他们还须进一步宣誓：他们两人或其中之一，多年来时断时续地与此人相识，知道他是个患偏执狂症、太阳之子迷了心窍、其余方面并无妨害的人。他们若肯照办，便不再对他们兴讼。
 
@@ -3970,8 +3962,6 @@ Hanky scowled, but knew that he was powerless and said no more.
 「那恐怕办不到，」乔治说，「不过，只要你们恪守方才宣誓之词，它们就不会被用来对你们不利。」
 
 汉基铁青着脸，却自知无力回天，便不再多言。
-
----
 
 ===Original===
 
@@ -4429,7 +4419,7 @@ When the servant brought him his imitation coffee﻿—an imitation so successfu
 
 当年雅拉姆回赠他的那一绺头发的幽魂，从坟墓里站起，如一记鞭子抽在他脸上。多少个年头以前，它不是早被抛上哪一座尘土堆了么？这么说，她从来不曾忘掉他？被这样一个女人年年岁岁地记着，他却从不在意——朝夕相见好几个月，竟从未识得她是怎样的人。啊！可她那时还含苞未放呢。这算不得托词。倘若一个可爱的女人——唉，或者随便哪个女人——爱过一个男人，哪怕他娶不得她，甚至连想也不想娶她，至少也容不得他把她忘掉——而直到最近这几天之前，他把雅拉姆忘得干干净净，就仿佛从未见过她一般。他拿起她那枚小小的字条，在「看」字底下写道「已看」；在「莫说」底下写道「不说」；在「忘掉」底下写道「永不」。「而我永远不会，」他一面把盒子放回桌上，一面自语道。随后他上床歇息，却怎么也睡不着。
 
-仆人给他送来那杯代用咖啡——这代用品做得如此成功，以致雅拉姆还替他包了一包，好顶替他不得不留下的茶叶——他便起身，不多时便下楼来到客厅，只见雅拉姆和亨德伦太太的孙女在那里。这位小姐，我不欲多置一词，因为我从未见过她，对她一无所知，只知道父亲觉得她是个模样甜美的姑娘，身姿娴雅，神情动人。他对她满心欢喜；只是她年纪尚小、又太羞怯，他除了赞赏她的容貌，再听凭雅拉姆担保她人如表之外，也就不便更有作为了。
+仆人给他送来那杯代用咖啡——这代用品做得如此成功，以致雅拉姆还替他包了一包，好顶替他不得不留下的茶叶——他便起身，不多时便下楼来到客厅，只见雅拉姆和亨德伦太太的外孙女在那里。这位小姐，我不欲多置一词，因为我从未见过她，对她一无所知，只知道父亲觉得她是个模样甜美的姑娘，身姿娴雅，神情动人。他对她满心欢喜；只是她年纪尚小、又太羞怯，他除了赞赏她的容貌，再听凭雅拉姆担保她人如其表之外，也就不便更有作为了。
 
 ## XXIV After Dinner, Dr. Downie and the Professors Would Be Glad to Know What Is to Be Done About Sunchildism / 二十四、饭后，唐尼博士与教授们乐于知道太阳之子教之事该怎么办
 
@@ -4557,8 +4547,6 @@ Indeed it was, for the tears were in her eyes all the time, as they were also in
 「愿上天降福于您和您的家人，」父亲说，「直到永永远远。」
 「这就够了，」乔治温言道。「现在你们二位握握手，就跟我上楼去吧。」
 
----
-
 ===Original===
 
 When all three of them had got calm, for George had been moved almost as much as his father and mother, they went upstairs, and Panky came for his answer. “You are very possibly right,” said my father﻿—“the version you hold to be corrupt is the one in common use amongst ourselves, but it is only a translation, and very possibly only a translation of a translation, so that it may perhaps have been corrupted before it reached us.”
@@ -4570,7 +4558,7 @@ My father did as Yram had told him; shook hands with everyone, said all that was
 
 三人各自定下神来——因为乔治所受的感动，比他父母也相差无几——他们上了楼，潘基教授便来讨他的答复。「您很可能是对的，」我父亲说——「您断为讹误的那个本子，正是我们自己中间通行的本子；可它也不过是一部译本，而且很可能只是部译本的译本，所以说不定还没传到我们手里之前，就已经弄讹了。」
 「这一说，」潘基教授道，「什么都解释通了。」说罢，他心满意足地走了。
-父亲又在一旁同亨德伦太太略谈了几句她的孙女和乔治——因为雅拉姆早已告诉他，老太太对这段情缘知之甚详——随后，乔治见父亲维持外表的镇定实在艰难，便说：「希格斯先生，街上已经空了，我们还是走吧。」
+父亲又在一旁同亨德伦太太略谈了几句她的外孙女和乔治——因为雅拉姆早已告诉他，老太太对这段情缘知之甚详——随后，乔治见父亲维持外表的镇定实在艰难，便说：「希格斯先生，街上已经空了，我们还是走吧。」
 父亲依着雅拉姆的嘱咐行事：同众人一一握了手，照例该说的话尽拣简短的说，便随乔治出了屋。市长送他们到门口，还替父亲解了一场尴尬：「希格斯先生，您我相知已深，深到不必说破的地步了。再会，愿您到家之前一路无灾无难。」
 
 ===Original===
@@ -4709,7 +4697,7 @@ My father laughed. “My dear George, what a question﻿—I do not know them we
 ===Chinese===
 「我们是不是要助长那种说法，说打断汉基布道的当真是太阳之子？」
 
-「是的，在你们能安然做到的地方就去做，做不到就算了；而且一找到工夫，就尽快把事实写成文字。切莫做任何危及你自身安全的事；敷衍的默许比公开的异议更能成事。再把你们信得过的朋友——把我这些临别赠言是什么，都告诉他们。但尤其是这一条，我郑重嘱咐你：切莫做任何危及你自身安全的事；再没有比在这上头冒险，更能稳稳地把把柄送进汉基手里的了。想想他和潘基会怎样欢喜，想想唐尼博士会怎样痛心。要明智，要谨慎；等待你的时机；在谨慎许可的范围内尽力去做，你会发现你能做很多；偏要做得更多，你就会一事无成。凡事听市长的，听你母亲的——还有听那位亲爱的老太太的，你就要做她的孙女婿了——」
+「是的，在你们能安然做到的地方就去做，做不到就算了；而且一找到工夫，就尽快把事实写成文字。切莫做任何危及你自身安全的事；敷衍的默许比公开的异议更能成事。再把我这些临别赠言，都告诉你们信得过的朋友。但尤其是这一条，我郑重嘱咐你：切莫做任何危及你自身安全的事；再没有比在这上头冒险，更能稳稳地把把柄送进汉基手里的了。想想他和潘基会怎样欢喜，想想唐尼博士会怎样痛心。要明智，要谨慎；等待你的时机；在谨慎许可的范围内尽力去做，你会发现你能做很多；偏要做得更多，你就会一事无成。凡事听市长的，听你母亲的——还有听那位亲爱的老太太的，你就要做她的外孙女婿了——」
 
 「这么说他们已经告诉您了，」青年红透了脸，打断道。
 
@@ -4725,13 +4713,13 @@ He was all smiles and blushes, and vowed for a few minutes that it was a shame o
 When once Mrs. Humdrum’s granddaughter had been introduced there was no more talking about Hanky and Panky; for George began to bubble over with the subject that was nearest his heart, and how much he feared that it would be some time yet before he could be married. Many a story did he tell of his early attachment and of its course for the last ten years, but my space will not allow me to inflict one of them on the reader. My father saw that the more he listened and sympathised and encouraged, the fonder George became of him, and this was all he cared about.
 
 ===Chinese===
-他满脸笑意，满脸红晕，赌了好几分钟的咒，怪他们不该把这事告诉我，可是过了一会儿他说——
+他满脸笑意，满脸红晕，连声抱怨了好几分钟，怪他们不该把这事告诉我父亲，可是过了一会儿他说——
 
 「这么说您喜欢她。」
 
 「何止喜欢！」我父亲说得热烈，一面同乔治握手。但关于那些金块和金镑，他一字未提，因为他知道雅拉姆不愿他说。乔治对自己明晨动身前往京城、向国王和盘托出一切的决定，也一字未提。连彼此最掏心掏胆的人，这么快就不得不互相隐瞒一些事了。不过那青年向我父亲立下保证，说他绝不做他所指名的那些人不赞成的任何事，我父亲这才得了安慰。
 
-亨德伦太太的孙女一经提起，汉基和潘基就没有人再谈了；因为乔治开始滔滔不绝地讲起他心中最亲近的事，讲他多么担心还得再等些时候才能成婚。他讲了许多自己早年这段情、以及它十年来历程的故事，只是我的篇幅有限，不能拿其中任何一个来折磨读者。我父亲看得出，他越是倾听、越是体恤、越是鼓励，乔治就越是依恋他，而他要的也就只有这个。
+亨德伦太太的外孙女一经提起，汉基和潘基就没有人再谈了；因为乔治开始滔滔不绝地讲起他心中最亲近的事，讲他多么担心还得再等些时候才能成婚。他讲了许多自己早年这段情、以及它十年来历程的故事，只是我的篇幅有限，不能拿其中任何一个来折磨读者。我父亲看得出，他越是倾听、越是体恤、越是鼓励，乔治就越是依恋他，而他要的也就只有这个。
 
 ===Original===
 Thus did they converse hour after hour. They passed the Blue Pool, without seeing it or even talking about it for more than a minute. George kept an eye on the quails and declared them fairly plentiful and strong on the wing, but nothing now could keep him from pouring out his whole heart about Mrs. Humdrum’s granddaughter, until towards noon they caught sight of the statues, and a halt was made which gave my father the first pang he had felt that morning, for he knew that the statues would be the beginning of the end.
@@ -4743,7 +4731,7 @@ There was no need to light a fire, for Yram had packed for them two bottles of a
 “Now I wonder,” said my father to me, “whether this was true, or whether it was only that dear fellow’s pretty invention; but true or false I was as delighted as he meant me to be.”
 
 ===Chinese===
-两人就这样谈了一个钟头又一个钟头。他们经过蓝池，既没有看见它，连谈论它也没超过一分钟。乔治一路留意着鹌鹑，宣称它们数量颇多、翅膀也硬，可如今任什么也拦不住他把整颗心倾倒出来，尽讲亨德伦太太的孙女，直到将近正午，他们望见了雕像，停下来歇脚——这让我父亲头一回感到了那天早晨的锥心之痛，因为他知道，雕像将是结局的开端。
+两人就这样谈了一个钟头又一个钟头。他们经过蓝池，既没有看见它，连谈论它也没超过一分钟。乔治一路留意着鹌鹑，宣称它们数量颇多、翅膀也硬，可如今任什么也拦不住他把整颗心倾倒出来，尽讲亨德伦太太的外孙女，直到将近正午，他们望见了雕像，停下来歇脚——这让我父亲头一回感到了那天早晨的锥心之痛，因为他知道，雕像将是结局的开端。
 
 生火是不必了，因为雅拉姆给他们装了两瓶甘美的白葡萄酒，有点像卡普里白葡萄酒，同她备下的许多更顶饱的美味正相得益彰。两人饱餐一顿刚毕，我父亲便对乔治说：「我的表你一定得留着做纪念；我瞧你没穿我的靴子。恐怕你穿得不舒服吧，不过你没穿我倒高兴，因为我已打定主意要留下你的了。」
 
@@ -4767,7 +4755,7 @@ Having thus bribed him, my father broached the possibility of his meeting him at
 
 这样买通了他之后，我父亲便试着提起：来年今日，他或许可以再到雕像来同他相会；至于他为何如此急切地要他来，当然只字未提。
 
-「我会来的，」我父亲说，「到雕像为止，一步不多走；我要是来不了，就派你弟弟来。我会正午到；只是下面那条河有可能涨水，我未必恰好赶得上那个日子，尽管我一定想尽一切办法。因此，倘若约定那天我没来赴，你也务必设法在第二天正午再来一趟。我知道这会叫你多为难，只要有可能，我一定分毫不差地按日子来。」
+「我会来的，」我父亲说，「到雕像为止，一步不多走；我要是来不了，就派你弟弟来。我会正午到；只是下面那条河有可能涨水，我未必恰好赶得上那个日子，尽管我一定想尽一切办法。因此，倘若约定那天我没来赴约，你也务必设法在第二天正午再来一趟。我知道这会叫你多为难，只要有可能，我一定分毫不差地按日子来。」
 
 ===Original===
 To my father’s surprise, George did not raise so many difficulties as he had expected. He said it might be done, if neither he nor my father were to go beyond the statues. “And difficult as it will be for you,” said George, “you had better come a second day if necessary, as I will, for who can tell what might happen to make the first day impossible?”
@@ -4817,7 +4805,7 @@ So saying he loosed his grip of George’s hand, bared his head, lowered it, and
 George burst into tears, and followed him after he had gone two paces; he threw his arms round him, hugged him, kissed him on his lips, cheeks, and forehead, and then turning round, strode full speed towards Sunch’ston. My father never took his eyes off him till he was out of sight, but the boy did not look round. When he could see him no more, my father with faltering gait, and feeling as though a prop had suddenly been taken from under him, began to follow the stream down towards his old camp.
 
 ===Chinese===
-两人喝完了酒，互祝安康；乔治还祝了我的健康，说他希望我父亲下次带我同来；我父亲则祝了雅拉姆、市长、他们的孩子们、亨德伦太太，尤其是亨德伦太太的孙女的健康。随后他们把带得走的重新打包；我父亲把毯子卷到满意，往肩上一背，握住乔治的手，说：「最亲爱的孩子，等我们各自转过背去，就各走各的路，走得越快越好，尽量别回头。」
+两人喝完了酒，互祝安康；乔治还祝了我的健康，说他希望我父亲下次带我同来；我父亲则祝了雅拉姆、市长、他们的孩子们、亨德伦太太，尤其是亨德伦太太的外孙女的健康。随后他们把带得走的重新打包；我父亲把毯子卷到满意，往肩上一背，握住乔治的手，说：「最亲爱的孩子，等我们各自转过背去，就各走各的路，走得越快越好，尽量别回头。」
 
 说罢，他松开乔治的手，脱了帽，低下头，转身而去。
 
@@ -4925,7 +4913,7 @@ The day before he died, he had a little flicker of intelligence, but all of a su
 ===Chinese===
 「关于乔治的钱：我若寄他 2,000 英镑，你手里还剩将近 150,000 英镑，凯西先生不会容你再设法增添。我知道你会想给他四五千，可我和市长商议定了，2,000 英镑金币已足以叫他成为富人。去请教我们的好朋友阿尔弗雷德」（自然是指凯西先生）「，问这笔钱怎样携带最妥。只怕除了金币别无良策，这于你将是个不小的重负——我想约莫有 36 磅。这个你办得到么？我实在想，你若牵着你的马走，你……不——还有把它再带下去这一层——」
 
-「别为这个操心，亲爱的父亲，」我说，「只要把驮载安放停当，这事我轻易便能办到，我自会料理。此外我什么也不用驮，因为早晚我都在下面扎营。只是您不想给市长、雅拉姆、他们其余的孩子们，还有亨德伦太太的孙女，捎些礼物去么？」
+「别为这个操心，亲爱的父亲，」我说，「只要把驮载安放停当，这事我轻易便能办到，我自会料理。此外我什么也不用驮，因为早晚我都在下面扎营。只是您不想给市长、雅拉姆、他们其余的孩子们，还有亨德伦太太的外孙女，捎些礼物去么？」
 
 「随你的力吧。」我父亲说。关于本书所专述的那番奇遇，这便是他给我的最后的嘱托了。
 
@@ -4942,7 +4930,7 @@ I went as directly as I could to the port of which my father had told me, and re
 ===Chinese===
 本书篇幅早已超出了我的本意，但仍要求读者稍安勿躁，容我把本人亲赴那奇异国度门槛的一番经历约略道来——那国度，我怕读者已开始有点生倦了。
 料理父亲遗产的清结是桩极简单的事，到 1891 年 9 月初我本可脱身动身；可不巧那时我订了婚，自然不愿在外多耽搁一天。倘若由得我自己，我根本就不会去。不过我动身时，比我父亲晚了两个星期。
-动身之前，我给市长买了一块讲究的金质打簧表（repeater），给雅拉姆买了一只珍珠钻石镶金的胸针，花了 200 镑。给雅拉姆的三个女儿和亨德伦太太的孙女，我带了四只胸针，每只约值 15 镑 15 先令；给男孩子们买了三块十基尼的银表。给乔治我只带了一把头等打造的结实英国小刀，和那两千镑的生金——为图携带方便，我已叫人把它铸成了一根根小金条。我还叫人做了一只背包，装下这些金条便再装不下别的——每根金条都牢牢缝定在各自的位置上，一根也挪移不得。每逢上船或上岸，我都把它背在自己背上，除了我自己谁也不许经手——我可以向读者担保，这东西经起手来绝不算轻省。我本该给老亨德伦太太也备一份礼，可是说来惭愧，我把她忘了。
+动身之前，我给市长买了一块讲究的金质打簧表（repeater），给雅拉姆买了一只珍珠钻石镶金的胸针，花了 200 镑。给雅拉姆的三个女儿和亨德伦太太的外孙女，我带了四只胸针，每只约值 15 镑 15 先令；给男孩子们买了三块十基尼的银表。给乔治我只带了一把头等打造的结实英国小刀，和那两千镑的生金——为图携带方便，我已叫人把它铸成了一根根小金条。我还叫人做了一只背包，装下这些金条便再装不下别的——每根金条都牢牢缝定在各自的位置上，一根也挪移不得。每逢上船或上岸，我都把它背在自己背上，除了我自己谁也不许经手——我可以向读者担保，这东西经起手来绝不算轻省。我本该给老亨德伦太太也备一份礼，可是说来惭愧，我把她忘了。
 我径直赶往父亲告诉过我的那个港口，于 11 月 27 日抵达，比他前一年晚了一天。
 
 ===Original===
@@ -4976,7 +4964,7 @@ Nothing could be grander than the sight of this great river pent into a narrow c
 I now halted, and lit a fire, for there was much dead scrub standing that had remained after the ground had been burned for the first time some years previously. I made myself some tea, and turned Doctor out for a couple of hours to feed. I did not hobble him, for my father had told me that he would always come for bread. When I had dined, and smoked, and slept for a couple of hours or so, I reloaded Doctor and resumed my journey towards the shepherd’s hut, which I caught sight of about a mile before I reached it. When nearly half a mile off it, I dismounted, and made a written note of the exact spot at which I did so. I then turned for a couple of hundred yards to my right, at right angles to the track, where some huge rocks were lying﻿—fallen ages since from the mountain that flanked this side of the valley. Here I deposited my knapsack in a hollow underneath some of the rocks, and put a good sized stone in front of it, for I meant spending a couple of days with the shepherd to let the river go down. Moreover, as it was now only December 3, I had too much time on my hands, but I had not dared to cut things finer.
 
 ===Chinese===
-夜里，店主所料的南风骤暴果然来了，又冷又猛；可我白日横穿平原时，热燥的风一直刮得正紧，这阵风反倒提神。上行一两英里，我经过一座大牧羊场，没有停留。有一两个人惊讶地打量我，问我上哪儿去；我便说，我是为我抵达次晨过夜的那座城的博物馆采集珍稀草木禽鸟。这话满足了他们的好奇心，我便带着狗继续溜着花步前行。顺带说一句：我发现「医生」除了溜花步，别种步法一概不擅；但作长途行旅，尤其是对于身负沉重笨拙之担的人，再没有比溜花步更舒服的步态了，何况它溜得相当快。
+夜里，店主所料的南风骤暴果然来了，又冷又猛；可我白日横穿平原时，热燥的风一直刮得正紧，这阵风反倒提神。上行一两英里，我经过一座大牧羊场，没有停留。有一两个人惊讶地打量我，问我上哪儿去；我便说，我是为我抵达后次日过夜的那座城的博物馆采集珍稀草木禽鸟。这话满足了他们的好奇心，我便带着狗继续溜着花步前行。顺带说一句：我发现「医生」除了溜花步，别种步法一概不擅；但作长途行旅，尤其是对于身负沉重笨拙之担的人，再没有比溜花步更舒服的步态了，何况它溜得相当快。
 我沿着凿通峡谷的马道前行，许多地段我极不喜欢，因为河水仍在涨发，狂怒咆哮。有两处——峡谷较宽、水流较缓的地方——河水漫过马道各有几码，我不敢担保它没有把路冲垮；每逢这种时候，「医生」便朝水面竖起耳朵，心里想的显然同骑它的人一模一样。不过它断定一切无恙，不待我催促便下了水。见它有此主见，我想起父亲的嘱咐，便由它自行其是；只是有一处三四码的水路，水几乎齐到它的肚皮，我为鞍袋里那几块表捏了一把大汗。至于那条狗，我怕已经失了它；可过了一阵它又回到我身边——只是它如何做到的，我说不上来。
 这条大河被逼进狭窄的河槽，时而更像一道巨瀑而不像河，其景象之壮伟无可复加；可我不住地担心前面还有河水漫路的地方，甚或担心自己再也前进不得。于是，这实在是我生平仅见的最动人心魄的景色，我却终究无福消受。「还是给我里士满的泰晤士河吧，」我自言自语。下午两点光景，我发觉自己已出了峡谷、进入一片宽谷，不由得万分感激——不过谷地大半仍覆在河水之下。就在这里，我头一回听见那种古怪的声响：巨砾在大水体底下彼此磕撞，被水推着滚来滚去。
 我在此驻足，生起火来——地上立着不少枯死的灌木，是几年前地面头一回焚烧后残留下来的。我烧了茶，放「医生」出去吃两个钟头的草。我没有给它绊腿，因为父亲告诉过我，它见了面包总会自己回来。吃罢饭，吸了烟，又睡了约莫两个钟头，我重新给「医生」上驮，朝牧羊人的小屋续行；离小屋约一英里时，我望见了它。距小屋尚有半英里光景，我下了马，把下马的确切地点笔录下来。随后我向右手拐了两百来码，与马道成直角，那里横卧着几块巨石——是亘古以前从侧护这道谷的山上崩落下来的。我把背包安置在几块巨石下面的一个空穴里，前面堵上一块够分量的石头，因为我打算陪牧羊人盘桓一两日，等河水落下去。再者，眼下才 12 月 3 日，我手头的时间多得发慌——只是先前不敢把日程掐算得更紧罢了。
@@ -5121,7 +5109,7 @@ After due demur George gave his promise, and I took him to the place where I had
 
 「现在，」我说，「在我告诉你带了什么来之前，你得先答应我一定收下。你的父亲说过，你不答应，我就不许离开你；他还叫我转告：这是连同他临终的祝福一起送来的。」
 
-乔治依礼推辞了一回，终究应承下来；我便领他到藏背包（knapsack）的地方。
+乔治依礼推辞了一回，终究应承下来；我便领他到藏背包的地方。
 
 「我是昨天把它背上来的。」我说。
 
@@ -5167,7 +5155,7 @@ I then told him how much gold there was, and from my pockets brought out the wat
 George was aghast, but he was powerless alike to express his feelings, or to refuse the gold.
 
 ===Chinese===
-这一下我明白了。埃瑞洪历 XX 年是闰年，而英格兰的 1891 年不是。这便是父亲弥留之际萦绕脑际、却终究没能对我说明白的那件事；也是昨夜我的无意识自我竭力想说给有意识自我听、而我的有意识自我蠢钝领会不了的那件事。话虽如此，我的有意识自我到底还是含含糊糊地抓住了它，因为从梦中醒来那一刻起，我一直心境安泰，笃信一切都会顺遂。我倒希望有谁来写一本论梦与单性生殖的书——这两者本是同一个故事的组成部分，同样是一窝无父而生的痴愚——这一点我是毫不怀疑的。
+这一下我明白了。埃瑞洪历 XX 年是闰年，而英格兰的 1891 年不是（译注：英文「闰年」作 leap year，故前文父亲临终喘呼的「跳！跳！跳……」〔Leap! Leap! Le…〕实为欲言「闰年」而未竟）。这便是父亲弥留之际萦绕脑际、却终究没能对我说明白的那件事；也是昨夜我的无意识自我竭力想说给有意识自我听、而我的有意识自我蠢钝领会不了的那件事。话虽如此，我的有意识自我到底还是含含糊糊地抓住了它，因为从梦中醒来那一刻起，我一直心境安泰，笃信一切都会顺遂。我倒希望有谁来写一本论梦与单性生殖的书——这两者本是同一个故事的组成部分，同样是一窝无父而生的痴愚——这一点我是毫不怀疑的。
 
 这些痴话我没有拿去搅扰乔治，只把误会怎样生的讲给他听。对我的失算——上错日子的是我，不是他——我们畅笑了一场之后，我才把背包从藏处取了出来。
 
@@ -5203,7 +5191,7 @@ George was aghast, but he was powerless alike to express his feelings, or to ref
 
 「可这也实在太多了！」
 
-「连一半都不够。这些，你们和市长两人之间去斟酌。他同我们的父亲都商量妥了，定的就是这个。」
+「连一半都不够。这些，你和市长两人之间去斟酌。他同我们的父亲都商量妥了，定的就是这个。」
 
 ===Original===
 “And our father planned all this, without saying a word to me about it while we were on our way up here?”
@@ -5405,9 +5393,9 @@ But let this pass. I got back to Harris’s hut without adventure. When there, i
 
 我转身而去，直到走到那处我知道将要看不见雕像的地方，方才回头。我回身挥了挥手——乔治也挥了挥手——便下山去了，满怀凄凉的思绪，却又庆幸此行使命这般圆满地达成了，并且明白，从此我的生命里多了一样永远不会失去的东西。
 
-因为我从未见过、而且自觉永远再不会见到堪与乔治匹敌的人。他全然的没有自我，他毫无迟疑地接纳我于心底，他无所畏惧的坦诚，他脸上流转的欣悦神采，他微笑里那极致的甜美——这一切使我自己对自己说：任凭「绝色之冠的纹章」（blazon of beauty's best）如何铺陈，也道不出比这更好的东西来——而这样的美好，我在方才三个钟头里寻到，又失去了。相形之下，我又自觉何其渺小！即便不为他故，单为这一点：昨日我尚为自己的失望哭得那样伤心，今日面对这位亲爱的兄弟的眼泪，我竟流不出一滴自己的泪来。
+因为我从未见过、而且自觉永远再不会见到堪与乔治匹敌的人。他全然的没有自我，他毫无迟疑地接纳我于心底，他无所畏惧的坦诚，他脸上流转的欣悦神采，他微笑里那极致的甜美——这一切使我自己对自己说：任凭「绝色之冠的纹章」（*blazon of beauty's best*，语出莎士比亚十四行诗第 106 首）如何铺陈，也道不出比这更好的东西来——而这样的美好，我在方才三个钟头里寻到，又失去了。相形之下，我又自觉何其渺小！即便不为他故，单为这一点：昨日我尚为自己的失望哭得那样伤心，今日面对这位亲爱的兄弟的眼泪，我竟流不出一滴自己的泪来。
 
-但这些且撇开吧。我一路无事，回到哈里斯（Harris）的小屋。当晚闲话之间，我对哈里斯说，我很喜爱他在河滩上捡到的那条毯子，他若肯让给我，我拿我的红毯子同他换，另加十个先令。这交易明摆着他大大沾光，他也就无甚推辞。第二天早晨，我把雅拉姆的毯子捆上马背，欢欢喜喜带回英格兰；如今它铺在我自己的床上，紧挨着床罩——爱惜着用，大概够我受用一辈子。我本想请他收下那狗，给它安个家，无奈他已养着两条柯利牧羊犬，说一条寻回犬于他没有用处。于是我只好带着这可怜的牲口继续赶路到港口；所幸到了那里，贝克（Baker）先生喜欢它，也肯从我手里收下——尽管它原非我所能赠送的东西。我独自一人时，它给我的安慰无可言喻；倘不能为它安置一个我深知必受善待的去处，它的影子是要萦绕我心头一辈子的。至于「医生」，同它分别我很难过，但我知道它交在了好手里。
+但这些且撇开吧。我一路无事，回到哈里斯的小屋。当晚闲话之间，我对哈里斯说，我很喜爱他在河滩上捡到的那条毯子，他若肯让给我，我拿我的红毯子同他换，另加十个先令。这交易明摆着他大大沾光，他也就无甚推辞。第二天早晨，我把雅拉姆的毯子捆上马背，欢欢喜喜带回英格兰；如今它铺在我自己的床上，紧挨着床罩——爱惜着用，大概够我受用一辈子。我本想请他收下那狗，给它安个家，无奈他已养着两条柯利牧羊犬，说一条寻回犬于他没有用处。于是我只好带着这可怜的牲口继续赶路到港口；所幸到了那里，贝克先生喜欢它，也肯从我手里收下——尽管它原非我所能赠送的东西。我独自一人时，它给我的安慰无可言喻；倘不能为它安置一个我深知必受善待的去处，它的影子是要萦绕我心头一辈子的。至于「医生」，同它分别我很难过，但我知道它交在了好手里。
 
 ===Original===
 “I see you have not brought your knapsack back, sir,” said Mr. Baker.
@@ -5430,9 +5418,6 @@ Two days later I sailed, and reached home early in February 1892. I was married 
 「实在不轻。」不过说到这里，我便把话头收住了。
 
 两天之后我登船启程，于 1892 年 2 月初回到家中。三个星期后我成了婚；蜜月一满，便着手给这本书作些必要的增补——恐怕也有些不必要的增补——因为如前文所说，全书绝大部分早在许多个月之前就已写成。如今我搁下它——至少暂时搁下——时在 1892 年 4 月 22 日。
-
-
----
 
 ===Original===
 Postscript.﻿—On the last day of November 1900, I received a letter addressed in Mr. Alfred Cathie’s familiar handwriting, and on opening it found that it contained another, addressed to me in my own, and unstamped. For the moment I was puzzled, but immediately knew that it must be from George. I tore it open, and found eight closely written pages, which I devoured as I have seldom indeed devoured so long a letter. It was dated XXIX vii 1, and, as nearly as I can translate it was as follows:﻿—
@@ -5512,9 +5497,6 @@ The letter wound up:﻿—
 ===Chinese===
 「亲爱的，」我对坐在早餐桌另一头的妻子说，「我得把这封信翻译给你听，然后你就得帮我动手收拾行李：我的时间不很宽裕。我必须去见阿尔弗雷德，给他一份授权委托书。他会替我同出版商把书的事安排妥当，校样就由你来把关。孩子们那边，把这消息温和地透露给他们；还有，亲爱的，尽力在没有我的日子里撑上六个月吧。」
 
-
----
-
 ===Original===
 I write this at Southampton, from which port I sail tomorrow﻿—i.e. November 15, 1900﻿—for Erewhemos.
 
@@ -5527,7 +5509,7 @@ I write this at Southampton, from which port I sail tomorrow﻿—i.e. November 
 1. See Chapter X. ↩︎
 
 ===Chinese===
-1. 参见第 X 章。 ↩︎
+1. 参见第十章。 ↩︎
 
 ## List of Illustrations / 插图目录
 
@@ -5535,4 +5517,4 @@ I write this at Southampton, from which port I sail tomorrow﻿—i.e. November 
 1. A diagram of the temple with the salient points labelled with letters. The general layout shows steps to the south leading into the building, flanked by two towers. Inside are two rows of pews, a pulpit in the middle of the temple past the pews to the north, and ancillary functions beyond that.
 
 ===Chinese===
-1. 神庙示意图，要点均以字母标注。总体布局为：南侧有台阶通入殿内，台阶两侧各有一座塔楼；殿内有两排长椅，长椅以北的神庙正中为一座讲坛，讲坛之后是附属功能用房。
+1. 神殿示意图，要点均以字母标注。总体布局为：南侧有台阶通入殿内，台阶两侧各有一座塔楼；殿内有两排长椅，长椅以北的神殿正中为一座讲坛，讲坛之后是附属功能用房。

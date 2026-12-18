@@ -18,7 +18,7 @@ But he had scarce gone over it with his eyes, and was just about to draw nigher 
 ===Chinese===
 这是一座长而低矮之屋，屋顶极陡；但或许正厅是建在某处地窖之上，因为两侧都有许多级台阶通至门口；门道低矮，拱下横一道直楣。此屋如同面神之宅（the House of the Face）一般，显得古老而略带奇诡，民强不由得对它注目。屋之正面全是上好方石砌就，然而其上满布雕饰，并不顾及石缝之所在，浑然作一幅繁花草甸之图：图中有高树、有矮丛，有飞禽栖于枝头、穿行草间，有绵羊、母牛、阉牛、马匹散布草甸之上啃食；门之上、阶之顶，又雕有一头大公牛，比其余所有的牛（neat）都更大，牛首朝向日出之方，昂然而张其口，仿佛正高声哞叫。此屋在民强眼中是极美的，仿佛是某个显赫氏族之所居。
 
-然而他目光方将此屋一一览遍、正欲再近前去看，阶顶那扇门忽然开了，一名妇人自屋中走出，身穿一件绿色短袍，外罩一件深红长裙，腰间佩一口金柄宝剑。民强一眼便认出那是新娘，当即退到一棵椴树背后，免得被她看见——倘若她尚未看见他的话；看她模样，似乎并未看见，因为她不过在那阶顶停了片刻，向树列尽头望去，便走下台阶，沿着路端庄而行，从民强身畔经过，离得极近，使他能细细端详她那美貌的形貌，宛如审视某位至巧匠人的一件手笔一般。这时他忽然心生一念：要跟着她，看她往何处去。"至少，"他自语道，"纵然不能与她交谈，我也能近在她身畔，多少一睹她的容颜。"
+然而他目光方将此屋一一览遍、正欲再近前去看，阶顶那扇门忽然开了，一名妇人自屋中走出，身穿一件绿色短袍，外罩一件深红长裙，腰间佩一口金柄宝剑。民强一眼便认出那是新娘，当即退到一棵椴树背后，免得被她看见——倘若她尚未看见他的话；看她模样，似乎并未看见，因为她不过在那阶顶停了片刻，向树列尽头望去，便走下台阶，沿着路端庄而行，从民强身畔经过，离得极近，使他能细细端详她那美貌的形貌，宛如审视某位至巧匠人的一件手笔一般。这时他忽然心生一念：要跟着她，看她往何处去。「至少，」他自语道，「纵然不能与她交谈，我也能近在她身畔，多少一睹她的容颜。」
 
 ===Original===
 So he came out quietly from behind the tree, and followed her softly; and he was clad in no garment save his kirtle, and bare no weapons to clash and jingle, though he had his helm on his head for lack of a softer hat. He kept her well in sight, and she went straight onward and looked not back. She went by the way whereas he had come, till they were in the main street, wherein as yet was no one afoot; she made her way to the Bridge, and passed over it into the meadows; but when she had gone but a few steps, she stayed a little and looked on the ground, and as she did so turned a little toward Folk-might, who had drawn back into the last of the refuges over the upstream buttresses. He saw that there was a half-smile on her face, but he could not tell whether she were glad or sorry. A light wind was beginning to blow, that stirred her raiment and raised a lock of hair that had strayed from the golden fillet round about her head, and she looked most marvellous fair.
@@ -52,7 +52,7 @@ Folk-might was ashamed to have seen her weeping, and was half-minded to turn him
 ===Chinese===
 新娘停留的时间，几乎只够他将这一切看个分明；但他觉得她正在垂泪，虽则不能清楚看见她的脸；因为她的双肩起伏，把脸垂下，双手举到脸上。然而此刻她稍向上游走去，那里水更浅，便蹚过溪水，走上草甸——他揣度她仍在哭泣——穿过黑刺李丛之间，背靠栗树，在草堤之上坐了下来。
 
-民强因窥见她落泪而心下抱愧，几乎想立刻转身回去；然而情之所驱，使他不能自已，便自忖道："若错过此时此地，我何处再能私下与她相见？"于是他又稍候片刻，待他觉得她那一阵泪潮或已平伏，便自灌木后走出，下到水边、蹚过溪水，安安静静地横穿草甸，径直向她而去。但他尚未走到一半，她便自双手之间抬起脸来，看见来人。她既不惊跳，也不起身；只是在坐中挺直了身子，在民强走近时直直望入他的眼中——尽管她颊上的泪痕未干。
+民强因窥见她落泪而心下抱愧，几乎想立刻转身回去；然而情之所驱，使他不能自已，便自忖道：「若错过此时此地，我何处再能私下与她相见？」于是他又稍候片刻，待他觉得她那一阵泪潮或已平伏，便自灌木后走出，下到水边、蹚过溪水，安安静静地横穿草甸，径直向她而去。但他尚未走到一半，她便自双手之间抬起脸来，看见来人。她既不惊跳，也不起身；只是在坐中挺直了身子，在民强走近时直直望入他的眼中——尽管她颊上的泪痕未干。
 
 ===Original===
 Now he stood before her, and said: "Hail to the Daughter of a mighty House! Mayst thou live happy!"
@@ -70,19 +70,20 @@ She looked on him with her deep simple eyes, and neither reddened again, nor see
 "Speak what thou hast in thine heart, and I will hearken without anger whatsoever it may be; even if thou hast but to tell me of the passing folly of a mighty man, which in a month or two he will not remember for sorrow or for joy. Sit here beside me, and tell me thy thought."
 
 ===Chinese===
-此时他立于她面前，开口道："强族之女，向你问好！愿你一生安乐！"
 
-她答道："也向你问好，我族之客！你是在我等草甸上闲游，偶然撞见我的么？"
+此时他立于她面前，开口道：「强族之女，向你问好！愿你一生安乐！」
 
-"不然，"他说，"我见你自公牛之宅（the House of the Steer）出来，便一路随你来此。"
+她答道：「也向你问好，我族之客！你是在我等草甸上闲游，偶然撞见我的么？」
+
+「不然，」他说，「我见你自犍牛族之宅（the House of the Steer）出来，便一路随你来此。」
 
 她微微脸红，蹙起眉，说道：
-"你有话要对我讲？"
+「你有话要对我讲？」
 
-"我有许多话要对你讲，"他说，"纵然不能与你交谈，得见你一面也是甜美的。"
+「我有许多话要对你讲，」他说，「纵然不能与你交谈，得见你一面也是甜美的。」
 
 她用那深沉清澈的双目看着他，不再脸红，也不见恼怒；然后说道：
-"你心中有什么话，便说什么罢；无论是什么，我都会不带怒气地聆听；哪怕你不过是要告诉我一位壮士一时的痴愚——这事一两月后，不论悲喜，他自己都将不复记起。请在我身旁坐下，把你的心思讲来。"
+「你心中有什么话，便说什么罢；无论是什么，我都会不带怒气地聆听；哪怕你不过是要告诉我一位壮士一时的痴愚——这事一两月后，不论悲喜，他自己都将不复记起。请在我身旁坐下，把你的心思讲来。」
 
 ===Original===
 So he sat him adown and said: "Yea, I have much to say to thee, but it is hard to me to say it. But this I will say: today and yesterday make the third time I have seen thee. The first time thou wert happy and calm, and no shadow of trouble was on thee; the second time thine happy days were waning, though thou scarce knewest it; but today and yesterday thou art constrained by the bonds of grief, and wouldest loosen them if thou mightest."
@@ -92,11 +93,11 @@ She said: "What meanest thou? How knowest thou this? How may a stranger partake 
 He said: "As for yesterday, all the people might see thy grief and know it. But when I beheld thee the first time, I saw thee that thou wert more fair and lovely than all other women; and when I was away from thee, the thought of thee and thine image were with me, and I might not put them away; and oft at such and such a time I wondered and said to myself, what is she doing now? though god wot I was dealing with tangles and troubles and rough deeds enough. But the second time I beheld thee, when I had looked to have great joy in the sight of thee, my heart was smitten with a pang of grief; for I saw thee hanging on the words and the looks of another man, who was light-minded toward thee, and that thou wert troubled with the anguish of doubt and fear. And he knew it not, nor saw it, though I saw it."
 
 ===Chinese===
-于是他坐了下来，说道："是，我有许多话要对你讲，却难以启齿。但这一点我要说：今日与昨日，是我第三次见你。第一次你安乐恬静，身上没有一丝愁云；第二次你那些快乐的日子已开始凋零，你自己却几乎不曾察觉；而今日与昨日，你已被愁苦之索所缚，恨不得能挣脱它才好。"
+于是他坐了下来，说道：「是，我有许多话要对你讲，却难以启齿。但这一点我要说：今日与昨日，是我第三次见你。第一次你安乐恬静，身上没有一丝愁云；第二次你那些快乐的日子已开始凋零，你自己却几乎不曾察觉；而今日与昨日，你已被愁苦之索所缚，恨不得能挣脱它才好。」
 
-她说："你这话怎讲？你怎么知道这些？一个外人怎能与我的悲欢相与？"
+她说：「你这话怎讲？你怎么知道这些？一个外人怎能与我的悲欢相与？」
 
-他说："至于昨日，全体百姓都能看出你的愁苦，都晓得。然而我第一次见你之时，我看你比一切女子都更美、更可爱；当我离开你之后，对你的思念与你的影子始终伴我左右，挥之不去；我常常在某些时刻出神，自问道：她此刻在做什么？——虽然皇天在上，我手头所办之事已是纠葛、麻烦、粗豪之举够多的了。可是我第二次见你之时，本指望见你一面而大喜，我的心却被一记愁痛击中；因为我看见你正系恋于另一个男子的言语和眼色之上，而那男子对你却心思轻浮；又看见你被疑惧之苦所折磨。那人自己并不知道，也看不见，我却看得见。"
+他说：「至于昨日，全体百姓都能看出你的愁苦，都晓得。然而我第一次见你之时，我看你比一切女子都更美、更可爱；当我离开你之后，对你的思念与你的影子始终伴我左右，挥之不去；我常常在某些时刻出神，自问道：她此刻在做什么？——虽然皇天在上，我手头所办之事已是纠葛、麻烦、粗豪之举够多的了。可是我第二次见你之时，本指望见你一面而大喜，我的心却被一记愁痛击中；因为我看见你正系恋于另一个男子的言语和眼色之上，而那男子对你却心思轻浮；又看见你被疑惧之苦所折磨。那人自己并不知道，也看不见，我却看得见。」
 
 ===Original===
 Her face grew troubled, and the tearful passion stirred within her. But she held it aback, and said, as anyone might have said it:
@@ -109,14 +110,15 @@ He said: "I came hither hidden in other semblance than mine own. But meddle not 
 He went on: "But the face which thou bearedst yesterday against thy will, amidst all the people, that was because thou hadst seen my sister the Sun-beam for the first time, and Face-of-god with her, hand clinging to hand, lip longing for lip, desire unsatisfied, but glad with all hope."
 
 ===Chinese===
+
 她面色转忧，泪潮又在心中翻涌。但她强自按捺，平淡说道——平淡得几乎人人都能那般说：
-"壮士，你是怎么进到谷中来的？我们并未看见你。"
+「壮士，你是怎么进到谷中来的？我们并未看见你。」
 
-他说："我是改头换面、隐姓埋名而来。但此事不必深究；说了也无益。容我说这一桩，你且听好：昨日我在街上见你，你已如旧日欢乐的鬼魂；虽然你大约曾与愁苦抗争过；因为我看见你腰间佩着剑，又有人告诉我们说，你这最美的女子，已将自己许给了那位武士（the Warrior），做他的侍女。"
+他说：「我是改头换面、隐姓埋名而来。但此事不必深究；说了也无益。容我说这一桩，你且听好：昨日我在街上见你，你已如旧日欢乐的鬼魂；虽然你大约曾与愁苦抗争过；因为我看见你腰间佩着剑，又有人告诉我们说，你这最美的女子，已将自己许给了武神（the Warrior），做他的侍女。」
 
-"是啊，"她说，"那是真的。"
+「是啊，」她说，「那是真的。」
 
-他继续说道："然而你昨日当着众人之面所勉强摆出的那副脸色，却是因为你第一次见到了我妹妹日光，又见面神与她在一起——手恋着手，唇盼着唇，欲求未足，却满怀希望而欢喜。"
+他继续说道：「然而你昨日当着众人之面所勉强摆出的那副脸色，却是因为你第一次见到了我妹妹日光，又见面神与她在一起——手恋着手，唇盼着唇，欲求未足，却满怀希望而欢喜。」
 
 ===Original===
 She laid hand upon hand in the lap of her gown, and looked down, and her voice trembled as she said:
@@ -129,12 +131,12 @@ She turned to him with kind eyes and said:
 
 ===Chinese===
 她把双手交叠在裙裾之上，垂下眼，声音微颤地说道：
-"说这些可有用么？"
+「说这些可有用么？」
 
-他说："我不知道：也许有用；因为我心忧愁，你一日忧愁，我便一日不得宽解；遇有忧愁之事，我总要与之相争、直到把它化解，此乃我的性子。"
+他说：「我不知道：也许有用；因为我心忧愁，你一日忧愁，我便一日不得宽解；遇有忧愁之事，我总要与之相争、直到把它化解，此乃我的性子。」
 
 她转过身来，目光柔和地看着他，说道：
-"壮士啊，你能否解开那纠缠着一个被自己希望所辜负之女子灵魂的乱麻？你能否在她心里重新种出希望来？朋友，我告诉你：我若出嫁，必是为亲族而嫁，不指望其中有任何欢乐。是啊，纵或偶然间，男欢女爱之心又回到我心里来，我也要竭力与之相争、把它驱除；因为我会知道那不过是徒耗精神的痴愚，只会哄骗我、伤我，然后离去——留我空无欢乐、对生命再不在意。"
+「壮士啊，你能否解开那纠缠着一个被自己希望所辜负之女子灵魂的乱麻？你能否在她心里重新种出希望来？朋友，我告诉你：我若出嫁，必是为亲族而嫁，不指望其中有任何欢乐。是啊，纵或偶然间，男欢女爱之心又回到我心里来，我也要竭力与之相争、把它驱除；因为我会知道那不过是徒耗精神的痴愚，只会哄骗我、伤我，然后离去——留我空无欢乐、对生命再不在意。」
 
 ===Original===
 He shook his head and said: "Even so thou deemest now; but one day it shall be otherwise. Or dost thou love thy sorrow? I tell thee, as it wears thee and wears thee, thou shalt hate it, and strive to shake it off."
@@ -144,11 +146,12 @@ He shook his head and said: "Even so thou deemest now; but one day it shall be o
 "Good is that," said he. "I know how strong thine heart is. Now, wilt thou take mine hand, which is verily the hand of thy friend, and remember what I have told thee of my grief which cannot be sundered from thine? Shall we not talk more concerning this? For surely I shall soon see thee again, and often; since the Warrior, who loveth me belike, leadeth thee into fellowship with me. Yea, I tell thee, O friend, that in that fellowship shalt thou find both the seed of hope, and the sun of desire that shall quicken it."
 
 ===Chinese===
-他摇头说道："你此刻是这般想；但终有一日会不一样。莫非你爱你的忧愁不成？我告诉你，当它日复一日地消磨你，你终会恨它，竭力要把它甩脱。"
 
-"不，不，"她说，"我并不爱它；因为它不仅使我痛苦，更将我打倒、使我卑微。"
+他摇头说道：「你此刻是这般想；但终有一日会不一样。莫非你爱你的忧愁不成？我告诉你，当它日复一日地消磨你，你终会恨它，竭力要把它甩脱。」
 
-"那就好，"他说，"我知道你的心有多坚强。如今，你愿不愿意握我的手——这手确确实实是你朋友的手——并记着我对你所说的、那与你忧愁不可分离的我的忧愁？我们何不再多谈谈此事？因为我相信不久便又能见到你，而且会常常相见；因为那位武士——他大约是爱我的——正领着你与我结为同伴。是啊，朋友，我告诉你，正是在这同伴之谊中，你将寻到希望的种子，以及能催它发芽的欲求之阳光。"
+「不，不，」她说，「我并不爱它；因为它不仅使我痛苦，更将我打倒、使我卑微。」
+
+「那就好，」他说，「我知道你的心有多坚强。如今，你愿不愿意握我的手——这手确确实实是你朋友的手——并记着我对你所说的、那与你忧愁不可分离的我的忧愁？我们何不再多谈谈此事？因为我相信不久便又能见到你，而且会常常相见；因为武神——他大约是眷顾我的——正领着你与我结为同伴。是啊，朋友，我告诉你，正是在这同伴之谊中，你将寻到希望的种子，以及能催它发芽的欲求之阳光。」
 
 ===Original===
 Therewith he arose and stood before her, and held out to her his hand all hardened with the sword-hilt, and she took it, and stood up facing him, and said:
@@ -161,11 +164,12 @@ He said: "O Bride, I thank thee for hearkening to my tale; and one day shall I t
 Therewith he kissed her hand, and turned away, and went across the meadow and the stream, glad at heart and blithe with everyone; for kindness grew in him as gladness grew.
 
 ===Chinese===
+
 说罢他起身立在她面前，向她伸出手去——那手因久握剑柄而已满是硬茧——她接住，面对他站起身来，说道：
-"朋友，这一点我要告诉你：我这一时辰对你所说的话，原想不到会对任何男子说起；也想不到会与一个男子讲那消磨我的忧愁，更想不到会让一个男子看见我的眼泪；我觉得你真是奇妙——纵然有这等本事，竟能从我口中引出这些话来，又留下我既不恼怒也不羞惭——尽管有这些泪；你原本是我所不识之人，虽然你却识得我！
+「朋友，这一点我要告诉你：我这一刻对你所说的话，原想不到会对任何男子说起；也想不到会与一个男子讲那消磨我的忧愁，更想不到会让一个男子看见我的眼泪；我觉得你真是奇妙——纵然有这等本事，竟能从我口中引出这些话来，又留下我既不恼怒也不羞惭——尽管有这些泪；你原本是我所不识之人，虽然你却识得我！
 
-"但如今你最好离去，回面神之宅去罢——那里我曾出入频仍；因为我知道你事务繁多；而正如你所说，日后我见你，必是在战阵之中。现在我多谢你的话，多谢你对我的挂念，也多谢你为医治我的伤痛所费的苦心：我谢你，谢你——虽然把伤口给人看，纵然给朋友看，也一样地痛。"
+「但如今你最好离去，回面神之宅去罢——那里我曾出入频仍；因为我知道你事务繁多；而正如你所说，日后我见你，必是在战阵之中。现在我多谢你的话，多谢你对我的挂念，也多谢你为医治我的伤痛所费的苦心：我谢你，谢你——虽然把伤口给人看，纵然给朋友看，也一样地痛。」
 
-他说："新娘啊，多谢你听我这一番话；终有一日我会更加感激你。愿你在田野之间、在族人之中，一切顺遂！"
+他说：「新娘啊，多谢你听我这一番话；终有一日我会更加感激你。愿你在田野之间、在族人之中，一切顺遂！」
 
 说罢他吻了她的手，转身而去，横穿草甸与溪流，满心欢喜，待一切人都和悦；因为欢喜愈增，仁慈也随之愈增。

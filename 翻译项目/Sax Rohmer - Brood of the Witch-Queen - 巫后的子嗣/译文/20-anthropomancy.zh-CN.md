@@ -308,8 +308,6 @@ Sime, his breath whistling sibilantly between his clenched teeth, hauled himself
 
 西姆咬紧牙关，齿缝间咝咝地抽着气，以难以置信的速度拖着自己钻过了那条低矮的通道。两人又艰苦地爬上长长的陡坡。他们看见了头顶的蓝天……
 
----
-
 ===Original===
 “Something like a huge bat,” said Robert Cairn, “crawled out upon the first stage. We both fired﻿—”
 

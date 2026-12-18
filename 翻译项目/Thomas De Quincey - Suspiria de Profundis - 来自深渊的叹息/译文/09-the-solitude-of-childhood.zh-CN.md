@@ -8,7 +8,7 @@ Such in principle and origin was the famous *Dulce Domum*48 of the English schoo
 ===Chinese===
 凡属深挚激越之情，无一能逃过诗的眼目；这一层同样不曾逃过——那就是，经由孤独，会有、或可能会有「坟墓的崇高吸引」。然而就连诗也不曾察觉，这种吸引竟能在一个孩子身上生起。诚然，那不是对坟墓*之为*坟墓的激情——*那*是孩子所畏避的；而是对坟墓作为一道门户的激情，经由这道门户，他或可重又迎回某张属天的面容，母亲或姊姊，那张已经消逝的面容。经由孤独，这种激情可以被激扬为一种癫狂，近似山泽女神附体的迷狂（nympholepsy）。起初，当我们在童年发觉自己被人从那双我们本可以永远依偎的唇边硬生生夺开时，我们张开双臂，徒然挣扎，想一把攫住他们，重新拉回到自己身边。但过了一段时间，我们已尝出这番努力何等无望，尝出他们不能到*我们*这里来，我们便止息了那番挣扎，随后便向自己心底悄声探问：何不能是*我们*到*他们*那里去？
 
-英国学童那首著名的《Dulce Domum》（「甜美之家」）（48），其原理与根源正是如此。在异邦服役的德意志与瑞士士兵所怀的 *Heimweh*（思乡病）正是如此。谵妄热（calenture）的激情也正是如此。读者，你无疑见过对它的描写。可怜的水手正漂在热带的纬度；深沉而窒人的静风已绵延数周。热病与谵妄缠住了他。蓦地，他从躁动不宁的吊床上直起身来；他不肯再在黑暗中煎熬；他登上甲板。深渊何其凝定不动！这些闪耀于水面的 *zaarrahs*（细雨般的水光）何其浩渺——何其甘美！他凝望着，渐渐地，在他脑中灼燃的景物底下，眼中的景物涣然消散了。海水被吞没；诸海不见了。绿野显现，一方幽寂的溪谷，一座田园的茅舍。两副面容显现——就在门边——甜美的女子面容，看哪，她们在向他招手。「到我们这里来！」她们仿佛这样说。这幅图景升上他倦极的脑际，如同从大教堂的唱诗班中升起的一曲圣咏（*sanctus*）；而一眨眼之间，那人已被自己心底的渴念刺成癫狂，纵身翻入海中。他去了——他已失落于这个世界；然而，纵使他错过了他所寻访的那两副可爱的臂膀——妻子与姊姊——他确凿无疑地已安顿进另一些臂膀之中，那是更雄健的臂膀，而其温存并不稍减。
+英国学童那首著名的《Dulce Domum》（「甜美之家」）（48），其原理与根源正是如此。在异邦服役的德意志与瑞士士兵所怀的 *Heimweh*（思乡病）正是如此。谵妄热（calenture）的激情也正是如此。读者，你无疑见过对它的描写。可怜的水手正漂在热带的纬度；深沉而窒人的静风已绵延数周。热病与谵妄缠住了他。蓦地，他从躁动不宁的吊床上直起身来；他不肯再在黑暗中煎熬；他登上甲板。深渊何其凝定不动！这些闪耀的水之大漠（*zaarrahs*，即撒哈拉般的浩瀚水面）何其浩渺——何其甘美！他凝望着，渐渐地，在他脑中灼燃的景物底下，眼中的景物涣然消散了。海水被吞没；诸海不见了。绿野显现，一方幽寂的溪谷，一座田园的茅舍。两副面容显现——就在门边——甜美的女子面容，看哪，她们在向他招手。「到我们这里来！」她们仿佛这样说。这幅图景升上他倦极的脑际，如同从大教堂的唱诗班中升起的一曲圣咏（*sanctus*）；而一眨眼之间，那人已被自己心底的渴念刺成癫狂，纵身翻入海中。他去了——他已失落于这个世界；然而，纵使他错过了他所寻访的那两副可爱的臂膀——妻子与姊姊——他确凿无疑地已安顿进另一些臂膀之中，那是更雄健的臂膀，而其温存并不稍减。
 
 ===Original===
 I, young as I was, had one feeling not learned from books, and that *could* not have been learned from books, the deepest of all that connect themselves with natural scenery. It is the feeling which in "The Hart-leap Well" of Wordsworth, in his "Danish Boy," and other exquisite poems is brought out, viz., the breathless, mysterious, Pan-like silence that haunts the noonday. If there were winds abroad, then I was roused myself into sympathetic tumults. But if this dead silence haunted the air, then the peace which was in nature echoed another peace which lay in graves, and I fell into a sick languishing for things which a voice from heaven seemed to say "*cannot* be granted."
@@ -41,3 +41,4 @@ That sounds lovely to my ears. Oh yes, that collusion with dim sleeping infancy 
 
 ===Chinese===
 这在我耳中听来是可爱的。哦，是的，同蒙昧酣睡的婴孩之间的这种串通，在我听来是可爱的；可我那时心智已开得太进，不致被*这样的*诱惑所诱动。然而，在那些沉睡着、安息着的世界里，于我总有一种危险的引力；倘若桤木王之女曾向我的知觉显现她自己，原有一种「景致」是她满可以许诺于我的——那景致会将我诱引而去，随她一同没入那最雄伟、最辽远的森林的至深至暗的幽处。
+

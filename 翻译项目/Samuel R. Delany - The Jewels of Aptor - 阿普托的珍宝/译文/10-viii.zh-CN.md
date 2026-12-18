@@ -112,7 +112,7 @@ Iimmi came in now. “Well, I was wondering﻿ ﻿…” He stopped, and let o
 
 “这是怎么弄的？”厄尔森问。
 
-“咱们回去在那些破大梁上走钢丝的时候，”伊米解释道，“咱们的身子在大梁的影子里，射线只够到胳膊。对了，我还有样东西你准感兴趣，吉奥。”
+“先前咱们在那些破大梁上走钢丝的时候，”伊米解释道，“咱们的身子在大梁的影子里，射线只够到胳膊。对了，我还有样东西你准感兴趣，吉奥。”
 
 ===Original===
 “Just tell me where the hell we are,” Urson said.
@@ -317,17 +317,17 @@ She stepped out, and the door closed behind her.
  
 
  穿过火焰的头颅，和烟。
-> 把手中的谷粒烧掉，
+> 把掌中的谷粒烧尽，
  
 
- 用歌声捶打星辰。
+ 用歌声撞击群星。
  
 
- 欢呼男人的身量，
+ 赞颂男人的高度，
  
 
- 也欢呼女人的身量。
-> 众眼囚住了一个幻象，
+ 也赞颂女人的高度。
+> 双眼已囚禁了一个幻象，
  
 
  白蜡树滴淌着血。
@@ -369,7 +369,7 @@ She stepped out, and the door closed behind her.
 ===Chinese===
 “好。说吧。”
 
-“咱们从三讲起，倒回一，再进到二。规规矩矩，有条有理。”伊米说，“为什么本不该有人知道那些仪式？就因为它们同哈马的仪式太像了。还记得咱们在那座废弃神庙里见过的其他几篇吗？不记得的话，就着这儿正好温习温习。两套仪式几乎并行，只差这儿改个名字、颜色由黑换白、植物象征换个花样。我猜事情是这样的：五百年前哈马的军队入侵莱普塔，莱普塔没多久就看出了这层相似。照新望城的样子看，我想不妨这样断定：在某个时期，比如说五百年前吧，阿普托的文明远高于莱普塔，真要入侵，打败她多半不费什么劲。于是，当莱普塔夺到第一颗珍宝、好歹击退了阿普托之后，莱普塔的祭司们便认定：要想不再被哈马和阿普托渗透，最稳妥的法子，就是把自家的两套仪式改得同敌人哈马的那套尽可能不同。”
+“咱们从三讲起，倒回一，再进到二。规规矩矩，有条有理。”伊米说，“为什么本不该有人知道那些仪式？就因为它们同哈马的仪式太像了。还记得咱们在那座废弃神庙里见过的其他几篇吗？不记得的话，就着这儿正好温习温习。两套仪式几乎并行，只差这儿改个名字、颜色由黑换白、植物象征换个花样。我猜事情是这样的：五百年前哈马的军队入侵莱普塔，莱普塔没多久就看出了这层相似。照新望城的样子看，我想不妨这样断定：在某个时期，比如说五百年前吧，阿普托的文明远高于莱普塔，真要入侵，打败她多半不费什么劲。于是，当莱普塔夺到第一颗珍宝、好歹击退了阿普托之后，莱普塔的祭司们便认定：要想不再被哈马和阿普托渗透，最稳妥的法子，就是把两者的仪式改得同敌人哈马的那套尽可能不同。”
 
 ===Original===
 “The ghouls, the bats, they parallel the stories I’ve heard other sailors tell too closely to be accidents. How many people do you think have been shipwrecked on Aptor and gotten far enough into the place to see what we’ve seen, and then gotten off again to tell about it?”
@@ -623,7 +623,7 @@ Jordde laughed. “And Hama never seems to be able to keep hold of them for more
 ===Chinese===
 “费了这许多周折却没拿到珍宝，可惜了。”女祭司说，“不过至少三个都回到了阿普托，都在我们掌心边上。”
 
-约德笑了。“而且哈马好像从来攥不住他们超过十分钟，一转眼他们又从他指缝里溜了。”
+约德笑了。“而且哈马好像从来攥不住它们超过十分钟，一转眼它们又从他指缝里溜了。”
 
 “轮不到你来评判哈马，也轮不到你评判阿戈。”女祭司说道，“留用你，只是为了当差。当你的差，报你的信，别拿你那些见解来烦我们，也烦你自己。没人领情。”
 
@@ -648,7 +648,7 @@ Geo turned the switch that darkened the screen.
 
 吉奥拧了拧让屏幕变暗的开关。
 
-“他们什么时候来接咱们？”伊米兴奋地问。
+“她们什么时候来接咱们？”伊米兴奋地问。
 
 ===Original===
 “Right now, probably,” Geo said. Then, as best he could, he repeated the conversation he had overheard to Iimmi, whose expression grew more and more bewildered as Geo went on.
@@ -669,7 +669,7 @@ The indignation had turned into something else. Now Iimmi stood with his eyes sh
 
 那股怒火变成了别的东西。此刻伊米紧闭双眼，五官拧作一团。忽然他松了下来。“我刚在心里拼命想了一句话，喊蛇到这儿来，要是厄尔森在附近，也把他带来。”
 
-“可蛇是替……”
+“可蛇是……”
 
 ===Original===
 “… for Hama,” said Iimmi. “And you know something? I don’t care.” He closed his eyes again. After a few moments, he opened them. “Well, if he’s coming, he’s coming. Let’s get going.”
@@ -677,7 +677,7 @@ The indignation had turned into something else. Now Iimmi stood with his eyes sh
 “Because I have a poet’s feeling that some fancy mind reading may come in handy.”
 
 ===Chinese===
-“……替哈马的奸细。”伊米说，“可你知道吗？我不在乎。”他又闭上眼。过了片刻，睁开。“好了，他要是来，自然会来。咱们走吧。”
+“……哈马的奸细。”伊米说，“可你知道吗？我不在乎。”他又闭上眼。过了片刻，睁开。“好了，他要是来，自然会来。咱们走吧。”
 
 “可为什么……？”吉奥一面跟出门口，一面问。
 

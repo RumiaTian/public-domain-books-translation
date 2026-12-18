@@ -16,7 +16,7 @@ There was then a young tattooer of talent, called Seikichi. He was reputed to be
 
 刺青会常在两国（Ryogoku）举行。与会的人拍着自己遍体的好刺青，夸耀自己夺目的图样，或是品评别人的作品。
 
-当时有位年轻而有才气的刺青师，名叫清吉（Seikichi）。世人都说，浅草的ちゃり文（Charimon）、松岛町的奴平（Yakkohei）、こんこん次郎（Konkon Jiro）这些名刺青师，也不见得能胜过他。早已有几十个人在他笔下定过躯体，宛如一块块画布。刺青会上有口皆碑的作品，多半出自他的笔下。据说达磨金（Daruma Kin）精于晕染刺，唐草权太（Karakusa Gonta）号称朱刺的奇才，而清吉则以图案醒目、设色浓艳著称。
+当时有位年轻而有才气的刺青师，名叫清吉（Seikichi）。世人都说，浅草的ちゃり文（Charimon）、松岛町的奴平（Yakkohei）、こんこん次郎（Konkon Jiro）这些名刺青师，也不见得能胜过他。早已有几十个人在他笔下袒露过躯体，宛如一块块画布。刺青会上有口皆碑的作品，多半出自他的笔下。据说达磨金（Daruma Kin）精于晕染刺，唐草权太（Karakusa Gonta）号称朱刺的奇才，而清吉则以图案醒目、设色浓艳著称。
 
 ===Original===
 Seikichi, who had once earned his living by the profession of an ukiyo-e painter following the style of Toyokuni and Kunisada, retained something of the conscience and sentiment of an artist even after he had degenerated into being a tattooer. Persons who did not possess such skin and constitution as appealed to his artistic sense could not obtain the favour of his tattooing. Even when one obtained the favour, it was always understood that one must be prepared to accept the patterns and fee exactly as he desired, to say nothing of the pain of his needle which lasted for one month or two.
@@ -126,7 +126,7 @@ The girl gazed for a moment at the picture; but gradually her eyes began to twin
 “Your mind is reflected in the picture,” said Seikichi, and laughed in a satisfied manner, looking into the face of the astonished girl.
 
 ===Chinese===
-画上画的是中国暴君纣王（King Chou）的宠妃妲己（Mohsi）。王妃凭栏支着纤弱的身子，头上那顶镶满翡翠珍珠的金冠，重量似乎已非她所能承受；绫罗长衣的裙裾，从楼梯上半幅拖曳而下。她右手擎着大杯饮酒，眼睛望着园中即将受刑的囚徒；那囚徒四肢被铁链锁在铜柱上，垂着头阖着眼，只等最后的一刻——这些细节，无一不画得精妙绝伦，逼人毛发倒竖，又绝无此类画惯有的俗艳之气。
+画上画的是中国暴君纣王（King Chou）的宠妃末喜（Mohsi）。王妃凭栏支着纤弱的身子，头上那顶镶满翡翠珍珠的金冠，重量似乎已非她所能承受；绫罗长衣的裙裾，从楼梯上半幅拖曳而下。她右手擎着大杯饮酒，眼睛望着园中即将受刑的囚徒；那囚徒四肢被铁链锁在铜柱上，垂着头阖着眼，只等最后的一刻——这些细节，无一不画得精妙绝伦，逼人毛发倒竖，又绝无此类画惯有的俗艳之气。
 
 姑娘对着画望了半晌；渐渐地，眼睛发起光来，嘴唇也不由自主地颤抖。说来奇怪，她的脸，渐渐同画中王妃的脸一模一样了。她在画里看见了自己从未显露过的本相。
 
@@ -194,7 +194,7 @@ So saying, Seikichi went up to the girl in a nonchalant manner. In his pocket wa
 
 “再等等。我要把你变成一个真正的美人。”
 
-说着，清吉漫不经心地走到姑娘身旁。他怀里藏着一小瓶氯仿（chloroform），是从一个荷兰医生那里弄来的。
+说着，清吉漫不经心地走到姑娘身旁。他怀里藏着一小瓶氯仿，是从一个荷兰医生那里弄来的。
 
 ===Original===
 ---

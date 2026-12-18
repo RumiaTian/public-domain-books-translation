@@ -214,7 +214,7 @@ The flowing operator’s script danced before her eyes. She read it twice. “Se
 When he had gone, she borrowed ten dollars from McCormick, promising to return it at the end of the month. She hardly resented his elaborately kissing the money goodbye, and holding her hand when he gave it to her. But she spent twenty-five cents of it to send a message from the station to Paul, though McCormick would have sent it for her as a note, costing nothing.
 
 ===Chinese===
-流利的报务员手书在她眼前跳动。她读了两遍。「今日下午察阅贵局业务。可聘戴维斯小姐任圣弗朗西斯酒店（St. Francis hotel）夜班月薪四十五美元望即报到。**布莱恩特（Bryant），经理**」
+流利的报务员手书在她眼前跳动。她读了两遍。「今日下午察阅贵局业务。可聘戴维斯小姐任圣弗朗西斯酒店（St. Francis hotel）夜班月薪四十五美元望即报到。布莱恩特（Bryant），经理」
 
 「旧金山？」她结结巴巴地说，难以置信，盯着那 S.F. 的发报落款。隔着黄色的电报纸，她望向罗伯茨先生，看见他眼里一种近乎憎恨的嫌恶。「我今夜就走，」她说。「我想一切都没问题了。拉姆齐（Ramsey）那份电报已经发出去两回了。」
 

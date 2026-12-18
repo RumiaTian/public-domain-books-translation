@@ -95,7 +95,7 @@ She stood forward from a group of women, vital as herself, multicoloured in thei
 
 ===Chinese===
 
-「你们再倡强下去，我们便要用所需的强力，叫我们的意志得胜；到那时，暮光之地没有了，蓝暗之地没有了，预备之所也没有了。
+「你们再倔强下去，我们便要用所需的强力，叫我们的意志得胜；到那时，暮光之地没有了，蓝暗之地没有了，预备之所也没有了。
 
 「大聚会的时候，你们的席位若在上坡——那些席位岂不是男人的手造的？岂不是素来叫作『所赐之位』？
 
@@ -105,7 +105,7 @@ She stood forward from a group of women, vital as herself, multicoloured in thei
 
 他的心思像一道无情的、躲不掉的判决，决然击在她的心上；可迎它的那颗心思，勇气不折，讥诮也不减。「你威吓的是你力不能及的东西，我们不怕，也不信。六个月后，你舍不得毁掉蓝暗之地和暮光之地；因为下一个新月之前我们若还得不到那女孩，我们就自己动手毁了它们。*把这话告诉你们的年轻男人。*告诉他们，我们连荒野和五进路也要连根拔了。你们可以劝；他们忍得住么？你们可以吓；他们下得了手么？
 
-「你们老了，活腻了；我们不老，也永远不会腻。生命是我们的，你们败过的一场，我们学乖了。可我们绝不让步——无论在择男的规矩上，还是在预备的仪轨上。难道叫我们的女儿不如我们？难道叫我们自己降格，好教后人来得出来？我们自己就是种族，种族要延续，就延续在我们自己身上。」
+「你们老了，活腻了；我们不老，也永远不会腻。生命是我们的，你们败过的一场，我们学乖了。可我们绝不让步——无论在择男的规矩上，还是在预备的仪轨上。难道叫我们的女儿不如我们？难道叫我们自己降格，好教后人接续下去？我们自己就是种族，种族要延续，就延续在我们自己身上。」
 
 讲到这里，像书页里忽然插进一幅图，心思化成了画面，我们得见这两个论战者交锋时的一瞬模样。
 
@@ -145,8 +145,6 @@ There was no speech from her lips, for their thoughts leapt out too swiftly for 
 
 「所以，各归各，你们要受我们所选的男人，忘掉择配的任性，忘掉那七条否决的缘由。
 
-「所以，女孩不得进预备之所，要去鱼槽做工；随后轮到比她小的那两个——」
-
 ===Original===
 
 Therefore shall the girl go not to the Place of Preparation, but to the toil of the fish-tanks, and so in turn shall the two that are younger﻿—”
@@ -156,6 +154,8 @@ I answered, “You are right, as you usually are. But we have a proverb that we 
 My companion assented, though doubtfully. “It is an added risk, for an uncertain gain; yet it is true that if we turn back now, we have very little to set against the certain peril which we have incurred by penetrating into these secret places.
 
 ===Chinese===
+
+「所以，女孩不得进预备之所，要去鱼槽做工；随后轮到比她小的那两个——」
 
 正说到这里，同伴打断了我——不是不耐烦，而是利落地提了一句：我们正听着的这场争论，帮不了眼下的忙。我有些不舍地应了——那场争执透出的局面，我比她兴味浓得多——她接着说，我们这样苦苦讨教的书，未必再装着什么更有价值的东西。
 
@@ -183,7 +183,7 @@ My companion answered, still doubtfully, “I don’t think it likely that she b
 
 正是怀着这些念头，我提议：「不如我们在这儿等一阵，从过道那一头望着。她也许会醒，自己把书送回藏书室，我们就悄悄跟着。不然，她朝哪个方向走，我们就朝哪个方向跟；这同在黑地里瞎闯相比，一样可能把我们带到一个明确的结局——而且她走在前头，路好走多少，我们又不是不知道。倘若她一觉睡过我们的耐性，我们就不再等，自己去找。」
 
-同伴答了，仍是将信将疑：「我看她多半不是专程来还书的；不然，她把书所在的地方告诉它就是了，何必把它带到这儿来？可也保不齐。全是猜。就照你说的办吧。」
+同伴答了，仍是将信将疑：「我看她多半不是专程来还书的；不然，她就在书原来的地方把信息告诉它就是了，何必把它带到这儿来？可也保不齐。全是猜。就照你说的办吧。」
 
 ===Original===
 

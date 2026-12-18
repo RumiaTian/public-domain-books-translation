@@ -128,7 +128,7 @@ She nodded: “Yes, I will see.”
 ===Chinese===
 她点头：“是的，我会看见。”
 “你以为人都一样吗？”
-“像蚂蚁一样一样。人是生命用来盛东西又摔破的器皿，同树、蜜蜂和别的各类器皿一样。他们小时候玩耍，然后恋爱，然后生孩子，然后死。蚂蚁也一样。”
+“就像蚂蚁彼此一样。人是生命用来盛东西又摔破的器皿，同树、蜜蜂和别的各类器皿一样。他们小时候玩耍，然后恋爱，然后生孩子，然后死。蚂蚁也一样。”
 
 ===Original===
 “To be sure. But I don’t deceive myself as to the scope of it.”
@@ -170,7 +170,7 @@ He entered with a smile: “Can I do anything for you this morning?”
 “不，”她平静地说，“你知道我喜欢自己那套怪脾气。我——我宁可自己做。”他点头：“我知道。我总得到同一个回答。你去野餐吗？你总肯保留我们建场日的野餐吧？”
 “也许——晚点。也许不去。”话里有一种古怪的压抑。
 “好吧，”他和气地答，“你不肯让我为你做事，我只好找个肯的人了。贝拉（Bella）准备好了吗？”
-“这半个钟头里就好。贝拉。伯纳德来了。”贝拉走进来。贝拉，那个羞怯的姑娘，肤色鲜亮，眼睛温柔如瞪羚；贝拉，浑身焕发着她的青春和女性的娇柔，比三年前更可爱了。
+“早就准备好半个钟头了。贝拉，伯纳德来了。”贝拉走进来。贝拉，那个羞怯的姑娘，肤色鲜亮，眼睛温柔如瞪羚；贝拉，浑身焕发着她的青春和女性的娇柔，比三年前更可爱了。
 
 ===Original===
 She gave Bernard a lunch basket to carry and a shawl and a workbag and a sun umbrella, and when they went out she clung to his arm besides. She stopped near one of their own rose bushes and told him to choose a bud for her, and she put it coquettishly in her dark hair. The woman watched them till they disappeared down the lane; he had never once looked back. Then her mouth settled in a quiet sneer and she murmured: “How long is ‘forever’? Three years.” After a while she rose and crossed to an old mirror that hung on the opposite wall. Staring at the reflection it gave back, she whispered drearily: “You are ugly, you are eaten with pain! Do you still expect the due of youth and beauty? Did you not know it all long ago?” Then something flashed in the image, something as if the features had caught fire and burned. “I will not,” she said hoarsely, her fingers clenching. “I will not surrender. Was it he I loved? It was his youth, his beauty, his life. And younger youth shall love me still, stronger life. I will not, I will not die alive.” She turned away and ran down into the yard and out into the fields. She would not go on the common highway where all went, she would find a hard way through woods and over hills, and she would come there before them and sit and wait for them where the ways met. Bareheaded, ill-dressed and careless she ran along, finding a fierce pleasure in trampling and breaking the brush that impeded her. There was the road at last, and right ahead of her an old, old man hobbling along with bent back and eyes upon the ground. Just before him was a bad hole in the road; he stopped, irresolute, and looked around like a crippled insect stretching its antenna to find a way for its mangled feet. She called cheerily, “Let me help you.” He looked up with dim blue eyes helplessly seeking. She led him slowly around the dangerous place, and then they sat down together on the little covered wooden bridge beyond.

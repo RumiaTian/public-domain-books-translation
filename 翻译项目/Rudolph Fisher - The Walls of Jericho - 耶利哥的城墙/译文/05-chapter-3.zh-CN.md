@@ -78,7 +78,7 @@ There was quick and sober resentment on the part of Jinx and Bubber. “Extra ha
 “You a pretty hard boogy, Mr. Shine,” Bubber observed, “but I ain’t never see you knock the hell out ’n no dynamite.”
 
 ===Chinese===
-「所以有个准备，」夏因说，「五块不五块的且不说，我就是叫你们有个数，懂吧？谁敢来搅和，上去揍他个半死，就这么回事。」
+「所以有个准备，」夏因说，「东西平平安安搬进去，每人多拿五块钱。」
 
 「这个——」布伯拿不定主意，「——五块是五块，可这世道上散着的五块，比胯骨多多喽。你瞧。」他把衣裳往腰里一紧，亮出自己的胯。「瞧见没？这两块胯，长了我整整二十五年。你倒好，说让人家拿炸药炸它，就为五块钱。哼。科尼岛（Coney Island）有个人，出*十*块一天，雇我站着让他们朝我脑袋扔棒球——棒球可不会炸。」
 

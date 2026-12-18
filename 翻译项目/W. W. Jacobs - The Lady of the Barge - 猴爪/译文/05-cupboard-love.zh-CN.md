@@ -92,7 +92,7 @@ The ex-policeman got up from the table, and taking a seat on the settle opposite
 ===Chinese===
 「艾玛怎么说？」博德菲什先生问。
 
-「艾玛说了一大堆，」内杰特太太气冲冲地答，「听她那套话的口气，你还当她是一家主母、我倒是女仆呢。我当场就辞了她一个月，她径直上楼，坐在她的箱子上哭。」
+「艾玛说了一大堆，」内杰特太太气冲冲地答，「听她那套话的口气，你还当她是一家主母、我倒是女仆呢。我当场就给了她一个月的解雇通知，她径直上楼，坐在她的箱子上哭。」
 
 「坐在她的箱子上？」退役警官一字一顿地重复，「哦！」
 
@@ -120,7 +120,7 @@ The ex-policeman got up from the table, and taking a seat on the settle opposite
 
 「我把她的箱子搜了个底朝天，」他外甥女说，「可胸针不在；我下了楼，一个人痛痛快快哭了一场。」
 
-「这药对你最对症。」内杰特先生深有感触地说。
+「这样哭对你最合适。」内杰特先生深有感触地说。
 
 ===Original===
 Mrs. Negget’s uncle instinctively motioned his niece to silence, and holding his chin in his hand, scowled frightfully in the intensity of thought.
@@ -366,7 +366,7 @@ Mr. Negget made no reply, but in a cowardly fashion jerked his thumb toward his 
 
 她舅舅往椅背上一靠，脸上还困惑地皱着；忽然皱纹全没了，被一脸大红赶得无影无踪，他勃然大怒地站起身，像塔一样罩住那个做媒的内杰特先生。「你怎么敢？」他喘着气说。
 
-内杰特先生没答话，只是怂怂地朝自己太太那边竖了竖大拇指。
+内杰特先生没答话，只是怂怂地朝自己太太那边戳了戳大拇指。
 
 「哦！乔治！你怎么能这么说？」后者说。
 
@@ -580,7 +580,7 @@ Mr. Bodfish, incapable of speech, glared at him ferociously.
 “Why, you silly man,” said Mrs. Clowes, gleefully, as she paused at the door, “that don’t want any explanation. Now, Mr. Bodfish, we’re giving you your chance. Mind you make the most of it, and don’t be too shy.”
 
 ===Chinese===
-「博——菲什先生！」他终于慢吞吞地说。
+「博——德菲什先生！」他终于慢吞吞地说。
 
 博德菲什先生说不出话，恶狠狠地瞪着他。
 

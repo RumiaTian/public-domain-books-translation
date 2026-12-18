@@ -16,7 +16,7 @@ And now, worn out by the journey, I am holding my peace and resting in a suitabl
 
 哦，我的女主人，您焕发着灵性智慧的多彩珠光；您慈母般的仁厚，必不会使您踌躇于展读这些您明知是奉您之命而写下的文字！正是您将编写皇帝功业纪事诗的任务交付于我，而您也知道，仅凭道听途说，根本无从将其搜罗齐全。您可以想见，我在这件工作上艰难跋涉时，自身的愚陋给我设置了多少障碍。有些事，我找不到任何文字记载；有些事，我虽能从口头探问，却得不到足够可靠的讯息。我就像一个身在异乡的旅人，没有向导，在积雪掩埋路径的森林中彷徨。他循着先行者指引的方向前行，却是徒劳；他偏离了路径，又偶然重新踏上，直到最后穿过密林深处，抵达一处可以安享久盼之憩息的地方，坐下歇息，不再前行，直到有人赶上他，或他发现了先行者的足迹。我奉命撰写一部完备的丰功伟绩编年史，也正是这样一路走来——战栗着、踌躇着、摇摆着，因为在这片帝王功业的森林里寻路，实在难乎其难。
 
-如今，旅程已使我疲惫不堪，我便住口不言，在一处相宜的地方歇息。没有更好的指引，我不打算再往前走。倘若博学之士的锦言妙句（无论已经写下，还是日后将要写下的）能够给我以启迪，我或许还能找到一点办法，为我粗陋的笔工稍加文饰。眼下我处处无以自辩，因为没有任何权威足以倚仗。我还担心会被人指斥胆大妄为：竟敢以如此卑陋无文的方式，去描叙本应以渊博学问的全部隆仪来铺陈的事体。然而，倘若我的作品得到公允持衡之士的审阅，那么念及我的女性身份与浅薄的学识，尤其是念及我并非出于自愿、而是奉您之命才承担此事，我当更容易获得宽宥。我又何必畏惧他人的评判呢？倘若真有差误，我理应只受您一人的裁断；而我既然一心只想保持缄默，又怎会逃不过责备呢？倘若我试图将作品秘不示人，那才真正当受咎责。无论如何，我把裁夺之权交托于您和您的友人威廉大主教——您认为宜于将这些未经润色的诗行出示于他。
+如今，旅程已使我疲惫不堪，我便住口不言，在一处相宜的地方歇息。没有更好的指引，我不打算再往前走。倘若博学之士的锦言妙句（无论已经写下，还是日后将要写下的）能够给我以启迪，我或许还能找到一点办法，为我粗陋的笔工稍加文饰。眼下我处处无以自辩，因为没有任何权威足以倚仗。我还担心会被人指斥胆大妄为：竟敢以如此卑陋无文的方式，去描叙本应以渊博学问的全部隆仪来铺陈的事体。然而，倘若我的作品得到公允持衡之士的审阅，那么念及我的女性身份与浅薄的学识，尤其是念及我并非出于自愿、而是奉您之命才承担此事，我当更容易获得宽宥。我又何必畏惧他人的评判呢？倘若真有差误，我理应只受您一人的裁断；而我既然一心只想保持缄默，又怎能不免于责备呢？倘若我试图将作品秘不示人，那才真正当受咎责。无论如何，我把裁夺之权交托于您和您的友人威廉大主教——您认为宜于将这些未经润色的诗行出示于他。
 
 ## Introduction / 导言
 
@@ -96,13 +96,13 @@ The work of collating the various Latin texts of Roswitha’s plays and producin
 Those readers who are unable or unwilling to compare the translations with the original should be warned that Roswitha’s dialogue is characterized by a simplicity and conciseness hardly attainable in any tongue but Latin. The difficulty of finding equivalents for the terse phrases employed tempts the translator to “write them up.” Although I have aimed at producing a readable translation for lovers of the drama in all its forms rather than an exact paraphrase for scholars, I have tried to resist this temptation at the risk of making the dialogue seem at times almost ludicrously bald. Except in a few cases where the use of “thou” seemed dramatically fit, “tu” has been rendered by “you.” Roswitha’s style is colloquial, and the constant employment of the singular pronoun would misrepresent its character. The Latin is not obsolete, and it would surely be a mistake to translate it into an obsolete vernacular. Although the author’s syntax is decadent, and there is a tendency to make every sentence analytical, her use of words is classical, and her Latin in this respect superior to the scholastic Latin of the Middle Ages. The only principle observed in my translation has been the general one laid down by Edward Fitzgerald: “The live dog is to be preferred to the dead lion—in translation at any rate,” and if this has involved a loss of dignity, I hope there may be some compensating gain in ease and force.3 In regard to the names of the characters in the plays, when there were well-known English equivalents such as “Hadrian” and “Constantine” I have not hesitated to use them, but when there were none I have given the Latin names. There is a good precedent for this inconsistency. We speak of “Rome” and “Venice,” but we do not try to Anglicize Perugia or Assisi.
 
 ===Chinese===
-那些无法或不愿以译文对照原文的读者，应当预先得到提醒：罗斯维塔的对白以简洁凝练见长，这种品质除拉丁文外，几乎非任何语言所能企及。要为她那些精炼的短语寻找对等表达，其困难诱使译者去“添笔渲染”。尽管我志在为喜爱一切形态戏剧的读者提供一个可读的译本，而非为学者提供精确的释文，我仍竭力抵制这一诱惑，哪怕冒着自己笔下的对白有时显得近乎可笑地直露的风险。除少数几处以“thou”更合戏剧效果之外，“tu”一律译作“you”。罗斯维塔的文风本是口语，若一味搬用单数人称代词，反会失其本色。她的拉丁文并非死文字，把它译成一种过时的白话，无疑是错误。作者的句法固然已趋衰颓，且有一种把每个句子都化作分析式的倾向，但她的用词却是古典的，单就这一点而言，她的拉丁文胜过中世纪的经院拉丁文。我在翻译中遵循的唯一原则，便是爱德华·菲茨杰拉德（Edward Fitzgerald）立下的那条通则：“活狗胜过死狮——至少在翻译上是如此。”倘若这有损庄严，我希望在流畅与力量上能有补偿。3至于剧中人物的名字，凡有通行英语对应形式者，如“哈德良”（Hadrian）与“君士坦丁”（Constantine），我便毫不迟疑地采用；凡没有的，我便径用拉丁名字。这种不一贯自有良好的先例：我们说“罗马”与“威尼斯”，却并不设法把佩鲁贾（Perugia）或阿西西（Assisi）也英国化。
+那些无法或不愿以译文对照原文的读者，应当预先得到提醒：罗斯维塔的对白以简洁凝练见长，这种品质除拉丁文外，几乎非任何语言所能企及。要为她那些精炼的短语寻找对等表达，其困难诱使译者去「添笔渲染」。尽管我志在为喜爱一切形态戏剧的读者提供一个可读的译本，而非为学者提供精确的释文，我仍竭力抵制这一诱惑，哪怕冒着自己笔下的对白有时显得近乎可笑地直露的风险。除少数几处以「thou」更合戏剧效果之外，「tu」一律译作「you」。罗斯维塔的文风本是口语，若一味搬用单数人称代词，反会失其本色。她的拉丁文并非死文字，把它译成一种过时的白话，无疑是错误。作者的句法固然已趋衰颓，且有一种把每个句子都化作分析式的倾向，但她的用词却是古典的，单就这一点而言，她的拉丁文胜过中世纪的经院拉丁文。我在翻译中遵循的唯一原则，便是爱德华·菲茨杰拉德（Edward Fitzgerald）立下的那条通则：「活狗胜过死狮——至少在翻译上是如此。」倘若这有损庄严，我希望在流畅与力量上能有补偿。3至于剧中人物的名字，凡有通行英语对应形式者，如「哈德良」（Hadrian）与「君士坦丁」（Constantine），我便毫不迟疑地采用；凡没有的，我便径用拉丁名字。这种不一贯自有良好的先例：我们说「罗马」与「威尼斯」，却并不设法把佩鲁贾（Perugia）或阿西西（Assisi）也英国化。
 
 ===Original===
 The plays are all founded on well-known legends, which Roswitha follows very closely as regards the facts. But she shows great originality in her use of the facts and in her development of characters often merely indicated in the legends. Three of the plays, *Gallicanus*, *Dulcitius*, and *Sapientia*, deal with the conflict between infant Christianity and Paganism, martyrdoms under the Emperors Hadrian, Diocletian, and Julian the Apostate being the chief incidents. *Gallicanus*, which comes first in the manuscript, shows considerable skill in dramatic construction. Incident follows rapidly on incident. The scene lies alternately in Rome and on the battlefield, yet the action is kept quite clear. The story is easily followed, although Roswitha, like all good dramatists, eschews narrative. Gallicanus, one of the Emperor Constantine’s generals, claims the hand of the Emperor’s daughter as a reward for undertaking a dangerous campaign against the Scythians. The Emperor knows that Constance has taken a solemn vow of chastity, but he dares not offend Gallicanus by a refusal, on account of the value of his military services. So he temporizes, and consults Constance, who shows great shrewdness in dealing with the situation. She sends her almoners, John and Paul, to accompany Gallicanus on the Scythian expedition, in the hope that they will convert him to Christianity before he returns to marry her. The stratagem succeeds. Gallicanus, saved from defeat at a critical moment in the battle by the intervention of a heavenly host, becomes a Christian, and on his return to Rome shows respect for Constance’s resolution to remain in the virgin state, and renounces her. But he admits that the renunciation is bitter—Roswitha often shows such touches of sympathy with natural human desires—and we are made to feel that, although the dramatist was in no doubt that the life of chastity, poverty, and obedience is the highest life, she understood how hard it is for those who embrace it to believe that the yoke will be easy and the burden light.
 
 ===Chinese===
-这些剧作皆以著名传说为本，就事实而言，罗斯维塔紧紧依循传说。但在运用这些事实、发展传说中往往一笔带过的人物方面，她显示出极大的独创性。《加利卡努斯》、《杜尔基提乌斯》（Dulcitius）与《萨皮恩提亚》（Sapientia）三剧处理的是基督教初起时与异教的冲突，主要情节是哈德良（Hadrian）、戴克里先（Diocletian）与叛教者尤利安（Julian the Apostate）诸帝治下的殉道。《加利卡努斯》在抄本中位居第一，显示出相当可观的戏剧结构功力。事件一个紧接一个。场景在罗马与战场之间交替转换，动作却始终清晰了然。故事易于追随，尽管罗斯维塔同一切优秀剧作家一样回避叙述。加利卡努斯是君士坦丁皇帝麾下大将，他以出征迎击斯基泰人这场凶险战役为条件，求娶皇帝之女。皇帝深知康斯坦丝（Constance）已立下庄重的守贞誓言，却因加利卡努斯军功可贵而不敢以拒绝相犯。于是他敷衍周旋，与康斯坦丝商议，而她应付这一局面时显得极为精明老练。她派自己的施赈员约翰（John）与保罗（Paul）随加利卡努斯同征斯基泰，指望二人在将军班师迎娶她之前使他皈依基督教。这一计成功了。加利卡努斯在战局危急之际得天军之助而免于败绩，皈依了基督教，回到罗马后尊重康斯坦丝终身守贞的决心，弃绝了娶她之念。但他承认这弃绝是苦涩的——罗斯维塔常有这种体恤自然人性的笔触——我们由此体会到：尽管剧作家毫不怀疑贞洁、清贫与顺服的生活才是最高的生活，她也深知，凡拥抱这生活的人，要相信“轭是容易的，担子是轻省的”何其困难。
+这些剧作皆以著名传说为本，就事实而言，罗斯维塔紧紧依循传说。但在运用这些事实、发展传说中往往一笔带过的人物方面，她显示出极大的独创性。《加利卡努斯》、《杜尔基提乌斯》（Dulcitius）与《萨皮恩提亚》（Sapientia）三剧处理的是基督教初起时与异教的冲突，主要情节是哈德良（Hadrian）、戴克里先（Diocletian）与叛教者尤利安（Julian the Apostate）诸帝治下的殉道。《加利卡努斯》在抄本中位居第一，显示出相当可观的戏剧结构功力。事件一个紧接一个。场景在罗马与战场之间交替转换，动作却始终清晰了然。故事易于追随，尽管罗斯维塔同一切优秀剧作家一样回避叙述。加利卡努斯是君士坦丁皇帝麾下大将，他以出征迎击斯基泰人这场凶险战役为条件，求娶皇帝之女。皇帝深知康斯坦丝（Constance）已立下庄重的守贞誓言，却因加利卡努斯军功可贵而不敢以拒绝相犯。于是他敷衍周旋，与康斯坦丝商议，而她应付这一局面时显得极为精明老练。她派自己的施赈员约翰（John）与保罗（Paul）随加利卡努斯同征斯基泰，指望二人在将军班师迎娶她之前使他皈依基督教。这一计成功了。加利卡努斯在战局危急之际得天军之助而免于败绩，皈依了基督教，回到罗马后尊重康斯坦丝终身守贞的决心，弃绝了娶她之念。但他承认这弃绝是苦涩的——罗斯维塔常有这种体恤自然人性的笔触——我们由此体会到：尽管剧作家毫不怀疑贞洁、清贫与顺服的生活才是最高的生活，她也深知，凡拥抱这生活的人，要相信「轭是容易的，担子是轻省的」何其困难。
 
 ===Original===
 The second play, *Dulcitius*, is poorly constructed and, as a whole, less interesting than any of the plays. Yet it has some features which repay close study. It is the only play of Roswitha’s obviously designed to provoke laughter, and if the level of the opening scenes had been maintained would be a very droll religious farce. Here we have the usual tale of martyrdom interspersed with incidents of buffoonery. The conventional cruel and bloody executioners are replaced by comic soldiers and a comic governor. Unfortunately, the farcical vein is suddenly abandoned, perhaps because Roswitha’s Abbess thought such fooling undignified in a nun! There must be some explanation of the sudden disappearance of the comic character of Dulcitius from the play. However, even as it stands *Dulcitius* is worth a great deal, since it affords the best proof we have that Roswitha’s plays were written for representation. There is indirect proof in the fact that we know that plays were acted at Gandersheim, as at other monasteries, on great occasions, but here is direct evidence. All the fun of *Dulcitius* lies in the action. No dramatist who had not in mind the effect on *spectators* could have conceived the scene in which the foolish governor, black as a sweep from his amorous encounter with the kitchen pots and pans which he mistakes for young women, is chased away from the palace gates, asking the while if there is anything amiss with his fine and handsome appearance. Stage directions, or *didascalia*, are very rarely found in old dramatic texts, but when Magnin compared Roswitha’s original text4 with the first printed edition he found several which had been omitted by Celtes.
@@ -114,7 +114,7 @@ The second play, *Dulcitius*, is poorly constructed and, as a whole, less intere
 *Callimachus*, *Abraham*, and *Paphnutius* precede *Sapientia* in the manuscript, but as the last belongs by reason of its subject to the same group as *Gallicanus* and *Dulcitius*, it is more convenient to discuss it next. It is the best constructed of the “martyrdom” plays, and is singled out for special praise by most of the Roswitha commentators. The final scene in which Sapientia, having buried the bodies of her martyred children outside Rome, lifts up her soul in an ecstatic prayer for death is described by Magnin as “a ray of Sophocles shining through a Christian mind.” Many, however, may find the repetition in the long-drawn-out “torture” scenes monotonous, and the impertinence of Sapientia’s daughters to their imperial persecutor as trying as the real thing must have been. These slips of girls defy “law and order” in the person of the Emperor Hadrian much as in our own day youthful suffragettes used to defy British magistrates. Probably this is in accordance with truth. Roswitha was separated from the days of the first Christians by a shorter space of time than that which separates us from her, and she based her narrative poem about the martyrdom of Saint Pelagius on an account given her by an eyewitness. While modern authors (with the exception of Mr. Bernard Shaw, whose Christian martyrs in *Androcles and the Lion* bear a resemblance to Roswitha’s) love to dwell on the dignity of the early converts to Christianity, Roswitha conveys the impression that the dignity was mingled with impudence.
 
 ===Chinese===
-在抄本中，《卡利马科斯》（Callimachus）、《亚伯拉罕》（Abraham）与《帕夫努提乌斯》位列《萨皮恩提亚》之前，但因后者就题材而言与《加利卡努斯》和《杜尔基提乌斯》同属一组，紧接着谈它更为便当。它是“殉道”剧中结构最佳的一部，大多数罗斯维塔评论者都对它独加称许。终场一幕，萨皮恩提亚在罗马城外安葬了殉道儿女的遗体之后，在求死的狂喜祷告中将灵魂高高举起——马尼南称此为“一道透过基督徒心灵闪耀的索福克勒斯（Sophocles）之光”。然而许多人也许会觉得冗长的“酷刑”场面重复单调，会觉得萨皮恩提亚的女儿们对帝王迫害者的放肆无礼，同当年实情想必一样令人难堪。这些黄毛少女在哈德良皇帝一人身上挑战“法律与秩序”，恰似近今的青年妇女参政论者挑衅英国的治安法官。这或许正合实情。罗斯维塔距初代基督徒的时代，比我们距她的时代更近，她那部咏圣佩拉焦（Pelagius）殉道的叙事诗，便是依据一位目击者向她提供的记述写成的。现代作家（萧伯纳（Bernard Shaw）先生除外——他的《安德罗克勒斯与狮子》（Androcles and the Lion）中的基督徒殉道者与罗斯维塔笔下的颇为神似）喜欢渲染早期基督徒皈依者的尊严，罗斯维塔给人的印象却是：那尊严之中掺杂着冒失无礼。
+在抄本中，《卡利马科斯》（Callimachus）、《亚伯拉罕》（Abraham）与《帕夫努提乌斯》位列《萨皮恩提亚》之前，但因后者就题材而言与《加利卡努斯》和《杜尔基提乌斯》同属一组，紧接着谈它更为便当。它是「殉道」剧中结构最佳的一部，大多数罗斯维塔评论者都对它独加称许。终场一幕，萨皮恩提亚在罗马城外安葬了殉道儿女的遗体之后，在求死的狂喜祷告中将灵魂高高举起——马尼南称此为「一道透过基督徒心灵闪耀的索福克勒斯（Sophocles）之光」。然而许多人也许会觉得冗长的「酷刑」场面重复单调，会觉得萨皮恩提亚的女儿们对帝王迫害者的放肆无礼，同当年实情想必一样令人难堪。这些黄毛少女在哈德良皇帝一人身上挑战「法律与秩序」，恰似近今的青年妇女参政论者挑衅英国的治安法官。这或许正合实情。罗斯维塔距初代基督徒的时代，比我们距她的时代更近，她那部咏圣佩拉吉乌斯（Pelagius）殉道的叙事诗，便是依据一位目击者向她提供的记述写成的。现代作家（萧伯纳（Bernard Shaw）先生除外——他的《安德罗克勒斯与狮子》（Androcles and the Lion）中的基督徒殉道者与罗斯维塔笔下的颇为神似）喜欢渲染早期基督徒皈依者的尊严，罗斯维塔给人的印象却是：那尊严之中掺杂着冒失无礼。
 
 ===Original===
 In *Callimachus*, *Abraham*, and *Paphnutius*, Roswitha sets out to describe the war between the flesh and the spirit, and the long penance which must be done by those who have allowed the flesh to triumph. It is not enough for them to be converted and to realise their crime against the infinite beauty and goodness of God. They are called on to take practical measures to cleanse themselves. *Callimachus* is the first of these plays, and by no means the best, although it timidly sounds a note of passion, rare, if it exists at all, in medieval literature. Some commentators have laboured to establish a resemblance between *Callimachus* and *Romeo and Juliet*, and there are curious parallels. In both you see a sepulchre, a woman’s open grave, and the shroud lifted by the desperate hand of a lover. In both two men come to this tragic scene, bowed down by grief, yet able to control it—in *Romeo and Juliet*, Capulet and Friar Lawrence, in *Callimachus*, the husband of the dead woman and the Apostle John. It would be idle to strain the parallels too far. They might not strike the attention at all if *Callimachus* did not possess a touch of the spirit of *Romeo and Juliet*. It is this which makes the play seem to belong to a later period than the others, and gives it a different character. The passionate language employed, the romance of the story, the colour of the earlier scenes are extraordinary when we remember that the play was written in the 10th century. Haltingly, and apparently without any conscious intention, Roswitha describes the kind of love of which Terence her model knew nothing—that feverish desire absorbing the senses and the soul, which leads to sin or madness or self-slaughter. As if frightened by her own daring (or did the Abbess intervene, as we guess she intervened in *Dulcitius*!), Roswitha spoils the play as a play by a lengthy and tedious final scene in which St. John appears to more advantage as a theologian than as a man.
@@ -126,25 +126,25 @@ In *Callimachus*, *Abraham*, and *Paphnutius*, Roswitha sets out to describe the
 *Abraham* and *Paphnutius* show Roswitha at her best as a dramatist. In both plays the scenes are well knit, the characterization deft and sure, and the dialogue admirably expressive. The opening scenes of *Abraham* reveal that power to suggest character and situation without wordy explanations which is essential in drama. We know at once, although we are not told, that Mary, mere child as she is, is not made of stern stuff, and that her vocation is doubtful. Her replies to the two holy hermits are all that they should be superficially, but through them penetrates a materialism antagonistic to their mystical exaltation. Equally rich in the quality of suggestion is the scene in the house of ill-fame which Abraham visits to rescue his niece from her evil life. She does not recognize him at first, but melancholy seizes her at the supper which it is her duty to enliven by her gaiety. There is the beauty which never ages and appeals to all nations in all times in the following scene, when the hermit, throwing off his worldly disguise, shows his hair grown white through vigils and fasts, and his tonsure, the badge of his thorn-crowned Master, and in words more compassionate than upbraiding moves his lost child to contrition. It is indeed amazing that so true and touching a scene, dealing with a subject which has led later dramatists into false sentiment, coarseness, or mere preaching, should have been written nearly a thousand years ago by an obscure nun in a convent in Lower Saxony.
 
 ===Chinese===
-《亚伯拉罕》与《帕夫努提乌斯》展现了罗斯维塔作为剧作家的巅峰状态。两剧场次绵密，人物刻画娴熟笃定，对白的表现力令人叹服。《亚伯拉罕》的开场几场显出一种本领：不靠絮絮讲解便能暗示人物与处境——这本是戏剧的命脉所系。虽无人明言，我们立刻便知道，玛丽（Mary）虽还是个孩子，却非刚贞之质，她的圣召令人存疑。她回答两位圣隐修士的话，表面上无可挑剔，字里行间却渗出一种与二老神秘热忱相抵牾的重实之气。同样富于暗示之妙的，是亚伯拉罕为把侄女救出堕落生涯而亲入妓馆的那一场。她起初没有认出他，但在那顿本该由她的欢快来助兴的晚餐上，忧郁攫住了她。接下来的一场自有一种永不衰老、能动一切时代一切民族之心的美：隐修士卸下尘世的伪装，露出因守夜禁食而熬白的头发，露出他的剃发圈——他那荆冠加顶之主的印记——以怜悯多于责备的言语，感得他迷失的孩子痛悔前非。这样真实而动人的一场戏，所处理的题材曾令后世剧作家堕入虚假的感伤、粗鄙或流于说教，而它竟写于近一千年前，出自下萨克森（Lower Saxony）一座修院中一位无名修女之手，实在令人惊叹。
+《亚伯拉罕》与《帕夫努提乌斯》展现了罗斯维塔作为剧作家的巅峰状态。两剧场次绵密，人物刻画娴熟笃定，对白的表现力令人叹服。《亚伯拉罕》的开场几场显出一种本领：不靠絮絮讲解便能暗示人物与处境——这本是戏剧的命脉所系。虽无人明言，我们立刻便知道，玛利亚（Mary）虽还是个孩子，却非刚贞之质，她的圣召令人存疑。她回答两位圣隐修士的话，表面上无可挑剔，字里行间却渗出一种与二老神秘热忱相抵牾的重实之气。同样富于暗示之妙的，是亚伯拉罕为把侄女救出堕落生涯而亲入妓馆的那一场。她起初没有认出他，但在那顿本该由她的欢快来助兴的晚餐上，忧郁攫住了她。接下来的一场自有一种永不衰老、能动一切时代一切民族之心的美：隐修士卸下尘世的伪装，露出因守夜禁食而熬白的头发，露出他的剃发圈——他那荆冠加顶之主的印记——以怜悯多于责备的言语，感得他迷失的孩子痛悔前非。这样真实而动人的一场戏，所处理的题材曾令后世剧作家堕入虚假的感伤、粗鄙或流于说教，而它竟写于近一千年前，出自下萨克森（Lower Saxony）一座修院中一位无名修女之手，实在令人惊叹。
 
 ===Original===
 Perhaps nothing in *Paphnutius* is on quite the same level of achievement, but a play is not made by a single scene, and *Paphnutius* as a whole is better than *Abraham* as a whole. Few will question that it is Roswitha’s masterpiece. It is very creditable to her that, although the stones of the two plays are similar, she should have shown such variety in the treatment of them. When we compare them we find hardly any repetition. It is interesting to notice that it is not Mary, brought up to the religious life from which she lapses and to which she turns again, who becomes a saint, but Thais, whose life from childhood has been spent in “dangerous delights.” There is a spice of irony in the fact that the penitence of Thais, who had not had Mary’s opportunities, is represented by the dramatist as being on a much higher spiritual plane. With true insight Roswitha makes Paphnutius treat his penitent with far more severity than the hermit Abraham treats Mary. Yet the angelic love of Paphnutius for Thais, thanks to the dramatist’s power of suggestion, penetrates through his austerity, although he never manifests it until the moment when he is assured through the vision of Paul, St. Anthony’s disciple, that the repentance of the sinner has caused that joy in heaven which exceeds all the joy that can be given by the righteous. *Paphnutius* alone among Roswitha’s plays has stood the test of stage representation in modern times,5 and come through it triumphantly, although the miraculous swiftness of Thais’s conversion was considered most “unnatural” by the critics who witnessed the performance.
 
 ===Chinese===
-《帕夫努提乌斯》中也许没有哪一场达到同等成就，但一出剧并非由单独一场构成，而《帕夫努提乌斯》整体胜过《亚伯拉罕》整体。很少有人会质疑它是罗斯维塔的杰作。两剧情节相仿，她却能处理得如此变化多端，这一点极为她增光。两剧对读，几乎不见重复。耐人寻味的是：成圣的并非玛丽——她自幼受宗教教养，一度堕落，终又回头——而是泰绮丝（Thais），她的一生自童年起便消磨在“危险的欢愉”之中。其间自有一丝反讽：泰绮丝不曾有玛丽那样的机缘，剧作家却将她的补赎表现为居于远高的灵性境界。罗斯维塔以真正的洞见，让帕夫努提乌斯（Paphnutius）对待补赎者的严厉，远甚于隐修士亚伯拉罕对待玛丽。然而，托剧作家暗示之力的福，帕夫努提乌斯对泰绮丝那天使般的爱，仍从他的一派严苛中透射出来，尽管他从不流露，直到那一刻——他借着圣安东尼（St. Anthony）的门徒保罗的异象确知：罪人的悔改已在天上引起了喜乐，这喜乐超过义人所能给出的一切喜乐。在罗斯维塔的剧作中，唯独《帕夫努提乌斯》在现代经受了舞台上演的考验，5并凯旋通过，尽管亲睹演出的评论家们认为泰绮丝皈依得奇迹般迅速，极“不自然”。
+《帕夫努提乌斯》中也许没有哪一场达到同等成就，但一出剧并非由单独一场构成，而《帕夫努提乌斯》整体胜过《亚伯拉罕》整体。很少有人会质疑它是罗斯维塔的杰作。两剧情节相仿，她却能处理得如此变化多端，这一点极为她增光。两剧对读，几乎不见重复。耐人寻味的是：成圣的并非玛利亚——她自幼受宗教教养，一度堕落，终又回头——而是泰绮丝（Thais），她的一生自童年起便消磨在「危险的欢愉」之中。其间自有一丝反讽：泰绮丝不曾有玛利亚那样的机缘，剧作家却将她的补赎表现为居于远高的灵性境界。罗斯维塔以真正的洞见，让帕夫努提乌斯（Paphnutius）对待补赎者的严厉，远甚于隐修士亚伯拉罕对待玛利亚。然而，托剧作家暗示之力的福，帕夫努提乌斯对泰绮丝那天使般的爱，仍从他的一派严苛中透射出来，尽管他从不流露，直到那一刻——他借着圣安东尼（St. Anthony）的门徒保罗的异象确知：罪人的悔改已在天上引起了喜乐，这喜乐超过义人所能给出的一切喜乐。在罗斯维塔的剧作中，唯独《帕夫努提乌斯》在现代经受了舞台上演的考验，5并凯旋通过，尽管亲睹演出的评论家们认为泰绮丝皈依得奇迹般迅速，极「不自然」。
 
 ===Original===
 Roswitha, it must be remembered, believed in miracles. The average Englishman is sceptical. As Mr. Chesterton has pointed out, he will not swear to the possibility of a thing he has not seen, although he is quite ready to swear to the impossibility of a thing he has seen. In the foreword which Mr. Chesterton wrote for the programme of the first performance of *Paphnutius* he compared Roswitha’s treatment of the story of Thais’s conversion with Anatole France’s in his well-known novel *Thais*. “This very strong and moving play (*Paphnutius*) was written by a person about as different from the author of ‘Thais’ as could be capable of wearing the human form, a devout woman, vowed to a restricted life, and writing in the light of a Latin that was gradually going out like a shortening candle. … It is inevitable that such darkness should breed dangerous and even savage things, and that even religion should become almost as fierce as its enemies. … This nun of the Dark Ages wrote without any of that modern comfort and culture which ought, at the very least, to make men kind. When M. Anatole France was the author of ‘Silvestre Bonnard’ it did make him kind. But about Paphnutius and Thais, the harsh ascetic of the hardest times of the 10th century is far kinder than he. In the ‘Thais’ of the great French romancer the whole point is that Thais repents but that Paphnutius relapses. The nun saves both souls. Anatole France loses one of them. That is modern universalism.”
 
 ===Chinese===
-须记住，罗斯维塔相信奇迹。寻常的英国人则多疑。正如切斯特顿（Chesterton）先生所指出的：凡他没有见过的事，他不肯担保其可能；凡他见过的事，他却随时乐于担保其不可能。切斯特顿先生为《帕夫努提乌斯》首演节目单所撰的前言里，将罗斯维塔对泰绮丝皈依故事的处理，与阿纳托尔·法朗士（Anatole France）名作《泰绮丝》（Thais）中的处理作了比较：“这部极有力量、极动人的剧（《帕夫努提乌斯》）出自这样一个人手笔：她与《泰绮丝》的作者之间差异之大，几乎到了仍能保有人形的地步。一位虔敬的女子，誓度拘限的生活，在一门拉丁文的光照下写作，而那拉丁文正如一支渐短的蜡烛，慢慢熄灭。……这样的黑暗必然孕育危险乃至凶蛮之物，甚至宗教也会变得几乎同它的敌人一样酷烈。……这位黑暗时代的修女，写作时全然没有那种至少本该使人仁厚的现代安逸与教养。阿纳托尔·法朗士先生写《西尔维斯特·博纳尔》（Silvestre Bonnard）时，那教养确曾使他仁厚。但在帕夫努提乌斯与泰绮丝这件事上，这位 10 世纪最严酷时代的苦修者远比他仁厚。在那位伟大的法国传奇小说家的《泰绮丝》里，全部要旨在于泰绮丝悔改了，帕夫努提乌斯却堕落了。修女救回了两个灵魂。阿纳托尔·法朗士丢掉了其中一个。这便是现代的普世主义。”
+须记住，罗斯维塔相信奇迹。寻常的英国人则多疑。正如切斯特顿（Chesterton）先生所指出的：凡他没有见过的事，他不肯担保其可能；凡他见过的事，他却随时乐于担保其不可能。切斯特顿先生为《帕夫努提乌斯》首演节目单所撰的前言里，将罗斯维塔对泰绮丝皈依故事的处理，与阿纳托尔·法朗士（Anatole France）名作《泰绮丝》（Thais）中的处理作了比较：「这部极有力量、极动人的剧（《帕夫努提乌斯》）出自这样一个人手笔：她与《泰绮丝》的作者之间差异之大，几乎已到同披人形所能容许的极限。一位虔敬的女子，誓度拘限的生活，在一门拉丁文的光照下写作，而那拉丁文正如一支渐短的蜡烛，慢慢熄灭。……这样的黑暗必然孕育危险乃至凶蛮之物，甚至宗教也会变得几乎同它的敌人一样酷烈。……这位黑暗时代的修女，写作时全然没有那种至少本该使人仁厚的现代安逸与教养。阿纳托尔·法朗士先生写《西尔维斯特·博纳尔》（Silvestre Bonnard）时，那教养确曾使他仁厚。但在帕夫努提乌斯与泰绮丝这件事上，这位 10 世纪最严酷时代的苦修者远比他仁厚。在那位伟大的法国传奇小说家的《泰绮丝》里，全部要旨在于泰绮丝悔改了，帕夫努提乌斯却堕落了。修女救回了两个灵魂。阿纳托尔·法朗士丢掉了其中一个。这便是现代的普世主义。」
 
 ===Original===
 I hope that the publication of these plays in the English language will confirm Roswitha’s right to a high place in medieval literature, and a place also among the few writers of plays which have more than a transitory interest. Perhaps a certain predilection for medieval art is necessary before we can love her wholeheartedly. I do not imagine that those who see no beauty in the primitive art of Cimabue, Giotto, Sana di Pietro, or Lorenzetti will admire the work of a primitive dramatist. But others who find sincere simplicity, as opposed to affected simplicity, a charm in itself, will take Roswitha to their hearts and will have no difficulty in recognizing her merits. In addition to the six plays I have translated the five prefaces printed in Roswitha’s complete works, in the hope that the “strong voice of Gandersheim,” speaking directly to the reader, may win a fresh interest for the plays, and give some idea of the character and attainments of the remarkable woman who wrote them.
 
 ===Chinese===
-我期望这些剧作以英语问世，将确认罗斯维塔在中世纪文学中据有高位之权，也确认她跻身于那寥寥数位剧作家之列——他们的剧作，其意义不止于一时。或许，须先对中世纪艺术有一定偏爱，方能全心全意地爱她。我不指望那些在契马布埃（Cimabue）、乔托（Giotto）、萨纳·迪·彼得罗（Sana di Pietro）或洛伦泽蒂（Lorenzetti）的原始艺术中见不出美的人，会激赏一位原始派戏剧家的作品。但另一些人，觉得真诚的质朴（有别于矫作的质朴）本身即是一种魅力，他们将把罗斯维塔揽入心怀，也将毫无困难地认识她的长处。除这六部剧外，我还翻译了罗斯维塔全集所刊的五篇序言，希望“甘德斯海姆的强音”直接向读者说话，能为这些剧作赢得一番新的关注，并让人对执笔写出它们的那位杰出女性的品格与造诣，得一概观。
+我期望这些剧作以英语问世，将确认罗斯维塔在中世纪文学中据有高位之权，也确认她跻身于那寥寥数位剧作家之列——他们的剧作，其意义不止于一时。或许，须先对中世纪艺术有一定偏爱，方能全心全意地爱她。我不指望那些在契马布埃（Cimabue）、乔托（Giotto）、萨纳·迪·彼得罗（Sana di Pietro）或洛伦泽蒂（Lorenzetti）的原始艺术中见不出美的人，会激赏一位原始派戏剧家的作品。但另一些人，觉得真诚的质朴（有别于矫作的质朴）本身即是一种魅力，他们将把罗斯维塔揽入心怀，也将毫无困难地认识她的长处。除这六部剧外，我还翻译了罗斯维塔全集所刊的五篇序言，希望「甘德斯海姆的强音」直接向读者说话，能为这些剧作赢得一番新的关注，并让人对执笔写出它们的那位杰出女性的品格与造诣，得一概观。
 
 ## Prefaces of Roswitha / 罗斯维塔的序言
 
@@ -184,7 +184,7 @@ I cannot praise you enough for your humility, or pay an adequate tribute to your
 Impelled by your kindly interest and your express wish I come, bowing low like a reed, to submit this little work to your judgment. I wrote it indeed with that idea in my mind, although doubt as to its merits has made me withhold it until now. I hope you will revise it with the same careful attention that you would give to a work of your own, and that when you have succeeded in bringing it up to the proper standard you will return it to me, that I may learn what are its worst faults.
 
 ===Chinese===
-诸君的谦抑，我赞誉不尽；诸君的仁厚与慈爱，我更无以为报。你们自最精深的哲学研究中受教养，学识臻于至境，竟肯垂青一个无名女子的卑微之作，思之何胜感荷！然而，诸君所称赞的并非我，而是那在我身上运行之恩宠的赐予者：你们赐我慈父般的嘉勉，承认我对那些技艺略有所知——尽管其精微之处本非我这女子的心智所能尽窥。在将作品呈送诸君之前，除几位亲密的同伴外，我不敢让任何人过目。我一度几乎要彻底放弃这种写作；因为肯于接纳我文稿的人本已寥寥，能指出何处须加订正、并勉励我继续写下去的人，更是少之又少。而如今，得了诸君的裁断（岂不闻三人之见证即「等同于真实」么？），我便安心了：倘若天主赐我力量，我自信可以专志写作，且无论博学者为谁人，都不必畏惧他们的批评。然而，我心中仍被相互冲突的情感撕扯着。我自灵魂深处欢喜，因为那唯凭其恩宠我才得成为我的天主，在我身上受了颂赞；可我又惧怕被人估量得高于我的实际。我知道，妄称已受天赐与谎称未受天赐，其罪相当——否认一项神性恩赐之错，正如谎称自己已领受此项恩赐之错。所以我不否认：托造物主之恩，我确曾习得一些技艺知识。祂赐我可教之性——我本是可教的受造物——但凭我自己，本一无所知。祂赐我敏锐的心智，但这心智不经耕耘，便只能休耕闲置。为了不让疏懒废掉我的天资，我一有机会拾得几缕从哲学古袍上撕下的线头与碎布，便不辞辛苦地将它们织入我自己这本书的质料之中；我盼着我这卑微无知的努力，或因掺入几分更高贵的质素而多得几分接纳；也盼着天才的造物主因之更受尊荣——既然世人普遍认为，女子的智力较为迟缓。这便是我写作的动机，也是我的劳作使我流汗受累的唯一缘由。至少，在我不通之处，我不假装通晓。恰恰相反，我请求宽宥的最有力理由，正是我知道自己何其无知。
+诸君的谦抑，我赞誉不尽；诸君的仁厚与慈爱，我更无以为报。你们自最精深的哲学研究中受教养，学识臻于至境，竟肯垂青一个无名女子的卑微之作，思之何胜感荷！然而，诸君所称赞的并非我，而是那在我身上运行之恩宠的赐予者：你们赐我慈父般的嘉勉，承认我对那些技艺略有所知——尽管其精微之处本非我这女子的心智所能尽窥。在将作品呈送诸君之前，除几位亲密的同伴外，我不敢让任何人过目。我一度几乎要彻底放弃这种写作；因为肯于接纳我文稿的人本已寥寥，能指出何处须加订正、并勉励我继续写下去的人，更是少之又少。而如今，得了诸君的裁断（岂不闻三人之见证即「等同于真实」么？），我便安心了：倘若天主赐我力量，我自信可以专志写作，且无论博学者为谁人，都不必畏惧他们的批评。然而，我心中仍被相互冲突的情感撕扯着。我自灵魂深处欢喜，因为那唯凭其恩宠我才得成为我的天主，在我身上受了颂赞；可我又惧怕被人估量得高于我的实际。我知道，否认神性的恩赐，与妄称自己已领受此项恩赐，其罪相当。所以我不否认：托造物主之恩，我确曾习得一些技艺知识。祂赐我可教之性——我本是可教的受造物——但凭我自己，本一无所知。祂赐我敏锐的心智，但这心智不经耕耘，便只能休耕闲置。为了不让疏懒废掉我的天资，我一有机会拾得几缕从哲学古袍上撕下的线头与碎布，便不辞辛苦地将它们织入我自己这本书的质料之中；我盼着我这卑微无知的努力，或因掺入几分更高贵的质素而多得几分接纳；也盼着天才的造物主因之更受尊荣——既然世人普遍认为，女子的智力较为迟缓。这便是我写作的动机，也是我的劳作使我流汗受累的唯一缘由。至少，在我不通之处，我不假装通晓。恰恰相反，我请求宽宥的最有力理由，正是我知道自己何其无知。
 
 为诸君的仁厚关切与明言愿望所促，我如芦苇般深深俯首，将这小小的作品呈交诸君裁夺。我写作时心中确实怀着此念，只是对其价值的疑虑，使我一直扣留至今。我冀望诸君以对待自己著作的那份细心来审订它；待诸君将它修润到应有的水准之后，再将它归还于我，好让我得知它最严重的缺陷何在。
 
@@ -3463,7 +3463,7 @@ We will come too.
 他们一左一右站在伊雷娜身旁，叫我们赶紧回来把所见的一切告诉您。
 
 西西尼乌斯
-那我别无他法，只好上马赶往山去，看看到底是谁胆敢这样耍我们。
+那我别无他法，只好上马驰往山上，看看到底是谁胆敢这样耍我们。
 
 士兵们
 我们也去。
@@ -3661,7 +3661,7 @@ Drusiana.
 女人。
 
 朋友们
-啊，你一说“女人”，我们全明白了！
+啊，你一说「女人」，我们全明白了！
 
 卡利马科斯
 我说女人，意思是某个女人。
@@ -4397,7 +4397,7 @@ That is but right, for a great fault must be atoned for by a great repentance.
 
 ===Chinese===
 卡利马科斯
-同一瞬间，一个青年向我显现，俊美却可畏，他恭谨地重新遮盖了遗体。燃烧的炭火从他炽烈的脸和胸膛飞出，一块落在我身上，碰到我的脸。我听见有声音说：“卡利马科斯，死而后生！”我就在那时断了气。
+同一瞬间，一个青年向我显现，俊美却可畏，他恭谨地重新遮盖了遗体。燃烧的炭火从他炽烈的脸和胸膛飞出，一块落在我身上，碰到我的脸。我听见有声音说：「卡利马科斯，死而后生！」我就在那时断了气。
 
 约翰
 啊，天恩浩荡！上帝不愿恶人灭亡。
@@ -4712,7 +4712,7 @@ Look! Oh, look! His wounds have opened again. He has been taken at his word. He 
 啊，魔鬼那难以置信的嫉妒！啊，古蛇的恶意，自从它使我们始祖尝到死味，它见到义人的荣耀便从未停止翻搅！啊，满盛撒但苦胆的福尔图纳图斯，你多么像那棵只结坏果子的朽树，必被砍倒扔进火里！你必归入那火，在那里，与一切敬畏上帝之人隔绝，受无尽的煎熬，永无休止。
 
 安德罗尼库斯
-看！啊，快看！他的伤口又裂开了。他求仁得仁。他要死了。
+看！啊，快看！他的伤口又裂开了。他果然如了自己所愿。他要死了。
 
 ===Original===
 John
@@ -5023,7 +5023,7 @@ Why is it called the star of the sea?
 我对我名字的奥秘一无所知，又怎能明白您的意思呢？
 
 厄弗冷
-玛利亚，我的孩子，意即“海上之星”——那是统辖世界与天下万民的一颗星。
+玛利亚，我的孩子，意即「海上之星」——那是统辖世界与天下万民的一颗星。
 
 玛利亚
 为什么称它为海上之星？
@@ -5072,7 +5072,7 @@ Out of the mouths of babes and sucklings! A childish heart, but a mature mind!
 除了蠢驴，谁会小看这样的福分！所以我选择轻看世上之物，现在就克制自己，好叫我得享那福分！
 
 厄弗冷
-真是“从婴孩和吃奶的口中”发出了赞美！一颗孩童的心，却有一个成熟的心智！
+真是「从婴孩和吃奶的口中」发出了赞美！一颗孩童的心，却有一个成熟的心智！
 
 ===Original===
 Abraham
@@ -5383,13 +5383,13 @@ What did you do then?
 
 ===Chinese===
 亚伯拉罕
-我承认。我立刻去到她的小室，敲着窗，一遍又一遍地唤她：“玛利亚！我的孩子！玛利亚！”
+我承认。我立刻去到她的小室，敲着窗，一遍又一遍地唤她：「玛利亚！我的孩子！玛利亚！」
 
 厄弗冷
 你唤了也是徒然？
 
 亚伯拉罕
-“玛利亚，”我说，“玛利亚，我的孩子，怎么了？你为何不诵你的日课？”直到连最微弱的声息也听不见，我才起了疑心。
+「玛利亚，」我说，「玛利亚，我的孩子，怎么了？你为何不诵你的日课？」直到连最微弱的声息也听不见，我才起了疑心。
 
 厄弗冷
 那你怎么办？
@@ -5415,7 +5415,7 @@ You had good cause to weep! To lose her whom you had cherished so tenderly!
 这我并不奇怪，因为我仅是听你说起，便已浑身发抖。
 
 亚伯拉罕
-于是我哭泣，向着空茫呼喊：“是什么豺狼叼走了我的羔羊？是什么盗贼偷走了我的小女儿？”
+于是我哭泣，向着空茫呼喊：「是什么豺狼叼走了我的羔羊？是什么盗贼偷走了我的小女儿？」
 
 厄弗冷
 你大有理由哭泣！失去你如此温柔珍爱的她！
@@ -6444,7 +6444,7 @@ The conversion of Thais by the hermit Paphnutius. Obedient to a vision, he leave
 ===Chinese===
 - 帕夫努提乌斯
 - 泰绮丝
-- 女修道院院长
+- 女修道院院长（Abbess，即院长修女）
 - 泰绮丝的情人们
 - 帕夫努提乌斯的众弟子
 - 安东尼
@@ -6471,7 +6471,7 @@ Disciples
 What injury?
 
 ===Chinese===
-众弟子9
+众弟子[注9]
 帕夫努提乌斯神父，您为何神色如此阴郁？为何不像往常那样对我们微笑？
 
 帕夫努提乌斯
@@ -7884,7 +7884,7 @@ Wait, Thais. Oh wait a little, and tell us what has changed you!
 我没有疯。我头一回清醒了，而且满心欢喜！
 
 情人们
-把这些磅重的黄金，连同其余的珍宝统统糟蹋掉！啊，泰绮丝，你失去理智了！这些都是美的东西、贵重的东西，你竟烧掉它们！
+把这许多磅黄金，连同其余的珍宝统统糟蹋掉！啊，泰绮丝，你失去理智了！这些都是美的东西、贵重的东西，你竟烧掉它们！
 
 泰绮丝
 所有这些东西，都是我从你们手里榨取的羞耻行径的价钱。我烧掉它们，是要断绝你们的一切指望——指望我再回转去爱你们。如今我离开你们。
@@ -9454,7 +9454,7 @@ I am curious to know why the number “8,” which is two olympiads, and the num
 爱德如今已满两个奥林匹亚德（olympiad，四年为期的纪期），望德满两个五年期（lustre），信德满三个奥林匹亚德。
 
 哈德良
-朕颇好奇：为何“8”——即两个奥林匹亚德——与“10”——即两个五年期——都称为“亏数”；又为何“12”——由三个奥林匹亚德组成——却称为“盈数”？
+朕颇好奇：为何「8」——即两个奥林匹亚德——与「10」——即两个五年期——都称为「亏数」；又为何「12」——由三个奥林匹亚德组成——却称为「盈数」？
 
 ===Original===
 Sapientia
@@ -9477,7 +9477,7 @@ Continue. We have not heard yet of the “evenly uneven” number.
 
 ===Chinese===
 萨皮恩提亚
-凡一数，其各部分相加之和小于其所属之数者，称为“亏数”。8 便是这样一数：8 之半为 4，四分之一为 2，八分之一为 1，相加得 7。10 亦然：其半为 5，五分之一为 2，十分之一为 1，相加得 8。反之，凡一数，其各部分相加之和超过该数者，称为“盈数”。例如 12 便是：其半为 6，三分之一为 4，四分之一为 3，六分之一为 2，十二分之一为 1，诸数之和为 16。而依照那条法则——在一切过与不及之间，当以中道的精妙比例居间宰制——凡各部分之和恰等于其全数者，称为“完全数”。6 便是这样一数，其各部分——六分之一、三分之一与二分之一——相加，恰得 6。出于同理，28、496 与 8000 也称为“完全数”。
+凡一数，其各部分相加之和小于其所属之数者，称为「亏数」。8 便是这样一数：8 之半为 4，四分之一为 2，八分之一为 1，相加得 7。10 亦然：其半为 5，五分之一为 2，十分之一为 1，相加得 8。反之，凡一数，其各部分相加之和超过该数者，称为「盈数」。例如 12 便是：其半为 6，三分之一为 4，四分之一为 3，六分之一为 2，十二分之一为 1，诸数之和为 16。而依照那条法则——在一切过与不及之间，当以中道的精妙比例居间宰制——凡各部分之和恰等于其全数者，称为「完全数」。6 便是这样一数，其各部分——六分之一、三分之一与二分之一——相加，恰得 6。出于同理，28、496 与 8000 也称为「完全数」。
 
 哈德良
 其余的数呢？
@@ -9486,13 +9486,13 @@ Continue. We have not heard yet of the “evenly uneven” number.
 不是盈数，便是亏数。
 
 哈德良
-那你方才所说的“偶中之偶”数呢？
+那你方才所说的「偶中之偶」数呢？
 
 萨皮恩提亚
 这种数可分为两个相等部分，各部分又可再分为两个相等部分，如此接连二分，直至抵达不可再分的单一：8 与 16，以及一切由它们倍增而得的数，皆是例证。
 
 哈德良
-继续说。你还没讲“偶中之奇”数呢。
+继续说。你还没讲「偶中之奇」数呢。
 
 ===Original===
 Sapientia
@@ -9515,19 +9515,19 @@ Little did I think that a simple question as to the age of these children could 
 
 ===Chinese===
 萨皮恩提亚
-这种数可被二整除，但分得的部分此后便不可再分：10 便是这样一数，还有一切由奇数倍增而得的数。它们与“偶中之偶”数的分别在于：在偶中之奇数中，唯较小项可被除；而在偶中之偶数中，较大项亦能被除。再者，在第一类中，所有部分无论名与量皆为偶中之偶；而在第二类中，除数为偶则商为奇，反之亦然。
+这种数可被二整除，但分得的部分此后便不可再分：10 便是这样一数，还有一切由奇数倍增而得的数。它们与「偶中之偶」数的分别在于：在偶中之奇数中，唯较小项可被除；而在偶中之偶数中，较大项亦能被除。再者，在第一类中，所有部分无论名与量皆为偶中之偶；而在第二类中，除数为偶则商为奇，反之亦然。
 
 哈德良
 朕不熟谙这些名目，除数与商于朕同样一无所指。10
 
 萨皮恩提亚
-凡大小不一的诸数依序写就时，最先写下的称为“较小项”，最末的称为“较大项”。做除法时，我们说该数被几除，所给的便是“除数”；我们列举每一部分中含有多少时，所列出的便是“商”。
+凡大小不一的诸数依序写就时，最先写下的称为「较小项」，最末的称为「较大项」。做除法时，我们说该数被几除，所给的便是「除数」；我们列举每一部分中含有多少时，所列出的便是「商」。
 
 哈德良
-那“奇中之偶”数呢？
+那「奇中之偶」数呢？
 
 萨皮恩提亚
-这类数与“偶中之偶”数一样可以折半，不止一次，有时两次、三次、乃至四次，只是不能分至不可再分的单一为止。
+这类数与「偶中之偶」数一样可以折半，不止一次，有时两次、三次、乃至四次，只是不能分至不可再分的单一为止。
 
 哈德良
 朕万没想到，一句关于这些孩子年龄的简单问话，竟能引出如此繁复而无益的宏论。
@@ -10044,7 +10044,7 @@ Help us with your prayers. Pray with all your might that we may be found worthy 
 如今让我的灵魂在主里欢欣喜乐。
 
 萨皮恩提亚
-哦基督，撒旦的不可战胜的征服者，求你赐我的孩子信德忍耐到底！
+哦基督，撒但的不可战胜的征服者，求你赐我的孩子信德忍耐到底！
 
 信德
 圣洁而亲爱的母亲，向您女儿道个别吧。吻您的长女，但不要为我哀恸，因为我的双手正向永恒的奖赏伸张。
@@ -10444,7 +10444,7 @@ Why?
 什么差事？
 
 哈德良
-你只需说“大哉狄安娜”。仅此而已。我不强迫你献祭。
+你只需说「大哉狄安娜」。仅此而已。我不强迫你献祭。
 
 爱德
 我不说。
@@ -10838,7 +10838,7 @@ Imagination, sympathy with Roswitha’s uncompromising religious faith, a few se
 ===Chinese===
 罗斯维塔的剧本本为演出而作，相关证据前文已经讨论过。倘若这些剧本在她那个时代确曾在甘德斯海姆由修会成员搬演过，我们也不必假定那些演出拙劣得可笑。我们只需读一读所谓「黑暗时代」修道院盛大节庆的同代记述，或者看一看时至今日天主教会礼仪中那种意味深长而又收放有度的「动作」成分是何等浓厚，便可想见：惯于参与这类富含戏剧性的礼仪的人们，要把一出宗教剧演得动人心魄，并无多大困难。即便我们摈弃这种演出确曾发生过的假说，只要我们今日还想搬演这些剧本，对当年演出可能是什么样子抱一份富于想象的构想，也能使我们免于采用一种夸张到原始程度的手法。为这些剧本尽我们所能，是我们的本分：凡能彰显其戏剧之长、扶助其戏剧之短的手段，皆不可忽略。既然没有一种公认的「程式」可作我们的权威指引，那么我们至少可以做到：不要出于对前人不识戏剧效力之常理的傲慢俯就，去发明一套滑稽粗陋的新程式。
 
-当《卡利马科斯》被搬上现代舞台时，诠释中一种刻意为之的幼稚化，给罗斯维塔作为剧作家的才能造成了错误的印象。所有角色无论是否参与某一场戏，都被一直留在观众眼前；每一场的结束，都以全体演员变换位置的队形来标示，就像板球赛中一轮投球的结束那样。罗斯维塔的虔敬被拿来取笑，她对贞洁的颂扬被滑稽戏仿，以满足那些人——拿老式美德开玩笑的噱头，对他们是永不失灵的妙品。德鲁西娅娜宁死不肯屈从卡利马科斯的祷词，竟迎来哄堂大笑。还有人辩解说，这阵阵笑闹是自然而不可避免的，因为罗斯维塔的笔法如此天真！然而，只要按其实际价值来对待她，而不是把她当成一件古怪的出土旧物，她在舞台上完全可能动人心魄——伊迪丝·克雷格执导的《帕夫努提乌斯》便是明证。在那次演出中，场次之间的突兀转换，用素歌旋律的吟唱来弥缝过渡，那些曲调采自 9 世纪的手抄本。台词中蕴含的动作提示，得到富有同情心的洞察审视，并以想象力加以发挥。男女演员都郑重对待自己的任务，使出全部本领让角色活起来。泰绮丝皈依的古老故事焕然一新；尽管许多人觉得罗斯维塔的处理难以下咽，却没有人觉得它可笑。把《卡利马科斯的罗斯维塔》与《帕夫努提乌斯的罗斯维塔》留下的两种截然相反的印象加以对照，便是一课生动的教训：要从诠释者之所为中筛出剧作家之所为，何其之难；当剧本文本无从得见时，这难处更倍增。如今《卡利马科斯》已经可以读到，当年看过它那唯一一场演出的人，将更容易认清：它在舞台上是被糟蹋了。
+当《卡利马科斯》被搬上现代舞台时，诠释中一种刻意为之的幼稚化，给罗斯维塔作为剧作家的才能造成了错误的印象。所有角色无论是否参与某一场戏，都被一直留在观众眼前；每一场的结束，都以全体演员变换位置的队形来标示，就像板球赛中一轮投球的结束那样。罗斯维塔的虔敬被拿来取笑，她对贞洁的颂扬被滑稽戏仿，以满足那些人——拿老式美德开玩笑的噱头，对他们是永不失灵的妙品。德鲁西娅娜宁死不肯屈从卡利马科斯的祷词，竟迎来哄堂大笑。还有人辩解说，这阵阵笑闹是自然而不可避免的，因为罗斯维塔的笔法如此天真！然而，只要按其实际价值来对待她，而不是把她当成一件古怪的出土旧物，她在舞台上完全可能动人心魄——伊迪丝·克雷格执导的《帕夫努提乌斯》便是明证。在那次演出中，场次之间的突兀转换，用素歌旋律的吟唱来弥缝过渡，那些曲调采自 9 世纪的手抄本。台词中蕴含的动作提示，得到富有同情心的洞察审视，并以想象力加以发挥。男女演员都郑重对待自己的任务，使出全部本领让角色活起来。泰绮丝皈依的古老故事焕然一新；尽管许多人觉得罗斯维塔的处理难以下咽，却没有人觉得它可笑。把《卡利马科斯》中的罗斯维塔与《帕夫努提乌斯》中的罗斯维塔留下的两种截然相反的印象加以对照，便是一课生动的教训：要从诠释者之所为中筛出剧作家之所为，何其之难；当剧本文本无从得见时，这难处更倍增。如今《卡利马科斯》已经可以读到，当年看过它那唯一一场演出的人，将更容易认清：它在舞台上是被糟蹋了。
 
 想象力，对罗斯维塔那种绝无妥协的宗教信仰的同情体认，几组幕布或一套可换置的景片，再加上一批凭天性或训练便能从一盎司对白中榨出一磅效果的演员——这些便是搬演这些剧本可以倚为根基的东西。《帕夫努提乌斯》、《亚伯拉罕》与《卡利马科斯》显然比其余几部更宜于演出，但我觉得，《萨皮恩提亚》也大有可为。或许有朝一日，能够为少数热心之士编排一套罗斯维塔「连本剧」，使之从中获得教益。与此同时，凡与我同信「剧本不经搬演便不成其为剧本」的人，尽可以在心里细细琢磨各种不同的演出方法，以自娱其间。
 
@@ -10872,13 +10872,13 @@ Imagination, sympathy with Roswitha’s uncompromising religious faith, a few se
 5. Since this was written *Callimachus* (translation by Arthur Waley) has been produced by the Art Theatre. *Paphnutius*, in my translation, was produced by Miss Edith Craig for the Pioneer Players at the Savoy Theatre on June 4, 1914, Miss Ellen Terry appearing in the part of the Abbess. ↩︎
 
 ===Chinese===
-5. 自本文写成以来，《卡利马科斯》（*Callimachus*，亚瑟·韦利译本）已由艺术剧院搬演。拙译《帕夫努提乌斯》（*Paphnutius*）则于 1914 年 6 月 4 日由伊迪丝·克雷格小姐为先驱剧社（Pioneer Players）搬上萨伏伊剧院，埃伦·特里小姐饰演院长修女一角。 ↩︎
+5. 自本文写成以来，《卡利马科斯》（*Callimachus*，亚瑟·韦利译本）已由艺术剧院搬演。拙译《帕夫努提乌斯》（*Paphnutius*）则于 1914 年 6 月 4 日由伊迪丝·克雷格小姐为先驱剧团（Pioneer Players）搬上萨伏伊剧院，埃伦·特里小姐饰演院长修女一角。 ↩︎
 
 ===Original===
 6. Celtes prints this as part of the text; Magnin as a direction, on the ground that it is *introducuntur*, not *introducautur* in the MS. ↩︎
 
 ===Chinese===
-6. 策尔蒂斯将此语排作正文的一部分；马尼南则排作舞台提示，理由是手稿中作 *introducuntur*（他们被引上场），而非 *introducautur*。 ↩︎
+6. 策尔蒂斯将此语排作正文的一部分；马尼南则排作舞台提示，理由是手稿中作 *introducuntur*（她们被引上场），而非 *introducautur*。 ↩︎
 
 ===Original===
 7. Another “stage direction” omitted by Celtes. ↩︎
@@ -10896,10 +10896,10 @@ Imagination, sympathy with Roswitha’s uncompromising religious faith, a few se
 9. When *Paphnutius* was acted, the dialogue of the “disciples” was allotted to several different actors, with the interesting result that some definite characters emerged. ↩︎
 
 ===Chinese===
-9. 《帕夫努提乌斯》上演时，「众门徒」的对白分派给了数位不同的演员，结果颇有意味：几个轮廓分明的人物竟由此浮现出来。 ↩︎
+9. 《帕夫努提乌斯》上演时，「众弟子」的对白分派给了数位不同的演员，结果颇有意味：几个轮廓分明的人物竟由此浮现出来。 ↩︎
 
 ===Original===
 10. It has been my duty to preserve this rather tiresome numerical discourse, which no doubt Roswitha introduced to impress the “learned men” to whom she submitted her work, because it throws an interesting light on the studies pursued in such a monastery as Gandersheim in the 10th century. Equivalent modern English terms have been employed where the original, by change of usage, has become misleading. For example, “divisor” and “quotient” have been substituted for “denomination” and “quantity.” ↩︎
 
 ===Chinese===
-10. 保留这段相当累赘的数理议论，是我的职责所在；罗斯维塔写入它，无疑是为了折服她呈送作品的那些「博学之士」，而这段文字恰好生动地映照出 10 世纪甘德斯海姆这类修道院中所研习的学问。凡因用法变迁而已致误解的原始用语，均已改用意义相当的现代英语术语；例如以「divisor」（除数）与「quotient」（商）替换了「denomination」与「quantity」。 ↩︎
+10. 保留这段相当累赘的数理议论，是我的职责所在；罗斯维塔写入它，无疑是为了折服她呈送作品的那些「博学之士」，而这段文字恰好生动地映照出 10 世纪甘德斯海姆这类修道院中所研习的学问。凡因用法变迁而已致误解的原始用语，均已改用意义相当的现代英语术语；例如以「divisor」（除数）与「quotient」（商）替换了「denomination」（名目）与「quantity」（数量）。 ↩︎

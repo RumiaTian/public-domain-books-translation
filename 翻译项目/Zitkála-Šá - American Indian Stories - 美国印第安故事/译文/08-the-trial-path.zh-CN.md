@@ -56,7 +56,7 @@ The voice of the old woman broke. Swaying her stooped shoulders to and fro as sh
 
 「我的两边太阳穴突突地跳，像一对心脏！
 
-「我正听着，一个传令人从我父亲的帐篷前经过。他骑着马，随着小马的步子一颠一颠，大声宣告这些话（听！我如今还听得见！）：『嚯-波！（Ho-po!）全体听着。一件可怕的事做下了。两个朋友——唉，心里的兄弟——吵翻了。如今一个埋在山上，另一个坐在自己屋里，成了人人惧怕的杀人者。』我们首领说：『杀我们族人的，犯的是仇敌之罪。既是仇敌，就必须受审。让死者的父亲挑选用刑或取命的法子。他受了青一块紫一块的痛楚，唯独他能掂量，多大的惩罚才报得了他的冤仇。』就这么定了。
+「我正听着，一个传令人从我父亲的帐篷前经过。他骑着马，随着小马的步子一颠一颠，大声宣告这些话（听！我如今还听得见！）：『嚯-波！（Ho-po!）全体听着。一件可怕的事做下了。两个朋友——唉，心里的兄弟——吵翻了。如今一个埋在山上，另一个坐在自己屋里，成了人人惧怕的杀人者。』我们首领说：『杀我们族人的，犯的是仇敌之罪。既是仇敌，就必须受审。让死者的父亲挑选用刑或取命的法子。他受了锥心刺骨的痛楚，唯独他能掂量，多大的惩罚才报得了他的冤仇。』就这么定了。
 
 ===Original===
 “ ‘Come, everyone, to witness the judgment of a father upon him who was once his son’s best friend. A wild pony is now lassoed. The man-killer must mount and ride the ranting beast. Stand you all in two parallel lines from the centre teepee of the bereaved family to the wigwam opposite in the great outer ring. Between you, in the wide space, is the given trialway. From the outer circle the rider must mount and guide his pony toward the centre teepee. If, having gone the entire distance, the man-killer gains the centre teepee still sitting on the pony’s back, his life is spared and pardon given. But should he fall, then he himself has chosen death.’
@@ -118,7 +118,7 @@ The woman ceased her talking. But only the deep breathing of the girl broke the 
 ===Chinese===
 「孙儿，我心里那些神圣的学问，我几乎从不曾向人吐露。今晚我得说给你一样。你肯定已经到了能懂的年纪。
 
-「我们那位睿智的巫医（medicine man）说，我让奥希耶萨紧跟着它的主人去，是做对了。沿魂路走的旅途上，说不定你祖父会走乏，心里盼着他的小马。那牲口已经上了灵路的羁绊，会被这微妙的念头牵动。主人同牲口，就这样一同走进下一个营地。」
+「我们那位睿智的巫医（medicine man）说，我让奥希耶萨紧跟着它的主人去，是做对了。沿魂路走的旅途上，说不定你祖父会走乏，心里盼着他的小马。那牲口早已踏上了灵路，会被这微妙的念头牵动。主人同牲口，就这样一同走进下一个营地。」
 
 老妇人不再说话了。四下只听得见姑娘深深的呼吸，因为夜风这时已自己哄着自己睡着了。
 

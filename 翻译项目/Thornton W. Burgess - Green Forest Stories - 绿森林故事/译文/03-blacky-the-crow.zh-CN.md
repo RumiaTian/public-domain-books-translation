@@ -9,7 +9,7 @@ Blacky dearly loves company, particularly at night, and about the time jolly, ro
 ===Chinese===
 乌鸦布莱基总是喜欢观察那些不该被他锐利的眼睛看到的东西。结果呢，他惹上了没完没了的麻烦，而这些麻烦本来是可以躲开的。在这一点上，他和他的表弟松鸦萨米简直一模一样。他们两个加在一起，看到了太多不该看的东西，而这些东西他们不看也罢。
 如今当白雪覆盖了绿草地和绿森林，坚冰封住了大河和微笑池塘的时候，乌鸦布莱基要想填饱肚子可真不是一件容易的事。他不得不拼命使出他那双锐利的眼睛，才好不容易找到足够填饱肚子的东西，而且只要是能吞下去的食物，他什么都吃。他常常为了找吃的飞出很远很远，但到了晚上，他总是回到绿森林里同一个地方，和家族中的其他成员一起入睡。
-乌鸦布莱基非常喜欢有人作伴，尤其是在晚上。大约到了快乐、圆滚滚、红彤彤的太阳先生开始想回到紫山后面睡觉的时候，你就会发现布莱基正朝绿森林的某个地方飞去，因为他知道那里有他自己的邻居。彼得兔说那是因为布莱基的良心过意不去，所以不敢独自睡觉，但松鸦快乐杰克说布莱基根本没有良心。你信谁都行，不过我猜他们俩其实谁也不真正了解实情。
+乌鸦布莱基非常喜欢有人作伴，尤其是在晚上。大约到了快乐、圆滚滚、红彤彤的太阳先生开始想回到紫山后面睡觉的时候，你就会发现布莱基正朝绿森林的某个地方飞去，因为他知道那里有他自己的邻居。彼得兔说那是因为布莱基的良心过意不去，所以不敢独自睡觉，但松鼠快乐杰克说布莱基根本没有良心。你信谁都行，不过我猜他们俩其实谁也不真正了解实情。
 ===Original===
 As I have said, Blacky is quite a traveler at this time of year, and sometimes his search for food takes him to out-of-the-way places. One day toward the very last of winter, the notion entered his black head that he would have a look in a certain lonesome corner of the Green Forest where once upon a time Redtail the Hawk had lived. Blacky knew well enough that Redtail wasn't there now; he had gone south in the fall and wouldn't be back until he was sure that Mistress Spring had arrived on the Green Meadows and in the Green Forest.
 Like the black imp he is, Blacky flew over the treetops, his sharp eyes watching for something interesting below. Presently he saw ahead of him the old nest of Redtail. He knew all about that nest. He had visited it before when Redtail was away. Still it might be worth another visit. You never can tell what you may find in old houses. Now, of course, Blacky knew perfectly well that Redtail was miles and miles, hundreds of miles away, and so there was nothing to fear from him. But Blacky learned ever so long ago that there is nothing like making sure that there is no danger. So, instead of flying straight to that old nest, he first flew over the tree so that he could look down into it.
@@ -20,7 +20,7 @@ So he flew away, but he couldn't forget it. He kept thinking of it all day, and 
 正如我所说的，布莱基在每年的这个时候都是个旅行家，有时候为了找吃的，他会跑到很偏僻的地方去。在冬末的某一天，他那黑乎乎的脑袋里忽然冒出一个念头，要去绿森林里一个荒凉的角落看一看，那里很久以前住着红尾鹰。布莱基很清楚红尾鹰现在不在那里——他秋天就南飞了，要等到确信春天女主人已经来到了绿草地和绿森林，他才会回来。
 布莱基就像个小黑精灵一样，飞过树梢，他那双锐利的眼睛不停地扫视着下方，看有什么有趣的东西。不一会儿，他就看见了前方红尾鹰的旧巢。他对那个巢了如指掌。以前红尾鹰不在的时候，他去参观过。不过，再去看看也值得。在老房子里，你永远不知道会发现什么。当然，布莱基心里很清楚红尾鹰现在远在数百英里之外，根本不用怕他。但布莱基很久以前就学到了一个道理：确认没有危险是最保险的。所以，他没有直接飞向那个旧巢，而是先飞到树的上方，好从高处往下看。
 他一眼就看到了什么，让他倒吸一口冷气、不停地眨眼睛。那东西又大又白，看起来——看起来真的非常像一个蛋！你想想，地上还铺着雪呢，粗鲁的北风兄弟和杰克·霜冻连半点要回北方的暗示都没有。在这个季节竟然有人下蛋！布莱基飞到一棵高大的松树上，仔细琢磨这件事。
-"肯定是团小雪球，"他想。"可是如果我这辈子见过蛋的话，那个看起来就像。跳跳蚂蚱啊，要是现在能有个蛋吃该多好啊！"你知道的，布莱基对蛋有一种特别的嗜好。他越想越饿。好几次他差点下定决心飞过去看个究竟，但还是没敢。如果那真是个蛋，那它肯定属于谁，也许还是先弄清楚主人是谁比较好。突然，布莱基甩了甩身子。"我一定是在做梦，"他说。"不可能的，这个季节绝对不可能有蛋，也不可能在那个破旧的巢里！我还是飞走忘掉这件事吧。"
+“肯定是团小雪球，”他想。“可是如果我这辈子见过蛋的话，那个看起来就像。跳跳蚂蚱啊，要是现在能有个蛋吃该多好啊！”你知道的，布莱基对蛋有一种特别的嗜好。他越想越饿。好几次他差点下定决心飞过去看个究竟，但还是没敢。如果那真是个蛋，那它肯定属于谁，也许还是先弄清楚主人是谁比较好。突然，布莱基甩了甩身子。“我一定是在做梦，”他说。“不可能的，这个季节绝对不可能有蛋，也不可能在那个破旧的巢里！我还是飞走忘掉这件事吧。”
 于是他飞走了，但他忘不掉。一整天他都在想这件事，那天晚上睡觉的时候，他下定决心要再去看看那个旧巢。
 
 ## II Blacky Makes Sure / 布莱基去确认
@@ -39,12 +39,12 @@ Sammy looked at him sharply. "You aren't feeling sick, are you, Cousin Blacky?" 
 > 我可以对天发誓我叫了一声又一声，
 > 那确实是我看到的一个新下的蛋。
 
-"你在说什么呀？"松鸦萨米问道，刚好及时赶上来听到了乌鸦布莱基自言自语的最后一句话。
-"哦，没什么，表弟，什么也没有，"布莱基回答说。"我只是在自己跟自己说傻话。"
-萨米锐利地看了他一眼。"你不是不舒服了吧，布莱基表哥？"他问道。"当你开始说新下的蛋的时候，那肯定有什么不对劲了，到处都是雪和冰呢。说傻话都不足以形容了。谁听说过这个季节有新下的蛋这种事？"
-"我猜没有人，"布莱基回答。"我告诉过你我只是在说傻话。你看，我太饿了，就忍不住想如果什么都能得到的话会怎样。这就让我想到了蛋，然后我就试着想象如果突然在眼前看到一个大大的蛋会是什么感觉。我猜我一定是说了些什么。"
-"我猜你一定是说了。现在还不是下蛋的季节，还要很久才到呢。听我的劝，别想那些不可能的事了。我要去布朗农夫的玉米仓。玉米可能比不上蛋，但也很不错，而且很管饱。最好跟我一起去，"萨米说。
-"今天早上就不去了，谢谢你。也许改天吧，"布莱基回答。
+“你在说什么呀？”松鸦萨米问道，刚好及时赶上来听到了乌鸦布莱基自言自语的最后一句话。
+“哦，没什么，表弟，什么也没有，”布莱基回答说。“我只是在自己跟自己说傻话。”
+萨米锐利地看了他一眼。“你不是不舒服了吧，布莱基表哥？”他问道。“当你开始说新下的蛋的时候，那肯定有什么不对劲了，到处都是雪和冰呢。说傻话都不足以形容了。谁听说过这个季节有新下的蛋这种事？”
+“我猜没有人，”布莱基回答。“我告诉过你我只是在说傻话。你看，我太饿了，就忍不住想如果什么都能得到的话会怎样。这就让我想到了蛋，然后我就试着想象如果突然在眼前看到一个大大的蛋会是什么感觉。我猜我一定是说了些什么。”
+“我猜你一定是说了。现在还不是下蛋的季节，还要很久才到呢。听我的劝，别想那些不可能的事了。我要去布朗农夫的玉米仓。玉米可能比不上蛋，但也很不错，而且很管饱。最好跟我一起去，”萨米说。
+“今天早上就不去了，谢谢你。也许改天吧，”布莱基回答。
 ===Original===
 He watched Sammy disappear through the trees. Then he flew to the top of the tallest pine-tree to make sure that no one was about. When he was quite sure that no one was watching him, he spread his wings and headed for the most lonesome corner of the Green Forest.
 "I'm foolish. I know I'm foolish," he muttered. "But I've just got to have another look in that old nest of Redtail the Hawk. I just can't get it out of my head that that was an egg, a great, big, white egg, that I saw there yesterday. It won't do any harm to have another look, anyway."
@@ -53,10 +53,10 @@ Blacky kept right on flying. Somehow he didn't dare stop just then. He was too m
 "Eggs!" he muttered. "Real eggs! Now who under the sun can have moved into Redtail's old house? And what can they mean by laying eggs before Mistress Spring has even sent word that she has started? It's too much for me. It certainly is too much for me."
 ===Chinese===
 他看着萨米消失在树林里。然后他飞到最高那棵松树的顶上，确认四周没有人。当他确信没有人盯着他的时候，他张开翅膀，朝绿森林最荒凉的角落飞去。
-"我很傻。我知道我很傻，"他嘀咕道。"但我必须再去看看红尾鹰那个旧巢。我就是没法不去想那是个蛋——一个大大的、白色的蛋——我昨天在那儿看到的。再去看一眼也没什么坏处吧。"
+“我很傻。我知道我很傻，”他嘀咕道。“但我必须再去看看红尾鹰那个旧巢。我就是没法不去想那是个蛋——一个大大的、白色的蛋——我昨天在那儿看到的。再去看一眼也没什么坏处吧。”
 他径直朝红尾鹰那个破旧大巢所在的树飞去。当他靠近时，他飞得很高，因为布莱基太精明了，绝不会冒任何风险。倒不是他觉得那里会有什么危险——但你永远说不准，走在安全的一边总归是最明智的。当他飞到树顶上方时，他急切地往下看。想象一下他是什么感觉吧——他没有看到一个，而是看到了*两个*白色的东西在那个旧巢里——两个白色的东西，怎么看都像蛋！前一天只有一个，现在有*两个*！这下布莱基心中确定了——它们是蛋！不可能是别的东西。
 布莱基继续飞着。不知为什么，他当时不敢停下来。他太激动了，根本没法冷静思考。他需要时间理清思路。下这些蛋的家伙一定又大又壮。他对此深信不疑。那一定是个比他大得多的家伙，他可不想惹上麻烦，哪怕是为了吃一顿新鲜的蛋也不行。他必须先弄清楚这些蛋属于谁，然后才知道该怎么办。他确信没有别人知道这些蛋的事，而且他知道这些蛋不会跑掉。于是他一直飞着，直到飞到一棵高大的松树那里，可以在那儿安安静静地坐着想事情。
-"蛋！"他嘀咕道。"真正的蛋！到底是谁搬进了红尾鹰的老房子？而且他们怎么在春天女主人连出发的消息都还没传来的时候就下蛋了？这太离谱了。简直太离谱了。"
+“蛋！”他嘀咕道。“真正的蛋！到底是谁搬进了红尾鹰的老房子？而且他们怎么在春天女主人连出发的消息都还没传来的时候就下蛋了？这太离谱了。简直太离谱了。”
 
 ## III Blacky Finds Out Who Owns the Eggs / 布莱基查明蛋的主人
 
@@ -67,9 +67,9 @@ Blacky didn't finish, but there was a hungry look in his eyes that would have to
 "First I'll make sure that the eggs are still there," thought he, and flew high above the tree tops, so that as he passed over the tree in which was the old nest of Redtail the Hawk, he might look down into it. To have seen him, you would never have guessed that he was looking for anything in particular. He seemed to be just flying over on his way to some distant place. If the eggs were still there, he meant to come back and hide in the top of a nearby pine-tree to watch until he was sure that he might safely steal those eggs, or to find out whose they were.
 ===Chinese===
 一个破旧的巢里有两个大大的白蛋，到处都是雪和冰！有谁以前听说过这样的事吗？
-"要不是我亲眼看见，我绝对不会相信，"乌鸦布莱基嘀咕道。"可我不得不信。如果连自己的眼睛都不能相信，那这个世界上就没有什么值得相信的了。我敢肯定，那个旧巢里就有两个蛋。下这些蛋的家伙一定是疯了，竟然在这个季节就开始安家。我必须弄清楚这些蛋是谁的，然后——"
+“要不是我亲眼看见，我绝对不会相信，”乌鸦布莱基嘀咕道。“可我不得不信。如果连自己的眼睛都不能相信，那这个世界上就没有什么值得相信的了。我敢肯定，那个旧巢里就有两个蛋。下这些蛋的家伙一定是疯了，竟然在这个季节就开始安家。我必须弄清楚这些蛋是谁的，然后——”
 布莱基没有把话说完，但他眼中那种饥饿的神情，要是有人在场看到的话，一定会明白他对那些蛋另有打算。但并没有人在场，而且当他再次出发前往绿森林那个荒凉的角落时，他格外小心，确保没有人看到他。
-"我先确认那些蛋还在不在，"他想。于是他飞得很高，越过树梢，这样当他飞过红尾鹰旧巢所在的那棵树时，就可以往下看到巢里的情况。要是有人看到他的样子，绝不会猜到他在找什么特别的东西。他看起来就像是随意飞过，要去某个遥远的地方。如果蛋还在，他打算回来躲在附近一棵松树的顶上，一直监视着，直到确认可以安全地偷走那些蛋，或者弄清楚蛋的主人是谁。
+“我先确认那些蛋还在不在，”他想。于是他飞得很高，越过树梢，这样当他飞过红尾鹰旧巢所在的那棵树时，就可以往下看到巢里的情况。要是有人看到他的样子，绝不会猜到他在找什么特别的东西。他看起来就像是随意飞过，要去某个遥远的地方。如果蛋还在，他打算回来躲在附近一棵松树的顶上，一直监视着，直到确认可以安全地偷走那些蛋，或者弄清楚蛋的主人是谁。
 ===Original===
 Blacky's heart beat fast with excitement as he drew near that old tumbledown nest. Would those two big white eggs be there? Perhaps there would be three! The very thought made him flap his wings a little faster. A few more wing strokes and he would be right over the tree. How he did hope to see those eggs! He could almost see into the nest now. One stroke! Two strokes! Three strokes! Blacky bit his tongue to keep from giving a sharp caw of disappointment and surprise.
 There were no eggs to be seen. No, sir, there wasn't a sign of eggs in that old nest. There wasn't because—why, do you think? There wasn't because Blacky looked straight down on a great mass of feathers which quite covered them from sight, and he didn't have to look twice to know that that great mass of feathers was really a great bird, the bird to whom those eggs belonged.
@@ -79,7 +79,7 @@ Blacky didn't turn to come back as he had planned. He kept right on, just as if 
 当布莱基靠近那个破旧的大巢时，他的心兴奋地怦怦直跳。那两个大白蛋还在吗？也许已经有三个了！光是想想就让他的翅膀扇得更快了。再扇几下翅膀，他就正好在那棵树的上方了。他多么希望能看到那些蛋啊！他现在几乎能看到巢里面了。一下！两下！三下！布莱基咬住舌头，才没发出一声尖锐的、又失望又惊讶的叫声。
 一个蛋也没看到。没错，那个旧巢里连蛋的影子都没有。没有，因为——你猜怎么着？没有是因为布莱基往下看到的是一大团羽毛，把蛋完全遮住了，他只看了一眼就知道那一大团羽毛其实是一只大鸟，那些蛋就是属于这只大鸟的。
 布莱基没有按计划掉头回去。他继续飞着，好像什么也没看见似的，飞行的时候微微颤抖了一下。他想到如果前一天他试图偷那些蛋并且被抓住的话会发生什么，不由得打了个寒颤。
-"谢天谢地，我够聪明，没有动它们，"他说。"真奇怪，我怎么就没想到那些蛋是谁的。我早该想到的，除了猫头鹰胡蒂，谁会想到在这个季节筑巢呢。刚才在巢上的就是胡蒂太太。天哪，她好大！比胡蒂自己还要大！是啊，先生，我昨天没有去偷那些蛋真是走运。很可能胡蒂和胡蒂太太当时就坐在旁边，只不过他们一动不动，我还以为他们是树的一部分呢。布莱基啊布莱基，你最好赶快把那些蛋忘掉。"
+“谢天谢地，我够聪明，没有动它们，”他说。“真奇怪，我怎么就没想到那些蛋是谁的。我早该想到的，除了猫头鹰胡蒂，谁会想到在这个季节筑巢呢。刚才在巢上的就是胡蒂太太。天哪，她好大！比胡蒂自己还要大！是啊，先生，我昨天没有去偷那些蛋真是走运。很可能胡蒂和胡蒂太太当时就坐在旁边，只不过他们一动不动，我还以为他们是树的一部分呢。布莱基啊布莱基，你最好赶快把那些蛋忘掉。”
 
 ## IV The Cunning of Blacky / 布莱基的诡计
 
@@ -107,13 +107,13 @@ Now Blacky the Crow is very, very cunning. He is one of the smartest of all the 
 He thought and he thought and he thought and he thought, and little by little a plan worked out in his little black head. Then he chuckled. He chuckled right out loud, then hurriedly looked around to see if anyone had heard him. No one had, so he chuckled again. He cocked his head on one side and half closed his eyes, as if that plan was something he could see and he was looking at it very hard. Then he cocked his head on the other side and did the same thing.
 ===Chinese===
 乌鸦布莱基是非常非常狡猾的。他是所有会飞的小动物中最聪明的一个。没有人能像乌鸦布莱基那样惹了那么多麻烦还能全身而退。这是因为他善于动用他那个黑脑袋里的智慧。事实上，有些人不太友善地说他把所有空闲时间都花在了策划恶作剧上。他越想那些蛋，就越想要它们，没过多久他就开始琢磨怎么才能不用冒任何风险就把蛋弄到手。
-"我一个人办不到，"他想。"可是如果我告诉别人这个秘密，就得跟他们分蛋。这可不行，我自己想要。是我发现的蛋，理应归我。"他完全忘记或者忽略了那些蛋其实属于胡蒂和胡蒂太太、不属于任何人这个事实。"让我想想，我能怎么办呢？"
+“我一个人办不到，”他想。“可是如果我告诉别人这个秘密，就得跟他们分蛋。这可不行，我自己想要。是我发现的蛋，理应归我。”他完全忘记或者忽略了那些蛋其实属于胡蒂和胡蒂太太、不属于任何人这个事实。“让我想想，我能怎么办呢？”
 他想啊想啊想啊想，一点一点地，一个计划在他那个黑色小脑袋里成形了。然后他咯咯笑了起来。他大声笑出来，然后赶紧四处张望，看有没有人听到。没有人听到，于是他又咯咯笑了。他把脑袋歪向一边，半闭着眼睛，好像那个计划就是一样他能看见的东西，他正在仔细地看着它。然后他又把脑袋歪向另一边，做着同样的事。
 ===Original===
 "It's all right," said he at last. "It'll give my relatives a lot of fun, and of course they will be very grateful to me for that. It won't hurt Hooty or Mrs. Hooty a bit, but it will make them very angry. They have very short tempers, and people with short tempers usually forget everything else when they are angry. We'll pay them a visit while the sun is bright, because then perhaps they cannot see well enough to catch us, and we'll tease them until they lose their tempers and forget all about keeping guard over those eggs. Then I'll slip in and get one and perhaps both of them. Without knowing that they are doing anything of the kind, my friends and relatives will help me to get a good meal. My, how good those eggs will taste!"
 It was a very clever and cunning plan, for Blacky is a very clever and cunning rascal, but of course it didn't deserve success because nothing that means needless worry and trouble for others deserves to succeed.
 ===Chinese===
-"这个办法很好，"他最后说。"这会给我的亲友们带来很多乐趣，他们当然也会为此非常感激我。这不会伤害胡蒂或胡蒂太太一丝一毫，但会让他们非常生气。他们的脾气都很暴躁，脾气暴躁的人一生气就什么都顾不上了。我们趁阳光最亮的时候去拜访他们，因为那时候他们的视力可能不够好，抓不到我们，我们就一直逗他们，直到他们大发脾气，忘记看守那些蛋。然后我就可以溜过去偷一个，说不定还能偷到两个。我的亲友帮了我大忙，自己还不知道呢。天哪，那些蛋该有多好吃啊！"
+“这个办法很好，”他最后说。“这会给我的亲友们带来很多乐趣，他们当然也会为此非常感激我。这不会伤害胡蒂或胡蒂太太一丝一毫，但会让他们非常生气。他们的脾气都很暴躁，脾气暴躁的人一生气就什么都顾不上了。我们趁阳光最亮的时候去拜访他们，因为那时候他们的视力可能不够好，抓不到我们，我们就一直逗他们，直到他们大发脾气，忘记看守那些蛋。然后我就可以溜过去偷一个，说不定还能偷到两个。我的亲友帮了我大忙，自己还不知道呢。天哪，那些蛋该有多好吃啊！”
 这是一个非常聪明狡猾的计划，因为布莱基确实是个又聪明又狡猾的家伙。但这个计划当然不应该成功，因为任何给别人带来不必要的烦恼和麻烦的事情都不值得成功。
 
 ## V Blacky Calls His Friends / 布莱基召集朋友们
@@ -128,14 +128,14 @@ They know that there is mischief afoot, and the Crow family is always ready for 
 Blacky chuckled as he saw them coming. "Come on! Come on! Caw, caw, caw! Hurry up and flap your wings faster. I know where Hooty the Owl is, and we'll have no end of fun with him," he cried.
 "Caw, caw, caw, caw, caw, caw!" shouted all his relatives in great glee. "Where is he? Lead us to him. We'll drive him out of the Green Forest!"
 ===Chinese===
-> 当布莱基"哇、哇、哇、哇"地叫起来，
+> 当布莱基“哇、哇、哇、哇”地叫起来，
 > 好像要把下巴都叫脱了似的，
 > 他的亲友们纷纷赶来，
 > 他带着狡猾的表情等着他们。
 
 他们知道一定有什么恶作剧在酝酿了，而乌鸦家族总是随时准备好搞恶作剧。所以在这个特别的早晨，当他们听到布莱基在绿森林最高大的松树顶上扯着嗓子大叫时，他们都尽可能快地飞了过来，彼此兴奋地喊着，确信一定会有什么好玩的事。
-布莱基看到他们来了，咯咯地笑了。"来吧！来吧！哇、哇、哇！快点，扇快点翅膀。我知道猫头鹰胡蒂在哪里，我们去好好耍耍他，"他喊道。
-"哇、哇、哇、哇、哇、哇！"他的亲友们全都高兴地叫起来。"他在哪里？带我们去找他。我们要把他赶出绿森林！"
+布莱基看到他们来了，咯咯地笑了。“来吧！来吧！哇、哇、哇！快点，扇快点翅膀。我知道猫头鹰胡蒂在哪里，我们去好好耍耍他，”他喊道。
+“哇、哇、哇、哇、哇、哇！”他的亲友们全都高兴地叫起来。“他在哪里？带我们去找他。我们要把他赶出绿森林！”
 ===Original===
 So Blacky led the way over to the most lonesome corner of the Green Forest, straight to the tree in which Hooty the Owl was comfortably sleeping. Blacky had taken pains to slip over early that morning and make sure just where he was. He had discovered Hooty fast asleep, and he knew that he would remain right where he was until dark. You know Hooty's eyes are not meant for much use in bright light, and the brighter the light, the more uncomfortable his eyes feel. Blacky knows this, too, and he had chosen the very brightest part of the morning to call his relatives over to torment poor Hooty. Jolly, round, bright Mr. Sun was shining his very brightest, and the white snow on the ground made it seem brighter still. Even Blacky had to blink, and he knew that poor Hooty would find it harder still.
 But one thing Blacky was very careful not to even hint of, and that was that Mrs. Hooty was right close at hand. Mrs. Hooty is bigger and even more fierce than Hooty, and Blacky didn't want to frighten any of the more timid of his relatives. What he hoped down deep in his crafty heart was that when they got to teasing and tormenting Hooty and making the great racket which he knew they would, Mrs. Hooty would lose her temper and fly over to join Hooty in trying to drive away the black tormentors. Then Blacky would slip over to the nest which she had left unguarded and steal one and perhaps both of the eggs he knew were there.
@@ -172,7 +172,7 @@ Blacky awoke to that fact as he sat in the top of a tall pine-tree silently watc
 ===Chinese===
 但白天他确信无疑。你知道的，他完全忘记了白天的明亮对胡蒂来说，就像夜晚的黑暗对他来说一样不舒服。所以，因为胡蒂只是坐在那里嘶嘶叫、猛咬他的喙，既不去追那些骚扰者也不飞走，布莱基就说他笨。他确信胡蒂现在就会乖乖待在那里，他还希望胡蒂太太会大发脾气，离开她正在孵那两个蛋的巢，飞过来帮胡蒂一起赶走那帮吵闹鬼。
 但胡蒂一点也不笨。一点都不。当他发现布莱基和他的朋友们发现了他时，他立刻想到了胡蒂太太和红尾鹰那个旧巢里两个珍贵的蛋。
-"绝不能让胡蒂太太被打扰，"他想。"这绝对不行。我必须把这些黑流氓引到别处去，让他们发现不了胡蒂太太。我必须这么做。"
+“绝不能让胡蒂太太被打扰，”他想。“这绝对不行。我必须把这些黑流氓引到别处去，让他们发现不了胡蒂太太。我必须这么做。”
 于是他展开宽大的翅膀，在树林间笨拙地飞了一小段路。他没有飞远，因为他一开始飞，除了布莱基之外的那一大群吵闹鬼就都追上来了。因为飞行时他没法使用爪子和喙，他们胆子大了起来，从他背上拔了几根羽毛。所以他只飞了一小段路，飞到一棵茂密的铁杉树上，乌鸦不容易够到他，而且那里的光线也不太刺眼。他在那里休息了几分钟，然后又来了一次。他打算把这些烦人的乌鸦引到绿森林最黑暗的角落——在那里，他能看得更清楚，说不定会有一个粗心大意的家伙靠得太近。不，胡蒂不笨。绝对不笨。
 布莱基坐在一棵高高松树的树梢上静静观察时，才猛然醒悟到这个事实。他能看到胡蒂太太正坐在巢里，随着戏弄胡蒂的那帮家伙的喧闹声越来越远，她把身子挪得更舒服了些，闭上了眼睛。布莱基甚至能想象出她正暗自微笑呢。很显然，她根本没打算去帮胡蒂。他那绝妙的计划落空了，仅仅是因为“笨笨的”胡蒂——其实一点也不笨——在他本该乖乖坐着不动的时候飞走了。这真是太令人恼火了。
 
@@ -204,8 +204,8 @@ At once they all began to fly over the top of the tree where they could look dow
 他的亲友们一个也没有注意到那个巢。他们忙着戏弄胡蒂。这正是布莱基希望的。他不想让他们知道那个巢的事，因为他很自私，想把那些蛋据为己有。但现在他明白，要想让胡蒂太太从蛋上起来，唯一的办法就是去骚扰她，让她发脾气，然后去追那些骚扰者。如果她这样做了，他就有机会溜进去偷到至少一个蛋。
 他决定试一试。
 有那么几分钟，他听着他的亲友们的叫声越来越远，因为胡蒂正把他们往绿森林深处引。然后他张开了嘴。
-"哇、哇、哇、哇！"他尖叫道。"哇、哇、哇、哇！大家快回来！胡蒂太太在这里孵蛋呢！哇、哇、哇、哇！"
-他们一听到这个消息，布莱基所有的亲友都停止了追赶和戏弄胡蒂，以最快的速度往回飞。他们不喜欢胡蒂引他们去的绿森林那片黑暗地带。再说了，他们想看看那个巢。于是他们飞回来了，扯着嗓子大叫，因为他们非常兴奋。他们中有些猫头鹰的巢还从来没见过呢。而且，戏弄胡蒂太太肯定和戏弄胡蒂一样好玩。
+“哇、哇、哇、哇！”他尖叫道。“哇、哇、哇、哇！大家快回来！胡蒂太太在这里孵蛋呢！哇、哇、哇、哇！”
+他们一听到这个消息，布莱基所有的亲友都停止了追赶和戏弄胡蒂，以最快的速度往回飞。他们不喜欢胡蒂引他们去的绿森林那片黑暗地带。再说了，他们想看看那个巢。于是他们飞回来了，扯着嗓子大叫，因为他们非常兴奋。他们中有些乌鸦还从来没见过猫头鹰的巢呢。而且，戏弄胡蒂太太肯定和戏弄胡蒂一样好玩。
 “巢在哪儿呢？”他们尖叫着飞回布莱基身边，而布莱基正大声呱呱叫着，假装万分兴奋。
 “哎呀，”一只乌鸦嚷道，“那是红尾鹰的旧巢嘛。那个巢我清楚得很。”他看着布莱基，仿佛觉得布莱基在拿他们开涮。
 “以前是红尾鹰的，可现在是胡蒂的了。你们要是不信，自个儿瞧瞧去！”布莱基反驳道。
@@ -228,8 +228,8 @@ He didn't finish. Instead, he spread his broad wings and flew back towards the n
 All this time the Crows were having what they called fun with Mrs. Hooty. Nothing is true fun which makes others uncomfortable, but somehow a great many people seem to forget this. So, while Blacky sat watching, his relatives made a tremendous racket around Mrs. Hooty, and the more angry she grew, the more they screamed and called her names and darted down almost in her face, as they pretended that they were going to fight her. They were so busy doing this, and Blacky was so busy watching them, hoping that Mrs. Hooty would leave her nest and give him a chance to steal the eggs he knew were under her, that no one gave Hooty a thought.
 ===Chinese===
 他愤怒地猛咬他的喙，然后咬得更凶了。
-"我猜胡蒂太太完全能照顾好自己，"他嘟囔道。"但她孵蛋的时候不应该被打扰。我不愿意回到那个明亮的阳光下去。它会伤到我的眼睛，我不喜欢，但我猜我必须回去。胡蒂太太需要我的帮助。我宁愿待在这里，但是——"
-他没有说完。取而代之的是，他展开宽大的翅膀，朝巢和胡蒂太太飞了回去。他那对大翅膀不会发出声音，因为它们生来就是让他无声飞行的。"要是让我抓住一个乌鸦！"他自言自语道。"要是让我抓住一个乌鸦，我就——"他没有说出他会做什么，但如果你能近到听到他猛咬喙的声音，你就能猜到后面的话了。
+“我猜胡蒂太太完全能照顾好自己，”他嘟囔道。“但她孵蛋的时候不应该被打扰。我不愿意回到那个明亮的阳光下去。它会伤到我的眼睛，我不喜欢，但我猜我必须回去。胡蒂太太需要我的帮助。我宁愿待在这里，但是——”
+他没有说完。取而代之的是，他展开宽大的翅膀，朝巢和胡蒂太太飞了回去。他那对大翅膀不会发出声音，因为它们生来就是让他无声飞行的。“要是让我抓住一个乌鸦！”他自言自语道。“要是让我抓住一个乌鸦，我就——”他没有说出他会做什么，但如果你能近到听到他猛咬喙的声音，你就能猜到后面的话了。
 这期间，乌鸦们正在拿胡蒂太太寻开心。任何让别人不舒服的事情都不是真正的乐趣，但不知怎么的，许多人似乎忘记了这一点。所以，当布莱基坐在那里观望时，他的亲友们围着胡蒂太太制造着巨大的喧闹，她越是生气，他们就越是尖叫、越是骂她、越是朝她的脸上俯冲下来，假装要和她打架。他们忙得不亦乐乎，布莱基也忙得不亦乐乎地盯着他们，盼望着胡蒂太太会离开她的巢，给他机会偷走他知道就在她身下的蛋，谁也没有想到胡蒂。
 ===Original===
 All of a sudden he was there, right in the tree close to the nest! No one had heard a sound, but there he was, and in the claws of one foot he held the tail feathers of one of Blacky's relatives. It was lucky, very lucky indeed for that one that the sun was in Hooty's eyes and so he had missed his aim. Otherwise there would have been one less Crow.
@@ -245,7 +245,7 @@ Now it is one thing to tease one lone Owl and quite another to tease two togethe
 Then Blacky the Crow did a thing which disappointed scamps often do—began to blame the ones he was trying to wrong because his plans had failed. To have heard him talking to himself, you would have supposed that those eggs really belonged to him and that Hooty and Mrs. Hooty had cheated him out of them. Yes, sir, that is what you would have thought if you could have heard him muttering to himself there in the treetop. In his disappointment over not getting those eggs, he was so sorry for himself that he actually did feel that he was the one wronged—that Hooty and Mrs. Hooty should have let him have those eggs.
 Of course, that was absolute foolishness, but he made himself believe it just the same. At least, he pretended to believe it. And the more he pretended, the angrier he grew. This is often the way with people who try to wrong others. They grow angry with the ones they have tried to wrong. When at last Blacky had to confess to himself that he could think of no other way to get those eggs, he began to wonder if there was some way to make trouble for Hooty and Mrs. Hooty. It was right then that he thought of Farmer Brown's boy.
 ===Chinese===
-"真倒霉！"布莱基一边抱怨，一边飞到他最喜欢的一棵树上想事情。"真倒霉！现在我所有的邻居都知道猫头鹰胡蒂的巢了，迟早他们会发现里面有蛋的。不过有一点，那就是如果我弄不到那些蛋，谁都弄不到。也就是说，我的亲友们弄不到。我已经试了所有能想到的办法，那些蛋还在那里。天哪，天哪，天哪，我现在多想要一个蛋啊！"
+“真倒霉！”布莱基一边抱怨，一边飞到他最喜欢的一棵树上想事情。“真倒霉！现在我所有的邻居都知道猫头鹰胡蒂的巢了，迟早他们会发现里面有蛋的。不过有一点，那就是如果我弄不到那些蛋，谁都弄不到。也就是说，我的亲友们弄不到。我已经试了所有能想到的办法，那些蛋还在那里。天哪，天哪，天哪，我现在多想要一个蛋啊！”
 接着乌鸦布莱基做了一件失望的淘气鬼常做的事——开始埋怨那些他试图加害的对象，因为他的计划失败了。要是听到他自言自语，你会以为那些蛋真的属于他，而胡蒂和胡蒂太太把蛋从他手里骗走了。是的，先生，如果你能听到他在树顶上嘟嘟囔囔的话，你一定会这么想。在弄不到那些蛋的失望中，他太为自己感到难过了，以至于他真的觉得自己才是受了委屈的那个人——胡蒂和胡蒂太太应该把蛋给他才对。
 当然，这完全是无理取闹，但他还是让自己相信了。至少，他假装相信了。而他越是假装，就越生气。这就是那些试图伤害别人的人常常做的事。他们对那些他们试图伤害的人感到愤怒。当布莱基最终不得不对自己承认，他想不出其他办法弄到那些蛋时，他开始琢磨有没有什么办法给胡蒂和胡蒂太太制造麻烦。就在那个时候，他想到了布朗农夫的儿子。
 ===Original===
@@ -258,7 +258,7 @@ So Blacky talked to himself and tried to hush the still, small voice down inside
 布莱基的眼睛一亮。他想起来，很久以前，布朗农夫的儿子曾经热衷于掏鸟巢。布莱基亲眼看到他从布莱基自己的亲属的巢里以及其他许多长羽毛的鸟儿的巢里掏蛋。至于他拿那些蛋干什么，布莱基不知道。现在他也不在乎。如果布朗农夫的儿子碰巧发现了胡蒂的巢，他肯定会拿走那些蛋，那样的话，他——布莱基——就会好受些。他会觉得和胡蒂扯平了。
 他立刻开始想办法把布朗农夫的儿子引到绿森林里胡蒂的巢所在的那个荒凉角落。他确信，一旦到了那里，布朗农夫的儿子就会发现那个巢，然后爬上去，当然就会拿走那些蛋。如果他自己弄不到那些蛋，那退而求其次，看到别人拿走也是好的。
 天哪，天哪，多么可怕的念头啊！恐怕布莱基的心和他的外套一样黑。更糟糕的是，他似乎从他那些邪恶的计划中得到了很多快乐。在他内心深处，他知道那些计划是邪恶的，但他还是试着给自己找借口。
-"猫头鹰胡蒂是个强盗，"他说。"谁都怕他。他靠吃别人为生，据我所知，他对这个世界没有什么好处。他又大又凶，没有人喜欢他。没有他，绿森林会更好。如果那些蛋孵出来，就会有小猫头鹰要喂养，他们会长成像他爸爸妈妈一样又大又凶的猫头鹰。所以如果我给布朗农夫的儿子指那个巢，让他拿走那些蛋，那就是在帮我的邻居们一个忙。"
+“猫头鹰胡蒂是个强盗，”他说。“谁都怕他。他靠吃别人为生，据我所知，他对这个世界没有什么好处。他又大又凶，没有人喜欢他。没有他，绿森林会更好。如果那些蛋孵出来，就会有小猫头鹰要喂养，他们会长成像他爸爸妈妈一样又大又凶的猫头鹰。所以如果我给布朗农夫的儿子指那个巢，让他拿走那些蛋，那就是在帮我的邻居们一个忙。”
 布莱基就这样自言自语，试图压下内心深处那个微弱的声音，那个声音告诉他他正在计划的事情其实是件很可怕的事。他一边等着布朗农夫的儿子，一边这样说着。
 
 ## X Farmer Brown's Boy and Hooty / 布朗农夫的儿子和猫头鹰
@@ -271,8 +271,8 @@ Of course Farmer Brown's boy heard it. He stopped and listened. "Now I wonder wh
 ===Chinese===
 布朗农夫的儿子心血来潮想去绿森林走走。一部分是因为他没有别的事可做，另一部分是因为冬末将近，他想看看那里的情况，看看有没有春天要来的迹象。乌鸦布莱基看到了他正朝这边走来，心里暗暗得意。他已经连续一个星期每天都在等着这件事发生。现在他要告诉布朗农夫的儿子关于猫头鹰胡蒂的那个巢的事。
 他飞到绿森林里胡蒂和胡蒂太太安家的那个荒凉角落，立刻扯着嗓子大叫起来，假装对什么特别兴奋的事激动不已。
-"哇、哇、哇、哇、哇！"布莱基大叫。他所有的亲友一听到声音就赶紧飞过来和他会合。他们知道他正在戏弄胡蒂，也想加入这场热闹。没过多久，绿森林的这个荒凉角落里就响成了一片。
-布朗农夫的儿子当然听到了。他停下脚步听着。"我倒要看看布莱基和他的朋友们这次发现了什么，"他说。"每次他们闹成这样，那里通常都有什么好看的。我过去看看吧。"
+“哇、哇、哇、哇、哇！”布莱基大叫。他所有的亲友一听到声音就赶紧飞过来和他会合。他们知道他正在戏弄胡蒂，也想加入这场热闹。没过多久，绿森林的这个荒凉角落里就响成了一片。
+布朗农夫的儿子当然听到了。他停下脚步听着。“我倒要看看布莱基和他的朋友们这次发现了什么，”他说。“每次他们闹成这样，那里通常都有什么好看的。我过去看看吧。”
 ===Original===
 So he turned in the direction of the lonesome corner of the Green Forest, and as he drew near, he moved very carefully, so as to see all that he could without frightening the Crows. He knew that as soon as they saw him, they would fly away, and that might alarm the one they were tormenting, for he knew enough of Crow ways to know that when they were making such a noise as they were now making, they were plaguing someone.
 Blacky was the first to see him because he was watching for him. But he didn't say anything until Farmer Brown's boy was so near that he couldn't help but see that nest and Hooty himself, sitting up very straight and snapping his bill angrily at his tormentors. Then Blacky gave the alarm, and at once all the Crows rose in the air and headed for the Green Meadows, cawing at the top of their lungs. Blacky went with them a little way. The first chance he got he dropped out of the flock and silently flew back to a place where he could see all that might happen at the nest of Hooty the Owl.
@@ -286,10 +286,10 @@ He walked in a circle around the tree, looking up. Suddenly he gave a little sta
 于是他朝绿森林的荒凉角落走去。越走越近的时候，他放轻了脚步，以便在不惊动乌鸦的情况下看到尽可能多的情况。他知道乌鸦们一看到他就会飞走，而这可能会惊扰到他们正在骚扰的那只鸟，因为他对乌鸦的习性有足够的了解——他们发出现在这样的大吵声时，一定是在骚扰谁。
 布莱基第一个发现了他，因为他一直在留意他。但他什么也没说，直到布朗农夫的儿子近到不可能看不见那个巢和胡蒂本人——胡蒂正端端正正地坐着，愤怒地朝他的骚扰者猛咬着喙。然后布莱基发出了警报，所有的乌鸦立刻腾空而起，朝绿草地飞去，扯着嗓子大叫。布莱基跟着飞了一小段路。他一找到机会就悄悄离开了鸟群，无声无息地飞回到一个可以看清猫头鹰胡蒂巢边一切动静的地方。
 当布朗农夫的儿子第一次看到那个巢，又看到乌鸦们朝它俯冲下来、表现得那么兴奋时，他很纳闷。
-"那是红尾鹰的旧巢，"他想。"我是去年春天发现的。现在那里有什么东西能让这些乌鸦这么激动？"
-然后他看到了猫头鹰胡蒂。"哈，原来是这么回事！"他大声说。"那些淘气鬼发现了胡蒂，一直在戏弄他取乐。我想知道他在那里做什么。"
+“那是红尾鹰的旧巢，”他想。“我是去年春天发现的。现在那里有什么东西能让这些乌鸦这么激动？”
+然后他看到了猫头鹰胡蒂。“哈，原来是这么回事！”他大声说。“那些淘气鬼发现了胡蒂，一直在戏弄他取乐。我想知道他在那里做什么。”
 他不再躲藏，而是径直走到树下，一直抬头看着。胡蒂看到了他，但没有飞走，而是像对付乌鸦一样猛咬着他的喙，还发出嘶嘶声。
-"真有意思，"布朗农夫的儿子想。"如果我不知道那是红尾鹰的旧巢，如果现在不是冬末，我就会以为那是胡蒂的巢了。"
+“真有意思，”布朗农夫的儿子想。“如果我不知道那是红尾鹰的旧巢，如果现在不是冬末，我就会以为那是胡蒂的巢了。”
 他绕着树走了一圈，一直抬头看。突然他微微一惊。那是不是有个尾巴从巢边伸出来了？他找了一根棍子扔了上去。棍子打中了巢底，一只大鸟飞了出来。是胡蒂太太！乌鸦布莱基咯咯笑了。
 
 ## XI Farmer Brown's Boy Is Tempted / 布朗农夫的儿子受到了诱惑
@@ -310,8 +310,8 @@ But it was hard for Farmer Brown's boy to believe that. Why, spring had not come
 > 这会帮助你抵挡诱惑。
 
 当你发现一只鸟蹲在巢上时，那几乎可以肯定地说明巢里有值得一看的东西。那说明那只鸟已经安了家。所以当布朗农夫的儿子发现胡蒂太太紧紧地蹲在绿森林最荒凉角落里红尾鹰的旧巢上时，他明白了这意味着什么。也许我应该说，他明白了那应该意味着什么。那应该意味着巢里有蛋。
-但布朗农夫的儿子很难相信这一点。为什么呢，春天还没有来呢！地上还有雪，微笑池塘还结着冰呢。谁听说过这个季节鸟儿筑巢的？布朗农夫肯定没听说过。然而猫头鹰胡蒂和胡蒂太太的行为举止，完完全全就像那些有了蛋、担心会出什么事的鸟儿一样。这非常令人费解。
-"那个巢是红尾鹰建的，甚至都没有修缮过，"布朗农夫的儿子盯着巢嘟囔道。"如果胡蒂和他的妻子把它当成了家，那他们可真是糟糕透顶的管家。如果胡蒂太太在这个季节下了蛋，那她一定是疯了。我猜弄清楚的唯一办法就是爬上去看看。这看起来很傻，但我还是要做。那些猫头鹰看起来确实非常担心什么，我要弄清楚是什么。"
+但布朗农夫的儿子很难相信这一点。为什么呢，春天还没有来呢！地上还有雪，微笑池塘还结着冰呢。谁听说过这个季节鸟儿筑巢的？布朗农夫的儿子肯定没听说过。然而猫头鹰胡蒂和胡蒂太太的行为举止，完完全全就像那些有了蛋、担心会出什么事的鸟儿一样。这非常令人费解。
+“那个巢是红尾鹰建的，甚至都没有修缮过，”布朗农夫的儿子盯着巢嘟囔道。“如果胡蒂和他的妻子把它当成了家，那他们可真是糟糕透顶的管家。如果胡蒂太太在这个季节下了蛋，那她一定是疯了。我猜弄清楚的唯一办法就是爬上去看看。这看起来很傻，但我还是要做。那些猫头鹰看起来确实非常担心什么，我要弄清楚是什么。”
 ===Original===
 He looked at Hooty and Mrs. Hooty, at their hooked bills and great claws, and decided that he would take a stout stick along with him. He had no desire to feel these great claws. When he had found a stick to suit him, he began to climb the tree. Hooty and Mrs. Hooty snapped their bills and hissed fiercely. They drew nearer. Farmer Brown's boy kept a watchful eye on them. They looked so big and fierce that he was almost tempted to give up and leave them in peace. But he just *had* to find out if there was anything in that nest, so he kept on. As he drew near it, Mrs. Hooty swooped very near to him, and the snap of her bill made an ugly sound. He held his stick ready to strike and kept on.
 The nest was simply a great platform of sticks. When Farmer Brown's boy reached it, he found that he could not get where he could look into it, so he reached over and felt inside. Almost at once his fingers touched something that made him tingle all over. It was an egg, a great big egg! There was no doubt about it. It was just as hard for him to believe as it had been for Blacky the Crow to believe, when he first saw those eggs. Farmer Brown's boy's fingers closed over that egg and took it out of the nest. Mrs. Hooty swooped very close, and Farmer Brown's boy nearly dropped the egg as he struck at her with his stick. Then Mrs. Hooty and Hooty seemed to lose courage and withdrew to a tree near by, where they snapped their bills and hissed.
@@ -325,9 +325,9 @@ Once more he felt in the nest and found there was another egg there. "I'll take 
 Just at that very minute he remembered something. He remembered that he had stopped collecting eggs. He remembered that he had resolved never to take another bird's egg.
 "But this is different," whispered the tempter. "This isn't like taking the eggs of the little song birds."
 ===Chinese===
-他又伸手到巢里摸了摸，发现还有一个蛋。"两个我都拿走，"他说。"这是我第一次找到胡蒂的巢，也许再也找不到了。天哪，真高兴我过来查看那些乌鸦在闹什么。我想知道我能不能把这些蛋拿下去而不把它们弄碎。"
+他又伸手到巢里摸了摸，发现还有一个蛋。“两个我都拿走，”他说。“这是我第一次找到胡蒂的巢，也许再也找不到了。天哪，真高兴我过来查看那些乌鸦在闹什么。我想知道我能不能把这些蛋拿下去而不把它们弄碎。”
 就在那一刻，他想起了什么。他想起了他已经不再收集鸟蛋了。他想起他曾发誓再也不偷鸟蛋了。
-"但这次不一样，"诱惑者低声说。"这和偷小鸟的蛋不同。"
+“但这次不一样，”诱惑者低声说。“这和偷小鸟的蛋不同。”
 
 ## XII A Treetop Battle / 树梢上的战斗
 
@@ -344,7 +344,7 @@ But never before had he found a nest of Hooty the Owl. Those two big eggs would 
 
 这中间没有任何折中可言。一件事要么是对的，要么是错的，就这么简单。但大多数人很难看到这一点，特别是当他们非常想做一件内心深处那个微弱的声音告诉他们不对的事情时。他们会试图折中。折中就是不完全做这件事，也不完全不做，而是两样都做一点。但你不能在对与错之间折中。这是一件奇怪的事，但一半的对永远不如完全的对，而一半的错往往——非常往往——和完全的错一样糟糕。
 布朗农夫的儿子在绿森林荒凉角落里猫头鹰胡蒂巢边的树上，正在打一场仗。不，他不是在和胡蒂或胡蒂太太打架。他是在自己内心深处打一场仗。这是一场对与错之间的仗。很久以前，他曾经对收集鸟蛋乐此不疲，想看看自己能收集到多少种。后来当他更多地了解了森林和草地上的小动物们之后，他意识到偷鸟蛋是非常非常错误的，于是他停止了偷蛋行为。他宣布再也不会偷鸟的蛋了。
-但他以前从来没有找到过猫头鹰胡蒂的巢。那两个大蛋会让他的收藏增色不少。"拿走它们，"内心的一个小声音说。"胡蒂是个强盗。拿走它们等于帮了其他鸟儿一个忙。"
+但他以前从来没有找到过猫头鹰胡蒂的巢。那两个大蛋会让他的收藏增色不少。“拿走它们，”内心的一个小声音说。“胡蒂是个强盗。拿走它们等于帮了其他鸟儿一个忙。”
 ===Original===
 "Don't do it," said another little voice. "Hooty may be a robber, but he has a place in the Green Forest, or Old Mother Nature never would have put him here. It is just as much stealing to take his eggs as to take the eggs of any other bird. He has just as much right to them as Jenny Wren has to hers."
 "Take one and leave one," said the first voice.
@@ -357,15 +357,15 @@ Slowly Farmer Brown's boy reached over the edge of the nest and put back the egg
 "I'm glad I didn't take 'em," said Farmer Brown's boy. "Yes, sir, I'm glad I didn't take 'em."
 As he turned back toward home, he saw Blacky the Crow flying over the Green Forest, and little did he guess how he had upset Blacky's plans.
 ===Chinese===
-"别这么做，"另一个小声音说。"胡蒂也许是个强盗，但他在绿森林里有他的一席之地，否则大自然老妈妈不会把他放在这里。偷他的蛋和偷任何其他鸟的蛋一样，都是偷窃。他对那些蛋的权利和珍妮鹪鹩对她的蛋的权利一样大。"
-"拿一个留一个，"第一个声音说。
-"那和拿走两个一样是偷窃，"第二个声音说。"而且，你会违背自己的诺言。你说过你再也不会偷鸟蛋了。"
-"我没有对别人许诺，只对自己许了诺，"布朗农夫的儿子大声声明道。一听到他的声音，坐在旁边树上的胡蒂和胡蒂太太咬着喙嘶嘶叫得更凶了。
-"对自己的诺言应该和对别人的诺言一样管用。胡蒂朝你嘶嘶叫，我一点都不觉得奇怪，"好的小声音说。
-"想想那些蛋放在你的收藏里会多好看，想想你向那些从来没有找到过胡蒂巢的同伴展示时会多自豪，"第一个小声音说。
-"再想想你每次看到它们时会觉得自己多卑鄙、多渺小、多低劣，"好的小声音补充说。"如果你让它们孵化出来，然后看着小猫头鹰长大，了解它们的一切习性，你会获得更大的乐趣。想想看，胡蒂多么坚强勇敢，在这个季节就开始安家；胡蒂太太多么了不起，能让这些蛋保持温暖，在它们孵化后照顾小猫头鹰，而其他鸟儿连巢都还没有开始建呢。再说了，错就是错，对就是对，永远如此。"
+“别这么做，”另一个小声音说。“胡蒂也许是个强盗，但他在绿森林里有他的一席之地，否则大自然老妈妈不会把他放在这里。偷他的蛋和偷任何其他鸟的蛋一样，都是偷窃。他对那些蛋的权利和珍妮鹪鹩对她的蛋的权利一样大。”
+“拿一个留一个，”第一个声音说。
+“那和拿走两个一样是偷窃，”第二个声音说。“而且，你会违背自己的诺言。你说过你再也不会偷鸟蛋了。”
+“我没有对别人许诺，只对自己许了诺，”布朗农夫的儿子大声声明道。一听到他的声音，坐在旁边树上的胡蒂和胡蒂太太咬着喙嘶嘶叫得更凶了。
+“对自己的诺言应该和对别人的诺言一样管用。胡蒂朝你嘶嘶叫，我一点都不觉得奇怪，”好的小声音说。
+“想想那些蛋放在你的收藏里会多好看，想想你向那些从来没有找到过胡蒂巢的同伴展示时会多自豪，”第一个小声音说。
+“再想想你每次看到它们时会觉得自己多卑鄙、多渺小、多低劣，”好的小声音补充说。“如果你让它们孵化出来，然后看着小猫头鹰长大，了解它们的一切习性，你会获得更大的乐趣。想想看，胡蒂多么坚强勇敢，在这个季节就开始安家；胡蒂太太多么了不起，能让这些蛋保持温暖，在它们孵化后照顾小猫头鹰，而其他鸟儿连巢都还没有开始建呢。再说了，错就是错，对就是对，永远如此。”
 布朗农夫的儿子慢慢地把手伸过巢边，把蛋放了回去。然后他开始爬下树。到了地面后，他走开一段距离，观察着。几乎就在同时，胡蒂太太飞回了巢上，安顿在蛋上，胡蒂则在旁边站岗。
-"幸好我没有拿走它们，"布朗农夫的儿子说。"是啊，先生，幸好我没有拿走它们。"
+“幸好我没有拿走它们，”布朗农夫的儿子说。“是啊，先生，幸好我没有拿走它们。”
 当他转身朝家走时，他看到乌鸦布莱基正飞过绿森林，他万万没有想到自己刚刚打乱了布莱基的计划。
 
 ## XIII Blacky Has a Change of Heart / 布莱基回心转意
@@ -384,8 +384,8 @@ The longer he thought, the meaner his action in calling Farmer Brown's boy looke
 At last Blacky threw up his head and chuckled, and this time his chuckle was good to hear. "I'm glad that Farmer Brown's boy didn't take those eggs," said he right out loud. "Yes, sir, I'm glad. I'll never do such a thing as that again. I'm ashamed of what I did; yet I'm glad I did it. I'm glad because I've learned some things. I've learned that Farmer Brown's boy isn't as much to be feared as he used to be. I've learned that Hooty isn't as stupid as I thought he was. I've learned that while it may be all right for us people of the Green Forest to try to outwit each other we ought to protect each other against common dangers. And I've learned something I didn't know before, and that is that Hooty the Owl is the very first of us to set up housekeeping. Now I think I'll go hunt for an honest meal." And he did.
 ===Chinese===
 他想得越久，他引布朗农夫的儿子来这件事就越显得卑鄙。自己去偷那些蛋是一回事，让一个胡蒂完全无法反抗的人去偷，那就是另一回事了。
-"如果不是胡蒂而是别的什么鸟，你一定会尽力阻止布朗农夫的儿子过来的，"内心的那个小声音说。布莱基低下了头。他知道这是事实。不止一次，事实上是很多次，当布朗农夫的儿子在寻找其他鸟的巢时，他曾警告过那些长羽毛的邻居们，还帮忙把布朗农夫的儿子引开。
-最后，布莱基抬起头来笑了，这一次他的笑声听起来很好听。"我很高兴布朗农夫的儿子没有拿走那些蛋，"他大声说。"是啊，先生，我很高兴。我再也不会做那样的事了。我为自己做过的事感到羞愧；但我又很高兴我做了。我很高兴，因为我学到了一些东西。我学到了布朗农夫的儿子不像以前那样可怕了。我学到了胡蒂不像我以前想的那么笨。我学到了虽然我们绿森林的居民之间互相斗智斗勇是没关系的，但面对共同的危险时我们应该互相保护。我还学到了以前不知道的事，那就是猫头鹰胡蒂是我们当中第一个安家的。现在我想去找一顿诚实的饭吃。"他确实去了。
+“如果不是胡蒂而是别的什么鸟，你一定会尽力阻止布朗农夫的儿子过来的，”内心的那个小声音说。布莱基低下了头。他知道这是事实。不止一次，事实上是很多次，当布朗农夫的儿子在寻找其他鸟的巢时，他曾警告过那些长羽毛的邻居们，还帮忙把布朗农夫的儿子引开。
+最后，布莱基抬起头来笑了，这一次他的笑声听起来很好听。“我很高兴布朗农夫的儿子没有拿走那些蛋，”他大声说。“是啊，先生，我很高兴。我再也不会做那样的事了。我为自己做过的事感到羞愧；但我又很高兴我做了。我很高兴，因为我学到了一些东西。我学到了布朗农夫的儿子不像以前那样可怕了。我学到了胡蒂不像我以前想的那么笨。我学到了虽然我们绿森林的居民之间互相斗智斗勇是没关系的，但面对共同的危险时我们应该互相保护。我还学到了以前不知道的事，那就是猫头鹰胡蒂是我们当中第一个安家的。现在我想去找一顿诚实的饭吃。”他确实去了。
 
 ## XIV Blacky Makes a Call / 布莱基的一次拜访
 
@@ -403,10 +403,10 @@ Mrs. Quack nodded proudly. "They are," said she.
 > 你这是在暴露自己的无知。
 > —— 乌鸦布莱基
 
-"哇、哇、哇、哇。"根本不用看就知道是谁在叫。彼得兔不用看就知道。鸭太太不用看就知道。不过，他们两个还是抬头看了。乌鸦布莱基刚刚落在一棵高大的树顶上。"哇、哇、哇、哇，"他又叫了一遍，低头看着彼得和鸭太太、鸭先生和六只小鸭子。"希望我没有打断你们的悄悄话。"
-"完全没有，"彼得急忙说。"鸭太太刚才正在告诉我，在遥远的北方养育一窝小鸭子的艰辛和危险。你怎么知道鸭子们到了？"
-布莱基沙哑地笑了。"我不知道，"他说。"我只是觉得河狸帕迪的池塘这边可能有什么我不知道的事情发生，所以过来瞧瞧。鸭先生，你和鸭太太今年秋天看起来真是精神抖擞。还有那些漂亮的小鸭子们，你该不会告诉我说他们就是你们的孩子吧！"
-鸭太太骄傲地点了点头。"是的，"她说。
+“哇、哇、哇、哇。”根本不用看就知道是谁在叫。彼得兔不用看就知道。鸭太太不用看就知道。不过，他们两个还是抬头看了。乌鸦布莱基刚刚落在一棵高大的树顶上。“哇、哇、哇、哇，”他又叫了一遍，低头看着彼得和鸭太太、鸭先生和六只小鸭子。“希望我没有打断你们的悄悄话。”
+“完全没有，”彼得急忙说。“鸭太太刚才正在告诉我，在遥远的北方养育一窝小鸭子的艰辛和危险。你怎么知道鸭子们到了？”
+布莱基沙哑地笑了。“我不知道，”他说。“我只是觉得河狸帕迪的池塘这边可能有什么我不知道的事情发生，所以过来瞧瞧。鸭先生，你和鸭太太今年秋天看起来真是精神抖擞。还有那些漂亮的小鸭子们，你该不会告诉我说他们就是你们的孩子吧！”
+鸭太太骄傲地点了点头。“是的，”她说。
 ===Original===
 "You don't say so!" exclaimed Blacky, as if he were very much surprised, when all the time he wasn't surprised at all. "They are a credit to their parents. Yes, indeed, they are a credit to their parents. Never have I seen finer young Ducks in all my life. How glad the hunters with terrible guns will be to see them."
 Mrs. Quack shivered at that, and Blacky saw it. He chuckled softly. You know he dearly loves to make others uncomfortable. "I saw three hunters over on the edge of the Big River early this very morning," said he.
@@ -424,21 +424,21 @@ Mrs. Quack looked more anxious than ever. Blacky's sharp eyes noted this.
 "And now he is their best friend," spoke up Peter.
 Blacky nodded. "Right, Peter," said he. "That is why the Quacks are safe here and will be as long as they stay."
 ===Chinese===
-"真的吗！"布莱基惊叫道，好像非常惊讶，其实他一点都不惊讶。"他们是父母的骄傲。是的，真的，他们给父母长脸了。我这辈子从来没见过这么漂亮的小鸭子。那些拿着可怕枪支的猎人看到了他们该有多高兴啊。"
-鸭太太一听这话打了个寒颤，布莱基看到了。他轻轻地笑了。你知道他特别喜欢让别人不自在。"今天一大早，我看到大河边上来了三个猎人，"他说。
+“真的吗！”布莱基惊叫道，好像非常惊讶，其实他一点都不惊讶。“他们是父母的骄傲。是的，真的，他们给父母长脸了。我这辈子从来没见过这么漂亮的小鸭子。那些拿着可怕枪支的猎人看到了他们该有多高兴啊。”
+鸭太太一听这话打了个寒颤，布莱基看到了。他轻轻地笑了。你知道他特别喜欢让别人不自在。“今天一大早，我看到大河边上来了三个猎人，”他说。
 鸭太太看起来比刚才更加焦虑了。布莱基锐利的眼睛注意到了这一点。
-"所以我才来这里，"他和善地补充道。"我想给你们报个信。"
-"但你不知道鸭子们在这里呀！"彼得插嘴说。
-"没错，彼得，没错，"布莱基回答，眼睛闪烁着。"但我猜他们可能在。我听到一个传言说，今年秋天往南飞的鸟比往年早，所以我知道我随时都可能在这里找到鸭先生和鸭太太。鸭太太，这是真的吗——我们即将迎来一个漫长、艰难、寒冷的冬天？"
-"遥远的北方是这么说的，"鸭太太回答。"而且杰克·霜冻确实比往年更早南下了。所以我们现在才会在这里。但是大河边那些猎人，你觉得他们会到这边来吗？"鸭太太的声音中带着焦虑。
-"不会，"布莱基立刻回答。"布朗农夫的儿子不会让他们来的。我知道。我一直在注意他，他也一直在留意那些猎人。只要你们待在这里，就是安全的。如果所有的两脚动物都像布朗农夫的儿子那样，这个世界该多美好啊。"
-"可不是嘛！"彼得叫道。然后他又加了一句，"我希望他们都是。"
-"你的希望还不到我的一半，"鸭太太说。
-"不过我记得他以前也拿着可怕的枪打猎，和最坏的人一样坏，"布莱基说。
-"是什么改变了他？"鸭太太问道，看起来很感兴趣。
-"就是真正认识了绿森林和绿草地的一些小动物，"布莱基回答。"他发现他们愿意和他做朋友，其中一些人确实是他最好的朋友。"
-"而现在他是他们最好的朋友了，"彼得插嘴说。
-布莱基点点头。"说得对，彼得，"他说。"这就是鸭子们在这里很安全的原因，只要他们待下去就会一直安全。
+“所以我才来这里，”他和善地补充道。“我想给你们报个信。”
+“但你不知道鸭子们在这里呀！”彼得插嘴说。
+“没错，彼得，没错，”布莱基回答，眼睛闪烁着。“但我猜他们可能在。我听到一个传言说，今年秋天往南飞的鸟比往年早，所以我知道我随时都可能在这里找到鸭先生和鸭太太。鸭太太，这是真的吗——我们即将迎来一个漫长、艰难、寒冷的冬天？”
+“遥远的北方是这么说的，”鸭太太回答。“而且杰克·霜冻确实比往年更早南下了。所以我们现在才会在这里。但是大河边那些猎人，你觉得他们会到这边来吗？”鸭太太的声音中带着焦虑。
+“不会，”布莱基立刻回答。“布朗农夫的儿子不会让他们来的。我知道。我一直在注意他，他也一直在留意那些猎人。只要你们待在这里，就是安全的。如果所有的两脚动物都像布朗农夫的儿子那样，这个世界该多美好啊。”
+“可不是嘛！”彼得叫道。然后他又加了一句，“我希望他们都是。”
+“你的希望还不到我的一半，”鸭太太说。
+“不过我记得他以前也拿着可怕的枪打猎，和最坏的人一样坏，”布莱基说。
+“是什么改变了他？”鸭太太问道，看起来很感兴趣。
+“就是真正认识了绿森林和绿草地的一些小动物，”布莱基回答。“他发现他们愿意和他做朋友，其中一些人确实是他最好的朋友。”
+“而现在他是他们最好的朋友了，”彼得插嘴说。
+布莱基点点头。“说得对，彼得，”他说。“这就是鸭子们在这里很安全的原因，只要他们待下去就会一直安全。”
 
 ## XV Blacky Does a Little Looking About / 布莱基四处观察
 
@@ -463,10 +463,10 @@ So after warning the Quacks to remain in the pond of Paddy the Beaver if they wo
 > —— 乌鸦布莱基
 
 乌鸦布莱基是一个精明的家伙。他是绿森林和绿草地上所有小动物中最聪明、最精明的一个。每个人都知道这一点。正因如此，尽管他有那些淘气的做派，所有的邻居对他都非常尊重。
-当然，布莱基注意到了约翰尼花栗鼠把房子挖得比往常更深了，还把自己吃得比以前更胖了。他也注意到杰瑞麝鼠把房子的墙壁做得比往年更厚了，河狸帕迪也在对自己的房子做同样的事。你知道的，乌鸦布莱基的锐利眼睛几乎什么都逃不过。
-他猜到了这些事意味着什么。"他们认为我们将迎来一个漫长、艰难、寒冷的冬天，"布莱基自言自语。"也许他们知道，但我自己也想看到一些迹象。他们可能只是在猜测。谁都会猜测，一个猜测和另一个猜测一样没谱。"
+当然，布莱基注意到了旱獭约翰尼把房子挖得比往常更深了，还把自己吃得比以前更胖了。他也注意到麝鼠杰瑞把房子的墙壁做得比往年更厚了，河狸帕迪也在对自己的房子做同样的事。你知道的，乌鸦布莱基的锐利眼睛几乎什么都逃不过。
+他猜到了这些事意味着什么。“他们认为我们将迎来一个漫长、艰难、寒冷的冬天，”布莱基自言自语。“也许他们知道，但我自己也想看到一些迹象。他们可能只是在猜测。谁都会猜测，一个猜测和另一个猜测一样没谱。”
 然后他在河狸帕迪的池塘里发现了绿头鸭鸭先生、鸭太太和他们的孩子们，想起他们从来没有在秋天这么早的时候就从遥远的北方老家南飞。鸭太太解释说杰克·霜冻已经提前南下了，所以他们也提早出发，以便走在霜冻前面。
-"看起来这个漫长、艰难、寒冷的冬天的想法可能有些道理，"布莱基想。"但也许鸭子们也只是在猜测。我不会比相信约翰尼花栗鼠或杰瑞麝鼠或河狸帕迪更相信他们的话。我自己去观察一下。"
+“看起来这个漫长、艰难、寒冷的冬天的想法可能有些道理，”布莱基想。“但也许鸭子们也只是在猜测。我不会比相信旱獭约翰尼或麝鼠杰瑞或河狸帕迪更相信他们的话。我自己去观察一下。”
 于是他提醒鸭子们如果想安全就待在河狸帕迪的池塘里，然后向他们道别飞走了。他径直朝绿草地和布朗农夫的玉米地飞去。来点黄玉米当早餐也不错。
 ===Original===
 When he reached the cornfield, Blacky perched on top of a shock of corn, for it already had been cut and put in shocks in readiness to be carted up to Farmer Brown's barn. For a few minutes he sat there silent and motionless, but all the time his sharp eyes were making sure that no enemy was hiding behind one of those brown shocks. When he was quite certain that things were as safe as they seemed, he picked out a plump ear of corn and began to tear open the husks, so as to get at the yellow grains.
@@ -475,9 +475,9 @@ Then, as a sudden thought popped into his black head, he left that ear and went 
 "Huh, they are all alike," said he. Then he looked thoughtful and for a few minutes sat perfectly still like a black statue. "They are right," said he at last. "Yes, sir, they are right." Of course he meant Johnny Chuck and Jerry Muskrat and Paddy the Beaver and the Quacks. "I don't know how they know it, but they are right; we are going to have a long, hard, cold winter. I know it myself now. I've found a sign. Old Mother Nature has wrapped this corn in extra thick husks, and of course she has done it to protect it. She doesn't do things without a reason. We are going to have a cold winter, or my name isn't Blacky the Crow."
 ===Chinese===
 到了玉米地，布莱基停在一捆玉米顶上——玉米已经收割了，捆成了捆，等着运到布朗农夫的谷仓去。他在那里静静地坐了几分钟，一动不动，但他锐利的眼睛一直在确认没有敌人躲在那些棕色的玉米捆后面。当他完全确定一切看起来确实安全后，他挑了一个饱满的玉米棒，开始撕开外面的苞叶，好够到里面的黄色玉米粒。
-"我觉得这些苞叶异常地厚，"布莱基一边用结实的喙撕扯苞叶，一边嘀咕道。"不记得以前见过这么厚的。不知道是不是只有这一个棒是这样。"
+“我觉得这些苞叶异常地厚，”布莱基一边用结实的喙撕扯苞叶，一边嘀咕道。“不记得以前见过这么厚的。不知道是不是只有这一个棒是这样。”
 然后，一个念头突然钻进他黑色的脑袋，他离开了那个玉米棒，去试另一个。这个的苞叶和第一个一样厚。他又飞到另一捆玉米上，发现那里的苞叶也一样。他试了第三捆，结果还是一样。
-"哼，全都一样，"他说。然后他若有所思地坐了几分钟，像一尊黑色雕像一样一动不动。"他们说得对，"他最后说。"是啊，先生，他们说得对。"他说的当然是约翰尼花栗鼠、杰瑞麝鼠、河狸帕迪和鸭子们。"我不知道他们怎么知道的，但他们是对的；我们将迎来一个漫长、艰难、寒冷的冬天。我现在自己也知道了。我找到了一个迹象。大自然老妈妈把这些玉米裹在特别厚的苞叶里，当然是为了保护它们。她做任何事都是有原因的。我们将迎来一个寒冷的冬天，否则我就不叫乌鸦布莱基。"
+“哼，全都一样，”他说。然后他若有所思地坐了几分钟，像一尊黑色雕像一样一动不动。“他们说得对，”他最后说。“是啊，先生，他们说得对。”他说的当然是旱獭约翰尼、麝鼠杰瑞、河狸帕迪和鸭子们。“我不知道他们怎么知道的，但他们是对的；我们将迎来一个漫长、艰难、寒冷的冬天。我现在自己也知道了。我找到了一个迹象。大自然老妈妈把这些玉米裹在特别厚的苞叶里，当然是为了保护它们。她做任何事都是有原因的。我们将迎来一个寒冷的冬天，否则我就不叫乌鸦布莱基。”
 
 ## XVI Blacky Finds Other Signs / 布莱基发现更多迹象
 
@@ -507,7 +507,7 @@ Blacky chuckled. He knew what Danny meant. When Blacky goes looking for Danny Me
 > 再添印证铁证始坚实。
 > —— 乌鸦布莱基
 
-在发现大自然老妈妈把所有的玉米穗都裹上了格外厚实的包叶之后，布莱基心里深信不疑，旱獭约翰尼、麝鼠杰里、海狸帕迪以及野鸭一家所预感的——即将到来的冬天将会漫长、艰难而严寒——是完全正确的。但布莱基很久以前就明白，把所有希望全押在一件事上，既不明智也不完全保险。
+在发现大自然老妈妈把所有的玉米穗都裹上了格外厚实的包叶之后，布莱基心里深信不疑，旱獭约翰尼、麝鼠杰瑞、海狸帕迪以及野鸭一家所预感的——即将到来的冬天将会漫长、艰难而严寒——是完全正确的。但布莱基很久以前就明白，把所有希望全押在一件事上，既不明智也不完全保险。
 “大自然老妈妈做事从来不会半途而废，”布莱基坐在绿草地的栅栏桩上，琢磨着自己发现的玉米厚包叶，暗自想道。“她既然费心这样保护玉米，就绝不会不给其他生灵提供同样的庇护。只要我足够聪明，一定还能找到别的征兆。”
 他抬起一只黑色的翅膀，开始整理下面的羽毛。突然，他滑稽地笔直往上一跳。
 “哎呀，我可从来没这样过！”他一边展开双翅稳住平衡，一边惊呼道，“从来没有过！”
@@ -516,13 +516,13 @@ Blacky chuckled. He knew what Danny meant. When Blacky goes looking for Danny Me
 “你好啊，草地鼠丹尼！”布莱基喊道，“我好久没见到你了。最近好几次我都在找你呢。”
 “我不怀疑，我一点都不怀疑，”丹尼尖叫道，“你找我的时候是绝看不见我的。只要我能防备，你就休想见到；只要我先瞧见你，你就甭想瞧见我。”
 布莱基吃吃笑了起来。他明白丹尼的意思。布莱基去找草地鼠丹尼的时候，通常都是巴望着能美美吃上一顿草地鼠大餐，他也清楚丹尼心知肚明。“我已经吃过早饭了，”布莱基说，“离吃午饭的时间还早着呢。”
-"你从来没怎么样过？"丹尼用他尖细的声音追问。
-"那只是一个感叹，"布莱基解释道。"我有了一个发现，让我吃了一惊，所以叫了出来。"
-"什么发现？"丹尼追问道。
-"就是我的外套上的羽毛长得比以前任何时候都更浓密了。我刚才整理羽毛之前还没注意到。"他把喙埋进胸前的羽毛里。"是啊，先生，"他闷声闷气地说，"它们比以前任何时候都更浓密。根部周围还有很多绒毛。我将拥有有生以来最暖和的外套。"
-"哼，别以为你是唯一一个，"丹尼回嘴说。"我的毛在这个季节从来没有这么厚过，南妮草鼠和我们所有的孩子也是一样。我猜你知道这意味着什么。"
-"意味着什么？"布莱基问道，好像完全不知道似的，虽然他一发现那些额外的羽毛就猜到了。
-"意味着我们将迎来一个漫长、艰难、寒冷的冬天，大自然老妈妈正在让我们做好准备，"丹尼回答，好像他无所不知似的。"你会发现所有不往南飞也不整个冬天睡觉的动物都长了比平时更厚的毛。你好！老鹰粗腿来了！他今年来得特别早。我想我得回去警告南妮。"话音未落，丹尼就消失在棕色的草丛中。布莱基又笑了。"更多的迹象，"他自言自语。"更多的迹象。毫无疑问，我们将迎来一个艰难的冬天。不知道我能不能扛得住，还是应该往南飞一段路，那里暖和一些。"
+“你从来没怎么样过？”丹尼用他尖细的声音追问。
+“那只是一个感叹，”布莱基解释道。“我有了一个发现，让我吃了一惊，所以叫了出来。”
+“什么发现？”丹尼追问道。
+“就是我的外套上的羽毛长得比以前任何时候都更浓密了。我刚才整理羽毛之前还没注意到。”他把喙埋进胸前的羽毛里。“是啊，先生，”他闷声闷气地说，“它们比以前任何时候都更浓密。根部周围还有很多绒毛。我将拥有有生以来最暖和的外套。”
+“哼，别以为你是唯一一个，”丹尼回嘴说。“我的毛在这个季节从来没有这么厚过，草地鼠南妮和我们所有的孩子也是一样。我猜你知道这意味着什么。”
+“意味着什么？”布莱基问道，好像完全不知道似的，虽然他一发现那些额外的羽毛就猜到了。
+“意味着我们将迎来一个漫长、艰难、寒冷的冬天，大自然老妈妈正在让我们做好准备，”丹尼回答，好像他无所不知似的。“你会发现所有不往南飞也不整个冬天睡觉的动物都长了比平时更厚的毛。你好！老鹰粗腿来了！他今年来得特别早。我想我得回去警告南妮。”话音未落，丹尼就消失在棕色的草丛中。布莱基又笑了。“更多的迹象，”他自言自语。“更多的迹象。毫无疑问，我们将迎来一个艰难的冬天。不知道我能不能扛得住，还是应该往南飞一段路，那里暖和一些。”
 
 ## XVII Blacky Watches a Queer Performance / 布莱基目睹一场怪异的表演
 
@@ -546,15 +546,15 @@ Then Blacky's eyes stretched their widest and he almost cawed right out with sur
 乌鸦布莱基可能是对的。也可能不对。如果他是对的，那就能解释世界上很多古怪的人了。他们不被理解，所以他们就是古怪的。至少，其他人是这么说的，却从来没有想过也许不理解别人的他们自己才是古怪的。
 但布莱基和那些满足于不理解、觉得别人和别的东西很古怪的人不一样。他尽力去理解。他等待、观察，运用他那双锐利的眼睛和机灵的脑子，直到最后他通常都能理解。
 在他发现大自然老妈妈暗示即将到来的冬天漫长、艰难、寒冷的那天，布莱基去大河看了看。很久以前他就发现大河上或大河边上能看到许多别处看不到的东西。所以几乎没有哪天他不去那里看看的。
-当他靠近大河时，布莱基非常警觉和小心，因为这是拿着可怕枪支的猎人出没的季节，他发现他们很可能藏在大河边，想射杀鸭先生、鸭太太或者他们的亲戚。所以他靠近大河时格外小心，因为他知道靠得太近拿可怕枪支的猎人是危险的。他不止一次被射中过。但他从这些经历中学到了东西。哦，是的，布莱基学到了。一方面，他学会了看到枪就认出来。另一方面，他学会了判断这些可怕的枪多远还能伤到被瞄准的目标，并且总是保持更远一点的距离。他还学会了没有可怕枪支的男人或男孩是没有害处的，而且他学会了拿可怕枪支的猎人很狡猾，有时候会躲起来伏击他们要猎杀的猎物，所以在可怕的狩猎季节，最好在靠近任何地方之前先仔细观察。
+当他靠近大河时，布莱基非常警觉和小心，因为这是拿着可怕枪支的猎人出没的季节，他发现他们很可能藏在大河边，想射杀鸭先生、鸭太太或者他们的亲戚。所以他靠近大河时格外小心，因为他知道靠得太近拿可怕枪支的猎人是危险的。不止一次有人朝他开过枪。但他从这些经历中学到了东西。哦，是的，布莱基学到了。一方面，他学会了看到枪就认出来。另一方面，他学会了判断这些可怕的枪多远还能伤到被瞄准的目标，并且总是保持更远一点的距离。他还学会了没有可怕枪支的男人或男孩是没有害处的，而且他学会了拿可怕枪支的猎人很狡猾，有时候会躲起来伏击他们要猎杀的猎物，所以在可怕的狩猎季节，最好在靠近任何地方之前先仔细观察。
 这天下午，当他靠近大河时，他看到一个男人在大河岸边忙活着，那个地方长着一些水生植物和芦苇，一直延伸到离岸很远的水里，因为那里水很浅。布莱基仔细寻找有没有可怕的枪支。但那人什么武器也没带，所以没什么好怕的。布莱基大胆地靠近，直到能看清那人在做什么。
 然后布莱基的眼睛瞪得溜圆，差点直接叫出声来。那个男人正从一个袋子里一把一把地抓出黄玉米，扔进水里。是的，先生，他就是在这么做——把上好的黄玉米撒到水里的芦苇和水草中间！
-"真是奇怪的举动，"布莱基一边观察一边嘀咕。"他把好好的玉米扔到水里干什么？他不是在播种，因为这不是播种的季节。再说了，玉米在水里也长不出来。浪费这么好的玉米真是太可惜了。他到底在干什么？"
+“真是奇怪的举动，”布莱基一边观察一边嘀咕。“他把好好的玉米扔到水里干什么？他不是在播种，因为这不是播种的季节。再说了，玉米在水里也长不出来。浪费这么好的玉米真是太可惜了。他到底在干什么？”
 
 ===Original===
 Blacky flew over to a tree some distance away and alighted in the top of it to watch the queer performance. You know Blacky has very keen eyes and he can see a long distance. For a while the man continued to scatter corn and Blacky continued to wonder what he was doing it for. At last the man went away in a boat. Blacky watched him until he was out of sight. Then he spread his wings and slowly flew back and forth just above the rushes and wild rice, at the place where the man had been scattering the corn. He could see some of the yellow grains on the bottom. Presently he saw something else. "Ha!" exclaimed Blacky.
 ===Chinese===
-布莱基飞到远处一棵树上，停在树顶观察这奇怪的表演。你知道布莱基的眼睛非常敏锐，而且他能看到很远。有一会儿那人继续撒玉米，布莱基继续纳闷他到底在干什么。最后那人坐船走了。布莱基一直看着他直到看不见了。然后他展开翅膀，慢慢地在那人撒过玉米的地方上方、就在芦苇和水草的正上方来回飞着。他能看到水底有一些黄色的玉米粒。不一会儿他又发现了别的东西。"哈！"布莱基叫了一声。
+布莱基飞到远处一棵树上，停在树顶观察这奇怪的表演。你知道布莱基的眼睛非常敏锐，而且他能看到很远。有一会儿那人继续撒玉米，布莱基继续纳闷他到底在干什么。最后那人坐船走了。布莱基一直看着他直到看不见了。然后他展开翅膀，慢慢地在那人撒过玉米的地方上方、就在芦苇和水草的正上方来回飞着。他能看到水底有一些黄色的玉米粒。不一会儿他又发现了别的东西。“哈！”布莱基叫了一声。
 
 ## XVIII Blacky Becomes Very Suspicious / 布莱基变得非常警觉
 
@@ -592,9 +592,9 @@ All the way to his favorite perch in a certain big hemlock-tree in the Green For
 "I'll warn the Quacks to keep away from there. I'll do it the very first thing in the morning," he muttered, as he prepared to go to sleep. "If they have any sense at all, they will stay in the pond of Paddy the Beaver. But if they should go over to the Big River, they would be almost sure to find that corn, and if they should once find it, they would keep going back for more. It may be all right, but I don't like the looks of it."
 And still full of suspicions, Blacky went to sleep.
 ===Chinese===
-"哈！"布莱基叫道。"鸭先生和鸭太太或者他们的亲戚来过这里。这正是鸭子们喜欢的地方。而且有些鸭子也喜欢吃玉米。如果他们回到这里发现这些玉米，他们一定会大吃一顿，而且肯定会再来。那个撒玉米的人没有可怕的枪，但这不意味着他不是猎人。他可能还会再来，那时候可能就带着枪了。我对那个人起了疑心。真的。我相信他把玉米放在这里是为了引鸭子来的，而且我不相信他是出于好心。如果那是布朗农夫的儿子，我就知道一切都没问题——他是在想着那些饥饿的鸭子，他们从遥远的北方飞往阳光南方的漫长旅途中几乎没有安全觅食的地方。但那不是布朗农夫的儿子。我不喜欢这件事的样子。真的不喜欢。我要守着这个地方，看看会发生什么。"
+“哈！”布莱基叫道。“鸭先生和鸭太太或者他们的亲戚来过这里。这正是鸭子们喜欢的地方。而且有些鸭子也喜欢吃玉米。如果他们回到这里发现这些玉米，他们一定会大吃一顿，而且肯定会再来。那个撒玉米的人没有可怕的枪，但这不意味着他不是猎人。他可能还会再来，那时候可能就带着枪了。我对那个人起了疑心。真的。我相信他把玉米放在这里是为了引鸭子来的，而且我不相信他是出于好心。如果那是布朗农夫的儿子，我就知道一切都没问题——他是在想着那些饥饿的鸭子，他们从遥远的北方飞往阳光南方的漫长旅途中几乎没有安全觅食的地方。但那不是布朗农夫的儿子。我不喜欢这件事的样子。真的不喜欢。我要守着这个地方，看看会发生什么。”
 在飞往绿森林里他最喜欢的那棵大铁杉树的栖息处的路上，布莱基一直在想那些玉米和那个看似慷慨的男人，他越想就越怀疑。他一点都不喜欢这件事的样子。
-"我要警告鸭子们远离那里。明天一早第一件事就是这个，"他一边准备睡觉一边嘀咕道。"如果他们有点脑子的话，就会待在河狸帕迪的池塘里。但如果他们去了大河，几乎肯定会发现那些玉米，而一旦他们发现了，就会不断回去吃。也许没什么事，但我不喜欢这件事的样子。"
+“我要警告鸭子们远离那里。明天一早第一件事就是这个，”他一边准备睡觉一边嘀咕道。“如果他们有点脑子的话，就会待在河狸帕迪的池塘里。但如果他们去了大河，几乎肯定会发现那些玉米，而一旦他们发现了，就会不断回去吃。也许没什么事，但我不喜欢这件事的样子。”
 布莱基满腹怀疑地入睡了。
 
 ## XIX Blacky Makes More Discoveries / 布莱基有了更多发现
@@ -624,9 +624,9 @@ So Blacky came back to the Big River several times that day. The second time bac
 ===Chinese===
 达斯奇在布莱基飞过他头顶时抬起了头，但布莱基什么也没说，达斯奇也没说什么。但布莱基虽然没有用他的舌头，却用上了他的眼睛。他看到就在岸边，水边紧挨着长了一丛矮矮的灌木。灌木中间混着很多棕色的芦苇。它们看起来非常无害和单纯。但布莱基对大河边每一段岸都非常了解，他知道那些灌木在夏天的时候不在那里。他知道它们不是长在那里的。
 他直接飞到那些灌木上方。灌木后面有几根圆木。他几天前经过那里的时候，那些圆木不在那里。他很确定。
-"哈！"布莱基低声叫道。"在我看来，那些东西对猎人来说可能很方便，确实非常方便。坐在那些灌木后面，任何来这片芦苇丛中寻找美味黄玉米的鸭子都发现不了他。这看起来不对劲。不，先生，这看起来不对劲。我要盯着这个地方。"
+“哈！”布莱基低声叫道。“在我看来，那些东西对猎人来说可能很方便，确实非常方便。坐在那些灌木后面，任何来这片芦苇丛中寻找美味黄玉米的鸭子都发现不了他。这看起来不对劲。不，先生，这看起来不对劲。我要盯着这个地方。”
 于是布莱基那天又回到大河好几次。第二次回来时他发现达斯奇黑鸭和他的亲戚们已经走了。下午他回来时，又看到了前一天下午看到的那个男人，他做着同样的事——往芦苇丛里撒黄玉米。和之前一样，他坐船走了。
-"我不喜欢这样，"布莱基摇着他的黑脑袋嘀咕道。"我不喜欢这样。"
+“我不喜欢这样，”布莱基摇着他的黑脑袋嘀咕道。“我不喜欢这样。”
 
 ## XX Blacky Drops a Hint / 布莱基发出警告
 
@@ -657,19 +657,19 @@ Dusky shook his head. "Don't ask me, for I can't tell you," said he. "I haven't 
 
 连续一个星期，每天都有一条船来到大河岸边的一个地方，往芦苇丛里撒玉米。每天乌鸦布莱基都看着他，摇着黑脑袋，自言自语地告诉自己他不喜欢这件事，他确信这事没什么好目的。有时布莱基从远处观察，有时他直接飞到那人头顶上。但那人从来没有带过枪。
 每天一大早，布莱基就飞到那里，每天早上他都发现达斯奇黑鸭和他的鸭群在那个特定地点的芦苇和水草丛中，他知道他们在那里待了一整夜。他知道他们是前一天傍晚刚暗下来就飞到了那里，去享用那人下午撒在那里的黄玉米。
-"那些鸭子做什么不关我的事，"布莱基自言自语。"但我敢用我的尾羽担保，迟早他们中的某些鸭子会出事。那个人也许在骗他们，但他骗不了我。一点都骗不了。我看到他的时候他一次都没带过枪，但他仍然是个猎人。我骨子里就感觉得到。他知道那些傻鸭子每天晚上都会来吃他放的玉米。他知道他们来了几次都没出事后，就会完全确定这是个安全的地方，一点都不会起疑心。然后他就会躲在那些他放在水边的灌木后面，端着可怕的枪等他们。他一定会这么做的，否则我就不叫乌鸦布莱基了。"
-最终布莱基决定给达斯奇黑鸭一个暗示。于是第二天早上他停下来拜访了一下。"早上好，"当达斯奇在他面前游过来时，他说。"希望你看起来这么精神，感觉也一样好。"
-"呱呱，"达斯奇回答。"乌鸦布莱基夸人的时候，准是想得到什么。这次又是什么事？"
-"什么事也没有，"布莱基回答。"以我的名誉担保，什么事也没有。我在这里什么也得不到，不过从我每天早上都在这里找到你们来看，你和你的亲戚们倒是不缺吃的。那是什么？"
-"玉米，"达斯奇低声回答，好像怕别人听到似的。"美味的黄玉米。"
-"玉米！"布莱基大声说，装出非常惊讶的样子。"玉米怎么会跑到水里这么远的地方来？"
-达斯奇摇了摇头。"别问我，因为我没法告诉你，"他说。"我一点都不知道。我只知道每天晚上我们到这里来的时候，都会发现它在这里。它怎么到这里的我不知道，而且我也不在乎。对我来说，它在这里就够了。"
-"我每天下午都看到一个男人在这里，"布莱基说。"我以为他可能是个猎人。"
-"他带了可怕的枪吗？"达斯奇怀疑地问。
-"没——没有，"布莱基回答。
-"那他就不是猎人，"达斯奇说，明显松了一口气。
-"但也许哪天他会带枪来，等你们来吃饭的时候等着你们，"布莱基暗示道。"你知道的，他可以躲在这些灌木后面。"
-"胡说，"达斯奇回嘴道，甩了甩头。"我们到这里以来，从没发现任何危险的迹象。我了解你，布莱基；你嫉妒我们在这里找到这么多好吃的，而你什么也没找到。你是在吓唬我们。但我现在就告诉你，你没法把我们从这么好吃的东西旁边吓走。就是这样！"
+“那些鸭子做什么不关我的事，”布莱基自言自语。“但我敢用我的尾羽担保，迟早他们中的某些鸭子会出事。那个人也许在骗他们，但他骗不了我。一点都骗不了。我看到他的时候他一次都没带过枪，但他仍然是个猎人。我骨子里就感觉得到。他知道那些傻鸭子每天晚上都会来吃他放的玉米。他知道他们来了几次都没出事后，就会完全确定这是个安全的地方，一点都不会起疑心。然后他就会躲在那些他放在水边的灌木后面，端着可怕的枪等他们。他一定会这么做的，否则我就不叫乌鸦布莱基了。”
+最终布莱基决定给达斯奇黑鸭一个暗示。于是第二天早上他停下来拜访了一下。“早上好，”当达斯奇在他面前游过来时，他说。“希望你看起来这么精神，感觉也一样好。”
+“呱呱，”达斯奇回答。“乌鸦布莱基夸人的时候，准是想得到什么。这次又是什么事？”
+“什么事也没有，”布莱基回答。“以我的名誉担保，什么事也没有。我在这里什么也得不到，不过从我每天早上都在这里找到你们来看，你和你的亲戚们倒是不缺吃的。那是什么？”
+“玉米，”达斯奇低声回答，好像怕别人听到似的。“美味的黄玉米。”
+“玉米！”布莱基大声说，装出非常惊讶的样子。“玉米怎么会跑到水里这么远的地方来？”
+达斯奇摇了摇头。“别问我，因为我没法告诉你，”他说。“我一点都不知道。我只知道每天晚上我们到这里来的时候，都会发现它在这里。它怎么到这里的我不知道，而且我也不在乎。对我来说，它在这里就够了。”
+“我每天下午都看到一个男人在这里，”布莱基说。“我以为他可能是个猎人。”
+“他带了可怕的枪吗？”达斯奇怀疑地问。
+“没——没有，”布莱基回答。
+“那他就不是猎人，”达斯奇说，明显松了一口气。
+“但也许哪天他会带枪来，等你们来吃饭的时候等着你们，”布莱基暗示道。“你知道的，他可以躲在这些灌木后面。”
+“胡说，”达斯奇回嘴道，甩了甩头。“我们到这里以来，从没发现任何危险的迹象。我了解你，布莱基；你嫉妒我们在这里找到这么多好吃的，而你什么也没找到。你是在吓唬我们。但我现在就告诉你，你没法把我们从这么好吃的东西旁边吓走。就是这样！”
 
 ## XXI At Last Blacky Is Sure / 布莱基终于确认了
 
@@ -692,13 +692,13 @@ Blacky peered over at the Green Forest and then over toward the Purple Hills, be
 > —— 乌鸦布莱基
 
 已经是下午了，乌鸦布莱基正在回绿森林的路上。和往常一样，他绕道大河边看看那个男人是否还在给鸭子撒玉米。他不在。大河岸边看不到任何人。
-"他今天没来，要么就是来得早走了，"布莱基想。然后他的锐利眼睛看到了什么，让他转向一棵特定的树飞去——从那棵树顶上可以看到很远的地方发生的一切。布莱基看到了什么？是一条船正从大河上游驶来。
+“他今天没来，要么就是来得早走了，”布莱基想。然后他的锐利眼睛看到了什么，让他转向一棵特定的树飞去——从那棵树顶上可以看到很远的地方发生的一切。布莱基看到了什么？是一条船正从大河上游驶来。
 布莱基静静地坐着看。不一会儿，船转进了芦苇丛中，片刻之后，一个男人踏上岸。正是布莱基过去一周每天看到在芦苇丛中撒玉米的那个男人。毫无疑问，就是同一个人。
-"哈、哈！"布莱基叫道，兴奋得差点失去平衡。"哈、哈！和我想的一模一样！"你知道的，布莱基锐利的眼睛看到那人手里拿着什么东西，而那东西是一把枪，一把可怕的枪。布莱基隔着老远就能认出一把可怕的枪。
+“哈、哈！”布莱基叫道，兴奋得差点失去平衡。“哈、哈！和我想的一模一样！”你知道的，布莱基锐利的眼睛看到那人手里拿着什么东西，而那东西是一把枪，一把可怕的枪。布莱基隔着老远就能认出一把可怕的枪。
 那个猎人——他当然是个猎人——沿着岸边走，一直走到布莱基注意到的靠近水边的灌木丛旁，布莱基知道那些灌木不是长在那里的。猎人眺望着大河。然后他沿着昨天撒玉米的地方走了一圈。一粒玉米也看不到了。这似乎让他很满意。然后他回到灌木丛后面，在一根圆木上坐下来，可怕的枪横在膝盖上。
-"我就知道，"布莱基嘀咕道。"他要在那里等那些鸭子来，然后可怕的事情就会发生。猎人是多么可怕的动物啊！他们不知道公平是什么。不，先生，他们不知道公平是什么。他日复一日地在那里放食物，达斯奇黑鸭和他的鸭群肯定会找到，一直等到他们完全相信没有危险、不再有疑心。他知道他们会觉得一切都很安全，会在不警惕危险的情况下飞来。然后他就会开那把可怕的枪，完全不给他们任何机会就杀死他们。
-"狐狸雷迪是个狡猾聪明的猎人，但他不会做这种事。郊狼老先生或者其他长毛长羽毛的人也不会。他们可能会躲起来试图突袭。那没关系，因为我们每个人都应该对这类事情保持警惕。哦，天哪，该怎么办呢？我该回家了，回到绿森林。黑影很快就要从紫山后面蔓延出来了，到时候我必须安全地待在我的铁杉树里。天黑后还在外面会把我吓死的。可是那些鸭子应该被警告。哦，天哪，我该怎么办？"
-布莱基看了看绿森林，又看了看紫山方向——快乐、圆滚滚、红彤彤的太阳先生很快就要在那里上床睡觉了。他一想到黑影很快就要从紫山后面飞速蔓延出来，越过大河、越过绿草地，就不由得打了个寒颤。随着黑影一起来的可能还有猫头鹰胡蒂，而胡蒂对一顿乌鸦大餐一点也不会拒绝。他真希望现在就在那棵铁杉树里。然后布莱基看了看那个拿着可怕枪的猎人，想到了可能发生的事情——几乎肯定会发生的事情——除非那些鸭子被警告。"我再等一会儿，"布莱基嘀咕道，试图让自己勇敢一点。但他反而打了个寒颤。
+“我就知道，”布莱基嘀咕道。“他要在那里等那些鸭子来，然后可怕的事情就会发生。猎人是多么可怕的动物啊！他们不知道公平是什么。不，先生，他们不知道公平是什么。他日复一日地在那里放食物，达斯奇黑鸭和他的鸭群肯定会找到，一直等到他们完全相信没有危险、不再有疑心。他知道他们会觉得一切都很安全，会在不警惕危险的情况下飞来。然后他就会开那把可怕的枪，完全不给他们任何机会就杀死他们。
+“狐狸雷迪是个狡猾聪明的猎人，但他不会做这种事。老郊狼或者其他长毛长羽毛的人也不会。他们可能会躲起来试图突袭。那没关系，因为我们每个人都应该对这类事情保持警惕。哦，天哪，该怎么办呢？我该回家了，回到绿森林。黑影很快就要从紫山后面蔓延出来了，到时候我必须安全地待在我的铁杉树里。天黑后还在外面会把我吓死的。可是那些鸭子应该被警告。哦，天哪，我该怎么办？”
+布莱基看了看绿森林，又看了看紫山方向——快乐、圆滚滚、红彤彤的太阳先生很快就要在那里上床睡觉了。他一想到黑影很快就要从紫山后面飞速蔓延出来，越过大河、越过绿草地，就不由得打了个寒颤。随着黑影一起来的可能还有猫头鹰胡蒂，而胡蒂对一顿乌鸦大餐一点也不会拒绝。他真希望现在就在那棵铁杉树里。然后布莱基看了看那个拿着可怕枪的猎人，想到了可能发生的事情——几乎肯定会发生的事情——除非那些鸭子被警告。“我再等一会儿，”布莱基嘀咕道，试图让自己勇敢一点。但他反而打了个寒颤。
 
 ## XXII Blacky Goes Home Happy / 布莱基快乐地回家了
 
@@ -722,12 +722,12 @@ Blacky headed straight for the Green Forest, chuckling as he flew. He knew that 
 > —— 乌鸦布莱基
 
 布莱基坐在大河边一棵树的顶上，拿不定主意该怎么办。他想在天黑前回到家——绿森林里那棵高大茂密的铁杉树，因为布莱基怕黑。准确地说，他害怕天黑后还在外面。
-"回家去吧，"他内心的一个声音说。"现在你几乎没有时间在黑影到来之前赶到了。别再浪费时间了。那些傻鸭子可能会发生什么事不关你的事，而且你也做不了什么。回家去吧。"
-"再等几分钟，"他内心深处的另一个小声音说。"别当懦夫。你应该警告达斯奇黑鸭和他的鸭群，一个拿着可怕枪的猎人正在等着他们。那些鸭子发生什么事真的不关你的事吗？再想想，布莱基；再想想。每个发现共同危险的人都有责任警告他的邻居。如果达斯奇因为你怕黑而遭遇了什么可怕的事，你这辈子心里都不会安宁的。再待一会儿，继续观察吧。"
+“回家去吧，”他内心的一个声音说。“现在你几乎没有时间在黑影到来之前赶到了。别再浪费时间了。那些傻鸭子可能会发生什么事不关你的事，而且你也做不了什么。回家去吧。”
+“再等几分钟，”他内心深处的另一个小声音说。“别当懦夫。你应该警告达斯奇黑鸭和他的鸭群，一个拿着可怕枪的猎人正在等着他们。那些鸭子发生什么事真的不关你的事吗？再想想，布莱基；再想想。每个发现共同危险的人都有责任警告他的邻居。如果达斯奇因为你怕黑而遭遇了什么可怕的事，你这辈子心里都不会安宁的。再待一会儿，继续观察吧。”
 不到五分钟，布莱基就看到了一样东西，让他——哦——非常庆幸自己坚持了观察。那是一条快速移动的黑色线条，刚好在大河远处的水面上方，正朝这边飞来。他知道那条黑线是什么。他看了看那个躲在水边灌木丛后面的猎人。猎人正蹲着，手里端着可怕的枪，从灌木丛上方偷看那条黑线。他也知道那是什么。那是一群正在飞行的鸭子。
 布莱基又开始浑身发抖了，但这次不是因为害怕天黑后被抓住在外面；而是因为兴奋。他知道那些鸭子太想再吃到那些玉米了——那些美味的黄玉米，过去一周他们每天晚上都能在芦苇丛中找到，就在那个猎人现在藏身的地方前面——他们等不及黑影降临了。他们如此确信没有危险，以至于没有像往常那样等黑影来了才飞来吃。布莱基很高兴。也许现在他可以给他们发出警告了。
 九只大鸟在大河中央飞行，刚好在水面上方，达斯奇领头。它们飞得多快啊！布莱基羡慕它们那双快速的翅膀。它们从猎人藏身的地方上方飞过，但远远地在大河那一边。有那么一分钟，布莱基以为它们会继续沿河飞上去，不会来觅食了。然后它们转向对岸，绕了一个圈，直直地朝那个猎人飞去。布莱基瞥了一眼猎人，看到他已经准备好射击了。
-布莱基几乎不假思索地展开翅膀，从那棵树上飞了出去。"哇、哇、哇、哇、哇！"他扯着嗓子尖叫。"哇、哇、哇、哇、哇！"这是绿草地和绿森林每个居民都知道的危险信号。
+布莱基几乎不假思索地展开翅膀，从那棵树上飞了出去。“哇、哇、哇、哇、哇！”他扯着嗓子尖叫。“哇、哇、哇、哇、哇！”这是绿草地和绿森林每个居民都知道的危险信号。
 达斯奇立刻转身开始往上飞，越飞越高，其他鸭子跟着他，等到他们飞过猎人头顶时，已经高到他射不到了。他确实举起了枪瞄准了他们，但他没有开枪。你知道的，他不想把他们吓得太厉害以至于不再回来。然后鸭群转身朝来时的方向飞走了，不一会儿就变成一条消失在大河远处的黑线。
 布莱基径直朝绿森林飞去，一边飞一边笑。他知道那些鸭子天黑前不会回来了。他这次救了他们，他高兴得连黑影都没有注意到。猎人站起来，朝乌鸦布莱基挥了挥拳头。
 
@@ -748,14 +748,14 @@ He looked all about keenly, and his face cleared. He knew that if that hunter ha
 ===Chinese===
 布莱基醒来时心情特别好。前一天下午，他从一个拿着可怕枪的猎人手中救了达斯奇黑鸭和他的鸭群。他不太确定自己更高兴的是及时警告那些鸭子救了他们，还是破坏了那个猎人的计划。布莱基憎恨拿着可怕枪的猎人。说到这个，绿森林和绿草地上的所有小动物们都是如此。
 所以布莱基高高兴兴地出门找早餐。早餐后，他飞到大河边，看看达斯奇黑鸭是否在岸边的芦苇丛中觅食。达斯奇不在，布莱基猜他和他的鸭群被那个警告吓坏了，前一天晚上没有来这里。
-"但过一两天他们就会回来的，"布莱基一边说，一边落在一棵树的顶上——就是前一天下午他观察猎人的那棵树。"他们会回来的，那个猎人也会回来。如果他再看到我在附近，就会试图射杀我。我已经尽力了。不管怎么说，达斯奇在那个警告之后应该够机灵，会对这个地方起疑心了。你好，那是谁？我相信那是布朗农夫的儿子。我希望他能过来这里。如果他发现了那个猎人，也许会做点什么把他赶走。我看看能不能把他叫过来。"
-布莱基开始用他发现新事物想让别人知道时的方式来叫。"哇、哇、哇、哇、哇、哇、哇！"布莱基尖叫着，好像非常兴奋。
+“但过一两天他们就会回来的，”布莱基一边说，一边落在一棵树的顶上——就是前一天下午他观察猎人的那棵树。“他们会回来的，那个猎人也会回来。如果他再看到我在附近，就会试图射杀我。我已经尽力了。不管怎么说，达斯奇在那个警告之后应该够机灵，会对这个地方起疑心了。你好，那是谁？我相信那是布朗农夫的儿子。我希望他能过来这里。如果他发现了那个猎人，也许会做点什么把他赶走。我看看能不能把他叫过来。”
+布莱基开始用他发现新事物想让别人知道时的方式来叫。“哇、哇、哇、哇、哇、哇、哇！”布莱基尖叫着，好像非常兴奋。
 那天早上布朗农夫的儿子没有事做，就去绿草地散步了，希望能见到一些有羽毛和毛皮的小朋友。他听到了布莱基兴奋的叫声，立刻朝那个方向走去。
-"那个黑家伙在大河岸边发现了什么东西，"布朗农夫的儿子自言自语。"我过去看看是什么。那个黑家伙的锐利眼睛什么都逃不过。他一次又一次地带我发现了好多有趣的东西。他就在大河边那棵树顶上。"
-当布朗农夫的儿子走近时，布莱基飞下来消失在了河岸下面。布朗农夫的儿子笑了。"不管是什么，就在那下面，"他嘀咕道。
-他快步但安静地向前走，不一会儿就到了河岸边缘。布莱基猛地飞起来，疯狂地叫着，装出一副被吓得半死的样子。布朗农夫的儿子又笑了。"你在装模作样呢，"他说。"你想让我以为我吓到了你，其实你早就知道我来了，一直在等我。好了，你在这里发现了什么？"
-他急切地沿着岸边看去，立刻看到了一排紧靠水边的矮灌木。他马上就知道了那是什么。"一个鸭子掩体！"他大声说。"一个猎人在这里搭了个掩体来射鸭子。不知道他已经射到鸭子没有。希望没有。"
-他走到掩体那里——鸭子猎人的藏身处就叫这个名字——四处查看。掩体里面靠近入口的地方有几粒玉米粒引起了他的注意，他的脸色暗了下来。"那个家伙一直在用诱饵引鸭子，"他想。"他一直在放玉米引鸭子定期来这里。天哪，我最恨这种事了！公平地猎杀已经够糟了，还要先喂饱它们再杀了它们——呸！不知道他有没有射到鸭子。"
+“那个黑家伙在大河岸边发现了什么东西，”布朗农夫的儿子自言自语。“我过去看看是什么。那个黑家伙的锐利眼睛什么都逃不过。他一次又一次地带我发现了好多有趣的东西。他就在大河边那棵树顶上。”
+当布朗农夫的儿子走近时，布莱基飞下来消失在了河岸下面。布朗农夫的儿子笑了。“不管是什么，就在那下面，”他嘀咕道。
+他快步但安静地向前走，不一会儿就到了河岸边缘。布莱基猛地飞起来，疯狂地叫着，装出一副被吓得半死的样子。布朗农夫的儿子又笑了。“你在装模作样呢，”他说。“你想让我以为我吓到了你，其实你早就知道我来了，一直在等我。好了，你在这里发现了什么？”
+他急切地沿着岸边看去，立刻看到了一排紧靠水边的矮灌木。他马上就知道了那是什么。“一个鸭子掩体！”他大声说。“一个猎人在这里搭了个掩体来射鸭子。不知道他已经射到鸭子没有。希望没有。”
+他走到掩体那里——鸭子猎人的藏身处就叫这个名字——四处查看。掩体里面靠近入口的地方有几粒玉米粒引起了他的注意，他的脸色暗了下来。“那个家伙一直在用诱饵引鸭子，”他想。“他一直在放玉米引鸭子定期来这里。天哪，我最恨这种事了！公平地猎杀已经够糟了，还要先喂饱它们再杀了它们——呸！不知道他有没有射到鸭子。”
 他仔细地四处查看，脸色缓和了下来。他知道如果那个猎人射到了鸭子，掩体里应该有掉落的羽毛作证，但一根也没有。
 
 ## XXIV Farmer Brown's Boy Does Some Thinking / 布朗农夫的儿子动了脑筋
@@ -771,13 +771,13 @@ Blacky the Crow watched him go, and Blacky was well satisfied. He didn't know wh
 As it was, Blacky flew off about his own business, quite satisfied that now all would be well, and he need worry no more about those Ducks. None of the little people of the Green Forest and the Green Meadows knew Farmer Brown's boy better than did Blacky the Crow. None knew better than he that Farmer Brown's boy was their best friend. "It is all right now," chuckled Blacky. "It is all right now." And as the cheery whistle of Farmer Brown's boy floated back to him on the Merry Little Breezes, he repeated it: "It is all right now."
 ===Chinese===
 布朗农夫的儿子坐在大河岸边，陷入沉思。这意味着他在非常认真地思考。乌鸦布莱基坐在不远处一棵高大的树顶上看着他。布莱基现在很安静，他那精明的小眼睛里带着一种了然的神情。他把布朗农夫的儿子叫到那里来，已经做了他能做的一切，他很满意把这件事交给布朗农夫的儿子来处理。
-"一个猎人建了那个掩体来射黑鸭，"布朗农夫的儿子想，"他一直在用撒玉米的方式引他们到这里来。黑鸭大概是飞得最聪明的鸭子了，但如果他们每天晚上都来这里，发现有玉米而且没有任何危险的迹象，他们可能就会觉得这里绝对安全，毫无戒备地直接飞进来。今晚，或者某个很快的晚上，那个猎人就会在那里等着他们。
-"我猜允许猎鸭的法律没什么问题，但应该有一条法律禁止用诱饵引鸭子来。那不是在打猎。不，先生，那不是在打猎。如果这片地是我爸爸的，我就知道该怎么做了。我会立一块牌子说这是私人财产，不允许射击。但这不是我爸爸的地，那个猎人完全有权在这里射击。他在这里和我有一样的权利。我希望我能阻止他，但我看不出怎么阻止。"
+“一个猎人建了那个掩体来射黑鸭，”布朗农夫的儿子想，“他一直在用撒玉米的方式引他们到这里来。黑鸭大概是飞得最聪明的鸭子了，但如果他们每天晚上都来这里，发现有玉米而且没有任何危险的迹象，他们可能就会觉得这里绝对安全，毫无戒备地直接飞进来。今晚，或者某个很快的晚上，那个猎人就会在那里等着他们。
+“我猜允许猎鸭的法律没什么问题，但应该有一条法律禁止用诱饵引鸭子来。那不是在打猎。不，先生，那不是在打猎。如果这片地是我爸爸的，我就知道该怎么做了。我会立一块牌子说这是私人财产，不允许射击。但这不是我爸爸的地，那个猎人完全有权在这里射击。他在这里和我有一样的权利。我希望我能阻止他，但我看不出怎么阻止。”
 布朗农夫的儿子长着雀斑的脸上皱起了眉头。你知道的，他在非常认真地思考，而他认真思考的时候往往会皱眉。
-"我猜，"他嘟囔道，"我可以拆掉他的掩体。他不会知道是谁干的。但那没什么用；他会再搭一个。而且，那也不对。他完全有权在这里搭掩体，搭好了就是他的，我没有权利碰它。我不会做我没有权利做的事。那不诚实。我必须想出其他办法来救那些鸭子。"
-他雀斑脸上的眉头皱得更深了，他一动不动地坐了很久。突然，他的表情舒展了，他跳了起来。他开始笑了。"我想到了！"他大声说。"我自己也去放几枪！"然后他又笑了，朝家走去。不一会儿，他开始吹起了口哨，这是他心情好的时候的习惯。
+“我猜，”他嘟囔道，“我可以拆掉他的掩体。他不会知道是谁干的。但那没什么用；他会再搭一个。而且，那也不对。他完全有权在这里搭掩体，搭好了就是他的，我没有权利碰它。我不会做我没有权利做的事。那不诚实。我必须想出其他办法来救那些鸭子。”
+他雀斑脸上的眉头皱得更深了，他一动不动地坐了很久。突然，他的表情舒展了，他跳了起来。他开始笑了。“我想到了！”他大声说。“我自己也去放几枪！”然后他又笑了，朝家走去。不一会儿，他开始吹起了口哨，这是他心情好的时候的习惯。
 乌鸦布莱基看着他走了，心里非常满意。他不知道布朗农夫的儿子在计划做什么，但他有感觉他在计划做些什么，而且一切都会好的。如果布莱基能听懂布朗农夫的儿子关于自己也去放几枪的话，也许他就不会那么确定了。
-但事实上，布莱基飞走去忙自己的事了，非常满意地认为一切都会好的，他再也不用为那些鸭子担心了。绿森林和绿草地上的小动物们没有谁比乌鸦布莱基更了解布朗农夫的儿子。没有人比他更清楚布朗农夫的儿子是他们最好的朋友。"现在没事了，"布莱基笑了。"现在没事了。"当布朗农夫的儿子欢快的口哨声乘着快乐的小风飘回他耳中时，他又重复了一遍："现在没事了。"
+但事实上，布莱基飞走去忙自己的事了，非常满意地认为一切都会好的，他再也不用为那些鸭子担心了。绿森林和绿草地上的小动物们没有谁比乌鸦布莱基更了解布朗农夫的儿子。没有人比他更清楚布朗农夫的儿子是他们最好的朋友。“现在没事了，”布莱基笑了。“现在没事了。”当布朗农夫的儿子欢快的口哨声乘着快乐的小风飘回他耳中时，他又重复了一遍：“现在没事了。”
 
 ## XXV Blacky Gets a Dreadful Shock / 布莱基受到了可怕的打击
 
@@ -804,17 +804,17 @@ He had to hurry, for it was later than usual, and he was afraid to be out after 
 > —— 乌鸦布莱基
 
 这天下午早些时候，乌鸦布莱基在他靠近大河的那棵最喜欢的树顶上。他不知道将要发生什么，但他凭直觉感觉会有什么事发生，他打算在场看个究竟。他在那里坐了很久，什么异常的事情也没看到。最后他发现绿草地远处有一个小小的身影。即使隔得那么远，他也知道那是谁——是布朗农夫的儿子，他正朝大河这边走来。
-"我就知道，"布莱基笑了。"他是来这里赶走那个猎人的。"
+“我就知道，”布莱基笑了。“他是来这里赶走那个猎人的。”
 那个小小的身影越来越大。毫无疑问是布朗农夫的儿子。突然，布莱基的眼睛瞪得溜圆，看起来都要从眼眶里蹦出来了。他发现布朗农夫的儿子手里拿着什么东西，那东西是一把枪！是的，先生，布朗农夫的儿子拿着一把可怕的枪！如果布莱基能揉揉眼睛的话，他一定会揉的，好确认自己的眼睛没有毛病。
-"一把枪！"布莱基嘶哑地说。"布朗农夫的儿子拿着一把可怕的枪！这是什么意思？"
-布朗农夫的儿子越走越近，布莱基现在能清楚地看到那把可怕的枪了。突然一个念头钻进他的脑袋。"也许他要去射那个猎人！"布莱基想，不知怎么的心里好受了些。
+“一把枪！”布莱基嘶哑地说。“布朗农夫的儿子拿着一把可怕的枪！这是什么意思？”
+布朗农夫的儿子越走越近，布莱基现在能清楚地看到那把可怕的枪了。突然一个念头钻进他的脑袋。“也许他要去射那个猎人！”布莱基想，不知怎么的心里好受了些。
 布朗农夫的儿子在猎人掩体下游一段距离的地方到了大河边。他把枪放在岸上，走到水边。那里的芦苇长得非常茂密，布朗农夫的儿子在芦苇丛中忙活了一阵子。布莱基从他高高的栖息处可以看到他，越看越困惑。看起来布朗农夫的儿子在搭一个和猎人差不多的掩体。最后他搬了一根旧圆木到那里，拿起枪坐了下来，就像前一天下午猎人在他的掩体里一样。在那里他隐藏得很好，只有从布莱基那样高的地方才能看到。
-"我——我——我真不敢相信他要自己去射那些鸭子，"布莱基倒吸了一口凉气。"如果有人告诉我，我绝不会相信。不，先生，我不会相信的。我——我——现在也不信。布朗农夫的儿子拿着可怕的枪去打猎！可是我不得不相信自己的眼睛。"
+“我——我——我真不敢相信他要自己去射那些鸭子，”布莱基倒吸了一口凉气。“如果有人告诉我，我绝不会相信。不，先生，我不会相信的。我——我——现在也不信。布朗农夫的儿子拿着可怕的枪去打猎！可是我不得不相信自己的眼睛。”
 上游传来一个声音。那是船桨在水里的声音。那个猎人正划着船沿大河下来。和前一天一样，他在他的掩体上方上了岸，然后走到了掩体那里。
-"这不是我该待的地方，"布莱基嘀咕道。"他会记得昨天是我吓走了那些鸭子，他很可能会试图射杀我。"
+“这不是我该待的地方，”布莱基嘀咕道。“他会记得昨天是我吓走了那些鸭子，他很可能会试图射杀我。”
 布莱基展开黑色的翅膀，匆匆离开了树顶，朝绿草地深处另一棵树飞去——在那里他比较安全，但看得就不那么清楚了。他在那里一直待到黑影提醒他该回绿森林了。
-他必须赶快，因为比平常晚了，他害怕天黑后还在外面。就在他到达绿森林的时候，他听到了大河方向传来隐约的"砰、砰"声，他知道那是从布朗农夫的儿子藏身的芦苇丛方向传来的。
-"是真的，"布莱基嘶哑地说。"布朗农夫的儿子变成了猎人。"这对布莱基来说是一个可怕的打击，他过了很久才能入睡。
+他必须赶快，因为比平常晚了，他害怕天黑后还在外面。就在他到达绿森林的时候，他听到了大河方向传来隐约的“砰、砰”声，他知道那是从布朗农夫的儿子藏身的芦苇丛方向传来的。
+“是真的，”布莱基嘶哑地说。“布朗农夫的儿子变成了猎人。”这对布莱基来说是一个可怕的打击，他过了很久才能入睡。
 
 ## XXVI Why the Hunter Got No Ducks / 猎人为什么没有射到鸭子
 
@@ -829,13 +829,13 @@ Instantly Dusky and his flock turned and on swift wings swung off and up the riv
 He once more made himself comfortable and settled down for a long wait. The Black Shadows crept out from the farther bank of the Big River. Jolly, round red Mr. Sun had gone to bed, and the first little star was twinkling high overhead. It was very still and peaceful. From out in the middle of the Big River sounded a low "quack"; Dusky and his flock were swimming in this time. Presently the hunter could see a silver line on the water, and then he made out nine black spots. In a few minutes those Ducks would be where he could shoot them. "Bang, bang" went that gun below him again. With a roar of wings, Dusky and his flock were in the air and away. That hunter stood up and said things, and they were not nice things. He knew that those Ducks would not come back again that night, and that once more he must go home empty-handed. But first he would find out who that other hunter was and what luck he had had, so he tramped down the shore to where that gun had seemed to be. He found the blind of Farmer Brown's boy, but there was no one there. You see, as soon as he had fired his gun the last time, Farmer Brown's boy had slipped out and away. And as he tramped across the Green Meadows toward home with his gun, he chuckled. "He didn't get those Ducks this time," said Farmer Brown's boy.
 ===Chinese===
 那个划船沿大河下来、在达斯奇黑鸭和他的鸭群每晚都能找到美味黄玉米的芦苇丛附近登陆的猎人，看到乌鸦布莱基在他靠近时飞离了某棵树的顶。
-"你没等我走近就走了算你聪明，"猎人说。"你够聪明，知道同样的把戏不能在我身上使两次。昨晚你吓走了那些鸭子，但如果你再试一次，我保证射中你，就像你的外套一样黑。"
+“你没等我走近就走了算你聪明，”猎人说。“你够聪明，知道同样的把戏不能在我身上使两次。昨晚你吓走了那些鸭子，但如果你再试一次，我保证一枪打中你，就像你的羽毛是黑的一样千真万确。”
 然后猎人走到他的掩体那里——你知道，那是他用灌木和芦苇搭的藏身处——在后面坐下来，端着可怕的枪等着达斯奇黑鸭和他的鸭群。
-你还记得大河沿岸更远的地方有布朗农夫的儿子，藏在他那天下午搭的掩体里。猎人根本看不到他。他一点也不觉得还有别人在附近。"那只乌鸦走了，我想今晚能射到鸭子了，"猎人想，看了看他的枪，确认它已经准备好了。
-在西边，快乐、圆滚滚、红彤彤的太阳先生开始到紫山后面睡觉了，黑影蔓延出来。在大河远处，猎人看到一条快速移动的黑色线条刚好在水面上方。"他们来了，"他一边说，一边急切地看着那条黑线越来越近。
-那些黑色的大鸟在猎人蹲伏的掩体对面的大河上方盘旋了两圈。很明显，他们的领头鸭达斯奇记得前一天晚上布莱基的警告。但这次没有警告。一切看起来都很安全。鸭群又盘旋了一圈，然后径直朝他们希望找到更多玉米的地方飞去。猎人蹲得更低了。鸭子们几乎近到可以射杀的距离了，就在这时，"砰、砰"一声，不远处一支枪响了。
-达斯奇和他的鸭群立刻转身，快速振翅飞离了大河上游。如果说有失望的猎人的话，那就是蹲在掩体里的那个猎人。"另外有人在打猎，他破坏了我这次的射击，"他嘟囔道。"他一定在下游更远的地方有个掩体。大概是我没看到的其他鸭子飞到了他那里。不知道他射到了没有。希望下次那些鸭子先飞到我这里来。"
-他又让自己舒服地坐下来，准备长时间等待。黑影从大河对岸蔓延出来。快乐、圆滚滚、红彤彤的太阳先生已经上床睡觉了，第一颗小星星在高高的头顶上闪烁。四周非常安静平和。从大河中央传来低低的"呱呱"声；达斯奇和他的鸭群这次是游过来的。不一会儿猎人可以看到水面上有一条银色的线条，然后他辨认出九个黑色的斑点。再过几分钟那些鸭子就到了他可以射杀的距离。"砰、砰"——下面那支枪又响了。随着翅膀的轰鸣，达斯奇和他的鸭群腾空飞走了。那个猎人站起来说了一些话，都不是什么好话。他知道那些鸭子今晚不会回来了，他又得空手回家了。但他要先弄清楚另一个猎人是谁、运气怎么样，于是他沿着岸朝那支枪响的地方走去。他找到了布朗农夫的儿子的掩体，但里面没有人。你知道的，布朗农夫的儿子最后一次开枪后就溜走了。当他扛着枪穿过绿草地朝家走的时候，他笑了。"这次他没射到那些鸭子，"布朗农夫的儿子说。
+你还记得大河沿岸更远的地方有布朗农夫的儿子，藏在他那天下午搭的掩体里。猎人根本看不到他。他一点也不觉得还有别人在附近。“那只乌鸦走了，我想今晚能射到鸭子了，”猎人想，看了看他的枪，确认它已经准备好了。
+在西边，快乐、圆滚滚、红彤彤的太阳先生开始到紫山后面睡觉了，黑影蔓延出来。在大河远处，猎人看到一条快速移动的黑色线条刚好在水面上方。“他们来了，”他一边说，一边急切地看着那条黑线越来越近。
+那些黑色的大鸟在猎人蹲伏的掩体对面的大河上方盘旋了两圈。很明显，他们的领头鸭达斯奇记得前一天晚上布莱基的警告。但这次没有警告。一切看起来都很安全。鸭群又盘旋了一圈，然后径直朝他们希望找到更多玉米的地方飞去。猎人蹲得更低了。鸭子们几乎近到可以射杀的距离了，就在这时，“砰、砰”一声，不远处一支枪响了。
+达斯奇和他的鸭群立刻转身，快速振翅飞离了大河上游。如果说有失望的猎人的话，那就是蹲在掩体里的那个猎人。“另外有人在打猎，他破坏了我这次的射击，”他嘟囔道。“他一定在下游更远的地方有个掩体。大概是我没看到的其他鸭子飞到了他那里。不知道他射到了没有。希望下次那些鸭子先飞到我这里来。”
+他又让自己舒服地坐下来，准备长时间等待。黑影从大河对岸蔓延出来。快乐、圆滚滚、红彤彤的太阳先生已经上床睡觉了，第一颗小星星在高高的头顶上闪烁。四周非常安静平和。从大河中央传来低低的“呱呱”声；达斯奇和他的鸭群这次是游过来的。不一会儿猎人可以看到水面上有一条银色的线条，然后他辨认出九个黑色的斑点。再过几分钟那些鸭子就到了他可以射杀的距离。“砰、砰”——下面那支枪又响了。随着翅膀的轰鸣，达斯奇和他的鸭群腾空飞走了。那个猎人站起来说了一些话，都不是什么好话。他知道那些鸭子今晚不会回来了，他又得空手回家了。但他要先弄清楚另一个猎人是谁、运气怎么样，于是他沿着岸朝那支枪响的地方走去。他找到了布朗农夫的儿子的掩体，但里面没有人。你知道的，布朗农夫的儿子最后一次开枪后就溜走了。当他扛着枪穿过绿草地朝家走的时候，他笑了。“这次他没射到那些鸭子，”布朗农夫的儿子说。
 
 ## XXVII The Hunter Gives Up / 猎人放弃了
 
@@ -856,19 +856,19 @@ Farmer Brown's boy grinned more broadly than before. "None," said he. "I guess I
 The hunter lost patience. He tried to order Farmer Brown's boy away. But the latter said he had as much right there as the hunter had, and the hunter knew that this was so. Finally he gave up, and muttering angrily, he went back to his blind. Again the gun of Farmer Brown's boy frightened away the Ducks just as they were coming in.
 The next afternoon there was no hunter nor the next, though Farmer Brown's boy was there. The hunter had decided that it was a waste of time to hunt there while Farmer Brown's boy was about.
 ===Chinese===
-乌鸦布莱基不知道该怎么想了。他无法让自己相信布朗农夫的儿子真的变成了猎人，但他还能相信什么呢？他不是亲眼看到布朗农夫的儿子拿着可怕的枪藏在大河边的芦苇丛里，等着达斯奇黑鸭和他的鸭群飞来吗？他不是亲耳听到了那把枪的"砰、砰"声吗？
+乌鸦布莱基不知道该怎么想了。他无法让自己相信布朗农夫的儿子真的变成了猎人，但他还能相信什么呢？他不是亲眼看到布朗农夫的儿子拿着可怕的枪藏在大河边的芦苇丛里，等着达斯奇黑鸭和他的鸭群飞来吗？他不是亲耳听到了那把枪的“砰、砰”声吗？
 第二天一大早，布莱基就匆匆赶到了布朗农夫的儿子藏身的芦苇丛那里。他用锐利的眼睛寻找羽毛——羽毛能说明有鸭子被射杀了。但一根羽毛也没有。没有任何迹象表明发生过这么可怕的事情。也许布朗农夫的儿子射那些鸭子时打偏了。布莱基摇了摇头，决定不跟任何人提起布朗农夫的儿子和那把可怕枪的事。
 你可以确定，下午早些时候他就坐在了大河边他最喜欢的树顶上。当他又一次看到布朗农夫的儿子扛着可怕的枪、步履沉重地穿过绿草地走向大河时，他的心沉了下去。布朗农夫的儿子没有去同一个藏身处，而是在更远的地方搭了一个新的。
 然后猎人比平常早一点来了。他没有在自己的掩体处停留，而是径直走向布朗农夫的儿子最初搭的那个掩体。当然，里面没有人。猎人看起来既高兴又失望。他回到自己的掩体坐下来，一边等鸭子来，一边注视着另一个掩体，看昨晚那个不知名的猎人会不会出现。当然没有，当猎人终于看到鸭子飞来时，他确信这次能射到一些了。
-但和前一天晚上一样的事再次发生了。就在鸭子们几乎近到可以射杀的距离时，"砰、砰"一声枪响，鸭子飞走了。他们没有再回来，失望的猎人又一次空手而归。
-第二天下午他很早就到了。他在布朗农夫的儿子到达之前就到了，当布朗农夫的儿子来的时候，猎人当然看到了他。他走到布朗农夫的儿子藏身的芦苇丛那里。"你好！"他说。"你就是昨晚和前天晚上在这里开枪的人吗？"
-布朗农夫的儿子咧嘴笑了。"是的，"他说。
-"运气怎么样？"猎人问。
-"好极了，"布朗农夫的儿子回答。
-"射到几只鸭子？"猎人问。
-布朗农夫的儿子笑得更开了。"一只也没有，"他说。"我猜我枪法不太好。"
-"那你为什么说运气好？"猎人追问。
-"哦，"布朗农夫的儿子回答，"我有幸看到了那些鸭子，还有开枪的乐趣，"他又笑了。
+但和前一天晚上一样的事再次发生了。就在鸭子们几乎近到可以射杀的距离时，“砰、砰”一声枪响，鸭子飞走了。他们没有再回来，失望的猎人又一次空手而归。
+第二天下午他很早就到了。他在布朗农夫的儿子到达之前就到了，当布朗农夫的儿子来的时候，猎人当然看到了他。他走到布朗农夫的儿子藏身的芦苇丛那里。“你好！”他说。“你就是昨晚和前天晚上在这里开枪的人吗？”
+布朗农夫的儿子咧嘴笑了。“是的，”他说。
+“运气怎么样？”猎人问。
+“好极了，”布朗农夫的儿子回答。
+“射到几只鸭子？”猎人问。
+布朗农夫的儿子笑得更开了。“一只也没有，”他说。“我猜我枪法不太好。”
+“那你为什么说运气好？”猎人追问。
+“哦，”布朗农夫的儿子回答，“我有幸看到了那些鸭子，还有开枪的乐趣，”他又笑了。
 猎人失去了耐心。他试图命令布朗农夫的儿子离开。但后者说他和猎人有同样的权利待在那里，猎人知道这是事实。最后他放弃了，愤怒地嘟囔着回到了自己的掩体。布朗农夫的儿子的枪又一次在鸭子飞来时把他们吓走了。
 第二天下午没有猎人，第三天也没有，虽然布朗农夫的儿子在那里。猎人认定在布朗农夫的儿子附近打猎是浪费时间。
 
@@ -903,22 +903,22 @@ Blacky was right. Farmer Brown's boy had taken that way of making sure that the 
 > —— 乌鸦布莱基
 
 每天早上，乌鸦布莱基都会到大河岸边的芦苇丛去，希望能找到达斯奇黑鸭。布莱基很焦急。他担心达斯奇或他鸭群中的一些鸭子被射杀了，他想知道结果。你知道的，他知道布朗农夫的儿子一直在那里开枪。终于，一天一大早，他在芦苇和水草丛中找到了达斯奇和他的鸭群。他急切地数了数。九只。一只也没少。布莱基松了口气，落在岸边达斯奇打盹的地方附近。
-"你好！"布莱基说。
-达斯奇猛地惊醒了。"你好，"他说。
-"我听到这里响起了可怕的枪声，害怕你或者你鸭群中的一些鸭子被射中了，"布莱基说。
-"我们连一根毛都没掉，"达斯奇断言。"那枪不是朝我们开的。"
-"那是朝谁开的？"布莱基追问。
-"我一点都不知道，"达斯奇回答。
-"你在这里看到过别的鸭子吗？"布莱基问。
-"一只也没有，"达斯奇立刻回答。"如果有别的鸭子，我想我们会知道的。"
-"你知道吗，那可怕的枪响的时候，灌木丛后面还有另一把可怕的枪？"布莱基问。
-达斯奇摇了摇头。"不知道，"他说。"但我早就学到了，有一把可怕枪的地方很可能还有更多，所以当我听到那一声枪响时，我赶紧带着鸭群离开了这里。我们不想冒任何风险。"
-"你做得太对了，"布莱基回答。"一直有一个猎人躲在那些灌木丛后面。我曾经警告过你一次。"
-"这倒提醒了我，我还没谢过你呢，"达斯奇说。"我知道这里有什么不对劲，但不知道是什么。原来是猎人。我想我听从你的警告是对的。"
-"我想是的，"布莱基干巴巴地回嘴道。"你现在改在白天来这里而不是晚上了吗？"
-"没有，"达斯奇回答。"我们天黑后才来，在这里过夜。天黑后猎人就没什么好怕的了。我们放弃了傍晚之前的来这里。从那以后，我们就再也没听到过枪声。"
+“你好！”布莱基说。
+达斯奇猛地惊醒了。“你好，”他说。
+“我听到这里响起了可怕的枪声，害怕你或者你鸭群中的一些鸭子被射中了，”布莱基说。
+“我们连一根毛都没掉，”达斯奇断言。“那枪不是朝我们开的。”
+“那是朝谁开的？”布莱基追问。
+“我一点都不知道，”达斯奇回答。
+“你在这里看到过别的鸭子吗？”布莱基问。
+“一只也没有，”达斯奇立刻回答。“如果有别的鸭子，我想我们会知道的。”
+“你知道吗，那可怕的枪响的时候，灌木丛后面还有另一把可怕的枪？”布莱基问。
+达斯奇摇了摇头。“不知道，”他说。“但我早就学到了，有一把可怕枪的地方很可能还有更多，所以当我听到那一声枪响时，我赶紧带着鸭群离开了这里。我们不想冒任何风险。”
+“你做得太对了，”布莱基回答。“一直有一个猎人躲在那些灌木丛后面。我曾经警告过你一次。”
+“这倒提醒了我，我还没谢过你呢，”达斯奇说。“我知道这里有什么不对劲，但不知道是什么。原来是猎人。我想我听从你的警告是对的。”
+“我想是的，”布莱基干巴巴地回嘴道。“你现在改在白天来这里而不是晚上了吗？”
+“没有，”达斯奇回答。“我们天黑后才来，在这里过夜。天黑后猎人就没什么好怕的了。我们已经不再在傍晚之前来这里了。从那以后，我们就再也没听到过枪声。”
 布莱基又聊了一会儿，然后飞去找早餐了。他飞翔时心情轻松，精明的小眼睛闪闪发光。
-"我本应该更了解布朗农夫的儿子，不该怀疑他的，"他想。"我现在知道他为什么拿着那把可怕的枪了。他是想吓走那些鸭子，好让猎人没有机会射杀它们。他不是在射任何东西。他只是朝天上开枪，把鸭子吓走。我对此一清二楚，就像亲眼看到他做的一样。我再也不会怀疑布朗农夫的儿子了。我很庆幸我没有跟任何人提起看到他拿着可怕枪的事。"
+“我本应该更了解布朗农夫的儿子，不该怀疑他的，”他想。“我现在知道他为什么拿着那把可怕的枪了。他是想吓走那些鸭子，好让猎人没有机会射杀它们。他不是在射任何东西。他只是朝天上开枪，把鸭子吓走。我对此一清二楚，就像亲眼看到他做的一样。我再也不会怀疑布朗农夫的儿子了。我很庆幸我没有跟任何人提起看到他拿着可怕枪的事。”
 布莱基是对的。布朗农夫的儿子用这种方式来确保那个最初用撒在掩体前芦苇丛中的黄玉米引诱鸭子的猎人没有机会杀死它们中的任何一只。表面上看起来像是敌人，实际上他一直都在保护达斯奇黑鸭和他的鸭群。
 
 ## XXIX Blacky Discovers an Egg / 布莱基发现了一个蛋
@@ -932,8 +932,8 @@ It was on one of these silent visits that Blacky spied something which he couldn
 ===Chinese===
 如你所知，布莱基很喜欢蛋。在这一点上他和很多人很像，比如布朗农夫的儿子。但因为布莱基不能像布朗农夫的儿子那样养母鸡，他就不得不偷蛋吃，否则就吃不到。如果说到实在的、日常的真话，我想布莱基坚持说他并不比布朗农夫的儿子更像小偷，这话不算太错。布莱基说母鸡下的蛋属于母鸡，他——布莱基——拿蛋的权利和布朗农夫的儿子一样大。他完全忽略了布朗农夫的儿子喂养母鸡、把拿蛋当作报酬这个事实。不管怎样，布朗农夫的儿子是这么说的，但我不知道母鸡们是不是也这样理解。
 所以乌鸦布莱基看不出为什么有机会的时候他不该拿一个蛋。他偷母鸡的蛋的机会并不常有，因为母鸡通常都在鸡舍里下蛋，而布莱基太多疑了，不敢冒险进去。他能得到的蛋主要是绿森林和老果园里邻居们的蛋。但偶尔会有愚蠢的母鸡在鸡舍外面某个地方筑巢，如果布莱基碰巧发现了，这个黑色的淘气鬼就会从其他恶作剧中挤出每一分钟来观察，寻找偷蛋的机会。
-布莱基完全知道布朗农夫的儿子认为他是个无赖，正因如此，布莱基在靠近布朗农夫或任何其他人之前非常小心，确保自己不会冒被射杀的风险。布莱基和任何人一样清楚枪是什么样子。他还知道如果没有可怕的枪，布朗农夫或其他人对他做不了什么。所以当他看到布朗农夫在田里干活时，布莱基常常会直接飞过他的头顶，以最气人的方式大叫"哇、哇、哇、哇——哇！"，布朗农夫的儿子坚持说他看到布莱基在做这事时还眨了眼。
-但布莱基在布朗农夫的房子和谷仓周围不会做这种事。你知道的，他学会了建筑物有门窗，从其中一扇门窗随时可能射出一把可怕的枪。虽然他怀疑布朗农夫的儿子现在不会试图伤害他，但布莱基天性谨慎，绝不冒险。所以当他到布朗农夫的房子和谷仓周围侦察时，他会等到确信没有人的时候才去，而且一点也不出声。他先坐在一棵高大的树上，从那里可以观察布朗农夫的家。当他确信路上安全时，就飞到老果园，从那里检查谷仓周围，一声不吭。如果他完全确定没有人，他有时会落到鸡院子里，如果那里有玉米的话就自己拿一些吃。
+布莱基完全知道布朗农夫的儿子认为他是个无赖，正因如此，布莱基在靠近布朗农夫或任何其他人之前非常小心，确保自己不会冒被射杀的风险。布莱基和任何人一样清楚枪是什么样子。他还知道如果没有可怕的枪，布朗农夫或其他人对他做不了什么。所以当他看到布朗农夫在田里干活时，布莱基常常会直接飞过他的头顶，以最气人的方式大叫“哇、哇、哇、哇——哇！”，布朗农夫的儿子坚持说他看到布莱基在做这事时还眨了眼。
+但布莱基在布朗农夫的房子和谷仓周围不会做这种事。你知道的，他学会了建筑物有门窗，从其中一扇门窗里随时可能伸出一把可怕的枪砰地开火。虽然他怀疑布朗农夫的儿子现在不会试图伤害他，但布莱基天性谨慎，绝不冒险。所以当他到布朗农夫的房子和谷仓周围侦察时，他会等到确信没有人的时候才去，而且一点也不出声。他先坐在一棵高大的树上，从那里可以观察布朗农夫的家。当他确信路上安全时，就飞到老果园，从那里检查谷仓周围，一声不吭。如果他完全确定没有人，他有时会落到鸡院子里，如果那里有玉米的话就自己拿一些吃。
 正是在这些悄无声息的拜访中，布莱基发现了一样他无法忘记的东西。那是鸡舍门口里面的一个盒子。盒子里有一些干草，在干草中间他确信看到了一个蛋。事实上，他确信看到了两个蛋。要不是一只母鸡从那个盒子里跳出来、闹出很大动静，他可能还不会注意到它们。那只母鸡看起来并不害怕，反而很骄傲。她到底有什么值得骄傲的，布莱基想不通，但他没留下来弄明白。她制造的噪音让他紧张。他害怕会引来别人查看发生了什么事。于是他展开黑色的翅膀，像来时一样悄无声息地飞走了。
 ===Original===
 As he was flying away he saw those eggs. You see, as he rose into the air, he managed to pass that open door in such a way that he could glance in. That one glance was enough. You know Blacky's eyes are very sharp. He saw the hay in the box and the two eggs in the hay, and that was enough for him. From that instant Blacky the Crow began to scheme and plan to get one or both of those eggs. It seemed to him that he never, never, had wanted anything quite so much, and he was sure that he would not and could not be happy until he succeeded in getting one.
@@ -953,13 +953,13 @@ He didn't fly straight there. Oh, my, no! Blacky is too clever to do anything li
 Blacky closed his eyes for just a second, and when he did that he seemed to see himself eating one of those eggs. "What are you afraid of?" he muttered to himself as he opened his eyes. Then with a hurried look in all directions, he flew up to the edge of the box. There lay the two eggs!
 ===Chinese===
 眼不见，心不烦。这是你常听到的一句话。有时候可能是真的，但在很多时候远远不是这样。就拿布莱基来说吧。他只是往布朗农夫的鸡舍门口里面的那个巢瞥了一眼，但那一眼就足以让他看到那里有两个蛋。然后，当他朝绿森林飞走的时候，那些蛋当然看不到了。但你以为它们在他的脑子里也消失了吗？完全没有！一点都没有！事实上，那些蛋在布莱基的脑子里挥之不去。他想不了别的事情。他径直飞到绿森林荒凉地带的一棵高大的松树上。每当布莱基想思考或者策划恶作剧时，他就会去找那棵特别的树，在宽大树枝的庇护下避开好奇的目光，坐在那里一动不动。
-"我想要那些蛋中的一个，"布莱基一边嘀咕，一边在那棵高大松树某根特别的树枝上某个特别的位置舒舒服服地安顿下来。确实，那根特别的树枝完全可以说是"恶作剧之枝"，因为布莱基大多数恶作剧都是在这根树枝上想出来和策划的——正是这些恶作剧让他这么出名。"是的，先生，"他继续说，"我想要一个蛋，而且更重要的是，我一定能弄到一个。"
+“我想要那些蛋中的一个，”布莱基一边嘀咕，一边在那棵高大松树某根特别的树枝上某个特别的位置舒舒服服地安顿下来。确实，那根特别的树枝完全可以说是“恶作剧之枝”，因为布莱基大多数恶作剧都是在这根树枝上想出来和策划的——正是这些恶作剧让他这么出名。“是的，先生，”他继续说，“我想要一个蛋，而且更重要的是，我一定能弄到一个。”
 他半闭着眼睛，头向后仰，吞了几下口水，好像已经尝到了其中一个蛋的味道。
-"一个蛋比一整巢知更鸟的蛋还有味道。我已经很久没尝到母鸡的蛋了，现在就是我的机会。我不喜欢钻进那个鸡舍里，虽然只是在门口里面。我对门有种不信任感。它们总是出其不意地关上。我也许可以找比利大叔负鼠帮我把蛋带出来。但仔细想想这个计划行不通，因为我信不过比利大叔。那个老坏蛋自己就太喜欢吃蛋了。我愿意跟他分，但他肯定会先吃掉他的那份，我怕他吃得太好吃了会把另一个也吃掉。不行。我得自己去弄那些蛋。这是我唯一能确定的方法。"
-"最要紧的是确保布朗农夫的儿子和布朗农夫本人不在附近。他们应该很快就会到玉米地去。等他们到了那里，我只需要看准机会溜进去就行。用不了多久的。布莱基，只要一点点勇气，只要一点点勇气！这世上值得拥有的东西没有不冒风险就能得到的。最要紧的是把风险降到最小。"
+“一个蛋比一整巢知更鸟的蛋还有味道。我已经很久没尝到母鸡的蛋了，现在就是我的机会。我不喜欢钻进那个鸡舍里，虽然只是在门口里面。我对门有种不信任感。它们总是出其不意地关上。我也许可以找比利大叔负鼠帮我把蛋带出来。但仔细想想这个计划行不通，因为我信不过比利大叔。那个老坏蛋自己就太喜欢吃蛋了。我愿意跟他分，但他肯定会先吃掉他的那份，我怕他吃得太好吃了会把另一个也吃掉。不行。我得自己去弄那些蛋。这是我唯一能确定的方法。”
+“最要紧的是确保布朗农夫的儿子和布朗农夫本人不在附近。他们应该很快就会到玉米地去。等他们到了那里，我只需要看准机会溜进去就行。用不了多久的。布莱基，只要一点点勇气，只要一点点勇气！这世上值得拥有的东西没有不冒风险就能得到的。最要紧的是把风险降到最小。”
 布莱基抖了抖羽毛，然后像飞进来时一样悄无声息地飞出了那棵高大的松树。他径直朝布朗农夫的玉米地飞去。当他近到可以俯瞰整片玉米地时，他落到一根栅栏柱的顶上，在那里等着。他没有等多久。事实上，他才到那里没几分钟，就看到两个人沿着长巷朝玉米地走来。他锐利地看了看他们，然后满意地舒了一口气。是布朗农夫和布朗农夫的儿子。不一会儿他们就到了玉米地，走了进去。然后他们开始干活，布莱基知道就他们而言，去鸡院子的路已经畅通了。
 他没有直接飞去那里。哦，天哪，当然没有！布莱基太聪明了，不会做那种事。他朝绿森林飞去。当他知道玉米地里的人已经看不到他了，他就转身飞到老果园，从一棵老苹果树的顶上仔细观察鸡院子、谷仓院子、布朗农夫的房子和谷仓，确保绝对没有危险在附近。当他完全确定后，他像以前很多次那样悄无声息地飞落到鸡院子里。他假装在找散落的玉米粒，但一直在悄悄地朝鸡舍那扇开着的门靠近。最后他能看到那个装着干草的盒子了。他径直走到开着的门前往里看。他看不到有什么好怕的。但他还是犹豫了。他确实很不想进那扇门，哪怕只是一分钟——而飞到那个巢上拿一个蛋所需要的就只有这么一分钟。
-布莱基闭了一秒钟的眼睛，当他闭上眼睛的时候，他仿佛看到自己正在吃其中一个蛋。"你怕什么？"他睁开眼睛时自言自语道。然后他匆匆四处看了看，飞到了盒子的边缘。两个蛋就躺在那里！
+布莱基闭了一秒钟的眼睛，当他闭上眼睛的时候，他仿佛看到自己正在吃其中一个蛋。“你怕什么？”他睁开眼睛时自言自语道。然后他匆匆四处看了看，飞到了盒子的边缘。两个蛋就躺在那里！
 
 ## XXXI An Egg That Wouldn't Behave / 不听话的蛋
 
@@ -983,7 +983,7 @@ Never had Blacky felt more like cawing at the top of his lungs. You see, he felt
 这当然全都是胡话。当然。谁听说过蛋还会听话或者不听话的？没有人。至少我认识的人中没有，除非是布莱基。这些天最好不要在布莱基面前提蛋。他在场的时候，蛋是一个禁忌话题。布莱基光是听到蛋这个字就可能有点不高兴。我不觉得该完全怪他。如果你*以为*自己对一件事无所不知，结果发现你其实什么都不知道，你会是什么感觉？乌鸦布莱基现在就是这种状况。
 如果有人告诉布莱基他并不是对蛋无所不知，他一定会笑话这个想法。他——布莱基——不就是从蛋里孵出来的吗？而且从他长大以后，不就一直在找蛋、偷蛋、吃蛋吗？如果连他都不了解蛋，还有谁了解？这是他在拜访布朗农夫的鸡舍之前会说的话。从那以后，在布莱基面前提蛋就不再是明智之举了。
 当布莱基看到布朗农夫的鸡舍巢里的两个蛋时，他多么希望能两个都拿走。但他不能。他只能拿一个。他必须在走得掉的时候做出选择。该拿哪个呢？
-人生中常常有这样的事：那些看起来无关紧要、本身不过是鸡毛蒜皮的事，结果恰恰相反。就布莱基所见，拿哪个蛋都一样，只是一个比另一个大一点。但事实上，这有着天壤之别。一个是棕色的，非常好看好。另一个——两个中较大的那个——是白色的，也非常好看看。事实上，布莱基觉得白色的那个更好看，因为它非常光滑闪亮。所以，部分因为这个原因，部分因为它是最大的那个，布莱基选了白色的那个蛋。他用爪子抓住它，开始带着它飞，但不知怎的他似乎抓不稳。他扑腾着落到门外的地上，在那里找到了更好的抓握方式。就在老丹迪公鸡——低着头、脖子上的羽毛全都因为愤怒而竖起来——朝他冲过来的时候，布莱基腾空飞起，朝老果园上方、绿森林的方向飞去。
+人生中常常有这样的事：那些看起来无关紧要、本身不过是鸡毛蒜皮的事，结果恰恰相反。就布莱基所见，拿哪个蛋都一样，只是一个比另一个大一点。但事实上，这有着天壤之别。一个是棕色的，非常好看。另一个——两个中较大的那个——是白色的，也非常好看。事实上，布莱基觉得白色的那个更好看，因为它非常光滑闪亮。所以，部分因为这个原因，部分因为它是最大的那个，布莱基选了白色的那个蛋。他用爪子抓住它，开始带着它飞，但不知怎的他似乎抓不稳。他扑腾着落到门外的地上，在那里找到了更好的抓握方式。就在老丹迪公鸡——低着头、脖子上的羽毛全都因为愤怒而竖起来——朝他冲过来的时候，布莱基腾空飞起，朝老果园上方、绿森林的方向飞去。
 布莱基从来没有比这更想扯着嗓子大叫了。你知道的，他觉得自己非常聪明，我猜他还觉得自己非常勇敢。他想吹嘘一番。但他没有。他明智地管住了自己的舌头。等他到达安全的地方、吃掉那个蛋之后再吹也不迟。
 ===Original===
 He was halfway across the Old Orchard when he felt that egg beginning to slip. Now at best it isn't easy to carry an egg without breaking it. You know how very careful you have to be. Just imagine how Blacky felt when that egg began to slip. Do what he would, he couldn't get a better grip on it. It slipped a wee bit more. Blacky started down towards the ground. But he wasn't quick enough. Striped Chipmunk, watching Blacky from the old stone wall, saw something white drop from Blacky's claws. He saw Blacky dash after it and clutch at it only to miss it. Then the white thing struck a branch of an old apple tree, bounced off and fell to the ground. Blacky followed it.
@@ -1009,9 +1009,9 @@ Blacky has had very many other adventures, but it would take another book to tel
 布莱基困惑了。他不知道该拿从布朗农夫鸡舍偷来的那个蛋怎么办。它和他见过或听说过的任何蛋都不一样。那是一个非常漂亮的蛋，他本以为它尝起来也一定很好吃，和它看起来一样好吃。即使现在，他仍然相信如果他能尝到的话，它一定会像他期望的那样好。但他怎么尝呢？他打不碎那个蛋壳啊。他从来没有听说过这样的蛋壳。他怀疑其他人也没有听说过。他用他结实的喙敲那个蛋，敲得害怕会把喙敲坏而不是把蛋敲碎。他越是试图打碎它却做不到，就越饿，越确信世界上没有什么东西可能比它更好吃了。
 但老果园不是他处理那个蛋的地方。首先，它离布朗农夫的房子太近了。这让布莱基不安。你知道的，他多少有些做贼心虚的感觉。倒不是他觉得自己做了什么错事。在他的想法里，如果他足够聪明能得到那个蛋，他就有权拥有它，和任何人一样，尤其是布朗农夫的儿子。但他完全不确定布朗农夫的儿子会怎么看这件事。事实上，他有一种感觉，如果被发现拿着那个蛋，布朗农夫的儿子会叫他小偷。再说了，老果园里的锐利眼睛太多了。他想躲到一个能确定独处的地方。这样即使他打不碎那个蛋壳，也不会有人知道。于是他叼起那个蛋径直飞向绿森林，这一次他设法到了那里而没有把蛋弄掉。
 你永远不会想到乌鸦布莱基——这个精明狡猾的家伙——会被闪闪发光的东西吸引，对吧？但确实如此。事实上，布莱基在这方面就像一个小孩子一样。任何闪亮发光的东西都会立刻引起布莱基的兴趣。如果他发现了这类东西，他会把它带到一个秘密的地方，在那里欣赏它、把玩它，最后把它藏起来。如果我不是知道这不可能，我简直会以为布莱基是我认识的某些小男孩的亲戚。那些小男孩的口袋里总是装满了他们从各处捡来的各种无用的零碎东西。布莱基没有口袋，所以他把这类宝贝藏在一个秘密的藏身处，一个宝贝储藏室。他每天都偷偷地去那里，掀开他的宝贝，心满意足地欣赏它们、把玩它们，然后小心地盖回去。
-布莱基首先把这个蛋带到了他家附近，在那里他又试了又试了又试着打碎蛋壳。但蛋壳就是打不碎，即使布莱基完全发了脾气、用尽全力敲打也不行。于是他放弃了，认为这是一件糟糕的事，飞到了他最喜欢的那棵高大松树顶上的栖息处，把蛋留在了地上。但从他坐在高大松树顶上栖息处的位置，他能看到那个气人的蛋——一个闪亮的小白点。当一束快乐的小阳光照到它上面时，它变得非常明亮耀眼，布莱基的目光无法移开。
+布莱基首先把这个蛋带到了他家附近，在那里他又试了一遍又一遍，想打碎蛋壳。但蛋壳就是打不碎，即使布莱基完全发了脾气、用尽全力敲打也不行。于是他放弃了，认为这是一件糟糕的事，飞到了他最喜欢的那棵高大松树顶上的栖息处，把蛋留在了地上。但从他坐在高大松树顶上栖息处的位置，他能看到那个气人的蛋——一个闪亮的小白点。当一束快乐的小阳光照到它上面时，它变得非常明亮耀眼，布莱基的目光无法移开。
 渐渐地，他忘记了那是一个蛋。至少，他忘记了他想吃它。他开始只是看着它就觉得很开心。它可能满足不了他的肚子，但它确实非常满足了他的眼睛。他不再把它当作食物来想，而是完全把它当作一样供观赏和欣赏的东西来看。他很高兴他没能打碎那个蛋壳。
-他又一次展开黑色的翅膀，飞到了那个蛋旁边。他把头歪向一边看了看它。他又把头歪向另一边看了看它。他绕着它走了一圈又一圈，咯咯地笑着，自言自语道："漂亮，漂亮，漂亮，漂亮，全都是我的，我的，我的，我的！漂亮，漂亮，全是我的！"
+他又一次展开黑色的翅膀，飞到了那个蛋旁边。他把头歪向一边看了看它。他又把头歪向另一边看了看它。他绕着它走了一圈又一圈，咯咯地笑着，自言自语道：“漂亮，漂亮，漂亮，漂亮，全都是我的，我的，我的，我的！漂亮，漂亮，全是我的！”
 然后他狡猾地四处张望，确认没有人在看着他。完全确认之后，他把蛋翻过来转过去，心满意足地欣赏个够。最后他叼起蛋，把它带到了他的宝贝屋，非常小心地盖好。那个瓷器巢蛋——他偷来的就是这个——至今仍然是他最珍贵的宝贝，布莱基有时还在想是哪种母鸡下了这样一个硬壳蛋。
 布莱基还有许多其他的冒险故事，但要讲完所有的故事还需要另一本书。那对其他一些也经历过冒险、想让你知道他们故事的小动物们来说不太公平。其中一位就是住在绿森林里的美丽小家伙，所以下一本书将是《林鼠白足》。
 

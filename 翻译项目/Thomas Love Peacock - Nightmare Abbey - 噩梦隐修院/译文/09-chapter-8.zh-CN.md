@@ -1,4 +1,4 @@
-## VIII / VIII
+## VIII / 第八章
 
 ===Original===
 Marionetta observed the next day a remarkable perturbation in Scythrop, for which she could not imagine any probable cause. She was willing to believe at first that it had some transient and trifling source, and would pass off in a day or two; but, contrary to this expectation, it daily increased. She was well aware that Scythrop had a strong tendency to the love of mystery, for its own sake; that is to say, he would employ mystery to serve a purpose, but would first choose his purpose by its capability of mystery. He seemed now to have more mystery on his hands than the laws of the system allowed, and to wear his coat of darkness with an air of great discomfort. All her little playful arts lost by degrees much of their power either to irritate or to soothe; and the first perception of her diminished influence produced in her an immediate depression of spirits, and a consequent sadness of demeanour, that rendered her very interesting to Mr. Glowry; who, duly considering the improbability of accomplishing his wishes with respect to Miss Toobad (which improbability naturally increased in the diurnal ratio of that young lady's absence), began to reconcile himself by degrees to the idea of Marionetta being his daughter.
@@ -94,7 +94,7 @@ Marionetta made many ineffectual attempts to extract from Scythrop the secret of
 **Mr. Flosky.** It is impossible, my dear Miss O'Carroll. I never gave a plain answer to a question in my life.
 
 ===Chinese===
-**玛丽奥内塔.** 您不以为然的这套道德，与您以为然的那套玄学，于我同样陌生；我倒乐意借您之力，弄明白我表兄到底怎么了；我不愿见他快快不乐，而这想必总有个缘由。
+**玛丽奥内塔.** 您不以为然的这套道德，与您以为然的那套玄学，于我同样陌生；我倒乐意借您之力，弄明白我表兄到底怎么了；我不愿见他怏怏不乐，而这想必总有个缘由。
 
 **弗洛斯基先生.** 我倒宁愿设想其中并无缘由：不快活乃是时下的风气。不快活还须有个缘由，未免太平庸；无缘无故而不快活，方是天才的本分：为愁苦而愁苦的艺术，在我们这个时代已臻于至善；古代的《奥德赛》既树立了忍受真实灾祸的光辉典范，自将让位于一部现代《奥德赛》，为我们描出一幅更富教益的图画：在虚构的祸殃之下怨天尤人、全无耐心。
 

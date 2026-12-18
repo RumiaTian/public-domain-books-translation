@@ -52,7 +52,8 @@ He found Agnes walking rapidly backwards and forwards, flushed and excited. “I
 Agnes stopped him there. “Why do I only hear this morning that the Countess and Mrs. James are one and the same person?” she asked distrustfully. “Why was I not told of it last night?”
 
 ===Chinese===
-阿格尼丝打断了他。“为什么我到今天早上才知道伯爵夫人和詹姆斯太太（Mrs. James）是同一个人？”她怀疑地问道。“为什么昨晚没人告诉我？”
+
+阿格尼丝打断了他。“为什么我到今天早上才知道伯爵夫人和詹姆斯夫人（Mrs. James）是同一个人？”她怀疑地问道。“为什么昨晚没人告诉我？”
 
 ===Original===
 “You forget that you had accepted the exchange of rooms before I reached Venice,” Henry replied. “I felt strongly tempted to tell you, even then﻿—but your sleeping arrangements for the night were all made; I should only have inconvenienced and alarmed you. I waited till the morning, after hearing from my brother that you had yourself seen to your security from any intrusion. How that intrusion was accomplished it is impossible to say. I can only declare that the Countess’s presence by your bedside last night was no dream of yours. On her own authority I can testify that it was a reality.”
@@ -190,7 +191,8 @@ The Countess suddenly rose to her feet. “No more of that,” she cried. “Oh,
 She returned again to the writing-table, without waiting to be answered. Her eyes flashed; she looked like her old self once more as she spoke. It was only for a moment. The old ardour and impetuosity were nearly worn out. Her head sank; she sighed heavily as she unlocked a desk which stood on the table. Opening a drawer in the desk, she took out a leaf of vellum, covered with faded writing. Some ragged ends of silken thread were still attached to the leaf, as if it had been torn out of a book.
 
 ===Chinese===
-她没等回答，又回到了写字台前。她的眼睛闪烁着光芒；说话时，她仿佛又恢复了往日的神采。但这只是一瞬间。昔日的激情与急躁几乎消耗殆尽。她垂下头；她沉重地叹了口气，打开了桌上的一个书桌。她拉开书桌的一个抽屉，取出一片羊皮纸，上面覆满了褪色的字迹。一些残破的丝线末端仍连在纸上，仿佛是从书里撕下来的。
+
+她没等回答，又回到了写字台前。她的眼睛闪烁着光芒；说话时，她仿佛又恢复了往日的神采。但这只是一瞬间。昔日的激情与急躁几乎消耗殆尽。她垂下头；她沉重地叹了口气，打开了桌上的一个写字盒。她拉开写字盒的一个抽屉，取出一片羊皮纸，上面覆满了褪色的字迹。一些残破的丝线末端仍连在纸上，仿佛是从书里撕下来的。
 
 ===Original===
 “Can you read Italian?” she asked, handing the leaf to Agnes.

@@ -28,7 +28,7 @@ Toward John Taylor he perceptibly warmed. His business methods were such as a Cr
 Below, Mary Taylor lingered on the porch in strange uncertainty. Harry Cresswell would soon be coming downstairs. Did she want him to find her? She liked him frankly, undisguisedly; but from the love she knew to be so near her heart she recoiled in perturbation. He wooed her﻿—whether consciously or not, she was always uncertain﻿—with every quiet attention and subtle deference, with a devotion seemingly quite too delicate for words; he not only fetched her flowers, but flowers that chimed with day and gown and season﻿—almost with mood. He had a woman’s premonitions in fulfilling her wishes. His hands, if they touched her, were soft and tender, and yet he gave a curious impression of strength and poise and will.
 
 ===Chinese===
-楼下，玛丽·泰勒在游廊上徘徊，心头是一种说不清的不安。哈里·克雷斯韦尔马上就要下楼来了。她想让他找到自己吗？她坦白地、不加掩饰地喜欢他；可对于那份她明知已贴近心口的爱，她却又惶乱地退缩。他向她献着殷勤——究竟是有意还是无意，她始终拿不准——用每一种沉静的体贴、每一种微妙的敬重，用一种似乎纤巧得难以言宣的倾注来向她求欢；他不但给她送花，而且送的花恰与天时、与衣裳、与节令相合——几乎与心境相合。在满足她的心愿上，他有着女人般的预感。他的手若触到她，是柔软而温存的，可他又给人一种奇异的印象——有力、稳健、有意志。
+楼下，玛丽·泰勒在游廊上徘徊，心头是一种说不清的不安。哈里·克雷斯韦尔马上就要下楼来了。她想让他找到自己吗？她坦白地、不加掩饰地喜欢他；可对于那份她明知已贴近心口的爱，她却又惶乱地退缩。他向她献着殷勤——究竟是有意还是无意，她始终拿不准——用每一种沉静的体贴、每一种微妙的敬重，用一种似乎纤巧得难以言宣的倾注来向她求爱；他不但给她送花，而且送的花恰与天时、与衣裳、与节令相合——几乎与心境相合。在满足她的心愿上，他有着女人般的预感。他的手若触到她，是柔软而温存的，可他又给人一种奇异的印象——有力、稳健、有意志。
 
 ===Original===
 Indeed, in all things he was in her eyes a gentleman in the fine old-fashioned aristocracy of the term; her own heart voiced all he did not say, and pleaded for him to her own confusion.
@@ -256,7 +256,7 @@ Cresswell walked thoughtfully to the window, swept back the curtain, and looked 
 
 ===Chinese===
 他的贴身仆役敲了敲门。
-「先生问您是不是忘了今晚是礼拜六晚上，老爷？」萨姆说。
+「先生问您是不是忘了今晚是礼拜六晚上，老爷？」山姆说。
 克雷斯韦尔若有所思地走到窗前，刷地拉开窗帘，朝那片黑暗和沼泽望去。沼泽阴沉地压着，一副威胁相；它背后，夜空染着一层血色。
 「不，」他说，「我不去。」于是他把那片光亮关在了窗外。
 
@@ -310,7 +310,7 @@ Was Elspeth now at peace? Was Death the Way﻿—the wide, dark Way? She had nev
 
 ===Chinese===
 埃尔斯贝思如今安宁了吗？死亡莫非就是那条路——那条宽阔、黑暗的路？她从前从没想过这个，想着想着，她向前爬了几步，怜悯地望进那张可怕的脸。
-「奶娘！」她悄声道——屏着气——「奶娘埃尔斯贝思！」夜的那一头，传来一声悄声的应答：「*埃尔斯贝思！埃尔斯贝思！*」
+「娘！」她悄声道——屏着气——「娘，埃尔斯贝思！」夜的那一头，传来一声悄声的应答：「*埃尔斯贝思！埃尔斯贝思！*」
 
 ===Original===
 Zora sprang to her feet, alert, fearful. With a swing of her arm, she pulled the great oaken door to and dropped the bar into its place. Over the dead she spread a clean white sheet. Into the fire she thrust pine-knots. They glared in vague red, and shadowy brilliance, waving and quivering and throwing up thin swirling columns of black smoke. Then standing beside the fireplace with the white, still corpse between her and the door, she took up her awful vigil.

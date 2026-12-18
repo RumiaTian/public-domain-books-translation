@@ -66,7 +66,7 @@ They took their seats at a small table, and in mutual silence loaded and lighted
 「再见到他？」西姆把自己那双略显迟钝的目光转向说话的人。「你又怎么认得他？」
 凯恩抬手掩住额头，那姿态透着一股说不出的无助。
 「认不得，自然认不得——这事实在蹊跷至极。」
-两人在一张小桌旁落座，又默默无言地各自装烟、点烟。西姆和许多血气方刚的年轻医生一样，自有一套理论——那种唯有严酷的经验才能击碎的革命派理论。私底下，他倾向于把肉体凡胎所承的一切疾苦，首先归咎于紊乱的神经系统。显而易见，凯恩的心思执拗地顺着某一道辙痕打转；这番颠三倒四的言语背后另有隐情；他分明已经把塞特的面具（the Mask of Set）看成了一种奇特而独立的存在。
+两人在一张小桌旁落座，又默默无言地各自装烟、点烟。西姆和许多血气方刚的年轻医生一样，自有一套理论——那种唯有严酷的经验才能击碎的革命派理论。私底下，他倾向于把肉体凡胎所承的一切疾苦，首先归咎于紊乱的神经系统。显而易见，凯恩的心思执拗地顺着某一道辙痕打转；这番颠三倒四的言语背后另有隐情；他分明已经把赛特的面具（the Mask of Set）看成了一种奇特而独立的存在。
 
 ===Original===
 “I gather that you had a stiff bout of it in London?” Sime said suddenly.
@@ -259,8 +259,8 @@ Cairn’s weakness left him, and in its place came an indescribable anger, a lon
 ===Chinese===
 罗伯特·凯恩（Robert Cairn）头很疼，恶心之感阵阵上涌，在楼梯平台上停住脚，俯望着楼下的中庭。他无法对自己掩饰：他是真的病了——不像在伦敦时那样是神经上的病，而是身体上的难受。这过度灼热的空气很难呼吸；它仿佛正从楼下一波一波地升腾上来。
 起初，他只是倦怠地瞥一眼脚下那些人影；随即，他的神态一变，成了紧张的凝注。
-一个戴着塞特的鳄鱼面具的男子，立在一口栽着棕榈的大陶缸旁，正仰望着这方平台！
-凯恩的虚弱霎时无影无踪，取而代之的是一股难以名状的怒火，一股想把拳头捣进那副咧嘴而笑的面具里的渴望。他转过身，脚步轻快地奔下楼梯，只觉浑身骤然涌起一股劲道。到了楼下，他看见那面具正横穿门厅，朝临街的大门而去。凯恩便尽快跟了上去——他不能撒腿奔跑，一跑便会招来不必要的注目。塞特的身影出门上了露台，可待凯恩也推门而出时，他的猎物已经无影无踪。
+一个戴着赛特的鳄鱼面具的男子，立在一口栽着棕榈的大陶缸旁，正仰望着这方平台！
+凯恩的虚弱霎时无影无踪，取而代之的是一股难以名状的怒火，一股想把拳头捣进那副咧嘴而笑的面具里的渴望。他转过身，脚步轻快地奔下楼梯，只觉浑身骤然涌起一股劲道。到了楼下，他看见那面具正横穿门厅，朝临街的大门而去。凯恩便尽快跟了上去——他不能撒腿奔跑，一跑便会招来不必要的注目。赛特的身影出门上了露台，可待凯恩也推门而出时，他的猎物已经无影无踪。
 
 ===Original===
 Then, in an *arabîyeh* just driving off, he detected the hideous mask. Hatless as he was, he ran down the steps and threw himself into another. The carriage-controller was in attendance, and Cairn rapidly told him to instruct the driver to follow the *arabîyeh* which had just left. The man lashed up his horses, turned the carriage, and went galloping on after the retreating figure. Past the Esbekîya Gardens they went, through several narrow streets, and on to the quarter of the Mûski. Time after time he thought he had lost the carriage ahead, but his own driver’s knowledge of the tortuous streets enabled him always to overtake it again. They went rocking along lanes so narrow that with outstretched arms one could almost have touched the walls on either side; past empty shops and unlighted houses. Cairn had not the remotest idea of his whereabouts, save that he was evidently in the district of the bazaars. A right-angled corner was abruptly negotiated﻿—and there, ahead of him, stood the pursued vehicle! The driver was turning his horses around, to return; his fare was disappearing from sight into the black shadows of a narrow alley on the left.

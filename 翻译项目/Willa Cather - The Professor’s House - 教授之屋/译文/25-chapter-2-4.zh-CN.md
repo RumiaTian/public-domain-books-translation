@@ -5,7 +5,8 @@ Blake and I got over to the mesa together for the first time early in May. We ca
 In front of the cluster of buildings, there was an open space, like a courtyard. Along the outer edge of this yard ran a low stone wall. In some places the wall had fallen away from the weather, but the buildings themselves sat so far back under the rim rock that the rain had never beat on them. In thunderstorms I’ve seen the water come down in sheets over the face of that cavern without a drop touching the village.
 
 ===Chinese===
-五月初，布雷克和我头一回一起渡河上了台地。我们把能带的食物都带上了，还有一把斧头、一把铲子。我们花了好几天才找到一条从匣子峡谷（box canyon）谷底通往崖城（the Cliff City）的小路。那路断断续续，中间被几处太陡、人爬不上去的石台截断。在其中一道石台旁边，我们躺着一根早已干透的老雪松树干，上面凿着一级级踏脚的缺口。这是个明摆着的提示。我们砍倒了几棵树，把它们搭上路中那些缺口。快到那个礼拜的末尾、口粮将尽时，我们爬完了最后一段，踏上了那块石台——那就是崖城的地板。
+
+五月初，布雷克和我头一回一起渡河上了台地。我们把能带的食物都带上了，还有一把斧头、一把铲子。我们花了好几天才找到一条从匣子峡谷（box canyon）谷底通往崖城（the Cliff City）的小路。那路断断续续，中间被几处太陡、人爬不上去的石台截断。在其中一道石台旁边，我们发现躺着一根早已干透的老雪松树干，上面凿着一级级踏脚的缺口。这是个明摆着的提示。我们砍倒了几棵树，把它们搭上路中那些缺口。快到那个礼拜的末尾、口粮将尽时，我们爬完了最后一段，踏上了那块石台——那就是崖城的地板。
 在那片建筑群前面，有一块空地，像一个院落。院子外围沿边有一道低矮的石墙。有几处墙被风雨剥蚀坍了，可那些房子本身深深缩在檐岩（rim rock）底下，雨水从来打不到它们身上。打雷下雨的时候，我亲眼见过水像帘子一样顺着那洞窟的正面整面整面地往下泻，却没有一滴落进村子里。
 
 ===Original===
@@ -68,7 +69,8 @@ By the first of July our money was nearly gone, but we had our road made, and ou
 Henry, besides doing the housekeeping, was very eager to help us in the “rew-ins,” as he called them. He was more patient than we, and would dig with his fingers half a day to get a pot out of a rubbish pile without breaking it. After all, the old man had a wider knowledge of the world than either of us, and it often came in handy. When we were working in a pale pink house, with two stories, and a sort of balcony before the upper windows, we came on a closet in the wall of the upstairs room; in this were a number of curious things, among them a deerskin bag full of little tools. Henry said at once they were surgical instruments; a stone lancet, a bunch of fine bone needles, wooden forceps, and a catheter.
 
 ===Chinese===
-亨利除了操持家务，还很热心地要帮我们干他所谓的「撸因斯」——他把 ruins（废墟）说成那样。他比我们更有耐性，为了从一堆垃圾里挖出一只罐子而不把它弄破，他会用手指头挖上半天。毕竟这老头比我们俩谁见过的世面都多，这一点常常很派得上用场。我们在一座浅粉色的房子里干活，那房子有两层，上层窗子前面有一种小阳台；我们在楼上房间的墙壁里发现一个壁橱，里面有一些稀奇古怪的东西，其中有一只装满小工具的鹿皮袋。亨利一口咬定那是外科器具：一把石制的柳叶刀、一束细骨针、木制的镊子，还有一根导液管。
+
+亨利除了操持家务，还很热心地要帮我们干他所谓的「撸因斯」——他把废墟（ruins）说成那样。他比我们更有耐性，为了从一堆垃圾里挖出一只罐子而不把它弄破，他会用手指头挖上半天。毕竟这老头比我们俩谁见过的世面都多，这一点常常很派得上用场。我们在一座浅粉色的房子里干活，那房子有两层，上层窗子前面有一种小阳台；我们在楼上房间的墙壁里发现一个壁橱，里面有一些稀奇古怪的东西，其中有一只装满小工具的鹿皮袋。亨利一口咬定那是外科器具：一把石制的柳叶刀、一束细骨针、木制的镊子，还有一根导液管。
 
 ===Original===
 One thing we knew about these people; they hadn’t built their town in a hurry. Everything proved their patience and deliberation. The cedar joists had been felled with stone axes and rubbed smooth with sand. The little poles that lay across them and held up the clay floor of the chamber above, were smoothly polished. The door lintels were carefully fitted (the doors were stone slabs held in place by wooden bars fitted into hasps). The clay dressing that covered the stone walls was tinted, and some of the chambers were frescoed in geometrical patterns, one colour laid on another. In one room was a painted border, little tents, like Indian teepees, in brilliant red.
@@ -92,7 +94,8 @@ They hadn’t moved away, for they had taken none of their belongings, not even 
 At last we came upon one of the original inhabitants﻿—not a skeleton, but a dried human body, a woman. She was not in the Cliff City; we found her in a little group of houses stuck up in a high arch we called the Eagle’s Nest. She was lying on a yucca mat, partly covered with rags, and she had dried into a mummy in that water-drinking air. We thought she had been murdered; there was a great wound in her side, the ribs stuck out through the dried flesh. Her mouth was open as if she were screaming, and her face, through all those years, had kept a look of terrible agony. Part of the nose was gone, but she had plenty of teeth, not one missing, and a great deal of coarse black hair. Her teeth were even and white, and so little worn that we thought she must have been a young woman. Henry named her Mother Eve, and we called her that. We put her in a blanket and let her down with great care, and kept her in a chamber in the Cliff City.
 
 ===Chinese===
-我们终于碰上了原先的居民中的一个——不是一副骸骨，而是一具干透的人体，一个女人。她不在崖城里；我们在一处高高拱起、我们称作鹰巢的地方，一小群房屋里找到了她。她躺在一张丝兰纤维的垫子上，半盖着些破布，在那饮水的干燥空气里变成了一具木乃伊。我们觉得她是被人谋杀的；她腰间有一处大伤口，肋骨从干枯的皮肉里戳了出来。她嘴张着，像是在尖叫，那张脸经过这么多年，仍保留着一种极其痛苦的神情。鼻子缺了一部分，但她牙齿齐全，一颗不少，还有一头浓密的粗黑头发。她的牙齿齐整、洁白，磨损得那样少，我们断定她生前一定是个年轻女人。亨利给她取名「夏娃妈妈」，我们也就这么叫她。我们用毯子裹住她，小心翼翼地把她放下去，存放在崖城的一个房间里。
+
+我们终于碰上了原先的居民中的一个——不是一副骸骨，而是一具干透的人体，一个女人。她不在崖城里；我们在一处高高拱起、我们称作鹰巢的地方，一小群房屋里找到了她。她躺在一张丝兰纤维的垫子上，半盖着些破布，在干燥得能吸干水分的空气里变成了一具木乃伊。我们觉得她是被人谋杀的；她腰间有一处大伤口，肋骨从干枯的皮肉里戳了出来。她嘴张着，像是在尖叫，那张脸经过这么多年，仍保留着一种极其痛苦的神情。鼻子缺了一部分，但她牙齿齐全，一颗不少，还有一头浓密的粗黑头发。她的牙齿齐整、洁白，磨损得那样少，我们断定她生前一定是个年轻女人。亨利给她取名「夏娃老祖」，我们也就这么叫她。我们用毯子裹住她，小心翼翼地把她放下去，存放在崖城的一个房间里。
 
 ===Original===
 Yes, we found three other bodies, but afterward. One day, working in the Cliff City, we came upon a stone slab at one end of the cavern, that seemed to lead straight into the rock. It was set in cement, and when we loosened it we found it opened into a small, dark chamber. In this there had been a platform, of fine cedar poles laid side by side, but it had crumbled. In the wreckage were three bodies, one man and two women, wrapped in yucca-fibre, all in the same posture and apparently prepared for burial. They were the bodies of old people. We believed they were among the aged who were left behind when the tribe went down to live on their farms in the summer season; that they had died in the absence of the villagers, and were put into this mortuary chamber to await the return of the tribe, when they would have their funeral rites. Probably these people burned their dead. Of course an archaeologist could have told a great deal about that civilization from those bodies. But they never got to an archaeologist﻿—at least, not on this side of the world.

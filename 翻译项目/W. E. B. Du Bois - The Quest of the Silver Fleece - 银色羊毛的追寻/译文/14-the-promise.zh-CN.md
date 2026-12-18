@@ -37,8 +37,8 @@ The sharpness of Miss Smith’s joy did not let her dwell on the proposed “Boa
 She sat in her office looking out across the land. School had closed for the year and Bles with the carryall was just taking Miss Taylor to the train with her trunk and bags. Far up the road she could see dotted here and there the little dirty cabins of Cresswell’s tenants﻿—the Cresswell domain that lay like a mighty hand around the school, ready at a word to squeeze its life out. Only yonder, to the eastward, lay the way out; the five hundred acres of the Tolliver plantation, which the school needed so sadly for its farm and community. But the owner was a hard and ignorant white man, hating “niggers” only a shade more than he hated white aristocrats of the Cresswell type. He had sold the school its first land to pique the Cresswells; but he would not sell any more, she was sure, even now when the promise of wealth faced the school.
 
 ===Chinese===
-史密斯小姐欢喜得尖锐，顾不上去细想提议中的那个「托管董事会」；当然，那会是一个由学校的朋友们组成的董事会。
-她坐在办公处，望着窗外那片土地。本学年已经结课，布莱斯正驾着大马车，送泰勒小姐和她的箱包去火车站。沿着大路远远望去，她能看见克雷斯韦尔家佃户们那些脏兮兮的小屋，这儿一个那儿一个地散落着——克雷斯韦尔的领地，像一只巨手环抱着学校，一句话便能把它攥死。只有那边，朝东的方向，才有出路；那便是托利弗种植园的五百亩地，学校多么需要它来做农场、做社区。可那地主是个又硬又无知的白人，他恨「黑鬼」（注：原文 niggers，蔑称）只比他恨克雷斯韦尔那类白人望族轻那么一点点。当初他把头一块地卖给学校，是为了怄克雷斯韦尔家；可他不会再卖了，她有把握，哪怕如今学校眼看要有钱了。
+史密斯小姐欢喜之切，使她无暇细想提议中的那个「托管董事会」；当然，那会是一个由学校的朋友们组成的董事会。
+她坐在办公处，望着窗外那片土地。本学年已经结课，布莱斯正驾着大马车，送泰勒小姐和她的箱包去火车站。沿着大路远远望去，她能看见克雷斯韦尔家佃户们那些脏兮兮的小屋，这儿一个那儿一个地散落着——克雷斯韦尔的领地，像一只巨手环抱着学校，一句话便能把它攥死。只有那边，朝东的方向，才有出路；那便是托利弗种植园的五百英亩地，学校多么需要它来做农场、做社区。可那地主是个又硬又无知的白人，他恨「黑鬼」（注：原文 niggers，蔑称）只比他恨克雷斯韦尔那类白人望族轻那么一点点。当初他把头一块地卖给学校，是为了怄克雷斯韦尔家；可他不会再卖了，她有把握，哪怕如今学校眼看要有钱了。
 
 ===Original===
 She lay back and closed her eyes and fell lightly asleep. As she slept an old woman came toiling up the hill northward from the school, and out of the eastward spur of the Cresswell barony. She was fat and black, hooded and aproned, with great round head and massive bosom. Her face was dull and heavy and homely, her old eyes sorrowful. She moved swiftly, carrying a basket on her arm. Opposite her, to the southward, but too far for sight, an old man came out of the lower Cresswell place, skirting the swamp. He was tall, black, and gaunt, part bald with tufted hair, and a cowed and furtive look was in his eyes. One leg was crippled, and he hobbled painfully.
@@ -69,7 +69,7 @@ Miss Smith started up at the timid knocking, and rubbed her eyes. It was long si
 “Go ’long now﻿—hit ain’t a thing.”
 
 ===Chinese===
-「俺也是，可俺刚瞧见雷切尔大婶进去了。咱们还是等等吧。」
+「我也是，可我刚瞧见雷切尔大婶进去了。咱们还是等等吧。」
 史密斯小姐被怯生生的敲门声惊醒，揉了揉眼睛。她白日里睡觉已是多年前的事了，她为自己的这般惫懒着恼。她开了后门，把老妇人领进办公处。
 「嗳，您这篮子里是什么呀？」她盯着篮子问。
 「就给您的几只小鸡，还有几个鸡蛋。」
@@ -188,7 +188,7 @@ Miss Smith looked them over and sighed. It was the same old tale of blind receip
 史密斯小姐一份份看过去，叹了口气。又是那套老掉牙的故事——「预付」的糊涂收据，没有细目，没有结清。靠他的帮忙，她算出去年他在克雷斯韦尔铺子上的账，总共不过四十块上下。
 「去年账比平常大，是因为俺在轧花机那儿干活伤了腿，得吃药。」
 「怎么，依我看，赛克斯先生，这十年里您付给克雷斯韦尔的，差不多有一千块了。您那块地多大？」
-「差不多二十亩。」
+「差不多二十英亩。」
 「说好多少钱买的？」
 「四百。」
 
@@ -224,7 +224,7 @@ Robert looked embarrassed.
 「您好，史密斯小姐？」
 「怎么样，东西都收拾妥当，好明年一开学就入学了吗？」
 罗伯特面露尴尬。
-「我就是来跟您说这个的，史密斯小姐。克雷斯韦尔先生许了我四十亩好地。」
+「我就是来跟您说这个的，史密斯小姐。克雷斯韦尔先生许了我四十英亩好地。」
 
 ===Original===
 Miss Smith looked disheartened.
@@ -296,7 +296,7 @@ But she stood, a pathetic figure, faded, worn, yet with unmistakable traces of b
 “Miss Smith,” she said. “No﻿—don’t talk﻿—I’m bad﻿—but I’ve got a little girl, Miss Smith, ten years old, and﻿—and﻿—I’m afraid for her; I want you to take her.”
 
 ===Chinese===
-可她站着，一个可怜的身影，憔悴了、磨损了，却仍在她那张金黄色的脸和柔软的棕色头发里，留着不容置疑的美貌痕迹。史密斯小姐悲伤地端详她。这是她最叫她魂牵梦萦的一桩失败——这个姑娘，她头一回见她是十二年前，那时她少女的明艳令人惊叹。她曾为她挣扎过、战斗过，可魔鬼的力量占了上风。她时不时能瞥见她一眼，可今天，是她十年来头一回跟她说话。她看见那盈盈却不落下的泪；然后，那女人的手颤了。
+可她站着，一个可怜的身影，憔悴了、磨损了，却仍在她那张金黄色的脸和柔软的棕色头发里，留着不容置疑的美貌痕迹。史密斯小姐悲伤地端详她。这是最令她魂牵梦萦的一桩失败——这个姑娘，她头一回见她是十二年前，那时她少女的明艳令人惊叹。她曾为她挣扎过、战斗过，可魔鬼的力量占了上风。她时不时能瞥见她一眼，可今天，是她十年来头一回跟她说话。她看见那盈盈却不落下的泪；然后，那女人的手颤了。
 「伯蒂（Bertie）。」她断断续续地开口。姑娘一哆嗦，却冷冷地站着。
 「史密斯小姐，」她说，「不——别说了——我不好——可我有个小女儿，史密斯小姐，十岁了，还有——还有——我为她害怕；我要您收下她。」
 
@@ -397,7 +397,7 @@ The Colonel’s face involuntarily lighted up. He thought he saw the beginning o
 「是吗？」
 「一两年内我前景不错——」上校锐利地抬起头，却没作声——「所以我想到了抵押。」
 「钱挺紧的。」上校头一个反对。
-「您知道的，这地每亩至少值五十块。」
+「您知道的，这地每英亩至少值五十块。」
 「恐怕不超过二十五块。」
 
 ===Original===
@@ -408,7 +408,7 @@ But the Colonel arose. “You had better talk to the directors of the Jefferson 
 “Five thousand dollars,” Miss Smith replied. Then she hesitated. That would buy the land, to be sure; but money was needed to develop and run it; to install tenants; and then, too, for new teachers. But she said nothing more, and, nodding to his polite bow, departed. Colonel Cresswell had noticed her hesitation, and thought of it as he settled to his cigar again.
 
 ===Chinese===
-「怎么，去年您那块更差的地，还开七十五块一亩呢！我们有二百亩。」这位女士生在新英格兰，可不是白生的。
+「怎么，去年您那块更差的地，还开七十五块一英亩呢！我们有二百英亩。」这位女士生在新英格兰，可不是白生的。
 「我估它值不过五千块。」上校一口咬定。
 「还有一万块的改良呢。」
 可上校站起身来。「您最好去跟杰斐逊银行的董事们谈谈，」他客气地说，「他们也许能通融——您要多少？」

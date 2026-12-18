@@ -14,7 +14,7 @@ To some of those who fought, such a change probably did come, but the mental out
 ===Chinese===
 1917 年初那几个月里，宣传机器用尽一切办法要把美国的战争热情煽动起来，当时人们听到的最有力的论调之一，便是军旅生活将对参军入伍的男人们大有裨益。报刊杂志里满是这一套，教堂、戏院、会堂里的演说家们高声宣扬这一套，每一块告示牌都把它塞到美国人眼前。他们把入伍「为民主捍卫世界」之后必将到来的身心成长，描绘成一幅幅诱人的图景。
 
-对少数参战的人来说，这样的变化或许的确发生了；但大多数人的心境几乎没有什么改变。这场战争是太大的事，太可怕、太灼人的灾祸，主要由农家子弟、店员和刚出校门的小伙子组成的战斗队伍，是无法真正领会它的全貌的。他们此前的日子太局限于狭小的天地，因而无法认清自己被骤然卷入的事件何等巨大。他们记得最清楚的，是「那个该死的二等上尉」，是*成桶的白葡萄酒*（beaucoup vin blanc），或者最常想起的，是与那些法国姑娘（mademoiselles）匆匆的、转瞬即逝的风流。战争结束、复员之后，他们享过短短一段被人当英雄崇拜的日子，紧接着便被他们为之打仗的人抛诸脑后。从前那种狭隘的生活重新开始，偶尔几次反叛——反叛这一切的沉闷单调，反叛开战时曾怀抱的远大希望被无情击碎。可就连这些零星的反抗，最后也在与自己同类的人中间化作含糊的牢骚，他们把内心的不满任其散入稀薄的空气里。
+对少数参战的人来说，这样的变化或许的确发生了；但大多数人的心境几乎没有什么改变。这场战争是太大的事，太可怕、太灼人的灾祸，主要由农家子弟、店员和刚出校门的小伙子组成的战斗队伍，是无法真正领会它的全貌的。他们此前的日子太局限于狭小的天地，因而无法认清自己被骤然卷入的事件何等巨大。他们记得最清楚的，是「那个该死的少尉」，是*成桶的白葡萄酒*（beaucoup vin blanc），或者最常想起的，是与那些法国姑娘（mademoiselles）匆匆的、转瞬即逝的风流。战争结束、复员之后，他们享过短短一段被人当英雄崇拜的日子，紧接着便被他们为之打仗的人抛诸脑后。从前那种狭隘的生活重新开始，偶尔几次反叛——反叛这一切的沉闷单调，反叛开战时曾怀抱的远大希望被无情击碎。可就连这些零星的反抗，最后也在与自己同类的人中间化作含糊的牢骚，他们把内心的不满任其散入稀薄的空气里。
 
 ===Original===
 More deep-rooted was this revolt among Negro ex-service men. Many of them entered the army, not so much because they were fired with the desire to fight for an abstract thing like world democracy, but, because they were of a race oppressed, they entertained very definite beliefs that service in France would mean a more decent regime in America, when the war was over, for themselves and all others who were classed as Negroes. Many of them, consciously or subconsciously, had a spirit which might have been expressed like this: "Yes, we'll fight for democracy in France, but when that's over with we're going to expect and we're going to get some of that same democracy for ourselves right here in America." It was because of this spirit and determination that they submitted to the rigid army discipline to which was often added all the contumely that race prejudice could heap upon them.
@@ -76,7 +76,7 @@ His stout form filled the Ford in which he made his professional calls, and it w
 ===Chinese===
 他是那种每逢机会便要说上一句的人：「我忙得要命，连一分钟的空闲都没有。」正如十个说这话的人里有九个一样，威廉斯医生总在重复这句那些以此自抬身价者的口头禅——心胸狭小而想被人看作伟岸的人，少不了这句话——并非因为这是实情，而是要借此在听者眼里、同时也在他自己眼里，抬高他那显赫的地位。
 
-他总是穿着一种类似晨礼服的上衣，当地人嘴里称作「吉姆大摆」("Jim-swingers")。他把头发拉直，从前额往后梳得服服帖帖，像擦得锃亮的钢丝，再抹上厚厚的发蜡和头油，那头发便闪闪发亮，堪比他一双大脚上那双漆皮鞋。
+他总是穿着一种类似晨礼服的上衣，当地人嘴里称作「吉姆大摆」（Jim-swingers）。他把头发拉直，从前额往后梳得服服帖帖，像擦得锃亮的钢丝，再抹上厚厚的发蜡和头油，那头发便闪闪发亮，堪比他一双大脚上那双漆皮鞋。
 
 他那壮硕的身躯把出诊时开的那辆福特车塞得满满当当；他在镇上的街道间堂皇地驶过，向沿途瞧见的熟人优雅地点头致意、大声问好，这景象颇有可观。他对白人鞠的躬，总比对肤色更深的人深上一倍、卑屈上一倍。在肯尼思回来之前，威廉斯医生在中央城一向独断专行。凭借他在兄弟会和教会里的关系，再加上无人竞争，他攒下了一点钱，其中相当一部分来自他担任所属各会馆医务体检员的职位。只要他治的是些小病小痛——刀伤、绞痛、生孩子之类，他几乎没什么麻烦。可一旦他们染上更严重的病症，有色人居民便去请那位白人老医生贝内特医生（Dr. Bennett），而不请威廉斯医生。
 
@@ -162,7 +162,7 @@ Kenneth smiled.
 "Dat's a' right. He give her some med'cine but it ain't done her no good. She's too good a woman fuh me to lose her, even if she do talk a li'l' too much. You make out like you jus' drap in to pass the time o' day with her."
 
 ===Chinese===
-「我可见到你了，真是太高兴了，肯。哎呀，你上了趟北方，长这么大了！你进去之前，我想跟你说点事儿。埃玛这两天都不大好。她肚子胀得厉害，整夜地叫唤。今早她脑袋好像有点不对劲。我跟她说我要请过来看看她，可她说她不要什么年轻黑鬼医生来烦她。你可别往心里去。我要你告诉我该怎么办。」
+「我可见到你了，真是太高兴了，肯。哎呀，你上了趟北方，长这么大了！你进去之前，我想跟你说点事儿。埃玛这两天都不大好。她肚子胀得厉害，整夜地叫唤。今早她脑袋好像有点不对劲。我跟她说我要请你过来看看她，可她说她不要什么年轻黑鬼医生来烦她。你可别往心里去。我要你告诉我该怎么办。」
 
 肯尼思笑了笑。
 

@@ -100,7 +100,7 @@ Entering, he was surprised to find it furnished more ornately and comfortably th
 Kenneth found in the front room another excited and chattering lot of men and women. The men seemed rather furtive and were dressed in “peg-top” trousers with wide cuffs, and gaudily coloured shirts. The women were clad in red and pink kimonos and boudoir caps. With an inclusive “Hello, folks,” Kenneth followed a woman who seemed to be in charge of the house into the next room. In the centre of the darkened room there stood the bed, dishevelled, the sheets stained with blood. On them lay a man fully clothed, his eyes closed as though in great pain, and breathing heavily, with sharp gasps every few seconds. By the bed, bathing the man’s brow, stood a woman in a rumpled nightdress and kimono. Kenneth recognized the man as Bud Ware, sometimes a Pullman porter, who used his occupation, it was rumoured, to bring liquor from Atlanta, which his wife sold. It was his wife Nancy who bathed his brow and who moved away from the bed when Kenneth approached. She informed him that he had come home unexpectedly from his run, and had been shot. Kenneth said nothing but went immediately to work. He found Bud with two bullet holes in his abdomen and one through his right leg. It was evident that he had but a few hours, at most, to live. Kenneth did what he could to relieve Bud’s suffering. Turning to Nancy, he told her what he had discovered. She stared at Kenneth wide-eyed for a minute and then burst forth in an agony of weeping.
 
 ===Chinese===
-一进屋，他倒有些意外——这屋子的陈设竟比这一带寻常人家的要华丽、舒适得多。他对这地方早有所闻，记得父亲一向警告他别到这一带来。据说这里头常有些不大对头的事，警察来突袭也并非稀罕。有一次他还亲眼看见那辆巡逻囚车——俗称「黑玛丽」的——装满了一瓶瓶的威士忌和一伙不三不四的有色人男女，开走了。这一带大多数房产都归白人所有，他们死死攥在手里不肯松。他们收的租金，要比「黑镇」（Darktown）[1]其他地段高出两三倍。
+一进屋，他倒有些意外——这屋子的陈设竟比这一带寻常人家的要华丽、舒适得多。他对这地方早有所闻，记得父亲一向警告他别到这一带来。据说这里头常有些不大对头的事，警察来突袭也并非稀罕。有一次他还亲眼看见那辆巡逻囚车——俗称「黑玛丽」的——装满了一瓶瓶的威士忌和一伙不三不四的有色人男女，开走了。这一带大多数房产都归白人所有，他们死死攥在手里不肯松。他们收的租金，要比「黑镇」（Darktown，白人对黑人聚居区的蔑称）其他地段高出两三倍。
 
 肯尼思在前屋又看见一群激动地叽叽喳喳的男女。男人们神色鬼祟，穿着下摆收窄、裤脚宽大的「陀螺裤」，花花绿绿的衬衫。女人们披着红色、粉色的和服式晨衣，头上戴着梳妆帽。肯尼思朝众人笼统地说了声「你们好」，便跟着一个像是这屋里管事的女人进了里屋。这间光线昏暗的屋子正中摆着一张床，床铺凌乱，床单上染着血迹。床上躺着一个男人，衣服穿得齐齐整整，双眼紧闭，像是痛得厉害，喘得沉重，每隔几秒便尖锐地倒抽一口气。床边站着一个女人，穿着皱巴巴的睡裙和晨衣，正在给那男人擦额头。肯尼思认出这人正是巴德·韦尔，他有时在普尔曼卧铺车厢当乘务员，据传他借职务之便从亚特兰大带酒回来，由他妻子兜售。给他擦额头的正是他妻子南希，肯尼思一走近，她便从床边让开了。她告诉肯尼思，巴德这一趟车跑完冷不丁地回了家，便中了枪。肯尼思没说什么，立刻上手救治。他查见巴德腹部有两个弹孔，右腿贯穿了一枪。看样子他至多还有几个钟头的活头。肯尼思尽力减轻巴德的痛苦。他转向南希，把自己发现的情况告诉了她。南希瞪大了眼盯着肯尼思看了一会儿，忽然痛哭失声。
 
@@ -153,9 +153,3 @@ He fell back dead. Kenneth, of no further assistance, left Nancy to her grief af
 「别哭了，南希丫头——别哭——」
 
 他倒了下去，死了。肯尼思再帮不上什么忙，答应去叫殡仪馆的人来给巴德收殓入葬，便把南希留给她的悲伤，自己挤出那群人——此时门口围观的人已经多了许多。他心里嘀咕这桩谋杀会不会有人管，同时又心知肚明：什么也不会管。南方口口声声说自己崇尚纯洁。三K党徒成天挂在嘴上的那句话是怎么说来着——「捍卫家庭的圣洁，保护女性的贞操」？对，就是这句。要是这案子里两个当事人的肤色调个个儿——要是被堵在一起的是巴德·韦尔和乔治·帕克的妻子，那又当如何？哎呀，全城的人准会倾巢出动，把巴德绑在火刑柱上烧死。有色人女人难道就不算人——她们的贞洁难道就不像白人女人的贞洁一样，对她们是同等珍贵的东西？南希和巴德对这社会算不上什么有用的人，可要是巴德想保全自己妻子的贞洁，他守护自己妻子的身子，难道不拥有和乔治·帕克守护妻子和两个女儿一样的权利吗？他又一次觉得自己撞上了一堵盲墙——没有门，又太高翻不过去。他原打定主意，要远远躲开那只名叫「种族问题」的章鱼那长长的触手——可他感到自己正被一点一点地、阴险地，拽进它的怀抱里去。
-
----
-
-> 译注：
->
-> [1] **Darktown（「黑镇」）**：白人对黑人聚居区的蔑称。本书作者怀特是 NAACP 领袖、黑人平权活动家，本章叙述中沿用此历史语境用语以揭露南方种族压迫与居住隔离的现实，译文予以保留并加注说明。参见术语表「黑镇」条。

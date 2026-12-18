@@ -92,11 +92,11 @@ He rose from his chair again. This time Fletcher took his pipe from his mouth an
 
 「她要出去一整夜，」他慢慢地说，「简也去；她们结伴去了什么地方，明早八点半回来。」
 
-「这么说，你还要让我在老地方再吃一顿早饭，」伯利说，「八点半，八点——」
+「这么说，你还要让我在老地方再吃一顿早饭，」伯利说，「八点半，八点半——」
 
 他又从椅子里站起来。这一回弗莱彻从嘴里拿下烟斗，紧紧盯着他。伯利弯下腰，捡起那些钞票，放进了口袋。
 
-「既然要把我扫地出门，总不能单把你留在这儿享福。」他嗓音发滞地说。
+「既然要把我扫地出门，我也绝不把你留在这儿。」他嗓音发滞地说。
 
 ===Original===
 He crossed over and shut the door; as he turned back Fletcher rose from his chair and stood confronting him. Burleigh put his hand to the wall, and drawing a small Japanese sword from its sheath of carved ivory, stepped slowly toward him.
@@ -188,7 +188,7 @@ Or suppose he went to the sea? Who would look for him in flannels, bathing and b
 ===Chinese===
 先跑出八个钟头；揣上二百多镑。起初他要在什么人烟稠密的街区租间房，让脸上的毛发长起来。等缉捕的风声过了，他就出国，重新开始生活。他要夜里出门，给自己寄信，或者更好——寄明信片，好让房东太太看。快活的朋友寄来的明信片，姐姐寄来的，哥哥寄来的。白天他待在家里写东西——一个自称记者的人，正该如此。
 
-再不然，去海边怎么样？谁会到一个穿法兰绒、跟寻常快活人儿一起游泳划船的人堆里找他？他坐着盘算。一条路是生，一条路是死。选哪条？
+再不然，去海边怎么样？他穿一身法兰绒衣裳，跟寻常快活人儿一起游泳划船，谁会往他身上找？他坐着盘算。一条路是生，一条路是死。选哪条？
 
 ===Original===
 His face burned as he thought of the responsibility of the choice. So many people went to the sea at that time of year that he would surely pass unnoticed. But at the sea one might meet acquaintances. He got up and nervously paced the room again. It was not so simple, now that it meant so much, as he had thought.
@@ -272,7 +272,7 @@ He stumbled into the room, followed by the constable, and two shafts of light fr
 Burleigh, standing in the doorway, looked on coldly, reserving himself for the scene which was to follow. Except for the stumbling of the men and the sharp catch of the prisoner’s breath, there was no noise. A helmet fell off and bounced and rolled along the floor. The men fell; there was a sobbing snarl and a sharp click. A tall figure rose from the floor; the other, on his knees, still held the man down. The standing figure felt in his pocket, and, striking a match, lit the gas.
 
 ===Chinese===
-他踉跄着冲进屋里，巡警跟着，两人腰间手电的两道光柱在屋里乱晃。躲在门后的一个人夺路想冲，下一瞬间，三条汉子扭作了一团。
+他踉跄着冲进屋里，巡警跟着，两人腰间提灯的两道光柱在屋里乱晃。躲在门后的一个人夺路想冲，下一瞬间，三条汉子扭作了一团。
 
 伯利站在门口，冷冷地看着，留着精神应付接下来的场面。除了人们的踉跄和囚徒急促的抽气，没有任何声音。一顶头盔掉了下来，蹦着滚过地板。人们倒下了；一声呜咽般的嘶吼，一下干脆的咔嗒。一条高大的身影从地板上站起来；另一条跪着，仍把那人按在地上。站着的那位往口袋里一摸，划了根火柴，点着了煤气灯。
 
@@ -336,7 +336,7 @@ He pushed him into a chair, and crossing the room, poured out a glass of whiskey
 “You damned villain!”
 
 ===Chinese===
-警长顺着那双吓黑了的眼睛的方向，在桌边俯下身去。然后他短促地惊呼一声，把桌布拽开了。伯利一声恐怖的锐叫，踉跄着退到墙边。
+警长顺着那双满是惊恐的黑眼睛望去的方向，在桌边俯下身去。然后他短促地惊呼一声，把桌布拽开了。伯利一声恐怖的锐叫，踉跄着退到墙边。
 
 「没事了，先生，」警长扶住他说，「没事了。把头转开去。」
 

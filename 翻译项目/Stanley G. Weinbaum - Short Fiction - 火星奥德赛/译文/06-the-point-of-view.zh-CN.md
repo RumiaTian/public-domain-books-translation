@@ -30,7 +30,7 @@ Van Manderpootz had ceased to remember that he was as modest and shrinking as a 
 “It depends on how you look at it,” I responded glumly. “I didn’t enjoy it so much, what with Joanna Caldwell and Denise d’Agrion, and your infernal experiments. It’s all in the point of view.”
 
 ===Chinese===
-「正是——正是！」伟大的范·曼德普茨消了气。这样的冒犯若是落在不如我的人头上，那人多半早已向评委们递上一纸怨气冲天的申诉了。可我不。反正我从经验得知，申诉也无济于事。再说，范·曼德普茨纵然伟大，却像紫罗兰一样谦逊羞怯。说到这里他顿住，他那张宽大的红脸努力摆出紫罗兰的样子。
+「正是——正是！」伟大的范·曼德普茨消了气。「这样的冒犯若是落在不如我的人头上，那人多半早已向评委们递上一纸怨气冲天的申诉了。可我不。反正我从经验得知，申诉也无济于事。再说，范·曼德普茨纵然伟大，却像紫罗兰一样谦逊羞怯。」说到这里他顿住，他那张宽大的红脸努力摆出紫罗兰的样子。
 
 我忍住没笑。这位古怪的天才我是老相识了，打我还是迪克森·威尔斯（Dixon Wells）、一个工程系本科生、在这位名教授门下修「新物理学」（也就是相对论）课的时候起。出于某种猜不透的原因，他看中了我，于是毕业以后，我先后被他卷进了好几项实验。比如假想仪（subjunctivisor）那一场，还有理想化仪（idealizator）那一场；头一场里，我蒙受了在一位姑娘显然死去两星期之后爱上她的屈辱，第二场里，蒙受了不逊于此乃至更甚的屈辱——爱上了一位并不存在、从未存在、也永不存在的姑娘——换句话说，爱上了一个理想。兴许我对女性魅力有点招架不住，或者说，兴许从前是；自从理想化仪那场灾祸之后，我已经毅然把这类蠢事归进了故纸堆，害得一众视屏艺人、歌女、舞女之类大为光火。
 
@@ -69,8 +69,6 @@ The professor snorted. “Infernal experiments, eh! Point of view! Of course it�
 「可是什么——？」
 
 「等着，」范·曼德普茨说，兀自为他自己头脑的庄严威仪陶醉不已。「等树结了果，你自会看到。在那之前，你且满足于自己在播种里尽过一份力吧。」
-
----
 ===Original===
 It was perhaps a month before I saw van Manderpootz again, but one bright spring evening his broad, rubicund face looked out of the phone-screen at me.
 
@@ -255,13 +253,11 @@ He donned the attitudinizor, and I must confess that he stood the shock of the f
 Suddenly he leaped to his feet, tearing the device from a face whose normal ruddiness had deepened to a choleric angry color. “Get out!” he roared. “So *that’s* the way van Manderpootz looks to you! Moron! Idiot! Imbecile! Get out!”
 
 ===Chinese===
-「这是留给艺术家的一座多么好的宝山啊！」他末了脱口喊道。「不幸的是，这座宝山注定永远无人开采，因为哪怕一位艺术家考察过一千种观点、学会无数新颜色，他的颜料呈给观众的，仍将是他俩从小就认得的那老几样。」他若有所思地叹了口气，接着说。「不过，这装置用起来显然相当安全。因此我要来简短地试一试，为一项冷静的科学头脑之考察——一个不为那些似乎老烦着你的鸡毛蒜皮所扰的头脑。」
+「这是留给艺术家的一座多么好的宝山啊！」他末了脱口喊道。「不幸的是，这座宝山注定永远无人开采，因为哪怕一位艺术家考察过一千种观点、学会无数新颜色，他的颜料呈给观众的，仍将是观众中每个人都向来熟悉的那些老颜色。」他若有所思地叹了口气，接着说。「不过，这装置用起来显然相当安全。因此我要来简短地试一试，以一颗冷静的科学头脑投入这项考察——一颗不为那些似乎老烦着你的鸡毛蒜皮所扰的头脑。」
 
 他戴上视点仪，我必须承认，初次试用的震荡，他扛得比我像样些。惊呼一声「嚯！」之后，他便定下神来，怡然自得地分析起我的观点，而我在他平静的端详之下坐得颇不自在。平静，也就是平静了大约三分钟。
 
 突然他一跃而起，把装置从脸上扯下来，那张平时就红润的脸，此刻红成了怒气冲冲的猪肝色。「滚出去！」他咆哮。「原来范·曼德普茨在*你*眼里是这副长相！痴子！蠢货！低能儿！滚出去！」
-
----
 ===Original===
 It was a week or ten days later that I happened to be passing the University on my way from somewhere to somewhere else, and I fell to wondering whether the professor had yet forgiven me. There was a light in the window of his laboratory over in the Physics Building, so I dropped in, making my way past the desk where Carter labored, and the corner where Miss Fitch sat in dull primness at her endless task of transcribing lecture notes.
 
@@ -416,11 +412,9 @@ I nodded, chill apprehension gripping me.
 ===Chinese===
 「而且，你还偏偏挑中外头卡特的观点来考察，是不是也是真的？」见我点头，他走到连通两间屋子的门边，把门关上了。等他再转过脸来，那副五官已渐渐堆出忍俊不禁的纹路，猛然化作一阵隆隆大笑。「哈！」他吼道。「你知道美丽的丽莎是谁吗？她是菲奇！」
 
-「菲奇？您疯了！她光彩照人，菲奇却干瘪平庸、相貌平平。您当我是傻子吗？」
+「菲奇？您疯了！她光彩照人，菲奇却相貌平庸、干瘪又丑陋。您当我是傻子吗？」
 
 「你这个问题问得人尴尬。」教授轻笑道。「听我说，迪克森。你看见的那个女人，是我的秘书菲奇小姐——透过卡特的眼睛看见的。你还不明白吗？那白痴卡特爱上了她！」
-
----
 ===Original===
 I suppose I walked the upper levels half the night, oblivious alike of the narrow strip of stars that showed between the towering walls of twenty-first century New York, and the intermittent roar of traffic from the freight levels. Certainly this was the worst predicament of all those into which the fiendish contraptions of the great van Manderpootz had thrust me.
 

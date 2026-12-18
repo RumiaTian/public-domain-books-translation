@@ -292,7 +292,7 @@ For a moment, the other scarcely comprehended the full purport of the words. Mec
 
 罗伯特·凯恩嗓音沙哑地问，一把抓住父亲的肩膀。
 
-「我看没有，」的回答同样嘶哑。「他正处在——某些古籍里提到过的那种迷眠状态之中；他正在从巫后的石棺里吸取邪恶的力量。……」
+「我看没有，」对方同样嘶哑地答道。「他正处在——某些古籍里提到过的那种迷眠状态之中；他正在从巫后的石棺里吸取邪恶的力量。……」[1]
 
 地窖里响起一阵轻微的窸窣声，似乎越来越响、越来越急；凯恩博士却显然没有留意，因为他转向了儿子——后者虽只能隐约看见他，却知道他的脸已绷得冷峻坚决。
 
@@ -369,8 +369,6 @@ Dr. Cairn pointed to the closed door. A fan of smoke was creeping from beneath 
 「但愿是！」回答道。
 
 凯恩博士指着那扇关上的门。一片扇形的烟正从门底下缓缓爬出。
-
----
 
 ===Original===
 The fire which ensued destroyed, not only the house in which it had broken out, but the two adjoining; and the neighbouring mosque was saved only with the utmost difficulty.

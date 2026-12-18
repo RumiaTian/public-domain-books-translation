@@ -52,7 +52,7 @@ She dressed and ate a late breakfast; her mother was already en route to the Clu
 ===Chinese===
 “后来，”玛格达接着讲，“我叔叔是村里使枪使得最好的。他和另外几个人去追那畜生，我叔回来说，他看得清清楚楚，它衬在天幕上，他还朝它开了枪。那么近，他不可能打不中，可那狼瞪了他一眼，跑了。”
 “后来呢？”
-“后来神甫来了，说那不是寻常的狼。他熔了一枚银币，铸成一颗子弹，交给我叔叔，因为他是村里最好的枪手。第二天夜里他又出去了。”
+“后来神父来了，说那不是寻常的狼。他熔了一枚银币，铸成一颗子弹，交给我叔叔，因为他是村里最好的枪手。第二天夜里他又出去了。”
 “他打中了吗？”帕特问，“我不记得了。”
 
 ===Original===
@@ -62,9 +62,9 @@ She dressed and ate a late breakfast; her mother was already en route to the Clu
 “Only by night!” mused the girl. Another idea was forming in her active little mind, another conception, disturbing, impossible to phrase. “Is that worse than being possessed by a devil, Magda?”
 
 ===Chinese===
-“打中了。他在牧场上撞见它，端起了枪。那畜生用它那双邪恶的红眼睛直勾勾地瞪着他，他开了枪。等他走到跟前，那儿根本没有什么狼，只有这么一个人——名字我忘了——脑袋上一个洞。于是神甫说，他是狼人，只有银子弹杀得死他。可我叔叔，*他*说那双邪恶的红眼睛，后来许多夜里都一直瞪着他。”
+“打中了。他在牧场上撞见它，端起了枪。那畜生用它那双邪恶的红眼睛直勾勾地瞪着他，他开了枪。等他走到跟前，那儿根本没有什么狼，只有这么一个人——名字我忘了——脑袋上一个洞。于是神父说，他是狼人，只有银子弹杀得死他。可我叔叔，*他*说那双邪恶的红眼睛，后来许多夜里都一直瞪着他。”
 “邪恶的红眼睛！”帕特突然说。“玛格达，”她声音发虚地问，“他想变就能随时变吗？”
-“只有夜里才行，神甫说的。日出以前他必须变回来。”
+“只有夜里才行，神父说的。日出以前他必须变回来。”
 “只有夜里！”姑娘沉吟道。她那活跃的小脑袋里又有个念头在成形，又一种构想，叫人心神不宁，又没法说出口。“那比被魔鬼附体还糟吗，玛格达？”
 
 ===Original===
@@ -73,7 +73,7 @@ Pat said nothing further, but slid from her high perch to the floor and went sob
 “I’m just a superstitious little idiot!” she told herself. “I laugh at Mother because she always likes to play North and South, and here I’m letting myself worry over superstitions that were discarded before there was any such thing as a game called contract bridge.”
 
 ===Chinese===
-“当然更糟！神甫还能把魔鬼赶出去，可狼人这事，我从来没听说过有什么解法。”
+“当然更糟！神父还能把魔鬼赶出去，可狼人这事，我从来没听说过有什么解法。”
 帕特没再说什么，从高凳上溜下来，神色凝重地走出了厨房。昨夜的恐惧又活了过来，此刻外面阴沉的天色，恰是她心境的写照。她若有所思地盯着客厅窗外，雨点骤然打上玻璃，给这一派萧索补上了最后一笔。
 “我就是个迷信的小傻瓜！”她对自己说，“我还笑话妈妈打牌总爱坐南北，自己倒在这儿为一些迷信发愁——这些迷信被扔进垃圾堆的时候，连定约桥牌这么个玩法都还没影儿呢。”
 

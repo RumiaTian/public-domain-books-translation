@@ -476,7 +476,7 @@ Dr. Fu-Manchu felt for the pulse of the boy whom a moment since I had pronounce
 Then all the wonders I had heard of this man became possible, and with an awe which any other physician who had examined Aziz must have felt, I admitted him a miracle-worker. For as I watched, all but breathless, the dead came to life! The glow of health crept upon the olive cheek﻿—the boy moved﻿—he raised his hands above his head﻿—he sat up, supported by the Chinese doctor!
 
 ===Chinese===
-于是，我听说过的关于此人的种种奇事，一下子都变得可信了；怀着任何一位检查过阿齐兹的医生都必会生出的敬畏，我承认他是位创造奇迹的人。因为我眼看着——几乎屏住了呼吸——死者复活了！健康的红润爬上那橄榄色的脸颊——男孩动了——他双手举过头顶——他在那位中国医生的扶持下坐了起来！
+于是，我听说过的关于此人的种种奇事，一下子都变得可信了；怀着任何一位检查过阿齐兹的医生都必会生出的敬畏，我承认他是位创造奇迹的人。因为我眼看着——几乎屏住了呼吸——死者复活了！健康的红润爬上那橄榄色的脸颊——男孩动了——他双手举过头顶——他在那位中国博士的扶持下坐了起来！
 
 ===Original===
 Fu-Manchu touched some hidden bell. A hideous yellow man with a scarred face entered, carrying a tray upon which were a bowl containing some steaming fluid, apparently soup, what looked like oaten cakes, and a flask of red wine.

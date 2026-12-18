@@ -7,7 +7,7 @@ The headlight on the streetcar cut through the fog. The motorman didn’t see Ri
 “Ain’t that a break?” said Rico.
 There wouldn’t be another car for half an hour. Rico decided to walk. He turned up his coat collar against the damp wind and lit a cigar. His mind was full of resentment. Yeah, by God, a lousy streetcar wouldn’t even stop for him.
 ===Chinese===
-贩毒贩子在城边上让里科下了车。大约凌晨五点，天还黑着。伊利湖（Lake Erie）上涌来一场浓雾，刮着湿冷的风。里科一边等车，一边来回踱步取暖。他情绪低落极了。
+运毒贩子在城边上让里科下了车。大约凌晨五点，天还黑着。伊利湖（Lake Erie）上涌来一场浓雾，刮着湿冷的风。里科一边等车，一边来回踱步取暖。他情绪低落极了。
 「是啊，」里科说，「兜了一圈，又回到起家的地方了。」
 电车的头灯刺破浓雾。司机没瞧见里科，从他跟前开了过去。
 「瞧这运气。」里科说。
@@ -101,7 +101,7 @@ Chiggi looked up and stared at Rico.
 奇吉抬起头，瞪着里科。
 「我说，」他道，「你哪来的这股横劲儿！我不认识你。」
 「你老子当年是我伙伴。」里科说。
-「哦，老兄，」奇吉说，「这在我说这儿不好使，因为我和老头子早就掰了。他自以为精得没边，结果呢，人家把他关进了铁栏杆，我倒活蹦乱跳。」
+「哦，老兄，」奇吉说，「这在我这儿不好使，因为我和老头子早就掰了。他自以为精得没边，结果呢，人家把他关进了铁栏杆，我倒活蹦乱跳。」
 「是吗？」里科说，「唉，老爷子可栽了。你瞧，你老子当年垫济过我一回，我想着找他把这份情还上。我如今手头相当宽裕，正寻个落脚的地界。」
 
 ===Original===

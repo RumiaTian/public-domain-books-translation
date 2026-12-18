@@ -11,12 +11,13 @@ Have you ever wanted to be in a number of places at the same time? Then you know
 But you may be sure Peter did his best not to miss any more than he had to. He scampered lipperty-lipperty-lip this way, lipperty-lipperty-lip that way, and lipperty-lipperty-lip the other way, watching, listening, asking questions and making a nuisance of himself generally. For a while there were so many new arrivals in the Old Orchard and on the Green Meadows, feathered friends returning from the Sunny South and in a great hurry to begin housekeeping, and strangers passing through on their way to the Far North, that Peter hardly gave the Green Forest a thought.
 
 ===Chinese===
+
 > 不管秘密藏得多深，终究会被发现，
  就像命运一样躲也躲不过。
 > — 熊妈妈
 
 你有没有过想同时出现在好几个地方的时候？那你就一定能体会彼得兔在美丽春天里的感受了。你看，到处都热闹极了，不管彼得兔看到了多少、听到了多少，他总觉得自己错过了什么。这一点他倒是一点没错。
-不过你尽可以相信，彼得兔已经尽力不错过任何事情了。他蹦蹦跳跳、蹦蹦跳跳，一会儿往这边跑，一会儿往那边跑，又一会儿往另一个方向跑去，看看、听听、问这问那，总的来说就是到处惹人嫌。有那么一段时间，老果园和绿草地上来了好多新朋友，毛茸茸的朋友们从温暖的南方赶回来，急急忙忙地开始安家，还有路过的陌生客人要往遥远的北方去，以至于彼得兔几乎都想不起绿森林了。
+不过你尽可以相信，彼得兔已经尽力不错过任何事情了。他蹦蹦跳跳、蹦蹦跳跳，一会儿往这边跑，一会儿往那边跑，又一会儿往另一个方向跑去，看看、听听、问这问那，总的来说就是到处惹人嫌。有那么一段时间，老果园和绿草地上来了好多新朋友，长羽毛的朋友们从温暖的南方赶回来，急急忙忙地开始安家，还有路过的陌生客人要往遥远的北方去，以至于彼得兔几乎都想不起绿森林了。
 
 ===Original===
 But one moonlight night he happened to think of Paddy the Beaver and that he hadn't seen Paddy since before Paddy's pond froze over early in the winter.
@@ -26,8 +27,11 @@ No sooner did he think of this than Peter started, lipperty-lipperty-lip, throug
 For some time Peter sat perfectly still, looking and listening. There was no sign of Mrs. Bear. Was she under that windfall in her bedroom taking a nap, or was she off somewhere? Peter wished he knew. It was such a lovely night that he had a feeling Mrs. Bear was out somewhere.
 
 ===Chinese===
+
 但是有一个月光皎洁的夜晚，彼得兔突然想起了海狸帕迪。他想起自打冬天池塘结冰以来，就再也没见过帕迪了。
-"我得去拜访拜访他，"彼得兔想，"我一定要去。不知道他是不是和我们一样高兴，甜蜜的春姑娘已经来了。"
+“我得去拜访拜访他，”彼得兔想。
+
+“我一定要去。不知道他是不是和我们一样高兴，甜蜜的春姑娘已经来了。”
 他一想到这个，就蹦蹦跳跳地出发了，穿过绿森林，朝海狸帕迪的池塘跑去。最近的路正好要经过熊太太住的那个大倒木堆。彼得兔出发的时候可没想到这一点，直到看见了才想起来。一看到那个旧倒木堆，他猛地站住了。他想起了熊太太，还有他听说过的那个秘密。好奇心一下子就占了上风。他把海狸帕迪忘得一干二净。
 彼得兔一动不动地坐了好一会儿，看着、听着。熊太太一点影子都没有。她是在倒木堆底下的卧室里打盹呢，还是去了别的地方？彼得兔真想知道。今晚的月色这么好，他觉得熊太太大概出门去了。
 
@@ -56,8 +60,11 @@ When on that moonlight night he discovered Mrs. Bear's secret, he had the most m
 And his surprise at seeing those two little heads was only a little greater than his surprise at the smallness of them. So for perhaps two minutes Peter sat motionless, quite overcome with surprise, as he stared at those two funny little heads poked out from the entrance under the great windfall. Then all in a flash he understood the cause of Mrs. Bear's short temper and the reason she drove everybody away from there, and he felt a sudden panic of fright.
 
 ===Chinese===
+
 彼得急匆匆地溜到安全距离外，然后转过身，瞪大眼睛盯着那个洞口。他大半以为会看到熊太太的大脑袋探出来，随时准备拔腿就跑。然而，钻出来的却是一个极小的小脑袋，紧接着旁边又探出了另一个小脑袋。
 彼得惊讶得差点一屁股仰面摔倒。随即，他恍然大悟——他终于知道了熊太太的秘密！秘密终于大白于天下了！没错，先生，终于真相大白了。熊太太添了娃娃！熊太太和巴斯特熊有了双胞胎！
+
+**II 彼得兔吓坏了双胞胎**
 
 > 胆小的人最开心的事，
 莫过于把别人吓一跳。
@@ -73,8 +80,9 @@ And his surprise at seeing those two little heads was only a little greater than
 So Peter waited. Sure enough, in a few minutes the two little cubs did come out. Plainly it was their first glimpse of the Green Forest, and Peter almost laughed right out at the look of wonder on their faces as they stared all about in the moonlight. But not even his first surprise was greater than Peter's surprise now as he saw how small they were.
 
 ===Chinese===
-"这地方可不适合我，"彼得兔想，"我得赶紧离开这里。"他急急忙忙四处张望。熊太太一点影子都没有。就在这时，好奇心又完全占了上风。
-"我真希望那两个小家伙出来让我看看，看看它们到底有多大，"彼得兔想，"这里看起来挺安全的，也许我等上几分钟它们就会出来了。"
+
+“这地方可不适合我，”彼得兔想，“我得赶紧离开这里。”他急急忙忙四处张望。熊太太一点影子都没有。就在这时，好奇心又完全占了上风。
+“我真希望那两个小家伙出来让我看看，看看它们到底有多大，”彼得兔想，“这里看起来挺安全的，也许我等上几分钟它们就会出来了。”
 于是彼得兔就等着。果然，没过多久，那两只小熊崽真的出来了。显然这是它们第一次看到绿森林，看着它们在月光下到处张望的惊奇表情，彼得兔差点笑出声来。不过他最初的惊讶，还没有现在看到它们有多小来得大。
 
 ===Original===
@@ -82,8 +90,9 @@ So Peter waited. Sure enough, in a few minutes the two little cubs did come out.
 And then the imp of mischief whispered to Peter. "I wonder if I can scare them," thought Peter. "It would be great fun to scare a Bear, even if it is nothing but a cub, and to scare two at once would be greater fun."
 
 ===Chinese===
-"哎呀，"他自言自语道，"哎呀呀，它们跟我差不多大！我真没想到像熊太太那么大的熊居然能生出这么小的孩子。不知道它们有多大了。不知道它们刚出生的时候有多小。不知道它们长得快不快。不知道它们会不会跟着熊太太到处走。我猜巴斯特熊是它们的爸爸，不知道他有没有来看过它们。我看它们的腿还有点晃呢。不知道熊太太是不是告诉它们可以出来了。"
-然后那个调皮的小精灵在彼得兔耳边嘀咕起来了。"不知道我能不能吓唬它们，"彼得兔想，"要是能吓到一只熊，哪怕是只小熊崽，那该多好玩啊，一下子吓到两只就更好玩了。"
+
+“哎呀，”他自言自语道，“哎呀呀，它们跟我差不多大！我真没想到像熊太太那么大的熊居然能生出这么小的孩子。不知道它们有多大了。不知道它们刚出生的时候有多小。不知道它们长得快不快。不知道它们会不会跟着熊太太到处走。我猜巴斯特熊是它们的爸爸，不知道他有没有来看过它们。我看它们的腿还有点晃呢。不知道熊太太是不是告诉它们可以出来了。”
+然后那个调皮的小精灵在彼得兔耳边嘀咕起来了。“不知道我能不能吓唬它们，”彼得兔想，“要是能吓到一只熊，哪怕是只小熊崽，那该多好玩啊，一下子吓到两只就更好玩了。”
 
 ===Original===
 Peter suddenly thumped the ground very hard with his hind feet. It was so still there in the Green Forest that that thump sounded very loud. The two little cubs gave a startled look towards Peter. As he sat up straight in the moonlight, he looked very big. That is, he did to those two little cubs who never had seen him before.
@@ -100,14 +109,17 @@ But Peter had so often felt little cold chills of fear chasing each other up and
 After the two cubs had disappeared, he could hear them scrambling along under the great windfall as they hurried for the darkest corner of that dark bedroom where Mother Bear had left them when she went out to look for something to eat. All the way there they whimpered just as if they thought some dreadful enemy was after them. Peter laughed until his sides ached and the tears came to his eyes.
 
 ===Chinese===
+
 彼得突然用后脚使劲蹬了蹬地面。绿森林里那么安静，那蹬地的声音听起来格外响亮。两只小熊惊恐地朝彼得望去。他在月光下笔直地坐着，显得非常高大。至少，对这两只从未见过他的小熊来说是这样的。
 他们发出一阵滑稽的受惊呜咽声，转过身几乎是连滚带爬地挤作一团，慌慌张张地逃回大倒木堆底下的入口。彼得笑啊笑啊，笑得两肋直发酸。他，彼得兔，居然把两只熊给吓破了胆，还把他们吓跑了！现在他可有资本好好吹嘘一番了。
+
+**III 彼得兔的好心情没持续多久**
 
 > 开双向玩笑很少有好下场，
  这个道理你可要记牢。
 > — 熊妈妈
 
-两只吓坏了的小熊崽一边呜呜叫，一边跌跌撞撞地跑向大倒木堆底下卧室的安全地带。彼得兔又"咚咚"敲了两下，好让它们更害怕。这可真是太不厚道了。当然啦。他应该为吓唬小宝宝感到羞耻，那两只熊崽就是小宝宝，不过是小熊宝宝罢了。
+两只吓坏了的小熊崽一边呜呜叫，一边跌跌撞撞地跑向大倒木堆底下卧室的安全地带。彼得兔又“咚咚”敲了两下，好让它们更害怕。这可真是太不厚道了。当然啦。他应该为吓唬小宝宝感到羞耻，那两只熊崽就是小宝宝，不过是小熊宝宝罢了。
 不过，彼得兔以前在巴斯特熊和熊太太面前，总觉得一股股冷飕飕的恐惧顺着脊梁骨上上下下地窜，所以现在能吓到熊，不管是大熊还是小熊，他都觉得痛快极了。说实话，这让他觉得自己好像在向巴斯特熊和熊太太报仇似的。当然他并没有。绝对没有。但他就是有这种感觉，他根本没有想到吓唬小宝宝——即使是熊宝宝——是多么懦弱的事情。
 两只小熊崽消失之后，他还能听到它们在大倒木堆底下慌慌张张地爬行，赶着跑到那个黑乎乎卧室最暗的角落里去——那是熊妈妈出去找吃的之前留它们在那儿的地方。一路上它们呜呜叫个不停，就好像有什么可怕的敌人在追它们似的。彼得兔笑得肚子都疼了，眼泪都流出来了。
 
@@ -117,9 +129,10 @@ Peter had been so intent on frightening those little cubs and then laughing at t
 The fact is Mother Bear didn't follow Peter. She simply growled once or twice in her deepest, most grumbly-rumbly voice just to add a little speed to Peter's long legs, if that were possible. Then as she watched Peter run headlong she grinned. Just as Peter had laughed at the fright of the little cubs, Mother Bear grinned at Peter's fright.
 
 ===Chinese===
+
 身后传来一声愤怒的吼叫，彼得兔的笑声和好心情一下子全没了。这回轮到他拼命狂奔，边跑边呜咽了。天哪，他跳得可真高！他的脚好像刚碰到地就又飞起来了。如果说那两只小熊崽被吓坏了，那彼得兔的害怕就是它们的两倍。它们不知道自己在跑什么，但彼得兔知道自己在跑什么。他在逃离一个愤怒的妈妈，而这个妈妈是一头熊。这足以让任何人拔腿就跑。
 彼得兔刚才一门心思地吓唬那两只小熊崽，又一门心思地笑话它们，以至于熊妈妈就在身后发出那声愤怒的吼叫之前，他根本没听到动静。然后他也没停下来解释。彼得兔相信先跑再说。不过照他现在这速度，根本不会有什么解释的机会了，因为他停下来的时候，熊妈妈恐怕早就听不见他说的任何一个字了。
-其实熊妈妈并没有追彼得兔。她不过是最深沉、最沉闷的声音吼了一两声，好让彼得兔的长腿跑得更快一点——如果还有可能更快的话。然后她看着彼得兔拼命逃跑的样子，笑了。就像彼得兔笑话小熊崽的惊恐一样，熊妈妈也笑话彼得兔的惊恐。
+其实熊妈妈并没有追彼得兔。她不过是用最深沉、最浑厚的声音吼了一两声，好让彼得兔的长腿跑得更快一点——如果还有可能更快的话。然后她看着彼得兔拼命逃跑的样子，笑了。就像彼得兔笑话小熊崽的惊恐一样，熊妈妈也笑话彼得兔的惊恐。
 
 ===Original===
 "I hope that will teach him a lesson," muttered Mrs. Bear, way down in her throat. "I don't want that long-eared bunch of curiosity hanging around here. He got a glimpse of those youngsters of mine, and now my secret will be out. Well, I suppose it would have had to be out soon."
@@ -138,8 +151,11 @@ And the first time they had poked their heads out, Peter Rabbit had given them a
 "We must ask Mother Bear about him," said Woof-Woof. "He was only about our size, and perhaps he isn't so terrible after all. Here she comes now."
 
 ===Chinese===
+
 “希望这能给他个教训，”熊太太喉咙深处低声咕哝着，“我可不希望那个长耳朵的好奇鬼在这一带晃荡。他瞥见了我那两个小家伙，现在我的秘密肯定保不住了。唉，反正早晚也是要公开的。”
 熊太太转身钻回了大倒木底下做卧室的洞口，而彼得兔则一蹦一跳、一颠一颠地穿过绿森林，直奔绿草地和他心爱的老荆棘丛而去。他迫不及待要赶到那里，去宣布熊太太深藏已久的秘密这个大新闻。
+
+**IV 拳拳和汪汪**
 
 > 有时候我觉得，
 看见了装作没看见，也不错。
@@ -147,9 +163,9 @@ And the first time they had poked their heads out, Peter Rabbit had given them a
 
 在整个绿森林里，你都找不出比拳拳和汪汪更活泼、更调皮的小家伙了。拳拳只比他妹妹大那么一丁点儿，但并不比她聪明，动作也快不到哪里去。他们在绿森林的大倒木堆底下住了三个多月，一次也没有把他们那滑稽的小鼻子伸到外面去。你知道的，他们刚出生的时候非常小，非常无助。
 他们第一次探出头来的时候，彼得兔就用后脚使劲跺地，把他们吓得魂飞魄散。他们安全地逃回卧室，紧紧地依偎在一起。
-"你说那个可怕的家伙是谁呀？"汪汪小声问。要是彼得兔听到这话，不知道有多开心呢！
-"我一点都不知道，"拳拳回答，"我觉得我们能安全地回到这里来就已经很幸运了。你注意到他的耳朵竖得多高了吗？"
-"我们得问问熊妈妈，"汪汪说，"他跟我们差不多大，也许他没那么可怕。妈妈来了。"
+“你说那个可怕的家伙是谁呀？”汪汪小声问。要是彼得兔听到这话，不知道有多开心呢！
+“我一点都不知道，”拳拳回答，“我觉得我们能安全地回到这里来就已经很幸运了。你注意到他的耳朵竖得多高了吗？”
+“我们得问问熊妈妈，”汪汪说，“他跟我们差不多大，也许他没那么可怕。妈妈来了。”
 
 ===Original===
 "Let's not say anything about it," whispered Boxer hurriedly. "You know she told us not to go outside. We may see him again sometime and then we can ask her."
@@ -157,9 +173,10 @@ So when Mrs. Bear arrived she found Boxer and Woof-Woof curled up with their arm
 "These cubs have had their first lesson in life," thought she, as she watched them trying so hard to appear to be asleep. "They disobeyed and as a result they got a great fright. I won't tell them that Peter Rabbit is one of the most harmless fellows in all the Great World. They will remember this fright longer if I don't. These scamps are growing like weeds. They went outside tonight while I was away, and that means that it is time to take them out and show them something of the Great World. If I don't, they will try it again while I am away, and something might happen to them. They are still so small that if Old Man Coyote should happen to find one of them alone I am afraid the sly old sinner would make an end of that cub."
 
 ===Chinese===
-"我们什么都别说，"拳拳急忙小声说道，"你知道她不让我们出去的。说不定以后我们还会碰到他，到那时候再问她吧。"
+
+“我们什么都别说，”拳拳急忙小声说道，“你知道她不让我们出去的。说不定以后我们还会碰到他，到那时候再问她吧。”
 于是熊太太来了，看到拳拳和汪汪搂在一起蜷缩着，尽量装出一副小熊宝宝最无辜的样子。熊妈妈笑了。她完全知道外面发生了什么，因为她全都看见了。你还记得吧，她把彼得兔吓得比彼得兔吓唬小熊崽还要厉害。但她明智地决定当时什么也不说。
-"这两个小家伙上了人生的第一课，"她一边看着他们拼命装睡，一边想，"他们不听话，结果被吓了个够。我才不会告诉他们彼得兔是整个大千世界上最无害的家伙之一。我不说，他们才会把这次惊吓记得更久。这两个小淘气长得可真快。今晚我出去的时候他们偷偷溜了出去，这意味着该带他们出去见见大千世界了。如果我不带他们去，下次我出去的时候他们还会偷偷跑出去，说不定会出什么事。他们还太小了，要是老土狼碰巧找到其中一只落单的，我怕那个狡猾的老家伙会把那只小熊崽给解决了。"
+“这两个小家伙上了人生的第一课，”她一边看着他们拼命装睡，一边想，“他们不听话，结果被吓了个够。我才不会告诉他们彼得兔是整个大千世界上最无害的家伙之一。我不说，他们才会把这次惊吓记得更久。这两个小淘气长得可真快。今晚我出去的时候他们偷偷溜了出去，这意味着该带他们出去见见大千世界了。如果我不带他们去，下次我出去的时候他们还会偷偷跑出去，说不定会出什么事。他们还太小了，要是老郊狼碰巧找到其中一只落单的，我怕那个狡猾的老家伙会把那只小熊崽给解决了。”
 
 ===Original===
 She poked the two cubs. "You're not asleep," said she. "Don't think you can fool your mother. Tomorrow morning you can go outside and play a little while, providing you will promise not to go more than one jump away from the entrance to this home of ours. There are great dangers in the Green Forest for little Bears."
@@ -177,16 +194,19 @@ Not in all the Green Forest is there a wiser or better mother than Mrs. Bear. No
 My, my, my, how excited they were as Mother Bear led the way out from under the old windfall! This was to be a great, a wonderful adventure. They tingled all over. They were actually going out to see something of the Great World.
 
 ===Chinese===
+
 她戳了戳两只小熊。“你们根本没睡着，”她说，“别以为能瞒得过你们的妈妈。明天早上你们可以出去玩一会儿，条件是你们必须保证：离我们家门口绝不超过一跳远的距离。在绿森林里，对小熊来说可是潜伏着天大的危险呢。”
 拳拳和汪汪当然满口答应了。于是接连好几天早晨，他们就在洞口外玩耍，而母亲则假装打盹。正是在这段时间里，红松鼠恰特勒、松鸦萨米和乌鸦布莱基靠吓唬那对双胞胎幼崽找了许多乐子。他们不知道，双胞胎也不知道，熊妈妈其实一直心明眼亮，只是不动声色，好让双胞胎自己长点见识。
+
+**V 走进大千世界**
 
 > 大千世界在呼唤，不管早晚，
  每个人都得听从，掌控自己的命运。
 > — 熊妈妈
 
 在整个绿森林里，没有谁比熊太太更聪明、更好的妈妈了。没有人比她更了解大千世界的危险，也没有人比她更清楚，要想活到一把年纪，从小就得学会那些该知道的事情。所以在允许双胞胎拳拳和汪汪在大倒木堆家门口玩了几天之后，她就带他们去绿森林里进行了第一次散步。
-"现在，"她一边准备带路，一边说，"你们要跟我做的一模一样。你们要紧紧跟在我脚后跟后面，谁要是不经我允许就跑到别的地方去，就要挨屁股。听明白了吗？"
-"明白了，"拳拳和汪汪乖乖地回答。
+“现在，”她一边准备带路，一边说，“你们要跟我做的一模一样。你们要紧紧跟在我脚后跟后面，谁要是不经我允许就跑到别的地方去，就要挨屁股。听明白了吗？”
+“明白了，”拳拳和汪汪乖乖地回答。
 天哪天哪天哪，当熊妈妈带着他们走出老倒木堆的时候，他们激动极了！这将是一次伟大的、奇妙的冒险。他们浑身上下都在兴奋地颤抖。他们真的要出去见识一下大千世界了。
 
 ===Original===
@@ -198,10 +218,11 @@ Then Mother Bear started off among the great trees, shuffling along and swinging
 Chatterer the Red Squirrel saw them start out, and he chuckled as he watched those two funny little cubs do exactly as Mother Bear did. He followed along in the tree tops, jumping from tree to tree, but taking the greatest care to make no noise. He was fairly aching for a chance to scare those cubs. But as long as Mother Bear was with them, he didn't dare to try.
 
 ===Chinese===
+
 熊妈妈做的第一件事就是坐起来，仔细地用鼻子试探风向。拳拳坐起来，做了一模一样的事。汪汪也坐起来，做了一模一样的事。欢快的微风携着许许多多的气味拂过他们的鼻子。熊妈妈知道每一种气味代表什么，但双胞胎当然一种也不知道。他们只知道闻起来挺舒服的。
 熊妈妈竖起耳朵往前倾听。拳拳竖起耳朵往前倾听。汪汪也竖起耳朵往前倾听。熊妈妈朝这边看看，又朝那边看看。拳拳也朝这边看看，朝那边看看。汪汪也一样。
-"这些事情是你们每次走进大千世界的时候都必须做的，"熊妈妈用她低沉的、闷闷的声音解释道，"你们必须学会了解传到鼻子的每一种气味、传到耳朵的每一种声音、看到的每一样东西的含义，因为只有靠这些知识，你们才能避开危险。但你们绝不能只相信自己的耳朵或者眼睛。你们的鼻子比耳朵或眼睛都更可靠，比耳朵加眼睛都更可靠。不过一定要三样都用。"
-"明白了，"拳拳和汪汪回答。
+“这些事情是你们每次走进大千世界的时候都必须做的，”熊妈妈用她低沉的、闷闷的声音解释道，“你们必须学会了解传到鼻子的每一种气味、传到耳朵的每一种声音、看到的每一样东西的含义，因为只有靠这些知识，你们才能避开危险。但你们绝不能只相信自己的耳朵或者眼睛。你们的鼻子比耳朵或眼睛都更可靠，比耳朵加眼睛都更可靠。不过一定要三样都用。”
+“明白了，”拳拳和汪汪回答。
 然后熊妈妈在大树之间出发了，脚步拖拖拉拉，脑袋左右摇晃。拳拳紧跟在她脚后跟后面，也拖着脚步，脑袋左右摇晃。汪汪紧跟在拳拳脚后跟后面，也拖着脚步，脑袋左右摇晃。熊妈妈做什么，双胞胎就做什么。他们这么做是因为熊妈妈这么做。他们信守着自己的诺言。虽然他们还很小，但他们觉得自己很大、很重要，因为他们终于来到了大千世界。
 红松鼠恰特勒看到他们出发了，一边看着那两个滑稽的小家伙一模一样地模仿着熊妈妈，一边咯咯地笑。他在树顶上跟着，从这棵树跳到那棵树，但尽量不发出一点声音。他巴不得有个机会吓唬那些小熊崽。但只要熊妈妈在他们身边，他就不敢轻举妄动。
 
@@ -219,14 +240,17 @@ When Mother Bear reached the place where grew the roots of which she was so fond
 Boxer scrambled a little higher. Mother Bear turned and started Woof-Woof up after Boxer. It was a strange experience for the twins. Never before had they been above the ground, and it frightened them. They scrambled a little way then looked down and whimpered. Then they looked up at the branches above them. To Boxer and Woof-Woof those branches seemed a terrible distance up. They seemed way, way up in the sky. Really they were not very high up at all. But you remember the twins were very little, and this was their first climb.
 
 ===Chinese===
+
 熊妈妈停在一根老倒木旁闻了闻，然后继续向前走。拳拳也停下来，一本正经地在那根老倒木上闻了闻，然后继续向前走。汪汪也停下来，在那根老倒木上闻了闻，然后继续向前走。就这样，他们终于来到一处泥土松软的地方，那里长着熊太太非常喜欢的某些植物根茎。
+
+**VI 双胞胎爬树**
 
 > 越是害怕的时候还能坚持往上爬的人，
 就能爬得最高。
 > — 熊妈妈
 
 熊妈妈来到了她最喜欢的那些根茎生长的地方，带着双胞胎拳拳和汪汪走到一棵大树前，站起来，把大爪子插进头顶上方的树皮里。拳拳当然也照做了。熊妈妈推了他一把。拳拳吃了一惊，还没意识到自己在做什么，就把自己往上拉了一点，四只脚的爪子紧紧抓住树干，胳膊和腿都抱着树干不放。
-"一直往上爬，"熊妈妈用低沉的、闷闷的声音说，"一直爬到上面那些树枝那里。没什么好怕的。那些爪子就是给你们爬树用的，现在是时候学会怎么用了。等你们爬到那些树枝上，就待在上面，直到我叫你们下来。如果不听话，就要挨屁股。好了，爬吧！让我看看你们怎么爬。"
+“一直往上爬，”熊妈妈用低沉的、闷闷的声音说，“一直爬到上面那些树枝那里。没什么好怕的。那些爪子就是给你们爬树用的，现在是时候学会怎么用了。等你们爬到那些树枝上，就待在上面，直到我叫你们下来。如果不听话，就要挨屁股。好了，爬吧！让我看看你们怎么爬。”
 拳拳又往上爬了一点。熊妈妈转身让汪汪跟着拳拳往上爬。这对双胞胎来说是一次陌生的经历。他们以前从来没有到过地面上方，这让他们很害怕。他们爬了一小段就往下看，呜呜地叫。然后他们抬头看上方的树枝。对拳拳和汪汪来说，那些树枝看起来远得可怕，好像在很远很远的天上。其实它们一点儿也不高。但你要记住，双胞胎还很小，而且这是他们第一次爬树。
 
 ===Original===
@@ -235,9 +259,10 @@ The instant they got hold of those branches the twins felt safe. They forgot the
 By and by they noticed Mother Bear digging roots some distance away. "Isn't it funny that Mother Bear has grown so much smaller?" ventured Woof-Woof.
 
 ===Chinese===
+
 于是他们停下来，呜呜地叫，眼巴巴地往下看着地面。但是熊妈妈就站在他们正下方，她眼中的神情告诉他们，她说了就要算数的。她就在脚下给了他们勇气。于是拳拳又往上爬了一点。汪汪——她可不能让哥哥做了什么事而自己不做——也往上爬了一点。拳拳又开始爬了。汪汪跟着。终于，他们爬到了树枝那里。直到这时，熊妈妈才离开树根，拖着脚步去挖根茎了。
 他们一抓到那些树枝，双胞胎就觉得安全了。他们忘记了恐惧。出乎意料地，他们觉得很自在。当然，他们觉得自己又大又勇敢。有好一会儿，他们心满意足地坐着，俯视着奇妙的大千世界。从那么高的地方往下看，他们觉得几乎看到了整个大千世界。当然，他们其实只看到了绿森林的一小部分。但对双胞胎来说，这一切都非常非常奇妙，他们看啊看，好长时间一句话也没说。
-过了一会儿，他们注意到熊妈妈在远处挖根茎。"熊妈妈怎么变得那么小了？真奇怪，"汪汪试探着说。
+过了一会儿，他们注意到熊妈妈在远处挖根茎。“熊妈妈怎么变得那么小了？真奇怪，”汪汪试探着说。
 
 ===Original===
 Boxer looked puzzled. Mother Bear certainly did look smaller. Even as he watched she moved farther away, and the farther she went the smaller she seemed to be. Boxer held on with one hand and scratched his head with the other. For the first time in his life he was doing some real thinking. "I don't believe she can be any smaller," said he. "It must be she looks smaller because she is so far away. That old log down there looks smaller than it did when we stopped and sniffed at it. Some of those young trees that looked tall when we passed under them don't look tall at all now. I guess the way a thing looks depends on how near it is!"
@@ -254,8 +279,11 @@ Inside he had chuckled to see the twins do exactly what Mother Bear did. When sh
 So Chatterer followed, all the time hoping for a chance to give those twins a scare. But he didn't want to try it while Mother Bear was around. So he waited, hoping that she would leave them alone for a few minutes. Finally Mother Bear set the twins to climbing a tree. It was then that Chatterer became so very indignant. His sharp eyes snapped as he watched the twins scramble up that tree. He hoped they would fall. Yes, sir, Chatterer really hoped those twin cubs would fall.
 
 ===Chinese===
+
 拳拳一脸纳闷。熊妈妈看起来确实变小了。就在他看着的时候，她走得更远了，而且走得越远，看起来就越小。拳拳一只手抓着树枝，另一只手挠着脑袋。他生平第一次在真正动脑子思考。“我不信她真会变小，”他说，“肯定是因为离得太远，所以看起来才小。底下那根老倒木，看起来也比我们停下来闻它时小多了。从树下经过时看起来挺高的一些小树，现在看起来一点都不高。我猜，东西看起来多大，全看它离你有多近！”
 在这件事上拳拳当然完全正确。他已经开始学着思考了，开始运用大自然老妈妈装在他滑稽小脑袋里的敏捷智慧了。
+
+**VII 没有成功的惊吓**
 
 > 听我的劝告，千万要当心，
  别去吓唬一只熊。
@@ -275,12 +303,13 @@ Silently he crept up behind them; then he opened his mouth and yelled at them. "
 He was so close to those little Bears that his voice seemed to be in their very ears. They recognized it as a voice which had scared them two or three times when they had first come out of the great windfall to play. It was so close and so unexpected that it startled them so that they almost let go their hold. Then Boxer turned and for the first time had a good view of Chatterer. He was looking at a very angry Red Squirrel. But instead of being afraid and starting to scramble down from that tree, as Chatterer had expected him to do, Boxer suddenly started straight for him, and it was plain to see that Boxer was an angry small Bear.
 
 ===Chinese===
+
 你知道的，问题在于恰特勒不喜欢那些小熊学爬树。他觉得树是属于松鼠家族的。博比浣熊和比利负鼠爬树就已经够糟糕的了。现在又来两只活泼的小熊要学爬树，这太过分了。简直太过分了。
-"他们不该爬树，"恰特勒自己嘟嘟囔囔地说，注意不让人听到，"他们不该爬树。他们应该在地上，不该在树上。我不让他们爬树！我不让！我不让！"
+“他们不该爬树，”恰特勒自己嘟嘟囔囔地说，注意不让人听到，“他们不该爬树。他们应该在地上，不该在树上。我不让他们爬树！我不让！我不让！”
 当然了，恰特勒心里清楚得很，那些熊崽跟他一样有爬树的权利。
 事实是，只要那些小熊崽还在地上，恰特勒一点也不怕他们。他想怎么调皮捣蛋就怎么调皮捣蛋。只要他们的妈妈不在附近，他可以逗他们、吓唬他们，而且觉得很安全。但如果那些熊崽学会了爬树——他有一种感觉，他们会是很棒的爬树能手——那情况可能就完全不同了。
-恰特勒观察着双胞胎，也观察着熊妈妈。终于，熊妈妈消失在视线之外。双胞胎没有发现，恰特勒跳到了他们坐着的那棵树上，就在他们上方。"我要好好吓唬他们一下，让他们要么摔下去，要么慌慌张张地爬下去，再也不想爬树了，"恰特勒嘟囔着。
-他悄悄地爬到他们身后，然后张开嘴朝他们大喊。"从这棵树上下来！"他喊道，"从这棵树上下来！"
+恰特勒观察着双胞胎，也观察着熊妈妈。终于，熊妈妈消失在视线之外。双胞胎没有发现，恰特勒跳到了他们坐着的那棵树上，就在他们上方。“我要好好吓唬他们一下，让他们要么摔下去，要么慌慌张张地爬下去，再也不想爬树了，”恰特勒嘟囔着。
+他悄悄地爬到他们身后，然后张开嘴朝他们大喊。“从这棵树上下来！”他喊道，“从这棵树上下来！”
 他的声音离那些小熊崽太近了，就好像在他们耳边一样。他们认出了这个声音——他们第一次从大倒木堆里出来玩的时候，这个声音吓过他们两三次。声音太近了，又太突然了，把他们吓得差点松开手。然后拳拳转过身来，第一次看清了恰特勒的样子。他看到的是一只非常愤怒的红松鼠。但是拳拳并没有像恰特勒预期的那样害怕并开始往下爬，而是突然朝恰特勒冲了过去，很明显可以看出拳拳是一只愤怒的小熊。
 
 ## VIII Too Late Chatterer Is Sorry / 恰特勒后悔莫及
@@ -310,9 +339,10 @@ But by this time Boxer and Woof-Woof were enjoying the chase. They were enjoying
 Woof-Woof was quite willing, and they climbed on up after Chatterer. Chatterer's tongue was still now. He made no sound. He no longer called names. He no longer made faces. He no longer looked saucy or impudent. He looked exactly what he was, a badly scared Red Squirrel. He was sorry now that he had lost his temper and tried to scare those twins. He was very, very sorry. But it was too late. Being sorry didn't help him any now.
 
 ===Chinese===
+
 恰特勒觉得自己被困住了。他跳不到另一棵树上去。他不敢试着从双胞胎旁边爬下来。除非万不得已，他才不会想到跳到地上去，因为那可是很高的一跳。他唯一能做的就是继续往上爬，希望那两只小熊崽不敢追上来。
 但此时此刻，拳拳和汪汪正在享受这场追逐的乐趣。他们享受着爬树的乐趣，也享受着一个发现——他们不再害怕这只穿着红外套的淘气鬼了，反而是他怕他们。
-"看他跑的！"拳拳喊道，"来吧汪汪，我们去抓住他！他个子小、动作快，跑得比我们快，但我们有两个人，他只有一个。我们两个合力应该能抓住他。"
+“看他跑的！”拳拳喊道，“来吧汪汪，我们去抓住他！他个子小、动作快，跑得比我们快，但我们有两个人，他只有一个。我们两个合力应该能抓住他。”
 汪汪很乐意，他们继续往上爬，追着恰特勒。恰特勒的舌头现在安静了。他不发出声音。他不再骂人。他不再做鬼脸。他不再显得调皮或傲慢。他的样子完全就是他真实的样子——一只被吓坏了的红松鼠。他现在后悔了，后悔自己发了脾气，后悔试图吓唬那两只小熊崽。他非常、非常后悔。但已经太迟了。后悔现在对他没有任何帮助。
 
 ===Original===
@@ -330,10 +360,14 @@ But Chatterer the Red Squirrel was having anything but a wonderful time. He was 
 Now if Chatterer had not been so badly frightened, he would have seen that Boxer, the twin who was in the lead, was already hesitating. He had reached a point where the branches were so small that they bent dangerously when he stepped on them. He had climbed as high as it was safe for him to climb, and he knew it. But having set out to catch that red mischief-maker, he couldn't bear to give up. That is, he felt that if he did give up, Chatterer would boast that he had been too smart for the cubs and would make fun of them. And this is just what Chatterer would have done.
 
 ===Chinese===
+
 恰特勒可惹上了大麻烦，他自己心里一清二楚。那对双胞胎熊哪怕还只是幼崽，随便哪一只都比他大得多。他们不仅看穿了他，还发现自己根本不用怕他，反而是他怕他们。很显然，他们正玩得起劲呢，十分享受这场追逐。恰特勒低头看着他们锋利的小爪子，比以往任何时候都后悔当初没离他们远点。
 这时恰特勒已经紧紧抓在树梢最高处了。要是双胞胎爬上来，他就不得不来一次险象环生的跳地逃生。他低头往下看，直打哆嗦。那两只出人意料的双胞胎，或者他们中的一个，真能爬得那么高、够得着他吗？
 
-> 服从是好事，尤其是爬在树上的时候。
+**IX 双胞胎必须回家了**
+
+> 服从是好事，
+> 尤其是爬在树上的时候。
 > — 熊妈妈
 
 拳拳和汪汪正享受着他们短暂生命中最快乐的时光。爬树太好玩了。虽然这是他们第一次爬树，但他们已经在树枝间感觉像在家里一样自在了。光是从一根树枝爬到另一根树枝就很有趣。追那个穿着红外套、想把他们从树上吓唬下来的小淘气鬼就更好玩了。你知道的，这是双胞胎第一次发现有人怕他们，这让他们觉得自己很重要。这让他们觉得自己很大。他们觉得自己比当初呜呜咽咽地开始爬树时大了一倍。所以双胞胎玩得开心极了。
@@ -351,14 +385,15 @@ So, with a warning to Chatterer that next time he would not get off so easily, B
 "Obedience," said she, "is the first great lesson in life. It saved you a spanking this time." Then she led the way home.
 
 ===Chinese===
+
 所以，就在恰特勒拼命希望那两只小熊崽出点什么事的时候，双胞胎也在找一个好借口来结束这场追逐，同时又不失去他们知道恰特勒现在已经对他们产生的敬意。
-就在这时，一个低沉的、闷闷的声音从树下传了上来。"马上下来，"那个声音说。是熊妈妈的声音。
-"好的，"汪汪乖乖地回答，开始往下爬。
-"我想抓住那个想吓唬我们的家伙，"拳拳假装不情愿地哼哼着说。
-"你听到我说的话了，"熊妈妈回答，她的声音比之前更沉闷了，"该回家了。马上给我下来。"
-"好的，"拳拳回答，这一次他说得和他妹妹汪汪一样乖乖的。熊妈妈声音里的某种东西警告拳拳，违抗命令是不明智的。
-于是，拳拳警告了恰特勒一句"下次你可没这么容易脱身了"，然后开始跟在汪汪后面往下爬。当两只熊崽爬到最低的树枝，只能抱住光溜溜的树干时，他们又害怕了，一路呜呜叫着往下爬。不知为什么，下树比上树更难。经常是这样。但他们终于到了地面。熊妈妈的眼睛里闪烁着骄傲的光芒，但她小心不让孩子看到。
-"服从，"她说，"是人生的第一堂大课。它今天救了你们一顿屁股。"然后她带路回家了。
+就在这时，一个低沉的、闷闷的声音从树下传了上来。“马上下来，”那个声音说。是熊妈妈的声音。
+“好的，”汪汪乖乖地回答，开始往下爬。
+“我想抓住那个想吓唬我们的家伙，”拳拳假装不情愿地哼哼着说。
+“你听到我说的话了，”熊妈妈回答，她的声音比之前更沉闷了，“该回家了。马上给我下来。”
+“好的，”拳拳回答，这一次他说得和他妹妹汪汪一样乖乖的。熊妈妈声音里的某种东西警告拳拳，违抗命令是不明智的。
+于是，拳拳警告了恰特勒一句“下次你可没这么容易脱身了”，然后开始跟在汪汪后面往下爬。当两只熊崽爬到最低的树枝，只能抱住光溜溜的树干时，他们又害怕了，一路呜呜叫着往下爬。不知为什么，下树比上树更难。经常是这样。但他们终于到了地面。熊妈妈的眼睛里闪烁着骄傲的光芒，但她小心不让孩子看到。
+“服从，”她说，“是人生的第一堂大课。它今天救了你们一顿屁股。”然后她带路回家了。
 
 ===Original===
 And as Boxer and Woof-Woof followed, doing exactly as she did, they heard the jeering voice of Chatterer the Red Squirrel.
@@ -379,10 +414,13 @@ Peter had stayed away from the Green Forest as long as he could. Then curiosity 
 Now Peter didn't know that Mother Bear was in the habit of taking the twins with her wherever she went. It just happened that this very day she had chosen to go over near the pond of Paddy the Beaver. The twins had played until they were tired and then had curled up for a nap in a sunny spot while their mother went fishing in the Laughing Brook.
 
 ===Chinese===
+
 当拳拳和汪汪一板一眼地跟着她、做着一模一样的动作时，他们听到了红松鼠恰特勒嘲弄的声音。
 “抓不着我！抓不着我！”恰特勒讥笑道。
 
-> 这不好；这不好；
+**X 双胞胎向彼得兔报仇**
+
+> 这不体面；这不友善；
  这根本就不是该做的事；
  但那些不找机会报仇的人，
  打着灯笼也难找几个。
@@ -410,9 +448,12 @@ But for Peter Rabbit it was no fun at all. The truth is, Peter was in a tight pl
 In the first place they were very lively, were those two little Bears. Peter hadn't known that little Bears could be so lively. You see, these were the first he ever had seen. The way in which they ran around that pile of brush showed how very quick on their feet they were. Peter didn't doubt that he could outrun them if he could get a fair start; the trouble was to get that fair start. He wished now that he had trusted to his long legs instead of seeking shelter under that pile of brush. He had done that in the suddenness of his fright, when the little Bears had surprised him. It is Peter's nature to seek a hiding-place in time of danger, and usually this is the wisest thing for him to do.
 
 ===Chinese===
-当彼得来到能望见帕迪池塘的地方时，熊妈妈正藏在欢笑溪上游不远处的灌木丛后，静静坐着等鱼游进能抓得到的距离。这一次彼得大意了。他一心只顾着找海狸帕迪，没有像平时那样眼观六路、耳听八方。于是他在离双胞胎仅仅几英尺远的地方走过，竟然没有看见他们。走过去不远，他坐直身子，朝池塘张望寻找帕迪。
+
+当彼得来到能望见帕迪池塘的地方时，熊妈妈正藏在笑溪上游不远处的灌木丛后，静静坐着等鱼游进能抓得到的距离。这一次彼得大意了。他一心只顾着找海狸帕迪，没有像平时那样眼观六路、耳听八方。于是他在离双胞胎仅仅几英尺远的地方走过，竟然没有看见他们。走过去不远，他坐直身子，朝池塘张望寻找帕迪。
 俗话说得好，双胞胎睡觉时也留着半只耳朵呢，他们听到了彼得走过的声音。眼睛猛地睁开，他们一眼就看出：正是那个曾经把他们吓得魂飞魄散的可怕家伙！但不知怎么搞的，他看起来不再可怕了。他比他们记忆中要小得多。事实上，他们现在比他要大出许多了。要知道，小熊崽长得飞快呢。拳拳眼里闪烁着机灵的光芒。也许这家伙就像红松鼠恰特勒一样，只对怕他的人显得大胆凶悍。他用胳膊肘捅了捅汪汪。他们悄手轻脚地站起身，偷偷摸摸溜到了彼得身后。
 拳拳脚下一根枯枝被踩断了。彼得猛一转身，眼珠子都快瞪出来了。伴随着一声受惊的尖叫，彼得一蹦一跳、慌不择路地朝最近的一堆灌木丛冲去，双胞胎紧随其后狂追不舍。他们现在知道了，这个可怕的家伙怕他们，远胜过当初他们怕他，他们非要把幼时受的惊吓给讨回来不可。这可真是太好玩了！
+
+**XI 彼得兔陷入了困境**
 
 > 身处困境的时候，
 可不是害怕的时候。
@@ -435,15 +476,16 @@ Woof-Woof backed out and brushed bits of bark from her coat, for she was much ne
 So the twins set to work, one on one side and one on the other, to pull that pile of brush apart. Yes, Peter Rabbit certainly was in a tight place.
 
 ===Chinese===
-"我看到他了！"拳拳喊道，把他那滑稽的小脑袋从灌木丛的一侧伸了进去。"我爬进去把他赶出来给你，汪汪！"
-在灌木堆的另一侧，汪汪兴奋地蹦来蹦去。"我来抓他！我来抓他！"她喊道，"把他赶出来，拳拳！把他赶出来！"
-"哎哟！"拳拳叫了一声，一根尖树枝刮了他的脸。"他往那头爬呢，汪汪！当心！"
-"哪一头？"汪汪叫着，从这一头跑到那一头，又跑回来。
-"哎哟！哇！我卡住了！"传来拳拳的声音。过了一会儿，他退出来了。"不行，我爬不进去，"他气喘吁吁地说。"我跳到上面去，看能不能把他从上面吓出来。"
+
+“我看到他了！”拳拳喊道，把他那滑稽的小脑袋从灌木丛的一侧伸了进去。“我爬进去把他赶出来给你，汪汪！”
+在灌木堆的另一侧，汪汪兴奋地蹦来蹦去。“我来抓他！我来抓他！”她喊道，“把他赶出来，拳拳！把他赶出来！”
+“哎哟！”拳拳叫了一声，一根尖树枝刮了他的脸。“他往那头爬呢，汪汪！当心！”
+“哪一头？”汪汪叫着，从这一头跑到那一头，又跑回来。
+“哎哟！哇！我卡住了！”传来拳拳的声音。过了一会儿，他退出来了。“不行，我爬不进去，”他气喘吁吁地说。“我跳到上面去，看能不能把他从上面吓出来。”
 于是拳拳爬到灌木堆上面，蹦上蹦下，汪汪则围着灌木堆的边缘跑来跑去，每到一个缝隙就停下来往里看。
-"我看到他了！我看到他了，拳拳！"她叫道，然后像拳拳那样开始往灌木丛里面钻。
-但她没钻多远。她很快就发现彼得兔能钻过去的地方她钻不过去。而且，好像四面八方都有尖树枝在伸向她。她的脸被刮了两次，疼得她尖叫起来。"你感觉怎么样啊？"拳拳听到她的尖叫声，笑嘻嘻地喊道。
-汪汪退了出来，把外套上的碎树皮拍掉——她可比她哥哥爱干净多了。"我跟你说，"她说，"我们把这堆灌木全拆了吧。那样就能抓住他了。"
+“我看到他了！我看到他了，拳拳！”她叫道，然后像拳拳那样开始往灌木丛里面钻。
+但她没钻多远。她很快就发现彼得兔能钻过去的地方她钻不过去。而且，好像四面八方都有尖树枝在伸向她。她的脸被刮了两次，疼得她尖叫起来。“你感觉怎么样啊？”拳拳听到她的尖叫声，笑嘻嘻地喊道。
+汪汪退了出来，把外套上的碎树皮拍掉——她可比她哥哥爱干净多了。“我跟你说，”她说，“我们把这堆灌木全拆了吧。那样就能抓住他了。”
 于是双胞胎开始干活，一边一个，要把那堆灌木拆开。是的，彼得兔确实陷入了困境。
 
 ## XII Peter Takes a Chance / 彼得兔放手一搏
@@ -459,6 +501,7 @@ Peter didn't know this. Many people had tried to catch him, and every one of the
 But it was only for a minute. Peter had been in many tight places before, and he had learned that giving up to despair is no way to get out of tight places.
 
 ===Chinese===
+
 > 从不冒险的人是在承认，
  他有一颗懦夫的心。
 > — 熊妈妈
@@ -466,7 +509,7 @@ But it was only for a minute. Peter had been in many tight places before, and he
 那两只小熊崽跟有些小男孩、小女孩非常像。他们像他们的地方就在于完全不替别人着想。他们在追彼得兔的时候开心极了。他们好几天没有这么开心过了。他们那滑稽的小脑袋里一次也没有闪过这样的念头：因为他们的快乐，彼得兔正在受罪。是的，先生，他们一次也没有想到。
 但彼得兔在受罪。彼得兔正在遭受恐惧的折磨，而这种折磨往往比肉体的疼痛更难受。他确信那两只熊崽是想杀了他、吃掉他。事实上，这种想法根本没有进入过双胞胎的脑袋。你知道的，他们还太小，还不能吃肉。他们想的只是抓住彼得兔的乐趣，以及为了他曾经吓唬过他们而报仇。
 彼得兔不知道这一点。很多人试图抓住他，每一个都想拿他当晚餐。所以彼得兔确信这就是拳拳和汪汪拼命要抓住他的原因。当他在那堆灌木底下躲来躲去的时候，大部分时间他的心都提到了嗓子眼。至少，他是这么感觉的。但当那两只熊崽开始拆那堆灌木的时候，他之前的感受跟这比起来根本不算什么。有一瞬间，绝望占据了彼得兔的心。
-但那只是一瞬间。彼得兔以前也遇到过很多困境，他学会了向绝望屈服是摆脱困境的办法。
+但那只是一瞬间。彼得兔以前也遇到过很多困境，他早就明白，向绝望屈服绝不是摆脱困境的办法。
 
 ===Original===
 "If I stay here, they will get me," thought Peter. "If I take a chance and run they may get me, in which case I will be no worse off. But they may not get me; so I think I'll take the chance."
@@ -497,6 +540,7 @@ It was dreadful for those twins to fight. But they had lost their tempers and th
 "No such thing!" growled Boxer, his eyes beginning to grow red again. "You ran into me."
 
 ===Chinese===
+
 “我要是待在这里，他们迟早会抓到我，”彼得想，“我要是冒险跑出去，他们也可能会抓到我，反正情况不会更糟了。但他们也可能抓不着我；所以我想我还是冒这个险吧。”
 他听着那两只兴奋的小熊使出浑身解数，拼命扒拉着那堆灌木枝条。一个在这一头，一个在那一头。他或许能从他们中间的任意一端钻出去，趁他们发现之前抢先跑开。他开始朝一端悄悄爬过去，却踩断了一根枯枝，耳朵灵敏的拳拳立刻听到了。“他要出来啦！”拳拳尖叫着，一溜烟跑到那一头去堵截。
 彼得只得悄悄缩回中间。过了一两分钟，拳拳又跑了回来，继续扒拉灌木。这时，母亲常说的一句老话忽然从彼得脑海里冒了出来。小时候他第一次踏入大千世界闯荡时，母亲曾无数次这样叮嘱他。
@@ -504,23 +548,25 @@ It was dreadful for those twins to fight. But they had lost their tempers and th
 “那两只小熊肯定料想我会从两头跑出去，”彼得暗想，“他们绝想不到我会直接从他们正忙着刨树枝的地方冲出去。出其不意攻其不备，这才是我的最佳生路。没错，先生，这是我唯一的也是最好的机会！”
 彼得悄悄挪到拳拳正忙着撕扯灌木的那一侧边缘。他的心又一次提到了嗓子眼，怦怦、怦怦狂跳个不停。抓住时机，他看准机会，直接从拳拳的眼皮子底下飞窜了出去！
 
+**XIII 小熊的大混战**
+
 > 你怪我来我怪你，
  显然我们注定合不来。
 > — 熊妈妈
 
-当彼得兔从拳拳鼻子底下冲出去的时候，小熊惊讶得有那么一两秒钟什么也没做。这正是彼得兔预料到的。这给了他一个公平的起跑机会。然后拳尖叫一声追了上去。
-"他出来了！他出来了！快来汪汪！我们这回能抓住他了！"拳拳喊道，他兴奋得连自己的脚都绊了一下。
+当彼得兔从拳拳鼻子底下冲出去的时候，小熊惊讶得有那么一两秒钟什么也没做。这正是彼得兔预料到的。这给了他一个公平的起跑机会。然后拳拳尖叫一声追了上去。
+“他出来了！他出来了！快来汪汪！我们这回能抓住他了！”拳拳喊道，他兴奋得连自己的脚都绊了一下。
 当彼得兔从那堆灌木底下钻出来的时候，他向左转，绕着灌木堆的尽头跑，蹦蹦跳跳、蹦蹦跳跳，尽可能快地跑。彼得兔又做了一件出乎意料的事。他知道汪汪在那堆灌木的另一边，他知道她知道他知道她在那里。当然，她不会想到他朝她那边跑。那绝对是她最不会想到的。
 所以这正是彼得兔做的事情。他绕着灌木堆的尽头蹦蹦跳跳地跑，拳拳紧跟在他脚后跟后面。果然不出所料，他遇到了正拼命跑来的汪汪。彼得兔灵活地一闪，只有彼得兔才能做到那样。汪汪跑得太快，没法立刻停下来。拳拳跑得太快，也没法停下来。
-也许你能猜到发生了什么。那两只小熊迎面撞在一起，撞得两个人都翻倒了！是的，先生，就是这么回事。然后两只小熊都发了脾气。他们把彼得兔忘得一干二净。互相指责对方。他们爬了起来。拳拳飞快地伸出拳头打了他妹妹的脑袋一侧。"你走路不看路啊？"他吼道。
-汪汪跟拳拳一样快。她一巴掌拍在拳拳脸上。"你自己才不看路呢！"她嚷道。
+也许你能猜到发生了什么。那两只小熊迎面撞在一起，撞得两个人都翻倒了！是的，先生，就是这么回事。然后两只小熊都发了脾气。他们把彼得兔忘得一干二净。互相指责对方。他们爬了起来。拳拳飞快地伸出拳头打了他妹妹的脑袋一侧。“你走路不看路啊？”他吼道。
+汪汪跟拳拳一样快。她一巴掌拍在拳拳脸上。“你自己才不看路呢！”她嚷道。
 他们站起来，围着对方跳来跳去，又打又扇，嘴里还说些不好听的话。他们用红通通的小眼睛瞪着对方。拳拳突然伸出双臂抱住汪汪，把她掀翻了。然后他们在地上滚来滚去，又打又抓又咬。一会儿这个在上面，一会儿那个在上面。他们翻来翻去，速度快得要是你在那里，你会看到一团分不清谁是谁的小熊混战。
 双胞胎打架实在是太糟糕了。但他们发了脾气，就打起来了。你根本猜不出他们是兄妹。过了一会儿，他们喘得上气不接下气，不得不停下来。
-"我们为什么打架？"拳拳问道，一边揉着一只耳朵，看起来有点不好意思。
-"我不知道，"汪汪承认道，一边揉着鼻子。
-"我——我——我猜是因为你撞了我，所以我发了脾气，"拳拳说。
-"才不是呢。是你撞了我，"汪汪说。
-"才没有！"拳拳吼道，眼睛又开始发红了，"是你撞了我。"
+“我们为什么打架？”拳拳问道，一边揉着一只耳朵，看起来有点不好意思。
+“我不知道，”汪汪承认道，一边揉着鼻子。
+“我——我——我猜是因为你撞了我，所以我发了脾气，”拳拳说。
+“才不是呢。是你撞了我，”汪汪说。
+“才没有！”拳拳吼道，眼睛又开始发红了，“是你撞了我。”
 
 ===Original===
 Woof-Woofs little eyes began to snap, and I am afraid that there would have been another dreadful scene had not the memory of Peter Rabbit popped into Boxer's head just then.
@@ -549,9 +595,12 @@ Mother Bear's eyes twinkled, but she took care that the twins should not see tha
 And this is exactly what Peter Rabbit had resolved himself.
 
 ===Chinese===
+
 汪汪的小眼睛里直冒火花，要不是拳拳脑海中忽然想起了彼得兔，恐怕又会有一场可怕的大混战上演呢。
 “我们刚才追的那个长腿家伙跑哪儿去了？”他大声嚷道，“全怪他惹的祸！”
 两只小熊一骨碌爬起身来，朝这边看看，又朝那边看看，但彼得兔早就无影无踪了。
+
+**XIV 两只感到愚蠢的小熊**
 
 > 发了脾气的人，
 到头来总是得不偿失。
@@ -559,17 +608,17 @@ And this is exactly what Peter Rabbit had resolved himself.
 
 如果说有两只感到愚蠢的小熊的话，巴斯特熊的这对双胞胎就是了。而且他们看起来跟感觉一样愚蠢。在他们打架的时候，彼得兔充分利用了他的机会和他那双好腿，消失得无影无踪了。他去了哪里，拳拳和汪汪一点也不知道。
 他们朝这边看看。又朝那边看看。他们趴在那堆灌木底下看。他们甚至把整堆灌木都拆了。彼得兔的影子都没有。事实上，彼得兔已经跑远了，直奔亲爱的旧荆棘丛去了；而且彼得兔还在咯咯笑。那两只熊崽一开始打架，所有的恐惧就离开了他。他当时就知道他再也不用怕他们了。
-"发了脾气的人连脑子也会一起丢掉，"彼得兔咯咯笑着说，"就算让我提前计划，我也做不了这么好了。天哪，那些熊崽长得可真快！我觉得我应该离绿森林那一片远一点。是的，先生，我要离那里远一点。"在做这个决定的时候，彼得兔表明他还没有老到不能从教训中学到智慧。
-最后双胞胎放弃了寻找彼得兔。"我——我——我希望没有伤到你，"拳拳看到汪汪又揉鼻子了，就乖乖地说，"我不是故意的。"
-"不，你是故意的，"汪汪反驳道，"你就是想伤到我。我知道，因为我知道你的感觉跟我一样，而我是想伤到你的。我——我——我希望没有。"
-"没怎么伤到，"拳拳摸着一只耳朵，不好意思地回答。
-"我猜我们扯平了。那个我们没抓住的家伙大概正在笑话我们，还会告诉他碰到的每一个人我们是多傻的小熊。我觉得打架不值得。"
-"那要看情况，"一个低沉的、闷闷的声音说。双胞胎转过身，发现熊妈妈正看着他们。"除了为自己的权利而战，打架永远不值得；但不愿意为自己的权利而战的人，在大千世界里永远走不远。总是为一点小事就想打架的人也走不远。你们到底在为什么打架？"
+“发了脾气的人连脑子也会一起丢掉，”彼得兔咯咯笑着说，“就算让我提前计划，我也做不了这么好了。天哪，那些熊崽长得可真快！我觉得我应该离绿森林那一片远一点。是的，先生，我要离那里远一点。”在做这个决定的时候，彼得兔表明他还没有老到不能从教训中学到智慧。
+最后双胞胎放弃了寻找彼得兔。“我——我——我希望没有伤到你，”拳拳看到汪汪又揉鼻子了，就乖乖地说，“我不是故意的。”
+“不，你是故意的，”汪汪反驳道，“你就是想伤到我。我知道，因为我知道你的感觉跟我一样，而我是想伤到你的。我——我——我希望没有。”
+“没怎么伤到，”拳拳摸着一只耳朵，不好意思地回答。
+“我猜我们扯平了。那个我们没抓住的家伙大概正在笑话我们，还会告诉他碰到的每一个人我们是多傻的小熊。我觉得打架不值得。”
+“那要看情况，”一个低沉的、闷闷的声音说。双胞胎转过身，发现熊妈妈正看着他们。“除了为自己的权利而战，打架永远不值得；但不愿意为自己的权利而战的人，在大千世界里永远走不远。总是为一点小事就想打架的人也走不远。你们到底在为什么打架？”
 双胞胎越来越觉得自己愚蠢，把彼得兔的事情一五一十地告诉了熊妈妈——他们怎么试图抓住他，又怎么在撞到一起的时候发了脾气。
 熊妈妈的眼睛里闪着笑意，但她小心不让孩子看到。
-"你们两个都应该挨屁股，"她严厉地说，"下次我再知道你们打架，你们就一定挨屁股。这次我不打你们，因为我希望你们已经上了一课。两个人为了一样东西打架，别人很可能就把那样东西拿走了。发了脾气的人通常失去的更多，就像你们失去了抓住彼得兔的机会。现在整个绿森林都会笑话你们，彼得兔还会吹嘘说他比两只熊还聪明。"
-"我们还会跟他报仇的，"拳拳嘟囔道。
-"不，你们不会的，"熊妈妈说，"彼得兔永远不会给你们机会的。"
+“你们两个都应该挨屁股，”她严厉地说，“下次我再知道你们打架，你们就一定挨屁股。这次我不打你们，因为我希望你们已经上了一课。两个人为了一样东西打架，别人很可能就把那样东西拿走了。发了脾气的人通常失去的更多，就像你们失去了抓住彼得兔的机会。现在整个绿森林都会笑话你们，彼得兔还会吹嘘说他比两只熊还聪明。”
+“我们还会跟他报仇的，”拳拳嘟囔道。
+“不，你们不会的，”熊妈妈说，“彼得兔永远不会给你们机会的。”
 而这也正是彼得兔自己下定的决心。
 
 ## XV The Twins Meet Their Father / 双胞胎遇见了他们的爸爸
@@ -586,13 +635,14 @@ The twins drew very close together and stood up that they might better stare in 
 Now not even Peter Rabbit has more curiosity than has a little Bear. Presently Boxer dropped down to all fours and approached that footprint. Already he had learned that his ears were better than his eyes and his nose was better than his ears. His eyes had told him nothing. His ears had told him nothing. Now he would try his nose.
 
 ===Chinese===
+
 > 当心面带微笑的陌生人，
  恐怕那笑容掩盖着骗子的诡计。
 > — 熊妈妈
 
 拳拳和汪汪开始怀疑他们和妈妈是不是绿森林里仅有的熊了。到目前为止，他们没有见过其他任何熊。后来有一天，他们在笑溪附近玩耍，熊妈妈在不远处忙着撕开一个老树桩找蚂蚁。汪汪发现了一个脚印。她指给拳拳看。然后两只小熊坐起来，互相瞪着对方，他们的小眼睛睁得圆圆的，充满了惊奇。
-"熊妈妈没有留下过这个脚印，"拳拳小声说，好像怕被人听到似的。"你说会是谁的？"
-汪汪往拳拳身边凑了凑。"我一点都不知道，"她小声回答，一边急忙四下张望。"不是熊妈妈的，因为她有一个脚印就在那边，跟这个不一样。这附近一定有个很大的陌生人。"
+“熊妈妈没有留下过这个脚印，”拳拳小声说，好像怕被人听到似的。“你说会是谁的？”
+汪汪往拳拳身边凑了凑。“我一点都不知道，”她小声回答，一边急忙四下张望。“不是熊妈妈的，因为她有一个脚印就在那边，跟这个不一样。这附近一定有个很大的陌生人。”
 双胞胎靠得非常近，站起来好四处张望。想到附近可能有个大陌生人，他们有点害怕。然后他们想起熊妈妈就在不远处，立刻觉得好多了。他们没有看到陌生人。周围的一切看起来都很正常。他们竖起小耳朵听。他们只听到了熊妈妈的大爪子撕开老树桩的声音、远处乌鸦布莱基的叫声、笑溪的潺潺水声，以及欢快的小风在树顶上沙沙作响的声音。
 要说好奇心，没有谁比得过小熊，连彼得兔也比不上。过了一会儿，拳拳趴下来，四脚着地，朝那个脚印走去。他已经学会了耳朵比眼睛好使，鼻子比耳朵好使。他的眼睛没有告诉他什么。他的耳朵也没有告诉他什么。现在他要用鼻子来试了。
 
@@ -616,17 +666,20 @@ Now when Buster saw those cubs, not knowing they were his own, he was filled wit
 Straight to the nearest tall tree ran the twins, and up they scrambled. Chatterer the Red Squirrel could hardly have gone up that tree faster. Somehow they felt safer in a tree than on the ground. Buster Bear walked over to the foot of the tree and looked up at the cubs. They were fat, were those cubs. They were very fat.
 
 ===Chinese===
+
 他闻了闻那个脚印，肩头上的毛微微耸了起来。他的鼻子告诉他，留下这只脚印的熊，是他生平从未见过的。这一点毫无疑问。鼻子还告诉他，那个陌生家伙刚刚打这里走过不久。一股想见见那位陌生客的强烈渴望占据了拳拳的心头。好奇心压倒了恐惧。
 “我们跟着脚印追上去吧，没准能瞧见他呢，”拳拳对汪汪耳语道，鼻子贴着地面就往前走。
 双胞胎向来是一个做什么，另一个就跟着做什么。于是汪汪紧跟在哥哥身后。他们一个挨着一个，鼻子贴着地，在绿森林里蹑手蹑脚地穿行。隔一会儿，拳拳就坐直身子看一看、听一听；他这么做，汪汪也跟着做一模一样的事。这真是太刺激了。刺激得他们完全把熊妈妈抛到了脑后，把不得走远的吩咐忘得一干二净。不知不觉中，他们离熊妈妈干活的地方越来越远。
 紧接着，毫无防备地，一只大黑熊猛地从一棵倒木后迈步跨了出来！他身披一件黑皮袄，体型跟熊妈妈几乎不相上下。你当然知道那是谁——正是巴斯特熊！双胞胎在他们短短的一生中，头一次见到了自己的父亲，父亲也看到了他们。然而双胞胎不知道他是自己的父亲，他也不知道眼前是自己的骨肉。在绿森林里，就是会有这样的事情发生。
+
+**XVI 双胞胎爬上树**
 
 > 趁你还能跑的时候赶紧跑，别犹豫，
  免得到时候后悔来不及。
 > — 熊妈妈
 
 熊妈妈是一位非常聪明的妈妈。她教给双胞胎的第一件事就是安全是第一件也是最重要的事。然后她教他们，与其等着确认危险，不如赶紧逃离可能的危险。
-"逃跑不会有什么坏处，"她说，"但如果你等，你可能会发现危险的时候已经来不及跑了。情愿毫无理由地跑一百次，也不要真有危险的时候来不及跑一次。"
+“逃跑不会有什么坏处，”她说，“但如果你等，你可能会发现危险的时候已经来不及跑了。情愿毫无理由地跑一百次，也不要真有危险的时候来不及跑一次。”
 所以当双胞胎第一次面对面地碰到巴斯特熊的时候，他们做了完全正确的事。他们惊恐地瞪了他一两秒钟，然后转身就跑。
 你觉得双胞胎不认识自己的爸爸很奇怪吗？你觉得巴斯特熊不认识自己的孩子更奇怪吗？记住吧，他们以前从来没有见过他，他也从来没有见过他们。他们出生以后三个多月都没有离开过绿森林里的那个大倒木堆。当他们出来的时候，巴斯特熊在绿森林的另一个地方。熊妈妈警告过他离那个倒木堆远点，巴斯特熊服从了。所以拳拳和汪汪对他们的爸爸一无所知，巴斯特熊也对双胞胎一无所知。
 当巴斯特熊看到那些熊崽、不知道那是他自己的孩子时，他突然满腔怒火。他不希望绿森林里有更多的熊。他希望绿森林只属于他和熊太太。那些年轻的熊很可能会惹很多麻烦。不管怎样，他们需要大量食物，这意味着他要满足自己的大胃口就更难了。所以在最初的惊讶一瞥之后，巴斯特熊吼了一声。那是一声低沉的、闷闷的吼叫，从喉咙深处发出来。双胞胎在开始跑的时候听到了，那是他们有生以来听到的最可怕的声音。
@@ -651,9 +704,12 @@ That is just what Boxer and Woof-Woof did now. The instant they saw Buster, they
 "Oh-o-o, mamma-a-a!" screamed Woof-Woof.
 
 ===Chinese===
+
 “他们看起来挺可口的样子，”巴斯特站在树脚下，抬头望着拳拳和汪汪，暗自琢磨道，“够我美美吃上一顿大餐了。再说他们本来就不该出现在这里。我啃树根之类的东西啃了这么久，来点新鲜肉开开胃肯定不错。要是我爬上去抓他们，一举两得：既能帮绿森林除掉两个注定会惹是生非的讨厌鬼，又能饱餐一顿。我看我就这么办吧。”
 这当然非常可怕，可你知道巴斯特并不晓得那两只小熊是自己的骨肉。他们在巴斯特眼里跟彼得兔没什么两样，而你知道要是有机会，巴斯特肯定会毫不犹豫地把彼得一口吞掉。
 巴斯特四下看了看，确定没有人在看着他。然后他将巨大的利爪抠进树干，开始向上攀爬。
+
+**XVII 妈妈赶来救援**
 
 > 在整个世界上，无论天上地下，
  最伟大的东西就是母爱。
@@ -663,8 +719,8 @@ That is just what Boxer and Woof-Woof did now. The instant they saw Buster, they
 拳拳和汪汪原以为爬到一棵大树上就安全了。他们那滑稽的小脑袋根本没有想到，巴斯特熊那么大的熊也会爬那棵树。所以你可以想象，当巴斯特熊开始追着他们往上爬的时候，他们害怕成什么样了。他们拼命往上爬，爬到了最高处。他们用脚和手紧紧抓住，成了整个绿森林里最害怕的小家伙。
 小熊在很多方面都跟小男孩、小女孩很像，其中一点就是对妈妈的信任。另一点就是他们害怕或遇到麻烦的时候会哭喊着叫妈妈。
 拳拳和汪汪现在做的正是这样。他们一看到巴斯特熊，就开始呜咽、轻声哭泣，一边爬树干一边不停地哭。但当他们看到巴斯特熊追着他们往上爬的时候，他们干脆张开嘴大哭起来。
-"妈妈！妈妈——啊——啊！"拳拳使出吃奶的劲儿喊道。
-"噢——啊——啊，妈妈——啊——啊！"汪汪尖叫道。
+“妈妈！妈妈——啊——啊！”拳拳使出吃奶的劲儿喊道。
+“噢——啊——啊，妈妈——啊——啊！”汪汪尖叫道。
 
 ===Original===
 Now fortunately for the twins, Mother Bear was not so far away that she couldn't hear them. By the sound of their voices she knew that this was no ordinary trouble they were in. Terror was in the sound of those voices. Those twins were in danger. There was no doubt about it. That danger might be danger for her as well, but she didn't give that a thought. She plunged straight in the direction from which those cries were coming, and she didn't stop to pick her way. She crashed straight through brush and branches in her way, jumped over logs, and broke down young trees.
@@ -702,6 +758,9 @@ She sat up and the twins rushed to her and snuggled as close to her as they coul
 "Softly, Boxer. Softly," chided Mother Bear. "You see, he didn't know you were his children. He knows it now, but until he saw me coming to your rescue he didn't know it. He never had seen you before. You were simply two tempting-looking little strangers who, if I do say it, look good enough to eat." She squeezed them and patted them fondly. "His name," she added, "is Buster Bear."
 
 ===Chinese===
+
+**XVIII 双胞胎得到了安慰**
+
 > 没有什么安慰比得上
  妈妈慈爱的轻拍。
 > — 熊妈妈
@@ -710,16 +769,15 @@ She sat up and the twins rushed to her and snuggled as close to her as they coul
 但巴斯特熊什么也没发生，原因很简单——他根本没等任何事情发生。巴斯特熊一点也没有在等。事实上，他跑得那么快，同时还要回头看后面，以至于他根本没有挑路。他撞到了树上，被原木绊倒，至少可以说是完全谈不上什么威风了。但巴斯特熊太急了，顾不上什么威风。熊妈妈追过来时的样子让他确信，绿森林的另一个地方肯定会让他舒服得多，他急着赶去那里。
 熊妈妈没有追他很远，只是远到确定他打算一直跑下去。然后她发出可怕的威胁性的低吼，急忙回到双胞胎在的那棵树下。拳拳和汪汪已经在尽可能快地往下爬了，一边爬一边呜呜叫，虽然他们现在觉得完全安全了，但还没有完全从惊吓中恢复过来。她到达树下的时候，他们也正好落到了地面。
 她坐起来，双胞胎冲向她，紧紧地依偎在她身边。熊妈妈一只手臂搂住一个，轻轻地拍着他们。巨大的熊妈妈竟然能这么温柔，真是让人惊讶。
-"那——那——那个可怕的家伙会把我们怎么样啊？"汪汪问道，更加贴近熊妈妈。
-"把你们吃掉，"熊妈妈说，一阵冰冷的颤栗掠过汪汪和拳拳的全身。
-"我恨他！"拳拳说。
-"我也是！"汪汪叫道，"我觉得他太可怕了，我希望我们永远、永远、永远都不要再见到他！"
-"但你们会的，"熊妈妈回答。"我想你们不会马上再见到他，因为他知道我不在附近的时候在这里转悠不明智。但以后等你们长大了，你们会经常见到他。事实上，他是你们的爸爸。"
-"什么！"双胞胎惊叫起来，非常震惊。"那个可怕的家伙是我们的爸爸！"
-"正是这样，"熊太太说，"正是这样。而且他一点也不可怕。你们不能这样谈论你们的爸爸。"
-"如果一个爸爸想吃自己的孩子都不算可怕的话，那我就不知道什么叫可怕了，"拳拳用最坚决的语气说。"我觉得这很可怕，我恨他。真的恨他。"
-"小声点，拳拳。小声点，"熊妈妈责备道。"你们要知道，他不知道你们是他的孩子。他现在知道了，但在他看到我来救你们之前他不知道。他以前从来没有见过你们。你们只是两只看起来很诱人的小陌生人——如果我这么说的话——看起来好吃极了。"她搂了搂他们，慈爱地拍了拍。"他的名字，"她补充道，"叫巴斯特熊。"
-
+“那——那——那个可怕的家伙会把我们怎么样啊？”汪汪问道，更加贴近熊妈妈。
+“把你们吃掉，”熊妈妈说，一阵冰冷的颤栗掠过汪汪和拳拳的全身。
+“我恨他！”拳拳说。
+“我也是！”汪汪叫道，“我觉得他太可怕了，我希望我们永远、永远、永远都不要再见到他！”
+“但你们会的，”熊妈妈回答。“我想你们不会马上再见到他，因为他知道我在附近的时候在这里转悠不明智。但以后等你们长大了，你们会经常见到他。事实上，他是你们的爸爸。”
+“什么！”双胞胎惊叫起来，非常震惊。“那个可怕的家伙是我们的爸爸！”
+“正是这样，”熊太太说，“正是这样。而且他一点也不可怕。你们不能这样谈论你们的爸爸。”
+“如果一个爸爸想吃自己的孩子都不算可怕的话，那我就不知道什么叫可怕了，”拳拳用最坚决的语气说。“我觉得这很可怕，我恨他。真的恨他。”
+“小声点，拳拳。小声点，”熊妈妈责备道。“你们要知道，他不知道你们是他的孩子。他现在知道了，但在他看到我来救你们之前他不知道。他以前从来没有见过你们。你们只是两只看起来很诱人的小陌生人——如果我这么说的话——看起来好吃极了。”她搂了搂他们，慈爱地拍了拍。“他的名字，”她补充道，“叫巴斯特熊。”
 
 ## XIX The Cubs Talk It Over / 小熊们讨论这件事
 
@@ -752,32 +810,33 @@ The cubs hung their heads.
 "No'm," replied the twins meekly.
 
 ===Chinese===
+
 > 事情是好是坏，
  取决于你看问题的角度。
 > — 熊妈妈
 
 这就是为什么人们经常无法达成一致。每个人从不同的角度看同一件事，所以看到的就不一样。就拿巴斯特熊和双胞胎的事来说吧。当拳拳和汪汪低头看着巴斯特熊追着他们爬树的时候，他看起来是个可怕的家伙。但当他们看到他从熊妈妈面前逃跑的时候，他就没那么可怕了。
 当然，知道巴斯特熊是他们的爸爸，小熊们非常惊讶。那天剩下的时间里，他们想的和说的都是这件事。
-"你注意到他那件漂亮的黑色外套了吗？"拳拳问道，骄傲地瞥了一眼自己的小黑外套。
-"我自己更喜欢棕色，"汪汪哼了一声说，她的外套是棕色的，像妈妈一样。
-"他真的又大又英俊，"拳拳继续说。
-"还是个胆小鬼，"汪汪哼了一声说，"你注意到他从熊妈妈面前逃跑的样子了吧。"
-"那是因为他发现了对我们做的事是错误的。他当然不会打了，"拳拳辩护道。
-"我不管，我觉得他是个很差劲的爸爸，我一点也不为他骄傲，"汪汪固执地说。
-"我希望能长得跟他一样大、一样英俊。我很高兴我的外套是黑色的，"拳拳宣布。
-"哼！"汪汪哼了一声，"黑色的外套可能遮着一颗黑色的心。我们现在没在他那件黑色外套里面，真是幸运。"
-这是真的，拳拳知道。他明智地没有试图回答。"你觉得他住在哪里？"他试探着问。
-"我一点都不知道，但我希望不在附近。我再也不想见到他了，"汪汪反驳道。
-"但他是你亲爸爸呀，"拳拳抗议道。
-"我不管。如果所有爸爸都像他那样，我对爸爸就没什么好感了，"汪汪嚷嚷道。
-熊妈妈正好走过来听到了这些。"啧啧啧，"她说，"我不许你们这样谈论你们的爸爸。以后你们会更了解他，学会尊重他。他是我见过的最英俊的熊，有一天你们会为他是你们的爸爸而自豪的。"
-"我最喜欢妈妈了，"汪汪向熊妈妈倾诉道，依偎在她身边。熊妈妈的脸突然变得非常严肃。"我想知道，"她说，"他怎么会发现你们在树上。"
-"我们——我们碰到了他，他把我们追到了树上，"拳拳解释道。
-"你们怎么会碰到他？"熊妈妈追问，"那棵树离我留给你们玩耍的地方很远，我可是叮嘱过你们不要走远的。"
+“你注意到他那件漂亮的黑色外套了吗？”拳拳问道，骄傲地瞥了一眼自己的小黑外套。
+“我自己更喜欢棕色，”汪汪哼了一声说，她的外套是棕色的，像妈妈一样。
+“他真的又大又英俊，”拳拳继续说。
+“还是个胆小鬼，”汪汪哼了一声说，“你注意到他从熊妈妈面前逃跑的样子了吧。”
+“那是因为他发现了对我们做的事是错误的。他当然不会打了，”拳拳辩护道。
+“我不管，我觉得他是个很差劲的爸爸，我一点也不为他骄傲，”汪汪固执地说。
+“我希望能长得跟他一样大、一样英俊。我很高兴我的外套是黑色的，”拳拳宣布。
+“哼！”汪汪哼了一声，“黑色的外套可能遮着一颗黑色的心。我们现在没在他那件黑色外套里面，真是幸运。”
+这是真的，拳拳知道。他明智地没有试图回答。“你觉得他住在哪里？”他试探着问。
+“我一点都不知道，但我希望不在附近。我再也不想见到他了，”汪汪反驳道。
+“但他是你亲爸爸呀，”拳拳抗议道。
+“我不管。如果所有爸爸都像他那样，我对爸爸就没什么好感了，”汪汪嚷嚷道。
+熊妈妈正好走过来听到了这些。“啧啧啧，”她说，“我不许你们这样谈论你们的爸爸。以后你们会更了解他，学会尊重他。他是我见过的最英俊的熊，有一天你们会为他是你们的爸爸而自豪的。”
+“我最喜欢妈妈了，”汪汪向熊妈妈倾诉道，依偎在她身边。熊妈妈的脸突然变得非常严肃。“我想知道，”她说，“他怎么会发现你们在树上。”
+“我们——我们碰到了他，他把我们追到了树上，”拳拳解释道。
+“你们怎么会碰到他？”熊妈妈追问，“那棵树离我留给你们玩耍的地方很远，我可是叮嘱过你们不要走远的。”
 小熊们低下了头。
-"我们——我们——我们发现了他的脚印，跟着他的脚印走的，"拳拳小声结结巴巴地说。
-"结果被吓了一跳，这也是你们活该，"熊妈妈说，"你们两个都应该挨屁股，因为你们不听话。现在你们看看不听话会有什么后果。我希望你们受到的这次惊吓会成为一个你们永远不会忘记的教训。还有，别让我再听到你们说你们爸爸一句坏话。"
-"不敢了，"双胞胎乖乖地回答。
+“我们——我们——我们发现了他的脚印，跟着他的脚印走的，”拳拳小声结结巴巴地说。
+“结果被吓了一跳，这也是你们活该，”熊妈妈说，“你们两个都应该挨屁股，因为你们不听话。现在你们看看不听话会有什么后果。我希望你们受到的这次惊吓会成为一个你们永远不会忘记的教训。还有，别让我再听到你们说你们爸爸一句坏话。”
+“不敢了，”双胞胎乖乖地回答。
 
 ## XX The Twins Get Their First Bath / 双胞胎第一次洗澡
 
@@ -797,6 +856,7 @@ Boxer dropped down on all fours. The little stranger in black did the same thing
 Now Woof-Woof had been so intent on the little stranger in brown that she had paid no attention to Boxer. Woof-Woof was rather better-natured than her small brother. She had no desire to quarrel with these strangers. Slowly, very slowly, she stretched her head toward the little stranger in brown. The latter did just the same thing. They were just about to touch noses when Boxer fell in. The splash startled Woof-Woof so that she lost her balance, and in she went headfirst with a splash quite equal to that of Boxer.
 If ever there were two frightened little Bears, they were the twins. It was the first time they ever had been in the water all over. They tried to run, but there was nothing for their feet to touch. This frightened them still more, and they made their legs go faster. Then they discovered that they were moving through the water; they were swimming! They were getting their first bath and their first swimming lesson at the same time.
 ===Chinese===
+
 > 你在陆地上学不会游泳，
  所以别浪费时间去试了。
  如果你不弄湿自己，
@@ -805,10 +865,10 @@ If ever there were two frightened little Bears, they were the twins. It was the 
 
 对双胞胎拳拳和汪汪来说，这些日子真是太美妙了。每天都有新的东西可以看、听、尝、闻或感受。而且在他们那滑稽的小脑袋里，每一样新东西看起来、听起来、尝起来、闻起来或感觉起来到底是什么样子，都必须牢牢记住，不能忘记。熊妈妈对这一点非常在意。所以，虽然双胞胎不知道，但他们其实一直在上学，只是他们以为自己只是在开心玩耍和经历奇妙的冒险罢了。
 有一天，熊妈妈带他们去了海狸帕迪的池塘。当小熊们第一次看到那个池塘的时候，他们瞪大了眼睛。笑溪是他们唯一熟悉的水，在绿森林的那部分，笑溪很窄，水池也很小。他们没有想到大千世界里会有那么多水，就像现在摆在海狸帕迪池塘里的那么多水。
-熊妈妈径直带路到帕迪建造的那个水坝的一端。她开始穿过水坝。双胞胎跟在后面。每走几步他们就停下来，对着那个池塘惊叹不已。西风老妈妈的欢快小风在池塘中央跳舞，荡起小小的涨涤，在快乐的小阳光亲吻下闪闪发光。
+熊妈妈径直带路到帕迪建造的那个水坝的一端。她开始穿过水坝。双胞胎跟在后面。每走几步他们就停下来，对着那个池塘惊叹不已。西风老妈妈的欢快小风在池塘中央跳舞，荡起小小的涟漪，在快乐的小阳光亲吻下闪闪发光。
 靠近水坝的地方水面很平静，因为欢快的小风没有吹到那里。拳拳和汪汪往下看。也许你能猜到，当他们看到两只跟他们一样大的小熊正回看着他们的时候，他们是什么感觉。双胞胎惊讶得急忙后退。那两只陌生的小熊做了完全一样的事。这给了拳拳和汪汪信心。他们往前走到水坝最边缘，在那里坐了起来。
 当他们这样做的时候，他们看不见那两只小熊了。他们不知道这是怎么回事。然后拳拳碰巧低头看了看水面。那两只陌生的小熊也在那里坐着，做着和他与汪汪一模一样的事。更奇怪的是，其中一只穿着黑色外套，另一只穿着棕色外套，后者看起来跟汪汪一模一样，以至于拳拳转头看了看汪汪，确认她是否还在他身边的水坝边缘。
-拳拳躺下来，四脚着地。那个穿黑色外套的小陌生熊也做了同样的事。这让拳拳很生气。他飞快地朝那个陌生熊打了一拳。他虽然快，但那个陌生熊也一样快。拳拳看到一只结实的小爪子——和他自己的一模一样——朝他打来。他一闪，就在这时他那只飞快移动的小爪子打到的——只有水。这让拳拳吃了一惊，他失去了平衡，扑通一声掉进了水里。
+拳拳趴下来，四脚着地。那个穿黑色外套的小陌生熊也做了同样的事。这让拳拳很生气。他飞快地朝那个陌生熊打了一拳。他虽然快，但那个陌生熊也一样快。拳拳看到一只结实的小爪子——和他自己的一模一样——朝他打来。他一闪，就在这时他那只飞快移动的小爪子打到的——只有水。这让拳拳吃了一惊，他失去了平衡，扑通一声掉进了水里。
 汪汪刚才一直全神贯注地看着那只棕色的小陌生熊，根本没注意拳拳。汪汪比她的小哥哥脾气好一些。她不想跟这些陌生人吵架。她慢慢地、非常慢地把头伸向那只棕色的小陌生熊。那只小熊也做了完全一样的事。他们正要碰鼻子的时候，拳拳掉进了水里。溅起的水花把汪汪吓了一跳，她也失去了平衡，头朝下掉进了水里，溅起的水花跟拳拳的一样大。
 如果说有两只被吓坏的小熊的话，那就是双胞胎了。这是他们第一次全身泡在水里。他们想跑，但脚下什么也踩不到。这让他们更加害怕了，他们的腿划得更快了。然后他们发现自己正在水里移动；他们在游泳！他们同时获得了第一次洗澡和第一次游泳课。
 
@@ -830,18 +890,19 @@ Woof-Woof poked Boxer and pointed down at the water. Boxer looked. There was tha
 Boxer was tempted to strike at that little Bear as he had before, but just as he was about to do it, he remembered what happened before. This caused him to back away hastily. He wouldn't give that other fellow a chance to pull him in again. When he backed away, the other little Bear did the same thing. In a few steps he disappeared. Boxer cautiously stole forward. The other little Bear came to meet him.
 If ever there were two puzzled little Bears they were Boxer and Woof-Woof, as they tried to get acquainted with their own reflections in the pond of Paddy the Beaver.
 ===Chinese===
+
 > 拥有真正的信仰就是去相信，
  即使表象会欺骗你。
 > — 熊妈妈
 
-如果说双胞胎喜欢第一次洗澡和游泳，那可不太准确。他们不喜欢。首先，他们根本没想过要全身泡进水里。事实上，他们是掉进去的。这把他们吓坏了。他们张开嘴想喊，结果喝了好几口水，一点都不好受。有些水吻进了气管，把他们吹住了。不，双胞胎一点也不喜欢第一次洗澡和游泳。
+如果说双胞胎喜欢第一次洗澡和游泳，那可不太准确。他们不喜欢。首先，他们根本没想过要全身泡进水里。事实上，他们是掉进去的。这把他们吓坏了。他们张开嘴想喊，结果喝了好几口水，一点都不好受。有些水呛进了气管，把他们呛住了。不，双胞胎一点也不喜欢第一次洗澡和游泳。
 他们爬上了海狸帕迪的水坝，抖了抖身子，水从他们的外套上像阵雨一样飞溅出去。当他们掉进水里溅起水花的时候，熊妈妈就赶过来了，但看到他们平安无事，她笑了笑，继续忙自己的事去了。
-“这倒是省了我一些麻烦，”她嘣嘣着说，“不把他们扔进水里，我恐怕很难让他们下水。现在他们不会怕水了。有时候一次意外反而是件好事。
+“这倒是省了我一些麻烦，”她嘟囔着说，“不把他们扔进水里，我恐怕很难让他们下水。现在他们不会怕水了。有时候一次意外反而是件好事。”
 与此同时，双胞胎已经尽可能把自己抖干了，现在肩并肩地坐着，严肃地盯着水面。那水有什么非常神秘的东西。他们觉得不知怎么的，水跟他们开了个玩笑；是水的错，才让他们掉进去的。
 突然拳拳想起了那两只小陌生熊。他们去哪了？在刚才的混乱中，他把他们全忘了。他记得正是在朝其中一只打了一拳的时候，他掉进了水里。那只小熊也同时朝他打了过来。拳拳不记得自己被打中了或者打到了什么东西，除了水。然后他就掉进去了。
 但他真的是掉进去的吗？他不是被拉进去的吗？那只小熊不是抓住了他、把他拉进去了吗？这个想法一冒出来，拳拳就确信事情就是这样发生的。他用一只小熊能瞪的最大力气到处寻找那只小熊，但除了他妹妹汪汪之外，看不到别的小熊。汪汪正严肃地盯着水面。
-当然，双胞胎的扑腾在水面上激起了很多涨涤，这些涨涤把所有的倒影都破坏了。但现在水面又平静了。汪汪碰巧低头看了看几乎就在她脚下的水面。一只棕色的小熊正回看着她。就是那只她刚才想碰鼻子的棕色小熊。
-汪汪捇了捇拳拳，指了指水面。拳拳看了看。那只讨厌的黑色小熊还在那里。拳拳翘起嘴唇发出低吼。那只小熊也翘起嘴唇，做了一模一样的事，但拳拳除了自己的低吼声什么也听不到。拳拳张开嘴，露出所有的牙齿。那只小熊也张开嘴，露出所有的牙齿。拳拳做什么，那只小熊就做什么。汪汪和那只棕色小熊也是这样。
+当然，双胞胎的扑腾在水面上激起了很多涟漪，这些涟漪把所有的倒影都破坏了。但现在水面又平静了。汪汪碰巧低头看了看几乎就在她脚下的水面。一只棕色的小熊正回看着她。就是那只她刚才想碰鼻子的棕色小熊。
+汪汪捅了捅拳拳，指了指水面。拳拳看了看。那只讨厌的黑色小熊还在那里。拳拳翘起嘴唇发出低吼。那只小熊也翘起嘴唇，做了一模一样的事，但拳拳除了自己的低吼声什么也听不到。拳拳张开嘴，露出所有的牙齿。那只小熊也张开嘴，露出所有的牙齿。拳拳做什么，那只小熊就做什么。汪汪和那只棕色小熊也是这样。
 拳拳忍不住想像刚才那样朝那只小熊打过去，但就在他要动手的时候，他想起了上次发生的事。这让他急忙后退。他不想再给那个家伙把他拉进去的机会。他往后退的时候，那只小熊也往后退。走了几步，那只小熊就消失了。拳拳小心翼翼地往前走。那只小熊也朝他走来。
 如果说有两只困惑的小熊的话，那就是拳拳和汪汪了，他们试图在海狸帕迪的池塘里跟自己的倒影交朋友。
 
@@ -860,16 +921,17 @@ No sooner was their mother out of sight than Boxer proposed that they go down on
 "By the time she does return, we will be back up here and she will never know anything about it. Come on, Woof-Woof."
 
 ===Chinese===
+
 > 不打不成器，
 > 打了才是好熊仔。
 > —— 熊妈妈
 
 熊妈妈走到哪里，双胞胎就跟到哪里。首先，他们浑身都是活力和调皮捣蛋的劲儿，熊妈妈不敢把他们丢下不管。其次，跟妈妈在一起对他们也有好处，因为这样他们能学到很多别处学不到的东西。
 但有时候熊妈妈觉得拳拳和汪汪太碍事了。这时候她就会把他们赶到树上，叫他们待在那里等她回来。她总是觉得，只要他们在树上就挺安全的，反正他们在上面也惹不出什么大乱子。
-有一天早上，熊妈妈把他们赶上了一棵高高的松树，严令他们待在那里等她回来。"我告诉你们可以下来之前，你们谁也不许下来，"她用低沉的、闷闷的声音说，双胞胎正往上爬树。
-"知道了，"汪汪乖乖地回答。但拳拳一个字也没说。
-妈妈一走远，拳拳就提议下到地上去玩。"她要好一会儿才回来呢，"他说。
-"等她回来的时候，我们早就回到这上面了，她什么也不会知道的。来吧，汪汪。"
+有一天早上，熊妈妈把他们赶上了一棵高高的松树，严令他们待在那里等她回来。“我告诉你们可以下来之前，你们谁也不许下来，”她用低沉的、闷闷的声音说，双胞胎正往上爬树。
+“知道了，”汪汪乖乖地回答。但拳拳一个字也没说。
+妈妈一走远，拳拳就提议下到地上去玩。“她要好一会儿才回来呢，”他说。
+“等她回来的时候，我们早就回到这上面了，她什么也不会知道的。来吧，汪汪。”
 
 ===Original===
 Woof-Woof shook her head. "I'm going to stay right here," said she, "and you'd better do the same thing, Boxer. If you get caught, you'll get a spanking."
@@ -881,11 +943,12 @@ Now Boxer hadn't intended to go more than a few feet from the foot of that tree.
 Little Bears are very restless and uneasy. Boxer walked round and round that tree because he could think of nothing else to do. By and by a Merry Little Breeze happened along and tickled his nose with a strange smell. The Merry Little Breezes were always doing that. Boxer used to wonder if he ever would learn all the smells of the Green Forest.
 
 ===Chinese===
-汪汪摇了摇头。"我要待在这里，"她说，"你最好也这样做，拳拳。要是被抓住了，你就要挨打了。"
-"呸！谁在乎挨打啊！"拳拳叫道。"再说了，我不会挨打的。让我们待在这棵树上一点道理都没有。我们在上面一点意思也没有。下来玩捉迷藏吧。"
-但汪汪不肯。"你是害怕！"拳拳说。
-"我才不怕呢！"汪汪气呼呼地反驳。"你听到了熊妈妈说的话，你最好听话。要是不听，你会后悔的。"
-"胆小鬼！胆小鬼！"拳拳一边从树干上滑下来，一边嘲笑道。
+
+汪汪摇了摇头。“我要待在这里，”她说，“你最好也这样做，拳拳。要是被抓住了，你就要挨打了。”
+“呸！谁在乎挨打啊！”拳拳叫道。“再说了，我不会挨打的。让我们待在这棵树上一点道理都没有。我们在上面一点意思也没有。下来玩捉迷藏吧。”
+但汪汪不肯。“你是害怕！”拳拳说。
+“我才不怕呢！”汪汪气呼呼地反驳。“你听到了熊妈妈说的话，你最好听话。要是不听，你会后悔的。”
+“胆小鬼！胆小鬼！”拳拳一边从树干上滑下来，一边嘲笑道。
 拳拳本来没打算离那棵树太远。他想离近一点，一有熊妈妈回来的迹象就赶紧爬上去。但下面没什么事可做，没有汪汪一起玩，他觉得太无聊了。
 小熊们总是坐立不安的。拳拳绕着那棵树走来走去，因为他实在想不出别的事做。过了一会儿，一阵欢快的小风飘过来，用一种奇怪的气味逗弄他的鼻子。欢快的小风总是这样。拳拳以前常常想，他到底能不能把绿森林里所有的气味都学会。
 
@@ -896,10 +959,11 @@ But Mother Bear didn't forget. "What are you doing here?" she demanded. Boxer hu
 "A cub who disobeys must be punished," said Mother Bear, and she promptly gave Boxer the first real spanking he ever had received. How he did wish he had stayed up in that tree with Woof-Woof.
 
 ===Chinese===
+
 当时没什么别的事可做，拳拳决定跟着那个气味走，看看它从哪里来、是什么。他出发了，他那好奇的小鼻子嗅着空气。过了一会儿，那个气味越来越淡，最后完全消失了。你看，欢快的小风把它吹到完全另一个方向去了。
 拳拳转身往回走。他以为自己正朝着熊妈妈留他待的那棵树走去。但他走错了方向，过了一会儿他发现自己迷路了。然后他开始跑起来，一边跑一边呜咽。突然，熊妈妈从一棵树后面走了出来。拳拳见到她高兴极了，完全忘了自己违抗了命令。
-但熊妈妈没有忘。"你在这里做什么？"她质问道。拳拳低着头，一句话也不说。
-"违抗命令的小熊必须受到惩罚，"熊妈妈说，她马上给了拳拳有生以来第一次真正的打屁股。他真希望自己刚才跟汪汪一起待在树上就好了。
+但熊妈妈没有忘。“你在这里做什么？”她质问道。拳拳低着头，一句话也不说。
+“违抗命令的小熊必须受到惩罚，”熊妈妈说，她马上给了拳拳有生以来第一次真正的打屁股。他真希望自己刚才跟汪汪一起待在树上就好了。
 
 ## XXIII Boxer Is Sulky / 拳拳闹别扭
 
@@ -921,6 +985,7 @@ So Boxer crept under the great windfall to the bedroom where he had spent his ba
 So while Woof-Woof went over to the Laughing Brook with Mother Bear, under the great windfall Boxer lay and sulked and tried to think of some way of getting even with Mother Bear and Woof-Woof.
 
 ===Chinese===
+
 > 闷闷不乐噘着嘴，
 > 世间少你也不亏。
 > —— 熊妈妈
@@ -928,14 +993,14 @@ So while Woof-Woof went over to the Laughing Brook with Mother Bear, under the g
 闹别扭的人待在身边可一点都不让人愉快。应该把他们单独关起来，等他们不闹别扭了再放出来。一般来说小熊们是不闹别扭的。闹别扭不是他们的天性。但拳拳这个不听话的小家伙却闹起了别扭。他真的很闹别扭。而且这一切都是因为他的双胞胎妹妹汪汪。
 因为不听话而挨打已经够难受的了，但拳拳觉得这是他活该。他嚎啕大哭了一通，然后一路呜呜咽咽地回到了汪汪乖乖等着的那棵树下。在他走到那棵树下、抬头看到汪汪之前，拳拳并没有闹别扭。
 但当他看到汪汪朝他咧嘴笑，好像很高兴他倒霉似的，拳拳突然觉得自己是大千世界里最委屈的小熊。
-"你是不是后悔自己太逞能了？"汪汪在熊妈妈的命令下来到地上时小声说。"我听到你嚎啕大哭了。我猜下次你就会像我一样乖乖的了。"
+“你是不是后悔自己太逞能了？”汪汪在熊妈妈的命令下来到地上时小声说。“我听到你嚎啕大哭了。我猜下次你就会像我一样乖乖的了。”
 拳拳受不了了，朝汪汪打了一拳。
 他立刻感觉到了熊妈妈大巴掌的刺痛。疼得他尖叫起来。汪汪又朝他咧嘴笑了，但她小心不让熊妈妈看到那个笑容。汪汪好像真的很高兴看到拳拳倒霉。小家伙们和一些大人们经常是这样的。
 所以，因为熊妈妈在场他没机会对汪汪出气，拳拳就闹起了别扭。他想一个人待着自怜自艾。他没有像往常一样紧跟在熊妈妈脚后跟后面，而是让汪汪占了那个位置，自己拖在后面，尽量拖得远远的。汪汪时不时转过头朝他做鬼脸。拳拳假装没看见。
 他们停下来休息的时候，拳拳独自蜷缩着，假装在打盹，其实一直在闹别扭。过了一会儿汪汪想跟他和好，他理都不理。拳拳其实闹别扭闹得很开心。人们有时候就是这样。
-最后熊妈妈失去了耐心，把他赶到大枯树下面他出生的那间卧室里去。"在里面待着，等你闹别扭闹够了再出来，"她说。"不高兴就别出来。"
-于是拳拳爬到大枯树下面他婴儿时期待过的卧室里。他在那里蜷缩起来，比以前更闹别扭了。他对自己说他恨熊妈妈，恨他的妹妹汪汪。他其实根本不是这么想的。他非常爱他们两个。但他试图让自己相信他恨他们。闹别扭的人就喜欢做这样的事。
-所以当汪汪跟着熊妈妈去笑溪的时候，拳拳就在大枯树下躺着闹别扭，想着怎么报复熊妈妈和汪汪。
+最后熊妈妈失去了耐心，把他赶到大倒木堆下面他出生的那间卧室里去。“在里面待着，等你闹别扭闹够了再出来，”她说。“不高兴就别出来。”
+于是拳拳爬到大倒木堆下面他婴儿时期待过的卧室里。他在那里蜷缩起来，比以前更闹别扭了。他对自己说他恨熊妈妈，恨他的妹妹汪汪。他其实根本不是这么想的。他非常爱他们两个。但他试图让自己相信他恨他们。闹别扭的人就喜欢做这样的事。
+所以当汪汪跟着熊妈妈去笑溪的时候，拳拳就在大倒木堆下躺着闹别扭，想着怎么报复熊妈妈和汪汪。
 
 ## XXIV Boxer Starts Out to Get Even / 拳拳离家出走想去报仇
 
@@ -954,17 +1019,18 @@ So Boxer ran and ran until his little legs grew tired. The only use he made of h
 So Boxer rested and planned the wonderful things he would do out in the Great World and was glad he had run away from home. You see, it was very pleasant there in the Green Forest, and after all, if he really wanted to, he could go back home. That is what he thought, anyway. You see, he hadn't the least idea yet that he was lost.
 
 ===Chinese===
+
 > 稍停片刻算算账，
 > 虚掷光阴空惆怅。
 > —— 熊妈妈
 
-拳拳蜷缩在大枯树下面卧室的一个角落里，就在那里闹啊闹啊闹啊闹别扭，试图让自己相信自己是大千世界里最委屈的小熊。但一个人闹别扭一点意思也没有。没有人看着，没人能真正享受闹别扭的乐趣。所以尽管他自己不愿意承认，拳拳很快就想知道汪汪和熊妈妈在做什么。他看到她们朝笑溪去了，虽然他不愿意承认——甚至对自己也不承认——但他希望自己跟她们在一起。他太喜欢在笑溪边玩耍了。
-他再也受不了了，偷偷溜到洞口，把脑袋从大枯树下面探了出来。他在那里站了很久，看啊听啊闻啊。一切看起来跟平时一样。没有奇怪的声音。欢快的小风没有带来新的气味。没有熊妈妈和汪汪的踪影。他不知道她们是沿着笑溪往上走了还是往下走了。他试图假装自己不在乎她们在哪里、在做什么。
+拳拳蜷缩在大倒木堆下面卧室的一个角落里，就在那里闹啊闹啊闹啊闹别扭，试图让自己相信自己是大千世界里最委屈的小熊。但一个人闹别扭一点意思也没有。没有人看着，没人能真正享受闹别扭的乐趣。所以尽管他自己不愿意承认，拳拳很快就想知道汪汪和熊妈妈在做什么。他看到她们朝笑溪去了，虽然他不愿意承认——甚至对自己也不承认——但他希望自己跟她们在一起。他太喜欢在笑溪边玩耍了。
+他再也受不了了，偷偷溜到洞口，把脑袋从大倒木堆下面探了出来。他在那里站了很久，看啊听啊闻啊。一切看起来跟平时一样。没有奇怪的声音。欢快的小风没有带来新的气味。没有熊妈妈和汪汪的踪影。他不知道她们是沿着笑溪往上走了还是往下走了。他试图假装自己不在乎她们在哪里、在做什么。
 但他做不到。你知道，人们很少能真正骗到自己。你可以骗到别人，但骗不到自己。所以过了一会儿，拳拳放弃了假装自己不在乎。然后闹别扭变成了脾气，坏脾气。
-"我——我——我要到大千世界很远很远的地方去，再也不回来了。我猜熊妈妈和汪汪就会后悔，后悔没有好好对我，"拳拳嘟囔着。
-他站起来看了一会儿，听了一会儿。然后那个傻乎乎的小熊尽可能快地跑走了，根本没有注意自己在往哪个方向跑。他脑子里只想着在熊妈妈回来之前尽可能远离大枯树。他要让熊妈妈看看他已经长大了，不该再挨打被赶去睡觉。他要让汪汪看看他能照顾自己，不需要跟在熊妈妈屁股后面。
+“我——我——我要到大千世界很远很远的地方去，再也不回来了。我猜熊妈妈和汪汪就会后悔，后悔没有好好对我，”拳拳嘟囔着。
+他站起来看了一会儿，听了一会儿。然后那个傻乎乎的小熊尽可能快地跑走了，根本没有注意自己在往哪个方向跑。他脑子里只想着在熊妈妈回来之前尽可能远离大倒木堆。他要让熊妈妈看看他已经长大了，不该再挨打被赶去睡觉。他要让汪汪看看他能照顾自己，不需要跟在熊妈妈屁股后面。
 于是拳拳跑啊跑啊，直到他的小短腿跑累了。他的眼睛唯一的作用就是不断回头看熊妈妈有没有追来。他一次也没有用它们看看自己在往哪里走。所以当他终于停下来——因为腿疼、上气不接下气的时候——拳拳已经迷路迷得很彻底了，小熊迷路能迷到多彻底他就是多彻底。他那时还不知道，但他确实迷路了。他后来才发现的。
-"现在，"拳拳休息的时候自言自语道，"我猜熊妈妈会后悔打了我。我猜汪汪会后悔笑话我、取笑我。也许她们会后悔得哭出来。如果她们来找我，我会藏到她们永远找不到的地方。那样她们就会更后悔，我也就报仇了。等我长得跟我爸爸巴斯特熊一样大再回家。到那时候我猜她们就会好好对我了。"
+“现在，”拳拳休息的时候自言自语道，“我猜熊妈妈会后悔打了我。我猜汪汪会后悔笑话我、取笑我。也许她们会后悔得哭出来。如果她们来找我，我会藏到她们永远找不到的地方。那样她们就会更后悔，我也就报仇了。等我长得跟我爸爸巴斯特熊一样大再回家。到那时候我猜她们就会好好对我了。”
 于是拳拳休息着，计划着他在大千世界里要做的了不起的事情，很庆幸自己离家出走了。你看，绿森林里其实很舒服，而且说到底，如果他真的想回家，他随时可以回去。他至少是这么想的。你看，他到现在还不知道自己迷路了。
 
 ## XXV Chatterer Has Fun with Boxer / 恰特勒拿拳拳寻开心
@@ -990,22 +1056,23 @@ Chatterer chuckled. "I guess that now he is quite properly lost," said he to him
 He dropped another cone on Boxer and then started off through the tree tops, leaving Boxer all alone.
 
 ===Chinese===
+
 > 敢于冒险勇向前，
 > 方能顺势掌机缘。
 > —— 熊妈妈
 
 这就是恰特勒的本性。在整个绿森林里，没有谁比红松鼠恰特勒更喜欢恶作剧的了。也没有谁比他更会抓住机会了。
 恰特勒碰巧发现了离家出走的小熊拳拳，他正在休息，计划着在大千世界里要做些什么。恰特勒一直安静地等着，直到确定拳拳是独自一人——熊妈妈和汪汪都不在附近。确定之后，恰特勒猜到了发生了什么事。他猜拳拳是离家出走了。你知道，恰特勒是绿森林里最机灵、最精明的小家伙之一。
-恰特勒咧嘴笑了。"我敢说，"他自言自语，"那只傻乎乎的小熊是离家出走迷路了。如果他还没迷路，他也应该迷路，我会确保他迷路的。是的，先生，我会确保他彻底迷路。这是我报仇的好机会，报他和他妹妹把我追上树的仇。"
+恰特勒咧嘴笑了。“我敢说，”他自言自语，“那只傻乎乎的小熊是离家出走迷路了。如果他还没迷路，他也应该迷路，我会确保他迷路的。是的，先生，我会确保他彻底迷路。这是我报仇的好机会，报他和他妹妹把我追上树的仇。”
 恰特勒又到处看了看，确定没有别人。然后他轻轻跳到拳拳坐着的那棵树上。他很小心不发出声音。他爬到拳拳正上方的一根树枝上，然后扔下一个松果。
-松果正好砸在拳拳的鼻尖上，因为他的鼻子很嫩，所以很疼。疼得他眼泪都出来了。而且这太突然了，把拳拳吓了一跳。"哎哟！"他叫了一声，跳到一边，抬头看那个松果是从哪里掉下来的。
+松果正好砸在拳拳的鼻尖上，因为他的鼻子很嫩，所以很疼。疼得他眼泪都出来了。而且这太突然了，把拳拳吓了一跳。“哎哟！”他叫了一声，跳到一边，抬头看那个松果是从哪里掉下来的。
 当他看到恰特勒朝他咧嘴笑的时候，拳拳非常生气。就是那个家伙，他曾经差点在树顶上抓住他。这次他一定要抓住他。又一个松果砸在拳拳头上。
-"抓不住我！抓不住我！"恰特勒用最气人的方式嘲笑道。
-拳拳低吼一声，开始往那棵树上爬。"连一只跳蚤都抓不住！抓不住我！"恰特勒高兴地叫着，一边往下看着拳拳，一边朝他做鬼脸。
-他等到拳拳爬到半路上，然后轻轻跑到树枝尽头，跳到了旁边那棵树的树枝上。他在那里用各种各样的名字叫拳拳，取笑他，直到小熊气得都不知道自己在做什么了。他当然不能像恰特勒那样跳过去。他太大了，没法那样跑到树枝上去，即使他敢试也不行。所以除了爬下这棵树再爬另一棵，别无他法。
-拳拳开始往下爬。当他到达地面时，发现恰特勒也在地上。"连一只跳蚤都抓不住！抓不住我！"恰特勒比之前更气人地喊道。
-"我能抓住任何活着的红松鼠，"拳拳低吼着，朝恰特勒扑去。恰特勒一闪就跑了，拳拳在后面追。恰特勒绕着树和树桩跑，这边跑跑，那边跑跑，穿过原木，跑到灌木堆后面，拳拳在后面追，直到上气不接下气不得不停下来。
-恰特勒咯咯笑了。"我猜他现在彻底迷路了，"他一边自言自语，一边爬上另一棵树，又朝拳拳扔下一个松果。"我猜我把他转了这么多圈，他已经不知道家在哪了，什么也搞不清了。我好久没这么开心过了。"
+“抓不住我！抓不住我！”恰特勒用最气人的方式嘲笑道。
+拳拳低吼一声，开始往那棵树上爬。“连一只跳蚤都抓不住！抓不住我！”恰特勒高兴地叫着，一边往下看着拳拳，一边朝他做鬼脸。
+他等到拳拳爬到半路上，然后轻轻跑到树枝尽头，跳到了旁边那棵树的树枝上。他在那里用各种难听的话骂拳拳，取笑他，直到小熊气得都不知道自己在做什么了。他当然不能像恰特勒那样跳过去。他太大了，没法那样跑到树枝上去，即使他敢试也不行。所以除了爬下这棵树再爬另一棵，别无他法。
+拳拳开始往下爬。当他到达地面时，发现恰特勒也在地上。“连一只跳蚤都抓不住！抓不住我！”恰特勒比之前更气人地喊道。
+“我能抓住任何活着的红松鼠，”拳拳低吼着，朝恰特勒扑去。恰特勒一闪就跑了，拳拳在后面追。恰特勒绕着树和树桩跑，这边跑跑，那边跑跑，穿过原木，跑到灌木堆后面，拳拳在后面追，直到上气不接下气不得不停下来。
+恰特勒咯咯笑了。“我猜他现在彻底迷路了，”他一边自言自语，一边爬上另一棵树，又朝拳拳扔下一个松果。“我猜我把他转了这么多圈，他已经不知道家在哪了，什么也搞不清了。我好久没这么开心过了。”
 他又朝拳拳扔了一个松果，然后穿过树顶离开了，留下拳拳孤零零的一个。
 
 ## XXVI Alone and Lost in the Great World / 独自迷失在大千世界里
@@ -1028,6 +1095,7 @@ He approached it carefully, stopping often to look and listen, for you know he d
 He heard no one and saw no one. Presently he was close to that windfall. A great longing for home swept over him. He no longer wanted to get even with anybody. All he wanted was home and mother. Perhaps Mother Bear and Woof-Woof hadn't returned yet and he could slip in. Then they would never know. Boxer slipped around the old windfall to where he thought the entrance was. There wasn't any! It wasn't the right windfall! Boxer knew right then and there that he was lost, that he was a lone, lost little Bear out in the Great World. He sat down and began to cry.
 
 ===Chinese===
+
 > 纵然无人亲眼见，
 > 真正勇者亦凛然。
 > —— 熊妈妈
@@ -1035,14 +1103,13 @@ He heard no one and saw no one. Presently he was close to that windfall. A great
 不知为什么，当有人在旁边看你有多勇敢的时候，勇敢起来就容易多了。容易得多了。当你完全独自一人的时候勇敢，那完全是另一回事。那是真正的勇敢。而独自一人、迷了路还勇敢，那是最大的勇敢。
 当红松鼠恰特勒穿过树顶跑走、留下拳拳独自恢复呼吸和休息他那疲惫的小短腿时，他留下了一只完全迷路的小熊，自大千世界开始以来小熊迷路也没迷到这么彻底的。拳拳那时还不知道。他忙着喘气，想着休息有多好，根本顾不上想别的事情。
 但过了一会儿拳拳缓过来了，他对红松鼠恰特勒的怒火又开始上升。拳拳到处找恰特勒。一点影子都没有。拳拳膨胀出一种很重要的感觉。
-"那家伙一定在躲着。我猜我给了他一个他忘不了的惊吓，"拳拳吹嘘道。要是恰特勒听到这话，不知道会多开心。
+“那家伙一定在躲着。我猜我给了他一个他忘不了的惊吓，”拳拳吹嘘道。要是恰特勒听到这话，不知道会多开心。
 恰特勒不见了之后，拳拳开始想自己接下来该怎么办。他突然意识到自己在一个陌生的地方。周围的树和树桩他都不认识。哪里也看不到一样熟悉的东西。一种奇怪的不安感悄悄爬上了拳拳的心头。他坐不住了。不，先生，他坐不住了。他不知道为什么，但他就是坐不住。于是拳拳漫无目的地走了起来。他没什么特别的事要做，也没有特别的地方要去。
-过了一会儿，他注意到第一抹黑影开始在绿森林里蔓延。不知为什么，那些黑影让他想起了家。也许熊妈妈和汪汪现在已经回到家了。他想知道她们有没有想他、会不会开始找他。如果他看不到她们，他怎么知道她们有没有找他？他怎么知道自己是不是真的通过让她们担心而报了仇？为什么不回到大枯树附近去看看？
-"我当然不会回家，"拳拳一边拖着脚步走，一边自言自语。"我已经离家出走了。我只要回去躲在附近，就能看到发生的一切。看熊妈妈和汪汪找我，那肯定很有意思。我猜我得走快一点，"他注意到蔓延的黑影越来越多，补充道。于是拳拳开始跑起来。
-"我没想到家那么远，"他终于上气不接下气地说，害怕地回头看了一眼黑影。"哈，大枯树！"他看到远处有一堆倒下的树，高兴地叫道。
+过了一会儿，他注意到第一抹黑影开始在绿森林里蔓延。不知为什么，那些黑影让他想起了家。也许熊妈妈和汪汪现在已经回到家了。他想知道她们有没有想他、会不会开始找他。如果他看不到她们，他怎么知道她们有没有找他？他怎么知道自己是不是真的通过让她们担心而报了仇？为什么不回到大倒木堆附近去看看？
+“我当然不会回家，”拳拳一边拖着脚步走，一边自言自语。“我已经离家出走了。我只要回去躲在附近，就能看到发生的一切。看熊妈妈和汪汪找我，那肯定很有意思。我猜我得走快一点，”他注意到蔓延的黑影越来越多，补充道。于是拳拳开始跑起来。
+“我没想到家那么远，”他终于上气不接下气地说，害怕地回头看了一眼黑影。“哈，大倒木堆！”他看到远处有一堆倒下的树，高兴地叫道。
 他小心翼翼地走近它，经常停下来听啊看啊，因为你知道他不想被熊妈妈或汪汪看到。至少，他以为自己不想被她们看到，虽然内心深处他其实就想被她们看到。
-他没有听到人也没有看到人。不一会儿他就到了那棵大枯树附近。一股对家的强烈渴望席卷了他。他不再想向任何人报仇了。他只想要家和妈妈。也许熊妈妈和汪汪还没回来，他可以溜进去。那样她们就永远不会知道了。拳拳溜到他以为是洞口的那个地方。根本没有洞口！这不是那棵大枯树！拳拳当场就知道自己迷路了，他是大千世界里一只孤独的、迷路的小熊。他坐下来开始哭。
-
+他没有听到人也没有看到人。不一会儿他就到了那个大倒木堆附近。一股对家的强烈渴望席卷了他。他不再想向任何人报仇了。他只想要家和妈妈。也许熊妈妈和汪汪还没回来，他可以溜进去。那样她们就永远不会知道了。拳拳溜到他以为是洞口的那个地方。根本没有洞口！这不是那个大倒木堆！拳拳当场就知道自己迷路了，他是大千世界里一只孤独的、迷路的小熊。他坐下来开始哭。
 
 ===Original===
 ## XXVII A Dreadful Night for a Little Bear / 小熊可怕的夜晚
@@ -1063,21 +1130,23 @@ More heedlessly than ever he raced through the Green Forest and just by chance e
 So all night long the little Bear heard strange sounds and imagined dreadful things and couldn't get a wink of sleep. And all the time not once was any real danger near him. There wasn't a single thing to be afraid of.
 
 ===Chinese===
+
+**XXVII 小熊可怕的夜晚**
+
 > 人人无论大与小，
 > 常像惊魂小熊仔——
 > 分明危险全没有，
 > 偏偏吓得心发毛。
 > —— 熊妈妈
 
-越来越多的黑影在绿森林里蔓延，包围着拳拳——那只孤独的、迷路的小熊——他坐在那里哭着，拼命希望自己从来没有想过离家出走。他想回到那棵大枯树下的家。他想要熊妈妈。"呜呜呜，"小熊抽泣着，"挨顿打我也愿意。只要我妈妈在身边，我一点也不在乎。呜呜呜。"
+越来越多的黑影在绿森林里蔓延，包围着拳拳——那只孤独的、迷路的小熊——他坐在那里哭着，拼命希望自己从来没有想过离家出走。他想回到那个大倒木堆下的家。他想要熊妈妈。“呜呜呜，”小熊抽泣着，“挨顿打我也愿意。只要我妈妈在身边，我一点也不在乎。呜呜呜。”
 绿森林里天黑以后有很多灵敏的耳朵，没有人能在那儿哭而不被听到。猫头鹰胡迪是第一个听到那些抽泣声的，他无声地飞过去看看怎么回事。他栖息在拳拳身后的一棵高树桩上，很快就明白了这只小熊迷路了。
-"他需要上一课，"胡迪想。"他需要上一课。他一定是离家出走了。这附近没什么好怕的，但让他以为这里有危险也是件好事。来吧，给他一个他忘不了的惊吓。"
+“他需要上一课，”胡迪想。“他需要上一课。他一定是离家出走了。这附近没什么好怕的，但让他以为这里有危险也是件好事。来吧，给他一个他忘不了的惊吓。”
 胡迪深吸一口气，然后像只有他能发出的那样鸣叫了一声。那声音太突然、太响亮、太凶猛了，即使对一个习惯了这声音的人来说也足够吓人。拳拳以前从来没有这么近听过这种叫声，他吓得失去平衡，仰面摔倒在地，腿无助地挥舞着。但他没有一直躺着。才不会呢！一瞬间他就爬起来拼命跑了。
 胡迪可怕的猎叫声再次响起，拳拳确信那声音就在他身后。事实上，胡迪根本没有从那棵高树桩上移动过。拳拳一头扎进了树林。因为天很黑，又因为他在回头看后面，没有看前面的路，他一头栽下了笑溪的河岸，扑通一声掉进了一个小水池——比利水貂正在那里钓鱼。这一摔和这一身湿把小熊吓得更厉害了，比利水貂愤怒的低吼也没有让他感觉好一点。他连看都没看比利水貂一眼，就爬起来爬上河岸，确信有一个新的可怕的敌人在追他。
 他比以前更加冒失地在绿森林里狂奔，碰巧闯进了白尾鹿轻足太太有一个奇妙秘密的灌木丛。轻足太太一跳，灌木丛发出一阵响声。
-"噢——啊——"拳拳呻吟着，闪到一边，继续拼命往前跑。当他再也跑不动的时候，他爬到一堆灌木底下，在那里度过了后半夜——他所知道的最可怕的夜晚，而且很可能以后再也不会有这么可怕的夜晚了。土狼老爹碰巧经过，像只有他能发出的那样喊了一声，除非你知道那是什么，否则那声音相当可怕。拳拳以前从来没有这么近听过那种声音，他没认出来。他确信只有巨大而可怕的生物才能发出这么可怕的声音，之后他吓得抖了一个小时。
+“噢——啊——”拳拳呻吟着，闪到一边，继续拼命往前跑。当他再也跑不动的时候，他爬到一堆灌木底下，在那里度过了后半夜——他所知道的最可怕的夜晚，而且很可能以后再也不会有这么可怕的夜晚了。老郊狼碰巧经过，像只有他能发出的那样喊了一声，除非你知道那是什么，否则那声音相当可怕。拳拳以前从来没有这么近听过那种声音，他没认出来。他确信只有巨大而可怕的生物才能发出这么可怕的声音，之后他吓得抖了一个小时。
 于是整个晚上，小熊都听到奇怪的声音，想象着可怕的事情，一觉也睡不着。而实际上始终没有任何真正的危险靠近他。根本没有一样东西值得害怕。
-
 
 ===Original===
 ## XXVIII Boxer Gets His Own Breakfast / 拳拳自己找早餐
@@ -1098,6 +1167,9 @@ By and by he dug out certain tender little roots and ate them. How he knew where
 Once he chased a Wood Mouse into a hole and wasted a lot of time trying to dig him out. But it was exciting and a lot of fun, so he didn't mind much, even when he had to give up. He caught three or four beetles and near the Laughing Brook surprised a young frog. Altogether he made a very good breakfast. And because he got it all himself, with no help from anyone, he enjoyed it more than any breakfast he could remember. And suddenly he felt quite a person of the Great World and quite equal to taking care of himself. He forgot that he had cried for his mother only the night before. The Great World wasn't such a bad place after all.
 
 ===Chinese===
+
+**XXVIII 拳拳自己找早餐**
+
 > 自食其力学在先，
 > 真正独立始握全。
 > —— 熊妈妈
@@ -1107,11 +1179,11 @@ Once he chased a Wood Mouse into a hole and wasted a lot of time trying to dig h
 首先，他打了个盹。他一整夜都没睡着，因为他吓得睡不着。那个盹对他大有好处。醒来的时候，他觉得自己像换了一只熊。他想到的第一件事就是早饭。
 以前总是熊妈妈给拳拳准备早饭和其他所有的饭。但今天早上没有熊妈妈来做这些，他的肚子非常饿。如果有什么东西要放进肚子里，必须是他自己放进去。
 光是想到早饭就让拳拳比以前更饿了。他躺不住了。他必须吃点东西，而且必须很快吃上。他从灌木堆底下爬出来，抖了抖身子，试图决定去哪里找早饭。但迷路了，他当然不知道该往哪里走。
-"我猜走哪边都差不多，"拳拳嘟囔着。"不管往哪走，我想只要走得够久，总能找到吃的东西。"
+“我猜走哪边都差不多，”拳拳嘟囔着。“不管往哪走，我想只要走得够久，总能找到吃的东西。”
 于是拳拳出发了。因为他有事要做，他忘记了孤独，也忘记了害怕。他满脑子只有早饭。虽然他以前从来没有自己找过食物，但拳拳看过熊妈妈找食物，觉得自己知道怎么做。
 他找到一个完全腐烂的老树桩，把它拆开了。碰巧里面什么吃的也没有。但几分钟后，当他翻倒一根小原木、看到蚂蚁朝四面八方奔跑的时候，他完全忘记了失望。他立刻用舌头把蚂蚁扫进嘴里，品尝着味道咂咂嘴。他一直待到看不见一只蚂蚁才离开。
 过了一会儿，他挖出一些嫩嫩的小根吃掉了。他怎么知道在哪里挖，他自己也说不清楚。他就是知道，仅此而已。他内心有什么东西促使他停下来挖，他就这么做了。
-有一次他把一只林鼠白足追进了一个洞里，花了好多时间想把它挖出来。但这很刺激很好玩，所以即使不得不放弃，他也不太在意。他抓了三四只甲虫，在笑溪附近还吓到了一只小青蛙。总的来说他吃了一顿很好的早饭。而且因为所有这些都是他自己弄来的，没有别人的帮助，他比记得的任何一顿早饭都吃得开心。突然间，他觉得自己是大千世界的一个大人物了，完全能照顾自己了。他忘了自己昨晚还在哭着找妈妈。大千世界到底不是一个那么糟糕的地方。
+有一次他把一只林鼠追进了一个洞里，花了好多时间想把它挖出来。但这很刺激很好玩，所以即使不得不放弃，他也不太在意。他抓了三四只甲虫，在笑溪附近还吓到了一只小青蛙。总的来说他吃了一顿很好的早饭。而且因为所有这些都是他自己弄来的，没有别人的帮助，他比记得的任何一顿早饭都吃得开心。突然间，他觉得自己是大千世界的一个大人物了，完全能照顾自己了。他忘了自己昨晚还在哭着找妈妈。大千世界到底不是一个那么糟糕的地方。
 
 ## XXIX Boxer Has a Painful Lesson / 拳拳得到了惨痛的教训
 
@@ -1137,6 +1209,9 @@ To be called "little cub" just when he was feeling so important and grown-up was
 Prickly Porky didn't step aside. He kept right on coming. He didn't hurry, and he didn't appear to be in the least afraid. It was plain that he expected Boxer to get out of his way. Boxer drew back his lips and showed all his little white teeth. Then he slowly reached out one paw and prepared to strike Prickly Porky on the side of the head if he came any nearer.
 
 ===Chinese===
+
+**XXIX 拳拳痛苦的教训**
+
 > 莫凭相貌判生人，
 > 外表往往能欺心。
 > 看似笨拙或聪明，
@@ -1144,16 +1219,16 @@ Prickly Porky didn't step aside. He kept right on coming. He didn't hurry, and h
 > —— 熊妈妈
 
 成功地自己做了早饭——而且是一顿相当不错的早饭——拳拳觉得自己很了不起。他觉得自己很了不得。也就是说，他觉得自己很大、很自以为是、很独立。对于一个大半夜因为孤独和害怕而哭泣的小熊仔来说，拳拳展现了惊人的变化。白天的光线、饱饱的肚子、能照顾自己的感觉，让他变成了一只全新的小熊。至少他自己是这么感觉、这么想的。
-"我谁也不怕、什么都不怕，"这只傻乎乎的小熊在绿森林里漫步的时候自吹自擂。"我很高兴我离开了家。我很高兴我在大千世界里。我想我什么都知道了。反正，我想该知道的我都知道了。"
-他说这话的时候，拳拳站起来，挺起胸膛，那样子太滑稽了，以至于刚好经过的豪猪普利奇不得不在心里偷笑，这可是普利奇很少做的事。
-"那个小淘气包一定是从妈妈那里跑出来的，他还以为自己很聪明、什么都知道呢。我看就是熊妈妈现在也跟他说不了什么了。跟他说就是浪费口舌。他需要上一两堂实践课。我想我就给他上一课，为了他好，"普利奇想。
-普利奇那双通常呆滞的眼睛里闪着一种几乎像笑意的光芒，他慢慢地、摇摇摆摆地径直朝拳拳走来。拳拳听到普利奇的尾巴拖过树叶的沙沙声，转身看看是谁来了。他看到的当然是绿森林里看起来最傻的家伙。
-拳拳第一次见到普利奇，根本不知道他是谁。拳拳站起来，用最粗鲁、最不礼貌的方式盯着他。他不怕。这个家伙还没他大，看起来又傻又慢，不可能有什么危险。
-拳拳站在一条窄窄的小路上，普利奇正沿着这条小路径直朝他走来。他们中有一个得给另一个让路。拳拳压根没想过应该让路的是自己。普利奇走近的时候，拳拳发出一声低吼警告。这是拳拳能发出的最像熊妈妈低沉吼声的吼叫了。普利奇听到的时候，费了好大劲才没当场笑出来。
-但他装作没有听到。继续走着。然后他假装第一次看到拳拳。"让一让，小家伙，让一让让我过去，"他说。
-在他觉得自己很重要、很像大人的时候被叫做"小家伙"，拳拳受不了。他的小眼睛气得通红。
-"你自己让开，"他吼道。"你自己让开，要是你不想受伤的话。"
-普利奇没有让开。继续走着。他不着急，看起来一点也不怕。很明显他指望拳拳给他让路。拳拳翘起嘴唇，露出所有白色的小牙齿。然后他慢慢地伸出一只爪子，准备如果普利奇再走近一点就朝他脑袋侧面打过去。
+“我谁也不怕、什么都不怕，”这只傻乎乎的小熊在绿森林里漫步的时候自吹自擂。“我很高兴我离开了家。我很高兴我在大千世界里。我想我什么都知道了。反正，我想该知道的我都知道了。”
+他说这话的时候，拳拳站起来，挺起胸膛，那样子太滑稽了，以至于刚好经过的豪猪普利奇不得不在心里偷笑，这可是豪猪普利奇很少做的事。
+“那个小淘气包一定是从妈妈那里跑出来的，他还以为自己很聪明、什么都知道呢。我看就是熊妈妈现在也跟他说不了什么了。跟他说就是浪费口舌。他需要上一两堂实践课。我想我就给他上一课，为了他好，”豪猪普利奇想。
+豪猪普利奇那双通常呆滞的眼睛里闪着一种几乎像笑意的光芒，他慢慢地、摇摇摆摆地径直朝拳拳走来。拳拳听到豪猪普利奇的尾巴拖过树叶的沙沙声，转身看看是谁来了。他看到的当然是绿森林里看起来最傻的家伙。
+拳拳第一次见到豪猪普利奇，根本不知道他是谁。拳拳站起来，用最粗鲁、最不礼貌的方式盯着他。他不怕。这个家伙还没他大，看起来又傻又慢，不可能有什么危险。
+拳拳站在一条窄窄的小路上，豪猪普利奇正沿着这条小路径直朝他走来。他们中有一个得给另一个让路。拳拳压根没想过应该让路的是自己。豪猪普利奇走近的时候，拳拳发出一声低吼警告。这是拳拳能发出的最像熊妈妈低沉吼声的吼叫了。豪猪普利奇听到的时候，费了好大劲才没当场笑出来。
+但他装作没有听到。继续走着。然后他假装第一次看到拳拳。“让一让，小家伙，让一让让我过去，”他说。
+在他觉得自己很重要、很像大人的时候被叫做“小家伙”，拳拳受不了。他的小眼睛气得通红。
+“你自己让开，”他吼道。“你自己让开，要是你不想受伤的话。”
+豪猪普利奇没有让开。继续走着。他不着急，看起来一点也不怕。很明显他指望拳拳给他让路。拳拳翘起嘴唇，露出所有白色的小牙齿。然后他慢慢地伸出一只爪子，准备如果豪猪普利奇再走近一点就朝他脑袋侧面打过去。
 
 ## XXX Boxer Is Sadder but Much Wiser / 拳拳更伤心但聪明多了
 
@@ -1179,23 +1254,26 @@ Meanwhile Prickly Porky had paid no attention whatever to the little Bear. He ha
 "That scamp got off easy," he muttered. "It would have been a good thing for him if he had had a few more of those little spears to pull out. I guess that in the future he will take care to leave me alone. There is nothing like teaching the young to respect their elders."
 
 ===Chinese===
+
+**XXX 拳拳更伤心但也更聪明了**
+
 > 亲身经历不说道，
 > 做起老师无人及。
 > —— 熊妈妈
 
-松鸦萨米刚好在绿森林里经过，及时看到了拳拳和豪猪普利奇的会面。他立刻看出拳拳是第一次见到普利奇，根本不知道路上这个家伙是谁。
-"如果那只小熊还有一点脑子的话，他就会客客气气地给普利奇让路，"萨米嘀咕道。"但我怕他没什么脑子。我看他一副自以为了不起的样子，好像他什么都知道似的。如果他待在那里，他马上就会发现自己其实什么都不知道。嘿！别那样！别打他！"
-最后一句是对拳拳喊的，拳拳已经伸出爪子，准备等普利奇足够近就打过去。但警告来得太迟了。普利奇一直沿着那条小路走着，就在松鸦萨米喊叫的时候，拳拳打过去了。
-"哇！"拳拳叫了一声，跳来跳去，举起一只爪子——就是打普利奇的那只爪子——脸上的表情惊讶极了，松鸦萨米笑得差点从栖息处掉下来。
-"哇，哇！"拳拳继续叫着，还在跳来跳去，摇着那只爪子。
-"拔出来。马上拔出来，趁它还没扎得更深，"松鸦萨米好不容易止住笑，命令道。
-"拔什么出来？"拳拳有点闷闷不乐地问，因为他不喜欢被人笑话。没有人遇到麻烦的时候喜欢被笑话。
-"扎在你爪子里的那根小刺，"萨米回答。"要是不拔，你的爪子会非常疼的。"
-拳拳看了看自己的爪子。果然，上面扎着一根普利奇的小刺。他用牙齿咬住小刺，试着往外拔。接着他松开嘴，甩着爪子。“哎哟！疼死了！”他眼泪汪汪地叫喊道。
+松鸦萨米刚好在绿森林里经过，及时看到了拳拳和豪猪普利奇的会面。他立刻看出拳拳是第一次见到豪猪普利奇，根本不知道路上这个家伙是谁。
+“如果那只小熊还有一点脑子的话，他就会客客气气地给豪猪普利奇让路，”萨米嘀咕道。“但我怕他没什么脑子。我看他一副自以为了不起的样子，好像他什么都知道似的。如果他待在那里，他马上就会发现自己其实什么都不知道。嘿！别那样！别打他！”
+最后一句是对拳拳喊的，拳拳已经伸出爪子，准备等豪猪普利奇足够近就打过去。但警告来得太迟了。豪猪普利奇一直沿着那条小路走着，就在松鸦萨米喊叫的时候，拳拳打过去了。
+“哇！”拳拳叫了一声，跳来跳去，举起一只爪子——就是打豪猪普利奇的那只爪子——脸上的表情惊讶极了，松鸦萨米笑得差点从栖息处掉下来。
+“哇，哇！”拳拳继续叫着，还在跳来跳去，摇着那只爪子。
+“拔出来。马上拔出来，趁它还没扎得更深，”松鸦萨米好不容易止住笑，命令道。
+“拔什么出来？”拳拳有点闷闷不乐地问，因为他不喜欢被人笑话。没有人遇到麻烦的时候喜欢被笑话。
+“扎在你爪子里的那根小刺，”萨米回答。“要是不拔，你的爪子会非常疼的。”
+拳拳看了看自己的爪子。果然，上面扎着一根豪猪普利奇的小刺。他用牙齿咬住小刺，试着往外拔。接着他松开嘴，甩着爪子。“哎哟！疼死了！”他眼泪汪汪地叫喊道。
 “当然疼啦，”松鸦萨米答道，“你要是不按我说的做、不马上拔出来，待会儿还会更疼得多呢！那只爪子会肿得碰都碰不得。小家伙，算你运气好，性子太急出手太快了。要是你多等一秒钟，整只爪子都得扎满这种小刺。你到底是怎么想的？难道你不知道谁都不敢去惹豪猪普利奇吗？招惹他从来讨不到好处。就连巴斯特熊那么大的块头，见了豪猪普利奇也得以礼相待呢。”
 拳拳坐了下来，仔细端详着自己的爪子。那根小小的长刺，也就是硬刺，正扎在最嫩的一块肉上。必须把它拔出来才行，松鸦萨米说得一点都没错。拳拳用牙齿紧紧咬住小刺，猛地用力往后一甩头。小刺一下子被拔了出来。拳拳呜呜咽咽地叫着，舔了舔被刺扎到的地方。舔了一两分钟后，爪子感觉好多了。
-与此同时，普利奇对小熊毫不在意。他慢慢地摇摇摆摆地沿着小路继续走着，好像周围没人一样。他严格地管着自己的事。但他心里在偷笑。
-"那小子还算走运，"他嘀咕道。"要是他再多拔几根小刺出来，对他倒是个好事。我猜以后他会小心别来惹我了。没有什么比教年轻人尊敬长辈更好的了。"
+与此同时，豪猪普利奇对小熊毫不在意。他慢慢地摇摇摆摆地沿着小路继续走着，好像周围没人一样。他严格地管着自己的事。但他心里在偷笑。
+“那小子还算走运，”他嘀咕道。“要是他再多拔几根小刺出来，对他倒是个好事。我猜以后他会小心别来惹我了。没有什么比教年轻人尊敬长辈更好的了。”
 
 ## XXXI Boxer Meets a Polite Little Fellow / 拳拳遇到一个彬彬有礼的小家伙
 
@@ -1222,24 +1300,27 @@ Now Boxer was so much bigger than this little stranger in black-and-white, and t
 "Certainly not. I haven't said it was," replied the stranger, still speaking politely. "I am not in the least interested. Besides, I know anyway. I know that she doesn't know. I know that you have run away, and I know that you have some bitter lessons to learn before you will be fitted to live by yourself in the Great World. If you will just step aside, I will be much obliged. There is a big piece of bark just back of you under which there may be some fat beetles."
 
 ===Chinese===
+
+**XXXI 拳拳遇到了一个礼貌的小家伙**
+
 > 纵使旁人守礼节，
 > 莫道他人不会战。
 > —— 熊妈妈
 
-小家伙们的记忆很短，尤其是关于他们的麻烦的。离家出走的小熊拳拳刚离开豪猪普利奇的视线，他的眼睛、耳朵和鼻子就忙着去发现新东西了，几乎忘了刚才的麻烦。当然，他从爪子里拔出普利奇小刺的那只爪子还疼着，但不至于让他太在意。而且还有那么多别的事情要想，他不能把时间浪费在已经过去的麻烦上。
+小家伙们的记忆很短，尤其是关于他们的麻烦的。离家出走的小熊拳拳刚离开豪猪普利奇的视线，他的眼睛、耳朵和鼻子就忙着去发现新东西了，几乎忘了刚才的麻烦。当然，他从爪子里拔出豪猪普利奇小刺的那只爪子还疼着，但不至于让他太在意。而且还有那么多别的事情要想，他不能把时间浪费在已经过去的麻烦上。
 于是小熊这边走走那边走走，新东西吸引了他的目光或者奇怪的声音让他想去探究。他玩得非常开心，因为他觉得自己确实在大千世界里了，这是一个奇妙而美丽的地方。如果他想到他的双胞胎妹妹汪汪，也只是可怜她跟在熊妈妈脚后跟后面、只做熊妈妈允许她做的事情。
 过了一会儿，一个白色的东西在老树桩附近移动，引起了他的注意。他立刻跑过去满足自己的好奇心。走近一看，他发现了一个穿着黑白相间外套的小家伙。他有一条毛茸茸的大尾巴，正忙着管自己的事。他几乎没看拳拳一眼。
-拳拳盯着他看了几分钟。"你好，"他终于鼓起勇气说了。
-"早上好。今天早上天气真好，是吧？"小陌生人礼貌地说。
-"你在干什么？"小熊粗鲁地问。
-"就在管我自己的事，"小陌生人愉快地回答。"你妈妈在哪里？"
-"我不知道也不在乎。我已经离家出走了，"拳拳说，试图让自己看起来又大又重要。
-"真的吗！"小陌生人惊叫道。"你在大千世界里独自闯荡，是不是太小了？"
+拳拳盯着他看了几分钟。“你好，”他终于鼓起勇气说了。
+“早上好。今天早上天气真好，是吧？”小陌生人礼貌地说。
+“你在干什么？”小熊粗鲁地问。
+“就在管我自己的事，”小陌生人愉快地回答。“你妈妈在哪里？”
+“我不知道也不在乎。我已经离家出走了，”拳拳说，试图让自己看起来又大又重要。
+“真的吗！”小陌生人惊叫道。“你在大千世界里独自闯荡，是不是太小了？”
 拳拳比这个穿黑白相间外套的小陌生人大得多，而小陌生人又非常有礼貌，以至于拳拳已经觉得小陌生人一定是怕他了。拳拳之前那种了不起和很重要的感觉又回来了。他想炫耀。他想让这个小陌生人尊敬他。小陌生人暗示他太小了不该独自在大千世界里闯荡，这伤害了拳拳的自尊心。事实上，这让他很生气。
-"要是我跟你一样小，我也许会那么想，"拳拳粗鲁地反驳。
-"我没有用对词。我应该说年轻而不是小，"陌生人温和地解释道。"当然，我跟你比起来很小，但我已经完全长大了，在大千世界里待了很长时间，而你还很年轻，才刚刚开始。我想知道你妈妈知不知道你在哪里。"
-"我妈妈知不知道不关你的事，"拳拳比之前更粗鲁地反驳，因为他越来越生气。
-"当然不关我的事。我也没说关我的事，"陌生人仍然客气地回答。"我一点也不感兴趣。再说，反正我也知道。我知道她不知道。我知道你是离家出走的，我还知道在你能独自在大千世界里生活之前，你还有一些痛苦的教训要学。如果你能让一让，我会非常感激。你身后有一大块树皮，下面可能有一些肥肥的甲虫。"
+“要是我跟你一样小，我也许会那么想，”拳拳粗鲁地反驳。
+“我没有用对词。我应该说年轻而不是小，”陌生人温和地解释道。“当然，我跟你比起来很小，但我已经完全长大了，在大千世界里待了很长时间，而你还很年轻，才刚刚开始。我想知道你妈妈知不知道你在哪里。”
+“我妈妈知不知道不关你的事，”拳拳比之前更粗鲁地反驳，因为他越来越生气。
+“当然不关我的事。我也没说关我的事，”陌生人仍然客气地回答。“我一点也不感兴趣。再说，反正我也知道。我知道她不知道。我知道你是离家出走的，我还知道在你能独自在大千世界里生活之前，你还有一些痛苦的教训要学。如果你能让一让，我会非常感激。你身后有一大块树皮，下面可能有一些肥肥的甲虫。”
 
 ## XXXII Boxer Wishes He Hadn't / 拳拳后悔莫及
 
@@ -1262,20 +1343,23 @@ Boxer knew then that Jimmy Skunk had been the cause of this new and dreadful tro
 "I wish I hadn't! I wish I hadn't! I wish I hadn't!" sobbed Boxer over and over, as he tried to get away from that dreadful smell and couldn't.
 
 ===Chinese===
+
+**XXXII 拳拳后悔莫及**
+
 > 命运之法你且看：
 > 临头后悔总是晚。
 > —— 熊妈妈
 
 松鸦萨米跟着拳拳，因为他确信那只小熊在哪里就一定会出事。所以萨米看到了他和臭鼬吉米的相遇。他看到了吉米有多彬彬有礼，而小熊有多么粗鲁。
-萨米完全理解。他知道拳拳很可能对臭鼬吉米一无所知，从来没有听说过吉米随身携带的那个小气味袋——吉米的所有邻居都怕那个。他知道小熊很粗鲁，只是因为他比吉米大得多，觉得没有理由客气，尤其是吉米请他做一件他不想做的事。
-当吉米开始失去耐心的时候，松鸦萨米觉得该给拳拳一点忠告了。"别傻了！照吉米说的做，不然你会成为有史以来最后悔的小熊！"萨米看到吉米那巨大的尾羽开始竖起来——那是吉米危险的信号——就尖叫道。
+萨米完全理解。他知道拳拳很可能对臭鼬吉米一无所知，从来没有听说过吉米随身携带的那个小气味袋——吉米的所有邻居都怕那个。他知道小熊很粗鲁，只是因为他比臭鼬吉米大得多，觉得没有理由客气，尤其是吉米请他做一件他不想做的事。
+当臭鼬吉米开始失去耐心的时候，松鸦萨米觉得该给拳拳一点忠告了。“别傻了！照臭鼬吉米说的做，不然你会成为有史以来最后悔的小熊！”萨米看到吉米那巨大的尾羽开始竖起来——那是吉米危险的信号——就尖叫道。
 但拳拳这个傻乎乎的小熊，看不出一个比他小那么多的家伙有什么可怕的。所以他没有理会吉米让他让路的要求。相反，他非常无礼地笑了起来。
-"快跑！快跑！"松鸦萨米尖叫道。
-拳拳没有动。吉米生气地用前脚跺地。然后事情发生了。是的，先生，事情发生了。太突然了、太出乎意料了，拳拳不知道到底发生了什么，但他非常清楚它确实发生了。有什么东西进了他的眼睛，让他眼睛刺痛，好几分钟什么也看不见。有什么东西堵住了他的喉咙；他觉得自己几乎无法呼吸。还有他闻过的最可怕的气味。
+“快跑！快跑！”松鸦萨米尖叫道。
+拳拳没有动。臭鼬吉米生气地用前脚跺地。然后事情发生了。是的，先生，事情发生了。太突然了、太出乎意料了，拳拳不知道到底发生了什么，但他非常清楚它确实发生了。有什么东西进了他的眼睛，让他眼睛刺痛，好几分钟什么也看不见。有什么东西堵住了他的喉咙；他觉得自己几乎无法呼吸。还有他闻过的最可怕的气味。
 拳拳在地上翻来滚去。他试图摆脱那个可怕的气味。但他摆脱不了。他摆脱不了，原因很简单——他带着那个气味一起走了。你看，臭鼬吉米惩罚了那只傻乎乎的小熊，朝他扔了一点他总是随身携带的强力气味——他在危险或被激怒时使用。
-"我跟你说什么来着？我跟你说什么来着？"松鸦萨米尖叫道。"我猜你不会再很快去招惹臭鼬吉米了。你活该。你完全活该。但这对住在附近的人来说太难了。是的，先生，绿森林里所有的芬芳都被吉米的气味毁了，对他们来说太难了。我自己也受不了了，所以我先走了。你活该，你这傻乎乎的小熊。你活该。"说完松鸦萨米就飞走了。
-拳拳这才知道臭鼬吉米是他现在这个新的可怕麻烦的罪魁祸首，敬畏和恐惧混杂在一起占据了他的心头。噢，拳拳多希望自己没有粗鲁啊！多希望自己没有拒绝照吉米礼貌的要求去做啊！
-"我真希望没有！我真希望没有！我真希望没有！"拳拳一遍又一遍地哭着，试图摆脱那可怕的气味却做不到。
+“我跟你说什么来着？我跟你说什么来着？”松鸦萨米尖叫道。“我猜你不会再很快去招惹臭鼬吉米了。你活该。你完全活该。但这对住在附近的人来说太难了。是的，先生，绿森林里所有的芬芳都被臭鼬吉米的气味毁了，对他们来说太难了。我自己也受不了了，所以我先走了。你活该，你这傻乎乎的小熊。你活该。”说完松鸦萨米就飞走了。
+拳拳这才知道臭鼬吉米是他现在这个新的可怕麻烦的罪魁祸首，敬畏和恐惧混杂在一起占据了他的心头。噢，拳拳多希望自己没有粗鲁啊！多希望自己没有拒绝照臭鼬吉米礼貌的要求去做啊！
+“我真希望没有！我真希望没有！我真希望没有！”拳拳一遍又一遍地哭着，试图摆脱那可怕的气味却做不到。
 
 ## XXXIII Woof-Woof Turns Up Her Nose / 汪汪嗤之以鼻
 
@@ -1298,20 +1382,23 @@ So it was that just as the Black Shadows were beginning to creep through the Gre
 Boxer looked at Woof-Woof for some sign of sympathy. But Woof-Woof held her head very high and turned up her nose at him. "Phew!" said she.
 
 ===Chinese===
+
+**XXXIII 汪汪嗤之以鼻**
+
 > 劝君莫学那等人，
 > 嗤之以鼻傲慢生。
 > —— 熊妈妈
 
 在拳拳越来越迷路、越来越倒霉的这段时间里，熊妈妈一直在担心他，她和他的双胞胎妹妹汪汪找遍了所有地方，就是没找对地方。
 你记得吧，当拳拳决定离家出走的时候，熊妈妈和汪汪不在家。等她们回来，拳拳已经走了很久，熊妈妈的鼻子找不到足够浓的气味来追踪。所以她开始找他的时候，方向走错了。当然，她必须带着汪汪一起走，而且因为汪汪走了一会儿就累了，熊妈妈没法像独自一人时那样仔细地搜寻。
-起初汪汪对失去双胞胎弟弟确实非常难过。她心里暗暗佩服他的勇气——竟然敢离家出走，但当她想到他在大千世界里可能遇到的所有可怕的事情时，她变得非常伤心。这是刚开始的时候。在熊妈妈后面走啊走啊走啊走，走得脚都疼了之后，她变得烦躁起来。她怪拳拳，而且确实该怪他，因为她的脚疼了。脚越疼她就越烦躁，直到她试图让自己相信她不在乎那个鲁莽的哥哥会发生什么事。
-"我再也不想见到他也无所谓，"她嘟囔道。"他发生什么事我都无所谓。不管发生什么都是他活该。我真希望熊妈妈记住我的腿没她的那么长。我累了。我要休息。我要休息，我真要休息。哎哟！我的脚好疼。"
-臭鼬吉米惩罚拳拳这样的消息在绿森林里传得很快，没多久这个故事就传到了熊太太耳朵里。她发出可怕的威胁，说如果遇到臭鼬吉米她会怎么做，虽然她很清楚如果真的遇到了她会客客气气地让路，然后她出发去了拳拳被吉米上了礼貌课的地方。
-到了那个地方，毫无疑问就是这里。"呸！"汪汪捂着鼻子叫道。
+起初汪汪对失去双胞胎哥哥确实非常难过。她心里暗暗佩服他的勇气——竟然敢离家出走，但当她想到他在大千世界里可能遇到的所有可怕的事情时，她变得非常伤心。这是刚开始的时候。在熊妈妈后面走啊走啊走啊走，走得脚都疼了之后，她变得烦躁起来。她怪拳拳，而且确实该怪他，因为她的脚疼了。脚越疼她就越烦躁，直到她试图让自己相信她不在乎那个鲁莽的哥哥会发生什么事。
+“我再也不想见到他也无所谓，”她嘟囔道。“他发生什么事我都无所谓。不管发生什么都是他活该。我真希望熊妈妈记住我的腿没她的那么长。我累了。我要休息。我要休息，我真要休息。哎哟！我的脚好疼。”
+臭鼬吉米惩罚拳拳这样的消息在绿森林里传得很快，没多久这个故事就传到了熊太太耳朵里。她发出可怕的威胁，说如果遇到臭鼬吉米她会怎么做，虽然她很清楚如果真的遇到了她会客客气气地让路，然后她出发去了拳拳被臭鼬吉米上了礼貌课的地方。
+到了那个地方，毫无疑问就是这里。“呸！”汪汪捂着鼻子叫道。
 熊妈妈只是咕哝了一声，走得比之前更快了。汪汪不得不跑着才能跟上她。熊妈妈现在有那个气味来引路。她知道现在要找到离家出走的儿子，只需要跟着那个气味走就行了。
 就在黑影开始在绿森林里蔓延、可怜的小拳拳——一只非常孤独、痛苦和害怕的小熊——开始害怕又一个夜晚到来的时候，他听到灌木丛里传来一阵响声，熊妈妈和汪汪出现了。拳拳高兴地尖叫一声，朝她们跑去。但熊妈妈一声低吼——一声非常难听的低吼——阻止了他。
-"别靠近我们，"她说。"你可以跟着我们，但你一步也不许比现在更靠近。要是我们再也不理你，你也是活该，但说到底，你独自到处乱走还是太小了。而且谁知道你还会给我们惹出什么丢脸的事。快跟上吧。"
-拳拳看着汪汪，想从她那里得到一点同情的表示。但汪汪高高地昂着头，对他捏着鼻子。"呸！"她说。
+“别靠近我们，”她说。“你可以跟着我们，但你一步也不许比现在更靠近。要是我们再也不理你，你也是活该，但说到底，你独自到处乱走还是太小了。而且谁知道你还会给我们惹出什么丢脸的事。快跟上吧。”
+拳拳看着汪汪，想从她那里得到一点同情的表示。但汪汪高高地昂着头，对他捏着鼻子。“呸！”她说。
 
 ## XXXIV All Is Well at Last / 最终一切安好
 
@@ -1334,6 +1421,9 @@ So Buster Bear's twins grew and grew until everyone said that they were the fine
 Billy Mink says that these cubs have received attention enough and that there are other people who should be considered. Perhaps Billy is right, though I suspect he is thinking of himself. Anyway this ends the Green Forest series and the next book will be the first in the Smiling Pool series. The title will be Billy Mink.
 
 ===Chinese===
+
+**XXXIV 最终一切安好**
+
 > 受到教训若记牢，
 > 挨了责罚亦心甘。
 > —— 熊妈妈
@@ -1341,13 +1431,10 @@ Billy Mink says that these cubs have received attention enough and that there ar
 熊太太是那种相信惩罚的妈妈之一。她相信，一只犯了错从不受罚的小熊仔几乎肯定长大后在大千世界里没什么用——如果他能活到长大的话。她甚至怀疑他能不能活到长大。所以她的孩子们一不听话或做错事就会受到及时的惩罚，而且惩罚的方式会让他们记住。
 当经历了那么多可怕事情的迷路小熊拳拳看到熊妈妈和妹妹汪汪的时候，他以为自己所有的麻烦都结束了。也许你能猜到，当他被熊妈妈一声低吼阻止的时候，他是什么感受。他想——噢，他多想——冲到她身边，依偎着她，感受她大大的爪子轻轻地拍着他。
 但什么都没有。很明显，熊妈妈告诉他不要再靠近的时候，她的话完全是认真的。当他看向双胞胎妹妹汪汪的时候，她捏着鼻子，很明显她不想跟他有什么关系。
-可怜的小拳拳。他一开始完全不明白。你看，在被找到的喜悦中，他忘了自己身上还带着臭鼬吉米惩罚他的那股可怕的气味，所以没有人——甚至他的妈妈和妹妹——会愿意让他靠得太近。当汪汪捏着鼻子喊"呸！"的时候，他想起来了。他低着头，乖乖地跟在妈妈和妹妹后面，小心不靠得太近。他不敢，因为每隔几步熊妈妈就会转过头来，咕哝着发出警告。
+可怜的小拳拳。他一开始完全不明白。你看，在被找到的喜悦中，他忘了自己身上还带着臭鼬吉米惩罚他的那股可怕的气味，所以没有人——甚至他的妈妈和妹妹——会愿意让他靠得太近。当汪汪捏着鼻子喊“呸！”的时候，他想起来了。他低着头，乖乖地跟在妈妈和妹妹后面，小心不靠得太近。他不敢，因为每隔几步熊妈妈就会转过头来，咕哝着发出警告。
 而这只是拳拳受到惩罚的开始。一天又一天，他跟在后面，离得远远的，但总是能看到妈妈和妹妹。你可以相信他很小心地这样做。他独自见识大千世界已经受够了。他再也不想迷路了。但只能吃熊妈妈找到的食物剩下的部分，这非常非常难受。他不知道的是，熊妈妈总是注意留下足够的一份。在这种时候，汪汪会非常开心地咂着嘴，而拳拳则坐在远处看着。
 他们睡觉的时候，拳拳必须自己蜷缩着。起初这是最难熬的。但慢慢地他习惯了。他不知道，汪汪也不知道，但熊妈妈知道，这对他是有好处的；这让他越来越自信。每天跟在后面做同样的事也在起同样的作用。他总是寻找熊妈妈和汪汪可能遗漏的东西。所以他学会了比汪汪更好地使用眼睛、鼻子和耳朵，因为她更依赖熊妈妈，就在她脚后跟后面。
 日子一天天过去，拳拳的外套上那股可怕的气味越来越淡了。拳拳已经习惯了，根本注意不到，所以他也没有意识到气味什么时候开始变淡的。最后气味淡到几乎察觉不出来了，只有在下雨或非常潮湿的日子里才能注意到。在熊妈妈允许他重新和汪汪待在一起之后很长一段时间里，她仍然在这样的日子里把他赶走。
-终于，拳拳的惩罚结束了。熊妈妈好好训了他一顿，说希望这会成为他永远不会忘记的教训。"是的，妈妈，会的，"他非常温顺地回答，他知道这确实会。然后他重新回到了原来的位置，只不过现在他不再跟在熊妈妈脚后跟后面，而是让汪汪去做，他跟在汪汪后面。虽然汪汪没有察觉，但他更喜欢这样。
+终于，拳拳的惩罚结束了。熊妈妈好好训了他一顿，说希望这会成为他永远不会忘记的教训。“是的，妈妈，会的，”他非常温顺地回答，他知道这确实会。然后他重新回到了原来的位置，只不过现在他不再跟在熊妈妈脚后跟后面，而是让汪汪去做，他跟在汪汪后面。虽然汪汪没有察觉，但他更喜欢这样。
 于是巴斯特熊的双胞胎长大了又长大，直到大家都说他们是绿森林里见过的最好的年轻熊。
 比利水貂说这些熊崽已经受到够多的关注了，应该考虑考虑别人了。也许比利是对的，虽然我猜他想的是自己。不管怎样，绿森林系列到此结束，下一本书将是笑池系列的第一本。书名将是《比利水貂》。
-
-
-

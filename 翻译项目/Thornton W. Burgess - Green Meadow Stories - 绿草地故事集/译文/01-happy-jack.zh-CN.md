@@ -31,10 +31,10 @@ Happy Jack was humming that little song as he rested for a few minutes 'way up i
 I am afraid that Happy Jack was selfish. There were more nuts than he could possibly eat in one winter, and yet he wasn't willing that his cousin, Chatterer the Red Squirrel, should have a single one. Now Chatterer is short-tempered and a great scold. Someone or something had upset him this morning, and he was scolding as fast as his tongue could go, as he came running right towards the tree in which Happy Jack was sitting. Happy Jack sat perfectly still and watched. He didn't move so much as the tip of his big gray tail. Would Chatterer go past and not see that big tree full of nuts? It looked very much as if he would, for he was so busy scolding that he wasn't paying much attention to other things.
 
 ===Chinese===
-"山核桃树上结的果——
-全都属于我！全都属于我！"
+“山核桃树上结的果——
+全都属于我！全都属于我！”
 
-快乐杰克哼着这支小曲儿，在高高的树顶上歇了几分钟，心里直嘀咕：我的仓库装不装得下这么多又大又肥的坚果呢？就在这时，他听见不远处的绿森林里传来一阵好大的骂骂咧咧声。快乐杰克不哼了，竖起耳朵听。他认得那个声音，那是他表弟的声音——红松鼠查特的声音。快乐杰克皱起了眉头。"可千万别往这边来呀。"快乐杰克嘟囔着。他本来就不喜欢表弟查特，更何况这棵树上还挂满了山核桃呢！他才不想让查特发现这个秘密。
+快乐杰克哼着这支小曲儿，在高高的树顶上歇了几分钟，心里直嘀咕：我的仓库装不装得下这么多又大又肥的坚果呢？就在这时，他听见不远处的绿森林里传来一阵好大的骂骂咧咧声。快乐杰克不哼了，竖起耳朵听。他认得那个声音，那是他表弟的声音——红松鼠查特的声音。快乐杰克皱起了眉头。“可千万别往这边来呀。”快乐杰克嘟囔着。他本来就不喜欢表弟查特，更何况这棵树上还挂满了山核桃呢！他才不想让查特发现这个秘密。
 
 说实话，快乐杰克有点儿自私。这些坚果就算他吃上一整个冬天也吃不完，可他偏偏连一颗也舍不得给表弟红松鼠查特。要知道，查特性子急，还特别爱骂人。这天早晨，不知是谁、不知是什么事惹了他，他一边朝快乐杰克坐着的那棵树跑来，一边骂个不停，舌头快得像打小鼓。快乐杰克一动不动地坐着，眼巴巴地瞧着。他连那条大灰尾巴的尾巴尖儿都不敢动一下。查特会不会一跑而过，看不见这棵挂满坚果的大树呢？看上去真有希望，因为他光顾着骂人，别的事儿压根儿没留意。
 
@@ -52,13 +52,13 @@ Happy Jack smiled as Chatterer came running under the tree without once looking 
 ===Chinese===
 查特从树下跑过，连头都没抬一下，快乐杰克偷偷笑了。他心里那个美呀，忍不住要抱一抱自己，却忘了自己手里还攥着一颗又大又肥的坚果。当然啦，坚果掉了下去。你们猜它掉到哪儿去了？嘿，说出来你都不信，它从那棵高高的大树顶上笔直地落下来，不偏不倚，正砸在红松鼠查特的脑袋上！
 
-"我的天哪！"查特大叫一声，骂声和脚步一下子全停了，他揉着被坚果砸中的脑袋，抬头找坚果是从哪儿飞来的。当然啦，他抬头正看见快乐杰克。
+“我的天哪！”查特大叫一声，骂声和脚步一下子全停了，他揉着被坚果砸中的脑袋，抬头找坚果是从哪儿飞来的。当然啦，他抬头正看见快乐杰克。
 
-"你是故意的！"查特尖叫起来，急性子噌地蹿了上来。
+“你是故意的！”查特尖叫起来，急性子噌地蹿了上来。
 
-"我不是！"快乐杰克也呛了回去。
+“我不是！”快乐杰克也呛了回去。
 
-"就是！"
+“就是！”
 
 ===Original===
 "I didn't!"
@@ -66,7 +66,7 @@ Happy Jack smiled as Chatterer came running under the tree without once looking 
 Oh, dear, oh, dear, such a sight! two little Squirrels, one in a gray suit and one in a red suit, contradicting each other and calling names! It was such a sad, sad sight, for you know they were cousins.
 
 ===Chinese===
-"就不是！"
+“就不是！”
 
 哎呀呀，哎呀呀，瞧瞧这成什么样子！两只小松鼠，一只穿灰衣裳，一只穿红衣裳，你一句我一句地顶着嘴，还互相骂了起来！这可真是让人伤心、让人伤心的场面，要知道，他们可是表兄弟呀。
 
@@ -110,13 +110,13 @@ Happy Jack grew very angry, very angry indeed. He hurried down to meet Chatterer
 ===Chinese===
 快乐杰克火冒三丈，真的是火冒三丈。他急忙冲下去拦住红松鼠查特，不让他爬树。
 
-"你给我离这棵树远点儿，它是我的！"他尖声喊。
+“你给我离这棵树远点儿，它是我的！”他尖声喊。
 
-"没这回事！这树又不是你的，我跟你一样有权利待在这儿！"查特尖声回敬，一转身溜到了树的另一边。
+“没这回事！这树又不是你的，我跟你一样有权利待在这儿！”查特尖声回敬，一转身溜到了树的另一边。
 
-"就是我的！是我先发现的！"快乐杰克大叫，"你这个贼，哼！"
+“就是我的！是我先发现的！”快乐杰克大叫，“你这个贼，哼！”
 
-"我不是！"
+“我不是！”
 
 ===Original===
 "You are!"
@@ -128,11 +128,11 @@ Happy Jack grew very angry, very angry indeed. He hurried down to meet Chatterer
 Now Happy Jack is ever so much bigger than his cousin Chatterer but he isn't as spry. So in spite of him Chatterer got past, and like a little red flash was up in the top of the tree where the big, fat nuts were. But he didn't have time to pick even one, for after him came Happy Jack so angry that Chatterer knew that he would fare badly if Happy Jack should catch him. Round and round, over and across, this way and that way, in the top of the tall hickory tree raced Chatterer the Red Squirrel with his cousin, Happy Jack the Gray Squirrel, right at his heels, and calling him everything bad to be thought of. Yes, indeed it was truly dreadful, and Peter Rabbit, who happened along just then, put his hands over his ears so as not to hear such a dreadful quarrel.
 
 ===Chinese===
-"你就是！"
+“你就是！”
 
-"你是头猪，快乐杰克！你就是一头大肥猪！"
+“你是头猪，快乐杰克！你就是一头大肥猪！”
 
-"我不是猪！这些坚果是我先发现的，我告诉你，它们是我的！"快乐杰克尖叫，气得每说一个字，尾巴就猛地一抽。他一边绕着树干追来追去，一边想法子不让查特往上爬。
+“我不是猪！这些坚果是我先发现的，我告诉你，它们是我的！”快乐杰克尖叫，气得每说一个字，尾巴就猛地一抽。他一边绕着树干追来追去，一边想法子不让查特往上爬。
 
 要知道，快乐杰克比表弟查特块头大得多，可是没有查特机灵。所以不管他怎么拦，查特还是钻了过去，像一道小小的红闪电，蹿上了挂满大肥坚果的树顶。可他连一颗都没来得及摘，因为快乐杰克紧跟着追了上来，那股怒气，查特一看就知道，要是被逮住可要吃苦头。一圈又一圈，忽上又忽下，这边追到那边，那边追到这边，在高高的山核桃树顶上，红松鼠查特在前面逃，灰松鼠快乐杰克紧跟在后头，把能想到的坏话统统骂了个遍。真的，那场面实在太可怕了，连正好路过的彼得兔都捂上了耳朵，不想听这么可怕的争吵。
 
@@ -147,8 +147,7 @@ They fit in between.
 Striped Chipmunk was sitting just inside a hollow log, studying about how he could fill up his new storehouse for the winter. Striped Chipmunk is very thrifty. He likes to play, and he is one of the merriest of all the little people who live on the Green Meadows or in the Green Forest. He lives right on the edge of both and knows everybody, and everybody knows him. Almost every morning the Merry Little Breezes of Old Mother West Wind hurry over to have a frolic with him the very first thing. But though he dearly loves to play, he never lets play interfere with work. Whatever he does, be it play or work, he does with all his might.
 
 ===Chinese===
-大橡子我最喜欢，
-小橡子我也不嫌弃——
+大橡子我最喜欢，小橡子我也不嫌弃，
 它们正好塞在缝缝里。
 
 > ——快乐杰克
@@ -175,7 +174,7 @@ So, with a flirt of his funny, little tail, he scampered out of the hollow log a
 
 花栗鼠条纹就这么说着，坐在空心木头里，盘算着怎么把那座又大又气派的新仓库填满。不一会儿，他竖起了滑稽的小耳朵。绿森林那边吵吵嚷嚷的，是怎么回事呀？花栗鼠条纹从空心木头里探出头来张望。那边一棵高高的山核桃树顶上，正闹得不可开交。花栗鼠条纹侧耳细听。他听见生气的声音，好凶好凶的声音！那是他的两位大表哥的声音——灰松鼠快乐杰克和红松鼠查特。
 
-"天哪！天哪！这两位吵得可真凶！我得过去瞧瞧，到底是为了什么。"花栗鼠条纹心想。
+“天哪！天哪！这两位吵得可真凶！我得过去瞧瞧，到底是为了什么。”花栗鼠条纹心想。
 
 于是，他滑稽的小尾巴一甩，蹦蹦跳跳地钻出空心木头，朝那棵高高的山核桃树跑去。那棵树他熟悉得很。多少多少次，他仰着头望树顶那些又大又肥的坚果，眼看着它们越长越大、越长越肥，盼着等它们熟透了，老西风妈妈能抽出空来，把它们摇下来落给他。要知道，花栗鼠条纹不大擅长爬树，所以没法像两位大表哥快乐杰克和查特那样爬上去摘坚果。
 
@@ -221,11 +220,11 @@ Happy Jack and Chatterer were out of breath. Happy Jack was puffing and blowing,
 
 快乐杰克和查特都跑得上气不接下气。快乐杰克呼哧呼哧直喘粗气，因为他块头大、身子胖，在树顶上窜来窜去，可没有他那个瘦小机灵的表弟查特那么轻松。所以快乐杰克先停了下来。他坐在高高山核桃树顶的一根枝头上，瞪着眼睛望向查特，查特正坐在大树另一边的枝头上。
 
-"没逮住我吧，机灵鬼？"查特挖苦道。
+“没逮住我吧，机灵鬼？”查特挖苦道。
 
-"你等着，等我逮住你的！我要让你后悔，后悔不该靠近我的山核桃树。"快乐杰克咬牙说。
+“你等着，等我逮住你的！我要让你后悔，后悔不该靠近我的山核桃树。”快乐杰克咬牙说。
 
-"我等着。再说，这棵树不是你的，也不是我的。"查特回了一句，还朝快乐杰克做了个鬼脸。
+“我等着。再说，这棵树不是你的，也不是我的。”查特回了一句，还朝快乐杰克做了个鬼脸。
 
 ===Original===
 Happy Jack hopped up as if he meant to begin the chase again, but he had a pain in his side from running so hard and so long, and so he sat down again. Right down in his heart Happy Jack knew that Chatterer was right, that the tree didn't belong to him any more than to his cousin. But when he thought of all those big, fat nuts with which the tall hickory tree had been loaded, greedy thoughts chased out all thoughts of right and he said to himself again, as he had said when he first saw his cousin, that Chatterer shouldn't have *one* of them. He stopped scolding long enough to steal a look at them, and then—what do you think Happy Jack did? Why, he gave such a jump of surprise that he nearly lost his balance. Not a nut was to be seen!
@@ -235,7 +234,7 @@ Happy Jack blinked. Then, he rubbed his eyes and looked again. He couldn't see a
 ===Chinese===
 快乐杰克蹦起来，好像还要接着追，可是跑了这么久、这么猛，他的肋巴骨都跑疼了，只好又坐下来。其实在内心深处，快乐杰克知道查特说得没错，这棵树不属于他，就跟不属于他表弟一样。可是一想到那棵高高的山核桃树上挂满的又大又肥的坚果，贪心的念头就把什么道理都赶跑了，他又一次对自己说——就像头一回看见表弟时说过的那样——查特一颗也别想得到。他停下嘴，偷眼朝树顶一瞧——你们猜怎么着？快乐杰克猛地一蹦，差点儿没摔个跟头。一颗坚果都看不见了！
 
-快乐杰克眨了眨眼。接着，他揉了揉眼睛，又看了一遍。哪儿都看不见一颗坚果！坚果原来长的那些壳儿还在，坚果在里面又长大又长肥，一直长到熟透，可现在每个壳儿都空了。查特瞧见快乐杰克一脸的怪相，也跟着看了起来。红松鼠查特脑子转得飞快，一下子就猜到了是怎么回事。他知道，刚才他们俩在树顶上又吵又追，准是把那些坚果全给碰了下来——反正它们本来也熟得快掉了。查特像一道小红闪电，嗖地溜下树去。快乐杰克也回过味儿来了，拼了命地往下赶，一路直喊："站住，小偷！"
+快乐杰克眨了眨眼。接着，他揉了揉眼睛，又看了一遍。哪儿都看不见一颗坚果！坚果原来长的那些壳儿还在，坚果在里面又长大又长肥，一直长到熟透，可现在每个壳儿都空了。查特瞧见快乐杰克一脸的怪相，也跟着看了起来。红松鼠查特脑子转得飞快，一下子就猜到了是怎么回事。他知道，刚才他们俩在树顶上又吵又追，准是把那些坚果全给碰了下来——反正它们本来也熟得快掉了。查特像一道小红闪电，嗖地溜下树去。快乐杰克也回过味儿来了，拼了命地往下赶，一路直喊：“站住，小偷！”
 
 ===Original===
 When he reached the ground, there was Chatterer scurrying around and poking under the fallen leaves, but he hadn't found a single nut. Happy Jack couldn't stop to quarrel any more, because you see he was afraid that Chatterer would find the biggest and fattest nuts, so he began to scurry around and hunt too. It was queer, very queer, how those nuts could have hidden so! They hunted and hunted, but no nuts were to be found. Then they stopped and stared up at the top of the tall hickory tree. Not a nut could they see. Then they stared at each other, and gradually a foolish, a very foolish look crept over each face.
@@ -251,13 +250,13 @@ Just then they heard someone laughing fit to kill himself. It was Peter Rabbit.
 ===Chinese===
 等他到了地上，查特正东奔西窜，在落叶底下翻来翻去，可一颗坚果也没找着。快乐杰克顾不上吵架了，你们想啊，他生怕查特先找到那些最大最肥的坚果，于是也东奔西跑地找了起来。真是怪了，太怪了，这些坚果怎么会藏得这么严实！他们找呀找呀，就是找不到一颗坚果。后来，他们停下来，抬头直愣愣地望着高高山核桃树的树顶。一颗坚果也看不见。接着他们又你瞪着我、我瞪着你，两张小脸上，慢慢地爬上来一副傻相，一副傻透了的傻相。
 
-"它们——它们到哪儿去了呢？"快乐杰克问，声音听起来怪怪的。
+“它们——它们到哪儿去了呢？”快乐杰克问，声音听起来怪怪的。
 
 就在这时，他们听见有人笑得都快背过气去了。那是彼得兔。
 
-"是不是你拿了我们的山核桃？"两个一起气呼呼地喊。
+“是不是你拿了我们的山核桃？”两个一起气呼呼地喊。
 
-"不是，"彼得答道，"不是，我没拿，再说了，它们本来也不是你们的！"说完他又咯咯咯笑开了，因为两位大表哥在树顶上吵架的时候，彼得亲眼看见花栗鼠条纹忙得团团转，把那些坚果一趟一趟全搬走啦。
+“不是，”彼得答道，“不是，我没拿，再说了，它们本来也不是你们的！”说完他又咯咯咯笑开了，因为两位大表哥在树顶上吵架的时候，彼得亲眼看见花栗鼠条纹忙得团团转，把那些坚果一趟一趟全搬走啦。
 
 ## V. Happy Jack Suspects Striped Chipmunk / 五、快乐杰克疑心花栗鼠条纹
 
@@ -291,13 +290,13 @@ Happy Jack was studying about this as he sat with his back against a big chestnu
 Happy Jack looked hard at Striped Chipmunk, for that sudden thought which had popped into his head when he first saw Striped Chipmunk was growing into a strong, a very strong, suspicion that Striped Chipmunk knew something about those lost hickory nuts. But Striped Chipmunk looked back at him so innocently that Happy Jack didn't know just what to think.
 
 ===Chinese===
-"喂，花栗鼠表弟！"他大喊。
+“喂，花栗鼠表弟！”他大喊。
 
-"喂，你自己也好呀！"花栗鼠条纹应道，因为正是他。
+“喂，你自己也好呀！”花栗鼠条纹应道，因为正是他。
 
-"你在下面干什么呢？"快乐杰克问。
+“你在下面干什么呢？”快乐杰克问。
 
-"找山核桃呀。"花栗鼠条纹答道，说这话的时候眼睛还闪着光，因为附近连一棵山核桃树都没有。
+“找山核桃呀。”花栗鼠条纹答道，说这话的时候眼睛还闪着光，因为附近连一棵山核桃树都没有。
 
 快乐杰克紧紧盯着花栗鼠条纹，因为头一回看见花栗鼠条纹时蹦进脑袋的那个念头，正越长越大，变成了一个强烈的、非常强烈的怀疑：花栗鼠条纹准知道那些丢失的山核桃的下落。可是花栗鼠条纹回望他的眼神那么天真无邪，快乐杰克又不知道该怎么想了。
 
@@ -318,9 +317,9 @@ When others kick their bedclothes off."
 "What are you filling your storehouse with?" asked Happy Jack, trying not to show too much interest.
 
 ===Chinese===
-"你的过冬仓库开始装了吗？"快乐杰克问。
+“你的过冬仓库开始装了吗？”快乐杰克问。
 
-"当然装啦。我可不想让霜冻杰克逮个正着，发现我的仓库空空如也。"花栗鼠条纹答道。
+“当然装啦。我可不想让霜冻杰克逮个正着，发现我的仓库空空如也。”花栗鼠条纹答道。
 
 树叶黄了、棕了、红了，
 坚果噼啪噼啪往下掉；
@@ -331,7 +330,7 @@ When others kick their bedclothes off."
 别人还在踢被子的工夫，
 我一天的活儿已经干得漂漂亮亮。
 
-"你仓库里都装些什么呀？"快乐杰克问，使劲儿装出不太感兴趣的样子。
+“你仓库里都装些什么呀？”快乐杰克问，使劲儿装出不太感兴趣的样子。
 
 ===Original===
 "Corn, nice ripe yellow corn, and seeds and acorns and chestnuts," answered Striped Chipmunk. "And now I'm looking for some big, fat hickory nuts," he added, and his bright eyes twinkled. "Have you seen any, Happy Jack?"
@@ -341,11 +340,11 @@ Happy Jack said that he hadn't seen any, and Striped Chipmunk remarked that he c
 "I believe he knows something about those nuts. I think I'll follow him and have a peep into his storehouse," he muttered.
 
 ===Chinese===
-"玉米，熟透的金黄的好玉米，还有草籽、橡子和栗子，"花栗鼠条纹答道，又补了一句，"这会儿我正想找几颗又大又肥的山核桃呢。"他那双亮眼睛闪了闪，"你见过吗，快乐杰克？"
+“玉米，熟透的金黄的好玉米，还有草籽、橡子和栗子，”花栗鼠条纹答道，又补了一句，“这会儿我正想找几颗又大又肥的山核桃呢。”他那双亮眼睛闪了闪，“你见过吗，快乐杰克？”
 
 快乐杰克说他没见过，花栗鼠条纹说不能再浪费时间闲聊了，说完一溜烟跑了。快乐杰克望着他的背影，小眉头困惑地皱成了一团。
 
-"我敢说，那些坚果的事儿他准知道点儿什么。我得跟着他，偷偷往他仓库里瞧一眼。"他嘟囔道。
+“我敢说，那些坚果的事儿他准知道点儿什么。我得跟着他，偷偷往他仓库里瞧一眼。”他嘟囔道。
 
 ## VI. Happy Jack Spies on Striped Chipmunk / 六、快乐杰克偷偷盯梢
 
@@ -382,10 +381,10 @@ Happy Jack began to suspect that Striped Chipmunk was just having fun with him. 
 ===Chinese===
 可是，盯花栗鼠条纹的梢，可不是天底下最容易的事。快乐杰克发现，这是他这辈子干过的最难的一件活儿。花栗鼠条纹那么机灵，窜来窜去那么快，你得脑袋四周都长满眼睛，才跟得住他。快乐杰克发现，他那双眼睛虽然又亮又快，也没法把这位小精灵似的表弟一直盯在眼里。每隔几分钟，他就没了影儿，然后又从最想不到的地方、以最气人的方式突然冒出来。
 
-"我这会儿在这儿，那会儿在那儿！
+“我这会儿在这儿，那会儿在那儿！
 一转眼呀哪儿都不见！
 瞧好啦，你看我这就走——
-没影儿啦！我说什么来着！"
+没影儿啦！我说什么来着！”
 
 话音刚落，花栗鼠条纹就没影儿了。好像大地裂开了一道缝，把他吞了进去。其实没有，因为两分钟后，快乐杰克就看见他沿着一段老木头蹦蹦跳跳，滑稽的小尾巴翘得高高的，神气得不得了。
 
@@ -414,8 +413,8 @@ And he *is* wide-awake. Oh, my, yes, indeed! When he is awake, and that is every
 
 花栗鼠条纹会用最尖的嗓门喊：
 
-"蹦蹦跳，跳蹦蹦，一二三！
-猜猜我一眨眼去了哪边？"
+“蹦蹦跳，跳蹦蹦，一二三！
+猜猜我一眨眼去了哪边？”
 
 说没就没了，一眨眼的工夫。你根本说不清他去了哪儿。至少快乐杰克说不清，而他的眼睛比你我的都尖。快乐杰克在盯梢，你们还记得吧。他偷偷看着花栗鼠条纹，不让花栗鼠条纹发觉。至少他自己这么以为。其实呢，人家早就知道了。花栗鼠条纹那双滴溜溜转的尖眼睛，什么都看得见。要知道，他个子那么小，必须时时刻刻警醒着，才能躲开危险呀。
 
@@ -434,14 +433,14 @@ Striped Chipmunk sang this just as if no one was anywhere near, and he was singi
 Striped Chipmunk scurried along, and now he took pains to always keep in sight. Happy Jack followed, hiding behind the trees. Pretty soon Striped Chipmunk picked up a plump acorn and put it in the pocket of his right cheek. Then he picked up another and put that in the pocket in his left cheek. Then he crowded another into each; and his face was swelled so that you would hardly have guessed that it was Striped Chipmunk if you had chanced to meet him. My, my, he was a funny sight! Happy Jack grinned again as he watched, partly because Striped Chipmunk looked so funny, and partly because he knew that if Striped Chipmunk was going to eat the acorns right away, he wouldn't stuff them into the pockets in his cheeks. But he had done this very thing, and so he must be going to take them to his storehouse.
 
 ===Chinese===
-"玉米熟了，坚果落了；
+“玉米熟了，坚果落了；
 橡子又甜又饱满。
 要不了多久，我的仓库
-就要在空树桩里装得满满。"
+就要在空树桩里装得满满。”
 
 花栗鼠条纹就这么唱着，好像附近根本没有谁，唱歌纯粹是乐呵。当然啦，快乐杰克听见了，咧开嘴直笑。
 
-"原来你的仓库在空树桩里呀，我的机灵小表弟！"快乐杰克自言自语，"要是这样，我很快就能找到它。"
+“原来你的仓库在空树桩里呀，我的机灵小表弟！”快乐杰克自言自语，“要是这样，我很快就能找到它。”
 
 花栗鼠条纹继续往前窜，这一回，他故意让自己一直待在人家看得见的地方。快乐杰克跟在后面，躲在一棵棵树后头。不一会儿，花栗鼠条纹捡起一颗饱满的橡子，塞进右边腮帮子的口袋。又捡起一颗，塞进左边腮帮子的口袋。接着又往两边各塞进一颗；他的脸鼓得老高，你要是碰巧遇见他，八成认不出那就是花栗鼠条纹。哎呀呀，那模样真是滑稽透了！快乐杰克看着看着又咧嘴笑了，一半是因为花栗鼠条纹的样子实在好笑，一半是因为他心里有数：花栗鼠条纹要是打算马上就吃，才不会把橡子塞进腮帮子的口袋里呢。可他偏偏这么干了，所以他准是要把橡子搬回仓库去。
 
@@ -453,7 +452,7 @@ Off scampered Striped Chipmunk, and after him stole Happy Jack, his eyes shining
 ===Chinese===
 花栗鼠条纹一溜烟跑了，快乐杰克悄悄跟上，眼睛里闪着兴奋的光。不一会儿，他看见一个老树桩，看上去里面准是空的。快乐杰克小心地把自己藏好，一边看，一边咧着嘴笑个不停。花栗鼠条纹爬上老树桩，左瞧瞧，右看看，好像在确认没有谁盯着自己，然后滑稽的小尾巴一甩，一头钻进一个小小的圆门口。他进去了好半天，才忽然又冒出头来，左瞧瞧，右看看，然后顺着来时的方向一溜烟跑了。快乐杰克没有跟上去。他一直等到确信花栗鼠条纹已经走得看不见、听不着了，才朝那个老树桩走去。
 
-"千真万确，这是他的仓库。"快乐杰克说。
+“千真万确，这是他的仓库。”快乐杰克说。
 
 ## VIII. Happy Jack Turns Burglar / 八、快乐杰克当上了小偷
 
@@ -477,7 +476,7 @@ First he looked this way, and then he looked that way, to be sure that no one sa
 
 松鼠快乐杰克站在那个老树桩前面——他亲眼看见花栗鼠条纹腮帮子的口袋装满橡子钻了进去，出来的时候，腮帮子的口袋空空如也。
 
-"千真万确是他的仓库，现在我要弄个明白，那些又大又肥的山核桃，是不是都叫他得了去。"快乐杰克嘀咕道。
+“千真万确是他的仓库，现在我要弄个明白，那些又大又肥的山核桃，是不是都叫他得了去。”快乐杰克嘀咕道。
 
 他先朝这边看看，又朝那边看看，确信没有谁瞧见自己，因为他打算干的事是件非常糟糕的事，他自己也知道。快乐杰克要当小偷啦。小偷嘛，你们知道，就是闯进别人的屋子或者谷仓去偷东西，这是非常非常糟糕的事。可松鼠快乐杰克打算干的偏偏就是这个。他要钻进那个老树桩，要是那些又大又肥的山核桃在里面——他确信一定在——他就要把它们拿走。他拼命让自己相信，这不算偷。他在那棵高高山核桃树的树顶上守着那些坚果守了那么久，久得他都以为那些坚果是他自己的了。当然不是，可他就这么让自己相信了。
 
@@ -497,7 +496,7 @@ What a sight! There was corn! and there were chestnuts and acorns! and there wer
 
 好一副景象呀！那儿有玉米！还有栗子和橡子！还有几颗山核桃，虽然看起来没有快乐杰克要找的那些那么大、那么肥！快乐杰克一边看，一边心里嘿嘿直乐，那是一种坏坏的、贪心的笑。就在这时，出事了。
 
-"哎哟！哎哟！住手！放开我！"快乐杰克大叫。
+“哎哟！哎哟！住手！放开我！”快乐杰克大叫。
 
 ## IX. Happy Jack Squirrel's Sad Mistake / 九、快乐杰克的伤心错误
 
@@ -517,7 +516,7 @@ But Happy Jack had been careless. When he had made the doorway big enough for hi
 
 > ——快乐杰克
 
-"放开我！放开我！"快乐杰克大喊，一边倒退着从空树桩里往外拽，比他钻进去时快多了，快得太多了。你们能猜到为什么吗？我来告诉你们。那是因为，有人正往外拖他。没错，松鼠快乐杰克正被他那条毛蓬蓬的大尾巴拖出来呢。
+“放开我！放开我！”快乐杰克大喊，一边倒退着从空树桩里往外退，比他钻进去时快多了，快得太多了。你们能猜到为什么吗？我来告诉你们。那是因为，有人正往外拖他。没错，松鼠快乐杰克正被他那条毛蓬蓬的大尾巴拖出来呢。
 
 快乐杰克吓得不轻，倒没什么伤。当然啦，尾巴被人拽着，说什么也不舒服，可要不是事出突然，要不是他看不见是谁在拽，快乐杰克本不至于这么在意。再说了，快乐杰克心里头也一点儿都不好受。为什么呢？唉，因为他正在干一件糟糕的事，而且他明明白白知道那是件糟糕的事。他闯进了别人家的仓库，想来偷东西。他确信这是花栗鼠条纹的仓库，可他不愿对自己承认他这是要偷——真的要偷。但是从头到尾，在他内心最深处，他知道，只要他拿了那些山核桃里的任何一颗，那就是偷。
 
@@ -537,13 +536,13 @@ Happy Jack backed away hurriedly, for though he is much bigger than Chatterer, h
 ===Chinese===
 于是快乐杰克拼命往洞外倒退，一出来就来了个急转身。当然，他以为自己面对的会是一只气坏了的小花栗鼠。可他错了。不，才不是呢。迎面撞上的，是他另一位表弟气呼呼的脸——红松鼠查特。查特呀，真的气坏了！哎呀呀，查特气成什么样子！他一时都说不出话来，因为气都把他呛住了。等他终于能出声了，你听听那条舌头，跑得比风还快！
 
-"你这个贼！你这个强盗！你在我仓库里干什么？"他尖叫。
+“你这个贼！你这个强盗！你在我仓库里干什么？”他尖叫。
 
 快乐杰克慌忙后退，因为虽然他比查特大得多，可他对查特那口尖牙总是敬着几分，何况查特发起大火来，打起架可不是好惹的。
 
-"我——我不知道这是你的仓库。"快乐杰克说，一边退得更远了。
+“我——我不知道这是你的仓库。”快乐杰克说，一边退得更远了。
 
-"知不知道都一样，反正你就是个贼！"查特尖叫着朝快乐杰克扑过去。你们猜快乐杰克怎么办？嘿，他掉转头就跑，查特紧追在后头，扯着嗓子直喊："贼！强盗！胆小鬼！"整个绿森林都听得见。
+“知不知道都一样，反正你就是个贼！”查特尖叫着朝快乐杰克扑过去。你们猜快乐杰克怎么办？嘿，他掉转头就跑，查特紧追在后头，扯着嗓子直喊：“贼！强盗！胆小鬼！”整个绿森林都听得见。
 
 ## X. Striped Chipmunk's Happy Thought / 十、花栗鼠条纹的好主意
 
@@ -567,7 +566,7 @@ You see, Striped Chipmunk had known all the time that Happy Jack was spying on h
 
 > ——快乐杰克
 
-花栗鼠条纹坐在一根长满青苔的老木头上，笑得肚子都疼了。"哈哈哈！呵呵呵！哎哟！哎哟！呵呵呵呵呵！"花栗鼠条纹抱着肚子笑。绿森林那边，还传来红松鼠查特追赶大表哥快乐杰克的喊声："贼！强盗！"每听见一声，花栗鼠条纹就笑得更厉害。
+花栗鼠条纹坐在一根长满青苔的老木头上，笑得肚子都疼了。“哈哈哈！呵呵呵！哎哟！哎哟！呵呵呵呵呵！”花栗鼠条纹抱着肚子笑。绿森林那边，还传来红松鼠查特追赶大表哥快乐杰克的喊声：“贼！强盗！”每听见一声，花栗鼠条纹就笑得更厉害。
 
 原来呀，花栗鼠条纹从头到尾都知道快乐杰克在盯自己的梢，他一会儿突然没影儿、一会儿又冒出来，逗得快乐杰克晕头转向，别提多开心了。他知道快乐杰克跟着自己，是想打听他的仓库在哪儿。于是花栗鼠条纹想起了红松鼠查特的仓库。他往腮帮子的口袋里装满橡子，径直跑到查特的仓库，把橡子存了进去，他知道快乐杰克会跟上来，会以为那就是他的仓库。事情呢，果然就是这样。
 
@@ -584,16 +583,16 @@ Into mischief surely get."
 "Here it is almost Thanksgiving and—" Striped Chipmunk stopped and scratched his head, while a funny little pleased look crept into his face. "I wonder if Happy Jack and Chatterer would come to a Thanksgiving dinner," he muttered. "I believe I'll ask them just for fun."
 
 ===Chinese===
-接着，花栗鼠条纹藏到一个能把这一切都看得清清楚楚的地方。他看见快乐杰克四下里张望，确认附近没有谁，然后把查特仓库的小圆门撕扯开，一直撕到能让自己挤进去的大小。他看见查特赶了过来，勃然大怒，拽着快乐杰克的尾巴把他拖了出来。真的，他不得不紧紧捂住嘴，才没笑出声来。后来快乐杰克掉头就跑，查特在后面追，扯着嗓子喊"贼"呀"强盗"呀，这更让花栗鼠条纹乐坏了，因为他知道，查特自己就是绿森林里顶顶大的贼之一。于是他就坐在那根长满青苔的老木头上，笑呀，笑呀，笑个没完。
+接着，花栗鼠条纹藏到一个能把这一切都看得清清楚楚的地方。他看见快乐杰克四下里张望，确认附近没有谁，然后把查特仓库的小圆门撕扯开，一直撕到能让自己挤进去的大小。他看见查特赶了过来，勃然大怒，拽着快乐杰克的尾巴把他拖了出来。真的，他不得不紧紧捂住嘴，才没笑出声来。后来快乐杰克掉头就跑，查特在后面追，扯着嗓子喊“贼”呀“强盗”呀，这更让花栗鼠条纹乐坏了，因为他知道，查特自己就是绿森林里顶顶大的贼之一。于是他就坐在那根长满青苔的老木头上，笑呀，笑呀，笑个没完。
 
-最后，花栗鼠条纹擦掉笑出来的眼泪，一蹦而起。"哎呀呀，这可不行！"他说。
+最后，花栗鼠条纹擦掉笑出来的眼泪，一蹦而起。“哎呀呀，这可不行！”他说。
 
 闲着的手脚呀，
 从来装不满一座仓库；
 反倒像人家说的，
 一准儿要闯祸捣蛋去。
 
-"眼瞅着感恩节就要到了，可是——"花栗鼠条纹忽然停住，挠了挠脑袋，脸上悄悄爬上来一丝得意的怪笑。"不知道快乐杰克和查特肯不肯来吃感恩节大餐呢，"他嘟囔道，"我想我就问问看，图个乐子。"
+“眼瞅着感恩节就要到了，可是——”花栗鼠条纹忽然停住，挠了挠脑袋，脸上悄悄爬上来一丝得意的怪笑。“不知道快乐杰克和查特肯不肯来吃感恩节大餐呢，”他嘟囔道，“我想我就问问看，图个乐子。”
 
 ===Original===
 Then Striped Chipmunk hurried home full of his new idea and chuckled as he planned his Thanksgiving dinner. Of course he couldn't have it at his own house. That wouldn't do at all. In the first place, the doorway would be altogether too small for Happy Jack. Anyway, his home was a secret, his very own secret, and he didn't propose to let Happy Jack and Chatterer know where it was, even for a Thanksgiving dinner. Then he thought of the big, smooth, mossy log he had been sitting on that very morning.
@@ -603,7 +602,7 @@ Then Striped Chipmunk hurried home full of his new idea and chuckled as he plann
 ===Chinese===
 于是，花栗鼠条纹揣着他的新主意急急忙忙往家赶，一边盘算感恩节大餐，一边偷着乐。当然啦，大餐不能摆在自己家里。那可万万不行。首先，门口对快乐杰克来说实在太小了。再说，他的家是个秘密，是他自己的小秘密，哪怕为了感恩节大餐，他也不打算让快乐杰克和查特知道家在哪儿。这时，他想到了那天早上自己一直坐着的那根又大又光滑、长满青苔的老木头。
 
-"就是这儿啦！"花栗鼠条纹喊了起来，一溜烟跑去寻找松鼠快乐杰克和红松鼠查特，请他们来吃感恩节大餐。
+“就是这儿啦！”花栗鼠条纹喊了起来，一溜烟跑去寻找松鼠快乐杰克和红松鼠查特，请他们来吃感恩节大餐。
 
 ## XI. Striped Chipmunk's Thanksgiving Dinner / 十一、花栗鼠条纹的感恩节大餐
 
@@ -638,7 +637,7 @@ I'll sing a glad Thanksgiving song."
 
 花栗鼠条纹在他的秘密仓库和那根光滑的青苔老木头之间来来回回、来来回回地奔忙。他知道快乐杰克和查特胃口都不小，他要把好吃的备得足足的才放心。他一边跑，一边唱起一支小歌。
 
-"感恩节一年只有一回，
+“感恩节一年只有一回，
 它一来就把欢乐带回。
 瞧我今天的小仓库里，
 藏着堆成山的好东西。
@@ -647,7 +646,7 @@ I'll sing a glad Thanksgiving song."
 如今吃穿用样样富余，
 不担心来也不着急。
 一整天心里都亮堂堂，
-我要唱一支快乐的感恩歌。"
+我要唱一支快乐的感恩歌。”
 
 ===Original===
 Promptly at the dinner hour Happy Jack appeared coming from one direction, and Chatterer the Red Squirrel coming from another direction. They didn't see each other until just as they reached Striped Chipmunk's smooth, mossy log. Then they stopped and scowled. Striped Chipmunk pretended not to notice anything wrong and bustled about, talking all the time as if his guests were the best of friends.
@@ -661,7 +660,7 @@ On the smooth, mossy log was a great pile of shining yellow corn. There was anot
 
 光滑的青苔老木头上，堆着亮闪闪的金黄色玉米，堆得高高的。另一堆是饱满的熟橡子，还有三小堆干干净净的棕色草籽。可让快乐杰克的眼睛挪不开的，是正中间那样东西——一大堆又大又肥的山核桃，堆得像座小山。面对眼前摊开的这么多好东西，谁还气得起来、横得起来呢？反正快乐杰克和他的表弟红松鼠查特是气不起来了。他们不由自主地笑了起来，等花栗鼠条纹招呼他们坐下随便吃，他们就坐下了。不出三分钟，他们就忙着吃呀吃，把吵架的事儿忘得一干二净，又说又笑，亲热得就像最要好的朋友。
 
-"这可真是一场家庭聚会，对不对？"花栗鼠条纹说，要知道，他们都是表亲呀。
+“这可真是一场家庭聚会，对不对？”花栗鼠条纹说，要知道，他们都是表亲呀。
 
 ===Original===
 Whitefoot the Wood Mouse happened along, and Striped Chipmunk insisted that he should join the party. Later Sammy Jay came along, and nothing would excuse him from sharing in the feast, too. When everybody had eaten and eaten until they couldn't hold another thing, and it was time to think of going home, Striped Chipmunk insisted that Happy Jack and Chatterer should divide between them the big, fat hickory nuts that were left, and they did without once quarreling about it.
@@ -674,8 +673,8 @@ said Striped Chipmunk to himself as he watched his guests depart.
 ===Chinese===
 林鼠白脚丫恰好路过，花栗鼠条纹非要他也来参加聚会不可。后来松鸦萨米也来了，说什么也不许他不吃这顿大餐。等大家吃了又吃、实在一口也塞不下了，该想着回家了，花栗鼠条纹又坚持让快乐杰克和查特把剩下的又大又肥的山核桃平分了，两个人果真一分，一回架也没吵。
 
-"感恩节一年只有一回，
-它一来就把欢乐带回。"
+“感恩节一年只有一回，
+它一来就把欢乐带回。”
 
 花栗鼠条纹望着客人们走远，心里美滋滋地想。
 
@@ -721,19 +720,19 @@ Then he laughed again as he thought how Striped Chipmunk must have enjoyed seein
 Happy Jack grinned as he answered:
 
 ===Chinese===
-"那些坚果，肯定够我们大家分的，要不是我那么贪心，说不定人人都有份。可现在呢，我只有花栗鼠条纹分给我的这些，查特也只有花栗鼠条纹分给他的那些。剩下的，一定是叫我那个穿条纹外套的机灵小表弟得了去，我想呀，这是他应得的。"
+“那些坚果，肯定够我们大家分的，要不是我那么贪心，说不定人人都有份。可现在呢，我只有花栗鼠条纹分给我的这些，查特也只有花栗鼠条纹分给他的那些。剩下的，一定是叫我那个穿条纹外套的机灵小表弟得了去，我想呀，这是他应得的。”
 
 接着，快乐杰克忽然醒悟过来，花栗鼠条纹是怎么耍了他、让他把查特的仓库当成了自己的仓库，快乐杰克笑了起来。越想越好笑，越笑越厉害。
 
-"这笑话真是出在我自己身上！"他大声说，"笑话出在我自己身上，活该！往后我要管好自己的事。要是我找山核桃花的工夫有找花栗鼠条纹仓库的一半，这会儿我过冬早就齐备了，查特也没法骂我是贼了。"
+“这笑话真是出在我自己身上！”他大声说，“笑话出在我自己身上，活该！往后我要管好自己的事。要是我找山核桃花的工夫有找花栗鼠条纹仓库的一半，这会儿我过冬早就齐备了，查特也没法骂我是贼了。”
 
 想到花栗鼠条纹看着他被人拽着尾巴从查特仓库里拖出来，该有多乐呵，他又笑了起来。
 
-"笑什么呢？"浣熊博比问，他正好这时候路过。
+“笑什么呢？”浣熊博比问，他正好这时候路过。
 
-"我刚学了一课。"快乐杰克答道。
+“我刚学了一课。”快乐杰克答道。
 
-"什么课呀？"博比问。
+“什么课呀？”博比问。
 
 快乐杰克咧嘴一笑，答道：
 
@@ -746,12 +745,12 @@ One's very apt to lose the things that one has had before."
 "Pooh!" said Bobby Coon. "Have you just found that out? I learned that a long time ago."
 
 ===Chinese===
-"我发现贪心呀，从来、从来没有好报。
+“我发现贪心呀，从来、从来没有好报。
 它让人又凶又丑，还把朋友统统吓跑。
 谁要是光顾自己、总嫌不够，
-那他原先有的东西，多半也保不着。"
+那他原先有的东西，多半也保不着。”
 
-"嚯！"浣熊博比说，"这你才刚知道呀？我早就明白了。"
+“嚯！”浣熊博比说，“这你才刚知道呀？我早就明白了。”
 
 ## XIII. Happy Jack Gets a Warning / 十三、快乐杰克得到警告
 
@@ -791,7 +790,7 @@ But no good comes of worrying. No, sir, not a bit of good comes of worrying, and
 
 可是发愁没有用。真的，发愁半点儿用也没有，这个道理快乐杰克懂。
 
-"我能做的，就是多留神、别大意。"他说着，把一颗坚果壳丢下去，正砸在狐狸雷迪的脑袋上——雷迪恰好从快乐杰克坐着的那棵树下经过。雷迪抬起头，气呼呼地龇出了牙。快乐杰克哈哈大笑，从树顶上一路窜走，跑到绿森林的另一头去了，那儿他藏着几处顶顶机密的坚果仓库。
+“我能做的，就是多留神、别大意。”他说着，把一颗坚果壳丢下去，正砸在狐狸雷迪的脑袋上——雷迪恰好从快乐杰克坐着的那棵树下经过。雷迪抬起头，气呼呼地龇出了牙。快乐杰克哈哈大笑，从树顶上一路窜走，跑到绿森林的另一头去了，那儿他藏着几处顶顶机密的坚果仓库。
 
 ===Original===
 He was gone most of the day, and when he started back home he was in the best of spirits, for his stores had not been found by anyone else. He was in such good spirits that for once he quite forgot Shadow the Weasel. He was just going to pop into his doorway without first looking inside, a very foolish thing to do, when he heard someone calling him. He turned to see Tommy Tit the Chickadee hurrying towards him, and it was very clear that Tommy was greatly excited.
@@ -809,13 +808,13 @@ That was good advice, but it was too late. Even as Tommy Tit spoke, a sharp face
 ===Chinese===
 他去了大半天，动身回家的时候，心里高兴极了，因为他藏的坚果谁也没发现。他高兴得过了头，这回居然把黄鼠狼影子忘了个干净。他正要一头钻进自家门口，连里头看都不看一眼——这可是件傻透了的傻事——忽然听见有谁在叫他。他回头一看，是山雀汤米·蒂特急匆匆朝他赶来，明摆着，汤米激动得不得了。
 
-"喂，汤米·蒂特！你怎么啦？"快乐杰克喊道。
+“喂，汤米·蒂特！你怎么啦？”快乐杰克喊道。
 
-"别进去，快乐杰克！"汤米·蒂特大叫，"黄鼠狼影子在里头等你呢！"
+“别进去，快乐杰克！”汤米·蒂特大叫，“黄鼠狼影子在里头等你呢！”
 
-快乐杰克的脸唰地白了。"你——你确定？"他倒抽一口冷气。
+快乐杰克的脸唰地白了。“你——你确定？”他倒抽一口冷气。
 
-汤米·蒂特点头点得脑袋都快掉了。"我亲眼看见他进去的，他一直没出来，我一直在盯梢，"他说，"趁他还不知道你在附近，快走吧。"
+汤米·蒂特点头点得脑袋都快掉了。“我亲眼看见他进去的，他一直没出来，我一直在盯梢，”他说，“趁他还不知道你在附近，快走吧。”
 
 这是个好主意，可是太晚了。汤米·蒂特话音未落，一张尖尖的脸已经从快乐杰克的家门口探了出来，一双眼睛又红又凶。那是黄鼠狼影子的脸。
 
@@ -834,9 +833,10 @@ It isn't cowardly to run away when it is quite useless to stay and fight. So it 
 And so the very instant he saw the cruel face of Shadow with its fierce red eyes glaring at him from his own doorway, Happy Jack turned tail and ran. Yes, sir, that is just what he did, and it was the wisest thing he could have done. He hoped with a mighty hope that Shadow would not follow him, but he hoped in vain. Shadow had made up his mind to dine on Squirrel, and he didn't propose to see his dinner run away without trying to catch it. So the instant Happy Jack started, Shadow started after him, stopping only long enough to snarl an ugly threat at Tommy Tit the Chickadee, because Tommy had warned Happy Jack that Shadow was waiting for him.
 
 ===Chinese===
-该留下战斗时逃跑，是胆小鬼；
-可知道什么时候该拼命跑的人，
-是个聪明人。
+该留下战斗时逃跑，
+才算是胆小鬼；
+但知道何时该拼命奔逃，
+那可是个聪明人。
 
 > ——快乐杰克
 
@@ -880,8 +880,7 @@ You see, it was this way: Happy Jack had run and run and run and tried every tri
 
 ===Chinese===
 谁的一句暖心话，
-让希望顶替了害怕，
-谁就是有福的。
+让希望顶替了害怕，谁就是有福的。
 
 > ——快乐杰克
 
@@ -889,7 +888,7 @@ You see, it was this way: Happy Jack had run and run and run and tried every tri
 
 事情是这样的：快乐杰克跑呀跑呀跑，把自己会的法子全使出来想甩掉黄鼠狼影子，可全都白搭。最后他喘得说不出话、累得迈不开腿，觉得再也跑不动了。他刚拿定主意，就在原地等着影子，拼尽全力打上一仗，哪怕毫无指望，就在这时，他听见汤米·蒂特激动万分地喊他。
 
-"嘀，嘀，山雀雀！快来呀，快乐杰克！快来呀！"汤米·蒂特喊道。
+“嘀，嘀，山雀雀！快来呀，快乐杰克！快来呀！”汤米·蒂特喊道。
 
 ===Original===
 A wee bit of hope sprang up in Happy Jack's heart. He couldn't imagine what possible help Tommy Tit could be, but he would go see. So taking a long breath he started on as fast as he could in the direction of Tommy's voice. He couldn't run very fast, because, you know, he was so tired, but he did the best he could. Presently he saw Tommy just ahead of him flying about in great excitement.
@@ -903,11 +902,11 @@ For just a second Happy Jack didn't know what he meant. Then he saw Farmer Brown
 ===Chinese===
 一丁点儿希望从快乐杰克心里冒了出来。他想不出汤米·蒂特能帮上什么忙，可他要去看看。于是他深深吸了一口气，朝着汤米声音的方向，能跑多快就跑多快。他跑不快了，要知道，他实在太累了，可他还是拼了命。不一会儿，他看见汤米就在前头，激动得飞来飞去。
 
-"嘀，嘀，嘀，他在那儿！去找他！去找他呀，快乐杰克！快！快呀！嘀，嘀，嘀，哎呀，快点儿呀！"汤米·蒂特喊道。
+“嘀，嘀，嘀，他在那儿！去找他！去找他呀，快乐杰克！快！快呀！嘀，嘀，嘀，哎呀，快点儿呀！”汤米·蒂特喊道。
 
 有一秒钟，快乐杰克没听懂他什么意思。接着他看见了布朗农夫家的男孩，男孩正望着汤米·蒂特，好像弄不明白这个小家伙激动个什么劲儿。
 
-"去找他！去找他！"汤米喊道，"他不会伤害你，也不许黄鼠狼影子伤害你！瞧我！瞧我！嘀，嘀，瞧我！"说着，汤米·蒂特一飞，稳稳落在了布朗农夫家的男孩的手上，要知道，他和布朗农夫家的男孩是顶要好的朋友。
+“去找他！去找他！”汤米喊道，“他不会伤害你，也不许黄鼠狼影子伤害你！瞧我！瞧我！嘀，嘀，瞧我！”说着，汤米·蒂特一飞，稳稳落在了布朗农夫家的男孩的手上，要知道，他和布朗农夫家的男孩是顶要好的朋友。
 
 ===Original===
 Happy Jack hesitated. He knew that Farmer Brown's boy had tried to make friends with him, and every day since the ice and snow had come had put out nuts and corn for him, but he couldn't quite forget the old fear of him. He couldn't quite trust him. So now he hesitated. Then he looked back. Shadow the Weasel was only a few jumps behind him, and his little eyes glowed red and savage. Farmer Brown's boy might not hurt him, but Shadow certainly would. Shadow would kill him. Happy Jack made up his mind, and with a little gasp raced madly across the snow straight to Farmer Brown's boy and ran right up to his shoulder.
@@ -927,7 +926,7 @@ Now who really saved Happy Jack—Tommy Tit or Farmer Brown's boy?
 
 布朗农夫家的男孩轻轻的、柔柔的对快乐杰克说着话，把他送到最近的一棵树上。等快乐杰克稳稳当当上了树，他就走到石墙跟前，想把黄鼠狼影子撵出来。他搬开石头，一块又一块，影子终于蹿了出来，布朗农夫家的男孩一路追他，一直追进绿森林深处。
 
-"嘀，嘀，嘀，我说什么来着？"汤米·蒂特乐颠颠地喊道，飞到快乐杰克坐的地方。
+“嘀，嘀，嘀，我说什么来着？”汤米·蒂特乐颠颠地喊道，飞到快乐杰克坐的地方。
 
 那么，到底是谁救了快乐杰克——是汤米·蒂特，还是布朗农夫家的男孩？
 
@@ -955,7 +954,7 @@ Farmer Brown's boy would talk to him in the nicest way and tell him that he love
 
 不信去问松鼠快乐杰克。他知道。他知道，因为他亲身验证过了。这一切要从布朗农夫家的男孩把他从黄鼠狼影子手里救下来说起。也许我该说，是布朗农夫家的男孩和汤米·蒂特救了他，因为要不是汤米，快乐杰克压根儿想不到要往布朗农夫家的男孩那儿跑。打那以后，快乐杰克和布朗农夫家的男孩自然成了顶要好的朋友。布朗农夫家的男孩天天到绿森林来看快乐杰克，口袋里总装着顶好吃顶好吃的坚果。起初，快乐杰克还有点儿害羞。他没能完全摆脱那个怕了这么久的旧念头。可一想起布朗农夫家的男孩救过他的命，他又臊得慌，于是就走上去，把坚果接过来。
 
-布朗农夫家的男孩会用顶温柔的话跟他聊，告诉他男孩喜欢他，告诉他天底下没什么可怕的，一点儿可怕的都没有。没过多久，快乐杰克开始有点儿喜欢布朗农夫家的男孩了。他没办法呀。谁对他这么和气、这么温柔，他就是忍不住要喜欢。而一旦他开始有点儿喜欢，又在自己心里确信布朗农夫家的男孩也有点儿喜欢他，他就发现，爱加上爱会生出更多的爱，没多久，他就深深地喜欢上布朗农夫家的男孩了，喜欢得他几乎都嫉妒汤米·蒂特了——汤米做布朗农夫家男孩的朋友可有些日子了。到后来，快乐杰克天天盼着布朗农夫家的男孩来看他，一听见他的口哨声，就赶紧跑去迎接。有几位嘴损的说，那不过是因为男孩口袋里准有坚果和玉米，可根本不是那么回事。
+布朗农夫家的男孩会用顶温柔的话跟他聊，告诉他自己喜欢他，告诉他天底下没什么可怕的，一点儿可怕的都没有。没过多久，快乐杰克开始有点儿喜欢布朗农夫家的男孩了。他没办法呀。谁对他这么和气、这么温柔，他就是忍不住要喜欢。而一旦他开始有点儿喜欢，又在自己心里确信布朗农夫家的男孩也有点儿喜欢他，他就发现，爱加上爱会生出更多的爱，没多久，他就深深地喜欢上布朗农夫家的男孩了，喜欢得他几乎都嫉妒汤米·蒂特了——汤米做布朗农夫家男孩的朋友可有些日子了。到后来，快乐杰克天天盼着布朗农夫家的男孩来看他，一听见他的口哨声，就赶紧跑去迎接。有几位嘴损的说，那不过是因为男孩口袋里准有坚果和玉米，可根本不是那么回事。
 
 ===Original===
 At last there came a day when he missed that cheery whistle. He waited and waited. At last he went clear to the edge of the Green Forest, but there was no whistle and no sign of Farmer Brown's boy. It was the same way the next day and the next. Happy Jack forgot to frisk about the way he usually does. He lost his appetite. He just sat around and moped.
@@ -979,17 +978,17 @@ When Tommy Tit the Chickadee came to call, as he did every day, Happy Jack found
 
 山雀汤米·蒂特像每天一样来串门，快乐杰克发现汤米也着急呢。汤米上布朗农夫家的院子跑了好几趟，也没看见布朗农夫家的男孩。
 
-"我想他准是出门了。"汤米说。
+“我想他准是出门了。”汤米说。
 
-"他要走，也会先到这儿来道个别的。"快乐杰克答道。
+“他要走，也会先到这儿来道个别的。”快乐杰克答道。
 
-"你——你不至于觉得他出了什么事吧？"汤米问。
+“你——你不至于觉得他出了什么事吧？”汤米问。
 
-"我不知道。我不知道该怎么想。"快乐杰克闷闷地答，"你知道吗，汤米，我已经很喜欢布朗农夫家的男孩了。"
+“我不知道。我不知道该怎么想。”快乐杰克闷闷地答，“你知道吗，汤米，我已经很喜欢布朗农夫家的男孩了。”
 
-"那当然。嘀，嘀，嘀，当然啦。真正了解他的人，没有不喜欢他的。我一直说，他是我们顶好的朋友，可好像没有谁肯信。你自己明白了，我真高兴。这样吧，我上他家再去转一圈看看。"汤米不等回答，扑扇着小翅膀，能飞多快就飞多快地去了。
+“那当然。嘀，嘀，嘀，当然啦。真正了解他的人，没有不喜欢他的。我一直说，他是我们顶好的朋友，可好像没有谁肯信。你自己明白了，我真高兴。这样吧，我上他家再去转一圈看看。”汤米不等回答，扑扇着小翅膀，能飞多快就飞多快地去了。
 
-"但愿，我真心但愿，他没出什么事。"快乐杰克嘟囔着，一边假装找埋起来的坚果，一边等汤米·蒂特回来——他说的"他"，指的是布朗农夫家的男孩。
+“但愿，我真心但愿，他没出什么事。”快乐杰克嘟囔着，一边假装找埋起来的坚果，一边等汤米·蒂特回来——他说的“他”，指的是布朗农夫家的男孩。
 
 ## XVII. Tommy Tit Brings News / 十七、汤米·蒂特带来消息
 
@@ -1031,23 +1030,23 @@ Happy Jack grew very sober. "What makes you think so?" he demanded.
 "All right, only please hurry," replied Happy Jack, and tried to look patient even if he wasn't.
 
 ===Chinese===
-"打听着什么了吗？"汤米还没来得及开口，快乐杰克就急着问。
+“打听着什么了吗？”汤米还没来得及开口，快乐杰克就急着问。
 
-汤米点点头。"他在家！"他喘着气说，一路赶得太急，气都喘不匀了。
+汤米点点头。“他在家！”他喘着气说，一路赶得太急，气都喘不匀了。
 
-"在哪儿？"快乐杰克简直是喊出来的。
+“在哪儿？”快乐杰克简直是喊出来的。
 
-"就在那边的屋子里。"汤米·蒂特答道。
+“就在那边的屋子里。”汤米·蒂特答道。
 
-"那他没走！跟我说的没错吧，他没走！"快乐杰克喊道，心里一块石头落了地，高兴得又蹦又跳，结果差点儿从树上栽下去。
+“那他没走！跟我说的没错吧，他没走！”快乐杰克喊道，心里一块石头落了地，高兴得又蹦又跳，结果差点儿从树上栽下去。
 
-"是啊，"汤米答道，"他没走，可我觉得他身上有点儿不对劲。"
+“是啊，”汤米答道，“他没走，可我觉得他身上有点儿不对劲。”
 
-快乐杰克的脸一下子沉了下来。"你怎么会这么想？"他追问。
+快乐杰克的脸一下子沉了下来。“你怎么会这么想？”他追问。
 
-"你让我喘口气，我就一五一十全告诉你。"汤米·蒂特回了一句。
+“你让我喘口气，我就一五一十全告诉你。”汤米·蒂特回了一句。
 
-"好吧，只是请快一点儿。"快乐杰克答道，明明等不及，还努力装出耐心的样子。
+“好吧，只是请快一点儿。”快乐杰克答道，明明等不及，还努力装出耐心的样子。
 
 ===Original===
 Tommy Tit smoothed out some rumpled feathers and was most provokingly slow about it. "When I left here," he began at last, "I flew straight up to Farmer Brown's house, as I said I would. I flew all around it, but all I saw was that horrid Black Pussy on the back doorsteps, and she looked at me so hungrily that she made me dreadfully uncomfortable. I don't see what Farmer Brown keeps her about for, anyway."
@@ -1059,13 +1058,13 @@ Tommy Tit smoothed out some rumpled feathers and was most provokingly slow about
 "Never mind him, go on!" cried Happy Jack impatiently.
 
 ===Chinese===
-汤米·蒂特理了理乱糟糟的羽毛，理得那叫一个磨蹭，气死人。"我离开这儿以后，"他终于开了腔，"就照说好的，径直飞到布朗农夫家去了。我绕着房子飞了一大圈，只看见那只讨厌的黑猫普西蹲在后门台阶上，她盯着我看的那副馋样儿，让我浑身不自在。我真不明白，布朗农夫养着她干什么。"
+汤米·蒂特理了理乱糟糟的羽毛，理得那叫一个磨蹭，气死人。“我离开这儿以后，”他终于开了腔，“就照说好的，径直飞到布朗农夫家去了。我绕着房子飞了一大圈，只看见那只讨厌的黑猫普西蹲在后门台阶上，她盯着我看的那副馋样儿，让我浑身不自在。我真不明白，布朗农夫养着她干什么。”
 
-"别管她了，快说！"快乐杰克打断他。
+“别管她了，快说！”快乐杰克打断他。
 
-"后来我又绕着谷仓飞了一圈，那儿除了那个丑八怪小暴发户——英国麻雀小霸王，谁也没有，他还非要马上跟我干一架不可。"汤米看上去气鼓鼓的。
+“后来我又绕着谷仓飞了一圈，那儿除了那个丑八怪小暴发户——英国麻雀小霸王，谁也没有，他还非要马上跟我干一架不可。”汤米看上去气鼓鼓的。
 
-"别理他，往下说！"快乐杰克不耐烦地喊。
+“别理他，往下说！”快乐杰克不耐烦地喊。
 
 ===Original===
 "After that I flew back to the big maple tree close by the house," continued Tommy. "You know Farmer Brown's boy has kept a piece of suet tied in that tree all winter for me. I was hungry, and I thought I would get a bite to eat, but there wasn't any suet there. That pig of a Sammy Jay had managed to get it untied and had carried it all away. Of course that made me angry, and twice as hungry as before. I was trying to make up my mind what to do next when I happened to look over on the window sill, and what do you think I saw there?"
@@ -1079,15 +1078,15 @@ Happy Jack didn't know, for he never had been near enough to see, but he nodded,
 "There were many queer things inside, and I was wondering what they could be when all of a sudden I saw *him*. He was lying down, and there was something the matter with him. I tapped on the window to him and then I hurried back here."
 
 ===Chinese===
-"再后来我飞回房子旁边那棵大枫树，"汤米接着说，"你们知道，一整个冬天，布朗农夫家的男孩都在那棵树上给我拴着一块板油。我饿了，想着去吃一口，可板油没了。是松鸦萨米那个馋猪，不知怎么把绳子解开了，把板油搬了个精光。这当然让我又气又饿，饿得比先前还厉害一倍。我正拿不定主意接下来怎么办，一扭头瞧见了窗台——你们猜我在窗台上看见了什么？"
+“再后来我飞回房子旁边那棵大枫树，”汤米接着说，“你们知道，一整个冬天，布朗农夫家的男孩都在那棵树上给我拴着一块板油。我饿了，想着去吃一口，可板油没了。是松鸦萨米那个馋猪，不知怎么把绳子解开了，把板油搬了个精光。这当然让我又气又饿，饿得比先前还厉害一倍。我正拿不定主意接下来怎么办，一扭头瞧见了窗台——你们猜我在窗台上看见了什么？”
 
-"什么呀？"快乐杰克急着追问。
+“什么呀？”快乐杰克急着追问。
 
-"一大堆砸开了的山核桃！"汤米说，"我一口咬定，那是留给我的。等看清四下没人，我就飞了过去。那核桃仁儿真香呀，香得我差点儿把布朗农夫家的男孩忘了，正好这会儿，我朝窗户里瞟了一眼。你们知道吗，那种窗户是用一种怪东西做的，看着像冰，又不是冰，里里外外能看得透透的。"
+“一大堆砸开了的山核桃！”汤米说，“我一口咬定，那是留给我的。等看清四下没人，我就飞了过去。那核桃仁儿真香呀，香得我差点儿把布朗农夫家的男孩忘了，正好这会儿，我朝窗户里瞟了一眼。你们知道吗，那种窗户是用一种怪东西做的，看着像冰，又不是冰，里里外外能看得透透的。”
 
 这个快乐杰克可不知道，他从没靠得那么近看过，可他还是点了点头，汤米·蒂特接着讲。
 
-"屋里有好多奇怪的东西，我正纳闷那些都是什么，忽然，我看见了他。他躺着呢，身上准是有点儿不对劲。我隔着窗户敲了敲叫他，然后赶紧飞回来了。"
+“屋里有好多奇怪的东西，我正纳闷那些都是什么，忽然，我看见了他。他躺着呢，身上准是有点儿不对劲。我隔着窗户敲了敲叫他，然后赶紧飞回来了。”
 
 ## XVIII. Happy Jack Decides to Make a Call / 十八、快乐杰克决定去探望
 
@@ -1126,18 +1125,18 @@ sang Tommy merrily, as he flitted over to where Happy Jack was looking for his b
 "That's the very thing I have in mind," chuckled Tommy. "I've come over here to see if you won't come along with me. I've been up to his house so often that he won't think half so much of a visit from me as he will from you. Will you do it?"
 
 ===Chinese===
-"嘀，嘀，山雀雀！
-祝你跟我一样精神好好！"
+“嘀，嘀，山雀雀！
+祝你跟我一样精神好好！”
 
 汤米一边欢欢喜喜地唱，一边飞到快乐杰克找早饭的地方。光听见汤米的嗓音，快乐杰克心里就敞亮多了。要是汤米·蒂特在跟前，谁还闷闷不乐，那心情可真得坏到家了。其实呀，汤米·蒂特那副小身板里装着的好兴致，多得不得了，他在哪儿，哪儿就没人垂头丧气。
 
-"你好呀，汤米，"快乐杰克说，"要是我也能让别人像你这样让人舒坦，你猜我会做什么？"
+“你好呀，汤米，”快乐杰克说，“要是我也能让别人像你这样让人舒坦，你猜我会做什么？”
 
-"做什么？"汤米问。
+“做什么？”汤米问。
 
-"我就径直上布朗农夫家去，想办法让布朗农夫家的男孩打起精神来。"快乐杰克答道。
+“我就径直上布朗农夫家去，想办法让布朗农夫家的男孩打起精神来。”快乐杰克答道。
 
-"我打的就是这个主意，"汤米咯咯直乐，"我就是来约你一起去看看的。我上他家去得太勤了，我去一趟，还不如你去一趟让他高兴的一半。你去不去？"
+“我打的就是这个主意，”汤米咯咯直乐，“我就是来约你一起去看看的。我上他家去得太勤了，我去一趟，还不如你去一趟让他高兴的一半。你去不去？”
 
 ===Original===
 Happy Jack looked a little startled. You see, he never had been over to Farmer Brown's house, and somehow he couldn't get over the idea that it would be a very dangerous thing to do. "I—I—do you really suppose I could?" he asked.
@@ -1149,13 +1148,13 @@ Happy Jack thought very hard for a few minutes. Then he made up his mind. "I'll 
 "Good for you! Dee, dee, good for you!" cried Tommy Tit, and started to lead the way.
 
 ===Chinese===
-快乐杰克有点儿吓了一跳。要知道，他还从来没去过布朗农夫家，不知怎么，他总觉得那是件危险透顶的事。"我——我——你觉得我真的行吗？"他问。
+快乐杰克有点儿吓了一跳。要知道，他还从来没去过布朗农夫家，不知怎么，他总觉得那是件危险透顶的事。“我——我——你觉得我真的行吗？”他问。
 
-"我打包票，"汤米·蒂特答道，"要怕的只有黑猫普西和猎犬鲍泽，躲开他们容易得很。你可以先藏在老石墙里，等路上没动静了，再跑过来到房子旁边的大枫树上。然后你朝屋里看，能看见布朗农夫家的男孩；他朝外看，也能看见你。你去不去？"
+“我打包票，”汤米·蒂特答道，“要怕的只有黑猫普西和猎犬鲍泽，躲开他们容易得很。你可以先藏在老石墙里，等路上没动静了，再跑过来到房子旁边的大枫树上。然后你朝屋里看，能看见布朗农夫家的男孩；他朝外看，也能看见你。你去不去？”
 
-快乐杰克绞着脑汁想了整整几分钟。然后他拿定了主意。"我去！"他把话说得斩钉截铁，"咱们马上出发。"
+快乐杰克绞着脑汁想了整整几分钟。然后他拿定了主意。“我去！”他把话说得斩钉截铁，“咱们马上出发。”
 
-"好样的！嘀，嘀，好样的！"汤米·蒂特喊道，在前头带路去了。
+“好样的！嘀，嘀，好样的！”汤米·蒂特喊道，在前头带路去了。
 
 ## XIX. Tommy Tit and Happy Jack Pay a Visit / 十九、汤米·蒂特和快乐杰克去做客
 
@@ -1179,7 +1178,7 @@ Well, that is exactly the way it was with Happy Jack Squirrel, as he and Tommy T
 
 > ——快乐杰克
 
-大事情正落在松鼠快乐杰克头上呢。他真的动身去布朗农夫家了，而且他预感到，到了那儿，还会有别的事情发生。你们也许觉得，快乐杰克上布朗农夫家去一趟，算不上什么大不了的事。八成你们正在说："嚯！这算什么呀！"也许你们说得对，也许不对。你们不妨来猜一猜。假如你这辈子一直怕得要死的，是一个比你大五十倍的巨人。假如这个大巨人不再追捕你了，还用一件一件的小善事，终于赢得了你的心。假如你听说他身上有点儿不对劲，你拿定主意要去他那座大城堡探望他——城堡里还住着别的一些你不认识的大巨人。你还会觉得，落到你头上的不是大事情吗？
+大事情正落在松鼠快乐杰克头上呢。他真的动身去布朗农夫家了，而且他预感到，到了那儿，还会有别的事情发生。你们也许觉得，快乐杰克上布朗农夫家去一趟，算不上什么大不了的事。八成你们正在说：“嚯！这算什么呀！”也许你们说得对，也许不对。你们不妨来猜一猜。假如你这辈子一直怕得要死的，是一个比你大五十倍的巨人。假如这个大巨人不再追捕你了，还用一件一件的小善事，终于赢得了你的心。假如你听说他身上有点儿不对劲，你拿定主意要去他那座大城堡探望他——城堡里还住着别的一些你不认识的大巨人。你还会觉得，落到你头上的不是大事情吗？
 
 唉，松鼠快乐杰克就是这种心情，他和山雀汤米·蒂特动身去布朗农夫家，找布朗农夫家的男孩。汤米·蒂特去那儿去熟了，根本没当回事，快乐杰克可是头一回去，说实话吧，他的心正扑通扑通、扑通扑通地跳，又激动，说不定还带着一丁点儿害怕。他们穿过老果园，汤米·蒂特在前面飞，警惕地提防着危险。到了布朗农夫家院子边上那道老石墙，汤米让快乐杰克先藏在那儿，自己过去看看路上有没有动静。几分钟他就回来了。
 
@@ -1193,13 +1192,13 @@ Well, that is exactly the way it was with Happy Jack Squirrel, as he and Tommy T
 Happy Jack scrambled up on the old stone wall and looked this way and looked that way. He couldn't see a thing to be afraid of. He jumped down and ran a few steps. Then his heart failed, and he scampered back to the old stone wall in a panic. After a few minutes he tried again, and once more a foolish fear sent him back. The third time he gritted his teeth, said to himself over and over, "I will! I will! I will!" and ran with all his might. In no time at all he was across the dooryard and up in the big tree, his heart pounding with excitement.
 
 ===Chinese===
-"嘀，嘀，一切太平，"他说，"猎犬鲍泽在房子后头吃早饭呢，根本瞧不见你；黑猫普西也没影儿。你只要跟我到房子旁边那棵大树上去，我就指给你看布朗农夫家的男孩在哪儿。"
+“嘀，嘀，一切太平，”他说，“猎犬鲍泽在房子后头吃早饭呢，根本瞧不见你；黑猫普西也没影儿。你只要跟我到房子旁边那棵大树上去，我就指给你看布朗农夫家的男孩在哪儿。”
 
-"我——我怕。"快乐杰克老实承认。
+“我——我怕。”快乐杰克老实承认。
 
-"嚯！有什么好怕的，"汤米·蒂特把话说得钉是钉、铆是铆，"别做胆小鬼。想想布朗农夫家的男孩是怎么把你从黄鼠狼影子手里救下来的。来吧！嘀，嘀，嘀，来吧！"说完，汤米一飞，到了房子旁边那棵树上。
+“嚯！有什么好怕的，”汤米·蒂特把话说得钉是钉、铆是铆，“别做胆小鬼。想想布朗农夫家的男孩是怎么把你从黄鼠狼影子手里救下来的。来吧！嘀，嘀，嘀，来吧！”说完，汤米一飞，到了房子旁边那棵树上。
 
-快乐杰克爬上老石墙，左看看，右看看。什么都瞧不出来可怕的。他跳下墙，跑了几步。心又虚了，慌慌张张逃回老石墙。过了几分钟再试一回，一阵莫名其妙的害怕又把他撵了回来。第三回，他咬紧牙关，翻来覆去对自己说："我行！我行！我行！"使出全身的劲儿跑了过去。眨眼工夫，他就穿过了院子，上了那棵大树，心口怦怦地跳，全是兴奋劲儿。
+快乐杰克爬上老石墙，左看看，右看看。什么都瞧不出来可怕的。他跳下墙，跑了几步。心又虚了，慌慌张张逃回老石墙。过了几分钟再试一回，一阵莫名其妙的害怕又把他撵了回来。第三回，他咬紧牙关，翻来覆去对自己说：“我行！我行！我行！”使出全身的劲儿跑了过去。眨眼工夫，他就穿过了院子，上了那棵大树，心口怦怦地跳，全是兴奋劲儿。
 
 ===Original===
 "Dee, dee, dee," called Tommy Tit.
@@ -1211,11 +1210,11 @@ Happy Jack looked over to the house, and there sat Tommy on a windowsill, helpin
 Something like shame that such a little fellow as Tommy Tit should dare to go where he did not, crept into Happy Jack's heart. With a quick little run and jump he was on the sill, and a second later he was staring in at all the strange things inside. At first he didn't see anything of Farmer Brown's boy, but in a few minutes he made him out. He was lying down all covered over except his head. There *was* something the matter with him. Happy Jack didn't need to be told that, and a great pity filled his heart. He wanted to do something for Farmer Brown's boy.
 
 ===Chinese===
-"嘀，嘀，嘀。"汤米·蒂特叫道。
+“嘀，嘀，嘀。”汤米·蒂特叫道。
 
 快乐杰克朝房子那边一望，汤米正坐在窗台上，享用着那些看上去顶好吃顶好吃的碎核桃呢。那模样馋得快乐杰克直流口水。一根长长的树枝垂在窗户上头，几乎要碰到窗台了。快乐杰克壮着胆子走到半道，停住了。不知怎么，离那扇窗户这么近，他觉得危险得很。
 
-"来呀！来呀！你怕什么呀？"汤米喊道。
+“来呀！来呀！你怕什么呀？”汤米喊道。
 
 一股说不出的羞臊涌进快乐杰克心里：汤米·蒂特这么个小不点儿都敢去的地方，他倒不敢去。他几步小跑加一跳，上了窗台，一秒钟后，他已经瞪大眼睛，盯着屋里那些稀奇古怪的东西看了。起初他没瞧见布朗农夫家的男孩，几分钟后才认出来。他躺着呢，浑身上下都盖着，只露个脑袋。他身上确实是有点儿不对劲。不用谁告诉，快乐杰克也知道，一股大大的怜惜涌满他的心头。他想为布朗农夫家的男孩做点儿什么。
 
@@ -1241,11 +1240,11 @@ Happy Jack had been so troubled by what he saw that he had hardly tasted the nut
 
 从布朗农夫家回来的路上，松鼠快乐杰克一路都在琢磨他看见的那一幕，怎么想也想不明白。他从窗户里窥了一眼，看见布朗农夫家的男孩浑身盖得严严实实躺着，只露着脑袋。快乐杰克看得不很清楚，可不知怎么，那颗脑袋看着就是不对劲。有一点是肯定的：布朗农夫家的男孩身上出了毛病。要不是出了毛病，他才不会一动不动地那么躺着呢。
 
-看见的那一幕让快乐杰克心里七上八下，窗台上找来的坚果，他几乎没尝出味儿来。"明天我还要去看他一趟。"他和汤米·蒂特回到绿森林的时候，他说。
+看见的那一幕让快乐杰克心里七上八下，窗台上找来的坚果，他几乎没尝出味儿来。“明天我还要去看他一趟。”他和汤米·蒂特回到绿森林的时候，他说。
 
-"那当然，"汤米答道，"我早料到你会去。明天还是那个钟点，我来叫你。你上那儿去不再害怕了吧？"
+“那当然，”汤米答道，“我早料到你会去。明天还是那个钟点，我来叫你。你上那儿去不再害怕了吧？”
 
-"不——不怕。"快乐杰克慢慢地答。说实话，他还是有点儿怕。在他看来，穿过那片敞开的院子，真是件胆大包天的事，不过既然平安走过了一回，他知道下一回就容易些了。果然。第二天早晨，他和汤米·蒂特照旧去了，这一回，快乐杰克头一次试就一溜烟穿过了院子。屋里的一切跟前一天一个样。他们看得见布朗农夫家的男孩，男孩却看不见他们。汤米·蒂特正要敲敲窗户，让他们知道自己来了，忽听屋里一扇门开了，走进来的是布朗太太。这一下把他们吓坏了：汤米·蒂特一颗坚果没尝就飞走了，快乐杰克慌慌张张往窗户旁边的大树上爬，差点儿摔下来。要知道，他们从来没跟布朗太太打过交道，她这么突然一进来，把他们吓得不轻。他们连想都没想：中间隔着一扇窗户呢，其实没什么可怕的。他们怎么也弄不明白那种怪东西，看得见那头，又进不去那头。要是他们看见布朗太太走到窗前，往窗台上又添了些碎核桃，也许就不那么怕了。可他们吓坏了，头也不回地跑了，这些事儿他们一概不知道。
+“不——不怕。”快乐杰克慢慢地答。说实话，他还是有点儿怕。在他看来，穿过那片敞开的院子，真是件胆大包天的事，不过既然平安走过了一回，他知道下一回就容易些了。果然。第二天早晨，他和汤米·蒂特照旧去了，这一回，快乐杰克头一次试就一溜烟穿过了院子。屋里的一切跟前一天一个样。他们看得见布朗农夫家的男孩，男孩却看不见他们。汤米·蒂特正要敲敲窗户，让他们知道自己来了，忽听屋里一扇门开了，走进来的是布朗太太。这一下把他们吓坏了：汤米·蒂特一颗坚果没尝就飞走了，快乐杰克慌慌张张往窗户旁边的大树上爬，差点儿摔下来。要知道，他们从来没跟布朗太太打过交道，她这么突然一进来，把他们吓得不轻。他们连想都没想：中间隔着一扇窗户呢，其实没什么可怕的。他们怎么也弄不明白那种怪东西，看得见那头，又进不去那头。要是他们看见布朗太太走到窗前，往窗台上又添了些碎核桃，也许就不那么怕了。可他们吓坏了，头也不回地跑了，这些事儿他们一概不知道。
 
 ===Original===
 The next morning Tommy Tit was on hand as usual, but he found Happy Jack a little doubtful about paying another visit. He wasn't wholly over his scare of the day before. It took him some time to make up his mind to go, but finally he did. This time when they reached the tree close by the house, they found a great surprise awaiting them. Farmer Brown's boy was sitting just inside the window, looking out. At least, they thought it was Farmer Brown's boy, but when they got a little nearer, they grew doubtful. It looked like Farmer Brown's boy, and yet it didn't. His cheeks stuck way out just as Striped Chipmunk's do when he has them stuffed full of corn or nuts.
@@ -1259,7 +1258,7 @@ But what was the matter with Farmer Brown's boy? Happy Jack puzzled over it all 
 ===Chinese===
 第二天早晨，汤米·蒂特照旧来了，却发现快乐杰克对再去拜访有点儿打鼓。前一天的惊吓他还没缓过劲儿来呢。他磨蹭了好一会儿才拿定主意，可最后还是去了。这一回，他们到了房子旁边的大树，一个大大的意外正等着他们。布朗农夫家的男孩就坐在窗户里头，朝外望着呢。至少，他们以为那是布朗农夫家的男孩，可凑近一点儿，又拿不准了。看着像布朗农夫家的男孩，又不太像。他的腮帮子鼓得老高，就像花栗鼠条纹塞满了玉米或者坚果的时候那样。
 
-快乐杰克瞪大眼睛使劲儿瞅。"我的天哪，原来他把吃的东西也这么随身带着呀！"他惊呼，"我琢磨着，那多难受呀。"
+快乐杰克瞪大眼睛使劲儿瞅。“我的天哪，原来他把吃的东西也这么随身带着呀！”他惊呼，“我琢磨着，那多难受呀。”
 
 这话要是让布朗农夫家的男孩听见了，他一定会试着笑一笑，他要是笑呀——唉，光是他看见汤米·蒂特和快乐杰克时想笑一笑，就够他受的了。他嘴上压根儿笑不出来，反倒把脸拧成了一团，两手捂住了腮帮子。快乐杰克和汤米·蒂特摸不着头脑，过了好一会儿才敢肯定：那真的是布朗农夫家的男孩，真的没什么可怕的。可等他们终于壮着胆子上了窗台，一边捡坚果吃，一边看见他眼睛里的笑意——虽然他的嘴一点儿也笑不动——他们知道那就是他，而且他为他们的来访高兴。这下他们自己也高兴了。
 
@@ -1315,13 +1314,13 @@ Farmer Brown's boy laughed, and putting the rest of the nuts outside, he closed 
 "Pooh, that's nothing!" replied Tommy, when he had heard about it. "I've done that often."
 
 ===Chinese===
-"来呀，你这个小捣蛋，"他说，"到这会儿了，你总该把我认识得够熟了吧，知道我不会伤害你，也不会让任何坏事落到你头上。快点儿呀，我总不能在这儿站一整天。你瞧，我的腮腺炎刚好，要是着了凉，说不定又要病倒。快过来吧，让我瞧瞧你多勇敢。"
+“来呀，你这个小捣蛋，”他说，“到这会儿了，你总该把我认识得够熟了吧，知道我不会伤害你，也不会让任何坏事落到你头上。快点儿呀，我总不能在这儿站一整天。你瞧，我的腮腺炎刚好，要是着了凉，说不定又要病倒。快过来吧，让我瞧瞧你多勇敢。”
 
-当然，快乐杰克听不懂他说的话。要能听懂，他也许就猜到了：正是腮腺炎，害得布朗农夫家的男孩看起来那么像塞了满腮帮子坚果的花栗鼠条纹。不过，快乐杰克虽然听不懂布朗农夫家男孩说的话，要弄明白"想要那些坚果就得自己去拿"，倒一点儿不难。于是他终于鼓起勇气，把头伸了进去。什么事儿也没有，他就整个儿钻了进去，坐在里头的窗台上。然后他伸长了身子探呀探，探到差点儿栽下去也没掉下来，总算够着了一颗，一抓到，他就闪身出屋，躲到外头吃去了。
+当然，快乐杰克听不懂他说的话。要能听懂，他也许就猜到了：正是腮腺炎，害得布朗农夫家的男孩看起来那么像塞了满腮帮子坚果的花栗鼠条纹。不过，快乐杰克虽然听不懂布朗农夫家男孩说的话，要弄明白“想要那些坚果就得自己去拿”，倒一点儿不难。于是他终于鼓起勇气，把头伸了进去。什么事儿也没有，他就整个儿钻了进去，坐在里头的窗台上。然后他伸长了身子探呀探，探到差点儿栽下去也没掉下来，总算够着了一颗，一抓到，他就闪身出屋，躲到外头吃去了。
 
 布朗农夫家的男孩笑了，把剩下的坚果都摆到窗台外头，关上了窗户。快乐杰克吃了个饱，然后一溜烟跑回绿森林。他得意得不得了。他觉得自己非常非常勇敢，急着要讲给山雀汤米·蒂特听——那天早晨汤米没跟他一块儿来——讲讲他有多么多么勇敢。
 
-"嚯，那算什么呀！"汤米听完了回了一句，"这种事我干过多少回了。"
+“嚯，那算什么呀！”汤米听完了回了一句，“这种事我干过多少回了。”
 
 ## XXII. Happy Jack Dares Tommy Tit / 二十二、快乐杰克激汤米·蒂特
 
@@ -1345,7 +1344,7 @@ That was what had spoiled the day for Happy Jack. He knew that if Tommy Tit said
 
 > ——快乐杰克
 
-不知怎么，快乐杰克这一天的兴致全叫浇灭了。他知道不该让它浇灭，可它偏偏就浇灭了。要知道，他本来就得意得不得了，因为他觉得自己是个天不怕地不怕的勇敢家伙——他真的进过布朗农夫家的屋子呀。这份得意他按都按不住。可等他把这事儿讲给山雀汤米·蒂特听，汤米却说："嚯！这种事我干过多少回了。"
+不知怎么，快乐杰克这一天的兴致全叫浇灭了。他知道不该让它浇灭，可它偏偏就浇灭了。要知道，他本来就得意得不得了，因为他觉得自己是个天不怕地不怕的勇敢家伙——他真的进过布朗农夫家的屋子呀。这份得意他按都按不住。可等他把这事儿讲给山雀汤米·蒂特听，汤米却说：“嚯！这种事我干过多少回了。”
 
 就是这句话，把快乐杰克一整天的兴致给毁了。他知道，汤米·蒂特要是说自己干过什么事，那就是真的干过，因为汤米从来只说实话，半句假话也没有。这么一来，快乐杰克原来也没那么了不起地勇敢，根本没什么可吹的。这让他憋气得很。他竟然硬要自己相信，这全是汤米·蒂特的错，他要找机会扳回来。这一天剩下的工夫他都在琢磨这件事，当天夜里快睡着的时候，一个主意冒了出来。
 
@@ -1359,19 +1358,19 @@ The next morning when he reached the tree close by Farmer Brown's house, he foun
 But Tommy wasn't anything of the kind. "Dee, dee, dee! Come on!" he cried, and flitted over and helped himself to a cracked nut and was back with it before Happy Jack could make up his mind to jump down inside. Of course now that he had dared Tommy Tit, and Tommy had taken the dare, he just had to do it too. It looked a long way in to where Farmer Brown's boy was standing. Twice he started and turned back. Then he heard Tommy Tit chuckle. That was too much. He wouldn't be laughed at. He just wouldn't. He scampered across, grabbed a nut, and rushed back to the windowsill, where he ate the nut. It was easier to go after the second nut, and when he went for the third, he had made up his mind that it was perfectly safe in there, and so he sat up on a chair and ate it. Presently he felt quite at home, and when he had eaten all the nuts he wanted, he ran all around the room, examining all the strange things there.
 
 ===Chinese===
-"我知道怎么办啦！我要激汤米，看他敢不敢跟我一样，一直进到布朗农夫家的屋子里头去！"他喊出声来，然后睡着了，梦里他成了天底下有史以来最大胆、最勇敢的松鼠。
+“我知道怎么办啦！我要激汤米，看他敢不敢跟我一样，一直进到布朗农夫家的屋子里头去！”他喊出声来，然后睡着了，梦里他成了天底下有史以来最大胆、最勇敢的松鼠。
 
 第二天早晨，他到了布朗农夫家旁边的大树，发现汤米·蒂特早到了，正等得不耐烦地飞来飞去，扯着嗓子叫——其实也响不到哪儿去，要知道，汤米是个小小的家伙，嗓门大不了。可他在使出全身劲儿叫布朗农夫家的男孩。要知道，窗台上一颗坚果也没有，窗户也关着。不一会儿，布朗农夫家的男孩走到窗前，把窗户打开了。可他一颗坚果也没摆出来。汤米·蒂特立刻飞上了窗台，快乐杰克为了显着自己一样勇敢，也跟了过去。朝里一望，他们看见布朗农夫家的男孩站在屋子正中间，端着一盘坚果，朝他们笑呢。快乐杰克要试一试头天夜里想好的主意，机会来了。
 
-"你敢不敢一直进到里头，拿一颗坚果来？"他对汤米·蒂特说。他盼着汤米害怕。
+“你敢不敢一直进到里头，拿一颗坚果来？”他对汤米·蒂特说。他盼着汤米害怕。
 
-可汤米压根儿没有一丁点儿害怕。"嘀，嘀，嘀！瞧我的！"他喊了一声，飞过去捡了一颗碎核桃，等快乐杰克还在拿不定主意要不要往里跳的时候，他已经叼着核桃回来了。当然啦，如今是他激的汤米·蒂特，汤米也接了招，那他自己说什么也得照办。从窗台到布朗农夫家的男孩站的地方，看着好远好远。他起了两回头，又退了两回。后来他听见汤米·蒂特咯咯偷笑。这可忍不了。他才不要让人笑话呢。说什么也不要。他一阵小跑冲了过去，抓起一颗核桃，又冲回窗台，坐在那儿吃。去拿第二颗就容易些了，等到去拿第三颗的时候，他已经认定屋里头平安无事，索性坐在一把椅子上吃了起来。不一会儿，他就跟在自己家一样自在了，把想吃的坚果都吃够了，还在屋子里到处跑，把那些稀奇古怪的东西一件一件看个够。
+可汤米压根儿没有一丁点儿害怕。“嘀，嘀，嘀！瞧我的！”他喊了一声，飞过去捡了一颗碎核桃，等快乐杰克还在拿不定主意要不要往里跳的时候，他已经叼着核桃回来了。当然啦，如今是他激的汤米·蒂特，汤米也接了招，那他自己说什么也得照办。从窗台到布朗农夫家的男孩站的地方，看着好远好远。他起了两回头，又退了两回。后来他听见汤米·蒂特咯咯偷笑。这可忍不了。他才不要让人笑话呢。说什么也不要。他一阵小跑冲了过去，抓起一颗核桃，又冲回窗台，坐在那儿吃。去拿第二颗就容易些了，等到去拿第三颗的时候，他已经认定屋里头平安无事，索性坐在一把椅子上吃了起来。不一会儿，他就跟在自己家一样自在了，把想吃的坚果都吃够了，还在屋子里到处跑，把那些稀奇古怪的东西一件一件看个够。
 
 ===Original===
 This was a little more than Tommy Tit could make up his mind to do. He wasn't afraid to fly in for a nut and then fly out again, but he couldn't feel easy inside a house like that. Of course, this made Happy Jack feel good all over. You see, he felt that now he really did have something to boast about. No one else in all the Green Forest or on the Green Meadows could say that they had been all over Farmer Brown's boy's room as he had. Happy Jack swelled himself out at the thought. Now everybody would say, "What a bold fellow!"
 
 ===Chinese===
-这件事儿，汤米·蒂特可就拿不定主意了。飞进去叼颗核桃再飞出来，他不怕；可在那么一间屋子里待着，他怎么也踏实不下来。这自然让快乐杰克浑身舒坦。要知道，他觉得这回自己可真有得吹了。整个绿森林、整片绿草地，再没有谁能说自己像他这样把布朗农夫家的男孩的屋子逛了个遍。这么一想，快乐杰克把胸脯挺得老高。往后谁见了都得说："好一个勇敢的家伙！"
+这件事儿，汤米·蒂特可就拿不定主意了。飞进去叼颗核桃再飞出来，他不怕；可在那么一间屋子里待着，他怎么也踏实不下来。这自然让快乐杰克浑身舒坦。要知道，他觉得这回自己可真有得吹了。整个绿森林、整片绿草地，再没有谁能说自己像他这样把布朗农夫家的男孩的屋子逛了个遍。这么一想，快乐杰克把胸脯挺得老高。往后谁见了都得说：“好一个勇敢的家伙！”
 
 ## XXIII. Sammy Jay Is Quite Upset / 二十三、松鸦萨米大为震惊
 
@@ -1393,7 +1392,7 @@ But now he felt that he dared do a thing that not one of them dared do. He dared
 
 能把得意劲儿憋在肚子里不露出来的人，少之又少。松鼠快乐杰克可憋不住。只消瞧他一眼，你就知道他为某件事美得不行。他以为没人瞧着的时候，居然踱起了方步。这一切都因为他觉得自己是个天大的勇敢家伙。这对快乐杰克可是头一遭的新鲜感觉。他知道，邻居们都觉得他胆子小，他也许多少回眼馋——真的是眼馋——臭鼬吉米呀、狐狸雷迪呀、负鼠比利大叔呀，甚至松鸦萨米呀，因为他们干的事那么大胆，居然不怕猎犬鲍泽，敢闯布朗农夫家的院子和鸡舍。
 
-可如今他觉得，自己敢做他们谁也不敢做的事了。他敢径直走进布朗农夫的家，还在布朗农夫家的男孩的屋里就跟在自己家一样自在。他觉得自己是个了不得的勇敢家伙。要知道，他把一件事忘得一干二净了。他忘了自己早就明白"爱能赶走怕"，忘了在别人眼里走进布朗农夫的家也许像天大的壮举，其实一点儿也谈不上大胆，因为他自始至终都确信，不会有什么坏事落到自己头上。做一件你根本不怕做的事，从来算不上勇敢。头一回从那扇开着的窗户钻进去，才算得上勇敢，因为那时候他还怕；如今他不怕了，所以这事儿既算不上勇敢，也算不上大胆。
+可如今他觉得，自己敢做他们谁也不敢做的事了。他敢径直走进布朗农夫的家，还在布朗农夫家的男孩的屋里就跟在自己家一样自在。他觉得自己是个了不得的勇敢家伙。要知道，他把一件事忘得一干二净了。他忘了自己早就明白“爱能赶走怕”，忘了在别人眼里走进布朗农夫的家也许像天大的壮举，其实一点儿也谈不上大胆，因为他自始至终都确信，不会有什么坏事落到自己头上。做一件你根本不怕做的事，从来算不上勇敢。头一回从那扇开着的窗户钻进去，才算得上勇敢，因为那时候他还怕；如今他不怕了，所以这事儿既算不上勇敢，也算不上大胆。
 
 ===Original===
 Tommy Tit the Chickadee knew all this, and he used to chuckle to himself as he saw how proud of himself Happy Jack was, but he said nothing to anyone about it. Of course, it wasn't long before others began to notice Happy Jack's pride. One of the first was Sammy Jay. There is very little that escapes Sammy Jay's sharp eyes. Silently stealing through the Green Forest early one morning, he surprised Happy Jack strutting.
@@ -1411,15 +1410,15 @@ Sammy Jay actually laughed right out. "Go ahead. Wherever you go, I'll go," he d
 ===Chinese===
 这一切，山雀汤米·蒂特心里明镜似的，眼看着快乐杰克那么自我陶醉，他常在心里暗暗发笑，却对谁也没提过。当然，没多久，别的家伙也开始留意快乐杰克的得意劲儿了。头一个留意的就是松鸦萨米。萨米的尖眼睛，几乎什么都逃不过。一天大清早，他悄悄地、悄悄地穿过绿森林，正撞见快乐杰克在踱方步。
 
-"哼，"他说，"你有什么好神气的？"
+“哼，”他说，“你有什么好神气的？”
 
-一个念头像闪电一样击中快乐杰克：露一手的机会来了，正好显显他如今有多大胆。"你好呀，萨米！"他大声说，"今天早晨觉得自己很勇敢吗？"
+一个念头像闪电一样击中快乐杰克：露一手的机会来了，正好显显他如今有多大胆。“你好呀，萨米！”他大声说，“今天早晨觉得自己很勇敢吗？”
 
-"我勇敢？你说什么呢？我要是像你这么胆小，才不会跟人家谈什么勇敢呢。你要是有敢做而我不敢做的事，那可真是天下奇闻。"松鸦萨米回敬道。
+“我勇敢？你说什么呢？我要是像你这么胆小，才不会跟人家谈什么勇敢呢。你要是有敢做而我不敢做的事，那可真是天下奇闻。”松鸦萨米回敬道。
 
-"来呀！"快乐杰克喊道，"我要去吃早饭了，你敢不敢跟我来！"
+“来呀！”快乐杰克喊道，“我要去吃早饭了，你敢不敢跟我来！”
 
-松鸦萨米当真笑出了声。"你走你的。你上哪儿，我跟哪儿。"他夸下海口。
+松鸦萨米当真笑出了声。“你走你的。你上哪儿，我跟哪儿。”他夸下海口。
 
 ===Original===
 Happy Jack started right away for Farmer Brown's house, and Sammy followed. Through the Old Orchard, across the dooryard and into the big maple tree Happy Jack led the way, and Sammy followed, all the time wondering what was up. He had been there many times. In fact, he had had many a good meal of suet there during the cold weather, for Farmer Brown's boy had kept a big piece tied to a branch of the maple tree for those who were hungry.
@@ -1439,9 +1438,9 @@ When Sammy saw Happy Jack disappear inside he gave a little gasp. When he looked
 
 看见快乐杰克跳上窗台，萨米有点儿吃惊。不过，等确认四下没人的时候，他自己也上过那窗台不止一回，还吃过上头找到的碎核桃呢。
 
-"来呀！"快乐杰克喊道，眼睛闪闪发亮。
+“来呀！”快乐杰克喊道，眼睛闪闪发亮。
 
-松鸦萨米暗暗一笑。"他当我不敢上那儿去呢，"他心想，"哼，我要让他吃一惊。"
+松鸦萨米暗暗一笑。“他当我不敢上那儿去呢，”他心想，“哼，我要让他吃一惊。”
 
 他急忙扫了一眼，确信附近没有危险，就张开翅膀，要跟着快乐杰克上窗台。快乐杰克等确认他真的跟上来了，就从开着的窗户滑进屋里，一溜烟跑到屋子那头的一张桌子跟前，就着桌上的一盘坚果吃了起来。
 
@@ -1489,7 +1488,7 @@ Happy Jack's eyes grew wide with fear. Would Shadow find his tracks? It looked v
 
 快乐杰克吓得眼睛越睁越大。影子会找到他的脚印吗？看上去影子正是朝快乐杰克的家去的，快乐杰克心里庆幸，非常庆幸，庆幸那个噩梦惊醒了他，让他坐立不安跑了出来。要不然，他说不定就在自家被窝里被逮个正着。影子快到快乐杰克家门口了，忽然鼻子贴着雪地刹住，急急地嗅。接着他一转身，鼻子贴着雪地，直直朝快乐杰克待的那棵树奔来。快乐杰克再也不敢看下去了。他明白了，影子找到了他的踪迹，接下来，就是一场逃命的奔跑了。
 
-"我的梦成真啦！"他一边跑一边哭，"我的梦成真啦，我可怎么办呀！"可他还是一个劲儿地跑，能跑多快跑多快——说真的，这也是唯一能做的事。
+“我的梦成真啦！”他一边跑一边哭，“我的梦成真啦，我可怎么办呀！”可他还是一个劲儿地跑，能跑多快跑多快——说真的，这也是唯一能做的事。
 
 ## XXV. Happy Jack Has a Happy Thought / 二十五、快乐杰克急中生智
 
@@ -1539,13 +1538,13 @@ But when that scent led him out on a branch the tip of which brushed against Far
 But Happy Jack had. He had gone inside that window.
 
 ===Chinese===
-于是他跟着快乐杰克穿过院子，上了枫树。他不慌不忙地爬，因为他从快乐杰克跑的样子看出来，他差不多力气用尽了。"他别想逃出这棵树。"影子边爬边想。他满心以为，会在树顶附近找到快乐杰克，蜷成可怜巴巴的一小团。你们想想吧，等他发现快乐杰克不见了踪影，他有多吃惊。他揉了揉那双凶巴巴的小红眼睛，那双眼睛比先前更凶、更红了。
+于是他跟着快乐杰克穿过院子，上了枫树。他不慌不忙地爬，因为他从快乐杰克跑的样子看出来，他差不多力气用尽了。“他别想逃出这棵树。”影子边爬边想。他满心以为，会在树顶附近找到快乐杰克，蜷成可怜巴巴的一小团。你们想想吧，等他发现快乐杰克不见了踪影，他有多吃惊。他揉了揉那双凶巴巴的小红眼睛，那双眼睛比先前更凶、更红了。
 
-"这上头准有树洞。"他嘟囔着，"我顺着他的脚印味儿找，准能找到他。"
+“这上头准有树洞。”他嘟囔着，“我顺着他的脚印味儿找，准能找到他。”
 
 可当这股气味引着他跑到一根树枝上、树枝的梢儿正蹭着布朗农夫家的房子时，影子又吃了一惊。快乐杰克踪影全无。他不可能上屋顶去了。除非——除非。影子直勾勾地盯住一扇窗，那窗户开着约莫两英寸宽的一条缝。
 
-"他不可能！"影子嘟囔着，"他不敢。他不可能！"
+“他不可能！”影子嘟囔着，“他不敢。他不可能！”
 
 可快乐杰克就是进了。他钻进那扇窗户里头去了。
 
@@ -1569,7 +1568,7 @@ On this particular morning Farmer Brown had called him, and he had replied with 
 
 有些男孩子，到点儿上床睡觉那么难，早晨起床就更难，这不是怪事吗？布朗农夫家的男孩正是这样。我想，不这样的话，他就算不上一个真正的男孩了。当然啦，他害腮腺炎病着的时候，不用起床；腮腺炎将养的时候，早晨他想睡多久，他妈妈就让他睡多久。那自然很舒服，可等他病好了、该起床了，起床就更难了。夏天早起还不算什么，冬天嘛——唉，冬天里布朗农夫家的男孩唯一不喜欢的就是这个了。
 
-这天早晨，布朗农夫叫过他，他睡意惺忪地应了声"好"，一翻身又睡着了。两分钟后他做起了梦，好像天底下根本没有"该做的事"这一说。起初那些梦非常美好，真的非常美好。可忽然间，梦变了。一个可怕的怪物在追他。那怪物有茶碟那么大的大红眼睛，嘴里喷着火星。它有冰夹子那么大的大爪子，吼起来像狮子。梦里，布朗农夫家的男孩没命地跑。接着他绊了一跤摔倒了，不知怎么就是爬不起来。可怕的怪物越来越近。布朗农夫家的男孩想尖叫，却叫不出来。他吓得连声音都没了。可怕的怪物已经压到他头顶上，伸出一只带大爪子的巨掌。一只爪子碰着了他的脸蛋，火辣辣的，像着了火。
+这天早晨，布朗农夫叫过他，他睡意惺忪地应了声“好”，一翻身又睡着了。两分钟后他做起了梦，好像天底下根本没有“该做的事”这一说。起初那些梦非常美好，真的非常美好。可忽然间，梦变了。一个可怕的怪物在追他。那怪物有茶碟那么大的大红眼睛，嘴里喷着火星。它有冰夹子那么大的大爪子，吼起来像狮子。梦里，布朗农夫家的男孩没命地跑。接着他绊了一跤摔倒了，不知怎么就是爬不起来。可怕的怪物越来越近。布朗农夫家的男孩想尖叫，却叫不出来。他吓得连声音都没了。可怕的怪物已经压到他头顶上，伸出一只带大爪子的巨掌。一只爪子碰着了他的脸蛋，火辣辣的，像着了火。
 
 ===Original===
 With a yell, a real, genuine yell, Farmer Brown's boy awoke and sprang out of bed. For a minute he couldn't think where he was. Then with a sigh of relief he realized that he was safe in his own snug little room with the first Jolly Little Sunbeam creeping in at the window to wish him good morning and chide him for being such a lazy fellow. A thump and a scurry of little feet caught his attention, and he turned to see a Gray Squirrel running for the open window. It jumped up on the sill, looked out, then jumped down inside again, and ran over to a corner of the room, where he crouched as if in great fear. It was clear that he had been badly frightened by the yell of Farmer Brown's boy, and that he was still more frightened by something he had seen when he looked out of the window.
@@ -1585,17 +1584,17 @@ He went over to the window and looked out. A movement in the big maple tree just
 "Coming!" replied Farmer Brown's boy as he put Happy Jack on the table by a dish of nuts and began to scramble into his clothes.
 
 ===Chinese===
-"哇——"布朗农夫家的男孩大叫一声，一声真真正正的大叫，惊醒了，从床上蹦了起来。有一分钟，他闹不清自己在哪儿。接着他长出一口气，明白过来：他正安安稳稳待在自己温暖的小屋里，第一缕快活的小阳光正从窗户爬进来，跟他道早安，还数落他这个小懒虫呢。砰的一声，接着一阵小爪子急促的响动，引起了他的注意，他回头一看，一只灰松鼠正朝开着的窗户逃去。它跳上窗台，朝外张望，又跳回屋里，跑到屋子的一角蹲下，那样子像是吓坏了。明摆着，布朗农夫家男孩的一声大叫把它吓得不轻，而它朝窗外一望看见的东西，把它吓得更厉害。
+“哇——”布朗农夫家的男孩大叫一声，一声真真正正的大叫，惊醒了，从床上蹦了起来。有一分钟，他闹不清自己在哪儿。接着他长出一口气，明白过来：他正安安稳稳待在自己温暖的小屋里，第一缕快活的小阳光正从窗户爬进来，跟他道早安，还数落他这个小懒虫呢。砰的一声，接着一阵小爪子急促的响动，引起了他的注意，他回头一看，一只灰松鼠正朝开着的窗户逃去。它跳上窗台，朝外张望，又跳回屋里，跑到屋子的一角蹲下，那样子像是吓坏了。明摆着，布朗农夫家男孩的一声大叫把它吓得不轻，而它朝窗外一望看见的东西，把它吓得更厉害。
 
-布朗农夫家的男孩恍然大悟。"快乐杰克，你这个小捣蛋，我怕得要死的那个可怕怪物，我猜就是你呀！"他喊道，"我猜你就趴在我床上，我脸上碰到的爪子就是你的爪子。可你怎么了？瞧你吓得，都快吓死了。"
+布朗农夫家的男孩恍然大悟。“快乐杰克，你这个小捣蛋，我怕得要死的那个可怕怪物，我猜就是你呀！”他喊道，“我猜你就趴在我床上，我脸上碰到的爪子就是你的爪子。可你怎么了？瞧你吓得，都快吓死了。”
 
 他走到窗前朝外望。大枫树里头一阵响动引起了他的注意。他看见一个细长的白影子蹿下树去，不见了。他知道那是谁。是黄鼠狼影子。
 
-"原来那只讨厌的黄鼠狼又追你了，你就跑来找我帮忙，"他温柔地说，一边哄着快乐杰克到自己跟前来，"以后呀，一回也不用怕，就来这儿。可怜的小家伙，你浑身都在发抖。我知道黄鼠狼追你是什么滋味儿。你呀，跟我梦里被怪物追的感觉准是一个样。哎呀，你的爪子碰我脸那一下，可真把我吓了一大跳！"他一边说，一边轻轻地抚摸快乐杰克，快乐杰克也由着他摸。
+“原来那只讨厌的黄鼠狼又追你了，你就跑来找我帮忙，”他温柔地说，一边哄着快乐杰克到自己跟前来，“以后呀，一回也不用怕，就来这儿。可怜的小家伙，你浑身都在发抖。我知道黄鼠狼追你是什么滋味儿。你呀，跟我梦里被怪物追的感觉准是一个样。哎呀，你的爪子碰我脸那一下，可真把我吓了一大跳！”他一边说，一边轻轻地抚摸快乐杰克，快乐杰克也由着他摸。
 
-"吃早饭啦！"楼下有人喊。
+“吃早饭啦！”楼下有人喊。
 
-"来啦！"布朗农夫家的男孩应了一声，把快乐杰克放到桌上一盘坚果旁边，手忙脚乱地穿起衣服来。
+“来啦！”布朗农夫家的男孩应了一声，把快乐杰克放到桌上一盘坚果旁边，手忙脚乱地穿起衣服来。
 
 ## XXVII. Happy Jack Is Afraid to Go Home / 二十七、快乐杰克不敢回家
 
@@ -1634,14 +1633,14 @@ Happy Jack said this over and over as he sat in the maple tree, trying to decide
 Because he didn't dare to go back to the Green Forest, he spent most of the day in the big maple tree close to Farmer Brown's house. The window had been closed, so he couldn't go inside. He looked at it longingly a great many times during the day, hoping that he would find it open. But he didn't. You see, it was opened only at night when Farmer Brown's boy went to bed, so that he would have plenty of fresh air all night. Of course Happy Jack didn't know that. All his life he had had plenty of fresh air all the time, and he couldn't understand how people could live in houses all shut up.
 
 ===Chinese===
-"哎呀，哎呀！我该怎么办？
+“哎呀，哎呀！我该怎么办？
 我没有了家，所以
 想找个又暖和、又安稳、又安全的地方，
-我呀，没处可去！"
+我呀，没处可去！”
 
 快乐杰克坐在枫树上，把这几句翻来覆去地念，苦苦想主意，看看到底怎么办才好。
 
-"真奇怪，那只松鼠怎么了。看样子他骂骂咧咧的。"布朗太太朝窗外望着说。这正说明，我们不了解人家的底细，就多容易误会人家呀。布朗太太以为快乐杰克在骂人，其实他从头到尾只是又怕又愁，正琢磨着能上哪儿去、做什么才能躲开黄鼠狼影子，心里踏实。
+“真奇怪，那只松鼠怎么了。看样子他骂骂咧咧的。”布朗太太朝窗外望着说。这正说明，我们不了解人家的底细，就多容易误会人家呀。布朗太太以为快乐杰克在骂人，其实他从头到尾只是又怕又愁，正琢磨着能上哪儿去、做什么才能躲开黄鼠狼影子，心里踏实。
 
 因为不敢回绿森林，那一天的大部分工夫，他都待在布朗农夫家旁边的大枫树上。窗户已经关上了，他进不去。一整天，他眼巴巴地望着那扇窗户不知多少回，盼着看见它开着。可它没开。要知道，那扇窗户只在夜里布朗农夫家的男孩上床睡觉的时候才打开，好让他整夜都有新鲜空气。当然，快乐杰克不懂这个。他这辈子时时处处都有的是新鲜空气，他怎么也弄不明白，人怎么能住在关得严严实实的屋子里。
 
@@ -1655,13 +1654,13 @@ Then Farmer Brown's boy noticed how forlorn Happy Jack looked. He remembered Hap
 "I know what's the matter!" he cried. "It's that Weasel. The poor little chap is afraid to go home. We must see what we can do for him. I wonder if he will stay if I make a new house for him. I believe I'll try it and see."
 
 ===Chinese===
-那天下午晚些时候，在学校待了一天的布朗农夫家的男孩，打着口哨进了院子。他一眼就看见了快乐杰克。"哟！你又来啦！一天一顿好饭还不够吗？"他喊道。
+那天下午晚些时候，在学校待了一天的布朗农夫家的男孩，打着口哨进了院子。他一眼就看见了快乐杰克。“哟！你又来啦！一天一顿好饭还不够吗？”他喊道。
 
-"它在这儿待了一整天了。"他妈妈说——她正好走到门口，听见了他的话，"我不知道它怎么了。"
+“它在这儿待了一整天了。”他妈妈说——她正好走到门口，听见了他的话，“我不知道它怎么了。”
 
 这工夫，布朗农夫家的男孩才留意到快乐杰克那副孤苦伶仃的模样。他想起了那天早晨快乐杰克吓得魂飞魄散的样子。
 
-"我知道是怎么回事了！"他喊道，"是那只黄鼠狼。可怜的小家伙，他不敢回家了。咱们得想想能为他做点儿什么。要是我给他做个新房子，不知道他肯不肯住。我打算试试看。"
+“我知道是怎么回事了！”他喊道，“是那只黄鼠狼。可怜的小家伙，他不敢回家了。咱们得想想能为他做点儿什么。要是我给他做个新房子，不知道他肯不肯住。我打算试试看。”
 
 ## XXVIII. Happy Jack Finds a New Home / 二十八、快乐杰克找到新家
 
@@ -1707,11 +1706,11 @@ For a long time Happy Jack looked and looked. Was it a trap? Somehow he couldn't
 With that he went to work happily to make up a bed to suit him, and by the time the first Black Shadow had crept as far as the big maple tree, Happy Jack was curled up fast asleep in his new house.
 
 ===Chinese===
-布朗农夫家的男孩忙了好一阵子，就在那根快乐杰克熟悉得不能再熟悉的树枝上——那根树枝从树干伸向布朗农夫家的男孩的窗户——忙。等他把一切弄到了自己的心意，他就下了梯子，扛着梯子走了。树枝杈上，留下了他胳膊底下夹着的那个怪东西。尽管心里怕，快乐杰克还是好奇。他一点儿一点儿地挪近。他看见的是一个盒子，一头开着一个圆洞，大小正好够他钻过去，洞口前头还有一个小搁板。搁板上摆着他顶喜欢吃的几种坚果。
+布朗农夫家的男孩忙了好一阵子，就在那根从树干伸向布朗农夫家的男孩的窗户、快乐杰克熟悉得不能再熟悉的树枝上忙活。等他把一切弄到了自己的心意，他就下了梯子，扛着梯子走了。树枝杈上，留下了他胳膊底下夹着的那个怪东西。尽管心里怕，快乐杰克还是好奇。他一点儿一点儿地挪近。他看见的是一个盒子，一头开着一个圆洞，大小正好够他钻过去，洞口前头还有一个小搁板。搁板上摆着他顶喜欢吃的几种坚果。
 
 好半天，快乐杰克看了又看。这是个陷阱吗？不知怎么，他就是不能相信是陷阱。他们俩这么要好的朋友，布朗农夫家的男孩干吗要设陷阱捉他呢？末了，那些坚果终于馋得他受不住了。先吃坚果，肯定是安全不过的。那滋味多好呀！不知不觉，坚果就见了底。接着他鼓起勇气朝里头张望。盒子里铺满了软软的干草。对一个没家可归、没处可去的家伙来说，那里面看着实在太叫人动心了。他把头伸了进去。最后，他整个儿钻了进去。里头跟看上去的一样舒服。
 
-"我看呀，"快乐杰克心想，"这小房子就是专为我做的，这些干草就是给我铺的床。铺床嘛，他不大在行，可我猜，他是一片好心。"
+“我看呀，”快乐杰克心想，“这小房子就是专为我做的，这些干草就是给我铺的床。铺床嘛，他不大在行，可我猜，他是一片好心。”
 
 这么一想，他就欢欢喜喜地动手，把床铺得合自己的心意，等头一缕黑影子爬到大枫树跟前的时候，快乐杰克已经蜷在新房子里，睡得又香又甜了。
 
@@ -1729,14 +1728,13 @@ Of course, Black Pussy had soon discovered that Happy Jack was living in the big
 
 ===Chinese===
 最狡猾的、最机灵的、最强壮的、最大胆的，
-也会跟别人一样犯错误——
-年轻的、中年的、年老的，谁也免不了。
+也会像常人一样犯错——无论老中青少。
 
 > ——快乐杰克
 
 松鼠快乐杰克又快活起来了。他喜欢他的新房子——布朗农夫家的男孩为他做的房子，就拴在大枫树上，紧挨着男孩自己住的房子。快乐杰克和布朗农夫家的男孩，比先前更要好了。每天早晨，快乐杰克跳上窗台，再从开着的窗户钻进布朗农夫家的男孩的屋里。在那儿，准有一顿肥肥的山核桃的好早饭等着他。布朗农夫家的男孩有时候睡过了头，快乐杰克就跳上床去叫醒他。他觉得这事儿好玩极了。布朗农夫家的男孩也觉得好玩，不过有时他实在太困，就假装骂上几句，尤其是星期天的早晨——那天他不用像平常那样起大早。
 
-不用说，黑猫普西很快就发现快乐杰克住在大枫树上了，她一坐就是老半天，坐在树底下，抬着眼睛瞪他，眼里放着馋光，其实她一点儿也不馋，她吃的多着呢。好几回她爬上树去捉他。起初他害怕，可他很快发现，黑猫普西在树上可远远不像他在树上那么自在。打那以后，她来捉他，他反倒觉得挺有趣。差不多像做游戏。先冲她喳喳地骂，引她凑得近近的，再趁她十拿九稳以为要逮着了，一下子跳出她的爪子够不着的地方——这可真有意思。过了一些日子，她也认了，只坐在树底下干瞪眼。
+不用说，黑猫普西很快就发现快乐杰克住在大枫树上了，她一坐就是老半天，坐在树底下，抬着眼睛瞪他，眼里放着馋光，其实她一点儿也不馋，她吃得多着呢。好几回她爬上树去捉他。起初他害怕，可他很快发现，黑猫普西在树上可远远不像他在树上那么自在。打那以后，她来捉他，他反倒觉得挺有趣。差不多像做游戏。先冲她喳喳地骂，引她凑得近近的，再趁她十拿九稳以为要逮着了，一下子跳出她的爪子够不着的地方——这可真有意思。过了一些日子，她也认了，只坐在树底下干瞪眼。
 
 ===Original===
 Happy Jack had only one worry now, and this didn't trouble him a great deal. It was possible that Shadow the Weasel might take it into his head to try to surprise him some night. Happy Jack knew that by this time Shadow must know where he was living, for of course Sammy Jay had found out, and Sammy is one of those who tells all he knows. Still, being so close to Farmer Brown's boy gave Happy Jack a very comfortable feeling.
@@ -1748,9 +1746,9 @@ Now all this time Farmer Brown's boy had not forgotten Shadow the Weasel and how
 ===Chinese===
 如今快乐杰克只剩一桩心事，这桩心事也不怎么搅得着他。说不定哪个夜里，黄鼠狼影子会起了念头，想来个突然袭击。快乐杰克知道，到了这会儿，影子准知道他住哪儿了，因为松鸦萨米一定打听到了，而萨米是那种知道什么就说什么的角色。不过，离布朗农夫家的男孩这么近，让快乐杰克心里踏实得很。
 
-这期间，布朗农夫家的男孩可没忘记黄鼠狼影子，没忘记影子是怎么把快乐杰克撵出绿森林的，他好多次琢磨：要是设个陷阱把影子捉住、把他弄走，对其他的小居民来说，岂不是件大好事。可你们知道，他早就不用陷阱了，不知怎么，他一想到设陷阱就别扭，哪怕对付影子这样的捣蛋鬼。后来出了一件事，让布朗农夫家的男孩非常非常生气。一天早晨，他去喂母鸡，发现影子夜里钻进了鸡舍，咬死了三只顶好的小母鸡。这下他下了决心。他确信影子还会再来，他要给影子一个"意外"。他找呀找，找到了影子钻进鸡舍的那个小窟窿，就在那儿安了一个陷阱。
+这期间，布朗农夫家的男孩可没忘记黄鼠狼影子，没忘记影子是怎么把快乐杰克撵出绿森林的，他好多次琢磨：要是设个陷阱把影子捉住、把他弄走，对其他的小居民来说，岂不是件大好事。可你们知道，他早就不用陷阱了，不知怎么，他一想到设陷阱就别扭，哪怕对付影子这样的捣蛋鬼。后来出了一件事，让布朗农夫家的男孩非常非常生气。一天早晨，他去喂母鸡，发现影子夜里钻进了鸡舍，咬死了三只顶好的小母鸡。这下他下了决心。他确信影子还会再来，他要给影子一个“意外”。他找呀找，找到了影子钻进鸡舍的那个小窟窿，就在那儿安了一个陷阱。
 
-"我不愿意这么干，可不能不干了，"他说，"他咬死一只也就罢了，那已经够糟的，可他一口气咬死三只，纯粹是咬死上了瘾。是时候了，得想个法子把他除掉。"
+“我不愿意这么干，可不能不干了，”他说，“他咬死一只也就罢了，那已经够糟的，可他一口气咬死三只，纯粹是咬死上了瘾。是时候了，得想个法子把他除掉。”
 
 ===Original===
 The very next morning Happy Jack saw Farmer Brown's boy coming from the henhouse with something under his arm. He came straight over to the foot of the big maple tree and put the thing he was carrying down on the ground. He whistled to Happy Jack, and as Happy Jack came down to see what it was all about, Farmer Brown's boy grinned. "Here's a friend of yours you probably will be glad to see," said he.
@@ -1758,7 +1756,7 @@ The very next morning Happy Jack saw Farmer Brown's boy coming from the henhouse
 At first, all Happy Jack could make out was a kind of wire box. Then he saw something white inside, and it moved. Very suspiciously Happy Jack came nearer. Then his heart gave a great leap. That wire box was a cage, and glaring between the wires with red, angry eyes was Shadow the Weasel! He was a prisoner! Right away Happy Jack was so excited that he acted as if he were crazy. He no longer had a single thing to be afraid of. Do you wonder that he was excited?
 
 ===Chinese===
-就在第二天早晨，快乐杰克看见布朗农夫家的男孩从鸡舍那边走过来，胳膊底下夹着个东西。他径直走到大枫树底下，把夹着的东西放在地上。他朝快乐杰克打了个呼哨，等快乐杰克下来看个究竟，布朗农夫家的男孩咧嘴一笑："有位你的老朋友，你见了准高兴。"
+就在第二天早晨，快乐杰克看见布朗农夫家的男孩从鸡舍那边走过来，胳膊底下夹着个东西。他径直走到大枫树底下，把夹着的东西放在地上。他朝快乐杰克打了个呼哨，等快乐杰克下来看个究竟，布朗农夫家的男孩咧嘴一笑：“有位你的老朋友，你见了准高兴。”
 
 起初，快乐杰克只看出那是个铁丝盒子。接着他瞧见里头有个白乎乎的东西，还在动。快乐杰克疑疑惑惑地凑近了。突然，他的心猛地一跳。那个铁丝盒子是个笼子，铁丝中间瞪着一双又红又凶的眼睛的，正是黄鼠狼影子！他成了俘虏啦！一下子，快乐杰克激动得跟疯了似的。他再也没有一丁点儿可怕的东西了。你说他激动不激动？
 
@@ -1794,7 +1792,7 @@ Of course Happy Jack hastened to tell everybody he met all about Shadow, so it w
 
 于是快乐杰克在树上蹿上蹿下，激动得不得了，舌头跑得跟腿一样快。他要让大伙儿全知道，影子终于成了俘虏。起初他不敢太靠近笼子。要知道，他怕影子怕了那么久，哪怕影子毫无还手之力了，他心里还有点怕。可是渐渐地，快乐杰克胆子大了，凑得非常近。然后，他开始干起一点儿也不光彩的事来了。他骂影子，笑话影子，还告诉影子他现在一点儿也不怕他了。这些呀，傻透了，还不仅如此——这就像去打一个毫无还手之力的对手。
 
-不用说，快乐杰克逢人就赶紧把影子的事讲上一通，所以没多久，影子的"客人"就多起来了。只要布朗农夫家的男孩不在跟前，准有一个或者几个从前怕影子的居民跑来奚落他、取笑他。不知怎么，人家倒了霉，好像总是这个样子。要知道，没什么可怕的时候，装出大胆勇敢的模样，太容易了。当然，那压根儿算不上勇敢，虽然好多人偏偏以为算。
+不用说，快乐杰克逢人就赶紧把影子的事讲上一通，所以没多久，影子的“客人”就多起来了。只要布朗农夫家的男孩不在跟前，准有一个或者几个从前怕影子的居民跑来奚落他、取笑他。不知怎么，人家倒了霉，好像总是这个样子。要知道，没什么可怕的时候，装出大胆勇敢的模样，太容易了。当然，那压根儿算不上勇敢，虽然好多人偏偏以为算。
 
 ===Original===
 Now what do you think that right down in their hearts all these little people who came to jeer at Shadow the Weasel hoped they would see? Why, they hoped they would see Shadow afraid. Yes, sir, that is just what they hoped. But they didn't. That is where they were disappointed. Not once did Shadow show the least sign of fear. He didn't know what Farmer Brown's boy would do with him, and he had every reason to fear that if he was not to be kept a prisoner for the rest of his natural life, something dreadful would be the end. But he was too proud and too brave to let anyone know that any such fear ever entered his mind. Whatever his faults, Shadow is no coward. He boldly took bits of meat which Farmer Brown's boy brought to him, and not once appeared in the least afraid, so that, much as he disliked him, Farmer Brown's boy actually had to admire him. He was a prisoner, but he kept just as stout a heart as ever.
@@ -1830,7 +1828,7 @@ When the little people of the Green Forest and Green Meadows who fear Shadow the
 But these little people with the foolish tongues didn't stop to think of what might happen. They just took it for granted that Shadow never again would run wild and free in the Green Forest, and so they just let their tongues run and enjoyed doing it. Perhaps they wouldn't have, if they could have known just what was going on in the mind of Farmer Brown's boy. Ever since he had found Shadow in the trap which he had set for him in the henhouse, Farmer Brown's boy had been puzzling over what he should do with his prisoner. At first he had thought he would keep him in a cage the rest of his life. But somehow, whenever he looked into Shadow's fierce little eyes and saw how unafraid they looked, he got to thinking of how terrible it must be to be shut up in a little narrow cage when one has had all the Green Forest in which to go and come. Then he thought that he would kill Shadow and put him out of his misery at once.
 
 ===Chinese===
-绿森林和绿草地上那些怕黄鼠狼影子的居民，发现他成了俘虏，好多都特意挑没人的时候来"探望"他，专为笑话他、逗弄他，告诉他他们不怕他了，说他成了俘虏他们高兴着呢，还说他们认定他准没好下场，盼着他早点儿没好下场。影子一句嘴也不还。他没傻到那份儿上。他只是把背转过去。可是所有这些可恶的话，他一句一句全记在了心里，他打定了主意：哪天重获自由，要让那些蠢舌头——那些想让他比本来更难受的蠢舌头——日子不好过。
+绿森林和绿草地上那些怕黄鼠狼影子的居民，发现他成了俘虏，好多都特意挑没人的时候来“探望”他，专为笑话他、逗弄他，告诉他他们不怕他了，说他成了俘虏他们高兴着呢，还说他们认定他准没好下场，盼着他早点儿没好下场。影子一句嘴也不还。他没傻到那份儿上。他只是把背转过去。可是所有这些可恶的话，他一句一句全记在了心里，他打定了主意：哪天重获自由，要让那些蠢舌头——那些想让他比本来更难受的蠢舌头——日子不好过。
 
 可是这些长着蠢舌头的小家伙，压根儿不去想想往后会怎么样。他们只顾想当然，认定影子再也不能在绿森林里自由自在地撒野了，于是由着舌头乱跑，还说得津津有味。要是他们知道布朗农夫家的男孩心里正盘算什么，也许就不敢了。自从在鸡舍安的陷阱里捉住影子，布朗农夫家的男孩就一直在琢磨：这个俘虏该怎么处置。起初他想，就关在笼子里养他一辈子。可不知怎么，每回他望着影子那双凶巴巴的小眼睛，看见那眼神里没有一丝害怕，他就想起：一个来去自由惯了整座绿森林的家伙，被关在窄小的笼子里，该是多么可怕。于是他又想，干脆杀了影子，一下子把他从苦楚里解脱出来。
 
@@ -1846,13 +1844,13 @@ Happy Jack blinked at the empty cage. Then he began to ask in a scolding tone, "
 Farmer Brown's boy just smiled and tossed a nut to Happy Jack. And far up in the Old Pasture, Shadow the Weasel was once more free. It was well for Happy Jack's peace of mind that he didn't know that.
 
 ===Chinese===
-"他咬死了我的小母鸡，又老是追杀绿森林和绿草地上那些不害人的小居民，他该杀。"布朗农夫家的男孩想，"他是个祸害。"
+“他咬死了我的小母鸡，又老是追杀绿森林和绿草地上那些不害人的小居民，他该杀。”布朗农夫家的男孩想，“他是个祸害。”
 
 接着他想起，说到底，影子也是大自然老妈妈的一个小居民，在大自然老妈妈的宏大安排里，他必有他的用处。他看着再坏，她也必有使他的地方。也许，就是让别的居民怕着他，学会更机灵、更会照顾自己，好更能担起各自的本分。越这么想，布朗农夫家的男孩越下不了杀他的决心。可是，既不能关他一辈子，又不能杀他，那能怎么办呢？
 
-一天早晨，他皱着眉头低头瞅着影子，正琢磨这个难题，一个妙主意冒了出来。"我知道怎么办啦！"他喊了一声。二话不说，他提起装着影子的笼子，动身穿过绿草地走了——你们知道，如今的绿草地一点儿也不绿，全叫雪盖住了。快乐杰克望着他走远，看不见了。他是朝老牧场的方向去的。他去了好半天，回来的时候，笼子空了。
+一天早晨，他皱着眉头低头瞅着影子，正琢磨这个难题，一个妙主意冒了出来。“我知道怎么办啦！”他喊了一声。二话不说，他提起装着影子的笼子，动身穿过绿草地走了——你们知道，如今的绿草地一点儿也不绿，全叫雪盖住了。快乐杰克望着他走远，看不见了。他是朝老牧场的方向去的。他去了好半天，回来的时候，笼子空了。
 
-快乐杰克对着空笼子直眨眼。接着他喳喳地追问起来："你把他怎么了？你把他怎么了？"
+快乐杰克对着空笼子直眨眼。接着他喳喳地追问起来：“你把他怎么了？你把他怎么了？”
 
 布朗农夫家的男孩只是笑一笑，丢给快乐杰克一颗坚果。而在老牧场远远的那一头，黄鼠狼影子重获自由了。幸好快乐杰克不知道这个，不然他心里哪得安宁。
 
@@ -1890,7 +1888,7 @@ So Happy Jack was just as happy as a fat Gray Squirrel with nothing to worry him
 But nothing that Sammy Jay could say troubled Happy Jack; and Sammy would fly away quite put out because he couldn't spoil Happy Jack's happiness the least little bit.
 
 ===Chinese===
-"他把影子结果啦，就是这么回事！"快乐杰克自言自语——因为要是他处在布朗农夫家男孩的地位，他就会这么办。于是一旦认定影子落得了这么个下场，他立刻把这话告诉了所有的朋友，自己更是快活到了天上去。要知道，他觉得自己再没有什么可发愁的了。真的，快乐杰克快活极了。他喜欢布朗农夫家的男孩给他做的那座房子，就架在大枫树上，紧挨着男孩自己的家。吃的是笃定的，因为布朗农夫家的男孩一直惦记着这事儿，结果快乐杰克都吃胖了。绿森林里的敌人，谁也不敢靠近布朗农夫的家，他真正要提防的，只剩黑猫普西了。到这会儿，他也不怕她了，一点儿也不怕了。说真的，他倒挺爱逗她来追自己呢。她趴在台阶上打盹的时候，他就爱悄悄凑到跟前，喳地一声把她惊醒，然后飞快逃上最近的一棵树，站在树上把她骂个痛快。他跟布朗太太交上了朋友，跟布朗农夫也交上了朋友，甚至觉得自己跟猎犬鲍泽也差不多算朋友了。有时候，他会爬上鲍泽小屋的屋顶，趁鲍泽睡着，把核桃壳丢在他脑袋上。可笑的是，鲍泽好像从来不计较。他会懒洋洋地睁开眼睛，朝快乐杰克眨一眨，尾巴在地上扑腾扑腾。他好像觉得，如今快乐杰克也是家里的一员了，跟他一样。
+“他把影子结果啦，就是这么回事！”快乐杰克自言自语——因为要是他处在布朗农夫家男孩的地位，他就会这么办。于是一旦认定影子落得了这么个下场，他立刻把这话告诉了所有的朋友，自己更是快活到了天上去。要知道，他觉得自己再没有什么可发愁的了。真的，快乐杰克快活极了。他喜欢布朗农夫家的男孩给他做的那座房子，就架在大枫树上，紧挨着男孩自己的家。吃的是笃定的，因为布朗农夫家的男孩一直惦记着这事儿，结果快乐杰克都吃胖了。绿森林里的敌人，谁也不敢靠近布朗农夫的家，他真正要提防的，只剩黑猫普西了。到这会儿，他也不怕她了，一点儿也不怕了。说真的，他倒挺爱逗她来追自己呢。她趴在台阶上打盹的时候，他就爱悄悄凑到跟前，喳地一声把她惊醒，然后飞快逃上最近的一棵树，站在树上把她骂个痛快。他跟布朗太太交上了朋友，跟布朗农夫也交上了朋友，甚至觉得自己跟猎犬鲍泽也差不多算朋友了。有时候，他会爬上鲍泽小屋的屋顶，趁鲍泽睡着，把核桃壳丢在他脑袋上。可笑的是，鲍泽好像从来不计较。他会懒洋洋地睁开眼睛，朝快乐杰克眨一眨，尾巴在地上扑腾扑腾。他好像觉得，如今快乐杰克也是家里的一员了，跟他一样。
 
 就这样，一只无忧无虑的胖灰松鼠能有多快活，快乐杰克就有多快活。他快活得太扎眼了，连松鸦萨米都眼红了。你们知道，萨米是天生的搅事精。他每天早晨都来看快乐杰克，一边享用总给他摆着的好东西——布朗农夫家的男孩总是备着吃的，给这些带翅膀的小家伙们——一边阴一句阳一句地暗示：这样的好心好意靠不住，早晚要出事。有的人就是这么个脾气，老疑神疑鬼。
 
@@ -1910,16 +1908,15 @@ Sammy Jay chuckled as he flew across the snow-covered Green Meadows on his way t
 "Don't know what started me off to the Old Pasture this afternoon, but I'm glad I went. My, my, my, but I'm glad I went," said he, as he fluffed out his feathers and prepared to tuck his head under his wing. "It pays to snoop around in this world and see what is going on. I learned a long time ago not to believe everything I hear, and that the surest way to make sure of things is to find out for myself. Nothing like using my own eyes and my own ears. Well, I must get to sleep." He began to chuckle again, and he was still chuckling as he fell asleep.
 
 ===Chinese===
-好事做得再好，常常没人记得；
-可犯了一次错，谁也不让你忘。
+好事做得再好，常常没人记得；可犯了一次错，谁也不让你忘。
 
 > ——快乐杰克
 
 松鸦萨米飞过积雪的绿草地，朝绿森林的家去，一路嘿嘿直乐。他乐了又乐。光听那笑声，你准会以为，不是他想起了什么美事，就是他碰上了什么美事。有一回他转向布朗农夫家的方向，可一看见黑影子们正从紫山后面爬出来，又改了主意，重新朝绿森林飞去。
 
-"今天太晚了。也该回家了。这事儿搁到明天也不迟。"他嘟囔着。接着他又嘿嘿直乐，一直乐到大铁杉树下——那棵树枝叶密密匝匝，他夜夜睡在那上头。
+“今天太晚了。也该回家了。这事儿搁到明天也不迟。”他嘟囔着。接着他又嘿嘿直乐，一直乐到大铁杉树下——那棵树枝叶密密匝匝，他夜夜睡在那上头。
 
-"不知道今天下午是什么风把我吹到老牧场去的，可我去了真值。哎呀呀，去了真值。"他说着，抖开羽毛，预备把脑袋插到翅膀底下去。"在这世上啊，四下里探听探听，看看有什么动静，准没错。我老早就学会了：耳听的不全信；要弄个水落石出，顶牢靠的法子就是亲眼去看、亲耳去听。什么也比不上自己的眼睛、自己的耳朵。好啦，得睡了。"他又嘿嘿乐起来，乐着乐着就睡着了。
+“不知道今天下午是什么风把我吹到老牧场去的，可我去了真值。哎呀呀，去了真值。”他说着，抖开羽毛，预备把脑袋插到翅膀底下去。“在这世上啊，四下里探听探听，看看有什么动静，准没错。我老早就学会了：耳听的不全信；要弄个水落石出，顶牢靠的法子就是亲眼去看、亲耳去听。什么也比不上自己的眼睛、自己的耳朵。好啦，得睡了。”他又嘿嘿乐起来，乐着乐着就睡着了。
 
 ===Original===
 The next morning Sammy Jay was astir at the very first sign of light. He waited just long enough to see that every feather was in place, for Sammy is a bit vain, and very particular about his dress. Then he headed straight for Farmer Brown's house. Just as he expected he found Happy Jack Squirrel was awake, for Happy Jack is an early riser.
@@ -1937,15 +1934,15 @@ Happy Jack looked flattered. "That was very nice of him," said he. "Who was it?"
 ===Chinese===
 第二天早晨，天刚蒙蒙亮，松鸦萨米就忙活开了。他只耽搁到把每根羽毛都捋得停停当当——萨米有点儿爱美，穿衣打扮顶讲究——就径直朝布朗农夫家飞去。正如他所料，松鼠快乐杰克已经醒了，因为快乐杰克起得早。
 
-"早安哪，"松鸦萨米说，还使劲儿把嗓音放得又滑又甜——这对萨米可是难上加难，要知道，他的嗓音天生又粗又难听。"瞧你，还是那么快活。"
+“早安哪，”松鸦萨米说，还使劲儿把嗓音放得又滑又甜——这对萨米可是难上加难，要知道，他的嗓音天生又粗又难听。“瞧你，还是那么快活。”
 
-"我当然快活，"快乐杰克答道，"我干吗不快活？我一丁点儿心事也没有。我当然快活，也盼着你跟我一样快活。我这就要去吃早饭了，吃完了，还要更快活呢。"
+“我当然快活，”快乐杰克答道，“我干吗不快活？我一丁点儿心事也没有。我当然快活，也盼着你跟我一样快活。我这就要去吃早饭了，吃完了，还要更快活呢。”
 
-"可不是嘛。一顿好早饭，最能让人快活了。"松鸦萨米说着，顺嘴叼了几口拴在枫树枝上的板油。"对了，昨天我碰见你的一位老朋友了。他特意向你问好。倒没说捎什么爱呀之类的，可他说，希望你还是那么健壮、那么富态，还说改天还要来看你呢。他说呀，他还没见过谁像你这样百看不厌的。"
+“可不是嘛。一顿好早饭，最能让人快活了。”松鸦萨米说着，顺嘴叼了几口拴在枫树枝上的板油。“对了，昨天我碰见你的一位老朋友了。他特意向你问好。倒没说捎什么爱呀之类的，可他说，希望你还是那么健壮、那么富态，还说改天还要来看你呢。他说呀，他还没见过谁像你这样百看不厌的。”
 
-快乐杰克听着怪受用的。"他真客气。"他说，"是谁呀？"
+快乐杰克听着怪受用的。“他真客气。”他说，“是谁呀？”
 
-"你猜。"萨米答。
+“你猜。”萨米答。
 
 ===Original===
 Happy Jack scratched his head thoughtfully. There were not many friends in winter. Most of them were asleep or had gone to the far away southland.
@@ -1979,29 +1976,29 @@ With this, off flew Sammy Jay, chuckling as if he thought he had done a very sma
 ===Chinese===
 快乐杰克挠着脑袋苦想。冬天里的朋友不多。大多数不是冬眠了，就是远走高飞去了南方。
 
-"彼得兔。"他试着猜。
+“彼得兔。”他试着猜。
 
 萨米摇头。
 
-"臭鼬吉米！"
+“臭鼬吉米！”
 
 萨米又摇头。
 
-"野兔跳跳！"
+“野兔跳跳！”
 
-"再猜。"萨米说，暗暗直乐。
+“再猜。”萨米说，暗暗直乐。
 
-"小水獭乔！"
+“小水獭乔！”
 
-"不对。"萨米答。
+“不对。”萨米答。
 
-"我猜不着了。到底是谁呀？快告诉我吧。"快乐杰克央求道。
+“我猜不着了。到底是谁呀？快告诉我吧。”快乐杰克央求道。
 
-"是黄鼠狼影子！"萨米得意洋洋地喊。
+“是黄鼠狼影子！”萨米得意洋洋地喊。
 
-快乐杰克手里正要吃的坚果掉了，眼睛里的快活不见了，一种活脱脱是害怕的东西越长越大。"我——我不信，"他结结巴巴地说，"布朗农夫家的男孩把他带走了，把他结果了。我亲眼看见他带走的。"
+快乐杰克手里正要吃的坚果掉了，眼睛里的快活不见了，一种活脱脱是害怕的东西越长越大。“我——我不信，”他结结巴巴地说，“布朗农夫家的男孩把他带走了，把他结果了。我亲眼看见他带走的。”
 
-"可你没看见他把影子结果掉呀，"萨米一口咬定，"因为他压根儿没那么办。他把影子带到老牧场顶顶远的那头放了，昨天我还在那儿看见他呢。这就是瞎猜的下场。影子没死，跟你活得好好的一个样。好啦，我该走了。祝你早饭吃得香。"
+“可你没看见他把影子结果掉呀，”萨米一口咬定，“因为他压根儿没那么办。他把影子带到老牧场顶顶远的那头放了，昨天我还在那儿看见他呢。这就是瞎猜的下场。影子没死，跟你活得好好的一个样。好啦，我该走了。祝你早饭吃得香。”
 
 说完，松鸦萨米飞走了，一路嘿嘿直乐，好像搅了快乐杰克的心绪是干了件顶顶聪明的事——由此可见，有些人的怪念头真是没治了。
 

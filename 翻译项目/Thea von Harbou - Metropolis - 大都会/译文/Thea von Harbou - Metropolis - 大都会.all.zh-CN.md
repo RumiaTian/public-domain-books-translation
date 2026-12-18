@@ -226,7 +226,7 @@ Infected, Freder also began to laugh. But the glee of the maidens swelled to a s
 
 她的嘴没有涂胭脂，却仍是石榴红。她那样毫无心机地俯望着杯中饮品微笑，惹得别的姑娘们放声大笑。
 
-弗雷德尔受了感染，也笑起来。可调饮的姑娘不知大家在笑什么，困惑的红晕从她石榴色的嘴漫上她光泽的胯部，姑娘们的欢悦随之涨成一场风暴。笑声又感染了朋友们，毫无缘由，只因为他们年轻无忧，便加入这欢快的声浪。像一道欢声震响的彩虹，一阵又一阵的笑声兴冲冲地在年轻人们的头顶弓起。
+弗雷德尔受了感染，也笑起来。可那调酒的姑娘不知大家在笑什么，困惑的红晕从她石榴色的嘴漫上她光泽的胯部，姑娘们的欢悦随之涨成一场风暴。笑声又感染了朋友们，毫无缘由，只因为他们年轻无忧，便加入这欢快的声浪。像一道欢声震响的彩虹，一阵又一阵的笑声兴冲冲地在年轻人们的头顶弓起。
 
 ===Original===
 
@@ -240,7 +240,7 @@ She released the children and stretched forward her hand, motioning towards the 
 
 ===Chinese===
 
-突然——突然——弗雷德尔转过头去。他那双搭在调饮姑娘胯上的手松开了她，垂落身旁，仿佛死了一般。笑声停了，朋友们没有一个动弹。那些穿锦缎、裸着肢体的小女人，也没有一个动一下手脚。她们站着，望着。
+突然——突然——弗雷德尔转过头去。他那双搭在小调酒女（drink-mixer）胯上的手松开了她，垂落身旁，仿佛死了一般。笑声停了，朋友们没有一个动弹。那些穿锦缎、裸着肢体的小女人，也没有一个动一下手脚。她们站着，望着。
 
 永恒花园的门开了，一队孩子从门里走进来。他们全都手拉着手。他们长着侏儒的脸，灰暗而苍老。他们是一个个小鬼似的骨架，罩着褪色的破衣烂衫。他们有无色的头发和无色的眼睛。他们迈着瘦削的赤脚行走。他们无声地跟着自己的领路人。
 
@@ -284,7 +284,7 @@ With a leisurely movement, Freder bent towards her and suddenly twitched the mas
 
 然后她把目光从他身上移开，微微俯身，重新牵起孩子们的手，转身领着队伍走了出去。门在她身后阖上；仆役们连声致歉，说未能拦下这场变故，随后也消失了。一切归于空与静。若不是姑娘带着她那支灰色的孩子队伍，出现在这么多的人面前，为这事件留下这么多见证人，他们准会把它归为一场幻觉。
 
-弗雷德尔身旁，在灯光照亮的镶嵌画地面上，缩着那个小小的调饮姑娘，抑制不住地抽泣。
+弗雷德尔身旁，在灯光照亮的镶嵌画地面上，缩着那个小调酒女，抑制不住地抽泣。
 
 弗雷德尔从容地朝她俯下身，突然一把扯下她眼上的面罩——那条窄窄的黑色面罩。
 
@@ -298,11 +298,11 @@ Freder dropped the black piece of stuff. The drink-mixer pounced quickly upon it
 
 ===Chinese===
 
-调饮姑娘尖叫起来，仿佛被人撞见一丝不挂。她的双手飞起，抓着，僵僵地悬在半空。
+小调酒女尖叫起来，仿佛被人撞见一丝不挂。她的双手飞起，抓着，僵僵地悬在半空。
 
 一张小小的彩绘面孔惊恐地瞪着那个男人。这样暴露出来的双眼毫无神采，全然空洞。被夺去面罩之魅力的这张小脸，说不出的怪异。
 
-弗雷德尔丢下那块黑色的东西。调饮姑娘敏捷地扑上去，把脸遮住。弗雷德尔环顾四周。
+弗雷德尔丢下那块黑色的东西。小调酒女敏捷地扑上去，把脸遮住。弗雷德尔环顾四周。
 
 ===Original===
 
@@ -542,11 +542,11 @@ Metropolis did not know what Sunday was. Metropolis knew neither high days nor h
 
 他们全都长着同样的脸。他们全都像有一千岁。他们垂着拳头走，他们垂着头走。不，他们把脚向前踩，却不是在行走。新巴别塔敞开的大门——大都会的机器中枢——把人群咽下去，又把人群呕出来。
 
-当新鲜的活动食物从大门里消失，那咆哮的声音终于静了。于是，大都会那永不停歇、搏动不止的低鸣又变得可以听见，造成一种寂静的效果，一种深深的宽慰。大都会颅腔里身为伟大大脑的那个人，已不再把手指按在蓝色金属板上。
+当新鲜的活的食物从大门里消失，那咆哮的声音终于静了。于是，大都会那永不停歇、搏动不止的低鸣又变得可以听见，造成一种寂静的效果，一种深深的宽慰。大都会颅腔里身为伟大大脑的那个人，已不再把手指按在蓝色金属板上。
 
 十个小时后，他会让这头机器巨兽重新咆哮。再过十个小时，又一次。永远如此，永远如此，从不松开那十小时的钳锁。
 
-大都会不知道星期日是什么。大都会既不识节庆，也不识假日。大都会拥有世界上最圣洁的大教堂，缀满繁富的哥特式花饰。在只有编年史才能讲述的年代里，塔上头戴星辰的圣母，曾像一位母亲，从她金色的披风里，深深、深深地俯望虔诚的红色屋顶；她恩慈的唯一伴侣，是在滴水嘴兽的槽穴里筑巢的鸽群，和那以四位大天使之名叫响的钟——其中最壮丽的，是圣米迦勒（Saint Michael）。
+大都会不知道星期日是什么。大都会既不识节庆，也不识假日。大都会拥有世界上最圣洁的大教堂，缀满繁富的哥特式花饰。在只有编年史才能讲述的年代里，塔上头戴星辰的圣母，曾像一位母亲，从她金色的披风里，深深、深深地俯望虔诚的红色屋顶；她恩慈的唯一伴侣，是在滴水兽（gargoyle）的槽穴里筑巢的鸽群，和那以四位大天使之名叫响的钟——其中最壮丽的，是圣米迦勒（Saint Michael）。
 
 ===Original===
 
@@ -748,7 +748,7 @@ He went.
 
 ===Chinese===
 “您说得对。是个差错。已经纠正了。”他面无表情地报告。
-“谢谢。”没有一瞥。没有一个手势。“已通知G———银行把薪水付给你。晚安。”
+“谢谢。”没有一瞥。没有一个手势。“已通知G——银行把薪水付给你。晚安。”
 年轻人一动不动地站着。三秒，四秒，五秒，六秒，从那巨大的计时器上弹落。两只空洞的眼睛在年轻人灰白的脸上灼烧，把恐惧的烙印烫进弗雷德尔的视野。
 约·弗雷德森的一侧肩膀从容地动了动。
 “晚安。”年轻人说，声音像被扼住了。
@@ -836,7 +836,7 @@ The expression of patience on Joh Fredersen’s face deepened.
 弗雷德尔抬起头，抬起那双深陷忧扰的眼睛。
 “我现在跟不上你了，父亲。”他说，仿佛很痛苦。
 约·弗雷德森脸上的耐心之色更深了。
-“那个人，”他平静地说，“是我的第一秘书！他领的薪水是上一个的八倍。这就等于一项义务：干出八倍的活来。对我，而不是对他自己。明天，第五秘书会坐上他的位子。一周之内，他就会让另外四个显得多余。我用得着那样的人。”
+“那个人，”他平静地说，“是我的第一秘书！他领的薪水是最后一位的八倍。这就等于一项义务：干出八倍的活来。对我，而不是对他自己。明天，第五秘书会坐上他的位子。一周之内，他就会让另外四个显得多余。我用得着那样的人。”
 
 ===Original===
 “Because he saves four others.”
@@ -898,7 +898,7 @@ Seconds, seconds, seconds of silence. Then it was as though the son, uprooting a
 “I do not know for what they are fitted,” said Freder, expressionlessly: his head fell upon his breast as though almost severed from his neck. “I only know what I saw﻿—and that it was dreadful to look upon﻿ ﻿… I went through the machine-rooms﻿—they were like temples. All the great gods were living in white temples. I saw Baal and Moloch, Huitziopochtli and Durgha; some frightfully companionable, some terribly solitary. I saw Juggernaut’s divine car and the Towers of Silence, Muhammad’s curved sword, and the crosses of Golgotha. And all machines, machines, machines, which, confined to their pedestals, like deities to their temple thrones, from the resting places which bore them, lived their god-like lives: Eyeless but seeing all, earless but hearing all, without speech, yet, in themselves, a proclaiming mouth﻿—not man, not woman, and yet engendering, receptive, and productive﻿—lifeless, yet shaking the air of their temples with the never-expiring breath of their vitality. And, near the god-machines, the slaves of the god-machines: the men who were as though crushed between machine companionability and machine solitude. They have no loads to carry: the machine carries the loads. They have not to lift and push: the machine lifts and pushes. They have nothing else to do but eternally one and the same thing, each in this place, each at his machine. Divided into periods of brief seconds, always the same clutch at the same second, at the same second. They have eyes, but they are blind but for one thing, the scale of the manometer. They have ears, but they are deaf but for one thing, the hiss of their machine. They watch and watch, having no thought but for one thing: should their watchfulness waver, then the machine awakens from its feigned sleep and begins to race, racing itself to pieces. And the machine, having neither head nor brain, with the tension of its watchfulness, sucks and sucks out the brain from the paralysed skull of its watchman, and does not stay, and sucks, and does not stay until a being is hanging to the sucked-out skull, no longer a man and not yet a machine, pumped dry, hollowed out, used up. And the machine which has sucked out and gulped down the spinal marrow and brain of the man and has wiped out the hollows in his skull with the soft, long tongue of its soft, long hissing, the maching gleams in its silver-velvet radiance, anointed with oil, beautiful, infallible﻿—Baal and Moloch, Huitzilopochtli and Durgha. And you, father, you press your fingers upon the little blue metal plate near your right hand, and your great glorious, dreadful city of Metropolis roars out, proclaiming that she is hungry for fresh human marrow and human brain and then the living food rolls on, like a stream, into the machine-rooms, which are like temples, and that, just used, is thrown up﻿ ﻿…”
 
 ===Chinese===
-“我不知道他们胜任什么。”弗雷德尔面无表情地说；他的头垂到胸前，几乎像要与颈项断开。“我只知道我看见了什么——而且那景象惨不忍睹……我穿过了机器大厅——它们像神庙。所有伟大的神祇都住在白色神庙里。我看见了巴力（Baal）与摩洛克（Moloch），惠齐洛波契特里（Huitziopochtli）与杜尔迦（Durgha）；有的神亲和得吓人，有的神孤独得可怕。我看见了贾格纳特（Juggernaut）的圣车与寂静之塔，穆罕默德的弯刀，各各他（Golgotha）的十字架。而这一切全是机器，机器，机器，它们被拘在基座上，如同神祇被拘在神庙的宝座上，从生下它们的那方歇息之地，过它们神一般的日子：没有眼睛，却看见一切；没有耳朵，却听见一切；没有言语，自身却是一张宣告的嘴——非男非女，却能孕育，能接纳，能生产——没有生命，却用那永不衰竭的生机之息，撼动着它们神庙的空气。而在神机器近旁的，是神机器的奴隶：那些人，仿佛被碾碎在机器的亲和与机器的孤绝之间。他们没有重负要扛：重负由机器扛。他们不必举，不必推：举与推由机器来做。他们别无一事可做，只永远做同一件事，各人在各人的位置，各人在各人的机器前。被切分成一秒秒的短周期，总在同一秒抓住同一个把手，总在同一秒。他们有眼睛，却除了一样东西之外全盲：压力计的刻度。他们有耳朵，却除了一样东西之外全聋：他们那台机器的嘶鸣。他们守望着，守望着，心里只装着一件事：只要他们的守望有一瞬动摇，机器就会从假寐中醒来，开始飞转，转到自己粉身碎骨。而这没有头颅、没有头脑的机器，用它警觉的张力，一口一口吸出它守望人瘫痪颅骨里的脑髓，一口一口，不肯停歇，吸了又吸，不肯停歇，直到一个东西挂在那被吸空的头骨下面——不再是人，也还不是机器，被抽干，被掏空，被用尽。而这台吸尽、吞下了人的脊髓与脑髓、又用它那柔软悠长的嘶鸣的柔软悠长的舌头舔净他颅骨内腔的机器——那机器在银绒的光泽里熠熠生辉，膏过油，美丽，无误——巴力与摩洛克，惠齐洛波契特里与杜尔迦。而你，父亲，你把手指按在你右手边那块小小的蓝色金属板上，你那伟大、辉煌、可怖的大都会城便轰鸣起来，宣告她渴求新鲜的人髓与人脑，于是活的食粮滚滚而来，像一道洪流，涌进那如同神庙的机器大厅，而那刚刚用过的，又被呕了出来……
+“我不知道他们胜任什么。”弗雷德尔面无表情地说；他的头垂到胸前，几乎像要与颈项断开。“我只知道我看见了什么——而且那景象惨不忍睹……我穿过了机器大厅——它们像神庙。所有伟大的神祇都住在白色神庙里。我看见了巴力（Baal）与摩洛（Moloch），维齐洛波奇特利（Huitzilopochtli）与杜尔迦（Durgha）；有的神亲和得吓人，有的神孤独得可怕。我看见了贾格纳特（Juggernaut）的圣车与寂静之塔，穆罕默德的弯刀，各各他（Golgotha）的十字架。而这一切全是机器，机器，机器，它们被拘在基座上，如同神祇被拘在神庙的宝座上，从生下它们的那方歇息之地，过它们神一般的日子：没有眼睛，却看见一切；没有耳朵，却听见一切；没有言语，自身却是一张宣告的嘴——非男非女，却能孕育，能接纳，能生产——没有生命，却用那永不衰竭的生机之息，撼动着它们神庙的空气。而在神机器近旁的，是神机器的奴隶：那些人，仿佛被碾碎在机器的亲和与机器的孤绝之间。他们没有重负要扛：重负由机器扛。他们不必举，不必推：举与推由机器来做。他们别无一事可做，只永远做同一件事，各人在各人的位置，各人在各人的机器前。被切分成一秒秒的短周期，总在同一秒抓住同一个把手，总在同一秒。他们有眼睛，却除了一样东西之外全盲：压力计的刻度。他们有耳朵，却除了一样东西之外全聋：他们那台机器的嘶鸣。他们守望着，守望着，心里只装着一件事：只要他们的守望有一瞬动摇，机器就会从假寐中醒来，开始飞转，转到自己粉身碎骨。而这没有头颅、没有头脑的机器，用它警觉的张力，一口一口吸出它守望人瘫痪颅骨里的脑髓，一口一口，不肯停歇，吸了又吸，不肯停歇，直到一个东西挂在那被吸空的头骨下面——不再是人，也还不是机器，被抽干，被掏空，被用尽。而这台吸尽、吞下了人的脊髓与脑髓、又用它那柔软悠长的嘶鸣的柔软悠长的舌头舔净他颅骨内腔的机器——那机器在银绒的光泽里熠熠生辉，膏过油，美丽，无误——巴力与摩洛，维齐洛波奇特利与杜尔迦。而你，父亲，你把手指按在你右手边那块小小的蓝色金属板上，你那伟大、辉煌、可怖的大都会城便轰鸣起来，宣告她渴求新鲜的人髓与人脑，于是活的食粮滚滚而来，像一道洪流，涌进那如同神庙的机器大厅，而那刚刚用过的，又被呕了出来……
 
 ===Original===
 His voice failed him. He struck his fists violently together, and looked at his father.
@@ -925,7 +925,7 @@ Freder laughed. The laugh came so dry, so parched, from his lips that Joh Freder
 
 ===Chinese===
 弗雷德尔笑了。那笑声从他唇间涌出时那样干、那样焦渴，约·弗雷德森猛地抬起头，从眯起的眼睑后面看着儿子。他的眉毛缓缓扬起。
-“你难道不怕吗，父亲（假定统计是对的，人的消耗正愈演愈烈、越来越快），有朝一日，那些吃人的神机器再没有食粮，那玻璃、橡胶与钢铁铸成的摩洛克，那血脉是铂金的铝制杜尔迦，将不得不凄惨地挨饿？”
+“你难道不怕吗，父亲（假定统计是对的，人的消耗正愈演愈烈、越来越快），有朝一日，那些吃人的神机器再没有食粮，那玻璃、橡胶与钢铁铸成的摩洛，那血脉是铂金的铝制杜尔迦，将不得不凄惨地挨饿？”
 “这种情况可以想见。”大都会的大脑说。
 
 ===Original===
@@ -966,7 +966,7 @@ He thanked those who greeted him, still standing near the door, seeming not to k
 
 ===Chinese===
 随后弗雷德尔转身走了，像一个盲人——伸出去摸索的手先落了空，然后找到了门。门在他面前打开。门在他身后合拢，他伫立不动，置身于一间在他看来陌生而冰冷的厅堂里。
-一道道人影从他们坐着等候的椅子上立起，向约·弗雷德森之子、大都会的主宰深深躬身。
+一道道人影从他们坐着等候的椅子上立起，向大都会的主宰约·弗雷德森的儿子深深躬身。
 弗雷德尔只认出一个人：那是斯利姆（Slim）。
 他向那些向他致意的人道了谢，仍站在门边，仿佛不认得路。斯利姆从他身后溜过去，走向约·弗雷德森——是他派人把他召来的。
 
@@ -1010,7 +1010,7 @@ The man who had been Joh Fredersen’s first secretary stood in a cell of the Pa
 Persons, greedy to gain a few seconds, stumbled in with him, and stories higher, or lower, out again. Nobody paid the least attention to him. One or two certainly recognised him. But, as yet, nobody interpreted the drops on his temples as being anything but a similar greed for the gain of a few seconds. All right﻿—he would wait until they knew better, until they took him and threw him out of the cell: What are you taking up space for, you fool, if you’ve got so much time? Crawl down the stairs, or the first escape﻿ ﻿…
 
 ===Chinese===
-约·弗雷德森（Joh Fredersen）的第一任秘书站在帕特诺斯特（Paternoster）电梯的一个车厢里——这种永不停歇的载客电梯，像一串永不间断的井吊桶，纵向贯穿新巴别塔。——他背靠木墙，正穿行于这座白色嗡鸣的大厦，从屋顶的高度降到地窖的深处，再升回屋顶的高度，已是第三十次，而双脚从未挪动一步。
+曾任约·弗雷德森（Joh Fredersen）第一秘书的那个男人站在帕特诺斯特（Paternoster）电梯的一个车厢里——这种永不停歇的载客电梯，像一串永不间断的井吊桶，纵向贯穿新巴别塔。——他背靠木墙，正穿行于这座白色嗡鸣的大厦，从屋顶的高度降到地窖的深处，再升回屋顶的高度，已是第三十次，而双脚从未挪动一步。
 
 一个个贪抢几秒的人跌跌撞撞地随他挤进来，又在上几层或下几层的地方跌撞出去。没有谁对他有丝毫留意。当然有一两个人认出了他。但眼下，还没有人把他太阳穴上的汗珠看作别的什么，只当那同样是对几秒的贪抢。好吧——他就等下去，等他们明白过来，等他们把他拎起来扔出车厢：既然你有这么多时间，还占着地方干什么，蠢货？爬楼梯下去吧，要么就近找个太平门……
 
@@ -1120,7 +1120,7 @@ The Paternoster hummed at Freder’s back. The cells, like scoop-buckets, gather
 
 “好的，人啊，”他说，“我把你的话当真了！”
 
-帕特诺斯特电梯在弗雷德尔背后嗡鸣。一只只车厢像戽水吊桶，把人兜起，又把人倾倒出去。但约·弗雷德森的儿子没有看见他们。在所有为抢几秒而疾奔的人中间，唯独他一动不动地站在那里，听新巴别塔在自身的旋转中如何轰鸣。那轰鸣在他听来像大教堂其中一口钟的鸣响——像天使长米迦勒（Michael）矿石般的嗓音。但一支歌悬浮在轰鸣之上，高亢而甜美。他整颗年轻的心为这支歌而欢腾。
+帕特诺斯特电梯在弗雷德尔背后嗡鸣。一只只车厢像戽水吊桶，把人兜起，又把人倾倒出去。但约·弗雷德森的儿子没有看见他们。在所有为抢几秒而疾奔的人中间，唯独他一动不动地站在那里，听新巴别塔在自身的旋转中如何轰鸣。那轰鸣在他听来像大教堂其中一口钟的鸣响——像大天使米迦勒（Archangel Michael）矿石般的嗓音。但一支歌悬浮在轰鸣之上，高亢而甜美。他整颗年轻的心为这支歌而欢腾。
 
 ===Original===
 “Have I done your will for the first time, you great mediatress of pity?” he asked in the roar of the bell’s voice.
@@ -1174,7 +1174,7 @@ Men glided by like swimming shadows. Their movements, the soundlessness of their
 Near the little machine in the centre of the room stood a man, wearing the uniform of all the workmen of Metropolis: from throat to ankle, the dark blue linen, bare feet in the hard shoes, hair tightly pressed down by the black cap. The hunted stream of wandering air washed around his form, making the folds of the canvas flutter. The man held his hand on the lever and his gaze was fixed on the clock, the hands of which vibrated like magnetic needles.
 
 ===Chinese===
-房间中央蹲踞着帕特诺斯特机器。它像生着象头的神伽内什（Ganesha）。它泛着油光。它生着锃亮的肢体。蜷蹲的身躯和垂落在胸口的头颅下面，一双弯腿如地精般搁在平台上。躯干和腿一动不动。但那双短臂交替不停地向前、向后、再向前推了又推。一点尖细的光在纤细关节的运转上闪动。无缝的石板地面，在这台小机器的推压下震颤——它比一个五岁的酋长还小。
+房间中央蹲踞着帕特诺斯特机器。它像生着象头的神伽内什（Ganesha）。它泛着油光。它生着锃亮的肢体。蜷蹲的身躯和垂落在胸口的头颅下面，一双弯腿如地精般搁在平台上。躯干和腿一动不动。但那双短臂交替不停地向前、向后、再向前推了又推。一点尖细的光在纤细关节的运转上闪动。无缝的石板地面，在这台小机器的推压下震颤——它比一个五岁的孩子还小。
 
 热浪从炉膛轰鸣的墙壁里啐出来。被热得发啸的油的气味，一层叠一层地厚厚悬在房间里。连游荡气团的疯狂追逐，也撕不散这令人窒息的油雾。就连喷洒在房间里的水，也在这喷热之墙的狂怒面前进行着一场无望的战斗——它蒸发着，早已被油烟浸透，还来不及护住这地狱里众人的皮肤不被烤焦。
 
@@ -1328,7 +1328,7 @@ He held his hand on the lever and his gaze was set on the clock, the hands of wh
 The hunted stream of air washed around him making the folds of the canvas flutter.
 
 ===Chinese===
-片刻之后，约·弗雷德森的儿子、大都会的主宰，站在了那台像生着象头的神伽内什的机器跟前。
+片刻之后，大都会的主宰约·弗雷德森的儿子，站在了那台像生着象头的神伽内什的机器跟前。
 
 他穿着大都会全体工人的制服：从喉咙到脚踝的深蓝色亚麻布，赤脚蹬在硬鞋里，头发被黑色小帽紧紧压平。
 
@@ -1386,7 +1386,7 @@ Quite softly, almost smilingly, the gleaming eye, the malicious eye, of the deli
 
 身为约·弗雷德森的儿子，弗雷德尔早已习惯于迅速而准确地把握一切称为图样的东西。他把图样塞进口袋，它却仍留在眼前。
 
-神伽内什象鼻上的吸盘滑了下来，滑向那颗仍被占据却未驯服的大脑——它正在思索、分析和探寻。那颗未被驯服的头，重新垂回落进胸口。那台驱动新巴别塔帕特诺斯特电梯的小机器，顺从而热切地劳作着。
+神伽内什象鼻上的吸盘滑了下来，滑向那颗仍被占据却未驯服的大脑——它正在思索、分析和探寻。那颗未被驯服的头，重新垂落回胸口。那台驱动新巴别塔帕特诺斯特电梯的小机器，顺从而热切地劳作着。
 
 一星微光在机器近顶处那些更纤细的关节上跳动，像一只小小的、怀有恶意的眼睛。
 
@@ -1408,7 +1408,7 @@ A man had come to him and had said: “We shall now exchange lives, Georgi; you 
 
 他站在街上，痛饮着醉人的空气。他感到身上是白色的丝绸。脚上感到的是柔软服帖的鞋。他深深呼吸，自己呼吸的充盈令他充满了至高无上、令人迷醉的陶醉。
 
-他看见一座他从未见过的城市。他以一个他从未做过的人的身份看着它。他没有走在别人汇成的人流里：一条十二条苍蝇深的人流……他不穿蓝色亚麻布，不穿硬鞋，不戴小帽。他不是去上工。工被搁在一边，另一个人正在替他做工。
+他看见一座他从未见过的城市。他以一个他从未做过的人的身份看着它。他没有走在别人汇成的人流里：一条十二人一排的人流……他不穿蓝色亚麻布，不穿硬鞋，不戴小帽。他不是去上工。工被搁在一边，另一个人正在替他做工。
 
 曾有一个人走到他跟前，对他说：“我们现在来交换人生，格奥尔基；你拿我的，我拿你的……”
 
@@ -1548,7 +1548,7 @@ The letters formed themselves into the word: Yoshiwara.
 What did that mean: Yoshiwara﻿—?
 
 ===Chinese===
-然后他领悟到：这座机器之城，这座清醒之城，这个为工效狂的狂徒，入夜后在寻索白日疯狂劳作所需的强大抗衡——这座城市一到夜里，便像一个疯子、一个全然失智的人那样，沉溺于一种欢愉的迷醉；这欢愉蹿上一切高处，坠向一切深处，无边地极乐，也无边地毁灭。
+然后他领悟到：这座机器之城，这座清醒之城，这个工作的狂徒，入夜后在寻索白日疯狂劳作所需的强大抗衡——这座城市一到夜里，便像一个疯子、一个全然失智的人那样，沉溺于一种欢愉的迷醉；这欢愉蹿上一切高处，坠向一切深处，无边地极乐，也无边地毁灭。
 
 格奥尔基从头到脚地发抖。然而攫住他那无力抵抗的身体的，其实并不是真正的发抖。倒仿佛他所有的肢体都被拴在载着它们前行的引擎那无声的均匀上。不，不是拴在他所坐那辆汽车的心脏——单独一台引擎——上，而是拴在成百上千台引擎上：它们正推着一股无尽滑行的、光亮汽车的双股洪流，穿过发着夜间热病的城市街道。与此同时，他的身体被烟花震得嗡嗡作响：火花飞溅的车轮，十色字母，过载灯管的雪白喷泉，嘶叫着窜升的火箭，一座座冰冷却熊熊燃烧的火焰之塔。
 
@@ -2126,7 +2126,7 @@ Joh Fredersen bent down. He straightened himself up again.
 ===Chinese===
 “这么说，你知道它们？”
 “我三生有幸，约·弗雷德森——是的。现在往旁边走两步。那是什么？”
-他挽住了约·弗雷德森的胳膊。他觉出那只假手的手指抠进他的肌肉，像猛禽的爪子。罗特旺用右手一指，指住约·弗雷德森刚才站的地方。
+他挽住了约·弗雷德森的胳膊。约·弗雷德森觉出那只假手的手指抠进他的肌肉，像猛禽的爪子。罗特旺用右手一指，指住约·弗雷德森刚才站的地方。
 “那是什么？”他问，晃了晃攥在手里不放的那只手。
 约·弗雷德森弯下腰去。他又直起身来。
 
@@ -2225,7 +2225,7 @@ The door closed behind him. In the gloomy wood of the door glowed, copper-red, t
 约·弗雷德森把手放了上去，一触之下，便觉被一种难以忍受的寒冷灼着。他想把造物从身边推开，可那银水晶般的手指把他牢牢扣住了。
 “再见，约·弗雷德森。”那团块脑袋说，用一种充满可怖温柔的声音。“快些给我一张脸吧，约·弗雷德森！”
 一个轻柔的、遥远的声音笑了，仿佛房子在睡梦里发笑。
-那双手松开了，门开了，约·弗雷德森踉跄着走进街里。
+那只手松开了，门开了，约·弗雷德森踉跄着走进街里。
 门在他身后合上。幽暗的门木里发着铜红色微光的，是所罗门的印玺，那五角星符。
 
 ===Original===
@@ -2402,7 +2402,7 @@ Yes, now she spoke. This is what she said:
 是的，此刻她开口了。她说的是这样：
 “你们想知道巴别塔的建造是怎样开始的吗？你们想知道它是怎样收场的吗？我看见一个人，他从世界的黎明中走来。他像世界一样美，胸中有一颗燃烧的心。他爱在群山之上行走，爱把胸膛迎向风，爱与星辰交谈。他强壮有力，统辖万物生灵。他梦见上帝，感到自己与上帝紧紧相连。他的夜里盛满了面容。
 “一个神圣的时刻迸开了他的心。穹苍在他和他的朋友们头顶。‘哦朋友们！朋友们！’他指着星辰呼喊。‘世界是伟大的，它的造物主是伟大的！人是伟大的！来吧，让我们建一座塔，塔顶通天！当我们站上塔顶，听见星辰在头顶鸣响，就让我们把我们的信条用金色的符号写在塔顶上！世界是伟大的，它的造物主是伟大的！人是伟大的！’
-“于是他们动工了，一小撮人，满怀信心；他们制砖，向大地掘进。从没有人们做工比这更快，因为他们全怀着同一个念头、同一个目标、同一个梦。晚间歇工的时候，每个人都知道别人在想什么。他们不需要言语就能彼此明白。可过了一阵他们知道了：这工程比他们做工的双手更浩大。于是他们为工程招来新的朋友。于是他们的工程壮大了。它浩大得不可遏止。于是建造者们把信使派往世界的四方之风，招募双手，做工的双手，来成就他们宏伟的工程。
+“于是他们动工了，一小撮人，满怀信心；他们制砖，向大地掘进。从没有人们做工比这更快，因为他们全怀着同一个念头、同一个目标、同一个梦。晚间歇工的时候，每个人都知道别人在想什么。他们不需要言语就能彼此明白。可过了一阵他们知道了：这工程比他们做工的双手更浩大。于是他们为工程招来新的朋友。于是他们的工程壮大了。它浩大得不可遏止。于是建造者们把信使派往世界的四方之风，招募双手，做工的双手，来成就他们宏伟的工程。”
 
 ===Original===
 “The Hands came. The Hands worked for wages. The Hands did not even know what they were making. None of those building Southwards knew one of those digging toward the North. The Brain which conceived the construction of the Tower of Babel was unknown to those who built it. Brain and Hands were far apart and strangers. Brain and Hands became enemies. The pleasure of one became the other’s burden. The hymn of praise of one became the other’s curse.
@@ -2664,7 +2664,7 @@ She turned around, blissfully startled. Was it possible that he had come back.
 一个低语传了回来：是回声吗？——不。
 一个词被呼吸出来，轻得几乎听不见：
 “玛丽亚……”
-她转过身，又惊又喜。难道他回来了。
+她转过身，又惊又喜。难道他回来了？
 
 ===Original===
 “Freder﻿—!” she called. She listened.
@@ -2685,7 +2685,7 @@ The girl stood still. The bright little lamp which she held in her hand let its 
 “Freder﻿ ﻿… ?”
 
 ===Chinese===
-可忽然袭来一阵阴凉的穿堂风，激得她颈后的头发直颤，一只雪的手顺着她的背脊抚了下来。
+可忽然袭来一阵阴凉的穿堂风，激得她颈后的头发直颤，一只冰冷如雪的手顺着她的背脊抚了下来。
 传来一声痛苦的叹息——一声不肯到头的叹息……
 姑娘站住了。她手中那盏明亮的小灯，让光在她脚边颤颤地晃动。
 “弗雷德尔……？”
@@ -2916,7 +2916,7 @@ September shrugged his shoulders.
 “What is that: Maohee?” asked Slim, irritably.
 
 ===Chinese===
-“他到底使了什么法子，把他们拿捏到这个地步……”他说，这话并不指望回答。
+“他到底使了什么法子，把她们拿捏到这个地步……”他说，这话并不指望回答。
 
 九月耸了耸肩。
 
@@ -3114,7 +3114,7 @@ Slim ran down the passage, reached the end and pushed asunder the circle of wome
 ===Chinese===
 斯利姆走到栏杆前——那栏杆立在他所处这道贝壳弧缘的边上。他朝乳白的圆盘俯下身。他喊出一声高而锐的音，效果像一声哨响：
 
-“一一八一一——！”
+“11811——！”
 
 闪光圆盘上的那人猛地转过身，仿佛胁上挨了一击。他双臂地狱般的节拍戛然而止，在一阵震颤里散尽。那人像一段木头栽倒在地，再没有动。
 
@@ -3338,7 +3338,7 @@ Then he shook his head, stepped into the car and said:
 
 警察敬了个礼，退了出去，有点莫名其妙，因为他是认得斯利姆的。
 
-他仍站在原地。一遍又一遍，他用同样无助的姿势抹着额头。
+斯利姆仍站在原地。一遍又一遍，他用同样无助的姿势抹着额头。
 
 然后他摇了摇头，跨进汽车，说：
 
@@ -3411,7 +3411,7 @@ Freder shook his head.
 ===Chinese===
 “格奥尔基穿的就是这身……”他答道，“我把我那身给了他……”
 
-“那么格奥尔基现在是个工人了？”
+“那么格奥尔基是个工人？”
 
 “是的……我在帕特诺斯特（Paternoster）机器前找到了他。我顶替了他的位置，把他派到了你这里……”
 
@@ -3486,7 +3486,7 @@ The man who had been the first secretary to the Master over the great Metropolis
 
 “没有什么可不明白的，约沙法。我已经把我自己从我父亲身边解脱出来，要走我自己的路了……”
 
-这位曾担任大都会主宰第一秘书的人，把一口气憋在肺里，随后又一阵一阵地放了出来。
+这位曾担任大都会的主宰第一秘书的人，把一口气憋在肺里，随后又一阵一阵地放了出来。
 
 “您肯让我说一句话吗，弗雷德尔先生？”
 
@@ -4808,7 +4808,7 @@ Freder smiled. Then he began to laugh. He threw himself into a chair and laughed
 Joh Fredersen’s eyes were upon him.
 
 ===Chinese===
-“你说这儿没有一个魂灵……可我没看见你……在你搂着玛丽亚的时候……我是在做梦吧……我是疯了，对不对？……”
+“你说这儿没有一个魂灵……我并没有看见你……搂着玛丽亚……我是在做梦吧……我是疯了，对不对？……”
 
 “我向你担保，”约·弗雷德森说，“你进来找我的时候，这里既没有女人，也没有任何活着的魂灵……”
 
@@ -5144,7 +5144,7 @@ Ninetieth Block﻿ ﻿… Ninetieth Block﻿ ﻿… House seven﻿ ﻿… 
 
 突然，他脑袋里有一个声音说：
 
-第九十街区……第九十街区……七号住宅……第七层……
+第九十街区……第九十街区……七号楼……第七层……
 
 ===Original===
 Freder opened his eyes. Over there, on the house just opposite, the numbers jerked up, asked and called﻿ ﻿…
@@ -5390,7 +5390,7 @@ He stood up and remained standing, seeming to be listening to the rushing of the
 
 “一个黑衣的家伙，修士的漫画，立在讲坛上，用讲坛的腔调嚎叫：
 
-“ ‘悔改吧！天国近了！’
+“‘悔改吧！天国近了！’
 
 “回答他的是一声响亮的马嘶。
 
@@ -5470,7 +5470,7 @@ He stood up and remained standing, seeming to be listening to the rushing of the
 ===Chinese===
 “死亡的笛歌哑了。可讲坛上那家伙扬起了嚎叫的嗓音：
 
-“ ‘悔改吧！天国近了！’
+“‘悔改吧！天国近了！’
 
 “教堂的钟还在敲着狂乱的午夜十二响。
 
@@ -5505,7 +5505,7 @@ He stood up and remained standing, seeming to be listening to the rushing of the
 ===Chinese===
 “是的，”约沙法（Josaphat）哑着嗓子说，“可那是一个梦啊……”
 
-“那当然是一个梦……人家都说梦是泡影，不是吗？可是你听听吧，约沙法……我从这个梦里回到现实，满怀一种悲伤，那悲伤像一把刀，仿佛把我从头到脚劈开。我看见玛丽亚（Maria）的额头，那座善良与童贞的白色殿堂，被巴比伦大淫妇的名字玷污了。我看见她把死神放出城去。我看见一重又一重的可憎之物从她周身松脱，飘飘飞散，成群涌过全城——瘟疫的精魂，在死神道前开路的恶讯使。我站在外面，望向大教堂（the Cathedral），它在我眼里仿佛遭了亵渎、蒙了污秽。它的门敞开着。黑暗的人蛇正爬进大教堂，在台阶上盘聚。我想：在所有那些虔诚的人中间，会不会也有我的玛丽亚……我对父亲说：‘我要去大教堂……’他放我去了。我不是囚徒。我走到大教堂时，管风琴正轰鸣如末日审判的号角。千万个喉咙在歌唱。‘震怒之日’（Dies Irae）……香炉的烟云在人群头上弥漫，那人群正跪在永恒的上帝面前。十字架悬在高高的祭坛上方，在不安定的烛光里，马利亚之子那戴着荆冠的额头上的血珠仿佛活了过来，仿佛要流淌。柱龛里的众圣徒悲伤地望着我，仿佛他们已知道我那邪恶的梦。
+“那当然是一个梦……人家都说梦是泡影，不是吗？可是你听听吧，约沙法……我从这个梦里回到现实，满怀一种悲伤，那悲伤像一把刀，仿佛把我从头到脚劈开。我看见玛丽亚（Maria）的额头，那座善良与童贞的白色殿堂，被巴比伦的大淫妇的名字玷污了。我看见她把死神放出城去。我看见一重又一重的可憎之物从她周身松脱，飘飘飞散，成群涌过全城——瘟疫的精魂，在死神道前开路的恶讯使。我站在外面，望向大教堂（the Cathedral），它在我眼里仿佛遭了亵渎、蒙了污秽。它的门敞开着。黑暗的人蛇正爬进大教堂，在台阶上盘聚。我想：在所有那些虔诚的人中间，会不会也有我的玛丽亚……我对父亲说：‘我要去大教堂……’他放我去了。我不是囚徒。我走到大教堂时，管风琴正轰鸣如末日审判的号角。千万个喉咙在歌唱。‘震怒之日’（Dies Irae）……香炉的烟云在人群头上弥漫，那人群正跪在永恒的上帝面前。十字架悬在高高的祭坛上方，在不安定的烛光里，马利亚之子那戴着荆冠的额头上的血珠仿佛活了过来，仿佛要流淌。柱龛里的众圣徒悲伤地望着我，仿佛他们已知道我那邪恶的梦。
 
 ===Original===
 “I sought Maria. Oh, I knew quite well that all the thousands could not hide her from me. If she were here I should find her out, as a bird finds its way to its nest. But my heart lay as if dead in my breast. Yet I could not help looking for her. I wandered about the place where I had already waited for her once before﻿ ﻿… Yes﻿—so may a bird wander about the place where was its nest which it cannot find again, because the lightning or the storm has destroyed it.
@@ -5876,8 +5876,6 @@ Freder took his hand and said: “Come!”
 
 弗雷德尔拉起他的手，说：“来！”
 
----
-
 ===Original===
 “But,” continued Freder, fixing his eyes upon Josaphat, who was sitting there quite sunken together, while the rain was growing gentler, like hushed weeping, “Slim was suddenly standing there, beside me, and he said: ‘Will you not return home, Mr. Freder?’ ”
 
@@ -5933,7 +5931,7 @@ She opposed her son and the work of her son. But he did not let her alone; he fo
 已是午夜过后一个钟头。
 约·弗雷德森（Joh Fredersen）来到他母亲的屋子。
 那是一座农舍，单层，苫着茅草顶，罩在一棵核桃树的浓荫里，坐落在一个石头巨人平坦的脊背上，离大教堂不远。一座开满百合与蜀葵、开满香豌豆与罂粟与旱金莲的花园，绕着屋子蜿蜒环绕。
-约·弗雷德森的母亲只有一个儿子，而这儿子她曾无比疼爱。可这位大都会的主宰、机器之城的主宰、新巴别塔的「大脑」，已经成了她的陌路人，而她也成了与他为敌的人。她曾不得不眼睁睁看过一回：约·弗雷德森的一台机器泰坦（machine-Titan）怎样把人碾碎，仿佛碾的是干透的柴火。她曾向上帝呼喊。他没有听见她。她跌倒在地，从此再没有起来。瘫痪的身体里，只有头颅和双手还存着生气。可一个军团的力量在她眼中燃烧。
+约·弗雷德森的母亲只有一个儿子，而这儿子她曾无比疼爱。可这位大都会的主宰、机器之城的主宰、新巴别塔的“大脑”，已经成了她的陌路人，而她也成了与他为敌的人。她曾不得不眼睁睁看过一回：约·弗雷德森的一台机器泰坦（machine-Titan）怎样把人碾碎，仿佛碾的是干透的柴火。她曾向上帝呼喊。他没有听见她。她跌倒在地，从此再没有起来。瘫痪的身体里，只有头颅和双手还存着生气。可一个军团的力量在她眼中燃烧。
 她反对她的儿子，反对她儿子的作为。可他不肯由她去；他硬把她拉到自己身边。当她怒气冲冲地起誓，说要住在自己的屋子里——在茅草顶下，守着它的拱顶和那棵核桃树——直到咽气的那一天，他便把屋子、树和开得欢欢喜喜的花园，一并移栽到那座卧在大教堂与新巴别塔之间的石头巨厦的平顶上。核桃树蔫蔫地病了一年；随后又绿了回来。花园绕着屋子开出满园的花，美得像桩奇迹。
 
 ===Original===
@@ -6037,7 +6035,7 @@ Joh Fredersen got up and began to walk up and down the room. He smelt the perfum
 “Freder does not lie, Joh. So you have lost him already.”
 Joh Fredersen did not answer. He thought of Rotwang. He had said the same words to him.
 ===Chinese===
-老太太动了动，像要站起身来；她那双天使长般的眼睛里，闪起一阵愠怒的光。
+老太太动了动，像要站起身来；她那双大天使般的眼睛里，闪起一阵愠怒的光。
 “前几天他来这儿的时候，”她说，“健壮得像一棵开花的树。他害了什么病？”
 约·弗雷德森站起身，开始在屋里来回踱步。他闻见花香从花园里漫上来，穿过敞开的窗，如同闻见一种施痛之物，把他的额头撕成一道道纹线。
 “我不知道，”他突然开口，语无伦次，“这姑娘怎么会走进了他的生命。我不知道她怎么赢得了这样一股魔怪般的力量，攥住了他。可我亲耳听见他对她说：我的父亲再没有儿子了，玛丽亚（Maria）……”
@@ -6321,9 +6319,9 @@ Dark, angry waves were the heads before him. These waves frothed, raged and roar
 “……她们在挨饿！”
 “你们的孩子在做什么？”
 “……他们在哭！”
-“机器老爷们的妻子在做什么？”
+“机器的老爷们的妻子在做什么？”
 “……她们在欢宴！”
-“机器老爷们的孩子在做什么？”
+“机器的老爷们的孩子在做什么？”
 “……他们在玩耍！”
 
 ===Original===
@@ -6354,7 +6352,7 @@ Dark, angry waves were the heads before him. These waves frothed, raged and roar
 “You are fools! Blockheads! Blockheads! Throughout your morning, your midday, your evening, your night, the machine howls for food, for food, for food﻿—! You are the food! You are the living food!﻿—The machine devours you like fodder and then spews you up again! Why do you batten the machines with your bodies?﻿—Why do you oil the joints of the machines with your brains?﻿—Why do you not let the machines starve, you fools?﻿—Why do you not let them perish, blockheads﻿—? Why do you feed them﻿—! The more you feed them the more they greed for your flesh, for your bones, for your brains. You are ten thousand! You are a hundred thousand! Why do you not throw yourselves﻿—a hundred thousand murdering fists﻿—upon the machines and strike them dead﻿—? *You* are the masters of the machines﻿—*you!* Not the others who walk in their white silk﻿—! Turn the world about﻿—! Stand the world on its head﻿—! Murder the living and the dead﻿—! Take the inheritance from living and dead﻿—! You have waited long enough﻿—! The hour has come!”
 
 ===Chinese===
-“你们是傻瓜！是蠢货！是蠢货！在你们的早晨、你们的中午、你们的黄昏、你们的深夜里，机器一路嚎叫着要吃的、要吃的、要吃的——！你们就是吃食！你们就是活生生的吃食！——机器把你们当草料吞下去，再吐出来！你们为什么拿血肉之躯去喂肥机器？——为什么拿脑浆去给机器的关节上油？——你们这些傻瓜，为什么不让机器挨饿？——为什么不让它们死掉，蠢货们——？为什么还要喂养它们——！你们喂得越多，它们就对你们的肉、你们的骨、你们的脑浆贪得越厉。你们是一万人！你们是十万人！为什么你们不扑上去——十万只杀人的拳头——砸向机器，把它们砸死——？*你们*才是机器的老爷——*你们*！不是那些穿着白丝绸招摇过路的人——！把世界翻过来——！把世界倒立起来——！把活人和死人统统杀掉——！把活人和死人的家产统统夺过来——！你们等得够久了——！时辰到了！”
+“你们是傻瓜！是蠢货！是蠢货！在你们的早晨、你们的中午、你们的黄昏、你们的深夜里，机器一路嚎叫着要吃的、要吃的、要吃的——！你们就是吃食！你们就是活生生的吃食！——机器把你们当草料吞下去，再吐出来！你们为什么拿血肉之躯去喂肥机器？——为什么拿脑浆去给机器的关节上油？——你们这些傻瓜，为什么不让机器挨饿？——为什么不让它们死掉，蠢货们——？为什么还要喂养它们——！你们喂得越多，它们就对你们的肉、你们的骨、你们的脑浆贪得越厉。你们是一万人！你们是十万人！为什么你们不扑上去——十万只杀人的拳头——砸向机器，把它们砸死——？*你们*才是机器的老爷们——*你们*！不是那些穿着白丝绸招摇过路的人——！把世界翻过来——！把世界倒立起来——！把活人和死人统统杀掉——！把活人和死人的家产统统夺过来——！你们等得够久了——！时辰到了！”
 
 ===Original===
 A voice shouted from among the multitude:
@@ -6429,7 +6427,7 @@ He wanted to push past Georgi. But the dying man stood like one crucified, with 
 ===Chinese===
 “弟兄们……！”那男人说。他濒死地、却笔直地站着，用整个身子护住约·弗雷德森的儿子。他微微侧过头，去接弗雷德尔的目光。他带着一个在疼痛中变得圣洁的微笑说：
 “弟兄们……”
-弗雷德尔认出了他。是格奥尔基。是一一八一一号——那盏此刻正在熄灭的灯，并且在熄灭中护住了他。
+弗雷德尔认出了他。是格奥尔基。是11811号——那盏此刻正在熄灭的灯，并且在熄灭中护住了他。
 他想从格奥尔基身边挤过去。可这垂死的人像被钉上十字架一般站着，双臂张开，双手抠进身后壁龛的边缘。他那双宝石般的眼睛，死死钉在朝他奔涌而来的人堆上。
 
 ===Original===
@@ -6485,7 +6483,7 @@ Freder caught him. He sank upon his knee. Georgi’s head fell upon his breast.
 Freder got up, despair in his eyes. He ran to the passage, in which the multitude had died away.
 
 ===Chinese===
-“至高的公道……”一一八一一号说。“由软弱——生出罪……由罪——生出救赎……报信给城里！——报信……！”
+“至高的公道……”11811号说。“由软弱——生出罪……由罪——生出救赎……报信给城里！——报信……！”
 “我把你一个人丢下了——！”
 “我求你……求你——！”
 弗雷德尔站起身，眼里满是绝望。他奔向那条人堆远去后沉寂下来的通道。
@@ -6806,7 +6804,7 @@ They howled the song﻿—the song of their deadly hatred:
 > “我们已对机器下了判决！
  
 
- 我们已判机器死刑！
+ 我们已判机器死刑！”
 
 ===Original===
 They counted the seconds:
@@ -6849,8 +6847,6 @@ The mob pressed towards the stairs and up them. Behind them, unchained demons, p
 这匹地狱之马从哪儿来的？——那些用巨人的游戏回敬暴众的巨人又在哪儿？列车在尖啸中消失——几秒之后，深坑里传来撕裂的巨响。第二列火车又轰然冲出，被不知谁的手送上了轨道。
 暴众脚下的石块松动了。浓烟从深坑里涌上来。灯光骤然熄灭。只剩那些钟——泛着微白光的钟——像一片片光斑，悬在充满绵长、昏暗、飘移的烟云的黑暗里。
 暴众涌向楼梯，涌了上去。在他们身后，挣脱了锁链的恶魔们——那些放开闸的机车，拖着一节节摇晃的车厢，彼此扑撞，燃作一团团火焰……
-
----
 
 ===Original===
 Metropolis had a brain.
@@ -6928,7 +6924,7 @@ What were those drunken apes out there singing about?
 > “我们已对机器下了判决！
  
 
- 我们已判机器死刑！
+ 我们已判机器死刑！”
 
 ===Original===
 Ho ho ho﻿—! He could sing too﻿—could Grot! He could sing drunken songs, just fine! He kicked with both heels against the pedestal of the machine, upon which he was sitting. He pushed the black cap down lower in his neck. With his red fists resting upon his knees, opening wide his mouth, he sang with his whole throat, while his little, wild eyes were fixed on the door:
@@ -7098,7 +7094,7 @@ The guard of the Heart-machine began to shake. His was a quite blue face, in whi
 “那儿说话的是谁？”那人问，声音大得成了尖叫。
 “是约·弗雷德森在说话。”
 “我要口令。”
-“口令是一零零三。机器正以半功率运转。你已把操纵杆拨到‘安全……’”
+“口令是1003。机器正以半功率运转。你已把操纵杆拨到‘安全……’”
 
 ===Original===
 The guard of the Heart-machine stood like a log. Then the log turned itself clumsily around, staggered to the door, and tore at the bolts.
@@ -7769,10 +7765,10 @@ The children obeyed.
 “Hungry﻿ ﻿… !” echoed out of the depths.
 
 ===Chinese===
-“小姐姐﻿ …﻿…”
+“小姐姐……”
 “嗯？”
-“我好饿啊，姐姐﻿ …﻿！”
-“饿﻿ …﻿…”深处回声四起。
+“我好饿啊，姐姐……！”
+“饿……！”深处回声四起。
 
 ===Original===
 “Don’t you want to hear the end of my story?”
@@ -7781,8 +7777,8 @@ The children obeyed.
 
 ===Chinese===
 “你不想听我故事的结尾吗？”
-“想﻿ …﻿…可是姐姐，等你讲完了，我们能出去吃晚饭吗？”
-“当然﻿ …﻿…等我的故事一讲完就去﻿ …﻿…你想想看：狐狸福克西（Foxy Fox）出门散步——走过开满鲜花的美丽草地；他穿着礼拜天的外套，蓬松的红尾巴翘得笔直，一边抽着他的小烟斗，一边唱个不停﻿ …﻿…你知道狐狸福克西唱的是什么吗？——
+“想……可是姐姐，等你讲完了，我们能出去吃晚饭吗？”
+“当然……等我的故事一讲完就去……你想想看：狐狸福克西（Foxy Fox）出门散步——走过开满鲜花的美丽草地；他穿着礼拜天的外套，蓬松的红尾巴翘得笔直，一边抽着他的小烟斗，一边唱个不停……你知道狐狸福克西唱的是什么吗？——
 
 ===Original===
 > I am the cheerful Fox﻿—Hurray!
@@ -7803,8 +7799,8 @@ The children obeyed.
 “Can the water from down there be coming up after us?”
 
 ===Chinese===
-“后来他高兴得直蹦！小刺猬先生正坐在他的小土丘上，满心欢喜，因为他的小萝卜长势那么喜人；他的太太站在篱笆旁，跟鼹鼠太太闲话家常——鼹鼠太太刚为秋天置办了一身新皮袄﻿ …﻿…”
-“姐姐﻿ …﻿…”
+“后来他高兴得直蹦！小刺猬先生正坐在他的小土丘上，满心欢喜，因为他的小萝卜长势那么喜人；他的太太站在篱笆旁，跟鼹鼠太太闲话家常——鼹鼠太太刚为秋天置办了一身新皮袄……”
+“姐姐……”
 “嗯？”
 “下面的水会不会追着我们涨上来？”
 
@@ -7817,10 +7813,10 @@ The children obeyed.
 
 ===Chinese===
 “怎么啦，小弟弟？”
-“我听见它在咕嘟咕嘟地响﻿ …﻿…”
-“别听那水，小弟弟﻿ …﻿…只管听刺猬太太要唠些什么！”
-“好的，姐姐，可是水唠叨得那么响﻿ …﻿…我看它比鼹鼠太太响多了﻿ …﻿…”
-“离那蠢水远点儿，小弟弟﻿ …﻿…上我这儿来！在这儿你就听不见水声了！”
+“我听见它在咕嘟咕嘟地响……”
+“别听那水，小弟弟……只管听刺猬太太要唠些什么！”
+“好的，姐姐，可是水唠叨得那么响……我看它比鼹鼠太太响多了……”
+“离那蠢水远点儿，小弟弟……上我这儿来！在这儿你就听不见水声了！”
 
 ===Original===
 “I can’t come to you sister! I can’t move, sister﻿ ﻿… Can’t you come and fetch me?”
@@ -7830,7 +7826,7 @@ The children obeyed.
 “Why do you ask as if you were frightened, little brother?”
 
 ===Chinese===
-“我到不了你那儿，姐姐！我动不了啦，姐姐﻿ …﻿…你不能过来接我吗？”
+“我到不了你那儿，姐姐！我动不了啦，姐姐……你不能过来接我吗？”
 “我也要，姐姐——对，我也要！——我也要！”
 “这可不行，小弟弟们，小妹妹们！你们最小的弟弟妹妹正睡在我腿上呢。他们睡着了，我不能把他们吵醒！”
 “哦，姐姐，我们真能出去吗？”
@@ -7848,7 +7844,7 @@ The children obeyed.
 “那些傻石头伤着你没有？”
 “没有，可是我的小妹妹躺下了，她再也不动了。”
 “别打扰她，小弟弟。你妹妹睡着了！”
-“是啊，可她刚才还在哭来着﻿ …﻿…！”
+“是啊，可她刚才还在哭来着……！”
 
 ===Original===
 “Don’t be sorry little brother that she had gone where she need not cry any more﻿ ﻿…”
@@ -7858,11 +7854,11 @@ The children obeyed.
 “Oh yes, quite near. I can even see the door from here! And if I’m not wrong, Saint Peter is standing there, in front of it, with a large golden key, waiting until he can let us in﻿ ﻿…”
 
 ===Chinese===
-“别难过，小弟弟，她去了一个用不着再哭的地方﻿ …﻿…”
+“别难过，小弟弟，她去了一个用不着再哭的地方……”
 “那她去哪儿了呀，姐姐？”
 “上天堂了，我想。”
 “天堂就这么近吗？”
-“哦，是啊，很近。我从这儿连那扇门都看得见！要是我没看错，圣彼得（Saint Peter）正站在门前，手里拿着一把大大的金钥匙，等着好放我们进去呢﻿ …﻿…”
+“哦，是啊，很近。我从这儿连那扇门都看得见！要是我没看错，圣彼得（Saint Peter）正站在门前，手里拿着一把大大的金钥匙，等着好放我们进去呢……”
 
 ===Original===
 “Oh, sister﻿ ﻿… sister!! Now the water’s coming up﻿—! Now it’s got hold of my feet! Now it’s lifting me up﻿—!”
@@ -7872,7 +7868,7 @@ The children obeyed.
 “Are you frightened of going into the lovely heaven?”
 
 ===Chinese===
-“哦，姐姐﻿ …﻿…姐姐！！水涨上来了——！水抓住我的脚了！水把我托起来了——！”
+“哦，姐姐……姐姐！！水涨上来了——！水抓住我的脚了！水把我托起来了——！”
 “姐姐！！救救我，姐姐。——水来了——！！”
 “上帝能救你——全能的上帝！”
 “姐姐，我怕！”
@@ -7891,7 +7887,7 @@ The children obeyed.
 “哦——美极了——美极了！”
 “狐狸福克西也在天堂里吗——还有小刺猬先生呢？”
 “这我可不知道！要我去问问圣彼得吗？”
-“问吧，姐姐﻿ …﻿…你在哭吗？”
+“问吧，姐姐……你在哭吗？”
 “没有，我哭什么？——圣彼得——！圣彼得——！”
 
 ===Original===
@@ -7904,11 +7900,11 @@ The children obeyed.
 
 ===Chinese===
 “他听见了吗？”
-“亲爱的上帝，水多冷啊﻿ …﻿…”
+“亲爱的上帝，水多冷啊……”
 “圣彼得——！圣彼得——！！”
-“姐姐﻿ …﻿…我想，他刚刚应声了﻿ …﻿…”
+“姐姐……我想，他刚刚应声了……”
 “真的吗，小弟弟？”
-“嗯﻿ …﻿…有人在喊﻿ …﻿…”
+“嗯……有人在喊……”
 
 ===Original===
 “Yes, I heard it, too!”
@@ -7920,9 +7916,9 @@ The children obeyed.
 
 ===Chinese===
 “是的，我也听见了！”
-“……我也听见了﻿ …﻿…”
-“……我也听见了﻿ …﻿…”
-“嘘，孩子们，嘘﻿ …﻿…”
+“……我也听见了……”
+“……我也听见了……”
+“嘘，孩子们，嘘……”
 “哦，姐姐，姐姐——！”
 “嘘，求你们了——求你们了——！”
 
@@ -7953,7 +7949,7 @@ The children obeyed.
 ===Chinese===
 “那你为什么不上来？”
 “我顶不开这扇门！”
-“十趟列车撞到了一起﻿ …﻿…我到不了你那儿！我得去搬救兵！”
+“十趟列车撞到了一起……我到不了你那儿！我得去搬救兵！”
 “哦，弗雷德尔，水已经紧跟在我们身后了！”
 “水——？”
 “是！——墙也在往里塌！”
@@ -7966,7 +7962,7 @@ When steeling his muscles and sinews in the “Club of the Sons,” playfully wr
 
 ===Chinese===
 “你受伤了吗——？”
-“没有，没有﻿ …﻿…哦，弗雷德尔，要是你能把门撬开一道口子，够我把孩子们的小身子塞过去，那该有多好﻿ …﻿…”
+“没有，没有……哦，弗雷德尔，要是你能把门撬开一道口子，够我把孩子们的小身子塞过去，那该有多好……”
 她头顶上的男人没有回答她。
 当年在“子弟俱乐部”里磨砺筋骨、同朋友们嬉戏角力的时候，他一定从不曾想到，有朝一日要靠这些筋骨，在被毁的钢缆、直立的活塞和倾倒机器张开的轮盘之间开出一条路，去到他爱的女人身边。他把活塞像人的手臂一样推向一旁，抠进钢铁里，像抠进柔软顺从的血肉。他一步一步挪近那扇门，扑倒在地。
 
@@ -7982,7 +7978,7 @@ When steeling his muscles and sinews in the “Club of the Sons,” playfully wr
 “玛丽亚——？”
 “弗雷德尔？”
 “你在哪儿？你的声音怎么听上去那么远？”
-“我要做你最后一个救出来的人，弗雷德尔！我把最小的孩子们驮在肩上、抱在臂弯里﻿ …﻿…”
+“我要做你最后一个救出来的人，弗雷德尔！我把最小的孩子们驮在肩上、抱在臂弯里……”
 “水还在涨吗？”
 “在。”
 
@@ -7995,8 +7991,8 @@ When steeling his muscles and sinews in the “Club of the Sons,” playfully wr
 ===Chinese===
 “涨得快还是慢？”
 “快。”
-“我的上帝，我的上帝﻿ …﻿…我弄不脱这扇门！机器在上头堆得像一座座山！我必须炸开这些废墟，玛丽亚！”
-“好的。”玛丽亚的声音听上去像是在微笑。“趁这工夫，我可以把我的故事讲完﻿ …﻿…”
+“我的上帝，我的上帝……我弄不脱这扇门！机器在上头堆得像一座座山！我必须炸开这些废墟，玛丽亚！”
+“好的。”玛丽亚的声音听上去像是在微笑。“趁这工夫，我可以把我的故事讲完……”
 
 ===Original===
 Freder dashed away. He did not know where his feet should carry him. He thought vaguely of God﻿ ﻿… “Thy will be done﻿ ﻿… Deliver us from evil﻿ ﻿… For Thine is the﻿ ﻿… power﻿ ﻿…”
@@ -8029,7 +8025,7 @@ He found something among the ruins, raised it to his face, recognised it and bro
 ===Chinese===
 “格罗特！”
 “臭货——！”
-“格罗特！——感谢上帝﻿ …﻿…格罗特，到这儿来！”
+“格罗特！——感谢上帝……格罗特，到这儿来！”
 “是谁——”
 “我是约·弗雷德森的儿子——”
 “啊哈——地狱和魔鬼——我正要找你——！过来，你这癞蛤蟆——！我必须把你攥进我这两只拳头中间。我本来宁愿要你父亲，可你也算他身上的一块，聊胜于无！滚过来，你要是还有种的话。啊——我的小子，我多想逮住你！我真想把你从头到脚抹上芥末，一口吃掉！你知道你父亲干了些什么——？”
@@ -8043,9 +8039,9 @@ And once more the miserable howling of a kicked dog.
 
 ===Chinese===
 “格罗特——！”
-“让我说完——我告诉你！你知道他干了什么——？他逼我交出﻿ …﻿…他逼我交出了我的机器﻿ …﻿…”
+“让我说完——我告诉你！你知道他干了什么——？他逼我交出……他逼我交出了我的机器……”
 随即又是那挨了踢的狗的凄惨嚎叫。
-“我的机器﻿ …﻿…我的——我的机器——！上面那个魔鬼！那个天杀的魔鬼！﻿ …﻿…”
+“我的机器……我的——我的机器——！上面那个魔鬼！那个天杀的魔鬼！……”
 “格罗特，听我说——”
 
 ===Original===
@@ -8058,7 +8054,7 @@ Seconds of silence. Then﻿—roars of laughter, and, on the heap of ruins, the 
 
 ===Chinese===
 “我什么也不要听！——”
-“格罗特，地下的城里进水了﻿ …﻿…”
+“格罗特，地下的城里进水了……”
 几秒钟的死寂。接着——一阵狂笑；废墟堆上，一团四条腿的肉块跳起舞来，在狂野的叫喊中蹬踹着它的断肢，一面还拍着巴掌。
 “这就对了——！哈利路亚，阿门——！”
 “格罗特——！”弗雷德尔死死攥住那团手舞足蹈的肉块，摇得他牙齿咯咯作响。“大水淹了那座城！灯全毁了！水已经涨上台阶了！而那扇门上——那扇唯一的门上，压着成吨成吨撞作一团的列车！”
@@ -8078,9 +8074,7 @@ Grot stumbled, turned about and went on running, Freder behind him, closer than 
 “一个姑娘，”弗雷德尔继续说，一只手死死抠进那男人的肩膀，“一个姑娘，”他抽噎着说，垂下头，仿佛要把它埋进那男人的胸膛，“一个姑娘想去救那些孩子，如今和他们一起被关在了里面，出不来——”
 格罗特撒腿就跑。
 “我们必须炸开废墟，格罗特！”
-格罗特一个趔趄，转过身又接着跑，弗雷德尔跟在他身后，比他的影子跟得还紧﻿ …﻿…
-
----
+格罗特一个趔趄，转过身又接着跑，弗雷德尔跟在他身后，比他的影子跟得还紧……
 
 ===Original===
 “… But Foxy Fox knew very well that Mr. Hedgehog would come to help him out of the trap, and he wasn’t a bit frightened and waited quite cheerfully, although it was a good long time before Mr. Hedgehog﻿—gallant Mr. Hedgehog came back﻿ ﻿…”
@@ -8088,9 +8082,9 @@ Grot stumbled, turned about and went on running, Freder behind him, closer than 
 “Oh Christ﻿ ﻿… Freder?”
 
 ===Chinese===
-“……可是狐狸福克西心里很清楚，刺猬先生会来救他出陷阱的，所以他一点儿也不害怕，还乐呵呵地等着，虽然过了好长好长时间，刺猬先生——勇敢的刺猬先生才回来﻿ …﻿…”
+“……可是狐狸福克西心里很清楚，刺猬先生会来救他出陷阱的，所以他一点儿也不害怕，还乐呵呵地等着，虽然过了好长好长时间，刺猬先生——勇敢的刺猬先生才回来……”
 “玛丽亚——！”
-“哦，基督啊﻿ …﻿…弗雷德尔？”
+“哦，基督啊……弗雷德尔？”
 
 ===Original===
 “Don’t be startled, do you hear?”
@@ -8128,8 +8122,8 @@ Grot came lumbering along and threw himself on the ground by Freder’s side, cl
 一张熏黑的脸俯了下来；肮脏的双手摸索着伸了下来。
 “玛丽亚——！”
 “我在这儿，弗雷德尔！”
-“我几乎听不见你﻿ …﻿…”
-“先把孩子们弄出去，弗雷德尔﻿ …﻿…墙在往下沉﻿ …﻿…”
+“我几乎听不见你……”
+“先把孩子们弄出去，弗雷德尔……墙在往下沉……”
 格罗特迈着沉重的脚步赶来，扑倒在弗雷德尔身边，朝坑里往下抓——孩子们正尖叫着从坑里往上爬。他揪住孩子们的头发、脖颈、脑袋，把他们像拔萝卜一样往上拔。他吓得两眼要从脑袋里迸出来。他把孩子们从自己身上抛过去，抛得他们翻倒在地、凄厉地尖叫。他像一百个魔鬼那样咒骂。
 
 ===Original===
@@ -8142,7 +8136,7 @@ With the children in both arms, Grot rolled over on his side. He sat up and plan
 
 ===Chinese===
 “这不差不多全出来了吗——？”
-他朝着下面喊了两个名字﻿ …﻿…
+他朝着下面喊了两个名字……
 “爸爸，爸爸——！”深处两个小小的声音抽噎着。
 “见你们的鬼去吧，你们这对小浑蛋！”男人咆哮道。他用双拳把孩子们扒拉开，像在垃圾堆上铲垃圾。然后他咽了口气，哼了一声，往下一探手，脖子上就挂上了两个孩子——浑身湿透、可怜巴巴地哆嗦着，却活着——如今他们的胳膊腿儿落进他那双乱摸乱撞的拳头手里的危险，比先前落进水和滚落石头手里的危险还要大。
 双臂里抱着孩子，格罗特朝侧面一滚。他坐起身，把那两个小家伙并排立在面前。
@@ -8244,7 +8238,7 @@ But when the door to the hall, into which no noise from the noisy Metropolis cou
 Why was Saint Michael crying out so angrily and wildly? Why was the roar of Azrael, the angel of Death joining in so alarmingly?
 
 ===Chinese===
-离玛丽亚不远，小调酒女（drink-mixer）跪在那里，正在洗格罗特的女儿那瘦削纤细的身体，孩子站在她面前。可孩子已经从她手里拿走了海绵，一言不发，满心郑重，体贴入微、不知疲倦地洗着小调酒女那张敷过脂粉的美丽面孔。
+离玛丽亚不远，小调酒女跪在那里，正在洗格罗特的女儿那瘦削纤细的身体，孩子站在她面前。可孩子已经从她手里拿走了海绵，一言不发，满心郑重，体贴入微、不知疲倦地洗着小调酒女那张敷过脂粉的美丽面孔。
 姑娘一动不动地跪着，闭着眼睛，当孩子的双手开始用那条粗毛巾擦干她的脸时，她也没有动。可格罗特的女儿这件事干得不很成功；因为每当她擦干姑娘的脸颊，一颗颗飞快的、晶亮的泪珠就一次又一次地从脸颊上淌下来。直到格罗特的女儿放下毛巾，询问地、而且不无责备地望着跪在她面前的姑娘。于是姑娘一把将孩子搂进怀里，把额头抵在那个沉默的小生命的心口上，对着这颗心吐出她从前从未找到过的爱的言语。
 玛丽亚迈着无声的脚步从旁边走了过去。
 可当她身后通往门厅的那扇门关上之后——大都会的种种喧嚣一丝也透不进那门厅——大教堂天使的矿石之声便像一记钢拳打在她的胸口上，打得她呆立当场，晕晕乎乎地举起双手抱住头。
@@ -8292,7 +8286,7 @@ The procession was endless. The procession was endless. The street was already c
 “玛丽亚——！玛丽亚——！”
 随后他纵身跃上街道的护栏，像一道火光，掷进深处的黑暗里。
 “毛希——！毛希——！”姑娘喊道，挥着她的火把。
-这支行列没有尽头。这支行列没有尽头。放眼望去，街道已经铺满了回旋的火把。舞者们的尖啸尖利刺耳，与大教堂众大天使的怒声混作一处。而在行列后面，仿佛被看不见的、扯不断的绳索拖拽着，一个姑娘跌跌撞撞地跟着，湿漉漉的薄纱裙裾抽打着她的脚踝，她的头发在被她死死按在头上的、抓挠的手指下散落下来，她的嘴唇徒然哀求着、语无伦次地念着一个名字：“弗雷德尔……弗雷德尔……”
+这支行列没有尽头。这支行列没有尽头。放眼望去，街道已经铺满了回旋的火把。舞者们的尖啸尖利刺耳，与大教堂众大天使的怒声混作一处。而在行列后面，仿佛被看不见的、扯不断的绳索拖拽着，一个姑娘跌跌撞撞地跟着，湿漉漉的裙裾抽打着她的脚踝，她的头发在被她死死按在头上的、抓挠的手指下散落下来，她的嘴唇徒然哀求着、语无伦次地念着一个名字：“弗雷德尔……弗雷德尔……”
 
 ===Original===
 The smoke-swathes from the torches hovered like the grey wings of phantom birds above the dancing train.
@@ -8332,7 +8326,7 @@ The streets flashed by in a whirl. She ran and ran, down, and down, and at last 
 And stretched out her hands.
 
 ===Chinese===
-“跳吧——跳吧——跳吧——毛希——！”领舞姑娘的声音尖啸着。她把火把抡过双肩，远远掷了出去。她从肩头和胸前提撕开自己的长裙，站着，像一支白色的火炬，伸展双臂，大笑着，甩动头发：“跟我跳吧，德瑟图斯——跟我跳吧——！”
+“跳吧——跳吧——跳吧——毛希——！”领舞姑娘的声音尖啸着。她把火把抡过双肩，远远掷了出去。她从肩头和胸前撕开自己的长裙，站着，像一支白色的火炬，伸展双臂，大笑着，甩动头发：“跟我跳吧，德瑟图斯——跟我跳吧——！”
 这时，那在行列末尾拖着自己走的姑娘，感到那根绳索——那根吊着她的看不见的绳索——啪地断了。她转过身，跑了起来，不知道跑向哪里——只求脱身——只求脱身——不管去哪儿——只求脱身——！
 街道在旋涡中飞掠而过。她跑啊跑，往下，再往下，终于看见一支狂野的暴众顺着街道的底端朝她奔来，也看见那些男人穿着蓝色亚麻制服，于是如释重负地呜咽起来：
 “兄弟们——兄弟们——！”
@@ -8384,7 +8378,7 @@ Josaphat shouted so that his voice cracked, and raced with the bounds of a harri
 ===Chinese===
 “弗雷德尔——！！！格罗特——！！！弗雷德尔——！！！”
 约沙法喊得嗓音都劈了，像一头被追急的狼连蹿带跳，穿过一条条通道，跨过大泵站的一级级台阶。他的喊声没有人听见。机器大厅里满是受了伤、在苦痛中煎熬的机器，想服从却不能。门关着。约沙法用双拳、用双脚擂门。来给他开门的是格罗特，手里握着左轮枪。
-“以滚沸地狱的名义——这是怎么了﻿ …﻿…”
+“以滚沸地狱的名义——这是怎么了……”
 
 ===Original===
 “Get out of the way﻿—! Where’s Freder﻿—?”
@@ -8411,7 +8405,7 @@ Freder reeled. Josaphat dragged him towards the door. Like a log, Grot stood in 
 弗雷德尔身子一晃。约沙法把他朝门口拖。一根木桩似的，格罗特挡在路中间，嘴里讷讷着，眼里冒火。
 “那个杀了我的机器的女人——！”
 “闭嘴，你这蠢货——让开——！”
-“格罗特！”一声半由疯狂中生出来的喊﻿ …﻿…
+“格罗特！”一声半由疯狂中生出来的喊……
 “是，弗雷德尔先生！”
 
 ===Original===
@@ -8434,7 +8428,7 @@ And he flung himself upon the machine with grinding teeth﻿ ﻿…
 ===Chinese===
 格罗特转过身。他看见那些瘫了的机器。他抬起手臂，抡起整个拳头捶在机器上，像人捶一头犟马的眉心。
 “那个女人，”他嚎叫着喊道，“救了我的小孩子们——！”
-他咬紧牙关，朝机器扑了上去﻿ …﻿…
+他咬紧牙关，朝机器扑了上去……
 
 ===Original===
 “Tell me﻿—!” said Freder, almost softly. It was as if he did not want to waste an atom of strength. His face was a white stone in which his two eyes flamed like jewels. He jumped to the wheel of the little car in which Josaphat had come. For the pump-works lay at the extreme end of the great Metropolis.
@@ -8446,7 +8440,7 @@ The car started.
 “告诉我——！”弗雷德尔说，声音几乎是轻的。仿佛他不愿浪费一丁点儿力气。他的脸是一块白石，两只眼睛像宝石一样在其中燃烧。他纵身跳上约沙法乘来的那辆小车的驾驶座。因为大泵站远在大都会的尽头。
 还是夜里。
 车子发动了。
-“我们得绕好大一截冤枉路，”约沙法说，一边摆正探照灯。“楼群之间的许多桥都炸飞了﻿ …﻿…”
+“我们得绕好大一截冤枉路，”约沙法说，一边摆正探照灯。“楼群之间的许多桥都炸飞了……”
 
 ===Original===
 “Tell me,” said Freder. His teeth met, chattering, as if he were cold.
@@ -8458,11 +8452,11 @@ The car started.
 
 ===Chinese===
 “告诉我。”弗雷德尔说。他的牙齿咯咯地磕在一起，像是冷似的。
-“我不知道是谁发现的﻿ …﻿…多半是那些女人们，她们惦记着自己的孩子，一心想回家去。那狂乱的人堆，你什么也问不出来。可不管怎么说：当他们看见黑水从地下铁道的竖井里朝他们涌来，当他们明白泵站——他们那座城的保障——已经随着机器的停转被毁掉了，他们就绝望地疯了。据说有些做母亲的，对一切劝阻又瞎又聋，像中了邪似的想往灌满水的竖井里潜下去，而正是任何营救都注定徒劳的这一骇人的绝对，把他们变成了野兽，他们渴望着复仇﻿ …﻿…”
-“复仇﻿ …﻿…找谁？”
-“找那个勾引了他们的姑娘﻿ …﻿…”
-“找那个姑娘﻿ …﻿…？
-“说下去﻿ …﻿…”
+“我不知道是谁发现的……多半是那些女人们，她们惦记着自己的孩子，一心想回家去。那狂乱的人堆，你什么也问不出来。可不管怎么说：当他们看见黑水从地下铁道的竖井里朝他们涌来，当他们明白泵站——他们那座城的保障——已经随着机器的停转被毁掉了，他们就绝望地疯了。据说有些做母亲的，对一切劝阻又瞎又聋，像中了邪似的想往灌满水的竖井里潜下去，而正是任何营救都注定徒劳的这一骇人的绝对，把他们变成了野兽，他们渴望着复仇……”
+“复仇……找谁？”
+“找那个勾引了他们的姑娘……”
+“找那个姑娘……？
+“说下去……”
 
 ===Original===
 “Freder, the engine can’t keep up that speed﻿ ﻿…”
@@ -8471,9 +8465,9 @@ The car started.
 “The girl, Josaphat﻿—”
 
 ===Chinese===
-“弗雷德尔，发动机撑不住这个速度了﻿ …﻿…”
-“说下去﻿ …﻿…”
-“我不知道那姑娘是怎么落到他们手里的。我正往你这儿赶，看见一个女人跑着穿过大教堂广场，头发乱飞，咆哮的暴众追在她身后。这一夜本来就是十足的地狱。哥特派正鞭打着自己穿城游行，他们把修士德瑟图斯钉上了十字架。他们宣讲：审判日已经来了，而且看来他们已经劝化了不少人，因为九月正蜷在吉原冒烟的废墟前。一队火炬舞者汇入了这些鞭身者，他们口吐白沫地咒骂那可憎之物的母亲、巴比伦的大淫妇，把吉原烧了个精光﻿ …﻿…”
+“弗雷德尔，发动机撑不住这个速度了……”
+“说下去……”
+“我不知道那姑娘是怎么落到他们手里的。我正往你这儿赶，看见一个女人跑着穿过大教堂广场，头发乱飞，咆哮的暴众追在她身后。这一夜本来就是十足的地狱。哥特派正鞭打着自己穿城游行，他们把修士德瑟图斯钉上了十字架。他们宣讲：审判日已经来了，而且看来他们已经劝化了不少人，因为九月正蜷在吉原冒烟的废墟前。一队火炬舞者汇入了这些鞭身者，他们口吐白沫地咒骂那可憎之物的母亲、巴比伦的大淫妇，把吉原烧了个精光……”
 “那姑娘呢，约沙法——”
 
 ===Original===
@@ -8486,7 +8480,7 @@ The car started.
 “她没能走到大教堂，弗雷德尔，她原想去那儿避难的。他们在台阶上追上了她，因为她在台阶上摔倒了——她的连衣裙从身上破成一条条布带垂下来。一个女人——她的白眼珠烧着疯狂的光——像得了预言恩赐的人似的尖声喊道：
 “‘看哪——！看哪——！圣徒们已经从座上爬下来了，不许女巫进大教堂。’”
 “然后呢——”
-“他们正在大教堂前架柴堆，要把女巫烧死﻿ …﻿…”
+“他们正在大教堂前架柴堆，要把女巫烧死……”
 
 ===Original===
 Freder said nothing. He bent down lower. The car groaned and leapt.
@@ -8514,10 +8508,10 @@ The car stopped.
 
 ===Chinese===
 “过不去！”
-“你听﻿ …﻿…”
+“你听……”
 “有什么可听的——”
 “你什么也没听见吗？”
-“没有﻿ …﻿…”
+“没有……”
 “你*必须*听得见——！”
 
 ===Original===
@@ -8530,8 +8524,8 @@ The car stopped.
 
 ===Chinese===
 “可是听见什么呀，弗雷德尔——？”
-“尖啸﻿ …﻿…远处的尖啸﻿ …﻿…”
-“我什么也听不见﻿ …﻿…”
+“尖啸……远处的尖啸……”
+“我什么也听不见……”
 “可你*必须*听得见——！！”
 “你倒是开车往前走啊，弗雷德尔？”
 “还有，你没看见那边的空气正变得越来越红亮吗？”
@@ -8544,10 +8538,10 @@ Freder did not answer. He was staring at the tatters of the iron bridge which we
 The frame-support of a ripped-open tower had fallen over from this side of the street to the other, gleaming metallically in the uncertain light of the fading night.
 
 ===Chinese===
-“是火把照的，弗雷德尔﻿ …﻿…”
-“火把烧不了那么亮﻿ …﻿…”
+“是火把照的，弗雷德尔……”
+“火把烧不了那么亮……”
 “弗雷德尔，我们在这儿耗时间了——！”
-弗雷德尔没有回答。他正死死盯着铁桥的残条——它们荡进街道的深谷里去。他必须过去，是的，他必须过去，抄近路赶到大教堂﻿ …﻿…
+弗雷德尔没有回答。他正死死盯着铁桥的残条——它们荡进街道的深谷里去。他必须过去，是的，他必须过去，抄近路赶到大教堂……
 一座被撕裂开的塔楼，钢骨架从街的这一边倒向那一边，在残夜明灭不定的光里泛着金属的光泽。
 
 ===Original===
@@ -8561,9 +8555,9 @@ The frame-support of a ripped-open tower had fallen over from this side of the s
 ===Chinese===
 “下车。”弗雷德尔说。
 “为什么？”
-“下车，我告诉你﻿ …﻿…”
+“下车，我告诉你……”
 “我要知道为什么？”
-“因为我要从那边过去﻿ …﻿…”
+“因为我要从那边过去……”
 “从哪儿过去？”
 
 ===Original===
@@ -8618,8 +8612,8 @@ But Freder ran as he had never run. It was not his feet which carried him. It wa
 
 ===Chinese===
 于是弗雷德尔飞奔而去。
-约沙法转过头去。他看见街道的漆黑里闪出亮红。他听见千万人的尖叫。他木木地想着，一拳捅向空中：“这会儿我真想变成格罗特，好痛痛快快地咒骂一场﻿ …﻿…”
-然后他的头向后栽进街上的污秽里，一切知觉都熄灭了，只剩痛的知觉﻿ …﻿…
+约沙法转过头去。他看见街道的漆黑里闪出亮红。他听见千万人的尖叫。他木木地想着，一拳捅向空中：“这会儿我真想变成格罗特，好痛痛快快地咒骂一场……”
+然后他的头向后栽进街上的污秽里，一切知觉都熄灭了，只剩痛的知觉……
 而弗雷德尔跑得从未这样跑过。驮着他跑的不是他的双脚。是他狂野的心——是他的念头。
 
 ===Original===
@@ -8631,7 +8625,7 @@ The girl whom he took to be Maria raised her head. She sought him. Her glance fo
 “Dance with me, my dearest﻿—!” flew her voice, sharp as a flashing knife, through uproar.
 
 ===Chinese===
-一条条街，一道道台阶，又一条条街，最后是大教堂广场。大教堂黑黑地立在背后，无神，无灯；宽阔台阶前的场地上人堆攒动——而在人堆中间，在疯狂绝望的狂笑之喘息、暴怒之歌的嚎叫、火炬与柴捆的闷燃的包围中，高高的火刑柴堆上﻿ …﻿…
+一条条街，一道道台阶，又一条条街，最后是大教堂广场。大教堂黑黑地立在背后，无神，无灯；宽阔台阶前的场地上人堆攒动——而在人堆中间，在疯狂绝望的狂笑之喘息、暴怒之歌的嚎叫、火炬与柴捆的闷燃的包围中，高高的火刑柴堆上……
 “*玛丽亚——！*”
 弗雷德尔双膝跪倒，仿佛他的筋腱被锯断了。
 “*玛丽亚——！*”
@@ -8679,7 +8673,7 @@ A woman﻿—Grot’s woman﻿—tore a strip off her skirt and bound Freder’s
 ===Chinese===
 “要是你们非杀不可，就杀我——*可让她活——！*”
 “一个一个来，约·弗雷德森的儿子！先让你看看，你的心上人怎样死上一场美丽的、滚烫的、堂皇的死亡！”
-一个女人——格罗特的女人——从裙子上撕下一条布，捆住弗雷德尔的双手。他被绳索牢牢捆在护墙上。他像野兽一样挣扎，喊着他喉咙里的血管快要爆了。被捆着、无能为力的他仰起头，看见大都会上空的天，纯净、温柔、青蓝色——因为这一夜过后，清晨很快就要来了。
+一个女人——格罗特的女人——从裙子上撕下一条布，捆住弗雷德尔的双手。他被绳索牢牢捆在护墙上。他像野兽一样挣扎，喊得喉咙里的血管快要爆裂。被捆着、无能为力的他仰起头，看见大都会上空的天，纯净、温柔、青蓝色——因为这一夜过后，清晨很快就要来了。
 “上帝——！”他喊道，在绳索里拼命想跪倒在地。“上帝——！你在哪里——？”
 
 ===Original===
@@ -8837,7 +8831,7 @@ He waited﻿ ﻿… waited﻿ ﻿…
 一片鬼魅般的黑暗笼罩着新巴别塔。灯光已经完全熄灭，熄灭得仿佛是被扼杀的——就在那一刻，大都会心脏机器的巨轮发出一声咆哮，挣脱了它的构架，那咆哮像出自一千头受伤野兽的喉咙；巨轮一边兀自旋转，一边被直直抛向天花板，轰然撞上，弹了回来，一路轰鸣，像一面大如苍穹的锣，随后砸落在那件昔日钢铁杰作的碎裂残骸上，躺在那里不动了。
 约·弗雷德森在同一处站了很久，不敢动弹。
 在他看来，自他派斯利姆出去打探儿子的消息以来，已经过去了一整个永恒。而斯利姆偏偏迟迟、迟迟不回来。
-约·弗雷德森觉得他整个身体已经冻成了一种冰冷的僵冷。他那一双无可奈何地垂着的双手，紧紧攥着手电筒。
+约·弗雷德森觉得他整个身体已经冻成了一种冰冷的僵冷。他那无可奈何地垂着的双手，紧紧攥着手电筒。
 他等着……等着……
 
 ===Original===
@@ -8972,7 +8966,7 @@ Joh Fredersen made an uncertain step towards him. He bent his head low to look a
 “我的儿子在哪里——？”约·弗雷德森问，语无伦次地。他伸出一只手。那只手在空中乱抓，漫无目标。“你知道我的儿子在哪儿吗——？”
 约沙法没有回答。是的，回答就在他的喉咙里喊叫着。可他发不出那些字句。有一只拳头扼住了他的喉咙……上帝——至高天上的全能的上帝，站在他面前的，难道就是约·弗雷德森吗？
 约·弗雷德森朝他迈了一步，脚步虚浮。他把头低低地俯下来，好把他看得更真切些。他又点了点头。
-“我认得你，”他声音平板地说。“你是约沙法，你曾是我的第一秘书。我把你打发走了。我待你残酷。我冤枉了你，我毁了你在……我求你的宽恕在……我难过，我曾经那样残酷地待你，或待任何别的人在……宽恕我吧……宽恕我吧，约沙法，已经有十个钟头，我不知道我的儿子在哪里了……十个钟头了，约沙法，我一直把我能抓到的每一个人都派下去，派到那座该死的城里去找我的儿子，而我知道这是无意义的，我知道这是全然无用的，天正在破晓，而我说啊说啊说个不停，我知道我是个傻瓜，可是也许，也许你知道我的儿子在哪里……？”
+“我认得你，”他声音平板地说。“你是约沙法，你曾是我的第一秘书。我把你打发走了。我待你残酷。我冤枉了你，我毁了你……我求你的宽恕……我难过，我曾经那样残酷地待你，或待任何别的人……宽恕我吧……宽恕我吧，约沙法，已经有十个钟头，我不知道我的儿子在哪里了……十个钟头了，约沙法，我一直把我能抓到的每一个人都派下去，派到那座该死的城里去找我的儿子，而我知道这是无意义的，我知道这是全然无用的，天正在破晓，而我说啊说啊说个不停，我知道我是个傻瓜，可是也许，也许你知道我的儿子在哪里……？”
 
 ===Original===
 “Captured,” said Josaphat, and it was as though he ripped the word from his gullet, and feared to bleed to death therefrom. “Captured﻿ ﻿…”
@@ -9116,7 +9110,7 @@ The gargoyle broke﻿ ﻿…
 In the weight of the blow he lost his balance﻿—and fell﻿—and saved himself, hanging with one hand to the Gothic ornamentation of the cathedral.
 
 ===Chinese===
-人堆那恐惧的吼叫从深处尖啸着冲上来。罗特旺和弗雷德尔谁都没有听见。罗特旺咬着一句可怕的咒骂，直起身来。他看见头顶上，衬着蓝天的，是一个排水嘴的滴水兽（gargoyle）。它冲着他的脸狞笑。那长长的舌头斜睨着他，嘲弄地晃着。他挺起身，抡起握紧的拳头，朝那狞笑的滴水兽打去……
+人堆那恐惧的吼叫从深处尖啸着冲上来。罗特旺和弗雷德尔谁都没有听见。罗特旺咬着一句可怕的咒骂，直起身来。他看见头顶上，衬着蓝天的，是一个排水嘴的滴水兽。它冲着他的脸狞笑。那长长的舌头斜睨着他，嘲弄地晃着。他挺起身，抡起握紧的拳头，朝那狞笑的滴水兽打去……
 滴水兽碎了……
 在那一击的重量里，他失去了平衡——坠落——又救了自己，一只手吊在大教堂哥特式的花饰上。
 
@@ -9504,11 +9498,11 @@ For a long time Joh Fredersen gave no answer.
 
 “‘你们要什么？’我问。有一个人回答：
 
-‘我们在等待，弗雷德森先生……’
+“‘我们在等待，弗雷德森先生……’
 
 “‘等什么？’我问他。
 
-“‘我们在等待，’那发言人继续道，‘等待有一个人前来，告诉我们该走哪一条路……’
+“‘我们在等待，’那发言人继续道，‘等待有一个人前来，告诉我们该走哪一条路……’”
 
 ===Original===
 
@@ -9528,7 +9522,7 @@ For a long time Joh Fredersen gave no answer.
 
 “那他们会信靠你吗？”
 
-“我不知道，母亲。倘若我们早生一千年，我或许会带上朝圣者的手杖和缀着扇贝壳的帽子，踏上大道，去寻我信仰的圣地之路，直到我把跋涉得滚烫的双脚在约旦河里浸凉了，在救赎之地向救主祷告过了，才回家来。倘若我不是如今这样的我，说不定我真会循着那些在暗影中行走的人们所走的路，动身踏上旅程。我或许会与他们一同坐在苦难的角落里，学会听懂他们的呻吟与咒骂——那原是他们的祈祷，被地狱般的生活改成了这般模样……因为由理解生出爱来，而我渴望去爱人类，母亲……可我相信，行动胜过朝圣，一件善行抵得过最好的言辞。我也相信，我必会找到这样做的路，因为有两个正立在我身旁，愿意帮助我……”
+“我不知道，母亲。倘若我们早生一千年，我或许会带上朝圣者的手杖和缀着扇贝壳的帽子，踏上大道，去寻我信仰的圣地之路，直到我把跋涉得滚烫的双脚在约旦河里浸凉了，在救赎之地向救主祷告过了，才回家来。倘若我不是如今这样的我，说不定我真会循着那些在暗影中行走的人们所走的路，动身踏上旅程。我或许会与他们一同坐在苦难的角落里，学会听懂他们的呻吟与咒骂——那原是他们的祈祷，被地狱般的生活改成了这般模样……因为由理解生出爱来，而我渴望去爱人类，母亲……可我相信，行动胜过朝圣，一件善行抵得过最好的言辞。我也相信，我必会找到这样做的路，因为有两个人正立在我身旁，愿意帮助我……”
 
 ===Original===
 
@@ -9576,7 +9570,7 @@ The yellowish envelope contained but a thin sheet of paper. Upon it stood, in th
 
 她翻动圣经的书页，直到找到了她要找的东西。那是一封信。她把它取出来，仍爱怜地捧着，说道：
 
-“这封信是赫尔去世前写给我的。她嘱我把它交给你，等到——照她的话说——你寻着了路，回到我身边、也回到你自己身边……”
+“这封信是赫尔去世前交给我的。她嘱我把它交给你，等到——照她的话说——你寻着了路，回到我身边、也回到你自己身边……”
 
 约·弗雷德森无声地翕动着嘴唇，向那封信伸出了手。
 

@@ -22,7 +22,8 @@ Indeed she seemed somewhat changed from what she had been of late; she was sober
 So wore the days toward Midsummer, when the wheat was getting past the blossoming, and the grass in the mown fields was growing deep green again after the shearing of the scythe; when the leaves were most and biggest; when the roses were beginning to fall; when the apples were reddening, and the skins of the grape-berries gathering bloom. High aloft floated the light clouds over the Dale; deep blue showed the distant fells below the ice-mountains; the waters dwindled; all things sought the shadow by daytime, and the twilight of even and the twilight of dawn were but sundered by three hours of half-dark night.
 
 ===Chinese===
-日子便如此向仲夏推移，彼时麦已过花期，割过的草场经镰刀一剪之后又生出深绿的新草；树叶最密最盛；玫瑰开始凋落；苹果渐渐转红，葡萄果皮上凝起一层霜粉。淡云高悬于谷之上空；冰山之下远处的峰峦显出深蓝；水势渐瘦；白昼间万物皆趋就阴凉，而黄昏之暮色与黎明之曙光之间，不过隔了三个时辰的半明之夜。
+
+日子便如此向仲夏推移，彼时麦已过花期，割过的草场经镰刀一剪之后又生出深绿的新草；树叶最密最盛；玫瑰开始凋落；苹果渐渐转红，葡萄果皮上凝起一层霜粉。淡云高悬于谷之上空；冰山之下远处的峰峦显出深蓝；水势渐瘦；白昼间万物皆趋就阴凉，而黄昏之暮色与黎明之曙光之间，不过隔了三个小时的半暗之夜。
 
 ===Original===
 So in the bright forenoon were seventeen brides assembled in the Gate of Burgstead (but of the rest of the Dale were twenty and three looked for), and with these was the Sun-beam, her face as calm as the mountain lake under a summer sunset, while of the others many were restless, and babbling like April throstles; and not a few talked to her eagerly, and in their restless love of her dragged her about hither and thither.
@@ -48,7 +49,8 @@ There then were they gathered under the cliff-wall of the Portway; and by the ro
 Forsooth they were a lovely sight to look on, for no fairer women might be seen in the world; and the eldest of them was scant of five and twenty winters. Every maiden was clad in as goodly raiment as she might compass; their sleeves and gown-hems and girdles, yea, their very shoes and sandals were embroidered so fairly and closely, that as they shifted in the sun they changed colour like the kingfisher shooting from shadow to sunshine. According to due custom every maiden bore some weapon. A few had bows in their hands and quivers at their backs; some had nought but a sword girt to their sides; some bore slender-shafted spears, so as not to overburden their shapely hands; but to some it seemed a merry game to carry long and heavy thrust-spears, or to bear great war-axes over their shoulders. Most had their flowing hair coifed with bright helms; some had burdened their arms with shields; some bore steel hauberks over their linen smocks: almost all had some piece of war-gear on their bodies; and one, to wit, Steed-linden of the Sickle, a tall and fair damsel, was so arrayed that no garment could be seen on her but bright steel war-gear.
 
 ===Chinese===
-她们诚然是一道赏心悦目的景象，世间再也见不到比她们更美的女子了；其中年最长者也不过堪堪二十五岁。每一位少女都尽力穿戴上她所能办到的最华美的衣裳；她们的衣袖、裙摆、腰带，乃至鞋子和凉履，都绣得极为精细华美，在阳光下移动时，色泽变幻如翠鸟自阴影中掠入阳光。按照习俗，每一位少女都带有某种兵器。少数人手持弓、背挎箭囊；有些人腰间只佩一把剑；有些人执杆身纤细的长矛，以免累赘她们秀美的双手；但有些人觉得手执又长又重的刺矛，或肩负大战斧，是一场欢乐的游戏。大多数人那飘垂的长发上都戴着明亮的头盔；有些人臂上挎着盾牌；有些人在亚麻罩衣外披着钢制锁子甲：几乎每个人身上都有某件战具；其中一位，即镰刀氏之驹楯（Steed-linden of the Sickle），一位高挑美貌的少女，装束如此：身上只见明亮的钢制战具，别无他衣。
+
+她们诚然是一道赏心悦目的景象，世间再也见不到比她们更美的女子了；其中年最长者也不过堪堪二十五岁。每一位少女都尽力穿戴上她所能办到的最华美的衣裳；她们的衣袖、裙摆、腰带，乃至鞋子和凉履，都绣得极为精细华美，在阳光下移动时，色泽变幻如翠鸟自阴影中掠入阳光。按照习俗，每一位少女都带有某种兵器。少数人手持弓、背挎箭囊；有些人腰间只佩一把剑；有些人执杆身纤细的长矛，以免累赘她们秀美的双手；但有些人觉得手执又长又重的刺矛，或肩负大战斧，是一场欢乐的游戏。大多数人那飘垂的长发上都戴着明亮的头盔；有些人臂上挎着盾牌；有些人在亚麻罩衣外披着钢制锁子甲：几乎每个人身上都有某件战具；其中一位，即镰族之驹楯（Steed-linden of the Sickle），一位高挑美貌的少女，装束如此：身上只见明亮的钢制战具，别无他衣。
 
 ===Original===
 As for the Sun-beam, she was clad in a white kirtle embroidered from throat to hem with work of green boughs and flowers of the goodliest fashion, and a garland of roses on her head. Dale-warden himself was girt to her side by a girdle fair-wrought of golden wire, and she bore no other weapon or war-gear; and she let him lie quiet in his scabbard, nor touched the hilts once; whereas some of the other damsels would be ever drawing their swords out and thrusting them back. But all noted that goodly weapon, the yoke-fellow of so many great deeds.
@@ -153,6 +155,7 @@ And so at last, when the maidens had been all alone a while, and it was now hard
  O heart! O the wonder whence longing has birth!
 
 ===Chinese===
+
 如此到了最后，少女们独处了一会儿，此时已近日落，她们聚拢成一圈，开始歌唱；桥宅之金娘（Gold-may of the House of the Bridge），一位歌喉最甜美的歌手，站在圈中领唱。以下是她们歌辞大意：
 
 > 太阳不肯留驻；光明正在变迁，
@@ -178,7 +181,7 @@ And so at last, when the maidens had been all alone a while, and it was now hard
 > 我们订盟之日所将赢得的、它所赐的馈赠，
  
 
- 便是此谷供我们安身，以及其中珍贵的时辰。
+ 便是此谷供我们安身，以及其中珍贵的时日。
 > 太阳啊，你今正西沉！然而回来吧，且看一看，
  
 
@@ -256,9 +259,9 @@ As for the Sun-beam, she had been very quiet the day long, speaking as little as
 “Nay, nay,” she said, “it may not be. Surely the Burgstead grooms look to thee to lead them to the gate; and surely in the House of the Face they look to see thee before any other. Nay, Gold-mane, my dear, we must needs go by the Portway.”
 
 ===Chinese===
-“那么来吧，我的朋友；你看！他们各自走各自的路，往自家的厅堂去；至于你，我已为你选了一条路——走过那边那座小木桥，再走过沾露的草甸，在这全年最好的傍晚里。”
+「那么来吧，我的朋友；你看！他们各自走各自的路，往自家的厅堂去；至于你，我已为你选了一条路——走过那边那座小木桥，再走过沾露的草甸，在这全年最好的傍晚里。」
 
-“不，不，”她说，“这怎么行。堡镇的新郎们一定指望你领他们到城门去；面神之宅（the House of the Face）里的人也一定等着你比谁都先到。不，金鬃（Gold-mane），我的亲爱，我们必须走港路。”
+「不，不，」她说，「这怎么行。堡镇的新郎们一定指望你领他们到城门去；面神之宅（the House of the Face）里的人也一定等着你比谁都先到。不，金鬃（Gold-mane），我的亲爱，我们必须走港路。」
 
 ===Original===
 He said: “We shall be home but a very little while after the first, for the way I tell of is as short as the Portway. But hearken, my sweet! When we are in the meadows we shall sit down for a minute on a bank under the chestnut trees, and thence watch the moon coming up over the southern cliffs. And I shall behold thee in the summer night, and deem that I see all thy beauty; which yet shall make me dumb with wonder when I see it indeed in the house amongst the candles.”
@@ -266,9 +269,9 @@ He said: “We shall be home but a very little while after the first, for the wa
 “O nay,” she said, “by the Portway shall we go; the torchbearers shall be abiding thee at the gate.”
 
 ===Chinese===
-他说：“我们只会比最先到的人晚一点点到家，因为我说的这条路和港路一样近。可是听我说，我的心肝！到了草甸之上，我们要在栗树下的一处土坡上坐一会儿，从那里看月亮从南边悬崖上升起。我将在夏夜中端详你，自以为已尽见你的美貌；然而这美貌将来在屋中烛光之下真个看见时，仍将使我惊奇得说不出话来。”
+他说：「我们只会比最先到的人晚一点点到家，因为我说的这条路和港路一样近。可是听我说，我的心肝！到了草甸之上，我们要在栗树下的一处土坡上坐一会儿，从那里看月亮从南边悬崖上升起。我将在夏夜中端详你，自以为已尽见你的美貌；然而这美貌将来在屋中烛光之下真个看见时，仍将使我惊奇得说不出话来。」
 
-“啊，不行，”她说，“我们走港路吧；擎火把的人一定在城门处等你了。”
+「啊，不行，」她说，「我们走港路吧；擎火把的人一定在城门处等你了。」
 
 ===Original===
 Spake Face-of-god: “Then shall we rise up and wend first through a wide treeless meadow, wherein amidst the night we shall behold the kine moving about like odorous shadows; and through the greyness of the moonlight thou shalt deem that thou seest the pink colour of the eglantine blossoms, so fragrant they are.”
@@ -276,9 +279,9 @@ Spake Face-of-god: “Then shall we rise up and wend first through a wide treele
 “O nay,” she said, “but it is meet that we go by the Portway.”
 
 ===Chinese===
-面神说：“然后我们便起身，先走过一片宽阔无树的草甸，夜里我们会在其中看见牛群走动，犹如散发气味的阴影；在苍白的月光中，你会以为自己看见了野蔷薇花朵的粉色，它们是如此芬芳。”
+面神说：「然后我们便起身，先走过一片宽阔无树的草甸，夜里我们会在其中看见牛群走动，犹如散发气味的阴影；在苍白的月光中，你会以为自己看见了野蔷薇花朵的粉色，它们是如此芬芳。」
 
-“啊，不行，”她说，“我们理当走港路才是。”
+「啊，不行，」她说，「我们理当走港路才是。」
 
 ===Original===
 But he said: “Then from the wide meadow come we into a close of corn, and then into an orchard-close beyond it. There in the ancient walnut-tree the owl sitteth breathing hard in the nighttime; but thou shalt not hear him for the joy of the nightingales singing from the apple-trees of the close. Then from out of the shadowed orchard shall we come into the open town-meadow, and over its daisies shall the moonlight be lying in a grey flood of brightness.
@@ -290,13 +293,14 @@ But he said: “Then from the wide meadow come we into a close of corn, and then
 “But lo! at last at the garden’s end is the yew-walk arched over for thee, and thou canst not see whereby to enter it; but I, I know it, and I lead thee into and along the dark tunnel through the moonlight, and thine hand is not weary of mine as we go. But at the end shall we come to a wicket, which shall bring us out by the gable-end of the Hall of the Face. Turn we about its corner then, and there are we blinking on the torches of the torchbearers, and the candles through the open door, and the hall ablaze with light and full of joyous clamour, like the balefire in the dark night kindled on a ness above the sea by fisher-folk remembering the Gods.”
 
 ===Chinese===
-但是他说：“然后从那片宽阔草甸出来，我们便走进一片麦田，再走进麦田那边的一片果园。那棵古老的核桃树上，夜里猫头鹰坐在那里喘着粗气；可是你不会听得见它，因为果园中苹果树上的夜莺唱得正欢。然后从那阴影笼罩的果园中出来，我们便走进开阔的镇上草甸，月光会如一道灰白的明亮洪流，铺洒在雏菊之上。
 
-“从那里穿过草甸到翻滚河（the Weltering Water）的岸边，路很短；河对面便是面神家那美丽的花园；我已在花园里为你备下一只小舟，把我们渡过夜色漆黑的水面——那水在月亮照射之处，会像摇曳的白色火焰；在阴影笼罩之处，则像万物皆空的虚无。然后我们便到了花园里，看见厅堂的窗子一片金黄，听见厅堂中的欢笑声越过花丛传来，与树上夜莺的歌声交融在一起。然后我们便沿着草径走去，径旁的石竹、康乃馨和薰衣草吐出芬芳，为我们提神——我们闻着那已开败的玫瑰之气、百合之蜜甜，已觉昏然欲醉了。
+但是他说：「然后从那片宽阔草甸出来，我们便走进一片麦田，再走进麦田那边的一片果园。那棵古老的核桃树上，夜里猫头鹰坐在那里喘着粗气；可是你不会听得见它，因为果园中苹果树上的夜莺唱得正欢。然后从那阴影笼罩的果园中出来，我们便走进开阔的镇上草甸，月光会如一道灰白的明亮洪流，铺洒在雏菊之上。
 
-“这一切都是为你准备的，今夜只为你一人而设；许多你尚不知晓的花朵，今夜若你的脚不从旁经过，它们将会悲伤；我所为你铺就的婚路，若在这爱之阁（the Chamber of Love）之夜少了你，便会落空。
+「从那里穿过草甸到翻滚河（the Weltering Water）的岸边，路很短；河对面便是面神家那美丽的花园；我已在河岸为你备下一只小舟，把我们渡过夜色漆黑的水面——那水在月亮照射之处，会像摇曳的白色火焰；在阴影笼罩之处，则像万物皆空的虚无。然后我们便到了花园里，看见厅堂的窗子一片金黄，听见厅堂中的欢笑声越过花丛传来，与树上夜莺的歌声交融在一起。然后我们便沿着草径走去，径旁的石竹、康乃馨和薰衣草吐出芬芳，为我们提神——我们闻着那已开败的玫瑰之气、百合之蜜甜，已觉昏然欲醉了。
 
-“看哪！终于在花园的尽头，是为你在紫杉夹道、拱覆成廊之处；你看不见从何处可以进去；可是我，我知道，我领着你走进这条穿过月光的暗黑隧道，走着走着，你的手也不曾厌倦我的手。但走到尽头，我们会来到一道小门，它会把我们带到面神之厅（the Hall of the Face）的山墙尽头。绕过它的墙角，我们便迎着擎火把者的火光眨眼，迎着敞开的门里透出的烛光眨眼——厅中灯火辉煌，充满了欢腾的喧闹，犹如渔人在夜里于海岬之上、为追念诸神而点燃的篝火。”
+「这一切都是为你准备的，今夜只为你一人而设；许多你尚不知晓的花朵，今夜若你的脚不从旁经过，它们将会悲伤；我所为你铺就的婚路，若在这爱之阁（the Chamber of Love）之夜少了你，便会落空。
+
+「看哪！终于在花园的尽头，是为你在紫杉夹道、拱覆成廊之处；你看不见从何处可以进去；可是我，我知道，我领着你走进这条穿过月光的暗黑隧道，走着走着，你的手也不曾厌倦我的手。但走到尽头，我们会来到一道小门，它会把我们带到面神之厅（the Hall of the Face）的山墙尽头。绕过它的墙角，我们便迎着擎火把者的火光眨眼，迎着敞开的门里透出的烛光眨眼——厅中灯火辉煌，充满了欢腾的喧闹，犹如渔人在夜里于海岬之上、为追念诸神而点燃的篝火。」
 
 ===Original===
 “O nay,” she said, “but by the Portway must we go; the straightest way to the Gate of Burgstead.”
@@ -304,7 +308,7 @@ But he said: “Then from the wide meadow come we into a close of corn, and then
 In vain she spake, and knew not what she said; for even as he was speaking he led her away, and her feet went as her will went, rather than her words; and even as she said that last word she set her foot on the first board of the footbridge; and she turned aback one moment, and saw the long line of the rock-wall yet glowing with the last of the sunset of midsummer, while as she turned again, lo! before her the moon just beginning to lift himself above the edge of the southern cliffs, and betwixt her and him all Burgdale, and Face-of-god moreover.
 
 ===Chinese===
-“啊，不行，”她说，“我们必须走港路；那才是去堡镇城门最直的路。”
+「啊，不行，」她说，「我们必须走港路；那才是去堡镇城门最直的路。」
 
 她说也徒然，自己也不知道说了什么；因为他说着话便已牵着她走开，她的脚是随她的心走的，而非随她的话；正当她说出最后一个字时，她的一只脚已踏上了小木桥的第一块板；她回头一望，只见那一道长长的石壁仍在仲夏夕阳的最后一抹余晖中发亮；再转回头时，看哪！她面前，月亮正从南边悬崖的边缘刚刚升起，而她与月亮之间，是整个堡谷，还有面神。
 
@@ -314,7 +318,8 @@ Thus then they crossed the bridge into the green meadows, and through the closes
 So at last those twain went up the sun-bright Hall hand in hand in all their loveliness, and up on to the dais, and stood together by the middle seat; and the tumult of the joy of the kindred was hushed for a while as they saw that there was speech in the mouth of the War-leader.
 
 ===Chinese===
-他们便如此过了桥，走进青青草甸，穿过一块块田亩，走进面神家之花园，直抵厅门；在他们之前已有了别的新娘新郎（因为有六位新郎把新娘领回了面神之宅）；但没有人觉得族民的战首（War-leader）以及引领着他的那份爱这样做有何不妥。老石面（Stone-face）说：“谷中花园里的蜂巢一排接一排，那么多，我们何至于吝惜一对任性恋人虚掷的一两个时辰烛光呢。”
+
+他们便如此过了桥，走进青青草甸，穿过一块块田亩，走进面神家之花园，直抵厅门；在他们之前已有了别的新娘新郎（因为有六位新郎把新娘领回了面神之宅）；但没有人觉得族民的战首（War-leader）以及引领着他的那份爱这样做有何不妥。老石面（Stone-face）说：「谷中花园里的蜂巢一排接一排，那么多，我们何至于吝惜一对任性恋人虚掷的一小时烛光呢。」
 
 于是这一对终于手牵手、带着他们的万种风华，走上阳光灿烂的厅堂，走上高台，并肩站在中间的座旁；亲族们欢乐的喧腾暂时安静下来，因为他们看见战首口中有话要说。
 
@@ -326,8 +331,8 @@ A mighty shout went rattling about the timbers of the roof in answer to his word
 But spake Iron-face unheard amidst the clamour of the Hall: “How fares it now with my darling and my daughter, who dwelleth amongst strangers in the land beyond the wildwood?”
 
 ===Chinese===
-他便在众人面前张开双手，高声喊道：“我既在圣猪（the Holy Boar）之前发誓娶世间最美的女子为妻，我这誓守得如何？”
+他便在众人面前张开双手，高声喊道：「我既在圣猪（the Holy Boar）之前发誓娶世间最美的女子为妻，我这誓守得如何？」
 
 一声震天的呐喊回荡在屋梁之间，作为对他这句话的回答；仰头望向厅堂山墙的人说，他们看见那位光芒环绕的神像，因喜悦而对济济一堂的族民露出了微笑。
 
-但铁面（Iron-face）在厅堂的喧腾中，说了一句谁也没听见的话：“我心爱的、我的女儿，如今在那野林之外的异乡、在陌生人之中，可过得好么？”
+但铁面（Iron-face）在厅堂的喧腾中，说了一句谁也没听见的话：「我心爱的、我的女儿，如今在那野林之外的异乡、在陌生人之中，可过得好么？」

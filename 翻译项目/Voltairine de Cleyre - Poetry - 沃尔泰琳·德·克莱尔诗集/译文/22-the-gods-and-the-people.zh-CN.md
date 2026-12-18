@@ -154,7 +154,7 @@ Heaven's help!—hearts to bleed—in vain!
 ---
 
 ===Chinese===
-在人类令其致病的沼泽里，
+在人类沉疴腐病的沼泽里，
 
 读一读答案吧，在无声的白色疤痕里！
 
@@ -272,7 +272,7 @@ In the name of your Crucified!
 ---
 
 ===Chinese===
-你们做过什么，哦，教会，
+你做过什么，哦，教会，
 
 让疲惫者祝福你的名？
 
@@ -436,7 +436,7 @@ Crushed by you at their very birth.
 
 从蒙选的队列里流出，
 
-他们谨守着你完美的律法；
+他们谨守着你们完美的律法；
 
 对无家者紧锁的门！
 

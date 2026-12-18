@@ -9,9 +9,9 @@
 6. The botanical garden of Turin. —﻿Attwell ↩︎
 
 ===Chinese===
-1. *Bête* 一词在这里无法对译。英语的 “animal” 并不比 “beast” 更贴切多少。*Bête* 的语气比 “beast” 温和，用作比喻时，指的是愚蠢而非凶残。有些场合，我们的 “creature” 一词倒能移译它，如 *Pauvre bête!* 即 “Poor creature!”（「可怜的家伙！」）——阿特韦尔（Attwell） ↩︎
+1. *Bête* 一词在这里无法对译。英语的「animal」并不比「beast」更贴切多少。*Bête* 的语气比「beast」温和，用作比喻时，指的是愚蠢而非凶残。有些场合，我们的「creature」一词倒能移译它，如 *Pauvre bête!* 即「Poor creature!」（「可怜的家伙！」）——阿特韦尔（Attwell） ↩︎
 2. 参见《维特》（*Werther*）第二十八章。——阿特韦尔 ↩︎
-3. 还未读到这条足以证明作者熟谙斯特恩（Sterne）著作的凭据，读者多半早已想起《感伤之旅》（“Sentimental Journey”）了。——阿特韦尔 ↩︎
+3. 还未读到这条足以证明作者熟谙斯特恩（Sterne）著作的凭据，读者多半早已想起《感伤之旅》（*Sentimental Journey*）了。——阿特韦尔 ↩︎
 4. 当时一位当红的女帽商。——阿特韦尔 ↩︎
 5. 这部作品未曾出版。——阿特韦尔 ↩︎
 6. 都灵（Turin）的植物园。——阿特韦尔 ↩︎
@@ -29,7 +29,7 @@
 8. 歌德（Goethe）的《维特》（*Werther*）。——阿特韦尔 ↩︎
 9. 普雷沃神父（Abbé Prévost）的《克利夫兰》（*Cleveland*）。——阿特韦尔 ↩︎
 10. 此处的译文或许可以容许几分自由。我们的作者看来是凭记忆落笔，给撒旦安上了一双大得足以「遮蔽一支大军」的翅膀。而弥尔顿（Milton）笔下宽得足以容「旌旗招展的大军」通过的，其实是地狱之门的「伸展的双翼」，并非撒旦的翅膀。见《失乐园》（*Paradise Lost*）第二卷第 885 行。——阿特韦尔 ↩︎
-11. 《我的房间之旅》（“Voyage”）写成之时都灵的一位名医。——阿特韦尔 ↩︎
+11. 《我的房间之旅》（*Voyage*）写成之时都灵的一位名医。——阿特韦尔 ↩︎
 12. 撒丁（Sardinian）宫廷中通行的一个头衔。——阿特韦尔 ↩︎
 
 ===Original===
@@ -41,9 +41,9 @@
 18. Mosdok: 43° 44′ 5″ lat. 44° 40′ 27″ long. E. Greenwich. —﻿Carey & Lea ↩︎
 
 ===Chinese===
-13. 安德鲁斯（Andrews）把这条狗的名字译作 “Rosine”（罗西娜）；为与阿特韦尔在《我的房间之旅》（“A Journey Round My Room”）中的译法保持一致，我们在此改作 “Rose”（罗丝）。——编者（S.E. Editor） ↩︎
-14. 安德鲁斯把此处译作 “the other one”（「另一个」）；为与阿特韦尔在《我的房间之旅》（“A Journey Round My Room”）中的译法保持一致，我们在此改作 “the **other**”（「**另一个**」）。——编者（S.E. Editor） ↩︎
-15. 《论愚人之乐》（“On the Happiness of Fools”），1782 年。——安德鲁斯 ↩︎
+13. 安德鲁斯（Andrews）把这条狗的名字译作「Rosine」（罗西娜）；为与阿特韦尔在《我的房间之旅》（*A Journey Round My Room*）中的译法保持一致，我们在此改作「Rose」（罗丝）。——编者（S.E. Editor） ↩︎
+14. 安德鲁斯把此处译作「the other one」（「另一个」）；为与阿特韦尔在《我的房间之旅》（*A Journey Round My Room*）中的译法保持一致，我们在此改作「the **other**」（「**另一个**」）。——编者（S.E. Editor） ↩︎
+15. 《论愚人之乐》（*On the Happiness of Fools*），1782 年。——安德鲁斯 ↩︎
 16. 作者出生之地萨伏依（Savoy）行省割还法国时，他正在皮埃蒙特（Piedmont）服役。——安德鲁斯 ↩︎
 17. 据马尔特·布伦（Malte Brun）记载，车臣人（Tchetchengs）居住在七个大村里，是戈斯基（Gosski）——即「山民」（Mountaineer）——诸部落的一支。——凯里与李（Carey & Lea） ↩︎
 18. 莫兹多克（Mosdok）：纬度 43° 44′ 5″，经度（格林尼治以东）44° 40′ 27″。——凯里与李 ↩︎
@@ -58,7 +58,7 @@
  For farther details of Ischim, see also pages 529 and 530, of the same work. —﻿Carey & Lea ↩︎
 
 ===Chinese===
-19. 他名叫伊万·斯米尔诺夫（Ivan Smirnoff），意译过来约当「温顺的约翰」；如下文所见，这个名号与他的性情恰成奇异的对照。——凯里与李 ↩︎
+19. 他名叫伊凡·斯米尔诺夫（Ivan Smirnoff），意译过来约当「温顺的约翰」；如下文所见，这个名号与他的性情恰成奇异的对照。——凯里与李 ↩︎
 20. 俄国（Russia）士兵在危急时刻常说的一句口头语。——凯里与李 ↩︎
 21. 一种粗毛防水毡斗篷，样子颇像熊皮，是哥萨克（Cossacks）寻常的外上衣，且唯有其本地织造；有此一件装备在身，整夜躺在守夜篝火旁时，雨水泥泞就算不得什么了。——凯里与李 ↩︎
 22. 叶格罗维斯基（Iegroviesky）：纬度 44° 8′ 55″，经度 43° 29′ 12″。——凯里与李 ↩︎

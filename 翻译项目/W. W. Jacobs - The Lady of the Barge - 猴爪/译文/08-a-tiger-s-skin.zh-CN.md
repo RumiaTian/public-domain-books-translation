@@ -42,7 +42,7 @@ The painter admitted his ignorance, and, finding that the allusion had no refere
 ===Chinese===
 「谁也不会再把您这招牌认成别的，只当它是一棵花椰菜，」老人说，「瞧着都好吃。」
 
-漆匠微微一笑，把大酒杯往桌子对面一推。他是个心软的人，有一回——给「威尔弗里德·劳森爵士」酒馆画招牌的时候——自己也尝过缺啤酒喝的滋味（那位爵士是出名的禁酒派政客，偏有酒馆拿他的名字做招牌）。他开始高谈艺术，把花椰菜这个题材说得颇为不堪；又摇着头，说起一头带斑点的母牛或一头蓝狮子可能具有的种种妙处。
+漆匠微微一笑，把大酒杯往桌子对面一推。他是个心软的人，有一回——给「威尔弗里德·劳森爵士」酒馆画招牌的时候——自己也尝过缺啤酒喝的滋味。他开始高谈艺术，把花椰菜这个题材说得颇为不堪；又摇着头，说起一头带斑点的母牛或一头蓝狮子可能具有的种种妙处。
 
 「说到狮子，」老古董若有所思地说，「我估摸着，你从来没听说过克莱伯里的老虎吧？我料想，那是你上这些地方来以前的事了。」
 
@@ -140,7 +140,7 @@ The painter admitted his ignorance, and, finding that the allusion had no refere
 
 「『看见？』流浪汉打了个哆嗦说，『老天爷！』
 
-「他比划着还要白兰地，「亨纳利」·沃克——当时正代行店主的差事——没等人开口就递给了他（原文自此拼作 Henery，是乡人嘴里念走样的 Henry）。
+「他比划着还要白兰地，亨纳利（Henery）·沃克——当时正代行店主的差事——没等人开口就递给了他。
 
 「『它追了我一英里多地，』流浪汉说，『我的心都要碎了。』
 
@@ -188,7 +188,7 @@ The painter admitted his ignorance, and, finding that the allusion had no refere
 “The way Frederick Scott went on about it you’d ’ardly believe. He said that Govinment ’ud ’ave to make it up to ’im, and instead o’ going to work ’e put the two little chicks and the feathers into a pudding basin and walked to Cudford, four miles off, where they ’ad a policeman.
 
 ===Chinese===
-「谁也不乐意上工，可工不能不上；吉尔农夫说，老虎白天都睡觉，只在天擦黑时出来，我们听了稍觉宽心。那天晚上，谁也不敢上「花椰菜」来，就怕摸黑回家；可那一夜平安无事，我们便开始指望老虎已经走远了。
+「谁也不乐意上工，可工不能不上；吉尔农夫说，老虎白天都睡觉，只在天擦黑时出来，我们听了稍觉宽心。那天晚上，谁也不敢上『花椰菜』来，就怕摸黑回家；可那一夜平安无事，我们便开始指望老虎已经走远了。
 
 「鲍勃·普雷蒂把整件事当笑话，说他才不信有什么老虎；可谁也不理会他的话——鲍勃·普雷蒂，正如我常跟人说的，是克莱伯里的害群之马：一半因为偷猎，一半因为——更糟的是——他那满肚子的诡计。
 
@@ -208,7 +208,7 @@ The painter admitted his ignorance, and, finding that the allusion had no refere
 “ ‘Look ’ere,’ ses Policeman White, ‘if you don’t take yourself and that pudding basin off pretty quick, you’ll come along o’ me, d’ye see? You’ve been drinking and you’re in a excited state.’
 
 ===Chinese===
-「他看见那位警察——名字叫威廉·怀特——正站在「狐狸与猎犬」酒馆的后门口，朝店家的鸡撒一把玉米；怀特先生开口头一句就是：『这不归我管。』他说。
+「他看见那位警察——名字叫威廉·怀特——正站在『狐狸与猎犬』酒馆的后门口，朝店家的鸡撒一把玉米；怀特先生开口头一句就是：『这不归我管。』他说。
 
 「『可您歇班的时候总可以管管，怀特先生，』弗雷德里克·斯科特说。『老虎十有八九还会回我鸡舍来吃剩下那几只，它要是探头进来，看见您正守在那儿等它，保管大吃一惊。』
 
@@ -228,7 +228,7 @@ The painter admitted his ignorance, and, finding that the allusion had no refere
 ===Chinese===
 「他推了弗雷德里克·斯科特一把，跟着他沿路走；弗雷德里克每停下来问他在干什么，他就再推他一把，权当回答。
 
-「弗雷德里克·斯科特当晚把这一切讲给我们听；我们里头胆子最大的几个上了「花椰菜」，商量对策——不过我们留神赶在天光还亮堂的时候就回了家。当夜，彼得·格宾斯的两头猪没了。那是我这辈子见过的最有出息的两头猪，彼得·格宾斯毫无办法，只能坐在床上发着抖，听老虎把猪往远处拖时那阵嚎叫。第二天早上，克莱伯里差不多全村人都围在那猪圈边上，看那豁开的栅栏。有人找老虎的脚印，可天旱，一个也没找见。谁也不知道下一个轮到谁；在场的最有头脑的人——萨姆·琼斯——径直回了家，赶在上工前把自家的猪先宰了。
+「弗雷德里克·斯科特当晚把这一切讲给我们听；我们里头胆子最大的几个上了『花椰菜』，商量对策——不过我们留神赶在天光还亮堂的时候就回了家。当夜，彼得·格宾斯的两头猪没了。那是我这辈子见过的最有出息的两头猪，彼得·格宾斯毫无办法，只能坐在床上发着抖，听老虎把猪往远处拖时那阵嚎叫。第二天早上，克莱伯里差不多全村人都围在那猪圈边上，看那豁开的栅栏。有人找老虎的脚印，可天旱，一个也没找见。谁也不知道下一个轮到谁；在场的最有头脑的人——萨姆·琼斯——径直回了家，赶在上工前把自家的猪先宰了。
 
 「谁也不知道该怎么办；霍尔农夫说这是当兵的差事，赶车去威克姆跟警察这么说了，可毫无下文。当天夜里十一点五十，比尔·钱伯斯的猪没了。那是克莱伯里养出过的最大的猪之一，可老虎把它弄走，轻松得不能再轻松。比尔听见猪叫，还有胆子往窗外瞧了一眼，可那阵咆哮声实在怕人，他吓得连手指脚趾都不敢动一动。
 
@@ -312,7 +312,7 @@ The painter admitted his ignorance, and, finding that the allusion had no refere
 
 「牧师说得倒轻巧，可就在他回来的当天夜里，亨纳利·沃克的猪没了，同一时候，乔治·凯特尔丢了五六只鸭子。
 
-「乔治是个闷人，可火一上来就什么都豁得出去。来克莱伯里之前他当过民兵团；那天晚上在「花椰菜」，他扛着一杆枪露了面，发了一通演说，问谁有种跟他去猎老虎。还在为猪伤心的比尔·钱伯斯头一个应了，接着又有人站出来，末了凑了整整十七个。有的扛镰刀，有的扛干草叉，还有一两个带枪的；乔治·凯特尔把他们排成四人一排，齐步开拔——那是我这辈子见过的最壮观的景象之一。
+「乔治是个闷人，可火一上来就什么都豁得出去。来克莱伯里之前他当过民兵团；那天晚上在『花椰菜』，他扛着一杆枪露了面，发了一通演说，问谁有种跟他去猎老虎。还在为猪伤心的比尔·钱伯斯头一个应了，接着又有人站出来，末了凑了整整十七个。有的扛镰刀，有的扛干草叉，还有一两个带枪的；乔治·凯特尔把他们排成四人一排，齐步开拔——那是我这辈子见过的最壮观的景象之一。
 
 ===Original===
 “They went straight up the road, then across Farmer Gill’s fields to get to Plashett’s wood, where they thought the tiger ’ud most likely be, and the nearer they got to the wood the slower they walked. The sun ’ad just gone down and the wood looked very quiet and dark, but John Biggs, the blacksmith, and George Kettle walked in first and the others follered, keeping so close together that Sam Jones ’ad a few words over his shoulder with Bill Chambers about the way ’e was carrying ’is pitchfork.
@@ -324,7 +324,7 @@ The painter admitted his ignorance, and, finding that the allusion had no refere
 ===Chinese===
 「他们顺着大路直走，然后穿过吉尔农夫的田地，往普拉舍特树林去——他们估摸老虎多半在那儿；离树林越近，他们的脚步越慢。太阳刚落下去，树林显得又安静又黑，可是铁匠约翰·比格斯和乔治·凯特尔领头走了进去，其余的跟着，彼此贴得那么紧，萨姆·琼斯不得不扭过头去，数落比尔·钱伯斯干草叉的扛法。
 
-「时不时有人冒出一句『*那是什么！*』，大家便一齐站住，挤作一堆，以为时辰到了；可是没有，于是他们又哆哆嗦嗦往前走，直到把树林兜了一整圈，除了一两只兔子什么也没见着。约翰·比格斯和乔治·凯特尔本想守到天黑，其余的人死活不肯，怕吓着自家老婆；天刚擦黑，他们便踏着步子，一队人开回了「花椰菜」。
+「时不时有人冒出一句『*那是什么！*』，大家便一齐站住，挤作一堆，以为时辰到了；可是没有，于是他们又哆哆嗦嗦往前走，直到把树林兜了一整圈，除了一两只兔子什么也没见着。约翰·比格斯和乔治·凯特尔本想守到天黑，其余的人死活不肯，怕吓着自家老婆；天刚擦黑，他们便踏着步子，一队人开回了『花椰菜』。
 
 「史密斯请每人喝了半品脱；他们全站在外头这儿，为自己干下的事稍稍得意了一阵——正在这时，我们看见老帕斯利拄着两根拐杖，以他所能的最快速度赶来了。
 

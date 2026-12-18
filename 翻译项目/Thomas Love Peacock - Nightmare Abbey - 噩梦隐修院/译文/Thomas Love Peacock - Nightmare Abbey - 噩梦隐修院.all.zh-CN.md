@@ -440,7 +440,7 @@ A parcel was brought in for Mr. Listless; it had been sent express. Fatout was s
 ===Chinese===
 **尊贵的李斯特里斯先生.** 台球！
 
-有包裹送到，是给李斯特里斯先生的，专差递来。法图被唤来拆包：里面是一部新小说、一首新诗，两样都是全体时髦读者引颈久盼的；还有一份风行评论刊物的最新一期——该刊主编及其诸位同寅深得宫廷眷顾，因他们对教会与国家的功勋，坐享着丰厚的养老金5。法图退出时，弗洛斯基先生走了进来，好奇地检阅起这批文学新到货。
+有包裹送到，是给李斯特里斯先生的，专差递来。法图被唤来拆包：里面是一部新小说、一首新诗，两样都是全体时髦读者引颈久盼的；还有一份风行评论刊物的最新一期——该刊主编及其诸位同寅深得宫廷眷顾，因他们对教会与国家的功勋，坐享着丰厚的年金5。法图退出时，弗洛斯基先生走了进来，好奇地检阅起这批文学新到货。
 
 ===Original===
 **Mr. Flosky.** *Turning over the leaves.* “Devilman, a novel.” Hm. Hatred—revenge—misanthropy—and quotations from the Bible. Hm. This is the morbid anatomy of black bile.—“Paul Jones, a poem.” Hm. I see how it is. Paul Jones, an amiable enthusiast—disappointed in his affections—turns pirate from ennui and magnanimity—cuts various masculine throats, wins various feminine hearts—is hanged at the yardarm! The catastrophe is very awkward, and very unpoetical.—“The Downing Street Review.” Hm. First article—An Ode to the Red Book, by Roderick Sackbut, Esquire. Hm. His own poem reviewed by himself. Hm—m—m.
@@ -514,7 +514,7 @@ Mr. Toobad had found his daughter Celinda in London, and after the first joy of 
 “The more is the pity,” said Mr. Toobad: “but I can find means, miss; I can find means. There are more ways than one of breaking in obstinate girls.” They parted for the night with the expression of opposite resolutions, and in the morning the young lady’s chamber was found empty, and what was become of her Mr. Toobad had no clue to conjecture. He continued to investigate town and country in search of her; visiting and revisiting Nightmare Abbey at intervals, to consult with his friend, Mr. Glowry. Mr. Glowry agreed with Mr. Toobad that this was a very flagrant instance of filial disobedience and rebellion; and Mr. Toobad declared, that when he discovered the fugitive, she should find that “the devil was come unto her, having great wrath.”
 
 ===Chinese===
-图巴德先生在伦敦找到了他的女儿塞琳达（Celinda）；重逢的欢喜一过，他便告诉她，他已为她备下了一位丈夫。小姐极其郑重地回答，她要冒昧自己择婿。图巴德先生说，他看明白了，魔鬼是铁了心要插手他的一切计划；但他自己这方面也拿定了主意，绝不肯让「被动服从、不抗 Lucifer（路西弗）」的罪名压在良心上，因此她必须嫁他选定的那个人。图巴德小姐答道，*très posément*（不慌不忙地），她断然不嫁。「塞琳达，塞琳达，」图巴德先生说，「你断然要嫁。」
+图巴德先生在伦敦找到了他的女儿塞琳达（Celinda）；重逢的欢喜一过，他便告诉她，他已为她备下了一位丈夫。小姐极其郑重地回答，她要冒昧自己择婿。图巴德先生说，他看明白了，魔鬼是铁了心要插手他的一切计划；但他自己这方面也拿定了主意，绝不肯让「被动服从、不抗路西弗（Lucifer）」的罪名压在良心上，因此她必须嫁他选定的那个人。图巴德小姐答道，*très posément*（不慌不忙地），她断然不嫁。「塞琳达，塞琳达，」图巴德先生说，「你断然要嫁。」
 
 「我自己名下不是有一份财产吗，先生？」塞琳达说。
 
@@ -1062,7 +1062,7 @@ for only we transcendentalists are in the right: we may very safely assert that 
 
 **玛丽奥内塔.** 「两条河里也都产鲑鱼」；因为这一对相似的程度，同马其顿与蒙茅斯那一对，实在不相上下。
 
-## VIII / VIII
+## VIII / 第八章
 
 ===Original===
 Marionetta observed the next day a remarkable perturbation in Scythrop, for which she could not imagine any probable cause. She was willing to believe at first that it had some transient and trifling source, and would pass off in a day or two; but, contrary to this expectation, it daily increased. She was well aware that Scythrop had a strong tendency to the love of mystery, for its own sake; that is to say, he would employ mystery to serve a purpose, but would first choose his purpose by its capability of mystery. He seemed now to have more mystery on his hands than the laws of the system allowed, and to wear his coat of darkness with an air of great discomfort. All her little playful arts lost by degrees much of their power either to irritate or to soothe; and the first perception of her diminished influence produced in her an immediate depression of spirits, and a consequent sadness of demeanour, that rendered her very interesting to Mr. Glowry; who, duly considering the improbability of accomplishing his wishes with respect to Miss Toobad (which improbability naturally increased in the diurnal ratio of that young lady's absence), began to reconcile himself by degrees to the idea of Marionetta being his daughter.
@@ -1158,7 +1158,7 @@ Marionetta made many ineffectual attempts to extract from Scythrop the secret of
 **Mr. Flosky.** It is impossible, my dear Miss O'Carroll. I never gave a plain answer to a question in my life.
 
 ===Chinese===
-**玛丽奥内塔.** 您不以为然的这套道德，与您以为然的那套玄学，于我同样陌生；我倒乐意借您之力，弄明白我表兄到底怎么了；我不愿见他快快不乐，而这想必总有个缘由。
+**玛丽奥内塔.** 您不以为然的这套道德，与您以为然的那套玄学，于我同样陌生；我倒乐意借您之力，弄明白我表兄到底怎么了；我不愿见他怏怏不乐，而这想必总有个缘由。
 
 **弗洛斯基先生.** 我倒宁愿设想其中并无缘由：不快活乃是时下的风气。不快活还须有个缘由，未免太平庸；无缘无故而不快活，方是天才的本分：为愁苦而愁苦的艺术，在我们这个时代已臻于至善；古代的《奥德赛》既树立了忍受真实灾祸的光辉典范，自将让位于一部现代《奥德赛》，为我们描出一幅更富教益的图画：在虚构的祸殃之下怨天尤人、全无耐心。
 
@@ -1184,7 +1184,7 @@ Marionetta made many ineffectual attempts to extract from Scythrop the secret of
 
 **弗洛斯基先生.** 我亲爱的奥卡罗尔小姐，若能说一句令您开心的话，本会给我莫大的快乐；然而世上倘有任何一个活人能出来报告，说他曾从费迪南多·弗洛斯基嘴里问出过任何题目的任何信息，我的先验派名声便永远毁掉了。
 
-## IX / IX
+## IX / 第九章
 
 ===Original===
 Scythrop grew every day more reserved, mysterious, and distrait; and gradually lengthened the duration of his diurnal seclusions in his tower. Marionetta thought she perceived in all this very manifest symptoms of a warm love cooling.
@@ -1312,7 +1312,7 @@ Now, this remark, if the young lady had made it, would, whether she thought it o
 
 「啊！」格洛里先生说，「你是个有福气的人，无论遭多大的难，都能拿一个玩笑自我宽慰，哪怕那玩笑再糟，只要是你自己说出来的就行。要是能叫你称心，我很乐意陪你笑一笑；可是说真的，这会儿我心里太苦了，实在没法向我的肌肉课一分税。」
 
-## X / X
+## X / 第十章
 
 ===Original===
 On the evening on which Mr. Asterias had caught a glimpse of a female figure on the seashore, which he had translated into the visual sign of his interior cognition of a mermaid, Scythrop, retiring to his tower, found his study pre-occupied. A stranger, muffled in a cloak, was sitting at his table. Scythrop paused in surprise. The stranger rose at his entrance, and looked at him intently a few minutes, in silence. The eyes of the stranger alone were visible. All the rest of the figure was muffled and mantled in the folds of a black cloak, which was raised, by the right hand, to the level of the eyes. This scrutiny being completed, the stranger, dropping the cloak, said, "I see, by your physiognomy, that you may be trusted;" and revealed to the astonished Scythrop a female form and countenance of dazzling grace and beauty, with long flowing hair of raven blackness, and large black eyes of almost oppressive brilliancy, which strikingly contrasted with a complexion of snowy whiteness. Her dress was extremely elegant, but had an appearance of foreign fashion, as if both the lady and her mantua-maker were of "a far countree."
@@ -1380,7 +1380,7 @@ Doubtless, thought Scythrop, this is one of my golden candlesticks. "I have cons
 Scythrop ventured to inquire the name of his fair protégé. "What is a name?" said the lady: "any name will serve the purpose of distinction. Call me Stella. I see by your looks," she added, "that you think all this very strange. When you know me better, your surprise will cease. I submit not to be an accomplice in my sex's slavery. I am, like yourself, a lover of freedom, and I carry my theory into practice. 'They alone are subject to blind authority who have no reliance on their own strength.'"
 
 ===Chinese===
-毫无疑问，斯克罗普心想，这是我的一座金烛台了。「我在这座塔里，」他说，「造了一条通道，通向主楼里一小套无人知晓的房间，我倒要看看世上有什么活人能识破它。您若愿意在那里暂住一两日，等我去给您觅一处更合适的藏身之所，您可以信赖一位先验的自由执政官的信义。」
+毫无疑问，斯克罗普心想，这是我的一座金灯台了。「我在这座塔里，」他说，「造了一条通道，通向主楼里一小套无人知晓的房间，我倒要看看世上有什么活人能识破它。您若愿意在那里暂住一两日，等我去给您觅一处更合适的藏身之所，您可以信赖一位先验的自由执政官的信义。」
 
 「我只信赖我自己，」女士说。「我爱怎么做就怎么做，爱去哪里就去哪里，随世人爱说什么说什么。我的富有，足以向它挑战。它是穷人与弱者的暴君，却是那些它伤不着的人的奴仆。」
 
@@ -1404,13 +1404,13 @@ Scythrop did not dare to mention the name of Marionetta; he trembled lest some u
 ===Chinese===
 斯克罗普不敢说出玛丽奥内塔的名字；他战战兢兢，惟恐什么倒霉的意外在斯特拉面前泄露了这个名字，尽管他自己也几乎不知道该期望或预见什么结果，只能活在一种永续两难的双重高烧里。他无法向自己掩饰：他同时爱着两位少女，其心智与习性相隔之远，犹如分居地球两极。感情的天平总是倒向碰巧在场的那一位美人；可缺席的那一位也从没有被真正压下去，尽管意气飞扬与垂头丧气的程度，随着他两位心上人各自的内在心灵之美在外的可见征象的偶然变化而起落。他一天数次从这一位的座畔穿行到那一位的座畔，像一只夹在两块球拍之间的羽毛球，变换方向之快，赛过钟摆的振荡，那颗敏感的心做软木托，挨了一记又一记重击，那颗过分升华的脑袋做羽毛，带着他从一点飞到另一点。这是一种骇人的局面。他周身的神秘，如今已厚到任何浪漫的先验论者或先验论的浪漫作家所能渴望的极限。他有他的密传之爱，也有他的显传之爱。一想到失去其中任何一位，他都无法忍受；可一想到某种致命的败露可能叫他两位尽失，他又浑身发抖。「一张弓拴两根弦」的古老谚语给了他几线安慰的光亮；可「脚踩两张凳」那句浮现得更勤，把他额头浸出一片冷汗。同斯特拉在一起，他可以纵情驰骋他全部浪漫的哲学的幻梦。他可以在空中筑城堡，她还会在那些想象的大厦上再堆起塔楼与角楼。同玛丽奥内塔在一起却是另一回事：她对自己经验范围之外的世界与社交一无所知。她的生活全是音乐与阳光，她奇怪这样的良辰美景里还有什么可抱怨的。她爱斯克罗普，自己也说不大清为什么；说真的，她连自己究竟爱不爱他也拿不稳：她觉得自己的一腔柔情，与他的恰成反比地涨落。当她把他撩拨到炽恋的高烧，她常常真的感到冷漠，而且总要装出冷漠；一旦发觉她的冷淡会传染、斯克罗普当真或假装同她一样冷漠，她便加倍温存，重新把他捧上先前被她摔下来的高处。于是他的爱涨潮时，她的爱退潮；他的爱退潮时，她的爱涨潮。偶尔也有水位相平的时刻，两情相洽，仿佛许诺着波澜不惊的和谐；可斯克罗普还没来得及把心安放在这悦人的错觉里，这只爱情的轻舟便卷进女士任性的某个漩涡，被卷离希望的岸边，没了舵，没了罗盘，卷进一片雾雨风暴的汪洋。从这套行为方式里产生的结果是：斯克罗普与玛丽奥内塔之间的一切往来，无非是谈情与翻脸。他没有机会借谈天说地、谈他心爱的宏图来掂量她的悟性；而在这方面既被撇下，只好作漫无边际的臆测，他便想当然地认定——大多数情人在同样处境下都会如此——她天赋甚高，只是眼下浪费在琐碎小事上：卖弄风情总要以婚姻告终，届时自有哲学来施展它对她心灵的影响。斯特拉没有卖弄，没有伪装：她醉心于关乎大众的题目；她对斯克罗普的态度始终如一，或不如说呈现出一条稳定递进的偏爱轨迹，而且眼看就要瓜熟蒂落，成熟为爱。
 
-## XI / XI
+## XI / 第十一章
 
 ===Original===
 Scythrop, attending one day the summons to dinner, found in the drawing-room his friend Mr. Cypress the poet, whom he had known at college, and who was a great favourite of Mr. Glowry. Mr. Cypress said, he was on the point of leaving England, but could not think of doing so without a farewell-look at Nightmare Abbey and his respected friends, the moody Mr. Glowry and the mysterious Mr. Scythrop, the sublime Mr. Flosky and the pathetic Mr. Listless; to all of whom, and the morbid hospitality of the melancholy dwelling in which they were then assembled, he assured them he should always look back with as much affection as his lacerated spirit could feel for anything. The sympathetic condolence of their respective replies was cut short by Raven's announcement of "dinner on table."
 
 ===Chinese===
-一日，斯克罗普应召赴膳，在客厅里见到他的大学旧友、诗人赛普里斯先生——此公也是格洛里先生极相得的客人。赛普里斯先生说他即将离开英国，但总想着不能不辞而别，定要对噩梦隐修院和他敬重的诸位友人——阴郁的格洛里先生与神秘的斯克罗普先生、崇高的弗洛斯基先生与哀婉的李斯特里斯先生——再看最后一眼；他还向诸位保证，对这几位、对众人当时聚首的这座忧郁宅邸的病态盛情，他此生回首，怀着他的破碎心灵对任何事物所能怀有的最大眷恋。众人各自致以同情的宽慰，正说之间，雷文来报「酒席上台」，就此打断。
+一日，斯克罗普应召赴膳，在客厅里见到他的大学旧友、诗人赛普里斯先生——此公也是格洛里先生极相得的客人。赛普里斯先生说他即将离开英国，但总想着不能不辞而别，定要对噩梦隐修院和他敬重的诸位友人——阴郁的格洛里先生与神秘的斯克罗普先生、崇高的弗洛斯基先生与哀婉的李斯特里斯先生——再看最后一眼；他还向诸位保证，对这几位、对众人当时聚首的这座忧郁宅邸的病态盛情，他此生回首，都将怀着他那颗破碎心灵对任何事物所能怀有的最大眷恋。众人各自致以同情的宽慰，正说之间，雷文来报「酒席上台」，就此打断。
 
 ===Original===
 The conversation that took place when the wine was in circulation, and the ladies were withdrawn, we shall report with our usual scrupulous fidelity.
@@ -1468,13 +1468,13 @@ The conversation that took place when the wine was in circulation, and the ladie
 **Scythrop.** It is, indeed, much the same as if a lover should dig up the buried form of his mistress, and gaze upon relics which are anything but herself, to wander among a few mouldy ruins, that are only imperfect indexes to lost volumes of glory, and meet at every step the more melancholy ruins of human nature—a degenerate race of stupid and shrivelled slaves, grovelling in the lowest depths of servility and superstition.
 
 ===Chinese===
-**格洛里先生.** 您会看到许多美好的古废墟，赛普里斯先生；崩碎的圆柱、生苔的墙垣——许多独腿的维纳斯、无头的密涅瓦——许多埋进沙里的尼普顿——许多四脚朝天的朱庇特——许多打穿了孔当水管用的巴克斯——许多古代世界的遗迹。但愿古代世界比现代世界更值得一活；至于我自己，对哪一个都不多爱一根草，随便哪一边能拿给我看的东西，我也不肯多走二十里路去看。
+**格洛里先生.** 您会看到许多美好的古废墟，赛普里斯先生；崩碎的圆柱、生苔的墙垣——许多独腿的维纳斯、无头的密涅瓦——许多埋进沙里的尼普顿——许多四脚朝天的朱庇特——许多打穿了孔当水管用的巴克斯——许多古代世界的遗迹。但愿古代世界比现代世界更值得一活；至于我自己，对哪一个都不多爱一根草，随便哪一边能拿给我看的东西，我也不肯多走二十英里路去看。
 
-**赛普里斯先生.** 那总归是可寻之物，格洛里先生。心灵是躁动不安的，必须坚持寻觅，尽管寻到了便是失望。您对苏格拉底与西塞罗的故国，竟无一动于衷？竟不想在那一去不返的伟大的庄严遗迹之间漫步一番？
+**赛普里斯先生.** 那总归是可寻之物，格洛里先生。心灵是躁动不安的，必须坚持寻觅，尽管寻到了便是失望。您对苏格拉底与西塞罗的故国，竟毫无向往之情？竟不想在那一去不返的伟大的庄严遗迹之间漫步一番？
 
 **格洛里先生.** 一星半点也没有。
 
-**斯克罗普.** 那实在同情人去掘出亡妻下葬的形骸、凝视那些全然不是她的遗物差不多：在几处发霉的废墟之间漫游——那不过是失传的光荣卷册的残缺索引——而且步步都要遇上人性更可悲的废墟——一族退化了的、愚蠢干瘜的奴隶，在奴性与迷信的最深泥淖里匍匐。
+**斯克罗普.** 那实在同情人去掘出已故意中人下葬的形骸、凝视那些全然不是她的遗物差不多：在几处发霉的废墟之间漫游——那不过是失传的光荣卷册的残缺索引——而且步步都要遇上人性更可悲的废墟——一族退化了的、愚蠢干瘪的奴隶，在奴性与迷信的最深泥淖里匍匐。
 
 ===Original===
 **The Honourable Mr. Listless.** It is the fashion to go abroad. I have thought of it myself, but am hardly equal to the exertion. To be sure, a little eccentricity and originality are allowable in some cases; and the most eccentric and original of all characters is an Englishman who stays at home.
@@ -1536,7 +1536,7 @@ The conversation that took place when the wine was in circulation, and the ladie
 
 **图巴德先生.** 「善良而真诚的人」是他们的口头禅，好比雅典人的*χαλος χάγαδος*（美而善者）。人类既不做善人、又不做真人的年头太久，究竟哪一个更陈旧——那事实，还是那说法——都成问题了。
 
-**赛普里斯先生.** 价值与美，只存在于心灵的观念里。爱种下的是风，收割的是风暴。9 谁哪怕只把一瞬间的依靠，放在那最脆的芦苇——一个凡人的情爱——之上，混乱，三重加料的混乱，便是他的份。10 我们社交命运的总和，不是伤人，便是受苦。10
+**赛普里斯先生.** 价值与美，只存在于心灵的观念里。爱种下的是风，收割的是风暴。9 谁哪怕只把一瞬间的依靠，放在那最脆的芦苇——一个凡人的情爱——之上，混乱，三重加料的混乱，便是他的份。我们社交命运的总和，不是伤人，便是受苦。10
 
 ===Original===
 **Mr. Hilary.** Rather to bear and forbear, Mr. Cypress—a maxim which you perhaps despise. Ideal beauty is not the mind's creation: it is real beauty, refined and purified in the mind's alembic, from the alloy which always more or less accompanies it in our mixed and imperfect nature. But still the gold exists in a very ample degree. To expect too much is a disease in the expectant, for which human nature is not responsible; and, in the common name of humanity, I protest against these false and mischievous ravings. To rail against humanity for not being abstract perfection, and against human love for not realising all the splendid visions of the poets of chivalry, is to rail at the summer for not being all sunshine, and at the rose for not being always in bloom.
@@ -1814,13 +1814,13 @@ Mr. Cypress, having his ballast on board, stepped, the same evening, into his bo
 ===Chinese===
 赛普里斯先生既已把压舱物载上船，当晚便跨进他的木碗——亦即他的旅行马车——扬帆而去，到江海湖泊与运河里打捞理想美的月亮去了。
 
-## XII / XII
+## XII / 第十二章
 
 ===Original===
 It was the custom of the Honourable Mr. Listless, on adjourning from the bottle to the ladies, to retire for a few moments to make a second toilette, that he might present himself in becoming taste. Fatout, attending as usual, appeared with a countenance of great dismay, and informed his master that he had just ascertained that the abbey was haunted. Mrs. Hilary's *gentlewoman*, for whom Fatout had lately conceived a *tendresse*, had been, as she expressed it, "fritted out of her seventeen senses" the preceding night, as she was retiring to her bedchamber, by a ghastly figure which she had met stalking along one of the galleries, wrapped in a white shroud, with a bloody turban on its head. She had fainted away with fear; and, when she recovered, she found herself in the dark, and the figure was gone. "*Sacre—cochon—bleu!*" exclaimed Fatout, giving very deliberate emphasis to every portion of his terrible oath—"I vould not meet de *revenant*, de ghost—*non*—not for all de *bowl-de-ponch* in de vorld."
 
 ===Chinese===
-尊贵的李斯特里斯先生有个习惯：从酒瓶这头移步到女士们那头之前，总要退开片刻，再梳妆修饰一番，好以得体的品味现身。法图照例随侍在侧，这回却带着一脸大惊失色进来，禀告主人说，他刚刚查明：这座隐修院闹鬼。希拉里太太的*贴身女仆*（*gentlewoman*）——法图近来对她生出了一段*钟情*（*tendresse*）——按她自己的说法，前一天夜里正要回卧房时，被一个狰狞的身影吓得「十七条感官一齐出窍」：那身影裹着白裹尸布，头顶血染的头巾，在一条长廊里大步而行，同她打了个照面。她吓得晕死过去；醒来时四下漆黑，那身影已不知去向。「*Sacre—cochon—bleu!*（该死的——猪猡——天杀的！）」法图嚷道，把他这句可怕咒语的每个成分都咬得铿锵分明——「就是拿世上全部的*bowl-de-ponch*（五味酒）来换，我也不要撞见那*revenant*（还魂客），那鬼——*non*（不）——绝不。」
+尊贵的李斯特里斯先生有个习惯：从酒瓶这头移步到女士们那头之前，总要退开片刻，再梳妆修饰一番，好以得体的品味现身。法图照例随侍在侧，这回却带着一脸大惊失色进来，禀告主人说，他刚刚查明：这座隐修院闹鬼。希拉里太太的*贴身女仆*（*gentlewoman*）——法图近来对她生出了一段*钟情*（*tendresse*）——按她自己的说法，前一天夜里正要回卧房时，被一个狰狞的身影吓得「十七条感官一齐出窍」：那身影裹着白裹尸布，头顶血染的头巾，在一条长廊里大步而行，同她打了个照面。她吓得晕死过去；醒来时四下漆黑，那身影已不知去向。「*Sacre—cochon—bleu!*（该死的——猪猡——天杀的！）」法图嚷道，把他这句可怕咒语的每个成分都咬得铿锵分明——「就是拿世上全部的*bowl-de-ponch*（一碗潘趣酒）来换，我也不要撞见那*revenant*（还魂客），那鬼——*non*（不）——绝不。」
 
 ===Original===
 "Fatout," said the Honourable Mr. Listless, "did I ever see a ghost?"
@@ -1938,15 +1938,15 @@ The whole party now drew round in a circle, and each related some ghostly anecdo
 Mr. Flosky fixed his eyes on a door at the farther end of the library. The company looked in the same direction. The door silently opened, and a ghastly figure, shrouded in white drapery, with the semblance of a bloody turban on its head, entered and stalked slowly up the apartment. Mr. Flosky, familiar as he was with ghosts, was not prepared for this apparition, and made the best of his way out at the opposite door. Mrs. Hilary and Marionetta followed, screaming. The Honourable Mr. Listless, by two turns of his body, rolled first off the sofa and then under it. The Reverend Mr. Larynx leaped up and fled with so much precipitation, that he overturned the table on the foot of Mr. Glowry. Mr. Glowry roared with pain in the ear of Mr. Toobad. Mr. Toobad's alarm so bewildered his senses, that, missing the door, he threw up one of the windows, jumped out in his panic, and plunged over head and ears in the moat. Mr. Asterias and his son, who were on the watch for their mermaid, were attracted by the splashing, threw a net over him, and dragged him to land.
 
 ===Chinese===
-弗洛斯基先生把眼睛盯住书房另一头的一扇门。众人朝同一方向望去。门无声地开了，一个狰狞的身影走进来，裹着白衣，头上顶着血染头巾的模样，一步一步缓缓穿堂而来。弗洛斯基先生素来同鬼稔熟，却也没防着这一场显形，抢先从对面的门夺路而出。希拉里太太和玛丽奥内塔尖叫着跟了出去。尊贵的李斯特里斯先生扭了两扭身子，先从沙发上滚下来，再滚进沙发底下。拉林克斯牧师一跃而起，逃得那样仓皇，把桌子掀翻在格洛里先生的脚上。格洛里先生疼得对着图巴德先生的耳朵大吼。图巴德先生这一惊非同小可，神智全乱，摸不着门，竟推开一扇窗，仓皇中一跃而出，一头扎进壕沟，没顶及耳。阿斯特里亚斯先生和他的儿子正守候他们的美人鱼，被扑通声引来，撒下一张网把他罩住，拖上了岸。
+弗洛斯基先生把眼睛盯住书房另一头的一扇门。众人朝同一方向望去。门无声地开了，一个狰狞的身影走进来，裹着白衣，头上顶着血染头巾的模样，一步一步缓缓穿堂而来。弗洛斯基先生素来同鬼稔熟，却也没防着这一场显形，抢先从对面的门夺路而出。希拉里太太和玛丽奥内塔尖叫着跟了出去。尊贵的李斯特里斯先生扭了两扭身子，先从沙发上滚下来，再滚进沙发底下。拉林克斯牧师一跃而起，逃得那样仓皇，把桌子掀翻在格洛里先生的脚上。格洛里先生疼得对着图巴德先生的耳朵大吼。图巴德先生这一惊非同小可，神智全乱，摸不着门，竟推开一扇窗，仓皇中一跃而出，一头扎进护宅河，没顶及耳。阿斯特里亚斯先生和他的儿子正守候他们的美人鱼，被扑通声引来，撒下一张网把他罩住，拖上了岸。
 
 ===Original===
 Scythrop and Mr. Hilary meanwhile had hastened to his assistance, and, on arriving at the edge of the moat, followed by several servants with ropes and torches, found Mr. Asterias and Aquarius busy in endeavouring to extricate Mr. Toobad from the net, who was entangled in the meshes, and floundering with rage. Scythrop was lost in amazement; but Mr. Hilary saw, at one view, all the circumstances of the adventure, and burst into an immoderate fit of laughter; on recovering from which, he said to Mr. Asterias, "You have caught an odd fish, indeed." Mr. Toobad was highly exasperated at this unseasonable pleasantry; but Mr. Hilary softened his anger, by producing a knife, and cutting the Gordian knot of his reticular envelopment. "You see," said Mr. Toobad, "you see, gentlemen, in my unfortunate person proof upon proof of the present dominion of the devil in the affairs of this world; and I have no doubt but that the apparition of this night was Apollyon himself in disguise, sent for the express purpose of terrifying me into this complication of misadventures. The devil is come among you, having great wrath, because he knoweth that he hath but a short time."
 
 ===Chinese===
-斯克罗普和希拉里先生这时已赶去救援，到了壕沟边上——身后跟着几名拿绳索火把的仆人——只见阿斯特里亚斯先生和阿夸里乌斯正忙着把图巴德先生从网里往外摘：他缠在网眼里，气得直扑腾。斯克罗普看得目瞪口呆；希拉里先生却一眼看透了这场奇遇的全部情状，放声爆笑不止；笑罢，对阿斯特里亚斯先生说：「您果然捞着了一条怪鱼。」图巴德先生对这不合时宜的俏皮话大为光火；希拉里先生却掏出小刀，割断了这团网裹的戈尔迪之结，把他的火气也一并割软了。「你们瞧，」图巴德先生说，「诸位，瞧瞧我这不幸的身子，魔鬼如今主宰尘世事务，铁证接着铁证；我毫不怀疑，今夜这个显形正是亚玻伦（Apollyon）亲自改扮的，专程而来，就为把我吓进这一连串的祸事里。魔鬼已来到你们中间，怒气冲冲，因为他知道自己的时日无多了。」
+斯克罗普和希拉里先生这时已赶去救援，到了护宅河边上——身后跟着几名拿绳索火把的仆人——只见阿斯特里亚斯先生和阿夸里乌斯正忙着把图巴德先生从网里往外摘：他缠在网眼里，气得直扑腾。斯克罗普看得目瞪口呆；希拉里先生却一眼看透了这场奇遇的全部情状，放声爆笑不止；笑罢，对阿斯特里亚斯先生说：「您果然捞着了一条怪鱼。」图巴德先生对这不合时宜的俏皮话大为光火；希拉里先生却掏出小刀，割断了这团网裹的戈尔迪之结，把他的火气也一并割软了。「你们瞧，」图巴德先生说，「诸位，瞧瞧我这不幸的身子，魔鬼如今主宰尘世事务，铁证接着铁证；我毫不怀疑，今夜这个显形正是亚玻伦（Apollyon）亲自改扮的，专程而来，就为把我吓进这一连串的祸事里。魔鬼已来到你们中间，怒气冲冲，因为他知道自己的时日无多了。」
 
-## XIII / XIII
+## XIII / 第十三章
 
 ===Original===
 Mr. Glowry was much surprised, on occasionally visiting Scythrop's tower, to find the door always locked, and to be kept sometimes waiting many minutes for admission: during which he invariably heard a heavy rolling sound like that of a ponderous mangle, or of a wagon on a weighing-bridge, or of theatrical thunder.
@@ -2244,7 +2244,7 @@ Marionetta opened her eyes and fixed them on Celinda; Celinda in return fixed he
 
 「怎么，先生！您挑的就是他？」
 
-「正是；他若也是你挑的，我们爷俩这可是生平头一回流想到一处去。」
+「正是；他若也是你挑的，我们爷俩这可是生平头一回想到一处去。」
 
 「他不是我挑的，先生。这位小姐有先来的名分：我弃了他。」
 
@@ -2256,7 +2256,7 @@ Scythrop knew not what to do. He could not attempt to conciliate the one without
 ===Chinese===
 斯克罗普不知如何是好。想讨好这一个，就免不了无可挽回地开罪那一个；而他对两个都爱得厉害，一想到从此永远失去任何一位的陪伴，他就受不了：于是他退进他的堡垒——神秘里去；保持一种深不可测的沉默；只满足于不时向他的两位偶像各偷觑一眼，眼色里带着告罪。与此同时，图巴德先生和希拉里先生各揪着格洛里先生要解释，两人都疑心他在这件事里耍了两面派。格洛里先生正白费唇舌，想让他们相信他自始至终清白无辜。希拉里太太在丈夫和兄长之间居中调停。尊贵的李斯特里斯先生、拉林克斯牧师、弗洛斯基先生、阿斯特里亚斯先生和阿夸里乌斯，都被这阵喧闹引到出事的现场，又被吵架的各方分别拉拢、共同央告。成堆的问题和成片的回答，凑成了一场*charivari*（锅盆大合奏），唯有罗西尼的天才才配得上给它伴奏；这场合奏，直到希拉里太太和图巴德先生押着被俘的两位少女退场，方才收场。众人跟着都走了，只有斯克罗普除外：他一屁股陷进扶手椅，左脚架到右膝上，左手拢住左腿内侧脚踝，右肘支在椅子扶手上，右手拇指的指肚抵住右太阳穴，食指弯着贴上额头，中指尖点住鼻梁，另外两指的指尖抵在掌心下缘，眼睛死死盯住左手背上的青筋，就这样坐着，像那尊恒坐不动、且将永坐的忒修斯——此像素为许多没上过大学的人所熟知，也为上过大学的寥寥数人所知，*sedet, oeternumque sedebit*（他坐着，且将永远坐着）。13 我们希望，诗与传奇中*细节*（*minutiae*）的欣赏者们，会领赏这一幅沉思姿态的精确描绘。
 
-## XIV / XIV
+## XIV / 第十四章
 
 ===Original===
 Scythrop was still in this position when Raven entered to announce that dinner was on table.
@@ -2274,7 +2274,7 @@ Raven sighed. "Something is the matter," said Raven: "but man is born to trouble
 "Shall I bring your dinner here?" said Raven. "A boiled fowl and a glass of Madeira are prescribed by the faculty in cases of low spirits. But you had better join the party: it is very much reduced already."
 
 ===Chinese===
-斯克罗普还这么坐着，雷文进来票报：晚饭上台了。
+斯克罗普还这么坐着，雷文进来禀报：晚饭上台了。
 
 「我来不了，」斯克罗普说。
 
@@ -2524,13 +2524,13 @@ Mr. Glowry ordered his travelling chariot, and departed from the abbey.
 
 格洛里先生吩咐备好旅行马车，离开隐修院走了。
 
-## XV / XV
+## XV / 第十五章
 
 ===Original===
 The day after Mr. Glowry's departure was one of incessant rain, and Scythrop repented of the promise he had given. The next day was one of bright sunshine: he sat on the terrace, read a tragedy of Sophocles, and was not sorry, when Raven announced dinner, to find himself alive. On the third evening, the wind blew, and the rain beat, and the owl flapped against his windows; and he put a new flint in his pistol. On the fourth day, the sun shone again; and he locked the pistol up in a drawer, where he left it undisturbed, till the morning of the eventful Thursday, when he ascended the turret with a telescope, and spied anxiously along the road that crossed the fens from Claydyke: but nothing appeared on it. He watched in this manner from ten a.m. till Raven summoned him to dinner at five; when he stationed Crow at the telescope, and descended to his own funeral-feast. He left open the communications between the tower and turret, and called aloud at intervals to Crow—"Crow, Crow, is anything coming?" Crow answered, "The wind blows, and the windmills turn, but I see nothing coming;" and, at every answer, Scythrop found the necessity of raising his spirits with a bumper. After dinner, he gave Raven his watch to set by the abbey clock. Raven brought it, Scythrop placed it on the table, and Raven departed. Scythrop called again to Crow; and Crow, who had fallen asleep, answered mechanically, "I see nothing coming." Scythrop laid his pistol between his watch and his bottle. The hour-hand passed the VII—the minute-hand moved on;—it was within three minutes of the appointed time. Scythrop called again to Crow: Crow answered as before. Scythrop rang the bell: Raven appeared.
 
 ===Chinese===
-格洛里先生走后第一天，雨下个不停，斯克罗普对自己许下的诺言后悔起来。第二天阳光明媚：他坐在露台上，读一部索福克勒斯的悲剧，到雷文票报开饭时，发觉自己还活着，倒也不觉得遗憾。第三天晚上，风刮雨打，猫头鹰扑打着他的窗子；他给手枪换上了一枚新燧石。第四天，太阳又出来了；他把手枪锁进抽屉，任它安安静静地躺着，直到那个性命攸关的星期四早晨：他带着望远镜登上角楼，焦灼地沿那条从克莱迪克穿越沼泽的大路张望：路上却什么也没有。他就这么从上午十点一直守到五点雷文唤他用饭；然后他让克罗代守望远镜，自己下来赴他自己的丧宴。他把塔与角楼之间的通道一路敞开，隔一阵就朝克罗高喊——「克罗，克罗，有什么来了吗？」克罗答道：「风在刮，风车在转，可我什么也没望见。」每得一次这样的回答，斯克罗普就觉得有必要举一杯满杯给自己提神。饭后，他把表交给雷文，叫他照隐修院的大钟拨准。雷文把表送来，斯克罗普把它摆在桌上，雷文退了出去。斯克罗普又喊克罗；克罗睡着了，机械地答道：「我什么也没望见。」斯克罗普把手枪摆在表和酒瓶中间。时针走过了 VII——分针继续前移；——离约定的时刻只剩三分钟了。斯克罗普又喊克罗：克罗照旧回答。斯克罗普摇铃：雷文出现了。
+格洛里先生走后第一天，雨下个不停，斯克罗普对自己许下的诺言后悔起来。第二天阳光明媚：他坐在露台上，读一部索福克勒斯的悲剧，到雷文禀报开饭时，发觉自己还活着，倒也不觉得遗憾。第三天晚上，风刮雨打，猫头鹰扑打着他的窗子；他给手枪换上了一枚新燧石。第四天，太阳又出来了；他把手枪锁进抽屉，任它安安静静地躺着，直到那个性命攸关的星期四早晨：他带着望远镜登上角楼，焦灼地沿那条从克莱迪克穿越沼泽的大路张望：路上却什么也没有。他就这么从上午十点一直守到五点雷文唤他用饭；然后他让克罗代守望远镜，自己下来赴他自己的丧宴。他把塔与角楼之间的通道一路敞开，隔一阵就朝克罗高喊——「克罗，克罗，有什么来了吗？」克罗答道：「风在刮，风车在转，可我什么也没望见。」每得一次这样的回答，斯克罗普就觉得有必要举一杯满杯给自己提神。饭后，他把表交给雷文，叫他照隐修院的大钟拨准。雷文把表送来，斯克罗普把它摆在桌上，雷文退了出去。斯克罗普又喊克罗；克罗睡着了，机械地答道：「我什么也没望见。」斯克罗普把手枪摆在表和酒瓶中间。时针走过了 VII——分针继续前移；——离约定的时刻只剩三分钟了。斯克罗普又喊克罗：克罗照旧回答。斯克罗普摇铃：雷文出现了。
 
 ===Original===
 "Raven," said Scythrop, "the clock is too fast."
@@ -2590,7 +2590,7 @@ Scythrop impatiently broke the seals. The contents were these:
 > Celinda Flosky
 
 ===Chinese===
-> 我在英国举目无亲，为了逃避父辈的专横、逃避一场任意摆布的婚姻，投奔到一位陌生人、一位哲学家的庇护之下，满以为他总该比他那一文不值的族类的其余成员强些，或者至少有所不同。发生了这一切之后，我指望您给我的，难道竟只是打发令尊来同我、同我的家人，替我议婚这等俗不可耐的唐突之举吗？倘若我能相信您真有能力实行令尊所说的、万一我执意不从您便要实行的那些决意，我倒该为您稍稍动一动心；不过我毫不怀疑您会执行它们的——至少就那一品脱酒而论，您会执行上两遍。祝您同奥卡罗尔小姐百年好合。我将永远怀着感激之情记着噩梦隐修院，因为它使我得以结识一位真正的先验论者；虽然他年纪比我大了些——这在德国根本不算一回事——我不久便将怀着愉快，署名为
+> 我在英国举目无亲，为了逃避父辈的专横、逃避一场任意摆布的婚姻，投奔到一位陌生人、一位哲学家的庇护之下，满以为他总该比他那一文不值的族类的其余成员强些，或者至少有所不同。发生了这一切之后，我指望您给我的，难道竟只是打发令尊来同我、同家父，替我议婚这等俗不可耐的唐突之举吗？倘若我能相信您真有能力实行令尊所说的、万一我执意不从您便要实行的那些决意，我倒该为您稍稍动一动心；不过我毫不怀疑您会执行它们的——至少就那一品脱酒而论，您会执行上两遍。祝您同奥卡罗尔小姐百年好合。我将永远怀着感激之情记着噩梦隐修院，因为它使我得以结识一位真正的先验论者；虽然他年纪比我大了些——这在德国根本不算一回事——我不久便将怀着愉快，署名为
 
 > 塞琳达·弗洛斯基
 

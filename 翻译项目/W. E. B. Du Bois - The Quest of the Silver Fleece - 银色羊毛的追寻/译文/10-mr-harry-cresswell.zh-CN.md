@@ -10,7 +10,7 @@ He was a man of thirty-five, smooth and white, slight, well-bred and masterful. 
 克雷斯韦尔父子正在用早餐。女儿则在楼上床上喝咖啡、吃小圆面包。
 「呸！我不喜欢这个！」哈里·克雷斯韦尔（Harry Cresswell）把信扔回给父亲，宣称，「我告诉你，这是北佬的鬼把戏。」
 他三十五岁，皮肤白净光滑，身形清瘦，教养良好，一副颐指气使的派头。他父亲圣约翰·克雷斯韦尔（St. John Cresswell）六十岁，头发花白，留着八字胡和山羊须；是个气度庄重、和蔼的老绅士，只是脾气不小，家族自尊心极强。
-「好了好了，」他说，神气一半在想心事、一半漫不经心，「我想也是——可是——」他把信又朗声读了一遍：「『鉴于您是阿拉巴马最有影响的地主之一，兹就一桩机密之事趋前商洽』——嗯——嗯——『一场此国前所未见的资本与权力之大联合』——『棉花制造商与棉花种植者。』……好了好了！当然，我估摸这里头没什么名堂。可是，哈里，我的孩子，这桩种棉花的营生是越来越紧巴了。除非有救兵从天而降——唉，我们只好洗手不干了。黑鬼越来越稀罕、越来越贵，我们实在压不下棉花的成本，压不到有钱赚的数目。我一年比一年把他们卡得紧。我花了二百五十块才从麦克斯韦手里把那个老黑奴和他几个儿子弄过来，一个小的已经跑了。」
+「好了好了，」他说，神气一半在想心事、一半漫不经心，「我想也是——可是——」他把信又朗声读了一遍：「『鉴于您是阿拉巴马最有影响的地主之一，兹就一桩机密之事趋前商洽』——嗯——嗯——『一场此国前所未见的资本与权力之大联合』——『棉花制造商与棉花种植者。』……好了好了！当然，我估摸这里头没什么名堂。可是，哈里，我的孩子，这桩种棉花的营生是越来越紧巴了。除非有救兵从天而降——唉，我们只好洗手不干了。黑鬼越来越稀罕、越来越贵，我们实在压不下棉花的成本，压不到有钱赚的数目。我一年比一年把他们卡得紧。我花了二百五十块才从麦克斯韦手里把那个老黑佬和他几个儿子弄过来，一个小的已经跑了。」
 
 ===Original===
 Harry lighted a cigarette.
@@ -168,7 +168,7 @@ Mary Taylor was not unappreciative of Miss Smith’s stern high-mindedness, but 
 「您是说，您打算在这所学校里留下一个不仅撒谎偷窃、而且根本——*不道德*的姑娘？」
 史密斯小姐笑了，丝毫不为所动。
 「不；但我的意思是，*我*在这儿，正是要从那些是非观与我不同的人身上去学习，去发现*为什么*他们不同，也让他们从我身上学点什么——就我配得上教他们的那一点而言。」
-玛丽·泰勒并非不赏识史密斯小姐那份严正的高洁，可面对这份在她看来用错了地方的熱忱，她的心却硬了起来。史密斯小姐像是旧时代精神的回响，在她看来，被偏见和地域之见的一副铠甲束缚得动弹不得。打开天窗说亮话是唯一的出路，而玛丽，尽管坦率之中也许掺了点自得，用意却是诚恳的。
+玛丽·泰勒并非不赏识史密斯小姐那份严正的高洁，可面对这份在她看来用错了地方的热忱，她的心却硬了起来。史密斯小姐像是旧时代精神的回响，在她看来，被偏见和地域之见的一副铠甲束缚得动弹不得。打开天窗说亮话是唯一的出路，而玛丽，尽管坦率之中也许掺了点自得，用意却是诚恳的。
 
 ===Original===
 “I think, Miss Smith, you are making a very grave mistake. I regard Zora as a very undesirable person from every point of view. I look upon Mr. Cresswell’s visit today as almost providential. He came offering an olive branch from the white aristocracy to this work; to bespeak his appreciation and safeguard the future. Moreover,” and Miss Taylor’s voice gathered firmness despite Miss Smith’s inscrutable eye, “moreover, I have reason to know that the disposition﻿—indeed, the plan﻿—in certain quarters to help this work materially depends very largely on your willingness to meet the advances of the Southern whites halfway.”

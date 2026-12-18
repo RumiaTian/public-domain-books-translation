@@ -46,8 +46,6 @@ But Bob was too far away to hear her.
 
 可鲍勃已经跑得太远，听不见她了。
 
----
-
 ===Original===
 In front of Ewing’s Store there sat a group of nine or ten men and boys. They were gathered around one who seemed to be relating a highly interesting and humorous story. Every few minutes there’d be a loud laugh and a slapping of each other on the back. Suddenly, silence. A hatless and coatless figure was running down the street toward them. The group opened as its members started to scatter. In the middle of it there stood Jim Archer and Charley Allen. The former had been telling the story.
 
@@ -58,7 +56,7 @@ The rest of the crowd had fled.
 Without hurrying, Bob stepped into a Ford delivery truck that had been left at the curb, its engine running. Before the crowd which with miraculous suddenness filled the street could stop him, he drove straight down Lee Street, turned into Oglethorpe Avenue, and headed for the country beyond the town.…
 
 ===Chinese===
-尤因百货商行门前坐着八九个十个男人和小子。他们围着一个人，那人似乎在讲一个极有趣、极好笑的故事。每隔几分钟就爆出一阵大笑，互相拍着后背。忽然，静了。一个没戴帽子、没穿外套的人影正顺着街朝他们飞奔过来。那一伙人散开，各人四下里躲。当中站着吉姆·阿切尔和查利·艾伦。先前讲故事的正是前者。
+尤因百货商行门前坐着九个、十来个男人和小子。他们围着一个人，那人似乎在讲一个极有趣、极好笑的故事。每隔几分钟就爆出一阵大笑，互相拍着后背。忽然，静了。一个没戴帽子、没穿外套的人影正顺着街朝他们飞奔过来。那一伙人散开，各人四下里躲。当中站着吉姆·阿切尔和查利·艾伦。先前讲故事的正是前者。
 
 鲍勃径直走到吉姆·阿切尔跟前，阿切尔的脸比平时那副灰白相还要白上几分。他转身要逃，可已经来不及了。鲍勃一言不发，眼里烧着一种要置人于死地的恨，举起手里的左轮手枪，朝阿切尔的胸口开了一枪——两枪。查利·艾伦朝鲍勃扑上来，要夺他的枪。迎面两颗子弹正撞上他，他倒气喘着、呛咳着，摔在鲍勃脚下。
 
@@ -128,7 +126,7 @@ One—two—three—four gone! Six left! Five for the “Crackers”! One for me
 
 这是第二个阿切尔，再也不会追有色人姑娘了！砰！妈的，没打中！不能再这样浪费了！得当心点！下次得瞄准了再打！砰！砰！见鬼，又没打中！不对！打中一个！
 
-一——二——三——四个倒了！还剩六颗！五颗给那些「穷白佬（Crackers）」！一颗给我自己！砰！砰！
+一——二——三——四颗打光了！还剩六颗！五颗给那些「穷白佬（Crackers）」！一颗给我自己！砰！砰！
 
 ===Original===
 Got another! Must reload! One—two—three four! Nearly all gone! Five—ten—fifteen minutes to live! Why did they pick on Mamie?
@@ -144,7 +142,7 @@ What’s th’ matter? Looks like they’ve gone! Wonder if I can make a run for
 
 他们干嘛不去挑巴特勒街那些房子里住的姑娘？那些成天围着男人转的姑娘？干嘛要来糟蹋玛米这样一个本分姑娘？
 
-砰！听他嚎的？这才是好音乐呢！听那该死的「穷白佬（Peck）」[1]嚎得多响！
+砰！听他嚎的？这才是好音乐呢！听那该死的「佩克佬（Peck）」嚎得多响！
 
 怎么回事？好像他们撤了！不知道我能不能冲出去跑一阵？这帮该死的孬种！五十个——一百个——一千个——五千个——对付一个！「穷白佬」打起有色人来向来都是这个打法！从没听说过哪一个「穷白佬」单挑一个黑人（Negro）的！总得凑上几千个，才能弄死鲍勃·哈珀这么一个小个子！
 
@@ -168,7 +166,7 @@ It was some time after Bob had died before the posse dared enter the barn which 
 The mob dragged the body hastily into the open. The roof of the old barn was about to fall in. Before dragging it forth, they had taken no chances. A hundred shots were fired into the dead body. Partly in anger at being cheated of the joy of killing him themselves. They tied it to the rear axle of a Ford. Howling, shouting gleefully, the voice of the pack after the kill, they drove rapidly back to town, the dead body, riddled and torn, bumping grotesquely over the holes in the road.…
 
 ===Chinese===
-鲍勃死后又过了好一阵，追捕队（posse）[2]才敢进那座这时已烧得正旺的谷仓。他们怕那枪声的停歇不过是个诱他们露面的圈套。末了，他们先朝那燃烧的屋架扫了一通子弹，几个胆大的才小心翼翼地走近谷仓，进去，找到了鲍勃的尸体。他自己那把枪的子弹射入他的头颅，使他当场毙命之后，他的身子从他坐着的木箱上向后仰倒下去。他的两条腿搭在箱子上，大腿竖直，身子躺在地上，头微微前倾，靠在一个牛栏的隔板上。他的双臂大大地张开着。那把空了的手枪落在大约十英尺开外，是他向后倒下时甩出去的。他脸上很安详。嘴角挂着一丝讥诮的笑，仿佛他在死去的一刻，嘲笑着那一群嚎叫的人——笑他们到底没能亲手弄死他、没能尝到那份快意。
+鲍勃死后又过了好一阵，追捕队（posse，由警长临时召集的平民武装队）才敢进那座这时已烧得正旺的谷仓。他们怕那枪声的停歇不过是个诱他们露面的圈套。末了，他们先朝那燃烧的屋架扫了一通子弹，几个胆大的才小心翼翼地走近谷仓，进去，找到了鲍勃的尸体。他自己那把枪的子弹射入他的头颅，使他当场毙命之后，他的身子从他坐着的木箱上向后仰倒下去。他的两条腿搭在箱子上，大腿竖直，身子躺在地上，头微微前倾，靠在一个牛栏的隔板上。他的双臂大大地张开着。那把空了的手枪落在大约十英尺开外，是他向后倒下时甩出去的。他脸上很安详。嘴角挂着一丝讥诮的笑，仿佛他在死去的一刻，嘲笑着那一群嚎叫的人——笑他们到底没能亲手弄死他、没能尝到那份快意。
 
 暴民们急急忙忙把尸体拖到露天里。旧谷仓的屋顶眼看就要塌下来。在把尸体拖出来之前，他们可没敢冒任何险。他们朝那具尸体又打了一百枪。其中一部分，是出气——出他们没能亲手杀掉他的那口恶气。他们把尸体拴在一辆福特车的后轴上。他们嚎着，兴高采烈地叫着，那正是狼群噬杀猎物之后的声音，他们飞速开车回城，那具千疮百孔、残破不堪的尸体，在路上的坑洼间古怪荒诞地一路颠簸着……
 
@@ -189,11 +187,3 @@ The show ended. The crowd dispersed. Home to breakfast.
 ……一个十二岁的男孩冲进将熄的火堆。他跑了出来，沙哑地笑着，得意地举起他抢到的一根烧焦的骨头，黑乎乎、脆生生的。……又一个冲了进去。……又一个。……又一个。……这儿是一根肋骨。……那儿是一截臂骨。……一声更响的欢呼。……头骨。……好小子！约翰尼！……我们要把它供在家里壁炉台上。……五块钱卖不卖，约翰尼！……不卖！……我要自己留着！……
 
 表演结束。人群散去。各自回家吃早饭去了。
-
----
-
-> 译注：
->
-> [1] **Peck（穷白佬）**：本章为鲍勃在谷仓负隅、向围攻的白人暴民开枪时口中的蔑称，是 peckerwood 的简称。peckerwood 本是啄木鸟的方言读法，为南方白人对自己的「雅化」自称，后被黑人反转借用，作为对穷白人的轻蔑称呼（与 Cracker 同义）。此处鲍勃用以痛斥围攻的白人，译作「穷白佬」并保留原文，呼应本书种族用语分级处理策略。
->
-> [2] **posse（追捕队）**：美国南方由警长临时召集、追捕逃犯的平民武装队。本章中这支追捕队实为白人暴民借合法之名行私刑之实，是 1920 年代南方种族恐怖的典型装置。

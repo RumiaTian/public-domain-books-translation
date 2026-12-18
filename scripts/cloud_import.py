@@ -190,7 +190,7 @@ def _parse_zip_archive(zip_path, label=None):
     return books
 
 
-def _verify_book(project, payload, allow_para_diff=False):
+def _verify_book(project, payload, allow_para_diff=False, allow_en_repair=False):
     """在写入任何本地文件之前执行全部硬门禁校验；失败抛出 ValueError。"""
     pdir = rm._proj_path(project)
     local_chapters = rm._chapter_list(project)
@@ -228,9 +228,15 @@ def _verify_book(project, payload, allow_para_diff=False):
         z_origs, z_heads, z_asym, z_blocks = _extract_en_invariant(zip_txt)
 
         if l_origs != z_origs:
-            raise ValueError(f"{project}: {orig_fn} 的 ===Original=== 块与本地不一致，拒绝回灌")
+            if allow_en_repair:
+                print(f"[放行原文修复] {project}: {orig_fn} 的 ===Original=== 块已按允许清单放行")
+            else:
+                raise ValueError(f"{project}: {orig_fn} 的 ===Original=== 块与本地不一致，拒绝回灌")
         if l_heads != z_heads:
-            raise ValueError(f"{project}: {orig_fn} 的章节英文标题与本地不一致，拒绝回灌")
+            if allow_en_repair:
+                print(f"[放行标题修复] {project}: {orig_fn} 的章节英文标题已按允许清单放行")
+            else:
+                raise ValueError(f"{project}: {orig_fn} 的章节英文标题与本地不一致，拒绝回灌")
 
         ok, _susp, checker_msg = rm._run_checker(local_zhp, text=zip_txt)
         if not ok:
@@ -317,6 +323,8 @@ def main():
     parser.add_argument("--no-epub", action="store_true", help="跳过重打双语 EPUB")
     parser.add_argument("--no-refresh", action="store_true", help="跳过刷新 Plan.md 与根 translation_queue.csv")
     parser.add_argument("--allow-para-diff", action="store_true", help="允许存在 EN/CN 段落数差异")
+    parser.add_argument("--skip-done", action="store_true", help="跳过 校审待办.md 中已勾选 [x] 的书籍")
+    parser.add_argument("--allow-en-repair", action="append", default=[], help="显式放行指定项目名（可重复传入）的 ===Original=== 或英文标题修复差异")
     args = parser.parse_args()
 
     zip_paths = _collect_zip_paths(args.inputs)
@@ -333,12 +341,23 @@ def main():
         print("未在输入压缩包中解析到任何 翻译项目/<项目名>/ 数据", file=sys.stderr)
         sys.exit(1)
 
+    if args.skip_done:
+        done_projects = {_nfc(e["project"]) for e in rm._read_todo_entries() if e["checked"]}
+        skipped_done_count = sum(1 for proj in merged_books if _nfc(proj) in done_projects)
+        if skipped_done_count:
+            merged_books = {proj: payload for proj, payload in merged_books.items() if _nfc(proj) not in done_projects}
+            print(f"[跳过已结案] 共跳过 {skipped_done_count} 本已在 校审待办.md 勾选 [x] 的书目")
+        if not merged_books:
+            print("所有输入书目均已在 校审待办.md 勾选完成，无需回灌。")
+            return
+
+    en_repair_set = {_nfc(p) for p in args.allow_en_repair}
     verified_list = []
     for proj, payload in merged_books.items():
         skipped = payload.get("skipped", []) + payload.get("skipped_global", [])
         if skipped:
             print(f"[过滤] {proj} 跳过非目标条目: {', '.join(skipped[:5])}" + (f" 等共 {len(skipped)} 项" if len(skipped) > 5 else ""))
-        info = _verify_book(proj, payload, allow_para_diff=args.allow_para_diff)
+        info = _verify_book(proj, payload, allow_para_diff=args.allow_para_diff, allow_en_repair=(_nfc(proj) in en_repair_set))
         verified_list.append((proj, payload, info))
         print(f"[门禁通过] {proj} | {info['chapters']} 章 {info['blocks']} 块 | 日期={info['date']} | 等级={info['grade']} | 来源={payload['source_zip']}")
 

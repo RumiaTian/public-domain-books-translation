@@ -114,8 +114,6 @@ She kissed him, a hushed solemnity in her heart. He was so good, so fine and str
 「我唯一想要的，」他说着，双臂搂住她，「这世上我唯一想要的事，就是把你带回家，好好照顾你。」
 她吻了他，心里怀着一种屏息的庄严。他是这样善良，这样美好而坚强。她全心全意地渴望配得上他，渴望让他幸福，渴望能和他一起筑起一种宁静而美满的生活。
 
----
-
 ===Original===
 The days went by with surprising slowness. In the mornings, waking with the first twittering of the birds in the vines over the sleeping porch, she started upright, to relax again on the pillows and stretch luxuriously between the cool sheets, with delicious realization that the whole, long day was hers. But her body, filled with energy, rebelled at inaction. She rose, busying her mind with small plans while she dressed and breakfasted. At ten o’clock she could think of nothing more to do to the house or the garden, and still time stretched before her, prolonged indefinitely, empty.
 The house, lamentably failing as an occupation, became a prison. She escaped from it to the streets. She shopped leisurely, comparing colors and fabrics and prices, seeking the bargains she had been obliged to forego while she was working. An afternoon spent in this way might save her a dollar, and her business sense grinned at her sardonically. She might meet an acquaintance, a woman who lived near her, and over ices elaborately disguised with syrups and nuts they could talk of the movies, the weather, the stupidities of servants. Time had become an adversary to be destroyed as pleasantly as possible. In the long, lazy afternoons she sat on a neighboring porch, listening to talk about details, magnified, distorted, handled over and over again, and while her fingers were busy at an embroidery hoop, stitching bits of thread back and forth through bits of cloth, her mind yawned with boredom.

@@ -266,8 +266,6 @@ Collins took his leave, and was driven to Wilton-on-Sea. At the station he dismi
 
 科林斯告辞登车，被送到滨海威尔顿。到了车站，他赏了司机一笔丰厚的小费，打发他把车开回去，目送汽车驶远。随后他到行李房，把提包托运回伦敦的公寓。办完这些，他便动身长途步行，随身只有一根结实的手杖，和一只装着几样过夜必需之物的背包。前头等他的，是一段漫长的跋涉。
 
----
-
 ===Original===
 A steady rain was falling through the thick night, but the wind had dropped. The Vale was wrapped in shadow, not a light was showing. In the shrubbery Collins watched, getting what shelter he could. Unless all his calculations were at fault, here was the crisis of the situation. He was in front of the main door, and here it was that something would take place.
 

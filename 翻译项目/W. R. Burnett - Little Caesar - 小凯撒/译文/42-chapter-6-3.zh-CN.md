@@ -37,7 +37,7 @@ The waiters came to take away the table, but they were immediately followed by D
 「钓鱼！」奥尔加叫了一声，眼睛望着乔。
 「呃，」威洛比斟酌着，「这你也许不感兴趣，不过能做的事儿多着呢。再说那边空气好，跟芝加哥这乌烟瘴气没法比。」
 「听着不错。」奥尔加说。
-侍者们进来撤桌子，德沃斯（DeVoss）却紧跟着到了，挥手把他们打发出去。德沃斯的举动透着古怪，乔不由坐直了盯着他。德沃斯说：
+侍者们进来撤桌子，德沃斯却紧跟着到了，挥手把他们打发出去。德沃斯的举动透着古怪，乔不由坐直了盯着他。德沃斯说：
 
 ===Original===
 “Joe, there’s a couple of guys looking for you.”
@@ -127,7 +127,7 @@ He pushed Olga away from him and was pulling at the dressing-table drawer, when 
 威洛比呆若木鸡地坐着，直到烟头烧到手指才开口：
 「别担心，乔。我也会帮你渡过去。」
 「去他妈的，」乔吼道，「你们当我会让他们像抓个头一回上堂的抢包贼似的把我带走？」
-他推开奥尔加，正拽着梳妆台的抽屉，门开了，弗莱厄蒂（Flaherty）走了进来，身后跟着斯派克·里格（Spike Rieger）。弗莱厄蒂右手插在外套口袋里。
+他推开奥尔加，正拽着梳妆台的抽屉，门开了，弗莱厄蒂走了进来，身后跟着斯派克·里格。弗莱厄蒂右手插在外套口袋里。
 「乔，」弗莱厄蒂说，「离那抽屉远点，快点。」
 
 ===Original===

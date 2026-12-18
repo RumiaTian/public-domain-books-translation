@@ -26,9 +26,10 @@ Sabathier none the less, and in spite of his unintelligible literariness, did be
 At a mean little barber’s with a pole above his lettered door he went in to be shaved. And a few steps further on he sat down at the crumb-littered counter of a little baker’s shop to have some tea. It pleased him almost to childishness to find how easily he could listen and even talk to the oiled and crimpy little barber, and to the pretty, consumptive-looking, print-dressed baker’s wife. Whatever his face might now be conniving at, the Arthur Lawford of last week could never have hobnobbed so affably with his social “inferiors.”
 
 ===Chinese===
+
 到第二天上午十点，罗福德已沐浴更衣完毕。十点半，他从希拉那本胖墩墩的小法语词典和那本《回忆录》跟前起身，去应古尔太太按响的地下室门铃。小个子妇人站在那里，双臂交叠抱着一只空空的大提包，友好的脸上挂着一副经久不散的愁容。她怯怯地道了声「早安」，便一头扎进厨房里去了。时辰慢慢地拖过去，寂静里只偶尔断着一两声铃响。三点光景，她从屋里出来，提包钩挎在臂弯里，登上地下室的台阶。他望着那小小的黑影直到望不见，又望见一个戴白帆布帽的男人登上台阶，把一份蓝印的传单塞进信箱。天开始下起小雨来。他回到早餐厅，窗户大敞着，透进叶间沙沙的凉意，他一行一行极其缓慢地挪过那晦涩的法文印刷字。
 
-尽管如此，尽管萨巴蒂埃的文墨晦涩难通，那个人却当真开始显出轮廓、立起分量。就是他本身——呼吸着、思索着的这个人——即便在那寥寥几页半明半昧的文字里，也开始为罗福德活了过来，只是远不似贝塔尼先生概括的那样可怖。可是，当西天随着西沉的日头渐渐明亮起来，那老一套的不宁，那老一套的无友而不祥的倦怠，又悄悄爬上了罗福德的孤独。他合上书，在门厅桌上放好一支烛台和两盒火柴，点亮一粒豆大的煤气灯火，又出门走进雨意清甜的街道。
+尽管如此，尽管萨巴蒂耶的文墨晦涩难通，那个人却当真开始显出轮廓、立起分量。就是他本身——呼吸着、思索着的这个人——即便在那寥寥几页半明半昧的文字里，也开始为罗福德活了过来，只是远不似贝塔尼先生概括的那样可怖。可是，当西天随着西沉的日头渐渐明亮起来，那老一套的不宁，那老一套的无友而不祥的倦怠，又悄悄爬上了罗福德的孤独。他合上书，在门厅桌上放好一支烛台和两盒火柴，点亮一粒豆大的煤气灯火，又出门走进雨意清甜的街道。
 
 在一家寒碜的小理发店——写着字号的门楣上头立着一根理发转柱——他进去刮了脸。再往前走几步，他在一家小面包房那面包屑狼藉的柜台边坐下，喝了些茶。他发现自己竟能那么容易地听、甚至开口同那位头发抹油、鬈发拳曲的小个子理发师交谈，同那位漂亮的、带着痨病相、穿印花布裙的老板娘交谈，快活得几乎像个孩子。且不论他这张脸如今在暗中图谋什么，上礼拜的那个亚瑟·罗福德，是决计不能同他社交上的「下等人」这么亲热地套交情的。
 
@@ -76,7 +77,8 @@ Colour suddenly faded out of the light streaming between the branches. And depre
 “Are they worth, do you think, quite a penny?” suddenly inquired a quiet voice in the silence. He looked up into the almost colourless face, into the grey eyes beneath their clear narrow brows.
 
 ===Chinese===
-他在教堂墓园大门外坐下，就坐在当初、在荨麻的酸涩气味里头一回翻开萨巴蒂埃《回忆录》的那道坡坎上。苍白的天穹下，世界静静躺着。不多时，那位矮胖的小个子教区长走上坡来，袖口底下还露着一截手腕。罗福德若有所思地望着他走过去。紧跟着又过来一个小男孩，手里一根鞭条，一只小小的鼻子，臂弯里晃着一只小瓦罐，两颊映着落日的红光。罗福德朝他勾了勾手指，把那袋果馅饼递了过去。他望着他半信半疑地捧着这份意外之财，一回又一回警惕地回头张望，走出了视线。他独自坐了许久，只有晚来的鸟儿，从教堂墓园的青碧与静默里啼唱出来。生活是一个多么萦绕不去、无从逃遁的谜。
+
+他在教堂墓园大门外坐下，就坐在当初、在荨麻的酸涩气味里头一回翻开萨巴蒂耶《回忆录》的那道坡坎上。苍白的天穹下，世界静静躺着。不多时，那位矮胖的小个子教区长走上坡来，袖口底下还露着一截手腕。罗福德若有所思地望着他走过去。紧跟着又过来一个小男孩，手里一根鞭条，一只小小的鼻子，臂弯里晃着一只小瓦罐，两颊映着落日的红光。罗福德朝他勾了勾手指，把那袋果馅饼递了过去。他望着他半信半疑地捧着这份意外之财，一回又一回警惕地回头张望，走出了视线。他独自坐了许久，只有晚来的鸟儿，从教堂墓园的青碧与静默里啼唱出来。生活是一个多么萦绕不去、无从逃遁的谜。
 
 蓦地，颜色从枝柯间流泻的光里褪尽了。而抑郁——它一向埋伏在他这份自由的新奇劲儿旁边——开始像雾一样，从他纷乱不宁的思绪上头升起来。这一切空得如此可恶——世界这只木筏，在暮影底下漂着。他从前听过的布道何其多，篇篇都拿「生之海洋」的比喻添着光泽。如今都应到他头上来了。他睡着了——不中用的水手——云雾深处的贼偷走了桨、帆和罗盘，撇下他漂流在浪涛的起伏之间。
 
@@ -116,11 +118,12 @@ She glanced at him quickly. “We had a talk.”
 “Does he? He’s tremendously interested; but then, he’s pretty easily interested when he’s interested at all. If he can possibly twist anything into the slightest show of a mystery, he will. But, of course, you won’t, you can’t, take all he says seriously. The tiniest pinch of salt, you know. He’s an absolute fanatic at talking in the air. Besides, it doesn’t really matter much.”
 
 ===Chinese===
+
 她飞快地瞥了他一眼。「我们谈过一次。」
 
 「那么你确实知道——？」他猛地刹住，朝她转过身去。「你这会儿看着我，当真意识到它？」
 
-「我意识到，」她正色说道，「你看上去比我前几日夜里初见你时，还要更苍白憔悴一点。我们兄妹俩，你知道，还满以为你昨天准会来呢。其实，我傍晚还进威德斯通镇去找过你——知道你有夜行的癖好。……」她又看了他一眼，带着一种羞怯的焦灼。
+「我意识到，」她正色说道，「你看上去比我前几日夜里初见你时，还要更苍白憔悴一点。我们兄妹俩，你知道，还满以为你昨天准会来呢。其实，我傍晚还进威德斯通镇去找过你——知道你有夜行的癖好……」她又看了他一眼，带着一种羞怯的焦灼。
 
 「为什么——为什么你哥哥那么——为什么他由着我那样可怕地烦他？」
 
@@ -140,13 +143,14 @@ He touched her arm, and they stopped again, face to face. “Tell me what differ
 “I think, to begin with,” she began, with exaggerated candour, “his is rather a detestable face.”
 
 ===Chinese===
+
 「空口空谈？」
 
 「我是说，一个理论一旦钻进他脑袋——越是牵强，只要够新奇，就越好——它便开花发散，长成一大桩叫人不敢相信的奇观。当然，天底下无论什么事，都能从他那些暗旧的对开本里翻出证据来。他为什么偏偏借给你*那本*书？」
 
 「那他没告诉过你这个？」
 
-「他说是萨巴蒂埃。」她似乎只在一瞬之间凝神深想了极短的一刹，随即转过脸来。「不过老实说，我看他把那相似之处夸大得没边儿。至于……」
+「他说是萨巴蒂耶。」她似乎只在一瞬之间凝神深想了极短的一刹，随即转过脸来。「不过老实说，我看他把那相似之处夸大得没边儿。至于……」
 
 他碰了碰她的手臂，两人又停了下来，面对着面。「告诉我，你看见的究竟是些什么差别，」他说。「老实说，我现在完全又是自己了；请把你想到的最糟的话，都只管告诉我。」
 
@@ -198,13 +202,14 @@ The grey eyes questioned him. “You see,” he explained in a whisper, as if af
 “No one else in the house? And you like this?”
 
 ===Chinese===
+
 巷路窄了下来。他们已登上那座窄窄的石桥的桥拱，桥下是平滑黑沉的威德河。几只晚出的椋鸟在高天远处振翅。黑暗迅速地漫上来。他们伫立了片刻，俯望黑色的流水，偶或有一点温润的银光，那是昏昏沉在多少里之下的一颗星。「恐怕，」格里泽尔静静地抬起脸来，说，「是你引得我说了一通最没心肝的废话。也不知我昨夜在黑暗里睁着眼躺了多少个钟头，想着你？老实说，我永远、*永远*忘不了那一趟同行。它缠着我，缠了又缠。」
 
 「想着我？你当真是这个意思？那么那就不全是想象了；不只是溺水的人死命捞着的一根稻草吧？」
 
 那双灰眼睛询问地望着他。「你瞧，」他压低了声音解释，像是怕叫人听了去，「它——它又回来了，而且——你们只管笑话我，我一点儿也不在乎！我睡着了，做了一个可怕透顶的梦，就是那种梦：仿佛暗示着有朝一日*那一边*才是我们真实的世界，暗示着有一天我们也许会在别处醒来，在那里做的梦，梦见的却是这一个世界；我醒了——回来了——楼下正有一阵好大的敲门声。我知道屋里再没有别人——」
 
-「屋里没有别人？这样的情形你还喜欢？」
+「屋里没有别人？而你又这副样子？」
 
 ===Original===
 “Yes,” said Lawford, stolidly, “they were all out as it happened. And, of course,” he went on quickly, “there was nothing for me to do but simply to go down and open the door. And yet, do you know, at first I simply couldn’t move. I lit a candle, and then﻿—then somehow I got to know that waiting for me was just﻿—but there,” he broke off half-ashamed, “I mustn’t bother you with all this morbid stuff. Will your brother be in now, do you think?”
@@ -240,6 +245,7 @@ They turned and retraced their way slowly up the hill.
 “And then, we﻿—you and I, you know﻿—simply drove him downstairs, and I could hear myself grunting as if it was really a physical effort; we drove him, step by step, downstairs. And﻿—” He laughed outright, and boyishly continued his adventure. “What do you think I did then, without the ghost of a smile, too, at the idiocy of the thing? I locked the poor beggar in the drawing-room. I saw him there, as plainly as I ever saw anything in my life, and the furniture glimmering, though it was pitch dark: I can’t describe it. It all seemed so desperately real, absolutely vital then. It all seems so meaningless and impossible now. And yet, although I am utterly played out and done for, and however absurd it may *sound*, I wouldn’t have lost it; I wouldn’t go back for any bribe there is. I feel just as if a great bundle had been rolled off my back. Of course, the queerest, the most detestable part of the whole business is that it﻿—the thing on the stairs﻿—was this”﻿—he lifted a grave and haggard face towards her again﻿—“or rather *that*,” he pointed with his stick towards the starry churchyard. “Sabathier,” he said.
 
 ===Chinese===
+
 「那个——那个存在，那道影子。当然，我不是说它是一道真的影子。它是从——从里头来的，不是吗？仿佛从某一个闻所未闻的藏身之处钻出来，早在人的童年之前，它就在那儿潜伏了一纪又一纪；至少，如今在我感觉是这样。可它虽然确是从里头来的，却同时又在你跟前，在你眼前，甚至拿你的恐惧喂养自己，只是守着，等着——这些话在你听来，该是何等的胡说八道啊！」
 
 「是的，是的；后来呢？」
@@ -248,7 +254,7 @@ They turned and retraced their way slowly up the hill.
 
 「后来呢？」
 
-「后来，我们——你和我，你知道——干脆就把他赶下了楼，我能听见自己哼哧哼哧地出着力气，仿佛那真是筋骨上的劳作；我们一步一步，把他赶下了楼。还有——」他朗声笑了，带着孩子气继续讲他的历险。「你猜后来我干了什么，而且干这桩蠢事时，脸上连一丝笑影都没有？我把那可怜虫锁进客厅里去了。我看见他在那儿，就像我此生看见过的任何东西一样真切，家具也微微泛着光，虽然四下里漆黑：我没法形容。当时这一切显得那么要命地真实，绝对性命交关。现在这一切又显得那么无聊，那么不可能。然而，尽管我已经彻底累垮、完了，也不管它听上去多么*荒唐*，我也不肯失去它；天底下有什么贿赂，我也不肯退回去。我只觉得，仿佛一大捆东西从我背上滚了下去。当然，整桩事情里最古怪、最可憎的部分是：它——楼梯上的那东西——就是这个」——他又朝她抬起一张凝重憔悴的脸——「或者不如说，是*那个*，」他用手杖朝星光下的教堂墓园一指。「萨巴蒂埃。」他说。
+「后来，我们——你和我，你知道——干脆就把他赶下了楼，我能听见自己哼哧哼哧地出着力气，仿佛那真是筋骨上的劳作；我们一步一步，把他赶下了楼。还有——」他朗声笑了，带着孩子气继续讲他的历险。「你猜后来我干了什么，而且干这桩蠢事时，脸上连一丝笑影都没有？我把那可怜虫锁进客厅里去了。我看见他在那儿，就像我此生看见过的任何东西一样真切，家具也微微泛着光，虽然四下里漆黑：我没法形容。当时这一切显得那么要命地真实，绝对性命交关。现在这一切又显得那么无聊，那么不可能。然而，尽管我已经彻底累垮、完了，也不管它听上去多么*荒唐*，我也不肯失去它；天底下有什么贿赂，我也不肯退回去。我只觉得，仿佛一大捆东西从我背上滚了下去。当然，整桩事情里最古怪、最可憎的部分是：它——楼梯上的那东西——就是这个」——他又朝她抬起一张凝重憔悴的脸——「或者不如说，是*那个*，」他用手杖朝星光下的教堂墓园一指。「萨巴蒂耶。」他说。
 
 ===Original===
 Again they had paused together before the white gate, and this time Lawford pushed it open, and followed his companion up the narrow path.
@@ -264,9 +270,10 @@ She pulled the bell almost as if in some inward triumph. “But don’t you thin
 But a little old woman had opened the door, and the sentence, for the moment, was left unfinished.
 
 ===Chinese===
+
 他们俩又一次在那扇白门前一同停住，这一回罗福德推开了门，跟着他的同伴走上窄窄的小径。
 
-她停了片刻，手搭在门铃上。「当真是我哥哥把那个可怕的念头放进你脑子里的么？——关于萨巴蒂埃的？」
+她停了片刻，手搭在门铃上。「当真是我哥哥把那个可怕的念头放进你脑子里的么？——关于萨巴蒂耶的？」
 
 「哦不，倒也不是他放进我脑子里的，」罗福德空落落地说。「他不过是在那儿发现了它；把它点亮了。」
 

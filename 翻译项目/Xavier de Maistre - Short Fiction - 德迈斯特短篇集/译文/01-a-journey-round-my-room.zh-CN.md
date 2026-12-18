@@ -58,7 +58,7 @@ Can there be anything more natural or more just than to draw your sword upon a m
 Under such or like circumstances, you betake yourself to a meadow, and there, like Nicole and the “Bourgeois Gentilhomme,” you try to give the fourth cut while your adversary parries tierce; and, that vengeance may be fully satisfied, you present your naked breast to him, thus running the risk of being killed by your enemy, in order to be avenged.
 
 ===Chinese===
-在这类或类似的情形之下，你去到一片草地上，学妮科尔和《贵人迷》（“Bourgeois Gentilhomme”）的样，趁对手封第三势的当口，抢着补进第四剑；为了叫复仇心得到十足的满足，你还把赤裸的胸膛朝他迎上去——为了报仇，甘冒死在敌人手里的险。
+在这类或类似的情形之下，你去到一片草地上，学妮科尔和《贵人迷》（*Bourgeois Gentilhomme*）的样，趁对手封第三势的当口，抢着补进第四剑；为了叫复仇心得到十足的满足，你还把赤裸的胸膛朝他迎上去——为了报仇，甘冒死在敌人手里的险。
 
 ===Original===
 It is evident that such a custom is most reasonable. And yet, we sometimes meet with people who disapprove of so praiseworthy a course. But what is about of a piece with the rest of the business is, that the very persons who condemn the course we have described, and who would have it regarded as a grave error, would judge still more harshly anyone who refused to commit it. More than one unlucky wight has, by endeavoring to conform to their opinion, lost his reputation and his livelihood. So that, when people are so unfortunate as to have an affair of honor to settle, it would not be a bad plan to cast lots to see whether it shall be arranged according to law, or according to fashion. And as law and fashion are at variance, the judges might decide upon their sentence by the aid of dice﻿—and probably it is to some such decision as this that we should have to refer in order to explain how it came about that my journey lasted just two and forty days.
@@ -136,7 +136,7 @@ Ladies and gentlemen! Be as proud of your intellect as you please, but be very s
 I have experimented, I know not how oft, upon the union of these two heterogeneous creatures. I have, for instance, clearly ascertained that the soul can make herself obeyed by the animal, and that, by way of retaliation, the animal makes the soul act contrary to its own inclination. The one, as a rule, has the legislative, the other the executive power, but these two are often at variance. The great business of a man of genius is to train his animal well, in order that it may go alone, while the soul, delivered from this troublesome companion, can raise herself to the skies.
 
 ===Chinese===
-这两个异类造物的结合，我做过不知多少回实验。譬如说，我已清楚地查明：灵魂能够叫动物服从她；而动物也礼尚往来，叫灵魂去做违背自己心愿意愿的事。这一个照例握立法权，那一个握行政权，而两权时常顶牛。天才人物的大事业，就是把他的动物调教好，好让它独自走路，灵魂呢，脱开了这个累赘的伙伴，才能升上天去。
+这两个异类造物的结合，我做过不知多少回实验。譬如说，我已清楚地查明：灵魂能够叫动物服从她；而动物也礼尚往来，叫灵魂去做违背自己心愿的事。这一个照例握立法权，那一个握行政权，而两权时常顶牛。天才人物的大事业，就是把他的动物调教好，好让它独自走路，灵魂呢，脱开了这个累赘的伙伴，才能升上天去。
 
 ===Original===
 But this requires illustration. When, sir, you are reading a book, and an agreeable idea suddenly enters your imagination, your soul attaches herself to the new idea at once, and forgets the book, while your eyes follow mechanically the words and lines. You get through the page without understanding it, and without remembering what you have read. Now this is because your soul, having ordered her companion to read to her, gave no warning of the short absence she contemplated, so that the **other** went on reading what the soul no longer attended to.
@@ -168,7 +168,7 @@ How sublime, thought my soul, is the painter’s art! Happy is he who is touched
 While my soul was thus reflecting, the **other** went its way, Heaven knows whither! Instead of going to court, according to orders, it took such a turn to the left, that my soul just caught it up at Madame de Hautcastel’s door, full half a mile from the Palais Royal!
 
 ===Chinese===
-我的灵魂正这样想着，**另一个**只顾走它的路，天知道走到哪里去了！它不遵命令上宫廷，却朝左拐了那样一个大弯，我的灵魂好容易才在德·奥特卡斯尔夫人（Madame de Hautcastel）的门前追上它——那里离王宫足有半英里！
+我的灵魂正这样想着，**另一个**只顾走它的路，天知道走到哪里去了！它不遵命令上宫廷，却朝左拐了那样一个大弯，我的灵魂好容易才在奥特卡斯尔夫人（Madame de Hautcastel）的门前追上它——那里离王宫足有半英里！
 
 ===Original===
 Now I leave the reader to fancy what might have been the consequence had the truant visited so beautiful a lady alone.
@@ -216,7 +216,7 @@ Ah, why does he not leave to the **other** those carking cares and that tormenti
 But you must not let yourself think that instead of keeping my promise to describe my journey round my room, I am beating the bush to see how I can evade the difficulty. This would be a great mistake on your part. For our journey is really going on; and while my soul, falling back on her own resources, was in the last chapter threading the mazy paths of metaphysics, I had so placed myself in my armchair, that its front legs being raised about two inches from the floor, I was able, by balancing myself from left to right, to make way by degrees, and at last, almost without knowing it, to get close to the wall, for this is how I travel when not pressed for time. When there, my hand possessed itself by a mere mechanical effort, of the portrait of Madame de Hautcastel; and the **other** amused itself with removing the dust which covered it. This occupation produced a feeling of quiet pleasure, and the pleasure was conveyed to my soul, lost though it was in the vast plains of heaven. For it is well to observe that when the mind is thus travelling in space, it still keeps linked to the senses by a secret and subtle chain; so that, without being distracted from its occupations, it can participate in the peaceful joys of the **other**. But should this pleasure reach a certain pitch, or should the soul be struck by some unexpected vision, it forthwith descends swift as lightning, and resumes its place.
 
 ===Chinese===
-可你千万别以为我不去兑现描写绕室旅行的诺言，倒在这里敲草赶蛇、想法子绕开难点。你这样想就大错特错了。因为我们的旅行实实在在在进行着；上一章里，当我的灵魂靠着自己的资源、正在玄学的曲径里穿行时，我早把自己在扶手椅里安顿好了：椅子的两条前腿离地约有两英寸，我左右一摇一摆，便一点点向前挪，末了几乎不知不觉就挨到了墙边——时间不赶的时候，我就是这样旅行的。到了那里，我的手仅凭机械的一下就取到了德·奥特卡斯尔夫人的画像；**另一个**便自得其乐，擦起蒙在上面的灰来。这桩营生生出一种安静的愉快，愉快又传给了我那迷在天宇辽阔平原上的灵魂。因为须得留意：心智这样在太空遨游时，仍有一条隐秘而精微的链子同感官连着；所以它既不为手头的事分神，又能分享**另一个**的那些恬静的快乐。可这快乐一旦涨到某个高度，或灵魂被什么料想不到的景象击中，它便闪电般直坠下来，回到自己的位置上。
+可你千万别以为我不去兑现描写绕室旅行的诺言，倒在这里敲草赶蛇、想法子绕开难点。你这样想就大错特错了。因为我们的旅行实实在在在进行着；上一章里，当我的灵魂靠着自己的资源、正在玄学的曲径里穿行时，我早把自己在扶手椅里安顿好了：椅子的两条前腿离地约有两英寸，我左右一摇一摆，便一点点向前挪，末了几乎不知不觉就挨到了墙边——时间不赶的时候，我就是这样旅行的。到了那里，我的手仅凭机械的一下就取到了奥特卡斯尔夫人的画像；**另一个**便自得其乐，擦起蒙在上面的灰来。这桩营生生出一种安静的愉快，愉快又传给了我那迷在天宇辽阔平原上的灵魂。因为须得留意：心智这样在太空遨游时，仍有一条隐秘而精微的链子同感官连着；所以它既不为手头的事分神，又能分享**另一个**的那些恬静的快乐。可这快乐一旦涨到某个高度，或灵魂被什么料想不到的景象击中，它便闪电般直坠下来，回到自己的位置上。
 
 ===Original===
 And that is just what happened to me while dusting the picture. Whilst the cloth removed the dust, and brought to light those flaxen curls and the wreaths of roses that crowned them, my soul, from the sun, whither she had transported herself, felt a slight thrill of pleasure, and partook sympathetically of the joy of my heart. This joy became less indistinct and more lively, when, by a single sweep, the beautiful forehead of that charming face was revealed. My soul was on the point of leaving the skies in order to enjoy the spectacle. But had she been in the Elysian Fields, had she been engaged in a seraphic concert, she could not have stayed a single second longer when her companion, glowing with the work, seized a proffered sponge, and passed it at once over the eyebrows and the eyes, over the nose, over that mouth, ah heavens!﻿—my heart beats at the thought﻿—over the chin and neck! It was the work of an instant. The whole face seemed suddenly recalled into existence. My soul precipitated herself like a falling star from the sky. She found the **other** in a state of ecstasy, which she herself increased by sharing it. This strange and unexpected position caused all thought of time and space to vanish from my mind. I lived for a moment in the past, and, contrary to the order of nature, I grew young again. Yes, before me stands that adored one; ’tis she, her very self! She smiles on me, she will speak and own her love. That glance!﻿ ﻿… come, let me press thee to my heart, O, my loved one, my other self! Partake with me this intoxicating bliss! The moment was short, but ravishing. Cool reason soon reasserted her sway, and in the twinkling of an eye I had grown a whole year older. My heart grew icy cold, and I found myself on a level with the crowd of heedless ones who throng the earth.
@@ -230,7 +230,7 @@ And that is just what happened to me while dusting the picture. Whilst the cloth
 But we must not anticipate events. My hurry to communicate to the reader my system of the soul and animal caused me to abandon the description of my bed earlier than I ought to have done. When I have completed this description, I will continue my journey where I interrupted it in the last chapter. But let me pray you to bear in mind that we left one half of my ego four steps from my bureau, close to the wall, and holding the portrait of Madame de Hautcastel.
 
 ===Chinese===
-可我们不该预支后事。我急着向读者交代灵魂与动物的体系，竟把床的描写提前撂下了。等补完这段描写，我再从上一章打断的地方续起我的旅程。不过请你记住：我们把我的一半自我留在了离书桌四步、紧靠着墙的地方，手里还拿着德·奥特卡斯尔夫人的画像。
+可我们不该预支后事。我急着向读者交代灵魂与动物的体系，竟把床的描写提前撂下了。等补完这段描写，我再从上一章打断的地方续起我的旅程。不过请你记住：我们把我的一半自我留在了离书桌四步、紧靠着墙的地方，手里还拿着奥特卡斯尔夫人的画像。
 
 ===Original===
 In speaking of my bed, I forgot to recommend every man to have, if possible, a bed with rose and white furniture. There can be no doubt that colors so far affect us as to make us cheerful or sad, according to their hues. Now, rose and white are two colors that are consecrated to pleasure. Nature in bestowing them upon the rose has given her the crown of Flora’s realm. And when the sky would announce to the world a fine day, it paints the clouds at sunrise with this charming tint.
@@ -702,7 +702,7 @@ This is my grain of sand.
 “But what,” said Madame de Hautcastel to me one day﻿—“what if the music of Cherubini or Cimarosa differs from that of their predecessors? What care I if the music of the past make me laugh, so long as that of the present day touch me by its charms? Is it at all essential to my happiness that my pleasures should resemble those of my great-grandmother? Why talk to me of painting, an art which is only enjoyed by a very small class of persons, while music enchants every living creature?”
 
 ===Chinese===
-「可是，」一天德·奥特卡斯尔夫人对我说，「凯鲁比尼（Cherubini）、奇马罗萨（Cimarosa）的音乐同他们前辈的迥然不同，那又怎样？从前的音乐叫我发笑，只要今日的音乐以它的魅力打动我，与我何干？我的快乐须得同我曾祖母的一样，这对我的幸福顶要紧么？干吗同我谈绘画——一门只有很小一撮人享受得了的艺术，而音乐迷住的是一切活物？」
+「可是，」一天奥特卡斯尔夫人对我说，「凯鲁比尼（Cherubini）、奇马罗萨（Cimarosa）的音乐同他们前辈的迥然不同，那又怎样？从前的音乐叫我发笑，只要今日的音乐以它的魅力打动我，与我何干？我的快乐须得同我曾祖母的一样，这对我的幸福顶要紧么？干吗同我谈绘画——一门只有很小一撮人享受得了的艺术，而音乐迷住的是一切活物？」
 
 ===Original===
 I hardly know at this moment how one could reply to this observation, which I did not foresee when I began my chapter.
@@ -825,9 +825,9 @@ A thousand times have I seen ladies, aye, and gallants, too, forget at a ball th
 Who then can dispute the rank that I accord to it among the masterpieces of the art of Apelles?
 
 ===Chinese===
-女士们，她们的品味不会错，她们的裁决本该一锤定音——一进房间，第一瞥多半就落在这样画上。
+女士们，她们的品味不会错，她们的裁决本该一锤定音——一进房间，第一瞥多半就落在这幅画上。
 
-一千回我见过女士们、说实话还有情郎们，在舞会上忘了自己的情人和情人、忘了跳舞、忘了庆典的一切欢乐，只顾心满意足地端详这幅迷人的画，甚至在最热烈的四方舞当中，还不时赏它一瞥。
+一千回我见过女士们、说实话还有情郎们，在舞会上忘了自己的情郎和情人、忘了跳舞、忘了庆典的一切欢乐，只顾心满意足地端详这幅迷人的画，甚至在最热烈的四方舞当中，还不时赏它一瞥。
 
 那么，我把它排在阿佩莱斯（Apelles）艺术杰作之列的这个位次，还有谁能争呢？
 
@@ -923,7 +923,7 @@ Here, again, is a group of children, crouching together for protection from the 
 ===Chinese===
 因为，就在那些豪宅的门廊底下，躺着一大群苦命人，衣不蔽体，冻馁将死。这里是怎样一幕景象！但愿我书的这一页传遍宇宙！但愿人人都知道：在这座富庶的城里，多少可怜生灵在彻骨的寒夜里露天睡着，枕头不是街角的界石，就是宫殿的台阶。
 
-这边又是一群孩子，挤作一团躲避致命的寒冷；那边是一个抖索的妇人，连诉苦的声音都没有了。行人来来往往，对这幅司空见惯的景象无动于衷。车马的声浪、纵饮的喧呼、销魂的乐音，同这些不幸者的哀号搅在一处，不多不少，灌满人的耳朵，叫人只听见凄怆的不谐和。
+这边又是一群孩子，挤作一团躲避致命的寒冷；那边是一个抖索的妇人，连诉苦的声音都没有了。行人来来往往，对这幅司空见惯的景象无动于衷。车马的声浪、纵饮的喧呼、销魂的乐音，时常同这些不幸者的哀号搅在一处，灌满人的耳朵，叫人只听见凄怆的不谐和。
 
 ### XXX / 三十
 

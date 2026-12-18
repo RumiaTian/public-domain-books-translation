@@ -57,9 +57,6 @@ The older mares showed a lot of spookiness too, which all got Smoky riled up so 
 洼地里那匹大兔褐马识得他们的路数，这从他的一举一动里都看得出来。他不再刨雪找草，把全副心思都放到四下围着他和马群的那一圈山脊顶上。那三条狼把马群上下打量一番、随即消失无踪的做派，弄得他心神不宁、疑神疑鬼；到后来，他只觉得这洼地实在太像个坑——敌人打这儿摸进来，等你望见时已经逼得太近——实在太是个埋伏的好地方了。
 
 几匹老骒马也满眼露着惊惶，这又把烟儿撩得烦躁起来，跟着一个模样；等兔褐马领头走出洼地、奔向四野望得真切的高处时，全群都急巴巴地跟了上去；连小驹子们像是也觉出了要出事，眼白都翻了出来，死死贴在自家马妈妈身侧不肯挪开。
-
----
-
 ===Original===
 A big moon came up and the light of it reflected a path that shined on the crusted snow. The air was mighty still, still with the cold that’d gripped the range and made everything that lived and carried hoofs come to a stand, so that no air would be stirred; a breeze at that temperature would of froze stiff every standing animal in that territory.
 
@@ -149,9 +146,6 @@ It was during this commotion of biting and kicking mixture of buckskin and mouse
 也就在这当口，烟儿赶到了。他从兔褐马背后逼了上来；第二条狼从雪里挣起身，一口咬向老马——那一口原是要了老马命的——烟儿横里一记侧踢，快过连了环的闪电。一只后蹄扬起，不偏不倚正落在那条狼一条前腿的腋根底下，把那条腿卸了下来，利索得像掰断一根牙签；——又是一匹打背后杀到、没被算在账上的马。
 
 就在兔褐色和鼠灰色的马肉、又咬又踢的混战、四下乱飞的灰狼搅作一团的乱劲里，第三条——也是唯一一条还齐全能战的——狼凭空没了影。这两匹杀性正浓的小马，把他对小驹子肉的胃口全打没了，只给他留下一股念想：快逃出那毁灭性的铁蹄之外。若是打一开头他们三个就把心思放在这两匹疯马身上，凭同类的数目原可以跟他们较量较量；坏就坏在这一步失了算。事到如今，这孤零零的一条狼，自觉说什么也接不下头狼挑起的那一摊了。——他走了。
-
----
-
 ===Original===
 The moon faded away into the sky; break of day had come. Out on the flat the little bunch of ponies was knee deep in the snow and a pawing away for the grass that was underneath, there wasn’t a scratch on nary a hide to show that any had ever seen a wolf; but if Smoky and his pardner the buckskin hadn’t been in that little bunch there would of been another story to tell. The little colt which was so busy digging up feed for himself, and plum ignorant of the close call he’d had, would of been amongst the missing and just easing the appetites of three grey wolves; and who knows but what a couple more colts might of been killed along with him, for once a wolf gets a taste of warm blood there’s no telling how far he’ll go.
 
@@ -183,9 +177,6 @@ The already long winter dragged and hung on like it never was going to quit, sno
 
 ===Chinese===
 这本已够长的冬天还拖着赖着，像永远不打算收场；雪深得很，太阳虽说爬得高了、待得久了，可它那点热乎气，竟不比两个月前、它最低的时候多出一丝。小马们的日子难熬，草料一天比一天更难够着，他们的膘和力气也就一路往下掉。几个月前还浑圆滚壮的身子，如今那股圆润全没了，只剩精瘦瘪塌的肋腔。
-
----
-
 ===Original===
 Finally, and after it seemed there’d be no end to the rough weather, there came a break; it turned warmer, and some time later the snow begin to sag and then melt on the sunny side of the hills, gradually, and after what seemed weeks instead of days the grass showed in plain sight more and more till the time come when the ponies didn’t have to paw for their feed no more. Then after a while there was green stems showing thru the dry grass.﻿—The dangers of the winter was over.
 
@@ -280,7 +271,7 @@ Them front feet was jerked away from under him as he sailed in the air and tried
 ===Chinese===
 绳圈备好了，他朝骟马走去。烟儿望着他过来，那副做派分明是想把自己缩没了、消失掉才好；可他尺寸照旧，缩不成零，便看出下一手最好的棋还是走——走，随便是哪儿，老远的就行。人一逼近，别的骟马轰地散开，烟儿全速扎进他们堆里，直奔畜栏另一头；约莫就在那当口，他听见绳子破空的嘶声——那条他当作蛇的东西，一圈，正正套上了他的两只前蹄。
 
-前蹄猛地被抽走，他人悬在半空还想挣，跟着在大气里划了半个圈，侧身平平地砸到了地上。蹄子刚沾地他就想爬起来。他试了一遍又一遍；牛仔一面跟他说话，劝他省着点儿劲儿别斗了，烟儿只把一双狂野的眼甩向那边，打了个响鼻。
+前蹄猛地被抽走，他身子悬在半空还想挣，跟着在大气里划了半个圈，侧身平平地砸到了地上。蹄子刚沾地他就想爬起来。他试了一遍又一遍；牛仔一面跟他说话，劝他省着点儿劲儿别斗了，烟儿只把一双狂野的眼甩向那边，打了个响鼻。
 
 ===Original===
 “Now lay down and be good,” says that cowboy. “I sure don’t want to skin up that pretty hide of yours.”

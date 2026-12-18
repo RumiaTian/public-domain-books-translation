@@ -1,4 +1,4 @@
-## IX / IX
+## IX / 第九章
 
 ===Original===
 Scythrop grew every day more reserved, mysterious, and distrait; and gradually lengthened the duration of his diurnal seclusions in his tower. Marionetta thought she perceived in all this very manifest symptoms of a warm love cooling.

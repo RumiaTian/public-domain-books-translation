@@ -12,7 +12,7 @@ Cassidy, who seemed bleaker than ever, still stiffly occupied the chair near the
 
 手术的准备工作已基本就绪。沃思医生和法医守在床边，在他们身侧忙前忙后的，是两名身穿制服的训练有素的护士——两个中年、能干的女人，浆洗得挺括，神情抽象疏淡，带着几分超然地走动在她们那个与外行人泾渭分明的小天地里。
 
-卡西迪（Cassidy）神情似乎比先前愈发冷峻，仍僵直地占着门口附近那把椅子。他继续以近乎狂热的兴致，审视着头顶上方那片纤尘不染的白色天花板。
+卡西迪神情似乎比先前愈发冷峻，仍僵直地占着门口附近那把椅子。他继续以近乎狂热的兴致，审视着头顶上方那片纤尘不染的白色天花板。
 
 ===Original===
 Lieutenant Valcour seated himself on the corner of a long mahogany chest that was placed before the window farthest from the bed and gravely watched Dr. Worth. He began to feel a little sickish and hoped that he wasn’t going to make an ass of himself and faint. He had witnessed any number of accidents and stabbings, but had never been present at an operation, and it worked on his nerves. Even if Endicott weren’t dead, he certainly looked it. Suspended animation and catalepsy were all right as figures of speech, but the human illustration was rather ghastly. Lieutenant Valcour felt justified in believing that he knew his corpses. He wondered why Dr. Worth was delaying—hesitating—no, bending over now, and in his hand, ready to give the injection of adrenaline into the cardiac muscles, was …
@@ -80,7 +80,7 @@ Dr. Worth pointedly raised his eyebrows. “Then there will be charges, Lieutena
 “There isn’t any doubt, is there?”
 
 ===Chinese===
-这潭污水，瓦尔考中尉断定，正在它那深不见底之中，露出几重古怪的层次来。法医走过来，加入了他们。他简短地向沃思医生致意，称道他手术成功，又向瓦尔考中尉保证，凶杀科科长将收到一份关于恩迪科特复苏的完整报告，并设想从今往后这桩案子便交由瓦尔考中尉全权处理。日后若由此生出什么抢劫或人身侵害的指控，概由瓦尔考中尉处置。他说了声告辞便离开了房间，满心打算径直回家睡觉；他也确实这么做了——一俟向安德鲁斯（Andrews）作了所承诺的报告，便立马照办。
+这潭污水，瓦尔考中尉断定，正在它那深不见底之中，露出几重古怪的层次来。法医走过来，加入了他们。他简短地向沃思医生致意，称道他手术成功，又向瓦尔考中尉保证，凶杀科科长将收到一份关于恩迪科特复苏的完整报告，并设想从今往后这桩案子便交由瓦尔考中尉全权处理。日后若由此生出什么抢劫或人身侵害的指控，概由瓦尔考中尉处置。他说了声告辞便离开了房间，满心打算径直回家睡觉；他也确实这么做了——一俟向安德鲁斯作了所承诺的报告，便立马照办。
 
 沃思医生意味深长地扬了扬眉。“那么说，是要立案起诉了，中尉？”
 
@@ -128,11 +128,11 @@ Dr. Worth’s eyes, surfeited with patent leather, snapped up sharply. “I must
 “Yes, Lieutenant, evidently one of shock or of great fear. We cannot overestimate the importance of getting him past it safely. Personally, I shall sleep here in the house tonight, and Nurse Murrow will call me if Endicott shows any signs of coming to. That may not be before morning. I hope so, in a way, as the effect of the narcotic will have worn off by then, and Mrs. Endicott can be in here with him.”
 
 ===Chinese===
-“扶我送她回房间的维克斯小姐，今夜会整宿守着恩迪科特夫人。明早会来两名日班护士：一名照看她——如有必要——另一名必定是照看恩迪科特的。*他*病情之严峻，我无须再向您多加强调。”沃思医生做了一个又恼又惑的手势。“我真希望对他能更知根知底些——我是说，他都有哪些朋友。”
+“扶我送她回房间的维克斯护士（Nurse Vickers），今夜会整宿守着恩迪科特夫人。明早会来两名日班护士：一名照看她——如有必要——另一名必定是照看恩迪科特的。*他*病情之严峻，我无须再向您多加强调。”沃思医生做了一个又恼又惑的手势。“我真希望对他能更知根知底些——我是说，他都有哪些朋友。”
 
 “他从未与您谈起过吗？”
 
-“从未。他这人似乎格外寡言，对涉及自己私事的那份隐私感，几乎到了一种近乎反常的发达地步。”沃思医生的语气明显严厉起来。在心里，他朝着瓦尔考中尉的鼻子竖起了警告的手指。“他绝不能再受任何刺激。在他恢复意识的那一刻——倘若他能恢复的话——绝不能有任何事、任何事都绝不能惊动他。”他一时把注意力转向护士。“默罗护士，请把那几盏灯的灯罩重新罩上，把天花板的灯关掉。那么，中尉，我们接着说恩迪科特的事。她既已受我所打镇静剂的影响，他的妻子便不可能守在这里。我倒巴不得她能。我希望他睁眼所见的第一个人，是他认识的——他所爱的。您要知道，他的意识会从他中断的那一秒精确地继续运转——至少，我是这样推断的。”
+“从未。他这人似乎格外寡言，对涉及自己私事的那份隐私感，几乎到了一种近乎反常的发达地步。”沃思医生的语气明显严厉起来。在心里，他朝着瓦尔考中尉的鼻子竖起了警告的手指。“他绝不能再受任何刺激。在他恢复意识的那一刻——倘若他能恢复的话——绝不能有任何事、任何事都绝不能惊动他。”他一时把注意力转向护士。“默罗小姐（Miss Murrow），请把那几盏灯的灯罩重新罩上，把天花板的灯关掉。那么，中尉，我们接着说恩迪科特的事。她既已受我所打镇静剂的影响，他的妻子便不可能守在这里。我倒巴不得她能。我希望他睁眼所见的第一个人，是他认识的——他所爱的。您要知道，他的意识会从他中断的那一秒精确地继续运转——至少，我是这样推断的。”
 
 “而那一秒，正是受了惊吓的一秒。”
 
@@ -364,7 +364,7 @@ She flinched as if he had struck her physically.
 Lieutenant Valcour himself indulged in a veiling of eyes. “I wish,” he said, “that you would sit down.”
 
 ===Chinese===
-简走到恩迪科特夫人房门前，敲了敲门。维克斯小姐把门拉开，侧身出来半步，挡住了入口。她们说话的声音压得太低，瓦尔考中尉听不见，但他看见那护士退回房中，又瞥见简点头应了一声，不一会儿，罗伯茨便走了出来，朝他走来。
+简走到恩迪科特夫人房门前，敲了敲门。维克斯护士把门拉开，侧身出来半步，挡住了入口。她们说话的声音压得太低，瓦尔考中尉听不见，但他看见那护士退回房中，又瞥见简点头应了一声，不一会儿，罗伯茨便走了出来，朝他走来。
 
 “您要见我，中尉？”
 

@@ -36,7 +36,7 @@ I smiled while my eyes were still fixed upon the bright fire, but I said nothing
 
 「嚯！」我窘得直拽身上的毯子。「还早着呢！」这时母亲把烟斗隔火递给父亲，也说起我该怎么怎么样来。
 
-「儿子，要永远勤快。别嫌狩猎路远。先学会挣下大笔的野牛肉和许多鹿皮，再往家里领媳妇。」过了一会儿，父亲把烟斗递还给祖母，轮到他来劝勉了。
+「儿子，要永远勤快。别嫌狩猎路远。先学会备下丰足的野牛肉和许多鹿皮，再往家里领媳妇。」过了一会儿，父亲把烟斗递还给祖母，轮到他来劝勉了。
 
 ===Original===
 “Ho, my son, I have been counting in my heart the bravest warriors of our people. There is not one of them who won his title in his sixteenth winter. My son, it is a great thing for some brave of sixteen winters to do.”
@@ -96,7 +96,7 @@ Useless was my attempt to change the faith in the medicine-man to that abstract 
 ===Chinese===
 席子上躺着父亲，满脸沟壑，一头灰发。他的眼睛和两颊深深陷进头颅里。蜡黄的皮肤薄薄地贴在瘦削的鼻子和高高的颧骨上。我俯下身，握住他滚烫的手。「嗯哪，阿特（Ate，父亲）？」我向他问安。他惺忪的眼里闪过一道光，干裂的嘴唇张开了。「我的儿子！」他用微弱的声音喃喃道。随即那阵喜悦和认出亲人的波光又退了下去。他闭上眼睛，手从我摊开的掌心滑落，掉在地上。
 
-环顾四周，我看见一个低着头坐在那里的老妇人。同她握手时，我才认出是我母亲。我在父亲和母亲中间坐下，像从前那样，却觉得不到家。老祖母从前坐的地方，如今空着。我同母亲一起垂着头。我们俩一样地喉咙哽咽，泪如泉涌；可在心灵上，我们各自的观念和信仰却把我们隔得远远的。我悲伤的是这尚未得救的灵魂；我想，母亲哭的是眼见一个勇士的身子叫病痛拖垮了。
+环顾四周，我看见一个低着头坐在那里的老妇人。同她握手时，我才认出是我母亲。我在父亲和母亲中间坐下，像从前那样，却再也没有在家的感觉。老祖母从前坐的地方，如今空着。我同母亲一起垂着头。我们俩一样地喉咙哽咽，泪如泉涌；可在心灵上，我们各自的观念和信仰却把我们隔得远远的。我悲伤的是这尚未得救的灵魂；我想，母亲哭的是眼见一个勇士的身子叫病痛拖垮了。
 
 我想把他对巫医的信仰，换成那位名叫上帝的玄虚之力，全是徒劳。后来有一天，我义愤填膺，怒火中烧——那巫医竟这样网罗我父亲的灵魂！等他又来念诵他的圣歌时，我朝门口一指，喝他走！那人的眼睛狠狠瞪了我一瞬，慢慢拢起袍子，背过病人，跨出了我们的棚屋。「哈，哈，哈！我的儿子，没有巫医我活不成啊！」圣人走后，我听见父亲这样喊。
 
@@ -166,7 +166,7 @@ My father had not risen from his bed since the day the medicine-man led the peop
 “Ha, ha, ha! my son,” my father groaned upon the first snowfall. “My son, our food is gone. There is no one to bring me meat! My son, your soft heart has unfitted you for everything!” Then covering his face with the buffalo-robe, he said no more. Now while I stood out in that cold winter morning, I was starving. For two days I had not seen any food. But my own cold and hunger did not harass my soul as did the whining cry of the sick old man.
 
 ===Chinese===
-在父亲床边守了长长一夜，我走出来看看早晨。黄色的太阳悬在积雪的大地和万里无云的蓝天之间，不偏不倚。新的一天，光是冷的。冬天的强呼吸给雪面结了壳，给河流湖泊罩上了水晶的甲。我站在帐篷前，想着把我们和族人隔开的大草原，又想着是否那高高的天空，也同样隔开了心软的神之子与我们——这时，北方来的寒风穿过了我的头发和头骨。我久未打理的头发已经长长，披到了脖子上。
+在父亲床边守了长长一夜，我走出来看看早晨。黄色的太阳悬在积雪的大地和万里无云的蓝天之间，不偏不倚。新的一天，光是冷的。冬日强劲的呼吸给雪面结了壳，给河流湖泊罩上了水晶的甲。我站在帐篷前，想着把我们和族人隔开的大草原，又想着是否那高高的天空，也同样隔开了心软的神之子与我们——这时，北方来的寒风穿过了我的头发和头骨。我久未打理的头发已经长长，披到了脖子上。
 
 自从巫医领走人们那天起，父亲就没有起过床。虽然我给他读《圣经》，跪在他身旁祈祷，父亲却不肯听。可我相信，我的祷告在天上并非无人听见。
 

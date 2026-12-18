@@ -6,7 +6,7 @@ The man who had been Joh Fredersen’s first secretary stood in a cell of the Pa
 Persons, greedy to gain a few seconds, stumbled in with him, and stories higher, or lower, out again. Nobody paid the least attention to him. One or two certainly recognised him. But, as yet, nobody interpreted the drops on his temples as being anything but a similar greed for the gain of a few seconds. All right﻿—he would wait until they knew better, until they took him and threw him out of the cell: What are you taking up space for, you fool, if you’ve got so much time? Crawl down the stairs, or the first escape﻿ ﻿…
 
 ===Chinese===
-约·弗雷德森（Joh Fredersen）的第一任秘书站在帕特诺斯特（Paternoster）电梯的一个车厢里——这种永不停歇的载客电梯，像一串永不间断的井吊桶，纵向贯穿新巴别塔。——他背靠木墙，正穿行于这座白色嗡鸣的大厦，从屋顶的高度降到地窖的深处，再升回屋顶的高度，已是第三十次，而双脚从未挪动一步。
+曾任约·弗雷德森（Joh Fredersen）第一秘书的那个男人站在帕特诺斯特（Paternoster）电梯的一个车厢里——这种永不停歇的载客电梯，像一串永不间断的井吊桶，纵向贯穿新巴别塔。——他背靠木墙，正穿行于这座白色嗡鸣的大厦，从屋顶的高度降到地窖的深处，再升回屋顶的高度，已是第三十次，而双脚从未挪动一步。
 
 一个个贪抢几秒的人跌跌撞撞地随他挤进来，又在上几层或下几层的地方跌撞出去。没有谁对他有丝毫留意。当然有一两个人认出了他。但眼下，还没有人把他太阳穴上的汗珠看作别的什么，只当那同样是对几秒的贪抢。好吧——他就等下去，等他们明白过来，等他们把他拎起来扔出车厢：既然你有这么多时间，还占着地方干什么，蠢货？爬楼梯下去吧，要么就近找个太平门……
 
@@ -116,7 +116,7 @@ The Paternoster hummed at Freder’s back. The cells, like scoop-buckets, gather
 
 “好的，人啊，”他说，“我把你的话当真了！”
 
-帕特诺斯特电梯在弗雷德尔背后嗡鸣。一只只车厢像戽水吊桶，把人兜起，又把人倾倒出去。但约·弗雷德森的儿子没有看见他们。在所有为抢几秒而疾奔的人中间，唯独他一动不动地站在那里，听新巴别塔在自身的旋转中如何轰鸣。那轰鸣在他听来像大教堂其中一口钟的鸣响——像天使长米迦勒（Michael）矿石般的嗓音。但一支歌悬浮在轰鸣之上，高亢而甜美。他整颗年轻的心为这支歌而欢腾。
+帕特诺斯特电梯在弗雷德尔背后嗡鸣。一只只车厢像戽水吊桶，把人兜起，又把人倾倒出去。但约·弗雷德森的儿子没有看见他们。在所有为抢几秒而疾奔的人中间，唯独他一动不动地站在那里，听新巴别塔在自身的旋转中如何轰鸣。那轰鸣在他听来像大教堂其中一口钟的鸣响——像大天使米迦勒（Archangel Michael）矿石般的嗓音。但一支歌悬浮在轰鸣之上，高亢而甜美。他整颗年轻的心为这支歌而欢腾。
 
 ===Original===
 “Have I done your will for the first time, you great mediatress of pity?” he asked in the roar of the bell’s voice.
@@ -170,7 +170,7 @@ Men glided by like swimming shadows. Their movements, the soundlessness of their
 Near the little machine in the centre of the room stood a man, wearing the uniform of all the workmen of Metropolis: from throat to ankle, the dark blue linen, bare feet in the hard shoes, hair tightly pressed down by the black cap. The hunted stream of wandering air washed around his form, making the folds of the canvas flutter. The man held his hand on the lever and his gaze was fixed on the clock, the hands of which vibrated like magnetic needles.
 
 ===Chinese===
-房间中央蹲踞着帕特诺斯特机器。它像生着象头的神伽内什（Ganesha）。它泛着油光。它生着锃亮的肢体。蜷蹲的身躯和垂落在胸口的头颅下面，一双弯腿如地精般搁在平台上。躯干和腿一动不动。但那双短臂交替不停地向前、向后、再向前推了又推。一点尖细的光在纤细关节的运转上闪动。无缝的石板地面，在这台小机器的推压下震颤——它比一个五岁的酋长还小。
+房间中央蹲踞着帕特诺斯特机器。它像生着象头的神伽内什（Ganesha）。它泛着油光。它生着锃亮的肢体。蜷蹲的身躯和垂落在胸口的头颅下面，一双弯腿如地精般搁在平台上。躯干和腿一动不动。但那双短臂交替不停地向前、向后、再向前推了又推。一点尖细的光在纤细关节的运转上闪动。无缝的石板地面，在这台小机器的推压下震颤——它比一个五岁的孩子还小。
 
 热浪从炉膛轰鸣的墙壁里啐出来。被热得发啸的油的气味，一层叠一层地厚厚悬在房间里。连游荡气团的疯狂追逐，也撕不散这令人窒息的油雾。就连喷洒在房间里的水，也在这喷热之墙的狂怒面前进行着一场无望的战斗——它蒸发着，早已被油烟浸透，还来不及护住这地狱里众人的皮肤不被烤焦。
 
@@ -324,7 +324,7 @@ He held his hand on the lever and his gaze was set on the clock, the hands of wh
 The hunted stream of air washed around him making the folds of the canvas flutter.
 
 ===Chinese===
-片刻之后，约·弗雷德森的儿子、大都会的主宰，站在了那台像生着象头的神伽内什的机器跟前。
+片刻之后，大都会的主宰约·弗雷德森的儿子，站在了那台像生着象头的神伽内什的机器跟前。
 
 他穿着大都会全体工人的制服：从喉咙到脚踝的深蓝色亚麻布，赤脚蹬在硬鞋里，头发被黑色小帽紧紧压平。
 
@@ -382,7 +382,7 @@ Quite softly, almost smilingly, the gleaming eye, the malicious eye, of the deli
 
 身为约·弗雷德森的儿子，弗雷德尔早已习惯于迅速而准确地把握一切称为图样的东西。他把图样塞进口袋，它却仍留在眼前。
 
-神伽内什象鼻上的吸盘滑了下来，滑向那颗仍被占据却未驯服的大脑——它正在思索、分析和探寻。那颗未被驯服的头，重新垂回落进胸口。那台驱动新巴别塔帕特诺斯特电梯的小机器，顺从而热切地劳作着。
+神伽内什象鼻上的吸盘滑了下来，滑向那颗仍被占据却未驯服的大脑——它正在思索、分析和探寻。那颗未被驯服的头，重新垂落回胸口。那台驱动新巴别塔帕特诺斯特电梯的小机器，顺从而热切地劳作着。
 
 一星微光在机器近顶处那些更纤细的关节上跳动，像一只小小的、怀有恶意的眼睛。
 
@@ -404,7 +404,7 @@ A man had come to him and had said: “We shall now exchange lives, Georgi; you 
 
 他站在街上，痛饮着醉人的空气。他感到身上是白色的丝绸。脚上感到的是柔软服帖的鞋。他深深呼吸，自己呼吸的充盈令他充满了至高无上、令人迷醉的陶醉。
 
-他看见一座他从未见过的城市。他以一个他从未做过的人的身份看着它。他没有走在别人汇成的人流里：一条十二条苍蝇深的人流……他不穿蓝色亚麻布，不穿硬鞋，不戴小帽。他不是去上工。工被搁在一边，另一个人正在替他做工。
+他看见一座他从未见过的城市。他以一个他从未做过的人的身份看着它。他没有走在别人汇成的人流里：一条十二人一排的人流……他不穿蓝色亚麻布，不穿硬鞋，不戴小帽。他不是去上工。工被搁在一边，另一个人正在替他做工。
 
 曾有一个人走到他跟前，对他说：“我们现在来交换人生，格奥尔基；你拿我的，我拿你的……”
 
@@ -544,7 +544,7 @@ The letters formed themselves into the word: Yoshiwara.
 What did that mean: Yoshiwara﻿—?
 
 ===Chinese===
-然后他领悟到：这座机器之城，这座清醒之城，这个为工效狂的狂徒，入夜后在寻索白日疯狂劳作所需的强大抗衡——这座城市一到夜里，便像一个疯子、一个全然失智的人那样，沉溺于一种欢愉的迷醉；这欢愉蹿上一切高处，坠向一切深处，无边地极乐，也无边地毁灭。
+然后他领悟到：这座机器之城，这座清醒之城，这个工作的狂徒，入夜后在寻索白日疯狂劳作所需的强大抗衡——这座城市一到夜里，便像一个疯子、一个全然失智的人那样，沉溺于一种欢愉的迷醉；这欢愉蹿上一切高处，坠向一切深处，无边地极乐，也无边地毁灭。
 
 格奥尔基从头到脚地发抖。然而攫住他那无力抵抗的身体的，其实并不是真正的发抖。倒仿佛他所有的肢体都被拴在载着它们前行的引擎那无声的均匀上。不，不是拴在他所坐那辆汽车的心脏——单独一台引擎——上，而是拴在成百上千台引擎上：它们正推着一股无尽滑行的、光亮汽车的双股洪流，穿过发着夜间热病的城市街道。与此同时，他的身体被烟花震得嗡嗡作响：火花飞溅的车轮，十色字母，过载灯管的雪白喷泉，嘶叫着窜升的火箭，一座座冰冷却熊熊燃烧的火焰之塔。
 

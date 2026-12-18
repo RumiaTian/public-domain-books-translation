@@ -8,7 +8,7 @@ In the days of George III, with Trafalgar still unfought, our coast watchmen swe
 In spite of being perilously open to the dangers of the French coast, Dymchurch was a happy little village in those days—aye, and prosperous, too, for the Squire, Sir Antony Cobtree, though in his younger days a wild and reckless adventurer, a gambler and a duellist, had, of late years, resolved himself into a pattern Kentish squire, generous to the village, and so vastly popular. Equally popular was Doctor Syn, the vicar of Dymchurch: a pious and broad-minded cleric, with as great a taste for good Virginia tobacco and a glass of something hot as for the penning of long sermons which sent everyone to sleep on Sundays. Still, it was clearly his duty to deliver these sermons, for, as I have said, he was a pious man, and although his congregation for the most part went to sleep, they were at great pains not to snore, because to offend the old Doctor would have been a lasting shame.
 
 ===Chinese===
-给对肯特郡（Kent）所知不多的读者交代一句：这座名叫“海墙下的迪姆彻奇”（Dymchurch-under-the-Wall）的渔村，坐落在南部海岸，正处于两座古老的五港同盟城（the Cinque Ports）——罗姆尼（Romney）与海斯（Hythe）——之间。
+给对肯特郡（Kent）所知不多的读者交代一句：这座名叫“海墙下的迪姆彻奇”（Dymchurch-under-the-wall）的渔村，坐落在南部海岸，正处于两座古老的五港同盟城（Cinque ports）——罗姆尼（Romney）与海斯（Hythe）——之间。
 
 时值乔治三世（George III）在位，特拉法尔加（Trafalgar）一役尚未打响，我们的海岸瞭望员正用锐利的望远镜扫视英吉利海峡（the Channel）这道宽阔的湾弧；他们盯防的并非走私贩子（迪姆彻奇这地方实在没什么能招来走私贩——此处海岸线平缓坦荡，从多佛（Dover）悬崖起，绕过邓杰内斯（Dungeness），直到比奇角（Beachy Head），一路敞开无遮），而是法国人的战舰。
 
@@ -40,7 +40,7 @@ And while the vicar entertained his patron at the courthouse, Mr. Mipps in a lik
 
 待到他们浑身连一个音符都不剩时，礼拜仪式便由辛医生收尾，会众则三三两两聚在教堂外向他道晚安。不过，辛医生得先花上几分钟把黑色法袍换成呢料外袍；再说，奉献金要清点入册，还有些教区事务须同司事交代几句；等这一切终于办完，他才走出来，接受全教区的致敬。陪在他身边的总有安东尼爵士——他既是乡绅，又是教堂执事，还是礼拜的常客，家族长椅上那本翻得起了毛边的大部头祈祷书便可为证。这位绅士这里赏一句爽快话，那里点一个和善的头，便径自往议事厅（courthouse）去了。在那里，一顿丰盛的晚饭过后，辛医生便算是把那身“义袍”脱了下来：他叼着长烟斗，装上心爱的烟丝，就着一钵冒着热气的“主教”酒（bishop，一种热香料红酒），把陆上海上的奇闻轶事一桩桩抖搂出来，直逗得那位快活乡绅笑得两肋生疼。别看他身为牧师，讲故事的妙手他可是练得炉火纯青——走的地方远，读的书又多。
 
-而当教区牧师在议事厅款待恩主之时，米普斯先生也在老“船”酒馆（the Ship Inn）紧闭的门后自开一坛。在这里，他那只破陶土烟斗烧得像座着了火的烟囱，鼻尖险象环生，他便会讲起一桩桩惊悚骇人的冒险故事；酒馆老板娘瓦格茨太太（Mrs. Waggetts）对他百般撺掇，因为她早看出这位司事大驾光临能招财进宝。就这样，辛医生手下的这位教区杂务总管凭着想象力大显神通，“船”酒馆的公账便一杯接一杯地请他喝起了免费酒水。这位小个子司事讲故事的劲头之所以愈发高涨，还因为看见众人都对他的话深信不疑，虚荣心得到了极大的满足。一想到自己真把大伙儿吓得毛骨悚然，他便觉出说不出的痛快。他感到一股威风，心里暗自窃笑：瞧他的听众把他的夸大之词当成福音吞下，就跟他自己咽朗姆酒一样容易——因为米普斯爱朗姆酒；他大半辈子在船上当木匠，这口嗜好就是这么落下的。而众人也把他当个见多识广的老行旅敬着：远方异域的种种恐怖，但凡他没见过的——哼，全村人都会乐呵呵地押上自己的假发打赌：那些压根不值得一看。
+而当教区牧师在议事厅款待恩主之时，米普斯先生也在老“船”酒馆（the old Ship Inn）紧闭的门后自开一坛。在这里，他那只破陶土烟斗烧得像座着了火的烟囱，鼻尖险象环生，他便会讲起一桩桩惊悚骇人的冒险故事；酒馆老板娘瓦格茨太太（Mrs. Waggetts）对他百般撺掇，因为她早看出这位司事大驾光临能招财进宝。就这样，辛医生手下的这位教区杂务总管凭着想象力大显神通，“船”酒馆的公账便一杯接一杯地请他喝起了免费酒水。这位小个子司事讲故事的劲头之所以愈发高涨，还因为看见众人都对他的话深信不疑，虚荣心得到了极大的满足。一想到自己真把大伙儿吓得毛骨悚然，他便觉出说不出的痛快。他感到一股威风，心里暗自窃笑：瞧他的听众把他的夸大之词当成福音吞下，就跟他自己咽朗姆酒一样容易——因为米普斯爱朗姆酒；他大半辈子在船上当木匠，这口嗜好就是这么落下的。而众人也把他当个见多识广的老行旅敬着：远方异域的种种恐怖，但凡他没见过的——哼，全村人都会乐呵呵地押上自己的假发打赌：那些压根不值得一看。
 
 ## II. The Coming of the King's Frigate / 二　国王的护卫舰来了
 
@@ -66,7 +66,7 @@ And the dead man's teeth in the bottle."
 He was as proud of this song as if he had written it himself, and it was a continual source of amusement to the fishermen to hear him sing it, which he frequently did of an evening in the parlour of the old Ship Inn when he went there for a chat and a friendly pipe; for Doctor Syn was, as I have said, broad-minded, and held views that would certainly have been beyond those of the diocesan dignitaries. The very daring of a parson drinking with the men in a public inn had a good effect, he declared, upon the parish, for a good parson, as a good sailor, should know when he has had enough. The squire would back him up in this, and there they would both sit every evening laughing and talking with the fishermen, very often accompanying some crew down to the beach to help them launch their boat—and of course all this added to their popularity. But on Sunday nights they dined at the courthouse, leaving the field open for the redoubtable Mipps, who, as has been said, took full advantage of it.
 
 ===Chinese===
-这支歌他引以为傲，倒像是出自他本人手笔；渔民们听他唱这支歌，也总能乐上一阵——傍晚时分，他常到老“船”酒馆（the Ship Inn）的店堂里去聊聊天、随和地共抽一斗烟，兴之所至便唱上一曲。因为辛医生，正如我方才所说，是个心胸开阔的人，他持的那些见解，恐怕远远超出了教区神职显贵们的境界。他宣称，牧师敢在酒馆里同汉子们对饮，单这份大胆就对教区大有好处；因为一个好的牧师，正如一个好的水手，应当知道几时算喝够了量。乡绅在这上头也总替他帮腔，于是每天傍晚，他们俩便坐在那里同渔民们有说有笑，还常常跟着哪一伙船员下到海滩，帮他们把小船推下水——这一切自然叫他们大得人心。可是每逢礼拜天晚上，他们要在议事厅（courthouse）用餐，便把整片场子让给了那位了不得的米普斯（Mipps）；前文说过，他把这个便宜占了个十足。
+这支歌他引以为傲，倒像是出自他本人手笔；渔民们听他唱这支歌，也总能乐上一阵——傍晚时分，他常到老“船”酒馆（the old Ship Inn）的店堂里去聊聊天、随和地共抽一斗烟，兴之所至便唱上一曲。因为辛医生，正如我方才所说，是个心胸开阔的人，他持的那些见解，恐怕远远超出了教区神职显贵们的境界。他宣称，牧师敢在酒馆里同汉子们对饮，单这份大胆就对教区大有好处；因为一个好的牧师，正如一个好的水手，应当知道几时算喝够了量。乡绅在这上头也总替他帮腔，于是每天傍晚，他们俩便坐在那里同渔民们有说有笑，还常常跟着哪一伙船员下到海滩，帮他们把小船推下水——这一切自然叫他们大得人心。可是每逢礼拜天晚上，他们要在议事厅（courthouse）用餐，便把整片场子让给了那位了不得的米普斯（Mipps）；前文说过，他把这个便宜占了个十足。
 
 ===Original===
 Now the ungainly little sexton had a great admirer in the person of Mrs. Waggetts, the landlady of the Ship. Her husband had been dead for a number of years, and she was ever on the lookout for another. She perceived in the person of Mipps her true lord and master. He was enterprising, he had also money of his own, for he was parish undertaker as well as sexton, and ran from his small shop in the village every trade imaginable. You could buy anything, from a bottle of pickles to a marlinspike in that dirty little store, and get a horrible anecdote thrown in with your bargain from the ready lips of the old fellow, who would continue to hammer away at an unfinished coffin as he talked to you.
@@ -128,7 +128,7 @@ Mipps adjusted the lens and looked. "The Devil!" he ejaculated.
 "Well, it looks to me," continued the parson, "it—looks—to—me—uncommonly like a King's frigate. Can't you make out her guns on the port side?"
 
 ===Chinese===
-“你说什么？”医生问。“你刚说什么来着？”原来替国王当差的一名缉私员（preventer man）正从小屋里出来，朝两人走来。
+“你说什么？”医生问。“你刚说什么来着？”原来替国王当差的一名缉私员（preventer men）正从小屋里出来，朝两人走来。
 
 “我是一点头绪也瞧不出来，”司事答道。“兴许您瞧得出来，先生？”
 
@@ -228,7 +228,7 @@ Mipps started. He hadn't seen the preventer.
 
 “怪得很的小个子，”教区牧师说。
 
-## III · The Coming of the King's Men / III · 国王的人马驾到
+## III · The Coming of the King's Men / 三　国王的人马驾到
 
 ===Original===
 Meantime the little sexton had arrived, breathless and panting, at the inn. Here he was accosted with a breezy, "Hello, Mr. Mipps, where's the Doctor?" The speaker was Denis Cobtree, the only son of the squire.
@@ -240,13 +240,13 @@ This young worthy of some eighteen summers was being prepared in the paths of le
 "What do you want?" said that good lady, issuing from the kitchen with a teapot in her hand. Tea was the luxury she indulged in.
 
 ===Chinese===
-与此同时，小个子教堂司事已经气喘吁吁地赶到了酒馆。一进门，就有人神清气爽地招呼他："喂，米普斯先生（Mr. Mipps），辛医生上哪儿去了？"说话的是丹尼斯·科布特（Denis Cobtree），乡绅的独子。
+与此同时，小个子教堂司事已经气喘吁吁地赶到了酒馆。一进门，就有人神清气爽地招呼他：“喂，米普斯先生（Mr. Mipps），辛医生上哪儿去了？”说话的是丹尼斯·科布特（Denis Cobtree），乡绅的独子。
 
 这位十八岁上下的少爷，眼下正由牧师领着在学问的路上修习，预备将来进大学；可是丹尼斯和他父亲当年一个样，对书本毫无兴致，只要辛医生一转身，他就溜出去找哪个饱经风浪的水手闲扯，或是去找伊莫金（Imogene）调调情——那是个黑发姑娘，在店里帮着老板娘做事。
 
-"刚在海堤上跟牧师说话来着，"米普斯应了一声，匆匆走进堂屋，一边高声唤瓦格茨太太（Mrs. Waggetts）。
+“刚在海堤上跟牧师说话来着，”米普斯应了一声，匆匆走进堂屋，一边高声唤瓦格茨太太（Mrs. Waggetts）。
 
-"你有什么事？"那位好太太手里端着一把茶壶，从厨房里出来问道。喝茶是她给自己留的一点儿奢侈。
+“你有什么事？”那位好太太手里端着一把茶壶，从厨房里出来问道。喝茶是她给自己留的一点儿奢侈。
 
 ===Original===
 "A word," answered the sexton, pushing her back into the kitchen and shutting the door behind him.
@@ -260,15 +260,15 @@ This young worthy of some eighteen summers was being prepared in the paths of le
 "Good!" said the sexton. "School will be closing in a minute or two, so send Imogene round there to ask Mr. Rash to step across lively as soon as he's locked up. But no"—he added thoughtfully—"I forgot: Rash is a bit struck on the girl and they'll linger on the way; send young Jerk, the potboy."
 
 ===Chinese===
-"有句话说，"司事答道，把她推回厨房，随手带上了门。
+“有句话说，”司事答道，把她推回厨房，随手带上了门。
 
-"到底出了什么事？"老板娘有些慌了。
+“到底出了什么事？”老板娘有些慌了。
 
-"现在几点了？"司事追问。
+“现在几点了？”司事追问。
 
-"差一刻四点。"瓦格茨太太答道，脸色刷地白了。
+“差一刻四点。”瓦格茨太太答道，脸色刷地白了。
 
-"好！"司事说。"学校再过一两分钟就放学了，让伊莫金跑一趟，请拉什先生（Mr. Rash）一锁上门就麻利地过来。不过——不行，"他又想了想，"我忘了：拉什对这丫头有点儿那个意思，两个人路上准得磨蹭；派跑堂的小杰尔克（Jerk）去吧。"
+“好！”司事说。“学校再过一两分钟就放学了，让伊莫金跑一趟，请拉什先生（Mr. Rash）一锁上门就麻利地过来。不过——不行，”他又想了想，“我忘了：拉什对这丫头有点儿那个意思，两个人路上准得磨蹭；派跑堂的小杰尔克（Jerk）去吧。”
 
 ===Original===
 "Jerk's at school hisself," said Mrs. Waggetts.
@@ -282,15 +282,15 @@ This young worthy of some eighteen summers was being prepared in the paths of le
 "Come, now," giggled the landlady, "not to us, Mister Mipps. Not the way we gets it."
 
 ===Chinese===
-"杰尔克自己还在上学呢。"瓦格茨太太说。
+“杰尔克自己还在上学呢。”瓦格茨太太说。
 
-"那就你去。"司事顶了回去。
+“那就你去。”司事顶了回去。
 
-"不，"老板娘支支吾吾，"没关系的，我打发丫头去；她见了拉什就腻味，我敢打包票，她绝不会在路上耽搁。趁她跑腿这工夫，我给你沏一杯好茶。"
+“不，”老板娘支支吾吾，“没关系的，我打发丫头去；她见了拉什就腻味，我敢打包票，她绝不会在路上耽搁。趁她跑腿这工夫，我给你沏一杯好茶。”
 
-"把你的茶见鬼去吧，"司事咬牙切齿地说。"瞧你喝好茶那副做派，人家还当你是位满头钻石的公爵夫人呢。要我讲多少遍才能敲进你这颗脑袋——茶是奢侈品，是专为阔佬们备下的玩意儿？你该不会不知道，如今茶叶贵得要花多大一笔钱吧！"
+“把你的茶见鬼去吧，”司事咬牙切齿地说。“瞧你喝好茶那副做派，人家还当你是位满头钻石的公爵夫人呢。要我讲多少遍才能敲进你这颗脑袋——茶是奢侈品，是专为阔佬们备下的玩意儿？你该不会不知道，如今茶叶贵得要花多大一笔钱吧！”
 
-"哎哟瞧您说的，"老板娘嘻嘻一笑，"咱们可花不着那个钱，米普斯先生。照咱们弄到茶的那个路子嘛。"
+“哎哟瞧您说的，”老板娘嘻嘻一笑，“咱们可花不着那个钱，米普斯先生。照咱们弄到茶的那个路子嘛。”
 
 ===Original===
 "I don't know what you means," snapped the wary sexton. "But I do wish as how you'd practise a-keepin' your mouth shut, for if you opens it much more that waggin' tongue of yours'll get us all the rope."
@@ -304,13 +304,13 @@ This young worthy of some eighteen summers was being prepared in the paths of le
 In the bar sat Denis Cobtree, making little progress with a Latin book that was spread open on his knee. From the other side of the counter Imogene was watching him.
 
 ===Chinese===
-"我不懂你在说什么胡话，"警觉的司事抢白道。"可我求你学一学把嘴闭严实点儿，你再这么张嘴下去，你那条摇来摆去的舌头早晚要给咱们大伙儿都套上绞索。"
+“我不懂你在说什么胡话，”警觉的司事抢白道。“可我求你学一学把嘴闭严实点儿，你再这么张嘴下去，你那条摇来摆去的舌头早晚要给咱们大伙儿都套上绞索。”
 
-"这到底是怎么了嘛？"老板娘带着哭腔说。
+“这到底是怎么了嘛？”老板娘带着哭腔说。
 
-"你到底照不照我说的办？"司事尖着嗓子嚷道。
+“你到底照不照我说的办？”司事尖着嗓子嚷道。
 
-"哦，天哪！"瓦格茨太太叫了起来，慌乱中把那把宝贝茶壶都摔了，从后门直奔学校跑去。米普斯捡起茶壶放回桌上，点起他那支短陶土烟斗，守在窗边等着。
+“哦，天哪！”瓦格茨太太叫了起来，慌乱中把那把宝贝茶壶都摔了，从后门直奔学校跑去。米普斯捡起茶壶放回桌上，点起他那支短陶土烟斗，守在窗边等着。
 
 店堂里坐着丹尼斯·科布特，膝上摊着一本拉丁文书，看了半天也没挪几行。柜台那一头，伊莫金正望着他。
 
@@ -342,17 +342,17 @@ Denis looked up from the book and laughed. "No," he said, "not very, I'm afraid;
 "About all," said the boy.
 
 ===Chinese===
-"丹尼斯先生，您念得不怎么快呀。"她说。
+“丹尼斯先生，您念得不怎么快呀。”她说。
 
-丹尼斯从书本上抬起头，笑了。"是啊，"他说，"恐怕是快不了；我不大喜欢书。"
+丹尼斯从书本上抬起头，笑了。“是啊，”他说，“恐怕是快不了；我不大喜欢书。”
 
-"那您喜欢什么？"姑娘说，光着的胳膊肘往柜台上一撑。
+“那您喜欢什么？”姑娘说，光着的胳膊肘往柜台上一撑。
 
-"哦，这可是说'你'的好机会啊！"年轻人心里想；可话不知怎么就是出不了口，末了只结结巴巴地说："哦，没喜欢什么。我倒挺喜欢马；对，喜欢骑马。"
+“哦，这可是说‘你’的好机会啊！”年轻人心里想；可话不知怎么就是出不了口，末了只结结巴巴地说：“哦，没喜欢什么。我倒挺喜欢马；对，喜欢骑马。”
 
-"就这些？"姑娘说。
+“就这些？”姑娘说。
 
-"差不多就这些。"小伙子说。
+“差不多就这些。”小伙子说。
 
 ===Original===
 "Mr. Rash, the schoolmaster, tells me that he likes riding," went on the girl mischievously; "he also likes books; he reads very fast, much faster than you do."
@@ -366,13 +366,13 @@ Denis looked up from the book and laughed. "No," he said, "not very, I'm afraid;
 But the girl only laughed, for into the bar-parlour had come Mrs. Waggetts, accompanied by the gentleman under discussion, and followed by young Jerk, the potboy.
 
 ===Chinese===
-"拉什先生，就是那位教书先生，告诉我他也喜欢骑马，"姑娘带着促狭接着说；"他还喜欢书呢；他看书快得很，比您快多啦。"
+“拉什先生，就是那位教书先生，告诉我他也喜欢骑马，”姑娘带着促狭接着说；“他还喜欢书呢；他看书快得很，比您快多啦。”
 
-"我说那绝不是拉丁文书，"小丹尼斯腾地跳起来，气得满脸通红，因为他恨那个教书先生，把此人看成可能跟他争夺姑娘芳心的对头。"还骑马呢，"他嚷道，"他那种人也配谈骑马？他连母马驹和公马驹都分不清。他骑的是一匹老掉牙的白骨瘦马，在路上颠啊颠，慢得跟沟渠里的积水一个样，还好意思管那叫骑马。把那蠢货放到马背上，不等他把脚跟扣紧，脑袋就得先到蹄子底下。那家伙还是个胆小鬼。我听说过，他抡桦条专拣小个子的学生抽。哼，那帮孩子但凡有点儿血性，早该一哄而起造他的反，绕着校舍把他踢上一圈了。"
+“我说那绝不是拉丁文书，”小丹尼斯腾地跳起来，气得满脸通红，因为他恨那个教书先生，把此人看成可能跟他争夺姑娘芳心的对头。“还骑马呢，”他嚷道，“他那种人也配谈骑马？他连母马驹和公马驹都分不清。他骑的是一匹老掉牙的白骨瘦马，在路上颠啊颠，慢得跟沟渠里的积水一个样，还好意思管那叫骑马。把那蠢货放到马背上，不等他把脚跟扣紧，脑袋就得先到蹄子底下。那家伙还是个胆小鬼。我听说过，他抡桦条专拣小个子的学生抽。哼，那帮孩子但凡有点儿血性，早该一哄而起造他的反，绕着校舍把他踢上一圈了。”
 
-"您对教书先生也太苛刻了，丹尼斯先生。"姑娘说。
+“您对教书先生也太苛刻了，丹尼斯先生。”姑娘说。
 
-"你不喜欢他，对吧？"小伙子一本正经地问。"你肯定不喜欢！"
+“你不喜欢他，对吧？”小伙子一本正经地问。“你肯定不喜欢！”
 
 可姑娘只是笑，因为瓦格茨太太已经走进店堂来了，同行的那位正是方才议论的主角，后面还跟着跑堂的小杰尔克。
 
@@ -386,13 +386,13 @@ Denis replied that he shared the schoolmaster's sorrow himself with a full heart
 "Quite right, Mr. Mipps, quite right!" retorted the schoolmaster, and then turning to Imogene, he said: "Mr. Mipps wants us at once." Denis was about to make an angry retort, but Imogene passed him and went into the kitchen, followed by Mrs. Waggetts and the sandy-haired Rash, that gentleman carefully shutting the door behind him.
 
 ===Chinese===
-杰里·杰尔克（Jerry Jerk）虽是个才十二岁的少年，却有两大过人的本钱：胆量，外加一颗炮弹似的圆脑袋。他上学至今还没尝过桦条的滋味：倒不是他不该挨打，而是实情如此——拉什先生怕他。因为有一回，先生用指关节狠磕这个小顽童的脑袋，磕得着实不轻，血一下子涌了出来——可不是从杰尔克少爷的脑袋里涌出来的，哦，不是：是从教书先生的指关节上涌出来的。小杰里见了放声大笑，还当着全班同学的面斩钉截铁地宣布，他长大要当刽子手，就为了享受亲手替教书先生拉下活门闩的那份乐子。打那以后，杰里便得了个"刽子手杰尔克"的名号；每当沙色头发的拉什先生那双淡而无光的眼睛落到他身上，教书先生眼前就会浮现出自己站在十英尺高的绞架上的模样，而那个小魔头正在他干瘦的脖颈上调试活套。
+杰里·杰尔克（Jerry Jerk）虽是个才十二岁的少年，却有两大过人的本钱：胆量，外加一颗炮弹似的圆脑袋。他上学至今还没尝过桦条的滋味：倒不是他不该挨打，而是实情如此——拉什先生怕他。因为有一回，先生用指关节狠磕这个小顽童的脑袋，磕得着实不轻，血一下子涌了出来——可不是从杰尔克少爷的脑袋里涌出来的，哦，不是：是从教书先生的指关节上涌出来的。小杰里见了放声大笑，还当着全班同学的面斩钉截铁地宣布，他长大要当刽子手，就为了享受亲手替教书先生拉下活门闩的那份乐子。打那以后，杰里便得了个“刽子手杰尔克”的名号；每当沙色头发的拉什先生那双淡而无光的眼睛落到他身上，教书先生眼前就会浮现出自己站在十英尺高的绞架上的模样，而那个小魔头正在他干瘦的脖颈上调试活套。
 
-这小无赖紧跟着教书先生的脚后跟进门，一步一踩地踩着人家的鞋跟，从渔家姑娘手里接过了柜台。拉什先生故作挖苦地说，"但愿自己没搅了一桩愉快的谈话，若是搅了，他真不知该向丹尼斯·科布特先生怎么道自己的歉。"
+这小无赖紧跟着教书先生的脚后跟进门，一步一踩地踩着人家的鞋跟，从渔家姑娘手里接过了柜台。拉什先生故作挖苦地说，“但愿自己没搅了一桩愉快的谈话，若是搅了，他真不知该向丹尼斯·科布特先生怎么道自己的歉。”
 
 丹尼斯回敬说，这份遗憾他自己也一样满心感同，不过门既然开着，他——教书先生——大可以照着进来时的速度原路出去。听了这话，小杰尔克放声狂笑，笑得在柜台后面直不起腰。就在这一刻，谈话被猝然打断：米普斯先生的脑袋从厨房门边探了出来，问他们是不是打算让他等上一整夜。
 
-"说得对，米普斯先生，说得对！"教书先生应道，随即转向伊莫金："米普斯先生要我们马上过去。"丹尼斯正要恼怒地回敬，伊莫金却已从他身边走过进了厨房，瓦格茨太太和沙色头发的拉什跟在后面，那位先生还小心翼翼地随手带上了门。
+“说得对，米普斯先生，说得对！”教书先生应道，随即转向伊莫金：“米普斯先生要我们马上过去。”丹尼斯正要恼怒地回敬，伊莫金却已从他身边走过进了厨房，瓦格茨太太和沙色头发的拉什跟在后面，那位先生还小心翼翼地随手带上了门。
 
 ===Original===
 Denis now found himself alone with young Jerk. The would-be hangman was helping himself to a thimble of rum, and politely asked the squire's son to join him; but Denis refused with a curt: "No, I don't take spirits."
@@ -406,15 +406,15 @@ Denis now found himself alone with young Jerk. The would-be hangman was helping 
 Denis laughed at his notion and crossed to the kitchen door listening. "What can they be discussing in there so solemnly?" he said, more to himself than to his companion. But Jerry Jerk tossed off the pannikin of rum, clambered on the high stool behind the bar, and leaned across the counter, fixing Denis with a glance full of meaning.
 
 ===Chinese===
-这下丹尼斯发现自己和小杰尔克单独待在一起了。这位未来的刽子手正给自己倒上一小盅朗姆酒，还客客气气地请乡绅少爷也来一份；丹尼斯一口回绝："不，我不喝烈酒。"
+这下丹尼斯发现自己和小杰尔克单独待在一起了。这位未来的刽子手正给自己倒上一小盅朗姆酒，还客客气气地请乡绅少爷也来一份；丹尼斯一口回绝：“不，我不喝烈酒。”
 
-"不喝？"十二岁的少年应道。"哦，您该喝。等我实在没精打采、犯起了郁郁症的时候——您知道，就是那种觉得自己长大多半要当被绞的人、当不成刽子手的时候——我总要给自己来上一小盅纯朗姆。朗姆酒才是不列颠人的酒，科布特先生。全国顶好的水手和顶好的刽子手，全是朗姆酒泡出来的。"
+“不喝？”十二岁的少年应道。“哦，您该喝。等我实在没精打采、犯起了郁郁症的时候——您知道，就是那种觉得自己长大多半要当被绞的人、当不成刽子手的时候——我总要给自己来上一小盅纯朗姆。朗姆酒才是不列颠人的酒，科布特先生。全国顶好的水手和顶好的刽子手，全是朗姆酒泡出来的。”
 
-"照你这么个喝法，"丹尼斯答道，"你活不到绞死那位教书先生的那一天。"
+“照你这么个喝法，”丹尼斯答道，“你活不到绞死那位教书先生的那一天。”
 
-"哦，"杰里若有所思地答道，"哦，丹尼斯先生，我要是觉得这话有几分真，我就戒了它。对，"他加重语气接着说，仿佛正在斟酌一桩无比英勇的牺牲，"对，为了绞死那个教书先生，我连朗姆酒都可以戒掉。再说了，到头来送他上路的会是绞架，可不是老米普斯那个钉棺材的。"
+“哦，”杰里若有所思地答道，“哦，丹尼斯先生，我要是觉得这话有几分真，我就戒了它。对，”他加重语气接着说，仿佛正在斟酌一桩无比英勇的牺牲，“对，为了绞死那个教书先生，我连朗姆酒都可以戒掉。再说了，到头来送他上路的会是绞架，可不是老米普斯那个钉棺材的。”
 
-丹尼斯笑他这番高论，走到厨房门口侧耳去听。"他们在里面这么郑重其事，到底在商量什么呀？"他说，与其说是对同伴讲，不如说是自言自语。杰里·杰尔克却把那一小罐朗姆酒一口干掉，爬上柜台后的高脚凳，隔着柜台探过身来，用满是深意的目光盯住丹尼斯。
+丹尼斯笑他这番高论，走到厨房门口侧耳去听。“他们在里面这么郑重其事，到底在商量什么呀？”他说，与其说是对同伴讲，不如说是自言自语。杰里·杰尔克却把那一小罐朗姆酒一口干掉，爬上柜台后的高脚凳，隔着柜台探过身来，用满是深意的目光盯住丹尼斯。
 
 ===Original===
 "Mister Cobtree," he whispered fearfully, "you are older than I am, but I feel somehow as if I can give you a point or two, because you've got sense. I'm a man of Kent, I am, and I'm going to be a hangman sooner or later, but above all I belongs to the Marsh and understands her, and them as understands the Marsh—well, the Marsh understands them, and this is what she says to them as understands her: 'Hide yourself like I do under the green, until you feels you're ready to be real mud.' I takes her advice, I do; I'm under the green, I am, but I can be patient, because I knows as how some day I'll be real dirt. You can't be real dirt all at once; so keep green till you can; and if I has to keep green for years and years, I'll get to mud one day, and that'll be the day to hang that Rash and cheat old Mipps of his body." And to encourage himself in this resolve Jerry took another thimbleful of rum.
@@ -424,11 +424,11 @@ Denis laughed at his notion and crossed to the kitchen door listening. "What can
 "Don't try to," replied the youngster, "don't try to. You'll get it in time. The Marsh'll show you. She takes her own time, but she'll get you out of the green some day and ooze you up through the sluices, and then you'll be a man of Kent, and no mistaking you."
 
 ===Chinese===
-"科布特先生，"他神神秘秘地悄声说，"您年纪比我大，可不知怎么，我觉得自己还能指点您一两句，因为您是个明白人。我是肯特（Kent）汉子，不折不扣，早晚要当上刽子手；不过顶要紧的是，我属于这片湿地，也懂得她的脾性，谁懂得湿地——湿地也就懂得谁，她对懂她的人是这样说的：'像我一样把自个儿藏在绿皮底下，等到你觉得自个儿准备好变成真正的烂泥了再说。'我就听她的话，真的；我如今就在绿皮底下待着，真的，可我耐得住性子，因为我知道，总有那么一天我会成为真正的泥土。谁也没法一下子就变成真泥土；所以先当着绿皮，能当多久当多久；就算我得绿上一年又一年，总有那么一天会烂到泥里头，那一天，就是要绞死拉什、叫老米普斯占不着他那具尸首的日子。"为了给自己这番决心打气，杰里又灌下一小盅朗姆酒。
+“科布特先生，”他神神秘秘地悄声说，“您年纪比我大，可不知怎么，我觉得自己还能指点您一两句，因为您是个明白人。我是肯特（Kent）汉子，不折不扣，早晚要当上刽子手；不过顶要紧的是，我属于这片湿地，也懂得她的脾性，谁懂得湿地——湿地也就懂得谁，她对懂她的人是这样说的：‘像我一样把自个儿藏在绿皮底下，等到你觉得自个儿准备好变成真正的烂泥了再说。’我就听她的话，真的；我如今就在绿皮底下待着，真的，可我耐得住性子，因为我知道，总有那么一天我会成为真正的泥土。谁也没法一下子就变成真泥土；所以先当着绿皮，能当多久当多久；就算我得绿上一年又一年，总有那么一天会烂到泥里头，那一天，就是要绞死拉什、叫老米普斯占不着他那具尸首的日子。”为了给自己这番决心打气，杰里又灌下一小盅朗姆酒。
 
-"恐怕我没听懂你的意思。"丹尼斯说。
+“恐怕我没听懂你的意思。”丹尼斯说。
 
-"别急着懂，"少年答道，"别急着懂。到时候你自然明白。湿地会指点你的。她有她自己的时辰，可总有一天，她会把你从绿皮里捞出来，让你顺着水闸往上渗涌，到那时你就是个地地道道的肯特汉子，谁也不会认错。"
+“别急着懂，”少年答道，“别急着懂。到时候你自然明白。湿地会指点你的。她有她自己的时辰，可总有一天，她会把你从绿皮里捞出来，让你顺着水闸往上渗涌，到那时你就是个地地道道的肯特汉子，谁也不会认错。”
 
 ===Original===
 Denis, not able to make head or tail of this effusion, laughed again, which brought Jerry Jerk with a bound over the bar.
@@ -442,11 +442,11 @@ Denis, not able to make head or tail of this effusion, laughed again, which brou
 ===Chinese===
 丹尼斯听得一头雾水，又哈哈笑起来，这一笑，杰里·杰尔克纵身一跃就越过了柜台。
 
-"你听好，科布特先生，"他凑近身来，压着嗓子嘶声说，"我喜欢您；全村我就喜欢您一个。哦，我什么也不图您的；我这是在说实话——我在心里把全村人都绞了个遍，就您一个没绞过；更要紧的是——这话我告诉了您，您也不会出去乱讲（不过话又说回来，我知道您不会）——您是全村唯一一个我*没法绞死*的人！"
+“你听好，科布特先生，”他凑近身来，压着嗓子嘶声说，“我喜欢您；全村我就喜欢您一个。哦，我什么也不图您的；我这是在说实话——我在心里把全村人都绞了个遍，就您一个没绞过；更要紧的是——这话我告诉了您，您也不会出去乱讲（不过话又说回来，我知道您不会）——您是全村唯一一个我*没法绞死*的人！”
 
-"你到底是个什么意思？"乡绅的儿子说。
+“你到底是个什么意思？”乡绅的儿子说。
 
-"就是我说的，"小顽童答道，"一个字不多，一个字不少，再想从我嘴里掏话是没有的了，只有这一句：你听！你听见里头那位司事在咕咕哝哝吗？他咕哝的是什么呢？啊，你不知道，我也不知道（起码说不十分准），可有一个知道的。过来，"他领着丹尼斯走到后窗跟前，指着窗外的罗姆尼湿地（Romney Marsh）。"她知道，那片湿地知道。这地方的一切她全知道，她身上的每一处地方她也全知道。嗐，为了知道她所知道的一切，这世上我已有的和将有的东西，我全都可以舍出去，全都舍——只除了那教书先生的脖子——因为她什么都知道，科布特先生，什么都知道，她真的知道。家家户户都有絮语和咕哝在进行，外面每一条沟渠里也都是这些声音，一模一样的声音在流着。您自己站到沟渠当中就能听见，科布特先生。您试试。可是，哦，丹尼斯先生"——他一把攥住他的胳膊，像在恳求——"夜里可千万别去琢磨那些沟渠。那时候她不说了，她不说了；她做——那时候她只管做。咕哝和絮语嘀咕过什么，她就照着做什么；夜里的湿地就是*死*。这道理是我自个儿发现的，"他不无得意地找补一句。"你知道我是怎么发现的吗？"
+“就是我说的，”小顽童答道，“一个字不多，一个字不少，再想从我嘴里掏话是没有的了，只有这一句：你听！你听见里头那位司事在咕咕哝哝吗？他咕哝的是什么呢？啊，你不知道，我也不知道（起码说不十分准），可有一个知道的。过来，”他领着丹尼斯走到后窗跟前，指着窗外的罗姆尼湿地（Romney Marsh）。“她知道，那片湿地知道。这地方的一切她全知道，她身上的每一处地方她也全知道。嗐，为了知道她所知道的一切，这世上我已有的和将有的东西，我全都可以舍出去，全都舍——只除了那教书先生的脖子——因为她什么都知道，科布特先生，什么都知道，她真的知道。家家户户都有絮语和咕哝在进行，外面每一条沟渠里也都是这些声音，一模一样的声音在流着。您自己站到沟渠当中就能听见，科布特先生。您试试。可是，哦，丹尼斯先生”——他一把攥住他的胳膊，像在恳求——“夜里可千万别去琢磨那些沟渠。那时候她不说了，她不说了；她做——那时候她只管做。咕哝和絮语嘀咕过什么，她就照着做什么；夜里的湿地就是*死*。这道理是我自个儿发现的，”他不无得意地找补一句。“你知道我是怎么发现的吗？”
 
 ===Original===
 "How?" queried Denis.
@@ -456,13 +456,13 @@ Denis, not able to make head or tail of this effusion, laughed again, which brou
 Just then a most infernal noise arose from the front of the inn, and before Denis had disengaged himself from the earnest clutches of his guardian angel, and before the murmurs of Mr. Mipps had ceased in the kitchen, the bar was swarming with seamen—sailors—rough mahogany men with pigtails and brass rings, smelling of tar and, much to the admiration of Jerk, reeking of rum, filling the room with their jostling, spitting, and laughing, and their calls on the potboy to serve 'em with drink. But their entrance was so sudden, their appearance so startling, and their behaviour so alarming, that the young hangman was for the moment off his guard, for there he stood open-mouthed and awestruck, watching the giants help themselves freely from the great barrels. To Denis they had come with no less surprise. He had seen preventer men before; he had many friends among the fishermen, but these were real sailors, men-o'-war, who had lived through a hundred sea-fights, and seen hellfire on the high seas—real sailors, King's men. Yes, the King's men had come to Dymchurch.
 
 ===Chinese===
-"怎么发现的？"丹尼斯问。
+“怎么发现的？”丹尼斯问。
 
-"白天到她身上去，慢慢听惯她说的话；就这么回事；也只有这一个法子。"
+“白天到她身上去，慢慢听惯她说的话；就这么回事；也只有这一个法子。”
 
 正在这时，酒馆前头腾起一阵地狱也似的喧嚣，不等丹尼斯从他那守护天使的热切掌握里挣脱出来，也不等米普斯先生在厨房里的咕哝停下来，店堂里已经涌满了海员——水兵——一个个脸膛红如红木的粗汉，梳着辫子，戴着铜环，浑身一股柏油味，还透着冲鼻的朗姆酒气，看得杰尔克好生佩服；他们挤挤撞撞、啐唾沫、哄笑，吆喝着叫小厮上酒，闹得满屋子乱哄哄。可他们来得太突然，模样太骇人，行止太惊心，小刽子手一时竟失了方寸，张着嘴呆立在那儿，一脸敬畏地望着这些巨汉从大酒桶里随意自斟自饮。在丹尼斯看来，他们来得同样出乎意外。缉私员他从前也见过；打渔人里他有的是朋友，可眼前这些是真正的水兵，是军舰上的人，身经百战，在远海见识过地狱之火——真正的水兵，国王的人马（King's men）。是啊，国王的人马开进迪姆彻奇（Dymchurch）来了。
 
-## IV. The Captain / IV　上校
+## IV. The Captain / 四　上校
 
 ===Original===
 Just as suddenly as the pandemonium had begun, just so suddenly did it cease, for there strode through the door a short, thickset man, with a bull neck and a red face, a regular rough fighting dog, who, by his dress and the extraordinary effect he produced upon the men, Denis and Jerk at once knew to be an officer.
@@ -474,7 +474,7 @@ Just as suddenly as the pandemonium had begun, just so suddenly did it cease, fo
 ===Chinese===
 这场大乱来得突然，散得也同样突然：只见门口大步跨进一个矮墩墩的汉子，公牛似的粗脖颈，红彤彤一张脸，活脱脱一条好斗的猛犬。单看他那身行头，再看他一进门就把这群水手镇得服服帖帖的气势，丹尼斯（Denis）和杰尔克（Jerk）立刻断定，这是位军官。
 
-“水手长（bo'sun），”他瓮声瓮气地朝一个水手吩咐，“一刻钟后吹哨，把弟兄们集合到酒馆外头，宿营摊派的事我来料理。这会儿先叫他们把酒钱付清，一个子儿也不许赊。喂，小家伙！”他一把揪住小杰尔克的耳朵喝道，“你要是这儿的跑堂小厮，就赶紧绕到柜台后头干你的活去。”杰尔克心里已经把他咒上了绞架，无奈耳朵疼得钻心，只好乖乖照办。
+“水手长（Bo'sun），”他瓮声瓮气地朝一个水手吩咐，“一刻钟后吹哨，把弟兄们集合到酒馆外头，宿营摊派的事我来料理。这会儿先叫他们把酒钱付清，一个子儿也不许赊。喂，小家伙！”他一把揪住小杰尔克的耳朵喝道，“你要是这儿的跑堂小厮，就赶紧绕到柜台后头干你的活去。”杰尔克心里已经把他咒上了绞架，无奈耳朵疼得钻心，只好乖乖照办。
 
 “那么，先生，”军官又转向丹尼斯，“这个连法律都撇下的烂窝子里，可有谁能用国王的标准英语答我的话？”
 
@@ -680,7 +680,7 @@ The captain was becoming insulting, so Denis took great pains to hold his temper
 
 “小伙子，你给我记住了，”上校说，“'45 那场乱子（一七四五年的詹姆斯党起事）过去还不算久。我是来找走私贩的，不是来找保王党的，不过后者的人头至今还悬着赏格，所以你肚里存着什么见解，最好自己收着。”
 
-“您当真是来找走私贩的，”丹尼斯把他的威吓全不放在眼里，“那您得先下一番功夫讨好我父亲，因为本地司法归他执掌。这片湿地有自己的法度，先生；只怕到时候您会不痛快地发现，‘湿地斯科特人的平定者’¹可是位了不起的大人物。”
+“您当真是来找走私贩的，”丹尼斯把他的威吓全不放在眼里，“那您得先下一番功夫讨好我父亲，因为本地司法归他执掌。这片湿地有自己的法度，先生；只怕到时候您会不痛快地发现，‘湿地税平准官’¹可是位了不起的大人物。”
 
 ===Original===
 "I hold my commission from the King's Admiralty, and that's enough for me," laughed the captain, "and for Marshmen, too, as you'll find."
@@ -896,7 +896,7 @@ I hope so indeed, thought Hangman Jerk, and I hopes it’ll be a-fixing the noos
 
 但愿果真如此，刽子手杰尔克心里念叨，我还盼着到头来由我亲手把绞索套上你那公牛脖子呢。不过他把这念头咽进了肚里，因为他忽然记起，这位上校闹着玩起来有时未免狠过了头，不合他的口味；于是他只好眼睁睁看着水手们扛起行李卷，排成一行，末了浩浩荡荡开出老“船”酒馆，上校押在后头。
 
-## VI. Doctor Syn Takes Cold / VI　辛医生着了凉
+## VI. Doctor Syn Takes Cold / 六　辛医生着了凉
 
 ===Original===
 You can imagine that the coming of the King’s men caused some stir in Dymchurch; for after leaving the Ship Inn they were marched round the village and drawn up in front of the courthouse. Here they waited while the captain knocked upon the front door and asked for the squire.
@@ -1084,7 +1084,7 @@ But the cleric’s eyes were fixed on the men carrying the barrel, who were pass
 
 “是啊。今晚真冷。”医生答道。“哎呀，我说，我的牙都打起颤来了。”
 
-## VII. Clegg the Buccaneer / VII　海盗克莱格
+## VII. Clegg the Buccaneer / 七　海盗克莱格
 
 ===Original===
 There was one man who knew Romney Marsh as well as the squire. This was Sennacherib Pepper, and, what’s more, he knew the Marsh by night as well as by day, for he was the visiting physician to the Marsh farms, and his work called him to patients sometimes at night. He had seen curious things upon the Marsh from his own account, hinting darkly about the witches and devils that rode on fiery steeds through the mists. The villagers, of course, believed his yarns, but the squire pooh-poohed them, and, as it was well known that Sennacherib Pepper was a hard drinker, some people put his stories down to the effects of wine. But although he gave no credence to his tales, Sir Antony rather enjoyed the physician, and he was a frequent visitor to the courthouse. He had prevailed upon him to stay to supper this very night, introducing him to the captain as his dear friend Sennacherib Pepper, the worst master of physics and the most atrocious liar on Romney Marsh, for although Sennacherib was a very touchy old customer and was ever on the brink of losing his temper, Sir Antony could never resist a joke at his expense.
@@ -1242,7 +1242,7 @@ There was a pause, and the gentlemen looked at him with grave faces. Presently t
 
 “我拿他当追踪的活宝贝使，”上校答道，“你们知道，这类杂种混血儿——南海种种坏血脉掺和出来的货色——有的天生就有追踪的奇能。这个无赖鼻子一嗅便能嗅出一扇活板门、一处藏身窟，那份本事简直邪门。这一趟趟追查走私的差事，他对我可算无价之宝。想来这宅子里头，总不会有那类玩意儿吧？”
 
-“偏偏这壁炉角上就有一道暗梯，通到一个神父藏身洞（priest’s hole），任你怎么猜也猜不着，”乡绅答道，“不但如此，我赌一枚基尼金币，谁也找不出它来。”
+“偏偏这壁炉角上就有一道暗梯，通到一个神父藏身洞（priest’s hole），任你怎么猜也猜不着，”乡绅答道，“不但如此，我赌一枚几尼金币（guinea），谁也找不出它来。”
 
 ===Original===
 “I’ll lay you ten to one that the mulatto will; aye, and within a quarter of an hour!”
@@ -1404,7 +1404,7 @@ But at that instant the butler opened the door, and Job Mallet shuffled into the
 
 “留神魔鬼！”教区牧师握着手笑道。
 
-“他们才得留神我呢，先生，”西拿基立说着攥紧他那根粗手杖。晚饭的聚会就此散了：乡绅掌灯送的上校回房；辛医生回牧师宅；西拿基立·佩珀则独自上路，徒步穿过那片群魔盘踞的湿地。
+“他们才得留神我呢，先生，”西拿基立说着攥紧他那根粗手杖。晚饭的聚会就此散了：乡绅掌灯送上校回房；辛医生回牧师宅；西拿基立·佩珀则独自上路，徒步穿过那片群魔盘踞的湿地。
 
 ===Original===
 The window of the captain’s room looked out upon the courtyard; he could see nothing of the sea, nothing of the Marsh. Now, as these were the two things he intended to see—aye, and on that very night—he waited patiently till the house was still; for he considered that there was more truth in Sennacherib Pepper’s stories than the squire allowed. Indeed, it was more than likely that the squire disallowed them for reasons of his own. This he determined to find out. So half an hour after the squire had bade him goodnight he softly crossed the room to open the door.
@@ -1422,7 +1422,7 @@ But the door was locked on the outside!
 Now Jerry lived with his grandparents, and they were always early to bed. Indeed, by ten o’clock they were both snoring loudly, while Jerry would be tucked up in the little attic dreaming of the gallows and hanging Mr. Rash. Jerry was troubled a good deal by dreams; but upon this particular night they were more than usually violent; whether owing to the great excitement caused by the coming of the King’s men, or due to the extra doses of rum that the youngster had indulged in, who can say. He dreamt that he was out on the Marsh chasing the schoolmaster: that was all very well, quite a pleasant dream to young Jerk and not at all a nightmare, but unfortunately there were things chasing Jerry as well, and the nearer he seemed to get to the flying schoolmaster the nearer got the things behind him. There was no doubt at all in the dreamer’s mind as to what they were, for they were the Marsh devils that he had heard about from infancy, the very demon riders that old Sennacherib Pepper was credited with having seen. He glanced over his shoulder and saw them pounding after him, grim riders on most ghastly steeds. The noise of the hoofs got nearer and nearer, and run as he would, he felt that he would never reach the schoolmaster before he himself was caught by the demons. Then in the dream the schoolmaster turned round, and Jerk with a scream saw that what he had been chasing was no longer the schoolmaster but the devil himself. So there he was between the demon riders and the very old gentleman that Doctor Syn preached about on Sundays. Now, although Jerry was no coward, he was not quite proof against such a shock as this, so he just uttered the most appalling scream and fell into a ditch that had suddenly appeared before him. The fall into the ditch was very hard, so hard, indeed, that the sleeper awoke to find that he was sitting on the floor with the bedclothes on top of him. But he was still uncertain whether or no he was awake, for although he rubbed his eyes exceedingly hard he could still hear the pounding hoofs of the demon horses, and they were coming nearer. He rubbed his eyes again, twisted his fingers into his ears, and listened. Yes, there was really no mistaking it, there were horses coming along the road before the house, and he was certain in his mind that they were the phantoms of his dream. So he went to the casement and looked out. Prepared for a surprise he certainly was, but not such a terrible one as he got. Along the road at a gallop went a score or so of horsemen: that they were not of this world was very easy to see, for there was moonlight shining from their faces and from the faces of the horses as well.
 
 ===Chinese===
-杰里·杰尔克（Jerry Jerk）跟祖父母住在一起，老两口素来睡得早。不到十点钟，两个人便已鼾声如雷，而杰里则裹在被窝里，躺在小阁楼上，梦见绞架，梦见把拉什先生（Mr. Rash）吊上去。杰里平日就常被梦搅得不得安宁；偏偏这一夜，梦境格外凶暴：是因为国王的人马驾到惹得人过度兴奋，还是因为这小子多贪了几盅朗姆酒，谁也说不清。他梦见自己跑在湿地上，追赶学堂先生：这本是再好不过的事，对小杰尔克来说简直是场美梦，全无梦魇的影子；可惜偏偏也有东西在追杰里，他离那个飞逃的学堂先生仿佛越近，身后的东西也就逼得越近。那是什么，做梦人心里一清二楚：正是他自幼便听人说起的湿地魔鬼，正是老西拿基立·佩珀（Sennacherib Pepper）据称亲眼撞见过的那些魔骑。他回头一瞥，只见它们正砰砰地追来——阴沉的骑手，骑着狰狞到极点的坐骑。蹄声越来越近，他跑得再快，也只觉得自己怎么也追不上学堂先生，就要先叫恶鬼逮住。接着，梦里那个学堂先生转过身来，杰尔克尖叫一声，看清自己一路追赶的根本不是学堂先生，而是魔王本尊。就这样，他前有恶魔骑手，后有辛医生（Doctor Syn）礼拜日布道时讲到的那位“老绅士”，进退不得。杰里虽算不得胆小鬼，这样的惊吓却实在扛不住，于是他发出一声骇人的尖叫，栽进了面前突然出现的一道沟渠。这一跤摔得着实够重，重得竟把睡梦里的孩子摔醒了——他发现自己正坐在地板上，被单褥子罩了满头。可他仍旧拿不准自己是醒是睡，因为尽管把眼睛使劲揉了又揉，那魔马沉重的蹄声依旧敲在耳边，而且越来越近。他又揉揉眼睛，把手指塞进耳朵，凝神细听。没错，千真万确——房前的大路上当真有马蹄声驰来，他心里认定，那正是梦里的幽灵。于是他走到窗前，朝外张望。说他有心理准备会撞见怪事，那是有的；可实际撞见的，远比他预备的还要骇人。只见大路上约有二十来个骑手疾驰而过：一眼便知他们绝非人间之物，因为月光竟从他们的脸上映照出来，连马脸上也是一样。
+杰里·杰尔克跟祖父母住在一起，老两口素来睡得早。不到十点钟，两个人便已鼾声如雷，而杰里则裹在被窝里，躺在小阁楼上，梦见绞架，梦见把拉什先生（Mr. Rash）吊上去。杰里平日就常被梦搅得不得安宁；偏偏这一夜，梦境格外凶暴：是因为国王的人马驾到惹得人过度兴奋，还是因为这小子多贪了几盅朗姆酒，谁也说不清。他梦见自己跑在湿地上，追赶学堂先生：这本是再好不过的事，对小杰尔克来说简直是场美梦，全无梦魇的影子；可惜偏偏也有东西在追杰里，他离那个飞逃的学堂先生仿佛越近，身后的东西也就逼得越近。那是什么，做梦人心里一清二楚：正是他自幼便听人说起的湿地魔鬼，正是老西拿基立·佩珀（Sennacherib Pepper）据称亲眼撞见过的那些魔骑。他回头一瞥，只见它们正砰砰地追来——阴沉的骑手，骑着狰狞到极点的坐骑。蹄声越来越近，他跑得再快，也只觉得自己怎么也追不上学堂先生，就要先叫恶鬼逮住。接着，梦里那个学堂先生转过身来，杰尔克尖叫一声，看清自己一路追赶的根本不是学堂先生，而是魔王本尊。就这样，他前有恶魔骑手，后有辛医生（Doctor Syn）礼拜日布道时讲到的那位“老绅士”，进退不得。杰里虽算不得胆小鬼，这样的惊吓却实在扛不住，于是他发出一声骇人的尖叫，栽进了面前突然出现的一道沟渠。这一跤摔得着实够重，重得竟把睡梦里的孩子摔醒了——他发现自己正坐在地板上，被单褥子罩了满头。可他仍旧拿不准自己是醒是睡，因为尽管把眼睛使劲揉了又揉，那魔马沉重的蹄声依旧敲在耳边，而且越来越近。他又揉揉眼睛，把手指塞进耳朵，凝神细听。没错，千真万确——房前的大路上当真有马蹄声驰来，他心里认定，那正是梦里的幽灵。于是他走到窗前，朝外张望。说他有心理准备会撞见怪事，那是有的；可实际撞见的，远比他预备的还要骇人。只见大路上约有二十来个骑手疾驰而过：一眼便知他们绝非人间之物，因为月光竟从他们的脸上映照出来，连马脸上也是一样。
 
 ===Original===
 The riders were fantastically dressed in black, and wore queer tall hats the like of which Jerry had only seen in ghost books. They were fine riders, too, for they seemed to the terrified boy actually to grow out of their horses. Jerry noticed, too, that there were long streamers of black flying from the harness. The curious light that shone upon the riders made it possible for Jerry to see their faces, which were entirely diabolical, for one and all were laughing as they rode. They were going at a good pace, so that as soon as they appeared, just so sudden did they go, and although Jerk opened the casement and hung out of the window, the mist had entirely swallowed the riders up, although he could still hear the distant noise of their horses. It sounded as if one of them was coming back. Yes, he was sure of it! So he very quickly shut the window again. The clatter of hoofs got louder, and presently Jerk, through the pane, caught sight of a rider trotting out of the mist. Now there seemed something familiar about this figure and the peculiar jogging of the steed; but the rider was well under the window before Jerk discovered that this was no demon, but the hated schoolmaster. What was he doing riding out at this hour, thought the youngster? Was he in league with the spirits of the Marsh, and could he pass through them without being scared? For there was no other turning along the road, and the schoolmaster, although very repulsive to behold, was not looking in any way concerned; so Jerry came to the rapid conclusion that his deadly enemy was in some way or other connected with that mysterious band of horse. “So,” he thought, “if he’s up to mischief, I must find out what that mischief is, and if it’s a hanging business, all the better.” So quickly and silently Jerk pulled on his breeches and coat, and with his boots in his hand crept out upon the stairs. Everything was very still, and the creaks and cracks of the old oak were horrible, and then his grandfather did snore so very loud, and once just as he was entering the kitchen he heard his grandmother cry out: “Jerry, come here!” That nearly made him jump out of his skin, but he heard immediately afterward her wheezing snore mingled with those of her better half, so he concluded that she had only cried out in her sleep. In the kitchen he put on his boots, and just as he was opening the back door he heard the tall clock in the front room striking eleven. He left the door on the latch and, climbing through a hedge, struck out across the Marsh. He knew well enough that by running he could pick up the road again so as to be ahead of the rider; but it was difficult going at night, and by the time he had scrambled through the hedge again he saw the schoolmaster passing round at the back of Mipps’s shop. There was still a light burning in the front window, and after tying up his bony horse the schoolmaster entered the shop. “What’s he wanting at a coffin shop at this hour?” thought Jerk. “I wish he was ordering his own, I do!” And with this uncharitable thought he crept along the road and approached the house. A coffin shop isn’t a pleasant thing to behold at night. Rows of coffin planks leaned up against the provision shelves, for Mipps supplied the village with bread and small eatables. A half-finished coffin reposed on trestles in the centre of the floor, and around the room hung every conceivable article that had to do with coffins. The atmosphere of coffins spread over everything in the store, and whether young Jerk looked at the bottles of preserves on this shelf or the loaves of dark bread on that, to him they meant but one thing: Death! And he was quite satisfied that anyone bold enough to eat of the food in that grisly shop well deserved to be knocked up solid in one of Mipps’s boxes.
@@ -1488,7 +1488,7 @@ Mipps got up and ran to the door, crying out for Rash, and at the same time the 
 “Come, come, what sort of thing?” demanded the vicar.
 
 ===Chinese===
-“您要是见着我见的那玩意儿，先生，您也得这副脸相。它就立在我头顶上，直勾勾往下盯着我，黄得跟一枚基尼金币似的。”
+“您要是见着我见的那玩意儿，先生，您也得这副脸相。它就立在我头顶上，直勾勾往下盯着我，黄得跟一枚几尼金币似的。”
 
 “什么东西？”教士问。
 
@@ -1523,7 +1523,6 @@ Although Mr. Rash was a very black-looking figure, there was something small and
 When they got about a mile from the village Mr. Rash quickened his pace; Jerry quickened his accordingly, but Sennacherib Pepper, who had no object in doing so, did not quicken his. Once the schoolmaster stopped dead, and the young hangman only just pulled up in time, so near was he; and once again the silver thing came out of the pocket, but this time Mr. Rash looked at it before thrusting it back again. Then he began to run.
 
 ===Chinese===
-
 出了村子半英里路，拉什先生（Mr. Rash）始终缀在西拿基立·佩珀（Sennacherib Pepper）身后老远的地方，而杰尔克（Jerk）则又远远跟在学堂先生后头。这是个怪异的夜。万物都鲜明得出奇，不是极黑，便是极亮：触目所及的草是黑草，脚下跨过的路是白路；满天星光明亮，山峦似的乌云却黑沉沉的；大沟渠水闸的闸沿漆黑如墨，渠水和薄薄的淤泥却泛着银钢般的颜色，映照着天光。西拿基立·佩珀是前方一道黑影；学堂先生是一道更黑的影子；至于杰尔克——唉，他瞧不见自己；他倒挺希望自己能瞧见，也好有个伴儿。
 
 拉什先生虽然整个人黑黢黢的，却总有个又小又丑的物件，不时捉住沟渠水里映出的那点银钢色的光。那是什么？杰里琢磨不透。那是拉什先生手里攥着的什么东西，他一遍又一遍把它掏出来，又塞回大衣口袋里去。可这位年轻的冒险家光是不叫自己被发现，就已自顾不暇，否则他本可以看出个究竟，从而救下西拿基立的性命。
@@ -1545,7 +1544,6 @@ Sennacherib stopped. Jerk drew himself down among the rushes in the dyke and cre
 Just then there was the sound of horses galloping in the distance, Jerk could hear it distinctly.
 
 ===Chinese===
-
 “是您吗，佩珀医生（Doctor Pepper）？”他扬声喊道。
 
 这可就怪了，杰尔克心想，学堂先生总该知道自己追的是谁才是，那先前怎么不吭声呢？
@@ -1571,7 +1569,6 @@ Just then there was the sound of horses galloping in the distance, Jerk could he
 Indeed it seemed to Jerk that uncertainty was the whole attitude of the schoolmaster. He seemed to be listening to the distant noise of galloping and answering old Sennacherib at random. Perhaps the physician also noticed something in his manner, for he looked at him pretty straight and said:
 
 ===Chinese===
-
 “您找我有什么事？”大夫问。
 
 “是牧师打发我来请您，先生，”学堂先生答道。“他要您立刻就去，教区里有人快不行了。”
@@ -1597,7 +1594,6 @@ No doubt old Pepper would have pulled the schoolmaster up with a good round turn
 At full gallop across the Marsh were going a score or so of horsemen, lit by a light that shone from their faces and from the heads of their mad horses. Jerk could see Rash shaking as if with the ague, but for some reason he pretended not to see the hideous sight.
 
 ===Chinese===
-
 “我也不觉得是塔普索尔太太，我今天还见过她呢，她快活得像只蟋蟀。”
 
 “她犯病了，先生，就是这么档子事。”学堂先生含含糊糊地答道。
@@ -1623,7 +1619,6 @@ At full gallop across the Marsh were going a score or so of horsemen, lit by a l
 “What in hell’s name are you trying to scare me for?” cursed the trembling Rash. “Don’t I tell you I see nothing? Ain’t that enough for you?”
 
 ===Chinese===
-
 “你一个劲儿瞧什么呢，”他说，“我可是什么都没瞧见。”
 
 “那儿，瞧那儿！”老佩珀尖声叫道，“那儿准有什么东西，你不会看不见的！”
@@ -1643,7 +1638,6 @@ At full gallop across the Marsh were going a score or so of horsemen, lit by a l
 The sudden horror of the thing was too much even for the callous Jerk, for his senses failed him and he slid back into the dyke among the rushes, and when he came to himself the first shreds of dawn were rising over Romney Marsh.
 
 ===Chinese===
-
 “那上帝饶恕我吧！”可怜的西拿基立喊道，“我看得见它们，你却看不见；我的灵魂定是出了岔子。”
 
 “那就愿上帝发发慈悲吧！”这话不知怎么地从学堂先生咬紧的牙缝里挤了出来。那点银钢色的寒光从他大衣口袋里蹿出；正当西拿基立抬手指着那些骑手的当儿，他已被人凶狠地朝腋下连捅了两刀。他惨叫一声，扑倒在地；学堂先生整个人都散了架，四肢发颤，牙齿咯咯打战，弯下腰去，把刀飞快地扎进路边泥土里生着的一簇矮草，直没至柄，算是把刀擦干净了。
@@ -1694,7 +1688,7 @@ This man wanted by the crown for the murder of Sennacherib Pepper, Doctor of Phy
 						Captain of his Majesty’s Navy, and Coast Agent and Commissioner, Courthouse, Dymchurch.
 
 ===Chinese===
-凡直接促成缉获下述人犯者，无论一人或多人，一律赏给一百基尼金币。其为黑白混血儿，水手。白发；黄脸；哑巴；无耳；身高六英尺；最后露面时着皇家海军厨子制服。颈上挂鲨鱼牙一串。右前臂刺有绞架纹样；左腕刺有凤头鹦鹉；胸口以两色刺青绘有一艘满帆双桅船。
+凡直接促成缉获下述人犯者，无论一人或多人，一律赏给一百几尼金币。其为黑白混血儿，水手。白发；黄脸；哑巴；无耳；身高六英尺；最后露面时着皇家海军厨子制服。颈上挂鲨鱼牙一串。右前臂刺有绞架纹样；左腕刺有凤头鹦鹉；胸口以两色刺青绘有一艘满帆双桅船。
 
 王室缉拿此人，因其谋害医学博士、罗姆尼湿地大夫西拿基立·佩珀。
 
@@ -1702,7 +1696,7 @@ This man wanted by the crown for the murder of Sennacherib Pepper, Doctor of Phy
 
 **安东尼·科布特**，
 
-						“湿地斯科特人的平定者”，迪姆彻奇议事厅，
+						“湿地税平准官”，迪姆彻奇议事厅，
 
 						以及
 
@@ -1901,10 +1895,9 @@ Up the old stairway to the courtroom Jerk followed the captain, wondering why he
 The procedure of the inquiry was evidently biding the captain’s presence, for as soon as he had taken his seat at the high table the squire rose and in a few well-chosen words announced the inquiry to be set and open. The captain seemed to have forgotten the presence of Jerk, who was left standing in the doorway surveying the august company. There was an attorney-at-law and a doctor of medicine from Hythe, an attorney from Romney and a doctor from Romney. At the high table these four gentlemen sat facing the squire, who was in the centre, with Doctor Syn upon his right. On his left was the chair just occupied by the captain, and on fixed oak benches round the room sat the leading lights of Dymchurch: the head preventive officer, three or four well-to-do farmers, two owners of fishing luggers, Denis Cobtree, Mrs. Waggetts, and the schoolmaster, besides two or three other villagers. Nobody took much notice of Jerk when he came in, for all eyes were on the captain, but Doctor Syn not only took notice but the trouble to point out an empty space on one of the benches.
 
 ===Chinese===
-
 杰尔克（Jerk）跟着上校，一路登上通往法庭的那道古旧楼梯，心里直犯嘀咕：叫自己来做什么？上校对昨夜的事知道多少？万一被问起话来，辛医生（Doctor Syn）又会教他说什么才好？这些难题，够小杰里那口嫩牙好好嗑上一阵的了。他因此有几分发怵，可总的说来，眼见有热闹可瞧，他心里乐得很。
 
-查讯的程序显然一直在恭候上校大驾：他刚在上首长桌落座，乡绅便站起身来，用几句措辞得体的话，宣布查讯就此设立、正式开庭。上校似乎把杰尔克忘了个干净，任他杵在门口，打量着满堂威严的人物。这里有海斯（Hythe）来的一位执业律师、一位内科大夫，还有罗姆尼（Romney）来的一位律师和一位大夫。四位先生在上首长桌对面坐成一排，正对着乡绅；乡绅居中，辛医生坐在他右手；他左手便是上校方才坐过的那把椅子。屋子四壁下摆着一圈固定的橡木长凳，迪姆彻奇的头面人物齐聚其上：首席缉私员、三四位家境殷实的农场主、两位单桅渔帆船的船主，还有丹尼斯·科布特（Denis Cobtree）、瓦格茨太太（Mrs. Waggetts）和学堂先生，另添两三个别的村人。杰尔克进来时，谁也没怎么留意他，因为满堂的眼睛都盯着上校；唯独辛医生不但留意到了，还不辞劳烦地指点他，说长凳上有一块空位。
+查讯的程序显然一直在恭候上校大驾：他刚在上首长桌落座，乡绅便站起身来，用几句措辞得体的话，宣布查讯就此设立、正式开庭。上校似乎把杰尔克忘了个干净，任他杵在门口，打量着满堂威严的人物。这里有海斯（Hythe）来的一位执业律师、一位内科大夫，还有罗姆尼（Romney）来的一位律师和一位大夫。四位先生在上首长桌对面坐成一排，正对着乡绅；乡绅居中，辛医生坐在他右手；他左手便是上校刚刚坐下的那把椅子。屋子四壁下摆着一圈固定的橡木长凳，迪姆彻奇的头面人物齐聚其上：首席缉私员、三四位家境殷实的农场主、两位斜帆渔船的船主，还有丹尼斯·科布特（Denis Cobtree）、瓦格茨太太（Mrs. Waggetts）和学堂先生，另添两三个别的村人。杰尔克进来时，谁也没怎么留意他，因为满堂的眼睛都盯着上校；唯独辛医生不但留意到了，还不辞劳烦地指点他，说长凳上有一块空位。
 
 ===Original===
 
@@ -1915,7 +1908,6 @@ The procedure of the inquiry was evidently biding the captain’s presence, for 
 The captain signed to one of the two sailors who were guarding the door of the adjoining room, and he accordingly summoned the undertaker, who with an eye to business was measuring the corpse. Jerk caught a glimpse of this as the door opened, and of the form of Sennacherib Pepper lying on a table. The undertaker, with a footrule in his hands, took his place on one of the benches. Mipps’s entrance seemed to revive the tragedy of the whole business, for there was a pause pending the squire’s opening speech; but the captain was the first to speak. He arose and to the astonishment of everybody took up and lit a pipe which had been lying upon the table in front of him.
 
 ===Chinese===
-
 “奉召出席这次查讯的，人都到齐了么？”上校环视满堂，问道。
 
 “只差米普斯（Mipps）先生一位，”乡绅一面答，一面翻着面前的名单，“等你这会儿工夫，他抽空到隔壁验看遗体去了。”
@@ -1933,7 +1925,6 @@ The captain thought a moment and added: “If the party or parties who committed
 “You should know that better than we do,” returned the squire hotly, “for that the murderer was under your employment is fairly obvious.”
 
 ===Chinese===
-
 “安东尼·科布特爵士（Sir Antony Cobtree），各位先生，”他说道，嗓门是那副粗哑洪亮的水手嗓门；一面不慌不忙地透过长长的陶土烟管吸着烟，再从抿紧的嘴里连珠般齐射回去，一蓬蓬蓝色的战云滚滚掠过桌面，“我们今天聚在这里，是要商议西拿基立·佩珀医生惨死的事——他昨夜在罗姆尼湿地上横遭暴亡；这件事，安东尼·科布特爵士方才已经说过，说得比我这辈子能办到的都好。这查讯的章程怎么立，我留给律师们去张罗，那是他们的本行；可趁他们还没忙起来，我心里憋着几句话，不能不说，也一定要说。我这人没有巧舌如簧的本事；在同僚中间，我顶着个名声，是这一行里最不识时务的家伙；可我还有另一个名声：好斗。真打起来，就是一场硬仗——一场明来明往、当面锣对面鼓的硬仗。所以，我要说的这些话，只怕会把这屋子里上自安东尼·科布特爵士、下至在座每一位先生，统统得罪个遍。我不擅长使心计；方才说了，我打仗讲究公开；心里一想事——唉，就憋不住，哪怕得罪人，也要直统统地说出来。那么，话就在这儿了：这桩事，我看不上眼——这桩佩珀医生的案子——”上校说到这里顿了顿，把一大团烟慢慢滚过整间屋子。
 
 乡绅趁着这停顿开口道：“上校，倘若不过是这么回事，得了吧——我们中间又有哪个喜欢呢？”
@@ -1953,7 +1944,6 @@ The captain thought a moment and added: “If the party or parties who committed
 The squire nodded his head roughly and sat silent, while the rest of the company waited for the captain to continue, which he presently did, still pulling vigorously at his long clay pipe.
 
 ===Chinese===
-
 “你说的是那个黑白混血水手，”上校说，“头一条，我认为你把那张公告贴上教堂大门之前，本该先征得我的准许。在那黑白混血儿缉拿到案、接受讯问之前，我不承认你有权——也不承认任何人有权——把凶手这罪名烙在他身上。”
 
 “先生，你方才亲口说过，情愿把律师的营生留给律师去办，”乡绅嚷道，“那就请便吧。还请你记着：只要罗姆尼湿地这一方辖地还由我做主，就容不得海军部的人在这儿指手画脚——不错，先生，上自海军大臣（First Lord），下至无名小卒，一概如此。”
@@ -1973,7 +1963,6 @@ The squire was on edge with irritation.
 “Next, I don’t like the people here, leaving Doctor Syn out of it—for he’s a parson and I never could make head or tail of parsons. I say that, from the squire down, you’re none of you swimming the surface. Sir Antony Cobtree went to great pains to lavishly entertain me yesterday, in order that he might politely imprison me last night. I enjoy good entertainment and the conversation of witty, clever men, but not at the price of a locked door.”
 
 ===Chinese===
-
 “还有一样我不喜欢的，”他接着说，“就是迪姆彻奇这地方本身。它背后那片湿地，我不喜欢；那道又平又敞的海岸线，我也不喜欢。这地方表面上清白得太过分，照我看就有鬼；我又不是个讲策略的人，所以我不喜欢它。”
 
 乡绅心里的火气已经按捺不住。
@@ -1993,7 +1982,6 @@ The squire was on edge with irritation.
 “The door was locked, and well you know it, sir,” cried the captain, suddenly turning on the squire, “for half an hour after I had climbed back through the window—to be exact, at half-past four—I heard stealthy feet come along the passage and unlock it, by which I know that for a period of the night you wanted to make sure of me inside my room, and when on inquiring from your servants I discover that I am the first guest who has ever slept in that particular room, and that the furniture was put into it for the occasion from one of the spare rooms, I begin to see your wisdom, for that room contained no view of the high road, no view of the Marsh or sea.”
 
 ===Chinese===
-
 “我不明白你在说些什么！”乡绅嚷道，气得脸色铁青。
 
 “您不明白吗，先生？”科利尔上校（Captain Collyer）回敬道，“哼，我明白得很：从您顶楼窗口攀着常春藤溜下来的时候，我可是冒着摔断脖子的险。”
@@ -2011,7 +1999,6 @@ The squire was on edge with irritation.
 You can imagine that a speech of so staggering a nature had a strange effect upon the company. So sudden was it, so ferocious, so uncalled for, that nearly a minute elapsed before anyone moved. At last the squire rose, speaking quietly but in that clear voice that everybody in Dymchurch knew so well and respected:
 
 ===Chinese===
-
 “嗬！先生，敢质疑我的待客之道，您是头一个。莫非您还指望我把自己的房间腾出来给您安顿不成？”
 
 “压根儿没有那个意思，”上校答道，“可我指望的是别人跟我明来明往打交道。我的牢骚到此为止。下面这句话，请各位记牢：昨夜我在湿地上瞧见的东西，足够让刽子手杰克·凯奇（Jack Ketch，旧时英国刽子手的通称）忙活上一个来钟头。诸位先生，我这是在警告你们。从这片海岸经我的手送上巡回法庭的，你们不是头一批，也不会是末一批。我正告你们，在座每一个人：我很快就要动手了。你们那一套湿地魔鬼、魔骑的故事，吓不倒我。我自会把他们从窝里掏出来，瞧瞧大白日头底下他们是什么嘴脸。我背后有人手，个个信得过，也都是能打硬仗的角色。倘若你们那些魔骑当真不是阳世间的，那自然伤不着我们的好钢刀；可倘若他们不过是几个耍弄装神弄鬼的把戏、吓唬湿地傻瓜的凡人，那么我撂给他们的话便是：要是他们乐意让英国弯刀在肚肠里开花，那就随他们接着耍那些作践可怜佩珀的把戏——保管连本带利，原样讨回一顿‘胡椒’（原文 Pepper 一语双关：既是死者之名，亦指一顿痛惩），被咒下地狱去；反正等着他们的，不是杰克·凯奇，便是冷冰冰的钢刀，别无其他。”上校就这样把战书掷向满堂，随即将烟斗搁回桌上，坐了下来。
@@ -2025,8 +2012,7 @@ You can imagine that a speech of so staggering a nature had a strange effect upo
 A storm of applause greeted the squire as he sat down, but it was checked by Doctor Syn, who again reminded the assemblage of the sad event that had brought them to the courthouse and begged them out of respect for the dead gentleman in the next room to abstain from any further acclamation.
 
 ===Chinese===
-
-“诸位先生，辛医生责备我们不该斗气拌嘴，说得极是明白——他向来如此；诚如他所言，此时此地，均不相宜。我在罗姆尼湿地这方水土上住了这许多年，遭人当面羞辱，这是头一遭。我倒庆幸这场羞辱是当着我迪姆彻奇的朋友和佃户们的面来的：他们深知我的为人，自会在心里还我一个公道，断不会让一个外乡人的刻薄不公之词，哪怕在一霎之间撼动他们的心——而我待那位外乡人，已是竭尽绵薄，东道之谊、朋友之礼，一样不缺。不过话说回来，我也须最坦白地承认：霍华德·科利尔（Howard Collyer）上校给我的这场羞辱，倒确是明来明往的。要替他说句公道话，我得说，海军部挑选替他们当眼线的人，挑了个坏人选；我说‘坏’，当然是指挑了个‘不对路’的人。我知道这位上校是个勇敢的水手，也是个好水手。当年在圣劳伦斯河（St. Lawrence River）口，他把法国战舰‘金狮号’（Golden Lion）结结实实痛揍了一顿——揍得漂亮，只是不识时务——这一仗恰巧画出科利尔是副什么脾性；倘若海军部当初留他继续统带‘抵抗号’（Resistance），我们同那可恶的法国人早就开战了。如今我倒要称赞海军部几句：他们真是些善观风色的水手兼外交家，剥掉他一个‘指挥权’，手段着实精明。如今，就算我把该给魔鬼的那份公道给了他，可我还要当着你们大家的面对他说：他今天早晨在这里放出的这番话，愚蠢，可笑，而且荒谬绝伦。这位上校那影影绰绰、含沙射影的指控，无论按我私人的体面，还是按我公开的身份，都不值得我来作答。方才已经说过，我是此地的大法官；只要‘湿地斯科特人的平定者’（Leveller of Marsh Scotts，旧时裁定湿地讼案的荣衔）这一至为荣耀的职分还在我身上一日，我便一日拒绝理会任何血口喷人的影射。倘若哪一天我自认确已被人以像样的凭据指控犯了什么目无王法的罪行，那么，为了我这职分的尊严，也为了罗姆尼湿地的公共福祉，我自当视引退为义不容辞。可我全无此意。因为如今分明摆着一桩我义不容辞的天职：替我可怜的朋友西拿基立·佩珀昭雪冤屈，报此血仇；为了这桩天职，科利尔上校的种种说法，我只当是琐碎无礼的废话，一扫而过。这座议事厅里的诸位先生都是地地道道的湿地汉子，你们个个都比我更了解我自己。哪一天你们觉得我不配做你们的裁判官了，我自会告退——在那之前，绝不。”
+“诸位先生，辛医生责备我们不该斗气拌嘴，说得极是明白——他向来如此；诚如他所言，此时此地，均不相宜。我在罗姆尼湿地这方水土上住了这许多年，遭人当面羞辱，这是头一遭。我倒庆幸这场羞辱是当着我迪姆彻奇的朋友和佃户们的面来的：他们深知我的为人，自会在心里还我一个公道，断不会让一个外乡人的刻薄不公之词，哪怕在一霎之间撼动他们的心——而我待那位外乡人，已是竭尽绵薄，东道之谊、朋友之礼，一样不缺。不过话说回来，我也须最坦白地承认：霍华德·科利尔（Howard Collyer）上校给我的这场羞辱，倒确是明来明往的。要替他说句公道话，我得说，海军部挑选替他们当眼线的人，挑了个坏人选；我说‘坏’，当然是指挑了个‘不对路’的人。我知道这位上校是个勇敢的水手，也是个好水手。当年在圣劳伦斯河（St. Lawrence River）口，他把法国战舰‘金狮号’（Golden Lion）结结实实痛揍了一顿——揍得漂亮，只是不识时务——这一仗恰巧画出科利尔是副什么脾性；倘若海军部当初留他继续统带‘抵抗号’（Resistance），我们同那可恶的法国人早就开战了。如今我倒要称赞海军部几句：他们真是些善观风色的水手兼外交家，剥掉他一个‘指挥权’，手段着实精明。如今，就算我把该给魔鬼的那份公道给了他，可我还要当着你们大家的面对他说：他今天早晨在这里放出的这番话，愚蠢，可笑，而且荒谬绝伦。这位上校那影影绰绰、含沙射影的指控，无论按我私人的体面，还是按我公开的身份，都不值得我来作答。方才已经说过，我是此地的大法官；只要‘湿地税平准官’（Leveller of Marsh Scotts，旧时湿地大法官的荣衔）这一至为荣耀的职分还在我身上一日，我便一日拒绝理会任何血口喷人的影射。倘若哪一天我自认确已被人以像样的凭据指控犯了什么目无王法的罪行，那么，为了我这职分的尊严，也为了罗姆尼湿地的公共福祉，我自当视引退为义不容辞。可我全无此意。因为如今分明摆着一桩我义不容辞的天职：替我可怜的朋友西拿基立·佩珀昭雪冤屈，报此血仇；为了这桩天职，科利尔上校的种种说法，我只当是琐碎无礼的废话，一扫而过。这座议事厅里的诸位先生都是地地道道的湿地汉子，你们个个都比我更了解我自己。哪一天你们觉得我不配做你们的裁判官了，我自会告退——在那之前，绝不。”
 
 乡绅落座，满堂喝彩骤起，声如骤雨；辛医生却把它按了下去。他再度提请众人记起把他们召到这议事厅里来的那桩哀事，恳请大家体念隔壁那位死者的体面，按下掌声，勿再喝彩。
 
@@ -2234,7 +2220,7 @@ Now to make conversation Jerry was bold enough to interrupt this song by inquiri
 
 “这句浅显，也在理，”杰尔克说，“可‘死人的牙齿在瓶里’那句，我就瞧不出什么道理了。”
 
-“那句再明白没有了，”医生说着，就着那只黑瓶子本身结结实实灌了一大口；“写下那段词儿，还是英格兰当年当道的年月。他一弯刀砍下个黑鬼的脑袋，只因那无赖偷偷摸摸喝了他的上等朗姆酒；那黑畜生断气的当儿一惊，竟一口咬穿了瓶颈的玻璃。”
+“那句再明白没有了，”医生说着，就着那只黑瓶子本身结结实实灌了一大口；“写下那段词儿，还是当年海盗英格兰（England）横行的年月。他一弯刀砍下个黑鬼的脑袋，只因那无赖偷偷摸摸喝了他的上等朗姆酒；那黑畜生断气的当儿一惊，竟一口咬穿了瓶颈的玻璃。”
 
 ===Original===
 “Did you see it, sir?” asked Jerk, carried away by the tale.
@@ -2284,7 +2270,7 @@ Now to make conversation Jerry was bold enough to interrupt this song by inquiri
 
 “谢什么？”
 
-“谢你把嘴闭严。在我开口对你说明白之前，昨夜的事你什么都别再记起——就是解释给你听，你也听不懂。你要明白，杰里小老弟，你还年幼得很，可若说机灵，‘机灵’二字就是给你写照的，错不了。你又机灵又亮堂——亮得就像那位海军上校外套上的纽扣——亮得就像造币厂里才铸出来的一千枚崭新基尼金币——你就是这么个人，一错不了！”
+“谢你把嘴闭严。在我开口对你说明白之前，昨夜的事你什么都别再记起——就是解释给你听，你也听不懂。你要明白，杰里小老弟，你还年幼得很，可若说机灵，‘机灵’二字就是给你写照的，错不了。你又机灵又亮堂——亮得就像那位海军上校外套上的纽扣——亮得就像造币厂里才铸出来的一千枚崭新几尼金币——你就是这么个人，一错不了！”
 
 ===Original===
 “I hope so,” replied Jerk, stepping out of the front door. “I thinks I am!”
@@ -2452,7 +2438,7 @@ The sexton scratched his head. “Well, I’m cursed!” he said.
 ===Chinese===
 “什么尺寸？”他说。
 
-“自然是又大又结实，吊得住一个大活人，还得算上往土里埋一英尺上下的木料。”
+“自然是又大又结实，吊得住一个大活人，还得算上往土里埋一两英尺的木料。”
 
 司事挠了挠头皮。“真是见了鬼！”他说。
 
@@ -2670,7 +2656,7 @@ The girl’s hand went involuntarily to her bosom, where the note in question wa
 ===Chinese===
 姑娘的手不由自主地按向怀口，那张字条正稳稳地藏在里面。她回答得清脆爽利：“不行，拉什先生，你无权看。”
 
-“有权便有势，小姐，你往后自会明白。我看，咱们如今可以谈条件了。我要你跟我一块儿上牧师宅去；辛医生（Doctor Syn）就在那儿，我有话要当着你我两人说。”
+“有权便有势，小姐，你往后自会明白。我看，咱们如今可以谈条件了。我要你跟我一块儿上牧师宅去；辛医生（Doctor Syn）就在那儿，我有话要当着你们两人的面说。”
 
 “那就走吧。”伊莫金说着，想从他身边绕过去。
 
@@ -2752,7 +2738,7 @@ The schoolmaster recoiled, trying to look as if the stinging blow had not hurt, 
 
 “你不敢，你这胆小鬼，因为那样一来，你也会把自己一块儿送上绞架。”
 
-“王室的证词会把我保得平平妥妥。”
+“给国王作证会把我保得平平妥妥。”
 
 ===Original===
 “So you’re determined to turn it, are you?”
@@ -2888,13 +2874,10 @@ The Doctor was now kneeling on the floor straight up. He had a black bottle in h
 这会儿，医生直挺挺地跪在地板上。他手里拿着一只黑瓶子；正是那天他请杰尔克喝过的那只朗姆酒瓶。他似乎认得伊莫金，因为她进屋时他笑了；他一边笑，一边慢慢举起瓶子，把里面的酒原汁原浆、不兑一滴水地倒进自己颤动不止的喉咙。接着，他看见了学堂先生。他的上嘴唇抽搐起来，蜷曲着向上掀翻，露出白白的上牙；下嘴唇向下扯开，露出下牙，白得发亮，在瓶颈底下闪闪生光。咔的一声脆响，跟着是一阵急促的咯吱碎裂声。上校倒抽了一口气，因为辛医生竟把玻璃瓶颈一口咬穿，攥住了瓶子的断口。他慢慢地把一条腿从跪姿里抽出，伸向身前；又慢慢把另一只脚像一根绷紧的弹簧似的拄在身后。拉什先生吓得魂飞魄散，蹦起来退到墙边，割破的嘴唇还在往下渗血；姑娘伊莫金却一动不动地站着，蜡烛高举过头。辛已摆好了扑击的架势。拉什等着被他扑住；屋子里再没有一样东西在动，只有学堂先生嘴唇上缓缓沁出的血——衬着那灰白瘦削的长下巴，红得刺眼——还有打那位神职人员嘴里垂下的一缕口涎，血珠和玻璃碴子在其中闪闪发亮。除此之外，一切纹丝不动，或许只有那摇曳烛光洒下的亮光是个例外，它把两个怪人的影子投在粉墙上舞动。就在这时，辛嘶的一声扑了出去，抡着瓶子，朝面前那张白脸狠狠砸下，砸出一声令人作呕的碎裂巨响。拉什栽倒了，不省人事，血和碎玻璃糊住了双眼。这时辛放声大笑，扯开嗓子唱了起来：
 
 “这一杯，敬那走过跳板的脚板，
-					
 
 					哟嗬！为那死人的扼喉。
-					
 
 					再一杯，敬那水柜里漂着的浮尸，
-					
 
 					还有那死人的牙齿，留在瓶中。”
 
@@ -2918,13 +2901,10 @@ And with diabolical glee he leaped again, and landed with both feet upon the vic
 他一面唱，一面手舞足蹈，把那张不省人事的脸踩在脚下；接着他又唱起来，用那支万古不变的老调子，吼出一些新词：
 
 “一磅铅砂绑在他的脚上，
-					
 
 					一块破帆权当裹尸的衣裳；
-					
 
-					扑通一声可怕，抛出舷外去喂鲨鱼，
-					
+					扑通一声骇人，抛下海去喂鲨鱼，
 
 					拉什先生就此一命呜呼。”
 
@@ -2949,14 +2929,12 @@ Taking the prostrate body, he lifted it on to its feet and leered into its face;
 这工夫，姑娘始终站着没动。她像一尊石像似的立在那里，蜡烛高举过顶；那可怕的神职人员却唱个不停：词是新的，仍旧是那支老调子的翻版，他在自己那阵失控疯狂的旋风中心，又吼又尖叫：
 
 “凡没叫外面的鲨鱼撕碎的残骸，
-					
 
 					都会踏着奔流的潮水，重新站起身来。”
 
 他抓起那具倒在地上的尸身，把它扶立起来，凑着脸狎邪地端详；随后一撒手，看着它扑通栽倒，瘫作一堆。
 
 “它一个劲儿温柔地鞠着躬，诧异地四下张望，
-					
 
 					看那些小螃蟹，正从它的眼窝里爬出，慌慌张张。”
 
@@ -3054,7 +3032,7 @@ Then the dream got more confused than ever. There was a lonely reef in the coral
 ===Chinese===
 “那头黄皮畜生该不是在盯克莱格（Clegg）的木匠吧？好啊，那就我去，今晚犯不上咱俩都出动。”
 
-接着，那梦变得比先前越发乱作一团。珊瑚海里有座孤零零的暗礁，礁上立着一个怪影，在一声声呼喊。上校仿佛正在一条驶离暗礁的船上，而那身影始终在不停地呼喊。甲板上聚着全船的水手，正在威逼两个人。其中一个是他熟识的身影——那身影出了他的梦，他也不常见到——他那个小个子同伴也是一样；而那声音依旧在呼喊不止。水手们推出一个出面的：是个华人，大伙给他起了个绰号——皮特（Pete）。皮特讪讪地上前，结结巴巴地对那个熟识的身影——他称他“船长”——进言，求他掉转船头，回去搭救那在暗礁上呼喊的孤零零的人影。皮特的进言分明是白费，因为他转身要退回伙伴中间时，那几个熟识身影当中个子最高的一个伸出手去，一把抓住了那个黄皮肤的人——他身上还穿着厨子那身单薄衣裳——拿一柄索针——那是熟识身影的小个子同伴递过去的——砸断了他光着的脊梁。随后，全船水手奉命把尸首抛下海去，不然就叫他们同样下场。他们照办了，鲨鱼团团围住大船，牙齿咬得咯咯作响。接着，风仿佛从暗礁那头吹了过来，那熟识的身影命水手们爬上桅去张帆。水手们闷声服从了；那声音仍从暗礁上传来，一声淡似一声；风却越刮越紧，船长和他的大副催水手们往上爬，越催越急。
+接着，那梦变得比先前越发乱作一团。珊瑚海里有座孤零零的暗礁，礁上立着一个怪影，在一声声呼喊。上校仿佛正在一条驶离暗礁的船上，而那身影始终在不停地呼喊。甲板上聚着全船的水手，正在威逼两个人。其中一个是他熟识的身影——那身影出了他的梦，他也不常见到——他那个小个子同伴也是一样；而那声音依旧在呼喊不止。水手们推出一个出面的：是个华人，大伙给他起了个绰号——皮特（Pete）。皮特讪讪地上前，结结巴巴地对那个熟识的身影——他称他“船长”——进言，求他掉转船头，回去搭救那在暗礁上呼喊的孤零零的人影。皮特的进言分明是白费，因为他转身要退回伙伴中间时，那两个熟识身影当中个子更高的一个伸出手去，一把抓住了那个黄皮肤的人——他身上还穿着厨子那身单薄衣裳——拿一柄穿索铁锥——那是熟识身影的小个子同伴递过去的——砸断了他光着的脊梁。随后，全船水手奉命把尸首抛下海去，不然就叫他们同样下场。他们照办了，鲨鱼团团围住大船，牙齿咬得咯咯作响。接着，风仿佛从暗礁那头吹了过来，那熟识的身影命水手们爬上桅去张帆。水手们闷声服从了；那声音仍从暗礁上传来，一声淡似一声；风却越刮越紧，船长和他的大副催水手们往上爬，越催越急。
 
 ===Original===
 “Get up aloft there, you dogs! Get up! Get up! Get up!”
@@ -3066,7 +3044,7 @@ Then the sail was pulled from his face, the wind blew through his hair, and he s
 ===Chinese===
 “都给我上去，上桅顶上去，你们这些狗东西！上去！上去！上去！”
 
-随后，那熟识的身影瞧见了做梦的人（虽说做梦的人连自己此刻还在做梦与否，也都不敢肯定），便大步走到他跟前，命他上桅去；他不肯，那人便揪住他的胳膊，硬把他拖了上去。做梦的人只觉头晕目眩，帆布呼呼地抽打在他脸上，他心想自己怕是撒了手，那滋味跟他头一回上桅顶时一模一样；他哀求那熟识的身影放他下去，那声音却一个劲儿地吼：“上去！上去！上去！”
+随后，那熟识的身影瞧见了做梦的人（虽说做梦的人连自己此刻还在做梦与否，也都不敢肯定），便大步走到他跟前，命他上桅去；他不肯，那人便揪住他的胳膊，硬把他拖了上去。做梦的人只觉头晕目眩，帆布呼呼地抽打在他脸上，他心想自己怕是要松手了，那滋味跟他头一回上桅顶时一模一样；他哀求那熟识的身影放他下去，那声音却一个劲儿地吼：“上去！上去！上去！”
 
 随后，那面帆从他脸上扯开了，风灌进他的头发，他猛地坐起身，一把抓住一根支索——其实原来是根床柱——任那面帆坠落到下面的甲板上，那甲板其实是滑落到地板上的被褥；而那声音还在喊：“起来！起来！”这当口，他认出了那张熟识的面孔、那副熟识的身形——是辛医生——他身旁还站着他的同伴，司事米普斯。
 
@@ -3200,7 +3178,7 @@ The captain strode across to the broken window, threw it open, and unbolted the 
 
 厨房空无一人，于是上校推开起居室的门；因为窗板紧闭，屋里黑得很。
 
-上科大步跨到那扇破窗跟前，把窗子推开，又拔去窗板的插销；窗板向后荡开，天光涌了进来。在窗子对面的屋角里，躺着那两个奉命留下与水手长（bo’sun）一同守夜的水手。两人都被捆了手脚、堵了嘴，其中一个还在动弹。上校用折刀割断他的绳索，那家伙才算缓过神来。
+上校大步跨到那扇破窗跟前，把窗子推开，又拔去窗板的插销；窗板向后荡开，天光涌了进来。在窗子对面的屋角里，躺着那两个奉命留下与水手长（bo’sun）一同守夜的水手。两人都被捆了手脚、堵了嘴，其中一个还在动弹。上校用折刀割断他的绳索，那家伙才算缓过神来。
 
 “这是怎么回事，伙计？”上校说。
 
@@ -3392,7 +3370,7 @@ So Jerry watched them as they breakfasted in the sanded parlour of the Ship, kee
 Presently the captain turned to him and inquired whether he had breakfasted. Jerry replied that he certainly had had a snack or two, but that broiled fish always did go down very pleasant with bread and butter and fresh milk, and accepted with alacrity the invitation from the captain to bring a chair and help himself.
 
 ===Chinese===
-用饭的当儿，杰里·杰尔克（Jerry Jerk）把这两个男人细细打量了一番。上校的神情阴沉，一脸的不痛快；他心里翻来覆去掂量的，尽是他力不能解的事情——那些事压根儿超出了他的见识。辛医生（Doctor Syn）却正相反，显得极乐意谈论这些桩桩件件的怪事；只是在他那有趣、文雅、从容的谈吐底下，闷燃着一种无名的恐惧，时不时腾起一团火热的怒焰——怒的是上校在设法缉拿那个神秘的黑白混血儿（mulatto）一事上显然按兵不动。不过他从不把话说过头，从不说过一句他的乖巧抹不平的话；说实在的，他煞费苦心不与上校争执，不像乡绅那样；因为上校那副粗鲁的外表底下，分明有一根敏感的神经——他不肯想法子去同乡绅重修旧好，便是一个明证。
+用饭的当儿，杰里·杰尔克把这两个男人细细打量了一番。上校的神情阴沉，一脸的不痛快；他心里翻来覆去掂量的，尽是他力不能解的事情——那些事压根儿超出了他的见识。辛医生（Doctor Syn）却正相反，显得极乐意谈论这些桩桩件件的怪事；只是在他那有趣、文雅、从容的谈吐底下，闷燃着一种无名的恐惧，时不时腾起一团火热的怒焰——怒的是上校在设法缉拿那个神秘的黑白混血儿（mulatto）一事上显然按兵不动。不过他从不把话说过头，从不说过一句他的乖巧抹不平的话；说实在的，他煞费苦心不与上校争执，不像乡绅那样；因为上校那副粗鲁的外表底下，分明有一根敏感的神经——他不肯想法子去同乡绅重修旧好，便是一个明证。
 
 于是，杰里便一面看着他俩在“船”酒馆（the Ship）那间撒沙的客厅里用早餐，一面使出浑身解数赖在屋里，生怕给打发出去。
 
@@ -3696,7 +3674,7 @@ Then the captain sat down in the armchair and laughed till the tears rolled down
 ===Chinese===
 “您知道？”杰尔克大叫，惊得目瞪口呆，“那准是辛医生告诉您的，因为我可是一个字都没漏过。”
 
-“这事我全知道，我的孩子，因为我就躲在同您一条沟渠里。好了，听着，照我对你这几面的观察，我想你这人靠得住。咱们就照那位牧师的书上撕下一页来，照样画葫芦。咱们要探出他的秘密。咱们要把这片该死的湿地上的全部秘密，都翻个底朝天。至于当药剂师嘛，嘿，赌个咒，当就当。他既然话说到这份上，咱们就领他这个话头。”
+“这事我全知道，我的孩子，因为我就躲在同你一条沟渠里。好了，听着，照我对你这几面的观察，我想你这人靠得住。咱们就照那位牧师的书上撕下一页来，照样画葫芦。咱们要探出他的秘密。咱们要把这片该死的湿地上的全部秘密，都翻个底朝天。至于当药剂师嘛，嘿，赌个咒，当就当。他既然话说到这份上，咱们就领他这个话头。”
 
 “当药剂师，长官？”杰里问，这下他比先前愈发糊涂了。
 
@@ -3733,7 +3711,6 @@ And thrusting the precious guinea bit into his pocket, Jerk again vigorously att
 “Certainly not, Jerry, my boy,” replied that lady affably.
 
 ===Chinese===
-
 “说起结实的娃儿，喏，眼前就有一个，”瓦格茨（Waggetts）太太领着司事米普斯（Mipps）走进那间铺沙的客厅时说道。“还真能吃；要长膘，没有比吃更灵的了，米普斯先生，你说是不是？不过，唉，依我看，你身上那点肥膘压根儿不值一提，因为要说谁像法老梦里那几头瘦牛，那头一个就得数你。”
 
 “叫我瘦下来的是苦活儿，瓦格茨太太，”那个阴恻恻的司事答道；“苦活儿，外加费心盘算；这两样沾上一点，对咱们这儿的杰里小哥，也决没有坏处。”
@@ -3753,7 +3730,6 @@ And thrusting the precious guinea bit into his pocket, Jerk again vigorously att
 “Aye, that I will,” cried young Jerk; “and when I’m a hangman I ain’t a-goin’ to forget my old friend. I’ll come along from the town every Sunday, I will, and we’ll go and hear Parson Syn preach just the same as we does now, and Mister Mipps will show us into the pew, and everybody will turn round and stare at us and say: ‘Why, there goes Hangman Jerk!’ Then we’ll come back and have a bite of supper together, that is providing I don’t have to sup with the squire at the courthouse.”
 
 ===Chinese===
-
 “那就好，”杰尔克说，接着又转向司事，补了一句：“至于盘算嘛，司事先生，您怎么知道我就不会盘算？有的人光顾着自己的盘算，只怕就腾不出工夫来，瞧瞧别人都在干些什么了。我的盘算多着呢，多着呢。白天我琢磨它们，真的，夜里做梦还梦见它们呢。”
 
 “我还瞧出来了，这些盘算叫你得了一手少见的本事——消受瓦格茨太太的吃食，”司事干巴巴地说。
@@ -3773,7 +3749,6 @@ And thrusting the precious guinea bit into his pocket, Jerk again vigorously att
 “That’s so,” said Mrs. Waggetts, enthusiastically backing the sexton up. “And don’t you forget that he owns a bit of land on the Marsh, and so he’s a Marshman proper.”
 
 ===Chinese===
-
 “那可保不齐，”米普斯插了一句。
 
 “还有，吃完夜宵，我就讲给你们听：这礼拜里我见过什么骇人的场面，干过什么可怕的勾当；我告诉你，司事米普斯要想拿怪谈跟我打平手，可着实不易呢。”
@@ -3793,10 +3768,9 @@ And thrusting the precious guinea bit into his pocket, Jerk again vigorously att
 “I will listen most certainly,” replied Jerk, “so soon as Mister Mipps gets on with it. I’m all agog to listen, but there’s no use in listenin’ afore he begins, is there now?”
 
 ===Chinese===
-
 “这个我没忘，”米普斯说；“我一向见着那几位说了算的人物，就把刽子手杰尔克的近况报给他们听，让他们明白：论年纪，他固然还是个孩子；论行事，却全然不是孩子了。于是他们也都同意我的看法，瓦格茨太太：不让他享有湿地汉子的全部特权，于理不公。我敢打包票，杰尔克决不会干出配不上那些特权、叫我丢脸的事来。”
 
-“司事先生，等我明白了那特权究竟是什么，兴许我还真就做不到呢。”
+“司事先生，等我明白了那特权究竟是什么，兴许还真不会叫您丢脸呢。”
 
 “你听着，我就讲给你，”司事答道。“好好听着，杰里，”瓦格茨太太又添了一句，“米普斯先生眼下要说的话，多半就要成全你这个人了。”
 
@@ -3811,12 +3785,11 @@ And thrusting the precious guinea bit into his pocket, Jerk again vigorously att
 “Never, never!” said the sexton with conviction. “But mind you,” he went on, “you has advantages wot I never had. I had to learn all the tricks o’ my trade, and I had to buy my experience. There was no kind friend to teach me my tricks o’ trade, no benevolent old cove wot ’ud pay for my experience. No, I had to buy and learn for myself, but, my stars and garters! afore they’d done with me I had ’em all scared o’ me. Even England hisself didn’t a-relish my tantrums; and when I was in a regular blinder, why, I solemnly believes he was scared froze o’ me. There was only one man my superior in all the time I sailed them golden seas, and that man was Clegg hisself. I served on his ship, you know, Jerk. I was carpenter, master carpenter, mind you, to Clegg hisself﻿—to no less a man than Clegg. And on Clegg’s own ship it were, too. She was called the *Imogene*. I never knew why she was called so. It sounds a high fiddaddley sort o’ name for a pirate ship, but then Clegg was a regular gentleman in his tastes. Why, I remember him sittin’ so peaceful on the roundhouse roof one day a-readin’ of Virgil﻿—and not in the vulgar tongue, neither. He was a-readin’ it in the foreign language wot it was first wrote in, so he told me. And you couldn’t somehow get hold o’ the fact that that benign-lookin’ cove wot was sittin’ there so peaceful a-readin’ learned books had maybe half an hour before strung up a mutineer to the yardarms or made some wealthy fat merchant walk the dirty plank. No, he was a rummun, and no mistake, was that damned old pirate Clegg. But I’d pull my forelock, supposing I had one, all day long to old Clegg, even were I the Archbishop of Canterbury and he only an out-at-heel seadog. Now with England it was different, as I told you, though I’ll own he could beat the devil hisself for blasphemy when he was put out. But I wasn’t afraid o’ him; he was one you could size up like. But Clegg﻿—oh, he was different. Show me the man wot could size up Clegg, and I’d make him Leveller of Romney Marsh, aye, King of England, supposin’ I had the power. There was only one man wot I ever seed wot made Clegg turn a hair, and that was a rascally Cuban priest, but then he had devil powers, he had. Ugh!” And the sexton relapsed into silence. His listeners watched him, and, watching, they saw him shiver. What old scene of horror was flashing before that curious little man’s mind’s eye? Ah, who could tell? No living body, for the crew of the *Imogene* had all died violent deaths one after another in different lands, and since Clegg was hanged at Rye, why, Mipps was the only veteran left of that historical ship of crime, the *Imogene*.
 
 ===Chinese===
-
 “杰里，”司事说，“你这孩子呀，正合我这副心肠。你真该活在我年少的那年头，像我一样出海去，混到我当年混的那帮‘有意思的人物’中间。是啊，他们真是有意思，也真是亡命。他们粗野——粗野得没边儿；可他们赏我的那些拳脚，我一点儿也不记恨。嗐，正是那些拳脚把我锤炼成了个男子汉，小杰尔克。我告诉你，杰里少爷，那些海上冒险家坏是真坏——坏透了，我的老天——没错，什么亡命的海盗、真正的匪徒，诸如此类，一应俱全——可再坏，他们也干了件好事：他们把我锤炼成了男子汉，杰里。若不是那帮凶神恶煞发善心敲掉了我满脑袋的荒唐念头，我压根儿成不了如今这号人物。”
 
 “哦？您还真成不了？”杰里说。
 
-“万万成不了，万万成不了！”司事深信不疑地说。“不过你听着……你有的那些好条件，我从前可没有。我这一行的种种门道，全得自己学；我的经验，全得自己掏钱买。没有哪位好心肠的朋友来教我行里的门道，也没有哪位乐善好施的老爷肯替我的经验付账。没有，我只好自己买、自己学；可是，我的老天老爷！等他们把我磨炼完，我已叫他们个个怕我。连英格兰（England）本人都消受不起我的牛脾气；我一闹到性起、大发雷霆，说真的，我怕是把他吓得魂儿都冻住了。我在那片黄金海域上闯荡的那些年，只有一个人在我之上，那人便是克莱格（Clegg）本人。我在他船上当过差，你知道的，杰尔克。我当的是木匠——货真价实的大木匠，你听清楚——侍候的正是克莱格本人——是克莱格那样顶天的大人物。而且上的还是克莱格自己的船。那船叫作‘伊莫金号’（Imogene）。叫这个名字的缘故，我始终没弄明白。做海盗船的名字，听着倒花里胡哨、文绉绉的；不过话说回来，克莱格这个人，论趣味十足是位正牌绅士。嗐，我记得有一天，他安安静静坐在船尾楼顶上读维吉尔（Virgil）——还不是用大白话读的。他是照那部书当初写就的外国文字读的，这是他亲口告诉我的。你简直没法叫自己相信：那个坐在那里安安静静读学问书的慈眉善目的家伙，兴许半个钟头之前，才把一个叛变的水手吊上帆桁，或是逼着哪个脑满肠肥的富商去走那脏兮兮的跳板。不错，那个该死的老海盗克莱格，实实在在是个怪人，半点不假。可我情愿一天到晚给老克莱格扯额发行礼——假如我还有额发可扯的话——哪怕我是坎特伯雷大主教，他不过是一条磨穿鞋跟的老海狗，我也情愿。至于英格兰么，就像我方才说的，那就另是一回事了；虽说我承认，他发起性来，骂起亵渎神明的话，连魔王本人也得甘拜下风。可我不怕他；他是那种你掂量得透的人物。可克莱格——哦，他可不同。谁能掂量得透克莱格，就指给我看；只要我有那个权柄，我就封他做罗姆尼湿地的平定者，甚至做英格兰的王。我平生只见过一个人，叫克莱格心里发过毛，那是个奸诈的古巴神父；不过他有邪魔的本事，他有。呃！”说罢，司事又沉入了沉默。听的人都望着他；望着望着，只见他浑身一哆嗦。是怎样一幕陈年的恐怖光景，正闪过这个古怪小个子人物的心眼？啊，谁说得上来？活人里没有谁能说；因为伊莫金号的船员们，后来在异国他乡一个接一个死于非命；而克莱格在拉伊（Rye）上了绞架之后，那艘罪恶滔天、史上留名的伊莫金号，便只剩下米普斯这最后一个老兵了。
+“万万成不了，万万成不了！”司事深信不疑地说。“不过你听着……你有的那些好条件，我从前可没有。我这一行的种种门道，全得自己学；我的经验，全得自己掏钱买。没有哪位好心肠的朋友来教我行里的门道，也没有哪位乐善好施的老爷肯替我的经验付账。没有，我只好自己买、自己学；可是，我的老天老爷！等他们把我磨炼完，我已叫他们个个怕我。连英格兰（England）本人都消受不起我的牛脾气；我一闹到性起、大发雷霆，说真的，我怕是把他吓得魂儿都冻住了。我在那片黄金海域上闯荡的那些年，只有一个人在我之上，那人便是克莱格（Clegg）本人。我在他船上当过差，你知道的，杰尔克。我当的是木匠——货真价实的大木匠，你听清楚——侍候的正是克莱格本人——是克莱格那样顶天的大人物。而且上的还是克莱格自己的船。那船叫作‘伊莫金号’（Imogene）。叫这个名字的缘故，我始终没弄明白。做海盗船的名字，听着倒花里胡哨、文绉绉的；不过话说回来，克莱格这个人，论趣味十足是位正牌绅士。嗐，我记得有一天，他安安静静坐在船尾楼顶上读维吉尔（Virgil）——还不是用大白话读的。他是照那部书当初写就的外国文字读的，这是他亲口告诉我的。你简直没法叫自己相信：那个坐在那里安安静静读学问书的慈眉善目的家伙，兴许半个钟头之前，才把一个叛变的水手吊上帆桁，或是逼着哪个脑满肠肥的富商去走那脏兮兮的跳板。不错，那个该死的老海盗克莱格，实实在在是个怪人，半点不假。可我情愿一天到晚给老克莱格扯额发行礼——假如我还有额发可扯的话——哪怕我是坎特伯雷大主教，他不过是一条磨穿鞋跟的老海狗，我也情愿。至于英格兰么，就像我方才说的，那就另是一回事了；虽说我承认，他发起性来，骂起亵渎神明的话，连魔王本人也得甘拜下风。可我不怕他；他是那种你掂量得透的人物。可克莱格——哦，他可不同。谁能掂量得透克莱格，就指给我看；只要我有那个权柄，我就封他做罗姆尼湿地平准官，甚至做英格兰的王。我平生只见过一个人，叫克莱格心里发过毛，那是个奸诈的古巴神父；不过他有邪魔的本事，他有。呃！”说罢，司事又沉入了沉默。听的人都望着他；望着望着，只见他浑身一哆嗦。是怎样一幕陈年的恐怖光景，正闪过这个古怪小个子人物的心眼？啊，谁说得上来？活人里没有谁能说；因为伊莫金号的船员们，后来在异国他乡一个接一个死于非命；而克莱格在拉伊（Rye）上了绞架之后，那艘罪恶滔天、史上留名的伊莫金号，便只剩下米普斯这最后一个老兵了。
 
 ===Original===
 
@@ -3829,7 +3802,6 @@ And thrusting the precious guinea bit into his pocket, Jerk again vigorously att
 “Couldn’t what?” asked Jerk, whose anxiety for the breakfast dishes’ safety had driven the context of the sexton’s speech from his mind.
 
 ===Chinese===
-
 “劳驾，米普斯先生，咱们回到手头的正事上来吧，”瓦格茨太太说；“虽说说真的，你高谈哲理、训世说教，我听上一整天也乐意，可小杰尔克早就心痒难耐了。是不是，杰里？”
 
 “正是，”小杰尔克答道。“请接着讲，司事先生。”
@@ -3849,7 +3821,6 @@ And thrusting the precious guinea bit into his pocket, Jerk again vigorously att
 “Please get on, Mister Sexton,” said Jerry, feeling rather important.
 
 ===Chinese===
-
 “在海上那样大闹过一场之后，办不到再过那种单调乏味的日子。”
 
 “可您不是过上了么，司事先生，不光学上了，眼下还正过着呢，”小杰尔克回道，话里带着几分挖苦。
@@ -3869,7 +3840,6 @@ And thrusting the precious guinea bit into his pocket, Jerk again vigorously att
 “Why, what a talky old party I’ve become. Time was when I never uttered a word﻿—but do﻿—ah, I was one to do. And much and quick I did, too.”
 
 ===Chinese===
-
 “对，讲啊，讲啊，”瓦格茨太太跟着催道，“我正眼巴巴要听他怎么接这话呢。”
 
 “这还用得着疑心？我就不疑心，”米普斯答道。“我拿我这颗脑袋打赌，他准像个男子汉似的接下来。是不是，杰里·杰尔克，啊？”
@@ -3889,7 +3859,6 @@ And thrusting the precious guinea bit into his pocket, Jerk again vigorously att
 “Well,” said the sexton, “I must begin with the Marsh﻿—the Romney Marsh. No one knows better than you do that she’s a queer sort of a corner, is Romney Marsh. I’ve seen you a-prowlin’ and a-nosin’ about on her. You scented excitement, you did, on the Marsh. You smelt out a mystery, and like a lad of adventurous spirit you wanted to find out the meanin’ of it all. Very natural. I should have done the same when I was a lad. Well, now the whole business is this: the Marsh don’t approve of folks a-nosin’ and a-prowlin’ after her secrets, see?” And the sexton’s face grew suddenly fierce: all those lines of quizzical humour vanished from around that peculiar mouth and left a face of diabolical cruelty, of cunning, and of deceit. But Jerk was not easily unnerved or put out of countenance. There was something about Mipps that put him on his mettle and stimulated him. He liked Mipps, but he liked to keep even with him, for his own self-respect, which was very great, for in some things Jerry Jerk was most inordinately proud.
 
 ===Chinese===
-
 “这一点我们清楚得很，多谢，司事先生，”杰里说。“就是说，前提是我们知道您的保证靠得住。”
 
 “这你尽管放一百二十个心，”米普斯说，“你还可以放心的另一样是：往后咱们合伙打交道，只要你跟我行的是一条直航道，我就一准儿站在你这一边。”
@@ -3909,12 +3878,11 @@ And thrusting the precious guinea bit into his pocket, Jerk again vigorously att
 “He does that certainly,” agreed the sexton. “But whether or no he’s the power what brings luck to the Marshmen﻿—Marshmen, mind you, worthy of the name﻿—neither you nor me nor nobody can tell. Sufficient for us that the Marsh is ruled by a power, a mysterious power, wot brings gold and to spare to the Marshmen’s pockets.”
 
 ===Chinese===
-
 “哦，湿地不喜欢了，是吗？那么湿地上的权柄，又是何人何物，会这样跟您说呢？”
 
 “湿地至高的主宰——那位没有名字的人物：种种大计经他的手无不成，他的儿郎们个个兴旺发达。”
 
-“那想必就是乡绅了，”杰里应得飞快，“他是湿地斯科特人的平定者（Leveller of Marsh Scotts），对吧？湿地人的法律都是他立的，对吧？”
+“那想必就是乡绅了，”杰里应得飞快，“他是湿地税平准官（Leveller of Marsh Scotts），对吧？湿地人的法律都是他立的，对吧？”
 
 “这个自然，”司事附和道。“可他究竟是不是给湿地汉子带来好运的那股势力——湿地汉子，你听清楚，得是名副其实的湿地汉子——不管你、我，还是随便哪个，都说不准。够咱们受用的只有一条：这片湿地由一股势力管着，一股神秘的势力，它把金子大把大把地送进湿地汉子的腰包，还绰绰有余。”
 
@@ -3929,7 +3897,6 @@ And thrusting the precious guinea bit into his pocket, Jerk again vigorously att
 “You’ll be given a horse, and you’ll ride with the Marsh witches, learn their trade, and be apprenticed to their callin’.”
 
 ===Chinese===
-
 “啊，这么说，”杰里两眼放光，“我猜对了。湿地上当真有走私贩子。”
 
 “有的，”司事道；“而且个个家底殷实，虽说你绝计猜不出来；个个胆大包天、爱闯爱冒险，日子过得撒欢儿一般快活，又谈不上有什么危险；因为这门大买卖从头到尾由一颗高明的头脑掌着舵，那颗脑袋像是从来不出岔子。也正是这同一颗高明的头脑点了头，让你来分享湿地的特权，我这才奉命来招募你。”
@@ -3949,7 +3916,6 @@ And thrusting the precious guinea bit into his pocket, Jerk again vigorously att
 “Aye, it’s well and wise, too, and I’ll tell you. If it was to your advantage to betray us﻿—to that captain p’raps﻿—well, I daresay you’d do it now, wouldn’t you?”
 
 ===Chinese===
-
 “您又怎么知道，我不会多嘴多舌，把您和您那伙人统统送上绞架呢？”杰里放胆问道。
 
 “因为我们掂量过你这个人，掂量过了，我们不疑心你会背叛。就算疑心，对我们也没什么大碍；只是我要是在你身上看走了眼、失了望，那可真要难过得慌，因为我敢说，我记不得几时曾像对你这样称心过哪个年轻人。你就是我的心头好，杰里，就是。跟我当年在你这个岁数的时候一模一样：冒险入了迷，一心想过真正男子汉的日子。”
@@ -3969,7 +3935,6 @@ And thrusting the precious guinea bit into his pocket, Jerk again vigorously att
 “You’d have a good number to get, my lad,” laughed the sexton. “But it’s no use a-harguin’ like this. You won’t betray us when it don’t serve your turn to do so, and it won’t do that, ’cos we has very fine prospects open for you, and advantages. Why, we can set you in the way of rollin’ in a coach before we’ve done with you, and who knows, years hence, when you’re older than you be now, who knows but what you might not succeed to the headship. If anything was to happen to the great chief wot’s to prevent you from takin’ his place, eh? You’re smart, ain’t you? There’s no gainsayin’ that, now, is there, Missus Waggetts?”
 
 ===Chinese===
-
 “我不知道，”杰尔克说；“那得看情况。不过兴许我真会干。谁说得准呢，是不是？”
 
 “是啊，谁也说不准。说得对。可有一样你会知道：任你逃到天涯海角，任你藏得再好，早晚我们会逮住你；逮住你的那一天，你就只有速死的份儿了——这你尽管信得真真的。”
@@ -3989,7 +3954,6 @@ And thrusting the precious guinea bit into his pocket, Jerk again vigorously att
 “The great scheme of wool-runnin’,” said Mr. Mipps.
 
 ===Chinese===
-
 “是没得说的，”那位太太答道。
 
 “那就听我一句忠告——听一个老冒险家掏心窝子的忠告——入伙吧。”
@@ -4009,7 +3973,6 @@ And thrusting the precious guinea bit into his pocket, Jerk again vigorously att
 “I didn’t say that,” retorted the sexton. “I merely remarked that we didn’t want him no more. And now just give me your attention. I’ve every reason to believe, and so has the great chief that I work for, that you are gettin’ very thick with that swab of a King’s captain. Well, now, don’t go suddenly a-givin’ him the cold shoulder, do you see? You can’t drop a friend all at once like a hot potato without excitin’ the gossip and suspicion of folk; so remember what I says and keep civil to him. But it’s my opinion that after tonight you’ll know which side you be on, for once get the thrill of the demon ride and you’ll not want to get dismissed. Besides, gettin’ dismissed by our chief ain’t exactly what you might term a pleasant form of bein’ entertained.”
 
 ===Chinese===
-
 “啊，”杰里叹了口气，“我猜也是这个。那我该干些什么呢——当然是假定我愿意入伙。”
 
 “骑兵一队里正有个空缺——你瞧，少一个人手，马倒是现成的。那是拉什（Rash）先生的马；我们把那位学堂先生请了出去，马留了下来。他不是我们的人，你明白，所以我们发觉再也用不着他了。”
@@ -4029,7 +3992,6 @@ And thrusting the precious guinea bit into his pocket, Jerk again vigorously att
 “Frighten folk from the Marsh when the ponies are trottin’ under the wool packs.”
 
 ===Chinese===
-
 “那我干什么呢，司事先生？”
 
 “到时候自会样样告诉你。”
@@ -4049,7 +4011,6 @@ And thrusting the precious guinea bit into his pocket, Jerk again vigorously att
 “That’s the ticket, my lad. Pack ’em all up on ponies and bring back coffins full of spirit from France.”
 
 ===Chinese===
-
 “羊毛包又是打哪儿来的？”
 
 “湿地上差不多每个农庄都有一份。”
@@ -4069,7 +4030,6 @@ And thrusting the precious guinea bit into his pocket, Jerk again vigorously att
 “Exactly; and as folk ain’t particular fond of amusin’ themselves with a sight of dead ’uns they lets my coffins alone, do you see, and the spirit is treated with every respect and is allowed to go on its way very snug and all knocked up most particular solid.”
 
 ===Chinese===
-
 “一棺材一棺材的烧酒，打法国运回来？”那孩子惊得重复了一遍。
 
 “可不是，所以我才是棺材匠嘛。一口钉死了的棺材，你指望里头是什么？”
@@ -4089,7 +4049,6 @@ And thrusting the precious guinea bit into his pocket, Jerk again vigorously att
 “Gold and the time of your life.”
 
 ===Chinese===
-
 “这一切的头儿，就是那位乡绅，对不对？”
 
 “这话我可从来没说过，”司事赶忙答道；“这个题目，你想得越少、说得越少越好；因为凡知道大头领是谁的人，宁可自己戳瞎双眼，也不肯出卖他；所以别拿这种念头去绊你年轻的前程。你只消记牢一件事：服从。”
@@ -4109,7 +4068,6 @@ And thrusting the precious guinea bit into his pocket, Jerk again vigorously att
 “At half-past twelve at Old Tree Cottage; but don’t go to the coffin-shop side. Tap at the back kitchen window.”
 
 ===Chinese===
-
 “那我几时动身？”
 
 “就在今晚。”
@@ -4127,7 +4085,6 @@ And thrusting the precious guinea bit into his pocket, Jerk again vigorously att
 And a minute afterward he was gone and Jerk was sent by Mrs. Waggetts into the bar to polish up the tankards.
 
 ===Chinese===
-
 “您说，十二点半？”
 
 “就是这个时候，”米普斯答道，一面伸出双手，把杰尔克的手抓在自己两手当中。“我一眼就瞧得出来，往后这桩‘大事’，你准办得风风光光——要知道，我们这一行办的可正是丧家的大事。”
@@ -4151,10 +4108,8 @@ About noon of the same day Captain Collyer, in walking through the village, foun
 同一天晌午，科利尔上校（Captain Collyer）在村里信步走着，不觉已经过了老树农舍（Old Tree Cottage）——那是司事米普斯（Mipps）的低矮住处，棺材铺临街开门，背后还带一座小小的农舍。一阵乒乒乓乓敲打得震天响的动静引得上校起了兴致，他凑到窗前，朝屋里张望。四壁排着一口口棺材，到处都是棺材板，斜倚在架子上，架子里的物件五花八门，应有尽有。铺子正中立着两只黑漆支架凳，就在这两件丧仪什物上，端端正正卧着一口没上盖的大棺材。这口阴森森的物件里头，坐着的不是别人，正是米普斯先生。他直挺挺坐得笔正，抡起锤子往棺材帮上敲得起劲，一面踏着锤点的节奏，精神抖擞地唱：
 
 “哦，敲啊，敲啊，敲啊，
-					
 
 					咒她呀，咒她呀，咒她呀，
-					
 
 					如今老婆死了，我再也不怕。”
 
@@ -4179,16 +4134,12 @@ The captain, amused at the crude words, pushed open the casement and leaned into
 上校听得这路粗野的词儿，觉得有趣，便推开窗扇，把身子探进屋里。司事瞧没瞧见他，上校并不知道，只听那支歌立时换了腔，改成了一支海上的歌：
 
 “天底下没有蠢货比得上上校，
-					
 
 					天底下没有蠢货比得上上校，
-					
 
 					我见过的蠢货数也数不清，
-					
 
 					嘀嗒嘀嗒嘀嗒嘀嗒嘀嗒——嘀，
-					
 
 					没有蠢货赛得上上校。”
 
@@ -4254,7 +4205,7 @@ Mipps turned round and surveyed the intruder.
 “And if it was not for gold and adventure that you went, may I ask what tempted you abroad?”
 
 ===Chinese===
-“您这又来了——疑神疑鬼。您就不能将就着消停五分钟？跟本本分分的人闲话家常的时候，就不能费点神，把那些不安分的忘到脑后去？您这样的人我可真没见过。咱们这儿正聊得亲亲热热，连彼此那点小过节都撂开了，您倒好，张口就指控我是个克莱格船长，要不就是个英格兰。您瞧瞧我这会儿，像个胆大包天的海盗吗？我端端正正坐在这口棺材里，您直瞪瞪地望着，能说我像个神气活现的福运绅士吗？不能，您说不出。很好，那么，何苦跟一个王国治下体体面面的司事过不去，净搁些叫人牙碜的影射？您听着，我可不是说，闯荡四方时没撞见过那号人物；也不是说，‘时运’那个朝三暮四的婆娘，没几回逼着我替他们做过工。只是都做不长。我跟他们那路人合不来，虽说他们里头有的做派倒也招人喜欢，可一眼便看得出，他们个个都是如假包换的罪人。要说骂人？老天爷保佑您这双眼吧，上校，听他们骂上一场，臊得您跟个遭天谴的婆娘似的满脸通红。”
+“您这又来了——疑神疑鬼。您就不能将就着消停五分钟？跟本本分分的人闲话家常的时候，就不能费点神，把那些不安分的忘到脑后去？您这样的人我可真没见过。咱们这儿正聊得亲亲热热，连彼此那点小过节都撂开了，您倒好，张口就指控我是个克莱格船长，要不就是个英格兰。您瞧瞧我这会儿，像个胆大包天的海盗吗？我端端正正坐在这口棺材里，您直瞪瞪地望着，能说我像个神气活现的江湖冒险家吗？不能，您说不出。很好，那么，何苦跟一个王国治下体体面面的司事过不去，净搁些叫人牙碜的影射？您听着，我可不是说，闯荡四方时没撞见过那号人物；也不是说，‘时运’那个朝三暮四的婆娘，没几回逼着我替他们做过工。只是都做不长。我跟他们那路人合不来，虽说他们里头有的做派倒也招人喜欢，可一眼便看得出，他们个个都是如假包换的罪人。要说骂人？老天爷保佑您这双眼吧，上校，听他们骂上一场，臊得您跟个遭天谴的婆娘似的满脸通红。”
 
 “那敢问一句，既然您出海不是为了金银和冒险，又是什么勾着您去了外洋呢？”
 
@@ -4280,7 +4231,7 @@ Mipps turned round and surveyed the intruder.
 “Funerals may be divided into three classes, for there be solemn funerals, there be grisly funerals, and there be funny ’uns. The funniest funeral I ever did see was in China. Do you know, Captain, they very seldom buries out there? They leaves the blasted coffins above ground. The whole of the countryside is a-littered with ’em. For untidy burials China waves the flag, and they has other very funny customs about funerals out there, too. When a fellow goes and dies out there it’s a devil of a business he has to go through before he gets fixed up final. Every family out there ’as their own very particular priest, you understand, and this very particular priest is always a very sly sort o’ dog. The dead ’un is put into the coffin, and then the family pays their sly dog a considerable sum o’ money in exchange for very hard prayers wot the sly dog makes for ’em to his gods. He goes away and prays for weeks on end, askin’ his gods just where exactly the family ought to bury their dead ’un to enable him to get into heaven by the most convenient route. And as the sly dog gets paid all the time he’s a-prayin’, you can bet your wig that he pretends to string them prayers out to some length. And I can tell you those Chinese parsons were up to one or two smart wrinkles. I’ll tell you about a certain Ling Fu Quong. Well, if I hadn’t rung the curtain down, as the stage players say, upon that gent’s little comedy, I believes he’d be drawin’ in a salary now for a fellow what died some forty years ago. You see it happened like this: I had had business deals on with a smug-faced Chinese merchant wot did business at Shanghai. Well, when I was about to sail for the old country, old smug face came to say how sorry he was I was a-goin’ to leave, and hoped he’d have the pleasure of doin’ business with me again when I come back. Well, we started talkin’ and I told him that I should very much like to see a Chinese funeral, and old smug face said that he would gladly oblige me, because a very particular old uncle of his had died and his funeral was shortly to take place. Well, the upshot of it all was that I was invited to go up the river on smug face’s boat to Soochow, where he lived and where his uncle had died, a city some sixty miles away or thereabouts. So there I accordingly went. Have you ever been on one o’ them large sampans, Captain? No? Well, it’s a long sort o’ boat, fitted up very snug indeed, with flowers all trailin’ over the side, and all fixed up to look like an old homestead sailin’ on the river. After a very pleasant trip—and, Lord love you, I did make that old Chinaman laugh tellin’ him things, for I could speak their lingo very well, you understand—well, after a very pleasant trip we gets to Soochow, and a rummy old place it was. It stood right on top of the river, with its old walls runnin’ straight down into the muddy water. It was a strong town and important, a town of fighters and wealthy merchantmen. Well, they was all very pleased to see me and received me very proper. Most of ’em was a-lookin’ over the wall a-wavin’ flags at me, and them as ’adn’t got none were a-wavin’ their pigtails. I might ’ave been the great Cham for all the fuss they made o’ me. O’ course, mind you, I had my enemies. There was a sort o’ lord mayor o’ the place wot I could see didn’t quite approve of me bein’ the nine days’ wonder, but he was one of them self-centred sort o’ coves wot don’t like anyone to have a fling but hisself. But I didn’t mind him, for, although I was only a little fellow, I had an eye like a vulture, a nose like a swordfish, and when I was put out, a way of lashin’ myself about like a tiger’s tail wot used to scare them natives. O’ course, mind you, it wasn’t pleasant when you come to think of it, ’cos there I was the only Englishman amongst them millions of yellow jacks. But an Englishman’s an Englishman all the world over, ain’t he, Captain? and he wants a bit of squashin’, and so that lord mayor discovered, ’cos one day I walked right up to him in the street and I clacked my teeth at him so very loud that he ran home and never annoyed me no more. But I was a-goin’ to tell you about that funeral. When we got to the front door of old smug face’s house we discovered his uncle’s coffin reposin’ upon the doorstep very peaceful but in a most awkward sort of position, ’cos you had to crawl over the blarsted thing to get in or out o’ the door.
 
 ===Chinese===
-“丧事可以分成三类：有庄严肃穆的丧事，有阴森渗人的丧事，还有滑稽逗乐的丧事。我这辈子见过顶滑稽的一场丧事，是在中国。您知道吗，上校，那边的人难得才下葬一回呢？他们把那该死的棺材撂在地面上不动，四乡八野满地都是这路玩意儿。论丧事办得七零八落，中国可算挂头牌，而且他们那边关于丧事还有旁的种种滑稽章程呢。一个人在那边一旦呜呼了命，要等诸事最后拾掇停当，还得经受一场天大麻烦的折腾。您明白，那边家家户户都供着一位自家专用的祭司，而这种专用祭司，向来是顶狡猾不过的一条老滑狗。死人装进棺材，孝家便付给那条滑狗好大一笔银子，换他向他的神明替他们念顶费劲的祷告。他一走开便接连接祷上几个礼拜，求问他的神明：孝家究竟该把死人葬在哪一处，才好叫他由最便当的一条路进天堂。滑狗祷告的时辰里银子照拿不误，您拿您的假发打赌好啦，他准要装模作样，把那套祷告东拉西扯拖得老长。我还能告诉您，那些中国的祭司老爷，肚里的巧主意着实有一两套。单说一位凌福全（Ling Fu Quong）吧。哼，若不是我——照戏班子里人的说法——给那位爷的小喜剧落了幕，这会儿只怕他还在按月支薪水呢，替一个死了约莫四十年的死人支薪水。事情是这样的：我跟一个满脸油滑相的中国商人有过买卖往来，他在上海（Shanghai）做买卖。好，当我正要扬帆回老家去，老油滑脸赶来道别，说我要走他心里多么难过，盼着我回来时再有幸同我做买卖。我们这么攀谈起来，我说我很想见识见识中国的丧事，老油滑脸说他乐意成全，因为他一位顶要紧的老叔父刚过世，丧事不久便要举办。末了的结局，便是请我搭油滑脸的船溯江而上到苏州（Soochow）去——他住在苏州，他叔父也死在苏州，那城离此约莫六十英里上下。我便如约去了。您坐过那种大舢板（sampan）没有，上校？没坐过？嗐，那是一种长条子的船，里头拾掇得着实安逸，花草藤蔓打两舷垂挂下来，整个儿装点得像一座浮在江上的老家宅园。一路行程畅快极了——老天疼您，我着实把那中国老头儿逗得直乐，讲东讲西给他听，因为他们的乡谈我说得很溜，您明白——好，一路畅快到了苏州，好一座古里古怪的老城。城正骑在江上，老城墙笔直插进浑浊的江水。是座坚固的要紧城池，满城是习武的健儿和殷实的商贾。嗯，他们见了我个个欢喜，接待得极其体面。多半的人扒在城墙上朝我挥旗子，没有旗子的便挥自己的辫子。他们那样大惊小怪地捧我，我倒像是大可汗（the great Cham）驾到了。当然了，您听着，我也有我的对头。当地有一位类似市长大人的人物，我瞧得出，他不大赞成我成了人人称奇的新鲜事儿；可他是那种自命不凡的家伙，见不得旁人出风头，只许他自己。不过我没把他放在心上，因为别看我个子小，我长着一双秃鹫的眼睛、一个剑鱼般的鼻子，发起性子来还能像老虎尾巴似的左右乱甩，专会唬住那班土人。当然了，您听着，细想起来这滋味并不受用，因为放眼成百万的黄皮家伙中间，就我一个英国人。可英国人天底下到哪儿都是英国人，是不是，上校？总得压一压才肯服帖——那位市长大人算是领教了，因为有一天我当街走到他跟前，冲他把牙齿咬得咯咯直响，响得那么厉害，吓得他一溜烟跑回家去，从此再不敢招惹我。可我原是要讲那场丧事来着。到了老油滑脸家的大门口，只见他叔父的棺材安安稳稳停搁在门阶上，位置却别扭到了家，因为不论进出，都得打那该死的玩意儿上头爬过去。
+“丧事可以分成三类：有庄严肃穆的丧事，有阴森渗人的丧事，还有滑稽逗乐的丧事。我这辈子见过顶滑稽的一场丧事，是在中国。您知道吗，上校，那边的人难得才下葬一回呢？他们把那该死的棺材撂在地面上不动，四乡八野满地都是这路玩意儿。论丧事办得七零八落，中国可算挂头牌，而且他们那边关于丧事还有旁的种种滑稽章程呢。一个人在那边一旦呜呼了命，要等诸事最后拾掇停当，还得经受一场天大麻烦的折腾。您明白，那边家家户户都供着一位自家专用的祭司，而这种专用祭司，向来是顶狡猾不过的一条老滑狗。死人装进棺材，孝家便付给那条滑狗好大一笔银子，换他向他的神明替他们念顶费劲的祷告。他一走开便接连接祷上几个礼拜，求问他的神明：孝家究竟该把死人葬在哪一处，才好叫他由最便当的一条路进天堂。滑狗祷告的时辰里银子照拿不误，您拿您的假发打赌好啦，他准要装模作样，把那套祷告东拉西扯拖得老长。我还能告诉您，那些中国的祭司老爷，肚里的巧主意着实有一两套。单说一位凌福全（Ling Fu Quong）吧。哼，若不是我——照戏班子里人的说法——给那位爷的小喜剧落了幕，这会儿只怕他还在按月支薪水呢，替一个死了约莫四十年的死人支薪水。事情是这样的：我跟一个满脸油滑相的中国商人有过买卖往来，他在上海（Shanghai）做买卖。好，当我正要扬帆回老家去，老油滑脸赶来道别，说我要走他心里多么难过，盼着我回来时再有幸同我做买卖。我们这么攀谈起来，我说我很想见识见识中国的丧事，老油滑脸说他乐意成全，因为他一位顶要紧的老叔父刚过世，丧事不久便要举办。末了的结局，便是请我搭油滑脸的船溯江而上到苏州（Soochow）去——他住在苏州，他叔父也死在苏州，那城离此约莫六十英里上下。我便如约去了。您坐过那种大舢板（sampan）没有，上校？没坐过？嗐，那是一种长条子的船，里头拾掇得着实安逸，花草藤蔓打两舷垂挂下来，整个儿装点得像一座浮在江上的老家宅园。一路行程畅快极了——老天疼您，我着实把那中国老头儿逗得直乐，讲东讲西给他听，因为他们的乡谈我说得很溜，您明白——好，一路畅快到了苏州，好一座古里古怪的老城。城正骑在江上，老城墙笔直插进浑浊的江水。是座坚固的要紧城池，满城是习武的健儿和殷实的商贾。嗯，他们见了我个个欢喜，接待得极其体面。多半的人扒在城墙上朝我挥旗子，没有旗子的便挥自己的辫子。他们那样大惊小怪地捧我，我倒像是大可汗（the great Cham）驾到了。当然了，您听着，我也有我的对头。当地有一位类似市长大人的人物，我瞧得出，他不大赞成我成了人人称奇的新鲜事儿；可他是那种自命不凡的家伙，见不得旁人出风头，只许他自己。不过我没把他放在心上，因为别看我个子小，我长着一双秃鹫的眼睛、一个剑鱼般的鼻子，发起性子来还能像老虎尾巴似的左右乱甩，专会唬住那班土人。当然了，您听着，细想起来这滋味并不受用，因为放眼成百万的黄皮家伙中间，就我一个英国人。可英国人天底下到哪儿都是英国人，是不是，上校？想压扁他可没那么容易——那位市长大人算是领教了，因为有一天我当街走到他跟前，冲他把牙齿咬得咯咯直响，响得那么厉害，吓得他一溜烟跑回家去，从此再不敢招惹我。可我原是要讲那场丧事来着。到了老油滑脸家的大门口，只见他叔父的棺材安安稳稳停搁在门阶上，位置却别扭到了家，因为不论进出，都得打那该死的玩意儿上头爬过去。
 
 ===Original===
 “ ‘Lord love you, my most excellent Mipps,’ cried old smug face when he saw it, ‘why, this’ll never do, now will it, for my late lamented uncle’—I forget the uncle’s name but it was Ling something—‘is fairly blocking up the entrance, ain’t it?’”
@@ -4388,7 +4339,7 @@ If the village was abed by ten o'clock, the coffin shop was very much alive at h
 "And now, Jack Ketch," said Mipps, "you only has to follow me into the coffin shop to get your allowance of devil's face cream, then I thinks you'll feel real pleased with yourself."
 
 ===Chinese===
-“着啊，你们说得一字不差，正是刽子手杰克·凯奇（Jack Ketch），”司事回敬道。“眼前站着这么一位，早晚也要做一名刽子手杰克·凯奇。刽子手的看家本事他样样齐全——天生就带着那股子乐呵劲儿——所以听说他入了伙，你们个个都该欢喜，因为只要刽子手杰克·凯奇做了咱们的朋友，绞架台上那顶黑帽子就甭想罩到咱们头上。诸位，敬杰克·凯奇。”于是众人兴高采烈，齐齐为杰尔克举盏；杰尔克得了一只扁瓶，回敬了大家，随后由司事一位一位地引见过去。“这位是别西卜（Beelzebub），想当年你放翻过整整齐齐一打缉私蠢货，是不是，别西卜？这位是恶魔贝尔奇（Belch），咱们魔骑里有史以来最出色的骑手；这位是撒旦（Satan）；这位是猫眼儿（Cat'seyes），storybook 上也数不出的顶古怪的老巫婆，我敢打赌，”如此等等，直到一大堆稀奇古怪的名字通通塞进杰尔克的脑壳，直塞得他晕头转向。不过，等他自己那套特别的制服捧出来给他穿上，他的兴致又陡然回涨；米普斯还没把那身怪里怪气的破烂给他套到一半，杰尔克就已经敢赌咒说，那面裂了纹的旧镜子里照见的根本不是他自己。
+“着啊，你们说得一字不差，正是刽子手杰克·凯奇（Jack Ketch），”司事回敬道。“眼前站着这么一位，早晚也要做一名刽子手杰克·凯奇。刽子手的看家本事他样样齐全——天生就带着那股子乐呵劲儿——所以听说他入了伙，你们个个都该欢喜，因为只要刽子手杰克·凯奇做了咱们的朋友，绞架台上那顶黑帽子就甭想罩到咱们头上。诸位，敬杰克·凯奇。”于是众人兴高采烈，齐齐为杰尔克举盏；杰尔克得了一只扁瓶，回敬了大家，随后由司事一位一位地引见过去。“这位是别西卜（Beelzebub），想当年你放翻过整整齐齐一打缉私蠢货，是不是，别西卜？这位是恶魔贝尔奇（Belch），咱们魔骑里有史以来最出色的骑手；这位是撒旦（Satan）；这位是猫眼儿（Cat'seyes），故事书里也找不出的顶古怪的老巫婆，我敢打赌，”如此等等，直到一大堆稀奇古怪的名字通通塞进杰尔克的脑壳，直塞得他晕头转向。不过，等他自己那套特别的制服捧出来给他穿上，他的兴致又陡然回涨；米普斯还没把那身怪里怪气的破烂给他套到一半，杰尔克就已经敢赌咒说，那面裂了纹的旧镜子里照见的根本不是他自己。
 
 “眼下呢，杰克·凯奇，”米普斯说，“你只消跟我进棺材铺去，领你那一份魔鬼脸霜（devil's face cream），我想你自己就会觉着称心如意。”
 
@@ -4674,8 +4625,7 @@ Indeed at that instant along the road came the sound of the sharp, quick steps o
 “听着，噢，你们这班好心的国王的人马，正蹲在湿漉漉的水沟里，候着朝我们放枪。你们那位仁厚的上校如今在我们手里啦，一杆喇叭口火铳正瞅着他的后脑勺。你们要朝我们放枪，好心的国王的人马，那火铳就要朝好心的上校开火，到那时——
 
 “‘纵有国王的千军和万马
-					
-	
+
 					也难把上校重新拼作一个囫囵人。’”
 
 ===Original===
@@ -4690,8 +4640,7 @@ Even if the words were not sufficient to explain the situation to the sailors, t
 这些话即便还不够叫水兵们明白眼下的局面，马队打头的几条人影可就把一切都说明白了。一头毛驴从雾里颠了出来，牵驴的是两个步行的鬼火儿（jack-o’-lantern）；驴背上捆着一个堵着嘴的人，左右各有一个魔卒搀扶着。那堵嘴的苦主就是上校，这不用谁费一句口舌——灯光底下，他那身制服看得清清楚楚；而他正后方，一点不差，正是那杆话里说的火铳，由一个沾着鼻烟末的小恶魔端着——同伙们都管他叫地狱煞（Hellspite），正弓着身子骑在一匹寒碜的小驽马上。这一小队人在离沟中水兵不远不近的地方停住，地狱煞又把他那套小演说念了一遍，末句是：
 
 “‘纵有国王的千军和万马
-					
-	
+
 					也难把上校重新拼作一个囫囵人。’”
 
 ===Original===
@@ -4710,8 +4659,7 @@ Now the poor bo’sun in command had all his life grown so used to taking other 
 
 ===Chinese===
 “‘你们若开枪，好心的国王的人马
-					
-	
+
 					恶魔就要轰烂你们的上校。’”
 
 “还有你们这些好心的国王的人马，也一样！”背后那些狰狞的恶魔又是尖叫又是嗥叫，一杆杆手枪、火铳，把沟里每一个水兵都罩得死死的。
@@ -4774,7 +4722,7 @@ The captain was accordingly lifted from the donkey and laid upon the road. The s
 Just as the dawn was breaking Mipps was returning from the vicarage barn, where he had deposited a bundle of weapons outside the door, when he saw a yellow-faced man creeping along the field by the churchyard wall. As he watched the figure disappear into a deep dyke he muttered: “I wonder if that there thing is real or unreal? I wonder if he did get off that reef in his body? If he did, what the blarsted hell’s he findin’ to live upon? and if he ain’t—well, God help one of us in this ’ere place!” And he scurried back to the coffin shop like a sneaking rat.
 
 ===Chinese===
-天光将破未破之际，米普斯从牧师宅谷仓折返回来——他把一捆兵器撂在了谷仓门外——忽见一条汉子贴着教堂墓地墙根的田垄悄悄爬行，正是那个黄脸汉子。他望着那条身影钻进一道深沟，嘴里咕哝道：“不晓得那玩意儿到底是真是假？不晓得他那副皮囊当真从那块礁石上脱了身没有？若真脱了身，这该死的东西这阵子吃什么活着？若没脱身——那好，上帝可得救救这地方上的咱们啦！”说罢，他像一只鬼头鬼脑的老鼠，一溜烟窜回棺材铺去了。
+天光将破未破之际，米普斯从牧师宅谷仓折返回来——他把一捆兵器撂在了谷仓门外——忽见一条汉子贴着教堂墓地墙根的田垄悄悄爬行，正是那个黄脸汉子。他望着那条身影钻进一道深沟，嘴里咕哝道：“不晓得那玩意儿到底是真是假？不晓得他那副皮囊当真从那块礁石上脱了身没有？若真脱了身，这该死的东西这阵子吃什么活着？若没脱身——那好，上帝可得救救这地方上咱们当中的那一位啦！”说罢，他像一只鬼头鬼脑的老鼠，一溜烟窜回棺材铺去了。
 
 ## XXIX. Captain Collyer Entertains an Attorney from Rye / 二十九　科利尔上校款待拉伊来的律师
 
@@ -4786,7 +4734,7 @@ When the smugglers had gone and the bo’sun had freed him from his bonds, he st
 ===Chinese===
 摆到科利尔上校（Captain Collyer）面前叫他应付的，着实是个有些难堪的局面。他自己出了一场多大的丑，再没有谁比他本人更心知肚明；而当着一众部下的面出乖露丑，更叫这局面难上加难。不过，科利尔上校维持体面的功夫，倒也实在是可圈可点。
 
-走私贩子走远了，水手长替他解开了绑缚，上校便在谷仓里站起身来，向水兵们训话：“弟兄们，”他开口道，“我们结结实实吃了一场败仗。人家一枪未放，你们便被迫交了械；我深知，这必定是件叫你们难以下咽的事。我把今夜的部署交代给水手长之后，便出去查证我心中对湿地某些人存下的几点疑心。我正暗自庆幸事情办得如何顺当，却发现自己已经落在那班歹徒手里，成了动弹不得的囚徒。我是瞎着眼睛闯进了一个十分巧妙的圈套。你们都亲眼看见了，捉我的人把我收拾得那样干净利落，叫我既不能向你们喊话，也不能给你们半点暗号。事已至此，我不能不感谢水手长的忠勇之举。他的作为我心领，因为他救下了我的性命；虽说有时候，我心底里几乎情愿他当时没有那样做——因为眼下，一个好水手的性命债记在了我的账上：勇敢的威尔·鲁德拉姆（Will Rudrum），在大路上叫人一枪打死了。还有，乔·迪金森（Joe Dickinson）那阵子大笑，我也实在狠不下心去申斥，因为再没有谁比我本人更清楚我这处境的滑稽和耻辱。可是一个人性命押上了关头，一切滑稽便都溜之大吉；对我是如此，对你们——曾与威尔·鲁德拉姆并肩执械的同袍——我确信也是如此。我十分感激上天留下我这条性命，专为这一桩用场——那就是，替可怜的鲁德拉姆之死报仇雪恨；倘若有人该当替他复仇，也有人能够替他复仇，那么依我看，此人非我莫属。为着这个目的，我打算引你们大家为心腹，把底细和盘托出。迄今我一败涂地，我不愿再败；所以，都听着。第一层，凭我们这点人手，斗不过这班湿地汉子。因此我要请求调拨一支强大的增援兵力。多佛（Dover）有红衫军，拉伊（Rye）有水兵，这两座城镇我都要派出信使。另外，拉伊还有一位非同小可的老人，一位智者，一位执业律师。就在今天，他将在“船”酒馆（the Ship Inn）与我会面，把缉捕一节的全部法律事宜都承办下来——只等我再搜罗齐几件真凭实据，便即刻动手拿人。威尔·鲁德拉姆是为正义的事业倒下的第一人，因为英格兰的这个角落，正是与政府为敌之徒的一个十足的温床。水手长，即刻加发一份朗姆酒，咱们得一道喝上一杯。”
+走私贩子走远了，水手长替他解开了绑缚，上校便在谷仓里站起身来，向水兵们训话：“弟兄们，”他开口道，“我们结结实实吃了一场败仗。人家一枪未放，你们便被迫交了械；我深知，这必定是件叫你们难以下咽的事。我把今夜的部署交代给水手长之后，便出去查证我心中对湿地某些人存下的几点疑心。我正暗自庆幸事情办得如何顺当，却发现自己已经落在那班歹徒手里，成了动弹不得的囚徒。我是瞎着眼睛闯进了一个十分巧妙的圈套。你们都亲眼看见了，捉我的人把我收拾得那样干净利落，叫我既不能向你们喊话，也不能给你们半点暗号。事已至此，我不能不感谢水手长的忠勇之举。他的作为我心领，因为他救下了我的性命；虽说有时候，我心底里几乎情愿他当时没有那样做——因为眼下，一个好水手的性命债记在了我的账上：勇敢的威尔·鲁德拉姆（Will Rudrum），在大路上叫人一枪打死了。还有，乔·迪金森（Joe Dickinson）那阵子大笑，我也实在狠不下心去申斥，因为再没有谁比我本人更清楚我这处境的滑稽和耻辱。可是一个人性命押上了关头，一切滑稽便都溜之大吉；对我是如此，对你们——曾与威尔·鲁德拉姆并肩执械的同袍——我确信也是如此。我十分感激上天留下我这条性命，专为这一桩用场——那就是，替可怜的鲁德拉姆之死报仇雪恨；倘若有人该当替他复仇，也有人能够替他复仇，那么依我看，此人非我莫属。为着这个目的，我打算引你们大家为心腹，把底细和盘托出。迄今我一败涂地，我不愿再败；所以，都听着。第一层，凭我们这点人手，斗不过这班湿地汉子。因此我要请求调拨一支强大的增援兵力。多佛（Dover）有红衫军，拉伊（Rye）有水兵，这两座城镇我都要派出信使。另外，拉伊还有一位非同小可的老人，一位智者，一位执业律师。就在今天，他将在‘船’酒馆（the Ship Inn）与我会面，把缉捕一节的全部法律事宜都承办下来——只等我再搜罗齐几件真凭实据，便即刻动手拿人。威尔·鲁德拉姆是为正义的事业倒下的第一人，因为英格兰的这个角落，正是与政府为敌之徒的一个十足的温床。水手长，即刻加发一份朗姆酒，咱们得一道喝上一杯。”
 
 ===Original===
 The rum was served and the captain raised his pannikin:
@@ -5075,9 +5023,9 @@ Doctor Syn recovered the note, which had bounced from the table to the floor, an
 
 “船”酒馆
 
-致议事厅的安东尼·科布特爵士、湿地斯科特人的平定者
+致议事厅的安东尼·科布特爵士、湿地税平准官
 
-**先生**：我谨代表英国海军部奉告阁下：迪姆彻奇的学堂先生拉什先生（Mister Rash）现已失踪。我深信，有一位权势人物正为自己的图谋把罗姆尼湿地组织起来。有人在向法国偷运羊毛；从这些偷运行动调度的精妙来看，我知道，幕后必有一个有教养的头脑在主持大局。阁下全然漠不关心的态度，使我不由得疑心到您身上。身为湿地斯科特人的平定者，您正处在一个足以操纵这一图谋的稳妥位置上；因此我已采取强硬手段，扣押了令郎丹尼斯·科布特先生的人身。若在今后二十四小时之内，那位不幸的学堂先生的身子——无论死活——不押送到我的面前，我便要采取步骤，逼阁下就范。
+**先生**：我谨代表英国海军部奉告阁下：迪姆彻奇的学堂先生拉什先生（Mister Rash）现已失踪。我深信，有一位权势人物正为自己的图谋把罗姆尼湿地组织起来。有人在向法国偷运羊毛；从这些偷运行动调度的精妙来看，我知道，幕后必有一个有教养的头脑在主持大局。阁下全然漠不关心的态度，使我不由得疑心到您身上。身为湿地税平准官，您正处在一个足以操纵这一图谋的稳妥位置上；因此我已采取强硬手段，扣押了令郎丹尼斯·科布特先生的人身。若在今后二十四小时之内，那位不幸的学堂先生的身子——无论死活——不押送到我的面前，我便要采取步骤，逼阁下就范。
 
 [签名]
 
@@ -5259,7 +5207,7 @@ The mildewed sacking, wet with the dense mist, had severed in the fall; the thre
 Jerk’s gallows had borne fruit.
 
 ===Chinese===
-这时雾浓极了，杰尔克那座绞架，老远根本望不见；两人过了沟渠上那条独板小桥，把绞架山（Gallows Tree Hill）爬到半坡，方才看清了它。可一看之下，杰里立刻蹿上前去，嚷道：“谁动过我这袋柴枝？”
+这时雾浓极了，杰尔克那座绞架，老远根本望不见；两人过了沟渠上那条独板小桥，把绞架树山（Gallows Tree Hill）爬到半坡，方才看清了它。可一看之下，杰里立刻蹿上前去，嚷道：“谁动过我这袋柴枝？”
 
 麻袋已经破了，破口里伸出一只手来。杰里抓住那只手就拽。锈链吱嘎直响，朽坏的一环崩断了，绞架树上那颗骇人的果实便砸在年轻刽子手身上，把他压倒在地。伊莫金惊叫一声，把它从他身上拖开，杰尔克手脚并用爬了起来。接着，两人都看清了。
 
@@ -5343,9 +5291,9 @@ A shrill whistle sounded from the garden; down went Morgan Walters’s head; and
 “You did well, my man,” said the captain. “And now, potboy, after that little experiment I’ll know how to proceed, how to prescribe like an analyzing apothecary, so, as it’s Sunday tomorrow, which ain’t far off now, we’ll get back to the Ship Inn, bo’sun, and you can light us there, whilst Morgan Walters can change his clothes and get back and to sleep.”
 
 ===Chinese===
-“打出去啦！”水手长在花园里喊了一声，随即从窗口翻身爬进屋来，回手掩上了窗板。
+“跑掉啦！”水手长在花园里喊了一声，随即从窗口翻身爬进屋来，回手掩上了窗板。
 
-“说真的，先生，”摩根·沃尔特斯说，“真到了节骨眼上，叫人打那么一下的滋味我倒不放在心上，只是这一阵干等，实在不是滋味。”
+“说真的，先生，”摩根·沃尔特斯说，“真到了节骨眼上，低头躲那一下我倒不放在心上，只是这一阵干等，实在不是滋味。”
 
 “干得漂亮，伙计，”上校说。“好了，酒保，经过这番小小的试验，我知道该怎么行事了，知道该像药剂师析药配方那样对症开方了。眼看明天就是礼拜天，时候也不早；水手长，咱们回‘船’酒馆（the Ship Inn）去吧，你在头里照路；摩根·沃尔特斯呢，换下这身衣裳，回家睡觉去。”
 
@@ -5389,7 +5337,7 @@ The villagers had it announced to them at the morning service that, in order to 
 
 就这样，礼拜天清晨到来时，又出了两桩怪事：头一桩，摩根·沃尔特斯不见了踪影，连那身牧师衣裳也一并无影无踪；第二桩，辛医生一回到牧师宅，便发现墙上又添了一道狰狞的新口子，他着实庆幸自己昨夜是在议事厅里过的夜。
 
-晨礼拜上，村民听得宣布：为肩负一项向黑人传布福音的大使命，辛医生就在当夜离开迪姆彻奇（Dymchurch）；晚祷之后，他将乘一条渔船（lugger）动身，按约定时辰去接一艘开往牙买加的西班牙商船——那商船次日便从拉伊（Rye）港启航。于是，整个礼拜天下午，村民们一想到就要失去他们忠实的牧人、善良的朋友，无不满怀哀伤；他们沿海堤一路备下堆堆大篝火，直到利特尔斯通（Littlestone），好在那天夜里点亮火光，为他们牧师孤身一人的旅途壮胆送行。
+晨礼拜上，村民听得宣布：为肩负一项向黑人传布福音的大使命，辛医生就在当夜离开迪姆彻奇（Dymchurch）；晚祷之后，他将乘一条斜帆渔船（lugger）动身，按约定时辰去接一艘开往牙买加的西班牙商船——那商船次日便从拉伊（Rye）港启航。于是，整个礼拜天下午，村民们一想到就要失去他们忠实的牧人、善良的朋友，无不满怀哀伤；他们沿海堤一路备下堆堆大篝火，直到利特尔斯通（Littlestone），好在那天夜里点亮火光，为他们牧师孤身一人的旅途壮胆送行。
 
 ## XXXIII. Adventures in Watchbell Street / 三十三　观钟街历险
 
@@ -5409,7 +5357,7 @@ We find that we have further need of your help. The son of our squire is in the 
 Scarecrow.
 
 ===Chinese===
-动身离开迪姆彻奇（Dymchurch）之前，瓦格茨太太（Mrs. Waggetts）交给她一匣手枪和一袋火漆封口的文件。这会儿她把文件袋拆开检视。里面是两份文书。真是万幸，辛医生（Doctor Syn）发善心教过她识字。其中一份是封指示函，教她搭救乡绅公子的最省力的门路；她知道这主意错不了，因为落款处签着稻草人（Scarecrow）的大名。名号这东西算得了什么，嗯？可它的分量，比莎士比亚先生笔下认账的还要重：罗伯斯庇尔（Robespierre）的名字在法兰西意味着恐怖与权势；拿破仑的名字，在英格兰叫凶暴的保姆们改成了「波尼」（Boney），拿来吓唬小孩；同样，在罗姆尼湿地（Romney Marsh），稻草人这个名号也带着一样的斤两，因为它意味着走私贩子的全部势力都在它背后撑腰，并且会被动用来逼人服从稻草人的号令。所以伊莫金明白，她手里这两纸文书是顶用的权柄，是能叫人洗耳恭听的凭证；剩下的事，就得凭她自己的魄力、她的机变、她的胆量，再添上几分运气了。是的，只要她一字不差地照着指令办，她满有把握一切都会顺当。她把那封指示函读到烂熟于心，便拿到屋外一桶火炭上烧了。另一封信她贴身收着，因为那封信她大有用处。信是写给萨塞克斯（Sussex）郡拉伊镇观钟街（Watchbell Street）的一位律师安东尼·怀利（Antony Whyllie）的，信文如下：
+动身离开迪姆彻奇（Dymchurch）之前，瓦格茨太太（Mrs. Waggetts）交给她一匣手枪和一袋火漆封口的文件。这会儿她把文件袋拆开检视。里面是两份文书。真是万幸，辛医生（Doctor Syn）发善心教过她识字。其中一份是封指示函，教她搭救乡绅公子的最省力的门路；她知道这主意错不了，因为落款处签着稻草人（Scarecrow）的大名。名号这东西算得了什么，嗯？可它的分量，比莎士比亚先生笔下认账的还要重：罗伯斯庇尔（Robespierre）的名字在法兰西意味着恐怖与权势；拿破仑的名字，在英格兰叫凶暴的保姆们改成了“波尼”（Boney），拿来吓唬小孩；同样，在罗姆尼湿地（Romney Marsh），稻草人这个名号也带着一样的斤两，因为它意味着走私贩子的全部势力都在它背后撑腰，并且会被动用来逼人服从稻草人的号令。所以伊莫金明白，她手里这两纸文书是顶用的权柄，是能叫人洗耳恭听的凭证；剩下的事，就得凭她自己的魄力、她的机变、她的胆量，再添上几分运气了。是的，只要她一字不差地照着指令办，她满有把握一切都会顺当。她把那封指示函读到烂熟于心，便拿到屋外一桶火炭上烧了。另一封信她贴身收着，因为那封信她大有用处。信是写给萨塞克斯（Sussex）郡拉伊镇观钟街（Watchbell Street）的一位律师安东尼·怀利（Antony Whyllie）的，信文如下：
 
 我等发觉，尚有一事，须再借重君的援手。我等乡绅的公子已落入拉伊强征队（press gang）之手。为此我等特遣我等的一名信使前往君处，是个年轻姑娘，绝不会惹人起疑。君务必设法，同这姑娘一道把那年轻人救出。倘若姑娘独自归来而人未救出，我等只有一言奉告：那于你们二人都是大大的不妙；那也将是你们二人的末路。这桩艰险的营生，我等本宜多派人手助君一臂，只是无从办到，姑娘乃我等手中唯一可供差遣的仆人。不过，君自会发现，她是个机变极多、胆色极高的年轻女子；凭这些长处，再加上君那出了名的脱困本事与狡黠，想必足以成我等之愿——此既是为我等行个方便，也是为搭救君自己的性命；想必君对此多少还有些兴致。
 
@@ -5441,17 +5389,17 @@ Mr. Whyllie looked away awkwardly and, raising his hat, inquired whether Imogene
 “To do with one of my cases, I suppose,” he answered, by way of explanation, to his wife, for he had no wish that she should suspect him of having any dealings with such a handsome wench.
 
 ===Chinese===
-「哎哟老天爷，怀利先生，」老太太嚷道，「这么标致的姑娘家，冲咱们又是躬身又是屈膝的，这是做什么呀？」
+“哎哟老天爷，怀利先生，”老太太嚷道，“这么标致的姑娘家，冲咱们又是躬身又是屈膝的，这是做什么呀？”
 
-「兴许她有话要跟你讲呢，亲爱的，」律师回答他太太说。
+“兴许她有话要跟你讲呢，亲爱的，”律师回答他太太说。
 
-「那她干嘛不讲呢，先生？」小个子太太应道，一面举起眼镜，把伊莫金从头到脚打量了个遍。「好一张标致脸蛋，怀利先生，实实在在标致：又秀气又带点野，可再一琢磨呢，又野里透着秀气，随你怎么品吧。不过，哎哟老天爷，容我再说一遍，怀利先生，她这一身衣裳，可是你一辈子也难撞见的顶顶惹人嫌的一身；脚上没鞋，先生，也没袜子，先生；可两条腿生得匀称，先生，确确实实是两条好腿——不过你也犯不上盯着人家瞧，臊着这孩子，怀利先生。」
+“那她干嘛不讲呢，先生？”小个子太太应道，一面举起眼镜，把伊莫金从头到脚打量了个遍。“好一张标致脸蛋，怀利先生，实实在在标致：又秀气又带点野，可再一琢磨呢，又野里透着秀气，随你怎么品吧。不过，哎哟老天爷，容我再说一遍，怀利先生，她这一身衣裳，可是你一辈子也难撞见的顶顶惹人嫌的一身；脚上没鞋，先生，也没袜子，先生；可两条腿生得匀称，先生，确确实实是两条好腿——不过你也犯不上盯着人家瞧，臊着这孩子，怀利先生。”
 
 怀利先生好不尴尬地把脸扭开，举了举帽子，问伊莫金可是有话要同他们讲。
 
-「先生，我是为一桩顶要紧的事，来同您讲话的。」
+“先生，我是为一桩顶要紧的事，来同您讲话的。”
 
-「想必是我手头哪桩案子上的事吧，」他答道——这话是讲给太太听的，权作解释，因为他决不愿让她疑心自己同这样一个标致姑娘有什么瓜葛。
+“想必是我手头哪桩案子上的事吧，”他答道——这话是讲给太太听的，权作解释，因为他决不愿让她疑心自己同这样一个标致姑娘有什么瓜葛。
 
 ===Original===
 “Which case?” snapped the suspicious little wife.
@@ -5465,15 +5413,15 @@ Mr. Whyllie looked away awkwardly and, raising his hat, inquired whether Imogene
 “You blasphemous horror!” screamed the lady, sweeping past him into the house, for the serving-maid was holding the front door open for them.
 
 ===Chinese===
-「哪桩案子？」起了疑心的小个子太太紧逼一句。
+“哪桩案子？”起了疑心的小个子太太紧逼一句。
 
-「呃，这个，一时还真说不上来，」律师支吾道，「多半是阿普尔多尔（Appledore）那几桩田产讼案，可我也不敢打包票，因为兴许同坎弗（Canver）那场纠纷也脱得了干系。说实在的，倒更像是那桩，很有可能是那桩。多半就是，多半就是。非常可能就是那桩，不是吗，亲爱的？」
+“呃，这个，一时还真说不上来，”律师支吾道，“多半是阿普尔多尔（Appledore）那几桩田产讼案，可我也不敢打包票，因为兴许同坎弗（Canver）那场纠纷也脱不了干系。说实在的，倒更像是那桩，很有可能是那桩。多半就是，多半就是。非常可能就是那桩，不是吗，亲爱的？”
 
-「是啊，兴许*不*是那桩呢，」他太太带着讥诮回敬道。「想知道，你问一句姑娘不就得了，杵在那儿活像全镇的大傻子做什么？你一个当律师的，我自然当你嘴里长着舌头呢。」
+“是啊，兴许*不*是那桩呢，”他太太带着讥诮回敬道。“想知道，你问一句姑娘不就得了，杵在那儿活像全镇的大傻子做什么？你一个当律师的，我自然当你嘴里长着舌头呢。”
 
-「我是长着舌头，亲爱的，」律师急得叫起来，「可该死，太太，你死活不肯让我摇一摇它呀。」
+“我是长着舌头，亲爱的，”律师急得叫起来，“可该死，太太，你死活不肯让我摇一摇它呀。”
 
-「你这亵渎神明的骇人东西！」太太尖叫一声，一拂袖从他身旁进了屋——女仆正替他们撑着前门呢。
+“你这亵渎神明的骇人东西！”太太尖叫一声，一拂袖从他身旁进了屋——女仆正替他们撑着前门呢。
 
 ===Original===
 It was, by the way, a good thing for Antony Whyllie that his house was situated in a quiet corner of Watchbell Street, a very good thing, for these sudden squalls would repeatedly burst from his wife, regardless altogether of publicity.
@@ -5495,13 +5443,13 @@ With a sigh the attorney begged Imogene to follow him, and led the way into a li
 “Yes, indeed, sir,” replied the girl, and then added in a frightened voice: “If you disobey the Scarecrow, it is just as well that I should shoot you here, for all the chance you will have to get away from the penalty, and for myself—well, the consequences would be as fatal to me in either case, so you see if you do not help me by obeying the letter you will not only be killing yourself but me, too.”
 
 ===Chinese===
-「上帝保佑！这真正是岂有此理，」他嚷道，一跃而起，眼睛却还钉在信纸上。「拦我的马车，征用我的马，害我出尽了洋相，这还不算，如今竟逼我——我一个律师，一个规规矩矩的律师——去破坏我宣誓要捍卫的法律。岂有此理！真正岂有此理！我该怎么办？我又能怎么办？这件事必须让我太太知道！这封信必须让我太太读一读！」说着他便朝门口迈了一步。可伊莫金比他手快得多。她背靠着门，手枪平平端起，正对他的脑袋；律师登时没了辙。
+“上帝保佑！这真正是岂有此理，”他嚷道，一跃而起，眼睛却还钉在信纸上。“拦我的马车，征用我的马，害我出尽了洋相，这还不算，如今竟逼我——我一个律师，一个规规矩矩的律师——去破坏我宣誓要捍卫的法律。岂有此理！真正岂有此理！我该怎么办？我又能怎么办？这件事必须让我太太知道！这封信必须让我太太读一读！”说着他便朝门口迈了一步。可伊莫金比他手快得多。她背靠着门，手枪平平端起，正对他的脑袋；律师登时没了辙。
 
-「劳驾，先生，」她说，「我领的吩咐是：在我没有完全确信您会照稻草人的令旨办事之前，您不许离开这间屋子，甚至不许离开我的视线。」
+“劳驾，先生，”她说，“我领的吩咐是：在我没有完全确信您会照稻草人的令旨办事之前，您不许离开这间屋子，甚至不许离开我的视线。”
 
-「哦，真的吗？」律师叫出声来。
+“哦，真的吗？”律师叫出声来。
 
-「千真万确，先生，」姑娘答道，跟着又用发颤的声音添上一句：「您若违抗稻草人，还不如就让我在这儿把您打死，反正您想逃过惩罚，也是一点儿指望没有；至于我自己嘛——唉，两种下场对我都是死路一条。所以您瞧，您若不肯遵信行事、帮我的忙，那就不光是害死您自己，连我也一块儿害死了。」
+“千真万确，先生，”姑娘答道，跟着又用发颤的声音添上一句：“您若违抗稻草人，还不如就让我在这儿把您打死，反正您想逃过惩罚，也是一点儿指望没有；至于我自己嘛——唉，两种下场对我都是死路一条。所以您瞧，您若不肯遵信行事、帮我的忙，那就不光是害死您自己，连我也一块儿害死了。”
 
 ===Original===
 The lawyer looked blankly at Imogene, and then, retreating from the close and unpleasant proximity of the pistol, sank into his armchair.
@@ -5515,11 +5463,11 @@ Imogene lowered the weapon.
 ===Chinese===
 律师直勾勾地瞪了伊莫金半晌，然后从那杆逼得人浑身不自在的手枪跟前退开，一屁股跌进扶手椅里。
 
-「放下，姑娘！看在上天的份上把枪放下，我让人当靶子瞄着，还怎么动脑筋想事情？」
+“放下，姑娘！看在上天的份上把枪放下，我让人当靶子瞄着，还怎么动脑筋想事情？”
 
 伊莫金把枪放低了。
 
-「我真不知道该说什么好了，」可怜的老头儿接着说。「我整个儿叫雾罩住了，一点头绪也瞧不见。糊涂，糊涂——一塌糊涂。求你让我太太进来吧。哦，我真是求之不得！她纵有千般不是，替人盘算这路难题，可真是顶顶出色的好手。说实在的，我得招认，我那些动脑筋的活儿全是她替我干的。女人家有时候，你晓得，脑子好使得很——转得飞快。真是这样，你晓得。千真万确。舌头也快。我太太便是。哦，没错，真的，你晓得，她两样都占，舌头那一项，更发达到了叫人吃惊的地步。可也得给她个公道。给她个公道。脑子也是。脑子也是。一副顶精明的脑子——精明透顶。转得飞快，机灵得出奇。跟男人一般聪明，真的。说实在的，她绝对比大多数人强。她比我强。哦，没错，她就是比我强。我招认。我不自大。喏，我那些活儿全是她替我干的——这不结了。这不就证明了吗？我的讲稿也全是她替我写的。说真的，你晓得，没有她我就是个地道的废物。她指引我——千真万确指引我。是啊，单靠我自己就完蛋了。你倒说说，我凭什么本领，能从一个拉伊强征队手里把一个年轻小伙子弄出来？那是一伙顶顶亡命的恶棍，是你们一辈子也难碰上的顶顶亡命、顶顶不成器的一伙东西。」
+“我真不知道该说什么好了，”可怜的老头儿接着说。“我整个儿叫雾罩住了，一点头绪也瞧不见。糊涂，糊涂——一塌糊涂。求你让我太太进来吧。哦，我真是求之不得！她纵有千般不是，替人盘算这路难题，可真是顶顶出色的好手。说实在的，我得招认，我那些动脑筋的活儿全是她替我干的。女人家有时候，你晓得，脑子好使得很——转得飞快。真是这样，你晓得。千真万确。舌头也快。我太太便是。哦，没错，真的，你晓得，她两样都占，舌头那一项，更发达到了叫人吃惊的地步。可也得给她个公道。给她个公道。脑子也是。脑子也是。一副顶精明的脑子——精明透顶。转得飞快，机灵得出奇。跟男人一般聪明，真的。说实在的，她绝对比大多数人强。她比我强。哦，没错，她就是比我强。我招认。我不自大。喏，我那些活儿全是她替我干的——这不结了。这不就证明了吗？我的讲稿也全是她替我写的。说真的，你晓得，没有她我就是个地道的废物。她指引我——千真万确指引我。是啊，单靠我自己就完蛋了。你倒说说，我凭什么本领，能从一个拉伊强征队手里把一个年轻小伙子弄出来？那是一伙顶顶亡命的恶棍，是你们一辈子也难碰上的顶顶亡命、顶顶不成器的一伙东西。”
 
 ===Original===
 The handle of the door turned suddenly, but Imogene’s foot was not easily shifted.
@@ -5537,15 +5485,15 @@ The handle of the door turned suddenly, but Imogene’s foot was not easily shif
 ===Chinese===
 门柄忽然转动起来，可伊莫金的脚却不是那么好挪开的。
 
-「门口有什么东西堵着哪，你这笨手笨脚的庄稼汉！」怀利太太的声音在门外喊。
+“门口有什么东西堵着哪，你这笨手笨脚的庄稼汉！”怀利太太的声音在门外喊。
 
-「我知道有东西堵着，亲爱的，」做丈夫的支吾着，又转身对伊莫金说：「哦，求你放她进来吧。她一定安安静静的，我担保。」跟着又提高嗓子：「你会安安静静的，对不对，亲爱的？」
+“我知道有东西堵着，亲爱的，”做丈夫的支吾着，又转身对伊莫金说：“哦，求你放她进来吧。她一定安安静静的，我担保。”跟着又提高嗓子：“你会安安静静的，对不对，亲爱的？”
 
-「安东尼，」太太的声音喊道，「你是在跟那个标致姑娘说话吗？你管她叫亲爱的？」跟着换了宣判一般的腔调：「等我进来再说！」
+“安东尼，”太太的声音喊道，“你是在跟那个标致姑娘说话吗？你管她叫亲爱的？”跟着换了宣判一般的腔调：“等我进来再说！”
 
-「哦，天哪，天哪，她又误会我了。看在上天的份上，这会儿千万别放她进来！」可伊莫金早已把门打开，那位小个子太太已经冲了进来；她全然不理会伊莫金，一阵风似的抢过屋子，戴着连指手套的手抡圆了，结结实实赏了丈夫一记响亮的耳光。
+“哦，天哪，天哪，她又误会我了。看在上天的份上，这会儿千万别放她进来！”可伊莫金早已把门打开，那位小个子太太已经冲了进来；她全然不理会伊莫金，一阵风似的抢过屋子，戴着连指手套的手抡圆了，结结实实赏了丈夫一记响亮的耳光。
 
-「这下子，你总可以规规矩矩像个体面的有妇之夫了，像个你这样的老古板了，像一切你本来该是、却不是、也永远成不了的样子了！如今你肯规矩了吧，你这真正骇人的老东西？」
+“这下子，你总可以规规矩矩像个体面的有妇之夫了，像个你这样的老古板了，像一切你本来该是、却不是、也永远成不了的样子了！如今你肯规矩了吧，你这真正骇人的老东西？”
 
 ===Original===
 “Certainly, my love,” meekly replied the lawyer, “but do look at this young lady.”
@@ -5559,15 +5507,15 @@ The handle of the door turned suddenly, but Imogene’s foot was not easily shif
 “I am afraid it is me that you will be thinking a virago,” answered the girl, still feigning fear in her voice, “but indeed I cannot help myself. This unpleasant situation has been forced upon me.”
 
 ===Chinese===
-「一定规矩，亲爱的，」律师服服帖帖地答道，「不过您倒是瞧瞧这位小姐呀。」
+“一定规矩，亲爱的，”律师服服帖帖地答道，“不过您倒是瞧瞧这位小姐呀。”
 
-「我的老天爷！」她这才朝伊莫金一望，失声叫道，「她手里要是没攥着一杆手枪，那你就不算傻子了，安东尼！」
+“我的老天爷！”她这才朝伊莫金一望，失声叫道，“她手里要是没攥着一杆手枪，那你就不算傻子了，安东尼！”
 
-「她手里实实在在攥着一杆手枪，亲爱的；你要是再不想个法子解这个围，我不光要做傻子，还要做死傻子了呢。」
+“她手里实实在在攥着一杆手枪，亲爱的；你要是再不想个法子解这个围，我不光要做傻子，还要做死傻子了呢。”
 
-「那么请问，到底是什么难题呀？」她问道，目光从吓坏了的丈夫移到这个出格的姑娘身上。「哦，把枪放低些好不好，亲爱的？我又不会立刻把你一口吞了。我不过管着家里这个傻瓜丈夫，不让他越出本分，你总不至于就把我当成个十足的悍妇吧。」
+“那么请问，到底是什么难题呀？”她问道，目光从吓坏了的丈夫移到这个出格的姑娘身上。“哦，把枪放低些好不好，亲爱的？我又不会立刻把你一口吞了。我不过管着家里这个傻瓜丈夫，不让他越出本分，你总不至于就把我当成个十足的悍妇吧。”
 
-「只怕被当成悍妇的该是我才对，」姑娘答道，声音里仍装着害怕，「可我实在是没有法子。这难堪的局面是硬逼到我头上来的。」
+“只怕被当成悍妇的该是我才对，”姑娘答道，声音里仍装着害怕，“可我实在是没有法子。这难堪的局面是硬逼到我头上来的。”
 
 ===Original===
 But the old lady cut in again with: “I beseech you both to cease making melodramatic idiots of yourselves and tell me calmly and clearly what all this to-do is about. Now, Antony, speak up and tell me all about it. Come along, sir, make haste and tell me if you have any ideas left in that silly head of yours. No doubt you’ve been getting yourself into another pretty mess. Isn’t it enough for you that you go out, sir, a-driving and get robbed of your coach and cattle? I should really have thought that had been quite enough to keep you out of mischief for a day or two. But no! Here you are in trouble again. No doubt you have quite forgotten the little lecture I read to you upon that occasion?”
@@ -5577,11 +5525,11 @@ But the old lady cut in again with: “I beseech you both to cease making melodr
 “Oh, yes, you have forgotten it,” went on the irrepressible lady. “You must have done so. Now tell me what on earth have you been doing to make this handsome girl behave in such a ridiculous fashion?”
 
 ===Chinese===
-老太太却又插进话来：「我求你们两位，别再演这出闹剧耍宝了，安安静静、清清楚楚地告诉我，这一通折腾到底为的什么。好了，安东尼，大声说，一五一十都讲给我听。来吧，先生，趁你那傻脑袋里还剩点主意，赶快讲。不用问，你又给自己惹出一场好乱子来了。先生，你出门坐了趟车，叫人把马车连同马匹都劫了去，这还不够你受用的吗？我实在以为，单凭这一桩，总够你安分个一天两天的了。可不成！你瞧你，又惹上麻烦了。不用问，那天我念给你听的那番小小训话，你准是忘得一干二净了吧？」
+老太太却又插进话来：“我求你们两位，别再演这出闹剧耍宝了，安安静静、清清楚楚地告诉我，这一通折腾到底为的什么。好了，安东尼，大声说，一五一十都讲给我听。来吧，先生，趁你那傻脑袋里还剩点主意，赶快讲。不用问，你又给自己惹出一场好乱子来了。先生，你出门坐了趟车，叫人把马车连同马匹都劫了去，这还不够你受用的吗？我实在以为，单凭这一桩，总够你安分个一天两天的了。可不成！你瞧你，又惹上麻烦了。不用问，那天我念给你听的那番小小训话，你准是忘得一干二净了吧？”
 
-「没有忘，亲爱的，我断不敢忘，我向你担保。至今历历在目，我向你起誓。」的确，这小老头儿每回不当心往椅子上一坐，总还分明觉出一阵拖鞋加身的怪滋味。
+“没有忘，亲爱的，我断不敢忘，我向你担保。至今历历在目，我向你起誓。”的确，这小老头儿每回不当心往椅子上一坐，总还分明觉出一阵拖鞋加身的怪滋味。
 
-「哦，得了吧，你就是忘了，」那压不住阵脚的太太接着说。「你准是忘了。现在你老实讲，你到底干了什么好事，叫这么标致的姑娘做出这等荒唐的举动来？」
+“哦，得了吧，你就是忘了，”那压不住阵脚的太太接着说。“你准是忘了。现在你老实讲，你到底干了什么好事，叫这么标致的姑娘做出这等荒唐的举动来？”
 
 ===Original===
 With one hand still rubbing his boxed ear and with the other holding out to his wife the terrible letter, the lawyer explained as coherently as possible the whole situation. He told the facts in a timid voice, for he was greatly troubled as to how his wife would take it, but her manner was the most shocking surprise to him, it was so entirely different from anything he might have expected, for when she heard about the press gang, she clapped her little mittens together, and, laughing aloud, urged her husband to go on with the tale which she found the most refreshing she had heard for a month of Sundays, and at the conclusion she gave way to the most extraordinary capers of excitement, literally tripping round and round the table, exclaiming that nothing could have been more fortunate. “La, sir,” she cried, “this little affair is truly a Godsend to me.”
@@ -5597,17 +5545,17 @@ With one hand still rubbing his boxed ear and with the other holding out to his 
 “Old scores, my love? Old scores?”
 
 ===Chinese===
-律师一只手还揉着挨了耳光的耳朵，另一只手把那封可怕的信递给太太，竭力把事情原原本本、条理清楚地讲了一遍。他陈述情由时声音发怯，因为他大费踌躇，不知太太听了会作何反应；谁知太太的态度却叫他大吃一惊，跟他所能预想的任何情形都全然不同：一听强征队三个字，她把两只小连指手套一拍，放声大笑起来，还催丈夫往下讲——在她听来，这是她多少个礼拜以来听过的顶顶痛快的一桩故事；听到末了，她更是乐得忘乎所以，当真绕着桌子一圈又一圈地旋转雀跃，嘴里直嚷天底下再没有比这更凑巧的事了。「哎呀，先生，」她叫道，「这桩小小的差事，真正是老天爷赏给我的恩典！」
+律师一只手还揉着挨了耳光的耳朵，另一只手把那封可怕的信递给太太，竭力把事情原原本本、条理清楚地讲了一遍。他陈述情由时声音发怯，因为他大费踌躇，不知太太听了会作何反应；谁知太太的态度却叫他大吃一惊，跟他所能预想的任何情形都全然不同：一听强征队三个字，她把两只小连指手套一拍，放声大笑起来，还催丈夫往下讲——在她听来，这是她多少个礼拜以来听过的顶顶痛快的一桩故事；听到末了，她更是乐得忘乎所以，当真绕着桌子一圈又一圈地旋转雀跃，嘴里直嚷天底下再没有比这更凑巧的事了。“哎呀，先生，”她叫道，“这桩小小的差事，真正是老天爷赏给我的恩典！”
 
-「怎么就恩典了？」律师愕然问道。
+“怎么就恩典了？”律师愕然问道。
 
-「嗐，你这蠢得离谱的榆木脑袋！强征队的头儿是谁，嗯？你回答我这一句，答案就有了。」
+“嗐，你这蠢得离谱的榆木脑袋！强征队的头儿是谁，嗯？你回答我这一句，答案就有了。”
 
-「是塔夫顿上尉（Captain Tuffton），对吧，亲爱的？」律师说。
+“是塔夫顿上尉（Captain Tuffton），对吧，亲爱的？”律师说。
 
-「塔夫顿上尉，当然是塔夫顿上尉，」他太太说。「千真万确是塔夫顿上尉。那个叫人忍无可忍的花花公子，那个浑身香水气、可恶透顶的浪荡子——这一回，我可要跟他清算老账了。」
+“塔夫顿上尉，当然是塔夫顿上尉，”他太太说。“千真万确是塔夫顿上尉。那个叫人忍无可忍的花花公子，那个浑身香水气、可恶透顶的浪荡子——这一回，我可要跟他清算老账了。”
 
-「老账，亲爱的？什么老账？」
+“老账，亲爱的？什么老账？”
 
 ===Original===
 “La, sir, have you utterly forgotten how he snubbed me at Lady Rivers’s card party and again at his lordship’s water picnic? Has that slipped your memory, too? How he got that appallingly painted besom of a Parisian actress to imitate me to my face? Lord love you, Mister Whyllie, I have long sworn to get even with that young idiot. Why, it was only this morning that I was puzzling out a thousand schemes all through church for his undoing, and here comes a direct answer to my prayers, and you seem to have covered yourself with the blues about it. Why, Mister Whyllie, here is not only a chance to humble him to the dust, but a most admirable occasion for his disgrace as well.”
@@ -5619,13 +5567,13 @@ With one hand still rubbing his boxed ear and with the other holding out to his 
 The lawyer stared at his wife blankly, then genuine concern for that lady’s health getting the better of his amazement, he said: “Can I fetch you your salts or anything, my love? Your pounce box or your vinaigrette? for I declare that you are wandering in your mind, my poor dear. I never had a niece in all my life, my love, and as for the British East India Company—well, I have heard of it, of course, but little else indeed—very little else.”
 
 ===Chinese===
-「哎呀，先生，他在里弗斯夫人（Lady Rivers）的牌会上冷落我，又在勋爵大人的水上野宴上冷落我，你忘得精光了吗？这个也从你记性里溜了？他找来那个脂粉涂得吓死人的巴黎戏子，当着我的面学我的模样，这个也忘了？老天爷在上，怀利先生，我早就赌下咒来，非跟那个小浑蛋扯个平不可。怎么了，就在今天早晨，整场礼拜的工夫，我还在心里千条万条地盘算着整治他的计策；如今祷告的回音应声而至，你倒好，为这事把自己裹了一身愁云惨雾。怎么了，怀利先生，这不光是叫他低头认栽的机会，还是叫他当众出丑的绝妙良机呢。」
+“哎呀，先生，他在里弗斯夫人（Lady Rivers）的牌会上冷落我，又在勋爵大人的水上野宴上冷落我，你忘得精光了吗？这个也从你记性里溜了？他找来那个脂粉涂得吓死人的巴黎戏子，当着我的面学我的模样，这个也忘了？老天爷在上，怀利先生，我早就赌下咒来，非跟那个小浑蛋扯个平不可。怎么了，就在今天早晨，整场礼拜的工夫，我还在心里千条万条地盘算着整治他的计策；如今祷告的回音应声而至，你倒好，为这事把自己裹了一身愁云惨雾。怎么了，怀利先生，这不光是叫他低头认栽的机会，还是叫他当众出丑的绝妙良机呢。”
 
-「听你这么说我真高兴，」丈夫如此评道。「可我到死也看不出，你打算从哪儿下手。」
+“听你这么说我真高兴，”丈夫如此评道。“可我到死也看不出，你打算从哪儿下手。”
 
-「靠眼前这位姑娘帮忙呀，笨蛋，再靠你那位印度回来的漂亮侄女的迷人丰姿——她刚从英国东印度公司（British East India Company）继承了一大笔家财，回英格兰来了。」
+“靠眼前这位姑娘帮忙呀，笨蛋，再靠你那位印度回来的漂亮侄女的迷人丰姿——她刚从英国东印度公司（British East India Company）继承了一大笔家财，回英格兰来了。”
 
-律师直瞪瞪地望着太太，跟着，对太太贵体安康的真切关切压过了他的惊愕，他说道：「我去把您的嗅盐拿来可好，亲爱的？或是您的香粉盒、香嗅瓶什么的？因为我敢说，您这是神志错乱了，我可怜的亲爱的。我这一辈子从没有什么侄女，亲爱的；至于英国东印度公司嘛——呃，我自然听说过，此外就实在所知无多了——实在所知无多。」
+律师直瞪瞪地望着太太，跟着，对太太贵体安康的真切关切压过了他的惊愕，他说道：“我去把您的嗅盐拿来可好，亲爱的？或是您的香粉盒、香嗅瓶什么的？因为我敢说，您这是神志错乱了，我可怜的亲爱的。我这一辈子从没有什么侄女，亲爱的；至于英国东印度公司嘛——呃，我自然听说过，此外就实在所知无多了——实在所知无多。”
 
 ===Original===
 “Well, for today you will have to know a good deal about it,” said Mrs. Whyllie, “so you had better step into the library and read up its history, and as to your niece, your favourite niece, you will please do me the favour of remembering that you possess her, too, sir. Now, then, Mistress,” addressing Imogene, “as soon as this husband of mine has taken himself off, I’ll tell you your part in this affair.” Taking the hint, the lawyer beat a retreat to the library, gladly leaving the difficult business in the hands of his wife. “Now, girl,” she went on when they were alone, “I suppose I shouldn’t be very far wrong if I surmised that you are head over ears in love with this young man that the press gang has taken, eh?”
@@ -5639,15 +5587,15 @@ The lawyer stared at his wife blankly, then genuine concern for that lady’s he
 “Good!” replied the old lady. “Then come upstairs with me.”
 
 ===Chinese===
-「哼，那从今天起，你就得好好地知道它一通了，」怀利太太说。「你还是进书房去，把它的历史好好读上一读；至于你那位侄女，你最心爱的侄女，也请你赏个脸记住：她也是你的，先生。好了，姑娘，」她转向伊莫金说道，「等我这个丈夫一走开，我就告诉你，你在这桩事里要扮演什么角色。」律师会意，退避三舍进了书房，乐得把这桩难缠的事交到他太太手里。「好了，姑娘，」屋里只剩她们两人时，她接着说，「要是我猜得不算太离谱，你跟强征队抓走的那个年轻人，是深深爱着，爱得没顶了，嗯？」
+“哼，那从今天起，你就得好好地知道它一通了，”怀利太太说。“你还是进书房去，把它的历史好好读上一读；至于你那位侄女，你最心爱的侄女，也请你赏个脸记住：她也是你的，先生。好了，姑娘，”她转向伊莫金说道，“等我这个丈夫一走开，我就告诉你，你在这桩事里要扮演什么角色。”律师会意，退避三舍进了书房，乐得把这桩难缠的事交到他太太手里。“好了，姑娘，”屋里只剩她们两人时，她接着说，“要是我猜得不算太离谱，你跟强征队抓走的那个年轻人，是深深爱着，爱得没顶了，嗯？”
 
-「是的，我爱他，」姑娘平静地说。
+“是的，我爱他，”姑娘平静地说。
 
-「啊！」太太叹道，「这就对了。那么我再猜一句：为了救他，不叫他给装上船送去打仗，你什么都肯干，嗯？」
+“啊！”太太叹道，“这就对了。那么我再猜一句：为了救他，不叫他给装上船送去打仗，你什么都肯干，嗯？”
 
-「为了救他脱离那个险境，我什么都肯干，」姑娘说。
+“为了救他脱离那个险境，我什么都肯干，”姑娘说。
 
-「好！」老太太答道。「那就跟我上楼来。」
+“好！”老太太答道。“那就跟我上楼来。”
 
 ===Original===
 Out of the room and across the little hall they went, and so up the broad white staircase to the dearest little bedroom imaginable, with a small four-posted bed with chintz frills and hangings, and a dressing-table set with bright silver ornaments.
@@ -5659,15 +5607,15 @@ Out of the room and across the little hall they went, and so up the broad white 
 ===Chinese===
 她们出了屋子，穿过小门厅，走上宽宽的白楼梯，来到一间任你怎么想也想不出的顶可爱的小卧房：一张小小的四柱床，垂着细棉布的褶边和帐幔；一张梳妆台，摆着亮晶晶的银饰。
 
-「这间屋子就是给你的了，亲爱的，也就是给我那位印度来的漂亮侄女的，明白了吗？现在我要请你换换衣裳，换上随便哪件漂亮裙衫；还有一层，你得知道，亲爱的：我结过两回婚。头一婚，我得告诉你，亲爱的，我有过一个女儿，一个真正美丽的女儿。那自然是多年以前的事了，可在我记忆里，她正是你这个年纪——对了，你今年多大，亲爱的？」
+“这间屋子就是给你的了，亲爱的，也就是给我那位印度来的漂亮侄女的，明白了吗？现在我要请你换换衣裳，换上随便哪件漂亮裙衫；还有一层，你得知道，亲爱的：我结过两回婚。头一婚，我得告诉你，亲爱的，我有过一个女儿，一个真正美丽的女儿。那自然是多年以前的事了，可在我记忆里，她正是你这个年纪——对了，你今年多大，亲爱的？”
 
-「十六岁上下，兴许有十七了，」伊莫金说。
+“十六岁上下，兴许有十七了，”伊莫金说。
 
 ===Original===
 “Ah, well, my daughter was just nineteen when she died,” went on the old lady. “She was all I had in the world, for her father had died when she was quite a child. Yes, she was all that I had to love for fifteen years, and when she was taken I was so desperately lonely that in a weak moment I married that foolish Mister Whyllie, who is really very kindhearted and quite a good man, but, oh! how dull! Indeed, my dear, he would never have been in the position he is now if I hadn’t pushed him there. You see, my dear, he hasn’t much brain. Why, he cannot boast a third of my power, but on the whole I am glad that I married him, because he has given me such a lot to do helping him deceive other people that he isn’t a born fool. But I really must not talk such a lot, for we have a deal to do, my dear. But I must just explain this: I spent a good deal of money upon pretty frocks for my daughter, and, oh! how sweet she used to look in them. Well worth the money it was, my dear, to see her look so pretty. Now every one of these dresses I have kept, and kept carefully, too. If the sweet child came back to me now, she would find all her things as well cared for, as clean, and as fresh as when she left me, for this was her room (this house belongs to me, my dear, not to that fool downstairs), and in these chests and in that oaken tallboy there I have kept everything that reminds me of my darling. See!” And taking a key from a casket upon the chimneypiece she unlocked the tall oak cupboard, displaying to Imogene’s gaze a sight to make her stand entranced. The daintiest dresses were there, and in the brassbound coffer at the end of the bed the most costly laces and fine linen, and all kept sweet and pure in a strong scent of lavender. From these sacred treasures the old lady made selections, and by the time that the gong had sounded for the three o’clock dinner, instead of the handsome, dashing fisher-girl, there sat before the mirror, having the finishing touches put to her beautiful hair, done in the height of the fashion then existing, a beautiful young girl in a gown of country splendour, jewels glistening in her hair, and a diamond brooch of great beauty clasped into a lace fichu which set off her shapely neck to great advantage.
 
 ===Chinese===
-「唉，可惜，我女儿死的时候刚满十九岁，」老太太接着说。「她是我在人世上仅有的一切，她父亲在她还很小的时候就故去了。是的，十五年光阴里，她就是我全部的疼爱；她一被上帝召了去，我孤苦得没了着落，一时软弱，就嫁了怀利那个傻先生。他心肠倒是真热，人也不坏，可是，哦！多么乏味！说实在的，亲爱的，我若不把他推到如今这个位子上，他一辈子也坐不上去。你要明白，亲爱的，他脑子有限。他浑身的本事，还夸口不上我的三分之一；不过大体说来，嫁了他我也不悔，因为他给了我那么多营生——帮着他去哄骗旁人——足见他还不是个天生的傻瓜。可我真不该这样絮叨，亲爱的，我们要办的事多着呢。只是有一样，我必须说明白：当年我在女儿的漂亮裙衫上，花过好大一把钱；她穿起来，哦，多么标致！瞧着她的俊模样，亲爱的，那钱花得值。这些裙衫，如今我一件也没丢，件件都细心收着。要是那可爱的孩子如今回到我身边，她会看见她所有的东西都保管得好好的，干干净净、清清爽爽，同她离开我的时候一模一样；因为这间屋子就是她的屋子（这房子是我的，亲爱的，不是楼下那个傻子的），这些箱匣里、还有那边那口栎木高柜里，凡是能叫我想起我心肝的东西，我都收在里面。瞧！」她从壁炉台上一只小匣里取出一把钥匙，开了那口高大的栎木立柜；眼前展现在伊莫金面前的景象，叫她看得出了神：那里头是顶顶精致的裙衫；床尾一只包着铜皮的小柜里，是最名贵的花边和细亚麻布；件件东西都让浓烈的薰衣草香熏得芬芳洁净。老太太从这些珍爱的宝物里拣选起来；等三点钟正餐的锣声敲响，坐在镜前、由人替她一头梳得入时极了的秀发做最后梳理的，已不是那个俊俏利落的渔家姑娘，而是一位美丽的少女：身上一袭乡间华服，发间宝光闪烁，一枚绝美的钻石胸针扣着蕾丝三角胸巾，把她那秀美的脖颈衬托得分外动人。
+“唉，可惜，我女儿死的时候刚满十九岁，”老太太接着说。“她是我在人世上仅有的一切，她父亲在她还很小的时候就故去了。是的，十五年光阴里，她就是我全部的疼爱；她一被上帝召了去，我孤苦得没了着落，一时软弱，就嫁了怀利那个傻先生。他心肠倒是真热，人也不坏，可是，哦！多么乏味！说实在的，亲爱的，我若不把他推到如今这个位子上，他一辈子也坐不上去。你要明白，亲爱的，他脑子有限。他浑身的本事，还夸口不上我的三分之一；不过大体说来，嫁了他我也不悔，因为他给了我那么多营生——帮着他去哄骗旁人，叫大家看不出他是个天生的傻瓜。可我真不该这样絮叨，亲爱的，我们要办的事多着呢。只是有一样，我必须说明白：当年我在女儿的漂亮裙衫上，花过好大一把钱；她穿起来，哦，多么标致！瞧着她的俊模样，亲爱的，那钱花得值。这些裙衫，如今我一件也没丢，件件都细心收着。要是那可爱的孩子如今回到我身边，她会看见她所有的东西都保管得好好的，干干净净、清清爽爽，同她离开我的时候一模一样；因为这间屋子就是她的屋子（这房子是我的，亲爱的，不是楼下那个傻子的），这些箱匣里、还有那边那口栎木高柜里，凡是能叫我想起我心肝的东西，我都收在里面。瞧！”她从壁炉台上一只小匣里取出一把钥匙，开了那口高大的栎木立柜；眼前展现在伊莫金面前的景象，叫她看得出了神：那里头是顶顶精致的裙衫；床尾一只包着铜皮的小柜里，是最名贵的花边和细亚麻布；件件东西都让浓烈的薰衣草香熏得芬芳洁净。老太太从这些珍爱的宝物里拣选起来；等三点钟正餐的锣声敲响，坐在镜前、由人替她一头梳得入时极了的秀发做最后梳理的，已不是那个俊俏利落的渔家姑娘，而是一位美丽的少女：身上一袭乡间华服，发间宝光闪烁，一枚绝美的钻石胸针扣着蕾丝三角胸巾，把她那秀美的脖颈衬托得分外动人。
 
 ===Original===
 While she had been dressing the girl the old lady had with great tact got all of Imogene’s history out of her, at least as much of it as she knew, and just before they stepped from the room, as she surveyed her protégée with admiration, she held up her little quaint face and requested Imogene to kiss her, which she did.
@@ -5677,7 +5625,7 @@ While she had been dressing the girl the old lady had with great tact got all of
 ===Chinese===
 老太太替姑娘装扮的这阵工夫，言语间手段高明，已把伊莫金的来历套问了个一清二楚——至少她自己所知道的那一部分。临出房门，她带着满心的赞赏端详着自己一手栽培的人，仰起那张希奇的小脸，要伊莫金亲亲她；伊莫金依言亲了。
 
-「好了，亲爱的，咱们下楼用饭去。吃饭的工夫，我就一五一十地告诉你，咱们该怎么动手。还有，」她兴致勃勃地添上一句，「那位乡绅公子——我看他是个有福气的年轻人——他若不娶你，哼，我亲自拿马鞭抽他，没错儿，连他老子一块儿抽；再认你做我的亲闺女。有你这样的人才在屋里养眼，该是多舒心的事；要知道，亲爱的，你比我家怀利那个傻先生俊多了。」说罢，她轻快地一步三跳下了楼，光彩照人的伊莫金跟在后面。
+“好了，亲爱的，咱们下楼用饭去。吃饭的工夫，我就一五一十地告诉你，咱们该怎么动手。还有，”她兴致勃勃地添上一句，“那位乡绅公子——我看他是个有福气的年轻人——他若不娶你，哼，我亲自拿马鞭抽他，没错儿，连他老子一块儿抽；再认你做我的亲闺女。有你这样的人才在屋里养眼，该是多舒心的事；要知道，亲爱的，你比我家怀利那个傻先生俊多了。”说罢，她轻快地一步三跳下了楼，光彩照人的伊莫金跟在后面。
 
 ===Original===
 Had Imogene been in reality the old lady’s daughter, returned to her from the dim side of the veil, she could not have been shown more kindly love and attention. Even Mr. Whyllie got a happy time of it, for the little old lady was in the best of tempers, entirely at peace and lighthearted. Indeed at the conclusion of the meal the lawyer found himself pushed into a comfortable chair with a small table at his side upon which stood a fine old bottle of port, and to his utter astonishment his wife standing near with a churchwarden pipe filled with tobacco and a lighted paper spill all ready for him. So he also began to bless the coming of his niece from India, wishing that she had been invented sooner and that she was going to remain in the house to the end of the proverbial chapter.
@@ -5783,7 +5731,7 @@ The valet again made a brilliant suggestion that if he would take the pains to r
 
 男仆又献上一条妙策：只消他肯费神把信读上一遍，多半便见分晓。于是这位香喷喷的军人摆出一副百无聊赖的神气，把字条从头到尾读了一遍，随即将它往梳妆台上一撂，满脸都是自鸣得意的笑。
 
-“她请我今天下午去拜望她，我的好朋友。她一心巴望旧事一笔勾销，还指望我到府上叨扰一个钟头，吃她一顿，好把从前的种种龃龉一并埋葬。她还说她有个外甥女，家财豪富，才从印度回来；她盼着让这位外甥女有幸会一会拉伊（Rye）单身汉里的头挑人物。我的好朋友，咱们活的这是个什么年头！这样大胆又不知害臊的保媒拉纤，我从来没听说过。唔，我想，在这种老天爷都不照看的小窟窿地方，这也是意料中事：能挑的单身汉实在少得可怜，又不懂得怎样把举止弄得体面些，更不必说衣裳了。”
+“她请我今天下午去拜望她，我的好朋友。她一心巴望旧事一笔勾销，还指望我到府上叨扰一个钟头，吃她一顿，好把从前的种种龃龉一并埋葬。她还说她有个侄女，家财豪富，才从印度回来；她盼着让这位侄女有幸会一会拉伊（Rye）单身汉里的头挑人物。我的好朋友，咱们活的这是个什么年头！这样大胆又不知害臊的保媒拉纤，我从来没听说过。唔，我想，在这种老天爷都不照看的小窟窿地方，这也是意料中事：能挑的单身汉实在少得可怜，又不懂得怎样把举止弄得体面些，更不必说衣裳了。”
 
 ===Original===
 “Besides, sir,” the valet ventured to remark, “the red cloth of the military has a great attraction for matchmakers. It is always so very respectable, and it carries a most remarkable tone with it, to be sure, sir.”
@@ -5795,7 +5743,7 @@ The valet again made a brilliant suggestion that if he would take the pains to r
 ===Chinese===
 “况且，先生，”男仆斗胆插了一句，“军人的红呢子衣裳，对媒人们向来有极大的魔力。它瞧着就那么体面，还自带一股顶了不起的气派，这可是真的，先生。”
 
-“好吧，反正我看我还是去，”那位受不了的人物接着说，“去瞧一瞧那位外甥女。虽说论姿色我实在不敢指望什么——瞧那位老姑母的成色，外甥女少说也有四十了。不过，逗她一逗，倒也不失为一桩消遣。逗弄老处女的那门有趣的艺术，你实践过没有？没有的话，不妨练练，我的好朋友，这里头自有它的滑稽；说实话，如今留给咱们的，差不多也就剩下滑稽了，是不是？赶快，我的好朋友！不，你这蠢货，我今天不当值。我要剑干什么？剑这东西，偏偏在最不凑巧的时刻可恶地绊人的腿。它们分明是一堆毫无用处的累赘，我不明白怎么还不把它们废掉。叮叮当当的鬼东西，永远搁不对地方，专趁人最不留神的时候把人绊个跟头。我带手杖。不对，不对，你这十足的犹大，当然是带那根绯红穗子的。还有我的香盒——不对，不对，那是鼻烟盒。我讨厌鼻烟。你知道我只要能不带上它就尽量不带，它顶讨嫌的毛病，就是往人鼻子里钻，惹得人喷嚏打得死去活来。好了，我的帽子，还有——不，斗篷就免了吧。斗篷这东西，我的好朋友，顶招人烦的毛病，就是遮住腰身的曲线。而我真的认为，哪怕是最恨我的人，也不得不承认，我这腰身的曲线完完全全、彻头彻尾地标准。好，现在怎么样，嗯？世界上顶爱挑剔的贴身男仆，可还有什么要补救的、要建议的？我看这领巾也就只能收拾到这个地步了吧？”
+“好吧，反正我看我还是去，”那位受不了的人物接着说，“去瞧一瞧那位侄女。虽说论姿色我实在不敢指望什么——瞧那位老姑母的成色，侄女少说也有四十了。不过，逗她一逗，倒也不失为一桩消遣。逗弄老处女的那门有趣的艺术，你实践过没有？没有的话，不妨练练，我的好朋友，这里头自有它的滑稽；说实话，如今留给咱们的，差不多也就剩下滑稽了，是不是？赶快，我的好朋友！不，你这蠢货，我今天不当值。我要剑干什么？剑这东西，偏偏在最不凑巧的时刻可恶地绊人的腿。它们分明是一堆毫无用处的累赘，我不明白怎么还不把它们废掉。叮叮当当的鬼东西，永远搁不对地方，专趁人最不留神的时候把人绊个跟头。我带手杖。不对，不对，你这十足的犹大，当然是带那根绯红穗子的。还有我的香盒——不对，不对，那是鼻烟盒。我讨厌鼻烟。你知道我只要能不带上它就尽量不带，它顶讨嫌的毛病，就是往人鼻子里钻，惹得人喷嚏打得死去活来。好了，我的帽子，还有——不，斗篷就免了吧。斗篷这东西，我的好朋友，顶招人烦的毛病，就是遮住腰身的曲线。而我真的认为，哪怕是最恨我的人，也不得不承认，我这腰身的曲线完完全全、彻头彻尾地标准。好，现在怎么样，嗯？世界上顶爱挑剔的贴身男仆，可还有什么要补救的、要建议的？我看这领巾也就只能收拾到这个地步了吧？”
 
 “就是布鲁梅尔先生（Brummel）本人过目，也会让它通过的。”
 
@@ -6043,7 +5991,7 @@ The great Bible skimmed over the side of the pulpit and struck the captain’s h
 “There was a man hanged at Rye. His name was Clegg. So it has always been believed. But the real Clegg was never hanged at Rye. Clegg had the laugh on the authorities all his life, and certainly he had the laugh on them at his hanging, for he was never hanged at all, although he was present to see the affair conducted all properly. Oh, yes, indeed, he was present to read the prayers over the man whom he had got to take his place. You see, my dear brethren, it was all so ridiculously simple. The man condemned for the Rye tavern murder was one of Clegg’s own men, and, most fortunate for Clegg, the rascal had a daughter that he loved—that everybody loved. This girl would have no guardian had the murderer betrayed his great captain, and this is how the captain saved his life: Visiting the condemned man in prison, he bargained for his life. The murderer confessed to the parson that he was Clegg, and so got a public hanging, quite a big affair, in fact, a funeral of which a lord might well have been proud. So you see he got well paid for taking Clegg’s adventures upon his shoulders. He received the curses of the military and the admiration of the countryside as he marched with the redcoats to the scaffold, and the joke of it all was that the solemn-eyed parson who was exhorting the poor fellow to repentance till his body jangled in the chains was hardly able to keep back his laughter, for the idea of Clegg, the notorious pirate, being a country parson had of course not occurred to anyone. Funny it certainly was, although there were only two to enjoy the joke—myself and my friend on the gallows. Funny the end was then; funnier the end will be now; for our good friend Captain Collyer, having come down here to discover the ringleader of the wool-running organization, brought with him a man, a murderous rascal, who was marooned upon a coral reef many years ago. I marooned that man for sedition and mutiny. He was a Cuban priest and was a dangerous practiser of black magic, and as I didn’t choose to have such satan’s tricks aboard my God-fearing pirate vessel, the *Imogene*, I left him on the reef. How the man got off the reef I know not; for it was a thing impossible to do. But get off he did, and it must have been by some hell’s trick that he managed it. To get him caught I forced Rash, our esteemed schoolmaster, whom you all admire for his great work among the smugglers here, to commit murder upon Sennacherib Pepper, who was seeing more upon the Marsh than was altogether healthy for him; but when my faithful murderer began thinking of King’s evidence, I had to see that he was removed by the Marsh witches and done to death. I like you to know all this, because I am something of a vain fellow, and I never can abide people having the laugh on me, and so, my dear friend Captain Collyer, oblige me like a good-natured and sensible fellow by handing over that blue paper that is sticking out of your pocket with my death written thereon.”
 
 ===Chinese===
-“从前拉伊绞死过一个人，名叫克莱格。世人向来都这么信着。可真正的克莱格，从没在拉伊上过绞架。克莱格这一辈子，笑话都让他一个人从官府手里赚了去；轮到他‘受绞’的那一天，他自然又赚了一回，因为他压根儿没被绞死，人却到了场，亲眼看着那场大事一板一眼、规规矩矩地办完。哦，一点不假，他到场了——还替那个被他寻来顶替自己的人诵读了祷文。诸位亲爱的弟兄，你们瞧，整桩事简单得荒唐可笑。因拉伊酒馆凶案定罪的那个人，原是克莱格手下的弟兄；而克莱格福星高照，那无赖偏偏有个宝贝女儿，是他自己的心头肉——也是人人疼爱的。那凶手若出卖了他的大船长，这姑娘便要失了倚仗；船长就是这样救下了他的性命：他亲探死牢，去见那死囚，拿他一条性命做成了一笔交易。凶手向牧师供认自己就是克莱格，于是挣来一场当众绞刑——场面着实不小；说句实话，那样一场丧事，哪位勋爵都要引以为荣的。你们瞧，他把克莱格的罪名揽上自己的肩头，这报酬领得可不算亏。他跟着红衫军一路走向绞架，军爷们对他咒骂不休，乡下人却对他敬仰有加；而这桩事顶滑稽的地方在于：那位目光肃然的牧师苦劝那可怜人忏悔，直劝得他的身躯在铁链间咯啦作响，自己却几乎憋不住笑——因为克莱格，那个恶名远扬的海盗，竟是个乡下牧师，这念头自然谁也不曾转过。滑稽固然滑稽，可惜品这笑话的只有两个人——我自己，和绞架上我那位朋友。那时候的下场是场笑话；如今的下场，笑话还要更足；因为我们这位好朋友科利尔上校此番下来，为的是缉查羊毛走私团伙的头目，随身还带来了一个人——一个杀人不眨眼的无赖，多年前叫人放逐到一座珊瑚礁上。当年那家伙煽动叛乱、图谋哗变，把他放逐孤岛的正是我。他本是个古巴教士，又惯施危险的黑巫术；我这艘敬畏上帝的海盗船“伊莫金号”（Imogene）上，容不得撒旦的这类把戏，便把他撂在了礁上。这人后来怎样脱身离礁，我不知道；那本是万万办不到的事。可他偏偏脱身了，靠的多半是地狱里的什么邪术。为了诱他落网，我逼着拉什（Rash）——我们敬爱的学堂先生，诸位个个感佩他在此地走私客中间立下的汗马功劳——去谋杀西拿基立·佩珀（Sennacherib Pepper）；那人在湿地上窥见的东西，多看一眼都性命难保。可等我这位忠心的凶手动起给国王作证（King’s evidence）的念头，我便不得不安排湿地女巫们把他除掉，送了性命。这一切我都乐意叫诸位知道个明白，因为我这人虚荣心颇重，最见不得旁人笑话我；所以，我亲爱的科利尔上校，还请你行个好，拿出好性子人的通情达理来，把你衣袋里露着半截的那纸蓝色公文递过来——那上头写着我的死刑呢。”
+“从前拉伊绞死过一个人，名叫克莱格。世人向来都这么信着。可真正的克莱格，从没在拉伊上过绞架。克莱格这一辈子，笑话都让他一个人从官府手里赚了去；轮到他‘受绞’的那一天，他自然又赚了一回，因为他压根儿没被绞死，人却到了场，亲眼看着那场大事一板一眼、规规矩矩地办完。哦，一点不假，他到场了——还替那个被他寻来顶替自己的人诵读了祷文。诸位亲爱的弟兄，你们瞧，整桩事简单得荒唐可笑。因拉伊酒馆凶案定罪的那个人，原是克莱格手下的弟兄；而克莱格福星高照，那无赖偏偏有个宝贝女儿，是他自己的心头肉——也是人人疼爱的。那凶手若出卖了他的大船长，这姑娘便要失了倚仗；船长就是这样救下了他的性命：他亲探死牢，去见那死囚，拿他一条性命做成了一笔交易。凶手向牧师供认自己就是克莱格，于是挣来一场当众绞刑——场面着实不小；说句实话，那样一场丧事，哪位勋爵都要引以为荣的。你们瞧，他把克莱格的罪名揽上自己的肩头，这报酬领得可不算亏。他跟着红衫军一路走向绞架，军爷们对他咒骂不休，乡下人却对他敬仰有加；而这桩事顶滑稽的地方在于：那位目光肃然的牧师苦劝那可怜人忏悔，直劝得他的身躯在铁链间咯啦作响，自己却几乎憋不住笑——因为克莱格，那个恶名远扬的海盗，竟是个乡下牧师，这念头自然谁也不曾转过。滑稽固然滑稽，可惜品这笑话的只有两个人——我自己，和绞架上我那位朋友。那时候的下场是场笑话；如今的下场，笑话还要更足；因为我们这位好朋友科利尔上校此番下来，为的是缉查羊毛走私团伙的头目，随身还带来了一个人——一个杀人不眨眼的无赖，多年前叫人放逐到一座珊瑚礁上。当年那家伙煽动叛乱、图谋哗变，把他放逐孤岛的正是我。他本是个古巴教士，又惯施危险的黑巫术；我这艘敬畏上帝的海盗船‘伊莫金号’（Imogene）上，容不得撒旦的这类把戏，便把他撂在了礁上。这人后来怎样脱身离礁，我不知道；那本是万万办不到的事。可他偏偏脱身了，靠的多半是地狱里的什么邪术。为了诱他落网，我逼着拉什（Rash）——我们敬爱的学堂先生，诸位个个感佩他在此地走私客中间立下的汗马功劳——去谋杀西拿基立·佩珀（Sennacherib Pepper）；那人在湿地上窥见的东西，多看一眼都性命难保。可等我这位忠心的凶手动起给国王作证（King’s evidence）的念头，我便不得不安排湿地女巫们把他除掉，送了性命。这一切我都乐意叫诸位知道个明白，因为我这人虚荣心颇重，最见不得旁人笑话我；所以，我亲爱的科利尔上校，还请你行个好，拿出好性子人的通情达理来，把你衣袋里露着半截的那纸蓝色公文递过来——那上头写着我的死刑呢。”
 
 ===Original===
 “No. I’ll be damned—”
@@ -6123,7 +6071,7 @@ Meantime a lugger was trying to catch the breeze, trying to get out of the great
 
 当时有传言说，辛医生和司事米普斯（Mipps）躲进了老“船”酒馆（the Ship Inn）里走私客的一处避风窝；尽管瓦格茨太太（Mrs. Waggetts）一片清白、连连否认，上头仍旧下了令，要把这地方从地窖到阁楼搜个底朝天。可要搜这样一座七弯八绕的老宅子，谈何容易——里头有一伙亡命徒拼死把守，守的正是他们生计的秘密；须知自打辛医生把羊毛走私的章程掖进黑色法袍底下，白花花的银子便一直在迪姆彻奇人中间宽绰地流转。然而红衫军已经杀红了眼——他们有三人中弹毙命，另有多人伤得不轻——所以待到终于夺下酒馆，他们对瓦格茨太太的家当便毫不留情。至于瓦格茨太太本人嘛——唉，眼见老宅里堆满走私货，红衫军的怒火再也按捺不住，咒骂她是老巫婆，把她吊死在门口那块老“船”字招牌上。
 
-与此同时，一条渔船（lugger）正想借着海风，驶出大海湾、投向开阔的外海；偏偏风息了，船上几个人便伸出桨去，起劲地划将起来。就在这时，滩上哪个蠢货点着了一堆码好的篝火；其余几处也接连燃了起来，火焰顺着海堤一路蹿到利特尔斯通（Littlestone），国王的人马趁势放下了缉私快艇，追那条渔船去了。从“船”酒馆里被驱赶出来的人们纷纷拥上海堤，阻拦国王的人马；可科利尔上校（Captain Collyer）指挥若定，任凭海堤上弹如雨下，硬是替部下们稳住了心神。
+与此同时，一条斜帆渔船（lugger）正想借着海风，驶出大海湾、投向开阔的外海；偏偏风息了，船上几个人便伸出桨去，起劲地划将起来。就在这时，滩上哪个蠢货点着了一堆码好的篝火；其余几处也接连燃了起来，火焰顺着海堤一路蹿到利特尔斯通（Littlestone），国王的人马趁势放下了缉私快艇，追那条渔船去了。从“船”酒馆里被驱赶出来的人们纷纷拥上海堤，阻拦国王的人马；可科利尔上校指挥若定，任凭海堤上弹如雨下，硬是替部下们稳住了心神。
 
 ===Original===
 The cutter was not long in swinging alongside the lugger, and Collyer clambered aboard, with three or four of his men armed with pistols and cutlasses. The men on the lugger had stopped rowing when they saw that they had no chance of escape, and as soon as the captain hailed them they surrendered sullenly.
@@ -6135,13 +6083,13 @@ The men at the oars were ordered into the cutter, and then the captain turned to
 “Lay that blunderbuss of yours on the deck,” answered the captain, “and step aboard the cutter after your pals.”
 
 ===Chinese===
-缉私快艇不多时便荡到渔船舷侧；科利尔带着三四名部下，握着手枪和弯刀攀上船去。渔船上的人眼见逃生无望，早已停桨不划；船长一喝令，他们便闷声不响地束手就擒。
+缉私快艇不多时便荡到渔船舷侧；科利尔带着三四名部下，握着手枪和弯刀攀上船去。渔船上的人眼见逃生无望，早已停桨不划；上校一喝令，他们便闷声不响地束手就擒。
 
-划桨的人奉命进了快艇，随后船长便朝舱室转过去。舱门外坐着司事米普斯，喇叭铳横在膝头，抬手就能抄起；他却一派安闲，正受用着他那只短陶土烟斗。
+划桨的人奉命进了快艇，随后上校便朝舱室转过去。舱门外坐着司事米普斯，喇叭铳横在膝头，抬手就能抄起；他却一派安闲，正受用着他那只短陶土烟斗。
 
-“晚上好，船长，”他说。“这是要同我们一道出海打鱼来的？”
+“晚上好，上校，”他说。“这是要同我们一道出海打鱼来的？”
 
-“把你那管喇叭铳搁在甲板上，”船长答道，“跟着你那些伙计，上快艇去。”
+“把你那管喇叭铳搁在甲板上，”上校答道，“跟着你那些伙计，上快艇去。”
 
 ===Original===
 “I should like to know what you be,” said Mr. Mipps, “to order a respectable parish sexton about.”
@@ -6159,15 +6107,15 @@ Mipps pulled desperately at his short clay pipe and sent over his lap a heavy cl
 ===Chinese===
 “我倒要问问，你算老几，”米普斯先生说，“竟敢支使一个体面的教区司事。”
 
-“老伙计，磨磨蹭蹭可救不了你自己，”船长说。“你那点底细，我知道得足足当当，送你上绞架绰绰有余。”
+“老伙计，磨磨蹭蹭可救不了你自己，”上校说。“你那点底细，我知道得足足当当，送你上绞架绰绰有余。”
 
 “请问是什么呀？”司事答道，仍旧一口一口喷着烟斗。
 
 “我方才到你那口棺材铺子里查看了一番，那里面见着的东西，足够让官府白送你一根绞索的了；所以还是乖乖跟我走吧，认了命，把这场坏事对付过去。”
 
-米普斯没命地嘬着他的短陶土烟斗，一大团浓烟喷在膝头。趁着这团烟的掩护，他的手指正悄悄朝喇叭铳的扳机摸去。他心里正盘算着胜算，因为国王的人马已有三支手枪把他指住。倘若自己挨了枪，他也要拉上船长垫背。
+米普斯没命地嘬着他的短陶土烟斗，一大团浓烟喷在膝头。趁着这团烟的掩护，他的手指正悄悄朝喇叭铳的扳机摸去。他心里正盘算着胜算，因为国王的人马已有三支手枪把他指住。倘若自己挨了枪，他也要拉上校垫背。
 
-“有一条路，能救下你这副腌臜皮囊，”船长接着说，却没留意那几根狡猾的手指在动。
+“有一条路，能救下你这副腌臜皮囊，”上校接着说，却没留意那几根狡猾的手指在动。
 
 ===Original===
 “What’s that?” said the sexton behind the blue curtain of tobacco smoke.
@@ -6189,9 +6137,9 @@ Just then there was a noise below of singing, and something splashed into the se
 
 “多谢你的好意，”司事接着说，“可我压根儿不想躲什么没影儿。我待在原处舒坦得很；你要是有兴致自己去躲没影儿，那我只会更舒坦。”
 
-就在这时，底下一阵歌声传来，紧接着什么东西扑通一声落进海里。船长朝船舷外一望，看见一只黑瓶子。那晚夜色不算深，他看得见瓶子正朝岸边漂去——那边的篝火燃得正旺。
+就在这时，底下一阵歌声传来，紧接着什么东西扑通一声落进海里。上校朝船舷外一望，看见一只黑瓶子。那晚夜色不算深，他看得见瓶子正朝岸边漂去——那边的篝火燃得正旺。
 
-“他就在那间舱室里！”船长喝道。“那只朗姆酒瓶就是他从船尾排水孔扔出来的。”
+“他就在那间舱室里！”上校喝道。“那只朗姆酒瓶就是他从船尾排水孔扔出来的。”
 
 “他要在里头，”司事答道，“那我就劝你，也劝我任何一位朋友，千万别进去；进去可有你们好受的。听！他今晚唱上歌了；克莱格一唱起歌来，你信我一句：他这火气可就大得骇人了。”
 
@@ -6209,7 +6157,6 @@ And then words were uttered in a drunken voice, the voice of a drunkard in terro
 舱室里传出了那支可怕的歌：
 
 “这一杯，敬那走过跳板的脚板。
-					
 
 					哟嗬！为那死人的扼喉。”
 
@@ -6229,7 +6176,6 @@ The song turned into a scream of agony. There was the noise of a soul-sickening 
 “是酒！那底下没有人，这舱室里没有人，我说。是个影子，不过是个影子。他不可能到这儿来。是从地狱里爬上来笑话我的影子，我说。他不可能是离了那座礁。那上头除了那个黄皮厨子的腌臜尸首，再没有一样能入口的东西；可就算顶下作的汉子，难道肯吃连鲨鱼都嫌恶的吃食么？此外什么都没有。寸草不生，光秃秃一道珊瑚礁。这会儿我还听得见浪头砸进环礁湖里的响动。喏，听！听哪，他骂上了！没用的，跟他说。船上的人都怕我。他们只敢嘀嘀咕咕，再不敢开口，因为我已经打发妥了皮特（Pete），那个黄皮厨子——拿绞盘棒砸断了他的脊梁。那东西夹在骨头缝里，卡得可真紧。我是拿指甲把它抠出来的。皮特的尸首这就从船舷边丢进清亮的水里去了。呸！这水花溅得多吓人！这水好像也没怎么把他藏住！他那丑八怪似的黄脸还搁在那儿呢！水怎么就不把他藏起来？多少别的丑东西它都藏了，他娘的！起风了，谢天谢地！咱们正在溜走，快些，再快些。那座珊瑚礁正沉进深海里去。那个被放逐的无赖，那个该死的黑白混血儿（mulatto），从那儿可掷不出鱼叉来，他掷不出！他早死透了！把帆扯满，一寸也别剩！都给我爬上桅去！不听我的号令，啊？上去！上去！我要叫你们见识见识克莱格是谁！啊！瞧那儿！有东西在跟船。多可怕的一张脸！我的上帝，是黄的！吓死人！它从海里出来了！它正翻过船尾，顺着甲板爬过来！它要到舵楼来了！闩门！不！不！它就在舵楼里头，就在这儿。你们这帮蠢货，是你们亲手把它同我锁在一处的！你们这帮胆小鬼，它正围着我团团转！那不是他！那不是他！是个影子——一个该死的傻影子。朗姆酒呢？米普斯，你这该死的小海盗，你把朗姆酒藏哪儿去了？”
 
 “再一杯，敬那水柜里漂着的浮尸；
-					
 
 					还有那死人的牙齿，留在瓶中。”
 
@@ -6253,7 +6199,7 @@ The cabin was small, but larger than might have been expected from the size of t
 
 科利尔抢步冲进舱室；手下们则赶紧给手枪再装弹药，提防辛医生的脑袋从海里冒上来。
 
-“拿灯来！”船长喊道。
+“拿灯来！”上校喊道。
 
 舱室窄小，可就这条船的身量而论，倒也比料想的宽敞些。一盏提灯传进去，照出一间小房间，四壁便是船帮的板壁。一侧摆着一张沉甸甸的小折板桌，用生锈的铁座嵌死在船肋上。这张桌上，直贴桌面、面朝下伏着的，正是辛医生——那姿势，同先前法衣室桌上摩根·沃尔特斯（Morgan Walters）的模样，分毫不差。
 
@@ -6269,15 +6215,15 @@ The cabin was small, but larger than might have been expected from the size of t
 “You shot the sexton,” cut in the captain, “but for the mulatto—well, it’s my honest opinion that—but there, that sort of thing is beyond a sailor. Here you!” he addressed one of the sailors, “just get a piece of sailcloth from the deck and we’ll stitch this body up, and you two help me get this damned harpoon from his neck. There’s a ballast shot in our boat that’ll do for his feet, for I’m not going to take this body ashore. It might cause a fresh outcry among the people. Besides, now that old Clegg’s log is entered, I’ve no desire to hang his body in chains. It’s a barbarous custom. If ever a man deserved to be buried at sea, Clegg did, for rascal though he was, he was a wonderful seaman, so a seaman’s grave he shall have, or I’m no sailor.”
 
 ===Chinese===
-“我的上帝！”船长失声喊道。“瞧那张脸！”那张紧贴桌面的死人脸，实在是一副骇人的面相：一柄鱼叉正正贯颈而过——那是克莱格的鱼叉；而医生那张素来慈和的老脸上，此刻咧着的狞笑，更是狰狞得不忍多看。
+“我的上帝！”上校失声喊道。“瞧那张脸！”那张紧贴桌面的死人脸，实在是一副骇人的面相：一柄鱼叉正正贯颈而过——那是克莱格的鱼叉；而医生那张素来慈和的老脸上，此刻咧着的狞笑，更是狰狞得不忍多看。
 
 “是辛医生！是克莱格！”闯进舱室的三名水兵齐声惊呼。“那么，当着上帝说，咱们方才在外头打中的究竟是什么？”
 
-“那黑白混血儿，”船长说。“他比咱们先到了一步。”
+“那黑白混血儿，”上校说。“他比咱们先到了一步。”
 
 “这么说，咱们打中的是那黑白混血儿了，长官！”一个水兵嚷道。
 
-“你们打中的是司事，”船长插进话来，“至于那黑白混血儿嘛——唉，说句实在话，依我看哪——罢了，那类事，可不是咱们当水手的说得明白的。喂，你！”他招呼其中一个水兵，“去甲板上取一块帆布来，咱们把这具尸首缝裹起来；你们两个，帮我把这根该死的鱼叉从他脖子里拔出来。咱们艇里有一颗压舱铅弹，正好给他坠脚。这具尸首我不打算运上岸去，只怕又要惹得百姓们一片喧哗。再说，老克莱格的航海日志既然已经记完了最后一笔，我也不愿把他的尸身锁进铁链里吊起来示众——那是个野蛮习俗。若说有谁配得上海葬，克莱格便是一个；这家伙虽是个无赖，却是个了不起的水手，所以水手的葬身之地，他一定要得着，不然我就不配当水手。”
+“你们打中的是司事，”上校插进话来，“至于那黑白混血儿嘛——唉，说句实在话，依我看哪——罢了，那类事，可不是咱们当水手的说得明白的。喂，你！”他招呼其中一个水兵，“去甲板上取一块帆布来，咱们把这具尸首缝裹起来；你们两个，帮我把这根该死的鱼叉从他脖子里拔出来。咱们艇里有一颗压舱铅弹，正好给他坠脚。这具尸首我不打算运上岸去，只怕又要惹得百姓们一片喧哗。再说，老克莱格的航海日志既然已经记完了最后一笔，我也不愿把他的尸身锁进铁链里吊起来示众——那是个野蛮习俗。若说有谁配得上海葬，克莱格便是一个；这家伙虽是个无赖，却是个了不起的水手，所以水手的葬身之地，他一定要得着，不然我就不配当水手。”
 
 ===Original===
 Suddenly a cry arose from the man who had gone from the cabin in search of the sailcloth.
@@ -6295,15 +6241,15 @@ Suddenly a cry arose from the man who had gone from the cabin in search of the s
 ===Chinese===
 忽然，方才出舱去寻帆布的那个人发出一声喊叫。
 
-“怎么回事？”船长喊问。
+“怎么回事？”上校喊问。
 
 “我的上帝！”那水兵一头冲回舱室，喊道，“司事！司事！”
 
-“司事怎么了？”船长喝问。
+“司事怎么了？”上校喝问。
 
 “他没死！他没死！”那人嚎道。
 
-“好了！好了！”船长说。“他还能活着挨绞吗？”
+“好了！好了！”上校说。“他还能活着挨绞吗？”
 
 ===Original===
 “But he ain’t there at all, sir!” shouted the sailor.
@@ -6317,11 +6263,11 @@ So they had not even shot the sexton, for as soon as the captain came out of the
 ===Chinese===
 “可他压根儿不在那儿了，长官！”水兵喊道。
 
-“不在了？”船长叫道。
+“不在了？”上校叫道。
 
 “不在了，长官，他没影儿了，哪儿也寻不出他的一点踪迹。”
 
-原来他们连司事也不曾打中——船长一跨出舱门，便看见那具“尸首”果然不在了，千真万确。诚然，米普斯压根儿没让那三颗子弹碰着一根汗毛；他候准了一个时机，悄悄翻下船舷，离了快艇，破水奋力游开——那臂力的强劲、划水的迅疾，谁也不会相信这样一个老朽还有这份本事。
+原来他们连司事也不曾打中——上校一跨出舱门，便看见那具“尸首”果然不在了，千真万确。诚然，米普斯压根儿没让那三颗子弹碰着一根汗毛；他候准了一个时机，悄悄从背着快艇那一侧翻下船舷，破水奋力游开——那臂力的强劲、划水的迅疾，谁也不会相信这样一个老朽还有这份本事。
 
 ===Original===
 They searched for him to no avail, and they searched for the mulatto’s body to no avail, and the horrible corpse of Doctor Syn was buried that night at sea by the captain’s orders, sewn up in a sail with a shot at his feet, so his song came back to him for an epitaph:
@@ -6332,20 +6278,19 @@ They searched for him to no avail, and they searched for the mulatto’s body to
 					And a ragged bit of sail *was* his winding sheet.”
 
 ===Chinese===
-他们打捞了一阵，一无所获；再去捞那黑白混血儿的尸首，也是一无所获。而辛医生那具骇人的尸身，当晚便奉船长之命葬进了海里：裹进一片帆中，脚上坠着铅弹。给他充当墓志铭的，正是他那支歌的重临：
+他们打捞了一阵，一无所获；再去捞那黑白混血儿的尸首，也是一无所获。而辛医生那具骇人的尸身，当晚便奉上校之命葬进了海里：裹进一片帆中，脚上坠着铅弹。给他充当墓志铭的，正是他那支歌的重临：
 
 “一磅铅弹*曾*系上他的双脚；
-					
 
 					一片破帆*曾*做他的裹尸布。”
 
-## XXXVIII. Dymchurch-Under-the-Wall / 三十八　墙下的迪姆彻奇
+## XXXVIII. Dymchurch-Under-the-Wall / 三十八　海墙下的迪姆彻奇
 
 ===Original===
 The next day war was again declared with France and every available man was pressed into service. Collyer was recalled from Dymchurch with all his men, and he was one of the first to fall under Nelson’s command. His death was the saving of many necks in Dymchurch, for he had found out about everything. The demon riders and their steeds he could have marked down by day, and he had discovered how they transformed themselves, for in Mipps’s coffin shop he had come across a recipe for the preservation of the sand phosphorous with which the sexton used to daub the riders and horses. The object of these men was to scare people away from the Marsh when the pack-ponies were out bringing the wool from the Marsh farms to the coast—people who were not in the wool-running scheme. With the death of Doctor Syn came the death of the wool-running. Sir Antony discovered in the vicarage much money stored away, and a sea-chest full of great valuables which Clegg had evidently amassed in the Southern Seas. A bar of gold and a wonderful ruby were sufficient in themselves to create a comfortable fortune, and as Doctor Syn had left a will leaving everything to Imogene, Sir Antony stretched a point and kept matters to himself, for he was afraid that the wealth would drift to the Crown by law. However, as Leveller of the Marsh Scotts, he found that it was easy enough to hush affairs up, for the French war was in everybody’s mind. So eventually Denis married the daughter of the Incan princess, the adopted daughter of Mrs. Whyllie of Rye, though Sir Antony could never really prove her origin, but he would never admit even to himself that most probably Doctor Syn had been romancing. The secret of England’s treasure died with Clegg, but whether that was only a lying excuse of the scoundrel to get away from Dymchurch, the squire could never make out. Jerry Jerk grew up and became the Maidstone hangman, and Dymchurch remained under the wall. But although Doctor Syn was succeeded by more righteous vicars, none was so popular as he had been, and the few Dymchurch men who survived the French war missed the long extempore prayers on a Sunday and the dry-as-dust sermons preached by a man who was a man before he became either a parson or a scoundrel, for scoundrelism is after all only a point of view of some community, and Dymchurch folk would have welcomed back Syn knowing that he was Clegg, because they all knew him to be a daring, dashing fellow and a dear old man.
 
 ===Chinese===
-第二天，英国再度对法宣战，凡能用得上的男子尽数被强征入伍。科利尔上校（Captain Collyer）带着他手下人马从迪姆彻奇（Dymchurch）奉召撤回，成了最早投身纳尔逊（Nelson）麾下作战的一员。他这一死，救下了迪姆彻奇许多人的脖颈，因为此地种种底细，他已查得一清二楚。魔骑和他们胯下的坐骑，他大白日里就能一一指认；他们如何脱形变身，他也已然查明——原来在米普斯（Mipps）的棺材铺里，他翻到过一张保藏沙磷的方子，司事往常就是拿这种沙磷涂抹魔骑人马的。这班人兴魔骑的用意，本是在驮马队出门、把湿地各农场的羊毛运往海岸的时节，吓走那些与偷运羊毛营生无干的外人。辛医生（Doctor Syn）一死，偷运羊毛的营生也随之寿终正寝。科布特爵士（Sir Antony Cobtree）在牧师宅里查出大批窖藏的银钱，还有一口水手箱，装满贵重宝物，显是克莱格（Clegg）当年在南方海域积攒下的。单是一根金条、一颗绝美的红宝石，便足以置起一份安安逸逸的家业；又因辛医生留有遗嘱，把名下一切尽归伊莫金（Imogene），科布特爵士便破例通融，将这桩事情按下不提——他生怕这笔财产会依法归入王室。不过，身为湿地斯科特人的平定者（Leveller of Marsh Scotts），他发觉要把诸般事体遮掩过去再容易不过，因为其时人人心里装的都是对法战争。于是丹尼斯·科布特（Denis Cobtree）终于娶了那位印加公主的女儿、拉伊（Rye）怀利太太（Mrs. Whyllie）的养女；虽说科布特爵士始终无法真正证实她的出身，可他连对自己也绝不肯承认：十有八九，辛医生那番话不过是信口编来的罗曼史。英格兰宝藏的秘密随克莱格一同进了坟墓；可这究竟是不是那无赖为脱身离开迪姆彻奇扯下的谎，这位乡绅始终没能弄个明白。杰里·杰尔克（Jerry Jerk）长大成人，当上了梅德斯通（Maidstone）的刽子手；迪姆彻奇依旧安卧墙下。只是，尽管继任辛医生的牧师一任比一任清正，却再没有人得人心如他；从对法战争里捡回性命的寥寥几个迪姆彻奇汉子，总还惦念礼拜天那冗长的即兴祈祷，惦念那些味同嚼蜡的布道——讲道的那个人，在当上牧师、或是沦为无赖之前，先是个堂堂正正的汉子；因为无赖行径说到底，不过是某个社群的一种眼光罢了；迪姆彻奇的乡亲们若是知道辛便是克莱格，也照样会把他迎回来，因为人人都知道，他是个胆大、潇洒的好汉，又是一位可亲可爱的老人家。
+第二天，英国再度对法宣战，凡能用得上的男子尽数被强征入伍。科利尔上校带着他手下人马从迪姆彻奇（Dymchurch）奉召撤回，成了纳尔逊（Nelson）麾下最早阵亡的将官之一。他这一死，救下了迪姆彻奇许多人的脖颈，因为此地种种底细，他已查得一清二楚。魔骑和他们胯下的坐骑，他大白日里就能一一指认；他们如何脱形变身，他也已然查明——原来在米普斯（Mipps）的棺材铺里，他翻到过一张保藏沙磷的方子，司事往常就是拿这种沙磷涂抹魔骑人马的。这班人兴魔骑的用意，本是在驮马队出门、把湿地各农场的羊毛运往海岸的时节，吓走那些与偷运羊毛营生无干的外人。辛医生（Doctor Syn）一死，偷运羊毛的营生也随之寿终正寝。科布特爵士在牧师宅里查出大批窖藏的银钱，还有一口水手箱，装满贵重宝物，显是克莱格（Clegg）当年在南方海域积攒下的。单是一根金条、一颗绝美的红宝石，便足以置起一份安安逸逸的家业；又因辛医生留有遗嘱，把名下一切尽归伊莫金（Imogene），科布特爵士便破例通融，将这桩事情按下不提——他生怕这笔财产会依法归入王室。不过，身为湿地税平准官（Leveller of the Marsh Scotts），他发觉要把诸般事体遮掩过去再容易不过，因为其时人人心里装的都是对法战争。于是丹尼斯·科布特终于娶了那位印加公主的女儿、拉伊（Rye）怀利太太（Mrs. Whyllie）的养女；虽说科布特爵士始终无法真正证实她的出身，可他连对自己也绝不肯承认：十有八九，辛医生那番话不过是信口编来的罗曼史。海盗英格兰宝藏的秘密随克莱格一同进了坟墓；可这究竟是不是那无赖为脱身离开迪姆彻奇扯下的谎，这位乡绅始终没能弄个明白。杰里·杰尔克（Jerry Jerk）长大成人，当上了梅德斯通（Maidstone）的刽子手；迪姆彻奇依旧安卧海墙之下。只是，尽管继任辛医生的牧师一任比一任清正，却再没有人得人心如他；从对法战争里捡回性命的寥寥几个迪姆彻奇汉子，总还惦念礼拜天那冗长的即兴祈祷，惦念那些味同嚼蜡的布道——讲道的那个人，在当上牧师、或是沦为无赖之前，先是个堂堂正正的汉子；因为无赖行径说到底，不过是某个社群的一种眼光罢了；迪姆彻奇的乡亲们若是知道辛便是克莱格，也照样会把他迎回来，因为人人都知道，他是个胆大、潇洒的好汉，又是一位可亲可爱的老人家。
 
 ===Original===
 Dymchurch is very quiet again, and the wild adventures of the few days recorded in this book were forgotten after Trafalgar, but the Doctor was never forgotten by those who knew him, and it would bring tears to their eyes did anybody chance to sing his quaint old capstan song:
@@ -6439,6 +6384,5 @@ The old title of Head Magistrate on the Marsh. ↩︎
 
 ===Chinese===
 - 
-					
 
-沼泽地大法官的旧称。 ↩︎
+湿地大法官的旧称。 ↩︎

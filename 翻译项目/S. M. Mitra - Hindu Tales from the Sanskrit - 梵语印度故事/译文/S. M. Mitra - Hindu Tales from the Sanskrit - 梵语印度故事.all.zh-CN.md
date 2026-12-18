@@ -234,7 +234,7 @@ When the woodcutter was quite sure that everyone was gone and nobody could see w
 He was going to pick up the pieces to see if they could be stuck together, but to his very great surprise he could not touch them. He heard a silvery laugh, and what sounded like children clapping their hands, and he thought he also heard the words, “Our pitcher is ours again!” Could it all have been a dream? No: for there on the ground were the fruits and cakes that had been in the pitcher, and there were his wife, his children and his friends, all looking sadly and angrily at him. One by one the friends went away, leaving Subha Datta alone with his family.
 
 ===Chinese===
-樵夫确信人都走光了、再没有人能看见他藏罐子的地方之后，才把罐子从藏着的洞里取出来，小心翼翼地抱回家。你可以想见，他一在门口露面，家里人怎样一拥而出迎接他，把他团团围住，罐子险些被挤落在地摔个粉碎。不过苏巴·达塔总算平平安安进了屋。接着他开始从罐子里往外掏东西，一件件扔在地上，嘴里喊着：「我是贼吗？我是贼吗？谁敢说我是贼？」后来越说越亢奋，他竟抓起罐子顶在肩上，狂舞起来。妻子朝他喊：「哎，当心，当心！你会摔了它的！」他理也不理。可是突然，他觉得一阵头晕，摔倒在地，罐子也随着脱了手。罐子摔了个粉碎，目睹这场横祸的人无不发出一声悲痛的惊呼。樵夫自己更是心都碎了，因为他明白这场祸是他自己闯下的，只要当初抵住酒的诱惑，宝贝此刻还会在他手里。
+樵夫确信人都走光了、再没有人能看见他藏罐子的地方之后，才把罐子从藏着的洞里取出来，小心翼翼地抱回家。你可以想见，他一在门口露面，众人怎样一拥而出迎接他，把他团团围住，罐子险些被挤落在地摔个粉碎。不过苏巴·达塔总算平平安安进了屋。接着他开始从罐子里往外掏东西，一件件扔在地上，嘴里喊着：「我是贼吗？我是贼吗？谁敢说我是贼？」后来越说越亢奋，他竟抓起罐子顶在肩上，狂舞起来。妻子朝他喊：「哎，当心，当心！你会摔了它的！」他理也不理。可是突然，他觉得一阵头晕，摔倒在地，罐子也随着脱了手。罐子摔了个粉碎，目睹这场横祸的人无不发出一声悲痛的惊呼。樵夫自己更是心都碎了，因为他明白这场祸是他自己闯下的，只要当初抵住酒的诱惑，宝贝此刻还会在他手里。
 
 他想去捡那些碎片，看看能不能拼拢起来，可是大大出乎他意料，那些碎片他碰都碰不着。他听见一阵银铃般的笑声，还有像是孩子们拍手的声音，他仿佛还听见这样一句话：「我们的罐子又归我们了！」难道这一切全是一场梦？不是梦：地上还摊着原先装在罐子里的果子和糕饼，他的妻子、孩子和朋友们也都还在，个个又伤心又气愤地望着他。朋友们一个接一个走了，把苏巴·达塔一个人留在家人中间。
 
@@ -260,7 +260,7 @@ The lizard loved to lie and bask in the sunshine, catching the flies on which he
 ===Chinese===
 这是一个关于四个生灵的故事：它们谁也不爱谁，却同住在印度一座森林里的一棵榕树上。榕树非常美丽，也非常有用，它的名字得自这样一桩事：印度人管商人叫「巴尼亚」（banians），他们常常聚在树荫下做买卖。榕树长得极高，枝杈铺展得极宽，树下能容得下许多人。枝上还会生出根来，根一触到地面便扎进土里，看上去就像一根根撑着屋顶的柱子。要是你从没见过榕树，随便找本词典就能查到它的图画；看过之后你就会明白，许许多多的生灵可以同住在这样一棵树上，彼此却难得照面。
 
-在一座格外繁茂的榕树上——树长在一座名叫毗底沙（Vidisa）的城池外——一只猫、一只猫头鹰、一只蜥蜴和一只老鼠，都安了家。猫住在树干上一个离地不低的大洞里，在那里她能蜷起身子，把头搁在前爪上，藏得严严实实，睡得安安稳稳，自觉万无一失；因为她想，别的生灵谁也别想寻到她的藏身之处。猫头鹰栖在树顶一丛枝叶间，紧挨着他妻子哺育过儿女的那个巢，后来孩子们都飞走各自寻偶去了。他待在上面也自觉相当安稳；可他不止一次看见那只猫在下面转悠，心里很清楚：万一他捕猎时疏于防备、全副心神都放在手头的事情上，恰好被她瞧见，她就会猛扑上来要他的命。猫一般不去招惹猫头鹰这样的大鸟，可要是父亲离巢太远来不及护巢，她们有时也会把蹲在窝里的母鸟连同雏鸟一起咬死。
+在一棵格外繁茂的榕树上——树长在一座名叫毗底沙（Vidisa）的城池外——一只猫、一只猫头鹰、一只蜥蜴和一只老鼠，都安了家。猫住在树干上一个离地不低的大洞里，在那里她能蜷起身子，把头搁在前爪上，藏得严严实实，睡得安安稳稳，自觉万无一失；因为她想，别的生灵谁也别想寻到她的藏身之处。猫头鹰栖在树顶一丛枝叶间，紧挨着他妻子哺育过儿女的那个巢，后来孩子们都飞走各自寻偶去了。他待在上面也自觉相当安稳；可他不止一次看见那只猫在下面转悠，心里很清楚：万一他捕猎时疏于防备、全副心神都放在手头的事情上，恰好被她瞧见，她就会猛扑上来要他的命。猫一般不去招惹猫头鹰这样的大鸟，可要是父亲离巢太远来不及护巢，她们有时也会把蹲在窝里的母鸟连同雏鸟一起咬死。
 
 蜥蜴爱趴着晒太阳，捕食他赖以为生的苍蝇——他一动不动地伏着，苍蝇便注意不到他，然后他猛地弹出长舌，把它们吸进嘴里。然而他躲避着猫头鹰和猫，因为他深知自己虽然皮糙，他们要是碰巧饿了，还是会把他一口吞下。他把家安在树南面最热的根丛里，老鼠的洞却在另一面潮湿的苔藓和枯叶中间。老鼠时时刻刻怕着猫和猫头鹰。他知道他们俩都能在黑暗中视物，一旦被他们瞧见，他半点逃命的机会也没有。
 
@@ -336,7 +336,7 @@ The mouse only squeaked in answer to this speech, and took very good care not to
 The cat made a good many other efforts to be friends with the mouse, but they were all unsuccessful. In the end the owl caught the mouse, and the cat killed the lizard. The owl and the cat both lived for the rest of their lives in the banyan tree, and died in the end at a good old age.
 
 ===Chinese===
-直到月亮落下、晨光熄了星光，老鼠才真正动手救猫。这时下套的猎人来看看逮没逮住猫；可怜的猫远远望见他，吓得发了狂，差点在挣扎中送了自己的命。「别动！别动！」老鼠喊道，「我这回真救你。」说完他用利齿飞快地啃了几口，咬断了绳子；转眼间猫已经藏进麦丛，老鼠朝相反的方向飞奔而去，打定主意离这个被他折磨了这么多钟头的家伙远远的，绝不再让他瞧见。他心里透亮：猫许下的一切诺言都会被抛到脑后，只要抓得住，她准会把他吃掉。猫头鹰也飞走了，蜥蜴也到阳光下捕苍蝇去了；等猎人走到套索跟前，榕树的四位住户一个影儿也不见。他看见绳子松松地断成两截，除了陷阱旁地上躺着的两根白毛，再没有东西被套住过的迹象，又惊讶又纳闷。他四下里好好查看了一番，什么也没查出来，只好回家去了。
+直到月亮落下、晨光熄了星光，老鼠才真正动手救猫。这时下套的猎人来看看逮没逮住猫；可怜的猫远远望见他，吓得发了狂，差点在挣扎中送了自己的命。「别动！别动！」老鼠喊道，「我这回真救你。」说完他用利齿飞快地啃了几口，咬断了绳子；转眼间猫已经藏进麦丛，老鼠朝相反的方向飞奔而去，打定主意离这个被他折磨了这么多钟头的家伙远远的，绝不再让她瞧见。他心里透亮：猫许下的一切诺言都会被抛到脑后，只要抓得住，她准会把他吃掉。猫头鹰也飞走了，蜥蜴也到阳光下捕苍蝇去了；等猎人走到套索跟前，榕树的四位住户一个影儿也不见。他看见绳子松松地断成两截，除了陷阱旁地上躺着的两根白毛，再没有东西被套住过的迹象，又惊讶又纳闷。他四下里好好查看了一番，什么也没查出来，只好回家去了。
 
 猎人走得没影了，猫才从麦丛里出来，急急赶回榕树上她心爱的家。路上她瞥见老鼠也正朝同一个方向匆匆赶路，起初她恨不得当场扑上去把他吃掉。可转念一想，她决意还是同他保持交情，因为万一她第二次落套，说不定还得靠他救。于是当天她没有理会老鼠；到了第二天，她爬下树，走到她知道老鼠藏身的那片根丛边。她使出全身的劲儿大声打着呼噜，好让老鼠知道她心情和善，还喊道：「亲爱的好老鼠，出洞来吧，让我告诉你，你救了我的命，我心里多么多么感激。只要肯跟我做朋友，天底下的事，没有一件我不肯为你做的。」
 
@@ -426,7 +426,7 @@ When the king heard that the doctor had ordered Matri-Datta to take the juice of
 ===Chinese===
 国王看过那个空空的大洞，把它的位置和离城最近的路都一一记在心里，便回宫去了。他先嘱咐婆罗门回到住处等他的口信，答应保证他衣食无忧，还派了一名侍从去舍卫城一位富商那里——这位富商先前已多次接济婆罗门——命他供奉这位圣者的一切用度。婆罗门庆幸自己终究不必死了，欢天喜地地依命而行；接下来的几天，那位商人把他照料得妥妥帖帖，供给充裕的饭食。
 
-普拉夏吉特一回到宫里，就装作突然病倒。他说自己头疼得厉害，怎么也查不出毛病在哪儿。他命令向全城发出告示，叫所有医生进宫为他诊治。全城的医生立刻应召而来，个个都盼着自己就是治好国王、领得重赏的那一个。来的人多得把偌大的接见厅都挤满了，他们彼此怒目而视，侍从们只得严加提防，生怕他们打起来。医生们被一个个领进国王的内容室，可让他们又惊又失望的是，国王看上去安然无恙，根本用不着他们。国王不谈自己的病，只问每个医生：他在城里都给哪些人看病，开的是什么药。普拉夏吉特的问话自然得到了恭恭敬敬的回答；国王却不再多说，只挥挥手，示意问诊结束，侍从便将来人引了出去。终于来了一个医生，他说的一番话让国王把他留得比谁都久。这位医生是位极负盛名的国手，救过普拉夏吉特许多子民的性命。他告诉国王，有位名叫马特里·达塔（Matri-Datta）的富商病得很重，苦不堪言，不过他希望用一种叫那加巴拉（nagaballa）的植物的汁把他治好。在这个故事写成的年代，印度的医生不给病人配药，也不开方子让他们去药房抓药，因为那时没有药房——不像欧洲的城镇到处都有，备着各色制药的材料。医生只对病人说：「你必须服这种或那种植物的汁」；受苦的人就得亲自到田野或树林里去找那种植物，要不就打发仆人去。
+普拉夏吉特一回到宫里，就装作突然病倒。他说自己头疼得厉害，怎么也查不出毛病在哪儿。他命令向全城发出告示，叫所有医生进宫为他诊治。全城的医生立刻应召而来，个个都盼着自己就是治好国王、领得重赏的那一个。来的人多得把偌大的接见厅都挤满了，他们彼此怒目而视，侍从们只得严加提防，生怕他们打起来。医生们被一个个领进国王的内室，可让他们又惊又失望的是，国王看上去安然无恙，根本用不着他们。国王不谈自己的病，只问每个医生：他在城里都给哪些人看病，开的是什么药。普拉夏吉特的问话自然得到了恭恭敬敬的回答；国王却不再多说，只挥挥手，示意问诊结束，侍从便将来人引了出去。终于来了一个医生，他说的一番话让国王把他留得比谁都久。这位医生是位极负盛名的国手，救过普拉夏吉特许多子民的性命。他告诉国王，有位名叫马特里·达塔（Matri-Datta）的富商病得很重，苦不堪言，不过他希望用一种叫那加巴拉（nagaballa）的植物的汁把他治好。在这个故事写成的年代，印度的医生不给病人配药，也不开方子让他们去药房抓药，因为那时没有药房——不像欧洲的城镇到处都有，备着各色制药的材料。医生只对病人说：「你必须服这种或那种植物的汁」；受苦的人就得亲自到田野或树林里去找那种植物，要不就打发仆人去。
 
 国王一听医生吩咐马特里·达塔服用那加巴拉的汁，便喊道：「不必再有医生来看我了！」他打发走这个给他带来了想要的消息的医生，下令立即传马特里·达塔进宫。
 
@@ -544,7 +544,7 @@ Just what the young king hoped came to pass. Wherever the Brahmans went they tal
 They arrived safely, and made their way to the palace, where they were received, with great rejoicings. None of the wives said a word of reproach to the husbands who had deserted them; and as for Putraka, he was so overjoyed at having his father back, that he gave him a beautiful house to live in and a great deal of money. He was very good to his uncles too, and felt that he had now really nothing left to wish for.
 
 ===Chinese===
-年轻国王盼望的事果真应验了。婆罗门们走到哪里，就把他们家乡和治理家乡的那位了不起的年轻国王讲到哪里。普特拉卡的父亲和叔叔们其实住得并不太远，听到了关于他的种种传闻，向婆罗门们问这问那。那些回答使他们巴不得马上见到普特拉卡，只是起初并没有想到他和自己沾亲带故。直到听见他母亲的名字，他们才猜出真相。普特拉卡的父亲当年抛下妻子时，明知神不久就要赐她一子；这使他当初的抛弃愈发显得恶毒。可如今他把这一切忘得一干二净，一心只盘算着怎样从这位当上国王的儿子身上捞到最大的好处。他想立刻独自回去，叔叔们却不容应——他们也打算从普特拉卡身上各捞一把。这三个自私的人如今都老了，便一同动身，回那片他们早已离开的故土。
+年轻国王盼望的事果真应验了。婆罗门们走到哪里，就把他们家乡和治理家乡的那位了不起的年轻国王讲到哪里。普特拉卡的父亲和叔叔们其实住得并不太远，听到了关于他的种种传闻，向婆罗门们问这问那。那些回答使他们巴不得马上见到普特拉卡，只是起初并没有想到他和自己沾亲带故。直到听见他母亲的名字，他们才猜出真相。普特拉卡的父亲当年抛下妻子时，明知神不久就要赐她一子；这使他当初的抛弃愈发显得恶毒。可如今他把这一切忘得一干二净，一心只盘算着怎样从这位当上国王的儿子身上捞到最大的好处。他想立刻独自回去，叔叔们却不答应——他们也打算从普特拉卡身上各捞一把。这三个自私的人如今都老了，便一同动身，回那片他们早已离开的故土。
 
 他们平安抵达，直奔王宫，在那里受到盛大的欢迎。三位妻子对抛弃自己的丈夫没有一句责难；至于普特拉卡，父亲回来了，他欢喜得不得了，给了父亲一座华丽的宅邸和大笔钱财。他对叔叔们也很好，觉得如今真是别无所求了。
 
@@ -834,7 +834,7 @@ Then Sringa-Bhuja came forward; and as the sun flashed upon the jewels in the st
 
 「不，不。你们最小的兄弟斯林加·布贾在哪里？唯有他能保全你们的家园、你们的妻子儿女，使他们免遭毁灭。」
 
-于是斯林加·布贾走上前来；当阳光照在偷来的箭上、箭上宝石闪闪发亮，让观礼的国王看清拿箭的正是自己疼爱的儿子时，年轻的王子一箭直取那鸟。箭伤了它，却没有杀死它；大鹤带着插在胸口的箭飞走了，鲜血一路滴落，它的飞行渐渐慢了下来。眼见宝鸟带着珍贵的宝石箭飞走，国王怒不可遏，传令立即把斯林加·布贾带到驾前。可传旨的人还没赶到，王子已经循着地上的血点，追踪那鸟去了。
+于是斯林加·布贾走上前来；当阳光照在偷来的箭上、箭上宝石闪闪发亮，让观礼的国王看清拿箭的正是自己疼爱的儿子时，年轻的王子一箭直取那鸟。箭伤了它，却没有杀死它；大鹤带着插在胸口的箭飞走了，鲜血一路滴落，它的飞行渐渐慢了下来。眼见那鸟带着珍贵的宝石箭飞走，国王怒不可遏，传令立即把斯林加·布贾带到驾前。可传旨的人还没赶到，王子已经循着地上的血点，追踪那鸟去了。
 
 ### IV / IV
 
@@ -934,7 +934,7 @@ At last the magician promised, thinking to himself that he would find some way o
 
 「他可以留住他那颗漂亮的脑袋，活着走出宫殿；不过我只能说到这里。」
 
-「这可不够，」鲁帕·西卡说，「跟我念：*他不许伤他一根毫毛，我要以贵客之礼相待*；不然您的眼睛永远别想见到他。」
+「这可不够，」鲁帕·西卡说，「跟我念：*绝不伤他一根毫毛，我要以贵客之礼相待*；不然您的眼睛永远别想见到他。」
 
 魔术师终于许下了诺，心里却盘算着：要是看不中这个女婿，再想法子除掉斯林加·布贾不迟。她想听的话父亲话音未落，鲁帕·西卡已经飞奔而去，仿佛脚不点地，满心盼着一切顺遂。她见情人正焦急地等着她，便把情形飞快地讲了。「起初你千万别对我父亲提起我，」她说，「只谈他本人，谈你听到的关于他的种种。只要你能让他喜欢你、想把你留在身边，就帮了我们大忙。然后你可以装作非回本国不可；他与其放你走，就会急着让我们成婚，留在这里同他一起住。」
 
@@ -1032,7 +1032,7 @@ Away went the prince after he had received these instructions; and very soon he 
 Whether his enemy ever got back to his temple, Sringa-Bhuja never knew. Exhausted with all he had been through, the young prince was taken back to the palace by the faithful Marut, and there he found his dear Rupa-Sikha awaiting him. She told him that her father had promised her that, if the prince came back, he would oppose her marriage no longer. “For,” he said, “if he can escape your uncle, he must be more than mortal, and worthy even of my daughter.” “He does not in the least expect to see you again,” added Rupa-Sikha; “and even if he allows us to marry, he will never cease to hate you; for I am quite sure he knows that you shot the jewelled arrow at him when he was in the form of a crane. If I ever am your wife, he will try to punish you through me. But have no fear: I shall know how to manage him. Fresh powers have been lately given to me by another uncle whose magic is stronger than that of any of my other relations.”
 
 ===Chinese===
-王子领了这些吩咐，纵马而去；不多时便到了神庙前。庙里供着印度人崇奉的三位神像，可见在魔术师住进去之前，这里本是一座圣所。斯林加·布贾朝杜马·西卡高声传罢话，那住在庙里的恶徒立刻从庙门里冲出，跨上一匹巨马，那马奔腾起来，鼻孔里仿佛喷吐着火焰。有一瞬间，斯林加·布贾怕得以为自己完了；可马鲁特奋起全力，稍稍抢在敌人前头，给王子赢得了往后撒土的工夫。霎时一座大山拔地而起，拦住去路，斯林加·布贾觉得自己得救了。他想错了：回头一看，杜马·西卡正翻过山顶而来。转眼间魔术师又逼近了。于是他倒出钵中的水：看哪，一条大浪滔滔的大河把追逃两方隔开了。可就连这条河也拦不住那匹神骏的阿拉伯马，它飞快地泅了过来，骑马人还在大声喝令王子站住。待王子再度听见马蹄叩响身后干硬的地面，他把荆棘抛了出去，一片密林仿佛凭魔法拔地而起，一时又给了斯林加·布贾新的希望；因为看那架势，就连神通广大的魔术师也休想穿得过去。他到底还是过去了，只是衣裳几乎被撕得精光，坐骑也被狠毒的荆棘扎得遍体流血。斯林加·布贾也渐渐乏力了，心里记得要拦住这死缠不放的仇敌，机会只剩最后一个了。他几乎能感觉到那匹喘息的战马喷出的鼻息；他高呼着心爱的鲁帕·西卡的名字，把烧红的炭泼到了路上。刹那间，路边的野草、荫路的树木、荆棘化生的魔林，一齐烧着了，火势熊熊，任何活物休想安然近前。邪恶的魔术师终于败下阵来，很快就掉头没命地奔逃，火焰紧追不舍，仿佛急着把他吞吃下去。
+王子领了这些吩咐，纵马而去；不多时便到了神庙前。庙里供着印度人崇奉的三位神像，可见在魔术师住进去之前，这里本是一座圣所。斯林加·布贾朝杜马·西卡高声传罢话，那住在庙里的恶徒立刻从庙门里冲出，跨上一匹巨马，那马奔腾起来，鼻孔里仿佛喷吐着火焰。有一瞬间，斯林加·布贾怕得以为自己完了；可马鲁特奋起全力，稍稍抢在敌人前头，给王子赢得了往后撒土的工夫。霎时一座大山拔地而起，拦住去路，斯林加·布贾觉得自己得救了。他想错了：回头一看，杜马·西卡正翻过山顶而来。转眼间魔术师又逼近了。于是他倒出钵中的水：看哪，一条大浪滔滔的大河把追逃两方隔开了。可就连这条河也拦不住那匹神骏的阿拉伯骏马，它飞快地泅了过来，骑马人还在大声喝令王子站住。待王子再度听见马蹄叩响身后干硬的地面，他把荆棘抛了出去，一片密林仿佛凭魔法拔地而起，一时又给了斯林加·布贾新的希望；因为看那架势，就连神通广大的魔术师也休想穿得过去。他到底还是过去了，只是衣裳几乎被撕得精光，坐骑也被狠毒的荆棘扎得遍体流血。斯林加·布贾也渐渐乏力了，心里记得要拦住这死缠不放的仇敌，机会只剩最后一个了。他几乎能感觉到那匹喘息的战马喷出的鼻息；他高呼着心爱的鲁帕·西卡的名字，把烧红的炭泼到了路上。刹那间，路边的野草、荫路的树木、荆棘化生的魔林，一齐烧着了，火势熊熊，任何活物休想安然近前。邪恶的魔术师终于败下阵来，很快就掉头没命地奔逃，火焰紧追不舍，仿佛急着把他吞吃下去。
 
 那仇敌究竟有没有逃回他的神庙，斯林加·布贾始终不得而知。历经这一切的年轻王子精疲力竭，忠心的马鲁特驮他回到宫中，亲爱的鲁帕·西卡正在那里等他。她告诉他，父亲已向她许诺：只要王子回来，就不再反对这门婚事。「因为，」他说，「他若能从你叔叔手里逃脱，就一定不是凡人，配得上我的女儿。」「他压根没指望再见到你，」鲁帕·西卡接着说，「就算他容我们成婚，也永远不会停止恨你；因为我敢肯定，他早知道他化身大鹤时，朝他射宝石箭的就是你。我一旦做了你的妻子，他就会借我来惩罚你。但你不必怕：我自有法子对付他。近来另一位叔叔又赐了我新的神通，他的法术比我所有亲属的都强。」
 
@@ -1164,7 +1164,7 @@ The doctor, when he came, was very much puzzled, but he looked as wise as he cou
 
 「你自己的差事自己办去吧，」他末了说；狠狠抽了那匹无辜的可怜马几鞭，拨转马头，没命地奔回家去。仆役们又跑出来迎他；他阴沉着脸下了马，吩咐人把首席参议叫到内室。关起门来，他把这番苦恼倾吐了个尽；参议劝他立刻延医诊治，因为参议断定，这些古怪的妄想都是疾病所致。
 
-医生来了，摸不着头脑，却竭力装出高深的样子，嘱咐病人静养，开了一大堆难吃的药。他惊愕地发现病人前后判若两人：从前那个怒气冲冲硬说自己没病的人，如今竟为自己的身子提心吊胆。他闭门谢客了许多天，受的惊吓过了好久才缓过来；待他缓过来，报仇也好、害那对情侣也好，都已为时太晚了。
+医生来了，摸不着头脑，却竭力装出高深的样子，嘱咐病人静养，开了一大堆难吃的药。他惊愕地发现病人前后判若两人：从前那个怒气冲冲硬说自己没病的人，如今竟为自己的身子提心吊胆。他闭门谢客了许多天，受的惊吓过了好久才缓过来；待他缓过来，想向那对恋人复仇，也已为时太晚了。
 
 ### XIII / XIII
 
@@ -1192,7 +1192,7 @@ The strange adventures related in the story of the Beetle and the Silken Thread 
 The ruler of Allahabad was a very selfish and hot-tempered Raja named Surya Pratap, signifying “Powerful as the Sun,” who expected everybody to obey him without a moment’s delay, and was ready to punish in a very cruel manner those who hesitated to do so. He would never listen to a word of explanation, or own that he had been mistaken, even when he knew full well that he was in the wrong. He had a *mantri*, that is to say, a chief vizier or officer, whom he greatly trusted, and really seemed to be fond of, for he liked to have him always near him. The vizier was called Dhairya-Sila, or “the Patient One,” because he never lost his temper, no matter what provocation he received. He had a beautiful house, much money and many jewels, carriages to drive about in, noble horses to ride and many servants to wait upon him, all given to him by his master. But what he loved best of all was his faithful wife, Buddhi-Mati, or “the Sensible One,” whom he had chosen for himself, and who would have died for him.
 
 ===Chinese===
-甲虫与丝线的故事里讲述的那些奇遇，发生在阿拉哈巴德（Allahabad）城。这座城被称为「神之城」，因为它坐落在印度两条圣河交汇处的近旁：一条是恒河，印度人深情地称它为恒河母亲（Mother Ganga），相信河水能洗净人的罪愆；另一条是朱木纳河（即亚穆纳河），在人们心目中，它也几乎同样神圣。
+甲虫与丝线的故事里讲述的那些奇遇，发生在阿拉哈巴德（Allahabad）城。这座城被称为「神之城」，因为它坐落在印度两条圣河交汇处的近旁：一条是恒河，印度人深情地称它为恒河母亲（Mother Ganga），相信河水能洗净人的罪愆；另一条是朱木纳河（Jumna，即亚穆纳河），在人们心目中，它也几乎同样神圣。
 
 统治阿拉哈巴德的，是一位极其自私、脾气暴躁的拉贾（Raja，国王），名叫苏里亚·普拉塔普（Surya Pratap，意为「如日般强大」）。他要求人人须臾不得迟延地服从他，谁稍有迟疑，他便准备施以极残酷的惩罚。他从不肯听一句解释，也从不肯认错，哪怕自己心里明明白白知道错在自己。他有一位曼特里（mantri），也就是首席大臣，深得他的信任，而且看来是真心喜爱，因为他喜欢让这位大臣时刻随侍在侧。这位大臣名叫达里亚·西拉（Dhairya-Sila，意为「坚忍者」），因为无论受到怎样的挑衅，他从不发脾气。他有一座华美的宅邸，许多钱财珠宝，出门有马车可乘，有骏马可骑，还有许多仆人侍候——这一切都是主人赐给他的。而他最爱的是自己忠贞的妻子布迪·玛蒂（Buddhi-Mati，意为「贤智者」）。这位妻子是他自己择定的，为了他甘愿赴死。
 
@@ -1236,7 +1236,7 @@ When her husband did not come home at night, Buddhi-Mati was very much distresse
 ===Chinese===
 「我亲爱的夫君还活着吗？」她低声问，「有什么我能帮上他的吗？」
 
-「只要我吩咐你的每一样你都照办，救我所需的一切你都能办到。」达里亚·西拉平静地答道，「千万别以为我绝望了。如今我比我的主人更有力量——他想害我，恰恰露出了他的虚弱。现在听好。明晚这个时辰再来，带上以下东西：第一，一只甲虫；第二，六十码最细的丝线，要细得像蛛丝；第三，六十码棉线，能弄到多细就用多细，但要非常结实；第四，六十码上好的粗麻线；第五，六十码绳子，要结实得能吊住我的重量；最后一样，也万万少不得——一滴最纯的蜜蜂蜂蜜。」
+「只要我吩咐你的每一样你都照办，救我所需的一切你都能办到。」达里亚·西拉平静地答道，「千万别以为我绝望了。如今我比我的主人更有力量——他想害我，恰恰露出了他的虚弱。现在听好。明晚这个时辰再来，带上以下东西：第一，一只甲虫；第二，六十码最细的丝线，要细得像蛛丝；第三，六十码棉线，能弄到多细就用多细，但要非常结实；第四，六十码上好的粗麻线；第五，六十码绳子，要结实得能吊住我的重量；最后一样，也万万少不得——一滴最纯的蜂蜜。」
 
 ### III / III
 
@@ -1282,7 +1282,7 @@ Very happily Buddhi-Mati obeyed once more; and soon the cotton thread and twine 
 ===Chinese===
 「事成一半了，」他低声对忠实的妻子说，「你差不多已经救出我了。拿麻线来，接到棉线头上。」
 
-布迪·玛蒂欢欢喜喜地又照办了；不多时，棉线和麻线也收完了，最后接上的粗绳正被聪明的大臣飞快地拽上塔去。他知道，晒死饿死的恐惧都过去了。绳子全部收上塔后，他把一头拴在环绕站台的铁栏杆上——他就站在这站台上——然后飞快地滑到塔底。妻子正在那里等他，喜得浑身发颤。
+布迪·玛蒂欢欢喜喜地又照办了；不多时，棉线和麻线也收完了，最后接上的粗绳正被聪明的大臣飞快地拽上塔去。他知道，晒死饿死的恐惧都过去了。绳子全部收上塔后，他把一头拴在环绕平台的铁栏杆上——他就站在这平台上——然后飞快地滑到塔底。妻子正在那里等他，喜得浑身发颤。
 
 ### VI / VI
 
@@ -1418,7 +1418,7 @@ The feelings of the crow were very much hurt at this speech, the more that he kn
 “Pray do not misjudge me so. Never would I harm you! Even if I did not wish to have you for a friend, I should not dream of gobbling you up, as you say, however hungry I might be. Surely you are aware that I am a strict vegetarian, and never eat the flesh of other creatures. At least give me a trial. Let us share a meal together, and talk the matter over.”
 
 ===Chinese===
-「请别这么错看我。我绝不会伤害你！就算不打算同你交朋友，无论多饿，我也做梦想不到要把你吞下肚去。你总该如何道，我是严格的素食者，从不吃别的生灵的肉。至少让我试一试。咱们一起吃顿饭，把事情说开来。」
+「请别这么错看我。我绝不会伤害你！就算不打算同你交朋友，无论多饿，我也做梦想不到要把你吞下肚去。你总该知道，我是严格的素食者，从不吃别的生灵的肉。至少让我试一试。咱们一起吃顿饭，把事情说开来。」
 
 ### IV / IV
 
@@ -1756,7 +1756,7 @@ The king, who was always ready to listen to reason, agreed to this; and after a 
 
 这下子，哈里·萨尔曼要什么有什么了：国王大喜，把财富和荣宠堆到他身上。但朝中一些智者疑心他实在是个骗子，便着手暗查他的底细。他们传来那个看守牢门的卫兵，问了许多话。他不敢说实话——他知道，若是泄露了曾放吉瓦进去见囚犯，自己必受重罚；可他支支吾吾，智者们便知道他没讲真话。其中一位最受国王宠信的智者，名叫德瓦·贾宁（Deva-Jnanin），对主人说：「我不愿看到一个来路不明的人这样受尊崇。藏宝的地方，他不用什么神通也照样打听得出来。可否当着我和各位重臣的面，换个法子再试他一试？」
 
-国王一向下得听劝，便依了他。同德瓦·贾宁计议良久之后，他定下了一个极为巧妙的难题来考哈里·萨尔曼。他们把一只活青蛙放进罐里，盖上盖子，然后把这个自称无所不知的人带进大殿；满朝智者环立在御座四周，国王身穿王袍端坐其上。德瓦·贾宁被主人点定代言。他走上前来，指着地上的小罐说：「您已得的荣宠不可谓不重；您若能立刻说出这罐里装的是什么，荣宠还要再加。」
+国王一向肯听劝，便依了他。同德瓦·贾宁计议良久之后，他定下了一个极为巧妙的难题来考哈里·萨尔曼。他们把一只活青蛙放进罐里，盖上盖子，然后把这个自称无所不知的人带进大殿；满朝智者环立在御座四周，国王身穿王袍端坐其上。德瓦·贾宁被主人点定代言。他走上前来，指着地上的小罐说：「您已得的荣宠不可谓不重；您若能立刻说出这罐里装的是什么，荣宠还要再加。」
 
 ### VIII / VIII
 
@@ -1854,9 +1854,9 @@ Now amongst these ladies was a very wise woman who could see what was going to h
 Kadali-Garbha laughed when the wise woman talked about trouble coming to her. She was so happy, she could not believe she would want to come home again so soon. “My father can come to me when I want him,” she said. “I need only tell my dear husband to send for him.” But for all that she took the packet of seeds and hid it in her dress.
 
 ===Chinese===
-婚事没费什么周折便定下了。马纳·卡纳卡虽痛失爱女，心里悲伤，却也欢喜她将成为王后，在自己身后有人照顾她。自这回初访林中小屋，国王天天来看卡达利·加尔巴，给她带来各式各样的礼物。她对他的爱越来越深，盼婚期早至的心，同他一样急切。日子定下后，国王派宫中几位命妇为新娘装扮，给她穿上的衣裳比她梦想过的还要华美；穿上这身衣裳，她比恋人初见那天更加动人。
+婚事没费什么周折便定下了。马纳·卡纳卡虽痛失爱女，心里悲伤，却也欢喜她将成为王后，在自己身后有人照顾她。自这回初访林中小屋，国王天天来看卡达利·加尔巴，给她带来各式各样的礼物。她对他的爱越来越深，盼婚期早至的心，同他一样急切。日子定下后，国王派宫中几位女官为新娘装扮，给她穿上的衣裳比她梦想过的还要华美；穿上这身衣裳，她比恋人初见那天更加动人。
 
-这些命妇中有一位非常有智慧的女人，能预知将要发生的事。她知道年轻的王后在宫中会有烦恼，因为许多人会嫉妒她的幸福。她十分喜欢这个天真美丽的姑娘，一心想帮帮她，便设法寻了个机会同她单独待了一会儿，对她说：「我要你答应我一件事：把这一包芥子收好，藏在你衣裙的怀里；同丈夫骑马去王宫时，一路走，一路把种子撒在小径上。你知道芥菜长得多快。它们很快就会出芽；你若想回家，跟着青青的苗儿走，很容易就找到路了。唉，只怕还没等它们枯萎，你就用得着它们了！」
+这些女官中有一位非常有智慧的女人，能预知将要发生的事。她知道年轻的王后在宫中会有烦恼，因为许多人会嫉妒她的幸福。她十分喜欢这个天真美丽的姑娘，一心想帮帮她，便设法寻了个机会同她单独待了一会儿，对她说：「我要你答应我一件事：把这一包芥子收好，藏在你衣裙的怀里；同丈夫骑马去王宫时，一路走，一路把种子撒在小径上。你知道芥菜长得多快。它们很快就会出芽；你若想回家，跟着青青的苗儿走，很容易就找到路了。唉，只怕还没等它们枯萎，你就用得着它们了！」
 
 听智慧女人说自己会有烦恼，卡达利·加尔巴笑了。她太幸福了，不信自己这么快就想回家。「我想父亲的时候，他可以来看我，」她说，「只消吩咐我亲爱的丈夫派人去接他。」话虽如此，她还是把那包种子收下，藏进了怀里。
 
@@ -1872,7 +1872,7 @@ After the wedding was over, the king mounted his beautiful horse, and bending do
 For several weeks there was nobody in the wide world so happy and lighthearted as the bride. The king spent many hours a day with her, and was never tired of listening to all she had to tell him about her life in the forest with her father. Every day he gave her some fresh proof of his love, and he never refused to do anything she asked him to do. But presently a change came. Amongst the ladies of the court there was a beautiful woman, who had hoped to be queen herself, and hated Kadali-Garbha so much that she made up her mind to get her into disgrace with the king. She asked first one powerful person and then another to help her; but everybody loved the queen, and the wicked woman began to be afraid that those she had told about her wish to harm her would warn the king. So she sought about for someone who did not know Kadali-Garbha, and suddenly remembered a wise woman named Asoka-Mala, who lived in a cave not far from the town, to whom many people used to go for advice in their difficulties. She went to this woman one night, and told her a long story in which there was not one word of truth. The young queen, she said, did not really love the king; and with the help of her father, who was a magician, she meant to poison him. How could this terrible thing be prevented, she asked; and she promised that if only Asoka-Mala would help to save Dridha-Varman, she would give her a great deal of money.
 
 ===Chinese===
-接连几个星期，普天之下再没有谁比这位新娘更快活、更无忧无虑了。国王每天陪她许多个钟头，听她讲林中同父亲一起的生活，百听不厌。他天天给她新的爱的凭证，她求他做什么，他从不回绝。可是不久，变故来了。宫中命妇里有一位美人，本指望自己能当王后，对卡达利·加尔巴恨之入骨，打定主意要叫她在国王面前失宠。她先求这个权贵、又求那个权贵帮她；可人人都爱王后，这恶毒的女人开始害怕，那些听过她要害王后之言的人会去提醒国王。于是她物色一个不认识卡达利·加尔巴的人，忽然想起一个名叫阿索卡·玛拉（Asoka-Mala）的智慧女人，住在离城不远的山洞里，许多人遇上难处都去找她讨主意。一天夜里她寻上门去，讲了一大篇没有一个字是真的的话。她说，年轻王后并不真爱国王；在她那术士父亲的帮助下，她打算毒死国王。这等可怕的事如何才能阻止？她问；又许诺说，只要阿索卡·玛拉肯帮着救德里达·瓦尔曼，就送她一大笔钱。
+接连几个星期，普天之下再没有谁比这位新娘更快活、更无忧无虑了。国王每天陪她许多个钟头，听她讲林中同父亲一起的生活，百听不厌。他天天给她新的爱的凭证，她求他做什么，他从不回绝。可是不久，变故来了。宫中女子里有一位美人，本指望自己能当王后，对卡达利·加尔巴恨之入骨，打定主意要叫她在国王面前失宠。她先求这个权贵、又求那个权贵帮她；可人人都爱王后，这恶毒的女人开始害怕，那些听过她要害王后之言的人会去提醒国王。于是她物色一个不认识卡达利·加尔巴的人，忽然想起一个名叫阿索卡·玛拉（Asoka-Mala）的智慧女人，住在离城不远的山洞里，许多人遇上难处都去找她讨主意。一天夜里她寻上门去，讲了一大篇没有一个字是真的的话。她说，年轻王后并不真爱国王；在她那术士父亲的帮助下，她打算毒死国王。这等可怕的事如何才能阻止？她问；又许诺说，只要阿索卡·玛拉肯帮着救德里达·瓦尔曼，就送她一大笔钱。
 
 ===Original===
 Asoka-Mala guessed at once that the story was not true, and that it was only because the woman was jealous of the beautiful young queen that she wished to hurt her. But she loved money very much. Instead therefore of at once refusing to have anything to do with the matter, she said: “Bring me fifty gold pieces now, and promise me another fifty when the queen is sent away from the palace, and I will tell you what to do.”
@@ -1928,7 +1928,7 @@ Although the king said nothing to his wife about what the barber had told him, h
 “I am afraid,” said the king, “that some harm will come to you. There are wild beasts in the depths of the wood who might hurt you. And what should I do if any harm came to my dear one?”
 
 ===Chinese===
-国王虽没对妻子提起理发师的话，待她却不能同从前一模一样了；她很快便纳闷，自己什么地方惹恼了他。她最先察觉的是，每逢她进林子，宫里总有位命妇跟着。她不喜欢这样：她太爱独自同野物们待在一起了，旁边一有人，它们就不来了。她叫那命妇走开，命妇佯装走了，其实只退远了一点儿。王后虽看不见她了，却知道她在那儿，鸟儿和鹿也知道。这样过了些时日，卡达利·加尔巴便求丈夫吩咐下去：她去林中探望朋友们时，谁也不许打扰。
+国王虽没对妻子提起理发师的话，待她却不能同从前一模一样了；她很快便纳闷，自己什么地方惹恼了他。她最先察觉的是，每逢她进林子，宫里总有位女官跟着。她不喜欢这样：她太爱独自同野物们待在一起了，旁边一有人，它们就不来了。她叫那女官走开，女官佯装走了，其实只退远了一点儿。王后虽看不见她了，却知道她在那儿，鸟儿和鹿也知道。这样过了些时日，卡达利·加尔巴便求丈夫吩咐下去：她去林中探望朋友们时，谁也不许打扰。
 
 「我怕，」国王说，「你会遭什么不测。林子深处的猛兽会伤你的。我的亲爱的人儿要是有个三长两短，我可怎么办？」
 
@@ -1938,7 +1938,7 @@ Kadali-Garbha was grieved when Dridha-Varman said this, for she knew it was not 
 “If my lord does not wish me to be alone in the forest,” answered the queen, “I will be content with the gardens. For no birds or animals would come near me if one of their enemies were with me. But,” she added, as her eyes filled with tears, “will not my lord tell me why he no longer trusts his wife, who loves him with all her heart?”
 
 ===Chinese===
-德里达·瓦尔曼这样说，卡达利·加尔巴很伤心，因为她知道这说的不是实话；她那样哀哀地望着他，他不由得羞愧起来，后悔疑心了她。直到这会儿，事情本也还有救——他若把听到的流言告诉她，她自能证明那是假的。可他没有那样做，只说：「我不能让你离家那么远独自待着。何不安享王宫四周的美丽园子？你若还想去树林，我派一名猎苑看守跟你同去，换掉那位一直盯着你的命妇。这样，有害的野兽一来，他就能保护你。」
+德里达·瓦尔曼这样说，卡达利·加尔巴很伤心，因为她知道这说的不是实话；她那样哀哀地望着他，他不由得羞愧起来，后悔疑心了她。直到这会儿，事情本也还有救——他若把听到的流言告诉她，她自能证明那是假的。可他没有那样做，只说：「我不能让你离家那么远独自待着。何不安享王宫四周的美丽园子？你若还想去树林，我派一名猎苑看守跟你同去，换掉那位一直盯着你的女官。这样，有害的野兽一来，他就能保护你。」
 
 「主上既不愿我独自在林中，」王后答道，「那我就安守园子吧。有它们的敌人跟着，鸟兽是不会近前的。」接着，她眼中噙满泪水，又说：「可是，主上不肯告诉我吗——为什么您不再信任您的妻子了？她是全心全意爱着您的呀。」
 
@@ -1966,7 +1966,7 @@ Now Dridha-Varman remembered that Kadali-Garbha had left him the night before, �
 ===Chinese===
 第二天早晨理发师为国王修面时，便说听人讲，那位美人又有天夜里被人瞧见了，一面采药草，一面喃喃自语。「人们传说，」那人说，「您主上的名姓就挂在她嘴边上；爱戴您、敬重您的人都为您的安危担忧。说不定这女人真是个女巫，为了她自己的一己之由，要设法毒害您。」
 
-德里达·瓦尔曼想起前一夜卡达利·加尔巴确实离开过他，「说不定，」他想，「我睡熟的那些夜里，她也出去过。」他等不得理发师修完面，急于一探究竟。他匆匆赶到妻子的内室，人不在；侍女们说那天谁也没见着她。这一下他慌了神，传起全宫的人四处寻找。使者们奔来奔去，却连她的影子也寻不见。德里达·瓦尔曼这才认定，理发师所说的女人正是卡达利·加尔巴——他如此深爱、如此信任的妻子。「说不定，」他想，「她已把毒下在我的吃食里，趁我不死在眼前，躲开了。」他不吃不喝，又下令把所有侍奉王后的命妇都锁起来，直到找到她为止。其中就有那个因嫉妒美丽年轻的王后而兴风作浪的恶毒女人——她此刻悔得很，恨自己不该去害她。
+德里达·瓦尔曼想起前一夜卡达利·加尔巴确实离开过他，「说不定，」他想，「我睡熟的那些夜里，她也出去过。」他等不得理发师修完面，急于一探究竟。他匆匆赶到妻子的内室，人不在；侍女们说那天谁也没见着她。这一下他慌了神，传起全宫的人四处寻找。使者们奔来奔去，却连她的影子也寻不见。德里达·瓦尔曼这才认定，理发师所说的女人正是卡达利·加尔巴——他如此深爱、如此信任的妻子。「说不定，」他想，「她已把毒下在我的吃食里，自己躲开了，免得看见我死。」他不吃不喝，又下令把所有侍奉王后的女官都锁起来，直到找到她为止。其中就有那个因嫉妒美丽年轻的王后而兴风作浪的恶毒女人——她此刻悔得很，恨自己不该去害她。
 
 ### IX / IX
 
@@ -2006,7 +2006,7 @@ The king was obliged to let Mana Kanaka go, but after this he took Kadali-Garbha
 
 德里达·瓦尔曼感激岳父把妻子送回自己身边，想留他在朝中住下，许他极高的职位。可马纳·卡纳卡什么封赏都不受，说自己爱林中小屋，胜过王宫里可能给他的华堂广厦。「我唯一的愿望，」他说，「就是我亲爱的孩子幸福。盼你从此再莫听信中伤你妻子的话。你若再听，我保管会知道；下回再得知你亏待了她，我定叫你受应得的惩罚。」
 
-国王只得放马纳·卡纳卡回去；打这以后，他常常带卡达利·加尔巴去林中探望父亲。后来王后有了自己的孩子，孩子们最大的乐事，便是去密林深处那座小小的家。他们也学会了爱动物，养了许多宠儿，只是没有一只关在笼子里。
+国王只得放马纳·卡纳卡回去；打这以后，他常常带卡达利·加尔巴去林中探望父亲。后来王后有了自己的孩子，孩子们最大的乐事，便是去密林深处那座小小的家。他们也学会了爱动物，养了许多宠物，只是没有一只关在笼子里。
 
 ## Endnotes / 尾注
 

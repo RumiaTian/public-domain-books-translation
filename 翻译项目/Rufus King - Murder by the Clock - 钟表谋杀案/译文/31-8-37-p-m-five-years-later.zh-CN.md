@@ -10,9 +10,9 @@ Mrs. Hollander wanted most of all a man like Lieutenant Valcour, who had so ably
 ===Chinese===
 霍兰德夫人（Mrs. Hollander）有那么一刻想干脆拨给接线员，说一句：“我要找警察。”
 
-电话簿上的告示明明白白地写着，遇到紧急情况就该这么做。可这事说到底算不得紧急情况；而她想找的，也——确切地说——并不只是一个警察。她想要的是一名侦探，或是一位探长，或是诸如此类的什么人；一个能让她把对托马斯（Thomas）的担忧说给他听的人，一个倘若也认同托马斯身陷险境、便能想办法替她处置的人。
+电话簿上的告示明明白白地写着，遇到紧急情况就该这么做。可这事说到底算不得紧急情况；而她想找的，也——确切地说——并不只是一个警察。她想要的是一名侦探，或是一位探长，或是诸如此类的什么人；一个能让她把对托马斯的担忧说给他听的人，一个倘若也认同托马斯身陷险境、便能想办法替她处置的人。
 
-霍兰德夫人最想要的，还是一个像瓦尔考中尉（Lieutenant Valcour）那样的人——五年前，她尚与赫伯特（Herbert）做夫妻、赫伯特中弹身亡的那桩惨案，便是经他这般干练地了结的。她不知道瓦尔考中尉是否还在警界任职，决意要打听个明白。她拨了春局（Spring）3100 号分机。等待接通的当儿，她紧张起来。
+霍兰德夫人最想要的，还是一个像瓦尔考中尉那样的人——五年前，她尚与赫伯特做夫妻、赫伯特中弹身亡的那桩惨案，便是经他这般干练地了结的。她不知道瓦尔考中尉是否还在警界任职，决意要打听个明白。她拨了春局 3100 号分机。等待接通的当儿，她紧张起来。
 
 ===Original===
 “This is Mrs. Thomas Hollander speaking,” she said, when the same type of impersonal, efficient voice answered her as had been the one five years before. “I am phoning to inquire whether a Lieutenant Valcour is still connected with the police force.… I beg your pardon? Oh.” She gave the address of her apartment house on Park Avenue.
@@ -22,7 +22,7 @@ Mrs. Hollander wanted most of all a man like Lieutenant Valcour, who had so ably
 ===Chinese===
 “我是托马斯·霍兰德夫人，”当一个不带任何情绪、干练利落的声音应答时——一如五年前那一个——她开口道。“我打这通电话，是想打听瓦尔考中尉是否仍在警界任职。……您说什么？哦。”她报出了自己在派克大道（Park Avenue）那幢公寓楼的地址。
 
-“我是托马斯·霍兰德夫人，”等另一个声音说了声“喂！”她又重新开腔，“我想联系瓦尔考中尉，他——您说什么？……您*就是*瓦尔考中尉——是探长（Inspector）了？这效率可真够绝的！探长，我很为霍兰德先生担心，不知您能不能上来一趟，与我好好谈一谈。……不，他并没有失踪。我清楚地知道他去了哪里，但我有理由相信，他可能会出什么事。……是的，我就是从前那位赫伯特·恩迪科特夫人，如今的霍兰德夫人。……对，那桩骇人的旧案。……哦，您肯来？太感谢您了。”
+“我是托马斯·霍兰德夫人，”等另一个声音说了声“喂！”她又重新开腔，“我想联系瓦尔考中尉，他——您说什么？……您*就是*瓦尔考中尉——是探长了？这效率可真够绝的！探长，我很为霍兰德先生担心，不知您能不能上来一趟，与我好好谈一谈。……不，他并没有失踪。我清楚地知道他去了哪里，但我有理由相信，他可能会出什么事。……是的，我就是从前那位赫伯特·恩迪科特夫人，如今的霍兰德夫人。……对，那桩骇人的旧案。……哦，您肯来？太感谢您了。”
 
 ===Original===
 Inspector Valcour smiled a curiously satisfied little smile all to himself as he sat in a department limousine, chauffeured by a department driver, and sped smoothly north along Lafayette Street on the way to Mrs. Hollander’s address on Park Avenue.
@@ -40,11 +40,11 @@ He thought of Roberts whom he had never seen again and of whom he had never agai
 
 他想起了许多事。
 
-他想起了玛吉·迈尔斯（Marge Myles）与赫伯特·恩迪科特，两人都已不在人世；也想起了同样业已辞世的委拉斯开兹夫人（Madame Velasquez）。
+他想起了玛吉·迈尔斯与赫伯特·恩迪科特，两人都已不在人世；也想起了同样业已辞世的委拉斯开兹夫人。
 
-他想起了西登斯太太（Mrs. Siddons），她回到了新英格兰（New England）故乡的群山之中，把肉身与整个心性都沉入那花岗岩般的粗砺里，却又从中汲取着惊人的滋养，宛如一朵花长在某块坚硬岩石那不易察觉的裂缝之中。
+他想起了西登斯太太，她回到了新英格兰故乡的群山之中，把肉身与整个心性都沉入那花岗岩般的粗砺里，却又从中汲取着惊人的滋养，宛如一朵花长在某块坚硬岩石那不易察觉的裂缝之中。
 
-他想起了罗伯茨（Roberts）——自从她因违反萨利文法（Sullivan Law）被起诉、随后获判缓刑以来，他便再未见过她，也再未曾听到她的任何音讯。她多半回英国去了，让自己重新隐没进一片与她那神经质的郁结相称的背景里。
+他想起了罗伯茨——自从她因违反《沙利文法》被起诉、随后获判缓刑以来，他便再未见过她，也再未曾听到她的任何音讯。她多半回英国去了，让自己重新隐没进一片与她那神经质的郁结相称的背景里。
 
 ===Original===
 And that partner of Hollander’s—the Southernistic Mr. Smith. He had faded entirely, never to return; nor was the fact of any consequence at all. He had been at best a side issue too unimportant for further bother.
@@ -56,7 +56,7 @@ The annals of history and the annals of crime were fringed with women just like 
 For she *had* escaped.
 
 ===Chinese===
-还有霍兰德那位合伙人——那位南派做派的史密斯先生（Mr. Smith）。此人早已彻底淡出，再没露过面；而此事也全然无关紧要。他至多不过是个太无关痛痒的旁支，犯不上再为他费神。
+还有霍兰德那位合伙人——那位南派做派的史密斯先生。此人早已彻底淡出，再没露过面；而此事也全然无关紧要。他至多不过是个太无关痛痒的旁支，犯不上再为他费神。
 
 可他想得最多的，还是恩迪科特夫人——如今已是霍兰德夫人的这位。
 

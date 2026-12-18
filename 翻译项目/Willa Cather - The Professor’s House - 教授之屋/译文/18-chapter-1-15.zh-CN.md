@@ -1,4 +1,4 @@
-### XV / 第十五
+### XV / XV
 
 ===Original===
 The month of March was the dreariest and bleakest of the year in Hamilton, and Louie strove to brighten it by opening a discussion of plans for the summer. He had been hinting for some time that he had a very attractive project up his sleeve, and though he had not succeeded in keeping it from Mrs. St. Peter, he said nothing to the Professor until one night when they were dining at the Marselluses’. All through dinner Louie kept reminding them of the specialties of this and that Paris restaurant, so that St. Peter was not altogether unprepared.
@@ -6,9 +6,10 @@ As they left the dining-room, Louie burst out with it. He and Rosamond were to t
 “Understand,” he said, “it is to be our excursion, from Hamilton back to Hamilton. We’ll travel in the most ample comfort, but not in magnificence. We’ll go down to Biarritz for a little fashionable life, and stop at Marseilles to see your foster-brother, Charles Thierault. The rest of the summer we’ll lead a scholarly life in Paris. I have my own reasons for wishing you to go along, Professor. The pleasure of your company would be quite enough, but I have also other reasons. I want to see the intellectual side of Paris, and to meet some of the savants and men of letters whom you know. What a shame Gaston Paris is not living! We could very nicely make up a little party at Lapérouse for him. But there are others.”
 
 ===Chinese===
+
 三月是汉密尔顿一年里最阴沉、最萧瑟的月份，路易便提出商量夏天的计划，好给这日子添点亮色。他暗示了些时日，说袖子里藏着一个很叫人动心的方案；虽说瞒不过圣彼得太太，他对教授却一直没开口，直到有一天晚上，他们在马塞勒斯家赴宴。整顿晚餐，路易不住地提起巴黎这家那家馆子的拿手菜，圣彼得心里也就有了几分底。
 一离开餐厅，路易便脱口而出。他和罗莎蒙德要带圣彼得博士和太太去法国过夏天。日期、轮船、行程，路易都已定好；他沉浸在筹划的乐趣里，简直像醉了一般。
-「要知道，」他说，「这是我们的一次出游，从汉密尔顿出发，再回汉密尔顿。我们要以最宽裕的舒适旅行，却不必奢华。我们要南下比亚里茨过一点时髦生活，在马赛停一停，去看您的义兄夏尔·蒂罗。余下的夏天，我们就在巴黎过学者的日子。教授，我有我自己的理由盼望您同志。能与您同行，这快乐便足够了，可我还有别的理由。我想见识见识巴黎知识界的一面，见见您认识的那些学者和文坛中人。加斯东·帕里斯（Gaston Paris）不在人世了，真可惜！否则我们满可以在拉佩鲁兹为他组一个小小的饭局。不过也还有别的人。」
+「要知道，」他说，「这是我们的一次出游，从汉密尔顿出发，再回汉密尔顿。我们要以最宽裕的舒适旅行，却不必奢华。我们要南下比亚里茨过一点时髦生活，在马赛停一停，去看您的义兄夏尔·蒂罗。余下的夏天，我们就在巴黎过学者的日子。教授，我有我自己的理由盼望您同去。能与您同行，这快乐便足够了，可我还有别的理由。我想见识见识巴黎知识界的一面，见见您认识的那些学者和文坛中人。加斯东·帕里斯（Gaston Paris）不在人世了，真可惜！否则我们满可以在拉佩鲁兹为他组一个小小的饭局。不过也还有别的人。」
 
 ===Original===
 Mrs. St. Peter developed the argument. “Yes, Louie, you and Godfrey can lunch with the scholars while Rosamond and I are shopping.”
@@ -45,12 +46,11 @@ Since Rosamond’s marriage to Marsellus, both she and her mother had changed be
 He could get out of it without hurting anybody—though he knew Louie would be sorry. He could simply insist that he must work, and that he couldn’t work away from his old study. There were some advantages about being a writer of histories. The desk was a shelter one could hide behind, it was a hole one could creep into.
 
 ===Chinese===
+
 全家人一晚上都在讨论夏天的计划。路易想马上写信去订默里斯酒店的房间，圣彼得太太否决了——太贵。
 那天夜里上了床之后，圣彼得想为自己那不可避免的拒绝找个名正言顺的理由，却徒劳无功。他是喜欢巴黎的，也喜欢路易。可人不能照着别人的方式去做自己的事；自私也好，不自私也罢，这是实话。况且，他也用不上。他尽可放心把莉莲托给路易照料，而谁也讨不到她更多的欢心，除了这个女婿。女婿（Beaux-fils），看来是老天安排好了的：做丈夫的不再是情人，便由女婿来顶丈夫的缺。莉莲所爱的那一百种傻气的小殷勤，马塞勒斯从不曾忘掉一样。最难得的是，他狂热地钦慕她，她那一份卓尔不群，在他眼里是无价之宝。钦慕她的人很多，可路易钦慕得比谁都深。这几年在莉莲身上强烈滋长起来的那一种世故、那一种想从场合和人身上榨取最大好处的意愿，在路易看来是自然又得宜的——正如在戈弗雷看来是不自然的一样。这一种世故本是莉莲身上一直就有的东西，只要它只表现为挑剔，还不是达到目的的手段，圣彼得从前也是喜欢它的。他知道，正因为这一份世故——更甚于妻子自己有一点私房钱这一事实——她和女儿们才从来不像某些教员太太那样灰扑扑、有些可怜相。她们没有多少，可从不寒碜。她们从不作寒碜的妥协。弄不到合适的，宁可不弄。通常她们总有合适的，至于怎么付的账，总归有法子。他说不上她们奢华；那栋旧屋是够滑稽、够空荡的了，可里面没有一件丑东西。
 自打罗莎蒙德嫁给马塞勒斯，她和母亲两个人在某些方面都变得叫人迷惑——变了，也硬了。可路易——这个一手造成这一切的人——自己却毫发无损。凡事都去求他——为奥古斯塔，为克兰教授，为那些不及他们幸运的人受了伤的心情。他要谢绝这份王侯般的邀请，倒最不是因为路易。
 他能从这件事里抽身而不伤任何人的心——虽说路易会难过，他心里明白。他只消一口咬定他得工作，说他离不开那间旧书房。做一个写史书的人，也有这点好处。书桌是一座可以躲在其后的掩体，是一个可以爬进去藏身的洞穴。
-
----
 
 ===Original===
 When St. Peter told his family of his decision, Louie was disappointed; but he was respectful, and readily conceded that the Professor’s first duty was to his work. Rosamond was incredulous and piqued; she didn’t see how he could be so ungenerous as to spoil an arrangement which would give pleasure to everyone concerned. His wife looked at him with thoughtful disbelief.

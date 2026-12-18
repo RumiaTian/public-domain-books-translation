@@ -6,7 +6,7 @@ Next morning Face-of-god dight himself for work, and took his axe; for his broth
 
 ===Chinese===
 次晨，面神（Face-of-god）整束衣装、预备作务，手提一斧；盖其弟厅面（Hall-face）已邀他同下紫杉林中砍伐材木，因众人之中唯他最谙何处可径直寻得最易剖作弓背之材段；而那林中伐木之权，本属长老（the Alderman）所有。于是兄弟二人自面神之宅（the House of the Face）出门而行，然方至城门，却见新娘（the Bride）已在那里相候，并已为一头驴子备好驮鞍，专为装载紫杉材段。盖因厅面对她言及，自己与金鬃（Gold-mane）或将入林伐木，她便觉当与此行同往，一如往昔常有之事。两人相见，新娘依平素之礼迎面神而吻之；面神凝目视她，见她何其姝丽，那双望着他的眼眸何其温存恳切，唇分之际，整张脸庞皆盈满对他的切切之情。他心下便自颓然——盖已知自己已不复如她爱己一般爱她——遂暗自思忖：
-"但愿她是我们至亲骨肉！但愿我曾有一妹，而此妹即是她！"
+「但愿她是我们至亲骨肉！但愿我曾有一妹，而此妹即是她！」
 
 ===Original===
 So the three went along the highway down the Dale, and Hall-face and the Bride talked merrily together and laughed, for she was happy, since she knew that Gold-mane had been to the wood and was back safe and much as he had been before. So indeed it seemed of him; for though at first he was moody and of few words, yet presently he cursed himself for a mar-sport, and so fell into the talk, and enforced himself to be merry; and soon he was so indeed; for he thought: "She drew me thither: she hath a deed for me to do. I shall do the deed and have my reward. Soon will the spring-tide be here, and I shall be a young man yet when it comes."
@@ -14,9 +14,10 @@ So the three went along the highway down the Dale, and Hall-face and the Bride t
 So came they to the place where he had met the three maidens yesterday; there they also turned from the highway; and as they went down the bent, Gold-mane could not but turn his eyes on the beauty of the Bride and the lovely ways of her body: but presently he remembered all that had betid, and turned away again as one who is noting what it behoves him not to note. And he said to himself: "Where art thou, Gold-mane? Whose art thou? Yea, even if that had been but a dream that I have dreamed, yet would that this fair woman were my sister!"
 
 ===Chinese===
-三人便沿大路下行入谷，厅面与新娘一路笑语欢谈；她心下甚乐，因知金鬃曾入林中、今已安然归来，状貌仍与从前无甚异样。他看起来也确是如此；盖虽初时闷闷不乐、寡言少语，然旋即自骂败兴，遂加入谈笑，勉力作欢；不一时，竟也真个欢畅起来；因他心想："是她将我引至彼处：她有一桩功业要我去做。我当为此功业、得其酬报。春汛将至，待它来时，我仍是一少年郎。"
 
-于是他们来到他昨日遇见那三位少女之处；三人亦于此离了大路；下坡之时，金鬃忍不住将目光投向新娘之美貌，及她身姿举止之可爱处：然旋即忆起所发生的一切，便又移开目光，一如那留意了不该留意之物之人。他暗自道："金鬃，你在何处？你又是何人之人？是了，纵然我所历者不过是一场梦，我仍愿这位佳丽是我的姊妹！"
+三人便沿大路下行入谷，厅面与新娘一路笑语欢谈；她心下甚乐，因知金鬃曾入林中、今已安然归来，状貌仍与从前无甚异样。他看起来也确是如此；盖虽初时闷闷不乐、寡言少语，然旋即自骂败兴，遂加入谈笑，勉力作欢；不一时，竟也真个欢畅起来；因他心想：「是她将我引至彼处：她有一桩功业要我去做。我当为此功业、得其酬报。春时将至，待它来时，我仍是一少年郎。」
+
+于是他们来到他昨日遇见那三位少女之处；三人亦于此离了大路；下坡之时，金鬃忍不住将目光投向新娘之美貌，及她身姿举止之可爱处：然旋即忆起所发生的一切，便又移开目光，一如那留意了不该留意之物之人。他暗自道：「金鬃，你在何处？你又是何人之人？是了，纵然我所历者不过是一场梦，我仍愿这位佳丽是我的姊妹！」
 
 ===Original===
 So came they to the Yew-wood, and the brethren fell to work, and the Bride with them, for she was deft with the axe and strong withal. But at midday they rested on the green slope without the Yew-wood; and they ate bread and flesh and onions and apples, and drank red wine of the Dale. And while they were resting after their meat, the Bride sang to them, and her song was a lay of time past; and here ye have somewhat of it:
@@ -121,6 +122,7 @@ So came they to the Yew-wood, and the brethren fell to work, and the Bride with 
  For wise are we, though the world be wide.
 
 ===Chinese===
+
 于是他们来到紫杉林，兄弟二人便动手做工，新娘亦与他们同作，盖她用斧精熟、气力又壮。至正午，三人在紫杉林外青草坡上歇息；吃的是面包、肉食、葱头与苹果，饮的是谷中所酿之红酒。饭毕歇息之际，新娘为他们唱歌，所唱乃一曲往古之歌；此处姑录其略：
 
 > 越彼山阿越彼谷，
@@ -130,43 +132,43 @@ So came they to the Yew-wood, and the brethren fell to work, and the Bride with 
 
 > 前行先遇甲士群，
 > 铁衣自顶覆至踵：
-> "为我言说新祸殃，
-> 山根之下聚何军？"
+> 「为我言说新祸殃，
+> 山根之下聚何军？「
 
-> "诸公，吾避凶徒遁，
+> 「诸公，吾避凶徒遁，
 > 凶徒形若山中怪；
 > 人数几多无人知，
-> 大军之声如霆雷。"
+> 大军之声如霆雷。「
 
 > 日暮彼辈皆疲倦，
 > 然策马行不稍留。
-> "商贾诸君向何往？
-> 戴盔佩剑欲何求？"
+> 「商贾诸君向何往？
+> 戴盔佩剑欲何求？「
 
-> "吾辈当为命财战，
+> 「吾辈当为命财战，
 > 马疲车止不克行；
 > 山人之军日渐近，
-> 天下闻之皆震惊。"
+> 天下闻之皆震惊。「
 
 > 彼辈弃商于山头，
 > 穿暮穿夜不息驱；
 > 欲得真讯频探侦，
 > 破晓之时尚在途。
 
-> "佳人兮，尔何所为，
+> 「佳人兮，尔何所为，
 > 迟迟淹留此路旁？
 > 不畏山中豪强辈，
-> 劫掠杀人之众狂？"
+> 劫掠杀人之众狂？「
 
-> "倦旅骑士路途劳，
+> 「倦旅骑士路途劳，
 > 来此草地饮且食！
 > 安置尔躯于佳所，
-> 待至日午高且极。"
+> 待至日午高且极。「
 
-> "届时吾辈自当归，
+> 「届时吾辈自当归，
 > 引尔前赴山中军；
 > 观其虚实辨其形，
-> 真讯即时可得闻。"
+> 真讯即时可得闻。「
 
 > 越彼山阿越彼谷，
 > 山中飞骑去匆匆；
@@ -183,15 +185,15 @@ So came they to the Yew-wood, and the brethren fell to work, and the Bride with 
 > 彼乃言：待栗落时，
 > 重来此地酒车临。
 
-> 彼等言："频来重至莫辞数，
+> 彼等言：「频来重至莫辞数，
 > 尔自漫游吾自驻；
-> 为应天下居此庄——
-> 吾曹有智，天下纵广。"
+> 任凭天下居此庄——
+> 吾曹有智，天下纵广。「
 
-> 彼等复言："执兵而来亦无妨，
+> 彼等复言：「执兵而来亦无妨，
 > 尔纵大众吾不避；
 > 死生于此小庄中——
-> 吾曹有智，天下纵广。"
+> 吾曹有智，天下纵广。「
 
 ===Original===
 So she made an end and looked at the fairness of the dale spreading wide before her, and a robin came nigh from out of a thorn-bush and sung his song also, the sweet herald of coming winter; and the lapwings wheeled about, black and white, above the meadow by the river, sending forth their wheedling pipe as they hung above the soft turf.
@@ -201,8 +203,9 @@ She felt the brothers near her, and knew their friendliness from of old, and she
 So in a while they arose from their rest and did what was left them of their work, and so went back to Burgstead through the fair afternoon; by seeming all three in all content. But yet Gold-mane, as from time to time he looked upon the Bride, kept saying to himself: "O if she had been but my sister! sweet had the kinship been!"
 
 ===Chinese===
+
 歌罢，她纵目望去，只见谷之秀美铺展眼前；一只知更鸟自荆棘丛中飞近，也唱起它的歌来——那是将至之冬的甜美信使；田凫黑白相间，在河畔草地上空盘旋，悬于柔软草皮之上，发出婉转诱人的啼声。
 
-她感到兄弟二人就在身畔，深知他们素来的情谊，心下甚乐；纵使她细看金鬃，也未必能察觉他有丝毫异样；盖因肉食与美酒、明媚晴暖之时、新娘甜润的嗓音，以及那支古歌，一面软化了她的心，一面又滋养了他心中的欲念。
+她感到兄弟二人就在身畔，深知他们素来的情谊，心下甚乐；纵使她细看金鬃，也未必能察觉他有丝毫异样；盖因肉食与美酒、明媚晴暖之时、新娘甜润的嗓音，以及那支古歌，一面软化了他的心，一面又滋养了他心中的欲念。
 
-歇息片刻，三人起身，把余下的活计做完，便在晴美的午后返回堡镇（Burgstead）；看去三人皆满心怡然。然金鬃每望新娘一眼，便暗自反复道："啊，她若做我的妹妹该多好！那份亲情该是何等甘美！"
+歇息片刻，三人起身，把余下的活计做完，便在晴美的午后返回堡镇（Burgstead）；看去三人皆满心怡然。然金鬃每望新娘一眼，便暗自反复道：「啊，她若做我的妹妹该多好！那份亲情该是何等甘美！」

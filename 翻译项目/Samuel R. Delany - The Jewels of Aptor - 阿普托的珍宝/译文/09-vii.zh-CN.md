@@ -290,7 +290,7 @@ It began to walk toward them, raising its hands from its sides. Then, behind it 
 “One, or both, of two things,” Iimmi answered, backing away. “More meat, or more bones.”
 
 ===Chinese===
-它朝他们走来，双手从身侧抬了起来。
+它朝他们走来，双手从身侧抬了起来。接着，在它身后的黑暗里，他们看见有更多正涌过来。
 
 “*该死*，”厄尔森说，“它们是要……？”
 

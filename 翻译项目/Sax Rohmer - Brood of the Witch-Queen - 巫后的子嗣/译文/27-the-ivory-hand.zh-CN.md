@@ -22,8 +22,6 @@ Cairn ran to the window, and, leaning out, looked down into the court below. He 
 
 凯恩奔到窗前，探出身子，俯瞰楼下的院落。他几乎可以起誓：有一个声音——一个带着奇异乐音的嗓音，沙哑的乐音，可憎之极——曾唤过他的名字。可此刻院中空无一人，因为早已过了法律界同人撇下事务所、匆匆赶回家去的时辰。暗影正在古雅的老拱门下悄悄爬行；暗影正给古老的墙壁披上帷幕。这地方的气象有某种东西令他想起牛津的一处方庭——就在那个决定命运的夜晚，他和另一个人隔着那方庭，望着安东尼奥·费拉拉房间里起起落落的红光。
 
-
-
 ===Original===
 
 Clearly his imagination was playing him tricks; and against this he knew full well that he must guard himself. The light in his rooms was growing dim, but instinctively his gaze sought out and found the mysterious silken cord amid the litter on the table. He contemplated the telephone, but since he had left a message for his father, he knew that the latter would ring him up directly he returned.
@@ -43,8 +41,6 @@ Her cheeks were paler than they were wont to be, and the sweet lips had lost som
 她坐在桑德森先生的花园里，那场可怕的大病过后仍显苍白，却依然美丽——在罗伯特·凯恩眼里，比世上任何女子都美丽。微风把她不听话的鬈发吹得拂过双眼——那双眼睛因一种幸福而发亮，一种他最爱看到的幸福。
 
 她的双颊比平日更苍白些，甜美的嘴唇也失了几分坚毅。她披一件短斗篷，戴一顶宽檐帽——式样并不时髦，却衬她。他想，除了迈拉，谁也戴不住那顶帽子。
-
-
 
 ===Original===
 
@@ -66,8 +62,6 @@ And this was what he had written:
 
 而他写下的是这样的字句：
 
-
-
 ===Original===
 
 “Robert Cairn﻿—renounce your pursuit of me, and renounce Myra; or tonight﻿—” The sentence was unfinished.
@@ -87,8 +81,6 @@ Almost as he spoke there came a sound, from the passage outside, that led him to
 「开始了！」
 
 话音几乎未落，外面走廊里传来一个声响，促使他把手往桌面上一扫——攥住了他的左轮手枪。
-
-
 
 ===Original===
 
@@ -110,8 +102,6 @@ And now, he thought he could detect another noise﻿—as of some creature dragg
 
 而且此刻，他想自己还能辨出另一种响动——像是有什么活物正拖着身子在地板上爬行。
 
-
-
 ===Original===
 
 “A lizard!” he thought; and a memory of the basilisk eyes of Antony Ferrara came to him.
@@ -131,8 +121,6 @@ The red carpet, to right and left, was innocent of reptiles!
 他手握左轮枪，一个箭步跃过房间，猛地拉开门。
 
 左右两边的红地毯上干干净净，不见一只爬虫！
-
-
 
 ===Original===
 
@@ -154,8 +142,6 @@ Ten minutes passed in silence﻿—only broken by the dim murmur of the distant 
 
 十分钟在寂静中过去——只被远处车马的隐约嗡鸣打断过。
 
-
-
 ===Original===
 
 He had almost persuaded himself that his imagination﻿—quickened by the atmosphere of mystery and horror wherein he had recently moved﻿—was responsible for the hiss, when a new sound came to confute his reasoning.
@@ -175,8 +161,6 @@ A light burnt inside the outer door, and this, as Cairn knew, must cast a shadow
 外门内侧点着一盏灯，凯恩知道，无论什么东西——或什么人——逼近这房间，这灯光必定先投出一道影子。
 
 『嘶嘶！嘶嘶！』——声响传来，像轻薄衣料的窸窣拂动。
-
-
 
 ===Original===
 
@@ -198,8 +182,6 @@ Cairn toyed with the trigger of his revolver.
 
 「西方的技艺，就要同东方的技艺一较胜负了。」他说。
 
-
-
 ===Original===
 
 A shadow!﻿ ﻿…
@@ -219,8 +201,6 @@ He raised the revolver.
 有什么人就要现身了。
 
 他举起了左轮枪。
-
-
 
 ===Original===
 
@@ -242,8 +222,6 @@ The shadow had come﻿—and gone﻿ ﻿… but there was *no substance*!
 
 「我要疯了！」
 
-
-
 ===Original===
 
 The words forced themselves to his lips. He rested his chin upon his hands and clenched his teeth grimly. Did the horrors of insanity stare him in the face!
@@ -263,8 +241,6 @@ He had read of such aberrations.
 现实止于何处，幻象又起于何方？这一切难道仅仅是主观的臆象？
 
 这类心智失常的病例，他读到过。
-
-
 
 ===Original===
 
@@ -286,8 +262,6 @@ This latter reflection spurred him to new activity; and, pocketing the revolver,
 
 这后一层想法激励他重新行动起来；他把左轮枪揣进衣袋，关掉书房的灯，朝窗外望去。
 
-
-
 ===Original===
 
 Glancing across the court, he thought that he saw a man standing below, peering upward. With his hands resting upon the window ledge, Cairn looked long and steadily.
@@ -307,8 +281,6 @@ The unknown remaining in the same position, apparently watching, Cairn ran downs
 那陌生人既原地不动、分明还在窥望，凯恩便奔下楼去，出到院中，快步走向那棵树。到了树下他愕然止步；树旁不见一个人影，整个院落空空荡荡。
 
 「准是从拱门底下溜走了，」他断定；往回走时，他重新登上楼梯，又进了自己的寓所。
-
-
 
 ===Original===
 
@@ -330,8 +302,6 @@ As he did so a hand crept over his shoulder﻿—followed by a bare arm of the h
 
 就在这时，一只手爬上了他的肩头——跟着是一条裸臂，呈着旧象牙的色泽——一条女人的手臂！
 
-
-
 ===Original===
 
 Transfixed he sat, his eyes fastened upon the ring of dull metal, bearing a green stone inscribed with a complex figure vaguely resembling a spider, which adorned the index finger.
@@ -347,14 +317,6 @@ In this incredible moment he relaxed that iron control of his mind, which, alone
 一缕幽香钻进他的鼻端——那是秘香的气味；而那戒指，正是巫后的戒指！
 
 在这难以置信的一刻，他松开了那道铁一般的自持——唯独它，从前救过他。他纵然在惊觉的一瞬奋力重振精神，也知道已经太迟；他知道自己完了！
-
----
-
-
-
----
-
-
 
 ===Original===
 
@@ -380,8 +342,6 @@ The response was taken up all around﻿—what time a tiny speck grew, in the gl
 
 应和之声四面八方地接续起来——与此同时，幽暗里一个小小的光点渐渐增大——越增越大，直到显出形体；黑暗深处，浮现出一个白衣女子的身形——高高的——远远的。
 
-
-
 ===Original===
 
 Wherever the ray that illumined her figure emanated from, it did not perceptibly dispel the Stygian gloom all about her. She was bathed in dazzling light, but framed in impenetrable darkness.
@@ -402,8 +362,6 @@ A glittering zone of the same white metal confined the snowy draperies. Her bare
 
 一条同样白亮的金属腰带束着她雪白的衣袍。她赤裸的双足从飘垂的袍裾下微微探出。
 
-
-
 ===Original===
 
 Above, below, and around her was﻿—Memphian darkness!
@@ -418,19 +376,11 @@ Then that, too, vanished.
 
 头顶、脚下、四周，尽是——孟菲斯（Memphian）的黑暗！
 
-寂静——那香气令人窒息。……一个仿佛来自极远处的声音高呼：——「向《托特之书》跪拜！向智慧女王跪拜！她不曾降生，故而不死；她虽生犹死；她的美貌属于万民——好教万民赴死。……」
+寂静——那香气令人窒息。……一个仿佛来自极远处的声音高呼：「向《托特之书》跪拜！向智慧女王跪拜！她不曾降生，故而不死；她虽生犹死；她的美貌属于万民——好教万民赴死。……」
 
 那看不见的全体会众齐声接起了圣歌，光芒黯淡下去，直到只剩蜘蛛饰物下方圆盘上的那个亮点还看得见。
 
 随后，连那一点也熄灭了。
-
----
-
-
-
----
-
-
 
 ===Original===
 
@@ -456,8 +406,6 @@ He unhooked the receiver﻿—and heard his father’s voice.
 
 「是我，先生。」凯恩急切地应道，一面拉开抽屉，把手伸进去摸那根丝绳。
 
-
-
 ===Original===
 
 “There is something you have to tell me?”
@@ -477,8 +425,6 @@ Followed a short interval; then﻿—
 「等一等，别挂！」凯恩博士的声音传来，颇为冷峻。
 
 接着是短短一阵沉默；然后——
-
-
 
 ===Original===
 

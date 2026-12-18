@@ -94,7 +94,7 @@ Vettori sat down by the window and stared into Halsted Street.
 「我待十分钟。」里科说。
 维托里在窗边坐下，凝望哈尔斯特德街。
 「两块五。」奥特罗说。
-「我跟你掷硬币赌它。」托尼说。
+「我跟你转硬币猜单双赌了。」托尼说。
 
 ===Original===
 “No,” said Otero.
@@ -194,7 +194,7 @@ Otero broke in vehemently, surprising them.
 “All right,” said Vettori, “but take it easy. Now, Joe, you got your hands up, but you watch. If nothing happens nobody knows the difference. But if something does happen, you pull the rod and help the boys get out. All right. Here’s the dope. Get what’s in the cash register first. Get that because that’s easy. If things go right, tackle the safe; it’ll probably be open. Another thing: no frisking in the lobby. That’s too dangerous and takes too long. Let the yaps keep their money. All right.”
 ===Chinese===
 维托里换了换咬着的雪茄，手指朝里科横向点了点。
-「那就是你的毛病，里科。大人物（Big Boy）摆不平谋杀。除了谋杀他什么都能摆平。记住。你动铅弹动得太快。台球房那边那家伙要是死了，咱们这会儿一个也别想坐在这儿……」
+「那就是你的毛病，里科。大老板（Big Boy）摆不平谋杀。除了谋杀他什么都能摆平。记住。你动铅弹动得太快。台球房那边那家伙要是死了，咱们这会儿一个也别想坐在这儿……」
 奥特罗激烈地插进来，让他们吃了一惊。
 「可他那是不得不！不得不！里科做的事没有不对的。」
 「行了，」维托里说，「不过悠着点。现在，乔，你双手举起来，可你眼睛盯着。没出事，谁也看不出分别。真出了事，你就拔枪，帮弟兄们脱身。好。听仔细了。先拿收银机里的钱。先拿那个，因为那容易。顺手了再动保险柜；多半开着。还有一条：别在大堂里搜身。那太险，也太费工夫。让那帮土包子留着他们的钱。行了。」
@@ -305,14 +305,23 @@ Rico went over to the window and stood looking out at the electric sign on a lev
  o
 > Dancing
 ===Chinese===
-> 俱乐部 
+> 俱
+
+ 乐
+
+ 部
 
  帕
 
  勒
 
  莫
-> 跳舞
+
+ ·
+
+ 跳
+
+> 舞
 
 ===Original===
 Rico and Joe felt queer alone together. They were silent. Joe took out his gold cigarette case and lit a cigarette. Snow began to fall past the window.
@@ -388,10 +397,10 @@ Vettori’s face hardened.
 They sat silent. Vettori, absorbed, puffed on his stogie. Finally he said:
 ===Chinese===
 斯卡比点点头。
-「本来就该容易。但别开枪，记住，萨姆。大人物要是知道内情，会闹翻天的。」
+「本来就该容易。但别开枪，记住，萨姆。大老板要是知道内情，会闹翻天的。」
 维托里的脸沉了下来。
 「这话我听过一回，斯卡比。够了。这票好得不能错过。」
-「行吧，」斯卡比说，「我的话说完了。可世道不比从前了，萨姆。越来越危险。连大人物都给吓着了。都怪那些该死的报纸。他们把犯罪那套炒得翻了天。大标题，瞧见没？麻烦就在这儿。」
+「行吧，」斯卡比说，「我的话说完了。可世道不比从前了，萨姆。越来越危险。连大老板都给吓着了。都怪那些该死的报纸。他们把犯罪那套炒得翻了天。大标题，瞧见没？麻烦就在这儿。」
 两人坐着没说话。维托里出神地抽着雪茄。末了他说：
 
 ===Original===
@@ -401,7 +410,7 @@ Scabby shook his head vigorously. Vettori took out his billfold and handed Scabb
 Scabby pocketed the money. The waiter came in bringing the spaghetti and the wine. Carillo put his head in the door.
 “Reilley, the dick’s, up front.”
 ===Chinese===
-「听着，斯卡比，你什么也没听见，明白？我得让这帮小子绷紧神经。尤其是乔。大人物的事一个字也别漏。」
+「听着，斯卡比，你什么也没听见，明白？我得让这帮小子绷紧神经。尤其是乔。大老板的事一个字也别漏。」
 斯卡比使劲摇头。维托里掏出钱夹，递给斯卡比一张五十的。
 「这是你分成的一部分，斯卡比。把眼睛放亮，就这些。」
 斯卡比把钱揣进口袋。侍者端着意大利面和葡萄酒进来。卡里洛把头探进门来。
@@ -441,14 +450,23 @@ Otero lay looking out the window at the electric sign across the Street.
  o
 > Dancing
 ===Chinese===
-> 俱乐部 
+> 俱
+
+ 乐
+
+ 部
 
  帕
 
  勒
 
  莫
-> 跳舞
+
+ ·
+
+ 跳
+
+> 舞
 
 ===Original===
 Snow was falling past the windows. Otero lay smoking a big twenty-five cent cigar and singing softly to himself. He always sang when he was with Seal Skin.
@@ -536,9 +554,9 @@ Seal Skin opened the window and flung her cigar down into the street. A gust of 
 「听着，」她说，「那是鬼话。里科跟别人没什么两样。你跟里科跟得够久，就会有一场风光的葬礼。你怎么不干私酒这行？那个安全。」
 「我跟里科走。」奥特罗说。「我在乎什么？我孤身一人。从前有个哥哥，可他们把他打死了。」
 「警察？」
-「不，是乡警（*rurales*）。他跟着维拉（Villa）干。」
-「维拉他妈的是谁？」
-「维拉是了不起的人物，跟里科一样。」
+「不，是乡警（*rurales*）。他跟着比利亚（Villa）干。」
+「比利亚他妈的是谁？」
+「比利亚是了不起的人物，跟里科一样。」
 
 ===Original===
 Seal Skin got up and took a drink from a bottle on the bureau. Then she said:
@@ -948,7 +966,7 @@ One of the check girls screamed piercingly. The waiter’s knees buckled and he 
 里科还没来得及开口，乔·马萨拉已迎着他们转过身，背靠柜台，举起了双手。
 「我的天，」他喊道，「抢劫了。」
 一个衣帽女郎发出刺耳的尖叫。侍者双膝一软，差点摔倒。其余的人都僵在原地。
-「他妈的没错，是抢劫！」里科吼道，想镇住他们，「而且这可不是闹着玩的。都记住了，你们这帮鸟人。我这枪里灌满了铅弹，手指正痒着呢。谁敢吱一声，就让人拿铁锹拍你们。行，托尼。」
+「他妈的没错，是抢劫！」里科吼道，想镇住他们，「而且这可不是闹着玩的。都记住了，你们这帮鸟人。我这枪里灌满了铅弹，手指正痒着呢。谁敢吱一声，就等着下地让人拿铁锹盖土吧。行，托尼。」
 
 ===Original===
 Tony, white as chalk, took the sacks out of his pocket and walked over to the cashier’s desk. The cashier was standing behind the register, hands raised. When Tony came up she said:
@@ -1667,12 +1685,12 @@ The Big Boy shook his head from side to side slowly.
 “OK,” said the Big Boy. “I think you’re the goods, Rico. But don’t get nervous with that gat of yours, or they’ll put a necktie on you. Get this. No more stickups. No more jobs. Just lay low, all of you. If you run out of jack, I’ll stake you. Now I got to beat it. Don’t call me up no more, Sam. Because I can’t do nothing for you and it might give the bulls an idea.”
 The Big Boy got to his feet and stood leaning his huge hairy paws on the table.
 ===Chinese===
-萨姆·维托里那张滞重的黑脸显得浮肿，眼睛也泡肿了。近来他睡不好，一直喝威士忌。他平日喝的是葡萄酒，这威士忌说明他心里远不平静。他坐着嚼一支冷掉的雪茄，不时从肘边的酒瓶里给自己倒上一盅。里科在玩单人纸牌，帽檐压到眼睛上。大人物坐在维托里对面，圆顶礼帽歪戴在头上，两只巨拳摊在面前的桌上——那双手当年在铁路工班里抡过镐头。
-大人物缓缓地左右摇头。
+萨姆·维托里那张滞重的黑脸显得浮肿，眼睛也泡肿了。近来他睡不好，一直喝威士忌。他平日喝的是葡萄酒，这威士忌说明他心里远不平静。他坐着嚼一支冷掉的雪茄，不时从肘边的酒瓶里给自己倒上一盅。里科在玩单人纸牌，帽檐压到眼睛上。大老板坐在维托里对面，圆顶礼帽歪戴在头上，两只巨拳摊在面前的桌上——那双手当年在铁路工班里抡过镐头。
+大老板缓缓地左右摇头。
 「没门，萨姆，」他说，「我帮不了你什么。嗐，你准是疯了。听着，他们正揪着我不放，来势汹汹。我光顾自己都顾不过来，明白吗？你从前日子过得太顺了，萨姆。毛病就出在这儿。你把我当成上帝本尊了。可听着，我不是什么奇迹制造者。多抢一回少抢一回，算个什么？可要说崩了考特尼这样的条子，那就完了！不行，萨姆。从现在起你们只能靠自己了。往后一阵子，咱们谁的日子都不好过。千万别泄了胆气，这是顶要紧的。撑住，盯着那些消息灵通的人。」
 「这个你们交给我。」里科说，头也不抬。
-「行。」大人物说。「我看你是块好料，里科。可你那杆枪别沉不住气，不然他们会给你套上一条『领带』。记住。不许再抢。不许再干活。全都给我蛰伏。钱花光了，我接济你们。现在我得走了。别再给我打电话，萨姆。因为我帮不了你，而且没准让条子起疑。」
-大人物站起来，把两只毛茸茸的大巴掌撑在桌上。
+「行。」大老板说。「我看你是块好料，里科。可你那杆枪别沉不住气，不然他们会给你套上一条『领带』。记住。不许再抢。不许再干活。全都给我蛰伏。钱花光了，我接济你们。现在我得走了。别再给我打电话，萨姆。因为我帮不了你，而且没准让条子起疑。」
+大老板站起来，把两只毛茸茸的大巴掌撑在桌上。
 
 ===Original===
 “Why, you guys are lucky and don’t know it. Wood’s manager got so goddamn rattled he identified one of the plainclothes men as the guy that did the inside stand. Jesus, but it was rich! Spike Rieger was boiling. Pretty soon he pinned the manager down and the damn dummy said that the guys that did the job were Poles. So they went out and grabbed Steve Gollancz. Steve and his bunch had just tapped a bank and Steve thought they had the goods on him. It was funny as hell!”
@@ -1683,11 +1701,11 @@ The Big Boy put his head back and brayed. Sam Vettori drummed on the table irrit
 “You said a mouthful,” said the Big Boy, “he’s got them eating out of his hand. Well, I’m gonna beat it. You guys lay low and it might blow over. If things get hot, I’ll tip off Scabby and then you all better hit the rods. So long.”
 ===Chinese===
 「嗐，你们这帮家伙是走运，自己还不知道。伍德那儿的经理吓得魂飞魄散，居然把一个便衣指认成了干内应的家伙。老天，真够呛！斯派克·里格（Spike Rieger）肺都气炸了。很快他就把经理钉死追问，那该死的蠢货说干这活儿的是几个波兰人。于是他们出去把史蒂夫·戈兰茨（Steve Gollancz）抓了起来。史蒂夫和他那伙人刚抢了一家银行，史蒂夫还当人家掌握了他的罪证。笑死人！」
-大人物仰头放声大笑。萨姆·维托里烦躁地敲着桌子。
+大老板仰头放声大笑。萨姆·维托里烦躁地敲着桌子。
 「行，你笑吧。」萨姆说。
-「当然要笑，」大人物说；「你要是瞧见史蒂夫弄清是怎么回事时的那副脸，保管笑破裤子。」
+「当然要笑，」大老板说；「你要是瞧见史蒂夫弄清是怎么回事时的那副脸，保管笑破裤子。」
 「史蒂夫是块好料。」里科说。
-「你说到点子上了，」大人物说，「他把那帮人治得服服帖帖。行了，我要走了。你们蛰伏着，兴许风头就过去了。事情吃紧，我会给斯卡比递话，那时候你们最好全都跑路。回见。」
+「你说到点子上了，」大老板说，「他把那帮人治得服服帖帖。行了，我要走了。你们蛰伏着，兴许风头就过去了。事情吃紧，我会给斯卡比递话，那时候你们最好全都跑路。回见。」
 
 ===Original===
 The Big Boy went out slamming the door. They heard him go downstairs; he walked as heavily as a squad of police and banged each step with his heels.
@@ -1697,7 +1715,7 @@ Rico went on with his game of solitaire.
 Vettori swore softly to himself at Rico’s indifference, then, pouring himself another drink, he said:
 “You think Joe’s safe, Rico.”
 ===Chinese===
-大人物出去，砰地摔上门。他们听见他下楼；他走得像一队警察那么沉，鞋跟把每一级台阶踩得山响。
+大老板出去，砰地摔上门。他们听见他下楼；他走得像一队警察那么沉，鞋跟把每一级台阶踩得山响。
 里科接着玩他的单人牌。
 「唉，」维托里说，「我心里有个声音说，咱们躲不过这一劫。」
 「唉，见鬼！」里科说着，把牌推开，「我真想揪出发明这牌的那家伙。」
@@ -2047,7 +2065,7 @@ Olga reached across the table and patted his hand.
 “I don’t believe it, but say it again. I like it.”
 “No fooling.”
 ===Chinese===
-乔和奥尔加坐在黄金海岸（Gold Coast）一家酒店餐厅的僻静角落里，等着上甜点。乔吃得舒舒服服，心平气和，坐在那儿端详奥尔加。她是块好料。当然，奥尔加忙的时候，他偶尔也带别的娘们儿出去逛，可那不算数。奥尔加是块好料，她是他的女人。别的男人跟她比不了，就这么回事。他端详着她。她就坐在那儿，圆圆的黑脸盘，高高的颧骨，涂着黑睫毛膏的眼睛。
+乔和奥尔加坐在黄金海岸（Gold Coast）一家酒店餐厅的僻静角落里，等着上甜点。乔吃得舒舒服服，心平气和，坐在那儿端详奥尔加。她是块好料。当然，奥尔加忙的时候，他偶尔也带别的娘们儿出去逛，可那不算数。奥尔加是块好料，她是他的女人。别的男人在她眼里都排不上号，就这么回事。他端详着她。她就坐在那儿，圆圆的黑脸盘，高高的颧骨，涂着黑睫毛膏的眼睛。
 「怎么，」奥尔加说，「看个够吧。」
 「听着，宝贝，」乔说，「你有的是。我不瞎说。你什么都有。全芝加哥的女人，本事抵得上你一半的都没有。你让她们全都成了笑话。」
 奥尔加隔着桌子伸手拍了拍他的手。
@@ -2279,7 +2297,7 @@ Rico stared across the room at a large horseshoe wreath which bore the single wo
 他走进托尼的公寓时，坐在门边的几个维托里帮成员站起来，把座位让给他。他只是摇摇头，径直朝萨姆·维托里坐的地方走去。奥特罗跟在里科身后一点进来，停下跟布莱基·阿韦扎诺说话。
 卡里洛给里科搬来一把椅子，里科在萨姆·维托里身边坐下。
 「咱们要把这孩子风风光光地安葬，」维托里说，「那样好看。」
-里科望着屋子那头一个巨大的马蹄莲花圈，上面只有两个字：托尼。那是他送的。
+里科望着屋子那头一个巨大的马蹄形花圈，上面只有两个字：托尼。那是他送的。
 「当然。」里科说。
 
 ===Original===
@@ -2427,7 +2445,7 @@ In Carillo’s attitude since the killing of Courtney, therefore, Vettori saw th
 Vettori had always disliked Rico. Now he hated him. If Carillo or Killer Pepi had remained faithful, he would have had one of them kill him and damn the consequences. But there was no question of that now. He knew that he was whipped and he saw the necessity of a compromise. Hanging was just over the horizon, and Rico’s gun promised an even more certain death. Vettori had never split with anyone. He had always taken with both hands and given as little as possible. But it was split now or die, and Vettori could not contemplate the prospect of dying with any degree of complacency. He sent for Rico.
 ===Chinese===
 巴特·卡里洛从前是个三流轻重量级拳手，三四年来一直替维托里管着一帮流氓。这帮人专干暴力行凶和恐吓的营生：扔炸弹，砸对头帮派开的酒吧和黄赌窝点。换句话说，他们是维托里的突击队。卡里洛是个顶好的副手，执行命令从来一字不差，而且天生想不出自己另立山头当头儿这码事。一个规规矩矩、忠心耿耿、没有野心的下属。维托里信任他。
-因此，自从考特尼（Courtney）被杀之后，卡里洛的态度在维托里眼里就成了自己即将完蛋的最明白不过的征兆。卡里洛已经贴到了里科身边，管他叫「老大」。卡里洛说「老大」二字从不随便；那不是一句应酬话；他喊「老大」的时候，是当真的。一经警觉，维托里便在四周看到了同样的迹象：布莱基·阿韦扎诺身上，杀手佩皮身上，还有十来个别人身上。
+因此，自从考特尼被杀之后，卡里洛的态度在维托里眼里就成了自己即将完蛋的最明白不过的征兆。卡里洛已经贴到了里科身边，管他叫「老大」。卡里洛说「老大」二字从不随便；那不是一句应酬话；他喊「老大」的时候，是当真的。一经警觉，维托里便在四周看到了同样的迹象：布莱基·阿韦扎诺身上，杀手佩皮身上，还有十来个别人身上。
 维托里从来就不喜欢里科。如今他恨他。倘若卡里洛或者杀手佩皮还忠心，他随便点一个去干掉里科，后果去他妈的。可如今没这个指望了。他知道自己败局已定，也看出必须妥协。绞架已在不远处候着，而里科的枪许下的死还要更稳当。维托里从来没跟人分过家。他向来双手往里捞，往外掏得越少越好。可这回不分手就得死，而维托里一想到死，实在没法心安。他派人去叫里科。
 
 ===Original===
@@ -2467,7 +2485,7 @@ Rico paused in the combing of his hair.
 “Don’t get rough, Sam.”
 ===Chinese===
 佩皮说：
-「我们知道你怂了，萨姆——托尼火冒三丈、追着『来见耶稣』麦科纳加（McConagha）干的时候，你怂了。我们全知道。」
+「我们知道你怂了，萨姆——托尼发了疯、跑去找『来见耶稣』麦科纳加的时候，你怂了。我们全知道。」
 维托里抬眼看他。
 「不然老子养你们这帮家伙干什么！油水是谁发的？」
 里科梳头的手停了停。
@@ -2673,7 +2691,7 @@ Sam Vettori smiled broadly and poured the Big Boy a drink. Well, well! If the Co
 「你他妈怎么跑这儿来了？」他问。
 「我啊，来瞧瞧热闹。世道在好转，萨姆。老天作证，世道真在好转。我看咱们把他们治服了。」
 萨姆·维托里堆起满脸笑，给大老板斟了一杯。好啊，好啊！只要考特尼那桩事就这么平下去，他的位子就坐得四平八稳。统共算下来，他干得不算赖。老帮派头目栽在年轻人手里，这种戏码他见了一回又一回。可他还稳稳当当挂着帅印，拿着 50 对 50 的分账，一点风险不沾。里科是块好料。叫他和他那号人统统见鬼去吧，可他确实是块好料。
-「是啊，」大老板说，「老头子被你逼得团团转，弗莱厄蒂（Flaherty）也差不多要撂挑子跑路了。这事会平过去的，萨姆。我的话你听见了。会平过去的。我要见里科。」
+「是啊，」大老板说，「老头子被你逼得团团转，弗莱厄蒂也差不多气得快寻短见了。这事会平过去的，萨姆。我的话你听见了。会平过去的。我要见里科。」
 
 ===Original===
 “He ain’t showed yet,” said Sam.
@@ -2776,7 +2794,7 @@ Rico said:
 「我有话跟你说，里科，就一分钟。」
 里科说：
 「听着，你明天要是见着乔·马萨拉，叫他来找我。我有话要跟那家伙讲。」
-「兴许会见着，」大老板说，「明早我约了他老板。那是个痛快人，里科。德沃斯（DeVoss）是个痛快人，掏钱从来不等人开口。」里科像是一肚子不痛快。
+「兴许会见着，」大老板说，「明早我约了他老板。那是个痛快人，里科。德沃斯是个痛快人，掏钱从来不等人开口。」里科像是一肚子不痛快。
 「听说你张罗上了一票好买卖。」大老板说。里科点头。
 「嗯，是个来钱的营生。小阿尼给我递的点子。我要分他一份。如今兴这个。萨姆脑子不够，一直没赶上趟。」
 
@@ -3252,7 +3270,7 @@ Rico glanced about the lobby, taking everything in from habit. It was not a good
 DeVoss looked at him coldly.
 “I’m the manager.”
 ===Chinese===
-里科进门时，德沃斯正站在门厅里。德沃斯把他从头到脚细细打量，认定他跟「青铜孔雀」（The Bronze Peacock）这种高门坎场子的气场格格不入。倒不是说里科有半点寒酸。若说有什么，他这身穿得比平时更讲究，从时新的圆顶礼帽到浅黄鞋罩，样样齐整。身上那件长大衣罩住了扎眼的条纹西服，一条素色深围巾遮住了花哨的条纹领带。不，就衣着论，里科在青铜孔雀过得去关。可他身上那股粗野的、食肉动物似的东西，德沃斯看得清清楚楚。
+里科进门时，德沃斯正站在门厅里。德沃斯把他从头到脚细细打量，认定他跟「青铜孔雀」（The Bronze Peacock）这种高门槛场子的气场格格不入。倒不是说里科有半点寒酸。若说有什么，他这身穿得比平时更讲究，从时新的圆顶礼帽到浅黄鞋罩，样样齐整。身上那件长大衣罩住了扎眼的条纹西服，一条素色深围巾遮住了花哨的条纹领带。不，就衣着论，里科在青铜孔雀过得去关。可他身上那股粗野的、食肉动物似的东西，德沃斯看得清清楚楚。
 「这可不是善茬儿。」他心里说。
 里科扫了一眼门厅，习惯地把一切都收进眼里。这买卖底子不算好，但能做。倒不是他真打算做它，可谁知道呢。他走到德沃斯跟前，说：
 「劳驾，请问这儿的经理在哪儿能找到？」
@@ -3564,7 +3582,7 @@ The case of Sam Vettori was a strange one, without its parallel in gang annals. 
 Sam was docile; not that his hatred for Rico had abated; but things were breaking good, money was rolling in, and Sam loved money above all things. The Vettori gang had never known such prosperity before. Sam was quick to see where his advantage lay. Rico could be killed. Scabby, who hated Rico for some fancied slight and who, for this reason, was faithful to Sam, would have done it. But what would have been the good of that? Sam knew that he was through as a gang leader. With Rico dead, there would be a mad scramble for leadership. Besides, Rico had the devil’s own luck, and Scabby might fail. If he failed, Scabby’s life and his own wouldn’t be worth a plugged dime. No, Sam Vettori accepted a somewhat odd situation philosophically and prospered.
 ===Chinese===
 小意大利有不少自作聪明的小子，认为里科这火箭般的蹿升不过是撞了大运。这件事被议论了很久，人们拿他跟前任头目尼格·波（Nig Po）、蒙克·德安杰洛（Monk de Angelo）比，越比越看低他，甚至有人觉得他连杀手佩皮、奥塔维奥·维托里和乔·桑松都不如。这阵糊涂账，根子在于没人看得懂里科。他身上没有半点「大人物」的外表记号。既没有佩皮那身蛮力和虬髯，没有奥塔维奥·维托里那股冲劲和无赖相，也没有乔·桑松那疯子般的火气。他个子小，脸色白，话不多。尽管添了一身新行头，模样也实在不起眼。他不横着走路，很少扯嗓门，从不吹牛。换句话说，小意大利的一般百姓在他身上找不到一点可以添油加醋的东西。
-里科够胆，可他不象小比恩那样把胆量挂在旗杆上。里科够阴，可阴这套在他不算癖好，不像萨姆·维托里那样离了算计活不了。里科豁得出去突发狠招，可就连他的狠招也带着一种分寸，全无奥塔维奥那种莽劲。
+里科够胆，可他不像小比恩那样把胆量挂在旗杆上。里科够阴，可阴这套在他不算癖好，不像萨姆·维托里那样离了算计活不了。里科豁得出去突发狠招，可就连他的狠招也带着一种分寸，全无奥塔维奥那种莽劲。
 里科人虽瘦小白净，却吃得住天大的劳苦，可论这份熬劲，比起杀手佩皮那非人的生命力又不算什么了。里科真正的力量，在于他的一根筋、他的劲头和他的自律。这些长处太抽象，小意大利的百姓欣赏不来。
 被当成他对手的那几位，实在没法跟他比。杀手佩皮强壮勇猛，可性情反复无常，还抽大烟上瘾。奥塔维奥·维托里够大胆，危局里沉得住气，枪法准，什么也不怕，可他心思轻浮，精力都撒在各路蠢事上，多看他的女人他都要追。乔·桑松虽然够勇，仓促动手时靠得住，却是阵发性的酒鬼，总的来说神经过敏，靠不住。萨姆·维托里，当年也是把好手，却让天生的惰性和天生的奸诈心占了上风；人变得琐碎，全然丢了当年把他推上帮主之位的闯劲。如今连他从前带过的人都不拿他当回事，若不是里科压着场面，他早沉到无人记得的角落里去了。
 萨姆·维托里这桩案子很蹊跷，帮派史册上找不出第二例。在小意大利，让位这种事不存在，除非连着跑路一起算。被顶下去的老帮主只有两条路：跑，或者死。萨姆两条都躲过了。他越来越拿不定主意，权柄因此丢了，命也因此保住了。里科不认为他危险。还不止如此。里科认为他有用。这就免了他跑路。调教得当，萨姆·维托里对哪个帮派都是笔资产。他有阅历，门门道道都熟。
@@ -3675,7 +3693,7 @@ Contrary to custom, he decided to walk down to the newsstand and get a paper. Si
 「那行，可别再让我在你大衣上逮着黑头发。」
 「少废话！」里科说。
 布朗迪砰地关上车门。里科站着，望那车直到看不见。布朗迪跟别的女人没什么两样。如今到了倒贴上赶着的阶段了。成天为点什么叽叽歪歪。里科站在那儿，顺着街望过去。
-他一反常态，决定步行去报摊买份报纸。自打发迹，他很少独自出门；夜里更是从不。奥特罗、杀手佩皮和巴特·卡里洛自封为他的保镖，总有一个在喊得应的距离内。他们把这份差事当特权眼红，有时还为此拌嘴。可今夜引着里科；巴勒莫俱乐部里的空气污浊，湖风却清凉。
+他一反常态，决定步行去报摊买份报纸。自打发迹，他很少独自出门；夜里更是从不。奥特罗、杀手佩皮和巴特·卡里洛自封为他的保镖，总有一个在喊得应的距离内。他们把这份差事当特权眼红，有时还为此拌嘴。可今夜引着里科；帕勒莫俱乐部里的空气污浊，湖风却清凉。
 
 ===Original===
 He had gone scarcely half a block when a large touring-car with the curtains closed passed him. He saw the car, noticing especially the closed curtains and the fact that the driver was hugging the curb, and, fearing the worst, he looked about for a shelter, but, as the car passed him and went on, he paid no further attention to it. Stopping in front of a lighted drugstore window he took out his watch and looked at it. One o’clock! Kid Bean and the Killer ought to be back any minute now. Suddenly he looked up. The big touring car had turned and was coming back at full speed with its exhaust roaring. Rico cursed himself for his carelessness and reached under his armpit for his gun. But the car was abreast of him now and three guns blazed. Rico felt a searing pain in his shoulder and fell to the ground. His gun was stuck in its holster and he couldn’t get it out. One of the men leaned out of the car and emptied his gun at Rico, who, helpless on the ground, heard the bullets sing.
@@ -3776,7 +3794,7 @@ Jastrow turned around.
 “Nothing doing,” said Jastrow, then he shouted: “You birds quit your damn yelling and get in off the sidewalk.”
 ===Chinese===
 「都闭嘴，」里科说，「这出戏到底他妈谁说了算？」
-一群人候在巴勒莫俱乐部门前。巴特·卡里洛和奥塔维奥·维托里一见里科还站着，扯开嗓子就喊。
+一群人候在帕勒莫俱乐部门前。巴特·卡里洛和奥塔维奥·维托里一见里科还站着，扯开嗓子就喊。
 贾斯特罗回过身。
 「行了，我的差事算是办完了。」
 「那当然，」里科说，「进来喝一杯。」
@@ -3922,7 +3940,7 @@ The lookout opened the door and Pepi shoved a gun against him.
 门童看见里科从汽车里下来，先是愣住，回过神转身就想跑。佩皮两大步跨过人行道，揪住他的领子，把他推在前头往楼梯上走。
 「听着，帅哥，」佩皮说，「你告诉望风的，咱们是自己人，不然他们埋的就是你。」
 到了楼梯口，门童隔着窗板对望风的说：
-「这几位是自己人。」他说。
+「这几位是自己人。」
 望风的开了门，佩皮把枪顶住了他。
 「转过身去，伙计，」佩皮说，「在我前头老实走。」
 
@@ -4171,7 +4189,7 @@ Joe got in the back seat with Otero and Ottavio Vettori. He talked to them all t
 ===Chinese===
 「那我怎么办，里科？」他说，「我留在这儿，他们准得把我做掉。」
 「是吗？」里科说，「哎，那帮家伙如今谁也做不掉了。上车吧。我用得着你，乔。」
-乔钻进后座，跟奥特罗和奥塔维奥·维托里坐一排。回巴勒莫的一路他跟两人搭话，想套个近乎，可他们一言不发。
+乔钻进后座，跟奥特罗和奥塔维奥·维托里坐一排。回帕勒莫的一路他跟两人搭话，想套个近乎，可他们一言不发。
 
 ### IV / 四
 
@@ -4245,7 +4263,7 @@ Otero flung his second cigarette on the floor and rolled another one. Rico turne
 「妈的，」里科嚷道，「走！你跟在我屁股后头，跟芝加哥大道的巡警似的，我烦透了。我还死不了。」
 「行，」奥特罗说，「你躺下。我抽完这支。」
 里科和衣倒在床上，只脱了大衣。他双手垫在脑后，瞪着天花板想撑住不睡。可转眼就睡着了。
-奥特罗坐着，望着他的头领。他早就看出来了。里科是潘乔·比利亚（Pancho Villa）那样的大人物。早在托莱多（Toledo），他和里科一起抢加油站的年头，他就知道了。一个瘦小的年轻小子，嘴唇上一撮小胡子，没错，人人看见的都是这个。可人人的眼睛不是奥特罗的眼睛。
+奥特罗坐着，望着他的头领。他早就看出来了。里科是潘乔·比利亚那样的大人物。早在托莱多，他和里科一起抢加油站的年头，他就知道了。一个瘦小的年轻小子，嘴唇上一撮小胡子，没错，人人看见的都是这个。可人人的眼睛不是奥特罗的眼睛。
 奥特罗把第二支烟扔到地上，又卷起一支。里科睡着睡着翻来覆去，嘴里咕哝。脸色白得发灰。奥特罗起身过去看他。不妙，里科不好。奥特罗把手贴在里科额头上。发烧！他低头站着看他的头领，直摇头。
 
 ===Original===
@@ -4379,7 +4397,7 @@ Montana smiled again.
 「没的事，」里科说，「那帮家伙不知道自己在说什么。」
 蒙大那淡淡一笑。
 「没准儿咱们能搭伙做一两票，里科。你的活儿我欣赏。大老板不糊涂，他当你是个宝。嗯，没准儿能搭伙，可我不许愿。只一条：阿尼那份盘子我一分不要。归你。」
-「别忘了那个管窝点的头儿。」里茨说。
+「别忘了那个窝点，头儿。」里茨说。
 蒙大那又笑了。
 「老天，我真给忘了。是这样，里科，里茨几个小子在离阿尼场子半条街的地方有个落脚点。没问题吧？」
 
@@ -4396,7 +4414,7 @@ Montana meditated, pulling at one of his thick lips. Otero sat watching Rico. *C
 蒙大那看向里茨。里茨说：
 「放心，插不上那个脚。」
 「你怎么说，皮特？」里科问。
-蒙大那沉吟着，捻着厚嘴唇。奥特罗坐着看里科。*卡兰巴！*小个子里科正在给大块头皮特·蒙大那立规矩。奥特罗的眼睛一眨不眨地盯着里科的脸。
+蒙大那沉吟着，捻着厚嘴唇。奥特罗坐着看里科。*该死！*小个子里科正在给大块头皮特·蒙大那立规矩。奥特罗的眼睛一眨不眨地盯着里科的脸。
 
 ===Original===
 “Well,” said Montana, “they’re my men and I’m behind them. If there’s any cutting in, why, I’ll settle with you, Rico. Christ, no use for us to fight over a little thing like that. Anyway, if we get along, I’ll put you in on the alcohol racket.”
@@ -4408,7 +4426,7 @@ Montana smiled blandly, certain he had scored.
 ===Chinese===
 「这样，」蒙大那说，「他们是我的人，我给他们兜着。真要有人插脚，我跟你了结，里科。老天，犯不上为这点小事火并。再说，咱们要是处得来，私酒那摊生意我拉你入伙。」
 「行，」里科说，「你跟我做得成买卖，皮特。」蒙大那起身向里科伸手。两人短短握了握。皮特说：
-「行了，我们也该遛达了。不过给你一句忠告，里科。你太扎眼了，明白吗？条子都盯着你。我知道新起来的谁都得过这一关，可先消停一阵。他们会睡着的；一向如此。」
+「行了，我们也该溜达了。不过给你一句忠告，里科。你太扎眼了，明白吗？条子都盯着你。我知道新起来的谁都得过这一关，可先消停一阵。他们会睡着的；一向如此。」
 里科佩服蒙大那的老滑，可他没上当。皮特是想拿话拴住他，让他缩手缩脚。
 「多谢，」里科说，「新起来的要学的还多着呢。」
 蒙大那淡淡一笑，自认占了上风。
@@ -4445,8 +4463,8 @@ Joe had his own dress suit cleaned and pressed, and punctually at five he presen
 As Joe was ten pounds heavier than Rico, the dress suit was not precisely a perfect fit, but as Joe said “men are wearing their clothes a lot looser now.” To which Rico sardonically replied: “Yeah? Say, they rig you up better than this in stir.”
 ===Chinese===
 在大老板的公寓里，里科只觉得自己渺小而无足轻重。他是个极端自我的人，照理说周围环境向来入不了他的眼。可这样的场面他生平从未见过。他坐在镶着木板的大餐厅里，小心翼翼地吃着，紧张得连餐叉都拿不稳掉了下来，眼睛还不时偷偷扫视四周。
-乔·桑松（Joe Sansone）把他从头到脚拾掇了一番，好让他拿得出手。这费了不少心机和口舌，不过乔·桑松对衣着讲究得很，对里科软磨硬泡；里科起初骂骂咧咧，压根听不进去。
-「听着，老大，」他说，「你如今混出息了。咱们这号人，还从没有谁被请到这座宅子里跟大老板同桌吃饭。记住我的话。除了皮特·蒙大拿（Pete Montana），还没人闯进过这道门。明白我的意思吧？你可不能让大老板觉得你上不了台面。」
+乔·桑松把他从头到脚拾掇了一番，好让他拿得出手。这费了不少心机和口舌，不过乔·桑松对衣着讲究得很，对里科软磨硬泡；里科起初骂骂咧咧，压根听不进去。
+「听着，老大，」他说，「你如今混出息了。咱们这号人，还从没有谁被请到这座宅子里跟大老板同桌吃饭。记住我的话。除了皮特·蒙大那，还没人闯进过这道门。明白我的意思吧？你可不能让大老板觉得你上不了台面。」
 乔把自己那套礼服送去洗净熨平，五点整准时夹着这身行头出现在里科门口。里科从一开始就抗拒：先是死活不肯系背带，接着又嫌浆得发硬的衬衫。乔摆弄着饰扣、扣扣的鞋子和那对付不下来的硬领，一边咒骂一边淌汗。里科就是不从。可最后还是乔赢了。
 乔比里科重了十磅，这套礼服穿在里科身上并不那么合身，不过照乔的说法，「如今时兴把衣服穿得宽松点。」里科听了挖苦道：「是吗？嘿，牢里发的行头都比这体面。」
 
@@ -4537,7 +4555,7 @@ The Big Boy leaned forward in his chair and stared at Rico.
 大老板在椅子里往前探着身子，盯着里科。
 「听着，」他说，「我要讲的话，出了这道门你一个字也没听过，明白吗，这是内部绝密，一旦走漏出去，某个人可就要倒大霉了。」
 「你知道我的为人。」里科说。
-「那好，」大老板说，「你听明白：我要不是高看你一眼，才不会请你跟我同桌吃饭。你办事规矩，里科，而且你是块基石，懂吗。你有胆量，又是个清醒、稳当的家伙。咱们要的就是这种人。多数家伙的毛病，是脖子以上空空如也。好。现在听着。皮特·蒙大拿完了。」
+「那好，」大老板说，「你听明白：我要不是高看你一眼，才不会请你跟我同桌吃饭。你办事规矩，里科，而且你是块基石，懂吗。你有胆量，又是个清醒、稳当的家伙。咱们要的就是这种人。多数家伙的毛病，是脖子以上空空如也。好。现在听着。皮特·蒙大那完了。」
 
 ===Original===
 Rico nearly leapt out of his chair.
@@ -4547,7 +4565,7 @@ Rico nearly leapt out of his chair.
 ===Chinese===
 里科差点从椅子上蹦起来。
 「是吗？」
-「先别激动，」大老板说，「因为消息一传出去，就有好戏瞧了。里茨·科隆纳（Ritz Colonna）和另外几个下三滥会抢着扑上来，懂吗，那就意味着有人要挂彩。」
+「先别激动，」大老板说，「因为消息一传出去，就有好戏瞧了。里茨·科隆纳和另外几个下三滥会抢着扑上来，懂吗，那就意味着有人要挂彩。」
 「明白。」里科说，靠回了椅背。
 
 ===Original===
@@ -4567,10 +4585,10 @@ Rico saw nothing but success in the future. With the Big Boy behind him he could
 Rico smoked his cigar slowly (he had six more of them in his pocket), and looked absently at the jam of traffic: taxis, Hispano-Suizas, Fords, huge double-decked buses, leaning as they turned corners. Rico dropped the cigar butt out the window. Lying back in his seat he observed:
 “And I thought Pete Montana was such a hell of a guy!”
 ===Chinese===
-里科嘴里还叼着大老板的雪茄，躺在出租车里，望着密歇根大道（Michigan Boulevard）上乱作一团的车辆。老天作证，世道真是在往好里走！五年前他还是个无名小卒，不过是个独来独往的撬保险箱贼，抢抢连锁店和加油站。小奇吉（Chiggi）给他的情报真是一点没错。他记得在托莱多（Toledo）的一个夜晚，他穷得很不得意。有个金发妞，他常在一处窑子里跟她相会，她确实能让他满足，可是老天，得先把钱一分不少地拍出来，不然什么都免谈。而他身无分文。他正坐在奇吉那儿想着那金发妞，奇吉走过来对他说：「听着，小子，你肚子里装着大城市的本事，守在这穷地方干什么？找人给你垫笔本钱，要不就扒火车走人。见鬼，别那么没出息。」后来奇吉给他垫了钱，可他把本钱全砸在了那金发妞身上，嘿，那可真是快活的几天；随后他就和奥特罗（Otero）扒火车闯荡去了。小意大利（Little Italy）在他们眼里真是一块福地。他俩加起来凑不出一条像样的裤子，一碗乱炖吃起来比他在大老板家吃的那些玩意儿还香。而如今，他坐上了出租车，跟詹姆斯·奥杜尔（James O'Doul）这种花一千块买一堆瓷器的人物称兄道弟。是啊，他真混出来了！
+里科嘴里还叼着大老板的雪茄，躺在出租车里，望着密歇根大道上乱作一团的车辆。老天作证，世道真是在往好里走！五年前他还是个无名小卒，不过是个独来独往的撬保险箱贼，抢抢连锁店和加油站。奇吉（Chiggi）给他的指点真是一点没错。他记得在托莱多的一个夜晚，他穷得很不得意。有个金发妞，他常在一处窑子里跟她相会，她确实能让他满足，可是老天，得先把钱一分不少地拍出来，不然什么都免谈。而他身无分文。他正坐在奇吉那儿想着那金发妞，奇吉走过来对他说：「听着，小子，你肚子里装着大城市的本事，守在这穷地方干什么？找人给你垫笔本钱，要不就扒火车走人。见鬼，别那么没出息。」后来奇吉给他垫了钱，可他把本钱全砸在了那金发妞身上，嘿，那可真是快活的几天；随后他就和奥特罗扒火车闯荡去了。小意大利在他们眼里真是一块福地。他俩加起来凑不出一条像样的裤子，一碗乱炖吃起来比他在大老板家吃的那些玩意儿还香。而如今，他坐上了出租车，跟詹姆斯·奥杜尔这种花一千块买一堆瓷器的人物称兄道弟。是啊，他真混出来了！
 里科眼里，前程一片坦途。有大老板在背后撑腰，谁也拦不住他；而一旦爬上了什么位子，他知道怎么坐稳它。对规矩待你的人讲规矩；其余的人，统统见鬼去。
 里科慢慢抽着雪茄（口袋里还装着六根），心不在焉地望着堵成一团的车流：出租车、伊斯帕诺-苏莎（Hispano-Suiza）轿车、福特车，还有拐弯时车身倾侧的巨型双层巴士。里科把烟头扔出窗外。他仰回座位上，说道：
-「我还当皮特·蒙大拿是多么了不得的角色呢！」
+「我还当皮特·蒙大那是多么了不得的角色呢！」
 
 ### II / 二
 
@@ -4756,7 +4774,7 @@ The waiters came to take away the table, but they were immediately followed by D
 「钓鱼！」奥尔加叫了一声，眼睛望着乔。
 「呃，」威洛比斟酌着，「这你也许不感兴趣，不过能做的事儿多着呢。再说那边空气好，跟芝加哥这乌烟瘴气没法比。」
 「听着不错。」奥尔加说。
-侍者们进来撤桌子，德沃斯（DeVoss）却紧跟着到了，挥手把他们打发出去。德沃斯的举动透着古怪，乔不由坐直了盯着他。德沃斯说：
+侍者们进来撤桌子，德沃斯却紧跟着到了，挥手把他们打发出去。德沃斯的举动透着古怪，乔不由坐直了盯着他。德沃斯说：
 
 ===Original===
 “Joe, there’s a couple of guys looking for you.”
@@ -4846,7 +4864,7 @@ He pushed Olga away from him and was pulling at the dressing-table drawer, when 
 威洛比呆若木鸡地坐着，直到烟头烧到手指才开口：
 「别担心，乔。我也会帮你渡过去。」
 「去他妈的，」乔吼道，「你们当我会让他们像抓个头一回上堂的抢包贼似的把我带走？」
-他推开奥尔加，正拽着梳妆台的抽屉，门开了，弗莱厄蒂（Flaherty）走了进来，身后跟着斯派克·里格（Spike Rieger）。弗莱厄蒂右手插在外套口袋里。
+他推开奥尔加，正拽着梳妆台的抽屉，门开了，弗莱厄蒂走了进来，身后跟着斯派克·里格。弗莱厄蒂右手插在外套口袋里。
 「乔，」弗莱厄蒂说，「离那抽屉远点，快点。」
 
 ===Original===
@@ -5120,7 +5138,7 @@ Joe got up. The turnkey unlocked the door. There were two policemen and a plainc
 他烦躁地翻了个身，坐起来。他听见钥匙串顺着走廊叮当而来。一个警察在他牢门前站住，喊道：
 「行了，意大利佬。」
 乔起了身。狱卒开了锁。走廊那头不远处站着两个警察和一个便衣。乔出来时，其中一个警察说：
-「这就是打了考特尼（Courtney）黑枪的家伙。」
+「这就是打了考特尼黑枪的家伙。」
 
 ===Original===
 They stared at him. Joe felt sick at his stomach.
@@ -5130,7 +5148,7 @@ The turnkey took Joe by the arm.
 Joe walked between the turnkey and the policeman, who had called him. They took him into a big room where there were three policemen and about a dozen prisoners. Joe saw Bugs Liska, Steve Gollancz’s lieutenant. They exchanged a glance.
 ===Chinese===
 他们盯着他看。乔胃里直犯恶心。
-「是啊，」便衣说，「对那号人物，他们不会怎么着。」
+「是啊，」便衣说，「他们可『不会』怎么着那家伙呢。」
 狱卒抓住乔的胳膊。
 「走吧，小子。」他说。
 乔走在狱卒和刚才喊他的那个警察中间。他们把他带进一间大屋，屋里已有三个警察和十来个囚犯。乔看见了巴格斯·利斯卡（Bugs Liska），史蒂夫·戈兰茨手下的副手。两人交换了一个眼色。
@@ -5237,7 +5255,7 @@ Suddenly he thought of Red Gus. He got to his feet and began to walk back and fo
 「把这意大利佬关回去，」他说，「你，巴格斯，坐到那边椅子上去。」
 ---
 乔躺下想睡。头顶上装着铁栏的窗子开始泛灰。早晨可真来得慢。
-他忽然想起了红发格斯（Red Gus）。他站起身，来回踱步。是啊，他们真把老格斯送上了绞索，而天底下再没有比他更硬的汉子了。是啊，他硬到一时死不透，还在蹬腿。连警察都晕了过去，诸如此类。乔爬上铺位，踮脚朝窗外望。早晨正在到来。他看见一辆送奶车驶过监狱。他怎么偏偏想起红发格斯来？
+他忽然想起了红发格斯。他站起身，来回踱步。是啊，他们真把老格斯送上了绞索，而天底下再没有比他更硬的汉子了。是啊，他硬到一时死不透，还在蹬腿。连警察都晕了过去，诸如此类。乔爬上铺位，踮脚朝窗外望。早晨正在到来。他看见一辆送奶车驶过监狱。他怎么偏偏想起红发格斯来？
 
 ===Original===
 He thought he heard a noise and turned around. There were two cops standing in front of his cell, looking at him. Joe felt uneasy.
@@ -5377,8 +5395,8 @@ Sam crossed his legs with difficulty and took out a stogie. The crap game had en
 “Aw, rest your jaw,” said Kid Bean.
 ===Chinese===
 萨姆·维托里半睡半醒地窝在扶手椅里，看一伙人掷骰子赌钱。上午十一点来钟，大多数百叶窗还垂着。赌台的转轮全罩了布，椅子都摞在桌上。这场赌局打得有气无力，谁手上都没多少钱。这不算场子开的局，不过是维托里帮里几个人自己消遣，萨姆偶尔也押上一点，跟这个或那个对赌。
-自里科崛起之后，萨姆就把心思收拢到打理小阿尼（Little Arnie）留下的那处老场子上。他财源滚滚，也乐得成天坐在扶手椅里，监着伙计们干活。他成加仑地灌葡萄酒，一盘接一盘地吃通心粉。一个月下来胖了十五磅。他本来就肥，这一添斤两更成了庞然大物。鹰钩似的面孔胀得几乎没了原样，后脑勺下堆起一圈圈的肉。萨姆松了缰绳，整个人懈了下去。从前是操劳撑着他的精气神，如今舒舒服服、无责一身轻，那种一辈子威胁着他的要命的怠惰，终于把他整个占据了。
-萨姆费劲地跷起二郎腿，摸出一支雪茄。骰子局以一场争吵收了场。小比恩（Kid Bean）扯着嗓门嚷嚷，说自己被坑了。
+自里科崛起之后，萨姆就把心思收拢到打理小阿尼留下的那处老场子上。他财源滚滚，也乐得成天坐在扶手椅里，监着伙计们干活。他成加仑地灌葡萄酒，一盘接一盘地吃意大利面。一个月下来胖了十五磅。他本来就肥，这一添斤两更成了庞然大物。鹰钩似的面孔胀得几乎没了原样，后脑勺下堆起一圈圈的肉。萨姆松了缰绳，整个人懈了下去。从前是操劳撑着他的精气神，如今舒舒服服、无责一身轻，那种一辈子威胁着他的要命的怠惰，终于把他整个占据了。
+萨姆费劲地跷起二郎腿，摸出一支雪茄。骰子局以一场争吵收了场。小比恩扯着嗓门嚷嚷，说自己被坑了。
 「都闭嘴，你们这帮家伙，」萨姆说，「让你们在这儿掷两把是给你们脸。再这么闹，以后就别想了。你们要是懂得攒钱，也犯不着为两毛五分钱吵破天。」
 「得了，省省吧您。」小比恩说。
 
@@ -5389,7 +5407,7 @@ Joe Peeper took the dice and flung them out of the window.
 “Well,” said Sam, “since Blackie’s got all the jack, the rest of you guys can pitch pennies. Listen, Kid, don’t forget you owe me two bucks.”
 “You can take it out of my hide,” said the Kid.
 ===Chinese===
-乔·皮珀（Joe Peeper）抓起骰子，扬手扔出了窗外。
+乔·皮珀抓起骰子，扬手扔出了窗外。
 「这俩小祖宗再也烦不着我了。」乔说。
 「瞧这叫什么事儿！」小比恩说。
 「这么着，」萨姆说，「既然钱全进了布莱基的腰包，你们剩下的就改玩掷铜板吧。听着，小家伙，别忘了你还欠我两块钱。」
@@ -5417,7 +5435,7 @@ Yawning and stretching, Sam went into his office and shut the door. Scabby was s
 ===Chinese===
 「哎，萨姆，」小比恩说，「给我们一副牌行不行？」
 「不行，」萨姆说，「你们连牌是干嘛用的都不懂。」他慢腾腾撑起身子，转头对切斯蒂接着说：「给这帮家伙拿副牌，把他们锁到什么屋里去。两毛五他们都能拼个你死我活，我可不想这块好地毯遭殃。」
-萨姆打着哈欠、伸着懒腰进了办公室，关上门。斯卡比（Scabby）站在屋子中央，咬着指甲。
+萨姆打着哈欠、伸着懒腰进了办公室，关上门。斯卡比站在屋子中央，咬着指甲。
 「来瓶葡萄酒还是别的什么，斯卡比？」萨姆问。
 「天哪，不要！」斯卡比叫道。
 
@@ -5442,7 +5460,7 @@ Sam’s jaw fell and he ran his hands over his face in a bewildered way.
 “It’s the God’s truth,” said Scabby; “boy, the bulls sure played this one slick. Listen, I didn’t even know nothing about it. They kept the newspaper guys out, and when a couple guys who were in the know came looking for Joe they told them that they must have him at the Chicago Avenue station. And out at Chicago Avenue they sent ’em some place else. Yeah, it’s all over now.”
 ===Chinese===
 「哪个乔？」
-「乔·马萨拉（Joe Massara），」斯卡比说，「他们借着考特尼的案子逮了他，他招了。」
+「乔·马萨拉，」斯卡比说，「他们借着考特尼的案子逮了他，他招了。」
 萨姆下巴都掉了，怔怔地用手抹着脸。
 「是吗？」他说。
 「千真万确，」斯卡比说，「好家伙，条子们这出戏玩得真溜。听着，连我都蒙在鼓里。他们把报社的人全挡在外头，有几个知情的人来找乔，他们就打发说人准押在芝加哥大道分局（Chicago Avenue）。等赶到芝加哥大道，又给指到别处。是啊，如今全完了。」
@@ -5545,7 +5563,7 @@ The door was flung violently open and Killer Pepi stepped in.
 Scabby raised his gun but it misfired. The Killer shot from his hip, then ran out, slamming the door.
 “Did he plug you, Scabby?” cried Sam.
 ===Chinese===
-门被猛地推开，杀手佩皮（Killer Pepi）一步跨了进来。
+门被猛地推开，杀手佩皮一步跨了进来。
 「你们这帮杂种的话我都听见了，」他说，「小家伙告诉我出事了。要出卖老大，是吧？」
 「下地狱去。」萨姆说。
 斯卡比抬起了枪，可是哑了火。杀手从腰间就是一枪，随即冲出门去，把门摔得砰砰响。
@@ -5585,7 +5603,7 @@ Scabby disappeared down the fire-escape. Sam took out his automatic and put his 
 Spike Rieger came in followed by two policemen.
 ===Chinese===
 「条子！」他喊道。
-斯卡比顺着防火梯溜得没了影。萨姆掏出自动手枪，背抵住墙。斯派克·里格（Spike Rieger）朝门里探了探头，又慌忙缩了回去。
+斯卡比顺着防火梯溜得没了影。萨姆掏出自动手枪，背抵住墙。斯派克·里格朝门里探了探头，又慌忙缩了回去。
 「萨姆，」他喊道，「投降吧。」
 「行。」萨姆说着，把枪摔在地上。
 斯派克·里格走了进来，身后跟着两个警察。
@@ -5673,7 +5691,7 @@ Pepi took the stairs at a run and rapped at Otero’s door. Seal Skin opened it 
 “Joe squawked,” said Pepi, “and the bulls is looking for Rico. Get your coat on and beat it, Otero. I’ll go after the boss.”
 “Bulls looking for me, too?”
 ===Chinese===
-佩皮一路小跑冲上楼梯，敲响奥特罗的门。海豹皮（Seal Skin）把门开了条缝，佩皮把她一推就进去了。奥特罗正两脚搁在床上坐着，抽着一支大雪茄。
+佩皮一路小跑冲上楼梯，敲响奥特罗的门。海豹皮把门开了条缝，佩皮把她一推就进去了。奥特罗正两脚搁在床上坐着，抽着一支大雪茄。
 「老大在哪儿？」佩皮问。
 「在布朗迪那儿。出了什么事？」
 「乔招了，」佩皮说，「条子们正在找里科。穿上外衣快跑吧，奥特罗。我去追老大。」
@@ -5700,7 +5718,7 @@ Before Otero had gone half a block in the direction of Blondy’s, he saw a poli
 “Say!” said the clerk.
 ===Chinese===
 「这个死心眼的傻瓜！」海豹皮说。
-「他确实是死心眼的傻瓜，可他没说错。」
+「他确实是死心眼的傻瓜，可他够意思。」
 奥特罗朝布朗迪那儿还没走出半个街区，就看见一辆警车迎面驶来。他一头闪进一家药房。店里空荡荡的，只有一个店员站在那儿盯着奥特罗。
 「带我从后头出去，听见没！」奥特罗说。
 「喂！」店员说。
@@ -5739,7 +5757,7 @@ He swung his fist at the air.
 Otero stood staring at Rico. Blondy was putting on her hat.
 ===Chinese===
 「我的天，里科，」她说，「条子们在追你。乔招了。你早该崩了那个软骨头，里科。你早该崩了他。」
-里科站在屋子中央，直勾勾望着前方。他强打精神，才把自打与蒙大拿和大老板那几番会面以来渐渐滋长的心态甩脱。他又成了无名之辈，无名之辈。比无名之辈还不如。条子们现在要抓他，而且非要抓到他不可。别了，一块钱一支的雪茄、一千块的瓷器；别了，美酒佳肴、礼服和安稳日子。里科什么都不是了。不过是个条子们通缉的、从扬斯敦（Youngstown）流落出来的孤零零的撬箱贼。他脸色像纸一样白。
+里科站在屋子中央，直勾勾望着前方。他强打精神，才把自打与蒙大那和大老板那几番会面以来渐渐滋长的心态甩脱。他又成了无名之辈，无名之辈。比无名之辈还不如。条子们现在要抓他，而且非要抓到他不可。别了，一块钱一支的雪茄、一千块的瓷器；别了，美酒佳肴、礼服和安稳日子。里科什么都不是了。不过是个条子们通缉的、从扬斯敦流落出来的孤零零的撬箱贼。他脸色像纸一样白。
 他朝空气挥了一拳。
 「我早该崩了他！我早该崩了他！」
 奥特罗站着盯住里科。布朗迪正在戴帽子。
@@ -5778,9 +5796,9 @@ They started. Rico knew every alley in the district, and he led Otero by such a 
 “Now,” said Rico, “we got to watch our step. If the bulls are cruising, they’re cruising this street sure.”
 ===Chinese===
 奥特罗和里科顺着防火梯下去。到了梯脚，里科抓住奥特罗的胳膊。
-「听着，」他说，「情势是这样。咱们得赶到玛格达莱娜大妈（Ma Magdalena）那儿去。我的钱大半在她手里，那儿也是个好藏身处。这一路不好走，条子们八成四面八方都撒开了。可只要到了那儿，咱们就稳了。」
+「听着，」他说，「情势是这样。咱们得赶到马格达莱娜大妈那儿去。我的钱大半在她手里，那儿也是个好藏身处。这一路不好走，条子们八成四面八方都撒开了。可只要到了那儿，咱们就稳了。」
 「好。」奥特罗说。
-他们出发了。里科认得这一带的每一条巷子，他领着奥特罗专挑稳妥的路线走，没多久就到了离玛格达莱娜大妈家一个半街区的地方，一路上没穿过一条大道。
+他们出发了。里科认得这一带的每一条巷子，他领着奥特罗专挑稳妥的路线走，没多久就到了离马格达莱娜大妈家一个半街区的地方，一路上没穿过一条大道。
 「现在，」里科说，「咱们得步步留神。要是条子们在巡，肯定巡着这条街。」
 
 ===Original===
@@ -5851,7 +5869,7 @@ Rico grinned.
 “Yeah,” he said, “who told you?”
 “The bulls were here and searched the place.”
 ===Chinese===
-玛格达莱娜大妈从巷子那道门放他进来了。
+马格达莱娜大妈从巷子那道门放他进来了。
 「哟，里科，」她说，「把自己搁进好戏里了，是吧？」
 里科咧嘴一笑。
 「可不是，」他说，「谁告诉你的？」
@@ -5865,7 +5883,7 @@ Rico followed Ma down into the basement. She led him through a short tunnel and 
 Rico followed Ma through the opening and came out into a little room with a cot in one corner, a table, and one chair. Rico took off his hat and sat down.
 ===Chinese===
 「没搜着那个藏身处吧？」
-玛格达莱娜大妈笑了。
+马格达莱娜大妈笑了。
 「他们想都别想！」
 里科跟着大妈下到地下室。她领他穿过一条短短的地道，进到藏身之处。厚重的石墙上凿开了一个小圆洞，刚够一个人钻过去。墙前面搭起了一排排松木货架，摆满了罐头。遮着洞口的那一段货架装了合页，可以整个转开。
 里科跟着大妈钻过洞口，出来到了一间小屋，屋角一张折叠床，还有一张桌子、一把椅子。里科摘下帽子，坐了下来。
@@ -5891,10 +5909,10 @@ Ma Magdalena smiled broadly.
 “Arrigo’s got a car. If we go hooking one, it might spoil your getaway.”
 ===Chinese===
 「这还不好说，」里科说，「我的钱都在你手里，自己拿便是。」
-玛格达莱娜大妈笑开了花。
+马格达莱娜大妈笑开了花。
 「这就对了，里科。老大妈保管把你伺候周全。」
 「好，」里科说；「现在，听仔细：两天之内我要一辆车。」
-「阿里戈（Arrigo）有车。咱们要是现去偷一辆，反倒可能坏了你脱身的事。」
+「阿里戈有车。咱们要是现去偷一辆，反倒可能坏了你脱身的事。」
 
 ===Original===
 “That’s good,” said Rico; “all right, I want a jumper suit, you know, one of them suits like a garage mechanic wears, and a razor.”
@@ -5904,7 +5922,7 @@ When she had gone, Rico took off his coat and shoes, and lay down on the cot. Hi
 Rico felt resentful, but his resentment was not directed at any specific group or person; it was vague as yet. He turned from side to side on his cot, then he gave it up.
 ===Chinese===
 「那敢情好，」里科说；「行，我要一身连体工装，你懂的，就是修车行机械师穿的那种，再要一把剃刀。」
-「行。」玛格达莱娜大妈说。
+「行。」马格达莱娜大妈说。
 她走后，里科脱了外衣和鞋，在折叠床上躺下。他神经紧绷，怎么也安顿不下来。他把雪茄一扔，脸朝着墙。
 「我正当事事都蒸蒸日上呢。」他说。
 里科心里憋着一股怨气，可这怨气还没指向哪伙人或哪个人；眼下还只是混沌一团。他在床上翻来覆去，最后索性不睡了。
@@ -5915,7 +5933,7 @@ Ma Magdalena came back with a big mug of coffee and a couple of papers. Rico sat
 “Well,” said Rico, “that’s hips for Sam.”
 Rico took the papers from her and glanced at the headlines.
 ===Chinese===
-玛格达莱娜大妈端着一大缸咖啡和几份报纸回来了。里科在桌边坐下。
+马格达莱娜大妈端着一大缸咖啡和几份报纸回来了。里科在桌边坐下。
 「他们把萨姆抓了。」大妈说。
 「唉，」里科说，「那算萨姆倒霉。」
 里科接过报纸，扫了一眼大标题。
@@ -5928,7 +5946,7 @@ Ma Magdalena went out. Rico sat reading the paper and sipping his coffee.
 ===Chinese===
 > 「绅士乔」泄了气
 > 帮派头目被指为凶手
-玛格达莱娜大妈出去了。里科坐在那儿看报，一口口呷着咖啡。
+马格达莱娜大妈出去了。里科坐在那儿看报，一口口呷着咖啡。
 > 「绅士乔」马萨拉看着更像电影明星，不像枪手。被捕时他身穿昂贵的礼服，从他身上收走的几枚戒指估值 3,000 美元。
 
 ===Original===
@@ -5952,7 +5970,7 @@ It was dark when Rico reached the outskirts of Hammond. He drove into a field, t
 Things had gone a lot better than he had expected them to. There hadn’t been a hitch of any kind. A motor cop out in Blue Island had waved to him even. Rico laughed. You never know. When you’re looking for trouble, why, things are OK. Yeah, funny!
 Rico walked to the car line. He was wearing a plain, dark suit and an army shirt Arrigo had given him. He had shaved off his moustache and the hard, short bristles on his upper lip worried him. Rico felt very proud of his escape. It was a good idea to dress himself up like a garage mechanic and drive across town in broad daylight. Yeah, it was a good idea, and if things broke right he’d write to one of the papers and tell them all about it. Only the postmark would give him away. Not so good. Well, anyway, he could tell Sansotta about it.
 ===Chinese===
-里科到达哈蒙德（Hammond）郊外时，天已经黑了。他把车开进一块田地，卸下车牌埋了，又脱掉那身连体工装。然后他从工具箱里拿出些干净的棉纱，擦掉脸上的油污。
+里科到达哈蒙德郊外时，天已经黑了。他把车开进一块田地，卸下车牌埋了，又脱掉那身连体工装。然后他从工具箱里拿出些干净的棉纱，擦掉脸上的油污。
 「太顺手了。」他说。
 事情比他预想的顺利得多。一路上没出半点岔子。蓝岛（Blue Island）那边，一个骑摩托的警察甚至还朝他挥了挥手。里科笑了。谁说得准呢。你越是巴望着出事，事情反倒太平。哈，有意思！
 里科步行走到电车线跟前。他穿着一身普通的深色西装和一件阿里戈给他的军衬衣。胡子已经刮掉，嘴唇上方那些又硬又短的胡茬让他心烦。里科对自己的脱身颇为得意。扮成修车行机械师、光天化日之下开车横穿全城，这主意实在高明。是啊，高明的主意，等时来运转，他要写信给哪家报纸，把这一切抖个痛快。只是邮戳会暴露他。那就不够妙了。嗯，不管怎么说，他可以把这事讲给桑索塔（Sansotta）听。
@@ -6043,7 +6061,7 @@ The handbill read:
 “Yeah?” said Sansotta; “pretty close to trouble, ain’t it?”
 ===Chinese===
 传单上写着：
-> 通缉：谋杀罪。切萨雷·班德罗（Cesare Bandello），人称里科。年龄：29 岁。身高：5 英尺 5 英寸。体重：125 磅。肤色：苍白。头发：黑色，波浪形。眼睛：浅色，灰或蓝。脸型瘦削，走路一只脚略微内撇。不与生人结交。孤僻型，阴郁而危险。悬赏：5,000 美元，由卡萨·阿尔瓦拉多（Casa Alvarado）方面提供；2,000 美元，由芝加哥市提供，捕取生死不论。
+> 通缉：谋杀罪。切萨雷·班德罗，人称里科。年龄：29 岁。身高：5 英尺 5 英寸。体重：125 磅。肤色：苍白。头发：黑色，波浪形。眼睛：浅色，灰或蓝。脸型瘦削，走路一只脚略微内撇。不与生人结交。孤僻型，阴郁而危险。悬赏：5,000 美元，由卡萨·阿尔瓦拉多方面提供；2,000 美元，由芝加哥市提供，捕取生死不论。
 「那么，」桑索塔说，「你打算上哪儿去？」
 「我打算在这一带猫一阵子。」里科说。
 「是吗？」桑索塔说，「这不是贴着是非窝边上待着么？」
@@ -6082,9 +6100,9 @@ Sometimes he would go to his room early and just sit in the dark and think. He w
 The stories in the magazines about swell society people that he used to read with such eagerness failed to interest him now. After a paragraph or two he would fling the magazine aside and swear.
 ===Chinese===
 一夜又一夜，里科睁着眼躺在床上，望着窗外那盏弧光灯。他满腔怨愤，把导致他栽跟头的桩桩件件翻来覆去地过。如今太迟了，他看清了自己犯下的错。他早该崩了「绅士乔」；就这么简单。一个人一旦开始犯软，那就再没一点用处了。是啊，他当时手太软了。还有一桩。他早该把斯卡比笼络好；那家伙有本事帮他各种各样的忙，可斯卡比这人难处；总疑心有人拿他当猴耍，动不动就要撩起袖子干架。
-有时里科也会小睡一阵，可梦里全是乱七八糟的东西，他翻来覆去，猛地惊醒。于是他起身，一支接一支地抽烟，想着蒙大拿、小阿尼和大老板。在这些短梦里，他常看见「希腊人」仰面躺在巷子里，或那个意大利小姑娘在门厅扫地，或玛格达莱娜大妈往他脸上抹油污。随后他会在惶惑中醒来，对着那盏陌生的弧光灯盯上半天，才想起自己在哪儿。
+有时里科也会小睡一阵，可梦里全是乱七八糟的东西，他翻来覆去，猛地惊醒。于是他起身，一支接一支地抽烟，想着蒙大那、小阿尼和大老板。在这些短梦里，他常看见「希腊人」仰面躺在巷子里，或那个意大利小姑娘在门厅扫地，或马格达莱娜大妈往他脸上抹油污。随后他会在惶惑中醒来，对着那盏陌生的弧光灯盯上半天，才想起自己在哪儿。
 白天还好过些。他可以跟桑索塔和帮里几个人打牌，或在后屋的台球桌上掷骰子。里科打牌从来是冲着赢去的，牌局正酣时，他就忘了烦恼。可这也只是聊作宽解。他是无名之辈。不过是个来路不明、看样子有的是钱的意大利佬。只有桑索塔一人知道他的底细。他顶了舅舅的名号，路易吉·德安杰洛（Luigi De Angelo），在桑索塔这儿，人们叫他「扬斯敦路易斯」（Youngstown Louis），平时干脆就叫路易斯。不，他是无名之辈。牌局一上火，哪个牌客觉得自己被坑了，里科一个眼色再压不住场子，不像在小意大利那阵。里科的眼色一文不值。人家照旧连他一起骂。常常，一股冲动——要让这几个两毛五都不到的意大利佬瞧瞧他们骂的是什么人——搅得他在椅子里拧来拧去，手往腋下摸，可他不能冒这个险。他还得顾着自己的脑袋，何况桑索塔是个厚道人，正尽其所能照应他。里科一遍遍跟自己说，你是无名之辈，无名之辈，可这话真噎人。
-有时他很早就回房去，黑灯瞎火地坐着想心事。他会想象自己置身大老板那妙不可言的公寓；看见那些镶金框的旧时代大人物的画像、那一千块的瓷器、满架藏书的书房；或是回想起小阿尼那伙底特律打手要干掉他的那晚，以及他回到巴勒莫俱乐部时，人们踩上椅子高喊「里科！里科！」的情景。老天，这落差真难受！
+有时他很早就回房去，黑灯瞎火地坐着想心事。他会想象自己置身大老板那妙不可言的公寓；看见那些镶金框的旧时代大人物的画像、那一千块的瓷器、满架藏书的书房；或是回想起小阿尼那伙底特律打手要干掉他的那晚，以及他回到帕勒莫俱乐部时，人们踩上椅子高喊「里科！里科！」的情景。老天，这落差真难受！
 从前他如饥似渴读的那些杂志上阔佬名流的故事，如今引不起他半点兴致。读不上两段，他就把杂志往旁边一摔，骂起娘来。
 
 ===Original===
@@ -6274,7 +6292,7 @@ The waiter, an Italian boy with a handsome dark face, brought Rico his food. Whe
 “Well, happy New Year.”
 Rico looked up in surprise.
 ===Chinese===
-里科对自己的处境再清楚不过。一个孤零零的扬斯敦撬箱贼，落在一座满怀敌意的城里，无亲无故，无权无势。哈，真有意思！在哈蒙德这种地方，他不过是个没名没两的小角色，而不到四个月前，他还是大城市里说一不二的大人物。
+里科对自己的处境再清楚不过。一个孤零零的扬斯敦撬箱贼，落在一座满怀敌意的城里，无亲无故，无权无势。哈，真有意思！在哈蒙德这种地方，他不过是个微不足道的小角色，而不到四个月前，他还是大城市里说一不二的大人物。
 他穿上厚呢大衣出了门。寒风刺骨，又下着雪。他专拣黑黢黢的街巷转了一阵，冻了个透心凉，便钻进一家小意大利餐馆，要了一杯咖啡和一份三明治。
 侍者是个意大利小伙子，黑黑的脸膛很英俊。他把吃食端给里科，放到桌上时咧嘴一笑，说：
 「嘿，新年快乐。」
@@ -6316,7 +6334,7 @@ Then he recognized him. It was Little Arnie’s doorman, Joseph Pavlovsky, one o
 「日子过得不太顺吧，里科？」
 里科瞪着那人，质问道：
 「你他妈到底是谁？」
-随即他认出来了。这是小阿尼那儿的看门人约瑟夫·帕夫洛夫斯基（Joseph Pavlovsky），当初被他撵走的家伙之一。
+随即他认出来了。这是小阿尼那儿的看门人约瑟夫·帕夫洛夫斯基，当初被他撵走的家伙之一。
 「我是阿尼手下的，」帕夫洛夫斯基说；「打从您把我们轰走，我就一直待在哈蒙德。」
 
 ===Original===
@@ -6374,7 +6392,7 @@ The headlight on the streetcar cut through the fog. The motorman didn’t see Ri
 “Ain’t that a break?” said Rico.
 There wouldn’t be another car for half an hour. Rico decided to walk. He turned up his coat collar against the damp wind and lit a cigar. His mind was full of resentment. Yeah, by God, a lousy streetcar wouldn’t even stop for him.
 ===Chinese===
-贩毒贩子在城边上让里科下了车。大约凌晨五点，天还黑着。伊利湖（Lake Erie）上涌来一场浓雾，刮着湿冷的风。里科一边等车，一边来回踱步取暖。他情绪低落极了。
+运毒贩子在城边上让里科下了车。大约凌晨五点，天还黑着。伊利湖（Lake Erie）上涌来一场浓雾，刮着湿冷的风。里科一边等车，一边来回踱步取暖。他情绪低落极了。
 「是啊，」里科说，「兜了一圈，又回到起家的地方了。」
 电车的头灯刺破浓雾。司机没瞧见里科，从他跟前开了过去。
 「瞧这运气。」里科说。
@@ -6468,7 +6486,7 @@ Chiggi looked up and stared at Rico.
 奇吉抬起头，瞪着里科。
 「我说，」他道，「你哪来的这股横劲儿！我不认识你。」
 「你老子当年是我伙伴。」里科说。
-「哦，老兄，」奇吉说，「这在我说这儿不好使，因为我和老头子早就掰了。他自以为精得没边，结果呢，人家把他关进了铁栏杆，我倒活蹦乱跳。」
+「哦，老兄，」奇吉说，「这在我这儿不好使，因为我和老头子早就掰了。他自以为精得没边，结果呢，人家把他关进了铁栏杆，我倒活蹦乱跳。」
 「是吗？」里科说，「唉，老爷子可栽了。你瞧，你老子当年垫济过我一回，我想着找他把这份情还上。我如今手头相当宽裕，正寻个落脚的地界。」
 
 ===Original===
@@ -6670,7 +6688,7 @@ Rico went out through the kitchen door, which opened onto a little cement court 
 “God,” said Rico, “if that boy didn’t almost pull one on me.”
 ===Chinese===
 「好，老板。」
-「要是有人进来找路易·德安杰洛，把他的模样瞧仔细了。」
+「要是有人进来找路易斯·德安杰洛，把他的模样瞧仔细了。」
 「晓得，老板。」柜台伙计说。
 里科从厨房门出去，门外是一小块水泥院子，餐馆的垃圾都倒在那儿。沿墙一溜大垃圾桶隐在暗影里，里科刚一迈出，一个人从桶后跳起来，用枪抵住了他。里科整个人扑倒在地，那枪空响一声，那人绊着垃圾桶夺路往巷子里蹿。里科趴在地上开了一枪，没打中。他随即跳起来冲进巷子。人已经没影了。
 「老天，」里科说，「这小子差点就得了手。」
@@ -6721,7 +6739,7 @@ Chiggi’s eyes got big.
 “I got to,” said Rico; “somebody’s looking for that seven grand.”
 “Jesus, Louis,” said Chiggi, “what we gonna do without you?”
 ===Chinese===
-「有人在弗兰克（Frank's）馆子那边要崩我。这家伙嘴里漏了风。我得走了。」
+「有人在弗兰克（Frank）馆子那边要崩我。这家伙嘴里漏了风。我得走了。」
 奇吉眼睛瞪大了。
 「你要走，路易斯？」
 「不得不走，」里科说；「有人正惦记那七千块赏金。」
@@ -6824,5 +6842,5 @@ The man in the derby hat raised his arm and Rico rushed him, pumping lead. Rico 
 ===Chinese===
 里科慌了神。他想活。生平头一回，他向一个冥冥之中比他强大的力量祈告。
 「给我个机会！给我个机会！」他哀求道。
-礼帽男抬起了手臂，里科朝他猛冲过去，一边连连扣动扳机。里科看见一道长长的火舌，跟着什么东西像大锤一样砸在他胸口。他朝前走了两步，手一松枪掉了，脸朝下扑倒在地。他听见一杂沓的脚步声顺着巷子冲上来。
+礼帽男抬起了手臂，里科朝他猛冲过去，一边连连扣动扳机。里科看见一道长长的火舌，跟着什么东西像大锤一样砸在他胸口。他朝前走了两步，手一松枪掉了，脸朝下扑倒在地。他听见一阵杂沓的脚步声顺着巷子冲上来。
 「圣母啊，」他说，「这就是里科的结局吗？」

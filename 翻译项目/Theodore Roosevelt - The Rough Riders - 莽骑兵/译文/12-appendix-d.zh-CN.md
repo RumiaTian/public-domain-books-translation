@@ -16,8 +16,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
 晋授荣誉准将。
 第一义勇骑兵团中校西奥多·罗斯福，因 1898 年 7 月 1 日古巴圣地亚哥战斗中的英勇表现。（已获提名荣誉上校，衔阶自 1898 年 6 月 24 日起算。）
 
----
-
 ===Original===
 > **Sir**: I have the honor to invite attention to the following list of officers and enlisted men who specially distinguished themselves in the action at Las Guasimas, Cuba, June 24, 1898.
 > These officers and men have been recommended for favorable consideration by their immediate commanding officers in their respective reports, and I would respectfully urge that favorable action be taken.
@@ -42,8 +40,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
 
  *美国义勇军少将，指挥官*。
 
----
-
 ===Original===
 > **Sir**: By direction of the major-general commanding the Cavalry Division, I have the honor to submit the following report of the engagement of a part of this brigade with the enemy at Guasimas, Cuba, on June 24th, accompanied by detailed reports from the regimental and other commanders engaged, and a list of the killed and wounded:
 > ⋮
@@ -64,8 +60,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
 
  *美国义勇军准将，指挥官*。
 
----
-
 ===Original===
 > **Sir**: I have the honor to recommend Hon. Theodore Roosevelt, late Colonel First United States Volunteer Cavalry, for a medal of honor, as a reward for conspicuous gallantry at the battle of San Juan, Cuba, on July 1, 1898.
 > Colonel Roosevelt by his example and fearlessness inspired his men, and both at Kettle Hill and the ridge known as San Juan he led his command in person. I was an eye witness of Colonel Roosevelt’s action.
@@ -84,8 +78,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
 
  *美国义勇军少将*。
 
----
-
 ===Original===
 > **My dear Colonel**: I saw you lead the line up the first hill﻿—you were certainly the first officer to reach the top﻿—and through your efforts, and your personally jumping to the front, a line, more or less thin, but strong enough to take it, was led by you to the San Juan or first hill. In this your life was placed in extreme jeopardy, as you may recall, and as it proved by the number of dead left in that vicinity. Captain Stevens, then of the Ninth Cavalry, now of the Second Cavalry, was with you, and I am sure he recalls your gallant conduct. After the line started on the advance from the first hill, I did not see you until our line was halted, under a most galling fire, at the extreme front, where you afterwards entrenched. I spoke to you there and gave instructions from General Sumner that the position was to be held and that there would be no further advance till further orders. You were the senior officer there, took charge of the line, scolded me for having my horse so high upon the ridge; at the same time you were exposing yourself most conspicuously, while adjusting the line, for the example was necessary, as was proved when several colored soldiers﻿—about eight or ten, Twenty-fourth Infantry, I think﻿—started at a run to the rear to assist a wounded colored soldier, and you drew your revolver and put a short and effective stop to such apparent stampede﻿—it quieted them. That position was hot, and now I marvel at your escaping there﻿ ﻿…
 > Very sincerely yours,
@@ -95,8 +87,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
 > **亲爱的上校**：我亲眼看见您率领战线冲上第一座山——您无疑是第一个登上山顶的军官——凭借您的努力，凭借您亲身一跃居前，一条多少有些单薄、却足以夺山的战线，由您引领着冲向了圣胡安山、也就是第一座山。在此过程中，您的性命处于极度的险境，这您自己想必记得，遗留在那一带的尸体也足资证明。史蒂文斯上尉当时与您同在，他原属第九骑兵团，如今在第二骑兵团，我确信他也记得您的英勇行止。战线自第一座山向前推进之后，直到我方战线在最炽烈的压制炮火下于最前沿停止前进——也就是您随后构筑工事之处——我才再见到您。我在那里同您说过话，并传达萨姆纳将军的指示：该阵地必须坚守，未奉后续命令不得再进。您是那里军衔最高的军官，接管了整条战线，还训了我一顿，怪我把马带到了山脊上那么高的地方；与此同时，您却在调整战线时暴露得无比显眼——这个榜样是必需的，下述一事可为佐证：几名有色士兵——约八到十人，我记得是第二十四步兵团的——跑步奔向后方，去救护一名负伤的有色士兵，您拔出左轮手枪，简短而有效地制止了这场眼见要成的溃逃——他们随即安静下来。那个阵地炮火炙热，如今您竟能从那里全身而退，我回想起来仍觉称奇……
 > 谨致真挚的问候，
 > 罗伯特·L·豪兹。
-
----
 
 ===Original===
 > I hereby certify that on July 1, 1898, Colonel (then Lieutenant-Colonel) Theodore Roosevelt, First Volunteer Cavalry, distinguished himself through the action, and on two occasions during the battle when I was an eyewitness, his conduct was most conspicuous and clearly distinguished above other men, as follows:
@@ -113,8 +103,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
  *美国义勇军助理副官长（A.A.G.）上尉*
 
  *（美国第六骑兵团中尉）*
-
----
 
 ===Original===
 > **Sir**: In compliance with the request, contained in your letter of April 30th, of the Board convened to consider the awarding of brevets, medals of honor, etc., for the Santiago Campaign, that I state any facts, within my knowledge as Adjutant-General of the Brigade in which Colonel Theodore Roosevelt served, to aid the Board in determining, in connection with Colonel Roosevelt’s application for a medal of honor, whether his conduct at Santiago was such as to distinguish him above others, I have the honor to submit the following:
@@ -133,8 +121,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
 > A·L·米尔斯，
 
  *美国陆军上校，总监*。
-
----
 
 ===Original===
 > **Sir**: I have the honor to make the following statement relative to the conduct of Colonel Theodore Roosevelt, late First United States Volunteer Cavalry, during the assault upon San Juan Hill, July 1, 1898.
@@ -157,8 +143,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
  *美国义勇军少将*。
 
  *指挥古巴圣地亚哥军区*。
-
----
 
 ===Original===
 > **Sir**: I have the honor to recommend that a “Congressional Medal of Honor” be given to Theodore Roosevelt (late Colonel First Volunteer Cavalry), for distinguished conduct and conspicuous bravery in command of his regiment in the charge on San Juan Hill, Cuba, July 1, 1898.
@@ -194,8 +178,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
 
  *（原第九骑兵团中尉）*
 
----
-
 ===Original===
 > **Sir**: Believing that information relating to superior conduct on the part of any of the higher officers who participated in the Spanish-American War (and which information may not have been given) would be appreciated by the Department over which you preside, I have the honor to call your attention to the part borne by Colonel Theodore Roosevelt, of the late First United States Volunteer Cavalry, in the battle of July 1st last. I do this not only because I think you ought to know, but hecause his regiment as a whole were very proud of his splendid actions that day and believe they call for that most coveted distinction of the American officer, the Medal of Honor. Held in support, he brought his regiment, at exactly the right time, not only up to the line of regulars, but went through them and headed, on horseback, the charge on Kettle Hill; this being done on his own initiative, the regulars as well as his own men following. He then headed the charge on the next hill, both regulars and the First United States Volunteer Cavalry following. He was so near the intrenchments on the second hill, that he shot and killed with a revolver one of the enemy before they broke completely. He then led the cavalry on the chain of hills overlooking Santiago, where he remained in charge of all the cavalry that was at the extreme front for the rest of that day and night. His unhesitating gallantry in taking the initiative against intrenchments lined by men armed with rapid fire guns certainly won him the highest consideration and admiration of all who witnessed his conduct throughout that day.
 > What I here write I can bear witness to from personally having seen.
@@ -212,8 +194,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
 
  *美国第一义勇骑兵团前少校*。
 
----
-
 ===Original===
 > I was Colonel Roosevelt’s orderly at the battle of San Juan Hill, and from that time on until our return to Montauk Point. I was with him all through the fighting, and believe I was the only man who was always with him, though during part of the time Lieutenants Ferguson and Greenwald were also close to him. He led our regiment forward on horseback until he came to the men of the Ninth Cavalry lying down. He led us through these and they got up and joined us. He gave the order to charge on Kettle Hill, and led us on horseback up the hill, both Rough Riders and the Ninth Cavalry. He was the first on the hill, I being very nearly alongside of him. Some Spanish riflemen were coming out of the intrenchments and he killed one with his revolver. He took the men on to the crest of the hill and bade them begin firing on the blockhouse on the hill to our left, the one the infantry were attacking. When we took it, he gave the order to charge, and led the troops on Kettle Hill forward against the blockhouse on our front. He then had charge of all the cavalry on the hills overlooking Santiago, where we afterwards dug our trenches. He had command that afternoon and night, and for the rest of the time commanded our regiment at this point.
 > Yours very truly,
@@ -223,8 +203,6 @@ Lietenant-Colonel Theodore Roosevelt, First Volunteer Cavalry, for gallantry in 
 > 圣胡安山之战时，我是罗斯福上校的勤务兵，此后一直做到我们返回蒙托克角为止。整个战斗期间我都在他身边，而且我相信，始终不离他左右的唯有我一人——尽管有一段时间，弗格森中尉与格林沃尔德中尉也曾紧随其侧。他策马率领我团前进，直到遇见卧倒在地的第九骑兵团士兵。他带领我们从他们中间穿过，他们便起身加入了我们。他下达了冲锋水壶山的命令，策马率我们冲上山去，莽骑兵与第九骑兵团并肩同冲。他第一个登上山头，我几乎与他并辔而行。几名西班牙步枪手正从战壕里爬出来，他用左轮手枪击毙了其中一人。他把士兵们带向山顶，命令他们开始射击我们左面山上的碉堡，就是步兵正在攻打的那一座。拿下它之后，他下令冲锋，率领水壶山上的部队扑向我们正面的碉堡。随后，他统辖俯瞰圣地亚哥各山上的全部骑兵，我们后来便在那里掘壕据守。那天下午和夜里均由他执掌指挥，此后一段时间，我团在该处亦归他节制。
 > 谨此，
 > H·P·巴德沙尔
-
----
 
 ===Original===
 > **Dear Sir**: At your request, I send you the following extracts from my diary, and from notes taken on the day of the assault on San Juan. I kept in my pocket a small pad on which incidents were noted daily from the landing until the surrender. On the day of the fight notes were taken just before Grimes fired his first gun, just after the third reply from the enemy﻿—when we were massed in the road about seventy paces from Grimes’ guns, and when I was beginning to get scared and to think I would be killed﻿—at the halt just before you advanced, and under the shelter of the hills in the evening. Each time that notes were taken, the page was put in an envelope addressed to my wife. At the first chance they were mailed to her, and on my arrival in the United States the story of the fight, taken from these notes, was entered in the diary I keep in a book. I make this lengthy explanation that you may see that everything put down was fresh in my memory.

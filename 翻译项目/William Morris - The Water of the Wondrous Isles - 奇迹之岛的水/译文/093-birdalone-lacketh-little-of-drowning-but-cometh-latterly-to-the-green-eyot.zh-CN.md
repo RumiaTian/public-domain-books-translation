@@ -9,11 +9,11 @@ Thus it went for another hour, that whiles she swam on and whiles she floated; a
 
 Nevertheless she did not give up doing what she might: she floated supine a long while, and then, when she had gathered a little strength, turned over again and struck out, still steering her by the stars. But she had scarce made three strokes ere her arms met something hard and rough; and at first in her forlornness she deemed she had happened on some dread water monster, and for terror of it she sank down into the deep, but came up presently blinded and breathless, and spread abroad her arms, and again they came on the thing aforesaid, and this time found that it was nought alive, but the bole of a tree sitting high out of the water. So she clomb up on to it with what might she had left, and sat her down, and saw in the dim light that it was big, and that there was a fork betwixt two limbs reaching up into the air, and she thrust herself in between these two limbs and embraced one of them, so that she might scarce tumble off; and a great content and happiness came over her that she had thus escaped from the death of the deep; but therewithal weariness overcame her, and she slept, whether she would or not; and the bole went on over the waters no slower than might have been looked for, whether it were by the pushing on of the south wind, or by the hand of Weird that would not have her die.
 ===Chinese===
-鸟独奋力向前游去，全然不像寻死忘忧之人，而是既矫健又沉着；她仰翻过身，仰望头顶星辰，凭着星位辨明方向，朝自己认定的林下之地游去。离开那座邪恶之岛大约一个时辰后，身后吹起一阵宜人的微风，推着她往前行，水面却只泛起些许微澜。
+鸟独奋力向前游去，全然不像寻死忘忧之人，而是既矫健又沉着；她仰翻过身，仰望头顶星辰，凭着星位辨明方向，朝自己认定的林下之地游去。离开那座邪恶之岛大约一个小时后，身后吹起一阵宜人的微风，推着她往前行，水面却只泛起些许微澜。
 
-她继续游着，大约过了三个时辰，渐渐感到疲倦，便仰面浮在水上，任由风和水推着她漂流；此时已是黎明前最浓重的黑夜。
+她继续游着，大约过了三个小时，渐渐感到疲倦，便仰面浮在水上，任由风和水推着她漂流；此时已是黎明前最浓重的黑夜。
 
-如此又熬过了一个时辰，她时而划水，时而漂浮；渐渐地她心力交瘁，这片大水在她眼里不再是一条湿润的通途，而成了令她昏厥垂危的可怖深渊。
+如此又熬过了一个小时，她时而划水，时而漂浮；渐渐地她心力交瘁，这片大水在她眼里不再是一条湿润的通途，而成了令她昏厥垂危的可怖深渊。
 
 尽管如此，她仍未放弃拼搏：她仰面漂了许久，待积攒了些许气力，便翻过身再度划臂，依旧以星辰指引方向。可她刚划出不到三下，双臂便撞上了一个又硬又粗糙的东西；孤立无援之下，她起初以为碰上了什么可怕的水怪，吓得沉入深水，片刻后又呛着水、气喘吁吁地浮上来，张开双臂一摸，再次触到那东西，这回才发觉那并非活物，而是一截高高浮出水面的树干。于是她拼尽所剩无几的气力爬了上去坐稳，借着微光看出这树干颇为粗大，上头还有两条朝天伸展的树杈，她便挤进两条树杈之间，抱紧其中一根，好叫自己不致滑落；死里逃生、免于葬身深水的巨大欣慰与欢喜涌上心头，但与此同时疲惫彻底压倒了她，不由分说便沉沉睡去；那树干则在水面上继续前行，速度竟半点不慢，不知是南风吹送使然，还是不愿她丧命的命运之手在暗中相助。
 

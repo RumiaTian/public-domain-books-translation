@@ -68,7 +68,7 @@ The discouraged air changed to one of greater courage and determination. His voi
 ===Chinese===
 那股泄气的劲头又变了，变成了一种更有勇气、更有决心的神气。他的声音随着愤懑和激动高了起来。
 
-「我受够了这些坑蒙拐骗了！泰勒先生要是以为我会一辈子忍着这种事，那他就是把我当傻子看。今年正月他给我那张结算单的时候，我本想当面告诉他我知道他在骗我，可我一下想起两年前乔·托德的事——乔跟他的东家那个老斯坦顿说了同样的话。那老头子要动手打乔，乔先下手打了他一拳就跑了。后来有一天夜里，他们来叫开乔家的门，把他押到沼泽地里去了，第二天一早，人们发现乔浑身是子弹，吊在一棵树上。报上说乔对个白人女人说了无礼的话，可有色的也好，白人也好，大家都知道，乔那天根本连个白人女人的面都没见着。他们知道，只要说是他侮辱了白人女人，北方那边的人就不会怪他们在佐治亚这儿把一个黑鬼（nigger）[1]给私刑处死了。所以我把嘴闭得紧紧的。现在我们想知道，到底有没有什么法子，能叫我们给做工的这些白人，别再坑蒙拐骗、劫掠我们这些穷苦的有色人。」
+「我受够了这些坑蒙拐骗了！泰勒先生要是以为我会一辈子忍着这种事，那他就是把我当傻子看。今年正月他给我那张结算单的时候，我本想当面告诉他我知道他在骗我，可我一下想起两年前乔·托德的事——乔跟他的东家那个老斯坦顿说了同样的话。那老头子要动手打乔，乔先下手打了他一拳就跑了。后来有一天夜里，他们来叫开乔家的门，把他押到沼泽地里去了，第二天一早，人们发现乔浑身是子弹，吊在一棵树上。报上说乔对个白人女人说了无礼的话，可有色的也好，白人也好，大家都知道，乔那天根本连个白人女人的面都没见着。他们知道，只要说是他侮辱了白人女人，北方那边的人就不会怪他们在佐治亚这儿把一个黑鬼（nigger）给私刑处死了。所以我把嘴闭得紧紧的。现在我们想知道，到底有没有什么法子，能叫我们给做工的这些白人，别再坑蒙拐骗、劫掠我们这些穷苦的有色人。」
 
 ===Original===
 He sat down, evidently greatly relieved at finishing a task so arduous. Kenneth had listened in amazement to the story of exploitation, crudely told, yet with a simplicity that was convincing and eloquent. Having lived in the South all his life, he naturally was not unaware of the abuses under the “share-cropping” or “tenant-farming” system in the South, but it had never been brought home to him so forcefully how close at hand and how oppressive and dishonest the system really was. No wonder the South lynched, disfranchised, Jim-Crowed the Negro, he reflected. If the Negro had a yote and a voice in the local government of affairs, most of these bankers and merchants and landowners would have to go to work for the first time in their lives instead of waxing fat on the toil of humble Negroes like Hiram Tucker. He turned to Tucker to get further information on the system.
@@ -76,7 +76,7 @@ He sat down, evidently greatly relieved at finishing a task so arduous. Kenneth 
 “Mr. Tucker, have you and the other folks like you ever thought of trying to get loans from the Federal Government through the banks they have established to aid farmers in buying land and raising their crops?”
 
 ===Chinese===
-他坐下了，显然是卸下了一桩这么吃力的差事，大大地松了一口气。肯尼思听得目瞪口呆地听完了这一番被压榨的故事——讲得粗糙，却因其质朴而格外有说服力、格外动人。他一辈子住在南方，自然不是不知道南方这种「分成制」或者「佃农制」下的种种弊端，但这制度离他竟如此之近、如此苛刻、如此奸诈，却从未这样有力地直击过他的心。难怪南方要对黑人施以私刑、剥夺黑人的选举权、把黑人关进吉姆·克劳（Jim Crow）的隔离车厢——他心里想。要是黑人在地方的政务上有一张选票、有一副嗓子，这些银行家、商人、地主中的大多数，就得有生以来头一回自己下地干活了，再也靠不着像海勒姆·塔克这样卑微的黑人的血汗来养肥自己。他转向塔克，想再打听些这制度的情况。
+他坐下了，显然是卸下了一桩这么吃力的差事，大大地松了一口气。肯尼思目瞪口呆地听完了这一番被压榨的故事——讲得粗糙，却因其质朴而格外有说服力、格外动人。他一辈子住在南方，自然不是不知道南方这种「分成制」或者「佃农制」下的种种弊端，但这制度离他竟如此之近、如此苛刻、如此奸诈，却从未这样有力地直击过他的心。难怪南方要对黑人施以私刑、剥夺黑人的选举权、把黑人关进吉姆·克劳（Jim Crow）的隔离车厢——他心里想。要是黑人在地方的政务上有一张选票、有一副嗓子，这些银行家、商人、地主中的大多数，就得有生以来头一回自己下地干活了，再也靠不着像海勒姆·塔克这样卑微的黑人的血汗来养肥自己。他转向塔克，想再打听些这制度的情况。
 
 「塔克先生，您和您周围这些乡亲们，有没有想过，通过政府设立的那些帮助农户买地、种庄稼的银行，去向联邦政府借钱呢？」
 
@@ -157,9 +157,3 @@ James Swann’s story was along the same lines as the others. The seven men ente
 「特雷西弟兄说得对。你们看看去年春天瓦尔多斯塔附近杰夫·安德森的事。他逃了出去，跑到底特律，在一家汽车厂里找了一份好活。他们给他安了个偷东西的罪名开了拘票，把他抓回来，我最后听到的消息，是他在那儿做工抵那三百块罚款呢。不，菲利普斯弟兄，您读的那套法律，是给白人使的——不是给咱们有色人使的。」
 
 詹姆斯·斯旺讲的也和别的人大同小异。七个人便讨论起种种办法，想赶在这季还长在地里的庄稼收割之前，做点什么，好让大家的日子好过些。一个主意接着一个主意提出来，可一提出就因为本地这层那层的难处马上被否掉了。到了半夜，什么也没议定。眼看着再议也议不出结果，大家就推举肯尼思和威尔逊先生、菲利普斯先生三人，商量出一个办法来，向一周后召开的下次会议汇报。
-
----
-
-> 译注：
->
-> [1] **nigger（黑鬼）**：白人种族主义贬语。本章为黑人农户塔克转述白人加害者的话时所引——南方白人惯于以「侮辱白人女人」为名对黑人施以私刑，并以「私刑处死一个 nigger」自辩，料定北方不会追究。译文依项目种族用语策略保留其贬义冲击力，不软化，以存原文对种族压迫的批判锋芒。参见术语表「nigger / niggers」条。

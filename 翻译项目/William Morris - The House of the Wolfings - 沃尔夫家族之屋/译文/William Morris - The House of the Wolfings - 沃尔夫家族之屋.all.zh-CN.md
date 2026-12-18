@@ -118,7 +118,7 @@ Now the name of this House was the Wolfings, and they bore a Wolf on their banne
 
 ===Chinese===
 且说中部马克本境之内，有许多人的家族（Houses）；因为世世代代以来，他们素来用这个词，称呼那些在同一亲缘徽号之下同居共处之人。河流自南向北奔流，东岸西岸都住着这族民的各家族，他们的居所紧紧倚向森林，因而在居所与河流之间，永远隔着一片耕地与牧场。
-故事要讲的，便是这样一个家族：其居所在水的西岸，坐落于一处平缓的坡地上，寻常的洪水纵然涨高，也漫不到那里。那片土地大抵径直向河边倾落，下延的坡上便是耕地，即“耕亩”（the Acres）——当时的人总用这词称呼耕作过的土地；耕亩之外便是草场，平整秀美，只是间或略有隆起，一直延展到冬河那片乱石滩的唇边。
+故事要讲的，便是这样一个家族：其居所在水的西岸，坐落于一处平缓的坡地上，寻常的洪水纵然涨高，也漫不到那里。那片土地大抵径直向河边倾落，下延的坡上便是耕地，即「耕亩」（the Acres）——当时的人总用这词称呼耕作过的土地；耕亩之外便是草场，平整秀美，只是间或略有隆起，一直延展到冬河那片乱石滩的唇边。
 这家族的名字，唤作沃尔夫族（the Wolfings）。他们的旗帜上绣着一头狼，他们的武士胸前也打着狼的图像，如此，纵使他们阵亡沙场、被人剥去衣甲，人们也能认出他们本是何等样人。
 
 ===Original===
@@ -127,9 +127,9 @@ Also (to make an end at once of these matters of kinship and affinity) the men o
 As to the Roof of the Wolfings, it was a great hall and goodly, after the fashion of their folk and their day; not built of stone and lime, but framed of the goodliest trees of the wildwood squared with the adze, and betwixt the framing filled with clay wattled with reeds. Long was that house, and at one end anigh the gable was the Man’s-door, not so high that a man might stand on the threshold and his helm-crest clear the lintel; for such was the custom, that a tall man must bow himself as he came into the hall; which custom maybe was a memory of the days of onslaught when the foemen were mostly wont to beset the hall; whereas in the days whereof the tale tells they drew out into the fields and fought unfenced; unless at whiles when the odds were over great, and then they drew their wains about them and were fenced by the wain-burg. At least it was from no niggardry that the door was made thus low, as might be seen by the fair and manifold carving of knots and dragons that was wrought above the lintel of the door for some three foot’s space. But a like door was there anigh the other gable-end, whereby the women entered, and it was called the Woman’s-door.
 
 ===Chinese===
-中部马克沃尔夫族的屋宇，亦即他们的“大屋顶”（the Roof），便坐落在前述坡地的最高处，背倚荒林，面朝耕亩与河水。但你须知，在那年月，同一血亲支系的男儿共居于一个屋顶之下，在其中各有位分与尊荣；他们之间也不像后世那样生出许多等级，凡同一血统的人皆为兄弟，尊荣同等。话虽如此，他们也有仆役，即奴隶（thralls），都是战阵上掳来、血统外邦的人；不过诚然，这类人中也时时有被接入家族、尊为血亲兄弟的。
+中部马克沃尔夫族的屋宇，亦即他们的「大屋顶」（the Roof），便坐落在前述坡地的最高处，背倚荒林，面朝耕亩与河水。但你须知，在那年月，同一血亲支系的男儿共居于一个屋顶之下，在其中各有位分与尊荣；他们之间也不像后世那样生出许多等级，凡同一血统的人皆为兄弟，尊荣同等。话虽如此，他们也有仆役，即奴隶（thralls），都是战阵上掳来、血统外邦的人；不过诚然，这类人中也时时有被接入家族、尊为血亲兄弟的。
 再者（索性把这类亲缘婚姻之事一并说尽），同一家族的男子不得娶本家族的女子：在沃尔夫族男子眼中，凡沃尔夫族女子皆如姊妹；他们必须与哈特族（the Hartings）、埃尔克族（the Elkings）、贝林族（the Bearings），或马克中其他与狼血不那么亲近的各族通婚；这是一条谁也未曾梦想违犯的法律。这族人便这样居住着，这便是他们的习俗。
-至于沃尔夫族的大屋顶，那是一座宏大壮美的殿堂，一如他们族人与时代的风尚；不以石头石灰筑成，而是取荒林中最魁伟的佳木，以锛斧削正削方，构作骨架，骨架之间填上掺和芦苇的黏土。那屋宇甚是狭长，一端近山墙处是“男门”（the Man’s-door），门不算高，人立在门槛上，盔顶的翎饰也越不过门楣；因为风俗如此：高大的汉子进堂必得俯首躬身。这风俗，或许是对强敌来犯年月的记念——那时节，敌人大半习惯于围困殿堂；而到故事讲述的年代，人们已出到田野之间，坦然无垒而战；只有偶尔众寡过于悬殊之时，他们才把大车围拢起来，倚车垒（wain-burg）自守。至少，门造得这般低，绝非出于吝啬，只消看门楣之上约三尺宽的那一片雕工便知——绳结与蛟龙之纹，繁美多姿。而在另一端山墙近旁，还有一扇相类的门，供妇人出入，唤作“女门”（the Woman’s-door）。
+至于沃尔夫族的大屋顶，那是一座宏大壮美的殿堂，一如他们族人与时代的风尚；不以石头石灰筑成，而是取荒林中最魁伟的佳木，以锛斧削正削方，构作骨架，骨架之间填上掺和芦苇的黏土。那屋宇甚是狭长，一端近山墙处是「男门」（the Man’s-door），门不算高，人立在门槛上，盔顶的翎饰也越不过门楣；因为风俗如此：高大的汉子进堂必得俯首躬身。这风俗，或许是对强敌来犯年月的记念——那时节，敌人大半习惯于围困殿堂；而到故事讲述的年代，人们已出到田野之间，坦然无垒而战；只有偶尔众寡过于悬殊之时，他们才把大车围拢起来，倚车垒（wain-burg）自守。至少，门造得这般低，绝非出于吝啬，只消看门楣之上约三尺宽的那一片雕工便知——绳结与蛟龙之纹，繁美多姿。而在另一端山墙近旁，还有一扇相类的门，供妇人出入，唤作「女门」（the Woman’s-door）。
 
 ===Original===
 Near to the house on all sides except toward the wood were there many bowers and cots round about the penfolds and the byres: and these were booths for the stowage of wares, and for crafts and smithying that were unhandy to do in the house; and withal they were the dwelling-places of the thralls. And the lads and young men often abode there many days and were cherished there of the thralls that loved them, since at whiles they shunned the Great Roof that they might be the freer to come and go at their pleasure, and deal as they would. Thus was there a clustering on the slopes and bents betwixt the acres of the Wolfings and the wildwood wherein dwelt the wolves.
@@ -147,9 +147,9 @@ But over the dais there hung by chains and pulleys fastened to a tie-beam of the
 This lamp which burned ever was called the Hall-Sun, and the woman who had charge of it, and who was the fairest that might be found was called after it the Hall-Sun also.
 
 ===Chinese===
-然而你不要以为，他们庄严的议事——那些决定何事当行、何事当止的族民大会（folk-motes）——是在那里举行的；因为这类议事会（他们称之为“廷”，Things）无论是家族的、中部马克的还是全族的，都各自在林中相应的廷场（Thing-steads）举行，远离开耕地与草场（我们的祖先此后长时期都沿用这风俗）；在这样的廷会上，家族、中部马克或全族的男子，无不一人一人亲身到场。这些场地，每一处都设有一个判决环（Doom-ring），人与人之间的纠纷，便由推选出来的邻人（即我们今日所称的陪审团）在环中断决；这样的邻人之判、这样的人民之声，从不在任何屋宇之内、任何屋顶之下宣示，甚至如前所述，也不在耕过的田亩或放牧的草场上宣示。这是我们祖先的风俗，多半是为了记念那尚无屋宇、尚无耕稼、尚无畜群，只有大地的表面与其上自由生长之物的年月。
+然而你不要以为，他们庄严的议事——那些决定何事当行、何事当止的族民大会（folk-motes）——是在那里举行的；因为这类议事会（他们称之为「廷」，Things）无论是家族的、中部马克的还是全族的，都各自在林中相应的廷场（Thing-steads）举行，远离开耕地与草场（我们的祖先此后长时期都沿用这风俗）；在这样的廷会上，家族、中部马克或全族的男子，无不一人一人亲身到场。这些场地，每一处都设有一个判决环（Doom-ring），人与人之间的纠纷，便由推选出来的邻人（即我们今日所称的陪审团）在环中断决；这样的邻人之判、这样的人民之声，从不在任何屋宇之内、任何屋顶之下宣示，甚至如前所述，也不在耕过的田亩或放牧的草场上宣示。这是我们祖先的风俗，多半是为了记念那尚无屋宇、尚无耕稼、尚无畜群，只有大地的表面与其上自由生长之物的年月。
 然而，在高台上空，有链子与滑轮系在屋顶高处的一根系梁上，垂下悬着一盏奇妙的灯，以玻璃制成；却不是当时当地族人所制的玻璃，而是一种如祖母绿一般清朗明净的碧色，通体饰着金色的图形与花结、奇异的走兽、一位屠龙的武士，还有冉冉升起于大地之上的太阳：没有任何故事说得出这灯从何而来，但全体马克人都奉它为古老而神圣之物，狼族受命在其中日夜点着一盏灯，永世不熄；他们从本族中指派一位少女执掌此职；这少女必须未嫁，因为凡居于那屋顶之下的已嫁妇人，都不可能是沃尔夫族女子，而必定出自沃尔夫族通婚的那些家族。
-这盏长明的灯，唤作“堂阳”（the Hall-Sun）；而司掌此灯的女子——须是能寻见的最美之人——也循灯之名，同样唤作“堂阳”。
+这盏长明的灯，唤作「堂阳」（the Hall-Sun）；而司掌此灯的女子——须是能寻见的最美之人——也循灯之名，同样唤作「堂阳」。
 
 ===Original===
 At the other end of the hall was the Woman’s-Chamber, and therein were the looms and other gear for the carding and spinning of wool and the weaving of cloth.
@@ -186,7 +186,7 @@ There sat the chiefs and elders on the dais, and round about stood the kindred i
 空中有一种声音，像一只土蜂贴着躺在草坡上的人耳边嗡嗡；又时而像挤奶时辰将近的午后，远处草场上一头母牛的哞鸣：但它总比前者更尖厉，比后者更沉厚；它时时变化，只是自初响之后，便不升高也不低降，因为黄昏无风。你一听便知：它虽然遥远，却是一种宏大而威严的声音；侧耳的人没有一个疑惑那是什么，人人都听得出，那是埃尔克族（the Elkings）大战号的号声——该族的大屋顶（the Roof）坐落在密尔克伍德水（Mirkwood-water）上游，与沃尔夫族（the Wolfings）的大屋顶紧相邻接。
 于是那些小群的人登时散了；所有自由人，加上许多奴隶，男男女女，都涌向大堂的男门（the Man’s-door），安静地、少言寡语地鱼贯流入堂中，仿佛人人都知道，到了时辰，自会把一切听得明白。
 堂内，在堂阳（the Hall-Sun）灯下，在织述着往古故事的壁毯之间，长老们与主要的战士坐在高台上；众人正中，是一个历了四十个寒冬的壮硕大汉，黑胡须微微染霜，眼睛大而灰。他面前的案上，横着沃尔夫族的大战号：那是用北方海鲸的长牙雕成的，上面刻满繁复的纹样，众纹之中处处是狼；黄金的号嘴与号缘，细工錾着花卉。它静候在那里，只等哪位信使口中的言语，把那随埃尔克族号声乘空而来的音讯一一道明。
-这位黑发首领名叫西奥多夫（Thiodolf），义为「民之狼」（Folk-wolf）；沃尔夫族的人推他最有智慧，手上功夫最精，心胆最壮。他身旁坐着那位人称堂阳的美人：她在众人眼前是他的养女；她同养育她的人一样，黑发灰眼，天底下再没有塑造得更美的女子了：她年纪尚轻，未满二十个寒冬。
+这位黑发首领名叫西奥多夫（Thiodolf），义为「族之狼」（Folk-wolf）；沃尔夫族的人推他最有智慧，手上功夫最精，心胆最壮。他身旁坐着那位人称堂阳的美人：她在众人眼前是他的养女；她同养育她的人一样，黑发灰眼，天底下再没有塑造得更美的女子了：她年纪尚轻，未满二十个寒冬。
 首领与长老们坐在高台上，四围站着亲族众人，与奴隶相杂；没有人说话，因为都在等候确凿的音讯：想进来的人全都进来之后，堂中静得那样彻底，连林缘夜莺的歌声在堂中都显得清亮高亢，甚至高窗边蝙蝠的细碎声响都听得见。于是，在人众的寂静与大地生灵的种种声响之间，又起了一种声音，引得众人都把眼睛转向门口：那是一个人跑在堂旁踩实了的、夏日晒干的地面上，*嗒嗒*作响的脚步：它在男门前停了一停，门开了，人群分开，给进来的人让路；那人急步走到高台上那张横贯大堂的长桌中央，站定喘息，伸出手里擎着一样东西——堂中暮色昏暗，并非人人看得清那是什么，但人人都知道。这人年纪轻，身轻体瘦，腰间只围一条亚麻短裤，脚上一双皮鞋。他站在那里攒足气力待言，西奥多夫便起身，把蜜酒斟进角杯，向新来的人递去，开口说话——却是合着韵、应着拍的：
 
 ===Original===
@@ -288,7 +288,7 @@ But the man put the horn from him with a hasty hand, and none said another word 
  
  我的脚是众民之足，自从那时节号令传布：
  
- 『哈特族（the Hartings）的精灵啊，你不得再留驻，
+ 『哈特族（the Hartings）的埃尔夫啊，你不得再留驻，
  
  在马克人（Markmen）的任何屋宇里，只能道出言语便上路，
  
@@ -463,11 +463,11 @@ Therewith he laughed out amid the wildwood, and his speech became song, and he s
 外面，月光如一川洪流漫铺在草地上，夜露正降于通宵最寒的时辰，泥土吐着芬芳：整座居所此刻都已入眠，再辨认不出任何生灵的声息，唯有远处草场传来一头失犊母牛的低鸣，又有一只白鸮绕着大屋顶（the Roof）的檐际翻飞，发出野性的啼声，恍若对业已沉寂的欢愉的嘲弄。
 西奥多夫转向树林，稳步穿过疏疏落落的榛树，由此走入山毛榉林的深处；那榉树的树干生得光滑银灰，高耸而密匝：他一路向前，如行熟径，其实并无路径，直到全部月光都被榉叶密织的顶盖吞没；然而纵使一片幽暗，人到了那里，仍不能不觉得头顶的翠盖是绿的。他不顾黑暗，继续前行，终见前方微光一现，愈近愈亮，直到他踏进一小片林中草地；草皮在那里重新生长，只是草质稀薄，因四周高树围得紧密，少有日光透到草上。此刻草地之上的天穹里已有一线光亮，却不全是月光；只是难以断言那光究竟是昨日的余忆，还是明日的先许，因为除天穹之冠顶外，从这里几乎望不见多少天空，皆因四周高树的树梢遮蔽。
 西奥多夫从山毛榉林铺满果壳的地面上跨出、踏上草地稀薄的草时，上方的天穹也好，四近的树木也罢，一概不看，双眼只直直望向草地正中的那个所在：这也无足为奇；因为那里的一方石椅上坐着一位绝色女子，衣饰晶光璀璨，她的长发铺在灰石之上，在月光下颜色淡得恰似八月的夜、镰刀未入垄之前的麦亩。她坐在那里，仿佛正等候着某个人；他也不驻足，不迟疑，径直走到她跟前，将她拥入怀中，吻她的唇、她的眼，她也回吻他；随后他在她身旁坐下。她眼中含着温存的眷顾，开口说道：
-“西奥多夫啊，你好生悍勇，竟全无惧色地拥我入怀、与我亲吻，仿佛你在草场上遇着的是一位埃尔克族（Elkings）的少女：而我，却是你亲族诸神（the Gods）之女，是一位择亡者（Chooser of the Slain）！是啊，而且是在大战前夜、你开赴喋血之阵的黎明将临之际！”
-“林阳（Wood-Sun）啊，”他说，“你是我年少时寻得的生命珍宝，是我如今须髯渐灰之际仍拥在怀中的生命之爱。我几时惧怕过你，林阳？我初见你那时可曾惧怕？那时我们立于榛树环绕的战场之上，我们两个活人立于死者之间。而我的剑染着仇敌之血，我的衣裳染着我自己的血；我因一日鏖战而困乏，因屡受重击而昏沉，自觉正缓缓晕入死亡。而你就立在我面前，生机充盈，唇边眼底俱带笑意；你的衣裳洁净鲜明，你的双手却沾着血污：于是你握住我那只血污疲惫的手，吻了我已呈灰白的唇，说道：‘随我来。’我挣扎着要随你去，却不能够；我的创伤太多太重。然而在那病痛与疲惫之间，我竟是欢欣的；因为我对自己说：这便是战士之死，它甜美无比。这作何解？人们曾这样议论我：他太年轻，不堪迎战仇敌；可难道我竟太年轻，不配一死么？”
+「西奥多夫啊，你好生悍勇，竟全无惧色地拥我入怀、与我亲吻，仿佛你在草场上遇着的是一位埃尔克族（Elkings）的少女：而我，却是你亲族诸神（the Gods）之女，是一位择亡者（Chooser of the Slain）！是啊，而且是在大战前夜、你开赴喋血之阵的黎明将临之际！」
+「林阳（Wood-Sun）啊，」他说，「你是我年少时寻得的生命珍宝，是我如今须髯渐灰之际仍拥在怀中的生命之爱。我几时惧怕过你，林阳？我初见你那时可曾惧怕？那时我们立于榛树环绕的战场之上，我们两个活人立于死者之间。而我的剑染着仇敌之血，我的衣裳染着我自己的血；我因一日鏖战而困乏，因屡受重击而昏沉，自觉正缓缓晕入死亡。而你就立在我面前，生机充盈，唇边眼底俱带笑意；你的衣裳洁净鲜明，你的双手却沾着血污：于是你握住我那只血污疲惫的手，吻了我已呈灰白的唇，说道：『随我来。』我挣扎着要随你去，却不能够；我的创伤太多太重。然而在那病痛与疲惫之间，我竟是欢欣的；因为我对自己说：这便是战士之死，它甜美无比。这作何解？人们曾这样议论我：他太年轻，不堪迎战仇敌；可难道我竟太年轻，不配一死么？」
 说罢，他在荒林之间放声大笑，言语化作歌吟，唱道：
 
-> “我们在榛树的环阵中戮力，饮尽了战阵之酒：
+> 「我们在榛树的环阵中戮力，饮尽了战阵之酒：
  
 
  自日轮高悬的时辰，直到她沉落的时刻：
@@ -524,7 +524,7 @@ Therewith he laughed out amid the wildwood, and his speech became song, and he s
  
 
  整个大地被雷霆惊骇，雷声正滚在我们交鸣的刀剑上方。
-> “这时一位王在我面前倒下，其余两人继续猛扑，
+> 「这时一位王在我面前倒下，其余两人继续猛扑，
  
 
 ===Original===
@@ -546,7 +546,7 @@ Therewith he laughed out amid the wildwood, and his speech became song, and he s
  
 
  血水与雨水交融，泥土因而芬芳。
-> “我在那战阵的束带间久久回旋腾挪，
+> 「我在那战阵的束带间久久回旋腾挪，
  
 
  当着那些熊罴般突进之敌：此时从灰暗的世界里奔涌而出
@@ -597,7 +597,7 @@ Therewith he laughed out amid the wildwood, and his speech became song, and he s
 
 ===Chinese===
  各自拄着剑柄，彼此对望。
-> “后来雨势渐收，云幕掀起一角，
+> 「后来雨势渐收，云幕掀起一角，
  
 
  正如锦绣的衾被间雪白的香肩微露，
@@ -634,7 +634,7 @@ Therewith he laughed out amid the wildwood, and his speech became song, and he s
  
 
  那日光在白昼将尽之前，短暂地重返人间。
-> “那匈奴人便在那里倾尽全心，把这出戏演到终场，
+> 「那匈奴人便在那里倾尽全心，把这出戏演到终场，
  
 
 ===Original===
@@ -659,7 +659,7 @@ Therewith he laughed out amid the wildwood, and his speech became song, and he s
  而你在那里。那是怎样的光景，择亡者啊，
  
 
- 我可曾死在你怀中，其后又被你的唇吻唤醒？”
+ 我可曾死在你怀中，其后又被你的唇吻唤醒？」
 
 ===Original===
 Ere the last sound of his voice was done she turned and kissed him; and then she said; “Never hadst thou a fear and thine heart is full of hardihood.”
@@ -672,10 +672,10 @@ Then he said:
  
 
 ===Chinese===
-他话音未绝，她已转身吻了他；随后说道：“你从不曾有过畏惧，你的心中满是悍勇。”
+他话音未绝，她已转身吻了他；随后说道：「你从不曾有过畏惧，你的心中满是悍勇。」
 于是他说道：
 
-> “正是这悍勇的心，爱人啊，使我存活至今，
+> 「正是这悍勇的心，爱人啊，使我存活至今，
  
 
  一如园中的韭葱，得雨水与日光而滋荣，
@@ -729,7 +729,7 @@ Then he said:
  当我想到众人的赞颂；而这一切欢愉，我得之于
  
 
- 我心中所号令的功业，与那功业中蕴藏的希望。”
+ 我心中所号令的功业，与那功业中蕴藏的希望。」
 
 ===Original===
 “Yea,” she said, “but day runneth ever on the heels of day, and there are many and many days; and betwixt them do they carry eld.”
@@ -746,11 +746,11 @@ But she said:
  
 
 ===Chinese===
-“是啊，”她说，“然而日子永远紧跟在日子脚后，日子多而又多；它们彼此相递的，却是衰老。”
-“可你并不比往昔岁月更见苍老，”他说。“莫非当真如此，诸神之女啊——你从未被生下，而是先于群山的铸就、先于万物的开端便已存在？”
+「是啊，」她说，「然而日子永远紧跟在日子脚后，日子多而又多；它们彼此相递的，却是衰老。」
+「可你并不比往昔岁月更见苍老，」他说。「莫非当真如此，诸神之女啊——你从未被生下，而是先于群山的铸就、先于万物的开端便已存在？」
 但她说道：
 
-> “不，不；我有开端，我曾降生；尽管或许
+> 「不，不；我有开端，我曾降生；尽管或许
  
 
  我并非在尘世的丘峦之上，自神裔的种子萌发而出。
@@ -804,7 +804,7 @@ But he laughed and said:
 
 他却笑着说道：
 
-> “她栖身于哪一方土地？她是在近旁还是在远方？
+> 「她栖身于哪一方土地？她是在近旁还是在远方？
  
 
 ===Original===
@@ -825,7 +825,7 @@ But sadly she sang in answer:
  那时我若不能在沙场武士群中将她斩中，
  
 
- 用我列祖传下的苍白之刃，她可担得起我盾牌的一撞？”
+ 用我列祖传下的苍白之刃，她可担得起我盾牌的一撞？」
 
 她却哀然作歌回答：
 
@@ -843,7 +843,7 @@ But sadly she sang in answer:
  
 
 ===Chinese===
-> “命运栖身于诸多处所，昼不得眠，夜不得眠：
+> 「命运栖身于诸多处所，昼不得眠，夜不得眠：
  
 
  她亲吻杯盏的边沿，她擎着入洞房的烛光，
@@ -929,7 +929,7 @@ But sadly she sang in answer:
  再不然——你于今生可觉幸福，还是渴慕一死，
  
 
- 在你盛年之花中，当你的荣光与渴念正开向高处？”
+ 在你盛年之花中，当你的荣光与渴念正开向高处？」
 
 ===Original===
 But Thiodolf answered her:
@@ -946,7 +946,7 @@ But Thiodolf answered her:
 ===Chinese===
 西奥多夫回答她说：
 
-> “我一直这样想，且久已这样想：这是我的第二次生命，
+> 「我一直这样想，且久已这样想：这是我的第二次生命，
  
 
  我的头一次生命，早已随我受创而凋尽，就在你来到争战之环的那日。
@@ -1103,7 +1103,7 @@ But she answered, and her face grew darker withal:
  你我两个并肩坐在这里，皆身披神辉，
  
 
- 我们两个同属沃尔夫族血胤，彼此相悦。”
+ 我们两个同属沃尔夫族血胤，彼此相悦。」
 
 她回答时，面容也随之黯沉了下来：
 
@@ -1121,7 +1121,7 @@ But she answered, and her face grew darker withal:
  
 
 ===Chinese===
-> “威武而欢愉的人啊，你当真出于沃尔夫族血脉？
+> 「威武而欢愉的人啊，你当真出于沃尔夫族血脉？
  
 
  我们俩的结合并非恶行，其中也不藏祸殃。
@@ -1146,7 +1146,7 @@ But she answered, and her face grew darker withal:
  Thou shalt die one day. So hearken, to help me at my need.”
 
 ===Chinese===
- 你这为神裔增色的人，你的名声将历久不磨：
+ 你这为神族增色的人，你的名声将历久不磨：
  
 
  然而你那令人生畏的名字，恰似梦中一幅画像。
@@ -1155,7 +1155,7 @@ But she answered, and her face grew darker withal:
  你自异族而来，只为使我们两个真正合而为一。
  
 
- 你终有一死。所以听着吧，来解我的困厄。”
+ 你终有一死。所以听着吧，来解我的困厄。」
 
 ===Original===
 His face grew troubled and he said: “What is this word that I am no chief of the Wolfings?”
@@ -1172,14 +1172,14 @@ Then she spake, and again her words fell into rhyme:
  
 
 ===Chinese===
-他面现忧色，说道：“这是什么话，说我不是沃尔夫族的首领？”
-“并非如此，”她说，“而是比他们更尊贵。你且看看我们的女儿堂阳的容貌，你我的女儿：她可有半分像我？”
-他笑了：“有，她那般美貌像你，但也仅止于此。说我寄居在异族之中，而这族竟不自知——这话实在难解。你从前为何不曾告诉我？”
-她说：“先前不必告诉你，因为你的日头正在升腾；如今它却西斜了。我再一次要你细听，依我的话行事，哪怕它于你艰难。”
-他答道：“我必尽力依你；你也当如此看待此事：我热爱生命，却不畏死亡。”
+他面现忧色，说道：「这是什么话，说我不是沃尔夫族的首领？」
+「并非如此，」她说，「而是比他们更尊贵。你且看看我们的女儿堂阳的容貌，你我的女儿：她可有半分像我？」
+他笑了：「有，她那般美貌像你，但也仅止于此。说我寄居在异族之中，而这族竟不自知——这话实在难解。你从前为何不曾告诉我？」
+她说：「先前不必告诉你，因为你的日头正在升腾；如今它却西斜了。我再一次要你细听，依我的话行事，哪怕它于你艰难。」
+他答道：「我必尽力依你；你也当如此看待此事：我热爱生命，却不畏死亡。」
 于是她开口，话语又落成了韵：
 
-> “四十场战阵你已身经，败绩却不过四场；
+> 「四十场战阵你已身经，败绩却不过四场；
  
 
  我在旁观战，满心欢喜；而岁月愈深，
@@ -1207,7 +1207,7 @@ Then she spake, and again her words fell into rhyme:
  去迎一个你们不识的族类，一个奇观，一个旷世之敌，
  
 
- 我恐怕你的荣光凋损，我看见你僵卧于地。”
+ 我恐怕你的荣光凋损，我看见你僵卧于地。」
 
 ===Original===
 Then he brake in: “Herein is little shame to be worsted by the might of the mightiest: if this so mighty folk sheareth a limb off the tree of my fame, yet shall it wax again.”
@@ -1220,10 +1220,10 @@ But she sang:
  
 
 ===Chinese===
-他插话道：“败于至强者的伟力，算不得多少耻辱：这族类纵然如此强横，即便从我名声之树上折下一枝，那树也终会重新繁茂。”
+他插话道：「败于至强者的伟力，算不得多少耻辱：这族类纵然如此强横，即便从我名声之树上折下一枝，那树也终会重新繁茂。」
 但她唱道：
 
-> “四十场战阵你已身经，而除我之外，还有谁
+> 「四十场战阵你已身经，而除我之外，还有谁
  
 
  在你身旁看过风中翻卷的旌旗，见过白杨杆的长矛纷飞？
@@ -1381,7 +1381,7 @@ But she sang:
  我为沃尔夫族的战事哀恸，我从中被生生剥离，
  
 
- 还有那深谙兵机者无果之死，与悍勇之心的命数！”
+ 还有那深谙兵机者无果之死，与悍勇之心的命数！」
 
 ===Original===
 Then he answered, and his eyes grew kind as he looked on her:
@@ -1400,7 +1400,7 @@ Then he answered, and his eyes grew kind as he looked on her:
 ===Chinese===
 于是他作答，他望着她，眼中透出温存：
 
-> “为你美好的爱，我感谢你，也为你忠信的话语，朋友啊！
+> 「为你美好的爱，我感谢你，也为你忠信的话语，朋友啊！
  
 
  可这事又怎会有别的结局——你我这双方，终究要在尽头相遇，
@@ -1409,7 +1409,7 @@ Then he answered, and his eyes grew kind as he looked on her:
  这强大族类之神，与马克人（the Markmen）及其亲族？
  
 
- 看哪，这便是尘世的劫数，我们于此还能何为？”
+ 看哪，这便是尘世的劫数，我们于此还能何为？」
 
 ===Original===
 Then mirth came into her face again as she said:
@@ -1428,9 +1428,9 @@ Then mirth came into her face again as she said:
 
 ===Chinese===
 这时她脸上又有了欢色，说道：
-“劫数未应验之前，谁能识得劫数、知她究竟是什么？爱你，并尽我所能为你经营功业，久已是我的劫数；如今我也不会弃之而去。”她唱道：
+「劫数未应验之前，谁能识得劫数、知她究竟是什么？爱你，并尽我所能为你经营功业，久已是我的劫数；如今我也不会弃之而去。」她唱道：
 
-> “城邦的剑锋利至极，他们的矛狠辣无情，
+> 「城邦的剑锋利至极，他们的矛狠辣无情，
  
 
  但你临阵的胸膛，爱人啊，自有锻炉所出之器为壁。
@@ -1439,7 +1439,7 @@ Then mirth came into her face again as she said:
  如今短兵相接之时，你惯常如何处置头盔与锁子铠（hauberk）？
  
 
- 你要像奴隶与田舍汉那般轻装赴阵，还是身裹君王的战袍？”
+ 你要像奴隶与田舍汉那般轻装赴阵，还是身裹君王的战袍？」
 
 ===Original===
 He started, and his face reddened as he answered:
@@ -1459,7 +1459,7 @@ He started, and his face reddened as he answered:
 ===Chinese===
 他蓦地一震，答话时面红了：
 
-> “林阳啊，你深知我们的战事，与我们行事的路数：
+> 「林阳啊，你深知我们的战事，与我们行事的路数：
  
 
  开战之初，我们常戴上头盔、披上锁子铠；
@@ -1493,7 +1493,7 @@ He started, and his face reddened as he answered:
  倒不如凭他的创痕，把他从田舍汉与奴隶中认出：
  
 
- 因为人所能做的都已做尽，那便是男儿倒下的时辰。”
+ 因为人所能做的都已做尽，那便是男儿倒下的时辰。」
 
 ===Original===
 She yet smiled as she said in answer:
@@ -1510,7 +1510,7 @@ She yet smiled as she said in answer:
 ===Chinese===
 她仍带着笑，作答道：
 
-> “族之狼（Folk-wolf）啊，留意听着；你的生命何时方会耗尽，
+> 「族之狼（Folk-wolf）啊，留意听着；你的生命何时方会耗尽，
  
 
  你所栖身的族众，又何时才会对你的死甘心满意？
@@ -1563,7 +1563,7 @@ And she kissed him in very deed, and made much of him, and fawned on him, and la
  愿你从南方的战地，完好无伤地归来，
  
 
- 与我同坐在山毛榉林中，吻我的眼，吻我的唇。”
+ 与我同坐在山毛榉林中，吻我的眼，吻我的唇。」
 
 她果真吻了他，百般爱抚，偎依温存，把手贴上他的胸膛；他对她也柔婉欢洽，但末了他笑着说道：
 
@@ -1581,7 +1581,7 @@ And she kissed him in very deed, and made much of him, and fawned on him, and la
  
 
 ===Chinese===
-> “神之女啊，你已活得长久，见过万般世事，
+> 「神之女啊，你已活得长久，见过万般世事，
  
 
  也常见人们为那本可成而未成之功而悲叹；
@@ -1634,11 +1634,11 @@ Then she laughed in her turn, and loudly; but so sweetly that the sound of her v
  铁锤敲打之余、在烈火奴役中留存的那点伟力，
  
 
- 又怎能将那倾覆众族之物，从命数已定的武士身边引开？”
+ 又怎能将那倾覆众族之物，从命数已定的武士身边引开？」
 
 这一回轮到她朗声而笑；她笑得那样甜美，那声音竟与一只新醒的林鸫最初的啼啭交融在一处——那鸟儿栖在林中草地边上的一枝花楸梢头。她说道：
 
-> “是啊，我这神之女，一丝一毫也说不出
+> 「是啊，我这神之女，一丝一毫也说不出
  
 
 ===Original===
@@ -1666,10 +1666,10 @@ Then she laughed in her turn, and loudly; but so sweetly that the sound of her v
  但其中有一事我告诉你：它守得坚牢，
  
 
- 护住它包裹的身躯之命，只要它是神裔的馈赠。
+ 护住它包裹的身躯之命，只要它是神族的馈赠。
  
 
- 看哪，这便是命运的孪侣，是我给你的赠礼。”
+ 看哪，这便是命运的孪侣，是我给你的赠礼。」
 
 ===Original===
 Then she leaned down from the stone whereon they sat, and her hand was in the dewy grass for a little, and then it lifted up a dark grey rippling coat of rings; and she straightened herself in the seat again, and laid that hauberk on the knees of Thiodolf, and he put his hand to it, and turned it about, while he pondered long: then at last he said:
@@ -1688,7 +1688,7 @@ Then she leaned down from the stone whereon they sat, and her hand was in the de
 ===Chinese===
 于是她从两人共坐的石头上俯下身去，手在带露的草间停留了片刻，随即提起一件深灰色的、波纹漾动的锁子铠；她在座上重新坐直，把那锁子铠放在西奥多夫的膝上。他伸手按住它，翻来覆去，久久沉吟：终于他说道：
 
-> “这件争战的守卫者身上，栖着什么凶物，
+> 「这件争战的守卫者身上，栖着什么凶物，
  
 
  这座屯守我生命的堡砦，这藏我性命的宝库？
@@ -1697,7 +1697,7 @@ Then she leaned down from the stone whereon they sat, and her hand was in the de
  因为这是矮人（dwarfs）的手笔，他们绝非尘世的良善亲族；
  
 
- 我们全都畏惧矮人一族，畏惧他们的怒与哀，也畏惧他们的欢。”
+ 我们全都畏惧矮人一族，畏惧他们的怒与哀，也畏惧他们的欢。」
 
 ===Original===
 She cast her arms about him and fondled him, and her voice grew sweeter than the voice of any mortal thing as she answered:
@@ -1714,7 +1714,7 @@ She cast her arms about him and fondled him, and her voice grew sweeter than the
 ===Chinese===
 她张开双臂拥住他，爱抚他；她回答时，声音变得比世间凡有血肉之物的声音都更甜美：
 
-> “锁子铠之中并无凶险，于你无伤，于我也无伤，爱人啊；
+> 「锁子铠之中并无凶险，于你无伤，于我也无伤，爱人啊；
  
 
  里面没有离散的悲恸，没有孤寂的苦楚。
@@ -1746,7 +1746,7 @@ She cast her arms about him and fondled him, and her voice grew sweeter than the
  荒林的猎人便不会在夜色交替之际，
  
 
- 望见我立在你坟上的形影，清晨也寻不见我的泪，
+ 望见我立在你坟上的形影，也寻不见我清晨的泪，
  
 
 ===Original===
@@ -1763,7 +1763,7 @@ She cast her arms about him and fondled him, and her voice grew sweeter than the
  
 
 ===Chinese===
- 不与晨露交融；我的身躯也不会随晚风，
+ 与晨露交融在一处；我的身躯也不会随晚风，
  
 
  掠过那在草场上彷徨的牧人，
@@ -1808,7 +1808,7 @@ And still she clung about him, while he spake no word of yea or nay: but at the 
 So they abode together in that wood-lawn till the twilight was long gone, and the sun arisen for some while. And when Thiodolf stepped out of the beechwood into the broad sunshine dappled with the shadow of the leaves of the hazels moving gently in the fresh morning air, he was covered from the neck to the knee by a hauberk of rings dark and grey and gleaming, fashioned by the dwarfs of ancient days.
 
 ===Chinese===
- 压上沃尔夫族古老的家族，免得我的死遮蔽它的天光。”
+ 压上沃尔夫族古老的家族，免得我的死遮蔽它的天光。」
 
 她仍这样偎抱缠绵，而他一言不发，不肯置可否：但到最后，他任由自己整个滑入她的怀抱，那件矮人锻成的锁子铠从他膝上滑落，躺在草地上。
 他们就这样在那片林中草地里相守，直到暮色散尽已久、日头升起多时。当西奥多夫步出山毛榉林、踏入宽阔的阳光——榛树的叶影在清新的晨风里轻轻摇曳，把阳光点染得斑驳陆离——他的身躯自颈至膝，已覆着一副深灰而幽光闪烁的锁子铠，那是太古之日的矮人所锻。
@@ -2158,7 +2158,7 @@ Then a smile came into the eyes of the old woman and she said.
 
  许身于田畴栏圈之世以前的沃尔夫族列祖。」
 
-这时老妇人眼中浮起一丝笑意，她说道。
+这时老妇人眼中浮起一丝笑意，她说道：
 
 > 「你的母亲该何等欢喜——为你的尊荣与你的价值，
  
@@ -2212,7 +2212,7 @@ Spake the carline.
 
  又给了我一位荣耀的乳养之父，全族血胤中最优秀的人。」
 
-老妪道。
+老妪道：
 
 > 「是啊，这故事我曾听闻，只是其中一节我难以置信：
  
@@ -2344,7 +2344,7 @@ Then answered the Hall-Sun.
 Spake the carline and her face was soft and kind:
 
 ===Chinese===
-堂阳遂答。
+堂阳遂答：
 
 > 「正是；我记得起的，便是这最初的一段记忆：
  
@@ -2379,7 +2379,7 @@ Spake the carline and her face was soft and kind:
  合拢她的双颚，任她呜咽着淌下口涎，
  
 
- 那是出于她对我所爱之人的爱；我从不把她当作可怖之物。
+ 那是出于对我这份喜爱的眷恋；我从不把她当作可怖之物。
  
 
  她坐在那里仿佛在守望，头顶上一只蓝翅的松鸦
@@ -2628,7 +2628,7 @@ Then said the Hall-Sun:
  臂上还擎着一面打造精美的战盾，
  
 
- 盾上以赤金铸成了林狼的形像。
+ 盾上以赤金铸成了林狼的形象。
  
 
  我便向那光辉灿烂的人伸出小小的手臂，
@@ -2640,7 +2640,7 @@ Then said the Hall-Sun:
  又转向他的同伴们，露出愉快欢乐的笑容；
  
 
- 他们在我国周高声呼喊，抽出锃亮的刀剑，
+ 他们在我的四周高声呼喊，抽出锃亮的刀剑，
  
 
  敲响他们的圆盾；可他们呼喊庆祝的言语，
@@ -3331,7 +3331,7 @@ Then again she stayed her speech with weeping and sobbing, but after a while was
 
  你们的战斗换不来安宁，你们的辛劳换不来增益。」
 
-随后她静默了一阵，眼泪止住了；但不多时她的双眼再度睁开，她提起嗓音，高声呼喊﻿——
+随后她静默了一阵，眼泪止住了；但不多时她的双眼再度睁开，她提起嗓音，高声呼喊——
 
 > 「我看见了，我看见了！神族（the Godfolk）啊，从远处看吧，
  
@@ -3362,7 +3362,7 @@ Then again she stayed her speech with weeping and sobbing, but after a while was
 
  自从建造者怀着爱与欢悦把它建成！」
 
-随后她又因哭泣呜咽而停住了言语，但过了一阵重归平静，然后她抬起右手，指着那屋顶说道。
+随后她又因哭泣呜咽而停住了言语，但过了一阵重归平静，然后她抬起右手，指着那屋顶说道：
 
 > 「我看见那些纵火者，他们戴着铁盔，
  
@@ -3420,7 +3420,7 @@ Gallant and glorious was their array now, as they marched along with their banne
 So were the men of the three kindreds somewhat mingled together on the way. The Wolfings were the tallest and the biggest made; but of those dark-haired men aforesaid, were there fewest amongst the Beamings, and most among the Elkings, as though they had drawn to them more men of alien blood during their wanderings aforesaid. So they talked together and made each other good cheer, as is the wont of companions in arms on the eve of battle; and the talk ran, as may be deemed, on that journey and what was likely to come of it: and spake an Elking warrior to a Wolfing by whom he rode:
 
 ===Chinese===
-终日之间，凡立在沃尔夫族（the Wolfings）言语丘（the Speech-Hill）上的人，都望得见披甲的战士沿着密尔克伍德水两岸，川流不息地行进；下部马克赶来殿后的队伍正竭力奔驰，因为他们不愿在会合之地误了约期。这些人是称作拉克斯族（Laxings）的一支亲族，旗帜上绘着一尾鲑鱼；他们人数不多，因为跻身马克人（the Markmen）的家族之列，还是近年的事。他们的旗车由白马拉曳，迅捷而雄健；他们的队伍算不上壮大，随行的奴隶寥寥无几，而自由人和奴隶一概乘马；于是他们赶着旗车匆匆驰过，几辆辎大车在后头尽力跟随。
+终日之间，凡立在沃尔夫族（the Wolfings）言语丘（the Speech-Hill）上的人，都望得见披甲的战士沿着密尔克伍德水两岸，川流不息地行进；下部马克赶来殿后的队伍正竭力奔驰，因为他们不愿在会合之地误了约期。这些人是称作拉克斯族（Laxings）的一支亲族，旗帜上绘着一尾鲑鱼；他们人数不多，因为跻身马克人（the Markmen）的家族之列，还是近年的事。他们的旗车由白马拉曳，迅捷而雄健；他们的队伍算不上壮大，随行的奴隶寥寥无几，而自由人和奴隶一概乘马；于是他们赶着旗车匆匆驰过，几辆辎重大车在后头尽力跟随。
 故事如今讲到沃尔夫族与比明族（the Beamings）的武装战士：他们不久便赶上了埃尔克族（the Elkings）的大队；那队人马行进得颇为从容，故而沃尔夫族得以追上他们。埃尔克族是一支极其兴盛的亲族，人数为全中部马克之最，此时又与沃尔夫族结着姻亲之谊。但家族里的老者还记得，他们曾听祖辈和寿高之人讲过：昔年埃尔克家族原是沃尔夫族中人出外建立的；在马克初辟的日子里，他们游徙离乡，在外生息了许多代人；末了又重回马克，在中部马克一处地方安顿下来——那里当时只余一族名叫蒂林族（Thyrings）的孑遗，他们从前何等强盛，却在当年一场大瘟疫中几乎死绝。于是这两家——游归的浪子与诸神疫疠撇下的孑遗——合为一家，合族之后日益繁衍兴旺，又与沃尔夫族互通婚嫁，终成一支极其兴盛的家族。
 此刻他们一路行来，军容鲜华壮丽，麋鹿（the Elk）大旗在前引路，拉旗车的正是这种本兽——为着拉车之用，经许多世代驯养而成；它们比荒林中的同类更肥硕光润，伟力却有所不及。
 于是三族的战士在路上渐渐混杂同行。沃尔夫族人生得最高大魁伟；至于前文所说的那些黑发之人，比明族中为数最少，埃尔克族中最多，仿佛在他们前述的游徙岁月里，更多异血统的人丁归附到了他们那里。于是他们彼此攀谈，互相壮气，一如武伴们在战前夜的习惯；谈话的内容，可想而知，尽在那次征程和征程可能引出的结局：一个埃尔克族武士对他并辔而行的一个沃尔夫族人开口说道：
@@ -3434,12 +3434,12 @@ Therewith a man of the Beamings, who was riding on the other side of the Elking,
 “Yea,” said the Elking, “Hearken how it is told in the South-Welsh Lay:
 
 ===Chinese===
-“沃尔夫凯特尔（Wolfkettle）啊，堂阳可曾对交战之日有过什么先见？”
-“没有，”那人答道，“她点燃诀别之焰的时候，嘱咐我们还要回来，还说起我们归还的日子；但依我想，那不过像你我会谈论的话头，忖度着事情大概会怎样。我们是一支由骁勇之士组成的大军，而这些威尔士人2也一样骁勇；据传闻所说，他们比匈奴人体格更魁伟，部勒之严整，更是从未有过的族类。这样，我们若把他们打翻，自然回得来；他们若把我们打翻，我们的余众也会在他们面前且战且退，直退到我们的家园；因为料想他们决不至于突入我们的后路、截断我们——我们两翼有荒林的密丛掩护着呢。”
-“这话不假，”埃尔克族人说，“至于这族人的强大和他们的风习，你们可以从我们家族至今还在唱、你们在马克各地也早已听遍的那些歌谣里，听出些端倪；因为歌里讲的正是这个族类，串成一篇叙事歌谣，名叫《南威尔士谣》（the South-Welsh Lay）。谣里讲的是：昔年我们与一支威尔士人结伴同盟的时候，曾与这族人相遇，那支威尔士人的风习与我们自己的相仿——那时我们埃尔克族还只是个弱小族群。于是我们随着这支坎姆里人（Kymry）出征，与城邦之民对阵，时而打翻他们，时而被他们打翻，末了在一场大战中被杀得大败，败得那样惨，鲜红的血涨过了大车的车轮，城邦之人杀得手脚发软，像人们在盛夏燥热的午后、草茬又干又厚之时，在草场上比赛割草那样；他们站在那里，呆望着横尸遍地的战场，不知自己身在人间还是地狱——那一仗打得何等酷烈。”
+「沃尔夫凯特尔（Wolfkettle）啊，堂阳可曾对交战之日有过什么先见？」
+「没有，」那人答道，「她点燃诀别之焰的时候，嘱咐我们还要回来，还说起我们归还的日子；但依我想，那不过像你我会谈论的话头，忖度着事情大概会怎样。我们是一支由骁勇之士组成的大军，而这些威尔士人2也一样骁勇；据传闻所说，他们比匈奴人体格更魁伟，部勒之严整，更是从未有过的族类。这样，我们若把他们打翻，自然回得来；他们若把我们打翻，我们的余众也会在他们面前且战且退，直退到我们的家园；因为料想他们决不至于突入我们的后路、截断我们——我们两翼有荒林的密丛掩护着呢。」
+「这话不假，」埃尔克族人说，「至于这族人的强大和他们的风习，你们可以从我们家族至今还在唱、你们在马克各地也早已听遍的那些歌谣里，听出些端倪；因为歌里讲的正是这个族类，串成一篇叙事歌谣，名叫《南威尔士谣》（the South-Welsh Lay）。谣里讲的是：昔年我们与一支威尔士人结伴同盟的时候，曾与这族人相遇，那支威尔士人的风习与我们自己的相仿——那时我们埃尔克族还只是个弱小族群。于是我们随着这支坎姆里人（Kymry）出征，与城邦之民对阵，时而打翻他们，时而被他们打翻，末了在一场大战中被杀得大败，败得那样惨，鲜红的血涨过了大车的车轮，城邦之人杀得手脚发软，像人们在盛夏燥热的午后、草茬又干又厚之时，在草场上比赛割草那样；他们站在那里，呆望着横尸遍地的战场，不知自己身在人间还是地狱——那一仗打得何等酷烈。」
 这时，一个骑在埃尔克族人道旁另一侧的比明族人，探身越过马颈，说道：
-“是啊，朋友。可你们和你们的伙伴攻取南方威尔士人大城、还在城中住了许久的那段故事，难道就没有一番讲法么？”
-“有啊，”埃尔克族人说，“且听《南威尔士谣》里怎样讲：
+「是啊，朋友。可你们和你们的伙伴攻取南方威尔士人大城、还在城中住了许久的那段故事，难道就没有一番讲法么？」
+「有啊，」埃尔克族人说，「且听《南威尔士谣》里怎样讲：
 
 ===Original===
 > “ ‘Have ye not heard
@@ -3467,7 +3467,7 @@ Therewith a man of the Beamings, who was riding on the other side of the Elking,
  
 
 ===Chinese===
-> “可曾听闻
+> 「可曾听闻
  
 
  劫数（Weird）的行藏？
@@ -3526,7 +3526,7 @@ Therewith a man of the Beamings, who was riding on the other side of the Elking,
  他们卧于盾下，在高接云天的屋宇深巷，
  
 
- 那些佩环的健儿，留在那里赴死。”
+ 那些佩环的健儿，留在那里赴死。」
  
 
 ===Original===
@@ -3544,8 +3544,8 @@ Therewith a man of the Beamings, who was riding on the other side of the Elking,
  
 
 ===Chinese===
-“谣中说，无人抵得住哥特人和他们的伙伴，除了那些强悍得足以在阵前倒下的人；其余的人，男女皆然，都在我们和坎姆里人面前逃散了，把他们的城留下给我们居住。谣中这样唱道：
-> “黄金的闪耀，
+「谣中说，无人抵得住哥特人和他们的伙伴，除了那些强悍得足以在阵前倒下的人；其余的人，男女皆然，都在我们和坎姆里人面前逃散了，把他们的城留下给我们居住。谣中这样唱道：
+> 「黄金的闪耀，
  
 
  映入众人眼帘；
@@ -3618,7 +3618,7 @@ Therewith a man of the Beamings, who was riding on the other side of the Elking,
  那亲爱的大厅，被当地之人抛却任其凋亡，
  
 
- 留给哥特人，凭获利之手以黄金珍藏。”
+ 留给哥特人，凭获利之手以黄金珍藏。」
  
 
 ===Original===
@@ -3629,11 +3629,11 @@ Said the Elking:
 “As to their many cities and the wealth of them, that is sooth; but as to each city being the habitation of each kindred, it is otherwise: for rather it may be said of them that they have forgotten kindred, and have none, nor do they heed whom they wed, and great is the confusion amongst them. And mighty men among them ordain where they shall dwell, and what shall be their meat, and how long they shall labour after they are weary, and in all wise what manner of life shall be amongst them; and though they be called free men who suffer this, yet may no house or kindred gainsay this rule and order. In sooth they are a people mighty, but unhappy.”
 
 ===Chinese===
-“你们听见了么，歌谣里唱的是那座大厅比人更有胆气——人从它那里逃走了，把一切撇给旧日的我们这一伙去处置？”
+「你们听见了么，歌谣里唱的是那座大厅比人更有胆气——人从它那里逃走了，把一切撇给旧日的我们这一伙去处置？」
 那沃尔夫族人说：
-“从前怎样，将来也会怎样。这一程我们也许会走得很远，至少能亲眼看上一处南方的城郭（garth）——就是他们唤作‘城市’的那些地方。我听人说过，他们的城市不止一座；他们的族类又庞大得很，每一族都住在一座城郭里，城中满是巍峨大宅，四围环着石与灰浆垒成的墙；还说每一座这样的城郭里，都堆着数说不尽的财货。这一切，为什么就不该归于马克人和他们的骁勇呢？”
+「从前怎样，将来也会怎样。这一程我们也许会走得很远，至少能亲眼看上一处南方的城郭（garth）——就是他们唤作『城市』的那些地方。我听人说过，他们的城市不止一座；他们的族类又庞大得很，每一族都住在一座城郭里，城中满是巍峨大宅，四围环着石与灰浆垒成的墙；还说每一座这样的城郭里，都堆着数说不尽的财货。这一切，为什么就不该归于马克人和他们的骁勇呢？」
 埃尔克族人说：
-“说到他们城池之多、财货之富，那是真的；至于说每一座城是一族的居所，却不是这么回事：倒不如说，他们已经把亲族忘掉了，根本没有亲族，嫁娶也全不讲究，其间的混乱真是大得很。他们中间的豪强给他们定下住在哪里、吃什么、累乏了之后还得劳作多久，还事事定下他们中间该过怎样的生活；忍受这一切的人虽然号称自由人，却没有任何家族或亲族能否抗得了这种规矩法度。实在说，他们是一个强大的族类，却也是一个不幸的族类。”
+「说到他们城池之多、财货之富，那是真的；至于说每一座城是一族的居所，却不是这么回事：倒不如说，他们已经把亲族忘掉了，根本没有亲族，嫁娶也全不讲究，其间的混乱真是大得很。他们中间的豪强给他们定下住在哪里、吃什么、累乏了之后还得劳作多久，还事事定下他们中间该过怎样的生活；忍受这一切的人虽然号称自由人，却没有任何家族或亲族能否抗得了这种规矩法度。实在说，他们是一个强大的族类，却也是一个不幸的族类。」
 
 ===Original===
 Said Wolfkettle:
@@ -3642,8 +3642,8 @@ Said Wolfkettle:
 
 ===Chinese===
 沃尔夫凯特尔说：
-“希亚兰迪（Hiarandi）啊，你这些都是从古老的叙事谣里学来的么？那些谣里有几篇我也识得，虽不全识，里面却没见到这一类话。莫非你们家族里新出了一位歌人，记性胜过先前所有的先辈？若真如此，我要尽早请他到沃尔夫族的大屋顶来；我们正缺新故事呢。”
-“不是，”希亚兰迪说，“我告诉你的这些，不是往日的故事，而是今日的故事。曾有一个人从荒林里来到我们这里，向我们乞和，我们给了他；他说自己属于盖尔人（the Gael）的一族，说他那一族与这些威尔士人打过一场大战——他把他们唤作罗马人（the Romans）；他在那场战事里被俘，被当作奴隶卖进他们的一座城郭；虽说他卖进的不是他们的都城，他却在那里领教了他们的风习：那真是惨痛的一课！他在他们中间日子过得苦极了，因为他们的奴隶还不及拉车的牲口受的待遇好——他们打仗掳的人实在太多；因为他们是个强大的族类；这些奴隶，加上前述那些不幸的自由人，包办了一切耕种放牧、一切工匠的活计：压在他们头上的，是那些被称作主人和领主的人，这些人事事不做，连自己的锋刃兵器都不亲手锻一锻，只在自家的宅子里和宅子外消磨岁月，躺着晒太阳，或者偎着大堂的炉灰，像一群堕了种性的恶犬。
+「希亚兰迪（Hiarandi）啊，你这些都是从古老的叙事谣里学来的么？那些谣里有几篇我也识得，虽不全识，里面却没见到这一类话。莫非你们家族里新出了一位歌人，记性胜过先前所有的先辈？若真如此，我要尽早请他到沃尔夫族的大屋顶来；我们正缺新故事呢。」
+「不是，」希亚兰迪说，「我告诉你的这些，不是往日的故事，而是今日的故事。曾有一个人从荒林里来到我们这里，向我们乞和，我们给了他；他说自己属于盖尔人（the Gael）的一族，说他那一族与这些威尔士人打过一场大战——他把他们唤作罗马人（the Romans）；他在那场战事里被俘，被当作奴隶卖进他们的一座城郭；虽说他卖进的不是他们的都城，他却在那里领教了他们的风习：那真是惨痛的一课！他在他们中间日子过得苦极了，因为他们的奴隶还不及拉车的牲口受的待遇好——他们打仗掳的人实在太多；因为他们是个强大的族类；这些奴隶，加上前述那些不幸的自由人，包办了一切耕种放牧、一切工匠的活计：压在他们头上的，是那些被称作主人和领主的人，这些人事事不做，连自己的锋刃兵器都不亲手锻一锻，只在自家的宅子里和宅子外消磨岁月，躺着晒太阳，或者偎着大堂的炉灰，像一群堕了种性的恶犬。
 
 ===Original===
 “So this man made a shift to flee away from out of that garth, since it was not far from the great river; and being a valiant man, and young and mighty of body, he escaped all perils and came to us through the Mirkwood. But we saw that he was no liar, and had been very evilly handled, for upon his body was the mark of many a stripe, and of the shackles that had been soldered on to his limbs; also it was more than one of these accursed people whom he had slain when he fled. So he became our guest and we loved him, and he dwelt among us and yet dwelleth, for we have taken him into our House. But yesterday he was sick and might not ride with us; but may be he will follow on and catch up with us in a day or two. And if he come not, then will I bring him over to the Wolfings when the battle is done.”
@@ -3653,11 +3653,11 @@ Then laughed the Beaming man, and spake:
 Said the Beaming: “There is no Hall-Sun sitting under our Roof at home to tell true tales concerning the Kindred every day. Yet forsooth from time to time is a word said in our Folk-hall for good or for evil; and who can choose but hearken thereto? And yester-eve was a woeful word spoken, and that by a man-child of ten winters.”
 
 ===Chinese===
-“后来这人设法逃出了那座城郭，因为那里离大河不远；他是个勇武之人，年轻而体魄雄健，历尽种种凶险，穿过密尔克伍德来到我们这里。我们看得出他不是撒谎的人，也看得出他受过极恶毒的对待：他身上带着一条条鞭痕，带着熔焊在他肢体上的镣铐印子；而且他逃亡之际杀死的那个可咒族类的人，还不止一名。于是他成了我们的宾客，我们爱重他；他住在我们中间，至今还住着，因为我们已把他纳入了家族。只是昨天他病了，没能随我们上马同行；也许一两天里他会随后赶来，追上我们。他若不来，等战事一了，我也要带他到沃尔夫族那里去。”
+「后来这人设法逃出了那座城郭，因为那里离大河不远；他是个勇武之人，年轻而体魄雄健，历尽种种凶险，穿过密尔克伍德来到我们这里。我们看得出他不是撒谎的人，也看得出他受过极恶毒的对待：他身上带着一条条鞭痕，带着熔焊在他肢体上的镣铐印子；而且他逃亡之际杀死的那个可咒族类的人，还不止一名。于是他成了我们的宾客，我们爱重他；他住在我们中间，至今还住着，因为我们已把他纳入了家族。只是昨天他病了，没能随我们上马同行；也许一两天里他会随后赶来，追上我们。他若不来，等战事一了，我也要带他到沃尔夫族那里去。」
 这时那比明族人大笑起来，说道：
-“倘若你们回不来呢——你，沃尔夫凯特尔，那位威尔士客人（the Welsh Guest），连我自己也一样，那便如何？照我来看，这些南方的城市我们一座也见不着；南方人嘛，除了他们的战阵，也再见不着别的了。”
-“这是不祥的话，”沃尔夫凯特尔说，“尽管这样的结局也确该想到。可你为何这样断定？”
-比明族人说：“我们家乡的大屋顶下，并没有一位堂阳坐着，日日讲述关于亲族的真实故事。不过说实在的，我们的族堂（Folk-hall）里也不时有人说出一句话来，或吉或凶；谁能听了不往心里去呢？昨天傍晚就有一句不祥的话说了出来，说话的还是个年方十冬的男童。”
+「倘若你们回不来呢——你，沃尔夫凯特尔，那位威尔士客人（the Welsh Guest），连我自己也一样，那便如何？照我来看，这些南方的城市我们一座也见不着；南方人嘛，除了他们的战阵，也再见不着别的了。」
+「这是不祥的话，」沃尔夫凯特尔说，「尽管这样的结局也确该想到。可你为何这样断定？」
+比明族人说：「我们家乡的大屋顶下，并没有一位堂阳坐着，日日讲述关于亲族的真实故事。不过说实在的，我们的族堂（Folk-hall）里也不时有人说出一句话来，或吉或凶；谁能听了不往心里去呢？昨天傍晚就有一句不祥的话说了出来，说话的还是个年方十冬的男童。」
 
 ===Original===
 Said the Elking: “Now that thou hast told us thus much, thou must tell us more, yea, all the word which was spoken; else belike we shall deem of it as worse than it was.”
@@ -3666,10 +3666,10 @@ Said the Beaming: “Thus it was; this little lad brake out weeping yester-eve, 
 Said the Beaming: “Yet seldom have I heard a child foretell the death of warriors. I tell thee that hadst thou been there, thou wouldst have thought of it as if the world were coming to an end.”
 
 ===Chinese===
-埃尔克族人说：“你既说了这么多，就得再往下说，把那句话一字不漏地讲给我们听；不然我们多半会把它想得比本来的更凶。”
-比明族人说：“事情是这样的：昨晚大堂里满座欢宴，那小小男童忽然放声哭起来，嚎啕大叫，全像小孩子那样，怎么也哄不住；有人问他为何这样闹，他说：‘唉，苦啊！渡鸦（Raven）答应给我捏一匹泥马，下星期和陶器一道放进窑里烧；如今他打仗去了，再也回不来了，我的马也永远捏不成了。’我们听了都哈哈大笑，这是可想而知的。可那孩童朝我们板起脸来，说：‘你们笑什么？往那边看，看见什么了？’一个人说：‘没看见什么，只有宴堂的墙壁，和上面挂着的节庆挂毯。’那孩童抽抽噎噎地说：‘你们看得不真：我看得比你们远：我看见一片小平原，在一座山顶上，平原外头的峰峦，远比我们的言语丘高大：渡鸦就躺在那平原上，白得像羊皮纸；除了死人，谁也没有那种颜色。’这时渡鸦——他是个年轻人，正站在近旁——说道：‘那才好呢，小子，着甲而死，正是美事！不过你且宽心；这不是有贡贝特（Gunbert）么，他会回来替你烧马的。’‘不，再也不会了，’那孩子说，‘因为我看见他苍白的头颅躺在渡鸦脚边；可他穿着金绣绿袍的身子，我却看不见了。’于是笑声静了下来，人们一个接一个走到孩子跟前考问他，问：‘你看得见我么？’‘你看得见我么？’而凡是问他的人，他几乎一概看不见，能看见的寥寥无几。所以照现在看来，我们中间能亲眼见到南方城市的人不会多；那寥寥几个，多半还是隔着自家的镣铐去看的呢。”
-“得了，”希亚兰迪说，“这算什么？你们可曾听说过哪一支武士的队伍出征遇敌之后，回到家里竟一个同伴也不曾撇下的？”
-比明族人说：“可孩童预道武士之死的事，我确实鲜少听闻。我告诉你，你若在场，准会觉得那情形仿佛世界就要到头了。”
+埃尔克族人说：「你既说了这么多，就得再往下说，把那句话一字不漏地讲给我们听；不然我们多半会把它想得比本来的更凶。」
+比明族人说：「事情是这样的：昨晚大堂里满座欢宴，那小小男童忽然放声哭起来，嚎啕大叫，全像小孩子那样，怎么也哄不住；有人问他为何这样闹，他说：『唉，苦啊！渡鸦（Raven）答应给我捏一匹泥马，下星期和陶器一道放进窑里烧；如今他打仗去了，再也回不来了，我的马也永远捏不成了。』我们听了都哈哈大笑，这是可想而知的。可那孩童朝我们板起脸来，说：『你们笑什么？往那边看，看见什么了？』一个人说：『没看见什么，只有宴堂的墙壁，和上面挂着的节庆挂毯。』那孩童抽抽噎噎地说：『你们看得不真：我看得比你们远：我看见一片小平原，在一座山顶上，平原外头的峰峦，远比我们的言语丘高大：渡鸦就躺在那平原上，白得像羊皮纸；除了死人，谁也没有那种颜色。』这时渡鸦——他是个年轻人，正站在近旁——说道：『那才好呢，小子，着甲而死，正是美事！不过你且宽心；这不是有贡贝特（Gunbert）么，他会回来替你烧马的。』『不，再也不会了，』那孩子说，『因为我看见他苍白的头颅躺在渡鸦脚边；可他穿着金绣绿袍的身子，我却看不见了。』于是笑声静了下来，人们一个接一个走到孩子跟前考问他，问：『你看得见我么？』『你看得见我么？』而凡是问他的人，他几乎一概看不见，能看见的寥寥无几。所以照现在看来，我们中间能亲眼见到南方城市的人不会多；那寥寥几个，多半还是隔着自家的镣铐去看的呢。」
+「得了，」希亚兰迪说，「这算什么？你们可曾听说过哪一支武士的队伍出征遇敌之后，回到家里竟一个同伴也不曾撇下的？」
+比明族人说：「可孩童预道武士之死的事，我确实鲜少听闻。我告诉你，你若在场，准会觉得那情形仿佛世界就要到头了。」
 
 ===Original===
 “Well,” said Wolfkettle, “let it be as it may! Yet at least I will not be led away from the field by the foemen. Oft may a man be hindered of victory, but never of death if he willeth it.”
@@ -3678,9 +3678,9 @@ Therewith fell their talk awhile, and as they rode they came to where the wood d
 So now Mid-mark was over and past, and the serried trees of the wood came down like a wall but a little way from the lip of the water; and scattered trees, mostly quicken-trees grew here and there on the very water side. But Mirkwood-water ran deep swift and narrow between high clean-cloven banks, so that none could dream of fording, and not so many of swimming its dark green dangerous waters. And the day wore on towards evening and the glory of the western sky was unseen because of the wall of high trees. And still the host made on, and because of the narrowness of the space between river and wood it was strung out longer and looked a very great company of men. And moreover the men of the eastern-lying part of Mid-mark, were now marching thick and close on the other side of the river but a little way from the Wolfings and their fellows; for nothing but the narrow river sundered them.
 
 ===Chinese===
-“也罢，”沃尔夫凯特尔说，“随它怎样便怎样！只是我至少决不肯被敌人从战场上生擒了去。人常会被夺去胜利，却决不会被夺去死亡——只要他愿意。”
-说着，他摩挲了一下挂在颈间的一把小刀，又继续说道：“不过说真的，我很诧异，昨夜也好，今晨也好，堂阳口中竟没有说出什么别的话来——说出的，尽是亲族中随便哪个妇人都说得出的话。”
-说罢，他们的谈话沉寂了一阵。一路行去，树林渐渐逼近河岸，中部马克到此便到了尽头；因为沿河再往上，中部马克再没有别的家族居住，只有一族例外——算不得十分壮大，出征时大抵随埃尔克族同行：这便是奥塞林族（Oselings），他们的旗帜上绘着乌鸫（Wood-ousel）的形像，那是黑羽黄喙之鸟；这时他们刚刚汇入这个大族的队伍。
+「也罢，」沃尔夫凯特尔说，「随它怎样便怎样！只是我至少决不肯被敌人从战场上生擒了去。人常会被夺去胜利，却决不会被夺去死亡——只要他愿意。」
+说着，他摩挲了一下挂在颈间的一把小刀，又继续说道：「不过说真的，我很诧异，昨夜也好，今晨也好，堂阳口中竟没有说出什么别的话来——说出的，尽是亲族中随便哪个妇人都说得出的话。」
+说罢，他们的谈话沉寂了一阵。一路行去，树林渐渐逼近河岸，中部马克到此便到了尽头；因为沿河再往上，中部马克再没有别的家族居住，只有一族例外——算不得十分壮大，出征时大抵随埃尔克族同行：这便是奥塞林族（Oselings），他们的旗帜上绘着乌鸫（Wood-ousel）的形象，那是黑羽黄喙之鸟；这时他们刚刚汇入这个大族的队伍。
 这样，中部马克走完了，过去了；林中森然相接的树木如同一堵墙压下来，离水唇只差几步；零星的树木——多是花楸——零零落落地长在水边。而密尔克伍德水在峻峭如削的高岸之间流得又深又疾又窄，谁也休想涉渡，敢泅过那暗绿凶险之水的也没有几个。白日渐向黄昏消磨过去，西天的壮丽晖光，却被那堵高树的墙遮得看不见了。大军依然向前推进；因为河与林之间的地盘狭窄，队伍拉得越发绵长，望去竟是一支极浩大的人马。再者，中部马克东部地方的战士，此刻也在河对岸密密层层地行进，与沃尔夫族一伙相距不远；因为隔开他们的，不过一条窄窄的河。
 
 ===Original===
@@ -3693,7 +3693,7 @@ But that man of the Beamings dreamed that he was at home watching a potter, a ma
 于是夜幕落下，星光闪现，月亮升起，沃尔夫族一伙却仍不停留；他们知道身后还跟着大批马克的人——中部的、下部的都有——他们决不愿挡住这些人的行军。
 马克人就这样在密尔克伍德水两岸的林与河之间跋涉，直到夜色深沉，月亮西落，已近午夜；他们已在河的两岸点起许多火把照路。这时他们来到一处树木从河边稍稍退开的地方，那里水草丰美，宜于他们的马匹和牲牛，名叫歇马坪（Baitmead）；西岸的队伍便在那里驻留下来，直到天明。他们把大车一直拉到密林的边上，人人都从踩实的大路上折进草场，好让后面跟来的人若要赶路，尽可继续前行。于是他们派定了守夜的人，其余的人躺在树旁的草皮上，睡过了这短短的夏夜。
 故事里并没有讲，有谁梦见了将临的战事、梦得次日还有许多可说的；许多人梦的既非战事，也非出征，而是些琐屑小事，而且往往可笑——不过是往昔岁月杂乱的记忆，没有清醒的神志来为它们整队罢了。
-偏偏那个比明族人却梦见自己在家中，看一个陶匠——家族奴隶中的一个——踏着轮盘制坯，做的是碗盏和水罐：他有心取些陶土，替那为玩具之约哭过的孩童捏一匹马。他试了许久，什么也没捏成；那土在他手里总是散裂；直到末了，土才抱得拢了，忽然长成——不是马的形像，而是尤尔大野猪（the Great Yule Boar），弗雷（Frey）圣兽的化身。他在睡梦里笑了，心中欢喜，一跃而起，用沾满陶土的手拔出剑来，要向那大地野猪（the Earth Boar）挥舞，许下一番豪勇功业的大誓。就在这时，他发觉自己真的双脚站定，刚在寒冷的黎明中惊醒，右手还抓着身旁一株梣树幼苗。于是他又笑了，重新躺下，靠着睡熟，一觉睡足，直到日头和同伴们起身的声息把他唤醒。
+偏偏那个比明族人却梦见自己在家中，看一个陶匠——家族奴隶中的一个——踏着轮盘制坯，做的是碗盏和水罐：他有心取些陶土，替那为玩具之约哭过的孩童捏一匹马。他试了许久，什么也没捏成；那土在他手里总是散裂；直到末了，土才抱得拢了，忽然长成——不是马的形象，而是尤尔大野猪（the Great Yule Boar），弗雷（Frey）圣兽的化身。他在睡梦里笑了，心中欢喜，一跃而起，用沾满陶土的手拔出剑来，要向那大地野猪（the Earth Boar）挥舞，许下一番豪勇功业的大誓。就在这时，他发觉自己真的双脚站定，刚在寒冷的黎明中惊醒，右手还抓着身旁一株梣树幼苗。于是他又笑了，重新躺下，靠着睡熟，一觉睡足，直到日头和同伴们起身的声息把他唤醒。
 
 ## VII They Gather to the Folk-Mote / ## VII 各族齐聚族民大会
 
@@ -3750,11 +3750,11 @@ Then laughed Toti, as one who would not be thought to be too heedful of the morr
  Of some fair and mighty folk-hall, and the roof of a war-fain host.”
 ===Chinese===
 那三个同伴——他们昨日的那番谈话，故事已有讲述——行近前来，望见了老人的举动（这一天他们也仍并辔而行），那位比明族（the Beamings）汉子便把手搭在沃尔夫凯特尔（Wolfkettle）的缰绳上，说道：
-“你瞧，邻居，纵然你那位瓦拉（Vala）女先知未见分毫，这位老人却是见了些征象的，而且那征象恰如那小童所见的一般。威尔士人（Welshmen）阵前，将有多少母亲的孩子倒下啊。”
+「你瞧，邻居，纵然你那位瓦拉（Vala）女先知未见分毫，这位老人却是见了些征象的，而且那征象恰如那小童所见的一般。威尔士人（Welshmen）阵前，将有多少母亲的孩子倒下啊。」
 沃尔夫凯特尔却把缰绳挣脱出来，脸涨红了，像是动怒的人，却仍保持沉默；这时那位埃尔克族（Elking）人说道：
-“由他去吧，托蒂（Toti）！因为活下来的人，自会把这事讲给先知们听，让他们比今日更有智慧。”
+「由他去吧，托蒂（Toti）！因为活下来的人，自会把这事讲给先知们听，让他们比今日更有智慧。」
 托蒂随即笑了，一副不愿被人看作过分挂虑明日的模样。沃尔夫凯特尔却脱口而出，言语带上了韵律，说道：
-> “武士们啊，沃尔夫亲族或将生存，或将死亡；
+> 「武士们啊，沃尔夫亲族或将生存，或将死亡；
  
 
  它生时，将如夏日风暴掠过之后的橡树；
@@ -3763,7 +3763,7 @@ Then laughed Toti, as one who would not be thought to be too heedful of the morr
  它死时，将如被斫作角柱的坚实树身，
  
 
- 去撑某座华美宏壮的民堂，去作渴战之军的屋顶。”
+ 去撑某座华美宏壮的族堂，去作渴战之军的屋顶。」
 
 ===Original===
 So therewith they rode their ways past the abode of the Daylings.
@@ -3807,16 +3807,16 @@ For thuswise would he say and this was a word of his:
 然而一旦鏖战方酣、阵伍溃乱、人心开始衰竭、疑惧袭上马克人心头，那时的他便判若两人：明智，却又迅疾而凶险，冲锋之势宛如被某台伟力之机猛然射出；左右与前方的种种，他无所不察；哪里战势不支、战火摇曳，他便奔向哪里；他的剑迅疾致命，仿佛他挥使的正是天穹的闪电：因为仗剑而战，从来是他的本色。
 但必须说明：一旦仇敌掉头逃窜、追杀开始，那时的西奥多夫便绝不再像战初那样收敛勇力，而是始终引领追击，左右挥击，无所宽贷，一面高呼族人：做工莫要疲怠，要把一日的时辰尽数用足。
 他常这样说话，这是他的一句话：
-> “伙伴们，今日既已鏖战淋漓，明日我们便歇息！
+> 「伙伴们，今日既已鏖战淋漓，明日我们便歇息！
  
 
  莫容我们今日砍翻的这些人，回头再落到我们手里，
  
 
- 说道：‘你们这些沃尔夫武士，活计干得实在潦草，
+ 说道：『你们这些沃尔夫武士，活计干得实在潦草，
  
 
- 赶紧动手重干一遍，像那还在学艺的匠人。’”
+ 赶紧动手重干一遍，像那还在学艺的匠人。』」
 
 ===Original===
 Such then was Thiodolf, and ever was he the chosen leader of the Wolfings and often the War-duke of the whole Folk.
@@ -3827,7 +3827,7 @@ He was well-beloved for his wondrous might, and he was no hard man, though so fe
 ===Chinese===
 西奥多夫便是这样一个人；他始终是沃尔夫族推举的首领，又屡次膺任全族的战公。
 立在他身旁的，是另一位推举的首领，名叫赫里乌尔夫（Heriulf）；此人年事已高，却极其雄武勇毅；深谙战阵，名声卓著；平日寡言少语，唯独临阵不然——在阵中他是歌者，是欢笑的人，是快活人，是有趣的同伴。他比西奥多夫高大得多；他的身量确实魁伟之极，仿佛山岳巨人一族中人；他的膂力也与身量相称，单打独斗，无人能与他交手。他的脸盘阔大，颧骨高耸，鼻如鹰喙，口阔，下颏方而厚重；一双淡灰的眼睛在浓乱的眉下凶光灼灼：他的头发又白又长。
-他的衣甲兵仗是这样的：身披一件护甲，深铁鳞片缝缀在马皮之上；头戴深铁之盔，盔上前额处锻成张口狼首之形；这盔是他亲手为自己打造的，因为他是一位好铁匠。他带一面圆盾和一柄巨大的双刃斧（twibill），族中除他之外无人能够称手挥使；斧头斧柄都以黄金错出结纹与如尼文（runes）；他深爱这柄双刃斧，唤它作“狼之姊妹”（the Wolf’s Sister）。
+他的衣甲兵仗是这样的：身披一件护甲，深铁鳞片缝缀在马皮之上；头戴深铁之盔，盔上前额处锻成张口狼首之形；这盔是他亲手为自己打造的，因为他是一位好铁匠。他带一面圆盾和一柄巨大的双刃斧（twibill），族中除他之外无人能够称手挥使；斧头斧柄都以黄金错出结纹与如尼文（runes）；他深爱这柄双刃斧，唤它作「狼之姊妹」（the Wolf’s Sister）。
 赫里乌尔夫就那样立在那里，望去俨然是族中的一位先祖，重又归来赴沃尔夫族的战事。
 他因神异的勇力而深受爱戴；他虽是如此猛鸷的战士，为人却并不严苛，而且如前所述寡言少语，却是老少咸宜的快活同伴。他身经无数战阵，人们只觉诧异，奥丁（Odin）竟迟迟不曾把这样一位深合己心的人召去；他们说道，亡者之父（the Father of the Slain）这样久久按捺着不与他作伴，真是一片邻里的厚道，也足见他对沃尔夫家族爱得有多深。
 
@@ -3871,7 +3871,7 @@ So the Dayling warrior lifted up his voice and said:
 Then sat he down on the turf seat; but there arose a murmur in the assembly as of men eager to hearken; and without more ado came a man out of a company of the Upper-mark, and clomb up to the top of the Speech-Hill, and spoke in a loud voice:
 ===Chinese===
 于是那戴林族武士扬声说道：
-> 马克人的诸族啊，请听我要说的话；
+> 「马克人的诸族啊，请听我要说的话；
  
 
  今日在此聚集的，绝非出于偶然的大会。
@@ -3971,7 +3971,7 @@ He paused and turned about to look on the mighty assembly, and his ears drank in
 Therewith he made an end, and deeper and longer was the murmur of the host of freemen, amidst which Bork gat him down from the Speech-Hill, his weapons clattering about him, and mingled with the men of his kindred.
 ===Chinese===
 他停了下来，转过身去环顾这盛大的会众，他说完之后那绵长的低语声，都灌进了他的耳朵；待低语平息下去，他又开口了，用的却是韵语：
-> 看哪，我的音讯便是这些！但还有一事也必须讲明：
+> 「看哪，我的音讯便是这些！但还有一事也必须讲明：
  
 
  这些城池里的强横之徒，对马克人了如指掌：
@@ -4147,7 +4147,7 @@ Then came forth a man of the kin of the Shieldings of the Upper-mark, and clomb 
  He fell and rolled o’er smitten toward the garth and the Fell-folk’s field.
 ===Chinese===
 接着，上部马克希尔丁族（Shieldings）亲族中走出一个汉子，攀上了土丘；他从头到尾都用韵语讲话，因为他是一位有名的歌人：
-> 看哪，我是希尔丁族的人，盖尔蒙德（Geirmund）便是我的名字；
+> 「看哪，我是希尔丁族的人，盖尔蒙德（Geirmund）便是我的名字；
  
 
  半月之前，我离开荒林，走进了群山之中，
@@ -4440,7 +4440,7 @@ Therewith Geirmund went down clattering from the Hill and stood with his company
 
  而他们是一族剽悍而敏于事的人，是一支脚步飞快的大军。」
 说罢，盖尔蒙德铿铿锵锵走下丘来，站到自己队里。这时环阵另一边又走出一人，攀上丘顶：这是个红头发的汉子，身量颇大，穿一件皮衣，手里执着弓，背上背着箭壶，腰边挂一柄小斧。他说道：
-「我住在中部马克霍斯族（Hrossings）的家族里，如今已被收作族中之人：不过我并非生在这族里；我母亲是库姆里人（Kymry）一族中一个美丽而刚健的女子，怀着我在身的时候，被掳于战阵；我名叫福克斯（Fox），人称红福克斯（Fox the Red）。
+「我住在中部马克霍斯族（Hrossings）的家族里，如今已被收作族中之人：不过我并非生在这族里；我母亲是坎姆里人（Kymry）一族中一个美丽而刚健的女子，怀着我在身的时候，被掳于战阵；我名叫福克斯（Fox），人称红福克斯（Fox the Red）。
 
 ===Original===
 “These Romans have I seen, and have not died: so hearken! for my tale shall be short for what there is in it.
@@ -4453,7 +4453,7 @@ Therewith Geirmund went down clattering from the Hill and stood with his company
 「许多人知道，我是个密尔克伍德的猎户，林中所有的路径，和穿过密灌的隘口，我比大多数人都要清楚几分。
 「一个月前，我从中部马克徒步出行，穿过上部马克，进了南边的密灌，又穿过密灌，走到荒原地带；我翻过一道山颈，在破晓时分走进一条小谷，谷上还挂着未散的薄雾。谷尽头，我看见一个人躺在花楸树下的草地上酣睡，他的盾和剑挂在他头顶的一根树枝上，他的马绊着腿，在谷中更高处吃草。
 「我搭箭上弦，悄悄向他爬近，可到了近前，看出他是哥特人的子孙。我便不再疑忌，放下弓，站直身子，走到他跟前唤醒他；他跳将起来，很是恼怒。
-「我对他说：『同族的兄弟在无人之地与你相逢，你也动怒么？
+「我对他说：『同族的兄弟在无人之地与你相逢，你也动怒么？』
 
 ===Original===
 “But he reached out for his weapons; but ere he could handle them I ran in on him so that he gat not his sword, and had scant time to smite at me with a knife which he drew from his waist.
@@ -4481,7 +4481,7 @@ Therewith Geirmund went down clattering from the Hill and stood with his company
 「他说：『我是往罗马人营垒去的信使，去告知通往马克的道路，领他们穿过密灌；后面还有别的向导要来：但要等三日或四日之后。所以在他们到来之前，罗马营垒里不会有人认出你不是我本人。你若有胆，等我死了就剥下我的衣甲穿在身上，从我颈上取下这只戒指，那是我的信物；他们若向你要口令，你便说「*没有止境*」；那便是口令。朝东南行过一道道山谷，让宽盾岭（Broadshield-fell）始终对正你的右手，让你自己的智谋，福克斯啊，引你到罗马人的营垒，再带着你探得的一切音讯回到你的族人那里——因为他们当真要来——来的是很多很多人。给我点水喝。』
 「他又喝了，说道：『携带这信物的人，名叫河畔哥特人（River Goths）的霍斯提尔（Hrosstyr）。这名字在懦夫行里是挂了号的。你要在我头上放一块草皮。让我的死，抵偿我的生。』
 「说罢他向后一仰，死了。我便照他的嘱咐行事，剥下他那身价值六头牛的行头，穿在自己身上；我在那谷中他头上放了草皮，把我的弓和随身物件藏进近旁一丛黑刺李里，然后牵了他的马，骑走了。
-「我日夜兼程，一直骑到罗马人的营垒；我在那里向他们的哨卒自首，他们把我带到他们的公爵面前——那是个阴鸷而严酷的人。他用可怕的声音问：『你的名字？』我说：『河畔哥特人的霍斯提尔。』他问：『何等止境？』我答：『*没有止境*。』『信物！』他说着伸出手来。我把戒指给了他。『正是此人。』他说。
+「我日夜兼程，一直骑到罗马人的营垒；我在那里向他们的哨卒自首，他们把我带到他们的统帅面前——那是个阴鸷而严酷的人。他用可怕的声音问：『你的名字？』我说：『河畔哥特人的霍斯提尔。』他问：『何等止境？』我答：『*没有止境*。』『信物！』他说着伸出手来。我把戒指给了他。『正是此人。』他说。
 
 ===Original===
 “I thought in my heart, ‘thou liest, lord,’ and my heart danced for joy.
@@ -4595,7 +4595,7 @@ So Thiodolf went up on to the hill, and all men cried out on him for joy, for th
 于是剑丛之中爆发出一声大喊：「我们要西奥多夫（Thiodolf）；沃尔夫族（the Wolfings）的西奥多夫！」
 阿格尼说：「我没有听见别的名字；你们心意一致么？有谁要说反对的话么？若有，此刻便讲出来，免得到了长矛的麦田里，才不肯随众跟进。讲吧，不愿跟随西奥多夫的人！」
 没有人出声反对：于是那戴林族人说：「马克人的战公，你出来吧！从祭坛的角上拿起金环，戴在你的臂上，到这儿上来！」
-于是西奥多夫走到日光之下，从金环安放之处拿起它，戴在了臂上。这便是族人每逢选定统帅时所用的指环：它古老，做工精巧，却不算沉重：它的年代久远得很，以至于人们说，它是矮人锻打的。
+于是西奥多夫走到日光之下，从金环安放之处拿起它，戴在了臂上。这便是族人每逢选定统帅时所用的臂环：它古老，做工精巧，却不算沉重：它的年代久远得很，以至于人们说，它是矮人锻打的。
 西奥多夫走上丘去，众人都朝他欢呼，因为他们深知他战阵上的智谋。许多人见他未戴头盔，都觉得诧异，但他们猜想他必定为此向诸神起过誓，心里便为之欢喜。他们留意到那件矮人锻成的锁子铠，隔着老远也看得出那是何等的一件锻工珍宝，而且他们觉得十有八九，曾有咒歌在它上面唱过，使它挡得住矛尖与剑刃：因为他们知道，西奥多夫是深得诸神宠爱的。
 
 ===Original===
@@ -4790,7 +4790,7 @@ And when the old carle saw the guests, he fixed his eyes on Thiodolf, and presen
  And stand amidst of the spear-hail for the praise of the hand and the head!”
 Then his hands left Thiodolf’s head, and strayed down to his shoulders and his breast, and he felt the cold rings of the hauberk, and let his hands fall down to his side again; and the tears gushed out of his old eyes and again he spake:
 ===Chinese===
-> “强者的头颅何其可贵，何其似树上的苹果，
+> 「强者的头颅何其可贵，何其似树上的苹果，
  
 
  那树以民族的生机开花，这民族今在而将永在！
@@ -4805,7 +4805,7 @@ Then his hands left Thiodolf’s head, and strayed down to his shoulders and his
  啊！我若仍年轻如往昔，我必奔赴战场，
  
 
- 立于矛雹之中，为那手与那头颅的荣名！”
+ 立于矛雹之中，为那手与那头颅的荣名！」
 随后他的双手离开西奥多夫的头，游移而下，抚过他的肩头与胸膛；他触到锁子铠（hauberk）冰冷的环扣，便又把双手垂回身侧；老泪从他衰迈的眼中涌出，他再度开口：
 
 ===Original===
@@ -4833,7 +4833,7 @@ Then his hands left Thiodolf’s head, and strayed down to his shoulders and his
  And the kindness of their feast-halls mine eyes shall never see.”
 Thiodolf’s lips still smiled on the old man, but a shadow had come over his eyes and his brow; and the chief of the Daylings and their mighty guests stood by listening intently with the knit brows of anxious men; nor did any speak till the ancient man again betook him to words:
 ===Chinese===
-> “壮士心腑的居所啊，战主的胸膛啊，
+> 「壮士心腑的居所啊，战主的胸膛啊，
  
 
  你为何冷冷藏起，避不见剑刃摇曳的火光？
@@ -4854,7 +4854,7 @@ Thiodolf’s lips still smiled on the old man, but a shadow had come over his ey
  他们仍在，一如亘古以来，但他们的炉火不再为我燃起；
  
 
- 他们宴堂里的恩慈，我这双眼将永无福得见。”
+ 他们宴堂里的恩慈，我这双眼将永无福得见。」
 西奥多夫唇边仍朝着老人含笑，他的双眼和眉头却已罩上一重阴影；戴林族的首领和尊贵的宾客们侍立一旁，蹙着焦灼之人紧锁的眉，凝神谛听；无人言语，直到老者再度开口：
 
 ===Original===
@@ -4882,16 +4882,16 @@ Thiodolf’s lips still smiled on the old man, but a shadow had come over his ey
  And that now for my heart’s desire I had sold the world’s goodhap.”
 Therewith the ancient man turned slowly away from Thiodolf, and departed sadly to his own place. Thiodolf changed countenance but little, albeit those about him looked strangely on him, as though if they durst they would ask him what these words might be, and if he from his hidden knowledge might fit a meaning to them. For to many there was a word of warning in them, and to some an evil omen of the days soon to be; and scarce anyone heard those words but he had a misgiving in his heart, for the ancient man was known to be foreseeing, and wild and strange his words seemed to them.
 ===Chinese===
-> “我进了仇敌的家门，是饥饿教我变作痴愚；
+> 「我进了仇敌的家门，是饥饿教我变作痴愚；
  
 
- 仇敌便说：‘你乏了，喏，把脚搁在这凳上；’
+ 仇敌便说：『你乏了，喏，把脚搁在这凳上；』
  
 
  我便伸出双脚——随即被锁上镣铐：他带着懦夫的奸笑说道：
  
 
- ‘客人啊，你双手沉重；且让它们歇上一歇！’
+ 『客人啊，你双手沉重；且让它们歇上一歇！』
  
 
  于是我伸出双手，冰冷的手械扣上了左右双腕：
@@ -4903,7 +4903,7 @@ Therewith the ancient man turned slowly away from Thiodolf, and departed sadly t
  这便是那古老的陷阱，久已布下的圈套，
  
 
- 知道我为了一念贪求，已卖尽了世间的鸿运。”
+ 知道我为了一念贪求，已卖尽了世间的鸿运。」
 说罢，老者缓缓从西奥多夫身边转过身去，怏怏然回到自己的座位上。西奥多夫的神色几乎没有改变，虽然他身旁的人都用惊怪的眼光望着他，仿佛只要敢开口，便要问他这些话究竟是什么意思，问他能否凭他隐秘的智识，为这些话配出一个解悟。因为在许多人听来，那话里带着警诫；在另一些人听来，则是不久将临的日子的凶兆；凡是听到这些话的人，心中几乎无不生出疑惧，因为世人都知道这位老者具有先见之明，而他的言语在他们听来，又是那样荒远而奇异。
 
 ===Original===
@@ -4913,9 +4913,9 @@ But Agni would make light of it, and he said: “Asmund the Old is of good will,
 But Thiodolf spake nought of the matter, though in his heart he pondered it.
 So the guests were led to table, and the feast began, within the hall and without it, and wide about the plain; and the Dayling maidens went in bands trimly decked out throughout all the host and served the warriors with meat and drink, and sang the overword to their lays, and smote the harp, and drew the bow over the fiddle till it laughed and wailed and chuckled, and were blithe and merry with all, and great was the glee on the eve of battle. And if Thiodolf’s heart were overcast, his face showed it not, but he passed from hall to wain-burg and from wain-burg to hall again blithe and joyous with all men. And thereby he raised the hearts of men, and they deemed it good that they had gotten such a War-duke, meet to uphold all hearts of men both at the feast and in the fray.
 ===Chinese===
-阿格尼（Agni）却想把这事轻轻带过，他说道：“老阿斯蒙德（Asmund the Old）心怀善意，人也明智；只是一得到战讯，便对男儿的功业生出发烫的渴望；因为他当年本是了不起的战士、一双手沾满鲜血的劈杀好手；他深爱亲族，若不能随族人出征，便引为恨事；因为死在草榻之间这个念头，是他所深恶痛绝的。”
-“是啊，”另一人说，“况且他曾亲眼看着自己钟爱的儿子们战死沙场；如今他一见正当盛年的武士，心里便生出怜爱，为之忧惧。”
-“不过，”第三个人说，“阿斯蒙德有先见之明；西奥多夫，或许你参得透这些话的深意，还会讲给我们听。”
+阿格尼（Agni）却想把这事轻轻带过，他说道：「老阿斯蒙德（Asmund the Old）心怀善意，人也明智；只是一得到战讯，便对男儿的功业生出发烫的渴望；因为他当年本是了不起的战士、一双手沾满鲜血的劈杀好手；他深爱亲族，若不能随族人出征，便引为恨事；因为死在草榻之间这个念头，是他所深恶痛绝的。」
+「是啊，」另一人说，「况且他曾亲眼看着自己钟爱的儿子们战死沙场；如今他一见正当盛年的武士，心里便生出怜爱，为之忧惧。」
+「不过，」第三个人说，「阿斯蒙德有先见之明；西奥多夫，或许你参得透这些话的深意，还会讲给我们听。」
 西奥多夫却对这事只字不提，尽管心里反复思量。
 于是宾客们被引至席前，宴饮开始了，大堂之内，大堂之外，直摆到平原的远近四处；戴林族的少女们装扮齐整，成群结队走遍全军，以酒食伺奉众武士，为他们的歌谣唱和叠句（overword），或拨响竖琴，或引弓擦响提琴，直到琴声欢笑、悲鸣、又咯咯作响；她们待人人欢快亲热，大战前夜，满场洋溢着欢愉。西奥多夫心头纵有阴翳，脸上却毫不显露；他从大堂走到车垒，又从车垒走回大堂，与所有人同欢同乐。他借此振奋了众人之心；人人都称庆幸，说自己得了这样一位战公——无论宴席之上，还是厮杀阵中，都足以撑起所有人的心。
 
@@ -4989,7 +4989,7 @@ Then spake the Hall-Sun standing in the doorway:
 Then all arose up with great joy, for they knew that the tidings were good, when they looked on the face of the Hall-Sun and beheld the pride of her beauty unmarred by doubt or pain.
 She led them forth to the dais, and there were the sick and the elders gathered and some ancient men of the thralls: so she stepped lightly up to her place, and stood under her namesake, the wondrous lamp of ancient days. And thus she spake:
 ===Chinese===
-> “听吧，有一桩事情，姑娘们，还有你们沃尔夫族的全体妇人，
+> 「听吧，有一桩事情，姑娘们，还有你们沃尔夫族的全体妇人，
  
 
  还有你，沃尔夫族的外邦客人！且请你们都上大堂来，
@@ -4998,7 +4998,7 @@ She led them forth to the dais, and there were the sick and the elders gathered 
  好教老人们也能听见：因为我想我有一言，
  
 
- 说的是诸亲族的大战，和刀剑的收成。”
+ 说的是诸亲族的大战，和刀剑的收成。」
 
 于是众人都怀着极大的喜悦站起身来；因为望着堂阳的面容，见她美貌的骄傲毫未因疑惧或痛苦而减损，他们便知道消息是好的。
 她领他们走到高台前；那里聚集着病者与长老，还有几名年迈的奴隶：于是她轻步登上自己的位置，立在与她同名的那盏古时奇灯之下。她这样说道：
@@ -5035,7 +5035,7 @@ She led them forth to the dais, and there were the sick and the elders gathered 
 
 She held her peace for a little while, and no one dared to speak; then she lifted up her head and spake:
 ===Chinese===
-> “我的灵魂上没有重负，也没有战斗的乱结
+> 「我的灵魂上没有重负，也没有战斗的乱结
  
 
  在平原、在谷地、在荒林，缠住我此刻的视线。
@@ -5062,7 +5062,7 @@ She held her peace for a little while, and no one dared to speak; then she lifte
  可他们的旗下没有沃尔夫族人，没有盾之民的武士，
  
 
- 车垒内外、田野之上，没有盖灵族人，也没有霍斯族人。”
+ 车垒内外、田野之上，没有盖灵族人，也没有霍斯族人。」
 
 她静默了片刻，没有人敢作声；随后她抬起头来，开口说道：
 
@@ -5098,7 +5098,7 @@ She held her peace for a little while, and no one dared to speak; then she lifte
 
 Then again was she silent; but her head sank not, as of one thinking, as before it did, but she looked straight forward with bright eyes and smiling, as she said:
 ===Chinese===
-> “此刻我沿着荒林的唇边行去，还听见一阵声响，
+> 「此刻我沿着荒林的唇边行去，还听见一阵声响，
  
 
  像是众人行在密灌的小径上，渐渐走近前来。
@@ -5125,9 +5125,9 @@ Then again was she silent; but her head sank not, as of one thinking, as before 
  每棵树后立着一名武士，刚从矛矢散落的路上归来，
  
 
- 他们正从荒林里走出来，只是一支小小的人马。”
+ 他们正从荒林里走出来，只是一支小小的人马。」
 
-她又静默下来；但这回她的头并不像先前那样、像沉思的人似地垂下去，而是双眼明亮、面带微笑，直望着前方说道：
+她又静默下来；但这回她的头并不像先前那样、像沉思的人似的垂下去，而是双眼明亮、面带微笑，直望着前方说道：
 
 ===Original===
 > “Lo, now the guests they are bringing that ye have not seen before;
@@ -5167,7 +5167,7 @@ Then again was she silent; but her head sank not, as of one thinking, as before 
 
 Again she stayed her song, which had been loud and joyous, and they who heard her knew that the Kindreds had gained the day, and whilst the Hall-Sun was silent they fell to talking of this fair day of battle and the taking of captives. But presently she spread out her hands again and they held their peace, and she said:
 ===Chinese===
-> “看哪，如今他们正押来的那些客人，是你们从未见过的；
+> 「看哪，如今他们正押来的那些客人，是你们从未见过的；
  
 
  然而这些客人备受虐待；因为他们失了战盾，
@@ -5200,7 +5200,7 @@ Again she stayed her song, which had been loud and joyous, and they who heard he
  哦马克人，收下这些神赐之礼吧，它们凭自己的双脚走来，
  
 
- 翻过山冈，穿过密尔克伍德的密灌，来与提尔之石（the Stone of Tyr）相会！”
+ 翻过山冈，穿过密尔克伍德的密灌，来与提尔之石（the Stone of Tyr）相会！」
 
 她又一次停住了歌声——那歌声一直是高亢而欢悦的——听她歌唱的人便都知道，诸亲族已经赢得了这一天；趁堂阳静默的当儿，他们纷纷谈论起这场美好的战斗之日和俘虏的擒获。但不一会儿，她重新张开双手，众人便都安静下来，她说道：
 
@@ -5276,7 +5276,7 @@ Again she stayed her song, which had been loud and joyous, and they who heard he
 
  And ye﻿—yea, hearken, Wolfings, for his feet are at the door.”
 ===Chinese===
-> “我看见了，沃尔夫族的妇人们，我看见了许多事情，
+> 「我看见了，沃尔夫族的妇人们，我看见了许多事情，
  
 
  但并非所有的事情，长老们，今夜你们都能从我这里听闻，
@@ -5345,7 +5345,7 @@ Again she stayed her song, which had been loud and joyous, and they who heard he
  埃尔克族的妇人们得知此事，她们的心再度欢欣，
  
 
- 而你们——是啊，听吧，沃尔夫族人，因为他的双脚已经到了门前。”
+ 而你们——是啊，听吧，沃尔夫族人，因为他的双脚已经到了门前。」
 
 ## XII Tidings of the Battle in Mirkwood / ## XII 密尔克伍德之战的讯息
 
@@ -5367,7 +5367,7 @@ But Gisli went on: “Yet by his side was his mighty sword, and we all knew it f
 ===Chinese===
 「我们希尔丁族，会同盖灵族（the Geirings）、霍斯族（the Hrossings）与沃尔夫族（the Wolfings），三百余名战士，由战公西奥多夫（Thiodolf）领入荒林；走在他身旁的，是见过罗马人（the Romans）的福克斯（Fox）。我们全体徒步而行；因为林中并无宽阔的通路，我们也不愿它不然，唯恐仇敌觉得这密灌易走。但我们许多人熟识密灌和它的路径；所以那容易的，在我们脚下并不曾变难。我在战公近旁，因为我认得密灌，脚又轻快：我是个弓手。我看见西奥多夫未戴头盔，不带盾牌，身上也没有任何护甲；只有一件鹿皮衣。」
 他说这话时，那老妪（the carline）已凑得极近，正凝神望着他的脸；闻言她转过身来，望着堂阳，盯视不休，看得堂阳在那双锐目之下红晕上颊：因为她心中开始聚起几分了然，明白了她母亲的身世，和她意志之所向。
-但吉斯利接着说道：「然而他腰间悬着那柄巨剑，我们都认得那是『破阵犁』（Throng-plough），为这剑欢喜，也为他、为那无所畏惧者不设防护的胸膛欢喜。我们走了六个时辰，在密灌中散开行进，彼此不常望得见，却知道彼此就在近处；最熟识密灌的走在前面引路，其余的人跟在后面。我们这样走着，走到平原上已是正午，密灌中还只是微明的昏昧；一路不见一个人影，只见东一处狍子、西一群野猪，林木稍疏处有几只野兔，阳光照落下来，青草在小小一片空地上生长。就这样，我们来到密灌蓦然断绝的地方：那里是荒林（the Wildwood）中一条长长的草地，四围尽立着高大的橡树，树下生着青草——这地方我很熟悉；相传在哥特人的子孙（the Sons of the Goths）来此之前，居于这一带的部民曾把它奉为圣地。现在我要喝了。」
+但吉斯利接着说道：「然而他腰间悬着那柄巨剑，我们都认得那是『破阵犁』（Throng-plough），为这剑欢喜，也为他、为那无所畏惧者不设防护的胸膛欢喜。我们走了六个小时，在密灌中散开行进，彼此不常望得见，却知道彼此就在近处；最熟识密灌的走在前面引路，其余的人跟在后面。我们这样走着，走到平原上已是正午，密灌中还只是微明的昏昧；一路不见一个人影，只见东一处狍子、西一群野猪，林木稍疏处有几只野兔，阳光照落下来，青草在小小一片空地上生长。就这样，我们来到密灌蓦然断绝的地方：那里是荒林（the Wildwood）中一条长长的草地，四围尽立着高大的橡树，树下生着青草——这地方我很熟悉；相传在哥特人的子孙（the Sons of the Goths）来此之前，居于这一带的部民曾把它奉为圣地。现在我要喝了。」
 
 ===Original===
 So he drank of the horn and said: “It seemeth that Fox had a deeming of the way the Romans should come; so now we abided in the thicket without that glade and lay quiet and hidden, spreading ourselves as much about that lawn of the oak-trees as we might, the while Fox and three others crept through the wood to espy what might be toward: not long had they been gone ere we heard a war-horn blow, and it was none of our horns: it was a long way off, but we looked to our weapons: for men are eager for the foe and the death that cometh, when they lie hidden in the thicket. A while passed, and again we heard the horn, and it was nigher and had a marvellous voice; then in a while was a little noise of men, not their voices, but footsteps going warily through the brake to the south, and twelve men came slowly and warily into that oak-lawn, and lo, one of them was Fox; but he was clad in the raiment of the dastard of the Goths whom he had slain. I tell you my heart beat, for I saw that the others were Roman men, and one of them seemed to be a man of authority, and he held Fox by the shoulder, and pointed to the thicket where we lay, and something he said to him, as we saw by his gesture and face, but his voice we heard not, for he spake soft.
@@ -5414,7 +5414,7 @@ So they brought him the horn, and he waved it over his head and drank again and 
 “Sixty and three dead men of the Romans we counted there up and down that oak-glade; and we cast earth over them; and three dead dastards of the Goths, and we left them for the wolves to deal with. And twenty-five men of the Romans we took alive to be for hostages if need should be, and these did we Shielding men, who are not very many, bring aback to the wain-burg; and the Daylings, who are a great company, were appointed to enter the wood and be with Thiodolf; and me did Otter bid to bear the tidings, even as I have told you. And I have not loitered by the way.”
 
 ===Chinese===
-「于是那些未死未伤的人沿草地向西奔逃，却不是懦夫的逃法；倘非西奥多夫照他一贯的作风穷追不舍，他们本当还能重整阵脚，从橡树到橡树横过草地散开据守：但事到临头，他们得不到从容脱身的距离，既解不开自身的纠缠，也不能并肩列成整齐的阵势；而马克人脚程飞快，那片林子又是他们熟识的，追击之中，杀死的异族人（the Aliens）为数甚众，被生擒的也不少——那些人或毫无伤，或仅带微伤：其余的人四面八方逃入密灌，其中也有几个勃艮第人；他们如今便留在那里，做了被弃逐之徒与不洁之人，只待与我们一一相遇，如野兽般被逐一杀死。」
+「于是那些未死未伤的人沿草地向西奔逃，却不是懦夫的逃法；倘非西奥多夫照他一贯的作风穷追不舍，他们本当还能重整阵脚，从橡树到橡树横过草地散开据守：但事到临头，他们得不到从容脱身的距离，既解不开自身的纠缠，也不能并肩列成整齐的阵势；而马克人脚程飞快，那片林子又是他们熟识的，追击之中，杀死的异族人（the Aliens）为数甚众，被生擒的也不少——那些人或毫发无伤，或仅带微伤：其余的人四面八方逃入密灌，其中也有几个勃艮第人；他们如今便留在那里，做了被弃逐之徒与不洁之人，只待与我们一一相遇，如野兽般被逐一杀死。」
 「密尔克伍德（Mirkwood）之战，便是如此。把蜜酒角递给我，让我敬生者与死者，敬死者的身后之名，敬生者将成之功业。」
 于是他们把角杯递给他；他把角杯在头顶上挥了一圈，又饮了，说道：
 「在那片橡树草地上上下下，我们清点了六十三具罗马人的尸首；我们为他们覆土掩埋；还有三具哥特族懦夫的尸首，我们把他们留给狼群去发落。我们又生擒了二十五个罗马人，以备万一之需，充作人质；这些俘虏由我们希尔丁族——我们人数不多——押回了车垒（wain-burg）；戴林族（the Daylings）族大势众，则奉命入林，与西奥多夫相随；奥特尔吩咐我传送讯息，情形便如我方才所讲。我在路上并未耽搁。」
@@ -5582,7 +5582,7 @@ Now went the word through the Hall and the Women’s-Chamber that the Hall-Sun w
 
 She ceased for a little, but her countenance, which had not changed during her song, changed not at all now: so they all kept silence although they were rejoicing in this new tale of victory; for they deemed that she was not yet at the end of her speaking. And in good sooth she spake again presently, and said:
 ===Chinese===
-> “世界的时日滚滚向前，人在其间降生，
+> 「世界的时日滚滚向前，人在其间降生，
  
 
  一代又一代，赢得形形色色的功业，
@@ -5616,7 +5616,7 @@ She ceased for a little, but her countenance, which had not changed during her s
  
 
  化作民族之花，化作将临诸亲族的种子。
-> “世界便是这样筑成的：清晨的新日，
+> 「世界便是这样筑成的：清晨的新日，
  
 
  照见昨夜还是荒漠的地上，有一个亲族诞生，
@@ -5638,7 +5638,7 @@ She ceased for a little, but her countenance, which had not changed during her s
  
 
  春天会无瑕无玷地从积雪的怀抱里升起。
-> “每个亲族也终有那么仅此一回的一日：
+> 「每个亲族也终有那么仅此一回的一日：
  
 
  前一日它还不曾存在，这一日它筑起大堂；
@@ -5666,7 +5666,7 @@ She ceased for a little, but her countenance, which had not changed during her s
  
 
  抑或这不过是正午的一场风暴，正被风驱赶着过去？
-> “它至今仍完好无损地矗立着；它承受着风暴的飞雪，
+> 「它至今仍完好无损地矗立着；它承受着风暴的飞雪，
  
 
  也不向云空里劈下的闪电低头。
@@ -5717,7 +5717,7 @@ She ceased for a little, but her countenance, which had not changed during her s
  明日太阳将升起，照临我们寒凉带露的屋顶，
  
 
- 因为那些渴望杀戮的人，已在极远之处遭到杀戮。”
+ 因为那些渴望杀戮的人，已在极远之处遭到杀戮。」
 
 她停了片刻；她的面容在歌唱时未曾变过，此刻也分毫未改：于是众人尽皆屏息缄默，虽然他们正为这新的捷报而心头欢欣；因为他们料想她的话尚未说完。而她也当真不多时便又开口说道：
 
@@ -5748,7 +5748,7 @@ She ceased for a little, but her countenance, which had not changed during her s
 Her voice grew weaker as she spake the last words, and she sank backward on to her chair: her clenched hands opened, the lids fell down over her bright eyes, her breast heaved no more as it had done, and presently she fell asleep.
 The folk were doubtful and somewhat heavyhearted because of those last words of hers; but they would not ask her more, or rouse her from her sleep, lest they should grieve her; so they departed to their beds and slept for what was yet left of the night.
 ===Chinese===
-> “我不知道遭遇了什么，也不知道我的魂灵今在何处，
+> 「我不知道遭遇了什么，也不知道我的魂灵今在何处，
  
 
  因为我心中纷乱，只看得朦朦胧胧，
@@ -5769,7 +5769,7 @@ The folk were doubtful and somewhat heavyhearted because of those last words of 
  如今迷雾涌围住我，我两眼昏昏地回来了，
  
 
- 回到沃尔夫族的大屋顶（the House-roof of the Wolfings），回到那无所匮乏的炉灶。”
+ 回到沃尔夫族的大屋顶（the House-roof of the Wolfings），回到那无所匮乏的炉灶。」
 
 她说末几句时，声音渐渐微弱下去，随即向后仰倒在椅上：她紧攥的双手松开了，眼睑垂落在明亮的眼睛上，胸膛不再像先前那样起伏，不多时她便睡熟了。
 众人因她末后那几句话而疑惧不安、心绪沉重；但他们不愿再多问她，也不愿将她从睡梦中唤醒，唯恐使她忧伤；于是各自散归床榻，就着这一夜所余的时辰睡去了。
@@ -5910,7 +5910,7 @@ Then Egil clomb the Speech-Hill, and said:
 
 他们于是去了；住地四周所有的奴隶，男的女的、大人小孩，也都随他们同去，站在言语丘的四周：群狗绕着那聚会人群的边缘游走，穿出穿入，有时死死盯住某个它们最亲熟的人——倘若那人高声喊叫起来的话。
 
-而男人们则倾尽双耳聆听，尽其所能地站得紧些。
+而族人们则倾尽双耳聆听，尽其所能地站得紧些。
 
 于是埃吉尔登上言语丘，说道：
 
@@ -5922,7 +5922,7 @@ Then Egil clomb the Speech-Hill, and said:
 “All these then to the number of a thousand or more entered the wood; and I was with them, for in sooth I was the messenger.
 
 ===Chinese===
-「你们已经听说，戴林族（the Daylings）奉派前去协助西奥多夫（Thiodolf），把族矛（folk-spear）直捣进罗马人（the Romans）大军的心脏。他们于是去了；可是六个时辰之后，便有人来到奥特尔（Otter）处，请他把众亲族的大半派到西奥多夫那里去；因为他已得到讯报：一支为数众多的罗马军队正朝林缘逼近，却尚未进入林中，而他极愿在开阔的原野上与他们会战。」
+「你们已经听说，戴林族（the Daylings）奉派前去协助西奥多夫（Thiodolf），把族矛（folk-spear）直捣进罗马人（the Romans）大军的心脏。他们于是去了；可是六个小时之后，便有人来到奥特尔（Otter）处，请他把众亲族的大半派到西奥多夫那里去；因为他已得到讯报：一支为数众多的罗马军队正朝林缘逼近，却尚未进入林中，而他极愿在开阔的原野上与他们会战。」
 「于是各亲族抽签定序，头一签落在埃尔克族（the Elkings）——如你们所知，那是族大势众的一族；随后依次是哈特族（the Hartings）、比明族（the Beamings）、阿尔夫特族（the Alftings）、瓦林族（the Vallings）（也是人多势众的一族）、加尔特族（the Galtings）（其势亦不稍逊）；最后才轮到拉克斯族（the Laxings）；奥塞林族（the Oselings）则请求随埃尔克族同行，奥特尔深以为然，因为他们当中许多人都是弓手。」
 「这些亲族合计一千余人，就此进入了林子；我也随他们同行，因为不瞒你们说，我就是那奉命传信的人。」
 
@@ -5942,7 +5942,7 @@ Then Egil clomb the Speech-Hill, and said:
 “So on we went, and coming to the hither side of that spur beheld those others and Fox with them; and he held in his hand an arrow of the Aliens, and his face was all astir with half-hidden laughter, and he breathed hard, and pointed to the ridge, and somewhat low down on it we saw a steel cap and three spearheads showing white from out a little hollow in its side, but the men hidden by the hollow: so we knew that Fox had been chased, and that the Romans were warned and wary.
 
 ===Chinese===
-「日出之后两个时辰，其中一人回来了，禀报说他已见到罗马人：他们就在一英里之遥的地方用早饭，全不料会有人来袭；『不过，』他说，『他们驻在一道高脊上，从那里可以四望辽阔，无中伏之虞，因为那地方大半光秃无蔽，除了山谷低处东一片榛树、西一丛黑刺李，以及谷底湿地里丛生的灯芯草，再无可以藏身之处——那些草木里藏得住一只鹬，或是一只野兔，却藏不下一个人；还须留意，上那道山脊只有一条山嘴可通，那山嘴光秃得如同我的手掌；所以你们往上走时，会被人看得一清二楚。』」
+「日出之后两个小时，其中一人回来了，禀报说他已见到罗马人：他们就在一英里之遥的地方用早饭，全不料会有人来袭；『不过，』他说，『他们驻在一道高脊上，从那里可以四望辽阔，无中伏之虞，因为那地方大半光秃无蔽，除了山谷低处东一片榛树、西一丛黑刺李，以及谷底湿地里丛生的灯芯草，再无可以藏身之处——那些草木里藏得住一只鹬，或是一只野兔，却藏不下一个人；还须留意，上那道山脊只有一条山嘴可通，那山嘴光秃得如同我的手掌；所以你们往上走时，会被人看得一清二楚。』」
 「这些话是我亲耳听见的。西奥多夫吩咐他领路前往那道山嘴；老赫里乌尔夫（Heriulf）正站在近旁，畅快地大笑道：『好，领路吧，还要快些，免得这一天白白过去，只落得打了几只鹬鸟的收场。』」
 「于是我们继续前进，来到那道山嘴的近旁，望见了先前派出的那几个人，福克斯也在其中；他手里握着一支异族人（the Aliens）的箭，脸上浮动着半藏半露的笑意，呼吸急促，抬手指向山脊；在山脊侧面颇低的地方，我们看见一顶钢盔和三支矛头，从一道小小的凹洼里泛出白光，人却叫凹洼遮住看不见：于是我们明白，福克斯曾遭追击，罗马人也有了警觉，正严阵以待。」
 
@@ -5963,7 +5963,7 @@ Then Egil clomb the Speech-Hill, and said:
 
 ===Chinese===
 「这时我们打定主意，要赶在他们来攻之前先攻上去；于是我方凡带投掷兵器的人都从队列中散出，稍稍向前推进；其余的人里，赫里乌尔夫一马当先，同比明族和埃尔克族的首领们并肩立在最前；西奥多夫则一如其惯常，暂时压后，统领居中的队伍，沃尔夫族（the Wolfings）的大半人马都在他身边。」
-「我们这样布署已定，又稍待片刻，看异族人如何举动；不多时，他们阵中吹响一声战号（war-horn），从披甲步兵的两翼涌出大批弓手、投石手，还有一队骑兵；他们进到弓箭射程之内，射手们摆开疏朗却依然井然的阵列，随即朝我们攻打起来，骑兵则暂时稍稍吊在后面。」
+「我们这样部署已定，又稍待片刻，看异族人如何举动；不多时，他们阵中吹响一声战号（war-horn），从披甲步兵的两翼涌出大批弓手、投石手，还有一队骑兵；他们进到弓箭射程之内，射手们摆开疏朗却依然井然的阵列，随即朝我们攻打起来，骑兵则暂时稍稍吊在后面。」
 「他们的箭收效甚微，他们的弓手在我方弓手面前纷纷倒毙；但他们的投石却狠辣非常，杀伤众多，连我们主阵之中也有人中伤；因为他们投掷的是浑圆的铅弹而非石子，瞄得又准，发得又快；那些人身手又如此轻捷灵便，片刻不停，忽而蹲伏，忽而爬行，忽而四处腾跃，要打中他们，比打中蕨丛里的兔子还难，除非他们逼到极近的地方。」
 
 ===Original===
@@ -5972,7 +5972,7 @@ Then Egil clomb the Speech-Hill, and said:
 “Now could it be seen how the Goths gave way before them to let them into the trap, and then closed around again, and the axes and edge weapons went awork hewing as in a wood; and Heriulf towered over all the press, and the Wolf’s-sister flashed over his head in the summer morning.
 
 ===Chinese===
-「然而这场风暴持续了一阵之后，见我们几乎寸步不移，更无半寸退让，又以箭石还敬箭石，异族人阵中便再度吹响号角；号声一落，弓手们抛下弓，投石手们把投石带缠上头顶，众人都操起刀剑、短矛和带羽的镖箭，奔跃着奋勇扑将上来，直取我们的两翼；骑兵们则催动坐骑，一马当先冲在我军阵前的最前面，宛如一班善良骁勇的甲士。」
+「然而这场风暴持续了一阵之后，见我们几乎寸步不移，更无半寸退让，又以箭石还敬箭石，异族人阵中便再度吹响号角；号声一落，弓手们抛下弓，投石手们把投石带缠上头顶，众人都操起刀剑、短矛和带羽的镖箭，奔跃着奋勇扑将上来，直取我们的两翼；骑兵们则催动坐骑，一马当先冲在我军阵前的最前面，宛如一班精良骁勇的甲士。」
 「这一幕，赫里乌尔夫和他的人都看在眼里，他们发出啸战的呐喊，斧与剑高举过头，迎着敌人冲出，声势可怖，只是或许有些大意。弓手和投石手始终不曾进入他们剑锋可及的范围，只在他们面前四散让开；投石手却逃得不远，随即又投起石来，杀伤了不少人。这时又吹响一声号角，像是要召回骑兵；骑兵们纵然听见，也全不理会，只顾向我们的人催马猛冲，仿佛一班视死如归的勇士。说句实话，那些马既不高大也不骏良，那些人也难胜其任，除了一身悍勇之外别无所长；何况他们的矛短，圆盾又笨重碍手。」
 「这时可以看清，哥特人（the Goths）如何在他们面前让开一条路，诱他们落入彀中，随即又四面重新合拢；斧钺和一切锋刃之器大开大合，如在林中伐木一般劈砍；赫里乌尔夫巍然高踞于整片战团之上，『狼之姊妹』（the Wolf’s-sister）在夏日清晨的天光里，在他头顶上翻飞闪动。」
 
@@ -6271,7 +6271,7 @@ As he sat he strove to think about the Roman host and how he should deal with it
 ===Chinese===
 如今，马克人把赫里乌尔夫安葬在他倒下的山脊顶上，为他堆起一座远远便望得见的巍峨坟丘，又把各族阵亡的武士依次安放在他的四周。因为他们认定，这些人的事迹既是在这片土地上亲手写就，理当长眠于此。至于敌军的尸首，他们只往西坡低处的草坂上拢土一掩了事。
 
-日头在他们的劳作中沉落，夜幕降临；西奥多夫疲惫不堪，很想歇下来睡一觉：但他心事重重，反复思量该把族人引向何方，才能再给罗马人一次痛击；他又想独自走开，寻一处清静地方休息安眠，于是对他素来信重的族人索尔维（Solvi）嘱咐了几句，便走下山脊，进了山脊西南面的一道小谷，离战场不过一浪之地。一道溪水流经谷中，谷的尽头让一片紫杉小林封住——树身低矮，却长得密密匝匝；谷中短草地上，四处散落着灰色的巨石。西奥多夫走到溪边，在一处细流注入水潭的地方停下；潭水复又化作一线细流，沿谷而下，未到紫杉林便折向一旁，从低矮的石檐底下另辟去路，流入一道更宽的山谷。他望着水潭，独自微笑，仿佛想起了什么称心的事；随后他从腰间拔出一柄阔刀，动手切割草皮，直到够用为止；又搬来石块，在潭口筑起一道堤堰，便坐在旁边一块大石上，看潭水渐渐涨满。
+日头在他们的劳作中沉落，夜幕降临；西奥多夫疲惫不堪，很想歇下来睡一觉：但他心事重重，反复思量该把族人引向何方，才能再给罗马人一次痛击；他又想独自走开，寻一处清静地方休息安眠，于是对他素来信重的族人索尔维（Solvi）嘱咐了几句，便走下山脊，进了山脊西南面的一道小谷，离战场不过一弗隆之地。一道溪水流经谷中，谷的尽头让一片紫杉小林封住——树身低矮，却长得密密匝匝；谷中短草地上，四处散落着灰色的巨石。西奥多夫走到溪边，在一处细流注入水潭的地方停下；潭水复又化作一线细流，沿谷而下，未到紫杉林便折向一旁，从低矮的石檐底下另辟去路，流入一道更宽的山谷。他望着水潭，独自微笑，仿佛想起了什么称心的事；随后他从腰间拔出一柄阔刀，动手切割草皮，直到够用为止；又搬来石块，在潭口筑起一道堤堰，便坐在旁边一块大石上，看潭水渐渐涨满。
 
 他坐在那里，本想用心思量罗马大军以及应对的方略；可思绪不由自主地飘散开去，替他描出一幅幅战事过后的生涯图景；于是当夜压在他手头的种种烦难，他一概视而不见，看见的反倒是自己置身于寻常人生百事之中：他仿佛扶着犁柄，走在亲族的耕亩里，西风吹拂着早春初萌的生机；或在炎热的午后挥镰放倒熟麦，男女笑语喧然在侧；或远在密尔克伍德水对岸守望林缘，提防潜行的狼与猞猁，头顶星辰方才初亮，一如此刻；或在初霜未雪之时，手执猎弓或标枪，穿行于风息全静的树林；或在深冬时节，拖着满载猎物的雪橇从林中归来，冒着砭骨的冰风与漫卷的飞雪，走向大屋顶的灯火与乐声，走向堂中的欢谈，走向一张张喜见猎手归来的笑脸；还有满饮的蜜酒，还有北风在古宅四周呜咽的夜里，那一枕酣甜的安眠。
 
@@ -7053,7 +7053,7 @@ Said Asbiorn: “Then I rede thee take Viglund with thee; for he knoweth them ya
 ===Chinese===
 阿斯比约恩说：「盖尔巴尔德，穿过林子、又越过林子那一面、直到西奥多夫驻足之地的条条路径，你都烂熟于心么？要知道黑夜已经临近了。」
 「不算顶熟。」盖尔巴尔德说。
-阿斯比约恩说：「那我劝你带维格伦德同去；因为那些路径他一码一码都认得，知道哪一段坚实、哪一段泥泞。再者，你们最好赶早与西奥多夫相会；因为我料他此刻行得从容——尽管无时不警觉——只因他以为奥特尔不到明日清晨不会开拨。听着，维格伦德！西奥多夫今夜要在河的对岸歇宿，就在群山陡然断作绝壁之处的近旁；那绝壁唤作鸢巢（the Kites’ Nest），河水自东方流来，从崖下奔涌而过：他面前是东部石楠荒原的坦平地面，他打算明日一早趁早取道前行：你们若竭尽全力，便能在他还未上路之前赶到；而你们的讯报必定催他提速，这是无疑的。」
+阿斯比约恩说：「那我劝你带维格伦德同去；因为那些路径他一码一码都认得，知道哪一段坚实、哪一段泥泞。再者，你们最好赶早与西奥多夫相会；因为我料他此刻行得从容——尽管无时不警觉——只因他以为奥特尔不到明日清晨不会开拔。听着，维格伦德！西奥多夫今夜要在河的对岸歇宿，就在群山陡然断作绝壁之处的近旁；那绝壁唤作鸢巢（the Kites’ Nest），河水自东方流来，从崖下奔涌而过：他面前是东部石楠荒原的坦平地面，他打算明日一早趁早取道前行：你们若竭尽全力，便能在他还未上路之前赶到；而你们的讯报必定催他提速，这是无疑的。」
 「你说得是，」盖尔巴尔德道，「我们再不耽搁；就此分道扬镳；珍重！」
 「珍重，」他说，「还有你，维格伦德，临别听我一句：你多半还会见着罗马人，砍出一刀，说不定也挨上一击。因为他们实在是极其强悍的战士。」
 
@@ -7117,7 +7117,7 @@ But as they rode amidst the clear water Wolfkettle lifted up his voice and sang:
  神的梣树摇曳颤栗，绝壁泛着惨白，
  
 
- 恍如诸神初赴战阵时，巨人之父的骸骨。
+ 恍如诸神初赴战阵时，巨人之父的骸骨。」
 
 ===Original===
 And indeed the morning had grown mirky and grey and threatening, and from far away the thunder growled, and the face of the Kite’s Nest showed pale and awful against a dark steely cloud; and a few drops of rain pattered into the smooth water before them from a rag of the cloud-flock right over head. They were in mid stream now, for the water was wide there; on the eastern bank were the warriors gathering, for they had beheld the faring of those men, and the voice of Wolfkettle came to them across the water, so they deemed that great tidings were toward, and would fain know on what errand those were come.
@@ -7183,7 +7183,7 @@ Then the waters of the ford deepened till Hiarandi was wading more than waist-de
  我们要做那风暴，驱赶赤红的大雨，
  
 
- 直到心间战阵的欢畅，把白昼重新带回世上。
+ 直到心间战阵的欢畅，把白昼重新带回世上。」
 
 ===Original===
 As he spake that word they came up through the shallow water dripping on to the bank, and they and the men who abode them on the bank shouted together for joy of fellowship, and all tossed aloft their weapons. The man who had ridden behind Viglund slipped off on to the ground; but Wolfkettle abode in his place behind Geirbald.
@@ -7219,7 +7219,7 @@ Then Thiodolf looked gravely on them, and spake:
  红公鸡可已在宅院上空啼唱？我们迎击仇敌是否已经太迟？
  
 
- 因为依我看来，你们眉宇沉沉，罩着命途的阴影。
+ 因为依我看来，你们眉宇沉沉，罩着命途的阴影。」
 
 ===Original===
 But Geirbald answered:
@@ -7295,7 +7295,7 @@ But Geirbald answered:
  再从那里到盘结的丛林，族径从中劈开一条通路，
  
 
- 直抵中部马克的东缘，贝林族生聚经营之乡。
+ 直抵中部马克的东缘，贝林族生聚经营之乡。」
 
 ===Original===
 Then said Thiodolf in a cold voice, “What then hath befallen Otter?”
@@ -7349,7 +7349,7 @@ Said Geirbald:
  须臾也不为任何看似贵重之物停留，
  
 
- 因为在那里，你将撞上剑锋，撞上人间仇敌的烈焰。
+ 因为在那里，你将撞上剑锋，撞上人间仇敌的烈焰。」
 
 ===Original===
 “Tarry not, Thiodolf, nor turn aback though a new foe followeth on thine heels. No need to question me more; I have no more to tell, save that a woman brought these tidings to us, whom the Hall-Sun had sent with others to watch the ways: and some of them had seen the Romans, who are a great host and no band stealing forth to lift the herds.”
@@ -7513,7 +7513,7 @@ Now all those round about him heard his words, for he spake with a loud voice; a
  看哪，今日的功业何其简易——活着并且得胜，
  
 
- 或者死去，却依然克敌，就在家园的门槛之上。
+ 或者死去，却依然克敌，就在家园的门槛之上。」
 
 ===Original===
 And therewith he gat him down and went afoot to the head of the Wolfing band, a great shout going with him, which was mingled with the voice of the war-horn that bade away.
@@ -7641,7 +7641,7 @@ But when they were all jingling and clashing on together, the dust arising from 
 ===Chinese===
 奥特尔（Otter）与他的人马沿着密尔克伍德水（the Mirkwood-water）一路骑行，途中不作停留，只偶尔驻马让马喘息，直到清晨方才抵达战滩（Battleford）；他们在那里饮马歇马，因为草甸上牧草丰美，河水也近便易取。
 
-于是他们在那里歇了不到一个时辰，吃了些现成易得的食物，便渡过滩头，沿着密尔克伍德水、在树林与河流之间逶迤前行，只是走得比先前慢了，唯恐把马匹累乏；如此直到正午时分，他们才走出林间道路，进入中部马克（Mid-mark）；马克（the Mark）的整个平原一经在眼前展开，他们立刻便望见了多数人料想要见的东西（因为无人怀疑霍斯希尔德（Hrosshild）所报的讯息）——那是一柱浓烟，高高地笔直升入空中，因为午后燠热无风。众人心头顿时怒火升腾，多少强壮的汉子因愤怒而发抖——却无一人因恐惧而抖——其时奥特尔举起右手，直直指向那毁灭与浩劫的凶兆；然而他们并不停留，也没有怎么加快步伐；因为他们知道天黑之前便能抵达贝林汉（Bearham），他们不愿以人困马乏、风尘憔悴之态去迎战罗马人（the Romans）；他们只是稳步骑行向前，一支满怀狂怒的可怖队伍。
+于是他们在那里歇了不到一个小时，吃了些现成易得的食物，便渡过滩头，沿着密尔克伍德水、在树林与河流之间逶迤前行，只是走得比先前慢了，唯恐把马匹累乏；如此直到正午时分，他们才走出林间道路，进入中部马克（Mid-mark）；马克（the Mark）的整个平原一经在眼前展开，他们立刻便望见了多数人料想要见的东西（因为无人怀疑霍斯希尔德（Hrosshild）所报的讯息）——那是一柱浓烟，高高地笔直升入空中，因为午后燠热无风。众人心头顿时怒火升腾，多少强壮的汉子因愤怒而发抖——却无一人因恐惧而抖——其时奥特尔举起右手，直直指向那毁灭与浩劫的凶兆；然而他们并不停留，也没有怎么加快步伐；因为他们知道天黑之前便能抵达贝林汉（Bearham），他们不愿以人困马乏、风尘憔悴之态去迎战罗马人（the Romans）；他们只是稳步骑行向前，一支满怀狂怒的可怖队伍。
 
 他们一路经过诸亲族的居所；不过在贝林族（the Bearings）地界与荒林（the Wildwood）大道之间、河东侧岸上的房舍，除加尔特族（the Galtings）之外都颇为狭小；因为灌木丛林逼近水边，把草甸挤得窄了。但加尔特族是荒林中了不起的猎手与踪迹追踪者；而盖丁族（the Geddings）、埃尔族（the Erings）与威辛族（the Withings）这些较小的家族，则多少仰仗从密尔克伍德水中捕鱼为生（下部马克（the Nether-mark）的拉克斯族（the Laxings）也是如此），因为那一带水中有美好的深潭与洄流，又有阳光晒暖的浅滩，正宜鳟鱼产卵；水中还有一座座河洲（eyot），大多数洲尾都渐次没入砾石浅滩之中。
 
@@ -7824,7 +7824,7 @@ Now Otter had lost of his men some hundred and twenty slain or grievously hurt, 
 
 于是罗马统帅便放马克人自去，转向滩头；马克人此刻缓缓朝他们的马匹走去。然而他们中有许多人埋怨奥特尔，说走了这么远的路、骑得这么急，到头来却只做成这么一点事，未免不妥，还说倘若明天来到，他们绝不会再这样轻易被引开：但如今他们只说事情糟了；因为罗马人会渡河而去，直趋沃尔夫田庄，无人阻挡，焚烧居所，屠戮老人和奴隶，掳走妇孺，还有堂阳——马克人的至宝。其实他们并不知道，一队罗马轻装兵早已渡过河去，袭击了沃尔夫族的居所；只是家族中的老人、孩子和奴隶趁他们陷在宅丘与围院之间纠缠不清时扑了上去，将他们击溃，杀死了许多。
 
-奥特尔和他的人就是这样走向他们的马匹，其时已渐近日落（因为这一切颇费了一些时辰）；他们去到离林边不远的一处高地上，在那里用马匹、树枝和长杆矛尽其所能圈起一道围院；他们设了岗哨，在围院中极为警戒地驻守，入夜后不生一点火，只吃了些随身携带的干粮——为数寥寥——就这样且睡且守望，挨到了天明。而罗马人的主力当夜并没有渡滩，因为他们怕在水中迷了路径，因为这滩头对不识水路的人来说凶险难渡：他们便驻在紧傍水沿的岸上，一心只等天色大亮便立刻渡河。
+奥特尔和他的人就是这样走向他们的马匹，其时已渐近日落（因为这一切颇费了一些时间）；他们去到离林边不远的一处高地上，在那里用马匹、树枝和长杆矛尽其所能圈起一道围院；他们设了岗哨，在围院中极为警戒地驻守，入夜后不生一点火，只吃了些随身携带的干粮——为数寥寥——就这样且睡且守望，挨到了天明。而罗马人的主力当夜并没有渡滩，因为他们怕在水中迷了路径，因为这滩头对不识水路的人来说凶险难渡：他们便驻在紧傍水沿的岸上，一心只等天色大亮便立刻渡河。
 
 这一仗，奥特尔损失了大约一百二十人，或死或重伤，他们把伤者和阵亡者的遗体都带走了。故事没有讲罗马人死了多少，但他们的轻装兵折损甚众，因为马克人转向他们是那样迅疾，而且军中带着马克许多最好的弓手。
 
@@ -7893,7 +7893,7 @@ He said:
 
 ===Chinese===
 想必正是心里转着同样的念头，那位罗马统帅才没有派一个人守卫密尔克伍德水西岸的渡口。罗马人在那里只逗留了不到一个钟头，便各自去了；奥特尔却派了一名快马探子盯住他们，待他们走得干干净净足有半个钟头，他才吩咐部众上马开拔，只留下少数仆役和长老，等西奥多夫进入中部马克时向他报信。
-于是奥特尔率部渡过浅滩，在西岸整队列阵，那时是午后三个钟头稍过。他在那里立了不多时，便望见贝林族草地上起了一阵骚动，看哪，那是西奥多夫部众的先头，他们已出了林子，同他留下的那些人汇合在一处。这先头正是贝林族和沃明族的骑手（因为他们赶过了徒步的其他人）。不难想见，他们望见宅屋余烬未熄时，怒火是何等可怕；奥特尔的人把该讲的都讲了，有些人仍按捺不住，纵马奔向焚毁的房舍去寻亲人的尸身。可到了那里，灰烬之中寻不出一根骸骨，他们的心便宽了；然而他们怒得发狂，有人几乎坐不住马鞍，有人眼中滚下豆大的泪珠，噼啪落地如同雹子——他们是这样急切地想见罗马人的血。于是他们驰回众人先前所在之处，他们的人正同奥特尔的人谈说着奥特尔；贝林族人阴沉地坐在马上，对奥特尔的人颇有愠色。这时，从房舍回来的最前一人朝渡口挥了挥手，一时却说不出话来；但贝林族的首领和族长——一个头发花白、身躯极魁伟的汉子，名叫阿林比约恩（Arinbiorn）——对那人开口道：「黑斯韦恩比约恩（Sweinbiorn the Black），你怎么了？你看见了什么？」
+于是奥特尔率部渡过浅滩，在西岸整队列阵，那时是午后三个钟头稍过。他在那里立了不多时，便望见贝林族草地上起了一阵骚动，看哪，那是西奥多夫部众的先头，他们已出了林子，同他留下的那些人汇合在一处。这先头正是贝林族和沃明族的骑手（因为他们赶过了徒步的其他人）。不难想见，他们望见宅屋余烬未熄时，怒火是何等可怕；奥特尔的人把该讲的都讲了，有些人仍按捺不住，纵马奔向焚毁的房舍去寻亲人的尸身。可到了那里，灰烬之中寻不出一根骸骨，他们的心便宽了；然而他们怒得发狂，有人几乎坐不住马鞍，有人眼中滚下豆大的泪珠，噼啪落地如同雹子——他们是这样急切地想见罗马人的血。于是他们驰回众人先前所在之处，他们的人正同奥特尔的人说着话；贝林族人阴沉地坐在马上，对奥特尔的人颇有愠色。这时，从房舍回来的最前一人朝渡口挥了挥手，一时却说不出话来；但贝林族的首领和族长——一个头发花白、身躯极魁伟的汉子，名叫阿林比约恩（Arinbiorn）——对那人开口道：「黑斯韦恩比约恩（Sweinbiorn the Black），你怎么了？你看见了什么？」
 他说：
 
 ===Original===
@@ -8067,7 +8067,7 @@ And he was very wroth, and turned away; and again there was a murmur and a hum a
 他说话时，四下里响起一片附和的低语；奥特尔却厉声说道，因为他心里伤痛。
 「托尔比约恩，你上了年纪，本不该没有一点审慎。今天你与其在这里撺掇我的年轻武士轻进冒失，还不如到林子里去，照你古老的智慧调度那些妇人和仆役。我就在这里等西奥多夫。」
 托尔比约恩涨红了脸，发起怒来；阿林比约恩说道：
-「这吵的什么！让战公发号施令好了，理当如此：可我如今已算西奥多夫队伍里的人了；是他命我先行赶来，竭力相助。你随你的便，奥特尔：反正西奥多夫一个钟头之内必到；一个钟头里纵能挖许多壕，说实话却杀不了几个人——尤其当敌人全都披坚执锐、专会屠戮妇孺的时候。是啊，就算贝林族的妇人死了个精光，难道提尔会用荒野的石头给我们造出新的来，好配给加尔特族和那些食鱼的家族么？——这固然容易办到，真的。是啊，比同罗马人战斗并且战胜他们，容易多了！」
+「这吵的什么！让战公发号施令好了，理当如此：可我如今已算西奥多夫队伍里的人了；是他命我先行赶来，竭力相助。你随你的便，奥特尔：反正西奥多夫一个钟头之内必到；一个钟头里纵能挖许多壕，说实话却杀不了几个人——尤其当敌人全都披坚执锐、专会屠戮妇孺的时候。是啊，就算贝林族的妇人死了个精光，难道提尔不会用荒野的石头给我们造出新的来，好配给加尔特族和那些食鱼的家族么？——这固然容易办到，真的。是啊，比同罗马人战斗并且战胜他们，容易多了！」
 他怒气冲冲，拨身就走；他周围又起了一阵低语和嗡嗡声。可是当这些人高声争论之际，斯韦恩比约恩一直在同几个年轻汉子低语，这时他把明晃晃的出鞘之剑挥舞在空中，高声说着，随即唱道：
 
 ===Original===
@@ -8286,7 +8286,7 @@ So none gave back a foot, and fierce was the fight about the wedge-array; and th
 ===Chinese===
 可正在此时发生了一桩奇事，说来匪夷所思。罗马人很快察觉了动静，当即分出一半人转身来对付新到之敌，另一半仍旧围住奥特尔的队伍：西奥多夫的楔阵越逼越近，直到眼看就要抵达那应当散开阵形、居高冲杀敌军的地方，被罗马人围困的哥特人也准备从自己一侧发动突击。西奥多夫正统领着大军，人人都在等候进击的号令与信号；可就在他举起破阵犁欲发信号的一霎，一片乌云罩住了他的双眼，眼前的一切他全都看不见了；他踉跄后退，宛如受了致命一击，随即晕厥倒地，其实并没有人击着他。于是楔阵竟在进击将发的一刻顿住，哥特人心头一沉，都道主帅已殒；离他最近的人将他扶起，急忙抬出战场。罗马人也望见他倒下，也道他死了或伤得沉重，一时欢声雷动，更不怠慢，像勇士一般直扑楔阵；须得交代的是，这支人马先前在人数上压过奥特尔之众，如今却在人数上大居劣势，但他们心想，哥特人既因主帅倒下而受挫，未必不能将之吓退；而奥特尔的队伍与大军苦战已久，也已疲乏。然而后者并未看见西奥多夫倒下（因为罗马人密密层层隔在中间），他们扑击得如此凶猛绝伦，竟将当面的罗马人压得退到扑击楔阵的那路人马身上去，而楔阵也岿然不动，毫无惧色；因为紧挨西奥多夫站着的那个人，身躯魁伟、心胆刚勇，名唤索罗尔夫，此时高高抡起一柄大斧，放声呼喊：
 
-“我便是紧挨西奥多夫的人！我便是那不被人推倒便绝不倒下的人，我便是沃尔夫族的索罗尔夫！站稳了，举好盾，只管砍杀，哪怕西奥多夫已经过早地归了诸神！”
+「我便是紧挨西奥多夫的人！我便是那不被人推倒便绝不倒下的人，我便是沃尔夫族的索罗尔夫！站稳了，举好盾，只管砍杀，哪怕西奥多夫已经过早地归了诸神！」
 
 于是无人后退半步，楔阵四周杀得空前惨烈；奥特尔的旧部——只是奥特尔已不在其中，许多旁人也已殒命，如今由老阿林比约恩统领——冲杀得如此猛烈，硬是从敌阵中劈开一条血路，与族人合兵一处，沃尔夫族草场上的战事重又展开。但罗马人也占了一桩便宜：西奥多夫的部下已错失散开阵线、好教人人施展兵刃扑杀罗马人的时机；然而哥特人勇力与人数两皆强盛，罗马人也未能杀入其阵；且如前所述，罗马人本是少数：当初哥特人被其猛攻逼退时，追击而来的尚不足全军一半，而他们连这一半也觉着无须——随战公奥特尔和贝林族的斯韦恩比约恩一同阵亡的人是那样众多，这支队伍在罗马人眼里，不过是一支羸弱易平的孤军罢了。
 
@@ -8316,15 +8316,15 @@ Said an old warrior: “If that be so, Thiodolf, wilt thou blench twice? Is not 
 Therewith he held out Throng-plough to him by the point, and Thiodolf took hold of the hilts and handled it and said: “Let us hasten, while the Gods will have it so, and while they are still suffering me to strike a stroke for the kindred.”
 
 ===Chinese===
-他望着众人的脸说道：“你们这是怎么了，儿郎们？我好端端活着，毫发无损；到底出了什么事？”
+他望着众人的脸说道：「你们这是怎么了，儿郎们？我好端端活着，毫发无损；到底出了什么事？」
 
-一人答道：“你当真是活人，还是从死里回来的人？我们亲眼见你正率我们冲向敌人时倒了下去，仿佛遭了雷殛，都道你死了，或是伤得厉害。如今汉子们正奋勇厮杀；只要你还活着，一切都会安好。”
+一人答道：「你当真是活人，还是从死里回来的人？我们亲眼见你正率我们冲向敌人时倒了下去，仿佛遭了雷殛，都道你死了，或是伤得厉害。如今汉子们正奋勇厮杀；只要你还活着，一切都会安好。」
 
-他便说：“把我熟识的那柄锋刃给我，好教我拿它劈我自己，而不是劈敌人；因为我临阵畏惧，退缩了。”
+他便说：「把我熟识的那柄锋刃给我，好教我拿它劈我自己，而不是劈敌人；因为我临阵畏惧，退缩了。」
 
-一位年老的武士说道：“倘若果真如此，西奥多夫，你还要退缩第二回么？一回还不够么？如今且回到那场硬仗的肉搏里去；你若定要自戕，等仗打完，等我们再得你一份男儿之助以后，再砍不迟。”
+一位年老的武士说道：「倘若果真如此，西奥多夫，你还要退缩第二回么？一回还不够么？如今且回到那场硬仗的肉搏里去；你若定要自戕，等仗打完，等我们再得你一份男儿之助以后，再砍不迟。」
 
-说着，他捏着剑尖把破阵犁递了过去；西奥多夫握住剑柄，掂了一掂，说道：“我们赶快吧，趁诸神还如此安排，趁他们还容我为族人再挥上一剑。”
+说着，他捏着剑尖把破阵犁递了过去；西奥多夫握住剑柄，掂了一掂，说道：「我们赶快吧，趁诸神还如此安排，趁他们还容我为族人再挥上一剑。」
 
 ===Original===
 And therewith he brandished Throng-plough, and went forth toward the battle, and the heart grew hot within him, and the joy of waking life came back to him, the joy which but erewhile he had given to a mere dream.
@@ -8350,11 +8350,11 @@ And he still hurried forward as fast as his old body might go, so that he might 
 ===Chinese===
 说罢他挥起破阵犁，朝战场走去；他心头火热，醒时的生趣回到了身上——那生趣，顷刻之前还被付与了一场空梦。
 
-但那方才责备他的老人俯身从地上捧起锁子铠，在他身后大声喊道：“唉，西奥多夫，你竟要赤身空手闯进这样一场鏖战去么？你身边明明有这样一件堂堂的御剑壁垒！”
+但那方才责备他的老人俯身从地上捧起锁子铠，在他身后大声喊道：「唉，西奥多夫，你竟要赤身空手闯进这样一场鏖战去么？你身边明明有这样一件堂堂的御剑壁垒！」
 
 西奥多夫驻足片刻；正在此时，众人望去，看哪！罗马人已在哥特人面前退却，哥特人随后追击，只是追得迟缓而沉稳。于是西奥多夫什么也顾不得了，疾奔向前；众武士跟着他跑，那老人落在最后，手里捧着锁子铠，口中喃喃念道：
 
-> “滚烫的热血就这样走向暮暝，走向青草之下的世界；
+> 「滚烫的热血就这样走向暮暝，走向青草之下的世界；
 >
 >  沃尔夫族果园结出的果实，转瞬间便要从人间消逝。
 >
@@ -8364,7 +8364,7 @@ And he still hurried forward as fast as his old body might go, so that he might 
 >
 >  一切都将一如往昔：只是我老了，愈发老了，
 >
->  我怕日后的族人，再也见不着这样一个人。”
+>  我怕日后的族人，再也见不着这样一个人。」
 
 这老人仍竭力迈着老迈之躯向前赶路，好把锁子铠这护身之宝裹上西奥多夫的身子。
 
@@ -8382,7 +8382,7 @@ So at last Thiodolf led forward with Throng-plough held aloft in his right hand;
 
 族人就这样迟疑了一会儿，他们心中惶惑，士气低落，因为西奥多夫不像往常那样，如鹰隼扑向猎物一般飞袭敌人。至于罗马人，他们此刻已经立定，重新面向敌人，而且占了居高临下之利，因为田野朝着沃尔夫族居地的方向渐渐上升；他们见哥特人踌躇不前、按兵不动，便重新鼓起了勇气。但太阳正在西沉，暮色已迫在眉睫。
 
-于是西奥多夫终于率军向前，右手高举着破阵犁；左手却向身侧伸了出去，仿佛正牵着什么人同行。他一边走，一边喃喃自语：“这些可诅咒的地底儿郎几时才肯给我们让开路，好教我们两人独自在一起，在花间日影里彼此相悦？”
+于是西奥多夫终于率军向前，右手高举着破阵犁；左手却向身侧伸了出去，仿佛正牵着什么人同行。他一边走，一边喃喃自语：「这些可诅咒的地底儿郎几时才肯给我们让开路，好教我们两人独自在一起，在花间日影里彼此相悦？」
 
 ===Original===
 Now as the two hosts drew near to one another, again came the sound of trumpets afar off, and men knew that this would be succour coming to the Romans from their main-battle, and the Romans thereon shouted for joy, and the host of the kindreds might no longer forbear, but rushed on fiercely against them; and for Thiodolf it was now come to this, that so entangled was he in his dream that he rather went with his men than led them. Yet had he Throng-plough in his right hand, and he muttered in his beard as he went, “Smite before! smite behind! and smite on the right hand! but never on the left!”
@@ -8392,7 +8392,7 @@ Thus then they met, and as before, neither might the Goths sweep the Romans away
 Yet still fought the warriors of the kindred most valiantly, making stand and facing the foe again and again in knots of a score or two score, or maybe ten score; and though many a man was slain, yet scarce any one before he had slain or hurt a Roman; and some there were, and they the oldest, who fought as if they and the few about them were all the host that was left to the folk, and heeded not that others were driven back, or that the Romans gathered about them, cutting them off from all succour and aid, but went on smiting till they were felled with many strokes.
 
 ===Chinese===
-两军渐渐相近时，远方又传来号角之声，众人明白这必是罗马人的主阵派来了援兵；罗马人闻声顿时欢声大作，族人的大军再也不能隐忍，向他们猛扑过去；至于西奥多夫，事到如今已到了这般地步：他深陷梦中，与其说是统领部众，不如说是随着部众而行。然而他右手仍握着破阵犁，一路对着胡须喃喃念叨：“前面砍！后面砍！右手边砍！左手边却决计不砍！”
+两军渐渐相近时，远方又传来号角之声，众人明白这必是罗马人的主阵派来了援兵；罗马人闻声顿时欢声大作，族人的大军再也不能隐忍，向他们猛扑过去；至于西奥多夫，事到如今已到了这般地步：他深陷梦中，与其说是统领部众，不如说是随着部众而行。然而他右手仍握着破阵犁，一路对着胡须喃喃念叨：「前面砍！后面砍！右手边砍！左手边却决计不砍！」
 
 两军就这样接了阵，同先前一样，哥特人扫荡不开罗马人，罗马人也冲不垮哥特人使之溃逃；然而族中许多人焦虑不安，因为他们知道罗马人的救兵将到，听那号角声越来越近、越来越欢；末了，当族人的战士渐渐打得力乏之际，那些号角声简直如在耳畔，又传来步兵踏地的雷鸣，他们知道一支生力大军已经压到；这时，先前与之厮杀的那些敌人在他们面前分开，向左右两边退闪，生力军从中间穿过，如开闸的河水一般扑向哥特人。他们进击得极有法度，队伍始终不乱，却又迅捷无比，一路砍杀推挤着前进，就这样冲破了哥特大军的阵线，把他们朝着四面八方赶下坡去。
 
@@ -8450,13 +8450,13 @@ Said the lad; “My name is Ali the son of Grey, and I come with a message from 
 
 可就在此时，军中传开了话，说西奥多夫确实没有阵亡。他缓缓缓过神来，却又不复是从前的自己：他坐在自家部众中间，郁郁寡欢，一言不发，与平素的性情截然相反；要知道他向来是个快活人，一个乐天的汉子。
 
-马克人此刻所驻的山脊中央，未在鏖战中阵亡或重伤的骁将、队官与智者们围坐成一圈，西奥多夫就坐在众人当中，颓然坐地，下巴垂抵胸前，与其说是大军统帅端坐于部属之间，看着倒像个被俘之人；何况他的剑鞘空空如也——破阵犁从他手中跌落时，被践踏于脚下，在乱军之中失了踪影。他就这么坐着，那一圈人中众人黯然望着他：如贝林族的阿林比约恩、与他同族的沃尔夫凯特尔和索罗尔夫、埃尔克族的希亚兰迪、希尔丁族的盖尔巴尔德——那位林中信使，还有曾亲见罗马城郭的福克斯，以及其他许多人。这时已是夜里，人们在营地四周燃起了火堆，因为他们说，罗马人若有意来寻，自知道该往哪里找；那些火堆旁，人们就着能弄到手的饮食吃着喝着，而那一圈人正当中燃着最大的一堆火，众人面朝它去求计议与援助，因为在别处谁也不说“我们如今怎么办？”——他们心头沉重，计无所出，因为眼看胜利就要到手之际，诸神却把它从他们手中夺走了。
+马克人此刻所驻的山脊中央，未在鏖战中阵亡或重伤的骁将、队官与智者们围坐成一圈，西奥多夫就坐在众人当中，颓然坐地，下巴垂抵胸前，与其说是大军统帅端坐于部属之间，看着倒像个被俘之人；何况他的剑鞘空空如也——破阵犁从他手中跌落时，被践踏于脚下，在乱军之中失了踪影。他就这么坐着，那一圈人中众人黯然望着他：如贝林族的阿林比约恩、与他同族的沃尔夫凯特尔和索罗尔夫、埃尔克族的希亚兰迪、希尔丁族的盖尔巴尔德——那位林中信使，还有曾亲见罗马城郭的福克斯，以及其他许多人。这时已是夜里，人们在营地四周燃起了火堆，因为他们说，罗马人若有意来寻，自知道该往哪里找；那些火堆旁，人们就着能弄到手的饮食吃着喝着，而那一圈人正当中燃着最大的一堆火，众人面朝它去求计议与援助，因为在别处谁也不说「我们如今怎么办？」——他们心头沉重，计无所出，因为眼看胜利就要到手之际，诸神却把它从他们手中夺走了。
 
-可就在这一片沉郁之中，最外那圈人外头起了一阵小小的骚动，人群分开了，一个小伙子穿过众人来到众首领跟前，说道：“谁肯带我去见战公？”
+可就在这一片沉郁之中，最外那圈人外头起了一阵小小的骚动，人群分开了，一个小伙子穿过众人来到众首领跟前，说道：「谁肯带我去见战公？」
 
-西奥多夫就在这少年身旁，却一声也不答；阿林比约恩便道：“这儿坐着的那位便是战公：你对他说吧，兴许他还肯听：不过先说说，你是什么人？”
+西奥多夫就在这少年身旁，却一声也不答；阿林比约恩便道：「这儿坐着的那位便是战公：你对他说吧，兴许他还肯听：不过先说说，你是什么人？」
 
-少年答道：“我叫阿里，是格雷的儿子，我从堂阳和林中留守的人们那里带来一个口信。”
+少年答道：「我叫阿里，是格雷的儿子，我从堂阳和林中留守的人们那里带来一个口信。」
 
 ===Original===
 Now when he named the Hall-Sun Thiodolf started and looked up, and turning to his left-hand said, “And what sayeth thy daughter?”
@@ -8472,17 +8472,17 @@ Men did not heed that he said *thy* daughter, but deemed that he said *my* daugh
 “Yea,” said the lad, “but in your company, for ye will be coming straightway and I know all the ways closely; and there is need for a guide through the dark night as ye will see presently.”
 
 ===Chinese===
-他一提堂阳之名，西奥多夫便猛然抬头，转向左手边说道：“你的女儿怎么说？”
+他一提堂阳之名，西奥多夫便猛然抬头，转向左手边说道：「你的女儿怎么说？」
 
 众人没有留意他说的是*你的*女儿，只当他说的是*我的*女儿，因为他一向以她义父自居，惯于这样称呼她。阿里便说道：
 
-“战公和各位首领，堂阳这样说：‘我晓得，到这个时候奥特尔已经殒命，还有许多别的人也一样；你们已被罗马人击破追杀，如今你们心中已没什么良策，只有就地迎敌、在那儿壮烈赴死一途。但如今照我的吩咐行事——我也是奉命传话——那么无论谁死谁活，各族终将克敌制胜，得以存活而壮大。你们要这样办：罗马人料定你们明日要么还在此处，要么已作溃散之人渡河而逃，他们必将倾全军来扑你们，随后照他们的方式在沃尔夫田庄筑起军垒，把火与剑和奴役的锁链带进马克的每一个家族。所以你们要兜一个圈子，进入那些宅子西北面的林中，取道前往中部马克的廷场。谁知道呢，明日我们说不定要再扑这伙强盗一场？待到我们能当面相商、共谋大计时，你们还会听到更多的安排；因为我们留守之人对这些罗马人的路数知道得颇为真切。快动身吧！莫让青草在你们脚下长出来！’
+「战公和各位首领，堂阳这样说：『我晓得，到这个时候奥特尔已经殒命，还有许多别的人也一样；你们已被罗马人击破追杀，如今你们心中已没什么良策，只有就地迎敌、在那儿壮烈赴死一途。但如今照我的吩咐行事——我也是奉命传话——那么无论谁死谁活，各族终将克敌制胜，得以存活而壮大。你们要这样办：罗马人料定你们明日要么还在此处，要么已作溃散之人渡河而逃，他们必将倾全军来扑你们，随后照他们的方式在沃尔夫田庄筑起军垒，把火与剑和奴役的锁链带进马克的每一个家族。所以你们要兜一个圈子，进入那些宅子西北面的林中，取道前往中部马克的廷场。谁知道呢，明日我们说不定要再扑这伙强盗一场？待到我们能当面相商、共谋大计时，你们还会听到更多的安排；因为我们留守之人对这些罗马人的路数知道得颇为真切。快动身吧！莫让青草在你们脚下长出来！』
 
-“‘至于你，西奥多夫，等我们见面时我还有话要说；因为我知道，此刻你还听不进我的话。’堂阳的话就是这些。”
+「『至于你，西奥多夫，等我们见面时我还有话要说；因为我知道，此刻你还听不进我的话。』堂阳的话就是这些。」
 
-“战公，你要开口么？”阿林比约恩说。西奥多夫却摇头。阿林比约恩又道：“要我替你说么？”西奥多夫点头称是。阿林比约恩便道：“格雷的儿子阿里，你要回去见差你来的那位么？”
+「战公，你要开口么？」阿林比约恩说。西奥多夫却摇头。阿林比约恩又道：「要我替你说么？」西奥多夫点头称是。阿林比约恩便道：「格雷的儿子阿里，你要回去见差你来的那位么？」
 
-“是，”少年道，“不过要与你们同行，因为你们即刻便要动身，而这一带的路径我全都了如指掌；黑夜之中须有人引路，这一点你们马上就会明白。”
+「是，」少年道，「不过要与你们同行，因为你们即刻便要动身，而这一带的路径我全都了如指掌；黑夜之中须有人引路，这一点你们马上就会明白。」
 
 ===Original===
 Then stood up Arinbiorn and said: “Chiefs and captains, go ye speedily and array your men for departure: bid them leave all the fires burning and come their ways as silently as maybe; for now will we wend this same hour before moonrise into the Wildwood and the Thing-stead of Mid-mark; thus saith the War-duke.”
@@ -8496,13 +8496,13 @@ But when they were gone, and Arinbiorn and Thiodolf were left alone, Thiodolf li
 So they spake, and Thiodolf stood up and seemed of better cheer. But presently the whole host was afoot, and they went their ways warily with little noise, and wound little by little about the Wolfing meadow and about the acres towards the wood at the back of the Houses; and they met nothing by the way except an out-guard of the Romans, whom they slew there nigh silently, and bore away their bodies, twelve in number, lest the Romans when they sent to change the guard, should find the slain and have an inkling of the way the Goths were gone; but now they deemed that the Romans might think their guard fled, or perchance that they had been carried away by the Gods of the woodland folk.
 
 ===Chinese===
-于是阿林比约恩站起身来，说道：“各位首领、各位队官，快去整顿你们的人马准备启程：吩咐弟兄们让火堆照旧燃着，各自上路，愈是悄然无声愈好；因为此刻，趁月亮未升，我们便要动身开进荒林，前往中部马克的廷场；战公如此吩咐。”
+于是阿林比约恩站起身来，说道：「各位首领、各位队官，快去整顿你们的人马准备启程：吩咐弟兄们让火堆照旧燃着，各自上路，愈是悄然无声愈好；因为此刻，趁月亮未升，我们便要动身开进荒林，前往中部马克的廷场；战公如此吩咐。」
 
 待众人散去，只剩阿林比约恩与西奥多夫两人，西奥多夫抬起头来，缓缓地、艰难地说道：
 
-“阿林比约恩，我谢谢你：你来统率这支族人，做得对：至于我，有一样东西压在我身上，我不知它是生是死；所以我再也不能做你们的统帅了，因为如今我已在战阵之前退缩过两回了。但尽管差遣我，我必服从；把剑放进我手里，我便挥砍，直到那位神明把它从我手中夺去，就像今日夺去破阵犁一样。”
+「阿林比约恩，我谢谢你：你来统率这支族人，做得对：至于我，有一样东西压在我身上，我不知它是生是死；所以我再也不能做你们的统帅了，因为如今我已在战阵之前退缩过两回了。但尽管差遣我，我必服从；把剑放进我手里，我便挥砍，直到那位神明把它从我手中夺去，就像今日夺去破阵犁一样。」
 
-“这样很好，”阿林比约恩道，“明日你兴许便会遇上那位神明，举剑与他相抗，要么将他制服，要么做一个骄傲而勇毅的汉子，去见你的列祖列宗。”
+「这样很好，」阿林比约恩道，「明日你兴许便会遇上那位神明，举剑与他相抗，要么将他制服，要么做一个骄傲而勇毅的汉子，去见你的列祖列宗。」
 
 他们这样说着，西奥多夫站起身来，神色似已宽解。不多时全军都已起行，他们小心翼翼、悄然无声地上路，绕着沃尔夫族草场和耕亩一带缓缓迂回，朝宅后的树林行去；一路上再无所遇，只撞见罗马人的一处外哨，他们几无声息地将哨兵尽数杀却，把尸首——共十二具——一并抬走，免得罗马人换岗时发现死者，从而窥破哥特人去向的端倪；不过此刻他们心想，罗马人或许会当那队哨兵逃走了，又或者以为他们被林中部族的神明摄去了。
 
@@ -8520,7 +8520,7 @@ Now came Thiodolf and Arinbiorn and other leaders into the ring of men before he
 ===Chinese===
 他们就这样进了树林。阿林比约恩和众首领本想取通往廷场的众人大道直抵彼处；少年阿里一听却笑了，说道：
 
-“你们今夜若想睡上一觉，就得走另一条路。堂阳早已差我们把它堵了个严实，好防备敌人——大树连枝带杈整个儿伐倒在路上。你们准会看到，廷场已围得如城堡一般，入口极难寻觅；不过我自会带你们进去。”
+「你们今夜若想睡上一觉，就得走另一条路。堂阳早已差我们把它堵了个严实，好防备敌人——大树连枝带杈整个儿伐倒在路上。你们准会看到，廷场已围得如城堡一般，入口极难寻觅；不过我自会带你们进去。」
 
 他毫不耽搁，随即引路，不多时他们便来到廷场近旁。那地方围得极是巧妙，人若要进去，必须走一条窄道，两侧各有一道树干排成的围栏，曲折向内，宛如园囿中的迷宫。大军于是徒步鱼贯而行，因为这是圣地，任何牲畜都不得踏足其中，马匹便都留在外头：他们又这样缓缓地、极安静地进入了廷场的围院；看哪，那里已有许多人在，沃尔夫族、贝林族和其余各族聚在那里；这些人虽非盛年战士，然而除了幼童和体弱的妇人之外，人人都持有这样那样的兵器；他们队列整肃，或立或坐，俨然以待战之众。围栏边缘搭起了树枝与灯芯草的棚屋，供较弱的女人、老人和孩子栖身，因为堂阳吩咐过，判决环和言语丘四周的空地须得清空，如同要开一场盛大的族民大会一般，好让战士们有地方在那里集结列阵。前述棚屋四周燃着几处炊火，既不多也不旺，还朝着罗马人那一面用枝条编的屏障遮了起来；因为堂阳不愿他们点起灯来，给自己的仇敌当寻路的标记。再者，这壁垒之中人声稀落，因为凡是尚分得清左右手的人，心心念念只在战斗，只在那要毁灭各族的大敌的覆亡上。
 
@@ -8540,13 +8540,13 @@ Then she spake again: “O War-duke, thy mouth is silent; speak to this warrior 
 Then Thiodolf abode a while with his head down cast; his bosom heaved, and he set his left hand to his swordless scabbard, and his right to his throat, as though he were sore troubled with something he might not tell of: but at last he lifted up his head and spoke to Arinbiorn, but slowly and painfully, as he had spoken before:
 
 ===Chinese===
-“万福，提尔的儿郎们！此刻重见你们，我觉得仿佛一切都已到手：等待的时日令人困乏，我们从早到晚天天担着恐惧的重担，一觉醒来，立时便想起它来。可如今你们回来了——哪怕这廷场此刻是被沃尔夫族大屋顶的烈焰、而非这些月光照亮；哪怕我们不得不从头再来，另寻新的居所、别的水流和别的草场，曾居于马克的人们，其各族仍将壮大起来，没有任何东西能荫蔽遮压他们：纵使野兽和罗马人住在他们的旧地上，这些各族仍会在荒林中开出新的林间空地；他们的功业将使别的水流也名扬于世，那些水流至今未曾见识过人的功业；他们将催令大地在他们的居所四周多多出产，以造福各族。提尔的儿郎们啊，你们的面容友善而无惧色，那震慑列邦的威势不曾吓倒你们，正如那沿着草坡滚滚冲下的野牛不曾吓倒你们一样。今夕乐哉，哥特人的子孙们，然而明朝之晨，其乐更甚。”
+「万福，提尔的儿郎们！此刻重见你们，我觉得仿佛一切都已到手：等待的时日令人困乏，我们从早到晚天天担着恐惧的重担，一觉醒来，立时便想起它来。可如今你们回来了——哪怕这廷场此刻是被沃尔夫族大屋顶的烈焰、而非这些月光照亮；哪怕我们不得不从头再来，另寻新的居所、别的水流和别的草场，曾居于马克的人们，其各族仍将壮大起来，没有任何东西能荫蔽遮压他们：纵使野兽和罗马人住在他们的旧地上，这些各族仍会在荒林中开出新的林间空地；他们的功业将使别的水流也名扬于世，那些水流至今未曾见识过人的功业；他们将催令大地在他们的居所四周多多出产，以造福各族。提尔的儿郎们啊，你们的面容友善而无惧色，那震慑列邦的威势不曾吓倒你们，正如那沿着草坡滚滚冲下的野牛不曾吓倒你们一样。今夕乐哉，哥特人的子孙们，然而明朝之晨，其乐更甚。」
 
 许多人听到了她的话，一阵欣喜的低语传遍了众人的行列：因为他们认为她的话预兆着胜利。
 
 正当她说着话的当儿，那轮月亮——大军初入林时从中部马克地上升起的——已经高过了环立廷场四周、如一道绿墙般的参天大树，把清辉照在聚集的人群上，又从战士们的甲兵上泛起冷冷的闪光。堂阳掀去深蓝斗篷，一身金绣衣装站起身来；衣上闪映的灰白月光，恍如尤尔节午夜悬在某座殿堂屋檐下的一根冰柱——其时堂内盛宴正酣，堂外天地寂然，笼在十个星期的霜夜之中。
 
-她又说道：“战公啊，你的嘴闭而不言；请对这位贝林族的战士说，让他吩咐大军如何行动；因为你们二人都有智谋，而今夜的分分秒秒都弥足珍贵，不该虚掷；因为它们将带来沃尔夫族的得救、贝林族的复仇，以及所有各族重燃的希望。”
+她又说道：「战公啊，你的嘴闭而不言；请对这位贝林族的战士说，让他吩咐大军如何行动；因为你们二人都有智谋，而今夜的分分秒秒都弥足珍贵，不该虚掷；因为它们将带来沃尔夫族的得救、贝林族的复仇，以及所有各族重燃的希望。」
 
 西奥多夫垂着头呆立了一阵；他胸膛起伏，左手按着空空的无剑之鞘，右手扼着自己的喉咙，仿佛被什么难言之事苦苦煎熬着：但末了他终于抬起头来，对阿林比约恩说话，仍旧像先前那样缓慢而艰难：
 
@@ -8562,15 +8562,15 @@ So he spake, and even as he bade them, they made no sound save a joyous murmur; 
 “Now it seems to me not so much as if we had vanquished the foe and were safe and at rest, but rather as if we had no foemen and never have had. Deep peace is on me, though hitherto I have been deemed a wrathful man, and it is to me as if the kindreds that I love had filled the whole earth, and left no room for foemen: even so it may really be one day. Tonight it is well, yet tomorrow it shall be better. What thine errand may be, Thiodolf, I scarce know; for something hath changed in thee, and thou art become strange to us. But as for mine errand, I will tell it thee; it is that I am seeking Otter of the Laxings, my friend and fellow, whose wisdom my foolishness drave under the point and edge of the Romans, so that he is no longer here; I am seeking him, and tomorrow I think I shall find him, for he hath not had time to travel far, and we shall be blithe and merry together. And now will I sleep; for I have bidden the watchers awaken me if any need be. Sleep thou also, Thiodolf! and wake up thine old self when the moon is low.” Therewith he laid himself down under the lee of the pile of faggots, and was presently asleep.
 
 ===Chinese===
-“贝林族的首领，登上言语丘去，以你的智慧向众人训话，让他们知道：明日破晓、日出之前，凡是力所能及、又未受诸神禁阻的人，都要各尽其力去建功，为自己赢得安息，为各族赢得新的功业之日。”
+「贝林族的首领，登上言语丘去，以你的智慧向众人训话，让他们知道：明日破晓、日出之前，凡是力所能及、又未受诸神禁阻的人，都要各尽其力去建功，为自己赢得安息，为各族赢得新的功业之日。」
 
 说罢他又垂下头去，堂阳斜睨了他一眼。阿林比约恩则攀上言语丘，说道：
 
-“各族的人们，我们初遇罗马人与之交战，至今不过寥寥数日；交手之间，时而我们占上风，时而他们占上风，这在战争中本是常事：因为他们是人，我们也丝毫不逊于人。但如今要仔细想想你们将怎么办；我们再也不能容忍这些外来者住在我们家中，我们要么死去，要么夺回自己的一切：而那一切并不仅仅是几件攒下备用的器物，也不是几头牛牲，更不是几根木料堆起来的一所住屋，而是我们在这亲手开辟的土地上亲手创立的生活。我给你们指不出别的路，因为本就别无选择。如今我们在这荒林中一无所有：我们的孩子多半正在家中啼哭着唤我们，我们的妻子正在宅中苦苦盼我们，我们若不怀着善意回到她们身边，罗马人便要带着狠心到她们跟前。再者，下面平原上，我们的车垒正缓缓向我们这边靠近，随同它的还有我们的许多生计家当——那是小事，丢了还能再置；但那里还有我们的战旗和亲族的徽号，那是大事。而横隔在这一切与我们之间的东西并不多：不过是一队勇武之士，几柄剑几杆矛，几处创伤，以及在众人赞颂声中赴死的指望；不出两三个时辰，你们便要动身穿过去。我不必问你们愿不愿意，因为我知道你们必然愿意；所以我说完之后，不要呼喊，不要以剑击盾，因为我们离那座住着我们死敌的宅子并不很远。让各人尽量歇息，若能睡着，便披着甲胄、枕着兵刃睡去；等队长们和统领百人、廿人的头领们再把你唤醒时，不要以为还是夜里，只管归到你的亲族兄弟当中你的位置上，准备尽可能悄无声息地穿林而行。战公要我说的，如今都说尽了；明日，冲杀在最前的人自会见到他，因为他渴念着沃尔夫族大堂庆典之日他的座席呢。”
+「各族的人们，我们初遇罗马人与之交战，至今不过寥寥数日；交手之间，时而我们占上风，时而他们占上风，这在战争中本是常事：因为他们是人，我们也丝毫不逊于人。但如今要仔细想想你们将怎么办；我们再也不能容忍这些外来者住在我们家中，我们要么死去，要么夺回自己的一切：而那一切并不仅仅是几件攒下备用的器物，也不是几头牛牲，更不是几根木料堆起来的一所住屋，而是我们在这亲手开辟的土地上亲手创立的生活。我给你们指不出别的路，因为本就别无选择。如今我们在这荒林中一无所有：我们的孩子多半正在家中啼哭着唤我们，我们的妻子正在宅中苦苦盼我们，我们若不怀着善意回到她们身边，罗马人便要带着狠心到她们跟前。再者，下面平原上，我们的车垒正缓缓向我们这边靠近，随同它的还有我们的许多生计家当——那是小事，丢了还能再置；但那里还有我们的战旗和亲族的徽号，那是大事。而横隔在这一切与我们之间的东西并不多：不过是一队勇武之士，几柄剑几杆矛，几处创伤，以及在众人赞颂声中赴死的指望；不出两三个小时，你们便要动身穿过去。我不必问你们愿不愿意，因为我知道你们必然愿意；所以我说完之后，不要呼喊，不要以剑击盾，因为我们离那座住着我们死敌的宅子并不很远。让各人尽量歇息，若能睡着，便披着甲胄、枕着兵刃睡去；等队长们和统领百人、廿人的头领们再把你唤醒时，不要以为还是夜里，只管归到你的亲族兄弟当中你的位置上，准备尽可能悄无声息地穿林而行。战公要我说的，如今都说尽了；明日，冲杀在最前的人自会见到他，因为他渴念着沃尔夫族大堂庆典之日他的座席呢。」
 
 他这样说罢，众人果如他所吩咐，除了一阵欢喜的低语外再无声响；随即大部分人便去就寝，如同明日还须操办大事的人们一般；因为他们深谙战阵之道。于是全军都卧倒在地，只有奉命守夜的人，以及阿林比约恩、西奥多夫和堂阳还站着；他们三人仍立在一处；阿林比约恩说道：
 
-“此刻在我看来，倒不像是我们已战胜了仇敌、安然无忧地歇息，倒像是我们根本没有什么仇敌，而且从来不曾有过。一种深深的安宁笼罩着我，虽然直到如今人们都当我是个暴性子的人；在我感觉里，仿佛我所爱的各族人已经住满了整个大地，再没有给仇敌留下寸土：说不定有一天，情形当真如此。今夜已经很好，而明天将更好。你的使命是什么，西奥多夫，我几乎说不上来；因为你身上有什么东西变了，你对我们变得陌生了。至于我的使命，我愿告诉你；那就是我在寻找拉克斯族的奥特尔，我的朋友和同伴，是我的愚妄把他的智慧驱到了罗马人的刀锋剑刃之下，以致他已不在人间；我在寻他，我想明日我就会找到他，因为他还来不及走远，我们还要在一处欢欢喜喜、快快活活。如今我要睡了；我已吩咐守夜的人，若有需要便唤醒我。你也睡吧，西奥多夫！待月亮低垂时醒来，还做你从前的自己。”说罢，他就在那堆柴薪的背风处躺下，不多时便睡着了。
+「此刻在我看来，倒不像是我们已战胜了仇敌、安然无忧地歇息，倒像是我们根本没有什么仇敌，而且从来不曾有过。一种深深的安宁笼罩着我，虽然直到如今人们都当我是个暴性子的人；在我感觉里，仿佛我所爱的各族人已经住满了整个大地，再没有给仇敌留下寸土：说不定有一天，情形当真如此。今夜已经很好，而明天将更好。你的使命是什么，西奥多夫，我几乎说不上来；因为你身上有什么东西变了，你对我们变得陌生了。至于我的使命，我愿告诉你；那就是我在寻找拉克斯族的奥特尔，我的朋友和同伴，是我的愚妄把他的智慧驱到了罗马人的刀锋剑刃之下，以致他已不在人间；我在寻他，我想明日我就会找到他，因为他还来不及走远，我们还要在一处欢欢喜喜、快快活活。如今我要睡了；我已吩咐守夜的人，若有需要便唤醒我。你也睡吧，西奥多夫！待月亮低垂时醒来，还做你从前的自己。」说罢，他就在那堆柴薪的背风处躺下，不多时便睡着了。
 
 ## XXVI Thiodolf Talketh with the Wood-Sun / ## XXVI 西奥多夫与林阳谈说
 
@@ -8664,7 +8664,7 @@ Thiodolf lingered not; for a moment it was to him as if all that past time had n
 
 于是堂阳在营地的岑寂之中柔声说道：
 
-“我说过，今夜的分分刻刻都甚珍贵，而它们正飞快流逝；也许在天明大军惊动之前，你还有许多话要说、许多事要做。所以随我走一小段路，好教你听闻新的讯报，思量身处其中当以何为上。”
+「我说过，今夜的分分刻刻都甚珍贵，而它们正飞快流逝；也许在天明大军惊动之前，你还有许多话要说、许多事要做。所以随我走一小段路，好教你听闻新的讯报，思量身处其中当以何为上。」
 
 她不再多言，牵起他的手引他前行；他任她引着走，一言不发。两人出了营地走入林中，无人阻拦，走了长长一段路；山毛榉叶之下只剩月光的一线微明，不久，西奥多夫的双足便仿佛自行迈动了；因为他们踏上了一条他熟得不能再熟的小径。
 
@@ -8672,7 +8672,7 @@ Thiodolf lingered not; for a moment it was to him as if all that past time had n
 
 西奥多夫没有迟疑；有一瞬间，在他看来，仿佛往昔那段时光从未有过，其中的战斗与匆促、希望与忧惧不过是些幻景，是一场梦里未及出口的言语。他径直走到她跟前，在她身旁坐下，伸手揽住她的双肩，想握过她的手来抚爱；她却几乎不动，仿佛全不理会他。堂阳立在他们面前，对他们凝望了片刻，随即开口说话；可她的声音初响时，林阳似乎颤动了一下，却仍旧掩着面。堂阳说道：
 
-> “两重忧伤现在我眼前，各在长成的伟岸心中；
+> 「两重忧伤现在我眼前，各在长成的伟岸心中；
 >
 >  要将它们尽数化作欢欣，已越出命运的权能。
 >
@@ -8742,7 +8742,7 @@ Thiodolf lingered not; for a moment it was to him as if all that past time had n
 >
 >  我将命我威武的父亲加以抉择：是生中之死，
 >
->  还是死中之生的凯旋，与那加冕的争战之终。”
+>  还是死中之生的凯旋，与那加冕的争战之终。」
 
 ===Original===
 Ere she had ended, the Wood-Sun let her hands fall down, and showed her face, which for all its unpaled beauty looked wearied and anxious; and she took Thiodolf’s hand in hers, while she looked with eyes of love upon the Hall-Sun, and Thiodolf laid his cheek to her cheek, and though he smiled not, yet he seemed as one who is happy. At last the Wood-Sun spoke and said:
@@ -8782,7 +8782,7 @@ Ere she had ended, the Wood-Sun let her hands fall down, and showed her face, wh
 ===Chinese===
 她话音未落，林阳便垂下双手，露出了面容；那张脸美色丝毫不减，却显得疲惫而忧惶。她把西奥多夫的手握在自己手中，一面以满怀爱意的眼睛望着堂阳；西奥多夫把自己的脸颊贴上她的脸颊，虽然没有笑，神情却像一个幸福的人。终于，林阳开口说道：
 
-> “女儿，你说的是实情：我并非威力之神，
+> 「女儿，你说的是实情：我并非威力之神，
 >
 >  然而我出于他们的族类，以他们的思想思考，以他们的目光观看，
 >
@@ -8812,7 +8812,7 @@ Ere she had ended, the Wood-Sun let her hands fall down, and showed her face, wh
 >
 >  然而你还会再见到他一次，尽管我不会再见，
 >
->  他焕发着那份怀着希望、且不徒然消逝的欢欣。”
+>  他焕发着那份怀着希望、且不徒然消逝的欢欣。」
 
 ===Original===
 Then came the Hall-Sun close to her, and knelt down by her, and laid her head upon her knees and wept for love of her mother, who kissed her oft and caressed her; and Thiodolf’s hand strayed, as it were, on to his daughter’s head, and he looked kindly on her, though scarce now as if he knew her. Then she arose when she had kissed her mother once more, and went her ways from that wood-lawn into the woods again, and so to the Folk-mote of her people.
@@ -8832,17 +8832,17 @@ He said, “I must now say, I wot not; though time was I had said, It shall abid
 ===Chinese===
 于是堂阳走近她，跪在她身旁，把头伏在她膝上，因对母亲的爱而哭泣；母亲频频吻她、抚爱她；西奥多夫的手仿佛不由自主地移到女儿头上，他温存地望着她，虽然此刻他已几乎像不认得她似的。她又吻了母亲一次，便起身离开那片林中草地，重又走入林中，往她族人的族民大会去了。
 
-待那两人重又独自相对时，林阳开口道：“西奥多夫，你能听见我并领会我么？”
+待那两人重又独自相对时，林阳开口道：「西奥多夫，你能听见我并领会我么？」
 
-“能，”他说，“当你说起某些事情的时候，比如我们两人的相爱，比如由这爱而生的我们的女儿。”
+「能，」他说，「当你说起某些事情的时候，比如我们两人的相爱，比如由这爱而生的我们的女儿。」
 
-“西奥多夫，”她说，“我们的爱将存续多久？”
+「西奥多夫，」她说，「我们的爱将存续多久？」
 
-“同我们的生命一样久，”他说。
+「同我们的生命一样久，」他说。
 
-“倘若你今日死去，我们的爱又将在哪里？”林阳说。
+「倘若你今日死去，我们的爱又将在哪里？」林阳说。
 
-他说：“如今我只能说，我不知道；虽然从前我会说：它将与沃尔夫族亲族之魂同在。”
+他说：「如今我只能说，我不知道；虽然从前我会说：它将与沃尔夫族亲族之魂同在。」
 
 ===Original===
 She said: “And when that soul dieth, and the kindred is no more?”
@@ -8862,21 +8862,21 @@ She said: “And when that soul dieth, and the kindred is no more?”
 He said; “Didst thou not say that I was not of them? Yet were they my friends, and needed me, and I loved them: but by this evening they will need me no more, or but little; for they will be victorious over their foes: so hath the Hall-Sun foretold. What then! shall I take all from thee to give little to them?”
 
 ===Chinese===
-她说：“而当那魂魄死去，亲族不复存在之时呢？”
+她说：「而当那魂魄死去，亲族不复存在之时呢？」
 
-“往日，”他道，“我会说：它将与大地诸亲族同在；可如今我再说：我不知道。”
+「往日，」他道，「我会说：它将与大地诸亲族同在；可如今我再说：我不知道。」
 
-“大地会将它掩藏么，”她说，“当你死去、被人抬上坟冢之时？”
+「大地会将它掩藏么，」她说，「当你死去、被人抬上坟冢之时？」
 
-“那晚我们相聚交谈时，你说的正是这话，”他说；“如今我再说不出一句与你相左的话。”
+「那晚我们相聚交谈时，你说的正是这话，」他说：「如今我再说不出一句与你相左的话。」
 
-“你幸福么，族之狼？”她说。
+「你幸福么，族之狼？」她说。
 
-“你为何问我？”他说；“我不知道；我们曾相分离，我渴念你；如今你在这里；这就够了。”
+「你为何问我？」他说：「我不知道；我们曾相分离，我渴念你；如今你在这里；这就够了。」
 
-“那你亲族的族人呢？”她说，“你不渴念他们么？”
+「那你亲族的族人呢？」她说，「你不渴念他们么？」
 
-他说；“你不是说过，我并不属于他们么？然而他们是我的朋友，需要我，我也爱他们：可到今夜傍晚，他们就不再需要我了，或者说只需我些许；因为他们将战胜仇敌：堂阳已经这样预言了。那又如何！难道我该从你那里夺去一切，只为给他们那一点微薄之物？”
+他说：「你不是说过，我并不属于他们么？然而他们是我的朋友，需要我，我也爱他们：可到今夜傍晚，他们就不再需要我了，或者说只需我些许；因为他们将战胜仇敌：堂阳已经这样预言了。那又如何！难道我该从你那里夺去一切，只为给他们那一点微薄之物？」
 
 ===Original===
 “Thou art wise,” she said; “Wilt thou go to battle today?”
@@ -8896,21 +8896,21 @@ She said: “How then if I lied that night?”
 Said he; “It is the wont of the Gods to lie, and be unashamed, and menfolk must bear with it.”
 
 ===Chinese===
-“你是明智的，”她说；“你今日要去出战么？”
+「你是明智的，」她说；「你今日要去出战么？」
 
-“看来如此，”他说。
+「看来如此，」他说。
 
-她说：“那你要穿上那件矮人锻成的锁子铠么？你若穿上，便能活；若不穿，便要死。”
+她说：「那你要穿上那件矮人锻成的锁子铠么？你若穿上，便能活；若不穿，便要死。」
 
-“我要穿它，”他说，“好让我活着爱你。”
+「我要穿它，」他说，「好让我活着爱你。」
 
-“你以为它带着什么邪祟么？”她说。
+「你以为它带着什么邪祟么？」她说。
 
-他答话时，昔日的悍勇在脸上一闪：“昨天我头一遭穿着它作战时，确实这样想；我在草场上未经一击便倒下，蒙受了耻辱，若不是为了你，我早已自裁了。然而它其实并不带着什么邪祟；因为前夜你自己说过，其中并无凶恶的劫数。”
+他答话时，昔日的悍勇在脸上一闪：「昨天我头一遭穿着它作战时，确实这样想；我在草场上未经一击便倒下，蒙受了耻辱，若不是为了你，我早已自裁了。然而它其实并不带着什么邪祟；因为前夜你自己说过，其中并无凶恶的劫数。」
 
-她说：“倘若那晚我说的正是谎话呢？”
+她说：「倘若那晚我说的正是谎话呢？」
 
-他说；“说谎本是诸神的习性，且不以为耻，世人只得容忍。”
+他说：「说谎本是诸神的习性，且不以为耻，世人只得容忍。」
 
 ===Original===
 “Ah! how wise thou art!” she said; and was silent for a while, and drew away from him a little, and clasped her hands together and wrung them for grief and anger. Then she grew calm again, and said:
@@ -8928,17 +8928,17 @@ She was silent once more for a longer while still, and at last she said in a col
 He looked at her wondering, not at her words, but at the voice wherewith she spake them; but he arose from the stone nevertheless, and stood stark in the moonlight; he set his hand to the collar of the war-coat, and undid its clasps, which were of gold and blue stones, and presently he did the coat from off him and let it slide to the ground where it lay in a little grey heap that looked but a handful. Then he sat down on the stone again, and took her hand and kissed her and caressed her fondly, and she him again, and they spake no word for a while: but at the last he spake in measure and rhyme in a low voice, but so sweet and clear that it might have been heard far in the hush of the last hour of the night:
 
 ===Chinese===
-“啊！你多么明智！”她说；随即沉默片刻，从他身边稍稍退开，双手交握，因悲伤与愤懑而绞扭。然后她又平静下来，说道：
+「啊！你多么明智！」她说；随即沉默片刻，从他身边稍稍退开，双手交握，因悲伤与愤懑而绞扭。然后她又平静下来，说道：
 
-“你可愿听我一言而去赴死？”
+「你可愿听我一言而去赴死？」
 
-“愿，”他说，“不是因为你是诸神之一，而是因为于我而言你已成了一个女子，而我爱你。”
+「愿，」他说，「不是因为你是诸神之一，而是因为于我而言你已成了一个女子，而我爱你。」
 
-于是她又沉默了一阵，终于说道：“西奥多夫，倘若我吩咐你，你可肯脱下锁子铠？”
+于是她又沉默了一阵，终于说道：「西奥多夫，倘若我吩咐你，你可肯脱下锁子铠？」
 
-“肯，肯，”他说，“让我们离开沃尔夫族，离开他们的争战吧，因为他们不需要我们。”
+「肯，肯，」他说，「让我们离开沃尔夫族，离开他们的争战吧，因为他们不需要我们。」
 
-她再一次沉默，这次更久，终于用冷冷的声音说道：“西奥多夫，我命你站起来，把锁子铠从你身上脱下。”
+她再一次沉默，这次更久，终于用冷冷的声音说道：「西奥多夫，我命你站起来，把锁子铠从你身上脱下。」
 
 他望着她，心中诧异，不是为她的言语，而是为她说话时的嗓音；但他还是从石座上站起身来，挺立在月光之中；他把手伸向战衣的领口，解开了搭扣——那搭扣以黄金和蓝色宝石制成——随即他把战衣从身上褪下，任它滑落在地，堆成小小一摞灰色，看去不过一把之量。然后他重又在石座上坐下，握住她的手，吻她，深情地抚爱她，她也回爱他；有一阵子两人不发一言：最后他低声依着节律与韵脚唱起话来，那声音甜美而清朗，在夜末时辰的岑寂里，远处也能听见：
 
@@ -8968,7 +8968,7 @@ He looked at her wondering, not at her words, but at the voice wherewith she spa
 >  Yet strong is the joy within me for this hour that crowns the tale."
 
 ===Chinese===
-> “此刻黎明昏暗交界的时分何其珍贵，一如残光的末刻，
+> 「此刻黎明昏暗交界的时分何其珍贵，一如残光的末刻，
 >
 >  那时仇敌的阵列正在动摇，胜利还惧怕黑夜；
 >
@@ -8990,7 +8990,7 @@ He looked at her wondering, not at her words, but at the voice wherewith she spa
 >
 >  也真奇怪！分分秒秒将尽，我的言语也随之枯竭，
 >
->  然而我心中的欢欣何其强烈，为这给故事加冕的时辰。”
+>  然而我心中的欢欣何其强烈，为这给故事加冕的时辰。」
 
 ===Original===
 Therewith he clipped her and caressed her, and she spake nothing for a while; and he said; “Thy face is fair and bright; art thou not joyous of these minutes?”
@@ -9010,19 +9010,19 @@ Bitter grief was in her face as she heard him. But she spake and said: “Lo her
 He knit his brows somewhat, and said:
 
 ===Chinese===
-说罢他搂住她、抚爱她，她有一阵子默然无语；他说；“你的面容明媚光亮；你不为这些时刻欢欣么？”
+说罢他搂住她、抚爱她，她有一阵子默然无语；他说：「你的面容明媚光亮；你不为这些时刻欢欣么？」
 
-她说：“你的话是甜的；却像一把利刃刺穿我的心；因为它们向我诉说你的死，和我们爱的终结。”
+她说：「你的话是甜的；却像一把利刃刺穿我的心；因为它们向我诉说你的死，和我们爱的终结。」
 
-他说；“爱人，我告诉你的没有一样是你不曾知晓的：我们在这里重逢一回，不正是为了这个么？”
+他说：「爱人，我告诉你的没有一样是你不曾知晓的：我们在这里重逢一回，不正是为了这个么？」
 
-过了片刻她答道；“是，是；然而你本可以活下去。”
+过了片刻她答道：「是，是；然而你本可以活下去。」
 
 他笑了，却不含讥诮，也不含苦涩，说道：
 
-“从前我也这样想：可是听着，爱人；倘若我今日倒下，在那重击落到我身上之后，难道不会再有那么一分钟，让我知道这一日已经打赢，看见仇敌溃逃，并在其中再一次自认我永远不会死——无论此后遭逢什么，纵然剑刃深陷于我的胸膛？而那时我难道不会看见、不会知道，我们的爱没有尽头？”
+「从前我也这样想：可是听着，爱人；倘若我今日倒下，在那重击落到我身上之后，难道不会再有那么一分钟，让我知道这一日已经打赢，看见仇敌溃逃，并在其中再一次自认我永远不会死——无论此后遭逢什么，纵然剑刃深陷于我的胸膛？而那时我难道不会看见、不会知道，我们的爱没有尽头？」
 
-听他说话时，她脸上满是悲苦。但她开口道：“看哪，这便是你从身上脱下的锁子铠，你脱下它，好让你的胸膛离我更近！为了我，你不肯穿上它出战么？”
+听他说话时，她脸上满是悲苦。但她开口道：「看哪，这便是你从身上脱下的锁子铠，你脱下它，好让你的胸膛离我更近！为了我，你不肯穿上它出战么？」
 
 他微微蹙起眉头，说道：
 
@@ -9030,7 +9030,7 @@ He knit his brows somewhat, and said:
 “Nay, it may not be: true it is that thou saidest that no evil weird went with it, but hearken! Yesterday I bore it in the fight, and ere I mingled with the foe, before I might give the token of onset, a cloud came before my eyes and thick darkness wrapped me around, and I fell to the earth unsmitten; and so was I borne out of the fight, and evil dreams beset me of evil things, and the dwarfs that hate mankind. Then I came to myself, and the Hauberk was off me, and I rose up and beheld the battle, that the kindreds were pressing on the foe, and I thought not then of any past time, but of the minutes that were passing; and I ran into the fight straightway: but one followed me with that Hauberk, and I did it on, thinking of nought but the battle. Fierce then was the fray, yet I faltered in it; till the fresh men of the Romans came in upon us and broke up our array. Then my heart almost broke within me, and I faltered no more, but rushed on as of old, and smote great strokes all round about: no hurt I got, but once more came that ugly mist over my eyes, and again I fell unsmitten, and they bore me out of battle: then the men of our folk gave back and were overcome; and when I awoke from my evil dreams, we had gotten away from the fight and the Wolfing dwellings, and were on the mounds above the ford cowering down like beaten men. There then I sat shamed among the men who had chosen me for their best man at the Holy Thing, and lo I was their worst! Then befell that which never till then had befallen me, that life seemed empty and worthless and I longed to die and be done with it, and but for the thought of thy love I had slain myself then and there.
 
 ===Chinese===
-“不，那不可能：你说过其中并无凶恶的劫数，这话不假，可是听着！昨天我穿着它上阵，还未与仇敌交锋，还没来得及发出进攻的号令，一片云雾便涌上我的双眼，浓密的黑暗把我包裹，我未经一击便倒在地上；就这样我被抬出了战阵，邪祟的梦魇缠住了我，满是邪恶之物，满是憎恨人类的矮人。随后我苏醒过来，锁子铠已不在我身上；我站起身，观望战局，见诸亲族正压迫仇敌；那时我已不去想任何过往，只想着正在流逝的分分秒秒；我立刻奔入战阵：有人抱着那件锁子铠跟在我身后，我便穿上了它，心中只念着战事。其时战况何其激烈，我却在其中畏缩迟疑；直到罗马人的生力军扑向我们，击破了我的阵形。那时我的心几乎在胸中碎裂，我不再迟疑，如往昔一般猛冲上前，向四面八方挥出重重一击：我未受一处伤，那丑陋的迷雾却又漫上我的双眼，我再次未经一击便倒下，他们把我抬出了战场：我们的族人随即败退，被敌压倒；待我从邪梦中醒来，我们已远离战事与沃尔夫族的居所，伏在渡口上方的坟冢之间，像一群被打垮的人。我就在那里，坐在羞辱之中，坐在那些曾在圣廷推我为他们之中最出色者的人中间，而看哪，我竟成了他们中间最不堪的一个！于是发生了一件前所未有的事：生命显得空洞而无价值，我渴望一死、一了百了；若不是想到你的爱，我早已当场自裁了。
+「不，那不可能：你说过其中并无凶恶的劫数，这话不假，可是听着！昨天我穿着它上阵，还未与仇敌交锋，还没来得及发出进攻的号令，一片云雾便涌上我的双眼，浓密的黑暗把我包裹，我未经一击便倒在地上；就这样我被抬出了战阵，邪祟的梦魇缠住了我，满是邪恶之物，满是憎恨人类的矮人。随后我苏醒过来，锁子铠已不在我身上；我站起身，观望战局，见诸亲族正压迫仇敌；那时我已不去想任何过往，只想着正在流逝的分分秒秒；我立刻奔入战阵：有人抱着那件锁子铠跟在我身后，我便穿上了它，心中只念着战事。其时战况何其激烈，我却在其中畏缩迟疑；直到罗马人的生力军扑向我们，击破了我们的阵形。那时我的心几乎在胸中碎裂，我不再迟疑，如往昔一般猛冲上前，向四面八方挥出重重一击：我未受一处伤，那丑陋的迷雾却又漫上我的双眼，我再次未经一击便倒下，他们把我抬出了战场：我们的族人随即败退，被敌压倒；待我从邪梦中醒来，我们已远离战事与沃尔夫族的居所，伏在渡口上方的坟冢之间，像一群被打垮的人。我就在那里，坐在羞辱之中，坐在那些曾在圣廷推我为他们之中最出色者的人中间，而看哪，我竟成了他们中间最不堪的一个！于是发生了一件前所未有的事：生命显得空洞而无价值，我渴望一死、一了百了；若不是想到你的爱，我早已当场自裁了。
 
 ===Original===
 “Thereafter I went with the host to the assembly of the stay-at-homes and fleers, and sat before the Hall-Sun our daughter, and said the words which were put into my mouth. But now must I tell thee a hard and evil thing; that I loved them not, and was not of them, and outside myself there was nothing: within me was the world and nought without me. Nay, as for thee, I was not sundered from thee, but thou wert a part of me; whereas for the others, yea, even for our daughter, thine and mine, they were but images and shows of men, and I longed to depart from them, and to see thy body and to feel thine heart beating. And by then so evil was I grown that my very shame had fallen from me, and my will to die: nay, I longed to live, thou and I, and death seemed hateful to me, and the deeds before death vain and foolish.
@@ -9040,11 +9040,11 @@ He knit his brows somewhat, and said:
 “But now all is changed once more; I loved thee never so well as now, and great is my grief that we must sunder, and the pain of farewell wrings my heart. Yet since I am once more Thiodolf the Mighty, in my heart there is room for joy also. Look at me, O Wood-Sun, look at me, O beloved! tell me, am I not fair with the fairness of the warrior and the helper of the folk? Is not my voice kind, do not my lips smile, and mine eyes shine? See how steady is mine hand, the friend of the folk! For mine eyes are cleared again, and I can see the kindreds as they are, and their desire of life and scorn of death, and this is what they have made me myself. Now therefore shall they and I together earn the merry days to come, the winter hunting and the spring sowing, the summer haysel, the ingathering of harvest, the happy rest of midwinter, and Yuletide with the memory of the Fathers, wedded to the hope of the days to be. Well may they bid me help them who have holpen me! Well may they bid me die who have made me live!
 
 ===Chinese===
-“此后我随大军去到留守者与溃逃者的集会，坐在我们的女儿堂阳面前，说出了别人授我于口的话。可如今我必须告诉你一件严酷而邪恶的事：我并不爱他们，我不属于他们，在我自身之外空无一物：世界在我之内，我之外什么也没有。不，至于你，我并未与你分离，你本是我的一部分；而至于旁人——是啊，甚至我们的女儿，你我的孩子——他们不过是人的影像与幻相，我渴望离开他们，渴望见到你的身体，感到你的心在跳动。到那时我已堕落得连羞耻也丢掉了，求死之心也丢掉了：不，我渴望活下去，你和我一起；死亡在我看来可憎，死前的功业看来虚荣而愚蠢。
+「此后我随大军去到留守者与溃逃者的集会，坐在我们的女儿堂阳面前，说出了别人授我于口的话。可如今我必须告诉你一件严酷而邪恶的事：我并不爱他们，我不属于他们，在我自身之外空无一物：世界在我之内，我之外什么也没有。不，至于你，我并未与你分离，你本是我的一部分；而至于旁人——是啊，甚至我们的女儿，你我的孩子——他们不过是人的影像与幻相，我渴望离开他们，渴望见到你的身体，感到你的心在跳动。到那时我已堕落得连羞耻也丢掉了，求死之心也丢掉了：不，我渴望活下去，你和我一起；死亡在我看来可憎，死前的功业看来虚荣而愚蠢。
 
-“那么，我的荣光在哪里？我幸福的生活在哪里？那日日新生、虽则永不死去的日子的希望又在哪里？生命在哪里？那个曾经活过的西奥多夫又在哪里？
+「那么，我的荣光在哪里？我幸福的生活在哪里？那日日新生、虽则永不死去的日子的希望又在哪里？生命在哪里？那个曾经活过的西奥多夫又在哪里？
 
-“可如今一切都又变了；我从未像此刻这样深爱着你，我们必须分离，这使我悲恸至深，诀别的痛苦绞拧着我的心。然而，既然我重新成了大勇者西奥多夫，我心中便也容得下欢欣。看着我，林阳，看着我，我的爱人！告诉我，我难道不曾带着战士与族人之救助者的英伟之美么？我的声音难道不温厚，我的唇难道不在微笑，我的眼难道不闪亮？看我这只手何其安稳，这族人之友的手！因为我的双眼又澄澈了，我能照诸亲族的本相看见他们，看见他们对生命的渴望与对死亡的蔑视，而正是他们，把我造就成了如今的我自己。所以，他们与我必将一同挣得那将至的欢乐岁月：冬日的狩猎，春天的播种，夏日的割草季，收获的入仓，仲冬的安憩，还有尤尔节——怀着对列祖的追念，与对来日的希望结为一体。他们助过我，如今请我相助，正是应当！他们使我得活，如今要我赴死，正是应当！
+「可如今一切都又变了；我从未像此刻这样深爱着你，我们必须分离，这使我悲恸至深，诀别的痛苦绞拧着我的心。然而，既然我重新成了大勇者西奥多夫，我心中便也容得下欢欣。看着我，林阳，看着我，我的爱人！告诉我，我难道不曾带着战士与族人之救助者的英伟之美么？我的声音难道不温厚，我的唇难道不在微笑，我的眼难道不闪亮？看我这只手何其安稳，这族人之友的手！因为我的双眼又澄澈了，我能照诸亲族的本相看见他们，看见他们对生命的渴望与对死亡的蔑视，而正是他们，把我造就成了如今的我自己。所以，他们与我必将一同挣得那将至的欢乐岁月：冬日的狩猎，春天的播种，夏日的割草季，收获的入仓，仲冬的安憩，还有尤尔节——怀着对列祖的追念，与对来日的希望结为一体。他们助过我，如今请我相助，正是应当！他们使我得活，如今要我赴死，正是应当！
 
 ===Original===
 “For whereas thou sayest that I am not of their blood, nor of their adoption, once more I heed it not. For I have lived with them, and eaten and drunken with them, and toiled with them, and led them in battle and the place of wounds and slaughter; they are mine and I am theirs; and through them am I of the whole earth, and all the kindreds of it; yea, even of the foemen, whom this day the edges in mine hand shall smite.
@@ -9054,11 +9054,11 @@ He knit his brows somewhat, and said:
 “Lo thou, is not this the Thiodolf whom thou hast loved? no changeling of the Gods, but the man in whom men have trusted, the friend of Earth, the giver of life, the vanquisher of death?”
 
 ===Chinese===
-“至于你说我不出于他们的血统，也不曾为他们收养，我再一次不以为意。因为我与他们同起居，同饮食，同劳作，在战阵中、在创痛与杀戮之地引领他们；他们属于我，我也属于他们；而借由他们，我属于整个大地，属于大地上的一切亲族；是啊，甚至也属于仇敌——今日我手中的剑刃所要劈杀的仇敌。
+「至于你说我不出于他们的血统，也不曾为他们收养，我再一次不以为意。因为我与他们同起居，同饮食，同劳作，在战阵中、在创痛与杀戮之地引领他们；他们属于我，我也属于他们；而借由他们，我属于整个大地，属于大地上的一切亲族；是啊，甚至也属于仇敌——今日我手中的剑刃所要劈杀的仇敌。
 
-“因此我再不会穿锁子铠上阵；而这具身躯，多半也只剩这一战：如此我便是活过了，死亡再不能将我勾销。
+「因此我再不会穿锁子铠上阵；而这具身躯，多半也只剩这一战：如此我便是活过了，死亡再不能将我勾销。
 
-“你看，这难道不正是你所爱的那个西奥多夫么？不是诸神偷换留下的幻婴，而是人们曾托付信任的那个男子，大地的朋友，生命的给予者，死亡的征服者？”
+「你看，这难道不正是你所爱的那个西奥多夫么？不是诸神偷换留下的幻婴，而是人们曾托付信任的那个男子，大地的朋友，生命的给予者，死亡的征服者？」
 
 ===Original===
 And he cast himself upon her, and strained her to his bosom and kissed her, and caressed her, and awoke the bittersweet joy within her, as he cried out:
@@ -9078,15 +9078,15 @@ She said:
 ===Chinese===
 他扑向她，把她紧拥在胸前，吻她，抚爱她，唤醒了她心中苦涩而甜美的欢欣，一面高声喊道：
 
-“啊，记住这一切，这一切，当我终于离你而去的时候！”
+「啊，记住这一切，这一切，当我终于离你而去的时候！」
 
-待两人分开时，她满面光亮，泪珠却挂在脸上；她说：“西奥多夫啊，倘若你亏负了我，你倒是会欢喜，好让我来宽恕你；如今你可肯宽恕我对你的亏负？”
+待两人分开时，她满面光亮，泪珠却挂在脸上；她说：「西奥多夫啊，倘若你亏负了我，你倒是会欢喜，好让我来宽恕你；如今你可肯宽恕我对你的亏负？」
 
-“肯，”他说。“即便我们两个都活着，我也会如此，何况今日若正是我们分离之日的黎明！你做了什么？”
+「肯，」他说。「即便我们两个都活着，我也会如此，何况今日若正是我们分离之日的黎明！你做了什么？」
 
-她说：“关于锁子铠，我对你撒了谎——那时我说其中并无凶恶的劫数：我这样做，是为了救你的性命。”
+她说：「关于锁子铠，我对你撒了谎——那时我说其中并无凶恶的劫数：我这样做，是为了救你的性命。」
 
-他把手温存地放在她头上，含笑说道：“神族的习性本是如此，因为他们不懂得人的心。如今终于把全部真相告诉我吧。”
+他把手温存地放在她头上，含笑说道：「神族的习性本是如此，因为他们不懂得人的心。如今终于把全部真相告诉我吧。」
 
 她说：
 
@@ -9196,7 +9196,7 @@ She said:
 >  Ah, wherefore were there others in the world than thou and I?”
 
 ===Chinese===
-> “那就听锁子铠的故事，听其中当说的真情：
+> 「那就听锁子铠的故事，听其中当说的真情：
 >
 >  神族中曾有一位少女，她深爱着一个男子，
 >
@@ -9226,7 +9226,7 @@ She said:
 >
 >  他如此炽烈地渴求她的身体；便在她面前大笑，呼喊道：
 >
->  ‘狄丝诸女神的女君啊，你正四方漫游，
+>  『狄丝诸女神的女君啊，你正四方漫游，
 >
 >  为你至爱的人、为那长矛的族民大会哀恸，
 >
@@ -9234,15 +9234,15 @@ She said:
 >
 >  他必笑对仇敌的锋刃，回到你百合般的胸前，
 >
->  而在他一生的岁月里，将来的年景便是至好的。’
+>  而在他一生的岁月里，将来的年景便是至好的。』
 >
 >  于是她俯屈下自己的神性，苦苦哀求那件锁子铠；
 >
 >  而他贪婪的双眼吞噬着她，他立在门口说道：
 >
->  ‘来躺进我的臂弯！到这儿来，你我两人共守此夜！
+>  『来躺进我的臂弯！到这儿来，你我两人共守此夜！
 >
->  然后作为清晨的赠礼，你便可取走那锁子铠。’
+>  然后作为清晨的赠礼，你便可取走那锁子铠。』
 >
 >  于是她在他面前卑屈自己，走进了那洞穴，
 >
@@ -9260,7 +9260,7 @@ She said:
 >
 >  可身后那喑哑的言语追随着她，空穴的声音说道：
 >
->  ‘你把我缚在苦痛里，自己却遂了心中的欲念；
+>  『你把我缚在苦痛里，自己却遂了心中的欲念；
 >
 >  我但愿那带露的夜草，于你的双足如同烈火，
 >
@@ -9282,9 +9282,9 @@ She said:
 >
 >  他将在摧折与败亡中苟活，永远落于下风，
 >
->  拖垮他的亲族，背负族人的诅咒。’
+>  拖垮他的亲族，背负族人的诅咒。』
 >
-> “看哪，这便是锁子铠的故事，我早知它是真情：
+> 「看哪，这便是锁子铠的故事，我早知它是真情：
 >
 >  那时我很少把诸亲族放在心上；他们的时日我毫无怜惜；
 >
@@ -9298,7 +9298,7 @@ She said:
 >
 >  我爱过，便必须哀伤；你活过，便必须死去；
 >
->  啊，这世间为何要有你我之外的旁人？”
+>  啊，这世间为何要有你我之外的旁人？」
 
 ===Original===
 He turned round to her and clasped her strongly in his arms again, and kissed her many times and said:
@@ -9322,7 +9322,7 @@ He turned round to her and clasped her strongly in his arms again, and kissed he
 ===Chinese===
 他转过身来，再次将她紧紧拥在怀中，吻了她许多次，说道：
 
-> “看哪，你在此得赦免；我也在此道别！
+> 「看哪，你在此得赦免；我也在此道别！
 >
 >  这便是我惊叹的信证，我的言语永远无法言说；
 >
@@ -9336,7 +9336,7 @@ He turned round to her and clasped her strongly in his arms again, and kissed he
 >
 >  夜将残了，天穹正梳妆，迎候太阳与大地的亲吻；
 >
->  抬起眼来，最后再看我一眼，在这诸亲族欢欣的清晨！”
+>  抬起眼来，最后再看我一眼，在这诸亲族欢欣的清晨！」
 
 ===Original===
 Therewith he arose and lingered no minute longer, but departed, going as straight towards the Thing-stead and the Folk-mote of his kindred as the swallow goes to her nest in the hall-porch. He looked not once behind him, though a bitter wailing rang through the woods and filled his heart with the bitterness of her woe and the anguish of the hour of sundering.
@@ -9594,10 +9594,10 @@ Then she wept outright for a brief space, and thereafter she said:
  是啊，我一回又一回记起，我们如何手牵着手同行，
  
 
- 穿行在山毛榉的树干之间，一路走到那幼树初生的山坡，
+ 穿行在山毛榉的树干之间，俯身垂顾身旁的幼女，
  
 
- 记起战斗前夜来临时，族之狼的那一身荣光；
+ 那在战斗前夜来临时，满身荣光的族之狼；
  
 
  我也一回又一回记起，我们如何欢欣漫游，
@@ -9672,11 +9672,11 @@ Then turns Thiodolf round to those nighest to him and says, but still softly:
 >  And which of them is happy save he of the swiftest feet?”
 
 ===Chinese===
-“可是，战公，”他说，“我还遇见了我们第二阵（the second battle）的族人，已在林中整列停当，正候着迎击他们；那些家伙准会得到好好的打发，太阳将为我们升起，而不是为他们。”
+「可是，战公，」他说，「我还遇见了我们第二阵（the second battle）的族人，已在林中整列停当，正候着迎击他们；那些家伙准会得到好好的打发，太阳将为我们升起，而不是为他们。」
 
 于是西奥多夫转过身来，向离自己最近的人轻声说道：
 
-> “万民啊，听我一言，说一说敌人的智谋！
+> 「万民啊，听我一言，说一说敌人的智谋！
 >
 >  他们在我们眼前密密聚集，走向的却是死亡之路。
 >
@@ -9690,7 +9690,7 @@ Then turns Thiodolf round to those nighest to him and says, but still softly:
 >
 >  他们是为掳我们妻儿而来，迎接他们的将是我们的剑锋；
 >
->  他们中间谁能快活，除非他一双脚逃得最快？”
+>  他们中间谁能快活，除非他一双脚逃得最快？」
 
 ===Original===
 Speedily then went that word along the ranks of the Kindred, and men were merry with the restless joy of battle: but scarce had two minutes passed ere suddenly the stillness of the dawn was broken by clamour and uproar; by shouts and shrieks, and the clashing of weapons from the wood on their left hand; and over all arose the roar of the Markmen’s horn, for the battle was joined with the second company of the Kindreds. But a rumour and murmur went from the foemen before Thiodolf’s men; and then sprang forth the loud sharp word of the captains commanding and rebuking, as if the men were doubtful which way they should take.
@@ -9714,7 +9714,7 @@ Amidst all which Thiodolf brandished his sword, and cried out in a great voice:
 
 在这一片声浪之中，西奥多夫挥剑高呼：
 
-> “就是现在，就是现在，战之子（War-sons）们！
+> 「就是现在，就是现在，战之子（War-sons）们！
 >
 >  狼醒来了！
 >
@@ -9724,7 +9724,7 @@ Amidst all which Thiodolf brandished his sword, and cried out in a great voice:
 >
 >  但循着他的足踪，
 >
->  奋击，跟上！”
+>  奋击，跟上！」
 
 ===Original===
 And he led forth joyously, and terrible rang the long refrained gathered shout of his battle as his folk rushed on together devouring the little space between their ambush and the hazel-beset greensward.
@@ -9770,7 +9770,7 @@ As yet Thiodolf had gotten no great hurt, so that when he heard that Arinbiorn�
 
 于是西奥多夫叉开双腿，遮护在倒下的勇士身上，他家族的战士紧随在他的身后；原来他战得聪明，如楔子般劈开敌阵，处处援护同伴，好教同伴也能援护他，因此众人得以一同推进。但当他眼见阿林比约恩倒下，不禁放声喊道：
 
-“痛哉，阿林比约恩！你竟不肯等我一步；今日天色尚早，还太早了啊！”
+「痛哉，阿林比约恩！你竟不肯等我一步；今日天色尚早，还太早了啊！」
 
 于是众人清出栅门外的空地，抬起贝林族的勇士，把他从壁垒前抬了回去。适才一战何等惨烈，紧随他冲杀的那股风暴何等迅猛，他们不得不重新整顿队伍：因为西奥多夫楔进罗马大军的那支人马本就寥寥无几，而敌人众多，壁垒与箭石又近在咫尺。因此，等待第二阵的人马前来，同他们会合了再顶着罗马人的箭石、蜂拥翻过那道新筑的滑腻土墙，方是明智之举。
 
@@ -9786,7 +9786,7 @@ So now the Wolfings and the Bearings met joyously the kindreds of the Nether Mar
 And of their song of victory thus much the tale telleth:
 
 ===Chinese===
-“是啊，是啊，阿林比约恩本该捱到最后的；在那之前，还有的是恶战呢。”
+「是啊，是啊，阿林比约恩本该捱到最后的；在那之前，还有的是恶战呢。」
 
 于是沃尔夫族与贝林族欣然迎会下部马克的诸亲族以及第二阵的其余人马；他们列着齐整的队形，在罗马人的壁垒近旁高唱胜利之歌，一时弓弦铮鸣，箭矢呼啸，抛石自这边那边嗡嗡掠空。
 
@@ -9878,7 +9878,7 @@ And of their song of victory thus much the tale telleth:
 >  For the feast of War-father to sweep out the Hall!”
 
 ===Chinese===
-> “如今且听，且听
+> 「如今且听，且听
 >
 >  那令人胆寒的破晓，
 >
@@ -9906,7 +9906,7 @@ And of their song of victory thus much the tale telleth:
 >
 >  甘心应承了战斗的提尔所下的判决。
 >
-> “再听，又再听，
+> 「再听，又再听，
 >
 >  夜色如何开始消残，
 >
@@ -9930,11 +9930,11 @@ And of their song of victory thus much the tale telleth:
 >
 >  直到风暴最烈处从林中轰然迸出，
 >
->  战杆齐声唱起恐惧的欢歌，
+>  战箭齐声唱起恐惧的欢歌，
 >
 >  唱的是把利剑引到近前的故事。
 >
-> “来吧，我们如今聚拢，
+> 「来吧，我们如今聚拢，
 >
 >  因为天光正长。
 >
@@ -9960,7 +9960,7 @@ And of their song of victory thus much the tale telleth:
 >
 >  来吧，战儿们，聚拢来，蜂拥翻过高墙，
 >
->  去为战父的盛宴，把大堂扫荡一空！”
+>  去为战父的盛宴，把大堂扫荡一空！」
 
 ===Original===
 Now amidst of their singing the sun rose upon the earth, and gleamed in the arms of men, and lit the faces of the singing warriors as they stood turned toward the east.
@@ -10063,7 +10063,7 @@ So she sang:
 >  它此刻在我唇边扑动，只待脱身飞去。
 >  看哪，正如匠人的小锤和吹管，
 >  在摇曳的炉火边调理雪白的白银，
->  那预备受民众之宴的杯盏愈发莹美，
+>  那预备供民众之宴的杯盏愈发莹美，
 >  人人见了都欢喜，无论尊长还是微末；
 >  这故事如今也这般锻成，往后一遭又一遭，
 >  要在夏夕温软之时，在耕亩边上讲述；
@@ -10176,7 +10176,7 @@ And he was a young man, and weak with the binding and the waiting for death, and
 
 埃尔弗里克这才明白他已经死了；他把木碗掷在地上，双手高举，放声哀号，像一个猛然撞见自己死去孩子的妇人，用巨大的声音呼喊道：
 
-「来啊，来啊，堂中的众人，马克人的战公死了！百姓们，听啊！大勇者西奥多夫，那位沃尔夫人死了！」
+「来啊，来啊，堂中的众人，马克人的战公死了！百姓们，听啊！大勇者西奥多夫，那位沃尔夫族人死了！」
 
 他年纪还轻，又因捆绑和等死而虚弱，便伏下身去，蜷缩在地上放声痛哭。
 
@@ -10221,9 +10221,9 @@ Forth then strode that mighty warrior and went toward the dais: nought fair was 
 ===Chinese===
 于是众人听见她的声音，便成群结队地涌到那里；大堂里聚起了一大群各族相杂的人，但众口同心，都让开道路，好让沃尔夫族的儿郎站得离高台最近。他们就这样立在那里：武士与妇人相间，少年与老人相杂，自由人与奴隶同列——因为这时家族的留守之人已尽数进了围院，其中大半知道火势已渐平息，都涌进了这宴堂里来。
 这些人此刻都已听过堂阳清亮的嗓音，或已由旁人告知了所发生的一切；在重获居所的欢欣之中，哀伤的寒浪已从他们身上扫过；然而他们不肯恸哭，连放声喊出来舒泻悲怀也不肯，定要立等听完堂阳的话语——她正立在他们阵亡的战公身旁，面对着众人。
-于是她开口道：“老索尔利，上这里来！许久以来，你一直是我并肩共历兵事的同伴。”
+于是她开口道：「老索尔利，上这里来！许久以来，你一直是我并肩共历兵事的同伴。」
 老人应声而出，甲叶铿锵作响，缓步登上高台。他那身戎装却依旧灿然生辉，只因他年事太高，那一日已不便深深杀入乱军之中——虽说他对战阵之道深有智谋。他就这样立在高台上她的身旁，昂着头，望去一派昂然，全不顾自己稀疏的白发与深陷的双眼。
-堂阳又说道：“沃尔夫凯特尔，我唤你立到我身旁来，你可听得见？还是说，你也已走上通往瓦尔哈拉（Valhall）的路了？”
+堂阳又说道：「沃尔夫凯特尔，我唤你立到我身旁来，你可听得见？还是说，你也已走上通往瓦尔哈拉（Valhall）的路了？」
 那位雄豪的武士随即大步而出，向高台走去：他那身装束望去实在说不上体面；锋刃撕裂了它，染得它血红，大堂烈焰的腾腾火光又熏黑了它；他脸上也抹着一道道黑灰，双手竟像奴隶中铁匠的手——那是人们料想战箭已在四方传驰、铁匠在仓促忙乱中打完铁来不及洗的手。但他登上高台，昂首自持，从那张沾污熏黑的脸上，一双眼睛灼灼放光，凶猛地俯视着堂中的人群。
 
 ===Original===
@@ -10235,11 +10235,11 @@ But the Hall-Sun spake again: “Agni of the Daylings, I see thee now. How cames
 As she named them so they came, and they went up on to the dais and stood altogether; and a terrible band of warriors they looked had the fight been to begin over again, and they to meet death once more. And again spake the Hall-Sun:
 
 ===Chinese===
-堂阳又说道：“信使埃吉尔，你也还活着？你的脚程迅捷，却不是为了从敌人面前奔逃：上来，同我们一起站吧！”
+堂阳又说道：「信使埃吉尔，你也还活着？你的脚程迅捷，却不是为了从敌人面前奔逃：上来，同我们一起站吧！」
 埃吉尔随即分开人群；他不像沃尔夫凯特尔那样被折腾得狼狈，因为他是弓手，方才一直在远处朝罗马人放箭，手里还握着那张弯弓。他也登上高台，立在沃尔夫凯特尔身旁，俯瞰堂中的人群，热切地左右顾盼。
-堂阳又一次开口道：“如今马克境内再无异族人居留；各族的人们，到这里来吧！埃尔克族的希亚兰迪，我们的兄弟，来吧——你的姊妹们，我们的妻子们，正渴望见你。拉克斯族的瓦尔提尔，奥特尔的侄儿，来吧：倘若你伯父不曾远行在外，他会为战公做的事，就由你来替他做吧。希尔丁族的信使盖尔巴尔德，来吧！如今我们已知晓旁人的功业，也知晓你的功业。来，在我们身旁站上一会儿！”
-三人应声而出，都穿着破裂砸凹的甲胄：高大的希亚兰迪手中只剩一截断剑；瓦尔提尔提着一柄砍出豁口、用得发钝的樵夫斧；盖尔巴尔德则擎着一支罗马掷矛，因为他自己的兵器都在混战中折断了；他走在三人末尾，像一个从耕亩上迟归的收割汉。
-堂阳又说道：“戴林族的阿格尼，我如今望见你了。老人家，你是怎么闯进那场恶战的？到这边来，同我们站在一起，我们敬爱你。贝林族的安甘提尔，山脊之战那一天，你的驰骋何等英伟！来吧，同我们在一起。我们既娶比明族的女儿，比明族岂能在今日负了狼族之家？盖罗德（Geirodd），你手中已没有兵器了，但战事已毕，此刻你用不着它。到我们这里来，兄弟！瓦林族的贡巴尔德（Gunbald），你盾上的猎鹰已被锋刃的斫击打得暗淡，但它护住了你勇敢的心，已尽了它的职分：到这边来，朋友！你们都来，同我们一起站吧！”
+堂阳又一次开口道：「如今马克境内再无异族人居留；各族的人们，到这里来吧！埃尔克族的希亚兰迪，我们的兄弟，来吧——你的姊妹们，我们的妻子们，正渴望见你。拉克斯族的瓦尔提尔，奥特尔的侄儿，来吧：倘若你伯父不曾远行在外，他会为战公做的事，就由你来替他做吧。希尔丁族的信使盖尔巴尔德，来吧！如今我们已知晓旁人的功业，也知晓你的功业。来，在我们身旁站上一会儿！」
+三人应声而出，都穿着破裂砸凹的甲胄：高大的希亚兰迪手中只剩一截断剑；瓦尔提尔提着一柄砍出豁口、用得发钝的樵夫斧；盖尔巴尔德则擎着一支罗马掷矛，因为他自己的兵器都在混战中折断了；他走在三人末尾，像一个从耕亩上迟归的收割汉。他们站在其余众人身旁，俯望堂中的人群。
+堂阳又说道：「戴林族的阿格尼，我如今望见你了。老人家，你是怎么闯进那场恶战的？到这边来，同我们站在一起，我们敬爱你。贝林族的安甘提尔，山脊之战那一天，你的驰骋何等英伟！来吧，同我们在一起。我们既娶比明族的女儿，比明族岂能在今日负了狼族之家？盖罗德（Geirodd），你手中已没有兵器了，但战事已毕，此刻你用不着它。到我们这里来，兄弟！瓦林族的贡巴尔德（Gunbald），你盾上的猎鹰已被锋刃的斫击打得暗淡，但它护住了你勇敢的心，已尽了它的职分：到这边来，朋友！你们都来，同我们一起站吧！」
 她点名到谁，谁便走上前来；他们登上高台，并肩而立；倘若战事重头再起，他们再赴一回死亡，这一群武士望去将何等可畏。堂阳又开口道：
 
 ===Original===
@@ -10251,10 +10251,10 @@ Then without more words the folk began to stream out of the Hall, and within the
 Then those men took him up; to wit, Sorli the Old, and Wolfkettle and Egil, all these were of the Wolfing House; Hiarandi of the Elkings also, and Valtyr of the Laxings, Geirbald of the Shieldings, Agni of the Daylings, Angantyr of the Bearings, Geirodd of the Beamings, Gunbald of the Vallings: all these, with the two valiant wood-wrights, Steinulf and Grani, laid hand to the bier.
 
 ===Chinese===
-“斯泰因尔夫和格拉尼，你们双手何等灵巧！去取那战之花的茎秆，各族的长矛，把它们捆扎起来，为我们的战公扎一副灵床，因为他已倦怠，走不得路了。格雷之子阿里，你从前替我跑过差事；如今再出围院去，往水边走一遭，回来告诉我，车垒一路行来的光景你望见了什么。因为按行程算，它此刻应该将近到了。”
+「斯泰因尔夫和格拉尼，你们双手何等灵巧！去取那战之花的茎秆，各族的长矛，把它们捆扎起来，为我们的战公扎一副灵床，因为他已倦怠，走不得路了。格雷之子阿里，你从前替我跑过差事；如今再出围院去，往水边走一遭，回来告诉我，车垒一路行来的光景你望见了什么。因为按行程算，它此刻应该将近到了。」
 阿里于是出去了；大堂里有一阵子没有人语，只听得木匠们锥钻锤击、赶制灵床的声响。没过多久，阿里飞跑回来，气喘吁吁地喊道：
-“堂阳啊，他们来了；最后一辆大车已经过了渡口，最前头的一辆转眼就到：他们的旌旗在阳光下多么鲜明。”
-堂阳于是说道：“武士们，我们的战旗自战场归来，我们理当前去相迎，也理应让诸神得知我们建立了怎样的功业；我们的战公西奥多夫与我们同行，这也是合宜的。现在各自归队整列，让我们走出这火燎过的大堂，走到阳光之下，让大地和上天亲眼看看我们战公的容颜，见证他已像一个大丈夫那样，尽了他的本分。”
+「堂阳啊，他们来了；最后一辆大车已经过了渡口，最前头的一辆转眼就到：他们的旌旗在阳光下多么鲜明。」
+堂阳于是说道：「武士们，我们的战旗自战场归来，我们理当前去相迎，也理应让诸神得知我们建立了怎样的功业；我们的战公西奥多夫与我们同行，这也是合宜的。现在各自归队整列，让我们走出这火燎过的大堂，走到阳光之下，让大地和上天亲眼看看我们战公的容颜，见证他已像一个大丈夫那样，尽了他的本分。」
 于是众人不再多言，开始川流般涌出大堂，在罗马人筑起的围院内整列编队。待堂中的人都已走尽、只剩高台上那些人时，堂阳取来那支蜡炬——大军出征赴战之时，她曾把它点燃又熄灭——如今她又在那盏奇妙的灯、与她同名的堂阳的火焰上，将它重新点着。木匠们抬来那副用各族矛杆扎成的灵床，在上面铺了一袭紫色的金绣披风，那是沃尔夫族的珍藏；西奥多夫便安放在这上面。
 于是那些人抬起他来：计有老索尔利、沃尔夫凯特尔和埃吉尔——这三位都是沃尔夫家族的人；还有埃尔克族的希亚兰迪、拉克斯族的瓦尔提尔、希尔丁族的盖尔巴尔德、戴林族的阿格尼、贝林族的安甘提尔、比明族的盖罗德、瓦林族的贡巴尔德：这许多人，连同两位英勇的木匠斯泰因尔夫和格拉尼，一齐把手搭上了灵床。
 
@@ -10272,7 +10272,7 @@ There was the Wolf and the Elk, the Falcon, the Swan, the Boar, the Bear, and th
 随后他们下行穿过耕亩；地里残存的小麦正向着收获渐渐转黄，黑麦垂着灰色而沉甸甸的穗子；因为这一连串事变期间，天气一直晴朗炎热。只是谷子已有许多被罗马队伍的踩踏糟蹋了。
 他们就这样走进那片美好的开阔草场，望见大车与随行的人们迎面而来：一群奴隶辈中壮实的汉子，由斯蒂林族那些谙于战阵、老成练达的人领着。旗车熠熠生光，只是无风，旗帜都垂拢在旗杆旁；大军行过草场时，公牛犍牛的哞鸣、马匹的嘶叫、羊群的咩声，一路传上他们的耳际。
 最后他们在一处高地上停驻下来——那片地被踩踏得凌乱，有些地方还带着血污；昨天西奥多夫正是在这里遇上奥特尔的残部与罗马人交战。他们在那里敞开队列，围出一圈空场，场子正中是一座小小的土丘，西奥多夫的灵床便安放在丘上。大车和守车的人赶了上来，在人群之环的外围用大车环成一圈车围，各族的大旗各按本位立在车上。
-旗上有狼与麋鹿、猎鹰、天鹅、野猪、熊，还有青树：又有柳丛、鳕鱼、水岸与乌鸫、犍牛、野鸭与狍鹿：这些都是中部马克的大旗。上部马克的则有马与矛、盾、破晓、谷地、山、溪、鼬、云与雄鹿。
+旗上有狼与麋鹿、猎鹰、天鹅、野猪、熊，还有青树：又有柳丛、狗鱼、水岸与乌鸫、犍牛、野鸭与狍鹿：这些都是中部马克的大旗。上部马克的则有马与矛、盾、破晓、谷地、山、溪、鼬、云与雄鹿。
 
 ===Original===
 Of the Nether-mark were the Salmon, and the Lynx, and the Ling worm, the Seal, the Stone, and the Sea-mew; the Buck-goat, the Apple-tree, the Bull, the Adder, and the Crane.

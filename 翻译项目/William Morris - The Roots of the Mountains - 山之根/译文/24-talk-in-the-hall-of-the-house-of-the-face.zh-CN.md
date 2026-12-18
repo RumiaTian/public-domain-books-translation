@@ -1,4 +1,4 @@
-## XXIII Talk in the Hall of the House of the Face / 廿三 面神之宅厅中之言
+## XXIII Talk in the Hall of the House of the Face / 二十三 面神之宅厅中之言
 
 ===Original===
 In sooth they were come to the very Gate of Burgstead, and the great gates were shut, and only a wicket was open, and a half score of stout men in all their war-gear were holding ward thereby. They gave place to Hall-face and his company, albeit some of the warders followed them through the wicket that they might hear the story told.
@@ -6,6 +6,7 @@ In sooth they were come to the very Gate of Burgstead, and the great gates were 
 The street was full of folk, both men and women, talking together eagerly concerning all these tidings, and when they saw the men of the Hue-and-cry they came thronging about them, so that they might scarce get to the door of the House of the Face because of the press; so Hall-face (who was a very tall man) cried out:
 
 ===Chinese===
+
 诚然，他们已径直来到堡镇城门之前。大门紧闭，唯余一道边门洞开，十名全副戎装的壮汉在彼处把守。守卫们让路给厅面及其一行，虽有数名守卫亦随其穿过边门，欲听事情原委。
 
 街上人头攒动，男女皆有，正热烈议论此番种种消息。众人一见追缉队中人，便蜂拥围拢上来，挤挤挨挨，几乎到不了面神之宅门前；于是厅面（其人甚是高大）高声喊道：
@@ -16,7 +17,7 @@ The street was full of folk, both men and women, talking together eagerly concer
 Then the throng set up a shout, and made way a little, so that Hall-face and Gold-mane and the others could get to the door. And they entered into the Hall, and saw much folk therein; and men were sitting at table, for supper was not yet over. But when they saw the newcomers they mostly rose up from the board and stood silent to hear the tale, for they had been talking many together each to each, so that the Hall was full of confused noise.
 
 ===Chinese===
-“各位乡亲，一切无恙！逃犯已诛，面神亦随我们同归；且让一让，好教我们进自家门去。”
+「各位乡亲，一切无恙！逃犯已诛，面神亦随我们同归；且让一让，好教我们进自家门去。」
 
 众人闻言齐声欢呼，让开些许，于是厅面、金鬃及其余众人方能挤到门前。他们步入大厅，见其中人众甚多；众人正坐于桌旁，因晚饭尚未用毕。然一见这些新来之人，大多离席起身，默然而立，欲听事情原委——盖因方才他们三五成群、彼此议论，厅中一片嘈杂喧哗。
 
@@ -26,7 +27,7 @@ So Hall-face again cried out: “Men in this hall, good is the tidings. The runa
 Then they shouted for joy, and the brethren and Stone-face with them (for he had entered with them from the street) went up on to the dais, while the others of the Hue-and-cry gat them seats where they might at the endlong tables.
 
 ===Chinese===
-于是厅面又高声道：“厅中诸位，喜讯到了。逃犯已诛；乃是面神自荒野安然归来途中亲手诛之。”
+于是厅面又高声道：「厅中诸位，喜讯到了。逃犯已诛；乃是面神自荒野安然归来途中亲手诛之。」
 
 众人闻之欢声雷动。兄弟二人与石面（他亦随众人自街上入内）一同登上高座，追缉队其余之人则在长桌旁各自觅座坐下。
 
@@ -45,10 +46,10 @@ She looked at Iron-face, and the colour was come back to her face somewhat, and 
 And therewith she kissed Iron-face and sat down in her place, and strove to overmaster her grief, that her face might not be changed by it; for now were thoughts of battle, and valiant hopes arising in men’s hearts; and it seemed to her too grievous if she should mar that feast on the eve of battle.
 
 ===Chinese===
-“孩子，你面色苍白；在这战讯纷传之中，你为你的良人忧惧，至今仍为他担忧。但且振作精神；这男子虽生得一副俊俏面孔——那面孔你爱之，正合女子本分——却是一员善战之将，他那双手或还能保住项上人头。纵然他阵亡了，宗族之中尚有其他男儿，即使到那时，这世间于你也不至成为一片荒漠。”
+「孩子，你面色苍白；在这战讯纷传之中，你为你的良人忧惧，至今仍为他担忧。但且振作精神；这男子虽生得一副俊俏面孔——那面孔你爱之，正合女子本分——却是一员善战之将，他那双手或还能保住项上人头。纵然他阵亡了，宗族之中尚有其他男儿，即使到那时，这世间于你也不至成为一片荒漠。」
 
 她望着铁面，脸上略恢复了几分血色，说道：
-“是真的；我一直为他忧惧；因为他总是深入险地。至于你，你这般慈爱，我深为感激。”
+「是真的；我一直为他忧惧；因为他总是深入险地。至于你，你这般慈爱，我深为感激。」
 
 说罢，她吻了铁面，坐回自己位上，竭力压制悲伤，不教它形之于色；因为此时众人心中正涌起征战之念与豪壮之志；她觉得，若因自己败坏了这战前之夜的宴饮，未免太过不该。
 
@@ -60,11 +61,11 @@ But Iron-face kissed and embraced his son and said: “Art thou late come from t
 “It is well, son,” said Iron-face. “I see that thy tale is long; let it alone for tonight. Tomorrow shall we hold a Gate-thing, and then shall we hear all that thou hast to tell. Now eat thy meat and drink a bowl of wine, and comfort thy troth-plight maiden.”
 
 ===Chinese===
-铁面遂吻抱其子，说道：“你从荒野迟归？可曾见了什么新异之事？我们正指望听你讲一段了不得的故事；不过此地也有了消息，只怕我们眼下就要有新的差事上手了。”
+铁面遂吻抱其子，说道：「你从荒野迟归？可曾见了什么新异之事？我们正指望听你讲一段了不得的故事；不过此地也有了消息，只怕我们眼下就要有新的差事上手了。」
 
-“父亲，”面神道，“我料想，待你听完我的故事，便知其要紧不亚于此：有豪勇之民当助，有困苦之民当救，有邪恶之民当从这世间扫除净尽。”
+「父亲，」面神道，「我料想，待你听完我的故事，便知其要紧不亚于此：有豪勇之民当助，有困苦之民当救，有邪恶之民当从这世间扫除净尽。」
 
-“很好，儿啊，”铁面道，“我看你这故事短不了；今夜且先搁下。明日我们召开城门议事（Gate-thing），到时再细听你所要讲的一切。现在且吃你的饭，喝一碗酒，宽慰宽慰你那订了亲的未婚妻吧。”
+「很好，儿啊，」铁面道，「我看你这故事短不了；今夜且先搁下。明日我们召开城门议事（Gate-thing），到时再细听你所要讲的一切。现在且吃你的饭，喝一碗酒，宽慰宽慰你那订了亲的未婚妻吧。」
 
 ===Original===
 So Gold-mane sat down by the Bride, and ate and drank as he needs must; but he was ill at ease and he durst not speak to her. For, on the one hand, he thought concerning his love for the Sun-beam, and how sweet and good a thing it was that she should take him by the hand and lead him into noble deeds and great fame, caressing him so softly and sweetly the while; and, on the other hand, there sat the Bride beside him, sorrowful and angry, begrudging all that sweetness of love, as though it were something foul and unseemly; and heavy on him lay the weight of that grudge, for he was a man of a friendly heart.
@@ -80,11 +81,12 @@ Said Face-of-god: “In good time shalt thou know it all, foster-father; but it 
 Said Face-of-god: “Wise art thou now, foster-father, but thou shalt be wiser yet in this matter by then a month hath worn: and tomorrow shalt thou know enough to set thine hands a-work.”
 
 ===Chinese===
+
 石面坐在他外侧、新娘的另一边；他隔着新娘倾身向金鬃，说道：
-“明日你的故事定然精彩，若你把全部经历都讲与我们听的话。还是说，你打算有所保留、不全讲出来？”
-面神道：“义父，到时你自然会全都知道；但只怕待你听完之后，又会有许多别的事可讲，以致我的故事在你看来无足轻重——正所谓一钉挤出一钉。”
-“不错，”石面道，“但一个故事多半与其余的交织相扣，恰如织工布上一幅接一幅现出的花样——虽则这一幅并不造就那一幅，然这一幅却由那一幅而生。”
-面神道：“义父，你如今已甚明智，但待过完一个月，你在此事上将更见明智：到明日，你所知便足以使你着手行事了。”
+「明日你的故事定然精彩，若你把全部经历都讲与我们听的话。还是说，你打算有所保留、不全讲出来？」
+面神道：「养父，到时你自然会全都知道；但只怕待你听完之后，又会有许多别的事可讲，以致我的故事在你看来无足轻重——正所谓一钉挤出一钉。」
+「不错，」石面道，「但一个故事多半与其余的交织相扣，恰如织工布上一幅接一幅现出的花样——虽则这一幅并不造就那一幅，然这一幅却由那一幅而生。」
+面神道：「养父，你如今已甚明智，但待过完一个月，你在此事上将更见明智：到明日，你所知便足以使你着手行事了。」
 
 ===Original===
 So the talk fell between them; and the night wore, and the men of Burgdale feasted in their ancient hall with merry hearts, little weighed down by thought of the battle that might be and the trouble to come; for they were valorous and kindly folk.

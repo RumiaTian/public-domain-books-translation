@@ -6,7 +6,8 @@ It was now about two hours after noon, and a broad band of sunlight lay upon the
 She was clad like himself in a green kirtle gaily embroidered and fitting close to her body, and had no gown or cloak over it; she had a golden fillet on her head beset with blue mountain stones, and her hair hung loose behind her.
 
 ===Chinese===
-此时约莫午后两个时辰，一道宽阔的日光铺洒在金鬃脚下那片谷中草地上；他轻快地走下碎石坡，踏过平整的草地，向判决环（the Doom-ring）大步而行，头盔与甲胄在日下熠熠生辉。要到那大厅去，他必得穿过判决环；当他从最后一方大立石后步出之时，便瞧见一个女人立在大厅门口的门槛上——那门离他不过二十来步——他一眼便认出，她正是那位友人（the Friend）。
+
+此时约莫午后两个小时，一道宽阔的日光铺洒在金鬃脚下那片谷中草地上；他轻快地走下碎石坡，踏过平整的草地，向判决环（the Doom-ring）大步而行，头盔与甲胄在日下熠熠生辉。要到那大厅去，他必得穿过判决环；当他从最后一方大立石后步出之时，便瞧见一个女人立在大厅门口的门槛上——那门离他不过二十来步——他一眼便认出，她正是那位朋友（the Friend）。
 
 她与他一般，身着一袭绿色绣花长裙，紧贴合身，色彩鲜丽，外头并不曾罩袍、不披斗篷；她头上束一条金质额带，镶以蓝色山石，头发松松披散于脑后。
 
@@ -22,7 +23,7 @@ Her beauty was so exceeding, and so far beyond all memory of her that his mind h
 He lifted her hands to his lips and kissed them timorously, but said nought; and therewithal Sure-foot came running forth from the Hall, and fell to bounding round about them, barking noisily after the manner of dogs who have met their masters again; and still she held his hands and beheld him kindly. Then she called the hound to her, and patted him on the neck and quieted him, and then turned to Face-of-god and laughed happily and said:
 
 ===Chinese===
-“欢迎，金鬃；欢迎，面神！你是二重的欢迎、三重的欢迎。看哪！这便是你所求的那一日：你可觉得欢喜？”
+「欢迎，金鬃；欢迎，面神！你是二重的欢迎、三重的欢迎。看哪！这便是你所求的那一日：你可觉得欢喜？」
 
 他将她的手举至唇边，怯怯地吻了一下，却不曾言语；正此际，稳足（Sure-foot）自大厅中奔出，绕着二人蹦跳打转，汪汪乱吠——正如狗儿重见主人时的那般光景；她仍握着他的手，温柔地注视着他。随后她将那猎犬唤到跟前，拍了拍它的颈子，把它安抚下来，乃转向面神，欣然一笑，说道：
 
@@ -38,33 +39,36 @@ He lifted her hands to his lips and kissed them timorously, but said nought; and
 She said soberly, “Such as I might do, I did. But we may not wield everything, for our foes are many, and I feared for thee. But come thou into our house, which is ours, and far more ours than the booth before the pinewood.”
 
 ===Chinese===
-“我并未叫你噤声，你却一言不发。你可安好？”
+「我并未叫你噤声，你却一言不发。你可安好？」
 
-“好。”他说，“岂止是好。”
+「好。」他说，「岂止是好。」
 
-“你瞧来倒是一位英武的战士。”她说，“昨日或今晨，可曾撞见什么敌人？”
+「你瞧来倒是一位英武的战士。」她说，「昨日或今晨，可曾撞见什么敌人？」
 
-“不曾。”他说，“无人阻我；是你将一路都为我安排得顺遂了。”
+「不曾。」他说，「无人阻我；是你将一路都为我安排得顺遂了。」
 
-她肃然道：“力所能及的，我都做了。然而万事非我辈所能尽掌，因我们仇敌众多，我为你提心吊胆。不过，且随我入内，进我们的屋子去——那屋子是属我们的，比松林前那座棚屋，更属我们得多。”
+她肃然道：「力所能及的，我都做了。然而万事非我辈所能尽掌，因我们仇敌众多，我为你提心吊胆。不过，且随我入内，进我们的屋子去——那屋子是属我们的，比松林前那座棚屋，更属我们得多。」
 
 ===Original===
 She took his hand again and led him toward the door, but Face-of-god looked up, and above the lintel he saw carved on the dark stone that image of the Wolf, even as he had seen it carved on Wood-grey’s tie-beam; and therewith such thoughts came into his mind that he stopped to look, pressing the Friend’s hand hard as though bidding her note it. The stone wherein the image was carved was darker than the other building stones, and might be called black; the jaws of the wood-beast were open and gaping, and had been painted with cinnabar, but wind and weather had worn away the most of the colour.
 
 ===Chinese===
-她又拉起他的手，引他向门而去；面神却抬头望去，只见门楣之上，一方暗石之中雕着一尊狼像，正如他昔日在木灰（Wood-grey）家的承重横梁上所见的那尊一般；种种念头一时涌上心来，他便停步端详，用力握了握友人的手，似是要她也来留意。那刻像之石，比旁的砌屋之石都更深暗，简直可称漆黑；那林兽的巨口大张着，本来涂过朱砂，只是风吹日晒，大半颜色已然剥落。
+
+她又拉起他的手，引他向门而去；面神却抬头望去，只见门楣之上，一方暗石之中雕着一尊狼像，正如他昔日在林灰（Wood-grey）家的承重横梁上所见的那尊一般；种种念头一时涌上心来，他便停步端详，用力握了握朋友的手，似是要她也来留意。那刻像之石，比旁的砌屋之石都更深暗，简直可称漆黑；那林兽的巨口大张着，本来涂过朱砂，只是风吹日晒，大半颜色已然剥落。
 
 ===Original===
 Spake the Friend: “So it is: thou beholdest the token of the God and Father of out Fathers, that telleth the tale of so many days, that the days which now pass by us be to them but as the drop in the sea of waters. Thou beholdest the sign of our sorrow, the memory of our wrong; yet is it also the token of our hope. Maybe it shall lead thee far.”
 
 ===Chinese===
-友人开言道：“正是如此：你所见的，是我们先祖之神、我们先祖之父的徽记，它讲述那许多日子的故事——它告诉我们，今日从我们身旁流逝的光阴，比起那些旧日，不过是大海中的一滴水罢了。你看见的是我们哀愁的标记、是我们所受冤屈的记忆；然而它也是我们希望的凭证。或许，它要将你引到极远之处。”
+
+朋友开言道：「正是如此：你所见的，是我们先祖之神、我们先祖之父的徽记，它讲述那许多日子的故事——它告诉我们，今日从我们身旁流逝的光阴，比起那些旧日，不过是大海中的一滴水罢了。你看见的是我们哀愁的标记、是我们所受冤屈的记忆；然而它也是我们希望的凭证。或许，它要将你引到极远之处。」
 
 ===Original===
 “Whither?” said he. But she answered not a great while, and he looked at her as she stood a-gazing on the image, and saw how the tears stole out of her eyes and ran adown her cheeks. Then again came the thought to him of Wood-grey’s hall, and the women of the kindred standing before the Wolf and singing of him; and though there was little comeliness in them and she was so exceeding beauteous, he could not but deem that they were akin to her.
 
 ===Chinese===
-“引向何处？”他说。她却久久不答；他看着她怔怔凝望那石像，见泪水如何自她眼中悄悄渗出、沿双颊淌下。于是他又想起木灰的厅堂，想起那些族中妇人立于狼像之前、歌颂那狼的情景；虽说那些妇人容貌平平，而她又是这般绝美，他却不禁觉得，她们与她乃是同根一脉。
+
+「引向何处？」他说。她却久久不答；他看着她怔怔凝望那石像，见泪水如何自她眼中悄悄渗出、沿双颊淌下。于是他又想起林灰的厅堂，想起那些族中妇人立于狼像之前、歌颂那狼的情景；虽说那些妇人容貌平平，而她又是这般绝美，他却不禁觉得，她们与她乃是同根一脉。
 
 ===Original===
 But after a while she wiped the tears from her face and turned to him and said: “My friend, the Wolf shall lead thee no-whither but where I also shall be, whatsoever peril or grief may beset the road or lurk at the ending thereof. Thou shalt be no thrall, to labour while I look on.”
@@ -72,7 +76,7 @@ But after a while she wiped the tears from her face and turned to him and said: 
 His heart swelled within him as she spoke, and he was at point to beseech her love that moment; but now her face had grown gay and bright again, and she said while he was gathering words to speak withal:
 
 ===Chinese===
-过了一会儿，她抹去脸上的泪，转向他说道：“我的朋友，那狼要将你引去之处，不会有我不在的地方——无论路途之上有什么凶险哀愁相随，或那路的尽头潜伏着什么。你绝不至沦为奴仆，苦苦劳作，而我却在一旁观看。”
+过了一会儿，她抹去脸上的泪，转向他说道：「我的朋友，那狼要将你引去之处，不会有我不在的地方——无论路途之上有什么凶险哀愁相随，或那路的尽头潜伏着什么。你绝不至沦为奴仆，苦苦劳作，而我却在一旁观看。」
 
 她说话之际，他胸中激荡，几乎便要当场求她的爱；可这时她面色重又变得欢快明朗，正当他搜罗词句、欲待开口之时，她已说道：
 
@@ -80,7 +84,8 @@ His heart swelled within him as she spoke, and he was at point to beseech her lo
 “Come in, Gold-mane, come into our house; for I have many things to say to thee. And moreover thou art so hushed, and so fearsome in thy mail, that I think thou yet deemest me to be a Wight of the Waste, such as Stone-face thy Fosterer told thee tales of, and forewarned thee. So would I eat before thee, and sign the meat with the sign of the Earth-god’s Hammer, to show thee that he is in error concerning me, and that I am a very woman flesh and fell, as my kindred were before me.”
 
 ===Chinese===
-“进来罢，金鬃，进我们的屋子里来；我有许多话要对你说。况且你这般默然不语，又是这般甲胄森然，我瞧着，只怕你至今仍当我是荒野中的精怪（a Wight of the Waste）——就是你的抚育者（Fosterer）石面所讲给你听、叫你当心的那种。所以我愿当着你的面进食，并以地神之锤（the Earth-god’s Hammer）的圣号祝佑那肉食，好叫你知道：他关于我所说的话是错了；我实实在在是一个女人，有血有肉，正如我的先人一般。”
+
+「进来罢，金鬃，进我们的屋子里来；我有许多话要对你说。况且你这般默然不语，又是这般甲胄森然，我瞧着，只怕你至今仍当我是荒原之灵（a Wight of the Waste）——就是你的养父（Fosterer）石面所讲给你听、叫你当心的那种。所以我愿当着你的面进食，并以地神之锤（the Earth-god’s Hammer）的圣号祝佑那肉食，好叫你知道：他关于我所说的话是错了；我实实在在是一个女人，有血有肉，正如我的先人一般。」
 
 ===Original===
 He laughed and was exceeding glad, and said: “Tell me now, kind friend, dost thou deem that Stone-face’s tales are mere mockery of his dreams, and that he is beguiled by empty semblances or less? Or are there such Wights in the Waste.”
@@ -90,11 +95,11 @@ He laughed and was exceeding glad, and said: “Tell me now, kind friend, dost t
 He looked at her earnestly, and the wisdom of her heart seemed to enter into his; but she said: “It is of men we must talk, and of me and thee. Come with me, my friend.”
 
 ===Chinese===
-他笑了起来，欢喜至极，说道：“好心的朋友，如今告诉我：你可觉得石面那些故事，不过是他梦中的荒唐之言、他被空虚的幻影所欺？抑或那荒野之中，果真有这等精怪？”
+他笑了起来，欢喜至极，说道：「好心的朋友，如今告诉我：你可觉得石面那些故事，不过是他梦中的荒唐之言、他被空虚的幻影所欺？抑或那荒野之中，果真有这等精怪？」
 
-“不然，”她说，“那人是个诚实之人；这些事，古老传说中多有记载，我们不容置疑。然而实情是，我至今从未见过这等精怪，也未曾见过什么可怖之物——除了恶人之外：多半是因为我太过忙于对付愁苦与灾祸，无暇去留意它们：又或者，是它们惧怕我，惧怕我们族人那孕育怒火的哀痛。”
+「不然，」她说，「那人是个诚实之人；这些事，古老传说中多有记载，我们不容置疑。然而实情是，我至今从未见过这等精怪，也未曾见过什么可怖之物——除了恶人之外：多半是因为我太过忙于对付愁苦与灾祸，无暇去留意它们：又或者，是它们惧怕我，惧怕我们族人那孕育怒火的哀痛。」
 
-他恳切地注视她，她心中的智慧仿佛流注到他的心里；她却说道：“我们须得谈的，是人之事，是你我的事。随我来罢，我的朋友。”
+他恳切地注视她，她心中的智慧仿佛流注到他的心里；她却说道：「我们须得谈的，是人之事，是你我的事。随我来罢，我的朋友。」
 
 ===Original===
 And she stepped lightly over the threshold and drew him in. The Hall was stern and grim and somewhat dusky, for its windows were but small: it was all of stone, both walls and roof. There was no timber-work therein save the benches and chairs, a little about the doors at the lower end that led to the buttery and out-bowers; and this seemed to have been wrought of late years; yea, the chairs against the gable on the dais were of stone built into the wall, adorned with carving somewhat sparingly, the image of the Wolf being done over the midmost of them. He looked up and down the Hall, and deemed it some seventy feet over all from end to end; and he could see in the dimness those same goodly hangings on the wall which he had seen in the woodland booth.
@@ -118,15 +123,15 @@ She looked at him sweetly and said: “Canst thou show me the feat of spear-thro
 ===Chinese===
 她领他走上高台，倚着其中一张石椅的扶手，默然立了片刻；随即转身望着他，说道：
 
-“是啊，你瞧来是一位英武的战士；然而你不曾交战便到了此地，我心中甚喜。告诉我，金鬃，”她说着，从他手中取过一杆矛，“你可擅使长矛？”
+「是啊，你瞧来是一位英武的战士；然而你不曾交战便到了此地，我心中甚喜。告诉我，金鬃，」她说着，从他手中取过一杆矛，「你可擅使长矛？」
 
-“人都这么说我。”他道。
+「人都这么说我。」他道。
 
-她温柔地望着他，说道：“你可能在这厅中为我演练掷矛之技？还是我们这就到外头去，好让我瞧你投掷？”
+她温柔地望着他，说道：「你可能在这厅中为我演练掷矛之技？还是我们这就到外头去，好让我瞧你投掷？」
 
-“这厅中尽够了。”他说，“我可要将这矛头钉入那边酒室门的门楣？”
+「这厅中尽够了。」他说，「我可要将这矛头钉入那边酒室门的门楣？」
 
-“好罢，你若能办到。”她说。
+「好罢，你若能办到。」她说。
 
 ===Original===
 He smiled and took the spear from her, and poised it and shook it till it quivered again, then suddenly drew back his arm and cast, and the shaft sped whistling down the dim hall, and smote the aforesaid door-lintel and stuck there quivering: then he sprang down from the dais, and ran down the hall, and put forth his hand and pulled it forth from the wood, and was on the dais again in a trice, and cast again, and the second time set the spear in the same place, and then took his other spear from the board and cast it, and there stood the two staves in the wood side by side; then he went soberly down the hall and drew them both out of the wood and came back to her, while she stood watching him, her cheek flushed, her lips a little parted.
@@ -146,13 +151,13 @@ Gold-mane laughed: “Sooth is that,” said he, “or hardly were I here to tea
 She reddened, for she remembered her word to him on the mountain; and he put his hand on her shoulder and kissed her cheek, but timorously; nor did she withstand him or shrink aback, but said soberly:
 
 ===Chinese===
-她说：“好掷法，当真！远胜我们族中之人所及——我们并非善掷长矛之辈。”
+她说：「好掷法，当真！远胜我们族中之人所及——我们并非善掷长矛之辈。」
 
-金鬃笑道：“此言不虚。”他说，“不然，我岂会在此教你掷矛？”
+金鬃笑道：「此言不虚。」他说，「不然，我岂会在此教你掷矛？」
 
-“你那一下简单的攻势，难道*永远*不得报偿么？”她说。
+「你那一下简单的攻势，难道*永远*不得报偿么？」她说。
 
-“那么，我可曾得了报偿？”他道。
+「那么，我可曾得了报偿？」他道。
 
 她红了脸，因她记起自己在山上对他说过的话；他便将手搭上她肩头，吻了她的脸颊，却仍是怯怯的；她不曾推拒，也不曾退缩，只肃然说道：
 
@@ -162,6 +167,6 @@ She reddened, for she remembered her word to him on the mountain; and he put his
 He did as she bade him, and came back presently bearing in his hand both helm and hauberk, and he looked light-limbed and trim and lissome, an exceeding goodly man.
 
 ===Chinese===
-“你的掷矛之技，确实高明；我瞧着，我兄弟一旦见你在怒中挥上一两击，定会爱重于你。不过，英武的战士，此处并无敌人：所以你且到大厅下首去，那边的侧室里，你可寻见清净之水；你且将一身风尘洗去，摘下头盔、脱下锁子甲，快快回来与我同食罢；因为我饿了，你也饿了。”
+「你的掷矛之技，确实高明；我瞧着，我兄弟一旦见你在怒中挥上一两击，定会爱重于你。不过，英武的战士，此处并无敌人：所以你且到大厅下首去，那边的侧室里，你可寻见清净之水；你且将一身风尘洗去，摘下头盔、脱下锁子甲，快快回来与我同食罢；因为我饿了，你也饿了。」
 
 他依言而为，不多时便手提头盔与锁子甲而归；他瞧去步履轻捷、身姿利落、矫健灵活，端的是一位极其俊美之男子。

@@ -114,7 +114,7 @@ Lieutenant Valcour went to the door and opened it. Hansen was standing outside, 
 
 “我刚才没听错吧，长官，”汉森不自在地说，“您吩咐过，说那个女佣不要抓起来，是这意思吧？”
 
-“对。眼下我还不想动她。往后嘛，我们也许会以违反《沙利文法》的罪名传她，也许不会。”
+“对。眼下我还不想动她。往后嘛，我们也许会以违反《沙利文法》（Sullivan Law）的罪名传她，也许不会。”
 
 “是，长官。”
 
@@ -258,7 +258,7 @@ Lieutenant Valcour laughed. “On the contrary, Doctor, I haven’t the slightes
 
 “那么我想，中尉，等您把她引到这种入彀的状态，您就会同她说话了？”
 
-瓦尔考中尉笑了起来。“恰恰相反，医生，我一丝一毫都不打算开口。我们现在就过去吗？等您把维克斯小姐那边安排妥当，就可以再回到这间房里，从浴室开始观看了。”
+瓦尔考中尉笑了起来。“恰恰相反，医生，我一丝一毫都不打算开口。我们现在就过去吗？等您把维克斯护士那边安排妥当，就可以再回到这间房里，从浴室开始观看了。”
 
 ===Original===
 They went outside, and Lieutenant Valcour rapped softly on Mrs. Endicott’s door. It opened a bit, and Nurse Vickers looked out. She saw Dr. Worth and came outside, shutting the door behind her.
@@ -290,7 +290,7 @@ Dr. Worth mildly raised his eyebrows. “That in itself is rather curious,” he
 Nurse Vickers, feeling a little outraged, vanished toward the stairs.
 
 ===Chinese===
-两人走到外头，瓦尔考中尉在恩迪科特夫人的门上轻轻叩了叩。门开了一条缝，维克斯小姐从里面探出头来。她看见沃思医生，便走到外头，随手把门带上。
+两人走到外头，瓦尔考中尉在恩迪科特夫人的门上轻轻叩了叩。门开了一条缝，维克斯护士从里面探出头来。她看见沃思医生，便走到外头，随手把门带上。
 
 “您要见我，医生？”
 
@@ -316,7 +316,7 @@ Nurse Vickers, feeling a little outraged, vanished toward the stairs.
 
 “哦。”
 
-维克斯小姐心里多少有点被冒犯，朝楼梯那边消失了。
+维克斯护士心里多少有点被冒犯，朝楼梯那边消失了。
 
 ===Original===
 “Shall I go and stand by the bathroom door now?” said Dr. Worth.
@@ -358,7 +358,7 @@ Tap—tap—tap—tap—
 
 屋里是一派彻头彻尾的死寂。整整三分钟——他借着腕表给自己计时——他一动不动地坐着，凝望着恩迪科特夫人那合着的眼睑。
 
-随后，他开始把那只鞋轻轻的、却又锲而不捨、带着一种富有节奏的规律性，在椅子的一只扶手上敲了起来。
+随后，他开始把那只鞋轻轻地、却又锲而不舍、带着一种富有节奏的规律性，在椅子的一只扶手上敲了起来。
 
 哒——哒——哒——哒——哒——
 

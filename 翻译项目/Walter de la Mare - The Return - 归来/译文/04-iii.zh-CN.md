@@ -7,10 +7,11 @@ Mr. Bethany sat awaiting them in the dining-room, a large, heavily-furnished ro
 “Dear me, no,” said Mr. Bethany cheerfully, “I wish nothing, nothing, old friend. You must not burden yourself with me. If I may be of any help, here I am.﻿ ﻿… Oh, no, no.﻿ ﻿…” he paused, with blinking eyes, but wits still shrewd and alert. Why doesn’t the man raise his head? he thought. A mere domestic dispute!
 
 ===Chinese===
+
 贝塔尼先生坐在饭厅里等候他们——那是个陈设厚重的大房间，壁炉架上立着一面气象祥和的大穿衣镜，一座大理石钟，四垂着华贵的旧锦缎窗帘。他们进屋时，这位来客身上看得见的，只有一头银絮般蓬松的头发。可贝塔尼先生一听见他们的动静，便从椅子里起了身，微微一震，霍然转过脸来。于是，戴金丝眼镜的牧师与罗福德就这样初次打了个照面：一个立在明亮的灯光里，一个嵌在门口的幽暗之中。贝塔尼先生起初的端详是怯生而客气的，但在那目光底下，他竭力想看得真切，还几乎是小跑着绕过桌子，想尽量不失分寸地凑近看上一眼。可罗福德随手在身后带上门，径直走到炉火前坐定，双手掩住了脸。贝塔尼先生淡然一笑，挥了挥手，那手势近乎祝福，却分明是安抚，又轻轻拍了拍罗福德太太，引她在另一侧的椅子上落座。他自己却仍旧站着。
 「我敢说，罗福德太太竟把家里的秘密都讲出来了，」他开了腔，随即停住，眯眼端详。「不过罢了，你会原谅一个老友的唐突的——关于换换环境的这点体己话，亲爱的伙计——关于出门走走、换换空气？」他坐下来，仰起那张慈和的、打满皱褶的小脸，又端详了罗福德一阵，接着慌忙瞥了一眼他的妻子。可她的心思全凝在对面那个低垂的身影上。罗福德没有抬头，只这样应了这句谨慎的试探。
 「您不是要我把内人说她已告诉过您的那一切，再原样重复一遍吧？」
-「天哪，不，」贝塔尼先生欣然道，「我别无所求，别无所求，老朋友。你千万别把我当成负担。我若能帮上什么忙，人就在这儿。……哦，不，不。……」他顿住，眨着眼睛，心思却依旧敏锐警醒。这人怎么不抬头呢？他想。不过是场家庭口角罢了！
+「天哪，不，」贝塔尼先生欣然道，「我别无所求，别无所求，老朋友。你千万别把我当成负担。我若能帮上什么忙，人就在这儿……哦，不，不……」他顿住，眨着眼睛，心思却依旧敏锐警醒。这人怎么不抬头呢？他想。不过是场家庭口角罢了！
 
 ===Original===
 “I thought,” he went on ruminatingly, “I thought on Tuesday, yes, on Tuesday, that you weren’t looking quite the thing. Indeed, I remarked on it. But now, I understand from Mrs. Lawford that the malady has taken a graver turn﻿—eh, Lawford, an heretical turn? I hear you have been wandering from the true fold.” Mr. Bethany leaned forward with what might be described as a very large smile in a very small compass. “And that, of course, entailed instant retribution.” He broke off solemnly. “I know Widderstone churchyard well; a most verdant and beautiful spot. The late rector, a Mr. Strickland, was a very old friend of mine. And his wife, dear good Alicia, used to set out her babies, in the morning, to sleep and to play there, twenty, dear me, perhaps twenty-five years ago. But I did not know, my dear Lawford, that you﻿—” and suddenly, without an instant’s warning, something seemed to shout at him, “Look, look! He is looking at you!” He stopped, faltered, and a slight warmth came into his face. “And﻿—and you were taken ill there?” His voice had fallen flat and faint.
@@ -43,9 +44,10 @@ It was, none the less, a sheer act of faith. He took off his spectacles and took
 Mrs. Lawford sat perfectly still, absorbedly listening, turning her face first this way, then that, to each speaker in turn. “That is what I thought,” she said, and cast one fleeting glance across at the fireplace, “but﻿—”
 
 ===Chinese===
+
 贝塔尼先生依旧一动不动、一言不发，竭力让自己一次只容得下一个念头。他的嘴唇翕动着，像在自言自语。而这一回打破沉默的，又是罗福德迟疑的声音。「您是知道的，」他说，「我从来没有……从来没犯过什么发作，或诸如此类的情形。我记得星期二……哦对，记得清清楚楚。我那会儿确实难受，非常难受。我们还聊了天来着，不是吗？——收获节啦，瓦因太太（Mrs. Wine）的花啦，新做的奉献袋啦，等等。看在上帝份上，牧师，事情不至于像——像他们说的那样糟吧？」
 贝塔尼先生悚然惊觉。他俯下身，伸出一条长长的黑呢皱袖，堪堪够得着，轻轻拍了拍罗福德的膝盖。「别担忧，别担忧，」他宽慰道，「我们相信，我们相信。」
-然而这终究纯粹是一回信仰之举。他摘下眼镜，掏出手帕。「咱们如今该做的，呃，亲爱的，」他半侧过身朝罗福德太太，「咱们该做的是商议，对，一同商议。往后——还得请教——请教医家；除非——我颇疑心正是如此——这不过是一点纯属一时的身体乖常。听说科学正大步迈进，做着种种试验，摸索那些从前任何神志清明的人都不曾梦见的物事——而且还不至于因此被活活烧死。名目何足道哉？是神经作祟，尤其是，罗福德。
+然而这终究纯粹是一回信仰之举。他摘下眼镜，掏出手帕。「咱们如今该做的，呃，亲爱的，」他半侧过身朝罗福德太太，「咱们该做的是商议，对，一同商议。往后——还得请教——请教医家；除非——我颇疑心正是如此——这不过是一点纯属一时的身体乖常。听说科学正大步迈进，做着种种试验，摸索那些从前任何神志清明的人都不曾梦见的物事——而且还不至于因此被活活烧死。名目何足道哉？是神经作祟，尤其是，罗福德。」
 罗福德太太纹丝不动地坐着，凝神谛听，脸庞随着说话的人轮转，一时朝这边，一时朝那边。「我也是这么想的，」她说着，朝壁炉那边投去匆匆一瞥，「可是——」
 
 ===Original===
@@ -55,10 +57,11 @@ Lawford took a deep breath. “Of course,” he said, “you realise my wife doe
 The vicar rubbed busily on. “I have found, Lawford,” he said smoothly, “that in all real difficulties the only feasible plan is﻿—is to face the main issue. The others right themselves. Now, to take a plunge into your generosity. You have let me in far enough to make it impossible for me to get out﻿—may I hear then exactly the whole story? All that I know now, so far as I could gather from your wife, poor soul, is of course inconceivable: that you went out one man and came home another. You will understand, my dear man, I am speaking, as it were, by rote. God has mercifully ordered that the human brain works slowly; first the blow, hours afterwards the bruise. Oh, dear me, that man Hume﻿—‘on miracles’﻿—positively amazing! So that too, please, you will be quite clear about. *Credo*﻿—not *quia impossible est*, but because you, Lawford, have told me. Now then, if it won’t be too wearisome to you, the whole story.’ He sat, lean and erect in his big chair, a hand resting loosely on each knee, in one spectacles, in the other a dangling pocket handkerchief. And the dark, sallow, aquiline, formidable figure, with its oddly changing voice, retold the whole story from the beginning.
 
 ===Chinese===
+
 小个子老先生猛地转过脸来，半盲的眼睛，抿紧的嘴唇。「依我看，」他说，带着一种冷峻的谐谑，「依我看，你可知道，我看不出有什么『可是』。」他顿了顿，仿佛在捕捉那话的回声，又补上一句：「这是咱们唯一的路。」他继续一圈一圈地擦拭着眼镜。罗福德太太仪态堂皇地站起身来。
 「也许我该让你们俩单独待上一会儿？我不会走远。这——」她解释道，仿佛对着一片巨大的虚空，「这是一场可怕的天降之灾。」她庄重地绕过桌子，在身后极轻、却又极决然地掩上了门。
 罗福德深深吸了一口气。「自然，」他说，「您明白，我妻子是不信我的。她认为——」他天真地解释道，仿佛说给自己听，「她认为我是个冒名顶替的家伙。天知道她到底怎么想。我自己也想不了多少——想不长久！」
-牧师忙着擦个不停。「我素来发觉，罗福德，」他娓娓道来，「在一切真正的难处里，唯一可行的法子就是——就是直面那桩要害。其余的自会理顺。如今，我就斗胆仰仗你的宽宏了。你既已放我进到这般深的地界，教我再也退不出去——那么可否让我听听事情的全部原委？我如今所知的一切，就我从你太太——可怜的人——那里听来的而言，自然是无从设想：说你是这般一个人出门去，又换了一个人回到家来。你要明白，亲爱的，我这会儿说话，照例还是照本宣科。上帝仁慈，特意把人的心智安排得迟缓；先是那一击，几个小时之后才见淤伤。哦，天哪，休谟（Hume）那家伙——那篇《论神迹》——简直惊人才气！所以这一层也请你务必了然。*Credo*——我信，却不是*quia impossible est*——不是「因其不可能，故我信」，而是因为你，罗福德，亲口告诉了我。那么现在，倘若不嫌烦累，就把事情从头讲一遍吧。」他坐在那把大椅子里，清瘦而挺直，两只手松松地各搭在一侧膝上，一只手里是眼镜，另一只手里垂着一方手帕。而那黝黑、蜡黄、鹰钩鼻的、令人望而生畏的身影，便用那副古怪多变的嗓音，把事情从头至尾讲述了一遍。
+牧师忙着擦个不停。「我素来发觉，罗福德，」他娓娓道来，「在一切真正的难处里，唯一可行的法子就是——就是直面那桩要害。其余的自会理顺。如今，我就斗胆仰仗你的宽宏了。你既已放我进到这般深的地界，教我再也退不出去——那么可否让我听听事情的全部原委？我如今所知的一切，就我从你太太——可怜的人——那里听来的而言，自然是无从设想：说你是这般一个人出门去，又换了一个人回到家来。你要明白，亲爱的，我这会儿说话，照例还是照本宣科。上帝仁慈，特意把人的心智安排得迟缓；先是那一击，几个小时之后才见淤伤。哦，天哪，休谟（Hume）那家伙——那篇《论神迹》——简直惊人才气！所以这一层也请你务必了然。*Credo*——我信，却不是*quia impossible est*——不是『因其不可能，故我信』，而是因为你，罗福德，亲口告诉了我。那么现在，倘若不嫌烦累，就把事情从头讲一遍吧。」他坐在那把大椅子里，清瘦而挺直，两只手松松地各搭在一侧膝上，一只手里是眼镜，另一只手里垂着一方手帕。而那黝黑、蜡黄、鹰钩鼻的、令人望而生畏的身影，便用那副古怪多变的嗓音，把事情从头至尾讲述了一遍。
 
 ===Original===
 “You were aware then of nothing different, I understand, until you actually looked into the glass?”
@@ -163,7 +166,8 @@ Lawford listened and stared solemnly. “Whatever it may be, Sheila, I will be l
 Her sobs hushed, and again cold horror crept over her. Nobody in the whole world could have said that “I will be loyal” quite like that﻿—nobody but Arthur. She stood up, patting her hair. “I don’t think my brain would bear much more. It’s useless to talk. If you will go up; I will put out the lamp.”
 
 ===Chinese===
+
 罗福德的脸颊比先前愈发蜡黄了。「你不过是装装找的样子，」他说，「想试探我。咱们俩都一清二楚，锁早坏了。艾达弄坏的。」
-希拉由着那盖子落下去；可有一阵子，她的眼睛还在上面逡巡，仿佛在狂乱地搜寻什么。随后她转过身来：「牧师在家，我真是有说不出的高兴。」她朗声说。「还有，记着，记着要歇息，亚瑟。事情再坏，也还有更坏的余地。……哦，我受不了，我受不了啦！」她坐进椅子里，把脸深埋进双手之间，呜咽个不停，却流不出一滴眼泪。
+希拉由着那盖子落下去；可有一阵子，她的眼睛还在上面逡巡，仿佛在狂乱地搜寻什么。随后她转过身来：「牧师在家，我真是有说不出的高兴。」她朗声说。「还有，记着，记着要歇息，亚瑟。事情再坏，也还有更坏的余地……哦，我受不了，我受不了啦！」她坐进椅子里，把脸深埋进双手之间，呜咽个不停，却流不出一滴眼泪。
 罗福德听着，神情庄重地凝视着。「不管这一切究竟是什么，希拉，我会忠诚的。」他说。
 她的呜咽静了下去，冰冷的恐怖又一次悄悄爬上她周身。普天之下，没有谁能把那句「我会忠诚的」说得同这一声一模一样——除了亚瑟，再没有第二个人。她站起身，拍了拍头发。「我想我的脑子再也经不起更多了。说也无益。你这就上楼去；我来熄灯。」

@@ -68,7 +68,7 @@ The portals nine of hell arise.
 
 （脚下呻吟的大地震颤，）
 
-直到他无畏的眼前后
+直到他无畏的眼前
 
 耸起地狱的九重门。
 

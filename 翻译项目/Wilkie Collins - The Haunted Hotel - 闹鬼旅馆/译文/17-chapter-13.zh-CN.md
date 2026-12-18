@@ -6,7 +6,8 @@ In the spring of the year 1861, Agnes was established at the country-seat of her
 Early in the year, also, the Directors of the life insurance offices submitted to circumstances, and paid the ten thousand pounds. Immediately afterwards, the widow of the first Lord Montbarry (otherwise, the dowager Lady Montbarry) left England, with Baron Rivar, for the United States. The Baron’s object was announced, in the scientific columns of the newspapers, to be investigation into the present state of experimental chemistry in the great American republic. His sister informed inquiring friends that she accompanied him, in the hope of finding consolation in change of scene after the bereavement that had fallen on her. Hearing this news from Henry Westwick (then paying a visit at his brother’s house), Agnes was conscious of a certain sense of relief. “With the Atlantic between us,” she said, “surely I have done with that terrible woman now!”
 
 ===Chinese===
-1861年春天，阿格尼丝（Agnes）在她两位朋友的乡间宅邸安顿下来——这两位朋友如今已（在第一代伯爵无嗣去世后）晋升为新的蒙巴里勋爵和夫人。老护士没有和她的女主人分离。在爱尔兰这个令人愉快的家庭里，为她找到了一个适合她年龄的职位。她在新的环境中非常快乐；她把威尼斯宫殿酒店公司的第一笔半年股息，以她特有的慷慨，花在了给孩子们的礼物上。
+
+1861年春天，阿格尼丝（Agnes）在她两位朋友的乡间宅邸安顿下来——这两位朋友如今已（在第一代伯爵无嗣去世后）晋升为新的蒙巴里勋爵和夫人。老保姆没有和她的女主人分离。在爱尔兰这个令人愉快的家庭里，为她找到了一个适合她年龄的职位。她在新的环境中非常快乐；她把威尼斯宫殿酒店股份有限公司的第一笔半年股息，以她特有的慷慨，花在了给孩子们的礼物上。
 
 同样在这一年年初，人寿保险公司的董事们顺从了形势，支付了一万英镑。紧接着，第一代蒙巴里伯爵的遗孀（即蒙巴里伯爵夫人）与里瓦尔男爵（Baron Rivar）离开英国，前往美国。男爵的目的，在报纸的科学专栏中宣布，是调查实验化学在伟大的美利坚共和国的现状。他的妹妹告诉询问的朋友们，她陪同他，是希望在遭受丧夫之痛后，在环境的改变中找到慰藉。阿格尼丝从亨利·韦斯特威克（当时正在他哥哥家做客）那里听到这个消息时，感到一种宽慰。“大西洋把我们隔开了，”她说，“我现在肯定可以摆脱那个可怕的女人了！”
 
@@ -40,6 +41,7 @@ Young Lady Montbarry turned to Agnes.
 Agnes accepted the proposal, in the faint hope of getting some information for the courier’s wife. The complete defeat of every attempt to trace the lost man had been accepted as final by Mrs. Ferrari. She had deliberately arrayed herself in widow’s mourning; and was earning her livelihood in an employment which the unwearied kindness of Agnes had procured for her in London. The last chance of penetrating the mystery of Ferrari’s disappearance seemed to rest now on what Ferrari’s former fellow-servant might be able to tell. With highly-wrought expectations, Agnes followed her friend into the room in which Mrs. Rolland was waiting.
 
 ===Chinese===
+
 “是女人吗？”
 
 “是的，夫人。”
@@ -50,7 +52,7 @@ Agnes accepted the proposal, in the faint hope of getting some information for t
 
 “你不是说那个在威尼斯时在蒙巴里伯爵夫人身边的英国女仆吧？”
 
-“亲爱的！别用那个现在*是*我的名字来称呼蒙巴里那个可怕的遗孀。斯蒂芬和我商量好了，在她结婚前，用她的外国头衔称呼她。我是‘蒙巴里伯爵夫人’，她是‘伯爵夫人’。这样就不会混淆了。——是的，罗兰太太（Mrs. Rolland）在她成为伯爵夫人的女仆之前，曾在我这里做事。她是个完全可靠的人，只有一个缺陷，让我不得不辞退她——她脾气暴躁，总是在仆人厅里引起抱怨。你想见见她吗？”
+“亲爱的！别用那个现在*是*我的名字来称呼蒙巴里那个可怕的遗孀。斯蒂芬和我商量好了，用她结婚前的外国头衔称呼她。我是‘蒙巴里伯爵夫人’，她是‘伯爵夫人’。这样就不会混淆了。——是的，罗兰太太（Mrs. Rolland）在她成为伯爵夫人的女仆之前，曾在我这里做事。她是个完全可靠的人，只有一个缺陷，让我不得不辞退她——她脾气暴躁，总是在仆人厅里引起抱怨。你想见见她吗？”
 
 阿格尼丝接受了这个提议，抱着一丝希望，能为随行侍从的妻子（法拉利太太）获取一些信息。所有寻找失踪者的尝试都彻底失败了，法拉利太太已经接受了这一事实。她已刻意穿上了寡妇的丧服；阿格尼丝在伦敦为她谋得了一份工作，她正在那里谋生。揭开法拉利失踪之谜的最后希望，似乎现在寄托在法拉利的前同事身上。阿格尼丝怀着高度的期望，跟着她的朋友走进了罗兰太太等候的房间。
 
@@ -110,9 +112,10 @@ Mrs. Rolland suddenly opened her eyes again. “I speak harshly of nobody withou
 Mrs. Rolland answered, with a stony stare of horror:﻿—“He took liberties with me.”
 
 ===Chinese===
+
 “很好，罗兰太太，在这种情况下，我不反对做你的推荐人。卡伯里太太明天两点之前可以在家找到我。”
 
-“夫人，卡伯里太太身体不好，不能出门。她的侄女，哈尔丹小姐（Miss Haldane），如果夫人不反对的话，会来拜访并询问情况。”
+“夫人，卡伯里太太身体不好，不能出门。她的侄女，海尔丹小姐（Miss Haldane），如果夫人不反对的话，会来拜访并询问情况。”
 
 “我一点也不反对。漂亮的侄女自带受欢迎的魅力。等一下，罗兰太太。这位是洛克伍德小姐——我丈夫的表妹，也是我的朋友。她很想跟你谈谈关于在已故蒙巴里伯爵在威尼斯时服务的那位随行侍从的事。”
 
@@ -214,11 +217,12 @@ Arthur answered gravely, “It’s no joking matter. I have been all day at the 
 He was talking nonsense undoubtedly. But, if Agnes had only known it, he was doing something more than that. He was innocently leading her another stage nearer on the way to Venice.
 
 ===Chinese===
-那天晚餐时，他们是家庭聚会。房子里剩下的唯一客人是新的蒙巴里勋爵的侄子——他妹妹巴维尔夫人（Lady Barville）的长子。蒙巴里伯爵夫人忍不住讲述了罗兰太太贞操第一次（也是最后一次）受到攻击的故事，惟妙惟肖地模仿了罗兰太太深沉而阴郁的声音。当她丈夫问她是什么目的把那个令人生畏的人带到家里来时，她自然提到了期待中的哈尔丹小姐（Miss Haldane）的来访。亚瑟·巴维尔（Arthur Barville）到目前为止异常沉默和专注，突然以一阵热情加入了谈话。“哈尔丹小姐是整个爱尔兰最迷人的女孩！”他说。“昨天我骑马路过时，从她花园的墙头瞥见了她。她明天几点来？两点之前？我会‘偶然’去客厅看看——我渴望能被介绍认识她！”
 
-阿格尼丝被他的热情逗乐了。“你已经爱上哈尔丹小姐了吗？”她问。
+那天晚餐时，他们是家庭聚会。房子里剩下的唯一客人是新的蒙巴里勋爵的外甥——他妹妹巴维尔夫人（Lady Barville）的长子。蒙巴里伯爵夫人忍不住讲述了罗兰太太贞操第一次（也是最后一次）受到攻击的故事，惟妙惟肖地模仿了罗兰太太深沉而阴郁的声音。当她丈夫问她是什么目的把那个令人生畏的人带到家里来时，她自然提到了期待中的海尔丹小姐（Miss Haldane）的来访。亚瑟·巴维尔（Arthur Barville）到目前为止异常沉默和专注，突然以一阵热情加入了谈话。“海尔丹小姐是整个爱尔兰最迷人的女孩！”他说。“昨天我骑马路过时，从她花园的墙头瞥见了她。她明天几点来？两点之前？我会‘偶然’去客厅看看——我渴望能被介绍认识她！”
 
-亚瑟严肃地回答：“这不是开玩笑的事。我整天都在花园墙边，等着再见到她！哈尔丹小姐决定我是成为世界上最幸福的人，还是最悲惨的人。”
+阿格尼丝被他的热情逗乐了。“你已经爱上海尔丹小姐了吗？”她问。
+
+亚瑟严肃地回答：“这不是开玩笑的事。我整天都在花园墙边，等着再见到她！海尔丹小姐决定我是成为世界上最幸福的人，还是最悲惨的人。”
 
 “你这个傻孩子！你怎么能说这种胡话？”
 

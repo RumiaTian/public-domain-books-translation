@@ -8,9 +8,10 @@
 - Chorus. This chorus sometimes speaks in place of the characters, sometimes explains the meaning of their movements.
 
 ===Chinese===
+
 - 百山姥（Hyakma Yamauba），一位歌者。
 - 山姥（Yamauba），山中女妖，剧中先以老妇之形现身。
-- 地谣。此地谣时代角色立言，时而解说其动作的含义。
+- 地谣。此地谣时而代角色立言，时而解说其动作的含义。
 
 ### Act I / 第一幕
 
@@ -44,7 +45,8 @@ Now we arrived at Sakaigawa.
 **Servant**：How strange! Oh! How mysterious! The day grows ere the time suddenly dark. What shall we do now?
 
 ===Chinese===
-**仆从**：好生奇怪！哎呀！好不可疑！天色未到时辰，忽然暗了下来。这可如何是好？
+
+**仆从**：好生奇怪！哎呀！好不奇妙！天色未到时辰，忽然暗了下来。这可如何是好？
 
 ===Original===
 **Old Woman**：Ho, ho, travellers, come, come stop over the night at my little mountain hut! The day has already set. This, the Azero mountain pass, is a place far away from human dwellings.
@@ -196,7 +198,8 @@ Now we arrived at Sakaigawa.
 **Yamauba**：The lovely moment of the spring like this night is valued beyond a thousand pounds. There is fragrance in the flowers; a shadow with the moon. Pray, do not idle away these precious spring moments. Sing quickly, sing quickly!
 
 ===Chinese===
-**山姥**：如这夜一般的春宵良辰，贵逾千金。花有芬芳，月有清影。求您莫把这类贵的春光虚掷了。快唱吧，快唱吧！
+
+**山姥**：如这夜一般的春宵良辰，贵逾千金。花有芬芳，月有清影。求您莫把这珍贵的春光虚掷了。快唱吧，快唱吧！
 
 ===Original===
 **Singer**：Now I will sing﻿—
@@ -256,7 +259,8 @@ Now we arrived at Sakaigawa.
 **Chorus**：The peak of Hosho no Mine Mountain makes one aspire toward a peak of Nirvana; the bottomless depth of the Mumyo valley makes him lament over the bottomless delusion of human life. This Yamauba, the mountain she-devil, knows not where she was born or where is her home. Carried ever by a cloud or water, she does know no place where she can not wander. Sometimes she helps the poor woodman with his heaviest load, and kindly sees him off out of a mountain with the sunken moon. Sometimes she slides herself into the weaver’s busy window, and lightens the work of the woman with tangled threads.
 
 ===Chinese===
-**地谣**：宝生峰（Hosho no Mine）之顶，令人仰慕涅槃之峰；无明谷（Mumyo）的无底之深，令人悲叹人生无底的痴迷。这山姥，山中的女妖，不知自己生于何处，家在何方。常为云水所载，天下没有她游不到的地方。有时她帮贫苦的樵夫背负最重的柴担，怀着月落，善心地送他出山。有时她悄然溜进织女繁忙的窗前，为那被乱线纠缠的女子减轻活计。
+
+**地谣**：宝生峰（Hosho no Mine）之顶，令人仰慕涅槃之峰；无明谷（Mumyo）的无底之深，令人悲叹人生无底的痴迷。这山姥，山中的女妖，不知自己生于何处，家在何方。常为云水所载，天下没有她游不到的地方。有时她帮贫苦的樵夫背负最重的柴担，伴着落月，好心地送他出山。有时她悄然溜进织女繁忙的窗前，为那被乱线纠缠的女子减轻活计。
 
 ===Original===
 **Yamauba**：But she is not a human being﻿—

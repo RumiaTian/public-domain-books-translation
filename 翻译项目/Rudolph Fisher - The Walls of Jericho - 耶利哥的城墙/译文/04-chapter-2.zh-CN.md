@@ -92,7 +92,7 @@ Shine tossed off the rest of the glass, set it down on the bar counter, and look
 
 「总不是我哥的。」
 
-「你是说——」帕特的不信步步高升「——你是说——你从别处买了酒，带进我的店里来喝？」
+「你是说——」帕特的不信步步高升，「——你是说——你从别处买了酒，带进我的店里来喝？」
 
 夏因把杯底一口倒尽，杯子往吧台上一放，打量着帕特——帕特个头几乎与他一般高——脸上挂一个懒得计较的笑。
 
@@ -166,7 +166,7 @@ Joshua Jones took it good naturedly, grinned occasionally, said little. “Shine
 
 「好——一个大块头——」他把「好」字拖得老长，长得跟约书亚本人一个尺寸——「好——一个大块头，长成你这样——真叫可惜。你该去搬钢琴，不该在这儿磨鞋皮。班尼（Benny），过来。瞧瞧这孩子。他一弯腰，脚后跟比脑袋还高。」
 
-约书亚·琼斯由着他们说，时不时咧嘴一笑，话不多。「擦一擦？」这是他至多的一句话，众人便由此给他起了诨号：夏因（Shine）。
+约书亚·琼斯由着他们说，时不时咧嘴一笑，话不多。「擦一擦（Shine）？」这是他至多的一句话，众人便由此给他起了诨号：夏因（Shine）。
 
 ===Original===
 Nobody called him Shine, however, but Negroes. A fay patron, with no other intent than to be genial, once repeated the name Shine after hearing the head barber use it. “How do you get to the subway from here, Shine, my boy?” he asked, paying his bill.

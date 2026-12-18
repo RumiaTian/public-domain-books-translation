@@ -44,7 +44,7 @@ Later, there was no doubt but that I was being carried closer to the red spheres
 Presently, I saw, rising up into the ruddy gloom, the distant peaks of the mighty amphitheatre of mountains, where, untold ages before, I had been shown my first glimpse of the terrors that underlie many things; and where, vast and silent, watched by a thousand mute gods, stands the replica of this house of mysteries﻿—this house that I had seen swallowed up in that hellfire, ere the Earth had kissed the sun, and vanished forever.
 
 ===Chinese===
-不久，我望见群山环抱的那座巍峨剧场的遥远峰峦，冉冉升入赤红的幽暗之中——正是在那里，在无法追忆的亘古之前，我头一回窥见了潜藏于万般事物之下的种种恐怖；也正是在那里，在一千尊缄默之神的守望下，宏大而无声地，矗立着这幢秘宅的副本——而那幢我亲眼看着没入地狱之火的秘宅，早在地球亲吻太阳之前，便已永远地消逝了。
+不久，我望见群山环抱的那座巍峨圆形剧场的遥远峰峦，冉冉升入赤红的幽暗之中——正是在那里，在无法追忆的亘古之前，我头一回窥见了潜藏于万般事物之下的种种恐怖；也正是在那里，在一千尊缄默之神的守望下，宏大而无声地，矗立着这幢秘宅的副本——而那幢我亲眼看着没入地狱之火的秘宅，早在地球亲吻太阳之前，便已永远地消逝了。
 
 ===Original===
 Though I could see the crests of the mountain-amphitheatre, yet it was a great while before their lower portions became visible. Possibly, this was due to the strange, ruddy haze, that seemed to cling to the surface of the Plain. However, be this as it may, I saw them at last.
@@ -52,7 +52,7 @@ Though I could see the crests of the mountain-amphitheatre, yet it was a great w
 In a still further space of time, I had come so close to the mountains, that they appeared to overhang me. Presently, I saw the great rift, open before me, and I drifted into it; without volition on my part.
 
 ===Chinese===
-虽然我望得见那群山剧场的峰顶，可又过了许久许久，它们的下半部才显现出来。这也许要归因于那层仿佛贴伏在平原表面上的、奇异的赤红薄翳。然而，无论如何，我总算望见它们了。
+虽然我望得见那群山圆形剧场的峰顶，可又过了许久许久，它们的下半部才显现出来。这也许要归因于那层仿佛贴伏在平原表面上的、奇异的赤红薄翳。然而，无论如何，我总算望见它们了。
 
 又过了一段更长的时光，我已离群山近到它们仿佛当头覆压着我。不久，我看见那道巨大的裂隙在我面前敞开，我便漂了进去；全然不由我自己的意愿。
 
@@ -62,7 +62,7 @@ Later, I came out upon the breadth of the enormous arena. There, at an apparent 
 Far to my right, away up among inaccessible peaks, loomed the enormous bulk of the great Beast-god. Higher, I saw the hideous form of the dread goddess, rising up through the red gloom, thousands of fathoms above me. To the left, I made out the monstrous Eyeless-Thing, grey and inscrutable. Further off, reclining on its lofty ledge, the livid Ghoul-Shape showed﻿—a splash of sinister color, among the dark mountains.
 
 ===Chinese===
-后来，我来到那片巨大剧场的开阔地带。在那里，目测约五英里（约八公里）开外，矗立着那栋屋子，庞大、狰狞而无声——正卧在那座慑人剧场的正中央。就我所能看见的而言，它没有丝毫改变；看上去仿佛我昨天才见过它似的。四周，阴沉黝暗的群山，从它们高迥的寂寥中朝我蹙眉俯视。
+后来，我来到那片巨大剧场的开阔地带。在那里，目测约五英里（约八公里）开外，矗立着那栋屋子，庞大、狰狞而无声——正卧在那座慑人圆形剧场的正中央。就我所能看见的而言，它没有丝毫改变；看上去仿佛我昨天才见过它似的。四周，阴沉黝暗的群山，从它们高迥的寂寥中朝我蹙眉俯视。
 
 在我右手边远处，在高不可攀的群峰之间，隐隐现出那尊巨大兽神（the great Beast-god）的庞然躯壳。更高处，我望见那可畏女神狰狞的形影，穿透红色的幽暗冉冉升起，高出我数千英寻（一英寻约一点八米）。左边，我辨认出那怪物般的无眼之物（the Eyeless-Thing），灰色而不可测度。更远处，斜倚在它那高高的岩架上，显出一具青灰色的食尸鬼之形（the Ghoul-Shape）——在黑黢黢的群山之间，泼上一抹凶险的颜色。
 

@@ -21,7 +21,7 @@ Rico went out through the kitchen door, which opened onto a little cement court 
 “God,” said Rico, “if that boy didn’t almost pull one on me.”
 ===Chinese===
 「好，老板。」
-「要是有人进来找路易·德安杰洛，把他的模样瞧仔细了。」
+「要是有人进来找路易斯·德安杰洛，把他的模样瞧仔细了。」
 「晓得，老板。」柜台伙计说。
 里科从厨房门出去，门外是一小块水泥院子，餐馆的垃圾都倒在那儿。沿墙一溜大垃圾桶隐在暗影里，里科刚一迈出，一个人从桶后跳起来，用枪抵住了他。里科整个人扑倒在地，那枪空响一声，那人绊着垃圾桶夺路往巷子里蹿。里科趴在地上开了一枪，没打中。他随即跳起来冲进巷子。人已经没影了。
 「老天，」里科说，「这小子差点就得了手。」
@@ -72,7 +72,7 @@ Chiggi’s eyes got big.
 “I got to,” said Rico; “somebody’s looking for that seven grand.”
 “Jesus, Louis,” said Chiggi, “what we gonna do without you?”
 ===Chinese===
-「有人在弗兰克（Frank's）馆子那边要崩我。这家伙嘴里漏了风。我得走了。」
+「有人在弗兰克（Frank）馆子那边要崩我。这家伙嘴里漏了风。我得走了。」
 奇吉眼睛瞪大了。
 「你要走，路易斯？」
 「不得不走，」里科说；「有人正惦记那七千块赏金。」
@@ -175,5 +175,5 @@ The man in the derby hat raised his arm and Rico rushed him, pumping lead. Rico 
 ===Chinese===
 里科慌了神。他想活。生平头一回，他向一个冥冥之中比他强大的力量祈告。
 「给我个机会！给我个机会！」他哀求道。
-礼帽男抬起了手臂，里科朝他猛冲过去，一边连连扣动扳机。里科看见一道长长的火舌，跟着什么东西像大锤一样砸在他胸口。他朝前走了两步，手一松枪掉了，脸朝下扑倒在地。他听见一杂沓的脚步声顺着巷子冲上来。
+礼帽男抬起了手臂，里科朝他猛冲过去，一边连连扣动扳机。里科看见一道长长的火舌，跟着什么东西像大锤一样砸在他胸口。他朝前走了两步，手一松枪掉了，脸朝下扑倒在地。他听见一阵杂沓的脚步声顺着巷子冲上来。
 「圣母啊，」他说，「这就是里科的结局吗？」

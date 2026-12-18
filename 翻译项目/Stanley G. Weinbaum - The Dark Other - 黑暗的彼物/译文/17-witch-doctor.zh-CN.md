@@ -145,7 +145,7 @@ The girl drew herself erect and leaned back against the wall, shaking her head t
 “Well, he recovered,” said the Doctor non-committally. “We got rid of the pig. And it might be something of that nature that’s troubling your boyfriend. Your description doesn’t sound like a praecox or a manic depressive, as I thought originally.”
 
 ===Chinese===
-“我看是童年得下的一个观念固着，孩子。我从前进过一个病人——”他想起往事，笑了——“就有这么一种固定妄想。他在一切事情上都再理智不过，只有一条例外——他坚信一头系粉红缎带的猪到处跟着他！进城、进电梯进办公室、回家上床——他走到哪儿，这头系粉红缎带的得奖肥猪就跟到哪儿！”
+“我看是童年得下的一个观念固着，孩子。我从前治过一个病人——”他想起往事，笑了——“就有这么一种固定妄想。他在一切事情上都再理智不过，只有一条例外——他坚信一头系粉红缎带的猪到处跟着他！进城、进电梯进办公室、回家上床——他走到哪儿，这头系粉红缎带的得奖肥猪就跟到哪儿！”
 “那您治好他了吗？”
 “嗯，他好了。”医生不置可否地说。“我们把那头猪打发掉了。纠缠你那位男朋友的，也许正是那一类东西。照你的描述，不像我起初想的那样，是早发性痴呆或者躁郁症。”
 

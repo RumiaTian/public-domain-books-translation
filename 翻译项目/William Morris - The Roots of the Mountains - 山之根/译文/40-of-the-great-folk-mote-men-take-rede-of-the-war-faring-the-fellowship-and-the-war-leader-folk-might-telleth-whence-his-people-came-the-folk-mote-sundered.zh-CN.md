@@ -28,9 +28,10 @@ Then came forth together the three chiefs of the Shepherds, to wit Hound-under-G
 Therewith the three went back again to their places.
 
 ===Chinese===
+
 长老言罢坐下。不多时，犍牛族（the House of the Steer）年高的厅卫（Hall-ward）走上前来，立于长老跟前，说道：「长老啊，我等异口同声：战端既启，我等决不迁延，当乘时未晚，径迎我等之敌。尔所言那勇武之人，当为我等之同袍，纵彼等只有三人。战首之人，我等不知更有谁胜过面族之面神（Face-of-god of the House of the Face）。便请他率我等前行罢。」
 
-言罢自去。其次武泉（War-well）上前，说道：「桥族（the House of the Bridge）愿推面神为战首，愿以这些高大之人为同袍，愿取最近之路以迎敌。」说罢归位。
+言罢自去。其次战井（War-well）上前，说道：「桥族（the House of the Bridge）愿推面神为战首，愿以这些高大之人为同袍，愿取最近之路以迎敌。」说罢归位。
 
 其次上屯之狐（Fox of Upton）上前，说道：「时日紧迫，不然尽有多话可讲。公牛族（the House of the Bull）之意如此：当径迎敌寇，当以这些勇武的外来人为引路之导，当推面神为战首。」说罢亦归位。
 
@@ -83,6 +84,7 @@ A great shout followed on his words, and he sat down again. But Fox of Upton cam
 "O Alderman, we have yeasaid the fellowship of the valiant men who have come to us from out of the waste; but this we have done, not because we have known them, otherwise than by what our kinsman Face-of-god hath told us concerning them, but because we have seen clearly that they will be of much avail to us in our warfare. Now, therefore, if the tall chieftain who sitteth beside thee were to do us to wit what he is, and whence he and his are come, it were well, and fain were we thereof; but if he listeth not to tell us, that also shall be well."
 
 ===Chinese===
+
 然则长老再次起身，说道：
 
 「尔等如今已附议三事：推面族之面神为我等战首；即刻披甲兴兵，以讨彼欲谋杀我等之人；接纳勇武的狼之民（the Folk of the Wolf）为我等并肩之同袍。」
@@ -91,11 +93,11 @@ A great shout followed on his words, and he sat down again. But Fox of Upton cam
 
 他又道：「如今若还有人欲言，这里便是战首，这里便是新友之酋，可答尔等宗族中任何人欲问之事。」
 
-于是提琴手（the Fiddle）自镰族（the Men of the Sickle）中走出，稍近长老，说道：
+于是提琴（the Fiddle）自镰族（the Men of the Sickle）中走出，稍近长老，说道：
 
 「长老，我等欲问战首：他可已筹定我等集结之法、远征之路、起兵之日？此外我不愿再多问，因为我等知道，如此盛大之集会中，敌寇或有可能安插我等所不知之间谍；纵此可能性不大，或有人信口多言；故智者无论何时何地皆当持其为智。故我之议如下：再莫有人就此多问，任此事由战首决断，唯求他尽快引我等直至敌寇之前。」
 
-众人皆称此言善哉。然则面神起身说道：「谷中之民，尔等牧羊之民、林中汉子啊，提琴手所言甚智。我今答他：自堡镇（Burgstead）门议（Gate-thing）开过以来，我已将诸事调度妥当，使我等可以最短之路径直至敌寇之前。每一名应征之人皆当依时受召点阅，若有人失期不至，当视为其人永世之辱。」
+众人皆称此言善哉。然则面神起身说道：「谷中之民，尔等牧羊之民、林中汉子啊，提琴所言甚智。我今答他：自堡镇（Burgstead）门议（Gate-thing）开过以来，我已将诸事调度妥当，使我等可以最短之路径直至敌寇之前。每一名应征之人皆当依时受召点阅，若有人失期不至，当视为其人永世之辱。」
 
 言罢又起一阵欢呼，他坐下。然上屯之狐上前说道：
 

@@ -194,8 +194,6 @@ He collapsed, an inert heap, upon the floor. Dr. Cairn leapt in over him.
 门荡开了，凯恩也随着门荡了回去。
 他瘫倒在地板上，成了一堆全无生气的重物。凯恩博士从他身上一跃而进。
 
----
-
 ===Original===
 
 When he reopened his eyes, he lay in bed, and his father was bathing his inflamed throat.

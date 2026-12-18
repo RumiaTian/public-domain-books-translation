@@ -58,6 +58,7 @@ Just before the run and leap Iktomi put in: “Let the winner have the deer to e
 It was too late now to say no. Patkaša was more afraid of being called a coward than of losing the deer. “Ho-wo,” he replied, still working his short arms. At length he started off on the run. So quick and small were his steps that he seemed to be kicking the ground only. Then the leap! But Patkaša tripped upon a stick and fell hard against the side of the deer.
 
 ===Chinese===
+
 「哦，我怕我不行！」帕特卡沙嚷道，搓着他那双又厚又逗人的手掌。
 
 「别起孬胆的疑心，帕特卡沙。我说了，你是个有本事的汉子，天下就没有你干不成的事。」伊克托米说着这话，把帕特卡沙领到一旁不远的地方。帕特卡沙一小声一小声地笑，笑得不安生。
@@ -68,7 +69,7 @@ It was too late now to say no. Patkaša was more afraid of being called a coward
 
 就要起跑起跳的当口，伊克托米插进一句：「赢的人得这头鹿吃！」
 
-这会儿再说不已经迟了。帕特卡沙比起输掉那头鹿，更怕人家叫他孬种。「嗬－喔，」他应着，短胳膊还在甩个不停。他终于起跑了。步子又碎又急，看上去两只脚只在踢着地皮。接着那一跳！可帕特卡沙绊在一根树枝上，重重摔在鹿的肋边。
+这会儿再说「不」已经迟了。帕特卡沙比起输掉那头鹿，更怕人家叫他孬种。「嗬－喔，」他应着，短胳膊还在甩个不停。他终于起跑了。步子又碎又急，看上去两只脚只在踢着地皮。接着那一跳！可帕特卡沙绊在一根树枝上，重重摔在鹿的肋边。
 
 ===Original===
 “Hĕ-hĕ-hĕ!” exclaimed Iktomi, pretending disappointment that his friend had fallen.

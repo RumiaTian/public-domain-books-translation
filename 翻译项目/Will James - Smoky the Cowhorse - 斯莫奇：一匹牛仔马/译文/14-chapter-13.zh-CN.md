@@ -120,10 +120,6 @@ That name sounded sort of pleasing all around, and it fitted the color of the po
 ===Chinese===
 这名字四下里听着怪受用，配小马的毛色也配得出奇地好；可它的种种好处，永远也起不来那么高的势——「烟儿」那名字当年在北边牧牛地方立起的名头，它比不了；「美洲狮」那名字一州传一州、光听个响儿就教人心里发颤的劲儿，它也比不了。可话又说回来，这马横竖不是从前那匹了——他从顶尖的牧牛马，做到称雄的尥蹶子马、彻头彻尾的劣马，末了在一座出租马房里消磨下去，张三李四王五，谁乐意谁骑。云儿不过是出租马房里一匹拉车的驽马（plug）。
 
----
-
-			
-
 ===Original===
 As a raw bronc and then cowhorse, Smoky had been for learning all that could be learned. As The Cougar and outlaw, he’d been for killing and disfiguring every man that gave him the chance. There’d been something that called on him to do his best while on the Rocking R range, and there he went to the top as a cowhorse. Something else, and very different, had stirred his interest while in the arena of the rodeo grounds; he’d shined there as a fighting outlaw, and in a way that’d made all the others seem to be out of sight.
 
@@ -238,10 +234,6 @@ They didn’t know the difference between a tired, wore out horse and one that�
 ===Chinese===
 他们分不清一匹乏透了的马和一匹精神头十足、正好骑的马。再说，多少人压根没停下来想过。在他们看来，马就是马，他们对马屁也不懂。那种人把马当成一辆汽车，随时候着，要多快给多快；跟汽车不一样的，就是不踩油门儿，只消给马一鞭子，照样叫他一路走下去。
 
----
-
-			
-
 ===Original===
 A winter came and scattered the bright fall days four ways. The coming of the long, cold winter, along with the raw winds that swept down from the divide, brought to the folks around a dread of the dreary months that was to follow. Them folks wasn’t for enjoying being out much any more, and instead found a lot of comfort in being where there was a roof over their heads, and a fire roaring between the four walls.
 
@@ -294,7 +286,7 @@ A few years before, and if Cloudy had been the kind of a horse folks would want 
 There was times when he felt like he wanted to split the breeze the same as he used to, but that feeling was mostly in his heart, and his old legs couldn’t follow up. Them old legs had hit the ground too hard, too many times, and jarred too many riders out of the saddle at the rodeos where he’d performed as a bucking horse. Then the first year of livery stable work where he was jammed around on the town’s hard and rocky streets put the kibosh on him for fair. The old tendons had been called on to do too much.
 
 ===Chinese===
-有几回他也想再像从前那样剖开风跑一气，可那股劲儿多半留在心上，两条老腿跟不上了。那两条老腿，落地砸得太狠、太勤，在竞技场上把一个个骑手颠出鞍去——他就吃那碗饭。随后出租马房的头一年，在镇上又硬又硌的街面上磕磕碰碰，把他彻底磕残了。那些老筋腱，使唤得过了数。
+有几回他也想再像从前那样剖开风跑一气，可那股劲儿多半留在心上，四条老腿跟不上了。那四条老腿，落地砸得太狠、太勤，在竞技场上把一个个骑手颠出鞍去——他就吃那碗饭。随后出租马房的头一年，在镇上又硬又硌的街面上磕磕碰碰，把他彻底磕残了。那些老筋腱，使唤得过了数。
 
 ===Original===
 But neither the old gent nor the young lady that was riding him every day noticed the stiffness crawling up on the old horse. He still went, and he still seemed willing to go some more, and far as they could tell he was as good as any four year old. Both took care of him so well that no hint ever came to either of ’em that they was riding an old horse what had along ago earned freedom and a rest for what few years was still his to live.
@@ -312,7 +304,7 @@ Every afternoon the girl came, her pockets loaded down with lumps of sugar, and 
 Cloudy hadn’t been much for sugar when it was first introduced to him. He’d sniffed and snorted at the white lump, but the young lady had kept it under his nose till he finally nibbled at it. It didn’t taste so bad, and he’d nibbled at it again, and some more, till came a time as the girl kept a feeding it to him right along he’d got to looking for it. He’d even stop sometimes, look back at her while she was on him, and make it mighty plain that he wanted another one of them white lumps; and when she was by him on the ground he kept a trying to stick his nose in her pockets and reaching for ’em. He knowed where she carried it.
 
 ===Chinese===
-方糖头回引荐给云儿那阵子，他并不怎么领情。冲那白疙瘩又闻又打响鼻，可年轻小姐把它一直抵在他鼻子底下，他末了还是啃了一小口。味道不赖，于是又啃一口，再啃几口；姑娘一路喂将下去，喂到后来，他竟惦记上这口了。有时候他干脆停住，回头望望背上的人，明明白白表示还想要一块那样的白疙瘩；她步行在他旁边时，他一个劲儿把鼻子往她口袋里扎，伸手够糖——他知道她把糖搁在哪儿。
+方糖头回引荐给云儿那阵子，他并不怎么领情。冲那白疙瘩又闻又打响鼻，可年轻小姐把它一直抵在他鼻子底下，他末了还是啃了一小口。味道不赖，于是又啃一口，再啃几口；姑娘一路喂将下去，喂到后来，他竟惦记上这口了。有时候他干脆停住，回头望望背上的人，明明白白表示还想要一块那样的白疙瘩；她步行在他旁边时，他一个劲儿把鼻子往她口袋里扎，拱着够糖——他知道她把糖搁在哪儿。
 
 ===Original===
 What a surprise it would of been for the cowboys who knowed Cloudy when he was The Cougar, the man killer, to’ve seen him in the act of bumming a young lady for sugar that way; and what a surprise it would of been for that same young lady to’ve learned that not so very long ago that horse would of took her hand and snapped it off at the wrist if that hand had ever come to within reaching distance.
@@ -342,7 +334,7 @@ Fine warm spring days came, the kind of days when folks and animals alike hunt f
 Out of the stable old Cloudy went, his legs hardly feeling the stiffness that was in ’em, and seeming like his hoofs was more for flying and not at all for touching the ground. The old pony acted like he wanted to go so bad that the girl didn’t have the heart to hold him back; besides the stable man had told her one time that it wouldn’t hurt to let him run once in a while, if for a short ways; so, leaning ahead on her saddle, she let the horse go.
 
 ===Chinese===
-老云儿出了马房，两条腿几乎觉不出里头的僵劲儿，那四只蹄子倒像不是为着落地、是为着飞。老马那副急相，叫姑娘不忍心勒他；再说，马房老板有回跟她提过，偶尔由着他跑一跑、路程短些，不碍什么事；于是她伏低身子贴住鞍子，把缰撒开了给马。
+老云儿出了马房，四条腿几乎觉不出里头的僵劲儿，那四只蹄子倒像不是为着落地、是为着飞。老马那副急相，叫姑娘不忍心勒他；再说，马房老板有回跟她提过，偶尔由着他跑一跑、路程短些，不碍什么事；于是她伏低身子贴住鞍子，把缰撒开了给马。
 
 ===Original===
 Cloudy et up the distance and brought up sudden changes of scenery as mile after mile was covered and left behind. With the warming up of the run, the stiffness went out of his legs. He felt near young again, and was taking the steep hills more like a four year old than the old stove up horse he was. Sweat begin a dripping from him, and as the gait was kept up, that sweat turned to white lather.
@@ -439,10 +431,6 @@ It was away after dark when finally the stable was reached, the stable man was t
 
 ===Chinese===
 「我这么问，是因为我新雇的马房小子今早忘了给他饮水——要不就是他当我喂过了。」
-
----
-
-			
 
 ===Original===
 The gray haired man didn’t get to ride Cloudy the next day, nor did anybody else, for that horse was hardly able to even get out of the stall; his legs was like so many sticks of wood and with no more bend in ’em than them same sticks have. His head hung near to the ground, and not a spear of the hay that’d been put in the manger had been touched.

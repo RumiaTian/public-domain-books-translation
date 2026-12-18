@@ -180,8 +180,6 @@ They set off into the night at a rapid pace.
 
 汽车风驰电掣，一头扎进夜色里。
 
----
-
 ===Original===
 Old John came to the door in answer to their ring, and Collins got down, leaving the others in the car.
 

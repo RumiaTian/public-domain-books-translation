@@ -38,7 +38,7 @@ Said Asbiorn: “Then I rede thee take Viglund with thee; for he knoweth them ya
 ===Chinese===
 阿斯比约恩说：「盖尔巴尔德，穿过林子、又越过林子那一面、直到西奥多夫驻足之地的条条路径，你都烂熟于心么？要知道黑夜已经临近了。」
 「不算顶熟。」盖尔巴尔德说。
-阿斯比约恩说：「那我劝你带维格伦德同去；因为那些路径他一码一码都认得，知道哪一段坚实、哪一段泥泞。再者，你们最好赶早与西奥多夫相会；因为我料他此刻行得从容——尽管无时不警觉——只因他以为奥特尔不到明日清晨不会开拨。听着，维格伦德！西奥多夫今夜要在河的对岸歇宿，就在群山陡然断作绝壁之处的近旁；那绝壁唤作鸢巢（the Kites’ Nest），河水自东方流来，从崖下奔涌而过：他面前是东部石楠荒原的坦平地面，他打算明日一早趁早取道前行：你们若竭尽全力，便能在他还未上路之前赶到；而你们的讯报必定催他提速，这是无疑的。」
+阿斯比约恩说：「那我劝你带维格伦德同去；因为那些路径他一码一码都认得，知道哪一段坚实、哪一段泥泞。再者，你们最好赶早与西奥多夫相会；因为我料他此刻行得从容——尽管无时不警觉——只因他以为奥特尔不到明日清晨不会开拔。听着，维格伦德！西奥多夫今夜要在河的对岸歇宿，就在群山陡然断作绝壁之处的近旁；那绝壁唤作鸢巢（the Kites’ Nest），河水自东方流来，从崖下奔涌而过：他面前是东部石楠荒原的坦平地面，他打算明日一早趁早取道前行：你们若竭尽全力，便能在他还未上路之前赶到；而你们的讯报必定催他提速，这是无疑的。」
 「你说得是，」盖尔巴尔德道，「我们再不耽搁；就此分道扬镳；珍重！」
 「珍重，」他说，「还有你，维格伦德，临别听我一句：你多半还会见着罗马人，砍出一刀，说不定也挨上一击。因为他们实在是极其强悍的战士。」
 
@@ -102,7 +102,7 @@ But as they rode amidst the clear water Wolfkettle lifted up his voice and sang:
  神的梣树摇曳颤栗，绝壁泛着惨白，
  
 
- 恍如诸神初赴战阵时，巨人之父的骸骨。
+ 恍如诸神初赴战阵时，巨人之父的骸骨。」
 
 ===Original===
 And indeed the morning had grown mirky and grey and threatening, and from far away the thunder growled, and the face of the Kite’s Nest showed pale and awful against a dark steely cloud; and a few drops of rain pattered into the smooth water before them from a rag of the cloud-flock right over head. They were in mid stream now, for the water was wide there; on the eastern bank were the warriors gathering, for they had beheld the faring of those men, and the voice of Wolfkettle came to them across the water, so they deemed that great tidings were toward, and would fain know on what errand those were come.
@@ -168,7 +168,7 @@ Then the waters of the ford deepened till Hiarandi was wading more than waist-de
  我们要做那风暴，驱赶赤红的大雨，
  
 
- 直到心间战阵的欢畅，把白昼重新带回世上。
+ 直到心间战阵的欢畅，把白昼重新带回世上。」
 
 ===Original===
 As he spake that word they came up through the shallow water dripping on to the bank, and they and the men who abode them on the bank shouted together for joy of fellowship, and all tossed aloft their weapons. The man who had ridden behind Viglund slipped off on to the ground; but Wolfkettle abode in his place behind Geirbald.
@@ -204,7 +204,7 @@ Then Thiodolf looked gravely on them, and spake:
  红公鸡可已在宅院上空啼唱？我们迎击仇敌是否已经太迟？
  
 
- 因为依我看来，你们眉宇沉沉，罩着命途的阴影。
+ 因为依我看来，你们眉宇沉沉，罩着命途的阴影。」
 
 ===Original===
 But Geirbald answered:
@@ -280,7 +280,7 @@ But Geirbald answered:
  再从那里到盘结的丛林，族径从中劈开一条通路，
  
 
- 直抵中部马克的东缘，贝林族生聚经营之乡。
+ 直抵中部马克的东缘，贝林族生聚经营之乡。」
 
 ===Original===
 Then said Thiodolf in a cold voice, “What then hath befallen Otter?”
@@ -334,7 +334,7 @@ Said Geirbald:
  须臾也不为任何看似贵重之物停留，
  
 
- 因为在那里，你将撞上剑锋，撞上人间仇敌的烈焰。
+ 因为在那里，你将撞上剑锋，撞上人间仇敌的烈焰。」
 
 ===Original===
 “Tarry not, Thiodolf, nor turn aback though a new foe followeth on thine heels. No need to question me more; I have no more to tell, save that a woman brought these tidings to us, whom the Hall-Sun had sent with others to watch the ways: and some of them had seen the Romans, who are a great host and no band stealing forth to lift the herds.”
@@ -498,7 +498,7 @@ Now all those round about him heard his words, for he spake with a loud voice; a
  看哪，今日的功业何其简易——活着并且得胜，
  
 
- 或者死去，却依然克敌，就在家园的门槛之上。
+ 或者死去，却依然克敌，就在家园的门槛之上。」
 
 ===Original===
 And therewith he gat him down and went afoot to the head of the Wolfing band, a great shout going with him, which was mingled with the voice of the war-horn that bade away.

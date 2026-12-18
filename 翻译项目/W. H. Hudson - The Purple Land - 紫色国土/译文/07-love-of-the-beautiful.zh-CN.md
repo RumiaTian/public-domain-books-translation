@@ -1,4 +1,4 @@
-## VII Love of the Beautiful / 七 慕美之心
+## VII Love of the Beautiful / 第七章 慕美之心
 ===Original===
 
 Early next morning I left Tolosa and travelled the whole day in a southwesterly direction. I did not hurry, but frequently dismounted to give my horse a sip of clear water and a taste of green herbage. I also called during the day at three or four estancia houses, but failed to hear anything that could be advantageous to me. In this way I covered about thirty-five miles of road, going always towards the eastern part of the Florida district in the heart of the country. About an hour before sunset I resolved to go no farther that day; and I could not have hoped to find a nicer resting place than the one now before me﻿—a neat rancho with a wide corridor supported by wooden pillars, standing amidst a bower of fine old weeping-willows. It was a calm, sunshiny afternoon, peace and quiet resting on everything, even bird and insect, for they were silent, or uttered only soft, subdued notes; and that modest lodge, with its rough stone walls and thatched roof, seemed to be in harmony with it all. It looked like the home of simple-minded, pastoral people that had for their only world the grassy wilderness, watered by many clear streams, bounded ever by that far-off, unbroken ring of the horizon, and arched over with blue heaven, starry by night and filled by day with sweet sunshine.
@@ -55,7 +55,7 @@ This was really almost too much for me, and I was powerfully tempted to jump up 
 
 “爹爹（*papita*），咱们今晚正候着安塞尔莫叔叔（Uncle Anselmo）大驾光临呢，”她柔声答道。
 
-“由着孩子去吧，红薯，”母亲打圆场道，“你又不是不知她对安塞尔莫有多着迷；每逢他登门，她总要像个女王一样盛装迎候他呢。”
+“由着孩子去吧，巴塔塔，”母亲打圆场道，“你又不是不知她对安塞尔莫有多着迷；每逢他登门，她总要像个女王一样盛装迎候他呢。”
 
 此情此景委实教我情难自禁，我心头猛然泛起一阵强烈的冲动，恨不得当场跳起来将这一家子人统统拥入怀中。这等浑然天成的赤子童心是何等甘美！毫无疑问，这片茫茫大地之上，唯有此处尚留存着远古黄金时代的最后一缕余晖，正如夕阳西沉之际，残照依恋地抚摩着某座孤绝的峰峦，而天地间其余角落早已深陷昏暗长夜。啊，命运为何偏偏引我踏入这片恬淡的阿卡迪亚（Arcadia）桃源，既然要不了多久，我便非得抽身离去，重返那劳碌争竞的沉沦人世不可？
 

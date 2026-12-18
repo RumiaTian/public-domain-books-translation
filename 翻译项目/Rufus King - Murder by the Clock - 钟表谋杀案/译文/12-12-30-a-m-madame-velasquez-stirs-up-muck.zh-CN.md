@@ -6,7 +6,7 @@ The taxi ran north along Fifth Avenue for a few blocks and then bore left into t
 The average worthlessness of any person’s reactions when suddenly confronted by the police, Lieutenant Valcour reflected, was a curious phenomenon. It was his belief that only rarely were such reactions the result of the moment at hand. They were instead a subconscious scurrying backward to some earlier time when something had been done by that person, or known by that person, which might then have brought him into the grip of the law. No one—he included himself in the arraignment—led a blameless life. No, not even the saints, for they had their periods of expiation, which in themselves presupposed blemishes that required the act of expiation for their erasure. And so it was with people when, even in the role of the most innocent of bystanders, they were confronted by the police. Inevitably there lurked a certain fear, an instinctive thrusting out of defenses as a guard against the chance discovery of that early blemish.…
 
 ===Chinese===
-出租车沿着第五大道（Fifth Avenue）朝北驶过几个街区，随即左转，驶入中央公园那片枝桠尽秃、寒霜满地的一望里去。园中行人绝迹。偶尔几盏昏黄的灯光，照出长椅空荡荡的台面和阒无人迹的小径。
+出租车沿着第五大道朝北驶过几个街区，随即左转，驶入中央公园那片枝桠尽秃、寒霜满地的一望里去。园中行人绝迹。偶尔几盏昏黄的灯光，照出长椅空荡荡的台面和阒无人迹的小径。
 
 瓦尔考中尉暗自思忖：人在猝不及防地撞上警察时，其反应之普遍地于事无补，实是一种古怪的现象。他一向认为，这些反应极少源自眼下这一刻。它们更多地是一种下意识地向后倒退——退回到此人从前曾做过某事、或知晓某事的某个时刻，而那桩事，在当时本可能将他送进法网。没有人——他把自己也一并算进了这道指控里——能过清白无瑕的一生。不，纵然圣徒也不能，因为他们也有其赎罪的时日，而赎罪这一行为本身，便已预设了需要借赎罪来抹去的那些污点。普通人亦是如此，即便充当的是最最无辜的旁观者，一旦撞上警察，也总会暗藏几分恐惧，本能地支起一层层的防备，好挡住那旧日污点被偶然翻出来的风险。……
 
@@ -18,11 +18,11 @@ The taxi stopped. Lieutenant Valcour got out, paid the driver, and dismissed him
 Riverside Drive seemed about ten degrees colder than the midtown section of the city had been. Or was it fifteen or twenty degrees? A northerly wind blew iced blasts from the Hudson River and at him across the treetops of the terraced park. Marge Myles, Lieutenant Valcour decided as he took in the façade of the building that housed her apartment, did herself rather well.
 
 ===Chinese===
-就拿霍兰德（Hollander）来说吧。他在电话里说的每一个字，都是一种消极的防御，可你也不能就因此把它同袭击恩迪科特那事硬扯在一起。不，未必。明摆着的是，霍兰德*料到*恩迪科特会出事；同样明摆着的是，他正为恩迪科特夫人可能牵涉其中而忧心忡忡。可你不能说，他自己便插了手。……
+就拿霍兰德来说吧。他在电话里说的每一个字，都是一种消极的防御，可你也不能就因此把它同袭击恩迪科特那事硬扯在一起。不，未必。明摆着的是，霍兰德*料到*恩迪科特会出事；同样明摆着的是，他正为恩迪科特夫人可能牵涉其中而忧心忡忡。可你不能说，他自己便插了手。……
 
 出租车停了下来。瓦尔考中尉下车，付了车钱，把车打发走了。
 
-滨河大道（Riverside Drive）似乎比城中腹地要冷上十度左右。也或许是十五度、二十度？一股北风从哈德逊河上刮过来，越过低矮公园那一层层树梢，把冰也似的寒气朝他直扑过来。瓦尔考中尉打量着玛吉·迈尔斯（Marge Myles）所住公寓那幢楼的门面，断定她日子过得颇为阔气。
+滨河大道（Riverside Drive）似乎比城中腹地要冷上十度左右。也或许是十五度、二十度？一股北风从哈德逊河上刮过来，越过低矮公园那一层层树梢，把冰也似的寒气朝他直扑过来。瓦尔考中尉打量着玛吉·迈尔斯所住公寓那幢楼的门面，断定她日子过得颇为阔气。
 
 ===Original===
 A sleepy and irritable Negro casually asked him “Wha’ floor—’n’ who, suh?” as he entered the overheated lobby. The boy was smartly snapped into full consciousness by the view offered him of Lieutenant Valcour’s gold badge.
@@ -93,7 +93,7 @@ She handed Lieutenant Valcour a sheet of notepaper that reeked of some high-powe
 
 她递给瓦尔考中尉一张信纸，纸上刺鼻地散发着一股浓烈的香水味。
 
-> 妈，你自个儿随便吧〔字条上写着〕。赫伯·恩迪科特约好七点在这儿见我。他没来，虽说本是他要带我去殖民饭店吃晚饭的。我现在就去殖民饭店瞧瞧他在不在那儿。妈，说不定是我把他那话听岔了。不管怎样，我一会儿就回家。
+> 妈，你自个儿随便吧〔字条上写着〕。赫伯·恩迪科特约好七点在这儿见我。他没来，虽说本是他要带我去殖民饭店（the Colonial）吃晚饭的。我现在就去殖民饭店瞧瞧他在不在那儿。妈，说不定是我把他那话听岔了。不管怎样，我一会儿就回家。
 > 玛吉
 
 “而这会儿，”委拉斯开兹夫人说，“已经过了凌晨一点了。”
@@ -352,7 +352,7 @@ Down in the lobby he used the house telephone and called up the Endicotts’.
 
 “我是瓦尔考中尉。”他说。
 
-“奥布赖恩（O’Brian），长官。”
+“奥布赖恩，长官。”
 
 “一切无事？”
 
@@ -374,7 +374,7 @@ He was helped by the bitter wind as he walked east to Broadway. He found a taxi 
 ===Chinese===
 “霍兰德先生到了吗？”
 
-“这工夫刚到，长官。这会儿正跟沃思医生（Dr. Worth）在楼上呢。”
+“这工夫刚到，长官。这会儿正跟沃思医生在楼上呢。”
 
 “他的身份核对清楚了吗？”
 
@@ -382,4 +382,4 @@ He was helped by the bitter wind as he walked east to Broadway. He found a taxi 
 
 “好。我大概过一个钟头就回去。再见。”
 
-他朝东朝百老汇（Broadway）走去，那股刺骨的寒风倒像是在搀着他走。他寻到一辆出租车，把霍兰德在东五十二街（East Fifty-second Street）的住址报给了司机。他往后一靠，合上眼，睡了过去。
+他朝东朝百老汇（Broadway）走去，那股刺骨的寒风倒像是在搀着他走。他寻到一辆出租车，把霍兰德在东五十二街的住址报给了司机。他往后一靠，合上眼，睡了过去。

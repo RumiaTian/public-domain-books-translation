@@ -378,8 +378,6 @@ He was drawing her closer. She felt, with the pull of his hands, an urging withi
 
 「好吧——要是你不愿意——我不是有意——」他结结巴巴地说。他们的手迟疑地相牵了一瞬，随即垂落分开。两人跌跌撞撞走下昏暗的小径，一路驱车回家，几乎一言不发。
 
----
-
 ===Original===
 Spring came capriciously that next year. She smiled unexpectedly upon the hills through long days of golden sunshine, coaxing wild flowers from the damp earth and swelling buds with her warm promise. She retreated again behind cold skies, abandoning eager petals and sap-filled twigs to the chill desolation of rain and the bitterness of frost.
 
@@ -444,7 +442,7 @@ His wife went back to the stove and turned the salt pork, holding her head back 
 "Eat your breakfast and don't talk nonsense," her father said.
 
 ===Chinese===
-「还不是照老样子办呗，」父亲终于答道，抬起滴着水的脸，伸手去够滚筒毛巾，「看能不能找小梅森（Mason）给续一续。」
+「还不是照老样子办呗，」父亲终于答道，抬起滴着水的脸，伸手去够滚筒毛巾，「看能不能找小梅森（young Mason）给续一续。」
 
 「嗳，他会肯的。一定会的。」海伦说。她那快活的声调，像一根细杆撞在石墙上迸裂了。「再说了，总还会剩下*一些*果子的。收成就算不多，咱们收着的那点，价钱也该卖得挺好才是。」
 
@@ -492,7 +490,7 @@ He would be busy handling baggage at the station when Number Five came in. She t
 
 她在小桥上站了好一会儿，望着这满目的可爱，压着嗓子对自己念出他的名字：「保罗。」那名字的声音让她全身的神经一颤。
 
-五号列车（Number Five）进站的时候，他该正在站上忙着搬行李。她想起他穿着蓝工作服的结实肩膀，破帽子底下光洁的额头，那一双看似坦率的蓝眼睛和坚定的嘴唇。她会站得稍远些，靠在电键嗒嗒作响的那扇窗边，他会推着手推车从月台的人群里穿行而过。两人的目光会相遇，那一瞥会像一道无形的纽带，把他们悄悄联结在一个旁人无从察觉的亲密里，周围挤撞他们的人浑然不觉。随后她会走开，慢慢穿过镇子，他会在回家吃晚饭的路上赶上来。到那时，她就可以把下霜的事告诉他。她的念头没有再往前去。到保罗为止。
+五号列车（Number Five）进站的时候，他该正在站上忙着搬行李。她想起他穿着蓝工作服的结实肩膀，破帽子底下光洁的额头，那双目光坦直的蓝眼睛和坚定的嘴唇。她会站得稍远些，靠在电键嗒嗒作响的那扇窗边，他会推着手推车从月台的人群里穿行而过。两人的目光会相遇，那一瞥会像一道无形的纽带，把他们悄悄联结在一个旁人无从察觉的亲密里，周围挤撞他们的人浑然不觉。随后她会走开，慢慢穿过镇子，他会在回家吃晚饭的路上赶上来。到那时，她就可以把下霜的事告诉他。她的念头没有再往前去。到保罗为止。
 
 ===Original===
 But before she reached his house she saw Sammy Harner frolicking in the road, hilarious in the first spring freedom of going barefoot. He skipped from side to side, his wide straw hat flapping; he shied a stone at a bird; he whistled shrilly between his teeth. When he saw her he sobered quickly and came trotting down the road, reaching her, panting.
@@ -666,7 +664,7 @@ Her mother said one other thing that stayed in her mind, perhaps because of its 
 可到头来是她赢了。他去续办抵押的时候，又从银行多借了一百美元。揣着五十美元过三个月，在他们看来已经算得上一注财富。她跟母亲一起把她的衣裳翻检了一遍，母亲拿出那只圆筒旅行袋，给她装衣裳用。
 一面收拾，母女之间却生出一种别扭的亲近。母亲说，她先出去干一阵子好差事也好。这样也许她就不会还没弄清自己的心思，就傻里傻气地嫁了人。海伦没作声。她觉得，结婚这样的事，跟自己的母亲开口，实在不容易。
 母亲还说过另外一句话，一直留在她心里——也许因为那话说得含含糊糊，也许因为母亲说出口时那份难为情，那副窘态叫她们俩都拘谨起来。
-「有件事我得跟你说，海伦。」她说，眼睛盯着手里正熨着的腰身，脸涨得通红。「你父亲还是不赞成你出远门这个主意。他说，说不定什么时候一转眼，我们就会发现你惹了麻烦，回到我们手上要人照管。我要你答应我，万一碰上什么事，瞧着不大对头，你马上让我知道，我就径直赶到特伦顿（Trenton）去接你。你一个人待在那样一座城里，我放不下心。」
+「有件事我得跟你说，海伦。」她说，眼睛盯着手里正熨着的上衣，脸涨得通红。「你父亲还是不赞成你出远门这个主意。他说，说不定什么时候一转眼，我们就会发现你惹了麻烦，回到我们手上要人照管。我要你答应我，万一碰上什么事，瞧着不大对头，你马上让我知道，我就径直赶到特伦顿（Trenton）去接你。你一个人待在那样一座城里，我放不下心。」
 
 ===Original===
 She promised quickly, uncertainly, and her mother began in a hurry to talk of something else. Mrs. Updike, who lived on the next farm, was going down to San Francisco to visit her sister. She would take Helen as far as Sacramento and see her settled there. Helen must be sure to eat her meals regularly and keep her clothes mended and write every week and study hard. She promised all those things.
@@ -788,7 +786,7 @@ Mr. Weeks had returned from one of his long absences that day, and she had take
 
 有两个年轻男人常乘一辆汽车打那条街经过。车驶过时，他们抬头望她的窗户，把车速放慢。她若正倚着窗台，他们便朝她挥手，快活地喊叫。她总是装作没瞧见，缩回身去，可又眼巴巴盼着那辆车再驶过。它仿佛是一条链环，把她和她被拒之门外的那整个热闹生活连在了一起。她真想结识那两个年轻人。
 
-她原打算在电报学校念满三个月，将近末尾的一个傍晚，她坐在窗前。手里拿着保罗的照片，那是他在里普利为她照的。一张漂亮的、亮闪闪的照片，橱柜尺寸，衬着棕榈与蕨草的热带背景。他脱下了圆顶礼帽，不自在地攥在手里；敦实的身条裹在一套不常穿的西装里，透出几分殷实气派。
+她原打算在电报学校念满三个月，将近末尾的一个傍晚，她坐在窗前。手里拿着保罗的照片，那是他在里普利为她照的。一张漂亮的、亮闪闪的照片，大号硬卡尺寸，衬着棕榈与蕨草的热带背景。他脱下了圆顶礼帽，不自在地攥在手里；敦实的身条裹在一套不常穿的西装里，透出几分殷实气派。
 
 她细细端详他下巴那道坚毅的线条，那轮廓分明的嘴唇，那光洁的前额——头发梳得油光水滑地向后拢去。他的脖颈微微偏着，目光没能完全与她的相接。那疏远的凝视叫人困惑，也隐隐地伤人。她多希望他正望着她。她觉得，若是那样，这张照片便能多给她几分支撑，而她正需要支撑。
 
@@ -1111,7 +1109,7 @@ It was only at the office that she could breathe freely. She worked from eight i
 「好哇，天下竟有这样忘恩负义的——！」
 泪水涌上了海伦的眼睛。她知道坎贝尔太太是一片好意，自己虽然不喜欢她，也想谢谢她。可是不向这位年长的女人那股不容分说的威势稍微低头，这声谢就谢不出口。她只能执拗地一遍遍重复：这间房，她非付钱不可。
 事情过去，她心绪难平，却带着几分得胜之感——坎贝尔太太出门时那声含混的怒喝，更添了这份得意。事情说定了：海伦每月付五美元房钱。
-可是，住在那栋房子里、受人着她觉得近乎施舍的恩惠，这苦味一天浓似一天。她尽量少给人添麻烦：从后门悄悄溜进屋，免得谁不得不来应她的门铃；把床铺得整整齐齐；一早悄悄地溜出去，免得撞见家里什么人。她的夜晚都消磨在电报局或图书馆里，在书本里、在写长信里忘掉自己。不知怎么，这似乎格外惹恼坎贝尔太太——她盘问她去了哪儿，并且不掩饰她认定那些回答全是谎话。海伦觉得自己像个受了疑忌的罪犯。只要找得到一间她住得起的屋子，她早就搬出去了。
+可是，住在那栋房子里、受着她觉得近乎施舍的恩惠，这苦味一天浓似一天。她尽量少给人添麻烦：从后门悄悄溜进屋，免得谁不得不来应她的门铃；把床铺得整整齐齐；一早悄悄地溜出去，免得撞见家里什么人。她的夜晚都消磨在电报局或图书馆里，在书本里、在写长信里忘掉自己。不知怎么，这似乎格外惹恼坎贝尔太太——她盘问她去了哪儿，并且不掩饰她认定那些回答全是谎话。海伦觉得自己像个受了疑忌的罪犯。只要找得到一间她住得起的屋子，她早就搬出去了。
 只有在那间办公室里，她才能畅快地喘气。她从早晨八点干到晚上六点，之后直到九点局里关门，还可以在真线路进屋的那几张桌子后面练电报机。她练得很苦，因为这条路到底通向那座小车站，通向她将同保罗一起共事的地方。她觉得，罗伯茨先生肯给她这个机会，她怎么感激也不为过。
 
 ===Original===
@@ -1142,7 +1140,7 @@ Much looking at life from the backdoor keyhole of the telegraph-operator’s poi
 Life seemed simple enough to Helen. She would be a telegraph-operator soon, earning as much as fifty dollars a month. She could repay the hundred dollars then, buy some new clothes, and have plenty to eat. She would try to get a job at the Ripley station﻿—always in the back of her mind was the thought of Paul﻿—and she planned the furnishing of housekeeping rooms, and thought of making curtains and embroidering centerpieces.
 
 ===Chinese===
-你这唱的到底是哪一出啊？」他懒洋洋地拖长了调子说。
+「你这唱的到底是哪一出啊？」他懒洋洋地拖长了调子说。
 「你什么意思？」她问，在那冷淡讥诮的注视下涨红了脸。他望着她，咧着嘴笑，直笑得她心里只剩下恨。有时他也会说上一句：「哦，得，我不多嘴。那是你跟老板的事。」然后吹着口哨踱开去。
 从电报员那个后门锁孔的视角看人世，看得太多，使他二十二岁上就百事无心、暮气沉沉地老于世故。他知道每张漂亮脸蛋都是照着骷髅塑出来的，并且确信每条性命里都藏着一副。只有美德能叫他吃惊，而美德当真存在这件事，是怎么也没法让他信的。在那些漫长而迟缓的夜晚值班时，海伦在自己的屏风后勤奋练习，听见他若有所思地唱：
 > 「人生到头来真是桩可笑的营生；
@@ -1166,7 +1164,7 @@ She went out at noon and bought a white, pleated, voile skirt for five dollars, 
 海伦喜滋滋、兴冲冲地想起自己的衣裳。见面那天，她身上总得有件新的。保罗必须一眼就看出她变了多少、长进了多少。她一个钱也没能攒下，可是她必须、必须添置新衣。焦心的盘算挨过两天，她终于鼓起勇气去找罗伯茨先生，向他预支下个月的薪水。下个月的吃饭问题，往后再发愁不迟。罗伯茨先生在这件事上很客气。
 「钱？这有什么！」他说。他从自己的皮夹里抽出一张钞票。「过不多久，就得想想办法，给你多添点了。」她的心一跳。他把钞票放进她的掌心，把自己的手合在她的手背上。「我要是给你添了，你也会对我好些吧？」
 「啊，只要我做得到，天底下的事我都肯替您做。」她说，感激地望着他。「您人真好！太谢谢您了。」他那时的神情叫她觉得有点古怪，恰在这时进来一位顾客，接电文的时候，她就把这事忘了。
-中午她出了门，花五美元买了一条白色打褶的巴里纱裙，三块九毛五买了一件中国绸短衫，还买了一顶白色草编水手帽。当天下午，麦考密克带着他那副讥诮的笑，递给她一张从线上传来的给她的电报：「星期日早晨八点十分到。来接我。**保罗。**」
+中午她出了门，花五美元买了一条白色打褶的巴里纱裙，三块九毛五买了一件中国绸短衫，还买了一顶白色草编水手帽。当天下午，麦考密克带着他那副讥诮的笑，递给她一张从线上传来的给她的电报：「星期日早晨八点十分到。来接我。保罗。」
 
 ===Original===
 She was so radiantly self-absorbed all the afternoon that she hardly saw the thundercloud gathering in Mr. Roberts’ eyes, and she went back to her room that evening so confidently happy that she rang the doorbell without her usual qualm. Mrs. Campbell’s lips were drawn into a tight, thin line.
@@ -1958,7 +1956,7 @@ The flowing operator’s script danced before her eyes. She read it twice. “Se
 When he had gone, she borrowed ten dollars from McCormick, promising to return it at the end of the month. She hardly resented his elaborately kissing the money goodbye, and holding her hand when he gave it to her. But she spent twenty-five cents of it to send a message from the station to Paul, though McCormick would have sent it for her as a note, costing nothing.
 
 ===Chinese===
-流利的报务员手书在她眼前跳动。她读了两遍。「今日下午察阅贵局业务。可聘戴维斯小姐任圣弗朗西斯酒店（St. Francis hotel）夜班月薪四十五美元望即报到。**布莱恩特（Bryant），经理**」
+流利的报务员手书在她眼前跳动。她读了两遍。「今日下午察阅贵局业务。可聘戴维斯小姐任圣弗朗西斯酒店（St. Francis hotel）夜班月薪四十五美元望即报到。布莱恩特（Bryant），经理」
 
 「旧金山？」她结结巴巴地说，难以置信，盯着那 S.F. 的发报落款。隔着黄色的电报纸，她望向罗伯茨先生，看见他眼里一种近乎憎恨的嫌恶。「我今夜就走，」她说。「我想一切都没问题了。拉姆齐（Ramsey）那份电报已经发出去两回了。」
 
@@ -2022,7 +2020,7 @@ She snatched the pencil from the counter and began a letter to Paul. Her imagina
 
 日子磨人，加上需要更多的钱，促使她到总局去讨了加班的活儿。可是在这里，她同样被丢进机器里，往发报电键跟前一放，连一点匆匆的人情味都难得沾着。她是个新手，定的是四十五美元的薪级，却顶着一个七十五美元的报务员，守着一条繁重的大线；于是那些日子变成了一种绷紧神经的苦熬，全部心思都吊在她耳边嗒嗒作响的音响器上，那间坐着几百部机器、几百个报务员的大厅，渐渐从她的意识里褪去了。
 
-四点放工，她凄凄惶惶地在一家奶品快餐店里吃了饭，便赶往圣弗朗西斯酒店。在这里，至少她可以看看别人的生活。她望着饭店走廊里变幻不定的人流，任由想象把那些近在指尖的浪漫故事和奇遇一一描画出来。一个男子在报摊柜台上方那盏吊灯上点着香烟，同卖雪茄的男孩快快活活地说着话。他是下午各家报纸连篇累牍的一桩丑闻的中心人物，而她手底下正压着他拍给妻子的电文——又是否认，又是恳求，赌咒发誓地说忠诚，说爱情。一个眼神温柔的小个子女人，一身贴身的花边，从电梯里出来迎上一个穿燕尾服的胖子，是来同他敲定一笔大矿业买卖的。这场勾心算计的头绪伸进茫茫的模糊里，可她拍来的那些电报，泄露了这买卖的分量。
+四点放工，她凄凄惶惶地在一家奶品简餐馆里吃了饭，便赶往圣弗朗西斯酒店。在这里，至少她可以看看别人的生活。她望着饭店走廊里变幻不定的人流，任由想象把那些近在指尖的浪漫故事和奇遇一一描画出来。一个男子在报摊柜台上方那盏吊灯上点着香烟，同卖雪茄的男孩快快活活地说着话。他是下午各家报纸连篇累牍的一桩丑闻的中心人物，而她手底下正压着他拍给妻子的电文——又是否认，又是恳求，赌咒发誓地说忠诚，说爱情。一个眼神温柔的小个子女人，一身贴身的花边，从电梯里出来迎上一个穿燕尾服的胖子，是来同他敲定一笔大矿业买卖的。这场勾心算计的头绪伸进茫茫的模糊里，可她拍来的那些电报，泄露了这买卖的分量。
 
 海伦蜷得发麻的身子焦躁地动了动。这间小办公室挤着桌子、椅子和字纸篓，几乎没有挪身的余地。宽敞，在柜台的那一边。
 
@@ -2058,7 +2056,7 @@ She read the message. “ ‘G. H. Kennedy, Central Trust Company, Los Angeles
 
 「请拿张空白电报纸！」一位顾客俯身在柜台上。她把空白电报纸簿递给他，看着他写。他的侧影很英俊：推回去的帽子底下一绺浅色头发，端直的额头，鹰钩鼻，薄薄的、带点幽默味的嘴。他写得烦躁，铅笔在纸上横冲直撞，撕下一张又等不及地揉成一团，重新再写。写完之后，他把电文朝她这边利落一推，望着她笑了；他眼睛里那一道温暖的光，让她觉出一种魅力。他那躁动的活力像磁石。
 
-她看了看电文。「『G. H. 肯尼迪（Kennedy），中央信托公司（Central Trust Company），洛杉矶。向你支取五百美元。必须拿到。这回是绝对有把握的事。详情随后函告。**吉尔伯特**』。六十七美分。」她说。她巴不得能想出句什么别的话来说；她本来挺愿意同他聊聊。他身上有一种时时刻刻都有事情在发生的气象。他转身走开时顿了一顿，她飞快地看了他一眼。可他是在同隔壁公司的那位报务员说话。
+她看了看电文。「『G. H. 肯尼迪（Kennedy），中央信托公司（Central Trust Company），洛杉矶。向你支取五百美元。必须拿到。这回是绝对有把握的事。详情随后函告。吉尔伯特』。六十七美分。」她说。她巴不得能想出句什么别的话来说；她本来挺愿意同他聊聊。他身上有一种时时刻刻都有事情在发生的气象。他转身走开时顿了一顿，她飞快地看了他一眼。可他是在同隔壁公司的那位报务员说话。
 
 ===Original===
 “Hello, kid!”
@@ -2136,8 +2134,6 @@ Louise walked to the car-line with her, and it was settled that the next night H
 
 露易丝陪她走到电车站，两人说定了，第二天晚上海伦来吃饭，见见妈妈。这意味着要砍短她的加班，还得付钱让白班报务员在圣弗朗西斯多守一阵，可海伦不心疼这笔开销。这是这座城市递给她的第一个朋友。
 
----
-
 ===Original===
 Three weeks later she was sharing the apartment on Leavenworth Street with Louise and her momma.
 
@@ -2206,8 +2202,6 @@ The next afternoon Helen packed her bag and left the room on Gough Street. Her f
 
 第二天下午，海伦收拾好提包，离开了高夫街的那个房间。最后一回走下那道窄窄的楼梯、开门走进刮着风的太阳地里时，她的两只脚简直想跳舞。
 
----
-
 ===Original===
 It was maddening to find herself so tied down by her work. In the early mornings, dragging herself from bed, she left Louise drowsy among the pillows and saw while she dressed the tantalizing signs of last night’s gaiety in the dress flung over a chair, the scattered slippers and silk stockings. She came home at midnight to a dark, silent apartment, letting herself in with a latchkey to find the dinner dishes still unwashed and spatterings of powder on the bedroom carpet, where street shoes and a discarded petticoat were tangled together. She enjoyed putting things in order, pretending the place was her own while she did it, but she was lonely. Later she awoke to blink at Louise, sitting half undressed on the edge of the bed, rubbing her face with cold-cream, and to listen sleepily to her chatter.
 
@@ -2240,7 +2234,7 @@ She fastened the soft folds, pleased by the lines of her round arms seen through
 She was pretty. She was almost﻿—she caught her breath﻿—beautiful. The knowledge was more than beauty itself, for it brought self-assurance. She felt equal to any situation the evening might offer, and she was smiling at herself in the mirror when Louise burst in, a picture in a dashing little serge suit and a hat whose black line was like the stroke of an artist’s pencil.
 
 ===Chinese===
-可它总算过去了，她赶紧回家。公寓里昏暗的静谧是一份歇息的邀请，她没有理会，脱下女衬衫，用冷水泼了泼脸和光胳膊。一只新雪纺绸上衣正在盒子里等着她；她把它从薄纸包装里提出来时，一阵期待的战栗传遍了全身。
+可它总算过去了，她赶紧回家。公寓里昏暗的静谧是一份歇息的邀请，她没有理会，脱下女衬衫，用冷水泼了泼脸和光胳膊。一件新雪纺绸上衣正在盒子里等着她；她把它从薄纸包装里提出来时，一阵期待的战栗传遍了全身。
 
 她系好那柔软的褶裥，看着薄纱底下隐现的圆润手臂的线条、从白色褶边里升起的纤细脖颈，满心欢喜。她拿着手镜，端详梳妆镜里映出的那张鹅蛋脸，忽然一抬眼皮，捉住了黑睫毛底下那双海灰色眼睛出人意表的效果——这效果，直到露易丝说起，她从来不曾知晓。
 
@@ -3100,7 +3094,7 @@ There was a scurry in the hallway when she opened the door; she caught a glimpse
 
 「开头是挺难。」他承认。「不知怎么，你看上去跟我想的不一样。不过我想我们其实都没变多少。我们换个地方坐坐好不好？」
 
-他朝她这间客厅扫过的一眼里，她读出了他对妈妈的不以为然。这无疑很自然。可是对这些待她这么好的人，一股急起的忠心偏偏不合逻辑地抵制着这反感。这间屋子，空气闷浊，桌面上浮着一层薄灰，钢琴凳上敞开的糖果盒、煤气炉格里熏黑的纸片，处处衬出疏于打理的样子，却还是比较遇见露易丝时她住的地方惬意得多。
+他朝她这间客厅扫过的一眼里，她读出了他对妈妈的不以为然。这无疑很自然。可是对这些待她这么好的人，一股急起的忠心偏偏不合逻辑地抵制着这反感。这间屋子，空气闷浊，桌面上浮着一层薄灰，钢琴凳上敞开的糖果盒、煤气炉格里熏黑的纸片，处处衬出疏于打理的样子，却还是比遇见露易丝时她住的地方惬意得多。
 
 「我不知道该上哪儿。」她答道。「当然，我对这城不大熟，因为我整天上班。不过我们可以散散步。」
 
@@ -3358,7 +3352,7 @@ He laughed.
 
 「才不呢！这一回我带你一起走。」
 
-「哦，可我才不会带你——说正经的！」
+「哦，可我才不会把你——当真呢！」
 
 「我是认真的。你要一起去的。」
 
@@ -3440,7 +3434,7 @@ Gathering up the trailing silks of her nightgown and negligee she went back to t
 
 可她始终没能把自己嵌进同他一起的生活里。她没学会在他睡着的时候怎样打发这些上午的时光；没学会在他外出的时候把全副精力消磨在无用的事情上；一句话，他不要的那一部分生命，她不知拿它怎么办，可她又没法强使自己甘心让它白白闲着。
 
-她挽起睡衣和晨衣飘垂的绸裾，回到桌边那堆杂志和书本跟前。她并不怎么想读书；在她看来，早晨读书就像早饭喝汤一样不合时宜。可她又不能出去，因为伯特随时会醒，会喊她；她也不能穿衣打扮，因为他觉得那是在怪他，会不高兴。她心神不定地翻着那些书，最后挑中了一本古怪的书，名叫*《实用主义》*，先前在图书馆里随手翻过几页，就被它迷住了。她正拿在手里，门铃猛地响了。
+她挽起睡衣和晨衣飘垂的绸裾，回到桌边那堆杂志和书本跟前。她并不怎么想读书；在她看来，早晨读书就像早饭喝汤一样不合时宜。可她又不能出去，因为伯特随时会醒，会喊她；她也不能穿衣打扮，因为他觉得那是在怪他，会不高兴。她心神不定地翻着那些书，最后挑中了一本古怪的书，名叫《实用主义》，先前在图书馆里随手翻过几页，就被它迷住了。她正拿在手里，门铃猛地响了。
 
 ===Original===
 She stood startled, clutching the book against her breast. Her heart beat thickly, and the color faded from her face and then poured back in a burning flush. The bell rang again more imperatively. The very sound of it proclaimed that it was rung by a collector. Was it the taxicab man, the tailor, the collection agency? She could not make herself go to the door, and the third long, insistent peal of the bell wrung her like the tightening of a rack. It would waken Bert, but what further excuse could she make to the grimly insulting man she visualized on the other side of the door? The bell continued to ring.
@@ -4314,8 +4308,6 @@ She told Nichols that she wanted the money and the contract. She was going to ta
 海伦发觉自己正踉踉跄跄撞在汽车边上，觉得尼科尔斯一面扶她上车，一面狂喜地捏她的胳膊。待她能重新思索时，他们已经回到里普利。随后她说，她不跟麦克亚当斯回科林加了。他们送他上了火车。
 她告诉尼科尔斯，她要拿到钱和合同。她要搭下一班火车去旧金山。他反对。她隔着一层雾气同他争辩，最大的难处是让嗓音保持清亮。可她咬定主意不松口。后来，她带着合同和尼科尔斯开给克拉克-海沃德的支票上了火车。她睡着了；在去旧金山一家旅馆的出租汽车上又睡着了。她觉得自己在登记簿上签名的时候还在睡梦里。她不知怎么地在一名侍者身后关上了一扇门，终于能不受打扰地睡了。
 
----
-
 ===Original===
 At nine o’clock the next morning she sat facing Mr. Clark across a big flat-topped desk. The contract and Nichols’ check lay upon it.
 Mr. Clark was a lean, shrewd-looking man about forty-five years old. He gave the impression of having kept his nerves at high tension for so many years that now he must strain them still tighter or relax altogether. This catastrophe he would have described as “losing his grip,” and Helen felt that he lived in dread of it as the ultimate calamity. They had been talking for some time. Mr. Clark did not know where Bert was.
@@ -4550,8 +4542,6 @@ She was surprised to discover the bitterness developing in her.
 「你可真蒙了我们一手。」哈钦森说，不带恶意；从那时起，他们待她，与其说当个女人，不如说当个对等的对手了。
 她惊讶地发现，自己心里正生出一种苦涩。
 
----
-
 ===Original===
 Often in the evenings she walked in the quiet streets of little houses. Women were watering the lawns. A cool, sweet odor rose from refreshened grass and clumps of dripping flowers. Here and there a man leaned on the handle of a lawnmower, pipe in hand, talking to a neighbor. Children were playing in the twilight. Their young voices rose in happy shouts, and their feet pattered on the pavement. Hardness and bitterness vanished then, and Helen felt only an ache of wistfulness.
 Later, lights bloomed through the deepening night, and the houses became dark masses framing squares of brightness. Vaguely beyond lace curtains Helen saw a woman swaying in a rocking-chair, a group of girls gathered at a piano. From dim porches mothers called the children to bed, and at an upstairs window a shade came down like an eyelid. Helen felt alone and very lonely. She realized that she had been walking for a long time on tired feet. But she did not want to go back to the hotel. She must remind herself that tomorrow would be another hard day.
@@ -4618,7 +4608,7 @@ Hutchinson did not take the proposition very seriously. She had not expected tha
 
 ===Chinese===
 广告的钱她出得起，可她需要一个人同她一起干。她提议哈钦森入伙，对半分账。门上可以挂他的名字；他可以去同公司交涉地界的事。把地界给她，公司会有犹豫。可他知道她卖得动地。两个人搭伙，能挣到钱。
-哈钦森没把这项提议当多当真。她也没指望他会。他想了想，咧嘴一笑。
+哈钦森没把这项提议太当真。她也没指望他会。他想了想，咧嘴一笑。
 「那我可得千万小心，别叫我老婆觉出蹊跷！」他说。
 「少来这套！」她说，嗓音像刀子一样劈出来。她把满腔的怒火朝他、朝所有的男人一股脑放了出来，眼睛冒火地瞪着他。他结巴起来——他不是那个意思——「我同你谈生意的时候，别忘了这是生意。」她说。她拿起她那夹地图的皮夹，走出了办公室。走出去时她想，这个方案能成。
 
@@ -4916,7 +4906,7 @@ Yes. Monroe had run across him in San Francisco, and he was looking well, very w
 「门罗先生！您也上这儿来了！生意如何？」她递给他一只蒙着尘土的手。
 「唉，我不抱怨，肯尼迪太太——不抱怨。刚成交了三十五英亩。您呢？财运正笑着吧，我希望？」
 「刚从地盘上回来。卖掉了两块二十英亩的。」
-「哎呀呀，是吗？好活计，好活计！接着干。眼看一位年轻太太干得这么出色，真叫人高兴。哎呀，这么说您一直在地那边！不知道您见着吉尔伯特了没有？」他那双精明的、爱打听的老眼睛落在她身上。她转回柜台上自己那封电文，茫然盯了片刻，然后在下面清清楚楚写下「H. D. Kennedy」。「按收报人付费发，」她对发报的姑娘说，又侧过头去问，「哪个吉尔伯特？总不会是我丈夫？」
+「哎呀呀，是吗？好活计，好活计！接着干。眼看一位年轻太太干得这么出色，真叫人高兴。哎呀，这么说您一直在地那边！不知道您见着吉尔伯特了没有？」他那双精明的、爱打听的老眼睛落在她身上。她转回柜台上自己那封电文，茫然盯了片刻，然后在下面清清楚楚写下「H. D. 肯尼迪」。「按收报人付费发，」她对发报的姑娘说，又侧过头去问，「哪个吉尔伯特？总不会是我丈夫？」
 是的。门罗在旧金山撞见了他，他气色好得很，实在好得很。他还问起过她；门罗告诉他她在圣何塞。「可您要是在地那边，他八成就没找着您了？」
 「是啊，」她说。「三天来我与整个世界断了音讯。带着我的主顾看遍了从这里到帕特森之间的每一寸地。您知道是怎么回事。我累垮了。好，再见。祝您好运。」她穿过大堂走向电梯时，听见自己的鞋跟在镶嵌的地板上敲出脆响，知道自己走的是平日那种又快又稳的步子。
 
@@ -5025,7 +5015,7 @@ She heard unmoved his cajoling, confident expostulation. That was a nice way to 
 “God, but you’re hard!” His accusation held an unwilling admiration. She saw that the way to lose this man was to cling to him; he wanted her now, because she had no need of him. Memories of all the wasted love, the self-surrender and faith she had given him, for which he had not cared at all, which he had never seen or known how to value, came back to her in a flood of pain. Her lips tightened, and looking at him across the desk, she said:
 
 ===Chinese===
-「你好。」她说着，动手去解手套的扣子：
+「你好。」她说着，动手去解手套的扣子。
 她明明想不起他的脸，那脸却熟悉得像天天见面：低平白皙的额头，一绺浅金头发搭在上面，明亮的眼睛，鹰钩鼻子，那片没什么形状的嘴——不对，她不记得他的嘴是这样的。她那双有经验的眼睛，从他脸颊松软的肉里、眼皮微微的浮肿里，看出了纵欲和荒唐。她的颤抖越来越厉害，可这颤抖影响不到她。她十分冷静，十分镇定。
 她无动于衷地听着他哄劝的、自信满满的数落：人家来了，就这么迎人家，像话么——她肩膀一偏，挡开他搂过来的胳膊。「咱们还是坐下吧。失陪。」她坐进他让出来的那把椅子——她自己的椅子，她曾在那上头应付过多少买地的主顾。
 「天哪，你可真狠！」他的指责里带着一分不情愿的佩服。她看明白了：要丢掉这个男人，法子就是缠住他；他如今要她，正因为她不需要他了。所有那些白白抛掷的爱、她给过他的顺从与信赖——他全不放在心上，从没看见过，也不知道该怎么珍重——一齐涌回她心里，涌来一阵淹没般的疼痛。她抿紧嘴唇，隔着桌子望着他，说：
@@ -5089,8 +5079,6 @@ Wearily she bathed her face with cold water, combed her hair, adjusted her hat. 
 一个钟头过去了，又一个钟头过去了。后来，外间办公室里响起的脚步声惊动了她。多半是进来了一位有指望的主顾。她抬起头，一动不动地等着，直到脚步声又出去了。街上的喧闹照常传上来；电车叮叮当当地驶过，报童喊着号外。对面拐角上，圣何塞银行大楼的时钟指针一下一下地小小跳动，把一分钟一分钟刻走。
 六点钟了。一声急迫的召唤敲响了心里一扇关着的门。六点钟了。她看了看腕表，记忆醒了。她六点半有个约会，要把那桩四十英亩买卖的最后合同签掉。哈钦森正指着她来办这件事。窗子底下，报童又喊了一声「开战啦！」
 她疲乏地用冷水擦了脸，梳了头，戴正帽子。合同拿在手里，她锁上办公室的门走出去，脸上挂着那副少不了的、愉快而无忧的神情。买主的妻子被她的微笑迷住了；那男人虽然已经让战争的消息搅得有点心神不定，海伦还是劝得他们把合同签了。
-
----
 
 ===Original===
 A week later she announced to Hutchinson that she was going to stop selling land. She could give him no reasons that satisfied his startled curiosity. She was simply quitting; that was all. He could manage the office himself or get another partner; her leaving would make little difference.
@@ -5236,8 +5224,6 @@ She kissed him, a hushed solemnity in her heart. He was so good, so fine and str
 「我唯一想要的，」他说着，双臂搂住她，「这世上我唯一想要的事，就是把你带回家，好好照顾你。」
 她吻了他，心里怀着一种屏息的庄严。他是这样善良，这样美好而坚强。她全心全意地渴望配得上他，渴望让他幸福，渴望能和他一起筑起一种宁静而美满的生活。
 
----
-
 ===Original===
 The days went by with surprising slowness. In the mornings, waking with the first twittering of the birds in the vines over the sleeping porch, she started upright, to relax again on the pillows and stretch luxuriously between the cool sheets, with delicious realization that the whole, long day was hers. But her body, filled with energy, rebelled at inaction. She rose, busying her mind with small plans while she dressed and breakfasted. At ten o’clock she could think of nothing more to do to the house or the garden, and still time stretched before her, prolonged indefinitely, empty.
 The house, lamentably failing as an occupation, became a prison. She escaped from it to the streets. She shopped leisurely, comparing colors and fabrics and prices, seeking the bargains she had been obliged to forego while she was working. An afternoon spent in this way might save her a dollar, and her business sense grinned at her sardonically. She might meet an acquaintance, a woman who lived near her, and over ices elaborately disguised with syrups and nuts they could talk of the movies, the weather, the stupidities of servants. Time had become an adversary to be destroyed as pleasantly as possible. In the long, lazy afternoons she sat on a neighboring porch, listening to talk about details, magnified, distorted, handled over and over again, and while her fingers were busy at an embroidery hoop, stitching bits of thread back and forth through bits of cloth, her mind yawned with boredom.
@@ -5339,10 +5325,10 @@ The sun was low when she alighted at the station. Amber-colored light lay over t
 
 ===Chinese===
 他丢下一句挑战的话，结束了这次会面。
-「这样吧，你拿出一篇能过我们随便哪位读者这一关的文章来，我兴许会考虑那个方案。」他转向一摞信件，那姿势表明，他对自己这般干净利落、一了百了地打发掉她，颇为得意。
+「这样吧，你拿出一篇能过我们哪位审稿人这一关的文章来，我兴许会考虑那个方案。」他转向一摞信件，那姿势表明，他对自己这般干净利落、一了百了地打发掉她，颇为得意。
 这话留下一根刺，扎得她的自尊发疼，扎得她的神经发麻。她被送出办事处温文尔雅的空气，每一面铮亮的木头表面看在她眼里，都像一抹自觉高人一等的微笑。
 她去看克拉克先生。克拉克先生迎着她，惋惜她离开了公司；依着她的提议，他爽快地答应在办事处里给她一个位置，薪水中常。可接受下来，就像是亲口招认自己的失败。克拉克先生的许诺仍然作数、留待她答复，她则怀着满腔怨愤的屈辱回到圣何塞。
-她在车站下车时，日头已经低了。琥珀色的光铺在圣詹姆斯公园（St. James Park）的绿意上，公园那头长长的街道，泛着风砖那种沉滞的暖色。老商楼的高窗和尖顶山墙，把平射日光的火焰反照回来。在它们下方的灰色光线里，皇家大道（El Camino Real）的那口钟哑然立在阿拉米达老街（the Alameda）的拐角，旁边是一只红色的火警箱；钟的四围，几十辆庄稼人的汽车沿着宽阔的水泥人行道排成一圈镶边。
+她在车站下车时，日头已经低了。琥珀色的光铺在圣詹姆斯公园（St. James Park）的绿意上，公园那头长长的街道，泛着风化旧砖那种沉滞的暖色。老商楼的高窗和尖顶山墙，把平射日光的火焰反照回来。在它们下方的灰色光线里，皇家大道（El Camino Real）的那口钟哑然立在阿拉米达老街（the Alameda）的拐角，旁边是一只红色的火警箱；钟的四围，几十辆庄稼人的汽车沿着宽阔的水泥人行道排成一圈镶边。
 
 ===Original===
 Here, within the memory of men yet living, fields of wild mustard had hidden hundreds of grazing cattle and vaqueros, riding down to them from the foothills, had vanished in seas of yellow bloom; here the padres had trudged patiently on the road from Santa Clara to Mission San José; here pioneers had broken the raw soil and lined the cup of the valley with golden wheat fields, and Blaine had come in the heyday of his popularity, counseling orchards.
@@ -5424,7 +5410,7 @@ She could not understand the disassociation of ideas that had caused this appare
 “I do believe he’s jealous!” She laughed coaxingly, slipping a hand through the crook of his unyielding arm. “Are you jealous? Just as jealous as you can be? Jealous of my typewriter?” She bent upon him a horrific frown. “Answer to me, sir! Do you love that electric plant? How dare you look at dynamos!”
 
 ===Chinese===
-「你真好！不，可是说正经的，保罗，还不行。全都安排定了——*《太平洋沿岸》*等着我呢，我在*《邮报》*的新专栏也开了张。想想吧，你要从多少职业姑娘身上夺走大把大把的金玉良言——反正她们也不照着做！求你别这么难过了，亲爱的。」她的声音沉了沉。「我告诉你我想去的真正原因吧。要是我能真正起步，要是我能让我的名字叫得相当响亮——写文章这一行里的名字，你知道，就跟商标一模一样，全靠做广告打出名号。嗯，我要是做到了这一步，往后不管人在哪儿都能接着写，连里普利也行。到那时我就有点儿事做，还有一小笔收入。我——我愿意那样。你难道看不出那有多美吗？」
+「你真好！不，可是说正经的，保罗，还不行。全都安排定了——《太平洋沿岸》等着我呢，我在《邮报》的新专栏也开了张。想想吧，你要从多少职业姑娘身上夺走大把大把的金玉良言——反正她们也不照着做！求你别这么难过了，亲爱的。」她的声音沉了沉。「我告诉你我想去的真正原因吧。要是我能真正起步，要是我能让我的名字叫得相当响亮——写文章这一行里的名字，你知道，就跟商标一模一样，全靠做广告打出名号。嗯，我要是做到了这一步，往后不管人在哪儿都能接着写，连里普利也行。到那时我就有点儿事做，还有一小笔收入。我——我愿意那样。你难道看不出那有多美吗？」
 「这兴许是你心目中的美，可我说不上怎么喜欢，」他答道。他坐到提箱上，双手扣在两膝之间，闷头盯着自己的靴子。「你要收入做什么？我照管得了你。」
 「那当然！」她慌忙向他保证。「我不是那个意思——」
 「再说事情嘛——往后你手上就要摊着我这么个大活人要照料了，这你知道！」他接着说，带着一丝苦恼的笑。
@@ -5467,8 +5453,8 @@ And the new series﻿—the series that was taking her to San Francisco. “O Pa
 她转向他，一脸明朗。
 「咱们出去到太阳底下走走吧。空屋子太叫人伤心了。我还有一大堆话要跟你说呢。」
 两人在绿荫宜人的街上慢慢踱来踱去，走过一座座家宅门前的廊子——那些廊子，她已不再怅然张望。她满脑子都是近在眼前的、醉人的将来，把种种憧憬一股脑儿倒出来给保罗过目。
-海登先生退了她最近的一篇稿子，写的是天使岛的移民境况，她把它寄给了一家东部周刊。他们要是肯登，那该多好！还有，能说动*《邮报》*的城市版主编采纳她办一个职业姑娘问题专栏的念头，这份运气是不是也不坏？
-还有那个新系列——正要带她去旧金山的系列。「哦保罗，要是我能做到我想的一半那么好就好了！我敢保海登先生会要的。『旧金山之夜』。带巴格达味儿的东西，你知道，跟《天方夜谭》一个路数。你不知道旧金山的夜晚有多迷人。出海的渔船队从渔人码头出发，驶过黑黢黢的水面，阿尔卡特拉斯灯塔的闪光掠过一条条彩色渔船，渔民们唱着*《游吟诗人》*。真的，保罗，他们真唱。还有菜市——凌晨三点，在批发区那片静悄悄、鬼影幢幢的地方，成片成片的色彩和灯光，意大利菜农穿着蓝上衣、戴着红帽子，高头大马睡意沉沉，还有中国小贩在菜堆里翻来拣去，用他们细长的黄手指。」
+海登先生退了她最近的一篇稿子，写的是天使岛的移民境况，她把它寄给了一家东部周刊。他们要是肯登，那该多好！还有，能说动《邮报》的城市版主编采纳她办一个职业姑娘问题专栏的念头，这份运气是不是也不坏？
+还有那个新系列——正要带她去旧金山的系列。「哦保罗，要是我能做到我想的一半那么好就好了！我敢保海登先生会要的。『旧金山之夜』。带巴格达味儿的东西，你知道，跟《天方夜谭》一个路数。你不知道旧金山的夜晚有多迷人。出海的渔船队从渔人码头出发，驶过黑黢黢的水面，阿尔卡特拉斯灯塔的闪光掠过一条条彩色渔船，渔民们唱着《游吟诗人》。真的，保罗，他们真唱。还有菜市——凌晨三点，在批发区那片静悄悄、鬼影幢幢的地方，成片成片的色彩和灯光，意大利菜农穿着蓝上衣、戴着红帽子，高头大马睡意沉沉，还有中国小贩在菜堆里翻来拣去，用他们细长的黄手指。」
 
 ===Original===
 “At three o’clock in the morning! You don’t mean you’re dreaming of going down there?”
@@ -5551,8 +5537,8 @@ Working against time, she poured her energies into building an acquaintance with
 她并不是要踏上艺术家的前程；她是在学一门手艺。可是看着身边这么多报纸、这么多杂志、百货公司里一车车的书，她又琢磨着，这是一门有用的手艺。这一里一里排下去的印刷品，给千百万的人带去消遣，带去更宽的眼界。「哪怕我只当一个好工匠，做出来的东西结实、有益、真实，我也算是在做有价值的事了，」她这样宽慰自己。
 「旧金山之夜」系列的头一篇，海登先生收下了；第二篇退了回来。她动手写第三篇；她那篇移民稿子从东部退回来，她又寄了出去。写加州农事境况的那一篇她运气好些，卖给了一家全国性的农报。为自己的作品立起一个市场，是她对将来的指望；这事若成，她人在里普利也照样能工作，而且那份工作将是全然属于她自己的。
 她没有细细剖解这份把一小块生活留给自己单独过活的需要，但她看得分明：有一笔自己的小收入是有价值的。她与保罗的关系同钱不相干；在爱情里他们是平等的，可保罗一把他劳作的果实添上天平，天平就要歪斜。挣钱和操持一个家有多大的分别，她知道得太清楚了，绝不会相信自己手头那些活计抵得上他必须给她的东西。
-同时间赛跑着，她把精力尽数灌进同编辑们结交、摸清他们口味上去。与此同时，她在*《邮报》*的专栏给她带来一笔勉强对付开销的微小收入。深夜里她坐着拆信，为专栏的版面敲出一封封谨慎的回信。
-「工会还在为八小时工作日闹罢工呢！」她在*《邮报》*本市编辑室噼里啪啦的打字机声里撞见玛丽安，对她说道。「换了我呀，我要为一个日出到日出隔上四十八小时的日子罢工！」
+同时间赛跑着，她把精力尽数灌进同编辑们结交、摸清他们口味上去。与此同时，她在《邮报》的专栏给她带来一笔勉强对付开销的微小收入。深夜里她坐着拆信，为专栏的版面敲出一封封谨慎的回信。
+「工会还在为八小时工作日闹罢工呢！」她在《邮报》本市编辑室噼里啪啦的打字机声里撞见玛丽安，对她说道。「换了我呀，我要为一个日出到日出隔上四十八小时的日子罢工！」
 
 ===Original===
 “ ‘The best of all ways to lengthen your days is to steal a few hours from the night, my dear’!” Marian quoted gaily. Her piquant, kitten-like face, with its pointed chin and wide gray eyes beneath a tangle of black hair, was white with fatigue. She straightened her hat, and dabbed at her nose with a powder puff. “The crowd’s going over to the beach at Tiburon for a picnic supper. Come along?”
@@ -5647,7 +5633,7 @@ Sitting on a cushion, she sewed quietly by the light of a candle at her shoulder
 
 ===Chinese===
 最爱的是那些姑娘们，那「妙极了的一伙」：她要人做伴时，她们从不叫她落空；她想独处时，她们从不来打扰。傍晚她们围坐在她的壁炉边，从一天的劳顿里松弛下来，坐拥着她的软垫，在炉火轻吟的柔光里，说说闲话，有时静默，她幸福得心口发疼。
-她坐在一方软垫上，就着立在肩头的一支蜡烛安安静静地做针线。威利塔的毛线针嗒嗒地打着节拍，一面讲百货公司姑娘们野餐的故事；安妮优雅地摊躺在炉前地毯上，一根手指夹在*《基督教世界科学与宗教战争史》*的书页间，一面听；蜡烛的另一边，多多双手支着下巴，两脚翘在半空，旁若无人地读道森，不时伸出一只手，去接一瓣橘子——萨拉正用纤细讲究的手指剥着呢。
+她坐在一方软垫上，就着立在肩头的一支蜡烛安安静静地做针线。威利塔的毛线针嗒嗒地打着节拍，一面讲百货公司姑娘们野餐的故事；安妮优雅地摊躺在炉前地毯上，一根手指夹在《基督教世界科学与宗教战争史》的书页间，一面听；蜡烛的另一边，多多双手支着下巴，两脚翘在半空，旁若无人地读道森，不时伸出一只手，去接一瓣橘子——萨拉正用纤细讲究的手指剥着呢。
 「来一瓣橘子，海伦？」她摇了摇头。
 「姑娘们，快看海伦在做什么！美不美？」
 「这么漂亮的东西，除了嫁妆再没别的用场了，」玛丽安评论道。「我们中间总得有一个嫁出去才行。我说海伦，把它设成一个安慰奖吧！我们中间头一个——」
@@ -5787,7 +5773,7 @@ Two days later they were gone. Helen’s own wistfulness was echoed in Willetta�
 「我当然是去当随军记者。我做梦也没想到这事能成。可合众社（United Press）把记者证件给我办妥了。姑娘们，等我到了那边，不管有没有报道可写，我都要做点援手的事。我要找一个能让我派上用场的地方。」
 「等到明天吧，」多多平静地说。「我陪你到华盛顿。」她笑望着众人目瞪口呆的脸，仍是不动声色地解释：「这事我已经考虑了一阵子。我的助手们可以把这边撑下去，等我安排好接替的人。我不知道这个国家究竟会不会参战，可要是参战，我要待在万事的心脏地带。我在法国顶不了用，可是在咱们自己的劳工部（Department of Labor），我能出上力。」
 两天以后，她们人都走了。海伦自己心头的怅惘，正应和着威利塔一声哀哀的感叹：「幸运的家伙！要我拿什么都肯换！可是没用。东部不是养孩子的地方，就算我豁得出去碰碰运气，也得顾念着怀里这个婴儿。唉，罢了，你们这些姑娘二十年后回来，还会发现我照旧守着这份老苦差。」
-「别这么说，亲爱的威利。我这辈子也会一直待在这儿呢。」海伦说。有一瞬间，保罗的名字已经到了她唇边。她觉得，说起他来，正好抵卸她自己那没来由的消沉，而这些姑娘也会懂得的。她们甚至绝不会想到，从法律上说，她还是另一个男人的妻子。可是威利塔一句「噢，你呀！你还要把我们其余人甩下一百万英里呢！」让她哑口无言。
+「别这么说，亲爱的威利。我这辈子也会一直待在这儿呢。」海伦说。有一瞬间，保罗的名字已经到了她唇边。她觉得，说起他来，正好抵御她自己那没来由的消沉，而这些姑娘也会懂得的。她们甚至绝不会想到，从法律上说，她还是另一个男人的妻子。可是威利塔一句「噢，你呀！你还要把我们其余人甩下一百万英里呢！」让她哑口无言。
 「这一年里，我们谁都没有你这样的长进，」威利塔说。「你要是知道我到处听到人家怎么称道你的工作就好了！」尽管海伦心里明白，自己永远不会成为伟大的作家，但对她的工作的赞美，总叫她心头掠过一阵深深的欢悦。
 
 ===Original===
@@ -5813,7 +5799,7 @@ For a moment she tried to consider the question coolly, while pictures of Chines
 
 ===Chinese===
 「凭最近这两张支票——还有几笔延付的土地佣金陆陆续续到账——我能有不到一千美元。」
-「唔——这个数目当然不算多。这多少有点儿赌运气的意思。你要是想试一试，我们就给你出路费和介绍信，每月收一篇稿子。而且我想，你在东方另找几家买主，也不会有什么难的。」
+「唔——这个数目当然不算多。这多少有点儿赌运气的意思。你要是想试一试，我们就给你出路费和介绍信，每月收一篇稿子。而且我想，你在东部另找几家买稿的刊物，也不会有什么难的。」
 有片刻工夫，她竭力想冷静地掂量这个问题，而中国宝塔、日本纸壁房屋、西伯利亚草原种种图景，纷纷然眩目地从她眼前掠过。随后，她猛然一阵自责，想了起来。
 「我去不成。另有安排。」
 「别这么快就定。好好想想。那边是个绝好的机会，我相信你应付得了。去了，你作为杂志撰稿人，就算成了名。你要是拿定主意去，马上告诉我好不好？二十号有一班船。你要是搭那条船走，我们就来得及在订户续订涌进来的时候，为冬季的系列稿发预告。」
@@ -5885,7 +5871,7 @@ When the purring machine turned into the brilliantly lighted business district a
 
 ===Chinese===
 屋里昏暗而寂静。她急急地把房门在身后带上，背靠着门站了片刻。她想，就待在这里倒也惬意。接着她想到在星光下独自一人走长长的一段路，无声无息，静悄悄的，走在黑暗里。随后她清清楚楚地意识到，自己并不喜欢拉姆森太太，并且想明白了那个和和气气、脑袋空空的小女人让她乏味的种种缘由。就在这时，汽车喇叭嘎地叫了一声。保罗在等着。她慌忙抓起外衣，跑出到路缘。
-当那台低吟着的机器拐进灯火辉煌的商业区，拱形招牌「**欢迎来里普利**」朝他们闪烁，衬着苍白的天色显得俗艳，她只觉得自己说什么也受不了去默塞德这一趟。「咱们就往林荫大道上兜一圈吧，那边又凉爽又清静，没有闲人，」她哄着说。
+当那台低吟着的机器拐进灯火辉煌的商业区，拱形招牌「欢迎来里普利」朝他们闪烁，衬着苍白的天色显得俗艳，她只觉得自己说什么也受不了去默塞德这一趟。「咱们就往林荫大道上兜一圈吧，那边又凉爽又清静，没有闲人，」她哄着说。
 「行，随你。」汽车平稳地驶上长长的灰色公路，路两旁夹着一排参差不齐的桉树。从瘦嶙嶙的树干之间，她望见一块块平整的苜蓿田，一阵阵被太阳晒暖的芬芳随着疾风扑面掠过。灌得满满的灌溉渠像一面面银镜横在绿野上闪光，颜色鲜亮的帽子在水面颠动，白皙的胳膊泼溅着水花。身旁的保罗正兴致勃勃地谈论这辆车。
 「她是不是个美人儿？只要我肯撒开来让她跑，八十英里轻轻松松。再瞧她多灵便！看着，这就来。」
 「是啊，亲爱的。妙极了！」毛病就出在她不惯整天同人们待在一起。同那些引不起她兴趣的女人没话找话地聊上几个钟头，仿佛把她身上的某种元气都榨干了。等有了自己的家，她想独处多久就能独处多久。可怜的人，他干了一整天的活；这会儿当然盼着她做伴。「这几天你得让我自己开出去一趟，好不好？」
@@ -5947,7 +5933,7 @@ A thousand memories rushed upon her, torturing, unbearable. She rose, trying to 
 ===Chinese===
 十九日清晨，天刚放亮，她拾级而上，回到俄罗斯山上那座褐色小屋。她从梅森维尔坐了一夜的车，在铺位上彻夜清醒着，此刻已疲惫不堪。她累到仿佛再不可能生出半点情绪，只漠然打量这间洒满阳光、红木板壁、盛满回忆的屋子。一大堆互不相干的念头在她心里搅扰：母亲泪汪汪的脸，发往华盛顿申办护照的电报，非买不可的那只航海皮箱，还有梅布尔隔着婴儿的头顶望她时那副艳羡的神情。
 她抬手抹了抹酸涩模糊的眼睛，在书桌前坐下。她必须给保罗写信。她必须告诉他，她就要走了；必须让他明白，两人在里普利车站上那场含笑的道别，就是她的告别。她必须尽力让他看出这样最好，好让他不至于把她的影子在心里留得太久。
-信写完了，她把信纸仔细折好，抽进信封，封上封口。事已办成。她觉得自己从身上撕下了一块，留下一个淌血的空洞。她的大脑久经苦痛、已然学乖，告诉她说这道伤口会愈合，天长日久甚至会被忘却；可这份明智减不了半分疼痛。
+信写完了，她把信纸仔细折好，塞进信封，封上封口。事已办成。她觉得自己从身上撕下了一块，留下一个淌血的空洞。她的大脑久经苦痛、已然学乖，告诉她说这道伤口会愈合，天长日久甚至会被忘却；可这份明智减不了半分疼痛。
 千般回忆向她涌来，折磨着她，教人无法承受。她站起身，想把它们从身边推开，在苦痛中伸手去够工作这味止痛药。皮箱得收拾；几架子的书要送人；还得给裁缝和搬运工打电话。一大群这样的琐事向她伸来搭救的手，一种久经砥砺的自制力领着她把这些一一办过——下巴抬着，唇边带着笑。
 
 ===Original===
@@ -5972,8 +5958,6 @@ The dull ache at her heart became pain at a sudden memory of Paul’s face. She 
 心头那阵隐隐的钝痛，因猛然记起保罗的脸而化作真切的疼痛。她在椅子里坐直身子，手指把萨拉的手攥得更暖了些。
 「有一件事我是拿得准的，」她恳切地说。「放开任何美好的东西，都——都疼。可是总会有别的来接替它，当然不一样，却更好。将来永远比我们所能设想的更好。这一点我们应当知道——真正*知道*。我们应当确信到这般地步，好教我们撒手撒得爽快些，挥臂游向下一桩事。就像游泳，你们知道的。满怀信心地。我们就应当*满怀信心地*生活。因为不管前头是什么，总要比我们已经有过的好。我告诉你们，姑娘们，我知道准是这样。」
 
----
-
 ===Original===
 She arrived breathlessly at the docks next day, rushing down at the last minute in a taxicab jammed with bundles. Sara and Willetta were part of the mad whirl of the morning, dashing with her to straighten out a last unexpected difficulty with the passports, hounding a delaying express company, telephoning finally for a taxicab to carry the trunks to the docks. Willetta had gone with it to see that the trunks got aboard; Sara had made coffee and toast and pressed them upon Helen while she was dressing. The telephone had rung every moment.
 It was ringing again when Helen, clutching her bag, her purse, her gloves, slammed the door of the little house and ran down the stairs of Jones Street to the waiting cab. Bumping over the cobbles, with Sara beside her, and the bags, the hatbox, an armful of roses, the shawl-strapped steamer-rug, jostled in confusion about her, she looked through the plate-glass panes at San Francisco’s hilly streets, Chinatown’s colorful vegetable markets and glittering shops, Grant Avenue’s suave buildings, and felt nothing but a sense of unreality. Incredible that these would still be here when she was gone! Incredible that she was going, actually going!
@@ -5994,9 +5978,9 @@ Another whistle. Slowly, with a faint quivering of its great hulk, the ship awok
 
 ===Chinese===
 出租汽车在码头四周黑压压一片汽车当中停了下来，车钱得付给司机，提包、旅行毯和鲜花得一件件拽出来。威利塔已经在那儿了，笑着，眼里含着泪。那位矮小的中国妇人也在，还有安妮和海登先生。她被众人团团围住，笑着，握着手，说着话，随便什么话。
-转眼她们已到了跳板前，跨过跳板，站上了轮船甲板，置身于攒动的人群当中。四下里尽是眼泪和笑声，是亲吻，是道别。她又在同人握手。*《邮报》*来的速记员彼得森小姐往她手里塞进一个白色纸包；电报山下来的两个小姑娘，送来一捧焐得发热、蔫蔫的野花；玛丽·奥布莱恩也来了，出自她写过报道的那个社区服务所；还有旁的人，一些她几乎记不起来的旧相识，几个同她在记者俱乐部跳过舞的男人——「哦，克拉克先生！您能来真是太好了——！再见！——再见！」「祝你旅途愉快。」「哦，谢谢！——谢谢！——再见！」
+转眼她们已到了跳板前，跨过跳板，站上了轮船甲板，置身于攒动的人群当中。四下里尽是眼泪和笑声，是亲吻，是道别。她又在同人握手。《邮报》来的速记员彼得森小姐往她手里塞进一个白色纸包；电报山下来的两个小姑娘，送来一捧焐得发热、蔫蔫的野花；玛丽·奥布莱恩也来了，出自她写过报道的那个社区服务所；还有旁的人，一些她几乎记不起来的旧相识，几个同她在记者俱乐部跳过舞的男人——「哦，克拉克先生！您能来真是太好了——！再见！——再见！」「祝你旅途愉快。」「哦，谢谢！——谢谢！——再见！」
 汽笛响了；人群在她四周打着旋。萨拉最后抱了抱她，颤颤地吻她；威利塔湿漉漉的脸颊贴着她的脸颊；她喉咙里哽着一团呜咽。最后的来客正被人催着离船。有人抛下一条鲜亮的纸彩带，打着卷儿飘向码头。又一条，又一条，几十条，几百条，穿过阳光飞掠、交织，被下面的人群接住；另一些又扬起长长的弧线飘上甲板，直到轮船被这一片彩虹般的颜色，牢牢缚在了岸上。
-又是一声汽笛。庞大的船身微微一颤，轮船缓缓醒了过来，在她脚下成了一个活物。那些鲜亮而徒劳的彩带一根根断开，卷起，落进水里。下面的人群化作一片模糊的白脸。她抹了一把眼睛，找到了自己那一小群人：威利塔、安妮、萨拉，紧紧挨在一处，挥着手绢。隔着越拉越宽的一带水面，她挥动那捧玫瑰，挥了又挥，直到码头缩成一团团灰影，她再也望不见那应答的白色的翻动。轮船在河道里缓缓转身，朝金门外驶去。
+又是一声汽笛。庞大的船身微微一颤，轮船缓缓醒了过来，在她脚下成了一个活物。那些鲜亮而徒劳的彩带一根根断开，卷起，落进水里。下面的人群化作一片模糊的白脸。她抹了一把眼睛，找到了自己那一小群人：威利塔、安妮、萨拉，紧紧挨在一处，挥着手绢。隔着越拉越宽的一带水面，她挥动那捧玫瑰，挥了又挥，直到码头缩成一团团灰影，她再也望不见那应答的白色的翻动。轮船在水道里缓缓转身，朝金门外驶去。
 
 ===Original===
 When the last sight of the dear gray city was lost, when the Ferry Tower, the high cliffs of Telegraph, the castle-like height of Russian Hill, the Presidio, Cliff House, the beach, had sunk into grayness on the horizon, she went down to her stateroom. It was piled with gifts, long striped boxes that held flowers, baskets of fruit, square silver-corded packages that spoke of bonbons, others large and small. She had not known that so many people cared.

@@ -1,4 +1,4 @@
-## XXI11 Another’s Woe / XXI11 他人之悲
+## XXI11 Another’s Woe / XXI[11] 他人之悲
 
 ===Original===
 

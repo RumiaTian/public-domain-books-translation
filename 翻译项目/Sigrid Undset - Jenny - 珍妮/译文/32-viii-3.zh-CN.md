@@ -56,7 +56,7 @@ One or two people in the company smiled. Heggen and Miss Winge lived next door t
 The landlord came up once more to the company, urgently soliciting their departure; the two waiters put out the gas at the farther end of the room and stood waiting by the table, so there was nothing else to be done but pay and leave the place.
 
 ===Chinese===
-席间有一两个人笑了。赫根和温格小姐同住一栋房子的顶层，两家门挨着门，那房子就在巴布伊诺（Babuino）街和科尔索（Corso）大街之间的某个地方；因此两人关系亲密，在大家看来是顺理成章的事。至于舒林小姐，她曾嫁给一位挪威作家，可过了大约一年美满的婚姻生活之后，便丢下丈夫和孩子出走了，用娘家的姓、顶着『小姐』的名头闯荡世界，自称艺术家。
+席间有一两个人笑了。赫根和温格小姐同住一栋房子的顶层，两家门挨着门，那房子就在巴布伊诺（Babuino）街和科尔索（Corso）大街之间的某个地方；因此两人关系亲密，在大家看来是顺理成章的事。至于舒林小姐，她曾嫁给一位挪威作家，可过了大约一年美满的婚姻生活之后，便丢下丈夫和孩子出走了，用娘家的姓、顶着「小姐」的名头闯荡世界，自称艺术家。
 
 店主人又一次走到这伙人跟前，急切地催他们动身；两个侍者已把店堂最里头的煤气灯熄了，站在桌边等着，所以别无他法，只好付账走人。
 
@@ -164,7 +164,7 @@ He walked on in silence.
 
 他一声不响地继续走。
 
-「不——要是你自己没有一点意志，那就值得费这个心了。」过了片刻，他说。
+「不错——要是你自己没有一点意志，那就不值得。」过了片刻，他说。
 
 ===Original===
 “Will”—imitating him.

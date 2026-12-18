@@ -12,7 +12,7 @@ The Geographical Society, which had for a few days received him with open arms, 
 ===Chinese===
 在讲述我父亲第二回造访那个非同寻常的国度——约莫三十年前由他发现的国度——之前，我或许应当先用几句话，交代他自 1872 年出书至 1891 年初夏去世之间的际遇；如此也可约略说明，他起初似乎已然赢得的那种对公众的把握，后来因何未能保持。
 
-读者或许知道，他这本书是匿名出版的；而我那可怜的父亲，常把此书受到的喝彩归因于一点：谁也不知道它未必出自哪位名家之手。*Omne ignotum pro magnifico*（凡属未知，皆自不凡），在匿名的那个月里，这本书在上乘的文学圈子里，屡屡是受人赏叹的谈资。可几乎就在人们发觉他不过是个无名之辈的同时，大家便开始觉得自己的倾倒未免下得太急；不久，舆论更恰恰因此愈发郑重地转而与他为敌。认捐一事——伦敦市长（the Lord Mayor）起初还曾热诚支持——开办未满一星期，便由一纸简短通告宣布结束；其成绩之寥寥，以致最终那笔——并非全无异议地——交到我父亲手里的款子究竟几何，我就不去细说了；然而纵使数目区区，他还险些因「假托虚辞骗取钱财」的罪名被提起公诉。
+读者或许知道，他这本书是匿名出版的；而我那可怜的父亲，常把此书受到的喝彩归因于一点：谁也不知道它未必出自哪位名家之手。「凡属未知，皆自不凡」（*Omne ignotum pro magnifico*），在匿名的那个月里，这本书在上乘的文学圈子里，屡屡是受人赏叹的谈资。可几乎就在人们发觉他不过是个无名之辈的同时，大家便开始觉得自己的倾倒未免下得太急；不久，舆论更恰恰因此愈发郑重地转而与他为敌。认捐一事——伦敦市长（the Lord Mayor）起初还曾热诚支持——开办未满一星期，便由一纸简短通告宣布结束；其成绩之寥寥，以致最终那笔——并非全无异议地——交到我父亲手里的款子究竟几何，我就不去细说了；然而纵使数目区区，他还险些因「假托虚辞骗取钱财」的罪名被提起公诉。
 
 地理学会（the Geographical Society）有几天工夫曾对他敞怀接纳，却在最早调头攻击他的人们之列——据我所能查考，这既不是因为他把埃瑞洪（Erewhon）的确切下落罩进重重迷雾，也不是因为人们一再指称他动辄「酒精中毒」发作，而是由于他自己不够圆通，加之神经高度紧张，以致过分看重自己的发现，而对别人的发现又看重得太少。至少，这是我父亲对这件事的说法，是我在他晚年亲耳听来的。
 
@@ -34,7 +34,7 @@ It was Chowbok who, if he did not originate these calumnies, did much to dissemi
 
 有关我父亲动辄「酒精中毒」的种种传闻固然全属子虚，但在他回到英国后的最初几年里，他间或发作、不能自持的亢奋，却给一种见解添了几分颜色：他自称见过做过的事情，许多恐怕只是主观上的真实。我特别指的是他在羊毛棚里与乔博克（Chowbok）的那番对答，以及他对进入埃瑞洪的山口顶端那些雕像的浓墨重彩的描写。这些不久便被断为谵妄中造出的赝品；更有人恶意地絮絮不休：他在书里虽只承认随身带了「两三瓶白兰地」，实际带的多半至少有一打；倘若抵达雕像的前一夜他「只剩四盎司白兰地」，那么在此之前的两个星期乃至三个星期里，他必定喝得很凶。我想，读罢以下各页的读者都会断然排除我父亲当时处于谵妄状态的想法，并且不免诧异，这种想法当初怎么竟会有人当过真。
 
-这些诽谤即便并非乔博克所首创，散播它们并使人信服的也大半是他。他在英国一住数年，孜孜不倦地做一切能贬损我父亲的事。这个狡黠的家伙巴结上了我们几家领风的宗教团体，尤其是其中更热中福音派的那几家。他的虔诚尽可存疑，他的肤色却无可置疑；而在那些年头，一位有色人种的皈依者，是埃克塞特大厅（Exeter Hall）里诸公所抵挡不住的。乔博克看得分明，他与我父亲势不两立，便宣称我那可怜的父亲所讲的经历几乎全属虚妄。他说，他和我的确——嗯——和他和我父亲曾一同探察书中所写的那条河的源头，这话不假；但他矢口否认我父亲曾丢下他独自前行，还把那条河说成远在真正那条河数千英里之外的另一条河。他说，约莫两个星期之后，他便和我父亲一同折返了，因为后者那时已不堪再行。讲到这里，他便耸一耸肩，神色诡秘，这样一来，「酒精中毒」四个字不吐自明，比直说出来还有效。因为一个人的舌头，往往就长在他的肩膀上。
+这些诽谤即便并非乔博克所首创，散播它们并使人信服的也大半是他。他在英国一住数年，孜孜不倦地做一切能贬损我父亲的事。这个狡黠的家伙巴结上了我们几家领风的宗教团体，尤其是其中更热中福音派的那几家。他的虔诚尽可存疑，他的肤色却无可置疑；而在那些年头，一位有色人种的皈依者，是埃克塞特大厅（Exeter Hall）里诸公所抵挡不住的。乔博克看得分明，他与我父亲势不两立，便宣称我那可怜的父亲所讲的经历几乎全属虚妄。他说，他和我父亲曾一同探察书中所写的那条河的源头，这话不假；但他矢口否认我父亲曾丢下他独自前行，还把那条河说成远在真正那条河数千英里之外的另一条河。他说，约莫两个星期之后，他便和我父亲一同折返了，因为后者那时已不堪再行。讲到这里，他便耸一耸肩，神色诡秘，这样一来，「酒精中毒」四个字不吐自明，比直说出来还有效。因为一个人的舌头，往往就长在他的肩膀上。
 
 ===Original===
 Readers of my father’s book will remember that Chowbok had given a very different version when he had returned to his employer’s station; but Time and Distance afford cover under which falsehood can often do truth to death securely.
@@ -48,13 +48,13 @@ I never understood why my father did not bring my mother forward to confirm his 
 “If a man goes far afield for a wife, he will be deceived﻿—or means deceiving.” The proverb is as true for women as for men, and my mother was never quite happy in her new surroundings. Wilfully deceived she assuredly was not, but she could not accustom herself to English modes of thought; indeed she never even nearly mastered our language; my father always talked with her in Erewhonian, and so did I, for as a child she had taught me to do so, and I was as fluent with her language as with my father’s. In this respect she often told me I could pass myself off anywhere in Erewhon as a native; I shared also her personal appearance, for though not wholly unlike my father, I had taken more closely after my mother. In mind, if I may venture to say so, I believe I was more like my father.
 
 ===Chinese===
-读过家父之书的读者当会记得，乔博克回到他雇主的牧场时，讲的可是截然不同的另一套；然而时间和距离提供了掩体，谎言大可躲在其后，从容不迫地把真理置于死地。
+读过我父亲之书的读者当会记得，乔博克回到他雇主的牧场时，讲的可是截然不同的另一套；然而时间和距离提供了掩体，谎言大可躲在其后，从容不迫地把真理置于死地。
 
 我一直不明白，我父亲为什么不把我母亲请出来印证他的说法。在我年纪尚小、一无所知的时候，他也许这样做过。但人们既已拿定主意，便再容不得什么证据；何况我母亲天性羞怯，深居简出。意大利人有言：——
 
-> “Chi lontano va ammogliare
+> 「Chi lontano va ammogliare
 
- Sarà ingannato, o vorrà ingannare.”
+ Sarà ingannato, o vorrà ingannare.」
 
 「谁若远走他乡去娶妻，他不是受骗，便是存心骗人。」这条谚语用于女人同用于男人一样灵验；而我母亲在自己的新环境里，就从来不曾真正快活过。说她是有意受骗，那断然不是；可她怎么也习惯不了英国的思维方式；说实话，我们的语言她连近似精通都谈不上。父亲同她交谈始终用埃瑞洪语，我也是；因为孩提时候，是她教会我这样说的，她的话我讲得同我父亲的母语一样流利。她常说，单凭这一点，我在埃瑞洪随便哪里都能冒充本地人。我的容貌也承袭了她：虽说我同父亲并非毫无相像之处，我却是更像母亲的那一个。至于心性——容我斗胆一言——我相信自己更像父亲。
 
@@ -82,7 +82,7 @@ My father could never divest himself of the feeling that he had wrecked her life
 ===Chinese===
 幸好，替我们把消息传来的那位律师，是个操守极好的人，又极明白事理、心地仁厚。他名叫阿尔弗雷德·埃默里·凯西（Mr. Alfred Emery Cathie），事务所设在伦敦 EC 区克利福德律师学院（Clifford's Inn）15 号，我父亲便把自己毫无保留地托付给了他。我随即被送进一所一流的学校；父亲从前在我身上下过那么多功夫，以致我编入的年级，比按年龄所能指望的还高了一级。他教我的那套法子，使我从不觉得读书可厌，因此书本我抓得还算牢，同时也不曾荒废游戏——那是健康教育中顶要紧的一环。无论对师长还是对同学，我都处处顺遂；尽管如此，人们还是断言我天生神经过敏、富于想象，校医还不止一次劝告校长，不要把我催逼得太急——为这一点，我至今自认欠着他一份情。
 
-1890 年初，我正从牛津回家——我是前一年入学注册的——母亲去世了；与其说是害了什么实打实的病症，不如说是死于一种实际上乃是乡愁的毛病——*maladie du pays*。她始终自觉是个流放之人；在父亲长年同厄运搏斗的日子里，她支撑得极其出色；可家境一旦宽裕、她本人无须再勉力操劳，她反倒渐渐垮了。
+1890 年初，我正从牛津回家——我是前一年入学注册的——母亲去世了；与其说是害了什么实打实的病症，不如说是死于一种实际上乃是乡愁（*maladie du pays*）的毛病。她始终自觉是个流放之人；在父亲长年同厄运搏斗的日子里，她支撑得极其出色；可家境一旦宽裕、她本人无须再勉力操劳，她反倒渐渐垮了。
 
 我父亲永远摆脱不掉一种感觉：是他劝母亲把她的命运同他自己的拴在一起，才毁了她的这一生。说他失去她之后才痛悔交加，犹嫌不足；几乎从成婚的头一年起，他便受着这种痛悔的煎熬；她一去世，他更被自认亏待了她的那桩罪过缠住不放——依我看，这实在冤枉——因为那既不是他的错，也不是她的错——那是阿忒（Atè）。
 
@@ -112,7 +112,7 @@ We were also surprised at his wanting so much money, for he had taken a hundred 
 
 他离家后的头两个月，我屡屡收到他的信；使我不解的是，他竟在去程不止一处停靠之地，盘桓了七日乃至十日。11 月 26 日，他从将启程赴埃瑞洪的那个港口来信，健康与兴致似乎都好；1891 年 12 月 27 日，他却来电报，要人把一百英镑电汇到同一港口给他。这叫凯西先生和我都犯了琢磨：11 月 26 日至 12 月 27 日之间，似乎太短，容不得他去一趟埃瑞洪再回来；何况电文里还添了「即归」两个字，我们倒宁可指望，他已打消了去那边的念头。
 
-他要这么多钱，也叫我们吃惊：因为他带了一百英镑金币——不知出于什么怪念头——收在一只小小的银质首饰盒里，那盒子是他去世前不久送给我母亲的。他还带了价值一百英镑的天然金块，打算到埃瑞洪变卖，好让自己到达之后手头有钱。
+他要这么多钱，也叫我们吃惊：因为他带了一百英镑金币——不知出于什么怪念头——收在一只小小的银质首饰盒里，那盒子是我母亲去世前不久他送给她的。他还带了价值一百英镑的天然金块，打算到埃瑞洪变卖，好让自己到达之后手头有钱。
 
 ===Original===
 I should explain that these nuggets would be worth in Erewhon fully ten times as much as they would in Europe, owing to the great scarcity of gold in that country. The Erewhonian coinage is entirely silver﻿—which is abundant, and worth much what it is in England﻿—or copper, which is also plentiful; but what we should call five pounds’ worth of silver money would not buy more than one of our half-sovereigns in gold.
@@ -185,8 +185,6 @@ His death robbed me of one who had been a very kind and upright elder brother ra
 他把要说的话倾吐净尽之后，心里似乎松快了些；可是不出一个月，他便完全瘫痪了。虽说他还捱到 6 月初，却难得对周围发生的事，有哪怕蒙眬的知觉。
 
 他的死，使我失去的与其说是一位父亲，不如说是一位仁厚正直的兄长；而他的影响至今仍在我身上存留、活着、起作用——我相信是叫我向好——其力之强，竟使我毫不犹豫地抄下他在费尔米德（Fairmead）音乐银行（Musical Bank）里见到的那段碑文¹，把它铭刻在他希望唯一用来标记自己坟墓的那座极简朴的纪念碑上。
-
----
 
 ===Original===
 The foregoing was written in the summer of 1891; what I now add should be dated December 3, 1900. If, in the course of my work, I have misrepresented my father, as I fear I may have sometimes done, I would ask my readers to remember that no man can tell another’s story without some involuntary misrepresentation both of facts and characters. They will, of course, see that *Erewhon Revisited* is written by one who has far less literary skill than the author of *Erewhon*; but again I would ask indulgence on the score of youth, and the fact that this is my first book. It was written nearly ten years ago, i.e. in the months from March to August 1891, but for reasons already given it could not then be made public. I have now received permission, and therefore publish the following chapters, exactly, or very nearly exactly, as they were left when I had finished editing my father’s diaries, and the notes I took down from his own mouth﻿—with the exception, of course, of these last few lines, hurriedly written as I am on the point of leaving England, of the additions I made in 1892, on returning from my own three hours’ stay in Erewhon, and of the Postscript.

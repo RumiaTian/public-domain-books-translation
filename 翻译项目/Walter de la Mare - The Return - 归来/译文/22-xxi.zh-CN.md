@@ -10,13 +10,14 @@ They wandered on a little way, and came back and listened to the first few birds
 They talked, and were silent, and talked again without question, or sadness, or regret, or reproach; she mocking even at themselves, mocking at this “change”﻿—“Why, and yet without it, would you ever even have dreamed once a poor fool of a Frenchman went to his restless grave for me﻿—for me? Need we understand? Were we told to pry? Who made us human must be human too. Why must we take such care, and make such a fret﻿—this soul? I know it, I know it; it is all we have﻿—‘to save,’ they say, poor creatures. No, never to *spend*, and so they daren’t for a solitary instant lift it on the finger from its cage. Well, we have; and now, soon, back it must go, back it must go, and try its best to whistle the day out. And yet, do you know, perhaps the very freedom does a little shake its﻿—its monotony. It’s true, you see, they have lived a long time; these Worldly Wisefolk; they were wise before they were swaddled.﻿ ﻿…
 
 ===Chinese===
+
 她走进日光里，两人一同穿过那道小栅门。她走得很快，一路无言，过了桥，经过一座小小的村舍，蜀葵在低矮的燧石墙头倾侧着，行将谢尽。绕过一片麦茬地，她循一条陡陡爬上坡去的小径进了树林。渐渐地，他们来到一处幽谷——二十年前的伐木人曾在此伐倒树木，在参天老树的环抱中间，留下一洼青绿的幼林。
 
 「好了，」她向他伸出手去，说道，「这下只剩我们两个了。不过六个钟头上下——太阳就会到那儿，」她指向西边的树梢，「那时你就得走了；一去不返，一去不返——你走你的路，我走我的。多么缠结的一团乱麻——我们这条命就是一团乱麻。我何曾梦想到，你和我，竟会有这样说话的一天？不过一个钟头的朋友。往后你会怎么想我？要紧么？别说话。什么也别说——可怜的脸，可怜的手。哪怕有个什么可以仰望——可以祈告的也好！」她俯在他的手上，把它按向自己的胸口。「我们一同见识过怎样的天地啊，你和我。然后——又是一场别离。」
 
 他们又信步走了一小程，又折回来，听最早几只鸟儿飞上高枝去歌唱——正午已过，正是它们开嗓的时辰。
 
-他们说了话，又沉默，再说起话来，没有质问，没有悲伤，没有悔恨，也没有责难；她甚至嘲弄他们自己，嘲弄这场「变化」——「可不是么，可若没有它，你可曾梦见过，曾有一个可怜的傻法国人，为了我——为了我——躺进他那不得安息的坟墓？我们非要懂得么？有谁吩咐我们去窥探了？那造我们为人的，自己必定也有人性。为什么对这个灵魂，我们还要如此小心，这样焦灼操心？我知道的，我知道的；它是我们仅有的一切——『拯救』它，他们说，那些可怜的生灵。不，从来不肯*花费*它，于是连一霎时也不敢把它从笼里托上指头。好了，我们托出来了；而现在，很快，它就得回去，回去，尽力把这一天的歌唱完。可是你知道吗，也许恰恰是这份自由，多少摇动了它的——它的单调。真的，你瞧；他们活得久了，这些尘世智者；还没裹上襁褓，他们就已经聪明了。……
+他们说了话，又沉默，再说起话来，没有质问，没有悲伤，没有悔恨，也没有责难；她甚至嘲弄他们自己，嘲弄这场「变化」——「可不是么，可若没有它，你可曾梦见过，曾有一个可怜的傻法国人，为了我——为了我——躺进他那不得安息的坟墓？我们非要懂得么？有谁吩咐我们去窥探了？那造我们为人的，自己必定也有人性。为什么对这个灵魂，我们还要如此小心，这样焦灼操心？我知道的，我知道的；它是我们仅有的一切——『拯救』它，他们说，那些可怜的生灵。不，从来不肯*花费*它，于是连一霎时也不敢把它从笼里托上指头。好了，我们托出来了；而现在，很快，它就得回去，回去，尽力把这一天的歌唱完。可是你知道吗，也许恰恰是这份自由，多少摇动了它的——它的单调。真的，你瞧；他们活得久了，这些尘世智者；还没裹上襁褓，他们就已经聪明了……
 
 ===Original===
 “There, and you are hungry?” she asked him, laughing in his eyes. “Of course, of course you are﻿—scarcely a mouthful since that first still wonderful supper. And you haven’t slept a wink, except like a tired-out child after its first party, on that old garden chair. I sat and watched, and yes, almost hoped you’d never wake in case﻿—in case. Come along, see, down there. I can’t go home just yet. There’s a little old inn﻿—we’ll go and sit down there﻿—as if we were really trying to be romantic! I know the woman quite well; we can talk there﻿—just the day out.”
@@ -48,6 +49,7 @@ She rose and stood with her hand pressed over her mouth, watching him.
 “I can’t answer you. I can’t reason. Only, still, I do know, talk, put off, forget as I may, must is must. Right and wrong, who knows what *they* mean, except that one’s to be done and one’s to be forsworn; or﻿—forgive, my friend, the truest thing I ever said﻿—or else we lose the savour of both. Oh, then, and I know, too, you’d weary of me. I know you, Monsieur Nicholas, better than you can ever know yourself, though you *have* risen from your grave. You follow a dream, no voice or face or flesh and blood; and not to do what the one old raven within you cries you *must*, would be in time to hate the very sound of my footsteps. You shall go back, poor turncoat, and face the clearness, the utterly more difficult, bald, and heartless clearness, as together we faced the dark. Life is a little while. And though I have no words to tell what always are and must be foolish reasons because they are not reasons at all but ghosts of memory, I know in my heart that to face the worst is your only hope of peace. Should I have staked so much on your finding that, and now throw up the game? Don’t let us talk any more. I’ll walk half the way, perhaps. Perhaps I will walk *all* the way. I think my brother guesses﻿—at least *my* madness. I’ve talked and talked him nearly past his patience. And then, when you are quite safely, oh yes, quite safely and soundly gone, then I shall go away for a little, so that we can’t even hear each other speak, except in dreams. Life!﻿—well, I always thought it was much too plain a tale to have as dull an ending. And with us the powers beyond have played a newer trick, that’s all. Another hour, and we will go. Till then there’s just the solitary walk home and only the dull old haunted house that hoards as many ghosts as we ourselves to watch our coming.”
 
 ===Chinese===
+
 不一会儿，一个孩子从客栈的门廊走进花园，抱着一只破旧了的娃娃站在那里，悄悄望了他们好一会儿。可当格里泽尔微笑着想哄她过来时，她却放声大笑，跑回屋里去了。
 
 罗福德呻吟一声，在椅子里俯身向前。「你瞧，」他说，「全世界都在嘲弄我。你说『今天傍晚』；非得这样么，一定要是今天傍晚么？你要是知道他们把我逼到了哪一步才好。你要是知道我们到头来会仅仅因为说出、因为听进而彼此憎恶，才好。这整个儿事情已经磨钝了、变味了。谁要一个换生儿？谁要一只涂了彩的鸟？谁不厌恶皈依了的人？——而我已皈依了萨巴蒂耶的上帝。若不是这样，此刻我们还能坐在这里说这些话么？我不能，我不能回去。」
@@ -56,7 +58,7 @@ She rose and stood with her hand pressed over her mouth, watching him.
 
 「你还不肯明白么？」他接着说。「我是一个被放逐的人——一个当场就被拿住的罪人，带着肉身来领受一场丑恶而又公义的审判。我听见自己说着这一切；然而，格里泽尔，我确实、确实爱着你，倾尽我此生那点沉闷里最好的东西。现在不成，那就将来；我甚至不求什么新的。我能够，我也愿意从头开始。上帝知道，我的脸孔本来就已经变得够多了。就把我当作你那个可怜的、游荡的幽灵吧；我可以多么轻易地躲起来——躲进你的记忆里；只是等着，等着你。假以时日，连这场狂乱而无谓的疯癫也会褪去。那时我就能回来。容我试一试么？」
 
-「我回答不了你。我也讲不出道理。只是，任凭我怎样谈说、拖延、遗忘，我依然知道：必须就是必须。对与错，谁知道*它们*究竟是什么意思，只知道一件该做、一件该弃绝；不然——原谅我，我的朋友，这是我说过的最真的一句话——不然，两者的滋味我们便都失去了。哦，还有，我也知道，你会厌倦我的。我了解你，尼古拉先生，比你自己永远所能了解的还深，尽管你*确实*从坟墓里起来过。你追随的是一个梦，不是什么嗓音、脸孔或血肉之躯；而不去做你心里那只老乌鸦声声催着*必须*的事，到头来，你会连我脚步的声响都憎恨。你得回去，可怜的变节者，去面对那清明——那无比更难的、光秃秃、无情的清明，就像我们曾一同面对黑暗。生命是短短的一晌。虽然我没有言语能说清那些永远是、也必定是愚蠢的理由——因为它们根本不是理由，只是记忆的幽灵——但我心里知道，直面最坏的处境，是你得到安宁的唯一希望。我既已为你寻得它而押下这么大的注，如今难道要中途弃局不成？咱们别再说了。我会送你半程，也许。也许我会送*一整*程。我想我哥哥猜到了几分——至少猜到了*我的*疯狂。我说啊说啊，说得他几乎耐不住了。然后，等你安安稳稳地——哦是的，安安稳稳、完完全全地走了——我就出门避些时日，好教我们连彼此说话的声音都听不见，除非在梦里。生命！——唔，我一向觉得，它是个太素净的故事，不该配有这么沉闷的结局。而冥冥中的那些力量，拿我们耍了一个新鲜些的把戏，如此而已。再过一个钟头，我们就动身。在那之前，有的只是孤身走回的家路，只有那座沉闷的、闹鬼的老宅——它囤着的鬼魂和我们自己心里囤着的一样多——等着看我们回去。」
+「我回答不了你。我也讲不出道理。只是，任凭我怎样谈说、拖延、遗忘，我依然知道：必须就是必须。对与错，谁知道*它们*究竟是什么意思，只知道一件该做、一件该弃绝；不然——原谅我，我的朋友，这是我说过的最真的一句话——不然，两者的滋味我们便都失去了。哦，还有，我也知道，你会厌倦我的。我了解你，尼古拉斯先生，比你自己永远所能了解的还深，尽管你*确实*从坟墓里起来过。你追随的是一个梦，不是什么嗓音、脸孔或血肉之躯；而不去做你心里那只老乌鸦声声催着*必须*的事，到头来，你会连我脚步的声响都憎恨。你得回去，可怜的变节者，去面对那清明——那无比更难的、光秃秃、无情的清明，就像我们曾一同面对黑暗。生命是短短的一晌。虽然我没有言语能说清那些永远是、也必定是愚蠢的理由——因为它们根本不是理由，只是记忆的幽灵——但我心里知道，直面最坏的处境，是你得到安宁的唯一希望。我既已为你寻得它而押下这么大的注，如今难道要中途弃局不成？咱们别再说了。我会送你半程，也许。也许我会送*一整*程。我想我哥哥猜到了几分——至少猜到了*我的*疯狂。我说啊说啊，说得他几乎耐不住了。然后，等你安安稳稳地——哦是的，安安稳稳、完完全全地走了——我就出门避些时日，好教我们连彼此说话的声音都听不见，除非在梦里。生命！——唔，我一向觉得，它是个太素净的故事，不该配有这么沉闷的结局。而冥冥中的那些力量，拿我们耍了一个新鲜些的把戏，如此而已。再过一个钟头，我们就动身。在那之前，有的只是孤身走回的家路，只有那座沉闷的、闹鬼的老宅——它囤着的鬼魂和我们自己心里囤着的一样多——等着看我们回去。」
 
 ===Original===
 Evening began to shine between the trees; they seemed to stand aflame, with a melancholy rapture in their uplifted boughs above their fading coats. The fields of the garnered harvest shone with a golden stillness, awhir with shimmering flocks of starlings. And the old birds that had sung in the spring sang now amid the same leaves, grown older too to give them harbourage.
@@ -92,13 +94,14 @@ Herbert rose and paced slowly across to the window. “The longer I live, Lawfor
 “Well,” said Lawford, as if with an almost hopeless effort to turn thought into such primitive speech, “that’s where we stand, then.” He got up suddenly like a man awakened in the midst of unforeseen danger, “Where is your sister?” he cried, looking into the shadow. And as if in actual answer to his entreaty, they heard the clinking of the cups on the little, old, green lacquer tray she was at that moment carrying into the room. She sat down on the window seat and put the tray down beside her. “It will be before dark even now,” she said, glancing out at the faintly burning skies.
 
 ===Chinese===
-赫伯特缓缓转过身来。「我不大明白为什么是『道别』，罗福德。而且——坦白说，没有什么要解释的。我们选择过一种非常僻远的生活，」他接着说，像是顺着一串思绪想下去。……「实情是，人若想真活一活——我是说，活自己的命——就没有工夫结交许多朋友。至于目不转睛盯牢你邻人的尾巴、跟着它一路下到『乌有之乡』去——在我看来，那正是催眠术里最致命的一种。人只管走自己的路，尽力把心里的伪善涤除干净——这多半也会把一些顶好的东西随垃圾一道扫出去。这个险总得冒。而结果就是，说这话未免莽撞，可我不认为——我不认为我会把一枚格罗特的心思，放在任何一种同我自己的意见一样属人的意见上，无论好坏。我妹妹做一个女人，比我做一个男人要强上一百万倍。那么，我还可能有什么可说的呢？」他带着一丝不安的微笑转过身来。「为什么就非得道别呢？」
+
+赫伯特缓缓转过身来。「我不大明白为什么是『道别』，罗福德。而且——坦白说，没有什么要解释的。我们选择过一种非常僻远的生活，」他接着说，像是顺着一串思绪想下去……「实情是，人若想真活一活——我是说，活自己的命——就没有工夫结交许多朋友。至于目不转睛盯牢你邻人的尾巴、跟着它一路下到『乌有之乡』去——在我看来，那正是催眠术里最致命的一种。人只管走自己的路，尽力把心里的伪善涤除干净——这多半也会把一些顶好的东西随垃圾一道扫出去。这个险总得冒。而结果就是，说这话未免莽撞，可我不认为——我不认为我会把一枚格罗特的心思，放在任何一种同我自己的意见一样属人的意见上，无论好坏。我妹妹做一个女人，比我做一个男人要强上一百万倍。那么，我还可能有什么可说的呢？」他带着一丝不安的微笑转过身来。「为什么就非得道别呢？」
 
 罗福德不由自主地朝那扇门瞥了一眼，门在阴影里幽幽地半开着。「好吧，」他说，「我们谈过了，我们认为必定如此——直到，至少，」他淡淡一笑，「我能像你跟我说起过的你那位老幽灵一样，悄没声地回来；那样的话，要等的时日也许就不算太久了。」
 
 两人的视线在这间静悄悄、侧耳倾听的房间里一触即分。「我越想，」罗福德缓缓往下说，「越不明白落到我身上这一切那狂乱的无谓。直到我走下去——如你所说，一个『天赐的小玛菲特小姐』——那场不可思议的闹剧当真演成了，我还算快活，还算满足于跳我那小小的木偶舞，等耍戏的人把我重新放回他的匣子里去。而现在——喏，我在这里了。整件事情已经过去，几乎没有留下一丝来过的痕迹。我在这里，尽可由我的朋友们赌咒作保；然而，赫伯特，恕我拿这些自己的事来搅扰你，没有一个信念、一个念头、一桩欲望不是换了样的。我希望你把这一切记住。这当然不是道歉的一星半影，仅仅是事实而已。」
 
-赫伯特站起身，缓缓踱到窗前。「我活得越久，罗福德，就越要诅咒言语这无用的禀赋。瞧我，想要告诉你、想要坦然说出的东西——倘若心灵能直接向心灵呼告，那不过像一阵风穿过一树的叶子，只消一声——一声浩大的沙沙作响；可我若想把它放进词句里——唉，天亮时我们还得在这儿摸索呢。……」他转过身来，脸上挂着一种古怪的苦笑。「这是个喑哑的世界：可我们就是如此。总有一天，你会再来的。」
+赫伯特站起身，缓缓踱到窗前。「我活得越久，罗福德，就越要诅咒言语这无用的禀赋。瞧我，想要告诉你、想要坦然说出的东西——倘若心灵能直接向心灵呼告，那不过像一阵风穿过一树的叶子，只消一声——一声浩大的沙沙作响；可我若想把它放进词句里——唉，天亮时我们还得在这儿摸索呢……」他转过身来，脸上挂着一种古怪的苦笑。「这是个喑哑的世界：可我们就是如此。总有一天，你会再来的。」
 
 「好吧，」罗福德说，仿佛怀着近乎无望的努力，要把思想转换成这般原始的言语，「那么，我们的境地就是如此了。」他突然站起身，像一个在猝不及防的危险当中惊醒过来的人。「你妹妹在哪儿？」他喊道，眼睛望进阴影里。而仿佛真的应答他的祈求似的，他们听见杯盏在一张小小的旧绿漆托盘上叮当碰响——她这时正把它端进房来。她在窗座上坐下，把托盘搁在手边。「就是这会儿动身，也还赶在天黑以前，」她说，朝外面微微燃烧的天空望了一眼。
 

@@ -33,7 +33,7 @@ Zora was troubled when the child came. She knew the suspicious temper of the tow
 
 ===Chinese===
 他决心不让这种恶感闹得太过，因此当一个小女孩出了尤其凄惨的事故时，他表现出超过往常的关切，主动提出要照料她。那位年轻的新医生推荐了佐拉的小医院，说那是附近唯一能让这孩子有康复机会的地方。
-『把她送过去，』泰勒当即吩咐。
+「把她送过去，」泰勒当即吩咐。
 孩子送来时，佐拉心里不安。她深知镇上白人多疑的脾气。就在第二天，泰勒又送来了第二个病例，一个早先受了伤、却迟迟不见好的孩子。
 
 ===Original===
@@ -50,7 +50,7 @@ Zora came quickly to the school and asked for Alwyn. He was in the barn and she 
 ===Chinese===
 灾难来得突然。警长骑马经过，皱着眉、正搜捕哪个可怜的黑人逃奴，这时他看见黑人学校里有白人孩子，还有他认得是厂工的白人女子在旁观看。他气得脸发黑；一转身，纵马奔回镇上。几小时后，那位年轻医生匆匆乘马车赶来，把那几个女子和孩子接回镇上。他低声对佐拉说了句什么，皱着眉，驾车走了。
 佐拉快步赶到学校，找阿尔文。他在谷仓里，她急忙赶过去。
-『布莱斯，』她平静地说，『有消息说，图姆斯维尔的暴民今夜要来烧学校。』
+「布莱斯，」她平静地说，「有消息说，图姆斯维尔的暴民今夜要来烧学校。」
 
 ===Original===
 Bles stood motionless.
@@ -63,12 +63,12 @@ A moment they regarded each other. She saw the love in his eyes, and he saw risi
 
 ===Chinese===
 布莱斯一动不动地站着。
-『我一直担心这个。警长这些日子一直在煽动镇上最坏的那拨人，而今晚厂里发工钱。』
-『那么，』她平静地说，『我们得做准备。』
+「我一直担心这个。警长这些日子一直在煽动镇上最坏的那拨人，而今晚厂里发工钱。」
+「那么，」她平静地说，「我们得做准备。」
 他看着她，满脸敬佩的光彩。
-『你这奇女子！』他轻声叫。
+「你这奇女子！」他轻声叫。
 他们对视了片刻。她看见他眼里的爱，而他看见她眼里升起某种东西，令他的心猛跳了一下。但她很快转过身。
-『你得赶快，布莱斯；人命关天。』转眼间，他便策马冲出谷仓，骑的是那匹黑马母马。
+「你得赶快，布莱斯；人命关天。」转眼间，他便策马冲出谷仓，骑的是那匹黑母马。
 
 ===Original===
 Along the pike he flew and up the plantation roads. Across broad fields and back again, over to the Barton pike and along the swamp. At every cabin he whispered a word, and left behind him grey faces and whispering children.
@@ -84,7 +84,7 @@ He threw back his head and clenched his hands. His soul groaned within him. “H
 
 ===Chinese===
 阿尔文在外面站了一会儿，回头望去。世界一片宁静。他听得见鸟的啼鸣、微风在投下阴影的橡树间的呜咽。天空闪着一种暗淡的、发紫的蓝，暮色的寂静笼罩万物，仿佛上帝并不在乎。
-他仰起头，攥紧双拳。他的灵魂在体内呻吟。『天父，人可曾有过被置于这般境地的吗？』战斗？老天！要是能战斗就好了！要是能放开那些原始的激情就好了——它们正在那边那些被困的、绝望的黑人眼中跳跃、聚拢、燃烧。
+他仰起头，攥紧双拳。他的灵魂在体内呻吟。「天父，人可曾有过被置于这般境地的吗？」战斗？老天！要是能战斗就好了！要是能放开那些原始的激情就好了——它们正在那边那些被困的、绝望的黑人眼中跳跃、聚拢、燃烧。
 
 ===Original===
 But his hands were tied﻿—manacled. One desperate struggle, a whirl of blood, and the whole world would rise to crush him and his people. The white operator in yonder town had but to flash the news, “Negroes killing whites,” to bring all the country, all the State, all the nation, to red vengeance. It mattered not what the provocation, what the desperate cause.
@@ -93,10 +93,10 @@ The door suddenly opened behind him and he wheeled around.
 “Bles,” she answered softly, and they went silently in to their people.
 
 ===Chinese===
-可他的手是被缚住的——上了镣铐。一次拼死的挣扎、一片血的旋涡，整个世界便会起来碾碎他和他的人。镇上那个白人接线员，只需拍出一则电讯：『黑人在杀白人』，便能引来举国、全州、全国的血色复仇。无论挑衅是什么、无论那绝望的缘由是什么，都无关紧要。
+可他的手是被缚住的——上了镣铐。一次拼死的挣扎、一片血的旋涡，整个世界便会起来碾碎他和他的人。镇上那个白人接线员，只需拍出一则电讯：「黑人在杀白人」，便能引来举国、全州、全国的血色复仇。无论挑衅是什么、无论那绝望的缘由是什么，都无关紧要。
 他身后的门忽然开了，他猛地转身。
-『佐拉！』他低语。
-『布莱斯，』她轻声答，他们默默地走进去，回到他们的人中间。
+「佐拉！」他低语。
+「布莱斯，」她轻声答，他们默默地走进去，回到他们的人中间。
 
 ===Original===
 All at once, from floor to roof, the whole schoolhouse was lighted up, save a dark window here and there. Then someone slipped out into the darkness and soon watch-fire after watch-fire flickered and flamed in the night, and then burned vividly, sending up sparks and black smoke. Thus ringed with flaming silence, the school lay at the edge of the great, black swamp and waited. Owls hooted in the forest. Afar the shriek of the Montgomery train was heard across the night, mingling with the wail of a wakeful babe; and then redoubled silence.
@@ -110,7 +110,7 @@ The men became restless, and Johnson began to edge away toward the lower hall. A
 
 ===Chinese===
 男人们坐立不安，约翰逊开始朝下面的厅挪动，想溜。阿尔文正盯着他，这时一阵隐约的声响随东风传来——一阵低低的、隆隆的嘤嗡。它消逝了，又升起；接着一声远处的枪响，唤醒了回声。
-『他们来了！』他喊。他退到一扇前窗的阴影里，等着。那嘤嗡慢慢地、断断续续地高涨，直到能辨出是叫喊、咒骂和歌唱，夹杂着手枪的砰砰声。远处升起一道火焰，像是一间燃烧的小屋，一阵更狂、更响的嚎叫迎接了它。
+「他们来了！」他喊。他退到一扇前窗的阴影里，等着。那嘤嗡慢慢地、断断续续地高涨，直到能辨出是叫喊、咒骂和歌唱，夹杂着手枪的砰砰声。远处升起一道火焰，像是一间燃烧的小屋，一阵更狂、更响的嚎叫迎接了它。
 
 ===Original===
 Now the tramp of footsteps could be heard, and clearer and thicker the grating and booming of voices, until suddenly, far up the pike, a black moving mass, with glitter and shout, swept into view. They came headlong, guided by pine-torches, which threw their white and haggard faces into wild distortion. Then as bonfire after bonfire met their gaze, they moved slowly and more slowly, and at last sent a volley of bullets at the fires. One bullet flew high and sang through a lighted window. Without a word, Uncle Isaac sank upon the floor and lay still.
@@ -133,14 +133,14 @@ Strained whispers arose.
 ===Chinese===
 随之是沉默、又起的嘤嗡，和高声争执的嗓音。随即那团人群分成两翼，缓缓地包围了那道火篱；起初吵吵嚷嚷、信心十足，随后越走越慢、越走越静、越走越小心，因为那火焰的沉默，开始在他们发热的神经上起了作用。
 紧绷的低语升起。
-『当心！』
-『上啊，妈的！』
-『那堆火边上有人。』
-『不，没有。』
-『瞧那灌木丛在动。』
+「当心！」
+「上啊，妈的！」
+「那堆火边上有人。」
+「不，没有。」
+「瞧那灌木丛在动。」
 *砰！砰！砰！*
-『谁？』
-『是我。』
+「谁？」
+「是我。」
 
 ===Original===
 “Let’s rush through and fire the house.”
@@ -152,12 +152,12 @@ Strained whispers arose.
 Stealthy steps were approaching, a glint of steel flashed behind the fire lights. Each band mistook the other for the armed Negroes, and the leaders yelled in vain; human power can not stay the dashing torrent of fear-inspired human panic.
 
 ===Chinese===
-『咱们冲过去，把房子点了。』
-『把一帮黑鬼留在后头，把你们的灯都打灭？我才不干。』
-『你他妈打算怎么办？』
-『我还不知道。』
-『我恨不得看见个黑鬼。』
-『*听！*』
+「咱们冲过去，把房子点了。」
+「把一帮黑鬼留在后头，把你们的灯都打灭？我才不干。」
+「你他妈打算怎么办？」
+「我还不知道。」
+「我恨不得看见个黑鬼。」
+「*听！*」
 蹑手蹑脚的脚步正在逼近，一道钢铁的闪光在火光后一闪。每一伙人都把对方误作武装的黑人，头目们徒劳地喊叫；人力挡不住那股由恐惧激起的人潮洪流。
 
 ===Original===
@@ -169,9 +169,9 @@ But Rob tossed his head belligerently.
 
 ===Chinese===
 暴民转身逃跑，直到撞上大路，分成两团混乱汹涌的人潮。随即在一阵急促的狂乱中，枪弹横飞；三个人扬起手、软绵绵地栽进尘土里，而主力人群狼狈不堪地朝镇上逃去。
-天蒙蒙亮时，男人们从一夜守夜的紧张里松弛下来，阿尔文简短地劝他们：『把枪藏起来。』
-『凭什么？』罗布叫嚣。『我没权有杆枪吗？』
-『有，你有权，罗布；可别犯傻——藏起来。这事没完。』
+天蒙蒙亮时，男人们从一夜守夜的紧张里松弛下来，阿尔文简短地劝他们：「把枪藏起来。」
+「凭什么？」罗布叫嚣。「我没权有杆枪吗？」
+「有，你有权，罗布；可别犯傻——藏起来。这事没完。」
 可罗布好斗地把头一甩。
 
 ===Original===
@@ -180,7 +180,7 @@ In town, rumor spread like wildfire. A body of peaceful whites passing through t
 
 ===Chinese===
 在镇上，谣言像野火一样传开。一队和平的白人经过黑人定居点时，遭到埋伏开枪袭击，死了六个——不，死了三个——不，死了一个、重伤两个。
-『这事不能就这么算了，』警长科尔顿喊；『这些黑鬼得有个教训。』第二天早上九点前，昨夜那伙暴民里整整一半成年汉子，如今宣誓成了副警长，随他一同去搜查定居点。他们傲慢地踏过校园，却找不到半点证据，直到他们来到罗布的小屋，找到了他的枪。他们把他的手反绑在身后，押往镇上。
+「这事不能就这么算了，」警长科尔顿喊；「这些黑鬼得有个教训。」第二天早上九点前，昨夜那伙暴民里整整一半成年汉子，如今宣誓成了副警长，随他一同去搜查定居点。他们傲慢地踏过校园，却找不到半点证据，直到他们来到罗布的小屋，找到了他的枪。他们把他的手反绑在身后，押往镇上。
 
 ===Original===
 But before the mob arrived the night before, Johnson feeling that his safety lay in informing the white folks, had crawled with his gun into the swamp. In the morning he peered out as the cavalcade approached, and not knowing what had happened, he recognized Colton, the sheriff, and signalled to him cautiously. In a moment a dozen men were on him, and he appealed and explained in vain﻿—the gun was damning evidence. The voices of Rob’s wife and children could be heard behind the two men as they were hurried along at a dog trot.
@@ -188,7 +188,7 @@ The town poured out to greet them﻿—“The murderers! the murderers! Kill the
 
 ===Chinese===
 可就在昨夜暴民到达之前，约翰逊觉得自己的安全在于向白人告密，便带着枪爬进了沼泽。早上，他见那一行人马走近，便探出头来张望，不知出了什么事，认出了警长科尔顿，便小心地向他打了个暗号。转眼间，十几个人就扑到他身上，他百般求告、百般解释也无用——那杆枪就是铁证。两人被押着小跑赶路时，背后听得见罗布妻儿的哭喊声。
-全镇人都涌出来迎他们——『杀人犯！杀人犯！杀了这些黑鬼！』他们一拥而上。警长转身，消失在后头。腾起一大团尘土，一声喊叫，一阵疯狂的拉扯，男人和男孩们苍白愤怒的脸一闪一闪，随即消逝。
+全镇人都涌出来迎他们——「杀人犯！杀人犯！杀了这些黑鬼！」他们一拥而上。警长转身，消失在后头。腾起一大团尘土，一声喊叫，一阵疯狂的拉扯，男人和男孩们苍白愤怒的脸一闪一闪，随即消逝。
 
 ===Original===
 A hundred or more shots rang out; then slowly and silently, the mass of women and men were sucked into the streets of the town, leaving but black eddies on the corners to throw backward glances toward the bare, towering pine where swung two red and awful things. The pale boy-face of one, with soft brown eyes glared up sightless to the sun; the dead, leathered bronze of the other was carved in piteous terror.

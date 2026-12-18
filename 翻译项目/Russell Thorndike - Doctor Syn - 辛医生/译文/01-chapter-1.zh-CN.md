@@ -8,7 +8,7 @@ In the days of George III, with Trafalgar still unfought, our coast watchmen swe
 In spite of being perilously open to the dangers of the French coast, Dymchurch was a happy little village in those days—aye, and prosperous, too, for the Squire, Sir Antony Cobtree, though in his younger days a wild and reckless adventurer, a gambler and a duellist, had, of late years, resolved himself into a pattern Kentish squire, generous to the village, and so vastly popular. Equally popular was Doctor Syn, the vicar of Dymchurch: a pious and broad-minded cleric, with as great a taste for good Virginia tobacco and a glass of something hot as for the penning of long sermons which sent everyone to sleep on Sundays. Still, it was clearly his duty to deliver these sermons, for, as I have said, he was a pious man, and although his congregation for the most part went to sleep, they were at great pains not to snore, because to offend the old Doctor would have been a lasting shame.
 
 ===Chinese===
-给对肯特郡（Kent）所知不多的读者交代一句：这座名叫“海墙下的迪姆彻奇”（Dymchurch-under-the-Wall）的渔村，坐落在南部海岸，正处于两座古老的五港同盟城（the Cinque Ports）——罗姆尼（Romney）与海斯（Hythe）——之间。
+给对肯特郡（Kent）所知不多的读者交代一句：这座名叫“海墙下的迪姆彻奇”（Dymchurch-under-the-wall）的渔村，坐落在南部海岸，正处于两座古老的五港同盟城（Cinque ports）——罗姆尼（Romney）与海斯（Hythe）——之间。
 
 时值乔治三世（George III）在位，特拉法尔加（Trafalgar）一役尚未打响，我们的海岸瞭望员正用锐利的望远镜扫视英吉利海峡（the Channel）这道宽阔的湾弧；他们盯防的并非走私贩子（迪姆彻奇这地方实在没什么能招来走私贩——此处海岸线平缓坦荡，从多佛（Dover）悬崖起，绕过邓杰内斯（Dungeness），直到比奇角（Beachy Head），一路敞开无遮），而是法国人的战舰。
 
@@ -40,4 +40,4 @@ And while the vicar entertained his patron at the courthouse, Mr. Mipps in a lik
 
 待到他们浑身连一个音符都不剩时，礼拜仪式便由辛医生收尾，会众则三三两两聚在教堂外向他道晚安。不过，辛医生得先花上几分钟把黑色法袍换成呢料外袍；再说，奉献金要清点入册，还有些教区事务须同司事交代几句；等这一切终于办完，他才走出来，接受全教区的致敬。陪在他身边的总有安东尼爵士——他既是乡绅，又是教堂执事，还是礼拜的常客，家族长椅上那本翻得起了毛边的大部头祈祷书便可为证。这位绅士这里赏一句爽快话，那里点一个和善的头，便径自往议事厅（courthouse）去了。在那里，一顿丰盛的晚饭过后，辛医生便算是把那身“义袍”脱了下来：他叼着长烟斗，装上心爱的烟丝，就着一钵冒着热气的“主教”酒（bishop，一种热香料红酒），把陆上海上的奇闻轶事一桩桩抖搂出来，直逗得那位快活乡绅笑得两肋生疼。别看他身为牧师，讲故事的妙手他可是练得炉火纯青——走的地方远，读的书又多。
 
-而当教区牧师在议事厅款待恩主之时，米普斯先生也在老“船”酒馆（the Ship Inn）紧闭的门后自开一坛。在这里，他那只破陶土烟斗烧得像座着了火的烟囱，鼻尖险象环生，他便会讲起一桩桩惊悚骇人的冒险故事；酒馆老板娘瓦格茨太太（Mrs. Waggetts）对他百般撺掇，因为她早看出这位司事大驾光临能招财进宝。就这样，辛医生手下的这位教区杂务总管凭着想象力大显神通，“船”酒馆的公账便一杯接一杯地请他喝起了免费酒水。这位小个子司事讲故事的劲头之所以愈发高涨，还因为看见众人都对他的话深信不疑，虚荣心得到了极大的满足。一想到自己真把大伙儿吓得毛骨悚然，他便觉出说不出的痛快。他感到一股威风，心里暗自窃笑：瞧他的听众把他的夸大之词当成福音吞下，就跟他自己咽朗姆酒一样容易——因为米普斯爱朗姆酒；他大半辈子在船上当木匠，这口嗜好就是这么落下的。而众人也把他当个见多识广的老行旅敬着：远方异域的种种恐怖，但凡他没见过的——哼，全村人都会乐呵呵地押上自己的假发打赌：那些压根不值得一看。
+而当教区牧师在议事厅款待恩主之时，米普斯先生也在老“船”酒馆（the old Ship Inn）紧闭的门后自开一坛。在这里，他那只破陶土烟斗烧得像座着了火的烟囱，鼻尖险象环生，他便会讲起一桩桩惊悚骇人的冒险故事；酒馆老板娘瓦格茨太太（Mrs. Waggetts）对他百般撺掇，因为她早看出这位司事大驾光临能招财进宝。就这样，辛医生手下的这位教区杂务总管凭着想象力大显神通，“船”酒馆的公账便一杯接一杯地请他喝起了免费酒水。这位小个子司事讲故事的劲头之所以愈发高涨，还因为看见众人都对他的话深信不疑，虚荣心得到了极大的满足。一想到自己真把大伙儿吓得毛骨悚然，他便觉出说不出的痛快。他感到一股威风，心里暗自窃笑：瞧他的听众把他的夸大之词当成福音吞下，就跟他自己咽朗姆酒一样容易——因为米普斯爱朗姆酒；他大半辈子在船上当木匠，这口嗜好就是这么落下的。而众人也把他当个见多识广的老行旅敬着：远方异域的种种恐怖，但凡他没见过的——哼，全村人都会乐呵呵地押上自己的假发打赌：那些压根不值得一看。

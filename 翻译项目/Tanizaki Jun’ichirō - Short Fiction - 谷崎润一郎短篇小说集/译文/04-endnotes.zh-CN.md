@@ -14,13 +14,13 @@
 6. Incorrectness in the manners or conduct of a man in a lower level of culture or intellect, if not ill meant and not pushed too far, is generally taken as a matter of course more or less, and treated as such. Benevolence and understanding have always been regarded by the Japanese as so much of virtue as well as the prerogative of a man in a more favoured position of life. Thus it is seen why the boatman’s manners, above described, coming so openly and frankly from a man who knew no better, were accepted as a well-meant effort to amuse the company at the expense of nobody but himself. ↩︎
 
 ===Chinese===
-1. 「町」（cho）通常译作「街」，用来指称城中一处特定的地段，既包括沿街一线，也常含其四邻一带。 ↩︎
+1. “町”（cho）通常译作“街”，用来指称城中一处特定的地段，既包括沿街一线，也常含其四邻一带。 ↩︎
 
-2. 「阿民殿」（O-Tami-don）是熟人之间称呼人的一种方式。「阿」（O）是敬语词头，往往带着亲昵的口吻；「殿」（don）缀于人名之后，多为做工的、当仆役的人们招呼自己同类时所用。 ↩︎
+2. “阿民殿”（O-Tami-don）是熟人之间称呼人的一种方式。“阿”（O）是敬语词头，往往带着亲昵的口吻；“殿”（don）缀于人名之后，多为做工的、当仆役的人们招呼自己同类时所用。 ↩︎
 
-3. 金币的价值难以确考，因为市面上流通着各个时代铸造的钱币，成色优劣不一。不过，大额金币所谓「两」（ryo），按如今的币制和购买力折算，约当一百日元——至少就本书的用途而言，这个近似值也够准确了。 ↩︎
+3. 金币的价值难以确考，因为市面上流通着各个时代铸造的钱币，成色优劣不一。不过，大额金币所谓“两”（ryo），按如今的币制和购买力折算，约当一百日元——至少就本书的用途而言，这个近似值也够准确了。 ↩︎
 
-4. 「小」（chan）是亲昵称呼人时用的。「艳」（Tsu）之于「阿艳」，正如「新」（Shin）之于「新助」（Shinsuké），都是熟人说话缩短人名的例子。 ↩︎
+4. “小”（chan）是亲昵称呼人时用的。“艳”（Tsu）之于“阿艳”，正如“新”（Shin）之于“新助”（Shinsuké），都是熟人说话缩短人名的例子。 ↩︎
 
 5. 盂兰盆（Bon）节在七月中旬，是为迎接亡魂回归旧日居所而设的节日。流传至今，与其说靠的是普遍的宗教热忱，不如说它成了划分上半年岁事的一个便利节点。一年两回——盂兰盆时节和新年前后——人们互赠礼品，以为节候的问候。届时身份低于自己的人登门造访，受拜的一方照例要赏些或大或小的酒钱以作酬答。 ↩︎
 
@@ -46,11 +46,11 @@
 
 9. 从前艺伎侍坐宾客跟前，不得穿鞋袜，为的是自贬身份，以示对客人恩顾的敬意。不过这习俗，又常被双足纤美的女子看作一种可以卖弄的特权。 ↩︎
 
-10. 「san」缀于人名之后，是较为正式的敬称，也是人们称呼彼此时用得最多的一种。 ↩︎
+10. “样”（san，日常亦译作“哥”“先生”或“大人”）缀于人名之后，是较为正式的敬称，也是人们称呼彼此时用得最多的一种。 ↩︎
 
 11. 十点钟。 ↩︎
 
-12. 文政八年即公元1825年 ↩︎
+12. 文政八年即公元1825年。 ↩︎
 
 ===Original===
 13. Hatamoto, the Shogun’s bodyguards; therefore, the most honoured amongst the samurai under the Shogunate regime. ↩︎
@@ -72,4 +72,4 @@
 
 16. 三味线（samisen，也常读作 shamisen），一种三根弦的乐器。艺伎的音乐侍宴里，它总是担着主奏的角色。 ↩︎
 
-17. 河东节（katobushi）是「江户文明」特有的一种音乐，属于为唱词伴奏的曲调——唱词往往敷演一段戏剧性的情节，或自成首尾的一个故事。 ↩︎
+17. 河东节（katobushi）是“江户文明”特有的一种音乐，属于为唱词伴奏的曲调——唱词往往敷演一段戏剧性的情节，或自成首尾的一个故事。 ↩︎

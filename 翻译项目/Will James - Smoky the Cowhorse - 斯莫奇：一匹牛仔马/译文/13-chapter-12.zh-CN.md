@@ -154,7 +154,7 @@ The first two years he put in as The Cougar and bad horse was the most ferocious
 He wasn’t at all the same horse that’d faced a cowboy some eight years or so past. He hadn’t wanted to fight then, he’d just wanted to get away and be left alone, and he’d only fought the rope that held him; and even though his suspicions and hate of the human had been natural he hadn’t seen anything about that cowboy he wanted to disfigure.
 
 ===Chinese===
-他早不是八年前那匹面对一个牛仔的马了。那时候他不想斗，只想脱身、图个清净，斗的也只是拴住他的那条套索；就算对人的疑心和憎恶出白天性，那位牛仔身上，他也还没瞧出什么叫他一心要毁了的东西。
+他早不是八年前那匹面对一个牛仔的马了。那时候他不想斗，只想脱身、图个清净，斗的也只是拴住他的那条套索；就算对人的疑心和憎恶出自天性，那位牛仔身上，他也还没瞧出什么叫他一心要毁了的东西。
 
 ===Original===
 He’d done a mighty neat job of bucking in the Rocking R corrals and made Clint pay attention to his riding pretty well; but his bucking then, even though it was hard, didn’t compare much with the bucking of The Cougar. He’d just been bucking thru instinct. It was the natural thing for a brainy horse to do, and when he bucked it wasn’t for meanness but just to see if he couldn’t get out from under that rig and man. He’d felt like it didn’t belong up there in the middle of him, and he’d only wanted to make sure that it all could stick.
@@ -203,10 +203,6 @@ Never did The Cougar lay his ears back unless he was sure of his victim. When he
 
 ===Chinese===
 「美洲狮」从不背耳朵，除非猎物十拿九稳。他一背，竞技场里便该有救护车飞驰，看台上白着脸的人们便压着嗓子、用古怪的调门交换言语；这一桩桩攒下来、堆上去，全垫在了「美洲狮」坏马名声的底下。
-
----
-
-			
 
 ===Original===
 A little bit of a freckle faced hombre who’d made the “grand finals” was along the chute one day and “up” to ride The Cougar. He’d come from acrost the border, and thru the first three days of the rodeo had proved himself to be a “ranahan”5 in bronc riding as well as in steer roping.
@@ -309,10 +305,6 @@ For two summers he followed him, in that time, competing with other good riders;
 
 ===Chinese===
 「那马干什么，可都是来真的。」有一回，有人听见他对一个骑手这么说，「老天爷作证，就冲这个，我才咬住他不放。」
-
----
-
-			
 
 ===Original===
 Three more long summers of rodeo work went by, and The Cougar kept on a challenging the world’s best riders. Another spring came, more rodeos was followed and where it was advertised that “The Cougar Will be Present.” The posters went on a telling how in five years’ time no rider had been able to set the horse till the gun was fired, and as the cowboys remarked, “That was one truthful statement.”
@@ -432,7 +424,7 @@ But whatever the folks in the grandstand thought, Smoky had reasons of his own f
 Not once, since that day he’d bogged his head in front of the first grandstand, had a club, nor even a twig, ever been layed on him. For the first couple of years, Smoky had let the heart the halfbreed had transplanted in him, control his actions. The poison of hate in that heart had kept him from noticing or go according to the good treatment he’d been getting; and it was close on to the fifth year before his ears begin to perk up to the show of admiration and respect that was handed him from all around.
 
 ===Chinese===
-打他头一回在看台前垂头发蔫那天起，一根棍子、连一截树枝，都不曾落到过他身上。头两年，烟儿由着混血儿移植进他胸口的那颗心，摆布自己的一举一动。那颗心里恨的毒，蒙得他既瞧不见、也不肯顺着自己一直受着的好待遇走；直到将近第五个年头，他的耳朵才渐渐竖起来，听进四面八方递来的那一份看重与敬意。
+打他头一回在看台前把脑袋往下一扎大跳特跳那天起，一根棍子、连一截树枝，都不曾落到过他身上。头两年，烟儿由着混血儿移植进他胸口的那颗心，摆布自己的一举一动。那颗心里恨的毒，蒙得他既瞧不见、也不肯顺着自己一直受着的好待遇走；直到将近第五个年头，他的耳朵才渐渐竖起来，听进四面八方递来的那一份看重与敬意。
 
 ===Original===
 The name of The Cougar lived on for a spell, but the horse that had been packing that name was fast getting away from having the right to such.﻿—Then the next spring came and with it rodeos begin to be pulled off here and there. Good riders begin following The Cougar again as before, and with the hopes that some day, sometime or other, they’d be able to pull their riggins off that pony’s back and be able to say:
@@ -500,10 +492,6 @@ The gate was opened, and out came a streak of a mouse colored horse with a cowbo
 ===Chinese===
 栏门开了，一道驮着牛仔的鼠灰色影子蹿将出来；「美洲狮」，那大名鼎鼎的劣马，*迈着悠悠的长步大跑*，径直排开场地去了。
 
----
-
-			
-
 ===Original===
 Anywheres, and in any line, very little respect is ever showed for a “has been.” If The Cougar had fought and tore things up as he’d once had, all would of been hunkydory, and the crowd would all been satisfied; but the horse had come to the end of his fighting streak. Not a jump was left in him, for the Smoky heart had growed over and smothered the heart that’d been The Cougar’s. He was a “has been” and only willing to be the plain behaving Smoky again.
 
@@ -514,7 +502,7 @@ Anywheres, and in any line, very little respect is ever showed for a “has been
 The crowd was disappointed, they felt they wasn’t getting their money’s worth, and there was hollers of “Take him away and hook him up on a milk wagon,” or “Sell him for a lady’s saddle horse,” and so on. It was queer, but only natural, to notice that them loud mouth remarks was passed only by the most useless, and of the kind that’s plum helpless whenever away from their home grounds. Others hollered more to kind of show off, but the looks they’d get from the sensible folks around only went to prove that the show off was of just plain *ignorance*.
 
 ===Chinese===
-看客们失望了，觉得这钱花得不值；于是有人喊「牵走，套到送奶车上去」，有人喊「卖给他做太太小姐的鞍马吧」，如此等等。说来也怪，却也不奇怪：那些大嗓门，恰恰出自最没用的一路人——那种人一离了自家地界，就彻底没辙。旁的人喊，多半是为了逞能；可四周明白人递过去的目光恰恰证明：这能逞的，是地道的*无知*。
+看客们失望了，觉得这钱花得不值；于是有人喊「牵走，套到送奶车上去」，有人喊「卖了他做太太小姐的鞍马吧」，如此等等。说来也怪，却也不奇怪：那些大嗓门，恰恰出自最没用的一路人——那种人一离了自家地界，就彻底没辙。旁的人喊，多半是为了逞能；可四周明白人递过去的目光恰恰证明：这能逞的，是地道的*无知*。
 
 ===Original===
 The cowboy rode The Cougar till the other side of the grounds was reached. There he stopped him and climbed off, and hearing the hurrahs from the grandstand, he touched the horse on the neck and says:
@@ -526,7 +514,7 @@ The cowboy rode The Cougar till the other side of the grounds was reached. There
 “Never mind, old horse, you’ve done yours﻿—and I’d liked mighty well if I could of turned you loose amongst that bunch that’s making all that noise up there, and watch ’em scatter﻿—but you’re not fighting any more.”
 
 ===Chinese===
-「别往心里去，老伙计，你的份内事办完了——我倒真巴不得，把你放进上头那帮嚷嚷得最凶的人堆里，瞧他们炸窝四散——可你呀，再也不打架了。」
+「别往心里去，老伙计，你的分内事办完了——我倒真巴不得，把你放进上头那帮嚷嚷得最凶的人堆里，瞧他们炸窝四散——可你呀，再也不打架了。」
 
 ===Original===
 The rodeo was on its last day, the prizes was handed out that night, and the next morning the bucking horses was loaded in the stock cars on the way for some other town where another rodeo was going to be pulled off. In them box cars there was one place where The Cougar had stood while on the road, but this time, and in that same place, was a grey horse who snorted as the train begin to move. The Cougar had been left behind, and from the inside of the stockyards watched the train pull out of sight.

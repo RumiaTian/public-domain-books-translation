@@ -31,10 +31,10 @@ Happy Jack was humming that little song as he rested for a few minutes 'way up i
 I am afraid that Happy Jack was selfish. There were more nuts than he could possibly eat in one winter, and yet he wasn't willing that his cousin, Chatterer the Red Squirrel, should have a single one. Now Chatterer is short-tempered and a great scold. Someone or something had upset him this morning, and he was scolding as fast as his tongue could go, as he came running right towards the tree in which Happy Jack was sitting. Happy Jack sat perfectly still and watched. He didn't move so much as the tip of his big gray tail. Would Chatterer go past and not see that big tree full of nuts? It looked very much as if he would, for he was so busy scolding that he wasn't paying much attention to other things.
 
 ===Chinese===
-"山核桃树上结的果——
-全都属于我！全都属于我！"
+“山核桃树上结的果——
+全都属于我！全都属于我！”
 
-快乐杰克哼着这支小曲儿，在高高的树顶上歇了几分钟，心里直嘀咕：我的仓库装不装得下这么多又大又肥的坚果呢？就在这时，他听见不远处的绿森林里传来一阵好大的骂骂咧咧声。快乐杰克不哼了，竖起耳朵听。他认得那个声音，那是他表弟的声音——红松鼠查特的声音。快乐杰克皱起了眉头。"可千万别往这边来呀。"快乐杰克嘟囔着。他本来就不喜欢表弟查特，更何况这棵树上还挂满了山核桃呢！他才不想让查特发现这个秘密。
+快乐杰克哼着这支小曲儿，在高高的树顶上歇了几分钟，心里直嘀咕：我的仓库装不装得下这么多又大又肥的坚果呢？就在这时，他听见不远处的绿森林里传来一阵好大的骂骂咧咧声。快乐杰克不哼了，竖起耳朵听。他认得那个声音，那是他表弟的声音——红松鼠查特的声音。快乐杰克皱起了眉头。“可千万别往这边来呀。”快乐杰克嘟囔着。他本来就不喜欢表弟查特，更何况这棵树上还挂满了山核桃呢！他才不想让查特发现这个秘密。
 
 说实话，快乐杰克有点儿自私。这些坚果就算他吃上一整个冬天也吃不完，可他偏偏连一颗也舍不得给表弟红松鼠查特。要知道，查特性子急，还特别爱骂人。这天早晨，不知是谁、不知是什么事惹了他，他一边朝快乐杰克坐着的那棵树跑来，一边骂个不停，舌头快得像打小鼓。快乐杰克一动不动地坐着，眼巴巴地瞧着。他连那条大灰尾巴的尾巴尖儿都不敢动一下。查特会不会一跑而过，看不见这棵挂满坚果的大树呢？看上去真有希望，因为他光顾着骂人，别的事儿压根儿没留意。
 
@@ -52,13 +52,13 @@ Happy Jack smiled as Chatterer came running under the tree without once looking 
 ===Chinese===
 查特从树下跑过，连头都没抬一下，快乐杰克偷偷笑了。他心里那个美呀，忍不住要抱一抱自己，却忘了自己手里还攥着一颗又大又肥的坚果。当然啦，坚果掉了下去。你们猜它掉到哪儿去了？嘿，说出来你都不信，它从那棵高高的大树顶上笔直地落下来，不偏不倚，正砸在红松鼠查特的脑袋上！
 
-"我的天哪！"查特大叫一声，骂声和脚步一下子全停了，他揉着被坚果砸中的脑袋，抬头找坚果是从哪儿飞来的。当然啦，他抬头正看见快乐杰克。
+“我的天哪！”查特大叫一声，骂声和脚步一下子全停了，他揉着被坚果砸中的脑袋，抬头找坚果是从哪儿飞来的。当然啦，他抬头正看见快乐杰克。
 
-"你是故意的！"查特尖叫起来，急性子噌地蹿了上来。
+“你是故意的！”查特尖叫起来，急性子噌地蹿了上来。
 
-"我不是！"快乐杰克也呛了回去。
+“我不是！”快乐杰克也呛了回去。
 
-"就是！"
+“就是！”
 
 ===Original===
 "I didn't!"
@@ -66,7 +66,7 @@ Happy Jack smiled as Chatterer came running under the tree without once looking 
 Oh, dear, oh, dear, such a sight! two little Squirrels, one in a gray suit and one in a red suit, contradicting each other and calling names! It was such a sad, sad sight, for you know they were cousins.
 
 ===Chinese===
-"就不是！"
+“就不是！”
 
 哎呀呀，哎呀呀，瞧瞧这成什么样子！两只小松鼠，一只穿灰衣裳，一只穿红衣裳，你一句我一句地顶着嘴，还互相骂了起来！这可真是让人伤心、让人伤心的场面，要知道，他们可是表兄弟呀。
 
@@ -110,13 +110,13 @@ Happy Jack grew very angry, very angry indeed. He hurried down to meet Chatterer
 ===Chinese===
 快乐杰克火冒三丈，真的是火冒三丈。他急忙冲下去拦住红松鼠查特，不让他爬树。
 
-"你给我离这棵树远点儿，它是我的！"他尖声喊。
+“你给我离这棵树远点儿，它是我的！”他尖声喊。
 
-"没这回事！这树又不是你的，我跟你一样有权利待在这儿！"查特尖声回敬，一转身溜到了树的另一边。
+“没这回事！这树又不是你的，我跟你一样有权利待在这儿！”查特尖声回敬，一转身溜到了树的另一边。
 
-"就是我的！是我先发现的！"快乐杰克大叫，"你这个贼，哼！"
+“就是我的！是我先发现的！”快乐杰克大叫，“你这个贼，哼！”
 
-"我不是！"
+“我不是！”
 
 ===Original===
 "You are!"
@@ -128,11 +128,11 @@ Happy Jack grew very angry, very angry indeed. He hurried down to meet Chatterer
 Now Happy Jack is ever so much bigger than his cousin Chatterer but he isn't as spry. So in spite of him Chatterer got past, and like a little red flash was up in the top of the tree where the big, fat nuts were. But he didn't have time to pick even one, for after him came Happy Jack so angry that Chatterer knew that he would fare badly if Happy Jack should catch him. Round and round, over and across, this way and that way, in the top of the tall hickory tree raced Chatterer the Red Squirrel with his cousin, Happy Jack the Gray Squirrel, right at his heels, and calling him everything bad to be thought of. Yes, indeed it was truly dreadful, and Peter Rabbit, who happened along just then, put his hands over his ears so as not to hear such a dreadful quarrel.
 
 ===Chinese===
-"你就是！"
+“你就是！”
 
-"你是头猪，快乐杰克！你就是一头大肥猪！"
+“你是头猪，快乐杰克！你就是一头大肥猪！”
 
-"我不是猪！这些坚果是我先发现的，我告诉你，它们是我的！"快乐杰克尖叫，气得每说一个字，尾巴就猛地一抽。他一边绕着树干追来追去，一边想法子不让查特往上爬。
+“我不是猪！这些坚果是我先发现的，我告诉你，它们是我的！”快乐杰克尖叫，气得每说一个字，尾巴就猛地一抽。他一边绕着树干追来追去，一边想法子不让查特往上爬。
 
 要知道，快乐杰克比表弟查特块头大得多，可是没有查特机灵。所以不管他怎么拦，查特还是钻了过去，像一道小小的红闪电，蹿上了挂满大肥坚果的树顶。可他连一颗都没来得及摘，因为快乐杰克紧跟着追了上来，那股怒气，查特一看就知道，要是被逮住可要吃苦头。一圈又一圈，忽上又忽下，这边追到那边，那边追到这边，在高高的山核桃树顶上，红松鼠查特在前面逃，灰松鼠快乐杰克紧跟在后头，把能想到的坏话统统骂了个遍。真的，那场面实在太可怕了，连正好路过的彼得兔都捂上了耳朵，不想听这么可怕的争吵。
 
@@ -147,8 +147,7 @@ They fit in between.
 Striped Chipmunk was sitting just inside a hollow log, studying about how he could fill up his new storehouse for the winter. Striped Chipmunk is very thrifty. He likes to play, and he is one of the merriest of all the little people who live on the Green Meadows or in the Green Forest. He lives right on the edge of both and knows everybody, and everybody knows him. Almost every morning the Merry Little Breezes of Old Mother West Wind hurry over to have a frolic with him the very first thing. But though he dearly loves to play, he never lets play interfere with work. Whatever he does, be it play or work, he does with all his might.
 
 ===Chinese===
-大橡子我最喜欢，
-小橡子我也不嫌弃——
+大橡子我最喜欢，小橡子我也不嫌弃，
 它们正好塞在缝缝里。
 
 > ——快乐杰克
@@ -175,7 +174,7 @@ So, with a flirt of his funny, little tail, he scampered out of the hollow log a
 
 花栗鼠条纹就这么说着，坐在空心木头里，盘算着怎么把那座又大又气派的新仓库填满。不一会儿，他竖起了滑稽的小耳朵。绿森林那边吵吵嚷嚷的，是怎么回事呀？花栗鼠条纹从空心木头里探出头来张望。那边一棵高高的山核桃树顶上，正闹得不可开交。花栗鼠条纹侧耳细听。他听见生气的声音，好凶好凶的声音！那是他的两位大表哥的声音——灰松鼠快乐杰克和红松鼠查特。
 
-"天哪！天哪！这两位吵得可真凶！我得过去瞧瞧，到底是为了什么。"花栗鼠条纹心想。
+“天哪！天哪！这两位吵得可真凶！我得过去瞧瞧，到底是为了什么。”花栗鼠条纹心想。
 
 于是，他滑稽的小尾巴一甩，蹦蹦跳跳地钻出空心木头，朝那棵高高的山核桃树跑去。那棵树他熟悉得很。多少多少次，他仰着头望树顶那些又大又肥的坚果，眼看着它们越长越大、越长越肥，盼着等它们熟透了，老西风妈妈能抽出空来，把它们摇下来落给他。要知道，花栗鼠条纹不大擅长爬树，所以没法像两位大表哥快乐杰克和查特那样爬上去摘坚果。
 
@@ -221,11 +220,11 @@ Happy Jack and Chatterer were out of breath. Happy Jack was puffing and blowing,
 
 快乐杰克和查特都跑得上气不接下气。快乐杰克呼哧呼哧直喘粗气，因为他块头大、身子胖，在树顶上窜来窜去，可没有他那个瘦小机灵的表弟查特那么轻松。所以快乐杰克先停了下来。他坐在高高山核桃树顶的一根枝头上，瞪着眼睛望向查特，查特正坐在大树另一边的枝头上。
 
-"没逮住我吧，机灵鬼？"查特挖苦道。
+“没逮住我吧，机灵鬼？”查特挖苦道。
 
-"你等着，等我逮住你的！我要让你后悔，后悔不该靠近我的山核桃树。"快乐杰克咬牙说。
+“你等着，等我逮住你的！我要让你后悔，后悔不该靠近我的山核桃树。”快乐杰克咬牙说。
 
-"我等着。再说，这棵树不是你的，也不是我的。"查特回了一句，还朝快乐杰克做了个鬼脸。
+“我等着。再说，这棵树不是你的，也不是我的。”查特回了一句，还朝快乐杰克做了个鬼脸。
 
 ===Original===
 Happy Jack hopped up as if he meant to begin the chase again, but he had a pain in his side from running so hard and so long, and so he sat down again. Right down in his heart Happy Jack knew that Chatterer was right, that the tree didn't belong to him any more than to his cousin. But when he thought of all those big, fat nuts with which the tall hickory tree had been loaded, greedy thoughts chased out all thoughts of right and he said to himself again, as he had said when he first saw his cousin, that Chatterer shouldn't have *one* of them. He stopped scolding long enough to steal a look at them, and then—what do you think Happy Jack did? Why, he gave such a jump of surprise that he nearly lost his balance. Not a nut was to be seen!
@@ -235,7 +234,7 @@ Happy Jack blinked. Then, he rubbed his eyes and looked again. He couldn't see a
 ===Chinese===
 快乐杰克蹦起来，好像还要接着追，可是跑了这么久、这么猛，他的肋巴骨都跑疼了，只好又坐下来。其实在内心深处，快乐杰克知道查特说得没错，这棵树不属于他，就跟不属于他表弟一样。可是一想到那棵高高的山核桃树上挂满的又大又肥的坚果，贪心的念头就把什么道理都赶跑了，他又一次对自己说——就像头一回看见表弟时说过的那样——查特一颗也别想得到。他停下嘴，偷眼朝树顶一瞧——你们猜怎么着？快乐杰克猛地一蹦，差点儿没摔个跟头。一颗坚果都看不见了！
 
-快乐杰克眨了眨眼。接着，他揉了揉眼睛，又看了一遍。哪儿都看不见一颗坚果！坚果原来长的那些壳儿还在，坚果在里面又长大又长肥，一直长到熟透，可现在每个壳儿都空了。查特瞧见快乐杰克一脸的怪相，也跟着看了起来。红松鼠查特脑子转得飞快，一下子就猜到了是怎么回事。他知道，刚才他们俩在树顶上又吵又追，准是把那些坚果全给碰了下来——反正它们本来也熟得快掉了。查特像一道小红闪电，嗖地溜下树去。快乐杰克也回过味儿来了，拼了命地往下赶，一路直喊："站住，小偷！"
+快乐杰克眨了眨眼。接着，他揉了揉眼睛，又看了一遍。哪儿都看不见一颗坚果！坚果原来长的那些壳儿还在，坚果在里面又长大又长肥，一直长到熟透，可现在每个壳儿都空了。查特瞧见快乐杰克一脸的怪相，也跟着看了起来。红松鼠查特脑子转得飞快，一下子就猜到了是怎么回事。他知道，刚才他们俩在树顶上又吵又追，准是把那些坚果全给碰了下来——反正它们本来也熟得快掉了。查特像一道小红闪电，嗖地溜下树去。快乐杰克也回过味儿来了，拼了命地往下赶，一路直喊：“站住，小偷！”
 
 ===Original===
 When he reached the ground, there was Chatterer scurrying around and poking under the fallen leaves, but he hadn't found a single nut. Happy Jack couldn't stop to quarrel any more, because you see he was afraid that Chatterer would find the biggest and fattest nuts, so he began to scurry around and hunt too. It was queer, very queer, how those nuts could have hidden so! They hunted and hunted, but no nuts were to be found. Then they stopped and stared up at the top of the tall hickory tree. Not a nut could they see. Then they stared at each other, and gradually a foolish, a very foolish look crept over each face.
@@ -251,13 +250,13 @@ Just then they heard someone laughing fit to kill himself. It was Peter Rabbit.
 ===Chinese===
 等他到了地上，查特正东奔西窜，在落叶底下翻来翻去，可一颗坚果也没找着。快乐杰克顾不上吵架了，你们想啊，他生怕查特先找到那些最大最肥的坚果，于是也东奔西跑地找了起来。真是怪了，太怪了，这些坚果怎么会藏得这么严实！他们找呀找呀，就是找不到一颗坚果。后来，他们停下来，抬头直愣愣地望着高高山核桃树的树顶。一颗坚果也看不见。接着他们又你瞪着我、我瞪着你，两张小脸上，慢慢地爬上来一副傻相，一副傻透了的傻相。
 
-"它们——它们到哪儿去了呢？"快乐杰克问，声音听起来怪怪的。
+“它们——它们到哪儿去了呢？”快乐杰克问，声音听起来怪怪的。
 
 就在这时，他们听见有人笑得都快背过气去了。那是彼得兔。
 
-"是不是你拿了我们的山核桃？"两个一起气呼呼地喊。
+“是不是你拿了我们的山核桃？”两个一起气呼呼地喊。
 
-"不是，"彼得答道，"不是，我没拿，再说了，它们本来也不是你们的！"说完他又咯咯咯笑开了，因为两位大表哥在树顶上吵架的时候，彼得亲眼看见花栗鼠条纹忙得团团转，把那些坚果一趟一趟全搬走啦。
+“不是，”彼得答道，“不是，我没拿，再说了，它们本来也不是你们的！”说完他又咯咯咯笑开了，因为两位大表哥在树顶上吵架的时候，彼得亲眼看见花栗鼠条纹忙得团团转，把那些坚果一趟一趟全搬走啦。
 
 ## V. Happy Jack Suspects Striped Chipmunk / 五、快乐杰克疑心花栗鼠条纹
 
@@ -291,13 +290,13 @@ Happy Jack was studying about this as he sat with his back against a big chestnu
 Happy Jack looked hard at Striped Chipmunk, for that sudden thought which had popped into his head when he first saw Striped Chipmunk was growing into a strong, a very strong, suspicion that Striped Chipmunk knew something about those lost hickory nuts. But Striped Chipmunk looked back at him so innocently that Happy Jack didn't know just what to think.
 
 ===Chinese===
-"喂，花栗鼠表弟！"他大喊。
+“喂，花栗鼠表弟！”他大喊。
 
-"喂，你自己也好呀！"花栗鼠条纹应道，因为正是他。
+“喂，你自己也好呀！”花栗鼠条纹应道，因为正是他。
 
-"你在下面干什么呢？"快乐杰克问。
+“你在下面干什么呢？”快乐杰克问。
 
-"找山核桃呀。"花栗鼠条纹答道，说这话的时候眼睛还闪着光，因为附近连一棵山核桃树都没有。
+“找山核桃呀。”花栗鼠条纹答道，说这话的时候眼睛还闪着光，因为附近连一棵山核桃树都没有。
 
 快乐杰克紧紧盯着花栗鼠条纹，因为头一回看见花栗鼠条纹时蹦进脑袋的那个念头，正越长越大，变成了一个强烈的、非常强烈的怀疑：花栗鼠条纹准知道那些丢失的山核桃的下落。可是花栗鼠条纹回望他的眼神那么天真无邪，快乐杰克又不知道该怎么想了。
 
@@ -318,9 +317,9 @@ When others kick their bedclothes off."
 "What are you filling your storehouse with?" asked Happy Jack, trying not to show too much interest.
 
 ===Chinese===
-"你的过冬仓库开始装了吗？"快乐杰克问。
+“你的过冬仓库开始装了吗？”快乐杰克问。
 
-"当然装啦。我可不想让霜冻杰克逮个正着，发现我的仓库空空如也。"花栗鼠条纹答道。
+“当然装啦。我可不想让霜冻杰克逮个正着，发现我的仓库空空如也。”花栗鼠条纹答道。
 
 树叶黄了、棕了、红了，
 坚果噼啪噼啪往下掉；
@@ -331,7 +330,7 @@ When others kick their bedclothes off."
 别人还在踢被子的工夫，
 我一天的活儿已经干得漂漂亮亮。
 
-"你仓库里都装些什么呀？"快乐杰克问，使劲儿装出不太感兴趣的样子。
+“你仓库里都装些什么呀？”快乐杰克问，使劲儿装出不太感兴趣的样子。
 
 ===Original===
 "Corn, nice ripe yellow corn, and seeds and acorns and chestnuts," answered Striped Chipmunk. "And now I'm looking for some big, fat hickory nuts," he added, and his bright eyes twinkled. "Have you seen any, Happy Jack?"
@@ -341,11 +340,11 @@ Happy Jack said that he hadn't seen any, and Striped Chipmunk remarked that he c
 "I believe he knows something about those nuts. I think I'll follow him and have a peep into his storehouse," he muttered.
 
 ===Chinese===
-"玉米，熟透的金黄的好玉米，还有草籽、橡子和栗子，"花栗鼠条纹答道，又补了一句，"这会儿我正想找几颗又大又肥的山核桃呢。"他那双亮眼睛闪了闪，"你见过吗，快乐杰克？"
+“玉米，熟透的金黄的好玉米，还有草籽、橡子和栗子，”花栗鼠条纹答道，又补了一句，“这会儿我正想找几颗又大又肥的山核桃呢。”他那双亮眼睛闪了闪，“你见过吗，快乐杰克？”
 
 快乐杰克说他没见过，花栗鼠条纹说不能再浪费时间闲聊了，说完一溜烟跑了。快乐杰克望着他的背影，小眉头困惑地皱成了一团。
 
-"我敢说，那些坚果的事儿他准知道点儿什么。我得跟着他，偷偷往他仓库里瞧一眼。"他嘟囔道。
+“我敢说，那些坚果的事儿他准知道点儿什么。我得跟着他，偷偷往他仓库里瞧一眼。”他嘟囔道。
 
 ## VI. Happy Jack Spies on Striped Chipmunk / 六、快乐杰克偷偷盯梢
 
@@ -382,10 +381,10 @@ Happy Jack began to suspect that Striped Chipmunk was just having fun with him. 
 ===Chinese===
 可是，盯花栗鼠条纹的梢，可不是天底下最容易的事。快乐杰克发现，这是他这辈子干过的最难的一件活儿。花栗鼠条纹那么机灵，窜来窜去那么快，你得脑袋四周都长满眼睛，才跟得住他。快乐杰克发现，他那双眼睛虽然又亮又快，也没法把这位小精灵似的表弟一直盯在眼里。每隔几分钟，他就没了影儿，然后又从最想不到的地方、以最气人的方式突然冒出来。
 
-"我这会儿在这儿，那会儿在那儿！
+“我这会儿在这儿，那会儿在那儿！
 一转眼呀哪儿都不见！
 瞧好啦，你看我这就走——
-没影儿啦！我说什么来着！"
+没影儿啦！我说什么来着！”
 
 话音刚落，花栗鼠条纹就没影儿了。好像大地裂开了一道缝，把他吞了进去。其实没有，因为两分钟后，快乐杰克就看见他沿着一段老木头蹦蹦跳跳，滑稽的小尾巴翘得高高的，神气得不得了。
 
@@ -414,8 +413,8 @@ And he *is* wide-awake. Oh, my, yes, indeed! When he is awake, and that is every
 
 花栗鼠条纹会用最尖的嗓门喊：
 
-"蹦蹦跳，跳蹦蹦，一二三！
-猜猜我一眨眼去了哪边？"
+“蹦蹦跳，跳蹦蹦，一二三！
+猜猜我一眨眼去了哪边？”
 
 说没就没了，一眨眼的工夫。你根本说不清他去了哪儿。至少快乐杰克说不清，而他的眼睛比你我的都尖。快乐杰克在盯梢，你们还记得吧。他偷偷看着花栗鼠条纹，不让花栗鼠条纹发觉。至少他自己这么以为。其实呢，人家早就知道了。花栗鼠条纹那双滴溜溜转的尖眼睛，什么都看得见。要知道，他个子那么小，必须时时刻刻警醒着，才能躲开危险呀。
 
@@ -434,14 +433,14 @@ Striped Chipmunk sang this just as if no one was anywhere near, and he was singi
 Striped Chipmunk scurried along, and now he took pains to always keep in sight. Happy Jack followed, hiding behind the trees. Pretty soon Striped Chipmunk picked up a plump acorn and put it in the pocket of his right cheek. Then he picked up another and put that in the pocket in his left cheek. Then he crowded another into each; and his face was swelled so that you would hardly have guessed that it was Striped Chipmunk if you had chanced to meet him. My, my, he was a funny sight! Happy Jack grinned again as he watched, partly because Striped Chipmunk looked so funny, and partly because he knew that if Striped Chipmunk was going to eat the acorns right away, he wouldn't stuff them into the pockets in his cheeks. But he had done this very thing, and so he must be going to take them to his storehouse.
 
 ===Chinese===
-"玉米熟了，坚果落了；
+“玉米熟了，坚果落了；
 橡子又甜又饱满。
 要不了多久，我的仓库
-就要在空树桩里装得满满。"
+就要在空树桩里装得满满。”
 
 花栗鼠条纹就这么唱着，好像附近根本没有谁，唱歌纯粹是乐呵。当然啦，快乐杰克听见了，咧开嘴直笑。
 
-"原来你的仓库在空树桩里呀，我的机灵小表弟！"快乐杰克自言自语，"要是这样，我很快就能找到它。"
+“原来你的仓库在空树桩里呀，我的机灵小表弟！”快乐杰克自言自语，“要是这样，我很快就能找到它。”
 
 花栗鼠条纹继续往前窜，这一回，他故意让自己一直待在人家看得见的地方。快乐杰克跟在后面，躲在一棵棵树后头。不一会儿，花栗鼠条纹捡起一颗饱满的橡子，塞进右边腮帮子的口袋。又捡起一颗，塞进左边腮帮子的口袋。接着又往两边各塞进一颗；他的脸鼓得老高，你要是碰巧遇见他，八成认不出那就是花栗鼠条纹。哎呀呀，那模样真是滑稽透了！快乐杰克看着看着又咧嘴笑了，一半是因为花栗鼠条纹的样子实在好笑，一半是因为他心里有数：花栗鼠条纹要是打算马上就吃，才不会把橡子塞进腮帮子的口袋里呢。可他偏偏这么干了，所以他准是要把橡子搬回仓库去。
 
@@ -453,7 +452,7 @@ Off scampered Striped Chipmunk, and after him stole Happy Jack, his eyes shining
 ===Chinese===
 花栗鼠条纹一溜烟跑了，快乐杰克悄悄跟上，眼睛里闪着兴奋的光。不一会儿，他看见一个老树桩，看上去里面准是空的。快乐杰克小心地把自己藏好，一边看，一边咧着嘴笑个不停。花栗鼠条纹爬上老树桩，左瞧瞧，右看看，好像在确认没有谁盯着自己，然后滑稽的小尾巴一甩，一头钻进一个小小的圆门口。他进去了好半天，才忽然又冒出头来，左瞧瞧，右看看，然后顺着来时的方向一溜烟跑了。快乐杰克没有跟上去。他一直等到确信花栗鼠条纹已经走得看不见、听不着了，才朝那个老树桩走去。
 
-"千真万确，这是他的仓库。"快乐杰克说。
+“千真万确，这是他的仓库。”快乐杰克说。
 
 ## VIII. Happy Jack Turns Burglar / 八、快乐杰克当上了小偷
 
@@ -477,7 +476,7 @@ First he looked this way, and then he looked that way, to be sure that no one sa
 
 松鼠快乐杰克站在那个老树桩前面——他亲眼看见花栗鼠条纹腮帮子的口袋装满橡子钻了进去，出来的时候，腮帮子的口袋空空如也。
 
-"千真万确是他的仓库，现在我要弄个明白，那些又大又肥的山核桃，是不是都叫他得了去。"快乐杰克嘀咕道。
+“千真万确是他的仓库，现在我要弄个明白，那些又大又肥的山核桃，是不是都叫他得了去。”快乐杰克嘀咕道。
 
 他先朝这边看看，又朝那边看看，确信没有谁瞧见自己，因为他打算干的事是件非常糟糕的事，他自己也知道。快乐杰克要当小偷啦。小偷嘛，你们知道，就是闯进别人的屋子或者谷仓去偷东西，这是非常非常糟糕的事。可松鼠快乐杰克打算干的偏偏就是这个。他要钻进那个老树桩，要是那些又大又肥的山核桃在里面——他确信一定在——他就要把它们拿走。他拼命让自己相信，这不算偷。他在那棵高高山核桃树的树顶上守着那些坚果守了那么久，久得他都以为那些坚果是他自己的了。当然不是，可他就这么让自己相信了。
 
@@ -497,7 +496,7 @@ What a sight! There was corn! and there were chestnuts and acorns! and there wer
 
 好一副景象呀！那儿有玉米！还有栗子和橡子！还有几颗山核桃，虽然看起来没有快乐杰克要找的那些那么大、那么肥！快乐杰克一边看，一边心里嘿嘿直乐，那是一种坏坏的、贪心的笑。就在这时，出事了。
 
-"哎哟！哎哟！住手！放开我！"快乐杰克大叫。
+“哎哟！哎哟！住手！放开我！”快乐杰克大叫。
 
 ## IX. Happy Jack Squirrel's Sad Mistake / 九、快乐杰克的伤心错误
 
@@ -517,7 +516,7 @@ But Happy Jack had been careless. When he had made the doorway big enough for hi
 
 > ——快乐杰克
 
-"放开我！放开我！"快乐杰克大喊，一边倒退着从空树桩里往外拽，比他钻进去时快多了，快得太多了。你们能猜到为什么吗？我来告诉你们。那是因为，有人正往外拖他。没错，松鼠快乐杰克正被他那条毛蓬蓬的大尾巴拖出来呢。
+“放开我！放开我！”快乐杰克大喊，一边倒退着从空树桩里往外退，比他钻进去时快多了，快得太多了。你们能猜到为什么吗？我来告诉你们。那是因为，有人正往外拖他。没错，松鼠快乐杰克正被他那条毛蓬蓬的大尾巴拖出来呢。
 
 快乐杰克吓得不轻，倒没什么伤。当然啦，尾巴被人拽着，说什么也不舒服，可要不是事出突然，要不是他看不见是谁在拽，快乐杰克本不至于这么在意。再说了，快乐杰克心里头也一点儿都不好受。为什么呢？唉，因为他正在干一件糟糕的事，而且他明明白白知道那是件糟糕的事。他闯进了别人家的仓库，想来偷东西。他确信这是花栗鼠条纹的仓库，可他不愿对自己承认他这是要偷——真的要偷。但是从头到尾，在他内心最深处，他知道，只要他拿了那些山核桃里的任何一颗，那就是偷。
 
@@ -537,13 +536,13 @@ Happy Jack backed away hurriedly, for though he is much bigger than Chatterer, h
 ===Chinese===
 于是快乐杰克拼命往洞外倒退，一出来就来了个急转身。当然，他以为自己面对的会是一只气坏了的小花栗鼠。可他错了。不，才不是呢。迎面撞上的，是他另一位表弟气呼呼的脸——红松鼠查特。查特呀，真的气坏了！哎呀呀，查特气成什么样子！他一时都说不出话来，因为气都把他呛住了。等他终于能出声了，你听听那条舌头，跑得比风还快！
 
-"你这个贼！你这个强盗！你在我仓库里干什么？"他尖叫。
+“你这个贼！你这个强盗！你在我仓库里干什么？”他尖叫。
 
 快乐杰克慌忙后退，因为虽然他比查特大得多，可他对查特那口尖牙总是敬着几分，何况查特发起大火来，打起架可不是好惹的。
 
-"我——我不知道这是你的仓库。"快乐杰克说，一边退得更远了。
+“我——我不知道这是你的仓库。”快乐杰克说，一边退得更远了。
 
-"知不知道都一样，反正你就是个贼！"查特尖叫着朝快乐杰克扑过去。你们猜快乐杰克怎么办？嘿，他掉转头就跑，查特紧追在后头，扯着嗓子直喊："贼！强盗！胆小鬼！"整个绿森林都听得见。
+“知不知道都一样，反正你就是个贼！”查特尖叫着朝快乐杰克扑过去。你们猜快乐杰克怎么办？嘿，他掉转头就跑，查特紧追在后头，扯着嗓子直喊：“贼！强盗！胆小鬼！”整个绿森林都听得见。
 
 ## X. Striped Chipmunk's Happy Thought / 十、花栗鼠条纹的好主意
 
@@ -567,7 +566,7 @@ You see, Striped Chipmunk had known all the time that Happy Jack was spying on h
 
 > ——快乐杰克
 
-花栗鼠条纹坐在一根长满青苔的老木头上，笑得肚子都疼了。"哈哈哈！呵呵呵！哎哟！哎哟！呵呵呵呵呵！"花栗鼠条纹抱着肚子笑。绿森林那边，还传来红松鼠查特追赶大表哥快乐杰克的喊声："贼！强盗！"每听见一声，花栗鼠条纹就笑得更厉害。
+花栗鼠条纹坐在一根长满青苔的老木头上，笑得肚子都疼了。“哈哈哈！呵呵呵！哎哟！哎哟！呵呵呵呵呵！”花栗鼠条纹抱着肚子笑。绿森林那边，还传来红松鼠查特追赶大表哥快乐杰克的喊声：“贼！强盗！”每听见一声，花栗鼠条纹就笑得更厉害。
 
 原来呀，花栗鼠条纹从头到尾都知道快乐杰克在盯自己的梢，他一会儿突然没影儿、一会儿又冒出来，逗得快乐杰克晕头转向，别提多开心了。他知道快乐杰克跟着自己，是想打听他的仓库在哪儿。于是花栗鼠条纹想起了红松鼠查特的仓库。他往腮帮子的口袋里装满橡子，径直跑到查特的仓库，把橡子存了进去，他知道快乐杰克会跟上来，会以为那就是他的仓库。事情呢，果然就是这样。
 
@@ -584,16 +583,16 @@ Into mischief surely get."
 "Here it is almost Thanksgiving and—" Striped Chipmunk stopped and scratched his head, while a funny little pleased look crept into his face. "I wonder if Happy Jack and Chatterer would come to a Thanksgiving dinner," he muttered. "I believe I'll ask them just for fun."
 
 ===Chinese===
-接着，花栗鼠条纹藏到一个能把这一切都看得清清楚楚的地方。他看见快乐杰克四下里张望，确认附近没有谁，然后把查特仓库的小圆门撕扯开，一直撕到能让自己挤进去的大小。他看见查特赶了过来，勃然大怒，拽着快乐杰克的尾巴把他拖了出来。真的，他不得不紧紧捂住嘴，才没笑出声来。后来快乐杰克掉头就跑，查特在后面追，扯着嗓子喊"贼"呀"强盗"呀，这更让花栗鼠条纹乐坏了，因为他知道，查特自己就是绿森林里顶顶大的贼之一。于是他就坐在那根长满青苔的老木头上，笑呀，笑呀，笑个没完。
+接着，花栗鼠条纹藏到一个能把这一切都看得清清楚楚的地方。他看见快乐杰克四下里张望，确认附近没有谁，然后把查特仓库的小圆门撕扯开，一直撕到能让自己挤进去的大小。他看见查特赶了过来，勃然大怒，拽着快乐杰克的尾巴把他拖了出来。真的，他不得不紧紧捂住嘴，才没笑出声来。后来快乐杰克掉头就跑，查特在后面追，扯着嗓子喊“贼”呀“强盗”呀，这更让花栗鼠条纹乐坏了，因为他知道，查特自己就是绿森林里顶顶大的贼之一。于是他就坐在那根长满青苔的老木头上，笑呀，笑呀，笑个没完。
 
-最后，花栗鼠条纹擦掉笑出来的眼泪，一蹦而起。"哎呀呀，这可不行！"他说。
+最后，花栗鼠条纹擦掉笑出来的眼泪，一蹦而起。“哎呀呀，这可不行！”他说。
 
 闲着的手脚呀，
 从来装不满一座仓库；
 反倒像人家说的，
 一准儿要闯祸捣蛋去。
 
-"眼瞅着感恩节就要到了，可是——"花栗鼠条纹忽然停住，挠了挠脑袋，脸上悄悄爬上来一丝得意的怪笑。"不知道快乐杰克和查特肯不肯来吃感恩节大餐呢，"他嘟囔道，"我想我就问问看，图个乐子。"
+“眼瞅着感恩节就要到了，可是——”花栗鼠条纹忽然停住，挠了挠脑袋，脸上悄悄爬上来一丝得意的怪笑。“不知道快乐杰克和查特肯不肯来吃感恩节大餐呢，”他嘟囔道，“我想我就问问看，图个乐子。”
 
 ===Original===
 Then Striped Chipmunk hurried home full of his new idea and chuckled as he planned his Thanksgiving dinner. Of course he couldn't have it at his own house. That wouldn't do at all. In the first place, the doorway would be altogether too small for Happy Jack. Anyway, his home was a secret, his very own secret, and he didn't propose to let Happy Jack and Chatterer know where it was, even for a Thanksgiving dinner. Then he thought of the big, smooth, mossy log he had been sitting on that very morning.
@@ -603,7 +602,7 @@ Then Striped Chipmunk hurried home full of his new idea and chuckled as he plann
 ===Chinese===
 于是，花栗鼠条纹揣着他的新主意急急忙忙往家赶，一边盘算感恩节大餐，一边偷着乐。当然啦，大餐不能摆在自己家里。那可万万不行。首先，门口对快乐杰克来说实在太小了。再说，他的家是个秘密，是他自己的小秘密，哪怕为了感恩节大餐，他也不打算让快乐杰克和查特知道家在哪儿。这时，他想到了那天早上自己一直坐着的那根又大又光滑、长满青苔的老木头。
 
-"就是这儿啦！"花栗鼠条纹喊了起来，一溜烟跑去寻找松鼠快乐杰克和红松鼠查特，请他们来吃感恩节大餐。
+“就是这儿啦！”花栗鼠条纹喊了起来，一溜烟跑去寻找松鼠快乐杰克和红松鼠查特，请他们来吃感恩节大餐。
 
 ## XI. Striped Chipmunk's Thanksgiving Dinner / 十一、花栗鼠条纹的感恩节大餐
 
@@ -638,7 +637,7 @@ I'll sing a glad Thanksgiving song."
 
 花栗鼠条纹在他的秘密仓库和那根光滑的青苔老木头之间来来回回、来来回回地奔忙。他知道快乐杰克和查特胃口都不小，他要把好吃的备得足足的才放心。他一边跑，一边唱起一支小歌。
 
-"感恩节一年只有一回，
+“感恩节一年只有一回，
 它一来就把欢乐带回。
 瞧我今天的小仓库里，
 藏着堆成山的好东西。
@@ -647,7 +646,7 @@ I'll sing a glad Thanksgiving song."
 如今吃穿用样样富余，
 不担心来也不着急。
 一整天心里都亮堂堂，
-我要唱一支快乐的感恩歌。"
+我要唱一支快乐的感恩歌。”
 
 ===Original===
 Promptly at the dinner hour Happy Jack appeared coming from one direction, and Chatterer the Red Squirrel coming from another direction. They didn't see each other until just as they reached Striped Chipmunk's smooth, mossy log. Then they stopped and scowled. Striped Chipmunk pretended not to notice anything wrong and bustled about, talking all the time as if his guests were the best of friends.
@@ -661,7 +660,7 @@ On the smooth, mossy log was a great pile of shining yellow corn. There was anot
 
 光滑的青苔老木头上，堆着亮闪闪的金黄色玉米，堆得高高的。另一堆是饱满的熟橡子，还有三小堆干干净净的棕色草籽。可让快乐杰克的眼睛挪不开的，是正中间那样东西——一大堆又大又肥的山核桃，堆得像座小山。面对眼前摊开的这么多好东西，谁还气得起来、横得起来呢？反正快乐杰克和他的表弟红松鼠查特是气不起来了。他们不由自主地笑了起来，等花栗鼠条纹招呼他们坐下随便吃，他们就坐下了。不出三分钟，他们就忙着吃呀吃，把吵架的事儿忘得一干二净，又说又笑，亲热得就像最要好的朋友。
 
-"这可真是一场家庭聚会，对不对？"花栗鼠条纹说，要知道，他们都是表亲呀。
+“这可真是一场家庭聚会，对不对？”花栗鼠条纹说，要知道，他们都是表亲呀。
 
 ===Original===
 Whitefoot the Wood Mouse happened along, and Striped Chipmunk insisted that he should join the party. Later Sammy Jay came along, and nothing would excuse him from sharing in the feast, too. When everybody had eaten and eaten until they couldn't hold another thing, and it was time to think of going home, Striped Chipmunk insisted that Happy Jack and Chatterer should divide between them the big, fat hickory nuts that were left, and they did without once quarreling about it.
@@ -674,8 +673,8 @@ said Striped Chipmunk to himself as he watched his guests depart.
 ===Chinese===
 林鼠白脚丫恰好路过，花栗鼠条纹非要他也来参加聚会不可。后来松鸦萨米也来了，说什么也不许他不吃这顿大餐。等大家吃了又吃、实在一口也塞不下了，该想着回家了，花栗鼠条纹又坚持让快乐杰克和查特把剩下的又大又肥的山核桃平分了，两个人果真一分，一回架也没吵。
 
-"感恩节一年只有一回，
-它一来就把欢乐带回。"
+“感恩节一年只有一回，
+它一来就把欢乐带回。”
 
 花栗鼠条纹望着客人们走远，心里美滋滋地想。
 
@@ -721,19 +720,19 @@ Then he laughed again as he thought how Striped Chipmunk must have enjoyed seein
 Happy Jack grinned as he answered:
 
 ===Chinese===
-"那些坚果，肯定够我们大家分的，要不是我那么贪心，说不定人人都有份。可现在呢，我只有花栗鼠条纹分给我的这些，查特也只有花栗鼠条纹分给他的那些。剩下的，一定是叫我那个穿条纹外套的机灵小表弟得了去，我想呀，这是他应得的。"
+“那些坚果，肯定够我们大家分的，要不是我那么贪心，说不定人人都有份。可现在呢，我只有花栗鼠条纹分给我的这些，查特也只有花栗鼠条纹分给他的那些。剩下的，一定是叫我那个穿条纹外套的机灵小表弟得了去，我想呀，这是他应得的。”
 
 接着，快乐杰克忽然醒悟过来，花栗鼠条纹是怎么耍了他、让他把查特的仓库当成了自己的仓库，快乐杰克笑了起来。越想越好笑，越笑越厉害。
 
-"这笑话真是出在我自己身上！"他大声说，"笑话出在我自己身上，活该！往后我要管好自己的事。要是我找山核桃花的工夫有找花栗鼠条纹仓库的一半，这会儿我过冬早就齐备了，查特也没法骂我是贼了。"
+“这笑话真是出在我自己身上！”他大声说，“笑话出在我自己身上，活该！往后我要管好自己的事。要是我找山核桃花的工夫有找花栗鼠条纹仓库的一半，这会儿我过冬早就齐备了，查特也没法骂我是贼了。”
 
 想到花栗鼠条纹看着他被人拽着尾巴从查特仓库里拖出来，该有多乐呵，他又笑了起来。
 
-"笑什么呢？"浣熊博比问，他正好这时候路过。
+“笑什么呢？”浣熊博比问，他正好这时候路过。
 
-"我刚学了一课。"快乐杰克答道。
+“我刚学了一课。”快乐杰克答道。
 
-"什么课呀？"博比问。
+“什么课呀？”博比问。
 
 快乐杰克咧嘴一笑，答道：
 
@@ -746,12 +745,12 @@ One's very apt to lose the things that one has had before."
 "Pooh!" said Bobby Coon. "Have you just found that out? I learned that a long time ago."
 
 ===Chinese===
-"我发现贪心呀，从来、从来没有好报。
+“我发现贪心呀，从来、从来没有好报。
 它让人又凶又丑，还把朋友统统吓跑。
 谁要是光顾自己、总嫌不够，
-那他原先有的东西，多半也保不着。"
+那他原先有的东西，多半也保不着。”
 
-"嚯！"浣熊博比说，"这你才刚知道呀？我早就明白了。"
+“嚯！”浣熊博比说，“这你才刚知道呀？我早就明白了。”
 
 ## XIII. Happy Jack Gets a Warning / 十三、快乐杰克得到警告
 
@@ -791,7 +790,7 @@ But no good comes of worrying. No, sir, not a bit of good comes of worrying, and
 
 可是发愁没有用。真的，发愁半点儿用也没有，这个道理快乐杰克懂。
 
-"我能做的，就是多留神、别大意。"他说着，把一颗坚果壳丢下去，正砸在狐狸雷迪的脑袋上——雷迪恰好从快乐杰克坐着的那棵树下经过。雷迪抬起头，气呼呼地龇出了牙。快乐杰克哈哈大笑，从树顶上一路窜走，跑到绿森林的另一头去了，那儿他藏着几处顶顶机密的坚果仓库。
+“我能做的，就是多留神、别大意。”他说着，把一颗坚果壳丢下去，正砸在狐狸雷迪的脑袋上——雷迪恰好从快乐杰克坐着的那棵树下经过。雷迪抬起头，气呼呼地龇出了牙。快乐杰克哈哈大笑，从树顶上一路窜走，跑到绿森林的另一头去了，那儿他藏着几处顶顶机密的坚果仓库。
 
 ===Original===
 He was gone most of the day, and when he started back home he was in the best of spirits, for his stores had not been found by anyone else. He was in such good spirits that for once he quite forgot Shadow the Weasel. He was just going to pop into his doorway without first looking inside, a very foolish thing to do, when he heard someone calling him. He turned to see Tommy Tit the Chickadee hurrying towards him, and it was very clear that Tommy was greatly excited.
@@ -809,13 +808,13 @@ That was good advice, but it was too late. Even as Tommy Tit spoke, a sharp face
 ===Chinese===
 他去了大半天，动身回家的时候，心里高兴极了，因为他藏的坚果谁也没发现。他高兴得过了头，这回居然把黄鼠狼影子忘了个干净。他正要一头钻进自家门口，连里头看都不看一眼——这可是件傻透了的傻事——忽然听见有谁在叫他。他回头一看，是山雀汤米·蒂特急匆匆朝他赶来，明摆着，汤米激动得不得了。
 
-"喂，汤米·蒂特！你怎么啦？"快乐杰克喊道。
+“喂，汤米·蒂特！你怎么啦？”快乐杰克喊道。
 
-"别进去，快乐杰克！"汤米·蒂特大叫，"黄鼠狼影子在里头等你呢！"
+“别进去，快乐杰克！”汤米·蒂特大叫，“黄鼠狼影子在里头等你呢！”
 
-快乐杰克的脸唰地白了。"你——你确定？"他倒抽一口冷气。
+快乐杰克的脸唰地白了。“你——你确定？”他倒抽一口冷气。
 
-汤米·蒂特点头点得脑袋都快掉了。"我亲眼看见他进去的，他一直没出来，我一直在盯梢，"他说，"趁他还不知道你在附近，快走吧。"
+汤米·蒂特点头点得脑袋都快掉了。“我亲眼看见他进去的，他一直没出来，我一直在盯梢，”他说，“趁他还不知道你在附近，快走吧。”
 
 这是个好主意，可是太晚了。汤米·蒂特话音未落，一张尖尖的脸已经从快乐杰克的家门口探了出来，一双眼睛又红又凶。那是黄鼠狼影子的脸。
 
@@ -834,9 +833,10 @@ It isn't cowardly to run away when it is quite useless to stay and fight. So it 
 And so the very instant he saw the cruel face of Shadow with its fierce red eyes glaring at him from his own doorway, Happy Jack turned tail and ran. Yes, sir, that is just what he did, and it was the wisest thing he could have done. He hoped with a mighty hope that Shadow would not follow him, but he hoped in vain. Shadow had made up his mind to dine on Squirrel, and he didn't propose to see his dinner run away without trying to catch it. So the instant Happy Jack started, Shadow started after him, stopping only long enough to snarl an ugly threat at Tommy Tit the Chickadee, because Tommy had warned Happy Jack that Shadow was waiting for him.
 
 ===Chinese===
-该留下战斗时逃跑，是胆小鬼；
-可知道什么时候该拼命跑的人，
-是个聪明人。
+该留下战斗时逃跑，
+才算是胆小鬼；
+但知道何时该拼命奔逃，
+那可是个聪明人。
 
 > ——快乐杰克
 
@@ -880,8 +880,7 @@ You see, it was this way: Happy Jack had run and run and run and tried every tri
 
 ===Chinese===
 谁的一句暖心话，
-让希望顶替了害怕，
-谁就是有福的。
+让希望顶替了害怕，谁就是有福的。
 
 > ——快乐杰克
 
@@ -889,7 +888,7 @@ You see, it was this way: Happy Jack had run and run and run and tried every tri
 
 事情是这样的：快乐杰克跑呀跑呀跑，把自己会的法子全使出来想甩掉黄鼠狼影子，可全都白搭。最后他喘得说不出话、累得迈不开腿，觉得再也跑不动了。他刚拿定主意，就在原地等着影子，拼尽全力打上一仗，哪怕毫无指望，就在这时，他听见汤米·蒂特激动万分地喊他。
 
-"嘀，嘀，山雀雀！快来呀，快乐杰克！快来呀！"汤米·蒂特喊道。
+“嘀，嘀，山雀雀！快来呀，快乐杰克！快来呀！”汤米·蒂特喊道。
 
 ===Original===
 A wee bit of hope sprang up in Happy Jack's heart. He couldn't imagine what possible help Tommy Tit could be, but he would go see. So taking a long breath he started on as fast as he could in the direction of Tommy's voice. He couldn't run very fast, because, you know, he was so tired, but he did the best he could. Presently he saw Tommy just ahead of him flying about in great excitement.
@@ -903,11 +902,11 @@ For just a second Happy Jack didn't know what he meant. Then he saw Farmer Brown
 ===Chinese===
 一丁点儿希望从快乐杰克心里冒了出来。他想不出汤米·蒂特能帮上什么忙，可他要去看看。于是他深深吸了一口气，朝着汤米声音的方向，能跑多快就跑多快。他跑不快了，要知道，他实在太累了，可他还是拼了命。不一会儿，他看见汤米就在前头，激动得飞来飞去。
 
-"嘀，嘀，嘀，他在那儿！去找他！去找他呀，快乐杰克！快！快呀！嘀，嘀，嘀，哎呀，快点儿呀！"汤米·蒂特喊道。
+“嘀，嘀，嘀，他在那儿！去找他！去找他呀，快乐杰克！快！快呀！嘀，嘀，嘀，哎呀，快点儿呀！”汤米·蒂特喊道。
 
 有一秒钟，快乐杰克没听懂他什么意思。接着他看见了布朗农夫家的男孩，男孩正望着汤米·蒂特，好像弄不明白这个小家伙激动个什么劲儿。
 
-"去找他！去找他！"汤米喊道，"他不会伤害你，也不许黄鼠狼影子伤害你！瞧我！瞧我！嘀，嘀，瞧我！"说着，汤米·蒂特一飞，稳稳落在了布朗农夫家的男孩的手上，要知道，他和布朗农夫家的男孩是顶要好的朋友。
+“去找他！去找他！”汤米喊道，“他不会伤害你，也不许黄鼠狼影子伤害你！瞧我！瞧我！嘀，嘀，瞧我！”说着，汤米·蒂特一飞，稳稳落在了布朗农夫家的男孩的手上，要知道，他和布朗农夫家的男孩是顶要好的朋友。
 
 ===Original===
 Happy Jack hesitated. He knew that Farmer Brown's boy had tried to make friends with him, and every day since the ice and snow had come had put out nuts and corn for him, but he couldn't quite forget the old fear of him. He couldn't quite trust him. So now he hesitated. Then he looked back. Shadow the Weasel was only a few jumps behind him, and his little eyes glowed red and savage. Farmer Brown's boy might not hurt him, but Shadow certainly would. Shadow would kill him. Happy Jack made up his mind, and with a little gasp raced madly across the snow straight to Farmer Brown's boy and ran right up to his shoulder.
@@ -927,7 +926,7 @@ Now who really saved Happy Jack—Tommy Tit or Farmer Brown's boy?
 
 布朗农夫家的男孩轻轻的、柔柔的对快乐杰克说着话，把他送到最近的一棵树上。等快乐杰克稳稳当当上了树，他就走到石墙跟前，想把黄鼠狼影子撵出来。他搬开石头，一块又一块，影子终于蹿了出来，布朗农夫家的男孩一路追他，一直追进绿森林深处。
 
-"嘀，嘀，嘀，我说什么来着？"汤米·蒂特乐颠颠地喊道，飞到快乐杰克坐的地方。
+“嘀，嘀，嘀，我说什么来着？”汤米·蒂特乐颠颠地喊道，飞到快乐杰克坐的地方。
 
 那么，到底是谁救了快乐杰克——是汤米·蒂特，还是布朗农夫家的男孩？
 
@@ -955,7 +954,7 @@ Farmer Brown's boy would talk to him in the nicest way and tell him that he love
 
 不信去问松鼠快乐杰克。他知道。他知道，因为他亲身验证过了。这一切要从布朗农夫家的男孩把他从黄鼠狼影子手里救下来说起。也许我该说，是布朗农夫家的男孩和汤米·蒂特救了他，因为要不是汤米，快乐杰克压根儿想不到要往布朗农夫家的男孩那儿跑。打那以后，快乐杰克和布朗农夫家的男孩自然成了顶要好的朋友。布朗农夫家的男孩天天到绿森林来看快乐杰克，口袋里总装着顶好吃顶好吃的坚果。起初，快乐杰克还有点儿害羞。他没能完全摆脱那个怕了这么久的旧念头。可一想起布朗农夫家的男孩救过他的命，他又臊得慌，于是就走上去，把坚果接过来。
 
-布朗农夫家的男孩会用顶温柔的话跟他聊，告诉他男孩喜欢他，告诉他天底下没什么可怕的，一点儿可怕的都没有。没过多久，快乐杰克开始有点儿喜欢布朗农夫家的男孩了。他没办法呀。谁对他这么和气、这么温柔，他就是忍不住要喜欢。而一旦他开始有点儿喜欢，又在自己心里确信布朗农夫家的男孩也有点儿喜欢他，他就发现，爱加上爱会生出更多的爱，没多久，他就深深地喜欢上布朗农夫家的男孩了，喜欢得他几乎都嫉妒汤米·蒂特了——汤米做布朗农夫家男孩的朋友可有些日子了。到后来，快乐杰克天天盼着布朗农夫家的男孩来看他，一听见他的口哨声，就赶紧跑去迎接。有几位嘴损的说，那不过是因为男孩口袋里准有坚果和玉米，可根本不是那么回事。
+布朗农夫家的男孩会用顶温柔的话跟他聊，告诉他自己喜欢他，告诉他天底下没什么可怕的，一点儿可怕的都没有。没过多久，快乐杰克开始有点儿喜欢布朗农夫家的男孩了。他没办法呀。谁对他这么和气、这么温柔，他就是忍不住要喜欢。而一旦他开始有点儿喜欢，又在自己心里确信布朗农夫家的男孩也有点儿喜欢他，他就发现，爱加上爱会生出更多的爱，没多久，他就深深地喜欢上布朗农夫家的男孩了，喜欢得他几乎都嫉妒汤米·蒂特了——汤米做布朗农夫家男孩的朋友可有些日子了。到后来，快乐杰克天天盼着布朗农夫家的男孩来看他，一听见他的口哨声，就赶紧跑去迎接。有几位嘴损的说，那不过是因为男孩口袋里准有坚果和玉米，可根本不是那么回事。
 
 ===Original===
 At last there came a day when he missed that cheery whistle. He waited and waited. At last he went clear to the edge of the Green Forest, but there was no whistle and no sign of Farmer Brown's boy. It was the same way the next day and the next. Happy Jack forgot to frisk about the way he usually does. He lost his appetite. He just sat around and moped.
@@ -979,17 +978,17 @@ When Tommy Tit the Chickadee came to call, as he did every day, Happy Jack found
 
 山雀汤米·蒂特像每天一样来串门，快乐杰克发现汤米也着急呢。汤米上布朗农夫家的院子跑了好几趟，也没看见布朗农夫家的男孩。
 
-"我想他准是出门了。"汤米说。
+“我想他准是出门了。”汤米说。
 
-"他要走，也会先到这儿来道个别的。"快乐杰克答道。
+“他要走，也会先到这儿来道个别的。”快乐杰克答道。
 
-"你——你不至于觉得他出了什么事吧？"汤米问。
+“你——你不至于觉得他出了什么事吧？”汤米问。
 
-"我不知道。我不知道该怎么想。"快乐杰克闷闷地答，"你知道吗，汤米，我已经很喜欢布朗农夫家的男孩了。"
+“我不知道。我不知道该怎么想。”快乐杰克闷闷地答，“你知道吗，汤米，我已经很喜欢布朗农夫家的男孩了。”
 
-"那当然。嘀，嘀，嘀，当然啦。真正了解他的人，没有不喜欢他的。我一直说，他是我们顶好的朋友，可好像没有谁肯信。你自己明白了，我真高兴。这样吧，我上他家再去转一圈看看。"汤米不等回答，扑扇着小翅膀，能飞多快就飞多快地去了。
+“那当然。嘀，嘀，嘀，当然啦。真正了解他的人，没有不喜欢他的。我一直说，他是我们顶好的朋友，可好像没有谁肯信。你自己明白了，我真高兴。这样吧，我上他家再去转一圈看看。”汤米不等回答，扑扇着小翅膀，能飞多快就飞多快地去了。
 
-"但愿，我真心但愿，他没出什么事。"快乐杰克嘟囔着，一边假装找埋起来的坚果，一边等汤米·蒂特回来——他说的"他"，指的是布朗农夫家的男孩。
+“但愿，我真心但愿，他没出什么事。”快乐杰克嘟囔着，一边假装找埋起来的坚果，一边等汤米·蒂特回来——他说的“他”，指的是布朗农夫家的男孩。
 
 ## XVII. Tommy Tit Brings News / 十七、汤米·蒂特带来消息
 
@@ -1031,23 +1030,23 @@ Happy Jack grew very sober. "What makes you think so?" he demanded.
 "All right, only please hurry," replied Happy Jack, and tried to look patient even if he wasn't.
 
 ===Chinese===
-"打听着什么了吗？"汤米还没来得及开口，快乐杰克就急着问。
+“打听着什么了吗？”汤米还没来得及开口，快乐杰克就急着问。
 
-汤米点点头。"他在家！"他喘着气说，一路赶得太急，气都喘不匀了。
+汤米点点头。“他在家！”他喘着气说，一路赶得太急，气都喘不匀了。
 
-"在哪儿？"快乐杰克简直是喊出来的。
+“在哪儿？”快乐杰克简直是喊出来的。
 
-"就在那边的屋子里。"汤米·蒂特答道。
+“就在那边的屋子里。”汤米·蒂特答道。
 
-"那他没走！跟我说的没错吧，他没走！"快乐杰克喊道，心里一块石头落了地，高兴得又蹦又跳，结果差点儿从树上栽下去。
+“那他没走！跟我说的没错吧，他没走！”快乐杰克喊道，心里一块石头落了地，高兴得又蹦又跳，结果差点儿从树上栽下去。
 
-"是啊，"汤米答道，"他没走，可我觉得他身上有点儿不对劲。"
+“是啊，”汤米答道，“他没走，可我觉得他身上有点儿不对劲。”
 
-快乐杰克的脸一下子沉了下来。"你怎么会这么想？"他追问。
+快乐杰克的脸一下子沉了下来。“你怎么会这么想？”他追问。
 
-"你让我喘口气，我就一五一十全告诉你。"汤米·蒂特回了一句。
+“你让我喘口气，我就一五一十全告诉你。”汤米·蒂特回了一句。
 
-"好吧，只是请快一点儿。"快乐杰克答道，明明等不及，还努力装出耐心的样子。
+“好吧，只是请快一点儿。”快乐杰克答道，明明等不及，还努力装出耐心的样子。
 
 ===Original===
 Tommy Tit smoothed out some rumpled feathers and was most provokingly slow about it. "When I left here," he began at last, "I flew straight up to Farmer Brown's house, as I said I would. I flew all around it, but all I saw was that horrid Black Pussy on the back doorsteps, and she looked at me so hungrily that she made me dreadfully uncomfortable. I don't see what Farmer Brown keeps her about for, anyway."
@@ -1059,13 +1058,13 @@ Tommy Tit smoothed out some rumpled feathers and was most provokingly slow about
 "Never mind him, go on!" cried Happy Jack impatiently.
 
 ===Chinese===
-汤米·蒂特理了理乱糟糟的羽毛，理得那叫一个磨蹭，气死人。"我离开这儿以后，"他终于开了腔，"就照说好的，径直飞到布朗农夫家去了。我绕着房子飞了一大圈，只看见那只讨厌的黑猫普西蹲在后门台阶上，她盯着我看的那副馋样儿，让我浑身不自在。我真不明白，布朗农夫养着她干什么。"
+汤米·蒂特理了理乱糟糟的羽毛，理得那叫一个磨蹭，气死人。“我离开这儿以后，”他终于开了腔，“就照说好的，径直飞到布朗农夫家去了。我绕着房子飞了一大圈，只看见那只讨厌的黑猫普西蹲在后门台阶上，她盯着我看的那副馋样儿，让我浑身不自在。我真不明白，布朗农夫养着她干什么。”
 
-"别管她了，快说！"快乐杰克打断他。
+“别管她了，快说！”快乐杰克打断他。
 
-"后来我又绕着谷仓飞了一圈，那儿除了那个丑八怪小暴发户——英国麻雀小霸王，谁也没有，他还非要马上跟我干一架不可。"汤米看上去气鼓鼓的。
+“后来我又绕着谷仓飞了一圈，那儿除了那个丑八怪小暴发户——英国麻雀小霸王，谁也没有，他还非要马上跟我干一架不可。”汤米看上去气鼓鼓的。
 
-"别理他，往下说！"快乐杰克不耐烦地喊。
+“别理他，往下说！”快乐杰克不耐烦地喊。
 
 ===Original===
 "After that I flew back to the big maple tree close by the house," continued Tommy. "You know Farmer Brown's boy has kept a piece of suet tied in that tree all winter for me. I was hungry, and I thought I would get a bite to eat, but there wasn't any suet there. That pig of a Sammy Jay had managed to get it untied and had carried it all away. Of course that made me angry, and twice as hungry as before. I was trying to make up my mind what to do next when I happened to look over on the window sill, and what do you think I saw there?"
@@ -1079,15 +1078,15 @@ Happy Jack didn't know, for he never had been near enough to see, but he nodded,
 "There were many queer things inside, and I was wondering what they could be when all of a sudden I saw *him*. He was lying down, and there was something the matter with him. I tapped on the window to him and then I hurried back here."
 
 ===Chinese===
-"再后来我飞回房子旁边那棵大枫树，"汤米接着说，"你们知道，一整个冬天，布朗农夫家的男孩都在那棵树上给我拴着一块板油。我饿了，想着去吃一口，可板油没了。是松鸦萨米那个馋猪，不知怎么把绳子解开了，把板油搬了个精光。这当然让我又气又饿，饿得比先前还厉害一倍。我正拿不定主意接下来怎么办，一扭头瞧见了窗台——你们猜我在窗台上看见了什么？"
+“再后来我飞回房子旁边那棵大枫树，”汤米接着说，“你们知道，一整个冬天，布朗农夫家的男孩都在那棵树上给我拴着一块板油。我饿了，想着去吃一口，可板油没了。是松鸦萨米那个馋猪，不知怎么把绳子解开了，把板油搬了个精光。这当然让我又气又饿，饿得比先前还厉害一倍。我正拿不定主意接下来怎么办，一扭头瞧见了窗台——你们猜我在窗台上看见了什么？”
 
-"什么呀？"快乐杰克急着追问。
+“什么呀？”快乐杰克急着追问。
 
-"一大堆砸开了的山核桃！"汤米说，"我一口咬定，那是留给我的。等看清四下没人，我就飞了过去。那核桃仁儿真香呀，香得我差点儿把布朗农夫家的男孩忘了，正好这会儿，我朝窗户里瞟了一眼。你们知道吗，那种窗户是用一种怪东西做的，看着像冰，又不是冰，里里外外能看得透透的。"
+“一大堆砸开了的山核桃！”汤米说，“我一口咬定，那是留给我的。等看清四下没人，我就飞了过去。那核桃仁儿真香呀，香得我差点儿把布朗农夫家的男孩忘了，正好这会儿，我朝窗户里瞟了一眼。你们知道吗，那种窗户是用一种怪东西做的，看着像冰，又不是冰，里里外外能看得透透的。”
 
 这个快乐杰克可不知道，他从没靠得那么近看过，可他还是点了点头，汤米·蒂特接着讲。
 
-"屋里有好多奇怪的东西，我正纳闷那些都是什么，忽然，我看见了他。他躺着呢，身上准是有点儿不对劲。我隔着窗户敲了敲叫他，然后赶紧飞回来了。"
+“屋里有好多奇怪的东西，我正纳闷那些都是什么，忽然，我看见了他。他躺着呢，身上准是有点儿不对劲。我隔着窗户敲了敲叫他，然后赶紧飞回来了。”
 
 ## XVIII. Happy Jack Decides to Make a Call / 十八、快乐杰克决定去探望
 
@@ -1126,18 +1125,18 @@ sang Tommy merrily, as he flitted over to where Happy Jack was looking for his b
 "That's the very thing I have in mind," chuckled Tommy. "I've come over here to see if you won't come along with me. I've been up to his house so often that he won't think half so much of a visit from me as he will from you. Will you do it?"
 
 ===Chinese===
-"嘀，嘀，山雀雀！
-祝你跟我一样精神好好！"
+“嘀，嘀，山雀雀！
+祝你跟我一样精神好好！”
 
 汤米一边欢欢喜喜地唱，一边飞到快乐杰克找早饭的地方。光听见汤米的嗓音，快乐杰克心里就敞亮多了。要是汤米·蒂特在跟前，谁还闷闷不乐，那心情可真得坏到家了。其实呀，汤米·蒂特那副小身板里装着的好兴致，多得不得了，他在哪儿，哪儿就没人垂头丧气。
 
-"你好呀，汤米，"快乐杰克说，"要是我也能让别人像你这样让人舒坦，你猜我会做什么？"
+“你好呀，汤米，”快乐杰克说，“要是我也能让别人像你这样让人舒坦，你猜我会做什么？”
 
-"做什么？"汤米问。
+“做什么？”汤米问。
 
-"我就径直上布朗农夫家去，想办法让布朗农夫家的男孩打起精神来。"快乐杰克答道。
+“我就径直上布朗农夫家去，想办法让布朗农夫家的男孩打起精神来。”快乐杰克答道。
 
-"我打的就是这个主意，"汤米咯咯直乐，"我就是来约你一起去看看的。我上他家去得太勤了，我去一趟，还不如你去一趟让他高兴的一半。你去不去？"
+“我打的就是这个主意，”汤米咯咯直乐，“我就是来约你一起去看看的。我上他家去得太勤了，我去一趟，还不如你去一趟让他高兴的一半。你去不去？”
 
 ===Original===
 Happy Jack looked a little startled. You see, he never had been over to Farmer Brown's house, and somehow he couldn't get over the idea that it would be a very dangerous thing to do. "I—I—do you really suppose I could?" he asked.
@@ -1149,13 +1148,13 @@ Happy Jack thought very hard for a few minutes. Then he made up his mind. "I'll 
 "Good for you! Dee, dee, good for you!" cried Tommy Tit, and started to lead the way.
 
 ===Chinese===
-快乐杰克有点儿吓了一跳。要知道，他还从来没去过布朗农夫家，不知怎么，他总觉得那是件危险透顶的事。"我——我——你觉得我真的行吗？"他问。
+快乐杰克有点儿吓了一跳。要知道，他还从来没去过布朗农夫家，不知怎么，他总觉得那是件危险透顶的事。“我——我——你觉得我真的行吗？”他问。
 
-"我打包票，"汤米·蒂特答道，"要怕的只有黑猫普西和猎犬鲍泽，躲开他们容易得很。你可以先藏在老石墙里，等路上没动静了，再跑过来到房子旁边的大枫树上。然后你朝屋里看，能看见布朗农夫家的男孩；他朝外看，也能看见你。你去不去？"
+“我打包票，”汤米·蒂特答道，“要怕的只有黑猫普西和猎犬鲍泽，躲开他们容易得很。你可以先藏在老石墙里，等路上没动静了，再跑过来到房子旁边的大枫树上。然后你朝屋里看，能看见布朗农夫家的男孩；他朝外看，也能看见你。你去不去？”
 
-快乐杰克绞着脑汁想了整整几分钟。然后他拿定了主意。"我去！"他把话说得斩钉截铁，"咱们马上出发。"
+快乐杰克绞着脑汁想了整整几分钟。然后他拿定了主意。“我去！”他把话说得斩钉截铁，“咱们马上出发。”
 
-"好样的！嘀，嘀，好样的！"汤米·蒂特喊道，在前头带路去了。
+“好样的！嘀，嘀，好样的！”汤米·蒂特喊道，在前头带路去了。
 
 ## XIX. Tommy Tit and Happy Jack Pay a Visit / 十九、汤米·蒂特和快乐杰克去做客
 
@@ -1179,7 +1178,7 @@ Well, that is exactly the way it was with Happy Jack Squirrel, as he and Tommy T
 
 > ——快乐杰克
 
-大事情正落在松鼠快乐杰克头上呢。他真的动身去布朗农夫家了，而且他预感到，到了那儿，还会有别的事情发生。你们也许觉得，快乐杰克上布朗农夫家去一趟，算不上什么大不了的事。八成你们正在说："嚯！这算什么呀！"也许你们说得对，也许不对。你们不妨来猜一猜。假如你这辈子一直怕得要死的，是一个比你大五十倍的巨人。假如这个大巨人不再追捕你了，还用一件一件的小善事，终于赢得了你的心。假如你听说他身上有点儿不对劲，你拿定主意要去他那座大城堡探望他——城堡里还住着别的一些你不认识的大巨人。你还会觉得，落到你头上的不是大事情吗？
+大事情正落在松鼠快乐杰克头上呢。他真的动身去布朗农夫家了，而且他预感到，到了那儿，还会有别的事情发生。你们也许觉得，快乐杰克上布朗农夫家去一趟，算不上什么大不了的事。八成你们正在说：“嚯！这算什么呀！”也许你们说得对，也许不对。你们不妨来猜一猜。假如你这辈子一直怕得要死的，是一个比你大五十倍的巨人。假如这个大巨人不再追捕你了，还用一件一件的小善事，终于赢得了你的心。假如你听说他身上有点儿不对劲，你拿定主意要去他那座大城堡探望他——城堡里还住着别的一些你不认识的大巨人。你还会觉得，落到你头上的不是大事情吗？
 
 唉，松鼠快乐杰克就是这种心情，他和山雀汤米·蒂特动身去布朗农夫家，找布朗农夫家的男孩。汤米·蒂特去那儿去熟了，根本没当回事，快乐杰克可是头一回去，说实话吧，他的心正扑通扑通、扑通扑通地跳，又激动，说不定还带着一丁点儿害怕。他们穿过老果园，汤米·蒂特在前面飞，警惕地提防着危险。到了布朗农夫家院子边上那道老石墙，汤米让快乐杰克先藏在那儿，自己过去看看路上有没有动静。几分钟他就回来了。
 
@@ -1193,13 +1192,13 @@ Well, that is exactly the way it was with Happy Jack Squirrel, as he and Tommy T
 Happy Jack scrambled up on the old stone wall and looked this way and looked that way. He couldn't see a thing to be afraid of. He jumped down and ran a few steps. Then his heart failed, and he scampered back to the old stone wall in a panic. After a few minutes he tried again, and once more a foolish fear sent him back. The third time he gritted his teeth, said to himself over and over, "I will! I will! I will!" and ran with all his might. In no time at all he was across the dooryard and up in the big tree, his heart pounding with excitement.
 
 ===Chinese===
-"嘀，嘀，一切太平，"他说，"猎犬鲍泽在房子后头吃早饭呢，根本瞧不见你；黑猫普西也没影儿。你只要跟我到房子旁边那棵大树上去，我就指给你看布朗农夫家的男孩在哪儿。"
+“嘀，嘀，一切太平，”他说，“猎犬鲍泽在房子后头吃早饭呢，根本瞧不见你；黑猫普西也没影儿。你只要跟我到房子旁边那棵大树上去，我就指给你看布朗农夫家的男孩在哪儿。”
 
-"我——我怕。"快乐杰克老实承认。
+“我——我怕。”快乐杰克老实承认。
 
-"嚯！有什么好怕的，"汤米·蒂特把话说得钉是钉、铆是铆，"别做胆小鬼。想想布朗农夫家的男孩是怎么把你从黄鼠狼影子手里救下来的。来吧！嘀，嘀，嘀，来吧！"说完，汤米一飞，到了房子旁边那棵树上。
+“嚯！有什么好怕的，”汤米·蒂特把话说得钉是钉、铆是铆，“别做胆小鬼。想想布朗农夫家的男孩是怎么把你从黄鼠狼影子手里救下来的。来吧！嘀，嘀，嘀，来吧！”说完，汤米一飞，到了房子旁边那棵树上。
 
-快乐杰克爬上老石墙，左看看，右看看。什么都瞧不出来可怕的。他跳下墙，跑了几步。心又虚了，慌慌张张逃回老石墙。过了几分钟再试一回，一阵莫名其妙的害怕又把他撵了回来。第三回，他咬紧牙关，翻来覆去对自己说："我行！我行！我行！"使出全身的劲儿跑了过去。眨眼工夫，他就穿过了院子，上了那棵大树，心口怦怦地跳，全是兴奋劲儿。
+快乐杰克爬上老石墙，左看看，右看看。什么都瞧不出来可怕的。他跳下墙，跑了几步。心又虚了，慌慌张张逃回老石墙。过了几分钟再试一回，一阵莫名其妙的害怕又把他撵了回来。第三回，他咬紧牙关，翻来覆去对自己说：“我行！我行！我行！”使出全身的劲儿跑了过去。眨眼工夫，他就穿过了院子，上了那棵大树，心口怦怦地跳，全是兴奋劲儿。
 
 ===Original===
 "Dee, dee, dee," called Tommy Tit.
@@ -1211,11 +1210,11 @@ Happy Jack looked over to the house, and there sat Tommy on a windowsill, helpin
 Something like shame that such a little fellow as Tommy Tit should dare to go where he did not, crept into Happy Jack's heart. With a quick little run and jump he was on the sill, and a second later he was staring in at all the strange things inside. At first he didn't see anything of Farmer Brown's boy, but in a few minutes he made him out. He was lying down all covered over except his head. There *was* something the matter with him. Happy Jack didn't need to be told that, and a great pity filled his heart. He wanted to do something for Farmer Brown's boy.
 
 ===Chinese===
-"嘀，嘀，嘀。"汤米·蒂特叫道。
+“嘀，嘀，嘀。”汤米·蒂特叫道。
 
 快乐杰克朝房子那边一望，汤米正坐在窗台上，享用着那些看上去顶好吃顶好吃的碎核桃呢。那模样馋得快乐杰克直流口水。一根长长的树枝垂在窗户上头，几乎要碰到窗台了。快乐杰克壮着胆子走到半道，停住了。不知怎么，离那扇窗户这么近，他觉得危险得很。
 
-"来呀！来呀！你怕什么呀？"汤米喊道。
+“来呀！来呀！你怕什么呀？”汤米喊道。
 
 一股说不出的羞臊涌进快乐杰克心里：汤米·蒂特这么个小不点儿都敢去的地方，他倒不敢去。他几步小跑加一跳，上了窗台，一秒钟后，他已经瞪大眼睛，盯着屋里那些稀奇古怪的东西看了。起初他没瞧见布朗农夫家的男孩，几分钟后才认出来。他躺着呢，浑身上下都盖着，只露个脑袋。他身上确实是有点儿不对劲。不用谁告诉，快乐杰克也知道，一股大大的怜惜涌满他的心头。他想为布朗农夫家的男孩做点儿什么。
 
@@ -1241,11 +1240,11 @@ Happy Jack had been so troubled by what he saw that he had hardly tasted the nut
 
 从布朗农夫家回来的路上，松鼠快乐杰克一路都在琢磨他看见的那一幕，怎么想也想不明白。他从窗户里窥了一眼，看见布朗农夫家的男孩浑身盖得严严实实躺着，只露着脑袋。快乐杰克看得不很清楚，可不知怎么，那颗脑袋看着就是不对劲。有一点是肯定的：布朗农夫家的男孩身上出了毛病。要不是出了毛病，他才不会一动不动地那么躺着呢。
 
-看见的那一幕让快乐杰克心里七上八下，窗台上找来的坚果，他几乎没尝出味儿来。"明天我还要去看他一趟。"他和汤米·蒂特回到绿森林的时候，他说。
+看见的那一幕让快乐杰克心里七上八下，窗台上找来的坚果，他几乎没尝出味儿来。“明天我还要去看他一趟。”他和汤米·蒂特回到绿森林的时候，他说。
 
-"那当然，"汤米答道，"我早料到你会去。明天还是那个钟点，我来叫你。你上那儿去不再害怕了吧？"
+“那当然，”汤米答道，“我早料到你会去。明天还是那个钟点，我来叫你。你上那儿去不再害怕了吧？”
 
-"不——不怕。"快乐杰克慢慢地答。说实话，他还是有点儿怕。在他看来，穿过那片敞开的院子，真是件胆大包天的事，不过既然平安走过了一回，他知道下一回就容易些了。果然。第二天早晨，他和汤米·蒂特照旧去了，这一回，快乐杰克头一次试就一溜烟穿过了院子。屋里的一切跟前一天一个样。他们看得见布朗农夫家的男孩，男孩却看不见他们。汤米·蒂特正要敲敲窗户，让他们知道自己来了，忽听屋里一扇门开了，走进来的是布朗太太。这一下把他们吓坏了：汤米·蒂特一颗坚果没尝就飞走了，快乐杰克慌慌张张往窗户旁边的大树上爬，差点儿摔下来。要知道，他们从来没跟布朗太太打过交道，她这么突然一进来，把他们吓得不轻。他们连想都没想：中间隔着一扇窗户呢，其实没什么可怕的。他们怎么也弄不明白那种怪东西，看得见那头，又进不去那头。要是他们看见布朗太太走到窗前，往窗台上又添了些碎核桃，也许就不那么怕了。可他们吓坏了，头也不回地跑了，这些事儿他们一概不知道。
+“不——不怕。”快乐杰克慢慢地答。说实话，他还是有点儿怕。在他看来，穿过那片敞开的院子，真是件胆大包天的事，不过既然平安走过了一回，他知道下一回就容易些了。果然。第二天早晨，他和汤米·蒂特照旧去了，这一回，快乐杰克头一次试就一溜烟穿过了院子。屋里的一切跟前一天一个样。他们看得见布朗农夫家的男孩，男孩却看不见他们。汤米·蒂特正要敲敲窗户，让他们知道自己来了，忽听屋里一扇门开了，走进来的是布朗太太。这一下把他们吓坏了：汤米·蒂特一颗坚果没尝就飞走了，快乐杰克慌慌张张往窗户旁边的大树上爬，差点儿摔下来。要知道，他们从来没跟布朗太太打过交道，她这么突然一进来，把他们吓得不轻。他们连想都没想：中间隔着一扇窗户呢，其实没什么可怕的。他们怎么也弄不明白那种怪东西，看得见那头，又进不去那头。要是他们看见布朗太太走到窗前，往窗台上又添了些碎核桃，也许就不那么怕了。可他们吓坏了，头也不回地跑了，这些事儿他们一概不知道。
 
 ===Original===
 The next morning Tommy Tit was on hand as usual, but he found Happy Jack a little doubtful about paying another visit. He wasn't wholly over his scare of the day before. It took him some time to make up his mind to go, but finally he did. This time when they reached the tree close by the house, they found a great surprise awaiting them. Farmer Brown's boy was sitting just inside the window, looking out. At least, they thought it was Farmer Brown's boy, but when they got a little nearer, they grew doubtful. It looked like Farmer Brown's boy, and yet it didn't. His cheeks stuck way out just as Striped Chipmunk's do when he has them stuffed full of corn or nuts.
@@ -1259,7 +1258,7 @@ But what was the matter with Farmer Brown's boy? Happy Jack puzzled over it all 
 ===Chinese===
 第二天早晨，汤米·蒂特照旧来了，却发现快乐杰克对再去拜访有点儿打鼓。前一天的惊吓他还没缓过劲儿来呢。他磨蹭了好一会儿才拿定主意，可最后还是去了。这一回，他们到了房子旁边的大树，一个大大的意外正等着他们。布朗农夫家的男孩就坐在窗户里头，朝外望着呢。至少，他们以为那是布朗农夫家的男孩，可凑近一点儿，又拿不准了。看着像布朗农夫家的男孩，又不太像。他的腮帮子鼓得老高，就像花栗鼠条纹塞满了玉米或者坚果的时候那样。
 
-快乐杰克瞪大眼睛使劲儿瞅。"我的天哪，原来他把吃的东西也这么随身带着呀！"他惊呼，"我琢磨着，那多难受呀。"
+快乐杰克瞪大眼睛使劲儿瞅。“我的天哪，原来他把吃的东西也这么随身带着呀！”他惊呼，“我琢磨着，那多难受呀。”
 
 这话要是让布朗农夫家的男孩听见了，他一定会试着笑一笑，他要是笑呀——唉，光是他看见汤米·蒂特和快乐杰克时想笑一笑，就够他受的了。他嘴上压根儿笑不出来，反倒把脸拧成了一团，两手捂住了腮帮子。快乐杰克和汤米·蒂特摸不着头脑，过了好一会儿才敢肯定：那真的是布朗农夫家的男孩，真的没什么可怕的。可等他们终于壮着胆子上了窗台，一边捡坚果吃，一边看见他眼睛里的笑意——虽然他的嘴一点儿也笑不动——他们知道那就是他，而且他为他们的来访高兴。这下他们自己也高兴了。
 
@@ -1315,13 +1314,13 @@ Farmer Brown's boy laughed, and putting the rest of the nuts outside, he closed 
 "Pooh, that's nothing!" replied Tommy, when he had heard about it. "I've done that often."
 
 ===Chinese===
-"来呀，你这个小捣蛋，"他说，"到这会儿了，你总该把我认识得够熟了吧，知道我不会伤害你，也不会让任何坏事落到你头上。快点儿呀，我总不能在这儿站一整天。你瞧，我的腮腺炎刚好，要是着了凉，说不定又要病倒。快过来吧，让我瞧瞧你多勇敢。"
+“来呀，你这个小捣蛋，”他说，“到这会儿了，你总该把我认识得够熟了吧，知道我不会伤害你，也不会让任何坏事落到你头上。快点儿呀，我总不能在这儿站一整天。你瞧，我的腮腺炎刚好，要是着了凉，说不定又要病倒。快过来吧，让我瞧瞧你多勇敢。”
 
-当然，快乐杰克听不懂他说的话。要能听懂，他也许就猜到了：正是腮腺炎，害得布朗农夫家的男孩看起来那么像塞了满腮帮子坚果的花栗鼠条纹。不过，快乐杰克虽然听不懂布朗农夫家男孩说的话，要弄明白"想要那些坚果就得自己去拿"，倒一点儿不难。于是他终于鼓起勇气，把头伸了进去。什么事儿也没有，他就整个儿钻了进去，坐在里头的窗台上。然后他伸长了身子探呀探，探到差点儿栽下去也没掉下来，总算够着了一颗，一抓到，他就闪身出屋，躲到外头吃去了。
+当然，快乐杰克听不懂他说的话。要能听懂，他也许就猜到了：正是腮腺炎，害得布朗农夫家的男孩看起来那么像塞了满腮帮子坚果的花栗鼠条纹。不过，快乐杰克虽然听不懂布朗农夫家男孩说的话，要弄明白“想要那些坚果就得自己去拿”，倒一点儿不难。于是他终于鼓起勇气，把头伸了进去。什么事儿也没有，他就整个儿钻了进去，坐在里头的窗台上。然后他伸长了身子探呀探，探到差点儿栽下去也没掉下来，总算够着了一颗，一抓到，他就闪身出屋，躲到外头吃去了。
 
 布朗农夫家的男孩笑了，把剩下的坚果都摆到窗台外头，关上了窗户。快乐杰克吃了个饱，然后一溜烟跑回绿森林。他得意得不得了。他觉得自己非常非常勇敢，急着要讲给山雀汤米·蒂特听——那天早晨汤米没跟他一块儿来——讲讲他有多么多么勇敢。
 
-"嚯，那算什么呀！"汤米听完了回了一句，"这种事我干过多少回了。"
+“嚯，那算什么呀！”汤米听完了回了一句，“这种事我干过多少回了。”
 
 ## XXII. Happy Jack Dares Tommy Tit / 二十二、快乐杰克激汤米·蒂特
 
@@ -1345,7 +1344,7 @@ That was what had spoiled the day for Happy Jack. He knew that if Tommy Tit said
 
 > ——快乐杰克
 
-不知怎么，快乐杰克这一天的兴致全叫浇灭了。他知道不该让它浇灭，可它偏偏就浇灭了。要知道，他本来就得意得不得了，因为他觉得自己是个天不怕地不怕的勇敢家伙——他真的进过布朗农夫家的屋子呀。这份得意他按都按不住。可等他把这事儿讲给山雀汤米·蒂特听，汤米却说："嚯！这种事我干过多少回了。"
+不知怎么，快乐杰克这一天的兴致全叫浇灭了。他知道不该让它浇灭，可它偏偏就浇灭了。要知道，他本来就得意得不得了，因为他觉得自己是个天不怕地不怕的勇敢家伙——他真的进过布朗农夫家的屋子呀。这份得意他按都按不住。可等他把这事儿讲给山雀汤米·蒂特听，汤米却说：“嚯！这种事我干过多少回了。”
 
 就是这句话，把快乐杰克一整天的兴致给毁了。他知道，汤米·蒂特要是说自己干过什么事，那就是真的干过，因为汤米从来只说实话，半句假话也没有。这么一来，快乐杰克原来也没那么了不起地勇敢，根本没什么可吹的。这让他憋气得很。他竟然硬要自己相信，这全是汤米·蒂特的错，他要找机会扳回来。这一天剩下的工夫他都在琢磨这件事，当天夜里快睡着的时候，一个主意冒了出来。
 
@@ -1359,19 +1358,19 @@ The next morning when he reached the tree close by Farmer Brown's house, he foun
 But Tommy wasn't anything of the kind. "Dee, dee, dee! Come on!" he cried, and flitted over and helped himself to a cracked nut and was back with it before Happy Jack could make up his mind to jump down inside. Of course now that he had dared Tommy Tit, and Tommy had taken the dare, he just had to do it too. It looked a long way in to where Farmer Brown's boy was standing. Twice he started and turned back. Then he heard Tommy Tit chuckle. That was too much. He wouldn't be laughed at. He just wouldn't. He scampered across, grabbed a nut, and rushed back to the windowsill, where he ate the nut. It was easier to go after the second nut, and when he went for the third, he had made up his mind that it was perfectly safe in there, and so he sat up on a chair and ate it. Presently he felt quite at home, and when he had eaten all the nuts he wanted, he ran all around the room, examining all the strange things there.
 
 ===Chinese===
-"我知道怎么办啦！我要激汤米，看他敢不敢跟我一样，一直进到布朗农夫家的屋子里头去！"他喊出声来，然后睡着了，梦里他成了天底下有史以来最大胆、最勇敢的松鼠。
+“我知道怎么办啦！我要激汤米，看他敢不敢跟我一样，一直进到布朗农夫家的屋子里头去！”他喊出声来，然后睡着了，梦里他成了天底下有史以来最大胆、最勇敢的松鼠。
 
 第二天早晨，他到了布朗农夫家旁边的大树，发现汤米·蒂特早到了，正等得不耐烦地飞来飞去，扯着嗓子叫——其实也响不到哪儿去，要知道，汤米是个小小的家伙，嗓门大不了。可他在使出全身劲儿叫布朗农夫家的男孩。要知道，窗台上一颗坚果也没有，窗户也关着。不一会儿，布朗农夫家的男孩走到窗前，把窗户打开了。可他一颗坚果也没摆出来。汤米·蒂特立刻飞上了窗台，快乐杰克为了显着自己一样勇敢，也跟了过去。朝里一望，他们看见布朗农夫家的男孩站在屋子正中间，端着一盘坚果，朝他们笑呢。快乐杰克要试一试头天夜里想好的主意，机会来了。
 
-"你敢不敢一直进到里头，拿一颗坚果来？"他对汤米·蒂特说。他盼着汤米害怕。
+“你敢不敢一直进到里头，拿一颗坚果来？”他对汤米·蒂特说。他盼着汤米害怕。
 
-可汤米压根儿没有一丁点儿害怕。"嘀，嘀，嘀！瞧我的！"他喊了一声，飞过去捡了一颗碎核桃，等快乐杰克还在拿不定主意要不要往里跳的时候，他已经叼着核桃回来了。当然啦，如今是他激的汤米·蒂特，汤米也接了招，那他自己说什么也得照办。从窗台到布朗农夫家的男孩站的地方，看着好远好远。他起了两回头，又退了两回。后来他听见汤米·蒂特咯咯偷笑。这可忍不了。他才不要让人笑话呢。说什么也不要。他一阵小跑冲了过去，抓起一颗核桃，又冲回窗台，坐在那儿吃。去拿第二颗就容易些了，等到去拿第三颗的时候，他已经认定屋里头平安无事，索性坐在一把椅子上吃了起来。不一会儿，他就跟在自己家一样自在了，把想吃的坚果都吃够了，还在屋子里到处跑，把那些稀奇古怪的东西一件一件看个够。
+可汤米压根儿没有一丁点儿害怕。“嘀，嘀，嘀！瞧我的！”他喊了一声，飞过去捡了一颗碎核桃，等快乐杰克还在拿不定主意要不要往里跳的时候，他已经叼着核桃回来了。当然啦，如今是他激的汤米·蒂特，汤米也接了招，那他自己说什么也得照办。从窗台到布朗农夫家的男孩站的地方，看着好远好远。他起了两回头，又退了两回。后来他听见汤米·蒂特咯咯偷笑。这可忍不了。他才不要让人笑话呢。说什么也不要。他一阵小跑冲了过去，抓起一颗核桃，又冲回窗台，坐在那儿吃。去拿第二颗就容易些了，等到去拿第三颗的时候，他已经认定屋里头平安无事，索性坐在一把椅子上吃了起来。不一会儿，他就跟在自己家一样自在了，把想吃的坚果都吃够了，还在屋子里到处跑，把那些稀奇古怪的东西一件一件看个够。
 
 ===Original===
 This was a little more than Tommy Tit could make up his mind to do. He wasn't afraid to fly in for a nut and then fly out again, but he couldn't feel easy inside a house like that. Of course, this made Happy Jack feel good all over. You see, he felt that now he really did have something to boast about. No one else in all the Green Forest or on the Green Meadows could say that they had been all over Farmer Brown's boy's room as he had. Happy Jack swelled himself out at the thought. Now everybody would say, "What a bold fellow!"
 
 ===Chinese===
-这件事儿，汤米·蒂特可就拿不定主意了。飞进去叼颗核桃再飞出来，他不怕；可在那么一间屋子里待着，他怎么也踏实不下来。这自然让快乐杰克浑身舒坦。要知道，他觉得这回自己可真有得吹了。整个绿森林、整片绿草地，再没有谁能说自己像他这样把布朗农夫家的男孩的屋子逛了个遍。这么一想，快乐杰克把胸脯挺得老高。往后谁见了都得说："好一个勇敢的家伙！"
+这件事儿，汤米·蒂特可就拿不定主意了。飞进去叼颗核桃再飞出来，他不怕；可在那么一间屋子里待着，他怎么也踏实不下来。这自然让快乐杰克浑身舒坦。要知道，他觉得这回自己可真有得吹了。整个绿森林、整片绿草地，再没有谁能说自己像他这样把布朗农夫家的男孩的屋子逛了个遍。这么一想，快乐杰克把胸脯挺得老高。往后谁见了都得说：“好一个勇敢的家伙！”
 
 ## XXIII. Sammy Jay Is Quite Upset / 二十三、松鸦萨米大为震惊
 
@@ -1393,7 +1392,7 @@ But now he felt that he dared do a thing that not one of them dared do. He dared
 
 能把得意劲儿憋在肚子里不露出来的人，少之又少。松鼠快乐杰克可憋不住。只消瞧他一眼，你就知道他为某件事美得不行。他以为没人瞧着的时候，居然踱起了方步。这一切都因为他觉得自己是个天大的勇敢家伙。这对快乐杰克可是头一遭的新鲜感觉。他知道，邻居们都觉得他胆子小，他也许多少回眼馋——真的是眼馋——臭鼬吉米呀、狐狸雷迪呀、负鼠比利大叔呀，甚至松鸦萨米呀，因为他们干的事那么大胆，居然不怕猎犬鲍泽，敢闯布朗农夫家的院子和鸡舍。
 
-可如今他觉得，自己敢做他们谁也不敢做的事了。他敢径直走进布朗农夫的家，还在布朗农夫家的男孩的屋里就跟在自己家一样自在。他觉得自己是个了不得的勇敢家伙。要知道，他把一件事忘得一干二净了。他忘了自己早就明白"爱能赶走怕"，忘了在别人眼里走进布朗农夫的家也许像天大的壮举，其实一点儿也谈不上大胆，因为他自始至终都确信，不会有什么坏事落到自己头上。做一件你根本不怕做的事，从来算不上勇敢。头一回从那扇开着的窗户钻进去，才算得上勇敢，因为那时候他还怕；如今他不怕了，所以这事儿既算不上勇敢，也算不上大胆。
+可如今他觉得，自己敢做他们谁也不敢做的事了。他敢径直走进布朗农夫的家，还在布朗农夫家的男孩的屋里就跟在自己家一样自在。他觉得自己是个了不得的勇敢家伙。要知道，他把一件事忘得一干二净了。他忘了自己早就明白“爱能赶走怕”，忘了在别人眼里走进布朗农夫的家也许像天大的壮举，其实一点儿也谈不上大胆，因为他自始至终都确信，不会有什么坏事落到自己头上。做一件你根本不怕做的事，从来算不上勇敢。头一回从那扇开着的窗户钻进去，才算得上勇敢，因为那时候他还怕；如今他不怕了，所以这事儿既算不上勇敢，也算不上大胆。
 
 ===Original===
 Tommy Tit the Chickadee knew all this, and he used to chuckle to himself as he saw how proud of himself Happy Jack was, but he said nothing to anyone about it. Of course, it wasn't long before others began to notice Happy Jack's pride. One of the first was Sammy Jay. There is very little that escapes Sammy Jay's sharp eyes. Silently stealing through the Green Forest early one morning, he surprised Happy Jack strutting.
@@ -1411,15 +1410,15 @@ Sammy Jay actually laughed right out. "Go ahead. Wherever you go, I'll go," he d
 ===Chinese===
 这一切，山雀汤米·蒂特心里明镜似的，眼看着快乐杰克那么自我陶醉，他常在心里暗暗发笑，却对谁也没提过。当然，没多久，别的家伙也开始留意快乐杰克的得意劲儿了。头一个留意的就是松鸦萨米。萨米的尖眼睛，几乎什么都逃不过。一天大清早，他悄悄地、悄悄地穿过绿森林，正撞见快乐杰克在踱方步。
 
-"哼，"他说，"你有什么好神气的？"
+“哼，”他说，“你有什么好神气的？”
 
-一个念头像闪电一样击中快乐杰克：露一手的机会来了，正好显显他如今有多大胆。"你好呀，萨米！"他大声说，"今天早晨觉得自己很勇敢吗？"
+一个念头像闪电一样击中快乐杰克：露一手的机会来了，正好显显他如今有多大胆。“你好呀，萨米！”他大声说，“今天早晨觉得自己很勇敢吗？”
 
-"我勇敢？你说什么呢？我要是像你这么胆小，才不会跟人家谈什么勇敢呢。你要是有敢做而我不敢做的事，那可真是天下奇闻。"松鸦萨米回敬道。
+“我勇敢？你说什么呢？我要是像你这么胆小，才不会跟人家谈什么勇敢呢。你要是有敢做而我不敢做的事，那可真是天下奇闻。”松鸦萨米回敬道。
 
-"来呀！"快乐杰克喊道，"我要去吃早饭了，你敢不敢跟我来！"
+“来呀！”快乐杰克喊道，“我要去吃早饭了，你敢不敢跟我来！”
 
-松鸦萨米当真笑出了声。"你走你的。你上哪儿，我跟哪儿。"他夸下海口。
+松鸦萨米当真笑出了声。“你走你的。你上哪儿，我跟哪儿。”他夸下海口。
 
 ===Original===
 Happy Jack started right away for Farmer Brown's house, and Sammy followed. Through the Old Orchard, across the dooryard and into the big maple tree Happy Jack led the way, and Sammy followed, all the time wondering what was up. He had been there many times. In fact, he had had many a good meal of suet there during the cold weather, for Farmer Brown's boy had kept a big piece tied to a branch of the maple tree for those who were hungry.
@@ -1439,9 +1438,9 @@ When Sammy saw Happy Jack disappear inside he gave a little gasp. When he looked
 
 看见快乐杰克跳上窗台，萨米有点儿吃惊。不过，等确认四下没人的时候，他自己也上过那窗台不止一回，还吃过上头找到的碎核桃呢。
 
-"来呀！"快乐杰克喊道，眼睛闪闪发亮。
+“来呀！”快乐杰克喊道，眼睛闪闪发亮。
 
-松鸦萨米暗暗一笑。"他当我不敢上那儿去呢，"他心想，"哼，我要让他吃一惊。"
+松鸦萨米暗暗一笑。“他当我不敢上那儿去呢，”他心想，“哼，我要让他吃一惊。”
 
 他急忙扫了一眼，确信附近没有危险，就张开翅膀，要跟着快乐杰克上窗台。快乐杰克等确认他真的跟上来了，就从开着的窗户滑进屋里，一溜烟跑到屋子那头的一张桌子跟前，就着桌上的一盘坚果吃了起来。
 
@@ -1489,7 +1488,7 @@ Happy Jack's eyes grew wide with fear. Would Shadow find his tracks? It looked v
 
 快乐杰克吓得眼睛越睁越大。影子会找到他的脚印吗？看上去影子正是朝快乐杰克的家去的，快乐杰克心里庆幸，非常庆幸，庆幸那个噩梦惊醒了他，让他坐立不安跑了出来。要不然，他说不定就在自家被窝里被逮个正着。影子快到快乐杰克家门口了，忽然鼻子贴着雪地刹住，急急地嗅。接着他一转身，鼻子贴着雪地，直直朝快乐杰克待的那棵树奔来。快乐杰克再也不敢看下去了。他明白了，影子找到了他的踪迹，接下来，就是一场逃命的奔跑了。
 
-"我的梦成真啦！"他一边跑一边哭，"我的梦成真啦，我可怎么办呀！"可他还是一个劲儿地跑，能跑多快跑多快——说真的，这也是唯一能做的事。
+“我的梦成真啦！”他一边跑一边哭，“我的梦成真啦，我可怎么办呀！”可他还是一个劲儿地跑，能跑多快跑多快——说真的，这也是唯一能做的事。
 
 ## XXV. Happy Jack Has a Happy Thought / 二十五、快乐杰克急中生智
 
@@ -1539,13 +1538,13 @@ But when that scent led him out on a branch the tip of which brushed against Far
 But Happy Jack had. He had gone inside that window.
 
 ===Chinese===
-于是他跟着快乐杰克穿过院子，上了枫树。他不慌不忙地爬，因为他从快乐杰克跑的样子看出来，他差不多力气用尽了。"他别想逃出这棵树。"影子边爬边想。他满心以为，会在树顶附近找到快乐杰克，蜷成可怜巴巴的一小团。你们想想吧，等他发现快乐杰克不见了踪影，他有多吃惊。他揉了揉那双凶巴巴的小红眼睛，那双眼睛比先前更凶、更红了。
+于是他跟着快乐杰克穿过院子，上了枫树。他不慌不忙地爬，因为他从快乐杰克跑的样子看出来，他差不多力气用尽了。“他别想逃出这棵树。”影子边爬边想。他满心以为，会在树顶附近找到快乐杰克，蜷成可怜巴巴的一小团。你们想想吧，等他发现快乐杰克不见了踪影，他有多吃惊。他揉了揉那双凶巴巴的小红眼睛，那双眼睛比先前更凶、更红了。
 
-"这上头准有树洞。"他嘟囔着，"我顺着他的脚印味儿找，准能找到他。"
+“这上头准有树洞。”他嘟囔着，“我顺着他的脚印味儿找，准能找到他。”
 
 可当这股气味引着他跑到一根树枝上、树枝的梢儿正蹭着布朗农夫家的房子时，影子又吃了一惊。快乐杰克踪影全无。他不可能上屋顶去了。除非——除非。影子直勾勾地盯住一扇窗，那窗户开着约莫两英寸宽的一条缝。
 
-"他不可能！"影子嘟囔着，"他不敢。他不可能！"
+“他不可能！”影子嘟囔着，“他不敢。他不可能！”
 
 可快乐杰克就是进了。他钻进那扇窗户里头去了。
 
@@ -1569,7 +1568,7 @@ On this particular morning Farmer Brown had called him, and he had replied with 
 
 有些男孩子，到点儿上床睡觉那么难，早晨起床就更难，这不是怪事吗？布朗农夫家的男孩正是这样。我想，不这样的话，他就算不上一个真正的男孩了。当然啦，他害腮腺炎病着的时候，不用起床；腮腺炎将养的时候，早晨他想睡多久，他妈妈就让他睡多久。那自然很舒服，可等他病好了、该起床了，起床就更难了。夏天早起还不算什么，冬天嘛——唉，冬天里布朗农夫家的男孩唯一不喜欢的就是这个了。
 
-这天早晨，布朗农夫叫过他，他睡意惺忪地应了声"好"，一翻身又睡着了。两分钟后他做起了梦，好像天底下根本没有"该做的事"这一说。起初那些梦非常美好，真的非常美好。可忽然间，梦变了。一个可怕的怪物在追他。那怪物有茶碟那么大的大红眼睛，嘴里喷着火星。它有冰夹子那么大的大爪子，吼起来像狮子。梦里，布朗农夫家的男孩没命地跑。接着他绊了一跤摔倒了，不知怎么就是爬不起来。可怕的怪物越来越近。布朗农夫家的男孩想尖叫，却叫不出来。他吓得连声音都没了。可怕的怪物已经压到他头顶上，伸出一只带大爪子的巨掌。一只爪子碰着了他的脸蛋，火辣辣的，像着了火。
+这天早晨，布朗农夫叫过他，他睡意惺忪地应了声“好”，一翻身又睡着了。两分钟后他做起了梦，好像天底下根本没有“该做的事”这一说。起初那些梦非常美好，真的非常美好。可忽然间，梦变了。一个可怕的怪物在追他。那怪物有茶碟那么大的大红眼睛，嘴里喷着火星。它有冰夹子那么大的大爪子，吼起来像狮子。梦里，布朗农夫家的男孩没命地跑。接着他绊了一跤摔倒了，不知怎么就是爬不起来。可怕的怪物越来越近。布朗农夫家的男孩想尖叫，却叫不出来。他吓得连声音都没了。可怕的怪物已经压到他头顶上，伸出一只带大爪子的巨掌。一只爪子碰着了他的脸蛋，火辣辣的，像着了火。
 
 ===Original===
 With a yell, a real, genuine yell, Farmer Brown's boy awoke and sprang out of bed. For a minute he couldn't think where he was. Then with a sigh of relief he realized that he was safe in his own snug little room with the first Jolly Little Sunbeam creeping in at the window to wish him good morning and chide him for being such a lazy fellow. A thump and a scurry of little feet caught his attention, and he turned to see a Gray Squirrel running for the open window. It jumped up on the sill, looked out, then jumped down inside again, and ran over to a corner of the room, where he crouched as if in great fear. It was clear that he had been badly frightened by the yell of Farmer Brown's boy, and that he was still more frightened by something he had seen when he looked out of the window.
@@ -1585,17 +1584,17 @@ He went over to the window and looked out. A movement in the big maple tree just
 "Coming!" replied Farmer Brown's boy as he put Happy Jack on the table by a dish of nuts and began to scramble into his clothes.
 
 ===Chinese===
-"哇——"布朗农夫家的男孩大叫一声，一声真真正正的大叫，惊醒了，从床上蹦了起来。有一分钟，他闹不清自己在哪儿。接着他长出一口气，明白过来：他正安安稳稳待在自己温暖的小屋里，第一缕快活的小阳光正从窗户爬进来，跟他道早安，还数落他这个小懒虫呢。砰的一声，接着一阵小爪子急促的响动，引起了他的注意，他回头一看，一只灰松鼠正朝开着的窗户逃去。它跳上窗台，朝外张望，又跳回屋里，跑到屋子的一角蹲下，那样子像是吓坏了。明摆着，布朗农夫家男孩的一声大叫把它吓得不轻，而它朝窗外一望看见的东西，把它吓得更厉害。
+“哇——”布朗农夫家的男孩大叫一声，一声真真正正的大叫，惊醒了，从床上蹦了起来。有一分钟，他闹不清自己在哪儿。接着他长出一口气，明白过来：他正安安稳稳待在自己温暖的小屋里，第一缕快活的小阳光正从窗户爬进来，跟他道早安，还数落他这个小懒虫呢。砰的一声，接着一阵小爪子急促的响动，引起了他的注意，他回头一看，一只灰松鼠正朝开着的窗户逃去。它跳上窗台，朝外张望，又跳回屋里，跑到屋子的一角蹲下，那样子像是吓坏了。明摆着，布朗农夫家男孩的一声大叫把它吓得不轻，而它朝窗外一望看见的东西，把它吓得更厉害。
 
-布朗农夫家的男孩恍然大悟。"快乐杰克，你这个小捣蛋，我怕得要死的那个可怕怪物，我猜就是你呀！"他喊道，"我猜你就趴在我床上，我脸上碰到的爪子就是你的爪子。可你怎么了？瞧你吓得，都快吓死了。"
+布朗农夫家的男孩恍然大悟。“快乐杰克，你这个小捣蛋，我怕得要死的那个可怕怪物，我猜就是你呀！”他喊道，“我猜你就趴在我床上，我脸上碰到的爪子就是你的爪子。可你怎么了？瞧你吓得，都快吓死了。”
 
 他走到窗前朝外望。大枫树里头一阵响动引起了他的注意。他看见一个细长的白影子蹿下树去，不见了。他知道那是谁。是黄鼠狼影子。
 
-"原来那只讨厌的黄鼠狼又追你了，你就跑来找我帮忙，"他温柔地说，一边哄着快乐杰克到自己跟前来，"以后呀，一回也不用怕，就来这儿。可怜的小家伙，你浑身都在发抖。我知道黄鼠狼追你是什么滋味儿。你呀，跟我梦里被怪物追的感觉准是一个样。哎呀，你的爪子碰我脸那一下，可真把我吓了一大跳！"他一边说，一边轻轻地抚摸快乐杰克，快乐杰克也由着他摸。
+“原来那只讨厌的黄鼠狼又追你了，你就跑来找我帮忙，”他温柔地说，一边哄着快乐杰克到自己跟前来，“以后呀，一回也不用怕，就来这儿。可怜的小家伙，你浑身都在发抖。我知道黄鼠狼追你是什么滋味儿。你呀，跟我梦里被怪物追的感觉准是一个样。哎呀，你的爪子碰我脸那一下，可真把我吓了一大跳！”他一边说，一边轻轻地抚摸快乐杰克，快乐杰克也由着他摸。
 
-"吃早饭啦！"楼下有人喊。
+“吃早饭啦！”楼下有人喊。
 
-"来啦！"布朗农夫家的男孩应了一声，把快乐杰克放到桌上一盘坚果旁边，手忙脚乱地穿起衣服来。
+“来啦！”布朗农夫家的男孩应了一声，把快乐杰克放到桌上一盘坚果旁边，手忙脚乱地穿起衣服来。
 
 ## XXVII. Happy Jack Is Afraid to Go Home / 二十七、快乐杰克不敢回家
 
@@ -1634,14 +1633,14 @@ Happy Jack said this over and over as he sat in the maple tree, trying to decide
 Because he didn't dare to go back to the Green Forest, he spent most of the day in the big maple tree close to Farmer Brown's house. The window had been closed, so he couldn't go inside. He looked at it longingly a great many times during the day, hoping that he would find it open. But he didn't. You see, it was opened only at night when Farmer Brown's boy went to bed, so that he would have plenty of fresh air all night. Of course Happy Jack didn't know that. All his life he had had plenty of fresh air all the time, and he couldn't understand how people could live in houses all shut up.
 
 ===Chinese===
-"哎呀，哎呀！我该怎么办？
+“哎呀，哎呀！我该怎么办？
 我没有了家，所以
 想找个又暖和、又安稳、又安全的地方，
-我呀，没处可去！"
+我呀，没处可去！”
 
 快乐杰克坐在枫树上，把这几句翻来覆去地念，苦苦想主意，看看到底怎么办才好。
 
-"真奇怪，那只松鼠怎么了。看样子他骂骂咧咧的。"布朗太太朝窗外望着说。这正说明，我们不了解人家的底细，就多容易误会人家呀。布朗太太以为快乐杰克在骂人，其实他从头到尾只是又怕又愁，正琢磨着能上哪儿去、做什么才能躲开黄鼠狼影子，心里踏实。
+“真奇怪，那只松鼠怎么了。看样子他骂骂咧咧的。”布朗太太朝窗外望着说。这正说明，我们不了解人家的底细，就多容易误会人家呀。布朗太太以为快乐杰克在骂人，其实他从头到尾只是又怕又愁，正琢磨着能上哪儿去、做什么才能躲开黄鼠狼影子，心里踏实。
 
 因为不敢回绿森林，那一天的大部分工夫，他都待在布朗农夫家旁边的大枫树上。窗户已经关上了，他进不去。一整天，他眼巴巴地望着那扇窗户不知多少回，盼着看见它开着。可它没开。要知道，那扇窗户只在夜里布朗农夫家的男孩上床睡觉的时候才打开，好让他整夜都有新鲜空气。当然，快乐杰克不懂这个。他这辈子时时处处都有的是新鲜空气，他怎么也弄不明白，人怎么能住在关得严严实实的屋子里。
 
@@ -1655,13 +1654,13 @@ Then Farmer Brown's boy noticed how forlorn Happy Jack looked. He remembered Hap
 "I know what's the matter!" he cried. "It's that Weasel. The poor little chap is afraid to go home. We must see what we can do for him. I wonder if he will stay if I make a new house for him. I believe I'll try it and see."
 
 ===Chinese===
-那天下午晚些时候，在学校待了一天的布朗农夫家的男孩，打着口哨进了院子。他一眼就看见了快乐杰克。"哟！你又来啦！一天一顿好饭还不够吗？"他喊道。
+那天下午晚些时候，在学校待了一天的布朗农夫家的男孩，打着口哨进了院子。他一眼就看见了快乐杰克。“哟！你又来啦！一天一顿好饭还不够吗？”他喊道。
 
-"它在这儿待了一整天了。"他妈妈说——她正好走到门口，听见了他的话，"我不知道它怎么了。"
+“它在这儿待了一整天了。”他妈妈说——她正好走到门口，听见了他的话，“我不知道它怎么了。”
 
 这工夫，布朗农夫家的男孩才留意到快乐杰克那副孤苦伶仃的模样。他想起了那天早晨快乐杰克吓得魂飞魄散的样子。
 
-"我知道是怎么回事了！"他喊道，"是那只黄鼠狼。可怜的小家伙，他不敢回家了。咱们得想想能为他做点儿什么。要是我给他做个新房子，不知道他肯不肯住。我打算试试看。"
+“我知道是怎么回事了！”他喊道，“是那只黄鼠狼。可怜的小家伙，他不敢回家了。咱们得想想能为他做点儿什么。要是我给他做个新房子，不知道他肯不肯住。我打算试试看。”
 
 ## XXVIII. Happy Jack Finds a New Home / 二十八、快乐杰克找到新家
 
@@ -1707,11 +1706,11 @@ For a long time Happy Jack looked and looked. Was it a trap? Somehow he couldn't
 With that he went to work happily to make up a bed to suit him, and by the time the first Black Shadow had crept as far as the big maple tree, Happy Jack was curled up fast asleep in his new house.
 
 ===Chinese===
-布朗农夫家的男孩忙了好一阵子，就在那根快乐杰克熟悉得不能再熟悉的树枝上——那根树枝从树干伸向布朗农夫家的男孩的窗户——忙。等他把一切弄到了自己的心意，他就下了梯子，扛着梯子走了。树枝杈上，留下了他胳膊底下夹着的那个怪东西。尽管心里怕，快乐杰克还是好奇。他一点儿一点儿地挪近。他看见的是一个盒子，一头开着一个圆洞，大小正好够他钻过去，洞口前头还有一个小搁板。搁板上摆着他顶喜欢吃的几种坚果。
+布朗农夫家的男孩忙了好一阵子，就在那根从树干伸向布朗农夫家的男孩的窗户、快乐杰克熟悉得不能再熟悉的树枝上忙活。等他把一切弄到了自己的心意，他就下了梯子，扛着梯子走了。树枝杈上，留下了他胳膊底下夹着的那个怪东西。尽管心里怕，快乐杰克还是好奇。他一点儿一点儿地挪近。他看见的是一个盒子，一头开着一个圆洞，大小正好够他钻过去，洞口前头还有一个小搁板。搁板上摆着他顶喜欢吃的几种坚果。
 
 好半天，快乐杰克看了又看。这是个陷阱吗？不知怎么，他就是不能相信是陷阱。他们俩这么要好的朋友，布朗农夫家的男孩干吗要设陷阱捉他呢？末了，那些坚果终于馋得他受不住了。先吃坚果，肯定是安全不过的。那滋味多好呀！不知不觉，坚果就见了底。接着他鼓起勇气朝里头张望。盒子里铺满了软软的干草。对一个没家可归、没处可去的家伙来说，那里面看着实在太叫人动心了。他把头伸了进去。最后，他整个儿钻了进去。里头跟看上去的一样舒服。
 
-"我看呀，"快乐杰克心想，"这小房子就是专为我做的，这些干草就是给我铺的床。铺床嘛，他不大在行，可我猜，他是一片好心。"
+“我看呀，”快乐杰克心想，“这小房子就是专为我做的，这些干草就是给我铺的床。铺床嘛，他不大在行，可我猜，他是一片好心。”
 
 这么一想，他就欢欢喜喜地动手，把床铺得合自己的心意，等头一缕黑影子爬到大枫树跟前的时候，快乐杰克已经蜷在新房子里，睡得又香又甜了。
 
@@ -1729,14 +1728,13 @@ Of course, Black Pussy had soon discovered that Happy Jack was living in the big
 
 ===Chinese===
 最狡猾的、最机灵的、最强壮的、最大胆的，
-也会跟别人一样犯错误——
-年轻的、中年的、年老的，谁也免不了。
+也会像常人一样犯错——无论老中青少。
 
 > ——快乐杰克
 
 松鼠快乐杰克又快活起来了。他喜欢他的新房子——布朗农夫家的男孩为他做的房子，就拴在大枫树上，紧挨着男孩自己住的房子。快乐杰克和布朗农夫家的男孩，比先前更要好了。每天早晨，快乐杰克跳上窗台，再从开着的窗户钻进布朗农夫家的男孩的屋里。在那儿，准有一顿肥肥的山核桃的好早饭等着他。布朗农夫家的男孩有时候睡过了头，快乐杰克就跳上床去叫醒他。他觉得这事儿好玩极了。布朗农夫家的男孩也觉得好玩，不过有时他实在太困，就假装骂上几句，尤其是星期天的早晨——那天他不用像平常那样起大早。
 
-不用说，黑猫普西很快就发现快乐杰克住在大枫树上了，她一坐就是老半天，坐在树底下，抬着眼睛瞪他，眼里放着馋光，其实她一点儿也不馋，她吃的多着呢。好几回她爬上树去捉他。起初他害怕，可他很快发现，黑猫普西在树上可远远不像他在树上那么自在。打那以后，她来捉他，他反倒觉得挺有趣。差不多像做游戏。先冲她喳喳地骂，引她凑得近近的，再趁她十拿九稳以为要逮着了，一下子跳出她的爪子够不着的地方——这可真有意思。过了一些日子，她也认了，只坐在树底下干瞪眼。
+不用说，黑猫普西很快就发现快乐杰克住在大枫树上了，她一坐就是老半天，坐在树底下，抬着眼睛瞪他，眼里放着馋光，其实她一点儿也不馋，她吃得多着呢。好几回她爬上树去捉他。起初他害怕，可他很快发现，黑猫普西在树上可远远不像他在树上那么自在。打那以后，她来捉他，他反倒觉得挺有趣。差不多像做游戏。先冲她喳喳地骂，引她凑得近近的，再趁她十拿九稳以为要逮着了，一下子跳出她的爪子够不着的地方——这可真有意思。过了一些日子，她也认了，只坐在树底下干瞪眼。
 
 ===Original===
 Happy Jack had only one worry now, and this didn't trouble him a great deal. It was possible that Shadow the Weasel might take it into his head to try to surprise him some night. Happy Jack knew that by this time Shadow must know where he was living, for of course Sammy Jay had found out, and Sammy is one of those who tells all he knows. Still, being so close to Farmer Brown's boy gave Happy Jack a very comfortable feeling.
@@ -1748,9 +1746,9 @@ Now all this time Farmer Brown's boy had not forgotten Shadow the Weasel and how
 ===Chinese===
 如今快乐杰克只剩一桩心事，这桩心事也不怎么搅得着他。说不定哪个夜里，黄鼠狼影子会起了念头，想来个突然袭击。快乐杰克知道，到了这会儿，影子准知道他住哪儿了，因为松鸦萨米一定打听到了，而萨米是那种知道什么就说什么的角色。不过，离布朗农夫家的男孩这么近，让快乐杰克心里踏实得很。
 
-这期间，布朗农夫家的男孩可没忘记黄鼠狼影子，没忘记影子是怎么把快乐杰克撵出绿森林的，他好多次琢磨：要是设个陷阱把影子捉住、把他弄走，对其他的小居民来说，岂不是件大好事。可你们知道，他早就不用陷阱了，不知怎么，他一想到设陷阱就别扭，哪怕对付影子这样的捣蛋鬼。后来出了一件事，让布朗农夫家的男孩非常非常生气。一天早晨，他去喂母鸡，发现影子夜里钻进了鸡舍，咬死了三只顶好的小母鸡。这下他下了决心。他确信影子还会再来，他要给影子一个"意外"。他找呀找，找到了影子钻进鸡舍的那个小窟窿，就在那儿安了一个陷阱。
+这期间，布朗农夫家的男孩可没忘记黄鼠狼影子，没忘记影子是怎么把快乐杰克撵出绿森林的，他好多次琢磨：要是设个陷阱把影子捉住、把他弄走，对其他的小居民来说，岂不是件大好事。可你们知道，他早就不用陷阱了，不知怎么，他一想到设陷阱就别扭，哪怕对付影子这样的捣蛋鬼。后来出了一件事，让布朗农夫家的男孩非常非常生气。一天早晨，他去喂母鸡，发现影子夜里钻进了鸡舍，咬死了三只顶好的小母鸡。这下他下了决心。他确信影子还会再来，他要给影子一个“意外”。他找呀找，找到了影子钻进鸡舍的那个小窟窿，就在那儿安了一个陷阱。
 
-"我不愿意这么干，可不能不干了，"他说，"他咬死一只也就罢了，那已经够糟的，可他一口气咬死三只，纯粹是咬死上了瘾。是时候了，得想个法子把他除掉。"
+“我不愿意这么干，可不能不干了，”他说，“他咬死一只也就罢了，那已经够糟的，可他一口气咬死三只，纯粹是咬死上了瘾。是时候了，得想个法子把他除掉。”
 
 ===Original===
 The very next morning Happy Jack saw Farmer Brown's boy coming from the henhouse with something under his arm. He came straight over to the foot of the big maple tree and put the thing he was carrying down on the ground. He whistled to Happy Jack, and as Happy Jack came down to see what it was all about, Farmer Brown's boy grinned. "Here's a friend of yours you probably will be glad to see," said he.
@@ -1758,7 +1756,7 @@ The very next morning Happy Jack saw Farmer Brown's boy coming from the henhouse
 At first, all Happy Jack could make out was a kind of wire box. Then he saw something white inside, and it moved. Very suspiciously Happy Jack came nearer. Then his heart gave a great leap. That wire box was a cage, and glaring between the wires with red, angry eyes was Shadow the Weasel! He was a prisoner! Right away Happy Jack was so excited that he acted as if he were crazy. He no longer had a single thing to be afraid of. Do you wonder that he was excited?
 
 ===Chinese===
-就在第二天早晨，快乐杰克看见布朗农夫家的男孩从鸡舍那边走过来，胳膊底下夹着个东西。他径直走到大枫树底下，把夹着的东西放在地上。他朝快乐杰克打了个呼哨，等快乐杰克下来看个究竟，布朗农夫家的男孩咧嘴一笑："有位你的老朋友，你见了准高兴。"
+就在第二天早晨，快乐杰克看见布朗农夫家的男孩从鸡舍那边走过来，胳膊底下夹着个东西。他径直走到大枫树底下，把夹着的东西放在地上。他朝快乐杰克打了个呼哨，等快乐杰克下来看个究竟，布朗农夫家的男孩咧嘴一笑：“有位你的老朋友，你见了准高兴。”
 
 起初，快乐杰克只看出那是个铁丝盒子。接着他瞧见里头有个白乎乎的东西，还在动。快乐杰克疑疑惑惑地凑近了。突然，他的心猛地一跳。那个铁丝盒子是个笼子，铁丝中间瞪着一双又红又凶的眼睛的，正是黄鼠狼影子！他成了俘虏啦！一下子，快乐杰克激动得跟疯了似的。他再也没有一丁点儿可怕的东西了。你说他激动不激动？
 
@@ -1794,7 +1792,7 @@ Of course Happy Jack hastened to tell everybody he met all about Shadow, so it w
 
 于是快乐杰克在树上蹿上蹿下，激动得不得了，舌头跑得跟腿一样快。他要让大伙儿全知道，影子终于成了俘虏。起初他不敢太靠近笼子。要知道，他怕影子怕了那么久，哪怕影子毫无还手之力了，他心里还有点怕。可是渐渐地，快乐杰克胆子大了，凑得非常近。然后，他开始干起一点儿也不光彩的事来了。他骂影子，笑话影子，还告诉影子他现在一点儿也不怕他了。这些呀，傻透了，还不仅如此——这就像去打一个毫无还手之力的对手。
 
-不用说，快乐杰克逢人就赶紧把影子的事讲上一通，所以没多久，影子的"客人"就多起来了。只要布朗农夫家的男孩不在跟前，准有一个或者几个从前怕影子的居民跑来奚落他、取笑他。不知怎么，人家倒了霉，好像总是这个样子。要知道，没什么可怕的时候，装出大胆勇敢的模样，太容易了。当然，那压根儿算不上勇敢，虽然好多人偏偏以为算。
+不用说，快乐杰克逢人就赶紧把影子的事讲上一通，所以没多久，影子的“客人”就多起来了。只要布朗农夫家的男孩不在跟前，准有一个或者几个从前怕影子的居民跑来奚落他、取笑他。不知怎么，人家倒了霉，好像总是这个样子。要知道，没什么可怕的时候，装出大胆勇敢的模样，太容易了。当然，那压根儿算不上勇敢，虽然好多人偏偏以为算。
 
 ===Original===
 Now what do you think that right down in their hearts all these little people who came to jeer at Shadow the Weasel hoped they would see? Why, they hoped they would see Shadow afraid. Yes, sir, that is just what they hoped. But they didn't. That is where they were disappointed. Not once did Shadow show the least sign of fear. He didn't know what Farmer Brown's boy would do with him, and he had every reason to fear that if he was not to be kept a prisoner for the rest of his natural life, something dreadful would be the end. But he was too proud and too brave to let anyone know that any such fear ever entered his mind. Whatever his faults, Shadow is no coward. He boldly took bits of meat which Farmer Brown's boy brought to him, and not once appeared in the least afraid, so that, much as he disliked him, Farmer Brown's boy actually had to admire him. He was a prisoner, but he kept just as stout a heart as ever.
@@ -1830,7 +1828,7 @@ When the little people of the Green Forest and Green Meadows who fear Shadow the
 But these little people with the foolish tongues didn't stop to think of what might happen. They just took it for granted that Shadow never again would run wild and free in the Green Forest, and so they just let their tongues run and enjoyed doing it. Perhaps they wouldn't have, if they could have known just what was going on in the mind of Farmer Brown's boy. Ever since he had found Shadow in the trap which he had set for him in the henhouse, Farmer Brown's boy had been puzzling over what he should do with his prisoner. At first he had thought he would keep him in a cage the rest of his life. But somehow, whenever he looked into Shadow's fierce little eyes and saw how unafraid they looked, he got to thinking of how terrible it must be to be shut up in a little narrow cage when one has had all the Green Forest in which to go and come. Then he thought that he would kill Shadow and put him out of his misery at once.
 
 ===Chinese===
-绿森林和绿草地上那些怕黄鼠狼影子的居民，发现他成了俘虏，好多都特意挑没人的时候来"探望"他，专为笑话他、逗弄他，告诉他他们不怕他了，说他成了俘虏他们高兴着呢，还说他们认定他准没好下场，盼着他早点儿没好下场。影子一句嘴也不还。他没傻到那份儿上。他只是把背转过去。可是所有这些可恶的话，他一句一句全记在了心里，他打定了主意：哪天重获自由，要让那些蠢舌头——那些想让他比本来更难受的蠢舌头——日子不好过。
+绿森林和绿草地上那些怕黄鼠狼影子的居民，发现他成了俘虏，好多都特意挑没人的时候来“探望”他，专为笑话他、逗弄他，告诉他他们不怕他了，说他成了俘虏他们高兴着呢，还说他们认定他准没好下场，盼着他早点儿没好下场。影子一句嘴也不还。他没傻到那份儿上。他只是把背转过去。可是所有这些可恶的话，他一句一句全记在了心里，他打定了主意：哪天重获自由，要让那些蠢舌头——那些想让他比本来更难受的蠢舌头——日子不好过。
 
 可是这些长着蠢舌头的小家伙，压根儿不去想想往后会怎么样。他们只顾想当然，认定影子再也不能在绿森林里自由自在地撒野了，于是由着舌头乱跑，还说得津津有味。要是他们知道布朗农夫家的男孩心里正盘算什么，也许就不敢了。自从在鸡舍安的陷阱里捉住影子，布朗农夫家的男孩就一直在琢磨：这个俘虏该怎么处置。起初他想，就关在笼子里养他一辈子。可不知怎么，每回他望着影子那双凶巴巴的小眼睛，看见那眼神里没有一丝害怕，他就想起：一个来去自由惯了整座绿森林的家伙，被关在窄小的笼子里，该是多么可怕。于是他又想，干脆杀了影子，一下子把他从苦楚里解脱出来。
 
@@ -1846,13 +1844,13 @@ Happy Jack blinked at the empty cage. Then he began to ask in a scolding tone, "
 Farmer Brown's boy just smiled and tossed a nut to Happy Jack. And far up in the Old Pasture, Shadow the Weasel was once more free. It was well for Happy Jack's peace of mind that he didn't know that.
 
 ===Chinese===
-"他咬死了我的小母鸡，又老是追杀绿森林和绿草地上那些不害人的小居民，他该杀。"布朗农夫家的男孩想，"他是个祸害。"
+“他咬死了我的小母鸡，又老是追杀绿森林和绿草地上那些不害人的小居民，他该杀。”布朗农夫家的男孩想，“他是个祸害。”
 
 接着他想起，说到底，影子也是大自然老妈妈的一个小居民，在大自然老妈妈的宏大安排里，他必有他的用处。他看着再坏，她也必有使他的地方。也许，就是让别的居民怕着他，学会更机灵、更会照顾自己，好更能担起各自的本分。越这么想，布朗农夫家的男孩越下不了杀他的决心。可是，既不能关他一辈子，又不能杀他，那能怎么办呢？
 
-一天早晨，他皱着眉头低头瞅着影子，正琢磨这个难题，一个妙主意冒了出来。"我知道怎么办啦！"他喊了一声。二话不说，他提起装着影子的笼子，动身穿过绿草地走了——你们知道，如今的绿草地一点儿也不绿，全叫雪盖住了。快乐杰克望着他走远，看不见了。他是朝老牧场的方向去的。他去了好半天，回来的时候，笼子空了。
+一天早晨，他皱着眉头低头瞅着影子，正琢磨这个难题，一个妙主意冒了出来。“我知道怎么办啦！”他喊了一声。二话不说，他提起装着影子的笼子，动身穿过绿草地走了——你们知道，如今的绿草地一点儿也不绿，全叫雪盖住了。快乐杰克望着他走远，看不见了。他是朝老牧场的方向去的。他去了好半天，回来的时候，笼子空了。
 
-快乐杰克对着空笼子直眨眼。接着他喳喳地追问起来："你把他怎么了？你把他怎么了？"
+快乐杰克对着空笼子直眨眼。接着他喳喳地追问起来：“你把他怎么了？你把他怎么了？”
 
 布朗农夫家的男孩只是笑一笑，丢给快乐杰克一颗坚果。而在老牧场远远的那一头，黄鼠狼影子重获自由了。幸好快乐杰克不知道这个，不然他心里哪得安宁。
 
@@ -1890,7 +1888,7 @@ So Happy Jack was just as happy as a fat Gray Squirrel with nothing to worry him
 But nothing that Sammy Jay could say troubled Happy Jack; and Sammy would fly away quite put out because he couldn't spoil Happy Jack's happiness the least little bit.
 
 ===Chinese===
-"他把影子结果啦，就是这么回事！"快乐杰克自言自语——因为要是他处在布朗农夫家男孩的地位，他就会这么办。于是一旦认定影子落得了这么个下场，他立刻把这话告诉了所有的朋友，自己更是快活到了天上去。要知道，他觉得自己再没有什么可发愁的了。真的，快乐杰克快活极了。他喜欢布朗农夫家的男孩给他做的那座房子，就架在大枫树上，紧挨着男孩自己的家。吃的是笃定的，因为布朗农夫家的男孩一直惦记着这事儿，结果快乐杰克都吃胖了。绿森林里的敌人，谁也不敢靠近布朗农夫的家，他真正要提防的，只剩黑猫普西了。到这会儿，他也不怕她了，一点儿也不怕了。说真的，他倒挺爱逗她来追自己呢。她趴在台阶上打盹的时候，他就爱悄悄凑到跟前，喳地一声把她惊醒，然后飞快逃上最近的一棵树，站在树上把她骂个痛快。他跟布朗太太交上了朋友，跟布朗农夫也交上了朋友，甚至觉得自己跟猎犬鲍泽也差不多算朋友了。有时候，他会爬上鲍泽小屋的屋顶，趁鲍泽睡着，把核桃壳丢在他脑袋上。可笑的是，鲍泽好像从来不计较。他会懒洋洋地睁开眼睛，朝快乐杰克眨一眨，尾巴在地上扑腾扑腾。他好像觉得，如今快乐杰克也是家里的一员了，跟他一样。
+“他把影子结果啦，就是这么回事！”快乐杰克自言自语——因为要是他处在布朗农夫家男孩的地位，他就会这么办。于是一旦认定影子落得了这么个下场，他立刻把这话告诉了所有的朋友，自己更是快活到了天上去。要知道，他觉得自己再没有什么可发愁的了。真的，快乐杰克快活极了。他喜欢布朗农夫家的男孩给他做的那座房子，就架在大枫树上，紧挨着男孩自己的家。吃的是笃定的，因为布朗农夫家的男孩一直惦记着这事儿，结果快乐杰克都吃胖了。绿森林里的敌人，谁也不敢靠近布朗农夫的家，他真正要提防的，只剩黑猫普西了。到这会儿，他也不怕她了，一点儿也不怕了。说真的，他倒挺爱逗她来追自己呢。她趴在台阶上打盹的时候，他就爱悄悄凑到跟前，喳地一声把她惊醒，然后飞快逃上最近的一棵树，站在树上把她骂个痛快。他跟布朗太太交上了朋友，跟布朗农夫也交上了朋友，甚至觉得自己跟猎犬鲍泽也差不多算朋友了。有时候，他会爬上鲍泽小屋的屋顶，趁鲍泽睡着，把核桃壳丢在他脑袋上。可笑的是，鲍泽好像从来不计较。他会懒洋洋地睁开眼睛，朝快乐杰克眨一眨，尾巴在地上扑腾扑腾。他好像觉得，如今快乐杰克也是家里的一员了，跟他一样。
 
 就这样，一只无忧无虑的胖灰松鼠能有多快活，快乐杰克就有多快活。他快活得太扎眼了，连松鸦萨米都眼红了。你们知道，萨米是天生的搅事精。他每天早晨都来看快乐杰克，一边享用总给他摆着的好东西——布朗农夫家的男孩总是备着吃的，给这些带翅膀的小家伙们——一边阴一句阳一句地暗示：这样的好心好意靠不住，早晚要出事。有的人就是这么个脾气，老疑神疑鬼。
 
@@ -1910,16 +1908,15 @@ Sammy Jay chuckled as he flew across the snow-covered Green Meadows on his way t
 "Don't know what started me off to the Old Pasture this afternoon, but I'm glad I went. My, my, my, but I'm glad I went," said he, as he fluffed out his feathers and prepared to tuck his head under his wing. "It pays to snoop around in this world and see what is going on. I learned a long time ago not to believe everything I hear, and that the surest way to make sure of things is to find out for myself. Nothing like using my own eyes and my own ears. Well, I must get to sleep." He began to chuckle again, and he was still chuckling as he fell asleep.
 
 ===Chinese===
-好事做得再好，常常没人记得；
-可犯了一次错，谁也不让你忘。
+好事做得再好，常常没人记得；可犯了一次错，谁也不让你忘。
 
 > ——快乐杰克
 
 松鸦萨米飞过积雪的绿草地，朝绿森林的家去，一路嘿嘿直乐。他乐了又乐。光听那笑声，你准会以为，不是他想起了什么美事，就是他碰上了什么美事。有一回他转向布朗农夫家的方向，可一看见黑影子们正从紫山后面爬出来，又改了主意，重新朝绿森林飞去。
 
-"今天太晚了。也该回家了。这事儿搁到明天也不迟。"他嘟囔着。接着他又嘿嘿直乐，一直乐到大铁杉树下——那棵树枝叶密密匝匝，他夜夜睡在那上头。
+“今天太晚了。也该回家了。这事儿搁到明天也不迟。”他嘟囔着。接着他又嘿嘿直乐，一直乐到大铁杉树下——那棵树枝叶密密匝匝，他夜夜睡在那上头。
 
-"不知道今天下午是什么风把我吹到老牧场去的，可我去了真值。哎呀呀，去了真值。"他说着，抖开羽毛，预备把脑袋插到翅膀底下去。"在这世上啊，四下里探听探听，看看有什么动静，准没错。我老早就学会了：耳听的不全信；要弄个水落石出，顶牢靠的法子就是亲眼去看、亲耳去听。什么也比不上自己的眼睛、自己的耳朵。好啦，得睡了。"他又嘿嘿乐起来，乐着乐着就睡着了。
+“不知道今天下午是什么风把我吹到老牧场去的，可我去了真值。哎呀呀，去了真值。”他说着，抖开羽毛，预备把脑袋插到翅膀底下去。“在这世上啊，四下里探听探听，看看有什么动静，准没错。我老早就学会了：耳听的不全信；要弄个水落石出，顶牢靠的法子就是亲眼去看、亲耳去听。什么也比不上自己的眼睛、自己的耳朵。好啦，得睡了。”他又嘿嘿乐起来，乐着乐着就睡着了。
 
 ===Original===
 The next morning Sammy Jay was astir at the very first sign of light. He waited just long enough to see that every feather was in place, for Sammy is a bit vain, and very particular about his dress. Then he headed straight for Farmer Brown's house. Just as he expected he found Happy Jack Squirrel was awake, for Happy Jack is an early riser.
@@ -1937,15 +1934,15 @@ Happy Jack looked flattered. "That was very nice of him," said he. "Who was it?"
 ===Chinese===
 第二天早晨，天刚蒙蒙亮，松鸦萨米就忙活开了。他只耽搁到把每根羽毛都捋得停停当当——萨米有点儿爱美，穿衣打扮顶讲究——就径直朝布朗农夫家飞去。正如他所料，松鼠快乐杰克已经醒了，因为快乐杰克起得早。
 
-"早安哪，"松鸦萨米说，还使劲儿把嗓音放得又滑又甜——这对萨米可是难上加难，要知道，他的嗓音天生又粗又难听。"瞧你，还是那么快活。"
+“早安哪，”松鸦萨米说，还使劲儿把嗓音放得又滑又甜——这对萨米可是难上加难，要知道，他的嗓音天生又粗又难听。“瞧你，还是那么快活。”
 
-"我当然快活，"快乐杰克答道，"我干吗不快活？我一丁点儿心事也没有。我当然快活，也盼着你跟我一样快活。我这就要去吃早饭了，吃完了，还要更快活呢。"
+“我当然快活，”快乐杰克答道，“我干吗不快活？我一丁点儿心事也没有。我当然快活，也盼着你跟我一样快活。我这就要去吃早饭了，吃完了，还要更快活呢。”
 
-"可不是嘛。一顿好早饭，最能让人快活了。"松鸦萨米说着，顺嘴叼了几口拴在枫树枝上的板油。"对了，昨天我碰见你的一位老朋友了。他特意向你问好。倒没说捎什么爱呀之类的，可他说，希望你还是那么健壮、那么富态，还说改天还要来看你呢。他说呀，他还没见过谁像你这样百看不厌的。"
+“可不是嘛。一顿好早饭，最能让人快活了。”松鸦萨米说着，顺嘴叼了几口拴在枫树枝上的板油。“对了，昨天我碰见你的一位老朋友了。他特意向你问好。倒没说捎什么爱呀之类的，可他说，希望你还是那么健壮、那么富态，还说改天还要来看你呢。他说呀，他还没见过谁像你这样百看不厌的。”
 
-快乐杰克听着怪受用的。"他真客气。"他说，"是谁呀？"
+快乐杰克听着怪受用的。“他真客气。”他说，“是谁呀？”
 
-"你猜。"萨米答。
+“你猜。”萨米答。
 
 ===Original===
 Happy Jack scratched his head thoughtfully. There were not many friends in winter. Most of them were asleep or had gone to the far away southland.
@@ -1979,29 +1976,29 @@ With this, off flew Sammy Jay, chuckling as if he thought he had done a very sma
 ===Chinese===
 快乐杰克挠着脑袋苦想。冬天里的朋友不多。大多数不是冬眠了，就是远走高飞去了南方。
 
-"彼得兔。"他试着猜。
+“彼得兔。”他试着猜。
 
 萨米摇头。
 
-"臭鼬吉米！"
+“臭鼬吉米！”
 
 萨米又摇头。
 
-"野兔跳跳！"
+“野兔跳跳！”
 
-"再猜。"萨米说，暗暗直乐。
+“再猜。”萨米说，暗暗直乐。
 
-"小水獭乔！"
+“小水獭乔！”
 
-"不对。"萨米答。
+“不对。”萨米答。
 
-"我猜不着了。到底是谁呀？快告诉我吧。"快乐杰克央求道。
+“我猜不着了。到底是谁呀？快告诉我吧。”快乐杰克央求道。
 
-"是黄鼠狼影子！"萨米得意洋洋地喊。
+“是黄鼠狼影子！”萨米得意洋洋地喊。
 
-快乐杰克手里正要吃的坚果掉了，眼睛里的快活不见了，一种活脱脱是害怕的东西越长越大。"我——我不信，"他结结巴巴地说，"布朗农夫家的男孩把他带走了，把他结果了。我亲眼看见他带走的。"
+快乐杰克手里正要吃的坚果掉了，眼睛里的快活不见了，一种活脱脱是害怕的东西越长越大。“我——我不信，”他结结巴巴地说，“布朗农夫家的男孩把他带走了，把他结果了。我亲眼看见他带走的。”
 
-"可你没看见他把影子结果掉呀，"萨米一口咬定，"因为他压根儿没那么办。他把影子带到老牧场顶顶远的那头放了，昨天我还在那儿看见他呢。这就是瞎猜的下场。影子没死，跟你活得好好的一个样。好啦，我该走了。祝你早饭吃得香。"
+“可你没看见他把影子结果掉呀，”萨米一口咬定，“因为他压根儿没那么办。他把影子带到老牧场顶顶远的那头放了，昨天我还在那儿看见他呢。这就是瞎猜的下场。影子没死，跟你活得好好的一个样。好啦，我该走了。祝你早饭吃得香。”
 
 说完，松鸦萨米飞走了，一路嘿嘿直乐，好像搅了快乐杰克的心绪是干了件顶顶聪明的事——由此可见，有些人的怪念头真是没治了。
 
@@ -2044,9 +2041,9 @@ Now that is just the way with a lot of people. The more they have and the less t
 
 But Peter Rabbit, with nothing to worry him so long as he stayed in the Old Briar-patch, couldn't eat and grew more and more unhappy.
 ===Chinese===
-自打郊狼老先生搬到绿草地上住，彼得就不敢跑得离亲爱的老荆棘丛太远了——那是他安家的地方，只有待在那儿，他才觉得踏实。其实呢，他也没有什么理由非得离开亲爱的老荆棘丛走老远。荆棘丛里里外外，吃的东西多着呢，香三叶草都快长到荆棘丛边儿上了，你知道，彼得顶顶喜欢香三叶草。所以，一点儿险也不用冒，彼得就有吃不完的好东西。光剩下吃吃睡睡，彼得本该长得胖胖的、心满意足才对。可他没有。
+自打郊狼老爹搬到绿草地上住，彼得就不敢跑得离亲爱的老荆棘丛太远了——那是他安家的地方，只有待在那儿，他才觉得踏实。其实呢，他也没有什么理由非得离开亲爱的老荆棘丛走老远。荆棘丛里里外外，吃的东西多着呢，香三叶草都快长到荆棘丛边儿上了，你知道，彼得顶顶喜欢香三叶草。所以，一点儿险也不用冒，彼得就有吃不完的好东西。光剩下吃吃睡睡，彼得本该长得胖胖的、心满意足才对。可他没有。
 
-好多好多人也是这样：日子越过越舒坦，操心事越来越少，人反倒越来越不知足，到末了儿，是真真儿地不快活了。就说住在绿草地上的小个子草地鼠丹尼吧，他一天到晚乐呵呵的，可他并没有老荆棘丛那样一座安全的城堡，可以随时躲进去呀。每一天的每一分钟，丹尼都得睁大眼睛、让脑筋转得飞快，因为说不定哪一分钟，危险就来了。郊狼老先生、狐狸雷迪、狐狸奶奶、獾迪格或者黑蛇先生，随时都可能悄悄地从草丛里爬过来，他们个个都馋肥肥的草地鼠呢。这还不够，丹尼还得盯着天上，提防泽鹰老白尾，提防他的表哥红尾鹰，还有乌鸦布莱基——这几位，哪一个都乐意拿草地鼠当一顿美餐。可尽管这样，丹尼还是快快活活的，胃口从来没坏过。
+好多好多人也是这样：日子越过越舒坦，操心事越来越少，人反倒越来越不知足，到末了儿，是真真儿地不快活了。就说住在绿草地上的小个子草地鼠丹尼吧，他一天到晚乐呵呵的，可他并没有老荆棘丛那样一座安全的城堡，可以随时躲进去呀。每一天的每一分钟，丹尼都得睁大眼睛、让脑筋转得飞快，因为说不定哪一分钟，危险就来了。郊狼老爹、狐狸雷迪、狐狸奶奶、獾迪格或者黑蛇先生，随时都可能悄悄地从草丛里爬过来，他们个个都馋肥肥的草地鼠呢。这还不够，丹尼还得盯着天上，提防泽鹰老白尾，提防他的表哥红尾鹰，还有乌鸦布莱基——这几位，哪一个都乐意拿草地鼠当一顿美餐。可尽管这样，丹尼还是快快活活的，胃口从来没坏过。
 
 可彼得兔呢，只要守在老荆棘丛里，就什么烦心事儿都没有，他却吃不下饭，越来越不快活。
 
@@ -2057,11 +2054,11 @@ Now, though he didn't know it, that was the very best thing he could do. It gave
 
 "If I only had someone to talk to, I'd feel better," said he to himself. That reminded him of Johnny Chuck and what good times they used to have together when Johnny lived on the Green Meadows. Then he thought of how happy Johnny seemed with his little family in his new home in the Old Orchard, in spite of all the worries his family made him. And right then Peter found out what was the matter with him.
 ===Chinese===
-"我不知道我是怎么了，我真的不知道我是怎么了，"彼得说，对着一片又香又嫩的三叶草直撇嘴。"我想我还是去老荆棘丛里开几条新路吧。"
+“我不知道我是怎么了，我真的不知道我是怎么了，”彼得说，对着一片又香又嫩的三叶草直撇嘴。“我想我还是去老荆棘丛里开几条新路吧。”
 
 彼得自己还不知道呢，这恰恰是他能做的顶好的事情，因为这让他有了想头儿。两三天里，他忙着开新路，胃口也跟着回来了。可是等他想开的全开完了，又没别的事可干，他的胃口又没了。他整天呆呆地坐着，闷闷不乐，想啊想啊想啊。彼得兔想心思的毛病就在于，他翻来覆去想的净是自己，想自己多么不快活。当然啦，他越想这个，就越不快活。
 
-"要是有人跟我说说话，我就会好受些，"他自言自语。这一想，想起了土拨鼠约翰尼·查克，想起从前约翰尼住在绿草地上的时候，他们俩在一块儿有多快活。接着他又想，如今约翰尼带着一家老小住在老果园的新家里，一家人虽然够他操心的，他看上去却那么快活。就在这一刻，彼得找到了自己的病根儿。
+“要是有人跟我说说话，我就会好受些，”他自言自语。这一想，想起了土拨鼠约翰尼·查克，想起从前约翰尼住在绿草地上的时候，他们俩在一块儿有多快活。接着他又想，如今约翰尼带着一家老小住在老果园的新家里，一家人虽然够他操心的，他看上去却那么快活。就在这一刻，彼得找到了自己的病根儿。
 
 ===Original===
 "I believe I'm just lonesome," said Peter. "Yes, sir, that's what's the matter with me.
@@ -2084,7 +2081,7 @@ And joy and real content to own.
 
 "Now that I've found out what is the trouble with me, the question is, what am I going to do about it?"
 ===Chinese===
-"我看呀，我就是孤单，"彼得说。"一点儿没错，我的病根儿就在这儿。
+“我看呀，我就是孤单，”彼得说。“一点儿没错，我的病根儿就在这儿。”
 
 独自一个可不好，
 
@@ -2102,7 +2099,7 @@ And joy and real content to own.
 
 把快乐和知足都揽进心里。
 
-"现在，毛病是找着了，问题是我拿它怎么办呢？"
+“现在，毛病是找着了，问题是我拿它怎么办呢？”
 
 ## II / 二
 
@@ -2134,11 +2131,11 @@ A change of scene is what I need
 
 To be from all my trouble freed."
 ===Chinese===
-"我的毛病就是孤单，"彼得兔坐在亲爱的老荆棘丛里，翻来覆去地说。"一点儿没错，我就这么点儿毛病。我是烦透我自己了，所以胃口才没了。现在毛病找着了，我拿它怎么办呢？要是我能肯定，千真万确地肯定，郊狼老先生说的做朋友是真心话，我这就动身去看我所有的老朋友。哎哟哟，我去看微笑池塘，看青蛙老爷爷、麝鼠杰里、水貂比利和小水獭乔，好像已经隔了一百年啦！郊狼先生那口气，听着倒像是真打算不来招惹我，可是，可是——唉，他看见我安安稳稳坐在刺棵子里的时候，也许真是那个意思，可我要是在开阔地方碰上他，他没准儿就变卦了，还有——哎呀呀，他那口牙又长又尖，可怕着呢！"
+“我的毛病就是孤单，”彼得兔坐在亲爱的老荆棘丛里，翻来覆去地说。“一点儿没错，我就这么点儿毛病。我是烦透我自己了，所以胃口才没了。现在毛病找着了，我拿它怎么办呢？要是我能肯定，千真万确地肯定，郊狼老爹说的做朋友是真心话，我这就动身去看我所有的老朋友。哎哟哟，我去看微笑池塘，看青蛙老爷爷、麝鼠杰里、水貂比利和小水獭乔，好像已经隔了一百年啦！郊狼老爹那口气，听着倒像是真打算不来招惹我，可是，可是——唉，他看见我安安稳稳坐在刺棵子里的时候，也许真是那个意思，可我要是在开阔地方碰上他，他没准儿就变卦了，还有——哎呀呀，他那口牙又长又尖，可怕着呢！”
 
 彼得又坐了一会儿，想啊想啊。忽然，一个好主意蹦进了他的脑袋。他高兴得直踢后腿。
 
-"就这么办，"他说。"我要去旅行！就这么办！我要去旅行，去看看大世界。
+“就这么办，”他说。“我要去旅行！就这么办！我要去旅行，去看看大世界。
 
 老待在这儿一动不动，
 
@@ -2146,7 +2143,7 @@ To be from all my trouble freed."
 
 我需要换个地方散散心，
 
-才能把烦恼统统甩开。
+才能把烦恼统统甩开。”
 
 ===Original===
 Of course if Peter had really stopped to think the matter over thoroughly he would have known that running away from one kind of trouble is almost sure to lead to other troubles. But Peter is one of those who does his thinking afterward. Peter is what is called impulsive. That is, he does things and then thinks about them later, and often wishes he hadn't done them. So now the minute the idea of making a journey popped into his head, he made up his mind that he would do it, and that was all there was to it. You see, Peter never looks ahead. If he could get rid of the trouble that bothered him now, which, you know, was nothing but lonesomeness, he wouldn't worry about the troubles he might get into later.
@@ -2159,7 +2156,7 @@ Now the minute Peter made up his mind to make a journey, he began to feel better
 
 彼得打定主意要去旅行的那一分钟，他就觉得好受多了。跑掉的那点胃口也回来了，他干的头一件事，就是美美地吃了一大顿香三叶草。
 
-"我想想，"他一边填他的大肚皮一边说，"我看我去老牧场吧。那地方远得很，我从来没去过，可我听松鸦萨米说过，那是个顶顶奇妙的地方，再说如今郊狼老先生、狐狸雷迪和狐狸奶奶都住在这一带，我瞧老牧场也不会比绿草地和绿森林更危险。今晚就走，等我看准了郊狼老先生不在附近，而且我谁也不告诉我要去哪儿。"
+“我想想，”他一边填他的大肚皮一边说，“我看我去老牧场吧。那地方远得很，我从来没去过，可我听松鸦萨米说过，那是个顶顶奇妙的地方，再说如今郊狼老爹、狐狸雷迪和狐狸奶奶都住在这一带，我瞧老牧场也不会比绿草地和绿森林更危险。今晚就走，等我看准了郊狼老爹不在附近，而且我谁也不告诉我要去哪儿。”
 
 ===Original===
 So Peter settled himself and tried to sleep the long day away, but his mind was so full of the long journey he was going to make that he couldn't sleep much, and when he did have a nap, he dreamed of wonderful sights and adventures out in the Great World.
@@ -2170,7 +2167,7 @@ Peter hopped out from the dear, safe Old Briar-patch, looked this way and that w
 ===Chinese===
 于是，彼得安顿下来，想睡上一整天，可他满脑子都是那趟长途旅行，怎么也睡不踏实，好不容易打了个盹儿，还梦见大世界里的奇景和历险呢。
 
-终于，快乐、圆滚滚、红彤彤的太阳先生落到了紫山后面的床上睡觉去了。西风老妈妈干完一天的活儿，急匆匆地赶回来，把她的孩子们——快乐小微风们——收进她的大口袋，随后也动身回紫山后面的家去了。一颗小星星钻了出来，冲彼得眨眼睛。接着，在绿森林那头很远的地方，彼得听见了郊狼老先生的笑声。彼得咧嘴一笑。他等的就是这个，因为这说明郊狼老先生已经远得很了，用不着怕他。
+终于，快乐、圆滚滚、红彤彤的太阳公公落到了紫山后面的床上睡觉去了。老西风妈妈干完一天的活儿，急匆匆地赶回来，把她的孩子们——快活小微风们——收进她的大口袋，随后也动身回紫山后面的家去了。一颗小星星钻了出来，冲彼得眨眼睛。接着，在绿森林那头很远的地方，彼得听见了郊狼老爹的笑声。彼得咧嘴一笑。他等的就是这个，因为这说明郊狼老爹已经远得很了，用不着怕他。
 
 彼得从亲爱又安全的老荆棘丛里蹦了出来，左看看，右瞧瞧，然后，心都提到了嗓子眼儿，撒开腿朝老牧场飞奔而去，噼里——噼里——噗。
 
@@ -2185,7 +2182,7 @@ An empty stomach turns the whole world gray.
 
 > Peter Rabbit
 ===Chinese===
-猫头鹰胡提换了打猎的地方
+猫头鹰呼啼换了打猎的地方
 
 肚子吃得饱，天天都美好；
 
@@ -2214,7 +2211,7 @@ Will someone tell me what to do?"
 
 When it was dark enough he gave his fierce hunting call—"Whooo-hoo-hoo, whoo-hoo!"
 ===Chinese===
-黑影子在树间飞快地爬来爬去，猫头鹰胡提坐在绿森林里一棵高高的枯树梢上，自言自语。他心里念叨的话，可不能大声说出来，要是说了出来，那些长羽毛、披皮毛的小家伙们——他最爱拿他们当晚饭——就会听见，就知道他躲在哪儿了。所以他只在心里念叨，坐得一动不动，看上去简直就像他坐着的那棵树的一部分。他念叨的是这样几句话：
+黑影子在树间飞快地爬来爬去，猫头鹰呼啼坐在绿森林里一棵高高的枯树梢上，自言自语。他心里念叨的话，可不能大声说出来，要是说了出来，那些长羽毛、披皮毛的小家伙们——他最爱拿他们当晚饭——就会听见，就知道他躲在哪儿了。所以他只在心里念叨，坐得一动不动，看上去简直就像他坐着的那棵树的一部分。他念叨的是这样几句话：
 
 呜嘿，呜呼！呜嘿，呜呼！
 
@@ -2232,7 +2229,7 @@ When it was dark enough he gave his fierce hunting call—"Whooo-hoo-hoo, whoo-h
 
 有谁能告诉我该怎么办？
 
-等到天黑透了，他发出了那声凶巴巴的打猎叫唤——"呜——呼——呼，呜——呼！"
+等到天黑透了，他发出了那声凶巴巴的打猎叫唤——“呜——呼——呼，呜——呼！”
 
 ===Original===
 Now that is a terrible sound in the dark woods, very terrible indeed to the little forest people, because it sounds so fierce and hungry. It makes them jump and shiver, and that is just what Hooty wants them to do, for in doing it one of them is likely to make just the least scratching with his claws, or to rustle a leaf. If he does, Hooty, whose ears are very, very wonderful, is almost sure to hear, and with his great yellow eyes see him, and then—Hooty has his dinner.
@@ -2241,16 +2238,16 @@ The very night when Peter Rabbit started on his journey to the Old Pasture, Hoot
 
 "It's all because of Old Man Coyote and Granny and Reddy Fox," said Hooty angrily. "They've spoiled the hunting. Yes, sir, that's just what they have done! If I expect to feed those hungry babies of mine, I must find new hunting grounds. I believe I'll go up to the Old Pasture. Perhaps I'll have better luck up there."
 ===Chinese===
-在黑漆漆的树林里，这可是一声可怕的声音，对森林里的小家伙们来说，实在是可怕极了，因为这声音听着又凶又饿。它吓得小家伙们一蹦老高、浑身发抖，而这正是胡提要的效果，因为他们这么一蹦一抖，就保不住会用爪子轻轻挠一下地，或者把树叶弄得沙沙响。只要有谁这么一响，耳朵灵得不得了的胡提几乎准能听见，那双黄色的大眼睛也几乎准能看见，接下来嘛——胡提的晚饭就有了。
+在黑漆漆的树林里，这可是一声可怕的声音，对森林里的小家伙们来说，实在是可怕极了，因为这声音听着又凶又饿。它吓得小家伙们一蹦老高、浑身发抖，而这正是呼啼要的效果，因为他们这么一蹦一抖，就保不住会用爪子轻轻挠一下地，或者把树叶弄得沙沙响。只要有谁这么一响，耳朵灵得不得了的呼啼几乎准能听见，那双黄色的大眼睛也几乎准能看见，接下来嘛——呼啼的晚饭就有了。
 
-就在彼得兔动身去老牧场的那天夜里，猫头鹰胡提打定了主意：得想点儿办法，给绿森林最黑角落里那棵大铁杉树上的饿宝宝们弄到更多的吃的。猎物少得可怜，实在是少得可怜，胡提愁得没了辙。他在绿森林里咕咕地叫了又叫，白叫了；他又像一大团黑影子似的，在绿草地上空飞过来飞过去，连一只老鼠的影儿都没瞧见。
+就在彼得兔动身去老牧场的那天夜里，猫头鹰呼啼打定了主意：得想点儿办法，给绿森林最黑角落里那棵大铁杉树上的饿宝宝们弄到更多的吃的。猎物少得可怜，实在是少得可怜，呼啼愁得没了辙。他在绿森林里咕咕地叫了又叫，白叫了；他又像一大团黑影子似的，在绿草地上空飞过来飞过去，连一只老鼠的影儿都没瞧见。
 
-"这全怪郊狼老先生，还有狐狸奶奶和狐狸雷迪，"胡提气呼呼地说。"他们把猎物都搅和没了。一点儿没错，就是他们干的！我要想喂饱我那些饿宝宝，就得找新的打猎场。我看我去老牧场吧。说不定在那儿运气会好些。"
+“这全怪郊狼老爹，还有狐狸奶奶和狐狸雷迪，”呼啼气呼呼地说。“他们把猎物都搅和没了。一点儿没错，就是他们干的！我要想喂饱我那些饿宝宝，就得找新的打猎场。我看我去老牧场吧。说不定在那儿运气会好些。”
 
 ===Original===
 So Hooty the Owl spread his broad wings and started for the Old Pasture just a little while after Peter Rabbit had started for the same place. Of course he didn't know that Peter was on his way there, and of course Peter didn't know that Hooty even thought of the Old Pasture. If he had, perhaps he would have thought twice before starting. Anyway, he would have kept a sharper watch on the sky. But as it was his thoughts were all of Old Man Coyote and Granny Fox, and that is where Peter made a very grave mistake, a very grave mistake indeed, as he was soon to find out.
 ===Chinese===
-就这样，在彼得兔动身去老牧场之后没多大一会儿，猫头鹰胡提也张开宽大的翅膀，朝老牧场飞去了。他当然不知道彼得也在往那儿去，彼得呢，当然也不知道胡提居然惦记上了老牧场。要是知道的话，也许他动身前就会三思了。至少，他也会更留神天上的动静。可实际上，他满脑子想的都是郊狼老先生和狐狸奶奶——彼得就是这么犯下了一个大错的，一个大得不能再大的错儿，很快他就知道了。
+就这样，在彼得兔动身去老牧场之后没多大一会儿，猫头鹰呼啼也张开宽大的翅膀，朝老牧场飞去了。他当然不知道彼得也在往那儿去，彼得呢，当然也不知道呼啼居然惦记上了老牧场。要是知道的话，也许他动身前就会三思了。至少，他也会更留神天上的动静。可实际上，他满脑子想的都是郊狼老爹和狐狸奶奶——彼得就是这么犯下了一个大错的，一个大得不能再大的错儿，很快他就知道了。
 
 ## IV / 四
 
@@ -2304,9 +2301,9 @@ It was a moonlight night, and Peter was sharp enough to keep in the shadows when
 ===Chinese===
 天底下差不多没有什么比忘性更惹麻烦的了。这一点彼得兔知道。他当然知道。彼得好多回死里逃生，就坏在忘事儿上。他和你一样明白：学会了一样东西又忘掉，还不如压根儿没学。可彼得就是那么一个没心没肺、乐乐呵呵的小家伙，特别容易忘事，而忘事又给他招来各式各样的麻烦——大多数人也是这样。
 
-彼得很小很小的时候就学会了：夜里出门，提防猫头鹰胡提得跟提防狐狸奶奶、狐狸雷迪一样上心，平常他也确实是这么做的。可是动身去老牧场的那天夜里，他满脑子都是郊狼老先生、狐狸奶奶和狐狸雷迪，把猫头鹰胡提忘得一干二净。所以，当他撒开腿跑过绿草地，噼里——噼里——噗，能跑多快跑多快，长耳朵、大眼睛、直哆嗦的小鼻子全都盯着地上的危险，却一次也没想过，头顶上的天空里也可能藏着危险。
+彼得很小很小的时候就学会了：夜里出门，提防猫头鹰呼啼得跟提防狐狸奶奶、狐狸雷迪一样上心，平常他也确实是这么做的。可是动身去老牧场的那天夜里，他满脑子都是郊狼老爹、狐狸奶奶和狐狸雷迪，把猫头鹰呼啼忘得一干二净。所以，当他撒开腿跑过绿草地，噼里——噼里——噗，能跑多快跑多快，长耳朵、大眼睛、直哆嗦的小鼻子全都盯着地上的危险，却一次也没想过，头顶上的天空里也可能藏着危险。
 
-那是个有月亮的夜晚，彼得机灵得很，能躲就躲在影子里。他使足了劲儿，从一个影子蹿到另一个影子，然后蹲在影子里最黑的地方喘口气，一面看，一面听，好确定没有谁跟着他。离老牧场越近，他越觉得不用怕郊狼老先生、狐狸奶奶和狐狸雷迪。蹿过一片片月光地的时候，他的心也不像开头那样提到嗓子眼儿了。他胆子越来越壮。有一两回，他还停下来嚼了口香三叶草。他累了，因为已经跑了老远老远，可这下老牧场快到了，那地方看上去又黑又安全，满处都是灌木和荆棘。
+那是个有月亮的夜晚，彼得机灵得很，能躲就躲在影子里。他使足了劲儿，从一个影子蹿到另一个影子，然后蹲在影子里最黑的地方喘口气，一面看，一面听，好确定没有谁跟着他。离老牧场越近，他越觉得不用怕郊狼老爹、狐狸奶奶和狐狸雷迪。蹿过一片片月光地的时候，他的心也不像开头那样提到嗓子眼儿了。他胆子越来越壮。有一两回，他还停下来嚼了口香三叶草。他累了，因为已经跑了老远老远，可这下老牧场快到了，那地方看上去又黑又安全，满处都是灌木和荆棘。
 
 ===Original===
 "Plenty of hiding places there," thought Peter. "It really looks as safe as the dear Old Briar-patch. No one will ever think to look for me way off here."
@@ -2317,13 +2314,13 @@ Just then he spied a patch of sweet clover out in the moonlight. His mouth began
 
 "Pooh!" said Peter. "There's nothing to be afraid of way up here!"
 ===Chinese===
-"那儿藏身的地方多着呢，"彼得心想。"看上去真跟亲爱的老荆棘丛一样安全。这么远的地方，谁也不会想到来找我。"
+“那儿藏身的地方多着呢，”彼得心想。“看上去真跟亲爱的老荆棘丛一样安全。这么远的地方，谁也不会想到来找我。”
 
-就在这时，他瞅见月光地里有一片香三叶草。他的口水都流出来了。"进老牧场之前，我先把肚皮填饱，那儿说不定没有三叶草呢，"彼得说。
+就在这时，他瞅见月光地里有一片香三叶草。他的口水都流出来了。“进老牧场之前，我先把肚皮填饱，那儿说不定没有三叶草呢，”彼得说。
 
-"你还是当心点儿好，彼得兔，"他心里有个小小的声音在提醒他。
+“你还是当心点儿好，彼得兔，”他心里有个小小的声音在提醒他。
 
-"哼！"彼得说。"这么老远的高地方，有什么好怕的！"
+“哼！”彼得说。“这么老远的高地方，有什么好怕的！”
 
 ===Original===
 A shadow drifted across the sweet clover patch. Peter saw it. "That must be made by a cloud crossing the moon," said Peter, and he was so sure of it that he didn't even look up to see, but boldly hopped out to fill his stomach. Just as he reached the patch of clover, the shadow drifted over it again. Then all in a flash a terrible thought entered Peter's head. He didn't stop to look up. He suddenly sprang sideways, and even as he did so, sharp claws tore his coat and hurt him dreadfully. He twisted and dodged and jumped and turned this way and that way, and all the time the shadow followed him. Once again sharp claws tore his coat and made him squeal with pain.
@@ -2332,11 +2329,11 @@ At last, when his breath was almost gone, he reached the edge of the Old Pasture
 
 "Oh," sobbed Peter, "I forgot all about Hooty the Owl! Besides, I didn't suppose he ever came way up here."
 ===Chinese===
-一条黑影子悄悄滑过那片香三叶草。彼得看见了。"那准是云彩遮住了月亮，"彼得说，他有十足的把握，连头都没抬起来看一看，就大大方方地蹦出去填肚皮了。他刚跑到三叶草跟前，那条黑影子又从上面滑了过去。就在这一眨眼的工夫，一个可怕的念头钻进了彼得的脑袋。他顾不上抬头看，猛地朝旁边一蹦，可就在这时，利爪撕破了他的衣裳，疼得他要命。他连扭带闪，又蹦又跳，这边蹿蹿，那边躲躲，那条影子始终跟着他。利爪又撕破了他的衣裳一次，疼得他尖声直叫。
+一条黑影子悄悄滑过那片香三叶草。彼得看见了。“那准是云彩遮住了月亮，”彼得说，他有十足的把握，连头都没抬起来看一看，就大大方方地蹦出去填肚皮了。他刚跑到三叶草跟前，那条黑影子又从上面滑了过去。就在这一眨眼的工夫，一个可怕的念头钻进了彼得的脑袋。他顾不上抬头看，猛地朝旁边一蹦，可就在这时，利爪撕破了他的衣裳，疼得他要命。他连扭带闪，又蹦又跳，这边蹿蹿，那边躲躲，那条影子始终跟着他。利爪又撕破了他的衣裳一次，疼得他尖声直叫。
 
 最后，他连气都快喘不上来了，总算跑到了老牧场边上，一头钻进一丛好心的老荆棘底下。
 
-"哎呀，"彼得抽抽搭搭地哭着说，"我把猫头鹰胡提忘得死死的！再说，我也没想到他会上这么远的地方来呀。"
+“哎呀，”彼得抽抽搭搭地哭着说，“我把猫头鹰呼啼忘得死死的！再说，我也没想到他会上这么远的地方来呀。”
 
 ## V / 五
 
@@ -2358,7 +2355,7 @@ Peter Rabbit sat under a friendly bramble-bush on the edge of the Old Pasture an
 
 But Peter had had so many narrow escapes in his life that he had learned not to worry over dangers that are past. Peter is what wise men call a phi-los-o-pher. That is a big word, but its meaning is very simple. A philosopher is one who believes that it is foolish to think about things that have happened, except to learn some lesson from them, and that the best thing to do is to make the most of the present. Peter had learned his lesson. He was sure of that.
 ===Chinese===
-彼得兔坐在老牧场边上一丛好心的荆棘底下，大口大口地喘气，他的心怦怦、怦怦地跳，好像要从肋骨中间跳出来似的。彼得这一吓可吓得不轻。他的衣裳撕了几道长口子，猫头鹰胡提那双狠心的爪子抓过的地方，火烧火燎地疼。他还待在一个陌生地方，不知道该往哪儿去，你知道，他以前可从来没来过老牧场。
+彼得兔坐在老牧场边上一丛好心的荆棘底下，大口大口地喘气，他的心怦怦、怦怦地跳，好像要从肋骨中间跳出来似的。彼得这一吓可吓得不轻。他的衣裳撕了几道长口子，猫头鹰呼啼那双狠心的爪子抓过的地方，火烧火燎地疼。他还待在一个陌生地方，不知道该往哪儿去，你知道，他以前可从来没来过老牧场。
 
 不过，彼得这辈子死里逃生的次数太多啦，他早学会了不为过去了的危险瞎操心。彼得就是有学问的人所说的哲——学——家。这个词儿挺大，意思却很简单。哲学家就是这样的人：他觉得老惦记着已经过去的事儿是傻事儿——除了从里头吸取点教训——顶要紧的是把眼前过好。彼得吸取了教训，这一点他十分肯定。
 
@@ -2373,13 +2370,13 @@ Here I am up in the Old Pasture, and the question is, what shall I do next?"
 
 Peter felt a queer little thrill as he peeped out from under the friendly bramble-bush. Very strange and wonderful it seemed. Of course he couldn't see very far, because the Old Pasture was all overgrown with bushes and briars, and they made the very blackest of black shadows in the moonlight. Peter wondered what dangers might be awaiting him there, but somehow he didn't feel much afraid. No, sir, he didn't feel much afraid. You see those briars looked good to him, for briars are always friendly to Peter and unfriendly to those who would do harm to Peter. So when he saw them, he felt almost at home.
 ===Chinese===
-"我以后再也不会、再也不会忘了提防猫头鹰胡提了，"他一边舔护伤口，一边自言自语，"所以这回他差一点儿抓住我，说不定倒是件好事。要是没这回，往后说不定哪一天，我会把他忘得一干二净，那他就真能抓住我了。在这么远的高地方，我肯定不会提防他，因为我压根儿没想到他会跑到老牧场来。可*现在*我知道了，他来。胡提先生往后要想趁我打盹儿抓住我，可得比从前机灵得多才行。哎哟，我又是火烧火燎地疼！我现在可算知道草地鼠丹尼那回是什么滋味了——胡提抓住他，又把他扔进了老荆棘丛。哎哟！唉，就像我妈妈常说的：
+“我以后再也不会、再也不会忘了提防猫头鹰呼啼了，”他一边舔护伤口，一边自言自语，“所以这回他差一点儿抓住我，说不定倒是件好事。要是没这回，往后说不定哪一天，我会把他忘得一干二净，那他就真能抓住我了。在这么远的高地方，我肯定不会提防他，因为我压根儿没想到他会跑到老牧场来。可*现在*我知道了，他来。呼啼先生往后要想趁我打盹儿抓住我，可得比从前机灵得多才行。哎哟，我又是火烧火燎地疼！我现在可算知道草地鼠丹尼那回是什么滋味了——呼啼抓住他，又把他扔进了老荆棘丛。哎哟！唉，就像我妈妈常说的：
 
 昨天已经过去了，
 
 好好把今天过好。
 
-如今我到了老牧场，问题是，下一步我该怎么办呢？"
+如今我到了老牧场，问题是，下一步我该怎么办呢？”
 
 彼得从那丛好心的荆棘底下往外张望，心里有一种说不出的小小的激动。这儿看上去又陌生又奇妙。当然啦，他看不了多远，因为老牧场满处都长满了灌木和刺藤，月光底下，它们投下一团团最黑最黑的影子。彼得不知道那儿会有什么危险等着他，可不知怎么的，他不怎么害怕。一点儿没错，他不怎么害怕。你知道，那些刺藤在他眼里看着就亲，因为刺藤对彼得一向友好，对那些想伤害彼得的家伙可不客气。所以一看见刺藤，他差不多像到了家一样。
 
@@ -2392,13 +2389,13 @@ So with a sigh Peter settled down to make himself as comfortable as he could, an
 
 "I haven't anything to fear from him, anyway, for he'll never think of coming way up here," said he.
 ===Chinese===
-彼得深深地吸了一口气。接着他"哎哟"叫了一声。你知道，他刚才有一会儿忘了自己浑身是伤。他一心想去逛逛这片新的奇妙天地，因为松鸦萨米给他讲过老牧场的许多奇事，他还知道，当年布朗农夫家的男孩在绿草地和绿森林里把狐狸奶奶和狐狸雷迪追得那么紧，就是在这儿，他们娘儿俩找到了安身的地方。他相信这儿准有顶顶棒的藏身处，他觉得他非得马上就出发去瞧瞧不可，因为你知道，彼得的好奇心是大得很的。可他刚一动，就又"哎哟"了一声，苦着脸儿。
+彼得深深地吸了一口气。接着他“哎哟”叫了一声。你知道，他刚才有一会儿忘了自己浑身是伤。他一心想去逛逛这片新的奇妙天地，因为松鸦萨米给他讲过老牧场的许多奇事，他还知道，当年布朗农夫家的男孩在绿草地和绿森林里把狐狸奶奶和狐狸雷迪追得那么紧，就是在这儿，他们娘儿俩找到了安身的地方。他相信这儿准有顶顶棒的藏身处，他觉得他非得马上就出发去瞧瞧不可，因为你知道，彼得的好奇心是大得很的。可他刚一动，就又“哎哟”了一声，苦着脸儿。
 
-"我看呀，我顶好就待在原地别动，"他说，"待在这丛好心的老荆棘底下，我安全着呢。"
+“我看呀，我顶好就待在原地别动，”他说，“待在这丛好心的老荆棘底下，我安全着呢。”
 
-于是，彼得叹了口气，安顿下来，尽量让自己舒服一点儿。有一回，远远的绿草地上传来郊狼老先生的声音，彼得居然还笑了。
+于是，彼得叹了口气，安顿下来，尽量让自己舒服一点儿。有一回，远远的绿草地上传来郊狼老爹的声音，彼得居然还笑了。
 
-"反正我不用怕他，他绝不会想到跑这么远的高地方来，"他说。
+“反正我不用怕他，他绝不会想到跑这么远的高地方来，”他说。
 
 ## VI / 六
 
@@ -2430,7 +2427,7 @@ His aches and troubles to bemoan.
 ===Original===
 All the rest of that night Peter sat under a friendly old bramble-bush on the edge of the Old Pasture and nursed the sore places made by the claws of Hooty the Owl. At last jolly, round, red Mr. Sun began to climb up in the blue, blue sky, just as he does every day. Peter looked up at him, and he felt sure that Mr. Sun winked at him. Somehow it made him feel better. The fact is, Peter was beginning to feel just a wee, wee bit homesick. It is bad enough to be in a strange place alone, but to be sore and to smart and ache as Peter did makes that lonesome feeling a whole lot harder to bear. It is dreadful not to have anyone to speak to, but to look around and not see a single thing you have ever seen before—my, my, my, it certainly does give you a strange, sinking feeling way down inside!
 ===Chinese===
-那天后半夜，彼得一直坐在老牧场边上一丛好心的老荆棘底下，舔护着猫头鹰胡提的爪子抓出来的伤处。终于，快乐、圆滚滚、红彤彤的太阳先生开始爬上那蓝蓝蓝蓝的天空了，就像他每天做的那样。彼得抬头望着他，他敢肯定太阳先生冲他眨了眨眼。不知怎么的，他觉得好受多了。说真的，彼得开始有点儿、有点儿想家了。孤零零待在一个陌生地方已经够难受的了，再加上像彼得这样浑身是伤、火烧火燎地疼，那种孤单的滋味就更难熬了。身边连个说话的都没有，已经够惨的了，再四下一看，眼睛里没有一样见过的东西——哎呀呀，这可真让人心里发空、直往下沉哪！
+那天后半夜，彼得一直坐在老牧场边上一丛好心的老荆棘底下，舔护着猫头鹰呼啼的爪子抓出来的伤处。终于，快乐、圆滚滚、红彤彤的太阳公公开始爬上那蓝蓝蓝蓝的天空了，就像他每天做的那样。彼得抬头望着他，他敢肯定太阳公公冲他眨了眨眼。不知怎么的，他觉得好受多了。说真的，彼得开始有点儿、有点儿想家了。孤零零待在一个陌生地方已经够难受的了，再加上像彼得这样浑身是伤、火烧火燎地疼，那种孤单的滋味就更难熬了。身边连个说话的都没有，已经够惨的了，再四下一看，眼睛里没有一样见过的东西——哎呀呀，这可真让人心里发空、直往下沉哪！
 
 ===Original===
 Before that long night was over Peter felt as if his heart had gone way down to his very toes. Yes, sir, that's the way he felt. Every time he moved at all he cried "Ouch!" He just knew that he was growing more stiff and sore every minute. Then he began to wonder what he should do for something to eat, for he was in a strange place, you remember. And that made him think of all his private little paths through the dear Old Briar-patch, the little paths he had made all himself, and which no one used but himself, excepting Danny Meadow Mouse when he came for a visit.
@@ -2445,17 +2442,17 @@ Makes bright the very darkest place.
 
 And so, just as he made bright all the Old Pasture, Mr. Sun also made bright the dark little corners in Peter's heart just because he was an old friend. To be sure Peter was still lonesome, but it was a different kind of lonesomeness. He hadn't anybody to talk to, which is always a dreadful thing to Peter, but he had only to look up to catch a friendly wink, and somehow that not only made him feel better inside but it seemed to make his aches and smarts better too.
 ===Chinese===
-那个漫长的夜晚还没熬完，彼得就觉得他的心一直沉到了脚趾尖儿上。一点儿没错，他就是那个感觉。每动一下，他都"哎哟"叫一声。他清楚地知道，他每分钟都变得更僵、更疼。接着他开始琢磨该上哪儿找点吃的，要知道，他这是在人生地不熟的地方呀。这么一想，他又想起了亲爱的老荆棘丛里他那些自家的小路，那是他一手开出来的小路，除了来看他的草地鼠丹尼，只有他自己走。
+那个漫长的夜晚还没熬完，彼得就觉得他的心一直沉到了脚趾尖儿上。一点儿没错，他就是那个感觉。每动一下，他都“哎哟”叫一声。他清楚地知道，他每分钟都变得更僵、更疼。接着他开始琢磨该上哪儿找点吃的，要知道，他这是在人生地不熟的地方呀。这么一想，他又想起了亲爱的老荆棘丛里他那些自家的小路，那是他一手开出来的小路，除了来看他的草地鼠丹尼，只有他自己走。
 
-"说不定我永远、永远也见不着它们了，"彼得呻吟着说，两大滴眼泪涌上眼眶，眼看就要掉下来。
+“说不定我永远、永远也见不着它们了，”彼得呻吟着说，两大滴眼泪涌上眼眶，眼看就要掉下来。
 
-就在这时，他抬起头，看见快乐、圆滚滚、红彤彤的太阳先生眨了眨眼。彼得也想眨眨眼回礼，这一来，两大滴眼泪掉了下来。可后面再没有眼泪了。你知道，那一眨眼，把一切都变了。彼得的心一下子跳回了它该在的地方。太阳先生是他顶老顶老的朋友，你知道，
+就在这时，他抬起头，看见快乐、圆滚滚、红彤彤的太阳公公眨了眨眼。彼得也想眨眨眼回礼，这一来，两大滴眼泪掉了下来。可后面再没有眼泪了。你知道，那一眨眼，把一切都变了。彼得的心一下子跳回了它该在的地方。太阳公公是他顶老顶老的朋友，你知道，
 
 烦恼来了的时候，
 
 一张熟脸能把最黑的地方照亮。
 
-就这样，太阳先生把整个老牧场照得亮堂堂，也把彼得心里那些发暗的小角落照亮了，就因为他是彼得的老朋友。不错，彼得还是孤单，可这已经是另一种孤单了。他还是没有伴儿说话——这在对彼得来说向来是天大的难受事儿——可他只要一抬头，就能接住一个友好的眼神儿，不知怎么的，这不但让他心里舒坦了，连伤口好像也没那么疼了。
+就这样，太阳公公把整个老牧场照得亮堂堂，也把彼得心里那些发暗的小角落照亮了，就因为他是彼得的老朋友。不错，彼得还是孤单，可这已经是另一种孤单了。他还是没有伴儿说话——这在对彼得来说向来是天大的难受事儿——可他只要一抬头，就能接住一个友好的眼神儿，不知怎么的，这不但让他心里舒坦了，连伤口好像也没那么疼了。
 
 ## VII / 七
 
@@ -2483,11 +2480,11 @@ Now Hooty the Owl had taught Peter wisdom. With his torn clothes and his aches a
 
 "A good breakfast," said Peter, "will make a new Rabbit of me." You know Peter thinks a great deal of his stomach. So he began to eat as fast as he could, stopping every other mouthful to look and listen. "I know it's a bad habit to eat fast," said he, "but it's a whole lot worse to have an empty stomach." So he ate and ate and ate as fast as he could make his little jaws go, which is very fast indeed.
 ===Chinese===
-彼得兔能坐住的时候全坐满了。猫头鹰胡提留下的伤口让他又僵又瘸又疼，可他的好奇心再也容不得他多坐一分钟。他*非*去老牧场里逛一逛不可。于是他苦着脸儿、"哎哟"了不知多少声，一瘸一拐地从那丛好心的老荆棘的庇护下走了出来，要去看看老牧场到底是什么模样。
+彼得兔能坐住的时候全坐满了。猫头鹰呼啼留下的伤口让他又僵又瘸又疼，可他的好奇心再也容不得他多坐一分钟。他*非*去老牧场里逛一逛不可。于是他苦着脸儿、“哎哟”了不知多少声，一瘸一拐地从那丛好心的老荆棘的庇护下走了出来，要去看看老牧场到底是什么模样。
 
-这回，猫头鹰胡提可教会了彼得小心。衣裳撕成这样，浑身又疼又火辣辣的，他想不谨慎都难。他先看准了附近没有危险，而且这回他不光看地上，还特意把天上也细细看了一圈。然后他才一瘸一拐地走到昨天夜里胡提差点儿抓住他的那片香三叶草跟前。
+这回，猫头鹰呼啼可教会了彼得小心。衣裳撕成这样，浑身又疼又火辣辣的，他想不谨慎都难。他先看准了附近没有危险，而且这回他不光看地上，还特意把天上也细细看了一圈。然后他才一瘸一拐地走到昨天夜里呼啼差点儿抓住他的那片香三叶草跟前。
 
-"一顿好早饭，"彼得说，"能让我变成一只新兔子。"你知道，彼得把他的肚皮看得多重。于是他放开肚皮使劲吃，每隔一口就停下来看看听听。"我知道吃得太快是坏习惯，"他说，"可肚子里空空的更糟。"于是他吃呀吃呀吃，小嘴巴上下得飞快——真的，快极了。
+“一顿好早饭，”彼得说，“能让我变成一只新兔子。”你知道，彼得把他的肚皮看得多重。于是他放开肚皮使劲吃，每隔一口就停下来看看听听。“我知道吃得太快是坏习惯，”他说，“可肚子里空空的更糟。”于是他吃呀吃呀吃，小嘴巴上下得飞快——真的，快极了。
 
 ===Original===
 When Peter's stomach was stuffed full he gave a great sigh of relief and limped back to the friendly old bramble-bush to rest. But he couldn't sit still long, for he just had to find out all about the Old Pasture. So pretty soon he started out to explore. Such a wonderful place as it seemed to Peter! There were clumps of bushes with little open spaces between, just the nicest kind of playgrounds. Then there were funny spreading, prickly juniper-trees, which made the very safest places to crawl out of harm's way and to hide. Everywhere were paths made by cows. Very wonderful they seemed to Peter, who had never seen any like them before. He liked to follow them because they led to all kinds of queer places.
@@ -2500,13 +2497,13 @@ By and by Peter awoke. For a minute he couldn't think where he was. Then he reme
 
 What do you think Peter saw? Tracks! Yes, sir, he saw tracks, Rabbit tracks in the soft mud, and Peter knew that he hadn't made them!
 ===Chinese===
-彼得的肚皮塞得满满的了，他才长长地舒了一口气，一瘸一拐地回到那丛好心的老荆棘跟前歇着。可他也坐不久，他非得把老牧场摸个清清楚楚不可。于是没过多久，他又出发逛去了。在彼得眼里，这地方可真奇妙啊！一丛丛灌木中间隔着一块块小空地，正是顶顶好的游戏场。还有那些好玩的杜松树，枝子四面伸开、浑身是刺，钻进去谁也伤不着，是顶顶保险的藏身处。到处都是牛踩出来的小路。这些路在彼得看来新鲜极了，他从来没见过这样的路。他喜欢顺着这些路走，因为它们通向各种希奇古怪的地方。
+彼得的肚皮塞得满满的了，他才长长地舒了一口气，一瘸一拐地回到那丛好心的老荆棘跟前歇着。可他也坐不久，他非得把老牧场摸个清清楚楚不可。于是没过多久，他又出发逛去了。在彼得眼里，这地方可真奇妙啊！一丛丛灌木中间隔着一块块小空地，正是顶顶好的游戏场。还有那些好玩的杜松树，枝子四面伸开、浑身是刺，钻进去谁也伤不着，是顶顶保险的藏身处。到处都是牛踩出来的小路。这些路在彼得看来新鲜极了，他从来没见过这样的路。他喜欢顺着这些路走，因为它们通向各种稀奇古怪的地方。
 
 有时他会走到一些高树底下，让他想起绿森林，只是这儿从来没有几棵树长在一起。有一回，他发现一堵塌了半边的老石头墙，爬满了藤子，他高兴得直喊出声来。
 
-"这简直是一座城堡！"彼得喊道。他知道待在这儿，除了鼬鼠影子，谁都拿他没办法。可在哪儿他也躲不开鼬鼠影子呀，所以这个念头他没让它来烦自己。走着走着，他来到一片湿漉漉的地方，叫做沼泽。地软软的，有小水洼。这儿长着大棵大棵的蕨草，跟欢笑小溪边上一模一样，只是更多。还有好看的桦树和野樱桃树。这儿安安静静、黑幽幽的，噢，那么安宁！彼得喜欢这地方，在一棵大蕨草底下坐下来歇脚。除了鸫鸟薇丽那银铃一样好听的声音，他什么也没听见。听着听着，彼得睡着了，他实在太累了。
+“这简直是一座城堡！”彼得喊道。他知道待在这儿，除了黄鼠狼影子，谁都拿他没办法。可在哪儿他也躲不开黄鼠狼影子呀，所以这个念头他没让它来烦自己。走着走着，他来到一片湿漉漉的地方，叫做沼泽。地软软的，有小水洼。这儿长着大棵大棵的蕨草，跟欢笑小溪边上一模一样，只是更多。还有好看的桦树和野樱桃树。这儿安安静静、黑幽幽的，噢，那么安宁！彼得喜欢这地方，在一棵大蕨草底下坐下来歇脚。除了鸫鸟薇丽那银铃一样好听的声音，他什么也没听见。听着听着，彼得睡着了，他实在太累了。
 
-过了好久，彼得醒了。有一会儿，他想不起自己在哪儿。后来他想起来了。可他一动不动地坐了好久，想着自己的历险，寻思绿草地上的伙伴们会不会惦记他。突然，彼得看见一样东西，让他猛地坐直了，疼得他"哎哟"一声，因为他把自己又僵又疼这回事儿忘得一干二净了。
+过了好久，彼得醒了。有一会儿，他想不起自己在哪儿。后来他想起来了。可他一动不动地坐了好久，想着自己的历险，寻思绿草地上的伙伴们会不会惦记他。突然，彼得看见一样东西，让他猛地坐直了，疼得他“哎哟”一声，因为他把自己又僵又疼这回事儿忘得一干二净了。
 
 你猜彼得看见了什么？脚印！一点儿没错，他看见脚印了，软泥地上的兔子脚印，而且彼得知道，那不是他自己踩出来的！
 
@@ -2542,13 +2539,13 @@ Peter swelled himself out and tried to look as big as he could when he said this
 ===Chinese===
 彼得兔盯着老牧场沼泽软泥上的那些脚印，看了又看。他先看看脚印，再看看自己的脚，末了儿又回过头去看脚印。他用长长的右后腿挠了挠长长的右耳朵。又用长长的左后腿挠了挠长长的左耳朵，一边挠，一边死死地盯着那些奇怪的脚印。那千真万确是一只兔子的脚印，可同样千真万确，那不是他自己的脚印。
 
-"比我的大多了，可比野兔贾姆珀的又小多了。再说，贾姆珀住在绿森林，不会跑到这么远的高地方来，"彼得自言自语。"不知道——唉，不知道他会不会想把我赶走。"
+“比我的大多了，可比野兔跳跳的又小多了。再说，跳跳住在绿森林，不会跑到这么远的高地方来，”彼得自言自语。“不知道——唉，不知道他会不会想把我赶走。”
 
 你知道，彼得心里明白，要是他在自己的亲爱的老荆棘丛里发现一只陌生的兔子，他准会想尽办法把人家赶走，因为他觉得老荆棘丛是他一个人的。这会儿他就在琢磨，踩出这些脚印的家伙，是不是也把老牧场当成自个儿的。彼得想得一脸愁容。后来他脸色又开朗了。
 
-"说不定，"他满怀希望地说，"他也是个新来的。要是这样，我在这里的权利就跟他一样大。说不定他不过是脚大，个头儿和力气并不比我大。要是那样，我倒想看看他怎么赶我走！"
+“说不定，”他满怀希望地说，“他也是个新来的。要是这样，我在这里的权利就跟他一样大。说不定他不过是脚大，个头儿和力气并不比我大。要是那样，我倒想看看他怎么赶我走！”
 
-说这话的时候，彼得把自己鼓得圆圆的，想让自己看上去越大越好。可这么一鼓，他就想起胡提那爪子留给他的伤，浑身的僵疼，他苦了一下脸。你知道，他忽然明白过来，他现在可不怎么想打架。
+说这话的时候，彼得把自己鼓得圆圆的，想让自己看上去越大越好。可这么一鼓，他就想起呼啼那爪子留给他的伤，浑身的僵疼，他苦了一下脸。你知道，他忽然明白过来，他现在可不怎么想打架。
 
 ===Original===
 "My," said Peter, "I guess I'd better find out all about this other fellow before I have any trouble with him. The Old Pasture looks big enough for a lot of Rabbits, and perhaps if I don't bother him, he won't bother me. I wonder what he looks like. I believe I'll follow these tracks and see what I can find."
@@ -2563,17 +2560,17 @@ Peter hopped up close to it. Then he sat up very straight and stretched himself 
 
 "My sakes, he is a big fellow!" exclaimed Peter. "I guess I don't want to meet him until I feel better and stronger than I do now."
 ===Chinese===
-"哎呀，"彼得说，"我看我顶好先把这个家伙打听清楚，再跟他找麻烦不迟。老牧场看上去大得很，住得下好多好多兔子，也许我不去招惹他，他也不来招惹我。不知道他长什么样儿。我看我就顺着这些脚印找找看。"
+“哎呀，”彼得说，“我看我顶好先把这个家伙打听清楚，再跟他找麻烦不迟。老牧场看上去大得很，住得下好多好多兔子，也许我不去招惹他，他也不来招惹我。不知道他长什么样儿。我看我就顺着这些脚印找找看。”
 
 于是彼得开始顺着那只陌生兔子的脚印走，他看得入了迷，连瘸都差点儿忘了。脚印领着他东拐西绕，穿过沼泽，又出了沼泽。走到一棵桦树底下，彼得停住了。
 
-"哈！"他说，"这下我知道这家伙个头儿多大了。"
+“哈！”他说，“这下我知道这家伙个头儿多大了。”
 
-他怎么知道呢？嘿，那棵树是一根兔子的量高尺。一点儿没错，就是那么回事儿。你知道，兔子也喜欢记着自己长了多高，跟一些小男孩小姑娘一样，只是他们没有门框和墙可以靠着比，就用树。而这棵树，正是彼得一路追着的那个脚印的主人的量高树。彼得在树底下站住，坐下来琢磨。他太明白这棵树的意思了。在绿森林边上，他自己就有一两棵量高树。他也明白，这不光是一棵量高树，这还是一块"闲人免进"的牌子。它的意思是：另一只兔子在这儿住了好些日子了，他觉得老牧场的这一片是他的。彼得的鼻子告诉他这一点，因为那棵树上的兔子味儿重得不得了——正是那只大脚丫子的兔子的味儿。这是因为，谁把它当量高树，谁就会使劲往高处够着，把身子在上面蹭来蹭去。
+他怎么知道呢？嘿，那棵树是一根兔子的量高尺。一点儿没错，就是那么回事儿。你知道，兔子也喜欢记着自己长了多高，跟一些小男孩小姑娘一样，只是他们没有门框和墙可以靠着比，就用树。而这棵树，正是彼得一路追着的那个脚印的主人的量高树。彼得在树底下站住，坐下来琢磨。他太明白这棵树的意思了。在绿森林边上，他自己就有一两棵量高树。他也明白，这不光是一棵量高树，这还是一块“闲人免进”的牌子。它的意思是：另一只兔子在这儿住了好些日子了，他觉得老牧场的这一片是他的。彼得的鼻子告诉他这一点，因为那棵树上的兔子味儿重得不得了——正是那只大脚丫子的兔子的味儿。这是因为，谁把它当量高树，谁就会使劲往高处够着，把身子在上面蹭来蹭去。
 
 彼得蹦到树跟前。然后他端端正正地坐直，使劲往高里伸，不过他挺聪明，小心不蹭到树上去。你知道，他可不想把自己的记号留在那儿。他伸了又伸，可不管怎么伸，他那哆哆嗦嗦的小鼻子就是够不着另一只兔子留下的记号。
 
-"我的妈呀，这家伙可真大！"彼得叫了起来。"我看呀，等我感觉好点儿、壮实点儿再说吧，现在可不想碰上他。"
+“我的妈呀，这家伙可真大！”彼得叫了起来。“我看呀，等我感觉好点儿、壮实点儿再说吧，现在可不想碰上他。”
 
 ## IX / 九
 
@@ -2611,9 +2608,9 @@ Foolish Peter Rabbit! There he was boasting and bragging to himself of what he w
 ===Chinese===
 彼得兔坐在老牧场里一个舒舒服服的藏身处，琢磨着他打听来的关于那只陌生兔子的事——就是他一路跟着脚印找的那只。脚印把他领到一棵蹭痒树，或者说量高树跟前，陌生兔子在那儿留下了记号，那记号在树上那么高，彼得知道，那只陌生兔子一定比自己大得多。
 
-"他要是块头大，当然力气也大，"彼得想，"他要是又大又壮，我跟他就一点儿打的份儿都没有了。再说，我现在浑身又僵又疼，也打不了。还有，他凭什么觉得老牧场是他的？本来就不是他的！我在这儿跟他有一样的权利。一点儿没错，我在这老牧场的权利跟他一模一样，他要是以为能把我赶走，他会发现他这辈子就没这么看错过！我要给他点颜色看看！一点儿没错，我要给他点颜色看看！我的脑筋跟他的一样灵，说不定还灵那么一点点呢。"
+“他要是块头大，当然力气也大，”彼得想，“他要是又大又壮，我跟他就一点儿打的份儿都没有了。再说，我现在浑身又僵又疼，也打不了。还有，他凭什么觉得老牧场是他的？本来就不是他的！我在这儿跟他有一样的权利。一点儿没错，我在这老牧场的权利跟他一模一样，他要是以为能把我赶走，他会发现他这辈子就没这么看错过！我要给他点颜色看看！一点儿没错，我要给他点颜色看看！我的脑筋跟他的一样灵，说不定还灵那么一点点呢。”
 
-傻乎乎的彼得兔！他坐在那儿，对着一个连见都没见过的家伙吹嘘自己要怎么怎么样，就因为发现了一块牌子，告诉他老牧场——他已经打定主意要在这儿安新家——早就住着别人了。彼得跟好多人一个样：他不讲理。一点儿没错，他不讲理。他让自己的私心把公平的心思全搅没了。他在亲爱的老荆棘丛和绿森林里立牌子，警告别的兔子都离远点儿，天经地义；可另一只兔子在老牧场干同样的事，就十恶不赦。哎呀，可不是嘛！那可完全是两码事！一想起来，彼得就气得不得了。他一想起那只兔子，就叫他"生人"。这正说明彼得多么不讲理，因为你知道，真正的生人其实是彼得自己。这是他头一回上老牧场来，而那位呢，明明白白在这儿住了好些日子了。
+傻乎乎的彼得兔！他坐在那儿，对着一个连见都没见过的家伙吹嘘自己要怎么怎么样，就因为发现了一块牌子，告诉他老牧场——他已经打定主意要在这儿安新家——早就住着别人了。彼得跟好多人一个样：他不讲理。一点儿没错，他不讲理。他让自己的私心把公平的心思全搅没了。他在亲爱的老荆棘丛和绿森林里立牌子，警告别的兔子都离远点儿，天经地义；可另一只兔子在老牧场干同样的事，就十恶不赦。哎呀，可不是嘛！那可完全是两码事！一想起来，彼得就气得不得了。他一想起那只兔子，就叫他“生人”。这正说明彼得多么不讲理，因为你知道，真正的生人其实是彼得自己。这是他头一回上老牧场来，而那位呢，明明白白在这儿住了好些日子了。
 
 ===Original===
 But Peter couldn't or wouldn't see that. He had counted so much on having the Old Pasture to himself and doing as he pleased, that he was too upset and disappointed to be fair. If the other Rabbit had been smaller than he—well, that might have made a difference. The truth is, Peter was just a wee bit afraid. And perhaps it was that wee bit of fear that made him unfair and unjust. Anyway, the longer he sat and thought about it, the angrier he grew, and the more he bragged and boasted to himself about what he would do.
@@ -2626,7 +2623,7 @@ Thump! Thump! Thump! There it was again. Peter knew by the sound that it was of 
 ===Chinese===
 可这一点，彼得要么看不见，要么不愿意看见。他一心指望老牧场归他一个，爱怎么着就怎么着，所以他又气又失望，讲不出理来了。要是那只兔子比他小——哼，那也许还另当别论。说真的，彼得有一丁丁点儿害怕。也许正是那一丁丁点儿害怕，让他不讲理、不公道。反正他越坐越想，越想越气，越气就越对自己吹嘘自己要怎么怎么样。
 
-"我就先躲着，等伤口养好，那时候再瞧瞧老牧场到底是谁的！"彼得想。
+“我就先躲着，等伤口养好，那时候再瞧瞧老牧场到底是谁的！”彼得想。
 
 这个念头刚在他脑袋里冒出来，他就吃了一惊，好不痛快的一惊！他身后传来三声重重的咚咚声。彼得明白这是什么意思。他当然明白。意思是：要么跑，要么打。意思是：他光顾着想自己有多机灵，忘了把自己的脚印掩藏好，所以他跟着找来的那个大脚印的主人，找着他了。
 
@@ -2658,9 +2655,9 @@ You see, it was this way: Peter had expected to find some enemies in the Old Pas
 
 Now, in spite of all his trouble, Peter had seen enough of the Old Pasture to think it a very wonderful place, a very wonderful place indeed. He had seen just enough to want to see more. You know how very curious Peter is. It seemed to him that he just couldn't go back to the dear Old Briar-patch on the Green Meadows until he had seen everything to be seen in the Old Pasture. So he couldn't make up his mind to go back home, but stayed and stayed, hoping each day that the old gray Rabbit would get tired of hunting for him, and would let him alone.
 ===Chinese===
-彼得兔这辈子从来没有这么失望过。他千辛万苦来到了老牧场——他为它梦了那么久、想了那么久，来的路上还差点儿被猫头鹰胡提抓去——可是他并不快活。说真的，在彼得的记忆里，自己从来没有像现在这么不快活过。他不但不快活，还提心吊胆，顶糟的是，让他害怕的那个敌人，能跟着他到任何他能去的地方。
+彼得兔这辈子从来没有这么失望过。他千辛万苦来到了老牧场——他为它梦了那么久、想了那么久，来的路上还差点儿被猫头鹰呼啼抓去——可是他并不快活。说真的，在彼得的记忆里，自己从来没有像现在这么不快活过。他不但不快活，还提心吊胆，顶糟的是，让他害怕的那个敌人，能跟着他到任何他能去的地方。
 
-你知道，事情是这样的：彼得料到老牧场里会有一些敌人。他满有把握，凶猛的苍鹰老先生得提防着点儿，说不定还有红尾鹰先生，以及鹰家的一两位别的亲戚。他知道狐狸奶奶和狐狸雷迪从前在这儿住过，要是绿草地上待得不痛快了——如今郊狼老先生在那儿安了家——他们兴许还会回来。可这些危险，彼得都不放在心上。他习惯了，彼得就是习惯了。打他能记事起，他就一直跟这些敌人捉迷藏。一丛好心的荆棘、一小片刺棵子，或者近旁一道老石头墙，就能让彼得觉得万无一失。可如今他走到哪儿都危险，因为他有一个敌人，他能去哪儿，那家伙就能去哪儿，而且在彼得看来，那家伙一直在跟着他。是谁呢？嘿，是一只又大又老、脾气又坏的兔子，他在这里住了好久好久，觉得老牧场是他的，彼得根本没份儿。
+你知道，事情是这样的：彼得料到老牧场里会有一些敌人。他满有把握，凶猛的苍鹰先生得提防着点儿，说不定还有红尾鹰先生，以及鹰家的一两位别的亲戚。他知道狐狸奶奶和狐狸雷迪从前在这儿住过，要是绿草地上待得不痛快了——如今郊狼老爹在那儿安了家——他们兴许还会回来。可这些危险，彼得都不放在心上。他习惯了，彼得就是习惯了。打他能记事起，他就一直跟这些敌人捉迷藏。一丛好心的荆棘、一小片刺棵子，或者近旁一道老石头墙，就能让彼得觉得万无一失。可如今他走到哪儿都危险，因为他有一个敌人，他能去哪儿，那家伙就能去哪儿，而且在彼得看来，那家伙一直在跟着他。是谁呢？嘿，是一只又大又老、脾气又坏的兔子，他在这里住了好久好久，觉得老牧场是他的，彼得根本没份儿。
 
 话虽这么说，尽管吃了这么多苦头，彼得看见的老牧场，已经足够让他觉得那是个顶顶奇妙的地方了，实在是奇妙极了。他看见的刚刚够引他看更多的。你知道彼得的好奇心有多大。在他看来，老牧场里能看的没看全之前，他怎么也不能回绿草地上的亲爱的老荆棘丛去。所以他下不了回家的决心，一天又一天地待着，天天盼着那只老灰兔子追他追腻了，不再来招惹他。
 
@@ -2681,15 +2678,15 @@ And he did persist day after day, until at last he felt that he really must give
 ===Chinese===
 可那只老灰兔子一点儿也没那个意思。他好像顶顶爱干这样的事：等彼得以为自个儿找到了老牧场的一个安全角落，就趁他正想打个盹儿，悄悄摸过去，把他赶跑。彼得试着打过两回，可那只老灰兔子对他来说实在太大了。他用两条大腿一蹬，把可怜的彼得踹得喘不上气，然后又用尖牙撕彼得的衣裳。
 
-可怜的彼得！他的衣裳早被猫头鹰胡提那双狠心的爪子撕得不成样子，跟老灰兔子打架的时候，大自然老妈妈还来不及把它补好。第二回之后，彼得再也没想着打了。他只想着躲开。他也确实躲开了。可这么躲来躲去，他觉也睡不够，饭也吃不饱，越来越瘦、越来越瘦、瘦得没了形儿，穿着破破烂烂的衣裳，看上去活像一个稻草人。
+可怜的彼得！他的衣裳早被猫头鹰呼啼那双狠心的爪子撕得不成样子，跟老灰兔子打架的时候，大自然老妈妈还来不及把它补好。第二回之后，彼得再也没想着打了。他只想着躲开。他也确实躲开了。可这么躲来躲去，他觉也睡不够，饭也吃不饱，越来越瘦、越来越瘦、瘦得没了形儿，穿着破破烂烂的衣裳，看上去活像一个稻草人。
 
 还有那么多地方没看呢，
 
 他可不愿意认输。
 
-「妈妈教过我，坚持就能赢，
+“妈妈教过我，坚持就能赢，
 
-所以我要坚持到底。」他说。
+所以我要坚持到底。”他说。
 
 他也确实一天又一天地坚持着，直到末了儿，他觉得实在该放弃了。他疲倦地躺在老牧场最远角落里一个小小的晒阳坡上，刚刚打定主意，今夜就回绿草地上的亲爱的老荆棘丛去，忽然背后传来窸窸窣窣的一点点响动，吓得他一蹦而起，心都提到嗓子眼儿了。可他看见的不是老灰兔子那张生气的脸，而是——你猜是什么？嘿，是两只顶顶温柔、顶顶和善的眼睛，从一棵大蕨草后面偷偷地望着他。
 
@@ -2721,7 +2718,7 @@ With the greatest eagerness Peter waited for a reply. You know it was because he
 ===Chinese===
 彼得兔呆呆地望着那两只温柔和善的眼睛，它们从老牧场最远角落里晒阳坡后面一棵大蕨草后头，偷偷地望着他。他满心以为会看见那只大老灰兔子的怒脸——就是把他害得好苦的那只——有那么一分钟，他简直不敢相信自己看见的是真的。所以他只是瞪着看了又看。这可不礼貌。当然不礼貌。实在非常不礼貌。盯着人看从来都是不礼貌的。所以不奇怪，过了一分钟，那两只温柔和善的眼睛不见了，藏到了蕨草一片大绿叶的后面。彼得长长地叹了一口气。这时候他才想起，自己刚才那样瞪着看，多么不礼貌。
 
-"我——我请你原谅，"彼得用他最客气的方式说——实在是客气极了，彼得想客气的时候，是能客气得不得了的。"请你原谅。我不是存心吓你。请原谅我吧。"
+“我——我请你原谅，”彼得用他最客气的方式说——实在是客气极了，彼得想客气的时候，是能客气得不得了的。“请你原谅。我不是存心吓你。请原谅我吧。”
 
 彼得急切切地等着回答。你知道，就因为太孤单，他才离开了绿草地上亲爱的老荆棘丛里的家。到了老牧场以后，他还是差不多一样孤单，因为他连个说话的都没有。所以这会儿他急切切地等着回答。你知道，他满心相信，长着这么温柔和善的眼睛的，一定也有温柔和善的嗓音、温柔和善的心肠，而彼得的这一辈子，眼下最需要的就是同情。可他等了又等，大蕨草后面一点儿声音也没有。
 
@@ -2734,13 +2731,13 @@ After a time the eyes disappeared. Then Peter saw a little movement among the fe
 
 "I believe," said Peter right out loud, "that I'll change my mind. I won't go back to the dear Old Briar-patch just yet, after all."
 ===Chinese===
-"也许你不知道我是谁。我是彼得兔，我从绿草地上来的，我特别特别想跟你做朋友，"过了一会儿，彼得又说。还是一点儿声音也没有。彼得用一只眼睛的眼角偷偷去看那两只温柔和善的眼睛待过的地方，可除了大蕨草那片轻轻摇晃的叶子，什么也看不见。彼得不知道该怎么办才好。他想蹦到大蕨草跟前，往后面瞅一瞅，可他不敢。他怕藏在那后面的那位会跑掉。
+“也许你不知道我是谁。我是彼得兔，我从绿草地上来的，我特别特别想跟你做朋友，”过了一会儿，彼得又说。还是一点儿声音也没有。彼得用一只眼睛的眼角偷偷去看那两只温柔和善的眼睛待过的地方，可除了大蕨草那片轻轻摇晃的叶子，什么也看不见。彼得不知道该怎么办才好。他想蹦到大蕨草跟前，往后面瞅一瞅，可他不敢。他怕藏在那后面的那位会跑掉。
 
-"我孤单极了，你肯跟我说话吗？"彼得用他最轻最柔的声音说，还深深地叹了一口气，叹得那么忧伤。还是没有回答。彼得正打定主意要走到大蕨草跟前，忽然看见那两只温柔和善的眼睛从另一片叶子底下偷偷地望着他。在彼得看来，他这辈子还从来没见过这么好看的眼睛。它们羞答答、怯生生的，彼得连大气都不敢出，生怕把它们吓跑了。
+“我孤单极了，你肯跟我说话吗？”彼得用他最轻最柔的声音说，还深深地叹了一口气，叹得那么忧伤。还是没有回答。彼得正打定主意要走到大蕨草跟前，忽然看见那两只温柔和善的眼睛从另一片叶子底下偷偷地望着他。在彼得看来，他这辈子还从来没见过这么好看的眼睛。它们羞答答、怯生生的，彼得连大气都不敢出，生怕把它们吓跑了。
 
 过了一会儿，眼睛不见了。接着彼得看见蕨草丛里轻轻地动了一下，他知道，藏在那儿的那位悄悄走了。他想跟过去，可他心底里有个声音提醒他：顶好坐着别动。于是彼得就待在原地，一动不动地待了好久好久。可那双眼睛再也没出现，最后他确信，眼睛的主人真的走了。他又深深叹了一口气，因为他忽然觉得比什么时候都孤单。他蹦到大蕨草跟前，往后面看了看。松软的泥土上有一个脚印，一个兔子脚印，而且比他自己的**小**。在彼得看来，这是他有生以来见过的顶顶奇妙的小脚印。
 
-"我看呀，"彼得朗声说道，"我要改主意了。我到底还是先不回亲爱的老荆棘丛去了。"
+“我看呀，”彼得朗声说道，“我要改主意了。我到底还是先不回亲爱的老荆棘丛去了。”
 
 ## XII / 十二
 
@@ -2757,7 +2754,7 @@ Just to feel a friend is near.
 
 > Peter Rabbit
 ===Chinese===
-彼得从山雀汤米·提特那里打听到消息
+彼得从山雀汤米·蒂特那里打听到消息
 
 朋友遇到麻烦的时候，
 
@@ -2786,13 +2783,13 @@ Is very, very loosely hung.
 
 And so, because he *must* talk and *will* talk every chance he gets, he cannot keep a secret. People who talk too much never can.
 ===Chinese===
-"喂，彼得兔！你跑这么远的高地方来干什么呀，又为什么哭丧着脸？"
+“喂，彼得兔！你跑这么远的高地方来干什么呀，又为什么哭丧着脸？”
 
 彼得又惊又喜地一激灵。这可是他好些天好些天以来听到的第一个友好的声音。
 
-"你也喂，汤米·提特！"彼得高兴地喊道。"哎哟哟，见到你我可真高兴！可你自己跑到老牧场上来干什么呀？"
+“你也喂，汤米·蒂特！”彼得高兴地喊道。“哎哟哟，见到你我可真高兴！可你自己跑到老牧场上来干什么呀？”
 
-山雀汤米·提特头朝下倒挂在一棵枫树细枝的梢上，冲彼得俏皮地眨着一只亮晶晶的眼睛。"我在这儿有个秘密，"他说。
+山雀汤米·蒂特头朝下倒挂在一棵枫树细枝的梢上，冲彼得俏皮地眨着一只亮晶晶的眼睛。“我在这儿有个秘密，”他说。
 
 世界上没有什么比秘密更让彼得兔着迷的了。可要他守住一个秘密，那是万万不能的。一点儿没错，彼得兔守不住秘密，就像他不会飞一样。他倒是想守。他的用意是天底下顶好的，可是——
 
@@ -2817,19 +2814,19 @@ Tommy laughed. "That's my real secret," said he, "and if I should tell you it wo
 
 Peter saw that it was of no use to tease Tommy Tit for his secret, so instead he poured out all his own troubles. He told how lonesome he had been in the dear Old Briar-patch on the Green Meadows because he didn't dare to go about for fear of Old Man Coyote, and how at last he had decided to visit the Old Pasture. He told how Hooty the Owl had nearly caught him on his way, and then how, ever since his arrival, he had been hunted by the big, gray, old Rabbit so that he could neither eat nor sleep and had become so miserable that at last he had made up his mind to go back to the dear Old Briar-patch.
 ===Chinese===
-"你的秘密是什么？"彼得急切地问。
+“你的秘密是什么？”彼得急切地问。
 
-汤米·提特低头看着彼得，一双小眼睛亮闪闪的。"是一个窝，里面睡着六个世界上最最可爱的小宝宝，"他回答说。
+汤米·蒂特低头看着彼得，一双小眼睛亮闪闪的。“是一个窝，里面睡着六个世界上最最可爱的小宝宝，”他回答说。
 
-"噢，多好啊！"彼得喊道。"在哪儿呢，汤米·提特？"
+“噢，多好啊！”彼得喊道。“在哪儿呢，汤米·蒂特？”
 
-"在一个空心的桦树桩子里，"汤米回答说，眼睛眨得比刚才更欢了。
+“在一个空心的桦树桩子里，”汤米回答说，眼睛眨得比刚才更欢了。
 
-"可那个空心的桦树桩子在哪儿呢？"彼得追着问。
+“可那个空心的桦树桩子在哪儿呢？”彼得追着问。
 
-汤米笑了。"那才是我真正的秘密，"他说，"我要是告诉了你，那就一点儿也不算秘密了。好了，说说你跑到老牧场上来干什么吧，彼得兔。"
+汤米笑了。“那才是我真正的秘密，”他说，“我要是告诉了你，那就一点儿也不算秘密了。好了，说说你跑到老牧场上来干什么吧，彼得兔。”
 
-彼得看出缠着汤米·提特要秘密是没有用的，就把自己的一肚子苦水全倒了出来。他说他在绿草地上亲爱的老荆棘丛里有多么孤单，因为怕郊狼老先生，连门都不敢出，末了儿才决定上老牧场来。他说他来的路上差点儿被猫头鹰胡提抓住，又说打从到了这儿，那只大老灰兔子就一直追着他，害得他吃不成、睡不好，苦得没法儿说，最后他打定主意要回亲爱的老荆棘丛去。
+彼得看出缠着汤米·蒂特要秘密是没有用的，就把自己的一肚子苦水全倒了出来。他说他在绿草地上亲爱的老荆棘丛里有多么孤单，因为怕郊狼老爹，连门都不敢出，末了儿才决定上老牧场来。他说他来的路上差点儿被猫头鹰呼啼抓住，又说打从到了这儿，那只大老灰兔子就一直追着他，害得他吃不成、睡不好，苦得没法儿说，最后他打定主意要回亲爱的老荆棘丛去。
 
 ===Original===
 "Ho!" interrupted Tommy Tit, "I know him. He's Old Jed Thumper, the oldest, biggest, crossest Rabbit anywhere around. He's lived in the Old Pasture so long that he thinks he owns it. It's a wonder that he hasn't killed you."
@@ -2844,17 +2841,17 @@ Peter hesitated and looked a wee bit foolish. Finally he told Tommy Tit all abou
 
 And with a wink and a nod to Peter Rabbit, off flew Tommy Tit.
 ===Chinese===
-"嗬！"汤米·提特打断他，"我认识他。他是老杰德·桑普，方圆左近年纪最大、块头最大、脾气最坏的兔子。他在老牧场住了太久，都觉得牧场是他家的了。他没把你弄死，倒是怪事。"
+“嗬！”汤米·蒂特打断他，“我认识他。他是老杰德·桑普，方圆左近年纪最大、块头最大、脾气最坏的兔子。他在老牧场住了太久，都觉得牧场是他家的了。他没把你弄死，倒是怪事。”
 
-"我想他也许会，要不是我跑得比他快，"彼得回答说，样子有点儿不好意思，因为他不得不承认自己是逃跑了，没有打架。
+“我想他也许会，要不是我跑得比他快，”彼得回答说，样子有点儿不好意思，因为他不得不承认自己是逃跑了，没有打架。
 
-汤米·提特笑了。"这正是你能做的顶顶聪明的事，"他说。"可你干吗不回绿草地上亲爱的老荆棘丛去呢？"
+汤米·蒂特笑了。“这正是你能做的顶顶聪明的事，”他说。“可你干吗不回绿草地上亲爱的老荆棘丛去呢？”
 
-彼得吞吞吐吐，样子有点儿傻乎乎的。末了儿，他把那两只温柔和善的眼睛的事，从头到尾告诉了汤米·提特——他怎么看见那双眼睛从一棵大蕨草后面偷偷望他，又多想知道那眼睛的主人是谁。
+彼得吞吞吐吐，样子有点儿傻乎乎的。末了儿，他把那两只温柔和善的眼睛的事，从头到尾告诉了汤米·蒂特——他怎么看见那双眼睛从一棵大蕨草后面偷偷望他，又多想知道那眼睛的主人是谁。
 
-"你光想知道这个的话，我能告诉你，"汤米·提特说着，蹦到半空中，抓住了一只傻乎乎地想飞过去的小虫子。"那双眼睛是小毛尾巴小姐的，她是老杰德·桑普最疼爱的女儿。听我的劝吧，彼得兔，趁还没惹上新的麻烦，赶紧一路小跑回家，回老荆棘丛去。我老婆在叫我呢。哎，亲爱的，就来啦！山雀——喋——喋——喋！"
+“你光想知道这个的话，我能告诉你，”汤米·蒂特说着，蹦到半空中，抓住了一只傻乎乎地想飞过去的小虫子。“那双眼睛是小毛尾巴小姐的，她是老杰德·桑普最疼爱的女儿。听我的劝吧，彼得兔，趁还没惹上新的麻烦，赶紧一路小跑回家，回老荆棘丛去。我老婆在叫我呢。哎，亲爱的，就来啦！山雀——喋——喋——喋！”
 
-汤米·提特冲彼得兔眨眨眼、点点头，飞走了。
+汤米·蒂特冲彼得兔眨眨眼、点点头，飞走了。
 
 ## XIII / 十三
 
@@ -2878,11 +2875,11 @@ Foolish questions waste time, but wise questions lead to knowledge.
 
 Now all the time, although Peter didn't know it, little Miss Fuzzytail was very close by. She was right back in her old hiding-place behind the big fern, shyly peeping out at him from under a great leaf, where she was sure he wouldn't see her. She saw the long tears in Peter's coat, made by the cruel claws of Hooty the Owl, and she saw the places where her father, Old Jed Thumper, had pulled the hair out with his teeth. She saw how thin and miserable Peter looked, and tears of pity filled the soft, gentle eyes of little Miss Fuzzytail, for, you see, she had a very tender heart.
 ===Chinese===
-"小毛尾巴小姐！"彼得一遍又一遍地念叨着。他坐在老牧场最远角落的晒阳坡上——山雀汤米·提特就是在这儿丢下他的。
+“小毛尾巴小姐！”彼得一遍又一遍地念叨着。他坐在老牧场最远角落的晒阳坡上——山雀汤米·蒂特就是在这儿丢下他的。
 
-"多好听的名字，"彼得说。"一点儿没错，是个好听的名字。我听过的名字里，就数它最好听。不知道她本人是不是也一样好看。我——我想她一定好看。没错，我十分肯定，她一定好看。"彼得想的是那两只温柔和善的眼睛——他从大蕨草后面看见它们偷偷望他——还有后来在蕨草后面发现的那个精巧的小脚印。于是他坐在晒阳坡上，做着甜甜的梦，寻思着要是去找，能不能找到小毛尾巴小姐。
+“多好听的名字，”彼得说。“一点儿没错，是个好听的名字。我听过的名字里，就数它最好听。不知道她本人是不是也一样好看。我——我想她一定好看。没错，我十分肯定，她一定好看。”彼得想的是那两只温柔和善的眼睛——他从大蕨草后面看见它们偷偷望他——还有后来在蕨草后面发现的那个精巧的小脚印。于是他坐在晒阳坡上，做着甜甜的梦，寻思着要是去找，能不能找到小毛尾巴小姐。
 
-其实在那整整一段时间里，彼得自己还不知道呢，小毛尾巴小姐就在他近旁。她就在那棵大蕨草后面她的老藏身处，羞答答地从一片大叶子底下偷偷望他，她拿准了他在那儿看不见她。她看见了彼得衣裳上猫头鹰胡提的狠爪子撕出的长口子，也看见了她的爸爸老杰德·桑普用牙扯掉毛的地方。她看见彼得多瘦、多可怜，怜惜的泪水盈满了小毛尾巴小姐那双温柔和善的眼睛，因为你知道，她的心肠软着呢。
+其实在那整整一段时间里，彼得自己还不知道呢，小毛尾巴小姐就在他近旁。她就在那棵大蕨草后面她的老藏身处，羞答答地从一片大叶子底下偷偷望他，她拿准了他在那儿看不见她。她看见了彼得衣裳上猫头鹰呼啼的狠爪子撕出的长口子，也看见了她的爸爸老杰德·桑普用牙扯掉毛的地方。她看见彼得多瘦、多可怜，怜惜的泪水盈满了小毛尾巴小姐那双温柔和善的眼睛，因为你知道，她的心肠软着呢。
 
 ===Original===
 "He's got a very nice face," thought Miss Fuzzytail, "and he certainly was very polite, and I do love good manners. And Peter is such a nice sounding name! It sounds so honest and good and true. Poor fellow! Poor Peter Rabbit!" Here little Miss Fuzzytail wiped her eyes. "He looks so miserable I do wish I could do something for him. I—I—oh, dear, I do believe he is coming right over here! I guess I better be going. How he limps!"
@@ -2897,17 +2894,17 @@ By and by, Tommy Tit stopped to rest. He looked down at Miss Fuzzytail and winke
 
 "Tell me, Tommy Tit, all about Peter Rabbit," commanded little Miss Fuzzytail. And Tommy did.
 ===Chinese===
-"他有一张挺好挺好的脸，"毛尾巴小姐心想，"而且他实在非常有礼貌，我就是喜欢懂礼数的人。还有，彼得这名字多好听呀！听着那么老实、那么善良、那么真诚。可怜的家伙！可怜的彼得兔！"说到这里，小毛尾巴小姐擦了擦眼睛。"他看上去那么可怜，我真想为他做点什么。我——噢，天哪，我看他真的要朝这边来了！我最好还是走吧。瞧他瘸的！"
+“他有一张挺好挺好的脸，”毛尾巴小姐心想，“而且他实在非常有礼貌，我就是喜欢懂礼数的人。还有，彼得这名字多好听呀！听着那么老实、那么善良、那么真诚。可怜的家伙！可怜的彼得兔！”说到这里，小毛尾巴小姐擦了擦眼睛。“他看上去那么可怜，我真想为他做点什么。我——噢，天哪，我看他真的要朝这边来了！我最好还是走吧。瞧他瘸的！”
 
 她悄悄溜走的时候，一点声音也没有，那双温柔和善的眼睛又一次噙满了泪水。等她拿准了已经走得够远，可以撒腿跑起来又不让彼得听见，她才跑了起来。
 
-"我看见他跟我的老朋友山雀汤米·提特说话，我敢肯定汤米会把他的事一五一十讲给我听，"她一边顺着自家几条隐蔽的小路蹦蹦跳跳，一边想。
+“我看见他跟我的老朋友山雀汤米·蒂特说话，我敢肯定汤米会把他的事一五一十讲给我听，”她一边顺着自家几条隐蔽的小路蹦蹦跳跳，一边想。
 
-一点不假，她找到汤米·提特的时候，汤米和他那位操心的小媳妇菲比正忙着给六个饿宝宝找吃的——六个小宝宝安安稳稳地藏在老桦树桩顶上附近的洞里。那时候汤米忙得顾不上说话，小毛尾巴小姐就在一丛好心的荆棘底下坐下，歇着等他。等的时候，她仔仔细细地洗了脸，又把身上的毛梳了又梳，梳得亮亮的。你知道，别说整个老牧场，就是整个绿森林，也找不出第二只像小毛尾巴小姐这样又苗条、又齐整、又干净、又秀气的兔子，她对自己的模样讲究得不得了。
+一点不假，她找到汤米·蒂特的时候，汤米和他那位操心的小媳妇菲比正忙着给六个饿宝宝找吃的——六个小宝宝安安稳稳地藏在老桦树桩顶上附近的洞里。那时候汤米忙得顾不上说话，小毛尾巴小姐就在一丛好心的荆棘底下坐下，歇着等他。等的时候，她仔仔细细地洗了脸，又把身上的毛梳了又梳，梳得亮亮的。你知道，别说整个老牧场，就是整个绿森林，也找不出第二只像小毛尾巴小姐这样又苗条、又齐整、又干净、又秀气的兔子，她对自己的模样讲究得不得了。
 
-过了好一会儿，汤米·提特才停下来歇脚。他低头望着毛尾巴小姐，俏皮地眨着一只黑亮亮的眼睛。毛尾巴小姐也冲他眨眨眼。然后两个都笑了，因为他们实在是顶顶要好的朋友。
+过了好一会儿，汤米·蒂特才停下来歇脚。他低头望着毛尾巴小姐，俏皮地眨着一只黑亮亮的眼睛。毛尾巴小姐也冲他眨眨眼。然后两个都笑了，因为他们实在是顶顶要好的朋友。
 
-"汤米·提特，把彼得兔的事统统讲给我听，"小毛尾巴小姐发话了。汤米也就照办了。
+“汤米·蒂特，把彼得兔的事统统讲给我听，”小毛尾巴小姐发话了。汤米也就照办了。
 
 ## XIV / 十四
 
@@ -2920,7 +2917,7 @@ You cannot judge a person's temper by his size. There is more meanness in the he
 ===Chinese===
 有人捉弄了老杰德·桑普
 
-可别看个头儿大小去猜人家的脾气。一只鼬鼠脑袋里的坏心眼儿，比一整头熊还要多。
+可别看个头儿大小去猜人家的脾气。一只黄鼠狼脑袋里的坏心眼儿，比一整头熊还要多。
 
 > 彼得兔
 
@@ -2939,7 +2936,7 @@ Of course it was Peter Rabbit of whom Old Jed Thumper was thinking. It was two d
 
 老杰德·桑普想的当然就是彼得兔。他上回瞥见彼得，已经是两天前的事了，可他知道彼得还在老牧场，因为每天他都发现新鲜的脚印。就在这天早上，他还去了他最心爱的吃食场，却看见那里踩着彼得的脚印。这可把他气坏了，气得连饭都吃不下，径直回到刺藤城堡生闷气。终于，老杰德·桑普不嚼怒气了。他的眉头拧得比刚才更紧，不耐烦地跺着地。
 
-"我要追那家伙，一直追到弄死他，或者把他赶得离老牧场远远的，让他想都不想来。我一定说到做到！"他大声说，接着就出发追去了。
+“我要追那家伙，一直追到弄死他，或者把他赶得离老牧场远远的，让他想都不想来。我一定说到做到！”他大声说，接着就出发追去了。
 
 ===Original===
 Now it would have been better for the plans of Old Jed Thumper if he had kept them to himself instead of speaking aloud. Two dainty little ears heard what he said, and two soft, gentle eyes watched him leave the bull-briar castle. He started straight for the far corner of the Old Pasture where, although he didn't know it, Peter Rabbit had found a warm little sunning-bank. But he hadn't gone far when, from way off in the opposite direction, he heard a sound that made him stop short and prick up his long ears to listen. There it was again—thump, thump! He was just going to thump back an angry reply, when he thought better of it.
@@ -2956,11 +2953,11 @@ So, all the morning long, Old Jed Thumper hurried from one place to another and 
 ===Chinese===
 老杰德·桑普这些打算，要是闷在自己肚子里，不说出声来，本来会顺利得多。可两只精巧的小耳朵听见了他的话，两只温柔和善的眼睛看着他离开了刺藤城堡。他直奔老牧场最远的角落——他不知道，彼得兔就在那儿找到了一个暖乎乎的小晒阳坡。可他还没走多远，就从相反方向的远处听见一个声音，他猛地站住，竖起长耳朵细听。声音又来了——咚，咚！他刚要跺脚回一声气话，转念又忍住了。
 
-"要是那样，"他想，"我只会给他报信，他就会跑掉，跟以前一样。"
+“要是那样，”他想，“我只会给他报信，他就会跑掉，跟以前一样。”
 
 于是他转过身，朝咚咚声传来的方向悄悄赶去，千小心万小心，不弄出一点儿声音。每蹦几下，他就停下来听一听。那咚咚声他又听见了两次，每听一次，他的心里就添一把新火，他就嚼上一两分钟怒气。
 
-"他跑到我的蓝莓地去了，"他咕哝着。
+“他跑到我的蓝莓地去了，”他咕哝着。
 
 他终于到了蓝莓地。他轻轻地轻轻地爬到一个能看见别人、别人看不见他的地方。那儿一个人也没有。一点儿没错，一个人也没有！他等呀看呀，连彼得兔的一根毛也没看见。他正准备去找彼得的脚印，又听见了那咚、咚声。这回声音来自他最心爱的三叶草地——那儿他连最疼爱的女儿小毛尾巴小姐都不许去。他急忙朝那边赶去，气得差点儿背过气去。可他到了那儿，跟前一回一样，连个人影也没有。
 
@@ -3000,15 +2997,15 @@ Slowly Peter turned his head In the direction from which the delicious smell see
 
 Peter walked all around it, looking for all the world as if he couldn't believe that it was real. Finally he reached out and nibbled a leaf of it. It *was* real!
 ===Chinese===
-整个上午，就在那个人捉弄着老杰德·桑普——那只自以为老牧场归他的坏脾气老兔子——的时候，彼得兔舒展地躺在暖乎乎的小晒阳坡上，梦着温柔和善的眼睛和好看的小脚印。在那儿睡觉可危险，因为凶猛的苍鹰老先生随时可能打那儿经过，他要是来了，又发现彼得兔睡得正香，那彼得，还有关于彼得的全部故事，就都完啦。
+整个上午，就在那个人捉弄着老杰德·桑普——那只自以为老牧场归他的坏脾气老兔子——的时候，彼得兔舒展地躺在暖乎乎的小晒阳坡上，梦着温柔和善的眼睛和好看的小脚印。在那儿睡觉可危险，因为凶猛的苍鹰先生随时可能打那儿经过，他要是来了，又发现彼得兔睡得正香，那彼得，还有关于彼得的全部故事，就都完啦。
 
 彼得还真睡着了。你知道，晒阳坡又暖和又舒服，他又累，又好久好久没睡过囫囵觉，他撑了又撑，脑袋还是一点一点，末了儿终于滑进了梦乡。
 
-彼得睡了好久好久，因为没有人来搅扰他。他睁开眼睛、仰头朝快乐、圆滚滚、红彤彤的太阳先生眨眼的时候，已经是晌午过了。有一会儿，他想不起自己在哪儿。想起来了，他一蹦而起，慌忙左看看、右瞧瞧。
+彼得睡了好久好久，因为没有人来搅扰他。他睁开眼睛、仰头朝快乐、圆滚滚、红彤彤的太阳公公眨眼的时候，已经是晌午过了。有一会儿，他想不起自己在哪儿。想起来了，他一蹦而起，慌忙左看看、右瞧瞧。
 
-"我的老天爷！"彼得叫了起来。"我的老天爷，我可真是个粗心的家伙！老杰德·桑普没发现我睡大觉，真是万幸。哎呀，我可真饿！好像有一年没吃上一顿饱饭了。"
+“我的老天爷！”彼得叫了起来。“我的老天爷，我可真是个粗心的家伙！老杰德·桑普没发现我睡大觉，真是万幸。哎呀，我可真饿！好像有一年没吃上一顿饱饭了。”
 
-彼得猛地停住，鼻子皱了起来。"嗯——！"他说，"要不是我知道得清楚，我该说旁边就有一片香三叶草。嗯——，哎呀呀！我到底是醒着呢，还是在做梦？这香三叶草的味儿，我可是闻得真真的！"
+彼得猛地停住，鼻子皱了起来。“嗯——！”他说，“要不是我知道得清楚，我该说旁边就有一片香三叶草。嗯——，哎呀呀！我到底是醒着呢，还是在做梦？这香三叶草的味儿，我可是闻得真真的！”
 
 彼得慢慢把头转向那股好闻的香味飘来的方向。然后他猛地转过身，使劲瞪大眼睛看，惊讶得嘴巴张得老大。他眨眨眼，揉揉眼，又眨眨眼。这不会有错：晒阳坡边上，端端正正堆着一小堆又嫩又香的三叶草。一点儿没错，就在那儿！
 
@@ -3067,9 +3064,9 @@ The fact is, Peter Rabbit was falling in love. Yes, sir, Peter Rabbit was fallin
 
 说真的，彼得兔堕入了情网。一点儿没错，彼得兔堕入了情网。小毛尾巴小姐的模样，他见着的只有那双温柔和善的眼睛，因为她羞答答的，一直躲着不露面。可打从第一眼看见那双眼睛起，他想的、梦的就再没有别的，到后来，好像世界上他顶顶想要的事，就是见她一面。他要是知道，正是她捉弄了她的爸爸老杰德·桑普——那只大老灰兔子——他才得以在晒阳坡上美美睡了一觉，补足了觉，他兴许还想得更厉害呢。
 
-"我非见她不可。非见不可！"彼得自言自语，就在这一刻，他开始巴望自己又大又俊。
+“我非见她不可。非见不可！”彼得自言自语，就在这一刻，他开始巴望自己又大又俊。
 
-"哎呀，我这副样子一定够瞧的！"他想，"我到底长什么样儿呢。我得找面镜子照照。"
+“哎呀，我这副样子一定够瞧的！”他想，“我到底长什么样儿呢。我得找面镜子照照。”
 
 ===Original===
 Now when Peter Rabbit thinks of doing a thing, he wastes very little time. It was that way now. He started at once for the bit of swamp where he had first seen the tracks of Old Jed Thumper. He still limped from the wounds made by Hooty the Owl. But in spite of this he could travel pretty fast, and it didn't take him long to reach the swamp.
@@ -3090,21 +3087,21 @@ I can at least be neat and clean,"
 
 said he, as he started back for the sunning-bank.
 ===Chinese===
-彼得兔想干什么的时候，是不大耽搁工夫的。这回也一样。他立刻动身，朝他头一回看见老杰德·桑普脚印的那片小沼泽去了。猫头鹰胡提的爪子留的伤，还让他一瘸一拐的。可尽管这样，他还是走得挺快，没多大工夫就到了沼泽。
+彼得兔想干什么的时候，是不大耽搁工夫的。这回也一样。他立刻动身，朝他头一回看见老杰德·桑普脚印的那片小沼泽去了。猫头鹰呼啼的爪子留的伤，还让他一瘸一拐的。可尽管这样，他还是走得挺快，没多大工夫就到了沼泽。
 
 在那儿，跟他想的分毫不差，他找到了一面镜子。什么样的镜子呢？嘿，就是一汪小小的水。一点儿没错，是一汪安安静静的水，照得出四周长的蕨草，照得出头顶伸来的树枝，也照得出坐在它边上的彼得兔自己。这就是彼得的镜子。
 
-他对着镜子看了好久好久。终于，他长长地叹了一口气。"哎呀，我这副样子可真够瞧的！"他叫了起来。
+他对着镜子看了好久好久。终于，他长长地叹了一口气。“哎呀，我这副样子可真够瞧的！”他叫了起来。
 
-确实够瞧的。他的外衣被猫头鹰胡提的爪子和老杰德·桑普的牙齿扯得又破又烂。裤子上那块白斑，因为坐在泥地里，又脏又有渍。马甲上缠着带刺的苍耳。他瘦瘦的，总之一句话，看上去惨兮兮的。
+确实够瞧的。他的外衣被猫头鹰呼啼的爪子和老杰德·桑普的牙齿扯得又破又烂。裤子上那块白斑，因为坐在泥地里，又脏又有渍。马甲上缠着带刺的苍耳。他瘦瘦的，总之一句话，看上去惨兮兮的。
 
-"毛尾巴小姐一定是可怜我。她肯定不会看上我，"彼得一边拔苍耳一边嘟囔。
+“毛尾巴小姐一定是可怜我。她肯定不会看上我，”彼得一边拔苍耳一边嘟囔。
 
 接下来的一个钟头，彼得忙得不可开交。他洗呀，刷呀，梳呀。等他把能做的全做完了，又照了照镜子，镜子里是一只大不一样的兔子。
 
-"虽然我长得平常，又瘦又长，
+“虽然我长得平常，又瘦又长，
 
-但至少我能干干净净、清清爽爽，"
+但至少我能干干净净、清清爽爽，”
 
 他说着，往晒阳坡回去了。
 
@@ -3138,9 +3135,9 @@ The harder she was to find, the more Peter wanted to find her. He spent a great 
 
 But one day followed another, and Peter seemed no nearer than ever to meeting little Miss Fuzzytail. He was thinking of this one morning and was really growing very downhearted, as he sat under a friendly bramble-bush, when suddenly there was a sharp little scream of fright from behind a little juniper-tree.
 ===Chinese===
-彼得兔觉得好受多了。他的模样呢，也确实好看多了。你知道，大自然老妈妈一看见彼得在努力把自己拾掇得体体面面、干净利落，就愿意帮忙了——她一向如此。她用尽全力去补他外衣上的口子——猫头鹰胡提的爪子和老杰德·桑普的牙齿扯的——没多久，彼得的外衣看上去就差不多跟新的一样了。再说，这些天彼得也吃得饱了。老杰德·桑普的影子，他已经好些天没见着了，这样他就有工夫吃饱、睡足了。
+彼得兔觉得好受多了。他的模样呢，也确实好看多了。你知道，大自然老妈妈一看见彼得在努力把自己拾掇得体体面面、干净利落，就愿意帮忙了——她一向如此。她用尽全力去补他外衣上的口子——猫头鹰呼啼的爪子和老杰德·桑普的牙齿扯的——没多久，彼得的外衣看上去就差不多跟新的一样了。再说，这些天彼得也吃得饱了。老杰德·桑普的影子，他已经好些天没见着了，这样他就有工夫吃饱、睡足了。
 
-彼得纳闷老杰德·桑普怎么样了。"说不定他出了什么事，"彼得想，"我——我倒有点儿盼着他出点事。"话一出口他就害臊了，赶紧找补了一句，"不大要紧的事，只要能让他有一阵子不来追我、不想法把我赶出老牧场就行。"
+彼得纳闷老杰德·桑普怎么样了。“说不定他出了什么事，”彼得想，“我——我倒有点儿盼着他出点事。”话一出口他就害臊了，赶紧找补了一句，“不大要紧的事，只要能让他有一阵子不来追我、不想法把我赶出老牧场就行。”
 
 这段时间，彼得一直想找到小毛尾巴小姐。他已经爱上她了，虽然他见过的，只有她那双温柔和善的眼睛，羞答答地从一棵大蕨草后面偷偷望他。他逛到东，又逛到西，找呀找，可虽然他常常发现她的脚印，她总有法子不让他看见。你知道，老牧场她比他熟得多，里面的小路她条条都认得，要躲开他，一点儿也不费事。再说，她也忙着呢——正是她在拦着她那位坏脾气的爸爸老杰德·桑普，不让他去找彼得，因为她太可怜彼得了。可彼得不知道这个。他要是知道，恐怕就爱得更深啦。
 
@@ -3157,11 +3154,11 @@ By the time the cat got out of the juniper-tree, Peter and Miss Fuzzytail were s
 
 And this is the way that Peter Rabbit at last got his heart's desire.
 ===Chinese===
-说也奇怪，彼得虽然从来没听过这个声音，他却知道这是谁的嗓子。他绕着那棵小杜松树一蹦而起，他看见的景象让他气坏了，气得连自己的安危都想都没想。小毛尾巴小姐落在了黑猫咪的爪子里——那是布朗农夫家的猫，常常偷偷溜出家门，到老牧场来打猎。彼得像闪电一样从黑猫咪头顶蹦过去，蹦的时候使出全身的力气一脚踢去。那猫压根儿没看见他来，这一脚正把她踢进那棵带刺的杜松树里。她当然就松开了小毛尾巴小姐——小毛尾巴小姐倒没受伤，只是吓坏了。
+说也奇怪，彼得虽然从来没听过这个声音，他却知道这是谁的嗓子。他绕着那棵小杜松树一蹦而起，他看见的景象让他气坏了，气得连自己的安危都想都没想。小毛尾巴小姐落在了黑猫普西的爪子里——那是布朗农夫家的猫，常常偷偷溜出家门，到老牧场来打猎。彼得像闪电一样从黑猫普西头顶蹦过去，蹦的时候使出全身的力气一脚踢去。那猫压根儿没看见他来，这一脚正把她踢进那棵带刺的杜松树里。她当然就松开了小毛尾巴小姐——小毛尾巴小姐倒没受伤，只是吓坏了。
 
 等那猫从杜松树上挣脱出来，彼得和毛尾巴小姐已经肩并肩地坐在一座刺藤丛中间，安全得很了。
 
-"噢！你可真勇敢！"小毛尾巴小姐抽抽搭搭地说。
+“噢！你可真勇敢！”小毛尾巴小姐抽抽搭搭地说。
 
 彼得兔朝思暮想的心愿，就这样实现了。
 
@@ -3174,7 +3171,7 @@ Nothing in all the world is so precious as a true friend.
 
 > Peter Rabbit
 ===Chinese===
-汤米·提特真是够朋友
+汤米·蒂特真是够朋友
 
 世界上什么也比不上真正的朋友珍贵。
 
@@ -3197,7 +3194,7 @@ My heart is joyful as can be,
 
 And all the world looks bright to me."
 ===Chinese===
-彼得兔把小毛尾巴小姐从黑猫咪爪子里救出来以后——那猫是住在山下布朗农夫家里的，根本不该跑到老牧场来打猎——就陪着她往她家走，走到她肯让他陪到的地方。她说他一步都不必陪，可彼得非说不可：他得亲眼看着，不能再让她出事。毛尾巴小姐听了直笑，她觉得自己完全照顾得了自己。她说，都怪她自己傻乎乎地不当心，才让黑猫咪逮着了机会，她非常肯定，往后绝不会再这么粗心了。她没告诉彼得的是：她刚才光顾着偷偷看他、看他看得出了神，把自个儿的危险忘得一干二净了。
+彼得兔把小毛尾巴小姐从黑猫普西爪子里救出来以后——那猫是住在山下布朗农夫家里的，根本不该跑到老牧场来打猎——就陪着她往她家走，走到她肯让他陪到的地方。她说他一步都不必陪，可彼得非说不可：他得亲眼看着，不能再让她出事。毛尾巴小姐听了直笑，她觉得自己完全照顾得了自己。她说，都怪她自己傻乎乎地不当心，才让黑猫普西逮着了机会，她非常肯定，往后绝不会再这么粗心了。她没告诉彼得的是：她刚才光顾着偷偷看他、看他看得出了神，把自个儿的危险忘得一干二净了。
 
 最后她说，他可以陪她走一段。可快要看得到她爸爸老杰德·桑普的刺藤城堡了——那只自以为老牧场归他的大灰兔子——她就让彼得往回走了。你知道，她是怕老杰德·桑普会对彼得下毒手，还有——唉，说真的，她也怕爸爸要是发现她跟彼得交了朋友，会对她不客气。
 
@@ -3226,9 +3223,9 @@ That certainly would have been the last of Peter Rabbit if it hadn't been for To
 
 哎呀呀，那可是彼得的苦日子！一点儿没错，那些天实在是苦！老杰德·桑普发现了小毛尾巴小姐是怎么捉弄他的——她让他以为彼得在老牧场完全相反的那一头，其实彼得根本不在那儿。更糟的是，他找到了彼得顶喜欢的那个晒阳坡，就在老牧场最远的角落，他就藏在近旁，彼得每回想在那儿歇上几分钟，他就想法子抓他。他还干了比这更坏的事呢。
 
-一天，他看见凶猛的苍鹰老先生在打猎。他让苍鹰老先生差点儿抓着自己，然后一头钻进荆棘丛。接着他又露面，又用同样的法子逃脱。就这样，他把凶猛的苍鹰老先生引到一个地方，从那儿苍鹰老先生往下一看，正好瞧见彼得兔直挺挺地躺在他的晒阳坡上想歇一会儿。苍鹰老先生立刻把老杰德·桑普忘了个精光，一展翅飞上了天，从天上他就能扑下去抓彼得，而老杰德·桑普呢，阴险地暗自窃笑，藏在一边等着看热闹。
+一天，他看见凶猛的苍鹰先生在打猎。他让苍鹰先生差点儿抓着自己，然后一头钻进荆棘丛。接着他又露面，又用同样的法子逃脱。就这样，他把凶猛的苍鹰先生引到一个地方，从那儿苍鹰先生往下一看，正好瞧见彼得兔直挺挺地躺在他的晒阳坡上想歇一会儿。苍鹰先生立刻把老杰德·桑普忘了个精光，一展翅飞上了天，从天上他就能扑下去抓彼得，而老杰德·桑普呢，阴险地暗自窃笑，藏在一边等着看热闹。
 
-要不是山雀汤米·提特，那彼得兔可就真的完啦。汤米看见了苍鹰老先生，正好来得及给彼得报信，所以苍鹰老先生忙活了半天，爪子里只抓了满满一把松土，而老杰德·桑普呢，又一次空着嘴嚼起了又气又失望的怒气。天哪，天哪，那些天对彼得兔和小毛尾巴小姐来说，实在是可怕的日子。你知道，小毛尾巴小姐从头到尾都揪着心，生怕彼得被抓去。
+要不是山雀汤米·蒂特，那彼得兔可就真的完啦。汤米看见了苍鹰先生，正好来得及给彼得报信，所以苍鹰先生忙活了半天，爪子里只抓了满满一把松土，而老杰德·桑普呢，又一次空着嘴嚼起了又气又失望的怒气。天哪，天哪，那些天对彼得兔和小毛尾巴小姐来说，实在是可怕的日子。你知道，小毛尾巴小姐从头到尾都揪着心，生怕彼得被抓去。
 
 ## XIX / 十九
 
@@ -3245,7 +3242,7 @@ When once they get a start.
 
 > Peter Rabbit
 ===Chinese===
-郊狼老先生还人情
+郊狼老爹还人情
 
 每一颗心里都有
 
@@ -3266,9 +3263,9 @@ Now one of the first to ask Tommy Tit if he had seen Peter Rabbit was Old Man Co
 ===Chinese===
 彼得兔和小毛尾巴小姐的处境，一天糟过一天。彼得本想打定主意，回绿草地上亲爱的老荆棘丛里的老家去，可他觉得他怎么也丢不下小毛尾巴小姐；小毛尾巴小姐呢，又下不了决心跟彼得走，因为她觉得她怎么也离不开老牧场——那从来就是她的家呀。于是彼得白天黑夜都竖着耳朵，随时准备从杰德·桑普跟前蹦起来就跑——那只自以为老牧场归他的老灰兔子，他已经放话要把彼得赶出去。
 
-你知道，彼得在老牧场有一位老朋友，就是山雀汤米·提特。有一天，汤米起了个念头，要飞下绿草地去看看。到了那儿他发现，大家都在纳闷彼得兔到底怎么样了，因为你还记得，彼得是夜里偷偷离开亲爱的老荆棘丛的，上哪儿去了，他谁也没告诉。
+你知道，彼得在老牧场有一位老朋友，就是山雀汤米·蒂特。有一天，汤米起了个念头，要飞下绿草地去看看。到了那儿他发现，大家都在纳闷彼得兔到底怎么样了，因为你还记得，彼得是夜里偷偷离开亲爱的老荆棘丛的，上哪儿去了，他谁也没告诉。
 
-头几个问汤米·提特见没见过彼得兔的，就有郊狼老先生。汤米告诉了他彼得在哪儿，还有彼得的处境有多可怕，郊狼老先生问了老牧场的许多许多事，又客客气气地谢过汤米——那时候汤米正要飞去微笑池塘，拜访青蛙老爷爷和麝鼠杰里。
+头几个问汤米·蒂特见没见过彼得兔的，就有郊狼老爹。汤米告诉了他彼得在哪儿，还有彼得的处境有多可怕，郊狼老爹问了老牧场的许多许多事，又客客气气地谢过汤米——那时候汤米正要飞去微笑池塘，拜访青蛙老爷爷和麝鼠杰里。
 
 ===Original===
 That night, after jolly, round, red Mr. Sun had gone to bed behind the Purple Hills, and the Black Shadows had crept over the Green Meadows, Old Man Coyote started for the Old Pasture, Now, he had never been there before, but he had asked so many questions of Tommy Tit, and he is so smart anyway, that it didn't take him long to go all through the Old Pasture and to find the bull-briar castle of Old Jed Thumper, who was making life so miserable for Peter Rabbit, He wasn't at home, but Old Man Coyote's wonderful nose soon found his tracks, and he followed them swiftly, without making a sound. Pretty soon he came to a bramble-bush, and under it he could see Old Jed Thumper. For just a minute he chuckled, a noiseless chuckle, to himself. Then he opened his mouth and out came that terrible sound which had so frightened all the little people on the Green Meadows when Old Man Coyote had first come there to live.
@@ -3279,22 +3276,22 @@ Old Jed Thumper never had heard anything like that before. It frightened him so 
 
 Then Old Man Coyote laughed his terrible laugh once more and trotted over to the tumbledown stonewall in which his keen nose told him Peter Rabbit was hiding.
 ===Chinese===
-那天夜里，快乐、圆滚滚、红彤彤的太阳先生到紫山后面睡觉去了，黑影子悄悄爬过了绿草地，郊狼老先生动身去了老牧场。他以前从来没去过那儿，可是他问汤米·提特问了那么多，加上他本来就机灵得不得了，没多久他就把整个老牧场转了个遍，找到了老杰德·桑普的刺藤城堡——正是那只把彼得兔害得好苦的老兔子。老杰德·桑普不在家，可郊狼老先生那只奇妙的鼻子很快就找到了他的脚印，他顺着脚印飞快地跟去，一点儿声音也没有。不久他来到一丛荆棘跟前，荆棘底下看得见老杰德·桑普。有那么一小会儿，他无声地暗自窃笑。然后他张开嘴，发出了那声可怕的声音——郊狼老先生刚搬来绿草地那会儿，就是这声音把小家伙们吓得够呛。
+那天夜里，快乐、圆滚滚、红彤彤的太阳公公到紫山后面睡觉去了，黑影子悄悄爬过了绿草地，郊狼老爹动身去了老牧场。他以前从来没去过那儿，可是他问汤米·蒂特问了那么多，加上他本来就机灵得不得了，没多久他就把整个老牧场转了个遍，找到了老杰德·桑普的刺藤城堡——正是那只把彼得兔害得好苦的老兔子。老杰德·桑普不在家，可郊狼老爹那只奇妙的鼻子很快就找到了他的脚印，他顺着脚印飞快地跟去，一点儿声音也没有。不久他来到一丛荆棘跟前，荆棘底下看得见老杰德·桑普。有那么一小会儿，他无声地暗自窃笑。然后他张开嘴，发出了那声可怕的声音——郊狼老爹刚搬来绿草地那会儿，就是这声音把小家伙们吓得够呛。
 
-"哈，哈，哈！嗬，嗬，嗬！嘻，嘻，嘻！哈，嗬，嘻，嗬！"
+“哈，哈，哈！嗬，嗬，嗬！嘻，嘻，嘻！哈，嗬，嘻，嗬！”
 
-这样的声音，老杰德·桑普这辈子从来没听过。他吓得魂儿都没了，想都没想自己在干什么，就从荆棘底下蹿了出来。这当然正是郊狼老先生想要的。一眨眼他就追了上去，于是老牧场开天辟地头一遭的大追捕就开始了。一圈又一圈，东一头西一头，老杰德·桑普顺着牛踩的小路拼命跑，郊狼老先生紧追在他后头，直到末了儿，老杰德·桑普上气不接下气，累得好像一步也跑不动了，吓得几乎丢了魂，总算跑进了他的刺藤城堡，这才有命。
+这样的声音，老杰德·桑普这辈子从来没听过。他吓得魂儿都没了，想都没想自己在干什么，就从荆棘底下蹿了出来。这当然正是郊狼老爹想要的。一眨眼他就追了上去，于是老牧场开天辟地头一遭的大追捕就开始了。一圈又一圈，东一头西一头，老杰德·桑普顺着牛踩的小路拼命跑，郊狼老爹紧追在他后头，直到末了儿，老杰德·桑普上气不接下气，累得好像一步也跑不动了，吓得几乎丢了魂，总算跑进了他的刺藤城堡，这才有命。
 
-然后郊狼老先生又发出一声可怕的大笑，小跑着来到那堵塌了半边的老石头墙——他那只灵敏的鼻子告诉他，彼得兔就藏在墙里。
+然后郊狼老爹又发出一声可怕的大笑，小跑着来到那堵塌了半边的老石头墙——他那只灵敏的鼻子告诉他，彼得兔就藏在墙里。
 
 ===Original===
 "One good turn deserves another, and I always pay my debts, Peter Rabbit," said he. "You did me a good turn some time ago down on the Green Meadows, when you told me how Granny and Reddy Fox were planning to make trouble for me by leading Bowser the Hound to the place where I took my daily nap, and now we are even. I don't think that old gray Rabbit will dare to poke so much as his nose out of his bull-briar castle for a week. Now I am going back to the Green Meadows, Good night, Peter Rabbit, and don't forget that I always pay my debts."
 
 "Good night, and thank you, Mr. Coyote," said Peter, and then, when Old Man Coyote had gone, he added to himself in a shamefaced way: "I didn't believe him when he said that he guessed we would be friends."
 ===Chinese===
-"好心得有好报，我是一向还人情的，彼得兔，"他说。"前些日子，在绿草地上，你帮了我一个大忙，你告诉我狐狸奶奶和狐狸雷迪打算把猎犬鲍泽引到我天天打盹儿的地方去害我，如今咱们两清了。我看那只老灰兔子，一星期之内连鼻子都不敢从他的刺藤城堡里探出来。现在我要回绿草地去了。晚安，彼得兔，别忘了，我是一向还人情的。"
+“好心得有好报，我是一向还人情的，彼得兔，”他说。“前些日子，在绿草地上，你帮了我一个大忙，你告诉我狐狸奶奶和狐狸雷迪打算把猎犬鲍泽引到我天天打盹儿的地方去害我，如今咱们两清了。我看那只老灰兔子，一星期之内连鼻子都不敢从他的刺藤城堡里探出来。现在我要回绿草地去了。晚安，彼得兔，别忘了，我是一向还人情的。”
 
-"晚安，谢谢你，郊狼先生，"彼得说。等郊狼老先生走远了，他又羞答答地对自己找补了一句："他说他猜咱们能成朋友的时候，我可没信他。"
+“晚安，谢谢你，郊狼老爹，”彼得说。等郊狼老爹走远了，他又羞答答地对自己找补了一句：“他说他猜咱们能成朋友的时候，我可没信他。”
 
 ## XX / 二十
 
@@ -3311,7 +3308,7 @@ And gives the wide world all its joy and its mirth.
 
 > Peter Rabbit
 ===Chinese===
-小毛尾巴小姐轻声说"好"
+小毛尾巴小姐轻声说“好”
 
 爱是美丽又奇妙的东西。
 
@@ -3332,9 +3329,9 @@ Now, although Old Man Coyote didn't know it, his terrible voice had frightened l
 ===Chinese===
 彼得兔正慢慢懂得这个道理。他一向快活，因为快活就长在他心里。可他从前体会的那点快活，跟他如今这快活比起来，根本不算什么——他发现自己爱着小毛尾巴小姐，而小毛尾巴小姐也爱着他。彼得拿得准她是爱他的，虽然她不肯说出来。可爱用不着言语，彼得已经看见爱在小毛尾巴小姐那双温柔和善的眼睛里闪亮。所以，尽管小毛尾巴小姐的爸爸——那只大灰兔子老杰德·桑普——在老牧场给他造了那么多孽，彼得还是快活的。
 
-他费了好大的劲，实在是费了好大的劲，想让小毛尾巴小姐跟他一起回绿草地上亲爱的老荆棘丛去，可不管他怎么说，她总下不了决心离开老牧场——你知道，她打出生起就住在那儿呀。而彼得呢，也下不了决心自个儿回去、把她丢下，因为——唉，因为他太爱她了，他觉得没有她，他就永远、永远快活不起来。后来，就在老杰德·桑普追彼得追得他吃口饭、睡个觉都难的时候，郊狼老先生来了，把老杰德·桑普吓得整整一个星期，连鼻子都不敢从他的刺藤城堡里探出来。
+他费了好大的劲，实在是费了好大的劲，想让小毛尾巴小姐跟他一起回绿草地上亲爱的老荆棘丛去，可不管他怎么说，她总下不了决心离开老牧场——你知道，她打出生起就住在那儿呀。而彼得呢，也下不了决心自个儿回去、把她丢下，因为——唉，因为他太爱她了，他觉得没有她，他就永远、永远快活不起来。后来，就在老杰德·桑普追彼得追得他吃口饭、睡个觉都难的时候，郊狼老爹来了，把老杰德·桑普吓得整整一个星期，连鼻子都不敢从他的刺藤城堡里探出来。
 
-说起来，郊狼老先生不知道，他那声可怕的声音，把小毛尾巴小姐吓得跟老杰德·桑普差不多一样厉害。你知道，她以前从来没听过。她连那是什么都不知道，那一整夜，她都缩在她最隐秘的藏身处，吓得浑身发抖。第二天早上，彼得才在那儿找到她。她一夜没合眼，还怕得连早饭都不敢去找。
+说起来，郊狼老爹不知道，他那声可怕的声音，把小毛尾巴小姐吓得跟老杰德·桑普差不多一样厉害。你知道，她以前从来没听过。她连那是什么都不知道，那一整夜，她都缩在她最隐秘的藏身处，吓得浑身发抖。第二天早上，彼得才在那儿找到她。她一夜没合眼，还怕得连早饭都不敢去找。
 
 ===Original===
 "Oh, Peter Rabbit, did you hear that terrible noise last night?" she cried.
@@ -3365,33 +3362,33 @@ Then Peter had a happy thought. "I tell you what," said he, "the safest place in
 
 Little Miss Fuzzytail sighed and dropped a tear or two. Then she nestled up close to Peter. "Yes," she whispered.
 ===Chinese===
-"噢，彼得兔，昨晚那个可怕的声音你听见了吗？"她叫道。
+“噢，彼得兔，昨晚那个可怕的声音你听见了吗？”她叫道。
 
-"什么声音？"彼得问，装得好像什么都不知道似的。
+“什么声音？”彼得问，装得好像什么都不知道似的。
 
-"唉呀，就是那声可怕的嗓音呀！"小毛尾巴小姐叫道，一想起来就打哆嗦。
+“唉呀，就是那声可怕的嗓音呀！”小毛尾巴小姐叫道，一想起来就打哆嗦。
 
-"那声音什么样儿？"彼得问。
+“那声音什么样儿？”彼得问。
 
-"噢，我说不上来，"小毛尾巴小姐说，"它不像我从前听过的任何声音。有点儿像猫头鹰胡提的嗓子、潜鸟迪皮的嗓子，还有一只汪汪叫的小狗的嗓子，全合在一起，可怕极了！"
+“噢，我说不上来，”小毛尾巴小姐说，“它不像我从前听过的任何声音。有点儿像猫头鹰呼啼的嗓子、潜鸟迪皮的嗓子，还有一只汪汪叫的小狗的嗓子，全合在一起，可怕极了！”
 
-"噢，"彼得回答说，"你说的准是我朋友的嗓子——郊狼老先生。他昨晚专门上这儿来帮我一个忙，因为我从前帮过他一个忙。"
+“噢，”彼得回答说，“你说的准是我朋友的嗓子——郊狼老爹。他昨晚专门上这儿来帮我一个忙，因为我从前帮过他一个忙。”
 
-接着，他把郊狼老先生怎么搬来绿草地住、他怎么比狐狸奶奶还机灵，统统讲了一遍，可他没告诉她，他自己从前也被那声可怕的声音吓得差点儿掉了一年的魂儿，也没告诉她，正是因为他不真信郊狼老先生是朋友，他才离开了老荆棘丛，跑上老牧场来。
+接着，他把郊狼老爹怎么搬来绿草地住、他怎么比狐狸奶奶还机灵，统统讲了一遍，可他没告诉她，他自己从前也被那声可怕的声音吓得差点儿掉了一年的魂儿，也没告诉她，正是因为他不真信郊狼老爹是朋友，他才离开了老荆棘丛，跑上老牧场来。
 
-"他——他爱吃兔子吗？"小毛尾巴小姐问。
+“他——他爱吃兔子吗？”小毛尾巴小姐问。
 
 彼得十分肯定：爱吃。
 
-"那你说他还会上来打猎吗？"她问。
+“那你说他还会上来打猎吗？”她问。
 
 彼得不知道，不过他猜会来。
 
-"噢，天哪，"小毛尾巴小姐哭丧着说。"这下我永远、永远也不会觉得安全了！"
+“噢，天哪，”小毛尾巴小姐哭丧着说。“这下我永远、永远也不会觉得安全了！”
 
-这时候，彼得想出了一个乐滋滋的主意。"我跟你说，"他说，"天底下对咱们俩来说最安全的地方，就是我那亲爱的老荆棘丛。这会儿就跟我走，去那儿好不好？"
+这时候，彼得想出了一个乐滋滋的主意。“我跟你说，”他说，“天底下对咱们俩来说最安全的地方，就是我那亲爱的老荆棘丛。这会儿就跟我走，去那儿好不好？”
 
-小毛尾巴小姐叹了口气，掉了一两滴眼泪。然后她紧紧偎着彼得。"好，"她轻轻地说。
+小毛尾巴小姐叹了口气，掉了一两滴眼泪。然后她紧紧偎着彼得。“好，”她轻轻地说。
 
 ## XXI / 二十一
 
@@ -3458,25 +3455,25 @@ So slowly and watchfully Peter led the way down across the Green Meadows while t
 ===Chinese===
 终于，动身的时候到了。彼得在前面带路。他觉得自己又高大、又勇敢、又强壮、又了不得；小毛尾巴小姐呢，又胆小、又害怕，紧紧贴着他的脚后跟，蹦一下跟一下。你知道，她觉得自己这是要出远门，闯大世界去了，而大世界里的事，她一点儿也不知道。
 
-"噢，彼得，"她轻轻地说，"万一咱们碰上狐狸雷迪呢！我都不知道该往哪儿跑、往哪儿躲。"
+“噢，彼得，”她轻轻地说，“万一咱们碰上狐狸雷迪呢！我都不知道该往哪儿跑、往哪儿躲。”
 
-"咱们不会碰上狐狸雷迪的，"彼得回答说，"不过万一碰上，你只要盯着我们裤子上那块白斑，跟着我就行了。我捉弄雷迪的次数多着呢，我才不怕他。"
+“咱们不会碰上狐狸雷迪的，”彼得回答说，“不过万一碰上，你只要盯着我裤子上那块白斑，跟着我就行了。我捉弄雷迪的次数多着呢，我才不怕他。”
 
 彼得这辈子从来没有这么警惕、这么小心过。那是因为他掂出了自己的责——任。每蹦几下，他就停下来，坐直了身子，看一看，听一听。这时候小毛尾巴小姐就紧紧偎着他，彼得的心里涨满了幸福，他觉得，噢，那么神气、那么了不得。有一回，他们听见了狐狸雷迪尖锐的叫声，可是离得很远很远，彼得笑了，因为他知道雷迪正在绿森林边上打猎。
 
 又有一回，一团淡淡的影子从他们前头的草地上一掠而过。彼得立刻趴平在草里，一动不动，小毛尾巴小姐也学着他趴平了——她答应过，他说什么她做什么。
 
-"那——那是什么？"她悄悄地问。
+“那——那是什么？”她悄悄地问。
 
-"我想是猫头鹰胡提，"彼得悄悄地回答，"可他没看见咱们。"过了好像好久好久，他们才听见胡提那声凶巴巴的打猎叫唤，可那声音是从他们身后很远的老牧场边上传来的。彼得一蹦而起。
+“我想是猫头鹰呼啼，”彼得悄悄地回答，“可他没看见咱们。”过了好像好久好久，他们才听见呼啼那声凶巴巴的打猎叫唤，可那声音是从他们身后很远的老牧场边上传来的。彼得一蹦而起。
 
-"走吧，"他说。"现在不用怕他了。"
+“走吧，”他说。“现在不用怕他了。”
 
-就这样，彼得小心翼翼、慢慢地带着路下了绿草地，小星星们在天上望着，眨着顶顶友好的眼睛，快乐、圆滚滚、红彤彤的太阳先生刚要蹬开紫山后面的被窝，他们就到了亲爱的老荆棘丛。
+就这样，彼得小心翼翼、慢慢地带着路下了绿草地，小星星们在天上望着，眨着顶顶友好的眼睛，快乐、圆滚滚、红彤彤的太阳公公刚要蹬开紫山后面的被窝，他们就到了亲爱的老荆棘丛。
 
-"到家啦！"彼得喊道。
+“到家啦！”彼得喊道。
 
-"噢，我太高兴啦！"小毛尾巴小姐喊道，正顺着彼得自家的一条小路蹦蹦跳跳。
+“噢，我太高兴啦！”小毛尾巴小姐喊道，正顺着彼得自家的一条小路蹦蹦跳跳。
 
 ## XXII / 二十二
 
@@ -3510,13 +3507,13 @@ Of course Sammy Jay saw him right away, and of course Sammy was very much surpri
 
 松鸦萨米当然一眼就看见了他，当然也大大地吃了一惊。
 
-"喂，彼得兔！你从哪儿冒出来的？"他喊道，一边舒舒服服地落在老荆棘丛边上一棵小白杨树上。
+“喂，彼得兔！你从哪儿冒出来的？”他喊道，一边舒舒服服地落在老荆棘丛边上一棵小白杨树上。
 
-"噢，"彼得摆出顶神气的架子说，"我去长途旅行，看大世界去了。"
+“噢，”彼得摆出顶神气的架子说，“我去长途旅行，看大世界去了。”
 
-"也就是说，"松鸦萨米笑着说，"你这些日子一直在老牧场。我告诉你吧，彼得兔，老牧场不过是大世界里小小的一角。对了，前些天山雀汤米·提特下来过，把你的事都讲了。他说你爱上小毛尾巴小姐啦，还猜你打算在老牧场安家呢。这是怎么啦？是不是她爸爸老杰德·桑普把你赶出来了？"
+“也就是说，”松鸦萨米笑着说，“你这些日子一直在老牧场。我告诉你吧，彼得兔，老牧场不过是大世界里小小的一角。对了，前些天山雀汤米·蒂特下来过，把你的事都讲了。他说你爱上小毛尾巴小姐啦，还猜你打算在老牧场安家呢。这是怎么啦？是不是她爸爸老杰德·桑普把你赶出来了？”
 
-"才不是呢！"彼得气呼呼地抢白道，"我为什么回家，不关你的事，松鸦萨米，不过我照样告诉你：我回家，是因为我想回。"
+“才不是呢！”彼得气呼呼地抢白道，“我为什么回家，不关你的事，松鸦萨米，不过我照样告诉你：我回家，是因为我想回。”
 
 ===Original===
 Sammy chuckled, for he dearly loves to tease Peter and make him angry. Then the imp of mischief, who seems always to live just under that smart cap of Sammy's, prompted him to ask: "Did you come home alone?"
@@ -3531,17 +3528,17 @@ Right away Sammy began to peer down into the Old Briar-patch, twisting and turni
 
 "Peter Rabbit's married! Peter Rabbit's married!"
 ===Chinese===
-萨米咯咯地笑，因为他顶顶喜欢逗彼得生气。接着，那个好像一直住在萨米那顶漂亮帽子底下的捣蛋小鬼，撺掇他问了一句："你是一个人回来的吗？"
+萨米咯咯地笑，因为他顶顶喜欢逗彼得生气。接着，那个好像一直住在萨米那顶漂亮帽子底下的捣蛋小鬼，撺掇他问了一句：“你是一个人回来的吗？”
 
-这会儿彼得没法说"是"，因为那是撒谎，彼得毛病再多，起码不说假话。于是他只装作没听见萨米的问话。
+这会儿彼得没法说“是”，因为那是撒谎，彼得毛病再多，起码不说假话。于是他只装作没听见萨米的问话。
 
 萨米问那句话的时候，本来什么也没想，那不过是随口找了个话头儿。可松鸦萨米尖着呢，他立刻注意到彼得没答话，反倒扯起别的来了。
 
-"哈哈！"萨米心里想，"我看他不是一个人回来的。不知道他是不是把毛尾巴小姐也带来了。"
+“哈哈！”萨米心里想，“我看他不是一个人回来的。不知道他是不是把毛尾巴小姐也带来了。”
 
-萨米立刻伸长了脖子往老荆棘丛里瞅，扭来转去，想看遍每一个角落，嘴里还不停地哇啦哇啦，快得舌头顶用。他有两三回飞到老荆棘丛上空，假装要扑蛾子，其实是想看清几处藏身的地方。最后一回，他真的瞅见了小彼得太太——你知道，就是毛尾巴小姐。松鸦萨米立刻朝绿森林飞去，扯开嗓子尖叫：
+萨米立刻伸长了脖子往老荆棘丛里瞅，扭来转去，想看遍每一个角落，嘴里还不停地哇啦哇啦，嘴皮子翻得飞快。他有两三回飞到老荆棘丛上空，假装要扑蛾子，其实是想看清几处藏身的地方。最后一回，他真的瞅见了小彼得太太——你知道，就是毛尾巴小姐。松鸦萨米立刻朝绿森林飞去，扯开嗓子尖叫：
 
-"彼得兔结婚啦！彼得兔结婚啦！"
+“彼得兔结婚啦！彼得兔结婚啦！”
 
 ## XXIII / 二十三
 
@@ -3589,23 +3586,23 @@ Mrs. Peter agreed, for she thought that anything Peter did or suggested was just
 
 "How thoughtful you are," said little Mrs. Peter with a little sigh of happiness.
 ===Chinese===
-彼得兔听着松鸦萨米扯着嗓子尖叫着飞过绿森林、飞过绿草地——"彼得兔结婚啦！""彼得兔结婚啦！"——苦着脸儿。他看见快乐小微风们——你知道，他们是西风老妈妈的孩子们——一听松鸦萨米的叫唤，就朝亲爱的老荆棘丛奔来了，他知道，他们不过是大批客人里头打头的。他急忙跑去彼得太太藏身的野蔷薇丛那儿。
+彼得兔听着松鸦萨米扯着嗓子尖叫着飞过绿森林、飞过绿草地——“彼得兔结婚啦！”“彼得兔结婚啦！”——苦着脸儿。他看见快活小微风们——你知道，他们是老西风妈妈的孩子们——一听松鸦萨米的叫唤，就朝亲爱的老荆棘丛奔来了，他知道，他们不过是大批客人里头打头的。他急忙跑去彼得太太藏身的野蔷薇丛那儿。
 
-"那个搬弄是非的松鸦萨米在尖叫声什么，你听见了吗？"彼得问。
+“那个搬弄是非的松鸦萨米在尖叫什么，你听见了吗？”彼得问。
 
-彼得太太点点头。"你——你不觉得听着有点儿——嗯，有点儿*美*吗，彼得？"她羞答答地问。
+彼得太太点点头。“你——你不觉得听着有点儿——嗯，有点儿*美*吗，彼得？”她羞答答地问。
 
-彼得咯咯地笑了。"依我说，可不止*有点儿*美，"他说。"你知道吗，我一向觉得松鸦萨米从来不会、也永远说不出一句好话，可我这会儿改主意了。虽然他不是存心说好话，这实在是我听他说过的顶顶好听的一句话。反正咱们的秘密也保不住了，我看顶好的办法就是请大家来做客。这样事情办完了，咱们也能清静一会儿。快乐小微风们来啦，我知道他们一定乐意替咱们送请帖。"
+彼得咯咯地笑了。“依我说，可不止*有点儿*美，”他说。“你知道吗，我一向觉得松鸦萨米从来不会、也永远说不出一句好话，可我这会儿改主意了。虽然他不是存心说好话，这实在是我听他说过的顶顶好听的一句话。反正咱们的秘密也保不住了，我看顶好的办法就是请大家来做客。这样事情办完了，咱们也能清静一会儿。快活小微风们来啦，我知道他们一定乐意替咱们送请帖。”
 
-彼得太太同意了，因为她觉得，彼得做的、提议的事，样样都正好。于是快乐小微风们很快就在绿草地上、绿森林里蹦蹦跳跳地跑开了，捎着这样一句话：
+彼得太太同意了，因为她觉得，彼得做的、提议的事，样样都正好。于是快活小微风们很快就在绿草地上、绿森林里蹦蹦跳跳地跑开了，捎着这样一句话：
 
-"彼得兔先生和彼得兔太太明天下午影子时分，在老荆棘丛恭候各位朋友。"
+“彼得兔先生和彼得兔太太明天下午影子时分，在老荆棘丛恭候各位朋友。”
 
-"你为什么定在影子时分呀？"彼得太太问。
+“你为什么定在影子时分呀？”彼得太太问。
 
-"因为这样咱们所有的朋友都赶得上，"彼得回答说。"白天睡觉的已经睡醒了，夜里睡觉的还没上床。再说，有黑影子在，他们最小的几位来的路上也有地方躲，安全些。"
+“因为这样咱们所有的朋友都赶得上，”彼得回答说。“白天睡觉的已经睡醒了，夜里睡觉的还没上床。再说，有黑影子在，他们最小的几位来的路上也有地方躲，安全些。”
 
-"你想得多周到呀，"小彼得太太说，幸福地轻轻叹了口气。
+“你想得多周到呀，”小彼得太太说，幸福地轻轻叹了口气。
 
 ===Original===
 Of course, everyone who could walk, creep, or fly headed for the Old Briar-patch the next day at shadow-time, for almost everyone knows and loves Peter Rabbit, and of course everyone was very anxious to meet Mrs. Peter. From the Smiling Pool came Billy Mink, Little Joe Otter, Jerry Muskrat, Spotty the Turtle, and old Grandfather Frog. From the Green Forest came Bobby Coon, Unc' Billy Possum and Mrs. Possum, Prickly Porky the Porcupine, Whitefoot the Woodmouse, Happy Jack the Gray Squirrel, Chatterer the Red Squirrel, Blacky the Crow, Sammy Jay, Ol' Mistah Buzzard, Mistah Mockingbird, and Sticky-toes the Treetoad. From the Green Meadows came Danny Meadow Mouse, Old Mr. Toad, Digger the Badger, Jimmy Skunk, and Striped Chipmunk, who lives near the old stonewall between the edge of the Green Meadows and the Green Forest. Johnny and Polly Chuck came down from the Old Orchard and Drummer the Woodpecker came from the same place.
@@ -3618,13 +3615,13 @@ Very proud looked Peter as he stood under a bramble-bush with Mrs. Peter by his 
 
 What do you suppose he meant?
 ===Chinese===
-第二天影子时分，凡是能走的、能爬的、能飞的，个个都奔老荆棘丛来了，因为差不多人人都认得彼得兔、爱彼得兔，当然也个个都急着见彼得太太。微笑池塘来了水貂比利、小水獭乔、麝鼠杰里、乌龟斯波蒂，还有青蛙老爷爷。绿森林来了浣熊博比、负鼠比利大叔和负鼠太太、豪猪刺刺、林鼠白脚、灰松鼠快乐杰克、红松鼠喳喳、乌鸦布莱基、松鸦萨米、秃鹫老先生、反舌鸟摩克先生，还有树蟾黏黏趾。绿草地来了草地鼠丹尼、蟾蜍老先生、獾迪格、臭鼬吉米，还有花栗鼠斑纹——他住在绿草地和绿森林交界的老石头墙附近。约翰尼·查克和波莉·查克从老果园下来，啄木鸟鼓手也是从那儿来的。
+第二天影子时分，凡是能走的、能爬的、能飞的，个个都奔老荆棘丛来了，因为差不多人人都认得彼得兔、爱彼得兔，当然也个个都急着见彼得太太。微笑池塘来了水貂比利、小水獭乔、麝鼠杰里、乌龟斯波蒂，还有青蛙老爷爷。绿森林来了浣熊博比、负鼠比利大叔和负鼠太太、豪猪针刺、林鼠白脚丫、灰松鼠快乐杰克、红松鼠查特、乌鸦布莱基、松鸦萨米、秃鹫老先生、反舌鸟摩克先生，还有树蟾黏黏趾。绿草地来了草地鼠丹尼、蟾蜍老先生、獾迪格、臭鼬吉米，还有花栗鼠条纹——他住在绿草地和绿森林交界的老石头墙附近。约翰尼·查克和波莉·查克从老果园下来，啄木鸟鼓手也是从那儿来的。
 
-郊狼老先生当然也来道贺了，他一来，除了豪猪刺刺、獾迪格和臭鼬吉米，个个都恭恭敬敬地给他让路。狐狸奶奶、狐狸雷迪和猫头鹰胡提没来拜访，可他们挑了个能看得见的地方坐着看热闹、说风凉话。你知道，彼得捉弄过他们三位多少回，他们的脸色好看不了。
+郊狼老爹当然也来道贺了，他一来，除了豪猪针刺、獾迪格和臭鼬吉米，个个都恭恭敬敬地给他让路。狐狸奶奶、狐狸雷迪和猫头鹰呼啼没来拜访，可他们挑了个能看得见的地方坐着看热闹、说风凉话。你知道，彼得捉弄过他们三位多少回，他们的脸色好看不了。
 
-彼得站在荆棘丛底下，彼得太太在他身旁，他把她介绍给这么多的朋友，神气得很；小彼得太太坐在他身边，又温柔、又娴静、又害羞。人人都说她"甜得没法儿说"，这话让狐狸雷迪听见了，他咧嘴一笑，说：
+彼得站在荆棘丛底下，彼得太太在他身旁，他把她介绍给这么多的朋友，神气得很；小彼得太太坐在他身边，又温柔、又娴静、又害羞。人人都说她“甜得没法儿说”，这话让狐狸雷迪听见了，他咧嘴一笑，说：
 
-"对我就不是这么回事了！对我来说，她再甜也不过分，但愿我有机会尝尝她到底有多甜。"
+“对我就不是这么回事了！对我来说，她再甜也不过分，但愿我有机会尝尝她到底有多甜。”
 
 你猜他这话是什么意思？
 
@@ -3643,7 +3640,7 @@ But, alas! is seldom heeded,
 
 忠言总是有用处，
 
-可惜呀，很少有人听进去，
+可惜呀，很少有人听进去。
 
 > 彼得兔
 
@@ -3666,19 +3663,19 @@ The way he said it made Peter turn to look at him sharply.
 ===Chinese===
 草地鼠丹尼一直等到彼得兔的别的朋友都向彼得和彼得太太道过贺、离开了老荆棘丛。丹尼等在那儿有两个缘故。第一，他看见狐狸奶奶和狐狸雷迪在不远的地方转悠，虽然过了一阵子他们不见了，丹尼猜想他们没走远，是藏起来了，想在他回家的路上抓他。当然，他压根儿不打算给他们这个机会。他打定主意要问彼得，能不能在老荆棘丛的角落里过一夜，他十分有把握彼得会答应，因为他和彼得是顶顶要好的朋友，实在是顶顶要好的朋友。
 
-丹尼等着的第二个好理由，也正是这份交情。你知道，彼得离开绿草地太久太久了，丹尼拿得准他不知道绿草地眼下的情形，所以他想提醒彼得：绿草地远不如郊狼老先生搬来住以前那么安全了。于是丹尼等着，等所有做客的都走了，他把彼得叫到一边，小彼得太太听不见的地方。丹尼用后腿站起来，好凑着彼得的一只耳朵说悄悄话。
+丹尼等着的第二个好理由，也正是这份交情。你知道，彼得离开绿草地太久太久了，丹尼拿得准他不知道绿草地眼下的情形，所以他想提醒彼得：绿草地远不如郊狼老爹搬来住以前那么安全了。于是丹尼等着，等所有做客的都走了，他把彼得叫到一边，小彼得太太听不见的地方。丹尼用后腿站起来，好凑着彼得的一只耳朵说悄悄话。
 
-"你知道吗，郊狼老先生是咱们最危险的敌人，彼得兔？你知道吗？"他问。
+“你知道吗，郊狼老爹是咱们最危险的敌人，彼得兔？你知道吗？”他问。
 
-彼得兔摇摇头。"这个我不信，丹尼，"他说。"他那声可怕的声音把你吓破胆了，你就觉得他跟他的声音一样坏。要知道，郊狼老先生是我的朋友。"
+彼得兔摇摇头。“这个我不信，丹尼，”他说。“他那声可怕的声音把你吓破胆了，你就觉得他跟他的声音一样坏。要知道，郊狼老爹是我的朋友。”
 
-接着，他把郊狼老先生怎么在老牧场帮他一个忙、报答他从前帮过的一个忙，又怎么说他一向还人情，讲给丹尼听了。
+接着，他把郊狼老爹怎么在老牧场帮他一个忙、报答他从前帮过的一个忙，又怎么说他一向还人情，讲给丹尼听了。
 
-草地鼠丹尼将信将疑。"他还说什么了？"他追问。"没说什么，就说咱们现在两清了，"彼得回答说。
+草地鼠丹尼将信将疑。“他还说什么了？”他追问。“没说什么，就说咱们现在两清了，”彼得回答说。
 
-"哈！"草地鼠丹尼说。
+“哈！”草地鼠丹尼说。
 
-他这一声"哈"，让彼得猛地转过身来，紧紧盯着他。
+他这一声“哈”，让彼得猛地转过身来，紧紧盯着他。
 
 ===Original===
 "Ha!" said Danny again. "If you are even, why you don't owe him anything, and he doesn't owe you anything. Watch out, Peter Rabbit! Watch out! I would stick pretty close to the Old Briar-patch with Mrs. Peter if I were you. I would indeed. You used to think old Granny Fox pretty smart, but Old Man Coyote is smarter. Yes, sir, he is smarter! And every one of the rest of us has got to be smarter than ever before to keep out of his clutches. Watch out, Peter Rabbit, if you and Old Man Coyote are even. Now, if you don't mind, I'll curl up in my old hiding-place for the night. I really don't dare go back home tonight."
@@ -3693,15 +3690,15 @@ Peter told her and then added, "But I don't believe we have anything to fear fro
 
 And Peter promised her that he would.
 ===Chinese===
-"哈！"丹尼又说了一声。"你们要是两清了，那就是你不欠他什么，他也不欠你什么。当心哪，彼得兔！当心哪！我要是你，就带着彼得太太紧紧守着老荆棘丛。真的，我一定这样。你从前觉得狐狸奶奶够机灵的了，可郊狼老先生更机灵。一点儿没错，他更机灵！咱们剩下的每一个，都得比从前机灵一倍，才能逃出他的爪子。当心哪，彼得兔，你和郊狼老先生既然两清了。好了，你不介意的话，我就缩进我的老藏身处过夜了。说实话，今晚我可不敢回家去。"
+“哈！”丹尼又说了一声。“你们要是两清了，那就是你不欠他什么，他也不欠你什么。当心哪，彼得兔！当心哪！我要是你，就带着彼得太太紧紧守着老荆棘丛。真的，我一定这样。你从前觉得狐狸奶奶够机灵的了，可郊狼老爹更机灵。一点儿没错，他更机灵！咱们剩下的每一个，都得比从前机灵一倍，才能逃出他的爪子。当心哪，彼得兔，你和郊狼老爹既然两清了。好了，你不介意的话，我就缩进我的老藏身处过夜了。说实话，今晚我可不敢回家去。”
 
 彼得当然告诉草地鼠丹尼，欢迎他在老荆棘丛过夜，还谢了他的提醒，道了晚安。可彼得的烦恼向来搁不长，等他回到小彼得太太身边，他心里已经很想笑话丹尼的胆小了。
 
-"那个逗人的小草地鼠跟你说什么了？"彼得太太问。
+“那个逗人的小草地鼠跟你说什么了？”彼得太太问。
 
-彼得照实说了，又找补一句："不过我看咱们用不着怕郊狼老先生。你知道，他是我的朋友。"
+彼得照实说了，又找补一句：“不过我看咱们用不着怕郊狼老爹。你知道，他是我的朋友。”
 
-"可他是不是我的朋友，我可不知道！"小彼得太太回答说，她说这话的神气让彼得不安地望着她。"我看草地鼠丹尼说得对，"她接着说，"噢，彼得，你会当心的，对吧？"
+“可他是不是我的朋友，我可不知道！”小彼得太太回答说，她说这话的神气让彼得不安地望着她。“我看草地鼠丹尼说得对，”她接着说，“噢，彼得，你会当心的，对吧？”
 
 彼得答应她：会的。
 
@@ -3731,7 +3728,7 @@ When there was nobody but himself to think about, and no one to worry about him,
 ===Chinese===
 彼得兔并不是存心不当心。才不是呢！噢，天哪，不是！彼得把彼得太太看得多重呀，他一心想得周到些、再周到些，让她没有一件事可操心。可彼得就是不当心。他一向不当心。坏毛病最坏的地方就在这儿——你想甩掉它，它却不肯甩掉你。彼得就是这样。他不当心得太久太久，到了如今，自己不当心的时候，他压根儿就不知道。
 
-那时候，他心里只有自己，也没有谁替他操心，他不当心还不要紧。那会儿他就是出了事，也没有谁跟着受苦。可如今一切全变了。你知道，有了小彼得太太了。开头，彼得跟她一块儿待在亲爱的老荆棘丛里，心满意足。他领着她走遍了他自家的每一条小路，他们还商量好再开两三条新的。他领她看了他所有的秘密藏身处，看了去香三叶草地最近的路。他指给她看，僻静小道从哪儿下到绿森林边上、再通到绿草地。他指给她看，弯弯小道从哪儿下山。小彼得太太样样都欢喜，想老牧场的家的话，她一次也没提过。
+那时候，他心里只有自己，也没有谁替他操心，他不当心还不要紧。那会儿他就是出了事，也没有谁跟着受苦。可如今一切全变了。你知道，有了小彼得太太了。开头，彼得跟她一块儿待在亲爱的老荆棘丛里，心满意足。他领着她走遍了他自家的每一条小路，他们还商量好再开两三条新的。他领她看了他所有的秘密藏身处，看了去香三叶草地最近的路。他指给她看，僻静的小路从哪儿下到绿森林边上、再通到绿草地。他指给她看，弯弯小道从哪儿下山。小彼得太太样样都欢喜，想老牧场的家的话，她一次也没提过。
 
 ===Original===
 But after a little while Peter began to get uneasy. You see in the days before Old Man Coyote had come to live on the Green Meadows, Peter had come and gone about as he pleased. Of course he had had to watch out for Granny and Reddy Fox, but he had had to watch out for them ever since he was a baby, so he didn't fear them very much in spite of their smartness. He felt quite as smart as they and perhaps a little bit smarter. Anyway, they never had caught him, and he didn't believe they ever would. So he had come and gone as he pleased, and poked his nose into everybody's business, and gossiped with everybody.
@@ -3746,17 +3743,17 @@ One day he had ventured as far as halfway up the Crooked Little Path. He was thi
 
 "So we were until I had paid my debt to you. Now that I've paid that, we are even, and it is everybody watch out for himself," replied Old Man Coyote. "But don't forget that I always pay my debts, Peter Rabbit."
 ===Chinese===
-可是没过多久，彼得就待不住了。你知道，郊狼老先生还没搬来绿草地的时候，彼得爱来就来，爱走就走。狐狸奶奶和狐狸雷迪他当然得提防，可打他还是个娃娃起他就一直提防着这两位，所以他们再机灵，他也不怎么怕。他觉得自己跟他们一样机灵，说不定还灵那么一点儿。反正他们从来没抓住过他，他也不信他们哪天能抓住。所以他一向爱来就来，爱走就走，谁家的事都要伸着鼻子打听打听，跟谁都闲聊几句。
+可是没过多久，彼得就待不住了。你知道，郊狼老爹还没搬来绿草地的时候，彼得爱来就来，爱走就走。狐狸奶奶和狐狸雷迪他当然得提防，可打他还是个娃娃起他就一直提防着这两位，所以他们再机灵，他也不怎么怕。他觉得自己跟他们一样机灵，说不定还灵那么一点儿。反正他们从来没抓住过他，他也不信他们哪天能抓住。所以他一向爱来就来，爱走就走，谁家的事都要伸着鼻子打听打听，跟谁都闲聊几句。
 
 彼得想拜访所有的老朋友，想去绿森林、老果园、欢笑小溪和微笑池塘逛逛，这原是再自然不过的。要不是草地鼠丹尼留下的那句提醒，彼得太太恐怕也不会多操心。
 
-丹尼说过，郊狼老先生比鹰家上下加在一起、比狐狸家上下加在一起还可怕，因为他比谁都会耍心眼儿、比谁都狡猾。起初彼得很严肃地听着，可丹尼回了家以后，彼得就笑话丹尼胆子小，他开始越走越远，越走越离那安全的老荆棘丛远。
+丹尼说过，郊狼老爹比鹰家上下加在一起、比狐狸家上下加在一起还可怕，因为他比谁都会耍心眼儿、比谁都狡猾。起初彼得很严肃地听着，可丹尼回了家以后，彼得就笑话丹尼胆子小，他开始越走越远，越走越离那安全的老荆棘丛远。
 
-一天，他大着胆子顺着弯弯小道走到了半山腰。他满脑子想着要给小彼得太太办的一件惊喜事，忘了留神，一抬头，差点儿一头撞上郊狼老先生。郊狼老先生咧嘴说了声"早上好"，眼睛里那股馋相，那样的一股馋相，吓得彼得连客气都顾不上了。他想起臭鼬吉米的老屋就在近旁，比郊狼老先生早蹦一步，钻了进去。
+一天，他大着胆子顺着弯弯小道走到了半山腰。他满脑子想着要给小彼得太太办的一件惊喜事，忘了留神，一抬头，差点儿一头撞上郊狼老爹。郊狼老爹咧嘴说了声“早上好”，眼睛里那股馋相，那样的一股馋相，吓得彼得连客气都顾不上了。他想起臭鼬吉米的老屋就在近旁，比郊狼老爹早蹦一步，钻了进去。
 
-"我记得你说过咱们是朋友，"彼得喘着气说，一面听着郊狼先生在门口嗅来嗅去。
+“我记得你说过咱们是朋友，”彼得喘着气说，一面听着郊狼老爹在门口嗅来嗅去。
 
-"你替我帮过忙，我得还你；还完之前，咱们是朋友。这会儿还完了，两清了，往后就各人顾各人，"郊狼老先生回答说。"不过别忘了，我是一向还人情的，彼得兔。"
+“你替我帮过忙，我得还你；还完之前，咱们是朋友。这会儿还完了，两清了，往后就各人顾各人，”郊狼老爹回答说。“不过别忘了，我是一向还人情的，彼得兔。”
 
 ## XXVI / 二十六
 
@@ -3780,11 +3777,11 @@ Poor little Mrs. Peter! She was so anxious that she couldn't sit still. She felt
 
 She waited just a minute longer to make sure that Peter was where he could see her, and then she thumped the ground very hard, which, you know, is the way Rabbits signal to each other. Peter heard it right away and thumped back that he would stay right where he was, though right down in his heart Peter thought that little Mrs. Peter was just nervous and foolish, for he was sure that Old Man Coyote had given up and gone away long ago.
 ===Chinese===
-彼得兔在半山腰钻进臭鼬吉米的老屋，逃过了郊狼老先生，回到亲爱的老荆棘丛，真是说不出的高兴。小彼得太太见了他，也是说不出的高兴，这你尽管放心。彼得那么不当心、差点儿撞上郊狼老先生的时候，她一直在看着，她的心好像都停止跳动了，直到彼得抢先一步蹦进臭鼬吉米那座老屋，她才缓过气来。接着她又看见郊狼老先生藏进了近旁的草里，她怕得不得了，不得了，怕彼得又不当心，以为郊狼先生走了，就出来。
+彼得兔在半山腰钻进臭鼬吉米的老屋，逃过了郊狼老爹，回到亲爱的老荆棘丛，真是说不出的高兴。小彼得太太见了他，也是说不出的高兴，这你尽管放心。彼得那么不当心、差点儿撞上郊狼老爹的时候，她一直在看着，她的心好像都停止跳动了，直到彼得抢先一步蹦进臭鼬吉米那座老屋，她才缓过气来。接着她又看见郊狼老爹藏进了近旁的草里，她怕得不得了，不得了，怕彼得又不当心，以为郊狼老爹走了，就出来。
 
-可怜的小彼得太太！她急得坐立不安。她觉得她非得想法子给彼得报信不可。她悄悄地从亲爱的老荆棘丛里溜出来，一直溜到郊狼老先生藏身处半路上的地方。郊狼老先生一心盯着彼得藏身的那座老屋的门口，根本没注意她。小彼得太太找到一丛高草，坐在后面能看见别人，别人看不见她。于是她坐在那儿，一动不动坐了好久好久，眼睛一刻也没离开郊狼老先生和老屋的门口。过了一会儿，她看见彼得探出鼻子来看看路上有没有危险。郊狼老先生也看见了他，咧嘴笑了起来。那是一种又馋又恶的笑，看得小彼得太太气得不得了，实在是气坏了。
+可怜的小彼得太太！她急得坐立不安。她觉得她非得想法子给彼得报信不可。她悄悄地从亲爱的老荆棘丛里溜出来，一直溜到郊狼老爹藏身处半路上的地方。郊狼老爹一心盯着彼得藏身的那座老屋的门口，根本没注意她。小彼得太太找到一丛高草，坐在后面能看见别人，别人看不见她。于是她坐在那儿，一动不动坐了好久好久，眼睛一刻也没离开郊狼老爹和老屋的门口。过了一会儿，她看见彼得探出鼻子来看看路上有没有危险。郊狼老爹也看见了他，咧嘴笑了起来。那是一种又馋又恶的笑，看得小彼得太太气得不得了，实在是气坏了。
 
-她又等了一小会儿，看清彼得待的地方能望见自己，然后就重重地跺起地面来——你知道，兔子就是这样的，跟同伴打信号。彼得立刻听见了，也跺脚回话，说他待在原地不动。可彼得心里呢，他其实觉得小彼得太太是神经过敏、瞎操心，因为他满有把握，郊狼老先生早就死了心走远了。
+她又等了一小会儿，看清彼得待的地方能望见自己，然后就重重地跺起地面来——你知道，兔子就是这样的，跟同伴打信号。彼得立刻听见了，也跺脚回话，说他待在原地不动。可彼得心里呢，他其实觉得小彼得太太是神经过敏、瞎操心，因为他满有把握，郊狼老爹早就死了心走远了。
 
 ===Original===
 Now of course Old Man Coyote heard those thumps, and he knew just what they meant. He knew that he never, never could catch Peter so long as Mrs. Peter was watching him and ready to warn Peter, So he came out of his hiding-place with an ugly snarl and sprang toward little Mrs. Peter just to frighten her. He laughed as he watched her run and, all breathless, dive into the dear, Old Briar-patch, and then he trotted away to his favorite napping-place.
@@ -3807,25 +3804,25 @@ As little Mrs. Peter stopped speaking, Peter sprang to his feet. "The very thing
 
 "Of course it will," replied little Mrs. Peter.
 ===Chinese===
-这会儿，郊狼老先生当然听见了那些跺脚声，他也一清二楚它们是什么意思。他知道，只要彼得太太守着他、随时给彼得报信，他就永远、永远抓不着彼得。于是他从藏身处出来，凶巴巴地低吼一声，朝小彼得太太扑过去，就是要吓唬吓唬她。他看着她没命地跑、气都喘不上来地一头扎进亲爱的老荆棘丛，哈哈大笑，然后小跑着回他心爱的打盹儿的地方去了。
+这会儿，郊狼老爹当然听见了那些跺脚声，他也一清二楚它们是什么意思。他知道，只要彼得太太守着他、随时给彼得报信，他就永远、永远抓不着彼得。于是他从藏身处出来，凶巴巴地低吼一声，朝小彼得太太扑过去，就是要吓唬吓唬她。他看着她没命地跑、气都喘不上来地一头扎进亲爱的老荆棘丛，哈哈大笑，然后小跑着回他心爱的打盹儿的地方去了。
 
 彼得一拿准自己安全了，就动身回家。到家，小彼得太太把他狠狠数落了一顿，数落他那么不当心、那么冒失。
 
 彼得一句话也没有。他坐了好久，想呀想呀，时不时挠挠头，一脸的纳闷儿。小彼得太太看在眼里。
 
-"你怎么了，彼得？"她终于问。
+“你怎么了，彼得？”她终于问。
 
-"我就是琢磨不透，郊狼老先生怎么回事：头一天跟我说他是我的朋友，还帮我一个忙，证明他不撒谎；第二天一见面就想抓我。我闹不明白，"彼得说，摇着脑袋。
+“我就是琢磨不透，郊狼老爹怎么回事：头一天跟我说他是我的朋友，还帮我一个忙，证明他不撒谎；第二天一见面就想抓我。我闹不明白，”彼得说，摇着脑袋。
 
-"噢，你这个可爱的老糊涂！"小彼得太太回答说。"好了，听我说。你帮了郊狼老先生一个忙，他还了你一个忙。这样你们就两清了，对不对？"
+“噢，你这个可爱的老糊涂！”小彼得太太回答说。“好了，听我说。你帮了郊狼老爹一个忙，他还了你一个忙。这样你们就两清了，对不对？”
 
 彼得点点头。
 
-"那么，你们就又回到了刚认识的时候，郊狼老先生不觉得有什么理由要对你跟先前不一样——我细想想，也觉得他确实没什么理由。我跟你说，彼得，你该做的事就是：不停地帮郊狼老先生的忙，让他永远欠着你的情。那他就永远是你的朋友啦。"
+“那么，你们就又回到了刚认识的时候，郊狼老爹不觉得有什么理由要对你跟先前不一样——我细想想，也觉得他确实没什么理由。我跟你说，彼得，你该做的事就是：不停地帮郊狼老爹的忙，让他永远欠着你的情。那他就永远是你的朋友啦。”
 
-小彼得太太话音刚落，彼得一蹦而起。"就是它！"他喊道。"这有点儿像那条金科玉律，我信它准行。"
+小彼得太太话音刚落，彼得一蹦而起。“就是它！”他喊道。“这有点儿像那条金科玉律，我信它准行。”
 
-"准行，"小彼得太太回答说。
+“准行，”小彼得太太回答说。
 
 ## XXVII / 二十七
 
@@ -3861,9 +3858,9 @@ Mistah Mocker looked quite solemn as he promised to behave himself, but there wa
 
 摩克先生到绿草地的时候，彼得兔刚把小彼得太太从老牧场接下来，跟她一起住在亲爱的老荆棘丛里。他知道小彼得太太不认得他，因为他从来没去过老牧场——她就是在那儿长大的。可老牧场住着的鸟儿他个个都认识，因为他们冬天都在阳光灿烂的南方过，他在那儿见过他们。
 
-"我看我去拜会拜会彼得太太，"有一天，摩克先生说着，冲秃鹫老先生眨眨眼。秃鹫老先生咯咯一笑，也眨了眨眼。
+“我看我去拜会拜会彼得太太，”有一天，摩克先生说着，冲秃鹫老先生眨眨眼。秃鹫老先生咯咯一笑，也眨了眨眼。
 
-"俺可真盼着你们放规矩点儿，别忘了你们可是南方最老最老的家族里的人哩，"他说。
+“俺可真盼着你放规矩点儿，别忘了你可是南方最老最老的家族里的人哩，”他说。
 
 摩克先生答应放规矩的时候，样子十分正经，可他往老荆棘丛飞去的时候，眼睛里闪着坏笑。到了那儿，他藏进一丛密密的藤蔓里。恰巧彼得兔到香三叶草地去了，小彼得太太独自一个。不知怎么的，她想起了老家，平生头一回觉得有点儿、有点儿想家。就在这时候，她听见了一个熟悉的声音。小彼得太太竖起耳朵，欢欢喜喜地笑了。
 
@@ -3888,25 +3885,25 @@ Little Mrs. Peter looked up quickly. "There it is!" she cried. "There"—she sto
 
 "Yes," replied little Mrs. Peter, "if you will come here often at shadow-time and sing to me." And Mistah Mocker promised that he would.
 ===Chinese===
-"那是山雀汤米·提特的嗓子，他媳妇一定也来了，因为我听见他喊'菲比！菲比！'他们这么快就下来看我，多好呀。"
+“那是山雀汤米·蒂特的嗓子，他媳妇一定也来了，因为我听见他喊‘菲比！菲比！’他们这么快就下来看我，多好呀。”
 
-就在这时，她又听见另一个声音，深深的、好听的、响亮亮的声音，一个她心爱的声音。那是鸫鸟薇丽的嗓子。"噢！"小彼得太太叫了起来，然后屏住呼吸，生怕漏掉那支好听的歌的一个音。歌刚一停，她又听见了熟悉的红眼莺雀的嗓音。小彼得太太高兴得直拍手。"准是老牧场的老朋友老邻居们要给我一个惊喜聚会！"她喊道。"他们跑这么远的下头来，多好呀，我要见着他们，多高兴呀！"
+就在这时，她又听见另一个声音，深深的、好听的、响亮亮的声音，一个她心爱的声音。那是鸫鸟薇丽的嗓子。“噢！”小彼得太太叫了起来，然后屏住呼吸，生怕漏掉那支好听的歌的一个音。歌刚一停，她又听见了熟悉的红眼莺雀的嗓音。小彼得太太高兴得直拍手。“准是老牧场的老朋友老邻居们要给我一个惊喜聚会！”她喊道。“他们跑这么远的下头来，多好呀，我要见着他们，多高兴呀！”
 
 说着，小彼得太太就朝那丛藤蔓奔去——所有的声音好像都是从那儿来的——急切切地东张西望，要找她的朋友们。可她看见的，只有一个穿一身灰不溜秋衣裳的生人。那生人客客气气，告诉她他是彼得兔的老朋友。
 
-"你是彼得的朋友，那你就是我的朋友，"小彼得太太可人地说。"你到这藤蔓丛里以后，见过什么人吗？我拿得准我有几个朋友在这儿，可我怎么也找不着。"
+“你是彼得的朋友，那你就是我的朋友，”小彼得太太可人地说。“你到这藤蔓丛里以后，见过什么人吗？我拿得准我有几个朋友在这儿，可我怎么也找不着。”
 
-"没有，"那生人说——当然啦，他就是反舌鸟摩克先生。"我在这儿谁也没见过，我想这儿除了我也没有别人。"
+“没有，”那生人说——当然啦，他就是反舌鸟摩克先生。“我在这儿谁也没见过，我想这儿除了我也没有别人。”
 
-"噢，不，明明有人来过！"小彼得太太叫道。"我听见了他们的声音，那些声音我是绝不会听错的，尤其是鸫鸟薇丽那好听的嗓子。我——我特别想找到他们。"
+“噢，不，明明有人来过！”小彼得太太叫道。“我听见了他们的声音，那些声音我是绝不会听错的，尤其是鸫鸟薇丽那好听的嗓子。我——我特别想找到他们。”
 
 摩克先生看见小彼得太太那么失望，倒还知道害臊。他轻轻地轻轻地，唱起了鸫鸟薇丽的那支歌。
 
-小彼得太太猛地抬起头。"就是它！"她喊道。"就在那儿"——她一下子停住了，嘴巴张得老大。她忽然明白过来，唱歌的是摩克先生。
+小彼得太太猛地抬起头。“就是它！”她喊道。“就在那儿”——她一下子停住了，嘴巴张得老大。她忽然明白过来，唱歌的是摩克先生。
 
-"我——我非常抱歉，"他结结巴巴地说。"我只是闹着玩儿，不是存心让你难受。你肯原谅我吗？"
+“我——我非常抱歉，”他结结巴巴地说。“我只是闹着玩儿，不是存心让你难受。你肯原谅我吗？”
 
-"肯，"小彼得太太回答说，"只要你常常在影子时分到这儿来，唱歌给我听。"摩克先生就答应了。
+“肯，”小彼得太太回答说，“只要你常常在影子时分到这儿来，唱歌给我听。”摩克先生就答应了。
 
 ## XXVIII / 二十八
 
@@ -3967,19 +3964,19 @@ Now Jenny was just bursting with desire to spread the news, but Peter looked so 
 ===Chinese===
 她一能脱身，就动身去老荆棘丛了。她想听听彼得在老牧场的种种历险，还想见见彼得太太。可她跟好多别的包打听一样，要把彼得的事打听个底儿掉，而且她想，顶保险的办法，就是趁彼得不知道她在跟前，先把她那双锐利的小眼睛看个够。所以她到了老荆棘丛，一点儿声音也没出。她找彼得没费多大工夫。他正坐在他心爱的一丛荆棘底下，自个儿冲自个儿笑呢。他笑呀笑呀，笑得詹妮咬住舌头才没问出声：什么事让他这么美？
 
-"瞧他那美劲儿，都快美死了，可我要是问他美什么，多半他不会告诉我，"詹妮心想。"我看我先四下里瞧瞧。不知道彼得太太在哪儿。"
+“瞧他那美劲儿，都快美死了，可我要是问他美什么，多半他不会告诉我，”詹妮心想。“我看我先四下里瞧瞧。不知道彼得太太在哪儿。”
 
 于是她让彼得笑个够，自己蹑手蹑脚地在老荆棘丛里偷看开了。这当然不是什么光彩事，一点儿也不光彩。可詹妮想都没想这个。不一会儿，她看见一样东西，激动得浑身的羽毛都竖起来了。她看了又看，看到实在坐不住了，才急急忙忙回到彼得坐着的地方。他还在笑呢。
 
-"噢，彼得兔，太美啦，实在太美啦！"她喊道。
+“噢，彼得兔，太美啦，实在太美啦！”她喊道。
 
-彼得猛地抬起头，一份担心把笑容赶跑了。"喂，鹪鹩詹妮！你打哪儿冒出来的？我回来以后还没见过你呢，"他说。
+彼得猛地抬起头，一份担心把笑容赶跑了。“喂，鹪鹩詹妮！你打哪儿冒出来的？我回来以后还没见过你呢，”他说。
 
-"我忙得不得了，先前一直没工夫来串门，"詹妮回答说。"你笑什么我可知道了，彼得，这事办得太漂亮了。大家都听说这个新闻了吗？"
+“我忙得不得了，先前一直没工夫来串门，”詹妮回答说。“你笑什么我可知道了，彼得，这事办得太漂亮了。大家都听说这个新闻了吗？”
 
-"没有，"彼得说，"除了你谁也不知道，眼下我也不想让别的谁知道。你肯替我保密吗，鹪鹩詹妮？"
+“没有，”彼得说，“除了你谁也不知道，眼下我也不想让别的谁知道。你肯替我保密吗，鹪鹩詹妮？”
 
-说真的，詹妮这时恨不得马上把新闻散出去，可彼得的神气那么不安，她终于答应守口如瓶，而且她是真心的。彼得看着她动身回家，大大地松了一口气，可他不笑了，不像先前那样笑了。"她的那张嘴可别太闲不住才好，"他说。
+说真的，詹妮这时恨不得马上把新闻散出去，可彼得的神气那么不安，她终于答应守口如瓶，而且她是真心的。彼得看着她动身回家，大大地松了一口气，可他不笑了，不像先前那样笑了。“她的那张嘴可别太闲不住才好，”他说。
 
 ## XXIX / 二十九
 
@@ -4043,43 +4040,43 @@ But Peter shook his head as if he hadn't the slightest idea and couldn't imagine
 ===Chinese===
 詹妮从老荆棘丛回家的路上，在弯弯小道下山的一丛灌木里停下来歇脚，这时候，来的不是别人，正是臭鼬吉米。詹妮跟平常一样，坐也坐不住地扭来扭去，臭鼬吉米看着她，咧开嘴笑了。
 
-"喂，鹪鹩詹妮！"他说。"你在这儿干什么呢？"
+“喂，鹪鹩詹妮！”他说。“你在这儿干什么呢？”
 
-"我在老荆棘丛串门回来的路上歇脚，你非要知道的话，臭鼬吉米！"詹妮回答说，说话的工夫换了六七个姿势。
+“我在老荆棘丛串门回来的路上歇脚，你非要知道的话，臭鼬吉米！”詹妮回答说，说话的工夫换了六次姿势。
 
-"嗬，嗬，嗬！"臭鼬吉米笑了。"你管这叫歇脚！笑话，鹪鹩詹妮。歇脚！嘿，你就是想坐稳了歇，也办不到！"
+“嗬，嗬，嗬！”臭鼬吉米笑了。“你管这叫歇脚！笑话，鹪鹩詹妮。歇脚！嘿，你就是想坐稳了歇，也办不到！”
 
-"我就能！我这会儿就在歇着，怎么样，臭鼬吉米！"詹妮气呼呼地抗议说，一边说一边在那丛小灌木上蹦来蹦去。"我要是你，知道了我知道的事儿，你也得激动。"
+“我就能！我这会儿就在歇着，怎么样，臭鼬吉米！”詹妮气呼呼地抗议说，一边说一边在那丛小灌木上蹦来蹦去。“我要是你，知道了我知道的事儿，你也得激动。”
 
-"哼，依我看，我知道得最快的法子，就是你讲给我听，"吉米回答说。"我这会儿正痒痒着要激动呢。"
+“哼，依我看，我知道得最快的法子，就是你讲给我听，”吉米回答说。“我这会儿正痒痒着要激动呢。”
 
 吉米咧嘴一笑，因为你知道，臭鼬吉米不管出什么事，从来不激动，也从来不着急。
 
-"那你就接着痒痒吧，"詹妮回答说，滑稽的小尾巴俏皮地一甩。"老荆棘丛里有个大新闻，知道的可只有我一个，不过我答应过不说的。"
+“那你就接着痒痒吧，”詹妮回答说，滑稽的小尾巴俏皮地一甩。“老荆棘丛里有个大新闻，知道的可只有我一个，不过我答应过不说的。”
 
-吉米竖起了耳朵。"老荆棘丛的新闻准跟彼得兔有关系，"他说。"彼得这回又干什么了？"
+吉米竖起了耳朵。“老荆棘丛的新闻准跟彼得兔有关系，”他说。“彼得这回又干什么了？”
 
-"打死我也不说！打死我也不说！"詹妮叫道，激动得吉米都担心她要把自己翻个底朝天了。"我答应过不说，就死也不说！"然后，她怕自己忍不住，赶紧飞回家去了。
+“打死我也不说！打死我也不说！”詹妮叫道，激动得吉米都担心她要把自己翻个底朝天了。“我答应过不说，就死也不说！”然后，她怕自己忍不住，赶紧飞回家去了。
 
-吉米皱着眉头，纳闷地望着她飞出了视线。"要不是我知道她动不动就为一点儿小事激动成这样，我还真要当老荆棘丛里有什么新闻了，"他自言自语地嘟囔。"反正我也没别的事，我看我就顺道过去，拜访拜访彼得兔吧。"
+吉米皱着眉头，纳闷地望着她飞出了视线。“要不是我知道她动不动就为一点儿小事激动成这样，我还真要当老荆棘丛里有什么新闻了，”他自言自语地嘟囔。“反正我也没别的事，我看我就顺道过去，拜访拜访彼得兔吧。”
 
 他在老荆棘丛外的一些香三叶草里找到了彼得，吉米觉得彼得看上去高兴得不得了，就把这话说出来了。
 
-"我确实高兴，"彼得不假思索地回答说。接着又慌忙找补道，"你看，打从我跟彼得太太从老牧场回来，我就一直高兴得不得了。"
+“我确实高兴，”彼得不假思索地回答说。接着又慌忙找补道，“你看，打从我跟彼得太太从老牧场回来，我就一直高兴得不得了。”
 
-"可我听说老荆棘丛这边有个大新闻呢，"臭鼬吉米追着问。"是什么呀，彼得？"
+“可我听说老荆棘丛这边有个大新闻呢，”臭鼬吉米追着问。“是什么呀，彼得？”
 
-彼得装作大大地吃惊。"大新闻！"他重复着。"大新闻！咦，这边能有什么新闻呢？谁跟你说的？"
+彼得装作大大地吃惊。“大新闻！”他重复着。“大新闻！咦，这边能有什么新闻呢？谁跟你说的？”
 
-"一只小鸟告诉我的，"吉米狡猾地回答说。
+“一只小鸟告诉我的，”吉米狡猾地回答说。
 
-"准是鹪鹩詹妮！"彼得说，又是不假思索。
+“准是鹪鹩詹妮！”彼得说，又是不假思索。
 
-"那么这边*果然*有新闻！"吉米得意地叫道。"是什么呀，彼得？"
+“那么这边*果然*有新闻！”吉米得意地叫道。“是什么呀，彼得？”
 
 可彼得直摇头，好像一点儿概念也没有，想都想不出来。吉米又哄又磨，全都没用。末了儿，他动身回家，还是跟来的时候一样一头雾水。
 
-"尽管这样，我还是相信詹妮说的是实话，老荆棘丛里真有新闻，"他自言自语地嘟囔。"那边准是出了事儿，彼得又不肯说。不知道会是什么呢。"
+“尽管这样，我还是相信詹妮说的是实话，老荆棘丛里真有新闻，”他自言自语地嘟囔。“那边准是出了事儿，彼得又不肯说。不知道会是什么呢。”
 
 ## XXX / 三十
 
@@ -4125,7 +4122,7 @@ Reddy grinned wickedly as he said this to himself, for he knew that there was no
 
 绿森林里、绿草地上出的事儿，难得有雷迪不知道的。他狡猾呢，狐狸雷迪，眼睛尖，耳朵灵，所以很少有事能瞒过他的眼睛和耳朵。詹妮那番傻乎乎的闲话，他自然也听见了，他竖起了耳朵。
 
-"这么说老荆棘丛里有新闻，是吧？还有个鹪鹩詹妮不肯说的秘密？我看我就一路小跑下去，拜访拜访彼得。他见了我当然高兴。"
+“这么说老荆棘丛里有新闻，是吧？还有个鹪鹩詹妮不肯说的秘密？我看我就一路小跑下去，拜访拜访彼得。他见了我当然高兴。”
 
 雷迪自言自语说这话的时候，坏坏地咧着嘴，因为他知道，彼得兔恨的人里头，除了狐狸奶奶，就数他了。
 
@@ -4148,11 +4145,11 @@ Trotting back up the Lone Little Path, Reddy Fox was grinning broadly. "It *is* 
 
 可他嘴里说着，雷迪那双尖眼睛、那对灵耳朵一刻也没闲着，使出全身的本事。无奈老荆棘丛密得很，他只能看见里面浅浅的一层，里面也没有一丝声音，能透出那儿藏着秘密。于是雷迪开始绕着老荆棘丛踱步，装得再随意不过，可他一边踱，那只奇妙的鼻子一边检验着从老荆棘丛里飘出来的每一小口气味。终于，他走到了一个地方，那里飘出来的一小口气味稍微浓一些，挠得他的鼻子痒痒。他站了几分钟，一个笑慢慢地、慢慢地咧开了。然后，他一个字没说，转身一路小跑回绿森林去了。
 
-彼得兔望着他走远。然后他到老荆棘丛深处彼得太太那儿去了。"亲爱的，"他说，叹的气差不多成了呜咽，"狐狸雷迪发现了咱们的秘密。"
+彼得兔望着他走远。然后他到老荆棘丛深处彼得太太那儿去了。“亲爱的，”他说，叹的气差不多成了呜咽，“狐狸雷迪发现了咱们的秘密。”
 
-"别难过，"小彼得太太爽爽快快地说。"反正这个秘密早晚也得被发现。"
+“别难过，”小彼得太太爽爽快快地说。“反正这个秘密早晚也得被发现。”
 
-雷迪一路小跑，顺着僻静小道往回走，嘴咧得大大的。"*果然*是新闻！"他说。"詹妮说得没错，*果然*是新闻！不过我看还没有别人知道，但愿他们别急着知道，顶顶要紧的，是千万别让郊狼老先生知道。一副好鼻子是多么奇妙的东西呀！它告诉我的，是我的眼睛看不见、耳朵听不见的。"
+雷迪一路小跑，顺着僻静的小路往回走，嘴咧得大大的。“*果然*是新闻！”他说。“詹妮说得没错，*果然*是新闻！不过我看还没有别人知道，但愿他们别急着知道，顶顶要紧的，是千万别让郊狼老爹知道。一副好鼻子是多么奇妙的东西呀！它告诉我的，是我的眼睛看不见、耳朵听不见的。”
 
 ## XXXI / 三十一
 
@@ -4200,15 +4197,15 @@ Redtail the Hawk heard, and he smiled too, but it wasn't a kindly smile like Jim
 
 于是乌鸦布莱基飞低了一些，尖利的眼睛在老荆棘丛的一丛丛荆棘里扫来扫去。他一眼就看见了彼得兔，冲他眨了眨眼。他觉得彼得看上去愁眉苦脸、心事重重。
 
-"彼得心里一定有事，"布莱基想。"不知道彼得太太在哪儿。"
+“彼得心里一定有事，”布莱基想。“不知道彼得太太在哪儿。”
 
-就在这时，他瞧见她在长得最密的那丛野蔷薇底下。他刚张开嘴要喊"喂，彼得太太"，忽然看见一样东西，吃惊得他一个字也没说出来。连扇翅膀悬在半空都差点儿忘了。他在原地悬了好几分钟，从荆棘缝里往下看。然后，他哑着嗓子咯咯一笑，朝微笑池塘飞去，把布朗农夫的玉米地忘得一干二净。"呱，呱，呱！"他尖叫着，"彼得兔当爸爸啦！彼得兔当爸爸啦！"
+就在这时，他瞧见她在长得最密的那丛野蔷薇底下。他刚张开嘴要喊“喂，彼得太太”，忽然看见一样东西，吃惊得他一个字也没说出来。连扇翅膀悬在半空都差点儿忘了。他在原地悬了好几分钟，从荆棘缝里往下看。然后，他哑着嗓子咯咯一笑，朝微笑池塘飞去，把布朗农夫的玉米地忘得一干二净。“呱，呱，呱！”他尖叫着，“彼得兔当爸爸啦！彼得兔当爸爸啦！”
 
-狐狸雷迪听见了，牙齿咬得咯咯响。"这下郊狼老先生也要知道了，会来抓那些小兔的，可他们本该是我的，因为是头一个发现的，"他嘟嘟囔囔。
+狐狸雷迪听见了，牙齿咬得咯咯响。“这下郊狼老爹也要知道了，会来抓那些小兔的，可他们本该是我的，因为是我头一个发现的，”他嘟嘟囔囔。
 
-臭鼬吉米听见了布莱基的叫声，咧开大嘴笑了。"原来这就是詹妮打听出来的大新闻！"他说。"但愿彼得照看他的宝宝们，比他从前照看他自己上心。我得马上去看看。"
+臭鼬吉米听见了布莱基的叫声，咧开大嘴笑了。“原来这就是詹妮打听出来的大新闻！”他说。“但愿彼得照看他的宝宝们，比他从前照看他自己上心。我得马上去看看。”
 
-红尾鹰也听见了，他也笑了，可那笑可不像臭鼬吉米的笑那样和善。"换个口味，小兔子的味道一定很美，"他说。
+红尾鹰也听见了，他也笑了，可那笑可不像臭鼬吉米的笑那样和善。“换个口味，小兔子的味道一定很美，”他说。
 
 ## XXXII / 三十二
 
@@ -4258,21 +4255,21 @@ And Peter softly tiptoed away to the nearest sweet-clover patch with his heart a
 
 Of the doings of Peter and Mrs. Peter Rabbit and their four children there are many more stories, so many that one book will not hold all of them. Besides, Bowser the Hound insists that I must write a book about him, and I have promised to do it right away. So the next book will be Bowser the Hound.
 ===Chinese===
-这下新闻可就传开了，多亏乌鸦布莱基。彼得兔添了小兔啦！一点儿没错，彼得兔添了小兔啦！马上，老荆棘丛就成了绿草地上顶顶热闹的地方，住在这儿和邻近绿森林的小家伙们都往这儿跑。彼得的朋友自然是能来的都尽快来了。他们看见彼得又得意、又神气、又快活。彼得太太也一样得意、一样快活，可她还一脸的提心吊胆。你知道，这么多朋友来做客，她高兴是高兴，可还有另外一些"客人"。就是说，那不算登门拜访的，他们只在老荆棘丛外头转悠，可他们好像跟真来拜访的朋友们一样感兴趣。说真的，好像还要更感兴趣些。
+这下新闻可就传开了，多亏乌鸦布莱基。彼得兔添了小兔啦！一点儿没错，彼得兔添了小兔啦！马上，老荆棘丛就成了绿草地上顶顶热闹的地方，住在这儿和邻近绿森林的小家伙们都往这儿跑。彼得的朋友自然是能来的都尽快来了。他们看见彼得又得意、又神气、又快活。彼得太太也一样得意、一样快活，可她还一脸的提心吊胆。你知道，这么多朋友来做客，她高兴是高兴，可还有另外一些“客人”。就是说，那不算登门拜访的，他们只在老荆棘丛外头转悠，可他们好像跟真来拜访的朋友们一样感兴趣。说真的，好像还要更感兴趣些。
 
-他们是谁呢？嘿，狐狸雷迪是一个。还有郊狼老先生，还有红尾鹰和獾迪格，黄昏时分又来了猫头鹰胡提。他们个顶个地都实在感兴趣得很，可小彼得太太每回看见他们，都打一个寒战。你知道，她禁不住觉得他们的眼睛里有一种可怕又饥饿的神气，说句实话，那神气多半还真有。
+他们是谁呢？嘿，狐狸雷迪是一个。还有郊狼老爹，还有红尾鹰和獾迪格，黄昏时分又来了猫头鹰呼啼。他们个顶个地都实在感兴趣得很，可小彼得太太每回看见他们，都打一个寒战。你知道，她禁不住觉得他们的眼睛里有一种可怕又饥饿的神气，说句实话，那神气多半还真有。
 
 可没心没肺的彼得兔才不让这些事烦自己呢。他不是从一个小不点儿的娃娃长起来的吗？他不也机灵地躲过了这一切危险吗——正是这些危险把彼得太太愁成那样？他能办到，他自己的宝宝们当然也能办到，何况还有他来教他们、领他们。再说，他们还小得很，出不了老荆棘丛呢。其实，他们还小得很，连育儿室都出不了呢——育儿室就在老荆棘丛正当中的一丛野蔷薇里，彼得觉得他们待在那儿，安全得很。
 
-"还不到发愁的时候，"彼得对小彼得太太说——红尾鹰的影子从他们头顶掠过的时候，他看见了惊慌在她眼里一闪。"我不信预支烦恼那一套。有可愁的事再愁也不迟，而那得等咱们这几个小捣蛋长到能满地跑、会惹祸的时候。你这辈子见过这么好看的宝宝吗？"
+“还不到发愁的时候，”彼得对小彼得太太说——红尾鹰的影子从他们头顶掠过的时候，他看见了惊慌在她眼里一闪。“我不信预支烦恼那一套。有可愁的事再愁也不迟，而那得等咱们这几个小捣蛋长到能满地跑、会惹祸的时候。你这辈子见过这么好看的宝宝吗？”
 
-有那么一分钟，小彼得太太忘了发愁，满心疼爱地望着那四个软软的、什么也不会的小宝宝。"没有，"她轻轻地回答说，"从来没有过。噢，彼得，他们太好啦！这一个呀，跟你长得一模一样，我要叫他小彼得。你看他弟弟像不像他爷爷？我看咱们就叫他小杰德。"
+有那么一分钟，小彼得太太忘了发愁，满心疼爱地望着那四个软软的、什么也不会的小宝宝。“没有，”她轻轻地回答说，“从来没有过。噢，彼得，他们太好啦！这一个呀，跟你长得一模一样，我要叫他小彼得。你看他弟弟像不像他爷爷？我看咱们就叫他小杰德。”
 
-彼得用手捂着嘴咳了一声，好像嗓子眼里卡了什么。小杰德的爷爷——老杰德·桑普，那只想方设法要把他从老牧场赶走的大老灰兔子——他可没什么爱。可他什么也没说。彼得太太要是想叫这一个"小杰德"，他就一个字也不言语。他大声说的是：
+彼得用手捂着嘴咳了一声，好像嗓子眼里卡了什么。小杰德的爷爷——老杰德·桑普，那只想方设法要把他从老牧场赶走的大老灰兔子——他可没什么爱。可他什么也没说。彼得太太要是想叫这一个“小杰德”，他就一个字也不言语。他大声说的是：
 
-"我看呀，亲爱的，这一个呀，就像你小时候的模样，咱们就叫她毛毛。她妹妹呢，就叫绒绒，"彼得接着说。"兔子宝宝的育儿室，还有比这更棒的没有？"
+“我看呀，亲爱的，这一个呀，就像你小时候的模样，咱们就叫她毛毛。她妹妹呢，就叫绒绒，”彼得接着说。“兔子宝宝的育儿室，还有比这更棒的没有？”
 
-"我想没有，彼得。比我老牧场那个旧育儿室还好呢，"小彼得太太回答说，幸福得叹了口气，在他们的四个宝宝身边舒展地躺下了。
+“我想没有，彼得。比我老牧场那个旧育儿室还好呢，”小彼得太太回答说，幸福得叹了口气，在他们的四个宝宝身边舒展地躺下了。
 
 彼得踮着脚尖轻轻地走开，到最近的香三叶草地去，他的心骄傲得快要撑破了。
 
@@ -4520,7 +4517,7 @@ Presently he came to a little opening among the trees. In the middle of it was a
 
 所以一到冬天，布莱基就惯常飞老远的路去觅食。他常常飞到离绿森林里那棵过夜的铁杉大树好几英里以外去。清早出门，傍晚才回，你兴许碰巧能瞧见。
 
-猎犬鲍泽掉进去的那条河，布莱基熟得很。河上有那么一处，冰霜杰克怎么使劲也没法儿冻上冰。时不时地，还有些好吃的东西会冲到这片活水边上。布莱基常上那儿转悠。这会儿他正往那儿去，贴着树梢低低地飞。
+猎犬鲍泽掉进去的那条河，布莱基熟得很。河上有那么一处，霜冻杰克怎么使劲也没法儿冻上冰。时不时地，还有些好吃的东西会冲到这片活水边上。布莱基常上那儿转悠。这会儿他正往那儿去，贴着树梢低低地飞。
 
 不多时，他飞到林中一小块空地上。空地当中有一座小屋，一座粗粗拉拉的小屋。布莱基对它了如指掌——那是座糖坊。他知道，只有开春那阵子，那儿才可能有人走动，一年里其余的日子都关得严严实实。每回打那儿经过，布莱基都要在上头飞一遭。谁都知道，布莱基的眼睛尖得很。这回他刚一飞近，立刻就注意到门半开着。上回经过的时候，门可不是这样的。
 
@@ -4722,7 +4719,7 @@ As soon as he heard the door close, Reddy trotted right out in the open and sat 
 
 起初雷迪是不信这话的，因为这话最早像是打郊狼老爹嘴里传出来的。凡是沾着郊狼老爹的事，雷迪都要打个问号。可到了末了，雷迪不能不信当真出事了，因为一整天里，他听见布朗农夫家的男孩吹了一遍又一遍口哨，唤了一声又一声。
 
-黑影刚打紫山那边爬出来，雷迪就动身往布朗农夫家去了。他没照直走，因为只要天底下还有一星半点可能有人盯着他，他从来不照直去任何地方。他拣最黑的黑影里溜着走，一路越绕越近布朗农夫家的门前。虽说他也觉得鲍泽不在家这话八成是真的，可他精明得很，绝不冒那不必要的险。他朝布朗农夫家门前凑过去，那份小心劲儿，就跟明知道鲍泽照旧待在他的小窝里一模一样。他始终藏在黑影里，身子压得低低的，简直快要成了黑影本身。每走两三步，他就停一停，看看，听听，再用那只好鼻子试试风。
+黑影子刚打紫山那边爬出来，雷迪就动身往布朗农夫家去了。他没照直走，因为只要天底下还有一星半点可能有人盯着他，他从来不照直去任何地方。他拣最黑的黑影子里溜着走，一路越绕越近布朗农夫家的门前。虽说他也觉得鲍泽不在家这话八成是真的，可他精明得很，绝不冒那不必要的险。他朝布朗农夫家门前凑过去，那份小心劲儿，就跟明知道鲍泽照旧待在他的小窝里一模一样。他始终藏在黑影子里，身子压得低低的，简直快要成了黑影子本身。每走两三步，他就停一停，看看，听听，再用那只好鼻子试试风。
 
 快挨着鲍泽那座小窝的时候，雷迪绕着它兜了个圈子，绕到望得见门口的地方，然后坐下来，躲在一棵树背后张望。他才待了不大一会儿，布朗农夫家的后门开了，布朗农夫家的男孩走了出来。雷迪没有跑。他知道，布朗农夫家的男孩做梦也想不到他敢凑得这么近。再说，明摆着，男孩心里只装着鲍泽一个。他跟白天那几回一样吹口哨、喊鲍泽。可鲍泽没来，过了一会儿，男孩回屋去了，一脸的愁容。
 
@@ -4752,7 +4749,7 @@ Reddy turned the corner quickly. Just as he put up one paw to push the gate open
 
 > 猎犬鲍泽
 
-雷迪狐狸活到这把年纪，从没有哪回上布朗农夫家的鸡窝，像这回这样心里踏实。他拿得死死的：猎犬鲍泽不在家。怎么知道的？他末了还是蹭了上去，朝鲍泽小窝的门里瞅了一眼。鲍泽到底怎么样了，他不知道，也不关心。只要知道他不在左近，就够了。
+狐狸雷迪活到这把年纪，从没有哪回上布朗农夫家的鸡窝，像这回这样心里踏实。他拿得死死的：猎犬鲍泽不在家。怎么知道的？他末了还是蹭了上去，朝鲍泽小窝的门里瞅了一眼。鲍泽到底怎么样了，他不知道，也不关心。只要知道他不在左近，就够了。
 
 “但愿布朗农夫家的男孩忘了关母鸡们进进出出的那扇小门，”雷迪小跑着穿过布朗农夫家门前的院子时咕哝道。有一回他还停下脚，抬头望望窗户里的灯光，咧嘴一笑。你看，鲍泽一不在，雷迪就一点儿也不怕了。
 
@@ -4806,7 +4803,7 @@ All this time Old Man Coyote was not so far away as Reddy thought. He had gone o
 ===Chinese===
 雷迪待在原地没动，惊得连想都不会想了。他等了好久，看郊狼老爹回不回来，可郊狼老爹没回来。末了，雷迪小心翼翼地蹭向那扇没上锁的门。“我看哪，那家伙压根儿不懂得该把门推开，”雷迪自言自语地咕哝，“我一向以为郊狼老爹机灵，可他那点机灵要是就这个样子，随便哪天我都乐意跟他比比脑子。”
 
-其实这么半天，郊狼老爹并没有雷迪想的跑得那么远。他只跑到觉着雷迪瞧不见自己的地方就停了脚。然后，他猫着腰拣最黑的黑影走，绕回一处能盯住雷迪的地方。
+其实这么半天，郊狼老爹并没有雷迪想的跑得那么远。他只跑到觉着雷迪瞧不见自己的地方就停了脚。然后，他猫着腰拣最黑的黑影子走，绕回一处能盯住雷迪的地方。
 
 “那门没上锁，有点儿蹊跷，”郊狼老爹想，“兴许是碰巧忘了，也兴许是故意留着的。里头兴许没危险，也兴许有。既然有人替我推门、替我进去，我才不干那事呢。这就留给狐狸雷迪去办吧。”
 
@@ -5284,11 +5281,11 @@ Old Man Coyote looked up at Blacky sharply. Blacky is polite only when he wants 
 
 > 猎犬鲍泽
 
-在回布朗农夫家附近的绿森林的路上，乌鸦布莱基一路留神找郊狼老爹。可郊狼老爹连个影儿也没有，再去找又太晚了，因为快活、圆滚滚、红彤彤的太阳公公已经到紫山背后睡下了，黑影也正急匆匆地往绿森林这边赶。
+在回布朗农夫家附近的绿森林的路上，乌鸦布莱基一路留神找郊狼老爹。可郊狼老爹连个影儿也没有，再去找又太晚了，因为快活、圆滚滚、红彤彤的太阳公公已经到紫山背后睡下了，黑影子也正急匆匆地往绿森林这边赶。
 
-天一黑，布莱基就绝不出门。你也许会想，穿这么一身黑的家伙，该喜欢黑影才对，其实完全不是这么回事。说实话，乌鸦布莱基白天胆大包天、满脸赖皮，夜里却怕黑。黑地里，他跟我认得的随便哪个胆小鬼一样胆小。所以布莱基总想法儿早早睡觉，等黑影一到绿森林边上，他早就在那个秘密的过夜处藏得严严实实了。
+天一黑，布莱基就绝不出门。你也许会想，穿这么一身黑的家伙，该喜欢黑影子才对，其实完全不是这么回事。说实话，乌鸦布莱基白天胆大包天、满脸赖皮，夜里却怕黑。黑地里，他跟我认得的随便哪个胆小鬼一样胆小。所以布莱基总想法儿早早睡觉，等黑影子一到绿森林边上，他早就在那个秘密的过夜处藏得严严实实了。
 
-说布莱基怕黑，兴许也不大公道。布莱基怕的不是黑，是黑地里出来走动的一位。那就是猫头鹰胡提。胡提拿乌鸦布莱基当晚饭吃，跟拿旁的谁当晚饭吃一个样，一点儿不带客气的。这一点，布莱基心里有数。
+说布莱基怕黑，兴许也不大公道。布莱基怕的不是黑，是黑地里出来走动的一位。那就是猫头鹰呼啼。呼啼拿乌鸦布莱基当晚饭吃，跟拿旁的谁当晚饭吃一个样，一点儿不带客气的。这一点，布莱基心里有数。
 
 第二天一早，天刚亮，布莱基就飞到老牧场郊狼老爹的家去了。他刚到，就瞧见郊狼老爹打了一宿猎回来了。“祝你打猎满载而归，”布莱基客客气气地说。
 
@@ -5444,7 +5441,7 @@ Blacky’s eyes twinkled, but he took care that Reddy should not see them. “Fa
 
 “布朗农夫家的鸡最近怎么样？”他问。
 
-雷迪抬头咧嘴一笑。“瞧着比什么时候都精神，”他说，“就我看是这样。布朗农夫家的男孩疑心病重得吓人。夜里他把鸡锁得严严实实，连黄鼠狼‘影子’都甭想把鼻子伸进那鸡窝去。”
+雷迪抬头咧嘴一笑。“瞧着比什么时候都精神，”他说，“就我看是这样。布朗农夫家的男孩疑心病重得吓人。夜里他把鸡锁得严严实实，连黄鼠狼影子都甭想把鼻子伸进那鸡窝去。”
 
 布莱基的眼睛一亮，可他留神没叫雷迪瞧见。“布朗农夫家的男孩，可跟我认得的有些家伙不一样，”他说。
 
@@ -5786,7 +5783,7 @@ Just as Reddy reached the edge of the swamp, he heard the roar of a great voice 
 
 > 猎犬鲍泽
 
-快活、圆滚滚、亮堂堂的太阳公公在蓝湛湛的高天上往下瞧，瞧见的是天底下顶太平的一幅景致。就在这个农场的谷仓后头的牛栏里，几头奶牛正舒舒服服地倒嚼，消受着每天的放风。五六只肥母鸡在她们中间走来走去，在草秸里刨食。谷仓前头的院子里，肥母鸡还多着呢。牛栏外头那垛旧木板后头，有一个红点儿。不远处一棵大树的树顶，有一个黑点儿。农舍烟囱里的炊烟懒洋洋地飘向天上。快活、圆滚滚、亮堂堂的太阳公公俯瞰着大千世界，哪儿也找不出比这更太平的景象了。
+快活、圆滚滚、亮堂堂的太阳公公在蓝湛湛的高天上往下瞧，瞧见的是天底下顶太平的一幅景致。就在这个农场的谷仓后头的牛栏里，几头奶牛正舒舒服服地倒嚼，消受着每天的放风。六只肥母鸡在她们中间走来走去，在草秸里刨食。谷仓前头的院子里，肥母鸡还多着呢。牛栏外头那垛旧木板后头，有一个红点儿。不远处一棵大树的树顶，有一个黑点儿。农舍烟囱里的炊烟懒洋洋地飘向天上。快活、圆滚滚、亮堂堂的太阳公公俯瞰着大千世界，哪儿也找不出比这更太平的景象了。
 
 过了一阵，一只肥母鸡溜达到牛栏的栅栏跟前，往下面那根横栏上一跳，蹲了好一阵子。跟着她拿定主意要瞧瞧外头是什么光景，跳下来，朝那垛旧木板走去。就在这一刻，事情一下子全来了。旧木板垛后头那个红点儿猛地活了。快若闪电的一蹿，那只肥母鸡的脖子已经被咬住，快得她连叫都没来得及叫一声。同一瞬间，大树顶上那个黑点儿也活了，乌鸦布莱基飞到谷仓顶上，扯开嗓子尖叫。熟知布莱基的家伙都知道，他这会儿喊的是“狐狸！狐狸！狐狸！”——尽管听上去就是“呱！呱！呱！”
 
@@ -5908,7 +5905,7 @@ Presently Reddy very carefully crept back to a place where he could see what was
 
 欢喜的可不止鲍泽和布朗农夫家的男孩两个。狐狸雷迪一直愁得够呛。想得出的花招他全使过了，鲍泽就是甩不脱，他刚才几乎已经认命，打算一路跑回那老远的老牧场去了。那就意味着，藏在空树墩里的那只肥母鸡，只好不要了。
 
-鲍泽一短吠一叫唤，雷迪立刻就知道出了事。出了什么事，他想像不出。他坐下来等着听。跟着他听见了布朗农夫家的男孩的声音。那声音雷迪认得，他咧嘴笑了——他满有把握，鲍泽这一追算是到头了。他咧嘴笑，因为这下他有指望回去取那只肥母鸡了。不过这一笑里头，也不全是欢喜，因为雷迪知道，鲍泽这就回家去了。
+鲍泽一短吠一叫唤，雷迪立刻就知道出了事。出了什么事，他想象不出。他坐下来等着听。跟着他听见了布朗农夫家的男孩的声音。那声音雷迪认得，他咧嘴笑了——他满有把握，鲍泽这一追算是到头了。他咧嘴笑，因为这下他有指望回去取那只肥母鸡了。不过这一笑里头，也不全是欢喜，因为雷迪知道，鲍泽这就回家去了。
 
 过了不大一会儿，雷迪加倍小心地蹭回一个能望见那头动静的地方。他望着布朗农夫家的男孩动身回老路、回雪橇那边去，鲍泽围着他蹦啊、绕啊，活像一只傻乎乎的小狗崽。他等到拿稳鲍泽不会再折回来，就一转身，顺着来路飞快地朝那个空树墩小跑而去——肥母鸡就是扔在那空心里的。雷迪的心思，满满的都是美事，因为他如今拿准了，那顿美餐跑不了了。
 
@@ -6109,35 +6106,35 @@ For several days they had had very little indeed to eat, and they were so hungry
 "Pooh!" exclaimed Reddy. "What of it? It's easy enough to fool him."
 "You think so, do you?" snapped Granny. "I never yet saw a young Fox who didn't think he knew all there is to know, and you're just like the rest. When you've lived as long as I have, you will have learned not to be quite so sure of your own opinions. I grant you that when there is no snow on the ground, any Fox with a reasonable amount of Fox sense in his head can fool Bowser, but with snow everywhere it is a very different matter. If Bowser once takes it into his head to follow your trail these days, you will have to be smarter than I think you are to fool him. The only way you will be able to get away from him will be by going into a hole in the ground, and when you do that you will have given away a secret that will mean we will never have any peace at all. We will never know when Farmer Brown's boy will take it into his head to smoke us out. I've seen it done. No, sir, we are not going to try for one of those hens in the daytime unless we are starving."
 ===Chinese===
-"没用，"第二次试过之后，他们往家走的时候，狐狸奶奶说，"别指望夜里能抓到那些母鸡。要是真想抓，就只能在大白天动手。这办得到，因为我以前干过，可我不太乐意这么办。我们很可能会被看见，那就意味着猎犬鲍泽要来追捕咱们了。"
-"哼！"雷迪叫道，"那有什么？骗过他还不容易。"
-"你真这么想？"狐狸奶奶厉声说，"我从来没见过哪只小狐狸不觉得自己什么都懂，你跟他们一模一样。等你活到我这个岁数，就会明白不能对自己的看法太自信了。我承认，地上没雪的时候，脑袋里有点狐狸常识的狐狸都能骗过鲍泽；可到处是雪，就完全是另一回事了。这些日子，鲍泽要是打定主意追踪你的踪迹，想骗过他，你就得比我想的还要聪明才行。你唯一的脱身办法，就是钻进地洞里；可你一旦那么做，就等于泄了密，咱们就再也别想有安生日子了。谁知道布朗农夫家的男孩什么时候会想起来用烟熏咱们呢。我亲眼见过那种事。听着，先生，除非饿得快死了，咱们才不会在大白天去打那些母鸡的主意呢。"
+“没用，”第二次试过之后，他们往家走的时候，狐狸奶奶说，“别指望夜里能抓到那些母鸡。要是真想抓，就只能在大白天动手。这办得到，因为我以前干过，可我不太乐意这么办。我们很可能会被看见，那就意味着猎犬鲍泽要来追捕咱们了。”
+“哼！”雷迪叫道，“那有什么？骗过他还不容易。”
+“你真这么想？”狐狸奶奶厉声说，“我从来没见过哪只小狐狸不觉得自己什么都懂，你跟他们一模一样。等你活到我这个岁数，就会明白不能对自己的看法太自信了。我承认，地上没雪的时候，脑袋里有点狐狸常识的狐狸都能骗过鲍泽；可到处是雪，就完全是另一回事了。这些日子，鲍泽要是打定主意追踪你的踪迹，想骗过他，你就得比我想的还要聪明才行。你唯一的脱身办法，就是钻进地洞里；可你一旦那么做，就等于泄了密，咱们就再也别想有安生日子了。谁知道布朗农夫家的男孩什么时候会想起来用烟熏咱们呢。我亲眼见过那种事。听着，先生，除非饿得快死了，咱们才不会在大白天去打那些母鸡的主意呢。”
 ===Original===
 "I'm starving now," whined Reddy.
 "No such thing!" Granny snapped. "I've been without food longer than this many a time. Have you been over to the Big River lately?"
 "No," replied Reddy. "What's the use? It's frozen over. There isn't anything there."
 "Perhaps not," replied Granny, "but I learned a long time ago that it is a poor plan to overlook any chance. There is a place in the Big River which never freezes because the water runs too swiftly to freeze, and I've found more than one meal washed ashore there. You go over there now while I see what I can find in the Green Forest. If neither of us finds anything, it will be time enough to think about Farmer Brown's hens tomorrow."
 ===Chinese===
-"我现在就快饿死了。"雷迪呜呜地叫。
-"才没有呢！"狐狸奶奶顶了回去，"我好多次断食的时间都比这长。你最近去过大河边吗？"
-"没有，"雷迪回答，"去干什么？河全冻上了，那儿什么都没有。"
-"也许是没有，"狐狸奶奶答道，"不过我很早就懂得，放过任何机会都是下策。大河上有个地方从来不结冰，因为水流太急，冻不住。我在那儿可不止一次找到过冲上岸的美餐。你现在就去那儿，我去绿森林看看能找到什么。要是咱俩都一无所获，明天再去想布朗农夫家的母鸡也不迟。"
+“我现在就快饿死了。”雷迪呜呜地叫。
+“才没有呢！”狐狸奶奶顶了回去，“我好多次断食的时间都比这长。你最近去过大河边吗？”
+“没有，”雷迪回答，“去干什么？河全冻上了，那儿什么都没有。”
+“也许是没有，”狐狸奶奶答道，“不过我很早就懂得，放过任何机会都是下策。大河上有个地方从来不结冰，因为水流太急，冻不住。我在那儿可不止一次找到过冲上岸的美餐。你现在就去那儿，我去绿森林看看能找到什么。要是咱俩都一无所获，明天再去想布朗农夫家的母鸡也不迟。”
 ===Original===
 Much against his will Reddy obeyed. "It isn't the least bit of use," he grumbled, as he trotted towards the Big River. "There won't be anything there. It is just a waste of time."
 Late that afternoon he came hurrying back, and Granny knew by the way that he cocked his ears and carried his tail that he had news of some kind. "Well, what is it?" she demanded.
 "I found a dead fish that had been washed ashore," replied Reddy. "It wasn't big enough for two, so I ate it."
 ===Chinese===
-雷迪满心不情愿，可还是照办了。"去也白去，"他一路小跑奔向大河，嘴里嘟囔着，"那儿什么都不会有，纯粹是浪费时间。"
-那天傍晚，他急匆匆地跑了回来。一看他竖起耳朵、翘着尾巴的那副样子，狐狸奶奶就知道他准带来了什么消息。"喂，什么事？"她问。
-"我发现了一条冲上岸的死鱼，"雷迪回答，"不够两个人吃，所以我就吃了。"
+雷迪满心不情愿，可还是照办了。“去也白去，”他一路小跑奔向大河，嘴里嘟囔着，“那儿什么都不会有，纯粹是浪费时间。”
+那天傍晚，他急匆匆地跑了回来。一看他竖起耳朵、翘着尾巴的那副样子，狐狸奶奶就知道他准带来了什么消息。“喂，什么事？”她问。
+“我发现了一条冲上岸的死鱼，”雷迪回答，“不够两个人吃，所以我就吃了。”
 ===Original===
 "Anything else?" asked Granny.
 "No-o," replied Reddy slowly; "that is, nothing that will do us any good. Quacker the Wild Duck was swimming about out in the open water, but though I watched and watched he never once came ashore."
 "Ha!" exclaimed Granny. "That is good news. I think we'll go Duck hunting."
 ===Chinese===
-"还有别的吗？"狐狸奶奶问。
-"没——有，"雷迪慢吞吞地说，"就是说，没有对咱们有用的。野鸭嘎克在不冻的水面上游来游去，可我盯了又盯，他就是一次也不上岸。"
-"哈！"狐狸奶奶叫了起来，"这是个好消息。我看，咱们去打野鸭吧。"
+“还有别的吗？”狐狸奶奶问。
+“没——有，”雷迪慢吞吞地说，“就是说，没有对咱们有用的。野鸭嘎克在不冻的水面上游来游去，可我盯了又盯，他就是一次也不上岸。”
+“哈！”狐狸奶奶叫了起来，“这是个好消息。我看，咱们去打野鸭吧。”
 
 ## II Granny and Reddy Fox Go Hunting / 狐狸奶奶和狐狸雷迪去打猎
 
@@ -6155,16 +6152,16 @@ Granny led the way and Reddy meekly followed her. To tell the truth, Reddy hadn'
 >
 > 狐狸奶奶
 
-那天早上，快乐、圆滚滚、亮晶晶的太阳先生刚刚顺着蓝莹莹的天空开始他每天的攀登，就瞥见两个身影在白雪覆盖的绿草地上小跑着，一前一后。他们跑得那么有把握，就好像早就打定了主意要去哪儿。他们确实打定了主意。你知道的，他们是狐狸奶奶和狐狸雷迪，正奔向大河上那处水流太急、冻不住的地方。前一天，雷迪发现野鸭嘎克正在那儿游来游去，这会儿他们就是去捉他的。
+那天早上，快乐、圆滚滚、亮晶晶的太阳公公刚刚顺着蓝莹莹的天空开始他每天的攀登，就瞥见两个身影在白雪覆盖的绿草地上小跑着，一前一后。他们跑得那么有把握，就好像早就打定了主意要去哪儿。他们确实打定了主意。你知道的，他们是狐狸奶奶和狐狸雷迪，正奔向大河上那处水流太急、冻不住的地方。前一天，雷迪发现野鸭嘎克正在那儿游来游去，这会儿他们就是去捉他的。
 狐狸奶奶在前面带路，雷迪乖乖地跟在后面。说实话，雷迪压根儿不信他们有机会捉到嘎克，因为嘎克一直待在水里，他们够不着他，他就跟他们相隔千里一样安全。雷迪之所以愿意跟奶奶出来，只是盼着能像前一天那样，在岸上找到一条冲上来的死鱼。
 ===Original===
 "Granny certainly is growing foolish in her old age," thought Reddy, as he trotted along behind her. "I told her that Quacker never once came ashore all the time I watched yesterday. I don't believe he ever comes ashore, and if she knows anything at all she ought to know that she can't catch him out there in the water. Granny used to be smart enough when she was young, I guess, but she certainly is losing her mind now. It's a pity, a great pity. I can just imagine how Quacker will laugh at her. I have to laugh myself."
 He did laugh, but you may be sure he took great pains that Granny should not see him laughing. Whenever she looked around he was as sober as could be. In fact, he appeared to be quite as eager as if he felt sure they would catch Quacker. Now old Granny Fox is very wise in the ways of the Great World, and if Reddy could have known what was going on in her mind as she led the way to the Big River, he might not have felt quite so sure of his own smartness. Granny was doing some quiet laughing herself.
 "He thinks I'm old and foolish and don't know what I'm about, the young scamp!" thought she. "He thinks he has learned all there is to learn. It isn't the least use in the world to try to tell him anything. When young folks feel the way he does, it is a waste of time to talk to them. He has got to be shown. There is nothing like experience to take the conceit out of these youngsters."
 ===Chinese===
-"奶奶上了年纪，真是越来越糊涂了，"雷迪跟在她后面小跑，心里想，"我昨天告诉过她，我盯着的那阵子，嘎克一次也没上岸。我看他压根儿就不上岸。她要是明白点儿事理，就该知道根本没法在水里捉住他。奶奶年轻的时候想必挺聪明，可现在她准是老糊涂了。真可惜，太可惜了。我都想得到嘎克会怎么笑话她。我自己都想笑。"
+“奶奶上了年纪，真是越来越糊涂了，”雷迪跟在她后面小跑，心里想，“我昨天告诉过她，我盯着的那阵子，嘎克一次也没上岸。我看他压根儿就不上岸。她要是明白点儿事理，就该知道根本没法在水里捉住他。奶奶年轻的时候想必挺聪明，可现在她准是老糊涂了。真可惜，太可惜了。我都想得到嘎克会怎么笑话她。我自己都想笑。”
 他真的笑了，不过你放心，他千小心万小心，绝不让奶奶看见他笑。每当奶奶回过头来，他都板着脸，一本正经。其实呢，他还装出一副热心的样子，就好像满心相信他们准能捉住嘎克。老狐狸奶奶对大千世界的种种门道可精着呢，要是雷迪能知道她去大河的路上心里在转什么念头，他大概就不会那么自信自己的聪明了。奶奶自己也在暗暗地笑呢。
-"这小坏蛋，还当我老了、糊涂了，不知道自己在干什么呢！"她心里想，"他以为自己什么都学会了。跟他说什么都是白费口舌。年轻人一旦像他这样想，跟他们讲道理就是浪费时间。非得做给他看不可。要除掉这些小家伙的骄傲，没有比亲身经历更管用的了。"
+“这小坏蛋，还当我老了、糊涂了，不知道自己在干什么呢！”她心里想，“他以为自己什么都学会了。跟他说什么都是白费口舌。年轻人一旦像他这样想，跟他们讲道理就是浪费时间。非得做给他看不可。要除掉这些小家伙的骄傲，没有比亲身经历更管用的了。”
 ===Original===
 Now conceit is the feeling that you know more than anyone else. Perhaps you do. Then again, perhaps you don't. So sometimes it is best not to be too sure of your own opinion. Reddy was sure. He trotted along behind old Granny Fox and planned smart things to say to her when she found that there wasn't a chance to catch Quacker the Duck. I am afraid, very much afraid, that Reddy was planning to be saucy. People who think themselves smart are quite apt to be saucy.
 Presently they came to the bank of the Big River. Old Granny Fox told Reddy to sit still while she crept up behind some bushes where she could peek out over the Big River. He grinned as he watched her. He was still grinning when she tiptoed back. He expected to see her face long with disappointment. Instead she looked very much pleased.
@@ -6175,7 +6172,7 @@ Presently they came to the bank of the Big River. Old Granny Fox told Reddy to s
 "Quacker is there," said she, "and I think he will make us a very good dinner. Creep up behind those bushes and see for yourself, then come back here and tell me what you think we'd better do to get him."
 So Reddy stole up behind the bushes, and this time it was Granny who grinned as she watched. As he crept along, Reddy wondered if it could be that for once Quacker had come ashore. Granny seemed so sure they could catch him that this must be the case. But when he peeped through the hushes, there was Quacker way out in the middle of the open water just where he had been the day before.
 ===Chinese===
-"嘎克在那儿，"她说，"我看他能给咱们当一顿很不错的饭。你爬到那丛灌木后面亲眼瞧瞧，然后回到这儿来，告诉我，你觉得咱们怎样才能捉住他。"
+“嘎克在那儿，”她说，“我看他能给咱们当一顿很不错的饭。你爬到那丛灌木后面亲眼瞧瞧，然后回到这儿来，告诉我，你觉得咱们怎样才能捉住他。”
 于是雷迪悄悄爬到灌木后面，这一回，咧着嘴看的是奶奶了。雷迪一边爬一边纳闷：难道嘎克破天荒上了岸？奶奶看起来那么有把握，一定是这样。可他从灌木缝里一望，嘎克还在不冻的水面正当中，跟前一天待的地方一模一样。
 
 ## III Reddy Is Sure Granny Has Lost Her Senses / 雷迪认定奶奶疯了
@@ -6194,7 +6191,7 @@ He crept back carefully so as not to be seen by Quacker, and when he had reached
 >
 > 狐狸奶奶
 
-"跟我料想的一模一样，"狐狸雷迪从大河岸边的灌木缝里张望着，看见嘎克在水流太急、冻不住的水面上游来游去，嘴里咕哝道，"要捉住他，就像要我跳过月亮一样没门儿。我就这么跟奶奶说。"
+“跟我料想的一模一样，”狐狸雷迪从大河岸边的灌木缝里张望着，看见嘎克在水流太急、冻不住的水面上游来游去，嘴里咕哝道，“要捉住他，就像要我跳过月亮一样没门儿。我就这么跟奶奶说。”
 他小心翼翼地爬了回来，免得被嘎克看见。到了奶奶等他的地方，他脸上一副十分无礼的神气。
 ===Original===
 "Well," said Granny Fox, "what shall we do to catch him?"
@@ -6202,10 +6199,10 @@ He crept back carefully so as not to be seen by Quacker, and when he had reached
 "You mean that you think he can't be caught?" said she quietly.
 "I don't think anything about it; I know he can't!" snapped Reddy. "Not by us, anyway," he added.
 ===Chinese===
-"怎么样，"狐狸奶奶问，"咱们怎样才能捉住他呢？"
-"去学会像鱼一样游泳，像鸟一样飞呗。"雷迪回答，那腔调实在放肆，狐狸奶奶好不容易才忍住没扇他耳光。
-"你是说，你认为捉不到他？"她平静地问。
-"我根本不用想；我知道捉不到！"雷迪抢白道，"起码咱们俩捉不到。"他又补了一句。
+“怎么样，”狐狸奶奶问，“咱们怎样才能捉住他呢？”
+“去学会像鱼一样游泳，像鸟一样飞呗。”雷迪回答，那腔调实在放肆，狐狸奶奶好不容易才忍住没扇他耳光。
+“你是说，你认为捉不到他？”她平静地问。
+“我根本不用想；我知道捉不到！”雷迪抢白道，“起码咱们俩捉不到。”他又补了一句。
 ===Original===
 "I suppose you wouldn't even try?" retorted Granny.
 "I'm old enough to know when I'm wasting my time," replied Reddy with a toss of his head.
@@ -6213,11 +6210,11 @@ He crept back carefully so as not to be seen by Quacker, and when he had reached
 "No-o. I didn't say that," protested Reddy, looking very uncomfortable.
 "But you think it," declared Granny. "Now look here, Mr. Smarty, you do just as I tell you. You creep back there where you can watch Quacker and all that happens, and mind that you keep out of his sight. Now go."
 ===Chinese===
-"照这么说，你连试都不肯试一下喽？"奶奶反问。
-"我已经大到知道什么时候是在浪费工夫了。"雷迪把头一扬。
-"换句话说，你认为我是一只昏了头的老傻狐狸。"奶奶尖刻地说。
-"不——不是。我没那么说。"雷迪辩解道，样子很不自在。
-"可你就是这么想的。"奶奶一口咬定。"听着，小机灵鬼，我叫你怎么做你就怎么做。你爬回那儿，盯着嘎克和那边发生的一切，记住，千万别让他瞧见你。去吧。"
+“照这么说，你连试都不肯试一下喽？”奶奶反问。
+“我已经大到知道什么时候是在浪费工夫了。”雷迪把头一扬。
+“换句话说，你认为我是一只昏了头的老傻狐狸。”奶奶尖刻地说。
+“不——不是。我没那么说。”雷迪辩解道，样子很不自在。
+“可你就是这么想的。”奶奶一口咬定。“听着，小机灵鬼，我叫你怎么做你就怎么做。你爬回那儿，盯着嘎克和那边发生的一切，记住，千万别让他瞧见你。去吧。”
 ===Original===
 Reddy went. There was nothing else to do. He didn't dare disobey. Granny watched until Reddy had readied his hiding-place. Then what do you think she did? Why, she walked right out on the little beach just below Reddy and in plain sight of Quacker! Yes, sir, that is what she did!
 Then began such a queer performance that it is no wonder that Reddy was sure Granny had lost her senses. She rolled over and over. She chased her tail round and round until it made Reddy dizzy to watch her. She jumped up in the air. She raced back and forth. She played with a bit of stick. And all the time she didn't pay the least attention to Quacker the Duck.
@@ -6234,7 +6231,7 @@ Over and over rolled Granny, and around and around she chased her tail. The snow
 Reddy crouched lower than ever, and instead of watching Granny he watched Quacker the Duck.
 ===Chinese===
 奶奶滚了一个又一个滚儿，追着自己的尾巴转了一圈又一圈。雪沫子扬起一片。她自始至终一声不吭。雷迪正拿不定主意——是走开躲她一阵，等她清醒过来，还是上去拦住她——就在这时，他碰巧朝嘎克待的那片不冻的水面望了一眼。嘎克正拼命挺直身子坐着。实际上，他支起翅膀帮自己稳稳坐在尾巴上，好看清老狐狸奶奶到底在干什么。
-"真的没错，"雷迪咕哝道，"我看那家伙比刚才游近了！"
+“真的没错，”雷迪咕哝道，“我看那家伙比刚才游近了！”
 雷迪把身子伏得更低了，这一回他不看奶奶，改看野鸭嘎克了。
 
 ## IV Quacker the Duck Grows Curious / 野鸭嘎克起了好奇心
@@ -6246,7 +6243,7 @@ Reddy crouched lower than ever, and instead of watching Granny he watched Quacke
 
 Old Granny Fox never said a truer thing than that. It is curious, very curious, how sometimes curiosity will get the best of even the wisest and most sensible of people. Even Old Granny Fox herself has been known to be led into trouble by it. We expect it of Peter Rabbit, but Peter isn't a bit more curious than some others of whom we do not expect it.
 ===Chinese===
-> 世界上最好奇的东西，就是好奇心。
+> 世上最古怪的事，莫过于好奇心。
 >
 > 狐狸奶奶
 
@@ -6255,7 +6252,7 @@ Old Granny Fox never said a truer thing than that. It is curious, very curious, 
 Now Quacker the Wild Duck is the last one in the world you would expect to be led into trouble by curiosity. Quacker had spent the summer in the Far North with Honker the Goose. In fact, he had been born there. He had started for the far away Southland at the same time Honker had, but when he reached the Big River he had found plenty to eat and had decided to stay until he had to move on. The Big River had frozen over everywhere except in this one place where the water was too swift to freeze, and there Quacker had remained. You see, he was a good diver and on the bottom of the river he found plenty to eat. No one could get at him out there, unless it were Roughleg the Hawk, and if Roughleg did happen along, all he had to do was to dive and come up far away to laugh and make fun of Roughleg. The water couldn't get through his oily feathers, and so he didn't mind how cold it was.
 Now in his home in the Far North there were so many dangers that Quacker had early learned to be always on the watch and to take the best of care of himself. On his way down to the Big River he had been hunted by men with terrible guns, and he had learned all about them. In fact, he felt quite able to keep out of harm's way. He rather prided himself that there was no one smart enough to catch him. I suspect he thought he knew all there was to know. In this respect he was a good deal like Reddy Fox himself. That was because he was young. It is the way with young Ducks and Foxes and with some other youngsters I know.
 ===Chinese===
-说起野鸭嘎克，那可是世上最不可能被好奇心引进麻烦里的一个了。嘎克跟着大雁汉克在遥远的北方过了夏天。实际上，他就是在那儿出生的。他和汉克同时动身去遥远的南方，可一到大河，他发现吃的东西多得很，就决定留下来，住到不得不走的时候。大河到处都封了冻，只有这一个地方水流太急、冻不住，嘎克就一直待在那儿。你知道的，他潜水潜得好，河底有的是吃的。在外面，谁也拿他没办法，除非是老鹰拉夫莱格；要是拉夫莱格真碰巧飞来，嘎克只消一个猛子扎下去，再从老远的地方冒出来，笑呵呵地取笑拉夫莱格就是了。河水透不进他油光光的羽毛，所以天多冷他也不在乎。
+说起野鸭嘎克，那可是世上最不可能被好奇心引进麻烦里的一个了。嘎克跟着大雁汉克在遥远的北方过了夏天。实际上，他就是在那儿出生的。他和汉克同时动身去遥远的南方，可一到大河，他发现吃的东西多得很，就决定留下来，住到不得不走的时候。大河到处都封了冻，只有这一个地方水流太急、冻不住，嘎克就一直待在那儿。你知道的，他潜水潜得好，河底有的是吃的。在外面，谁也拿他没办法，除非是毛脚鵟粗腿；要是粗腿真碰巧飞来，嘎克只消一个猛子扎下去，再从老远的地方冒出来，笑呵呵地取笑粗腿就是了。河水透不进他油光光的羽毛，所以天多冷他也不在乎。
 要知道，在遥远的北方的家里，危险实在太多，嘎克早早地就学会了时刻提防，把自己照顾得好好的。南下大河的路上，他曾被端着可怕猎枪的猎人追捕过，把那些枪的厉害摸得一清二楚。说真的，他觉得自己完全躲得开危险。他还挺得意，觉得没有人聪明得能捉住他。我猜，他八成认为自己什么都懂。在这一点上，他跟狐狸雷迪还挺像。那是因为他年轻。小鸭子、小狐狸是这样，我认识的另外一些小家伙也是这样。
 ===Original===
 When Quacker first saw Granny Fox on the little beach, he flirted his absurd little tail and smiled as he thought how she must wish she could catch him. But so far as he could see, Granny didn't once look at him.
@@ -6263,7 +6260,7 @@ When Quacker first saw Granny Fox on the little beach, he flirted his absurd lit
 Over and over she rolled. Around and around she spun. She turned somersaults. She lay on her back and kicked her heels in the air. Never in his life had he known anyone to act like that. There must be something the matter with her.
 ===Chinese===
 嘎克头一回看见小沙滩上的狐狸奶奶时，神气活现地拍了拍他那条可笑的小尾巴，心想她一定巴不得捉住自己，忍不住笑了。可在他看来，奶奶一眼都没朝他这边看。
-"她根本不知道我在外面呢。"嘎克想。忽然，他猛地挺直身子，使足了劲儿看。那只狐狸到底是怎么啦？她的举动，就像突然疯了似的。
+“她根本不知道我在外面呢。”嘎克想。忽然，他猛地挺直身子，使足了劲儿看。那只狐狸到底是怎么啦？她的举动，就像突然疯了似的。
 她滚了一个又一个滚儿，转了一圈又一圈，翻跟头，仰面朝天蹬着两条腿。他活这么大，从没见过谁有这种举动。她一定是出了什么毛病。
 ===Original===
 Quacker began to get excited. He couldn't keep his eyes off Old Granny Fox. He began to swim nearer. He wanted to see better. He quite forgot she was a Fox. She moved so fast that she was just a queer red spot on the beach. Whatever she was doing was very curious and very exciting. He swam nearer and nearer. The excitement was catching. He began to swim in circles himself. All the time he drew nearer and nearer to the shore. He didn't have the least bit of fear. He was just curious. He wanted to see better.
@@ -6274,7 +6271,7 @@ All the time Granny was cutting up her antics, she was watching Quacker, though 
 ===Original===
 "In a minute more I'll have him," thought Granny, and whirled faster than ever. And just then something happened.
 ===Chinese===
-"再过一会儿，他就是我的了。"奶奶想着，转得比先前更快了。就在这时，出事了。
+“再过一会儿，他就是我的了。”奶奶想着，转得比先前更快了。就在这时，出事了。
 
 ## V Reddy Fox Is Afraid to Go Home / 狐狸雷迪不敢回家
 
@@ -6301,12 +6298,12 @@ Of course, Granny didn't know what had frightened Quacker, not at first, anyway.
 "I'll teach that young scamp a lesson he won't soon forget when I get home," she muttered, as she watched him. Then she went back to the edge of the Big River and there she found a dead fish which had been washed ashore. It was a very good fish, and when she had eaten it Granny felt better.
 ===Chinese===
 当然，奶奶并不知道是什么吓跑了嘎克，起码起先不知道。可她心里已经有了数。她转过身，朝雷迪藏身的地方望上去，看不见他。接着，她一个箭步蹿上岸顶。雷迪不在那儿，只有远处白雪覆盖的绿草地上，一个小红点越来越小。雷迪逃走了。这下她明白了。起先，奶奶气坏了。你知道，饿着肚子，眼看着一顿美餐就要到手了却化成了空，那滋味多难受。
-"等我到家，非好好教训教训那小坏蛋不可，叫他这辈子都忘不了。"她望着雷迪的背影咕哝道。然后她回到大河边，在那儿找到了一条冲上岸的死鱼。那条鱼很不错，吃完以后，奶奶觉得好受多了。
+“等我到家，非好好教训教训那小坏蛋不可，叫他这辈子都忘不了。”她望着雷迪的背影咕哝道。然后她回到大河边，在那儿找到了一条冲上岸的死鱼。那条鱼很不错，吃完以后，奶奶觉得好受多了。
 ===Original===
 "Anyway," thought she, "I have taught him a new trick and one he isn't likely to forget. He knows now that Granny still knows a few tricks that he doesn't, and next time he won't feel so sure he knows it all. I guess it was worth while even if I didn't catch Quacker. My, but he would have tasted good!" Granny smacked her lips and started for home.
 But Reddy, with a guilty conscience, was afraid to go home. And so, miserable and hungry, he hunted through the Green Forest all the long night and wished and wished that he had heeded what old Granny Fox had told him.
 ===Chinese===
-"不管怎么说，"她心想，"我教会了他一个新把戏，一个他忘不了的把戏。这下他知道了，奶奶肚子里还有些他不会的招数，下回他就不会那么自信自己什么都懂了。我看，就算没捉住嘎克，也还是值得的。哎呀，嘎克那味道该有多美啊！"奶奶咂了咂嘴，动身回家。
+“不管怎么说，”她心想，“我教会了他一个新把戏，一个他忘不了的把戏。这下他知道了，奶奶肚子里还有些他不会的招数，下回他就不会那么自信自己什么都懂了。我看，就算没捉住嘎克，也还是值得的。哎呀，嘎克那味道该有多美啊！”奶奶咂了咂嘴，动身回家。
 可雷迪做贼心虚，不敢回家。于是，他又难受又饿，在绿森林里游荡了整整一夜，一遍又一遍地巴望自己当初听了老狐狸奶奶的话就好了。
 
 ## VI Old Granny Fox Is Caught Napping / 老狐狸奶奶打盹儿时被逮个正着
@@ -6326,8 +6323,8 @@ Of course this means that Old Granny Fox is so smart, so clever, so keenly on th
 > 狐狸奶奶
 
 绿森林和绿草地的小家伙们中间流传着一句话，大致是这样说的：
-> "要想逮住打盹儿的老狐狸奶奶，
-> 你就得把眼睛睁得溜圆。"
+> “要想逮住打盹儿的老狐狸奶奶，
+> 你就得把眼睛睁得溜圆。”
 当然，这话的意思是：老狐狸奶奶太精明、太机灵、时时刻刻都警惕着，能骗过她或者赶在她前头的家伙，非得特别聪明不可。狐狸雷迪聪明，非常聪明。可雷迪远不如老狐狸奶奶聪明。你知道，他活的日子远没有奶奶长，所以奶奶脑袋里存着的许多见识，雷迪知道得很少很少。
 ===Original===
 But once in a while even the smartest people are caught napping. Yes, sir, that does happen. They will be careless sometimes. It was just so with Old Granny Fox. With all her smartness and cleverness and wisdom she grew careless, and all the smartness and cleverness and wisdom in the world is useless if the possessor becomes careless.
@@ -6348,7 +6345,7 @@ He had been tramping through the Green Forest late in the afternoon and just by 
 ===Chinese===
 碰巧有一天，地上刚落了新雪，她又这么干了。当然，她的脚每落一下，雪地上就留下一个印子。她蜷着身子晒太阳的地方，也留下了她身子的印子。这些印子清清楚楚，谁都看得见，布朗农夫家的男孩就看见了。
 那天傍晚，他在绿森林里徒步，碰巧撞见了奶奶的脚印。他纯属好玩，就顺着脚印走，走到了那座晒太阳的小圆丘。奶奶早就离开了，可她当然没法把身子的印子也带走。印子还留在雪地上，布朗农夫家的男孩一眼就看出它是怎么回事。他咧嘴笑了。要是狐狸奶奶看见那个笑，准会浑身不自在。你知道，他知道自己找到了奶奶常来打盹儿晒太阳的地方。
-"哦，"他说，"狐狸老太太，原来你把鲍泽跑得快断腿以后，就在这儿歇脚啊。我看，过不了哪一天，我们就给你一个惊喜。是啊，真的，我们会给你一个惊喜的。你骗了我们那么多次，这回该轮到我们了。"
+“哦，”他说，“狐狸老太太，原来你把鲍泽跑得快断腿以后，就在这儿歇脚啊。我看，过不了哪一天，我们就给你一个惊喜。是啊，真的，我们会给你一个惊喜的。你骗了我们那么多次，这回该轮到我们了。”
 ===Original===
 The next day Farmer Brown's boy shouldered his terrible gun and sent Bowser the Hound to hunt for the trail of Old Granny Fox. It wasn't long before Bowser's great voice told all the Great World that he had found Granny's tracks. Farmer Brown's boy grinned just as he had the day before. Then with his terrible gun he went over to the Green Forest and hid under some pine boughs right on the edge of that sunny knoll.
 He waited patiently a long, long time. He heard Bowser's great voice growing more and more excited as he followed Old Granny Fox. By and by Bowser stopped baying and began to yelp impatiently. Farmer Brown's boy knew exactly what that meant. It meant that Granny had played one of her smart tricks and Bowser had lost her trail.
@@ -6377,7 +6374,7 @@ Old Granny Fox was dreaming. Yes, sir, she was dreaming. There she lay, curled u
 >
 > 狐狸奶奶
 
-老狐狸奶奶在做梦。没错，先生，她正在做梦。她蜷着身子，躺在绿森林边上那座晒着太阳的小圆丘上，睡得正香，做着梦。那实在是个非常惬意、非常舒服的好地方。你知道，快乐、圆滚滚、亮晶晶的太阳先生从蓝莹莹的天空中，把最暖的阳光正好洒在那儿。老狐狸奶奶累了的时候，常常溜到那儿打个短盹儿、晒晒太阳，连冬天也不例外。她满心以为谁也不知道这个地方。这是她的秘密之一。
+老狐狸奶奶在做梦。没错，先生，她正在做梦。她蜷着身子，躺在绿森林边上那座晒着太阳的小圆丘上，睡得正香，做着梦。那实在是个非常惬意、非常舒服的好地方。你知道，快乐、圆滚滚、亮晶晶的太阳公公从蓝莹莹的天空中，把最暖的阳光正好洒在那儿。老狐狸奶奶累了的时候，常常溜到那儿打个短盹儿、晒晒太阳，连冬天也不例外。她满心以为谁也不知道这个地方。这是她的秘密之一。
 ===Original===
 This morning Old Granny Fox was very tired, unusually so. In the first place she had been out hunting all night. Then, before she could reach home, Bowser the Hound had found her tracks and started to follow them. Of course, it wouldn't have done to go home then. It wouldn't have done at all. Bowser would have followed her straight there and so found out where she lived. So she had led Bowser far away across the Green Meadows and through the Green Forest and finally played one of her smart tricks which had so mixed her tracks that Bowser could no longer follow them. While he had sniffed and snuffed and snuffed and sniffed with that wonderful nose of his, trying to find out where she had gone, Old Granny Fox had trotted straight to the sunny knoll and there curled up to rest. Right away she fell asleep.
 Now Old Granny Fox, like most of the other little people of the Green Forest and the Green Meadows, sleeps with her ears wide open. Her eyes may be closed, but not her ears. Those are always on guard, even when she is asleep, and at the least sound open fly her eyes, and she is ready to run. If it were not for the way her sharp ears keep guard, she wouldn't dare take naps in the open right in broad daylight. If you ever want to catch a Fox asleep, you mustn't make the teeniest, weeniest noise. Just remember that.
@@ -6395,7 +6392,7 @@ Bowser kept getting nearer and nearer and nearer, all in the dream, you know, un
 "Oh! Oh!" cried Granny and waked herself up. Her eyes flew open. Then she gave a great sigh of relief as she realized that her terrible fright was only a bad dream and that she was curled up right on the dear, familiar, old, sunny knoll and not running for her life at all.
 ===Chinese===
 鲍泽越来越近，越来越近，越来越近——你知道，这都在梦里——他那洪亮的嗓门听起来就像贴着她的脚后跟。她累极了，觉得一步也跑不动了。这个梦非常非常逼真。你知道，梦有时候确实逼真得很。老狐狸奶奶的这个噩梦就是这样。她仿佛能感觉到猎犬鲍泽的鼻息，仿佛他那血盆大口马上就要合拢，把她咬住，活活抖散架。
-"哎呀！哎呀！"奶奶叫出了声，把自己叫醒了。她的眼睛唰地睁开。随后她长长地舒了一口气，因为她明白过来，那可怕的惊吓不过是一场噩梦，她还蜷在这亲切、熟悉的、晒着太阳的老圆丘上，根本没在逃命。
+“哎呀！哎呀！”奶奶叫出了声，把自己叫醒了。她的眼睛唰地睁开。随后她长长地舒了一口气，因为她明白过来，那可怕的惊吓不过是一场噩梦，她还蜷在这亲切、熟悉的、晒着太阳的老圆丘上，根本没在逃命。
 ===Original===
 Old Granny Fox smiled to think what a fright she had had and then—well, she didn't know whether she was really awake or still dreaming! No, sir, she didn't. For a full minute she couldn't be sure whether what she saw was real or part of that dreadful dream. You see, she was staring into the face of Farmer Brown's boy and the muzzle of his dreadful gun!
 For just a few seconds she didn't move. She couldn't. She was too frightened to move. Then she knew what she saw was real and not a dream at all. There wasn't the least bit of doubt about it. That was Farmer Brown's boy, and that was his dreadful gun! All in a flash she knew that Farmer Brown's boy must have been hiding behind those pine boughs.
@@ -6420,30 +6417,30 @@ Poor Old Granny Fox! She had thought that she had been in tight places before, b
 >
 > 狐狸奶奶
 
-可怜的老狐狸奶奶！她原以为自己从前也进过绝境，可从来没有，从来没有进过像这样走投无路的绝境。布朗农夫家的男孩就站在那儿，顺着可怕猎枪的枪管直直地瞄着她，距离那么近，那么非常近！跑是没有半点用的，奶奶知道。那支可怕的猎枪会"砰"的一声，她的命就完了。
+可怜的老狐狸奶奶！她原以为自己从前也进过绝境，可从来没有，从来没有进过像这样走投无路的绝境。布朗农夫家的男孩就站在那儿，顺着可怕猎枪的枪管直直地瞄着她，距离那么近，那么近！跑是没有半点用的，奶奶知道。那支可怕的猎枪会“砰”的一声，她的命就完了。
 ===Original===
 For a few seconds she stared at Farmer Brown's boy, too frightened to move or even think. Then she began to wonder why that dreadful gun didn't go off. What was Farmer Brown's boy waiting for? She got to her feet. She was sure that the first step would be her last, yet she couldn't stay there.
 How could Farmer Brown's boy do such a dreadful thing? Somehow, his freckled face didn't look cruel. He was even beginning to grin. That must be because he had caught her napping and knew that this time she couldn't possibly get away from him as she had so many times before. "Oh!" sobbed Old Granny Fox under her breath.
 And right at that very instant Farmer Brown's boy did something. What do you think it was? No, he didn't shoot her. He didn't fire his dreadful gun. What do you think he did do? Why, he threw a snowball at Old Granny Fox and shouted "Boo!" That is what he did and all he did, except to laugh as Granny gave a great leap and then made those black legs of hers fly as never before.
 ===Chinese===
 起初几秒钟，她直勾勾地盯着布朗农夫家的男孩，吓得动也动不得，连想也不能想。随后她开始纳闷：那支可怕的猎枪怎么还不响？布朗农夫家的男孩在等什么？她站了起来。她确信迈出第一步就是最后一步，可她又不能待在那儿不动。
-布朗农夫家的男孩怎么能干这么可怕的事呢？说也奇怪，他那张长满雀斑的脸看上去并不凶，甚至还咧开嘴笑了起来。这一定是因为他逮住了打盹儿的她，知道这一回她再也不能像从前许多次那样从他手里溜掉了。"哦！"老狐狸奶奶压着嗓子呜咽。
-恰恰就在这个时候，布朗农夫家的男孩做了一件事。你猜是什么？不，他没有开枪打她。他没有放那支可怕的猎枪。你猜他干了什么？嗐，他朝老狐狸奶奶扔了一个雪团，还大喝一声："呔！"他做的就是这个，也只做了这个——此外就是放声大笑，因为奶奶一蹦老高，随后那两条黑腿抖擞得比任何时候都欢。
+布朗农夫家的男孩怎么能干这么可怕的事呢？说也奇怪，他那张长满雀斑的脸看上去并不凶，甚至还咧开嘴笑了起来。这一定是因为他逮住了打盹儿的她，知道这一回她再也不能像从前许多次那样从他手里溜掉了。“哦！”老狐狸奶奶压着嗓子呜咽。
+恰恰就在这个时候，布朗农夫家的男孩做了一件事。你猜是什么？不，他没有开枪打她。他没有放那支可怕的猎枪。你猜他干了什么？嗐，他朝老狐狸奶奶扔了一个雪团，还大喝一声：“呔！”他做的就是这个，也只做了这个——此外就是放声大笑，因为奶奶一蹦老高，随后那两条黑腿抖擞得比任何时候都欢。
 ===Original===
 Every instant Granny expected to hear that dreadful gun, and it seemed as if her heart would burst with fright as she ran, thinking each jump would be the last one. But the dreadful gun didn't bang, and after a little, when she felt she was safe, she turned to look back over her shoulder. Farmer Brown's boy was standing right where she had last seen him, and he was laughing harder than ever. Yes, sir, he was laughing, and though Old Granny Fox didn't think so at the time, his laugh was good to hear, for it was good-natured and merry and all that an honest laugh should be.
 "Go it, Granny! Go it!" shouted Farmer Brown's boy. "And the next time you are tempted to steal my chickens, just remember that I caught you napping and let you off when I might have shot you. Just remember that and leave my chickens alone."
 Now it happened that Tommy Tit the Chickadee had seen all that had happened, and he fairly bubbled over with joy. "Dee, dee, dee, Chickadee! It is just as I have always said—Farmer Brown's boy isn't bad. He'd be friends with everyone if everyone would let him," he cried.
 ===Chinese===
 奶奶随时都等着听见那支可怕的猎枪响，跑的时候吓得心都快炸了，只觉得每一跳都是最后一跳。可那支可怕的猎枪一直没响。过了一阵，她觉得安全了，才回过头去看。布朗农夫家的男孩就站在她最后一次看见他的地方，笑得比刚才还欢。没错，先生，他在笑。虽然老狐狸奶奶当时不这么想，可他的笑声其实很好听，因为那笑声善良、快活，是一个坦荡的笑声该有的样子。
-"跑吧，老太太！快跑吧！"布朗农夫家的男孩喊道，"下回再想偷我的鸡，就想想我逮住了打盹儿的你，本来能开枪，却放了你。记住喽，别再打我的鸡的主意。"
-碰巧，山雀汤米·蒂特把这一切全看在了眼里，他高兴得心花怒放。"嘀，嘀，嘀，山雀！跟我一向说的一模一样——布朗农夫家的男孩不坏。只要大家肯，他愿意跟每一个做朋友呢。"他嚷道。
+“跑吧，老太太！快跑吧！”布朗农夫家的男孩喊道，“下回再想偷我的鸡，就想想我逮住了打盹儿的你，本来能开枪，却放了你。记住喽，别再打我的鸡的主意。”
+碰巧，山雀汤米·蒂特把这一切全看在了眼里，他高兴得心花怒放。“嘀，嘀，嘀，山雀！跟我一向说的一模一样——布朗农夫家的男孩不坏。只要大家肯，他愿意跟每一个家伙做朋友呢。”他嚷道。
 ===Original===
 "Maybe, maybe," grumbled Sammy Jay, who also had seen all that had happened. "But he's altogether too smart for me to trust. Oh, my! oh, my! What news this will be to tell! Old Granny Fox will never hear the end of it. If ever again she boasts of how smart she is, all we will have to do will be to remind her of the time Farmer Brown's boy caught her napping. Ho! ho! ho! I must hurry along and find my cousin, Blacky the Crow. This will tickle him half to death."
 As for Old Granny Fox, she feared Farmer Brown's boy more than ever, not because of what he had done to her but because of what he had not done. You see, nothing could make her believe that he wanted to be her friend. She thought he had let her get away just to show her that he was smarter than she. Instead of thankfulness, hate and fear filled Granny's heart. You know—
 > People who themselves do ill
 > For others seldom have good will.
 ===Chinese===
-"也许吧，也许吧，"松鸦萨米咕哝着，他也把这一切看在了眼里，"可他精明得厉害，我信不过他。哎呀！哎呀！这可是个大新闻！老狐狸奶奶这回可没完没了了。她要是再吹嘘自己多聪明，咱们只消提提布朗农夫家的男孩逮住打盹儿的她那回，就够了。嗬！嗬！嗬！我得赶紧去找我的表兄乌鸦布莱基。这事儿准能乐死他。"
+“也许吧，也许吧，”松鸦萨米咕哝着，他也把这一切看在了眼里，“可他精明得厉害，我信不过他。哎呀！哎呀！这可是个大新闻！老狐狸奶奶这回可没完没了了。她要是再吹嘘自己多聪明，咱们只消提提布朗农夫家的男孩逮住打盹儿的她那回，就够了。嗬！嗬！嗬！我得赶紧去找我的表兄乌鸦布莱基。这事儿准能乐死他。”
 至于老狐狸奶奶，她比从前更怕布朗农夫家的男孩了，倒不是因为他对她做了什么，而是因为他没做什么。你知道，怎么也没法让她相信，他想跟她做朋友。她认定他放自己走，只是为了显摆他比她聪明。奶奶心里没有感激，只有恨和怕。要知道——
 > 干惯了坏事的家伙，
 > 对别人很少怀好意。
@@ -6476,11 +6473,11 @@ Presently Sammy spied Reddy Fox trotting along the Lone Little Path. Reddy was f
 > But live by myself quite apart!"
 Reddy looked up angrily. He couldn't see Sammy Jay, but he knew Sammy's voice. There is no mistaking that. Everybody knows the voice of Sammy Jay. Of course it was foolish, very foolish of Reddy to be angry, and still more foolish to show that he was angry. Had he stopped a minute to think, he would have known that Sammy was saying such a mean, provoking thing just to make him angry, and that the angrier he became the better pleased Sammy Jay would be. But like a great many people, Reddy allowed his temper to get the better of his common sense.
 ===Chinese===
-不一会儿，萨米瞧见狐狸雷迪正顺着孤零零的小路小跑。雷迪成天吹嘘狐狸奶奶多么聪明，吹得人人都听腻了。一看见雷迪顺着孤零零的小路跑来，萨米笑得比什么时候都欢。他躲进一棵枝叶茂密的铁杉树里，等雷迪经过，扯着嗓子喊道：
-> "要是我也有个傻老太太，
+不一会儿，萨米瞧见狐狸雷迪正顺着僻静的小路小跑。雷迪成天吹嘘狐狸奶奶多么聪明，吹得人人都听腻了。一看见雷迪顺着僻静的小路跑来，萨米笑得比什么时候都欢。他躲进一棵枝叶茂密的铁杉树里，等雷迪经过，扯着嗓子喊道：
+> “要是我也有个傻老太太，
 > 像某些自作聪明的家伙那样，
 > 我才不会到处把她夸，
-> 宁可躲开大伙儿独自过！"
+> 宁可躲开大伙儿独自过！”
 雷迪气冲冲地抬起头。他看不见松鸦萨米，可他听得出萨米的声音。那是错不了的，谁都认得松鸦萨米的嗓门。当然啦，雷迪生气是愚蠢的，非常愚蠢，把怒气露出来就更愚蠢。他要是肯停一停想一想，就会明白：萨米说这种刻薄气人的话，就是要惹他发火；他越生气，松鸦萨米越开心。可雷迪跟许多许多人一样，让脾气压过了自己的常识。
 ===Original===
 "Who says Granny Fox is stupid?" he snarled.
@@ -6489,11 +6486,11 @@ Reddy looked up angrily. He couldn't see Sammy Jay, but he knew Sammy's voice. T
 "She isn't smart enough to fool Farmer Brown's boy," taunted Sammy.
 "What's that? Who says so? Has anything happened to Granny Fox?" Reddy forgot his anger in a sudden great fear. Could Granny have been shot by Farmer Brown's boy?
 ===Chinese===
-"谁说狐狸奶奶蠢？"他龇着牙问。
-"我说的，"松鸦萨米干脆利落，"我就说她蠢。"
-"她比整个绿森林、整个绿草地上谁都聪明。她比整个大千世界里谁都聪明。"雷迪吹嘘道，而且他自己真信。
-"她可不够聪明，骗不过布朗农夫家的男孩。"萨米逗他。
-"什么？谁说的？狐狸奶奶出事了？"雷迪突然害怕起来，把火气忘到了脑后。难道奶奶被布朗农夫家的男孩打中了？
+“谁说狐狸奶奶蠢？”他龇着牙问。
+“我说的，”松鸦萨米干脆利落，“我就说她蠢。”
+“她比整个绿森林、整个绿草地上谁都聪明。她比整个大千世界里谁都聪明。”雷迪吹嘘道，而且他自己真信。
+“她可不够聪明，骗不过布朗农夫家的男孩。”萨米逗他。
+“什么？谁说的？狐狸奶奶出事了？”雷迪突然害怕起来，把火气忘到了脑后。难道奶奶被布朗农夫家的男孩打中了？
 ===Original===
 "Nothing much, only Farmer Brown's boy caught her napping in broad daylight," replied Sammy, and chuckled so that Reddy heard him.
 "I don't believe it!" snapped Reddy. "I don't believe a word of it! Nobody ever yet caught Old Granny Fox napping, and nobody ever will."
@@ -6502,19 +6499,19 @@ Reddy looked up angrily. He couldn't see Sammy Jay, but he knew Sammy's voice. T
 "Go ask Tommy Tit the Chickadee if it isn't true. He saw him too," interrupted Sammy Jay.
 "Dee, dee, dee, Chickadee! It's so, and Farmer Brown's boy only threw a snowball at her and let her run away without shooting at her," declared a new voice. There sat Tommy Tit himself.
 ===Chinese===
-"没什么大事，只不过布朗农夫家的男孩在大白天逮住了打盹儿的她。"萨米回答，咯咯的笑声让雷迪都听见了。
-"我不信！"雷迪抢白道，"我一个字也不信！从来没有谁逮住过打盹儿的老狐狸奶奶，往后也永远不会有！"
-"你信不信随你；反正事情是真的，我亲眼看见的。"松鸦萨米回敬。
-"你——你——你——"狐狸雷迪结结巴巴。
-"不信去问山雀汤米·蒂特，看他说是真是假。他也看见了。"松鸦萨米打断他。
-"嘀，嘀，嘀，山雀！是真的，布朗农夫家的男孩只朝她扔了个雪团，一枪没放，就放她跑了。"一个新来的声音说。汤米·蒂特亲自驾到。
+“没什么大事，只不过布朗农夫家的男孩在大白天逮住了打盹儿的她。”萨米回答，咯咯的笑声让雷迪都听见了。
+“我不信！”雷迪抢白道，“我一个字也不信！从来没有谁逮住过打盹儿的老狐狸奶奶，往后也永远不会有！”
+“你信不信随你；反正事情是真的，我亲眼看见的。”松鸦萨米回敬。
+“你——你——你——”狐狸雷迪结结巴巴。
+“不信去问山雀汤米·蒂特，看他说是真是假。他也看见了。”松鸦萨米打断他。
+“嘀，嘀，嘀，山雀！是真的，布朗农夫家的男孩只朝她扔了个雪团，一枪没放，就放她跑了。”一个新来的声音说。汤米·蒂特亲自驾到。
 ===Original===
 Reddy didn't know what to think or say. He just couldn't believe it, yet he had never known Tommy Tit to tell an untruth. Sammy Jay alone he wouldn't have believed. Then Tommy Tit and Sammy Jay told Reddy all about what they had seen, how Farmer Brown's boy had surprised Old Granny Fox and then allowed her to go unharmed. Reddy had to believe it. If Tommy Tit said it was so, it must be so. Reddy Fox started off to hunt up Old Granny Fox and ask her about it. But a sudden thought popped into his red head, and he changed his mind.
 "I won't say a thing about it until some time when Granny scolds me for being careless," muttered Reddy, with a sly grin. "Then I'll see what she has to say. I guess she won't scold me so much after this."
 Reddy grinned more than ever, which wasn't a bit nice of him. Instead of being sorry that Old Granny Fox had had such a fright, he was planning how he would get even with her when she should scold him for his own carelessness.
 ===Chinese===
 雷迪不知道该想什么、说什么。他就是没法相信，可他从没见汤米·蒂特说过假话。要是只有松鸦萨米一个人说，他才不信呢。接着，汤米·蒂特和松鸦萨米把看见的一切原原本本讲给雷迪听：布朗农夫家的男孩怎样乘老狐狸奶奶不备，后来又怎样毫发无损地放她走了。雷迪不能不信。汤米·蒂特说是真的，那就一定是真的。狐狸雷迪动身去找老狐狸奶奶，想当面问问。可一个念头突然蹦进他那红脑袋瓜，他又改变了主意。
-"这话我先不说破，等哪天奶奶嫌我粗心、数落我的时候再说。"雷迪狡猾地咧嘴一笑，咕哝道，"到时候我倒要看看她怎么说。经过这回，我猜她就不敢那么数落我啦。"
+“这话我先不说破，等哪天奶奶嫌我粗心、数落我的时候再说。”雷迪狡猾地咧嘴一笑，咕哝道，“到时候我倒要看看她怎么说。经过这回，我猜她就不敢那么数落我啦。”
 雷迪笑得更欢了，这可不太地道。老狐狸奶奶受了那么大一场惊吓，他不但不替她难受，反而盘算着：等奶奶为他自己的粗心数落他时，他该怎么扳回一局。
 
 ## X Reddy Fox Is Impudent / 狐狸雷迪放肆无礼
@@ -6540,7 +6537,7 @@ But as he grew bigger and bigger, until he was quite as big as Granny herself, h
 "If only I could catch Granny doing something foolish or careless," he would say to himself. But he never could, and he had begun to think that he never would. But now at last Granny, clever Old Granny Fox, had been careless! She had allowed Farmer Brown's boy to catch her napping! Reddy did wish he had been there to see it himself. But anyway, he had been told about it, and he made up his mind that the next time Granny said anything sharp to him about his carelessness he would have something to say back. Yes, sir, Reddy Fox was deliberately planning to answer back, which, as you know, is always disrespectful to one's elders.
 ===Chinese===
 可随着他越长越大，长得跟奶奶一般大了，他就忘了自己欠奶奶的情。他越来越自命不凡，觉得自己简直什么都懂了。于是，有时候他干了蠢事或者粗心的事，奶奶数落他，说他这么大、这么大了，该懂事了，他就板起脸生闷气，嘟嘟囔囔地走开。不过，他还从来不敢明目张胆地对奶奶无礼，这当然也是应该的。
-"要是我能逮住奶奶干傻事、粗心的把柄就好了。"他常常这样自言自语。可他从来没能逮住过，都开始觉得自己永远不会逮住了。可如今，奶奶——聪明的老狐狸奶奶——终于大意了一回！她竟然让布朗农夫家的男孩逮住了打盹儿的自己！雷迪真恨不得当时在场，亲眼看看。不过不管怎样，这事他听说了，他打定了主意：下回奶奶再为他的粗心说半句重话，他就有的说了。没错，先生，狐狸雷迪存心要顶嘴了。你知道，对长辈顶嘴，从来都是不敬。
+“要是我能逮住奶奶干傻事、粗心的把柄就好了。”他常常这样自言自语。可他从来没能逮住过，都开始觉得自己永远不会逮住了。可如今，奶奶——聪明的老狐狸奶奶——终于大意了一回！她竟然让布朗农夫家的男孩逮住了打盹儿的自己！雷迪真恨不得当时在场，亲眼看看。不过不管怎样，这事他听说了，他打定了主意：下回奶奶再为他的粗心说半句重话，他就有的说了。没错，先生，狐狸雷迪存心要顶嘴了。你知道，对长辈顶嘴，从来都是不敬。
 ===Original===
 At last the chance came. Reddy did a thing no truly wise Fox ever will do. He went two nights in succession to the same henhouse, and the second time he barely escaped being shot. Old Granny Fox found out about it. How she found out Reddy doesn't know to this day, but find out she did, and she gave him such a scolding as even her sharp tongue had seldom given him.
 "You are the stupidest Fox I ever heard of," scolded Granny.
@@ -6549,10 +6546,10 @@ At last the chance came. Reddy did a thing no truly wise Fox ever will do. He we
 "I said I'm no more stupid than you are, and what is more, I hope I'm not so stupid. I know better than to take a nap in broad daylight right under the very nose of Farmer Brown's boy." Reddy grinned in the most impudent way as he said this.
 ===Chinese===
 机会终于来了。雷迪干了一件真正聪明的狐狸绝不会干的事：他一连两个晚上去了同一个鸡舍，第二回差一点儿挨枪子儿。老狐狸奶奶发现了。她是怎么发现的，雷迪到今天也不知道，可她就是发现了，把雷迪狠狠数落了一顿，那张利嘴难得这样厉害过。
-"你是我听说过的最蠢的狐狸。"奶奶数落道。
-"我不比你蠢！"雷迪回嘴，那副无礼的样子简直没边儿了。
-"你说什么？"奶奶追问，"你刚才说什么？"
-"我说我不比你蠢，而且，但愿我不像你那么蠢。我可不至于在大白天、在布朗农夫家的男孩的眼皮子底下打盹儿。"雷迪说着，无礼地咧嘴直笑。
+“你是我听说过的最蠢的狐狸。”奶奶数落道。
+“我不比你蠢！”雷迪回嘴，那副无礼的样子简直没边儿了。
+“你说什么？”奶奶追问，“你刚才说什么？”
+“我说我不比你蠢，而且，但愿我不像你那么蠢。我可不至于在大白天、在布朗农夫家的男孩的眼皮子底下打盹儿。”雷迪说着，无礼地咧嘴直笑。
 ===Original===
 Granny's eyes snapped. Then things happened. Reddy was cuffed this way and cuffed that way and cuffed the other way until it seemed to him that the air was full of black paws, every one of which landed on his head or face with a sting that made him whimper and put his tail between his legs, and finally howl.
 "There!" cried Granny, when at last she had to stop because she was quite out of breath. "Perhaps that will teach you to be respectful to your elders. I was careless and stupid, and I am perfectly ready to admit it, because it has taught me a lesson. Wisdom often is gained through mistakes, but never when one is not willing to admit the mistakes. No Fox lives long who makes the same mistake twice. And those who are impudent to their elders come to no good end. I've got a fat goose hidden away for dinner, but you will get none of it."
@@ -6560,9 +6557,9 @@ Granny's eyes snapped. Then things happened. Reddy was cuffed this way and cuffe
 "You ought to wish that you hadn't been impudent," whispered a small voice down inside him.
 ===Chinese===
 奶奶的眼睛冒了火。跟着，事情就来了。雷迪被这只爪子拍一下，那只爪子拍一下，四面八方地挨拍，直觉得满空中全是黑爪子，每一只都啪地落在他的脑袋上、脸上，火辣辣地疼，疼得他呜呜直叫，夹起尾巴，最后嚎了起来。
-"好了！"奶奶终于停了手——她不得不停，因为她喘不上气了——"这样你也许就学会尊敬长辈了。我是粗心，是蠢，这一点我完全承认，因为这给了我一个教训。智慧常常是从错误里得来的，可要是不肯认错，就一点儿也得不到。同一个错犯两回的狐狸，活不长。对长辈放肆无礼的，绝没有好下场。我藏了一只肥鹅当晚饭，可你一口也别想吃着。"
-"我——我巴不得从没听说过奶奶犯错这回事。"雷迪呜呜地自言自语，空着肚子爬上床去。
-"你该巴望的是自己没放肆。"他心底有个小小的声音悄悄说。
+“好了！”奶奶终于停了手——她不得不停，因为她喘不上气了——“这样你也许就学会尊敬长辈了。我是粗心，是蠢，这一点我完全承认，因为这给了我一个教训。智慧常常是从错误里得来的，可要是不肯认错，就一点儿也得不到。同一个错犯两回的狐狸，活不长。对长辈放肆无礼的，绝没有好下场。我藏了一只肥鹅当晚饭，可你一口也别想吃着。”
+“我——我巴不得从没听说过奶奶犯错这回事。”雷迪呜呜地自言自语，空着肚子爬上床去。
+“你该巴望的是自己没放肆。”他心底有个小小的声音悄悄说。
 
 ## XI After the Storm / 暴风雪过后
 
@@ -6589,7 +6586,7 @@ You see, they were starving. Yes, sir, they were starving. You and I would be ve
 It was late in the afternoon of the second day when rough Brother North Wind decided that he had shown his strength and fierceness long enough, and rumbling and grumbling retired from the Green Meadows and the Green Forest, blowing the snow clouds away with him. For just a little while before it was time for him to go to bed behind the Purple Hills, jolly, round, red Mr. Sun smiled down on the white land, and never was his smile more welcome. Out from their shelters hurried all the little prisoners, for they must make the most of the short time before the coming of the cold night.
 ===Chinese===
 你知道，他们正在挨饿。没错，先生，正在挨饿。你我要是整整两天没饭吃，也会饿得很、很饿，可只要待得暖和舒服，还不会有真正的伤害。对小小的野生动物朋友，特别是那些长羽毛的小家伙来说，就完全是另一回事了。你知道，他们天性活泼好动，得常常填饱肚子，才能给小小的身子供足热量和力气。所以一旦断了粮，要不了多久，他们不是饿死，就是冻死。每一场漫长严酷的冬季暴风雪，都会这样夺去许许多多小小的生命。
-到了第二天傍晚，粗暴的北风兄弟觉得自己的威风和厉害耍得够久了，便轰隆轰隆、嘟嘟囔囔地退出了绿草地和绿森林，还把雪云一起刮跑了。趁上床歇进紫山后面之前还有一小会儿，快乐、圆滚滚、红彤彤的太阳先生朝白茫茫的大地微笑，他的微笑从来没有这么受欢迎过。小囚徒们纷纷从藏身的地方涌了出来，因为寒夜来临之前的时间不多，他们必须抓紧。
+到了第二天傍晚，粗暴的北风兄弟觉得自己的威风和厉害耍得够久了，便轰隆轰隆、嘟嘟囔囔地退出了绿草地和绿森林，还把雪云一起刮跑了。趁上床歇进紫山后面之前还有一小会儿，快乐、圆滚滚、红彤彤的太阳公公朝白茫茫的大地微笑，他的微笑从来没有这么受欢迎过。小囚徒们纷纷从藏身的地方涌了出来，因为寒夜来临之前的时间不多，他们必须抓紧。
 ===Original===
 Little Tommy Tit the Chickadee was so weak that he could hardly fly, and he shook with chills. He made straight for the apple-tree where Farmer Brown's boy always keeps a piece of suet tied to a branch for Tommy and his friends. Drummer the Woodpecker was there before him. Now it is one of the laws of politeness among the feathered folk that when one is eating from a piece of suet a newcomer shall await his turn.
 "Dee, dee, dee!" said Tommy Tit faintly but cheerfully, for he couldn't be other than cheery if he tried. "Dee, dee, dee! That looks good to me."
@@ -6599,10 +6596,10 @@ Little Tommy Tit the Chickadee was so weak that he could hardly fly, and he shoo
 Yank Yank was promptly invited to join them and did so after apologizing for seeming so greedy.
 ===Chinese===
 小小的山雀汤米·蒂特虚弱得几乎飞不动了，冻得直打哆嗦。他径直奔向那棵苹果树，布朗农夫家的男孩总在那儿的树枝上拴着一块板油，给汤米和他的朋友们吃。啄木鸟鼓手已经先到了。要知道，长羽毛的家族里有一条礼貌的规矩：别人正吃着板油，后来的就得排队等着。
-"嘀，嘀，嘀！"汤米·蒂特有气无力却高高兴兴地说，因为他想不高兴也难。"嘀，嘀，嘀！那东西看着真叫人馋。"
-"是挺香。"鼓手一边贪婪地啄着板油，一边含含糊糊地说，"来吧，汤米·蒂特。别等我，我一时半会儿吃不完。我快饿死了，你八成也是。"
-"我就是快饿死了。"汤米承认，一边飞到鼓手身边。"你没让我等着，太谢谢你了。"
-"别客气。"鼓手满嘴都是板油，"这会儿可讲究不起礼貌。五子雀扬克扬克来了。我看也有他的地方。"
+“嘀，嘀，嘀！”汤米·蒂特有气无力却高高兴兴地说，因为他想不高兴也难。“嘀，嘀，嘀！那东西看着真叫人馋。”
+“是挺香。”鼓手一边贪婪地啄着板油，一边含含糊糊地说，“来吧，汤米·蒂特。别等我，我一时半会儿吃不完。我快饿死了，你八成也是。”
+“我就是快饿死了。”汤米承认，一边飞到鼓手身边。“你没让我等着，太谢谢你了。”
+“别客气。”鼓手满嘴都是板油，“这会儿可讲究不起礼貌。五子雀扬克扬克来了。我看也有他的地方。”
 大家马上请扬克扬克入伙，他先为自己显得那么贪吃道了歉，才加入了进来。
 ===Original===
 "If I couldn't get my stomach full before night, I certainly should freeze to death before morning," said he. "What a blessing it is to have all this good food waiting for us. If I had to hunt for my usual food on the trees, I certainly should have to give up and die. It took all my strength to get over here. My, I feel like a new bird already! Here comes Sammy Jay. I wonder if he will try to drive us away as he usually does."
@@ -6611,11 +6608,11 @@ Sammy did nothing of the kind. He was very meek and most polite. "Can you make r
 "Worst I ever knew," mumbled Sammy. "I wonder if I ever will be warm again."
 Until their stomachs were full, not another word was said. Meanwhile Chatterer the Red Squirrel had discovered that the storm was over. As he floundered through the snow to another apple-tree he saw Tommy Tit and his friends, and in his heart he rejoiced that they had found food waiting for them. His own troubles were at an end, for in the tree he was headed for was a store of corn.
 ===Chinese===
-"要是天黑前填不饱肚子，早上之前我准得冻死。"他说，"有这么些好食物等着咱们，真是天大的福气。要是还得去树上找平日的吃食，我非放弃等死不可。赶到这儿，用光了我全身的力气。哎呀，我已经觉得像只新鸟啦！松鸦萨米来了。他会不会照老规矩赶咱们走呢？"
-萨米压根儿没那么干。他非常温顺，客气得很。"能不能给个快饿死的家伙腾个地方，让他吃一口？"他问，"不是走投无路，我也开不了这个口——没吃的，我可熬不过今晚了。"
-"嘀，嘀，嘀！永远多一个都有地方。"汤米·蒂特回答，挤了挤，给萨米腾出位置。"那场暴风雪真吓人，是不是？"
-"我见过最凶的一场。"萨米嘟哝着，"不知道还能不能再暖和起来。"
-肚子填饱之前，谁也没有再说一句话。这时候，红松鼠喋喋也发现暴风雪停了。他深一脚浅一脚地蹚着雪，往另一棵苹果树去，看见了汤米·蒂特和他的朋友们，心里真替他们高兴：他们找到了等着自己的吃食。他自己的难处也到头了，因为他要去的那棵树上存着玉米。
+“要是天黑前填不饱肚子，早上之前我准得冻死。”他说，“有这么些好食物等着咱们，真是天大的福气。要是还得去树上找平日的吃食，我非放弃等死不可。赶到这儿，用光了我全身的力气。哎呀，我已经觉得像只新鸟啦！松鸦萨米来了。他会不会照老规矩赶咱们走呢？”
+萨米压根儿没那么干。他非常温顺，客气得很。“能不能给个快饿死的家伙腾个地方，让他吃一口？”他问，“不是走投无路，我也开不了这个口——没吃的，我可熬不过今晚了。”
+“嘀，嘀，嘀！永远多一个都有地方。”汤米·蒂特回答，挤了挤，给萨米腾出位置。“那场暴风雪真吓人，是不是？”
+“我见过最凶的一场。”萨米嘟哝着，“不知道还能不能再暖和起来。”
+肚子填饱之前，谁也没有再说一句话。这时候，红松鼠查特也发现暴风雪停了。他深一脚浅一脚地蹚着雪，往另一棵苹果树去，看见了汤米·蒂特和他的朋友们，心里真替他们高兴：他们找到了等着自己的吃食。他自己的难处也到头了，因为他要去的那棵树上存着玉米。
 
 ## XII Granny and Reddy Fox Hunt in Vain / 狐狸奶奶和狐狸雷迪白白忙一场
 
@@ -6632,19 +6629,19 @@ Tommy Tit and Drummer the Woodpecker and Yank Yank the Nuthatch and Sammy Jay an
 >
 > 狐狸奶奶
 
-大暴风雪一停就出门活动的小家伙，可不止汤米·蒂特、啄木鸟鼓手、五子雀扬克扬克、松鸦萨米和红松鼠喋喋几个。哦，哪能呢！真的不止！凡是没冬眠睡过整个冬天、手头又没有存粮的，全都出来了。可不是谁都像汤米·蒂特和他的朋友们那样走运，能找到一顿好饭。
+大暴风雪一停就出门活动的小家伙，可不止汤米·蒂特、啄木鸟鼓手、五子雀扬克扬克、松鸦萨米和红松鼠查特几个。哦，哪能呢！真的不止！凡是没冬眠睡过整个冬天、手头又没有存粮的，全都出来了。可不是谁都像汤米·蒂特和他的朋友们那样走运，能找到一顿好饭。
 ===Original===
 Peter Rabbit and Mrs. Peter came out of the hole in the heart of the dear Old Briar-patch, where they had managed to keep comfortably warm, and at once began to fill their stomachs with bark from young trees and tender tips of twigs. It was very coarse food, but it would take away that empty feeling. Mrs. Grouse burst out of the snow and hurried to get a meal before dark. She had no time to be particular, and so she ate spruce buds. They were very bitter and not much to her liking, but she was too hungry, and night was too near for her to be fussy. She was thankful to have that much.
 Granny Fox and Reddy were out too. They didn't need to hurry because, as you know, they could hunt all night, but they were so hungry that they just had to be looking for something to eat. They knew, of course, that everybody else would be out, and they hoped that some of these little people would be so weak that they could easily be caught. That seems like a dreadful hope, doesn't it? But one of the first laws of Old Mother Nature is self-preservation. That means to save your own life first. So perhaps Granny and Reddy are not to be blamed for hoping that some of their neighbors might be caught easily because of the great storm. They were very hungry indeed, and they could not eat bark like Peter Rabbit, or buds like Mrs. Grouse, or seeds like Whitefoot the Woodmouse. Their teeth and stomachs are not made for such food.
 ===Chinese===
 彼得兔和彼得太太从亲爱的老荆棘丛中心的洞里钻了出来——他们在那儿总算还保住了暖和——马上开始往肚子里填小树的树皮和嫩枝的梢尖。那是非常粗糙的吃食，可好歹能把那股空荡荡的感觉压下去。松鸡太太从雪里扑棱着钻出来，赶在天黑前急急忙忙找吃的。她没工夫挑拣，就吃了云杉的芽苞。芽苞苦得很，她并不爱吃，可她饿得厉害，黑夜又来得太近，容不得她讲究。能有这么一口，她就谢天谢地了。
-狐狸奶奶和雷迪也出来了。他们用不着着急，因为你知道，他们可以打一整夜的猎，可他们饿得不行，非得找点吃的不可。当然，他们知道别的家伙全都会出来，就盼着其中有些小家伙虚弱得容易下手。这盼望听着够狠心的，是不是？可自我保全是大自然老妈妈最早定下的法则之一，意思是先保住自己的命。这么说来，奶奶和雷迪盼着有邻居因为大风暴而容易落网，也许怪不得他们。他们实在饿得慌，又不能像彼得兔那样啃树皮，不能像松鸡太太那样吃芽苞，也不能像林鼠白足那样嗑草籽。他们的牙齿和肚子天生就不是为这种食物长的。
+狐狸奶奶和雷迪也出来了。他们用不着着急，因为你知道，他们可以打一整夜的猎，可他们饿得不行，非得找点吃的不可。当然，他们知道别的家伙全都会出来，就盼着其中有些小家伙虚弱得容易下手。这盼望听着够狠心的，是不是？可自我保全是大自然老妈妈最早定下的法则之一，意思是先保住自己的命。这么说来，奶奶和雷迪盼着有邻居因为大风暴而容易落网，也许怪不得他们。他们实在饿得慌，又不能像彼得兔那样啃树皮，不能像松鸡太太那样吃芽苞，也不能像林鼠白脚丫那样嗑草籽。他们的牙齿和肚子天生就不是为这种食物长的。
 ===Original===
 It was hard going for Granny and Reddy Fox. The snow was soft and deep in many places, and they had to keep pretty close to those places where rough Brother North Wind had blown away enough of the snow to make walking fairly easy. They soon found that their hope that they would find some of their neighbors too weak to escape was quite in vain. When jolly, round, red Mr. Sun dropped clown behind the Purple Hills to go to bed, their stomachs were quite as empty as when they had started out.
 "We'll go down to the Old Briar-patch. I don't believe it will be of much use, but you never can tell until you try. Peter Rabbit may take it into his silly head to come outside," said Granny, leading the way.
 ===Chinese===
-对狐狸奶奶和雷迪来说，赶路可真不容易。好多地方的雪又松又深，他们只好紧挨着那些被粗暴的北风兄弟刮薄了雪、走起来还算省力的地界。他们很快就发现，指望找到虚弱得跑不掉的邻居，纯属白日做梦。等快乐、圆滚滚、红彤彤的太阳先生落进紫山后面去睡觉的时候，他们的肚子跟出门时一样空。
-"咱们去老荆棘丛那儿。我看不会有什么用，可不试一试，谁也说不准。没准儿彼得兔那个傻脑袋一热，就出来了呢。"奶奶说着，在前面带路。
+对狐狸奶奶和雷迪来说，赶路可真不容易。好多地方的雪又松又深，他们只好紧挨着那些被粗暴的北风兄弟刮薄了雪、走起来还算省力的地界。他们很快就发现，指望找到虚弱得跑不掉的邻居，纯属白日做梦。等快乐、圆滚滚、红彤彤的太阳公公落进紫山后面去睡觉的时候，他们的肚子跟出门时一样空。
+“咱们去老荆棘丛那儿。我看不会有什么用，可不试一试，谁也说不准。没准儿彼得兔那个傻脑袋一热，就出来了呢。”奶奶说着，在前面带路。
 ===Original===
 When they reached the dear Old Briar-patch they found that Peter was not outside. In fact, peering between the brambles and bushes, they could see his little brown form bobbing about as he hunted for tender bark. He had already made little paths along which he could hop easily. Peter saw them almost as soon as they saw him.
 "Hard times these," said Peter pleasantly. "I hope your stomachs are not as empty as mine." He pulled a strip of bark from a young tree and began to chew it. This was more than Reddy could stand. To see Peter eating while his own stomach was just one great big ache from emptiness was too much.
@@ -6652,9 +6649,9 @@ When they reached the dear Old Briar-patch they found that Peter was not outside
 Peter stopped chewing and sat up. "Come right along, Reddy. Come right along if you want to, but I would advise you to save your skin and your coat," said he.
 ===Chinese===
 到了亲爱的老荆棘丛，他们发现彼得没在外面。实际上，透过荆棘和灌木丛往里张望，能看见他小小的棕色身影一蹦一蹦地找嫩树皮。他已经踩出了几条小道，沿着小道，他能轻轻松松地蹦。彼得几乎在他们看见他的同时就看见他们了。
-"这年月可真难熬。"彼得客客气气地说，"但愿你们的肚子没跟我的一样空。"他从一棵小树上扯下一条树皮，嚼了起来。这可把雷迪臊坏了。自己的肚子正空得生疼，却看着彼得吃东西，这实在受不了。
-"我要进去捉住他，或者把他撵出来让你捉，就算把皮袄撕成碎片片！"雷迪龇着牙吼。
-彼得停了嚼，坐直了身子。"尽管来吧，雷迪。想来就来，不过我劝你保住你的皮，还有你的皮袄。"他说。
+“这年月可真难熬。”彼得客客气气地说，“但愿你们的肚子没跟我的一样空。”他从一棵小树上扯下一条树皮，嚼了起来。这可叫雷迪再也忍不下去了。自己的肚子正空得生疼，却看着彼得吃东西，这实在受不了。
+“我要进去捉住他，或者把他撵出来让你捉，就算把皮袄撕成碎片片！”雷迪龇着牙吼。
+彼得停了嚼，坐直了身子。“尽管来吧，雷迪。想来就来，不过我劝你保住你的皮，还有你的皮袄。”他说。
 ===Original===
 Reddy's only reply was a snarl as he pushed his way under the brambles. He yelped as they tore his coat and scratched his face, but he kept on. Now Peter's paths were very cunningly made. He had cut them through the very thickest of the briars just big enough for himself and Mrs. Peter to hop along comfortably. But Reddy is so much bigger that he had to force his way through and in places crawl flat on his stomach, which was very slow work, to say nothing of the painful scratches from the briars. It was no trouble at all for Peter to keep out of his way, and before long Reddy gave up. Without a word Granny Fox led the way to the Green Forest. They would try to find where Mrs. Grouse was sleeping under the snow. But though they hunted all night, they failed to find her, for she wisely had gone to bed in a spruce-tree.
 ===Chinese===
@@ -6669,8 +6666,7 @@ Reddy's only reply was a snarl as he pushed his way under the brambles. He yelpe
 
 Old Granny Fox is a spry old lady for her age. If you don't believe it just try to catch her. But spry as she is, she isn't as spry as she used to be. No, sir, Granny Fox isn't as spry as she used to be. The truth is, Granny is getting old. She never would admit it, and Reddy never had realized it until the day after the great storm. All that night they had hunted in vain for something to eat and at daylight had crept into their house to rest awhile before starting on another hunt. They had neither the strength nor the courage to search any longer then. Wading through snow is very hard work at best and very tiresome, but when your stomach has been empty for so long that you almost begin to wonder what food tastes like, it becomes harder work still. You see, it is food that makes strength, and lack of food takes away strength.
 ===Chinese===
-> 谁不肯承认自己一天天变老，
-> 谁就只是自欺欺人。
+> 谁不肯承认自己一天天变老，谁就只是自欺欺人。
 >
 > 狐狸奶奶
 
@@ -6684,39 +6680,39 @@ This was why Granny and Reddy Fox just *had* to rest. Hungry as they were, they 
 > But disappears as fast.'
 You think you couldn't possibly feel any worse than you do right now, but you could. Many a time I have had to go hungry longer than this. After we have rested awhile we will go over to the Old Pasture. Perhaps we will have better luck there."
 ===Chinese===
-就因为这个，狐狸奶奶和雷迪非歇不可。他们饿归饿，也只好先歇一阵子。雷迪一头倒下，要是有哪只小狐狸灰心丧气，那就是他了。"还不如死了呢。"他呻吟着说。
-"呸，呸，呸！"狐狸奶奶厉声说，"小狐狸可不许这样讲话！我真替你害臊，真的害臊。"接着她又温和了些："你的心思我全明白。先把空肚皮忘掉，歇一会儿吧。咱们这一夜又累人、又扫兴、又叫人泄气，可等你歇过来了，事情就不会显得那么糟了。你知道那句老话：
-> '再长的路也有头，
+就因为这个，狐狸奶奶和雷迪非歇不可。他们饿归饿，也只好先歇一阵子。雷迪一头倒下，要是有哪只小狐狸灰心丧气，那就是他了。“还不如死了呢。”他呻吟着说。
+“呸，呸，呸！”狐狸奶奶厉声说，“小狐狸可不许这样讲话！我真替你害臊，真的害臊。”接着她又温和了些：“你的心思我全明白。先把空肚皮忘掉，歇一会儿吧。咱们这一夜又累人、又扫兴、又叫人泄气，可等你歇过来了，事情就不会显得那么糟了。你知道那句老话：
+> ‘再长的路也有头，
 > 走着走着拐弯到；
 > 再急的云也散得快，
-> 说声再见就飘跑。'
-你觉得这会儿再难受不过了，其实还有更难受的呢。我挨饿挨得比这更久，都有过好多回。歇一会儿，咱们就去老牧场。也许那儿运气好些。"
+> 说声再见就飘跑。’
+你觉得这会儿再难受不过了，其实还有更难受的呢。我挨饿挨得比这更久，都有过好多回。歇一会儿，咱们就去老牧场。也许那儿运气好些。”
 ===Original===
 So Reddy tried to forget the emptiness of his stomach and actually had a nap, for he was very, very tired. When he awoke he felt better.
 "Well, Granny," said he, "let's start for the Old Pasture. The snow has crusted over, and we won't find it such hard going as it was last night."
 Granny arose and followed Reddy out to the doorstep. She walked stiffly. The truth is, she ached in every one of her old bones. At least, that is the way it seemed to her. She looked towards the Old Pasture. It seemed very far away. She sighed wearily. "I don't believe I'll go, Reddy," said she. "You run along and luck go with you."
 ===Chinese===
 于是雷迪试着忘掉空肚子，居然还打了个盹儿，因为他实在太累太累了。醒来的时候，他觉得好受些了。
-"好了，奶奶，"他说，"咱们动身去老牧场吧。雪面结了壳，不会像昨儿夜里那么难走了。"
-奶奶站起身，跟雷迪走到家门口。她走起来僵僵的。说真的，她每根老骨头都疼。至少，她自己觉得是那样。她朝老牧场望了望。好像很远很远。她疲倦地叹了口气。"我不去了，雷迪，"她说，"你自己去吧，祝你好运。"
+“好了，奶奶，”他说，“咱们动身去老牧场吧。雪面结了壳，不会像昨儿夜里那么难走了。”
+奶奶站起身，跟雷迪走到家门口。她走起来僵僵的。说真的，她每根老骨头都疼。至少，她自己觉得是那样。她朝老牧场望了望。好像很远很远。她疲倦地叹了口气。“我不去了，雷迪，”她说，“你自己去吧，祝你好运。”
 ===Original===
 Reddy turned and stared at Granny suspiciously. You know his is a very suspicious nature. Could it be that Granny had some secret plan of her own to get a meal and wanted to get rid of him?
 "What's the matter with you?" he demanded roughly. "It was you who proposed going over to the Old Pasture."
 Granny smiled. It was a sad sort of smile. She is wonderfully sharp and smart, is Granny Fox, and she knew what was in Reddy's mind as well as if he had told her.
 ===Chinese===
 雷迪转过身，疑疑惑惑地盯着奶奶。你知道，他的性子非常多疑。莫非奶奶自己有什么弄吃的的秘密打算，想把他支开？
-"你怎么啦？"他没好气地问，"要去老牧场，可是你自己出的主意。"
+“你怎么啦？”他没好气地问，“要去老牧场，可是你自己出的主意。”
 奶奶笑了。那是苦笑。狐狸奶奶的眼力、脑瓜实在了不得，雷迪心里转什么念头，就跟亲口告诉过她一样，她全知道。
 ===Original===
 "Old bones don't rest and recover as quickly as young bones, and I just don't feel equal to going over there now," said she. "The truth is, Reddy, I am growing old. I am going to stay right here and rest. Perhaps then I'll feel able to go hunting tonight. You trot along now, and if you get more than a stomachful, just remember old Granny and bring her a bite."
 There was something in the way Granny spoke that told Reddy she was speaking the truth. It was the very first time she ever had admitted that she was growing old and was no longer the equal of any Fox. Never before had he noticed how gray she had grown. Reddy felt a feeling of shame creep over him—shame that he had suspected Granny of playing a sharp trick. And this little feeling of shame was followed instantly by a splendid thought. He would go out and find food of some kind, and he would bring it straight back to Granny. He had been taken care of by Granny when he was little, and now he would repay Granny for all she had done for him by taking care of her in her old age.
 ===Chinese===
-"老骨头不像年轻骨头，歇过来得慢，我这会儿实在觉得自己去不了那儿。"她说，"说真的，雷迪，我老了。我就待在这儿歇着。歇一歇，说不定今晚还能去打猎。你这就上路吧，要是弄到的不光够自己塞饱肚子，记得想想老奶奶，给她捎一口回来。"
+“老骨头不像年轻骨头，歇过来得慢，我这会儿实在觉得自己去不了那儿。”她说，“说真的，雷迪，我老了。我就待在这儿歇着。歇一歇，说不定今晚还能去打猎。你这就上路吧，要是弄到的不光够自己塞饱肚子，记得想想老奶奶，给她捎一口回来。”
 奶奶说话的语气里有些东西，让雷迪知道她说的是真话。这是她头一回承认自己老了、再也比不上任何一只狐狸了。他这才头一回注意到，奶奶的毛已经灰成这样了。一阵羞愧爬上雷迪的心头——他竟然疑心奶奶耍滑头，真丢人。这一点点羞愧跟着就变成一个了不起的念头：他要出去找些吃的，找到了就径直带回来给奶奶。他小的时候，是奶奶照顾他；如今奶奶老了，他要照顾奶奶，报答奶奶为他做过的一切。
 ===Original===
 "Go back in the house and lie down, Granny," said he kindly. "I am going to get something, and whatever it may be you shall have your share." With this he trotted off towards the Old Pasture and somehow he didn't mind the ache in his stomach as he had before.
 ===Chinese===
-"回屋里躺着去吧，奶奶。"他和和气气地说，"我去找吃的，不管找着什么，都少不了你那份儿。"说完，他就朝老牧场小跑而去。说来也怪，肚子里的那股疼，他不像先前那么在意了。
+“回屋里躺着去吧，奶奶。”他和和气气地说，“我去找吃的，不管找着什么，都少不了你那份儿。”说完，他就朝老牧场小跑而去。说来也怪，肚子里的那股疼，他不像先前那么在意了。
 
 ## XIV Three Vain and Foolish Wishes / 三个又傻又空的愿望
 
@@ -6739,13 +6735,13 @@ When he left home to go to the Old Pasture, in the hope that he would be able to
 Jack Frost had hardened the snow so that Reddy no longer had to wade through it. He could run on the crust now without breaking through. This made it much easier, so he trotted along swiftly. He had intended to go straight to the Old Pasture, but there suddenly popped into his head a memory of the shelter down in a far corner of the Old Orchard which Farmer Brown's boy had built for Bob White. Probably the Bob White family were there now, and he might surprise them. He would go there first.
 ===Chinese===
 他离开家，往老牧场去，盼着能在那儿找到点吃的，出发的时候倒是雄赳赳的。天很冷，实在很冷，可只要不停下，他一身皮袄还暖和得住。绿草地白雪皑皑，亮闪闪的。全世界——至少雷迪认识的那部分世界——全是白的。真美，美极了，千千万万颗雪晶在太阳底下闪闪发光。可雷迪顾不上美，他心里只装得下一个念头：弄点东西，填一填自己和狐狸奶奶的空肚子。
-杰克·霜冻把雪面冻硬了，雷迪不用再往雪里蹚，可以在雪壳上跑，不会陷下去。这一来省劲多了，他便一路轻快地小跑。他本来打算直奔老牧场，可脑袋里忽然蹦出一件往事：老果园远角上有一个棚子，是布朗农夫家的男孩给鲍勃·白翅搭的。白翅一家这会儿多半就在那儿，他兴许能打他们个措手不及。他决定先上那儿去。
+霜冻杰克把雪面冻硬了，雷迪不用再往雪里蹚，可以在雪壳上跑，不会陷下去。这一来省劲多了，他便一路轻快地小跑。他本来打算直奔老牧场，可脑袋里忽然蹦出一件往事：老果园远角上有一个棚子，是布朗农夫家的男孩给鲍勃·白翅搭的。白翅一家这会儿多半就在那儿，他兴许能打他们个措手不及。他决定先上那儿去。
 ===Original===
 Reddy stopped and looked carefully to make sure that Farmer Brown's boy and Bowser the Hound were nowhere in sight. Then he ran swiftly towards the Old Orchard. Just as he entered it he heard a merry voice just over his head: "Dee, dee, dee, dee!" Reddy stopped and looked up. There was Tommy Tit the Chickadee clinging tightly to a big piece of fresh suet tied fast to a branch of a tree, and Tommy was stuffing himself. Reddy sat down right underneath that suet and looked up longingly. The sight of it made his mouth water so that it was almost more than he could stand. He jumped once. He jumped twice. He jumped three times. But all his jumping was in vain. That suet was beyond his reach. There was no possible way of reaching it save by flying or climbing. Reddy's tongue hung out of his mouth with longing.
 "I wish I could climb," said Reddy.
 ===Chinese===
-雷迪停下脚步，仔细张望，确信布朗农夫家的男孩和猎犬鲍泽都不在视野里，这才撒腿朝老果园飞奔。刚一进果园，头顶上就传来一个快活的声音："嘀，嘀，嘀，嘀！"雷迪停下，抬头一看。山雀汤米·蒂特正牢牢扒在一大块新鲜板油上——板油结结实实地拴在树枝上——汤米正往肚子里猛塞。雷迪一屁股坐在板油正下方，眼巴巴地仰着头。那东西看得他直流口水，几乎叫他受不了。他蹦了一下，又蹦了一下，再蹦了一下。可蹦也白蹦。那块板油他够不着。除了飞上去、爬上去，没有任何办法够得着。雷迪馋得舌头都耷拉出来了。
-"我要会爬树就好了。"雷迪说。
+雷迪停下脚步，仔细张望，确信布朗农夫家的男孩和猎犬鲍泽都不在视野里，这才撒腿朝老果园飞奔。刚一进果园，头顶上就传来一个快活的声音：“嘀，嘀，嘀，嘀！”雷迪停下，抬头一看。山雀汤米·蒂特正牢牢扒在一大块新鲜板油上——板油结结实实地拴在树枝上——汤米正往肚子里猛塞。雷迪一屁股坐在板油正下方，眼巴巴地仰着头。那东西看得他直流口水，几乎叫他受不了。他蹦了一下，又蹦了一下，再蹦了一下。可蹦也白蹦。那块板油他够不着。除了飞上去、爬上去，没有任何办法够得着。雷迪馋得舌头都耷拉出来了。
+“我要会爬树就好了。”雷迪说。
 ===Original===
 But he couldn't climb, and all the wishing in the world wouldn't enable him to, as he very well knew. So after a little he started on. As he drew near the far corner of the Old Orchard, he saw Bob White and Mrs. Bob and all the young Bobs picking up grain which Farmer Brown's boy had scattered for them just in front of the shelter he had built for them. Reddy crouched down and very slowly, an inch at a time, he crept forward, his eyes shining with eagerness. Just as he was almost within springing distance, Bob White gave a signal, and away flew the Bob Whites to the safety of a hemlock-tree on the edge of the Green Forest.
 Tears of rage and disappointment welled up in Reddy's eyes. "I wish I could fly," he muttered, as he watched the brown birds disappear in the big hemlock-tree.
@@ -6754,15 +6750,15 @@ This was quite as foolish a wish as the other, so Reddy trotted on and decided t
 "Catch your own fish," retorted Billy Mink. "I have to work hard enough for what I get as it is."
 ===Chinese===
 可他不会爬树，这一点他清楚得很，天下所有的巴望加起来也变不出来。歇了一会儿，他又上了路。快到老果园的那一角时，他看见鲍勃·白翅、白翅太太和所有小白翅，正在啄食布朗农夫家的男孩撒给他们的谷粒，谷粒就撒在他们那个棚子跟前。雷迪伏下身子，慢慢地、一寸一寸地往前爬，眼睛里闪着急切的光。眼看只差一个扑跳的距离了，鲍勃·白翅一声暗号，白翅一家呼啦全飞了，飞到绿森林边上一棵铁杉树上，那儿安全。
-雷迪的眼里涌上了又气又失望的泪水。"我要会飞就好了。"他嘟哝着，眼看着那群棕色的小鸟消失在大铁杉树里。
+雷迪的眼里涌上了又气又失望的泪水。“我要会飞就好了。”他嘟哝着，眼看着那群棕色的小鸟消失在大铁杉树里。
 这个愿望跟前一个一样傻。于是雷迪又跑起来，决定绕到微笑池塘那边去。到了那儿，不出所料，池塘封了冻。可就在笑溪汇入池塘的地方，有一小块不冻的水面。水貂比利正在边上冰面上待着，雷迪刚到，比利一个猛子扎了进去。一分钟后，他嘴里叼着一条鱼爬了上来。
-"给我一口吧。"雷迪央求。
-"想吃自己捉去。"水貂比利回敬，"我这点吃食，来得已经够辛苦了。"
+“给我一口吧。”雷迪央求。
+“想吃自己捉去。”水貂比利回敬，“我这点吃食，来得已经够辛苦了。”
 ===Original===
 Reddy was afraid to go out on the ice where Billy was, and so he sat and watched him eat that fine fish. Then Billy dived into the water again and disappeared. Reddy waited a long time, but Billy did not return. "I wish I could dive," gulped Reddy, thinking of the fine fish somewhere under the ice.
 And this wish was quite as foolish as the other wishes.
 ===Chinese===
-比利待的那片冰面，雷迪不敢上去，只好坐着看他吃完那条好鱼。随后比利又一个猛子扎进水里，不见了。雷迪等了好久好久，比利没有回来。"我要会扎猛子就好了。"雷迪咽了口唾沫，心里还想着冰底下某处的那条好鱼。
+比利待的那片冰面，雷迪不敢上去，只好坐着看他吃完那条好鱼。随后比利又一个猛子扎进水里，不见了。雷迪等了好久好久，比利没有回来。“我要会扎猛子就好了。”雷迪咽了口唾沫，心里还想着冰底下某处的那条好鱼。
 这个愿望，跟前两个愿望一样傻。
 
 ## XV Reddy Fights a Battle / 雷迪打了一场仗
@@ -6788,22 +6784,22 @@ After the last of his three foolish wishes, Reddy Fox left the Smiling Pool and 
 ===Original===
 So Reddy Fox was grumbling to himself as he hurried to the Old Pasture and his heart was very bitter. It seemed to him that everything was against him. His neighbors had food, but he had none, not so much as a crumb. It was unfair. Old Mother Nature was unjust. If he could climb he could get food. If he could fly he could get food. If he could dive he could get food. But he could neither climb, fly, nor dive. He didn't stop to think that Old Mother Nature had given him some of the sharpest wits in all the Green Forest or on all the Green Meadows; that she had given him a wonderful nose; that she had given him the keenest of ears; that she had given him speed excelled by few. He forgot these things and was so busy thinking bitterly of the things he didn't have that he forgot to use his wits and nose and ears when he reached the Old Pasture. The result was that he trotted right past Old Jed Thumper, the big gray Rabbit, who was sitting behind a little bush holding his breath. The minute Old Jed saw that Reddy was safely past, he started for his bull-briar castle as fast as he could.
 ===Chinese===
-于是，狐狸雷迪一路嘀嘀咕咕，匆匆赶往老牧场，心里苦透了。他觉得事事都跟他作对。邻居们有吃的，他却什么都没有，连一粒渣渣都没有。不公平！大自然老妈妈办事不公道！他要会爬，就能弄到吃的；会飞，就能弄到吃的；会扎猛子，就能弄到吃的。可他爬不会，飞不会，猛子也不会。他压根儿没想一想：大自然老妈妈给了他整个绿森林、整个绿草地都数得着的最灵的脑瓜；给了他一只奇妙的鼻子；给了他最尖的耳朵；给了他少有人比得上的脚力。他把这些全忘了，光顾着咬牙切齿地想自己没有的东西，到了老牧场，竟忘了用他的脑瓜、鼻子和耳朵。结果呢，他从大灰兔老耶德·桑普身边一跑而过，老耶德正躲在一丛小灌木后面屏着气呢。老耶德一看见雷迪安安全全地跑过去了，撒腿就朝他自己的刺藤城堡飞奔。
+于是，狐狸雷迪一路嘀嘀咕咕，匆匆赶往老牧场，心里苦透了。他觉得事事都跟他作对。邻居们有吃的，他却什么都没有，连一粒渣渣都没有。不公平！大自然老妈妈办事不公道！他要会爬，就能弄到吃的；会飞，就能弄到吃的；会扎猛子，就能弄到吃的。可他爬不会，飞不会，猛子也不会。他压根儿没想一想：大自然老妈妈给了他整个绿森林、整个绿草地都数得着的最灵的脑瓜；给了他一只奇妙的鼻子；给了他最尖的耳朵；给了他少有人比得上的脚力。他把这些全忘了，光顾着咬牙切齿地想自己没有的东西，到了老牧场，竟忘了用他的脑瓜、鼻子和耳朵。结果呢，他从大灰兔老杰德·桑普身边一跑而过，老杰德正躲在一丛小灌木后面屏着气呢。老杰德一看见雷迪安安全全地跑过去了，撒腿就朝他自己的刺藤城堡飞奔。
 ===Original===
 It was not until then that Reddy discovered him. Of course, Reddy started after him, and this time he made good use of his speed. But he was too late. Old Jed Thumper reached his castle with Reddy two jumps behind him. Reddy knew now that there was no chance to catch Old Jed that day, and for a few minutes he felt more bitter than ever. Then all in a flash Reddy Fox became the shrewd, clever fellow that he really is, he grinned.
 "It's of no use to try to fill an empty stomach on wishes," said he.
 "If I had come straight here and minded my own business, I'd have caught old Jed Thumper. Now I'm going to get some food and I'm not going home until I do."
 ===Chinese===
-到这会儿，雷迪才发现他。雷迪当然撒腿就追，这回他把脚力使得足足的。可还是晚了。老耶德·桑普进了城堡，雷迪只差两跳。雷迪知道，今天别想再捉住老耶德了，有那么几分钟，他心里比什么时候都苦。随后，一转眼间，狐狸雷迪又变成了他真正的那种精明家伙——他咧嘴笑了。
-"想靠许愿填饱空肚子，是没用的。"他说。
-"要是我一上来就直奔这儿，不三心二意，早就捉住老耶德·桑普了。现在我非要弄到吃的不可，弄不到就不回家。"
+到这会儿，雷迪才发现他。雷迪当然撒腿就追，这回他把脚力使得足足的。可还是晚了。老杰德·桑普进了城堡，雷迪只差两跳。雷迪知道，今天别想再捉住老杰德了，有那么几分钟，他心里比什么时候都苦。随后，一转眼间，狐狸雷迪又变成了他真正的那种精明家伙——他咧嘴笑了。
+“想靠许愿填饱空肚子，是没用的。”他说。
+“要是我一上来就直奔这儿，不三心二意，早就捉住老杰德·桑普了。现在我非要弄到吃的不可，弄不到就不回家。”
 ===Original===
 Very wisely Reddy put all unpleasant thoughts out of his head and settled down to using his wits and his eyes and his ears and his nose for all they were worth, as Old Mother Nature had intended he should. All through the Old Pasture he hunted, taking care not to miss a single place where there was the least chance of finding food. But it was all in vain. Reddy gulped down his disappointment.
 "Now for the Big River," said he, and started off bravely.
 When he reached the edge of the Big River, he hurried along the bank until he reached a place where the water seldom freezes. As he had hoped, he found that it was not frozen now. It looked so black and cold that it made him shiver just to see it. Back and forth with his nose to the ground he ran. Suddenly he stopped and sniffed. Then he sniffed again. Then he followed his nose straight to the very edge of the Big River. There, floating in the black water, was a dead fish! By wading in he could get it.
 ===Chinese===
 雷迪非常聪明地把所有不痛快统统赶出脑袋，安下心来，把他的脑瓜、眼睛、耳朵、鼻子全都使上，用个够——大自然老妈妈本来就是让他这么干的。整个老牧场他都找遍了，凡是有那么一丁点儿希望能找到吃食的地方，一个也没放过。可全都白搭。雷迪把失望硬咽了下去。
-"这就去大河。"他说着，又雄赳赳地上路了。
+“这就去大河。”他说着，又雄赳赳地上路了。
 到了大河岸边，他顺着河岸急匆匆地跑，跑到一处水很少结冻的地方。不出所料，这会儿那儿果然没冻。那水黑沉沉、冷冰冰的，看一眼都叫他打寒噤。他鼻子贴着地，来回地跑。忽然，他停住，嗅了嗅。又嗅了嗅。然后顺着鼻子一路直奔大河最边上。那儿，黑黑的水面上，漂着一条死鱼！蹚进去，就能够着。
 ===Original===
 Reddy shivered at the touch of the cold water, but what were wet feet compared with such an empty stomach as his? In a minute he had that fish and was back on the shore. It wasn't a very big fish, but it would stop the ache in his stomach until he could get something more. With a sigh of pure happiness he sank his teeth into it and then—well, then he remembered poor Old Granny Fox. Reddy swallowed a mouthful and tried to forget Granny. But he couldn't. He swallowed another mouthful. Poor old Granny was back there at home as hungry as he was and too stiff and tired to hunt. Reddy choked. Then he began a battle with himself. His stomach demanded that fish. If he ate it, no one would be the wiser. But Granny needed it even more than he did. For a long time Reddy fought with himself. In the end he picked up the fish and started for home.
@@ -6838,19 +6834,19 @@ Granny looked at the fish and then she looked sharply at Reddy, and into those k
 Reddy turned his head that Granny might not see his face. "Oh, I've had something," said he, trying to speak lightly. It was true; he had had two bites from that fish.
 Now you know just how shrewd and smart and wise Granny Fox is. Reddy didn't fool her just the least little bit. She took two small bites from the fish.
 ===Chinese===
-老狐狸奶奶正在门口台阶上张望他，他看见她那双饿着的昏花老眼，一看见他和他叼的东西，顿时亮了起来。
-"奶奶，我给您带吃的回来了。"他喘着气说，把鱼放在她脚边。他跑得都快喘不上气了。"不多，可总算有点儿。我能给您找到的，全在这儿了。"
+老狐狸奶奶正在门口台阶上张望他，他看见她那双饿得发慌的老眼，一看见他和他叼的东西，顿时亮了起来。
+“奶奶，我给您带吃的回来了。”他喘着气说，把鱼放在她脚边。他跑得都快喘不上气了。“不多，可总算有点儿。我能给您找到的，全在这儿了。”
 奶奶看了看鱼，又锐利地看了看雷迪，随后，她那双尖利的黄眼睛里，悄悄爬进了一种柔和、温存的神色——你绝不会相信那双眼睛还能装下这样的神色。
-"那你*自己*吃了什么？"奶奶轻轻地问。
-雷迪把头扭过去，不让奶奶看见他的脸。"哦，我吃过东西了。"他说，尽量装出轻描淡写的样子。倒也是实话；那条鱼他咬过两口。
+“那你*自己*吃了什么？”奶奶轻轻地问。
+雷迪把头扭过去，不让奶奶看见他的脸。“哦，我吃过东西了。”他说，尽量装出轻描淡写的样子。倒也是实话；那条鱼他咬过两口。
 你知道狐狸奶奶有多么精明、多么聪明、多么智慧。雷迪半点儿也没骗过她。她朝那条鱼小小地咬了两口。
 ===Original===
 "Now," said she, "we'll divide it," and she bit in two parts what remained. In a twinkling she had gulped down the smallest part, for you know she was very, very hungry. "That is your share," said she, as she pushed what remained over to Reddy.
 Reddy tried to refuse it. "I brought it all for you," said he. "I know you did, Reddy," replied Granny, and it seemed to Reddy that he never had known her voice to sound so gentle. "You brought it to me when all you had had was the two little bites you had taken from it. You can't fool me, Reddy Fox. There wasn't one good meal for either of us in that fish, but there was enough to give us both a little hope and keep us from starving. Now you mind what I say and eat your share." Granny said this last very sternly.
 Reddy looked at Granny, and then he bolted down that little piece of fish without another word.
 ===Chinese===
-"好了，"她说，"咱们来分一分。"她把剩下的鱼咬成两半。一眨眼的工夫，她把小的那半吞了下去，因为你知道，她实在太饿太饿了。"这是你的一份儿。"她说着，把剩下的推到雷迪跟前。
-雷迪不肯要。"鱼是我给您叼回来的，全是您的。"他说。"我知道，雷迪。"奶奶回答。雷迪觉得，奶奶的声音从来没有这么温柔过。"你把它叼来给我的时候，自己统共只吃了那两口。你骗不了我，狐狸雷迪。那条鱼，咱们俩谁也吃不上一顿饱饭，可它足够给咱们俩一点儿指望，不至于饿死。现在听我的话，把你那份儿吃了。"最后这句，奶奶说得非常严厉。
+“好了，”她说，“咱们来分一分。”她把剩下的鱼咬成两半。一眨眼的工夫，她把小的那半吞了下去，因为你知道，她实在太饿太饿了。“这是你的一份儿。”她说着，把剩下的推到雷迪跟前。
+雷迪不肯要。“鱼是我给您叼回来的，全是您的。”他说。“我知道，雷迪。”奶奶回答。雷迪觉得，奶奶的声音从来没有这么温柔过。“你把它叼来给我的时候，自己统共只吃了那两口。你骗不了我，狐狸雷迪。那条鱼，咱们俩谁也吃不上一顿饱饭，可它足够给咱们俩一点儿指望，不至于饿死。现在听我的话，把你那份儿吃了。”最后这句，奶奶说得非常严厉。
 雷迪看了看奶奶，然后一口吞下那一小块鱼，一句话也没有再说。
 ===Original===
 "That's better," said Granny. "We will feel better, both of us. Now that I've something in my stomach, I feel two years younger. Before you came, I didn't feel as if I should ever be able to go on another hunt. If you hadn't brought something, I—I'm afraid I couldn't have lasted much longer. By another day you probably wouldn't have had old Granny to think of. You may not know it, but I know that you saved my life, Reddy. I had reached a point where I just had to have a little food. You know there are times when a very little food is of more good than a lot of food could be later. This was one of those times."
@@ -6858,10 +6854,10 @@ Never in all his life had Reddy Fox felt so truly happy. He was still hungry—v
 "It was nothing," he muttered.
 "It was a very great deal," replied Granny. And then she changed the subject. "How would you like to eat a dinner of Bowser the Hound's?" she asked.
 ===Chinese===
-"这就对了。"奶奶说，"咱们俩都会好受起来的。肚子里有了东西，我觉得年轻了两岁。你来之前，我还觉得自己再也去不了打猎了。你要是什么也没带回来，我——我怕是撑不了多久了。再拖上一天，你八成就没有老奶奶可惦记了。你也许不知道，可我知道，是你救了我的命，雷迪。我已经到了非吃点儿东西不可的地步。你知道，有时候，眼下的一点点吃的，比往后的许多吃的还要管用。眼下就是这样的时候。"
+“这就对了。”奶奶说，“咱们俩都会好受起来的。肚子里有了东西，我觉得年轻了两岁。你来之前，我还觉得自己再也去不了打猎了。你要是什么也没带回来，我——我怕是撑不了多久了。再拖上一天，你八成就没有老奶奶可惦记了。你也许不知道，可我知道，是你救了我的命，雷迪。我已经到了非吃点儿东西不可的地步。你知道，有时候，眼下的一点点吃的，比往后的许多吃的还要管用。眼下就是这样的时候。”
 狐狸雷迪一辈子也没有这么真真切切地幸福过。他还饿着——非常非常饿。可他全然不放在心上。他救了狐狸奶奶，救了那位把他懂的一切都教给他的好奶奶。而且他知道，奶奶明白他为了这样做，是怎样跟自己打过一场仗的。雷迪从头到脚、从里到外都幸福，那是为别人做了一件事才换来的大大的幸福。
-"这没什么。"他咕哝道。
-"这可是天大的事。"奶奶回答。跟着她换了话题。"要是能吃一顿猎犬鲍泽的晚饭，你觉得怎么样？"她问。
+“这没什么。”他咕哝道。
+“这可是天大的事。”奶奶回答。跟着她换了话题。“要是能吃一顿猎犬鲍泽的晚饭，你觉得怎么样？”她问。
 
 ## XVII Granny Fox Promises Reddy Bowser's Dinner / 狐狸奶奶许诺雷迪去吃鲍泽的晚饭
 
@@ -6884,12 +6880,12 @@ Old Granny Fox asked Reddy how he would like to eat a dinner of Bowser the Hound
 > 狐狸奶奶
 
 老狐狸奶奶问雷迪，要是能吃一顿猎犬鲍泽的晚饭，他觉得怎么样。雷迪锐利地瞅着她，看她是在开玩笑，还是当真。奶奶的神色那么正经，那么认真，雷迪断定她绝不是开玩笑，尽管听着真像开玩笑。
-"我当然愿意啦，奶奶。是啊，真的，我一百个愿意。"他说，"您——您不会以为他肯送咱们一顿吧，啊？"
+“我当然愿意啦，奶奶。是啊，真的，我一百个愿意。”他说，“您——您不会以为他肯送咱们一顿吧，啊？”
 ===Original===
 Granny chuckled. "No, Reddy," said she. "Bowser isn't so generous as all that, especially to Foxes. He isn't going to give us that dinner; we are going to take it away from him. Yes, sir, we just naturally are going to take it away from, him."
 Reddy didn't for the life of him see how it could be possible to take a dinner away from Bowser the Hound. That seemed to him almost as impossible as it was for him to climb or fly or dive. But he had great faith in Granny's cleverness. He remembered how she had so nearly caught Quacker the Duck. He knew that all the time he had been away trying to find something for them to eat, old Granny Fox had been doing more than just rest her tired old bones. He knew that not for one single minute had her sharp wits been idle. He knew that all that time she had been studying and studying to find some way by which they could get something to eat. So great was his faith in Granny just then that if she had told him she would get him a slice of the moon he would have believed her.
 ===Chinese===
-奶奶咯咯地笑。"不会，雷迪，"她说，"鲍泽可没那么大方，尤其对狐狸。他不会把那顿晚饭送给咱们；咱们要从他手里把它夺走。没错，先生，咱们就是要从他那儿把晚饭夺走。"
+奶奶咯咯地笑。“不会，雷迪，”她说，“鲍泽可没那么大方，尤其对狐狸。他不会把那顿晚饭送给咱们；咱们要从他手里把它夺走。没错，先生，咱们就是要从他那儿把晚饭夺走。”
 要把猎犬鲍泽的晚饭夺走，雷迪怎么想也想不出怎么可能。在他看来，这几乎跟让他爬树、飞行、扎猛子一样不可能。可他对奶奶的机灵深信不疑。他记得她差一点儿就捉住了野鸭嘎克。他知道，他出门去给他们找吃的的整个工夫，老狐狸奶奶干的不光是让累乏的老骨头歇着。他明白，她那灵光的脑瓜一分钟也没闲着。他知道，那整个工夫，她一直在想啊想啊，想法子弄到吃的。这会儿他对奶奶的信心大得不得了，她要是说能给他弄一片月亮，他也会信。
 ===Original===
 "If you say we can take a dinner away from Bowser the Hound, I suppose we can," said Reddy, "though I don't see how. But if we can, let's do it right away. I'm hungry enough to dare almost anything for the sake of something to put in my stomach. It is so empty that little bit of fish we divided is shaking around as if it were lost. Gracious, I could eat a million fish the size of that one! Have you thought of Farmer Brown's hens, Granny?"
@@ -6897,10 +6893,10 @@ Reddy didn't for the life of him see how it could be possible to take a dinner a
 "I wish I was at them right now," interrupted Reddy with a sigh.
 "But you know what I have told you," went on Granny. "The surest way of getting into trouble is to steal hens. I'm not feeling quite up to being chased by Bowser the Hound just now, and if we came right home we would give away the secret of where we live and might be smoked out, and that would be the end of us. Besides, those hens will be hard to get this weather, because they will stay in their house, and there is no way for us to get in there unless we walk right in, in broad daylight, and that would never do. It will be a great deal better to take Bowser's dinner away from him. In the first place, if we are careful, no one but Bowser will know about it, and as long as he is chained up, we will have nothing to worry about from him. Besides, we will enjoy getting even with him for the times he has spoiled our chances of catching a fat chicken and for the way he has hunted us. Most decidedly it will be better and safer to try for Bowser's dinner than to try for one of those hens."
 ===Chinese===
-"您说能夺到鲍泽的晚饭，那想必就能。"雷迪说，"虽然我想不出怎么夺。可既然能，咱们马上就干吧。为了往肚子里塞点东西，我什么都敢试。肚子空得那点儿鱼在里头晃荡，就像迷了路似的。天哪，那么大的鱼，我能吃一百万条！布朗农夫家的母鸡，您想过没有，奶奶？"
-"当然想过，雷迪！当然想过！问得多傻！"奶奶回答，"说不定咱们早晚还得打它们的主意。"
-"真恨不得这会儿就守着它们。"雷迪叹了口气，插嘴道。
-"可你知道我跟你说过的。"奶奶接着说，"闯祸最稳当的路子，就是偷母鸡。我这会儿的身子骨，可经不起猎犬鲍泽追；再说咱们要是径直回家，就泄露了住在哪儿的秘密，弄不好会被熏出来，那就全完了。还有，这种天气，那些母鸡难弄得很，它们会待在鸡舍里，咱们没有任何办法进去，除非大白天径直走进去，那可万万使不得。夺鲍泽的晚饭，要好得多。首先，只要咱们小心，除了鲍泽没人会知道；只要他被拴着，咱们就不必怕他。再说，他把咱们捉肥鸡的机会搅了多少回，又追了咱们多少趟，这下正好出一口气。可以十拿九稳地说，打鲍泽晚饭的主意，比打那些母鸡的主意又好又保险。"
+“您说能夺到鲍泽的晚饭，那想必就能。”雷迪说，“虽然我想不出怎么夺。可既然能，咱们马上就干吧。为了往肚子里塞点东西，我什么都敢试。肚子空得那点儿鱼在里头晃荡，就像迷了路似的。天哪，那么大的鱼，我能吃一百万条！布朗农夫家的母鸡，您想过没有，奶奶？”
+“当然想过，雷迪！当然想过！问得多傻！”奶奶回答，“说不定咱们早晚还得打它们的主意。”
+“真恨不得这会儿就守着它们。”雷迪叹了口气，插嘴道。
+“可你知道我跟你说过的。”奶奶接着说，“闯祸最稳当的路子，就是偷母鸡。我这会儿的身子骨，可经不起猎犬鲍泽追；再说咱们要是径直回家，就泄露了住在哪儿的秘密，弄不好会被熏出来，那就全完了。还有，这种天气，那些母鸡难弄得很，它们会待在鸡舍里，咱们没有任何办法进去，除非大白天径直走进去，那可万万使不得。夺鲍泽的晚饭，要好得多。首先，只要咱们小心，除了鲍泽没人会知道；只要他被拴着，咱们就不必怕他。再说，他把咱们捉肥鸡的机会搅了多少回，又追了咱们多少趟，这下正好出一口气。可以十拿九稳地说，打鲍泽晚饭的主意，比打那些母鸡的主意又好又保险。”
 ===Original===
 "Just as you say, Granny; just as you say," returned Reddy. "You know best. But how under the sun we can do it beats me."
 "It is very simple," replied Granny, "very simple indeed. Most things are simple enough when you find out how to do them. Neither of us could do it alone, but together we can do it without the least bit of risk. Listen."
@@ -6908,11 +6904,11 @@ Granny went close to Reddy and whispered to him, although there wasn't a soul wi
 "Granny, you are a wonder!" he exclaimed admiringly. "I never should have thought of that. Of course we can do it. My, won't Bowser be surprised! And how mad he'll be! Come on, let's be starting!"
 "All right," said Granny, and the two started towards Farmer Brown's.
 ===Chinese===
-"您说怎么办就怎么办，奶奶；您说怎么办就怎么办。"雷迪应道，"您最有主意。可到底怎么办，我是想破脑袋也想不出来。"
-"这非常简单，"奶奶回答，"非常非常简单。大多数事情，只要你找出了门道，就都简单得很。咱们俩谁单独干都不成，可一起干，就一点儿风险也没有。听着。"
+“您说怎么办就怎么办，奶奶；您说怎么办就怎么办。”雷迪应道，“您最有主意。可到底怎么办，我是想破脑袋也想不出来。”
+“这非常简单，”奶奶回答，“非常非常简单。大多数事情，只要你找出了门道，就都简单得很。咱们俩谁单独干都不成，可一起干，就一点儿风险也没有。听着。”
 奶奶凑近雷迪，悄悄说给他听，其实方圆之内一个人影也没有。雷迪听着听着，脸上慢慢咧开了笑。奶奶说完，他放声大笑。
-"奶奶，您真是个奇才！"他佩服得五体投地，"这主意我想破头也想不出来。咱们当然干得成。天哪，鲍泽该多吃惊啊！还得多生气！走吧，这就动身！"
-"好。"奶奶说。两个便朝布朗农夫家出发了。
+“奶奶，您真是个奇才！”他佩服得五体投地，“这主意我想破头也想不出来。咱们当然干得成。天哪，鲍泽该多吃惊啊！还得多生气！走吧，这就动身！”
+“好。”奶奶说。两个便朝布朗农夫家出发了。
 
 ## XVIII Why Bowser the Hound Didn't Eat His Dinner / 猎犬鲍泽为什么没吃上他的晚饭
 
@@ -6941,7 +6937,7 @@ Granny Fox knew all about this. Sly old Granny makes it her business to know the
 So Reddy sat down to watch, and Granny left him. By and by Mrs. Brown came out of the house with a pan full of good things. She put it down in front of Bowser's little house and called to him. Then she turned and hurried back, for it was very cold. Bowser came out of his little house, yawned and stretched lazily.
 It was time for Reddy to do his part. Out he walked and sat down right in front of Bowser and grinned at him. Bowser stared for a minute as if he doubted his own eyes. Such impudence! Bowser growled. Then with a yelp he sprang towards Reddy.
 ===Chinese===
-"你就待在这儿，盯着，直到他的晚饭端出来。"她对雷迪说，"端饭的人一回屋，你就大大方方走到鲍泽看得见的地方。他一看见你，就会把晚饭忘个精光。你就在他看得见的地方坐下，待着别动，直到你看见我把那顿晚饭弄到手，或者听见有人出来——你知道，鲍泽会大吵大闹的。然后你就绕到谷仓后面，到那棚子后面来找我。"
+“你就待在这儿，盯着，直到他的晚饭端出来。”她对雷迪说，“端饭的人一回屋，你就大大方方走到鲍泽看得见的地方。他一看见你，就会把晚饭忘个精光。你就在他看得见的地方坐下，待着别动，直到你看见我把那顿晚饭弄到手，或者听见有人出来——你知道，鲍泽会大吵大闹的。然后你就绕到谷仓后面，到那棚子后面来找我。”
 于是雷迪坐下来盯梢，奶奶走开了。过了一阵，布朗太太端着满满一盆好东西出了屋。她把盆放在鲍泽的小窝前，唤了他一声，就转身匆匆回去了，因为天实在太冷。鲍泽从窝里出来，打个哈欠，懒洋洋地伸了个懒腰。
 该雷迪做他那份儿了。他走了出去，一屁股坐在鲍泽正对面，冲他咧嘴直笑。鲍泽愣了半晌，像是不信自己的眼睛。好大的胆子！鲍泽呜呜地低吼。跟着尖叫一声，朝雷迪扑来。
 ===Original===
@@ -6952,7 +6948,7 @@ Back of the shed Granny and Reddy Fox licked that pan clean; licked it until it 
 ===Chinese===
 拴着他的链子倒不短，可雷迪早留了神，没靠得太近，鲍泽自然够不着他。他拼命拽链子，又嚎又叫，疯了一样，雷迪却只管坐在那儿，笑得要多气人有多气人。这样逗鲍泽，可太好玩了。
 这工夫，老狐狸奶奶已经从棚子的拐角后头悄悄绕到了鲍泽背后。她用牙咬住盆沿，把盆拖着自己拐过墙角，没了影儿。她就算出了声，鲍泽也没听见。他自己闹得太响、太兴奋了。不多会儿，雷迪听见开门声。布朗太太出来看看到底闹的什么。雷迪一闪身钻到了谷仓后面，布朗太太只看见鲍泽拽着链子，兴奋地呜呜直叫、狂吠。
-"八成是瞧见野猫了什么的。"布朗太太说着回屋去了。鲍泽又呜呜叫着拽了一会儿链子，随后死了心，喉咙深处低吼着，转身去吃他的晚饭。可晚饭没了！连盆带饭，一齐没了影儿！鲍泽怎么也想不明白。
+“八成是瞧见野猫了什么的。”布朗太太说着回屋去了。鲍泽又呜呜叫着拽了一会儿链子，随后死了心，喉咙深处低吼着，转身去吃他的晚饭。可晚饭没了！连盆带饭，一齐没了影儿！鲍泽怎么也想不明白。
 棚子后头，狐狸奶奶和雷迪把那只盆舔了个精光，舔得锃亮。然后，带着一声声满足的叹息，时不时还有一声咯咯的笑，他们欢欢喜喜地小跑回家去了。
 
 ## XIX Old Man Coyote Does a Little Thinking / 郊狼老爹动了一点儿脑筋
@@ -6985,13 +6981,13 @@ Of course he often ran across the tracks of Granny and Reddy Fox, and once in a 
 So very slyly and cleverly Old Man Coyote followed Granny and Reddy Fox, taking the greatest care that they should not suspect that he was doing it. All one night he followed them through the Green Forest and over the Green Meadows, and when at last he saw them go home, appearing not at all worried because they had caught nothing, he trotted off to his own home to do some more thinking.
 ===Chinese===
 当然，他常常碰上狐狸奶奶和雷迪的脚印，偶尔还会遇上他们俩。郊狼老爹发觉，他们看起来不像他那么瘦。这可叫他琢磨开了。他们俩谁打猎也不比他高明。实际上，他挺得意，自认为比他们俩谁都精明。可遇上他们的时候，他们总是精神头十足，一点儿也不为吃食稀少发愁。为什么？其中必有缘故。他们一定有他不知道的门路弄到吃的。
-"我就盯着他们。"郊狼老爹咕哝道。
+“我就盯着他们。”郊狼老爹咕哝道。
 于是，郊狼老爹又狡猾又巧妙地跟踪狐狸奶奶和雷迪，千小心万小心，绝不让他们起一点疑心。他跟了他们一整夜，穿过绿森林，越过绿草地，最后眼看着他们回了家，尽管什么也没捉着，却一点儿不发愁。他便小跑着回自己的家，接着动脑筋。
 ===Original===
 "They are getting food somewhere, that is sure," he muttered, as he scratched first one ear and then the other. Somehow he could think better when he was scratching his ears. "If they don't get it in the night, and they certainly didn't get anything this night, they must get it in the daytime. I've done considerable hunting myself in the daytime, and I haven't once met them in the Green Forest or seen them on the Green Meadows or up in the Old Pasture. I wonder if they are stealing Farmer Brown's hens and haven't been found out yet. I've kept away from there myself, but if they can steal hens and not be caught, I certainly can. There never was a Fox yet smart enough to do a thing that a Coyote cannot do if he tries. I think I'll slip up where I can watch Farmer Brown's and see what is going on up there. Yes, sir, that's what I'll do."
 With this, Old Man Coyote grinned and then curled himself up for a short nap, for he was tired.
 ===Chinese===
-"他们一定在什么地方弄到了吃的，这错不了。"他咕哝着，先挠挠这只耳朵，又挠挠那只。说来也怪，挠着耳朵，他想事情更顺当。"夜里要是弄不到——今儿夜里他们准是什么也没弄到——那就一定是白天弄的。我自己白天也打过不少猎，可绿森林里我一次没碰见过他们，绿草地上、老牧场上也没见过。莫非他们在偷布朗农夫家的母鸡，还没被发现？我自己一直躲着那儿，可他们要能偷了鸡不挨捉，我当然也能。天底下还从来没有哪只狐狸有本事做成郊狼想做而做不到的事。我看，我得悄悄上到能盯着布朗农夫家的地方，看看上头到底在干什么。没错，先生，就这么办。"
+“他们一定在什么地方弄到了吃的，这错不了。”他咕哝着，先挠挠这只耳朵，又挠挠那只。说来也怪，挠着耳朵，他想事情更顺当。“夜里要是弄不到——今儿夜里他们准是什么也没弄到——那就一定是白天弄的。我自己白天也打过不少猎，可绿森林里我一次没碰见过他们，绿草地上、老牧场上也没见过。莫非他们在偷布朗农夫家的母鸡，还没被发现？我自己一直躲着那儿，可他们要能偷了鸡不挨捉，我当然也能。天底下还从来没有哪只狐狸有本事做成郊狼想做而做不到的事。我看，我得悄悄上到能盯着布朗农夫家的地方，看看上头到底在干什么。没错，先生，就这么办。”
 打定了主意，郊狼老爹咧嘴一笑，蜷起身子打了个短盹儿，他累了。
 
 ## XX A Twice Stolen Dinner / 一顿被偷了两回的晚饭
@@ -7018,17 +7014,17 @@ So with their thoughts all on that dinner they slipped up behind the barn and pr
 "I can't be in two places at once," thought he, "so I can't watch both Granny and Reddy. As I can watch but one, which one shall it be? Granny, of course. Granny is the smartest of the two, and whatever they are up to, she is at the bottom of it. Granny is the one to follow."
 So, like a gray shadow, crafty Old Man Coyote stole after Granny Fox and saw her hide behind the corner of the shed at the end of which was the little house of Bowser the Hound. He crept as near as he dared and then lay flat down behind a little bunch of dead grass close to the shed. For some time nothing happened, and Old Man Coyote was puzzled. Every once in a while Granny Fox would look behind and all about to be sure that no danger was near, but she didn't see Old Man Coyote. After what seemed to him a long time, he heard a door open on the other side of the shed. It was Mrs. Brown carrying Bowser's dinner out to him. Of course, Old Man Coyote didn't know this. He knew by the sounds that someone had come out of the house, and it made him nervous. He didn't like being so close to Farmer Brown's house in broad daylight. But he kept his eyes on Granny Fox, and he saw her ears prick up in a way that he knew meant that those sounds were just what she had been waiting for.
 ===Chinese===
-"我不能一个身子分两处，"他想，"奶奶和雷迪没法都盯着。只能盯一个，盯谁呢？当然是奶奶。两个里头奶奶最精明，他们俩不管捣鼓什么，出主意的都是她。要跟就跟奶奶。"
-于是，狡猾的郊狼老爹像一道灰影子，悄悄跟上了狐狸奶奶，看着她藏到棚子的拐角后头——棚子那头就是猎犬鲍泽的小窝。他蹑手蹑脚地凑到他敢凑的最近处，肚皮贴地伏在一小撮枯草后面，紧挨着棚子。好半天，什么动静也没有，郊狼老爹直犯嘀咕。狐狸奶奶时不时回头看看、四下看看，确信附近没有危险，可她没看见郊狼老爹。在他觉得漫长久了之后，他听见棚子那头有一扇门开了。是布朗太太端着鲍泽的晚饭出来了。当然，郊狼老爹不知道这个。他听声音知道有人出了屋，心里直发毛。大白天离布朗农夫的房子这么近，他可不乐意。可他眼睛一直盯着狐狸奶奶，只见她的耳朵忽地竖了起来——他一看就明白，这些声音正是她一直在等的。
+“我不能一个身子分两处，”他想，“奶奶和雷迪没法都盯着。只能盯一个，盯谁呢？当然是奶奶。两个里头奶奶最精明，他们俩不管捣鼓什么，出主意的都是她。要跟就跟奶奶。”
+于是，狡猾的郊狼老爹像一道灰影子，悄悄跟上了狐狸奶奶，看着她藏到棚子的拐角后头——棚子那头就是猎犬鲍泽的小窝。他蹑手蹑脚地凑到他敢凑的最近处，肚皮贴地伏在一小撮枯草后面，紧挨着棚子。好半天，什么动静也没有，郊狼老爹直犯嘀咕。狐狸奶奶时不时回头看看、四下看看，确信附近没有危险，可她没看见郊狼老爹。在他觉得过了好半天之后，他听见棚子那头有一扇门开了。是布朗太太端着鲍泽的晚饭出来了。当然，郊狼老爹不知道这个。他听声音知道有人出了屋，心里直发毛。大白天离布朗农夫的房子这么近，他可不乐意。可他眼睛一直盯着狐狸奶奶，只见她的耳朵忽地竖了起来——他一看就明白，这些声音正是她一直在等的。
 ===Original===
 "If she isn't afraid, I don't need to be," thought he craftily. After a few minutes he heard a door close and knew that whoever had come out had gone back into the house. Almost at once Bowser the Hound began to yelp and whine. Swiftly Granny Fox disappeared around the corner of the shed. Just as swiftly Old Man Coyote ran forward and peeped around the corner. There was Bowser the Hound tugging at his chain, and just beyond his reach was Reddy Fox, grinning in the most provoking manner. And there was Granny Fox, backing and dragging after her Bowser's dinner. In a flash Old Man Coyote understood the plan, and he almost chuckled aloud at the cleverness of it. Then he hastily backed behind the shed and waited.
 In a minute Granny Fox appeared, dragging Bowser's dinner. She was so intent on getting that dinner that she almost backed into Old Man Coyote without suspecting that he was anywhere about.
 "Thank you, Granny. You needn't bother about it any longer; I'll take it now," growled Old Man Coyote in Granny's ear.
 Granny let go of that dinner as if it burned her tongue, and with a frightened little yelp leaped to one side. A minute later Reddy came racing around from behind the barn eager for his share. What he saw was Old Man Coyote bolting down that twice-stolen dinner while Granny Fox fairly danced with rage.
 ===Chinese===
-"她都不怕，我就不必怕。"他狡猾地想。几分钟后，他听见一扇门关上了，知道出来的人回屋了。几乎紧接着，猎犬鲍泽又叫又嚎起来。狐狸奶奶唰地拐过棚角不见了。郊狼老爹也唰地抢上前去，从拐角往外一望。猎犬鲍泽拽着链子，刚够不着的地方，狐狸雷迪坐在那儿，笑得要多气人有多气人。狐狸奶奶正倒退着走，身后拖着鲍泽的晚饭。一眨眼的工夫，郊狼老爹把这套计划猜了个透，那机灵劲儿差点儿让他笑出声来。随后他赶紧退回棚子后面，等着。
+“她都不怕，我就不必怕。”他狡猾地想。几分钟后，他听见一扇门关上了，知道出来的人回屋了。几乎紧接着，猎犬鲍泽又叫又嚎起来。狐狸奶奶唰地拐过棚角不见了。郊狼老爹也唰地抢上前去，从拐角往外一望。猎犬鲍泽拽着链子，刚够不着的地方，狐狸雷迪坐在那儿，笑得要多气人有多气人。狐狸奶奶正倒退着走，身后拖着鲍泽的晚饭。一眨眼的工夫，郊狼老爹把这套计划猜了个透，那机灵劲儿差点儿让他笑出声来。随后他赶紧退回棚子后面，等着。
 一分钟后，狐狸奶奶出现了，拖着鲍泽的晚饭。她一心只顾着那顿晚饭，倒退着差点儿撞进郊狼老爹怀里，压根儿没想到他就在附近。
-"多谢了，奶奶。您不必再费心了；这顿我来接管。"郊狼老爹在奶奶耳边低吼。
+“多谢了，奶奶。您不必再费心了；这顿我来接管。”郊狼老爹在奶奶耳边低吼。
 奶奶像那晚饭烫了舌头似的，一把撒开，吓得尖叫一声，跳到一边。一分钟后，雷迪从谷仓后面飞奔而来，一心惦着他的那一份儿。他看见的，是郊狼老爹正把那顿被偷了两回的晚饭往下吞，狐狸奶奶在旁边气得直跳脚。
 
 ## XXI Granny and Reddy Talk Things Over / 狐狸奶奶和雷迪商量商量
@@ -7051,14 +7047,14 @@ If ever two folks were mad away through, those two were Granny and Reddy Fox as 
 >
 > 狐狸奶奶
 
-要说有两个家伙气疯了，那就是狐狸奶奶和狐狸雷迪——他们眼睁睁看着郊狼老爹把他们千辛万苦、巧计从猎犬鲍泽那儿偷来的晚饭大口吞下。丢了晚饭已经够糟了，可自己费那么大劲弄来的，却看着别人吃，这更糟。"强盗！"奶奶龇着牙骂。郊狼老爹停下嘴，咧咧牙，接着吃。
-"贼！偷儿！胆小鬼！"雷迪龇着牙骂。郊狼老爹又咧咧牙。那顿晚饭最后一星渣渣也下了肚，他舔舔嘴唇，转向奶奶和雷迪。
+要说有两个家伙气疯了，那就是狐狸奶奶和狐狸雷迪——他们眼睁睁看着郊狼老爹把他们千辛万苦、巧计从猎犬鲍泽那儿偷来的晚饭大口吞下。丢了晚饭已经够糟了，可自己费那么大劲弄来的，却看着别人吃，这更糟。“强盗！”奶奶龇着牙骂。郊狼老爹停下嘴，咧咧牙，接着吃。
+“贼！偷儿！胆小鬼！”雷迪龇着牙骂。郊狼老爹又咧咧牙。那顿晚饭最后一星渣渣也下了肚，他舔舔嘴唇，转向奶奶和雷迪。
 ===Original===
 "I'm very much obliged for that dinner," said he pleasantly, his eyes twinkling with mischief. "It was the best dinner I have had for a long time. Allow me to say that that trick of yours was as smart a trick as ever I have seen. It was quite worthy of a Coyote. You are a very clever old lady, Granny Fox. Now I hear someone coming, and I would suggest that it will be better for all concerned if we are not seen about here."
 He darted off behind the barn like a gray streak, and Granny and Reddy followed, for it was true that someone was coming. You see Bowser the Hound had discovered that something was going on around the corner of the shed, and he made such a racket that Mrs. Brown had come out of the house to see what it was all about. By the time she got around there, all she saw was the empty pan which had held Bowser's dinner. She was puzzled. How that pan could be where it was she couldn't understand, and Bowser couldn't tell her, although he tried his very best. She had been puzzled about that pan two or three times before.
 Old Man Coyote lost no time in getting back home, for he never felt easy near the home of man in broad daylight. Granny and Reddy Fox went home too, and there was hate in their hearts—hate for Old Man Coyote. But once they reached home, Old Granny Fox stopped growling, and presently she began to chuckle.
 ===Chinese===
-"那顿晚饭，我领了情了。"他和和气气地说，眼睛里闪着促狭的光，"这是我很久以来吃得最好的一顿。恕我说一句：你们那招儿，是我见过的顶聪明的招儿，配得上郊狼的本事。狐狸奶奶，您是位非常聪明的老太太。哟，我听见有人来了。依我说，咱们别叫人撞见在这儿，对大家都好。"
+“那顿晚饭，我领了情了。”他和和气气地说，眼睛里闪着促狭的光，“这是我很久以来吃得最好的一顿。恕我说一句：你们那招儿，是我见过的顶聪明的招儿，配得上郊狼的本事。狐狸奶奶，您是位非常聪明的老太太。哟，我听见有人来了。依我说，咱们别叫人撞见在这儿，对大家都好。”
 他像一道灰光，嗖地钻到谷仓后面，奶奶和雷迪紧跟着，因为确实有人来了。你知道，猎犬鲍泽发现棚子拐角那儿有动静，闹腾得那么凶，布朗太太从屋里出来看个究竟。等她绕到那儿，只看见盛过鲍泽晚饭的空盆。她纳闷极了。那盆怎么会待在那儿，她想不通；鲍泽也说不清，尽管他使出了浑身的劲儿。那只盆，她已经纳闷过两三回了。
 郊狼老爹一秒钟也没耽搁，抄小路回了家，大白天待在人的房子附近，他从来没有安稳过。狐狸奶奶和雷迪也回了家，心里揣着恨——恨郊狼老爹。可一到家，老狐狸奶奶不吼了，过了一会儿，竟咯咯笑了起来。
 ===Original===
@@ -7070,21 +7066,21 @@ Old Man Coyote lost no time in getting back home, for he never felt easy near th
 "And he was smart, very smart, to outwit two such clever people as we are," continued Granny. "You will have to agree to that."
 "Y-e-s," said Reddy slowly. "He was smart enough, but—"
 ===Chinese===
-"您笑什么？"雷迪问。
-"笑郊狼老爹从咱们手里偷那顿晚饭的那股机灵劲儿。"奶奶回答。
-"我恨他！他就是个偷偷摸摸的强盗！"雷迪抢白。
-"呸，呸，雷迪！呸，呸！"奶奶回敬，"讲点公道。那顿晚饭是咱们从猎犬鲍泽那儿偷的，郊狼老爹又是从咱们这儿偷的。细想想，他不见得比咱们坏多少。是不是？"
-"我——我——嗯，这么一说，他大概是不比咱们坏。"雷迪勉强承认。
-"再说，能骗过咱们俩这么机灵的两位，他是聪明的，非常聪明。"奶奶接着说，"这一条你得认。"
-"是——是啊，"雷迪慢吞吞地说，"他是够聪明的，可是——"
+“您笑什么？”雷迪问。
+“笑郊狼老爹从咱们手里偷那顿晚饭的那股机灵劲儿。”奶奶回答。
+“我恨他！他就是个偷偷摸摸的强盗！”雷迪抢白。
+“呸，呸，雷迪！呸，呸！”奶奶回敬，“讲点公道。那顿晚饭是咱们从猎犬鲍泽那儿偷的，郊狼老爹又是从咱们这儿偷的。细想想，他不见得比咱们坏多少。是不是？”
+“我——我——嗯，这么一说，他大概是不比咱们坏。”雷迪勉强承认。
+“再说，能骗过咱们俩这么机灵的两位，他是聪明的，非常聪明。”奶奶接着说，“这一条你得认。”
+“是——是啊，”雷迪慢吞吞地说，“他是够聪明的，可是——”
 ===Original===
 "There isn't any but, Reddy," interrupted Granny. "You know the law of the Green Meadows and the Green Forest. It is everybody for himself, and anything belongs to one who has the wit or the strength to take it. We had the wit to take that dinner from Bowser the Hound, and Old Man Coyote had the wit to take it from us and the strength to keep it. It was all fair enough, and you know there isn't the least use in crying over spilled milk, as the saying is. We simply have got to be smart enough not to let him fool us again. I guess we won't get any more of Bowser's dinners for a while. We've got to think of some other way of filling our stomachs when the hunting is poor. I think if I could have just one of those fat hens of Farmer Brown's, it would put new strength into my old bones. All summer I warned you to keep away from that henyard, but the time has come now when I think we might try for a couple of those hens."
 Reddy pricked up his ears at the mention of fat hens. "I think so too," said he. "When shall we try for one?"
 "Tomorrow morning," replied Granny. "Now don't bother me while I think out a plan."
 ===Chinese===
-"没有可是，雷迪。"奶奶打断他，"绿草地和绿森林的规矩你懂：各人顾各人，谁有本事、有气力，东西就归谁。咱们有本事从猎犬鲍泽那儿把晚饭偷来，郊狼老爹就有本事从咱们这儿偷走，还有气力保住它。这全都公平得很，你也知道，老话说得好，牛奶洒了，哭也没用。咱们只消聪明得不再叫他骗了去就行。我猜，一时半会儿咱们是吃不上鲍泽的晚饭了。打猎不济的时候，得再想别的法子填肚子。我看，只要能吃上一只布朗农夫家那样的肥母鸡，我这把老骨头就能添新力气。整个夏天我都叮嘱你离那鸡院远点儿，可如今我想，到了试着捉两只的时候了。"
-一提肥母鸡，雷迪的耳朵竖了起来。"我也这么想。"他说，"咱们什么时候动手？"
-"明天一早。"奶奶回答，"现在别打扰我，我要想个计划出来。"
+“没有可是，雷迪。”奶奶打断他，“绿草地和绿森林的规矩你懂：各人顾各人，谁有本事、有气力，东西就归谁。咱们有本事从猎犬鲍泽那儿把晚饭偷来，郊狼老爹就有本事从咱们这儿偷走，还有气力保住它。这全都公平得很，你也知道，老话说得好，牛奶洒了，哭也没用。咱们只消聪明得不再叫他骗了去就行。我猜，一时半会儿咱们是吃不上鲍泽的晚饭了。打猎不济的时候，得再想别的法子填肚子。我看，只要能吃上一只布朗农夫家那样的肥母鸡，我这把老骨头就能添新力气。整个夏天我都叮嘱你离那鸡院远点儿，可如今我想，到了试着捉两只的时候了。”
+一提肥母鸡，雷迪的耳朵竖了起来。“我也这么想。”他说，“咱们什么时候动手？”
+“明天一早。”奶奶回答，“现在别打扰我，我要想个计划出来。”
 
 ## XXII Granny Fox Plans to Get a Fat Hen / 狐狸奶奶谋划捉一只肥母鸡
 
@@ -7110,12 +7106,12 @@ Granny Fox knows this. No one knows it better. Whatever she does is first carefu
 "People are sometimes careless—even you, Reddy," said Granny.
 Reddy squirmed uneasily, for he had been in trouble many times through carelessness. "Well, what of it?" he demanded a wee bit crossly.
 ===Chinese===
-"你明白，"她对雷迪说，"咱们不光要盘算怎么捉到那只肥母鸡，还得盘算怎么带着它平平安安脱身。要是夜里能进那鸡舍，就一点儿麻烦也没有了。我看，这种事连一丁点儿指望都没有。"
-"一点儿指望也没有。"雷迪回答，"哪儿也没有一个洞，连黄鼠狼影子都钻不进去的洞都没有。布朗农夫家的男孩也小心得很，天天夜里锁门。"
-"白天母鸡进进出出，有个小洞口，我看咱们哪一个都钻得过去。"奶奶若有所思。
-"那当然！可它一到夜里就关上。"雷迪抢白，"再说，要到那洞口跟前，或者到鸡舍门口，都得先进鸡院，鸡院有扇大门，咱们又打不开。"
-"人有时候会粗心——连你也一样，雷迪。"奶奶说。
-雷迪不自在地扭了扭身子，他就常常因为粗心惹祸。"那又怎么样？"他有点儿恼火地问。
+“你明白，”她对雷迪说，“咱们不光要盘算怎么捉到那只肥母鸡，还得盘算怎么带着它平平安安脱身。要是夜里能进那鸡舍，就一点儿麻烦也没有了。我看，这种事连一丁点儿指望都没有。”
+“一点儿指望也没有。”雷迪回答，“哪儿也没有一个洞，连黄鼠狼影子都钻不进去的洞都没有。布朗农夫家的男孩也小心得很，天天夜里锁门。”
+“白天母鸡进进出出，有个小洞口，我看咱们哪一个都钻得过去。”奶奶若有所思。
+“那当然！可它一到夜里就关上。”雷迪抢白，“再说，要到那洞口跟前，或者到鸡舍门口，都得先进鸡院，鸡院有扇大门，咱们又打不开。”
+“人有时候会粗心——连你也一样，雷迪。”奶奶说。
+雷迪不自在地扭了扭身子，他就常常因为粗心惹祸。“那又怎么样？”他有点儿恼火地问。
 ===Original===
 "Nothing much, only if that henyard gate should *happen* to be left open, and if Farmer Brown's boy should *happen* to forget to close that little hole that the hens go through, and if we *happened* to be around at just that time—"
 "Too many ifs to get a dinner with," interrupted Reddy.
@@ -7123,11 +7119,11 @@ Reddy squirmed uneasily, for he had been in trouble many times through carelessn
 "How?" demanded Reddy eagerly.
 Granny grinned. "I'll try it first and tell you afterwards," said she. "I believe Farmer Brown's boy closes the henhouse up just before jolly, round, red Mr. Sun goes to bed behind the Purple Hills, doesn't he?"
 ===Chinese===
-"没什么，只不过，要是那扇鸡院门*碰巧*没关，要是布朗农夫家的男孩*碰巧*忘了关母鸡进出的小洞口，要是咱们又*碰巧*正好在那儿——"
-"这么多的'要是'，可办不成一顿饭。"雷迪打断他。
-"也许吧，"奶奶不紧不慢地说，"可我留意过，日子过得最顺当的，正是那些对生活里每桩小小的'要是'都留着一只眼的人。我一直盯着那个鸡院，注意到布朗农夫家的男孩夜里常常*不*关鸡院的门。我想，他觉得鸡舍门上了锁，大门开不开不要紧。一件事粗心的人，多半件件事都粗心。哪天他说不定就忘了关那个洞口。我是说过咱们明儿一早去试捉母鸡，可我越想越觉得，先去鸡舍探访几夜，再去冒大白天捉鸡的险，才是上策。说真的，我有八成把握能让布朗农夫家的男孩忘了关那扇门。"
-"怎么让？"雷迪急切地问。
-奶奶咧嘴一笑。"我先去试，回头再告诉你。"她说，"我记得，布朗农夫家的男孩关鸡舍，总在快乐、圆滚滚、红彤彤的太阳先生歇进紫山后面之前，对不对？"
+“没什么，只不过，要是那扇鸡院门*碰巧*没关，要是布朗农夫家的男孩*碰巧*忘了关母鸡进出的小洞口，要是咱们又*碰巧*正好在那儿——”
+“这么多的‘要是’，可办不成一顿饭。”雷迪打断她。
+“也许吧，”奶奶不紧不慢地说，“可我留意过，日子过得最顺当的，正是那些对生活里每桩小小的‘要是’都留着一只眼的人。我一直盯着那个鸡院，注意到布朗农夫家的男孩夜里常常*不*关鸡院的门。我想，他觉得鸡舍门上了锁，大门开不开不要紧。一件事粗心的人，多半件件事都粗心。哪天他说不定就忘了关那个洞口。我是说过咱们明儿一早去试捉母鸡，可我越想越觉得，先去鸡舍探访几夜，再去冒大白天捉鸡的险，才是上策。说真的，我有八成把握能让布朗农夫家的男孩忘了关那扇门。”
+“怎么让？”雷迪急切地问。
+奶奶咧嘴一笑。“我先去试，回头再告诉你。”她说，“我记得，布朗农夫家的男孩关鸡舍，总在快乐、圆滚滚、红彤彤的太阳公公歇进紫山后面之前，对不对？”
 ===Original===
 Reddy nodded. Many times from a safe hiding-place he had hungrily watched Farmer Brown's boy shut the biddies up. It was always just before the Black Shadows began to creep out from their hiding-places.
 "I thought so," said Granny. The truth is, she *knew* so. There was nothing about that henhouse and what went on there that Granny didn't know quite as well as Reddy. "You stay right here this afternoon until I return. I'll see what I can do."
@@ -7135,10 +7131,10 @@ Reddy nodded. Many times from a safe hiding-place he had hungrily watched Farmer
 "No," replied Granny in such a decided tone that Reddy knew it would be of no use to tease. "Sometimes two can do what one cannot do alone, and sometimes one can do what two might spoil. Now we may as well take a nap until it is time for Mr. Sun to go to bed. Just you leave it to your old Granny to take care of the first of those ifs. For the other one we'll have to trust to luck, but you know we are lucky sometimes."
 With this Granny curled up for a nap, and having nothing better to do, Reddy followed her example.
 ===Chinese===
-雷迪点点头。多少回了，他都从安全的藏身处眼馋地望着布朗农夫家的男孩把母鸡们关进窝。那总在黑影们从藏身的地方爬出来之前。
-"我想也是。"奶奶说。说真的，她*知道*是这样。那鸡舍的里里外外、上上下下，没有一样奶奶不知道的，跟雷迪知道得一样清楚。"今天下午你就待在这儿，等我回来。我去瞧瞧能做点什么。"
-"带我去吧。"雷迪央求。
-"不行。"奶奶回答，那口吻斩钉截铁，雷迪知道再磨也没用。"有时候，两个能做成一个独自做不成的事；有时候，一个能做成两个反倒会搅黄的事。这会儿咱们不妨打个盹儿，等到太阳先生上床的钟点。那些'要是'里头的第一桩，只管交给你老奶奶来办。第二桩就得碰运气了，不过你知道，咱们有时候运气也不赖。"
+雷迪点点头。多少回了，他都从安全的藏身处眼馋地望着布朗农夫家的男孩把母鸡们关进窝。那总在黑影子们从藏身的地方爬出来之前。
+“我想也是。”奶奶说。说真的，她*知道*是这样。那鸡舍的里里外外、上上下下，没有一样奶奶不知道的，跟雷迪知道得一样清楚。“今天下午你就待在这儿，等我回来。我去瞧瞧能做点什么。”
+“带我去吧。”雷迪央求。
+“不行。”奶奶回答，那口吻斩钉截铁，雷迪知道再磨也没用。“有时候，两个能做成一个独自做不成的事；有时候，一个能做成两个反倒会搅黄的事。这会儿咱们不妨打个盹儿，等到太阳公公上床的钟点。那些‘要是’里头的第一桩，只管交给你老奶奶来办。第二桩就得碰运气了，不过你知道，咱们有时候运气也不赖。”
 说着，奶奶蜷起身子打盹儿，雷迪没有更好的事可做，也照着奶奶的样子蜷了起来。
 
 ## XXIII Farmer Brown's Boy Forgets to Close the Gate / 布朗农夫家的男孩忘了关门
@@ -7174,7 +7170,7 @@ Farmer Brown's boy gave the little sliding door a hasty push, picked up his bask
 ===Chinese===
 狐狸奶奶和雷迪商量好捉肥母鸡的计划那天傍晚，天刚擦黑，布朗农夫家的男孩收了蛋，看着母鸡们一一上了栖架。他刚要合上那个小推拉门——白天母鸡从那个洞口进进出出——猎犬鲍泽就闹腾开了，闹得可凶，好像为什么事激动得不得了。
 布朗农夫家的男孩匆匆把小推拉门一推，提起一篮子蛋，锁上鸡舍的门，急匆匆出了院门，门也顾不上关。你知道，他急着去看鲍泽到底闹的什么。鲍泽又叫又嚎，拽着链子，一眼就看得出，他巴不得马上放他出去。
-"怎么啦，鲍泽，老伙计？瞧见什么了？"布朗农夫家的男孩拍着鲍泽的头问，"我可不能放你去，你知道的，你八成会追一整夜，早晨才回来，累得半死，脚也磨破。不管那是什么，我看你早把它吓得魂飞魄散了，老伙计，这事儿就算了。"
+“怎么啦，鲍泽，老伙计？瞧见什么了？”布朗农夫家的男孩拍着鲍泽的头问，“我可不能放你去，你知道的，你八成会追一整夜，早晨才回来，累得半死，脚也磨破。不管那是什么，我看你早把它吓得魂飞魄散了，老伙计，这事儿就算了。”
 ===Original===
 Bowser still tugged at his chain and whined, but after a little he quieted down. His master looked around behind the barn to see if he could see what had so stirred up Bowser, but nothing was to be seen, and he returned, patted Bowser once more, and went into the house, never once giving that open henyard gate another thought.
 Half an hour later old Granny Fox joined Reddy Fox, who was waiting on the doorstep of their home. "It is all right, Reddy; that gate is open," said she.
@@ -7183,10 +7179,10 @@ Half an hour later old Granny Fox joined Reddy Fox, who was waiting on the doors
 "Of course," said Reddy.
 ===Chinese===
 鲍泽还是拽着链子呜呜叫，可过了一阵，安静下来了。主人绕到谷仓后面看了看，想瞧瞧是什么把鲍泽搅得这么不安生，可什么也没瞧见，便回来了，又拍了拍鲍泽，进屋去了，那扇开着的鸡院门，他再也没往心里去。
-半小时后，老狐狸奶奶回到家里，雷迪正在门口台阶上等着。"妥了，雷迪；那扇门开着呢。"她说。
-"您是怎么做到的，奶奶？"雷迪急切地问。
-"容易得很。"奶奶回答，"他的主人正锁鸡舍的当口，我让鲍泽瞟了我一眼。鲍泽大闹起来，布朗农夫家的男孩自然赶紧跑出来看个究竟。他急急忙忙，顾不上关那扇门，过后又把这事忘得一干二净——要么就想着开不开不要紧。至于我自己，当然，我连一星半点儿也没让他瞧见。"
-"那当然。"雷迪说。
+半小时后，老狐狸奶奶回到家里，雷迪正在门口台阶上等着。“妥了，雷迪；那扇门开着呢。”她说。
+“您是怎么做到的，奶奶？”雷迪急切地问。
+“容易得很。”奶奶回答，“他的主人正锁鸡舍的当口，我让鲍泽瞟了我一眼。鲍泽大闹起来，布朗农夫家的男孩自然赶紧跑出来看个究竟。他急急忙忙，顾不上关那扇门，过后又把这事忘得一干二净——要么就想着开不开不要紧。至于我自己，当然，我连一星半点儿也没让他瞧见。”
+“那当然。”雷迪说。
 
 ## XXIV A Midnight Visit / 午夜的造访
 
@@ -7213,11 +7209,11 @@ So they trotted to a point where they could see Farmer Brown's house, and there 
 "Not yet, Reddy. Not yet," replied Granny. "We've got to give folks time to get sound asleep. If we should get into that henhouse, those hens might make a racket, and if anything like that is going to happen, we want to be sure that Farmer Brown and Farmer Brown's boy are asleep."
 This was sound advice, and Reddy knew it. So with a groan he once more threw himself down on the snow to wait. At last Granny arose, stretched, and looked up at the twinkling stars. "Come on," said she and led the way.
 ===Chinese===
-"急急忙忙，一点好处也没有，雷迪，"她说，"反倒常常吃大亏。肥母鸡晚一点儿吃，跟这会儿吃一样香。上布朗农夫家去，得先拿准上头的人全睡了，不然就是傻。不过让你安心，我告诉你咱们怎么办：咱们到能望见布朗农夫家的房子那儿去，一直盯到最后一盏灯熄掉。"
+“急急忙忙，一点好处也没有，雷迪，”她说，“反倒常常吃大亏。肥母鸡晚一点儿吃，跟这会儿吃一样香。上布朗农夫家去，得先拿准上头的人全睡了，不然就是傻。不过让你安心，我告诉你咱们怎么办：咱们到能望见布朗农夫家的房子那儿去，一直盯到最后一盏灯熄掉。”
 于是他们小跑到一个望得见布朗农夫家的地方，坐下来盯梢。雷迪觉得那些灯永远熄不了似的。可最后还是熄了。
-"走吧，奶奶！"他一蹦而起。
-"还不行，雷迪。还不行。"奶奶回答，"得给人家工夫睡熟。咱们要是进了鸡舍，母鸡们兴许会闹起来。真要闹起来，咱们得拿准布朗农夫和布朗农夫家的男孩都睡熟了才行。"
-这话在理，雷迪明白。于是他唉声叹气地又倒在雪地上等着。终于，奶奶站起身，伸了个懒腰，抬头望了望眨眼的星星。"走吧。"她说着，在前面带路。
+“走吧，奶奶！”他一蹦而起。
+“还不行，雷迪。还不行。”奶奶回答，“得给人家工夫睡熟。咱们要是进了鸡舍，母鸡们兴许会闹起来。真要闹起来，咱们得拿准布朗农夫和布朗农夫家的男孩都睡熟了才行。”
+这话在理，雷迪明白。于是他唉声叹气地又倒在雪地上等着。终于，奶奶站起身，伸了个懒腰，抬头望了望眨眼的星星。“走吧。”她说着，在前面带路。
 ===Original===
 Up back of the barn and around it they stole like two shadows and quite as noiselessly as shadows. They heard Bowser the Hound sighing in his sleep in his snug little house, and grinned at each other. Silently they stole over to the henyard. The gate was open, just as Granny had told Reddy it would be. Across the henyard they trotted swiftly, straight to where more than once in the daytime they had seen the hens come out of the house through a little hole. It was closed. Reddy had expected it would be. Still, he was dreadfully disappointed. He gave it merely a glance.
 "I knew it wouldn't be any use," said he with a half whine.
@@ -7225,15 +7221,15 @@ But Granny paid no attention to him. She went close to the hole and pushed gentl
 "What are you wasting your time there for?" demanded Reddy crossly. "We'd better be off hunting if we would have anything to eat this night."
 ===Chinese===
 他们像两道影子，悄没声儿地上了谷仓后面，绕着谷仓转过去，跟影子一样没有一点声音。他们听见猎犬鲍泽在他那个舒坦的小窝里睡梦中叹息，相视一笑。他们悄悄溜到鸡院。门开着，跟奶奶说的一模一样。他们飞快地穿过鸡院，直奔那个小洞口——白天里，母鸡从那儿出出进进，他们不止一次看见过。洞口关着。雷迪早就料到了。可他还是失望透了。他只瞟了一眼。
-"我就知道白跑。"他带着半声呜咽说。
+“我就知道白跑。”他带着半声呜咽说。
 可奶奶不理他。她凑近洞口，轻轻地推那扇关着洞口的小门。门纹丝不动。跟着她注意到，门边有一道细细的缝。她想拿鼻子挤进去，缝太窄。她又试了试爪子。一只爪尖勾住了门边，门动了一丝一丝。奶奶这就明白了：那扇小门没有闩。奶奶伸直身子趴在地上，动起手来，先用这只爪子，再用那只爪子。不一会儿，她的爪尖又找对了地方，门又挪了一丁点儿。没错，那扇门千真万确没有闩，那道缝也宽了一丝。
-"你在那儿磨蹭什么呢？"雷迪没好气地催，"今晚要想有吃的，咱们最好赶紧打猎去。"
+“你在那儿磨蹭什么呢？”雷迪没好气地催，“今晚要想有吃的，咱们最好赶紧打猎去。”
 ===Original===
 Granny said nothing but kept on working. She had discovered that this was a sliding door. Presently the crack was wide enough for her to get her nose in. Then she pushed and twisted her head this way and that. The little door slowly slid back, and when Reddy turned to speak to her again, for he had had his back to her, she was nowhere to be seen. Reddy just gaped and gaped foolishly. There was no Granny Fox, but there was a black hole where she had been working, and from it came the most delicious smell—the smell of fat hens! It seemed to Reddy that his stomach fairly flopped over with longing. He rubbed his eyes to be sure that he was awake. Then in a twinkling he was inside that hole himself.
 "Sh-h-h, be still!" whispered Old Granny Fox.
 ===Chinese===
 奶奶一声不吭，只管干她的。她已经看出这是一扇推拉门。不多会儿，那道缝宽得能塞进她的鼻子了。她便往里推，脑袋左扭右扭。小门慢慢地滑开了。雷迪又转身要跟她说话——他一直背对着她——却哪儿也找不着她了。雷迪傻愣愣地张着嘴直发呆。狐狸奶奶不见了，只见她干活的地方有一个黑黢黢的洞口，从里面飘出一股顶顶香的味道——肥母鸡的味道！雷迪觉得自己的肚子馋得都翻了个个儿。他揉揉眼睛，弄清自己不是在做梦。然后一眨眼的工夫，他自己也钻进了那个洞口。
-"嘘——别出声！"老狐狸奶奶悄声说。
+“嘘——别出声！”老狐狸奶奶悄声说。
 
 ## XXV A Dinner for Two / 两个人的晚饭
 
@@ -7263,10 +7259,10 @@ Reddy looked a little shamefaced. "Well, if we don't do that, how are we going t
 "You stay right here where you are," snapped Granny, "and take care that you don't make a sound."
 ===Chinese===
 他们仰头望着栖架，母鸡们挤作一团，睡得正香。栖架太高，站在地上够不着，就算雷迪和奶奶后腿站立、伸长了身子也够不着。
-"咱们得把他们弄醒，吓他们一跳，让几个傻东西扑下来，落到咱们捉得着的地方。"雷迪说着，馋得直舔嘴唇。
-"那可万万使不得！"奶奶抢白，"它们会闹翻天，惊醒猎犬鲍泽，鲍泽又要惊醒他的主人。咱们要还想再进来，就万万不能这么办。我还当你多有脑子呢，雷迪。"
-雷迪有点儿挂不住脸。"那，不这么办，咱们怎么捉？咱们又不会飞。"他嘟囔。
-"你就待在你这儿，"奶奶低声喝道，"千万千万别出声。"
+“咱们得把它们弄醒，吓它们一跳，让几个傻东西扑下来，落到咱们捉得着的地方。”雷迪说着，馋得直舔嘴唇。
+“那可万万使不得！”奶奶抢白，“它们会闹翻天，惊醒猎犬鲍泽，鲍泽又要惊醒他的主人。咱们要还想再进来，就万万不能这么办。我还当你多有脑子呢，雷迪。”
+雷迪有点儿挂不住脸。“那，不这么办，咱们怎么捉？咱们又不会飞。”他嘟囔。
+“你就待在你这儿，”奶奶低声喝道，“千万千万别出声。”
 ===Original===
 Then Granny jumped lightly to a little shelf that ran along in front of the nesting boxes. From this she could reach the lower roost on which four fat hens were asleep. Very gently she pushed her head in between two of these and crowded them apart. Sleepily they protested and moved along a little. Granny continued to crowd them. At last one of them stretched out her head to see who was crowding so. Like a flash Granny seized that head, and biddy never knew what had wakened her, nor did she have a chance to waken the others.
 Dropping this hen at Reddy's feet, Granny crowded another until she did the same thing, and just the same thing happened once more. Then Granny jumped lightly down, picked up one of the hens by the neck, slung the body over her shoulder, and told Reddy to do the same with the other and start for home.
@@ -7276,8 +7272,8 @@ This was plain common sense, and Reddy knew it, so without another word he follo
 ===Chinese===
 随后，奶奶轻轻一跳，跳上了下蛋箱前面横着的一条窄板。从那儿，她够得着下面那根栖架，架上睡着四只肥母鸡。她轻轻把脑袋挤进两只母鸡中间，往两边挤。母鸡们睡意浓浓地咕哝着，往边上挪了挪。奶奶接着挤。终于，有一只探出头来，想瞧瞧是谁挤得这么凶。说时迟那时快，奶奶一口咬住了那颗脑袋。那母鸡到死也不知道是什么把自己弄醒了，更没有机会弄醒别的鸡。
 奶奶把这只母鸡撂在雷迪脚边，又去挤另一只，挤得它也探出头来，同样的事又发生了一回。然后，奶奶轻轻跳下来，叼住一只母鸡的脖子，把鸡身子甩上肩头，叫雷迪把另一只也照这么办，动身回家。
-"有这机会，不多捉几只？"雷迪嘟囔。
-"够了就是够了。"奶奶回敬，"咱们弄到了两个人的晚饭，到目前为止谁也不知道。兴许这两只丢不了，往后哪夜咱们还有机会再来。走喽。"
+“有这机会，不多捉几只？”雷迪嘟囔。
+“够了就是够了。”奶奶回敬，“咱们弄到了两个人的晚饭，到目前为止谁也不知道。兴许人家不会发觉少了这两只，往后哪夜咱们还有机会再来。走喽。”
 这话实实在在在理，雷迪明白。于是他二话不说，跟着老狐狸奶奶从来路出去，然后回了家，吃上了他好久好久以来最香的一顿晚饭。
 
 ## XXVI Farmer Brown's Boy Sets a Trap / 布朗农夫家的男孩下了夹子
@@ -7306,17 +7302,17 @@ Now at just that very time over in their home, Granny and Reddy Fox were talking
 "But I don't believe Farmer Brown's boy has missed those two chickens, and I don't see any reason at all why we shouldn't go back there tonight and get two more if he is stupid enough to leave that gate and little door open," whined Reddy.
 "Maybe he hasn't missed those two, but if we should take two more he certainly would miss them, and he would guess what had become of them, and that might get us into no end of trouble," snapped Granny. "We are not starving now, and the best thing for us to do is to keep away from that henhouse until we can't get anything to eat anywhere else, Now you mind what I tell you, Reddy, and don't you dare go near there."
 ===Chinese===
-"哈！"不一会儿他说道，举起两根红毛，那是他在门边上找到的。"哈！我猜得一点儿不错。昨儿夜里我粗心，没闩这扇门，院门也没关。狐狸雷迪来过了，那两只母鸡的下落，这下我明白了。粗心的报应，怪我自己。再说句实话，那两只母鸡给他的好处，只怕真比给我的大，这苦日子的冬天，可怜的家伙要糊口，想必也真不容易。可我不能让他接着偷，那是万万不行的。我要是夜夜都把鸡关严实、不粗心，他就偷不着。可意外总免不了，我说不定会跟昨儿夜里一样——以为锁上了，其实没锁。我不乐意给雷迪下夹子，可我得教训教训这个小无赖。不教训，他会越来越胆大，到后来大白天的鸡都保不住。"
-恰恰就在这个时候，在他们的家里，狐狸奶奶和雷迪正商量着往后的打算，精明的老奶奶正告诉雷迪：有段时间得离那鸡院远远的，这有多要紧。"咱们吃了一顿好晚饭，一顿美极了的晚饭；咱们要是够聪明，兴许还能从原处再弄着好几顿这样的好饭。"她说，"可要是太贪，就肯定弄不着了。"
-"可我不信布朗农夫家的男孩会发觉少了两只鸡。他要是蠢得又把院门和小门敞着，咱们今晚就回去再弄两只，我看不出有什么不行的。"雷迪呜呜地说。
-"这两只他兴许还没发觉，可咱们要是再拿两只，他准会发觉，还会猜出它们的下落，那就够咱们受的了。"奶奶抢白，"咱们这会儿又不是在挨饿，顶好的办法就是离那鸡舍远远的，等哪儿都找不着吃的了再说。听我的话，雷迪，你敢往那儿去试试。"
+“哈！”不一会儿他说道，举起两根红毛，那是他在门边上找到的。“哈！我猜得一点儿不错。昨儿夜里我粗心，没闩这扇门，院门也没关。狐狸雷迪来过了，那两只母鸡的下落，这下我明白了。粗心的报应，怪我自己。再说句实话，那两只母鸡给他的好处，只怕真比给我的大，这苦日子的冬天，可怜的家伙要糊口，想必也真不容易。可我不能让他接着偷，那是万万不行的。我要是夜夜都把鸡关严实、不粗心，他就偷不着。可意外总免不了，我说不定会跟昨儿夜里一样——以为锁上了，其实没锁。我不乐意给雷迪下夹子，可我得教训教训这个小无赖。不教训，他会越来越胆大，到后来大白天的鸡都保不住。”
+恰恰就在这个时候，在他们的家里，狐狸奶奶和雷迪正商量着往后的打算，精明的老奶奶正告诉雷迪：有段时间得离那鸡院远远的，这有多要紧。“咱们吃了一顿好晚饭，一顿美极了的晚饭；咱们要是够聪明，兴许还能从原处再弄着好几顿这样的好饭。”她说，“可要是太贪，就肯定弄不着了。”
+“可我不信布朗农夫家的男孩会发觉少了两只鸡。他要是蠢得又把院门和小门敞着，咱们今晚就回去再弄两只，我看不出有什么不行的。”雷迪呜呜地说。
+“这两只他兴许还没发觉，可咱们要是再拿两只，他准会发觉，还会猜出它们的下落，那就够咱们受的了。”奶奶抢白，“咱们这会儿又不是在挨饿，顶好的办法就是离那鸡舍远远的，等哪儿都找不着吃的了再说。听我的话，雷迪，你敢往那儿去试试。”
 ===Original===
 Reddy promised, and so it came about that Farmer Brown's boy hunted up a trap all for nothing so far as Reddy and Granny were concerned. Very carefully he bound strips of cloth around the jaws of the trap, for he couldn't bear to think of those cruel jaws cutting into the leg of Reddy, should he happen to get caught. You see, Farmer Brown's boy didn't intend to kill Reddy if he should catch him, but to make him a prisoner for a while and so keep him out of mischief. That night he hid the trap very cunningly just inside the henhouse where anyone creeping through that little hole made for the hens to go in and out would be sure to step in it. Then he purposely left the little sliding door open part way as if it had been forgotten, and he also left the henyard gate open just as he had done the night before.
 "There now, Master Reddy," said he, talking to himself, "I rather think that you are going to get into trouble before morning."
 And doubtless Reddy would have done just that thing but for the wisdom of sly old Granny.
 ===Chinese===
 雷迪答应了。于是，布朗农夫家的男孩翻出一副夹子，这对雷迪和奶奶来说，完全白忙一场。他非常小心地用布条把夹子的夹口缠了一圈，一想到万一雷迪被夹住，那狠巴巴的夹口会咬进他的腿，他就于心不忍。你知道，布朗农夫家的男孩并不打算捉住雷迪就打死他，只想让他做一阵子囚徒，免得他出去捣乱。那天夜里，他把夹子藏得非常巧妙，就藏在鸡舍里头，凡是从那个专供母鸡进出的小洞口爬进来的，保准一脚踩上。然后，他故意让小推拉门半开着，像是忘了关，鸡院门也照昨儿夜里那样敞着。
-"好啦，雷迪少爷，"他自言自语，"我琢磨着，天亮之前你就要倒霉喽。"
+“好啦，雷迪少爷，”他自言自语，“我琢磨着，天亮之前你就要倒霉喽。”
 要不是精明的老狐狸奶奶有见识，雷迪多半真就撞上去了。
 
 ## XXVII Prickly Porky Takes a Sun Bath / 豪猪针刺晒太阳
@@ -7336,22 +7332,22 @@ The long hard winter had passed, and Spring had come. Prickly Porky the Porcupin
 > 狐狸奶奶
 
 漫长严酷的冬天过去了，春天来了。豪猪针刺从一棵高高的白杨树上爬下来，慢慢舒展身子。他吃腻了。在树梢上荡来荡去，也荡腻了。
-"我看我去晒晒太阳吧。"豪猪针刺说，懒洋洋地朝绿森林边上走去，找个太阳晒得暖洋洋、亮堂堂的地方。
+“我看我去晒晒太阳吧。”豪猪针刺说，懒洋洋地朝绿森林边上走去，找个太阳晒得暖洋洋、亮堂堂的地方。
 ===Original===
 Now Prickly Porky's stomach was very, very full. He was fat and naturally lazy, so when he came to the doorstep of an old house just on the edge of the Green Forest he sat down to rest. It was sunny and warm there, and the longer he sat the less like moving he felt. He looked about him with his dull eyes and grunted to himself.
 "It's a deserted house. Nobody lives here, and I guess nobody'll care if I take a nap right here on the doorstep," said Prickly Porky to himself. "And I don't care if they do," he added, for Prickly Porky the Porcupine was afraid of nobody and nothing.
 So Prickly Porky made himself as comfortable as possible, yawned once or twice, tried to wink at jolly, round, red Mr. Sun, who was winking and smiling down at him, and then fell fast asleep right on the doorstep of the old house.
 ===Chinese===
-要知道，针刺的肚子饱得很、很很饱。他胖，天生又懒，走到绿森林边上一座老房子的门口台阶，就坐下来歇脚。那儿又向阳又暖和，坐得越久，他越不想动。他用那双迟钝的眼睛四下望了望，自顾自地哼哼。
-"这是座没人住的房子。这儿谁也不住，我就在这门口台阶上打个盹儿，想来也没人管。"豪猪针刺自言自语，"就算有人管，我也不在乎。"他又添了一句，因为豪猪针刺天不怕地不怕。
-于是，针刺把自己安顿得舒舒服服，打了一两个哈欠，朝正在冲他眨眼微笑的快乐、圆滚滚、红彤彤的太阳先生也眨了眨眼，然后就在那座老房子的门口台阶上呼呼睡着了。
+要知道，针刺的肚子饱得很、非常非常饱。他胖，天生又懒，走到绿森林边上一座老房子的门口台阶，就坐下来歇脚。那儿又向阳又暖和，坐得越久，他越不想动。他用那双迟钝的眼睛四下望了望，自顾自地哼哼。
+“这是座没人住的房子。这儿谁也不住，我就在这门口台阶上打个盹儿，想来也没人管。”豪猪针刺自言自语，“就算有人管，我也不在乎。”他又添了一句，因为豪猪针刺天不怕地不怕。
+于是，针刺把自己安顿得舒舒服服，打了一两个哈欠，朝正在冲他眨眼微笑的快乐、圆滚滚、红彤彤的太阳公公也眨了眨眼，然后就在那座老房子的门口台阶上呼呼睡着了。
 ===Original===
 Now the old house had been deserted. No one had lived in it for a long, long time, a very long time indeed. But it happened that, the night before, old Granny Fox and Reddy Fox had had to move out of their nice home on the edge of the Green Meadows because Farmer Brown's boy had found it. Reddy was very stiff and sore, for he had been shot by a hunter. He was so sore he could hardly walk, and could not go very far. So old Granny Fox had led him to the old deserted house and put him to bed in that.
 "No one will think of looking for us here, for everyone knows that no one lives here," said old Granny Fox, as she made Reddy as comfortable as possible.
 As soon as it was daylight, Granny Fox slipped out to watch for Farmer Brown's boy, for she felt sure that he would come back to the house they had left, and sure enough he did. He brought a spade and dug the house open, and all the time old Granny Fox was watching him from behind a fence corner and laughing to think that she had been smart enough to move in the night.
 ===Chinese===
 要知道，那座老房子早就没人住了，很久很久没人住了，实实在在很久了。可偏偏就在头天夜里，老狐狸奶奶和雷迪不得不搬出他们在绿草地边上的好家，因为布朗农夫家的男孩找到了它。雷迪浑身又僵又疼，他挨了猎人一枪。疼得他几乎走不了路，也走不远。于是老狐狸奶奶把他领到那座没人住的老房子里，安顿他上了床。
-"谁也不会想到上这儿来找咱们，因为谁都知道这儿没人住。"老狐狸奶奶说，一边把雷迪安顿得尽可能舒舒服服。
+“谁也不会想到上这儿来找咱们，因为谁都知道这儿没人住。”老狐狸奶奶说，一边把雷迪安顿得尽可能舒舒服服。
 天一亮，狐狸奶奶就溜出去盯着布朗农夫家的男孩，她满心相信他会回到他们搬出来的那个家，果然他来了。他扛着一把铁锹，把那房子挖开了。而这整个工夫，老狐狸奶奶就躲在篱笆角后面看着他，心想自己够聪明，连夜搬了家，直想笑。
 ===Original===
 But Reddy Fox didn't know anything about this. He was so tired that he slept and slept and slept. It was the middle of the morning when finally he awoke. He yawned and stretched, and when he stretched he groaned because he was so stiff and sore. Then he hobbled up toward the doorway to see if old Granny Fox had left any breakfast outside for him.
@@ -7361,8 +7357,8 @@ Just then he ran bump into something. "Wow!" screamed Reddy Fox, and clapped bot
 ===Chinese===
 可这些雷迪一点儿也不知道。他太累了，睡啊睡啊睡啊。直到快晌午才终于醒来。他打个哈欠，伸个懒腰，一伸懒腰就哼哼，因为浑身又僵又疼。然后他一瘸一拐地朝门口挪，看看老狐狸奶奶是不是在外头给他留了早饭。
 里面黑，黑极了。雷迪纳闷了。难道天没亮他就起来了——他并没有自己想的睡得那么久？兴许他睡了一整天，这会儿又是夜里了。哎呀，他可真饿啊！
-"但愿奶奶给我捉了一只又好又肥的鸡。"雷迪想着，口水都出来了。
-就在这时，他一头撞上了什么东西。"哎哟！"狐狸雷迪尖叫一声，两只前爪捂住鼻子。有个东西扎进了鼻子。那是豪猪针刺藏在长外套里的一根尖尖的小刺。狐狸雷迪这才明白老房子里为什么这么黑。豪猪针刺把门洞堵严实了。
+“但愿奶奶给我捉了一只又好又肥的鸡。”雷迪想着，口水都出来了。
+就在这时，他一头撞上了什么东西。“哎哟！”狐狸雷迪尖叫一声，两只前爪捂住鼻子。有个东西扎进了鼻子。那是豪猪针刺藏在长外套里的一根尖尖的小刺。狐狸雷迪这才明白老房子里为什么这么黑。豪猪针刺把门洞堵严实了。
 
 ## XXVIII Prickly Porky Enjoys Himself / 豪猪针刺自得其乐
 
@@ -7383,7 +7379,7 @@ Now Prickly Porky does not love Reddy Fox, and the more Reddy begged and scolded
 
 豪猪针刺自得其乐，这毫无疑问。他横躺在一座老房子的门洞里——正是老狐狸奶奶出生的那座房子。他在门口台阶上躺下打盹儿晒太阳的时候，只当那老房子还空着呢。后来他睡着了，却被雷迪吵醒了——雷迪一直睡在老房子里，出不来，因为针刺挡着道。
 要知道，豪猪针刺可不喜欢雷迪，雷迪越是哀求、越是叫骂、越是骂骂咧咧，针刺越是咯咯地乐。想想吧，他把狐狸雷迪困住了，这玩笑开得多妙！他打定主意要让雷迪在里面待上好一阵子，就为逗他、叫他不好受。你知道，针刺记得清清楚楚，狐狸雷迪没少欺负那些比他弱小、比他没本事的草地和森林的小家伙。
-"这对他有好处。实实在在对他有好处。"豪猪针刺说，把藏在长外套里的一千根小刺抖得哗哗响，因为他知道，光是那声响，就够雷迪吓得发抖的。
+“这对他有好处。实实在在对他有好处。”豪猪针刺说，把藏在长外套里的一千根小刺抖得哗哗响，因为他知道，光是那声响，就够雷迪吓得发抖的。
 ===Original===
 Suddenly Prickly Porky pricked up his funny little short ears. He heard the deep voice of Bowser the Hound, and it was coming nearer and nearer. Prickly Porky chuckled again.
 "I guess Mr. Bowser is going to have a surprise; I certainly think he is," said Prickly Porky as he made all the thousand little spears stand out from his long coat till he looked like a funny great chestnut burr.
@@ -7393,9 +7389,9 @@ All the time Bowser the Hound was backing away as fast as he could. Then he turn
 Slowly Prickly Porky unrolled, and his little eyes twinkled as he watched Bowser the Hound run away.
 ===Chinese===
 忽然，豪猪针刺竖起了他那对好笑的短耳朵。他听见了猎犬鲍泽低沉的嗓音，而且越来越近。豪猪针刺又咯咯乐了。
-"我看鲍泽先生要吃一惊了；我看他是要吃一惊。"豪猪针刺说着，把那一千根小刺全都从长外套里竖起来，竖得自己像一个大大的、好笑的板栗球。
+“我看鲍泽先生要吃一惊了；我看他是要吃一惊。”豪猪针刺说着，把那一千根小刺全都从长外套里竖起来，竖得自己像一个大大的、好笑的板栗球。
 猎犬鲍泽真的吃了一惊。他正追着狐狸雷迪的味儿，差点儿一头撞上豪猪针刺才看见他。光是一千根小刺的样子，就叫一股股凉气顺着鲍泽的脊梁骨你追我赶，一直窜到尾巴尖，因为他记得从前的某一次，有几根小刺扎进了他的嘴唇和嘴里，拔出来的时候疼得要命。打那以后，他对豪猪针刺敬重得不得了。
-"嗷！"猎犬鲍泽尖叫一声，猛地站住，"对不住，豪猪针刺，对不住，我不知道您在这儿打盹儿。"
+“嗷！”猎犬鲍泽尖叫一声，猛地站住，“对不住，豪猪针刺，对不住，我不知道您在这儿打盹儿。”
 鲍泽一边说，一边飞快地往后退。退着退着，他转过身，夹起尾巴，真的逃了。
 豪猪针刺慢悠悠地舒展开身子，望着猎犬鲍泽逃跑的背影，小眼睛一闪一闪。
 ===Original===
@@ -7421,12 +7417,12 @@ Instead of stepping over him, Granny Fox backed away.
 > 我只团起身子抖抖刺，
 > 发抖的就成了鲍泽自己。
 豪猪针刺这么说着，放声大笑。就在这时，他听见一阵轻轻的脚步声，转身看是谁来了。是老狐狸奶奶。她看见鲍泽逃走了，这会儿急着打听雷迪平安不平安。
-"早上好。"狐狸奶奶说，小心地不靠得太近。
-"早上好。"豪猪针刺回答，偷偷憋着笑。
-"我累得很，想进我家里去；劳驾您挪一挪行吗？"狐狸奶奶问。
-"哦！"豪猪针刺叫道，"这是您的家呀？我还当您住在绿草地那边呢。"
-"从前是，不过我搬家了。请让我进去吧。"狐狸奶奶回答。
-"行啊，行啊。别管我，狐狸奶奶。就打我身上跨过去吧。"豪猪针刺说，又笑了笑，同时把小刺抖得哗哗响。
+“早上好。”狐狸奶奶说，小心地不靠得太近。
+“早上好。”豪猪针刺回答，偷偷憋着笑。
+“我累得很，想进我家里去；劳驾您挪一挪行吗？”狐狸奶奶问。
+“哦！”豪猪针刺叫道，“这是您的家呀？我还当您住在绿草地那边呢。”
+“从前是，不过我搬家了。请让我进去吧。”狐狸奶奶回答。
+“行啊，行啊。别管我，狐狸奶奶。就打我身上跨过去吧。”豪猪针刺说，又笑了笑，同时把小刺抖得哗哗响。
 狐狸奶奶没有从他身上跨过去，反倒步步后退。
 
 ## XXIX The New Home in the Old Pasture / 老牧场上的新家
@@ -7456,26 +7452,26 @@ Reddy could hear Prickly Porky chuckle. Then Prickly Porky repeated as if to him
 >
 > 狐狸奶奶
 
-要知道，要把一个人关在黑漆漆的地方独自想想心事，什么法子也比不过这个。雷迪心里有个声音悄悄开了腔。"你要不是逞能、卖弄，就不会给自己和老狐狸奶奶惹来这一大堆麻烦。"那声音说。
-"我知道。"雷迪高声回答，忘了那不过是他心里的一个小声音。
-"你知道什么？"豪猪针刺问。他还在把雷迪关在里面、奶奶挡在外面呢，雷迪说的话全叫他听见了。
-"不关你的事！"雷迪抢白。
+要知道，要把一个人关在黑漆漆的地方独自想想心事，什么法子也比不过这个。雷迪心里有个声音悄悄开了腔。“你要不是逞能、卖弄，就不会给自己和老狐狸奶奶惹来这一大堆麻烦。”那声音说。
+“我知道。”雷迪高声回答，忘了那不过是他心里的一个小声音。
+“你知道什么？”豪猪针刺问。他还在把雷迪关在里面、奶奶挡在外面呢，雷迪说的话全叫他听见了。
+“不关你的事！”雷迪抢白。
 雷迪听得见针刺咯咯地笑。随后，针刺用一种古怪的、哑哑的嗓音，像自言自语似的，念叨起来：
-> "无礼从来不上算，
+> “无礼从来不上算，
 > 放肆占不了半点便宜。
 > 客气永远最要紧，
 > 别让坏心眼儿占了上风。
 > 心里要真存着那个念头，
 > 最好把它藏得严严实实；
 > 想赢就得陪着笑，
-> 输了的更得咧嘴笑。"
+> 输了的更得咧嘴笑。”
 ===Original===
 Reddy pretended that he hadn't heard. Prickly Porky continued to chuckle for a while and finally Reddy fell asleep. When he awoke it was to find that Prickly Porky had left and old Granny Fox had brought him something to eat.
 Just as soon as Reddy Fox was able to travel he and Granny had moved to the Old Pasture. The Old Pasture is very different from the Green Meadows or the Green Forest. Yes, indeed, it is very, very different. Reddy Fox thought so. And Reddy didn't like the change—not a bit. All about were great rocks, and around and over them grew bushes and young trees and bull-briars with long ugly thorns, and blackberry and raspberry canes that seemed to have a million little hooked hands, reaching to catch in and tear his red coat and to scratch his face and hands. There were little open places where wild-eyed young cattle fed on the short grass. They had made many little paths all crisscross among the bushes, and when you tried to follow one of these paths you never could tell where you were coming out.
 No, Reddy Fox did not like the Old Pasture at all. There was no long, soft green grass to lie down in. And it was lonesome up there. He missed the little people of the Green Meadows and the Green Forest. There was no one to bully and tease. And it was such a long, long way from Farmer Brown's henyard that old Granny Fox wouldn't even try to bring him a fat hen. At least, that's what she told Reddy.
 ===Chinese===
 雷迪装作没听见。豪猪针刺咯咯乐了一阵，雷迪终于睡着了。醒来时，他发现针刺已经走了，老狐狸奶奶还给他带了吃的回来。
-狐狸雷迪的伤一好，能上路了，他和奶奶就搬到了老牧场。老牧场跟绿草地、绿森林大不一样。是啊，真的，非常非常不一样。雷迪就是这么想的。雷迪不喜欢这个变化——一点儿也不喜欢。四下里全是巨大的石头，石头四周和顶上长着灌木、小树，长着长着难看的长刺的刺藤，还有黑莓和覆盆子的藤条，那些藤条像有一百万只小钩子手，一伸手就要钩住、撕扯他的红外套，抓花他的脸和爪子。还有一小块一小块的空地，瞪着野眼睛的小牛在短草地上吃草。灌木丛当中，牛群踩出了许多纵横交错的小道，你顺着其中一条走，永远说不准会走到哪儿去。
+狐狸雷迪的伤一好，能上路了，他和奶奶就搬到了老牧场。老牧场跟绿草地、绿森林大不一样。是啊，真的，非常非常不一样。雷迪就是这么想的。雷迪不喜欢这个变化——一点儿也不喜欢。四下里全是巨大的石头，石头四周和顶上长着灌木、小树，长着难看的长刺的刺藤，还有黑莓和覆盆子的藤条，那些藤条像有一百万只小钩子手，一伸手就要钩住、撕扯他的红外套，抓花他的脸和爪子。还有一小块一小块的空地，瞪着野眼睛的小牛在短草地上吃草。灌木丛当中，牛群踩出了许多纵横交错的小道，你顺着其中一条走，永远说不准会走到哪儿去。
 是啊，雷迪一点儿也不喜欢老牧场。这儿没有又长又软的绿草地可以躺。这地方又冷清。他想念绿草地和绿森林的小家伙们。这儿没有谁可以欺负、可以捉弄。这儿离布朗农夫家的鸡院又远、又远，老狐狸奶奶连给他叼只肥母鸡都不肯试一试。至少，她对雷迪是这么说的。
 ===Original===
 The truth is, wise old Granny Fox knew that the very best thing she could do was to stay away from Farmer Brown's for a long time. She knew that Reddy couldn't go down there, because he was still too lame and sore to travel such a long way, and she hoped that by the time Reddy was well enough to go, he would have learned better than to do such a foolish thing as to try to show off by stealing a chicken in broad daylight, as he had when he brought all this trouble on them.
@@ -7486,8 +7482,8 @@ Reddy hung his head. "I don't care!" he said, which was very, very foolish, beca
 And here we will leave wise Old Granny Fox and Reddy, safe, even if they do not like their new home. You see, Lightfoot the Deer is getting jealous. He thinks there should be some books about the people of the Green Forest, and that the first one should be about him. And because we all love Lightfoot the Deer, the very next book is to bear his name.
 ===Chinese===
 说真的，睿智的老狐狸奶奶心里明白，眼下最好的办法就是离布朗农夫家远远的，躲上好长一段时间。她知道雷迪去不了那儿，因为他还是瘸的、疼的，走不了那么远的路；她盼望等雷迪养好了、去得了了，他也学乖了，不会再干那种蠢事——大白天的偷一只鸡来显本事，就是那一次，给他们招来了这一切祸事。
-在绿草地上的时候，狐狸奶奶和雷迪的家在一座小圆丘上——你知道，小圆丘就是小小的矮山包——他们坐在门口台阶上，就能望遍整个绿草地。那地方从前美极了、美极了。他们在高高的绿草里踩出了一条条可爱的小道，毛茛花和雏菊一直长到他们家门口。可在这儿，在老牧场上，狐狸奶奶挑了一丛她能找到的最密的灌木和小树，正当中是一大堆乱石。狐狸奶奶就在乱石深处挖了他们的新家。家就在石头底下。就算到了大晌午，快乐、圆滚滚、红彤彤的太阳先生也难得有几缕长长的亮光找到它。别的时候，那儿又黑又暗。
+在绿草地上的时候，狐狸奶奶和雷迪的家在一座小圆丘上——你知道，小圆丘就是小小的矮山包——他们坐在门口台阶上，就能望遍整个绿草地。那地方从前美极了、美极了。他们在高高的绿草里踩出了一条条可爱的小道，毛茛花和雏菊一直长到他们家门口。可在这儿，在老牧场上，狐狸奶奶挑了一丛她能找到的最密的灌木和小树，正当中是一大堆乱石。狐狸奶奶就在乱石深处挖了他们的新家。家就在石头底下。就算到了大晌午，快乐、圆滚滚、红彤彤的太阳公公也难得有几缕长长的亮光找到它。别的时候，那儿又黑又暗。
 可不，狐狸雷迪一点儿也不喜欢他的新家，可他一说出口，老狐狸奶奶就赏了他两个耳刮子。
-"咱们如今落到这步田地，全是你自己的错。"她说，"这是咱们唯一安全的地方。布朗农夫家的男孩永远不会找到这个家，就算找到了，也挖不进来，不像在绿草地上的老家那样。到了这儿，就得待在这儿，全怪一只傻小狐狸自以为比谁都聪明，非要去显摆。"
-雷迪耷拉下脑袋。"我才不在乎呢！"他说。这话傻透了，你知道，他其实在乎得不得了。
+“咱们如今落到这步田地，全是你自己的错。”她说，“这是咱们唯一安全的地方。布朗农夫家的男孩永远不会找到这个家，就算找到了，也挖不进来，不像在绿草地上的老家那样。到了这儿，就得待在这儿，全怪一只傻小狐狸自以为比谁都聪明，非要去显摆。”
+雷迪耷拉下脑袋。“我才不在乎呢！”他说。这话傻透了，你知道，他其实在乎得不得了。
 讲到这里，我们就把睿智的老狐狸奶奶和雷迪留在这儿了——平平安安的，哪怕他们并不喜欢这个新家。要知道，白尾鹿轻足吃醋了。他觉得绿森林的伙伴们也该有几本书，而头一本就该写他。因为大家都爱白尾鹿轻足，紧接着的下一本书，就用他的名字啦。

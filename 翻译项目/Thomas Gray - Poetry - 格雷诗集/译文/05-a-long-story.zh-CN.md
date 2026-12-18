@@ -44,11 +44,11 @@ My grave Lord-keeper led the brawls;11
 The seal, and maces, danced before him.
 
 ===Chinese===
-宽阔的厅堂里，他常在
+宽阔的厅堂里，年过
 
-度过了五十个寒冬之后，
+五十个寒冬之后，
 
-领起庄重大法官的轮舞；11
+我那庄严的大法官常领起轮舞；11
 
 国玺与权杖在他前头起舞。
 
@@ -650,4 +650,4 @@ And keep my Lady from her rubbers.
 
 他们恨不得一直唱到永永远远——
 
-也愿别误了夫人的牌局全局。
+也愿别耽误夫人打她的牌局。

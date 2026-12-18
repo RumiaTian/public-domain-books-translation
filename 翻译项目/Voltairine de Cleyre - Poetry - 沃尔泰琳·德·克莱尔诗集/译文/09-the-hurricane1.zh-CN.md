@@ -1,4 +1,4 @@
-## The Hurricane1 / 飓风（一）
+## The Hurricane1 / 飓风¹
 
 ===Original===
 > "We are the birds of the coming storm."
@@ -62,7 +62,7 @@ It wafts o'er lifted hands.
 
 你的呻吟还很低微。
 
-离弃你的沙滩吧！
+你的沙滩一片荒凉！
 
 你的气息还未变得灼热，
 
@@ -196,4 +196,4 @@ Sea Isle City, NJ, August, 1889.
 
 *你自己应允了自己的祈祷。*
 
-新泽西州海岛城，1889年8月。
+新泽西州海岛城，1889 年 8 月。

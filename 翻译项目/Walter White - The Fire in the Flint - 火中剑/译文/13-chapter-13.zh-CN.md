@@ -34,7 +34,7 @@ He sat down. A salvo of applause greeted him. A Daniel had arisen to lead them! 
 ===Chinese===
 「你们这些做丈夫的、做儿子的、做兄弟的——三年前，人家叫你们去为自由、为正义、为民主打仗！如今你们得到这些了吗？」回答他的是一声炸雷般的「没有！」「那你们打算怎么办？」他追问。「单枪匹马，你们什么也办不成！组织起来，你们就能为自由奋力一击——不光是为你们自己，更是为千千万万尚未出生的有色人孩子！有史以来，没有一个种族的自由和权利是别人用银盘子端到它面前的——这样的权利，只有当人愿意去挣扎、去牺牲、去流汗、必要时去送命，才能到手！今晚我就在这儿号召你们，加入这一运动——它迟早要从我们手脚上砸断那捆绑着我们的镣铐，好让我们作为一个种族一同前行，走向我们渴慕已久、也被剥夺了已久的那更大的自由！只有奴隶和懦夫才哼哼唧唧、伸手乞讨！真正的男人和女人，他们立得稳、站得直，一路向前、向上，挣扎奋斗，直到达到目标！」他有意顿了一顿，全场鸦雀无声。他把全场扫视了足有一分钟，然后以清亮的嗓音发问：「你们要做什么——奴隶，还是人？」
 
-他坐下了。一阵雷鸣般的掌声向他涌来。一位但以理[1]在他们中间兴起，要引领他们了！在听众的眼里、心里，肯尼思有了新的分量，也添了新的亲厚。他听见了他们马其顿人的呼声[2]，并作出了回应。
+他坐下了。一阵雷鸣般的掌声向他涌来。一位但以理（《圣经》中以智慧引领族人的先知）在他们中间兴起，要引领他们了！在听众的眼里、心里，肯尼思有了新的分量，也添了新的亲厚。他听见了他们马其顿人的呼声（典出《使徒行传》，喻迫切求助之声），并作出了回应。
 
 ===Original===
 As he mopped his brow, Kenneth felt that he had made a good beginning, although he was a bit ashamed of having made so direct an appeal at the end to emotion instead of to reason. At the same time he knew that it had been necessary. “’Rousements” were absolutely essential to awaken the response needed to get the cooperative societies under way. Without them his humble audience might not have been aroused to the point of action that was so necessary.
@@ -54,7 +54,7 @@ It was a perfect night—one created for making love. A soft light filtered thro
 ===Chinese===
 会后，菲利普斯先生应了威尔逊先生的邀请，搭他的车回去。肯尼思并不反对——这倒让他能和简单独待在一起。他们一边朝汽车走，一边说着方才的会。简轻轻捏了捏肯尼思的手。「哦，肯尼思，你太棒了！」她说。
 
-这是个完美的夜晚——一个天生为谈情说爱而造的夜晚。柔和的光透过树叶筛下来，在地上投下花边般的阴影。空气柔软而慵懒，只有南方春天的夜晚才能这样，柔软而爱抚，像婴儿的小手摸在脸上一样。近处飘来金银花、月橘、木兰和玫瑰混合在一起的香气。整个世界仿佛都已安睡。除了反舌鸟[3]婉转啼鸣——那声音之美，一如丝绒般嗓音饱满的小提琴的低泣——以及渐行渐远、正离开这座如今已空荡荡的教堂的人群的说话声，再没有什么惊扰这一片空气。要抵御这样一个完美夜晚的魔力，需要比肯尼思硬气得多的男人。他并非多愁善感到肉麻的那种人——相反，他讨厌那种痴情种子的男人，眼睛骨碌碌转，见着哪位姑娘都凑到人家耳边，低声说些空洞、愚蠢的奉承话。可在另一方面，他对女人简直惊人地无知。小时候，他极怕招惹邻里的小女孩，宁可把时间都花在打棒球、弹玻璃珠上。这份羞怯一辈子也没完全离开过他。从少年时起，他这一生只有过一种强烈的激情——这股激情占据了他每一念的心思，他一切的抱负都围绕着它——那就是成为一名伟大外科医生的渴望与决心。他唯一一次认真走进谈情说爱这一领域，是和纽约那个姑娘的一段情，可那段情并没在他身上扎下足够深的根，没能留下多深的印记。它来去都那么快，以至于他从中所得的，对于「亲昵（petting）」这门美国大运动而言，几乎谈不上什么经验。因此，他很容易就一头栽进对简的热恋里——因为事实上，除妹妹之外，简是他生命中第一个不只是萍水相逢走进来的姑娘。
+这是个完美的夜晚——一个天生为谈情说爱而造的夜晚。柔和的光透过树叶筛下来，在地上投下花边般的阴影。空气柔软而慵懒，只有南方春天的夜晚才能这样，柔软而爱抚，像婴儿的小手摸在脸上一样。近处飘来金银花、栀子花、木兰和玫瑰混合在一起的香气。整个世界仿佛都已安睡。除了反舌鸟（mockingbird）婉转啼鸣——那声音之美，一如丝绒般嗓音饱满的小提琴的低泣——以及渐行渐远、正离开这座如今已空荡荡的教堂的人群的说话声，再没有什么惊扰这一片空气。要抵御这样一个完美夜晚的魔力，需要比肯尼思硬气得多的男人。他并非多愁善感到肉麻的那种人——相反，他讨厌那种痴情种子的男人，眼睛骨碌碌转，见着哪位姑娘都凑到人家耳边，低声说些空洞、愚蠢的奉承话。可在另一方面，他对女人简直惊人地无知。小时候，他极怕招惹邻里的小女孩，宁可把时间都花在打棒球、弹玻璃珠上。这份羞怯一辈子也没完全离开过他。从少年时起，他这一生只有过一种强烈的激情——这股激情占据了他每一念的心思，他一切的抱负都围绕着它——那就是成为一名伟大外科医生的渴望与决心。他唯一一次认真走进谈情说爱这一领域，是和纽约那个姑娘的一段情，可那段情并没在他身上扎下足够深的根，没能留下多深的印记。它来去都那么快，以至于他从中所得的，对于「亲昵（petting）」这门美国大运动而言，几乎谈不上什么经验。因此，他很容易就一头栽进对简的热恋里——因为事实上，除妹妹之外，简是他生命中第一个不只是萍水相逢走进来的姑娘。
 
 ===Original===
 Jane, on the other hand, had, innocently enough, flirted as every pretty girl (and many who are not pretty) will do. She appreciated Kenneth’s fine qualities: he was capable, industrious, and handsome in a way. He annoyed her at times by his almost bovine stupidity in expressing his love. She naturally liked the idea of having the love of a man who is naive, who has not run the whole gamut of emotions in affairs with other girls; yet, also naturally enough, she did expect him to have at least some savoir faire, to be able to win her with some degree of the finesse that every girl wants and expects. She resented his businesslike matter-of-factness in seeking her—as coldly calculating, it seemed to her, as though he were operating on one of his patients. In this she was doing him an injustice. Underneath his surface placidity Kenneth’s love had become a raging flame—he cursed the shell of professional dignity which had crossed over and become a part of himself.
@@ -64,7 +64,7 @@ Thus they walked through the soft spring air, she wishing he would do that which
 ===Chinese===
 简呢，在另一方面，则像每一个漂亮姑娘（许多不算漂亮的也一样）那样，多少也算清白无罪地调过情。她欣赏肯尼思的好品质：他能干、勤勉，有几分英俊。他表达爱意时那种近乎牛一般的木讷，有时也叫她恼火。她自然喜欢这样一个念头：得到一个天真男子的爱——这男子没有在别的姑娘身上跑遍情感的整个音域；然而，同样合乎情理地，她也确实指望他至少有那么一点处世的本事，能够带着每个姑娘都想要、都指望着的那一点手腕来赢得她。他追求她时那副公事公办的实在劲儿，叫她心里有气——那样子冷冷地算计着，她觉得，就像他在给哪一个病人开刀一样。在这一点上，她是冤枉了他。在肯尼思那表面平静之下，他对她的爱已烧成了一片熊熊烈火——他咒骂那层职业尊严的外壳，那外壳不知何时已反过来长进了他自己身上，成了他的一部分。
 
-他们就这样在柔软的春夜里走着，她盼着他做那件事，而他因自己的懵懂，反而觉得那是他所能尝试的最不明智的一件事。人生便是如此，由这一桩桩自相相成的处境构成——一句话、一个眼神、一个本来微不足道的手势，便能在顷刻之间扫净堆积如山的疑虑和误解。
+他们就这样在柔软的春夜里走着，她盼着他做那件事，而他因自己的懵懂，反而觉得那是他所能尝试的最不明智的一件事。人生便是如此，由这一桩桩自相矛盾的处境构成——一句话、一个眼神、一个本来微不足道的手势，便能在顷刻之间扫净堆积如山的疑虑和误解。
 
 ===Original===
 Jane stood, one foot on the ground, the other on the step, her hand resting on the opened door of the car. A faintly provocative smile flitted over her face. Kenneth longed to seize this elusive, seductive girl in his arms, press her close to him, and tell her of his love. She wanted him to. Instead he steeled himself against yielding to the impulse that almost overcame him, and helped her with complete decorum into the car.…
@@ -116,7 +116,7 @@ After the application of restoratives regularly for an hour, she began to show s
 Another wait. Then, at Kenneth’s questioning, she began to tell what had happened. For weeks he had thought but little of her and the tragedy that had taken place in this same house, other events having crowded it out of his mind.
 
 ===Chinese===
-每小时定时地用强心药，过了一个钟头，她开始显出苏醒的迹象。肯尼思紧张地盯着她。又过五分钟，她的眼皮动了动。她低低地呻吟了一声——几乎像是一声呜咽。忽然，她在谵妄的恐惧里尖叫起来：「别让他们再打我啦！别让他们再打我啦？！」痛得在床上扭动。她挣扎着想爬起来，肯尼思坐在床边，在那位老妇人的帮助下，把南希按住、安抚下来。过后她神志清楚了一些。她睁开了眼。眼里有一道认出肯尼思的光，他知道她已苏醒过来了。
+每隔片刻便定时用强心药，这样过了一个钟头，她开始显出苏醒的迹象。肯尼思紧张地盯着她。又过五分钟，她的眼皮动了动。她低低地呻吟了一声——几乎像是一声呜咽。忽然，她在谵妄的恐惧里尖叫起来：「别让他们再打我啦！别让他们再打我啦！」痛得在床上扭动。她挣扎着想爬起来，肯尼思坐在床边，在那位老妇人的帮助下，把南希按住、安抚下来。过后她神志清楚了一些。她睁开了眼。眼里有一道认出肯尼思的光，他知道她已苏醒过来了。
 
 又是一阵等待。后来，在肯尼思的探问下，她开始讲起出了什么事。这几个礼拜以来，他几乎没怎么想过她，也没怎么想过发生在这同一座屋子里的那场悲剧——别的事早已把它从他的脑子里挤了出去。
 
@@ -146,18 +146,6 @@ It was just as Kenneth had suspected. Good God, and these were the self-elected 
 Nancy was resting easily Kenneth, shaken by the fury of his anger, more devastating because he knew that he could do nothing but hurl silent imprecations on the heads of those who had done this deed—impotent because his skin was black and he lived in the South—went home to roll and toss during the few hours of the night which remained before he took the train to Atlanta.
 
 ===Chinese===
-果不其然，正如肯尼思所料。老天爷，这一帮人，就是南方自封的道德捍卫者！就算南希不是什么清白女人——那更大的罪过该算在谁头上——是她，还是乔治·帕克？他如今还能看见他在那银行里——一脸得意，挂着一副虚伪的笑，谈着白人该怎么办才能挡住这些麻烦的「黑鬼（nigger）」[4]，叫他们别再不知天高地厚——谈着要保护「纯洁」的南方女人，免遭「黑皮肤、壮硕的野兽」的侵犯。而那三K党，吹得天花乱坠、四处张扬的骑士精神——竟要二三十个壮汉去围殴、凌辱一个孤身女人，因为她竟「话太多」，谈了她丈夫被残暴、冷血地杀害一事！肯尼思对于组织合作社的那份乐观，开始凉下去——取而代之的，是一种盲目的、无理性的仇恨，是对这些向南希·韦尔下此毒手之人的一腔狂怒。老天爷，他恨不得豁出自己所有的一切，把他们统统抓到一处，一个一个慢慢地弄死——用上他所想得出的所有酷刑！这帮该死的、怯懦的恶鬼！这帮肮脏的、一脸得意的伪君子！
+果不其然，正如肯尼思所料。老天爷，这一帮人，就是南方自封的道德捍卫者！就算南希不是什么清白女人——那更大的罪过该算在谁头上——是她，还是乔治·帕克？他如今还能看见他在那银行里——一脸得意，挂着一副虚伪的笑，谈着白人该怎么办才能挡住这些麻烦的「黑鬼（nigger）」，叫他们别再不知天高地厚——谈着要保护「纯洁」的南方女人，免遭「黑皮肤、壮硕的野兽」的侵犯。而那三K党，吹得天花乱坠、四处张扬的骑士精神——竟要二三十个壮汉去围殴、凌辱一个孤身女人，因为她竟「话太多」，谈了她丈夫被残暴、冷血地杀害一事！肯尼思对于组织合作社的那份乐观，开始凉下去——取而代之的，是一种盲目的、无理性的仇恨，是对这些向南希·韦尔下此毒手之人的一腔狂怒。老天爷，他恨不得豁出自己所有的一切，把他们统统抓到一处，一个一个慢慢地弄死——用上他所想得出的所有酷刑！这帮该死的、怯懦的恶鬼！这帮肮脏的、一脸得意的伪君子！
 
 南希安安稳稳地睡着了。肯尼思却被自己怒火的烈度震撼——而这烈度更叫他崩溃，因为他明白，自己除了在心里默念咒骂这些下毒手的人，什么也做不了——这般无力，是因为他的皮肤是黑的，又住在南方——他回了家，在搭火车去亚特兰大之前那短短几个钟头的夜里，翻来覆去，再也睡不着。
-
----
-
-> 译注：
->
-> [1] **但以理（A Daniel）**：典出《旧约·但以理书》。但以理是犹太被掳至巴比伦的少年，因智慧与解梦之能居异邦高位，被视为领袖与审判者。此处喻肯尼思如一位先知般在他们当中兴起、引领族人。「A Daniel come to judgement」亦为莎剧《威尼斯商人》第四幕中之名句，已成英语喻指「智慧卓越之裁断者/领袖」的典故。
->
-> [2] **马其顿人的呼声（Macedonian cry）**：典出《新约·使徒行传》16:9，保罗夜间见异象，「有一个马其顿人站着求他说：『请你过到马其顿来帮助我们。』」后成英语典故，喻来自远方之迫切求助呼声。此处指肯尼思听见族人的呼救并作出回应。
->
-> [3] **反舌鸟（mockingbird）**：北美常见的模仿鸟，善仿他鸟啼鸣及环境声响，歌声婉转多变。南方春夜常见，其啼鸣在本书中是南方田园夜色的标志意象。
->
-> [4] **nigger（黑鬼）**：此章多处涉及种族贬语与三K党暴行。①银行出纳乔治·帕克口中的「niggers」与「black, burly brutes」，系白人种族主义对黑人的蔑称与污名化刻板印象，作者怀特借此揭露三K党所谓「保护南方女性纯洁」之说的虚伪——乔治·帕克本人即与南希通奸、并枪杀其夫巴德（第6章），却以「黑鬼勃然兴事」「野兽侵犯白人女子」等陈词滥调为自身及白人暴行开脱；②三K党徒以「白人老爷（white gemmen）」自称、对南希施以柏油鞭刑，其「保护白人女性」之意识形态与实际暴行之荒谬反差，作者以冷峻反讽笔调直陈。译文一律保留「黑鬼（nigger）」「有色人（coloured）」之原貌与贬义冲击力不软化，与第1章以来全书处理一致（同杜波依斯项目原则）。又，南希口述遭遇一段用黑人乡村方言（de/do’/dem/mouf/ca’ied/po’ed/he’p/cullud 等），译文以中文乡土口吻传达其惊惧与质朴，不用怪异拼写（与第6章巴德临终口吻、第8章塔克/特雷西陈述、第12章塔克建议之口吻一致）。

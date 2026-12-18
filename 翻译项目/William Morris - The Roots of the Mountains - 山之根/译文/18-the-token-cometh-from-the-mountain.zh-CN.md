@@ -8,17 +8,19 @@ On the morrow he went thither again, and the morn was wild and stormy with drift
 "It is well: ten days she gave me, so that she might be able to send without fail on one of them; she will not fail me."
 
 ===Chinese===
-次日无消息度过；又过一日，面神一早便起，因这一日是他当值守望之首日，他在一个十分晴朗明媚的清晨，早于约定之时便到了少女岗（the Maiden Ward），在那处来来回回地走，却一无消息。于是他颇为沮丧地离去，心中暗自道："难道说到底，那不过是一句谎言、一场戏弄么？"
+
+次日无消息度过；又过一日，面神一早便起，因这一日是他当值守望之首日，他在一个十分晴朗明媚的清晨，早于约定之时便到了少女守（the Maiden Ward），在那处来来回回地走，却一无消息。于是他颇为沮丧地离去，心中暗自道：「难道说到底，那不过是一句谎言、一场戏弄么？」
 
 次日他又去那里，清晨狂风骤雨，雨沫飘飞，低云在地面之上匆匆掠过；虽然日出之时，云在东方稍稍掀起一角，太阳自诸隘口之间升起，穿过那殷红怒号的乱云。这一早同样没给他带来信物的消息，他心中恼怒烦躁：但近暮之时他道：
 
-"也好：她给了我十日之期，以便她必能于其中一日遣人送来；她不会误我的。"
+「也好：她给了我十日之期，以便她必能于其中一日遣人送来；她不会误我的。」
 
 ===Original===
 So again on the morrow he was there betimes, and the morn was windy as on the day before, but the clouds higher and of better promise for the day. Face-of-god walked to and fro on the Maiden Ward, and as he turned toward Burgstead for the tenth time, he heard, as he deemed, a bowstring twang afar off, and even therewith came a shaft flying heavily like a winged bird, which smote a great standing stone on the other side of the way, where of old some chieftain had been buried, and fell to earth at its foot. He went up to it and handled it, and saw that there was a piece of thin parchment wrapped about it, which indeed he was eager to unwrap at once, but forebore; because he was on the highway, and people were already astir, and even then passed by him a goodman of the Dale with a man of his going afield together, and they gave him the sele of the day. So he went along the highway a little till he came to a place where was a footbridge over into the meadow. He crossed thereby and went swiftly till he reached a rising ground grown over with hazel-trees; there he sat down among the rabbit-holes, the primrose and wild-garlic blooming about him, and three blackbirds answering one another from the edges of the coppice. Straightway when he had looked and seen none coming he broke the threads that were wound about the scroll and the arrow, and unrolled the parchment; and there was writing thereon in black ink of small letters, but very fair, and this is what he read therein:
 
 ===Chinese===
-于是次日他又早早到了那里，清晨风大，与昨日一般，但云层更高，预示此日天气较好。面神在少女岗上来回踱步，当他第十次转身朝堡镇方向望去时，他仿佛听见远处弓弦一响，紧接着一支箭沉重地飞来，犹如一只生翼之鸟，射中路对面一方大立石——那是古时某位酋长的埋骨之所——然后坠落于石脚下。他走上前去，拿起那支箭把弄，见箭上缠着一片薄羊皮纸，他确然急欲即刻展开，却强自忍住；因为他正站在大路之上，人已起来走动，正其时有一位谷中的良人带着他的一名雇工一同下地经过，与他互道了日安。于是他沿大路稍走一段，到了一处有便桥通入草地的地方。他从那里过桥，快步前行，直至抵达一处生满榛树的高地；他在兔穴之间坐下，四周报春花与野蒜盛开，三只乌鸫在矮林边缘彼此应答。他四下一望，见无人来，便立即扯断缠在卷轴与箭上的细线，将羊皮纸展开；其上以黑墨写着细字，却甚工美，他所读到的，是这样的：
+
+于是次日他又早早到了那里，清晨风大，与昨日一般，但云层更高，预示此日天气较好。面神在少女守上来回踱步，当他第十次转身朝堡镇方向望去时，他仿佛听见远处弓弦一响，紧接着一支箭沉重地飞来，犹如一只生翼之鸟，射中路对面一方大立石——那是古时某位酋长的埋骨之所——然后坠落于石脚下。他走上前去，拿起那支箭把弄，见箭上缠着一片薄羊皮纸，他确然急欲即刻展开，却强自忍住；因为他正站在大路之上，人已起来走动，正其时有一位谷中的良人带着他的一名雇工一同下地经过，与他互道了日安。于是他沿大路稍走一段，到了一处有便桥通入草地的地方。他从那里过桥，快步前行，直至抵达一处生满榛树的高地；他在兔穴之间坐下，四周报春花与野蒜盛开，三只乌鸫在矮林边缘彼此应答。他四下一望，见无人来，便立即扯断缠在卷轴与箭上的细线，将羊皮纸展开；其上以黑墨写着细字，却甚工美，他所读到的，是这样的：
 
 ===Original===
 > Come thou to the Mountain Hall by the path which thou knowest of, on the morrow of the day whereon thou readest this. Rise betimes and come armed, for there are other men than we in the wood; to whom thy death should be a gain. When thou art come to the Hall, thou shalt find no man therein; but a great hound only, tied to a bench nigh the dais. Call him by his name, Sure-foot to wit, and give him to eat from the meat upon the board, and give him water to drink. If the day is then far spent, as it is like to be, abide thou with the hound in the hall through the night, and eat of what thou shalt find there; but see that the hound fares not abroad till the morrow’s morn: then lead him out and bring him to the northeast corner of the Hall, and he shall lift the slot for thee that leadeth to the Shadowy Yale. Follow him and all good go with thee.
@@ -34,7 +36,8 @@ Then Gold-mane constrained himself to answer the old carle softly; and he thanke
 And now was Face-of-god become wary; and he would not draw men’s eyes and speech on him; so he went afield with Hall-face to deal with the lambs and the ewes, and did like other men. No less wary was he in the hall that even, and neither spake much nor little; and when his father spake to him concerning the Bride, and made game of him as a somewhat sluggish groom, he did not change countenance, but answered lightly what came to hand.
 
 ===Chinese===
-他读过此信，只觉四周大地诚然秀美，竟不知该转向何处、该做何事以尽其欢。他随即折返堡镇，进入面神之宅，其时宅中人皆已起身，天色也渐渐放晴。他将箭藏于外袍之下，因他不愿被人瞧见；于是他走到自己的封闭木榻卧间，将箭收入他贮藏最珍贵之物的箱箧之中；至于卷轴上的字条，则贴身藏在怀中。他欢欣而骄傲地走着，仿佛一个比周遭之人知晓更多更好消息的人。但石面看着他，说道："义子，你心里欢喜。可是春潮涌入你的血液，使你对万物都感到欢悦，还是你得了什么新消息？罢了，我不求你回答；但我有一句良言：下次你入林之时，有一位勇悍的老汉陪在你身边，于你不算坏事；一个爱你之人，事急之际愿为你舍命；一个能在你四下寻觅时为你守望之人。不然就多加小心！因为林中正有邪祟横行，何况还有那两个在汉子镇被杀之凶徒的同伙。"
+
+他读过此信，只觉四周大地诚然秀美，竟不知该转向何处、该做何事以尽其欢。他随即折返堡镇，进入面神之宅，其时宅中人皆已起身，天色也渐渐放晴。他将箭藏于外袍之下，因他不愿被人瞧见；于是他走到自己的封闭木榻卧间，将箭收入他贮藏最珍贵之物的箱箧之中；至于卷轴上的字条，则贴身藏在怀中。他欢欣而骄傲地走着，仿佛一个比周遭之人知晓更多更好消息的人。但石面看着他，说道：「养子，你心里欢喜。可是春时之气涌入你的血液，使你对万物都感到欢悦，还是你得了什么新消息？罢了，我不求你回答；但我有一句良言：下次你入林之时，有一位勇悍的老汉陪在你身边，于你不算坏事；一个爱你之人，事急之际愿为你舍命；一个能在你四下寻觅时为你守望之人。不然就多加小心！因为林中正有邪祟横行，何况还有那两个在汉子镇被杀之凶徒的同伙。」
 
 于是金鬃强自按捺，柔声答那老汉；他诚恳谢过他的好意，说不久之后必当如此。两人之间的话便落下了，石面颇为满意地离去。
 
@@ -46,7 +49,8 @@ On the morrow ere the earliest dawn he was afoot, and he clad himself and did on
 He went straight up to the house, his heart beating, and he scarce believing but that he should find the Friend abiding him there: but when he pushed the door it gave way before him at once, and he entered and found no man therein, and the walls stripped bare and no shield or weapon hanging on the panels. But the hound he saw tied to a bench nigh the dais, and the bristles on the beast’s neck arose, and he snarled on Face-of-god, and strained on his leathern leash. Then Face-of-god went up to him and called him by his name, Sure-foot, and gave him his hand to lick, and he brought him water, and fed him with flesh from the meat on the board; so the beast became friendly and wagged his tail and whined and slobbered his hand.
 
 ===Chinese===
-次日最早的天光未露之前，他便已起身，穿戴齐整，披上锁子甲——那是他父亲的手艺，打造精良、坚固护身，下垂及膝；锁子甲之外，又套上一件绣工精美的好看绿外袍：他将战剑佩于腰间，那剑乃是他祖父之作，是一柄极好的剑：其名曰谷卫（Dale-warden）。他头上戴好一顶好盔，背后斜挎一面圆盾，手中提两杆短矛，矛虽短，杆却粗壮，矛头淬钢精良。他如此装束停当，在黎明之前离了堡镇，到了野湖径，便进入林莽。他在路上一刻不停，只在一棵橡树旁站着吃了干粮，那树紧邻那条半隐半现的小径。当他来到那片林中小草地——古屋基址所在之处——他四面张望，因他觉得那是那些丑陋林妖埋伏袭击他的好去处；然而并无异事，他虽俯身小心翼翼地在林间小溪喝了水，却安然无恙。他继续前行；还有几处地方他也走得小心翼翼，因那些地方似有伏匪藏匿之状；不过说实话，整座林子处处都可作为伏匪之所。但他一路并未遇险，终于，距日落尚差一个时辰之际，他来到了那片林中小草地——上一回那个傍晚野披（Wild-wearer）就是在此发起袭击的。
+
+次日最早的天光未露之前，他便已起身，穿戴齐整，披上锁子甲——那是他父亲的手艺，打造精良、坚固护身，下垂及膝；锁子甲之外，又套上一件绣工精美的好看绿外袍：他将战剑佩于腰间，那剑乃是他祖父之作，是一柄极好的剑：其名曰谷卫（Dale-warden）。他头上戴好一顶好盔，背后斜挎一面圆盾，手中提两杆短矛，矛虽短，杆却粗壮，矛头淬钢精良。他如此装束停当，在黎明之前离了堡镇，到了野湖径，便进入林莽。他在路上一刻不停，只在一棵橡树旁站着吃了干粮，那树紧邻那条半隐半现的小径。当他来到那片林中小草地——古屋基址所在之处——他四面张望，因他觉得那是那些丑陋林妖埋伏袭击他的好去处；然而并无异事，他虽俯身小心翼翼地在林间小溪喝了水，却安然无恙。他继续前行；还有几处地方他也走得小心翼翼，因那些地方似有伏匪藏匿之状；不过说实话，整座林子处处都可作为伏匪之所。但他一路并未遇险，终于，距日落尚差一个小时之际，他来到了那片林中小草地——上一回那个傍晚荒服者（Wild-wearer）就是在此发起袭击的。
 
 他直走到屋前，心怦怦直跳，几乎相信自己会在那里看到那位朋友等着他：然而当他推门时，门应手而开，他走进去，发觉其中空无一人，墙壁已光秃秃地剥落，墙板上既无盾牌也无兵器悬挂。但他看见一条猎犬拴在高台近旁一条凳上，那畜生颈毛倒竖，冲着面神龇牙低吼，挣扯着皮索。于是面神走上前去，唤它的名字——稳足——伸手让它舔舐，又给它端水来，用案上之肉喂它；那畜生便友善起来，摇尾呜咽，涎水沾满他一手。
 
@@ -72,9 +76,10 @@ So at last after a six hours’ journey they came clean out of the pinewood, and
 Few living things they saw there; up on the neck a few sheep were grazing the scanty grass, but there was none to tend them; yet Face-of-god deemed the sight of them good, for there must be men anigh who owned them. For the rest, the whimbrel laughed across the mires; high up in heaven a great eagle was hanging; once and again a grey fox leapt up before them, and the heath-fowl whirred up from under Face-of-god’s feet. A raven who was sitting croaking on a rock in that first dale stirred uneasily on his perch as he saw them, and when they were passed flapped his wings and flew after them croaking still.
 
 ===Chinese===
-稳足径直领他深入松林之心，林中极为幽暗，好一阵子只有一线微弱的光，穿林之路也极长；但约两个时辰之后，林子略有断缺，他们便到了一个幽深水潭的岸边，潭水无风、绿沉沉的，日光已能全然照在其上。那犬沿着潭边走，毫不迟疑地继续前行，直到树木开始变得矮小、空气变得寒冷——尽管太阳已经升得更高了；因为他们一路上都是不断地向上、再向上。
 
-终于，走了足足六个时辰之后，他们完全走出了松林，眼前是一片光秃秃群山的黑色荒原，再过去——如今看上去近在咫尺——便是巨大的冰峰，那世界尽头的屏障。此时距正午只差一个时辰，高悬的太阳照在他们与那岩石荒原之间的一片泥泞沼泽之上。稳足毫不歇脚，在泥沼之间的条条路径中穿行；又过一个时辰，它将面神引入一道蜿蜒的峡谷，谷中为大石所遮蔽，处处乱石嶙峋、崎岖难行，中间有一线细流涓涓淌过。那犬沿谷而上，走到水流被一块巨石横搭成桥之处，越过此石，登上对岸一道陡坡，登上一道奇峻之极的山鞍——此处时而不过是黑沙上壅塞着散乱的岩石石头，时而则为滋生棉絮般沼草的泥潭所围；处处生着一点稀疏的青草；他处则唯有矮柳，死了又生、生了又死，与苔藓或开着红花的长生草交缠一处；一切都汇成一片荒凉。
+稳足径直领他深入松林之心，林中极为幽暗，好一阵子只有一线微弱的光，穿林之路也极长；但约两个小时之后，林子略有断缺，他们便到了一个幽深水潭的岸边，潭水无风、绿沉沉的，日光已能全然照在其上。那犬沿着潭边走，毫不迟疑地继续前行，直到树木开始变得矮小、空气变得寒冷——尽管太阳已经升得更高了；因为他们一路上都是不断地向上、再向上。
+
+终于，走了足足六个小时之后，他们完全走出了松林，眼前是一片光秃秃群山的黑色荒原，再过去——如今看上去近在咫尺——便是巨大的冰峰，那世界尽头的屏障。此时距正午只差一个小时，高悬的太阳照在他们与那岩石荒原之间的一片泥泞沼泽之上。稳足毫不歇脚，在泥沼之间的条条路径中穿行；又过一个小时，它将面神引入一道蜿蜒的峡谷，谷中为大石所遮蔽，处处乱石嶙峋、崎岖难行，中间有一线细流涓涓淌过。那犬沿谷而上，走到水流被一块巨石横搭成桥之处，越过此石，登上对岸一道陡坡，登上一道奇峻之极的山鞍——此处时而不过是黑沙上壅塞着散乱的岩石石头，时而则为滋生棉絮般沼草的泥潭所围；处处生着一点稀疏的青草；他处则唯有矮柳，死了又生、生了又死，与苔藓或开着红花的长生草交缠一处；一切都汇成一片荒凉。
 
 那里的活物不多；山鞍之上，有几只羊在啃那稀疏的青草，却无人看管；但面神觉得看见它们是件好事，因为附近必有人家拥有它们。除此之外，鹬鸟在泥潭之间啼笑；高天之上悬着一只大鹫；一只灰狐在他们面前一再跃起，松鸡从面神脚下扑棱棱飞起。先前那道峡谷里有一只渡鸦蹲在岩上呱呱直叫，见他们走来，在栖处不安地挪动；待他们过去之后，便扑棱翅膀，一路呱呱叫着追随他们飞来。
 
@@ -86,7 +91,8 @@ They made their way through the scattered rocks at the foot of these crags, till
 There lay below him a long narrow vale quite plain at the bottom, walled on the further side as on the hither by sheer rocks of black stone. The plain was grown over with grass, but he could see no tree therein: a deep river, dark and green, ran through the vale, sometimes through its midmost, sometimes lapping the further rock-wall: and he thought indeed that on many a day in the year the sun would never shine on that valley.
 
 ===Chinese===
-他们过那山鞍时略向东行，因地面如此崎岖破碎，行进极慢；又过一个时辰，稳足径直向东下坡，走到那石山鞍沉入另一片荒凉泥沼之处，那泥沼仍向东倾斜，但其尽头被一道峭壁横垣，峭壁之顶劈成种种奇形怪状，黑如煤炭，无草无苔。那犬径直朝那峭壁奔去，金鬃满怀好奇地紧随其后：走近了才看出那峭壁并不甚高，最高之峰距荒原之面也不到五十英尺。
+
+他们过那山鞍时略向东行，因地面如此崎岖破碎，行进极慢；又过一个小时，稳足径直向东下坡，走到那石山鞍沉入另一片荒凉泥沼之处，那泥沼仍向东倾斜，但其尽头被一道峭壁横垣，峭壁之顶劈成种种奇形怪状，黑如煤炭，无草无苔。那犬径直朝那峭壁奔去，金鬃满怀好奇地紧随其后：走近了才看出那峭壁并不甚高，最高之峰距荒原之面也不到五十英尺。
 
 他们在这些峭壁脚下穿行于散乱之石间，直到那石墙看起来最逼窄之处，石间之路转为一条斜穿而过的路径；如今这条路已是十分清晰，多半曾经过人手修整。面神沿着它随那犬下行，心想自己已来到幽谷的门户口，那路陡然急转直下。但他下了一阵之后，右手边的岩壁暂时低伏下去，他便可以从上面俯瞰，看清下面有什么。
 

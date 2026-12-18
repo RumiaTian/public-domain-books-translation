@@ -12,7 +12,7 @@ He stayed a little while and turned his head to look at the way whereby he had c
 
 继而林木尽绝，坡势愈陡，满覆石楠与帚石楠；他抬头望去，只见眼前——在这清明的夕照之中看去似已极近（实则尚远）——那雪峰为西沉之日映得绯红，衬着寒意料峭的深灰东方天穹；雪峰之下是乌黑的岩山，岩山之下——这才是真正离他不远的——则是苍松覆被之山峦，望去宛如一道墙，挡在他所踏的这片石楠荒原之前。
 
-他驻足片刻，回头望去，看来时之路；然而那一头，一道柞林的隆起将林以外一切尽数遮蔽，在他身后成了一道墙，恰如松林在他身前亦成一道墙。于是石面昨夜那番不祥之言忽地锐然涌上心头，他只觉自己如今当真已落入陷阱之中。但他随即笑道："我是个痴人：这都是孤身处于幽暗之林、凄清之野所致——盖因谷中那一张张欢颜，早将我前日、昨日的种种胡思乱想一扫而空，如今离群独行，旧念复萌。看哪！我立于此处，乃面族之汉子，腰悬剑、胯挂斧；死若来寻，不过一死而已；我既不畏死，更有何物能令我惧？诸神并不恨我，亦不害我；它们并不丑陋，乃是华美的。"
+他驻足片刻，回头望去，看来时之路；然而那一头，一道柞林的隆起将林以外一切尽数遮蔽，在他身后成了一道墙，恰如松林在他身前亦成一道墙。于是石面昨夜那番不祥之言忽地锐然涌上心头，他只觉自己如今当真已落入陷阱之中。但他随即笑道：「我是个痴人：这都是孤身处于幽暗之林、凄清之野所致——盖因谷中那一张张欢颜，早将我前日、昨日的种种胡思乱想一扫而空，如今离群独行，旧念复萌。看哪！我立于此处，乃面族之汉子，腰悬剑、胯挂斧；死若来寻，不过一死而已；我既不畏死，更有何物能令我惧？诸神并不恨我，亦不害我；它们并不丑陋，乃是华美的。」
 
 ===Original===
 Therewith he strode on again, and soon came to a place where the ground sank into a shallow valley and the ling gave place to grass for a while, and there were tall old pines scattered about, and betwixt them grey rocks; this he passed through, climbing a steep bent out of it, and the pines were all about him now, though growing wide apart, till at last he came to where they thickened into a wood, not very close, wherethrough he went merrily, singing to himself and swinging his spear. He was soon through this wood, and came on to a wide well-grassed wood-lawn, hedged by the wood aforesaid on three sides, but sloping up slowly toward the black wall of the thicker pinewood on the fourth side, and about half a furlong overthwart and endlong. The sun had set while he was in the last wood, but it was still broad daylight on the wood-lawn, and as he stood there he was ware of a house under the pinewood on the other side, built long and low, much like the houses of the Woodland-Carles, but rougher fashioned and of unhewn trees. He gazed on it, and said aloud to himself as his wont was:
@@ -22,7 +22,7 @@ Therewith he strode on again, and soon came to a place where the ground sank int
 ===Chinese===
 说罢他大步又向前，不久便行至一处——地势陷作一道浅谷，帚石楠暂让位给青草，散生着几株高大古松，松间杂以灰色岩石；他穿行而过，攀上一道陡坡走出浅谷，此时四周皆是松树，虽株距颇宽，渐渐却愈聚愈密，终成一片林子，林并不甚密，他快活地穿行其中，边走边自哼小曲，手中挥弄着长矛。不多时他便穿过此林，来到一片宽阔、青草丰美之林间草甸，三面为前述之林所围，第四面则缓缓上斜，直抵一片更密松林所成之黑墙，其纵横各约半浪。他穿过最后那片林子时太阳已经落山，然而林间草甸上仍是一片大白昼光；他立于其间，便瞧见对面松林之下有一座屋，长而低矮，形制颇似林中汉子之居屋，只是造得更为粗糙，所用乃是未加斧凿之原木。他凝视片刻，依其惯习，朗声自语道：
 
-"奇哉！此地距堡镇不及一日之程，竟有人居；我却从未听闻：或许是林中汉子中有人在此造屋，为上山猎取皮张之事，又或在岩间寻觅铜与锡。也罢，且过去看看所居者是何等之人，今夜可愿留一客人；盖因我甚盼得一榻于屋檐之下，得一案而有丰美酒肉。"
+「奇哉！此地距堡镇不及一日之程，竟有人居；我却从未听闻：或许是林中汉子中有人在此造屋，为上山猎取皮张之事，又或在岩间寻觅铜与锡。也罢，且过去看看所居者是何等之人，今夜可愿留一客人；盖因我甚盼得一榻于屋檐之下，得一案而有丰美酒肉。」
 
 ===Original===
 Therewith he set forward, not heeding much that the wood he had passed through was hard on his left hand; but he had gone but twenty paces when he saw a red thing at the edge of the wood, and then a glitter, and a spear came whistling forth, and smote his own spear so hard close to the steel that it flew out of his hand; then came a great shout, and a man clad in a scarlet kirtle ran forth on him. Face-of-god had his axe in his hand in a twinkling, and ran at once to meet his foe; but the man had the hill on his side as he rushed on with a short-sword in his hand. Axe and sword clashed together for a moment of time, and then both the men rolled over on the grass together, and Face-of-god as he fell deemed that he heard the shrill cry of a woman. Now Face-of-god found that he was the nethermost, for if he was strong, yet was his foe stronger; the axe had flown out of his hand also, while the strange man still kept a hold of his short-sword; and presently, though he still struggled all he could, he saw the man draw back his hand to smite with the said sword; and at that nick of time the foeman’s knee was on his breast, his left hand was doubled back behind him, and his right wrist was gripped hard in the stranger’s left hand. Even therewith his ears, sharpened by the coming death, heard the sound of footsteps and fluttering raiment drawing near; something dark came between him and the sky; there was the sound of a great stroke, and the big man loosened his grip and fell off him to one side.
@@ -44,13 +44,13 @@ She laughed and said: “Thou art openhanded in thy proffers: he might have aske
 “That is sooth,” she said, “but since thou hast asked me, I will tell thee that if thou slay him it will be my harm as well as his; and in my country a man that taketh a gift is not wont to break the giver’s head with it straightway. The man is my brother, O stranger, and presently, if thou wilt, thou mayst be eating at the same board with him. Or if thou wilt, thou mayst go thy ways unhurt into the wood. But I had liefer of the twain that thou wert in our house tonight; for thou hast a wrong against us.”
 
 ===Chinese===
-"姑娘，这是怎么了？这汉子是你仇人么？他可欺凌于你？要我杀了他么？"
+「姑娘，这是怎么了？这汉子是你仇人么？他可欺凌于你？要我杀了他么？」
 
-她笑道："你这般出言便慷慨相许：换作片刻之前，他倒也可以就你问出同一番话来。"
+她笑道：「你这般出言便慷慨相许：换作片刻之前，他倒也可以就你问出同一番话来。」
 
-"是极，是极，"金鬃也笑道，"但他并未曾就你问出这话。"
+「是极，是极，」金鬃也笑道，「但他并未曾就你问出这话。」
 
-"这倒是实话，"她说，"然你既问了我，我便告诉你：你若杀了他，于他固有大损，于我亦复有损；在我乡里，凡受人之物者，并不曾循例立即以所受之物砸破赠者之头。这汉子是我兄长，外乡客，少顷你若愿意，便可与他同案而食。你若不愿，亦可安然无恙地自去林中。但二者之间，我宁愿你今夜宿于我家；因我们有亏于你。"
+「这倒是实话，」她说，「然你既问了我，我便告诉你：你若杀了他，于他固有大损，于我亦复有损；在我乡里，凡受人之物者，并不曾循例立即以所受之物砸破赠者之头。这汉子是我兄长，外乡客，少顷你若愿意，便可与他同案而食。你若不愿，亦可安然无恙地自去林中。但二者之间，我宁愿你今夜宿于我家；因我们有亏于你。」
 
 ===Original===
 Her voice was sweet and clear, and she spake the last words kindly, and drew somewhat nigher to Gold-mane. Therewithal the smitten man sat up, and put his hand to his head, and quoth he:
@@ -64,11 +64,11 @@ The man rose to his feet and said: “Well, sister, least said, soonest mended. 
 ===Chinese===
 她声音清甜明亮，末了几句话说得很是和善，并向金鬃略略走近了些。就在此时，那挨了打的汉子坐起身来，伸手摸了摸头，说道：
 
-"我这妹子好生气恼！她摇撼胡桃树的时候，出门在外还是戴头盔为妙。"
+「我这妹子好生气恼！她摇撼胡桃树的时候，出门在外还是戴头盔为妙。」
 
-"住口，"她说，"算你运气好没戴头盔，否则我非得打在你脸上不可。你这粗坯，我们何时有了把刀子捅进客人身体里的规矩？何况他是名门望族出身，心性温文、容貌俊朗之汉子！过来，为你这场胡乱偷袭，将自断之权（self-doom）交予他！"
+「住口，」她说，「算你运气好没戴头盔，否则我非得打在你脸上不可。你这粗坯，我们何时有了把刀子捅进客人身体里的规矩？何况他是名门望族出身，心性温文、容貌俊朗之汉子！过来，为你这场胡乱偷袭，将自断之权（self-doom）交予他！」
 
-那汉子站起身来，说道："罢了，妹子，话越少越好，事好得最快。头上挨一下，可比挨妇人一顿骂还难受；既然你已经给了我前者，那后者便可以免了。"
+那汉子站起身来，说道：「罢了，妹子，话越少越好，事好得最快。头上挨一下，可比挨妇人一顿骂还难受；既然你已经给了我前者，那后者便可以免了。」
 
 ===Original===
 Therewith he drew near to them. He was a very big-made man, most stalwarth, with dark red hair and a thin pointed beard; his nose was straight and fine, his eyes grey and well-opened, but somewhat fierce withal. Yet was he in nowise evil-looking; he seemed some thirty summers old. He was clad in a short scarlet kirtle, a goodly garment, with a hood of like web pulled off his head on to his shoulders: he bore a great gold ring on his left arm, and a collar of gold came down on to his breast from under his hood.
@@ -82,7 +82,7 @@ Now the man came up to Face-of-god, and took his hand and said: “I deemed thee
 
 至于那妇人，则内着一袭白色长身亚麻衬衣，外罩一件深蓝毛料短袍，足下一双皮履。
 
-那汉子走到面神跟前，握住他的手，说道："我原当你是个仇敌，而活着的仇敌，我不能任其太多：但看来你将成为一位朋友，这便好，且更好；故而我于此番偷袭之事，将自断之权交予你。"
+那汉子走到面神跟前，握住他的手，说道：「我原当你是个仇敌，而活着的仇敌，我不能任其太多：但看来你将成为一位朋友，这便好，且更好；故而我于此番偷袭之事，将自断之权交予你。」
 
 ===Original===
 Then Face-of-god laughed and said: “The doom is soon given forth; against the tumble on the grass I set the clout on the head; there is nought left over to pay to any man’s son.”
@@ -92,11 +92,11 @@ Said the scarlet-clad man: “Belike by thine eyes thou art a true man, and wilt
 She shook her head and said soberly: “Nay, thou art too fair for a woman to kiss.”
 
 ===Chinese===
-面神笑道："裁断立时可下：拿你头上挨的那一下，抵我二人一同滚倒在草上那一跤；此外再无半文该赔给任何人之子。"
+面神笑道：「裁断立时可下：拿你头上挨的那一下，抵我二人一同滚倒在草上那一跤；此外再无半文该赔给任何人之子。」
 
-那身着猩红袍之汉子道："凭你一双眼睛，想必你是个诚实之人，不会出卖我。此地如今再无仇敌，倒可能是一位朋友，今时、日后皆是。"说罢他便张开双臂，抱住面神，与他亲吻。面神却转身向那妇人道："和好算是全然达成了么？"
+那身着猩红袍之汉子道：「凭你一双眼睛，想必你是个诚实之人，不会出卖我。此地如今再无仇敌，倒可能是一位朋友，今时、日后皆是。」说罢他便张开双臂，抱住面神，与他亲吻。面神却转身向那妇人道：「和好算是全然达成了么？」
 
-她摇了摇头，正色道："不然，你生得这般俊美，妇人若吻你一下，所求岂止于此。"
+她摇了摇头，正色道：「不然，你生得这般俊美，妇人若吻你一下，所求岂止于此。」
 
 ===Original===
 He flushed red, as his wont was when a woman praised him; yet was his heart full of pleasure and well-liking. But she laid her hand on his shoulder and said: “Now is it for thee to choose betwixt the wildwood and the hall, and whether thou wilt be a guest or a wayfarer this night.”
@@ -106,8 +106,8 @@ As she touched him there took hold of him a sweetness of pleasure he had never f
 “Come then,” she said, and took his hand in hers, so that he scarce felt the earth under his feet, as they went all three together toward the house in the gathering dusk, while eastward where the peaks of the great mountains dipped was a light that told of the rising of the moon.
 
 ===Chinese===
-他顿时涨红了脸，凡有妇人夸他，他向来如此；然他心下却满是欢喜与惬意。她却把手按在他肩上，说道："如今任你抉择：是野林，还是厅堂；今夜你是做客人，还是过路客。"
+他顿时涨红了脸，凡有妇人夸他，他向来如此；然他心下却满是欢喜与惬意。她却把手按在他肩上，说道：「如今任你抉择：是野林，还是厅堂；今夜你是做客人，还是过路客。」
 
-她这一触，一种前所未有的甜美欢愉便攫住了他，他答道："我愿做你的客人，不作你的生客。"
+她这一触，一种前所未有的甜美欢愉便攫住了他，他答道：「我愿做你的客人，不作你的生客。」
 
-"那便来吧，"她说，便握住他的手，三人一同向那屋子走去；暮色四合之间，他几乎不觉足下之土。东面那大山群峰低伏之处，一抹微光正预告着月亮将升。
+「那便来吧，」她说，便握住他的手，三人一同向那屋子走去；暮色四合之间，他几乎不觉足下之土。东面那大山群峰低伏之处，一抹微光正预告着月亮将升。
